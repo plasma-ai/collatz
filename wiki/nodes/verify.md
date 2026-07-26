@@ -1,0 +1,256 @@
+---
+name: nodes/verify
+desc: |
+  The verify charter: how a fresh-context verifier is commissioned,
+  seeded, priced, and graded — the only road to tier 1. Seed contents
+  and exclusions, subscription independence, the report contract, the
+  grading flow on the claim card, vehicle isolation, and the audit
+  checklist of canonical failure modes.
+tags: []
+sources: []
+created: 2026-07-24T21:07:58Z
+updated: 2026-07-24T21:07:58Z
+---
+
+# nodes/verify
+
+The commissioning ceremony behind [[anatomy]]'s tier law: tier 1 is earned by
+surviving an independent, fresh-context adversarial verification charged to
+refute the claim, and this page is the machinery of that pass. The author's own
+hygiene — an in-loop detached AUDIT step, a tandem exchange — can demote a
+claim, never promote it; the verify child commissioned here is the only road up.
+Nothing on this page carries route or approach information: any manager at any
+depth may run the ceremony.
+
+## When to commission
+
+Commission a verifier when the claim — or a batch of related claims from one
+branch — is a tier-1 candidate: a concrete frozen artifact (claim page, proof,
+construction, computation) the author believes complete, with the author's own
+hygiene already run. Never for exploratory sketches, status reports, or anything
+still being revised: freeze first — the seed pins a commit. When a claim's
+canonical statement is a section of a shared page, the freeze pins the whole
+page and the seed names the section; partial-page freezes are not a thing. The
+trigger is objective, never self-assessed — a claim must pass before it goes
+load-bearing, per [[anatomy]]'s tier law.
+
+## Who commissions, who verifies
+
+The commissioning manager is whoever needs the promotion graded — typically the
+author's parent, or the author itself for claims it publishes upward. The
+verifier is structurally independent: never the author, never the author's
+tandem partner, never a node that built on the claim. One verifier may batch
+related claims from one branch, filing per-claim verdicts.
+
+When the commissioning manager IS the author, the seed-exclusion compliance
+check and the report grading cannot rest with the conflicted party alone: the
+author's parent independently re-checks the seed against the exclusion rules and
+re-grades the report against the contract before any tier change, and the claim
+card names both graders. Authors still run the ceremony; the parent
+countersigns.
+
+**Subscription independence.** Spawning auto-wires child subscriptions at
+unpredictable moments — a check that passes right after init can still be
+invalidated when the node starts — so the load-bearing control is seed-side, not
+parent-side. Every verifier seed carries the first-plan self-check: "You are
+deliberately not subscribed to anything — verify your subscription table is
+EMPTY at your first PLAN, unsubscribe anything auto-wired, record the check in
+your report, and do not subscribe to any channel before your verdict is filed."
+The parent-side post-start check (unsubscribe anything auto-wired, verify zero
+rows, record it in the commissioning record) is advisory defense-in-depth — run
+it, but never treat it as sufficient alone. When subscription rows are found
+late, read-forensics decide: zero messages consumed means the blind held
+(caught-and-fixed, recorded); nonzero means contamination, and the verdict
+requires a replacement verifier. Tandem cross-subscription is a recipe for
+tandem siblings only — never pattern-match it onto verifiers.
+
+## Pricing and configuration
+
+The cost cap is at least max($50, 25% of the author's attributable spend on the
+claim(s)); estimate and round up when attribution is unclear. The commissioning
+record shows the arithmetic explicitly — "cap $X vs author spend ~$Y → 25% = $Z,
+floor $50" — so graders can check the effort floor without reconstructing it;
+"well above the floor" without numbers is noncompliant. Measured per-claim
+verification economics (pooled dockets, previously-attacked vs never-attacked
+pricing) live in [[nodes/node_authoring|node_authoring]] — read them there; the
+formula here is the binding minimum.
+
+Configure as a single-mission leaf: `--no-sync`, spawn allowances 0/0/0, and a
+step timeout sized up when the harness re-runs are heavy (millions of checks,
+kernel builds) — a detached step killed by its timeout force-commits with no
+output, which silently voids the pass. Steer by editing the seed (re-read every
+step) and require a one-line outbox update at each COMMIT so the verifier never
+looks dead.
+
+## The seed — the whole seed, nothing else
+
+1. The seed opens per [[nodes/node_authoring|node_authoring]]'s preamble law
+   (the binding context every NODE.md carries, read in its stated order).
+2. The refutation charge: "Your mission is to REFUTE the claim(s) below. You
+   succeed by finding a real error, a counterexample, an unproved load-bearing
+   step, or a banned move from the audit checklist. You do not succeed by
+   agreeing. If your strongest attacks fail, file a refutation-failed report
+   meeting the report contract — a report that does not exhibit real attacks is
+   void."
+3. The exact claim statement(s), copied from the claim card, each with its map
+   convention named.
+4. The frozen artifact: branch, commit, and the paths of the claim pages and any
+   code. The verifier reads committed bytes (`git archive <commit>` into a
+   scratch directory), never the author's working tree.
+5. The audit checklist — point at the section below; never paraphrase it.
+6. The report contract (below) and where to publish: the report lives on the
+   verifier's own seed pages and findings route by radio — verifiers never edit
+   `math/`, `wiki/`, or `helm/`, per [[nodes/node_authoring|node_authoring]]'s
+   verifier-independence rule. The seed states that the (e) dependency check
+   evaluates against the live claim ledger at verdict-filing time, and when a
+   cited dependency is in flight at freeze, the seed picks a mitigation and says
+   so — hold the verdict until the dependency's grade lands, or file (e) under
+   both readings (dual-reading, below) so the commissioner grades whichever
+   state holds.
+7. The harness requirement: the verifier's independent attack and verification
+   harness lives under the verifier's own scope, preserved runnable with rerun
+   instructions and exact-arithmetic discipline stated, its path named in the
+   report — a scratch-only harness voids the recomputation leg of grading.
+   Keeper legs graduate to the claim's `evidence/verify/` per [[anatomy]]'s
+   evidence law, adopted by the commissioning manager before the verifier's seed
+   dies — a verifier's seed is stripped at merge-up, so adoption happens while
+   the verifier or its manager still runs.
+8. The inbox-blindness instruction: "Inbox messages from the author node or its
+   subtree are NOT read until your verdict is filed: do not open them, reply to
+   them, or act on them; log their UUIDs in the report's independence section.
+   The sole exception is a KILL/STOP directive from your commissioning parent."
+   Authors with mid-run reconciliation data route it to the commissioner, who
+   holds it for grade time.
+9. For batch seeds, the structurally disjoint reproduction leg: per lot, at
+   least one reproduction leg whose computation route shares no bug class with
+   the author's — a different enumeration direction, a different generation
+   method, or a different algorithmic primitive entirely. Re-running author
+   code, or re-implementing the author's algorithm line-for-line, never
+   satisfies the leg. The report names the disjointness (author's route,
+   verifier's route, why they cannot share a bug class), and agreement of two
+   structurally different routes on exact counts is itself citable attack
+   evidence.
+
+**Exclude — hard rules, checked by whoever grades the report.** No author plan,
+memory, motivating narrative, or any "why we believe this" text — the artifact
+is the claim page, not the author's summary of it. No subscriptions before the
+verdict files. No route or sibling information beyond the artifact itself.
+
+## Report contract — void if any part is missing
+
+(a) Each claim restated in the verifier's own words. (b) An item-by-item verdict
+against the audit checklist. (c) The weakest steps (up to three) re-derived in
+the verifier's own words. (d) The strongest attack attempted and why it failed.
+(e) The dependency check: every claim CONSUMED as a premise the proof's validity
+rides on stands at tier ≥ 1 in the live claim ledger at verdict-filing time — a
+tier-0 load-bearing citation fails the claim's audit outright. A claim appearing
+only as the identification or refutation target, as quoted definitional material
+(admissible only when the verifier confirms it is well-defined without the
+tier-0 claim's unproven assertions), or as terminology is not an (e) citation;
+when in doubt, file the dual reading — (e) under both the dependency's current
+and pending tier — and the commissioning chain classifies. Batched reports file
+(a)–(e) per claim.
+
+Batch-internal dependencies: a citation of a claim in the same batched report
+satisfies (e) if and only if the cited claim itself passes in that report, and
+the report states the verification ordering — cited claims verified before
+citing ones, no citation cycles. Citations outside the batch must stand at tier
+≥ 1 in the ledger at verdict-filing time. A claim promoted this way lists its
+batch-internal dependencies on its card exactly like ledger ones.
+
+## Grading — the claim-card tier flow
+
+- The commissioning manager grades the report against the contract — pass or
+  void, per claim — BEFORE any tier assertion, and is named alongside the
+  verifier wherever the tier is asserted.
+- A void report is not evidence. Fix the seed (usually a leaked narrative or an
+  unfrozen artifact) and re-run; never promote on a void report.
+- Refuted: the claim's status and tier fall, with the refutation recorded on the
+  claim card; the author hears immediately by radio; and every transitive
+  dependent is marked stale. Stale is not refuted — the statement stands, but
+  its verification is invalidated: a stale claim may not be cited again until
+  re-verified.
+- Refutation failed and contract met: tier 1 per [[anatomy]], asserted by the
+  commissioning manager, never the author.
+- If a passed claim is later refuted, the refutation triggers a re-audit of that
+  verifier's other passes.
+
+## Vehicle isolation
+
+A pass earns tier only when run by a named isolated vehicle — a spawned verify
+child under this charter, or an operator-run verification workflow — never a
+step of the author's own loop (an in-loop CONVERGE or RESOLVE, or the detached
+AUDIT), whatever the model split. The tier assertion names the vehicle; an
+assertion whose named pass is a loop step is invalid on sight.
+
+## Audit checklist — the canonical failure modes
+
+Every failure mode here is demotion on sight, wherever found, with the finding
+filed in the report:
+
+- "almost all" quietly upgraded to "all";
+- induction that presupposes termination;
+- probabilistic or averaging heuristics presented as proofs;
+- circular use of a statement equivalent to Collatz;
+- exceptional sets dropped from density arguments;
+- 2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;
+- finite verification (~2^71) cited as more than base-case coverage;
+- convergence of a relaxed or averaged system standing in for the actual orbit.
+
+Named patterns checked explicitly, each an instance of a canonical mode above:
+
+- **Model-class transport instead of entailment** (an instance of circular use
+  on the classification side): classify an axiom-system or certificate-class
+  extension by the model class it admits — what structures satisfy it — never by
+  the syntactic form of its axioms; two syntactically parallel extensions can
+  differ wildly in strength. The entailment check is mandatory: before calling
+  an extension new, check whether the base system already entails it.
+- **Uniformity over an infinite family asserted from finitely many instances**
+  (an instance of finite verification overreach): a constant or bound verified
+  on finitely many family members quietly claimed uniform in the family
+  parameter. Every uniformity claim states whether its constants depend on the
+  family parameter.
+- **Consequence sentences are claim surfaces**: every "hence X" / "so no Y" on a
+  claim page is auditable and refutable on its own, independent of the display
+  it follows — attack them separately. A stronger reading of your own corollary
+  is a NEW claim (its own id, its own verification), never an in-place upgrade.
+  Prefer budget phrasing over forcing phrasing for quantitative consequences
+  ("depletes at rate r, repaid by Z" over "forces Z"): budget forms state
+  exactly what is proved; forcing forms smuggle a quantifier and die under
+  attack.
+- **Sequence quantifiers carry inventory bounds in the claim text**: any claim
+  quantifying over an infinite family of positions, depths, or germs ("unbounded
+  depths force X") must state which inventory it ranges over and carry that
+  inventory's boundedness or realizability hypothesis in the claim text —
+  dropping it turns a true per-inventory statement into a false global one.
+  Authors fence the inventory before the quantifier; verifiers hunt the drift,
+  which survives casual reading.
+- **Reproducibility notes are claims**: rerun instructions, "N/N checks pass"
+  lines, and harness-coverage statements are auditable claims — rerun the stated
+  line verbatim from committed bytes and refute mismatches exactly like
+  mathematical statements.
+- **Verdict words spelled in full**: refutation-failed (the claim survived
+  attack) and refuted-as-stated (the pinned statement fell) compress to the same
+  abbreviation and are opposites — write the verdict words in full, every time,
+  in every surface that carries them.
+- **Certified-bracket functions fail loudly**: a numeric routine returning
+  brackets or enclosures under a step or iteration cap must raise on cap
+  exhaustion, never return the cap artifact as if certified; phase-sensitive
+  quantities of periodic data use period-safe windows. The catch pattern:
+  hand-derive one instance analytically and refuse to believe the code until
+  they agree.
+- **A harness leg with no failing input is decoration**: a leg that passes on
+  every input whether or not the claim holds checks nothing — for each leg, name
+  the input that would make it fail; replace tautological legs with sampled
+  checks that can fail on both sides of the claimed boundary.
+
+Two neighbouring disciplines live elsewhere — point, never restate: statistics
+over orbit ensembles deduplicate merged orbits before any significance claim
+([[approach_vetting]]'s dedupe-before-testing rule), and every statement clause
+needs an evidence leg that would go red if it were false
+([[nodes/node_authoring|node_authoring]]'s evidence-tests-its-own-clauses rule).
+
+**Generalize every catch.** When a verifier catches a failure mode on any row,
+it does not stop at the instance: it generalizes the mode and runs it as an
+audit query against every row it owns. The genre generalizes; the instance is a
+sample.

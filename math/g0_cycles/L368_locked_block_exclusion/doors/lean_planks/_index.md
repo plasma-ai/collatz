@@ -1,0 +1,39 @@
+---
+name: g0_cycles/L368_locked_block_exclusion/doors/lean_planks
+desc: |
+  Dormant door: kernel-formalization planks named by the proof's
+  own structure -- the rank-rotation counting lemma, the mod-8
+  D = 1 closure, Theorem S's denominator-growth kill, the arc
+  contraction lemma of Theorem E, and the rotation-transport
+  identity. All Nat-arithmetic plus finite combinatorics; no reals
+  anywhere in the integer exclusion.
+tags: []
+sources: []
+status: dormant
+created: 2026-07-23T20:20:00Z
+updated: 2026-07-23T20:20:00Z
+---
+
+# g0_cycles/L368_locked_block_exclusion/doors/lean_planks
+
+[[g0_cycles/L368_locked_block_exclusion/doors/_index|..]]
+
+***
+
+**The approach.** The integer exclusion (sections 2-6 of
+[_proof.md](../../_proof.md)) is Nat arithmetic plus finite combinatorics
+-- the only quantifier alternation is over the finite orbit -- and it
+decomposes into five kernel-sized planks, each independently
+formalizable: the rank-rotation counting lemma (S3: order-separated
+branch images force the rotation action and gcd(t, q) = 1), the
+rotation-transport identity (S7(a), two lines of algebra once stated),
+the adjacent-swap/smooth-difference module (S7(b)-(c)), the mod-8
+closure of 2^{q+t} = 3^q + 1, and -- on the circle-map side -- Theorem
+S's three-line denominator-growth kill and Theorem E's arc contraction
+lemma (affine slope 3^q/2^E < 1 with the two endpoint exclusions).
+
+**Why dormant.** Nothing blocks the move; it awaits a formalization
+effort with a kernel target. The planks are ordered by
+cost-effectiveness: the transport identity and the mod-8 closure are
+afternoon-sized; the rank-rotation lemma is the one with real content
+and the one whose formalization would certify the proof's novel step.

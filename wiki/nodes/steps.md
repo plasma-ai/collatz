@@ -1,0 +1,206 @@
+---
+name: nodes/steps
+desc: |
+  The step-structure doctrine: what a step list is and the
+  attached/detached distinction with PREPARE as its worked example, the
+  fixed nine-step crew loop with its one structural condition, the
+  attack and proportionality invariants, the cache-optimality rationale
+  for the pin layout, and the respect doctrine that governs the crew.
+tags: []
+sources: []
+created: 2026-07-24T22:34:24Z
+updated: 2026-07-25T01:15:33Z
+---
+
+# nodes/steps
+
+The doctrine for structuring a node's step list — the layer between the
+node-type charter and the step pages. [[nodes/node_types|node_types]] names the
+roles and pins each role's step inventory; the per-step pages under
+`wiki/nodes/` carry the deployable fences. This page teaches how to read and
+work a step list: what the list is and what its run modes mean, the fixed crew
+loop and the invariants that bind it, why the pin layout is what it is, and the
+crew that holds it. Every commissioned node works its list under this doctrine.
+
+## What a step list is
+
+A node's loop is its step files, run in filename order (`00-`, `01-`, ...) from
+`$NODE_DIR/steps/`, each deployed from its step page's fence per
+[[nodes/node_types|node_types]]. The step list is that inventory read as a
+design: an ordered sequence of seats, each seat carrying a fixed run mode
+(attached or detached) and a fixed model pin. The pins are fixed per
+`helm/orders.md`: pin changes are canon revisions, made between campaigns from
+the accomplishments ledger (`CAPTAIN.md`), never mid-run. Fleet-wide evidence
+accrues in that ledger — the operator's file, read by no node; direction to
+running nodes travels by radio, the sole live channel.
+
+**Attached and detached, defined once.** An attached step runs in the node's
+live loop cadence — interactive, operator-visible, part of the session the
+operator can watch and steer as it happens. A detached step is dispatched to run
+long and alone: nothing steers it mid-flight, and its product is collected at
+the boundary — the loop touches it twice, at dispatch and at collection. This
+paragraph is the sole definition; step pages carry only the pin
+(`detached: true` in the fence frontmatter) and never restate it.
+
+What earns each mode follows from the definition. Detachment earns long,
+self-contained work whose value comes from sustained, uninterrupted effort
+against a brief that is complete at dispatch — a heavyweight PREPARE, a deep
+ATTACK or EXPERIMENT run, a CONVERGE or RESOLVE pass over a finished product.
+Attachment earns work whose value comes from judgment applied against live state
+— the thread's radio contact (SYNC, which retires sync mode: one answering seat
+per iteration instead of a sync invocation before every attached step),
+planning, the review that finalizes the iteration (its adversarial audit runs
+first, independence carried by the two fresh-context passes upstream rather than
+a cold session of its own), management, the commit gate. A detached step cannot
+ask questions, so its dispatching plan must pose everything it needs; an
+attached step can, so it carries the steering.
+
+**PREPARE is the worked example of an attachment choice.** The crew runs PREPARE
+detached on fable-5 by design: orientation is the loop's highest-token,
+lowest-judgment step — parent merges, diff sweeps, NODE.md re-reads — and
+running it detached keeps the attached session's context for the mathematics.
+Three disciplines make the detachment safe. PREPARE's entire product is its
+written boundary artifact — the deltas brief in the node's tmp, the ONLY carrier
+across the step boundary; nothing rides session memory. Substantive merge
+conflicts are PARKED fail-loud for attached PLAN — the deterministic rules apply
+detached, judgment never does. And PLAN spot-checks the brief against raw diff
+stats, so a thin brief is caught before it steers the iteration. A node whose
+briefs keep missing load-bearing deltas records the misses in its memory and
+radios its parent — canon-revision evidence for the operator's ledger, never a
+license to re-pin mid-run.
+
+## The fixed crew loop
+
+The crew loop is nine steps, fixed:
+
+- `00-PREPARE` — detached, fable-5 — orientation: merges and the deltas brief.
+- `01-SYNC` — attached, fable-5 — the thread's one radio contact: inbox read and
+  answered, feed scanned, directives held in-thread for PLAN.
+- `02-PLAN` — attached, fable-5 — the pose, the pricing, the delegation
+  contract.
+- `03-ATTACK` — detached, gpt-5.6-sol — one full-force attempt at the posed
+  sub-problem.
+- `04-CONVERGE` — detached, opus-5 — the attack continued under inheritance:
+  claim-complete verification of the attack product at its stated rungs, then
+  the remaining distance attacked in full.
+- `05-RESOLVE` — detached, fable-5 — the anchor attack: inherits the assault and
+  the verdicts, verifies what it stands on, and finishes the job.
+- `06-REVIEW` — attached, fable-5 — the finalizer: the adversarial audit first
+  (the central claim, hunted refutation-first), then the wrap-up — filing,
+  grade, steer, memory, the fingerprint.
+- `07-MANAGE` — attached, fable-5 — subtree census, spawning, steering (required
+  unless the node is a leaf).
+- `08-COMMIT` — attached, fable-5 — the commit and the gated finish.
+
+Effort is pinned in every fence beside the model, set by the seat: the three
+attack seats -- ATTACK, CONVERGE, RESOLVE -- run `effort: max`, the
+campaign-proven depth for the long detached grinds, and every other seat runs
+`effort: xhigh`. The loop is fixed: no menus, no optional steps, no per-node
+reshaping — a crew node's steps are these nine files, and a leaf's are eight.
+The one structural condition is MANAGE: required unless the node is a leaf,
+decided by structure, never judgment — a node with children, or a spawn
+allowance it may yet use, keeps it; a leaf has nothing to manage, and its seed
+drops that one file. REVIEW is unconditional, and its audit movement runs first
+in every iteration, however small: law compliance is not a judgment call.
+
+Two cold inheritance passes sit in the attack, and they answer the same charge
+at different depths: CONVERGE verifies every claim of the attack product at its
+stated rungs and then attacks past them — the grind and the extension; RESOLVE
+spot-checks the convergence record, verifies at full depth everything its own
+attack stands on, and finishes — the anchor. The adversarial audit is REVIEW's
+first movement, run attached before anything files: it picks the central claim
+of the iteration's product and hunts the break — the law — its independence
+carried by the two fresh passes upstream, not by a cold session of its own. None
+of these substitutes for another, none repeats another's work, and none earns a
+tier.
+
+ATTACK, CONVERGE, and RESOLVE carry one charge in three seats: do your best to
+solve the problem in full. The names differ so an operator can read the loop at
+a glance; the difference in the work is inheritance — ATTACK opens cold on the
+pose, CONVERGE inherits the assault and must verify every claim before standing
+on it, RESOLVE inherits both and anchors the finish — the filing pen is
+REVIEW's. None of the three is a janitor for the one before it.
+
+Because the loop never varies, an iteration's price is a constant of the design:
+five attached seats on one cached thread, one agent invocation each (sync mode
+is retired — its per-step sync invocations are replaced by the single SYNC seat,
+and the detached dispatches still interrupt the thread and re-write its cache
+prefix across the gaps), plus four detached line items priced individually
+against the posed attack. PLAN prices magnitudes, never shapes. The same
+constancy prices children: a crew child's `--max-cost` is a whole number of
+fully priced iterations plus wind-down and reserve — a crew that can die between
+ATTACK and CONVERGE wasted the attack.
+
+## The attack invariant
+
+Every crew node, root to leaf, attacks its problem every single iteration. The
+best managers do the job themselves: no node is just a manager, and the attack
+is where decomposition insight comes from — a manager who has not fought the
+problem this iteration is designing children from memory. The doctrine already
+holds this for door nodes — "door parents still solve their own door: ... the
+door's mathematics remains the parent's own primary work every iteration"
+(`helm/doctrine.md`, Doors and graves) — and the fixed loop holds it
+universally. ATTACK scales rather than omits: a heavy-MANAGE iteration attacks
+lightly, but a crew never ships an iteration with zero object-level contact —
+PLAN poses the iteration's attack sharply, never excuses one. The only exits are
+the finish path (COMMIT's gates over a done problem) and reserve mode, whose law
+is `RESERVE.md`'s, never a step file's.
+
+Proportionality is the same discipline read downstream, not its repeal: effort
+at ATTACK is always full; after it, VERIFICATION spend follows the product.
+CONVERGE and RESOLVE scale their verifying with what there is to verify, and
+REVIEW its judging with what there is to judge — a clean win is confirmed and
+closed, never re-derived and decorated — and padding is banned in both
+directions: neither a rubber stamp nor a re-derivation of what held. What
+proportionality frees, the attack charge spends: the budget a clean win releases
+goes into carrying the problem further, never into decoration. Proportionality
+trims prose, narrative, and derivation beyond the artifacts; it never trims
+coverage — every claim gets its verdict and every stated computation its re-run,
+exactly as pricing law trims the attack's scope, never the checks.
+
+## The cache rationale
+
+Every attached seat is fable-5 at xhigh, so the attached loop is one cached
+thread; every detached seat runs in a fresh session (fable-5 at xhigh on
+PREPARE; the attack trio at max — gpt-5.6-sol, opus-5, fable-5); no mid-thread
+model switch exists. Prompt caches are per-model, so a single non-fable attached
+seat anywhere in the loop would forfeit the whole thread prefix twice — the pin
+layout is the precondition for the thread caching at all, and a sailor can
+verify a whole loop against this one line. It is also the honest answer to why
+the finalizing seat is attached fable: REVIEW lives in the thread that already
+holds the plan, reading a prefix PLAN paid to write instead of re-ingesting the
+iteration cold. A model drop on an attached seat is a fail-and-retry-same-model
+event, never a re-seat. And the same fact read as law: with fixed pins, the
+expected model at every seat is always the fence pin, so the VOID gates have
+nothing to adjudicate — nothing legitimate deviates.
+
+## The crew
+
+Three models crew the tree, each pinned to its seats by the loop above. One
+assignment is chosen against a real argument, on purpose: the model that fought
+the problem is often the one that can state what it won — but the verifier must
+never be the mind that fought the problem, so the seat that verifies the attack
+is never the seat that made it.
+
+**The respect doctrine.** The pins assign seats; they do not rank crew members.
+Every crew member's step is taken seriously and used to the maximum: its product
+is read on the merits and engaged in full, whichever model produced it, and its
+seat is given the whole brief, the whole budget, and the whole benefit of the
+doubt that the seat was designed with. No crew member is a tool.
+
+## The scout contrast
+
+The scout's REVIEW is the contrast case to the crew's CONVERGE: CONVERGE
+re-litigates everything by design; the scout's REVIEW is a grading step, not a
+second prosecution. It grades EXPERIMENT's output on the merits — what the lead
+is worth to the parent — and never re-litigates the experiment by default; a
+re-run is warranted only when the graded output itself shows the experiment did
+not test what it claims.
+
+## See also
+
+[[nodes/node_types|node_types]] — the node-type charter: the roles, each role's
+step inventory with its pins, and the deployment and seeding rules.
+[[nodes/node_authoring|node_authoring]] — the node-authoring canon a
+commissioned NODE.md follows. The per-step pages under `wiki/nodes/` carry the
+deployable step fences and the pin lines this page's doctrine fixes.

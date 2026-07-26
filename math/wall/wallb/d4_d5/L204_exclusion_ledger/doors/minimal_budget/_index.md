@@ -1,0 +1,50 @@
+---
+name: wall/wallb/d4_d5/L204_exclusion_ledger/doors/minimal_budget
+desc: |
+  Open door: the minimal budget of a VALID relaxed MARF decrease
+  certificate at fixed window K. The ledger floor prices what an
+  escaping exceptional set must contain (positive, no uniform
+  floor); the Terras family realizes validity at eps_3(K). The
+  true minimum lies somewhere in (0, eps_3(K)] and is not claimed
+  anywhere in the corpus.
+tags: []
+sources: []
+status: open
+created: 2026-07-24T02:30:00Z
+updated: 2026-07-24T02:30:00Z
+---
+
+# wall/wallb/d4_d5/L204_exclusion_ledger/doors/minimal_budget
+
+[[wall/wallb/d4_d5/L204_exclusion_ledger/doors/_index|..]]
+
+***
+
+Open: a genuinely undecided quantity bracketed from both sides by
+this claim and its constructive companion.
+
+**The question.** Fix a window length K. Among all valid relaxed MARF
+decrease certificates -- R in the MARF class, delta > 0, threshold
+n0, validity demanded off an exceptional set E -- what is the minimal
+density of E?
+
+**The bracket.** From below, this claim's frontier clause: every
+escaping E has positive lower density, and direction-only escapes
+from depth T0 cost at least 2 * 2^-(K+T0) -- but the infimum over
+strategies is 0 (deep-tail schedules), never attained, so the ledger
+supplies no uniform positive floor; the floor for VALID certificates
+could a priori sit anywhere above 0. From above, the Terras
+certificate family
+([[wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]) is valid at
+budget eps_3(K) exactly. The minimum is therefore in (0, eps_3(K)],
+and nothing in the corpus decides where.
+
+**What opening it would take.** Either a construction: a valid
+certificate at budget strictly below eps_3(K) at some K (candidate
+direction: heavier-tailed exceptional classes than the o-count cut
+H_3(K), priced by the same squared-inequality validity test); or a
+lower-bound theorem: a proof that validity -- not merely escape --
+forces budget >= f(K) for some explicit positive f. The second
+direction must engage the validity structure itself (which classes a
+MARF can afford to keep), not the killer families alone: the ledger
+already shows family-containment pricing bottoms out at 0.

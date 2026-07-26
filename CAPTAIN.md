@@ -1,0 +1,28 @@
+# CAPTAIN
+
+The campaign's accomplishments ledger — what landed and who landed it,
+attributed by seat and model. The operator (the captain) maintains this file in
+the main worktree and never commits it; the sponsor commits it at campaign end.
+It feeds exactly one thing: between-campaign canon revision — seat pins and step
+doctrine are revised from these rows, never mid-run (`helm/orders.md`). No node
+reads this file; direction to running nodes travels by radio, the sole live
+channel. Its contents are operational record, never corpus content: nothing here
+may be cited by a claim, a proof, or any committed page. Pruned in place, never
+appended — the past is git's.
+
+## Breakthroughs and accomplishments
+
+Attributed rows land here as campaigns run — what landed, which seat and model
+delivered it, the task's shape, and its current standing (verified or recorded).
+The served model is the one that actually ran the seat, read from its recorded
+step row: a model drop books its work under the model that served it, never the
+pinned one, or the between-campaign prior is corrupted.
+
+| What                                                                                                                                                                                                                                                                  | Seat                                                          | Model                                                                  | Task shape                                                          | Standing                                                                                           |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Library expansion: 43 open-access acquisitions across 9 new shelves (65 PDFs total), every card hooked to named claims                                                                                                                                                | captain's workflow (pre-campaign refit)                       | claude-opus-5 fleet (11) + fable-5 (2, incl. verify)                   | parallel domain acquirers, then one full-catalog verification sweep | verified — 65/65 files content-checked, card-file bijection exact, one card defect found and fixed |
+| The 05-REVIEW fence forged: three-lens draft panel + synthesis, captain-finalized byte-exact                                                                                                                                                                          | captain's workflow (canon revision, sponsor-ratified)         | claude-fable-5 (4: three lenses + synthesis)                           | independent whole-fence drafts under one brief, adjudicated merge   | landed — extraction byte-exact, all gates green                                                    |
+| Model-drop enforcement hardened: approval-sync pin clobber (critical, 4 independent confirmations), containment matcher, mid-stream recovery masking — all fixed with regression tests; CLAUDE_CODE_EFFORT_LEVEL rides every effort invocation                        | captain's workflow (fractal tooling)                          | fable-5 + opus-5 hunters (4), fable-5 + opus-5 fix layer               | adversarial hunt with runnable repros, then verified fold           | verified — 1514 tests green, repros pass both directions                                           |
+| First live corpus weave under the ratified loop: g0 area 97/97 dependency rows linked, the ten-row adjudication, the weaving contract (`wiki/weaving.md`)                                                                                                             | connections crew root, iterations 1–2 (retired after reshape) | full crew roster (gpt-5.6-sol ATTACK, opus-5 CONVERGE, fable-5 thread) | fixed 8-step loop on a maintenance docket                           | landed and merged to mainline, all gates green                                                     |
+| Connections weave: six areas fully woven (g0 97/97+58 frames; g1+spine 62/62; g2 228/228 over 109 claims; wall 149/149 + 154 doors audited; models_computation 57/57; library 15 catalogs both-endpoint verified), honest not-woven ledgers throughout                | six stock-loop leaves (post-reshape)                          | claude-fable-5 at xhigh, all six                                       | ordinary loop, no-sync, per-area dockets, captain-merged            | landed and merged, ~$730 for the wave, all gates + dangling-check green                            |
+| Kernel tie-off: nine kernel packages landed incl. two full-statement triples (L212, L213) and L176/L347 surfaces; eight tier-gated recorded reasons; the dependency-check promotion (manifest depends rows, reflint disclosure gate with tests, anatomy law sentence) | kernel-recipe leaf                                            | claude-fable-5 at xhigh throughout                                     | PREPARE/PLAN/EXECUTE/AUDIT/COMMIT, no-sync, 11 iterations           | landed and merged at $384, lake build + axiom audit green                                          |

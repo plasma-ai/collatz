@@ -1,0 +1,42 @@
+---
+name: wall/wallb/d1/L193_kernel_replay_mu_census/doors/c2b_fence
+desc: |
+  Open door: C2'b — pair-claimed upstream, checked nowhere at
+  r >= 4. Its residue shift 3^(r-1) = 27 exits every exponent
+  range this census can enumerate, so the complete-in-range table
+  can neither support nor refute it. Any consumer of C2'b must
+  bring its own verification; this row's completeness is exactly
+  E <= 20.
+tags: []
+sources: []
+status: open
+created: 2026-07-24T02:20:00Z
+updated: 2026-07-24T02:20:00Z
+---
+
+# wall/wallb/d1/L193_kernel_replay_mu_census/doors/c2b_fence
+
+[[wall/wallb/d1/L193_kernel_replay_mu_census/doors/_index|..]]
+
+***
+
+The row's one honest gap. C2'a is proved upstream and rides through
+this census as checked bookkeeping — every enumerated chain satisfies
+rho == c 2^E (mod 3^r) because that is the margin identity read
+modulo 3^r. C2'b is a different animal: it is pair-claimed (a
+statement about paired classes under a residue shift of 3^(r-1)), and
+at r = 4 the shift is 27, so any exponent window in which the pairing
+could be observed lies beyond E = 20 — outside everything this row
+enumerates. The fence is stated loud because the census is complete
+in range and completeness invites over-reading: a reader who sees
+every cell verified may assume every adjacent claim inherited the
+verification. It did not.
+
+What would close this door: a proof of C2'b from the margin identity
+and the kernel structure (making it consumable bookkeeping like
+C2'a), or a census at r = 4 pushed to exponent ranges that realize
+the 27-shift pairing (a computation, but not a small one — the word
+space grows with E and the pairing needs both sides realized), or a
+refutation by a single well-chosen class pair. Nothing on this row
+moves in any of the three directions; the row exists to make sure
+nothing pretends to.

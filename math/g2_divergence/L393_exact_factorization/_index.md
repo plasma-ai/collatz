@@ -1,0 +1,200 @@
+---
+name: g2_divergence/L393_exact_factorization
+desc: |
+  L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
+  kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
+  tame, convergent run mass, divergent) is empty, with a
+  quantified dip cost; the V1 converse is a provability gap,
+  fenced over Z_2
+  and +1-exclusive at the deficit-ledger layer; kill(FD) reduces
+  to the two-band residual that owns kill(S). Proved (the
+  reduction clause conditional on a recorded weld); map: T /
+  Syracuse odd points.
+tags: []
+sources: []
+id: L393
+statement: |
+  Setting as in L325: T(x) = (3x+1)/2 for odd x, x/2 for even x;
+  odd points x_0, x_1, ... in Syracuse form; e_p = sum_{j<p} v_j,
+  R_p = 3^p/2^{e_p}, P_p = prod_{j<p}(1 + 1/(3 x_j)),
+  y_p = x_p/R_p; FLOOR := every divergent positive T-orbit has
+  sum_j 1/x_j < infinity (equivalently, by L325(c), finite P_inf /
+  y_inf / reciprocal-R sum / dyadic occupancy); an orbit is
+  COFINALLY TAME iff liminf_p R_p < infinity (equivalently: some W
+  has infinitely many W-tame times in the sense of L325(e)).
+  (a) EXACT FACTORIZATION: classify divergent orbits by
+  (R_p -> infinity vs liminf R_p < infinity) x
+  (sum 1/x_j < infinity vs = infinity). Then FLOOR <=> kill(DIV)
+  AND kill(FD), where kill(DIV) := the cell (cofinally tame,
+  divergent reciprocal sum) is empty -- the floor-program form of
+  the DIV face -- and kill(FD) := no divergent orbit has
+  R_p -> infinity with divergent reciprocal sum, a disjoint-scope
+  second factor. (b) THE FAKE-DIV CELL IS EMPTY: no divergent orbit
+  is cofinally tame with CONVERGENT reciprocal sum -- tame
+  cofinality forces the divergent-sum side; so on divergent orbits
+  cofinal tameness and divergent reciprocal sum are equivalent,
+  and the factorization is exact, not just sufficient. Quantified
+  dip cost: a W-tame time p with x_p >= 2^d has banked reciprocal
+  mass sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0). (c) V1 IS A
+  PROVABILITY GAP and +1-EXCLUSIVE: any counterexample to the
+  converse "kill(DIV) => FLOOR" is a divergent orbit, so that
+  converse can never be absolutely refuted short of refuting the
+  conjecture -- the relative (underivability) form is the strongest
+  possible statement; the word-level converse is FALSE over Z_2 --
+  Terras lifting integer-realizes every finite prefix of any
+  never-tame parity word by a full residue class mod 2^N (T-clock
+  depth N), nested over N with a 2-adic limit point, so no
+  word-level,
+  2-adically-stable, or finite-depth-3-adic argument can prove the
+  converse; the fence is DISJUNCTIVE: an instrument escapes it
+  exactly by consuming Archimedean seed-size input (as L346's
+  Proposition U does). The twin (3n-1) analogue of the gap closes
+  by ledger positivity: the phenomenon is +1-exclusive at the
+  deficit-ledger layer. (d) REDUCTION: kill(FD) reduces to exactly
+  the two-band residual that owns kill(S) -- every inhabitant of
+  the (R_p -> infinity, divergent-sum) cell carries its run mass on
+  residuals (I) corridor middle band and (II) far band up to a
+  summable remainder, and closing both bands at the 2^j/j^{2+eps}
+  count shape yields FLOOR via L343's single-residual reduction
+  plus L330's run-mass identity -- no new residual; tameness-
+  consuming routes are vacuous on the kill(FD) cell. Dependency
+  cone, explicit: L330 + L343 + L341 (filed;
+  [[g2_divergence/div/L341_spray_window_census/_index|L341]]) and the
+  registry L357 weld (recorded standing, not refiled in this
+  corpus) --
+  if the weld falls, the reduction (d) falls; (a)-(c) stand
+  regardless.
+status: proved
+tier: 0
+depends_on:
+  - L325
+  - L330
+  - L343
+  - L346
+created: 2026-07-24T11:54:19Z
+updated: 2026-07-24T11:55:08Z
+---
+
+# g2_divergence/L393_exact_factorization
+
+[[g2_divergence/_index|..]]
+
+[[g2_divergence/L393_exact_factorization/_proof|_proof]]: The exact
+factorization FLOOR <=> kill(DIV) AND kill(FD) from the R_p dichotomy, the
+fake-DIV cell emptied by the tame-value bound of the equivalence package (with
+the quantified dip cost, one line from the L325(c) constants), and the Z_2
+realizability fence behind the V1 provability gap. The reduction clause (d) is a
+recorded composition; its cone is stated, not re-derived.
+
+[[g2_divergence/L393_exact_factorization/doors/_index|doors/]]: The single door
+of the factorization claim: the two-band residual clause (d) reduces kill(FD)
+to, with the O0-O4 obstruction inventory for whoever attacks it.
+
+[[g2_divergence/L393_exact_factorization/evidence/_index|evidence/]]: Machine
+evidence for L393: the ledger transfer and tame-value bound behind the fake-DIV
+emptiness (exact, on reference orbits), the dip-cost chain P_p >= 2^{d-W}/x_0 at
+every scanned tame index, and the Terras-lifting realizability fence -- the
+all-odd never-tame word realized by genuine integer orbits through nested
+residue classes to 2-adic depth 200. Exit 0 = green.
+
+***
+
+**Significance.** This claim is the DIV face's bookkeeping theorem:
+it factors the reciprocal-sum floor EXACTLY into the two kills the
+face's program attacks, and it answers the direction question (V1)
+that hung over the program -- whether kill(DIV) needs the floor at
+all. The factorization (a) says the floor program is not one
+monolith but two disjoint-scope cells indexed by the R_p dichotomy;
+the emptiness (b) says the decomposition has no slack -- a cofinally
+tame divergent orbit cannot hide behind convergent run mass, because
+every deep tame return burns reciprocal mass linearly in the dip
+scale (the L325(c) constants make this one line). Clause (c) is the
+face's honesty theorem: the converse direction is a PROVABILITY gap
+-- it can never be refuted short of refuting the conjecture, and no
+word-level or 2-adically-stable instrument can close it, because
+Terras lifting realizes every never-tame word prefix by full residue
+classes; an instrument escapes the fence only by consuming
+Archimedean seed size, which is exactly what
+[[g2_divergence/z/L346_balanced_word_kill/_index|L346]]'s
+Proposition U does (the one banked instrument every hypothetical
+fake-DIV witness must be screened against). Clause (d) routes the
+remaining half onto terrain already under attack: kill(FD)'s run
+mass rides the same two bands the (S)-leg composite
+[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]
+finances, so one two-band closure pays both faces of the floor.
+
+**How to verify.** [_proof.md](_proof.md) derives (a) and (b) in full
+from the filed equivalence package
+([[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)/(e))
+and proves (c)'s realizability fence self-contained (the Terras
+lifting argument); (d) is recorded as a composition with its
+dependency cone stated -- the run-mass identity of
+[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], the
+single-residual reduction of
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], and the
+filed census backbone
+[[g2_divergence/div/L341_spray_window_census/_index|L341]] -- its
+unfiled inputs named, and nothing here
+re-deriving the band decomposition. `evidence/main.py` verifies the
+never-tame greedy word's integer realizability by nested residue
+classes on genuine orbits (the machine-verified core of (c)), the
+dip-cost inequality against exhaustively scanned tame times of
+reference orbits, and the (b)-emptiness mechanism (tame values
+bounded by x_0 2^W P_inf) numerically on orbit prefixes.
+
+**Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
+L393 as the DIV face's bookkeeping theorem: the reciprocal-sum floor
+factored exactly into the two kills the face's program attacks, with
+the direction question answered]].
+
+**Current standing.** Recorded by its author in this corpus; tier 0
+until an independent fresh-context adversarial verification
+re-earns the scrutiny grade. Clause (d)'s standing is
+conditional and stated so: its cone includes the corridor weld and
+window-count rows ([[g2_divergence/div/L341_spray_window_census/_index|L341]],
+filed; registry id L357 -- plain text, not yet refiled here); the
+factorization, emptiness, and fence stand on
+filed claims alone. Two reading caveats are part of the claim's
+citable form and are folded into (c)'s wording: the Z_2 fence is
+DISJUNCTIVE (cite it as "word-level closure is impossible; escape
+requires Archimedean input", never as a bare "Archimedean input
+mandatory" -- Proposition U shows the escape route is real), and
+"+1-exclusive" is a deficit-ledger-layer statement (the twin's gap
+closes at that layer by ledger positivity; other layers of the twin
+comparison are not claimed). No integer divergent orbit is asserted
+anywhere: every witness object behind (c) is a profile or a
+residue-class family, and the fence itself is what blocks promoting
+them to integers.
+
+**What this claim does NOT assert.** It does not close either kill: both cells
+of the factorization remain open problems. It does not assert the two-band
+closure (that is [[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]'s
+target), only the reduction TO it. The obstruction inventory for attacking
+kill(FD) lives on the
+[[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
+door.
+
+## Roadmap
+
+- [ ] Clause (d) rides the L357 weld's recorded standing: the weld
+  is not refiled in this corpus
+  ([[g2_divergence/div/L341_spray_window_census/_index|L341]] is filed) -- if
+  the weld falls, (d) falls; (a)-(c) stand regardless.
+- [ ]
+  [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
+  -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
+  obstruction inventory.
+- [ ] Tier 0: the independent fresh-context adversarial
+  verification that re-earns the scrutiny grade has not run.
+
+**Next:**
+
+1. two_band_residual -- the same bands L416 finances for kill(S);
+   one closure pays both cells of the floor, screened first
+   against the Proposition-U law.
+2. Refile the L357 weld so the (d) cone stands entirely on in-tree
+   claims ([[g2_divergence/div/L341_spray_window_census/_index|L341]] is
+   already filed) rather than recorded standing.
+3. Adversarial verification of (a)-(c) -- the factorization is the
+   face's bookkeeping theorem and L416 already composes against
+   it.

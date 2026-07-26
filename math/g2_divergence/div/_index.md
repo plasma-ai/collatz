@@ -1,0 +1,164 @@
+---
+name: g2_divergence/div
+desc: |
+  The DIV-close lane: crash tables and basin absorption, the
+  reciprocal-sum floor program, and the kernel run-count law -- the
+  direct attack on emptying the divergent set.
+tags: []
+sources: []
+created: 2026-07-23T22:20:00Z
+updated: 2026-07-24T17:21:22Z
+---
+
+# g2_divergence/div
+
+[[g2_divergence/_index|..]]
+
+[[g2_divergence/div/L169_index_fixed_record_identity/_index|L169_index_fixed_record_identity/]]:
+L169 (index-fixed record identity): for the odd-step map with q = p an odd prime
+(3x+1, 3n-1: p = 3; 5x+1: p = 5), the record R_{k,j} = (q n_k + d) mod p^j is a
+function of ONLY the last j-1 letters before k, via an explicit window sum, and
+obeys the O(1) cocycle recursion R_{k+1} = d + q 2^{-a_k} R_k mod p^j with seed
+dependence dying after j steps. Ten-line modular induction; proved; p-generic
+across all three drivers.
+
+[[g2_divergence/div/L170_size_forced_concentration/_index|L170_size_forced_concentration/]]:
+L170 (size-forced concentration): in the L169 record frame, if 0 < q
+n_k + d < p^j the depth-j record IS the integer q n_k + d; on any window with
+values <= B and p^j > qB + d the empirical record law sits on <= B+1 of the
+p^{j-1} accessible atoms, forcing TV distance from Haar >= 1 - (B+1)/p^{j-1};
+wedge corollary with explicit constants for geometrically-bounded windows.
+Proved; deliberately p-generic and sign-blind (transports verbatim to
+5x+1 / Z_5).
+
+[[g2_divergence/div/L271_taut_crash_absorption/_index|L271_taut_crash_absorption/]]:
+L271 (taut-crash absorption / depth-uniform slack floor): exact crash tables --
+odd n with v2(3n+c) = D form one class mod 2^{D+1}, crash images the AP
+kappa_D + 6Z with kappa_D literally in {1,5}, anti-aligned across signs;
+absorption at c = +1 under a certified basin bound V (2^32 and 2^40
+machine-certified); contrapositive slack floor 3n+1 > V*2^D on basin-avoiding
+orbits; absorption FALSE at c = -1 for every V >= 5 (witness 7 -> 5), V_- = 3
+maximal. Proved; map: T_c.
+
+[[g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278_welded_lp_feasibility_verdict/]]:
+L278 (E5 verdict on the welded divergence LP family, terminal): all 28
+registered c=+1 occupation LPs over renewal blocks are FEASIBLE with
+exact-rational ghost certificates; the surviving ghost is the constant-itinerary
+(1,2,0) spiral, priced by nothing beyond cell-existence floors and the
+elementary V-floor; the twin (5,7) control passed row-by-row before any c=+1
+read. Death of the family, recorded plainly, with the successor doors named.
+Proved (certificate-checked).
+
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325_divclose_equivalence_package/]]:
+L325 (DIV-CLOSE setup and the equivalence package): divergence basics (unbounded
+iff x_k -> inf; distinct values), the mod-3 lemma (at most one odd point of a
+positive orbit -- necessarily the first -- divisible by 3), the five-way
+equivalence for the reciprocal-sum floor with exact two-sided constants, and the
+self-contained DIV-CLOSE form (floor => finitely many W-tame times, every W).
+The setup claim of the reciprocal-sum floor program. Proved; map: T / Syracuse
+odd points.
+
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326_mod3_sieved_packing_cap/]]:
+L326 (the mod-3 sieved packing cap): on distinct-value positive orbits ln
+P_k <= ln(10/9) + 1/3 + (1/9) ln(3k-2) -- the known log growth rate cut by 1/3
+via the mod-3 lemma. Corollaries: y_p = O(p^{1/9}), banking rate <= (2/5) ln,
+corridor exponent 8/9, ninth-power peak law M >= 34.7 r^9 - 5 (window form),
+doubling price O* >= 6247 on >= 41 windows (vs unsieved 1266), and the separate
+cap: 1266 orbit-realizable values >= 41 reach dividend at most 1.687 < 2.
+Proved; map: T / Syracuse odd points.
+
+[[g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327_occupancy_criterion_capacity/]]:
+L327 (occupancy criterion + capacity + the exact residual): the DIV floor IS the
+statement "no divergent orbit has non-summable dyadic occupancy sum
+V_j/2^j = inf"; any summable-density occupancy bound closes the floor on its
+orbit; capacity V_j <= 2^j/3 + 3 always; and STRUCTURAL LOCALIZATION --
+packing/sieve arguments of ANY modulus cap density at a constant and can NEVER
+reach summability, so the closer must couple occupancy across scales. Proved;
+map: T / Syracuse odd points.
+
+[[g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329_inblock_dwell_rigidity/]]:
+L329 (in-block dwell rigidity): inside a dyadic block the letter of every
+internal odd step is forced by position (exact dichotomy at b_j), internal words
+avoid 11 and 222, and the Terras bijection pins same-word entries mod
+2^{E_min(L)} -- yielding the run-count law R_j(L) <= W(L-1) max(1,
+2^{j+1-E_min(L)}), per-block long-dwell suppression uniform in j, the hover
+count cap H_j < 6 2^{(7/25)(j+1)}, and the loud fence: no dwell cap exists at
+word level. Proved; map: T / Syracuse odd points.
+
+[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330_entry_crossing_run_ledger/]]:
+L330 (entry/crossing ledger + run reformulation): the run-mass identity makes
+the DIV floor EQUIVALENT to run-mass convergence sum_runs dwell 2^{-j}; up-entry
+lemma (entry from below forces v = 1, bottom-band landing, supply half a block);
+crossing calculus (ascents never skip); mod-3 landing parity (half of all
+landing/drop pairs impossible); conditional hover kill (any dwell cap 2^{beta
+j}, beta < 18/25, closes the hover channel). Proved; map: T / Syracuse odd
+points.
+
+[[g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335_circle_pinning_run_count_law/]]:
+L335 (circle pinning + the subadditive run-count law): the region-forced
+continuation map on a dyadic block glues to an injective orientation-preserving
+circle map with unique seam preimage gamma_j, so itinerary complexity is
+Sturmian-linear p_j(m) <= m + 1; hence the subadditive run-count law
+2^{j-E_min(L)} + L (beats L329(c) for L >= 6), hover counts linear in j,
+suppression sharpened to ~2^{-3L/2}, and the hover-kill criterion widened to any
+beta < 1. Proved; map: T / Syracuse odd points.
+
+[[g2_divergence/div/L338_two_sided_cylinder_calculus/_index|L338_two_sided_cylinder_calculus/]]:
+L338 (two-sided cylinder calculus at critical scale): Theorem F least-realizer
+bound for the Terras map (2^{5^s oddCount} <= (x+1)^{M s}, M
+s = (8^{s+1}-5^{s+1})/3); the corrected unique-rep hover threshold
+L**(j) ~ log_3(2) j via the in-run return-gap pin 2^{E+1} > 3^{L-1}, sharpening
+L335's run-count law by E_dyn substitution (strict at L in {8,10} and all
+L >= 12); Lemma R: 8(m+1)3^m <= 2^j forces dwell >= m+1 in B_j, so max
+dwell >= ~0.63 j. Proved; maps: Terras / Syracuse odd points.
+
+[[g2_divergence/div/L341_spray_window_census/_index|L341_spray_window_census/]]: L341 (the (S)-spray window-census theorems): first-return
+excursion windows below B_j are pinned (2^{E+1} > 3^g), word-rigid
+(same word => exits congruent mod 2^E, per-word count
+<= 2^max(j-E,0) + 1), and censused (Theorem T3); cheap windows
+have E confined to three values; the mid band closes at the
+summable cap shape (T3a); dip dichotomy (Lemma F) and assembly
+(R3, conditional reading flagged) complete the census. Adopted
+row of record; census core re-verified in-tree. Map: T.
+
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343_dwell_cap_theorem/]]:
+L343 (dwell-cap theorem + (H) closure): dwell_j(x) <= 2 L*(j) - 1 for every odd
+x in B_j, or the run is eventually periodic -- by suffix composition against the
+run-count law. On distinct-values orbits: per-run dwell O(j), hover
+ledger <= L*(j)^2, the hover-kill criterion fires (K1 < 15, K2 < 9), the (H)
+residual of the DIV face closes, spray (S) the sole remaining residual. Plus the
+sign-blindness mechanism kill for spectral dwell certificates. Proved; map:
+T / Syracuse odd points.
+
+[[g2_divergence/div/L348_run_count_law_kernel/_index|L348_run_count_law_kernel/]]: L348 (run-count law, kernel form): on every window [P, 2P) with
+P >= 4, the dwell >= L stratum of odd Syracuse points is covered
+by <= L(floor(2P/3^{L-1}) + 1) points, with exactly-linear cap
+<= L once 3^{L-1} > 2P (dyadic threshold ~0.6309 j, suppression
+ratio 3). The itinerary complexity bound p(m) <= m+1 is proved by
+a discrete Sturmian argument in integers only -- eliminating the
+circle-pinning machinery L335(b) from the law. Proved; map:
+Syracuse odd points.
+
+[[g2_divergence/div/L413_twin_dwell_cap/_index|L413_twin_dwell_cap/]]: L413 (the
+twin dwell cap at full L343 strength): for the 3n-1 map, dwell-_j(x) <= 2
+L*(j) - 1 for every odd x in B_j and every j >= 2, or the run is eventually
+periodic (inhabited {5, 7} at j = 2) -- the SAME constant as the plus map. The
+refuted injectivity transposition is replaced by the chain-avoidance lemma: the
+backward chain of the twin cut avoids the width-1/4 fold window through law
+depth (exact integers to j = 4499, all j >= 95 via L328). Proved; map: 3n-1 twin
+of T.
+
+***
+
+The div family carries the direct DIV-close program: exact crash tables with
+certified basin absorption (and its falsified negative mirror), the
+reciprocal-sum floor ladder, and the run-count laws that price what a divergent
+orbit must spend. The program's frontier: the hover residual is closed on
+distinct-values orbits by the dwell-cap theorem
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (per-run dwell <= 2
+L*(j) - 1, firing
+[[g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]'s hover-kill
+criterion), leaving the spray count -- log-weighted entry-count convergence --
+as the floor program's sole surviving obstruction, attacked live at the
+[[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning]]
+door.

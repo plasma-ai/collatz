@@ -1,0 +1,290 @@
+---
+name: nodes/steward/steward__profiles
+desc: |
+  The steward template's slot law and profile fill sheets: the four
+  slots, the deploy-fill-verify mechanics binding the commissioner,
+  verbatim fills for PREPARE_PROFILE, AUDIT_FOCUS, and GATES across
+  the four profiles (verify, kernel, compute, general), and the
+  authoring contract for the one per-commission slot, EXECUTE_CHARGE.
+tags: []
+sources: []
+created: 2026-07-25T01:15:33Z
+updated: 2026-07-25T01:15:33Z
+---
+
+# nodes/steward/steward__profiles
+
+Slot mechanics, binding on the commissioner:
+
+- Deploy the five fences byte-exact as `$NODE_DIR/steps/00-PREPARE.md` through
+  `04-COMMIT.md`.
+- Every slot token stands alone on its own flush-left line. Replace exactly that
+  line with the fill text -- verbatim from the sheets below for
+  `PREPARE_PROFILE`, `AUDIT_FOCUS`, and `GATES`; authored fresh per the contract
+  below for `EXECUTE_CHARGE`. Fills are flush-left; the blank lines above and
+  below the token line stay; nothing is re-indented.
+- No fill contains double braces or fenced code blocks (inline code only), so
+  wiki-fence extraction and the brace grep stay sound.
+- Verify the seed before `fractal node start`:
+  `grep -rn '{''{' "$NODE_DIR/steps/"` prints nothing -- any hit is a seed
+  defect; exactly five step files, one `## ` title each; `detached: true` in
+  `03-AUDIT.md` frontmatter only; `requires_approval: false` / `agent: claude` /
+  `model: claude-fable-5` / `effort: xhigh` in all five. The node re-runs the
+  brace grep at every PREPARE -- defense in depth, never a substitute for this
+  check.
+
+## {{PREPARE_PROFILE}}
+
+### verify
+
+```
+You are commissioned in isolation, and this step is its guard, never an
+integration: NEVER merge upstream -- not the parent, not the mainline, not
+a sibling, whatever arrived while you slept -- the frozen artifact is the
+world you judge, and staying blind to everything since the freeze is what
+your verdict is worth. Confirm the blind holds, each check read from
+command output:
+
+- Worktree committed-clean (`git status`) -- no `MERGE_HEAD`, no conflict
+  markers, no edits you did not make -- and no merge commit on your branch
+  (`git log --merges "${CURRENT_BRANCH%.*}"..HEAD` prints nothing).
+- Base unmoved: on the first iteration record
+  `git merge-base HEAD "${CURRENT_BRANCH%.*}"` in `$MEMORY_DIR`; every
+  later iteration re-run it and compare the literal hashes -- a moved base
+  is upstream integrated, drift.
+- Seed pins intact: the frozen artifact's pinned commit still resolves
+  (`git cat-file -e <commit>`), and the artifact is read from committed
+  bytes (`git archive <commit>`), never from any working tree.
+- Subscription table EMPTY -- unsubscribe anything auto-wired and record
+  the check; a subscription that has already consumed messages is
+  contamination, not repair material.
+
+Your inbox stays sealed until your verdict is filed: do not open, reply to,
+or act on inbox messages -- log arrivals by UUID in the notes for the
+report's independence section; the sole exception is a KILL/STOP directive
+from your commissioning parent. Any failed check is an ISOLATION BREACH --
+a fail-loud stop, never a repair job: park it at the top of the notes as
+PLAN's only business, radio your commissioning parent now (a send is
+outbound and breaches nothing), and pose no verification work over it -- a
+verdict earned on contaminated ground is void before it is written, and
+reset versus replacement is the commissioner's call, never yours.
+```
+
+### kernel
+
+```
+Process your radio inbox first: list what arrived
+(`fractal radio messages`), read what matters (`fractal radio read <uuid>`),
+reply only where a sender is blocked on you, and carry every directive that
+bears on planning into the notes below.
+
+Then resync the shared `lean/` project -- your target moves upstream while
+you work. Record the pre-merge hash (`git rev-parse HEAD` -- shell state
+does not persist; carry the literal hash), derive the parent
+(`PARENT_BRANCH="${CURRENT_BRANCH%.*}"`), and merge
+(`git merge --no-edit "$PARENT_BRANCH"`), preferring the parent for
+upstream updates and this node for work in progress; commit the resolution
+with `git commit --no-edit`. A `math/lemmas.md` conflict takes the upstream
+side and regenerates (`tools ledger`), never a hand-merge -- your own
+claims' rows return at the regeneration. A substantive conflict the rules
+do not settle is not yours to guess: `git merge --abort`, tree left
+committed-clean, paths and both sides' intent parked in the notes as PLAN's
+first order of business. Read the result, never the exit code
+(`git status`, `git log -1`) -- "Already up to date" is the normal steady
+state, anomalous only when `git log $CURRENT_BRANCH..$PARENT_BRANCH` is
+nonempty. When the merge moved `lean/`
+(`git diff --stat <hash>..HEAD -- lean/` nonempty), sanity-check the shared
+project now: `lake exe cache get`, then `lake build`, the printed tail read
+-- `lake build` exits 0 over a literal `sorry`, so the exit code warrants
+nothing. A broken upstream build is the iteration's first order of
+business, parked at the top of the notes: never formalize on a base that
+does not compile.
+```
+
+### compute
+
+```
+Process your radio inbox first: list what arrived
+(`fractal radio messages`), read what matters (`fractal radio read <uuid>`),
+reply only where a sender is blocked on you, and carry every directive that
+bears on planning into the notes below.
+
+Your brief froze at dispatch -- no merge, no resync: upstream movement
+reaches you only through NODE.md, which you re-read every step. Confirm
+every input the Instructions name is present at its named path and
+unchanged -- read the artifact itself (row counts, headers, the pinned
+commit resolving via `git cat-file -e <commit>` where one is named), never
+a recollection of it -- and confirm the worktree is committed-clean
+(`git status`). Present and unchanged: note exactly that and move on. A
+missing, moved, or altered input is a fail-loud stop: park it at the top of
+the notes as PLAN's only business, radio your parent now, and pose no
+computation over inputs the brief does not warrant.
+```
+
+### general
+
+```
+Process your radio inbox first: list what arrived
+(`fractal radio messages`), read what matters (`fractal radio read <uuid>`),
+reply only where a sender is blocked on you, and carry every directive that
+bears on planning into the notes below.
+
+Then merge the mainline -- this node tracks the living corpus. Record the
+pre-merge hash (`git rev-parse HEAD` -- shell state does not persist; carry
+the literal hash), derive the parent
+(`PARENT_BRANCH="${CURRENT_BRANCH%.*}"`), and merge
+(`git merge --no-edit "$PARENT_BRANCH"`), preferring the parent for
+upstream updates and this node for work in progress; commit the resolution
+with `git commit --no-edit`. A `math/lemmas.md` conflict takes the upstream
+side and regenerates (`tools ledger`), never a hand-merge -- your own
+claims' rows return at the regeneration. A substantive conflict the rules
+do not settle is not yours to guess: `git merge --abort`, tree left
+committed-clean, paths and both sides' intent parked in the notes as PLAN's
+first order of business and raised to your parent by radio with the paths
+named. Read the result, never the exit code (`git status`, `git log -1`) --
+"Already up to date" is the normal steady state, anomalous only when
+`git log $CURRENT_BRANCH..$PARENT_BRANCH` is nonempty. Then read what
+arrived (`git log --oneline <hash>..HEAD`, `git diff --stat <hash>..HEAD`)
+and note the mission-relevant deltas -- ledger rows added or moved, doors
+walled or reopened, pages the mission consumes changed -- for PLAN.
+```
+
+## {{EXECUTE_CHARGE}} -- authoring contract (no verbatim fill exists)
+
+The commissioner authors this slot fresh per commission, to fence quality:
+second person, "--" dashes, a bold lead-in naming the work statement, one to
+three flush-left paragraphs of roughly 8-20 lines, timeless, inline code only --
+no fenced code blocks, no double braces, in-repo paths only, no step-selection
+or loop language, no model comparisons. It states, in order:
+
+1. **The work statement, step-scoped** -- what one EXECUTE pass does with the
+   plan's posed target: the mission verb and its object. The docket and
+   completion requirements are NODE.md's; the charge is the seat's, and a charge
+   that restates them is defective.
+2. **The write surface, exact** -- the tracked paths this steward writes, closed
+   with the sentence that everything else is out of jurisdiction. Profile
+   non-negotiables: verify -- report and harness under the node's own seed only,
+   never `math/`, `wiki/`, or `helm/`, findings routed by radio; kernel --
+   `lean/` plus the touched claim pages' `lean:` pins and rows the formalization
+   warrants, formalize-only, never Lean-native proof search; compute -- the
+   harness lands as a runnable leg under the claim's `evidence/` with rerun
+   instructions and exact-arithmetic discipline stated (a scratch-only harness
+   voids the recomputation leg); general -- the corpus homes the docket names,
+   every write into `math/` bound by `wiki/anatomy.md`.
+3. **The artifact discipline specifics** -- the shape of a delivered product
+   (which report, leg, declaration, or page carries the result, and what
+   claim-complete means for this mission), plus what `RECORD.md` must point at
+   for the cold AUDIT to find the central product.
+4. **The done shape** -- what a delivered iteration leaves on disk that AUDIT
+   can attack and COMMIT can check against the Completion Requirements.
+
+It never restates loop law (stamps, scratch discipline, bounded searches, and
+tier language ride the generic fences and NODE.md), never grants or promises
+tiers, and never cites other-world paths.
+
+## {{AUDIT_FOCUS}}
+
+### verify
+
+```
+The central product is the verdict-bearing report on this node's own seed
+pages. Check it against the report contract in `wiki/nodes/verify.md`,
+clause by clause, (a) through (e) per claim -- the restatement, the
+checklist verdicts item by item, the weakest steps re-derived, the
+strongest attack exhibited rather than asserted, the dependency check
+evaluated against the live `math/lemmas.md` -- a report missing any part is
+void, and void is a finding; verdict words spelled in full,
+refutation-failed versus refuted-as-stated, never an abbreviation. Then
+re-run the verdict's load-bearing evidence yourself: the attack or
+reproduction leg the verdict rides, executed fresh from the preserved
+harness at its stated rerun command. Hunt the two report-killers: an attack
+the report claims but cannot exhibit, and a leg that passes whether or not
+the claim holds -- for each leg, name the input that would make it fail.
+You audit the report; you never re-litigate the claim from scratch.
+```
+
+### kernel
+
+```
+The central product is the iteration's Lean surface -- the declaration(s)
+the record and the diff put at the center. Run the statement-fidelity read:
+the claim's prose `statement:` (map convention and all) beside the Lean
+declaration, hunting the rendering gap -- a quantifier weakened, a
+hypothesis quietly strengthened, a convention silently swapped, a fragment
+standing in for the whole statement (fragment coverage is a partial kernel
+warrant, disclosed as one, never read as whole-statement fidelity). Then
+run the kernel's judgment fresh: a full `lake build` from `lean/`, then
+`lake exe audit --check`, the PRINTED output read, never the exit codes --
+`lake build` exits 0 over a literal `sorry`, and only the audit printout
+warrants hygiene (axioms within propext / Classical.choice / Quot.sound; no
+sorry; no native_decide). A green `--check` is what makes the committed
+`lean/Manifest.json` row citable: read the declaration's row only then, its
+`depends` reconciled against the claim page's `depends_on`. A declaration
+that faithfully proves less than the prose sells is the defect to name,
+whatever the audit prints.
+```
+
+### compute
+
+```
+The central product is the iteration's central computation. Re-run it from
+its artifact -- the evidence leg or recorded harness, at the exact re-run
+command the record states -- and read the printed counts, bounds, and
+certificates against what the record and any staged page text claim,
+exactly: exact arithmetic, no tolerance the claim does not state, a bounded
+or `--quick` mode only where the recorded claim is itself scoped to it.
+Confirm the harness landed as a runnable leg under the claim's `evidence/`
+with rerun instructions -- a harness that exists only in scratch voids the
+recomputation leg and is a finding. Hunt decoration: a leg that passes
+whether or not the claim holds checks nothing -- name the input that would
+make it fail. A mismatch at any digit, or a stated coverage exceeding what
+actually ran, is the defect to name.
+```
+
+### general
+
+```
+The central product is the central claim of the iteration's corpus product
+-- the statement other work will lean on, taken from the tracked diff and
+the record, never a peripheral aside. Hunt the break refutation-first: the
+gap in the argument, the unjustified step, the computation that does not
+reproduce, the label that overstates its evidence -- a "proved" that is a
+sketch, a tier asserted without its ledger row, a door status its prose
+does not warrant, a consequence sentence ("hence X") stronger than its
+display -- every label checked against `wiki/anatomy.md`'s vocabulary.
+Re-run ONE cited computation fresh; an argued claim gets its most
+load-bearing step re-derived from the stated rule instead. The page is the
+claim: audit what it says, never what the record says it meant.
+```
+
+## {{GATES}}
+
+### kernel
+
+```
+Run, in order, each read from its own fresh printed output: a full
+`lake build` from `lean/`, its tail read -- the exit code warrants nothing,
+`lake build` exits 0 over a literal `sorry`; when declarations moved,
+`lake exe audit --emit` next (it needs that full build) and the freshly
+emitted `lean/Manifest.json` goes into this commit, never a stale one;
+`lake exe audit --check` green, every iteration, moved declarations or not;
+`tools ledger --check` clean (regenerate with `tools ledger` first when
+claim frontmatter moved); `tools reflint` clean; and, when the iteration
+touched `math/` pages, `wiki update --path=math` then
+`wiki lint --path=math` clean. Fix what you introduced and re-run to green;
+a break you did not introduce is a parked finding for the outbox line,
+never absorbed silently.
+```
+
+### verify / compute / general (one shared fill, copied verbatim for any of the three)
+
+```
+Run, in order, each read from its own fresh printed output:
+`wiki update --path=math` then `wiki lint --path=math` clean;
+`tools reflint` clean; `tools ledger --check` clean (regenerate with
+`tools ledger` first when claim frontmatter moved); and every `evidence/`
+leg this iteration touched re-run green now -- each `main.py` fresh, its
+printed checks read, never a remembered green. Fix what you introduced and
+re-run to green; a break you did not introduce is a parked finding for the
+outbox line, never absorbed silently.
+```

@@ -1,0 +1,38 @@
+{
+ "3+1": {
+  "neg_rho": 0,
+  "lo_max": 1,
+  "lo_hist": {
+   "0": 453136,
+   "1": 30
+  },
+  "lo1_witness": [
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "n_pieces": 0
+ },
+ "5+1": {
+  "neg_rho": 0,
+  "lo_max": 2,
+  "lo_hist": {
+   "0": 2836,
+   "1": 33,
+   "2": 1
+  },
+  "n_pieces": 0
+ },
+ "3-1": {
+  "n_pieces": 1755,
+  "lo_max": 0,
+  "first_witness": [
+   3,
+   2,
+   9
+  ],
+  "piece_semantics_bad": []
+ }
+}

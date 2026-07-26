@@ -1,0 +1,176 @@
+---
+name: g2_divergence/b2/L32_class_a_statistics
+desc: |
+  L32 (class-A statistics): the class A of abstract (2,3) parity
+  systems -- Ax1 integer-like counting, Ax2 two-branch geometry, Ax3
+  itinerary equidistribution with N^(1/2) slack -- and, derived from
+  the axioms alone, Terras-type density-1 finite stopping time at
+  rate exp(-k/200) and Korec-type almost-everywhere dip below
+  s^0.97. Proved; map: abstract (shortcut normalization).
+tags: []
+sources:
+  - https://arxiv.org/pdf/math/0309224
+id: L32
+statement: |
+  A (2,3) parity system is a tuple S = (X, T, s, pi) -- X a countably
+  infinite set, T : X -> X, s : X -> Z_{>=1}, pi : X -> {0,1} --
+  together with constants C0, C1, C2 >= 1 such that, writing
+  count(N) := #{x in X : s(x) <= N}, V_k(x) := (pi(x), pi(Tx), ...,
+  pi(T^{k-1}x)) in {0,1}^k, and count(w, N) := #{x : s(x) <= N,
+  V_k(x) = w}: (Ax1) |count(N) - N| <= C0 N^(1/2) for all N >= 1;
+  (Ax2) |s(Tx) - s(x)/2| <= C1 when pi(x) = 0, and
+  |s(Tx) - 3 s(x)/2| <= C1 when pi(x) = 1; (Ax3) for all N >= 4, all
+  1 <= k <= (1/2) log2(N), and every w in {0,1}^k,
+  |count(w, N) - N 2^(-k)| <= C2 N^(1/2). Class A is the class of
+  (2,3) parity systems. Let S be any member. Define
+  sigma(x) := min{k >= 1 : s(T^k x) < s(x)} (min of the empty set =
+  infinity), and upper density dbar along the size filtration
+  {s <= N}. Then, from Ax1-Ax3 alone: (i) (Terras-type) for every
+  fixed k >= 1, dbar({x : sigma(x) > k}) <= exp(-k/200);
+  consequently {x : sigma(x) < infinity} has natural density 1.
+  (ii) (Korec-type) with theta = 0.97, the set E := {x : s(T^k x) >=
+  s(x)^theta for all k >= 1} has natural density 0. [map: abstract
+  class-A systems in shortcut normalization, modeled on
+  T(n) = n/2 (n even), (3n+1)/2 (n odd); nothing here asserts
+  anything about the charter map C]
+status: proved
+tier: 1
+depends_on: []
+created: 2026-07-23T20:10:00Z
+updated: 2026-07-23T20:37:26Z
+---
+
+# g2_divergence/b2/L32_class_a_statistics
+
+[[g2_divergence/b2/_index|..]]
+
+[[g2_divergence/b2/L32_class_a_statistics/_proof|_proof]]: Proof of L32 (class-A
+statistics): three non-rational inputs (3^200 < 2^317, e > 2, e^4 < 64), an
+elementary exponential-moment bound on heavy itinerary words, iterated branch
+geometry, and two counting passes -- fixed depth for the Terras-type rate
+exp(-k/200), depth k* ~ 0.35 log2 N for the Korec-type dip below s^0.97, with
+explicit thresholds N1 = 2^73 and N2(C1).
+
+[[g2_divergence/b2/L32_class_a_statistics/doors/_index|doors/]]: Doors of L32:
+the walled C2-slack allocation attack (spend Ax3's full N^(1/2) budget on heavy
+words -- dies against the fixed-depth counting and Ax3's own depth restriction)
+and the dormant sharper-constants program (rate toward D(11/20 || 1/2), dip
+exponent toward log 3 / log 4).
+
+[[g2_divergence/b2/L32_class_a_statistics/evidence/_index|evidence/]]: Machine
+evidence for L32: exact-integer certification of every load-bearing inequality
+-- the 3^200 < 2^317 certificate, contraction-rate arithmetic, rational
+e-bounds, the heavy-word count bound for depths k <= 400, the N1/N2 thresholds
+with a failing-boundary control, and genuine-T membership spot checks including
+the Terras-bijection cross-check.
+
+***
+
+**Significance.** This claim is the engine half of the area's central
+no-go: Terras-grade and Korec-grade orbit statistics are consequences of
+three soft axioms -- counting (Ax1), two-branch drift geometry (Ax2), and
+itinerary equidistribution at square-root slack (Ax3) -- and therefore
+hold uniformly across every member of class A. The witness half (L33's
+3n-1 membership with three disjoint cycles, L34's ghost-ray member with a
+divergent ray, L49's two-track member with bad-set lower density >= 1/5)
+exhibits members whose exceptional sets are as fat as the slack allows.
+Together they prove that statistics of this grade can never decide the
+bad set B: any mechanism whose inputs are Ax1-Ax3-expressible is
+insufficient by construction. That is the first leg of the area's
+constraint atlas -- statistics-only routes to "B is empty" are killed
+here.
+
+**Design note (why exactly these axioms).** Ax1-Ax3 are precisely the
+inputs consumed by the Terras/Everett counting mechanism: the ability to
+count points by size, a two-branch multiplier structure with additive
+error, and equidistribution of itinerary words at depth up to
+(1/2) log2 N. The N^(1/2) slacks are deliberately generous so that sparse
+modifications of a genuine system (one planted ray, one relabeled track)
+remain members; genuine arithmetic members satisfy far tighter constants.
+Tightening the Ax3 slack to O(1) defines a strictly smaller class whose
+divergence question is open -- that boundary question lives as a door on
+L49 (two-track witness), the claim whose witness family measures the
+slack's price.
+
+**Genuine membership.** The shortcut Collatz map T(n) = n/2 (n even),
+(3n+1)/2 (n odd) on X = Z_{>=1} with s = id and pi = parity is a member
+with (C0, C1, C2) = (1, 1, 3): Ax1 is exact, Ax2 has error 1/2 on odd
+steps, and Ax3 follows from the residue-class structure of itineraries
+(each depth-k word is realized by exactly one residue class mod 2^k --
+the Terras bijection, proved in class generality as Lemma M on L33, whose
+j = 1, b = +1 case covers this). Membership is a remark here, not an input:
+no step of the proof consumes it.
+
+**Honesty: density statements only.** Both conclusions are density
+statements. Nothing here says anything about every x; the exceptional
+sets are exactly where the area's witnesses live, and no
+"almost all" to "all" upgrade is made or implied. For genuine T the
+classical theorems are stronger (Terras 1976 / Everett 1977: density-1
+finite stopping time; Korec 1994: a.e. dip below n^theta for every
+theta > log 3 / log 4 ~ 0.7924); the content of this claim is the
+axiomatic sufficiency, not the constants, and the classical results are
+cited only as comparison, never consumed
+([[library/collatz/stochastic_models/_index|the stochastic-models
+shelf's held Terras 1976 and Korec 1994 cards ground the comparison --
+consistency-only, not proof dependencies]]).
+
+**How to verify.** [_proof.md](_proof.md) is the complete argument,
+self-contained: three non-rational inputs (3^200 < 2^317, e > 2,
+e^4 < 64), a fully elementary exponential-moment bound on heavy
+itinerary words (no literature input), iterated branch geometry, and the
+two counting passes. `evidence/main.py` certifies every load-bearing
+inequality by exact integer arithmetic: the log2(3) certificate, the
+contraction-rate arithmetic, rational e-bounds by factorial-tail
+sandwich, the heavy-word count bound against a certified rational bound
+on e^(-1/200) for a sweep of depths, the strictness threshold
+N1 = 2^73, an exact N2 threshold instance, and genuine-T membership spot
+checks (Ax1 exact, Ax2 error 1/2, Ax3 within 1 by direct orbit
+computation).
+
+**Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
+L32 as the engine half of its statistics no-go program: the class-A
+axioms every witness in the b2 lane poisons]].
+
+**Standing.** Proved by the self-contained argument in
+[_proof.md](_proof.md). The strongest
+recorded attack -- allocating Ax3's full C2 N^(1/2) slack to every heavy
+word to inflate the heavy-itinerary mass -- fails structurally and is
+preserved as a walled door with the proof's depth-restriction analysis
+as the brick. The claim holds at tier 1: an independent fresh-context
+refutation campaign -- the statement audited clause-by-clause against
+the row of record (axioms, exact rates, the derived-from-axioms-alone
+pin, and the fenced membership remark all faithful), every load-bearing
+proof step re-derived hostilely (the rational arithmetic, the
+elementary exponential-moment bound with its thin-but-real room above
+1/200, the unroll, both covering and counting passes of part (i), and
+both thresholds of part (ii) including the no-ceiling-absorption
+pitfall), the evidence mutation-tested for teeth (three corruptions,
+all caught), and four original attacks (an independent heavy-word
+certification to depth 600 including all depth-multiple-of-20 boundary
+cases, a pointwise covering sweep on genuine T to 2 x 10^5 across
+depths up to 12, the part (i) counting display instantiated on genuine
+T at N = 10^6, and a corrupted-constant control producing 13625
+counterexamples to confirm the sweeps would catch a real failure) --
+failed to refute the claim. The campaign upgraded one inheritance: the
+old record discharged the exponential-moment bound by citing Hoeffding
+1963, while this page carries the self-contained discharge on-page,
+verified sound.
+
+## Roadmap
+
+The delivered axiomatics, the tier-1 scrutiny, and the walling of the strongest
+recorded attack
+([[g2_divergence/b2/L32_class_a_statistics/doors/c2_slack_allocation/_index|c2_slack_allocation]])
+are folded into the standing prose. Dormant:
+
+- [ ] Sharpen the shipped constants (rate toward D(11/20 || 1/2), dip exponent
+  toward log 3 / log 4, tighter thresholds) --
+  [[g2_divergence/b2/L32_class_a_statistics/doors/sharper_constants/_index|sharper_constants]]
+  (dormant; no consumer needs it).
+
+**Next:**
+
+1. If a consumer ever needs sharper class-A constants, work the
+   sharper_constants program: optimize the exponential-moment
+   parameter t, map the gamma tradeoff curve toward the Korec
+   exponent, and tighten the N1/N2 thresholds.

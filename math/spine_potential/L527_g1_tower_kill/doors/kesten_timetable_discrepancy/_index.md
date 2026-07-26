@@ -1,0 +1,68 @@
+---
+name: spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy
+desc: |
+  Walled door: bounded-remainder / Kesten discrepancy machinery
+  against the deep-horn timetable. Killed by a categorical
+  cofinality-vs-rate mismatch -- the tower forces only O(1)
+  visits per deep band while discrepancy machinery prices visit
+  RATES with growing budgets. Kill recorded-only; salvage named.
+tags: []
+sources: []
+status: walled
+created: 2026-07-24T14:00:00Z
+updated: 2026-07-24T14:00:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy
+
+[[spine_potential/L527_g1_tower_kill/doors/_index|..]]
+
+***
+
+**Status: walled** (prose judgment, recorded-only instrument --
+no kernel brick).
+
+**The route.** Play Kesten/Dupain-Sos bounded-remainder
+discrepancy machinery against the deep-horn timetable: if the
+tower's forced visit schedule to deep bands were incompatible
+with the discrepancy budget of the rotation coordinate, the
+tower kill would follow from equidistribution technology alone.
+The Kesten half of the played machinery is held:
+[[library/dynamics/symbolic/_index|the symbolic shelf's Kesten
+1966 card carries the bounded-remainder characterization this
+route priced]] (Dupain-Sos is not held); the route is walled, so
+no proof path consumes it here.
+
+**The wall.** Cofinality-vs-rate mismatch, categorical rather
+than a constants gap: the tower hypothesis forces only O(1)
+visits per fixed deep band, while discrepancy machinery prices
+visit RATES with budgets that grow (measured ~0.4-1.1 per
+log2 N); the forced count never exceeds the permitted count at
+any band, at any time. The one rescue (anchor value-window
+pinning) is independently blocked by the mantissa-escape
+reading. The killing derivation is short and quotes verified
+rows -- the tower hypothesis's literal shape (the (G1) clause of
+[[spine_potential/L315_reaching_one_iff_kills/_index|L315]] and
+this shell's statement), the anchored depth
+law
+([[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]),
+and the deep-horn ladder
+([[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]])
+-- and is independent of the measured constants, which only price
+affordability. Because the derivation is recorded-only (no
+adversarial pass ever ran), this judgment is capped accordingly:
+a recorded kill says so, loudly. Scope of the kill: this route
+as an INDEPENDENT tower-kill only.
+
+**What survives.** The counting machinery itself is intact and
+redirected to rate-vs-rate terrain (the divergence face, where
+forced counts ARE linear in time): the M-pricing kit; a
+congruence-pinning census quantifying a 12-20x slope gap in the
+rate-gap bookkeeping (Wieferich-adjacent stratum named); and an
+exact drift identity (the +1's whole Archimedean trace on the
+rotation coordinate is a monotone drift by
+Ostrowski-class offsets).
+
+**Reopens if** a verified row forces either fixed-band revisits
+at unbounded count or a forbidden rotation-interval -- i.e. if
+the forced side of the ledger ever grows past O(1) per band.

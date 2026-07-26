@@ -1,0 +1,62 @@
+---
+name: g2_divergence/c2/L57_quantified_anchor_barrier/doors/below_floor_boundary
+desc: |
+  Open door: the below-floor boundary. No pullback or
+  union-of-pullbacks countermodel exists for anchors below
+  3^k - 1, so the derivability question there is genuinely open,
+  on three fronts: synthetic below-floor models at k >= 2, the
+  dilation band A in [2, 3^k - 1), and the k = 1 band A in [2, 8).
+  Status: open.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T20:35:00Z
+updated: 2026-07-23T20:35:00Z
+---
+
+# g2_divergence/c2/L57_quantified_anchor_barrier/doors/below_floor_boundary
+
+[[g2_divergence/c2/L57_quantified_anchor_barrier/doors/_index|..]]
+
+***
+
+Below the floor (some cited anchor A_k < 3^k - 1) the claim's
+machinery provably stops: Lemma 3 applies to each part of any
+union, so no pullback or union-of-pullbacks countermodel exists.
+Whether co-completeness becomes derivable there -- or whether a
+DIFFERENT countermodel family blocks it -- is open, on three
+distinct fronts.
+
+**Front 1: synthetic below-floor models at k >= 2.** The k = 1
+synthetic shunt-ray model (L88, sibling claim) shows that
+hand-built models can value-pin where pullbacks cannot. No
+analogous construction at k >= 2 exists in this corpus; building
+one below the floor at any level k >= 2 would extend the barrier
+below 3^k - 1, and proving none exists would make the floor a
+genuine derivability boundary rather than a technique boundary.
+
+**Front 2: the dilation band A in [2, 3^k - 1).** Lemma 8 kills
+dilated pullbacks at thresholds A < 2 unconditionally; in the band
+[2, 3^k - 1) with lambda <= m_1/2 the dilated data does satisfy
+the anchor, and killing the cap there needs source-growth
+information (more than x tree elements below m_1 x / A for some x)
+that is unavailable unconditionally. Deciding the band either way
+-- a growth bound that closes it, or a dilated witness that
+survives it -- moves the boundary.
+
+**Front 3: k = 1, the band A in [2, 8).** At level 1 the floor is
+2, and the shunt-ray model witnesses polylog value-pinning at
+every A >= 8 (its spine root has class 1 and size 8) -- so
+below-floor anchoring at level 1 certifies nothing polynomial for
+A >= 8. The band [2, 8) is unwitnessed: the eps = -1 rescale of
+the shunt-ray construction is provably impossible (the Lemma 8
+mechanism -- a root of class 1 forces a second sub-2-scale
+element), and an eps = +1 rescale with root size in [7/4, 2) is
+unproved. A construction covering [2, 8), or a proof that none
+exists, closes the level-1 case; until then k = 1 is open exactly
+like every other level.
+
+A resolution of any front feeds the missing-ingredient program
+(L151/L162, siblings-to-come): B1-v2 says an exact cover must
+consume an anchor of the class of 1 below 3^k - 1, and this door
+is where the mathematical status of such anchors gets decided.

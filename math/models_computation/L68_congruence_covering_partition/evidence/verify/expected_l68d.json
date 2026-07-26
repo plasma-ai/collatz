@@ -1,0 +1,51 @@
+{
+ "Dp_m3_N_all": true,
+ "Dp_m3_g_all": true,
+ "Dp_m5_N_all": true,
+ "Dp_m5_g_all": true,
+ "Dp_N5_table": [
+  1,
+  2,
+  3,
+  6,
+  10,
+  20,
+  35,
+  70,
+  140,
+  266,
+  532,
+  1008
+ ],
+ "X_counts_equal_k16": true,
+ "X_map_equal_k16": false,
+ "X_first_diffs": [
+  [
+   1,
+   2,
+   null
+  ],
+  [
+   3,
+   4,
+   2
+  ],
+  [
+   5,
+   2,
+   null
+  ],
+  [
+   7,
+   7,
+   2
+  ]
+ ],
+ "X_sizes_13_16_pos": [
+  111,
+  112,
+  220,
+  322
+ ],
+ "X_sizes_equal": true
+}

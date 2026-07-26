@@ -1,0 +1,135 @@
+---
+name: math_authoring
+desc: |
+  Mechanics of authoring claim pages under math/ with the wiki CLI:
+  name normalization, link forms, generated stubs, formatting
+  conventions, and the update/lint cycle. Complements anatomy.md
+  (the law); this page is the tooling how-to.
+tags: []
+sources: []
+created: 2026-07-23T11:43:30Z
+updated: 2026-07-24T21:10:00Z
+---
+
+# math_authoring
+
+Anatomy (`wiki/anatomy.md`) is the law of what a claim folder contains; this
+page is how the `wiki` CLI behaves while you write one.
+
+- **Names.** The math wiki's page `name:` is root-relative WITHOUT a `math/`
+  prefix, and an `_index.md` takes its directory path as its name:
+  `spine_potential/L24_windowed_descent_schema` is the claim index,
+  `spine_potential/L24_windowed_descent_schema/_proof` its proof page.
+  `wiki update --path math` rewrites nonconforming names -- write them correctly
+  to keep diffs quiet.
+- **Wikilinks.** A link to an index page uses the explicit `/_index` form:
+  `[[spine_potential/_index|area chapter]]`,
+  `[[spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target that
+  names the directory without `/_index` does not resolve, and `wiki lint` does
+  not flag it -- check the form by eye, or by asking whether the target plus
+  `.md` exists on disk. Same-folder non-index pages can use plain relative
+  markdown links (`[_proof.md](_proof.md)`).
+- **Claim frontmatter.** Wiki fields (name, desc, tags, sources, created,
+  updated) PLUS the anatomy fields (id, statement, status, tier, lean,
+  depends_on) coexist in one block; `wiki update` preserves the anatomy fields
+  and maintains `updated:`.
+- **Generated stubs.** `wiki update --path math` creates `_index.md` stubs for
+  new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
+  the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
+  flags them -- and let the link blocks be regenerated, not hand-edited. Doors
+  included: adding `doors/<slug>/` directories generates a `doors/_index.md`
+  stub, and the claim index gets one generated `doors/` row -- hand-added
+  per-door link rows on the claim index lint as broken links; reach individual
+  doors through prose wikilinks instead. `leads/<slug>/` and `routes/<slug>/`
+  directories get the identical treatment.
+- **Index prose lives below the separator.** In any `_index.md` (area, theme, or
+  claim), body prose written above or among the generated link rows is silently
+  dropped on the next `wiki update` -- put narrative content BELOW the `***`
+  separator (add the separator if the stub lacks one). This bites hardest on
+  theme/organizing directories under thematic nesting, whose stubs generate with
+  only link rows.
+- **Moving claims into theme subtrees.** `git mv` alone leaves every full-path
+  wikilink stale (double-bracket `<area>/L..` forms with and without an
+  `/_index` suffix, in prose, link rows, and `_proof.md` pages, from your own
+  branch and from in-flight children). After a move, rewrite
+  `<area>/L<id>_<slug>` -> `<area>/<theme>/L<id>_<slug>` across the math tree
+  (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link forms),
+  then `wiki update` + `wiki lint` until silent.
+- **The claim ledger is generated -- resolve its merge conflicts by
+  regeneration.** `math/lemmas.md` is rebuilt from claim frontmatter by
+  `tools ledger` and by the update hook; hand edits are overwritten. When
+  parallel branches both add claims, every merge conflicts in `lemmas.md` --
+  never hand-merge the rows: take either side
+  (`git checkout --ours math/lemmas.md`), run `tools ledger` over the merged
+  filesystem, and commit the regenerated file.
+- **Committed conflict markers block `wiki update` -- for everyone.** A merge
+  can land literal conflict markers inside a page body (prose markers read as
+  text to the hooks), and once committed they make `wiki update` refuse the
+  whole path for every downstream branch that merges the commit. On the error,
+  `grep -rn '<<<<<<<' --include='*.md'` the tree, resolve by checking the
+  disputed wording against the pages it cites (prefer the side whose claims the
+  cited page's frontmatter actually supports), and rerun.
+- **Batch prose edits: guard the statement fields.** `statement:` frontmatter is
+  the audited object of record -- fidelity audits match it clause-for-clause, so
+  editorial sweeps (clock-words, dates, citations) must not touch it even when
+  the offending phrase sits inside one. After any batch edit, run `tools ledger`
+  and diff `math/lemmas.md`: the ledger is generated from statements, so an
+  unexpected row change is a statement-field edit to revert.
+- **Evidence homes in practice.** Two facts to know when checking the anatomy's
+  evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
+  generates a legal `_index.md` inside each `evidence/` directory (it is a wiki
+  node), and running `main.py` leaves `util/__pycache__/` behind -- so gate the
+  layout over tracked files (`git ls-files`), never a filesystem walk, or
+  runtime artifacts and the generated index read as violations.
+- **Generated descs propagate.** The link-row descriptions in an area
+  `_index.md` are generated from each claim's own frontmatter `desc:`. Editing a
+  link row by hand is silently overwritten on the next `wiki update` -- put the
+  wording you want in the claim's `desc:` and let it propagate. Lint caps a
+  `desc:` at 500 characters, which bites on statement-heavy claim descs --
+  compress the desc rather than fighting the cap; the exact statement belongs in
+  the `statement:` field.
+- **Evidence exit codes.** An `evidence/main.py` signals PASS only through its
+  exit status: end `main()` by returning or `sys.exit`-ing `checker.finish()`.
+  The harness's `summary()` prints the same PASS banner but returns truthy,
+  which books exit 1 on success -- check the exit path, not the banner.
+- **Frozen checkers keep their frozen-era names.** A verifier checker preserved
+  verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
+  maintained, never re-derived — mechanical maintenance (paths, filenames,
+  imports) is legal, the checks themselves are never edited, and provenance is
+  the origin commit and the diff history against it, no hashes, no seals. Keep
+  that diff history trivial to audit: when one frozen module imports a sibling
+  by filename (`from l434 import ...`), renaming the sibling forces a matching
+  edit inside the frozen file. Keep frozen files under their frozen-era names —
+  even across a claim-id renumber — and put a preserved-labels note on the
+  estate page instead of rewriting labels.
+- **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
+  behind; the math wiki's `.wiki/settings.json` exclude patterns cover
+  `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`
+  ignores it. Deleting the dirs
+  (`find math -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
+  hygiene, not a required pre-update step.
+- **Profile before believing a full mode is compute-heavy.** A 45-minute full
+  mode turned out to be a per-sample rebuild bug (a DFA construction sitting
+  inside a sample-generator loop; hoisting it gave 15 s at identical coverage).
+  Detached measurement runs also give no progress signal while stdout is
+  buffered. Before recording a long measured runtime or splitting legs behind a
+  `--deep` flag, profile the run piecewise with prints and a timeout -- most
+  "expensive" evidence is a hoistable invariant, not real cost.
+- **Formatting.** Lint rejects indented equation blocks inside list bullets --
+  keep formulas inline in bullets, or lift the equation out of the list.
+  Pre-commit excludes `math/` (the wiki gates own it), so mdformat never reflows
+  claim pages at commit — and never run bare mdformat over `math/` yourself: it
+  backslash-escapes wikilinks; `wiki update` owns the formatting.
+- **A heading is one line.** Never wrap a long heading by starting its
+  continuation line with another `##` (at any level) -- a wrapped pair parses as
+  TWO headings to every markdown reader and breaks anchors, tables of contents,
+  heading greps, and section tooling. However long the heading runs, it stays on
+  one line; if that is unbearable, shorten the heading and move the qualifiers
+  into the section's first sentence.
+- **Organizing indexes need body prose.** A family/organizing `_index.md` whose
+  body is only generated link rows lints as `Empty content` -- write a short
+  timeless family narrative after the `***` separator (what the family is, what
+  its live door is), in addition to the `desc:` frontmatter.
+- **Cycle.** After adding or renaming pages: `wiki update --path math`, fix what
+  `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle
+  on the wiki root you touched.

@@ -1,0 +1,240 @@
+---
+name: approach_vetting
+desc: |
+  The proven vetting method for proposed approaches: the
+  two-completion lens with executable wall scoping, the covariance
+  kill test, the two-pass novelty audit, the creature test, the sign
+  classification, dedupe-before-testing, composition-over-search,
+  kill-first pre-spawn economics, the instrument-record template,
+  and the two minting process laws.
+tags: []
+sources: []
+created: 2026-07-24T15:00:00Z
+updated: 2026-07-24T21:45:00Z
+---
+
+# approach_vetting
+
+How to vet a proposed approach, instrument, or candidate before spending on it.
+Every rule here earned its place by killing (or saving) real spend; the
+calibration counts quoted are recorded totals carried as evidence for the rule,
+not as history a reader must consult. The fixtures are executable — each one is
+a mechanical check runnable before any work is priced. The mercilessness points
+at the aim, not away from it: solving Collatz will take true breakthroughs, and
+every cheap kill below frees spend for a real swing — vet without pity so the
+survivors can be attacked tooth and nail. Claim ids quoted here are reads —
+interpretive context, per anatomy.md's citation law — never proof-chain edges.
+
+## The lens (the two-completion pinch)
+
+The kill tests on this page descend from one aiming system, stated positively:
+every surviving residual in the corpus says the same thing — an orbit or word
+cannot be simultaneously small in R (the archimedean completion) and deep in
+Z_2/Z_3 (the finite ones) at aperiodic addresses. Two axioms operationalize the
+system. Axiom 1: every funded attack states which completion pair it prices and
+through which transfer identity. Axiom 2 (the sign doctrine): an instrument that
+cannot say where the +1 enters its pinch is pre-killed — before any spend, not
+after. Transfer identities are named by their carrying claims, never from memory
+of a richer catalogue. The live carriers: the T = F identity, on the cycles
+chapter's identity package (L371 — the cell threshold T = 3^K/Delta and the cell
+floor F = T(1 - (2/3)^K), exact at every cycle cell of both signs, with T - F =
+2^K/Delta > 0 and the strip [F, T] closed at the integer level); the floor-adic
+pinch, on the cycles chapter's corner-cell bottom slice (L369 — the floor-adic
+congruence forced on cycle minima near the floor, the transfer the tower
+chapter's return kills invoke by name); and the zero-run dictionary and the
+two-prime coset minimum, both on the divergence chapter's coset-minimum
+reduction (L419 — the 2-adic digits of -b/D have zero-run at offset t of length
+exactly v_2(b_t), and the 2-side and 3-side residual geometries are digit
+ledgers of one rational, jointly capped by the \<2,3>-coset minimum). The sign
+axiom's exhibit is the wall chapter's sign-datum pair (L146/L147): the
+backward-window inequality 2^E v_0 > q^r holds for every backward chain at c =
++1 and fails at c = -1 — a pinch with its sign site named. An attack naming an
+identity no claim here carries is aiming with vapor.
+
+The lens also scopes the wall, so it is neither under- nor over-applied.
+Twin-refutation covers exactly what the twin's cycles falsify: cycle-kills and
+all-orbits-home conclusions. Sign-blind divergence-only claims never die on the
+twin — they die on the constant-stride ghost (L34: a ghost ray of constant
+itinerary satisfies every counting, branch-geometry, and equidistribution axiom
+while diverging monotonically, so any no-divergence proof must consume input the
+genuine map has and the ghost lacks) or on the almost-all/all gap. The lens tag
+on a lead therefore means exactly one of two things — falsified-by-twin-cycles,
+or ghost-admitting with no answer to where the +1 enters — never a blanket
+"sign-blind somewhere". The doctrinal question (how do you know you are not also
+proving the twin?) is helm/doctrine.md's; this page carries the executable
+scoping only.
+
+## The affine-family covariance kill test
+
+Any proposed sign-consuming mechanism must survive the affine family 3n + c.
+Three executable forms:
+
+- **Candidate scaling.** Within a fixed cycle cell (r, E) all candidates share
+  denominator 2^E - 3^r and the candidate map scales exactly: x_c(w) = c ·
+  x_1(w). Any "deciding inequality" built solely from quantities covariant under
+  this scaling (2-adic agreement lengths, archimedean distances measured against
+  window widths, adelic covolumes) is numerically identical across the family —
+  and a strict conclusion at c = +1 transports to c\* = 2^E - 3^r, where EVERY
+  word in the cell is realized, proving a falsehood. Check: rescale the
+  candidate tuple by c; if both sides of the deciding inequality scale together,
+  kill. (The c\*-saturation half of this test is recorded in the corpus as the
+  saturation fixture, on the spine's corner kill shell.)
+- **Conjugation.** In the pole coordinate u = x + c/3 the Syracuse step is the
+  matrix family [3/2^a, c/3; 0, 1], and diag(1/c, 1) conjugates it EXACTLY to
+  the c = +1 family for every odd c. Any JSR / norm / spectral / cone quantity
+  invariant under conjugation is identical across the family. Check: write the
+  conjugation down; if the claimed c = +1-only structure survives it, kill.
+- **c-cancellation.** Objects built from the offset family c · R(w) / 2^E are
+  exactly negation-isometric — c cancels in all distances and exact-overlap
+  conditions, so entropy/dimension data satisfy H_k(+1) = H_k(-1) at every scale
+  (the corpus records this as the negation-isometry fixture). Check: compute the
+  object at both signs on a small window; byte-equality means kill. Asymptotic
+  variant: for divergent orbits the c-term in window drift is O(1) against terms
+  growing with x — constant-blindness kills any mechanism reading only the
+  growing terms.
+
+Calibration: the single most lethal instrument of the ideation campaigns — a
+quarter of all audited clusters died to it.
+
+## The rename-of-live-lane novelty test
+
+Before pricing any "new approach": strip the proposal's vocabulary
+(Ehrhart/Brion, max-plus/Karp/Perron, Ramsey/typed credits, coding/Kolmogorov,
+Presburger/automata, ...) and state the mathematical object it actually
+computes. If that object is a claimed door's deliverable or a named open gap,
+the proposal is a rename — kill it, or route it to the owner as an instrument
+offer, never as standalone work. The load-bearing half is checking against LIVE
+terrain, not dead: grep the doors and area chapters first. Calibration: renames
+were the dominant novelty kill, and corpse-grep alone would have missed them.
+
+## Novelty is checked against the world
+
+The rename test is the inward half of the novelty audit; this is the outward
+half, and the two are SEPARATE passes — one never discharges the other. Internal
+rigor (independent refutation) certifies that a derivation is correct; only a
+literature pass certifies that it is new, because a correct re-derivation
+survives every refutation attempt ever mounted at it. Attacks on named classical
+objects therefore survey the outside literature at PLAN time and target the
+published frontier, never a self-derived baseline. Calibration: a tree once
+rigorously re-derived published work without noticing — every internal pass was
+green, and none could have caught it.
+
+## The creature test (wall-blindness audit)
+
+Standing audit for any proposed divergence-kill or bounded-storage mechanism:
+the periodic word C_8^inf (density 17/27 < 1/log2 3, runs \<= 2) has 2-adic
+center 2,273,747,284/5,077,565 — a positive non-integer rational whose numerator
+orbit is an exact integer 27-cycle of the 3n + 5,077,565 map. It is a complete
+pure-coasting bounded-storage witness satisfying every word-level, windowed,
+per-anchor, cone, ramp, and corridor demand. A proposed kill that the creature
+survives is wall-blind: it cannot distinguish the Collatz map from an affine
+cousin where its conclusion is false.
+
+## Classify before computing (sign observables)
+
+Before proposing ANY sign-difference observable between 3n + 1 and 3n - 1,
+classify it — the classification is mechanical and runs before a single orbit is
+computed:
+
+- **Blind.** Its minus-value is determined by plus-data via the
+  negation-transport dictionary AND its comparison domain is negation-closed.
+  Zero sign information; dead for sign work.
+- **Coupled.** Its definition irreducibly references the positive ray, the
+  order, or the odd-character sector — the capacity to carry the sign
+  fingerprint.
+- **Conditional.** Coupled in capacity, but dominated by already-known sign
+  content (the cycle census, basins), or coupled only under a pre-registered
+  design choice without which it degrades to blind.
+
+The transportability criterion: a statistic is FORCED equal between the signs
+iff its defining formula commutes with negation and it aggregates over a
+negation-closed domain (full residue rings, symmetric intervals, all words of a
+cell). The trap: blind does NOT mean numerically equal on positive-sampled data.
+The mod-3 law is the canonical instance — the fractions of orbit values
+congruent to 2 mod 3 read 0.659 vs 0.313 for the two signs, LOOKING sign-split,
+while being dictionary images of each other (the minus fraction at 2 mod 3
+equals the plus fraction at 1 mod 3). The reusable language: sign-consuming =
+odd-parity-under-negation = positivity/order-coupled — an observable whose
+character support is even is blind before it is computed. The negation-transport
+substrate is theorem here, not folklore: the wall chapter's sign-datum pair
+(L146, the additive sign datum with its consumption criterion; L147, its
+consumption witnesses) and the negation-transfer isomorphism of the +1/-1 level
+systems (L16, in the divergence chapter) — cite them, never restate them.
+Calibration: classification killed 15 of 56 proposed observables before any
+compute, and priced the rest.
+
+## Dedupe before testing (the merged-orbit rule)
+
+Statistics over orbit ensembles must deduplicate merged orbits before hypothesis
+testing — forward orbits merge, so raw per-seed counts multiply the same event
+and manufacture significance. Calibration: 273 apparent Bonferroni exceedances
+dissolved to zero under dedup in the sign-asymmetry hunt (the corpus knows this
+practice as funnel dedup; the wall chapter's unexecuted-portfolio riders and the
+divergence chapter's banked-instrument riders bind it on their consumers by
+name). The same discipline governs assignment: dedupe parallel work BEFORE
+maximum-effort spend — redundancy was the dominant failure mode of the largest
+proposal fleet (two-thirds of refusals), including mutual-redundancy deaths
+where two correct derivations of the same fact annihilated rather than
+reinforced. One assignment rule rides with this: enemy-construction work stakes
+its claims on WITNESSES — which clear as exhibits — never on relocalization
+theses, which read as indirection.
+
+## Composition over search
+
+When a board holds many proved-but-unjoined pieces, the cheapest expected value
+is composition and grading, not new search: join proved adjacent halves (the
+recurring blind spot is two complementary halves proved separately and never
+joined), and grade ungraded packages before funding anything new — a graded join
+often retires or confirms a live question for the cost of a page. Fund new
+search only behind that gate. (The corpus knows this as the
+composition-over-search doctrine.)
+
+## Kill-first economics
+
+When a proposal's first foothold is exact arithmetic at toy scale, run it
+immediately, before pricing any work: a kill-first experiment that can run for
+the cost of a prompt must never be deferred. Calibration: a few dollars of
+exact-arithmetic pre-spawn checks bought back roughly seven hundred dollars of
+planned spend across one audited batch — including a whole program (the
+incompressibility ledger, recorded on its door in the wall corpus) killed by
+three pre-registered legs before any node existed.
+
+## Recording a proposed instrument
+
+An instrument is bought twice — once when it is funded and once when the corpus
+forgets why it died. The record prevents both. Before any instrument is funded,
+its record states five things:
+
+- **Would-deliver.** What it would deliver if it existed — never that anything
+  is proven.
+- **Reduction.** To a named Collatz fragment.
+- **First increment.** The piece fundable now.
+- **Kill tests.** Standing, stated at record time; when one fires, its status is
+  recorded permanently — a dead instrument's record is what stops the corpus
+  from re-buying it.
+- **Sign story.** One sentence: where the instrument consumes sign (its lens
+  answer), or that it is a decider and twin-safe by construction; verbatim
+  transport to 3n - 1 or 5x + 1 is declared with the resulting cap.
+
+Everything future-looking is tier-0 by definition: an instrument record informs,
+never supports, and no proof chain cites one. The home is the approach ladder
+(anatomy.md): a proposed instrument records as a route — `routes/<slug>/` under
+the claim it would serve, or under that claim's door where one already owns the
+approach — and escalation into funded work, the commitment that creates a door,
+is the captain's call, never the record's.
+
+## Process law (minting)
+
+Two rulings, binding on any minting workflow: (i) no claim mints while a
+verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
+follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
+carries its fences, caps, and conditionals verbatim, never a strengthened
+paraphrase. Both rulings were paid for by demotions in which the defect was
+flagged before minting and the mint carried the flagged text anyway.
+
+Fleet design, run startup sequencing, and node conventions are the node canon's
+(wiki/nodes/); pre-registration needs no separate mechanics — anatomy.md's
+evidence contract subsumes it, since every claim's evidence must re-run and
+predictions are checked by construction. The durable residue is exactly the
+sections above; the rest is process history, dropped by explicit decision — the
+past is git's.

@@ -1,0 +1,42 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass
+desc: |
+  Open door (rank 1, DIV face): the KS-mass closing composite is
+  kill(S)'s single remaining object -- landing it closes the DIV
+  face on all divergent orbits, and through the exact
+  factorization the same purchase pays the kill(FD) cell.
+tags: []
+sources: []
+status: open
+created: 2026-07-24T12:10:00Z
+updated: 2026-07-24T12:10:00Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/_index|..]]
+
+***
+
+**Status: open.**
+
+**The way in.** The DIV face (bounded-depth anchors cofinally
+tame) closes through the reciprocal-sum floor, and after the
+dwell-cap theorem
+([[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]) the
+floor program's single remaining object is the KS-mass composite
+([[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]):
+a charged mass bound on beyond-threshold windows that delivers
+the floor through the run-mass ledger. Its four honest gaps are
+carried as L416's doors -- the composed write-up is the gate, the
+up-window tail is the sharpest single purchase. Through the
+exact factorization
+([[g2_divergence/L393_exact_factorization/_index|L393]]) the same
+two-band closure simultaneously pays the kill(FD) cell -- one
+purchase, both cells of FLOOR.
+
+**Standing caution.** The composite's financing legs are source
+registry rows not refiled in this corpus: kill(S)
+stands at recorded strength, and the door's real work is
+re-earning that warrant in-tree (L416's composed_write_up door),
+not inventing new mathematics.

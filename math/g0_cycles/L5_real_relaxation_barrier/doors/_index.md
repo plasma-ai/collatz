@@ -1,0 +1,37 @@
+---
+name: g0_cycles/L5_real_relaxation_barrier/doors
+desc: |
+  Doors of L5: the full-orbit-chain sharpening (open; dip branch
+  empirically closed at record rungs) and the S-unit/subspace
+  recast of the cycle equation (walled: the unknown minimum is
+  neither an S-unit nor a fixed coefficient, and counting cannot
+  reach emptiness).
+tags: []
+sources: []
+created: 2026-07-23T17:03:15Z
+updated: 2026-07-23T17:03:15Z
+---
+
+# g0_cycles/L5_real_relaxation_barrier/doors
+
+[[g0_cycles/L5_real_relaxation_barrier/_index|..]]
+
+[[g0_cycles/L5_real_relaxation_barrier/doors/full_orbit_chain_sharpening/_index|full_orbit_chain_sharpening/]]:
+Door (open): extend the barrier to proofs that also use the full real orbit
+chain -- prescribed parity word, all rotations of the forced real solution
+required above the floor. At record rungs the dip branch is empirically closed
+(the whole rotation orbit lies in one octave); generic tight rungs remain open,
+and a banded-barrier consumer statement was drafted but never entered a chain.
+
+[[g0_cycles/L5_real_relaxation_barrier/doors/s_unit_subspace_recast/_index|s_unit_subspace_recast/]]:
+Door (walled, prose judgment): recast the cycle equation as a vanishing sum of
+{2,3}-monomials and play Evertse-style nondegenerate-solution counts against the
+admissible-position count. Walled: the unknown minimum x is neither an S-unit
+nor a fixed coefficient, no elimination yields a pure S-unit equation, and
+counting bounds cannot reach emptiness. Reusable residue: the vanishing-subsum
+structure of the cycle sum is tightly controlled.
+
+***
+
+One folder per door; each door page carries its own status (open |
+walled | dormant).

@@ -1,0 +1,29 @@
+---
+name: models_computation/L115_bounded_excess_fragments/evidence
+desc: |
+  Machine evidence for L115: the ceiling-E truncation rebuilt from
+  claim-local code and cross-checked by brute-force word enumeration
+  and raw-orbit recounts in all four rigs, the ledger and gate
+  laws with the binding threshold, the window certificates
+  re-derived with threshold extremality (certified set {2,4,5,6},
+  crossing E0 = 12), the anti-coverage integer crossing at
+  J1 = 18409, the k = 40 death ledger, both witnesses with
+  2-adic realizations, and mutation probes. Quick ~0.2 s, full ~3 s.
+tags: []
+sources: []
+created: 2026-07-23T19:54:59Z
+updated: 2026-07-23T19:54:59Z
+---
+
+# models_computation/L115_bounded_excess_fragments/evidence
+
+[[models_computation/L115_bounded_excess_fragments/_index|..]]
+
+[[models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]: ...
+
+***
+
+Run `python3 main.py --quick` (0.2 s measured) or `python3 main.py`
+(full; 3.2 s measured niced under concurrent load). Exit 0 iff every
+check passes. The builders live in `util/fragments.py`; everything
+is exact integer/Fraction arithmetic, deterministic, no sampling.

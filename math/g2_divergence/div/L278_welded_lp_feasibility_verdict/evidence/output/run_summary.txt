@@ -1,0 +1,5 @@
+lp5_build.py: rc=0; lp5_tables.json written (3713+1610 cells, 4392+1612 edges) |  | ALL 21 CHECKS PASS (exit 0)
+lp5_assemble.py: rc=0; c-1.P.open.w256.B: 6462 vars, 1629 rows | c-1.D.open.w256.B: 6462 vars, 1634 rows | lp5_lps.json written (28 LPs)
+lp5_twin_control.py: rc=0; e5_controls.PASS written (tables sha256 2bbfecceb09e6cdc...) |  | ALL 9 CHECKS PASS (exit 0)
+lp5_verify.py: rc=0; PASS  all 14 V=2^40 certificates re-verified (in-memory re-assembly, declared shared-assembly scope) |  | ALL 6 CHECKS PASS (exit 0)
+lp5_price.py: rc=0;    named door for any successor: (n1) pair-transition run cap (exact, sign-aware, twin-compliant) -- NOT run here (outside the pre-registered row set R1-R7). |  | ALL 9 CHECKS PASS (exit 0)

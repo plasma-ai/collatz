@@ -1,0 +1,27 @@
+---
+name: g2_divergence/div/L326_mod3_sieved_packing_cap/doors
+desc: |
+  Doors of L326: the dormant mod-9/27 successor-pair deepening of
+  the sieve -- recorded, never explored, pre-capped by L327 to
+  constants-only yield (sharper prices, never closure).
+tags: []
+sources: []
+created: 2026-07-23T23:14:52Z
+updated: 2026-07-23T23:14:52Z
+---
+
+# g2_divergence/div/L326_mod3_sieved_packing_cap/doors
+
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|..]]
+
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/doors/mod9_27_successor_sieve/_index|mod9_27_successor_sieve/]]:
+Dormant door: deepen the mod-3 sieve to mod-9/27 successor-pair constraints (the
+congruence classes of consecutive odd points are linked, not free). Never
+explored beyond the pricing note, and pre-capped by L327's structural
+localization: any yield is constants-only -- sharper prices, never closure of
+the floor.
+
+***
+
+The single door is dormant: reopen only when a consumer needs sharper
+sieve constants -- L327 pre-caps its yield to constants-only.

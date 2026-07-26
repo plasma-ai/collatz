@@ -1,0 +1,100 @@
+---
+name: g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning
+desc: |
+  The live program door: cap the block-run entry counts R_j at the
+  summable log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps)))
+  suffices) via chain pinning -- consecutive j-runs of one orbit are
+  deterministically chained, a two-run joint pin is already priced
+  by the return-gap pin 2^(E+1) > 3^g, and the OPEN contraction
+  question is whether joint entry-pair class counts grow strictly
+  slower than the product of the single counts.
+status: open
+created: 2026-07-23T23:05:00Z
+updated: 2026-07-23T22:55:42Z
+---
+
+# g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning
+
+[[g2_divergence/div/L325_divclose_equivalence_package/doors/_index|..]]
+
+***
+
+**Target.** The SPRAY residual -- the sole surviving obstruction of
+the reciprocal-sum floor program. In the run reformulation (the run-mass
+identity of sibling claim
+[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]),
+the floor is equivalent to run-mass convergence; with the
+hover residual closed on distinct-values orbits by the dwell-cap
+theorem [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]],
+what remains is a cap on the NUMBER R_j of block-j runs. Sufficient shape:
+R_j = O(2^j/(j^2 (log j)^{1+eps})) -- a log-weighted summable density,
+strictly below the block-capacity order 2^j that counting arguments
+deliver.
+
+**The mechanism this door names.** Consecutive j-runs of one orbit
+are deterministically chained: the entry of run n+1 is a function of
+the entry of run n. A two-run joint pin is already priced -- it is
+the return-gap pin 2^{E+1} > 3^g at gap g = dwell + inter-block steps
+(the return-gap pin is an unminted waypoint of the source lane's
+launch/exit census, stated and consumed where needed in this family's
+pages), giving entry_n determined mod 2^E with E >= floor(g log2 3).
+The OPEN question, never computed: does the joint class count of
+consecutive entry pairs (e_n, e_{n+1}) grow strictly SLOWER than the
+product of the single-entry counts -- a per-chain-step contraction? If
+chains of length c contract by a factor rho < 1 per step, entry counts
+drop below capacity by rho^c and the closing cap comes into reach.
+
+**Why the naive versions die (walling context, cited).** Any pure
+counting/packing execution of this door re-enters the structural
+ceiling (sibling claim
+[[g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327]],
+whose structural localization proves packing at any modulus caps
+density at a constant, never summable -- its return_word_counting
+door records the counting execution of this idea and its wall), and
+single-step weight transport is exactly
+conservative (the step-transfer identity of the source lane's
+conservativity waypoint): the door survives ONLY as a multi-step
+coherent-pinning mechanism with a genuine contraction. Check the
+contraction question FIRST -- it is cheap, and an exactly
+multiplicative pair count kills the door back into the counting
+ceiling.
+
+**Recorded frontier (registry standing; none of these rows is
+refiled in this corpus -- consult before fresh work here).** The
+source registry records a later verification estate that moved this
+residual substantially, all at recorded standing: a corridor
+middle-band wedge kill (registry id L382) capping lifetime corridor
+down-window counts at 2^{0.94996 j + O(log j)} <= 2^j/j^4, reducing
+the spray residual to the far band alone; a far-band cap of the same
+shape ~2^{0.9502 j} (L383; its companion supply-obstruction row L384
+records that the supply deficit is exponential, not polynomial -- the
+cap is near-sharp); a chain-suffix visit-cap (L390) that RAN this
+door's probe with the smallest import cone in the program (the
+run-mass identity of L330 plus a single corollary of the sibling
+claim
+[[g2_divergence/div/L341_spray_window_census/_index|L341]],
+now filed), closing the short-gap
+spray channel at 2^{0.9501 j + o(j)} while proving the O(j)-strength
+cross-run counting transplant impossible (any contraction won here
+is necessarily weaker than the in-run law); and a same-word cap
+(L389) killing the pattern-locked zero-switching-entropy stratum
+pointwise and j-free, leaving the switching entropy of the
+window-word stream as that route's named residual. Composed, these
+make the spray kill candidate-complete at recorded standing --
+the surviving demand on this door is the COMPOSITION of the two band
+caps into a minted entry-count cap (see the both-bands quantifier on
+L330's capacity_composition_lp door) and the contraction question
+below, which none of the recorded rows answers.
+
+**Starting material.** Lemma T (Terras pinning, restated as the forced-word
+rigidity of sibling claim
+[[g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]](c)); the
+return-gap pin, now filed with the window census as sibling claim
+[[g2_divergence/div/L341_spray_window_census/_index|L341]] (i); and a first
+executed pass on the contraction question and the corridor entrance band,
+recorded at author-grade with its caveats on the sibling door
+[[g2_divergence/div/L325_divclose_equivalence_package/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band]]
+-- consult it before fresh work here. The sibling crash-table door
+[[g2_divergence/div/L271_taut_crash_absorption/doors/corridor_anchoring/_index|corridor_anchoring]]
+prices the same enemy schedule from the basin side; a contraction won here would
+sharpen its anchoring demand, not duplicate it.

@@ -1,0 +1,69 @@
+---
+name: wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/doors/deep_anchor_terrain
+desc: |
+  Open door: engineered deep-anchor populations for the ladder laws.
+  Realized anchor batteries carry depths d in {2, 3} only, so the
+  deep-d regime of THEOREM DL rides the analytic proof alone. The
+  Terras parity-word lift realizes d = 4..40 K-local anchors
+  cheaply; the DL-facing program probes the DL-1 escalation bound
+  and the DL-5 headroom floor at realized members and chains
+  cascades d -> ceil((5d - 2)/3) to build the multi-hop test bench
+  the undercut gap asks for.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T23:05:00Z
+updated: 2026-07-23T23:05:00Z
+---
+
+# wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/doors/deep_anchor_terrain
+
+[[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/doors/_index|..]]
+
+***
+
+**The terrain gap, DL-facing.** Every realized K-local anchor in the committed
+batteries has depth d in {2, 3}, and every realized hop has L in [3, 6]: the
+ladder laws' deep regime — where the escalation map d -> ceil((5d - 2)/3)
+iterates, the headroom floor binds at tens of bits, and cascades could chain —
+is supported by the analytic proof alone. Natural convergent-prefix terrain
+cannot supply it (the joint event of a deep entry and Phi-suffix-minimality over
+a window has density roughly 2^{-8d/3}); the Terras parity-word lift (template
+1^d 0 1^{d'} 0, keep-all residue discipline) manufactures d = 4..40 K-local
+anchors cheaply, at and beyond the theorem's own hypothesis floor
+K >= p + d - 1. This is the same engineered-terrain program as the
+[[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/doors/deep_anchor_terrain/_index|deep_anchor_terrain]]
+door of L332, read at this claim's laws.
+
+**The DL-facing probes.** (1) Boundary sharpness: DL-1 is attained at
+its bound on realized terrain — populations at d in [4, 64] map where
+v(x_{k*}) = ceil((5d - 2)/3) exactly versus where slack opens, the
+sharpness map of the repay inequality's slack-4 sandwich. (2) The
+headroom floor: realized deep members carry mantissa headroom near
+the DL-5 floor 123 H_p >= 10d - 164 only when engineered toward the
+all-ones face; probing members close to the floor tests whether the
+floor's linear rate is the true one. (3) Cascade chaining: iterate
+the lift along d -> ceil((5d - 2)/3) to realize multi-hop
+repay-anchor cascades with full Phi/headroom ledgers — realized
+cascades among convergent-window anchors number zero at
+continuation-eligible counting, so engineered chains are the only
+route to a populated DL-6 regime, and they are exactly the test
+bench the pre-repay recurrence gap on the undercut ledger
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]]
+asks for.
+
+**Binding conditions.** (1) The generator must filter the FULL per-K
+anchor predicate: least members of a residue class are K-dependent —
+a depth-4 least member can fail the predicate at one K while
+same-class members pass at every listed K — so no population counts
+without per-K verification at each K it claims. (2) Sharpness-mapping
+first, refutation second: realized deep terrain has confirmed every
+law tested, including exactly at bounds, so the standing value is
+the sharpness map and the cascade bench. (3) A window-census role is
+not anchor-hood — anchor-hood must be checked at every claimed K,
+never inherited.
+
+**Refutation semantics.** Any DL law failure on correctly filtered
+realized terrain refutes a proved claim and is a corpus-level event;
+nothing in the realized record points that way — the analytic proofs
+and the realized confirmations agree everywhere they meet.

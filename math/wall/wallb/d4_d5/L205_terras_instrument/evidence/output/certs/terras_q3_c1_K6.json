@@ -1,0 +1,652 @@
+{
+ "K": 6,
+ "c": 1,
+ "classes": [
+  {
+   "c_w": 0,
+   "check_x": 262208,
+   "class": 0,
+   "lhs": 68753035264,
+   "o": 0,
+   "rhs": 118805244936192,
+   "verdict": "VALID-DECREASE",
+   "word": "000000"
+  },
+  {
+   "c_w": 37,
+   "check_x": 262145,
+   "class": 1,
+   "lhs": 50097404514304,
+   "o": 3,
+   "rhs": 118748161771200,
+   "verdict": "VALID-DECREASE",
+   "word": "101010"
+  },
+  {
+   "c_w": 74,
+   "check_x": 262146,
+   "class": 2,
+   "lhs": 50098310496256,
+   "o": 3,
+   "rhs": 118749067746048,
+   "verdict": "VALID-DECREASE",
+   "word": "010101"
+  },
+  {
+   "c_w": 47,
+   "check_x": 262147,
+   "class": 3,
+   "lhs": 50098310496256,
+   "o": 3,
+   "rhs": 118749973724352,
+   "verdict": "VALID-DECREASE",
+   "word": "110001"
+  },
+  {
+   "c_w": 28,
+   "check_x": 262148,
+   "class": 4,
+   "lhs": 5566579609600,
+   "o": 2,
+   "rhs": 118750879706112,
+   "verdict": "VALID-DECREASE",
+   "word": "001010"
+  },
+  {
+   "c_w": 19,
+   "check_x": 262149,
+   "class": 5,
+   "lhs": 5566579609600,
+   "o": 2,
+   "rhs": 118751785691328,
+   "verdict": "VALID-DECREASE",
+   "word": "100010"
+  },
+  {
+   "c_w": 10,
+   "check_x": 262150,
+   "class": 6,
+   "lhs": 5566579609600,
+   "o": 2,
+   "rhs": 118752691680000,
+   "verdict": "VALID-DECREASE",
+   "word": "011000"
+  },
+  {
+   "c_w": 73,
+   "check_x": 262151,
+   "class": 7,
+   "lhs": 450895666364416,
+   "o": 4,
+   "rhs": 118753597672128,
+   "verdict": "EXCEPTIONAL",
+   "word": "111010"
+  },
+  {
+   "c_w": 56,
+   "check_x": 262152,
+   "class": 8,
+   "lhs": 5566881611776,
+   "o": 2,
+   "rhs": 118754503667712,
+   "verdict": "VALID-DECREASE",
+   "word": "000101"
+  },
+  {
+   "c_w": 103,
+   "check_x": 262153,
+   "class": 9,
+   "lhs": 450903820374016,
+   "o": 4,
+   "rhs": 118755409666752,
+   "verdict": "EXCEPTIONAL",
+   "word": "101110"
+  },
+  {
+   "c_w": 38,
+   "check_x": 262154,
+   "class": 10,
+   "lhs": 5566881611776,
+   "o": 2,
+   "rhs": 118756315669248,
+   "verdict": "VALID-DECREASE",
+   "word": "010001"
+  },
+  {
+   "c_w": 23,
+   "check_x": 262155,
+   "class": 11,
+   "lhs": 50101028491264,
+   "o": 3,
+   "rhs": 118757221675200,
+   "verdict": "VALID-DECREASE",
+   "word": "110100"
+  },
+  {
+   "c_w": 20,
+   "check_x": 262156,
+   "class": 12,
+   "lhs": 5566881611776,
+   "o": 2,
+   "rhs": 118758127684608,
+   "verdict": "VALID-DECREASE",
+   "word": "001100"
+  },
+  {
+   "c_w": 11,
+   "check_x": 262157,
+   "class": 13,
+   "lhs": 5566881611776,
+   "o": 2,
+   "rhs": 118759033697472,
+   "verdict": "VALID-DECREASE",
+   "word": "100100"
+  },
+  {
+   "c_w": 146,
+   "check_x": 262158,
+   "class": 14,
+   "lhs": 450922846683136,
+   "o": 4,
+   "rhs": 118759939713792,
+   "verdict": "EXCEPTIONAL",
+   "word": "011101"
+  },
+  {
+   "c_w": 65,
+   "check_x": 262159,
+   "class": 15,
+   "lhs": 450922846683136,
+   "o": 4,
+   "rhs": 118760845733568,
+   "verdict": "EXCEPTIONAL",
+   "word": "111100"
+  },
+  {
+   "c_w": 16,
+   "check_x": 262160,
+   "class": 16,
+   "lhs": 618575958016,
+   "o": 1,
+   "rhs": 118761751756800,
+   "verdict": "VALID-DECREASE",
+   "word": "000010"
+  },
+  {
+   "c_w": 53,
+   "check_x": 262161,
+   "class": 17,
+   "lhs": 50103746560000,
+   "o": 3,
+   "rhs": 118762657783488,
+   "verdict": "VALID-DECREASE",
+   "word": "101001"
+  },
+  {
+   "c_w": 206,
+   "check_x": 262162,
+   "class": 18,
+   "lhs": 450939155267584,
+   "o": 4,
+   "rhs": 118763563813632,
+   "verdict": "EXCEPTIONAL",
+   "word": "010111"
+  },
+  {
+   "c_w": 125,
+   "check_x": 262163,
+   "class": 19,
+   "lhs": 450939155267584,
+   "o": 4,
+   "rhs": 118764469847232,
+   "verdict": "EXCEPTIONAL",
+   "word": "110011"
+  },
+  {
+   "c_w": 4,
+   "check_x": 262164,
+   "class": 20,
+   "lhs": 618575958016,
+   "o": 1,
+   "rhs": 118765375884288,
+   "verdict": "VALID-DECREASE",
+   "word": "001000"
+  },
+  {
+   "c_w": 1,
+   "check_x": 262165,
+   "class": 21,
+   "lhs": 618575958016,
+   "o": 1,
+   "rhs": 118766281924800,
+   "verdict": "VALID-DECREASE",
+   "word": "100000"
+  },
+  {
+   "c_w": 46,
+   "check_x": 262166,
+   "class": 22,
+   "lhs": 50105558646784,
+   "o": 3,
+   "rhs": 118767187968768,
+   "verdict": "VALID-DECREASE",
+   "word": "011010"
+  },
+  {
+   "c_w": 19,
+   "check_x": 262167,
+   "class": 23,
+   "lhs": 50105558646784,
+   "o": 3,
+   "rhs": 118768094016192,
+   "verdict": "VALID-DECREASE",
+   "word": "111000"
+  },
+  {
+   "c_w": 40,
+   "check_x": 262168,
+   "class": 24,
+   "lhs": 5567485640704,
+   "o": 2,
+   "rhs": 118769000067072,
+   "verdict": "VALID-DECREASE",
+   "word": "000110"
+  },
+  {
+   "c_w": 29,
+   "check_x": 262169,
+   "class": 25,
+   "lhs": 50106464702464,
+   "o": 3,
+   "rhs": 118769906121408,
+   "verdict": "VALID-DECREASE",
+   "word": "101100"
+  },
+  {
+   "c_w": 22,
+   "check_x": 262170,
+   "class": 26,
+   "lhs": 5567485640704,
+   "o": 2,
+   "rhs": 118770812179200,
+   "verdict": "VALID-DECREASE",
+   "word": "010010"
+  },
+  {
+   "c_w": 287,
+   "check_x": 262171,
+   "class": 27,
+   "lhs": 4058688877465600,
+   "o": 5,
+   "rhs": 118771718240448,
+   "verdict": "EXCEPTIONAL",
+   "word": "110111"
+  },
+  {
+   "c_w": 76,
+   "check_x": 262172,
+   "class": 28,
+   "lhs": 50108276838400,
+   "o": 3,
+   "rhs": 118772624305152,
+   "verdict": "VALID-DECREASE",
+   "word": "001110"
+  },
+  {
+   "c_w": 49,
+   "check_x": 262173,
+   "class": 29,
+   "lhs": 50108276838400,
+   "o": 3,
+   "rhs": 118773530373312,
+   "verdict": "VALID-DECREASE",
+   "word": "100110"
+  },
+  {
+   "c_w": 130,
+   "check_x": 262174,
+   "class": 30,
+   "lhs": 450977209778176,
+   "o": 4,
+   "rhs": 118774436444928,
+   "verdict": "EXCEPTIONAL",
+   "word": "011110"
+  },
+  {
+   "c_w": 211,
+   "check_x": 262175,
+   "class": 31,
+   "lhs": 4058803042717696,
+   "o": 5,
+   "rhs": 118775342520000,
+   "verdict": "EXCEPTIONAL",
+   "word": "111110"
+  },
+  {
+   "c_w": 32,
+   "check_x": 262176,
+   "class": 32,
+   "lhs": 618676633600,
+   "o": 1,
+   "rhs": 118776248598528,
+   "verdict": "VALID-DECREASE",
+   "word": "000001"
+  },
+  {
+   "c_w": 143,
+   "check_x": 262177,
+   "class": 33,
+   "lhs": 450988082790400,
+   "o": 4,
+   "rhs": 118777154680512,
+   "verdict": "EXCEPTIONAL",
+   "word": "101011"
+  },
+  {
+   "c_w": 14,
+   "check_x": 262178,
+   "class": 34,
+   "lhs": 5567787667456,
+   "o": 2,
+   "rhs": 118778060765952,
+   "verdict": "VALID-DECREASE",
+   "word": "010100"
+  },
+  {
+   "c_w": 5,
+   "check_x": 262179,
+   "class": 35,
+   "lhs": 5567787667456,
+   "o": 2,
+   "rhs": 118778966854848,
+   "verdict": "VALID-DECREASE",
+   "word": "110000"
+  },
+  {
+   "c_w": 116,
+   "check_x": 262180,
+   "class": 36,
+   "lhs": 50111901208576,
+   "o": 3,
+   "rhs": 118779872947200,
+   "verdict": "VALID-DECREASE",
+   "word": "001011"
+  },
+  {
+   "c_w": 89,
+   "check_x": 262181,
+   "class": 37,
+   "lhs": 50111901208576,
+   "o": 3,
+   "rhs": 118780779043008,
+   "verdict": "VALID-DECREASE",
+   "word": "100011"
+  },
+  {
+   "c_w": 62,
+   "check_x": 262182,
+   "class": 38,
+   "lhs": 50111901208576,
+   "o": 3,
+   "rhs": 118781685142272,
+   "verdict": "VALID-DECREASE",
+   "word": "011001"
+  },
+  {
+   "c_w": 251,
+   "check_x": 262183,
+   "class": 39,
+   "lhs": 4059055842918400,
+   "o": 5,
+   "rhs": 118782591244992,
+   "verdict": "EXCEPTIONAL",
+   "word": "111011"
+  },
+  {
+   "c_w": 8,
+   "check_x": 262184,
+   "class": 40,
+   "lhs": 618676633600,
+   "o": 1,
+   "rhs": 118783497351168,
+   "verdict": "VALID-DECREASE",
+   "word": "000100"
+  },
+  {
+   "c_w": 341,
+   "check_x": 262185,
+   "class": 41,
+   "lhs": 4059129237999616,
+   "o": 5,
+   "rhs": 118784403460800,
+   "verdict": "EXCEPTIONAL",
+   "word": "101111"
+  },
+  {
+   "c_w": 2,
+   "check_x": 262186,
+   "class": 42,
+   "lhs": 618676633600,
+   "o": 1,
+   "rhs": 118785309573888,
+   "verdict": "VALID-DECREASE",
+   "word": "010000"
+  },
+  {
+   "c_w": 101,
+   "check_x": 262187,
+   "class": 43,
+   "lhs": 451020702613504,
+   "o": 4,
+   "rhs": 118786215690432,
+   "verdict": "EXCEPTIONAL",
+   "word": "110101"
+  },
+  {
+   "c_w": 92,
+   "check_x": 262188,
+   "class": 44,
+   "lhs": 50114619572224,
+   "o": 3,
+   "rhs": 118787121810432,
+   "verdict": "VALID-DECREASE",
+   "word": "001101"
+  },
+  {
+   "c_w": 65,
+   "check_x": 262189,
+   "class": 45,
+   "lhs": 50114619572224,
+   "o": 3,
+   "rhs": 118788027933888,
+   "verdict": "VALID-DECREASE",
+   "word": "100101"
+  },
+  {
+   "c_w": 38,
+   "check_x": 262190,
+   "class": 46,
+   "lhs": 50114619572224,
+   "o": 3,
+   "rhs": 118788934060800,
+   "verdict": "VALID-DECREASE",
+   "word": "011100"
+  },
+  {
+   "c_w": 227,
+   "check_x": 262191,
+   "class": 47,
+   "lhs": 4059300495769600,
+   "o": 5,
+   "rhs": 118789840191168,
+   "verdict": "EXCEPTIONAL",
+   "word": "111101"
+  },
+  {
+   "c_w": 80,
+   "check_x": 262192,
+   "class": 48,
+   "lhs": 5568693796864,
+   "o": 2,
+   "rhs": 118790746324992,
+   "verdict": "VALID-DECREASE",
+   "word": "000011"
+  },
+  {
+   "c_w": 7,
+   "check_x": 262193,
+   "class": 49,
+   "lhs": 5568391745536,
+   "o": 2,
+   "rhs": 118791652462272,
+   "verdict": "VALID-DECREASE",
+   "word": "101000"
+  },
+  {
+   "c_w": 58,
+   "check_x": 262194,
+   "class": 50,
+   "lhs": 50116431855616,
+   "o": 3,
+   "rhs": 118792558603008,
+   "verdict": "VALID-DECREASE",
+   "word": "010110"
+  },
+  {
+   "c_w": 31,
+   "check_x": 262195,
+   "class": 51,
+   "lhs": 50116431855616,
+   "o": 3,
+   "rhs": 118793464747200,
+   "verdict": "VALID-DECREASE",
+   "word": "110010"
+  },
+  {
+   "c_w": 44,
+   "check_x": 262196,
+   "class": 52,
+   "lhs": 5568693796864,
+   "o": 2,
+   "rhs": 118794370894848,
+   "verdict": "VALID-DECREASE",
+   "word": "001001"
+  },
+  {
+   "c_w": 35,
+   "check_x": 262197,
+   "class": 53,
+   "lhs": 5568693796864,
+   "o": 2,
+   "rhs": 118795277045952,
+   "verdict": "VALID-DECREASE",
+   "word": "100001"
+  },
+  {
+   "c_w": 170,
+   "check_x": 262198,
+   "class": 54,
+   "lhs": 451061479051264,
+   "o": 4,
+   "rhs": 118796183200512,
+   "verdict": "EXCEPTIONAL",
+   "word": "011011"
+  },
+  {
+   "c_w": 89,
+   "check_x": 262199,
+   "class": 55,
+   "lhs": 451061479051264,
+   "o": 4,
+   "rhs": 118797089358528,
+   "verdict": "EXCEPTIONAL",
+   "word": "111001"
+  },
+  {
+   "c_w": 152,
+   "check_x": 262200,
+   "class": 56,
+   "lhs": 50120056520704,
+   "o": 3,
+   "rhs": 118797995520000,
+   "verdict": "VALID-DECREASE",
+   "word": "000111"
+  },
+  {
+   "c_w": 119,
+   "check_x": 262201,
+   "class": 57,
+   "lhs": 451069634560000,
+   "o": 4,
+   "rhs": 118798901684928,
+   "verdict": "EXCEPTIONAL",
+   "word": "101101"
+  },
+  {
+   "c_w": 98,
+   "check_x": 262202,
+   "class": 58,
+   "lhs": 50120056520704,
+   "o": 3,
+   "rhs": 118799807853312,
+   "verdict": "VALID-DECREASE",
+   "word": "010011"
+  },
+  {
+   "c_w": 85,
+   "check_x": 262203,
+   "class": 59,
+   "lhs": 451075071606784,
+   "o": 4,
+   "rhs": 118800714025152,
+   "verdict": "EXCEPTIONAL",
+   "word": "110110"
+  },
+  {
+   "c_w": 260,
+   "check_x": 262204,
+   "class": 60,
+   "lhs": 451085945798656,
+   "o": 4,
+   "rhs": 118801620200448,
+   "verdict": "EXCEPTIONAL",
+   "word": "001111"
+  },
+  {
+   "c_w": 179,
+   "check_x": 262205,
+   "class": 61,
+   "lhs": 451085945798656,
+   "o": 4,
+   "rhs": 118802526379200,
+   "verdict": "EXCEPTIONAL",
+   "word": "100111"
+  },
+  {
+   "c_w": 422,
+   "check_x": 262206,
+   "class": 62,
+   "lhs": 4059789823590400,
+   "o": 5,
+   "rhs": 118803432561408,
+   "verdict": "EXCEPTIONAL",
+   "word": "011111"
+  },
+  {
+   "c_w": 665,
+   "check_x": 262207,
+   "class": 63,
+   "lhs": 36538157346586624,
+   "o": 6,
+   "rhs": 118804338747072,
+   "verdict": "EXCEPTIONAL",
+   "word": "111111"
+  }
+ ],
+ "delta_sym": "(K - o_star*log2(3))/2",
+ "eps_den": 64,
+ "eps_num": 22,
+ "n0": 262144,
+ "o_star": 3,
+ "q": 3
+}

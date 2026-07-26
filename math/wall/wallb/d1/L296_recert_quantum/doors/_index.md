@@ -1,0 +1,36 @@
+---
+name: wall/wallb/d1/L296_recert_quantum/doors
+desc: |
+  Doors of L296: the open M >= 3 ramps (per-M minimum-N gauge
+  expected, not a kill) and the open corridor floor cell (17, 27),
+  which survives this claim's exact arithmetic.
+tags: []
+sources: []
+created: 2026-07-24T02:20:39Z
+updated: 2026-07-24T02:20:39Z
+---
+
+# wall/wallb/d1/L296_recert_quantum/doors
+
+[[wall/wallb/d1/L296_recert_quantum/_index|..]]
+
+[[wall/wallb/d1/L296_recert_quantum/doors/corridor_floor_cell/_index|corridor_floor_cell/]]:
+Open door: the corridor floor cell (17, 27). It survives this claim's exact
+arithmetic — 124^17 >= 41^17 2^27 with the ramp tight at 51 = 51 — and the
+survivor ladder above it is sparse. Whether a funded integral realizer inhabits
+the floor is not settled by the pair (funded form, ramp); the kill needs more
+than this claim's two constraints.
+
+[[wall/wallb/d1/L296_recert_quantum/doors/m3_ramps/_index|m3_ramps/]]: Open
+door: the re-certification ramps at M >= 3. The cone gives the first depth-M
+entry 3M <= 2k generally, but the exact per-segment deficit below FR3's cap is
+computed only at M = 2. The honest expectation is a per-M minimum-N gauge on
+funded segments, not a kill — at M >= 3 the corridor is wide and a bounded
+deficit cannot close it.
+
+***
+
+The two open faces of the re-certification quantum: the M >= 3 ramps
+(the cone speaks at every depth, but the exact deficit is computed
+only at M = 2) and the corridor floor cell (17, 27), which the pair
+(funded form, ramp) cannot kill.

@@ -1,0 +1,94 @@
+# tools
+
+Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
+ledger generator, and the reference linter.
+
+The package holds the logic the corpus's machine evidence shares, so every
+claim's `evidence/main.py` states its check against one set of exactly-defined
+primitives instead of restating them:
+
+- `tools.core.maps` -- the charter map `C`, the Terras shortcut map `T`, the
+  Syracuse odd-to-odd map, and their generalized `(m, b)` steps. Step counts are
+  never comparable across maps, so every function names its map.
+- `tools.core.dyadic` -- 2-adic and p-adic valuations, odd parts, and the
+  valuation of rationals.
+- `tools.core.words` -- parity words, their affine data
+  (`T^k(n) = (m^a n + rho) / 2^k`), residue-class words mod `2^k`, and exact
+  cycle realizers `rho / (2^k - m^a)`.
+- `tools.core.orbits` -- orbit iteration, hitting and stopping times, the
+  coefficient stopping time, and cycle detection. Whether an orbit reaches 1 is
+  the open question, so every search takes a required `max_steps` cap and
+  answers `None` at exhaustion.
+- `tools.core.exactlog` -- exact logarithm comparisons with integers only: the
+  sign of `a + b*log2(3)` and certified `log2` enclosures.
+- `tools.core.harness` -- the `Checker` pass/fail protocol and the standard
+  `evidence/main.py` argument parser (`--quick`).
+- `tools.core.ledger` -- the generator behind `math/lemmas.md`.
+- `tools.core.reflint` -- the repository reference linter.
+
+Everything computes with exact integer and `fractions.Fraction` arithmetic -- no
+floats anywhere.
+
+## Installation
+
+```shell
+pip install -e tools/
+```
+
+The editable install exposes the `tools` import package and the `tools` console
+script.
+
+## Usage
+
+Regenerate the claim ledger (`math/lemmas.md`, one row per claim) from claim
+`_index.md` frontmatter:
+
+```shell
+tools ledger --path math
+tools ledger --path math --check   # report staleness; exit 1 when stale
+```
+
+The math wiki regenerates the ledger automatically before every sweep via its
+`math/.wiki/wiki.py` hook (a `Wiki` subclass whose `update()` calls the same
+generator), so `wiki update --path math` keeps the view current.
+
+Lint every reference surface of the repository:
+
+```shell
+tools reflint --path .
+```
+
+The linter checks that every relative markdown path reference resolves
+(including plain cross-root links between `math/` and `wiki/`), that generated
+files regenerate to an empty diff, and -- once `lean/` exists -- that every
+tier-2 claim's `lean:` declaration appears in `lean/Manifest.json` and every
+claim-surface declaration there belongs to a tier-2 claim. While `lean/` is
+absent the manifest check is skipped with a note on stderr. Findings print as
+`path:line: message` diagnostics; the exit code is the contract (0 clean, 1
+findings).
+
+Library use from evidence code:
+
+```python
+import sys
+
+from tools import Checker, stopping_time
+
+checker = Checker()
+checker.check('27 stops', stopping_time(27, max_steps=1000) == 59)
+sys.exit(checker.finish())
+```
+
+## Development
+
+Run the suite from this directory:
+
+```shell
+python -m pytest
+```
+
+Lint:
+
+```shell
+ruff check . && ruff format --check .
+```

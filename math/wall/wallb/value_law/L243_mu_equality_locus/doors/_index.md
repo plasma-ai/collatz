@@ -1,0 +1,34 @@
+---
+name: wall/wallb/value_law/L243_mu_equality_locus/doors
+desc: |
+  Doors of L243: the open slack-threshold law (equality iff slack
+  below the strip width w_c(r)) and the dormant period-k
+  anchor-cycle generalization of the dichotomy.
+tags: []
+sources: []
+created: 2026-07-23T23:15:58Z
+updated: 2026-07-23T23:15:58Z
+---
+
+# wall/wallb/value_law/L243_mu_equality_locus/doors
+
+[[wall/wallb/value_law/L243_mu_equality_locus/_index|..]]
+
+[[wall/wallb/value_law/L243_mu_equality_locus/doors/anchor_cycle_generalization/_index|anchor_cycle_generalization/]]:
+Extend the last-step dichotomy and EQ-CHAR from period-1 anchor self-loops to
+period-k anchor cycles, with the (5, +1) 2-cycle {1, 3} and its block law
+rho'' = 25 rho + 7 2^E as the first worked instance. Dormant: named extension,
+no attempt recorded.
+
+[[wall/wallb/value_law/L243_mu_equality_locus/doors/slack_threshold_law/_index|slack_threshold_law/]]:
+The exact equality criterion as a slack law: EQ(r, E) iff the cell's slack is
+below the strip width w_c(r), with the measured widths r + 5 (c = -1, widening
+linearly) against 6, 3, 2, 1, 1 (c = +1, collapsing to 1 by r = 4). Open: the
+criterion is a recorded target, not a theorem.
+
+***
+
+Two doors: the slack-threshold law (open; the exact equality
+criterion as a one-inequality slack law) and the anchor-cycle
+generalization (dormant; the period-k extension of the dichotomy
+with the (5, +1) 2-cycle as first instance).

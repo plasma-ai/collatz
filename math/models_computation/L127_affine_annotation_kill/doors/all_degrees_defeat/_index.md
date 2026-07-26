@@ -1,0 +1,52 @@
+---
+name: models_computation/L127_affine_annotation_kill/doors/all_degrees_defeat
+desc: |
+  OPEN: extend the fixed-modulus AFFINE defeat to EVERY
+  finite-modulus-keyed limit representation of p -> N_p, consuming
+  the denominator-realization engine (L108) under L127's three
+  binding caveats: pump same-class unbounded d_p along a forced
+  component and show floor(rho_p/d_p) + 1 cannot be keyed on
+  p mod M because rho_p grows on a strictly different exponential
+  scale.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T17:40:00Z
+updated: 2026-07-23T17:34:44Z
+---
+
+# models_computation/L127_affine_annotation_kill/doors/all_degrees_defeat
+
+[[models_computation/L127_affine_annotation_kill/doors/_index|..]]
+
+***
+
+**Open** (specified, unstarted from this page's
+perspective; an all-degrees annotation-kill claim,
+[[models_computation/L109_all_degrees_annotation_kill/_index|L109]],
+stands in the area and is owned elsewhere — this door records the
+construction as it consumes THIS page's engine).
+
+Goal: extend the fixed-modulus affine defeat to EVERY
+finite-modulus-keyed limit representation of
+p -> N_p = floor(rho_p/d_p) + 1 — polynomial forms of any degree,
+and beyond. The specified route consumes the denominator
+realization engine
+([[models_computation/L108_denominator_realization/_index|L108]], a
+sibling cluster's claim): along any
+linear Parikh component of an automatic family with infinitely many
+valid words, the denominators d_p meet each residue class they
+touch infinitely often with pairwise-distinct unbounded values.
+Binding caveats from
+[[models_computation/L127_affine_annotation_kill/_proof|_proof]]
+sec. 6: quantify over the REALIZED residue set of the component
+only (possibly proper in the admissible set); the parity-prefix
+word class is assumed by the forcing clause; and the rho side is
+load-bearing (d is sign-blind, so a denominators-only argument
+would be unsound against the b = -1 mirror). First move: fix M;
+take a component forced by the unbounded-ones clause; pump one
+compatible period to get same-class unbounded d_p; show
+floor(rho_p/d_p) + 1 cannot be keyed on p mod M because rho_p grows
+on a strictly different exponential scale — the two-exponential
+structure of _proof.md secs. 2-3. Expected artifact: a proof page plus
+exact certificates for m in {3, 5}, b = +-1.

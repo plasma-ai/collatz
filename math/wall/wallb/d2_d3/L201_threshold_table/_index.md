@@ -1,0 +1,279 @@
+---
+name: wall/wallb/d2_d3/L201_threshold_table
+desc: |
+  L201 (door-3 anchor-family threshold table): every
+  polynomial-in-log rate delta(x) = c/t(x)^p still contradicts
+  MARF schedule-validity on the anchor (CLIMB) family alone, with
+  shallow committed witnesses; the exact survival boundary of the
+  anchor face is the correction scale Theta(1/x) — a necessary
+  ceiling with an achievable witness, not a sufficient class. The
+  budget scissors: p <= 1 forces yet dies by the same cone;
+  anchor-surviving Theta(1/x) forces nothing. Map: T, q = 3.
+tags: []
+sources: []
+id: L201
+statement: |
+  q = 3 throughout; T is the 2-branch map T(x) = (3x+1)/2 for odd
+  x, x/2 for even x (the shared tools package fixes the map
+  definitions; general-q displays use T_q(x) = (qx+1)/2 for odd x,
+  q odd >= 3, L_q = log2 q, and carry no general-q claim). MARF
+  class over a template (K, m, U) as in L167:
+  R(x) = alpha*log2 x + sum_{u in U} beta_u nu2(u(x)) +
+  gamma_{x mod 2^m}, with U = U_PRIMARY = {x, x+1, x-1, x+3, 3x+1}
+  committed (general finite U over the block aggregates
+  B1 = sum of beta_u over u = c(x+1), B0 = sum over u = cx, under
+  the genericity proviso of L167's Blocks note). SCHEDULE
+  VALIDITY: delta is ANY function {n >= n0} -> (0, infinity) — no
+  decay rate, no monotonicity, no shape or vanishing assumption;
+  R is delta(.)-valid above n0 iff R(T^K(x)) - R(x) <= -delta(x)
+  for every x >= n0. Scaling note (the named escape coordinate):
+  R is lambda*delta(.)-valid iff lambda^{-1} R is delta(.)-valid,
+  so the positive-schedule class is closed under the fixed-delta
+  kill's normalization move, but a NON-CONSTANT shape cannot be
+  normalized to delta = 1 — the schedule genuinely leaves the
+  hypothesis class L167 killed. Log-scale convention:
+  t(x) := floor(log2 x) = bit_length(x) - 1.
+  ANCHOR (CLIMB) FAMILY: x_0 == -1 mod 2^t (t >= K + m + 6),
+  parity word 1^K, exact endpoint identity
+  2^K x_K = 3^K x_0 + c_K with c_K = 3^K - 2^K; realized window
+  response EXACTLY Delta R = E_C + alpha*eps_C(x_0), where
+  E_C := alpha*K(L3 - 1) - K*B1 (the climb limit expression),
+  eps_C(x_0) := log2(1 + y_C), y_C := c_K/(3^K x_0) rational and
+  Theta(2^{-t}); the increment vector is constant in (t, w) and
+  Delta gamma = 0.
+  THEOREM (i) — every polynomial-in-log rate contradicts. Let
+  delta(x) = c/t(x)^p with c > 0 rational, p >= 0 integer (s1 is
+  p = 1, s2 is p > 1, p = 0 the fixed reference). For every MARF
+  whose climb limit expression satisfies E_C >= 0 (the kill-cone
+  side; both alpha signs occur), the anchor family produces
+  windows violating delta(.)-validity above every n0, by three
+  exact cases: E_C > 0 — any member with |alpha|*2*y_C(x_0) < E_C
+  violates (Delta R >= E_C - |alpha|*2y_C > 0 > -delta(x_0), by
+  the adverse upper bound log2(1+y) < 2y), and all sufficiently
+  deep members qualify since y_C = Theta(2^{-t}); E_C = 0 with
+  alpha >= 0 — EVERY member violates (Delta R = alpha*eps_C >= 0
+  > -delta); E_C = 0 with alpha < 0 — Delta R = -|alpha|*eps_C
+  < 0, and depth t is a witness as soon as delta(x_0) >=
+  |alpha|*2y_C(x_0), which holds at every
+  t >= max(4p^2, 2*log2(8|alpha|/c), K + m + 6) via the two power
+  bounds 2^{t/2} >= t^p (t >= 4p^2) and 2^{t/2} >= 8|alpha|/c,
+  combined with y_C < 2^{1-t}. Witness depths are shallow: on the
+  committed grid (K in {2, 4, 8, 12}, c in {1/100, 1/2, 1, 4,
+  100}, p in {0, 1, 2, 3, 5}; 100 cells) every witness sits at
+  t <= 33 (the maximum at c = 1/100, p = 5), each re-verified at
+  t + 60 and at a member exceeding 2^180; every cell reads
+  CONTRADICTS.
+  THEOREM (ii) — the survival boundary of the anchor face is the
+  correction scale. NECESSITY: any schedule the anchor family
+  cannot refute at the cone boundary (E_C = 0, alpha < 0)
+  satisfies delta(x) <= |alpha|*eps_C(x) < |alpha|*2*y_C(x) at
+  every member, i.e. delta = O(1/x) = O(2^{-t}) pointwise along
+  the family — so every c/t^p rate (all of s1 and s2) sits above
+  the scale and dies. ACHIEVABILITY: the exhibit schedule
+  delta_C(x) := |alpha|*y_C(x)/(1 + y_C(x)) (rational, positive,
+  vanishing, Theta(1/x)) satisfies delta_C(x) < |alpha|*eps_C(x)
+  at EVERY member (the adverse lower bound log2(1+y) > y/(1+y)),
+  so the cone-boundary instance — canonically alpha = -1,
+  B1 = -(L3 - 1), B0 = 0 — is delta_C(.)-consistent with the
+  ENTIRE anchor family. The threshold is two-sided: a necessary
+  ceiling with an achievable witness, NOT a sufficient class (a
+  large enough Theta(1/x) constant re-crosses |alpha|*eps_C at
+  every member). The schedule never touches R's response — the
+  anchor response stays affine in the recession parameters; the
+  schedule only moves the constraint's right-hand side, and (i)
+  shows it never moves it enough at any polynomial-in-log rate.
+  The full-system kill at every remaining rate, including the
+  anchor-surviving ones, is L202.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-07-24T03:20:00Z
+updated: 2026-07-24T03:17:34Z
+---
+
+# wall/wallb/d2_d3/L201_threshold_table
+
+[[wall/wallb/d2_d3/_index|..]]
+
+[[wall/wallb/d2_d3/L201_threshold_table/_proof|_proof]]: Proof of the door-3
+anchor-family threshold: the elementary one-sided logarithm bounds, the exact
+anchor endpoint identity and response formula, the three-case contradiction at
+every c/t^p rate with explicit witness-depth arithmetic, and the two-sided
+correction-scale boundary (necessity by the adverse upper bound, achievability
+by the exhibit delta_C).
+
+[[wall/wallb/d2_d3/L201_threshold_table/doors/_index|doors/]]: Doors on the
+threshold table: the priced Theta(1/x) anchor-face sliver (walled inside the
+format by L202; its residue points outside door 3).
+
+[[wall/wallb/d2_d3/L201_threshold_table/evidence/_index|evidence/]]: Fresh
+machine evidence for L201 on the shared harness: enclosure selftest, anchor
+family structure to 2^248, the cancellation identity at q in {3, 5, 9}, the
+100-cell threshold grid (all CONTRADICTS, witnesses <= 33, persistence at t + 60
+and past 2^180), witness-depth arithmetic, the survival exhibit as an exact
+identity, and a runtime cross-check against the canonical evaluator in L167's
+landed evidence. Runtimes: --quick ~0.1 s; full ~0.1 s. Exit 0 = green.
+
+***
+
+**Significance.** The quantitative half of the door-3 closure: the
+vanishing-schedule door asked "below what decay does the climb family
+stop contradicting?", and this row answers it exactly — the anchor
+face's survival boundary is the correction scale Theta(1/x) =
+Theta(2^{-t}), exponentially below every polynomial-in-log rate. Both
+of the door's registered shapes (s1 = c/t, s2 = c/t^p with p > 1) sit
+above the scale and die on the anchor family alone, with shallow
+committed witnesses. The boundary exhibit delta_C is a threshold
+witness, not a candidate: what survives the anchor face still dies
+under the schedule-uniform kill
+[[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202]], which
+closes the class at every pointwise-positive schedule through the
+DESC and jump families.
+
+**Conventions.** Map convention T (shortcut), q = 3 fixed; general-q
+displays (L_q = log2 q) are mechanism notes at q in {3, 5, 9}, never
+a general-q claim. Exact arithmetic only: integers and rationals;
+"CONTRADICTS" means an explicit window violating schedule-validity,
+certified by exact rational and integer-power arithmetic; verdict
+words are spelled out and no inequality is displayed in decimals.
+Sign decisions on limit expressions a + b*L3 route through a
+certified enclosure ladder p/s < L3 < (p+1)/s re-proved from the
+big-int computation of 3^s at every evidence run (strict since 3^s
+is odd) — fail-loud, never guessed. Member-level inequalities in the
+correction eps(x) = log2(1 + y) use the one-sided rational bounds
+log2(1+y) < 2y and log2(1+y) > y/(1+y) (elementary; proved on
+_proof.md), always taken on the adverse side of the decision being
+certified.
+
+**The four families.** The anchor family above is one of four exact
+member families over the template (the recession directions of
+L167's kill, re-derived fresh): CLIMB (the anchor; word 1^K, exact
+endpoint identity, response E_C + alpha*eps_C with vanishing
+correction), DESC (x_0 = 2^t(2w+1), word 0^K, response
+E_D := -K*alpha - K*B0 EXACTLY with zero correction), JUMP_X1
+(x_0 = 2^K y with y a CLIMB member: word 0^K, zero correction, the
+potential-form coordinate jumps by nu2(y + 1) >= t while every other
+coordinate stays constant in t), and JUMP_X (x_0 = 2^{K-1} z with
+3z + 1 = 2^{t+1} v, v odd: word 0^{K-1} 1, the nu2(x) coordinate
+jumps by t - (K - 1)). The cancellation identity
+E_C + (L3 - 1)*E_D = -K*B1 - K*(L3 - 1)*B0 holds identically in
+(alpha, B0, B1) — per-coordinate exact in the ring of linear
+expressions over Q[L3], machine-verified also at q in {5, 9}. This
+row consumes only the anchor family; the identity and the other
+three families carry L202's kill and are stated here because the
+threshold's "anchor face alone" scoping is meaningful only against
+them.
+
+**Budget and forcing (the scissors).** What the schedules would have
+forced, budget-phrased over named profile inventories — no claim
+about which profiles real orbits realize. Along any T-orbit staying
+above n0, one T-step raises the log-scale by at most 1, so window
+starts satisfy t(x_{jK}) <= t(x_0) + jK. For p <= 1 (all of s1) the
+depletion budget sum_j delta(x_{jK}) >= sum_j c/(t_0 + jK) DIVERGES
+along EVERY above-n0 orbit — s1-validity would have forced
+R -> -infinity with no profile exceptions, fixed-delta-strength
+forcing: s1 died at the bar carrying full forcing, so the weakening
+never bought anything where it mattered. For p > 1 (s2) the budget
+converges along every positive-log-drift profile (the profile the
+anchor family itself realizes at maximal drift) — the forced
+conclusion degrades to a finite total decrease: nothing forces
+there; profiles with sub-polynomial scale growth keep an infinite
+budget, and the quantifier ranges over growth profiles, not
+proven-realized orbits (inventory fence explicit). At the
+anchor-surviving scale Theta(1/x) the budget sum 2^{-t(x_{jK})} is
+finite along every geometric-growth profile and infinite only on
+maximally-lingering sub-geometric profiles: distinctness of orbit
+values caps a level's visits at ~2^L/K windows, making the per-level
+budget Theta(1/K), which sums to infinity over levels. The scissors:
+rates slow enough to force (p <= 1) are killed by the same cone that
+kills fixed delta; rates fast enough to survive the anchor face
+force nothing on geometric-growth profiles — and L202 kills every
+pointwise-positive rate regardless, so the blades close with no gap.
+The program-ledger verdict line, verbatim: p <= 1 forces yet dies by
+the same cone; anchor-surviving Theta(1/x) forces nothing.
+
+**Fences.**
+
+- The threshold is a statement about the ANCHOR FACE ALONE: theorem
+  (ii)'s survival is survival of one family's constraints, not
+  validity of any certificate — the full system kills the surviving
+  scale (L202, through DESC exactness and jump
+  schedule-blindness).
+- Necessity in theorem (ii) is pointwise along the anchor family at
+  the cone boundary; no uniform constant across members is claimed,
+  and no claim is made for MARFs off the kill-cone side E_C >= 0
+  (those die on other faces; L202 disposes of them uniformly).
+- q = 3 is the committed statement; the mechanism (families,
+  identities, witness arithmetic) is machine-checked at
+  q in {3, 5, 9} with climb gain K(L3 - 1) generalizing to
+  K(L_q - 1), and no general-q theorem is claimed.
+- The budget analysis is phrased over named profile inventories
+  (geometric-growth, positive-log-drift, maximally-lingering
+  sub-geometric); which profiles real divergent orbits realize is
+  an orbit-structure input no certificate in this program supplies.
+  A fence-bounded not-found is a fence datum, not a non-existence
+  datum.
+
+**Scope.** The MARF class, the block aggregates B1/B0, and the
+genericity proviso for general finite U are L167's (cited bare, as
+is the fixed-template kill this row's schedules tried to escape).
+The threshold consumes nothing in-cluster; it is consumed by
+[[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202]] (which
+shares the family and identity infrastructure) and by
+[[wall/wallb/d2_d3/L203_s3_confrontation/_index|L203]] (whose
+potential-indexed schedules subsume through L202). The door-2
+growing-window stratum (L301, L246, L247, L248 in this lane) is
+disjoint terrain: there the window LENGTH grows with the start;
+here the window is fixed at K and only the schedule's right-hand
+side moves.
+
+**Area frame.** [[wall/_index|The wall chapter's threshold discipline
+run to both sides: the vanishing-schedule question gets an exact
+boundary — every polynomial-in-log rate dies on the anchor family alone
+while the surviving Theta(1/x) scale forces nothing — so the scissors
+close with no gap and the sliver is walled where it stands]].
+
+**Standing.** Proved; the evidence re-derives every load-bearing
+numeric (family structure, the cancellation identity, the 100-cell
+grid with witness depths, persistence at t + 60 and past 2^180, and
+the survival exhibit as an exact identity at every grid member).
+The claim survived an independent adversarial verification charged
+to refute it (frozen report, cited by author): the verifier's own
+harness proved the climb excess over (3/2)^K lies in
+(1, 1 + 2^{2-t}) exactly for t in 8..40 — the Theta(2^{-t})
+correction scale is real — and attacked witness persistence through
+t = 40, finding reversal impossible in range. Verification context
+is cited by report and author throughout this lane, never by lot
+letter: the frozen archives carry two lot-letter systems offset by
+one, a reading hazard noted once here. An archival header of the
+source proof page carried a stale tier line and a stale suite count
+(11 vs 12 checks) — both repaired by errata in the old
+record; the corrected figures are the ones rebuilt here. Old-world
+verification history does not transfer as tier: filed tier 0, the
+area verification ceremony re-grades.
+
+## Roadmap
+
+- [x] Proved: every polynomial-in-log rate c/t^p contradicts
+  schedule-validity on the anchor family alone — 100-cell grid all
+  CONTRADICTS, witnesses at t <= 33, persistent at t + 60 and past
+  2^180.
+- [x] Two-sided boundary of the anchor face delivered: Theta(1/x)
+  necessity plus the achievable exhibit delta_C — a ceiling with a
+  witness, not a sufficient class.
+- [x] Evidence leg green (exact rational arithmetic, certified
+  enclosure ladder, runtime cross-check against L167's canonical
+  evaluator).
+- [x] The Theta(1/x) sliver priced and walled
+  ([[wall/wallb/d2_d3/L201_threshold_table/doors/theta_1x_sliver/_index|theta_1x_sliver]]):
+  both residue conditions point outside door 3.
+- [ ] Tier re-grade: filed tier 0; no prior scrutiny transfers as
+  tier, and L202/L203 already consume this row's family and identity
+  infrastructure.
+
+**Next:**
+
+1. Put the row through the area verification ceremony — it is
+   load-bearing for L202 and L203, and its hardening record names
+   concrete attacks (climb-excess enclosure, witness persistence) for
+   a verifier to retry fresh.

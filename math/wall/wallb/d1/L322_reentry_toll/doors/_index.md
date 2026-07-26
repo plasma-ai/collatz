@@ -1,0 +1,37 @@
+---
+name: wall/wallb/d1/L322_reentry_toll/doors
+desc: |
+  Doors of L322: the one open cell routed to this claim -- the
+  second-germ consumption read (build-heads P6), asking whether a
+  typed consumption battery certifies the v_2(x + 7) corridor
+  pricing as a legitimate sign-read. The aperiodic-mixing residual
+  and the s5 admission bar are statement-level scope, not doors.
+tags: []
+sources: []
+created: 2026-07-24T03:04:37Z
+updated: 2026-07-24T07:19:39Z
+---
+
+# wall/wallb/d1/L322_reentry_toll/doors
+
+[[wall/wallb/d1/L322_reentry_toll/_index|..]]
+
+[[wall/wallb/d1/L322_reentry_toll/doors/build_heads_p6/_index|build_heads_p6/]]:
+Open door: the second-germ consumption read (the build-heads ledger's P6 cell).
+Does a consumption battery of L333's type, extended to sign-reads, type this
+claim's v_2(x + 7) corridor pricing as a legitimate sign-read (CONSUMING) or as
+blind? The companion supercritical-sign cell (P5) was delivered CONSUMING (owner
+acceptance unrecorded -- settled-with-caveat); P6 is the remaining open cell. A
+typing/funding verdict, not a mathematical result.
+
+***
+
+One door. TL1/TL2/TL3/SG close the periodic road and price the
+consecutive one; what remains open on this claim is not a proof gap
+but a typing question -- whether the datum that pays the corridor's
+prices (v_2(x + 7), SG's second germ) is certified as a legitimate
+sign-read by a consumption battery. That cell is recorded as the
+build-heads P6 door. The claim's mathematical residual (aperiodic
+within-fence mixing) is stated in the statement as named scope,
+pinched from the other side by L260's entropy bulk -- it is another
+claim's terrain, not a door here.

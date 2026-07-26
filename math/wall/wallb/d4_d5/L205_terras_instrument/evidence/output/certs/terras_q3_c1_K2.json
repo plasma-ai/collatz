@@ -1,0 +1,52 @@
+{
+ "K": 2,
+ "c": 1,
+ "classes": [
+  {
+   "c_w": 0,
+   "check_x": 1028,
+   "class": 0,
+   "lhs": 1056784,
+   "o": 0,
+   "rhs": 12681408,
+   "verdict": "VALID-DECREASE",
+   "word": "00"
+  },
+  {
+   "c_w": 1,
+   "check_x": 1025,
+   "class": 1,
+   "lhs": 9461776,
+   "o": 1,
+   "rhs": 12607500,
+   "verdict": "VALID-DECREASE",
+   "word": "10"
+  },
+  {
+   "c_w": 2,
+   "check_x": 1026,
+   "class": 2,
+   "lhs": 9486400,
+   "o": 1,
+   "rhs": 12632112,
+   "verdict": "VALID-DECREASE",
+   "word": "01"
+  },
+  {
+   "c_w": 5,
+   "check_x": 1027,
+   "class": 3,
+   "lhs": 85525504,
+   "o": 2,
+   "rhs": 12656748,
+   "verdict": "EXCEPTIONAL",
+   "word": "11"
+  }
+ ],
+ "delta_sym": "(K - o_star*log2(3))/2",
+ "eps_den": 4,
+ "eps_num": 1,
+ "n0": 1024,
+ "o_star": 1,
+ "q": 3
+}

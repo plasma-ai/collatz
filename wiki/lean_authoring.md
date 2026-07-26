@@ -1,0 +1,280 @@
+---
+name: lean_authoring
+desc: |
+  Mechanics of authoring claim folders under lean/ on this toolchain:
+  build-loop discipline, the WIP staging pattern that keeps proved
+  cards from surfacing partial triples, mathlib name drift on the
+  pinned version, proof-tactic patterns that recur in kernel masonry
+  (omega's cliffs, cast and atom discipline), the kernel-scale decide
+  doctrine for big-data proofs, and the statement-fidelity and data
+  shapes that survive audit. Complements anatomy.md (tiers/audit
+  law); this page is the tooling how-to.
+created: 2026-07-24T06:42:50Z
+updated: 2026-07-24T21:12:48Z
+---
+
+# lean_authoring
+
+The audit law (rigid triple, axiom hygiene, manifest) lives in
+[[anatomy|anatomy]]; this page is the practical layer a mason needs on the
+pinned toolchain (lean4 v4.32.0-rc1, mathlib per `lean/lake-manifest.json`).
+
+## Build loop
+
+- `lake exe cache get` once per fresh worktree, then build. This lake rejects
+  `-j4` ("unknown short option") — omit the flag; module builds are near-serial
+  anyway.
+- Iterate with targeted builds: `lake build Collatz.<Area>.<Claim>.<Leaf>`. A
+  leaf builds in ~1-10 s once mathlib is cached.
+- Regenerate `lean/Manifest.json` with `lake exe audit --emit` after landing;
+  `--check` must be green at every commit. `--emit` needs a FULL `lake build`
+  first (it imports every glob module's `.olean`) — a targeted build of your own
+  claim is not enough.
+- The module docstring `/-! -/` comes AFTER the import block, never before it.
+- Instance names must be unique library-wide: the audit imports every glob
+  module into one environment, so duplicate instance names across files collide
+  ("environment already contains ...") — suffix instance names per file.
+
+## Staging discipline for proved cards
+
+Anything under `lean/Collatz/` is globbed into the library, so a half-built
+claim folder is a live audit/reflint subject: a namespace without `statement`
+fails the audit, and a statement-only surface for a `status: proved` card fails
+reflint the moment the manifest surfaces it. Until the triple is complete and
+green, keep WIP sources outside `lean/` (node scratch) or complete
+Statement+Proof in the same landing; never let a partial proved surface reach a
+commit.
+
+## Mathlib name drift on this pin
+
+- `Finset.range_succ` → `Finset.range_add_one`; to peel a range sum at zero
+  instead of at the top, `Finset.sum_range_succ'` exists.
+- `Finset.card_insert_of_not_mem` → `Finset.card_insert_of_notMem` (the `notMem`
+  spelling is the pattern for several `not_mem` names)
+- `Finset.lcm` needs `import Mathlib.Algebra.GCDMonoid.Finset` (and `.Nat` for ℕ
+  instances); `Finset.lcm_eq_zero_iff` returns `∃ x ∈ s, f x = 0`, not the
+  Set-image form.
+- `Finset.mul_sum` needs `import Mathlib.Algebra.BigOperators.Ring.Finset` — the
+  same import also lets `push_cast` move ℕ-casts through `Finset.sum` (without
+  it the cast sits on the sum and `ring` fails on the cast mismatch).
+- `sub_dvd_pow_sub_pow` (`x - y ∣ x^n - y^n`) lives in
+  `Mathlib.Algebra.Ring.GeomSum`.
+- `Nat.dvd_sub'` → `Nat.dvd_sub` (the unprimed name now carries the
+  no-hypothesis truncated-subtraction statement).
+- `le_or_lt` → `le_or_gt`.
+- `pow_le_pow_left` → `pow_le_pow_left₀` (the bare name is gone; only the
+  ordered-monoid `pow_le_pow_left'` remains for the hypothesis-free shape). The
+  div/lt iffs are likewise the `₀` forms (`div_le_iff₀` etc.).
+- `Nat.pos_pow_of_pos` → `Nat.pow_pos` (exponent implicit; prefer
+  `Nat.two_pow_pos` for powers of two).
+- `Int.even_iff_not_odd` → `Int.not_odd_iff_even`.
+- `push_neg` → `push Not` (the tactic is deprecated on this pin and warns on
+  every use); targeted `rw [not_le]` / `simp only [not_or]` work as
+  alternatives.
+- Names that DO exist and pay off: `pow_le_pow_right₀` (from `1 ≤ a`),
+  `zpow_le_zpow_right₀`, `zpow_right_injective₀`; `Padic.norm_p` and
+  `Padic.norm_eq_zpow_neg_valuation` + `Padic.valuation_intCast`;
+  `ZMod.natCast_eq_zero_iff`; `Nat.dvd_prime_pow` (takes `Nat.Prime` directly);
+  `List.getD_eq_getElem` (needs `import Mathlib.Data.List.GetD` — not transitive
+  from analysis files); `Nat.mul_le_mul` (signature-roulette-free).
+- `Int.dvd_gcd` elaborates its target against a coerced `Int.gcd` poorly
+  (metavariable mismatch on the ℕ→ℤ cast); when the goal is
+  `d.natAbs ∣ Int.gcd a b`, go through ℕ instead:
+  `Nat.dvd_gcd (Int.natAbs_dvd_natAbs.mpr _) dvd_rfl` unifies since `Int.gcd`
+  unfolds to the natAbs `Nat.gcd`.
+- `Nat.lt_two_pow` → `Nat.lt_two_pow_self`; `Nat.le_mul_of_pos_left` is
+  `a ≤ b * a` (mind the argument order); `Nat.pow_dvd_pow_iff_le_right` is the
+  core-namespace spelling (the root name does not resolve).
+- `Finset.sum_Ico_succ_top` needs
+  `import Mathlib.Algebra.BigOperators.Intervals`;
+  `Finset.sum_eq_sum_Ico_succ_bot` peels a sum at the bottom.
+- `Int.prime_three` needs `import Mathlib.Data.Nat.Prime.Int`; ℕ lattice/`sInf`
+  work wants `import Mathlib.Order.Lattice.Nat` (not `Data.Nat.Lattice`), and
+  `sInf`-based defs need `noncomputable`.
+- The ordered-field iff `mul_le_mul_right` is gone — use
+  `le_of_mul_le_mul_right h hc`; `inv_le_inv_of_le` is gone but
+  `one_div_le_one_div_of_le` survives; the squares iff is
+  `pow_le_pow_iff_left₀ (0 ≤ a) (0 ≤ b) (n ≠ 0)`.
+- `tendsto_atTop_add_const_left` is not on this pin — compose
+  `tendsto_natCast_atTop_atTop` with `.const_mul_atTop` and close the affine
+  comparison by `linarith` against a `ring`-proved expansion.
+- `exists_pow_lt_of_lt_one` lives in `Mathlib.Algebra.Order.Archimedean.Basic`;
+  `List.mem_map_of_mem` takes the membership alone (`f` implicit);
+  `Finset.sup'`/`Finset.le_sup'` want the function explicit or instance search
+  sticks on a metavariable (and `sup'` avoids the `DecidableEq` that
+  `Finset.image` + `max'` demands).
+
+## Tactic patterns that recur in kernel masonry
+
+- **omega closes the arithmetic core** of orbit/carry lemmas: it handles `/ k`,
+  `% k`, and `k ∣ _` for literal `k` natively (the literal-divisibility bridge
+  derives and refutes through `%` facts). Its limit is nonlinearity — omega is
+  LINEAR Presburger, so products and variable-exponent powers are opaque atoms,
+  and it does not know `0 ≤ 2^m` for variable `m`. Pre-abstract every product of
+  two non-literal terms into a single atom by stating the rebalanced identity
+  yourself (`have h : x = 2 * (A * Q) + d := by ... ring`), then let omega work
+  over the atoms. State identities so the SAME syntactic atom appears in
+  hypothesis and goal. Give it parity explicitly — a `% 2` fact or an `Odd`
+  destructured into `2*k+1` — rather than hoping it sees evenness through a
+  product.
+- **omega's big-coefficient cliff**: omega spins (whnf/isDefEq timeout)
+  eliminating variables bound by ~10^11-scale coefficients, and it reads ALL
+  hypotheses — one big-literal hypothesis poisons an otherwise trivial goal.
+  Fix: repackage the big fact as a small-coefficient existential (via linarith),
+  `clear` the big-literal hypothesis, `revert`+`generalize` def-terms to atoms,
+  then omega. Raising `maxHeartbeats` does NOT fix it, and `set X := e with hX`
+  does not shield — `hX` is still read.
+- **omega drops division of a nonlinear atom SILENTLY**:
+  `A + 1 = 2 * ((A + 1) / 2)` with `A` a product atom fails with no error about
+  the division. Use division-free routes: destructure `Odd` to get the cofactor
+  directly, or prove a `%` fact (omega-fine) and convert with
+  `Int.dvd_of_emod_eq_zero`.
+- **The eta trap**: a lambda passed where a function argument is expected
+  unifies as `fun i => e i`, and omega (or any atom-matching tactic) then treats
+  `f (fun i => e i)` and `f e` as DIFFERENT atoms. Pass the argument named
+  (`(e := e)`) so it stays eta-reduced.
+- **Pigeonhole on finite walks**: `Fintype.exists_ne_map_eq_of_card_lt` on
+  `fun i : Fin (N+1) => step^[(i : ℕ)] s` gives the collision;
+  `Function.iterate_add_apply` moves the collision along the orbit.
+- **Words as `List`, runs as `foldl`**: `List.foldl_append` splits a run across
+  `++`; a run on `List.replicate t a` is `(fun q => step q a)^[t]` by induction
+  on `t` — this is the bridge from word runs to iterate lemmas.
+- **Beta-redexes block `rw`/`exact_mod_cast`**: after
+  `refine ⟨fun x => ..., ...⟩` or instantiating a lambda-valued def, `show` the
+  beta-reduced form first, then rewrite.
+- **Keep cast heads atomic** when a later lemma consumes them: a full
+  `push_cast` destroys `((n : ℕ) : ZMod M)` heads and unfolds abbrevs into sums
+  (atom mismatch). Rewrite one layer (`Nat.cast_mul`) or
+  `rw [sub_le_iff_le_add]; exact_mod_cast h` instead of `zify at h`.
+- **`rw [h]` rewrites ALL occurrences** including subterms: scope with
+  `conv_lhs =>`, or order numeral rewrites last. `rw [← h]` with `h : -1 = 1`
+  rewrites every `1` — use `linear_combination -h` for a one-occurrence sign
+  flip.
+- **`rw` auto-closes goals that become refl-true** (e.g. `1 + 4199 ≤ 4200` after
+  a length rewrite — defeq numerals), so a trailing `norm_num` then errors "No
+  goals". Expect trailing tactics to be sometimes unreached after `congr 1`/`rw`
+  on defeq pow splits.
+- **ℕ-subtraction defeq is quirky**: `p - (i+1) ≡ p - i - 1` is defeq (`rfl`
+  works), but `0 + L = L` and `p - p = 0` are NOT for variables, and
+  `2^m + 1 - 1` needs `Nat.add_sub_cancel` (explicit arguments on this pin).
+- **Set-membership anonymous constructors** under a `⊆` application need the
+  membership type annotated (`h (show p ∈ S from ⟨..⟩)`) or elaboration strands
+  metavariables.
+- **Tactics need their imports**: a file importing only `Collatz.Core` plus the
+  common Data imports (`ZMod.Basic`, `List.Rotate`) has almost NO mathlib
+  tactics — import
+  `Mathlib.Tactic.{Linarith,LinearCombination,NormNum,Ring,FieldSimp}`
+  explicitly as needed; "unknown tactic" means a missing import.
+  `linear_combination` is the tool of choice for ℕ product identities: state the
+  identity addition-only (no truncated subtraction), `zify`, then supply the
+  mod-equation/Bezout combination as coefficients.
+
+## Kernel-scale decide
+
+`decide` is fine, sized right — and the size that is right depends on which
+evaluator runs it. Finset-lcm values, small-machine verdicts, and short
+`collatzT^[l]` orbits kernel-decide in milliseconds; the patterns below make far
+larger inventories tractable. A leg that stays intractable after them is scoped
+out (with the parent) rather than ground at by wall-clock — but that wall is the
+evaluator's, not the mathematics': a sharper reduction reopens the leg (the
+accumulator twin below is exactly such a reopening). `native_decide` is
+forbidden corpus-wide regardless of scale.
+
+- **`decide +kernel` is the flag for big-data decides**: plain `by decide`
+  pre-evaluates the Decidable instance in the ELABORATOR (maxRecDepth 512,
+  heartbeat-limited whnf) and dies on 100+-item list literals, big-literal
+  `Nat.decidableBallLT`, or exponents past the threshold; `+kernel` hands
+  evaluation to the kernel — GMP-accelerated bignums, no depth or heartbeat
+  limit. Comparisons of 10^90000-scale literals, several-thousand-cell Int
+  ediv/emod tables, and multi-hundred-word witness tables all run in seconds
+  there.
+
+- **The kernel has no runtime limit, so quadratic definitions wall**: when a
+  recursive def recomputes an O(n) subterm per constructor (e.g. a word cost
+  re-folding `wordK v` at every letter), kernel evaluation is Θ(n²) PER CALL,
+  and chunking the sweep does not save you — a thousand-rotation sweep can burn
+  30+ minutes of kernel reduction without converging. The fix is the
+  **accumulator twin**: define a one-pass twin carrying the recomputed quantity
+  in its result (invariant `.2 = q ^ wordK w`, one-to-two GMP ops per letter),
+  prove equivalence by structural induction
+  (`simp [twin, ih, orig, pow_succ, mul_comm]` closes the letter cases), and
+  decide through the twin. CRITICAL: bind the recursive result ONCE via
+  `match wordCP q v, b with ...` — projecting `(wordCP q v).1` and `.2`
+  separately duplicates the recursive call; match-binding lets the kernel's whnf
+  cache share it and gives true linearity. In-tree shape:
+  `Collatz/Wall/L261_CfLadderFloors/Cells.lean`
+  (`wordCP`/`wordCP_spec`/`chkRot1054`).
+
+- **Split big decides across declarations**: even with a linear evaluator, one
+  `decide +kernel` sweeping the whole inventory blows memory — the whnf cache
+  grows superlinearly within a single kernel session (a full sweep dies at 6+ GB
+  while eighth-size chunks run ~10 s each). A fresh kernel invocation per
+  declaration means a bounded cache. Assemble with a spec lemma
+  `∀ m, lo ≤ m → m < lo + n → P m` per chunk fact, a `by_cases (r % N < bound)`
+  ladder, and omega.
+
+- **The elaborator also evaluates during instance SYNTHESIS**:
+  `∀ n < 17045, ...` can blow heartbeats before any decide runs. If the
+  bounded-∀ is pure Presburger (ground moduli, literal bounds), skip decide
+  entirely — `intro`s + `omega` is instant.
+
+- **Never index into big list literals inside a decide**: `l.getD i`-style walks
+  are quadratic in the elaborator and can blow 8M heartbeats at 4+ GB. Write an
+  O(1)-per-step FOLD checker carrying the rotating/rest list in its state,
+  decide the fold, and prove one spec lemma bridging fold-acceptance to the
+  indexed statement (induction generalizing the offset; write match arms on the
+  rest list, never `if r.isEmpty`, so `rfl` closes the arms).
+
+- **Factor big powers in kernel certificates**: `(qd^64)^p * (qn^64)^(39-p)`
+  keeps kernel pow exponents small; 10^4-digit-integer Finset-sum certificates
+  then run ~1.5 s each.
+
+- `set_option exponentiation.threshold 30000` at file top when `norm_num` must
+  touch `3^306`-scale literals (the default 256 blocks them).
+
+- **Heartbeats are cumulative PER DECLARATION**: several individually-fine
+  expensive tactics tip a later trivial one over the limit with a MISLEADING
+  error position. Split expensive legs into standalone lemmas (fresh budget
+  each, isolates the pig); where several kernel decides must share one
+  declaration, raise `set_option maxRecDepth 8192` + `maxHeartbeats 4000000` on
+  it.
+
+- `set_option ... in` goes BEFORE the docstring, never between docstring and
+  declaration ("unexpected token 'set_option'").
+
+- **Plain `def` Props don't synthesize Decidable**: use `abbrev`, or provide
+  `instance : Decidable ... := inferInstanceAs _`. Data-carrying defs need
+  nothing.
+
+## Statement fidelity and data discipline
+
+Audit-friendly statement shapes, and the discipline that keeps the literals
+inside them honest.
+
+- **Open-endpoint sup bounds** state `BddAbove S` as an EXPLICIT hypothesis —
+  junk-sSup makes the unconditional form false, and the hypothesis IS the prose
+  statement's openness. Two-sided certified brackets need nonempty + bounded
+  proved, then state unconditionally.
+- **Fidelity-kept unused hypotheses** bind as `_hodd : Odd q` — the binder stays
+  in the signature for the statement audit while the underscore silences the
+  unused-variable linter.
+- **Hypothesis-only implicit arguments** (witness tables, bounds) can never be
+  inferred from the goal: pass them explicitly (`(tbl := ...)`, `(B := 14)`) or
+  decide elaborates against a metavariable.
+- **Type EVERY binder in multi-binder existentials**: `∃ (x : ℤ) (e : ℕ), P` —
+  untyped-before-typed fails to parse.
+- **Enumerator-with-spec beats Fintype decide**: a structural generator `List`
+  plus a membership spec lemma keeps kernel work linear in the actual inventory
+  instead of the function space.
+- **Every literal is spliced from the generating script, never retyped**:
+  hand-copied constants survive visual review and die only at decide — mistypes
+  as small as one letter in a 19-letter word or one digit in a 320-digit
+  constant die exactly that way.
+- **Precheck before Lean sees it**: an exact-arithmetic script (the
+  integer/`Fraction` layer of [[tools|tools]]) verifies every kernel inequality
+  before it is stated, and each precheck leg must be FALSIFIABLE — name the
+  wrong input it would catch, or the leg proves nothing.
+- **Process that works**: write the full file with all statements, compile once,
+  fix the clustered mechanical errors (def-unfold, Fin literals, omega
+  nonlinearity, pin renames); factor analytic cores into small `have`s with
+  explicit positivity facts — those compile essentially first-try.

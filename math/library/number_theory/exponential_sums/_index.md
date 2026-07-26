@@ -1,0 +1,152 @@
+---
+name: library/number_theory/exponential_sums
+desc: |
+  Exponential and character sums over small multiplicative subgroups
+  of residue rings: the Bourgain-Konyagin-Shparlinski coset
+  distribution estimates, the Bourgain-Varju / Salehi Golsefidy-Varju
+  expansion theorems (spectral gaps uniform in the modulus),
+  Maynard's restricted-digit primes, and Kowalski's expository proof
+  of the Bourgain-Glibichuk-Konyagin bounds over very small
+  subgroups (the BGK original is reference-only).
+tags: []
+sources: []
+created: 2026-07-25T02:24:57Z
+updated: 2026-07-25T02:49:47Z
+---
+
+# library/number_theory/exponential_sums
+
+[[library/number_theory/_index|..]]
+
+[[library/number_theory/exponential_sums/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf|bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf]]:
+Bourgain-Konyagin-Shparlinski (2012): distribution of small-height elements in
+cosets of small multiplicative subgroups mod p.
+
+[[library/number_theory/exponential_sums/bourgain_varju_2010_expansion_sld.pdf|bourgain_varju_2010_expansion_sld.pdf]]:
+Bourgain-Varju (2010): expansion in SL_d(Z/qZ) for arbitrary modulus q --
+spectral gap uniform in the level.
+
+[[library/number_theory/exponential_sums/kowalski_2024_exponential_sums_small_subgroups.pdf|kowalski_2024_exponential_sums_small_subgroups.pdf]]:
+Kowalski (2024): expository account, with complete proofs, of the
+Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
+multiplicative subgroups of prime fields.
+
+[[library/number_theory/exponential_sums/maynard_2016_primes_restricted_digits.pdf|maynard_2016_primes_restricted_digits.pdf]]:
+Maynard (2016): infinitely many primes omit any fixed decimal digit —
+circle-method counting inside a digit-constrained set of density x^c with power
+savings.
+
+[[library/number_theory/exponential_sums/salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf|salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf]]:
+Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
+super-approximation theorem for square-free moduli.
+
+***
+
+## Card catalog
+
+### bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf
+
+Jean Bourgain, Sergei Konyagin, and Igor Shparlinski, *Distribution of elements
+of cosets of small subgroups and applications*, arXiv:1103.0567v1 (2011;
+published Int. Math. Res. Not. IMRN 2012, no. 9, 1968-2009; 35 pp.). Estimates
+for the number of small-height integers and small-order Farey fractions lying in
+a given coset of a multiplicative subgroup of order t of the units mod p, in the
+regime where t is small compared to p, with applications to the simultaneous
+distribution of two high-degree monomials and to fixed points of the discrete
+logarithm. The nearest published machinery to the board's center gate -- lower
+bounds on small representatives of <2>-cosets -- feeding
+[[g2_divergence/L419_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L419's
+windowed-minimum-bound door, the single missing object of the reduction]],
+[[g2_divergence/L417_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|L417's
+coset-coherence inequality, the DEEP branch's one residual]],
+[[g2_divergence/L418_deep_funnel_identification/_index|L418's funnel
+identification, which makes those the same object]], and
+[[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|the
+spine's coset-minimum gate, where one increment pays three programs]]. All
+prospective -- no corpus page cites the sum-product literature, the theorems
+here run mod p prime while the rung conductors are S-units |2^A - 3^K|, and the
+gate's own page records extreme-value terrain with no precedent of a win.
+
+### bourgain_varju_2010_expansion_sld.pdf
+
+Jean Bourgain and Peter P. Varju, *Expansion in SL_d(Z/qZ), q arbitrary*,
+arXiv:1006.3365v1 (2010; published Invent. Math. 188 (2012) 151-173; 19 pp.).
+For a finite symmetric set generating a Zariski-dense subgroup of SL_d(Z), the
+Cayley graphs of the reductions mod q form an expander family uniformly over
+arbitrary moduli q. The template for the exact reopen condition g2 names for the
+never-built backward-tree equidistribution tool — a spectral gap uniform in the
+3-adic level with power saving, which
+[[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_shallow_hover/_index|L528's
+shallow-hover backlog door records as the joint (2^a x 3^b) transfer-operator
+lead, "literally the named reopen condition"]]. Prospective — the corpus names
+no expansion literature and the lead is dormant, unwalked.
+
+### salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf
+
+Alireza Salehi Golsefidy and Peter P. Varju, *Expansion in perfect groups*,
+arXiv:1108.4900v3 (2012; published Geom. Funct. Anal. 22 (2012) 1832-1891; 62
+pp.). The general super-approximation theorem: Cayley graphs of pi_q(Gamma) for
+square-free q form expanders exactly when the connected component of the Zariski
+closure of Gamma is perfect. Held alongside the Bourgain-Varju SL_d paper as the
+two strongest templates for the uniform-in-level spectral gap that g2's
+backward-tree equidistribution reopen condition demands — the same prospective
+hook on
+[[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_shallow_hover/_index|L528's
+joint transfer-operator lead]] as the card above; nothing consumes either paper.
+
+### maynard_2016_primes_restricted_digits.pdf
+
+James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 (2016;
+published Invent. Math. 217 (2019) 127-218; 70 pp.). Proves there are infinitely
+many primes with no digit a0 in their decimal expansion — a prime count with
+power savings inside a digit-constrained set of density x^{log 9/log 10} — by
+the Hardy-Littlewood circle method driven by the Fourier structure of
+digit-restricted sets. The strongest supply-not-packing template for far-band
+counting of digit-constrained survivors at density x^c: the theorem shape wanted
+by both
+[[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|L393's
+two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
+exponent c < 1 -- beaten below capacity by supply, not per-block packing]] and
+[[g2_divergence/L416_ks_mass_closing_composite/doors/up_window_tail/_index|L416's
+up-window-tail door, which states the two doors want the same theorem]].
+Prospective -- neither door names Maynard.
+
+### kowalski_2024_exponential_sums_small_subgroups.pdf
+
+Emmanuel Kowalski, *Exponential sums over small subgroups, revisited*,
+arXiv:2401.04756v2 (2024; 22 pp.). Expository account, with complete
+proofs and updated references (in particular to Shkredov's work), of
+the Bourgain-Glibichuk-Konyagin theorem: nontrivial cancellation in
+exponential sums over multiplicative subgroups of F_p* of order at
+least p^delta, for every fixed delta > 0 -- far below the sqrt(p)
+completion threshold where classical methods die. Held as the open
+text of the BGK mechanism (the JLMS original is reference-only
+below): the sum-product school is the nearest cancellation
+technology to g0's named analytic wall on tight rungs --
+[[g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84
+localizes its route to nontrivial bounds for the incomplete orbit
+sums P_L(c) with L << sqrt(p), below every completion threshold]],
+and
+[[g0_cycles/L85_two_shift_normal_form/_index|L85 gives the wall its
+cleanest coordinates: corner-vs-box equidistribution below the
+period scale, with the free coset itinerary to condition on]].
+Prospective, with the fit gap stated: BGK bounds complete sums over
+a whole small subgroup, while the wall's window L <= 2k sits far
+inside the orbit; neither claim names this literature.
+
+### bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields (reference only)
+
+Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin,
+*Estimates for the number of sums and products and for exponential
+sums in fields of prime order*, J. London Math. Soc. (2) 73 (2006)
+380-398 (doi 10.1112/S0024610706022721). No file held: the journal
+version is paywalled and no arXiv or author-page copy exists (the
+copies floating on academia.edu/ResearchGate are not legitimate
+open-access sources). The primary text: a sum-product theorem in F_p
+and the derived exponential-sum bounds over subgroups of order at
+least p^delta. Its proof is held in full via the Kowalski survey
+above, on the same prospective g0 wall
+([[g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84's
+incomplete-window localization]],
+[[g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
+coordinates]]).

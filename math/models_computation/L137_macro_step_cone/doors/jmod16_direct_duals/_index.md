@@ -1,0 +1,66 @@
+---
+name: models_computation/L137_macro_step_cone/doors/jmod16_direct_duals
+desc: |
+  Door, mostly closed: verifying Farkas duals for both j%16 grid
+  cells live in this tree — a fresh-context verifier's independent
+  encoder and exact simplex, committed verbatim under
+  evidence/verify/ and re-checked on every suite run.
+  The pair's decision of record stays by-theorem. Remaining delta:
+  the statement-level recount of the grid as 32 certificate-backed
+  cells, which amends the verified statement and so waits on a
+  fresh verdict.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T17:58:00Z
+updated: 2026-07-23T18:01:26Z
+---
+
+# models_computation/L137_macro_step_cone/doors/jmod16_direct_duals
+
+[[models_computation/L137_macro_step_cone/doors/_index|..]]
+
+***
+
+**The gap.** The j%16 pair (D and D') is the one part of the grid
+whose emptiness rests on prose theorems —
+[[models_computation/L139_tie_forcing_theorem/_index|L139]]
+Corollary S through
+[[models_computation/L138_ms_localization_theorem/_index|L138]]'s
+localization — rather than on a committed Farkas dual. The
+author-side exact simplex on that pair was abandoned after repeated
+attempts ran past their compute budget and were killed mid-run: the
+j%16 systems are the largest in the grid (the sub-cone split
+multiplies rows by the modulus, and Bland's rule on the resulting
+system is slow in exact arithmetic).
+
+**Why the by-theorem route is sound but weaker in kind.** The
+theorem decision is unconditional and needs no LP; but it makes the
+pair's emptiness depend on two prose theorems where the other
+thirty cells each carry a finite, independently checkable
+certificate. A uniform certificate-backed grid is strictly better
+for a verifier: one checker, no prose in the loop.
+
+**What is on disk.** During the fresh-context verification of this
+claim an independent implementation (own encoder, own exact
+simplex, own Farkas checker — all frozen before author contact)
+produced verifying duals for both j%16 systems in seconds. Those
+artifacts are committed verbatim in this tree under
+`evidence/verify/` (preserved verbatim): the wrapper
+regenerates both 212-row systems from the preserved encoder, diffs
+labels and shapes against the pinned records, re-checks the three
+dual conditions in exact arithmetic, and rejects a corrupted dual
+— re-run on every suite pass. The pair is therefore
+certificate-backed by an independent committed route.
+
+**What separates this from fully closed.** The statement of
+record deliberately says "no direct LP dual is on disk for that
+pair" ABOUT THE COMMITTED AUTHOR PIPELINE, whose cert inventory is
+30 by design and whose evidence asserts exactly that. Upgrading
+the statement to a uniformly certificate-backed 32-cell grid —
+either by finishing an author-pipeline solve (better pivot rule,
+warm start from the j%12 support pattern) or by adopting the
+independent duals into `assets/certs/` with the inventory and
+prose recounted — amends the verified statement, so it waits on a
+fresh verdict for the amended wording. Until then the by-theorem
+route remains the decision of record.

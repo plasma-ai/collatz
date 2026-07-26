@@ -1,0 +1,53 @@
+---
+name: g2_divergence/c1/L163_affine_filtration_growth/doors/g_induction
+desc: |
+  Open door: the g -> g+1 filtration induction for every g. L163 is
+  the g = 1 -> 2 case; the (a)-identity supplies the generation-g+1
+  cut family from the generation-g family; what is missing is the
+  witness step at general g -- for every g, a pair equal on Phi_g
+  and different at generation g+1.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T21:40:00Z
+updated: 2026-07-23T21:04:26Z
+---
+
+# g2_divergence/c1/L163_affine_filtration_growth/doors/g_induction
+
+[[g2_divergence/c1/L163_affine_filtration_growth/doors/_index|..]]
+
+***
+
+**Target.** Prove, for every g >= 1: the finite truncation Phi_g of
+the affine filtration is not (g+1)-generation determining. L163 is
+the g = 1 case. A proof for all g upgrades the filtration-growth
+conjecture of the boundary-consumption system (L133) to a theorem:
+NO fixed truncation is transition-stable -- the carrier of the exact
+backward recursion must grow without bound.
+
+**What is in hand.** The claim's part (a) generates the
+generation-(g+1) cut family from the generation-g family by one
+explicit substitution (one 3-power, one new additive term), so the
+CUTS at every g are derived, not conjectured. The witness machinery
+of part (b) -- adjacent-x pairs at a scale K, one exact-equality
+pivot cut, margin control on all other bits -- is the g = 1 -> 2
+instance of the needed step.
+
+**What is missing.** For general g the pivot must be a genuinely
+generation-(g+1) cut (not expressible over Phi_g), and the margin
+analysis must control the full generation-g bit family, whose size
+grows with g. Two candidate routes recorded on the source program:
+generalize the adjacent-x construction (find per-g exact-equality
+anatomies like the K-even family), or run the separation machinery
+of [[g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]
+against the generation-g threshold family (its off-lattice lemma is
+uniform in the cut shape; what is new is separating cuts WITHIN the
+affine family across generations). A refutation would be at least as
+valuable: a truncation found transition-stable refutes the growth
+conjecture itself -- a major result, not a failure of the approach.
+
+**Consumers.** The
+[[g2_divergence/c1/L152_straggler_nonemptiness/doors/affine_refinement_case/_index|affine_refinement_case]]
+door on L152 reduces the affine half of the coarsening question to exactly this
+induction.

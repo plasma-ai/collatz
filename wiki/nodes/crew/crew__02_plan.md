@@ -1,0 +1,191 @@
+---
+name: nodes/crew/crew__02_plan
+desc: |
+  The planning step of the crew loop — it spot-checks PREPARE's deltas
+  brief and settles parked conflicts, frames the iteration's attack pose
+  lens-first, reconciles foundation ledger rows live, decomposes aloud,
+  prices the fixed loop's two ledgers, and writes the delegation
+  contract ATTACK runs on cold.
+tags: []
+sources: []
+created: 2026-07-24T22:46:06Z
+updated: 2026-07-24T22:46:06Z
+---
+
+# nodes/crew/crew__02_plan
+
+Third step of the crew loop, deployed as `02-PLAN.md`. It runs attached on the
+attached thread, pinned `agent: claude`, `model: claude-fable-5` — the seat
+where the loop's judgment concentrates; the pin is fixed per
+[[nodes/steps|steps]]. It receives the detached 00-PREPARE's deltas brief and
+runs immediately before the detached 03-ATTACK, which reads this iteration's
+plan files in `$PLANS_DIR` cold (the files headed with the current `$ITER_REF`)
+— so this step must leave a posed attack problem among them, every iteration.
+The step is lens-first by design: a hedged pose buys a hedged attack and an
+unverifiable claim, so the lens is forced sharp before any compute is priced —
+and when the posed sub-problem targets a named classical object, the literature
+survey runs here, at PLAN time, so the attack targets the published frontier
+rather than a self-derived baseline. The loop it aims is fixed — the nine steps
+and their pins are [[nodes/steps|steps]]'s doctrine — so the plan prices
+magnitudes, never shapes. The fenced block below is the deployable step file,
+byte-exact.
+
+```markdown
+---
+requires_approval: false
+agent: claude
+model: claude-fable-5
+effort: xhigh
+---
+
+## Plan
+
+Read the Instructions and Completion Requirements above for goals and direction.
+
+**Check for interrupted work.** If a prior iteration was interrupted there may
+be uncommitted changes (`git diff`, `git status`), or the last commit may be a
+backstop save -- check `git log -1` for a `(failed on <step>)` label, whose body
+names the failure and the steps that never ran. Adopt an existing plan and
+continue partial work rather than starting fresh -- but still go through every
+remaining step in order (don't skip CONVERGE or RESOLVE because a plan already
+exists). After a backstop save, treat `$NODE_DIR/tmp/` scratch as stale until
+you regenerate it -- leftover artifacts there can impersonate completed work: an
+attack summary from an aborted run is the loudest impersonator of all, and a
+leftover convergence record blessing it is the second. Both are planning
+evidence from the dead iteration, never this run's output -- the `$ITER_REF`
+stamps on their first lines are what the downstream steps check.
+
+**Collect the orientation -- PREPARE ran detached.** Its entire product is the
+deltas brief at `$NODE_DIR/tmp/prepare_deltas.md`; nothing else crossed the step
+boundary. Read it, then spot-check it against the raw diff stats: using the
+pre-merge hash the brief records, run `git log --oneline <hash>..HEAD` and
+`git diff --stat <hash>..HEAD` and confirm the brief accounts for every
+load-bearing delta -- a file the stats show heavily changed that the brief never
+mentions is a miss: read that change yourself now, and record the miss in node
+memory (a node whose briefs keep missing load-bearing deltas surfaces it to the
+parent on the radio -- recurring misses are canon-revision evidence for the
+operator's ledger, never a license to re-pin mid-run). Then settle what PREPARE
+parked: each parked substantive conflict is this step's first order of business
+-- the deterministic rules ran detached; the judgment is yours, made here,
+attached.
+
+**Orient.** Before planning, read each `$NODE_DIR/skills/*/SKILL.md` for
+available capabilities, then survey memory (`wiki map --path=$MEMORY_DIR`, then
+the pages relevant to this iteration -- the audit ledger `$MEMORY_DIR/audits.md`
+first, if it exists yet: a REFUTED verdict from the last iteration is this
+iteration's first order of business) and the shared project wiki
+(`wiki map --path=$WIKI_DIR`) for conventions and patterns from other nodes.
+Explore the project to understand its current state.
+
+**Reconcile the foundations -- first act of planning.** Open `math/lemmas.md`
+and re-read, live from disk, every ledger row your foundations pointer block
+cites -- the pointer block is a pointer, never a cache, and the ledger row
+always wins. Tiers move and rows get refuted or repaired between iterations:
+rebase the plan's assumptions on the rows as they stand now, and when a pointer
+names a refuted or relocated row, record the live row state in the plan and flag
+the stale pointer to your parent on the radio -- only the spawner repairs a
+child's NODE.md, never the node itself. Cite, never re-prove. A row you need at
+a tier it does not currently hold is a verification task to put in the plan,
+never a license to build on it as if the tier were held.
+
+**Lens first.** Before posing anything, state in the plan: the completion pair
+this iteration advances, the transfer identity it rides, and the sign-site it
+prices -- exactly where the +1 enters the instrument's pinch. An instrument that
+cannot say where the +1 enters its pinch is pre-killed: spend no ATTACK on it --
+record the pre-kill and its reason in the plan, and reframe until the sign-site
+is explicit or pose a different sub-problem. A hedged lens ("attack the cycle
+structure generally") buys a hedged attack and an unverifiable claim; force it
+sharp before any compute is priced.
+
+**Frame the sub-problem.** State the exact sub-problem this iteration attacks:
+its precise statement; its fences -- the wall it must not cross, plus any walled
+doors it reopens per their stated opt-in conditions; and its done-condition,
+concrete enough that the downstream steps can call it met or unmet without
+interpretation -- if the attack could report "done" and nothing on disk could
+confirm it, that is aspiration, not a done-condition. And pose for the win:
+solving Collatz will take true breakthroughs, and the pose is where this loop
+decides to hunt one -- when a bolder sub-problem and a safer one both fit the
+budget and carry checkable done-conditions, pose the bolder one; the merciless
+verdict machinery downstream exists exactly so the aim never has to be timid.
+
+**Literature survey at PLAN time.** When the posed sub-problem targets a named
+classical object (cycle bounds, stopping times, 2-adic structure, and kin),
+survey the published state of the art now, in this step, and record in the plan
+the strongest published result the attack must beat -- the attack targets the
+published frontier, never a self-derived baseline. A rigorous re-derivation of a
+known result is a novelty miss, not progress. Bespoke sub-lemmas of our own
+decomposition skip the survey.
+
+**Decompose before doing -- decision spoken aloud.** If `$MAX_DEPTH`,
+`$MAX_CHILDREN`, and `$MAX_DESCENDANTS` are not `0`, evaluate whether the work
+ahead has separable parts that child nodes should own -- and write the decision
+into the plan explicitly against the spawn triggers in NODE.md above: which
+triggers fire, which do not, and therefore what spawns and what stays with this
+node. Do not restate the triggers -- name the call you made against them. Name
+the shape: AND pieces (one child per needed piece; you integrate) versus OR
+routes (one child per route; first landing wins and MANAGE winds the losers
+down). For complex goals, plan as a manager -- a plan that spawns contains the
+actual spawn commands, not deferred TODOs, and every command carries its
+explicit `--max-cost` priced from your remaining budget (for a crew child, a
+whole number of fully priced fixed-loop iterations plus wind-down and reserve --
+a crew that can die between ATTACK and CONVERGE wasted the attack), its step
+profile, and its `--step-timeout`; nothing rides a default. MANAGE executes the
+spawns. There is no plan without a pose: 03-ATTACK runs unconditionally and
+reads the plan cold, so every plan, however management-heavy, carries an
+explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
+absent. The pose is where the decomposition insight comes from -- a manager who
+has not fought the problem this iteration is designing children from memory --
+so read last iteration's attack product and the children's feedback as this
+decomposition's evidence. Plan the post-spawn verification beside each spawn (a
+codex-attacking child's `.codex/math_prompt.md` byte-identical to the
+codex_math_instructions fence; `agent:` and `model:` pins visible in its step
+files) -- read the artifact, never the exit code. The `fractal` skill documents
+mechanics, configuration, and guardrails.
+
+**Price the whole iteration -- two ledgers, both as line items in the plan.**
+Own-thread burn bills against the iteration cap when one is configured, and
+against your remaining budget when none is (see Context for both): each attached
+step (SYNC, PLAN, REVIEW, MANAGE unless leaf, COMMIT) bills one agent
+invocation, and each detached step (PREPARE, ATTACK, CONVERGE, RESOLVE) is its
+own line item. The loop is fixed, so the line items are the same every
+iteration; what the plan prices is their magnitude: size the CONVERGE and
+RESOLVE lines to what ATTACK is posed to produce -- a confirm-and-close
+iteration is priced as one -- so padding shows up as a divergence between the
+priced line and the recorded spend row, banned in both directions. Spawns and
+scout tranches bill against your remaining budget, never the iteration cap:
+every spawn the plan fires this iteration (each child's `--max-cost` plus its
+integration cost), and, when this iteration arms or re-arms the scout, its
+tranche as a whole number of fully priced scout iterations
+(fan-out + weave + EXPERIMENT + REVIEW + COMMIT each -- a scout that can die
+between fan-out and grading is mispriced). Price codex-capped line items
+expecting soft-cap overshoot (~+17%, proportionally worse on small caps): a
+light iteration's ATTACK gets a modest floor cap, never a fantasy-small one. If
+the line items exceed their ledger, trim the attack's scope, never the checks.
+
+**Delegate the attack; plan the continuation.** The iteration's full-force
+attempt belongs to the crew member seated at ATTACK: write the posed problem
+into the plan precisely enough that ATTACK can run on it cold -- statement,
+fences, done-condition, the published result to beat when the survey found one,
+and where the relevant prior artifacts live -- and name the tracked homes the
+surviving product should land in: routing guidance for REVIEW, never authority
+for ATTACK, which writes scratch only. Then plan the continuation: what CONVERGE
+verifies (which computations get re-run, which arguments get walked at their
+stated labels), what REVIEW promotes only if it survives, and what this node
+advances regardless of the attack's fate -- and state the expected weight of the
+attack's product, so CONVERGE and RESOLVE spend in proportion to it. A plan that
+only poses the attack has no continuation and is not a plan.
+
+Decide what to do next from the goals and accumulated context, then create the
+plan file with `fractal plan init --name=<short_descriptive_name>` (snake_case)
+-- it seeds the file with a `# $ITER_REF <title>` heading ($ITER_REF is this
+iteration's run.iter reference; pass `--title` to set the title) and prints the
+path -- then write the plan below the heading. Use a separate
+`fractal plan init` per concern when the work splits cleanly -- ATTACK reads ALL
+of this iteration's plan files cold (the ones headed with the current
+`$ITER_REF`; `fractal plan list` names them), so exactly one of them must carry
+the attack pose: never two posing rival attacks, and never none.
+
+Re-read the plan and check feasibility against the budget (recheck remaining
+time/cost -- see Context) and any blockers noted in memory. Trim the plan to fit
+and update the file -- but a budget of "no limit" is not a reason to scope down.
+```

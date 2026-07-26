@@ -1,0 +1,19 @@
+{
+  "mode": "quick",
+  "sweep_3n+1": {
+    "tuples": 6840,
+    "instances": 159250,
+    "witnesses": 28
+  },
+  "sweep_twin": {
+    "tuples": 44,
+    "instances": 870,
+    "witnesses": 0
+  },
+  "families_3n+1": 19,
+  "raw_3n+1": 41,
+  "families_twin": 13,
+  "raw_twin": 27,
+  "solutions_3n+1": 6,
+  "solutions_twin": 20
+}

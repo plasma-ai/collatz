@@ -1,0 +1,233 @@
+---
+name: spine_potential
+desc: |
+  Monovariant certificates for the Collatz system: the windowed
+  descent schema and map bridges, the certificate schemas and the
+  impossibility theorems that closed the symbol-reading family, and
+  the entry-sequence family line.
+tags: []
+sources: []
+created: 2026-07-23T11:43:30Z
+updated: 2026-07-24T11:52:03Z
+---
+
+# spine_potential
+
+[[_index|..]]
+
+[[spine_potential/L112_germ_channel_lockin/_index|L112_germ_channel_lockin/]]:
+L112 (germ channel lock-in, stage 2): entry at exact depth d locks the orbit to
+the germ's channel through a divergence block at consumed = d + (A-B)^+ >= d;
+in-horizon arrivals at other germ points are capped at the local height except
+at ties (depth >= H+1, unbounded), and the boundary consumed = d is inhabited at
+every target depth. Episode budget sum(d_i - r_i) <= e(K), r_i <= H_max = 5, and
+2^{e(K)} <= 4^p n_0 exact on prefixes. Proved; map: Syr.
+
+[[spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]:
+L142 (Syracuse wedge price): on 3n+1, every off-base non-descending span of p
+odd steps has total halvings 4e <= 7p - 1 (certificate 10^4 < 3^4 * 2^7) -- a
+quarter-bit deficit per odd step below the 2-bit line; at or above natural rate
+(e >= 2p) descent is forced. On 5n+1 the line flips (ceiling 2e <= 5p - 1): the
+deficit is 6-specific. Composed with the L112 episode budget it is the LP hook.
+Proved; map: Syr, 5n+1 mirror in-statement.
+
+[[spine_potential/L143_negation_mirror_transfer/_index|L143_negation_mirror_transfer/]]:
+L143 (negation mirror transfer): no valid descent certificate for 3n+1 over the
+ingredient dialect has a check set invariant under the mirror substitution
+(cells r -> -r, valuation anchors c -> -c, step data b -> -b): a sign-invariant
+valid certificate would certify 3n-1 descent on Z_{>=1}, refuted by the realized
+3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates outright and
+forces every candidate to spend a mu-breaking check. Proved; map: Syr, 3n-1
+falsifier in-statement.
+
+[[spine_potential/L24_windowed_descent_schema/_index|L24_windowed_descent_schema/]]:
+L24 (windowed descent schema): windowed/amortized strict decrease of a
+well-founded-valued potential forces every orbit of an abstract map to its
+target. The reduction interface for all monovariant certificates. Proved; map:
+abstract.
+
+[[spine_potential/L25_reaching_one_equivalence/_index|L25_reaching_one_equivalence/]]:
+L25 (map bridges): reaching 1 is equivalent across the charter map C, the
+shortcut map T, and the Syracuse odd-to-odd map Syr; hence a windowed-descent
+certificate for T or Syr proves the charter conjecture. Proved; map: C/T/Syr.
+
+[[spine_potential/L26_schema_v1_reduction/_index|L26_schema_v1_reduction/]]: L26
+(schema v1 reduction): a schema-v1 certificate -- a finite, exactly-checkable
+list of residue-class window obligations for the gauged size potential, with
+verified base cases -- implies that every C-orbit reaches 1. The
+finite-obligation framework theorem. Proved; map: Syr -> C.
+
+[[spine_potential/L27_schema_v1_impossibility/_index|L27_schema_v1_impossibility/]]:
+L27 (schema v1 impossibility): no schema-v1 certificate exists for any potential
+n^alpha * gamma(n mod 2^tau) -- the trailing-ones chains (integer shadows of the
+2-adic fixed point -1 of T) defeat every finite partition, every window choice,
+and every bounded-depth gauge. Proved; map: Syr.
+
+[[spine_potential/L28_excursion_obstruction_105/_index|L28_excursion_obstruction_105/]]:
+L28 (excursion obstruction at 105): on the class 105 mod 128 the
+first-return-to-t=1 window strictly increases EVERY potential n^alpha * g(t(n))
+-- run-based amortization is dead for all trailing-ones gauges -- while a
+straddling window passes, so the potential family itself survives. Proved; map:
+Syr.
+
+[[spine_potential/L315_reaching_one_iff_kills/_index|L315_reaching_one_iff_kills/]]:
+L315 (reaching-one iff): the charter conjecture is equivalent to the conjunction
+of the three kills -- G0 (no nontrivial T-cycles, L526), G1 (tower kill, L527),
+and G2' (top-density kill, L528). The campaign's three-front decomposition as
+one claim; the equivalence is kernel-proved (`Collatz.L315.claim`, tier 2) while
+all four component targets stay open. Proved; map: C/T.
+
+[[spine_potential/L37_vt_transition_structure/_index|L37_vt_transition_structure/]]:
+L37 ((v,t)-transition structure): trailing-ones t is read off exactly t+1 low
+bits; the spine t >= 2 is deterministic (v = 1, t drops by one) precisely for
+maps with a - b = 2; branching lives only at t = 1, and each landing (v,t') is
+exactly one residue class mod 2^(v+t'+1), all realized, densities tiling the
+odds. Proved; map: Syr.
+
+[[spine_potential/L38_schema_v2_reduction/_index|L38_schema_v2_reduction/]]: L38
+(schema-v2 reduction): certificates built from symbol-reading stopping rules --
+firing (O1), one uniform margin (O2), base cases (O3) -- imply the conjecture;
+fixed-length global rules are the bounded special case; all unbounded arithmetic
+is localized into (O1). Proved; map: Syr -> C.
+
+[[spine_potential/L39_negative_cycle_shadows/_index|L39_negative_cycle_shadows/]]:
+L39 (negative-cycle shadows kill the give-back rule): on both negative recharge
+cycles of Syr the give-back rule never fires; their integer shadow classes,
+realized at every depth, carry non-firing windows on which every potential
+n^alpha g(t(n)) grows geometrically, so give-back (O1) cannot be discharged by
+congruence input within the finite-residue fragment of the schema-v2 partition
+scope. Proved; map: Syr.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/_index|L526_no_nontrivial_t_cycles/]]:
+L526 (G0 kill, no nontrivial T-cycles): the only T-cycle in Z_{>=1} is {1, 2} --
+every positive T-periodic point is 1 or 2. One of the three fronts of the L315
+decomposition. Open; map: T.
+
+[[spine_potential/L527_g1_tower_kill/_index|L527_g1_tower_kill/]]: L527 (G1
+tower kill): no divergent positive T-orbit has its checkpoint depths v2(x_k + 1)
+tending to infinity along pd times -- the cascade/tower horn of divergence,
+stated on the repaired H1 form. One of the three fronts of the L315
+decomposition. Open; map: T.
+
+[[spine_potential/L528_g2_prime_top_density_kill/_index|L528_g2_prime_top_density_kill/]]:
+L528 (G2' top-density kill): no divergent positive T-orbit has a bounded-depth
+pd subsequence -- the top-density horn of divergence, qualitative form. One of
+the three fronts of the L315 decomposition. Open; map: T.
+
+[[spine_potential/L529_no_divergent_orbit/_index|L529_no_divergent_orbit/]]:
+L529 (no divergent orbit, G-div): no positive T-orbit tends to infinity.
+Equivalent to the conjunction of the two horn kills (L527 + L528); the
+divergence notion the spine shells share lives here. Open; map: T.
+
+[[spine_potential/L62_t_gauge_capstone/_index|L62_t_gauge_capstone/]]: L62
+(t-gauge capstone): no schema-v2 certificate exists for n^alpha g(t(n)) under
+symbol-reading stopping rules -- global or class-adaptive, over any finite
+residue partition of any moduli, and over the admitted memoryless/uniform-family
+scopes. Mechanism: in-class expanding words plus a case dichotomy (never fires:
+L39's two-pronged kill, density prong L31-conditional; fires: outright (O2)
+violation on a realized window). Residual gaps stated on-page. Proved; map: Syr.
+
+[[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
+L92 (renormalized value identity): along any Syracuse orbit the renormalized
+value y_p = x_p 2^{e_p}/3^p satisfies an exact additive identity; on a level-W
+marginal prefix the orbit grows linearly two-sided with explicit rational
+constants. Foundation of the entry-sequence family line. Proved; map: Syr.
+
+[[spine_potential/L93_entry_sequence_realizer/_index|L93_entry_sequence_realizer/]]:
+L93 (entry sequence realizer, stage 1): every finite valuation word is exactly
+one nonempty odd residue class, with exact divergence depth at the first
+differing block; hence for any fixed expanding word and any finite depth
+schedule an explicit positive integer orbit chains shadow entries at the
+prescribed depths with certified exits. Finite symbolic chaining is
+unobstructed. Stage 2 (mixed words) open; map: Syr.
+
+***
+
+The spine-potential area asks the oldest question one can ask of the Collatz
+system in modern dress: is there a potential -- a well-founded-valued
+quantity, allowed to descend in amortized windows rather than at every step
+-- whose descent certificate would force every orbit to 1? The area's
+mathematics has three strata.
+
+**The reduction interface.** An abstract windowed-descent schema
+([[spine_potential/L24_windowed_descent_schema/_index|L24]]) converts any
+certificate (W, Phi, m) with pointwise window verification into global
+convergence; it is proved once, is equivalent to convergence rather than a
+step toward it, and is therefore an interface, never evidence. The map
+bridges ([[spine_potential/L25_reaching_one_equivalence/_index|L25]]) prove
+that reaching 1 is equivalent across the charter map C, the shortcut map T,
+and the Syracuse odd-to-odd map Syr, so a certificate stated for T or Syr --
+where the arithmetic is cleanest -- transfers to the charter conjecture.
+Conventions fixed by these two pages hold across the area: C(n) = n/2 or
+3n+1; T(n) = n/2 or (3n+1)/2; Syr(n) = (3n+1)/2^{v(n)} on odd n with
+v(n) = v2(3n+1); odd(n) the odd part. Step counts and cycle lengths are not
+comparable across the three maps; only the reaching-1 predicate transfers.
+
+**Certificate schemas and their impossibility theorems.** On top of the
+interface the area erects concrete finite certificate schemas -- residue
+classes crossed with block windows and bounded-depth gauges, then stopping
+rules as certificate data -- and proves them empty: trailing-ones chains
+defeat every finite partition, window choice, and bounded-depth gauge, and
+the closure extends through the (v,t)-transition structure, negative-cycle
+shadows, and a capstone impossibility for symbol-reading orbit gauges.
+Killed here means a theorem, not a failed search.
+
+**The entry-sequence family line.** Beyond symbol-reading rules the area
+holds the renormalized-value identity, the entry-sequence realizer,
+germ-channel lock-in, the Syracuse wedge price, and the negation-mirror
+transfer -- the machinery of the one direction the impossibility theorems
+leave live: a mechanism tracking the orbit's actual entry sequence within an
+explicit budget.
+
+**What stands.** The interface stratum is complete: L24 and L25 are proved by
+self-contained arguments with green machine evidence and hold at tier 2 -- the
+declarations named in their `lean:` fields exist in the Lean corpus, pass the
+axiom audit, and render the statements faithfully, confirmed by non-author
+statement audits. The three-front decomposition
+([[spine_potential/L315_reaching_one_iff_kills/_index|L315]]) is kernel-proved
+at tier 2, relating the charter conjecture to the three kill shells, which
+remain open by design. The certificate stratum is closed through its capstone:
+the framework theorem ([[spine_potential/L26_schema_v1_reduction/_index|L26]]),
+its emptiness theorem
+([[spine_potential/L27_schema_v1_impossibility/_index|L27]]), the excursion
+obstruction ([[spine_potential/L28_excursion_obstruction_105/_index|L28]]), the
+shared (v,t)-frame ([[spine_potential/L37_vt_transition_structure/_index|L37]]),
+the schema-v2 reduction
+([[spine_potential/L38_schema_v2_reduction/_index|L38]]), the negative-cycle
+shadows ([[spine_potential/L39_negative_cycle_shadows/_index|L39]]), and the
+t-gauge capstone ([[spine_potential/L62_t_gauge_capstone/_index|L62]]) are
+proved, with the capstone's residual family gaps stated on its page. Of the
+family line, the foundational renormalized-value identity
+([[spine_potential/L92_renormalized_value_identity/_index|L92]]), the stage-1
+entry-sequence realizer
+([[spine_potential/L93_entry_sequence_realizer/_index|L93]]), germ-channel
+lock-in ([[spine_potential/L112_germ_channel_lockin/_index|L112]]), the Syracuse
+wedge price ([[spine_potential/L142_syracuse_wedge_price/_index|L142]]), and the
+negation-mirror transfer -- the family line's outer fence
+([[spine_potential/L143_negation_mirror_transfer/_index|L143]]) -- are proved,
+the wedge price additionally kernel-checked at tier 2. All filed claims carry
+green machine evidence.
+
+**What remains.** No claim of the area is unfiled. What remains is
+carried on the claims' own pages: the three kill shells and the
+divergence disjunction (L526-L529), open statements by design;
+the honest doors out of the closed certificate family --
+adaptive rules over unbounded families reading non-symbol structure,
+positional and mixed-adic potentials, value-reading rules -- and the
+family line's open programs (stage-2 mixed words, the regime-II
+obligation search, the per-floor deficit sharpening, the
+component-level blindness and break-localization programs behind the
+mirror transfer).
+
+**The prior registry's unfiled row.** One source-registry row targeted
+this area and is not refiled, by explicit decision: the amortization
+interface layer (row L267), whose entire content was a pointer to a
+proved Lean artifact rather than a stated proposition — ruled out of
+refiling on format grounds. The mechanism it pointed at — D3's
+attained max with certified stopping, the pd (present-dominated)
+predicate, and the potential Phi(x) = x^24 2^{5 D3(x)} — is consumed
+as defined objects by the wall corridor pages that read it; those
+objects are kernel-defined in L527's statement shell, and their
+kernel warrant flows through the corpus audit manifest, never
+through the row id. No claim of this area or any other asserts tier
+on the row's account.

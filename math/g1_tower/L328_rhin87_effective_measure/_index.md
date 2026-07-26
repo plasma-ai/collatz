@@ -1,0 +1,199 @@
+---
+name: g1_tower/L328_rhin87_effective_measure
+desc: |
+  L328 (the anchored depth law): the named effective irrationality
+  measure |log2(3) - p/q| > 1/(360 q^14.3) for all p and q >= 1 --
+  EIM(14.3, 360, 1), two-sided, strict, no exceptional q --
+  derived from Rhin's 1987 Proposition via a certified window and
+  exact 10th-power arithmetic; equivalently the CF-denominator
+  control q_(k+1) < 360 * q_k^13.3; the G1 u=1 / door G2'-Z kill
+  fires at X_f >= 2^295 (threshold certified in (294.03, 294.05) at
+  N = O = 10^6). Proved; provenance grade stated on-page.
+tags: []
+sources: []
+id: L328
+statement: |
+  The named effective irrationality measure for L3 = log2(3): for ALL
+  integers p and ALL integers q >= 1,
+  |log2(3) - p/q| > 1 / (360 * q^(143/10)),
+  i.e. EIM(mu, kappa, q0) = (14.3, 360, 1) -- TWO-SIDED, STRICT,
+  EFFECTIVE (every constant explicit), no exceptional q. Exactness
+  convention: 14.3 = 143/10, and x^(14.3) is the positive real t with
+  t^10 = x^143, so every verification comparison is a 10th-power
+  exact-rational comparison; no floats anywhere in the chain. Derived
+  from Rhin's 1987 Proposition (p. 160: for rational integers u0, u1,
+  u2 with H = max(|u1|, |u2|) >= 2,
+  |u0 + u1 ln 2 + u2 ln 3| >= H^(-13.3)) via the certified window
+  79/50 < log2(3) < 8/5 with strict 1/205 floors: Case A (outside the
+  window, including all p <= 0 and all q = 1) never uses Rhin and
+  closes by 1/205 > 1/(360 q^(14.3)); Case B (inside the window) has
+  H = p >= 2 with (u0, u1, u2) = (0, -p, q), and closes via the
+  certified kappa bracket (8/5)^133 * ln2_hi^10 < 360^10.
+  CF-denominator control form (equivalent consumption interface):
+  the continued-fraction denominators of log2(3) satisfy
+  q_(k+1) < 360 * q_k^(133/10) for all k >= 0 -- from the measure
+  against the Dirichlet bracket |log2(3) - p_k/q_k| < 1/(q_k q_(k+1)).
+  Consumption (the G1 u=1 lane / door G2'-Z): under the u=1
+  depth-reduction formula, kill at log2 X_f > (133/10) log2 O +
+  log2 360 + log2(N + 2) + 53/100; at N = O = 10^6 the right side is
+  certified to lie in (294.03, 294.05), so any X_f >= 2^295
+  comfortably kills. [map: none consumed -- pure diophantine
+  approximation; the consumption line is stated for the G1 u=1 lane,
+  whose own provenance rides with the reduction, not with this claim]
+status: proved
+tier: 1
+depends_on: []
+created: 2026-07-23T20:10:00Z
+updated: 2026-07-25T22:20:38Z
+---
+
+# g1_tower/L328_rhin87_effective_measure
+
+[[g1_tower/_index|..]]
+
+[[g1_tower/L328_rhin87_effective_measure/_proof|_proof]]: Proof of L328: Rhin's
+1987 Proposition (consumed as published, provenance chain stated), the exact
+ln-to-log2 normalization, the certified window 79/50 < log2(3) < 8/5 with strict
+1/205 floors, the Case A / Case B split with the H = p >= 2 hypothesis check,
+the two-sided kappa bracket, strictness and sidedness accounting, the
+CF-denominator control form, and the G1 u=1 consumption threshold certified in
+(294.03, 294.05).
+
+[[g1_tower/L328_rhin87_effective_measure/evidence/_index|evidence/]]: Machine
+evidence for L328: window and two-sided kappa certifications, triple-route L3
+certification (series brackets, integer-monomial Gauss-map CF, shared log2
+enclosure), the measure on all certified convergents/semiconvergents and a dense
+rational battery, both planted negative controls, the CF-denominator control
+form, and the consumption threshold by two unrelated routes.
+
+[[g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|sources_and_sharpening]]:
+The L328 source ledger: the held primary and its corroborating chain for Rhin's
+1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt, Simons-de Weger, with Wu
+2003 / Zudilin 2004 digit-level cross-checks), the candidate families examined
+and excluded with exact reasons (two-log Baker genre, Bryansk single-log school,
+holonomy program), and the sharpening bench: Wu's 7.6155 asymptotic has no
+printed validity threshold -- reopen only with a computed q0.
+
+***
+
+**Significance.** This is the anchored depth law of the G1 tower: the
+transcendence input that converts "an orbit returns from a great
+2-adic depth" into a contradiction with an explicit, named constant.
+Qualitative irrationality of log2(3) forbids exact coincidences
+between powers of 2 and 3 but bounds nothing; a named effective
+measure EIM(mu, kappa, q0) prices every rational approximation at
+every scale. The exponent mu = 14.3 and constant kappa = 360 are the
+whole point: the G1 u=1 return channel and the G2'-Z door consume the
+measure through a depth-reduction formula whose kill threshold is
+polynomial in the measure's constants, and (14.3, 360, 1) lands that
+threshold at X_f >= 2^295 (the deep-horn ladder's anchor). Among
+every published family examined -- two-log Baker-genre bounds
+(exp-quadratic in log B, wrong shape), Bryansk-school single-log
+measures (do not transfer to the ratio ln 3/ln 2), asymptotic records
+(no printed validity threshold) -- Rhin's 1987 Proposition is the
+only input with every constant in print; see
+[sources_and_sharpening.md](sources_and_sharpening.md) for the full
+candidate ledger and the sharpening bench.
+
+**Provenance grade (load-bearing, primary-confirmed).** The primary
+Rhin 1987 text is held on
+[[library/diophantine/linear_forms/_index|the linear-forms shelf]]
+and read directly: the Proposition (p. 160) states, for integers u0,
+u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7)
+|u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
+effectively calculable H0 attaching only to the asymptotic companion
+(8) at exponent 7.616 -- exactly the form this claim consumes, on
+exactly the seam the fresh-context pass attacked. Three independent
+published restatements corroborate -- Wu's 2000 Metz doctoral thesis,
+directed by Rhin himself, p. 82 Proposition III-1.1 (the page image
+is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
+committed input), Waldschmidt's IMJ-PRG lecture notes ch. 12, and
+Simons-de Weger's published Lemma 12 proof -- plus two digit-level
+cross-checks (Wu 2003; Zudilin 2004: Rhin's six polynomial exponents
+identical across sources). With the primary confirmed by direct
+read, the residual transcription risk is closed; every named source
+is held at the shelf. Full chain:
+[_proof.md](_proof.md) and
+[sources_and_sharpening.md](sources_and_sharpening.md).
+
+**How to verify.** Re-derive the statement against [_proof.md](_proof.md):
+the exact normalization identity, the four window power comparisons
+with the two 1/205 floor identities, the Case A/Case B split with the
+H = p >= 2 hypothesis check (q = 1 is vacuously Case A: no integer
+lies in (79/50, 8/5)), the kappa bracket, and the strictness
+accounting. Then run `python3 evidence/main.py --quick` (~0.3 s) or
+in full mode (no flag, ~2 s; denser battery and large-q spots -- both
+modes certify exactly 14 continued-fraction terms). The
+evidence merges the strongest checks of the two independent harness
+designs this claim has survived: certified series brackets for
+ln 2 / ln 3 cross-pinned against a pure integer-monomial Gauss-map
+continued fraction of log2(3) (no series) and against the shared
+`tools` log2 enclosure (three independent certification routes must
+agree); the measure verified by exact 10th-power comparisons on every
+certified convergent, semiconvergent, and a dense rational battery;
+the two-sided kappa honesty bracket (8/5)^13.3 * ln 2 in (359, 360);
+two planted negative controls that isolate both failure paths (a fake
+EIM(2, 3) first violated at the convergent 19/12 after passing the
+early convergents; a fake EIM(10, 1) violated exactly at q = 1); the
+consumption threshold certified by two unrelated routes (a
+single-shot integer bit-length pin and a rational bracket).
+
+**Standing.** Proved, in the precise sense the page states: the
+derivation from Rhin's Proposition to EIM(14.3, 360, 1) is exact and
+machine-certified end to end, and the source theorem itself is
+consumed as published under the three-source provenance grade above
+-- the one honest caveat this claim carries. The claim consumes no
+Collatz mathematics and no other claim in this corpus; the
+consumption line's depth-reduction formula (including its 53/100
+constant) is consumed as conditional arithmetic whose provenance
+rides with the G1 u=1 reduction, not with this measure -- what is
+certified here is the arithmetic OF the consumption: the threshold
+value, its interval, and the safe rounding direction
+53/100 > log2(1/ln 2). The claim has survived an independent
+fresh-context adversarial verification charged to refute it, which
+attacked the provenance chain (own transcription of the pinned page
+image; the H0 restriction attaches only to the asymptotic 7.616
+companion, never to the H >= 2 bound; a web contradiction hunt came
+back empty), re-derived the weakest seams (the q0 = 1 / H >= 2
+hypothesis seam, the kappa bracket two-sidedly, the window floors as
+raw bignum comparisons), and rebuilt the machine evidence from
+scratch before reading the original -- refutation failed on every
+surface, zero defects. Its strongest checks are folded into
+`evidence/main.py`. That pass is the tier-1 warrant of record for
+this claim -- an independent, fresh-context adversarial verification
+charged to refute it, exactly the scrutiny the tier law names, run
+inside this campaign with its checks folded into the evidence above.
+Nothing above tier 1 rests on it: promotion beyond runs only through
+the kernel. The known sharpening (an asymptotic exponent
+7.6155 with no printed validity threshold, expected kill gain to
+roughly 2^173 if a threshold were ever computed) is a bench note, not
+a defect: [sources_and_sharpening.md](sources_and_sharpening.md).
+
+**Area frame.** [[g1_tower/_index|The g1_tower chapter frames this
+claim as the area's quantitative backbone: the anchored depth law
+whose named constants set the u = 1 kill threshold and the fence
+stack every return-side kill is priced against]].
+
+## Roadmap
+
+- [x] Proved (tier 1): the derivation from Rhin's Proposition to
+  EIM(14.3, 360, 1) is exact and machine-certified end to end --
+  triple-route L3 certification, both planted negative controls, and
+  the consumption threshold (294.03, 294.05) by two unrelated routes.
+- [x] Provenance grade stated and load-bearing: the Proposition is
+  consumed as published under the three-source chain with two
+  digit-level cross-checks; residual risk assessed LOW.
+- [x] The primary Rhin 1987 text is held on the linear-forms shelf
+  and read directly: Proposition p. 160 confirms (7) at H >= 2 with
+  no threshold, H0 attaching only to companion (8) -- the provenance
+  chain rests on the primary beside both cross-checks.
+- [ ] The sharpening bench: Wu's 7.6155 asymptotic has no printed
+  validity threshold -- reopen only with a computed q0 (expected kill
+  gain to roughly 2^173); see
+  [sources_and_sharpening.md](sources_and_sharpening.md).
+
+**Next:**
+
+1. Reopen the exponent only if a validity threshold for Wu's 7.6155
+   asymptotic is ever computed (expected kill gain to roughly 2^173);
+   nothing else on the bench beats (14.3, 360, 1).

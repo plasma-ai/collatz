@@ -1,0 +1,168 @@
+---
+name: models_computation/L498_m3_survival_upper_bound
+desc: |
+  L498 (m3 survival upper bound): all-k upper bound on the m = 3
+  never-dip survival count -- N3(k)^65 <= R^k with
+  R = 65^65/(24^24 41^41) < 2^65, by endpoint relaxation, the
+  rational tilt t = 41/24, and the Beatty floor
+  65 nu3(k) >= 41k + 1 from the single integer inequality
+  3^41 < 2^65. The growth rate is at most r3 = R^(1/65), isolated
+  in (19319/10000, 1932/1000); never-dip class density decays
+  geometrically. b-blind; upper bound only; matched pair with
+  L497.
+tags: []
+sources: []
+id: L498
+statement: |
+  Fix the T-form shortcut maps T_{m,b}(n) = n/2 for even n,
+  (m n + b)/2 for odd n, at (m, b) = (3, +1) (equivalently
+  (3, -1): every object below is b-blind, L48). Survival is the
+  coefficient-domination condition of L47: a parity word
+  v_1 ... v_k in {0,1}^k with partial ones-counts
+  a_i = v_1 + ... + v_i survives through level k iff 3^{a_i} > 2^i
+  for every i <= k, and N3(k) denotes the number of length-k
+  survivor words -- equal, by the Terras bijection (L47 (iii)), to
+  the number of never-dipped residue classes mod 2^k. Let
+  nu3(k) be the least a >= 0 with 3^a > 2^k, and set
+  R = 65^65 / (24^24 * 41^41), an exact rational. Then for every
+  k >= 1: (a) N3(k) <= sum over a >= nu3(k) of C(k, a) (endpoint
+  relaxation); (b) N3(k)^65 <= R^k; (c) R < 2^65 -- equivalently
+  the single integer inequality 65^65 < 2^65 * 24^24 * 41^41 --
+  so that, writing r3 = R^(1/65) (the unique positive real 65th
+  root of R; no minimality claim for the annihilating polynomial
+  24^24 41^41 x^65 - 65^65), N3(k) <= r3^k for all k >= 1, with
+  the exact isolating interval 19319/10000 < r3 < 1932/1000
+  (certified by integer cross-multiplication of 65th powers).
+  Consequently the never-dipped class density satisfies
+  N3(k)/2^k <= (r3/2)^k < (966/1000)^k: geometric decay with an
+  exact rational ratio bound. Upper bound only: this claim
+  asserts no lower bound on N3(k) and no existence of
+  lim N3(k)^(1/k). [map: T-form shortcut; b-blind]
+status: proved
+tier: 1
+depends_on: [L47, L48]
+created: 2026-07-23T16:40:00Z
+updated: 2026-07-23T16:31:37Z
+---
+
+# models_computation/L498_m3_survival_upper_bound
+
+[[models_computation/_index|..]]
+
+[[models_computation/L498_m3_survival_upper_bound/_proof|_proof]]: Proof of
+L498: endpoint relaxation of the survival condition to the single constraint
+a_k >= nu3(k), the rational tilt bound on binomial tails at t = 41/24, the
+Beatty floor 65 nu3(k) >= 41k + 1 from 3^41 < 2^65, and the assembly into
+N3(k)^65 <= R^k with the isolating interval for R^(1/65).
+
+[[models_computation/L498_m3_survival_upper_bound/doors/_index|doors/]]: Doors
+of L498: the dormant tighten_the_relaxation program (any strictly better
+certified upper rate must re-consume prefix constraints; the endpoint mechanism
+saturates at the entropy of log_3 2) and the dormant limit_existence program
+(upgrade the two-sided pinning to an exact-rate statement via uniquely ergodic
+cocycle machinery).
+
+[[models_computation/L498_m3_survival_upper_bound/evidence/_index|evidence/]]:
+Machine evidence for L498: both integer inequalities in full, the swept Beatty
+floor, the exact tilt identity at t = 41/24, the isolating interval by
+cross-multiplication, the per-k chain against a locally rebuilt survivor count,
+and three mutation-falsifiability legs. Exact integer and Fraction arithmetic;
+quick ~0.07 s, full ~0.08 s.
+
+***
+
+**Significance.** The descent-relevant half of the m = 3 survival economics: the
+never-dip obstruction layer thins geometrically, at a certified rational rate
+strictly below 2. The whole bound is bought by two big-integer inequalities --
+3^41 < 2^65 (a continued-fraction convergent's worth of information about
+log_3 2) and 65^65 < 2^65 * 24^24 * 41^41 -- threaded through a relaxation that
+keeps only the endpoint constraint of the survival condition. It is the upper
+half of the matched pair with
+[[models_computation/L497_m3_survival_growth_floor/_index|L497]] (the m3
+survival growth floor): together they pin the m = 3 survival growth to the
+window [19/10, r3] with r3 < 1932/1000, so the analysis is tight to within about
+1.7 percent, not vacuously loose. Downstream, the bound is the input that walls
+the port of the m = 5 positive-fraction survival mechanism to m = 3 (see
+[[models_computation/L497_m3_survival_growth_floor/doors/port_the_death_ledger/_index|L497's
+port_the_death_ledger door]], brick on this claim).
+
+**Conventions.** T-form shortcut map throughout; survival and the
+excess vocabulary are
+[[models_computation/L47_survival_sturmian_cocycle/_index|L47's (the
+survival cocycle, whose encoding bridge also gives N3(k) its
+never-dip class reading against the fixed-level obstruction sets of
+L21)]]. b-blindness -- the identity of
+the (3, +1) and (3, -1) counts at every level -- is
+[[models_computation/L48_b_blindness_theorem/_index|L48]] and is why
+the statement names the pair of rigs at once. Decimal displays
+anywhere in this folder are displays only; every asserted comparison
+is an exact integer or rational comparison.
+
+**Scope.** Density side of the wall: the claim bounds how fast the
+never-dipped fraction of residue classes decays; it says nothing
+about any individual integer's orbit, nothing about cycles, and
+nothing about divergence. The relaxation direction is one-sided by
+construction; the lower-bound direction is
+[[models_computation/L497_m3_survival_growth_floor/_index|L497]]'s.
+The exact growth rate is expected strictly below r3 (the relaxation
+discards every
+prefix constraint), and no limit existence is claimed -- see the
+doors for what tightening or a limit statement would have to supply.
+
+**Area frame.** [[models_computation/_index|The models_computation
+chapter frames the survival-spectra lane this claim caps from above:
+the m = 3 half of the area's growth-window pinning]].
+
+**How to verify.** Run `evidence/main.py` (quick ~0.07 s, full
+~0.08 s): both integer inequalities in full, the Beatty floor swept,
+the tilt identity (1 + t)^65 / t^41 = R at t = 41/24 verified as an
+exact Fraction identity, the isolating interval, and the per-k chain
+N3(k) <= tail(k) and N3(k)^65 <= R^k against an independently
+recomputed survivor count (the L47 cocycle DP rebuilt locally,
+anchored to a hard-coded known prefix), plus mutation-falsifiability
+legs. The all-k quantifier is carried by the proof's Steps 1-3, not
+by the finite sweep; see [_proof.md](_proof.md).
+
+**Standing.** Proved (see [_proof.md](_proof.md)); the proof is
+five steps of explicit rational arithmetic around the two integer
+inequalities. Machine evidence green in quick and full modes.
+Holding at tier 1: an independent fresh-context refutation campaign
+re-derived the whole chain from the statement text before reading the
+proof (endpoint relaxation, an exact Chernoff-tilt instance at
+x = 41/24, and the 65th-power reduction to the hinge 3^41 < 2^65 --
+an analytic derivation covering all k >= 1, confirming the for-every-k
+quantifier is uniform rather than finite verification in disguise),
+checked the endpoint relaxation and the bound itself by exact bigint
+through k = 600 against its own DP counts (12.5x the page's own
+range), re-verified all three 65th-power certificates by independent
+cross-multiplication, and found the scope clause honest -- nothing
+refuted. No Lean declaration exists for this claim in this tree.
+
+## Roadmap
+
+- [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
+  isolated in (19319/10000, 1932/1000); the never-dip class density
+  decays geometrically at an exact rational ratio bound.
+- [x] Tier 1: an independent campaign re-derived the whole chain
+  analytically from the statement before reading the proof, confirming
+  the for-every-k quantifier uniform, and checked the bound by exact
+  bigint through k = 600.
+- [x] Evidence green in quick and full modes.
+- [ ] A strictly better certified upper rate --
+  [[models_computation/L498_m3_survival_upper_bound/doors/tighten_the_relaxation/_index|tighten_the_relaxation]]
+  (dormant; the endpoint mechanism saturates at the entropy floor 2^{H(log_3
+  2)}).
+- [ ] Existence of lim N3(k)^(1/k) --
+  [[models_computation/L498_m3_survival_upper_bound/doors/limit_existence/_index|limit_existence]]
+  (dormant); the [[library/dynamics/matrix_cocycles/_index|matrix-cocycles shelf
+  holds the Damanik-Lenz uniform ergodic theorem as that door's
+  uniform-convergence input]], unconsumed here.
+
+**Next:**
+
+1. The two-constraint relaxation (endpoint plus one interior level, a
+   doubly-tilted tail bound) -- the first mechanism the tightening door
+   names.
+2. For the limit, patch the uniform-convergence gap with
+   Sturmian-specific arguments (bounded discrepancy, three-distance),
+   the door's recorded failure point.

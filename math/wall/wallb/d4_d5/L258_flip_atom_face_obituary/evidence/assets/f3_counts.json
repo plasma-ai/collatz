@@ -1,0 +1,10 @@
+{
+  "shape": "f3 (C2'b shift as consumed datum)",
+  "verdict_row": "L257",
+  "named_classes": ["f3-a", "f3-b", "f3-c", "f3-d", "f3-e", "f3-f", "f3-g", "f3-h"],
+  "spa_ma_evaluations": {"total": 10154, "mismatches": 0},
+  "member_realized_bracket": {"total": 87192, "full_window_chains": 6609, "aggregate_only_chains": 80583, "strict_blocked": 0},
+  "shifted_cell_split": [[12771, 12834], [13391, 13453], [14035, 14099]],
+  "caps_stated_on": "L257 statement (q = 3 windows r = 2..5 with per-r E-fences plus the three shifted r = 5 aggregate-only cells and r = 6 same-cell census anchors; the C2'b identity cited as a theorem for r <= 6; r >= 7 open)",
+  "provenance": "Counts re-established from scratch by the committed evidence of the cluster rows in this tree: L257's main.py asserts the 10154 SPA == MA evaluations with zero mismatches, the 87192 = 6609 + 80583 member <=> realized bracket cell-exactly on all 133 cells with strict-blocked 0, and the per-cell split of the three shifted cells with exact equality. This file pins the subset the L258 obituary quotes; it carries zero evidentiary weight beyond that reading surface."
+}

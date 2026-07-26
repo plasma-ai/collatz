@@ -1,0 +1,39 @@
+---
+name: wall/value_floors/L317_band_window_floor/doors
+desc: |
+  Doors of L317: the open anchored-transport program (reading the
+  accumulated window premium along a divergent orbit's anchors) and
+  the dormant per-width sharpness bookkeeping above B = 1.
+tags: []
+sources: []
+created: 2026-07-23T22:36:47Z
+updated: 2026-07-24T11:40:38Z
+---
+
+# wall/value_floors/L317_band_window_floor/doors
+
+[[wall/value_floors/L317_band_window_floor/_index|..]]
+
+[[wall/value_floors/L317_band_window_floor/doors/anchored_transport/_index|anchored_transport/]]:
+Transporting the window floor to divergent orbits: read the accumulated entry
+premium over inter-anchor windows, with anchor minimality replacing the INTO-1
+orientation cap. The candidate dichotomy: premiums accumulate at positive rate,
+or arrival depths dominate window lengths cofinally. Open -- twin pole
+consumption, anchor proxy, and zero-premium split are the live obligations; the
+orientation-surrogate leg is discharged by the filed anchored depth law (L332,
+tier 1).
+
+[[wall/value_floors/L317_band_window_floor/doors/sharpness_above_b1/_index|sharpness_above_b1/]]:
+Whether the band floor is attained at widths B >= 2: sharp at B = 1 by the root
+chain; at B >= 2 the populated cells sit strictly above the floor (realized
+minimum slack datum at B = 5: root 934, r = 6, slack 9). Dormant -- a finite
+question per width, unconsumed downstream.
+
+***
+
+Two doors: anchored transport is OPEN and is the family's live
+program (moving the window premium from INTO-1 chains to divergent
+orbits, where anchor minimality must stand in for the orientation
+cap); the above-B=1 sharpness bookkeeping is DORMANT (finite per
+width, with the realized slack data recorded and no consumer
+demanding the exact per-width minima).

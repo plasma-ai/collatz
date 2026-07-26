@@ -1,0 +1,11 @@
+{
+  "shape": "f1 (obstruction-map fixed-integer witness)",
+  "verdict_row": "L256",
+  "named_classes": ["f1-a", "f1-b", "f1-c", "f1-d", "f1-e", "f1-f"],
+  "block_pool": {"total": 1210, "cycle_blocks": 20, "segment_blocks": 1190},
+  "subsegment_windows": 12240,
+  "skeleton_classes": {"realized": 41, "portable_across_c": 41},
+  "bsd_census_pairs": {"flip": 360, "decided": 1024, "fence": 1976},
+  "caps_stated_on": "L256 statement (harvest q in {3,5,9}, both c, odd |n| <= 999, step cap 400, value cap 2^100; segments odd |v_0| <= 201 both signs plus four large-scale starts; q = 3 walks of 12 odd steps to |v_0| <= 401)",
+  "provenance": "Counts re-established from scratch by the committed evidence of the cluster rows in this tree: L256's main.py asserts the 1210-block pool (20 cycle + 1190 segment), the 12240 sub-segment windows, the 41/41 skeleton portability, and the 360/1024/1976 BSD census with exact equality. This file pins the subset the L258 obituary quotes; it carries zero evidentiary weight beyond that reading surface."
+}

@@ -1,0 +1,63 @@
+---
+name: g2_divergence/gf/L172_rational_genfun_periodicity/doors
+desc: |
+  Doors of L172. Two doors: the open prior-art positioning task for
+  the proof's back half (verify the reported Lagarias 1990
+  Cor. 2.1b citation; keep the sec.-7 novelty sweep fresh), and the
+  dormant holonomic upgrade target (Rubel's problem; wakes only if
+  the literature moves).
+tags: []
+sources: []
+created: 2026-07-23T22:28:19Z
+updated: 2026-07-24T14:50:52Z
+---
+
+# g2_divergence/gf/L172_rational_genfun_periodicity/doors
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/_index|..]]
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/mt2_holonomic_upgrade/_index|mt2_holonomic_upgrade/]]:
+Dormant upgrade door: strengthen L172's biconditional from rational to holonomic
+-- "F_n holonomic implies n eventually periodic" -- via a holonomic
+Skolem-Mahler-Lech theorem. That theorem is Rubel's problem, open in the
+literature; the partial result is Bell-Burris-Yeats (arXiv:1105.6078). Fence: no
+outcome touches the D2 exclusion hole. Parked until the literature moves.
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/parity_series_probe/_index|parity_series_probe/]]:
+Dormant door: Probe D -- the parity-series divergence probe pi_n(z) = sum (a_k
+mod 2) z^k, with the unconditional iff chain "no divergent orbits <=> every pi_n
+rational <=> no pi_n natural boundary" (Szego plus this claim's growth-free
+steps); case-split-free by construction and never opened by any increment.
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/prior_art_positioning/_index|prior_art_positioning/]]:
+Open scholarship door: pin down the citable prior art for the back half of
+L172's proof (parity-word periodicity => orbit periodicity). A prior statement
+is reported at Lagarias, Acta Arith. 56 (1990), Cor. 2.1b + p. 37 dichotomy
+(periodic-point formula essentially Bohm-Sontacchi 1978); verify it against the
+paper, absorb the citation, and keep the post-2015 resolution sweep fresh.
+Correctness of L172 is unaffected either way.
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/sign_detection_channels/_index|sign_detection_channels/]]:
+Walled door: the generating-function family as a SIGN detector -- closed.
+Carries the conflation theorem (value-compactified probes see pathology as
+smoother than health), the cycle channel's closure as a separator re-encoding
+(with the exact minus-side pole inventory), and the negation-transport verdict
+(the family transports verbatim under negation). Grades carried; recorded-only,
+Tier-0 capped.
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/v_bridge_variation_family/_index|v_bridge_variation_family/]]:
+Dormant door: the V-bridge -- the variation family V_n (the derivative-cocycle
+generating function), the V(1)-form of the semiflow-embedding iff, and the
+never-pursued V-divergence channel; carries the standing wall datum explaining
+why naive boundary-rigidity transfers fail on V.
+
+***
+
+The claim is proved; neither door is rescue. The open door is
+scholarship: fixing where the novelty line falls between the front
+half (rationality forces a periodic parity word) and the back half's
+reported prior art. The dormant door is an upgrade target gated on an
+open problem of the external literature (a holonomic
+Skolem-Mahler-Lech theorem, Rubel's problem): it would widen the
+kernel's exclusion from rational to holonomic, and it explicitly
+cannot touch the D2 hole. No door outcome can demote the claim.

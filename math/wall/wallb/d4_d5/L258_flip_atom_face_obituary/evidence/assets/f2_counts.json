@@ -1,0 +1,10 @@
+{
+  "shape": "f2 (residual-identity consumption)",
+  "verdict_row": "L255",
+  "named_classes": ["f2-a", "f2-b", "f2-c", "f2-d", "f2-e", "f2-f"],
+  "enumeration_chains": 1256,
+  "segment_battery": {"segments": 4896, "starts": 204, "windows_per_start": 24},
+  "attainment_census_pairs": {"flip": 678, "decided": 1026, "fence": 1974},
+  "caps_stated_on": "L255 statement (enumeration q in {3,5,9}, r <= 4, letters <= 10; sweeps odd |v| <= 999 plus large-scale spot points; step cap 200, value cap 2^100)",
+  "provenance": "Counts re-established from scratch by the committed evidence of the cluster rows in this tree: L255's main.py asserts the 1256-chain enumeration, the 4896 = 204 x 24 segment battery, and the 678/1026/1974 attainment census with exact equality (L252's main independently asserts the 1256 enumeration). This file pins the subset the L258 obituary quotes; it carries zero evidentiary weight beyond that reading surface."
+}

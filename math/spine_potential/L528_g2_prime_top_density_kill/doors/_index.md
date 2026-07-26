@@ -1,0 +1,70 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/doors
+desc: |
+  The top-density front's ranked ways in, per the DIV/CARRY
+  working decomposition: the KS-mass closing composite (kill(S)'s
+  single object, with the floor factorization behind it), the
+  CARRY four-gap reduction on its carrier, the coset-minimum
+  center gate (one increment pays three programs), and the
+  generating-function splice's priced closure.
+tags: []
+sources: []
+created: 2026-07-24T12:10:00Z
+updated: 2026-07-24T14:02:53Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/doors
+
+[[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/carry_four_gaps/_index|carry_four_gaps/]]:
+Open door (rank 2, CARRY face): kill(CARRY) reduces to exactly four named gaps
+on the depth-split carrier -- the face's first named reduction; three gaps live
+on the bounded branch and the fourth is the whole unbounded branch.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|coset_minimum_gate/]]:
+Open door (rank 3, the center gate): the windowed coset-minimum bound -- the
+CARRY-DEEP residual, the kernel pointwise gap, and the funnel are one object, so
+one repulsion increment advances three programs at once. The hardest and the
+highest-leverage single purchase on the front.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass/]]:
+Open door (rank 1, DIV face): the KS-mass closing composite is kill(S)'s single
+remaining object -- landing it closes the DIV face on all divergent orbits, and
+through the exact factorization the same purchase pays the kill(FD) cell.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant/]]:
+Walled door: the twisted continuant -- one invariant meant to price both
+corridor cycles and hover dwell. Killed by corridor telescoping: realized
+in-block words self-cancel their own Archimedean drift, so the valuation pricing
+can never bind. Kill recorded-only; salvage and retry fences named.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_div_carry/_index|unexplored_leads_div_carry/]]:
+Dormant door: the graded backlog of unexplored approaches to the DIV/CARRY face
+-- spray counting, hover realizability, carry-cocycle structure --
+ideation-sweep one-liners judged meritorious, never pushed past their first
+tests; devaluation and promotion grades carried.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_shallow_hover/_index|unexplored_leads_shallow_hover/]]:
+Dormant door: the graded backlog of unexplored approaches to the shallow/hover
+face -- corridor residency, schedule rigidity, dwell pricing -- ideation-sweep
+one-liners judged meritorious, never pushed past their first tests.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/zeta_splice/_index|zeta_splice/]]:
+Open door (rank 4, the G2'-Z lane): the generating-function splice's composed
+closure is priced -- verification debt, the rotation-constant budget, and the
+open full-family leg -- with the balanced-word kill proved beneath it.
+
+***
+
+Ranked per the campaign board, read through the working
+decomposition G2' <=> kill(DIV) AND kill(CARRY) (working advice,
+not a theorem -- the g2 chapter carries the honest gap). The DIV
+door is closest to purchase-shaped; the CARRY door is a target
+map; the center gate is the one object whose increment pays
+multiple faces; the splice is the independent lane that would
+close the G2'-Z sentence. Beside the ranked routes: two dormant
+backlog doors hold the front's graded unexplored approaches (one
+for the shallow/hover face, one for the DIV/CARRY face), and a
+walled door records the killed twisted-continuant route with its
+salvage and reopen fences.

@@ -1,0 +1,32 @@
+---
+name: wall/wallb/d2_d3/L246_chain_ledger/evidence
+desc: |
+  Fresh machine leg for the chain ledger law: exact telescoping +
+  shallow cancellation on rebuilt hop chains across beta samples
+  and gamma tables, the general law bound, the corollary-(i)
+  ceilings, and forward cross-validation. Quick ~0.1 s (19
+  checks, r <= 5, 200-bit forward start); full ~1.1 s (32 checks,
+  r <= 16, 20011-bit forward start). Exit 0 = green.
+created: 2026-07-24T02:37:50Z
+updated: 2026-07-24T02:37:50Z
+---
+
+# wall/wallb/d2_d3/L246_chain_ledger/evidence
+
+[[wall/wallb/d2_d3/L246_chain_ledger/_index|..]]
+
+[[wall/wallb/d2_d3/L246_chain_ledger/evidence/main.py|main.py]]: ...
+
+***
+
+The single `main.py` vendors a trimmed fresh re-derivation of the
+door-2 exact core (map, valuations, streaming hop, backward stage
+constructor) per the evidence self-containment ruling. The kill
+display emits the budget in the law's orientation (gamma_start -
+gamma_end); the prior generation's display carried the opposite
+sign (dated defect note on the claim page, repaired here). The
+mechanical-gate cross-check against the canonical fixed-template
+checker is replaced by the in-file evaluator self-test (the
+streaming hop is verified against per-step read recomputation on
+every chain element); the substitution is stated here per the
+evidence-custody ruling.

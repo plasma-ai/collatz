@@ -1,0 +1,62 @@
+---
+name: wall/wallb/d1/L322_reentry_toll/doors/build_heads_p6
+desc: |
+  Open door: the second-germ consumption read (the build-heads
+  ledger's P6 cell). Does a consumption battery of L333's type,
+  extended to sign-reads, type this claim's v_2(x + 7) corridor
+  pricing as a legitimate sign-read (CONSUMING) or as blind? The
+  companion supercritical-sign cell (P5) was delivered CONSUMING
+  (owner acceptance unrecorded -- settled-with-caveat); P6 is the
+  remaining open cell. A typing/funding verdict, not a
+  mathematical result.
+tags: []
+sources: []
+status: open
+created: 2026-07-24T03:05:00Z
+updated: 2026-07-24T03:05:00Z
+---
+
+# wall/wallb/d1/L322_reentry_toll/doors/build_heads_p6
+
+[[wall/wallb/d1/L322_reentry_toll/doors/_index|..]]
+
+***
+
+SG makes v_2(x + 7) the corridor-pricing datum and shows it is
+sign-variant under transport: an instrument that prices the corridor
+is reading the sign of the affine constant. The consumption question
+that follows -- the build-heads ledger routes its P6 cell here -- is
+whether a consumption battery of the type L333 established, extended
+to sign-reads, TYPES this claim's second-germ pricing as a
+legitimate sign-read.
+
+**Target.** Run the extended consumption battery against the s5
+shape's reads (the v_2(x + 7) pricing of corridor entries, SG(b))
+and deliver one of two verdicts: CONSUMING -- the read is a
+legitimate sign-read, and s5-style corridor pricing may feed the
+corridor-composition road as a typed instrument -- or BLIND, which
+is an ALARM on the whole s5 lane that must propagate before more
+theory is spent there. Either way the verdict is a typing/funding
+disposition, not a mathematical result: no tier attaches to it.
+
+**Settled companion cell.** The ledger's P5 cell -- the
+supercritical sign read, L260's -- was delivered CONSUMING by its
+suppliers (L260, L346,
+[[g0_cycles/L351_spine_hover_root_kills/_index|L351]]) and booked
+as CALIBRATION, though owner
+acceptance of that delivery was never recorded; this door's executor
+should treat P5 as settled-with-caveat and reconcile the
+transport-status column wording in the same touch (the deliveries
+wrote it variously COVARIANT-PAIR / CONSUMING / MIXED -- the same
+substance; pick one value and apply it uniformly).
+
+**Program.** A fresh driver per the battery convention: it cites the
+committed battery evidence at its bytes, claims only its own printed
+checks, and lands the transport-status column alongside the P6
+verdict rather than leaving the column to a later pass.
+
+**Reopen condition.** A funded consumer of the corridor-composition
+road opts in. Until then the cell stays open: the pre-registered
+payoff (CONSUMING feeds composition; BLIND alarms the lane) is what
+makes the run worth funding, and nothing in this claim's proved core
+depends on the verdict.

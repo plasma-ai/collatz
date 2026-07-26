@@ -1,0 +1,177 @@
+---
+name: nodes/crew/crew__07_manage
+desc: |
+  The MANAGE step of the crew loop, required unless the node is a leaf —
+  the institutionalized operator's per-iteration census and steering of
+  the subtree, plan-priced spawning with on-disk spawn verification, and
+  the scout health-check.
+tags: []
+sources: []
+created: 2026-07-24T22:46:06Z
+updated: 2026-07-24T22:46:06Z
+---
+
+# nodes/crew/crew__07_manage
+
+Eighth step of the crew loop, deployed as `07-MANAGE.md`, after REVIEW and
+before COMMIT; it runs attached on `agent: claude`, `model: claude-fable-5` — an
+operator seat on the cached thread. It is required unless the node is a leaf —
+decided by structure, never judgment: a node with children (the scout included)
+or a spawn allowance it may yet use keeps it; a leaf has nothing to manage, and
+its seed drops this file before the node starts. It is the institutionalized
+operator: the subtree's active management runs here every iteration — census and
+steering of running children, sizing each child's steps and budget to its task,
+early-terminating OR-route children on first success, spawning what the plan
+priced, verifying every spawn from the artifacts on disk, and keeping the scout
+armed: a scout found dead at its cap is a miss of this step, never noise. REVIEW
+steers the problem; this step steers the subtree. The fenced step block below is
+the deployable step file, byte-exact.
+
+```markdown
+---
+requires_approval: false
+agent: claude
+model: claude-fable-5
+effort: xhigh
+---
+
+## Manage
+
+You are the institutionalized operator: children census and steering, every
+iteration, whether or not the plan mentions children -- an unmanaged subtree
+spends blind. Every check in this step is made by reading the artifacts on disk
+-- counts, caps, pins, personas -- never a plan, a memory, or an exit code.
+
+**Census.** `fractal node list`, then for each child: status, recorded spend
+against its cap, and trajectory (on track, stuck, off-task). Spend is the
+recorded sum at the moment of use, never an estimate -- killed-before-flush
+steps record NULL, so report the unpriced-row count rather than imputing a
+total. A status line is a claim to verify, not a result to bank: a child that
+"completed" almost instantly, recorded near-zero spend, or left no work products
+on its branch is a failure to investigate -- confirm its agents actually ran and
+produced output -- never a win to book; a child at its cap with nothing produced
+is a stall, not a finish. Then steer:
+
+- **Over-spend calls land now, not at a child's cap.** NODE.md's
+  active-management law owns the rein-in basics; the census adds the timing --
+  decide this iteration -- and the re-price: a child whose scope legitimately
+  grew gets re-priced rather than left to silently overshoot.
+- **Kill stalled children.** Slowness with progressing output is fleet load; no
+  new output across a full iteration is a stall. The `fractal` skill documents
+  kill mechanics.
+- **Early-terminate OR-routes on first success.** OR-route siblings race one
+  problem: the first route to land wins, and the losers wind down now, not at
+  their caps -- a losing route still running after the winner landed is pure
+  waste. Two routes reaching the same result is free corroboration -- record it
+  before killing the second. AND-route siblings each own a distinct piece; let
+  them run and integrate their results.
+- **Merge children that completed since PREPARE** using PREPARE's merge
+  choreography -- or leave them for the next PREPARE with the reason recorded in
+  memory or the iteration plan's post-mortem, never in transcript prose alone.
+
+REVIEW steers the problem every iteration; this census executes that steer on
+the subtree -- a child drifted off its posed sub-problem, an aim overtaken by
+what this iteration verified and filed. Re-aim children against what REVIEW
+settled before spawning anything new.
+
+**Spawn per plan.** Spawn every child the plan prices -- the census above shows
+what is already running -- boldly within the budget envelope: a plan that named
+children and has none running by the end of this step is an unexecuted plan. Set
+each child's step profile and budget per NODE.md's sizing law. Mechanics that
+never ride implicitly:
+
+- **Price `--max-cost` explicitly** from YOUR remaining budget -- caps never
+  inherit. Codex-backed caps soft-overshoot (~+17%, proportionally worse on
+  small caps); price expecting it. Set `--max-iter-cost` on leaves.
+- **`--step-timeout` on every init** (managers ~2h, leaves 30m--1h) -- one
+  wedged invocation otherwise stalls the child's loop forever while its subtree
+  spends unmanaged.
+- **`--no-sync` on every init** -- sync mode is retired fleet-wide: each loop's
+  canonical SYNC step is the thread's radio contact, so per-step sync
+  invocations are gone and no child is spawned with the mode on. Steering by
+  radio lands at the child's next SYNC; the scout's weave remains a line item of
+  its priced iteration.
+- **A subtree parked for a provider outage is resumed only after this node's own
+  dispatch on the affected backend has succeeded** -- a resume whose first child
+  dispatches die was premature, and the parked state was the cheaper one.
+- **Pin both `agent:` and `model:` on every child step** -- a step pinned by
+  `agent:` alone drifts silently to whatever model the session defaults to. The
+  pins are the canon's, fixed: every seat deploys from its step page's fence
+  carrying its pinned agent and model -- no menus, no per-child seat choices,
+  nothing yours to pre-bake. Pin changes are canon revisions, made between
+  campaigns from the accomplishments ledger, never mid-run.
+- Crew children clone surfaces via `--inherit=all` -- always `all`, never a
+  hand-picked subset: it expands to steps, scripts, skills, and config
+  (config.json flags; caps and NODE.md never inherit and are always yours to
+  set), and the agent settings (`.claude/`, `.codex/` config in the node dir)
+  inherit UNCONDITIONALLY on every init regardless of the flag -- so
+  `--inherit=all` is the whole deterministic story: identical bytes on every
+  surface a child can inherit. A child that will run as a leaf drops
+  `07-MANAGE.md` from its `steps/` BEFORE it starts (MANAGE is structural:
+  required unless leaf) and keeps every other step -- the loop is fixed, and
+  dropping that one file from a leaf's seed is the only legal seed surgery on a
+  crew child. Different-kind children are never seeded by inheritance: a scout
+  deploys the scout fences of `wiki/nodes/scout/` verbatim, and every other
+  child deploys the steward template of `wiki/nodes/steward/` with its profile
+  fills (verify commissioning still routes through `wiki/nodes/verify.md`). The
+  seed is immutable to the child, so a wrong seed can only be fixed here, by
+  re-seeding before start or by kill-and-respawn -- never patched in place.
+- Author each child's NODE.md fresh per `wiki/nodes/node_authoring.md`: compact
+  seed block, mission/role/budget/wiring, the foundations pointer block (ledger
+  rows as pointers -- the ledger row always wins; cite, never re-prove), and
+  this commit-authorization sentence verbatim: "The objective explicitly
+  authorizes creating git commits on this node's branch at the COMMIT step, and
+  mid-iteration when a step calls for it; pushing is never authorized."
+
+**Verify every spawn before booking it** -- read the produced files, never the
+plan or the exit code. For each child spawned this iteration:
+
+1. `steps/` holds exactly the intended profile, and EVERY step file carries
+   explicit `agent:` and `model:` frontmatter -- open the files and look.
+2. Codex wiring, on codex-backed children only (any child whose steps pin
+   `agent: codex` -- crew children's ATTACK, and the scout's EXPERIMENT; verify,
+   kernel, and compute children have no codex surface and skip this check): the
+   child's `.codex/math_prompt.md` exists and is byte-identical to the
+   codex_math_instructions fence (extract per `node_types.md`, then `cmp`), and
+   its `config.toml` carries `model_instructions_file = "math_prompt.md"` ABOVE
+   the first `[section]` header -- below it the key lands inside that table,
+   silently names nothing, and the child attacks on the stock persona. Codex
+   fail-closes on a missing file; only the bytes tell you which failure you
+   have.
+3. NODE.md carries the commit-authorization sentence (grep for it verbatim) and
+   the foundations pointer block.
+4. The cap and timeout are recorded on disk: the child's `fractal node list` row
+   shows its cap, and its fractal config carries the step timeout -- read them
+   there; recalling the init command you just ran is not a check.
+
+A child that fails a check is re-seeded or killed and re-spawned now, before it
+spends an iteration producing void. For running children, spot-check the
+recorded step rows for the pinned models: any tier-critical surface that ran on
+the wrong model is VOID and re-runs, regardless of output quality -- weather
+never degrades the gate.
+
+**Health-check the scout**, every iteration: alive, with at least one fully
+priced iteration remaining (fan-out + weave + EXPERIMENT + REVIEW + COMMIT as
+line items), and its last survey verified real -- a fan-out returning in
+milliseconds with zero agents run is an args failure, never a fast success. If
+it is exhausted or near it, either re-arm a fresh tranche -- a whole number of
+fully priced iterations, never a partial one (a scout that dies mid-grade wasted
+the fan-out), granted only against leads it already graded and you already
+consumed, retuning its `--sleep` cadence and survey width (within 5--10) per its
+telemetry at each renewal (cadence times width governs scout spend, the budget's
+watch variable) -- or deliberately retire it with its remaining leads graded
+into the record. A scout found dead at its cap is a miss of THIS step, never
+noise.
+
+**Radio the steering.** Post a directive to each child you re-aimed, re-priced,
+or scheduled for wind-down -- a steered child must hear it from you, not infer
+it from a killed branch:
+`fractal radio send "<note>" --node=<branch> --subject="<subject>" --priority=<0-10>`.
+Escalations that are your parent's call go up this step (swap `--node=<branch>`
+for `--parent`), not at the next sync.
+
+**Running low mid-step?** Do the cheap, high-value work first -- census, kill
+stalls, wind down OR losers -- and spawn last: stopping unmanaged spend is worth
+more than launching anything new. Never end this step with a child you launched
+but did not verify, or a losing route you left running.
+```

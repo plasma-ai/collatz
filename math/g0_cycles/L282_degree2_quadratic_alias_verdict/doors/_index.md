@@ -1,0 +1,28 @@
+---
+name: g0_cycles/L282_degree2_quadratic_alias_verdict/doors
+desc: |
+  Doors of L282: one dormant door -- upgrading the relative verdict
+  (death against the pre-registered family basis) to absolute
+  degree-2 death, via a completeness theorem for the registered rows
+  or a separating candidate that names the missing family.
+tags: []
+sources: []
+created: 2026-07-23T20:36:25Z
+updated: 2026-07-23T20:36:25Z
+---
+
+# g0_cycles/L282_degree2_quadratic_alias_verdict/doors
+
+[[g0_cycles/L282_degree2_quadratic_alias_verdict/_index|..]]
+
+[[g0_cycles/L282_degree2_quadratic_alias_verdict/doors/absolute_degree2_death/_index|absolute_degree2_death/]]:
+Door (dormant): upgrade the relative verdict -- death against the pre-registered
+family basis -- to an absolute degree-2 impossibility theorem, by proving a
+completeness theorem for the registered rows (every bar-beating degree-2
+candidate violates some registered family) or by exhibiting a candidate that
+beats the bar on all registered rows yet fails on a realized window, which would
+name the missing row family.
+
+***
+
+One door: the dormant upgrade from relative to absolute degree-2 death.

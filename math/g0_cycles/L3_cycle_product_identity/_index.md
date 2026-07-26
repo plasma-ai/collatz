@@ -1,0 +1,149 @@
+---
+name: g0_cycles/L3_cycle_product_identity
+desc: |
+  L3 (cycle product identity): 2^n / 3^k = prod (1 + 1/(3 x_j)) over
+  the odd elements of a T-cycle; positive cycles force
+  0 < n/k - log2(3) < 1/(3 x_min log 2), so n/k is a
+  continued-fraction convergent of log2(3) whenever k^2 <= x_min.
+  The hinge every Diophantine cycle attack turns on; the sign flips
+  on the negative cycles. Proved; map: shortcut T.
+tags: []
+sources: []
+id: L3
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd) on the
+  nonzero integers, let x_0, ..., x_n = x_0 be a T-cycle traversal
+  of period n with k odd steps. (i) Product identity: 2^n / 3^k =
+  prod over odd x_j (0 <= j < n) of (1 + 1/(3 x_j)). (ii) Positive
+  cycles: if all x_j > 0 and k >= 1, every factor exceeds 1, so
+  2^n > 3^k, and with x_min := min_j x_j: 0 < n log 2 - k log 3 <=
+  k log(1 + 1/(3 x_min)) < k / (3 x_min) (natural logs).
+  (iii) Approximation form: 0 < n/k - log_2 3 < 1 / (3 x_min log 2).
+  (iv) Convergent window: if moreover 2 k^2 <= 3 x_min log 2 -- in
+  particular whenever k^2 <= x_min -- then n/k equals a
+  continued-fraction convergent of log_2 3. (v) Negative cycles: if
+  all x_j <= -1, every factor lies in (0, 1), so 2^n < 3^k, and the
+  positivity consequences (ii)-(iv) do not transfer. [map: shortcut T]
+status: proved
+tier: 1
+depends_on:
+  - L1
+  - L2
+created: 2026-07-23T16:35:50Z
+updated: 2026-07-23T16:36:07Z
+---
+
+# g0_cycles/L3_cycle_product_identity
+
+[[g0_cycles/_index|..]]
+
+[[g0_cycles/L3_cycle_product_identity/_proof|_proof]]: Proof of L3 (cycle
+product identity) by telescoping the cycle traversal, with the positivity chain,
+Legendre window, and negative sign flip.
+
+[[g0_cycles/L3_cycle_product_identity/evidence/_index|evidence/]]: Machine
+evidence for L3: the exact product identity on all four known cycles, the
+multiplicative sharp form, certified-enclosure approximation and convergent
+checks, and the negative sign flips.
+
+***
+
+**Significance.** This is the hinge every Diophantine cycle attack turns
+on: it converts the cycle equation of
+[[g0_cycles/L2_cycle_equation_admissibility/_index|L2]] into a statement of
+rational approximation -- a nontrivial positive cycle forces n/k to
+approximate log_2 3 to within 1/(3 x_min log 2), so verification floors on
+x_min translate into continued-fraction constraints on the cycle's shape.
+Every cycle-length bound in the classical literature (Steiner through
+Hercher) runs through this mechanism or a refinement of it. Conclusions
+transfer to the charter map via
+[[g0_cycles/L1_cycle_bijection/_index|L1]]; note the exponents n, k are
+counted in the shortcut convention.
+
+**Citing clauses.** The five clauses carry stable names -- product
+identity (i), positive-cycle bound (ii), approximation form (iii),
+convergent window (iv), negative flip (v). Downstream pages should cite
+by name (optionally with the numeral); a bare numeral without its name
+invites transcription drift between the approximation form and the
+convergent window, which package the same window mechanism at different
+strengths.
+
+**Reach of the convergent window, calibrated.** Two facts prevent
+overclaiming the convergent window (iv). First, with x_min > 2^71
+(the verification floor named as the conditional hypothesis of
+[[g0_cycles/L4_conditional_cycle_length_floor/_index|L4]], the
+conditional cycle length floor),
+the sufficient condition k^2 <= x_min covers exactly k <= isqrt(2^71) =
+48 592 007 999, about 4.86 * 10^10: any nontrivial positive cycle with at
+most that many odd steps would have n/k a literal convergent of log_2 3.
+Second, conditional on the same floor,
+[[g0_cycles/L4_conditional_cycle_length_floor/_index|L4]] places
+K > 1.375 * 10^11 odd
+elements in every nontrivial cycle -- *above* this window. So at the 2^71
+floor the raw Legendre form of the convergent window is vacuous for
+surviving cycles; what bites beyond it is the sharper interval and
+denominator analysis of the Hercher-style block arguments, not (iv) as
+stated. Recorded deliberately: the convergent window (iv) is the
+entry-level form of the mechanism, not the frontier.
+
+**Calibration against the frontier.** The self-derived positive-cycle
+bound (ii) reproduces the
+shape of Hercher's m-independent bound (his Theorem 27, 2023: delta <
+(K+L)/K < delta + (3/4) * 1/(3 X_0 log 2), with his delta = log_2 3, his
+(K+L)/K our n/k, his X_0 our verification floor): the constant here is
+1/(3 x_min log 2), his is 3/4 of that with x_min replaced by the floor.
+His 25 percent gain comes from a block-structure case analysis, not from a
+different mechanism -- which confirms the derivation and locates exactly
+what combinatorial refinement buys at the m-independent level.
+
+**How to verify.** [_proof.md](_proof.md) telescopes the traversal for (i);
+(ii)-(v) are short consequences, with Legendre's convergent criterion
+cited classically. `evidence/main.py` checks the product identity
+(i) as an exact Fraction
+identity on all four known cycles, the positive-cycle bound (ii) in its
+exact multiplicative form
+3^k < 2^n <= 3^k (1 + 1/(3 x_min))^k on the positive fixture, (iii) and
+the Legendre distance |n/k - log_2 3| < 1/(2 k^2) on the trivial cycle
+with certified rational enclosures (log_2 3 from the shared exact-log
+tools; ln 2 from an exact series with tail bound), the convergent
+conclusion of (iv) (2/1 is a convergent of log_2 3, computed from the
+certified enclosure), the window-edge integer isqrt(2^71), the sign flips
+(v) on all three negative cycles with exact factor-range checks, and a
+mutation check. Runtime under a second.
+
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
+(Legendre's criterion cited classically), with green machine
+evidence. Holding at tier 1: an independent fresh-context refutation
+campaign — a
+5n+1 stress on its three genuine cycles with independent rational atanh
+enclosures and certified convergent windows, an independent e^2 < 8
+certification, re-derivation of the unreduced direction (which loosens,
+the correct erratum direction), the converse guard, and the 3n-1 twin —
+failed to refute the claim.
+
+**Literature.** Consistency-only:
+[[library/collatz/cycles/_index|the cycles shelf's Hercher card holds
+the Theorem 27 this page's frontier calibration reads]] -- the
+self-derived bound (ii) reproduces its shape and locates the 25
+percent block-structure gain; no source sits on the proof path.
+
+**Area frame.** [[g0_cycles/_index|The g0_cycles chapter frames this
+claim as the foundation stratum's hinge: the product identity that
+turns the cycle equation into rational approximation of log2 3,
+through which every verification floor constrains cycle shape]].
+
+## Roadmap
+
+Closed -- nothing open; the hinge identity is proved and calibrated,
+and the frontier beyond its convergent window (iv) belongs to the
+Hercher-style block arguments, not to this card.
+
+- [x] Proved; holding at tier 1 by an independent fresh-context
+  refutation campaign (5n+1 stress, independent enclosures, converse
+  guard, 3n-1 twin).
+- [x] Evidence green: the exact product identity on all four known
+  cycles, certified-enclosure approximation and convergent checks, the
+  negative sign flips.
+- [x] Reach calibrated deliberately: at the 2^71 floor the raw
+  Legendre form of (iv) is vacuous for surviving cycles -- recorded so
+  the entry-level form is never mistaken for the frontier.

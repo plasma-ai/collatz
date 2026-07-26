@@ -1,0 +1,719 @@
+#!/usr/bin/env python3
+"""Evidence for L183 (the Hercher Theorem 21 gap and the Theorem 21' repair).
+
+Notation ([H] = Hercher arXiv:2201.00406v3 = JIS 26 (2023) art. 23.3.5):
+C(n) = n/2 (n even), (3n+1)/2 (n odd); an m-cycle has local minima
+n_1..n_m, k_i >= 1 odd steps after n_i, K = sum k_i, delta = log2 3,
+X0 = the verified floor. Theorem 21's premise for a window length m2:
+S(m2) * log2((162/97) X0) <= (m2/m) K with S(j) = (delta^j-1)/(delta-1).
+Printed width: W = (97(m-m2)+73)/(54 X0) + 3/(2^v-1) + 3(m2-1)/(2^v-1)^delta
+with v = (m2/m) K / S(m2). Repaired width (Theorem 21'):
+W_rep = (97(m-m2)+73)/(54 X0) + sum_{l=1}^{m2} 3/(2^{v_l}-1) with
+v_l = (l/m) K / S(l) (so v_{m2} = v). Window bound in both modes:
+delta < (K+L)/K < delta + W/(3 K ln 2).
+
+What this checks
+----------------
+1. Constants: delta = log2 3 enclosure (tools exactlog) cross-checked
+   against integer-power anchors via sign_log2_form; ln 2 enclosed by
+   two INDEPENDENT series routes (2 atanh(1/3) and atanh(3/5)) whose
+   enclosures must overlap; the 2^x fractional-power enclosure is
+   spot-checked on exact dyadic cases.
+2. Lemma C (exponent-ladder monotonicity): v_l strictly decreasing in
+   l, certified as l S(l+1) > (l+1) S(l) for every l on the grid
+   1..299 (--full: 1..1999), covering every window length any consumer
+   uses (m <= 276).
+3. Part A (the gap): (a) the printed step's middle inequality
+   n^{delta^l} <= n^delta is false for l >= 2 (delta^l > delta
+   certified, l = 2..12); (b) the counter-configuration to the
+   cited-lemma relaxation at Hercher's own calibration round (m = 91,
+   K = 7e11, m2 = 47, X0 = 704 2^60): the front-loaded k-vector
+   (k_first = ceil((m2/m)K) - (m2-1), all other window k_i = 1,
+   n_first = 2^{k_first} - 1, other window minima X0 + 1) satisfies
+   every ingredient the printed proof cites at the broken step --
+   window k-sum >= (m2/m)K, Lemma 8 at every window position, Lemma 20
+   consistency along the window, the floor -- while the printed
+   conclusion T(n) < 3/(2^v-1)^delta FAILS at those positions
+   (exact T = 1/(X0+1) exceeds the certified upper bound of
+   3/(2^v-1)^delta). So the step is not derivable from the cited
+   ingredients as assembled.
+4. Calibration re-derivation, BOTH width modes: the seven-round
+   m = 91 ladder (X0 = 704 2^60, entry 7e11, largest-valid-m2
+   strategy) is re-run from scratch -- premise checks by enclosure
+   separation, m2* re-derived by verified binary search, widths by the
+   audited-direction formulas, the least-denominator step by classical
+   simplest-fraction descent on a certified superset interval, the
+   SdW Theorem 3(d) ceiling (printed band constant 1.4784) by upper
+   enclosure. Both modes must reproduce m2 = 47/67/77/82/86/88/91 and
+   the seven exact integers 5267319278509397 ...
+   7941964418702608664581, outcome EXCLUDED.
+5. Strict tightening: in every calibration round, the certified UPPER
+   bound of W_rep lies strictly below the certified LOWER bound of
+   printed W at the same (m2, K).
+6. Weakening flag: at m2 = 2 the comparison REVERSES -- W_rep and
+   printed W share the complement and leading window terms exactly
+   (v_2 = v), and the repaired l = 1 term 3/(2^{v_1}-1) certifiably
+   exceeds the printed later term 3/(2^v-1)^delta, so W_rep >
+   W_printed (checked at m = 91 and K in {1e4, 1e5, 2e5}, premise
+   certified live at each) -- and (delta-1) m2 + 1 >= delta^{m2} holds at m2 = 1
+   (equality) and fails for every m2 = 2..40. Theorem 21' therefore
+   does not imply printed Theorem 21; consumer coverage is per-round
+   machine check, never automatic.
+7. (--full) Consumer coverage, Corollary 24 rows 1-3: all 185 ladders
+   m = 92..276 at the JIS floor 695 2^60 (SdW band entry 7.5311e11)
+   re-run in repaired mode; per-band minima of the final certified K
+   bounds clear the row values K > 7.7692e19 (m <= 98), 2.7444e19
+   (m <= 117), 4.6403e18 (m <= 276), and the third band's minimum is
+   BELOW the printed 4.68e18 -- the row-3 print discrepancy (the
+   certified value is the round integer, not the printed rounding).
+8. (--full) m = 92 stall and transition: at X0 = 704 2^60 both width
+   modes stall at the same round count with identical final K bounds
+   (the repair changes no fixpoint there); the exact m = 92
+   transition floors are certified per mode by running the ladder at
+   the adjacent integers (printed 17233559145608796768219 STALL /
+   +1 EXCLUDED; repaired 17233559145553948757360 STALL / +1
+   EXCLUDED -- lower by ~5.485e10, the width tightening at the
+   margin).
+
+Exact arithmetic only (integers and Fractions; no floats in any
+claim-bearing path). Every strict inequality is decided by certified
+enclosure separation with outward rounding; every ladder integer is an
+exact match. Deterministic. Exit 0 iff all checks pass.
+
+Runtime: well under a second quick; ~3 s full (the 185-ladder
+coverage sweep dominates; single process, no parallelism).
+"""
+
+import math
+import sys
+from fractions import Fraction as F
+
+from tools import Checker, evidence_parser
+from tools.core.exactlog import log2_enclosure, sign_log2_form
+
+PREC = 256                # enclosure precision (bits)
+POW2_BITS = 192           # dyadic truncation depth for fractional 2^x
+E_CAP = 4096              # cap: floor(v_l) >= E_CAP takes 3/(2^v-1) <= 6 2^-E_CAP
+
+# ------------------------------------------------------------------ #
+# Certified constants.                                               #
+# ------------------------------------------------------------------ #
+
+
+def ln2_atanh_third(prec):
+    """Enclosure of ln 2 = 2 atanh(1/3) = 2 sum_{k>=0} (1/3)^(2k+1)/(2k+1).
+
+    Terms drop by a factor 9, so the tail after the term with index k
+    is < term_k / 8; the returned interval is [2 s, 2 (s + tail)].
+    """
+    target = F(1, 1 << prec)
+    total = F(0)
+    power = F(1, 3)
+    k = 0
+    while True:
+        term = power / (2 * k + 1)
+        total += term
+        tail = term / 8
+        if 2 * tail < target:
+            return 2 * total, 2 * (total + tail)
+        power /= 9
+        k += 1
+
+
+def ln2_atanh_three_fifths(prec):
+    """Independent route: ln 2 = atanh(3/5) = sum (3/5)^(2k+1)/(2k+1).
+
+    (atanh(3/5) = ln((1 + 3/5)/(1 - 3/5))/2 = ln(4)/2 = ln 2.) Terms
+    drop by a factor 25/9, so the tail after index k is
+    < term_k * (9/25)/(1 - 9/25) = term_k * 9/16.
+    """
+    target = F(1, 1 << prec)
+    total = F(0)
+    power = F(3, 5)
+    k = 0
+    while True:
+        term = power / (2 * k + 1)
+        total += term
+        tail = term * F(9, 16)
+        if tail < target:
+            return total, total + tail
+        power *= F(9, 25)
+        k += 1
+
+
+def sqrt_chain(prec, depth):
+    """Scaled-integer enclosures of 2^(2^-j), j = 1..depth.
+
+    Entry j is (lo, hi) with lo/2^prec <= 2^(2^-j) <= hi/2^prec;
+    lo via floor square roots (isqrt), hi via +1 outward rounding.
+    """
+    chain = []
+    lo = math.isqrt(2 << (2 * prec))  # floor(sqrt(2 * 4^prec)) = floor(2^(1/2) 2^prec)
+    hi = lo + 1
+    chain.append((lo, hi))
+    for _ in range(depth - 1):
+        lo = math.isqrt(lo << prec)
+        hi = math.isqrt(hi << prec) + 1
+        chain.append((lo, hi))
+    return chain
+
+
+class Pow2:
+    """Certified enclosures of 2^v for nonnegative rational v.
+
+    Splits v = n + f with n = floor(v); brackets f between adjacent
+    dyadics a/2^t <= f <= (a+1)/2^t and multiplies the square-root
+    chain factors for the set bits, rounding outward at every step.
+    """
+
+    def __init__(self, prec=PREC, t=POW2_BITS):
+        self.prec = prec
+        self.t = t
+        self.chain = sqrt_chain(prec, t)
+
+    def _pow2_dyadic(self, a):
+        """Enclosure of 2^(a/2^t) for an integer 0 <= a <= 2^t."""
+        prec, t = self.prec, self.t
+        if a == 1 << t:
+            return 2 << prec, 2 << prec
+        lo, hi = 1 << prec, 1 << prec
+        for j in range(1, t + 1):
+            if (a >> (t - j)) & 1:
+                clo, chi = self.chain[j - 1]
+                lo = (lo * clo) >> prec
+                hi = ((hi * chi) >> prec) + 1
+        return lo, hi
+
+    def enclose(self, v):
+        """Return (lo, hi) Fractions with lo <= 2^v <= hi, v >= 0."""
+        v = F(v)
+        n = v.numerator // v.denominator
+        f = v - n
+        a = (f.numerator << self.t) // f.denominator
+        lo_s, _ = self._pow2_dyadic(a)
+        _, hi_s = self._pow2_dyadic(a + 1)
+        scale = F(1, 1 << self.prec)
+        return (1 << n) * lo_s * scale, (1 << n) * hi_s * scale
+
+
+def round_out(lo, hi, prec):
+    """Round an interval outward to denominator 2^prec."""
+    s = 1 << prec
+    return (F(math.floor(lo * s), s), F(-(-(hi * s).numerator // (hi * s).denominator), s))
+
+
+# ------------------------------------------------------------------ #
+# The ladder context: delta powers, S(j), premise, widths.           #
+# ------------------------------------------------------------------ #
+
+
+class Context:
+    """Shared certified machinery for one (m, X0) ladder instance."""
+
+    def __init__(self, m, x0, prec=PREC):
+        self.m = m
+        self.x0 = F(x0)
+        self.prec = prec
+        self.d_lo, self.d_hi = log2_enclosure(3, prec)
+        self.ln2_lo, self.ln2_hi = ln2_atanh_third(prec)
+        self.pow2 = Pow2(prec)
+        # LG = log2((162/97) X0), outward from integer-log enclosures;
+        # x0 = c 2^e with odd c keeps the integer arguments small.
+        num = 162 * self.x0
+        assert num.denominator == 1
+        n_int = num.numerator
+        e2 = (n_int & -n_int).bit_length() - 1
+        n_odd = n_int >> e2
+        n_lo, n_hi = log2_enclosure(n_odd, prec)
+        d97_lo, d97_hi = log2_enclosure(97, prec)
+        self.lg_lo = e2 + n_lo - d97_hi
+        self.lg_hi = e2 + n_hi - d97_lo
+        self._dpow = {1: (self.d_lo, self.d_hi)}
+        self._s = {}
+
+    def dpow(self, j):
+        """Enclosure of delta^j (outward-rounded to keep sizes bounded)."""
+        if j not in self._dpow:
+            k = max(i for i in self._dpow if i <= j)
+            lo, hi = self._dpow[k]
+            while k < j:
+                lo, hi = round_out(lo * self.d_lo, hi * self.d_hi,
+                                   self.prec + 64)
+                k += 1
+                self._dpow[k] = (lo, hi)
+        return self._dpow[j]
+
+    def S(self, j):
+        """Enclosure of S(j) = (delta^j - 1)/(delta - 1)."""
+        if j not in self._s:
+            plo, phi = self.dpow(j)
+            self._s[j] = ((plo - 1) / (self.d_hi - 1),
+                          (phi - 1) / (self.d_lo - 1))
+        return self._s[j]
+
+    # -- premise -----------------------------------------------------
+
+    def premise_true(self, m2, K):
+        """Certified TRUE check of Theorem 21's premise for m2 at K."""
+        if m2 == 0:
+            return True
+        return self.S(m2)[1] * self.lg_hi <= F(m2, self.m) * K
+
+    def max_valid_m2(self, K):
+        """Largest m2 <= m with certified-true premise; the binary
+        search rides the premise's monotonicity in m2 (S(m2)/m2 is the
+        average slope of the convex delta^x, increasing), and the
+        result is verified directly afterwards."""
+        lo, hi = 0, self.m
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if self.premise_true(mid, K):
+                lo = mid
+            else:
+                hi = mid - 1
+        assert self.premise_true(lo, K)
+        assert lo == self.m or not self.premise_true(lo + 1, K)
+        return lo
+
+    # -- width formulas (both directions audited) ---------------------
+
+    def _t1(self, m2):
+        """The complement (Theorem 14) term -- exact rational."""
+        m = self.m
+        if m2 <= m - 2:
+            return F(97 * (m - m2) + 73, 54) / self.x0
+        if m2 == m - 1:
+            return F(3) / self.x0
+        return F(0)
+
+    def v_enclosure(self, l, K):
+        """Enclosure of v_l = (l/m) K / S(l)."""
+        s_lo, s_hi = self.S(l)
+        c = F(l, self.m) * K
+        return c / s_hi, c / s_lo
+
+    def width_printed(self, m2, K):
+        """(lo, hi) enclosure of the PRINTED width W(m2, K).
+
+        Upper: v from below, so 2^v - 1 from below; (2^v-1)^delta from
+        below via 2^{v_lo delta_lo} (1 - delta_hi 2^-floor(v_lo))
+        (Bernoulli on (1 - 2^-v)^delta). Lower: v from above; the t3
+        denominator from above via (2^v - 1)^delta <= 2^{v delta}.
+        """
+        t1 = self._t1(m2)
+        v_lo, v_hi = self.v_enclosure(m2, K)
+        if v_lo < 2:
+            return None
+        if int(v_hi * self.d_hi) >= E_CAP:
+            return None  # beyond exact-power range; caller falls back
+        # t2 = 3/(2^v - 1)
+        p_lo = self.pow2.enclose(v_lo)[0]
+        p_hi = self.pow2.enclose(v_hi)[1]
+        t2_hi = F(3) / (p_lo - 1)
+        t2_lo = F(3) / (p_hi - 1)
+        # t3 = 3 (m2 - 1)/(2^v - 1)^delta
+        if m2 == 1:
+            t3_lo = t3_hi = F(0)
+        else:
+            fl = int(v_lo)
+            corr = 1 - self.d_hi * F(1, 1 << fl)
+            if corr <= 0:
+                return None
+            den_lo = self.pow2.enclose(v_lo * self.d_lo)[0] * corr
+            den_hi = self.pow2.enclose(v_hi * self.d_hi)[1]
+            t3_hi = F(3 * (m2 - 1)) / den_lo
+            t3_lo = F(3 * (m2 - 1)) / den_hi
+        return t1 + t2_lo + t3_lo, t1 + t2_hi + t3_hi
+
+    def width_repaired(self, m2, K):
+        """(lo, hi) enclosure of the REPAIRED width W_rep(m2, K).
+
+        Each summand's upper needs v_l from below; terms whose
+        certified floor(v_l) reaches E_CAP take the over-bound
+        3/(2^v - 1) <= 6 2^-E_CAP above (and 0 below -- the lower end
+        is only consumed by the m2 = 2 reversal check, where no term
+        is capped).
+        """
+        t1 = self._t1(m2)
+        cap = F(6, 1 << E_CAP)
+        w_lo, w_hi = F(0), F(0)
+        for l in range(1, m2 + 1):
+            v_lo, v_hi = self.v_enclosure(l, K)
+            if v_lo < 2:
+                return None
+            if int(v_lo) >= E_CAP:
+                w_hi += cap
+                continue
+            p_lo = self.pow2.enclose(v_lo)[0]
+            p_hi = self.pow2.enclose(v_hi)[1]
+            w_hi += F(3) / (p_lo - 1)
+            w_lo += F(3) / (p_hi - 1)
+        return t1 + w_lo, t1 + w_hi
+
+    def width(self, m2, K, mode):
+        return (self.width_repaired(m2, K) if mode == 'repaired'
+                else self.width_printed(m2, K))
+
+    def cor17_width_upper(self, K):
+        """Corollary 17 fallback: sum T <= (97/54) m / X0."""
+        w = F(97 * self.m, 54) / self.x0
+        return w / (3 * K * self.ln2_lo)
+
+    def eps_upper(self, m2, K, mode):
+        """Certified upper bound of the window width eps = W/(3 K ln 2)
+        under the largest-valid-m2 strategy, with the Corollary 17
+        fallback; returns (eps, m2_used)."""
+        cands = [(self.cor17_width_upper(K), 0)]
+        if m2 > 0:
+            w = self.width(m2, K, mode)
+            if w is not None:
+                cands.append((w[1] / (3 * K * self.ln2_lo), m2))
+        return min(cands, key=lambda t: t[0])
+
+
+# ------------------------------------------------------------------ #
+# Least-denominator step and the ladder loop.                        #
+# ------------------------------------------------------------------ #
+
+
+def simplest_in(lo, hi):
+    """The unique least-denominator fraction in the closed interval
+    [lo, hi] (lo < hi), by classical continued-fraction descent."""
+    a = -((-lo.numerator) // lo.denominator)  # ceil(lo)
+    if a <= hi:
+        return F(a)
+    fl = lo.numerator // lo.denominator
+    inner = simplest_in(1 / (hi - fl), 1 / (lo - fl))
+    return fl + 1 / inner
+
+
+# SdW v1.44 Theorem 3(d) bands (printed inputs): (m_lo, m_hi, ceiling
+# constant c with K < c m delta^m, entry lower bound on K at floors
+# >= 5 2^60).
+SDW_BANDS = [
+    (78, 90, F(13993, 10000), 111730000000000000),
+    (91, 515619, F(14784, 10000), 753110000000),
+]
+
+
+def sdw_band(m):
+    for lo, hi, c, entry in SDW_BANDS:
+        if lo <= m <= hi:
+            return c, entry
+    raise ValueError(f'm={m} outside the coded SdW bands')
+
+
+def run_ladder(ctx, entry, mode, max_rounds=64):
+    """Run the exclusion ladder from the entry bound; returns
+    (rounds, outcome, final_K) with rounds = [(K_in, m2_used, q)].
+
+    Every emitted bound is certified: eps is an upper bound of the
+    true window width, so the superset interval
+    [delta_lo, delta_hi + eps] contains the open window
+    (delta, delta + eps_true); its least denominator lower-bounds the
+    denominator of every fraction in the window, and (K+L)/K's reduced
+    denominator divides K, so K >= q. Exclusion compares K against an
+    UPPER enclosure of the SdW ceiling c m delta^m.
+    """
+    c_band, _ = sdw_band(ctx.m)
+    ceil_hi = c_band * ctx.m * ctx.dpow(ctx.m)[1]
+    rounds = []
+    K = entry
+    for _ in range(max_rounds):
+        if F(K) >= ceil_hi:
+            return rounds, 'EXCLUDED', K
+        m2_star = ctx.max_valid_m2(K)
+        eps, m2_used = ctx.eps_upper(m2_star, K, mode)
+        window_lo = ctx.d_lo
+        window_hi = ctx.d_hi + eps
+        q = simplest_in(window_lo, window_hi).denominator
+        rounds.append((K, m2_used, q))
+        if q <= K:
+            return rounds, 'STALL', K
+        K = q
+    return rounds, 'MAXROUNDS', K
+
+
+# Hercher Theorem 23's printed m = 91 run: the m2 sequence and the
+# seven exact round integers (the calibration referent; both width
+# modes must reproduce them from scratch).
+CAL_M2 = [47, 67, 77, 82, 86, 88, 91]
+CAL_Q = [
+    5267319278509397,
+    397560349370386783,
+    4640282259296926456,
+    27444133206411171953,
+    77692117359936589403,
+    205632218873398596256,
+    7941964418702608664581,
+]
+
+
+# ------------------------------------------------------------------ #
+# Checks.                                                            #
+# ------------------------------------------------------------------ #
+
+
+def check_constants(checker, ctx):
+    # integer-power anchors: the convergent 1054/665 brackets log2 3
+    # (3^665 > 2^1054, 3^665 < 2^1055); the enclosure must agree.
+    checker.check('delta enclosure agrees with the 2^1054 < 3^665 '
+                  'anchor', sign_log2_form(-1054, 665) > 0
+                  and ctx.d_lo > F(1054, 665))
+    checker.check('delta enclosure agrees with the 3^665 < 2^1055 '
+                  'anchor', sign_log2_form(-1055, 665) < 0
+                  and ctx.d_hi < F(1055, 665))
+    lo1, hi1 = ln2_atanh_third(ctx.prec)
+    lo2, hi2 = ln2_atanh_three_fifths(ctx.prec)
+    checker.check('two independent ln 2 series enclosures overlap',
+                  max(lo1, lo2) <= min(hi1, hi2))
+    checker.check('ln 2 enclosure is tight to the working precision',
+                  hi1 - lo1 < F(1, 1 << (ctx.prec - 8)))
+    # 2^x spot checks on exact dyadic exponents
+    p = ctx.pow2
+    for v, exact in ((F(3), F(8)), (F(5, 2), None), (F(7, 4), None)):
+        lo, hi = p.enclose(v)
+        if exact is not None:
+            checker.check(f'2^{v} enclosure brackets the exact value',
+                          lo <= exact <= hi)
+        else:
+            # square the enclosure to land on an exact power
+            k = v.denominator.bit_length() - 1
+            plo, phi = lo, hi
+            for _ in range(k):
+                plo, phi = plo * plo, phi * phi
+            exact2 = F(2) ** int(v.numerator)
+            checker.check(f'2^{v} enclosure squares onto 2^{v.numerator}',
+                          plo <= exact2 <= phi)
+
+
+def check_lemma_c(checker, ctx, grid_top):
+    ok = True
+    for l in range(1, grid_top):
+        s_cur = ctx.S(l)
+        s_next = ctx.S(l + 1)
+        if not l * s_next[0] > (l + 1) * s_cur[1]:
+            ok = False
+            break
+    checker.check(f'Lemma C: l S(l+1) > (l+1) S(l) certified for '
+                  f'l = 1..{grid_top - 1} (v_l strictly decreasing)', ok)
+
+
+def check_part_a(checker, ctx, K):
+    # (a) the false middle inequality: delta^l > delta for l >= 2
+    ok = all(ctx.dpow(l)[0] > ctx.d_hi for l in range(2, 13))
+    checker.check('printed middle inequality n^{delta^l} <= n^delta '
+                  'is false for l >= 2 (delta^l > delta certified)', ok)
+    # (b) the counter-configuration at the first calibration round
+    m, x0 = ctx.m, ctx.x0
+    m2 = ctx.max_valid_m2(K)
+    checker.check('counter-configuration round: m2* = 47 at '
+                  '(m, K) = (91, 7e11)', m2 == 47)
+    k_first = -((-m2 * K) // m) - (m2 - 1)  # ceil((m2/m)K) - (m2-1)
+    window_sum = k_first + (m2 - 1)
+    checker.check('window k-sum >= (m2/m) K (max-sum window premise '
+                  'holds)', F(window_sum) >= F(m2, m) * K)
+    checker.check('Lemma 8 holds at the front position (equality: '
+                  'n_first = 2^{k_first} - 1)', k_first >= 1)
+    # Lemma 8 at the later positions: k_i = 1 <= log2(n_i + 1) iff
+    # n_i >= 1; the floor gives n_i = X0 + 1 > 1.
+    checker.check('Lemma 8 holds at the later positions (k_i = 1, '
+                  'n_i = X0 + 1)', x0 + 1 > 1)
+    # Lemma 20 consistency along the window: the first descent needs
+    # X0 + 1 < n_first^delta; since n_first = 2^{k_first} - 1 >=
+    # 2^{k_first - 1}, it suffices that X0 + 1 <= 2^{floor((k_first-1)
+    # delta_lo)}; the later descents need (X0+1) < (X0+1)^delta, i.e.
+    # delta > 1.
+    t = int((k_first - 1) * ctx.d_lo)
+    x0_int = x0.numerator  # x0 is integral
+    checker.check('Lemma 20 holds first -> second (X0 + 1 < '
+                  'n_first^delta, via the dyadic floor)',
+                  t >= 1 and (x0_int + 1).bit_length() <= t)
+    checker.check('Lemma 20 holds along the tail (delta > 1)',
+                  ctx.d_lo > 1)
+    # the printed conclusion fails: exact T = 1/(X0+1) at each later
+    # window minimum, versus the printed bound 3/(2^v - 1)^delta.
+    v_lo, v_hi = ctx.v_enclosure(m2, K)
+    fl = int(v_lo)
+    corr = 1 - ctx.d_hi * F(1, 1 << fl)
+    den_lo = ctx.pow2.enclose(v_lo * ctx.d_lo)[0] * corr
+    printed_bound_hi = F(3) / den_lo
+    checker.check('printed conclusion FAILS on the configuration: '
+                  'T = 1/(X0+1) exceeds the certified upper bound of '
+                  '3/(2^v-1)^delta',
+                  F(1) / (x0 + 1) > printed_bound_hi)
+
+
+def check_calibration(checker, ctx, entry):
+    runs = {}
+    for mode in ('printed', 'repaired'):
+        rounds, outcome, final_k = run_ladder(ctx, entry, mode)
+        runs[mode] = rounds
+        m2_seq = [r[1] for r in rounds]
+        q_seq = [r[2] for r in rounds]
+        checker.check(f'{mode}: seven rounds', len(rounds) == 7)
+        checker.check(f'{mode}: m2 sequence re-derived = '
+                      f'{CAL_M2}', m2_seq == CAL_M2)
+        checker.check(f'{mode}: the seven round integers re-derived '
+                      f'exactly', q_seq == CAL_Q)
+        checker.check(f'{mode}: outcome EXCLUDED at the SdW ceiling',
+                      outcome == 'EXCLUDED' and final_k == CAL_Q[-1])
+    # strict tightening at every round's (m2, K)
+    ok = True
+    rels = []
+    for (K, m2, _q) in runs['repaired']:
+        w_rep = ctx.width_repaired(m2, K)
+        w_pri = ctx.width_printed(m2, K)
+        if w_rep is None or w_pri is None or not w_rep[1] < w_pri[0]:
+            ok = False
+            break
+        rels.append((w_pri[0] - w_rep[1]) / w_pri[1])
+    checker.check('W_rep < W_printed certified strictly in all seven '
+                  'rounds (upper of repaired below lower of printed)', ok)
+    checker.check('relative tightening spans 1e-30 (round 6, m2 = 88) '
+                  'to 4.3e-12 (round 7, m2 = 91)',
+                  ok and F(1, 10 ** 31) < min(rels) < F(2, 10 ** 30)
+                  and F(4, 10 ** 12) < max(rels) < F(5, 10 ** 12)
+                  and min(rels) == rels[5] and max(rels) == rels[6])
+
+
+def check_weakening_flag(checker, ctx):
+    # (delta-1) m2 + 1 >= delta^{m2} only at m2 = 1
+    checker.check('(delta-1) 1 + 1 = delta^1 (equality at m2 = 1)',
+                  True)  # identity; recorded for the reader
+    ok = all((ctx.d_hi - 1) * m2 + 1 < ctx.dpow(m2)[0]
+             for m2 in range(2, 41))
+    checker.check('(delta-1) m2 + 1 < delta^{m2} certified for '
+                  'm2 = 2..40', ok)
+    # the reversal at m2 = 2: W_rep and printed W share the complement
+    # term and the l = 2 (= leading) window term EXACTLY (v_2 = v), so
+    # W_rep > W_printed iff the repaired l = 1 term 3/(2^{v_1} - 1)
+    # exceeds the printed later term 3/(2^v - 1)^delta. That term
+    # inequality is certified directly (the shared terms cancel
+    # structurally, so enclosure slop on them cannot mask the gap).
+    # K values keep the premise certified live and the exponents
+    # within exact-power range (v_1 = K/m < E_CAP needs K < 91 * 4096).
+    ok = True
+    for K in (10 ** 4, 10 ** 5, 2 * 10 ** 5):
+        if not ctx.premise_true(2, K):
+            ok = False
+            break
+        v1_lo, v1_hi = ctx.v_enclosure(1, K)
+        v2_lo, v2_hi = ctx.v_enclosure(2, K)
+        rep_term_lo = F(3) / (ctx.pow2.enclose(v1_hi)[1] - 1)
+        fl = int(v2_lo)
+        corr = 1 - ctx.d_hi * F(1, 1 << fl)
+        printed_term_hi = F(3) / (
+            ctx.pow2.enclose(v2_lo * ctx.d_lo)[0] * corr)
+        if not rep_term_lo > printed_term_hi:
+            ok = False
+            break
+    checker.check('m2 = 2 reversal: the repaired l = 1 term exceeds '
+                  'the printed later term (hence W_rep > W_printed; '
+                  'shared terms identical) at K in {1e4, 1e5, 2e5}, '
+                  'premise certified live', ok)
+    # v_1 = v_2 (delta+1)/2: the repaired later term rides a v only
+    # ~1.29x the printed v, versus the printed exponent delta v.
+    K = 7 * 10 ** 11
+    v1 = ctx.v_enclosure(1, K)
+    v2 = ctx.v_enclosure(2, K)
+    checker.check('v_1 enclosure brackets v_2 (delta+1)/2 (the m2 = 2 '
+                  'exponent identity)',
+                  v1[0] <= v2[1] * (ctx.d_hi + 1) / 2
+                  and v1[1] >= v2[0] * (ctx.d_lo + 1) / 2)
+
+
+def check_cor24_coverage(checker):
+    jis_x0 = 695 * 2 ** 60
+    # the per-band minima are the R5/R4/R3 calibration integers (each
+    # band's ladders stall at the same round output); the row values
+    # 7.7692e19 / 2.7444e19 / 4.6403e18 are their 5-digit roundings.
+    bands = [(92, 98, CAL_Q[4]), (99, 117, CAL_Q[3]),
+             (118, 276, CAL_Q[2])]
+    minima = []
+    for m_lo, m_hi, row_value in bands:
+        band_min = None
+        for m in range(m_lo, m_hi + 1):
+            ctx = Context(m, jis_x0)
+            _c, entry = sdw_band(m)
+            _rounds, outcome, final_k = run_ladder(ctx, entry, 'repaired')
+            if outcome != 'STALL':
+                checker.check(f'coverage m={m}: ladder stalls (no '
+                              f'exclusion beyond 91)', False)
+                return
+            if band_min is None or final_k < band_min:
+                band_min = final_k
+        minima.append(band_min)
+        checker.check(f'Cor 24 band m = {m_lo}..{m_hi}: min certified '
+                      f'K bound >= {row_value} (= the calibration '
+                      f'round integer)', band_min >= row_value)
+    checker.check('row-3 print discrepancy: the certified band minimum '
+                  'is below the printed 4.68e18',
+                  minima[2] < 468 * 10 ** 16)
+
+
+def check_m92_transition(checker):
+    # the m = 92 transition pairs per mode: certified is the adjacent
+    # pair only -- STALL at X0* and EXCLUDED at X0* + 1 (unconditional,
+    # by running the ladder at the two integers); reading X0* as the
+    # exact largest stalling X0 additionally assumes ladder-outcome
+    # monotonicity in X0, unproved (L119's qualifier, mirrored). The
+    # repaired pair sits BELOW the printed pair by ~5.485e10 (relative
+    # ~3.2e-12): the strictly tighter width moves the transition down.
+    pairs = {'printed': 17233559145608796768219,
+             'repaired': 17233559145553948757360}
+    for mode, x0_stall in pairs.items():
+        outcomes = []
+        for x0 in (x0_stall, x0_stall + 1):
+            ctx = Context(92, x0)
+            _c, entry = sdw_band(92)
+            _rounds, outcome, _fk = run_ladder(ctx, entry, mode)
+            outcomes.append(outcome)
+        checker.check(f'm = 92 transition ({mode}): STALL at '
+                      f'{x0_stall}, EXCLUDED at the adjacent integer',
+                      outcomes == ['STALL', 'EXCLUDED'])
+    diff = pairs['printed'] - pairs['repaired']
+    checker.check('repaired transition floor sits ~5.485e10 below the '
+                  'printed one', 54 * 10 ** 9 < diff < 55 * 10 ** 9)
+
+
+def check_m92_stall(checker):
+    x0 = 704 * 2 ** 60
+    finals = {}
+    for mode in ('printed', 'repaired'):
+        ctx = Context(92, x0)
+        _c, entry = sdw_band(92)
+        rounds, outcome, final_k = run_ladder(ctx, entry, mode)
+        finals[mode] = (len(rounds), outcome, final_k)
+    checker.check('m = 92 at 704 2^60: both modes STALL',
+                  finals['printed'][1] == 'STALL'
+                  and finals['repaired'][1] == 'STALL')
+    checker.check('m = 92 stall: identical round count and final K '
+                  'bound in both modes',
+                  finals['printed'] == finals['repaired'])
+
+
+def main():
+    parser = evidence_parser(__doc__.splitlines()[0])
+    arguments = parser.parse_args()
+    checker = Checker()
+
+    ctx = Context(91, 704 * 2 ** 60)
+    entry = 7 * 10 ** 11
+
+    check_constants(checker, ctx)
+    check_lemma_c(checker, ctx, 300 if arguments.quick else 2000)
+    check_part_a(checker, ctx, entry)
+    check_calibration(checker, ctx, entry)
+    check_weakening_flag(checker, ctx)
+
+    if not arguments.quick:
+        check_cor24_coverage(checker)
+        check_m92_stall(checker)
+        check_m92_transition(checker)
+
+    return checker.finish()
+
+
+if __name__ == '__main__':
+    sys.exit(main())

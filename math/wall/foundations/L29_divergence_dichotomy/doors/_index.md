@@ -1,0 +1,33 @@
+---
+name: wall/foundations/L29_divergence_dichotomy/doors
+desc: |
+  Doors of L29: the dormant open question whether the omega-limit
+  core Lambda of a divergent positive orbit must meet Z+ at all —
+  the rigidity question left precise by the claim's working-object
+  asymmetry (K forward-invariant with unbounded positive trace,
+  Lambda fully invariant with no integer guaranteed).
+tags: []
+sources: []
+created: 2026-07-23T20:08:23Z
+updated: 2026-07-23T20:08:23Z
+---
+
+# wall/foundations/L29_divergence_dichotomy/doors
+
+[[wall/foundations/L29_divergence_dichotomy/_index|..]]
+
+[[wall/foundations/L29_divergence_dichotomy/doors/lambda_meets_z_plus/_index|lambda_meets_z_plus/]]:
+Dormant door: must the omega-limit core Lambda of a divergent positive orbit
+meet Z+ at all? The closure K meets Z+ unboundedly (it contains the orbit), but
+every accumulation point could a priori be a non-integer 2-adic point. A yes
+would hand divergence a recurrent positive integer to work against; a
+no-instance would need a divergent orbit whose integer terms are 2-adically
+spread. Nothing downstream assumes either answer.
+
+***
+
+One dormant door. The claim's working object comes with a deliberate
+asymmetry — the closure K is guaranteed an unbounded integer trace,
+its fully invariant core Lambda is guaranteed none — and the door
+holds the question that asymmetry leaves open: must Lambda meet Z+ at
+all? Nothing on the claim page or downstream assumes an answer.

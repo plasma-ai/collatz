@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# audit_selftest.sh -- prove the audit still rejects what it must.
+#
+# The audit's value is its refusals: sorried proofs, native_decide
+# artifacts, custom axioms, unsafe constants, foreign-code attributes,
+# malformed claim surfaces, and a stale manifest must all fail it.
+# This harness re-proves each refusal against the live toolchain: for
+# every fixture in scripts/selftest/ (one violation class per file),
+# it copies the fixture to Collatz/AuditSelfTestProbe.lean, builds,
+# runs the audit, and requires a nonzero exit whose output contains
+# the fixture's `-- EXPECT:` fragment. A fixture with `-- MODE: check`
+# runs `audit --check` instead of the bare audit. A final control run
+# on the unmodified corpus must pass. The probe is removed on every
+# exit path; the tree is left exactly as found.
+#
+# Run on demand after editing Audit/ or bumping the toolchain -- it
+# rebuilds and re-imports the corpus once per fixture, so it takes
+# minutes, not seconds.
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+LEAN_DIR="$(dirname "$SCRIPT_DIR")"
+PROBE="$LEAN_DIR/Collatz/AuditSelfTestProbe.lean"
+trap 'rm -f "$PROBE"' EXIT
+
+cd "$LEAN_DIR"
+failed=0
+for fixture in "$SCRIPT_DIR"/selftest/*.lean; do
+  name="$(basename "$fixture" .lean)"
+  expect="$(sed -n 's/^-- EXPECT: //p' "$fixture" | head -1)"
+  mode="$(sed -n 's/^-- MODE: //p' "$fixture" | head -1)"
+  cp "$fixture" "$PROBE"
+  if ! nice -n 15 lake build >/dev/null 2>&1; then
+    echo "selftest FAIL $name: fixture does not build"
+    failed=1
+    continue
+  fi
+  status=0
+  if [[ "$mode" == "check" ]]; then
+    output="$(nice -n 15 lake exe audit --check 2>&1)" || status=$?
+  else
+    output="$(nice -n 15 lake exe audit 2>&1)" || status=$?
+  fi
+  if [[ "$status" -eq 0 ]]; then
+    echo "selftest FAIL $name: audit passed on a violating corpus"
+    failed=1
+  elif ! grep -qF "$expect" <<<"$output"; then
+    echo "selftest FAIL $name: audit failed without expected message '$expect'"
+    failed=1
+  else
+    echo "selftest ok   $name"
+  fi
+done
+rm -f "$PROBE"
+
+# control: the unmodified corpus must still pass the full gate checks
+if nice -n 15 lake build >/dev/null 2>&1 \
+    && nice -n 15 lake exe audit --check >/dev/null 2>&1; then
+  echo "selftest ok   control (clean corpus passes)"
+else
+  echo "selftest FAIL control: clean corpus does not pass"
+  failed=1
+fi
+
+if [[ "$failed" -eq 0 ]]; then
+  echo "SELFTEST PASS"
+else
+  echo "SELFTEST FAIL"
+fi
+exit "$failed"

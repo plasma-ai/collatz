@@ -1,0 +1,32 @@
+{
+ "K": 1,
+ "c": 1,
+ "classes": [
+  {
+   "c_w": 0,
+   "check_x": 258,
+   "class": 0,
+   "lhs": 66564,
+   "o": 0,
+   "rhs": 133128,
+   "verdict": "VALID-DECREASE",
+   "word": "0"
+  },
+  {
+   "c_w": 1,
+   "check_x": 257,
+   "class": 1,
+   "lhs": 595984,
+   "o": 1,
+   "rhs": 132098,
+   "verdict": "EXCEPTIONAL",
+   "word": "1"
+  }
+ ],
+ "delta_sym": "(K - o_star*log2(3))/2",
+ "eps_den": 2,
+ "eps_num": 1,
+ "n0": 256,
+ "o_star": 0,
+ "q": 3
+}

@@ -1,0 +1,45 @@
+---
+name: spine_potential/L26_schema_v1_reduction/doors/psi_zero_stall
+desc: |
+  Refutation approach to L26: stall the descent at potential floor
+  Psi = 0 by driving a wedge between the obligation thresholds and
+  the gauge spread. Walled by (C5)'s N** term.
+tags: []
+sources: []
+status: walled
+created: 2026-07-23T12:20:00Z
+updated: 2026-07-23T12:13:42Z
+---
+
+# spine_potential/L26_schema_v1_reduction/doors/psi_zero_stall
+
+[[spine_potential/L26_schema_v1_reduction/doors/_index|..]]
+
+***
+
+**The approach.** The descent argument in
+[_proof.md](../../_proof.md) dies at any odd n >= max_c N_c with
+Phi(n) <= gmax: there Psi(n) = 0, the descent transfer yields no strict
+decrease, and case (b) of
+[[spine_potential/L24_windowed_descent_schema/_index|L24, the abstract
+schema the reduction assembles through]], fails. A refutation would exhibit a
+certificate shape in which such n exist above the base-case bound --
+concretely, a gauge with huge spread gmax/gmin combined with small
+obligation thresholds N_c, so that integers between max_c N_c and
+gmax/gmin escape both the base cases and the descent.
+
+The wall is (C5)'s definition of the base-case bound,
+N** = max(max_c N_c, floor(gmax/gmin) + 1): the second term closes the
+wedge exactly. Above N**, Phi(n) >= n * gmin > gmax forces Psi(n) >= 1
+(the guaranteed-positivity step of the proof), so no stall point survives.
+The brick here is not a separate theorem but the claim's own condition
+(C5); the door stays permanently shut only because the statement carries
+the guard. A variant of the claim whose base cases stop at max_c N_c is
+genuinely vulnerable to this attack -- any restatement must keep the
+gmax/gmin term.
+
+**Machine leg.** `evidence/main.py` (stall-guard leg) verifies positivity
+above N** on adversarial gauge grids with extreme spreads, and -- as the
+mutation half -- exhibits concrete stall points (Psi = 0 above every
+obligation threshold) for the weakened bound max_c N_c alone, proving the
+wedge is real and the guard load-bearing.

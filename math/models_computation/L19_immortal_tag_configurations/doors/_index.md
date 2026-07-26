@@ -1,0 +1,37 @@
+---
+name: models_computation/L19_immortal_tag_configurations/doors
+desc: |
+  Doors of L19: the walled refutation program against the witnesses
+  and the census (including the successful, repaired attack on the
+  R-avoidance prose), and the open literature-novelty question.
+tags: []
+sources: []
+created: 2026-07-23T16:52:38Z
+updated: 2026-07-23T16:52:38Z
+---
+
+# models_computation/L19_immortal_tag_configurations/doors
+
+[[models_computation/L19_immortal_tag_configurations/_index|..]]
+
+[[models_computation/L19_immortal_tag_configurations/doors/novelty_against_the_literature/_index|novelty_against_the_literature/]]:
+Open door: whether the two periodic words, or the observation that De Mol's
+system is not uniformly terminating, appear in prior literature is UNSEARCHED.
+The claim's correctness and its force for the certificate program do not depend
+on novelty; the search itself has simply not been done. Open.
+
+[[models_computation/L19_immortal_tag_configurations/doors/refute_the_witnesses/_index|refute_the_witnesses/]]:
+Walled door: the refutation program against the witnesses and the census --
+exact trace recomputation with minimality and distinctness, an independent
+census with third-cycle and guard tripwires, the successful attack on the
+original R-avoidance prose (repaired to the two-pattern criterion; conclusion
+unaffected), and grounding of every first-hit pure-a value. All run to ground;
+the bricks are exact finite computations re-realized with mutation controls.
+
+***
+
+Two doors stand. The refutation program is walled -- every attack
+run to ground, including the one that SUCCEEDED against a prose
+justification and forced the repaired two-pattern criterion now in
+the statement. The literature-novelty question is open: nothing in
+the claim depends on its answer, but nobody has looked.
