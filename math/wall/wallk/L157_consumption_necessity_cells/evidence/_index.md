@@ -17,7 +17,14 @@ updated: 2026-07-23T20:31:37Z
 
 [[wall/wallk/L157_consumption_necessity_cells/_index|..]]
 
-[[wall/wallk/L157_consumption_necessity_cells/evidence/main.py|main.py]]: ...
+[[wall/wallk/L157_consumption_necessity_cells/evidence/main.py|main.py]]: Exact
+integer/Fraction verification of the lap anchors (the charter
+trivial cycle and the cousin cycles at 1, 5, 17, words rebuilt from
+the actual orbits), the mirror bijection and fiber B-isomorphism
+exhaustively over the cell sweep (m < 8, A < 12 full), the five
+witness-free divisibility certificates, the (7, 11) contrast with
+hits exactly at the 17-cycle's 7 rotations, the two-directional
+localization equivalence, and the (2, 3) boundary example.
 
 ***
 

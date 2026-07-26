@@ -23,7 +23,17 @@ wallb_verify2's directed-rounding exact logarithm primitive.
 [[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/l201_anchor_leg.py|l201_anchor_leg.py]]:
 wallb_verify2's exact, adversarial anchor/grid reproduction.
 
-[[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/leg_a_disjoint.py|leg_a_disjoint.py]]: ...
+[[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/leg_a_disjoint.py|leg_a_disjoint.py]]:
+wallb_verify2's structurally disjoint leg A, written blind from the
+frozen statement at the pinned commit: window endpoints come from
+direct simulation of T (the author's endpoint identity is tested,
+not assumed), nu2 from a divmod loop, and the decisive schedule
+comparison is certified by a directed-rounding interval log2
+self-tested against 2^84 < 3^53 < 2^85. It recomputes the 100-cell
+threshold grid independently (max witness depth 33 at c = 1/100,
+p = 5) with dense-band persistence, keeps a fence-reality
+failing-input control, and re-proves the Theorem (ii) sandwich
+without E1/E2; exact arithmetic, ~0.2 s, exit 0 = green.
 
 ***
 

@@ -17,7 +17,16 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/b2/L437_tao_grade_boundary/evidence/_index|..]]
 
-[[g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/main.py|main.py]]: Four
+legs, all exact integer/Fraction arithmetic: the S_W(m) full-grade
+facts at the untested m in {4, 7, 12} by an enumeration route
+independent of the evidence's closed-form make_swm; the S*
+forced-deviation floor at full depth k = ceil(log2 N) with exact
+cross-multiplied powers; the beta-2 kill for the non-trivial word
+u = (1, 1, 0) with _proof.md's explicit constants (D_u <= 81/8,
+K = 81); and the convention bridge extended to n <= 20000. Only the
+enumeration sizes shrink under --quick; every leg keeps its full
+logical structure.
 
 ***
 

@@ -18,7 +18,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L141_threshold_boundary_resolved/_index|..]]
 
-[[models_computation/L141_threshold_boundary_resolved/evidence/main.py|main.py]]: ...
+[[models_computation/L141_threshold_boundary_resolved/evidence/main.py|main.py]]:
+Exact-integer checks of the descent-certificate identity for all parity words
+to j = 10 with the two-sided threshold equivalence T^j(n) < n iff n >= N_p, the
+absorption bookkeeping on a concrete M = 64 threshold form, the DC1 sign layer
+(rho'_p <= 0 for every word; the T' cycle minimum escapes every valid
+certificate), and three mutation probes showing each leg can fail. Quick about
+0.1 s, full about 0.2 s.
 
 ***
 

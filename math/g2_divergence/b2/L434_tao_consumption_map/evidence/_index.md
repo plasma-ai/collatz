@@ -17,7 +17,13 @@ updated: 2026-07-24T00:56:00Z
 
 [[g2_divergence/b2/L434_tao_consumption_map/_index|..]]
 
-[[g2_divergence/b2/L434_tao_consumption_map/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L434_tao_consumption_map/evidence/main.py|main.py]]: Exact
+truncated distribution tables of the class Syracuse variable F_m^1(G) on Z/3^m
+(m <= 4, gap-sum cutoff L = 40 with the tail mass exact): the TV-to-uniform
+non-decay certificate, unit support with the permanent (0, 1/3, 2/3) mod-3
+marginal and the 1/3 floor, beta-scaling equality of truncated TV, T1's
+Hoeffding and R-dichotomy arithmetic, and the anchored geometric gap law by
+exhaustive enumeration. ~0.1 s quick, ~0.4 s full.
 
 [[g2_divergence/b2/L434_tao_consumption_map/evidence/verify/_index|verify/]]:
 Second-route check for L434, preserved from the fresh-context adversarial

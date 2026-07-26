@@ -18,7 +18,15 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/c1/L56_anchored_ray_family/_index|..]]
 
-[[g2_divergence/c1/L56_anchored_ray_family/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L56_anchored_ray_family/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.2 s --quick, ~2 s full): chain
+and parity-law validation with the depth recursion over every odd m in
+range, exact BFS-vs-forward set agreement at depths 1-4, both depth-1
+closed forms with the congruence u_j == j (mod 3), the rotation law and
+one-in-three leaf law on sampled units, the exact leaf-recursion identity
+for F_2 and F_3 at five values of x, the per-depth word bound, and the
+3n-1 mirror legs (anchors reach 1, flipped parity law and rotation
+4x - 1, the non-transport witness 5 on the cousin's 5-cycle).
 
 [[g2_divergence/c1/L56_anchored_ray_family/evidence/verify/_index|verify/]]:
 Second-route check for L56, preserved from the fresh-context adversarial

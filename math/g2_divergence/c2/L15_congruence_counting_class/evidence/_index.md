@@ -18,7 +18,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/c2/L15_congruence_counting_class/_index|..]]
 
-[[g2_divergence/c2/L15_congruence_counting_class/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L15_congruence_counting_class/evidence/main.py|main.py]]:
+Exact-integer/Fraction checks of the backward-step and level-k residue-edge
+lemmas against brute-force integer preimages at both signs, 2 as a primitive
+root mod 3^k, the Step-2 word reduction on true tree data, level-1 certificate
+emptiness by exhaustive search, and the Bellman certificate table at k = 2..4
+re-verified term by term with the exact r^q >= beta^p truncation comparisons.
+`--quick` ~0.3 s; full ~1.5 s (the m < 200000 sweep).
 
 ***
 

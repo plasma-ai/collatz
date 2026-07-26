@@ -18,7 +18,17 @@ updated: 2026-07-24T01:05:19Z
 
 [[wall/wallb/d1/L265_run_ledger/_index|..]]
 
-[[wall/wallb/d1/L265_run_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L265_run_ledger/evidence/main.py|main.py]]: Exact
+verifier (exit 0 = green, < 1 s both modes): the RL1 kernel, climb,
+value-form and run-census battery on searched odds and engineered
+members to ~2^180, the RL2 mechanical-word cap scans at slopes 5/8,
+41/65, 306/485, 665/1054 with side certificates and a defect-injected
+control, the RL-defer attainment and stretch laws with the 0^100
+uniform-window witness, every certified constant (N1/N2/N3, K_up, the
+wall and collar, the load-bearing 39-vs-41 boundary, the 2^20 vanishing
+collar), the exact N*/N** headline rationals with monotonicity and the
+wall-spanning sign grid, the in-vivo product/anchor/chain legs, and the
+CL2 coupling replay. Integer power compares and Fractions throughout.
 
 ***
 

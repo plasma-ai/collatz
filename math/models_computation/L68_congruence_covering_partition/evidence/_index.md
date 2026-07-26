@@ -19,7 +19,17 @@ updated: 2026-07-23T21:17:19Z
 
 [[models_computation/L68_congruence_covering_partition/_index|..]]
 
-[[models_computation/L68_congruence_covering_partition/evidence/main.py|main.py]]: ...
+[[models_computation/L68_congruence_covering_partition/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.1 s --quick, ~0.4 s full):
+alive-class enumeration per rig with affine sibling identities asserted
+against direct T-orbits, the recorded survivor tables and |ND_k|min
+sizes (hash-consing cross-checked by Moore minimization and path
+counts), the Beatty staircase and partition arithmetic, the definitional
+drift oracle on all residues, an independent lattice DP to k = 40
+pinning N3(40), the layer-2 dichotomy (b = +1 coverage and per-first-dip
+lo sweeps with T^j-fixed-point attainers; (3,-1) failing on exactly
+1,755 pieces), the DC1/DC2 sign comparison (identical numerics,
+partitions differing on 2/4/2048 residues), and two mutation probes.
 
 [[models_computation/L68_congruence_covering_partition/evidence/verify/_index|verify/]]:
 Second-route check for L68, preserved from the fresh-context adversarial

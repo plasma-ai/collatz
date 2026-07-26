@@ -20,7 +20,16 @@ updated: 2026-07-24T00:40:00Z
 
 [[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/_index|..]]
 
-[[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/main.py|main.py]]:
+five-check second route with no import from the primary harness: the
+(s, gamma) term tables are re-derived from the mod-9 window rule and
+every weight gets a rigorous two-sided enclosure from post-hoc
+certified integer roots (exact Fractions, width exactly 2^-prec, prec
+= 192 default). Each verdict is checked against the ADVERSE side —
+feasibility at 27/64 with lo-weights, both frontier must-fail
+controls with hi-weights — plus an enclosure-adequacy guard (< 1e-4
+uncertainty, two orders below the smallest decisive margin) and
+mutation teeth. Exit 0 iff every check passes.
 
 ***
 

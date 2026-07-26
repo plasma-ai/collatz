@@ -18,7 +18,12 @@ updated: 2026-07-23T16:43:53Z
 
 [[models_computation/L492_survival_spectral_gap/_index|..]]
 
-[[models_computation/L492_survival_spectral_gap/evidence/main.py|main.py]]: ...
+[[models_computation/L492_survival_spectral_gap/evidence/main.py|main.py]]:
+Six exact-integer legs: the anchor inequalities, the 65th-power
+separation by direct cross-multiplication, c5 recomputed through the
+full L493 pipeline, the per-level bounds c5 2^k <= N5(k) <= 2^k and
+N3(k)^65 <= R^k at every k <= 600, test vectors, and two mutation
+controls.
 
 ***
 

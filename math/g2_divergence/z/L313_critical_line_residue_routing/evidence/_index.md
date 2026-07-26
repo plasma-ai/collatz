@@ -19,7 +19,14 @@ updated: 2026-07-24T05:14:54Z
 
 [[g2_divergence/z/L313_critical_line_residue_routing/_index|..]]
 
-[[g2_divergence/z/L313_critical_line_residue_routing/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L313_critical_line_residue_routing/evidence/main.py|main.py]]:
+Exact-integer verifier over six blocks: the E-block routing certificates each
+with a named negative control, the mechanical word W to horizon 26000 (4000
+quick) with the bracket 3^e(m) <= 2^m < 3^(e(m)+1) at every prefix and flip
+controls, the five residue exhibit rows (m* = 1042835 by binary search on the
+power oracle), the committed corner-kill replay at rung (84, 53), the
+run-length = entry-depth join, and the folded-schedule facts at W*(17) and
+W*(19). ~1 s both modes.
 
 [[g2_divergence/z/L313_critical_line_residue_routing/evidence/verify/_index|verify/]]:
 Second-route check for L313 from the fresh-context adversarial round: an

@@ -195,8 +195,8 @@ blocked with the conflict named.
   rows, so editing it edits a generated surface. A weave that wants to correct
   mathematical content in any of these has left its mandate and needs its own
   pose.
-- `_proof.md` mathematical content, `evidence/`, `math/lemmas.md`, and the
-  generated link rows above `***` are out of bounds.
+- `_proof.md`/`_refutation.md` mathematical content, `evidence/`,
+  `math/lemmas.md`, and the generated link rows above `***` are out of bounds.
 - One lint gotcha to save a cycle: a fenced block or a **code span that wraps
   across lines inside a list item** makes the *next* bullet lint as a "Wrapped
   list marker". Keep code spans on one line inside a list, or leave a blank line

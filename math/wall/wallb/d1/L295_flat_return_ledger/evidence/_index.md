@@ -19,7 +19,16 @@ updated: 2026-07-24T01:57:54Z
 
 [[wall/wallb/d1/L295_flat_return_ledger/_index|..]]
 
-[[wall/wallb/d1/L295_flat_return_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L295_flat_return_ledger/evidence/main.py|main.py]]: Exact
+integer verification of the six FR legs on the re-derived census
+battery: the FR0 future-quiet certificate both directions (128
+coasts, 1,517 converse witnesses, 20 boundary hits), the OL2
+ledger identity and funded-density form at all 121 segments (5
+funded, all 116 unfunded violating as negative control), the RL1
+replay and exact display-constant tables, the run-entry lemma
+(exhaustive k < 5000 plus 71 in-vivo chain exits), the run-cap
+density and corridor certificates with the synthetic M = 1 kill,
+and the FR-c certificate. Quick ~1 s, full ~2 s.
 
 [[wall/wallb/d1/L295_flat_return_ledger/evidence/verify/_index|verify/]]:
 Independent second route for L295: the five realized (19, 30) funded

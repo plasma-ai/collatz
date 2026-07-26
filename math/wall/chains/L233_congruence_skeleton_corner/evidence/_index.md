@@ -18,7 +18,16 @@ updated: 2026-07-23T21:31:12Z
 
 [[wall/chains/L233_congruence_skeleton_corner/_index|..]]
 
-[[wall/chains/L233_congruence_skeleton_corner/evidence/main.py|main.py]]: ...
+[[wall/chains/L233_congruence_skeleton_corner/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green): the corner family reproduced
+from scratch at t = 1..10 with both chains replayed forward to 1, the
+backward parity law on a grid both signs, the t-free class closure (zero
+survivors below R*), the cost-ordered frontier deriving (1, 8, 26) at
+cost 527 from all 561 tails, the pairing law to t = 12, the independent
+t <= 3 enumeration cross-check, the margin-Collatz iff census to q = 31,
+the append law on walked chains with the general-q witness rho' = 69,
+and the ladder census reproducing the 41/21 and 34/9 counts. Fences are
+stated loud on the page; deterministic, no floats.
 
 ***
 

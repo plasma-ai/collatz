@@ -4,14 +4,11 @@ desc: |
   STALE VERIFICATION — the statement's terminal residue clause
   consumes refuted-as-stated L249; this row is not itself refuted.
   L302 (Tao-2019 mechanism classification): the strongest known
-  measure-relaxed decrease -- Col_min(N) <= f(N) for any
-  f -> infinity, almost all N in logarithmic density -- has its
-  mechanism reconstructed as M1-M5 and classified: sigma-blind at
-  mechanism level, proven for the reconstruction; the family leg
-  inverts the drift fuel at q = 5. Source fence on-row: the paper
-  is cited from memory; the classification binds to the
-  reconstruction. Proved; map: Syracuse aggregation of shortcut
-  T_{q,c}.
+  measure-relaxed decrease has its mechanism reconstructed as
+  M1-M5 and classified sigma-blind at mechanism level; the family
+  leg inverts the drift fuel at q = 5. Source fence on-row: the
+  classification binds to the reconstruction, not the paper.
+  Map: Syracuse aggregation of shortcut T_{q,c}.
 tags: []
 sources: []
 id: L302
@@ -82,6 +79,7 @@ statement: |
   residue-alphabet refinements collapse to word data plus an initial
   label (the general affine collapse, L249).
 status: proved
+standing: stale
 tier: 0
 depends_on:
   - L204

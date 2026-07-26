@@ -19,13 +19,38 @@ updated: 2026-07-23T20:18:07Z
 
 [[models_computation/L69_terras_coding_nonregular/evidence/_index|..]]
 
-[[models_computation/L69_terras_coding_nonregular/evidence/verify/dk_lib.py|dk_lib.py]]: ...
+[[models_computation/L69_terras_coding_nonregular/evidence/verify/dk_lib.py|dk_lib.py]]: The
+verifier's shared D_k library, frozen from the statement texts alone
+before any author evidence was opened: the shortcut map with
+from-scratch derivations (prefix affine identity, dip law, per-class
+collapse) and an LSB-first trie DFA construction minimized by Moore
+refinement -- semantics deliberately distinct from any author code.
+`l69_core.py` imports its shortcut map.
 
-[[models_computation/L69_terras_coding_nonregular/evidence/verify/l69_core.py|l69_core.py]]: ...
+[[models_computation/L69_terras_coding_nonregular/evidence/verify/l69_core.py|l69_core.py]]: The
+verifier's core legs, written from the L69 statement text alone:
+representative independence of the coding (WD), the saturation
+identity ord_{2^j}(3) = 2^(j-2) for 3 <= j <= 64 with the LTE
+ladder to t = 40 (ORD), exhaustive reachable-state saturation at
+the statement's counts (RS), exact depth-j Nerode partitions equal
+to the state-mod-2^j bucketing (NER), Lemma B tightness witnesses
+(TIGHT), and three mutation controls.
 
-[[models_computation/L69_terras_coding_nonregular/evidence/verify/l69_table.py|l69_table.py]]: ...
+[[models_computation/L69_terras_coding_nonregular/evidence/verify/l69_table.py|l69_table.py]]: A
+genuinely third min-DFA(R_k) computation for k = 1..16: a trie over
+live residues carrying exact extension states, minimized by
+alphabet-generic Moore partition refinement, where the page's
+evidence builds leveled-DAG suffix signatures. It includes an
+exhaustive acceptance cross-check for k <= 5, a hand-derived k = 1
+pin of the complete-DFA/dead-state convention, and a flip-parity
+mutation control.
 
-[[models_computation/L69_terras_coding_nonregular/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L69_terras_coding_nonregular/evidence/verify/run.py|run.py]]: The
+gate: runs both frozen checkers in a scratch cwd (`l69_table.py`
+writes a results file), then extracts the sixteen minimal-DFA sizes
+from the table output and performs the 16-row diff against the
+page's table itself, failing unless both checkers exit green and
+all rows match.
 
 ***
 

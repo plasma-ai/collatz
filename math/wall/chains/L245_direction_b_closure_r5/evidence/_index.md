@@ -18,7 +18,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[wall/chains/L245_direction_b_closure_r5/_index|..]]
 
-[[wall/chains/L245_direction_b_closure_r5/evidence/main.py|main.py]]: ...
+[[wall/chains/L245_direction_b_closure_r5/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green, ~0.2 s both modes): the Lemma R invariance grid
+(29736 points in full mode), the V-tables rebuilt from scratch with every
+residue witnessed and V_max = 329/2011/8807, the census cross-check at r in
+3..5, the sharpened blocked-floor sweep with its r = 5 proof-only fence, the
+complete very-high census with the Theorem B gate, the six window closures with
+the greedy-peel kills of 1675 and 4513 plus a positive control, and the six
+witness replays.
 
 ***
 

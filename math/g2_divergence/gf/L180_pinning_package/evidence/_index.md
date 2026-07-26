@@ -17,7 +17,14 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/gf/L180_pinning_package/_index|..]]
 
-[[g2_divergence/gf/L180_pinning_package/evidence/main.py|main.py]]: ...
+[[g2_divergence/gf/L180_pinning_package/evidence/main.py|main.py]]:
+Exact-integer checks across the six covered systems (3x+1, 3x-1, 5x+1, both
+normalizations): Lemma R unit recurrence on sampled orbit prefixes for p <=
+13, the Prop W' canonical-stream closed forms with the special-prime forcing,
+the gap law with its v_p(2^g - 1) cap on consecutive odd-step pairs, the Prop
+W lock/recur dichotomy, faithfulness polynomial algebra coefficientwise to the
+horizon, the Family C construction with its exact growth envelope, and
+mutation controls. ~0.2 s quick, ~0.5 s full.
 
 [[g2_divergence/gf/L180_pinning_package/evidence/verify/_index|verify/]]:
 Second-route check for L180 from the fresh-context adversarial round: a gap-law

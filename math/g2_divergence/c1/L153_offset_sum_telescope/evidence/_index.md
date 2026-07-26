@@ -18,7 +18,15 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/c1/L153_offset_sum_telescope/_index|..]]
 
-[[g2_divergence/c1/L153_offset_sum_telescope/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L153_offset_sum_telescope/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~5 s full /
+under 1 s --quick): the telescoping identity and the on-lattice
+dichotomy on every enumerated backward chain of both signs (8,448
+chains in full mode), the explicit -1 relations ({5, 7} cycle at 9/8,
+the 17-cycle at 2187/2048) and 3-power tails rebuilt with per-step
+integrality, and the clause-(d) cycle boxes -- the +1 box finds no
+returning odd n <= 10^6 while the -1 control returns exactly the
+known cycle member sets.
 
 [[g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/_index|verify/]]:
 Second-route check for L153 from the fresh-context adversarial round: a fresh

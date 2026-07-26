@@ -19,7 +19,17 @@ updated: 2026-07-24T01:08:42Z
 
 [[wall/wallb/excursion/L314_diagonal_break/_index|..]]
 
-[[wall/wallb/excursion/L314_diagonal_break/evidence/main.py|main.py]]: ...
+[[wall/wallb/excursion/L314_diagonal_break/evidence/main.py|main.py]]:
+Exact-integer census verifier (exit 0 = green, ~4 s full / ~1 s
+--quick): the (24, 50) break census (1,185,295 excursions) with the
+continuity gate to the certified l <= 20 frontier, the l = 21
+clearance certifying X_+(21) = 42 = 2l, the break X_+(22..24) =
+43/44/45 below the 2l floor with exact margin fractions, the unique
+letter-1 ray mechanism 377 -> 251 -> 167 -> 111 and its mod-3 death,
+the fixed-point sign read, an independent backward-BFS route agreeing
+cell-by-cell at both signs, the minus-side floor row (equality only
+at l = 24), the {5, 7} exclusion, and a planted-violator control
+through the same predicate object.
 
 ***
 

@@ -19,11 +19,29 @@ updated: 2026-07-23T20:18:07Z
 
 [[models_computation/L20_dk_exactly_regular/evidence/_index|..]]
 
-[[models_computation/L20_dk_exactly_regular/evidence/verify/dk_lib.py|dk_lib.py]]: ...
+[[models_computation/L20_dk_exactly_regular/evidence/verify/dk_lib.py|dk_lib.py]]:
+The verifier's D_k machinery, written from the statement texts
+alone: its own prefix affine identity, dip law, and per-class
+collapse; a trie-plus-threshold-comparator DFA whose short words
+are decided by a direct sigma oracle (a deliberately different
+membership source, putting the length-k seam itself under test);
+and Moore partition-refinement minimization -- a different
+algorithm from the evidence's.
 
-[[models_computation/L20_dk_exactly_regular/evidence/verify/l20_check.py|l20_check.py]]: ...
+[[models_computation/L20_dk_exactly_regular/evidence/verify/l20_check.py|l20_check.py]]:
+The checker's legs on that machinery: even-k minimal sizes for
+k = 2..18 against the claimed table, the odd-k extension table,
+exhaustive DFA-vs-oracle cross-validation, the threshold-straddling
+sweep of every class mod 2^k at m around M_c, the M_c <= 1 census
+through k = 18, and the hand-derived five-state k = 2 machine;
+planted-defect modes (`--mutate thresh|cmp|enc`) must each be
+caught.
 
-[[models_computation/L20_dk_exactly_regular/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L20_dk_exactly_regular/evidence/verify/run.py|run.py]]:
+Entry point: runs the frozen checker at its committed scope
+(automata k = 1..18, legs E/O/X/S/M/H) in a scratch cwd; the
+checker carries its own exit discipline (exit 0 = all legs pass),
+so the wrapper only relocates the run.
 
 ***
 

@@ -18,7 +18,14 @@ updated: 2026-07-24T02:00:00Z
 
 [[wall/wallb/d1/L226_blocked_corner_read/_index|..]]
 
-[[wall/wallb/d1/L226_blocked_corner_read/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L226_blocked_corner_read/evidence/main.py|main.py]]:
+Self-contained exact-integer replay of the blocked-corner family at t = 1..10
+plus the t = 87 structural member: legs F1-F5 (source, partner, and Phi-image
+chains with exact letters, margin identities, and closed-form numerators; the
+nu* < nu undercut with gap 3^4 2^(2t); the blocked read; the C2'a residue
+bookkeeping) and P1/S1-S4 (last-letter parity, germ coordinates, the T-orbit
+staircase, the W2(i) back-propagation identity, the strictly negative span
+response). `--quick` 86 checks, full 156; under 1 s either way.
 
 ***
 

@@ -18,7 +18,14 @@ updated: 2026-07-24T01:21:12Z
 
 [[wall/wallb/d1/L266_every_horizon_demand/_index|..]]
 
-[[wall/wallb/d1/L266_every_horizon_demand/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L266_every_horizon_demand/evidence/main.py|main.py]]: Exact
+integer/Fraction verifier: the N1/N2/N3 certificate replays with K_up =
+62539/39168 and the corollary rate identities, the MF1 pd-advance ledger
+equality and advance bound, MF2 at every settled horizon of every battery
+window (alphas 53/100 and 62/100), the G4 shape control, settlement
+self-pricing with the load-bearing +1, the N*(5/8, 1) crossing exhibit, the
+283-letter cascade replay by bit-by-bit CRT lift (zero funded pd hops), and
+the MF3 alternation instrument. ~2 s quick, ~10 s full.
 
 ***
 

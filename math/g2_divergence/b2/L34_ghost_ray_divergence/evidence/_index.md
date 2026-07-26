@@ -19,7 +19,12 @@ updated: 2026-07-24T00:01:09Z
 
 [[g2_divergence/b2/L34_ghost_ray_divergence/_index|..]]
 
-[[g2_divergence/b2/L34_ghost_ray_divergence/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L34_ghost_ray_divergence/evidence/main.py|main.py]]: Exact
+integer checks of the rational-power certificates, the main ghost
+ray's growth rate and Ax1/Ax2/Ax3 budgets over sweeps of N, the
+u = (1, 1, 0) instance's (60, 1, 60) budgets, the u = 0^7 1^12
+counterexample's exact 3,689 points below 10^4 breaching the uniform
+budget, and the dip bounds behind part (d)'s non-uniformity.
 
 ***
 

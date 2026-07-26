@@ -17,7 +17,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/c1/L36_child_count_identity/evidence/_index|..]]
 
-[[g2_divergence/c1/L36_child_count_identity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L36_child_count_identity/evidence/verify/main.py|main.py]]:
+four-leg attack harness re-implemented from the statement alone, with
+dist_h computed via a cycle-position table (discrete log along the
+sigma cycle) instead of the primary's r-step walk: engineered cutoffs
+forcing r in {0, 1, 3^h - 1} exactly at h <= 6 with u swept to
+10^50-scale both signs, an independent (II) recomputation for
+pseudo-random u up to 10^12, degenerate boundary probes (u = 1
+self-loop, T = 0, T = 1, cousin h = 3), and the (IV)(a) partner
+mechanism pushed to K = 5..8. Exit 0 iff no discrepancy is found.
 
 ***
 

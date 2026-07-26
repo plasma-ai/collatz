@@ -18,7 +18,14 @@ updated: 2026-07-24T04:07:19Z
 
 [[wall/sign_datum/L176_tower_identity/_index|..]]
 
-[[wall/sign_datum/L176_tower_identity/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L176_tower_identity/evidence/main.py|main.py]]:
+Exact-integer verifier (15 checks, exit 0 = green, ~0.5 s full /
+~0.1 s --quick): the tower identity 3^r v_r = 2^E N - c R(w) and the
+rho identification at every node of the both-sign backward trees
+(full: depth 6, letter fence 12), the pullback equivalence on an
+(i0, b0) cut grid, the N = 121 exhibit and the N = 13 / N = 11
+witnesses with the least-witness sweep over all odd N < 200, the
+generation-1 degeneracy, and both c = -1 mirror witnesses.
 
 [[wall/sign_datum/L176_tower_identity/evidence/verify/_index|verify/]]:
 Independent second verification route for L176: a blind reimplementation of the

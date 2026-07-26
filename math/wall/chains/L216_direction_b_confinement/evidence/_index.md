@@ -16,7 +16,13 @@ updated: 2026-07-23T20:39:16Z
 
 [[wall/chains/L216_direction_b_confinement/_index|..]]
 
-[[wall/chains/L216_direction_b_confinement/evidence/main.py|main.py]]: ...
+[[wall/chains/L216_direction_b_confinement/evidence/main.py|main.py]]: Exact
+integer enumeration: Lemmas O, P, U on all 422 primary chains
+(r <= 4, E <= 20, both signs), the D46/D48 window arithmetic, and
+in full mode the 319310-word extended sweep -- the sharpened
+blocked floor on all 2370 blocked +1 partner chains, the two
+window-lattice minima, the Dbar identity on all 11 bar-attaining
+-1 classes, the 113-class census, and zero mu-undercuts.
 
 ***
 

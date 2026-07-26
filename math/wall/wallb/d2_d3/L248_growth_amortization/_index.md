@@ -2,16 +2,13 @@
 name: wall/wallb/d2_d3/L248_growth_amortization
 desc: |
   STALE VERIFICATION — the consumed L301/L246 rows were refuted as
-  stated and L247 is stale; this row is not itself refuted.
-  L248 (growth-tied amortization): the amortized/averaged
-  decrease shapes over growing windows are a bar-FAIL. Constants
-  and vanishing errors drop out of slope extraction; the
-  surviving weak cones force alpha = 0 (c = 1) resp.
-  alpha = B0 = B1 = 0 (c < 1); chain composition then kills both
-  (both-ends-shallow chains at c = 1, fence-free power-of-2
-  chains at c < 1), and the per-window-average reading dies by
-  slope arithmetic alone. Open band: the reading-A'' correction
-  corridor. Map: T, q = 3.
+  stated and L247 is stale; this row is not itself refuted. L248
+  (growth-tied amortization): the amortized/averaged decrease
+  shapes over growing windows are a bar-FAIL. The surviving weak
+  cones force alpha = 0 (c = 1) resp. alpha = B0 = B1 = 0 (c < 1);
+  chain composition kills both, and the per-window-average reading
+  dies by slope arithmetic alone. Open band: the reading-A''
+  correction corridor. Map: T, q = 3.
 tags: []
 sources: []
 id: L248
@@ -91,6 +88,7 @@ statement: |
   forced yet evades every committed chain. A fence datum, not a
   kill.
 status: proved
+standing: stale
 tier: 0
 depends_on: [L301, L246, L247]
 created: 2026-07-24T03:00:00Z

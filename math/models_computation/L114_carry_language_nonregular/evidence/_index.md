@@ -18,7 +18,11 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L114_carry_language_nonregular/_index|..]]
 
-[[models_computation/L114_carry_language_nonregular/evidence/main.py|main.py]]: ...
+[[models_computation/L114_carry_language_nonregular/evidence/main.py|main.py]]:
+Exact-integer fooling-family certification per (m, C) cell: the sign frame and
+b-pairing, semantically pinned endpoint orbits with strictly growing
+denominator exponents, live gap prefixes, the full pairwise separation matrix,
+and three mutation controls.
 
 [[models_computation/L114_carry_language_nonregular/evidence/verify/_index|verify/]]:
 Second-route check for L114, preserved from the fresh-context adversarial

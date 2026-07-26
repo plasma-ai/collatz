@@ -16,7 +16,13 @@ updated: 2026-07-23T21:54:54Z
 
 [[g2_divergence/b1/L9_bad_set_structure/_index|..]]
 
-[[g2_divergence/b1/L9_bad_set_structure/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L9_bad_set_structure/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s at N = 2000, full ~1.5 s at N =
+20000): exact integer checks of the C/T bridge in its strongest interleaving
+form with orbit-minimum agreement, the Syr bridge on odds, orbit-invariance of
+the reaches-1 flag, the trivial cycles, small-scale floor consistency with the
+cited verification, and the (a)/(c)/(d) structure theory on the inhabited 3n-1
+cousin.
 
 ***
 

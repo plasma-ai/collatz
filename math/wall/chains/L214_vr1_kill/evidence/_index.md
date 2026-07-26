@@ -16,7 +16,17 @@ updated: 2026-07-23T20:39:16Z
 
 [[wall/chains/L214_vr1_kill/_index|..]]
 
-[[wall/chains/L214_vr1_kill/evidence/main.py|main.py]]: ...
+[[wall/chains/L214_vr1_kill/evidence/main.py|main.py]]:
+Exact-integer verifier (no floats, exit 0 = green, ~1.5 s full /
+~0.2 s --quick): Lemma M's LTE units and the Phi-partner identity on
+all 422 primary chains, the M2 congruence, Lemma A's unique bar
+attainers at sign-negated anchor residues (14/16), the -1
+bar-attainer family replayed at all 12 in-range members, Theorem
+K1.3's per-residue minima identities on all 205 in-cap cells, the
+uncapped K2 tower family at t = 1..10 (gap exactly 3^4 2^{2t}, match
+depth 2t), the K1.4 fringe counts, and in full mode the extended
+319310-word blocked hunt locating exactly the three certified K2
+undercuts plus the Lemma Q offset census.
 
 ***
 

@@ -17,7 +17,14 @@ updated: 2026-07-23T21:18:13Z
 
 [[g2_divergence/b1/L83_asymptotic_size_floor/_index|..]]
 
-[[g2_divergence/b1/L83_asymptotic_size_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L83_asymptotic_size_floor/evidence/main.py|main.py]]:
+Exact-integer checks of everything on this side of the literature interface:
+the Step 1 witness arithmetic for m'' = (3m + 1)/2 exhaustively (integrality,
+m'' == 2 mod 3, growth, parity coverage), oddness forcing, the C/T bridge
+law's local form, the orbit of 1, and cross-powered integer brackets for
+gamma_11 = log2(lambda) in (0.84175, 0.84176) with the exponent-ladder
+ordering and the 1/(4 C_max) bracket; the ineffective K-L threshold and the
+numeric-LP point are documented as not machine-checkable. ~0.4 s.
 
 ***
 

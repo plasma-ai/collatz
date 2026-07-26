@@ -18,7 +18,17 @@ updated: 2026-07-25T00:56:51Z
 
 [[g0_cycles/L283_degree2_signed_block_verdict/_index|..]]
 
-[[g0_cycles/L283_degree2_signed_block_verdict/evidence/main.py|main.py]]: ...
+[[g0_cycles/L283_degree2_signed_block_verdict/evidence/main.py|main.py]]: Five-leg
+deterministic harness (exact arithmetic in every verdict-bearing statement,
+floats only in LIFE-CANDIDATE LP objects): exact cycle-ring Motzkin refutations
+of full validity at c = -1 (6/6 INFEASIBLE), per-member orbit verification of
+the sub-family grid with the coboundary lemma, the sixteen signed decisions
+with pinned dead/feasible counts and independent re-verification of every exact
+death certificate plus ablation invariance, the canonical exhibit R = a_L + a_E
+with exact margin K above the Farkas bar at both signs and certified-interval
+violation hunts, and the twin plain-catalog DEATH decisions at c = -1.
+`--quick` (default) runs the K = 2 battery in a few minutes; `--full` adds
+K = 4.
 
 ***
 

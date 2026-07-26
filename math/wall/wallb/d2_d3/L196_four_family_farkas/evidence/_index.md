@@ -17,7 +17,16 @@ updated: 2026-07-24T02:32:33Z
 
 [[wall/wallb/d2_d3/L196_four_family_farkas/_index|..]]
 
-[[wall/wallb/d2_d3/L196_four_family_farkas/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L196_four_family_farkas/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, < 5 s, --quick identical to full): the
+L3 enclosure, the four family response profiles (ANCHOR, JUMP_X1, DESC,
+JUMP_X) asserted against their closed forms on grids with members to
+2^207 (affineness by vanishing second differences, cp > 0 with the
+strictly decreasing equality-refutation bound, DESC's cp = 0 exact),
+the Farkas closure over symbolic a + b*L3 pairs at five rationals in
+(0, 1) cancelling B1 and B0 exactly, and the U_PRIMARY scope fence --
+the family-tuned D_{x+2} read grows at j = 1 and re-bases to a constant
+at j = 2. Big-integer power comparisons throughout.
 
 ***
 

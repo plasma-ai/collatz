@@ -19,7 +19,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[g0_cycles/L281_degree2_window_engine/_index|..]]
 
-[[g0_cycles/L281_degree2_window_engine/evidence/main.py|main.py]]: ...
+[[g0_cycles/L281_degree2_window_engine/evidence/main.py|main.py]]: Two
+independent implementations run against each other -- the symbolic Lemma-T
+stepper and a raw big-int direct checker -- across checks C1-C5: exact
+closed-form window reads and gamma pins on grids, the vanishing quotient
+battery, Lemma R realized-vs-symbolic responses (exact integer equality for
+log-free monomials, certified-enclosure containment for a_L monomials), the
+Lemma G gameability and gauge instance at (K, m) = (2, 2), and the nine deep
+Lemma D2-2 members. Exact arithmetic throughout; default (full grid) ~7 s,
+`--quick` ~1 s.
 
 ***
 

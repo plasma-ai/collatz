@@ -19,7 +19,14 @@ updated: 2026-07-23T23:53:39Z
 
 [[wall/wallb/value_law/L254_letter_residue_shift_invariance/_index|..]]
 
-[[wall/wallb/value_law/L254_letter_residue_shift_invariance/evidence/main.py|main.py]]: ...
+[[wall/wallb/value_law/L254_letter_residue_shift_invariance/evidence/main.py|main.py]]:
+Exact-integer verifier: the order table D_r = ord_{q^r}(2) with exact
+valuations, the Theorem P1 up/down shift battery at q = 3 (both signs, r <= 4)
+and the fresh-q legs at q in {5, 7, 9, 11, 15}, the tightness trichotomy
+negatives (zero exceptions), the strip/tail onsets with the comparison modulus
+and the strip-width law tables, the c = +1 collapse table with unique beating
+anchor preimages, cell-set periodicity, and the companion exhibits. ~0.1 s
+quick, ~0.2 s full.
 
 ***
 

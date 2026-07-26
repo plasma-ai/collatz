@@ -17,7 +17,14 @@ updated: 2026-07-24T03:01:40Z
 
 [[wall/wallb/d2_d3/L197_entry_blindness/_index|..]]
 
-[[wall/wallb/d2_d3/L197_entry_blindness/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L197_entry_blindness/evidence/main.py|main.py]]: Exact
+endpoint arithmetic on big-integer grids: the L3 enclosure certificates, the
+degeneracy of s2 on even members, and the bar-FAIL of s2a at all nine (a, c)
+cells via five machine-asserted leg families (JUMP_X1, DESC, JUMP_X, ANCHOR,
+chain2) with derived words, exact D vectors, and affineness by vanishing
+second differences, each cell driven to the alpha <= 0 vs alpha > 0
+contradiction; the entry-blindness mechanism nu2(x_0 + 1) = 0 is asserted on
+every B/C/D member. < 5 s, both modes identical.
 
 ***
 

@@ -18,7 +18,16 @@ updated: 2026-07-24T07:22:13Z
 
 [[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|..]]
 
-[[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/main.py|main.py]]:
+Exact-integer verifier (every verdict an integer compare, exit 0 =
+green, ~0.3 s full / ~0.1 s --quick): the descent and attainment
+certificates, AW-1 climb mechanics exhaustive on odd x < 2^16 plus a
+~2^180 germ grid both signs, AW-2's plus-side exception census
+exactly {3, 7, 11} with the thresholdless twin inequality, the AW-3
+biconditional at every battery mid-climb slot, the four THEOREM AW
+clauses at realized K-local window anchors, and the backward D3
+recurrence identity with the twin pole orbits at D3 = +infinity
+against the finite-D3 5- and 17-cycles.
 
 [[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/_index|verify/]]:
 Second-route checks for L332 from the wall steward's adversarial adjudication:

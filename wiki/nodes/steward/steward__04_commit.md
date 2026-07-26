@@ -33,6 +33,12 @@ effort: xhigh
 
 ## Commit
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important); act on a commissioning-parent directive that
+changes this step's work before proceeding. A profile that seals the inbox
+(verify) keeps its seal: KILL/STOP from the commissioning parent only.
+
 The commit lands every iteration whether or not the node finishes -- a gate that
 blocks `fractal node finish` never blocks the commit, and an uncommitted
 iteration is lost work. When the node is finishing, the commit lands BEFORE the

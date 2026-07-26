@@ -18,7 +18,14 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/zeta/L438_blind_main_term/evidence/_index|..]]
 
-[[g2_divergence/zeta/L438_blind_main_term/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L438_blind_main_term/evidence/verify/main.py|main.py]]: Closes
+the y-quantifier at machine depth by raw valuation counting, with
+no halo law and no prefix argument: since the count depends on y
+only through y mod 2^A, an exhaustive sweep of all residues
+y mod 2^A for A <= 11, both signs, every j <= A verifies
+count = 2^(A-j) for every 2-adic y at those depths, with a control
+showing the count at j = A + 1 is genuinely y-dependent -- the
+claim's j <= A boundary is sharp.
 
 ***
 

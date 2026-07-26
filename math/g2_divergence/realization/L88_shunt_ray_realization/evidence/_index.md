@@ -18,7 +18,11 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/realization/L88_shunt_ray_realization/_index|..]]
 
-[[g2_divergence/realization/L88_shunt_ray_realization/evidence/main.py|main.py]]: ...
+[[g2_divergence/realization/L88_shunt_ray_realization/evidence/main.py|main.py]]:
+Exact-arithmetic verification of the level-1 lift degeneration, the R1 axioms
+on the generated models to spine depth 60, the event cap with exact maxima 6/31
+and 9/34, the integer count bounds and crossover, the (viii)-violation
+witnesses, and negation equivariance.
 
 [[g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/_index|verify/]]:
 Second-route check for L88, preserved from the fresh-context adversarial

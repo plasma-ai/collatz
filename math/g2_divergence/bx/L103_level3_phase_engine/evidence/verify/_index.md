@@ -18,7 +18,16 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/bx/L103_level3_phase_engine/evidence/_index|..]]
 
-[[g2_divergence/bx/L103_level3_phase_engine/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L103_level3_phase_engine/evidence/verify/main.py|main.py]]:
+four-leg attack: re-brackets rho*_3 by power iteration on the
+adversarial min-system (Collatz-Wielandt bounds started from u = 1,
+no pinned vector) and requires the pinned bracket to lie inside;
+runs the adaptive-adversary MDP count recursion mod 27 checking
+N_D >= c0_3 (R/S)^D exactly for all D <= 48 in both gauges; builds
+the genuine-T backward tree of u0 = 8 to depth 34 verifying Lemma A's
+level-3 drop, live-set membership, and the gamma_3 floor at every
+dyadic boundary in exact Fractions; and re-places 2^(27/64) against
+both bracket ends by exact integer comparison.
 
 ***
 

@@ -16,7 +16,14 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/c1/L14_odd_children_rotation/_index|..]]
 
-[[g2_divergence/c1/L14_odd_children_rotation/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L14_odd_children_rotation/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~0.2 s): exact integer checks of
+the closed-form child lists against brute-force scans on both signs, the
+rotation v -> 4v +- 1 along every list, sigma and sigma_- as single 3^h-cycles
+(h <= 7), the valuation identity v_3(4^N - 1) = 1 + v_3(N) numerically and by
+orders, zero-error equidistribution (h <= 4), rigidity sufficiency to D <= 8
+with searched minimality witnesses at D = 2..6, the u = 1 self-loop, and the
+cousin conjugation.
 
 ***
 

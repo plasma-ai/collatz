@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count
 desc: |
-  Lead (worth a note): published subgroup-interval counts bound the
+  Open lead: published subgroup-interval counts bound the
   NUMBER of small coset elements, so the windowed bound restates
   equivalently as discrete-log avoidance -- the dlogs of the few
   small elements avoid the wall-relevant windows. Relocates the
@@ -19,8 +19,9 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a note.** Published counts
-(survey-verified shape; exponents to be recomputed before leaning):
+**Status: open.** Published counts
+(statement shapes verified against the literature; exponents to be
+recomputed before leaning):
 Garaev and Cilleruelo-Garaev subgroup-interval estimates,
 Bourgain-Konyagin-Shparlinski multiplicative translates in residue
 rings, Heath-Brown-Konyagin via Stepanov's method, Shkredov energy

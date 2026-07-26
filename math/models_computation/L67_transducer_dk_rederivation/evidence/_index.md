@@ -19,7 +19,12 @@ updated: 2026-07-23T17:20:00Z
 
 [[models_computation/L67_transducer_dk_rederivation/_index|..]]
 
-[[models_computation/L67_transducer_dk_rederivation/evidence/main.py|main.py]]: ...
+[[models_computation/L67_transducer_dk_rederivation/evidence/main.py|main.py]]:
+Exact re-derivation of the one-step carry automata (minimal sizes
+9/9/11) and the composition ladder's |R_j| table, isomorphism of the
+algebra-free and algebra-side D_k builds, agreement of both with the
+direct dip oracle, growth-ratio brackets in exact rationals, and two
+mutation controls.
 
 ***
 

@@ -19,7 +19,16 @@ updated: 2026-07-23T20:40:19Z
 
 [[wall/drift/L259_packing_consumption_cadence/_index|..]]
 
-[[wall/drift/L259_packing_consumption_cadence/evidence/main.py|main.py]]: ...
+[[wall/drift/L259_packing_consumption_cadence/evidence/main.py|main.py]]: Exact
+integer/Fraction verifier (one-sided fixed-point sums so every comparison
+certifies; ~0.3 s full): q_0 and the e-enclosures re-derived and certified
+from the exact series, the reciprocal-R and dwell-count ledgers at every
+prefix of the 27 and 703 Syracuse rides (full mode adds the 2^181-scale
+anchor), the 6x identity and cover certificate with all four path-cap kills
+at their explicit p*, the one-mark-ahead band firing at exactly M* = 2 and
+every M in [2, 60] against the two-marks-ahead not-fired sweep, the decade
+staircase at K* = 2 with the g(6) > 3 > g(10) brackets, and the
+division-of-labor legs.
 
 ***
 

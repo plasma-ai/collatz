@@ -18,7 +18,12 @@ updated: 2026-07-25T00:56:51Z
 
 [[wall/smooth_flow/L177_flow_embedding_criterion/_index|..]]
 
-[[wall/smooth_flow/L177_flow_embedding_criterion/evidence/main.py|main.py]]: ...
+[[wall/smooth_flow/L177_flow_embedding_criterion/evidence/main.py|main.py]]:
+Certified interval verification of f_C's hypothesis-class membership
+(exact endpoint identities, certified open preconditions), the
+rigidity-lemma clock shifts at f_C^k, the certified
+canonical-interpolation failure, and a from-scratch re-proof of the
+consumed oscillation floor.
 
 ***
 

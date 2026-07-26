@@ -17,7 +17,16 @@ updated: 2026-07-23T20:29:18Z
 
 [[wall/foundations/L65_shadow_episode_structure/_index|..]]
 
-[[wall/foundations/L65_shadow_episode_structure/evidence/main.py|main.py]]: ...
+[[wall/foundations/L65_shadow_episode_structure/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~0.2 s full /
+~0.1 s --quick): the overshoot certificate 2^60 > 6^23 and its
+1/20 reading, the word apparatus recomputed at the germs -1, -5 (and
+5x+1's -1) with realizability on exact Fraction orbits, the episode
+theorem's full protocol at the two smallest entries of every exact
+depth in the sweep, the 27-orbit ascent 31 -> 47 -> 71 -> 107 -> 161
+pinned as the depth-5 episode, the depth budget and episode-sum chain
+along five test orbits, the depth bridge v_2(n - m) >= common-prefix
+evens on all small pairs, and the 5x+1 map-genericity control.
 
 ***
 

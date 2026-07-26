@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/bx/L156_wsat_engine_witness/evidence/_index|..]]
 
-[[g2_divergence/bx/L156_wsat_engine_witness/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L156_wsat_engine_witness/evidence/verify/main.py|main.py]]:
+attacks the quantifier regions the evidence skips with an own tree
+builder and cycle detection: a completeness sweep proving the
+admissible periodic roots within labels <= 2e5 are exactly
+{10, 34, 68, 82, 136} at eps = -1 and {2} at eps = +1, a general
+(C1, S0) sweep including the tight boundary S0 = 2C1, non-integer
+C1, and non-canonical roots in both gauges, and the affine lap maps
+recomposed edge-by-edge from the surgery rather than the
+slope-product shortcut, with a depth-17 injectivity probe at the
+canonical roots.
 
 ***
 

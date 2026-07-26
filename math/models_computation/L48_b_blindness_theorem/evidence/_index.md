@@ -17,7 +17,14 @@ updated: 2026-07-23T16:43:53Z
 
 [[models_computation/L48_b_blindness_theorem/_index|..]]
 
-[[models_computation/L48_b_blindness_theorem/evidence/main.py|main.py]]: ...
+[[models_computation/L48_b_blindness_theorem/evidence/main.py|main.py]]: Six-leg
+exact integer verifier (deterministic; ~0.1 s quick, ~0.4 s full): the
+conjugation identity T_{m,-b}(-n) = -T_{m,b}(n) on a two-sided sweep over all
+four rigs, the never-dipped class sets with the exact mod-2^k negation
+identity, the m = 3 mod-4 disjointness with its k = 1 and m = 5 scope
+boundaries, the never-dipping T_{3,-1} cycle 5 -> 7 -> 10, exhaustive
+rho_p <= 0 for b = -1 with the b = +1 control, and two mutation probes both
+required to be detected.
 
 ***
 

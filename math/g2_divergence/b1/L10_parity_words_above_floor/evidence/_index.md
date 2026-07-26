@@ -18,7 +18,14 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b1/L10_parity_words_above_floor/_index|..]]
 
-[[g2_divergence/b1/L10_parity_words_above_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L10_parity_words_above_floor/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~1 s): exact checks of no-11
+admissibility on whole orbits, the substitution bridge letter-for-letter with
+the greedy-decode bijection on full finite symbol spaces, exhaustive
+finite-prefix realization cross-checked through the Terras bijection, the drift
+identity exact in Q, both caps in product form with the real-W falsifier at 17,
+the window and margin integer certificates, and cycle pinning with the 3n-1
+reversal.
 
 ***
 

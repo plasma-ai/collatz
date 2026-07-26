@@ -20,7 +20,15 @@ updated: 2026-07-24T04:00:00Z
 
 [[wall/sign_datum/L154_signed_term_stress_test/evidence/_index|..]]
 
-[[wall/sign_datum/L154_signed_term_stress_test/evidence/verify/main.py|main.py]]: ...
+[[wall/sign_datum/L154_signed_term_stress_test/evidence/verify/main.py|main.py]]:
+an independent cycle enumerator sharing no code with the main suite,
+with loud cap semantics: an unresolved start exits 2 instead of
+being silently skipped. Sweeps both eps and both signs to
+|x0| <= 400000 (twice the main suite's bound), checks the closure,
+sign, and margin laws and step-by-step covariance exactly on every
+cycle, transports the inventories cycle-by-cycle under the mirror
+x -> -x, and demands detection of two planted mutants; exact
+integers only, `--quick` bound 20000 (~0.03 s), full ~0.45 s.
 
 ***
 

@@ -17,7 +17,13 @@ updated: 2026-07-23T20:55:27Z
 
 [[wall/foundations/L155_bounded_inventory_collapse/_index|..]]
 
-[[wall/foundations/L155_bounded_inventory_collapse/evidence/main.py|main.py]]: ...
+[[wall/foundations/L155_bounded_inventory_collapse/evidence/main.py|main.py]]:
+Exact-Fraction verification of the witness family at j = 1..40 (golden-mean
+words, closed-form fixed points, realizability, v_2(x_j - 1) = 2j + 1, the
+2^{2j+1} inventory growth), the necessity pin against the concrete bound B =
+200, and the corrected floor with read-out determinism over the full
+bounded-inventory germ grid against the 27-orbit and 15099's first 60 values.
+`--quick` ~0.2 s, full ~1.5 s.
 
 ***
 

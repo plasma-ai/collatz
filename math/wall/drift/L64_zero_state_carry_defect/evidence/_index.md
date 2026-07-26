@@ -17,7 +17,12 @@ updated: 2026-07-23T20:29:28Z
 
 [[wall/drift/L64_zero_state_carry_defect/_index|..]]
 
-[[wall/drift/L64_zero_state_carry_defect/evidence/main.py|main.py]]: ...
+[[wall/drift/L64_zero_state_carry_defect/evidence/main.py|main.py]]:
+Exhaustive exact verification of the claim's finite content on both
+Terras rigs: the anchor counts, the mirror identities to l = 18, the
+12-cell deviation table with the difference formula at every (l, j), the
+order table, stratum witnesses, fiber saturation, and the j = 7 first
+opportunity at l = 32.
 
 ***
 

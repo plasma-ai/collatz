@@ -16,7 +16,14 @@ updated: 2026-07-24T04:31:10Z
 
 [[g2_divergence/div/L329_inblock_dwell_rigidity/_index|..]]
 
-[[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py|main.py]]: Ten-leg
+exact verifier (int/Fraction only, ~0.2 s full): the letter dichotomy and the
+no-11 / no-222 exclusions exhaustively on full blocks j = 2..12, the
+complement identity to j = 60, the word count W by brute enumeration vs DP
+with its recurrence and (4/3)^m bound, Lemma T's parity-vector bijection to
+N = 11, the run-count law on the four reference orbits, the exact-rational
+suppression and hover certificates (including 2^79 < 3^50), the L*(j) census
+two ways, and the dwell-census fence datum for every odd x < 2^17.
 
 [[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify/]]:
 Second-route check for L329 from the fresh-context adversarial round: a broad

@@ -18,7 +18,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/_index|..]]
 
-[[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/verify/main.py|main.py]]:
+three original attacks rather than a re-run: the zero-branch count
+bound exercised near its tight end on a perturbed size gauge
+(genuine T with s(n) = n + (n mod 7), C1 = 16, Ax2 re-verified
+first) where the filed evidence only tests s = id, C1 = 1; T_minus
+ray exactness recomputed by forward classification against the three
+attractor cycles, a route the filed evidence never takes; and a
+reality probe confirming the zero-branch equality is false at the
+unit-label periodic point u = 1.
 
 ***
 

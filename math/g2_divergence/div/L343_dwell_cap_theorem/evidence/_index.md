@@ -19,7 +19,14 @@ updated: 2026-07-24T11:39:02Z
 
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|..]]
 
-[[g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~0.6 s): the L* closed form to j
+= 3000, exhaustive block dwell censuses for both 3n+1 and 3n-1 with in-block
+cycle detection (the cap on every finite dwell, the counting law, the
+linearization, the cycle inventory), exact partial-sum-plus-tail certificates
+for K1 < 15 and K2 < 9 with the closed-form rationals bracketed, Terras
+completeness at N = 1..12, the negation conjugacy with transition-level
+isomorphism and equal path counts, and reference-orbit run caps.
 
 ***
 

@@ -18,7 +18,15 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/realization/L87_full_window_subtree/evidence/_index|..]]
 
-[[g2_divergence/realization/L87_full_window_subtree/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/realization/L87_full_window_subtree/evidence/verify/main.py|main.py]]:
+Three legs independent of the filed methods: membership decided
+bottom-up by the odd-parent-chain walk and compared exactly against
+the filed top-down BFS (h = 1 to 2e6, h = 2 to 1e5); the final
+two-sided count bracket — never empirically exercised by the
+primary — checked in pure integers at every count-jump and pre-jump
+point to 2e6; and the untested quantifiers (h = 3 stationary
+structure mod 27 to 1e5, group marginal closure, level-2 pairing
+distinctness for all odd units u <= 1000).
 
 ***
 

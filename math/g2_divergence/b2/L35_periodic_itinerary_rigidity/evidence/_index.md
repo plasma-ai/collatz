@@ -17,7 +17,10 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|..]]
 
-[[g2_divergence/b2/L35_periodic_itinerary_rigidity/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L35_periodic_itinerary_rigidity/evidence/main.py|main.py]]:
+Exact checks of affine block composition, the 3^a != 2^p dichotomy to
+p <= 60, v2-drop rigidity, fixed-point cycle recovery at all word
+lengths p <= 11, and the escape hunt to n = 3118 on three systems.
 
 ***
 

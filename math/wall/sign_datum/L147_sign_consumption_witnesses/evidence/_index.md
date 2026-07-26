@@ -19,7 +19,14 @@ updated: 2026-07-24T01:48:01Z
 
 [[wall/sign_datum/L147_sign_consumption_witnesses/_index|..]]
 
-[[wall/sign_datum/L147_sign_consumption_witnesses/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L147_sign_consumption_witnesses/evidence/main.py|main.py]]:
+Exact integer/Fraction checks: the c = +1 window 2^E v_0 > q^r over exhaustive
+backward-chain boxes at (3, +1) and (5, +1) plus spot q in {7, 9, 17}, the c =
+-1 family witnesses violating the window at every swept q, the odd-root
+violation search (clean fibers vs the (3, 1) hit at q = 7), bounded cycle
+scans recovering the known minima with the exact side law x_0 (2^E - q^r) = c
+rho, the q = 7 fence, the swap flips, and the padded-product facts of part
+(e). ~0.2 s quick, ~2 s full.
 
 [[wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify/_index|verify/]]:
 Independent second verification route for L147: the campaign's rotation sweep

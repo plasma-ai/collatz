@@ -18,7 +18,14 @@ updated: 2026-07-24T05:14:54Z
 
 [[g2_divergence/z/L362_zk_fence_sentence/_index|..]]
 
-[[g2_divergence/z/L362_zk_fence_sentence/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L362_zk_fence_sentence/evidence/main.py|main.py]]: The minus
+side and the word combinatorics: the conjugation lemma on swept seeds, the sign
+datum as a formal affine-coefficient identity over all 4096 length-12 words,
+exact power-compare generation of the W_gamma prefixes at seven rational
+intercepts with the mechanical bracket and cap, the twin cap on bit-forced
+minimal realizers (k = 400/800) with the 2.9658 extremal-ratio pin, the D1
+boundary discrepancy, the zero-orbit density and aperiodicity guard, and three
+negative controls. `--quick` ~0.2 s, full ~0.4 s.
 
 [[g2_divergence/z/L362_zk_fence_sentence/evidence/verify/_index|verify/]]:
 Second-route check for L362 from the fresh-context adversarial round: an

@@ -16,7 +16,15 @@ updated: 2026-07-23T20:48:04Z
 
 [[g1_tower/L376_no_u1_return_pw/_index|..]]
 
-[[g1_tower/L376_no_u1_return_pw/evidence/main.py|main.py]]: ...
+[[g1_tower/L376_no_u1_return_pw/evidence/main.py|main.py]]: Exact
+integer/rational verifier (exit 0 = green): the certified continued
+fraction of log2(3) through index 530, the LEMMA PW slot bound
+a_{k+1} + 2 <= 57 below the fence, the exhaustive fenced measure at
+every q < q_14 = 10590737, kappa = 57 integer-optimality, the 53/100
+constant, the benchmark brackets and the coverage and
+reduction-collapse tables by pure integer power comparison, LEMMA D
+end-to-end on harvested T-orbit windows, and a perturbed-product
+control.
 
 ***
 

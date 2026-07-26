@@ -15,7 +15,9 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/c1/L12_preimage_characterization/_index|..]]
 
-[[g2_divergence/c1/L12_preimage_characterization/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L12_preimage_characterization/evidence/main.py|main.py]]:
+Exhaustive exact-integer preimage-set, branching, and mod-18 transition
+checks for the charter map and its 3n-1 cousin, to m <= 10^6.
 
 ***
 

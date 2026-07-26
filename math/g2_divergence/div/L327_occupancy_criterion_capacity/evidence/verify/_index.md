@@ -18,7 +18,14 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/_index|..]]
 
-[[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/main.py|main.py]]: Replaces
+enumeration with closed-form floor arithmetic: the capacity +/-2
+constant verified for all j <= 2000 at every alignment, and the
+localization density floor for every q <= 500, every r, and every
+j in [5, 60] -- the primary enumerates j <= 20, q <= 24. An in-vivo
+sweep of every block of every odd-seed orbit below 40000 checks
+capacity, the away-from-first-block +2 strengthening, and the mod-3
+lemma.
 
 ***
 

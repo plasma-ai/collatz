@@ -19,7 +19,16 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/b1/L52_predecessor_floor_sharpened/_index|..]]
 
-[[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py|main.py]]:
+Eleven-leg exact verifier (int/Fraction only, exit 0 = green, ~15 s
+full / ~1 s --quick): term tables re-derived from the map, the
+delta = 1/16 truncation rule, own certified one-sided-safe weights,
+the six Perron-certificate inequalities and the c_* constant as pure
+integer power inequalities, the feasibility frontier (28/64 and
+273/640 must fail), the 3n-1 mirror with bit-identical margins,
+Step A's designated children, Lemma F's recursion against exact
+backward-BFS box-closure counts, and the end-to-end floor
+P_m(x) >= c_* (x/m)^{27/64} at real-x resolution.
 
 [[g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/_index|verify/]]:
 Second-route check for L52, preserved from the fresh-context adversarial

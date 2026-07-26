@@ -40,6 +40,12 @@ provenance is the origin commit. Both legs run unseeded
 self-tests, so stdout is not byte-reproducible; conclusions and
 the census bytes are.
 
-[[g0_cycles/L238_wedge_census_pin/evidence/main.py|main.py]]: ...
+[[g0_cycles/L238_wedge_census_pin/evidence/main.py|main.py]]: Wrapper verifier
+(exit 0 = green, ~7-8 min, --quick identical): re-runs both frozen census
+implementations from util/ inside output/ -- implementation #1 must exit 0 with
+its regenerated route4_census.json byte-identical (sha256) to the pinned
+artifact of record, implementation #3 must exit 0 with its kill-test GREEN
+banner -- then independently pins the per-m counts, the 20,665 total, the seven
+exact m = 92 (K, A) pairs, and the U-band gap bar > 1e-3.
 
 ***

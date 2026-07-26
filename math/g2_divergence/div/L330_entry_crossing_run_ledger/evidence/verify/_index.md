@@ -19,7 +19,15 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/_index|..]]
 
-[[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/main.py|main.py]]:
+recounts the ledger at orbit level by run detection — an independent
+method versus the primary's crossing loop — on 60 random odd seeds up
+to 2^44, checking the exact-Fraction run-mass bracket, the crossing
+identity at every j, never-skip, the U_j identity and cap, up-entry
+v/band properties, and drop parity; a second leg probes the band
+boundary for j = 2..40 (exhaustively for j <= 22), certifying no odd
+x0 below the closed left endpoint ever crosses up. Exit 0 iff no
+witness is found.
 
 ***
 

@@ -65,18 +65,18 @@ updated: 2026-07-26T03:27:08Z
 
 [[wall/wallk/_index|..]]
 
+[[wall/wallk/L145_engine_sign_blindness/_refutation|_refutation]]: Refutation
+of L145 leg (iii) by the class-counterexample M*: the membership check against
+the frozen definition, the exact rate computations (rho*(M*, +1) = 2^(1/6) by
+parametric two-sided certificates, rho*(M*, -1) = 1 by the zero-O-edge cycle
+argument), the certified gap >= 3/25, the weight-robustness floor, and the
+localization of the false proof step.
+
 [[wall/wallk/L145_engine_sign_blindness/evidence/_index|evidence/]]: Machine
 evidence for the L145 refutation record: the k = 2 tables, the non-equivariance
 witness, the parametric exact certificates pinning rho*(M*, +1) = 2^(1/6) and
 rho*(M*, -1) = 1, the 3/25 gap, and the weight-robustness floor. No floats
 anywhere. Quick and full identical, ~0.05 s.
-
-[[wall/wallk/L145_engine_sign_blindness/refutation|refutation]]: Refutation of
-L145 leg (iii) by the class-counterexample M*: the membership check against
-the frozen definition, the exact rate computations (rho*(M*, +1) = 2^(1/6) by
-parametric two-sided certificates, rho*(M*, -1) = 1 by the zero-O-edge cycle
-argument), the certified gap >= 3/25, the weight-robustness floor, and the
-localization of the false proof step.
 
 ***
 
@@ -138,7 +138,7 @@ boundary the chapter's grading rests on is semantic
 nu-equivariance, never syntax, and the repaired guard is the brick
 that stands]].
 
-**Standing.** Refuted (see [refutation.md](refutation.md) for the full
+**Standing.** Refuted (see [_refutation.md](_refutation.md) for the full
 counterexample; the machine evidence certifies every numeric of the
 statement in exact arithmetic -- the truth-set instability, the denied
 gauge-image walk, the parametric two-sided certificates pinning
@@ -162,6 +162,6 @@ guard as
 
 - [x] Refuted by the class-counterexample M*, every numeric of the
   statement certified in exact arithmetic (see
-  [refutation.md](refutation.md)).
+  [_refutation.md](_refutation.md)).
 - [x] The false proof step is localized; M* stands as one half of
   the sharpness pair for L166's repaired class.

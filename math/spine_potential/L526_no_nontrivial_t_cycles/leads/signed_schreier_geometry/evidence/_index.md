@@ -16,7 +16,14 @@ updated: 2026-07-26T09:40:56Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/evidence/main.py|main.py]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/evidence/main.py|main.py]]: Driver
+for the two probe legs: the Schreier leg replays Kohl's Proposition 2.1/2.2
+identities on residue classes with the orbit/component correspondence, the
+Schreier-ball and descent profiles for G_T and G_5, and the negative BFS
+control; the descent leg checks the at-least-five-G_T-orbits corollary on Z
+and the descent-depth bound d(n) <= 3 sigma_T(s(n)) + 1 against the measured
+envelope and hard-seed census. Deterministic, one to three minutes; BFS legs
+are evidence only within their stated radii.
 
 ***
 

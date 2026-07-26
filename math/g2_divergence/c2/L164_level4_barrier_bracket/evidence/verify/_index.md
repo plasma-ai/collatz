@@ -19,7 +19,16 @@ updated: 2026-07-24T05:20:00Z
 
 [[g2_divergence/c2/L164_level4_barrier_bracket/evidence/_index|..]]
 
-[[g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/main.py|main.py]]:
+re-verifies all four pinned certificates fresh from the _proof.md's
+stated semantics (not the evidence code): its own window-flow DP for
+the floor certificates both signs, its own entrywise Perron check
+with sigma well-formedness and DFS acyclicity for the ceilings, the
+mirror relation, and the two bracket one-shots as raw bigint
+comparisons. Adds three tightness pins the primary skips: the floor r
+exactly min T_a/c_a, the raw Perron ratio exactly the pinned lam_raw,
+and the cap root_size the smallest passing integer. Exit 0 iff no
+attack lands.
 
 ***
 

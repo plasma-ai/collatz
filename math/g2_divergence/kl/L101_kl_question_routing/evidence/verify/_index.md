@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/kl/L101_kl_question_routing/evidence/_index|..]]
 
-[[g2_divergence/kl/L101_kl_question_routing/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/kl/L101_kl_question_routing/evidence/verify/main.py|main.py]]:
+independent re-implementation of the BX label calculus from the
+claim statement alone: a fixed-member lift-extension probe
+propagates each of the three lifts through the backward subtree and
+checks BX3's iff at every interior point, establishing that the
+Lemma-F freedom is design freedom (only the genuine lift extends on
+live O-children). Also runs Ray-Pattern on S_W over both tracks
+where the primary tests genuine T only, pins cycle-point necessity
+at S_W's planted cycle {5, 10}, and extends the three-lift local
+enumeration to K = 7, 8, past the evidence's K <= 6.
 
 ***
 

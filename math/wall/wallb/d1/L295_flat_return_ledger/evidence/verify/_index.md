@@ -16,7 +16,13 @@ updated: 2026-07-24T01:57:54Z
 
 [[wall/wallb/d1/L295_flat_return_ledger/evidence/_index|..]]
 
-[[wall/wallb/d1/L295_flat_return_ledger/evidence/verify/main.py|main.py]]: ...
+[[wall/wallb/d1/L295_flat_return_ledger/evidence/verify/main.py|main.py]]:
+replays the five realized (19, 30) funded floor-segment witnesses
+with the evaluator alone — T steps plus the certified D3, independent
+of `../main.py`'s word and segment machinery — checking coast
+endpoints, a coast-free interior, the exact 31-point parity word,
+strict funding with every odd point >= 41, and all five gains pinned.
+Quick and full are identical (< 1 s; a fixed finite replay).
 
 ***
 

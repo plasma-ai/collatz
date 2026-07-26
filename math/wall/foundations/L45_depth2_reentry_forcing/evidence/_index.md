@@ -18,7 +18,14 @@ updated: 2026-07-23T20:38:57Z
 
 [[wall/foundations/L45_depth2_reentry_forcing/_index|..]]
 
-[[wall/foundations/L45_depth2_reentry_forcing/evidence/main.py|main.py]]: ...
+[[wall/foundations/L45_depth2_reentry_forcing/evidence/main.py|main.py]]:
+Exact-integer verification of the drop identity exhaustively over odd n plus
+structured 2^tau m - 1 instances, the halving-budget identity and inequality at
+every cut of exhaustive, Mersenne, power-of-two, path-record, and 128-bit
+starters (the -2 slack attaining 0), the -5 cycle witness package with its
+positive shadow 27, the window certificates including the five-digit log2(4/3)
+bracket, and the negation conjugacy branch by branch. `--quick` ~0.3 s, full
+~1.7 s.
 
 ***
 

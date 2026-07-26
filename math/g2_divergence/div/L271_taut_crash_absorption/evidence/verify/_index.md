@@ -19,7 +19,16 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/div/L271_taut_crash_absorption/evidence/_index|..]]
 
-[[g2_divergence/div/L271_taut_crash_absorption/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L271_taut_crash_absorption/evidence/verify/main.py|main.py]]: Five
+legs on routes disjoint from the primary: crash tables rebuilt by
+brute enumeration of every odd n <= 2^22 with no inversion formula
+(one congruence class per (c, D) bin, crash images exactly the
+kappa + 6m ladder); a c = -1 descent census to 2^20 whose only
+failures must be the cycle minima {5, 17}; both sweep-peak
+fingerprints recomputed with its own orbit code; a fresh V = 2^20
+descent certificate with absorption on large constructed n and the
+never-tested prime V = 977; and the Corollary B cycle identity on
+the 17-cycle in exact Fractions.
 
 ***
 

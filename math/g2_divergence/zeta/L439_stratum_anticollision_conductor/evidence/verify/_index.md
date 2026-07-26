@@ -19,7 +19,14 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/_index|..]]
 
-[[g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/main.py|main.py]]:
+a genuinely different computational route to the conductor: bucket
+counting (linear in 2^A, no pairwise loop, no v2 calls) for every
+A in [2, 18] -- six levels past the filed depth -- confirming C
+collision-free mod 2^(A-1) within every stratum and colliding mod
+2^(A-2) in every stratum with 1 <= k <= A - 1. A second leg checks
+pairwise v2 equality to the first-differ index over the middle
+strata k in {5, 6, 7, 8} at A = 13, one beyond the filed sweep.
 
 ***
 

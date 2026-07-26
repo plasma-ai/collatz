@@ -18,7 +18,13 @@ updated: 2026-07-24T02:44:03Z
 
 [[g2_divergence/b1/L173_canonical_pessimal_fence/_index|..]]
 
-[[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/main.py|main.py]]: Exact
+rational re-certification of the four legs' endpoints (exit 0 =
+green, ~1 s): kill-smallest as termwise minimum over all 3^8
+placements with the closed-form floor series, the floor bracket
+M(407/1024) > 1.00233473 and M(51/128) < 0.99924336 by exact
+power brackets, the two channel identities, and the sub-inventory
+crossing endpoints with the positive gap identity.
 
 [[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/_index|verify/]]:
 Second-route check for L173, preserved from the fresh-context adversarial

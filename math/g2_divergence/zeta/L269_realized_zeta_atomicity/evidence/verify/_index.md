@@ -20,7 +20,16 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/_index|..]]
 
-[[g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/main.py|main.py]]:
+Two angles the filed evidence never runs: fresh-c atomicity at
+c in {-7, +7, +15, -15, +9} with its own enumerator and
+necklace/primitivity code (Lemma-3 ray counts, Mobius recovery, and
+power/rotation stability at every window cell, including a
+multiplicity-2 shape), and det(I - B_c) recomputed by
+exact-fraction Gaussian elimination at a rational grid sized past
+the degree bound -- a fourth route algebraically independent of all
+three filed ones, run on the fresh atom sets and the pinned
+twin/control sets.
 
 ***
 

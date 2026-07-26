@@ -19,7 +19,16 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L335_circle_pinning_run_count_law/evidence/_index|..]]
 
-[[g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/main.py|main.py]]:
+Independent itinerary census reusing none of the primary's arc
+logic: C_j is subdivided at all computed cut points, every arc's
+left endpoint AND midpoint is iterated in exact rationals, and the
+distinct-word count is checked against p_j(m) <= m + 1 for
+j = 2..12. A brute-force dwell census beats the law on blocks the
+primary never scans (j = 13, 14), the orbit form is re-verified on
+a fresh big seed, and boundary probes cover the gamma dwell, the
+excluded even point x = 2^j, letter flips around gamma, and the
+j = 2 exception p_2(m) = 3.
 
 ***
 

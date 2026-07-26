@@ -1,5 +1,5 @@
 ---
-name: wall/wallk/L145_engine_sign_blindness/refutation
+name: wall/wallk/L145_engine_sign_blindness/_refutation
 desc: |
   Refutation of L145 leg (iii) by the class-counterexample M*: the
   membership check against the frozen definition, the exact rate
@@ -13,7 +13,7 @@ created: 2026-07-23T21:40:00Z
 updated: 2026-07-26T03:26:28Z
 ---
 
-# wall/wallk/L145_engine_sign_blindness/refutation
+# wall/wallk/L145_engine_sign_blindness/_refutation
 
 [[wall/wallk/L145_engine_sign_blindness/_index|..]]
 

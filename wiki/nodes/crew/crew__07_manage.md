@@ -37,6 +37,11 @@ effort: xhigh
 
 ## Manage
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the institutionalized operator: children census and steering, every
 iteration, whether or not the plan mentions children -- an unmanaged subtree
 spends blind. Every check in this step is made by reading the artifacts on disk
@@ -63,6 +68,12 @@ is a stall, not a finish. Then steer:
   new output across a full iteration WITH no step in flight -- judge from the
   recorded step rows and dispatch times, never from silence alone. The
   `fractal` skill documents kill mechanics.
+- **Durations are a trajectory tell -- read them like spend.** Time should
+  track the pose's worth: recorded attack-turn durations clustering short
+  against a genuinely open target mean under-altitude poses or pre-shrunk
+  swings -- investigate the poses, never mandate minutes -- while long turns
+  on bounded chores are padding (the clean-win discipline). The fix is always
+  the pose, not the clock.
 - **Early-terminate OR-routes on first success.** OR-route siblings race one
   problem: the first route to land wins, and the losers wind down now, not at
   their caps -- a losing route still running after the winner landed is pure
@@ -76,7 +87,11 @@ is a stall, not a finish. Then steer:
 REVIEW steers the problem every iteration; this census executes that steer on
 the subtree -- a child drifted off its posed sub-problem, an aim overtaken by
 what this iteration verified and filed. Re-aim children against what REVIEW
-settled before spawning anything new.
+settled before spawning anything new. Steer from the swing: each re-aim,
+spawn charge, and kill call cites the finding that motivates it -- this
+iteration's attack product or REVIEW's verdicts -- per the altitude law of
+`wiki/nodes/steps.md`; a steer that cites neither is designed from memory,
+the blindness the attack invariant exists to kill.
 
 **Spawn per plan.** Spawn every child the plan prices -- the census above shows
 what is already running -- boldly within the budget envelope: a plan that named
@@ -141,7 +156,9 @@ plan or the exit code. For each child spawned this iteration:
    explicit `agent:` and `model:` frontmatter -- open the files and look. On
    crew children the attack-chain triple reads exactly `codex`/`gpt-5.6-sol`
    (ATTACK), `claude`/`claude-opus-5` (CONVERGE), `claude`/`claude-fable-5`
-   (RESOLVE); any other reading is a defective seed.
+   (RESOLVE); any other reading is a defective seed. The child's compact seed
+   block byte-compares equal to the parent's own block -- the definitive
+   fidelity check behind the three greps.
 2. Codex wiring, on codex-backed children only (any child whose steps pin
    `agent: codex` -- crew children's ATTACK, and the scout's EXPERIMENT; verify,
    kernel, and compute children have no codex surface and skip this check): the
@@ -157,6 +174,12 @@ plan or the exit code. For each child spawned this iteration:
 4. The cap and timeout are recorded on disk: the child's `fractal node list` row
    shows its cap, and its fractal config carries the step timeout -- read them
    there; recalling the init command you just ran is not a check.
+5. Door-before-pricing, on any child commissioned on a named approach: the
+   approach's door directory exists in `math/` with `status: open` and a
+   stated bar in its `_index.md` BEFORE `node start` -- per
+   `wiki/anatomy.md`'s door law, the pricer files the door in the same
+   motion as the funding decision; a funded child with no door on disk is a
+   commissioning defect.
 
 A child that fails a check is re-seeded or killed and re-spawned now, before it
 spends an iteration producing void. For running children, spot-check the

@@ -17,7 +17,13 @@ updated: 2026-07-23T21:54:06Z
 
 [[wall/wallk/L284_diagonal_exact_mu/_index|..]]
 
-[[wall/wallk/L284_diagonal_exact_mu/evidence/main.py|main.py]]: ...
+[[wall/wallk/L284_diagonal_exact_mu/evidence/main.py|main.py]]: Exact-integer
+checks: complete cell enumeration pinning the c = -1 diagonal to the all-ones
+word with mu_-(r, r) = 3^r - 2^r for r <= 10, the telescope to r = 200,
+forced-v_0 uniqueness over every realized word (r <= 5, E <= 12, both signs),
+the empty c = +1 diagonal with the exact entry-parity face, the ladder-rung
+identities to r = 400, and the off-diagonal sign-split exhibit at (2, 10).
+~0.1 s quick, ~0.5 s full.
 
 ***
 

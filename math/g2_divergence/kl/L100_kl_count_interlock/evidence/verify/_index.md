@@ -19,7 +19,17 @@ updated: 2026-07-24T02:10:00Z
 
 [[g2_divergence/kl/L100_kl_count_interlock/evidence/_index|..]]
 
-[[g2_divergence/kl/L100_kl_count_interlock/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/kl/L100_kl_count_interlock/evidence/verify/main.py|main.py]]: Attacks
+the schema's universal quantifiers with fresh implementations of
+all three maps: the S_W floor swept at every unit-label root
+u <= 400 and every integer x in [u, 10^5] by direct count rather
+than the certificate forms; Theorem' floor-tested on BFS-built
+backward trees of genuine T and T_minus at every unit root
+u <= 200, all three T_minus attractors included, with a
+forward-scan cross-check of the backward law; and the subsumption
+identity re-proved exactly, with the G-track certificate pushed to
+m = 10^5, ten times the primary range. The quick gate trims sweep
+ranges while keeping every check class.
 
 ***
 

@@ -17,7 +17,13 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L105_odd_step_size_law/_index|..]]
 
-[[g2_divergence/b1/L105_odd_step_size_law/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L105_odd_step_size_law/evidence/main.py|main.py]]: Exact
+checks of SL(eps): the part-(i) branch-node census with the ray faces, the
+cleared chain identity with the Cap-1 and integer-W Cap-2 faces over every
+backward chain in the historical box (2478 chains, exactly 85 real-W
+violations, zero integer-W), the (17, 11) witness and its failure boundary W*,
+the eps = 1/2 packaging, the window 2^E v_0 > 3^r, and the flipped-face 3n - 1
+and 5n + 1 cousin controls. Integer/Fraction arithmetic; ~0.2 s.
 
 [[g2_divergence/b1/L105_odd_step_size_law/evidence/verify/_index|verify/]]:
 Second-route check for L105 from the fresh-context adversarial round: the

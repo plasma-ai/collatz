@@ -18,7 +18,15 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/div/L327_occupancy_criterion_capacity/_index|..]]
 
-[[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~0.2 s):
+exhaustive per-block capacity counts (coprime-3 odds within
+2^j/3 +/- 2 for j <= 20), occupancy within capacity on the four
+reference orbits with the mod-3 strengthening, the criterion-(a)
+bracket split at j0 = 4, enemy-profile arithmetic (the harmonic-rate
+profile ceil(2^j/j) and the sparse power-of-2 profile both within
+capacity with non-summable partial sums), and the localization
+density floor for every residue class with q <= 24.
 
 [[g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/_index|verify/]]:
 Second-route check for L327 from the fresh-context adversarial round: capacity

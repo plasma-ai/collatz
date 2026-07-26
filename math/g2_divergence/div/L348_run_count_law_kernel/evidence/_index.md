@@ -19,7 +19,13 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L348_run_count_law_kernel/_index|..]]
 
-[[g2_divergence/div/L348_run_count_law_kernel/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L348_run_count_law_kernel/evidence/main.py|main.py]]:
+Exhaustive exact-integer verification of the letter dichotomy and step zones on
+every window to P = 1000, the word machinery (Lemma T pinning, balance, cover
+counts, interval realizers, complexity p_W(m) <= m + 1), the run-count law and
+exactly-linear cap brute-forced on every window to P = 2000, the dyadic
+threshold table j = 2..64, the supersession scope grid, and the recorded
+51-dwell kernel witness at the 2^134 scale. `--quick` ~0.15 s, full ~0.7 s.
 
 [[g2_divergence/div/L348_run_count_law_kernel/evidence/verify/_index|verify/]]:
 Second-route check for L348 from the fresh-context adversarial round: full brute

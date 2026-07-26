@@ -16,7 +16,12 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/c1/L13_ancestry_graph_structure/_index|..]]
 
-[[g2_divergence/c1/L13_ancestry_graph_structure/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L13_ancestry_graph_structure/evidence/main.py|main.py]]:
+Exact-integer checks: the 3-cycle 1 -> 4 -> 2 with 8 as the unique non-cycle
+entry, ray equality above multiples of 3 by backward BFS with the exact
+floor(log2(x/m)) + 1 ancestor count, the orbit of 3 verbatim, and the 3n - 1
+cousin block: ray equality holds verbatim while the cycle facts break (periods
+2, 5, 18). ~0.1 s quick, ~2 s full.
 
 ***
 

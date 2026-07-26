@@ -19,7 +19,17 @@ updated: 2026-07-24T04:45:00Z
 
 [[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/_index|..]]
 
-[[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/main.py|main.py]]:
+broad in-vivo sweep over ~5000 odd-seed orbits verifying the
+run-count law and the sharp cross-orbit pin at exact modulus
+2^{E(word)} -- stronger than the E_min form the evidence tests --
+plus the seam letter dichotomy checked exactly at j up to 400 where
+the primary is exhaustive only to j = 12. Lemma T is exercised
+constructively at N = 25 by bit-lift reconstruction on 300
+deterministic parity vectors, and the fence (f) greedy
+realizer-interval induction is run with exact rational endpoints for
+300 letters at j = 12 and j = 20; `--quick` trims leg A's seed
+range 10000 -> 2000.
 
 ***
 

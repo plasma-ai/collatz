@@ -16,7 +16,14 @@ updated: 2026-07-23T20:12:25Z
 
 [[g1_tower/L378_consecutive_germ_empty/_index|..]]
 
-[[g1_tower/L378_consecutive_germ_empty/evidence/main.py|main.py]]: ...
+[[g1_tower/L378_consecutive_germ_empty/evidence/main.py|main.py]]: Exact
+integer/rational verifier: the depth readings, descent adjacency and corridor
+opening, the small basin, the Diophantine kill lanes and cycle-balance integer
+forms, the zero law exhaustively (every deep start below 2^24 full / 2^18
+quick walked to its next deep point -- zero germ returns), the F_w fixed-point
+scan, the pair identity and germ-return drift on a deterministic battery, the
+1/(57 q) fence for all q <= 20000, and the fenced-quantum constants. ~1.5 s
+quick, ~7 s full.
 
 ***
 

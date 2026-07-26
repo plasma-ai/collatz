@@ -19,7 +19,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/cyc/L237_exact_firing_map/evidence/_index|..]]
 
-[[g2_divergence/cyc/L237_exact_firing_map/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/cyc/L237_exact_firing_map/evidence/verify/main.py|main.py]]: Recomputes
+the entire 50-row firing table from its own Mercator log series,
+own continued-fraction engine, and own direct mechanism (disjoint
+from the primary's atanh route), with a both-sides DirectFire
+battery at every row. It extends to the untested m = 141..160,
+verifies the plateau increment law in its exact integer form, pins
+the fire sets at X_0 and X*, and brackets X_fire(92) in
+(2^69, 2^70).
 
 ***
 

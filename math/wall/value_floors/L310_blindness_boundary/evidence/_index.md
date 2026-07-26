@@ -18,7 +18,13 @@ updated: 2026-07-23T23:19:05Z
 
 [[wall/value_floors/L310_blindness_boundary/_index|..]]
 
-[[wall/value_floors/L310_blindness_boundary/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L310_blindness_boundary/evidence/main.py|main.py]]:
+Exact-integer legs A-G: the convergent battery with coast anchors, the in-vivo
+cone-data collapse Q = 2g, the exact window localization w(M) = ceil(3M/2) - 1
+with the exhaustive both-boolean census over all 66,297 capped depth words at M
+<= 3, the value-exact cap-2 form on all 1,705 run-capped length-12 words with
+run-cap necessity, in-vivo localization at every 41-fenced battery index, and
+class-C structural constancy. `--quick` ~0.5 s, full ~1 s.
 
 ***
 

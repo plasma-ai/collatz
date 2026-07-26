@@ -1,17 +1,14 @@
 ---
 name: wall/wallb/d2_d3/L201_threshold_table
 desc: |
-  TIER 1 — independent fresh-context verification by the isolated
-  vehicle stress.root.wallb_verify2 at the frozen pin c4f6327;
-  refutation failed and the whole-statement contract was met.
-  L201 (door-3 anchor-family threshold table): every
-  polynomial-in-log rate delta(x) = c/t(x)^p still contradicts
-  MARF schedule-validity on the anchor (CLIMB) family alone, with
-  shallow committed witnesses; the exact survival boundary of the
-  anchor face is the correction scale Theta(1/x) — a necessary
-  ceiling with an achievable witness, not a sufficient class. The
-  budget scissors: p <= 1 forces yet dies by the same cone;
-  anchor-surviving Theta(1/x) forces nothing. Map: T, q = 3.
+  TIER 1 — independent fresh-context verification; refutation
+  failed and the whole-statement contract was met. L201 (door-3
+  anchor-family threshold table): every polynomial-in-log rate
+  delta(x) = c/t(x)^p still contradicts MARF schedule-validity on
+  the anchor (CLIMB) family alone; the exact survival boundary of
+  the anchor face is the correction scale Theta(1/x) — a necessary
+  ceiling with an achievable witness, not a sufficient class.
+  Map: T, q = 3.
 tags: []
 sources: []
 id: L201

@@ -19,7 +19,17 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/b1/L161_true_pessimal_exponent/evidence/_index|..]]
 
-[[g2_divergence/b1/L161_true_pessimal_exponent/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L161_true_pessimal_exponent/evidence/verify/main.py|main.py]]:
+re-proves the six mass certificates (the four f_min certificates
+plus the two canonical endpoints) with an independent bracket engine
+(float-proposed, exactly-verified dyadic brackets, no decimal
+module) and lifts the refutation's gap identity to an exact
+coefficient identity in Q[z] where the primary checks it pointwise.
+Also sweeps the placement sandwich exhaustively over all 3^9
+placements of the first nine triples -- one deeper than the
+evidence's 3^8 -- pins theta*_min to width 2^-13 inside the claimed
+sub-inventory bracket, and reconfirms the strict ordering of the two
+crossings from independent pins.
 
 ***
 

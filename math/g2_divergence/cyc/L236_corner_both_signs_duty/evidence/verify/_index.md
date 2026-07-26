@@ -18,7 +18,15 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/_index|..]]
 
-[[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/main.py|main.py]]:
+six-leg exact-Fractions harness with its own log series (Mercator
+ln 2 and ln(3/2), not the primary's atanh route), own continued
+fraction, and own enumeration: re-derives the corner constants and
+the eps43/Lambda brackets, re-counts the (5, 8) toy battery with the
+count pinned at exactly 191, scans all structured candidates below
+q_43 (convergents, semiconvergents, multiples) certifying the upward
+distance exceeds eps43, and adds the off-corner negative controls
+plus twin mirror cells. Exit 0 iff all pass.
 
 ***
 

@@ -18,7 +18,15 @@ updated: 2026-07-24T04:41:35Z
 
 [[g2_divergence/div/L271_taut_crash_absorption/_index|..]]
 
-[[g2_divergence/div/L271_taut_crash_absorption/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L271_taut_crash_absorption/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.1 s --quick, ~0.4 s full): the crash
+tables at every D <= 60 both signs (exhaustive over two full periods for
+D <= 14), the c = -1 twin falsification with V_- = 3 certified and
+maximal, a fresh inductive-descent grounding of the basin to 10^6, both
+sweep-peak fingerprints recomputed from scratch in big-int arithmetic,
+the three slack-floor form equivalences with Corollary C's exact D = 2
+margin, the Corollary B cycle controls, and the row-form one-liner
+certificates. Does not re-run the 2^32/2^40 sweeps; no floats.
 
 [[g2_divergence/div/L271_taut_crash_absorption/evidence/verify/_index|verify/]]:
 Second-route check for L271 from the fresh-context adversarial round, five legs:

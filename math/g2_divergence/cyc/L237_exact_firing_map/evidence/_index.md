@@ -17,7 +17,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/cyc/L237_exact_firing_map/_index|..]]
 
-[[g2_divergence/cyc/L237_exact_firing_map/evidence/main.py|main.py]]: ...
+[[g2_divergence/cyc/L237_exact_firing_map/evidence/main.py|main.py]]:
+Exact verifier (int/Fraction decides everything, exit 0 = green,
+~2.5 s full / ~0.25 s --quick): a fresh certified continued fraction
+of delta = log2 3 with the rung-coincidence and semiconvergent
+anchors, the closed-form X_fire table recomputed and pinned against
+all 50 rows, the both-sides battery (Fire true at X_fire, false at
+X_fire - 1) on an independent direct code path, the X_0 = 2^71 - 1
+endpoints with fire set exactly {91, 92}, and the X* cascade fire set
+{91..97} with exact stop and first-rung ratios.
 
 [[g2_divergence/cyc/L237_exact_firing_map/evidence/verify/_index|verify/]]:
 Second-route check for L237 from the fresh-context adversarial round (own log

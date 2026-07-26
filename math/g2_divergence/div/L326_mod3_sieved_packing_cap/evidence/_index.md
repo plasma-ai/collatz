@@ -18,7 +18,13 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|..]]
 
-[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/main.py|main.py]]:
+Exact-integer/Fraction verification of the scale closed forms, the e-bracket
+certification inventory (upper and lower), the global ninth-power cap on the
+extremal packing checked against the certified LOWER e-bracket, the peak-law
+count bound, the extremal minima with the 1687/1000 dividend cap, the sieved
+window form, and the in-vivo climb prefix of 26623. `--quick` ~0.2 s, full ~1 s
+(the 10^5-term scale sweep).
 
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify/]]: Second-route check for L326 from the fresh-context adversarial
 round: fresh greedy recomputation of every extremal packing

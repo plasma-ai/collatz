@@ -17,7 +17,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|..]]
 
-[[wall/smooth_flow/L171_connection_cocycle_nonconstant/evidence/main.py|main.py]]: ...
+[[wall/smooth_flow/L171_connection_cocycle_nonconstant/evidence/main.py|main.py]]: Certified
+interval-arithmetic verifier (exit 0 = green; ~20 s quick, ~80 s
+full at raised precision): the exact identity f_C = T on the
+integers, the preconditions (inf f_C' >= 0.303, the three-zone
+f_C > id certificate), the end-segment tail constants, the Koenigs
+clock enclosures at the three dyadic pins with verified
+interval-Newton pullbacks and functional-equation smokes, and the
+frozen osc-floor / dip-chain / both-signs constants re-proven by
+exact Fraction comparison of enclosure endpoints.
 
 ***
 

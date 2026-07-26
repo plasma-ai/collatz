@@ -17,7 +17,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/c1/L56_anchored_ray_family/evidence/_index|..]]
 
-[[g2_divergence/c1/L56_anchored_ray_family/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L56_anchored_ray_family/evidence/verify/main.py|main.py]]:
+re-implemented from the statement alone: a depth oracle by raw
+step-by-step forward simulation (no oddpart/chain shortcut) is
+matched set-exactly against BFS from the trunk anchors at depths
+1..5 up to 20001, one depth beyond the filed evidence. Closed forms
+are probed exactly at the anchor boundaries u_j -+ 1 for j <= 30,
+the leaf recursion is pushed to F_4, word bounds get a tightness
+control, and a mirror-anchor BFS confirms every member reaches 1
+under Cm with 5 absent from every mirror level.
 
 ***
 

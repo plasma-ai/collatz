@@ -16,7 +16,16 @@ updated: 2026-07-24T07:22:13Z
 
 [[wall/wallb/value_law/L253_margin_collatz_comparison/_index|..]]
 
-[[wall/wallb/value_law/L253_margin_collatz_comparison/evidence/main.py|main.py]]: ...
+[[wall/wallb/value_law/L253_margin_collatz_comparison/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.1 s --quick, ~0.2 s full):
+the loop-iff census for odd q <= 33 both signs (admitting sets with the
+composite member 15), the append law rho' = q rho + 2^E walked on every
+realized chain at the admitting pairs with the q = 5 repair witness
+(rho' = 69, not 67), the margin fixed point s = c with the Collatz-step
+form exactly at q = 3, the corner family t = 1..12 with the pairing
+identities and the 81 = 3^4 gap, the last-letter shift invariance sweep
+with the prefix-supported word polynomial, and the ladder census
+reproducing equality on 21/41 (c = -1) and 9/34 (c = +1) pairs.
 
 [[wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify/_index|verify/]]:
 Second-route checks for L253 from the wall steward's adversarial adjudication:

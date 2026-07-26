@@ -15,7 +15,11 @@ updated: 2026-07-26T15:41:46Z
 
 [[wall/wallb/d2_d3/L246_chain_ledger/_index|..]]
 
-[[wall/wallb/d2_d3/L246_chain_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L246_chain_ledger/evidence/main.py|main.py]]: Exact
+hop-chain verification: the L3 enclosure, shallow-boundary pinning, the
+telescoping identity, shallow cancellation, and the ledger law on
+backward-built forward-verified chains, the corollary (i) ceiling descent
+to r = 16, and forward cross-validation.
 
 [[wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/_index|verify/]]:
 Candidate independent verification code: forward-affine chain-ledger

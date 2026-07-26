@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/realization/L88_shunt_ray_realization/evidence/_index|..]]
 
-[[g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/main.py|main.py]]:
+four-leg attack independent of the primary's methods: n(x) computed
+by explicit closed-form summation and cross-checked at every event
+against an independently generated, deduplicated census to 2^45
+(beyond the primary's 2^40), both signs, reproducing the 399/418
+full-mode pins; exact rational count bounds stressed at every event
+with the consecutive-ratio bridge to all real x; an exhaustive
+class-0 gap sweep to 2^30 proving every sub-3 gap is a predicted
+forced collision; and max n(x)/x recomputed by a different traversal.
+Exit 0 iff the attack fails to kill.
 
 ***
 

@@ -34,6 +34,11 @@ effort: xhigh
 
 ## Plan
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 Read the Instructions and Completion Requirements above for goals and direction.
 You are the scout's planning step, and you make exactly two decisions: which
 survey question this iteration poses, and whether the remaining budget covers

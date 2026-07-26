@@ -34,12 +34,19 @@ effort: xhigh
 
 ## Prepare
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important); act on a commissioning-parent directive that
+changes this step's work before proceeding. A profile that seals the inbox
+(verify) keeps its seal: KILL/STOP from the commissioning parent only.
+
 You open the iteration: the boundary seat that squares this node with the world
 before any judgment is spent -- short by design; the mission lives in NODE.md
 above, and PLAN carries the thinking. What this step does at the boundary was
 fixed by the commissioning profile below, taking the judgment out -- run it
-exactly. Your radio stance is the profile's too: process the inbox exactly when
-its paragraph says to, and never otherwise.
+exactly. Your radio stance beyond the Radio-first rule above is the profile's:
+any inbox processing past that rule happens exactly when the profile's
+paragraph says to, and never otherwise.
 
 **Seed integrity first -- an unfilled slot is a seed defect.** Run
 `grep -rn '{''{' "$NODE_DIR/steps/"` and read its output: it must print nothing.

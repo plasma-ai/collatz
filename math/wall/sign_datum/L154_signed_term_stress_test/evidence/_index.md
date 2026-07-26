@@ -20,7 +20,13 @@ updated: 2026-07-24T04:07:19Z
 
 [[wall/sign_datum/L154_signed_term_stress_test/_index|..]]
 
-[[wall/sign_datum/L154_signed_term_stress_test/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L154_signed_term_stress_test/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~1 s, full ~9 s, 32 checks): the signed-term
+covariance and the k = 2 numerator, the cycle inventory with closure law and
+margin identity (full: |x_0| <= 200000 both signs), the congruence-leg
+dichotomy with its separators and p = 7, the integrality-floor crossover at K =
+53/54 with the closed dominance chain and vacuity grid, floor-tracking on the
+pinned 42 MITM windows, and the calibration brackets.
 
 [[wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|verify/]]: Independent second verification route for L154: the campaign's
 loud-cap cycle enumerator -- both eps and both signs to

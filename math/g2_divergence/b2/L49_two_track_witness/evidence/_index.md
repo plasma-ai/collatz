@@ -18,7 +18,14 @@ updated: 2026-07-24T00:56:00Z
 
 [[g2_divergence/b2/L49_two_track_witness/_index|..]]
 
-[[g2_divergence/b2/L49_two_track_witness/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L49_two_track_witness/evidence/main.py|main.py]]: Exact
+integer/rational verifier (no floats; ~0.1 s quick, ~1 s full): the relabeling
+maps g, h, phi_G, phi_F with their displacement bounds, track invariance and
+both cycles for all three witness systems, the itinerary-equals-parity-word
+identity, Lemma T's parity-word bijection mod 2^k, Ax2 in integer form, the
+exhaustive Ax3 word counts within budget, Ax-P, the bad-set counts, and the
+logarithmic-density certificate (e^8 >= 2000 in integers, H_2000 >= 8 in
+exact rationals). Default adds m = 7 and the N = 10^4 sweeps over `--quick`.
 
 [[g2_divergence/b2/L49_two_track_witness/evidence/verify/_index|verify/]]:
 Second-route check for L49, preserved from the fresh-context adversarial

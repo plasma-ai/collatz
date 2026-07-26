@@ -19,7 +19,14 @@ updated: 2026-07-23T20:34:23Z
 
 [[wall/foundations/L44_obstruction_stratification/_index|..]]
 
-[[wall/foundations/L44_obstruction_stratification/evidence/main.py|main.py]]: ...
+[[wall/foundations/L44_obstruction_stratification/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~1 s): the affine-pass and orbit
+identities exact over golden-mean words, the sign dichotomy and germ closure
+exhaustively to length 18, the binom(2m, m) block stratum with its exponential
+bound to m = 300, the exact Beatty-floor Sturmian prefix with the all-window
+|D| < 1 sweep and the v = 1 frequency bracket at log2(4/3), the alphabet-box
+boundaries, the crash witness (100)^inf, cylinder tightness mod 2^(E+1), and
+the congruence-lifted shadow integer verified inside the exact envelopes.
 
 ***
 

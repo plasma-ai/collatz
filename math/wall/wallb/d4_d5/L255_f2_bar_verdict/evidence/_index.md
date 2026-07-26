@@ -16,7 +16,14 @@ updated: 2026-07-24T03:46:36Z
 
 [[wall/wallb/d4_d5/L255_f2_bar_verdict/_index|..]]
 
-[[wall/wallb/d4_d5/L255_f2_bar_verdict/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L255_f2_bar_verdict/evidence/main.py|main.py]]: 18
+exact-integer checks: the 1256-chain backward enumeration against L252's frozen
+per-cell counts, F2-C sign confinement, F2-R mu conjugacy at tuple level, both
+F2-D recovery forms on the 4896-segment battery plus the INTO-a form, the
+no-double-realization corollary, F2-S forced first letters, the M0-SPLIT
+valuation absorption, the f2-a..f2-f verdict channels with their exhibits and
+the 678/1026/1974 attainment census, and the mechanical evaluator gate on 144
+windows. ~1.5 s; `--quick` == full.
 
 ***
 

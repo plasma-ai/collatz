@@ -16,7 +16,15 @@ updated: 2026-07-23T16:45:04Z
 
 [[models_computation/L47_survival_sturmian_cocycle/_index|..]]
 
-[[models_computation/L47_survival_sturmian_cocycle/evidence/main.py|main.py]]: ...
+[[models_computation/L47_survival_sturmian_cocycle/evidence/main.py|main.py]]:
+Five-leg exact-integer verifier (deterministic, exit 0 = green,
+~0.8 s full / ~0.1 s --quick): the two-sided nu certificate for
+m in {3, 5} to level 40, the two-matrix cocycle with every per-level
+statement-(iv) identity, an independent ones-count DP that must
+reproduce the full vectors, the semantic class sweep of all residue
+classes mod 2^KSEM under the actual maps for all four rigs, and two
+mutation legs (swapped matrix, index-shifted nu) both required to be
+detected.
 
 ***
 

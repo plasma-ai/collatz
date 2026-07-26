@@ -19,7 +19,14 @@ updated: 2026-07-23T21:22:19Z
 
 [[wall/chains/L234_wall_datum_point/_index|..]]
 
-[[wall/chains/L234_wall_datum_point/evidence/main.py|main.py]]: ...
+[[wall/chains/L234_wall_datum_point/evidence/main.py|main.py]]: Exact checks
+of the family M_{q,c} against the point p_{q,c} = -c/q at 2-adic precision
+2^200: the coordinate identity v_2(x - p) = v_2(qx + c) on odd-x grids, the
+sigma-ray closed form and rate, pole separation with the forced letter flip,
+the K1-K4 truth tables (anchoring, port depth zero, blind reconstruction), the
+ord_{2^j}(3) calibration, the twin involution, the tower identity along
+forward segments (q in {3, 5, 9}, both signs), and the closed-chain
+specialization on the three small cycles. ~1 s quick, ~8 s full.
 
 ***
 

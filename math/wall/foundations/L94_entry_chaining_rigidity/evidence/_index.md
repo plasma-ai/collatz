@@ -18,7 +18,12 @@ updated: 2026-07-23T20:38:13Z
 
 [[wall/foundations/L94_entry_chaining_rigidity/_index|..]]
 
-[[wall/foundations/L94_entry_chaining_rigidity/evidence/main.py|main.py]]: ...
+[[wall/foundations/L94_entry_chaining_rigidity/evidence/main.py|main.py]]:
+Exact verification of the chaining ledger and sharp horizon, the
+two-germ decomposition, forbidden-region emptiness, the same-cycle
+clause, the exhaustive period <= 9 height table, the 27-orbit tie
+anchor, the corrected run trichotomy on real orbits, and the 5x+1
+falsifier control.
 
 ***
 

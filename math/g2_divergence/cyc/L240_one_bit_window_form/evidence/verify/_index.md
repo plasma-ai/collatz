@@ -19,7 +19,15 @@ updated: 2026-07-24T04:46:29Z
 
 [[g2_divergence/cyc/L240_one_bit_window_form/evidence/_index|..]]
 
-[[g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/main.py|main.py]]:
+three-leg exact-Fraction harness whose series path is the classic
+atanh route the primary deliberately avoids: re-certifies every
+load-bearing constant including digit-for-digit verification of the
+106-digit product and 111-digit Lambda display prefixes against its
+own enclosure; tests the QUANTIFIED window-framed trichotomy schema
+at toy cell (8,5) by exhaustive enumeration, with real j = +1 and
+j = -1 witnesses each killed at the next letter; and re-walks the
+inherited twin gate with its own walker. Exit 0 iff all pass.
 
 ***
 

@@ -19,6 +19,7 @@ def write_claim(
     *,
     statement: str = 'Every positive integer reaches 1 under the charter map.',
     status: str = 'open',
+    standing: Optional[str] = None,
     tier: Optional[int] = None,
     lean: Optional[str] = None,
     depends_on: Optional[list[str]] = None,
@@ -37,6 +38,8 @@ def write_claim(
     lines = ['---', f'id: L{claim_id}', 'statement: |']
     lines.extend(f'  {part}' for part in statement.split('\n'))
     lines.append(f'status: {status}')
+    if standing is not None:
+        lines.append(f'standing: {standing}')
     if tier is not None:
         lines.append(f'tier: {tier}')
     if lean is not None:

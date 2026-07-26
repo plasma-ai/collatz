@@ -18,7 +18,14 @@ updated: 2026-07-24T06:56:22Z
 
 [[g2_divergence/gf/L174_hankel_first_order_cap/_index|..]]
 
-[[g2_divergence/gf/L174_hankel_first_order_cap/evidence/main.py|main.py]]: ...
+[[g2_divergence/gf/L174_hankel_first_order_cap/evidence/main.py|main.py]]:
+Runner (exit 0 = green, ~1 s) that executes the `util/probe.py` battery
+and requires its ALL-PASS banner: Kronecker rank collapse on periodic
+controls of all three maps, bounded v_2 against the quadratic H1
+requirement on the K1 control and the 27-transient, F_2 parity-word
+coranks <= 3, the climb-window rank-<= 2 vanishing, and the
+sparsification-op mechanics -- all determinants exact integers by
+fraction-free Bareiss.
 
 ***
 

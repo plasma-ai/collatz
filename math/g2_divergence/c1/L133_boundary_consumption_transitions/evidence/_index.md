@@ -19,7 +19,16 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/c1/L133_boundary_consumption_transitions/_index|..]]
 
-[[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.1 s --quick, ~10 s full): the
+affine pullback identities exhaustively on the census domain, the
+determination theorem exercised constructively (every node's child
+multiset reconstructed from sigma_1 alone, zero sigma_1 collisions keyed
+jointly across ranges), and the coarsening census re-run fresh -- 36/36
+design-state failure with the recorded witness pairs, exactly 10
+straggler states of 1251, the 257/288 control, depth persistence b <= 5
+with the (5, 7, 0) signature nuance, and zero class-coordinate diffs.
+Full mode enumerates all 1,167,024 nodes of the recorded domain.
 
 [[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/verify/_index|verify/]]:
 Second-route check for L133, preserved from the fresh-context adversarial

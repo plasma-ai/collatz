@@ -20,7 +20,16 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L347_automatic_certificate_kills/_index|..]]
 
-[[models_computation/L347_automatic_certificate_kills/evidence/main.py|main.py]]: ...
+[[models_computation/L347_automatic_certificate_kills/evidence/main.py|main.py]]:
+Re-derives the valid chain family of the offsets {1, ..., 79} at depth 25 with
+its exact block form, then exhausts all 4,251,528 complete 3-state machines
+against the family obligations -- zero survivors at every window exponent in
+[38, 44), the m = 33 control leaving exactly 40 -- plus the Lemma C collapse
+identity checked forward, backward, and under mutation against raw orbits, the
+Theorem P pumping bookkeeping, the 2-state control, and the pinned K4 asset
+provenance (the twelve SAT window verdicts are consumed, not re-run). Exact
+integer arithmetic in every verdict path; runtime as measured on the claim
+page.
 
 ***
 

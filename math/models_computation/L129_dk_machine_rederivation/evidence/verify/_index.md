@@ -19,9 +19,23 @@ updated: 2026-07-23T22:35:47Z
 
 [[models_computation/L129_dk_machine_rederivation/evidence/_index|..]]
 
-[[models_computation/L129_dk_machine_rederivation/evidence/verify/l129_dfa.py|l129_dfa.py]]: ...
+[[models_computation/L129_dk_machine_rederivation/evidence/verify/l129_dfa.py|l129_dfa.py]]:
+a THIRD minimal-DFA construction, written from the statement text
+alone before its proof or evidence was read and structurally
+different from both constructions the page commits: the per-class
+trichotomy folds to a two-integer tail descriptor
+A_s = [0, P] cup [T, inf), descriptors drive a closed Moore-minimized
+tail system, the acyclic prefix layers cons bottom-up, and a final
+cross-system Moore pass catches prefix-versus-tail merges.
 
-[[models_computation/L129_dk_machine_rederivation/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L129_dk_machine_rederivation/evidence/verify/run.py|run.py]]:
+the gate wrapper: runs the frozen checker in a scratch cwd and gates
+on its printed output, which the frozen script never gates itself --
+all nine even-k DP diffs MATCH at (3, +1), the (3, -1) and (5, +1)
+minimal-size tables equal the statement's rows exactly, the
+trichotomy leg reproduces the first-witness piece, and the sabotaged
+build differs on a positive number of inputs; exit 0 = green
+(~5 s).
 
 ***
 

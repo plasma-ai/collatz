@@ -8,7 +8,7 @@ import pathlib
 import pytest
 
 from tools.core.ledger import write_ledger
-from tools.core.reflint import lint_references
+from tools.core.reflint import _lint_ladder, lint_references
 
 from .._helpers import write_claim, write_page
 
@@ -19,6 +19,10 @@ __all__ = [
     'test_dangling_wikilinks_are_findings',
     'test_wikilink_code_and_placeholder_targets_never_count',
     'test_generated_ledger_must_regenerate_to_an_empty_diff',
+    'test_ladder_entry_status_must_match_its_rung',
+    'test_duplicate_ladder_slugs_across_rungs_are_findings',
+    'test_nested_ladders_under_lead_and_route_entries_are_findings',
+    'test_live_corpus_ladder_lints_clean',
     'test_lean_manifest_and_tier_two_claims_name_each_other',
     'test_manifest_kernel_dependencies_must_be_disclosed',
     'test_manifest_surface_joins_coherently_with_claim_status',
@@ -46,6 +50,22 @@ def repo(tmp_path: pathlib.Path) -> pathlib.Path:
     # generate the current ledger
     write_ledger(tmp_path / 'math')
     return tmp_path
+
+
+def write_entry(
+    parent: pathlib.Path,
+    rung: str,
+    slug: str,
+    status: str | None,
+) -> pathlib.Path:
+    """Write one ladder entry's ``_index.md`` on ``parent``'s ``rung`` folder."""
+    # render the frontmatter (the status key omitted when None)
+    lines = ['---', f'name: {slug}', 'tags: []', 'sources: []']
+    if status is not None:
+        lines.append(f'status: {status}')
+    lines.extend(['---', '', f'# {slug}'])
+    # write the entry index
+    return write_page(parent / rung / slug / '_index.md', *lines)
 
 
 def test_clean_repository_lints_clean_with_a_lean_note(repo: pathlib.Path) -> None:
@@ -185,6 +205,103 @@ def test_generated_ledger_must_regenerate_to_an_empty_diff(
         "math/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
         for issue in report.issues
     ), report.issues
+
+
+@pytest.mark.parametrize(
+    ('rung', 'status', 'issue'),
+    [
+        # lead and route entries carry exactly open or dead
+        ('leads', 'open', None),
+        ('leads', 'dead', None),
+        ('leads', 'dormant', "invalid status 'dormant' (expected open | dead)"),
+        ('routes', 'open', None),
+        ('routes', 'walled', "invalid status 'walled' (expected open | dead)"),
+        # door entries carry exactly open, walled, or dormant
+        ('doors', 'open', None),
+        ('doors', 'walled', None),
+        ('doors', 'dormant', None),
+        ('doors', 'dead', "invalid status 'dead' (expected open | walled | dormant)"),
+        # every entry carries the status key at all
+        ('leads', None, 'missing status (expected open | dead)'),
+        ('doors', None, 'missing status (expected open | walled | dormant)'),
+    ],
+)
+def test_ladder_entry_status_must_match_its_rung(
+    repo: pathlib.Path,
+    rung: str,
+    status: str | None,
+    issue: str | None,
+) -> None:
+    """Test that ladder entries carry their rung's exact status vocabulary."""
+    # file one entry on the rung under the claim
+    claim = repo / 'math' / 'wall' / 'L1_first'
+    write_entry(claim, rung, 'idea', status)
+    # legal statuses lint clean; illegal or missing ones name the entry
+    report = lint_references(repo)
+    if issue is None:
+        assert report.clean is True, report.issues
+    else:
+        where = f'math/wall/L1_first/{rung}/idea/_index.md:1'
+        assert report.issues == (f'{where}: {issue}',)
+
+
+def test_duplicate_ladder_slugs_across_rungs_are_findings(
+    repo: pathlib.Path,
+) -> None:
+    """Test that one slug on two rungs of one ladder is a finding."""
+    # the same slug on two rungs of one claim, and once on a second claim
+    claim = repo / 'math' / 'wall' / 'L1_first'
+    write_entry(claim, 'leads', 'shared_idea', 'open')
+    write_entry(claim, 'routes', 'shared_idea', 'open')
+    write_entry(claim, 'doors', 'lone_idea', 'dormant')
+    other = write_claim(repo / 'math', 'wall', 2, 'second')
+    write_entry(other, 'doors', 'shared_idea', 'open')
+    write_ledger(repo / 'math')
+    # the collision is one finding on the later rung, naming the earlier;
+    # the same slug on another claim's ladder never counts
+    report = lint_references(repo)
+    assert report.issues == (
+        'math/wall/L1_first/routes/shared_idea/_index.md:1: duplicate ladder'
+        " slug 'shared_idea' (also under math/wall/L1_first/leads/)",
+    )
+
+
+def test_nested_ladders_under_lead_and_route_entries_are_findings(
+    repo: pathlib.Path,
+) -> None:
+    """Test that doors alone carry nested ladders; lead and route nests flag."""
+    # a door's own leads/ and routes/ are legal (the claim shape again),
+    # the rung folder's tool-owned card is exempt, and an entry's
+    # evidence/ subtree is never descended into
+    claim = repo / 'math' / 'wall' / 'L1_first'
+    write_entry(claim, 'doors', 'gap_door', 'open')
+    door = claim / 'doors' / 'gap_door'
+    write_entry(door, 'leads', 'door_lead', 'open')
+    write_entry(door, 'routes', 'door_route', 'dead')
+    write_page(claim / 'doors' / '_index.md', '---', 'name: doors', '---')
+    write_entry(door / 'evidence', 'leads', 'raw_decoy', 'bogus')
+    report = lint_references(repo)
+    assert report.clean is True, report.issues
+    # a routes/ folder nested under a lead entry is a finding
+    write_entry(claim, 'leads', 'seed_idea', 'open')
+    write_entry(claim / 'leads' / 'seed_idea', 'routes', 'sub_idea', 'open')
+    report = lint_references(repo)
+    assert report.issues == (
+        'math/wall/L1_first/leads/seed_idea/routes: nested routes/ inside a'
+        ' leads entry (lead and route entries never carry their own ladders)',
+    )
+
+
+def test_live_corpus_ladder_lints_clean() -> None:
+    """Test that the live corpus passes the ladder leg with zero findings."""
+    # locate the live repository above this suite (absent when the
+    # package is exercised outside the corpus checkout)
+    root = pathlib.Path(__file__).resolve().parents[3]
+    if not (root / 'math').is_dir():
+        pytest.skip('no live math corpus above the suite')
+    # the leg holds the corpus's 100%-clean ladder at zero findings
+    issues = _lint_ladder(root)
+    assert issues == [], issues
 
 
 def test_lean_manifest_and_tier_two_claims_name_each_other(

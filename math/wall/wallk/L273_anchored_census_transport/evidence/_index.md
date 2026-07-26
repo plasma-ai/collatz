@@ -19,7 +19,17 @@ updated: 2026-07-23T21:54:06Z
 
 [[wall/wallk/L273_anchored_census_transport/_index|..]]
 
-[[wall/wallk/L273_anchored_census_transport/evidence/main.py|main.py]]: ...
+[[wall/wallk/L273_anchored_census_transport/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.2 s --quick, ~0.8 s full):
+Fact W and the order values ord_{3^r}(2) = 2*3^(r-1) for r <= 12, the
+Lemma T shift battery with doctored controls, the transport bijection
+tau_r on complete min-rep boxes (equal counts 1, 6, 324, 157464 per
+sign; involution on classes), the Lemma N residue sweep mod 27, a
+corrupted-shift negative control, the sign-split slack profiles and
+rung-ledger exhibits recomputed from a fresh census, the coupled spine
+increment profiles, ladder-schema consistency below the frontier, and
+the exact subgroup fence with the (7, -1) emptiness and the q = 5
+equal-count probe.
 
 ***
 

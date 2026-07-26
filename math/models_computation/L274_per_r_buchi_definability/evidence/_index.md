@@ -18,7 +18,12 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L274_per_r_buchi_definability/_index|..]]
 
-[[models_computation/L274_per_r_buchi_definability/evidence/main.py|main.py]]: ...
+[[models_computation/L274_per_r_buchi_definability/evidence/main.py|main.py]]:
+Exact-integer verification of the Phi_r^c encoding against fresh
+backward realization on all 12390 (word, sign) pairs at r <= 4, the two
+load-bearing mutation controls, twin disjointness, the cycle-witness
+classification, and (full mode) from-scratch two-track deciders with the
+eight prepend-instance language equalities.
 
 ***
 

@@ -17,7 +17,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/c1/L153_offset_sum_telescope/evidence/_index|..]]
 
-[[g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/main.py|main.py]]:
+Clean-room from the filed statement: an a = 2 tail witness the
+evidence never pins (the +1 chain from 1 to the sterile endpoint 9,
+product exactly 3^8/2^13) exercises the a >= 2 class of dichotomy
+(b); its own depth-first enumeration over a larger seed population
+(length <= 5, m <= 10, both signs) checks the telescoping identity,
+the lattice dichotomy both directions, the closed-XOR-tail split,
+and (S2). A set-based cycle census on odd n <= 10^5, both signs, at
+5x the filed step budget, plus the sign-asymmetry value collision
+for 2 log2 3 - 3.
 
 ***
 

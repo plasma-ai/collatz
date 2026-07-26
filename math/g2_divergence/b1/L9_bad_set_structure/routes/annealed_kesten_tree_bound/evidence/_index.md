@@ -16,7 +16,13 @@ updated: 2026-07-26T09:40:56Z
 
 [[g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/_index|..]]
 
-[[g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/evidence/main.py|main.py]]:
+Obstruction-confirming probe (green = the annealed route stays dead): exact
+rational verification of the lower Kesten normalization kappa = 1, exact
+truncated Green sums (800 generations) for the annealed multiplicative
+surrogate, exhaustive classification of every start n <= 200000 in the actual
+plus/minus predecessor trees, and killed/within-window reverse-BFS membership
+comparisons. Deterministic, seconds; writes output/results.json.
 
 ***
 

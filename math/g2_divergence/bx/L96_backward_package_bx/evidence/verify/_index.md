@@ -18,7 +18,15 @@ updated: 2026-07-24T01:05:00Z
 
 [[g2_divergence/bx/L96_backward_package_bx/evidence/_index|..]]
 
-[[g2_divergence/bx/L96_backward_package_bx/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L96_backward_package_bx/evidence/verify/main.py|main.py]]:
+three original attacks re-implemented from scratch: the (D1)/(D2)
+difference system pushed to level k = 3 in both signs (the primary
+stops at k = 2); Theorem D's class-level C1-window arithmetic — never
+exercised by the primary's arithmetic-collapse cases — tested on a
+perturbed-size member (s(n) = n + (n mod 7), C1 = 16) at both the 2C1
+and tighter (4/3)C1 windows; and the Theorem M+(e) threshold converse
+re-decided on a fresh unmixed j = 2 member with offsets 1 and 13.
+Exit 0 iff every attack fails to kill.
 
 ***
 

@@ -33,6 +33,12 @@ effort: xhigh
 
 ## Plan
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important); act on a commissioning-parent directive that
+changes this step's work before proceeding. A profile that seals the inbox
+(verify) keeps its seal: KILL/STOP from the commissioning parent only.
+
 Read the Instructions and Completion Requirements above for the mission and its
 docket -- NODE.md owns the loop-wide law; this step picks what THIS iteration
 delivers.

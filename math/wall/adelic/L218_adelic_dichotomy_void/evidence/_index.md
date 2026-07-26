@@ -19,7 +19,14 @@ updated: 2026-07-23T22:00:47Z
 
 [[wall/adelic/L218_adelic_dichotomy_void/_index|..]]
 
-[[wall/adelic/L218_adelic_dichotomy_void/evidence/main.py|main.py]]: ...
+[[wall/adelic/L218_adelic_dichotomy_void/evidence/main.py|main.py]]: Exhaustive
+exact-arithmetic census of every pointed word at K <= 8 (quick) /
+K <= 10 (full: 478,191 words, 75 cells) checking the dichotomy,
+both local congruences, the void, per-hit orbit closure, and the
+exact 37-point catalogue; plus the adelic ledger balance of every
+realized cycle class, the void-width witnesses at (2,4) and (8,13),
+the LTE ruler, A3 word repulsion on the 17-class, the (7,11) worked
+void example, and seeded random cells with K up to 20000.
 
 ***
 

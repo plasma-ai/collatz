@@ -18,7 +18,14 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/c1/L106_deviation_cell_derivation/_index|..]]
 
-[[g2_divergence/c1/L106_deviation_cell_derivation/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L106_deviation_cell_derivation/evidence/main.py|main.py]]: Exact
+integer verifier (exhaustive enumeration, no sampling; ~1 s full): the coding
+solution formula and class bijection at m = 3 and 5 for every length-l word,
+the window dictionary matched set-exactly against independent step-by-step
+simulation, the column-opening closed forms realizing all three trichotomy
+cases (including the m = 5 flip and silent zero), reproduction of the recorded
+m = 3 and m = 5 deviation tables from Lemma A's indicators, and the boundary
+law against direct two-rig count differences.
 
 [[g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/_index|verify/]]:
 Second-route check for L106, preserved from the fresh-context adversarial

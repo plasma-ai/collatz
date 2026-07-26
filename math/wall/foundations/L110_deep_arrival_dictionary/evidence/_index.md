@@ -19,7 +19,14 @@ updated: 2026-07-24T00:03:17Z
 
 [[wall/foundations/L110_deep_arrival_dictionary/_index|..]]
 
-[[wall/foundations/L110_deep_arrival_dictionary/evidence/main.py|main.py]]: ...
+[[wall/foundations/L110_deep_arrival_dictionary/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~0.3 s): the depth-value lock,
+cap, and floor at all 294 arrival events of the 27-orbit at the five -5-cycle
+phases with the pinned witnesses 94 and 15099, exact transport on 171 prefixes
+and all 41 deep segments, the segment certificate and unconditional ceiling,
+the wedge-price integer certificates, the saturated increment with the 2^50 + 1
+one-sidedness witness, and the 5x+1 cousin contrast (full mode adds the
+richer-inventory sweep: exactly 6 depth records to 16).
 
 [[wall/foundations/L110_deep_arrival_dictionary/evidence/verify/_index|verify/]]:
 Independent second verification route for L110: an own-design rational-germ

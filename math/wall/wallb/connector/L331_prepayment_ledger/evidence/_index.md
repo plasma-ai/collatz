@@ -20,7 +20,14 @@ updated: 2026-07-24T00:21:47Z
 
 [[wall/wallb/connector/L331_prepayment_ledger/_index|..]]
 
-[[wall/wallb/connector/L331_prepayment_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L331_prepayment_ledger/evidence/main.py|main.py]]: 47
+exact-integer checks re-derived fresh from the cell constants (a, b): the s = 7
+identities and ceiling certificate, the certified shift-s evaluator with an
+executed falsifier, the modular-inversion ladder with the double-entry witness,
+Lemmas CP1/CP2 with their ramp, funnel, and control legs, Theorem FS with the s
+<= 10^4 spectrum sweep, the Corollary TG countdown reads, the CC(iv) cycle
+ledger double-routed through exact rationals, and the Addendum PV
+continued-fraction spine. `--quick` ~0.1 s, full ~0.3 s.
 
 ***
 

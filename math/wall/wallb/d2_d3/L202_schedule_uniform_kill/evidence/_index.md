@@ -18,7 +18,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|..]]
 
-[[wall/wallb/d2_d3/L202_schedule_uniform_kill/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L202_schedule_uniform_kill/evidence/main.py|main.py]]: Exact
+integer/Fraction verification with certified L_q enclosures
+re-proved at every run: the enclosure selftest, the cancellation
+identity per-coordinate in Q[L_q] at q in {3, 5, 9}, the D3-UK
+battery (8 parameter-sign instances x 12 schedules, each killed
+via the proof's named case with an exact member certificate), and
+the q-sweep anchor witnesses at q in {5, 9} with persistence at
+t + 60. Both modes ~0.1 s.
 
 ***
 

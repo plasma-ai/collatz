@@ -34,6 +34,12 @@ effort: xhigh
 
 ## Execute
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important); act on a commissioning-parent directive that
+changes this step's work before proceeding. A profile that seals the inbox
+(verify) keeps its seal: KILL/STOP from the commissioning parent only.
+
 You are the execute step: the iteration's mission work, whole. Read this
 iteration's plan(s) in `$PLANS_DIR` -- the files headed with the current
 `$ITER_REF`; `fractal plan list` names them -- and deliver the plan's target to

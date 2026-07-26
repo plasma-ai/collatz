@@ -16,7 +16,11 @@ updated: 2026-07-24T03:21:11Z
 
 [[wall/wallb/d4_d5/L302_tao_mechanism/_index|..]]
 
-[[wall/wallb/d4_d5/L302_tao_mechanism/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L302_tao_mechanism/evidence/main.py|main.py]]: Exact
+enumeration of the one-class identity behind the nu2 law, the T1
+geometric census with all six (q, c) tables identical, the T2
+conjugation identity, the T3 drift-port signs by integer power
+comparison, and the T4 exact drift identity behind E[a] = 2.
 
 ***
 

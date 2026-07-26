@@ -19,7 +19,17 @@ updated: 2026-07-24T05:20:00Z
 
 [[g2_divergence/z/L362_zk_fence_sentence/evidence/_index|..]]
 
-[[g2_divergence/z/L362_zk_fence_sentence/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/z/L362_zk_fence_sentence/evidence/verify/main.py|main.py]]:
+three-leg exact integer/rational harness with its own 2-adic lifting
+engine: constructs minimal twin (3n-1) realizers at the seven
+evidence intercepts (length 800) and 40 LCG-random rational
+intercepts (length 300), hunting a z_i >= 3z cap violation that would
+kill Lemma M2/M3, and re-derives the 2.9658 extremal pin at
+gamma = 99/100; sweeps the conjugation identity on [-10^4, 10^4] and
+checks B(u) >= 0 with exact c-linearity for all 2^14 length-14 words
+by direct affine composition; and checks the D1 boundary pattern at
+exact irrational intercepts via the integer power oracle. Exit 0 iff
+all legs hold.
 
 ***
 

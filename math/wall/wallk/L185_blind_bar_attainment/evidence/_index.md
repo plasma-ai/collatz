@@ -18,7 +18,13 @@ updated: 2026-07-23T20:54:36Z
 
 [[wall/wallk/L185_blind_bar_attainment/_index|..]]
 
-[[wall/wallk/L185_blind_bar_attainment/evidence/main.py|main.py]]: ...
+[[wall/wallk/L185_blind_bar_attainment/evidence/main.py|main.py]]:
+Exact-integer replay of the LTE identity nu_3(2^(3^(r-1)) + 1) = r and the c =
++1 witness family at r = 1..6 (r = 6 at the 2^249 scale; `--quick` stops at 5)
+with words, rho = 3^r - 2^r, and the margin identities; the known minima at r =
+1..4; the capped INTO-1 census with equality iff an all-ones prefix; unbounded
+E at fixed r; the (2, 10) obstruction; and the general-q instances at q = 9 and
+17. `--quick` ~0.1 s, full ~0.4 s.
 
 ***
 

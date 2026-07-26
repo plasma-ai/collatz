@@ -19,15 +19,40 @@ updated: 2026-07-23T21:16:50Z
 
 [[models_computation/L137_macro_step_cone/evidence/_index|..]]
 
-[[models_computation/L137_macro_step_cone/evidence/verify/D_jm16.json|D_jm16.json]]: ...
+[[models_computation/L137_macro_step_cone/evidence/verify/D_jm16.json|D_jm16.json]]: The
+campaign's pinned grid-run record for the D cell at j%16: a system
+of 212 rows and 144 variables, verdict UNSAT with a self-verified
+exact Farkas dual (5.28 s solve on the campaign hardware),
+re-checked exactly by `run.py`.
 
-[[models_computation/L137_macro_step_cone/evidence/verify/Dp_jm16.json|Dp_jm16.json]]: ...
+[[models_computation/L137_macro_step_cone/evidence/verify/Dp_jm16.json|Dp_jm16.json]]: The
+campaign's pinned grid-run record for the D' cell at j%16: a system
+of 212 rows and 144 variables, verdict UNSAT with a self-verified
+exact Farkas dual (2.48 s solve on the campaign hardware),
+re-checked exactly by `run.py`.
 
-[[models_computation/L137_macro_step_cone/evidence/verify/msaff.py|msaff.py]]: ...
+[[models_computation/L137_macro_step_cone/evidence/verify/msaff.py|msaff.py]]: The
+verifier's independent MS-Aff(M, M') cone encoder, derived from the
+L137 statement text alone before any author evidence code was read:
+it normalizes states to (shape, i, j), parametrizes the rows as
+exact cones from its own derivation, and encodes membership plus
+the exactly-split residue sub-cone normal form as an
+{A x >= b, x >= 0} system over Fractions.
 
-[[models_computation/L137_macro_step_cone/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L137_macro_step_cone/evidence/verify/run.py|run.py]]: The
+gate: regenerates both j%16 systems deterministically from the
+frozen encoder's row tables, diffs the pinned duals' row labels and
+shapes against the regenerated systems, re-checks each Farkas dual
+exactly (y >= 0, yT A <= 0, yT b > 0, Fraction arithmetic) with the
+frozen standalone checker, and confirms a corrupted-dual negative
+control is rejected on each system.
 
-[[models_computation/L137_macro_step_cone/evidence/verify/simplex.py|simplex.py]]: ...
+[[models_computation/L137_macro_step_cone/evidence/verify/simplex.py|simplex.py]]: The
+verifier's exact-rational Phase-I simplex (Bland's rule) with
+Farkas duals, written before reading any author evidence code; its
+check_farkas and check_point routines are standalone verifiers in
+plain exact arithmetic, independent of the simplex itself, and are
+what `run.py` gates on.
 
 ***
 

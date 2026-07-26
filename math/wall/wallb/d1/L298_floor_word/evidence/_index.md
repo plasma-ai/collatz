@@ -18,7 +18,16 @@ updated: 2026-07-24T01:06:41Z
 
 [[wall/wallb/d1/L298_floor_word/_index|..]]
 
-[[wall/wallb/d1/L298_floor_word/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L298_floor_word/evidence/main.py|main.py]]: Exact-integer
+verifier (exit 0 = green, ~1 s --quick, ~2 min full): the WD0 profile
+collapse against orbit truth on a fresh four-seed battery with a
+perturbed-recursion control that must break, WD1 tight-cell uniqueness
+by two independent enumerators (full mode adds the exhaustive
+3,124,550-word brute at (17, 27) and the 10,015,005-word brute at
+(19, 30)), the funded tight ladder's exact boundary (dead at odd
+O <= 15, alive at 17..23) with its slope certificate, WD2 threading
+values at the four ladder cells, and the WD3 census to N = 45 with the
+tight-cell uniqueness, branching, and slack counts.
 
 ***
 

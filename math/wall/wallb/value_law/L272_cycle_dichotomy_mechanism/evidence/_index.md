@@ -19,7 +19,14 @@ updated: 2026-07-24T00:55:50Z
 
 [[wall/wallb/value_law/L272_cycle_dichotomy_mechanism/_index|..]]
 
-[[wall/wallb/value_law/L272_cycle_dichotomy_mechanism/evidence/main.py|main.py]]: ...
+[[wall/wallb/value_law/L272_cycle_dichotomy_mechanism/evidence/main.py|main.py]]:
+Exact-integer verification of Consequence A on the 11 frontier rungs, the M0
+off-cycle and anchor-side censuses (46,925 and 4,106 chains in full mode) with
+a synthetic negative control, the M1 rung-price identity at the eight
+loop-admitting pairs with the M1-G predecessor law and its controls, the -s
+witness, B_1(r) = s r under a sound budget cap, the even-letter lemma, the r =
+5 sub-2r kill by exhaustive partial-sum analysis, the on-cycle ride-append
+tables, and the block law as spine arithmetic. `--quick` ~1.1 s, full ~1.2 s.
 
 ***
 

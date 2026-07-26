@@ -17,7 +17,16 @@ updated: 2026-07-24T04:56:17Z
 
 [[g2_divergence/div/L338_two_sided_cylinder_calculus/_index|..]]
 
-[[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.4 s --quick, ~3 s full): the
+repaired M closed form against its recurrence (s <= 40), the kernel
+constant 3^5 < 2^8, the all-odd pinning iff 2^n | x+1, Theorem F and its
+threshold corollary exhaustively on small Terras orbits, the L**/L*
+tables for j = 2..64, and the E_dyn strictness set on L = 2..400. Then
+exhaustive block sweeps (j <= 12) check the in-run pin, same-word
+congruence and uniqueness past L**, the sharpened law with its geometric
+envelope, and Lemma R's dwell forcing per block, closing with the
+corrected census distribution's internal arithmetic. No floats.
 
 [[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/_index|verify/]]:
 Second-route check for L338 from the fresh-context adversarial round, five legs:

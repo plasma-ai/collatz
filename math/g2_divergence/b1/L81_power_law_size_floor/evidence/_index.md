@@ -17,7 +17,10 @@ updated: 2026-07-24T02:37:31Z
 
 [[g2_divergence/b1/L81_power_law_size_floor/_index|..]]
 
-[[g2_divergence/b1/L81_power_law_size_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L81_power_law_size_floor/evidence/main.py|main.py]]:
+Exact-integer verification of the three bridge steps, the consumed L40
+power-comparison certificates, and inequality (iii)'s right half at real-x
+resolution over a battery of shifted roots.
 
 [[g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|verify/]]:
 Second-route check for L81, preserved from the fresh-context adversarial

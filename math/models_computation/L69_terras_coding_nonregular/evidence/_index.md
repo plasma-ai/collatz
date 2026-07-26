@@ -18,7 +18,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L69_terras_coding_nonregular/_index|..]]
 
-[[models_computation/L69_terras_coding_nonregular/evidence/main.py|main.py]]: ...
+[[models_computation/L69_terras_coding_nonregular/evidence/main.py|main.py]]:
+Exact-integer verifier: the extension-state machine against orbit-derived
+ground truth with the prefix identity (negative t included), saturation counts
+attaining the ord_{2^j}(3) 2^j cap first at the predicted lengths, exact
+depth-j Nerode resolution over all live-prefix state pairs, the all-ones
+family separating at exactly depth v_2(3^{m'-m} - 1) + 1, the C2 saturation
+construction executed verbatim, min-DFA sizes of R_k for k <= 16 by two
+independent computations, and mutation falsifiability. ~0.1 s quick, ~3.5 s
+full.
 
 [[models_computation/L69_terras_coding_nonregular/evidence/verify/_index|verify/]]:
 Second-route check for L69, preserved from the fresh-context adversarial

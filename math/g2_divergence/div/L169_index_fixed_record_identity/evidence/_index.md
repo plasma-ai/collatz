@@ -17,7 +17,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/div/L169_index_fixed_record_identity/_index|..]]
 
-[[g2_divergence/div/L169_index_fixed_record_identity/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L169_index_fixed_record_identity/evidence/main.py|main.py]]: Exact
+integer verification on full orbits of all three drivers (3x+1 from
+27, 3n-1 from 17, 5x+1 from 7): the window identity (a) at every
+tabled position and depth, the cocycle recursion (b) at every step,
+seed washout (c) with a can-fail early-disagreement leg, window
+exactness and minimality on real repeat groups, the excluded
+depth-2 atom, and the ord(2 mod p^j) table. Exit 0 = green, ~0.1 s.
 
 [[g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/_index|verify/]]:
 Second-route check for L169 from the fresh-context adversarial round,

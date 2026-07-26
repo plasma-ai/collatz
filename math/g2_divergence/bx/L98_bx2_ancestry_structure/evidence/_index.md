@@ -18,7 +18,15 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/bx/L98_bx2_ancestry_structure/_index|..]]
 
-[[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/main.py|main.py]]:
+Exact-integer verifier (deterministic, exit 0 = green, ~0.3 s full /
+~0.1 s --quick): the dichotomy preimage laws exhaustive on genuine T
+and T_minus, ray exactness by forward classification at zero-label
+roots, the repaired zero-branch count bound 2^(c-1)(u - 2) <= x on a
+root sweep with the u = 6, x = 1 witness that the range hypothesis is
+load-bearing, the Ax2 even-tail contraction, Lemma B's odd-step
+landing law both signs, and the ghost-ray growth and log-thinness
+facts in integer form.
 
 [[g2_divergence/bx/L98_bx2_ancestry_structure/evidence/verify/_index|verify/]]:
 Second-route check for L98, preserved from the fresh-context adversarial

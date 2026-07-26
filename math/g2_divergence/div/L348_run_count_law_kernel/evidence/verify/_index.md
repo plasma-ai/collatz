@@ -19,7 +19,14 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L348_run_count_law_kernel/evidence/_index|..]]
 
-[[g2_divergence/div/L348_run_count_law_kernel/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L348_run_count_law_kernel/evidence/verify/main.py|main.py]]: Brute-forces
+every clause of the law (dichotomy, zones, pinning, balance,
+convexity with hole detection, direct left-special counting,
+complexity, law, linear cap) on windows the primary never reaches:
+six random non-dyadic P up to 60000, the adversarial P = 3^10,
+degenerate windows P = 4..9 covering all cut mod-3 classes, and
+near-threshold windows bracketing the exactly-linear cap activation
+at 3^(L-1) = 2P.
 
 ***
 

@@ -16,7 +16,13 @@ updated: 2026-07-23T21:22:33Z
 
 [[g2_divergence/b1/L53_relabeling_covariance/_index|..]]
 
-[[g2_divergence/b1/L53_relabeling_covariance/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L53_relabeling_covariance/evidence/main.py|main.py]]: Exact
+integer verifier (no floats; exit 0 = green): distortion certificates for the
+two ledger relabelings (lambda = 5/4, Delta = 1 and lambda = 5, Delta = 0)
+exhaustively to n = 50000, the exact-pullback identity and the interval bound
+L(N) >= N/(2 lambda) at every integer N in range, the squares' hypothesis
+floor for all real x via count values k <= 10^6, and the end-to-end
+transferred floor at arrival-point resolution for both relabelings.
 
 ***
 

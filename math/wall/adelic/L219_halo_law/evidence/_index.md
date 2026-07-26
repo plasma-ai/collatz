@@ -18,7 +18,13 @@ updated: 2026-07-23T22:25:32Z
 
 [[wall/adelic/L219_halo_law/_index|..]]
 
-[[wall/adelic/L219_halo_law/evidence/main.py|main.py]]: ...
+[[wall/adelic/L219_halo_law/evidence/main.py|main.py]]: Exact-integer
+verifier (exit 0 = green, ~0.3 s full): Theorem H exhaustively (the halo
+valuation equals the itinerary agreement length; both twins, words to
+A = 8, |y| <= 40), the Lemma R residue bijection onto Z/2^A, Lemma F's
+rotation identity and fixed-point itineraries, the window-distance
+formula against direct window maxima, the Proposition O equal-halo
+opposite-truth witnesses, and the O2 wild-prime sweep to p <= 59.
 
 ***
 

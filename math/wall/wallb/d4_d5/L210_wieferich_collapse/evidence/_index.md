@@ -18,7 +18,15 @@ updated: 2026-07-24T03:22:19Z
 
 [[wall/wallb/d4_d5/L210_wieferich_collapse/_index|..]]
 
-[[wall/wallb/d4_d5/L210_wieferich_collapse/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L210_wieferich_collapse/evidence/main.py|main.py]]: Exact
+integer probes at the two known Wieferich primes 1093 and 3511: the
+Wieferich property and W1 order stalls by divisor descent, the
+W2/W3 integer legs, -1 membership decided twice (cyclic test and
+full-period scan), the r = 1 sign conditional at all four faces
+including the empty (3511, 1, -1), Theorem W's direct depth-2
+blocking scans, the W4 level-2 sweep with every letter target
+verified by modular exponentiation, the three committed witnesses
+congruence-certified, and the Lemma B consistency legs. ~0.1 s.
 
 ***
 

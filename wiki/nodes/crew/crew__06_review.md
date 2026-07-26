@@ -43,6 +43,11 @@ effort: xhigh
 
 ## Review
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the review step: the seat that finalizes the state of the work --
 attached, in the thread that holds the plan. The iteration reaches you as raw
 product -- an assault, a verification, a finishing attack, staged drafts, three
@@ -148,6 +153,12 @@ to investigate, never a result to book. Every line of work gets a verdict --
 continue, with what advanced and what blocks it, or dead per the door law above
 -- the steer MANAGE (when the node has one) and the next PLAN consume: you steer
 the problem, MANAGE the subtree; new mathematics belongs to the next pose.
+The steer carries what the attack settled structurally -- which decomposition
+held, which mechanism carried, which route ran thin -- per the altitude law
+of `wiki/nodes/steps.md`: the swing is the steering instrument, and a pose
+whose findings could not have changed the steer sat below altitude and grades
+with a token pose's standing -- child-sized work swung with no dip named in
+the plan grades the same way.
 
 **Tier honesty and promotion staging.** This step earns no tier and nodes never
 self-promote: a claim goes load-bearing only through the late bulletproof gate

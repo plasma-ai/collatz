@@ -18,7 +18,13 @@ updated: 2026-07-24T07:22:13Z
 
 [[wall/wallb/value_law/L243_mu_equality_locus/_index|..]]
 
-[[wall/wallb/value_law/L243_mu_equality_locus/evidence/main.py|main.py]]: ...
+[[wall/wallb/value_law/L243_mu_equality_locus/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green): Theorem LS as a partition identity
+from disjoint chain tallies on every census cell, LS-REC against freshly
+enumerated anchor tables, the pinned EQ counts and beater censuses at the full
+fence (r <= 6, E <= 30), the exact r = 1 equality loci, the periodicity probe,
+the underbid and drift-guard witnesses, the (5, +1) period-2 face, and the
+general-q loop-admitting counts.
 
 [[wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/_index|verify/]]:
 Second-route checks for L243 from the wall steward's adversarial adjudication

@@ -17,7 +17,14 @@ updated: 2026-07-24T00:56:00Z
 
 [[g2_divergence/bx/L96_backward_package_bx/_index|..]]
 
-[[g2_divergence/bx/L96_backward_package_bx/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L96_backward_package_bx/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~0.4 s): the BX1/BX3 preimage
+laws and BX2 label laws with Lemma A's level drop, both signs, verified against
+brute-force preimage buckets; Lemma G's gauge relabeling on data; the b = 5
+threshold and b = 3 refutation with the exhausted 18-assignment no-labeling
+contradiction; the j = 2 mixing example with its uniqueness half; Theorem D's
+(D1)-(D2) on exactly computed ancestor sets at roots 8 and 2; and the S*
+ghost-truncation BX1 failure.
 
 [[g2_divergence/bx/L96_backward_package_bx/evidence/verify/_index|verify/]]:
 Second-route check for L96, preserved from the fresh-context adversarial

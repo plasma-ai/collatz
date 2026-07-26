@@ -19,7 +19,14 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L192_bs4_excursion_profile/evidence/_index|..]]
 
-[[g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify/main.py|main.py]]:
+recomputes all 27 demand-table cells by a structurally different
+method -- log_6 enclosures via binary search on integer powers
+6^m <= x^M with M = 10^5, and p^(5/6) via scaled integer 6th roots,
+exact arithmetic throughout -- including the 18 D-demand display
+cells the primary evidence never certifies. Also re-derives the
+cadence and log_6 display constants and decides the on-page
+relative-slack claim exactly.
 
 ***
 

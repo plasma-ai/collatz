@@ -41,6 +41,11 @@ effort: xhigh
 
 ## Review
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the scout's lead-grading step -- its only checking layer. No AUDIT
 follows and none is owed: the scout produces leads, not verified claims, and the
 parent steers by the graded ledger this step files. Every lead this iteration
@@ -145,7 +150,10 @@ its posed sub-problem, mechanism, evidence pointers, and first probe -- each
 entry inlining its decisive evidence or citing a durable in-repo path, never
 `$NODE_DIR/tmp/` or node-memory paths the corpus cannot reach -- and a dead
 grade whose obstruction is non-obvious files as (or updates) a lead with
-`status: dead`, the obstruction and reopen condition stated. Search the claim's
+`status: dead`, the obstruction and reopen condition stated. Filed entries
+speak the corpus's timeless register -- no pass/run/session/agent actors, no
+grade labels; the entry states what is true, what supports it, and what would
+sharpen it. Search the claim's
 existing entries FIRST: an idea already filed gets sharpened in place -- new
 evidence folded in, prose tightened, never a weakened obstruction -- not a
 duplicate directory, and a re-surfaced dead idea means the obstruction prose was

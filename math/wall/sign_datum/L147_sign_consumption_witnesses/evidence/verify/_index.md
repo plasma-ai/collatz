@@ -19,7 +19,16 @@ updated: 2026-07-24T01:50:00Z
 
 [[wall/sign_datum/L147_sign_consumption_witnesses/evidence/_index|..]]
 
-[[wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify/main.py|main.py]]: ...
+[[wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify/main.py|main.py]]: Three
+adopted campaign legs, exact integer arithmetic only, sharing no
+code with ../main.py: a rotation sweep rebuilding cycle inventories
+from orbit scans (not pinned lists) and certifying the side law
+x0(2^E - q^r) = c*rho with rho > 0 and E >= r at every rotation of
+every found cycle; a by-tops window sweep pushing the plus-side
+window past the main suite's boxes; and an own-design
+root-extraction invariance leg with rho as a word-only, sigma_0-free
+oracle, so (2^E v_0, rho) is constant on every root-extraction
+class. The quick gate trims sweep bounds.
 
 ***
 

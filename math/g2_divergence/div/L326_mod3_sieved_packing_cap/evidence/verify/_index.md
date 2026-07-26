@@ -18,7 +18,16 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/_index|..]]
 
-[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/main.py|main.py]]:
+three-leg attack harness: recomputes every extremal packing minimum
+(1266/2571, 6247/18775, 6676, the dividend cap) by direct greedy
+accumulation written without reading the primary's loops; verifies
+the window and global ninth-power caps against certified LOWER
+e-brackets (partial factorial sums, one 40th-power integer
+comparison), closing the upper-bracket slack the primary leaves; and
+hunts real orbits — every maximal all->=41 window over odd seeds
+< 60000 must obey the window cap. Exit 0 iff no leg finds a
+violation.
 
 ***
 

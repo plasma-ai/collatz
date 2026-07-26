@@ -19,7 +19,15 @@ updated: 2026-07-23T23:50:14Z
 
 [[wall/wallk/L262_slack_frontier_law/_index|..]]
 
-[[wall/wallk/L262_slack_frontier_law/evidence/main.py|main.py]]: ...
+[[wall/wallk/L262_slack_frontier_law/evidence/main.py|main.py]]: Exact
+integer backward censuses INTO 1 (depth <= 8, E <= 30, both signs):
+the entry-letter sets, the margin identity on every census state
+with the 183/162 cell counts, ladder consistency, the frontier law
+E_fail(r) = min_u [e_u + B_u(r)] at all 14 (sign, r) pairs, the
+executed spine and slack profiles refuting both monotone stakes,
+the r = 4 entry tie decided on branch value, the winner ledger, the
+monotone floor, the threshold IFF, and the equal-slack loci
+{0, 2, 4} at r = 1. Quick ~0.1 s, full ~0.2 s.
 
 ***
 

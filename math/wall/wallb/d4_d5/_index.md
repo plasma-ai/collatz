@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-26T16:37:37Z
+updated: 2026-07-26T22:24:07Z
 ---
 
 # wall/wallb/d4_d5
@@ -78,18 +78,14 @@ prime; the gap terrain is confined to p^k, k >= 2, p Wieferich. The W4 level-2
 sweep decides the first confined cells: three attain, one is empty -- no gap
 cell exhibited anywhere. Proved; map: charter family per L206.
 
-[[wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]:
-REFUTED AS STATED — the frozen BAR-verdict proof consumes the
-tier-0 L204 exclusion ledger for word inventories and committed
-eating costs; the independent affine leg does not replace it.
-L249 (general affine collapse, bar-fail; the terminal row that
-closed door 4): every residue label n_i mod m along a Syracuse
-orbit is a word-affine function of the initial label, so every
-joint value-residue exceptional set is (initial-label class) x
-(word data) -- family- and modulus-uniform. The initial label
+[[wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]: REFUTED AS STATED — the frozen BAR-verdict proof consumes the
+tier-0 L204 exclusion ledger. L249 (general affine collapse):
+every Syracuse-orbit label n_i mod m is a word-affine function
+of the initial label, so joint value-residue exceptional sets
+are (initial-label class) x (word data). The initial label
 cannot eat (exact 1/m CRT shares) and carries no sign (six
-identical censuses; twin = fixed relabeling r -> -r): shapes s4
-and s4b are dead. Map: Syracuse over shortcut T_{q,c}.
+identical censuses; twin = relabeling r -> -r): shapes s4 and
+s4b are dead. Map: Syracuse over shortcut T_{q,c}.
 
 [[wall/wallb/d4_d5/L250_anchor_product_law/_index|L250_anchor_product_law/]]:
 L250 (anchor-product law): INTO-a chains of the charter (q, c) map over odd
@@ -150,18 +146,14 @@ replacement spec (the open door). Carries the program charge, five-leg admission
 bar, and leg-(iii) T1/T2/T3 protocol that bind the shape rows. Proved; map:
 charter family.
 
-[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]:
-STALE VERIFICATION — the statement's terminal residue clause
+[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — the statement's terminal residue clause
 consumes refuted-as-stated L249; this row is not itself refuted.
 L302 (Tao-2019 mechanism classification): the strongest known
-measure-relaxed decrease -- Col_min(N) <= f(N) for any
-f -> infinity, almost all N in logarithmic density -- has its
-mechanism reconstructed as M1-M5 and classified: sigma-blind at
-mechanism level, proven for the reconstruction; the family leg
-inverts the drift fuel at q = 5. Source fence on-row: the paper
-is cited from memory; the classification binds to the
-reconstruction. Proved; map: Syracuse aggregation of shortcut
-T_{q,c}.
+measure-relaxed decrease has its mechanism reconstructed as
+M1-M5 and classified sigma-blind at mechanism level; the family
+leg inverts the drift fuel at q = 5. Source fence on-row: the
+classification binds to the reconstruction, not the paper.
+Map: Syracuse aggregation of shortcut T_{q,c}.
 
 [[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: L303
 (valuation-growth windows, bar-fail): reading the window coefficient c_w through

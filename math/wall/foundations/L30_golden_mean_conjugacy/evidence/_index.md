@@ -17,7 +17,16 @@ updated: 2026-07-23T20:14:14Z
 
 [[wall/foundations/L30_golden_mean_conjugacy/_index|..]]
 
-[[wall/foundations/L30_golden_mean_conjugacy/evidence/main.py|main.py]]: ...
+[[wall/foundations/L30_golden_mean_conjugacy/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.15 s --quick, ~0.8 s full): the
+level-k Terras bijection exhaustively through k = 14 with prefixes probed
+at offsets through 2^100, the substitution round trip and golden-mean
+parsing counted against Fibonacci F(L+2), the itinerary identity
+pi = psi o Q with the no-11 certificate on exhaustive plus large
+starters, the preimage-count shadow exhaustive mod 2^k, the
+exact-Fraction Markov ledger with the nonatomicity bound
+mu[w] <= (1/2)^floor(m/2), and the Haar defect (3/2 on even balls, 1/2
+on odd) by exhaustive counting. Integers and Fractions only.
 
 ***
 

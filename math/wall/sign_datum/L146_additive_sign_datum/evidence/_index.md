@@ -19,7 +19,16 @@ updated: 2026-07-24T00:49:06Z
 
 [[wall/sign_datum/L146_additive_sign_datum/_index|..]]
 
-[[wall/sign_datum/L146_additive_sign_datum/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L146_additive_sign_datum/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.1 s --quick, ~0.2 s full) on all four
+instance maps (3,+-1), (5,+-1): the P1 branch-node characterization with
+unique odd preimage, displacement -c/q, and completeness against a brute
+image sweep; the P2 cleared chain law and cocycle side of 1 = sign(c) on
+an exhaustive backward-chain box with a corrupted-chain rejection probe;
+the P3 orbit-affine display along 64-step orbits with rho positivity and
+word-only rho reproduction; Proposition 1's forward/backward agreement
+and one-step c-recovery; the cylinder class-to-word bijection mod 2^N;
+and the delta_F coordinate distinctness legs. Fractions only, no floats.
 
 [[wall/sign_datum/L146_additive_sign_datum/evidence/verify/_index|verify/]]:
 Independent second verification route for L146: a full-scope P2 box (both root

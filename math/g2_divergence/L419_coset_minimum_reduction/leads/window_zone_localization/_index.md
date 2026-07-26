@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/window_zone_localization
 desc: |
-  Lead (worth a note): the board's pinned danger witnesses all sit
+  Open lead: the board's pinned danger witnesses all sit
   period-deep, far from the anchored windows -- the center gate
   splits into an anchor-local zone controlled unconditionally by
   size forcing and transport, and a generic-offset zone where the
@@ -19,7 +19,7 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a note.** Two independent recomputations
+**Status: open.** Two independent recomputations
 agree: the (19,12) principal-coset witness (element 1, period 1705)
 sits at a period-deep offset -- roughly one-fifth of the period from
 the anchor in the doubling convention, equivalently four-fifths in the

@@ -17,7 +17,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/_index|..]]
 
-[[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/main.py|main.py]]: ...
+[[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/main.py|main.py]]:
+Exact-arithmetic checks (exit 0 = green, ~0.1 s): the realization table of
+return-map data across all six covered systems (periods, multipliers,
+odd-denominator fixed points, the 17-cycle member list), the C1 easy half as
+the formal (1 - z^p) F_n truncation identity on every sample orbit, onset
+sharpening, structure facts, a divergent-side control on the 5x+1 orbit of 7,
+and mutation controls.
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|verify/]]:
 Second-route check for L172 from the fresh-context adversarial round: an

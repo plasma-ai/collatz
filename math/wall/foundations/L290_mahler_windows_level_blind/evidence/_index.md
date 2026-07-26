@@ -18,7 +18,14 @@ updated: 2026-07-23T21:21:17Z
 
 [[wall/foundations/L290_mahler_windows_level_blind/_index|..]]
 
-[[wall/foundations/L290_mahler_windows_level_blind/evidence/main.py|main.py]]: ...
+[[wall/foundations/L290_mahler_windows_level_blind/evidence/main.py|main.py]]: Exact
+window certificates (6^39 > 2^100 and companions, with the window
+ordering as exact rationals), the Terras bijection exhaustively to
+level 8, the one-class dictionary brute-forced over all realized
+itinerary words of length 10 mod 2^16, the psi prefix words, the
+dilution arithmetic and patched-sequence frequencies behind the
+pair construction, the convergent-tail exclusion, Y-invariance,
+and the -7 cycle witness. Quick ~0.2 s, full ~0.25 s.
 
 ***
 

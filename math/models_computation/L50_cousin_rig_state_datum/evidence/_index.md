@@ -15,7 +15,10 @@ updated: 2026-07-24T12:16:04Z
 
 [[models_computation/L50_cousin_rig_state_datum/_index|..]]
 
-[[models_computation/L50_cousin_rig_state_datum/evidence/main.py|main.py]]: ...
+[[models_computation/L50_cousin_rig_state_datum/evidence/main.py|main.py]]: Exact
+saturation-cap arithmetic: ord_{2^j}(3) and ord_{2^j}(5) with the
+caps ord_{2^j}(m) 2^j for j = 1..24 -- agreement at every j except
+the j = 2 separation, exactly 8 vs 4.
 
 ***
 

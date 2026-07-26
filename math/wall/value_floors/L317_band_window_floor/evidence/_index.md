@@ -17,7 +17,11 @@ updated: 2026-07-23T22:36:47Z
 
 [[wall/value_floors/L317_band_window_floor/_index|..]]
 
-[[wall/value_floors/L317_band_window_floor/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L317_band_window_floor/evidence/main.py|main.py]]:
+Exact-integer verification of Lemma W2 on the word-complete cells, the
+complete per-width band populations with their floors and caps, B = 1
+sharpness, the twin diagonal's full-premium miss, and the attainment
+dodge.
 
 ***
 

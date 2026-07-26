@@ -18,7 +18,14 @@ updated: 2026-07-24T01:52:47Z
 
 [[wall/wallb/d1/L291_dip_ledger/_index|..]]
 
-[[wall/wallb/d1/L291_dip_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L291_dip_ledger/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.5 s, full ~1 s; 14 checks): the DL2
+constant grid with the N1/N2/N3 certificate replays, the DL0 window form, the
+DL1 proof-form at every settled battery horizon (203,480 in full mode) with the
+clean Delta = 0 face, the DL2 disjunction and MF1 lag in vivo, the DL2c floor
+on the DEEPTOP capped stretch, DL3/DL3c on all 932 dip segments, the G4 shape
+control, and the 108-hop / 9-funded deep-schedule replay on this folder's own
+stack.
 
 ***
 

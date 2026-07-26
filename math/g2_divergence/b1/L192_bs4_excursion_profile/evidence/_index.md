@@ -19,7 +19,13 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L192_bs4_excursion_profile/_index|..]]
 
-[[g2_divergence/b1/L192_bs4_excursion_profile/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L192_bs4_excursion_profile/evidence/main.py|main.py]]: Nine
+exact checks (exit 0 = green, ~0.05 s): every T(p) demand-table cell certified
+as an enclosure of (1000/4947) p^(5/6) by integer cross-multiplication, the
+cadence constants 10^(5/6) and 6^(5/6) with the slope-exactness identity, the
+worked kill index p*(703, 3) = 11,243,492 with minimality and seed
+monotonicity, and the 27-orbit anchor sanity (max prefix ratio exactly
+3^32/2^44).
 
 [[g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify/_index|verify/]]:
 Second-route check for L192 from the fresh-context adversarial round:

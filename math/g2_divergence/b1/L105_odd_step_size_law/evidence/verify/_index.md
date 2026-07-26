@@ -19,7 +19,15 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L105_odd_step_size_law/evidence/_index|..]]
 
-[[g2_divergence/b1/L105_odd_step_size_law/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L105_odd_step_size_law/evidence/verify/main.py|main.py]]: Extends
+the integer-W kill-shot hunt to roots <= 100, r <= 5 (~9x the filed
+box): every distinct-value chain, every integer floor W -- zero
+violations of the repaired Cap-2 face, while the 85 real-W control
+violations persist. Its own enumerator reproduces the filed
+record of 2478/85/0, re-derives the boundary W* = 35937/3367 from
+the equality case rather than copying it, verifies chain-by-chain
+that every real-W failure window contains no integer, and stresses
+the analytic core in exact Fractions at extremes (up to r = 1000).
 
 ***
 

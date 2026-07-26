@@ -20,7 +20,15 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/kl/L102_kl_profile_transport/evidence/_index|..]]
 
-[[g2_divergence/kl/L102_kl_profile_transport/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/kl/L102_kl_profile_transport/evidence/verify/main.py|main.py]]:
+four-attack independent implementation: tests the lemma end to end on
+both tracks at m in {3, 5, 8} with genuine charter-map predecessor
+sets and empirical per-root (theta, c) floors, the transported floor
+checked at every integer x in range by exact rational 64th-power
+comparison; constructs a c > 1 counterexample documenting the (0,1]
+pin as load-bearing; recomputes the Corollary-3 brackets by an
+opposite-arrangement Fraction scheme with a tightness probe; and
+verifies Part 1 by BFS inside the witness C-presentation at m = 3.
 
 ***
 

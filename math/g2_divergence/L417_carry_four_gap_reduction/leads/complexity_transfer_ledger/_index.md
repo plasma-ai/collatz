@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L417_carry_four_gap_reduction/leads/complexity_transfer_ledger
 desc: |
-  Lead (worth a note): the undecidability compass -- Conway's
+  Open lead: the undecidability compass -- Conway's
   generalized-Collatz undecidability and the tag-system simulation
   place the +1 as the affine defect that every computational
   costume must carry (auxiliary register, extra production, +D
@@ -22,9 +22,9 @@ updated: 2026-07-26T09:15:00Z
 
 ***
 
-**Status: open. Grade: worth a note.** The machine-register compass for
-the reformulation quarry, author-recorded from the survey with the
-load-bearing citations web-verified by the survey agent (labeled SURE):
+**Status: open.** The machine-register compass for
+the reformulation quarry, author-recorded, its load-bearing citations
+verified against the published record (re-check: the cited papers):
 Conway, "Unpredictable iterations" (1972) / FRACTRAN -- generalized
 Collatz functions simulate arbitrary register machines and the
 generalized halting problem is undecidable (strengthened form
@@ -56,4 +56,5 @@ another's at higher encoding cost.
 the placement audit itself.
 
 **Fences.** Compass only: no instrument proposed, nothing consumed;
-the L417 RIDER untouched. Not probed this pass.
+the L417 RIDER untouched. No probe has been run; the costume table
+under Upgrade would be the first.

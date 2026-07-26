@@ -15,7 +15,11 @@ updated: 2026-07-24T12:16:04Z
 
 [[g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|..]]
 
-[[g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py|main.py]]: ...
+[[g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py|main.py]]:
+Exact-integer certificates of the TP gcd bound on the small-slope Farey grid:
+gcd(rho_c(u^m v^n), D(u^m v^n)) <= |D(u^m v^n)|/2 at both signs c for every
+regenerated same-sign Farey-adjacent Christoffel pair and every concatenation
+exponent in range (quick grid seconds, `--full` under a minute).
 
 ***
 

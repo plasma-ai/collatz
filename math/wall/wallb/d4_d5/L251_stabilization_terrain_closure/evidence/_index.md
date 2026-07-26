@@ -17,7 +17,14 @@ updated: 2026-07-24T03:17:48Z
 
 [[wall/wallb/d4_d5/L251_stabilization_terrain_closure/_index|..]]
 
-[[wall/wallb/d4_d5/L251_stabilization_terrain_closure/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L251_stabilization_terrain_closure/evidence/main.py|main.py]]:
+Exact-integer verifier: Wieferich depths at the five small primes and at
+1093/3511, Theorem S legs (a)-(d) -- the LTE order formula ord_{p^k}(2) = d
+p^{max(0, k-w)} with exact minimality, kernel containment, the one-decision
+constancy, and the stall cut with the u*_p(+1) Theorem-W face -- the Corollary
+T reductions and verdicts at both Wieferich primes, fence-interior consistency
+at moduli up to 3511^9, and the 96-cell terrain-closure re-derivation. ~1 s
+quick, ~3 s full.
 
 ***
 

@@ -17,7 +17,13 @@ updated: 2026-07-23T16:36:16Z
 
 [[g0_cycles/L135_difference_lattice_autocorrelation/_index|..]]
 
-[[g0_cycles/L135_difference_lattice_autocorrelation/evidence/main.py|main.py]]: ...
+[[g0_cycles/L135_difference_lattice_autocorrelation/evidence/main.py|main.py]]: Deterministic
+exact verifier (int/Fraction only, exit 0 = green, ~0.1 s): the A(i) prefix
+isometry exhaustively on all odd pairs up to 2^9 and on 300 fixed-seed pairs
+below 2^48, A(ii) autocorrelation on the trivial and three cousin cycles, the
+run condition, Part B congruences, width floor, and bookkeeping with the -17
+sharpness witness, sign-uniform segment runs, the certified 7.25 < c_3 < 7.26
+enclosure, the algebraic-conjugacy door witnesses, and mutation falsifiability.
 
 ***
 

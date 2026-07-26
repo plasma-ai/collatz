@@ -19,7 +19,15 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L190_b_floor_theta3/_index|..]]
 
-[[g2_divergence/b1/L190_b_floor_theta3/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L190_b_floor_theta3/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~1 s --quick, ~25 s full): the c_3
+pin with certified decimal enclosure and ladder price c_3 < c_* < 1/4, the
+provenance identity (c_3 c_max)^256 2^3576 <= 3^149 tying c_3 to L148's
+Step F certificate, the exponent ordering and both crossover brackets at
+common denominator 1280, the pointwise-max ladder at six sample scales,
+bridge hygiene, the floor (iii) battery at even roots m' = 3m + 1 by
+arrival-point reduction at real-x resolution, and the sterile control
+where the floor must fail at the root 3. No floats.
 
 [[g2_divergence/b1/L190_b_floor_theta3/evidence/verify/_index|verify/]]:
 Second-route check for L190 from the fresh-context adversarial round: an

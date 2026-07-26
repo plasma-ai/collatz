@@ -18,7 +18,14 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/realization/L131_joint_involution_statement/evidence/_index|..]]
 
-[[g2_divergence/realization/L131_joint_involution_statement/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/realization/L131_joint_involution_statement/evidence/verify/main.py|main.py]]: A
+formalism-free fourth route: direct orbit iteration,
+numpy-vectorized over all 2^l residue classes and both signs, where
+the filed formalisms share congruence bookkeeping. It rebuilds the
+full l <= 22, j <= 8 deviation table by brute force (the 12 pinned
+cells all Delta = +1, count identity and prefix, set-level
+involution at every level) and pushes the m = 5 predictions to
+l = 12 with the general-m support law l >= ord_{2^j}(m).
 
 ***
 

@@ -18,7 +18,14 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L104_sharpened_power_floor/_index|..]]
 
-[[g2_divergence/b1/L104_sharpened_power_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L104_sharpened_power_floor/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~0.3 s --quick, ~9 s full): the
+rational c_* pinned with a certified decimal enclosure and c_* < 1/4, the
+exponent rise 27/64 > 9/40 with the 63/320 crossover exponent, the exact
+crossover vs L81 at t* = 1869983658 (failing strictly at t* - 1), bridge
+hygiene, inequality (iii)'s right half at real-x resolution over a battery
+of even shifted roots via arrival-point reduction, and a sterile control
+where the floor must fail at m = 3, 9. No floats.
 
 [[g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/_index|verify/]]:
 Second-route check for L104 from the fresh-context adversarial round: a tri-page

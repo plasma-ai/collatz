@@ -77,5 +77,6 @@ breakthroughs the Mission names.
     `lean/` lands; `tools/` tests green; the reference linter clean.
 10. **Claim ids.** Every genuine claim carries an L-id (bare slugs are
     ledger-invisible and forbidden). New ids mint from captain-allocated blocks,
-    issued by radio; fresh mints begin at L533. Ledger lint enforces uniqueness
-    at every merge.
+    issued by radio; fresh mints begin at L558 (the captain's registry holds
+    L558–L564 returned unconsumed and grantable). Ledger lint enforces
+    uniqueness at every merge.

@@ -18,7 +18,14 @@ updated: 2026-07-24T02:31:54Z
 
 [[wall/wallb/d4_d5/L206_completion_criterion/_index|..]]
 
-[[wall/wallb/d4_d5/L206_completion_criterion/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L206_completion_criterion/evidence/main.py|main.py]]:
+Re-establishes the 144-cell completion chart (q in {3, 5, 7, 9, 11, 13, 17, 25,
+27} x r <= 8 x both signs) with three independent legs per cell -- criterion
+membership, Pohlig-Hellman minimal-E congruence certificates with full forward
+replays within the cap, and exhaustive full-period scans on FAIL cells -- plus
+the statement counts 87 + 49 + 8, the Theorem D inputs, cross-checks against
+committed pair data, and the byte-stable artifacts (written by full runs only).
+`--quick` r <= 4, ~0.1 s; full ~0.3 s.
 
 ***
 

@@ -18,7 +18,16 @@ updated: 2026-07-24T01:05:00Z
 
 [[g2_divergence/b2/L435_tao_axiom_compliance/evidence/_index|..]]
 
-[[g2_divergence/b2/L435_tao_axiom_compliance/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b2/L435_tao_axiom_compliance/evidence/verify/main.py|main.py]]:
+Three independent legs: an all-N extremal sweep computing the exact
+deviation extremes over every N <= 20000 at (k, m) in {(4, 1),
+(6, 2), (8, 3)} for genuine T, T_minus, and S_W by the
+occurrence-walk method (the primary samples fixed N); the ghost
+certificates recomputed with the exact ceil recursion,
+integer-certified log brackets to N = 10^6, and the v3 identity;
+and an own inhomogeneous fold confirming Ax4^M stabilization stays
+theta_0-free and last-m-blocks-determined on the mixed j = 2 menu
+(1, 7).
 
 ***
 

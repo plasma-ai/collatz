@@ -19,7 +19,18 @@ updated: 2026-07-24T04:46:29Z
 
 [[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/_index|..]]
 
-[[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/main.py|main.py]]:
+independent attack harness, no imports from the claim's evidence:
+every headline constant is re-certified via the classic atanh series
+route the filed evidence declares it avoids, a CF layer is rebuilt
+from an own enclosure, and the Theorem E* iff chain is tested
+end-to-end as a set identity at toy cells including the mirrored
+(11, 7) cell of the realized 17-cycle, with c(V) computed by direct
+affine composition rather than the page's sigma formula. Part-II
+threshold forcing is verified empirically and an own mirrored twin
+walker sweeps odd minima <= 200 exhaustively, finding exactly
+{1, 5, 17}; exact Fraction/integer arithmetic in every decided
+comparison.
 
 ***
 

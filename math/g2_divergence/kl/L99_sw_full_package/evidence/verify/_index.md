@@ -19,7 +19,15 @@ updated: 2026-07-24T02:05:00Z
 
 [[g2_divergence/kl/L99_sw_full_package/evidence/_index|..]]
 
-[[g2_divergence/kl/L99_sw_full_package/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/kl/L99_sw_full_package/evidence/verify/main.py|main.py]]:
+Attack A sweeps the statement-(ii) floor at every integer
+x in [s~, 10^6] for both roots — the primary checks one endpoint
+per root. Attack B implements the untested S_W(5)/S_W(7) variants
+fresh (partition, parity, order iso, conjugacy, BX1/BX3 by forward
+scan, BX2 transport k <= 4) and pushes BX2 to k = 9 on S_W itself;
+attack C is the gauge probe — canonical labels 5*lambda pass
+BX(5, 3) while the proof's literal 2*lambda labels must fail BX2 at
+k = 2.
 
 ***
 

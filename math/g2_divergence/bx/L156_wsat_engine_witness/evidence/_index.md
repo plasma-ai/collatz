@@ -18,7 +18,16 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/bx/L156_wsat_engine_witness/_index|..]]
 
-[[g2_divergence/bx/L156_wsat_engine_witness/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L156_wsat_engine_witness/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, < 0.5 s both modes): builds the surgered
+backward trees at the canonical fenced roots (8 at +1, 4 at -1) to depth
+14 (--quick 10) and checks, edge by edge, genuine labels, Lemma-S
+saturation, 2-Lipschitz with the size floor, the (D1)/(D2) windows, the
+(2/3)C1 violation and additive gap, the ratio floor with injectivity, and
+the fence itself by exact cycle detection. Also reproduces the
+periodic-root refutation of the unfenced form (lap slopes exactly 8/9 and
+2048/2187, injectivity failing at root 10), the drift recursion, and the
+breakage-zone placement integers. Integers and Fractions only.
 
 [[g2_divergence/bx/L156_wsat_engine_witness/evidence/verify/_index|verify/]]:
 Second-route check for L156 from the fresh-context adversarial round: a

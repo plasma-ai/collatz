@@ -18,7 +18,16 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/c2/L432_level4_steered_witness/evidence/_index|..]]
 
-[[g2_divergence/c2/L432_level4_steered_witness/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c2/L432_level4_steered_witness/evidence/verify/main.py|main.py]]:
+From-scratch verifier sharing zero code with the primary: rigidity
+and the certificate re-derived both signs through an explicit 81x81
+transition matrix (entrywise S^T v <= lam v at lam = 44769/50000),
+acyclicity by 3-color DFS with longest odd path exactly 4, exact
+cap/anchor arithmetic, and the mirror identities. Adds the
+decimal-bound tightness probe (the 8406-bit integer-power
+certificate holds and the 8405 version fails), the 54-swap
+schedule-sensitivity sweep, and unfolding to depth 14, beyond the
+primary's 12.
 
 ***
 

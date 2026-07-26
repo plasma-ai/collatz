@@ -18,7 +18,11 @@ updated: 2026-07-24T02:19:15Z
 
 [[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|..]]
 
-[[wall/wallb/d2_d3/L195_instrument_crosscheck/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L195_instrument_crosscheck/evidence/main.py|main.py]]:
+Exact endpoint arithmetic and the core cross-check: match-exact
+agreement of the fresh window evaluator with the canonical L167
+evaluator on 371 seeded-random and 192 kill-family windows, plus the L3
+enclosure, schedule exactness, and the endpoint identity.
 
 ***
 

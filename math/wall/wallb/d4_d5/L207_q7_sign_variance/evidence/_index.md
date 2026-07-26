@@ -18,7 +18,16 @@ updated: 2026-07-24T02:31:54Z
 
 [[wall/wallb/d4_d5/L207_q7_sign_variance/_index|..]]
 
-[[wall/wallb/d4_d5/L207_q7_sign_variance/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L207_q7_sign_variance/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (vendored re-derivations, no code shared
+with L206, exit 0 = green, ~0.4 s full / ~0.1 s --quick): the (7, +1)
+attainment chain (non-Wieferich, ord_{7^r}(2) = 3 * 7^{r-1}, index 2,
+u* a unit square, criterion membership at every r <= 8), the two
+committed witness replays with exact margins, the r = 7, 8 fence
+certificates (E = 189039, 541987) unique in their cosets, the (7, -1)
+emptiness by both the final-step congruence and full-period scans,
+the ord-odd law at all 9 window bases, the q = 3 symmetry legs, and
+the point-coordinate identity e(v) = v_2(v + c/q).
 
 ***
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-26T15:41:46Z
+updated: 2026-07-26T22:24:07Z
 ---
 
 # wall/wallb/d2_d3
@@ -68,18 +68,14 @@ symbolic response exists for it. Parked as vacuous-not-live, not killed;
 schedules with k(x) - log2 x -> +infinity inherit the verdict on the excess
 steps. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]:
-TIER 1 — independent fresh-context verification by the isolated
-vehicle stress.root.wallb_verify2 at the frozen pin c4f6327;
-refutation failed and the whole-statement contract was met.
-L201 (door-3 anchor-family threshold table): every
-polynomial-in-log rate delta(x) = c/t(x)^p still contradicts
-MARF schedule-validity on the anchor (CLIMB) family alone, with
-shallow committed witnesses; the exact survival boundary of the
-anchor face is the correction scale Theta(1/x) — a necessary
-ceiling with an achievable witness, not a sufficient class. The
-budget scissors: p <= 1 forces yet dies by the same cone;
-anchor-surviving Theta(1/x) forces nothing. Map: T, q = 3.
+[[wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: TIER 1 — independent fresh-context verification; refutation
+failed and the whole-statement contract was met. L201 (door-3
+anchor-family threshold table): every polynomial-in-log rate
+delta(x) = c/t(x)^p still contradicts MARF schedule-validity on
+the anchor (CLIMB) family alone; the exact survival boundary of
+the anchor face is the correction scale Theta(1/x) — a necessary
+ceiling with an achievable witness, not a sufficient class.
+Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202_schedule_uniform_kill/]]:
 L202 (D3-UK, the schedule-uniform kill): for every MARF template (K, m, U) with
@@ -99,57 +95,41 @@ the base-family value test, the pure-gamma cycle kill, or a routing to the
 region door finishes. Lemma V (the family start-value formulas) is proved here.
 Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L246_chain_ledger/_index|L246_chain_ledger/]]:
-REFUTED AS STATED — the full frozen law imports L301's tier-0
-alpha-forcing and L247's tier-0 unbounded-chain conclusion; L301
-also fell earlier in the same verification batch.
-L246 (the chain ledger law): horizon windows compose, so
+[[wall/wallb/d2_d3/L246_chain_ledger/_index|L246_chain_ledger/]]: REFUTED AS STATED — the frozen law imports tier-0 rows L301 and
+L247. L246 (the chain ledger law): horizon windows compose, so
 delta-validity telescopes along hop chains; with alpha = 0
-(forced at the horizon, L301) the drop over any length-r chain
-is bounded by boundary 2-adic reads plus osc(gamma) — and on
-chains with both ends == 2 mod 4 by osc(gamma) alone, beta-free.
-Corollary: every valid candidate funnels n0-high orbits linearly
-deep into the 2-adic roots of its negative forms. The door's new
-wall mechanism. Map: T, q = 3.
+(forced, L301) the length-r drop is bounded by boundary 2-adic
+reads plus osc(gamma) — on both-ends == 2 mod 4 chains by
+osc(gamma) alone, beta-free. Corollary: valid candidates funnel
+n0-high orbits linearly deep into the 2-adic roots of their
+negative forms. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]:
-STALE VERIFICATION — L301 and L246, both load-bearing here, were
-refuted as stated; stale is not refuted and the statement stands.
-L247 (the shallow-chain kill): the horizon class s1 at c = 1 —
-the door's only bar-passing schedule — has NO valid member.
-alpha != 0 dies by the L301 slope rows; every alpha = 0
-candidate satisfies r*delta <= osc(gamma) against any
-both-ends-shallow hop chain (L246), and a backward construction
-supplies such chains at every (n0, r). The door's terminal kill;
-the escape from the fixed-template kill and the exposure to the
-chain kill are the same event. Map: T, q = 3.
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]: STALE VERIFICATION — load-bearing L301 and L246 were refuted as
+stated; stale is not refuted and the statement stands. L247 (the
+shallow-chain kill): the horizon class s1 at c = 1 — the door's
+only bar-passing schedule — has NO valid member. alpha != 0 dies
+by the L301 slope rows; every alpha = 0 candidate satisfies
+r*delta <= osc(gamma) against any both-ends-shallow hop chain
+(L246), and a backward construction supplies such chains at
+every (n0, r). Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]:
-STALE VERIFICATION — the consumed L301/L246 rows were refuted as
-stated and L247 is stale; this row is not itself refuted.
-L248 (growth-tied amortization): the amortized/averaged
-decrease shapes over growing windows are a bar-FAIL. Constants
-and vanishing errors drop out of slope extraction; the
-surviving weak cones force alpha = 0 (c = 1) resp.
-alpha = B0 = B1 = 0 (c < 1); chain composition then kills both
-(both-ends-shallow chains at c = 1, fence-free power-of-2
-chains at c < 1), and the per-window-average reading dies by
-slope arithmetic alone. Open band: the reading-A'' correction
-corridor. Map: T, q = 3.
+[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]: STALE VERIFICATION — the consumed L301/L246 rows were refuted as
+stated and L247 is stale; this row is not itself refuted. L248
+(growth-tied amortization): the amortized/averaged decrease
+shapes over growing windows are a bar-FAIL. The surviving weak
+cones force alpha = 0 (c = 1) resp. alpha = B0 = B1 = 0 (c < 1);
+chain composition kills both, and the per-window-average reading
+dies by slope arithmetic alone. Open band: the reading-A''
+correction corridor. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301_horizon_non_closure/]]:
-REFUTED AS STATED — the frozen part-(iii) proof and consequence
-consume tier-0 rows L199, L198, and L247; the independently
-reproduced family arithmetic does not discharge those imports.
-L301 (the horizon non-closure): at the horizon schedule
-k(x) = floor(log2 x) the four class-realizable recession
-families force alpha = 0 (the growth pays the climb gain by
-zeroing the Archimedean atom), and the resulting
-necessary-conditions cone is NONEMPTY — the fixed-template
-kill's LP closure cannot be reproduced through class families
-at c = 1. A non-closure statement about the kill's cone, not a
-validity statement; the class itself is dead by the chain
-ledger (L247). Map: T, q = 3.
+[[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301_horizon_non_closure/]]: REFUTED AS STATED — the frozen part-(iii) proof and consequence
+consume tier-0 rows L199, L198, and L247. L301 (the horizon
+non-closure): at the horizon schedule k(x) = floor(log2 x) the
+four class-realizable recession families force alpha = 0, and
+the necessary-conditions cone is NONEMPTY — the fixed-template
+kill's LP closure cannot be reproduced through class families at
+c = 1. Not a validity statement: the class itself is dead
+(L247). Map: T, q = 3.
 
 ***
 

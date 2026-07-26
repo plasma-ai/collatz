@@ -18,7 +18,14 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/_index|..]]
 
-[[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/main.py|main.py]]: Re-certifies
+every displayed inequality by its own 2^-120 dyadic enclosure
+machinery (integer q-th roots, exact Fractions, no code or constants
+from the primary evidence), including the declared repair at its
+sharp two-sided form 0.99924335 < M(51/128) < 0.99924336. It adds a
+bracket-interior bisection of the floor crossing to width 2^-20 and
+a 500-placement random extension of the termwise floor domination
+beyond the evidence's 3^8 box.
 
 ***
 

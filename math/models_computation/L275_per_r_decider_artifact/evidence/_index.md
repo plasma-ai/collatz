@@ -15,7 +15,13 @@ updated: 2026-07-24T12:16:04Z
 
 [[models_computation/L275_per_r_decider_artifact/_index|..]]
 
-[[models_computation/L275_per_r_decider_artifact/evidence/main.py|main.py]]: ...
+[[models_computation/L275_per_r_decider_artifact/evidence/main.py|main.py]]:
+Bounded exhaustive cycle-face census (exit 0 = green, ~10 s, --full
+n <= 28 ~2 min): every rotation-fixed parity word with m <= 7 odd steps
+and length n <= 24, both signs, solved exactly through the cycle equation
+and orbit-realization filter; the surviving supports must be exactly the
+three known c = -1 cycles and the trivial c = +1 cycle. A bounded
+corroboration of the decider's no-length-cap verdict, not a re-proof.
 
 ***
 

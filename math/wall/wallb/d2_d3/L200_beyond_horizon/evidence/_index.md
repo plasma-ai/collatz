@@ -17,7 +17,15 @@ updated: 2026-07-24T03:20:41Z
 
 [[wall/wallb/d2_d3/L200_beyond_horizon/_index|..]]
 
-[[wall/wallb/d2_d3/L200_beyond_horizon/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L200_beyond_horizon/evidence/main.py|main.py]]:
+Exact-arithmetic verifier (6 checks, exit 0 = green, --quick = full,
+well under a second): exhaustive word pinning at B = 8 (a class mod
+2^B pins exactly B letters and the two lifts diverge at position B),
+a fresh (k, d) = (8, 5) bijection instance with all 2^13 pairs
+distinct, the c = 2 window k0 = 2n - 2 exceeding the full bit budget
+at sampled scales to n = 64, the committed three-member exhibit mod
+2^30 first diverging at position 31 exactly, and a seeded
+random-class pinning probe mod 2^40.
 
 ***
 

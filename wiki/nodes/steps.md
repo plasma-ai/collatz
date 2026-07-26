@@ -4,8 +4,9 @@ desc: |
   The step-structure doctrine: what a step list is and the
   attached/detached distinction with PREPARE as its worked example, the
   fixed nine-step crew loop with its one structural condition, the
-  attack and proportionality invariants, the cache-optimality rationale
-  for the pin layout, and the respect doctrine that governs the crew.
+  attack, altitude, and proportionality invariants, the
+  cache-optimality rationale for the pin layout, and the respect doctrine
+  that governs the crew.
 tags: []
 sources: []
 created: 2026-07-24T22:34:24Z
@@ -153,6 +154,34 @@ the finish path (COMMIT's gates over a done problem) and reserve mode, whose law
 is the node seed's `RESERVE.md` — fractal's reserve mechanism; the `fractal`
 skill documents it — never a step file's.
 
+Every attack swings at its node's own altitude — the altitude law. Altitude is
+the structural level of the problem the node owns: the root attacks the whole
+problem's structure — the reductions, the decompositions, the spine; a front or
+any coordinating manager attacks its kill's shape — the cross-claim structure
+and the area-level mechanisms the kill turns on; a leaf attacks its posed
+sub-problem, at whatever depth the pose runs. A sub-problem discovered below a
+node's altitude is spawn material — recorded, priced, given to a child — never
+the node's next pose: a parent that burrows buys leaf work at a manager's price
+while its subtree spends unsteered, and a leaf that climbs re-derives structure
+its parent owns — a frame a node believes wrong goes up by radio, never into its
+own swing. A heavy-MANAGE iteration poses a smaller question at the same height,
+never a borrowed child's problem. The door-parent rule quoted above is this
+law's instance, not its exception: the door is that parent's altitude. And
+altitude is why the invariant pays — the swing is the node's steering
+instrument: what the attack learns structurally is the evidence REVIEW's steer
+names and MANAGE's re-aims, spawn charges, and kill calls spend, so a parent's
+attack whose findings could not change how the subtree is steered was posed
+below altitude. A pose names its altitude; a steer cites the swing. One dip is
+legal: a below-altitude obstruction squarely on the node's own critical path,
+with no child to own it and none worth commissioning, is attacked at the node's
+own hand, posed by name and priced as a dip — and a second consecutive dip at
+the same spot is a child that should exist, a decomposition defect fixed at
+MANAGE (a leaf's by its parent), never a working altitude. The law binds the
+attack chain, so the scout and the stewards fall outside its subject: the scout
+hunts leads at whatever depth they live — its whole product is spawn material
+for the consumer's triage — and a steward owns a task, never a problem; neither
+holds an altitude.
+
 Proportionality is the same discipline read downstream, not its repeal: effort
 at ATTACK is always full; after it, VERIFICATION spend follows the product.
 CONVERGE and RESOLVE scale their verifying with what there is to verify, and
@@ -163,7 +192,12 @@ proportionality frees, the attack charge spends: the budget a clean win releases
 goes into carrying the problem further, never into decoration. Proportionality
 trims prose, narrative, and derivation beyond the artifacts; it never trims
 coverage — every claim gets its verdict and every stated computation its re-run,
-exactly as pricing law trims the attack's scope, never the checks.
+exactly as pricing law trims the attack's scope, never the checks. Time obeys
+the same law: a turn runs as long as its pose is still paying — a
+breakthrough-sized pose earns its hours, and a bounded chore ends when its
+done-condition lands. Ending early with the job done is discretion; stretching a
+done job is padding; and a big pose abandoned at the first plateau is the
+costliest cut of all.
 
 ## The cache rationale
 

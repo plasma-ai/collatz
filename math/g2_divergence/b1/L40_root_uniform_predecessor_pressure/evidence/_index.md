@@ -17,7 +17,12 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|..]]
 
-[[g2_divergence/b1/L40_root_uniform_predecessor_pressure/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L40_root_uniform_predecessor_pressure/evidence/main.py|main.py]]:
+Exact-integer verification of the two load-bearing certificates 2^14 <= 3^9 and
+22^9 <= 2^80 with the frontier rejection at exponent 29/128, Lemmas A, B, D,
+and E exhaustively against brute predecessor sweeps, and the theorem's floor
+P_m(x) >= (1/4)(x/m)^(9/40) at real-x resolution over a battery of fertile
+roots via the arrival-point reduction. `--quick` ~0.2 s, full ~3 s.
 
 ***
 

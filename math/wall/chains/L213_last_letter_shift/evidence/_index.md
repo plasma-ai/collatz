@@ -17,7 +17,13 @@ updated: 2026-07-23T20:15:09Z
 
 [[wall/chains/L213_last_letter_shift/_index|..]]
 
-[[wall/chains/L213_last_letter_shift/evidence/main.py|main.py]]: ...
+[[wall/chains/L213_last_letter_shift/evidence/main.py|main.py]]: Exact-integer
+verification of Lemma L at r <= 6, Theorem S chain by chain on the 422
+backward-walk chains at r <= 4, E <= 20 (the down-shifted and blocked splits,
+both signs), the 60 in-range Theorem S+ table pairs, and the exact r = 1 case;
+full mode adds the 319310-word extended tower sweep with the zero-undercut
+blocked hunt. `--quick` ~0.15 s, full ~0.7 s; r = 5 sits beyond every cap
+checked here.
 
 ***
 

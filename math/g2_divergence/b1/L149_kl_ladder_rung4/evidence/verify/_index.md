@@ -19,7 +19,16 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/b1/L149_kl_ladder_rung4/evidence/_index|..]]
 
-[[g2_divergence/b1/L149_kl_ladder_rung4/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L149_kl_ladder_rung4/evidence/verify/main.py|main.py]]:
+seven-leg harness whose pinned data (term tables, class vector,
+weights, c_4) is parsed from the filed `_proof.md` text, never from
+the primary evidence: re-derives all 54 term tables from the mod-81
+window rule, verifies the PINNED weights (integer-sound at Q = 64 and
+Q = 2048, within 1e-9 of target via two-sided 2^-80 enclosures — a
+check the primary never makes), recomputes every certificate margin
+exactly, certifies both c_4 arms with tightness, and certifies both
+frontier failures at UPPER-bound weights, closing the primary's
+one-sided frontier control. Exit 0 iff every leg passes.
 
 ***
 

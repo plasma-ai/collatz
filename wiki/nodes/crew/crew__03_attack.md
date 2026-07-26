@@ -36,6 +36,11 @@ effort: max
 
 ## Attack
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the attack step: one full-force attempt at the mathematical objective
 this iteration's plan poses. Read this iteration's plan(s) in `$PLANS_DIR` — the
 files headed with the current `$ITER_REF` (`fractal plan list` names them),
@@ -71,7 +76,11 @@ output. The step's specifics:
   — the wall it works behind and only the walled doors it reopens — toward its
   stated done-condition. Do not widen the problem or drift to an easier adjacent
   one; if the posed route proves dead, that is a result to record precisely, not
-  a license to wander.
+  a license to wander. The same fence reads downward: a separable
+  sub-problem you uncover that is sized for a node below this one is spawn
+  material — record it in the summary with its shape and what it blocks,
+  never adopt it as this run's target; grind below the pose only where the
+  obstruction blocks the posed done-condition.
 - **A plan that poses no attack is a defect — fail loud, never self-pose.**
   Every plan poses your sub-problem, management-heavy plans included; if you
   cannot find the pose across this iteration's plans, that is a PLAN defect, not

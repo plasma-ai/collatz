@@ -17,7 +17,14 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/c1/L36_child_count_identity/_index|..]]
 
-[[g2_divergence/c1/L36_child_count_identity/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L36_child_count_identity/evidence/main.py|main.py]]: Exact
+integer checks of the floor formula (I) and class-resolved identity
+(II) against brute enumeration on adversarial boundary cutoffs, both
+signs; the level-up determination of (eps, c_0) with its uniform
+sharpness witness; constructed r = 0 full windows; the (IV)(a) and
+(IV)(b) closure and scale-split witnesses including the cousin
+triple; and the composition census over the odd tree above 1 (node
+count and class split mod 3, to 10^4 quick / 10^5 full).
 
 [[g2_divergence/c1/L36_child_count_identity/evidence/verify/_index|verify/]]:
 Second-route check for L36, preserved from the fresh-context adversarial

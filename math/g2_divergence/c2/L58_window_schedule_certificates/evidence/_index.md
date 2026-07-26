@@ -19,7 +19,15 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/c2/L58_window_schedule_certificates/_index|..]]
 
-[[g2_divergence/c2/L58_window_schedule_certificates/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L58_window_schedule_certificates/evidence/main.py|main.py]]:
+Deterministic verifier (exit 0 = green, ~4 s quick / ~90 s full): Lemma A
+inequalities and the exact partition identity on backward-BFS tree data (both
+signs, k in {2, 5}), the Lemma B residues, the P1 regression reproducing the
+L15 certificate table bit-identically, the windowed k = 2 row certified fresh
+(r^2500 >= Bhi^917, gamma 3668/10000 > 283/1000), Lemma C on true-tree grids,
+the P2 emptiness sweep over all 16383 retirement subsets at D = 4, Corollary S
+sign transport, the R2 split exhibit, and every stored k = 2..9 witness asset
+re-verified by exact flow recursion and exponent test.
 
 [[g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|verify/]]:
 Second-route check for L58 from the fresh-context adversarial round: an

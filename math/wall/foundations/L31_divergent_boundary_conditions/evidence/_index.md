@@ -19,7 +19,15 @@ updated: 2026-07-23T20:26:55Z
 
 [[wall/foundations/L31_divergent_boundary_conditions/_index|..]]
 
-[[wall/foundations/L31_divergent_boundary_conditions/evidence/main.py|main.py]]: ...
+[[wall/foundations/L31_divergent_boundary_conditions/evidence/main.py|main.py]]:
+Exact orbit sweeps verifying the recursion algebra, golden-mean ceiling,
+de-logarithmed floor chain, and growth envelope at every C-step (exhaustive
+small starters, the six path records, deterministic 128-bit starters),
+tightness witnesses, the convergent tail alpha_k -> 1/3, the C/T recoding
+ledger in exact Fractions, the 0-run/valuation identity, the cycle facts
+(including the two 3n - 1 cycles with reversed comparisons), and
+10^5-denominator power certificates for every quoted logarithm truncation.
+~0.5 s quick, ~3 s full.
 
 ***
 

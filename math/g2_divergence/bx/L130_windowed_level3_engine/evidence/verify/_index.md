@@ -19,7 +19,15 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/bx/L130_windowed_level3_engine/evidence/_index|..]]
 
-[[g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/main.py|main.py]]:
+Re-implements the tables, T3R, and the DP from _proof.md's text
+alone (no imports from the primary): value iteration with bisection
+brackets the feasibility threshold q* inside the claimed bracket,
+and an exact adversarial DP takes the true minimum frontier count
+over ALL per-node lift policies against the theorem's demand at
+every root class, both gauges. Boundary probes check U_INT
+feasibility at q = 100477/78/79 and grid-step tightness
+(4/3 <= 2^(27/64) but not 2^(26/64)).
 
 ***
 

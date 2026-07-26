@@ -15,7 +15,12 @@ updated: 2026-07-26T10:12:00Z
 [[g2_divergence/L548_pointwise_strata_floor_repair/_index|..]]
 
 [[g2_divergence/L548_pointwise_strata_floor_repair/evidence/main.py|main.py]]:
-...
+Fresh finite checks of every finite-checkable seam: the signed affine fold,
+suffix pinning, and NPT congruence/floor; fixed points versus realized
+cycles; the exhaustive both-sign cycle-minimum census; BTF pivots with the
+actual-follower exception; K-RUN/K-TAIL and the DIV algebra; both
+subcritical SI-window bounds; the two wording-regression witnesses; and the
+F1 coset-segment identity.
 
 ***
 

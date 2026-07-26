@@ -19,7 +19,16 @@ updated: 2026-07-25T00:56:51Z
 
 [[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|..]]
 
-[[g0_cycles/L188_ostrowski_anchor_dichotomy/evidence/main.py|main.py]]: ...
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/evidence/main.py|main.py]]:
+Deterministic verifier (exit 0 = green, ~1 s quick / ~5 s full): the certified
+CF ladder of log2 3 (depth 62 quick / 202 full) with its eta sign pattern, the
+window-lemma numerics, anchor and even-site floors exactly attained by their
+convergent-difference witnesses across the cap table, the cap-9 two-case-split
+necessity exhibit, the (19, 22) regression onto L187's threshold, exhaustive
+dichotomy/floor/support scans of every b below q_9 and q_10 (q_12 full), the
+26-hit two-sided rung-15601 window census, and the R*-pilot singleton census
+at cap 23. Exact integer/Fraction arithmetic with certified log2 3 enclosures;
+no floats.
 
 ***
 

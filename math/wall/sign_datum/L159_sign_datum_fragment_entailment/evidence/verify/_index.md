@@ -19,7 +19,16 @@ updated: 2026-07-24T02:30:00Z
 
 [[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/_index|..]]
 
-[[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify/main.py|main.py]]: ...
+[[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify/main.py|main.py]]:
+three attack surfaces in exact integer arithmetic: a shortcut-free
+LTE recompute (v2(3^N +- 1) from the full bigint, no pow-mod on the
+verdict path, product-split identity on every even N, growth along
+N = 2^k, the mod-8 dichotomy recovered from direct values); the
+Lemma 4 fence sweep proving the off-fence failure set exact on both
+strata and both signs, with affine- and congruence-cut mutants each
+rejected by an on-fence counterexample; and the sign-swap twin
+closing the minus side at every B via N = 2^B, plus sigma-parity
+forcing both signs. Exit 0 = the attack failed to refute.
 
 ***
 

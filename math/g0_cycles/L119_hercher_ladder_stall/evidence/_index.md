@@ -18,7 +18,15 @@ updated: 2026-07-23T17:39:29Z
 
 [[g0_cycles/L119_hercher_ladder_stall/_index|..]]
 
-[[g0_cycles/L119_hercher_ladder_stall/evidence/main.py|main.py]]: ...
+[[g0_cycles/L119_hercher_ladder_stall/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green): the re-authored Hercher Theorem-21/Lemma-22 ladder
+in exact rational arithmetic -- the certified continued-fraction constants, the
+seven-round calibration gate, the m = 92 stall at 2^71 - 1 below the certified
+ceiling with the strategy-independent certificate and semiconvergent rung
+anatomy, the by-product fixpoints, the sharp 2^74 - 1 floor exclusion, and the
+Cor-24 line-3 defective-print certificate. `--quick` (default) 56 checks, about
+1-2 s; `--full` 68 checks, about 3-5 s, adding the one-bit floor brackets m =
+92..100 and the transition pair.
 
 ***
 

@@ -17,7 +17,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/c1/L106_deviation_cell_derivation/evidence/_index|..]]
 
-[[g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/main.py|main.py]]:
+three-leg attack re-implemented from the statement alone, with both
+rigs simulated step-by-step (no affine shortcuts): verifies the m = 3
+deviation table at l = 15..20 — the region the primary's direct leg
+(l <= 14) never reaches, where the (16,6) and (17,6) cells live —
+tests the closed-form trichotomy at fresh m in {7, 9, 11, 13} against
+direct two-rig simulation, and checks the window dictionary by exact
+set equality at m = 7, 9. Exit 0 iff the attack fails to kill;
+`--quick` trims only leg A's top level 20 -> 17.
 
 ***
 

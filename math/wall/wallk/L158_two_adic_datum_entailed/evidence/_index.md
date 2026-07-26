@@ -15,7 +15,10 @@ updated: 2026-07-23T20:35:43Z
 
 [[wall/wallk/L158_two_adic_datum_entailed/_index|..]]
 
-[[wall/wallk/L158_two_adic_datum_entailed/evidence/main.py|main.py]]: ...
+[[wall/wallk/L158_two_adic_datum_entailed/evidence/main.py|main.py]]:
+Exact-integer closure equality and orders of 3 mod 2^k, the -1
+dichotomy, the LTE cap and ruler, the sigma-variance contrast, the
+Catalan-face inventory, and the no-port-axioms marker.
 
 ***
 

@@ -19,7 +19,13 @@ updated: 2026-07-23T18:05:00Z
 
 [[models_computation/L70_negation_pairing_law/_index|..]]
 
-[[models_computation/L70_negation_pairing_law/evidence/main.py|main.py]]: ...
+[[models_computation/L70_negation_pairing_law/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~50 s): exhaustive word
+transport (l <= 18) and state transport with the exceptional class (l <= 16),
+the full-precision set surgery and count identity (l <= 20), the boundary
+deviation law against brute-force mod-2^j counts (l <= 24, j <= 8) with the 12
+recorded m = 3 cells and the m = 5 sign-flip pattern pinned, and three
+mutation-falsifiability probes.
 
 ***
 

@@ -19,7 +19,16 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/zeta/L440_truncated_explicit_formula/evidence/_index|..]]
 
-[[g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/main.py|main.py]]:
+four-leg attack working from raw letters, independent of the halo
+law: closes the per-y identity over EVERY residue y mod 2^cap for
+A <= 6 at three cap choices (including the boundary cap = A), both
+signs — closing the y in Z_2 quantifier at these depths where the
+primary samples; counts blind-range survivors at small windows
+including the L = A edge; checks the deep range against a direct
+orbit-closure cycle finder that consumes no census list; and surveys
+the A > L corner outside the claimed hypothesis. Prints a witness and
+exits nonzero on any failure of the first three legs.
 
 ***
 

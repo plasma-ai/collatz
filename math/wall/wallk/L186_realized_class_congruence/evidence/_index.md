@@ -18,7 +18,15 @@ updated: 2026-07-23T21:00:00Z
 
 [[wall/wallk/L186_realized_class_congruence/_index|..]]
 
-[[wall/wallk/L186_realized_class_congruence/evidence/main.py|main.py]]: ...
+[[wall/wallk/L186_realized_class_congruence/evidence/main.py|main.py]]:
+Exact-integer verifier (deterministic, exit 0 = green, ~0.1 s either
+mode): the congruence rho == c 2^E mod 3^r, the margin identity, and
+two-way rho agreement on every chain of a both-sign INTO-1 census
+(full caps r <= 4, E <= 20), disjointness of 2^E and -2^E mod 3^r,
+the per-class minima census (43 shared classes, 43/43 differ), the
+headline minima, the shift fact 2^(3^(r-1)) == -1 mod 3^r for
+r = 1..6, and the door's 60/60 shift-table exhibit with its explicit
+r = 4 fence.
 
 ***
 

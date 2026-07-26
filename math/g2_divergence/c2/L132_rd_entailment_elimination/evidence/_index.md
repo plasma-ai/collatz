@@ -15,7 +15,13 @@ updated: 2026-07-23T21:32:13Z
 
 [[g2_divergence/c2/L132_rd_entailment_elimination/_index|..]]
 
-[[g2_divergence/c2/L132_rd_entailment_elimination/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L132_rd_entailment_elimination/evidence/main.py|main.py]]:
+Exact-integer checks: the forced run-length parity function on shunt-ray
+spines and independently in the true tree (both signs, dead cone included),
+the free-word negative control violating (ix)_par, schedule independence on
+generic level-9 R1 fragments under three deterministic adversary schedules,
+and the ceiling combinatorics (floor(B/2) + 1)^d with its exact factor-2 gain
+for d <= 5, B <= 24. ~0.1 s.
 
 ***
 

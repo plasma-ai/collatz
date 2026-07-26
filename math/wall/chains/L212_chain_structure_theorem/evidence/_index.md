@@ -17,7 +17,14 @@ updated: 2026-07-23T20:11:41Z
 
 [[wall/chains/L212_chain_structure_theorem/_index|..]]
 
-[[wall/chains/L212_chain_structure_theorem/evidence/main.py|main.py]]: ...
+[[wall/chains/L212_chain_structure_theorem/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.15 s, full ~0.6 s): soundness of all 422
+backward-walk chains by forward replay with the margin identity, the 2-adic
+peel determination, the tower-realization set equality over all 12390
+composition words plus the full-mode r = 4, E <= 24 strip, the residue collapse
+at k <= 6 / j <= 2 with its two-sided fence probe, the anchor identity with the
+14 bar-attaining +1 chains, and the class census with the 55 pinned minima
+re-derived.
 
 ***
 

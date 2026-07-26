@@ -17,7 +17,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/c2/L162_pin_graft_calculus/_index|..]]
 
-[[g2_divergence/c2/L162_pin_graft_calculus/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L162_pin_graft_calculus/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~1 s full /
+~0.1 s --quick): a fresh Perron certificate T v <= (191/250) v for
+the steered schedule, the cap constant K against the 894/907 floors
+and the 1814 cap-composition instances, sigma*-unfolding forest boxes
+with per-element R1 laws and exact count additivity, the anchor ray
+and pin element, the G1 stability instances including the
+<=-constant inflation exhibit (2q > q), and the G2 integrality
+dichotomy data ((64, 73), (2, 11), and the (64, 73, 82) triple).
 
 ***
 

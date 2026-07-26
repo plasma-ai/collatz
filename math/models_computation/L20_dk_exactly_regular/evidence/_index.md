@@ -19,7 +19,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L20_dk_exactly_regular/_index|..]]
 
-[[models_computation/L20_dk_exactly_regular/evidence/main.py|main.py]]: ...
+[[models_computation/L20_dk_exactly_regular/evidence/main.py|main.py]]:
+Exact-integer verifier (deterministic, exit 0 = green, ~13 s full /
+~0.2 s --quick): the prefix affine identity and Terras bijection to
+j <= 12, the descent threshold form T^j(n) < n iff n d > rho, the
+constructed complete DFA against the direct orbit oracle
+(exhaustively, on a threshold-straddling per-class sweep, and at deep
+high-part members for k = 16, 18), the exact minimal state counts
+5..645 at even k = 2..18 with the M_c in {0, 1} census, and two
+mutation probes proving the sweep catches a false machine.
 
 [[models_computation/L20_dk_exactly_regular/evidence/verify/_index|verify/]]:
 Second-route check for L20, preserved from the fresh-context adversarial

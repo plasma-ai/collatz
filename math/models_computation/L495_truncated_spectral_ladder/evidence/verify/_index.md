@@ -19,11 +19,31 @@ updated: 2026-07-23T20:18:07Z
 
 [[models_computation/L495_truncated_spectral_ladder/evidence/_index|..]]
 
-[[models_computation/L495_truncated_spectral_ladder/evidence/verify/l434.py|l434.py]]: ...
+[[models_computation/L495_truncated_spectral_ladder/evidence/verify/l434.py|l434.py]]:
+the verifier's own spectral engine, built from the sibling statement
+plus proof-free derivations with no author evidence code read: CF
+digits of log_m 2 by exact rational power comparison, Berkowitz
+division-free characteristic polynomials where the authors use
+Bareiss + Faddeev-LeVerrier, an own Sturm chain over Fraction,
+primitivity by boolean powers with a Wielandt cap, and the envelope
+re-derived via direct weighted row sums.
 
-[[models_computation/L495_truncated_spectral_ladder/evidence/verify/l435.py|l435.py]]: ...
+[[models_computation/L495_truncated_spectral_ladder/evidence/verify/l435.py|l435.py]]:
+the frozen checker, built from the statement text alone with the
+grid pinned before any author surface was opened, importing the
+l434 engine above: phase `p1` covers all 44 rungs (squarefree chi,
+Sturm-isolated dominant root, primitivity at every rung including
+E = 1, strict envelope in two forms, strict monotonicity, the
+flagship gap by exact common-power comparison, slope-1/2
+m-independence); `orig` adds interpolating rungs E = 11..15 and a
+53/84 spot ladder; `mut` plants violations (see the harness-bug
+disclosure below).
 
-[[models_computation/L495_truncated_spectral_ladder/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L495_truncated_spectral_ladder/evidence/verify/run.py|run.py]]:
+the gate wrapper: runs the frozen checker's `p1` phase (the full
+statement grid) in a scratch cwd, parses the JSON violations list
+the frozen script prints but never exits on, and exits nonzero iff
+the list is nonempty.
 
 ***
 

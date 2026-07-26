@@ -19,7 +19,14 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/zeta/L268_chi_completeness_rotation/evidence/_index|..]]
 
-[[g2_divergence/zeta/L268_chi_completeness_rotation/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L268_chi_completeness_rotation/evidence/verify/main.py|main.py]]: A
+fresh-c harness re-derived with no import of the claim's evidence
+code, attacking eleven moduli the primary never touches (composite
+and 3-divisible c included, 59 hit-rotations on gcd(|c|, |d|) > 1
+cells). Per modulus it enumerates criterion hits over provably
+complete word windows, realizes every hit by exact orbit simulation,
+checks necklace closure with all rotation-value laws, and runs a
+criterion-free converse orbit sweep plus a sweep-miss leg.
 
 ***
 

@@ -19,9 +19,22 @@ updated: 2026-07-24T03:39:31Z
 
 [[g2_divergence/realization/L89_level2_density_barrier/evidence/_index|..]]
 
-[[g2_divergence/realization/L89_level2_density_barrier/evidence/verify/census_legs.py|census_legs.py]]: ...
+[[g2_divergence/realization/L89_level2_density_barrier/evidence/verify/census_legs.py|census_legs.py]]: The
+verifier's cleaned census-legs companion, standalone: an upper
+Collatz-Wielandt certificate from its own implementation, an
+independent cap-constant recompute (must be <= 907), census-margin
+stability at y in {907, 5000, 20000}, rigidity at k = 6, 7 --
+beyond the primary's k <= 5 -- both signs with independently
+recomputed integer-power decimals, and the minimum-element-size
+structure leg (no census element below 1211/3).
 
-[[g2_divergence/realization/L89_level2_density_barrier/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/realization/L89_level2_density_barrier/evidence/verify/main.py|main.py]]: The
+verifier's final fixed legs: a two-sided Collatz-Wielandt bracket
+on the live-block restriction of sigma*, confirming the slack under
+the pinned 191/250; the exact 3-way minimizer tie made explicit by
+live-block identity (dead-block routing cannot move the Perron
+root); and exact trace certificates strictly separating the
+remaining 24 schedules -- no floating-point estimates anywhere.
 
 ***
 

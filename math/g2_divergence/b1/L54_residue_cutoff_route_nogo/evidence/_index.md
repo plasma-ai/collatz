@@ -17,7 +17,15 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/b1/L54_residue_cutoff_route_nogo/_index|..]]
 
-[[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/main.py|main.py]]: Exact
+integer re-derivation of the four channels: child-count primitives
+against brute force in both signs, the 27-witness with the exact
+Within/Memb anchors 515/1411 at (5, 3000), S3 escape-fraction
+brackets at x = 10^4 (quick) and 10^6 (full), the S1
+floor-T/blind-B system run to depth 12 (h <= 3, both signs) showing
+every certified bound trivial (N_up > x), S2 steelman inflation
+within (1, 3^h] and the stated full-mode brackets, and the
+sign-blind calibration counts 162122/174392 at 10^6.
 
 [[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/_index|verify/]]:
 Second-route check for L54, preserved from the fresh-context adversarial

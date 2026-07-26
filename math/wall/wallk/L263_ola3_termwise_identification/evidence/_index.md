@@ -18,7 +18,11 @@ updated: 2026-07-23T22:27:09Z
 
 [[wall/wallk/L263_ola3_termwise_identification/_index|..]]
 
-[[wall/wallk/L263_ola3_termwise_identification/evidence/main.py|main.py]]: ...
+[[wall/wallk/L263_ola3_termwise_identification/evidence/main.py|main.py]]:
+Exact truncated-polynomial menu identities, kill-smallest as the
+termwise minimum, the channel closed forms, the menu/placement-gap
+bijection by independent counts, and the certified 2^-160 brackets
+pinning theta* in (407/1024, 408/1024).
 
 ***
 

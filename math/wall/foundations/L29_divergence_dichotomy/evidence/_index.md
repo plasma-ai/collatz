@@ -17,7 +17,11 @@ updated: 2026-07-23T20:08:23Z
 
 [[wall/foundations/L29_divergence_dichotomy/_index|..]]
 
-[[wall/foundations/L29_divergence_dichotomy/evidence/main.py|main.py]]: ...
+[[wall/foundations/L29_divergence_dichotomy/evidence/main.py|main.py]]:
+Exact-integer checks of the bounded-horn dip sweep, the exhaustive (iv)
+congruence bridge at every level in range, per-level valuation
+realizability to j = 60, most-recent-odd valuation bookkeeping, the -1/3
+funnel-point identities, and the {-1, -2} cycle.
 
 ***
 

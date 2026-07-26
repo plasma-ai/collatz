@@ -17,7 +17,12 @@ updated: 2026-07-24T04:56:17Z
 
 [[g2_divergence/div/L170_size_forced_concentration/_index|..]]
 
-[[g2_divergence/div/L170_size_forced_concentration/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L170_size_forced_concentration/evidence/main.py|main.py]]:
+Exact-arithmetic verifier (exit 0 = green, ~0.6 s full): pointwise
+concentration (a) with both TV lower bounds on the 41-step orbit of 27, window
+concentration (b) on a fresh 5x+1 window, the wedge corollary (c) end-to-end on
+the 5x+1 orbit of 9, and 6-decimal certification of the displayed constants
+theta* and sigma by integer power comparison.
 
 [[g2_divergence/div/L170_size_forced_concentration/evidence/verify/_index|verify/]]:
 Second-route check for L170 from the fresh-context adversarial round: exact

@@ -19,7 +19,14 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/_index|..]]
 
-[[g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/verify/main.py|main.py]]:
+Re-certifies all eleven mass facts with an independent bracket
+engine (float-proposed, exactly-verified dyadic brackets from
+pure-Fraction q-th-power bisection; no decimal module anywhere) and
+pins theta* to width 2^-13 strictly inside the claimed bracket.
+Adds a geometric-sum stress test by exhaustive enumeration of the
+pessimal-consistent instance at x = 2^30 and a realization/phase
+census at k <= 20, w <= 2e6, deeper than the primary evidence.
 
 ***
 

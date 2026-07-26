@@ -17,7 +17,15 @@ updated: 2026-07-23T21:04:26Z
 
 [[g2_divergence/c1/L163_affine_filtration_growth/_index|..]]
 
-[[g2_divergence/c1/L163_affine_filtration_growth/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L163_affine_filtration_growth/evidence/main.py|main.py]]: Exact
+integer verifier (no floats, well under 1 s): both u = 5 witness pairs
+(K = 24 and K = 30) rebuilt end-to-end from raw integers -- every sigma_1
+affine bit equal across the pair, the full D2 exactness scan finding exactly
+one differing aligned coordinate, well-formedness of selector and pullback
+bits, and the (v = 13, m' = 2) decider agreeing per node in child and parent
+form while differing across the pair, with the exact-equality anatomy at both
+scales. Default mode adds the x = 100003 sweep corroborating sigma_1's
+one-generation exactness.
 
 ***
 

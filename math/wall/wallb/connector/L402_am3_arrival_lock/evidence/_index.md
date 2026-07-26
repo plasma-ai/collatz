@@ -15,7 +15,10 @@ updated: 2026-07-24T12:16:04Z
 
 [[wall/wallb/connector/L402_am3_arrival_lock/_index|..]]
 
-[[wall/wallb/connector/L402_am3_arrival_lock/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L402_am3_arrival_lock/evidence/main.py|main.py]]:
+Exhaustive exact-integer sweep establishing the clause-(i) word
+constant: 2^(s+v_s) m_s mod 3^o(s) is constant on every realized
+parity-word class.
 
 ***
 

@@ -18,7 +18,14 @@ updated: 2026-07-26T15:41:46Z
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|..]]
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~1 s): the L3 enclosure by
+integer power comparison, the LTE closed forms, the four family grids at the
+horizon with per-member closed-form assertions (members beyond 2^190 in full
+mode), the ladder reads 2 + s, the conditional cone with its interior point and
+the B1-domination demonstration, the depth-budget bijection at (6, 4), (10, 6),
+and (12, 4), and the exhaustive deep-ender censuses at bitlen 16/18/20
+re-derived against the recorded counts.
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/verify/_index|verify/]]:
 Candidate independent verification code: horizon-family/depth-budget

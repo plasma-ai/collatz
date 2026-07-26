@@ -20,7 +20,14 @@ updated: 2026-07-24T00:04:16Z
 
 [[wall/value_floors/L472_mean_lag_floor_cap3/_index|..]]
 
-[[wall/value_floors/L472_mean_lag_floor_cap3/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L472_mean_lag_floor_cap3/evidence/main.py|main.py]]: Exact
+integer-pair arithmetic throughout (a + b c with c = log2(124/41); signs by
+one big-integer compare): the positivity and threshold identities of the cap-3
+floor cell tau_3 < 14, the exceptional l = 3 cell with its positive soundness
+gap, word-level ramp re-verification 4O <= 3l - 6 over l = 2..20, chain and
+exceptional-cell rationing at the (9, 14) floor, tolls and deficits, cross-cap
+monotonicity, and the in vivo battery classing realized segments by lag. ~0.5
+s quick, ~1 s full.
 
 ***
 

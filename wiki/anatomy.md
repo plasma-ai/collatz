@@ -40,6 +40,7 @@ them in the same commit; lint and the reference linter catch strays.
 math/<area>/L<id>_<slug>/
 ├── _index.md          # REQUIRED: all metadata + statement + standing prose
 ├── _proof.md          # conventional: the proof, when one exists
+├── _refutation.md     # conventional: the refutation, when one exists
 ├── <freely named>.md  # supporting pages
 ├── evidence/
 │   ├── main.py        # verification entry point: exit 0 = green
@@ -49,15 +50,19 @@ math/<area>/L<id>_<slug>/
 ├── leads/<slug>/      # one durable observation per lead (see Leads and routes)
 ├── routes/<slug>/     # one researched approach per route; same ladder shape
 └── doors/<slug>/      # one approach per door; same shape, minus doors/ and
-                       # minus _proof.md (claims stay the fundamental object)
+                       # minus _proof.md/_refutation.md (claims stay the
+                       # fundamental object)
 ```
 
 `_index.md` frontmatter carries: `id` (L-number, immutable, next unused
 integer), `statement` (exact prose, map convention named), `status` (open |
 proved | refuted), `tier` (0/1/2; absent while open), `lean` (decl name, when
-formalized), `depends_on` (claim ids). The body: significance, how to verify,
-current standing, and the roadmap — timeless prose. A dead end reads like a
-textbook: this cannot work, because xyz.
+formalized), `depends_on` (claim ids). An optional `standing` key takes exactly
+one sanctioned value, `stale` — a refuted premise has invalidated the claim's
+verification: the ledger row carries the mark, and the row warrants nothing
+until re-verified. The body: significance, how to verify, current standing, and
+the roadmap — timeless prose. A dead end reads like a textbook: this cannot
+work, because xyz.
 
 Every claim's body carries a `## Roadmap` section: the claim's work state at a
 glance. Checkbox items — `[x]` delivered, `[ ]` open — followed by a short
@@ -69,21 +74,28 @@ session references; a checked box is a current fact, not a log entry, and
 delivered items fold into the standing prose (or drop) whenever the section is
 rewritten. A closed claim with nothing open says so in one line.
 
-`_proof.md` is reserved for claims — only propositions have proofs. The
-canonical proof is a judgment call; alternates live as supporting pages.
+`_proof.md` and `_refutation.md` are reserved for claims — only propositions
+have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
+on a refuted-as-stated row the original argument remains the artifact of record;
+`_refutation.md` holds the disproof itself — the counterexample, the
+failed-premise walkthrough, the killing computation — and the two may coexist on
+one claim. The canonical proof is a judgment call; alternates live as supporting
+pages.
 
 ## Leads and routes
 
 The approach ladder is **lead → route → door**: an observation worth the shared
 record files as a lead, research that makes it actionable promotes it to a
-route, and commitment — funded work pushing on it — makes it a door. The first
-two rungs live under the claim as two graded folders, one directory per idea,
-and every rung shares one directory shape, so promotion is a `git mv`: the
-directory moves whole, its `_index.md` opening is rewritten for the new rung,
-and links move in the same commit — never a pointer stub left behind, and the
-source folder's card rewritten to match what remains (or removed with an emptied
-folder) in the same commit. A lead or route directory is the claim shape again,
-minus `doors/`, minus `_proof.md`, and minus nested `leads/`/`routes/` of its
+route, and commitment makes it a door: whoever prices funded work on an approach
+— the owning front, or the captain where no front owns the ground — files the
+door in the same motion, before the work starts. The first two rungs live under
+the claim as two graded folders, one directory per idea, and every rung shares
+one directory shape, so promotion is a `git mv`: the directory moves whole, its
+`_index.md` opening is rewritten for the new rung, and links move in the same
+commit — never a pointer stub left behind, and the source folder's card
+rewritten to match what remains (or removed with an emptied folder) in the same
+commit. A lead or route directory is the claim shape again, minus `doors/`,
+minus `_proof.md`/`_refutation.md`, and minus nested `leads/`/`routes/` of its
 own — a lead about a route is a sharper route, never a sub-lead — and most
 entries are a lone `_index.md`. An entry's slug never takes the claim
 directory's `L<n>_` form — the ledger generator pattern-matches that shape at
@@ -127,7 +139,8 @@ or refuted — the ladder closes with it: entries the closing fact moots are
 marked dead citing it or pruned, and material of independent value graduates to
 its own claim. The scout loop's grading pass is the canonical filing machinery
 ([[nodes/scout/scout__05_review|scout__05_review]]); door creation belongs to
-the work that commits.
+the funding decision — the pricer files the door, in the same motion, before the
+work starts.
 
 ## Doors
 
@@ -137,7 +150,11 @@ prose judgment when it is not; the difference is visible and deliberate),
 **dormant** (nothing wrong, nobody has pushed). Status lives in the door's
 `_index.md` frontmatter as `status:` with exactly one of those three words;
 every nuance — conditionality, convention-sensitivity — lives in body prose,
-never in the status value. Dead ends are graded, not forbidden: a walled door
+never in the status value. An open door receiving funded work states its bar —
+the fixed, mechanical test agreed before the pushing begins
+(`helm/doctrine.md`'s door law) — in its own `_index.md` prose before the work
+is priced, and the bar is edited only as a deliberate grade correction, the same
+law that binds walling prose. Dead ends are graded, not forbidden: a walled door
 whose brick is not airtight states in that prose the condition that would
 justify digging again, and reopening is legitimate exactly by meeting the stated
 condition, recorded on the reopening work with the wall cited. The reopen never

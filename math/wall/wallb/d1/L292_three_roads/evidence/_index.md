@@ -19,7 +19,15 @@ updated: 2026-07-24T02:08:07Z
 
 [[wall/wallb/d1/L292_three_roads/_index|..]]
 
-[[wall/wallb/d1/L292_three_roads/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L292_three_roads/evidence/main.py|main.py]]: 16
+exact-integer/Fraction checks over every load-bearing numeric of the joint
+theorem: the TR-0 constants m_D(alpha, S) with the committed headline pins, the
+total-and-exclusive TR-1 trichotomy sweep on the battery plus the DEEPTOP
+window with both DL3c refinements at every dipped cell, the TR-c pigeonhole
+grid at the gap witness (1/3, 1/45), the TR-2 R2 mechanism on the G4 witness
+with the exact deferral-ledger identity, the TR-3 witness family eng(t, 1)
+firing the depth horn at every member, and the TR-4 confrontation on the
+DEEPTOP stretch. `--quick` ~0.5 s, full ~1 s.
 
 ***
 

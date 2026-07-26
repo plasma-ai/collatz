@@ -19,7 +19,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/bx/L95_level2_phase_engine/evidence/_index|..]]
 
-[[g2_divergence/bx/L95_level2_phase_engine/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L95_level2_phase_engine/evidence/verify/main.py|main.py]]:
+Three legs, none reusing the evidence's code paths: rho* isolated
+by 60 Fraction bisections of r^6 - r^2 - r - 1 on [1, 2] (the
+certificate rate must sit strictly below its own ceiling); an
+adaptive-adversary count recursion taking the true per-vertex MDP
+optimum, checked in exact rationals for every unit start to depth
+64 in both gauges; and an end-to-end genuine-T backward tree of
+u0 = 8 to depth 40, verifying the package predictions and the count
+floor at every dyadic boundary.
 
 ***
 

@@ -18,7 +18,15 @@ updated: 2026-07-23T21:35:15Z
 
 [[wall/foundations/L66_no_affine_linearization/_index|..]]
 
-[[wall/foundations/L66_no_affine_linearization/evidence/main.py|main.py]]: ...
+[[wall/foundations/L66_no_affine_linearization/evidence/main.py|main.py]]: Exact
+integer/Fraction verifier of all five clauses (25 checks): the cylinder
+collapse with ord(3 mod 2^k) = 2^(k-2) and the closure of the 3-semigroup,
+the branch-matching system forcing no unit solution plus the commutation
+defect and golden word-count recursion, the no-3-adic-extension witnesses
+with the orbit algebra, slaving congruence, and past formula (all-odd past
+and every phase of the -7 cycle), the solenoid coboundary identity in
+Z[1/6], and the one-cylinder realizing sets with the window and Chernoff
+certificate chain down to the summable proxy-measure bound.
 
 ***
 

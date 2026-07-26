@@ -19,7 +19,17 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/_index|..]]
 
-[[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/main.py|main.py]]:
+stresses Theorem F exactly in the proof-slip region (where the filed
+chain drops an Ms factor at the even-step split) on adversarial
+x = 2^a d - 1 forms, all-odd giants 2^a - 1, and random 60-bit odds
+at s <= 5, n <= 60, decided by exact bit-length bracketing with a
+big-integer fallback. Lemma R is re-run at mechanism level -- the
+proof's own longest-arc construction with its spacing inequality and
+an in-arc odd of dwell >= m + 1, not the census -- same-word groups
+at dwell >= L**(j) are checked singleton with repetition exhibited
+below the threshold, and the j = 46 first-exceedance witness
+71106568281083 is confirmed independently.
 
 ***
 

@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 desc: |
-  Route (worth a node): the transport-recursion induction in its
+  Open route: the transport-recursion induction in its
   general form -- an exact descent identity moves offset-windowed
   coset minima between consecutive rungs with explicit affine
   loss, and elementary anchored-window floors supply the
@@ -21,7 +21,7 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a node.** The door's first opener (the
+**Status: open.** The door's first opener (the
 transport-recursion induction, general form) made concrete, with two
 independent derivations converging on the same mechanism.
 
@@ -76,7 +76,7 @@ to [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s T3 floor
 **Posed sub-problem (what a child attacks).** (i) Prove the descent
 congruence + size law as a one-page lemma (elementary; four displayed
 lines) with a machine evidence leg over rungs 3-8, both signs. (ii)
-Recompute the windowed table's offset anchors (lane-verified only --
+Recompute the windowed table's offset anchors (author-recorded only --
 recompute, never assume) and intersect with [0, A] plus mediant
 translates: window identification, Zone I vs Zone II. (iii) Run the
 s-walk/beta-shift law at the (149,94) collapse rung -- the cheapest

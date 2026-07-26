@@ -17,7 +17,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/bx/L97_backward_tree_floor/_index|..]]
 
-[[g2_divergence/bx/L97_backward_tree_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L97_backward_tree_floor/evidence/main.py|main.py]]:
+Exact-integer checks of the mod-9 steering tables entry by entry at both signs,
+the root certificates with the three disjoint T_minus cycles, the derived
+binary tree to depth 12 for all four roots (steering distances <= 3, 2^d
+distinct vertices per level, the size bound, non-periodicity on the data), and
+the floor itself -- ancestor counts >= (1/2)(x/s~)^(1/4) in cleared-denominator
+integer form on exactly computed ancestor sets. `--quick` ~0.2 s, full ~1 s.
 
 [[g2_divergence/bx/L97_backward_tree_floor/evidence/verify/_index|verify/]]:
 Second-route check for L97, preserved from the fresh-context adversarial

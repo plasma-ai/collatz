@@ -19,7 +19,15 @@ updated: 2026-07-24T17:21:22Z
 
 [[wall/wallb/d1/L532_corridor_saturation/_index|..]]
 
-[[wall/wallb/d1/L532_corridor_saturation/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L532_corridor_saturation/evidence/main.py|main.py]]: Exact
+integer verification via a ramp DP validated against L299's closed
+form before use: the SAT-a cone-equality and monotonicity sweeps
+with the N = 17 falsifier boundary, the RC45 kill table up to the
+cone caps, the twice-tight floor (7, 11) with exact margin
+51909916686336, the N = 11..17 ladder with both dead margins,
+openness above the floor with the constructive family, the O-floor,
+the FR3 face compares, the M = 3 falsifier, and named falsifier
+controls. Both modes ~0.1 s.
 
 ***
 

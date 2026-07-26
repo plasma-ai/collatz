@@ -19,7 +19,15 @@ updated: 2026-07-24T04:15:00Z
 
 [[wall/sign_datum/L176_tower_identity/evidence/_index|..]]
 
-[[wall/sign_datum/L176_tower_identity/evidence/verify/main.py|main.py]]: ...
+[[wall/sign_datum/L176_tower_identity/evidence/verify/main.py|main.py]]:
+Blind re-enumeration of the whole rig from the statement alone,
+sharing no code with the main suite: at every node of both-sign
+backward trees it checks, in exact integers, the tower identity,
+closed-sum vs recursion channel agreement, the pullback equivalence
+over an (i0, b0) grid, and the raw face discrepancy A recomputed
+from chain values. Sweeps in-fence and deliberately past the
+statement's fences; `--quick` trims to depth 4, letters <= 6, roots
+under 60.
 
 ***
 

@@ -18,7 +18,11 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/bx/L130_windowed_level3_engine/_index|..]]
 
-[[g2_divergence/bx/L130_windowed_level3_engine/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L130_windowed_level3_engine/evidence/main.py|main.py]]:
+Exact rational re-derivation of the level-3 transfer system in both gauges, the
+Lemma B booking inequality, the T3R floor certificate, the placement and
+ceiling bigint digit certificates with the SEL ceiling witness, the c_w > 2^-20
+constants, and three negative controls.
 
 [[g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/_index|verify/]]:
 Second-route check for L130 from the fresh-context adversarial round: an

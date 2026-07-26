@@ -2,16 +2,13 @@
 name: wall/wallb/d4_d5/L249_affine_collapse
 desc: |
   REFUTED AS STATED — the frozen BAR-verdict proof consumes the
-  tier-0 L204 exclusion ledger for word inventories and committed
-  eating costs; the independent affine leg does not replace it.
-  L249 (general affine collapse, bar-fail; the terminal row that
-  closed door 4): every residue label n_i mod m along a Syracuse
-  orbit is a word-affine function of the initial label, so every
-  joint value-residue exceptional set is (initial-label class) x
-  (word data) -- family- and modulus-uniform. The initial label
+  tier-0 L204 exclusion ledger. L249 (general affine collapse):
+  every Syracuse-orbit label n_i mod m is a word-affine function
+  of the initial label, so joint value-residue exceptional sets
+  are (initial-label class) x (word data). The initial label
   cannot eat (exact 1/m CRT shares) and carries no sign (six
-  identical censuses; twin = fixed relabeling r -> -r): shapes s4
-  and s4b are dead. Map: Syracuse over shortcut T_{q,c}.
+  identical censuses; twin = relabeling r -> -r): shapes s4 and
+  s4b are dead. Map: Syracuse over shortcut T_{q,c}.
 tags: []
 sources: []
 id: L249

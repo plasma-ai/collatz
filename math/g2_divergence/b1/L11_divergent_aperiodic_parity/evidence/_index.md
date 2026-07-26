@@ -17,7 +17,13 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b1/L11_divergent_aperiodic_parity/_index|..]]
 
-[[g2_divergence/b1/L11_divergent_aperiodic_parity/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L11_divergent_aperiodic_parity/evidence/main.py|main.py]]:
+Exhaustive exact-Fraction checks of the affine block machinery: phi_s from the
+rho recursion against direct C-orbit stepping on every no-11 block to length L,
+the expanding-case blowup within the proof's explicit bound for every such
+block and every start in range, the contracting-case lock-to-fixed-point
+dichotomy, the trivial cycle realizing the contracting block 100, and the 3n-1
+cousin falsifier. `--quick` ~0.2 s (L = 8), full ~1.5 s (L = 12).
 
 ***
 

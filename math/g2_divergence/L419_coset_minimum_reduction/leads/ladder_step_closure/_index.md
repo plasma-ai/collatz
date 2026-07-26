@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/ladder_step_closure
 desc: |
-  Lead (worth a note): the exact conductor step identity
+  Open lead: the exact conductor step identity
   e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' explains the ladder's observed
   recurrences as step data and gives family closure across step
   changes, including the first irregular step -- deprecating the
@@ -19,7 +19,7 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a note.** Author-recorded, exact at all
+**Status: open.** Author-recorded, exact at all
 eight consecutive certified rung pairs: with
 (a, c) = (A_k - A_{k-1}, K_k - K_{k-1}) and e' := 2^a - 3^c, the
 signed errors satisfy **e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'**, with

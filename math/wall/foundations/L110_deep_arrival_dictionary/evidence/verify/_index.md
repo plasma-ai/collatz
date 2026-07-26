@@ -18,7 +18,17 @@ updated: 2026-07-24T00:03:17Z
 
 [[wall/foundations/L110_deep_arrival_dictionary/evidence/_index|..]]
 
-[[wall/foundations/L110_deep_arrival_dictionary/evidence/verify/main.py|main.py]]: ...
+[[wall/foundations/L110_deep_arrival_dictionary/evidence/verify/main.py|main.py]]:
+Own-design rational-germ sweep at denominators q in {3, 5, 7, 9,
+11, 25}: at every arrival it verifies the lock equality computed
+both ways, divisibility, the cap chain, the germ-sign floors and
+caps, and the unconditional ceiling (iii)(b) — the one machine
+check of the ceiling at q > 1 germs, where ../main.py works at
+integer germs only. Also rebuilds the supersession witness family
+(expanding charter words with v2(x_k - 1) -> infinity against the
+bounded orbit 1 -> 4 -> 2), certifying that clause (iv)'s deferral
+to L155 is forced; exact integer/Fraction arithmetic,
+deterministic.
 
 ***
 

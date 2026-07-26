@@ -18,7 +18,18 @@ updated: 2026-07-24T01:05:18Z
 
 [[wall/wallb/d1/L293_manufacture_funnel/_index|..]]
 
-[[wall/wallb/d1/L293_manufacture_funnel/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L293_manufacture_funnel/evidence/main.py|main.py]]:
+Exact-integer verifier (20 checks, exit 0 = green, ~3 s full / ~1 s
+--quick): Lemma AS's per-gap defer, defer-sum, count-floor, and
+density-floor inequalities at every battery pd pair ((iii) realized
+tight), AS0 with the forward coast cap at every even pd, the
+odd-anchor injection and mass-storage chains, corollary AS-c's
+capped-depth frequency, the R2F storage chain and naive-join
+refutation on all realized dip segments, the coast-chain necessity
+probe (mu_int unbounded with SigV = 0), the RL1 entry-depth identity
+and aggregate bounds on DEEPTOP, the deep-horn threshold counting
+step, and the per-road FN manufacture scores; full mode pins the
+committed battery figures exactly (69,363 pairs, 1,031 dip segments).
 
 ***
 

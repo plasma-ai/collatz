@@ -17,7 +17,17 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/_index|..]]
 
-[[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L133_boundary_consumption_transitions/evidence/verify/main.py|main.py]]:
+rebuilds the census FORWARD -- each odd v <= x mapped to its unique
+odd successor u = (3v+1)/2^m, where the page enumerates children
+backward from u, with scales via bit_length rather than the page's
+shift loop -- and cross-checks the kappa identity on every node.
+Recounts T1 (36/36), T5 (10/1251), and the T6 pinned signature
+(257/288) with its own key code, reproduces 247/288 under the OLD
+sterile convention to settle the T6 delta as a pure signature
+effect, and checks sigma_1 for zero collisions keyed jointly across
+ranges; `--quick` shrinks the census ranges from x ~ 10^6 / 2x10^6
+to x ~ 10^4.
 
 ***
 

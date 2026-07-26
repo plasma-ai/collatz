@@ -20,7 +20,9 @@ from wiki.core import format
 from tools.constants import (
     CLAIM_DIR_PATTERN,
     CLAIM_INDEX,
+    LADDER_DIRS,
     LEDGER_FILE,
+    STANDINGS,
     STATUSES,
     TIERS,
 )
@@ -69,6 +71,8 @@ class Claim:
     statement: str
     # lifecycle status (open | proved | refuted)
     status: str
+    # exceptional standing (stale), absent for normal standing
+    standing: Optional[str]
     # scrutiny tier, absent while open
     tier: Optional[int]
     # fully qualified Lean declaration, when formalized
@@ -84,17 +88,21 @@ def scan_claims(root: PathLike) -> list[Claim]:
 
     A claim folder is any directory named ``L<id>_<slug>`` holding an
     ``_index.md``; ``evidence/`` and ``library/`` subtrees and dot
-    directories are never descended into. Problems aggregate before
-    raising, so one pass reports every offending file.
+    directories are never descended into. Claims live at claim homes
+    only: a claim-shaped directory under a ladder folder (``leads/``,
+    ``routes/``, ``doors/``) or inside another claim aggregates as an
+    issue, never a row. Problems aggregate before raising, so one pass
+    reports every offending file.
 
     Returns:
         Claims sorted by id.
 
     Raises:
         ValueError: If any claim frontmatter is malformed (missing or
-            mismatched id, missing statement, invalid status or tier,
-            tier 2 without a lean declaration, duplicate ids); the
-            message carries one ``path: problem`` line per issue.
+            mismatched id, missing statement, invalid status, standing,
+            or tier, tier 2 without a lean declaration, duplicate ids)
+            or any claim-shaped folder sits outside a legal claim home;
+            the message carries one ``path: problem`` line per issue.
 
     """
     # normalize the root
@@ -115,6 +123,23 @@ def scan_claims(root: PathLike) -> list[Claim]:
             folder = pathlib.Path(dirpath) / name
             index = folder / CLAIM_INDEX
             relative = folder.relative_to(root).as_posix()
+            # a claim-shaped folder outside a legal claim home is an
+            # issue, never a row (the nearest offending ancestor names it)
+            ancestry = relative.split('/')[:-1]
+            illegal = next(
+                (
+                    part
+                    for part in reversed(ancestry)
+                    if part in LADDER_DIRS or pattern.match(part)
+                ),
+                None,
+            )
+            if illegal is not None:
+                issues.append(
+                    f'{relative}: claim-shaped folder under {illegal}/'
+                    f' (claims never nest inside ladders or other claims)'
+                )
+                continue
             # a claim folder without its index is itself an issue
             if not index.is_file():
                 issues.append(f'{relative}: claim folder is missing {CLAIM_INDEX}')
@@ -155,11 +180,16 @@ def render_ledger(claims: list[Claim]) -> str:
     # render one row per claim
     for claim in claims:
         statement = _cell(claim.statement)
+        status = (
+            claim.status
+            if claim.standing is None
+            else f'{claim.status} ({claim.standing})'
+        )
         tier = '' if claim.tier is None else f'{claim.tier}'
         lean = '' if claim.lean is None else f'`{claim.lean}`'
         link = f'[{claim.name}]({claim.path}/{CLAIM_INDEX})'
         lines.append(
-            f'| L{claim.id} | {statement} | {claim.area} | {claim.status}'
+            f'| L{claim.id} | {statement} | {claim.area} | {status}'
             f' | {tier} | {lean} | {link} |'
         )
     # return the assembled body
@@ -256,6 +286,12 @@ def _read_claim(
     if status not in STATUSES:
         options = ' | '.join(STATUSES)
         problems.append(f'{where}: invalid status {status!r} (expected {options})')
+    standing = format.read_frontmatter_field(frontmatter, 'standing')
+    if (standing is not None) and (standing not in STANDINGS):
+        options = ' | '.join(STANDINGS)
+        problems.append(
+            f'{where}: invalid standing {standing!r} (expected {options} or absent)'
+        )
     tier_value = format.read_frontmatter_field(frontmatter, 'tier')
     tier: Optional[int] = None
     if tier_value is not None:
@@ -284,6 +320,7 @@ def _read_claim(
         area=area,
         statement=_fold(statement or ''),
         status=status or '',
+        standing=standing,
         tier=tier,
         lean=lean,
         path=relative,

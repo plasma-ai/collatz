@@ -16,7 +16,14 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L330_entry_crossing_run_ledger/_index|..]]
 
-[[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py|main.py]]: Exact
+Fraction/integer checks: the run-mass bracket (1/2) M < Sigma <= M
+on the four reference orbits, the up-entry lemma exhaustively for
+every odd x_0 < 2^j (j <= 8 quick / 12 full), the supply-cap
+arithmetic to j = 16, the crossing and excursion identities with
+never-skip at every threshold, the landing-parity rule both as an
+exhaustive sweep and on every realized orbit drop, and the
+hover-kill exponent certificates (2 79^50 > 80^50). Exit 0 = green.
 
 [[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]:
 Second-route check for L330 from the fresh-context adversarial round: the ledger

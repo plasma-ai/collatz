@@ -16,7 +16,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/c1/L152_straggler_nonemptiness/_index|..]]
 
-[[g2_divergence/c1/L152_straggler_nonemptiness/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L152_straggler_nonemptiness/evidence/main.py|main.py]]:
+Exact-Fraction verification of the off-lattice factor certificates (every
+decision threshold of u0 = 5 keeps a factor outside 3^a 2^s), the pivot
+separation with minimum distance exactly 1/40 and the disjoint tail bands, and
+the fertile and sterile constructions per depth, recomputed from the raw
+integers with no threshold shortcuts. Under 1 s in both modes (`--quick` depths
+b = 1..8; full b = 1..30, 487 checks).
 
 [[g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/_index|verify/]]:
 Second-route check for L152 from the fresh-context adversarial round: a

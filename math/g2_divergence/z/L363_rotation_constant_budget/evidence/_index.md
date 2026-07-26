@@ -17,7 +17,17 @@ updated: 2026-07-24T05:14:26Z
 
 [[g2_divergence/z/L363_rotation_constant_budget/_index|..]]
 
-[[g2_divergence/z/L363_rotation_constant_budget/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L363_rotation_constant_budget/evidence/main.py|main.py]]:
+Exact-integer verifier (no floats, exit 0 = green, ~45 s full /
+~0.6 s --quick): the CF ladder of log2 3 derived from scratch against
+the integer power oracle, Lemma A's intercept-shift floor form and
+Lemma B's deviation-multiset closed form exhaustive in rotations
+through rung (1054, 665), the convergent-free scope on 30
+deterministic coprime pairs, the theorem and P1 compares plus the
+strict A = 3 margins in q-th-power integer form, Prop P's profile
+order, Prop L's published extremal-ratio ranges reproduced, and two
+negative controls (a flipped letter and a wrong index formula are
+both detected).
 
 [[g2_divergence/z/L363_rotation_constant_budget/evidence/verify/_index|verify/]]:
 Second-route check for L363 from the fresh-context adversarial round:

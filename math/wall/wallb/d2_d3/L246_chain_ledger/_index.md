@@ -1,17 +1,14 @@
 ---
 name: wall/wallb/d2_d3/L246_chain_ledger
 desc: |
-  REFUTED AS STATED — the full frozen law imports L301's tier-0
-  alpha-forcing and L247's tier-0 unbounded-chain conclusion; L301
-  also fell earlier in the same verification batch.
-  L246 (the chain ledger law): horizon windows compose, so
+  REFUTED AS STATED — the frozen law imports tier-0 rows L301 and
+  L247. L246 (the chain ledger law): horizon windows compose, so
   delta-validity telescopes along hop chains; with alpha = 0
-  (forced at the horizon, L301) the drop over any length-r chain
-  is bounded by boundary 2-adic reads plus osc(gamma) — and on
-  chains with both ends == 2 mod 4 by osc(gamma) alone, beta-free.
-  Corollary: every valid candidate funnels n0-high orbits linearly
-  deep into the 2-adic roots of its negative forms. The door's new
-  wall mechanism. Map: T, q = 3.
+  (forced, L301) the length-r drop is bounded by boundary 2-adic
+  reads plus osc(gamma) — on both-ends == 2 mod 4 chains by
+  osc(gamma) alone, beta-free. Corollary: valid candidates funnel
+  n0-high orbits linearly deep into the 2-adic roots of their
+  negative forms. Map: T, q = 3.
 tags: []
 sources: []
 id: L246

@@ -17,7 +17,14 @@ updated: 2026-07-24T02:22:16Z
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/_index|..]]
 
-[[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/verify/main.py|main.py]]: ...
+[[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/verify/main.py|main.py]]: Re-derives
+the census table by the opposite route: a forward scan over every
+odd v_0 < 2^E_max, both signs, complete in range by the in-file
+bound rho <= 3^r 2^(E-r), compared cell-for-cell against a
+recomputation of the backward word-space cascade -- same realized
+class set, same minimum rho, same witness word and v_0 on every
+class. Census counts and headline cells are re-checked on the scan
+table.
 
 ***
 

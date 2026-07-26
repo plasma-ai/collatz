@@ -19,7 +19,16 @@ updated: 2026-07-24T01:51:18Z
 
 [[wall/wallb/d1/L294_coast_pin/_index|..]]
 
-[[wall/wallb/d1/L294_coast_pin/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L294_coast_pin/evidence/main.py|main.py]]: Exact
+integer verifier (13 strict legs + 1 data line): the CP0 pin and mirror
+arithmetic exhaustively to k = 3000 / a = 2000, the windowed coast census
+(148 in full mode) with the FN-ii forward cone, the pin
+v(first pd) = floor(2k/3) exact at every realized coast, chain anatomy, exit
+parity, and conversion at every realized maximal chain, engineered
+zero-storage zones and planted-deep mirror exits to ~2^186, the general cone
+at every realized odd-pd pair with the off-coast multi-depth negative
+control, and the CP4-(III) classification datum. Full mode pins the
+committed author-battery figures exactly; `--quick` relaxes counts to floors.
 
 ***
 

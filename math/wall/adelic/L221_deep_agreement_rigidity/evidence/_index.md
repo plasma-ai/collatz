@@ -19,7 +19,14 @@ updated: 2026-07-23T23:07:27Z
 
 [[wall/adelic/L221_deep_agreement_rigidity/_index|..]]
 
-[[wall/adelic/L221_deep_agreement_rigidity/evidence/main.py|main.py]]: ...
+[[wall/adelic/L221_deep_agreement_rigidity/evidence/main.py|main.py]]: Exact
+integer/rational checks: R exhaustively on small cells (both twins, words to
+length 7, |n| <= 40: 2^ell | D and 2^ell <= |D|), the R1 reach set pinned to
+exactly {17} on the (0, 100) window with the cross-agreement table, the (65,
+41) toy cell where the naive certificate fails and the cubic Taylor
+certificate holds, the corner certification from scratch by atanh-series
+enclosures with the Lambda(q') x_max(92) sandwich, the LTE ruler v2(3^n - 1),
+and the R2 drift identities and strata counts. ~0.1 s.
 
 ***
 

@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/number_wall_certificates
 desc: |
-  Lead (worth a note): the refuted t-adic Littlewood conjecture over
+  Open lead: the refuted t-adic Littlewood conjecture over
   F_3 is the one published theorem of exactly this
   weighted-windowed-repulsion shape, proved by number walls --
   finite local Hankel certificates propagated by a self-similar
@@ -21,8 +21,8 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a note.** Published anchor
-(survey-located; venue to verify before any claim leans on it): the
+**Status: open.** Published anchor
+(venue not yet verified; verify before any claim leans on it): the
 t-adic Littlewood conjecture is REFUTED over F_3
 (Adiceam-Nesharim-Lunnon), by constructing a paperfolding-generated
 Laurent series whose weighted windowed approximations are uniformly

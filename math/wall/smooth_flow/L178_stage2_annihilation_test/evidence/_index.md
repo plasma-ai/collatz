@@ -16,7 +16,17 @@ updated: 2026-07-25T00:56:51Z
 
 [[wall/smooth_flow/L178_stage2_annihilation_test/_index|..]]
 
-[[wall/smooth_flow/L178_stage2_annihilation_test/evidence/main.py|main.py]]: ...
+[[wall/smooth_flow/L178_stage2_annihilation_test/evidence/main.py|main.py]]:
+Certified-interval verifier (exit 0 = green, ~65 s --quick, ~6 min
+full): h*'s double zeros at the integers and agreement with T as exact
+rational identities, the certified open preconditions for f_h*
+(positive derivative, above-identity gap, end-zone
+contraction/expansion), the h = 0 stage-1 regression re-passing L171's
+floor and dip pins at deep-tail precision, both clock functional
+equations, and the kill cover -- adaptive mean-value box enclosures of
+E_h* over one s0-period with U = sup - inf decided against the frozen
+quotables by exact rational comparison in both unit conventions. Full
+mode re-proves everything at 160 working bits.
 
 ***
 

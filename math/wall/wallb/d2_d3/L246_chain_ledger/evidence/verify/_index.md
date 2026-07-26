@@ -20,7 +20,18 @@ updated: 2026-07-26T15:41:46Z
 [[wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/l246_chain_leg.py|l246_chain_leg.py]]:
 wallb_verify2's forward-only chain-ledger reproduction.
 
-[[wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/leg_a_forward_affine.py|leg_a_forward_affine.py]]: ...
+[[wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/leg_a_forward_affine.py|leg_a_forward_affine.py]]:
+attacks the chain-ledger law on a route disjoint from the author's:
+chains are found FORWARD by hop-orbit sampling from seeded starts
+(300/1000/3000 bits) and every hop is computed by the one-shot
+affine window identity hop(x) = (3^o x + c_w) / 2^k, where the
+author builds chains backward and streams k-fold T-iteration. Checks
+shallow pinning with negative controls, the hop primitive against a
+direct T-fold control, the ledger with seeded rational beta/gamma
+fixtures at m in {0, 2, 4} (m = 2 exercised nowhere in the author
+leg) including interior sub-chains, the corollary-(i) arithmetic,
+and three negative controls that must fail; exact integer/Fraction
+arithmetic, ~0.1 s, exit 0 = green.
 
 ***
 

@@ -16,7 +16,13 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/cyc/L236_corner_both_signs_duty/_index|..]]
 
-[[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/main.py|main.py]]: ...
+[[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/main.py|main.py]]:
+Exact verification of the corner constants from a fresh certified continued
+fraction of log2 3, the eps43 and Lambda(q_43) brackets of record, the
+comparison chain eps43 < 1/(q_42 + q_43) < |q_42 delta - p_42|, the
+semiconvergent naming of q_43 + q_44, the exhaustive toy-cell both-signs
+battery with its m = 1 single-sign control, and the three realized 3n-1 twin
+cycles walked exactly. ~0.1 s in either mode.
 
 [[g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/_index|verify/]]:
 Second-route check for L236 from the fresh-context adversarial round (own log

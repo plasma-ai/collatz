@@ -18,7 +18,13 @@ updated: 2026-07-24T01:05:00Z
 
 [[g2_divergence/bx/L97_backward_tree_floor/evidence/_index|..]]
 
-[[g2_divergence/bx/L97_backward_tree_floor/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L97_backward_tree_floor/evidence/verify/main.py|main.py]]: Sweeps
+all 144 unit-label off-cycle roots u0 <= 120, both signs (78 for T,
+66 for T_minus), checking the floor at every integer x up to 6000
+in exact integer arithmetic on ancestor sets computed by an
+independent path-set method rather than the derived-tree
+construction. A second leg rebuilds the derived binary tree to
+depth 14, beyond the primary's 12, with all invariants.
 
 ***
 

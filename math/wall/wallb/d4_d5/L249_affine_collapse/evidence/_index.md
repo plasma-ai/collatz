@@ -19,7 +19,12 @@ updated: 2026-07-26T15:41:46Z
 
 [[wall/wallb/d4_d5/L249_affine_collapse/_index|..]]
 
-[[wall/wallb/d4_d5/L249_affine_collapse/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L249_affine_collapse/evidence/main.py|main.py]]: Exact
+verification of the affine collapse identity and modulus-uniform label
+transport on all six (q, c) rigs, the memoryless corollary, pointwise and
+predicate-level reconstruction, the killer-family label laws with CRT
+non-eating, general-q anchors, the sign-blind census equality, and twin
+conjugation.
 
 [[wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/_index|verify/]]:
 Candidate independent verification code: word-side affine-collapse

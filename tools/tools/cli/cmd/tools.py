@@ -110,10 +110,13 @@ def reflint(app: typer.Typer) -> typer.Typer:
         Checks that relative markdown path references resolve
         (including plain cross-root links), that wikilinks under the
         wiki roots resolve to a page or asset, that generated files
-        regenerate to an empty diff, and that tier-2 claims and the
-        lean manifest name each other exactly (skipped with a note
-        while lean/ is absent). Scripts should branch on the exit
-        code rather than parse the findings (0 clean, 1 findings).
+        regenerate to an empty diff, that approach-ladder entries
+        under math/ obey the door law (per-rung status vocabulary,
+        one slug per ladder, no nested ladders under lead or route
+        entries), and that tier-2 claims and the lean manifest name
+        each other exactly (skipped with a note while lean/ is
+        absent). Scripts should branch on the exit code rather than
+        parse the findings (0 clean, 1 findings).
         """
         # resolve the repository root
         if path:

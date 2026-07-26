@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 desc: |
-  Route (worth a node): at computed scales the anomalous small-value
+  Open route: at computed scales the anomalous small-value
   supply of the coset family is exhaustively the planted two-term
   S-unit orbit, injected by the mediant conductor identity -- so the
   windowed bound reduces, at the data level, to a planted-value
@@ -21,7 +21,7 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a node.** Skeptic-lane data plus a
+**Status: open.** Data collected under a skeptic's brief plus a
 continued-fraction characterization, converging from independent
 directions on one named mechanism.
 

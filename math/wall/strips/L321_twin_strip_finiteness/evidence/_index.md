@@ -19,7 +19,14 @@ updated: 2026-07-24T11:52:03Z
 
 [[wall/strips/L321_twin_strip_finiteness/_index|..]]
 
-[[wall/strips/L321_twin_strip_finiteness/evidence/main.py|main.py]]: ...
+[[wall/strips/L321_twin_strip_finiteness/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~0.3 s): the integer
+certificates behind every display constant, the Lambda ledger identity on
+seeded random 40-bit orbits at q in {3, 5, 9} both signs, both squeeze legs at
+every in-strip prefix time (105,938 on the plus side), the exhaustive and
+windowed twin cap scans with pinned maxima and zero violations, the twin-cycle
+compliance and x_0 = 67 word-exit mechanics, the plus-side vacuity witness at
+(1, 5), width monotonicity, and two negative controls.
 
 [[wall/strips/L321_twin_strip_finiteness/evidence/verify/_index|verify/]]:
 Second-route checks for L321 from the adversarial adjudication: leg A removes

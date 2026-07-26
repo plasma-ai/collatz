@@ -16,7 +16,11 @@ updated: 2026-07-24T16:00:43Z
 
 [[g2_divergence/L417_carry_four_gap_reduction/_index|..]]
 
-[[g2_divergence/L417_carry_four_gap_reduction/evidence/main.py|main.py]]: ...
+[[g2_divergence/L417_carry_four_gap_reduction/evidence/main.py|main.py]]: Three
+exact integer-power certificates pinning the crossover deficit
+log2 3 - 3/2: its sign (9 > 8) and its displayed 7-place truncation
+0.0849625 two-sidedly (3^80000 >= 2^126797, 3^5000000 < 2^7924813).
+The quoted registry constants are named hypotheses, not re-derived.
 
 ***
 

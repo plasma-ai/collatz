@@ -18,9 +18,22 @@ updated: 2026-07-23T19:01:15Z
 
 [[models_computation/L493_m5_survival_lower_bound/evidence/_index|..]]
 
-[[models_computation/L493_m5_survival_lower_bound/evidence/verify/iv_l433.py|iv_l433.py]]: ...
+[[models_computation/L493_m5_survival_lower_bound/evidence/verify/iv_l433.py|iv_l433.py]]:
+the frozen independent checker, written from the statement text alone
+before any author surface was opened: it closes the every-k
+quantifier without the proof's own tail constant D, computing exact
+f(k) to k = 3000 via its own g-recursion (monotonicity plus direct
+f(k) >= c5 on that range) and its own reciprocal-weight tail bound
+from the exact 30-window contraction rho30 = 30^30 / (2^30 13^13
+17^17) < 1. All arithmetic is exact bigint + Fraction; no floats in
+any verdict.
 
-[[models_computation/L493_m5_survival_lower_bound/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L493_m5_survival_lower_bound/evidence/verify/run.py|run.py]]:
+the entry point: embeds the page's exact c5 rational (parsed once
+from `evidence/main.py --quick` stdout, stable because the statement
+pins the k0 = 600 base point) and calls the frozen checker with it.
+Exit 0 = the every-k quantifier closes without the proof's own tail
+constant D.
 
 ***
 

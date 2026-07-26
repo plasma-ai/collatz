@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
-updated: 2026-07-25T23:32:15Z
+updated: 2026-07-26T22:47:39Z
 ---
 
 # nodes
@@ -55,7 +55,7 @@ polish, width from fan-out, the whole-iteration tranche.
 
 [[nodes/steps|steps]]: The step-structure doctrine: what a step list is and the
 attached/detached distinction with PREPARE as its worked example, the fixed
-nine-step crew loop with its one structural condition, the attack and
+nine-step crew loop with its one structural condition, the attack, altitude, and
 proportionality invariants, the cache-optimality rationale for the pin layout,
 and the respect doctrine that governs the crew.
 
@@ -71,6 +71,13 @@ commissioned, seeded, priced, and graded — the only road to tier 1. Seed
 contents and exclusions, subscription independence, the report contract, the
 grading flow on the claim card, vehicle isolation, and the audit checklist of
 canonical failure modes.
+
+[[nodes/workflow|workflow]]: The scout fan-out skill — the seed surface at
+$NODE_DIR/skills/workflow/ whose SKILL.md owns how SURVEY launches its priced
+width of opus-pinned ultracode agents and where the run is recorded. The fenced
+block is the deployed file, byte-for-byte: the root's copy is installed at
+operator stand-up, and each scout's copy is placed by its spawner between node
+init and node start.
 
 ***
 

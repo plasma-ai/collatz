@@ -18,7 +18,11 @@ updated: 2026-07-24T03:39:31Z
 
 [[g2_divergence/c2/L432_level4_steered_witness/_index|..]]
 
-[[g2_divergence/c2/L432_level4_steered_witness/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L432_level4_steered_witness/evidence/main.py|main.py]]:
+From-scratch re-verification of the two pinned steered certificates: mod-81
+lift rigidity and integer realization, the entrywise left Perron law at
+lam = 44769/50000, odd-edge acyclicity, the cap arithmetic at root size
+5161302, the sign mirror relation, and the depth-12 modelhood prefix.
 
 [[g2_divergence/c2/L432_level4_steered_witness/evidence/verify/_index|verify/]]:
 Second-route check for L432 from the fresh-context adversarial round: a

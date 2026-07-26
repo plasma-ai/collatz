@@ -19,7 +19,17 @@ updated: 2026-07-24T02:23:22Z
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/_index|..]]
 
-[[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, < 1 s --quick, < 5 s full): LTE
+exactness nu_3(2^(3^(r-1)) + 1) = r and the attainment family
+forward-replayed at r <= 6, the known minima 1, 3, 151, 26512143 with
+the 89478485 peak beyond both historical fences, second bar-chains at
+the next AP exponent, the q = 9 and q = 17 instances with the completion
+congruence re-derived, and the full backward-cascade census (r <= 4,
+E <= 20, both signs) with forward re-verification, the margin identity,
+and the C2'a residue invariant on every chain, pinning the census
+counts, headline cells, and the bar-empty (2,10)+ corner with its
+W1-tight decomposition.
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/verify/_index|verify/]]:
 Independent second route for L193's census: forward scan over odd v_0 < 2^E

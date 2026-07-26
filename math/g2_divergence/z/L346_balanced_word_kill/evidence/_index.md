@@ -17,7 +17,13 @@ updated: 2026-07-24T06:31:19Z
 
 [[g2_divergence/z/L346_balanced_word_kill/_index|..]]
 
-[[g2_divergence/z/L346_balanced_word_kill/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L346_balanced_word_kill/evidence/main.py|main.py]]: Orchestrator
+(exit 0 = green; ~30 s full, ~13 s quick): runs the eight frozen legs under
+util/, gating on exit codes plus assertion banners -- the core algebra, jaws,
+and defect legs, the two-step squeeze (CH1 certified floors, CH2 exact-integer
+end-to-end cells on true minimal realizers, CH3 boundary phases), the J7
+threshold/structure leg, and three exit-0-gated transparency probes --
+capturing each leg's stdout to output/.
 
 ***
 

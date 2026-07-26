@@ -19,7 +19,16 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/c2/L57_quantified_anchor_barrier/evidence/_index|..]]
 
-[[g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/main.py|main.py]]:
+an adversarial census far past the filed range: independent tree
+censuses of the Theorem 2 counter-model core on [1, 50000] with
+exact pairwise disjointness, the proof's containments, and the
+completeness-failure inequality on a grid; a Lemma 8 ingredient
+battery (honest minimal class-1 element, floor, availability
+residue, odd companion) on fresh bases never in the filed evidence
+or the old campaign; and an exhaustive sweep pinning the true
+minimum of tree_{-1}(1) in the class 26 mod 27 at 53 > 26, with 512
+confirmed as the ray witness only.
 
 ***
 

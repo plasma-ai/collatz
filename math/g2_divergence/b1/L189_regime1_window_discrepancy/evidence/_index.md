@@ -18,7 +18,11 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L189_regime1_window_discrepancy/_index|..]]
 
-[[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/main.py|main.py]]:
+Exact prefix-level verification of the L92 identities and the (2b) corridor
+certificate on the rides of 27 and 703, the e^(1/2) and p* certificate chains,
+the marginal-band packing control, the sign controls, and the packing-cap
+transcription.
 
 [[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/_index|verify/]]:
 Second-route check for L189 from the fresh-context adversarial round: a

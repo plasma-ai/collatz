@@ -19,7 +19,15 @@ updated: 2026-07-23T17:42:57Z
 
 [[models_computation/L109_all_degrees_annotation_kill/_index|..]]
 
-[[models_computation/L109_all_degrees_annotation_kill/evidence/main.py|main.py]]: ...
+[[models_computation/L109_all_degrees_annotation_kill/evidence/main.py|main.py]]: Exact
+Fredholm infeasibility certificates over the co-cell two-ones grids
+(the full 103-job grid, 3 rigs x 11 moduli x degrees to 4; quick a
+22-job subset), each witness re-asserted from the engine facts and
+verified by an integer vector with y^T A = 0, y^T s != 0; plus the
+closed form vs an independent bit-lifting bijection on all two-ones
+words to length 40, a prose-bound grid instance, uniformity probes
+on five rigs beyond the statement's three, the fixed-q affine
+positive control, and four mutation legs. Quick ~0.2 s, full ~0.9 s.
 
 ***
 

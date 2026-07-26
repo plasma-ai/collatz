@@ -17,7 +17,14 @@ updated: 2026-07-24T01:05:11Z
 
 [[wall/wallb/d1/L194_ra1_admission_bar/_index|..]]
 
-[[wall/wallb/d1/L194_ra1_admission_bar/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L194_ra1_admission_bar/evidence/main.py|main.py]]:
+Exact-integer verifier: the discount, beta, and tail-quiet power certificates,
+Lemma W0 on all-even windows, the Lemma W1 tropical formula on the anchor grid
+(t to 600) with tail-quiet Delta D3 = -3K and the tail-loud face stated loud,
+the JUMP_X1/JUMP_2K/JUMP_X/DESC response signs, grid reach past 2^180, the
+non-(r, E)-factoring witness pair, the two-route R_M gate agreeing
+verdict-for-verdict on a 420-window battery, and the class-exit anchor pair at
+(K, t) = (4, 60). < 1 s both modes.
 
 ***
 

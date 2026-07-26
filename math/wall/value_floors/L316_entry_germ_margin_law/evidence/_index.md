@@ -17,7 +17,15 @@ updated: 2026-07-23T22:32:13Z
 
 [[wall/value_floors/L316_entry_germ_margin_law/_index|..]]
 
-[[wall/value_floors/L316_entry_germ_margin_law/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L316_entry_germ_margin_law/evidence/main.py|main.py]]: Exact
+integer census of the margin law, first-slack law, and any-root
+identity over all odd v_0 < 2^14, r = 2..10, both signs (147,456
+prefix-chains), with a perturbed-floor negative control, the
+spectrum-gap arithmetic to r = 64, scoped attainment at all 30
+cells with truncation and class-spacing checks, the sub-threshold
+family structure, the bar-rider and funded-arrival families, and
+the corner values by word-complete cell enumeration. Quick ~1 s,
+full ~5 s.
 
 ***
 

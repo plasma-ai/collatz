@@ -19,9 +19,22 @@ updated: 2026-07-23T20:18:07Z
 
 [[models_computation/L494_cf_spectral_family/evidence/_index|..]]
 
-[[models_computation/L494_cf_spectral_family/evidence/verify/l434.py|l434.py]]: ...
+[[models_computation/L494_cf_spectral_family/evidence/verify/l434.py|l434.py]]: The
+frozen verification pipeline, built from the statement alone before
+any author surface was opened: own CF digits by exact rational
+power comparison, best approximations by exact multiplicative
+distance, characteristic polynomials by Berkowitz (a third route
+against the evidence's Bareiss and Faddeev-LeVerrier), own Sturm
+chains and primitivity certificates, the envelope re-derived and
+checked beyond the statement grid, both readings of the excess-0
+shed convention, the next-convergent extension, and three mutation
+probes. It prints one JSON object of results.
 
-[[models_computation/L494_cf_spectral_family/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L494_cf_spectral_family/evidence/verify/run.py|run.py]]: The
+gate the frozen script lacks: runs `l434.py` in a scratch cwd,
+parses its printed JSON, and fails unless every boolean-valued
+entry -- clause checks, per-cell certificates, norm extensions,
+mutation probes -- is true.
 
 ***
 

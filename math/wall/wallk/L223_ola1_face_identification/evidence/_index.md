@@ -19,7 +19,15 @@ updated: 2026-07-23T21:05:00Z
 
 [[wall/wallk/L223_ola1_face_identification/_index|..]]
 
-[[wall/wallk/L223_ola1_face_identification/evidence/main.py|main.py]]: ...
+[[wall/wallk/L223_ola1_face_identification/evidence/main.py|main.py]]: Exact
+integer verifier (deterministic, ~0.1 s): the P2 tower and ord_{2^k}(3)
+orders with the P3 orders, the suffix margin identity and annotation formula
+at every step of every census chain (full caps: 1073 chains, 5370 steps,
+both signs), the face theorem through the k = 8 transfer table with exact
+escalations and the loud tie fence, the window lemma on all realized
+suffixes and on 496 free words including index wrap, depth uniformity on the
+freshly regenerated table, the sign-at-the-index counts (8192/8192 cells,
+5289/5370 steps), and the round-tripping table artifact in output/.
 
 ***
 

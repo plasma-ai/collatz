@@ -18,7 +18,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/bx/L71_counting_grade_nogo/evidence/_index|..]]
 
-[[g2_divergence/bx/L71_counting_grade_nogo/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/bx/L71_counting_grade_nogo/evidence/verify/main.py|main.py]]: Rebuilds
+the cited witness family S_W(m) from the filed prose alone (explicit
+phi inverses, no L49 evidence code) and simulates it end-to-end for
+m in {3, 4}: track partition with Ax-P literal, the bad-set density
+floor by direct orbit simulation against both the 1 - 1/m and
+finite-N forms, the uniform C2 = 2 itinerary discrepancy for all
+words of length k <= 6 at adversarially unaligned N, and Ax2 at
+C1 = 11m. Under --quick only m = 3 is checked at horizon N = 10000;
+every leg keeps its full logical strength.
 
 ***
 

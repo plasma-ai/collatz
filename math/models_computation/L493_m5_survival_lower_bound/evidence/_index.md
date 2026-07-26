@@ -18,7 +18,15 @@ updated: 2026-07-23T18:14:48Z
 
 [[models_computation/L493_m5_survival_lower_bound/_index|..]]
 
-[[models_computation/L493_m5_survival_lower_bound/evidence/main.py|main.py]]: ...
+[[models_computation/L493_m5_survival_lower_bound/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.6 s both modes): recomputes the whole
+certificate from the definitions -- the DP to k0 = 600 with the death
+ledger exact at every level, the weight laws at c = 17/13, the census
+(2^30 < 5^13, the two-sided nu_5 floor certificate, the 13-per-30-window
+law), the tail assembly with the gate D < f(600) and f(k) >= c5 on the
+whole range with c5 printed exactly, the block bound at j0 = 510, and
+two mutation legs (a tightened census and a sub-unit weight, both
+required to fail). Integer and Fraction arithmetic only.
 
 [[models_computation/L493_m5_survival_lower_bound/evidence/verify/_index|verify/]]:
 Second-route check for L493, preserved from the fresh-context adversarial

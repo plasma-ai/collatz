@@ -18,7 +18,11 @@ updated: 2026-07-24T05:00:59Z
 
 [[wall/wallb/d1/L260_schedule_rigidity/_index|..]]
 
-[[wall/wallb/d1/L260_schedule_rigidity/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L260_schedule_rigidity/evidence/main.py|main.py]]: Exact
+verification of the T1 composite formula and residue bijection, the exhaustive
+p <= 12 realizer census, the T3 tight-witness family with the 2^60 - 5 window
+exhibit, the q in {5, 9} censuses, the sigma involution and sign law, and
+depth-26 parity consistency.
 
 [[wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|verify/]]:
 Independent second verification route for L260: a blind statement-only

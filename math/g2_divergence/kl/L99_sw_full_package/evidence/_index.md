@@ -17,7 +17,13 @@ updated: 2026-07-24T02:07:41Z
 
 [[g2_divergence/kl/L99_sw_full_package/_index|..]]
 
-[[g2_divergence/kl/L99_sw_full_package/evidence/main.py|main.py]]: ...
+[[g2_divergence/kl/L99_sw_full_package/evidence/main.py|main.py]]:
+Exact-integer re-verification of every finite leg: g as the order isomorphism
+onto G with |4 g(n) - 5n| <= 4, BX1/BX3 by exhaustive forward scan with BX2
+transport at levels k <= 5, the raw-residue refutation, the engine roots 20 and
+4 with the BFS ancestry floor in cleared-denominator form, the S_W' h-track
+laws, and S_W(3) end to end. Well under a second quick (bounds 10^3), about a
+second full (raw bounds 10^5).
 
 [[g2_divergence/kl/L99_sw_full_package/evidence/verify/_index|verify/]]:
 Second-route check for L99, preserved from the fresh-context adversarial

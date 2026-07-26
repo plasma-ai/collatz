@@ -18,7 +18,15 @@ updated: 2026-07-24T01:05:00Z
 
 [[g2_divergence/b2/L434_tao_consumption_map/evidence/_index|..]]
 
-[[g2_divergence/b2/L434_tao_consumption_map/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b2/L434_tao_consumption_map/evidence/verify/main.py|main.py]]: Exhaustively
+machine-checks T1 Step 1's load-bearing identity
+theta_m(T^k x) = F_m^beta(g_m, ..., g_1) -- the bridge the primary
+evidence never machine-checks -- over all anchored words k <= 14,
+m <= 5, beta in {1, 5}, reusing no evidence code. It also computes
+the full law of F_2^1 on Z/9 exactly by the period-6 route
+(TV(F_2, U) >= 1/3 with zero truncation), proves the Step-3
+Bin/Geom duality in exact Fractions for k <= 20, m <= 6, and
+extends rotation invariance to beta = 7.
 
 ***
 

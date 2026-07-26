@@ -19,7 +19,15 @@ updated: 2026-07-24T03:18:43Z
 
 [[g2_divergence/c1/L107_word_bound_transport/evidence/_index|..]]
 
-[[g2_divergence/c1/L107_word_bound_transport/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L107_word_bound_transport/evidence/verify/main.py|main.py]]:
+Clean-room from the filed statement: exhaustively enumerates a
+genuine k = 2 R1 model with an adversarial rotating lift schedule,
+both signs, under size-only pruning (no use of the (a) ceiling),
+checking the exponent ceiling, both count forms, and the decorated
+truncation bound on every word. Also derives and checks the sharper
+R1-entailed ceiling E(w) <= d + lg x at eps = +1 and recounts the
+weak-compositions identity by an independent DP; exact Fractions
+only.
 
 ***
 

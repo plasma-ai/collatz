@@ -20,7 +20,17 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/realization/L113_level3_density_barrier/_index|..]]
 
-[[g2_divergence/realization/L113_level3_density_barrier/evidence/main.py|main.py]]: ...
+[[g2_divergence/realization/L113_level3_density_barrier/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no load-bearing floats, exit 0 = green,
+~3 s full / ~0.1 s --quick): level-3 steering rigidity mod 27 both
+signs, the exhaustive 19683-schedule sweep per sign with exact Perron
+certificates (raw minimum exactly 59113/68513, 9-way ties
+mirror-equivariant), the winner certificates T v <= (863/1000) v
+entrywise, the eps = -1 cap ceiling 350478 exact and the +1
+refutation record (emitted 10059 vs corrected 10748, deficit
+doubling), pure-odd termination within 9 steps, the honest
+lower-bound censuses with Lemma P (E)-instances, and the bracket
+decimals pinned by integer powers (7875 tight).
 
 [[g2_divergence/realization/L113_level3_density_barrier/evidence/verify/_index|verify/]]:
 Second-route check for L113 from the fresh-context adversarial round: a full

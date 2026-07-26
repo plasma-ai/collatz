@@ -19,7 +19,16 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/gf/L180_pinning_package/evidence/_index|..]]
 
-[[g2_divergence/gf/L180_pinning_package/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/gf/L180_pinning_package/evidence/verify/main.py|main.py]]:
+three-leg census far beyond the primary's coverage: the gap law
+checked on every consecutive odd-step pair across systems
+a in {3,5,7,9,11} x k in {-5..5 odd} x sigma in {0,1} at EVERY odd
+prime p <= 97 (the primary stops at p <= 13 on six systems); Prop W
+stressed over all ~624 nonzero width-<=4 windows with entries in
+{-2..2} on verified-aperiodic orbits of five exotic systems, each
+window stream recurrently returning to v_2 = nu; and the
+special-prime branch (p dividing 2a-1) checked for zero valuation at
+every odd step. Exits nonzero with a witness on any failure.
 
 ***
 

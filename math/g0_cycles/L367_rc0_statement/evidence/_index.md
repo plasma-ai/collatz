@@ -16,7 +16,14 @@ updated: 2026-07-23T21:33:51Z
 
 [[g0_cycles/L367_rc0_statement/_index|..]]
 
-[[g0_cycles/L367_rc0_statement/evidence/main.py|main.py]]: ...
+[[g0_cycles/L367_rc0_statement/evidence/main.py|main.py]]: Exact-arithmetic
+sweep of the claim's machine-checkable spine: Theorem E chart equivalence
+exhaustively over parity words to length 16 (12 quick), the twin-map 3n - 1
+cycle receipts with the 17-cycle data, the mod-4 pin and word-sum floor, the
+Christoffel-end census with the elementary 2^p - 3^q = +-1 closures, the Lemma
+S product identity, the R* certificate by directed rational log enclosures
+(n_min, delta(R*), the 2^71/2^72/2^74 floor reads), and the m = 92
+window-factor print. ~0.2 s quick, ~1-2 s full.
 
 ***
 

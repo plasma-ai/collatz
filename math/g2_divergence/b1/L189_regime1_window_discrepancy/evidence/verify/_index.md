@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/_index|..]]
 
-[[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/main.py|main.py]]:
+Four exact-integer legs: a fresh-region corridor sweep certifying
+the integer certificate at every prefix of every odd x_0 in
+(99999, 200000) — strictly above every previously swept region; a
+band-persistence attack over all odd x_0 <= 60000, where a
+distinct-valued run reaching p* would refute part (1) directly; the
+corridor certificate on the full rides of eight record climbers;
+and the four p* thresholds re-derived by pure bisection on the
+integer predicate, a different code path from the evidence's Newton
+iroot.
 
 ***
 

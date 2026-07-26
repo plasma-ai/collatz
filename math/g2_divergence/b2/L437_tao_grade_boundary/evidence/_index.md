@@ -18,7 +18,16 @@ updated: 2026-07-24T01:29:44Z
 
 [[g2_divergence/b2/L437_tao_grade_boundary/_index|..]]
 
-[[g2_divergence/b2/L437_tao_grade_boundary/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L437_tao_grade_boundary/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~0.5 s full /
+~0.1 s --quick): the log-nullity inputs (ghost-ray growth
+d_i >= 4 (5/4)^i and 1/d_i partial sums below 5/4), the
+convention-bridge minima spot checks (C/T/Syracuse, odd-part
+containment), the S_W(m) full-grade facts at m in {3, 5} (partition,
+index conjugacy, true vs planted cycle, joint box error <= 7, F-track
+avoidance, density), the S* forced-deviation floor at sampled k, and
+the (1, 1, 0) periodic-ray phase engine (fold fixed point -5,
+v3 growth 2 per block mod 3^45).
 
 [[g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/_index|verify/]]:
 Second-route check for L437, preserved from the fresh-context adversarial

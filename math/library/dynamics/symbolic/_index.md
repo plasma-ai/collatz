@@ -23,7 +23,10 @@ updated: 2026-07-25T22:20:38Z
 Alessandri-Berthe (1998): three distance theorems and their
 combinatorics-on-words generalizations.
 
-[[library/dynamics/symbolic/allouche_shallit_2003_automatic_sequences.pdf|allouche_shallit_2003_automatic_sequences.pdf]]: ...
+[[library/dynamics/symbolic/allouche_shallit_2003_automatic_sequences.pdf|allouche_shallit_2003_automatic_sequences.pdf]]:
+Allouche-Shallit (2003): the standard reference on automatic sequences --
+k-automatic and k-regular sequences, morphic words, and their closure and
+decidability theory.
 
 [[library/dynamics/symbolic/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|grepstad_lev_2014_bounded_discrepancy_rotation.pdf]]:
 Grepstad-Lev (2014): bounded remainder sets for irrational rotations of the

@@ -24,7 +24,8 @@ campaign inherit the structure designed during it.
 
 Every commissioned NODE.md opens with the sponsor's masthead letter, verbatim,
 and carries the Kafka clause verbatim — both copied from `helm/doctrine.md`, the
-single source of those texts. No second copy of either lives in `wiki/`.
+single source of those texts. The masthead opens the node's AUTHORED sections —
+the harness stub owns the file's top. No second copy of either lives in `wiki/`.
 
 Every node's Instructions then open with binding context, read in this order:
 
@@ -64,7 +65,9 @@ fresh per campaign, never stored here as frozen text:
   binding law, not a snapshot of it.
 - **Door seeds** additionally carry the door-program rules per
   `helm/doctrine.md`'s Doors and graves section: sole ownership, absolute
-  per-door promotion, door parents solve their own door.
+  per-door promotion, door parents solve their own door — and the door's bar
+  stands in the door's own `_index.md` before the seed is priced, per
+  `wiki/anatomy.md`'s door law.
 - **An approach exists as a door in `math/` before any funded work on it is
   priced** — lead and route probes below the door rung ride their grading pass
   per `wiki/anatomy.md`'s approach ladder.
@@ -211,11 +214,22 @@ routes. Belief fuels the search; it never inflates a tier.
   a strand waiting to happen.
 - **Locality**: when the repo has a remote, every top-level spawn carries
   `--local` unless the sponsor has explicitly ordered pushing.
+- **Naming**: a node is named for what it owns — a front for its area, a steward
+  for its service, and the root for the whole problem: the campaign root is
+  named `collatz`.
 - **Sizing**: seeds are typed, never tailored — a crew leaf drops only
   `07-MANAGE.md`, stewards deploy all five template files — with tight caps on
   single-mission leaves (every node of every type spawns `--no-sync`, per
   [[nodes/node_types|node_types]]). Managers keep an integration iteration in
   reserve before every spawn wave.
+- **Commissions are self-contained**: every input a mission names resolves in
+  the tree or is inlined in the seed at authoring time, checked once by the
+  spawner before start — no manifest, nothing maintained; a mission that
+  references material a node cannot reach is a defective commission.
+- **The gate script is real**: the spawner populates every child's
+  `scripts/test.sh` with the child's real gate battery at seed time, invoked via
+  a pinned absolute interpreter; an empty or no-op `test.sh` is a rubber stamp
+  and a defective seed — the finish gate is only as real as this script.
 - **Gates before merge**: `wiki update` + `wiki lint` clean on every wiki root;
   every touched evidence leg green; generated views regenerate to an empty diff;
   the reference linter clean; (lean work) build + audit green with a fresh
@@ -273,6 +287,14 @@ routes. Belief fuels the search; it never inflates a tier.
   post decisions, not noise, and answer your inbox every sync.
 - **Budget a registry-diff pass up front**: area censuses discover rows in
   results-page mining that the registry enumeration misses.
+- **Scout pricing**: a scout iteration runs ~$78 fully loaded at width 5 (the
+  SURVEY fan-out alone ~$46); a grade-first no-launch iteration runs ~$72, with
+  REVIEW dominating.
+- **Pooled filing and full-ceremony verification**: pooled filing lots run ~$73
+  per 3–4 claims; a pooled full-ceremony verify pass runs ~$26/claim.
+- **A natural-boundary finish must land inside the wind-down reserve window.**
+  After the reserve exit fires, `node finish` is refused and exited-complete is
+  the honest registry state.
 
 ## Operator discipline
 
@@ -312,6 +334,17 @@ The machinery reports success generously; these habits are what catch it.
   tightening toward the 30-minute floor. Non-attack seats and stewards are sized
   on their own terms.
 - **Never write "green" you did not just run.**
+- **Batteries and gate scripts invoke a pinned absolute interpreter, never bare
+  `python3`** — committed content carries version pins, never machine-local
+  paths.
+- **Every repair validates end-to-end through its deployment ceremony, never
+  artifact-only** — a repair that lands in the artifact but not in the ceremony
+  that deploys it has not landed.
+- **A string-presence done-condition over corpus prose uses a
+  whitespace-normalized regex sweep, never a bare multi-word grep** — prose is
+  line-wrapped, so a wrapped carrier is invisible to grep, and a repaired defect
+  re-verifies under the wrap-aware form so extinction is proven rather than
+  merely unfindable.
 - **Test the world as it is** — docs describe the world as it was; never write
   BLOCKER on inference alone.
 - **Verified-live covers exactly what ran** — scope every written claim to the

@@ -18,7 +18,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L21_fixed_level_obstruction/_index|..]]
 
-[[models_computation/L21_fixed_level_obstruction/evidence/main.py|main.py]]: ...
+[[models_computation/L21_fixed_level_obstruction/evidence/main.py|main.py]]: Exact
+integer verifier (deterministic, ~0.1 s): the survivor DP recomputed from
+scratch with the N3(20) / N3(40) anchors, truncated fractions, witness-first
+nonemptiness, and the multiplier-5 cousin counts; the dip law structurally
+(append-1 never dips, realized first-dip levels exactly the Beatty set); an
+independent DFS census reproducing the per-level first-dip counts; the
+threshold audit at every straddling member with the n = 1 realization; and
+two mutation probes that must desynchronize the anchors and the dip levels.
 
 ***
 

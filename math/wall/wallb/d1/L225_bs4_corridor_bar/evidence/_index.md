@@ -18,7 +18,14 @@ updated: 2026-07-24T01:33:10Z
 
 [[wall/wallb/d1/L225_bs4_corridor_bar/_index|..]]
 
-[[wall/wallb/d1/L225_bs4_corridor_bar/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L225_bs4_corridor_bar/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green, < 1 s; 42 checks --quick, 44 full): the CB1 rational
+e-enclosure certifying 3 e^{1/2} < 4947/1000, the corridor legs A1-A5 replayed
+on Syracuse prefixes of 27, 703, and a ~2^181 member (value identity, packing
+cap, the bar at every p, the A4 W-cap contradiction points, the value floor),
+and the staircase legs B1-B5 (cadence and p_0 exactness, tail-quiet climbs, the
+truncation kill table, the band-confrontation certificates, the 382-window
+soundness sweep).
 
 ***
 

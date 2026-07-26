@@ -19,7 +19,17 @@ updated: 2026-07-23T18:14:48Z
 
 [[models_computation/L497_m3_survival_growth_floor/_index|..]]
 
-[[models_computation/L497_m3_survival_growth_floor/evidence/main.py|main.py]]: ...
+[[models_computation/L497_m3_survival_growth_floor/evidence/main.py|main.py]]:
+Six-leg exact-integer verifier (deterministic, no floats, exit 0 =
+green, ~7 s full / ~0.1 s --quick): the breakpoint partition's L+1
+interval blocks with Sturmian balance, the containment sweep of every
+window regenerated from nu's definition, column sums by forward DP
+and an independent backward covector pass with shift-monotonicity and
+saturation guards, the threshold inequalities certifying
+N3(k) >= (19/10)^(k-512) and N5(k) >= (99/50)^(k-256) (quick mode:
+weaker corollaries at L = 64), chaining consistency against a
+brute-force-anchored rebuild, and mutation controls (a nudged-up
+threshold must fail; B < 2^L).
 
 [[models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]:
 Second-route check for L497, preserved from the fresh-context adversarial

@@ -17,7 +17,17 @@ updated: 2026-07-24T05:14:54Z
 
 [[g2_divergence/c2/L164_level4_barrier_bracket/_index|..]]
 
-[[g2_divergence/c2/L164_level4_barrier_bracket/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L164_level4_barrier_bracket/evidence/main.py|main.py]]: Exact
+integer/Fraction re-verification of the four pinned certificates in `assets/`
+from the claim's stated semantics (~0.2 s): per sign, the window-floor
+certificate (weight shape, availability scan, retire-cell geometry, the full
+windowed min-steering flow recomputed by DP with T_a >= r c_a, the band, and
+gamma = 321/500 by exact integer powers) and the steered-ceiling certificate
+(rigidity scan, schedule congruences, the left Perron vector with
+lam = 44769/50000 < 1, odd-edge acyclicity, decimal bound with grid tightness,
+and the modelhood cap), plus the strict k2 -> k4 rise and floor < ceiling
+bracket-order one-shots. `--quick` covers eps = -1 and the one-shots; full
+adds eps = +1, the mirror relation, and the identical-gamma check.
 
 [[g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/_index|verify/]]:
 Second-route check for L164 from the fresh-context adversarial round: a full

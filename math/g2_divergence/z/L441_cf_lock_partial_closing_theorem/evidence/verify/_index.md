@@ -19,7 +19,18 @@ updated: 2026-07-24T05:35:00Z
 
 [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/_index|..]]
 
-[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/main.py|main.py]]:
+exact-integer legs on independent machinery: both zero windows
+re-verified with an own word engine and aligned comparator to the
+full (1054, 665) window, c_max at both kill rungs recomputed by
+affine composition over all rotations (bits 90/1063) with the demand
+D q' < 2^h at all 9 pairs and the L(23683)/L(23684) boundary
+re-derived, and the quadratic bound checked in integer form on an
+L-grid with the d(26000) = 12983 tightness pin plus an anti-aligned
+control. A direct orbit hunt then tests the theorem on real orbits
+rather than via its proof: for every odd start below 2^14, the
+shifted kill window matches no parity word from any of the first
+200 positions.
 
 ***
 

@@ -20,7 +20,16 @@ updated: 2026-07-24T07:23:15Z
 
 [[wall/wallb/d1/L322_reentry_toll/_index|..]]
 
-[[wall/wallb/d1/L322_reentry_toll/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L322_reentry_toll/evidence/main.py|main.py]]: Exact
+integer/rational verifier (30 checks, ~0.2 s): the TL0 closed form
+c_u = 28 * 3^O - 10 * 2^N with the exact anchor image and a perturbed
+control, the 48-word TL1 corridor with every core negative and non-integral
+(reduced denominators pinned) plus the killed (17, 27) positive control, the
+TL2 toll ladder at (19, 30) with exact rungs r_1..r_4, the floor identity,
+pointwise no-self-funding, and the 61-letter double-entry audit, the TL3
+price-vs-growth brackets and deficit ledger, the second-germ shift exclusion
+to 10^5 with the mod-64 interlock and tight-entry reads, and the horizon-700
+D3_7 data legs on the anchor and jump grids.
 
 [[wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|verify/]]: Second-route
 checks for L322 from the wall steward's adversarial adjudication, sharing no

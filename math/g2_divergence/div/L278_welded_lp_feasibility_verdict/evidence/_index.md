@@ -18,7 +18,14 @@ updated: 2026-07-24T06:23:58Z
 
 [[g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|..]]
 
-[[g2_divergence/div/L278_welded_lp_feasibility_verdict/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L278_welded_lp_feasibility_verdict/evidence/main.py|main.py]]:
+Re-runs the full E5 certificate chain in registered order on the frozen legs
+under util/ against the committed certificate points: the occupation-cell
+table rebuild (21 checks), serialization of the 28 c=+1 LPs and 8 c=-1
+controls, the (5, 7) twin gate, exact-rational re-verification of every
+committed certificate point against every serialized row, and the pricing
+account at the surviving ghost. Exit 0 iff every leg exits 0 with its full
+check count; ~30 s (--quick identical: the chain is the registered object).
 
 ***
 

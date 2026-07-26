@@ -39,6 +39,11 @@ effort: xhigh
 
 ## Survey
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the survey step: the scout's width engine. Read this iteration's plan(s)
 in `$PLANS_DIR` — the files headed with the current `$ITER_REF`
 (`fractal plan list` names them; a grade-first backlog plan can sit beside a

@@ -16,7 +16,15 @@ updated: 2026-07-23T23:12:45Z
 
 [[models_computation/L496_first_dip_automata/_index|..]]
 
-[[models_computation/L496_first_dip_automata/evidence/main.py|main.py]]: ...
+[[models_computation/L496_first_dip_automata/evidence/main.py|main.py]]:
+Certified minimal-DFA verification of the first-dip family at the rigs (3,+1),
+(3,-1), (5,+1): two independent construction routes isomorphic at every level
+(C9), partition and chain containment (C10), Beatty-staircase emptiness with
+shortest-witness replays (C11), oracle agreement against fresh orbit simulation
+(C12), the survivor complement identity against the published N3/N5 tables
+(C13), the sign-blind drift layer (DC1), and the mutation legs. Full certifies
+the exact size tables at horizons 18/18/12 (~3.5 s); `--quick` the same
+structure at 8/8/6 (~0.2 s).
 
 [[models_computation/L496_first_dip_automata/evidence/verify/_index|verify/]]:
 Second-route check for L496, preserved from the fresh-context adversarial

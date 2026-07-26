@@ -19,7 +19,13 @@ updated: 2026-07-23T23:50:52Z
 
 [[wall/wallb/connector/L323_s5_bar_verdict/_index|..]]
 
-[[wall/wallb/connector/L323_s5_bar_verdict/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L323_s5_bar_verdict/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.15 s, full ~0.2 s; 33 checks): the margin
+and window integer certificates, the certified shift-7 evaluator with its
+executed falsifier, the TQ7a exhaustion closed form with shift-5 and
+perturbation falsifiers, both TQ7 faces on the anchor and deep grids (members
+to ~2^600), the class-exit pair probe-for-probe, the Lemma JP jump pins, the
+exponent-816 absorption signs double-routed, and the kill-only budget.
 
 ***
 

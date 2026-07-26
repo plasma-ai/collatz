@@ -19,11 +19,33 @@ updated: 2026-07-23T23:12:32Z
 
 [[models_computation/L496_first_dip_automata/evidence/_index|..]]
 
-[[models_computation/L496_first_dip_automata/evidence/verify/aut.py|aut.py]]: ...
+[[models_computation/L496_first_dip_automata/evidence/verify/aut.py|aut.py]]:
+the verifier's own exact automata toolkit, written from the statement
+text alone before any author evidence code was read: complete DFAs
+with lazy abstract-state construction, products, Hopcroft and Moore
+minimization, trimming, and canonicalization, all in exact integer
+arithmetic.
 
-[[models_computation/L496_first_dip_automata/evidence/verify/l436.py|l436.py]]: ...
+[[models_computation/L496_first_dip_automata/evidence/verify/l436.py|l436.py]]:
+the frozen independent checker, written from the statement and proof
+prose before the author pipeline was opened: builds the fresh-dip
+family by three construction routes that never share the author
+pipeline's product order (direct class-row subtraction with no
+automaton products, dip-within product, running-union event
+difference), proves the three minimal automata pairwise isomorphic,
+then checks chain containment and disjointness, the emptiness
+staircase, the oracle bridge (exhaustive to 2^16 plus random 63- and
+80-bit), the survivor identity, state counts against the statement
+rows, the horizon push, Myhill-Nerode minimality certificates against
+a pure orbit-simulation oracle, and three planted-mutation legs.
+Exact integer arithmetic, no floats.
 
-[[models_computation/L496_first_dip_automata/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L496_first_dip_automata/evidence/verify/run.py|run.py]]:
+the entry point: runs the frozen checker with `--quick` in a scratch
+cwd (still the full statement range plus push levels, ~5 minutes),
+loads its JSON results, and gates on every boolean flag, with the
+horizon-push pattern and the member-level h reading at (3, -1)
+asserted false by whitelist. Exit 0 = green.
 
 ***
 

@@ -18,7 +18,15 @@ updated: 2026-07-24T05:20:00Z
 
 [[g2_divergence/z/L363_rotation_constant_budget/evidence/_index|..]]
 
-[[g2_divergence/z/L363_rotation_constant_budget/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/z/L363_rotation_constant_budget/evidence/verify/main.py|main.py]]:
+Six exact-integer legs disjoint from the primary: the CF ladder of
+log2 3 re-derived by its own algorithm on the exact power oracle,
+Lemma A by the intercept-formula word against direct rotation,
+Lemma B's deviation-multiset law with the sharpness census (max
+deviation h-1 attained exactly once per pair, at r*), the P1
+integer form at every rotation of every supercritical rung through
+(1054, 665) with Horner-computed c_w, the Prop P total order, and
+the theorem's strict margins in q-th-power integer form.
 
 ***
 

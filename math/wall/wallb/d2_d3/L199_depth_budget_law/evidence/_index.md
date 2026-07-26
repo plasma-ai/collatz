@@ -18,7 +18,13 @@ updated: 2026-07-24T03:17:10Z
 
 [[wall/wallb/d2_d3/L199_depth_budget_law/_index|..]]
 
-[[wall/wallb/d2_d3/L199_depth_budget_law/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L199_depth_budget_law/evidence/main.py|main.py]]: Exhaustive
+exact-arithmetic checks of the bijection lemma at (k, d) in {(6, 4), (10, 6),
+(12, 4)}, the budget boundary k + d <= n - 1 across moduli spanning it, the
+anchor-class boundary counterexample with its unbounded-excess variant, the
+zero-depth-budget horizon under s1, and the sporadic endpoint-depth census at n
+in {16, 18, 20}. Full 0.8 s (17 checks); `--quick` 0.3 s (drops the n = 20
+census).
 
 ***
 

@@ -19,13 +19,34 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L497_m3_survival_growth_floor/evidence/_index|..]]
 
-[[models_computation/L497_m3_survival_growth_floor/evidence/verify/N_counts.json|N_counts.json]]: ...
+[[models_computation/L497_m3_survival_growth_floor/evidence/verify/N_counts.json|N_counts.json]]:
+The verifier's own DP survival counts N3 and N5 for k <= 700,
+produced by `iv_survival.dp_N` and staged by `run.py` (which
+regenerates the cache if missing) -- the floor comparison runs
+against counts the page's author never touched.
 
-[[models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_l437.py|iv_l437.py]]: ...
+[[models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_l437.py|iv_l437.py]]:
+The frozen checker, written from the statement text alone before
+any author surface was opened: fractional parts of multiples of
+log_m 2 are compared only through exact bigint inequalities 2^x vs
+m^t (no floats), across the window/block legs, colsum monotonicity,
+the from-scratch recomputation of B(3,512) and B(5,256) with their
+threshold inequalities, the final floors, the exponent algebra, and
+the planted-mutation control.
 
-[[models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_survival.py|iv_survival.py]]: ...
+[[models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_survival.py|iv_survival.py]]:
+Word-side survival structure written from the statements of record
+only: three mutually independent semantics (a DP on (level,
+ones-count) states, raw enumeration of all 2^k words under the
+literal m^{a_i} > 2^i bigint predicate, and the claimed M0/M1
+excess-vector recursion) are cross-diffed; its `dp_N` produces the
+`N_counts.json` cache.
 
-[[models_computation/L497_m3_survival_growth_floor/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L497_m3_survival_growth_floor/evidence/verify/run.py|run.py]]:
+Entry point: stages the committed `N_counts.json` cache into a
+temporary directory (regenerating it via `iv_survival.dp_N` if
+missing) and runs the frozen checker there, so its `B_values.json`
+byproduct never lands in the tree. Exit 0 = all legs pass.
 
 ***
 

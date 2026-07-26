@@ -20,7 +20,16 @@ updated: 2026-07-26T15:41:46Z
 [[wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/l249_affine_leg.py|l249_affine_leg.py]]:
 wallb_verify2's backward-solve affine-collapse reproduction.
 
-[[wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/leg_a_wordside.py|leg_a_wordside.py]]: ...
+[[wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/leg_a_wordside.py|leg_a_wordside.py]]:
+The Wallb Verify steward's word-side attack, written blind from the
+frozen statement and proof at the pin: the depth-5 census is
+rebuilt with zero orbit enumeration (valuation words enumerated
+combinatorially, residue classes by parity-lifting, cell counts by
+exact arithmetic-progression counting over the window) and its
+sha256 must equal the committed joint_census.md value for all six
+(q, c); the collapse identity is checked via the closed form rather
+than the author's recursion, with negative odd seeds exercised
+throughout.
 
 ***
 

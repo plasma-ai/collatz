@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window
 desc: |
-  Lead (worth a note): the borrow machine B_D -- odd b emits 1 and
+  Open lead: the borrow machine B_D -- odd b emits 1 and
   maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
   digit recurrence, IS the q = 1, s = +D member of the sign
   separator's own map family, and the windowed coset-minimum bound
@@ -21,8 +21,8 @@ updated: 2026-07-26T09:15:00Z
 
 ***
 
-**Status: open. Grade: worth a note.** The zero-run equivalence bridge in
-both registers -- the survey's machine reformulation of the missing
+**Status: open.** The zero-run equivalence bridge in
+both registers -- a machine reformulation of the missing
 windowed bound.
 
 **The borrow machine.** For odd D >= 3 define B_D on register values b in
@@ -44,7 +44,7 @@ Implication direction: equivalent. Bridge obligation: the identifications
 (i)-(iii) -- elementary, author-recorded, unverified by a second reader;
 first probe below.
 
-**The quotient/section law (folded from the survey's companion lead).**
+**The quotient/section law.**
 Mod D the transition is b -> b * 2^(-1) mod D: the carry is INVISIBLE in
 the quotient -- quotient dynamics is a zero-entropy group rotation. The
 entire content of the windowed object lives in the SECTION coordinate
@@ -62,12 +62,12 @@ analog on the section is a sharp, checkable question.
 
 **First probe.** Verify (i)-(iii) numerically at the (19,12) rung
 (D = 7153): digit stream, coset orbit, window event all from one
-machine run, exact integer arithmetic. Not probed this pass.
+machine run, exact integer arithmetic. It has not been run.
 
 **Registers.** State machine: B_D itself -- the +1 (here the +D carry)
 sits in the odd transition, nowhere else. Geometric: quotient rotation
 plus section -- quiet stretches are stays in the even half-interval;
-the cusp-excursion reading of the companion survey lead gives the same
+a cusp-excursion reading gives the same
 picture on the modular surface.
 
 **Sign-site.** The carry transition IS the sign-site: every 1-bit of the

@@ -19,7 +19,16 @@ updated: 2026-07-24T05:27:36Z
 
 [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|..]]
 
-[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/main.py|main.py]]: Exact
+integer/rational verifier (19 checks, ~0.2 s): the convergent ladder of
+log2 3 re-derived from scratch against the integer oracle sign(3^q - 2^h)
+with the Diophantine spine (C1-C3), Lemma S's zero windows at the
+supercritical and subcritical rungs with the quadratic bound on an L grid to
+26000 and its d(26000) = 12983 tightness pin, the alignment and constant
+controls, the twelve-cell S6 intercept battery, Lemma D's demand and
+rotation-constant data at the kill rungs, and Theorem L's 14 kill rows, the
+exact L(23683)/L(23684) boundary, and the full 23683-scale sweep under both
+the recorded c_mid and the repaired c_max.
 
 [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify/]]:
 Second-route check for L441 from the fresh-context adversarial round: both zero

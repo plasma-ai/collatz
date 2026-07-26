@@ -19,7 +19,14 @@ updated: 2026-07-25T01:20:07Z
 
 [[models_computation/L494_cf_spectral_family/_index|..]]
 
-[[models_computation/L494_cf_spectral_family/evidence/main.py|main.py]]: ...
+[[models_computation/L494_cf_spectral_family/evidence/main.py|main.py]]: Eight
+exact legs per CF convergent p/q of log_m 2 (m in {3, 5}) and height E: family
+selection two independent ways, the Beatty block build, characteristic
+polynomials by Bareiss and Faddeev-LeVerrier (must be identical), Sturm
+isolation of the largest real root, the certified primitivity exponent, the
+strict envelope hi < R(p, q) with the norm identity, E-monotonicity, and
+slope-only dependence with a teeth guard. Integer/Fraction only; ~0.3 s quick,
+~33 s full.
 
 [[models_computation/L494_cf_spectral_family/evidence/verify/_index|verify/]]:
 Second-route check for L494, preserved from the fresh-context adversarial

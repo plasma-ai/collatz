@@ -18,7 +18,14 @@ updated: 2026-07-24T03:39:31Z
 
 [[g2_divergence/realization/L131_joint_involution_statement/_index|..]]
 
-[[g2_divergence/realization/L131_joint_involution_statement/evidence/main.py|main.py]]: ...
+[[g2_divergence/realization/L131_joint_involution_statement/evidence/main.py|main.py]]: Exact
+integer verifier (~0.2 s quick, ~18 s full): the ord_{2^j}(3) table, the
+word <-> class chain-coding bijection per word at both signs (l <= 12), Lemma
+1's chain transport including the all-E fixed point, the state sets S_eps(l)
+to l = 22 derived congruence-natively with the count identity and set-level
+involution, the deviation table reproduced as exactly the 12 pinned +1 cells
+with the boundary and support laws at every (l, j), the m = 3 column
+openings, and the m = 5 first-cell sign flip with its silent (1, 2) branch.
 
 [[g2_divergence/realization/L131_joint_involution_statement/evidence/verify/_index|verify/]]:
 Second-route check for L131 from the fresh-context adversarial round: a

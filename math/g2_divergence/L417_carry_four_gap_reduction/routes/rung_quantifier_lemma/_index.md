@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L417_carry_four_gap_reduction/routes/rung_quantifier_lemma
 desc: |
-  Route (worth a node): statement work fixing the rung quantifier
+  Open route: statement work fixing the rung quantifier
   the coset-coherence inequality must satisfy -- every rung,
   all-but-finitely-many with summable slack, or a single deep rung
   with orbit-uniform constants. The consumers' clause text does not
@@ -22,7 +22,7 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a node.** Before any bound attempt on
+**Status: open.** Before any bound attempt on
 the DEEP residual, fix WHAT must be bounded. Clause readings
 (cited, never re-proved):
 

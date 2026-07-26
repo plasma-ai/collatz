@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pathlib
+from typing import Optional
 
 import pytest
 
@@ -13,8 +14,10 @@ from .._helpers import write_claim
 __all__ = [
     'test_empty_corpus_yields_a_valid_empty_ledger',
     'test_ledger_rows_render_claims_sorted_by_id',
+    'test_standing_marks_the_status_cell',
     'test_generation_preserves_existing_frontmatter',
     'test_scan_prunes_evidence_and_library_subtrees',
+    'test_scan_rejects_claims_outside_legal_homes',
     'test_scan_aggregates_every_frontmatter_problem',
 ]
 
@@ -37,7 +40,7 @@ def test_empty_corpus_yields_a_valid_empty_ledger(tmp_path: pathlib.Path) -> Non
 
 def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     """Test that claims render one row each, sorted by id, cells escaped."""
-    # build a corpus across areas, doors, and tricky statements
+    # build a corpus across areas, subgroup homes, and tricky statements
     math_root = tmp_path / 'math'
     write_claim(
         math_root,
@@ -56,8 +59,8 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
         'charter_reaches_one',
         statement='Line one.\nLine two.',
     )
-    door_claim = math_root / 'g0_cycles' / 'L3_no_small_cycles' / 'doors'
-    write_claim(door_claim, 'algebraic', 8, 'door_product', status='refuted', tier=0)
+    subgroup = math_root / 'g0_cycles' / 'algebraic'
+    write_claim(subgroup, 'product', 8, 'deep_product', status='refuted', tier=0)
     # generate and split out the table rows
     content = generate_ledger(math_root)
     rows = [line for line in content.split('\n') if line.startswith('| L')]
@@ -73,9 +76,35 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     # tier and lean render (empty while open, backticked when present)
     assert '| wall | open |  |  |' in rows[0]
     assert '| g0_cycles | proved | 2 | `Collatz.L3.claim` |' in rows[1]
-    # links point at each claim's index, doors included
+    # links point at each claim's index, nested subgroup homes included,
+    # and the area still derives from the top-level folder
     assert '[L1_charter_reaches_one](wall/L1_charter_reaches_one/_index.md)' in rows[0]
-    assert 'doors/algebraic/L8_door_product/_index.md' in rows[2]
+    assert 'algebraic/product/L8_deep_product/_index.md' in rows[2]
+    assert '| g0_cycles | refuted | 0 |' in rows[2]
+
+
+@pytest.mark.parametrize(
+    argnames=('standing', 'cells'),
+    argvalues=[
+        # absent standing renders the plain status cell
+        (None, '| wall | proved | 0 |'),
+        # a stale standing marks the status cell visibly
+        ('stale', '| wall | proved (stale) | 0 |'),
+    ],
+)
+def test_standing_marks_the_status_cell(
+    tmp_path: pathlib.Path, standing: Optional[str], cells: str
+) -> None:
+    """Test that a stale standing marks its row while absent stays normal."""
+    # build one proved claim with the standing under test
+    math_root = tmp_path / 'math'
+    write_claim(
+        math_root, 'wall', 1, 'marked', status='proved', standing=standing, tier=0
+    )
+    # the row's status cell carries exactly the expected marking
+    content = generate_ledger(math_root)
+    row = next(line for line in content.split('\n') if line.startswith('| L1 |'))
+    assert cells in row
 
 
 def test_generation_preserves_existing_frontmatter(tmp_path: pathlib.Path) -> None:
@@ -120,6 +149,34 @@ def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> No
     assert ids == [1]
 
 
+def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None:
+    """Test that claim-shaped folders inside ladders or claims never mint rows."""
+    # a legal claim alone scans into one row
+    math_root = tmp_path / 'math'
+    claim = write_claim(math_root, 'wall', 1, 'real')
+    ids = [claim.id for claim in scan_claims(math_root)]
+    assert ids == [1]
+    # well-formed decoys land under each rung folder and inside the claim
+    write_claim(claim, 'leads', 90, 'lead_decoy')
+    write_claim(claim, 'routes', 91, 'route_decoy')
+    write_claim(claim, 'doors', 92, 'door_decoy')
+    write_claim(math_root / 'wall', 'L1_real', 93, 'nested_decoy')
+    # the scan raises loudly, naming every illegal home -- no false rows
+    with pytest.raises(ValueError) as error:
+        scan_claims(math_root)
+    message = f'{error.value}'
+    assert 'wall/L1_real/leads/L90_lead_decoy: claim-shaped folder under leads/' in (
+        message
+    )
+    assert 'routes/L91_route_decoy: claim-shaped folder under routes/' in message
+    assert 'doors/L92_door_decoy: claim-shaped folder under doors/' in message
+    assert 'wall/L1_real/L93_nested_decoy: claim-shaped folder under L1_real/' in (
+        message
+    )
+    problem_count = len(message.split('\n'))
+    assert problem_count == 4, message
+
+
 def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> None:
     """Test that one scan reports all malformed claims in a single failure."""
     # build a corpus where every claim is broken differently
@@ -129,6 +186,7 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     write_claim(math_root, 'wall', 3, 'open_with_tier', tier=1)
     write_claim(math_root, 'wall', 4, 'tier2_no_lean', status='proved', tier=2)
     write_claim(math_root, 'wall', 5, 'mismatch', folder_id=6)
+    write_claim(math_root, 'wall', 8, 'bad_standing', standing='fresh')
     write_claim(math_root, 'g0_cycles', 1, 'duplicate')
     empty = math_root / 'wall' / 'L7_missing_statement'
     empty.mkdir(parents=True)
@@ -140,10 +198,11 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
         scan_claims(math_root)
     message = f'{error.value}'
     assert "invalid status 'conjectured'" in message
+    assert "invalid standing 'fresh' (expected stale or absent)" in message
     assert 'tier must be absent while status is open' in message
     assert 'tier 2 requires a lean declaration' in message
     assert "id 'L5' does not match folder id 'L6'" in message
     assert 'duplicate id L1' in message
     assert 'missing statement' in message
     problem_count = len(message.split('\n'))
-    assert problem_count == 6, message
+    assert problem_count == 7, message

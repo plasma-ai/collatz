@@ -19,7 +19,18 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/realization/L113_level3_density_barrier/evidence/_index|..]]
 
-[[g2_divergence/realization/L113_level3_density_barrier/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/realization/L113_level3_density_barrier/evidence/verify/main.py|main.py]]:
+a full independent sweep of both signs with its own implementation
+(float pre-pass for ordering, exact Fraction certification of every
+schedule), confirming the exact minimum 59113/68513 and the pinned
+winners, enumerating the complete tie census at the certified-value
+level, and proving the tie sets mirror-equivariant. Independent
+cap/floor arithmetic re-derives C0 and the ceiling bracket
+(c = 350478 works, 350477 fails), exact deficit simulations
+reproduce the (1/3) 2^m doubling that refutes the draft +1 native
+cap, a Lemma P instance checks the projected schedule's level-2 lift
+condition, and the odd-edge digraph is confirmed acyclic with
+longest chain 3.
 
 ***
 

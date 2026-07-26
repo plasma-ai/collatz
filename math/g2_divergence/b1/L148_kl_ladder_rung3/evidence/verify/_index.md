@@ -17,7 +17,16 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/b1/L148_kl_ladder_rung3/evidence/_index|..]]
 
-[[g2_divergence/b1/L148_kl_ladder_rung3/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L148_kl_ladder_rung3/evidence/verify/main.py|main.py]]:
+independent enclosure audit on a disjoint route: term tables are
+re-derived from real ray integers (not residue algebra) and every
+weight lambda^{-t(s)} is enclosed two-sidedly in exact rationals, so
+feasibility at 149/256 is re-proved with inf weights and the frontier
+(150/256 in every class, 933/1600 in at least one) is certified
+infeasible with sup weights -- a direction the one-sided author
+harness cannot certify. Also re-verifies the Step F / Step B integer
+certifications from the pinned c_3 and runs adverse-side mutation
+controls; ~8 s full, ~4 s `--quick`.
 
 ***
 

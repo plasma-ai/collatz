@@ -19,7 +19,17 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L170_size_forced_concentration/evidence/_index|..]]
 
-[[g2_divergence/div/L170_size_forced_concentration/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L170_size_forced_concentration/evidence/verify/main.py|main.py]]:
+computes the EXACT full-distribution total-variation distance from
+Haar-on-coset with its own Fraction code on random windows of all
+three drivers (3x+1, 3n-1, 5x+1), checking the claimed floor
+1 - (B+1)/p^{j-1} never exceeds it plus the pointwise identity and
+support membership. Boundary legs isolate the parity-strict minimal
+depth, B = 1 windows, and a vacuously-floored window; a fresh 3n-1
+wedge window is run end-to-end with own rational threshold
+arithmetic, and a fresh 5x+1 transport confirms confinement mass
+exactly 1 with the depth-2 support inside the four accessible
+non-excluded atoms (the L169 tie-in).
 
 ***
 

@@ -18,7 +18,15 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/div/L325_divclose_equivalence_package/evidence/_index|..]]
 
-[[g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]:
+Certified log-bracket verification of a shape neither the filed
+evidence nor the old drivers ever run: on real Syracuse orbits it
+checks 3 ln P_p <= S_p <= (18/5) ln P_p in exact Fractions via
+two-sided rational enclosures of e^q (Taylor partial sum plus
+geometric tail bound), equivalently P_p^3 <= e^{S_p} and
+e^{5 S_p} <= P_p^{18}. Adversarial near-boundary synthetic families
+(all-small odd values, mixed 1-heavy prefixes) probe where the
+bracket is tightest.
 
 ***
 

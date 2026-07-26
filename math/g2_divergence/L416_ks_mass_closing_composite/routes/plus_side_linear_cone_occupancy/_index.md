@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy
 desc: |
-  Route (worth a node): an in-strip plus-side ride is pinched into
+  Open route: an in-strip plus-side ride is pinched into
   an exact linear value cone by the lambda ledger alone, so the
   in-strip-forever adversary of the +1-only pinch face is exactly
   the density-one dyadic-occupancy adversary -- plus-side in-strip
@@ -21,8 +21,8 @@ updated: 2026-07-26T09:15:00Z
 
 ***
 
-**Status: open. Grade: worth a node.** Reformulation route on the strip
-face, from the survey's twin-side pricing of the sign separator
+**Status: open.** Reformulation route on the strip
+face, built on the twin-side pricing of the sign separator
 [[wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the live
 ledger row).
 
@@ -35,8 +35,9 @@ with per-odd-step increment (1/3) 2^(-delta_j): increments lie in
     2^(-B) (x_0 + (k-B) 2^(-B)/(3 L3)) <= x_k <= 2^B (x_0 + (k+B) 2^B/(3 L3)).
 
 An in-strip ride lives in an exact LINEAR value cone x_k = Theta_B(k). The
-survey agent verified the cone exactly on the recorded 52-step in-strip
-exhibit and on a fresh 106-step champion (author-recorded computation).
+cone holds exactly on the recorded 52-step in-strip exhibit and on a
+106-step champion (author-recorded computation; the first probe below
+re-verifies both by exact integer arithmetic).
 
 **The purchase.** Via the source program's dyadic-block occupancy clause
 (registry row L325(c), quoted at its recorded standing -- re-cite the live
@@ -67,7 +68,7 @@ difficulty -- a priced output for the DIV-face program either way.
 
 **First probe.** Adversarial one-page write-up of cone + pigeonhole;
 re-verify the cone on the two exhibits by exact integer arithmetic.
-Not probed this pass (the experiment leg stood down).
+Neither has been run.
 
 **Registers.** State machine: the strip automaton reading the parity word,
 the +1 entering as the Lambda increment at each odd transition. Geometric:

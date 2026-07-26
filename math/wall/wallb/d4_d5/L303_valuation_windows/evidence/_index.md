@@ -16,7 +16,17 @@ updated: 2026-07-24T03:28:04Z
 
 [[wall/wallb/d4_d5/L303_valuation_windows/_index|..]]
 
-[[wall/wallb/d4_d5/L303_valuation_windows/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L303_valuation_windows/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.2 s --quick, ~0.5 s full): the
+vendored window calculus verified at members ~2^186 for all six (q, c),
+the anchor closed form with the LTE identity against direct big-integer
+valuations at the 11 valid pairs, the exact 33-row K_0 table with
+induction-certified tails, the pairing kill (count <= 2^(m-1), pair
+fact, m = 1 attainment) on the full 18-config grid, the census DP tied
+to brute-force enumeration and bounded by the pairing count (full mode
+reproduces the committed depth-44 total 703693093818), the flagship
+110011 and q = 5 climb witnesses with twin mirrors, and the sigma
+mirror leg. Integers and Fractions only.
 
 ***
 

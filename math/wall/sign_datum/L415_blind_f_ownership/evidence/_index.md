@@ -15,7 +15,9 @@ updated: 2026-07-24T12:16:04Z
 
 [[wall/sign_datum/L415_blind_f_ownership/_index|..]]
 
-[[wall/sign_datum/L415_blind_f_ownership/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L415_blind_f_ownership/evidence/main.py|main.py]]: Exhaustive
+exact-integer check of the valuation law v2(3^N + 1) = 2 (N odd) / 1 (N even)
+and its mod-8 mechanism over N = 1..4000 (`--full`: 40000).
 
 ***
 

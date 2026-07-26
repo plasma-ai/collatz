@@ -19,7 +19,14 @@ updated: 2026-07-24T03:42:02Z
 
 [[g2_divergence/b1/L191_b_floor_theta4/_index|..]]
 
-[[g2_divergence/b1/L191_b_floor_theta4/evidence/main.py|main.py]]: ...
+[[g2_divergence/b1/L191_b_floor_theta4/evidence/main.py|main.py]]:
+Exact-integer verifier of everything the claim adds: the pinned rational c_4
+with its certified decimal enclosure and the ladder price c_4 < c_3 < c_* <
+1/4, the Step-F provenance identity, the exponent ordering and crossover
+brackets with the four-floor pointwise-max ladder, bridge hygiene, inequality
+(iii) end-to-end on a battery of roots (Pred(m') enumerated by forward sweep
+to X = 2^16), and the sterile-root control where the floor provably fails at x
+= 3 * 2^100. ~1 s quick, ~5 s full.
 
 [[g2_divergence/b1/L191_b_floor_theta4/evidence/verify/_index|verify/]]:
 Second-route check for L191 from the fresh-context adversarial round: an

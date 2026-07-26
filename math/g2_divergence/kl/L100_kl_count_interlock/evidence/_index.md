@@ -17,7 +17,12 @@ updated: 2026-07-24T02:07:41Z
 
 [[g2_divergence/kl/L100_kl_count_interlock/_index|..]]
 
-[[g2_divergence/kl/L100_kl_count_interlock/evidence/main.py|main.py]]: ...
+[[g2_divergence/kl/L100_kl_count_interlock/evidence/main.py|main.py]]: Exact-integer
+verifier (exit 0 = green; quick well under a second, full about a second): the
+Lemma GT exactness facts and self-witness bound, the cycle-witness ratio
+certificates on both tracks, the witness facts on both known S_W cycles, the
+Theorem' certificates at both signs, and the (1/4, 1/4) and (9/40, 1/4) floors
+in cleared integer form against BFS ancestry counts at roots 4, 20, 1, and 5.
 
 [[g2_divergence/kl/L100_kl_count_interlock/evidence/verify/_index|verify/]]:
 Second-route check for L100, preserved from the fresh-context adversarial

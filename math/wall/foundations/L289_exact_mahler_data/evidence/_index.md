@@ -17,7 +17,15 @@ updated: 2026-07-23T21:15:54Z
 
 [[wall/foundations/L289_exact_mahler_data/_index|..]]
 
-[[wall/foundations/L289_exact_mahler_data/evidence/main.py|main.py]]: ...
+[[wall/foundations/L289_exact_mahler_data/evidence/main.py|main.py]]: Exact
+integer verifier (deterministic, ~0.4 s full): the parity and C-step Mahler
+closed forms against finite differences to k = 60 with their exact valuation
+laws, the cylinder generating functions for every residue at levels m <= 4
+out to k = 200 with the level-m valuation bound and the exact attainment
+counts 199/148/145/140, the operator band U_{k,m} = 0 and the composition
+identity c(f o C) = U c(f) on parity and the four level-2 cylinders, the two
+two-branch binomial transforms, and the window-growth formula
+g^n(K) = 3^n K + (3^n - 1)/2.
 
 ***
 

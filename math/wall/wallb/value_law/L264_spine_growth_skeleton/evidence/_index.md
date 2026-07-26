@@ -20,7 +20,14 @@ updated: 2026-07-24T00:19:19Z
 
 [[wall/wallb/value_law/L264_spine_growth_skeleton/_index|..]]
 
-[[wall/wallb/value_law/L264_spine_growth_skeleton/evidence/main.py|main.py]]: ...
+[[wall/wallb/value_law/L264_spine_growth_skeleton/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~0.2 s): the rung censuses with
+cutoff soundness, the B spot values and argmin replays, two-path B agreement,
+the frontier law at all 14 (sign, r) cells with achiever and slack pins, the
+strict undercuts, the entry tie (383 < 869), the monotone floor with prefix
+replays, box-minimality with up-shifted round trips, window stability, the
+increment tables, the parity-void cell, the fresh-q legs at (5, +1) and (5, -1)
+with the widened window, and a corrupted-frontier negative control.
 
 ***
 

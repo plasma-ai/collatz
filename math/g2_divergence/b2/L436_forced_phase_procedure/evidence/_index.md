@@ -17,7 +17,12 @@ updated: 2026-07-24T01:29:44Z
 
 [[g2_divergence/b2/L436_forced_phase_procedure/_index|..]]
 
-[[g2_divergence/b2/L436_forced_phase_procedure/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L436_forced_phase_procedure/evidence/main.py|main.py]]:
+Exact-rational replay of both refutation certificates -- the (1, 5) and (1, 7)
+instances with their forced chains and v3 refutation valuations -- plus the
+forced-tree BFS at both instances confirming contradictions exist and the
+certificate edge is the first in BFS order. `--quick` ~0.05 s (depth 12), full
+~0.3 s (depth 25, the documented sweep depth).
 
 [[g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/_index|verify/]]:
 Second-route check for L436, preserved from the fresh-context adversarial

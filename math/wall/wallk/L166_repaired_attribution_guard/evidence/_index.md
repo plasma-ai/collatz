@@ -18,7 +18,13 @@ updated: 2026-07-23T22:19:27Z
 
 [[wall/wallk/L166_repaired_attribution_guard/_index|..]]
 
-[[wall/wallk/L166_repaired_attribution_guard/evidence/main.py|main.py]]: ...
+[[wall/wallk/L166_repaired_attribution_guard/evidence/main.py|main.py]]: Exact
+certificate checks: M*'s truth-set exclusion with the >= 3/25 gap by bigint
+straddles of 2^(1/6), the lift-pin nu-relabeling with disjoint per-sign
+brackets and the nu-fixed t = 1 pin certifying the identical bracket at both
+signs, the symmetrized {2, 7} rule verified at both signs by nu-transported
+certificates, the dead-label boundary at label 5, and the k = 3
+non-vacuousness of {2, 25} mod 27. ~0.05 s quick, ~0.1 s full.
 
 ***
 

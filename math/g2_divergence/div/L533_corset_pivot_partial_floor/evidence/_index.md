@@ -14,7 +14,16 @@ updated: 2026-07-26T07:16:47Z
 
 [[g2_divergence/div/L533_corset_pivot_partial_floor/_index|..]]
 
-[[g2_divergence/div/L533_corset_pivot_partial_floor/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L533_corset_pivot_partial_floor/evidence/main.py|main.py]]: Exact
+Fraction verifier of the claim's finite certificates: the tail closed forms
+with the corrected 5/12 and 3/10 ratios, the 3/4 contraction of delta', the
+L_0(j) multiplicity bound, exact partial sums through j = 300 with rigorous
+geometric tails for the three C(a) caps, the 51/100 polynomial ratio
+certificate for the Q-tail, the exact L*(j) formula and floor inequalities,
+an exhaustive all-odd-entry dwell census in every B_j through j = 20 with the
+per-block Abel bound, and the complete corset-pivot inequality on four
+convergent reference orbits. It is not an independent verification of the
+analytic claim.
 
 ***
 

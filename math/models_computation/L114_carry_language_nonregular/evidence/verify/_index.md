@@ -19,11 +19,30 @@ updated: 2026-07-23T22:35:47Z
 
 [[models_computation/L114_carry_language_nonregular/evidence/_index|..]]
 
-[[models_computation/L114_carry_language_nonregular/evidence/verify/carry.py|carry.py]]: ...
+[[models_computation/L114_carry_language_nonregular/evidence/verify/carry.py|carry.py]]:
+The verifier's machinery, written from the statement text alone: a
+raw integer rho walker on the verifier side and normalized-carry
+Fraction dynamics on the generator side (the two forms cross-check
+the normalization derivation), the backward suffix-survival
+interval calculus, and the certificate builder/checker pair —
+certificates are constructed from interval cuts and re-verified
+from raw rho simulation only.
 
-[[models_computation/L114_carry_language_nonregular/evidence/verify/l114_sweep.py|l114_sweep.py]]: ...
+[[models_computation/L114_carry_language_nonregular/evidence/verify/l114_sweep.py|l114_sweep.py]]:
+Driver for the four legs on that machinery: the 12-cell certified
+Nerode lower-bound sweep over rigs (3, +-1) and (5, +-1) at
+C in {1, 2, 4}, the class-growth curve at increasing depths, the
+strict-vs-non-strict equality probe, and three mutation controls
+(corrupted signature bit, wrong-recurrence simulator, duplicate-row
+certificate) that must all be caught; `--quick` runs a reduced
+sweep.
 
-[[models_computation/L114_carry_language_nonregular/evidence/verify/run.py|run.py]]: ...
+[[models_computation/L114_carry_language_nonregular/evidence/verify/run.py|run.py]]:
+Entry point: runs the frozen sweep in a scratch cwd and supplies
+the summary gate the driver lacks — per-cell floors 27/720/974 at
+m = 3 and 25/214/738 at m = 5 (both signs), a non-decreasing growth
+curve with real growth, zero strict-equality events, and all
+mutations caught. Exit 0 = green.
 
 ***
 

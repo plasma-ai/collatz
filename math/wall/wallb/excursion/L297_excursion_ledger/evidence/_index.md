@@ -19,7 +19,14 @@ updated: 2026-07-24T00:21:26Z
 
 [[wall/wallb/excursion/L297_excursion_ledger/_index|..]]
 
-[[wall/wallb/excursion/L297_excursion_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/excursion/L297_excursion_ledger/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green, under a second, quick = full): the excursion census
+at both signs (1,186 + 1,033; l <= 12, E <= 26), the EX0
+decomposition-vs-direct regression, corruption controls in both directions, the
+exact surplus and B_cert tables, the twelve empty VF2 windows with the
+inflated-threshold control, the consumed-premise legs with a planted-duplicate
+control, the value-floor margin table with the l = 12 upper-bound flag, and the
+data-only -1 tower mirror probe.
 
 ***
 

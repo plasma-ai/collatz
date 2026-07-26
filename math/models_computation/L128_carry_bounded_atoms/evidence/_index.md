@@ -20,7 +20,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[models_computation/L128_carry_bounded_atoms/_index|..]]
 
-[[models_computation/L128_carry_bounded_atoms/evidence/main.py|main.py]]: ...
+[[models_computation/L128_carry_bounded_atoms/evidence/main.py|main.py]]:
+Exact integer/Fraction verifier over the rigs (3, +1), (3, -1), (5, +1): the
+frame identity between the Fraction f-map walk and the pure-integer carry
+recurrence, the per-g-depth effective-endpoint tables rebuilt from scratch
+against the recorded decision data, the A/B atom sandwich, Theorem D chains
+with every pair re-decided by pure-integer rho walks, Lemmas B, C (with the
+refuted one-sided counterexample), E (cycle certificates), and A2, plus
+mutation falsifiability. ~0.4 s quick, ~23 s full.
 
 ***
 

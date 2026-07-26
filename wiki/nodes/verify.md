@@ -188,6 +188,11 @@ them, since the grader reads the report.
   re-verified.
 - Refutation failed and contract met: tier 1 per [[anatomy]], asserted by the
   commissioning manager, never the author.
+- The card's verification record attributes by durable references — the frozen
+  pin's commit hash, the adopted keeper legs under `evidence/verify/`, and the
+  grading record quoted on the card — with node names permitted as labels beside
+  those references, never as the load-bearing citation (node branches die at
+  teardown; commits and corpus paths do not).
 - If a passed claim is later refuted, the refutation triggers a re-audit of that
   verifier's other passes.
 

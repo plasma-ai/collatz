@@ -18,7 +18,17 @@ updated: 2026-07-24T17:21:22Z
 
 [[g2_divergence/div/L413_twin_dwell_cap/_index|..]]
 
-[[g2_divergence/div/L413_twin_dwell_cap/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L413_twin_dwell_cap/evidence/main.py|main.py]]:
+Eight-leg exact verifier (int/Fraction in every verdict path, exit
+0 = green, ~6 s full / ~0.5 s --quick): the fold-window geometry and
+s/4 sign identity for j = 2..64, the L* closed form to j = 5000, the
+gamma- backward chain walked in exact integer form through law depth
+(j to 2000, with a full-preimage cross-check), the j-uniform
+Diophantine table refuting window hits import-free to j = 4499, the
+L328 closure certificates at the j = 95 crossover, the first-hit
+receipts, the exhaustive twin block census with cycle detection
+(cycle points exactly {5, 7} at j = 2), and a widened-window
+falsifier control.
 
 ***
 

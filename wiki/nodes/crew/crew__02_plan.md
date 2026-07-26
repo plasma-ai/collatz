@@ -40,6 +40,11 @@ effort: xhigh
 
 ## Plan
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 Read the Instructions and Completion Requirements above for goals and direction.
 
 **Check for interrupted work.** If a prior iteration was interrupted there may
@@ -102,7 +107,15 @@ its precise statement; its fences -- the wall it must not cross, plus any walled
 doors it reopens per their stated opt-in conditions; and its done-condition,
 concrete enough that the downstream steps can call it met or unmet without
 interpretation -- if the attack could report "done" and nothing on disk could
-confirm it, that is aspiration, not a done-condition. And pose for the win:
+confirm it, that is aspiration, not a done-condition. The pose sits at this
+node's own altitude -- the problem this node owns, at the level it owns it
+(`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
+sub-problem sized for a node below this one is spawn material for the
+decomposition, never the pose (a leaf radios it up), and a dip -- a
+below-altitude obstruction on your own critical path, no child to own it,
+none worth commissioning -- is posed only by name and priced as one; a second
+consecutive dip at the same spot is a child this plan spawns. And pose for
+the win:
 solving Collatz will take true breakthroughs, and the pose is where this loop
 decides to hunt one -- when a bolder sub-problem and a safer one both fit the
 budget and carry checkable done-conditions, pose the bolder one; the merciless

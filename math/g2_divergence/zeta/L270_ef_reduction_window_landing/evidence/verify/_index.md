@@ -19,7 +19,16 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/_index|..]]
 
-[[g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/main.py|main.py]]:
+verifies every clause of the full statement in the A > L regime the
+primary never enters (d in {+1,-1}, L in {5,6,7}, A up to 14): the
+reduction equality with independent y-side letters, the exact
+Fraction trichotomy, far-cell confinement on genuinely activated
+near-critical cells, the atom-equals-cycle-element identity checked
+against a direct orbit-closure search rather than the census formula,
+the near cutoff, the S = N + G + F partition with non-vacuity
+asserted, and set-level disjointness. Prints a witness and exits
+nonzero on any failure.
 
 ***
 

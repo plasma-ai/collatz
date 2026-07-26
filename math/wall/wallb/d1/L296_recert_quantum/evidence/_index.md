@@ -19,7 +19,12 @@ updated: 2026-07-24T02:20:39Z
 
 [[wall/wallb/d1/L296_recert_quantum/_index|..]]
 
-[[wall/wallb/d1/L296_recert_quantum/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L296_recert_quantum/evidence/main.py|main.py]]: Thirteen
+exact-integer legs: the RC0 cone and hop-quantum telescope on the
+re-derived battery, the RC1 ramp DP against the closed form with
+constructed extremal words, the RC2 kill-table certificates with first
+survivor (17, 27) and the survivor ladder, a brute-force probe over all
+interior words, and a planted-ramp control.
 
 ***
 

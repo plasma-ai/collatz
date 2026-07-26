@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L81_power_law_size_floor/evidence/_index|..]]
 
-[[g2_divergence/b1/L81_power_law_size_floor/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L81_power_law_size_floor/evidence/verify/main.py|main.py]]:
+adds the discriminating negative control the primary lacks: for
+3 | y, Pred(y) is proved to be exactly the ray {2^k y} by residue
+arithmetic, and the L81 floor shape is shown to FAIL at a sterile
+root at t = 2^40 by pure integer comparison, so fertility is
+established as load-bearing. Also checks bridge oddness-forcing and
+fertility exhaustively to 10^7 (the evidence stops at 2e5), runs the
+floor battery over all 201 bridge roots (every odd m <= 401) to
+X = 2^16, echoes the L40 interface certificates, and probes the
+trivial cycle and the Step-3 composition law.
 
 ***
 

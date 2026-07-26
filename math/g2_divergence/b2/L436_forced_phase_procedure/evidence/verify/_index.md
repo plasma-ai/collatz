@@ -17,7 +17,14 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/b2/L436_forced_phase_procedure/evidence/_index|..]]
 
-[[g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/main.py|main.py]]:
+independent forced-tree BFS in exact Fractions, no primary code
+reused: re-decides both refutation certificates ((1,5) killed at
+y = 7 with v3(25) = 0, (1,7) at y = 25 with v3(83) = 0), runs the
+positive controls the primary lacks — compliant menus (1,1), (5,5),
+(7,7) must stay contradiction-free to depth 18 — and kills a fresh
+mixed instance (1,11) at the first b3-edge exactly as the mechanism
+prose predicts. Exit 0 iff no violation is found.
 
 ***
 

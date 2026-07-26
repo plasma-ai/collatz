@@ -19,7 +19,16 @@ updated: 2026-07-24T05:05:00Z
 
 [[wall/wallb/d1/L260_schedule_rigidity/evidence/_index|..]]
 
-[[wall/wallb/d1/L260_schedule_rigidity/evidence/verify/main.py|main.py]]: ...
+[[wall/wallb/d1/L260_schedule_rigidity/evidence/verify/main.py|main.py]]:
+Blind reproduction of every pinned numeric from the filed statement
+alone, on two independent word evaluators (letter recursion and
+closed form, cross-checked against per-letter rational
+application): the 8190-word census with both integer realizer sets,
+the tight defect-floor witnesses by 2-adic and letterwise legs, the
+1447-block window exhibit, the q in {5, 9} censuses, the sigma
+block, and parity consistency to depth 26. Exact integers/Fractions
+throughout; any FAIL prints an explicit integer witness; `--quick`
+trims the window exhibit and the l = 180 witness.
 
 ***
 

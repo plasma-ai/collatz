@@ -18,7 +18,13 @@ updated: 2026-07-24T03:39:31Z
 
 [[g2_divergence/c1/L107_word_bound_transport/_index|..]]
 
-[[g2_divergence/c1/L107_word_bound_transport/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L107_word_bound_transport/evidence/main.py|main.py]]: Exhaustive
+word enumeration in exact arithmetic on the integer and free-word
+devices, both signs and all seed anchors: the exponent ceiling
+E(w) <= 2d + lg(x) (with slack so boundary violations are caught),
+the per-depth word bound in both binomial and power forms, the
+decorated-truncation bound, and the free-device attainment of the
+word-count ceiling within 4^d. Deterministic, well under 1 s.
 
 [[g2_divergence/c1/L107_word_bound_transport/evidence/verify/_index|verify/]]:
 Second-route check for L107 from the fresh-context adversarial round: a genuine

@@ -17,7 +17,15 @@ updated: 2026-07-24T07:22:34Z
 
 [[wall/wallb/excursion/L333_consumption_battery/_index|..]]
 
-[[wall/wallb/excursion/L333_consumption_battery/evidence/main.py|main.py]]: ...
+[[wall/wallb/excursion/L333_consumption_battery/evidence/main.py|main.py]]: Exact
+integer/Fraction verification of the battery: the U0 cleaning
+shifts and U1 residual grid-solves computed from the actual maps,
+the four CONSUMING legs (P1 anchor letter with the executed
+swapped-slope diagonals and the break-at-22 ladder computed in
+place, P2 entry germ with pinned pole witnesses, P3 ray fixed
+point, P4 map-swap displays), the two BLIND legs (N1 cylinder, N2
+rung lattice), and the planted controls cross-fed through the same
+detector function objects.
 
 [[wall/wallb/excursion/L333_consumption_battery/evidence/verify/_index|verify/]]:
 Second-route checks for L333 from the wall steward's adversarial adjudication:

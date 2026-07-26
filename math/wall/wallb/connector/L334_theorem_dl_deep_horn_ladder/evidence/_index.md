@@ -19,7 +19,16 @@ updated: 2026-07-24T07:22:13Z
 
 [[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|..]]
 
-[[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/main.py|main.py]]: Nine-leg
+exact verifier (every verdict an integer compare; ~2.9 s full): the integer
+certificates and coefficient identities with the escalation table and the
+exact d = 17 all-ones threshold, DL-2 y-dynamics exhaustive on x < 2^16 both
+signs plus germ-grid members to ~2^180, the six ladder laws at every realized
+deep window anchor of the committed battery, the all-ones repulsion sweep,
+the DL-7 staged 2-adic tower lift with its hop recursion and non-anchored
+entries, the DL-7 non-removability witnesses (pinned at 3175), the cascade
+census and synthetic termination table with its integer guard, twin transport
+spot legs, and the d3_plus even-x regression.
 
 [[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify/_index|verify/]]:
 Second-route checks for L334 from the wall steward's adversarial adjudication:

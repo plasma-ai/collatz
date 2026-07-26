@@ -17,7 +17,16 @@ updated: 2026-07-24T04:56:17Z
 
 [[g2_divergence/cyc/L239_corner_reduction_theorem/_index|..]]
 
-[[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/main.py|main.py]]: ...
+[[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/main.py|main.py]]: Eight-leg
+exact verifier (int/Fraction in every decided comparison, ~0.2 s): Machin-like
+ln 2 / ln 3 enclosures with their rational identities verified exactly, the
+Lambda sign anchor and display/power-of-two brackets, floor(x_c) with its log2
+bracket, the slack and |j| <= 91 vs t >= 7 threshold arithmetic, the Remark 2
+bit-80 fence, fresh certified partial quotients of delta pinning q_43 = q' and
+p_43 = p', the word-engine battery exhaustively over all 510 words of length
+1..8 (Lemmas W2-W4, Corollary W6, near-return mechanics), and the twin gate
+walking the three realized 3n-1 cycles with the mirrored ledger and Cor-5
+window margins.
 
 [[g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/_index|verify/]]:
 Second-route check for L239 from the fresh-context adversarial round: every

@@ -13,7 +13,13 @@ updated: 2026-07-26T07:16:47Z
 
 [[g2_divergence/div/L534_corset_pivot_enemy_form/_index|..]]
 
-[[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/main.py|main.py]]: ...
+[[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/main.py|main.py]]: Exact
+arithmetic around the claim's fragile boundaries: the a = 3/4
+empty-band crossover by scan and by the cross-multiplied all-j >= 32
+certificate, the exact 2/3-rate non-hover cap with its <= j
+consequence, dyadic-block p-series certificates for the closing
+logarithmic cap at eps = 1 and 2, and the j/18 capacity-envelope
+display from L330(b)'s constants at slope a = 1/3.
 
 ***
 

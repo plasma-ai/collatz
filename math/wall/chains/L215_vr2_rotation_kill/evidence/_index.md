@@ -16,7 +16,14 @@ updated: 2026-07-23T20:39:16Z
 
 [[wall/chains/L215_vr2_rotation_kill/_index|..]]
 
-[[wall/chains/L215_vr2_rotation_kill/evidence/main.py|main.py]]: ...
+[[wall/chains/L215_vr2_rotation_kill/evidence/main.py|main.py]]: Exact
+integer verifier (deterministic, ~0.2 s full): Lemma R(i)'s LTE rotation
+units and g_r orders (r <= 8, resp. r <= 4, j <= 3), the r = 1 rotation kill
+with both sign families forward-replayed and the pinned j = 1 refutation
+table, Lemma R(iii)'s 312 uncapped tower-certified bar-witness certificates
+covering every residue mod 3^j (largest exponent E = 1435), and, in full
+mode, the mod-3^j Lemma M transport on all 422 primary chains plus the
+excess-attainment transport on all 60 in-range (class, sign) pairs.
 
 ***
 

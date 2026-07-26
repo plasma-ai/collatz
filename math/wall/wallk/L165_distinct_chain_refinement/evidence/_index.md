@@ -19,7 +19,17 @@ updated: 2026-07-23T22:27:09Z
 
 [[wall/wallk/L165_distinct_chain_refinement/_index|..]]
 
-[[wall/wallk/L165_distinct_chain_refinement/evidence/main.py|main.py]]: ...
+[[wall/wallk/L165_distinct_chain_refinement/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.4 s --quick, ~18 s full): the
+plain-reading witness family (q - 1, 1) at every odd q in [3, 199] and
+the odd-root family at the 92 nondegenerate q with the exact degeneracy
+locus (q - 1 a 2-power), the open-set bookkeeping, the structural
+identity 2^E v_0 = q^r v_r PROD(1 - 1/(q v_j)) in exact rationals on an
+enumerated segment battery with window equivalence and strictness, the
+q = 9 depth-<=2 exclusion facts, and the four search legs with loud
+fence counts -- q = 3 exhaustive (zero violations, zero cap hits), q = 5
+fence-bounded (cap fires on exactly 97010 seeds), q = 9 and q = 17
+depth-capped, all with zero violations.
 
 ***
 

@@ -17,7 +17,15 @@ updated: 2026-07-24T01:45:00Z
 
 [[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/_index|..]]
 
-[[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/main.py|main.py]]: Re-implements
+everything from the statement alone (own membership oracle, own
+floor-log) and attacks the sampling gaps: clause (c) at every
+integer x in [1, 5000] and at every ray boundary x = 2^k m -+ 1
+where the floor-log jumps, never-returns made concrete by cycle
+scans plus exhaustive unit closure to 10^6, clauses (a) and (e) on
+the cousin at range 500000, and criterion (b) rebuilt by forward
+inversion -- a preimage construction independent of the (x -+ 1)/3
+route.
 
 ***
 

@@ -11,8 +11,18 @@ AREAS = (
 )
 #: claim lifecycle statuses
 STATUSES = ('open', 'proved', 'refuted')
+#: exceptional claim standings (the key is absent for normal standing)
+STANDINGS = ('stale',)
 #: scrutiny tiers a claim can survive
 TIERS = (0, 1, 2)
+#: approach-ladder rung folders under a claim, in rung order
+LADDER_DIRS = ('leads', 'routes', 'doors')
+#: ladder entry statuses by rung folder (anatomy's exact vocabularies)
+LADDER_STATUSES = {
+    'leads': ('open', 'dead'),
+    'routes': ('open', 'dead'),
+    'doors': ('open', 'walled', 'dormant'),
+}
 
 #: generated claim ledger filename, at the math root
 LEDGER_FILE = 'lemmas.md'

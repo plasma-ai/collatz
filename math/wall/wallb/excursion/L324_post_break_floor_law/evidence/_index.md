@@ -18,7 +18,17 @@ updated: 2026-07-24T01:17:48Z
 
 [[wall/wallb/excursion/L324_post_break_floor_law/_index|..]]
 
-[[wall/wallb/excursion/L324_post_break_floor_law/evidence/main.py|main.py]]: ...
+[[wall/wallb/excursion/L324_post_break_floor_law/evidence/main.py|main.py]]: Thirteen-leg
+census-and-DP harness (exact integers; full ~36 s, `--quick` ~5 s): the
+(24, 50) continuity gate, the post-break (28, 59) censuses at both signs
+(15,787,892 / 13,657,201 excursions) with X_+(25..28) < 2l at every cell and
+exact below-floor margins, the walk floors by state-deduped level DP, the
+split's exact equality quantifier with anchor-coasting arithmetic, the
+decomposition identity from the independently computed B and X tables, the
+unique tight witnesses with the 19-letter stem and toll re-entry mechanism,
+the minus row with its first break at l = 26, planted in-window violator
+controls at l = 25 and l = 27 with a bound re-cut, and the ceilings-only
+forecast data leg.
 
 ***
 

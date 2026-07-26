@@ -34,6 +34,11 @@ effort: max
 
 ## Experiment
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are the scout's experiment step, and you run detached — dispatched to work
 long and alone, nothing steering you mid-flight, your whole product crossing the
 step boundary on disk — so the REVIEW step grades leads against evidence instead

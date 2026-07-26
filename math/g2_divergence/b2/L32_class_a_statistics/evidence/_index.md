@@ -17,7 +17,14 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b2/L32_class_a_statistics/_index|..]]
 
-[[g2_divergence/b2/L32_class_a_statistics/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L32_class_a_statistics/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~0.4 s full /
+~0.1 s --quick): the Fact 0 certificates (3^200 < 2^317, rational
+e-bounds, e^4 < 64), the Fact 1 contraction arithmetic, the exact
+binomial heavy-word bound #heavy(k) <= 2^k exp(-k/200) for k <= 400
+with a tightness control, the N1/N2 thresholds with the j = 23
+failing-boundary control, and genuine-T membership (Ax1-Ax3 plus the
+Terras-bijection residue-class cross-check).
 
 ***
 

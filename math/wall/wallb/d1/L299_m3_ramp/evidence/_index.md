@@ -19,7 +19,13 @@ updated: 2026-07-24T01:33:10Z
 
 [[wall/wallb/d1/L299_m3_ramp/_index|..]]
 
-[[wall/wallb/d1/L299_m3_ramp/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L299_m3_ramp/evidence/main.py|main.py]]: Exact-integer
+verifier: the DP closed form O_max(N) = floor((3N - 6)/4) with the exceptional
+cell O_max(3) = 1, exhaustively for N = 2..240, brute force == DP at N <= 19,
+the extremal word attaining O_max at every N, the deficit table d(N), the
+head-ledger conservation identity 4O = 3m - 3U - S on all 58,611 legal words
+at m <= 17 with the two tight-equality mechanisms, falsifier controls, and an
+in vivo calibration battery with pinned counts. ~1 s quick, ~50 s full.
 
 ***
 

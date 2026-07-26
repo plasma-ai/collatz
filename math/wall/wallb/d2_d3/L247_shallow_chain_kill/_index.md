@@ -1,16 +1,14 @@
 ---
 name: wall/wallb/d2_d3/L247_shallow_chain_kill
 desc: |
-  STALE VERIFICATION — L301 and L246, both load-bearing here, were
-  refuted as stated; stale is not refuted and the statement stands.
-  L247 (the shallow-chain kill): the horizon class s1 at c = 1 —
-  the door's only bar-passing schedule — has NO valid member.
-  alpha != 0 dies by the L301 slope rows; every alpha = 0
-  candidate satisfies r*delta <= osc(gamma) against any
-  both-ends-shallow hop chain (L246), and a backward construction
-  supplies such chains at every (n0, r). The door's terminal kill;
-  the escape from the fixed-template kill and the exposure to the
-  chain kill are the same event. Map: T, q = 3.
+  STALE VERIFICATION — load-bearing L301 and L246 were refuted as
+  stated; stale is not refuted and the statement stands. L247 (the
+  shallow-chain kill): the horizon class s1 at c = 1 — the door's
+  only bar-passing schedule — has NO valid member. alpha != 0 dies
+  by the L301 slope rows; every alpha = 0 candidate satisfies
+  r*delta <= osc(gamma) against any both-ends-shallow hop chain
+  (L246), and a backward construction supplies such chains at
+  every (n0, r). Map: T, q = 3.
 tags: []
 sources: []
 id: L247
@@ -71,6 +69,7 @@ statement: |
   delta > 0 exists at all; r*delta <= osc(gamma) quantifies every
   other gamma.
 status: proved
+standing: stale
 tier: 0
 depends_on: [L301, L246]
 created: 2026-07-24T02:40:00Z

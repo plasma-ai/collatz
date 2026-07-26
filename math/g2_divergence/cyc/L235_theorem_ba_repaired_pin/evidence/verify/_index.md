@@ -18,7 +18,16 @@ updated: 2026-07-24T04:28:55Z
 
 [[g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/_index|..]]
 
-[[g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/main.py|main.py]]:
+Second route sharing no series, code, or interval helpers with the
+primary: ln 2 and ln 3 enclosed by Mercator-type series with proved
+tail bounds, own CF extraction and convergent recurrences
+re-deriving q_37..q_39, n*(X_0, 92) = 37 certified on both sides,
+the headline firing with the registry bracket, the m = 93
+non-firing, and the fire set {91, 92} on m = 91..140. Adds the
+floor-dimension bracket (Fire(2^70, 92) true, Fire(2^69, 92) false)
+and a Theorem BA battery at n = 9..13 beyond the evidence's depth;
+every decided comparison raises on insufficient interval width.
 
 ***
 

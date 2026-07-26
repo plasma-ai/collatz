@@ -18,7 +18,15 @@ updated: 2026-07-24T00:44:25Z
 
 [[wall/wallb/excursion/L306_window_extension/_index|..]]
 
-[[wall/wallb/excursion/L306_window_extension/evidence/main.py|main.py]]: ...
+[[wall/wallb/excursion/L306_window_extension/evidence/main.py|main.py]]:
+Exact-integer verification of the extension census (118,629 excursions at L <=
+20, E <= 42): the L297 continuity gate at (12, 26), the monotone budgets
+B_cert(13..20), emptiness of windows l = 13, 14, the branch-(ii) clearance
+deep * 2 * 3^l >= 4^l at every member of the six live windows with exact
+margin
+fractions, two executed controls (a planted in-window violator and the
+inflated-bound re-cut), and an independent backward-BFS second route. Full ~2
+s; `--quick` trims the census.
 
 ***
 

@@ -19,7 +19,15 @@ updated: 2026-07-24T04:40:22Z
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/_index|..]]
 
-[[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/main.py|main.py]]:
+Exotic-system stress of Steps 4-6: sweeps a in {3, 5, 7, 9, 11},
+odd k in [-9, 9], both normalizations, and seeds |n| <= 200, and on
+every orbit that closes into a cycle verifies the theorem's
+testable by-products -- onset/period sharpening (T1), the return
+map's integer c, odd denominator 2^e - a^o, and integer fixed point
+on the cycle (T2), the (1 - z^p) F_n degree bound checked exactly
+(T3), and the e >= 1 trichotomy's no-consecutive-odd-values case
+with q != 1 (T4).
 
 ***
 

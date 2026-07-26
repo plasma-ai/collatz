@@ -19,7 +19,16 @@ updated: 2026-07-26T15:41:46Z
 
 [[wall/wallb/d2_d3/L201_threshold_table/_index|..]]
 
-[[wall/wallb/d2_d3/L201_threshold_table/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L201_threshold_table/evidence/main.py|main.py]]: Seven-gate
+exact verifier (integers and Fractions; limit signs routed through a
+certified L_q enclosure ladder re-proved each run): the enclosure selftest,
+the anchor-family structure with the exact endpoint identity at members past
+2^248, the cancellation identity per-coordinate in Q[L_q] at q in {3, 5, 9},
+the full threshold grid with explicit witness depths <= 33 and persistence
+at t + 60 and past 2^180 (every cell CONTRADICTS), the witness-depth
+arithmetic, the survival exhibit's defining identity with its strict E2
+sandwich, and a runtime cross-check against the canonical evaluator in
+L167's landed evidence.
 
 [[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/_index|verify/]]:
 Candidate independent verification code: threshold-table independent

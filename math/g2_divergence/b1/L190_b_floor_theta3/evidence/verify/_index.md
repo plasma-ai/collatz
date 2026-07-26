@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L190_b_floor_theta3/evidence/_index|..]]
 
-[[g2_divergence/b1/L190_b_floor_theta3/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L190_b_floor_theta3/evidence/verify/main.py|main.py]]:
+four-leg harness in exact integer/Fraction arithmetic (no floats):
+encloses the irrational Step-F value K by integer 32nd/256th roots to
+certify c_3 as a tight lower bound (relative gap < 6e-15, +1 ulp
+overshoots); locates both crossover points by binary search on the
+exact D = 1280 comparison — a different method from the primary's
+two-point brackets; pins the vacuity boundary where the floor demand
+first exceeds 1 and 2; and sweeps the fertile roots m' = 3m + 1
+(m odd <= 99, counts to 2^14; `--quick` shrinks to m <= 29, 2^12) for
+the closest-to-binding real case. Exit 0 iff no refutation is found.
 
 ***
 

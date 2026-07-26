@@ -18,7 +18,15 @@ updated: 2026-07-23T20:34:09Z
 
 [[wall/drift/L134_depth_capacity_ledger/_index|..]]
 
-[[wall/drift/L134_depth_capacity_ledger/evidence/main.py|main.py]]: ...
+[[wall/drift/L134_depth_capacity_ledger/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, ~0.5 s full /
+~0.2 s --quick): the span transport identity on dense grids of the
+27-orbit (full mode adds 15099), the depth cap on a germ x value
+grid, the ledger display at thousands of span-x-germ instances, both
+funding caps on pre-periodic spans with a cycle-span negative control
+and the sharp P_S = C(3) equality case, every (iv) certificate as an
+exact comparison including the base-balance identity on the
+trivial-cycle span, and the 5x+1 mirror identity on sampled spans.
 
 ***
 

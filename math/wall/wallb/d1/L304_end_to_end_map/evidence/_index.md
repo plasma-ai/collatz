@@ -18,7 +18,14 @@ updated: 2026-07-24T02:31:38Z
 
 [[wall/wallb/d1/L304_end_to_end_map/_index|..]]
 
-[[wall/wallb/d1/L304_end_to_end_map/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L304_end_to_end_map/evidence/main.py|main.py]]: Self-contained
+17-check suite: the potential Phi = x^24 2^(5 D3) with two-route D3 agreement
+and the 3^3 < 2^5 soundness certificate, the identity 24 R_A1 = log2 Phi,
+anchor extraction, the (x+1)-clock identity with the exact AF(i) telescope, the
+m(n) fence sweep (full: odd n < 10^5, max m = 137 at n = 82411), climbers to
+2^181 - 1 prepaying in one step, even-step strict Phi descent, and the
+anchored-funding AF displays in exact integer form. `--quick` < 1 s, full < 5
+s.
 
 ***
 

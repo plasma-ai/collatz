@@ -19,7 +19,14 @@ updated: 2026-07-25T01:20:50Z
 
 [[models_computation/L495_truncated_spectral_ladder/_index|..]]
 
-[[models_computation/L495_truncated_spectral_ladder/evidence/main.py|main.py]]: ...
+[[models_computation/L495_truncated_spectral_ladder/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.15 s, full ~31 s): per rung, char polys by
+two independent routes, Sturm isolation of r_E, primitivity with a minimality
+guard, the strict envelope r_E < R(p,q) by a zero Sturm count above R, strict
+rung monotonicity by interval refinement to separation with a reversed-order
+guard, and the m = 3 vs m = 5 gap by exact 7th/65th-power comparison with an
+exponent-swap guard, plus the slope-only 1/2 rung, the true-word placement rows
+with swap guard, and a letter-swap mutation leg.
 
 [[models_computation/L495_truncated_spectral_ladder/evidence/verify/_index|verify/]]:
 Verify leg for L495, preserved from the fresh-context adversarial verification

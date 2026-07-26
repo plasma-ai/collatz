@@ -164,9 +164,10 @@ workflow skill the scout seed carries at `$NODE_DIR/skills/workflow/` (its
 `SKILL.md` owns the fan-out mechanics) and treats that directory's absence as a
 DEFECTIVE seed: it never improvises an unpinned fan-out — it skips the launch
 and radios the parent. The stock node seed does not include this skill, so it
-propagates by copy: every node keeps its own vetted copy under
-`$NODE_DIR/skills/workflow/` (the root's is installed at operator stand-up), and
-the spawner copies that copy into each scout's `skills/` between `node init` and
+propagates by copy: the vetted master lives as the canonical fenced page
+[[nodes/workflow|workflow]] under `wiki/nodes/`, deployed by extraction like the
+step pages — the root's copy is extracted from it at operator stand-up, and the
+spawner copies that copy into each scout's `skills/` between `node init` and
 `node start`, verifying the directory exists before starting the scout.
 
 **Config guidance.** A scout is spawned `--no-sync` like every node — its
@@ -178,7 +179,10 @@ starting cadence is about 30min at branch level, scaled deeper. Its `--max-cost`
 is a whole-number tranche of fully priced iterations, so the scout never dies
 mid-grade; exhaustion and re-arming (in whole iterations, only against
 graded-and-consumed leads) are the parent's MANAGE events, per the crew MANAGE
-page. Scout spend is the tree's watch variable — governed by `--sleep` cadence
+page. Size the scout's finish inside the wind-down window (the finish-window
+economics row of [[nodes/node_authoring|node_authoring]]): the parent fires
+`node finish` while the final iteration is still active, before the reserve
+exit. Scout spend is the tree's watch variable — governed by `--sleep` cadence
 times survey width. Its commit scope (config `scope`, `--scope` at init) covers
 `math` — the filing pen writes the target claims' `leads/` and `routes/` folders
 per [[anatomy]]'s ladder.

@@ -19,7 +19,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[g1_tower/L380_theorem_nd/_index|..]]
 
-[[g1_tower/L380_theorem_nd/evidence/main.py|main.py]]: ...
+[[g1_tower/L380_theorem_nd/evidence/main.py|main.py]]: Deterministic verifier
+(exit 0 = green; ~2 s default, ~45 s `--full`): the C1/C5/C6/C8 certificate
+battery with the P_up^72 < 2^35 majorant, the exact-rational LP assembly and
+corner margins, THEOREM ND with the ND-A/ND-B conclusion chains at every anchor
+pair harvested from real T-orbits, the recorded gap-regime and twin Dd = 3
+witnesses walked step by step, the E-7 rigidity line with the deep-top box walk
+(the recorded 132,120,576-state B(64, 22) under `--full`), the break-inclusive
+twin cycle census to V <= 600, and the atlas spot certificates.
 
 ***
 

@@ -19,7 +19,12 @@ updated: 2026-07-23T20:48:22Z
 
 [[wall/chains/L224_c2b_theorem_r6/_index|..]]
 
-[[wall/chains/L224_c2b_theorem_r6/evidence/main.py|main.py]]: ...
+[[wall/chains/L224_c2b_theorem_r6/evidence/main.py|main.py]]:
+Exact-integer calibration against the committed r = 3..5 tables, the
+r = 6 Lemma R invariance grid, the from-scratch 486-residue V-table
+(V_max = 35957), census cross-checks, the complete very-high census with
+its five window closures by greedy 2-adic peel, witness replays, the
+tail-family identity, and the ladder data.
 
 ***
 

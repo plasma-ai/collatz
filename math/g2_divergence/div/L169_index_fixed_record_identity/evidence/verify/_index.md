@@ -19,7 +19,16 @@ updated: 2026-07-24T04:55:40Z
 
 [[g2_divergence/div/L169_index_fixed_record_identity/evidence/_index|..]]
 
-[[g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/main.py|main.py]]:
+Fresh implementation from the statement alone: identity (a),
+recursion (b), and washout (c) checked against direct ground truth
+on 200-bit random seeds across all three drivers (j <= 14 at p = 3,
+j <= 9 at p = 5), plus engineered giant letters (seeds built with
+v_2(qn + d) = t for t up to 40) stressing the 2^{-gap} window
+inverses far beyond natural letter sizes. Abstract letter words
+with no integers behind them must obey the window formula from
+index j on, and the excluded atom is checked at deep j on all three
+drivers.
 
 ***
 

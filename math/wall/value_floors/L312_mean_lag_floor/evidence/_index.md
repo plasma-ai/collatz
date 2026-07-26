@@ -19,7 +19,15 @@ updated: 2026-07-23T23:19:05Z
 
 [[wall/value_floors/L312_mean_lag_floor/_index|..]]
 
-[[wall/value_floors/L312_mean_lag_floor/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L312_mean_lag_floor/evidence/main.py|main.py]]: Seven-leg
+exact verifier (signs of a + b log2(124/41) decided by one big-integer
+compare each; no floats; ~1 s): the pair algebra with the tau < 27 threshold
+and rung/criticality boundaries, the consumed ramp re-verified exhaustively
+over all constraint-satisfying parity words of length 2..20, the witness
+stream's full cap-2 clause inventory over 60 periods, the toll identity for
+N = 2..200, the rationing compares at n = 7 vs n = 6 by both routes, the
+in-vivo cubed per-segment ceiling and unconditional telescope on the
+documented T-orbit battery, and the negative convergent-control aggregate.
 
 ***
 

@@ -18,7 +18,13 @@ updated: 2026-07-24T01:52:45Z
 
 [[wall/wallb/d1/L300_m3_corridor/_index|..]]
 
-[[wall/wallb/d1/L300_m3_corridor/evidence/main.py|main.py]]: ...
+[[wall/wallb/d1/L300_m3_corridor/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green, well under 1 s in both modes; eight checks): the
+exhaustive N <= 13 kill table, the (9, 14) floor cell with its exact margin and
+triple tightness, the near-floor ladder with exact dead margins at N = 15 and
+16, the open-above boundary and witness family O = ceil(9N/14) by actual
+integer inequalities, the O-floor at O = 1..8, the FR3 (3, 4) face, the battery
+fence scan, and named falsifier controls.
 
 ***
 

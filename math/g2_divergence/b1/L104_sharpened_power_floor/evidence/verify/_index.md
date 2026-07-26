@@ -19,7 +19,16 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/b1/L104_sharpened_power_floor/evidence/_index|..]]
 
-[[g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/main.py|main.py]]:
+five-leg attack harness in exact integer arithmetic: pins c_*
+digit-exact across the L104 statement, its `_proof.md`, and the L52
+statement; recomputes the crossover t* by direct integer 63rd root
+(Newton) instead of the primary's binary search, with strict fail at
+t* - 1 and the exponent identity checked in exact fractions; and
+exercises the floor where it first bites via box-closure predecessor
+counts at the sparse bridge root m' = 2986 pushed to t = 2^22. Sterile
+ray-only controls at t = 2^40 and 2^80 plus a 201-root arrival battery
+to 2^14 complete the census; exit 0 iff all legs pass.
 
 ***
 

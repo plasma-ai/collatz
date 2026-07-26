@@ -20,7 +20,15 @@ updated: 2026-07-23T20:15:02Z
 
 [[wall/drift/L63_quantified_drift_floor/_index|..]]
 
-[[wall/drift/L63_quantified_drift_floor/evidence/main.py|main.py]]: ...
+[[wall/drift/L63_quantified_drift_floor/evidence/main.py|main.py]]: Exact
+Fraction verification of the identity (i) and packing cap (ii) at
+every cut of long charter rides (27, 703; full adds 871 and
+63728127), the attained tightness witness C(3) = 128/81, the
+certified headline shape and density-edge certificate via a
+rational lower bound of e^3, the odd-harmonic reduction to 10^4,
+the crash certificates with trivial and nontrivial realizers, the
+3n-1 mirror floor with its attained boundary, and a corrupted-data
+probe. Quick ~0.1 s, full ~2 s.
 
 ***
 

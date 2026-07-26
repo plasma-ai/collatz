@@ -43,7 +43,11 @@ for explicit lower bounds on linear forms in three logarithms.
 Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a linear
 form in logarithms -- the tool for 2-adic and 3-adic divisibility constraints.
 
-[[library/diophantine/linear_forms/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]: ...
+[[library/diophantine/linear_forms/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]:
+Rhin (1987): effective irrationality measures for linear forms in the
+logarithms of small rationals via Pade approximation -- the proposition
+Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind
+log 2 / log 3 measures.
 
 [[library/diophantine/linear_forms/simons_de_weger_2010_mcycles_bounds.pdf|simons_de_weger_2010_mcycles_bounds.pdf]]:
 Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem -- the

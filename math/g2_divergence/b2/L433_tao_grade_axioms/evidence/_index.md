@@ -18,7 +18,15 @@ updated: 2026-07-23T22:27:15Z
 
 [[g2_divergence/b2/L433_tao_grade_axioms/_index|..]]
 
-[[g2_divergence/b2/L433_tao_grade_axioms/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L433_tao_grade_axioms/evidence/main.py|main.py]]: Exact
+verifier (exit 0 = green, ~0.1 s): the composition algebra (C)/(R) fold
+against its closed form on random words at four unit betas, stabilization
+(S) to the last-m-blocks value independent of theta_0, pointwise
+beta-scaling F_m^beta = beta F_m^1 over all bounded gap tuples with the
+beta = 3 collapse into 3 Z/3^m, unit support with the deterministic
+post-odd-step phase, the L3 Abel-summation identity on a synthetic member
+with certified rational tail majorant, and the L2 descent threshold
+s >= 2 C1 + 2 with a worst-case even-tail run. No floats.
 
 ***
 

@@ -18,7 +18,13 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/bx/L103_level3_phase_engine/_index|..]]
 
-[[g2_divergence/bx/L103_level3_phase_engine/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L103_level3_phase_engine/evidence/main.py|main.py]]: The
+level-3 transfer system re-derived from the BX algebra in both
+gauges, the (T3) floor certificate at rho_cert = 1307498/10^6 (36
+integer inequalities plus a negative control), the SEL ceiling
+witness at r_hi = 1307500/10^6, the 2^(27/64) placement and gamma
+brackets as exact power comparisons, and the c0_3 and converted
+constant arithmetic. Exact integer/Fraction only.
 
 [[g2_divergence/bx/L103_level3_phase_engine/evidence/verify/_index|verify/]]:
 Second-route check for L103, preserved from the fresh-context adversarial

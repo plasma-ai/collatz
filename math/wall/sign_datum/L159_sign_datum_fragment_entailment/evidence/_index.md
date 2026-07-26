@@ -19,7 +19,12 @@ updated: 2026-07-24T02:32:11Z
 
 [[wall/sign_datum/L159_sign_datum_fragment_entailment/_index|..]]
 
-[[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/main.py|main.py]]: ...
+[[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/main.py|main.py]]:
+Exact-integer sweeps of R1 (3^N mod 8 is 3 or 1, never 7), both R2 valuation
+legs with the product-split identity and the growth leg, the S_att flip at N =
+2^B, per-instance Theorem 2 decidability on a spot grid, Lemma 4 on and off the
+fence (the off-fence failure set exactly {odd x == c (mod 6), x >= 3 + c}, both
+signs), and sigma-parity forcing. `--quick` ~0.1 s, full ~0.15 s.
 
 [[wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify/_index|verify/]]:
 Independent second verification route for L159: the campaign's shortcut-free LTE

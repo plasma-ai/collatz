@@ -16,7 +16,15 @@ updated: 2026-07-23T23:08:07Z
 
 [[wall/format/L175_windowed_format_infeasibility/_index|..]]
 
-[[wall/format/L175_windowed_format_infeasibility/evidence/main.py|main.py]]: ...
+[[wall/format/L175_windowed_format_infeasibility/evidence/main.py|main.py]]:
+Exact-certificate verifier: the U27 transfer tables rebuilt from scratch with
+the negation-conjugacy facts, the strict-DAG potential (zero violations,
+exactly 8 tight slots per gauge) with the perturbed potential's slack floors,
+tail domination R_a(21/20) < 1 on all 18 rows in both gauges, the frozen
+4-subinterval corner certificates covering [100663/10^5, 21/20], the L160
+feasibility pin against the ceiling, the bigint digit bounds gamma(C1=0) >=
+0.6092 and ceiling <= 0.6102, and the Krasikov-Lagarias separation arithmetic.
+~1.5 s quick, ~5 s full.
 
 ***
 

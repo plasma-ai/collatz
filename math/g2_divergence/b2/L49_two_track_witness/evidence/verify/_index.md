@@ -18,7 +18,14 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/b2/L49_two_track_witness/evidence/_index|..]]
 
-[[g2_divergence/b2/L49_two_track_witness/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b2/L49_two_track_witness/evidence/verify/main.py|main.py]]:
+re-implements the systems from the proof prose alone (no evidence
+code imported) and runs an exhaustive all-N extremal sweep of the
+discrepancy D(w, N) over every N <= 30000 at k <= 13 for S_W, S_W',
+and S_W(m) with m in {3, 4, 13}, plus a registry-scope probe at
+m = 1, 2. An analytic recount via Lemma-T residue classes (no orbit
+simulation) is matched against direct counts, small-N boundaries are
+checked uniformly, and the integer Ax2 form is swept to 10^6.
 
 ***
 

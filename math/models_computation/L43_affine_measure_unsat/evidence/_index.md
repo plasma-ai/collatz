@@ -19,7 +19,14 @@ updated: 2026-07-23T18:20:00Z
 
 [[models_computation/L43_affine_measure_unsat/_index|..]]
 
-[[models_computation/L43_affine_measure_unsat/evidence/main.py|main.py]]: ...
+[[models_computation/L43_affine_measure_unsat/evidence/main.py|main.py]]:
+Validates all 14 D and D' table rows against the raw 2-tag simulators, decides
+both decrease systems UNSAT with independently verified exact Farkas duals,
+certifies the pinned 7-constraint mod-2 core deletion-minimal (each single
+deletion SAT with a verified witness) and the mistranslated core SAT, checks
+the D' soundness gate with its distinct plain-affine core, and runs the
+mutation probes. Exact Fractions on the shared tools harness; `--quick` ~1 s,
+full ~2 s.
 
 ***
 

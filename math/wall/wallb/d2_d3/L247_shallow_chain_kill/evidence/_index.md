@@ -17,7 +17,16 @@ updated: 2026-07-24T02:37:50Z
 
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|..]]
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green): backward-step arithmetic (backstep
+legality, unit-child classes, ord_9(2) = 6), doubling invariance of the
+deep/shallow dichotomy with the 27 < 32 no-3-consecutive-deep recursion
+on a sweep, the X4 trick hop(4^l x) = hop(x), the kill exhibits rebuilt
+fresh by the vendored backward constructor and forward-verified hop by
+hop (start bitlens matching the committed envelope; full mode
+reproduces the r = 12/16 committed sha256 digests), and the kill
+arithmetic -- osc/r ceilings strictly decreasing, with the m = 4 chain
+response sum +9/2 > 0 in full mode. Integers and Fractions only.
 
 ***
 

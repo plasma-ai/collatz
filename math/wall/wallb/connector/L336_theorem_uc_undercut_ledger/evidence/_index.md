@@ -19,7 +19,15 @@ updated: 2026-07-24T06:19:02Z
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|..]]
 
-[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/main.py|main.py]]: ...
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/main.py|main.py]]: Exact
+integer verification of the UCc1-UCc7 certificates, the UC-1 step
+identities exhaustively to 2^16 and on grid members to ~2^180, the
+clause-shaped y/x BRIDGE dichotomy on [13, 2e5] with the non-pd
+control and pinned first failures (14, 27), UC-0/2/3/4 and the
+telescoped product identity at every realized battery window, the
+UC-5 speed-limit legs, the staged-lift cascade hunt (61 members,
+least 2139, hand replay pinned), the L334 reconciliation census,
+and the twin-transport spot leg. Quick ~0.2 s, full ~0.5 s.
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify/_index|verify/]]:
 Second-route checks for L336's y/x BRIDGE from the wall steward's adversarial

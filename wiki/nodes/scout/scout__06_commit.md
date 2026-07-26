@@ -31,6 +31,11 @@ effort: xhigh
 
 ## Commit
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 The scout produces leads, not verified claims -- Tier-0 language governs
 everything this step writes or sends.
 

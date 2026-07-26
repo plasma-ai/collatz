@@ -18,7 +18,10 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/c1/L55_ancestry_first_decomposition/_index|..]]
 
-[[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/main.py|main.py]]: ...
+[[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/main.py|main.py]]:
+Exact-integer verification, on both maps, of the odd-preimage criterion,
+odd-part determination of membership, the ray-sum counting identity, the exit
+lemma, and unit reduction, with the cousin legs on genuinely mixed membership.
 
 [[g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/_index|verify/]]:
 Second-route check for L55, preserved from the fresh-context adversarial

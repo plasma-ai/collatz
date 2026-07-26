@@ -17,7 +17,15 @@ updated: 2026-07-24T03:22:19Z
 
 [[wall/wallb/d4_d5/L209_word_only_kill/_index|..]]
 
-[[wall/wallb/d4_d5/L209_word_only_kill/evidence/main.py|main.py]]: ...
+[[wall/wallb/d4_d5/L209_word_only_kill/evidence/main.py|main.py]]: Exact
+integer/Fraction verifier (deterministic, sub-second): the canonical dsc1
+checker gated by its selftest (runtime import from L167's landed evidence),
+(t, w)-constant K-window parity words on all four kill families across the
+full grid to t = 601, the constant 1^8 climb words at q in {3, 5, 9},
+Theorem B's forward witness pairs at all three q with equal (r, E) and
+different first letter, the INTO-1 witness replayed exactly and re-found by
+the fenced backward tree with the E = 11 fiber census, and the fenced
+row-adjacent s4 raw-scalar verdict via exact Fraction valuations.
 
 ***
 

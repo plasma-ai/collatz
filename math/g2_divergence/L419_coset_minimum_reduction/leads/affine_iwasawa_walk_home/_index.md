@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/affine_iwasawa_walk_home
 desc: |
-  Lead (worth a note): the orbit's per-step affine maps compose to
+  Open lead: the orbit's per-step affine maps compose to
   a walk on the ax+b group read as the hyperbolic plane -- the
   strip coordinate is the walk's height, the lambda ledger IS the
   horocycle coordinate, and the periodic-core realizer of the walls
@@ -21,8 +21,8 @@ updated: 2026-07-26T09:15:00Z
 
 ***
 
-**Status: open. Grade: worth a note.** The two-register master frame the
-sponsor's steer asks for, author-recorded from the survey.
+**Status: open.** The two-register master frame -- machine and geometry
+as one object -- author-recorded.
 
 **Statement.** Compose a T_(q,s) orbit's per-step affine maps: after k
 steps the group element g_k = (a_k, b_k) in the ax+b group has
@@ -50,8 +50,8 @@ quotient-blind.
 one known wall fact (the defect floor of L260 T3) as a walk statement
 with no loss; (b) exhibit one walk functional that is NOT a function of
 the parity word alone (else the frame adds vocabulary, not strength).
-The survey flags door candidacy on a dormant door of the source
-program's solenoid row -- door decisions belong to the owning front,
+A dormant door of the source program's solenoid row is the natural
+door-candidacy site -- door decisions belong to the owning front,
 never this ladder.
 
 **Sign-site.** The horocyclic kick at odd steps is the +1: the walk
@@ -60,4 +60,5 @@ increment.
 
 **Fences.** Non-abelian by construction (no characters, no Fourier
 object -- the L404 pricing is not approached); walls cited, none
-re-derived; nothing rides the L417 RIDER. Not probed this pass.
+re-derived; nothing rides the L417 RIDER. No probe has been run; the
+two checks under Upgrade are the first.

@@ -17,7 +17,14 @@ updated: 2026-07-24T11:54:19Z
 
 [[g2_divergence/L416_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L416_ks_mass_closing_composite/evidence/main.py|main.py]]: ...
+[[g2_divergence/L416_ks_mass_closing_composite/evidence/main.py|main.py]]: Exact
+rational verification of the composite's convergence arithmetic given the
+financing caps as named hypotheses: the 0.6637j > 0.6309j + 1 threshold with
+its j = 31 crossover, termwise integer bounds and telescoping closed forms
+summing the primary (ST) and ST-free routes below 1/2000 and 1/100, the
+down-window cube-bracket tail below 10^-9, the up-window geometric tail below
+10^-800 via the integer certificate 2 * 97^21 >= 100^21, and the finite
+below-threshold constant. No floats; ~0.3 s.
 
 ***
 

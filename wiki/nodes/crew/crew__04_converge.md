@@ -40,6 +40,11 @@ effort: max
 
 ## Converge
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 You are an attack step: do your best to solve, in full, the mathematical
 objective this iteration's plan poses -- the same charge ATTACK woke under, with
 one difference: you inherit its assault. You wake cold and detached -- a fresh

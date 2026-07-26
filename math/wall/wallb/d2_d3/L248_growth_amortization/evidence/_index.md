@@ -17,7 +17,14 @@ updated: 2026-07-24T03:00:00Z
 
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/evidence/main.py|main.py]]: ...
+[[wall/wallb/d2_d3/L248_growth_amortization/evidence/main.py|main.py]]:
+Exact-arithmetic bar-FAIL evidence: reading A ceilings strictly decreasing
+along the rebuilt chain ladder with the committed headline delta <= (osc +
+C)/16, reading B's slope system infeasible for every delta > 0, power-of-2
+chains at c in {1/2, 2/3} with gamma difference exactly 0 (r unbounded, no
+delta at C = 0), weak-cone forcing alpha = B0 = B1 = 0, the one-hop scoping
+exhibit hop(2^200) = 1, and the realized r = Theta(log bitlen) chain-scale
+fence data. ~1 s quick, ~8 s full.
 
 ***
 

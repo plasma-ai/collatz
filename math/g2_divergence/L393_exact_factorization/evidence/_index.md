@@ -18,7 +18,15 @@ updated: 2026-07-24T11:54:19Z
 
 [[g2_divergence/L393_exact_factorization/_index|..]]
 
-[[g2_divergence/L393_exact_factorization/evidence/main.py|main.py]]: ...
+[[g2_divergence/L393_exact_factorization/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (exit 0 = green, ~1 s): the ledger
+transfer x_p = x_0 P_p R_p and the tame-value bound x_p <= x_0 P_p 2^W
+pointwise on four reference orbits (W = 0..8), the dip-cost core
+P_p >= 2^{d-W}/x_0 at every scanned tame index, the all-odd word's
+never-tame certificate (3^k vs 2^{k+W}, exact), and the Terras
+fence: nested residue classes realizing the all-odd prefix by genuine
+integer orbits to 2-adic depth 200, plus a pairwise-distinctness
+guard on the scanned orbits.
 
 ***
 

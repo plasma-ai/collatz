@@ -19,7 +19,15 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/c1/L152_straggler_nonemptiness/evidence/_index|..]]
 
-[[g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/main.py|main.py]]: Clean-room
+harness from the filed statement, exact arithmetic only: a threshold
+multiplicity census over all (m, cut) instances m <= 601 without
+deduplication, pinning 13/10 to sel(m=3) and 6/5 to sel(m=1) alone
+(closing the tautological-after-dedup distinctness hole); a deep-b
+reconstruction at b = 100 and b = 200 in the opposite realization
+convention; and an exhaustive same-stratum sweep showing the claimed
+threshold set's side-vector determines the child-data multiset (no
+hidden cuts).
 
 ***
 

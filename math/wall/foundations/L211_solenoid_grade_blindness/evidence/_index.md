@@ -18,7 +18,15 @@ updated: 2026-07-23T21:51:35Z
 
 [[wall/foundations/L211_solenoid_grade_blindness/_index|..]]
 
-[[wall/foundations/L211_solenoid_grade_blindness/evidence/main.py|main.py]]: ...
+[[wall/foundations/L211_solenoid_grade_blindness/evidence/main.py|main.py]]:
+Exact int/Fraction verifier (no floats, exit 0 = green, well under a
+second): the telescoping identity n_k = q_k n_0 + c rho_k/2^E on
+every realized Syracuse segment of both signs (odd seeds to 401,
+depth 12), word-level rho-linearity and Z[1/6]-membership over all
+words to k = 5, the free-trajectory twin at non-Z[1/6] rational
+seeds, the mod-5^4 sharp-edge contrast with both legs as independent
+exact trajectories, and the congruence faces (general segments,
+INTO-1 chains, and the 7 -> 11 -> 17 endpoint witness).
 
 ***
 

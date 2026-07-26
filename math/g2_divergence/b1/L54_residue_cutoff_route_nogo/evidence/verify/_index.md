@@ -19,7 +19,16 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/_index|..]]
 
-[[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/main.py|main.py]]:
+Recomputes every exact anchor of the statement by fresh code
+sharing nothing with the primary: the 27-witness (max odd value
+exactly 3077), the Memb = 1411 / Within = 515 anchors at (5, 3000)
+by independent forward-orbit and backward-BFS sweeps, and the 3n-1
+calibration counts at 10^6 re-earned exactly by its own
+500000-odd-orbit classification. The S1 degeneracy channel is
+reimplemented from _proof.md's prose alone, and the fatal
+trivial-bound channel reproduces from the text at h in {1, 2, 3},
+roots 5 and 7.
 
 ***
 

@@ -18,7 +18,13 @@ updated: 2026-07-24T01:27:34Z
 
 [[g2_divergence/bx/L95_level2_phase_engine/_index|..]]
 
-[[g2_divergence/bx/L95_level2_phase_engine/evidence/main.py|main.py]]: ...
+[[g2_divergence/bx/L95_level2_phase_engine/evidence/main.py|main.py]]:
+Exact-integer verifier: the mod-9 transfer system rebuilt from the package
+axioms (live sets, child labels, ray-pattern cross-check), the 12 transfer
+inequalities at (R, S) = (1249, 1000), the gamma > 1/4 and gamma > 8/25 power
+certificates with c0 and c' > 1/6, the level-2 method ceiling (5/4 infeasible,
+the rho* brackets, the ceiling-gap comparison), and D rounds of worst-case
+adversarial population dynamics from every start class in both gauges. ~0.1 s.
 
 [[g2_divergence/bx/L95_level2_phase_engine/evidence/verify/_index|verify/]]:
 Second-route check for L95, preserved from the fresh-context adversarial

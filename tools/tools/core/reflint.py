@@ -1,18 +1,20 @@
 """Implements the repository reference linter.
 
-Four surfaces are checked across the repository: every relative path
+Five surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
 links that cross the ``math/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, generated files
-regenerate to an empty diff, and -- once ``lean/`` exists -- the claim
-surface and ``lean/Manifest.json`` join coherently: tier-2 claims name
-manifest declarations, manifest claim-surface declarations belong to
-pinned claims whose status matches what was declared, and every kernel
-dependency the manifest records for a claim is disclosed in that
-claim's ``depends_on`` frontmatter. Findings are ``path:line: message``
-diagnostics; advisory notes (a skipped manifest check while ``lean/``
-is absent, a proof landed ahead of its wiki promotion) travel
-separately.
+regenerate to an empty diff, the approach-ladder entries under
+``math/`` obey the door law (per-rung status vocabulary, one slug per
+ladder, no nested ladders under lead or route entries), and -- once
+``lean/`` exists -- the claim surface and ``lean/Manifest.json`` join
+coherently: tier-2 claims name manifest declarations, manifest
+claim-surface declarations belong to pinned claims whose status matches
+what was declared, and every kernel dependency the manifest records for
+a claim is disclosed in that claim's ``depends_on`` frontmatter.
+Findings are ``path:line: message`` diagnostics; advisory notes (a
+skipped manifest check while ``lean/`` is absent, a proof landed ahead
+of its wiki promotion) travel separately.
 """
 
 from __future__ import annotations
@@ -22,9 +24,19 @@ import json
 import os
 import pathlib
 import re
+from typing import Optional
+
+from wiki.core import format
 
 import tools.core.ledger
-from tools.constants import CLAIM_INDEX, LEAN_MANIFEST, LEDGER_FILE, MATH_DIR
+from tools.constants import (
+    CLAIM_INDEX,
+    LADDER_DIRS,
+    LADDER_STATUSES,
+    LEAN_MANIFEST,
+    LEDGER_FILE,
+    MATH_DIR,
+)
 from tools.typing import PathLike
 
 __all__ = [
@@ -72,18 +84,20 @@ def lint_references(root: PathLike) -> LintReport:
     Walks all tracked-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
     regenerates the ledger against ``math/`` to verify an empty diff,
-    and cross-checks the claim surface against ``lean/Manifest.json``
-    in both directions -- skipping that check with a note while
-    ``lean/`` is absent.
+    checks the approach-ladder entries under ``math/`` against the
+    door law, and cross-checks the claim surface against
+    ``lean/Manifest.json`` in both directions -- skipping that check
+    with a note while ``lean/`` is absent.
     """
     # normalize the root
     root = pathlib.Path(root).expanduser().resolve()
-    # sweep the four reference surfaces
+    # sweep the five reference surfaces
     issues = []
     notes = []
     issues.extend(_lint_markdown_links(root))
     issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
+    issues.extend(_lint_ladder(root))
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
     notes.extend(manifest_notes)
@@ -196,6 +210,93 @@ def _lint_generated(root: pathlib.Path) -> list[str]:
     if ledger.read_text(encoding='utf-8') != content:
         return [f'{where}:1: stale generated ledger (run `tools ledger`)']
     return []
+
+
+def _lint_ladder(root: pathlib.Path) -> list[str]:
+    """Check the approach-ladder entries under ``math/`` against the door law.
+
+    Every entry directory under a ``leads/``, ``routes/``, or
+    ``doors/`` folder carries ``status:`` in its ``_index.md``
+    frontmatter, drawn from the rung's exact vocabulary (leads and
+    routes: open | dead; doors: open | walled | dormant); one slug
+    never sits on two rungs of the same ladder; and lead and route
+    entries never carry nested ``leads/`` or ``routes/`` of their own
+    (a door, sharing the claim shape, may). The rung folders' own
+    tool-owned ``_index.md`` cards are exempt, and ``evidence/`` and
+    ``library/`` subtrees are never descended into.
+    """
+    # a repository without a math tree has no ladder to lint
+    math_root = root / MATH_DIR
+    if not math_root.is_dir():
+        return []
+    # walk the tree for rung folders, pruning non-ladder subtrees
+    issues = []
+    rungs: dict[tuple[str, str], str] = {}
+    for dirpath, dirnames, _ in os.walk(math_root):
+        dirnames[:] = sorted(
+            name
+            for name in dirnames
+            if not name.startswith('.') and name not in ('evidence', 'library')
+        )
+        folder = pathlib.Path(dirpath)
+        rung = folder.name
+        if rung not in LADDER_DIRS:
+            continue
+        relative = folder.relative_to(root).as_posix()
+        # a leads/ or routes/ folder nested inside a lead or route entry
+        if rung != 'doors':
+            enclosing = next(
+                (
+                    part
+                    for part in reversed(relative.split('/')[:-1])
+                    if part in LADDER_DIRS
+                ),
+                None,
+            )
+            if enclosing is not None and enclosing != 'doors':
+                issues.append(
+                    f'{relative}: nested {rung}/ inside a {enclosing} entry'
+                    f' (lead and route entries never carry their own ladders)'
+                )
+        # check each entry's status against the rung's vocabulary
+        home = relative.rsplit('/', 1)[0]
+        options = ' | '.join(LADDER_STATUSES[rung])
+        for slug in dirnames:
+            where = f'{relative}/{slug}/{CLAIM_INDEX}'
+            status = _entry_status(folder / slug / CLAIM_INDEX)
+            if status is None:
+                issues.append(f'{where}:1: missing status (expected {options})')
+            elif status not in LADDER_STATUSES[rung]:
+                issues.append(
+                    f'{where}:1: invalid status {status!r} (expected {options})'
+                )
+            # one slug never sits on two rungs of the same ladder
+            first = rungs.setdefault((home, slug), rung)
+            if first != rung:
+                issues.append(
+                    f'{where}:1: duplicate ladder slug {slug!r}'
+                    f' (also under {home}/{first}/)'
+                )
+    # return the findings
+    return issues
+
+
+def _entry_status(index: pathlib.Path) -> Optional[str]:
+    """Read one ladder entry's ``status:`` frontmatter value.
+
+    A missing index, missing frontmatter, or missing key all read as
+    ``None`` -- the caller flags each as one missing-status finding.
+    """
+    # an entry without its index has no status at all
+    if not index.is_file():
+        return None
+    # read the status key from the frontmatter block
+    frontmatter, _ = format.extract_frontmatter(
+        index.read_text(encoding='utf-8').split('\n')
+    )
+    if not frontmatter:
+        return None
+    return format.read_frontmatter_field(frontmatter, 'status')
 
 
 def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:

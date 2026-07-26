@@ -17,7 +17,13 @@ updated: 2026-07-23T23:19:05Z
 
 [[wall/value_floors/L311_cone_nesting_death/_index|..]]
 
-[[wall/value_floors/L311_cone_nesting_death/evidence/main.py|main.py]]: ...
+[[wall/value_floors/L311_cone_nesting_death/evidence/main.py|main.py]]:
+Exact-integer verifier (exit 0 = green, ~1 s full / ~0.5 s --quick):
+the strict-tightening count equals the anchor index at every realized
+coast anchor of the orbit battery (universality), the quantum
+2g - 3 dv differs from 2g at realized non-coast pd pairs (teeth), and
+the T-orbit of 2^j carries exactly j - 1 coasts up to j = 200 with
+the boundary values D3(2) = 1, D3(1) = 3 pinned (the no-wall family).
 
 ***
 

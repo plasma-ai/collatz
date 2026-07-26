@@ -17,7 +17,13 @@ updated: 2026-07-25T00:56:51Z
 
 [[g2_divergence/c2/L151_missing_ingredient_characterization/_index|..]]
 
-[[g2_divergence/c2/L151_missing_ingredient_characterization/evidence/main.py|main.py]]: ...
+[[g2_divergence/c2/L151_missing_ingredient_characterization/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.2 s, full ~15 s): exact checks of the
+chain identity on assorted chains (both signs, closed and open), the both-signs
+pin computations, the {5, 7} and 17-cycle closed relations re-derived from own
+orbit machinery, an independent box-scoped cycle census, the closed-vs-open
+lattice dichotomy on an exhaustive fertile-start box, and the 3-power-tail
+counterexamples.
 
 ***
 

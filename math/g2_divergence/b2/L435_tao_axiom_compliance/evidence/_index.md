@@ -17,7 +17,14 @@ updated: 2026-07-24T00:56:00Z
 
 [[g2_divergence/b2/L435_tao_axiom_compliance/_index|..]]
 
-[[g2_divergence/b2/L435_tao_axiom_compliance/evidence/main.py|main.py]]: ...
+[[g2_divergence/b2/L435_tao_axiom_compliance/evidence/main.py|main.py]]: Deterministic
+verifier (exit 0 = green; --quick ~0.1 s, full ~0.4 s at N = 3*10^4): exact
+checks of the theta = id evolution along T_b orbits (b in {1, -1, 5}),
+exhaustive joint box counts for genuine T and T_minus (worst error <= 3) and
+S_W (<= 7) at sampled (k, m), the T_3 orbit facts behind the impossibility
+proof, the S* ghost-ray certificates (envelope, forced phase, box membership,
+C4 = 13 slack, concentration floors), and the S_W order isomorphism, conjugacy,
+and F-track floor.
 
 [[g2_divergence/b2/L435_tao_axiom_compliance/evidence/verify/_index|verify/]]:
 Second-route check for L435, preserved from the fresh-context adversarial

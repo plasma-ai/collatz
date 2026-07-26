@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine
 desc: |
-  Lead (worth a note): Stewart's effective two-base digit-sum
+  Open lead: Stewart's effective two-base digit-sum
   theorem is the only published unconditional repulsion in exactly
   this arithmetic (one rational cannot be digit-simple in base 2
   and base 3 at once, by Baker at the conductor); a
@@ -21,8 +21,9 @@ updated: 2026-07-26T07:40:35Z
 
 ***
 
-**Status: open. Grade: worth a note.** Published anchor
-(survey-verified statement shape, cited as literature, not refiled):
+**Status: open.** Published anchor
+(statement shape verified against the published form, cited as
+literature, not refiled):
 Senge-Straus finiteness and Stewart's effective form -- the sum of
 base-2 and base-3 digit sums of n exceeds
 loglog n / (logloglog n + C) - 1, via Baker plus

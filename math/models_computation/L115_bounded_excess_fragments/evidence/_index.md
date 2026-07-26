@@ -19,7 +19,17 @@ updated: 2026-07-23T19:54:59Z
 
 [[models_computation/L115_bounded_excess_fragments/_index|..]]
 
-[[models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]: ...
+[[models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]:
+Exact verifier (exit 0 = green, ~0.2 s --quick, ~3 s full): the S/Shed/Esc
+truncation tables cross-checked entry by entry against brute-force word
+enumeration, the gate laws with the exact binding threshold
+E >= k - nu_m(k), the anti-coverage integer chain with the crossing at
+J1 = 18409 and the certified-set arithmetic, the balanced-ray and
+all-ones witnesses with unique 2-adic realizations in all four rigs, and
+three mutation probes that must diverge. Full mode adds semantic
+raw-orbit recounts (with b-blindness), the window certificates re-derived
+with threshold extremality (certified set {2,4,5,6}, crossing E0 = 12),
+and the k = 40 ladder with the exact death ledger. Fractions only.
 
 ***
 

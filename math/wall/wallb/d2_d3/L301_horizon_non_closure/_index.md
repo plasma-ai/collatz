@@ -2,17 +2,13 @@
 name: wall/wallb/d2_d3/L301_horizon_non_closure
 desc: |
   REFUTED AS STATED — the frozen part-(iii) proof and consequence
-  consume tier-0 rows L199, L198, and L247; the independently
-  reproduced family arithmetic does not discharge those imports.
-  L301 (the horizon non-closure): at the horizon schedule
-  k(x) = floor(log2 x) the four class-realizable recession
-  families force alpha = 0 (the growth pays the climb gain by
-  zeroing the Archimedean atom), and the resulting
-  necessary-conditions cone is NONEMPTY — the fixed-template
-  kill's LP closure cannot be reproduced through class families
-  at c = 1. A non-closure statement about the kill's cone, not a
-  validity statement; the class itself is dead by the chain
-  ledger (L247). Map: T, q = 3.
+  consume tier-0 rows L199, L198, and L247. L301 (the horizon
+  non-closure): at the horizon schedule k(x) = floor(log2 x) the
+  four class-realizable recession families force alpha = 0, and
+  the necessary-conditions cone is NONEMPTY — the fixed-template
+  kill's LP closure cannot be reproduced through class families at
+  c = 1. Not a validity statement: the class itself is dead
+  (L247). Map: T, q = 3.
 tags: []
 sources: []
 id: L301

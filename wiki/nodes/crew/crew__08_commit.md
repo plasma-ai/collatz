@@ -36,6 +36,11 @@ effort: xhigh
 
 ## Commit
 
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important). A parent or captain directive that changes this
+step's work is acted on before proceeding; everything else waits for SYNC.
+
 The commit below lands every iteration whether or not the node finishes -- a
 completion gate that blocks `fractal node finish` never blocks the commit, and
 an uncommitted iteration is lost work. When the node is finishing, the commit

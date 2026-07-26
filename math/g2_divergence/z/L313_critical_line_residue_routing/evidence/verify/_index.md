@@ -19,7 +19,16 @@ updated: 2026-07-24T05:20:00Z
 
 [[g2_divergence/z/L313_critical_line_residue_routing/evidence/_index|..]]
 
-[[g2_divergence/z/L313_critical_line_residue_routing/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/z/L313_critical_line_residue_routing/evidence/verify/main.py|main.py]]:
+all-exact-integer legs on disjoint routes: e(m*) recomputed for the
+five N-rows by an independent oracle (bit-length seed plus exact
+bracket confirm), the 27 rotation constants of the (17, 27) floor
+word recomputed by affine map composition rather than the
+closed-form sum (no residue 0 mod 5077565, min distance re-derived),
+and the rung profile rebuilt as the Christoffel word of slope 53/84
+with the defect-3 min-phase pin re-derived. A firing-phase analysis
+confirms the b0 = 60 kill fires exactly at the min-defect phase, and
+the straddle certificates are re-derived from scratch inequalities.
 
 ***
 
