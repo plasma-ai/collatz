@@ -129,7 +129,9 @@ actual spawn commands, not deferred TODOs, and every command carries its
 explicit `--max-cost` priced from your remaining budget (for a crew child, a
 whole number of fully priced fixed-loop iterations plus wind-down and reserve --
 a crew that can die between ATTACK and CONVERGE wasted the attack), its step
-profile, and its `--step-timeout`; nothing rides a default. MANAGE executes the
+profile, and its `--step-timeout` (attack-seat timeouts never under 30m; size
+longer -- up to ~2h -- for demonstrated discretion, per MANAGE's sizing law);
+nothing rides a default. MANAGE executes the
 spawns. There is no plan without a pose: 03-ATTACK runs unconditionally and
 reads the plan cold, so every plan, however management-heavy, carries an
 explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
@@ -151,13 +153,16 @@ own line item. The loop is fixed, so the line items are the same every
 iteration; what the plan prices is their magnitude: size the CONVERGE and
 RESOLVE lines to what ATTACK is posed to produce -- a confirm-and-close
 iteration is priced as one -- so padding shows up as a divergence between the
-priced line and the recorded spend row, banned in both directions. Spawns and
-scout tranches bill against your remaining budget, never the iteration cap:
-every spawn the plan fires this iteration (each child's `--max-cost` plus its
-integration cost), and, when this iteration arms or re-arms the scout, its
-tranche as a whole number of fully priced scout iterations
-(fan-out + weave + EXPERIMENT + REVIEW + COMMIT each -- a scout that can die
-between fan-out and grading is mispriced). Price codex-capped line items
+priced line and the recorded spend row, banned in both directions -- and
+padding means decoration and re-derivation, never depth: a CONVERGE or RESOLVE
+that overran its line carrying the problem further spent per the attack
+charge; record that divergence as calibration for the next plan's pricing,
+never as a defect. Spawns and scout tranches bill against your remaining budget,
+never the iteration cap: every spawn the plan fires this iteration (each child's
+`--max-cost` plus its integration cost), and, when this iteration arms or
+re-arms the scout, its tranche as a whole number of fully priced scout
+iterations (fan-out + weave + EXPERIMENT + REVIEW + COMMIT each -- a scout that
+can die between fan-out and grading is mispriced). Price codex-capped line items
 expecting soft-cap overshoot (~+17%, proportionally worse on small caps): a
 light iteration's ATTACK gets a modest floor cap, never a fantasy-small one. If
 the line items exceed their ledger, trim the attack's scope, never the checks.

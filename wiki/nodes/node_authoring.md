@@ -221,8 +221,10 @@ routes. Belief fuels the search; it never inflates a tier.
   vs skeptic, or two named mechanism biases), deliberately cross-subscribed to
   each other. The pattern is for tandem siblings only — never pattern-matched
   onto verifiers, whose isolation is structural.
-- **Outbox discipline**: silence reads as stuck and gets a node redirected or
-  killed. Post whenever anything material changes, cost and status as one line;
+- **Outbox discipline**: silence across iteration boundaries reads as stuck and
+  gets a node redirected or killed — quiet DURING an iteration is the design:
+  the detached attack seats run long and post nothing mid-flight. Post whenever
+  anything material changes, cost and status as one line;
   every node posts a one-line outbox update at COMMIT so it never looks dead
   (sync mode is retired; the SYNC seat is the thread's radio surface, per
   [[nodes/node_types|node_types]]).
@@ -262,8 +264,9 @@ routes. Belief fuels the search; it never inflates a tier.
   and the ledger carries two refuted-as-stated rows (L161, L145) as standing
   records.
 - **Radio discipline is operational safety**: a silent manager is
-  indistinguishable from a stalled one at the helm; post decisions, not noise,
-  and answer your inbox every sync.
+  indistinguishable from a stalled one at the helm — silence measured in
+  iterations, never mid-iteration quiet while a detached attack seat runs long;
+  post decisions, not noise, and answer your inbox every sync.
 - **Budget a registry-diff pass up front**: area censuses discover rows in
   results-page mining that the registry enumeration misses.
 
@@ -294,7 +297,16 @@ The machinery reports success generously; these habits are what catch it.
   acting, whoever sent it; a discrepancy is acknowledged by name — never
   silently believed, never duplicate-filed.
 - **Every child init carries a `--step-timeout` sized to its role** — a wedged
-  invocation otherwise stalls its loop while the subtree spends unmanaged.
+  invocation otherwise stalls its loop while the subtree spends unmanaged. The
+  timeout is hang defense, never a pace-setter: attack-seat timeouts (the
+  crew's detached ATTACK, CONVERGE, and RESOLVE; the scout's detached
+  EXPERIMENT) are never under 30 minutes — long uninterrupted attack turns are
+  where breakthroughs happen — and the better a child's demonstrated discretion
+  at choosing long vs short work, the longer the parent sets its max, up to
+  about 2 hours. Only truly terrible discretion (a child that just times out
+  every step — a retune event that should essentially never happen) is grounds
+  for tightening toward the 30-minute floor. Non-attack seats and stewards are
+  sized on their own terms.
 - **Never write "green" you did not just run.**
 - **Test the world as it is** — docs describe the world as it was; never write
   BLOCKER on inference alone.

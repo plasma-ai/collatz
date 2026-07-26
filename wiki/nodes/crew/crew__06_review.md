@@ -79,8 +79,8 @@ and hunt the break: the gap in the argument, the unjustified step, the
 computation that does not reproduce, the label that overstates its evidence -- a
 `proved` that is a sketch, a rung no artifact supports. Re-run ONE computation
 freshly in `$NODE_DIR/tmp/`, judged by the PRINTED output you produce now, never
-a recorded "green" or a bare exit code; keep it bounded -- a missing library is
-an environment fault, not a failed reproduction. An argued central claim gets
+a recorded "green" or a bare exit code; keep the re-run bounded on its command
+line -- a missing library is an environment fault, not a failed reproduction. An argued central claim gets
 its most load-bearing step re-derived from the stated rule instead. Do not audit
 a child's internals: a claim on an unaudited child result is provisional, noted,
 never refuted here.

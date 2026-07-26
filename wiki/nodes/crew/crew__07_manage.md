@@ -56,9 +56,13 @@ is a stall, not a finish. Then steer:
   active-management law owns the rein-in basics; the census adds the timing --
   decide this iteration -- and the re-price: a child whose scope legitimately
   grew gets re-priced rather than left to silently overshoot.
-- **Kill stalled children.** Slowness with progressing output is fleet load; no
-  new output across a full iteration is a stall. The `fractal` skill documents
-  kill mechanics.
+- **Kill stalled children.** Slowness with progressing output is fleet load,
+  and a child mid-flight in a detached attack seat inside its step timeout is
+  thinking, not stalled -- its detached steps post nothing until they land, and
+  the step timeout, not this census, is what bounds a wedged one. A stall is no
+  new output across a full iteration WITH no step in flight -- judge from the
+  recorded step rows and dispatch times, never from silence alone. The
+  `fractal` skill documents kill mechanics.
 - **Early-terminate OR-routes on first success.** OR-route siblings race one
   problem: the first route to land wins, and the losers wind down now, not at
   their caps -- a losing route still running after the winner landed is pure
@@ -83,9 +87,16 @@ never ride implicitly:
 - **Price `--max-cost` explicitly** from YOUR remaining budget -- caps never
   inherit. Codex-backed caps soft-overshoot (~+17%, proportionally worse on
   small caps); price expecting it. Set `--max-iter-cost` on leaves.
-- **`--step-timeout` on every init** (managers ~2h, leaves 30m--1h) -- one
-  wedged invocation otherwise stalls the child's loop forever while its subtree
-  spends unmanaged.
+- **`--step-timeout` on every init** -- one wedged invocation otherwise stalls
+  the child's loop forever while its subtree spends unmanaged. The timeout is
+  hang defense, never a pace-setter: an attack-seat timeout (the detached
+  ATTACK, CONVERGE, and RESOLVE; a scout's EXPERIMENT) is NEVER under 30m --
+  long uninterrupted attack turns are where breakthroughs happen. Managers run
+  ~2h; start a fresh leaf at ~1h and lengthen its max toward ~2h as it
+  demonstrates discretion at choosing long vs short work. Tightening toward
+  the 30m floor takes truly terrible discretion (a child that just times out
+  every step) -- a retune event that should essentially never happen, never a
+  default.
 - **`--no-sync` on every init** -- sync mode is retired fleet-wide: each loop's
   canonical SYNC step is the thread's radio contact, so per-step sync
   invocations are gone and no child is spawned with the mode on. Steering by

@@ -156,7 +156,10 @@ until three checks pass — read from artifacts, never exit codes:
 2. **Every report carries content.** Open and read each report file — an absent,
    empty, boilerplate, or off-angle report is a failed agent. Under fleet load
    agents run far slower than their solo baseline: slowness with progressing
-   output is load; slowness with no new output is a hang.
+   output is load, and a deep reader that writes its report at the end shows no
+   mid-flight output at all — call a hang from the workflow's recorded activity
+   only past the expected duration of a full-effort ultracode run, never from
+   file silence alone.
 3. **The pins held.** The workflow's RECORDED rows — never the calls you wrote —
    show N agents ran with the Opus model on every row. A row showing anything
    else voids that agent's output regardless of its quality.
@@ -164,10 +167,12 @@ until three checks pass — read from artifacts, never exit codes:
 **Recover loud; never resume.** An errored workflow is never resumed — stop it
 and relaunch clean. A single failed, hollow, or wrong-model agent gets a
 targeted redo with a FRESH agent (same brief, same angle — never a fork or
-resume of the dead one). If time closes in mid-fan-out, kill the stragglers and
-land the weave: a complete `LEADS.md` from the agents that finished beats extra
-output REVIEW never sees — record what never ran in the weave's angle manifest,
-never as surveyed ground.
+resume of the dead one). If the step's own timeout closes in mid-fan-out —
+last-resort salvage, never cadence: the envelope is sized for deep runs, and a
+fan-out habitually cut here is a retune to radio the parent — kill the
+stragglers and land the weave: a complete `LEADS.md` from the agents that
+finished beats extra output REVIEW never sees — record what never ran in the
+weave's angle manifest, never as surveyed ground.
 
 **Weave raw; grade nothing.** Collect every lead from THIS launch's reports into
 `$NODE_DIR/tmp/survey/LEADS.md`, leaving the report files byte-untouched: one

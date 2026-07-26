@@ -53,7 +53,13 @@ planning, the review that finalizes the iteration (its adversarial audit runs
 first, independence carried by the two fresh-context passes upstream rather than
 a cold session of its own), management, the commit gate. A detached step cannot
 ask questions, so its dispatching plan must pose everything it needs; an
-attached step can, so it carries the steering.
+attached step can, so it carries the steering. Run length is protected law: an
+attack seat's step timeout (ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT)
+is never set under 30 minutes, and a spawner lengthens a child's max — up to
+about 2 hours — as the child demonstrates discretion at choosing long against
+short work; long uninterrupted attack turns are where breakthroughs happen, and
+nothing in this canon trains a node toward short ones. The sizing mechanics are
+the crew MANAGE page's.
 
 **PREPARE is the worked example of an attachment choice.** The crew runs PREPARE
 detached on fable-5 by design: orientation is the loop's highest-token,
