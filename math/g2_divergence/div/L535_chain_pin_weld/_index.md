@@ -1,0 +1,117 @@
+---
+name: g2_divergence/div/L535_chain_pin_weld
+desc: |
+  L535 (the source-registry chain-pin weld): the D1--D5 package,
+  return-gap pin, and sharing constant assemble a channel-exhaustive
+  accounting reducing kill(S) to the corridor middle band and far
+  band. Registry row L357, relocated at recorded standing. Map:
+  T / Syracuse odd points.
+tags: []
+sources: []
+id: L535
+statement: |
+  Let T(x) = (3x+1)/2 for odd x and x/2 for even x on the positive
+  integers, and write its odd points in Syracuse form
+  x -> (3x+1)/2^v, v = v_2(3x+1). For j >= 2 put
+  B_j = [2^j,2^{j+1}). Use the down-window, gap g, valuation sum
+  E, word, cheap/excess, corridor, and exit-type conventions of
+  L341. At source-registry row L357's recorded standing, the
+  CHAIN-PIN WELD is the following package. (D1--D5): the one-line
+  last-return lemma; the unique-realizer lemma, using the return-gap
+  membership pin 2^{E+1} > 3^g of L341(i); the weld lemma, under
+  which excess >= 2 forces an interior dip below the source row's
+  ~log2(g) threshold and the 3n-1 twin's expensive channel is empty
+  by sign; the occupancy cap; and the dip count for both exit types.
+  With the sharing constant S_j = g* + G_eps + 1, these lemmas
+  give a channel-exhaustive per-level accounting on the dependency
+  cone L330 + L341 + L343 and reduce kill(S) to exactly two
+  residuals: (I) the corridor middle band and (II) the far band.
+  CONSUMER RIDER: this is the weld consumed by L393(d), so if this
+  weld falls then L393(d) falls; its two-band output is also the
+  decomposition financed by L416. FENCES: “D1--D5”, the interior-dip
+  threshold, the occupancy and dip-count formulas, g*, and G_eps
+  denote the source row's objects exactly as quoted by the in-tree
+  door; that door does not expand their internal formulas, and this
+  relocation invents none. The +1 sign-site is explicit in
+  2^{E+1} > 3^g and in the twin sign clause. No independent
+  verification or new quantitative strengthening is asserted.
+  [map: T; odd points in Syracuse form; blocks and down-windows per
+  L341]
+status: proved
+tier: 0
+depends_on:
+  - L325
+  - L330
+  - L341
+  - L343
+created: 2026-07-26T00:00:00Z
+updated: 2026-07-26T09:11:20Z
+---
+
+# g2_divergence/div/L535_chain_pin_weld
+
+[[g2_divergence/div/_index|..]]
+
+[[g2_divergence/div/L535_chain_pin_weld/evidence/_index|evidence/]]:
+Exact small-level evidence for L535's return-gap pin shadow:
+exhaustive returned down-windows through level 17, same-word
+congruence modulo 2^E, the per-word occupancy bound, and witnesses
+showing that the pin's exponent +1 cannot simply be deleted.
+
+***
+
+**Significance and consumers.** This is the weld on which clause (d) of
+[[g2_divergence/L393_exact_factorization/_index|L393]] expressly rides:
+if the weld falls, (d) falls, while L393(a)--(c) stand independently.
+Its conclusion is the two-band decomposition whose corridor and far
+legs are financed by
+[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]. The filed
+dependency cone is the run ledger
+[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], the
+window census [[g2_divergence/div/L341_spray_window_census/_index|L341]],
+and the dwell cap
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]].
+
+**Sign-site.** The pin is \(2^{E+1}>3^g\), not
+\(2^E>3^g\): the displayed \(+1\) is part of the source weld's
+membership condition. The other sign-sensitive clause is the source
+row's assertion that an excess-\(\ge 2\) window forces an interior dip
+while the \(3n-1\) twin's expensive channel is empty by sign. The
+finite scan in `evidence/main.py` includes witnesses for which deleting
+the exponent's \(+1\) makes the pin false, but it does not verify the
+general dip or twin-sign lemma.
+
+**Standing and provenance.** Recorded by its author; tier 0. The
+statement relocates source-registry row L357 (recorded standing, not
+previously refiled in this corpus) via the in-tree door page that
+quotes it; the claim's warrant lives OUTSIDE the tree -- no independent
+adversarial pass has touched it here. The filing relocates the
+statement, never the warrant. In particular, the source door gives
+only the quoted one-line descriptions of D1--D5 rather than their
+expanded formulas; those descriptions are carried without invention.
+
+**How to verify.** Read the statement clause by clause against
+[[g2_divergence/div/L325_divclose_equivalence_package/doors/chain_pin_entrance_band/_index|the source door]],
+and read the consumer rider against L393(d). `evidence/main.py`
+exhaustively enumerates every odd exit in \(B_j\), \(3\le j\le17\),
+follows every returned down-window by exact Syracuse arithmetic, checks
+\(2^{E+1}>3^g\), checks same-word congruence modulo \(2^E\), and checks
+L341's per-word occupancy bound. That is a finite shadow only. The
+general last-return, weld/dip, twin-sign, occupancy/dip-count, sharing,
+and channel-exhaustiveness clauses cannot be reconstructed from the
+quoted in-tree prose and receive no fake evidence stub.
+
+## Roadmap
+
+- [x] The source row's quoted weld and its consumer rider are relocated
+  with the external-warrant fence explicit.
+- [ ] Recover the expanded D1--D5 formulas and independently audit every
+  channel, especially the excess-\(\ge2\) dip and the \(3n-1\) sign
+  exclusion; tier 0 stands until that fresh-context pass succeeds.
+
+**Next:**
+
+1. Expand D1--D5 from the source record into independently checkable
+   formulas without changing their quantifiers.
+2. Audit the sharing boundary \(S_j=g^*(j)+G_\varepsilon(j)+1\) and the
+   two-band exhaustiveness in one fresh derivation.

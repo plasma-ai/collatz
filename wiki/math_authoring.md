@@ -92,6 +92,13 @@ page is how the `wiki` CLI behaves while you write one.
   exit status: end `main()` by returning or `sys.exit`-ing `checker.finish()`.
   The harness's `summary()` prints the same PASS banner but returns truthy,
   which books exit 1 on success -- check the exit path, not the banner.
+- **Never check with bare `assert`.** A leg built on bare `assert` (or a wrapper
+  that asserts) passes vacuously under `python -O`: the asserts are stripped,
+  the banner still prints, and exit 0 books green with zero verification
+  performed. Use the shared `tools.Checker` (explicit raises, `-O`-immune) -- it
+  is also the area convention for `main.py`. And when quoting an assertion count
+  as evidence weight, count substantive checks: a per-step termination guard
+  inside a loop can be >90 pct of a naive counter.
 - **Frozen checkers keep their frozen-era names.** A verifier checker preserved
   verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
   maintained, never re-derived — mechanical maintenance (paths, filenames,

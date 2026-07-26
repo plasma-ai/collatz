@@ -8,6 +8,7 @@ from typing import Optional
 import typer
 
 import tools
+import tools.core.hooks
 import tools.core.ledger
 import tools.core.reflint
 from tools.constants import LEDGER_FILE, MATH_DIR
@@ -18,6 +19,7 @@ __all__ = [
     'version',
     'ledger',
     'reflint',
+    'install_hooks',
 ]
 
 
@@ -106,7 +108,8 @@ def reflint(app: typer.Typer) -> typer.Typer:
         """Lint every reference surface of the repository.
 
         Checks that relative markdown path references resolve
-        (including plain cross-root links), that generated files
+        (including plain cross-root links), that wikilinks under the
+        wiki roots resolve to a page or asset, that generated files
         regenerate to an empty diff, and that tier-2 claims and the
         lean manifest name each other exactly (skipped with a note
         while lean/ is absent). Scripts should branch on the exit
@@ -130,6 +133,43 @@ def reflint(app: typer.Typer) -> typer.Typer:
                 typer.echo(issue)
             raise SystemExit(1)
         typer.echo('No reference issues found.')
+
+    return app
+
+
+def install_hooks(app: typer.Typer) -> typer.Typer:
+    """Register the ``install-hooks`` command."""
+    # repository root option
+    path_help = 'Repository root to install into (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+
+    @command(app, 'install-hooks')
+    def _install_hooks(
+        path: Optional[str] = path,
+    ) -> None:
+        """Install the repo-local git hooks (the pre-push backstop).
+
+        Writes `.git/hooks/pre-push` to refuse every push, per
+        helm/orders.md standing order 1 (no node or operator ever
+        pushes this repo). In a linked worktree the hook lands in the
+        clone's shared common git directory, guarding every checkout.
+        Re-running is idempotent: the installer overwrites only its
+        own hook and refuses to clobber a pre-push hook it did not
+        write.
+        """
+        # resolve the repository root
+        if path:
+            root = pathlib.Path(path).expanduser().resolve()
+        else:
+            root = pathlib.Path.cwd()
+        if not root.is_dir():
+            raise NotADirectoryError(f'No repository at: {root}')
+        # install the pre-push backstop
+        changed = tools.core.hooks.install_pre_push(root)
+        if changed:
+            typer.echo('Wrote .git/hooks/pre-push.')
+        else:
+            typer.echo('.git/hooks/pre-push is up to date.')
 
     return app
 

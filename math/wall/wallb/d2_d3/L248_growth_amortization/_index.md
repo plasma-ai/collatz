@@ -1,6 +1,8 @@
 ---
 name: wall/wallb/d2_d3/L248_growth_amortization
 desc: |
+  STALE VERIFICATION — the consumed L301/L246 rows were refuted as
+  stated and L247 is stale; this row is not itself refuted.
   L248 (growth-tied amortization): the amortized/averaged
   decrease shapes over growing windows are a bar-FAIL. Constants
   and vanishing errors drop out of slope extraction; the
@@ -222,24 +224,17 @@ contradiction does not survive it — and what it buys is exactly the
 ground where the chain ledger waits; the one surviving band is priced
 loudly as the correction corridor instead of being papered over]].
 
-**Standing.** Proved; the evidence re-derives every load-bearing
-numeric fresh (ceilings, infeasibility, power-of-2 identity and
-chains with the committed start exponents, weak-cone forcing,
-scoping exhibit, chain-scale fence data). The claim survived two
-independent verification passes charged to refute it: a
-full-contract adversarial review (readings B and A at c < 1 judged
-refutation-failed self-contained; the A'' fence judged honest; the
-c > 1 line correctly priced as a transfer), and a fresh-code
-confirmation pass that re-verified the exponent
-recursion (the committed r = 20/40 start exponents reproduce,
-ending at exponent 61 in exactly r steps), re-ran the scoping
-exhibit, and confirmed the corridor arithmetic against the exhibits
-(bitlen ratios ~1.46 per stage) — "the fence is real and correctly
-located". The weak-cone triple-zero forcing was probed by
-perturbation under the exact bracket 4/7 < L3 - 1 < 3/5 and pinned
-tight.
+**Standing.** **STALE VERIFICATION — not refuted.** Its frontmatter and
+proof consume L301, L246, and L247.  L301 and L246 were refuted as stated,
+and L247 is consequently stale. The statement remains author-recorded at
+status `proved`, tier 0, but its verification chain is invalidated and the
+row may not be cited until it is independently re-verified or its dependency
+chain is re-established.  Stale does not assert that the proposition is false.
 
 ## Roadmap
+
+- [ ] Re-establish the invalidated dependency chain before any new
+  citation or verification claim.
 
 - [x] Proved: every honest amortized reading dies — reading A at
   c = 1 through the ledger and the committed chains, at c in (0, 1)

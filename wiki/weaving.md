@@ -173,21 +173,20 @@ Acquisition follows the same rule from the other side: a new holding is bought
 only when a woven edge demands a source the shelves lack, and only from
 open-access print. The PDF is the canonical object. A holding that is unwieldy
 or unreliable to read as page images is converted once, up front, never fought
-repeatedly: `mdconvert convert <in> <out>` (mdconvert is not published —
-install it from the workspace clone, editable
+repeatedly: `mdconvert convert <in> <out>` (mdconvert is not published — install
+it from the workspace clone, editable
 (`pip install -e "$HOME/plasma/mdconvert[all]"`) or at least locally
-(`pip install "$HOME/plasma/mdconvert[all]"`); the `[all]` extra matters,
-since the patch adjudication below needs the non-default converters) writes
-the Markdown via its marker backend — the one converter that
-reconstructs display math as LaTeX — and captures every other converter's
-disagreement as a git-style patch under a hidden `.<file>/` directory beside
-it. Adjudicate before trusting: read the patch files, settle each real
-disagreement against the PDF's own page image, fold the fixes into the `.md`,
-then delete the patch directories. The adjudicated `.md` is held beside its
-PDF as a reading companion — the PDF stays canonical, and provenance-grade
-citations (page, display, equation number) are still read against it. A
-holding that defeats even conversion is recorded as blocked with the conflict
-named.
+(`pip install "$HOME/plasma/mdconvert[all]"`); the `[all]` extra matters, since
+the patch adjudication below needs the non-default converters) writes the
+Markdown via its marker backend — the one converter that reconstructs display
+math as LaTeX — and captures every other converter's disagreement as a git-style
+patch under a hidden `.<file>/` directory beside it. Adjudicate before trusting:
+read the patch files, settle each real disagreement against the PDF's own page
+image, fold the fixes into the `.md`, then delete the patch directories. The
+adjudicated `.md` is held beside its PDF as a reading companion — the PDF stays
+canonical, and provenance-grade citations (page, display, equation number) are
+still read against it. A holding that defeats even conversion is recorded as
+blocked with the conflict named.
 
 ## Fences
 

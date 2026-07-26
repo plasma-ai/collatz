@@ -38,9 +38,10 @@ dip count for both exit types) plus the sharing constant
 S_j = g* + G_eps + 1 assemble a channel-exhaustive per-level
 accounting whose dependency cone is exactly
 [[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]],
-L341, and the dwell-cap theorem (source registry id L343, not yet
-refiled in this corpus): kill(S) reduces to the corridor middle
-band plus the far band. (2) TILT-SURVIVAL THEOREM: tilting to the
+L341, and the filed dwell-cap theorem
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]: kill(S)
+reduces to the corridor middle band plus the far band.
+(2) TILT-SURVIVAL THEOREM: tilting to the
 iid geometric law at x* = L3/(L3-1) gives confined-word count
 <= 2^{(h_inf - c1/W^2) m + O(1)} with h_inf = 1.5056439 and
 c1 in [0.0598, 0.0700] (Paley-Zygmund block escape) -- closing the
@@ -69,18 +70,26 @@ end, ~7.8e6 past the true crossing), the deep tail closes by
 occupancy, and the sole corridor residual is the MIDDLE-BAND WEDGE
 {(gamma, w): gamma*(j,w) < gamma < 1 + j^{3+eps}/2, w <= W_F(j)}.
 
+**Filing route.** Source-registry rows L357 and L358 are relocated,
+respectively, as tier-0 claims
+[[g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
+[[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]].
+This is relocation, not graduation: their warrant remains outside the
+tree, and this door remains dormant pending the fresh-context push
+described below.
+
 **Grade and caveats (why dormant, not open-and-consumed).** All of
 it is author-grade at the source: no fresh-context adversarial
 pass ever touched D1-D5, the tilt-survival theorem, or the ceiling
 theorem; the bracket certification asserts its factor-enumeration
 complexity ("complexity == n+1") rather than proving it; and the
-weld's dependency cone includes the dwell-cap theorem, which is
-itself not yet refiled here. Nothing is known to be wrong -- nobody
-in this corpus has pushed. Pushing this door means: adopt the
-source pass and re-verify it fresh-context (the source names the
-attack surface: D1-D5, S_j, the tilt boundary bookkeeping, the
-Paley-Zygmund constants, the j^{3+eps} occupancy point), or
-re-derive the entrance-band closure independently. A push that
-survives graduates the weld and the entrance-band closure to
-claims of their own and leaves the middle-band wedge as the
-program's named residual.
+weld's dependency cone includes the now-filed tier-0 dwell-cap theorem
+L343, whose standing supplies no independent verification of the
+source weld. Nothing is known to be wrong -- nobody in this corpus has
+pushed. Pushing this door means: adopt the source pass and re-verify it
+fresh-context (the source names the attack surface: D1-D5, S_j, the
+tilt boundary bookkeeping, the Paley-Zygmund constants, the
+j^{3+eps} occupancy point), or re-derive the entrance-band closure
+independently. A push that survives graduates the relocated weld and
+entrance-band claims beyond their author-recorded standing and leaves
+the middle-band wedge as the program's named residual.

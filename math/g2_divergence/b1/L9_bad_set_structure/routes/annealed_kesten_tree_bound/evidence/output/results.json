@@ -1,0 +1,753 @@
+{
+  "annealed_green": [
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 433.5981639381892,
+          "current_generation_mass": 0.8018850100585848,
+          "generation": 100,
+          "live_states": 7
+        },
+        {
+          "cumulative_expected_count": 449.1575790575267,
+          "current_generation_mass": 0.009489283853360706,
+          "generation": 200,
+          "live_states": 6
+        },
+        {
+          "cumulative_expected_count": 449.4386020843244,
+          "current_generation_mass": 3.7066422744721332e-06,
+          "generation": 400,
+          "live_states": 7
+        },
+        {
+          "cumulative_expected_count": 449.4386840022521,
+          "current_generation_mass": 8.471767824451743e-10,
+          "generation": 600,
+          "live_states": 7
+        },
+        {
+          "cumulative_expected_count": 449.43868402743243,
+          "current_generation_mass": 3.0609528473883303e-13,
+          "generation": 800,
+          "live_states": 6
+        }
+      ],
+      "cumulative_expected_count": 449.43868402743243,
+      "cutoff": 1000,
+      "generations": 800,
+      "last_generation_mass": 3.0609528473883303e-13,
+      "ratio_to_x_over_m": 2.247193420137162,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 1266.4995076509301,
+          "current_generation_mass": 2.7803289625655068,
+          "generation": 100,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 1365.018185030037,
+          "current_generation_mass": 0.11814013395608788,
+          "generation": 200,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 1368.0044945078473,
+          "current_generation_mass": 6.806306892123814e-05,
+          "generation": 400,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 1368.0069448136846,
+          "current_generation_mass": 7.4891457663694e-08,
+          "generation": 600,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 1368.0069468804688,
+          "current_generation_mass": 8.074312580871162e-11,
+          "generation": 800,
+          "live_states": 8
+        }
+      ],
+      "cumulative_expected_count": 1368.0069468804688,
+      "cutoff": 3000,
+      "generations": 800,
+      "last_generation_mass": 8.074312580871162e-11,
+      "ratio_to_x_over_m": 2.280011578134115,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 3904.094219961425,
+          "current_generation_mass": 16.781137154857937,
+          "generation": 100,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 4506.74592359693,
+          "current_generation_mass": 0.6730533264268277,
+          "generation": 200,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 4533.7994626961345,
+          "current_generation_mass": 0.0013797387017738508,
+          "generation": 400,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 4533.8445424167485,
+          "current_generation_mass": 2.9868185823389803e-06,
+          "generation": 600,
+          "live_states": 10
+        },
+        {
+          "cumulative_expected_count": 4533.844619016628,
+          "current_generation_mass": 3.717176557563307e-09,
+          "generation": 800,
+          "live_states": 9
+        }
+      ],
+      "cumulative_expected_count": 4533.844619016628,
+      "cutoff": 10000,
+      "generations": 800,
+      "last_generation_mass": 3.717176557563307e-09,
+      "ratio_to_x_over_m": 2.2669223095083137,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 10758.93360177097,
+          "current_generation_mass": 89.9628407978919,
+          "generation": 100,
+          "live_states": 11
+        },
+        {
+          "cumulative_expected_count": 13479.765367960788,
+          "current_generation_mass": 4.622807584638425,
+          "generation": 200,
+          "live_states": 10
+        },
+        {
+          "cumulative_expected_count": 13643.585075897416,
+          "current_generation_mass": 0.01601064776986107,
+          "generation": 400,
+          "live_states": 11
+        },
+        {
+          "cumulative_expected_count": 13644.007365144631,
+          "current_generation_mass": 2.963481903992395e-05,
+          "generation": 600,
+          "live_states": 11
+        },
+        {
+          "cumulative_expected_count": 13644.008493148624,
+          "current_generation_mass": 9.802946593977002e-08,
+          "generation": 800,
+          "live_states": 10
+        }
+      ],
+      "cumulative_expected_count": 13644.008493148624,
+      "cutoff": 30000,
+      "generations": 800,
+      "last_generation_mass": 9.802946593977002e-08,
+      "ratio_to_x_over_m": 2.2740014155247708,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 31274.900399021968,
+          "current_generation_mass": 274.93574255039533,
+          "generation": 100,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 44252.22641497982,
+          "current_generation_mass": 33.15831541396071,
+          "generation": 200,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 45242.25658550372,
+          "current_generation_mass": 0.09023945670169792,
+          "generation": 400,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 45246.12058194594,
+          "current_generation_mass": 0.00040314001940919015,
+          "generation": 600,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 45246.13473446533,
+          "current_generation_mass": 1.93929832214926e-06,
+          "generation": 800,
+          "live_states": 12
+        }
+      ],
+      "cumulative_expected_count": 45246.13473446533,
+      "cutoff": 100000,
+      "generations": 800,
+      "last_generation_mass": 1.93929832214926e-06,
+      "ratio_to_x_over_m": 2.2623067367232665,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 57344.11994958069,
+          "current_generation_mass": 918.125727702765,
+          "generation": 100,
+          "live_states": 13
+        },
+        {
+          "cumulative_expected_count": 87861.48641680868,
+          "current_generation_mass": 66.59364918339583,
+          "generation": 200,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 90596.72407495278,
+          "current_generation_mass": 0.39525648248354056,
+          "generation": 400,
+          "live_states": 13
+        },
+        {
+          "cumulative_expected_count": 90609.21810461475,
+          "current_generation_mass": 0.0011943709261806631,
+          "generation": 600,
+          "live_states": 13
+        },
+        {
+          "cumulative_expected_count": 90609.2716693543,
+          "current_generation_mass": 6.334105555034148e-06,
+          "generation": 800,
+          "live_states": 12
+        }
+      ],
+      "cumulative_expected_count": 90609.2716693543,
+      "cutoff": 200000,
+      "generations": 800,
+      "last_generation_mass": 6.334105555034148e-06,
+      "ratio_to_x_over_m": 2.2652317917338576,
+      "root": 5,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 146.00695198282446,
+          "current_generation_mass": 0.12458039613317771,
+          "generation": 100,
+          "live_states": 6
+        },
+        {
+          "cumulative_expected_count": 149.63630792554662,
+          "current_generation_mass": 0.0019172665281657708,
+          "generation": 200,
+          "live_states": 6
+        },
+        {
+          "cumulative_expected_count": 149.69936561193123,
+          "current_generation_mass": 7.182512805079652e-07,
+          "generation": 400,
+          "live_states": 6
+        },
+        {
+          "cumulative_expected_count": 149.69938444661702,
+          "current_generation_mass": 2.8084622259104145e-10,
+          "generation": 600,
+          "live_states": 7
+        },
+        {
+          "cumulative_expected_count": 149.69938445260328,
+          "current_generation_mass": 5.881611312134969e-14,
+          "generation": 800,
+          "live_states": 7
+        }
+      ],
+      "cumulative_expected_count": 149.69938445260328,
+      "cutoff": 1000,
+      "generations": 800,
+      "last_generation_mass": 5.881611312134969e-14,
+      "ratio_to_x_over_m": 2.544889535694256,
+      "root": 17,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 427.9681808630973,
+          "current_generation_mass": 0.9782294821667142,
+          "generation": 100,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 452.1588864178628,
+          "current_generation_mass": 0.023432516279529077,
+          "generation": 200,
+          "live_states": 7
+        },
+        {
+          "cumulative_expected_count": 452.8780045179005,
+          "current_generation_mass": 2.6240819287501095e-05,
+          "generation": 400,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 452.8785927285828,
+          "current_generation_mass": 1.5214305498176493e-08,
+          "generation": 600,
+          "live_states": 8
+        },
+        {
+          "cumulative_expected_count": 452.8785932504568,
+          "current_generation_mass": 1.550731121646751e-11,
+          "generation": 800,
+          "live_states": 8
+        }
+      ],
+      "cumulative_expected_count": 452.8785932504568,
+      "cutoff": 3000,
+      "generations": 800,
+      "last_generation_mass": 1.550731121646751e-11,
+      "ratio_to_x_over_m": 2.5663120284192553,
+      "root": 17,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 1357.460086611117,
+          "current_generation_mass": 3.9071511968389645,
+          "generation": 100,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 1512.1075962310103,
+          "current_generation_mass": 0.24226002599797705,
+          "generation": 200,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 1518.7635117700156,
+          "current_generation_mass": 0.00029323730920001006,
+          "generation": 400,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 1518.775139223699,
+          "current_generation_mass": 6.035837951789995e-07,
+          "generation": 600,
+          "live_states": 9
+        },
+        {
+          "cumulative_expected_count": 1518.7751591110919,
+          "current_generation_mass": 1.4478171776982268e-09,
+          "generation": 800,
+          "live_states": 10
+        }
+      ],
+      "cumulative_expected_count": 1518.7751591110919,
+      "cutoff": 10000,
+      "generations": 800,
+      "last_generation_mass": 1.4478171776982268e-09,
+      "ratio_to_x_over_m": 2.581917770488856,
+      "root": 17,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 3794.180802455638,
+          "current_generation_mass": 20.463066610338412,
+          "generation": 100,
+          "live_states": 10
+        },
+        {
+          "cumulative_expected_count": 4524.471195369472,
+          "current_generation_mass": 1.0034373927538789,
+          "generation": 200,
+          "live_states": 10
+        },
+        {
+          "cumulative_expected_count": 4566.03333832324,
+          "current_generation_mass": 0.003292044198661936,
+          "generation": 400,
+          "live_states": 10
+        },
+        {
+          "cumulative_expected_count": 4566.145668649279,
+          "current_generation_mass": 1.1063598207732289e-05,
+          "generation": 600,
+          "live_states": 11
+        },
+        {
+          "cumulative_expected_count": 4566.145964240684,
+          "current_generation_mass": 2.2784114135892894e-08,
+          "generation": 800,
+          "live_states": 11
+        }
+      ],
+      "cumulative_expected_count": 4566.145964240684,
+      "cutoff": 30000,
+      "generations": 800,
+      "last_generation_mass": 2.2784114135892894e-08,
+      "ratio_to_x_over_m": 2.587482713069721,
+      "root": 17,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 11489.29847022865,
+          "current_generation_mass": 110.59873278182204,
+          "generation": 100,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 14977.353559318188,
+          "current_generation_mass": 7.381348792661112,
+          "generation": 200,
+          "live_states": 11
+        },
+        {
+          "cumulative_expected_count": 15239.92600120862,
+          "current_generation_mass": 0.03649833304489591,
+          "generation": 400,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 15240.946414887252,
+          "current_generation_mass": 9.604645414446864e-05,
+          "generation": 600,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 15240.950162134299,
+          "current_generation_mass": 4.418089955183766e-07,
+          "generation": 800,
+          "live_states": 12
+        }
+      ],
+      "cumulative_expected_count": 15240.950162134299,
+      "cutoff": 100000,
+      "generations": 800,
+      "last_generation_mass": 4.418089955183766e-07,
+      "ratio_to_x_over_m": 2.590961527562831,
+      "root": 17,
+      "start_type": "O"
+    },
+    {
+      "checkpoints": [
+        {
+          "cumulative_expected_count": 21272.169325494233,
+          "current_generation_mass": 190.82613250948225,
+          "generation": 100,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 29736.73818439793,
+          "current_generation_mass": 16.19576289258424,
+          "generation": 200,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 30465.627726044546,
+          "current_generation_mass": 0.0883367327824772,
+          "generation": 400,
+          "live_states": 12
+        },
+        {
+          "cumulative_expected_count": 30468.99322580854,
+          "current_generation_mass": 0.0004882575411327388,
+          "generation": 600,
+          "live_states": 13
+        },
+        {
+          "cumulative_expected_count": 30469.007474406146,
+          "current_generation_mass": 1.5326898347330108e-06,
+          "generation": 800,
+          "live_states": 13
+        }
+      ],
+      "cumulative_expected_count": 30469.007474406146,
+      "cutoff": 200000,
+      "generations": 800,
+      "last_generation_mass": 1.5326898347330108e-06,
+      "ratio_to_x_over_m": 2.5898656353245224,
+      "root": 17,
+      "start_type": "O"
+    }
+  ],
+  "closing_obstructions": [
+    "At kappa=1 the candidate coefficient is h_ann(m)~C/m.  L9 supplies only density zero for the possible root set; density zero does not imply sum_m 1/m<infinity.  Thus even the ideal annealed linear bound does not meet the door's summable-h requirement.",
+    "Ordinary annealed-to-quenched gives at best an almost-every 3-adic environment statement.  S_V is an exceptional arithmetic set and could lie wholly in the null exceptional environments.  The required bridge is a uniform/capacity bound on every m in S_V, not an a.e. quenched theorem.",
+    "Killed walks count only chains staying <=x.  The exhaustive finite experiment shows an order-one excursion contribution for both signs.  A separate +1-specific excursion invariant remains necessary."
+  ],
+  "empirical": {
+    "minus_cycle_roots": {
+      "largest_steps_before_cache_or_cycle": 213,
+      "largest_value_encountered": 9675843500,
+      "roots": [
+        5,
+        17
+      ],
+      "rows": [
+        {
+          "excursion_membership": {
+            "5": 167,
+            "17": 196
+          },
+          "full_membership": {
+            "5": 306,
+            "17": 345
+          },
+          "within_window": {
+            "5": 139,
+            "17": 149
+          },
+          "x": 1000
+        },
+        {
+          "excursion_membership": {
+            "5": 540,
+            "17": 642
+          },
+          "full_membership": {
+            "5": 946,
+            "17": 1056
+          },
+          "within_window": {
+            "5": 406,
+            "17": 414
+          },
+          "x": 3000
+        },
+        {
+          "excursion_membership": {
+            "5": 1894,
+            "17": 2298
+          },
+          "full_membership": {
+            "5": 3213,
+            "17": 3543
+          },
+          "within_window": {
+            "5": 1319,
+            "17": 1245
+          },
+          "x": 10000
+        },
+        {
+          "excursion_membership": {
+            "5": 5899,
+            "17": 6852
+          },
+          "full_membership": {
+            "5": 9709,
+            "17": 10505
+          },
+          "within_window": {
+            "5": 3810,
+            "17": 3653
+          },
+          "x": 30000
+        },
+        {
+          "excursion_membership": {
+            "5": 18850,
+            "17": 21495
+          },
+          "full_membership": {
+            "5": 32104,
+            "17": 34866
+          },
+          "within_window": {
+            "5": 13254,
+            "17": 13371
+          },
+          "x": 100000
+        },
+        {
+          "excursion_membership": {
+            "5": 38263,
+            "17": 41217
+          },
+          "full_membership": {
+            "5": 64276,
+            "17": 69813
+          },
+          "within_window": {
+            "5": 26013,
+            "17": 28596
+          },
+          "x": 200000
+        }
+      ],
+      "sign": -1,
+      "unresolved_trajectories": 0
+    },
+    "plus_noncycle_roots": {
+      "largest_steps_before_cache_or_cycle": 219,
+      "largest_value_encountered": 17202377752,
+      "roots": [
+        5,
+        17
+      ],
+      "rows": [
+        {
+          "excursion_membership": {
+            "5": 622,
+            "17": 212
+          },
+          "full_membership": {
+            "5": 932,
+            "17": 437
+          },
+          "within_window": {
+            "5": 310,
+            "17": 225
+          },
+          "x": 1000
+        },
+        {
+          "excursion_membership": {
+            "5": 2063,
+            "17": 748
+          },
+          "full_membership": {
+            "5": 2811,
+            "17": 1329
+          },
+          "within_window": {
+            "5": 748,
+            "17": 581
+          },
+          "x": 3000
+        },
+        {
+          "excursion_membership": {
+            "5": 5453,
+            "17": 2707
+          },
+          "full_membership": {
+            "5": 9400,
+            "17": 4489
+          },
+          "within_window": {
+            "5": 3947,
+            "17": 1782
+          },
+          "x": 10000
+        },
+        {
+          "excursion_membership": {
+            "5": 16903,
+            "17": 8779
+          },
+          "full_membership": {
+            "5": 28180,
+            "17": 13740
+          },
+          "within_window": {
+            "5": 11277,
+            "17": 4961
+          },
+          "x": 30000
+        },
+        {
+          "excursion_membership": {
+            "5": 56624,
+            "17": 28753
+          },
+          "full_membership": {
+            "5": 93743,
+            "17": 46031
+          },
+          "within_window": {
+            "5": 37119,
+            "17": 17278
+          },
+          "x": 100000
+        },
+        {
+          "excursion_membership": {
+            "5": 113868,
+            "17": 57654
+          },
+          "full_membership": {
+            "5": 187421,
+            "17": 91991
+          },
+          "within_window": {
+            "5": 73553,
+            "17": 34337
+          },
+          "x": 200000
+        }
+      ],
+      "sign": 1,
+      "unresolved_trajectories": 0
+    },
+    "scope": "Every start 1<=n<=200000 was followed exactly to a cached tail or repeated value; unresolved count is zero.  This finite classification is not an asymptotic density statement."
+  },
+  "gate_fidelity": {
+    "marginal_gate_rate": "1/6 for both signs",
+    "minus_gate_count": 10000,
+    "plus_gate_count": 10000,
+    "range": [
+      1,
+      60000
+    ]
+  },
+  "kesten": {
+    "M_kappa_1": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1",
+        "1/2"
+      ]
+    ],
+    "characteristic_polynomial": "(lambda-1)(lambda+1/2)",
+    "lower_unit_root_kappa": 1,
+    "reading": "The lower unit-root normalization is kappa=1 (kappa=2 is also a unit root but has quadratic x-scaling).  Standard Markov-renewal reasoning therefore predicts a coefficient-level annealed within-window Green count of order x/m, with a log-phase/type constant.  The matrix contains no affine term and no sign.",
+    "right_Perron_vector_O_E": [
+      "1/2",
+      "1"
+    ],
+    "second_unit_root_kappa": 2,
+    "tilted_stationary_O_E": [
+      "1/3",
+      "2/3"
+    ],
+    "tilted_transition_O_E": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ]
+  },
+  "route_reading": "The proposed annealed->quenched route is dead in its stated form, before the named gap: the critical exponent gives a nonsummable 1/m coefficient and the annealed instrument is provably twin-blind.  Reopening requires a sign-sensitive quenched/capacity estimate with decay summable on S_V plus a separate excursion bound.",
+  "twin_verdict": "The coefficient-level annealed matrices and Green sums are exactly the same for +1 and -1 because the surrogate discards the affine +/-1 displacement.  The acceptance-test leg therefore fails: sign can enter only through the affine correlations of the 4 mod 6 versus 2 mod 6 gate, never through its marginal."
+}

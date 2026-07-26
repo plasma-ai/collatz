@@ -158,6 +158,22 @@ citing ones, no citation cycles. Citations outside the batch must stand at tier
 ≥ 1 in the ledger at verdict-filing time. A claim promoted this way lists its
 batch-internal dependencies on its card exactly like ledger ones.
 
+**The report's header block.** Ahead of the per-claim sections the report opens
+with the vehicle and the freeze, so the report is self-contained evidence: the
+verify vehicle by name, the branch, the pinned commit, and the rooted path of
+every claim page, proof page, and code tree read — the seed's frozen-artifact
+block, echoed. A report whose reader cannot resolve what was read, or who read
+it, is missing part of the contract.
+
+**The independence section.** Beyond the subscription check and the inbox
+arrivals, the section records the four isolation facts the verify PREPARE
+profile checks each iteration, each read from command output: worktree
+committed-clean with no merge commit on the branch; the merge-base against the
+parent, unmoved from the first-iteration hash; the pinned commit still
+resolving; and the artifact read by `git archive` from that pin, never a working
+tree. The verifier already runs these — the contract is that the report carries
+them, since the grader reads the report.
+
 ## Grading — the claim-card tier flow
 
 - The commissioning manager grades the report against the contract — pass or

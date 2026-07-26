@@ -7,8 +7,9 @@ desc: |
   <= 2^max(j-E,0) + 1), and censused (Theorem T3); cheap windows
   have E confined to three values; the mid band closes at the
   summable cap shape (T3a); dip dichotomy (Lemma F) and assembly
-  (R3, conditional reading flagged) complete the census. Adopted
-  row of record; census core re-verified in-tree. Map: T.
+  (R3, reading carried by the corset-pivot claims) complete the
+  census. Adopted row of record; census core re-verified in-tree.
+  Map: T.
 tags: []
 sources: []
 id: L341
@@ -51,18 +52,24 @@ statement: |
   realization with finite hover mass must ride up-exits, cheap
   down-bounces with gap < G_eps(j) = O(log j), or corridor
   excursions (gap > Theta_eps(j), excess < 2, top O(log j) levels)
-  -- a reading CONDITIONAL on the source program's div1_8(i)-(ii)
-  recorded imports, exactly as flagged there. Errata riders of
-  record: capacity crossing ~0.6642 j (entropy 1.50563); the
-  corridor band is "not closable by counting" at measured +
-  arithmetic strength, not proved strength. [map: T; odd points in
-  Syracuse form; blocks and runs per L329's setting]
+  -- a reading carried by the in-tree corset-pivot claims L533 and
+  L534 at their tier-0 standing; the reading's finite-hover-mass
+  antecedent is unconditionally satisfied, the hover channel of
+  every distinct-values orbit carrying mass at most 787/98 < 9 by
+  L343(a)-(b). Errata riders of record: capacity crossing ~0.6642 j
+  (entropy 1.50563); the corridor band is "not closable by
+  counting" at measured + arithmetic strength, not proved strength.
+  [map: T; odd points in Syracuse form; blocks and runs per L329's
+  setting]
 status: proved
 tier: 0
 depends_on:
   - L329
+  - L343
+  - L533
+  - L534
 created: 2026-07-24T11:55:00Z
-updated: 2026-07-24T12:18:18Z
+updated: 2026-07-26T08:12:12Z
 ---
 
 # g2_divergence/div/L341_spray_window_census
@@ -116,9 +123,15 @@ computed them (down-exit from B_j, first return, orbit-free cap
 via distinct exits). Its errata riders (capacity crossing
 ~0.6642 j, corridor counting-closure downgrade) are folded into
 the statement rather than appended, per this corpus's
-timeless-prose law. The divergence-forcing reading of (viii) remains
-CONDITIONAL on recorded imports of the source program that are not
-filed in this corpus; nothing here upgrades that conditionality.
+timeless-prose law. The divergence-forcing reading of (viii) rests on
+[[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]] and
+[[g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], claims of
+this corpus at tier 0; its finite-hover-mass antecedent is unconditionally
+satisfied on distinct-values orbits by
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). What the
+tree cannot warrant is unchanged: L533/L534 stand at tier 0 (provisional
+standing propagates), and this claim's own analytic clauses (v)-(vii) remain
+at source-recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
 orbit-free census at j = 10 and 12 (`--full` adds j = 14): for
@@ -138,18 +151,21 @@ argument sketched above and re-verified exhaustively in-tree at
 small j; analytic clauses (v)-(viii) adopted from the source row
 of record, which carries two independent fresh-context adversarial
 verifications THERE -- standing this tree records but cannot
-warrant. Recorded by the filing author (tier 0); the conditional
-reading of (viii) is flagged in the statement and is not a claim
-of this corpus beyond its stated conditionality.
+warrant. Recorded by the filing author (tier 0); the reading of
+(viii) is expressed through the in-tree claims L533/L534 and
+carries no warrant beyond their tier-0 standing and this claim's
+own source-recorded clauses (v)-(vii).
 
 ## Roadmap
 
 - [ ] Tier 0 only: the source's two adversarial verifications are
   recorded but cannot be warranted by this tree -- an in-tree
   independent verification is open.
-- [ ] Clauses (v)-(viii) are not re-derived in-tree, and (viii)'s
-  conditional reading rests on the source program's div1_8(i)-(ii)
-  imports, which are not filed in this corpus.
+- [ ] Clauses (v)-(viii) are not re-derived in-tree; an independent
+  in-tree audit of the analytic clauses is open.
+- [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534
+  (tier 0), and the finite-hover-mass antecedent is discharged by
+  L343(a)-(b); what remains open above is standing, not location.
 
 **Next:**
 1. Charge the in-tree independent verification: the census core is consumed by
@@ -158,5 +174,3 @@ of this corpus beyond its stated conditionality.
    door, so the claim is load-bearing and the tier floor applies.
 2. Re-derive the analytic clauses in-tree, starting with Corollary
    T3a -- the mid-band closure the spray frontier builds on.
-3. File the div1_8(i)-(ii) imports as claims of this corpus to
-   discharge (or precisely bound) the conditionality of (viii).

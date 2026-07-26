@@ -1,6 +1,9 @@
 ---
 name: wall/wallb/d2_d3/L246_chain_ledger
 desc: |
+  REFUTED AS STATED — the full frozen law imports L301's tier-0
+  alpha-forcing and L247's tier-0 unbounded-chain conclusion; L301
+  also fell earlier in the same verification batch.
   L246 (the chain ledger law): horizon windows compose, so
   delta-validity telescopes along hop chains; with alpha = 0
   (forced at the horizon, L301) the drop over any length-r chain
@@ -62,7 +65,7 @@ statement: |
   general boundary classes work too, at the cost of the two
   boundary-read terms in the law. This is what L247 exhibits and
   constructs.
-status: proved
+status: refuted
 tier: 0
 depends_on: [L301]
 created: 2026-07-24T02:35:00Z
@@ -157,55 +160,34 @@ Archimedean atom, and what is left telescopes to death under certificate
 composition — the walling mechanism is composition itself, three lines
 of algebra, beta-free on the shallow boundary]].
 
-**Standing.** Proved; the machine leg re-derives the hop/read core
-fresh and asserts the telescoping identity and the shallow
-cancellation exactly on rebuilt chains across beta samples and gamma
-tables (see the evidence page). The claim survived two independent
-verification passes charged to refute it: a full-contract
-adversarial review whose own hop implementation forward-replayed
-every committed chain (which also confirmed the map-convention
-sensitivity of the data: under the charter map C the committed
-chains provably fail — a reading hazard worth carrying), verifying
-the X4 trick on independent seeds; and a fresh-code confirmation
-pass of 301 checks that established beta-independence
-with random rational betas beyond the four fixed samples. Its
-unconditional corollary clauses were cleared when L301's promotion
-landed the alpha = 0 forcing at verified grade. A dated defect note:
-the prior evidence generation emitted kill display strings with the
-budget sign flipped (gamma_end - gamma_start where the law's budget
-is gamma_start - gamma_end); every committed instance happened to be
-true and the claim text was always correct, but the display was
-sign-fragile — the evidence here emits the budget in the law's
-orientation (flagged and repaired in this rebuild). The
-statement here is rebuilt from the audited page surface,
-cross-checked against both verifier restatements. Mathematical
-order: L301 is family arithmetic, this law is telescoping algebra —
-the dependence is a hypothesis import (alpha = 0), not circular.
+**Standing.** **REFUTED AS STATED.** The statement's law says `alpha = 0`
+is forced by L301, and corollary (i)'s full-strength unbounded conclusion
+consumes L247.  Both were tier 0 at verdict filing; L301 was also refuted
+earlier in the docket.  Rule 1 applies before the stale rule because the
+dependency failure is itself an auditable substantive proof gap.
+
+This is a proof-standing refutation: it is not a counterexample to the
+proposition.  The telescope, boundary-read inequality, and beta-free
+shallow form survived as conditional/self-contained fragments.  The full
+frozen row nevertheless cannot retain `proved` standing because
+whole-statement fidelity includes its consequence sentences and load-bearing
+imported steps.  No repaired theorem is filed under this id; any replacement
+must mint a new claim.
+
+**Archive reading notes.** The committed chain data is map-convention
+sensitive: under the charter map C the committed chains provably fail — a
+reading hazard worth carrying. A prior evidence generation emitted kill
+display strings with the budget sign flipped (gamma_end - gamma_start where
+the law's budget is gamma_start - gamma_end); every committed instance was
+true and the claim text correct, but the display was sign-fragile — the
+evidence here emits the budget in the law's orientation.
 
 ## Roadmap
 
-- [x] Proved: horizon windows compose, validity telescopes, and with
-  alpha = 0 (forced, L301) the length-r drop budget is boundary
-  reads + osc(gamma); the both-ends-shallow form is beta-free.
-- [x] Hop-funneling corollary delivered, with the kill contrapositive
-  that L247 executes; the committed exhibits (r up to 16) carry the
-  refutation delta > (B0 + osc(gamma))/16 unconditionally.
-- [x] Evidence leg green (exact telescoping and shallow cancellation
-  on rebuilt chains; forward starts to 20011 bits); the old
-  sign-fragile display is repaired — the budget is emitted in the
-  law's orientation.
-- [x] Adversarially hardened: forward-replay and a 301-check
-  fresh-code beta-independence confirmation are survived attack
-  surfaces; no prior scrutiny transfers as tier.
-- [ ] Tier re-grade: filed tier 0; L247's kill direction consumes the
-  contrapositive.
-
-**Next:**
-
-1. Area verification ceremony — the ledger is the mechanism L247
-   executes, so the load-bearing trigger is met; the two frozen
-   reports (including the map-convention hazard: the committed
-   chains provably fail under charter map C) script the attack.
-2. Strengthening corollary (i) beyond the committed r <= 16 exhibits
-   routes through L247's unbounded-length construction (its fence
-   F-a applies) — record any such push there, not here.
+- [x] Contract-complete verification outcome booked: refuted as stated at
+  frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of
+  `stress.root.wallb_verify2`.
+- [x] The exact unproved load-bearing premises and consuming sites are
+  recorded above; the bar was not rewritten.
+- [x] No repair is carried under this immutable claim id.  A full replacement
+  theorem, if established, must receive a new id and its own evidence.

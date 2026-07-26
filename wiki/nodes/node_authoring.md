@@ -51,9 +51,12 @@ fresh per campaign, never stored here as frozen text:
   (anatomy, the standing orders, the node's role charter,
   [[nodes/node_types|node_types]]), and the tier language.
 - **Propagation.** The block is copied verbatim into every child NODE.md — never
-  paraphrased, never edited per child. The spawner greps the child's NODE.md for
-  the block's sentinel heading before `node start` and repairs the seed if it is
-  absent.
+  paraphrased, never edited per child. Copy means copy: byte-for-byte from the
+  parent's own block, never re-typed and never compressed however faithful the
+  paraphrase feels — a block reproduced from memory is a defective seed. The
+  spawner greps the child's NODE.md for the block's sentinel heading, the
+  masthead letter's first line, and the Kafka clause's opening line before
+  `node start`, and repairs the seed if any of the three is absent.
 - **The sponsor's masthead message opens every child's Mission section**,
   verbatim.
 - **The block points; the pages stay current.** Children re-read the charter
@@ -209,9 +212,10 @@ routes. Belief fuels the search; it never inflates a tier.
 - **Locality**: when the repo has a remote, every top-level spawn carries
   `--local` unless the sponsor has explicitly ordered pushing.
 - **Sizing**: seeds are typed, never tailored — a crew leaf drops only
-  `07-MANAGE.md`, stewards deploy all five template files — with tight caps and
-  `--no-sync` on single-mission leaves. Managers keep an integration iteration
-  in reserve before every spawn wave.
+  `07-MANAGE.md`, stewards deploy all five template files — with tight caps on
+  single-mission leaves (every node of every type spawns `--no-sync`, per
+  [[nodes/node_types|node_types]]). Managers keep an integration iteration in
+  reserve before every spawn wave.
 - **Gates before merge**: `wiki update` + `wiki lint` clean on every wiki root;
   every touched evidence leg green; generated views regenerate to an empty diff;
   the reference linter clean; (lean work) build + audit green with a fresh
@@ -224,9 +228,9 @@ routes. Belief fuels the search; it never inflates a tier.
 - **Outbox discipline**: silence across iteration boundaries reads as stuck and
   gets a node redirected or killed — quiet DURING an iteration is the design:
   the detached attack seats run long and post nothing mid-flight. Post whenever
-  anything material changes, cost and status as one line;
-  every node posts a one-line outbox update at COMMIT so it never looks dead
-  (sync mode is retired; the SYNC seat is the thread's radio surface, per
+  anything material changes, cost and status as one line; every node posts a
+  one-line outbox update at COMMIT so it never looks dead (sync mode is retired;
+  the SYNC seat is the thread's radio surface, per
   [[nodes/node_types|node_types]]).
 - **Honest closers**: a closing manager ships (a) calibrated odds, (b) a
   pre-registered priority order for contingent funding, and (c) conditional
@@ -298,15 +302,15 @@ The machinery reports success generously; these habits are what catch it.
   silently believed, never duplicate-filed.
 - **Every child init carries a `--step-timeout` sized to its role** — a wedged
   invocation otherwise stalls its loop while the subtree spends unmanaged. The
-  timeout is hang defense, never a pace-setter: attack-seat timeouts (the
-  crew's detached ATTACK, CONVERGE, and RESOLVE; the scout's detached
-  EXPERIMENT) are never under 30 minutes — long uninterrupted attack turns are
-  where breakthroughs happen — and the better a child's demonstrated discretion
-  at choosing long vs short work, the longer the parent sets its max, up to
-  about 2 hours. Only truly terrible discretion (a child that just times out
-  every step — a retune event that should essentially never happen) is grounds
-  for tightening toward the 30-minute floor. Non-attack seats and stewards are
-  sized on their own terms.
+  timeout is hang defense, never a pace-setter: attack-seat timeouts (the crew's
+  detached ATTACK, CONVERGE, and RESOLVE; the scout's detached EXPERIMENT) are
+  never under 30 minutes — long uninterrupted attack turns are where
+  breakthroughs happen — and the better a child's demonstrated discretion at
+  choosing long vs short work, the longer the parent sets its max, up to about 2
+  hours. Only truly terrible discretion (a child that just times out every step
+  — a retune event that should essentially never happen) is grounds for
+  tightening toward the 30-minute floor. Non-attack seats and stewards are sized
+  on their own terms.
 - **Never write "green" you did not just run.**
 - **Test the world as it is** — docs describe the world as it was; never write
   BLOCKER on inference alone.
@@ -351,7 +355,8 @@ One page per recurring role, each ending in a completion-requirements shape an
 operator can lift into a NODE.md: [[nodes/area_manager|area_manager]] (corpus
 rewriting at area scale — cluster shape, verifier pooling, losslessness); the
 solve-campaign roles with their step canons — [[nodes/crew/_index|crew]] and
-[[nodes/scout/_index|scout]] — and the [[nodes/verify|verifier charter]].
+[[nodes/scout/_index|scout]] — the [[nodes/steward/_index|steward]] template
+with its four profile-fixed slots, and the [[nodes/verify|verifier charter]].
 [[nodes/node_types|node_types]] carries the commissioning taxonomy. A charter
 for a new role is authored the same way: method + friction + completion shape,
 calibrated by a landed exemplar before it generalizes.

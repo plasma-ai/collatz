@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:05Z
-updated: 2026-07-24T02:20:05Z
+updated: 2026-07-26T15:41:46Z
 ---
 
 # wall/wallb/d2_d3/L301_horizon_non_closure/evidence
@@ -19,6 +19,15 @@ updated: 2026-07-24T02:20:05Z
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|..]]
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/main.py|main.py]]: ...
+
+[[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/verify/_index|verify/]]:
+Candidate independent verification code: horizon-family/depth-budget
+reproduction and statement-wording regression. Deterministic,
+exact arithmetic, exit 0 = all named checks pass. The source report was
+graded void on a reporting-ceremony omission, so this code carries no tier
+or refutation warrant unless a contract-complete pass later adopts it.
+Distinct wallb_verify2 keeper legs are now adopted below;
+adoption is custody only and asserts neither tier nor refutation.
 
 ***
 

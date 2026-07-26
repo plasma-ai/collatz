@@ -1,6 +1,9 @@
 ---
 name: wall/wallb/d4_d5/L249_affine_collapse
 desc: |
+  REFUTED AS STATED — the frozen BAR-verdict proof consumes the
+  tier-0 L204 exclusion ledger for word inventories and committed
+  eating costs; the independent affine leg does not replace it.
   L249 (general affine collapse, bar-fail; the terminal row that
   closed door 4): every residue label n_i mod m along a Syracuse
   orbit is a word-affine function of the initial label, so every
@@ -8,7 +11,7 @@ desc: |
   (word data) -- family- and modulus-uniform. The initial label
   cannot eat (exact 1/m CRT shares) and carries no sign (six
   identical censuses; twin = fixed relabeling r -> -r): shapes s4
-  and s4b are dead. Proved; map: Syracuse over shortcut T_{q,c}.
+  and s4b are dead. Map: Syracuse over shortcut T_{q,c}.
 tags: []
 sources: []
 id: L249
@@ -101,7 +104,7 @@ statement: |
   relabeling with c-independent censuses carry no consumable sign
   content -- the measure-side mirror of the relabeling-covariance
   no-go (L53).
-status: proved
+status: refuted
 tier: 0
 depends_on:
   - L204
@@ -209,42 +212,26 @@ non-eating initial label — the terminal row that killed the last two
 registered shapes, with the knife-edge disclosed: MENTIONING c is not
 READING c]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); a dead-end record:
-the door's terminal row. The two-leg verdict pair (family leg +
-sigma leg, both kill-only) is the door's standing verdict
-discipline, applied here as statement structure. Provenance: the
-row survived two independent adversarial audits (a door-program
-verification, full contract, refutation failed on the
-text as repaired at review -- the review's three self-catches, the
-withdrawn s4b clause, the coverage repair with hard-asserted
-iterates, and the citation fix, are folded into the statement
-above; a re-verification, confirmed, with the affine
-identity re-derived by hand at 2^60 scale and the census rebuilt
-independently at a different window). No verifier dispute
-was ever raised against this row. The row has no
-open doors: its honest faces are the statement-side fences (finite
-horizon; no along-orbit label law), which no reopening can relax
-without a new tail argument that would itself be a new claim.
+**Standing.** **REFUTED AS STATED.** The consuming site is the frozen
+proof's BAR-entailment passage (`_proof.md`, the word-eating ledger
+around lines 104–119): its claim that every committed ledger cost is
+priced exactly by L204 is load-bearing for the filed terminal verdict.
+L204 stood at tier 0 at verdict filing.
+
+This is a proof-standing refutation: it is not a counterexample to the
+proposition.  The general affine identity, label transport, backward word
+solve, regular-cell census, and twin relabeling survived as proper fragments.
+The full frozen row nevertheless cannot retain `proved` standing because
+whole-statement fidelity includes its consequence sentences and load-bearing
+imported steps.  No repaired theorem is filed under this id; any replacement
+must mint a new claim.
 
 ## Roadmap
 
-Door 4's terminal row -- no open doors; the statement-side fences
-admit no relaxation without a new tail argument, which would be a
-new claim. One grading item remains open below.
-
-- [x] Proved: the general affine collapse, family- and
-  modulus-uniform; shapes s4 and s4b are bar-dead, closing the
-  door's program.
-- [x] Evidence leg green: the collapse identity at ~2^180 across all
-  six (q, c) and five moduli, exact 1/m CRT shares, the six-way
-  census identity under one sha256.
-- [x] Adversarially hardened: every review repair ever demanded is
-  folded into the statement as it stands; no prior scrutiny
-  transfers as tier.
-- [ ] Tier re-grade: filed tier 0; the area verification ceremony
-  grades it alongside the door-4 rows it benches against (L204).
-
-**Next:**
-
-1. The tier re-grade through the area verification ceremony, benched
-   beside L204 (the open box above).
+- [x] Contract-complete verification outcome booked: refuted as stated at
+  frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of
+  `stress.root.wallb_verify2`.
+- [x] The exact unproved load-bearing premises and consuming sites are
+  recorded above; the bar was not rewritten.
+- [x] No repair is carried under this immutable claim id.  A full replacement
+  theorem, if established, must receive a new id and its own evidence.

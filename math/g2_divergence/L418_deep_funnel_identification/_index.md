@@ -43,30 +43,41 @@ statement: |
   (CONSEQUENCE): one windowed coset-minimum increment advances
   the deep-horn program, the kernel-pointwise program, and this
   funnel simultaneously -- L419's missing bound is the gate; do
-  not fund the same lane twice. (RIDER): the f = 1 identity weld
-  ((K)-pointwise = coset-segment minima AS IDENTITY on the f = 1
-  stratum) rides a source row refuted as worded and
-  repair-supported (registry id L403); until its certified
-  re-mint lands, the weld is citable only as residual NAMING, not
-  identity. A target-map identification, not progress on the
-  target.
+  not fund the same lane twice. (RIDER): registry id L403's
+  certified repaired wording is filed as
+  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].
+  Its F1 leg identifies the kernel-pointwise object on f=1 with
+  the corresponding coset-segment minimum at the power-of-three
+  conductor 3^{2k_1}.  It supplies no lower bound for that
+  minimum and no weld to an S-unit coset family: for
+  \(k_1\ge1\), \(3^{2k_1}\) is never of the form
+  \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
+  \(\langle2\rangle\).  The funnel weld to L419 therefore remains citable
+  only as residual NAMING under L548, not as an identity with L419's
+  S-unit-conductor family.  Discharge requires a
+  conductor-transport step from \(3^{2k_1}\) or an index-3 descent
+  from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
+  own claim — neither exists in this corpus.  A target-map identification,
+  not progress on the target.
 status: proved
 tier: 0
 depends_on:
   - L419
+  - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:10:00Z
+updated: 2026-07-26T12:16:19Z
 ---
 
 # g2_divergence/L418_deep_funnel_identification
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]: The
-funnel's one owed item as a door: the identity weld -- the
-(K)-pointwise = coset-minima identification on the f = 1 stratum rides a
-refuted-as-worded source row and is citable only as naming until the certified
-re-mint lands.
+[[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]:
+The funnel's one owed item as a door: the identity weld.  The F1
+identity in [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+stops at conductor 3^{2k_1}; the funnel weld to L419 remains
+citable only as residual NAMING until a conductor-transport or
+index-3 descent claim is filed.
 
 ***
 
@@ -91,13 +102,18 @@ witnessed as one object from three directions]].
 **Standing (a composition, recorded honestly).** Recorded by its author; tier 0.
 The identification composes source-registry rows (id L402 filed as
 [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]; ids L399/L400/L404
-at their recorded tier, with the id-L403 rider flagged, not refiled in this
-corpus), so the warrant lives OUTSIDE the tree; the funnel statement itself has
+at their recorded tier; registry id L403's certified repair is filed as
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at its
+narrowed tier-0 scope), so the main funnel composition's warrant still lives
+OUTSIDE the tree; the funnel statement itself has
 had no independent adversarial pass, and the identified object IS the open
 problem: nothing lower-bounds any windowed coset minimum (that is
 [[g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s missing clause, not
 this claim's). The one owed item of this claim's own is the door:
-[[g2_divergence/L418_deep_funnel_identification/doors/identity_weld/_index|identity_weld]].
+[[g2_divergence/L418_deep_funnel_identification/doors/identity_weld/_index|identity_weld]];
+under [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], the
+funnel weld to L419 remains residual NAMING until one of the two bridge claims
+is filed.
 
 **How to verify.** The claim's warrant is compositional over its
 named inputs, and every quantitative display on this page (the
@@ -112,14 +128,22 @@ independence earning "funnel" is mechanism-level, checkable by
 reading; (2) the identification asserts naming, never a bound —
 confirm no clause lower-bounds a coset minimum (that is
 [[g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s
-missing clause); (3) the RIDER gates the f = 1 identity weld on
-registry id L403's re-mint, and the identity_weld door carries
-exactly that; (4) the CONSEQUENCE clause follows from the
+missing clause); (3) the RIDER records that
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+proves the f = 1 identity only at conductor \(3^{2k_1}\), while its
+N3 arithmetic leaves the funnel weld to L419 citable only as
+residual NAMING until a conductor-transport or index-3 descent
+claim is filed; the identity_weld door carries exactly that
+obstruction and those two ways in; (4) the CONSEQUENCE clause follows from the
 identification by transitivity alone.
 
 **What this claim does NOT assert.** No progress on the target:
 the funnel re-points lanes, it does not bound anything. The f = 1
-weld is naming, not identity, until the rider clears. Nothing
+identity in
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+does NOT assert a funnel weld to L419: it supplies no lower bound
+and no S-unit-conductor transport, so that weld remains residual
+NAMING. Nothing
 here touches the SAT branch or kill(DIV).
 
 ## Roadmap
@@ -131,8 +155,10 @@ here touches the SAT branch or kill(DIV).
   independent adversarial pass.
 - [ ]
   [[g2_divergence/L418_deep_funnel_identification/doors/identity_weld/_index|identity_weld]]
-  -- the f = 1 weld is citable only as residual naming until registry id L403's
-  certified re-mint lands.
+  -- registry id L403's repaired wording is
+  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], but
+  the funnel weld to L419 remains citable only as residual NAMING until a
+  conductor-transport or index-3 descent claim is filed.
 
 **Next:**
 
@@ -140,6 +166,8 @@ here touches the SAT branch or kill(DIV).
    missing clause -- the identified object itself; by the
    CONSEQUENCE clause one increment there pays the deep-horn,
    kernel-pointwise, and funnel programs simultaneously.
-2. identity_weld -- re-earn the refuted-as-worded source row in
-   its certified repaired wording, upgrading the kernel-pointwise
-   leg from naming to identity.
+2. identity_weld -- bridge
+   [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s
+   own-conductor F1 identity to L419 by a conductor-transport claim
+   or an index-3 descent claim; until one is filed, the funnel weld
+   remains residual NAMING.

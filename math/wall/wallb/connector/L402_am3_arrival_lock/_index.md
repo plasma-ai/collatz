@@ -3,12 +3,13 @@ name: wall/wallb/connector/L402_am3_arrival_lock
 desc: |
   L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
   arrival mantissa is word-determined mod 3^o(s), and past the
-  threshold s* <= 1.7095 log2 y_0 it EQUALS the canonical
-  representative in [1, 3^o(s)) -- the infinite tail of any
-  hypothetical deep-horn orbit is 100% canonical, and the v3 wall
-  is typed as x2-x3 coset equidistribution. Adopted row of record;
-  the word-determination congruence re-verified exhaustively
-  in-tree. Map: T, plus lane, per L336's setting.
+  threshold s* <= (1/(L3 - 1)) log2 y_0 (1.7095 is only its
+  four-decimal floor) it EQUALS the canonical representative in
+  [1, 3^o(s)). Any hypothetical deep-horn orbit has a 100%
+  canonical tail, typing the v3 wall as x2-x3 coset
+  equidistribution. Adopted row of record; the word-determination
+  congruence re-verified exhaustively in-tree. Map: T, plus lane,
+  per L336's setting.
 tags: []
 sources: []
 id: L402
@@ -22,15 +23,18 @@ statement: |
   C_W(s), a function of W alone, with
   m_s == 2^{-(s + v_s)} C_W(s) (mod 3^{o(s)}) for EVERY odd start
   x_0 realizing W -- equivalently, 2^{s + v_s} m_s mod 3^{o(s)} is
-  constant on the word class. (ii) CANONICALIZATION: past the
-  explicit threshold s* <= 1.7095 log2 y_0 (1.7095 = 1/(L3 - 1)),
-  the arrival mantissa EQUALS the canonical representative of its
-  class in [1, 3^{o(s)}), deep arrivals canonicalizing first; hence
-  the infinite tail of any hypothetical deep-horn orbit is 100%
-  canonical, and riders of supercritical words depart exactly at
-  the canonical boundary (why finite censuses are structurally
-  blind to them). (iii) GRQ-3: the germ quantum widens from the
-  single mantissa m' = m to the whole <3>-ray (verified exactly
+  constant on the word class. (ii) CANONICALIZATION: writing
+  L3 = log2 3, past the explicit threshold
+  s* <= (1/(L3 - 1)) log2 y_0, the arrival mantissa EQUALS the
+  canonical representative of its class in [1, 3^{o(s)}), deep
+  arrivals canonicalizing first. The coefficient obeys the strict
+  bracket 1.7095 < 1/(L3 - 1) < 1.7096, so 1.7095 is its
+  four-decimal floor, not an equality. Hence the infinite tail of
+  any hypothetical deep-horn orbit is 100% canonical, and riders of
+  supercritical words depart exactly at the canonical boundary (why
+  finite censuses are structurally blind to them). (iii) GRQ-3: the
+  germ quantum widens from the single mantissa m' = m to the whole
+  <3>-ray (verified exactly
   over the source estate's 518,451 windows). (iv) TYPING: the
   deep-horn v3 residual is thereby typed as x2-x3 COSET
   EQUIDISTRIBUTION -- not an effective-irrationality-measure
@@ -41,7 +45,7 @@ tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-07-24T12:18:18Z
+updated: 2026-07-26T14:43:57Z
 ---
 
 # wall/wallb/connector/L402_am3_arrival_lock
@@ -77,10 +81,25 @@ which carries an independent fresh-context adversarial
 verification THERE (its Tier 1) -- standing this tree records but
 cannot warrant. Clause (iii)'s 518,451-window verification is a
 source-estate computation, recorded as provenance and not re-run
-here. The threshold constant 1.7095 = 1/(L3 - 1) is the same
-constant as the source program's AM-9 complexity-floor slope; the
-coincidence is structural (both are the supercritical word-supply
-rate) and is recorded on the v3 door's frontier paragraph.
+here. The exact threshold coefficient is 1/(L3 - 1), with
+L3 = log2 3.
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546(a)]]
+certifies the strict bracket 1.7095 < 1/(L3 - 1) < 1.7096, and
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544(c)]]
+records the same reading for the source's AM-9 slope; the bracket is
+unconditional integer arithmetic, so nothing here spends a certified
+margin under L544(e)'s standing rider. The source's decimal label is
+therefore the coefficient's four-decimal floor, not an equality.
+Because clause (ii) places that label in the upper bound
+s* <= c log2 y_0, replacing c by its downward rounding is the unsafe
+direction: it would claim canonicalization on a strictly larger
+region. Whether clause (ii) holds at the exact coefficient, or at any
+particular rounding, depends on the source-side derivation outside
+this tree. This filing corrects the label's arithmetic; it does not
+re-derive the threshold. The coefficient is the same one named for
+the source program's AM-9 complexity-floor slope; the coincidence is
+structural (both are the supercritical word-supply rate) and is
+recorded on the v3 door's frontier paragraph.
 
 **How to verify.** Clause (i) is exhaustively checkable:
 `evidence/main.py` walks every odd start x_0 < 60000 for s = 12

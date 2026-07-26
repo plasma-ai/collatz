@@ -1,6 +1,9 @@
 ---
 name: wall/wallb/d2_d3/L301_horizon_non_closure
 desc: |
+  REFUTED AS STATED — the frozen part-(iii) proof and consequence
+  consume tier-0 rows L199, L198, and L247; the independently
+  reproduced family arithmetic does not discharge those imports.
   L301 (the horizon non-closure): at the horizon schedule
   k(x) = floor(log2 x) the four class-realizable recession
   families force alpha = 0 (the growth pays the climb gain by
@@ -76,7 +79,7 @@ statement: |
   both-ends-shallow hop chains (the chain-ledger kill, L247).
   Both facts hold in sequence — this claim records the
   non-closure statement, not a live family.
-status: proved
+status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
@@ -172,67 +175,32 @@ family closes it — at the price of the whole Archimedean atom, and the
 non-closure half stays true about the kill's cone even after the class
 died by a different wall]].
 
-**Standing.** Proved as stated (see [_proof.md](_proof.md)); the
-evidence re-derives every family fact, ladder read, cone constraint,
-depth-budget bijection instance, and census count in exact integer
-arithmetic, green in quick and full modes. Dependencies are recorded
-from actual consumption: the exact-evaluator cross-check discharging
-the mechanical gate is L195's, the depth-budget law in part (iii) is
-L199's, the coupled per-K sweep survival is L198's, and the kill under
-escape is L167 — all cited in prose since those rows live outside this
-lane's rebuilt tree or in sibling clusters; an earlier record of this
-claim listed its dependencies forward, at the chain rows L246-L248
-that CONSUME it, an inverted orientation not reproduced here. There is
-no circularity in the consumption chain: this row is family
-arithmetic, the chain ledger
-([[wall/wallb/d2_d3/L246_chain_ledger/_index|L246]]) is telescoping
-algebra that takes
-part (ii)'s alpha = 0 forcing as a hypothesis, and the shallow-chain
-kill ([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]) adds an
-independent backward construction. Verification
-history carried as provenance (tiers do not transfer; this filing is
-the author's): the claim survived an independent fresh-context
-adversarial verification charged to refute it, dual-confirmed —
-the first verifier re-derived every family fact fresh for
-t in {4..13, 17, 33, 65}, re-proved the LTE closed forms, re-derived
-the alpha = 0 forcing under a fresh L3 enclosure, and verified cone
-nonemptiness by interior point; the second confirmation was recorded
-as an attestation only, with no separate artifact filed — demandable,
-and priced accordingly. A provenance note: the claim's original ledger
-row was minted only by a later accounting audit, well after its
-content had stabilized — the content itself stood unchanged throughout
-and the late mint has no bearing on it.
+**Standing.** **REFUTED AS STATED.** The frozen part-(iii) consuming
+passage imports L199's depth-budget law and L198's coupled per-K survival,
+and its consequence sentence imports L247's no-valid-member kill.
+All three stood at tier 0 at verdict filing, so they are unproved
+load-bearing premises under the pre-committed grading instrument.
+
+This is a proof-standing refutation: it is not a counterexample to
+the proposition.  Parts (i) and (ii)—the exact family responses,
+slope forcing `alpha = 0`, and nonempty conditional cone—survived
+the independent attacks as proper fragments.  The full frozen row
+nevertheless cannot retain `proved` standing because whole-statement
+fidelity includes its consequence sentences and load-bearing imported
+steps.  No repaired theorem is filed under this id; any replacement
+must mint a new claim.
+
+**Archive reading notes.** An earlier record of this claim listed its
+dependencies forward, at the chain rows L246-L248 that CONSUME it — an
+inverted orientation not reproduced here. The prior verification history's
+second confirmation was recorded as an attestation only, with no separate
+artifact filed — demandable, and priced accordingly.
 
 ## Roadmap
 
-- [x] Proved: exact family responses at the horizon, alpha = 0
-  forced by pure slope rows, and the conditional
-  necessary-conditions cone nonempty by interior point.
-- [x] Non-closure verdict delivered: the fixed-template LP closure
-  cannot be reproduced through class-realizable families at c = 1
-  (depth-budget law); scope clause normative — a feasibility
-  statement about the kill's cone, not a validity statement.
-- [x] Evidence leg green: family grids past 2^190, LTE ladder reads,
-  the interior point and B1-domination, depth-budget bijection
-  instances, exhaustive deep-ender censuses at bitlen 16/18/20.
-- [x] The conditional-cone wording repaired (the two beta bounds are
-  necessary only given B1 = 0); nonemptiness holds a fortiori under
-  either wording.
-- [ ]
-  [[wall/wallb/d2_d3/L301_horizon_non_closure/doors/sporadic_deep_enders/_index|sporadic_deep_enders]]
-  — do deep-ending horizon windows exist at unbounded scale? The one genuine
-  existence question the claim leaves standing.
-- [ ] Tier re-grade: filed tier 0; the alpha = 0 forcing is a
-  hypothesis import for L246, L247, and L248. Prior scrutiny is
-  hardening only — its second confirmation was attestation-only —
-  so the re-grade prices a full fresh pass.
-
-**Next:**
-
-1. Area verification ceremony for the chain cluster, this row first
-   — everything downstream imports part (ii)'s forcing; demand the
-   missing second-confirmation artifact as part of the pass.
-2. Push the sporadic-deep-ender front on its constructive terms
-   (e.g. backward-tree counting in the Krasikov-Lagarias style for
-   unbounded-scale existence); its shallow twin is the chain family
-   that would close L248's correction corridor.
+- [x] Contract-complete verification outcome booked: refuted as stated at
+  frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of `stress.root.wallb_verify2`.
+- [x] The exact unproved load-bearing premises and consuming sites are
+  recorded above; the bar was not rewritten.
+- [x] No repair is carried under this immutable claim id.  A full replacement
+  theorem, if established, must receive a new id and its own evidence.

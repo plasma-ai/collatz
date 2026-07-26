@@ -59,9 +59,9 @@ statement: |
   plus L330's run-mass identity -- no new residual; tameness-
   consuming routes are vacuous on the kill(FD) cell. Dependency
   cone, explicit: L330 + L343 + L341 (filed;
-  [[g2_divergence/div/L341_spray_window_census/_index|L341]]) and the
-  registry L357 weld (recorded standing, not refiled in this
-  corpus) --
+  [[g2_divergence/div/L341_spray_window_census/_index|L341]]) and
+  [[g2_divergence/div/L535_chain_pin_weld/_index|L535]], which
+  relocates the registry L357 weld at tier 0 --
   if the weld falls, the reduction (d) falls; (a)-(c) stand
   regardless.
 status: proved
@@ -134,7 +134,8 @@ single-residual reduction of
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], and the
 filed census backbone
 [[g2_divergence/div/L341_spray_window_census/_index|L341]] -- its
-unfiled inputs named, and nothing here
+filed weld input
+[[g2_divergence/div/L535_chain_pin_weld/_index|L535]] named, and nothing here
 re-deriving the band decomposition. `evidence/main.py` verifies the
 never-tame greedy word's integer realizability by nested residue
 classes on genuine orbits (the machine-verified core of (c)), the
@@ -150,9 +151,11 @@ the direction question answered]].
 **Current standing.** Recorded by its author in this corpus; tier 0
 until an independent fresh-context adversarial verification
 re-earns the scrutiny grade. Clause (d)'s standing is
-conditional and stated so: its cone includes the corridor weld and
-window-count rows ([[g2_divergence/div/L341_spray_window_census/_index|L341]],
-filed; registry id L357 -- plain text, not yet refiled here); the
+conditional and stated so: its cone includes the filed tier-0 corridor weld
+and window-count rows
+([[g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
+[[g2_divergence/div/L341_spray_window_census/_index|L341]]); if L535 falls,
+clause (d) falls. The
 factorization, emptiness, and fence stand on
 filed claims alone. Two reading caveats are part of the claim's
 citable form and are folded into (c)'s wording: the Z_2 fence is
@@ -176,10 +179,10 @@ door.
 
 ## Roadmap
 
-- [ ] Clause (d) rides the L357 weld's recorded standing: the weld
-  is not refiled in this corpus
-  ([[g2_divergence/div/L341_spray_window_census/_index|L341]] is filed) -- if
-  the weld falls, (d) falls; (a)-(c) stand regardless.
+- [x] Registry row L357's corridor weld is relocated at tier 0 as
+  [[g2_divergence/div/L535_chain_pin_weld/_index|L535]]; clause (d)'s
+  conditional cone is wholly named in-tree. If L535 falls, (d) falls;
+  (a)--(c) stand regardless.
 - [ ]
   [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
@@ -192,9 +195,7 @@ door.
 1. two_band_residual -- the same bands L416 finances for kill(S);
    one closure pays both cells of the floor, screened first
    against the Proposition-U law.
-2. Refile the L357 weld so the (d) cone stands entirely on in-tree
-   claims ([[g2_divergence/div/L341_spray_window_census/_index|L341]] is
-   already filed) rather than recorded standing.
+2. Adversarial verification of L535 and clause (d)'s composition.
 3. Adversarial verification of (a)-(c) -- the factorization is the
    face's bookkeeping theorem and L416 already composes against
    it.

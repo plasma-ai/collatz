@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L526.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-26T09:40:56Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles
@@ -27,6 +27,11 @@ front's ranked ways in: the corner window's priced purchases (the named residue
 and the floor buy), genuinely new arithmetic past the proved barriers
 (Delta-consuming instruments, the next S-unit word stratum), and the unhandled
 wild primes.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|leads/]]: Leads of L526:
+the signed Schreier geometry observation -- Kohl's three-involution group with
+the exact orbit/component correspondence, its five-orbit signed calibration, and
+the reduction of descent and ball statistics to T-dynamical data.
 
 ***
 

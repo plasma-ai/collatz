@@ -138,7 +138,10 @@ never ride implicitly:
 plan or the exit code. For each child spawned this iteration:
 
 1. `steps/` holds exactly the intended profile, and EVERY step file carries
-   explicit `agent:` and `model:` frontmatter -- open the files and look.
+   explicit `agent:` and `model:` frontmatter -- open the files and look. On
+   crew children the attack-chain triple reads exactly `codex`/`gpt-5.6-sol`
+   (ATTACK), `claude`/`claude-opus-5` (CONVERGE), `claude`/`claude-fable-5`
+   (RESOLVE); any other reading is a defective seed.
 2. Codex wiring, on codex-backed children only (any child whose steps pin
    `agent: codex` -- crew children's ATTACK, and the scout's EXPERIMENT; verify,
    kernel, and compute children have no codex surface and skip this check): the

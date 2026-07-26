@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import functools
+import os
 import pathlib
 import shutil
 import subprocess
@@ -67,6 +68,23 @@ def run_wiki(
     """Run the installed ``wiki`` CLI in ``cwd`` under ``env``, capturing output."""
     return subprocess.run(
         [wiki_binary(), *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        env=env,
+    )
+
+
+def run_git(
+    cwd: pathlib.Path,
+    *args: str,
+) -> subprocess.CompletedProcess:
+    """Run ``git`` in ``cwd``, isolated from machine-global config."""
+    env = dict(os.environ)
+    env['GIT_CONFIG_GLOBAL'] = os.devnull
+    env['GIT_CONFIG_SYSTEM'] = os.devnull
+    return subprocess.run(
+        ['git', *args],
         cwd=cwd,
         capture_output=True,
         text=True,

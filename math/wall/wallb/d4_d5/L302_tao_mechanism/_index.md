@@ -1,6 +1,8 @@
 ---
 name: wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
+  STALE VERIFICATION — the statement's terminal residue clause
+  consumes refuted-as-stated L249; this row is not itself refuted.
   L302 (Tao-2019 mechanism classification): the strongest known
   measure-relaxed decrease -- Col_min(N) <= f(N) for any
   f -> infinity, almost all N in logarithmic density -- has its
@@ -176,19 +178,25 @@ level — its drift fuel inverts at q = 5 through the shared multiplier
 port — with the source fence kept loud and the one open residue
 routed into the exceptional-set structure, not the mechanism]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); the classification is of the
-reconstruction, per the source fence. The two-leg verdict pair (family
-leg + sigma leg, both kill-only) is the door's standing verdict discipline,
-applied here as statement structure. Provenance: the claim was confirmed by two
-independent adversarial verifiers (a fresh-context verification report and an
-independent second machine route), including an abstract-level literature check
-that corroborated the reconstruction against the paper's stated theorem and
-mechanism -- the source fence survives that corroboration because a line-by-line
-audit remains un-claimed. No verifier dispute was ever raised against this row.
-The evidence here is self-contained and supersedes the audit harnesses
-mechanically.
+**Standing.** **STALE VERIFICATION — not refuted.** Its frozen statement's
+final consequence sentence says that residue-alphabet refinements collapse
+by L249, and the body uses that result to close the exceptional-set residue.
+L249 was refuted as stated, so this load-bearing prose dependency invalidates
+the whole-row verification even though the M1–M5 reconstruction fragments
+remain separately supported. The statement remains author-recorded at status
+`proved`, tier 0, but its verification chain is invalidated and the row may
+not be cited until it is independently re-verified or its dependency chain
+is re-established.  Stale does not assert that the proposition is false.
+
+**Source-fence pricing.** An abstract-level literature check corroborated
+the reconstruction against the paper's stated theorem and mechanism; the
+source fence survives that corroboration because a line-by-line audit
+remains un-claimed.
 
 ## Roadmap
+
+- [ ] Re-establish the invalidated dependency chain before any new
+  citation or verification claim.
 
 - [x] Proved: the reconstruction M1-M5 with its exact facts (the
   one-odd-class identity, the level-18 census with all six tables

@@ -53,10 +53,25 @@ statement: |
   other known instrument class closed at the source rows' recorded
   tier. A target map, NOT a kill. (DESIGN LAW): a SAT-side kill
   must consume the v_2(x+1) toll distributionally; a DEEP-side
-  kill must read the x2-x3 coset datum. (RIDER): until the source
-  program's two repair re-mints land (registry ids L401/L403), the
-  DEEP residual is quoted as the v3 object plus repair-named
-  bookkeeping, and no consumer may spend the certified margin.
+  kill must read the x2-x3 coset datum. (RIDER): registry id L401
+  remains BLOCKED in the source registry, so the DEEP residual is
+  quoted as the v3 object plus repair-named bookkeeping and no
+  consumer may spend the certified margin.  Registry id L403's
+  repaired wording stands in this corpus as
+  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
+  but only at the narrowed scope of L548's F1 leg: on f=1 it
+  identifies the kernel-pointwise object with a coset-segment
+  minimum at the power-of-three conductor 3^{2k_1}, and it
+  supplies no lower bound for that minimum and no weld to an
+  S-unit coset family.
+  For \(k_1\ge1\), \(3^{2k_1}\) is never of the form
+  \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
+  \(\langle2\rangle\).  Thus the funnel weld to L419 remains
+  citable only as residual NAMING under L548, and L401's margin
+  quarantine remains in force.  Discharge requires a
+  conductor-transport step from \(3^{2k_1}\) or an index-3 descent
+  from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
+  own claim — neither exists in this corpus.
 status: proved
 tier: 0
 depends_on:
@@ -65,8 +80,9 @@ depends_on:
   - L396
   - L418
   - L419
+  - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T16:01:52Z
+updated: 2026-07-26T12:05:00Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction
@@ -83,6 +99,17 @@ reduction's own arithmetic displays verified exactly: the pin-ceiling crossover
 deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
 integer power certificates; the quoted registry constants are named hypotheses,
 not re-derived. Exit 0 = green (~2 s).
+
+[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]: The claim's
+lead folder: durable graded observations on the carry-face reduction --
+currently the undecidability compass pricing where machine reformulations
+place the +1. Tier-0 by construction; one directory per idea.
+
+[[g2_divergence/L417_carry_four_gap_reduction/routes/_index|routes/]]: The claim's
+route folder: researched, actionable approaches to the four-gap reduction's
+residuals -- currently the rung quantifier lemma, statement work fixing what
+the coset-coherence inequality must actually quantify over. Tier-0 by construction;
+one directory per idea.
 
 ***
 
@@ -116,9 +143,16 @@ none of those rows are refiled in this corpus, so the claim's
 warrant lives OUTSIDE the tree, and the composition
 itself (the branch bookkeeping) has had no independent adversarial
 pass. Two of the composed rows were refuted as worded in the
-source program and carry repair re-mints that never landed
-(registry ids L401/L403): the RIDER clause quarantines exactly
-what rides them. The four residuals are open mathematics; the DRS
+source program. Registry id L401 remains BLOCKED there, so its
+certified margin remains quarantined and the DEEP residual stays
+v3 plus repair-named bookkeeping. Registry id L403's repaired
+wording stands as
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
+but L548's own-conductor F1 leg supplies no lower bound and the
+funnel weld to L419 remains citable only as residual NAMING: for
+\(k_1\ge1\), \(3^{2k_1}\) is never of the form
+\(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
+\(\langle2\rangle\). The four residuals are open mathematics; the DRS
 stratum and the G2/SEAM gap had no owner row even in the source
 registry.
 
@@ -146,8 +180,13 @@ The reader's checklist for the composition itself: (1) every
 clause marked "registry row" names its id and asserts recorded
 standing, never fresh proof; (2) the residual list — G1, G2/SEAM,
 price(DRS), the coset-coherence inequality — matches the four
-doors one-for-one; (3) the RIDER quarantines exactly what rides
-the two refuted-as-worded rows (registry ids L401/L403); (4) the
+doors one-for-one; (3) the RIDER separates registry id L401's
+BLOCKED repair and certified-margin quarantine from registry id
+L403's narrowed re-mint
+([[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]):
+the latter proves only L548's own-conductor F1 leg, so the
+funnel weld to L419 remains residual NAMING unless a
+conductor-transport claim or index-3 descent claim is filed; (4) the
 in-tree inputs
 ([[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], whose
 suffix composition the statement fences as NOT transferring to this
@@ -161,7 +200,10 @@ reduction is a target map. Nothing here touches kill(DIV) or the
 G2' sufficiency rider (G2' <=> kill(DIV) AND kill(CARRY) remains
 working advice, not a theorem). No claim is made that the source
 rows' certificates transfer to this corpus without
-re-verification; the carrier's forced-structure legs (F1)/(F2)
+re-verification; L548's own-conductor identity is not spent as a
+funnel weld to L419 and remains residual NAMING here
+([[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]);
+the carrier's forced-structure legs (F1)/(F2)
 remain owed a fresh pass (the carrier's own door).
 
 ## Roadmap
@@ -171,10 +213,14 @@ remain owed a fresh pass (the carrier's own door).
   ([[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] is filed), and
   the composition's branch bookkeeping has had no independent
   adversarial pass.
-- [ ] The RIDER stands: until the repair re-mints (registry ids
-  L401/L403) land, the DEEP residual is quoted as the v3 object
-  plus repair-named bookkeeping and no consumer may spend the
-  certified margin.
+- [ ] The RIDER stands: registry id L401 remains BLOCKED in the source
+  registry, so the DEEP residual stays v3 plus repair-named
+  bookkeeping and no consumer may spend the certified margin.
+  Registry id L403's repaired wording is filed as
+  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
+  but its N3 obstruction leaves the funnel weld to L419 citable only
+  as residual NAMING until a conductor-transport or index-3 descent
+  claim is filed.
 - [ ]
   [[g2_divergence/L417_carry_four_gap_reduction/doors/cesaro_positive_density/_index|cesaro_positive_density]]
   (G1),

@@ -89,9 +89,11 @@ constraints (R1)-(R5) with exact margins; the AM-9 COMPLEXITY
 FLOOR p_w(N) > 1.7095 (N - log2 y*) kills every aperiodic word of
 complexity slope < 1.7095 -- the entire "perturb the 17-cycle
 aperiodically" design space -- and the lambda >= 1
-Baker-transparency fence proves rides self-dark (1.7095 =
-1/(L3 - 1), the same supercritical-supply constant as L402's
-canonicalization threshold). (3) The NR+/NR- closure attempt
+Baker-transparency fence proves rides self-dark (1.7095 is the
+four-decimal floor of 1/(L3 - 1) -- 1.7095 < 1/(L3 - 1) < 1.7096
+-- the same supercritical-supply constant as L402's
+canonicalization threshold; used here inside a lower bound, where
+the floor is the safe rounding). (3) The NR+/NR- closure attempt
 (registry id L401) is REFUTED AS WORDED in the source program's
 own record and is not adopted; its surviving observation -- the
 deciding constant is the tax gap 123 = 3 x 41, the +1's arrival

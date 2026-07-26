@@ -1,0 +1,55 @@
+---
+name: g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail
+desc: |
+  Lead (worth a note): the up-window tail read in the volume
+  register -- level-j window classes are Haar tubes of measure
+  2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
+  per-level window caps 2^(theta j), theta < 1, are exactly
+  sub-duplication-rate statements for the inverse branching; the
+  published engine of this shape is the Krasikov-Lagarias
+  difference-inequality method. Tier-0 lead material, not probed.
+tags: []
+sources: []
+status: open
+created: 2026-07-26T09:15:00Z
+updated: 2026-07-26T09:15:00Z
+---
+
+# g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail
+
+[[g2_divergence/L416_ks_mass_closing_composite/leads/_index|..]]
+
+***
+
+**Status: open. Grade: worth a note.** The G2 door's tail (beyond-census
+j > 100000, currently riding the analytic per-level estimate at recorded
+standing) re-read in the volume register of the sponsor's two-register
+rule. A level-j window class is a residue tube of Haar measure 2^(-j)
+(the words-to-residues bijection of
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260]], tier 2, cited); the
+KS-mass sum is literally dwell-charge times tube-volume -- a
+mass-transport bound. Inverse Collatz branches duplicate mass (preimages
+2x always, (2x-1)/3 on one residue class -- branching factor 4/3 per odd
+level in standard backward-tree bookkeeping), so per-level window counts
+bounded by 2^(theta j) with theta < 1 are exactly
+sub-duplication-rate statements. The published engine of this shape is
+the Krasikov-Lagarias difference-inequality method (Acta Arith. 109
+(2003) 237-258, density exponent x^0.84; Applegate-Lagarias density
+bounds -- survey-agent web-verified, labeled SURE).
+
+**Cheapest decisive probe.** A bounded difference-inequality run
+targeting: per-level beyond-Theta window count <= 2^(0.96 j) for all
+j >= 100000, unconditionally. If the recorded analytic cap is real this
+is known-technology; if the run fails, the tail is softer than recorded
+-- a priced output either way. Not probed this pass.
+
+**Registers.** Volume/duplication register native. State-machine price:
+the backward-tree automaton whose (2x-1)/3 branch is the +1 site.
+
+**Sign-site.** Depth events are v_2(x+1) events -- the +1 sits inside
+the window definition itself; the duplication reading prices how much
+backward mass the +1 branch feeds per level.
+
+**Fences.** DIV-face only by construction; no Fourier object; nothing
+rides the L417 RIDER; the walls are consumed only through the cited
+bijection.

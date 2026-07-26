@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-07-24T12:35:24Z
+updated: 2026-07-26T13:12:59Z
 ---
 
 # g2_divergence
@@ -67,6 +67,82 @@ kernel's periodic-tail minimal representatives, and their 3n-1 twins -- is
 exactly and bidirectionally an offset-windowed small-representative event for
 one recursive family of <2>-cosets at S-unit conductors; the bound itself is the
 single missing object (the board's center gate). Map: T + 3n-1 twin.
+
+[[g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]:
+L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
+import cone, the source registry's chain probe caps the
+short-gap spray channel by 2^{0.9501j+o(j)}, proves that an
+O(j)-strength cross-run counting transplant is impossible, and
+records summable weighted mass on every remaining window class.
+Map: T / Syracuse odd points.
+
+[[g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]:
+L540 (the CARRY window trilemma): registry row L395
+constructively refutes zero-entropy collapse at 1.5056439
+bits/step, prices every union of odd dyadic classes at deficit
+log2(3)-3/2 = 0.0849625 bits/step, and records that the +1 pole
+leaves the trivial cycle in every bounded-depth window. Map: T.
+
+[[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]:
+L541 (the bounded-depth saturation ledger and DFA obstruction):
+an exact Kummer carry ledger and discounted conservation law,
+the source registry's two-gauge Cesaro split, golden-mean
+no-00 positional language, the finite theorem that no odd u
+survives four successive triplings in that language, and the
+in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
+stratum. Map: T / Syracuse odd points.
+
+[[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]:
+L542 (the bounded-depth occupancy split): a distinct-values orbit
+with v_2(x+1)<=B occupies block B_j in at most the
+(B+1)-bonacci word count F_B(j+1), hence has reciprocal mass
+below 2^{B+3}-6; depth one is killed outright, and the remaining
+SAT branch splits between this thin stratum and DRS. Map: T /
+Syracuse odd points.
+
+[[g2_divergence/L543_depth_mantissa_factorization/_index|L543_depth_mantissa_factorization/]]:
+L543 (depth--mantissa factorization): at odd plus-lane points,
+2-adic agreement factors exactly into the shallower depth and,
+at equal depth, mantissa agreement; high-scale revisits are
+thereby confined to equal-depth schedules, Syracuse-word
+realizers occupy the quoted classes, and per-block realizer
+supply obeys the exact ceiling max(1, 2^(j-E-l)), so in-block
+supply dies at scale l >= j. Map: shortcut T on the plus lane
+and its Syracuse odd-point return.
+
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]:
+L544 (deep-funnel single inequality): registry row L400 records
+the depth-a demand 1/(a+1) against available mass 3/(5a^3), its
+five-constraint round-4 restatement, the AM-9 complexity floor,
+and the lambda >= 1 Baker fence, with the repair rider intact.
+Map: shortcut T on the plus lane.
+
+[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545_kernel_exact_aggregate_and_pricing/]]:
+L545 (kernel exact aggregate and pricing): source registry row
+L404 records THEOREM K-MOM at every 3-adic scale, the counting law
+N_tau(Y) <= 2Y^(log_3 2), and a five-direction quantitative
+closure of aggregate detours; the residual is pointwise
+coset-segment minima, not another aggregate estimate. Map: charter
+family M_{3,c}, c=+1/-1, in Syracuse block form.
+
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548_pointwise_strata_floor_repair/]]:
+L548 (repaired pointwise-strata floor package): signed periodic
+tails and block tails obey exact min-representative floors with
+the any-alphabet exception classified as precisely the realized
+cycles; on the plus map, expanding-tail transport removes that
+exception and yields the DIV run-fraction fence; on the f=1
+no-11 stratum the pointwise kernel is exactly a coset-segment
+minimum at power-of-three ladder conductors. Map: signed odd
+Syracuse maps, with K-TAIL/DIV/F1 specialized to 3n+1.
+
+[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557_any_defect_pointwise_identity/]]:
+L557 (any-defect pointwise identity): the f=1 F1 identity of
+L548 telescopes over every word G^{k_0}FG^{k_1}F...FG^{k_f},
+with an exact least-representative formula and a controlled
+factored unit; every resulting power-of-three conductor is
+disjoint from the S-unit conductors, and L548's DIV inequality
+yields the exact alpha-dependent uniform run-fraction fence.
+Map: the plus odd Syracuse map.
 
 [[g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the
 predecessor-pressure ladder: B's skeleton and floor, the parity-word calculus
@@ -489,15 +565,15 @@ corner, the certified pinch band, and cofinal supercritical excursions —
 routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
-**What stands, what remains.** The area's ledger holds 109 claims
-across twelve theme lanes: 108 proved and one refuted as stated
+**What stands, what remains.** The area's ledger holds 126 claims
+across twelve theme lanes: 125 proved and one refuted as stated
 ([[g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], kept
 on the ledger with its refutation and its successor
 [[g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
 Ninety-five of them hold at tier 1 — an independent fresh-context
 verification standing — and the offset-sum telescope
 ([[g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]) is
-additionally kernel-checked at tier 2, while thirteen rows hold at
+additionally kernel-checked at tier 2, while thirty rows hold at
 tier 0, author-recorded and not yet through the verification
 ceremony: the earlier filings
 [[g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
@@ -513,7 +589,12 @@ DIV/CARRY composition layer
 [[g2_divergence/L416_ks_mass_closing_composite/_index|L416]],
 [[g2_divergence/L417_carry_four_gap_reduction/_index|L417]],
 [[g2_divergence/L418_deep_funnel_identification/_index|L418]],
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419]]).
+[[g2_divergence/L419_coset_minimum_reduction/_index|L419]]), and the
+source-registry filing tranche
+([[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]]
+through [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]])
+together with the any-defect follow-up
+[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]].
 What stands, taken together: exact structure theory of the bad set
 and its parity words; a certified power-law floor ladder with its
 exponent-complete fence; a poisoned-class no-go corpus running from
@@ -537,57 +618,66 @@ divergence proof would need reads the open doors; a reader asking
 what has been ruled out reads the walls and the no-go claims; both
 ledgers are exact.
 
-**The prior registry's unfiled rows.** Thirty-one source-registry rows
-targeting this area carry no claim folder here; each is dispositioned
-by explicit decision, grouped by what it was. *Post-mortem and process
-records:* the H2 rationality-criteria close (row L181 — a negative-hunt
-record canonical by design in its own program section; its surviving
-instruments are rebuilt at
-[[g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] and
-[[g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]]) and the
-H3 corrigenda record (L222 — a read pin, not mathematics). *Hover-lane
-pod records, author grade, on terrain this tree rebuilt with its own
-laws:* phantom digit rigidity (L340), the hover-realizability sieve
-(L342 — the terrain is the realizability door of
-[[g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]),
-locked-block Christoffel rigidity (L344), the zero-run rigidity
-backfill (L352), and the solenoid framework row (L355, whose stated
-counting target was never proved). *Superseded in its own program:*
-the carry-current conservation law (L354), corrected by the later
-chain restatement the saturation door of L335 records. *Source-program
-decision rows the div lane's doors already name as
-consult-before-work context — acknowledged there, not refiled, their
-certified thresholds not re-verified in this tree:* the wedge kill
-(L382), the far-band cap and its supply obstruction (L383, L384), the
-dwell-blind fences decision (L388), the endpoint same-word cap (L389),
-the chain-suffix visit cap (L390), the exact floor factorization
-(L393), and the corrected saturation chain with its occupancy cap
-(L397, L398). *Pricing-only instruments, declared so by their own
-rows, with no rebuilt consumer pricing against them:* the repaired
-sweeper-pin mint (L386) and the forced-peak exponent lift with its
-five-class burn family (L387). *Execution and status records:* the
-corridor-composition execution record (L391), the V1-underivability
-model record (L394 — the rebuilt equivalence package states the
-direction gap itself), and the kernel-spine bookkeeping row (L430 —
-the rebuilt kernel path is the kernel-port door of
-[[g2_divergence/div/L348_run_count_law_kernel/_index|L348]], which
-names its workspace stack L392; that stack never landed in any lean
-tree and is likewise not refiled). *Terrain of the source board's
-composite objects — stated once by those composites and landing, if
-at all, through the board mints' own filings, never as separate
-refiles:* the road-9 residual-geometry family (the located digit wall
-L385, the bilateral coset flagship L408, the zero-run/coset identity
-L409, and the ladder coset data L410) and the carry-face pair (the
-no-transfer verdict with its carry window trilemma L395, and the
-road-10 gate reduction proposal L396). *Riders of the dwell-cap
-theorem, whose landing site is that theorem's own mint and estate:*
-the Padovan fallback cap (L414) and the carry-window pricing mint
-(L399, whose depth-mantissa factorization pairs with the
-germ-quantum record the tower area likewise declined to refile).
-The twin control instrument is NOT among them: it is filed at full
-strength as
-[[g2_divergence/div/L413_twin_dwell_cap/_index|L413]], the
-chain-avoidance restoration of the dwell cap on the 3n-1 side.
+**The prior registry's rows, terminally dispositioned.** Eleven rows selected
+for relocation now have tier-0 claim folders in this area:
+L357 at [[g2_divergence/div/L535_chain_pin_weld/_index|L535]], L358 at
+[[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
+L382 at
+[[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
+L383 at [[g2_divergence/div/L538_far_band_window_cap/_index|L538]],
+L390 at [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], L395 at
+[[g2_divergence/L540_carry_window_trilemma/_index|L540]], L397 at
+[[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], L398 at
+[[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], L399 at
+[[g2_divergence/L543_depth_mantissa_factorization/_index|L543]], L400 at
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and L404 at
+[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].  The
+pointwise-strata row L403 was not transcribed: its licensed mathematics was
+re-derived and filed, with repaired wording, as
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].  Registry
+row L401 remains blocked because its source wording is refuted and no repaired
+wording is recorded; its surviving tax-gap datum remains on the existing door.
+
+The proposed located-digit-wall relocation, registry row L385, stays
+unfiled on two explicit extraction grounds.  Its symbols
+\(Z^\ast_{\mathrm{filt}}\), `filt`, and the 299-block scan predicate have no
+in-tree definitions or executable census, while \(R_j\) already has several
+incompatible in-tree meanings, including the DIV entry count.  The row reopens
+only when definitions and a reproducible scan identify a self-contained
+proposition without overloading that symbol.
+
+The other thirty-two no-mint decisions are exhaustive.  Existing claim
+folders make duplicate mints unnecessary for L328, L341, L343, L393, L396,
+and L402.  L353 and L354 are superseded, the latter by the corrected chain
+recorded on L335's saturation door; L342 is terrain assigned to L335's
+realizability door.  L181, L222, L340, L344, L352, L355, and L430 are
+post-mortem or process records — L181's surviving instruments are rebuilt
+at [[g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] and
+[[g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]], and L430's
+rebuilt kernel path is the kernel-port door of
+[[g2_divergence/div/L348_run_count_law_kernel/_index|L348]], which names
+the workspace stack L392 that never landed.  L408, L409, L410, and L414
+belong to their composite or estate; L406 is a source judgment rather than
+theorem-warrant.  The twin control instrument is NOT among them: it is
+filed at full strength as
+[[g2_divergence/div/L413_twin_dwell_cap/_index|L413]], the chain-avoidance
+restoration of the dwell cap on the 3n-1 side.  L384, L388, and L389 are
+conclusion-only records from which no exact proposition can be extracted
+without invention.  L386, L387, L391, L392, and L394 are pricing,
+execution, or workspace records rather than claims.  L339 and L405 belong
+to the wall-k estate, and L345 was explicitly retired into L380.  These
+decisions preserve their routing information without minting duplicate,
+underdetermined, or non-propositional rows.
+
+The two id-less import legs that preceded this census stand independently
+as [[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]] and
+[[g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]].  The two
+unused ids in their original filing block funded new in-tree results
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]] and
+[[g2_divergence/div/L547_logarithmic_corset/_index|L547]], not additional
+registry relocations.  [[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]
+is likewise a new follow-up derivation.  None of these new claims changes the
+explicit STAY or BLOCKED decisions above.
 
 **Never-built instruments and banked byproducts.** Two graded
 instrument proposals targeting this area were never built; their

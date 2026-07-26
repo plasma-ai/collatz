@@ -1,0 +1,143 @@
+---
+name: g2_divergence/L544_deep_funnel_single_inequality
+desc: |
+  L544 (deep-funnel single inequality): registry row L400 records
+  the depth-a demand 1/(a+1) against available mass 3/(5a^3), its
+  five-constraint round-4 restatement, the AM-9 complexity floor,
+  and the lambda >= 1 Baker fence, with the repair rider intact.
+  Map: shortcut T on the plus lane.
+tags: []
+sources: []
+id: L544
+statement: |
+  Work with the plus-lane shortcut map T and the depth
+  d(x)=v_2(x+1) convention of L336.  The symbols p_w, y*, lambda,
+  and the constraints (R1)--(R5) below are vocabulary of source
+  registry row L400; their definitions and the five individual
+  constraints are not present in this corpus, so every clause using
+  them is quoted at that row's recorded standing.
+  (a) SINGLE-INEQUALITY FORM.  The deep-funnel residual is recorded
+  as depth-a hit density 1/(a+1) against available mass 3/(5a^3).
+  In the displayed integer-depth range a>=2 the exact arithmetic
+  comparison is 3/(5a^3)<1/(a+1), equivalently
+  3(a+1)<5a^3.
+  (b) ROUND-4 CONSTRAINT SET.  The residual is restated against the
+  proved constraints (R1)--(R5) with exact margins.  This filing
+  records the set's existence, grade, and role; it does not invent
+  the absent list or transfer its source-side proof.
+  (c) AM-9 COMPLEXITY FLOOR.  At recorded standing,
+  p_w(N)>1.7095(N-log2 y*) kills every aperiodic word of complexity
+  slope below 1.7095.  The source pages identify this slope with
+  the supercritical-supply constant 1/(L3-1), L3=log2 3, also named
+  by L402.  Read exactly, 1.7095 is its four-decimal floor:
+  1.7095<1/(L3-1)<1.7096.  Thus this filing reconciles the common
+  constant to L402 without asserting the literally false decimal
+  equality written in the source prose.
+  (d) BAKER-TRANSPARENCY FENCE.  The recorded lambda>=1 fence makes
+  every Baker/EIM ride self-dark.
+  (e) RIDER.  Until the source program's repair re-mints (registry
+  ids L401/L403) land, no consumer may spend any certified margin
+  from (a)--(d).
+  [map: shortcut T on the plus lane; depth and mantissa conventions
+  per L336]
+status: proved
+tier: 0
+depends_on:
+  - L402
+created: 2026-07-26T00:00:00Z
+updated: 2026-07-26T09:13:23Z
+---
+
+# g2_divergence/L544_deep_funnel_single_inequality
+
+[[g2_divergence/_index|..]]
+
+[[g2_divergence/L544_deep_funnel_single_inequality/evidence/_index|evidence/]]:
+Exact-integer checks for L544's own arithmetic: the certified
+1.7095/1.7096 bracket, density-versus-mass comparison, its a=1
+boundary control, and the 123=3*41 arrival-premium identity.
+
+***
+
+**Significance.** This relocates source registry row L400, the third witness
+of the deep funnel in
+[[g2_divergence/L418_deep_funnel_identification/_index|L418]] and one of the
+three independent directions used by the DEEP branch of
+[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].  Its value is the
+single-inequality target and its quantitative fences, not a new solution: the
+row itself says which low-complexity and Baker-transparent designs are already
+priced out.
+
+**Exact arithmetic carried in-tree.** For every integer \(a\ge2\),
+\[
+ 5a^3\ge20a>3a+3,
+\]
+which proves the comparison in clause (a).  The lower decimal certificate in
+(c) is
+\[
+ 17095(L3-1)<10000
+ \quad\Longleftrightarrow\quad 3^{17095}<2^{27095},
+\]
+and the upper certificate is
+\[
+ 17096(L3-1)>10000
+ \quad\Longleftrightarrow\quad 3^{17096}>2^{27096}.
+\]
+Both are evaluated as exact integer powers by the evidence leg.
+
+**Clause-level reconciliation.** The complexity-slope constant is the same
+source-registry constant used by
+[[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]'s
+canonicalization threshold, so it is cited rather than independently minted.
+The decimal equality in the source prose cannot be literal: the strict
+integer certificates above place the exact constant between consecutive
+four-decimal values.  No existing filed claim carries clauses (a), (b), (d),
+or the AM-9 assertion of (c).
+
+**Sign-site.** The \(+1\) enters the pinch through the depth
+\(a=v_2(x+1)\) whose hit density is priced in (a).  In the source ledger the
+deciding tax gap is \(123=3\cdot41\), explicitly identified as the \(+1\)'s
+arrival premium on the
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/doors/v3_pre_repay_recurrence/_index|v3 pre-repay recurrence source page]].
+The evidence leg checks that integer identity; it does not pretend to
+reconstruct the five absent constraints.
+
+**Standing and provenance.** Recorded by its author; tier 0.  This proposition
+quotes source registry row L400 from L417, L418, and the v3 source page; its
+source-side verification is not present here, so the claim's warrant lives
+OUTSIDE the tree.  The filing relocates the statement, never the warrant.
+Only the elementary decimal and density arithmetic is re-derived in-tree.
+L402 supplies the already-filed occurrence of the shared named constant and
+stands at tier 0.
+
+**How to verify.** Read clauses (a)--(e) as a two-register statement:
+the density inequality and decimal bracket are own-voice arithmetic, while
+the residual, the existence and margins of (R1)--(R5), the meanings of
+\(p_w,y^*,\lambda\), their closures, and the rider are quotations.
+`evidence/main.py` checks the two power certificates, scans the rational
+density comparison through \(a=100000\) behind the displayed all-\(a\)
+domination, checks the \(a=1\) reversal as a boundary control, and verifies
+\(123=3\cdot41\).  A machine leg cannot add definitions or proof to the
+registry-only clauses, so it does not claim to check them.
+
+**What this claim does not assert.** It does not enumerate (R1)--(R5), define
+the registry-only complexity objects, spend a certified margin, or prove the
+deep-funnel residual.  It gives no pointwise or windowed coset-minimum bound;
+[[g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s missing clause
+remains missing.  The rider is part of the proposition, not a roadmap item
+that this filing clears.
+
+## Roadmap
+
+- [x] The quoted single-inequality, constraint-set, AM-9, Baker-fence, and
+  rider clauses are present with the registry-only vocabulary fenced.
+- [x] Every own-voice arithmetic display has an executable exact-integer leg.
+- [ ] Independent fresh-context adversarial verification and the two repair
+  re-mints remain open; tier 0 is the only standing warranted here.
+
+**Next:**
+
+1. Recover the definitions and exact list (R1)--(R5) from an admissible source
+   before any consumer attempts to spend their margins.
+2. Keep the L401/L403 rider in force while auditing the single-inequality
+   typing against L418.

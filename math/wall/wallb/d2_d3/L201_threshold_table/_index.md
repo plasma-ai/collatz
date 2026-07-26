@@ -1,6 +1,9 @@
 ---
 name: wall/wallb/d2_d3/L201_threshold_table
 desc: |
+  TIER 1 — independent fresh-context verification by the isolated
+  vehicle stress.root.wallb_verify2 at the frozen pin c4f6327;
+  refutation failed and the whole-statement contract was met.
   L201 (door-3 anchor-family threshold table): every
   polynomial-in-log rate delta(x) = c/t(x)^p still contradicts
   MARF schedule-validity on the anchor (CLIMB) family alone, with
@@ -85,7 +88,7 @@ statement: |
   The full-system kill at every remaining rate, including the
   anchor-surviving ones, is L202.
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-24T03:20:00Z
 updated: 2026-07-24T03:17:34Z
@@ -233,47 +236,35 @@ boundary — every polynomial-in-log rate dies on the anchor family alone
 while the surviving Theta(1/x) scale forces nothing — so the scissors
 close with no gap and the sliver is walled where it stands]].
 
-**Standing.** Proved; the evidence re-derives every load-bearing
-numeric (family structure, the cancellation identity, the 100-cell
-grid with witness depths, persistence at t + 60 and past 2^180, and
-the survival exhibit as an exact identity at every grid member).
-The claim survived an independent adversarial verification charged
-to refute it (frozen report, cited by author): the verifier's own
-harness proved the climb excess over (3/2)^K lies in
-(1, 1 + 2^{2-t}) exactly for t in 8..40 — the Theta(2^{-t})
-correction scale is real — and attacked witness persistence through
-t = 40, finding reversal impossible in range. Verification context
-is cited by report and author throughout this lane, never by lot
-letter: the frozen archives carry two lot-letter systems offset by
-one, a reading hazard noted once here. An archival header of the
-source proof page carried a stale tier line and a stale suite count
-(11 vs 12 checks) — both repaired by errata in the old
-record; the corrected figures are the ones rebuilt here. Old-world
-verification history does not transfer as tier: filed tier 0, the
-area verification ceremony re-grades.
+**Holding at tier 1:** the commissioning manager
+`stress.root` graded the contract-complete report of the isolated verifier
+`stress.root.wallb_verify2` against the frozen statement at pin `c4f63274ec2969223b6bda01b5f6321a74d6e370`.
+The verifier was charged to refute the row, mapped every statement clause,
+re-ran the frozen author evidence, and preserved structurally disjoint exact
+arithmetic attacks at the mathematical sign-site: the `x+1` anchor read and
+the endpoint correction `c_K = 3^K - 2^K`.  The attacks found no substantive
+failure.  The only load-bearing external premise, L167's MARF template and
+block genericity proviso, stood at tier 1 at verdict filing.  The
+commissioner's verdict is `refutation-failed / contract met`.
+
+**Later-refutation trigger.** If L201 is later refuted, re-audit every other
+pass by `stress.root.wallb_verify2`.  This pooled docket supplied no other
+promoted pass: L301, L246, and L249 were refuted as stated during the same
+grade.
+
+**Archive reading notes.** Verification context is cited by report and
+author throughout this lane, never by lot letter: the frozen archives carry
+two lot-letter systems offset by one, a reading hazard noted once here. An
+archival header of the source proof page carries a stale tier line and a
+stale suite count (11 vs 12 checks), both corrected by errata in the old
+record; the figures rebuilt on this page are the corrected ones.
 
 ## Roadmap
 
-- [x] Proved: every polynomial-in-log rate c/t^p contradicts
-  schedule-validity on the anchor family alone — 100-cell grid all
-  CONTRADICTS, witnesses at t <= 33, persistent at t + 60 and past
-  2^180.
-- [x] Two-sided boundary of the anchor face delivered: Theta(1/x)
-  necessity plus the achievable exhibit delta_C — a ceiling with a
-  witness, not a sufficient class.
-- [x] Evidence leg green (exact rational arithmetic, certified
-  enclosure ladder, runtime cross-check against L167's canonical
-  evaluator).
-- [x] The Theta(1/x) sliver priced and walled
-  ([[wall/wallb/d2_d3/L201_threshold_table/doors/theta_1x_sliver/_index|theta_1x_sliver]]):
-  both residue conditions point outside door 3.
-- [ ] Tier re-grade: filed tier 0; no prior scrutiny transfers as
-  tier, and L202/L203 already consume this row's family and identity
-  infrastructure.
-
-**Next:**
-
-1. Put the row through the area verification ceremony — it is
-   load-bearing for L202 and L203, and its hardening record names
-   concrete attacks (climb-excess enclosure, witness persistence) for
-   a verifier to retry fresh.
+- [x] The polynomial-in-log contradiction and the two-sided
+  `Theta(1/x)` anchor-face boundary remain the proved content.
+- [x] Independent fresh-context re-grade complete: holding at tier 1 under
+  `stress.root.wallb_verify2`, graded by `stress.root` at the frozen pin.
+- [x] Verifier-owned keeper legs adopted under `evidence/verify/`; adoption
+  is custody only, while the tier assertion rests on the graded report.
+- [x] Later-refutation re-audit trigger booked beside the promotion.

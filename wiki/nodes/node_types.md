@@ -102,7 +102,13 @@ doctrine are all [[nodes/steps|steps]]'s.
 
 The agent pin rides the model — codex for gpt-5.6-sol, claude for fable-5 and
 opus-5 — and the deployed step file carries both pins explicit, per Caps and
-inheritance below.
+inheritance below. The attack-chain triple is a roster invariant: ATTACK runs
+gpt-5.6-sol, CONVERGE runs claude-opus-5, and RESOLVE runs claude-fable-5 —
+exactly, at every crew node, at every depth. A deployed step whose
+`agent:`/`model:` frontmatter differs from its canonical fence is a defective
+seed (re-seed before start or kill-and-respawn, never patch in place), and a
+step served by any other model at runtime is void and re-runs under the drop
+law.
 
 **Config guidance.** Sync mode is retired fleet-wide: every node is spawned
 `--no-sync`, and each loop's canonical `01-SYNC` step is the thread's radio
@@ -165,12 +171,11 @@ the spawner copies that copy into each scout's `skills/` between `node init` and
 
 **Config guidance.** A scout is spawned `--no-sync` like every node — its
 `01-SYNC` step is the thread's radio contact, and the weave is a line item of
-its priced iteration, per its PLAN's pricing table (fan-out + weave +
-EXPERIMENT + REVIEW + COMMIT). It is paced with `--sleep` (re-survey against
-fresh parent/sibling state), never `--interval`, and is NOT bounded by
-`--max-iters`; starting
-cadence is about 30min at branch level, scaled deeper. Its `--max-cost` is a
-whole-number tranche of fully priced iterations, so the scout never dies
+its priced iteration, per its PLAN's pricing table (fan-out + weave + EXPERIMENT
+\+ REVIEW + COMMIT). It is paced with `--sleep` (re-survey against fresh
+parent/sibling state), never `--interval`, and is NOT bounded by `--max-iters`;
+starting cadence is about 30min at branch level, scaled deeper. Its `--max-cost`
+is a whole-number tranche of fully priced iterations, so the scout never dies
 mid-grade; exhaustion and re-arming (in whole iterations, only against
 graded-and-consumed leads) are the parent's MANAGE events, per the crew MANAGE
 page. Scout spend is the tree's watch variable — governed by `--sleep` cadence

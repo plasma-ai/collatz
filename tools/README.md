@@ -25,6 +25,8 @@ primitives instead of restating them:
   `evidence/main.py` argument parser (`--quick`).
 - `tools.core.ledger` -- the generator behind `math/lemmas.md`.
 - `tools.core.reflint` -- the repository reference linter.
+- `tools.core.hooks` -- the repo-local git hook installer (the pre-push
+  backstop).
 
 Everything computes with exact integer and `fractions.Fraction` arithmetic -- no
 floats anywhere.
@@ -59,13 +61,27 @@ tools reflint --path .
 ```
 
 The linter checks that every relative markdown path reference resolves
-(including plain cross-root links between `math/` and `wiki/`), that generated
-files regenerate to an empty diff, and -- once `lean/` exists -- that every
-tier-2 claim's `lean:` declaration appears in `lean/Manifest.json` and every
-claim-surface declaration there belongs to a tier-2 claim. While `lean/` is
-absent the manifest check is skipped with a note on stderr. Findings print as
-`path:line: message` diagnostics; the exit code is the contract (0 clean, 1
-findings).
+(including plain cross-root links between `math/` and `wiki/`), that every
+wikilink under the wiki roots (`math/`, `wiki/`, `helm/`) resolves to a page or
+asset, that generated files regenerate to an empty diff, and -- once `lean/`
+exists -- that every tier-2 claim's `lean:` declaration appears in
+`lean/Manifest.json` and every claim-surface declaration there belongs to a
+tier-2 claim. While `lean/` is absent the manifest check is skipped with a note
+on stderr. Findings print as `path:line: message` diagnostics; the exit code is
+the contract (0 clean, 1 findings).
+
+Install the repo-local git hooks (the pre-push backstop):
+
+```shell
+tools install-hooks
+```
+
+The installer writes `.git/hooks/pre-push` to refuse every push, per
+`helm/orders.md` standing order 1 (no node or operator ever pushes this repo).
+In a linked worktree the hook lands in the clone's shared common git directory,
+so one install guards every checkout. Re-running is idempotent: the installer
+overwrites only its own hook and refuses to clobber a pre-push hook it did not
+write.
 
 Library use from evidence code:
 

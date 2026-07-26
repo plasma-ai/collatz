@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
-updated: 2026-07-24T11:50:52Z
+updated: 2026-07-26T09:40:56Z
 ---
 
 # g0_cycles/L337_necklace_gcd_package
@@ -73,6 +73,11 @@ to j = 13 and mod primes to the corner level, the convention rider, N5 and
 N5-general at all 78 pairs, N6 instances with the gcd(D_4, D_11) = 23 and
 929-sharpness legs, and exhaustive-rotation conductor maximality at small
 levels.
+
+[[g0_cycles/L337_necklace_gcd_package/routes/_index|routes/]]: Routes of L337:
+the dead critical Hecke-Mahler cocycle route -- the standard-word rho ladder
+as a phase-corrected boundary sum with a proved critical-boundary asymptotic,
+killed at the coefficient interface by L363's budget and L261's scope fence.
 
 ***
 

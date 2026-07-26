@@ -1,6 +1,8 @@
 ---
 name: wall/wallb/d2_d3/L247_shallow_chain_kill
 desc: |
+  STALE VERIFICATION — L301 and L246, both load-bearing here, were
+  refuted as stated; stale is not refuted and the statement stands.
   L247 (the shallow-chain kill): the horizon class s1 at c = 1 —
   the door's only bar-passing schedule — has NO valid member.
   alpha != 0 dies by the L301 slope rows; every alpha = 0
@@ -178,23 +180,23 @@ proved to be the same event — with what any replacement must read stated
 exactly: beyond-budget orbit data, the program's hunted value-reading
 object]].
 
-**Standing.** Proved; the evidence rebuilds the chains fresh from
-the deterministic constructor and forward-verifies them (the r = 12
-and r = 16 chain starts reproduce the committed sha256 digests). The
-claim survived two independent verification passes charged to refute
-it: a full-contract adversarial review that re-derived the backstep
-legality, the unit reach via ord_9(2) = 6, the deep threshold, the
-27 < 32 lemma, and the X4 trick, and probed F-a (no committed
-instance silently depends on a margin event); and a fresh-code
-confirmation pass with beyond-envelope probes — fresh
-chains at r = 20 / n0 = 2^60 (start bitlen 135,495), r = 6 at
-n0 = 2^300, and r = 10 from a fresh z-ladder — margin events never
-observed. A necessary-only numeric pre-gate armed for this door
-never received its input constants and never ran; because it was
-necessary-only, its absence cannot hide a pass — recorded so the
+**Standing.** **STALE VERIFICATION — not refuted.** Its headline and proof
+consume L301's `alpha = 0` forcing and L246's beta-free shallow ledger;
+both source rows were refuted as stated by the wallb_verify2 grade.
+The statement remains author-recorded at status `proved`, tier 0, but its
+verification chain is invalidated and the row may not be cited until it is
+independently re-verified or its dependency chain is re-established.  Stale
+does not assert that the proposition is false.
+
+**Verification-surface pricing.** A necessary-only numeric pre-gate armed
+for this door never received its input constants and never ran; because it
+is necessary-only, its absence cannot hide a pass — recorded so the
 verification surface is priced honestly.
 
 ## Roadmap
+
+- [ ] Re-establish the invalidated dependency chain before any new
+  citation or verification claim.
 
 - [x] Proved: s1 at c = 1 has no valid member — alpha != 0 dies by
   the L301 slope rows; every alpha = 0 candidate dies by the L246

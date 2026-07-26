@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:23:00Z
+updated: 2026-07-26T07:41:06Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction
@@ -82,6 +82,19 @@ formula, the run census, twin negation, the sign-split criterion, and the sieve
 property verified over randomized conductors and the first ladder rungs. The
 nine-rung minima table and all windowed constants stay at recorded standing.
 Exit 0 = green.
+
+[[g2_divergence/L419_coset_minimum_reduction/leads/_index|leads/]]: The claim's
+lead folder: durable graded observations on the windowed coset-minimum object
+-- zone localization of the missing repulsion, the ladder step identity,
+published-engine transfers (Stewart two-base, subgroup-interval counts,
+number-wall certificates), and the recorded dead ground. Tier-0 by
+construction; one directory per idea.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/_index|routes/]]: The claim's
+route folder: researched, actionable approaches to the windowed coset-minimum
+lower bound -- the transport/descent induction with its anchored floors, and
+the planted-S-unit window-avoidance reduction -- each carrying its posed
+sub-problem and first probe. Tier-0 by construction; one directory per idea.
 
 ***
 

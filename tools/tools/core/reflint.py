@@ -1,8 +1,9 @@
 """Implements the repository reference linter.
 
-Three surfaces are checked across the repository: every relative path
+Four surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
-links that cross the ``math/`` and ``wiki/`` roots), generated files
+links that cross the ``math/`` and ``wiki/`` roots), every wikilink
+under the three wiki roots resolves to a page or asset, generated files
 regenerate to an empty diff, and -- once ``lean/`` exists -- the claim
 surface and ``lean/Manifest.json`` join coherently: tier-2 claims name
 manifest declarations, manifest claim-surface declarations belong to
@@ -34,8 +35,14 @@ __all__ = [
 #: directories never descended into during the markdown walk
 _SKIP_DIRS = ('node_modules',)
 
+#: wiki root directories scanned for wikilinks, at the repository root
+_WIKI_ROOTS = (MATH_DIR, 'wiki', 'helm')
+
 #: inline markdown link (or image), capturing the target
 _LINK_PATTERN = re.compile(r'!?\[[^\]]*\]\(([^()\s]+)(?:\s+"[^"]*")?\)')
+
+#: wikilink (plain or labeled), capturing the target
+_WIKILINK_PATTERN = re.compile(r'\[\[([^\]]+)\]\]')
 
 #: URL schemes that mark a link as external
 _SCHEME_PATTERN = re.compile(r'^[a-z][a-z0-9+.-]*:')
@@ -63,17 +70,19 @@ def lint_references(root: PathLike) -> LintReport:
     """Lint every reference surface of the repository at ``root``.
 
     Walks all tracked-tree markdown for relative path references that
-    fail to resolve, regenerates the ledger against ``math/`` to
-    verify an empty diff, and cross-checks the claim surface against
-    ``lean/Manifest.json`` in both directions -- skipping that check
-    with a note while ``lean/`` is absent.
+    fail to resolve, resolves every wikilink under the wiki roots,
+    regenerates the ledger against ``math/`` to verify an empty diff,
+    and cross-checks the claim surface against ``lean/Manifest.json``
+    in both directions -- skipping that check with a note while
+    ``lean/`` is absent.
     """
     # normalize the root
     root = pathlib.Path(root).expanduser().resolve()
-    # sweep the three reference surfaces
+    # sweep the four reference surfaces
     issues = []
     notes = []
     issues.extend(_lint_markdown_links(root))
+    issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
@@ -89,8 +98,8 @@ def _lint_markdown_links(root: pathlib.Path) -> list[str]:
     """Check that every relative markdown path reference resolves on disk.
 
     External schemes, pure anchors, and wikilinks are out of scope
-    (wikilinks resolve within one wiki root and are ``wiki lint``'s
-    surface); fenced code blocks and inline code spans are masked so
+    (wikilinks resolve within one wiki root and are the wikilink
+    sweep's surface); fenced code blocks and inline code spans are masked so
     example links never count. Absolute-path targets are findings --
     intra-repo references must survive clones and worktrees.
     """
@@ -116,6 +125,48 @@ def _lint_markdown_links(root: pathlib.Path) -> list[str]:
                 resolved = (path.parent / anchor).resolve()
                 if not resolved.exists():
                     issues.append(f'{relative}:{number}: broken reference {target!r}')
+    # return the findings
+    return issues
+
+
+def _lint_wikilinks(root: pathlib.Path) -> list[str]:
+    """Check that every wikilink under the wiki roots resolves on disk.
+
+    ``wiki lint`` is blind to directory-form links that do not arrive,
+    so every ``[[target]]`` under the wiki roots is resolved here:
+    root-relative first, then relative to the referencing page. Page
+    links carry no extension and resolve as ``<target>.md``; asset
+    links (evidence scripts, PDFs) carry theirs and resolve as-is.
+    Fenced code blocks and inline code spans are masked so example
+    links never count, and placeholder targets (carrying ``…`` or
+    ``<``) are doc examples -- skipped, never gated.
+    """
+    # walk every markdown file under the wiki roots present
+    issues = []
+    for wiki_root in (root / name for name in _WIKI_ROOTS):
+        if not wiki_root.is_dir():
+            continue
+        for path in sorted(wiki_root.rglob('*.md')):
+            relative = path.relative_to(root).as_posix()
+            # scan the masked page whole -- labels wrap across lines
+            masked = _mask_code(path.read_text(encoding='utf-8'))
+            for match in _WIKILINK_PATTERN.finditer(masked):
+                number = masked.count('\n', 0, match.start()) + 1
+                # table cells escape the label pipe as \| -- split on
+                # both forms and drop the escape's backslash
+                target = match.group(1).split('|')[0].split('#')[0]
+                target = target.rstrip('\\').strip()
+                # skip empty targets and placeholder doc examples
+                if not target or '…' in target or '<' in target:
+                    continue
+                # extensionless targets are pages and resolve as
+                # <target>.md; targets with one resolve as-is
+                name = target if pathlib.Path(target).suffix else f'{target}.md'
+                if (wiki_root / name).is_file():
+                    continue
+                if (path.parent / name).is_file():
+                    continue
+                issues.append(f'{relative}:{number}: dangling wikilink {target!r}')
     # return the findings
     return issues
 

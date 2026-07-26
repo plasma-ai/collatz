@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-07-24T12:18:18Z
+updated: 2026-07-26T14:44:33Z
 ---
 
 # wall/wallb/connector
@@ -61,13 +61,15 @@ linear speed limit. Realized two-hop cascade: 61 members, least 2139. Proved;
 map: T, q = 3.
 
 [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402_am3_arrival_lock/]]:
-L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every arrival mantissa is
-word-determined mod 3^o(s), and past the threshold s* <= 1.7095 log2 y_0 it
-EQUALS the canonical representative in [1, 3^o(s)) -- the infinite tail of any
-hypothetical deep-horn orbit is 100% canonical, and the v3 wall is typed as
-x2-x3 coset equidistribution. Adopted row of record; the word-determination
-congruence re-verified exhaustively in-tree. Map: T, plus lane, per L336's
-setting.
+L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
+arrival mantissa is word-determined mod 3^o(s), and past the
+threshold s* <= (1/(L3 - 1)) log2 y_0 (1.7095 is only its
+four-decimal floor) it EQUALS the canonical representative in
+[1, 3^o(s)). Any hypothetical deep-horn orbit has a 100%
+canonical tail, typing the v3 wall as x2-x3 coset
+equidistribution. Adopted row of record; the word-determination
+congruence re-verified exhaustively in-tree. Map: T, plus lane,
+per L336's setting.
 
 ***
 

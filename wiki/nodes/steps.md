@@ -150,7 +150,8 @@ universally. ATTACK scales rather than omits: a heavy-MANAGE iteration attacks
 lightly, but a crew never ships an iteration with zero object-level contact —
 PLAN poses the iteration's attack sharply, never excuses one. The only exits are
 the finish path (COMMIT's gates over a done problem) and reserve mode, whose law
-is `RESERVE.md`'s, never a step file's.
+is the node seed's `RESERVE.md` — fractal's reserve mechanism; the `fractal`
+skill documents it — never a step file's.
 
 Proportionality is the same discipline read downstream, not its repeal: effort
 at ATTACK is always full; after it, VERIFICATION spend follows the product.

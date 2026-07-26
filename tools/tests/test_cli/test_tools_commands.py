@@ -2,18 +2,23 @@
 
 from __future__ import annotations
 
+import os
 import pathlib
+
+import pytest
 
 import tools
 
 from .._helpers import write_claim, write_page
-from .conftest import run_tools
+from .conftest import run_git, run_tools
 
 __all__ = [
     'test_version_flag_reports_the_package_version',
     'test_ledger_command_writes_checks_and_converges',
     'test_ledger_command_fails_cleanly_off_a_math_root',
     'test_reflint_command_reports_findings_with_exit_codes',
+    'test_install_hooks_plants_the_pre_push_backstop',
+    'test_install_hooks_never_clobbers_a_foreign_hook',
 ]
 
 
@@ -87,3 +92,80 @@ def test_reflint_command_reports_findings_with_exit_codes(
     result = run_tools(tmp_path, 'reflint', '--path', f'{tmp_path}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert "wiki/broken.md:3: broken reference 'missing.md'" in result.stdout
+
+
+@pytest.mark.parametrize('layout', ['clone', 'worktree'])
+def test_install_hooks_plants_the_pre_push_backstop(
+    tmp_path: pathlib.Path,
+    layout: str,
+) -> None:
+    """Test that install-hooks writes a push-refusing hook idempotently."""
+    # stand up a scratch clone with one commit and a local bare remote
+    remote = tmp_path / 'remote.git'
+    remote.mkdir()
+    run_git(remote, 'init', '--bare')
+    clone = tmp_path / 'clone'
+    clone.mkdir()
+    run_git(clone, 'init')
+    run_git(clone, 'remote', 'add', 'origin', f'{remote}')
+    run_git(clone, 'config', 'user.name', 'tools')
+    run_git(clone, 'config', 'user.email', 'tools@collatz.test')
+    (clone / 'readme.md').write_text('# scratch\n', encoding='utf-8')
+    run_git(clone, 'add', 'readme.md')
+    run_git(clone, 'commit', '-m', 'scratch')
+    # the worktree layout installs from a linked worktree checkout
+    root = clone
+    if layout == 'worktree':
+        root = tmp_path / 'leaf'
+        run_git(clone, 'worktree', 'add', f'{root}', '-b', 'leaf')
+    # the install writes the hook executable into the common hooks dir
+    result = run_tools(root, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == 'Wrote .git/hooks/pre-push.\n'
+    hook = clone / '.git' / 'hooks' / 'pre-push'
+    assert os.access(hook, os.X_OK)
+    # the hook refuses the push, citing the standing order
+    result = run_git(root, 'push', 'origin', 'HEAD')
+    assert result.returncode != 0, result.stdout
+    assert 'standing order 1' in result.stderr
+    assert not any((remote / 'refs' / 'heads').iterdir())
+    # re-running converges: the hook is already current
+    result = run_tools(root, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == '.git/hooks/pre-push is up to date.\n'
+
+
+@pytest.mark.parametrize('layout', ['clone', 'worktree'])
+def test_install_hooks_never_clobbers_a_foreign_hook(
+    tmp_path: pathlib.Path,
+    layout: str,
+) -> None:
+    """Test that a pre-push hook the installer did not write is refused."""
+    # a scratch repository carrying somebody else's pre-push hook
+    clone = tmp_path / 'clone'
+    clone.mkdir()
+    run_git(clone, 'init')
+    hook = clone / '.git' / 'hooks' / 'pre-push'
+    hook.parent.mkdir(exist_ok=True)
+    hook.write_text('#!/bin/sh\nexit 0\n', encoding='utf-8')
+    # the worktree layout installs from a linked worktree checkout
+    root = clone
+    if layout == 'worktree':
+        run_git(clone, 'config', 'user.name', 'tools')
+        run_git(clone, 'config', 'user.email', 'tools@collatz.test')
+        (clone / 'readme.md').write_text('# scratch\n', encoding='utf-8')
+        run_git(clone, 'add', 'readme.md')
+        run_git(clone, 'commit', '-m', 'scratch')
+        root = tmp_path / 'leaf'
+        run_git(clone, 'worktree', 'add', f'{root}', '-b', 'leaf')
+    # the installer refuses loudly and leaves the hook untouched
+    result = run_tools(root, 'install-hooks')
+    assert result.returncode == 1, result.stdout
+    assert result.stderr.startswith('Error: Unrecognized pre-push hook at:')
+    assert hook.read_text(encoding='utf-8') == '#!/bin/sh\nexit 0\n'
+    # off a git repository, the failure is clean too
+    plain = clone / 'plain'
+    plain.mkdir()
+    result = run_tools(plain, 'install-hooks')
+    assert result.returncode == 1, result.stdout
+    assert result.stderr.startswith('Error: No git directory at:')

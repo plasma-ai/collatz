@@ -185,7 +185,7 @@ W <= (D + n_1)/2; then W + X > D(L3 - 1) gives
 n_1 + 2X > 2D(L3 - 1) - D = (2 L3 - 3) D. The certificate
 3^50 > 2^79 certifies 2 L3 - 3 > 4/25 = 0.16 (2 L3 - 3 = 0.16992).
 (a): X = 0 and n_1 counts; D/W < 1/(L3 - 1) since W > D(L3 - 1);
-1/(L3 - 1) = 1.70951 < 12/7 = 1.71428, certified by 3^12 > 2^19
+1/(L3 - 1) = 1.70951... < 12/7 = 1.71428..., certified by 3^12 > 2^19
 (which gives L3 > 19/12, so 1/(L3 - 1) < 12/7). (b): n_1 = 0 in the
 ledger, then halve. (c): width and integrality as displayed;
 irrational endpoints since L3 is irrational. (d): if X <= W/6 then

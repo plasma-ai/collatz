@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:16:23Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-26T15:41:46Z
 ---
 
 # wall/wallb/d2_d3/L201_threshold_table/evidence
@@ -20,6 +20,15 @@ updated: 2026-07-25T00:56:51Z
 [[wall/wallb/d2_d3/L201_threshold_table/_index|..]]
 
 [[wall/wallb/d2_d3/L201_threshold_table/evidence/main.py|main.py]]: ...
+
+[[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/_index|verify/]]:
+Candidate independent verification code: threshold-table independent
+anchor/grid reproduction. Deterministic, exact arithmetic, exit 0 = all
+named checks pass. The source report was graded void on a reporting-ceremony
+omission, so this code carries no tier or refutation warrant unless a
+contract-complete pass later adopts it. Distinct wallb_verify2 keeper
+legs are now adopted below; adoption is custody only and asserts neither
+tier nor refutation.
 
 ***
 

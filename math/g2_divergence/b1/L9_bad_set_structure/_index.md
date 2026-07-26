@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-07-23T20:37:26Z
+updated: 2026-07-26T09:40:56Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure
@@ -74,6 +74,17 @@ evidence for L9: exact C/T orbit interleaving (the bridge in its strongest
 form), the Syr bridge on odds, orbit-minimum agreement, forward-closure
 invariance, trivial-cycle exhibits, small-scale floor consistency, and the full
 (a)/(c)/(d) structure theory exercised on the inhabited 3n-1 cousin.
+
+[[g2_divergence/b1/L9_bad_set_structure/leads/_index|leads/]]:
+Leads of L9: the dead compact never-dip skeleton -- the
+compactness transmutation of the diagonalization idea, killed by
+the L47/L48 coefficient-vs-threshold split.
+
+[[g2_divergence/b1/L9_bad_set_structure/routes/_index|routes/]]:
+Routes of L9: the dead annealed Kesten tree bound -- the killed
+branching-walk attack on the density-zero door, killed by twin
+blindness, non-summability of the critical coefficient, and the
+quenched/excursion gaps.
 
 ***
 

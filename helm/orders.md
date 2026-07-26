@@ -38,44 +38,44 @@ breakthroughs the Mission names.
 
 ## Standing orders
 
-1. **Local only.** No node ever pushes. Every top-level spawn carries `--local`;
-   a repo-local pre-push hook refuses all pushes as backstop.
-2. **Comprehension before carriage.** Nothing enters the corpus from outside
-   without complete understanding — and, for anything runnable, a run.
-   Recompilation, re-audit, and re-execution are the proof of fidelity.
-3. **Losslessness.** Not a single kernel of valuable information may be lost.
-   Anything dropped is dropped by explicit decision, reported to the captain.
-4. **No old-world references** in committed content. The rewritten corpus stands
-   alone.
-5. **Trust by re-running.** Committed outputs carry zero evidentiary weight.
-   Every claim's `evidence/main.py` is the warrant, designed for minimal
-   friction-to-reverify.
-6. **Tier honesty, timelessly.** Tier 2 = the named Lean declaration exists in
-   this tree, passes the axiom audit, and renders the whole statement
-   faithfully, confirmed by a non-author statement audit. Tier 1 = survived an
-   independent fresh-context adversarial verification charged to refute it. Tier
-   0 = recorded by its author. Assert nothing the current tree cannot warrant;
-   the full law is `wiki/anatomy.md`'s.
-7. **Models.** Three models crew the tree — fable-5, opus-5, gpt-5.6-sol — every
-   one a full crew member. Per-step pins are FIXED and live in the role step
-   canons and `wiki/nodes/steps.md`; pin changes are canon revisions, made
-   between campaigns from the accomplishments ledger (`CAPTAIN.md`), never
-   mid-run. Effort is pinned in every step fence, by seat: `max` on the three
-   attack seats — ATTACK, CONVERGE, RESOLVE — the campaign-proven depth for the
-   long detached grinds; `xhigh` on every other seat.
-8. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
-   attack-seat step timeouts — the crew's detached ATTACK, CONVERGE, and
-   RESOLVE, the scout's detached EXPERIMENT — are never set under 30 minutes,
-   and the better a node's demonstrated discretion at choosing long vs short
-   work, the longer its parent sets its max, up to about 2 hours. Tightening
-   toward the 30-minute floor takes truly terrible discretion — a node that
-   just times out every step, a retune event that should essentially never
-   happen. No page or seed may train a node or spawner toward short attack
-   turns; non-attack seats and stewards are sized on their own terms.
-9. **Gates.** `wiki update` + `wiki lint` clean on every wiki root; generated
-   artifacts regenerate to an empty diff; `lake build` + axiom audit green once
-   `lean/` lands; `tools/` tests green; the reference linter clean.
+01. **Local only.** No node ever pushes. Every top-level spawn carries
+    `--local`; a repo-local pre-push hook refuses all pushes as backstop.
+02. **Comprehension before carriage.** Nothing enters the corpus from outside
+    without complete understanding — and, for anything runnable, a run.
+    Recompilation, re-audit, and re-execution are the proof of fidelity.
+03. **Losslessness.** Not a single kernel of valuable information may be lost.
+    Anything dropped is dropped by explicit decision, reported to the captain.
+04. **No old-world references** in committed content. The rewritten corpus
+    stands alone.
+05. **Trust by re-running.** Committed outputs carry zero evidentiary weight.
+    Every claim's `evidence/main.py` is the warrant, designed for minimal
+    friction-to-reverify.
+06. **Tier honesty, timelessly.** Tier 2 = the named Lean declaration exists in
+    this tree, passes the axiom audit, and renders the whole statement
+    faithfully, confirmed by a non-author statement audit. Tier 1 = survived an
+    independent fresh-context adversarial verification charged to refute it.
+    Tier 0 = recorded by its author. Assert nothing the current tree cannot
+    warrant; the full law is `wiki/anatomy.md`'s.
+07. **Models.** Three models crew the tree — fable-5, opus-5, gpt-5.6-sol —
+    every one a full crew member. Per-step pins are FIXED and live in the role
+    step canons and `wiki/nodes/steps.md`; pin changes are canon revisions, made
+    between campaigns from the accomplishments ledger (`CAPTAIN.md`), never
+    mid-run. Effort is pinned in every step fence, by seat: `max` on the three
+    attack seats — ATTACK, CONVERGE, RESOLVE — the campaign-proven depth for the
+    long detached grinds; `xhigh` on every other seat.
+08. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
+    attack-seat step timeouts — the crew's detached ATTACK, CONVERGE, and
+    RESOLVE, the scout's detached EXPERIMENT — are never set under 30 minutes,
+    and the better a node's demonstrated discretion at choosing long vs short
+    work, the longer its parent sets its max, up to about 2 hours. Tightening
+    toward the 30-minute floor takes truly terrible discretion — a node that
+    just times out every step, a retune event that should essentially never
+    happen. No page or seed may train a node or spawner toward short attack
+    turns; non-attack seats and stewards are sized on their own terms.
+09. **Gates.** `wiki update` + `wiki lint` clean on every wiki root; generated
+    artifacts regenerate to an empty diff; `lake build` + axiom audit green once
+    `lean/` lands; `tools/` tests green; the reference linter clean.
 10. **Claim ids.** Every genuine claim carries an L-id (bare slugs are
-    ledger-invisible and forbidden). New ids mint from captain-allocated
-    blocks, issued by radio; fresh mints begin at L533. Ledger lint enforces
-    uniqueness at every merge.
+    ledger-invisible and forbidden). New ids mint from captain-allocated blocks,
+    issued by radio; fresh mints begin at L533. Ledger lint enforces uniqueness
+    at every merge.

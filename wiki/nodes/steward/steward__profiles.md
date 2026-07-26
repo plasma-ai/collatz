@@ -59,6 +59,13 @@ command output:
   the check; a subscription that has already consumed messages is
   contamination, not repair material.
 
+Carry all four results into the report's independence section as you file
+the verdict, each as the command output read: the committed-clean/no-merge
+state, the invariant merge-base hash, the resolving pin, and the
+`git archive` extraction. Recording them in `$MEMORY_DIR` keeps the blind
+honest across your own iterations; recording them in the report is what
+lets the commissioner grade it.
+
 Your inbox stays sealed until your verdict is filed: do not open, reply to,
 or act on inbox messages -- log arrivals by UUID in the notes for the
 report's independence section; the sole exception is a KILL/STOP directive

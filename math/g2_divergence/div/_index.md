@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-24T17:21:22Z
+updated: 2026-07-26T12:35:40Z
 ---
 
 # g2_divergence/div
@@ -112,14 +112,16 @@ L335's run-count law by E_dyn substitution (strict at L in {8,10} and all
 L >= 12); Lemma R: 8(m+1)3^m <= 2^j forces dwell >= m+1 in B_j, so max
 dwell >= ~0.63 j. Proved; maps: Terras / Syracuse odd points.
 
-[[g2_divergence/div/L341_spray_window_census/_index|L341_spray_window_census/]]: L341 (the (S)-spray window-census theorems): first-return
+[[g2_divergence/div/L341_spray_window_census/_index|L341_spray_window_census/]]:
+L341 (the (S)-spray window-census theorems): first-return
 excursion windows below B_j are pinned (2^{E+1} > 3^g), word-rigid
 (same word => exits congruent mod 2^E, per-word count
 <= 2^max(j-E,0) + 1), and censused (Theorem T3); cheap windows
 have E confined to three values; the mid band closes at the
 summable cap shape (T3a); dip dichotomy (Lemma F) and assembly
-(R3, conditional reading flagged) complete the census. Adopted
-row of record; census core re-verified in-tree. Map: T.
+(R3, reading carried by the corset-pivot claims) complete the
+census. Adopted row of record; census core re-verified in-tree.
+Map: T.
 
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343_dwell_cap_theorem/]]:
 L343 (dwell-cap theorem + (H) closure): dwell_j(x) <= 2 L*(j) - 1 for every odd
@@ -130,7 +132,8 @@ residual of the DIV face closes, spray (S) the sole remaining residual. Plus the
 sign-blindness mechanism kill for spectral dwell certificates. Proved; map:
 T / Syracuse odd points.
 
-[[g2_divergence/div/L348_run_count_law_kernel/_index|L348_run_count_law_kernel/]]: L348 (run-count law, kernel form): on every window [P, 2P) with
+[[g2_divergence/div/L348_run_count_law_kernel/_index|L348_run_count_law_kernel/]]:
+L348 (run-count law, kernel form): on every window [P, 2P) with
 P >= 4, the dwell >= L stratum of odd Syracuse points is covered
 by <= L(floor(2P/3^{L-1}) + 1) points, with exactly-linear cap
 <= L once 3^{L-1} > 2P (dyadic threshold ~0.6309 j, suppression
@@ -147,6 +150,62 @@ refuted injectivity transposition is replaced by the chain-avoidance lemma: the
 backward chain of the twin cut avoids the width-1/4 fold window through law
 depth (exact integers to j = 4499, all j >= 95 via L328). Proved; map: 3n-1 twin
 of T.
+
+[[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533_corset_pivot_partial_floor/]]:
+L533 (corset-pivot partial floor): every fixed positive-slope
+mid-dwell band has finite total run mass; the three-channel corset
+pivot then recovers the in-tree entry-count floor criterion, its
+hover leg discharged by the dwell cap. Map: T / Syracuse odd
+points.
+
+[[g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534_corset_pivot_enemy_form/]]:
+L534 (corset-pivot enemy form): on the DIV face -- infinite run
+mass, the hover channel closed unconditionally by the dwell cap --
+the actual short-channel mass diverges below every fixed positive
+slope, hence log-weighted entry-count divergence; a
+two-polynomial-factor entry cap closes the residue. Map: T /
+Syracuse odd points.
+
+[[g2_divergence/div/L535_chain_pin_weld/_index|L535_chain_pin_weld/]]:
+L535 (the source-registry chain-pin weld): the D1--D5 package,
+return-gap pin, and sharing constant assemble a channel-exhaustive
+accounting reducing kill(S) to the corridor middle band and far
+band. Registry row L357, relocated at recorded standing. Map:
+T / Syracuse odd points.
+
+[[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536_corridor_entrance_band_package/]]:
+L536 (the source-registry corridor entrance-band package):
+tilt survival, the per-letter ceiling, n=1200 cocycle brackets,
+uniform confinement, entrance-band closure, and Lemma ST's dwell
+charge. Registry row L358, relocated at recorded standing. Map:
+T / Syracuse odd points.
+
+[[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]:
+L537 (the source-registry corridor middle-band wedge kill):
+lifetime corridor down-window counts are at most 2^j/j^4 from
+j=2311 onward, with analytic exponent 0.94996j+O(log j), leaving
+only the far band. Registry row L382, relocated at recorded
+standing. Map: T / Syracuse odd points.
+
+[[g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]:
+L538 (the source-registry far-band window cap): exact finite-range
+and corroborating j^4 caps beyond the source radius r(j)+1, with
+analytic exponent about 0.9502j. Registry row L383, relocated at
+recorded standing. Map: T / Syracuse odd points.
+
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546_gap_forced_cheapness_floor/]]:
+L546 (gap-forced cheapness floor): the excess of a returned
+Syracuse down-window is exactly the endpoint ratio times the
+accumulated +1-tax, so an expensive window has gap beyond an
+exact carry-capacity threshold and run mass above 3 ln 2; all
+gaps below the certified four-decimal floor are cheap. Map: T /
+odd-point Syracuse convention.
+
+[[g2_divergence/div/L547_logarithmic_corset/_index|L547_logarithmic_corset/]]:
+L547 (the logarithmic corset): the mid-dwell band survives a cutoff
+as low as c log2 j for every c > 2/3, so the reciprocal-sum floor
+needs only LOG-weighted entry counts -- a factor j/log2 j sharper
+than the linear-weighted criterion. Map: T / Syracuse odd points.
 
 ***
 

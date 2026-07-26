@@ -16,6 +16,8 @@ __all__ = [
     'test_clean_repository_lints_clean_with_a_lean_note',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
+    'test_dangling_wikilinks_are_findings',
+    'test_wikilink_code_and_placeholder_targets_never_count',
     'test_generated_ledger_must_regenerate_to_an_empty_diff',
     'test_lean_manifest_and_tier_two_claims_name_each_other',
     'test_manifest_kernel_dependencies_must_be_disclosed',
@@ -93,6 +95,68 @@ def test_code_blocks_and_external_targets_never_count(repo: pathlib.Path) -> Non
         '```',
         '',
         'An inline `[example](broken_in_span.md)` link.',
+    )
+    report = lint_references(repo)
+    assert report.issues == ()
+
+
+def test_dangling_wikilinks_are_findings(repo: pathlib.Path) -> None:
+    """Test that unresolvable wikilink targets report file:line findings."""
+    # a sibling page and an asset for the resolving links to arrive at
+    write_page(repo / 'wiki' / 'notes' / 'sibling.md', '# sibling')
+    (repo / 'wiki' / 'notes' / 'chart.pdf').write_text('stub', encoding='utf-8')
+    # one page linking every form: root- and page-relative, labeled
+    # (plain and table-escaped pipes), anchored, asset, and dangling
+    write_page(
+        repo / 'wiki' / 'notes' / 'method.md',
+        '# method',
+        '',
+        'The law is [[anatomy]]; see [[anatomy#tiers|the tiers]] and',
+        'the sibling [[sibling]] beside this page.',
+        '',
+        '| door | page |',
+        '| ---- | ---- |',
+        '| law  | [[anatomy\\|the corpus law]] |',
+        '',
+        'The chart asset is [[notes/chart.pdf]]; the missing page is',
+        '[[no_such_page]] and the missing asset is [[notes/gone.pdf]].',
+    )
+    report = lint_references(repo)
+    assert report.clean is False
+    issue_count = len(report.issues)
+    assert issue_count == 2, report.issues
+    # findings carry the file, line, and offending target
+    assert "wiki/notes/method.md:11: dangling wikilink 'no_such_page'" in report.issues
+    assert (
+        "wiki/notes/method.md:11: dangling wikilink 'notes/gone.pdf'" in report.issues
+    )
+
+
+def test_wikilink_code_and_placeholder_targets_never_count(
+    repo: pathlib.Path,
+) -> None:
+    """Test that fenced blocks, inline code, and placeholders are out of scope."""
+    # add a page whose only wikilink-shaped text is exempt
+    write_page(
+        repo / 'wiki' / 'examples.md',
+        '# examples',
+        '',
+        'A door row names [[math/…/L9_missing/_index]] by placeholder,',
+        'and a recipe names [[<area>/<claim>/_index]] by slot.',
+        '',
+        '```markdown',
+        'A fenced [[broken_in_fence]] link.',
+        '```',
+        '',
+        '  ```',
+        '  An indented fenced [[broken_in_indented_fence]] link.',
+        '  ```',
+        '',
+        '````markdown',
+        'A four-backtick fenced [[broken_in_long_fence]] link.',
+        '````',
+        '',
+        'An inline `[[broken_in_span]]` link.',
     )
     report = lint_references(repo)
     assert report.issues == ()

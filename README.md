@@ -17,11 +17,12 @@ the exact state of the war on each of them.
   the tower kill (L527), and the top-density kill (L528) — each a committed
   statement shell in the kernel. See
   `math/spine_potential/L315_reaching_one_iff_kills/`.
-- **Twelve kernel-warranted rows (tier 2).** The reduction (L315) plus the cycle
-  bijection and cycle equation (L1, L2), the C1 packages (L375), the offset-sum
-  telescope (L153), the descent-schema interface and map bridges (L24, L25), the
-  Syracuse wedge price (L142), the windowed-format infeasibility (L175), the
-  first-letter dichotomy (L244), schedule rigidity and the CF ladder (L260,
+- **Fourteen kernel-warranted rows (tier 2).** The reduction (L315) plus the
+  cycle bijection and cycle equation (L1, L2), the C1 packages (L375), the
+  offset-sum telescope (L153), the descent-schema interface and map bridges
+  (L24, L25), the Syracuse wedge price (L142), the windowed-format infeasibility
+  (L175), the chain structure theorem and the last-letter shift (L212, L213),
+  the first-letter dichotomy (L244), schedule rigidity and the CF ladder (L260,
   L261) — each declaration passes the universal axiom audit and renders its
   claim's whole statement, confirmed by non-author audit.
 - **The wall.** Quantified separator theorems pricing what any decisive method
@@ -72,6 +73,10 @@ python math/<area>/<claim>/evidence/main.py --quick
 # the generated ledger and every cross-reference
 tools ledger --check && tools reflint
 ```
+
+The `tools` console script installs with `pip install -e tools`;
+`tools install-hooks` plants the repo-local pre-push backstop (`helm/orders.md`
+standing order 1: no node or operator ever pushes).
 
 Committed outputs carry zero evidentiary weight; the scripts are the record.
 Verification tiers: **2** — the named Lean declaration passes the axiom audit

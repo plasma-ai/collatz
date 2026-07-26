@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:53:23Z
-updated: 2026-07-24T03:53:23Z
+updated: 2026-07-26T15:41:46Z
 ---
 
 # wall/wallb/d4_d5/L249_affine_collapse/evidence
@@ -20,6 +20,15 @@ updated: 2026-07-24T03:53:23Z
 [[wall/wallb/d4_d5/L249_affine_collapse/_index|..]]
 
 [[wall/wallb/d4_d5/L249_affine_collapse/evidence/main.py|main.py]]: ...
+
+[[wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/_index|verify/]]:
+Candidate independent verification code: word-side affine-collapse
+reproduction including negative starts. Deterministic,
+exact arithmetic, exit 0 = all named checks pass. The source report was
+graded void on a reporting-ceremony omission, so this code carries no tier
+or refutation warrant unless a contract-complete pass later adopts it.
+Distinct wallb_verify2 keeper legs are now adopted below;
+adoption is custody only and asserts neither tier nor refutation.
 
 ***
 
