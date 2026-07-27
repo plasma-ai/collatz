@@ -17,7 +17,8 @@ git's job. Figures in USD.
 ## Ceiling
 
 Program: **100,000**, sponsor-committed for the full campaign. The solve
-campaign sails under the full program ceiling. Captain-side orchestration
+campaign sails under the full program ceiling. **The goal is to solve for under
+50,000** — the ceiling is the wall, never the aim. Captain-side orchestration
 (sub-agents, panels) is sponsor-covered separately and does not draw on this
 ledger.
 
