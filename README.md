@@ -50,15 +50,6 @@ definitions — is `wiki/anatomy.md`. The ledger `math/lemmas.md` is generated
 from claim frontmatter; the chart `helm/chart.md` carries the current position
 and ranked routes.
 
-## Where to start
-
-| You are…                    | Start at                                 |
-| --------------------------- | ---------------------------------------- |
-| anyone                      | `helm/chart.md`, then `math/_index.md`   |
-| a mathematician             | `math/lemmas.md`, then the area chapters |
-| an agent joining a campaign | `wiki/anatomy.md`, then `wiki/nodes/`    |
-| checking the formal results | `lean/README.md`                         |
-
 ## Verify everything yourself
 
 Nothing in this repository asks to be trusted; it asks to be re-run.
