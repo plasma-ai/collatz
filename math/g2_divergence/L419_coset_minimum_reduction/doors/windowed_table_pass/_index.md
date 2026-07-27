@@ -2,7 +2,7 @@
 name: g2_divergence/L419_coset_minimum_reduction/doors/windowed_table_pass
 desc: |
   Open door (cheapest promotion): the 18/18 windowed rung/sign
-  table is lane-verified only -- one independent verification
+  table is author-recorded only -- one independent adversarial
   session, owed before any consumer leans on the windowed
   constants; it is the form the flagship needs.
 tags: []
@@ -28,7 +28,7 @@ that produced it. No independent pass ever ran. Until one does,
 no consumer may lean on the windowed constants: the identity
 clauses transfer (see `evidence/`), the table's numbers do not.
 
-**Ways in.** One verification session: recompute the 18 windowed rung/sign
+**Ways in.** One independent recomputation: recompute the 18 windowed rung/sign
 minima independently (the window convention and the chain-dedup rule must be
 taken from the statement's pinned form -- offset-windowed, chain-deduped,
 per-prime, least chain heads), and file the result as an evidence leg on this

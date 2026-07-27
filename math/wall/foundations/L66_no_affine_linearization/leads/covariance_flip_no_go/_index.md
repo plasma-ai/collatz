@@ -1,0 +1,91 @@
+---
+name: wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go
+desc: |
+  Open lead: the flip n -> -n conjugates the two signs' dynamics at
+  every completion, so their covariance algebras are *-isomorphic
+  and every functorial invariant is sign-blind -- and trivially so:
+  Kirchberg-Phillips collapses both shift algebras to O_2, and
+  proper infiniteness erases exactly the ordered K_0 data in which
+  the sign lives. The sign survives only in the concrete pair
+  (defining representation, positivity projection P_+), re-scoping
+  the nonabelian-home door as representation-relative.
+tags: []
+sources:
+  - https://arxiv.org/abs/2411.08084
+status: open
+created: 2026-07-27T00:00:00Z
+updated: 2026-07-27T00:00:00Z
+---
+
+# wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go
+
+[[wall/foundations/L66_no_affine_linearization/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+The flip n -> -n conjugates T_+ to T_- on Z, on Z_2, on Z_2 x Z_3,
+and on the solenoid, so the covariance algebras of the two signs
+are *-isomorphic at every completion: every functorial invariant --
+K-theory, ideal lattice, gauge-KMS simplex, Cartan pair -- is
+sign-blind. Worse than blind, trivial: by
+[[wall/foundations/L30_golden_mean_conjugacy/_index|L30]] the shortcut
+map is the full 2-shift, whose groupoid algebra is O_2 (K_* = 0,
+simple, purely infinite), and the charter map's golden-mean
+Cuntz-Krieger algebra has the same K-theory and the same simplicity,
+hence is again O_2 by Kirchberg-Phillips -- the classification theorem
+itself enforces the blindness. The archimedean potential log|T'|, with
+values {-log 2, log(3/2)}, is sign-identical, so weighted-KMS and
+Ruelle-zeta data are blind too (the operator face of
+[[wall/sign_datum/L154_signed_term_stress_test/_index|L154]]'s shared
+rho).
+
+**The mechanism clause.** Proper infiniteness -- the operator-algebraic
+paradoxical doubling 1 (+) 1 ~ 1 -- is precisely what erases the order
+on K_0: the paradox destroys exactly the ordered and finite data
+(positivity cones, traces, dimension) in which the sign lives. Its
+realness is the mechanism of its blindness. This is a categorical
+fence, not a risk estimate: it upgrades the on-record "weaker risk" of
+the
+[[wall/foundations/L66_no_affine_linearization/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces
+lead]] (generic Cuntz/K-theoretic invariants forget range position) to
+a sweep of the whole functorial layer, and it prices the K_*(O_2) = 0
+risk line recorded beside the index-theorem proposal on
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_cycles/_index|L526's
+unexplored-leads door]].
+
+**Where the sign survives.** In the pair (defining representation,
+positivity projection P_+). Concretely, in the (2,3) Cuntz-Li ring
+algebra on l^2(Z) the Collatz contraction is
+V_pm = s_2^* (P_even + u^{pm 1} s_3 P_odd); the flip
+W: delta_n -> delta_{-n} normalizes the algebra and carries V_+ to
+V_-, but P_+ (the indicator of Z_{>0}) lies in the l^infinity diagonal
+and NOT in the C*-diagonal -- it is not continuous on the profinite
+completion. So the sign first exists in the reducing-subspace lattice
+of the concrete representation, which by Mori's Lemma 4.2.2 IS the
+orbit partition: for 3n - 1 that lattice provably contains at least
+three orthogonal reducing subspaces (the cycle classes of 1; 5, 7, 10;
+17, 25, ...); for 3n + 1, deciding it is the conjecture.
+
+**What this re-scopes.** The
+[[wall/foundations/L66_no_affine_linearization/doors/nonabelian_home/_index|nonabelian-home
+door]]'s question sharpens exactly: the home exists (u is a faithful
+generator there and the abelian kill constructively fails), but norm-
+and algebra-level invariants and every functorial proposal are
+pre-priced dead by this sweep, so the wanted rigidity theorem is
+representation-relative -- about the pair (rep, P_+), never about the
+algebra.
+
+**Upgrade condition.** A half-page flip-conjugacy proof per
+completion; the Kirchberg-Phillips application hypotheses verified at
+corpus grade (they stand author-recorded); the V_pm identity checked
+on basis vectors and P_+ shown outside the C*-diagonal by the
+elementary profinite-discontinuity argument; the twin's three reducing
+subspaces exhibited as explicit orbit-class projections with a machine
+leg, plus the single-class check for 3n + 1 to 10^7. Then the
+lemma-by-lemma sign-covariance audit of the published equivalence
+(sources above): any step that fails covariance secretly consumes the
+sign and becomes an attack point. Any pairing this produces runs
+[[wall/sign_datum/L154_signed_term_stress_test/_index|L154]]'s trap
+check before it is believed.

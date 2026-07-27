@@ -129,7 +129,9 @@ lockdown.
 iteration onward — the sole exception is a node that solves in iteration 1. The
 scout runs the whole time its parent runs, re-surveying as parent and sibling
 work evolves, so the parent is saved from walking bad paths and is steered by
-GRADED leads. It is workflow-powered: width comes from a 5–10 agent fan-out at
+GRADED leads. It is the tree's breakthrough-hunter: the problem falls only to
+arguments it has not yet met, and the standing fan-out is where the tree first
+sights them. It is workflow-powered: width comes from a 5–10 agent fan-out at
 SURVEY, never from thinning the read. It produces leads, not verified claims, so
 it carries no crew-REVIEW audit movement and speaks Tier-0 language throughout.
 
@@ -192,9 +194,10 @@ skeleton, a scout's NODE.md names its target claims and charges two standing
 hunts: the approach ladder — graded material files into the targets' `leads/`
 and `routes/` folders per [[anatomy]], REVIEW's filing pen — and the
 reformulation quarry: related concepts that could become equivalent or stronger
-statements than the target, letting attack nodes bring foreign tools to bear;
-every such lead states its implication direction and prices its bridge
-obligation per [[anatomy]]'s reformulation-entry contract.
+statements than the target, letting attack nodes bring foreign tools to bear — a
+hunt for the kill, never a collection of curiosities; every such lead states its
+implication direction and prices its bridge obligation per [[anatomy]]'s
+reformulation-entry contract.
 
 ## The steward type
 

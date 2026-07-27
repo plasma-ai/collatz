@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-26T09:23:52Z
+updated: 2026-07-27T00:00:00Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure/leads/compact_never_dip_skeleton
@@ -57,3 +57,8 @@ not. The lead reopens only with +1-dependent threshold cylinders and
 a uniform height/integrality theorem returning a bounded positive
 representative; any construction using the L47 survival cocycle
 alone stays closed by L48.
+
+The choice-flavored literal form of the same instinct is separately
+dead -- conservativity, absoluteness, limit-computability, with no
+reopening condition -- at the sibling grave
+[[g2_divergence/b1/L9_bad_set_structure/leads/choice_conservativity_grave/_index|choice_conservativity_grave]].

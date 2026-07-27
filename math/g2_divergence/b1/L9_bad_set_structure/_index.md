@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-07-26T09:40:56Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure
@@ -75,10 +75,14 @@ form), the Syr bridge on odds, orbit-minimum agreement, forward-closure
 invariance, trivial-cycle exhibits, small-scale floor consistency, and the full
 (a)/(c)/(d) structure theory exercised on the inhabited 3n-1 cousin.
 
-[[g2_divergence/b1/L9_bad_set_structure/leads/_index|leads/]]:
-Leads of L9: the dead compact never-dip skeleton -- the
-compactness transmutation of the diagonalization idea, killed by
-the L47/L48 coefficient-vs-threshold split.
+[[g2_divergence/b1/L9_bad_set_structure/leads/_index|leads/]]: Leads of L9: the dead choice-conservativity grave (no reopening
+condition for the literal form; the arithmetic-hierarchy ledger
+banked), the dead compact never-dip skeleton (the
+coefficient-vs-threshold split), the Furstenberg slicing import
+(the one proved instance of the required statement shape, with
+its invariance-transport bridge obligation), and the
+Erdos-ternary pre-test (the banked table's discovered consumer,
+the cheapest flagship of the non-realization statement class).
 
 [[g2_divergence/b1/L9_bad_set_structure/routes/_index|routes/]]:
 Routes of L9: the dead annealed Kesten tree bound -- the killed

@@ -52,7 +52,7 @@ tier: 1
 depends_on:
   - L268
 created: 2026-07-23T23:10:00Z
-updated: 2026-07-23T23:13:06Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # g2_divergence/zeta/L269_realized_zeta_atomicity
@@ -77,6 +77,13 @@ checks, fresh reduced-depth census bookkeeping (ray counts, log-zeta
 coefficients, corrected Mobius display plus the spurious-factor mutation check),
 and the determinant packaging by two independent exact routes with trace and
 exp-log legs, on fresh atoms and on the pinned full-depth atom sets.
+
+[[g2_divergence/zeta/L269_realized_zeta_atomicity/leads/_index|leads/]]: Leads of L269: one open observation -- the audit obligation on
+the published Fredholm-index bound for cycle count
+(Berg-Meinardus; Neklyudov, in-library), with the twin as the
+acceptance test: any sound reading must output at least 3 on
+3n-1, and a mechanism blind to the difference is recorded as
+vacuous.
 
 ***
 

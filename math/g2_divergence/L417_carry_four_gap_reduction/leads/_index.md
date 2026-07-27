@@ -2,13 +2,16 @@
 name: g2_divergence/L417_carry_four_gap_reduction/leads
 desc: |
   The claim's lead folder: durable graded observations on the
-  carry-face reduction -- currently the undecidability compass
-  pricing where machine reformulations place the +1. Tier-0 by
-  construction; one directory per idea.
+  carry-face reduction -- the undecidability compass pricing where
+  machine reformulations place the +1, and its geometric sibling
+  fence: no vertex-transitive, purely 2-3-symbolic machine exists
+  (Eskin-Fisher-Whyte), so every good machine must carry the
+  archimedean seat. Tier-0 by construction; one directory per
+  idea.
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-27T00:00:00Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction/leads
@@ -24,17 +27,29 @@ transition rule has moved it into the section, never killed it.
 Calibrates which machine reformulations can open tools. Tier-0
 lead material, not probed.
 
+[[g2_divergence/L417_carry_four_gap_reduction/leads/efw_archimedean_seat_fence/_index|efw_archimedean_seat_fence/]]: Open lead: the geometric half of the machine-design
+law whose undecidability half the complexity-transfer compass
+carries. By Eskin-Fisher-Whyte, DL(m,n) with m != n is not
+quasi-isometric to any finitely generated group, so a
+vertex-transitive, purely 2-3-symbolic Collatz machine -- a
+group-like model of DL(2,3) -- cannot exist: every good machine
+must carry the archimedean seat. One citation pre-kills the
+cheapest machine shape. Tier-0, citation to verify.
+
 ***
 
-One lead stands on this claim, open: the undecidability compass,
-which reads Conway's generalized-Collatz undecidability and the
-tag-system simulation as placement facts -- every computational
-costume carries the +1 as the same affine defect, so a
-reformulation that removes the carry from the transition rule has
-moved it into the section, never killed it. Its value is
-calibration, not instrument: it judges machine reformulations by
-where they place the +1 and what tools that placement opens, and
-it endorses the statement-work route filed beside it. What would
-sharpen it is its recorded upgrade -- the costume table (FRACTRAN,
-tag, transducer, borrow machine, affine walk) against +1
-placement and the one tool class each placement opens.
+Two leads stand on this claim, both open -- the two halves of one
+machine-design law for the reformulation quarry. The undecidability
+compass reads Conway's generalized-Collatz undecidability and the
+tag-system simulation as placement facts: every computational costume
+carries the +1 as the same affine defect, so a reformulation that
+removes the carry from the transition rule has moved it into the
+section, never killed it; its value is calibration -- judge machine
+reformulations by where they place the +1 and what tools that
+placement opens. The Eskin-Fisher-Whyte fence is the geometric half:
+no vertex-transitive, purely 2-3-symbolic machine exists at all, so
+every costume the compass grades must also carry the archimedean
+seat. What would sharpen the pair is the compass's recorded upgrade --
+the costume table (FRACTRAN, tag, transducer, borrow machine, affine
+walk) against +1 placement and the tool class each placement opens,
+with the fence as a standing row.

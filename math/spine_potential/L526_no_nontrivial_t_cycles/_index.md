@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L526.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-26T09:40:56Z
+updated: 2026-07-27T00:12:28Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles
@@ -28,10 +28,14 @@ and the floor buy), genuinely new arithmetic past the proved barriers
 (Delta-consuming instruments, the next S-unit word stratum), and the unhandled
 wild primes.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|leads/]]: Leads of L526:
-the signed Schreier geometry observation -- Kohl's three-involution group with
-the exact orbit/component correspondence, its five-orbit signed calibration, and
-the reduction of descent and ball statistics to T-dynamical data.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|leads/]]: Leads of L526: the ambient class-transposition sandwich (the
+amenable affine shadow vs paradoxical CT_{2,3}(Z), parity the
+separating piece structure); the signed Schreier geometry (open)
+-- Kohl's three-involution group, exact orbit/component
+correspondence and signed calibration -- and the dead
+geometric-group-theory instrument ledger: BNS/Sigma criticality,
+word-language growth, and non-contracting self-similar
+machinery, each with obstruction and reopening condition.
 
 ***
 

@@ -121,12 +121,12 @@ carried by the two fresh passes upstream, not by a cold session of its own. None
 of these substitutes for another, none repeats another's work, and none earns a
 tier.
 
-ATTACK, CONVERGE, and RESOLVE carry one charge in three seats: do your best to
-solve the problem in full. The names differ so an operator can read the loop at
-a glance; the difference in the work is inheritance — ATTACK opens cold on the
-pose, CONVERGE inherits the assault and must verify every claim before standing
-on it, RESOLVE inherits both and anchors the finish — the filing pen is
-REVIEW's. None of the three is a janitor for the one before it.
+ATTACK, CONVERGE, and RESOLVE carry one charge in three seats: solve the problem
+in full. The names differ so an operator can read the loop at a glance; the
+difference in the work is inheritance — ATTACK opens cold on the pose, CONVERGE
+inherits the assault and must verify every claim before standing on it, RESOLVE
+inherits both and anchors the finish — the filing pen is REVIEW's. None of the
+three is a janitor for the one before it.
 
 Because the loop never varies, an iteration's price is a constant of the design:
 five attached seats on one cached thread, one agent invocation each (sync mode
@@ -159,28 +159,37 @@ the structural level of the problem the node owns: the root attacks the whole
 problem's structure — the reductions, the decompositions, the spine; a front or
 any coordinating manager attacks its kill's shape — the cross-claim structure
 and the area-level mechanisms the kill turns on; a leaf attacks its posed
-sub-problem, at whatever depth the pose runs. A sub-problem discovered below a
-node's altitude is spawn material — recorded, priced, given to a child — never
-the node's next pose: a parent that burrows buys leaf work at a manager's price
-while its subtree spends unsteered, and a leaf that climbs re-derives structure
-its parent owns — a frame a node believes wrong goes up by radio, never into its
-own swing. A heavy-MANAGE iteration poses a smaller question at the same height,
-never a borrowed child's problem. The door-parent rule quoted above is this
-law's instance, not its exception: the door is that parent's altitude. And
-altitude is why the invariant pays — the swing is the node's steering
-instrument: what the attack learns structurally is the evidence REVIEW's steer
-names and MANAGE's re-aims, spawn charges, and kill calls spend, so a parent's
-attack whose findings could not change how the subtree is steered was posed
-below altitude. A pose names its altitude; a steer cites the swing. One dip is
-legal: a below-altitude obstruction squarely on the node's own critical path,
-with no child to own it and none worth commissioning, is attacked at the node's
-own hand, posed by name and priced as a dip — and a second consecutive dip at
-the same spot is a child that should exist, a decomposition defect fixed at
-MANAGE (a leaf's by its parent), never a working altitude. The law binds the
-attack chain, so the scout and the stewards fall outside its subject: the scout
-hunts leads at whatever depth they live — its whole product is spawn material
-for the consumer's triage — and a steward owns a task, never a problem; neither
-holds an altitude.
+sub-problem, at whatever depth the pose runs. And height is held for composing:
+a coordinating seat is where the subtree's standing results meet, so its swing
+assembles them — cross-claim synthesis toward the object its kill still lacks —
+and a parent whose swings only survey the level holds the altitude without
+spending it. A sub-problem discovered below a node's altitude is spawn material
+— recorded, priced, given to a child — never the node's next pose: a parent that
+burrows buys leaf work at a manager's price while its subtree spends unsteered,
+and a leaf that climbs re-derives structure its parent owns — a frame a node
+believes wrong goes up by radio, never into its own swing. A heavy-MANAGE
+iteration poses a smaller question at the same height — a composition of what
+the subtree just landed is the natural one — never a borrowed child's problem.
+The door-parent rule quoted above is this law's instance, not its exception: the
+door is that parent's altitude. And altitude scales the target, never the
+ambition: at every altitude the pose is a kill — the leaf owes its sub-problem
+the same finality the root owes the theorem, and an argument of a kind the
+problem has not met exists at every scale — so composition and obsession read
+down the same way: a leaf composes its own standing results and returns to its
+own wound. And altitude is why the invariant pays — the swing is the node's
+steering instrument: what the attack learns structurally is the evidence
+REVIEW's steer names and MANAGE's re-aims, spawn charges, and kill calls spend,
+so a parent's attack whose findings could not change how the subtree is steered
+was posed below altitude. A pose names its altitude; a steer cites the swing.
+One dip is legal: a below-altitude obstruction squarely on the node's own
+critical path, with no child to own it and none worth commissioning, is attacked
+at the node's own hand, posed by name and priced as a dip — and a second
+consecutive dip at the same spot is a child that should exist, a decomposition
+defect fixed at MANAGE (a leaf's by its parent), never a working altitude. The
+law binds the attack chain, so the scout and the stewards fall outside its
+subject: the scout hunts leads at whatever depth they live — its whole product
+is spawn material for the consumer's triage — and a steward owns a task, never a
+problem; neither holds an altitude.
 
 Proportionality is the same discipline read downstream, not its repeal: effort
 at ATTACK is always full; after it, VERIFICATION spend follows the product.
@@ -197,7 +206,10 @@ the same law: a turn runs as long as its pose is still paying — a
 breakthrough-sized pose earns its hours, and a bounded chore ends when its
 done-condition lands. Ending early with the job done is discretion; stretching a
 done job is padding; and a big pose abandoned at the first plateau is the
-costliest cut of all.
+costliest cut of all — a plateau is not a done-condition: a pose has stopped
+paying only when pushing past the flat proves it, never when the flat appears,
+and a run of bounded chores posed where a kill stands open is the same cut in
+slow motion.
 
 ## The cache rationale
 

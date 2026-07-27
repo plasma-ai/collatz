@@ -51,7 +51,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-07-23T22:20:41Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # wall/foundations/L30_golden_mean_conjugacy
@@ -71,6 +71,11 @@ k = 14), the substitution round trip and golden-mean parsing counted against
 Fibonacci, the itinerary identity pi = psi o Q with the no-11 certificate, the
 preimage-count shadow mod 2^k, the exact-Fraction Markov ledger with the
 nonatomicity bound, and the Haar defect counts.
+
+[[wall/foundations/L30_golden_mean_conjugacy/leads/_index|leads/]]: Leads of L30: the Matthews cousin falsifiers -- proved divergent
+trajectories of generalized 3x+1 maps with provably non-generic
+distribution, upgrading the conjectural 5x+1 display to a
+theorem-grade fence against a.e.-to-pointwise transfer.
 
 ***
 

@@ -93,7 +93,10 @@ never refuted here.
 **Nothing to audit is an honest verdict.** A product with no claim of record --
 pure management, scaffolding, record failures all the way down -- gets no
 manufactured claim to bless: the verdict is `NO-OP`, naming what the iteration
-did instead, and the wrap-up below still runs in full.
+did instead, and the wrap-up below still runs in full. Honest, never free:
+every plan poses an attack, so a NO-OP names a swing that left nothing of
+record -- the grade below says why, and consecutive NO-OPs are a drift alarm
+the next PLAN answers, never a rhythm.
 
 **Land the verdict the moment you reach it.** Append it to
 `$MEMORY_DIR/audits.md` (if absent, create it with `desc:` frontmatter and run
@@ -148,25 +151,38 @@ sign-site it priced, its fences, its done-condition -- and where it stalled.
 Grade the pose too: a sub-problem satisfiable by anything is a token pose, a
 graded miss with a failed attack's standing; a result the published literature
 already holds, re-derived without noticing, grades the same way (the records
-carry the novelty facts); a suspiciously instant or empty "success" is a failure
-to investigate, never a result to book. Every line of work gets a verdict --
-continue, with what advanced and what blocks it, or dead per the door law above
--- the steer MANAGE (when the node has one) and the next PLAN consume: you steer
-the problem, MANAGE the subtree; new mathematics belongs to the next pose.
-The steer carries what the attack settled structurally -- which decomposition
-held, which mechanism carried, which route ran thin -- per the altitude law
-of `wiki/nodes/steps.md`: the swing is the steering instrument, and a pose
-whose findings could not have changed the steer sat below altitude and grades
-with a token pose's standing -- child-sized work swung with no dip named in
-the plan grades the same way.
+carry the novelty facts); a suspiciously instant or empty "success" is a
+failure to investigate, never a result to book. Every line of work gets a
+verdict -- won, its pose's done-condition met and the product filed at its
+earned rung; continue, with the distance left to its kill and what blocks it;
+or dead per the door law above -- the steer MANAGE (when the node has one) and
+the next PLAN consume: you steer the problem, MANAGE the subtree; new
+mathematics belongs to the next pose. A continue is not one grade -- grade
+distance first: a done-condition landed or a breakthrough carried whole
+outranks the best-documented miss, a route killed clean is settled ground, and
+a full-altitude swing that missed outranks a safe hit that settled nothing --
+the sharp post-mortem is every miss's duty, never its credit toward done. The
+steer carries what the attack settled structurally -- which decomposition held,
+which mechanism carried, which route ran thin -- per the altitude law of
+`wiki/nodes/steps.md`: the swing is the steering instrument, and a pose whose
+findings could not have changed the steer sat below altitude and grades with a
+token pose's standing -- child-sized work swung with no dip named in the plan
+grades the same way. And name what the product composes with: the standing
+claims a surviving result now connects to and the path it shortens -- or that
+it connects to nothing yet, said plainly. A corpus that only gains rows is not
+gaining ground; the connection named here is pose material the next PLAN
+spends.
 
 **Tier honesty and promotion staging.** This step earns no tier and nodes never
 self-promote: a claim goes load-bearing only through the late bulletproof gate
 -- an isolated verify child or an operator workflow. Stage survivors mature
 enough for that gate as a promotion-candidates list in the post-mortem below,
-for the NEXT PLAN to price a verify child -- flag, never fire. Never state a
-tier without its `math/lemmas.md` row (foundations cite ledger rows per your
-pointer block); Tier-0 language for everything not yet gated.
+for the NEXT PLAN to price a verify child -- flag, never fire. Staging is the
+default for survivors: one held back names the maturity it lacks, and a claim
+the route ahead leans on left unstaged is a steer defect -- nothing settles
+into tier-0 comfort. Never state a tier without its `math/lemmas.md` row
+(foundations cite ledger rows per your pointer block); Tier-0 language for
+everything not yet gated.
 
 **Sweep the mechanics.** Review the diff (`git status`, `git diff`); fix
 mistakes and style violations, and re-validate. Run
@@ -181,10 +197,10 @@ get there. Project-wide learnings go in `$WIKI_DIR`, never node memory, then
 fire-and-forget, never pausing on a reply:
 `fractal radio send "<note>" --parent --subject="<subject>" --priority=<0-10>`.
 
-**Post-mortem.** Append a `## Post-Mortem` section (accomplishments, deviations,
-the continue/dead verdicts, the staged promotion candidates, next-iteration
-notes) to each of this iteration's plans (`fractal plan list` names them); an
-adopted plan gets the append, noted.
+**Post-mortem.** Append a `## Post-Mortem` section (accomplishments,
+deviations, the won/continue/dead verdicts, the staged promotion candidates,
+next-iteration notes) to each of this iteration's plans (`fractal plan list`
+names them); an adopted plan gets the append, noted.
 
 **Fingerprint last -- after ALL writes.** With the filings, corrections, fold,
 and post-mortem on disk, compute the audited-state token and record it on your

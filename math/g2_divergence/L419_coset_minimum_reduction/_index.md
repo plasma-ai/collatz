@@ -125,7 +125,7 @@ refiled in this corpus), so the claim's warrant lives
 OUTSIDE the tree; the composed reduction itself has had no
 independent adversarial pass. Carried caveats, verbatim from the
 record: the windowed table (18/18 rung/sign points) is
-lane-verified only, NOT independently verified -- the cheapest
+author-recorded only, NOT independently verified -- the cheapest
 promotion on the road, owed before any consumer leans on the
 windowed constants; the scope fences do not yet overlap cleanly
 (locked-block conductors at q ~ #arcs sit beyond the ladder
@@ -156,7 +156,7 @@ here asserts the windowed table's constants.
 
 - [ ]
   [[g2_divergence/L419_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
-  -- the 18/18 windowed table is lane-verified only; owed before any consumer
+  -- the 18/18 windowed table is author-recorded only; owed before any consumer
   leans on the windowed constants.
 - [ ]
   [[g2_divergence/L419_coset_minimum_reduction/doors/scope_fence_overlap/_index|scope_fence_overlap]]

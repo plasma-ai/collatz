@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-26T09:40:56Z
+updated: 2026-07-27T00:00:00Z
 ---
 
 # wall/foundations/L66_no_affine_linearization/leads/sarithmetic_affine_home
@@ -98,7 +98,11 @@ cusp-excursion lead and the anti-diagonal fiber-cocycle lead on
 [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|L527's
 tower door]], and the Busemann-point entry on
 [[spine_potential/L529_no_divergent_orbit/doors/unexplored_leads_cross_gap/_index|L529's
-cross-gap door]]. No novelty is claimed for the geometry (horocyclic
+cross-gap door]], and the placement of this amenable pole against
+its paradoxical counterpart -- Kohl's CT_{2,3}(Z), where the
+parity-branching piece structure closes into a group -- on
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|L526's
+ambient sandwich lead]]. No novelty is claimed for the geometry (horocyclic
 products of trees with H^2 and S-arithmetic affine lattices are
 standard machinery); only its use against this wall is untested.
 

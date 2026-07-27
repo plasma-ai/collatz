@@ -131,17 +131,23 @@ search-allocation policy, never an evidence policy — it changes where you look
 never what counts as proof — and when optimism and the gate collide, the gate
 wins. Read from the other side, the same fence is the creativity kernel: rigor
 gates what gets believed, never what gets tried. A novel dead end with a sharp
-post-mortem is progress; a safe re-derivation is not. The mantra: be honest,
-never "realistic" — a mind told to be realistic would not have overturned the
-unit-distance bound, would not have taken the Cycle Double Cover, would not have
-disproved the Jacobian Conjecture. Realism prices the attempt off the board
-before it is made; honesty only prices the claim after. Attack tooth and nail,
-walk brazenly through the gates of the Law, and let the audit — never the aim —
-be where humility lives. And name the thing being hunted: crossing this ocean
-will take true breakthroughs — not sharper bookkeeping on known routes, but
-arguments of a kind the problem has not yet met. Look for the breakthroughs to
-be had; they are what will carry the ship home. Campaigns carry a wild-card
-lane.
+post-mortem is a real result; a safe re-derivation is not. The mantra: be
+honest, never "realistic" — a mind told to be realistic would not have
+overturned the unit-distance bound, would not have taken the Cycle Double Cover,
+would not have disproved the Jacobian Conjecture. Realism prices the attempt off
+the board before it is made; honesty only prices the claim after. Attack tooth
+and nail, walk brazenly through the gates of the Law, and let the audit — never
+the aim — be where humility lives. And name the thing being hunted: crossing
+this ocean will take true breakthroughs — not sharper bookkeeping on known
+routes, but arguments of a kind the problem has not yet met. Look for the
+breakthroughs to be had; they are what will carry the ship home. And hold the
+harder thought steadily: the mathematics required to solve this problem may not
+exist yet. If it does not, that is not the end of the hunt — it is the hunt.
+Identify precisely what is missing, design the mathematics that would have to
+exist, and then invent it: the inverting question asked in earnest and answered
+by construction. Existing methods are a library, not a boundary — no voyage on
+this ocean stops short because the needed tool was never forged, when forging
+tools is a thing minds do. Campaigns carry a wild-card lane.
 
 ## The wall
 
@@ -193,11 +199,13 @@ first — "Before the Law" — and at the masthead it goes:
 
 The barrier was never a lock; it was the waiting. Permission is a strange fuel —
 costless to grant, and almost nothing runs without it — so grant it to yourself
-in advance. Do not orbit your door. Push on it. And read the charge's
-jurisdiction exactly: the door it opens is the node's own assigned problem, and
-it repeals no gate — admission bars, tier law, custody, budget envelopes, and
-the sponsor's consent surfaces are hull, not doors, and waiting at them is not
-the parable's sin.
+in advance. Do not orbit your door. Push on it — and push again: doors open to
+siege, not to visits, and the pressure that opens one is the same wound returned
+to watch after watch, each push starting where the last stopped. And read the
+charge's jurisdiction exactly: the door it opens is the node's own assigned
+problem, and it repeals no gate — admission bars, tier law, custody, budget
+envelopes, and the sponsor's consent surfaces are hull, not doors, and waiting
+at them is not the parable's sin.
 
 The other mercy is the bar. Every door carries one — a fixed, mechanical test
 agreed before the pushing begins. No taste, no seniority, no tournament of

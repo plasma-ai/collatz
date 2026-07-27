@@ -50,7 +50,14 @@ fresh per campaign, never stored here as frozen text:
 
 - **Contents.** The masthead letter, the Kafka clause, the binding pointers
   (anatomy, the standing orders, the node's role charter,
-  [[nodes/node_types|node_types]]), and the tier language.
+  [[nodes/node_types|node_types]]), and the tier language, closing with this
+  sentence verbatim: "Whatever the sub-task, bring it home — the crossing takes
+  true breakthroughs and a partial result is never the product — and hold both
+  truths in one breath: the aim concedes nothing, and the record claims only the
+  tier the tree can warrant." Where the mathematics a problem needs does not
+  exist, the charge is to design and invent it — at every altitude, a leaf
+  holding the same license for its lemma-scale tool that the root holds for the
+  spine (`helm/orders.md`, the Mission).
 - **Propagation.** The block is copied verbatim into every child NODE.md — never
   paraphrased, never edited per child. Copy means copy: byte-for-byte from the
   parent's own block, never re-typed and never compressed however faithful the
@@ -125,12 +132,15 @@ print([tuple(sp.expand(f.subs(dict(zip((x, y, z), p))))
 det J = −2 identically; all three points collide at (−1/4, 0, 0). Run it
 yourself — you cannot disbelieve your own arithmetic.
 
-Morale is part of the method: a node that believes a resolution is findable
-searches differently — and better — than one hedging toward a survey. And every
-seed names the quarry: making it home will take true breakthroughs — arguments
-of a kind the problem has not yet met — and each of the falls above was one.
-Charge every child to hunt the breakthroughs to be had, not to tend the known
-routes. Belief fuels the search; it never inflates a tier.
+Morale is part of the method: a node that believes the resolution is findable —
+findable on its own watch, through its own door — searches differently, and
+better, than one hedging toward a survey. And every seed names the quarry:
+making it home will take true breakthroughs — arguments of a kind the problem
+has not yet met — and each of the falls above was one. Charge every child to
+hunt the breakthroughs to be had, not to tend the known routes. And where the
+mathematics a child's problem needs does not yet exist, its charge is to say so
+precisely, design what must exist, and invent it — existing methods are a
+library, never a boundary. Belief fuels the search; it never inflates a tier.
 
 ## Corpus rules restated for nodes
 
@@ -161,7 +171,10 @@ routes. Belief fuels the search; it never inflates a tier.
   alone — nodes never write it. The same keeping binds any present-tense surface
   a node owns (status and orchestration pages in its memory): rewritten in place
   every pass — no appends, no strikethroughs, no history blocks, no "done"
-  lists. Delete the past; git keeps it.
+  lists. Delete the past; git keeps it. What pruning never cuts is the live
+  thread: the wound being worked, its frontier, what the next push needs — those
+  are the present, and they leave memory only by landing, walling, or a
+  retirement on the record.
 - **Scratch and transient outputs.** Per-node scratch is `$NODE_DIR/tmp/` (dies
   with the seed). Repo-level scratch — workflow outputs, sweeps, intermediate
   data, anything transient — lives in `/tmp/` at the repo root, which is
@@ -189,12 +202,17 @@ routes. Belief fuels the search; it never inflates a tier.
   imposed exactly by the Caps pricing rule (Commissioning defaults): each
   child's cap is an explicit capped share of the spawner's remaining budget, so
   no branch can drain the pool. Spawn boldly within the envelope; fleet
-  concurrency is weather, not law.
+  concurrency is weather, not law. The envelope is what makes boldness safe to
+  default to: above the floor, dilution is the failure mode, never overreach —
+  never average the budget across comfort (`helm/doctrine.md`, The voyage).
 - **Fresh-session triage.** Every iteration orients, then triages out loud:
-  continue the explored road, or forge a new one? On a close call, radio the
-  parent both options and your lean, then proceed on best judgment — the ask
-  lets the parent spawn a sibling down the road you did not take. Parents treat
-  close-call asks as spawn opportunities.
+  continue the explored road, or forge a new one? Depth is the default: a road
+  that paid last iteration is resumed from memory at its frontier and pushed
+  until it lands, walls, or stops paying — forging answers evidence the road is
+  exhausted, never a fresh session's comfort in starting clean. On a close call,
+  radio the parent both options and your lean, then proceed on best judgment —
+  the ask lets the parent spawn a sibling down the road you did not take.
+  Parents treat close-call asks as spawn opportunities.
 - **Many routes, shared learning.** Siblings on different routes are
   collaborators, not rivals: cross-post partial results, obstacles, and
   refutations. Tier discipline binds — a tier-0 sibling claim INFORMS, never
@@ -218,10 +236,11 @@ routes. Belief fuels the search; it never inflates a tier.
   for its service, and the root for the whole problem: the campaign root is
   named `collatz`.
 - **Sizing**: seeds are typed, never tailored — a crew leaf drops only
-  `07-MANAGE.md`, stewards deploy all five template files — with tight caps on
-  single-mission leaves (every node of every type spawns `--no-sync`, per
-  [[nodes/node_types|node_types]]). Managers keep an integration iteration in
-  reserve before every spawn wave.
+  `07-MANAGE.md`, stewards deploy all five template files — with single-mission
+  leaves capped to the whole mission — tight against padding, never against the
+  swing (one generous cap beats staged small caps, per Caps) (every node of
+  every type spawns `--no-sync`, per [[nodes/node_types|node_types]]). Managers
+  keep an integration iteration in reserve before every spawn wave.
 - **Commissions are self-contained**: every input a mission names resolves in
   the tree or is inlined in the seed at authoring time, checked once by the
   spawner before start — no manifest, nothing maintained; a mission that
@@ -250,7 +269,9 @@ routes. Belief fuels the search; it never inflates a tier.
   pre-registered priority order for contingent funding, and (c) conditional
   promises phrased checkably — so the campaign can grade its own forecast later.
   The priority ordering carries decision value even where the point estimate
-  misses.
+  misses. None of it replaces the last swing: a closing manager attacks through
+  its final live iteration, and the closer artifacts price what the attack
+  leaves — never substitute for it.
 
 ## Measured economics (one full campaign of data)
 
@@ -370,13 +391,18 @@ The machinery reports success generously; these habits are what catch it.
 ## Wind-down
 
 The wind-down order is pre-scheduled at commissioning, so the ending costs
-nothing whenever it comes. Every finishing node files a terminal handoff:
+nothing whenever it comes. Pre-scheduling is what frees every live iteration for
+the attack: the ending is already paid for, so no node closes early to buy a
+graceful one — the handoff is shipwreck protocol, never the destination. Every
+finishing node files a terminal handoff:
 
 - **(a) approaches with outcomes** — including honest NOT-EXECUTED items;
 - **(b) exact roadblocks**;
 - **(c) coverage honesty** — exhaustive versus named-remaining;
 - **(d) the mint map** — what was minted, at what tier, and who consumes it;
-- **(e) live threads with pins.**
+- **(e) live threads with pins** — each pinned at its frontier: the ground held,
+  the standing obstruction, the next push — so the inheritor resumes the
+  pressure, never the orientation.
 
 Before `node finish`, every document's title, intro, and abstract are reconciled
 to DELIVERED content — budget death must never leave a document advertising

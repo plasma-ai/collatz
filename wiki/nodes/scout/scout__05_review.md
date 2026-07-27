@@ -89,17 +89,20 @@ missing evidence named as the note's open question):
 
 - **Worth a node** -- the evidence shows a live route AND you can pose the
   concrete sub-problem a child would attack. The entry carries the posed
-  sub-problem, why the evidence clears the bar, and enough shape (fences, a
-  done-condition sketch) that the parent can price and spawn without re-deriving
-  your reasoning. Before booking this grade, read the decisive evidence out of
-  its artifact on disk -- a remembered result is a citation, not a check, and
-  never book a number you did not just read from an artifact or, when no
-  artifact carries it, run yourself.
-- **Worth a note** -- a durable observation worth the record but not a node yet:
-  where it points, what it rests on, and what would upgrade it. A lead
+  sub-problem, why the evidence clears the bar, what its landing would buy the
+  target claim's kill, and enough shape (fences, a done-condition sketch) that
+  the parent can price and spawn without re-deriving your reasoning. Before
+  booking this grade, read the decisive evidence out of its artifact on disk --
+  a remembered result is a citation, not a check, and never book a number you
+  did not just read from an artifact or, when no artifact carries it, run
+  yourself.
+- **Worth a note** -- a durable observation worth the record but not a node
+  yet: where it points, what it rests on, and what would upgrade it. A lead
   EXPERIMENT never probed (`not-probed` in its `SUMMARY.md`) and you cannot yet
   kill or promote files here, marked as such, so a later iteration can pick it
-  up.
+  up. Never the comfortable middle: a lead whose evidence clears the node bar
+  files worth-a-node -- an under-grade buries a live route as surely as an
+  over-grade invents one.
 - **Dead** -- with the obstruction stated precisely enough that nobody re-walks
   the path, the killing evidence in the entry, and -- when the death is not
   airtight -- the opt-in condition that would reopen it.

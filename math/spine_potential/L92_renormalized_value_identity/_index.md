@@ -33,7 +33,7 @@ tier: 1
 lean: Collatz.L92.claim
 depends_on: []
 created: 2026-07-23T12:20:00Z
-updated: 2026-07-23T12:14:40Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # spine_potential/L92_renormalized_value_identity
@@ -54,6 +54,13 @@ Machine evidence for L92: exact identity checks on high-excursion and cousin
 orbits, a level-W marginal-prefix sweep with a real-parameter band probe, the
 deep-shadow marginal witness, the box-graph data, cycle drift, and mutation
 falsifiability.
+
+[[spine_potential/L92_renormalized_value_identity/leads/_index|leads/]]: Leads of L92: one open observation -- the archimedean-primitive
+uniqueness candidate, a cheap kill-lemma extending the wall's
+pricing to the forward real channel: the renormalized value read
+at infinity is the forward coboundary primitive, exists exactly
+on the divergence window, and is claimed unique among bounded
+forward-determined affine-equivariant real coordinates there.
 
 ***
 

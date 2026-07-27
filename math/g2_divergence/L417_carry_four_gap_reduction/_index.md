@@ -82,7 +82,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-26T12:05:00Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction
@@ -100,10 +100,13 @@ deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
 integer power certificates; the quoted registry constants are named hypotheses,
 not re-derived. Exit 0 = green (~2 s).
 
-[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]: The claim's
-lead folder: durable graded observations on the carry-face reduction --
-currently the undecidability compass pricing where machine reformulations
-place the +1. Tier-0 by construction; one directory per idea.
+[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+carry-face reduction -- the undecidability compass pricing where
+machine reformulations place the +1, and its geometric sibling
+fence: no vertex-transitive, purely 2-3-symbolic machine exists
+(Eskin-Fisher-Whyte), so every good machine must carry the
+archimedean seat. Tier-0 by construction; one directory per
+idea.
 
 [[g2_divergence/L417_carry_four_gap_reduction/routes/_index|routes/]]: The claim's
 route folder: researched, actionable approaches to the four-gap reduction's

@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L529.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # spine_potential/L529_no_divergent_orbit
@@ -26,6 +26,14 @@ updated: 2026-07-24T12:22:14Z
 target's single way in: the two-horn factoring -- no corpus instrument attacks
 divergence whole; every known route kills the tower horn and the top-density
 horn separately and assembles this claim from the partition.
+
+[[spine_potential/L529_no_divergent_orbit/leads/_index|leads/]]: Leads of L529: one open observation -- the dissipative
+skew-product frame, the nonsingular/infinite-ergodic coordinate
+in which the twins are type II_1 on Z_2 and type III_1 flavored
+once the archimedean place is adjoined, and divergence is a
+marked null-lattice orbit escaping against the a.e. drift of an
+exactly invariant measure, with the Aaronson/Atkinson fences and
+the L30-grade quarantine carried on its face.
 
 ***
 

@@ -40,7 +40,7 @@ status: refuted
 tier: 1
 depends_on: [L150, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-07-23T21:58:47Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # g2_divergence/b1/L161_true_pessimal_exponent
@@ -54,6 +54,9 @@ by the gap z^4(1-z^4)/(1-z^6) > 0, so the true floor is L150's bracket) and the
 self-contained re-derivation of the surviving certificate layer:
 placement-minimum mechanism, six mass certificates, exact atlas identities,
 robustness NOs.
+
+[[g2_divergence/b1/L161_true_pessimal_exponent/_refutation|_refutation]]: The refutation of the headline as stated: Lemmas R1 and R2 and the
+witness at 13 -> 17, extracted per the corpus's refutation-file law.
 
 [[g2_divergence/b1/L161_true_pessimal_exponent/evidence/_index|evidence/]]:
 Machine evidence for L161: the fence-failure witness (13 -> 17 shift-2) and

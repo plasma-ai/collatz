@@ -150,7 +150,8 @@ UNCOMMITTED) and send one note:
   ledger it was read from -- same leads, same grades, same tags.
 - When nothing survived, say so plainly, naming the dominant failure mode: a
   null survey steers as much as a hit, and silence is indistinguishable from a
-  dead scout.
+  dead scout. The equality is the report's, never the hunt's: the next survey
+  still swings for the breakthrough.
 - Tranche arithmetic, from the recorded spend, never an estimate: if the
   remaining budget covers less than one more fully priced iteration (fan-out
   + weave + EXPERIMENT + REVIEW + COMMIT at the line-item price PLAN

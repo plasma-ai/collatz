@@ -48,32 +48,32 @@ spends blind. Every check in this step is made by reading the artifacts on disk
 -- counts, caps, pins, personas -- never a plan, a memory, or an exit code.
 
 **Census.** `fractal node list`, then for each child: status, recorded spend
-against its cap, and trajectory (on track, stuck, off-task). Spend is the
-recorded sum at the moment of use, never an estimate -- killed-before-flush
-steps record NULL, so report the unpriced-row count rather than imputing a
-total. A status line is a claim to verify, not a result to bank: a child that
-"completed" almost instantly, recorded near-zero spend, or left no work products
-on its branch is a failure to investigate -- confirm its agents actually ran and
-produced output -- never a win to book; a child at its cap with nothing produced
-is a stall, not a finish. Then steer:
+against its cap, and trajectory (closing on its charge, stuck, off-task). Spend
+is the recorded sum at the moment of use, never an estimate --
+killed-before-flush steps record NULL, so report the unpriced-row count rather
+than imputing a total. A status line is a claim to verify, not a result to
+bank: a child that "completed" almost instantly, recorded near-zero spend, or
+left no work products on its branch is a failure to investigate -- confirm its
+agents actually ran and produced output -- never a win to book; a child at its
+cap with nothing produced is a stall, not a finish. Then steer:
 
 - **Over-spend calls land now, not at a child's cap.** NODE.md's
   active-management law owns the rein-in basics; the census adds the timing --
   decide this iteration -- and the re-price: a child whose scope legitimately
   grew gets re-priced rather than left to silently overshoot.
 - **Kill stalled children.** Slowness with progressing output is fleet load,
-  and a child mid-flight in a detached attack seat inside its step timeout is
-  thinking, not stalled -- its detached steps post nothing until they land, and
-  the step timeout, not this census, is what bounds a wedged one. A stall is no
-  new output across a full iteration WITH no step in flight -- judge from the
-  recorded step rows and dispatch times, never from silence alone. The
-  `fractal` skill documents kill mechanics.
+  never a kill call, and a child mid-flight in a detached attack seat inside
+  its step timeout is thinking, not stalled -- its detached steps post nothing
+  until they land, and the step timeout, not this census, is what bounds a
+  wedged one. A stall is no new output across a full iteration WITH no step in
+  flight -- judge from the recorded step rows and dispatch times, never from
+  silence alone. The `fractal` skill documents kill mechanics.
 - **Durations are a trajectory tell -- read them like spend.** Time should
   track the pose's worth: recorded attack-turn durations clustering short
   against a genuinely open target mean under-altitude poses or pre-shrunk
-  swings -- investigate the poses, never mandate minutes -- while long turns
-  on bounded chores are padding (the clean-win discipline). The fix is always
-  the pose, not the clock.
+  swings -- investigate the poses, never mandate minutes -- while long turns on
+  bounded chores are padding (the clean-win discipline). The fix is always the
+  pose, not the clock.
 - **Early-terminate OR-routes on first success.** OR-route siblings race one
   problem: the first route to land wins, and the losers wind down now, not at
   their caps -- a losing route still running after the winner landed is pure
@@ -81,8 +81,12 @@ is a stall, not a finish. Then steer:
   before killing the second. AND-route siblings each own a distinct piece; let
   them run and integrate their results.
 - **Merge children that completed since PREPARE** using PREPARE's merge
-  choreography -- or leave them for the next PREPARE with the reason recorded in
-  memory or the iteration plan's post-mortem, never in transcript prose alone.
+  choreography -- or leave them for the next PREPARE with the reason recorded
+  in memory or the iteration plan's post-mortem, never in transcript prose
+  alone. A merge lands bytes, never the assembly: when the last piece of an
+  AND-family comes home, name the composition -- the object the split was for
+  -- as pose material for the next PLAN; pieces merged and never composed is
+  administration, not integration.
 
 REVIEW steers the problem every iteration; this census executes that steer on
 the subtree -- a child drifted off its posed sub-problem, an aim overtaken by
@@ -197,8 +201,10 @@ the fan-out), granted only against leads it already graded and you already
 consumed, retuning its `--sleep` cadence and survey width (within 5--10) per its
 telemetry at each renewal (cadence times width governs scout spend, the budget's
 watch variable) -- or deliberately retire it with its remaining leads graded
-into the record. A scout found dead at its cap is a miss of THIS step, never
-noise.
+into the record. Re-arm is the default; retirement is the judged exception with
+its reason recorded -- the crow's nest hunts what no plan predicted, and it
+never goes dark as a budget reflex. A scout found dead at its cap is a miss of
+THIS step, never noise.
 
 **Radio the steering.** Post a directive to each child you re-aimed, re-priced,
 or scheduled for wind-down -- a steered child must hear it from you, not infer
@@ -209,6 +215,8 @@ for `--parent`), not at the next sync.
 
 **Running low mid-step?** Do the cheap, high-value work first -- census, kill
 stalls, wind down OR losers -- and spawn last: stopping unmanaged spend is worth
-more than launching anything new. Never end this step with a child you launched
-but did not verify, or a losing route you left running.
+more than launching anything new. A priced spawn deferred here is a debt,
+recorded, and the next MANAGE's to pay -- deferral never quietly becomes
+cancellation. Never end this step with a child you launched but did not
+verify, or a losing route you left running.
 ```

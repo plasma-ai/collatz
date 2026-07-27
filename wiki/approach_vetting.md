@@ -49,7 +49,9 @@ ledgers of one rational, jointly capped by the \<2,3>-coset minimum). The sign
 axiom's exhibit is the wall chapter's sign-datum pair (L146/L147): the
 backward-window inequality 2^E v_0 > q^r holds for every backward chain at c =
 +1 and fails at c = -1 — a pinch with its sign site named. An attack naming an
-identity no claim here carries is aiming with vapor.
+identity no claim here carries is aiming with vapor — and the cure is minting,
+never retreat: a new transfer identity joins the arsenal by being proved and
+filed as its own carrying claim, then aimed with.
 
 The lens also scopes the wall, so it is neither under- nor over-applied.
 Twin-refutation covers exactly what the twin's cycles falsify: cycle-kills and
@@ -186,8 +188,9 @@ is composition and grading, not new search: join proved adjacent halves (the
 recurring blind spot is two complementary halves proved separately and never
 joined), and grade ungraded packages before funding anything new — a graded join
 often retires or confirms a live question for the cost of a page. Fund new
-search only behind that gate. (The corpus knows this as the
-composition-over-search doctrine.)
+search only behind that gate — an ordering of spend, never a moratorium: the
+gate clears as fast as the grading runs, and it never stands a funded attack
+down. (The corpus knows this as the composition-over-search doctrine.)
 
 ## Kill-first economics
 

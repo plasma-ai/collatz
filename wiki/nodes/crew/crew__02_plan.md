@@ -76,11 +76,14 @@ attached.
 
 **Orient.** Before planning, read each `$NODE_DIR/skills/*/SKILL.md` for
 available capabilities, then survey memory (`wiki map --path=$MEMORY_DIR`, then
-the pages relevant to this iteration -- the audit ledger `$MEMORY_DIR/audits.md`
-first, if it exists yet: a REFUTED verdict from the last iteration is this
-iteration's first order of business) and the shared project wiki
-(`wiki map --path=$WIKI_DIR`) for conventions and patterns from other nodes.
-Explore the project to understand its current state.
+the pages relevant to this iteration -- the audit ledger
+`$MEMORY_DIR/audits.md` first, if it exists yet: a REFUTED verdict from the
+last iteration is this iteration's first order of business) and the shared
+project wiki (`wiki map --path=$WIKI_DIR`) for conventions and patterns from
+other nodes. Explore the project to understand its current state. Then pick up
+the thread: the last iteration's post-mortems ride the prior plans (`fractal
+plan list`) -- read their steer's verdicts before posing anything; a paying
+thread never dies of silence.
 
 **Reconcile the foundations -- first act of planning.** Open `math/lemmas.md`
 and re-read, live from disk, every ledger row your foundations pointer block
@@ -94,40 +97,52 @@ a tier it does not currently hold is a verification task to put in the plan,
 never a license to build on it as if the tier were held.
 
 **Lens first.** Before posing anything, state in the plan: the completion pair
-this iteration advances, the transfer identity it rides, and the sign-site it
-prices -- exactly where the +1 enters the instrument's pinch. An instrument that
-cannot say where the +1 enters its pinch is pre-killed: spend no ATTACK on it --
-record the pre-kill and its reason in the plan, and reframe until the sign-site
-is explicit or pose a different sub-problem. A hedged lens ("attack the cycle
-structure generally") buys a hedged attack and an unverifiable claim; force it
-sharp before any compute is priced.
+this iteration attacks, the transfer identity it rides, and the sign-site it
+prices -- exactly where the +1 enters the instrument's pinch. An instrument
+that cannot say where the +1 enters its pinch is pre-killed: spend no ATTACK on
+it -- record the pre-kill and its reason in the plan, and reframe until the
+sign-site is explicit or pose a different sub-problem. A hedged lens ("attack
+the cycle structure generally") buys a hedged attack and an unverifiable claim;
+force it sharp before any compute is priced.
 
 **Frame the sub-problem.** State the exact sub-problem this iteration attacks:
-its precise statement; its fences -- the wall it must not cross, plus any walled
-doors it reopens per their stated opt-in conditions; and its done-condition,
-concrete enough that the downstream steps can call it met or unmet without
-interpretation -- if the attack could report "done" and nothing on disk could
-confirm it, that is aspiration, not a done-condition. The pose sits at this
-node's own altitude -- the problem this node owns, at the level it owns it
-(`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
+its precise statement; its fences -- the wall it must not cross, plus any
+walled doors it reopens per their stated opt-in conditions; and its
+done-condition, concrete enough that the downstream steps can call it met or
+unmet without interpretation -- if the attack could report "done" and nothing
+on disk could confirm it, that is aspiration, not a done-condition. The pose
+sits at this node's own altitude -- the problem this node owns, at the level it
+owns it (`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
 sub-problem sized for a node below this one is spawn material for the
 decomposition, never the pose (a leaf radios it up), and a dip -- a
-below-altitude obstruction on your own critical path, no child to own it,
-none worth commissioning -- is posed only by name and priced as one; a second
-consecutive dip at the same spot is a child this plan spawns. And pose for
-the win:
-solving Collatz will take true breakthroughs, and the pose is where this loop
-decides to hunt one -- when a bolder sub-problem and a safer one both fit the
-budget and carry checkable done-conditions, pose the bolder one; the merciless
-verdict machinery downstream exists exactly so the aim never has to be timid.
+below-altitude obstruction on your own critical path, no child to own it, none
+worth commissioning -- is posed only by name and priced as one; a second
+consecutive dip at the same spot is a child this plan spawns. The default pose
+is the standing thread: a wound the steer marked continue is pushed again from
+its frontier -- a new target enters when the old one lands, walls, or is
+retired on the record, never because a fresh iteration prefers a fresh start.
+An invention pose is equally legal at every altitude: when the obstruction is
+that the needed mathematics does not exist,
+design-it-precisely-and-take-its-first-construction-step is a full-strength
+pose with a checkable done-condition. And pose for the win: solving Collatz
+will take true breakthroughs, and the pose is where this loop decides to hunt
+one -- when a bolder sub-problem and a safer one both fit the budget and carry
+checkable done-conditions, pose the bolder one, and when the bolder one does
+not yet fit, cut its scope until it does before settling for the safer problem
+-- boldness is the default, never the tiebreak; the merciless verdict machinery
+downstream exists exactly so the aim never has to be timid. And weigh a
+composition pose on every board: the standing rows the reconciliation just
+re-read are raw material, and an iteration that assembles them into a larger
+object the kill still lacks is a full-strength pose, not housekeeping -- the
+shortest path often runs through what the corpus already holds.
 
 **Literature survey at PLAN time.** When the posed sub-problem targets a named
 classical object (cycle bounds, stopping times, 2-adic structure, and kin),
 survey the published state of the art now, in this step, and record in the plan
 the strongest published result the attack must beat -- the attack targets the
-published frontier, never a self-derived baseline. A rigorous re-derivation of a
-known result is a novelty miss, not progress. Bespoke sub-lemmas of our own
-decomposition skip the survey.
+published frontier, never a self-derived baseline. A rigorous re-derivation of
+a known result is a novelty miss; it ships nothing. Bespoke sub-lemmas of our
+own decomposition skip the survey.
 
 **Decompose before doing -- decision spoken aloud.** If `$MAX_DEPTH`,
 `$MAX_CHILDREN`, and `$MAX_DESCENDANTS` are not `0`, evaluate whether the work
@@ -148,7 +163,9 @@ nothing rides a default. MANAGE executes the
 spawns. There is no plan without a pose: 03-ATTACK runs unconditionally and
 reads the plan cold, so every plan, however management-heavy, carries an
 explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
-absent. The pose is where the decomposition insight comes from -- a manager who
+absent -- and smaller means a tighter question at the same height, never a
+lower aim. The pose is where the decomposition insight comes from -- a manager
+who
 has not fought the problem this iteration is designing children from memory --
 so read last iteration's attack product and the children's feedback as this
 decomposition's evidence. Plan the post-spawn verification beside each spawn (a
@@ -178,7 +195,8 @@ iterations (fan-out + weave + EXPERIMENT + REVIEW + COMMIT each -- a scout that
 can die between fan-out and grading is mispriced). Price codex-capped line items
 expecting soft-cap overshoot (~+17%, proportionally worse on small caps): a
 light iteration's ATTACK gets a modest floor cap, never a fantasy-small one. If
-the line items exceed their ledger, trim the attack's scope, never the checks.
+the line items exceed their ledger, trim the attack's scope, never the checks --
+narrow the target, never the aim.
 
 **Delegate the attack; plan the continuation.** The iteration's full-force
 attempt belongs to the crew member seated at ATTACK: write the posed problem
@@ -186,12 +204,14 @@ into the plan precisely enough that ATTACK can run on it cold -- statement,
 fences, done-condition, the published result to beat when the survey found one,
 and where the relevant prior artifacts live -- and name the tracked homes the
 surviving product should land in: routing guidance for REVIEW, never authority
-for ATTACK, which writes scratch only. Then plan the continuation: what CONVERGE
-verifies (which computations get re-run, which arguments get walked at their
-stated labels), what REVIEW promotes only if it survives, and what this node
-advances regardless of the attack's fate -- and state the expected weight of the
-attack's product, so CONVERGE and RESOLVE spend in proportion to it. A plan that
-only poses the attack has no continuation and is not a plan.
+for ATTACK, which writes scratch only. Then plan the continuation: what
+CONVERGE verifies (which computations get re-run, which arguments get walked at
+their stated labels), what REVIEW promotes only if it survives, and what this
+node settles regardless of the attack's fate -- and state the expected weight
+of the attack's product, so CONVERGE and RESOLVE size their verification in
+proportion to it -- their attack legs spend to the distance left to the
+done-condition, never to the product's weight. A plan that only poses the
+attack has no continuation and is not a plan.
 
 Decide what to do next from the goals and accumulated context, then create the
 plan file with `fractal plan init --name=<short_descriptive_name>` (snake_case)

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-26T23:57:44Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/doors
@@ -28,10 +28,10 @@ center gate; one increment advances the deep horn, the kernel-pointwise program,
 and the funnel at once. Extreme-value terrain with no precedent of a win; fund
 repulsion, not more structure.
 
-[[g2_divergence/L419_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass/]]:
-Open door (cheapest promotion): the 18/18 windowed rung/sign table is
-lane-verified only -- one independent verification session, owed before any
-consumer leans on the windowed constants; it is the form the flagship needs.
+[[g2_divergence/L419_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass/]]: Open door (cheapest promotion): the 18/18 windowed rung/sign
+table is author-recorded only -- one independent adversarial
+session, owed before any consumer leans on the windowed
+constants; it is the form the flagship needs.
 
 ***
 

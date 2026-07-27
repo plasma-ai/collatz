@@ -66,13 +66,14 @@ work, because xyz.
 
 Every claim's body carries a `## Roadmap` section: the claim's work state at a
 glance. Checkbox items — `[x]` delivered, `[ ]` open — followed by a short
-ranked **Next** list of moves worth trying. An idea climbs the approach ladder —
-lead, route, door (see Leads and routes below) — and its item links whichever
-rung holds it: the roadmap points at leads, routes, and doors, never duplicates
-them. Roadmaps are pruned in place like every timeless surface: no dates, no
-session references; a checked box is a current fact, not a log entry, and
-delivered items fold into the standing prose (or drop) whenever the section is
-rewritten. A closed claim with nothing open says so in one line.
+**Next** list of moves worth trying, ranked by what each buys toward the claim's
+fall, never by ease of the flip. An idea climbs the approach ladder — lead,
+route, door (see Leads and routes below) — and its item links whichever rung
+holds it: the roadmap points at leads, routes, and doors, never duplicates them.
+Roadmaps are pruned in place like every timeless surface: no dates, no session
+references; a checked box is a current fact, not a log entry, and delivered
+items fold into the standing prose (or drop) whenever the section is rewritten.
+A closed claim with nothing open says so in one line.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
@@ -99,9 +100,10 @@ minus `_proof.md`/`_refutation.md`, and minus nested `leads/`/`routes/` of its
 own — a lead about a route is a sharper route, never a sub-lead — and most
 entries are a lone `_index.md`. An entry's slug never takes the claim
 directory's `L<n>_` form — the ledger generator pattern-matches that shape at
-any depth, and a matching non-claim directory breaks the build or mints a false
-claim row. A door, sharing the claim shape, may carry its own `leads/` and
-`routes/` for approach-specific research.
+any depth, and a matching non-claim directory breaks the build (the ledger
+scanner refuses ladder-resident claim shapes) rather than minting a false claim
+row. A door, sharing the claim shape, may carry its own `leads/` and `routes/`
+for approach-specific research.
 
 A **lead** (`leads/<slug>/`) is a durable observation: where it points, what it
 rests on, what would upgrade it. A **route** (`routes/<slug>/`) is a researched,
@@ -112,7 +114,10 @@ equivalent to or stronger than the claim, opening tools the claim resists —
 additionally states its implication direction (equivalent, stronger, or
 weaker-but-informative) and its bridge obligation: until the bridge to the claim
 is proved and filed as its own claim, a "stronger statement" is two open
-problems, and any grade prices the bridge, not just the reformulation.
+problems, and any grade prices the bridge, not just the reformulation. A lead
+may equally name missing mathematics, designed: what must exist, what it would
+deliver against the claim, and the first construction step — what should exist
+is corpus material, never a wish.
 
 Both rungs carry `status:` in `_index.md` frontmatter — exactly `open` or
 `dead`, every nuance in body prose — and a dead entry states its obstruction
@@ -147,19 +152,23 @@ work starts.
 A door is an approach to its claim. Status vocabulary: **open** (live way in),
 **walled** (cannot work — citing the walling claim when the brick is a theorem,
 prose judgment when it is not; the difference is visible and deliberate),
-**dormant** (nothing wrong, nobody has pushed). Status lives in the door's
-`_index.md` frontmatter as `status:` with exactly one of those three words;
-every nuance — conditionality, convention-sensitivity — lives in body prose,
-never in the status value. An open door receiving funded work states its bar —
-the fixed, mechanical test agreed before the pushing begins
-(`helm/doctrine.md`'s door law) — in its own `_index.md` prose before the work
-is priced, and the bar is edited only as a deliberate grade correction, the same
-law that binds walling prose. Dead ends are graded, not forbidden: a walled door
-whose brick is not airtight states in that prose the condition that would
-justify digging again, and reopening is legitimate exactly by meeting the stated
-condition, recorded on the reopening work with the wall cited. The reopen never
-edits, weakens, or re-grades the original walling — a grade correction is its
-own deliberate change to the walled door's prose. Anything a door produces of
+**dormant** (nothing wrong, nobody has pushed — a door waiting for its pusher,
+never a resting grade). Status lives in the door's `_index.md` frontmatter as
+`status:` with exactly one of those three words; every nuance — conditionality,
+convention-sensitivity — lives in body prose, never in the status value. An open
+door receiving funded work states its bar — the fixed, mechanical test agreed
+before the pushing begins (`helm/doctrine.md`'s door law) — in its own
+`_index.md` prose before the work is priced, and the bar is edited only as a
+deliberate grade correction, the same law that binds walling prose. An open door
+under work also keeps its frontier current in the same prose — the ground held,
+the standing obstruction, where the next push enters — pruned in place like
+every timeless surface, so a fresh mind resumes the siege at the frontier, never
+at the threshold. Dead ends are graded, not forbidden: a walled door whose brick
+is not airtight states in that prose the condition that would justify digging
+again, and reopening is legitimate exactly by meeting the stated condition,
+recorded on the reopening work with the wall cited. The reopen never edits,
+weakens, or re-grades the original walling — a grade correction is its own
+deliberate change to the walled door's prose. Anything a door produces of
 independent value graduates to its own claim and is linked.
 
 ## Evidence

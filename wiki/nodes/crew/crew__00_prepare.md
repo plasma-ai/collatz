@@ -153,10 +153,11 @@ hash (PLAN spot-checks this brief against `git diff --stat <hash>..HEAD` -- a
 brief that hides a load-bearing delta is caught there); every NODE.md retune
 that bears on planning (radio is SYNC's, on the thread, after this step); each
 parked conflict with its paths and both sides' intent; the child-trajectory
-summary; and the mission-relevant deltas as a short list -- PLAN aims the
-iteration at exactly these. If the merge was "Already up to date" and nothing
-else moved, record exactly that: an unchanged-state note is a real orientation
-result, and PLAN then deepens standing work rather than re-orienting against
-unchanged state. This file is the only carrier across the step boundary -- an
-observation that matters and is not in the brief does not exist.
+summary; and the mission-relevant deltas as a short list -- the ground PLAN
+poses from: the deltas steer the pose; the objective stays the aim. If the
+merge was "Already up to date" and nothing else moved, record exactly that: an
+unchanged-state note is a real orientation result, and PLAN then deepens
+standing work rather than re-orienting against unchanged state. This file is
+the only carrier across the step boundary -- an observation that matters and
+is not in the brief does not exist.
 ```

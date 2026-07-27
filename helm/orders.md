@@ -20,11 +20,15 @@ history is the log.
 Land `CollatzConjectureC` — every positive integer reaches 1 under the charter
 map — in the Lean kernel on the standard axiom trio. That is home, and nothing
 else is; making it there will take true breakthroughs — arguments of a kind the
-problem has not yet met — and hunting them is the work. The shipwreck floor —
-contingency, never the destination — is the three questions the conjecture is
-equivalent to (G0: no nontrivial cycles, G1: no deep divergence, G2′: no
-bounded-depth divergence) moved measurably and verifiably closer to falling,
-with every mile of road bought staying bought.
+problem has not yet met — and hunting them is the work. Where the needed
+mathematics does not yet exist, the work is to say so precisely, design what
+must exist, and invent it: existing methods are a library, never a boundary. The
+shipwreck floor — contingency, never the destination — is the three questions
+the conjecture is equivalent to (G0: no nontrivial cycles, G1: no deep
+divergence, G2′: no bounded-depth divergence) moved measurably and verifiably
+closer to falling, with every mile of road bought staying bought. The floor is
+read only when the budget beaches the ship; every plan at every depth orients on
+home.
 
 ## Current commission: the full campaign
 
