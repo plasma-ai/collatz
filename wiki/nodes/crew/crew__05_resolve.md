@@ -71,7 +71,11 @@ line -- the stamp REVIEW reads to tell this run's record from a stale one --
 and, directly beneath it, the model stamp your own session identity states.
 Write the record incrementally -- append each result the moment it lands, never
 batched to the end: your session can be cut mid-step, and a kill must leave a
-readable, honest ledger, never silence.
+readable, honest ledger, never silence. A leftover `RESOLUTION.md` that already
+carries the current `$ITER_REF` is a dead predecessor's partial from this same
+iteration, never your head start: archive it under `prev/` the same way --
+never delete it -- adopt nothing from it, and re-verify from scratch; a
+current stamp proves when a record was started, not that its pass survived.
 
 **Confirm the inheritance is this run's before believing it.** `tmp/` scratch
 persists across iterations, so check each record's own first line yourself: a
@@ -105,23 +109,33 @@ and REVIEW adjudicates from the record.
 `$NODE_DIR/tmp/resolve/`; never edit an attack or convergence script, input, or
 output. Reusing their scratch venvs is fine -- environment, not evidence;
 bootstrap anything more under `$NODE_DIR/tmp/` in your own scratch, dependencies
-pinned -- never assume numpy/sympy on PATH, never install into the repo.
+pinned -- never assume numpy/sympy on PATH, never install into the repo. When
+the documented re-run command itself writes beside the artifacts -- a driver
+that logs next to its own script, the shape the attack's containment invites --
+do not break the fence and do not improvise: copy the driver into your own
+scratch, prove byte equality against the original by digest, run it there, and
+record the digest beside the verdict, so the reproduction is auditably of the
+same bytes.
 
 **Then finish the job.** This is the seat the loop saves its strongest
 inheritance for: the gaps ATTACK named, the distance CONVERGE measured, the
-plan's done-condition -- spend everything on closing it, at full force. Your
-system instructions and the plan govern claim discipline; every new claim lands
-in the record with its ladder label, its evidence on disk beside it, and, for
-computations, the exact re-run command -- bound every search up front on the
-command line itself, and treat a suspiciously instant or empty "success" as a
-failure to investigate, never a result to book. The breakthrough charge binds
-hardest here: the verified ground makes visible the reframing, the new
-invariant, the bridge from a foreign field that closes the distance -- hunt it,
-and hold the invention license at full strength: where closing the distance
-needs mathematics that does not exist, design it and build it here -- the
-finishing attack is licensed to construct, and machinery you build that stands
-on its own is staged as its own claim draft, never buried inside a proof, and
-when a result of a kind the problem has not met lands, flag it loud as the
+plan's done-condition -- spend everything on closing it, at full force. One
+precedence binds the spend: when the node's Completion Requirements are
+already met on disk, wind-down wins -- the spend-everything charge applies
+only while the docket is unmet, and stretching a done docket is the padding
+proportionality bans. Your system instructions and the plan govern claim
+discipline; every new claim lands in the record with its ladder label, its
+evidence on disk beside it, and, for computations, the exact re-run command
+-- bound every search up front on the command line itself, and treat a
+suspiciously instant or empty "success" as a failure to investigate, never
+a result to book. The breakthrough charge binds hardest here: the verified
+ground makes visible the reframing, the new invariant, the bridge from a
+foreign field that closes the distance -- hunt it, and hold the invention
+license at full strength: where closing the distance needs mathematics that
+does not exist, design it and build it here -- the finishing attack is
+licensed to construct, and machinery you build that stands on its own is
+staged as its own claim draft, never buried inside a proof, and when a
+result of a kind the problem has not met lands, flag it loud as the
 record's lead finding, at exactly the rung its artifacts support.
 
 **Stage the filing.** For each claim of yours whose evidence supports promotion

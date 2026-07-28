@@ -219,33 +219,34 @@ the row's other clauses are not the refutation's subject, and the
 defect does not reach tier-1 L167, which introduces the compound
 family by the parameter congruence `z == -inv(3) mod 2^(t+1)` alone
 and states no density for it. No repaired theorem is filed under
-this immutable id; a successor id allocation is a chartroom
-question, and the self-contained
+this immutable id; the successor row is the open statement shell
+[[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]],
+and the self-contained
 [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] proves
 the corrected sub-ledger it needs without this row.
 
-The claim descends from a row of the prior corpus that survived two independent adversarial audits, both
-charged to refute it and both failing: a fresh-context door-program
-verification (the theorem's quantifier attacked directly
--- a hunt for a density-0 set eating realizations without containing
-an AP-tail -- plus independent AP recounts and disjointness on
-[1, 2^22), with the underlying kill certificates re-verified through
-the canonical checker), and a second independent re-verification
-(contrapositive re-derived, the Farkas closure re-checked
-against the kill's own weights, the JUMP_X layer parametrization
-re-derived from first principles, verdict confirmed). Two of those
-audits' non-blocking observations are folded into this page: the
-bijection-coverage phrasing now states exactly what the evidence here
-enforces (all six (q, c) at K <= 12, in one leg), and the dependency
-posture is explicit -- the kill this row extends is consumed as L167's
-statement, reproduced in this row's evidence at the family level, with
-the canonical certificate checker never imported at build time. The
-two-leg verdict structure (K1 family leg and SIGMA wall leg, run
-together, both kill-only) is stated as content in the statement's
-verdict clause; it is the door's standing discipline, and this row's
-SIGMA disclosure -- sign content NONE in word-defined budgets -- is
-what routes any sign-consuming successor shape toward exceptional-set
-structure rather than budget arithmetic.
+The claim descends from a row of the prior corpus that survived two
+independent adversarial audits, both charged to refute it and both
+failing: a fresh-context door-program verification (the theorem's
+quantifier attacked directly -- a hunt for a density-0 set eating
+realizations without containing an AP-tail -- plus independent AP
+recounts and disjointness on [1, 2^22), with the underlying kill
+certificates re-verified through the canonical checker), and a second
+independent re-verification (contrapositive re-derived, the Farkas
+closure re-checked against the kill's own weights, the JUMP_X layer
+parametrization re-derived from first principles, verdict confirmed).
+Two of those audits' non-blocking observations are folded into this
+page: the bijection-coverage phrasing now states exactly what the
+evidence here enforces (all six (q, c) at K <= 12, in one leg), and
+the dependency posture is explicit -- the kill this row extends is
+consumed as L167's statement, reproduced in this row's evidence at
+the family level, with the canonical certificate checker never
+imported at build time. The two-leg verdict structure (K1 family leg
+and SIGMA wall leg, run together, both kill-only) is stated as content
+in the statement's verdict clause; it is the door's standing
+discipline, and this row's SIGMA disclosure -- sign content NONE in
+word-defined budgets -- is what routes any sign-consuming successor
+shape toward exceptional-set structure rather than budget arithmetic.
 
 ## Roadmap
 
@@ -286,15 +287,16 @@ structure rather than budget arithmetic.
   replacement theorem needs a new id and its own evidence. The
   wallb restoration's self-contained
   [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]
-  proves the corrected compound row it needs without this row; a
-  full successor id is a chartroom allocation.
+  proves the corrected compound row it needs without this row; the
+  full successor is the open statement shell
+  [[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]].
 
 **Next:**
 
 1. Nothing under this id -- the refutation is terminal. The
    minimal_budget door and the positive-budget frontier clause are
-   untouched by the defect and route through whatever successor the
-   chartroom allocates.
+   untouched by the defect and route through the successor shell
+   [[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]].
 2. Push minimal_budget from the construction side: a valid
    certificate below eps_3(K) via heavier-tailed exceptional classes
    than the o-count cut H_3(K), priced by the same

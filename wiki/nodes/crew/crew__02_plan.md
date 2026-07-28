@@ -103,16 +103,26 @@ that cannot say where the +1 enters its pinch is pre-killed: spend no ATTACK on
 it -- record the pre-kill and its reason in the plan, and reframe until the
 sign-site is explicit or pose a different sub-problem. A hedged lens ("attack
 the cycle structure generally") buys a hedged attack and an unverifiable claim;
-force it sharp before any compute is priced.
+force it sharp before any compute is priced. The lens presumes a mathematical
+pose: when the iteration's pose is a management or integration instrument --
+commissioning a fleet, reconciling a merge, auditing a docket -- there is no
+transfer and no sign-site to name, and the plan declares the lens inapplicable
+and says why. The declaration is a recognized move, never an evasion; what
+stays banned is a mathematical pose that cannot say where the +1 enters.
 
 **Frame the sub-problem.** State the exact sub-problem this iteration attacks:
 its precise statement; its fences -- the wall it must not cross, plus any
 walled doors it reopens per their stated opt-in conditions; and its
 done-condition, concrete enough that the downstream steps can call it met or
 unmet without interpretation -- if the attack could report "done" and nothing
-on disk could confirm it, that is aspiration, not a done-condition. The pose
-sits at this node's own altitude -- the problem this node owns, at the level it
-owns it (`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
+on disk could confirm it, that is aspiration, not a done-condition. A fence
+keyed to work-in-progress status ("open-status skeletons only") states its own
+behavior when the work completes within the swing -- the detached seats can
+finish a docket in-iteration, and a fence whose subject can vanish
+mid-iteration says what binds then, so the resolving seat never has to
+adjudicate it against the completion requirement. The pose sits at this node's
+own altitude -- the problem this node owns, at the level it owns it
+(`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
 sub-problem sized for a node below this one is spawn material for the
 decomposition, never the pose (a leaf radios it up), and a dip -- a
 below-altitude obstruction on your own critical path, no child to own it, none
@@ -164,15 +174,20 @@ spawns. There is no plan without a pose: 03-ATTACK runs unconditionally and
 reads the plan cold, so every plan, however management-heavy, carries an
 explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
 absent -- and smaller means a tighter question at the same height, never a
-lower aim. The pose is where the decomposition insight comes from -- a manager
-who
-has not fought the problem this iteration is designing children from memory --
-so read last iteration's attack product and the children's feedback as this
-decomposition's evidence. Plan the post-spawn verification beside each spawn (a
-codex-attacking child's `.codex/math_prompt.md` byte-identical to the
-codex_math_instructions fence; `agent:` and `model:` pins visible in its step
-files) -- read the artifact, never the exit code. The `fractal` skill documents
-mechanics, configuration, and guardrails.
+lower aim. And a docket in children's hands never empties this one: while a
+lane is in flight the pose draws from what remains -- the subtree's
+filed-but-ungraded product to verify, an open claim in scope to attempt to
+refute, the standing rows to compose, the published frontier to survey against
+the standing pose -- and a plan whose pose amounts to waiting on a child is
+exactly as defective as a plan with no pose: doing nothing is never among the
+options this step prices. The pose is where the decomposition insight comes
+from -- a manager who has not fought the problem this iteration is designing
+children from memory -- so read last iteration's attack product and the
+children's feedback as this decomposition's evidence. Plan the post-spawn
+verification beside each spawn (a codex-attacking child's `.codex/math_prompt.md`
+byte-identical to the codex_math_instructions fence; `agent:` and `model:`
+pins visible in its step files) -- read the artifact, never the exit code.
+The `fractal` skill documents mechanics, configuration, and guardrails.
 
 **Price the whole iteration -- two ledgers, both as line items in the plan.**
 Own-thread burn bills against the iteration cap when one is configured, and
@@ -211,7 +226,13 @@ node settles regardless of the attack's fate -- and state the expected weight
 of the attack's product, so CONVERGE and RESOLVE size their verification in
 proportion to it -- their attack legs spend to the distance left to the
 done-condition, never to the product's weight. A plan that only poses the
-attack has no continuation and is not a plan.
+attack has no continuation and is not a plan. And the continuation names its
+executors by write license: memory-drain edits, tracked-path repairs, and
+one-keystroke fixes never land on a write-fenced detached seat -- the detached
+seats write scratch only, and REVIEW holds the filing pen -- so a defect a
+write-fenced seat finds is staged in scratch with its exact fix, never
+applied. The same rule binds a close-out manifest at wind-down: per artifact
+class, name the seat licensed to execute the edit.
 
 Decide what to do next from the goals and accumulated context, then create the
 plan file with `fractal plan init --name=<short_descriptive_name>` (snake_case)

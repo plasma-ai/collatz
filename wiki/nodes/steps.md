@@ -62,6 +62,14 @@ short work; long uninterrupted attack turns are where breakthroughs happen, and
 nothing in this canon trains a node toward short ones. The sizing mechanics are
 the crew MANAGE page's.
 
+**Fence conflicts resolve toward containment.** When a plan's done-condition and
+a step's containment rule name incompatible product paths, literal simultaneous
+compliance is impossible, and the fence to keep is containment — the stronger
+and the more checkable of the two. The step writes inside its containment rule
+and records the divergence — the plan's named path, the actual path — in its
+boundary artifact, where the downstream steps read it: a divergence recorded by
+rule is what tells a conforming run from an improvisation.
+
 **PREPARE is the worked example of an attachment choice.** The crew runs PREPARE
 detached on fable-5 by design: orientation is the loop's highest-token,
 lowest-judgment step — parent merges, diff sweeps, NODE.md re-reads — and
@@ -128,6 +136,15 @@ inherits the assault and must verify every claim before standing on it, RESOLVE
 inherits both and anchors the finish — the filing pen is REVIEW's. None of the
 three is a janitor for the one before it.
 
+The fixed order carries one filing consequence, and the rule rides with it: the
+filing seat (REVIEW) runs before the subtree-intake seat (MANAGE), so a filing
+whose inputs still live on unmerged child branches cannot lawfully land in the
+same iteration. The blessed shape is read-only screening plus an explicit intake
+handoff — REVIEW screens the child branches without merging, records the handoff
+for MANAGE, and the filing lands in the iteration that holds the merged bytes —
+and a manifest or commission that conditions filing on merged children orders
+its conditions against this loop rather than asking one seat to break it.
+
 Because the loop never varies, an iteration's price is a constant of the design:
 five attached seats on one cached thread, one agent invocation each (sync mode
 is retired — its per-step sync invocations are replaced by the single SYNC seat,
@@ -149,10 +166,35 @@ door's mathematics remains the parent's own primary work every iteration"
 (`helm/doctrine.md`, Doors and graves) — and the fixed loop holds it
 universally. ATTACK scales rather than omits: a heavy-MANAGE iteration attacks
 lightly, but a crew never ships an iteration with zero object-level contact —
-PLAN poses the iteration's attack sharply, never excuses one. The only exits are
-the finish path (COMMIT's gates over a done problem) and reserve mode, whose law
-is the node seed's `RESERVE.md` — fractal's reserve mechanism; the `fractal`
-skill documents it — never a step file's.
+PLAN poses the iteration's attack sharply, never excuses one. Delegation
+suspends nothing: children in flight are the one wait-shaped state the loop
+actually meets, and the law for it is that the parent solves and verifies while
+they fly — its own docket's open remainder, the children's filed-but-ungraded
+product, refutation attempts on open claims in its scope, the literature read
+against the standing pose. Until the problem is solved every node has a job: an
+iteration that merely watches child lanes is a skipped attack, never a light
+one, and the finish path cannot open over active children anyway (COMMIT's gate
+counts them), so the laps between a spawn and its landing are attack iterations
+by design, not a queue. The only exits are the finish path (COMMIT's gates over
+a done problem) and reserve mode, whose law is the node seed's `RESERVE.md` —
+fractal's reserve mechanism; the `fractal` skill documents it — never a step
+file's.
+
+A reserve exit files under one protocol. The reserve window is a buffer, not a
+guarantee: children spend against the same ceiling while the wind-down runs, and
+the per-step leash can skip the steps behind the cut — so a seat winding down
+never assumes the audit and commit seats behind it will run. What it may file is
+bounded: only product whose verifying record is complete at a stated rung; at
+tier 0, never a promotion, upward label change, or door-status change; and the
+filing carries the marker `[EXITED AFTER <LAST_COMPLETED_STEP>]` in three places
+— the filing commit's message, the terminal handoff radio naming the filing and
+its pin, and an owed-audit item on the claim's roadmap
+(`[ ] parent audit owed — wind-down filing [EXITED AFTER RESOLVE]`). The marker
+states the cut and the fixed step order derives what is missing from it. The
+parent's next audit-bearing pass books the verdict and clears the roadmap item,
+or reverts the filing — and a live roadmap carrying `[EXITED AFTER` is the
+sweepable definition of an outstanding wind-down debt: campaign checkpoints and
+close-out gates pass only when none remain.
 
 Every attack swings at its node's own altitude — the altitude law. Altitude is
 the structural level of the problem the node owns: the root attacks the whole
@@ -210,6 +252,16 @@ costliest cut of all — a plateau is not a done-condition: a pose has stopped
 paying only when pushing past the flat proves it, never when the flat appears,
 and a run of bounded chores posed where a kill stands open is the same cut in
 slow motion.
+
+## The literature license
+
+The published state of the art is any seat's to read, at any altitude: a seat
+whose posed object touches named classical territory surveys the literature
+directly — the web is in bounds — and records the strongest published result the
+attack must beat. What comes back is tier-0 prior-art context, never
+verification: a citation shapes the pose and bounds the novelty claim, and no
+external text warrants a rung. The captain's radio remains the fallback when a
+seat cannot reach the literature, never the default path.
 
 ## The cache rationale
 

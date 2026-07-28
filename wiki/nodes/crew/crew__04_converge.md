@@ -75,7 +75,11 @@ and, directly beneath it, the model stamp your own session identity states
 weight, and the drop is recorded for the operator). Write the record
 incrementally -- append each verdict the moment it lands, never batched to the
 end: your session can be cut mid-step, and a kill must leave a readable, honest
-ledger, never silence.
+ledger, never silence. A leftover `CONVERGENCE.md` that already carries the
+current `$ITER_REF` is a dead predecessor's partial from this same iteration,
+never your head start: archive it under `prev/` the same way -- never delete
+it -- adopt nothing from it, and re-verify from scratch; a current stamp
+proves when a record was started, not that its pass survived.
 
 **Confirm the attack artifacts are this run's before believing them.** `tmp/`
 scratch persists across iterations and an ATTACK can die on its step timeout, so
@@ -117,7 +121,12 @@ missing pin, a path assumption) NAME it in the record for the seats downstream,
 never apply it and re-run as if original: a repaired re-run verifies your edit,
 not the attack. Reusing the attack's scratch venv is fine -- it is environment,
 not evidence -- and a missing interpreter or library is an environment fault to
-fix in your own scratch, not a failed reproduction.
+fix in your own scratch, not a failed reproduction. When the documented re-run
+command itself writes beside the artifacts -- a driver that logs next to its
+own script, the shape the attack's containment invites -- do not break the
+fence and do not improvise: copy the driver into your own scratch, prove byte
+equality against the original by digest, run it there, and record the digest
+beside the verdict, so the reproduction is auditably of the same bytes.
 
 **Every claim gets exactly one verdict.** HELD at its rung; DOWNGRADED to the
 rung the artifacts do support, with the reason; FAILED, with the concrete
@@ -161,14 +170,18 @@ its re-run.
 **Then attack.** What held is yours to stand on, and confirmation of a clean win
 is this step's floor, never its ceiling: spend everything that remains solving
 the problem -- the gaps ATTACK named, the plan's next moves, the distance to the
-done-condition, at full force. New work lands beside the record under
-`$NODE_DIR/tmp/converge/` with its own evidence and ladder labels, staged for
-filing exactly like the inherited claims -- and the breakthrough charge binds
-here doubly: hunt the reframing, the new invariant, the bridge from a foreign
-field that the verified ground now makes visible. If the budget closes early,
-the record ends with the open remainder listed as NOT VERIFIED with the reason
--- never silently dropped -- and kill any compute you started, so a mid-step
-death leaves a truthful partial record and no orphaned jobs.
+done-condition, at full force. One precedence binds the spend: when the node's
+Completion Requirements are already met on disk, wind-down wins -- the
+spend-everything charge applies only while the docket is unmet, and stretching
+a done docket is the padding proportionality bans. New work lands beside the
+record under `$NODE_DIR/tmp/converge/` with its own evidence and ladder
+labels, staged for filing exactly like the inherited claims -- and the
+breakthrough charge binds here doubly: hunt the reframing, the new invariant,
+the bridge from a foreign field that the verified ground now makes visible.
+If the budget closes early, the record ends with the open remainder listed as
+NOT VERIFIED with the reason -- never silently dropped -- and kill any compute
+you started, so a mid-step death leaves a truthful partial record and no
+orphaned jobs.
 
 If you hit a blocker someone else owns, raise it on the radio now --
 fire-and-forget to your parent's inbox

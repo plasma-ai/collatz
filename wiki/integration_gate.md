@@ -35,6 +35,17 @@ The screen records the resolved target and candidate hashes. Only those hashes
 were screened. If either named ref advances before the merge, the candidate is
 screened again.
 
+Those hashes are also what any post-merge certification decides against.
+Ancestry of a mutable ref is not merge identity: "the lane tip is an ancestor of
+the integrated head" is monotone under history growth, can already be true
+before the merge under test, stays true forever after, and flips with nothing
+but the branch pointer moving — parameterizing the ref name does not revive it.
+The certifying predicate is hash-anchored: the head under certification is a
+two-parent merge whose parents are exactly the screened target and the screened
+candidate, with the candidate strictly past any previously absorbed tip and new
+to the target line. A ref-ancestry check is at most a convenience display, never
+the certifying predicate.
+
 ## What is screened
 
 The authoritative candidate delta is `target base..rehearsed merge tree`: the
@@ -135,7 +146,10 @@ requires judgment before a new screen.
   covered the whole statement.
 - **Whether an edit inside an admitted claim folder is the mechanical repair the
   docket authorised or a substantive change it deferred.** Both look identical
-  to a path check.
+  to a path check. The admission therefore carries its license class in the
+  ruling record — the named mechanical edit class the docket authorised — and a
+  merge whose diff touches an admitted path is read against that class before
+  the verdict is consumed: path admission is entry, never license.
 - **The content of the shared wiki root.** Every candidate is admitted to write
   it, including the pages that state the corpus law; its staleness is screened,
   but no check reads what those pages say.
@@ -161,3 +175,12 @@ failed baseline. It builds and destroys its own scratch worktrees — baseline a
 candidate, the conflict path included — so it is safe to invoke per merge.
 Reproduction is by re-run: the verdict lines are the product, and a committed
 log carries no weight.
+
+The revision the checks are run against is a second anchor beside the recorded
+hashes, and it is a first-class parameter — defaulting to `HEAD` for the merge
+ceremony, settable to a pinned hash for any later audit. Hard-wiring it to
+`HEAD` re-imports the mutability the hashes removed: the verdict certifies only
+while `HEAD` is the merge, and the next ordinary commit flips it to a refusal
+naming a failure that did not occur. The rule generalizes: a certification whose
+anchor is not itself pinned is a one-shot ceremony receipt, not re-runnable
+evidence, and is never ordered re-run as if it were.

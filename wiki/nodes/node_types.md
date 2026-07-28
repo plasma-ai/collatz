@@ -112,16 +112,19 @@ law.
 
 **Config guidance.** Sync mode is retired fleet-wide: every node is spawned
 `--no-sync`, and each loop's canonical `01-SYNC` step is the thread's radio
-contact — a directive radioed to any node lands at its next SYNC. Give a
-steering child a spawn allowance (`--max-depth`, `--max-children`,
-`--max-descendants`) sized to its role; spawn mechanics and the post-spawn
-verification battery are the crew MANAGE page's law. A single-mission crew leaf
-— MANAGE dropped, the leaf lockdown (spawn allowances 0/0/0) — is additionally
-steered by editing its NODE.md, which it re-reads every step, and posts the
-one-line outbox update at COMMIT so it never looks dead and gets pruned. Caps
-and `--step-timeout` per the same commissioning defaults; a leaf that must
-decompose gets a small steering allowance and keeps MANAGE instead of the leaf
-lockdown.
+contact — a directive radioed to any node lands at its next SYNC. This page owns
+the sync default; the sole lawful exception is a commission rider, and a rider
+that turns sync on for a class of children is written into each affected child's
+NODE.md at spawn time — a spawner reading this page alone spawns `--no-sync`,
+and a rider absent from the seed does not exist. Give a steering child a spawn
+allowance (`--max-depth`, `--max-children`, `--max-descendants`) sized to its
+role; spawn mechanics and the post-spawn verification battery are the crew
+MANAGE page's law. A single-mission crew leaf — MANAGE dropped, the leaf
+lockdown (spawn allowances 0/0/0) — is additionally steered by editing its
+NODE.md, which it re-reads every step, and posts the one-line outbox update at
+COMMIT so it never looks dead and gets pruned. Caps and `--step-timeout` per the
+same commissioning defaults; a leaf that must decompose gets a small steering
+allowance and keeps MANAGE instead of the leaf lockdown.
 
 ## scout
 
@@ -267,20 +270,23 @@ PREPARE and EXPERIMENT) — rides inside the fence and deploys with it. Each nod
 runs the step files in its own seed dir (`$NODE_DIR/steps/`), in filename order
 (`00-`, `01-`, ...).
 
-`--inherit=all` is the crew-to-crew rule — always `all`, never a subset: it
-expands to `steps`, `scripts`, `skills`, and `config` (the config.json flags;
-caps and NODE.md never inherit), yielding identical bytes at every depth. The
-agent settings dirs (`.claude/`, `.codex/` in the node dir) are not a surface:
-they inherit unconditionally on every init, flag or no flag — model, env, and
-permission settings flow down the tree by default. Different-kind children
-(scout and the steward profiles) are always seeded from the pages above, never
-inherited. Deleting step files from a child's `steps/` before starting it is how
-a spawner shapes the deployed set, and for a crew child exactly one deletion is
-legal: dropping `07-MANAGE.md` from a leaf's seed — every other crew step
-deploys at every crew node, every iteration; a steward deploys all five of its
-files, always. The seed is immutable to the node itself — a node never edits its
-own `NODE.md`, `steps/`, or `skills/`; only the spawner shapes a child's seed,
-so the deployed steps must be right at spawn time.
+`--inherit=all` is the crew-to-crew rule — always `all`, never a subset, and
+there is no lawful hand-picked variant: a spawn that passes any narrower
+`--inherit` value to a crew child is a seed-fidelity defect the spawn battery
+must catch, not a configuration choice. It expands to `steps`, `scripts`,
+`skills`, and `config` (the config.json flags; caps and NODE.md never inherit),
+yielding identical bytes at every depth. The agent settings dirs (`.claude/`,
+`.codex/` in the node dir) are not a surface: they inherit unconditionally on
+every init, flag or no flag — model, env, and permission settings flow down the
+tree by default. Different-kind children (scout and the steward profiles) are
+always seeded from the pages above, never inherited. Deleting step files from a
+child's `steps/` before starting it is how a spawner shapes the deployed set,
+and for a crew child exactly one deletion is legal: dropping `07-MANAGE.md` from
+a leaf's seed — every other crew step deploys at every crew node, every
+iteration; a steward deploys all five of its files, always. The seed is
+immutable to the node itself — a node never edits its own `NODE.md`, `steps/`,
+or `skills/`; only the spawner shapes a child's seed, so the deployed steps must
+be right at spawn time.
 
 ### Caps and inheritance
 

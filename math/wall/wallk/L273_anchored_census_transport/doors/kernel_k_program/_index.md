@@ -117,6 +117,15 @@ extends the exact odd off-stem minima through tau = 53 and records
 that the c_0 = 2 drift restriction changes them exactly at depths
 39 through 43.
 
+**The out-of-area remainder.** The (K) estate is not the whole of the
+source registry: twenty-three further rows stand outside this door's
+four cores, none dispositioned above and none carrying an in-tree
+filing. Until a row is triaged it has source-program standing only —
+nothing in this tree consumes it, and no source id is ever reused as
+an in-tree claim id. That triage is the door's owed remainder, held
+here so the deferral is a recorded decision rather than a silent
+drop.
+
 **Why dormant.** The old refiling option is complete for the
 mirror-calculus and census cores: L563 and L564 now carry their
 fresh in-tree reconstructions. The aggregate-vs-pointwise gap is

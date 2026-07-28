@@ -96,7 +96,12 @@ manufactured claim to bless: the verdict is `NO-OP`, naming what the iteration
 did instead, and the wrap-up below still runs in full. Honest, never free:
 every plan poses an attack, so a NO-OP names a swing that left nothing of
 record -- the grade below says why, and consecutive NO-OPs are a drift alarm
-the next PLAN answers, never a rhythm.
+the next PLAN answers, never a rhythm. "Waiting on children" is that alarm at
+its loudest: delegation moves a lane, never the node's duty to work, so a
+swing that idled because the subtree was in flight grades as a skipped
+attack, not a light one -- and the steer names the meanwhile-work the next
+PLAN owes: the subtree's filed-but-ungraded product to verify, an open claim
+in scope to refute, the standing rows to compose.
 
 **Land the verdict the moment you reach it.** Append it to
 `$MEMORY_DIR/audits.md` (if absent, create it with `desc:` frontmatter and run

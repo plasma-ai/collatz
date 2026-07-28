@@ -1,0 +1,93 @@
+---
+name: wall/wallb/d4_d5/L572_exclusion_ledger_corrected
+desc: |
+  OPEN statement shell — the full successor to refuted L204: the
+  exclusion ledger and density-0 robustness with the compound K = 1
+  EVEN3X1 family priced at member scale (one class mod 2^(t+3) per
+  depth, union density 2^-(t_min+2)); every other L204 clause
+  carried unchanged. No evidence, no tier; L560 proves the corrected
+  sub-ledger independently. Map: shortcut T_{q,c}, committed
+  instance (3, +1).
+tags: []
+sources: []
+id: L572
+statement: |
+  Map convention as on L204: the shortcut map T_{q,c}(n) = n/2 for n
+  even, (q n + c)/2 for n odd, with q odd and c = +-1; committed
+  instance (q, c) = (3, +1); templates (K, m) with K in {1..12},
+  m in {0, 2, 4}, t_min = K + m + 6; density unqualified is natural
+  density. The corrected exclusion ledger: the refuted L204 row with
+  exactly one amendment — in clause (i)'s compound K = 1 EVEN3X1
+  parenthetical, the member set {2z : 3z + 1 = 2^(t+1) w, w odd} is
+  priced at member scale, one residue class mod 2^(t+3) per depth
+  with union density 2^-(t_min+2) over t >= t_min (the corrected
+  sub-ledger proved self-contained by L560) — and every other
+  displayed clause of L204 carried unchanged: the exact exclusion
+  ledger (i), the density-0 robustness theorem (ii), the
+  three-notion corollary (iii), the positive-budget frontier (iv),
+  and the two-leg verdict structure. A proof filing under this id
+  first restates the row self-contained — no clause consumed by
+  reference to the refuted card [map: shortcut T_{q,c}; committed
+  instance (3, +1)]
+status: open
+depends_on: []
+created: 2026-07-28T04:10:12Z
+updated: 2026-07-28T04:10:12Z
+---
+
+# wall/wallb/d4_d5/L572_exclusion_ledger_corrected
+
+[[wall/wallb/d4_d5/_index|..]]
+
+***
+
+**Significance.** The successor row of door 4's duty-1 verdict: the
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] exclusion
+ledger is refuted as stated on a single displayed price — the
+compound `K = 1` EVEN3X1 parenthetical, costed at the z-parameter's
+modulus instead of the member set's — while every other clause
+survived attack. This shell holds the corrected row under a live id
+so the estate's frontier has somewhere to route: the minimal_budget
+question and the positive-budget frontier continue here, and the
+narrow corrected sub-ledger already stands proved self-contained at
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]].
+
+**Standing.** Open — a statement shell only. No tier rides a
+statement shell, and this card carries no evidence: the refutation
+record, the surviving-clause inventory, and the finite
+counterexample live on
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]], and the
+corrected compound sub-ledger's proof and regression live on
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]. The
+statement consumes L204's display by explicit amendment — lawful for
+a shell against an immutable refuted id, and the statement's own
+closing clause obliges any proof filing to restate the row
+self-contained first.
+
+**Area frame.** [[wall/_index|The wall chapter's exceptional-set
+pricing, corrected at its one refuted display: the compound family's
+member price at full scale, with the density-0 kill and the
+positive-budget frontier carried unchanged from the refuted row]].
+
+## Roadmap
+
+- [x] Successor shell minted: the corrected compound-member price
+  stated exactly, every surviving clause carried by explicit
+  amendment against the immutable
+  [[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] display; no
+  tier rides a statement shell.
+- [ ] Restate the row self-contained: port the surviving L204
+  clauses into this statement in full, so no clause is consumed by
+  reference to the refuted card.
+- [ ] Evidence leg: extend
+  [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]'s
+  z-versus-member regression to the full 36-row ledger at member
+  scale; exact rationals throughout.
+- [ ] Adopt the minimal_budget program: the open budget question and
+  the frontier clause route here from L204's door once the row is
+  restated and proved.
+
+**Next:**
+
+1. The self-contained restatement — the shell's first real filing,
+   and the precondition for everything else on this card.

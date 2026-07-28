@@ -56,7 +56,12 @@ first-line `$ITER_REF` stamp -- a missing or stale note means PREPARE died:
 re-establish the boundary facts from disk before planning over unknown ground,
 and record the record failure. Anything the notes park fail-loud preempts
 mission work: a parked stop IS this iteration's target -- the repair, or the
-honest idle that waits on the parent -- never something to plan around.
+honest idle that waits on the parent -- never something to plan around. An
+honest idle is honest about MISSION work, never about work: a parked
+iteration still delivers what the stop does not taint -- the stop's forensics
+made precise and re-checkable, the record left readable, every untainted
+surface gate-clean -- so the parent's answer lands on a running start; doing
+nothing at all is never an option for any node.
 
 **Orient.** Read each `$NODE_DIR/skills/*/SKILL.md` for capabilities, then
 survey memory (`wiki map --path=$MEMORY_DIR`) -- the audit ledger

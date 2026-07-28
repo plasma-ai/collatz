@@ -65,9 +65,14 @@ cap with nothing produced is a stall, not a finish. Then steer:
   never a kill call, and a child mid-flight in a detached attack seat inside
   its step timeout is thinking, not stalled -- its detached steps post nothing
   until they land, and the step timeout, not this census, is what bounds a
-  wedged one. A stall is no new output across a full iteration WITH no step in
-  flight -- judge from the recorded step rows and dispatch times, never from
-  silence alone. The `fractal` skill documents kill mechanics.
+  wedged one. What the timeout bounds, it bounds for the child alone: a
+  subtree lawfully in flight is never this node's cue to wait -- while
+  children think, the parent solves and verifies per the attack invariant,
+  its next pose drawn from its own docket and the subtree's
+  filed-but-ungraded product, never deferred to their landing. A stall is no
+  new output across a full iteration WITH no step in flight -- judge from
+  the recorded step rows and dispatch times, never from silence alone.
+  The `fractal` skill documents kill mechanics.
 - **Durations are a trajectory tell -- read them like spend.** Time should
   track the pose's worth: recorded attack-turn durations clustering short
   against a genuinely open target mean under-altitude poses or pre-shrunk
@@ -162,7 +167,13 @@ plan or the exit code. For each child spawned this iteration:
    (ATTACK), `claude`/`claude-opus-5` (CONVERGE), `claude`/`claude-fable-5`
    (RESOLVE); any other reading is a defective seed. The child's compact seed
    block byte-compares equal to the parent's own block -- the definitive
-   fidelity check behind the three greps.
+   fidelity check behind the three greps. On any freshly extracted seed (a
+   scout's or a steward's, or a re-seeded file), byte-diff each deployed step
+   file WHOLE against its canonical fence -- extract per `node_types.md`
+   (extraction matches the opening fence's own length) and `diff` -- a
+   frontmatter read alone lets body drift ship; on a steward seed the only
+   lawful divergence is the filled slot lines, so read the diff and confirm it
+   is exactly the fills.
 2. Codex wiring, on codex-backed children only (any child whose steps pin
    `agent: codex` -- crew children's ATTACK, and the scout's EXPERIMENT; verify,
    kernel, and compute children have no codex surface and skip this check): the

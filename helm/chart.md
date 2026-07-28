@@ -15,30 +15,40 @@ Position and ranked routes. Single writer: the captain; rewritten in place.
 
 ## Position
 
-The corpus stands at **396 claims across six areas**, 500+ doors, every claim
-carrying its statement, standing, roadmap, and — wherever the corpus law
+The corpus stands at **409 claim cards across six areas**, 500+ doors, every
+claim carrying its statement, standing, roadmap, and — wherever the corpus law
 requires — runnable evidence. **Fourteen rows stand at tier 2** (kernel warrant
 \+ non-author statement audit): L1, L2, L375 · L153 · L24, L25, L142, L315 ·
-L175, L212, L213, L244, L260, L261; **L201 stands at tier 1** — the first
-promotion through the verify channel, graded under a pre-committed instrument at
-a frozen pin — and L347 carries a disclosed partial kernel warrant at tier 1.
-Honest negative standing is explicit: L301, L246, and L249 are refuted as stated
-on tier-0 load-bearing premises (surviving fragments recorded on their cards),
-and L247, L248, and L302 carry `standing: stale` — their verifications ride the
-refuted rows and warrant nothing until the premise set (L198, L199, L204, L247)
-is re-verified. The kernel corpus: 25 claims, 97 modules, 3,198 constants,
-universal axiom audit, committed manifest — full-statement triples stand for
-L212 and L213, surfaces for L176 and L347, and the manifest's kernel dependency
-rows are gated by the reference linter. The library: 66 PDFs by domain across
-collatz, diophantine, dynamics, and number theory, woven both ways into the
-claims. Every dependency row in the corpus is a labeled edge under the weaving
-contract. The crew canon of `wiki/nodes/` governs every fleet and is proven at
-sea: the fixed nine-step loop — the detached attack trio (ATTACK, CONVERGE,
-RESOLVE) at max on the fixed roster (gpt-5.6-sol, opus-5, fable-5), the attached
-fable thread at xhigh with REVIEW finalizing each iteration behind its
-adversarial audit — pins fixed, revised only between campaigns, with the tier-1
-channel, the drop law, and the spawn batteries all exercised end to end without
-an unearned promotion.
+L175, L212, L213, L244, L260, L261; **239 rows stand at tier 1**, the verify
+channel now proven at scale — nine promotions in the cleanup run alone (L199,
+L343, L533, L534, L547, L548, L557, and the minted graduates L561, L562) beside
+the rebuild-era verification sweep and L201's channel first; 146 rows at tier 0;
+ten open statement shells carry no tier (L572, the L204 successor, the newest).
+Honest negative standing is explicit: eleven rows are refuted as stated (L145,
+L161, L246, L249, L301, L416–L419 as superseded terrain, L204 with successor
+shell L572, and L560 with successor L571), each with surviving fragments or
+successors recorded on its card, and exactly two rows carry `standing: stale` —
+L302, terminal until its corrected L571 supply chain is verified whole, and
+L303, category-3 conservative with its fragment-survival note riding the card.
+The wallb estate is restored: the premise docket verified (L198, L199, L247
+survived; L204 honestly refuted), the three statement repairs minted and
+channel-verified (L558, L559, L571), and L247/L248 un-staled behind a fresh
+Gate-B verification of their amended statements. The kernel corpus: 25 claims,
+97 modules, 3,198 constants, universal axiom audit, committed manifest —
+full-statement triples stand for L212 and L213, surfaces for L176 and L347, and
+the manifest's kernel dependency rows are gated by the reference linter. Display
+honesty is now a machine gate (`tools display-gate`: exact-rational, wrap-aware,
+tree-wide). The library: 66 PDFs by domain across collatz, diophantine,
+dynamics, and number theory, woven both ways into the claims. The crew canon of
+`wiki/nodes/` governs every fleet and is proven at sea across two campaigns: the
+fixed nine-step loop — the detached attack trio (ATTACK, CONVERGE, RESOLVE) at
+max on the fixed roster (gpt-5.6-sol, opus-5, fable-5), the attached fable
+thread at xhigh with REVIEW finalizing each iteration behind its adversarial
+audit — pins fixed, revised only between campaigns, with the tier-1 channel, the
+drop law, the spawn batteries, and the merge gates all exercised end to end
+without an unearned promotion; the cleanup run's 49-verdict canon-friction sheet
+(`wiki/canon_friction.md`) is the canon's polish list before the solve charter
+freezes it.
 
 ## The mathematics
 
@@ -59,27 +69,40 @@ depth law rests on L328's effective irrationality measure. Ranked doors: the
 three open composition claims (L426–L428) — the area's named missing objects —
 and the splice/collar programs on the claims' pages.
 
-G2′ (bounded-depth divergence): the deepest corpus and the campaign's live front
-— kill(S)'s single remaining object (L416), the CARRY four-gap reduction (L417),
-and ROAD 9's coset-minimum center gate (L419). The g2 source registry stands
-fully dispositioned (48/48 rows: the L533–L548 band and L557 filed at tier 0,
-the div1_8 corollary legs imported standalone, honest STAYs and one BLOCKED),
-and the board claims' ladders carry fresh graded route candidates awaiting the
-front's adoption: plus_side_linear_cone_occupancy on L416, rung_quantifier_lemma
-on L417, planted_sunit_avoidance and transport_window_induction on L419. The
-wall's separator theorems price what any killer must consume: sign data at
-unbounded germ scales (L321), the aperiodic bulk above the periodic cores
-(L260/L261, tier 2). Ranked doors: the H2 pinch kill and corridor closure, the
-F3 all-scale lock, the DIV-CLOSE occupancy criterion, and the D2 slow-renewal
-mechanism.
+G2′ (bounded-depth divergence): the deepest corpus and the campaign's live
+front. The repaired board is L565 (KS-mass composite), L566 (CARRY four-gap),
+L567 (deep-funnel identification), and L568 (coset-minimum reduction), all
+author-recorded tier 0; their predecessors L416–L419 remain refuted-as-written
+terrain, citable but never relied on. The g2 source registry stands fully
+dispositioned, and the corset band (L533/L534/L547), the signed pointwise floor
+with its K-TAIL fence (L548), the conductor weld and its cost theorem (L557),
+and the master window inequality (L546) now stand at tier 1 (L546 at tier 0,
+promotion blocked behind L341's statement-span dependency — recorded, not
+forgotten). The live adoption docket holds plus-side linear-cone occupancy,
+rung-quantifier statement design, planted-S-unit avoidance, and transport-window
+induction — three carry route-local probes, the rung route carries none — with
+adoption and ranking reserved to the solve campaign's g2p front. The wall's
+separator theorems price what any killer must consume: sign data at unbounded
+germ scales (L321), the aperiodic bulk above the periodic cores (L260/L261, tier
+2). Ranked doors: the H2 pinch kill and corridor closure, the F3 all-scale lock,
+the DIV-CLOSE occupancy criterion, and the D2 slow-renewal mechanism.
 
 ## Ranked routes (the campaign)
 
 1. The solve campaign — the fleet at the conjecture itself, under the crew canon
    and the full 100K charter of `helm/ledger.md`. Named opening dockets, ranked:
-   the verify channel over the fresh tier-1 candidates (L533(a), L534(a), L546,
-   L547, L548, L557) and the two proved-but-unminted graduates; the wallb
-   premise-repair lane (L198, L199, L204, L247 — the un-staling of the d2_d3
-   chain-kill cluster); the g2p front's adoption pass over the board-card repair
-   dossier and the graded route candidates; the wallk-estate filings (L339,
-   L405, and the enumerated out-of-area source rows).
+   the L196/L200 verification pass (the unverified root under every d2_d3 lift
+   above L559 — L558's chain waits on it); the L571 verification, then L302's
+   supply repoint and whole-row re-verification (the one remaining
+   terminal-stale chain); the wallk estate staging — L564 then L563 through
+   promotion, with the walk-survival reformulation's owed prior-art reading
+   (Bernstein–Lagarias, Wirsching, Applegate–Lagarias, Rozier) paid before any
+   novelty claim and the source registry's twenty-three-row out-of-area triage
+   owed at the kernel-K door; the eight-row fresh-filings AND composition (L343
+   → L533 → L534, L548 → L557, with L561/L562) toward an object the kill still
+   lacks; the L247 attack material spent as attack (the exact normalized map,
+   the no-three-deep lemma, backstep rotation coding — none of it closing the
+   open clauses); board adoption and ranking at the g2p front, the rung route's
+   evidence leg commissioned on L566's copy; and the chartroom's 24 better-posed
+   Banach–Tarski entries, led by the one-object reduction (the four carrier
+   demands staying singletons under recorded translations).

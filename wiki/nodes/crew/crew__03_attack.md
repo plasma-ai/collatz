@@ -72,7 +72,11 @@ output. The step's specifics:
   begin this run's `SUMMARY.md` fresh, opening with the current `$ITER_REF` on
   its first line — the stamp CONVERGE reads to tell this run's ledger from a
   stale one; CONVERGE must never verify a stale artifact as this run's
-  evidence.
+  evidence. A leftover `SUMMARY.md` that already carries the current
+  `$ITER_REF` is a dead predecessor's partial from this same iteration, never
+  your head start: archive it under `prev/` the same way — never delete it —
+  adopt nothing from it, and re-verify from scratch; a current stamp proves
+  when a record was started, not that its pass survived.
 - **Stay inside the plan's fences.** Attack the exact sub-problem the plan
   poses — the wall it works behind and only the walled doors it reopens —
   toward its stated done-condition. Do not widen the problem or drift to an
@@ -107,6 +111,9 @@ output. The step's specifics:
   exact re-run command preserved on disk. Remembered results are citations, not
   checks. CONVERGE verifies you by reading and re-running, never by archaeology
   — a claim whose support you cannot point CONVERGE at on disk is unsupported.
+  A driver you produce takes its output destination as an argument, defaulting
+  beside itself, so a verifier can re-run it without writing into your
+  artifacts as you left them.
 - **Computations run local.** Bootstrap a scratch venv under `$NODE_DIR/tmp/`
   (never at the repo root) with pinned dependencies; never assume numpy/sympy
   on PATH. Judge a run by the artifact it produced, not by its exit code.

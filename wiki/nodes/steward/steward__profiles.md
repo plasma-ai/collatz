@@ -25,6 +25,13 @@ Slot mechanics, binding on the commissioner:
   below the token line stay; nothing is re-indented.
 - No fill contains double braces or fenced code blocks (inline code only), so
   wiki-fence extraction and the brace grep stay sound.
+- A fill sheet is verbatim except where it names a placeholder, and every named
+  placeholder carries its substitution beside it: in the verify and compute
+  PREPARE_PROFILE sheets, `<commit>` is a fill slot -- substitute the frozen
+  artifact's literal pinned hash at deploy time (copied literally, the shell
+  parses `<commit>` as an input redirection and the isolation check is
+  unusable). A declared-verbatim surface containing an unnamed angle-bracket
+  slot is a canon defect to fix here, never a deployment option.
 - Verify the seed before `fractal node start`:
   `grep -rn '{''{' "$NODE_DIR/steps/"` prints nothing -- any hit is a seed
   defect; exactly five step files, one `## ` title each; `detached: true` in
@@ -167,7 +174,12 @@ or loop language, no model comparisons. It states, in order:
 1. **The work statement, step-scoped** -- what one EXECUTE pass does with the
    plan's posed target: the mission verb and its object. The docket and
    completion requirements are NODE.md's; the charge is the seat's, and a charge
-   that restates them is defective.
+   that restates them is defective. The charge's subject -- the claim id or
+   target row the mission verb acts on -- is filled from one declared slot,
+   never hand-carried from a cloned wave; before `node start` the commissioner
+   greps the filled charge's subject against the seed's binding pins (the frozen
+   commit, NODE.md's docket rows), so a charge naming a stale subject is a seed
+   defect caught before start.
 2. **The write surface, exact** -- the tracked paths this steward writes, closed
    with the sentence that everything else is out of jurisdiction. Profile
    non-negotiables: verify -- report and harness under the node's own seed only,
@@ -181,7 +193,12 @@ or loop language, no model comparisons. It states, in order:
 3. **The artifact discipline specifics** -- the shape of a delivered product
    (which report, leg, declaration, or page carries the result, and what
    claim-complete means for this mission), plus what `RECORD.md` must point at
-   for the cold AUDIT to find the central product.
+   for the cold AUDIT to find the central product. A mandated artifact names its
+   format by example -- one its standard consumer accepts (a checksum manifest
+   in two-space `sha256sum -c` form, never space-separated) -- and a mandated
+   mechanical check states its boundary behavior where its defining premise
+   degenerates (the smallest parameter case), so no deployer meets the boundary
+   alone.
 4. **The done shape** -- what a delivered iteration leaves on disk that AUDIT
    can attack and COMMIT can check against the Completion Requirements.
 

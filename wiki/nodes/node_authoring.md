@@ -161,7 +161,25 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
   `output/` written by main.py runs only, zero evidentiary weight, nothing
   hand-placed.
 - **Generated files are never hand-edited**: `math/lemmas.md`, area index link
-  rows, `lean/Manifest.json` — fix the source, regenerate.
+  rows, `lean/Manifest.json` — fix the source, regenerate. Write fences carve
+  out tool-regenerated link rows by rule: the wiki gates rewrite generated link
+  rows in area indexes outside any child's authored surface, so regenerated rows
+  on a conforming run are never a fence breach. And wiki discovery scaffolds
+  inside runtime-materialized directories (a runner's `data/` under a tracked
+  entry), leaving link rows that dangle on a fresh checkout: a scratch-emitting
+  runner under a tracked tree cleans up at exit before the first wiki sweep, and
+  an already-scaffolded dangling row is removed explicitly (or pruned under a
+  reviewed update), never preserved by regeneration.
+- **Write-fenced authoring gates in a scratch clone.** A seat fenced to write no
+  tracked path cannot run the write-bearing corpus gates in situ on a product it
+  is authoring — the ledger check cannot pass until the generated ledger
+  regenerates, and regeneration writes a tracked file. The gate path is the
+  scratch-clone pre-flight: copy the corpus into scratch, run the write-bearing
+  gates there, and carry only the verdict — never break containment to gate, and
+  never ship the product gate-unchecked. Where the clone cannot load `math/`'s
+  ledger hook without writing HOME-level trust state for a throwaway path, strip
+  the hook from the clone and run its sole action — the ledger regeneration —
+  explicitly, recording the divergence.
 - **Claim identity.** L-numbers are immutable ids; new claims take the next
   unused integer; statements name their map convention.
 - **No references to other worlds.** Committed content never cites machine-local
@@ -198,6 +216,17 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
   per route; the first landing wins and MANAGE winds the losers down. Two routes
   reaching the same result is free corroboration, not waste.
 - **Most real nodes are both, recursively.**
+- **Disjoint ownership leaves a named merge obligation.** When one sibling owns
+  a page's prose and another concurrently mints the claims that page must link,
+  neither can complete the cross-link inside its own fence — the ownership
+  contract names the reconciliation as an explicit parent task at merge time,
+  never a gap the parent silently fills.
+- **Generated views are jointly written.** Disjoint source ownership never makes
+  a merge conflict-free: every sibling that mints or edits a claim rewrites the
+  same generated ledger, so a conflict confined to a generated view is expected
+  on every merge after the first and resolved mechanically — take either side,
+  then regenerate. The ownership contract says so plainly; a conflict there is
+  never read as a breach.
 - **Envelopes govern aggression.** Every subtree runs inside a budget envelope
   imposed exactly by the Caps pricing rule (Commissioning defaults): each
   child's cap is an explicit capped share of the spawner's remaining budget, so
@@ -241,14 +270,47 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
   swing (one generous cap beats staged small caps, per Caps) (every node of
   every type spawns `--no-sync`, per [[nodes/node_types|node_types]]). Managers
   keep an integration iteration in reserve before every spawn wave.
+- **Width directives order against the cap**: a per-item width instruction is
+  written as a preference ordered against the descendant allowance — "one worker
+  per item where the cap permits; otherwise bundle by coherent family and keep a
+  per-item ledger" — so a complete docket and a respected cap are never in
+  tension.
 - **Commissions are self-contained**: every input a mission names resolves in
   the tree or is inlined in the seed at authoring time, checked once by the
   spawner before start — no manifest, nothing maintained; a mission that
   references material a node cannot reach is a defective commission.
+- **Probes reconcile against the graves at PLAN**: a commission that aims probes
+  at previously walled or dead-marked ground names probe-vs-graves
+  reconciliation as a PLAN-time duty of the worker — probe targets fixed at
+  commissioning are re-read against the graves and their reopen conditions
+  before any window is spent — and states the worker's retargeting authority for
+  a target the record already holds dead.
+- **Edit-site lists name source surfaces only**: a commission's repair sites
+  never name generated views (`math/lemmas.md`, index link rows,
+  `lean/Manifest.json`) as edit targets — the generated echoes are listed as
+  verification sites. And a byte-exact edit packet is never the change set:
+  ledger rows carry full statement text and index link-descs follow the source,
+  so every packet-apply recipe ends "regenerate the generated views, then run
+  the gates".
+- **Closure requirements reconcile with the charters when the charters are
+  cut**: a completion criterion that quantifies over more than any lane's
+  charter covers is narrowed to the charters, or the charter covering the
+  remainder is cut with it. A closure audit reports an unchartered requirement
+  as a drafting defect of the commission — the drafter's own — never as a lane's
+  shortfall.
+- **Maps cite canon, never restate it**: a commissioned filing map or
+  instruction sheet touching a rule the corpus law owns (provenance, tiers,
+  evidence homes) cites the anatomy's rule beside any sentence that paraphrases
+  it — nothing screens a paraphrase against the law it restates, so the citation
+  is what lets a careful seat catch an inverted copy.
 - **The gate script is real**: the spawner populates every child's
   `scripts/test.sh` with the child's real gate battery at seed time, invoked via
   a pinned absolute interpreter; an empty or no-op `test.sh` is a rubber stamp
-  and a defective seed — the finish gate is only as real as this script.
+  and a defective seed — the finish gate is only as real as this script. Quick
+  mode is a fast pre-check, never the acceptance: the battery pattern
+  `main.py --quick || main.py` runs the full leg only when quick FAILS, so its
+  green proves quick scope only — a battery of record carries explicit full-mode
+  legs for every claim whose driver accepts `--quick`.
 - **Gates before merge**: `wiki update` + `wiki lint` clean on every wiki root;
   every touched evidence leg green; generated views regenerate to an empty diff;
   the reference linter clean; (lean work) build + audit green with a fresh
@@ -355,9 +417,29 @@ The machinery reports success generously; these habits are what catch it.
   tightening toward the 30-minute floor. Non-attack seats and stewards are sized
   on their own terms.
 - **Never write "green" you did not just run.**
+- **A battery that reads the working tree certifies the tree it read, never a
+  commit.** A verdict quoted as evidence about a committed state carries an
+  explicit cleanliness precondition — the tracked surface clean against the
+  revision under certification, untracked overlays named or excluded by rule —
+  and refuses, rather than warns, when the precondition fails: a green taken
+  without it describes a state no commit pins and no re-run can reproduce.
 - **Batteries and gate scripts invoke a pinned absolute interpreter, never bare
   `python3`** — committed content carries version pins, never machine-local
   paths.
+- **Batteries import the tree under test, never the editable install.** A pinned
+  interpreter resolves the shared `tools` package to the primary working tree's
+  editable install, whichever worktree's bytes are being verified — so
+  batteries, gates, and their child processes that import the shared package
+  inject the tree-under-test's own `tools/` onto the import path explicitly, and
+  an instrument that must be hermetic records which tree served its imports as
+  part of its output. A green produced through another tree's imports is a
+  silent hermeticity hole, never evidence.
+- **Scratch instruments take an explicit `--root` argument** — never the repo
+  root derived from their own file depth: `Path(...).parents[N]` stops resolving
+  when an archive, retry, or copy shifts the file one level. The same fragility
+  bites paths an instrument reads rather than lives at, so a freeze declaration
+  lists every path the frozen instrument reads — a move that would break it is
+  then visible before it runs, never mid-run with the freeze pin still matching.
 - **Every repair validates end-to-end through its deployment ceremony, never
   artifact-only** — a repair that lands in the artifact but not in the ceremony
   that deploys it has not landed.

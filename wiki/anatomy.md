@@ -60,9 +60,26 @@ proved | refuted), `tier` (0/1/2; absent while open), `lean` (decl name, when
 formalized), `depends_on` (claim ids). An optional `standing` key takes exactly
 one sanctioned value, `stale` — a refuted premise has invalidated the claim's
 verification: the ledger row carries the mark, and the row warrants nothing
-until re-verified. The body: significance, how to verify, current standing, and
-the roadmap — timeless prose. A dead end reads like a textbook: this cannot
-work, because xyz.
+until re-verified. A stale card may carry a fragment-survival note — a body
+section recording, with committed re-runnable evidence, that the claim's reads
+of the refuted row are proven to consume only fragments that survived the
+refutation; the note preserves the analysis and prices down the eventual
+re-verification, but it never lifts the mark: only the verify channel,
+re-proving the dependent whole, does that. The body: significance, how to
+verify, current standing, and the roadmap — timeless prose. A dead end reads
+like a textbook: this cannot work, because xyz.
+
+`depends_on` declares substantive consumption, neither more nor less: a row owes
+a declared edge exactly when its statement or proof consumes the cited row's
+result — never for prose context, and never in the reverse direction, where the
+cited row realizes this row's construction. The frontmatter graph is therefore
+an index, not a census: a refutation's blast-radius sweep is defined over prose
+citations — the statement and proof sites read — with declared edges as an entry
+point into the sweep, never its boundary. Decorative lineage or context recorded
+in `depends_on` is a defect the same way — it books exposure the cited sites do
+not warrant — so lineage rides labeled links or bare-id prose instead, and a
+blast-radius ruling audits the cited statement and proof sites before assigning
+exposure to any declared edge.
 
 Every claim's body carries a `## Roadmap` section: the claim's work state at a
 glance. Checkbox items — `[x]` delivered, `[ ]` open — followed by a short
@@ -183,7 +200,10 @@ there. A claim may additionally carry `evidence/verify/`: independent
 verification legs written by the claim's fresh-context verifier (an alternative
 derivation or construction, written blind from the statement and preserved
 runnable) — they follow the same law as `main.py` legs (deterministic, exit 0 =
-green, wired into the suite). Verify legs are **maintained, never re-derived**:
+green). A verify leg is a frozen verification record, not a continuously gated
+check: the per-commit batteries run a claim's primary `main.py`, and verify legs
+re-run at the ceremonies that touch their claim — adoption, promotion,
+re-verification, un-staling. Verify legs are **maintained, never re-derived**:
 mechanical maintenance — paths, filenames, comments, self-containment repairs —
 is legal and lives in git like every other edit, but the checks themselves are
 never edited; a check that needs changing gets a new leg (or dies honestly),
@@ -193,6 +213,14 @@ maintains throughout are tool-owned and exempt from the legal-home rule.)
 Committing `output/` is a courtesy snapshot of one run, carrying zero
 evidentiary weight: the philosophy is to make verification on the reader's
 machine as frictionless as possible, not to exhibit bytes produced on ours.
+
+A claim legitimately carried by two or more independent probes — where the
+independence is the point — takes the multi-probe shape: per-probe
+subdirectories under `evidence/`, each a runnable leg under the same contract
+(deterministic, exit 0 = green, the standard legal homes inside), with the
+top-level `main.py` an aggregating entry point whose only job is to run every
+probe and fail if any fails. The probes stay decoupled, and no probe ever parks
+outside the canonical home.
 
 ## Tiers
 

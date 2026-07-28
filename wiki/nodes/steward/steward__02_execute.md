@@ -56,7 +56,12 @@ run's record from a stale one. Append each result the moment it lands -- what
 was tried, what it produced, where the artifact lives, and for every computation
 the exact re-run command -- never batched to the end: a step cut mid-run leaves
 a readable, honest ledger, never silence, and the record is the map AUDIT
-orients from, never the substitute for the artifacts.
+orients from, never the substitute for the artifacts. A leftover `RECORD.md`
+that already carries the current `$ITER_REF` is a dead predecessor's partial
+from this same iteration, never your head start: archive it under `prev/` the
+same way -- never delete it -- adopt nothing from it, and re-verify from
+scratch; a current stamp proves when a record was started, not that its pass
+survived.
 
 - **Read results from printed artifacts, never exit codes.** Judge every run by
   the output it produced, read now -- and never write "green" for a check you

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-27T22:10:06Z
+updated: 2026-07-28T04:10:44Z
 ---
 
 # wall/wallb/d4_d5
@@ -180,6 +180,14 @@ label; the label cannot eat and carries no sign;
 word-side eating is priced by a self-contained AP sub-ledger with
 the corrected K = 1 compound member price. s4/s4b dead at q = 3
 and twin off upper-density-0 sets. Map: shortcut T_{q,c}.
+
+[[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572_exclusion_ledger_corrected/]]: OPEN statement shell — the full successor to refuted L204: the
+exclusion ledger and density-0 robustness with the compound K = 1
+EVEN3X1 family priced at member scale (one class mod 2^(t+3) per
+depth, union density 2^-(t_min+2)); every other L204 clause
+carried unchanged. No evidence, no tier; L560 proves the corrected
+sub-ledger independently. Map: shortcut T_{q,c}, committed
+instance (3, +1).
 
 ***
 

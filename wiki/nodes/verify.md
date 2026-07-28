@@ -106,7 +106,10 @@ looks dead.
    cited dependency is in flight at freeze, the seed picks a mitigation and says
    so — hold the verdict until the dependency's grade lands, or file (e) under
    both readings (dual-reading, below) so the commissioner grades whichever
-   state holds.
+   state holds. The seed also mandates the report's skeleton — the exact
+   second-level headings, one per contract part — so a mechanical pre-check of
+   reports has anchors instead of inventions: the contract stays substantive,
+   and the seed-level skeleton is what makes a battery's pre-check legitimate.
 7. The harness requirement: the verifier's independent attack and verification
    harness lives under the verifier's own scope, preserved runnable with rerun
    instructions and exact-arithmetic discipline stated, its path named in the
@@ -156,7 +159,11 @@ satisfies (e) if and only if the cited claim itself passes in that report, and
 the report states the verification ordering — cited claims verified before
 citing ones, no citation cycles. Citations outside the batch must stand at tier
 ≥ 1 in the ledger at verdict-filing time. A claim promoted this way lists its
-batch-internal dependencies on its card exactly like ledger ones.
+batch-internal dependencies on its card exactly like ledger ones. The same rule
+holds across separate verifiers graded in one filing: when one verifier's claim
+cites another claim graded in the same filing, the cited claim is graded and
+promoted first, in that filing — cited before citing, no cycles — and the
+ordering is recorded on both cards.
 
 **The report's header block.** Ahead of the per-claim sections the report opens
 with the vehicle and the freeze, so the report is self-contained evidence: the
@@ -182,17 +189,30 @@ them, since the grader reads the report.
 - A void report is not evidence. Fix the seed (usually a leaked narrative or an
   unfrozen artifact) and re-run; never promote on a void report.
 - Refuted: the claim's status and tier fall, with the refutation recorded on the
-  claim card; the author hears immediately by radio; and every transitive
-  dependent is marked stale. Stale is not refuted — the statement stands, but
-  its verification is invalidated: a stale claim may not be cited again until
-  re-verified.
+  claim card; the author hears immediately by radio; and marking follows
+  consumption, in three cases: a consumer of the refuted content is marked
+  stale; a successor citing the refuted row only as the predecessor it repairs
+  is not a dependent and stays unmarked; and a dependent proven at rung to read
+  only surviving fragments stays stale all the same — the survival proof travels
+  as a fragment-survival note on the stale card per [[anatomy]], and only the
+  verify channel, re-proving the dependent whole, lifts the mark. Stale is not
+  refuted — the statement stands, but its verification is invalidated: a stale
+  claim may not be cited again until re-verified.
 - Refutation failed and contract met: tier 1 per [[anatomy]], asserted by the
   commissioning manager, never the author.
+- The tier assertion is not complete until the card's own prose agrees: the
+  standing paragraph and the roadmap boxes state the new standing in the same
+  filing. A superseding note beside stale prose is not a repair, and the
+  checked-box law applies to the verification box like any other.
 - The card's verification record attributes by durable references — the frozen
   pin's commit hash, the adopted keeper legs under `evidence/verify/`, and the
   grading record quoted on the card — with node names permitted as labels beside
   those references, never as the load-bearing citation (node branches die at
-  teardown; commits and corpus paths do not).
+  teardown; commits and corpus paths do not). The report itself gets its durable
+  home at grade time: the grading record quotes the report's verdict-bearing
+  content on the card — or adopts the report whole beside the keeper legs —
+  while the verifier or its manager still runs; report durability is a named
+  grading duty, never a race against teardown.
 - If a passed claim is later refuted, the refutation triggers a re-audit of that
   verifier's other passes.
 

@@ -20,12 +20,15 @@ first for what this repository is.
 
   ```sh
   pipx install plasma-wiki
-  wiki trust --path math   # once per clone, before update/lint: enables the ledger hook
+  wiki trust --path math
   wiki update --path math && wiki lint --path math
   wiki update --path wiki && wiki lint --path wiki
   wiki update --path helm && wiki lint --path helm
   git config merge.wiki.driver "wiki _merge %O %A %B %L %P"
   ```
+
+  `wiki trust` runs once per clone, before any update or lint — it enables the
+  ledger hook, and git worktrees inherit the clone's trust.
 
 - **Tools** (the shared package, generators, reference linter):
 
