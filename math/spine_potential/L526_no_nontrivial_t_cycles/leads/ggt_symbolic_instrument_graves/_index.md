@@ -1,14 +1,12 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves
 desc: |
-  Dead lead: three geometric-group-theory instrument-family kills,
-  each with obstruction and reopening condition -- BNS/Sigma
-  criticality (Sigma-theory sees only the tree places, blind at
-  the size/sign site), language-complexity/growth/geodesic
-  instruments (full shift at every finite level, all content in
-  infinite-tail classes), and contracting self-similar machinery
-  (the BS(1,3) automaton action is faithful but NOT contracting --
-  the geometric face of log2 3's irrationality).
+  Dead lead: four geometric-group-theory kills with reopening conditions:
+  BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
+  the faithful but non-contracting BS(1,3) automaton action; and failure of the
+  forward affine germ monoid's right-Ore condition. The first and third remain
+  author-recorded pending their named probes; the Ore obstruction is elementary.
+  Tier-0 ladder material.
 tags: []
 sources: []
 status: dead
@@ -65,7 +63,27 @@ where a fresh campaign in this style would start, and the expensive
 one to rediscover. Reopening condition: a proof that some induced
 sub-action is contracting.
 
-**What would make each kill honest.** Each leg is cheap: (a) re-run
+
+**(d) Ore localization of the forward germ monoid.** This route is dead by an
+elementary common-multiple obstruction.  Normalize an affine germ as
+f(x)=m_f(x+d_f).  For left-to-right composition,
+d(f then g)=d_f+d_g/m_f.  The forward generators have
+a=(m,d)=(2,0) and b=(3/2,1/3), and every forward word has d<1 (the j-th
+b contributes at most (1/3)(2/3)^(j-1)).  If a p = bb q were a common right
+multiple, equality of normalized translations would force
+
+    d(p)=10/9+(8/9)d(q) >= 10/9,
+
+contradicting d(p)<1.  Thus a and bb have no common right multiple and the
+monoid is not right-Ore.  This closes only the Ore group-of-fractions route to
+a word-level amenability fence.  It is intentionally a theorem about the
+abstract monoid: homomorphisms to groups forget the parity domains, while the
+off-admissible-locus collision census on the sandwich card cannot supply an
+integer-orbit conclusion.  Reopening condition: a non-Ore localization or
+groupoid construction that retains the forward/inverse domain calculus and
+the +1 sign-site.
+
+**What would make each kill honest.** For (a)--(c), each named probe is cheap: (a) re-run
 the BS(1, 2) Sigma computation; (b) one paragraph from L30's
 full-shift conjugacy; (c) verify the two automaton-action sources
 and the non-contraction computation. The arXiv identifications and

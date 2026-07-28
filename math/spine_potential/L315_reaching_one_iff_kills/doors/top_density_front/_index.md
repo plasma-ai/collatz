@@ -26,12 +26,12 @@ subsequence ([[spine_potential/L528_g2_prime_top_density_kill/_index|L528]]).
 The campaign's most structured front: the working DIV/CARRY
 decomposition gives each face a named single object -- kill(S)'s
 KS-mass composite
-([[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]) on
+([[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]) on
 DIV, the four-gap reduction
-([[g2_divergence/L417_carry_four_gap_reduction/_index|L417]]) on
+([[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]) on
 CARRY -- and the deep residual funnels into the board's center
 gate, the windowed coset-minimum bound
-([[g2_divergence/L419_coset_minimum_reduction/_index|L419]]).
+([[g2_divergence/L568_coset_minimum_reduction/_index|L568]]).
 
 **Ways in.** Ranked on
 [[spine_potential/L528_g2_prime_top_density_kill/doors/_index|L528's

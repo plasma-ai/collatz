@@ -1,14 +1,14 @@
 ---
 name: wall/wallb/d4_d5/L204_exclusion_ledger
 desc: |
-  L204 (exclusion ledger + density-0 robustness): exact
-  union-over-depth densities of the four killer families of L167 at
-  every template (K, m), K in 1..12, m in {0, 2, 4} -- disjoint,
-  total 2^-(K+m+6)(2 + 2^(1-K)) -- and the theorem that any
-  exceptional set escaping the kill's four-inequality system must
-  contain an AP-tail, so the L167 kill holds verbatim off every set
-  of density 0, in natural, logarithmic, and Banach density alike.
-  Proved; map: shortcut T_{q,c}, committed instance q = 3, c = +1.
+  REFUTED AS STATED — clause (i)'s compound EVEN3X1 parenthetical
+  prices the member set {2z : ...} at the z-parameter figures (one
+  class mod 2^(t+2), union density 2^-(t_min+1)); the member figures
+  are one class mod 2^(t+3) and 2^-(t_min+2). L204 (exclusion
+  ledger and density-0 robustness): exact union densities of L167's
+  four killer families at every template (K, m), the AP-tail escape
+  theorem, and the three-notion density-0 corollary. Map: shortcut
+  T_{q,c}, committed instance q = 3, c = +1.
 tags: []
 sources: []
 id: L204
@@ -84,7 +84,7 @@ statement: |
   logarithmic/Banach-density-0 variants) FAIL the door's bar:
   the kill reasserts verbatim [map: shortcut T_{q,c}; committed
   instance (3, +1)]
-status: proved
+status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
@@ -198,10 +198,33 @@ because the killer families are APs whose tails no density-0 set
 contains; what stays open is only the positive-budget frontier this
 ledger brackets]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. Machine evidence green in quick and full modes,
-exact arithmetic throughout. The claim descends from a row of the
-prior corpus that survived two independent adversarial audits, both
+**Standing.** **REFUTED AS STATED.** Clause (i)'s compound `K = 1`
+EVEN3X1 parenthetical prices the member set
+`{2z : 3z + 1 = 2^(t+1) w, w odd}` at the modulus and density of the
+parameter `z` — "one residue class mod 2^(t+2) per depth, union
+density 2^-(t_min+1)" as displayed — where the member set is one
+class mod `2^(t+3)` per depth and the union has density
+`2^-(t_min+2)`: at `K = 1, m = 0` (`t_min = 7`) the member union is
+`x == 170 mod 512`, density `1/512`, against the displayed `1/256`.
+The defect is internal to this row's own convention, not a reading
+dispute: the adjacent JUMP_X1 and JUMP_X rows apply the very scaling
+multiplier the compound row omits. This row's evidence module tests
+the z-parameter set (`even3x1_compound_ok` compares the z-union's
+density to `2^-(t_min+1)`), so it runs green while the displayed
+clause is false; the finite complete-period counterexample and a
+standing z-versus-member regression are re-runnable from
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]'s
+evidence. Whole-statement fidelity fails on the displayed clause;
+the row's other clauses are not the refutation's subject, and the
+defect does not reach tier-1 L167, which introduces the compound
+family by the parameter congruence `z == -inv(3) mod 2^(t+1)` alone
+and states no density for it. No repaired theorem is filed under
+this immutable id; a successor id allocation is a chartroom
+question, and the self-contained
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] proves
+the corrected sub-ledger it needs without this row.
+
+The claim descends from a row of the prior corpus that survived two independent adversarial audits, both
 charged to refute it and both failing: a fresh-context door-program
 verification (the theorem's quantifier attacked directly
 -- a hunt for a density-0 set eating realizations without containing
@@ -226,7 +249,22 @@ structure rather than budget arithmetic.
 
 ## Roadmap
 
-- [x] Proved: the exact 36-row exclusion ledger (disjoint unions,
+- [x] Refutation booked: the displayed compound `K = 1` member price
+  is false by finite complete-period computation (member union
+  `x == 170 mod 512`, density `1/512`, vs the displayed `1/256` at
+  `K = 1, m = 0`), internal to the row's own scaling convention;
+  exhibit re-runnable from L560's evidence (the z-versus-member
+  regression).
+- [x] Contract-complete verification outcome booked: refuted as
+  stated at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` by
+  the grade of the commissioning manager on an isolated
+  fresh-context verifier's report (locus = the compound EVEN3X1
+  parenthetical; every other displayed clause survived attack; the
+  adopted keeper legs and graded report live under
+  `evidence/verify/`).
+- [x] Proved (the refuted display sits in this clause's compound
+  parenthetical; see the refutation box above): the exact 36-row
+  exclusion ledger (disjoint unions,
   total 2^-(K+m+6)(2 + 2^(1-K))), the density-0 robustness theorem,
   and the three-notion corollary -- the shapes s1a and s2-literal
   fail the door's bar, the kill reasserting verbatim.
@@ -244,15 +282,19 @@ structure rather than budget arithmetic.
   [[wall/wallb/d4_d5/L204_exclusion_ledger/doors/minimal_budget/_index|minimal_budget]]
   -- the true minimal budget of a VALID relaxed certificate at fixed K, open in
   (0, eps_3(K)].
-- [ ] Tier re-grade: filed tier 0; the door program reads this row
-  as its duty-1 verdict.
+- [x] No repair is carried under this immutable claim id; any
+  replacement theorem needs a new id and its own evidence. The
+  wallb restoration's self-contained
+  [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]
+  proves the corrected compound row it needs without this row; a
+  full successor id is a chartroom allocation.
 
 **Next:**
 
-1. Area verification ceremony -- the frontier clause and the ledger
-   are consumed by the door's verdict structure, and the two frozen
-   audits (quantifier hunt, contrapositive re-derivation) script the
-   attack.
+1. Nothing under this id -- the refutation is terminal. The
+   minimal_budget door and the positive-budget frontier clause are
+   untouched by the defect and route through whatever successor the
+   chartroom allocates.
 2. Push minimal_budget from the construction side: a valid
    certificate below eps_3(K) via heavier-tailed exceptional classes
    than the o-count cut H_3(K), priced by the same

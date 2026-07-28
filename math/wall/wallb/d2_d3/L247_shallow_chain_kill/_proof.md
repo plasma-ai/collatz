@@ -1,8 +1,8 @@
 ---
 name: wall/wallb/d2_d3/L247_shallow_chain_kill/_proof
 desc: |
-  Proof of the shallow-chain kill: alpha != 0 dies by the L301
-  slope rows; alpha = 0 dies by the L246 shallow ledger against
+  Proof of the shallow-chain kill: alpha != 0 dies by L558's
+  qualified slope rows; alpha = 0 dies by L559's shallow ledger against
   the backward construction, whose correctness (legality, stage
   invariant, dichotomy, no-3-deep, X4 trick) is proved here.
 created: 2026-07-24T02:37:50Z
@@ -18,20 +18,23 @@ zeroes the first, and chain composition exhausts the second.
 
 ## Disposal of alpha != 0
 
-The L301 slope rows are pure alpha rows: JUMP_X1 forces
-alpha(L3 - 1) <= 0 and JUMP_X forces -alpha <= 0; since L3 > 1,
-alpha = 0. No alpha != 0 candidate is delta-valid.
+L558's qualified rows suffice. On the fixed infinite class
+`t == 3 mod 4`, JUMP_X1 has constant full read vector and forces
+alpha(L3 - 1) <= 0; the odd-`t` JUMP_X family forces -alpha <= 0.
+Since L3 > 1, alpha = 0. No alpha != 0 candidate is delta-valid.
 
 ## The kill at alpha = 0
 
-By the L246 shallow-boundary form, every delta-valid alpha = 0
+By L559's shallow-boundary form, every delta-valid alpha = 0
 candidate satisfies r*delta <= osc(gamma) against every hop chain
 above n0 of length r with both ends == 2 mod 4. osc(gamma) is a
 constant of the candidate; one such chain with r > osc(gamma)/delta
-is a refutation. It remains to construct, for every (n0, r), such a
-chain — this is the content below. Given the construction, no
-alpha = 0 candidate is delta-valid above any n0, and with the
-alpha != 0 disposal the class is empty.
+is a refutation. Put H_Fa for the assertion that such a chain exists
+for every (n0, r). Given H_Fa, no alpha = 0 candidate is delta-valid
+above any n0, and with the alpha != 0 disposal the class is empty.
+The construction below proves its step algebra and a conditional
+landing lemma, but it does not prove H_Fa: bumped-itinerary divergence
+and z-ladder termination remain the F-a obligation.
 
 ## The backward construction
 
@@ -62,21 +65,40 @@ construction the reversed backward path: hop(x) = head EXACTLY. So
 a landed stage produces a hop-preimage; iterating stages r times
 produces a chain of length r ending at z.
 
-**Deep/shallow dichotomy, doubling-invariant.** Whether the next
-odd backstep is deep is a size comparison whose every form reduces
-to v >= 3*2^(bitlen(v) - 2) + 1; doubling multiplies both sides'
-scale identically, so the dichotomy of the NEXT backstep is
-unchanged by interleaved doublings.
+**Deep/shallow dichotomy, doubling-invariant.** If b = bitlen(v),
+the next odd backstep is deep (its output has bit length b - 1)
+exactly when
+`v <= 3*2^(b-2)`; it is shallow (output bit length b) exactly when
+`v >= 3*2^(b-2) + 1`. Doubling multiplies v and the threshold's
+scale by the same power of two, so the dichotomy of the NEXT
+backstep is unchanged by the constructor's interleaved steering
+doublings.
 
-**No 3 consecutive deep steps.** A deep step at v needs
-v <= 3*2^(b-2), b = bitlen(v). Applying the exact recursion
-u = (2v - 1)/3 through the dichotomy twice more forces
-v <= 27*2^(b-6) + 5/4, while every b-bit v satisfies
-v >= 2^(b-1) = 32*2^(b-6): contradiction from 27 < 32 (b >= 6).
-Hence at most two consecutive deep steps — asserted live inside
-every constructor stage, so a violation cannot pass silently. (The
-exact recursion is for undoubled backstep triples; interleaved
-doublings perturb the comparison by O(2^-b) relative — fence F-a.)
+**No 3 consecutive deep steps, including steering doublings.** Put
+mu(v) = v/2^(b-1) in [1,2), where b = bitlen(v). If
+a in {0, 1, 2, 3} steering doublings precede a deep odd backstep,
+direct substitution gives
+
+mu(u) = (4/3)mu(v) - 4/(3*2^(a+b)).
+
+Suppose three successive odd backsteps were deep, with steering gaps
+a0,a1. The third being deep means mu_2 <= 3/2. Solving the two displayed
+recurrences backward gives
+
+mu_0 <= 27/32 + 2^(-a0-b) + 3*2^(-a0-a1-b-1)
+     <= 27/32 + 5/2^(b+1).
+
+For b >= 5 the right side is < 1, contrary to mu_0 >= 1. At b <= 4 the
+conclusion genuinely fails, and the failure is exactly one state wide:
+1 -> 2 -> 1 is a legal unit-child backstep whose bit length drops from 2
+to 1 — a deep step — and it repeats forever, so deep runs of every
+length exist there. Exhausting every b <= 4 start against all four
+steering gaps at each of three successive unit-child steps yields six
+deep triples, and every one of them passes through the state v = 1; the
+largest value any of them touches is 20. Since every state the
+constructor visits satisfies v >= n0 = 2^60, hence b >= 61, the
+exception is unreachable: at most two consecutive deep steps for the
+constructor, including its interleaved steering doublings.
 
 **Landing.** d decreases by 1 or 2 per backstep; a deep step skips
 exactly one landing level. If d = 1 is reached and the next
@@ -87,18 +109,21 @@ retried from the 4^l-bumped head, shifting its landing target by
 2l. Missed landing levels are isolated (one skip per deep step) and
 never three-in-a-row two apart (that would need 3 consecutive deep
 steps), so l in {0, 1, 2} lands whenever the bumped paths share
-their deep/shallow itinerary; the itineraries can diverge only
-within O(2^-bitlen) of a dichotomy boundary — margin events, the
-F-a fence. The constructor escalates l and every committed instance
-is verified forward unconditionally.
+their deep/shallow itinerary. The proof does not establish that
+hypothesis: its estimates do not rule out itinerary divergence near
+a dichotomy boundary. Nor do they prove that the z-ladder below
+eventually escapes every unresolved boundary event. Those two points
+are precisely H_Fa/F-a. The
+constructor escalates l and every committed instance is verified
+forward unconditionally.
 
 **Boundary classes.** The final stage doubles its odd landing value
 once, making the chain start x_1 == 2 mod 4 while preserving d = 0
 bookkeeping (k grows by 1 with the bitlen). The chain end z is
 never bumped — its 2-mod-4 read is part of the kill statement. If
-stage 1 jams at every l, the constructor advances a z-ladder that
-preserves z == 2 mod 4 and z unit mod 3 while varying z's dyadic
-position (the itinerary driver), and rebuilds.
+stage 1 jams at every l, the search advances a z-ladder that preserves
+z == 2 mod 4 and z unit mod 3 while varying z's dyadic position and
+rebuilds. No termination theorem for this search is asserted.
 
 **Floor.** Stages that land below n0 are rejected and escalated
 like jams; every committed element is >= n0 = 2^60.
@@ -119,7 +144,7 @@ quantifies every other gamma.
 The fixed-template LP closure (L167) and the chain ledger are
 different mechanisms with different scopes: the first pins
 single-window recession families through residue classes, which the
-horizon absorbs (L301); the second spends composition, which fixed
-windows never exposed (at alpha != 0 the Archimedean atom pays for
-chains — see L246's delineation). The door needed to escape both
+horizon absorbs in L558's scoped non-closure; the second spends
+composition, which fixed windows never exposed (when alpha != 0 the
+endpoint logarithm remains uncontrolled, as L559 delineates). The door needed to escape both
 and escaped only the first.

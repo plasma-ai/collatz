@@ -18,7 +18,7 @@ updated: 2026-07-23T21:39:00Z
 [[g2_divergence/b1/L104_sharpened_power_floor/doors/next_rung/_index|next_rung/]]:
 Dormant door: a further exponent lift through the same bridge. Within the k = 2
 class-system architecture that certified 27/64, measured (float-grade) frontiers
-leave only ~0.013-0.015 of exponent -- a rung like 55/128 = 0.4297 is plausibly
+leave only ~0.013-0.015 of exponent -- a rung like 55/128 = 0.4296875 is plausibly
 certifiable at deeper truncation of the same system; a MATERIAL lift needs a
 k = 3 architecture.
 

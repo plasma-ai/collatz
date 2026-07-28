@@ -10,7 +10,7 @@ desc: |
   hop(2^200) = 1 scoping exhibit, and the chain-scale fence data.
   Quick ~0.1 s; full ~0.8 s. Exit 0 = green.
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T03:00:00Z
+updated: 2026-07-27T23:30:17Z
 ---
 
 # wall/wallb/d2_d3/L248_growth_amortization/evidence
@@ -23,8 +23,15 @@ along the rebuilt chain ladder with the committed headline delta <= (osc +
 C)/16, reading B's slope system infeasible for every delta > 0, power-of-2
 chains at c in {1/2, 2/3} with gamma difference exactly 0 (r unbounded, no
 delta at C = 0), weak-cone forcing alpha = B0 = B1 = 0, the one-hop scoping
-exhibit hop(2^200) = 1, and the realized r = Theta(log bitlen) chain-scale
-fence data. ~1 s quick, ~8 s full.
+exhibit hop(2^200) = 1, and the finite backward-chain envelope used as
+chain-scale fence data without an asymptotic inference. ~1 s quick, ~8 s full.
+
+[[wall/wallb/d2_d3/L248_growth_amortization/evidence/verify/_index|verify/]]: Adopted keeper legs from the fresh-context whole-row Gate B
+verification of L248: the weak slope cone re-derived as polynomial
+identities in c with its own exact power-comparison schedule, the
+power-of-2 scoping and fence-free c < 1 kill rebuilt forward from
+the displayed sufficiency, and the A'' corridor plus pinned text
+fences checked against the frozen bytes. Exit 0 = all legs green.
 
 ***
 

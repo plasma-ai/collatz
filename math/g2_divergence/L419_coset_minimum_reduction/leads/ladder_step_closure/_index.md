@@ -33,21 +33,43 @@ to (a, c) = (65,41) exactly at rung (149,94), the first structural
 break, precisely where the source program records the observed
 recurrence and collapse lemma dying.
 
-**Closure.** The descent's e'-twist stays inside the ± family
-wherever e' equals an earlier error, and was author-verified at the
-one irregular computable step: e' * e_{k-2}^{-1} lies in <2> mod
-1738366812781 (discrete log found by baby-step giant-step over order
-36215055468). Also structural: the order of 3 in (Z/D)*/<2> divides K
-always (2^A ≡ 3^K puts 3^K in <2>), and gcd(K, I) = 1 forces 3 into
-<2> -- at every computed rung the family's 3-index collapses to an
-anchor translation.
+**Closure check (executed).** The earlier exact certificate is
+preserved: at modulus 1738366812781, the transported twist lies in <2>.
+The two remaining computable steps distinguish the strict and signed criteria.
+For H = <2> in (Z/D)^* and x = e' e_(k-2)^(-1) mod D_(k-1), preserving each
+sign coset requires x in H, whereas preserving the unordered two-sign family
+requires x in H union (-H).
 
-**Upgrade.** Run the closure check at the (84,53) and (149,94) steps
-(needs factoring 60- and 75-bit integers -- cheap); a closure failure
-there forces the family to carry the e'-index explicitly, which the
-pinned statement shape already permits (index-carrying). **Kill:**
-none at the identity level (it is checked arithmetic); the lead dies
-only in relevance if the transport route dies.
+At the (84,53) step, D_(k-1) = 420491770248316829 =
+19*29*17021*44835377399 and x = 374237426643346734.  Strict closure fails:
+modulo P = 44835377399, ord_P(2) = 22417688699 and x^ord_P(2) = -1.  Signed
+closure holds, with -x = 2^1926357457633994 mod D_(k-1).  Thus this failure is
+a sign swap, not a new coset index.  At (149,94), x = 1, so strict closure
+holds.  No computed step forces an e'-index beyond the two signs.
+
+**The 3-index condition.** If I = phi(D)/ord_D(2) and q is the order of 3H in
+(Z/D)^*/H, then q divides I and also q divides K because 2^A = 3^K mod D.
+Hence q divides gcd(K,I), so gcd(K,I)=1 forces 3 in H.  The antecedent fires at
+(84,53), where I=32.  It fails at (149,94), where I=1920 and gcd(94,I)=2;
+there q=2 exactly.  Indeed 343 divides D, ord_343(2)=147, and
+3^147=-1 mod 343, proving 3 not in H, while 9 is a checked power of 2 modulo
+D.  The previous prose that every computed 3-index collapses to an anchor
+translation is therefore false at (149,94) and is replaced by this
+conductor-by-conductor statement.
+
+**Upgrade.** The closure criterion has been checked at every currently
+computable step.  The open piece is a general proof that the transported twist
+lies in +/-H at every deeper step.  The (84,53) certificate suggests a precise
+target: strict closure is detected by quadratic characters of the previous
+conductor's prime factors, while signed closure asks that their pattern be
+consistent rather than trivial.  The lead remains open and still dies in
+relevance if the transport route dies.
+
+**Evidence scope.** All factorizations multiply back and their factors are
+prime; orders are checked for minimality from factorizations of the relevant
+group orders, and the displayed membership witnesses are verified by modular
+exponentiation.  These are finite tier-0 checks, not a proof at uncomputed
+rungs.
 
 **Sign-site.** The identity is conductor arithmetic among realizer
 denominators |2^A - 3^K| -- the +1's shadow -- and is the algebraic

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-07-26T01:43:24Z
+updated: 2026-07-27T18:42:06Z
 ---
 
 # collatz
@@ -21,6 +21,17 @@ kill test, the two-pass novelty audit, the creature test, the sign
 classification, dedupe-before-testing, composition-over-search, kill-first
 pre-spawn economics, the instrument-record template, and the two minting process
 laws.
+
+[[canon_friction|canon_friction]]: The standing register of where the canon
+chafes: ceremony that costs more than it buys, fences that mis-fit the work,
+laws that fight the docket, and tooling whose defaults fail closed. Entries are
+pruned as the canon absorbs them.
+
+[[integration_gate|integration_gate]]: The mechanical screen a lane candidate
+passes before it reaches the integration branch: the seven checks, what BLOCK,
+FLAG and BASELINE mean, true-target-delta attribution across cross-merges, the
+verdicts the screen cannot reach, and the merge facts a reader needs before
+treating a BLOCK as a defect.
 
 [[lean_authoring|lean_authoring]]: Mechanics of authoring claim folders under
 lean/ on this toolchain: build-loop discipline, the WIP staging pattern that

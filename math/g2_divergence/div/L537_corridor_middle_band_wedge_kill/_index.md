@@ -22,7 +22,7 @@ statement: |
   Consequently the corridor middle-band wedge is closed at a
   summable count shape and the spray residual reduces to the far
   band alone. This is the wedge-kill financing leg consumed by
-  L416. FENCES: the corridor wedge, the hidden constant in
+  L565. FENCES: the corridor wedge, the hidden constant in
   O(log j), and “exact-integer closure” are the source row's objects
   carried at recorded standing; this filing does not reconstruct
   the omitted enumeration or turn the bare 0.94996 exponent into a
@@ -51,7 +51,7 @@ hence the displayed bare exponent lies below 2^j/j^4.
 ***
 
 **Significance and consumer.** This is the first financing leg named
-by [[g2_divergence/L416_ks_mass_closing_composite/_index|L416]].
+by [[g2_divergence/L565_ks_mass_closing_composite/_index|L565]].
 Combined with the entrance-band closure
 [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
 it removes the corridor residual and leaves the far-band cap as the
@@ -70,7 +70,7 @@ wedge kill.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
 statement relocates source-registry row L382 (recorded standing, not
-previously refiled in this corpus) via the in-tree door and L416 pages
+previously refiled in this corpus) via the in-tree door and L565 pages
 that quote it; the claim's warrant lives OUTSIDE the tree -- no independent
 adversarial pass has touched it here. The filing relocates the
 statement, never the warrant.
@@ -78,7 +78,7 @@ statement, never the warrant.
 **How to verify.** Compare the statement with the “Recorded frontier”
 paragraph of
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|the source door]]
-and with L416's first financing leg. `evidence/main.py` proves by exact
+and with L565's first financing leg. `evidence/main.py` proves by exact
 rational arithmetic and a dyadic-block induction that the *bare*
 exponent satisfies
 \(2^{0.94996j}<2^j/j^4\) for every integer \(j\ge2311\).

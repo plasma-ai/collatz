@@ -25,18 +25,19 @@ tame) closes through the reciprocal-sum floor, and after the
 dwell-cap theorem
 ([[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]) the
 floor program's single remaining object is the KS-mass composite
-([[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]):
+([[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]):
 a charged mass bound on beyond-threshold windows that delivers
 the floor through the run-mass ledger. Its four honest gaps are
-carried as L416's doors -- the composed write-up is the gate, the
+carried as L565's doors -- the composed write-up is the gate, the
 up-window tail is the sharpest single purchase. Through the
 exact factorization
 ([[g2_divergence/L393_exact_factorization/_index|L393]]) the same
 two-band closure simultaneously pays the kill(FD) cell -- one
 purchase, both cells of FLOOR.
 
-**Standing caution.** The composite's financing legs are source
-registry rows not refiled in this corpus: kill(S)
-stands at recorded strength, and the door's real work is
-re-earning that warrant in-tree (L416's composed_write_up door),
-not inventing new mathematics.
+**Standing caution.** The composite's financing legs now stand as
+the live tier-0 filings L536--L539, with source provenance retained and no
+source grade transferred. Kill(S) still stands at recorded strength: the
+door's real work is consuming those rows at their re-earned tiers inside
+L565's composed_write_up and submitting the whole composition to an
+adversarial pass, not inventing new mathematics.

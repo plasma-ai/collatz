@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T12:23:40Z
+updated: 2026-07-27T15:44:53Z
 ---
 
 # g2_divergence/div/L546_gap_forced_cheapness_floor
@@ -104,6 +104,11 @@ carry-capacity bounds, the master inequality, the gap floor and
 cheapness contrapositive, exact coefficient certificates, the
 excess identity with its run-mass criterion and geometric/dip
 floors, and a sharpness probe. Exit 0 = green.
+
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+gap-forced cheapness floor -- currently the one lead naming the
+mathematics clause (c) needs before the row can hold tier 1.
+Tier-0 by construction; one directory per idea.
 
 ***
 
@@ -150,7 +155,7 @@ a theorem: no clause here bounds run mass from above.
 \(\Theta_\epsilon(j)\)-scale entrance in L341(vi) is more than a factor \(2.57\)
 below the certified cheapness threshold.  Thus returned windows at or below
 that entrance scale are eventually cheap without an extra hypothesis.  This
-does **not** cover every window called “beyond-\(\Theta\)” in L416: a gap larger
+does **not** cover every window called “beyond-\(\Theta\)” in L565: a gap larger
 than \(1.7095(j-1)\) lies outside the contrapositive, and no conclusion about
 its excess is made.
 
@@ -162,6 +167,28 @@ cheapness has been established.  No external source warrant is used.  Clause
 standard for this map outside this corpus; it is re-derived here rather than
 cited, and no priority is claimed for it.
 
+**Independent grading record (report pass; promotion blocked).**  The
+commissioning manager (label `presail.collatz.filings`) graded the
+contract-complete report of the isolated fresh-context verifier (label
+`verify_l546`) against the whole row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier attacked every
+identity and inequality, all \(D\ge2\) conditionals, the no-known-witness
+disclosure, and the finite-census boundary.  Its strongest attack
+independently recounted all 1,134,923 returned down-windows through level 23
+by raw map walking and a second word-first route, reproduced the exact
+maximum excess and every stated floor difference, and found no
+counterexample or proof gap.  The report verdict is
+**refutation-failed**, and the commissioner grades the report **pass**.
+The adopted independent harness is preserved at
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/evidence/verify/_index|evidence/verify]].
+The claim remains at tier 0: clause (c) explicitly invokes L341(iv)'s
+\(E\)-confinement and L341(vi)'s entrance-scale conclusion, not merely their
+definitions, and L341 stands at tier 0 at this grading.  Although the
+\(E\)-confinement content can be recovered in one line from L546(d)'s own
+pin and \(D<2\), that alternative derivation does not erase the displayed
+row's load-bearing L341 citations.  The whole-row report verification is
+complete; only this dependency promotion gate remains open.
+
 ## Roadmap
 
 - [x] The carry bound, the general-excess form, the cheapness contrapositive,
@@ -169,7 +196,13 @@ cited, and no priority is claimed for it.
   fresh finite evidence.
 - [x] The gap floor of clause (a) is proved; it carries no finite evidence,
   its antecedent being unwitnessed through level 23.
-- [ ] Independent fresh-context adversarial verification remains open.
+- [x] Independent fresh-context adversarial verification is complete: the
+  whole row survived the campaign recorded above.
+- [ ] Promotion waits on clause (c)'s consumed L341(iv) and L341(vi).
+  L341(vi) is one of L341's analytic clauses, recorded at source standing
+  rather than re-derived in-tree, so promoting L341's row alone would not
+  put in-tree warrant under that sentence; re-authoring clause (c) to
+  stand on clause (d) plus \(D<2\) is the alternative.
 
 **Next:**
 

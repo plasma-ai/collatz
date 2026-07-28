@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-07-23T23:05:06Z
+updated: 2026-07-27T12:57:33Z
 ---
 
 # wall/wallk
@@ -142,6 +142,24 @@ r) = 3^r - 2^r for all r >= 1; the +1 diagonal is empty for every r
 (entry-letter parity). Exact ladder rung in both word-extension forms. The +-1
 pair is a per-cell sign read forced by entry-letter parity. Proved; map: charter
 M_{3,c}, Syracuse block form.
+
+[[wall/wallk/L563_mirror_calculus_package/_index|L563_mirror_calculus_package/]]: L563 (mirror-calculus package): the orbit-order affine fold and
+follower class; the slack/end-deficiency identity with error
+window [0, log2(1+tau)+1] on prefix-subcritical words; the
+end-class injection and its excess-pattern repair; LD/LD-X tails
+at general c_0; the departure kernel (4/7,1/7,1/7,1/7),
+irreducibly conditional on 2-adic uniformity; a rational Gibbs
+certificate for theta* <= 0.3592. SBC is a lead, not asserted.
+Proved, tier 0; map: M_{3,c}, both signs, Syracuse block form.
+
+[[wall/wallk/L564_backward_walk_duality_certificates/_index|L564_backward_walk_duality_certificates/]]: L564 (backward-walk duality certificates): gamma_w = c_w 2^(-A)
+mod 3^tau maps {1,2}^tau bijectively onto the classes whose
+backward walk survives tau steps; least representatives are
+monotone under left extension, so threshold pruning is complete;
+off the stems 2^tau and 2^(tau-1)1, tau >= 55 forces
+minpos > 5*10^9, with 55 optimal (tau = 54: 971546410); exact odd
+off-stem minima tabulated to tau = 53. Proved, tier 0; map:
+M_{3,+1}, Syracuse block form, orbit-order words.
 
 ***
 

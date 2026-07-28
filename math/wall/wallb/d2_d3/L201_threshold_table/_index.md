@@ -88,7 +88,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-07-24T03:17:34Z
+updated: 2026-07-27T12:22:26Z
 ---
 
 # wall/wallb/d2_d3/L201_threshold_table
@@ -108,11 +108,15 @@ format by L202; its residue points outside door 3).
 
 [[wall/wallb/d2_d3/L201_threshold_table/evidence/_index|evidence/]]: Fresh
 machine evidence for L201 on the shared harness: enclosure selftest, anchor
-family structure to 2^248, the cancellation identity at q in {3, 5, 9}, the
-100-cell threshold grid (all CONTRADICTS, witnesses <= 33, persistence at t + 60
-and past 2^180), witness-depth arithmetic, the survival exhibit as an exact
-identity, and a runtime cross-check against the canonical evaluator in L167's
-landed evidence. Runtimes: --quick ~0.1 s; full ~0.1 s. Exit 0 = green.
+family structure on the 432-entry G2 grid, the cancellation identity at
+q in {3, 5, 9}, the 100-cell threshold grid (all CONTRADICTS, witnesses <= 33,
+persistence at t + 60 and past 2^180), witness-depth arithmetic, the survival
+exhibit as an exact identity, and a runtime cross-check against the canonical
+evaluator in L167's landed evidence. Runtimes: --quick ~0.1 s; full ~0.1 s.
+Exit 0 = green.
+
+[[wall/wallb/d2_d3/L201_threshold_table/leads/_index|leads/]]: Leads on L201: durable observations below the route rung. One
+directory per lead, graded on filing, tier 0 by construction.
 
 ***
 
@@ -265,3 +269,7 @@ record; the figures rebuilt on this page are the corrected ones.
 - [x] Verifier-owned keeper legs adopted under `evidence/verify/`; adoption
   is custody only, while the tier assertion rests on the graded report.
 - [x] Later-refutation re-audit trigger booked beside the promotion.
+- [ ] The corrected G2 endpoint note (largest grid member
+  2^247 + 2^186 - 1) is stated in prose but ungated; a one-line max
+  assertion in the G2 leg is a separately scoped decision:
+  [[wall/wallb/d2_d3/L201_threshold_table/leads/g2_max_note_ungated/_index|g2_max_note_ungated]].

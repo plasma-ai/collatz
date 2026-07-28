@@ -6,19 +6,19 @@ desc: |
   band of x-dependent correction budgets that keep their cone
   forced yet evade every committed chain.
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T03:02:32Z
+updated: 2026-07-27T18:54:11Z
 ---
 
 # wall/wallb/d2_d3/L248_growth_amortization/doors
 
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index|correction_corridor/]]:
-The reading-A'' fence: x-dependent correction budgets in the band
-C(x) = omega(log log x) AND o(log x) keep their cone forced yet evade every
-committed chain — the door's residual open corridor. Closing it needs
-both-ends-shallow chains of length omega(log bitlen) (the constructive twin of
-L301's sporadic front) or a value-reading atom.
+[[wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index|correction_corridor/]]: The reading-A'' fence: x-dependent correction budgets in the
+band C(x) = omega(log log x) AND o(log x) keep their cone
+forced, while no committed chain theorem uniformly beats them —
+the door's residual open corridor. Closing it needs a chain-supply
+theorem that outruns the correction on its own start sizes or a
+value-reading atom.
 
 ***
 

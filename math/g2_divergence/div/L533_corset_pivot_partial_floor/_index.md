@@ -57,7 +57,7 @@ statement: |
   assertion is made. [map: T; odd points in Syracuse form; blocks,
   runs, dwell, and hover threshold as defined above]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L325
   - L329
@@ -134,22 +134,44 @@ series.  The result is pointwise in \(a\): the \(L_0=2\) plateau alone makes
 \(C(a)=\Theta(1/a)\) as \(a\downarrow0\).  In particular, no limit in \(a\)
 may be interchanged with the block sum.
 
-**Standing and provenance.** Recorded by the filing author; tier 0.  The
+**Standing and provenance.** Tier 1, warranted inside this tree: the whole
+statement survived the independent fresh-context adversarial pass recorded
+below.  The
 proposition was extracted from a source-registry row whose independent audit
 is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  This filing does not spend that external warrant:
 [_proof.md](_proof.md) re-authors the deduction from in-tree claims and
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
-L325, L329, L330, and L335 stand at tier 1; the directly consumed re-proof of
-the universal law in L343 stands at tier 0, so provisional standing propagates
-to this claim.
+L325, L329, L330, and L335 stand at tier 1, and so does the directly consumed
+re-proof of the universal law in L343; with the whole row independently
+verified, this claim stands at tier 1.
+
+**Tier 1.**  The commissioning manager (label
+`presail.collatz.filings`) graded the contract-complete report of the
+isolated fresh-context verifier (label `verify_l533`) against the whole
+displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
+The verifier was charged to refute clauses (a)--(c), every constant, the hover discharge, and every
+fixed-slope and uniformity fence.  Its strongest attack
+exhaustively tested every admissible band floor through block \(j=17\),
+recomputed the three \(C(a)\) caps by a disjoint exact-tail method, and
+attacked the \(a=3/4\) emptiness boundary; it found no counterexample and
+no proof gap.  The report verdict is **refutation-failed**, and the
+commissioner grades the report **pass**.  The adopted independent
+harness is preserved at
+[[g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|evidence/verify]].
+Clause (c)'s hover discharge and equivalence sentence consume L343(a) and
+L343(c), and L343(b)'s exact constant was independently re-derived by the
+adopted leg; every consumed premise now stands at tier 1.  L343 is graded and promoted ahead of this row in the same filing, and that
+order is part of this record.  The whole row therefore holds at tier 1.
 
 ## Roadmap
 
 - [x] Standalone statement, proof, sign-site, three channel fences, and fresh
   finite evidence are present.
-- [ ] Independent fresh-context adversarial verification remains open; tier 0
-  is the only standing warranted by this tree.
+- [x] Independent fresh-context adversarial verification is complete: the
+  whole row survived the campaign recorded above.
+- [x] The consumed premises L343(a) and L343(c) stand at tier 1, so the
+  whole row is promoted; tier 1 is the standing this tree warrants.
 
 **Next:**
 

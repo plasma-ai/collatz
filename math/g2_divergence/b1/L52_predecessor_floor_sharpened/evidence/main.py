@@ -23,7 +23,7 @@ What this checks
    c_*^64 2^162 <= 3^27 gives Step B's c_* <= (3/64)^{27/64}.
 7. Frontier controls (a too-high exponent must FAIL): with the same
    class vector and freshly derived sound weights, theta = 28/64
-   fails hypothesis (b) in EVERY class, and theta = 273/640 = 0.4266
+   fails hypothesis (b) in EVERY class, and theta = 273/640 = 0.4265625
    (just above the J = 2 frontier ~0.4261) already fails in at least
    one class.
 8. 3n-1 mirror (mandatory sign-blindness control): the mirror system
@@ -302,7 +302,7 @@ def check_frontier(checker):
     """A too-high exponent must fail hypothesis (b) with this class
     vector (weights re-derived soundly at the higher exponent)."""
     for p, q, want_all, label in ((28, 64, True, '28/64 = 0.4375'),
-                                  (273, 640, False, '273/640 = 0.4266')):
+                                  (273, 640, False, '273/640 = 0.4265625')):
         shifts = sorted({s for t in TABLES.values() for s, _ in t})
         weights = {s: derive_weight(s, p, q) for s in shifts}
         assert all(weight_sound(s, w, p, q) for s, w in weights.items())

@@ -9,21 +9,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction/routes
 
 [[g2_divergence/L417_carry_four_gap_reduction/_index|..]]
 
-[[g2_divergence/L417_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route: statement work fixing the rung quantifier
-the coset-coherence inequality must satisfy -- every rung,
-all-but-finitely-many with summable slack, or a single deep rung
-with orbit-uniform constants. The consumers' clause text does not
-visibly demand every-conductor repulsion, and the coset
-quantifier is already pinned to one transported class per rung;
-the determination re-prices the required theorem by an enormous
-factor. RIDER-fenced. Tier-0 lead material.
+[[g2_divergence/L417_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route: fixes whether coset coherence is required at every rung,
+all but finitely many rungs with summable slack, or one deep rung with
+orbit-uniform constants. No consumer clause textually requires the strongest
+Q1 form; on the quoted arithmetic, Q3 is the weakest potentially sufficient
+kill form. RIDER-fenced, tier-0 route material.
 
 ***
 

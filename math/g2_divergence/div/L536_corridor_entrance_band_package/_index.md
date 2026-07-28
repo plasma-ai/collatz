@@ -49,7 +49,7 @@ statement: |
   {(gamma,w): gamma*(j,w) < gamma < 1+j^{3+eps}/2,
   w <= W_F(j)}.
   (vi) LEMMA ST supplies the per-window dwell charge
-  g*(j)+1 ~ 0.664j+1 used by L416's primary charge route.
+  g*(j)+1 ~ 0.664j+1 used by L565's primary charge route.
   FENCES: delta, gamma*, W_F, g*, and the O(1) term are the source
   rows' named quantities carried at recorded standing; their omitted
   definitions and the n=1200 factor enumeration are not reconstructed
@@ -85,7 +85,7 @@ entrance band is not the residual: a phase-aware tilt supplies the
 uniform deficit that per-letter certificates cannot, and Corollary EB
 leaves the middle-band wedge. Lemma ST's \(g^*(j)+1\) charge is the
 primary financing route of
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]. Together
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]. Together
 with the two-band partition of
 [[g2_divergence/div/L535_chain_pin_weld/_index|L535]], this routes the
 program to the middle and far caps without asserting that either cap
@@ -101,7 +101,7 @@ sign-sensitive theorem.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
 statement relocates source-registry row L358 (recorded standing, not
-previously refiled in this corpus) via the in-tree door and L416 pages
+previously refiled in this corpus) via the in-tree door and L565 pages
 that quote it; the claim's warrant lives OUTSIDE the tree -- no independent
 adversarial pass has touched it here. The filing relocates the
 statement, never the warrant. Carried caveat: the bracket
@@ -110,7 +110,7 @@ certification asserts its factor-enumeration complexity
 
 **How to verify.** Compare every clause with
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/chain_pin_entrance_band/_index|the source door]]
-and compare Lemma ST's charge with L416's statement.
+and compare Lemma ST's charge with L565's statement.
 `evidence/main.py` uses integer powers and `Fraction` arithmetic to
 certify a rational interval for \(L_3\), the induced interval for
 \(x_*\), \(1/h_\infty\in(0.6641,0.6642)\), bracket well-formedness,
@@ -120,9 +120,9 @@ the conservative displayed deficits
 shape comparison \(0.626\le1.8\). It does not rerun the
 Paley--Zygmund proof, the n=1200 factor enumeration, the exact-NB
 calculation, or Corollary EB's threshold bookkeeping. Clause (vi)'s
-attribution of Lemma ST to registry row L358 rests on L416's grouping
+attribution of Lemma ST to registry row L358 rests on L565's grouping
 of the corridor-window vocabulary rows rather than on the door page,
-which does not name Lemma ST; the charge itself is quoted from L416's
+which does not name Lemma ST; the charge itself is quoted from L565's
 statement.
 
 ## Roadmap

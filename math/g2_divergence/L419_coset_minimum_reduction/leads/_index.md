@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/leads
@@ -31,13 +31,17 @@ digit recurrence, IS the q = 1, s = +D member of the sign
 separator's own map family, and the windowed coset-minimum bound
 is equivalent to a quiet-window visitation statement for it; mod
 D the carry vanishes, so the object is a section statement, not a
-quotient statement. Tier-0 lead material, not probed.
+quotient statement. Tier-0 lead material; identifications
+(i)-(iii) machine-checked at the (19,12) conductor.
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: published subgroup-interval counts bound the
 NUMBER of small coset elements, so the windowed bound restates
 equivalently as discrete-log avoidance -- the dlogs of the few
-small elements avoid the wall-relevant windows. Relocates the
-mystery from minimum size to dlog position. Tier-0 lead material.
+small elements avoid the wall-relevant windows. Bridge priced:
+the consumable count theorem is prime-modulus and no listed
+nontrivial rung is prime -- named obligations DL-DOMAIN,
+DL-POSITION, DL-ANCHOR. Relocates the mystery from minimum size
+to dlog position. Tier-0 lead material.
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity
 e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' explains the ladder's observed
@@ -56,17 +60,19 @@ reopen conditions recorded so the ground is not re-walked.
 F_3 is the one published theorem of exactly this
 weighted-windowed-repulsion shape, proved by number walls --
 finite local Hankel certificates propagated by a self-similar
-substitution rule; the transfer is a certificate FORMAT, hunting a
-substitution law along the mediant recursion. Low odds, high
-ceiling, cheap first test. Tier-0 lead material.
+substitution rule; the transfer is a certificate FORMAT behind
+NW-CARRY-FRAME, NW-RUNG-SUB, NW-TO-WCM. Venue verified (Duke
+Math. J.). Low odds, high ceiling, cheap first test. Tier-0
+lead material.
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
 theorem is the only published unconditional repulsion in exactly
 this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor); a
-coset-conditioned transfer delivers doubly-logarithmic floors --
-real repulsion, below the polylog target. Reformulation lead:
-weaker-but-informative. Tier-0 lead material.
+and base 3 at once, by Baker at the conductor). Bridge priced:
+the executed crossover shows valid swept floors never exceed one
+nonzero digit against 18-bit window demands -- nothing priced at
+computed scales; the asymptotic value sits behind ST-ALIGN,
+ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate

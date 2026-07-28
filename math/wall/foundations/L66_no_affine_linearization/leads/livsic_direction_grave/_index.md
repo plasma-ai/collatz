@@ -31,8 +31,9 @@ annihilation is the statement that phi = id solves it in any module
 where the phase variable is a legal 0-cochain: [c] = 0 tautologically,
 the dynamics its own primitive. The class is therefore nontrivial only
 RELATIVE to a regularity class of primitives (continuous or Holder,
-bounded, positive): the conjecture lives in H^1_reg = (regular
-cochains)/(algebraic cochains) -- Livsic terrain.
+bounded, positive): with H^1_reg = Z^1_reg/delta(C^0_reg), the
+conjecture lives in the kernel of H^1_reg -> H^1_alg -- Livsic
+terrain.
 
 **What the frame explains mechanically.** Any height or
 product-formula pairing evaluates the trivial algebraic class, so it
@@ -45,7 +46,11 @@ test. And the periodic data pin the terrain to the corpus's own
 inventory: the Livsic obstruction at a word w is
 phi(x_w) = rho_w/(2^p - 3^k) -- verbatim the periodic-core formula of
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]] Theorem B -- so the
-Holder class of the Collatz cocycle IS the cycle-core inventory.
+Holder class of the Collatz cocycle IS the cycle-core inventory. A
+priced instance of exactly this pairing shape stands on
+[[wall/foundations/L66_no_affine_linearization/leads/sarithmetic_affine_home/_index|the
+S-arithmetic affine home lead]], whose horocyclic height balance is
+a product formula.
 
 **Obstruction.** Classical Livsic theory (Kalinin's matrix-cocycle
 form, Annals 173 (2011) -- a citation to verify at corpus grade before

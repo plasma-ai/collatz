@@ -43,7 +43,7 @@ pinch, on the cycles chapter's corner-cell bottom slice (L369 — the floor-adic
 congruence forced on cycle minima near the floor, the transfer the tower
 chapter's return kills invoke by name); and the zero-run dictionary and the
 two-prime coset minimum, both on the divergence chapter's coset-minimum
-reduction (L419 — the 2-adic digits of -b/D have zero-run at offset t of length
+reduction (L568 — the 2-adic digits of -b/D have zero-run at offset t of length
 exactly v_2(b_t), and the 2-side and 3-side residual geometries are digit
 ledgers of one rational, jointly capped by the \<2,3>-coset minimum). The sign
 axiom's exhibit is the wall chapter's sign-datum pair (L146/L147): the

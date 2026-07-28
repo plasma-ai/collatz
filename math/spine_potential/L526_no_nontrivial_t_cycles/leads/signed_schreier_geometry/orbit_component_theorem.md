@@ -89,9 +89,9 @@ n, so the endpoint descends.
 
 Consequences, stated with their directions explicit. A bound on
 sigma_T over any seed set bounds d there, so a global stopping-time
-bound would produce a finite descent set; Kohl's theorem that G_T
-has none therefore transfers back to the classical unboundedness of
-sigma_T. The converse -- a lower bound on d in terms of sigma_T --
+bound would produce a finite descent set; Kohl's Remark 2.3 that G_T
+has none -- asserted there without proof -- therefore transfers back
+to the classical unboundedness of sigma_T. The converse -- a lower bound on d in terms of sigma_T --
 is open, and pointwise it is false: every odd n has d(n) = 1 while
 sigma_T(s(n)) is unbounded along odd n. The informative statistic is
 the envelope max{d(n) : sigma_T(s(n)) = sigma}, measured at

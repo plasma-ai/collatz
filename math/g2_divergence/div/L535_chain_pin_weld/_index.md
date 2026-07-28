@@ -28,7 +28,7 @@ statement: |
   residuals: (I) the corridor middle band and (II) the far band.
   CONSUMER RIDER: this is the weld consumed by L393(d), so if this
   weld falls then L393(d) falls; its two-band output is also the
-  decomposition financed by L416. FENCES: “D1--D5”, the interior-dip
+  decomposition financed by L565. FENCES: “D1--D5”, the interior-dip
   threshold, the occupancy and dip-count formulas, g*, and G_eps
   denote the source row's objects exactly as quoted by the in-tree
   door; that door does not expand their internal formulas, and this
@@ -65,7 +65,7 @@ showing that the pin's exponent +1 cannot simply be deleted.
 if the weld falls, (d) falls, while L393(a)--(c) stand independently.
 Its conclusion is the two-band decomposition whose corridor and far
 legs are financed by
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]. The filed
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]. The filed
 dependency cone is the run ledger
 [[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], the
 window census [[g2_divergence/div/L341_spray_window_census/_index|L341]],

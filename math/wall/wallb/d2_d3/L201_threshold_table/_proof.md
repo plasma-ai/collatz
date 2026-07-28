@@ -69,8 +69,9 @@ Delta R = alpha*K(L3 - 1) - K*B1 + alpha*eps_C(x_0)
 
 EXACTLY, with the entire member dependence in the correction term.
 (The evidence re-verifies word, ladder, increment vector, endpoint
-identity, and constancy in (t, w) on members past 2^248, at
-q in {3, 5, 9}.)
+identity, and constancy in (t, w) on all 432 G2 grid entries,
+whose largest member is 2^247 + 2^186 - 1 (bit-length 248, below
+2^248), at q in {3, 5, 9}.)
 
 ## Theorem (i): every rate c/t^p contradicts
 

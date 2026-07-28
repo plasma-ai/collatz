@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-26T22:24:07Z
+updated: 2026-07-28T00:06:26Z
 ---
 
 # wall/wallb/d2_d3
@@ -51,13 +51,14 @@ edge t = K+1, response = C1 base + LTE reads — survival satisfiable inside the
 forced alpha = 0 cone. c = 2: overshoot, no coupled instantiation exists.
 Proved; map: T, q = 3.
 
-[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: L199
-(the depth-budget law, door-2 structure theorem): for every k, d >= 0 the map x
-mod 2^(k+d) |-> (parity word of the k-window, T^k(x) mod 2^d) is a bijection, so
-a class guaranteeing a length-k word plus an endpoint congruence mod 2^d meets
-every dyadic scale block iff k + d <= n - 1; beyond the boundary a class holds
-at most one sporadic member per scale. At the c = 1 horizon the budget is zero:
-L167's jump directions are class-unrealizable. Proved; map: T, q = 3.
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: TIER 1 — independent fresh-context verification; refutation failed
+and the whole-statement contract was met. L199 (depth-budget law):
+for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
+T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
+word plus endpoint congruence mod 2^d meets every block iff
+k + d <= n - 1; past the boundary at most one sporadic member per
+scale. At the c = 1 horizon the budget is zero: L167's jump
+directions are class-unrealizable. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200_beyond_horizon/]]: L200
 (beyond-horizon c > 1, parked): at c = 2 the window k0 = floor(2 log2 x) exceeds
@@ -104,23 +105,20 @@ osc(gamma) alone, beta-free. Corollary: valid candidates funnel
 n0-high orbits linearly deep into the 2-adic roots of their
 negative forms. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]: STALE VERIFICATION — load-bearing L301 and L246 were refuted as
-stated; stale is not refuted and the statement stands. L247 (the
-shallow-chain kill): the horizon class s1 at c = 1 — the door's
-only bar-passing schedule — has NO valid member. alpha != 0 dies
-by the L301 slope rows; every alpha = 0 candidate satisfies
-r*delta <= osc(gamma) against any both-ends-shallow hop chain
-(L246), and a backward construction supplies such chains at
-every (n0, r). Map: T, q = 3.
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]: GATE B RESOLVED — the whole displayed row survived fresh-context
+attack and the obsolete stale marker is removed at tier 0. L247 gives
+a conditional kill of the horizon class s1 at c = 1: alpha != 0 dies by
+L558's qualified slope rows (JUMP_X1 on t == 3 mod 4), while alpha = 0
+dies if the F-a chain-supply hypothesis holds. The seven finite
+exhibits are unconditional; F-a itself remains open. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]: STALE VERIFICATION — the consumed L301/L246 rows were refuted as
-stated and L247 is stale; this row is not itself refuted. L248
-(growth-tied amortization): the amortized/averaged decrease
-shapes over growing windows are a bar-FAIL. The surviving weak
-cones force alpha = 0 (c = 1) resp. alpha = B0 = B1 = 0 (c < 1);
-chain composition kills both, and the per-window-average reading
-dies by slope arithmetic alone. Open band: the reading-A''
-correction corridor. Map: T, q = 3.
+[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]: GATE B RESOLVED — after L247 was verified first in the same batch, the
+whole displayed row survived fresh-context attack and the obsolete
+stale marker is removed at tier 0. L248 (growth-tied amortization): weak
+cones force alpha = 0 at c = 1 and alpha = B0 = B1 = 0 at c < 1; chain
+composition kills reading A unconditionally at c < 1 and conditionally
+on H_Fa at c = 1, while reading B dies by slope arithmetic. Open band:
+reading-A'' correction corridor. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301_horizon_non_closure/]]: REFUTED AS STATED — the frozen part-(iii) proof and consequence
 consume tier-0 rows L199, L198, and L247. L301 (the horizon
@@ -130,6 +128,24 @@ the necessary-conditions cone is NONEMPTY — the fixed-template
 kill's LP closure cannot be reproduced through class families at
 c = 1. Not a validity statement: the class itself is dead
 (L247). Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558_horizon_non_closure_repair/]]: L558, successor to refuted L301: exact horizon-family
+responses with JUMP_X1 classified on its maximal parameter
+classes; the pure-alpha row is asserted only on one fixed class
+(in particular t == 3 mod 4). The necessary cone is nonempty,
+so the registered class-family closure does not transport to the
+horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
+L198 (tier 0) and L199 (tier 1), so its dependency audit is dual
+and no tier lift is filed. Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559_chain_ledger_repair/]]: L559 (quantifier-honest successor to L246): horizon-window
+validity telescopes along composable shortcut-map hop chains.
+Under the explicit hypothesis alpha = 0, the drop is bounded by
+endpoint 2-adic reads and osc(gamma), and both-ends-shallow
+chains leave only the oriented gamma budget. The seven committed
+finite exhibits are priced at their exact validity-point
+thresholds; they make no all-threshold or unbounded-chain claim.
+Map: T, q = 3.
 
 ***
 

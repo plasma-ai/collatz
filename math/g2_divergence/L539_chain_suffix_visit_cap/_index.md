@@ -23,9 +23,9 @@ statement: |
   transplant is impossible -- any contraction won at the chain
   door is necessarily weaker than the in-run law; and (c) every
   other window class carries summable weighted mass in the
-  corridor-window weighting consumed by L416's closing chain.
+  corridor-window weighting consumed by L565's closing chain.
   Clause (c) is precisely the registry-row corollary quoted and
-  consumed in L416, not a strengthening of that consumer.
+  consumed in L565, not a strengthening of that consumer.
   [map: T; odd points in Syracuse form; blocks, runs, and
   corridor windows per L330/L341]
 status: proved
@@ -50,7 +50,7 @@ registry row L390.
 ***
 
 **Significance.** The claim files the chain component used by
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]].  It is the
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]].  It is the
 window-to-run bridge: the short-gap spray count is subcritical in the block
 index, while the remaining window classes are recorded as carrying summable
 weighted mass.  The exact import cone is deliberately small -- the run-mass
@@ -60,10 +60,10 @@ Corollary T3a of
 [[g2_divergence/div/L341_spray_window_census/_index|L341]](vi).  Nothing else
 is silently imported.
 
-**Clause-level reconciliation.** L416 quotes registry row L390 as a financing
-input but does not file it.  Clause (c) above is the same corollary L416 names
-in its closing chain; it is carried as a recovery of that cited input, not as a
-new consequence of L416.  The exponent and cross-run no-go do not occur in any
+**Clause-level reconciliation.** L565 consumes this live tier-0
+filing of source registry row L390 as a financing input. Clause (c) above is
+the same corollary L565 names in its closing chain; it is carried as the filed
+source-provenance input, not as a new consequence of L565.  The exponent and cross-run no-go do not occur in any
 other filed claim.
 
 **Sign-site.** The \(+1\) enters through L341(i)'s exact return-gap pin
@@ -80,14 +80,14 @@ registry row L390]].
 **Standing and provenance.** Recorded by its author; tier 0.  The statement is
 relocated from registry row L390 as quoted on the in-tree
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-door and in L416.  Those pages themselves quote the source registry at
+door and in L565.  Those pages themselves quote the source registry at
 recorded standing; no proof of L390 was imported, so in this tree the claim's
 warrant lives OUTSIDE the tree.  L330 stands at tier 1 and L341 at tier 0;
 provisional standing therefore propagates even before the external-warrant
 limitation is considered.
 
 **How to verify.** Compare clauses (a)--(c) against the recorded-frontier
-paragraph of the `spray_chain_pinning` door and L416's FINANCING/CLOSING CHAIN
+paragraph of the `spray_chain_pinning` door and L565's FINANCING/CLOSING CHAIN
 clauses.  Then run `python3 evidence/main.py --quick`.  It verifies exactly
 that \(9501/10000<1\), fixes an explicit half-margin for the \(o(j)\) term, and
 groups the resulting \(O(j)2^{-499j/20000}\) majorant into a rational geometric
@@ -103,7 +103,7 @@ no part of kill(CARRY) is touched.
 
 ## Roadmap
 
-- [x] The three L390 clauses, their exact import cone, the L416 recovery, and
+- [x] The three L390 clauses, their exact import cone, the L565 recovery, and
   the sign-site are stated without importing an external warrant.
 - [ ] Independent fresh-context adversarial verification of registry row L390
   remains open; tier 0 is the only standing warranted by this tree.

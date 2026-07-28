@@ -111,8 +111,9 @@ every odd x in B_j:
 
 dwell_j(x) <= 2 L*(j) - 1, or dwell_j(x) = infinity,
 
-and the infinite branch occurs iff the T-orbit of x enters a cycle
-whose odd points all lie in B_j (an in-block cycle).
+and the infinite branch occurs iff the T-orbit of x never leaves
+B_j, equivalently iff it reaches a cycle whose odd points all lie in
+B_j (an in-block cycle) without leaving B_j first.
 
 *Proof.* Suppose m = dwell_j(x) is finite with m >= 2 L*(j); write
 L* = L*(j) and let x_0 = x, x_1, ..., x_{m-1} be the run's odd
@@ -128,8 +129,11 @@ long run is itself a hover candidate at the same block -- i.e.
 N_j(L*) >= L* + 1, contradicting Lemma 7. Conversely, if
 dwell_j(x) = infinity the orbit stays forever inside the finite set
 of odd points of B_j, hence repeats a point, hence enters an
-in-block cycle; and an orbit that enters an in-block cycle plainly
-never leaves. QED
+in-block cycle; and an orbit that reaches an in-block cycle without
+leaving B_j has never left, so its dwell is infinite. (An orbit that
+exits B_j and only later falls into an in-block cycle has finite
+dwell_j; that is why the equivalence is stated for orbits that never
+leave.) QED
 
 The composition spends no new arithmetic: Lemma 6 composed with
 itself through orbit determinism. For the charter map on positive
@@ -221,9 +225,11 @@ whenever that valuation is < E, and the successor residues negate
 in step. The conjugacy carries letters and successor sets, so the
 coupled carry x rotation automata of the two maps are isomorphic
 and their path counts are literally equal at every width; and by
-Lemma 5 (Terras completeness) every admissible letter word is
-realized at every fixed width, making the product language
-all-Sturmian -- the machine cannot see the sign. Since the twin's
+Lemma 5 (Terras completeness) every admissible letter word of
+valuation sum S is realized at every fixed width E >= S + 1 (the
+last letter costs the extra bit: the word pins a residue class mod
+2^{S+1}), making the product language all-Sturmian -- the machine
+cannot see the sign. Since the twin's
 hover band contains the infinite-dwell in-block cycle {5, 7} in
 B_2 (from the periodic word (1, 2): the 2-adic series
 S = sum_i 2^{e_i} 3^{-i} = 15 gives the twin fixed point

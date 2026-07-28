@@ -10,7 +10,7 @@ desc: |
   Quick ~0.1 s (r <= 5); full ~0.8 s (r <= 16 + digests + the
   m = 4 +9/2 datum). Exit 0 = green.
 created: 2026-07-24T02:37:50Z
-updated: 2026-07-24T02:37:50Z
+updated: 2026-07-27T23:32:12Z
 ---
 
 # wall/wallb/d2_d3/L247_shallow_chain_kill/evidence
@@ -28,7 +28,22 @@ reproduces the r = 12/16 committed sha256 digests), and the kill
 arithmetic -- osc/r ceilings strictly decreasing, with the m = 4 chain
 response sum +9/2 > 0 in full mode. Integers and Fractions only.
 
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/_index|verify/]]: Adopted keeper harnesses from two fresh-context whole-row
+verifications of L247, both charged to refute, both
+refutation-failed. Historical-pin legs: author-route rerun, a
+disjoint forward-affine route, adversarial backward-lemma attacks.
+Gate B legs at the repaired bytes: backward algebra, exhibit
+fixtures by an affine primitive, the T/C fence, gamma orientation
+with the +1 sign-site mutation, a disjoint forward route. Exit
+0 = all legs green.
+
 ***
+
+**Gate-A provenance fence.** The keeper dir holds two generations: the
+historical-pin audit and the Gate B legs at the repaired bytes. The
+200/2001/20011-bit forward starts named on the card are independently
+re-executed by L559's full evidence, which is the live provenance the Gate B
+verification read rather than silently importing refuted L246.
 
 The single `main.py` vendors the trimmed backward constructor
 (doubling / odd backstep, stage invariant, X4 escalation, z-ladder)

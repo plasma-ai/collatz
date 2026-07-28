@@ -7,17 +7,27 @@ desc: |
   separator's own map family, and the windowed coset-minimum bound
   is equivalent to a quiet-window visitation statement for it; mod
   D the carry vanishes, so the object is a section statement, not a
-  quotient statement. Tier-0 lead material, not probed.
+  quotient statement. Tier-0 lead material; identifications
+  (i)-(iii) machine-checked at the (19,12) conductor.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-26T09:15:00Z
+updated: 2026-07-27T15:00:18Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window/evidence/_index|evidence/]]: Machine support for the lead's identifications (i)-(iii) at the
+(19,12) conductor D = 7153: one complete B_D orbit from the plus
+hover anchor b0 = 13^{-1} mod D, the 2-adic word identity and
+zero-run law at every cyclic offset, exact agreement with
+T_(1,+D) on the whole finite section with every odd carry
+consuming exactly +D, and the windowed coset-minimum event
+checked equivalent to quiet-window visitation in both
+directions over a nonvacuous family of windows and floors.
 
 ***
 
@@ -40,9 +50,44 @@ lower bound (this claim's MISSING object) is EQUIVALENT to a quiet-window
 visitation statement: the machine, started at the anchor register value,
 does not visit registers below the window's floor during the window.
 
-Implication direction: equivalent. Bridge obligation: the identifications
-(i)-(iii) -- elementary, author-recorded, unverified by a second reader;
-first probe below.
+Implication direction: equivalent. Bridge obligation: **discharged, and
+priced at zero.** The identifications (i)-(iii) are verified by the entry's
+evidence leg (`evidence/main.py`) at the (19,12) conductor (D = 7153, anchor
+b_0 = 13^(-1) = 2201, one complete orbit of period 1705 carrying 843
+carries), and the verification establishes something sharper than the
+identifications themselves -- (iii) is **definitional**, not merely
+elementary:
+
+- (i) is a genuine identity and carries content: the emitted stream is the
+  2-adic expansion of -b_0/D, verified at every prefix of the period
+  together with the closing identity D*w = b_0 (2^period - 1), and every
+  cyclic zero-run has length exactly v_2(b_t).
+- The load-bearing mechanical fact behind (ii) is the orbit identity
+  b_t = b_0 * 2^(-t) mod D, which follows in one line from the recurrence:
+  2 b_(t+1) = b_t + (b_t mod 2) D = b_t (mod D). Section invariance and
+  unit invariance are the same order of work. The period equals
+  ord_D(2) = 1705, with phi(D) = 6820.
+- (iii) is a **tautology of min once the orbit identity is in hand.** The
+  windowed coset minimum and the quiet-window visitation event are two
+  readings of one list of registers, and min(L) >= F is the definition of
+  "every element of L is >= F". The equivalence cannot fail, at any
+  conductor and for any window or floor.
+
+**Consequence, and the reason to record the pricing rather than the pass.**
+This lead carried two obligations: the bridge, and the quantitative bound.
+The bridge is now known to cost nothing. Therefore **the whole of this
+lead's difficulty is the quantitative bound**, and no amount of work on the
+machine reformulation can approach it -- the reformulation is free because
+it is a restatement. Reading the equivalence as evidence of quantitative
+repulsion is the specific error this pricing forecloses: the equivalence
+transports the question into the section coordinate and does not constrain
+the minimum there by so much as one unit.
+
+This sharpens rather than weakens the entry's existing triage rule. The
+recorded rule prices dead any instrument factoring through the quotient
+rotation. The pricing above adds its companion: an instrument that only
+re-expresses the section event -- the quiet-window reading included -- is
+likewise pre-priced dead, for the same reason at one remove.
 
 **The quotient/section law.**
 Mod D the transition is b -> b * 2^(-1) mod D: the carry is INVISIBLE in
@@ -60,9 +105,20 @@ q = 1, s = +D on the section -- the twin-strip apparatus applied to the
 borrow machine itself; whether its positivity mechanism has a q = 1
 analog on the section is a sharp, checkable question.
 
-**First probe.** Verify (i)-(iii) numerically at the (19,12) rung
-(D = 7153): digit stream, coset orbit, window event all from one
-machine run, exact integer arithmetic. It has not been run.
+**Evidence leg.** One complete borrow-machine run at the (19,12) rung in
+exact integer arithmetic (`evidence/main.py`) verifies (i)-(iii) as above:
+the digit stream against the 2-adic expansion at every prefix, zero-run
+lengths against v_2, the machine against T_(1,+D) with its section and unit
+invariance on every register in (0, D), the exact +D consumption at every
+one of the 843 odd transitions, and both directions of the window event
+across the full period. The run is deterministic and byte-reproducible.
+
+**What the leg does not do,** stated so no later reader mistakes its scope:
+it is one conductor and the concrete windows named in it; it establishes no
+bound at any other conductor and, per the pricing above, its (iii) legs
+could not have failed anywhere. The quantitative floor is the open work --
+see the window-floor material on
+[[g2_divergence/L419_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization]].
 
 **Registers.** State machine: B_D itself -- the +1 (here the +D carry)
 sits in the odd transition, nowhere else. Geometric: quotient rotation

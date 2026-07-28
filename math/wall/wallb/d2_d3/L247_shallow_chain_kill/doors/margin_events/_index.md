@@ -45,8 +45,8 @@ ladder, which nothing in the arithmetic suggests.
 divergence windows cannot cover {0, 1, 2} on every rung (a
 quantitative equidistribution statement about (2v - 1)/3-orbits
 near the boundary 3*2^(b-2)), or a constructed counterexample
-z-ladder. Consumers of the kill (L246 corollary clauses,
+z-ladder. Consumers of the all-threshold construction — including
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|L248]]'s
-c = 1 amortized kill) inherit this fence verbatim where they invoke
+c = 1 amortized kill — inherit this fence verbatim where they invoke
 unbounded chain length; every quantitative refutation with r <= 16
 is unconditional.

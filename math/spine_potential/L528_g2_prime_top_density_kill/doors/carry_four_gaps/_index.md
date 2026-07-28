@@ -24,12 +24,12 @@ updated: 2026-07-24T12:10:00Z
 enters through the depth-split carrier
 ([[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]]) and
 the four-gap reduction
-([[g2_divergence/L417_carry_four_gap_reduction/_index|L417]]):
+([[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]):
 kill(CARRY) reduces to the Cesaro-to-positive-density upgrade,
 the seam gap, the deep-run spray pricing, and the
 coset-coherence inequality -- every other known instrument class
 fenced at the source registry's recorded tier. The gaps are
-carried as L417's doors; the cheapest motion on the whole face
+carried as L566's doors; the cheapest motion on the whole face
 is the carrier's forced-structure pass (L396's door).
 
 **Shape caution.** The reduction is a target map, NOT a kill -- funding it means

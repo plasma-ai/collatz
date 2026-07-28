@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import os
 import pathlib
+import subprocess
+import sys
 
 import pytest
 
@@ -17,6 +19,7 @@ __all__ = [
     'test_ledger_command_writes_checks_and_converges',
     'test_ledger_command_fails_cleanly_off_a_math_root',
     'test_reflint_command_reports_findings_with_exit_codes',
+    'test_display_gate_command_reports_every_hit_and_passes_live_tree',
     'test_install_hooks_plants_the_pre_push_backstop',
     'test_install_hooks_never_clobbers_a_foreign_hook',
 ]
@@ -92,6 +95,36 @@ def test_reflint_command_reports_findings_with_exit_codes(
     result = run_tools(tmp_path, 'reflint', '--path', f'{tmp_path}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert "wiki/broken.md:3: broken reference 'missing.md'" in result.stdout
+
+
+def test_display_gate_command_reports_every_hit_and_passes_live_tree() -> None:
+    """Test the gate command against the repaired tracked-byte tree."""
+    repository = pathlib.Path(__file__).resolve().parents[3]
+    # drive the console script's own entry point out of the package under
+    # test, not the ambient install: a worktree resolves ``tools`` to the
+    # checkout it was installed from, which need not carry this command yet
+    package_path = pathlib.Path(tools.__file__).resolve().parents[1]
+    environment = dict(os.environ)
+    environment['PYTHONPATH'] = f'{package_path}'
+    result = subprocess.run(
+        [
+            sys.executable,
+            '-c',
+            'from tools.cli.main import cli; cli()',
+            'display-gate',
+            '--path',
+            f'{repository}',
+        ],
+        cwd=repository,
+        capture_output=True,
+        text=True,
+        env=environment,
+    )
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert 'EXACT      math/g2_divergence/b1/' in result.stdout
+    assert '`27/64 = 0.421875`' in result.stdout
+    assert 'offending: 0; other issues: 0' in result.stdout
+    assert result.stdout.endswith('Display extinction passed.\n')
 
 
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])

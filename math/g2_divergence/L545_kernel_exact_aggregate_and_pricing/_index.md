@@ -31,7 +31,7 @@ statement: |
   completion route included in the closure ledger.  The Fourier,
   moment, and completion detours are quantitatively closed: this
   aggregate calculus cannot reach pointwise minima.  The fundable
-  residual is the coset-segment family named by L419.
+  residual is the coset-segment family named by L568.
   (d) POINTWISE FENCE.  Nothing in (a)--(c) bounds a pointwise or
   windowed minimum.  The source's pointwise strata floors (registry
   id L403) were refuted as worded and are not adopted here.
@@ -59,8 +59,8 @@ quantitative-closure objects are not machine-checked.
 **Significance.** This relocates the exact-aggregate and pricing row quoted by
 the kernel-program source page under
 [[wall/wallk/L273_anchored_census_transport/_index|L273]], by witness
-[[g2_divergence/L418_deep_funnel_identification/_index|L418]], and by
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419]].  Its conclusion
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]], and by
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]].  Its conclusion
 is negative but sharp: exact pseudorandomness and the Archimedean counting law
 do not buy the pointwise minima needed at the center gate, so repeating
 Fourier, moment, or completion aggregate calculus is not a funded route.
@@ -78,11 +78,11 @@ without logarithmic floating point:
 The evidence leg evaluates both integer inequalities.  It does not evaluate
 \(N_\tau\), whose definition and data are external to this corpus.
 
-**Clause-level reconciliation.** L419 already quotes registry row L404's
-aggregate as one component of its reduction, and L418 quotes both the
+**Clause-level reconciliation.** L568 already quotes registry row L404's
+aggregate as one component of its reduction, and L567 quotes both the
 two-sided pseudorandomness and counting law as pricing.  This card files the
 row itself rather than presenting those consumer clauses as new consequences.
-The bound that remains absent is still precisely L419's `(MISSING)` clause:
+The bound that remains absent is still precisely L568's `(MISSING)` clause:
 no pointwise/windowed coset minimum is lower-bounded here.
 
 **Sign-site.** The ambient family keeps the \(c=+1/-1\) twin split visible,
@@ -95,7 +95,7 @@ K-MOM is retained as registry terminology and is not reinterpreted here as a
 new theorem about the \(c=\pm1\) transport.
 
 **Standing and provenance.** Recorded by its author; tier 0.  The proposition
-quotes source registry row L404 from the kernel-program door, L418, and L419;
+quotes source registry row L404 from the kernel-program door, L567, and L568;
 its reported independent verification is not present here, so the claim's
 warrant lives OUTSIDE the tree.  The filing relocates the statement, never
 the warrant.  Only the decimal bracket for the exponent is recomputed in
@@ -114,7 +114,7 @@ claim to test the registry-only kernel, Weyl, counting, or completion objects.
 source kernel, prove the counting law, adopt registry id L403, or establish
 any pointwise/windowed minimum.  It also does not claim the source-side
 verification as a tier of this tree.  The only fundable residual named here
-is L419's still-open coset-segment minimum family.
+is L568's still-open coset-segment minimum family.
 
 ## Roadmap
 

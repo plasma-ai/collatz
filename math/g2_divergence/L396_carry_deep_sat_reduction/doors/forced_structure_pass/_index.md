@@ -35,5 +35,5 @@ identity forces), (F2) is the entry bound the depth split already
 quantifies. This is verifier-shaped work, priced trivial by the
 source board; its payoff is structural: with (F1)/(F2) earned
 in-tree, the SAT half of
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]] rides
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] rides
 a chain whose every link is verified here rather than quoted.

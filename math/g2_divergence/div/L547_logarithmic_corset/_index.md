@@ -48,7 +48,7 @@ statement: |
   [map: T; odd points in Syracuse form; blocks, runs, dwell, and the
   hover threshold as defined above]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L329
   - L330
@@ -131,17 +131,40 @@ per-block density can never imply summability, and demands that a closer
 `2^{E_min(L_0^{(c)}(j))} ~ j^{3c/2}` grows with the block index. It is a
 cross-scale coupling, not a fixed-modulus sieve.
 
-**Standing and provenance.** Recorded by the filing author; tier 0. Freshly
+**Standing and provenance.** Tier 1, warranted inside this tree: the whole
+statement survived the independent fresh-context adversarial pass recorded
+below. Freshly
 derived here from in-tree claims only — no external warrant is spent or
-inherited. L329, L330, and L335 stand at tier 1; L343 stands at tier 0, so
-provisional standing propagates to this claim.
+inherited. L329, L330, L335, and L343 all stand at tier 1, and with its own row
+independently verified this claim stands at tier 1 too.
+
+**Tier 1.**  The commissioning manager (label
+`presail.collatz.filings`) graded the contract-complete report of the
+isolated fresh-context verifier (label `verify_l547`) against the whole
+displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
+The verifier was charged to refute convergence for \(c>2/3\), divergence of the defining majorant for
+\(c\le2/3\), the log-weighted floor and enemy form, and every
+non-uniformity fence.  Its strongest attack
+targeted the per-block lower bound at small \(j\), including the ceiling
+and exact-integer edge cases, then ran an exact-bracket scan through
+\(j=8192\) at three boundary-side \(c\)-values with a \(c=4/5\) control
+that convicts at \(j=33\); it found no counterexample and no proof gap.  The report verdict is **refutation-failed**, and the
+commissioner grades the report **pass**.  The adopted independent
+harness is preserved at
+[[g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]].
+Clauses (c)--(e) consume L343(a)'s dwell cap and L343(b)'s hover ledger,
+and L329, L330 and L335 were already at tier 1; every consumed premise now
+stands at tier 1.  L343 is graded and promoted ahead of this row in the same filing, and that
+order is part of this record.  The whole row therefore holds at tier 1.
 
 ## Roadmap
 
 - [x] Envelope, threshold, sharpness of the majorant, log-weighted floor,
   enemy form, and closing cap are present with fresh exact evidence.
-- [ ] Independent fresh-context adversarial verification remains open; tier 0
-  is the only standing warranted by this tree.
+- [x] Independent fresh-context adversarial verification is complete: the
+  whole row survived the campaign recorded above.
+- [x] The consumed premises L343(a) and L343(b) stand at tier 1, so the
+  whole row is promoted; tier 1 is the standing this tree warrants.
 
 **Next:**
 

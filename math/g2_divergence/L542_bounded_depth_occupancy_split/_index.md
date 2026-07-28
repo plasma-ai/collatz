@@ -26,7 +26,7 @@ statement: |
   sum_{i>=0}1/x_i < 2^{B+3}-6, with the constant exact through
   sum_{j>=0}F_B(j+1)2^{-j}=2^{B+3}-6; (c) the case B=1 admits no
   divergent orbit, since t(x)=1 implies x==1 (mod 4) and the next
-  odd point is strictly below x for x>1; and (d) on L417's SAT
+  odd point is strictly below x for x>1; and (d) on L566's SAT
   branch the remaining occupancy alternative is
   (B+1)-bonacci-thin occupation versus the source registry's
   deep-run spray stratum DRS, whose price(DRS) gap remains open.
@@ -54,7 +54,7 @@ small bounded-depth orbit prefixes, and the depth-one descent.
 
 **Significance.** This files registry row L398, the unconditional
 bounded-depth occupancy input quoted in the SAT branch of
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].  It converts a
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  It converts a
 uniform \(v_2(x+1)\) ceiling into subcapacity occupation at every dyadic scale
 and an exact global reciprocal-mass bound.  It kills the smallest ceiling
 outright and isolates the complementary DRS pricing problem; it does not solve
@@ -79,7 +79,7 @@ For \(B=1\), this is the shifted Fibonacci sequence
 display.  This convention repair changes no substantive clause and is exposed
 rather than silently guessed.
 
-**Clause-level reconciliation.** L417 quotes the
+**Clause-level reconciliation.** L566 quotes the
 \((B+1)\)-bonacci-thin/DRS split and the bounded-depth cap as registry row L398;
 no filed claim otherwise carries them.  The blocks come from
 [[g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], while
@@ -97,14 +97,14 @@ and the next odd point is at most \(3k+1<4k+1=x\) for \(k\ge1\).
 This is the explicit \(+1\)-bearing pinch that kills uniform depth one.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter places this
-occupancy theorem on L417's SAT branch, opposite the still-open DRS pricing
+occupancy theorem on L566's SAT branch, opposite the still-open DRS pricing
 gap]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The orbit-level
 occupancy theorem and its SAT split are relocated from registry row L398 as
 quoted on the in-tree
 [[g2_divergence/div/L335_circle_pinning_run_count_law/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
-door and in L417.  Those pages quote the source registry at recorded standing,
+door and in L566.  Those pages quote the source registry at recorded standing,
 so the claim's warrant lives OUTSIDE the tree.  The \(F_B\) convention,
 generating-function arithmetic, and depth-one corollary are independently
 pinned here, but no whole-statement adversarial pass has occurred.  L325 and
@@ -134,11 +134,11 @@ stratum, and its mass is not priced here.
   and sign-site are stated with fresh finite checks.
 - [ ] The universal occupancy proof and the DRS dichotomy remain
   external-warrant and need an independent in-tree adversarial pass.
-- [ ] price(DRS) remains an open gap on L417; this claim does not close it.
+- [ ] price(DRS) remains an open gap on L566; this claim does not close it.
 
 **Next:**
 
 1. Reconstruct the residue-pinning proof of the universal occupancy cap and
    audit the distinct-values and block-boundary quantifiers.
-2. Use the resulting exact thin-side theorem only as one arm of L417's split;
+2. Use the resulting exact thin-side theorem only as one arm of L566's split;
    attack the DRS arm separately rather than treating it as already priced.

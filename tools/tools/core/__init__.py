@@ -1,5 +1,6 @@
 """Core functions for ``tools``."""
 
+from .display_extinction import *
 from .dyadic import *
 from .exactlog import *
 from .harness import *

@@ -1,14 +1,10 @@
 ---
 name: g2_divergence/L417_carry_four_gap_reduction
 desc: |
-  L417 (the CARRY reduction -- kill(CARRY) in four named gaps): for
-  a hypothetical divergent T-orbit realizing the CARRY face, the
-  depth dichotomy on the carrier L396 forces saturation/occupancy
-  structure on the bounded branch and funnels the unbounded branch
-  into the deep-funnel object, with every other known instrument
-  class fenced at the source registry's recorded tier -- kill(CARRY)
-  reduces to exactly four named gaps, carried as this claim's
-  doors. A target map, not a kill. Map: T.
+  L417 — REFUTED AS WRITTEN: its blanket assertion that the
+  composed source rows are not refiled is false because L540--L545
+  now stand at tier 0. The mathematical core is not refuted;
+  qualified successor: L566.
 tags: []
 sources: []
 id: L417
@@ -33,7 +29,7 @@ statement: |
   CARRY window trilemma: the zero-entropy collapse is refuted
   constructively at h_inf = 1.5056439 bits/step; the pin-ceiling
   lemma prices every union of odd classes mod 2^l at crossover
-  deficit exactly log2 3 - 3/2 = 0.0849625 bits/step; and the +1's
+  deficit exactly log2 3 - 3/2 = 0.0849625... bits/step; and the +1's
   pole puts the trivial cycle inside every depth window -- the
   suffix composition of L343 does NOT transfer to this face).
   Residual exactly: G1 (Cesaro-to-positive-density), the G2/SEAM
@@ -72,7 +68,7 @@ statement: |
   conductor-transport step from \(3^{2k_1}\) or an index-3 descent
   from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
   own claim — neither exists in this corpus.
-status: proved
+status: refuted
 tier: 0
 depends_on:
   - L325
@@ -82,12 +78,53 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-27T15:29:14Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction
 
 [[g2_divergence/_index|..]]
+
+[[g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]: Refutation of L417 as written: the proposition's registry
+predicate is false in the live tree; L566 is the qualified successor.
+
+[[g2_divergence/L417_carry_four_gap_reduction/doors/_index|doors/]]: The
+reduction's four named gaps as doors: the Cesaro-to-positive-density upgrade
+(G1), the saturation chain's seam (G2/SEAM), the deep-run spray pricing
+(price(DRS)), and the coset-coherence inequality that is the DEEP residual.
+
+[[g2_divergence/L417_carry_four_gap_reduction/evidence/_index|evidence/]]: The
+reduction's own arithmetic displays verified exactly: the pin-ceiling crossover
+deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
+integer power certificates; the quoted registry constants are named hypotheses,
+not re-derived. Exit 0 = green (~2 s).
+
+[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+carry-face reduction -- the undecidability compass pricing where
+machine reformulations place the +1, and its geometric sibling
+fence: no vertex-transitive, purely 2-3-symbolic machine exists
+(Eskin-Fisher-Whyte), so every good machine must carry the
+archimedean seat. Tier-0 by construction; one directory per
+idea.
+
+[[g2_divergence/L417_carry_four_gap_reduction/routes/_index|routes/]]: The claim's
+route folder: researched, actionable approaches to the four-gap reduction's
+residuals -- currently the rung quantifier lemma, statement work fixing what
+the coset-coherence inequality must actually quantify over. Tier-0 by construction;
+one directory per idea.
+
+***
+
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that the registry-row inputs are “not refiled in this corpus,” including source ids L395/L397/L398/L399/L400/L404.
+The live counter-rows are source id L395 -> [[g2_divergence/L540_carry_window_trilemma/_index|L540]], source id L397 -> [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], source id L398 -> [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], source id L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]], source id L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], source id L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]. The bookkeeping predicate, not the
+mathematical core, is what fails. The corrected whole proposition is
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]], author-recorded at tier 0;
+no source-registry grade transfers.
+
+**Artifact record.** The original statement and argument below are retained as
+the artifact of record. Their old standing and roadmap language is historical,
+not a live warrant; the successor carries the qualified proposition and copied
+open work.
 
 [[g2_divergence/L417_carry_four_gap_reduction/doors/_index|doors/]]: The
 reduction's four named gaps as doors: the Cesaro-to-positive-density upgrade
@@ -136,7 +173,7 @@ L417 as the target map of its CARRY program: kill(CARRY) reduced to
 exactly four named gaps, every other instrument class fenced or
 priced]].
 
-**Standing (a composition, recorded honestly).** Recorded by its
+**Original recorded standing (retained as artifact).** Recorded by its
 author; tier 0. The reduction composes source-registry rows (id
 L402 filed as [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]];
 ids L395/L397/L398/L399/L400/L404 at their recorded tier, on the
@@ -209,7 +246,7 @@ funnel weld to L419 and remains residual NAMING here
 the carrier's forced-structure legs (F1)/(F2)
 remain owed a fresh pass (the carrier's own door).
 
-## Roadmap
+## Original roadmap (retained as artifact)
 
 - [ ] The composed rows (registry ids L395, L397, L398, L399,
   L400, L404) are not refiled in this corpus
@@ -246,3 +283,10 @@ remain owed a fresh pass (the carrier's own door).
    toll distributionally).
 4. seam_gap -- the least-structured gap; it first needs an owner
    statement, having had no owner row even in the source registry.
+
+
+## Roadmap
+
+Closed -- the false registry predicate is refuted above. The corrected
+proposition and live work are carried by
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].

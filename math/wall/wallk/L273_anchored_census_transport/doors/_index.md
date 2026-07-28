@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:54:06Z
-updated: 2026-07-24T12:18:18Z
+updated: 2026-07-28T02:08:10Z
 ---
 
 # wall/wallk/L273_anchored_census_transport/doors
@@ -23,13 +23,13 @@ condition false (q = 7, 15) the wall thins -- order-pure data is already
 sign-variant there. The per-q dichotomy is stated and exact; the general-q
 theorem with its own exhibits and consumers is unbuilt.
 
-[[wall/wallk/L273_anchored_census_transport/doors/kernel_k_program/_index|kernel_k_program/]]:
-Dormant door recording the source program's 3-adic kernel (K) estate at its
-recorded grades: the mirror slack calculus (row L339, verified there), the exact
-aggregate (L404, verified there -- K-MOM pseudorandomness + the counting law
-N_tau(Y) <= 2 Y^(log_3 2)), the pointwise strata floors (L403,
-refuted-as-worded, repair wording certified), and the repaired census
-certificates (L405, author-grade). The pointwise gap is the residual.
+[[wall/wallk/L273_anchored_census_transport/doors/kernel_k_program/_index|kernel_k_program/]]: Dormant door recording the source program's 3-adic kernel (K) estate at
+recorded grades: mirror slack calculus (L339), exact aggregate (L404),
+pointwise strata floors (L403, refuted-as-worded), census certificates
+(L405). The calculus and census cores refile as L563/L564; L404 as L545;
+L403 repaired narrowly as L548 -- all tier 0, transferring no source
+grade and supplying no windowed coset-minimum lower bound. SBC and NK
+stay source-only leads; the pointwise gap is the residual.
 
 ***
 

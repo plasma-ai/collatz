@@ -17,7 +17,9 @@ on the adverse side of the decision being certified.
       descending by exactly 1 per step, D_pot = -K with all
       bystander reads 0, gamma endpoints equal, exact endpoint
       identity 2^K x_K = q^K x_0 + c_K with c_K = (q^K - 2^K)/(q-2),
-      increment vector constant in (t, w) — members past 2^248.
+      increment vector constant in (t, w) — over all 432 G2 grid
+      entries, whose largest member is 2^247 + 2^186 - 1
+      (bit-length 248, below 2^248).
   G3. The cancellation identity
       E_C + (L_q - 1) E_D + K*B1 + K(L_q - 1) B0 == 0 identically
       in (alpha, B0, B1), per-coordinate exact in Q[L_q], plus

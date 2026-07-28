@@ -120,7 +120,7 @@ Proposition U does (the one banked instrument every hypothetical
 fake-DIV witness must be screened against). Clause (d) routes the
 remaining half onto terrain already under attack: kill(FD)'s run
 mass rides the same two bands the (S)-leg composite
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
 finances, so one two-band closure pays both faces of the floor.
 
 **How to verify.** [_proof.md](_proof.md) derives (a) and (b) in full
@@ -171,7 +171,7 @@ them to integers.
 
 **What this claim does NOT assert.** It does not close either kill: both cells
 of the factorization remain open problems. It does not assert the two-band
-closure (that is [[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]'s
+closure (that is [[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
 target), only the reduction TO it. The obstruction inventory for attacking
 kill(FD) lives on the
 [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
@@ -192,10 +192,10 @@ door.
 
 **Next:**
 
-1. two_band_residual -- the same bands L416 finances for kill(S);
+1. two_band_residual -- the same bands L565 finances for kill(S);
    one closure pays both cells of the floor, screened first
    against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.
 3. Adversarial verification of (a)-(c) -- the factorization is the
-   face's bookkeeping theorem and L416 already composes against
+   face's bookkeeping theorem and L565 already composes against
    it.

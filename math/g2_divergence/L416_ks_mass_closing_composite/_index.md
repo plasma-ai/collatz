@@ -1,14 +1,10 @@
 ---
 name: g2_divergence/L416_ks_mass_closing_composite
 desc: |
-  L416 (the KS-mass closing composite for kill(S)): for every
-  distinct-values positive T-orbit the charged beyond-threshold
-  window mass sum_j (g*(j)+1) N^bT_j 2^{-j} is finite -- financed
-  leg by leg from recorded corridor caps; given it, run mass is
-  finite (L343) and the reciprocal-sum floor follows (L330), so
-  the (S)-leg and with it the DIV face close on all divergent
-  orbits. A composition claim: kill(S)'s single remaining object,
-  its honest gaps carried as doors. Map: T / Syracuse odd points.
+  L416 — REFUTED AS WRITTEN: its blanket assertion that the
+  financing source rows are not refiled is false because L536--L539
+  now stand at tier 0. The mathematical core is not refuted;
+  qualified successor: L565.
 tags: []
 sources: []
 id: L416
@@ -47,19 +43,56 @@ statement: |
   claim's doors: the composed write-up (G1), the up-window tail
   past j = 100000 (G2), Lemma ST's beyond-Theta scope (G3), the
   threshold/window-convention pin (G4).
-status: proved
+status: refuted
 tier: 0
 depends_on:
   - L325
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-26T09:18:29Z
+updated: 2026-07-27T13:29:45Z
 ---
 
 # g2_divergence/L416_ks_mass_closing_composite
 
 [[g2_divergence/_index|..]]
+
+[[g2_divergence/L416_ks_mass_closing_composite/_refutation|_refutation]]: Refutation of L416 as written: the proposition's registry
+predicate is false in the live tree; L565 is the qualified successor.
+
+[[g2_divergence/L416_ks_mass_closing_composite/doors/_index|doors/]]: The composite's honest gaps as doors: the composed write-up
+(G1), the up-window tail past the exact-certificate range (G2),
+Lemma ST's scope (G3), and the threshold/convention pin (G4).
+
+[[g2_divergence/L416_ks_mass_closing_composite/evidence/_index|evidence/]]: Machine evidence for L416: the composition's convergence
+arithmetic verified exactly with the financing caps as named
+hypotheses -- threshold comparison, both charge routes'
+summability (termwise integer bounds + telescoping closed
+forms), the analytic tail's geometric domination via integer
+certificates, and the below-threshold constant. Exit 0 = green.
+
+[[g2_divergence/L416_ks_mass_closing_composite/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+KS-mass composite and its up-window tail -- the volume-register
+duplication reading of the G2 door. Tier-0 by construction; one
+directory per idea.
+
+[[g2_divergence/L416_ks_mass_closing_composite/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
+the composite's open doors -- currently the strip-face occupancy
+reformulation purchased from the lambda ledger's linear cone.
+Tier-0 by construction; one directory per idea.
+
+***
+
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that source ids L358/L383 are “not refiled in this corpus” and that none of the L382/L383/L390 financing rows is refiled.
+The live counter-rows are source id L358 -> [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]], source id L382 -> [[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]], source id L383 -> [[g2_divergence/div/L538_far_band_window_cap/_index|L538]], source id L390 -> [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. The bookkeeping predicate, not the
+mathematical core, is what fails. The corrected whole proposition is
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]], author-recorded at tier 0;
+no source-registry grade transfers.
+
+**Artifact record.** The original statement and argument below are retained as
+the artifact of record. Their old standing and roadmap language is historical,
+not a live warrant; the successor carries the qualified proposition and copied
+open work.
 
 [[g2_divergence/L416_ks_mass_closing_composite/doors/_index|doors/]]: The
 composite's honest gaps as doors: the composed write-up (G1), the up-window tail
@@ -106,7 +139,7 @@ L416 as the closing composite of its spray frontier: the KS-mass
 bound financed leg by leg, whose two-band closure would pay both
 cells of the floor]].
 
-**Standing (a composition, recorded honestly).** Recorded by its author; tier 0.
+**Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
 The setting and closing chain consume the filed lane at its own tiers: the face
 vocabulary and dyadic form are
 [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]'s, the
@@ -145,7 +178,7 @@ AND kill(CARRY) remains working advice, not a theorem). No claim is
 made that the financing legs' certificates transfer to this corpus
 without re-verification.
 
-## Roadmap
+## Original roadmap (retained as artifact)
 
 - [ ] The financing rows (registry ids L382, L383, L390, L358)
   are not refiled in this corpus
@@ -177,3 +210,10 @@ without re-verification.
    j^4-shaped caps.
 4. threshold_pinning (G4) -- pin one wedge-kill variant and one
    window convention through every leg of the write-up.
+
+
+## Roadmap
+
+Closed -- the false registry predicate is refuted above. The corrected
+proposition and live work are carried by
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]].

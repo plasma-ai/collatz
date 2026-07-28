@@ -177,7 +177,7 @@ def c_signed(word, minus=False):
 def leg_b():
     p, q = 8, 5
     delta = 2 ** p - 3 ** q          # 13
-    lo, hi = 0, 39                   # window (0, 39]; 13*39/256 = 1.98 < 2
+    lo, hi = 0, 39                   # window (0, 39]; 13*39/256 = 1.98... < 2
     assert Fraction(delta * (hi - lo), 2 ** p) < 2
     words = []
     for bits in range(2 ** p):

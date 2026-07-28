@@ -139,4 +139,4 @@ window census [[g2_divergence/div/L341_spray_window_census/_index|L341]]);
 the decomposition is NOT re-derived here, and if the weld falls, (d)
 falls. (a)-(c) consume only filed claims and stand regardless. The
 band-closure target itself is
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]].
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]].

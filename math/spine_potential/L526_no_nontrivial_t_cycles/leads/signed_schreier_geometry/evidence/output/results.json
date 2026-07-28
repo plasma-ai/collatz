@@ -369,7 +369,28 @@
         0
       ]
     },
-    "logical_reading": "The six global residue identities, the ba lift on 0 mod 6, and the a-edge description of every s-fiber prove that s induces a bijection between GT orbits on Z and undirected T components on Z.  The three negative cycles, together with the zero fixed point whose r-preimage is negative, therefore give at least four distinct GT orbits on negative integers; this conclusion is not inferred from truncated BFS nonintersection."
+    "logical_reading": "The six global residue identities, the ba lift on 0 mod 6, and the a-edge description of every s-fiber prove that s induces a bijection between GT orbits on Z and undirected T components on Z.  The three negative cycles, together with the zero fixed point whose r-preimage is negative, therefore give at least four distinct GT orbits on negative integers; this conclusion is not inferred from truncated BFS nonintersection.  Combining the directions -- witnessed BFS merging bounds the count from above, distinct forward cycles bound it from below -- exactly four GT orbits meet {-200,...,-1}, and the two-element class is the fiber {-2,-1} over the fixed point 0.",
+    "negative_window_orbit_count": {
+      "bfs_class_count_upper_bound": 4,
+      "class_labels": [
+        -17,
+        -5,
+        -1,
+        0
+      ],
+      "class_sizes": [
+        60,
+        62,
+        76,
+        2
+      ],
+      "distinct_cycle_label_lower_bound": 4,
+      "exact_count": 4,
+      "window": [
+        -200,
+        -1
+      ]
+    }
   },
   "positive_schreier_balls": {
     "G5": [

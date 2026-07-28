@@ -1,0 +1,370 @@
+# Verification report — L560 (whole-row), verdict: refuted-as-stated
+
+## Header block
+
+- **Vehicle:** verify steward `presail.collatz.wallb.verify_l560` — a spawned
+  fresh-context verify child under `wiki/nodes/verify.md`, commissioned by
+  `presail.collatz.wallb`. Single claim; no batch.
+- **Branch:** `presail.collatz.wallb`; **pinned commit:**
+  `1daf126307b33f8a11b2d1582d6b5690043c82c0`.
+- **Frozen artifact read** (committed bytes only, extracted by
+  `git archive 1daf126307b33f8a11b2d1582d6b5690043c82c0
+  math/wall/wallb/d4_d5/L560_affine_collapse_repair` into the node's
+  `tmp/frozen/`):
+  - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_index.md`
+  - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_proof.md`
+  - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index.md`
+  - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/main.py`
+- **Pin-context read at the same commit** (via `git show <pin>:<path>` —
+  same frozen commit, no post-freeze bytes): `math/lemmas.md` (L167, L249,
+  L560 rows), `math/g0_cycles/L167_marf_no_decrease_certificate/_index.md`
+  and `_proof.md` (the cited certificate system: P3–P7, the (C1)–(C4)
+  combination, the K = 1 compound closure), `math/wall/wallb/d4_d5/_index.md`,
+  `math/wall/wallb/d4_d5/L249_affine_collapse/_index.md` (the s4/s4b shape
+  registration), `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md`
+  (the quoted refuted row).
+- **Harness:** `attacks/` on this node's branch —
+  `attacks/run_all.sh` runs legs 1–5 and exits 0 iff all pass (verified: all
+  five pass from a clean state; `scripts/test.sh` invokes it). Exact
+  arithmetic discipline: every leg is integer / `fractions.Fraction` only —
+  no floats, no sampling. Rerun: `bash attacks/run_all.sh` (legs 1–4 are
+  Python-stdlib-only; leg 5 needs the repo's `tools` package importable for
+  the author-evidence rerun).
+
+## Verdict
+
+**refuted-as-stated** — one clause of the displayed statement is false as
+displayed, with the falsehood committed to explicitly on the proof page and
+mis-covered by the evidence module. The defect is confined to statement
+(iv)'s bijection-identity clause; every other clause of the row — (i), (ii),
+(iii), (v), and the remainder of (iv) — survived the strongest attacks I
+could mount, and the repair is a one-clause restatement (details below).
+This controls downstream standing per the charter; the surviving clauses are
+not this refutation's subject, exactly as in L204's grading.
+
+### The refutation
+
+The displayed statement (iv) asserts: "For every q in {3, 5, 9} and c = +-1
+the all-ones class mod 2^s is x == -c inv(q - 2) mod 2^s **and the
+word<->class bijection is identical**, so the price sheet is
+family-uniform." The proof page (Lemma 8(a), final sentence) fixes the
+reading: "the bijection is **literally the same map** for all six (q, c)."
+That is false:
+
+- **Direct counterexample** (machine-backed, `attacks/leg3_sign_family.py`,
+  Part C): at s = 2, the class x = 1 mod 4 has parity word (1, 0) under
+  (q, c) = (3, +1) (orbit 1 -> 2) and (1, 1) under (5, +1) (orbit 1 -> 3).
+  The leg exhibits a differing witness for **every one of the 15 pairs** of
+  distinct (q, c) at s <= 4. Each map is a bijection (Lemma 8(a)'s
+  well-definedness and injectivity argument is correct — reproduced
+  exhaustively through s = 10); the six maps are pairwise distinct.
+- **Internal contradiction inside the same displayed sentence**: the
+  sentence's own anchor formula sends the all-ones word to the class
+  -c inv(q - 2) mod 2^s, which **differs across the six (q, c)** — already
+  mod 4 the (3, +1) anchor is 3 and the (3, -1) anchor is 1. A single
+  word-to-class map cannot send the all-ones word to two different classes;
+  the first clause of the sentence refutes the second.
+- **The evidence cannot see it** (audit-checklist catches "a harness leg
+  with no failing input is decoration" and "reproducibility notes are
+  claims"): `anchor_sheet_ok` in the frozen `evidence/main.py` compares the
+  **sets** of length-s words across the six (q, c) — but once per-(q, c)
+  bijectivity holds, both sets equal {0,1}^s and the comparison can never
+  fail: dead code. The evidence coverage note (`evidence/_index.md`, item 9:
+  "the word-to-class map on x mod 2^s is a bijection onto {0,1}^s
+  *identically* for all six (q, c) through s = 13") and the check's own
+  label ("word<->class bijection identical for all six (q, c)") describe a
+  check the code does not and cannot perform; the suite runs green while
+  the displayed clause is false.
+
+**Blast radius, assessed honestly:** the "so the price sheet is
+family-uniform" conclusion is TRUE and rescuable — family-uniformity of
+word-defined budgets needs only that the word/class correspondence is a
+bijection **for each** (q, c) separately (then every word-defined family is
+a union of classes with (q, c)-independent moduli and counts), which
+Lemma 8(a) correctly proves before its last sentence overreaches. But as
+written, the proof derives family-uniformity **from** map-identity, so the
+clause's stated derivation rests on a false premise. Verdict clause (v)
+does not consume map-identity anywhere (its sign-blindness input is
+Lemma 7's twin transport, which is correct). The minimal repair: restate
+the clause as "for each of the six (q, c) the word<->class correspondence
+is a bijection (so the word census is identical)", drop Lemma 8(a)'s final
+sentence, and fix the evidence label/coverage line or give the leg a real
+cross-(q, c) check (e.g. assert the maps DIFFER while the censuses agree).
+
+## (a) The claim restated in my own words
+
+Work with the shortcut map T_{q,c} (halve evens; (qn+c)/2 on odds) and its
+odd-to-odd Syracuse aggregation; commit to (3, +1) with twin (3, -1).
+(i) Along any Syracuse orbit of odd terms (either sign), the i-th term
+times 2^(sum of the first i valuations) equals q^i n_0 plus an explicit
+integer C_i built from c, powers of q, and the partial valuation sums —
+so mod any odd M, the whole residue trajectory is an affine function of
+(n_0 mod M) with coefficients determined by the exact valuation word; every
+finite-depth predicate on the joint (residues, valuation-parities) data
+therefore has its truth set expressible exactly as a predicate on (initial
+label, exact word). No infinite-horizon density consequence is claimed.
+(ii) The four L167 killer families and the K = 1 compound family have
+exactly priced member sets: each depth-t layer is a single residue class
+modulo an explicit 2-power, unions over depth >= T are single classes, and
+— the repair's point — scaling a parameter class by 2^k multiplies the
+modulus and divides the density by 2^k, so the even-start compound family's
+members cost 2^-(t+3) per depth and 2^-(T+2) in union (170 mod 512 at
+T = 7), not the parameter figures; the five unions are pairwise disjoint
+and the exact deep-tail totals follow by addition (13/512 at K = 1, T = 7).
+(iii) Every layer is an AP with 2-power step, so it meets every residue
+class mod odd M in exact 1/M shares (conditioning on the initial label
+cannot delete a family), and any E of upper natural density 0 contains no
+AP-tail, so every layer keeps members above every threshold outside E.
+(iv) Negation carries every layer and price of the (3, +1) ledger onto the
+(3, -1) ledger with residues negated and moduli/densities unchanged; the
+all-ones class for each (q, c) is the explicit fixed-point class; [the
+refuted clause: the word/class bijection is one map across the six]; no
+q = 5, 9 decrease kill is claimed. (v) At (3, +1) and (3, -1), for every
+grid template and every E of upper natural density 0, no MARF potential
+can decrease by a fixed delta over every window starting at any x >= n_0
+outside E — because L167's Farkas rows are limits of pointwise decrease
+evaluations along the killer layers, and (iii) keeps those layers populated
+off E above every threshold; hence no s4/s4b-shaped statement supports a
+decrease.
+
+## (b) Item-by-item verdict against the audit checklist
+
+Canonical modes:
+1. **"Almost all" upgraded to "all":** pass. (v)'s quantifiers are explicit
+   (every grid template, every upper-density-0 E, no (R, delta, n_0)); the
+   FENCE in (i) explicitly declines the infinite-horizon upgrade.
+2. **Induction presupposing termination:** pass. Lemma 1's induction is on
+   window depth only; nothing assumes orbits terminate or descend.
+3. **Probabilistic/averaging heuristics as proof:** pass. Every density is
+   an exact residue-class count; no heuristic enters any verdict path.
+4. **Circular use of a Collatz-equivalent:** pass. The row is an
+   expressiveness kill (certificate language), not a convergence claim;
+   nothing consumed is equivalent to Collatz.
+5. **Exceptional sets dropped from density arguments:** pass. The E
+   quantifier is carried explicitly through Theorem 12; the AP-tail
+   argument is exactly the non-dropping mechanism, and the predecessor's
+   "small" is replaced by "upper natural density 0".
+6. **2-adic conjugacy misuse:** pass. The only conjugation is integer
+   negation (Lemma 7), verified pointwise on symmetric integer windows
+   (leg 3); anchor classes are finite-window parity facts on Z, not shift
+   facts transported to Z.
+7. **Finite verification cited beyond base-case coverage:** pass. Machine
+   scans are labeled evidence; "verified exhaustively through s = 13" is
+   stated as additional to the structural proof. (The evidence
+   *mislabeling* is a separate catch — see named patterns.)
+8. **Relaxed/averaged system standing in for the orbit:** pass. No
+   relaxation appears; the decrease notion is L167's own.
+
+Named patterns:
+- **Model-class transport instead of entailment:** pass, with the (v)
+  inventory made explicit in (c)/(d) below: the verdict's formal content is
+  grid-MARF certificates over arbitrary density-0 E at (3, +-1); the s4/s4b
+  consequence sentence is scoped by those quantifiers and by the shapes'
+  registration (L249: candidates must exhibit decrease off a small
+  exceptional set; the certificate grammar is the door's MARF class).
+- **Uniformity over a family asserted from finitely many instances:**
+  **FAIL — this is the refutation.** The cross-(q, c) uniformity clause
+  ("the word<->class bijection is identical") is asserted structurally but
+  is false; the run-level "identically ... through s = 13" coverage claim
+  is unexecutable by the code as written. Generalized across the row per
+  the charter: I hunted every other uniformity claim — (ii) is
+  per-template exact, (iii) per-M exact, Lemma 7's twin equality is proved
+  bijectively, the anchor formula is proved structurally and machine-checked
+  per (q, c) — no other instance of the mode found.
+- **Consequence sentences as claim surfaces:** each "hence/therefore/so"
+  attacked separately. Corollary 3's "hence": sound (functional
+  determination). (ii)'s "therefore" (compound member price): sound, one
+  application of Lemma 4, machine-backed. (iv)'s "so the price sheet is
+  family-uniform": conclusion true but derived from the false identity
+  clause as written — noted within the refutation's blast radius. (v)'s
+  "Consequently no s4/s4b statement supports a decrease": survives under
+  its context's quantifiers (see (d)).
+- **Sequence quantifiers carry inventory bounds:** pass. "Above every
+  threshold" in (v) ranges over the per-depth layer APs named in (ii)-(iii);
+  the inventory (single classes per depth, unbounded members) is carried in
+  the claim text itself.
+- **Reproducibility notes are claims:** the rerun line is honest (frozen
+  `evidence/main.py` reruns green, 12/12, exit 0, ~0.4 s full mode — leg 5)
+  — but **FAIL on the coverage note**: `evidence/_index.md` item 9's
+  "identically for all six (q, c)" describes an uncheckable-and-unchecked
+  property (part of the refutation).
+- **Verdict words spelled in full:** complied with in this report; the row
+  itself carries no verify-verdict words (BAR-FAIL is door vocabulary).
+- **Certified-bracket functions fail loudly:** pass (vacuous) — no bracket
+  or cap-limited numerics exist; all arithmetic is exact.
+- **A harness leg with no failing input is decoration:** **FAIL on the
+  author's cross-(q, c) comparison branch** in `anchor_sheet_ok` (dead code
+  once bijectivity holds — part of the refutation). All other author legs
+  have real failing inputs (the z-vs-member regression in particular is a
+  genuine standing guard). Every leg in MY harness names its would-fail
+  input in its header docstring.
+
+## (c) The weakest steps, re-derived in my own words
+
+(The card's own "Next" section flags the first two; I re-derived all three
+independently before reading any conclusion.)
+
+1. **Lemma 4's converse direction** (x == 2^k a mod 2^(k+s) forces
+   2^k | x): if x = 2^k a + 2^(k+s) j then both summands are divisible by
+   2^k, so 2^k | x, and y = x / 2^k = a + 2^s j == a mod 2^s. Together with
+   the forward inclusion this is exact set equality; one class mod
+   2^(k+s) has density 2^-(k+s). Sound — and it is the entire repair
+   content (the member/parameter factor of two). Machine: leg 2 checks
+   solved classes against definition scans and floor counts on unaligned
+   windows; the L204 parameter figures are refused by count.
+2. **Lemma 6's K = 1 disjointness cases.** CLIMB vs JUMP_X (both odd at
+   K = 1): a CLIMB-union member has x == -1 mod 2^T, so
+   3x + 1 = 3(x + 1) - 2 == -2 mod 2^T, giving v_2(3x + 1) = 1 < T + 1 for
+   T >= 2, while JUMP_X members need v_2(3x + 1) >= T + 1. Compound vs
+   JUMP_X1 (both v_2 = 1 at K = 1): compare parameters y = x/2 — JUMP_X1's
+   satisfies y == -1 mod 2^T hence v_2(3y + 1) = 1, the compound's needs
+   v_2(3y + 1) >= T + 1 >= 3; incompatible. Sound; machine-backed by leg
+   2's pairwise-intersection scan at (K, T) = (1, 7).
+3. **Theorem 12's off-E reassertion of L167's closure — the exact
+   invocation site.** L167's P7 (recession reduction, read at the pin)
+   derives each row (C1)-(C4) from this and only this: the family's
+   increment vectors v_base + s d are realized by windows with arbitrarily
+   large starts, each realization x >= n_0 contributing the pointwise
+   inequality (c, v_base) + s (c, d) <= -delta; the log-correction
+   log2(1 + c_p / (3^o x_0)) vanishes along any subsequence of starts going
+   to infinity, so only unboundedness of realizations within each layer is
+   consumed. Under the off-E hypothesis the same derivation needs
+   layer \ E unbounded at each depth — which is exactly Lemmas 10-11
+   (E of upper density 0 contains no AP-tail; every layer is an AP). The
+   Farkas combination 1(C1) + (L3-1)(C2) + K(C3) + K(L3-1)(C4) — and at
+   K = 1 the compound combination through the fifth family — is a finite
+   nonnegative combination of those limit rows, closing to -L3 < 0
+   unchanged. The citation is honest on its face: L560's parenthetical
+   that L167 states the fifth family only by the parameter congruence
+   z == -inv(3) mod 2^(t+1) with no density is confirmed verbatim at the
+   pin (L167 _proof, K = 1 section), so nothing defective is imported; the
+   member prices the closure's realizations need are proved in (ii).
+   Map-convention check at the invocation: L167's "honest 2-branch T"
+   (T(n) = (3n+1)/2 odd, n/2 even) and L560's "shortcut T_{3,+1}" are the
+   same map extensionally — the two cards' naming conventions collide
+   ("shortcut" vs "not the shortcut") but no substantive mismatch exists;
+   flagged as a wording note only.
+
+## (d) The strongest attack attempted, and why it failed
+
+Beyond the successful attack on (iv) (above), the strongest attack I
+mounted was on **Theorem 12's quantifier structure** — three prongs, all
+failed:
+
+1. **Witness starvation:** construct E of upper natural density 0 together
+   with (R, delta, n_0) valid off E. To starve a row, E must exhaust some
+   layer's realizations above a threshold — i.e. contain, at some needed
+   depth t, the tail {x in layer_t : x >= x*}, a set of lower density
+   2^-(t+O(1)) > 0, contradicting upper density 0. Starving at no single
+   depth while still breaking the closure is impossible because P7
+   consumes only "unbounded realizations per layer": an E that leaves any
+   unbounded remnant in every layer leaves the closure intact. Failed
+   structurally.
+2. **The s4b alphabet prong (the seed's designated pressure point):** an
+   s4b candidate might read a general odd-M residue coordinate. Against the
+   registered shape (L249: the candidate consumes joint data to condition
+   and must exhibit decrease off a small exceptional set; the door's
+   certificate grammar is the MARF class), clause (v)'s formal content
+   (grid MARFs, arbitrary density-0 E) covers every such candidate: by (i)
+   the residue coordinate the reader consumes is a function of (initial
+   label, word), the label conditioning removes exact 1/M shares (iii) and
+   so cannot remove any row's witnesses, and the exceptional set is
+   absorbed into E. I additionally attacked the stronger un-claimed reading
+   (a certificate extension R + h(x mod M)): even that dies — pick every
+   row's witnesses in the label class minimizing h; then
+   h(f(l*)) - h(l*) >= 0 at the minimizer l*, so each witnessed row implies
+   the pure-MARF row, and L167's closure reasserts; the witnesses exist off
+   E in that label class because each layer meets it in exact 1/M shares
+   (iii) and the refined sub-AP is still an AP. The row does not claim
+   this; I record it as attack evidence that the consequence sentence has
+   no exploitable gap even under its most hostile reading. Failed.
+3. **Inventory drift in "the grid":** the verdict covers templates
+   (K, m) in {1..12} x {0, 2, 4} with L167's U (U_PRIMARY per the cited
+   closure) — I attacked the consequence sentence as an unbounded-template
+   claim; it does not survive as such, but the displayed clause (v)
+   explicitly scopes "for every template (K, m) in the grid", so the
+   sentence read in place is bounded and warranted. (L167's own theorem is
+   template-universal, so a future strengthening has room; not this row's
+   claim.) No defect.
+
+Also attacked and survived: (i) at negative starts and across all six
+(q, c) by a structurally different route (leg 1); (ii)'s every price by
+independent solving + unaligned counting (leg 2); (iii)'s shares on
+unaligned parameter windows (leg 4); (iv)'s twin transport pointwise on
+symmetric windows including negative integers (leg 3, Part A).
+
+## (e) Dependency check (at verdict-filing time)
+
+The proof's validity rides on exactly one consumed premise: **L167**
+(certificate system, killer families, (C1)-(C4), Farkas closure, K = 1
+compound closure) — cited, never re-proved, per the seed's foundations
+block. At filing time L167 stands **proved, tier 1** in BOTH readings of
+the live ledger: this branch's `math/lemmas.md` (frozen at the pin) and the
+commissioning parent's current tip (`presail.collatz.wallb` =
+`96045482f66e…`, whose L167 row reads proved / tier 1). The dependency is
+not in flight; no dual reading is required. L204 appears only as a
+refutation/identification target (its false figures are quoted to be
+refused) and L249 only as refuted-predecessor context — neither is an (e)
+citation under the contract's exclusion for refutation targets; I confirmed
+the compound family and all consumed definitions are well-defined without
+any L204 assertion (they are re-derived from scratch in Lemma 5).
+No batch-internal dependencies (single-claim report).
+
+## Independence section
+
+- **Subscription check:** subscription table EMPTY at first PLAN
+  (`fractal radio subs` — header only, zero rows), nothing auto-wired,
+  nothing subscribed at any point before this filing; re-verified empty at
+  verdict-filing time.
+- **Inbox arrivals:** zero messages total across the whole run (listed at
+  PREPARE, at each step's radio-first, and at filing: "0 unread (0 total)").
+  No arrival UUIDs to log; no KILL/STOP received; nothing was opened, so
+  the seal was never tested.
+- **Four isolation facts, each read from command output:**
+  1. Worktree committed-clean throughout (only this node's own scaffold
+     under `.fractal/presail.collatz.wallb.verify_l560/`); no `MERGE_HEAD`,
+     no conflict markers; `git log --merges presail.collatz.wallb..HEAD`
+     prints nothing — no merge commit on this branch.
+  2. Merge-base against the parent recorded at first iteration as
+     `1daf126307b33f8a11b2d1582d6b5690043c82c0` and re-read at filing time:
+     unchanged (the parent tip advanced to `96045482f66e…` after the
+     freeze, but the base is unmoved — nothing upstream was integrated).
+  3. The pinned commit still resolves at every iteration
+     (`git cat-file -e 1daf126307b33f8a11b2d1582d6b5690043c82c0` → OK).
+  4. The artifact was read exclusively from `git archive` of that pin into
+     `tmp/frozen/` (never from any working tree); pin-context pages were
+     read via `git show <pin>:<path>` at the same commit only.
+- **Author-route independence of the harness:** leg 5 reruns the author's
+  evidence verbatim (reproduction only). The structurally disjoint legs and
+  their disjointness: **leg 1** reconstructs label sequences by the
+  one-step transport recurrence from (label, word, c) — never forming
+  q^i or C_i — against true orbits, where the author evaluates the closed
+  form (different algorithmic primitive); **leg 2** derives every class by
+  its own modular solving and counts members on UNALIGNED windows by both
+  definition-scan and closed-form floor arithmetic, where the author scans
+  aligned complete periods against the card's constants (different
+  enumeration direction and different membership primitive; the two routes
+  cannot share an alignment- or constant-copying bug class); **leg 3**
+  checks twin transport pointwise on symmetric integer windows including
+  negatives, where the author compares positive-window residue sets.
+  Agreement of the routes on exact counts is itself attack evidence.
+
+## Not attempted
+
+- No re-derivation of L167's certificates or enclosure (tier-1 cited;
+  re-proving is burn per the seed). The invocation site was verified from
+  L167's frozen text instead.
+- No verification of any q = 5, 9 decrease kill — the row explicitly does
+  not claim one; Lemma 8's price-sheet content was verified only as prices.
+- The arbitrary-E structural implication (Lemmas 10-11) is proof-level; the
+  harness carries only its finite faces (counts, bands, a density-0 probe).
+  Recorded as the same honest limit the author's evidence declares.
+
+## Filing
+
+- Report path: `.fractal/presail.collatz.wallb.verify_l560/report/REPORT.md`
+  (this node's branch).
+- Harness path: `.fractal/presail.collatz.wallb.verify_l560/attacks/`
+  (`run_all.sh` exit 0 verified; invoked by `scripts/test.sh`).
+- Verdict radioed to `presail.collatz.wallb` at priority 7 with this path
+  and the pin.

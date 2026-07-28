@@ -117,7 +117,7 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
   1.70951..., which is strictly below 12/7 = 1.71428... The
   certified repair carried here: **twin mean depth > 41/24**
   (cert 3^41 < 2^65: L3 < 65/41 gives 1/(L3 - 1) > 41/24), and
-  41/24 = 1.70833 < 1/(L3 - 1) so the direction is derivable. The
+  41/24 = 1.70833... < 1/(L3 - 1) so the direction is derivable. The
   plus-lane gloss "mean hop depth < 12/7" (S-dagger (a)) is the
   derivable direction and stands.
 - Secondary annotations, none load-bearing: the predecessor's

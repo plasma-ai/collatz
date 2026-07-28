@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T08:12:12Z
+updated: 2026-07-27T15:17:28Z
 ---
 
 # g2_divergence/div/L547_logarithmic_corset/evidence
@@ -21,6 +21,8 @@ updated: 2026-07-26T08:12:12Z
 
 [[g2_divergence/div/L547_logarithmic_corset/evidence/main.py|main.py]]: exact
 integer/`Fraction` checks of every finite assertion the claim makes.
+
+[[g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L547 logarithmic-corset row.
 
 ***
 

@@ -36,7 +36,7 @@ statement over the corrected law (D(sigma) = 1 + R(sigma)
 corrected at sigma = 6 by census -- the correction is a warning
 that the census, not the closed form, is authoritative). The
 CARRY window trilemma quoted in
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
 statement fences what no window can do -- the gate must respect
 it: the trivial cycle sits inside every depth window, so the
 instrument's payoff is structure transport, never a direct kill.

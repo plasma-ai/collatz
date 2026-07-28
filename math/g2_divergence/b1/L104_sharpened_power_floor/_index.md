@@ -188,7 +188,7 @@ scrutiny are folded into the standing prose. The door:
 **Next:**
 
 1. Certify a deeper truncation of the same k = 2 class system (a
-   rung like 55/128 = 0.4297 is plausibly certifiable) and consume
+   rung like 55/128 = 0.4296875 is plausibly certifiable) and consume
    it through the bridge -- the interface check is already written.
 2. A material lift needs a k = 3 architecture; the door records what
    that takes.

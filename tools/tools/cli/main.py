@@ -21,6 +21,7 @@ def cli(**kwargs: Any) -> None:
     # corpus commands
     cmd.ledger(app)
     cmd.reflint(app)
+    cmd.display_gate(app)
     # repository commands
     cmd.install_hooks(app)
     # run app

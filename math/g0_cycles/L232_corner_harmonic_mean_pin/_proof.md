@@ -115,9 +115,9 @@ rationals throughout (see `evidence/`):
   and the 17-cycle ((7, 11): 2^11/3^7).
 - **The 17-cycle's harmonic mean reproduces.** Odd elements
   {17, 25, 37, 55, 41, 61, 91}: Sum 1/x_i = 7708366599/39367553225 =
-  0.195805 exactly, harmonic mean 7/(Sum 1/x_i) =
-  275572872575/7708366599 = 35.75 (35.749840...).
-- **The mirrored enclosure admits.** Sum 1/x_i = 0.195805 <=
+  0.195805... exactly, harmonic mean 7/(Sum 1/x_i) =
+  275572872575/7708366599 ≈ 35.75 (35.749839...).
+- **The mirrored enclosure admits.** Sum 1/x_i = 0.195805... <=
   3 |Lambda'| = 0.197001, certified — the twin cycle sits inside the
   mirrored bound, excluded by nothing.
 

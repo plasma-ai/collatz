@@ -55,11 +55,11 @@ regime where t is small compared to p, with applications to the simultaneous
 distribution of two high-degree monomials and to fixed points of the discrete
 logarithm. The nearest published machinery to the board's center gate -- lower
 bounds on small representatives of <2>-cosets -- feeding
-[[g2_divergence/L419_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L419's
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L568's
 windowed-minimum-bound door, the single missing object of the reduction]],
-[[g2_divergence/L417_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|L417's
+[[g2_divergence/L566_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|L566's
 coset-coherence inequality, the DEEP branch's one residual]],
-[[g2_divergence/L418_deep_funnel_identification/_index|L418's funnel
+[[g2_divergence/L567_deep_funnel_identification/_index|L567's funnel
 identification, which makes those the same object]], and
 [[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|the
 spine's coset-minimum gate, where one increment pays three programs]]. All
@@ -107,7 +107,7 @@ by both
 [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|L393's
 two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
 exponent c < 1 -- beaten below capacity by supply, not per-block packing]] and
-[[g2_divergence/L416_ks_mass_closing_composite/doors/up_window_tail/_index|L416's
+[[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|L565's
 up-window-tail door, which states the two doors want the same theorem]].
 Prospective -- neither door names Maynard.
 

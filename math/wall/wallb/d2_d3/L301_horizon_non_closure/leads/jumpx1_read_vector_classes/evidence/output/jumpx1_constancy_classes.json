@@ -1,0 +1,262 @@
+{
+  "L301_grid_class": "C(1, 1) = t == 3 (mod 4), D = (-1, 1, 4, 2, 2)",
+  "closed_form": "D(t) = (-1, 1, 1 + Lm(t-1), 1 + Lp(t-1), 1 + Lm(t)); Lm(j) = nu2(3^j - 1), Lp(j) = nu2(3^j + 1)",
+  "distinct_D_on_odd_t": 6,
+  "failures": [],
+  "maximal_constancy_classes": {
+    "C(eps=0,v=1)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "congruence": "t == 2 (mod 4)",
+      "density": "2^-2",
+      "depths_in_range": [
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98
+      ]
+    },
+    "C(eps=0,v=2)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        5
+      ],
+      "congruence": "t == 4 (mod 8)",
+      "density": "2^-3",
+      "depths_in_range": [
+        12,
+        20,
+        28,
+        36,
+        44,
+        52,
+        60,
+        68,
+        76,
+        84,
+        92,
+        100
+      ]
+    },
+    "C(eps=0,v=3)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        6
+      ],
+      "congruence": "t == 8 (mod 16)",
+      "density": "2^-4",
+      "depths_in_range": [
+        8,
+        24,
+        40,
+        56,
+        72,
+        88
+      ]
+    },
+    "C(eps=0,v=4)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        7
+      ],
+      "congruence": "t == 16 (mod 32)",
+      "density": "2^-5",
+      "depths_in_range": [
+        16,
+        48,
+        80
+      ]
+    },
+    "C(eps=0,v=5)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        8
+      ],
+      "congruence": "t == 32 (mod 64)",
+      "density": "2^-6",
+      "depths_in_range": [
+        32,
+        96
+      ]
+    },
+    "C(eps=0,v=6)": {
+      "D": [
+        -1,
+        1,
+        2,
+        3,
+        9
+      ],
+      "congruence": "t == 64 (mod 128)",
+      "density": "2^-7",
+      "depths_in_range": [
+        64
+      ]
+    },
+    "C(eps=1,v=1)": {
+      "D": [
+        -1,
+        1,
+        4,
+        2,
+        2
+      ],
+      "congruence": "t == 3 (mod 4)",
+      "density": "2^-2",
+      "depths_in_range": [
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59,
+        63,
+        67,
+        71,
+        75,
+        79,
+        83,
+        87,
+        91,
+        95,
+        99
+      ]
+    },
+    "C(eps=1,v=2)": {
+      "D": [
+        -1,
+        1,
+        5,
+        2,
+        2
+      ],
+      "congruence": "t == 5 (mod 8)",
+      "density": "2^-3",
+      "depths_in_range": [
+        13,
+        21,
+        29,
+        37,
+        45,
+        53,
+        61,
+        69,
+        77,
+        85,
+        93
+      ]
+    },
+    "C(eps=1,v=3)": {
+      "D": [
+        -1,
+        1,
+        6,
+        2,
+        2
+      ],
+      "congruence": "t == 9 (mod 16)",
+      "density": "2^-4",
+      "depths_in_range": [
+        9,
+        25,
+        41,
+        57,
+        73,
+        89
+      ]
+    },
+    "C(eps=1,v=4)": {
+      "D": [
+        -1,
+        1,
+        7,
+        2,
+        2
+      ],
+      "congruence": "t == 17 (mod 32)",
+      "density": "2^-5",
+      "depths_in_range": [
+        17,
+        49,
+        81
+      ]
+    },
+    "C(eps=1,v=5)": {
+      "D": [
+        -1,
+        1,
+        8,
+        2,
+        2
+      ],
+      "congruence": "t == 33 (mod 64)",
+      "density": "2^-6",
+      "depths_in_range": [
+        33,
+        97
+      ]
+    },
+    "C(eps=1,v=6)": {
+      "D": [
+        -1,
+        1,
+        9,
+        2,
+        2
+      ],
+      "congruence": "t == 65 (mod 128)",
+      "density": "2^-7",
+      "depths_in_range": [
+        65
+      ]
+    }
+  },
+  "range": [
+    8,
+    100
+  ],
+  "tracked_gate_literal": "L301's read-vector assertion writes D_{x+3} as the literal 2 = 1 + Lp(t-1) at odd t only"
+}

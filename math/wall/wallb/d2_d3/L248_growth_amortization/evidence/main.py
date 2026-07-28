@@ -8,11 +8,12 @@ enclosure 84/53 < L3 < 485/306 is re-proved from 2^84 < 3^53 and
 3^7 > 2^11 and 3^5 < 2^8).
 
   E1. Reading A (uniform correction C) at c = 1: scoped multi-hop
-      validity applied once at a chain start plus the L246 shallow
+      validity applied once at a chain start plus the L559 shallow
       form give r*delta <= osc(gamma) + C; ceilings (osc + C)/r
       strictly decrease along the rebuilt chain ladder (C in
-      {0, 10, 100}, gamma tables m in {0, 4}); the committed
-      headline delta <= (osc + C)/16 in full mode.
+      {0, 10, 100}, gamma tables m in {0, 4}); the finite
+      delta <= (osc + C)/16 fixture in full mode is asserted only
+      at its exact validity-point threshold.
   E2. Reading B (per-window average, vanishing error) at c in
       (0, 1]: the delta-shifted slope system alpha*(L3 - 1) <=
       -delta and -alpha <= -delta is infeasible for every
@@ -33,10 +34,11 @@ enclosure 84/53 < L3 < 485/306 is re-proved from 2^84 < 3^53 and
   E5. Scoping exhibit: hop(2^200) = 1 in ONE hop — below every n0,
       with the x - 1 read equal to nu2(0) (outside the MARF read
       domain); unscoped multi-hop readings are ill-posed.
-  E6. Realized chain-scale fence data (the reading-A'' corridor):
-      the rebuilt backward chains realize r = Theta(log bitlen) —
-      start bitlens match the committed envelope and grow by a
-      per-stage factor within (7/5, 8/5) exactly.
+  E6. Finite chain-scale data (the reading-A'' corridor): the seven
+      rebuilt backward-chain start bitlens match the committed
+      envelope, and each displayed adjacent ratio, normalized per
+      stage, lies within (7/5, 8/5). No asymptotic law is inferred
+      from this finite inventory.
 
 The hop/read/constructor machinery below is a fresh trimmed
 re-derivation of the door-2 exact core, vendored per the evidence
@@ -246,12 +248,17 @@ def main():
     if not quick:
         gam = gamma_table(4)
         osc = max(gam) - min(gam)
+        validity_min = min(chains[16][:-1])
+        expected_validity_min = 9673040141129092653018155
         ok = (osc == 5
+              and validity_min == expected_validity_min
               and all((osc + C) / 16 == Fraction(5 + C, 16)
                       for C in c_samples))
-        ch.check("E1 headline: the committed chains pin delta <= "
-                 "(osc(gamma) + C)/16 (m = 4: osc = 5, so 5/16 at "
-                 "C = 0, 15/16 at C = 10, 105/16 at C = 100)", ok)
+        ch.check("E1 finite r = 16 fixture: delta <= "
+                 "(osc(gamma) + C)/16 only for "
+                 f"n0 <= {expected_validity_min} (m = 4: osc = 5, "
+                 "so 5/16 at C = 0, 15/16 at C = 10, "
+                 "105/16 at C = 100)", ok)
 
     # -- E2: reading-B infeasibility (no chain input).
     ok = True
@@ -384,10 +391,10 @@ def main():
         d = r2 - r1
         ok = ok and b2 * 5 ** d >= b1 * 7 ** d   # ratio >= (7/5)^stage
         ok = ok and b2 * 5 ** d <= b1 * 8 ** d   # ratio <= (8/5)^stage
-    ch.check(f"E6 fence data: rebuilt chains realize r = Theta(log "
-             f"bitlen) — start bitlens {[b for _, b in pairs]} grow by "
-             f"a per-stage factor within (7/5, 8/5) exactly (the "
-             f"reading-A'' corridor is located by this scale)", ok)
+    ch.check(f"E6 finite fence data: start bitlens "
+             f"{[b for _, b in pairs]} have every displayed per-stage "
+             f"ratio within (7/5, 8/5) exactly; this finite inventory "
+             f"does not certify an asymptotic Theta law", ok)
 
     return ch.finish()
 

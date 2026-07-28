@@ -8,20 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g2_divergence/L416_ks_mass_closing_composite/routes
 
 [[g2_divergence/L416_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/_index|plus_side_linear_cone_occupancy/]]: Open route: an in-strip plus-side ride is pinched into
-an exact linear value cone by the lambda ledger alone, so the
-in-strip-forever adversary of the +1-only pinch face is exactly
-the density-one dyadic-occupancy adversary -- plus-side in-strip
-finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
-weaker than the KS-mass close, priced in occupancy mass rather
-than ledger positivity. Tier-0 lead material, not probed.
+[[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/_index|plus_side_linear_cone_occupancy/]]: Open route: the lambda ledger pins an in-strip plus-side ride into an
+exact linear value cone. A windowed capacity pigeonhole then forces
+positive-fraction occupancy of dyadic blocks on syndetic scales (gap at most
+4B+2). Thus plus-side in-strip finiteness follows from
+NO-PERSISTENT-DENSITY, or the weaker NO-SYNDETIC-DENSITY. Cone and witness
+boxes are machine-certified; both occupancy statements remain open. Tier-0
+route material.
 
 ***
 

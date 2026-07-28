@@ -10,18 +10,19 @@ entry's orbit_component_theorem.md page):
        conjecture holds AND every negative integer reaches one of the three
        known negative cycles.
 
-  (II) DESCENT DEPTH IS THE STOPPING TIME.  Let d(n) = min length of a word in
-       {a,b,c} with n^g < n.  Kohl's f is a word of length <= 3 and satisfies
-       rf = Tr off 0(6), rf^2 = T^2 r everywhere, so iterating f from r(x)
-       tracks T from x.  Hence  d(n) <= 3 sigma_T(s(n)) + 1  for every n >= 1,
+  (II) DESCENT DEPTH IS CONTROLLED BY THE STOPPING TIME.  Let d(n) = min length
+       of a word in {a,b,c} with n^g < n.  Kohl's f is a word of length <= 3 and
+       satisfies rf = Tr off 0(6), rf^2 = T^2 r everywhere, so iterating f from
+       r(x) tracks T from x.  Hence d(n) <= 3 sigma_T(s(n)) + 1 for every n >= 1,
        where sigma_T(x) is the least k with T^k(x) < x.  Conversely every
        generator moves s by at most one undirected T-edge, so a descending word
        of length l yields an undirected T-path of length <= l from s(n) to a
-       smaller value.  The descent profile is therefore the stopping-time
-       function up to bounded distortion: the Schreier instrument measures no
-       quantity the T-dynamics does not already carry.
+       smaller value.  No reverse numerical bound follows: the Schreier
+       instrument measures no quantity the fiber-decorated undirected T-graph
+       does not already carry.
 
-Deterministic, standard library, exact integers.  Exit 0 = the checks ran.
+Deterministic, standard library, exact integers.  Exit 0 iff every exact check
+passes.
 """
 
 FAIL = []
@@ -177,7 +178,8 @@ verdict(f"II2 measured d(n) <= 3 sigma_T(s(n)) + 1 for every n <= 4000 with "
 buckets = {}
 for _, d, sig in pairs:
     buckets.setdefault(sig, []).append(d)
-print("    sigma_T(s(n)) -> (count, min d, max d, mean d):", flush=True)
+print(f"    sigma_T(s(n)) -> (count, min d, max d, mean d) "
+      f"(first 14 of {len(buckets)} buckets):", flush=True)
 for sig in sorted(buckets)[:14]:
     ds = buckets[sig]
     print(f"      sigma={sig:3d}  n={len(ds):5d}  d in [{min(ds)},{max(ds)}]  "
@@ -188,10 +190,12 @@ env = {sig: max(ds) for sig, ds in buckets.items()}
 small = [env[sig] for sig in sorted(env) if sig <= 8]
 grows = all(x <= y for x, y in zip(small, small[1:]))
 print("    envelope max{d(n) : sigma_T(s(n)) = sigma} (radius-capped at "
-      f"{RAD}):", {sig: env[sig] for sig in sorted(env)[:10]}, flush=True)
+      f"{RAD}; first 10 of {len(env)} buckets):",
+      {sig: env[sig] for sig in sorted(env)[:10]}, flush=True)
 verdict("II3 the informative statistic is the envelope max d per stopping-time "
         "bucket (odd n descend in one step, so min d = 1 always); the envelope "
-        "grows linearly in sigma up to the radius cap", grows, str(small))
+        "equals 2*sigma-1 on the asserted sigma<=8 cells; no statement is made "
+        "past that scope", grows and small == [1, 3, 7, 9, 13, 15], str(small))
 
 # the hard seeds of the finite profile are exactly the large-sigma ones
 hard = [n for n in range(1, 4001) if descent_depth(n, 16) is None]
@@ -202,11 +206,13 @@ verdict("II4 every seed with no descent within length 16 has a large stopping "
         f"{min(x for x in sig_hard if x is not None)}")
 
 print()
-print("READING: the G_T descent profile is the T stopping-time function up to a "
-      "factor 3 and an additive 1.  Kohl's 'no finite descent set for G_T' is "
-      "exactly 'sigma_T is unbounded'; the G_5 contrast is that its five words "
-      "descend by residue class alone.  A coarse invariant of the Schreier "
-      "geometry that is not already a T-dynamical invariant must therefore come "
-      "from somewhere other than descent depth or ball growth.")
+print("READING: d(n) is bounded above by 3 sigma_T(s(n)) + 1, while every "
+      "descending word projects to an undirected T-path; no converse numerical "
+      "bound is proved.  Kohl's 'no finite descent set for G_T' therefore "
+      "forces sigma_T to be unbounded, not conversely.  The G_5 contrast is that "
+      "its five words descend by residue class alone.  A coarse invariant of "
+      "the Schreier geometry that is not already a T-dynamical invariant must "
+      "therefore come from somewhere other than descent depth or ball growth.")
 print()
 print("SUMMARY:", "ALL CHECKS PASS" if not FAIL else f"FAILURES: {FAIL}")
+raise SystemExit(1 if FAIL else 0)

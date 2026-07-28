@@ -76,7 +76,7 @@ status: proved
 tier: 0
 depends_on: [L223]
 created: 2026-07-23T22:10:00Z
-updated: 2026-07-23T21:56:25Z
+updated: 2026-07-27T14:36:16Z
 ---
 
 # wall/wallk/L273_anchored_census_transport
@@ -201,8 +201,14 @@ in exact integer arithmetic. The grade is the author's (tier 0).
   odd q across the fence, and any consumer are unbuilt:
   [[wall/wallk/L273_anchored_census_transport/doors/general_q_transport/_index|general_q_transport]]
   (dormant).
-- [ ] The source program's 3-adic kernel estate is recorded at its honest
-  grades, not refiled; its aggregate-vs-pointwise gap is the residual:
+- [x] The source program's mirror-calculus and census-certificate cores are
+  refiled as fresh in-tree reconstructions
+  [[wall/wallk/L563_mirror_calculus_package/_index|L563]] and
+  [[wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]
+  (proved, tier 0, without importing their source grades).
+- [ ] The rest of that estate stands at its source grades, and the
+  aggregate-vs-pointwise gap is the residual -- neither fresh filing supplies
+  a pointwise floor:
   [[wall/wallk/L273_anchored_census_transport/doors/kernel_k_program/_index|kernel_k_program]]
   (dormant).
 
@@ -212,9 +218,11 @@ in exact integer arithmetic. The grade is the author's (tier 0).
    with the per-q exhibits re-derived -- the entry-letter parity argument is
    3-specific -- starting from the verified q = 5 equal-count probe
    ([[wall/wallk/L273_anchored_census_transport/doors/general_q_transport/_index|general_q_transport]]).
-2. Attack the pointwise strata floors in the repaired wording against the L405
-   certificate terrain, keeping this claim's discipline -- survive transport or
-   declare the coupled read
+2. Attack the pointwise strata floors in the repaired wording against
+   [[wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]'s
+   certificate terrain (the fresh reconstruction of source registry L405),
+   keeping this claim's discipline -- survive transport or declare the
+   coupled read
    ([[wall/wallk/L273_anchored_census_transport/doors/kernel_k_program/_index|kernel_k_program]]).
 3. Record the classification and density of the odd q on each side
    of the fence (ord(2) mod q^r even with the half-power hitting

@@ -62,3 +62,8 @@ The choice-flavored literal form of the same instinct is separately
 dead -- conservativity, absoluteness, limit-computability, with no
 reopening condition -- at the sibling grave
 [[g2_divergence/b1/L9_bad_set_structure/leads/choice_conservativity_grave/_index|choice_conservativity_grave]].
+
+The live ledger dependencies remain exactly the stated obstruction:
+L261 Theorem B(i), L47's coefficient layer, L48's b-blindness and
+its cited 5 -> 7 -> 10 -> 5 witness in clause (iii), and L496's
+staircase/threshold split all stand with the content used above.

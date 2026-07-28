@@ -130,7 +130,7 @@ statement: |
   g=49152 falsify-tail computation is deliberately not asserted by
   this re-mint.
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-26T00:00:00Z
 updated: 2026-07-26T10:12:00Z
@@ -166,6 +166,21 @@ force \(3\mid2^A\); a \(K=0\) match gives \(2^A=1+9^{k_1}\equiv2\pmod 8\),
 forcing \(A=1\)), and \(\langle8\rangle\) has index 3 in
 \(\langle2\rangle\).  No weld to an S-unit coset family is asserted here.
 
+**F1 and the coset-segment floor.**  Specializing
+[[g2_divergence/L561_coset_segment_dichotomy/_index|L561]] to \(n=2k_1\)
+makes its \(M_n(k)\) the same object as F1's minimand
+\(\operatorname{rep}_{3^{2k_1}}(2^{-1}8^{-k_2})\) — the same expression, not an
+analogous one.  L561 then settles the complete-period case outright: the
+minimum over a full period of \(k_2\) is the constant \(4\), attained uniquely
+at \(k_2\equiv-1\pmod{2\cdot3^{2k_1-2}}\), independently of the conductor.  So
+a conductor-growing lower bound for the F1 end-class object **cannot be a
+complete-period statement**, and the finite index segments \(I\) that F1
+displays are the only place such a bound could live.  This corroborates the
+gap F1 already declares — F1 "identifies an object only on \(f=1\) and
+supplies no lower bound for its coset-segment minimum" — and closes no door:
+L561 gives no bound, in either direction, on any proper segment.  L548's
+standing is unchanged by this citation.
+
 **Sign-site.** NPT and BTF are sign-blind after replacing the carry correction
 by its absolute value; the sign enters their pinch entirely through the
 exception set.  For the plus map an expanding period has
@@ -177,13 +192,14 @@ inhabited, for example by the \((5,7)\) and 17-cycle families.  An argument
 omitting this positivity would be sign-blind and would falsely include the
 contracting plus-map word \((2)^m\) at \(y=1\).
 
-**Standing and provenance.** Recorded by the filing author; tier 0.  The
-proposition repairs and re-authors a source-registry row whose prior audit is
-not carried into this corpus: the claim's warrant lives OUTSIDE the tree.
-This filing does not spend that external warrant.  The proof below derives
-the quantified algebra from the displayed map convention, while
-`evidence/main.py` is a fresh implementation of all finite checks.  No
-independent fresh-context adversarial pass has graded the whole statement.
+**Standing and provenance.** Tier 1, warranted inside this tree: the whole
+statement survived the independent fresh-context adversarial pass recorded
+below.  The proposition repairs and re-authors a source-registry row whose
+prior audit is not carried into this corpus: that row's warrant lives
+OUTSIDE the tree, and neither this filing nor the tier-1 record spends it.
+The proof below derives the quantified algebra from the displayed map
+convention, and `evidence/main.py` is a fresh implementation of all finite
+checks.
 
 **Scope decisions.** The repaired pointwise package carries NPT, the
 both-sign any-alphabet exception theorem, the scoped finite census, BTF,
@@ -194,13 +210,32 @@ needed by NPT, BTF, K-TAIL, DIV, or F1.  The omission is explicit rather than a 
 loss.  F1 remains restricted to one defect block; the aperiodic diagonal and
 the coset-minimum lower bound remain open.
 
+**Tier 1.**  The commissioning manager (label
+`presail.collatz.filings`) graded the contract-complete report of the
+isolated fresh-context verifier (label `verify_l548`) against the entire
+NPT/BTF/K-TAIL/DIV/F1 row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier was charged to
+refute the signed and any-alphabet quantifiers, exception classification,
+finite-census boundary, expanding-period scope, conductor fence, and every
+consequence sentence.  Its strongest attack exhibited a failure of the
+neighboring unrepaired signed-floor formula and then swept the pinned
+absolute-value repair by disjoint end-first pullback, independent cycle
+census, pivot-multiplicity variation, exact integer DIV/F1 checks, and
+eight convicting mutants; the pinned row survived.  The dependency audit
+found no consumed premises, so this grade is applied before L557's, whose
+sole consumed premise is this row's Corollary DIV.  The commissioner's
+verdict is
+**refutation-failed / contract met**, so the whole claim holds at tier 1.
+The adopted independent harness is preserved at
+[[g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|evidence/verify]].
+
 ## Roadmap
 
 - [x] The two dropped scope qualifiers are restored in the statement.
 - [x] The signed floors, exception theorem, transport, DIV fence, and F1
   identity have a self-contained proof and fresh finite evidence.
-- [ ] Independent fresh-context adversarial verification remains open; tier 0
-  is the only standing warranted by this tree.
+- [x] Independent fresh-context adversarial verification is complete: the
+  whole row survived, and tier 1 is the standing this tree warrants.
 
 **Next:**
 

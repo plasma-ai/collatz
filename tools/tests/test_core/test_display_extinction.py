@@ -1,0 +1,213 @@
+"""Test the tree-wide display-equality extinction gate."""
+
+from __future__ import annotations
+
+import pathlib
+
+import pytest
+
+from tools.core.display_extinction import (
+    FIXTURE_VECTORS,
+    OUT_OF_SCOPE,
+    REGISTERED_IRRATIONAL,
+    REPAIRED_SITES,
+    audit_display_extinction,
+    certify_irrational,
+    regression_errors,
+    scan_text,
+)
+
+__all__ = [
+    'test_exact_arithmetic_and_policy',
+    'test_every_wrap_boundary_retains_original_line',
+    'test_emphasis_parenthesised_equals_and_false_prefixes',
+    'test_fixture_exclusion_is_path_and_content_pinned',
+    'test_eval_failure_is_a_diagnostic_not_a_traceback',
+    'test_irrational_certificates_reject_perturbed_digits',
+    'test_old_form_fixture_tree_fails_with_correct_directions',
+    'test_every_registered_site_deletion_fails',
+    'test_regression_fixture_and_live_tree_pass',
+]
+
+
+def test_exact_arithmetic_and_policy() -> None:
+    """Test exact Fraction directions and the asymmetric repair policy."""
+    result = scan_text(
+        'fixture.md',
+        '\n'.join(
+            (
+                '55/128 = 0.4296875',
+                '41/24 = 1.70833...',
+                '55/128 = 0.4297...',
+                '13*39/256 = 1.98',
+                '787/98 = 8.0306 (truncated)',
+            )
+        ),
+    )
+    assert result.issues == ()
+    assert [hit.direction for hit in result.hits] == [
+        'EXACT',
+        'ROUND-DOWN',
+        'ROUND-UP',
+        'ROUND-DOWN',
+        'ROUND-DOWN',
+    ]
+    assert [hit.offending for hit in result.hits] == [False, False, True, True, False]
+
+
+@pytest.mark.parametrize(
+    ('source', 'line'),
+    [
+        ('55\n/128 = 0.4297', 1),
+        ('55/\n128 = 0.4297', 1),
+        ('55/128\n= 0.4297', 1),
+        ('55/128 =\n0.4297', 1),
+        ('heading\n55/128 =\n0.4297', 2),
+    ],
+)
+def test_every_wrap_boundary_retains_original_line(source: str, line: int) -> None:
+    """Test numerator/slash/denominator/equals/decimal line boundaries."""
+    result = scan_text('wrapped.md', source)
+    assert result.issues == ()
+    assert len(result.hits) == 1
+    assert result.hits[0].line == line
+    assert result.hits[0].direction == 'ROUND-UP'
+
+
+def test_emphasis_parenthesised_equals_and_false_prefixes() -> None:
+    """Test both convergence blind spots and the mandated nonmatches."""
+    visible = scan_text(
+        'fixture.md',
+        '**Bold lead-in.** 27/64 = 0.421875\n25167/25000 (= 1.00668)\n',
+    )
+    assert len(visible.hits) == 2
+    assert all(hit.direction == 'EXACT' for hit in visible.hits)
+    hidden = scan_text(
+        'fixture.md',
+        'ln 2/97 = 0.0206\n'
+        'Lambda-1/3 = 0.3333\n'
+        'x * 1/2 = 0.5\n'
+        '1/2 <= 0.5\n'
+        '1/2 == 0.5\n'
+        '1/2 = 5.0e-1\n',
+    )
+    assert hidden.hits == ()
+
+
+def test_fixture_exclusion_is_path_and_content_pinned() -> None:
+    """Test that quoted syntax alone never exempts a display."""
+    owner = 'math/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
+    for _, display in FIXTURE_VECTORS:
+        owned = scan_text(owner, f"'{display}'")
+        assert len(owned.hits) == 1
+        assert owned.hits[0].fixture is True
+        elsewhere = scan_text('elsewhere.py', f"'{display}'")
+        assert elsewhere.hits[0].fixture is False
+        assert elsewhere.hits[0].offending is True
+    quoted_defect = scan_text(
+        'math/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
+        "'273/640 = 0.4266'",
+    )
+    assert quoted_defect.hits[0].fixture is False
+    assert quoted_defect.hits[0].offending is True
+
+
+def test_eval_failure_is_a_diagnostic_not_a_traceback() -> None:
+    """Test that a zero denominator is reported at its source line."""
+    result = scan_text('broken.py', 'heading\n1/0 = 0.0\n')
+    assert result.hits == ()
+    assert len(result.issues) == 1
+    assert result.issues[0].path == 'broken.py'
+    assert result.issues[0].line == 2
+    assert 'unexplained display parse' in result.issues[0].message
+    assert result.issues[0].display == '1/0 = 0.0'
+
+
+@pytest.mark.parametrize(
+    ('kind', 'decimal', 'mode', 'bad'),
+    [
+        ('log3_minus_three_halves', '0.0849625', 'prefix', '0.0849624'),
+        ('two_log3_minus_three', '0.16993', 'approx', '0.16980'),
+        ('log5', '2.3219', 'prefix', '2.3218'),
+        ('phi_minus_log3', '0.03307', 'prefix', '0.03306'),
+        (
+            'one_plus_log3_minus_log3_sq',
+            '0.0728564',
+            'approx',
+            '0.0728562',
+        ),
+        ('log3_minus_one', '0.58496', 'prefix', '0.58495'),
+    ],
+)
+def test_irrational_certificates_reject_perturbed_digits(
+    kind: str, decimal: str, mode: str, bad: str
+) -> None:
+    """Test every exact enclosure family against a nearby false decimal."""
+    assert certify_irrational(kind, decimal, mode).accepted is True
+    assert certify_irrational(kind, bad, mode).accepted is False
+
+
+def test_old_form_fixture_tree_fails_with_correct_directions(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test rational and irrational old forms in a real scratch math tree."""
+    math_root = tmp_path / 'math'
+    math_root.mkdir()
+    (math_root / 'old.md').write_text(
+        '\n'.join(
+            (
+                '55/128 = 0.4297',
+                '41/24 = 1.70833',
+                '55\n/\n128\n=\n0.4297',
+                '**Bold lead-in.** 55/128 = 0.4297',
+                '25167/25000 (= 1.00669)',
+                'log2(3)-3/2 = 0.0849625 bits/step',
+            )
+        )
+        + '\n',
+        encoding='utf-8',
+    )
+    report = audit_display_extinction(tmp_path, require_registered=False)
+    assert report.clean is False
+    assert [hit.direction for hit in report.offending] == [
+        'ROUND-UP',
+        'ROUND-DOWN',
+        'ROUND-UP',
+        'ROUND-UP',
+        'ROUND-UP',
+    ]
+    assert any('forbidden bare irrational' in issue.message for issue in report.issues)
+
+
+def test_every_registered_site_deletion_fails(tmp_path: pathlib.Path) -> None:
+    """Test every path-pinned rational and irrational deletion."""
+    (tmp_path / 'math').mkdir()
+    for site in REPAIRED_SITES:
+        path = tmp_path / site.path
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('deleted\n', encoding='utf-8')
+        report = audit_display_extinction(tmp_path)
+        assert any(
+            issue.path == site.path and 'repaired bytes occur 0 times' in issue.message
+            for issue in report.issues
+        ), site
+    for site in REGISTERED_IRRATIONAL:
+        path = tmp_path / site.path
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('deleted\n', encoding='utf-8')
+        report = audit_display_extinction(tmp_path)
+        assert any(
+            issue.path == site.path
+            and 'irrational bytes occur 0 times' in issue.message
+            for issue in report.issues
+        ), site
+
+
+def test_regression_fixture_and_live_tree_pass() -> None:
+    """Test the self-fixture, disclosed scope, and repaired tracked bytes."""
+    assert regression_errors() == ()
+    for display in OUT_OF_SCOPE:
+        assert scan_text('<fixture>', display).hits == ()
+    repository = pathlib.Path(__file__).resolve().parents[3]
+    report = audit_display_extinction(repository)
+    assert report.clean, (report.offending, report.issues)

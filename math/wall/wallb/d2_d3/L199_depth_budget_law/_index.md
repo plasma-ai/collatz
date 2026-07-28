@@ -1,14 +1,14 @@
 ---
 name: wall/wallb/d2_d3/L199_depth_budget_law
 desc: |
-  L199 (the depth-budget law, door-2 structure theorem): for every
-  k, d >= 0 the map x mod 2^(k+d) |-> (parity word of the k-window,
+  TIER 1 — independent fresh-context verification; refutation failed
+  and the whole-statement contract was met. L199 (depth-budget law):
+  for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
   T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
-  word plus an endpoint congruence mod 2^d meets every dyadic scale
-  block iff k + d <= n - 1; beyond the boundary a class holds at most
-  one sporadic member per scale. At the c = 1 horizon the budget is
-  zero: L167's jump directions are class-unrealizable. Proved; map:
-  T, q = 3.
+  word plus endpoint congruence mod 2^d meets every block iff
+  k + d <= n - 1; past the boundary at most one sporadic member per
+  scale. At the c = 1 horizon the budget is zero: L167's jump
+  directions are class-unrealizable. Map: T, q = 3.
 tags: []
 sources: []
 id: L199
@@ -57,7 +57,7 @@ statement: |
   nothing at c > 1 (L200's vacuity), and the census is exhaustive at
   three scales only [map: T, q = 3]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
 updated: 2026-07-24T03:17:49Z
@@ -144,12 +144,32 @@ fresh-context adversarial verification (the pooled report of
 record, shared with L195/L196/L197): lemma, corollary-as-fenced, and census all
 verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
-verification calls this row otherwise self-contained. Tier 0 as
-filed: authored here; verification ceremonies belong to the area
-manager.
+verification calls this row otherwise self-contained.
+
+**Tier 1.** The commissioning manager (the wallb restoration lane,
+label `presail.collatz.wallb`) graded the contract-complete report of
+an isolated fresh-context verifier (label
+`presail.collatz.wallb.verify_l199`) against the frozen statement at
+pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. The verifier was
+charged to refute the whole displayed row; it restated every clause,
+attacked the horizon quantifier by exhaustive depth-forcing search
+over every modulus coarser than the scale at four scales, reproduced
+every pinned census number by a structurally disjoint word-side DFS
+(no orbit iteration on the counting path), re-derived the bijection by
+explicit inverse construction, re-ran the frozen author evidence from
+committed bytes, and filed a clean dependency check — the only
+consumed premise, L167, stood at tier 1 at verdict filing; the SETTING
+import is definitional with the definition displayed inline. The
+commissioner's verdict is refutation-failed / contract met. The
+adopted keeper legs and the graded report live at
+[[wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
 
 ## Roadmap
 
+- [x] Contract-complete verification outcome booked: refutation
+  failed at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`;
+  tier 1 asserted by the commissioning manager (record in Standing;
+  keeper legs and graded report under `evidence/verify/`).
 - [x] Proved: the window bijection, the guaranteed-membership budget
   k + d <= n - 1 with its sharp boundary (the anchor class holds
   exactly one member per scale), and the zero-budget horizon
@@ -160,14 +180,14 @@ manager.
   sporadic census at n in {16, 18, 20}; full 0.8 s.
 - [x] Survived the pooled independent fresh-context adversarial
   verification (the boundary restatement is a recorded correction it
-  confirmed); tier 0 as filed — authored here.
+  confirmed) — the warrant for the card's tier 1.
 - [ ]
   [[wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index|sporadic_deep_enders]]
   — existence of deep-ending horizon windows at unbounded scale, open in both
   directions; a proof would re-arm the jump directions sporadically against
   c = 1.
-- [ ] Area-manager verification ceremony against the pooled report of
-  record; tier stands 0 as filed until then.
+- [ ] Area-manager whole-statement fidelity audit toward tier 2; the
+  card stands at tier 1 until then.
 
 **Next:**
 

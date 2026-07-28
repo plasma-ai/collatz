@@ -3,21 +3,30 @@ name: g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 desc: |
   Open route: at computed scales the anomalous small-value
   supply of the coset family is exhaustively the planted two-term
-  S-unit orbit, injected by the mediant conductor identity -- so the
-  windowed bound reduces, at the data level, to a planted-value
-  window-avoidance congruence in pure 2-3 exponent arithmetic at the
-  conductor (Baker-licensed terrain), with the chain-dedup grounded
-  as convergent structure. Tier-0 lead material.
+  S-unit orbit, injected by the mediant conductor identity -- so
+  the windowed bound reduces to a planted-value window-avoidance
+  congruence in pure 2-3 exponent arithmetic at the conductor, the
+  chain-dedup grounded as convergent structure. Bridge priced
+  against Tijdeman-class gaps and two-log forms: PSU-HEIGHT,
+  PSU-CONG, PSU-CF-SEP, PSU-PRIME. Tier-0 lead material.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-26T07:40:35Z
+updated: 2026-07-28T02:08:10Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance/evidence/_index|evidence/]]: Deterministic bounded D6 probe of the planted-S-unit-avoidance route:
+the nine-rung transport ladder and mediant identity rebuilt, both-sign
+sweeps run, Euclid remainders factored against the confinement boundary,
+A,K <= 12 exhausted. Disclosed A,K <= 8 terrain passes every gate; A,K
+<= 12 fails the coset-minimum gate with unconditional witnesses -- the
+route's declared kill condition. Route evidence only; exit 0 iff every
+gate passes and the obstruction reproduces exactly.
 
 ***
 
@@ -74,6 +83,65 @@ be small unless CF-rung-separated, with the spacing supplied by
 (tier 2), and cross-rung coincidences gapped by effective S-unit gap
 theorems (Tijdeman-class) whose per-prime transfer must be stated
 honestly (the joint <2,3> lane is priced).
+
+**The (B)-clause bridge, priced.** The published engine: for the
+integers 1 = n_1 < n_2 < ... composed of a fixed set of primes,
+Tijdeman's 1974 paper (Compos. Math. 28, 159-162) RECORDS the
+effective lower gap n_{i+1} - n_i > n_i/(log n_i)^{C_1} by
+attribution to its own reference [3], and its NEW theorem is the
+complementary effective upper gap n_{i+1} - n_i < n_i/(log n_i)^{C_2}
+-- for this route the lower direction is the useful one, and it
+holds as recorded-and-attributed. Both are ARCHIMEDEAN statements
+about consecutive positive S-units; they say nothing directly about
+a congruence class modulo an S-unit difference. The exact conversion:
+a planted value q = 3^v |2^a - 3^b| <= D/2^z gives, with
+M = 3^v min(2^a, 3^b), the elementary chain
+
+    0 < |a log2 - b log3| <= q/M <= 2^{-z} D/M,
+
+so (B) produces a Baker-sized two-log form only after a height
+anchor controls the loss D/M -- and the congruence does not itself
+imply that height comparison: small planted values can come from
+exponents far below the conductor scale. The named obligations:
+
+- **PSU-HEIGHT (anchored-window to Archimedean smallness).**
+  Uniformly for every chain-head solution of (B), a stated lower
+  bound 3^v min(2^a, 3^b) >= D/L with loss L = L(D, I, J) small
+  enough that the available two-log lower bound contradicts the
+  chain at the target z; all exponent-box cases stated. Without it,
+  the lower gap is inapplicable.
+- **PSU-CONG (spacing-to-congruence transfer).** Convert two
+  chain-distinct solutions of (B) in one anchored window into two
+  CONSECUTIVE {2,3}-units, or prove a lower-gap theorem directly for
+  the modular three-monomial relation
+  D_prev 3^v 2^a - D_prev 3^{v+b} - σ 3^c 2^t = hD: the coefficient
+  D_prev and the unknown multiple hD are absent from the classical
+  consecutive-S-unit theorem, and the transfer must bound them
+  rather than calling the equality a consecutive pair.
+- **PSU-CF-SEP (certified pair separation).** For two distinct
+  planted hits surviving chain dedup, with exponent difference
+  (Δa, Δb), |Δb| >= 2: prove the sharp Legendre-scale inequality
+  0 < |Δa log2 - Δb log3| < log2 / (2 |Δb|), which is EQUIVALENT
+  to Legendre's hypothesis for Δa/Δb against log2(3) (divide by
+  |Δb| log2) -- then Δa/Δb is forced onto the continued-fraction
+  ladder. After simultaneous sign orientation, the |Δb| = 1 case is disposed by
+  inspection: the strict inequality is log2(3) - 1/2 < Δa <
+  log2(3) + 1/2, so the unique integer is Δa = 2, and 2/1 is a
+  convergent. Within the certified range the possible rungs are
+  checked against L261's ten exact convergents (tier 2), never
+  re-derived, and the statement exposes the finite ceiling
+  |Δb| <= 15601: beyond 24727/15601, L261 supplies no certified
+  rung. Finally, every allowed rung difference is either the same
+  trailing Euclid-unwind chain or separated beyond the window. This
+  is the "two small planted values imply CF-rung-separated" lemma in
+  falsifiable form.
+- **PSU-PRIME (per-prime honesty).** Prove the above separately for
+  the 2-ledger and 3-ledger windows; the joint <2,3> minimum cannot
+  be used -- L419 records that joint cap as trivial at every
+  demonstration conductor.
+
+These obligations sit beside, and do not replace, the route's posed
+sweeps below.
 
 **Posed sub-problem (what a child attacks).** (i) Membership sweep:
 which planted values land in the hover cosets at (46,29) and (65,41),

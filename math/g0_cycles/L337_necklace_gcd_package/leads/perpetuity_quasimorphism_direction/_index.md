@@ -1,24 +1,38 @@
 ---
 name: g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction
 desc: |
-  Open lead: the stationary real primitive is a Kesten perpetuity
-  with E[A] = 1 -- Cauchy-type 1/t tails make logarithmic density
-  the natural scale -- and the twin's primitive is -X in law, so
-  the Bernoulli-generic layer is odd under the sign flip;
-  sign-seeing instruments must be cone-sensitive: quasimorphisms.
-  The (rho, D) package and ladder Wronskian are the Collatz analog
-  of the Rademacher/Dedekind reciprocity data. Files beside the
-  dead Hecke-Mahler route, not a reopening.
+  Open lead: the fair shortcut recursion is a Kesten perpetuity at
+  E[A]=1 with tail exponent 1, and the twin primitive is -X. The direct D-sign
+  Rademacher candidate is dead: its defect is delta(sgn D), a bounded
+  coboundary. The affine structure group is amenable, while its free word
+  semigroup still supports counting quasimorphisms. Open conjunction:
+  twin-odd, bounded defect, nonzero class. Tier-0 lead material.
 tags: []
 sources: []
 status: open
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction
 
 [[g0_cycles/L337_necklace_gcd_package/leads/_index|..]]
+
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/defect_and_coboundary|defect_and_coboundary]]: Proofs for the settled sub-results: the D-sign defect is
+delta(sgn D), hence a bounded coboundary; its ladder-Wronskian orientation
+law and failed immediate repairs; the amenable ax+b structure group and its
+character alpha; twin-odd class-zero and twin-blind nonzero-class examples;
+and the exact Kesten-Goldie boundary hypotheses. Tier-0 support; the open
+question remains on the lead card.
+
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/evidence/_index|evidence/]]:
+Machine evidence for the perpetuity/quasimorphism lead: the exact
+kill test for the D-sign deformed-Rademacher defect (coboundary
+identity and 2-cocycle sweep, homogenization witness scan, the
+nine ladder Wronskian pairs, four twin cycle-word calibrations),
+the ax+b structure-group battery, the counting-class and sgn-rho
+cheap halves, the named-correction obstructions, and the exact
+Kesten-Goldie boundary certificates.
 
 ***
 
@@ -47,6 +61,22 @@ distinct from the letter-order "order data" of
 [[wall/wallk/L273_anchored_census_transport/_index|L273]], which is
 proved sign-blind.
 
+**Boundary applicability, pinned.** For the fair shortcut-branch
+recursion (A, B) = (1/2, 0) or (3/2, 1/2), the elementary
+hypotheses of the cited implicit-renewal theorem hold exactly:
+E[A] = 1; E[log A] = (1/2) log(3/4) < 0, so the drift contracts;
+E|B| = 1/4 < infinity; and with m(s) = (1/2)(2^(-s) + (3/2)^s) one
+has m(0) = m(1) = 1 with m strictly convex and m(1/2) < 1, so
+kappa = 1 is the unique positive root of E[A^kappa] = 1. The two
+logarithmic atoms are centered-nonarithmetic: their exponent
+vectors (-1, 0) and (-1, 1) in the (log 2, log 3) basis have
+determinant -1, so they are Q-linearly independent and cannot share
+a lattice h Z. The two branch fixed points 0 and -1 differ, giving
+nondegeneracy. Per the cited theorem the stationary perpetuity then
+carries a nonzero positive C/t tail, and B -> -B couples the twin
+as exactly -X. The renewal theorem is imported at its published
+hypotheses, not established here.
+
 **Precedent.** The Rademacher quasimorphism on PSL(2, Z), whose
 periodic data are the Dedekind sums with a reciprocity law along
 the Euclid/CF ladder (Barge-Ghys) -- the one classical
@@ -65,6 +95,93 @@ periodic data a candidate quasimorphism must reproduce are
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]] Theorem B's cycle
 cores with their sign law.
 
+**The direct Rademacher transfer is settled, and it dies.** Write
+alpha(w) = E(w) - |w| log2 3 for the log-slope of a word. Then
+sgn D(w) = sgn alpha(w), and alpha is exactly additive under
+concatenation, so the prescribed deformed-Rademacher defect
+c(u, v) = sgn(D(u) D(v) D(uv)) satisfies, by the scalar sign
+identity sgn(xy(x+y)) = sgn x + sgn y - sgn(x+y),
+
+  c(u, v) = d(u) + d(v) - d(uv),   d(w) = sgn D(w).
+
+The primitive d is bounded by 1, so this defect is a *bounded*
+coboundary and its class vanishes; every other primitive is d + h
+for an additive h, and since d(w^m) = d(w), every homogenization is
+that h. No nonadditive witness pair exists. On adjacent standard
+words the defect meets the ladder exactly but only in orientation,
+c(s_{j-1}, s_j) = -sgn(rho_j D_{j-1} - rho_{j-1} D_j) = (-1)^(j+1),
+discarding the whole dyadic valuation p_j + p_{j-1} - 2. The named
+immediate repairs fail too: restriction to an admissible
+sublanguage keeps the same bounded primitive; the (rho, D)-Wronskian
+sign is not an ordinary 2-cocycle, failing already at the triple
+((1), (1), (2)); log|rho/D| is exactly power-invariant and
+unbounded; and log2 rho - E has defects tending to infinity along
+u_n = (1)^n, v_n = (2)^(2n). This meets the letter of the
+previously recorded kill test for that candidate -- but the
+candidate is fixed by the twin flip (rho -> -rho fixes D), so it is
+not the sign-seeing instrument the refutation half above requires,
+and its death closes the direct transfer, not the entry. See
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/defect_and_coboundary|defect_and_coboundary]].
+
+**Why it dies, structurally -- and why that is not this entry's
+death.** The affine word maps assemble into the upper-triangular
+package M(w) = [ [3^{|w|}, rho(w)], [0, 2^{E(w)}] ] with
+M(uv) = M(v) M(u); equivalently w -> F_w^+ lands in the ax+b group,
+with slope lambda(w) = 3^{|w|} / 2^{E(w)} = 2^(-alpha(w)). That
+structure group is solvable, hence amenable, so it carries no
+bounded-cohomology class at all, and its characters factor through
+the abelianization: up to scale the only one is log lambda, that
+is, alpha itself. The Rademacher precedent draws its power from
+PSL(2, Z) having infinite-dimensional second bounded cohomology;
+this package's structure group has none. So any package-built
+instrument that *extends to that structure group* homogenizes to a
+multiple of alpha -- rho-blind, twin-fixed, class zero -- and the
+death of the D-sign candidate above is the visible shadow of that
+fact rather than an unlucky choice.
+
+The escape is that the word semigroup sits inside that group
+freely. The package map w -> (|w|, E(w), rho(w)) is injective on
+words, so M(W) is a *free* sub-semigroup of the solvable group it
+generates, and a bounded-defect function on M(W) need not extend to
+that group -- indeed it usually does not. Counting functions make
+this concrete: on the word monoid over {1, 2}, phi(w) = the number
+of occurrences of the factor 12 has defect bounded by 1, and its
+homogenization is non-additive, with phibar((1)) = phibar((2)) = 0
+but phibar((1, 2)) = 1. Nonzero bounded-cohomology class is
+therefore cheap on this language, exactly because the language is
+free.
+
+Two remarks follow, and together they are the entry's real
+difficulty. First, injectivity means "built from (rho, D)"
+constrains the *formula* and not the function class: every function
+on words already factors through the package, so that phrase cannot
+narrow the search. Second, the two supplies of instruments are
+disjoint in precisely the wrong way. Instruments with nonzero class
+are the counting ones, and those read only the letter sequence --
+which the twin flip leaves untouched -- so they are twin-blind.
+Instruments that are twin-odd must depend genuinely on rho, and
+those funnel back through the ax+b structure group, where the only
+character is alpha. The gap between the two is where a surviving
+candidate has to live.
+
+**What a surviving instrument must satisfy.** Three properties, and
+the conjunction is what is scarce -- not any one of them:
+
+1. twin-odd: it must change under rho -> -rho;
+2. bounded defect on the word language;
+3. nonzero class -- no bounded primitive.
+
+Cone-sensitivity alone is cheap and empty. Because rho(w) > 0 on
+every word, s(w) = sgn rho(w) is +1 on the +1 side and -1 on the
+twin, so it separates the twins with defect identically 1 -- which
+is delta of the constant 1, a bounded coboundary of class zero. At
+the other extreme the honest twin-odd package quantity, the fixed
+point rho/D, is exactly power-invariant, so its homogenization
+vanishes identically while its defect grows without bound along the
+standard words. Between a bounded instrument whose class is zero
+and an unbounded one whose homogenization is zero is precisely the
+gap a surviving candidate must occupy.
+
 **Relation to the dead route.** The
 [[g0_cycles/L337_necklace_gcd_package/routes/critical_hecke_mahler_cocycle/_index|critical_hecke_mahler_cocycle]]
 grave killed the CF-lane consumer: coefficient-size rewrites of
@@ -76,14 +193,30 @@ recorded obstruction and reopening condition do not price the
 bounded-cohomology reading of the same package: this entry files
 beside the grave, not as a reopening, and the instrument category
 it names -- quasimorphisms on the word monoid -- is not the
-consumer the grave buried.
+consumer the grave buried. Nothing recorded here supplies (R-a) or
+(R-b), and the settled D-sign result above is not a reopening of
+that route.
 
-**Upgrade condition.** First verify Kesten-Goldie applicability at
-the E[A] = 1 boundary: the precedent literature is published
-theory, but the boundary application is unchecked here and is the
-first thing to pin. Then define the candidate quasimorphism on the
-word monoid from (rho, D), compute its defect against the ladder
-Wronskian, and test sign-sensitivity on the twin cycle words. Kill
-test, recorded in advance: if the defect is a coboundary in the
-bounded cohomology of the shift, this entry dies and its grave
-files beside critical_hecke_mahler_cocycle.
+**Upgrade condition.** The Kesten-Goldie applicability pin and the
+direct Rademacher transfer are both discharged above; the entry no
+longer rests on either, and the question it now carries is:
+
+  Is there a bounded-defect function on the word language that is
+  twin-odd and has nonzero homogenization?
+
+Everything above narrows to that. A survival is an explicit such
+instrument, with its defect bound argued on the full language, an
+exact twin-separating periodic pair, and a nonadditive homogenized
+witness -- all three, since any two of them are individually cheap.
+The natural attack is to break the twin-blind/twin-odd split
+rather than to work either side of it: weight a counting
+quasimorphism by rho-dependent data, so that the class comes from
+the free combinatorics while the twin-oddness comes from the
+package, and then show the defect stays bounded. Kill test,
+recorded in advance: this entry dies when every twin-odd
+bounded-defect instrument on the word language is shown to have
+zero bounded-cohomology class. A candidate whose defect factors
+through alpha decides nothing here (it is class-zero through the
+structure group), one that reads only the letter sequence is
+twin-blind, and a sharpening of the ladder Wronskian coefficient
+changes neither.

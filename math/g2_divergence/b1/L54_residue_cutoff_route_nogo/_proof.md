@@ -124,8 +124,8 @@ Every ingredient above -- class walks, floors, cutoffs, boundary
 placement -- is sign-blind: it holds verbatim for the 3n - 1 mirror.
 That map HAS alien trees (predecessor trees of its nontrivial
 cycles), and they are LARGE: membership proportions among odd
-n <= 10^6 are 162122/500000 = 0.324 (the five-cycle tree of {5, 7})
-and 174392/500000 = 0.349 (the 17-cycle tree) -- order one
+n <= 10^6 are 162122/500000 = 0.324244 (the five-cycle tree of {5, 7})
+and 174392/500000 = 0.348784 (the 17-cycle tree) -- order one
 (evidence reproduces both counts exactly). Consequence: any
 sign-blind certificate that alien-tree membership is pincer-small
 (h-values summing below 1) valid from a threshold x_0 <= 10^6 is

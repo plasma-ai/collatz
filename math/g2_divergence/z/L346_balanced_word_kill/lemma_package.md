@@ -512,8 +512,8 @@ by Lemma P; invert the affine composition n = (y 2^{la+ld} - A_P)/
 3^{o_P}. QED
 
 For the corridor block u = 011 (A = 10, q = 1, pole -10, the L298
-floor-word block; slope 2/3, s_corr = 2 L3 - 3 = 0.16993/3... exactly
-2L3 - 3 = 0.16993): the two floors trade at 3a = 3b - a(2L3 - 3) -
+floor-word block; slope 2/3, s_corr = 2 L3 - 3 ≈ 0.16993/3... exactly
+2L3 - 3 ≈ 0.16993): the two floors trade at 3a = 3b - a(2L3 - 3) -
 O(1), giving the exponent floor over all one-defect splits of length
 k:
 

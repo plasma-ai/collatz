@@ -52,8 +52,8 @@ asserts nothing about symbolic machines in general.
 affine home lead]] asserts the positive half -- the archimedean seat's
 centrality, with the sign living on the boundary as the axis endpoint
 -- with no impossibility citation; this fence is its defensive
-complement. When the compass lead's planned costume table is built,
-this fence enters as a row.
+complement. The compass lead's costume table carries this fence as its
+exclusion row, at this fence's stated scope.
 
 **Upgrade.** Verify the Eskin-Fisher-Whyte statement at citation grade
 (it stands author-recorded) and the DL(2,3) identification for the

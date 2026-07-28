@@ -94,3 +94,32 @@ grave
 [[g2_divergence/b1/L9_bad_set_structure/leads/compact_never_dip_skeleton/_index|compact_never_dip_skeleton]]
 carries it, and its "choice adds no bound that compactness does
 not" is the compact form of this record.
+
+**Textbook confirmation of the three nails.**
+
+1. Jech, *Set Theory: The Third Millennium Edition*, Theorem
+   25.20, states Shoenfield absoluteness for Sigma^1_2 and Pi^1_2
+   relations between the universe and the relevant inner models.
+   Applied inside a set-forcing extension V[G], with V as its inner
+   model, this gives the same truth value for parameter-free
+   sentences at those levels; first-order arithmetic sentences lie
+   below them. Thus V and V[G] agree on the arithmetic existence
+   assertion used here.
+2. Jech, Chapter 13 (especially Theorem 13.3 and the ensuing
+   constructibility argument), proves that L is an inner model of
+   ZFC and has the same natural numbers; see also Kunen, *Set
+   Theory: An Introduction to Independence Proofs*, Chapter VI,
+   Sections 2 and 4. Hence, for an arithmetic sentence phi, every
+   model M of ZF has an internal L^M satisfying ZFC and agreeing
+   with M about phi. By completeness, ZFC proving phi entails ZF
+   proving phi.
+3. Soare, *Turing Computability: Theory and Applications* (2016),
+   the chapters “Turing Reducibility” and “The Arithmetical
+   Hierarchy,” supplies the jump/arithmetical-hierarchy and Limit
+   Lemma identifications. A Pi^0_1 set is decidable in 0'; searching
+   that decision procedure gives the least member when one exists.
+   The resulting least-member procedure is 0'-computable and hence
+   has a Delta^0_2, equivalently limit-computable, approximation.
+   Applied to S_V, the computable predicate is T^k(m) >= m for every
+   k, with L9(d) identifying that set and L29 supplying the per-point
+   divergence reading.

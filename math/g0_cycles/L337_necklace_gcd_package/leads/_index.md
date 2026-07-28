@@ -9,21 +9,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g0_cycles/L337_necklace_gcd_package/leads
 
 [[g0_cycles/L337_necklace_gcd_package/_index|..]]
 
-[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction/]]: Open lead: the stationary real primitive is a Kesten perpetuity
-with E[A] = 1 -- Cauchy-type 1/t tails make logarithmic density
-the natural scale -- and the twin's primitive is -X in law, so
-the Bernoulli-generic layer is odd under the sign flip;
-sign-seeing instruments must be cone-sensitive: quasimorphisms.
-The (rho, D) package and ladder Wronskian are the Collatz analog
-of the Rademacher/Dedekind reciprocity data. Files beside the
-dead Hecke-Mahler route, not a reopening.
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction/]]: Open lead: the fair shortcut recursion is a Kesten perpetuity at
+E[A]=1 with tail exponent 1, and the twin primitive is -X. The direct D-sign
+Rademacher candidate is dead: its defect is delta(sgn D), a bounded
+coboundary. The affine structure group is amenable, while its free word
+semigroup still supports counting quasimorphisms. Open conjunction:
+twin-odd, bounded defect, nonzero class. Tier-0 lead material.
 
 ***
 

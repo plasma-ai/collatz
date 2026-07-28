@@ -1,14 +1,14 @@
 ---
 name: wall/wallb/d4_d5/L303_valuation_windows
 desc: |
-  L303 (valuation-growth windows, bar-fail): reading the window
-  coefficient c_w through v_p(c_w) cannot be a measure-relaxed
-  decrease shape -- the pairing bound caps the validity domain at
-  density 1/2 at EVERY depth, so the exceptional set never
-  approaches density 0; the anchor family fails the hypothesis
-  from an exact depth K_0 (LTE); and entire residue classes inside
-  the p-adically-deep domain climb (c_w = 125 = 5^3). Sigma-blind
-  proven: v_p erases sign(c_w). Proved; map: shortcut T_{q,c}.
+  STALE VERIFICATION — category-3(a) keeps this fragment-survival
+  dependent of refuted L204 stale. The sanctioned note records
+  three enumerated clauses but does not lift the mark; only the
+  verify channel re-proving the dependent whole does.
+  Valuation-growth windows bar-fail: v_p(c_w) cannot be a
+  measure-relaxed decrease shape -- pairing caps validity density
+  at 1/2 at every depth, so the exceptional set never tends to 0.
+  Sigma-blind: v_p erases sign(c_w). Proved; map: shortcut T_{q,c}.
 tags: []
 sources: []
 id: L303
@@ -111,6 +111,7 @@ statement: |
   every putative divergent orbit, with no density claim (gf1's
   bench, L174/L180) -- is untouched.
 status: proved
+standing: stale
 tier: 0
 depends_on:
   - L204
@@ -214,6 +215,62 @@ raised against this row. The open face -- the full union's density, both
 directions -- is held at the
 [[wall/wallb/d4_d5/L303_valuation_windows/doors/full_union_density/_index|full_union_density]]
 door.
+
+**STALE VERIFICATION — sanctioned category-3(a) fragment-survival note.**
+Category 3(a) keeps a fragment-survival dependent stale: survival evidence
+rides the card as this sanctioned note, and only the verify channel
+re-proving the dependent whole lifts the mark. The note records why the L204
+defect does not refute this row; it neither lifts the stale mark nor licenses
+reliance on L303.
+
+The declared premise
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is refuted as stated at
+one locus: clause (i)'s compound K = 1 EVEN3X1 parenthetical prices the member
+set {2z : 3z + 1 = 2^(t+1) w, w odd} at its z-parameter figures (one class mod
+2^(t+2) per depth, union density 2^-(t_min+1)) where the member figures are one
+class mod 2^(t+3) and 2^-(t_min+2). This row reads the three L204 clauses
+enumerated in the stability argument below — (ii), (iii), and (iv) — and none
+is the defective clause (i). Clause (ii)'s qualitative density-zero/AP-tail
+context appears in the statement and is restated in the significance and
+proof prose; the sigma leg proves its own sign-transport identity and does not
+need an L204 sign premise.
+
+Two facts fence the exposure. First, the kill is complete before any L204
+fragment is invoked -- the last-letter pairing gives d(V_theta(m)) <= 1/2,
+hence d(E) >= 1/2, at every depth, from the pair identity c_w(u.1) -
+q c_w(u.0) = c 2^(m-1) alone, and this row proves its own transport identity
+c_w^(q,-1) = -c_w^(q,+1) with v_p(-y) = v_p(y) in its sigma leg. Second, the
+three enumerated clauses are stable under the defect's own correction:
+L204(ii) names no layer density (its hypothesis class is "contains no AP-tail"
+and x -> 2x carries an AP to an AP), (iii) reads only that an AP has positive
+density and never its value, and (iv)'s necessity floor
+2 * 2^-(K+T0(E)) is exactly the two JUMP unions -- a lower bound that further
+families can only raise. The stale mark therefore records the category-3(a)
+dependence even though the sanctioned note isolates surviving fragments; the
+survival finding is not an exemption. This row's verification remains held
+until the verify channel re-proves the dependent whole; only that whole-row
+verification lifts the mark. The row is not to be relied on as support before
+then, and it is not itself refuted.
+Author-recorded, tier 0.
+
+**Recorded defect in the L204 context sentence (independent of the
+premise's refutation).** Three sites -- the statement's clause (ii) closing
+sentence, the significance paragraph, and the corresponding proof paragraph
+-- say the exclusion-ledger robustness "reasserts on the complement" and,
+in the proof, "applies verbatim". L204(ii) is a no-AP-tail theorem: its
+hypothesis is that the exceptional set contains no AP-tail, and this row's
+complement has density at least 1/2 at every depth -- at m = 1 it is
+exactly the odd numbers, an AP-tail. The theorem therefore does not apply
+to that set, and the accurate relation is the reverse one: this candidate
+never reaches the density-0 coordinate where L204(ii)-(iii) speak, so the
+L167 kill of record is never displaced and no exclusion-ledger figure
+enters this row's kill. The sentence is not load-bearing -- the proof
+states "This is the whole kill" before it -- so the row's verdict is
+unchanged and the correction is a strict narrowing of displayed prose. It
+is recorded here rather than applied: the sentence sits in the row's
+statement span, narrowing it is a statement-surface repair, and a citation
+to an id always denotes one fixed statement -- this standing ruling records
+the correction and performs no statement edit.
 
 ## Roadmap
 

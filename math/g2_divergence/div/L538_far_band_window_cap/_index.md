@@ -19,7 +19,7 @@ statement: |
   > r(j)+1; (ii) a corroborating cap <= 2^j/j^4 for every
   j >= 1279; and (iii) an analytic per-level law
   ~2^{0.9502j} beyond the exact-certificate range.
-  This is L416's second financing leg. With Lemma ST's
+  This is L565's second financing leg. With Lemma ST's
   g*(j)+1 ~ 0.664j+1 charge and the displayed comparison
   Theta_eps(j) ~ 0.6637j > r(j)+1 ~ 0.6309j+1 for j >= 40,
   every beyond-Theta_eps non-dipping window routes through this
@@ -56,10 +56,10 @@ j^3 and j^4 and the 0.6637j versus 0.6309j+1 threshold comparison.
 ***
 
 **Significance and consumer.** This is the second financing leg of
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]] and the
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]] and the
 only band left after
 [[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]].
-L416's primary route combines it with Lemma ST's charge, relocated in
+L565's primary route combines it with Lemma ST's charge, relocated in
 [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]];
 its ST-free route uses the \(j^4\)-shaped cap instead.
 
@@ -73,7 +73,7 @@ as a proof of the cap.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
 statement relocates source-registry row L383 (recorded standing, not
-previously refiled in this corpus) via the in-tree door and L416 pages
+previously refiled in this corpus) via the in-tree door and L565 pages
 that quote it; the claim's warrant lives OUTSIDE the tree -- no
 independent adversarial pass has touched it here. The filing relocates
 the statement, never the warrant. The companion source-registry row
@@ -84,12 +84,12 @@ clause of L538.
 **How to verify.** Read clauses (i)--(iii) against the “Recorded
 frontier” paragraph of
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|the source door]]
-and the quantitative details and charge routing against L416.
+and the quantitative details and charge routing against L565.
 `evidence/main.py` proves by exact rational arithmetic and dyadic-block
 inductions that the *bare* analytic exponent lies below
 \(2^j/j^3\) from \(j=994\) and below \(2^j/j^4\) from \(j=1279\).
 It also proves the displayed threshold comparison first holds at
-integer \(j=31\), hence throughout L416's \(j\ge40\) range. It does not
+integer \(j=31\), hence throughout L565's \(j\ge40\) range. It does not
 define \(r(j)\), enumerate windows, certify either exact cap, or control
 the asymptotic multiplier hidden by \(\sim\).
 
@@ -100,7 +100,7 @@ the asymptotic multiplier hidden by \(\sim\).
 - [ ] Recover the exact definition of \(r(j)\) and independently rerun
   the integer certificate on \(994\le j\le100000\).
 - [ ] Prove or certify the analytic up-window tail past \(j=100000\);
-  L416's corresponding gap remains open.
+  L565's corresponding gap remains open.
 
 **Next:**
 

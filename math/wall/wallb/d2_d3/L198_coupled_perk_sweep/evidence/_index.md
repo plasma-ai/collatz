@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:25:34Z
-updated: 2026-07-24T03:25:34Z
+updated: 2026-07-27T14:30:20Z
 ---
 
 # wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence
@@ -24,6 +24,15 @@ exact C1 base at every K in [4, 24], the c = 1 shallow-edge traversal with LTE
 endpoint reads and two exact interior points of the survival cone, the c = 2
 overshoot with no coupled instantiation, the supporting s1 fiber endpoints, and
 the s2a contrast.
+
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
+verification of L198 (charged to refute; verdict
+refutation-failed): three structurally disjoint reproductions of
+the coupled per-K sweep — closed-form by-K enumeration, a
+bit_length-schedule orbit route, first-principles LTE valuations
+to j = 3000 with tight cases, and cone-admissible survival
+domination with explicit n0 to K = 2000 — plus the author-evidence
+rerun from pinned bytes. Exit 0 = all legs green.
 
 ***
 

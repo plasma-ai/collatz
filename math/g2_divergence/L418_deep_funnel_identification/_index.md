@@ -1,14 +1,9 @@
 ---
 name: g2_divergence/L418_deep_funnel_identification
 desc: |
-  L418 (the deep funnel -- one object): the CARRY-DEEP residual
-  (the v3 object), the 3-adic kernel's pointwise gap, and the
-  coset-minimum target are one object, multiply witnessed from
-  three independent directions (depth-mantissa expulsion,
-  arrival-mantissa canonicalization, the single-inequality form),
-  with every Fourier/moment/completion detour priced closed. One
-  coset-minimum increment advances all three programs -- fund the
-  gate once. A target-map identification. Map: T.
+  L418 — REFUTED AS WRITTEN: its “not refiled except L402”
+  registry predicate is false because L543--L545 now stand at tier 0.
+  The mathematical core is not refuted; qualified successor: L567.
 tags: []
 sources: []
 id: L418
@@ -59,18 +54,40 @@ statement: |
   from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
   own claim — neither exists in this corpus.  A target-map identification,
   not progress on the target.
-status: proved
+status: refuted
 tier: 0
 depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-26T12:16:19Z
+updated: 2026-07-27T13:29:45Z
 ---
 
 # g2_divergence/L418_deep_funnel_identification
 
 [[g2_divergence/_index|..]]
+
+[[g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]: Refutation of L418 as written: the proposition's registry
+predicate is false in the live tree; L567 is the qualified successor.
+
+[[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]: The funnel's one owed item as a door: the identity weld.  The F1
+identity in [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+stops at conductor 3^{2k_1}; the funnel weld to L419 remains
+citable only as residual NAMING until a conductor-transport or
+index-3 descent claim is filed.
+
+***
+
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that source-registry rows are “not refiled in this corpus — except L402,” including source ids L399/L400/L404.
+The live counter-rows are source id L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]], source id L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], source id L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]. The bookkeeping predicate, not the
+mathematical core, is what fails. The corrected whole proposition is
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]], author-recorded at tier 0;
+no source-registry grade transfers.
+
+**Artifact record.** The original statement and argument below are retained as
+the artifact of record. Their old standing and roadmap language is historical,
+not a live warrant; the successor carries the qualified proposition and copied
+open work.
 
 [[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]:
 The funnel's one owed item as a door: the identity weld.  The F1
@@ -99,7 +116,7 @@ L418 as the funnel identification of its CARRY program: the DEEP
 residual, the 3-adic kernel gap, and the coset-minimum target
 witnessed as one object from three directions]].
 
-**Standing (a composition, recorded honestly).** Recorded by its author; tier 0.
+**Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
 The identification composes source-registry rows (id L402 filed as
 [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]; ids L399/L400/L404
 at their recorded tier; registry id L403's certified repair is filed as
@@ -146,7 +163,7 @@ and no S-unit-conductor transport, so that weld remains residual
 NAMING. Nothing
 here touches the SAT branch or kill(DIV).
 
-## Roadmap
+## Original roadmap (retained as artifact)
 
 - [ ] The composed rows (registry ids L399, L400, L404) are not
   refiled in this corpus
@@ -171,3 +188,10 @@ here touches the SAT branch or kill(DIV).
    own-conductor F1 identity to L419 by a conductor-transport claim
    or an index-3 descent claim; until one is filed, the funnel weld
    remains residual NAMING.
+
+
+## Roadmap
+
+Closed -- the false registry predicate is refuted above. The corrected
+proposition and live work are carried by
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]].

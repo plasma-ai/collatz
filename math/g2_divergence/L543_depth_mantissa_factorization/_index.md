@@ -82,8 +82,8 @@ the per-block realizer supply ceiling max(1, 2^(j-E-l)).
 ***
 
 **Significance.** This extracts the 2-adic witness used by the DEEP branch of
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]] and witness (i) of
-[[g2_divergence/L418_deep_funnel_identification/_index|L418]].  The exact
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and witness (i) of
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]].  The exact
 factorization says why a high-resolution repeat cannot keep changing its
 depth register: once the requested congruence scale exceeds the shallower
 depth, only equal-depth mantissa agreement remains.  Clause (c) separately
@@ -144,7 +144,7 @@ letter \(3x+1\).  No sign-blind valuation of \(x\) is substituted for either
 datum.
 
 **Standing and provenance.** Recorded by its author; tier 0.  The proposition
-was extracted from source registry row L399 as quoted by L417 and L418; that
+was extracted from source registry row L399 as quoted by L566 and L567; that
 source row's independent standing is not carried into this corpus, so the
 claim's warrant lives OUTSIDE the tree.  The filing relocates the statement,
 never that warrant.  Clauses (a)--(e) are also re-derived above and their
@@ -173,7 +173,7 @@ them.
 a per-demand count ceiling, not a scarcity estimate across different words or
 depths.  It supplies no
 windowed coset-minimum bound and does not advance
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s missing clause.
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing clause.
 No schedule count from the external registry is adopted.
 
 ## Roadmap

@@ -8,20 +8,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g2_divergence/L416_ks_mass_closing_composite/leads
 
 [[g2_divergence/L416_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Open lead: the up-window tail read in the volume
-register -- level-j window classes are Haar tubes of measure
-2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
-per-level window caps 2^(theta j), theta < 1, are exactly
-sub-duplication-rate statements for the inverse branching; the
-published engine of this shape is the Krasikov-Lagarias
-difference-inequality method. Tier-0 lead material, not probed.
+[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Open lead: level-j window classes are Haar tubes of mass 2^(-j), so
+KS mass is dwell-charge times tube volume and a 2^(theta j) cap is a
+sub-duplication statement. Krasikov-Lagarias height counts do not transfer to
+equal-mass tubes without the three-leg bridge below. A bare weighted
+sub-duplication inequality is vacuous; all content lies in a level-uniform
+lower weight on property classes. Tier-0 lead material.
 
 ***
 

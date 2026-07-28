@@ -1,14 +1,10 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction
 desc: |
-  L419 (the coset-minimum reduction, complete and pinned): every
-  residual geometry the source program's verified set names --
-  hover zero-runs, corner one-runs, the kernel's periodic-tail
-  minimal representatives, and their 3n-1 twins -- is exactly and
-  bidirectionally an offset-windowed small-representative event
-  for one recursive family of <2>-cosets at S-unit conductors;
-  the bound itself is the single missing object (the board's
-  center gate). Map: T + 3n-1 twin.
+  L419 — REFUTED AS WRITTEN: its blanket “not refiled” predicate
+  is false for source id L404, now L545 at tier 0. Source ids
+  L385/L406/L408/L409/L410 remain source-only. The mathematical
+  core is not refuted; qualified successor: L568.
 tags: []
 sources: []
 id: L419
@@ -60,16 +56,57 @@ statement: |
   offset-windowed, chain-deduped, per-prime family,
   index-carrying. (MISSING): the bound itself -- no row here or
   in the source registry lower-bounds any windowed coset minimum.
-status: proved
+status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-26T07:41:06Z
+updated: 2026-07-27T13:29:45Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction
 
 [[g2_divergence/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/_refutation|_refutation]]: Refutation of L419 as written: the proposition's registry
+predicate is false in the live tree; L568 is the qualified successor.
+
+[[g2_divergence/L419_coset_minimum_reduction/doors/_index|doors/]]: The reduction's owed items as doors: the windowed
+coset-minimum lower bound (the single missing object -- the
+board's center gate), the windowed-table verification pass
+(cheapest promotion), and the scope-fence overlap.
+
+[[g2_divergence/L419_coset_minimum_reduction/evidence/_index|evidence/]]: Machine evidence for L419's identity clauses: the zero-run
+law, the z_max formula, the run census, twin negation, the
+sign-split criterion, and the sieve property verified over
+randomized conductors and the first ladder rungs. The
+nine-rung minima table and all windowed constants stay at
+recorded standing. Exit 0 = green.
+
+[[g2_divergence/L419_coset_minimum_reduction/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+windowed coset-minimum object -- zone localization of the missing
+repulsion, the ladder step identity, published-engine transfers
+(Stewart two-base, subgroup-interval counts, number-wall
+certificates), and the recorded dead ground. Tier-0 by
+construction; one directory per idea.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
+the windowed coset-minimum lower bound -- the transport/descent
+induction with its anchored floors, and the planted-S-unit
+window-avoidance reduction -- each carrying its posed sub-problem
+and first probe. Tier-0 by construction; one directory per idea.
+
+***
+
+**Current standing.** **REFUTED AS WRITTEN.** The statement says without qualification that every quoted registry row is “not refiled in this corpus”; this includes source id L404.
+The live counter-rows are source id L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]. The bookkeeping predicate, not the
+mathematical core, is what fails. The corrected whole proposition is
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]], author-recorded at tier 0;
+no source-registry grade transfers.
+
+**Artifact record.** The original statement and argument below are retained as
+the artifact of record. Their old standing and roadmap language is historical,
+not a live warrant; the successor carries the qualified proposition and copied
+open work. The predecessor's `routes/**` tree remains byte-for-byte in place as the route artifact; L568 points to its two route pages without asserting a local route folder.
 
 [[g2_divergence/L419_coset_minimum_reduction/doors/_index|doors/]]: The
 reduction's owed items as doors: the windowed coset-minimum lower bound (the
@@ -118,7 +155,7 @@ L419 as the endpoint reduction of its CARRY program: the funnel
 narrowed to a coset-minimum question with its identity clauses
 machine-verified]].
 
-**Standing (a composition, recorded honestly).** Recorded by its
+**Original recorded standing (retained as artifact).** Recorded by its
 author; tier 0. The reduction composes source-registry rows (ids
 L385/L404/L406/L408/L409/L410 at their recorded tier -- none
 refiled in this corpus), so the claim's warrant lives
@@ -152,7 +189,7 @@ exhaustiveness clause is a convergent judgment of the source
 program, quoted as judgment, never as theorem-warrant. Nothing
 here asserts the windowed table's constants.
 
-## Roadmap
+## Original roadmap (retained as artifact)
 
 - [ ]
   [[g2_divergence/L419_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
@@ -180,3 +217,10 @@ here asserts the windowed table's constants.
 3. [[g2_divergence/L419_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
    -- open with the transport-recursion induction (the general transport form,
    not the observed 13-recurrence).
+
+
+## Roadmap
+
+Closed -- the false registry predicate is refuted above. The corrected
+proposition and live work are carried by
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]].

@@ -246,6 +246,30 @@ and this row is the door's proof that the discipline bites in both
 directions at once: the same construction that works at q = 3 dies
 twice at q in {5, 9} and transports untouched to the twin.
 
+**L204 citation boundary.**
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is refuted as
+stated at one locus: clause (i)'s compound K = 1 EVEN3X1 parenthetical
+prices the member set at its z-parameter figures. This row consumes no
+L204 result. Its five L204 references are prose context -- the
+significance comparison, the conventions sentence that fences the read
+as "in prose only", and the roadmap relation -- or they identify this
+row as the construction that supplies clause (iv)'s constructive upper
+endpoint eps_3(K), which is the direction L204's own proof records at
+its constructive half. No L204 figure enters this row's statement,
+proof, or evidence: the killer families named in the bar exhibit are
+L167's, re-derived here at the family level, and the heavy-word cut,
+the class shares and the budgets are derived in-row. Because the
+logical edge runs from this row to L204(iv) and not back,
+`depends_on: []` is exact, and declaring L204 would misdescribe the
+direction of support. The refutation of L204 therefore leaves this
+row's standing untouched. The K = 1 endpoint is unaffected in
+particular: o*_3(1) = 0 makes the single odd-letter word the only
+exceptional class, eps_3(1) = 1/2 follows from the row's own binomial
+budget, and the admitted word (0) satisfies the row's squared
+certificate test as x^2 <= 2 x^2; the K >= 2 scoping on the bar
+exhibit attaches to the jump-word admission item alone.
+Author-recorded, tier 0.
+
 ## Roadmap
 
 - [x] Proved: the per-window certificate family (K = 1..12

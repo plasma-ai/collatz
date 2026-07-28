@@ -7,10 +7,12 @@ Checks every load-bearing numeric of the claim in exact arithmetic
      (2v-1)/3 integral and odd), unit-child classes v == 2, 8 mod 9,
      ord_9(2) = 6 (so a legal unit-child backstep is reachable in
      <= 3 doublings — verified exhaustively on the units mod 9).
-  B. The deep/shallow dichotomy is doubling-invariant (sweep), and
-     the no-3-consecutive-deep lemma's closing comparison is
-     27 < 32 with exact integer bound checks on a sweep of deep
-     triples (undoubled recursion).
+  B. The deep/shallow dichotomy is doubling-invariant (sweep), the
+     b <= 4 residue is exhausted across every constructor steering
+     gap (non-empty: the 1 <-> 2 orbit, below every n0), and the
+     no-3-consecutive-deep comparison 27 < 32 is checked on exact
+     integer sweeps of deep triples, undoubled and with steering
+     doublings interleaved.
   C. The X4 trick: hop(4^l x) = hop(x) with k growing by exactly 2l
      (samples x l in {1, 2, 3}).
   D. The kill exhibits, rebuilt fresh by the deterministic backward
@@ -157,9 +159,9 @@ def sha256_int(x):
 
 def main():
     args = evidence_parser(
-        "L247: s1 at c = 1 is dead — the backward construction supplies "
-        "both-ends-shallow hop chains at every length, and the L246 "
-        "shallow ledger bounds r*delta by osc(gamma) on each."
+        "L247: finite both-ends-shallow hop-chain exhibits and the "
+        "conditional s1 c=1 kill — the L559 shallow ledger bounds "
+        "r*delta by osc(gamma) on every supplied chain."
     ).parse_args()
     ch = Checker()
     quick = args.quick
@@ -205,8 +207,50 @@ def main():
              "invariant (sweep)", ok)
     ch.check("27 < 32 (the no-3-consecutive-deep closing comparison)",
              27 < 32)
+    # The normalized inequality closes every initial bit length b >= 5; the
+    # b <= 4 residue is exhausted here, and it is NOT empty: the degenerate
+    # 1 <-> 2 orbit realizes deep runs of every length, below every n0.
+    def deep_at(v):
+        # mu(v) = v/2^(b-1) <= 3/2 <=> 2v <= 3*2^(b-1); exact, valid at b = 1.
+        return 2 * v <= 3 * (1 << (v.bit_length() - 1))
+
+    def unit_children(v):
+        for a in range(4):
+            w = v << a
+            if w % 9 not in (2, 8):
+                continue
+            u, rem = divmod(2 * w - 1, 3)
+            assert rem == 0 and u & 1 and u % 3
+            yield w, u
+
+    small_prefixes = 0
+    small_triples = []
+    for v0 in range(1, 16):
+        if v0 % 3 == 0 or not deep_at(v0):
+            continue
+        for w0, v1 in unit_children(v0):
+            if w0.bit_length() - v1.bit_length() != 1 or not deep_at(v1):
+                continue
+            for w1, v2 in unit_children(v1):
+                if w1.bit_length() - v2.bit_length() != 1:
+                    continue
+                small_prefixes += 1
+                if not deep_at(v2):
+                    continue
+                for w2, v3 in unit_children(v2):
+                    if w2.bit_length() - v3.bit_length() == 1:
+                        small_triples.append((v0, w0, v1, w1, v2, w2, v3))
+    ch.check(f"no-3-deep b <= 4 residue: {small_prefixes} deep-deep prefixes "
+             f"exhausted; every one of the {len(small_triples)} deep triples "
+             f"passes through v = 1 and stays below n0 = 2^60",
+             small_prefixes > 0
+             and all(1 in (v0, v1, v2, v3)
+                     for v0, _, v1, _, v2, _, v3 in small_triples)
+             and all(max(w0, w1, w2) < 1 << 60
+                     for _, w0, _, w1, _, w2, _ in small_triples))
     ok = True
     hits = 0
+    recursion_hits = 0
     for v in range(32, 300000):
         b = v.bit_length()
         if b < 6 or v % 3 != 2 or not v <= 3 * (1 << (b - 2)):
@@ -222,15 +266,59 @@ def main():
         # (u2 <= 3*2^(b2-2) with b2 = b - 2 here) forces
         # v <= 27*2^(b-6) + 5/4 against v >= 2^(b-1) = 32*2^(b-6)
         assert 9 * u2 == 4 * v - 5
+        recursion_hits += 1
         if u2 <= 3 * (1 << (u2.bit_length() - 2)) and \
                 u2.bit_length() == b - 2:
             ok = ok and 4 * v - 5 <= 27 * (1 << (b - 4)) + 0  # 9*u2 bound
             ok = ok and v <= (27 * (1 << (b - 6)) * 4 + 5) // 4 + 1
             ok = ok and not (v >= (1 << (b - 1)))  # would contradict
             hits += 1
-    ch.check(f"no-3-deep exact recursion 9*u2 = 4v - 5 verified on a "
-             f"sweep; no deep triple co-exists with v >= 2^(b-1) "
-             f"({hits} deep-deep prefixes examined)", ok)
+    ch.check(f"no-3-deep exact recursion 9*u2 = 4v - 5 verified on "
+             f"{recursion_hits} deep-deep prefixes; {hits} deep triples "
+             f"co-exist with v >= 2^(b-1) (expected 0)", ok and hits == 0)
+
+    # The interleaved regime the constructor actually runs in: deep steps
+    # separated by steering doublings, any legal odd backstep, from every
+    # start v0 >= 5. A deep triple would defeat the b >= 5 closure.
+    def odd_backstep(v):
+        if v % 3 != 2:
+            return None
+        u, rem = divmod(2 * v - 1, 3)
+        assert rem == 0 and u & 1
+        return u
+
+    deep_deep = 0
+    third_legal = 0
+    triples = 0
+    for v0 in range(5, 300000):
+        if not deep_at(v0):
+            continue
+        for a0 in (0, 1, 2, 3):
+            w0 = v0 << a0
+            u1 = odd_backstep(w0)
+            if u1 is None or w0.bit_length() - u1.bit_length() != 1:
+                continue
+            if not deep_at(u1):
+                continue
+            for a1 in (0, 1, 2, 3):
+                w1 = u1 << a1
+                u2 = odd_backstep(w1)
+                if u2 is None or w1.bit_length() - u2.bit_length() != 1:
+                    continue
+                deep_deep += 1
+                for a2 in (0, 1, 2, 3):
+                    w2 = u2 << a2
+                    u3 = odd_backstep(w2)
+                    if u3 is None:
+                        continue
+                    third_legal += 1
+                    if w2.bit_length() - u3.bit_length() == 1:
+                        triples += 1
+    ch.check(f"no-3-deep with steering doublings interleaved: {deep_deep} "
+             f"deep-deep configurations, {third_legal} third-step "
+             f"candidates from v0 in [5, 300000), {triples} deep triples "
+             f"(expected 0)",
+             deep_deep > 0 and third_legal > 0 and triples == 0)
 
     # -- C: the X4 trick.
     ok = True

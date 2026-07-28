@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T07:16:47Z
+updated: 2026-07-27T15:17:28Z
 ---
 
 # g2_divergence/div/L533_corset_pivot_partial_floor/evidence
@@ -24,6 +24,8 @@ an exhaustive all-odd-entry dwell census in every B_j through j = 20 with the
 per-block Abel bound, and the complete corset-pivot inequality on four
 convergent reference orbits. It is not an independent verification of the
 analytic claim.
+
+[[g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L533 corset-pivot row.
 
 ***
 

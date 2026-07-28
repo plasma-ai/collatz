@@ -3,7 +3,7 @@ name: g2_divergence/L393_exact_factorization/doors/two_band_residual
 desc: |
   Open door: close the two-band residual (corridor middle band +
   far band at the 2^j/j^{2+eps} count shape) that clause (d)
-  reduces kill(FD) to -- the same bands the KS-mass composite L416
+  reduces kill(FD) to -- the same bands the KS-mass composite L565
   finances for kill(S); one closure pays both. Carries the
   obstruction inventory O0-O4, led by the Proposition-U screening
   law every fake-DIV witness model must pass.
@@ -28,7 +28,7 @@ the 2^j/j^{2+eps} count shape and FLOOR follows through
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) plus
 [[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a).
 These are the same two bands the kill(S) composite
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416]]
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
 finances, so a band closure is bought once and spent twice -- do
 not fund the two cells separately.
 

@@ -33,5 +33,5 @@ Two doors, both cheap relative to the face: the forced-structure
 pass is verification of recorded three-line arguments; the
 survivor gate is statement design over the corrected census. The
 four residual gaps of the CARRY face live on
-[[g2_divergence/L417_carry_four_gap_reduction/doors/_index|L417's
+[[g2_divergence/L566_carry_four_gap_reduction/doors/_index|L566's
 doors]], not here -- this claim only carries the split they ride.

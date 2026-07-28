@@ -1,14 +1,13 @@
 ---
 name: wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go
 desc: |
-  Open lead: the flip n -> -n conjugates the two signs' dynamics at
-  every completion, so their covariance algebras are *-isomorphic
-  and every functorial invariant is sign-blind -- and trivially so:
-  Kirchberg-Phillips collapses both shift algebras to O_2, and
-  proper infiniteness erases exactly the ordered K_0 data in which
-  the sign lives. The sign survives only in the concrete pair
-  (defining representation, positivity projection P_+), re-scoping
-  the nonabelian-home door as representation-relative.
+  Open lead: the flip n -> -n conjugates the two signs' dynamics at every
+  completion, so their covariance algebras are *-isomorphic and every
+  functorial invariant is sign-blind. Whether that blindness is also
+  trivial -- Kirchberg-Phillips collapsing both shift algebras to O_2 --
+  stands author-recorded pending a hypothesis check. The sign survives in
+  the concrete pair (defining representation, positivity projection P_+),
+  re-scoping the nonabelian-home door as representation-relative.
 tags: []
 sources:
   - https://arxiv.org/abs/2411.08084
@@ -54,6 +53,14 @@ a sweep of the whole functorial layer, and it prices the K_*(O_2) = 0
 risk line recorded beside the index-theorem proposal on
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_cycles/_index|L526's
 unexplored-leads door]].
+
+That sweep remains author-recorded pending the corpus-grade check of
+the Kirchberg-Phillips hypotheses named below. It therefore does not
+supersede the sibling Mori lead's present fence: that card explicitly
+declines the sign no-go as a theorem and records only the weaker risk
+that generic Cuntz/K-theoretic invariants forget range position. The
+verification condition on this card is exactly the bridge between
+those two standings.
 
 **Where the sign survives.** In the pair (defining representation,
 positivity projection P_+). Concretely, in the (2,3) Cuntz-Li ring

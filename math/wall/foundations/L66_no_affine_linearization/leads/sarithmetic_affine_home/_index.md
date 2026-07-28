@@ -90,6 +90,56 @@ direction along such a subspace is unproved (L66(3)'s slaved fiber
 is the failure to beat), and no theorem here concludes anything
 pointwise on the positive-integer trace.
 
+**Pairing price, and the regularity class the obligation needs.**
+The height balance of fact 1 is a product-formula pairing, and
+[[wall/foundations/L66_no_affine_linearization/leads/livsic_direction_grave/_index|the
+Livsic direction grave]] prices that shape: any height or
+product-formula pairing evaluates the trivial algebraic class, so it
+reproduces the window that produced it -- the mechanism behind
+[[wall/sign_datum/L154_signed_term_stress_test/_index|L154]]'s
+self-referentially-vacuous verdict. The consequence for this entry's
+upgrade condition is a sharpening, not a new obstruction. In the
+algebraic category phi = id always solves the coboundary equation,
+so the +1-class is zero there and "non-coboundary" can do no
+separating work; the clause is a statement only RELATIVE to a
+regularity class of primitives -- continuous or Holder, bounded,
+positive -- and an instrument that does not name its class has not
+stated the obligation. Stating it needs the comparison, not a single
+group: with H^1_reg = Z^1_reg/delta(C^0_reg) for a regularity class
+reg, what the conjecture asks about is the kernel of the map
+H^1_reg -> H^1_alg -- the classes carrying a primitive that exists
+algebraically but not regularly.
+
+**The axis endpoint has three names and one value.** The grave
+records the Livsic obstruction at a word w as
+phi(x_w) = rho_w/(2^p - 3^k); that is fact 3's axis endpoint
+rho/(2^E - 3^k), which is
+[[wall/wallb/d1/L261_cf_ladder/_index|L261]] Theorem B's periodic
+core. The conventions bridge exactly: a Syracuse letter e_i expands
+to one odd T-step and e_i - 1 even ones, so a k-letter word of
+exponent sum E is a T-parity word of length p = E with k ones, and
+the affine constant is the same integer. So the Holder class of the
+Collatz cocycle IS the cycle-core inventory, and any instrument
+reading this entry's Archimedean coordinate is pinned at periodic
+words to the recorded cycle values -- a calibration the instrument
+must meet before it can claim to separate anything. evidence/main.py's
+H3/H4 legs already exhibit the values (1, -1, -5, -17 at 3n + 1;
+1, 5, 17 at 3n - 1).
+
+**One requirement contains the other.** The grave reopens only with
+a transpose-direction rigidity mechanism -- a theorem concluding
+pointwise statements on the integer trace from global or
+cohomological hypotheses -- and that is exactly the third leg of this
+entry's upgrade condition. It is not the whole of it: this card also
+demands an Aff-equivariant instrument that reads the boundary
+coordinate and separates the twin cycle words, and the grave asks
+neither. So the grave's condition is a strictly necessary component,
+and any instrument built here inherits the grave's reason for
+pessimism about it -- Kalinin's classical direction runs the other
+way, a citation to verify at corpus grade before load-bearing use.
+Discharging the grave's leg would not discharge this card's
+obligation; failing it would sink both.
+
 **Reformulation grade: weaker-but-informative.** Constructing the
 geometry implies nothing about Collatz and refutes nothing in L66;
 the bridge obligation is the whole repair specification. Adjacent

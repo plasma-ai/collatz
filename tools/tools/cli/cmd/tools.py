@@ -8,6 +8,7 @@ from typing import Optional
 import typer
 
 import tools
+import tools.core.display_extinction
 import tools.core.hooks
 import tools.core.ledger
 import tools.core.reflint
@@ -19,6 +20,7 @@ __all__ = [
     'version',
     'ledger',
     'reflint',
+    'display_gate',
     'install_hooks',
 ]
 
@@ -136,6 +138,55 @@ def reflint(app: typer.Typer) -> typer.Typer:
                 typer.echo(issue)
             raise SystemExit(1)
         typer.echo('No reference issues found.')
+
+    return app
+
+
+def display_gate(app: typer.Typer) -> typer.Typer:
+    """Register the ``display-gate`` command."""
+    # repository root option
+    path_help = 'Repository root to audit (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+
+    @command(app, 'display-gate')
+    def _display_gate(
+        path: Optional[str] = path,
+    ) -> None:
+        """Gate rational and registered irrational decimal displays.
+
+        Recursively scans every `.md` and `.py` file under `math/`,
+        reports each parsed rational display with its original source
+        line and exact direction, and verifies the registered repaired
+        and irrational sites. Exit 0 means every display is honest and
+        every required site remains present and visible to the parser.
+        """
+        # resolve the repository root
+        if path:
+            root = pathlib.Path(path).expanduser().resolve()
+        else:
+            root = pathlib.Path.cwd()
+        # run the complete audit
+        report = tools.core.display_extinction.audit_display_extinction(root)
+        for hit in report.hits:
+            typer.echo(
+                f'{hit.direction:10s} {hit.path}:{hit.line}  '
+                f'`{hit.display}`  exact={hit.exact}'
+            )
+        for issue in report.issues:
+            suffix = f'  `{issue.display}`' if issue.display else ''
+            typer.echo(
+                f'{issue.path}:{issue.line}: {issue.message}{suffix}',
+                err=True,
+            )
+        typer.echo(
+            f'files swept: {report.files_swept}; '
+            f'displays parsed: {len(report.hits)}; '
+            f'offending: {len(report.offending)}; '
+            f'other issues: {len(report.issues)}'
+        )
+        if not report.clean:
+            raise SystemExit(1)
+        typer.echo('Display extinction passed.')
 
     return app
 

@@ -4,7 +4,7 @@ desc: |
   L540 (the CARRY window trilemma): registry row L395
   constructively refutes zero-entropy collapse at 1.5056439
   bits/step, prices every union of odd dyadic classes at deficit
-  log2(3)-3/2 = 0.0849625 bits/step, and records that the +1 pole
+  log2(3)-3/2 = 0.0849625... bits/step, and records that the +1 pole
   leaves the trivial cycle in every bounded-depth window. Map: T.
 tags: []
 sources: []
@@ -22,7 +22,7 @@ statement: |
   t(x) at x = -1 in Z_2 leaves the trivial T-cycle {1,2}, whose odd
   point has t(1)=1, inside every W_B.  FENCE: L343(a)'s suffix
   composition does NOT transfer to the CARRY face; this is the
-  non-transfer statement already quoted in L417's SAT clause, not
+  non-transfer statement already quoted in L566's SAT clause, not
   an assumption that L343 fails on its own DIV-face domain.
   [map: T; depth t(x)=v_2(x+1) on odd points; W_B as defined above]
 status: proved
@@ -46,19 +46,19 @@ construction and pin-ceiling theorem remain named registry inputs.
 ***
 
 **Significance.** This files the registry window no-go cited in the SAT branch
-of [[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].  The three
+of [[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  The three
 clauses rule out three tempting window-only closures simultaneously: entropy
 does not collapse, dyadic-class pinning retains a positive crossover deficit,
 and excluding deep residue neighborhoods would also encounter the trivial
 cycle.  The result is a trilemma/no-go, not a CARRY kill.
 
-**Clause-level reconciliation.** L417 quotes all three clauses from registry
+**Clause-level reconciliation.** L566 quotes all three clauses from registry
 row L395 and carries the L343 non-transfer fence in the same sentence.  This
 claim recovers that named registry input.  The nearby constants in L341 are not
 duplicates: L341(v)'s \(1.50658\) is its Chernoff drift entropy, while
 \(1.5056439\) here is L395's CARRY-language entropy.  The exact deficit display
 is repeated deliberately because it is a clause of both the registry input and
-its L417 consumer.
+its L566 consumer.
 
 **Sign-site.** Clause (c) is the sign-site: \(t(x)=v_2(x+1)\) is unbounded on
 the exact ramp \(x=2^k-1\to-1\) in \(\mathbb Z_2\).  Its smallest value occurs
@@ -67,18 +67,18 @@ at the odd point \(1\) of the trivial \(T\)-cycle, so every ceiling window
 carry entropy left after pricing this \(+1\)-fed depth information.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter places this
-trilemma on L417's bounded-depth SAT branch, where it fences window-only
+trilemma on L566's bounded-depth SAT branch, where it fences window-only
 instruments]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The statement is
-relocated from registry row L395 as quoted in L417; that in-tree page itself
+relocated from registry row L395 as quoted in L566; that in-tree page itself
 quotes the source registry at recorded standing.  The constructive entropy
 witness and the pin-ceiling lemma are not present here, so in this tree the
 claim's warrant lives OUTSIDE the tree.  L325 supplies the face/map
 vocabulary; L343, at tier 0, is cited only as the object of the non-transfer
-fence.  No warrant is inferred from the fact that L417 already quotes the row.
+fence.  No warrant is inferred from the fact that L566 already quotes the row.
 
-**How to verify.** Compare the three clauses and fence against L417's SAT
+**How to verify.** Compare the three clauses and fence against L566's SAT
 parenthesis.  Run `python3 evidence/main.py --quick` for exact certificates
 \[
   9>8,\qquad

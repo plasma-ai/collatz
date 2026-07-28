@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:39:02Z
-updated: 2026-07-24T11:39:02Z
+updated: 2026-07-27T15:38:40Z
 ---
 
 # g2_divergence/div/L343_dwell_cap_theorem/evidence
@@ -27,6 +27,8 @@ linearization, the cycle inventory), exact partial-sum-plus-tail certificates
 for K1 < 15 and K2 < 9 with the closed-form rationals bracketed, Terras
 completeness at N = 1..12, the negation conjugacy with transition-level
 isomorphism and equal path counts, and reference-orbit run caps.
+
+[[g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|verify/]]: Independent second-route attack on the whole L343 dwell-cap row.
 
 ***
 

@@ -10,21 +10,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-26T22:24:07Z
+updated: 2026-07-27T22:10:06Z
 ---
 
 # wall/wallb/d4_d5
 
 [[wall/wallb/_index|..]]
 
-[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204_exclusion_ledger/]]: L204
-(exclusion ledger + density-0 robustness): exact union-over-depth densities of
-the four killer families of L167 at every template (K, m), K in 1..12, m in {0,
-2, 4} -- disjoint, total 2^-(K+m+6)(2 + 2^(1-K)) -- and the theorem that any
-exceptional set escaping the kill's four-inequality system must contain an
-AP-tail, so the L167 kill holds verbatim off every set of density 0, in natural,
-logarithmic, and Banach density alike. Proved; map: shortcut T_{q,c}, committed
-instance q = 3, c = +1.
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204_exclusion_ledger/]]: REFUTED AS STATED — clause (i)'s compound EVEN3X1 parenthetical
+prices the member set {2z : ...} at the z-parameter figures (one
+class mod 2^(t+2), union density 2^-(t_min+1)); the member figures
+are one class mod 2^(t+3) and 2^-(t_min+2). L204 (exclusion
+ledger and density-0 robustness): exact union densities of L167's
+four killer families at every template (K, m), the AP-tail escape
+theorem, and the three-notion density-0 corollary. Map: shortcut
+T_{q,c}, committed instance q = 3, c = +1.
 
 [[wall/wallb/d4_d5/L205_terras_instrument/_index|L205_terras_instrument/]]: L205
 (Terras certificate family): the door-4 measure instrument -- per-window-K
@@ -155,14 +155,31 @@ leg inverts the drift fuel at q = 5. Source fence on-row: the
 classification binds to the reconstruction, not the paper.
 Map: Syracuse aggregation of shortcut T_{q,c}.
 
-[[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: L303
-(valuation-growth windows, bar-fail): reading the window coefficient c_w through
-v_p(c_w) cannot be a measure-relaxed decrease shape -- the pairing bound caps
-the validity domain at density 1/2 at EVERY depth, so the exceptional set never
-approaches density 0; the anchor family fails the hypothesis from an exact depth
-K_0 (LTE); and entire residue classes inside the p-adically-deep domain climb
-(c_w = 125 = 5^3). Sigma-blind proven: v_p erases sign(c_w). Proved; map:
-shortcut T_{q,c}.
+[[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: STALE VERIFICATION — category-3(a) keeps this fragment-survival
+dependent of refuted L204 stale. The sanctioned note records
+three enumerated clauses but does not lift the mark; only the
+verify channel re-proving the dependent whole does.
+Valuation-growth windows bar-fail: v_p(c_w) cannot be a
+measure-relaxed decrease shape -- pairing caps validity density
+at 1/2 at every depth, so the exceptional set never tends to 0.
+Sigma-blind: v_p erases sign(c_w). Proved; map: shortcut T_{q,c}.
+
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560_affine_collapse_repair/]]: REFUTED AS STATED — statement (iv)'s sub-clause "the word<->class
+bijection is identical" is false: the six maps are pairwise
+distinct and the all-ones anchors differ already mod 4; every
+other clause survived verification. Successor to refuted L249;
+the one-clause narrowing is refiled as L571. L560: labels are
+word-affine, cannot eat, carry no sign; word-side eating priced
+by a self-contained AP sub-ledger. Map: shortcut T_{q,c}.
+
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571_affine_collapse_repair/]]: Successor to refuted-as-stated L560 (one clause narrowed: the six
+word<->class maps are per-family bijections, NOT one identical
+map); the consumed exclusion rows are proved here, never
+imported. Orbit labels n_i mod M are word-affine in the initial
+label; the label cannot eat and carries no sign;
+word-side eating is priced by a self-contained AP sub-ledger with
+the corrected K = 1 compound member price. s4/s4b dead at q = 3
+and twin off upper-density-0 sets. Map: shortcut T_{q,c}.
 
 ***
 

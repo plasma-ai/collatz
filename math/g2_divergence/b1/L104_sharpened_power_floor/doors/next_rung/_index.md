@@ -4,7 +4,7 @@ desc: |
   Dormant door: a further exponent lift through the same bridge.
   Within the k = 2 class-system architecture that certified 27/64,
   measured (float-grade) frontiers leave only ~0.013-0.015 of
-  exponent -- a rung like 55/128 = 0.4297 is plausibly certifiable
+  exponent -- a rung like 55/128 = 0.4296875 is plausibly certifiable
   at deeper truncation of the same system; a MATERIAL lift needs a
   k = 3 architecture.
 tags: []
@@ -37,7 +37,7 @@ k = 2 class-system method that certified 27/64 = 0.421875 was
 measured near its ceiling -- truncation frontiers ~0.4261 (J = 2)
 and ~0.4350 (J = 3), untruncated k = 2 ceiling ~0.4366. So within
 k = 2 only ~0.013-0.015 of exponent remains; a rung like
-55/128 = 0.4297 is plausibly certifiable at deeper truncation of the
+55/128 = 0.4296875 is plausibly certifiable at deeper truncation of the
 SAME six-class system, while any MATERIAL lift (e.g. toward the
 ~0.4394 calibration measured for windowed level-3 engines) needs a
 k = 3 architecture -- a finer class system, not more of the same

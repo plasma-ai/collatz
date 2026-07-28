@@ -99,16 +99,29 @@ claim is filed so those consumers cite a claim of this corpus rather than an
 unfiled registry id.
 
 **Proof shape (census core).** (i) A down-window's product form is
-x_return = (3^g x_exit + carry)/2^E with x_return >= 2^j and
-x_exit < 2^{j+1} (exit's Syracuse image is below 2^j, so
-x_exit's own value is in B_j but its image starts the excursion);
-return to B_j from below forces 3^g/2^E to exceed 1/2 up to the
-carry, giving 2^{E+1} > 3^g exactly as in the source derivation.
-(ii) The valuation word of g Syracuse steps is determined by the
-starting point mod 2^E (each v_i reads finitely many dyadic digits),
-so equal words force congruence mod 2^E; an arithmetic progression
-of modulus 2^E meets B_j (length 2^j) in at most 2^{j-E} + 1 points
-(one point when E >= j). (iii) is (ii) summed over the C(E-1,g-1)
+x_return = (3^g x_exit + carry)/2^E with the carry positive: it is
+the affine accumulator sum_{i<g} 3^{g-1-i} 2^{v_1+...+v_i}, so
+x_return 2^E = 3^g x_exit + carry exactly.  The pin rides the pair
+x_exit >= 2^j and x_return < 2^{j+1}.  The second half is a no-skip
+lemma: from any odd u < 2^j the next odd point is at most
+(3u+1)/2 < 2^{j+1}, so the first point at or above 2^j lies in B_j.
+Then 2^{j+1} > x_return > 3^g x_exit/2^E >= 3^g 2^j/2^E, i.e.
+2^{E+1} > 3^g, strict because the carry is positive.  The
+complementary pair -- x_return >= 2^j read against
+x_exit < 2^{j+1} -- yields instead the lower estimate
+3^g > 2^{E-1} - carry/x_exit: a true fact about returned windows,
+but not this pin, and not the derivation of it.
+(ii) The exact valuation word (v_1,...,v_g) pins its exit to a
+single residue class mod 2^{E+1}: v_2(3x+1) = v_1 holds exactly on
+one class mod 2^{v_1+1}, and each further exact letter refines the
+class by 2^{v_i}.  Equal words therefore force congruence mod
+2^{E+1}, hence a fortiori mod 2^E as the clause states -- the
+implication runs from the pinned class to the congruence, not from
+"determined by the starting point mod 2^E".  An arithmetic
+progression of modulus 2^E meets B_j (length 2^j) in at most
+2^{j-E} + 1 points (one point when E >= j), so the clause's cap
+holds with at least a factor of two of slack, the true class
+modulus being 2^{E+1}. (iii) is (ii) summed over the C(E-1,g-1)
 compositions of E into g positive parts. (iv) The pin gives
 E > g log2 3 - 1, i.e. E >= floor(g log2 3); cheapness D < 2 gives
 E < g log2 3 + 2, i.e. E <= floor(g log2 3) + 2. The evidence leg
@@ -126,12 +139,11 @@ the statement rather than appended, per this corpus's
 timeless-prose law. The divergence-forcing reading of (viii) rests on
 [[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]] and
 [[g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], claims of
-this corpus at tier 0; its finite-hover-mass antecedent is unconditionally
+this corpus at tier 1; its finite-hover-mass antecedent is unconditionally
 satisfied on distinct-values orbits by
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). What the
-tree cannot warrant is unchanged: L533/L534 stand at tier 0 (provisional
-standing propagates), and this claim's own analytic clauses (v)-(vii) remain
-at source-recorded standing.
+tree cannot warrant has narrowed to this claim's own analytic clauses
+(v)-(vii), which remain at source-recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
 orbit-free census at j = 10 and 12 (`--full` adds j = 14): for
@@ -153,19 +165,57 @@ of record, which carries two independent fresh-context adversarial
 verifications THERE -- standing this tree records but cannot
 warrant. Recorded by the filing author (tier 0); the reading of
 (viii) is expressed through the in-tree claims L533/L534 and
-carries no warrant beyond their tier-0 standing and this claim's
+carries no warrant beyond their in-tree standing and this claim's
 own source-recorded clauses (v)-(vii).
+
+**Independent grading record (report pass; promotion blocked).**
+The commissioning manager (label `presail.collatz.filings`) graded
+the contract-complete report of the isolated fresh-context verifier
+(label `verify_l341`) against the whole displayed row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The census core came
+through a structurally disjoint recount: a backward 3-adic preimage
+census reproduced the forward census exactly on j in [8, 14] over
+2,261 windows, matching the recorded counts 103, 251 and 1,088 at
+j = 10, 12, 14.  The report verdict is **refutation-failed** -- no
+displayed sentence was falsified -- and the commissioner grades the
+report **pass**.  The adopted independent harness is preserved at
+[[g2_divergence/div/L341_spray_window_census/evidence/verify/_index|evidence/verify]].
+The row nevertheless stays at tier 0, on three independent grounds.
+First, at the pin the page's derivation of clause (i) cited the
+bounding pair that yields the opposite estimate and then asserted
+the pin's inequality -- an earliest proof gap -- and a second
+inverted justification stood behind clause (ii), whose statement is
+true and strictly slack (same-word exits are congruent mod 2^{E+1}).
+Both displayed derivations are repaired on this page rather than
+carried, each repair being exactly the verifier-certified argument;
+the page as repaired has not itself been through a fresh whole-row
+pass.  Second, clauses (v)--(viii) are recorded at source
+standing and are not re-derived in-tree, so no in-tree pass can
+warrant them; the verifier audited them at that standing and flagged
+that clause (v)'s first-term coefficient 0.07839 exceeds the
+certified drift bracket [0.07838, 0.07839), which the row's own
+`>= 0.07838` assertion survives.  Third, clause (viii)'s reading
+consumes L533/L534, promoted ahead of this record in the same
+filing but tier 0 when this verdict filed.  The first two grounds
+outlive any dependency motion: a fresh pass over the repaired
+census core, and either re-deriving (v)--(viii) in-tree or
+splitting them off, are what a promotion of this row needs.
 
 ## Roadmap
 
-- [ ] Tier 0 only: the source's two adversarial verifications are
-  recorded but cannot be warranted by this tree -- an in-tree
-  independent verification is open.
-- [ ] Clauses (v)-(viii) are not re-derived in-tree; an independent
-  in-tree audit of the analytic clauses is open.
-- [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534
-  (tier 0), and the finite-hover-mass antecedent is discharged by
-  L343(a)-(b); what remains open above is standing, not location.
+- [x] The in-tree independent fresh-context verification ran on the
+  whole row and the row survived it; the grading record above holds
+  the disposition.
+- [ ] Tier 0 still: the census-core derivations of clauses (i) and
+  (ii) were repaired on this page at the grade (the inverted
+  originals are not carried), so the page as displayed awaits a
+  fresh whole-row pass, and clauses (v)-(viii) remain recorded at
+  source standing rather than re-derived in-tree.  Both are
+  prerequisites for a promotion.
+- [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
+  both at tier 1, and the finite-hover-mass antecedent is discharged
+  by L343(a)-(b), also tier 1; what remains open above is this
+  page's own argument, not location or dependency standing.
 
 **Next:**
 1. Charge the in-tree independent verification: the census core is consumed by

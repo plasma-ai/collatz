@@ -31,7 +31,7 @@ that are each individually removable:
 1. **Window truncation (J).** Lemma G keeps only J = 2 ray blocks
    (six branch nodes, four fertile terms per class). The feasibility
    frontier of the truncated system at J = 2 is ~0.4261 — the
-   evidence certifies that 273/640 = 0.4266 is already infeasible for
+   evidence certifies that 273/640 = 0.4265625 is already infeasible for
    the filed class vector while 27/64 passes with ~1e-2 margins.
    Extending the tables to J = 3 (nine branch nodes, six terms) lifts
    the frontier to ~0.4350. The cost is only larger tables and a

@@ -56,6 +56,17 @@ concrete representation plus a projection outside the C*-diagonal;
 proving the bimodule sees that non-canonical datum is the entire
 content.
 
+The same concrete object -- V_+-, the flip W, and P_+ outside the
+C*-diagonal -- is the mechanism paragraph of the sibling
+[[wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go/_index|covariance-flip
+lead]], which reads it in the opposite direction: there it shows the
+functorial layer cannot see the sign at all. Stated against that
+card, the question here is whether the a-adic bimodule can transport
+the pair (representation, P_+) that no functorial invariant
+distinguishes -- so a positive answer must come from the bimodule's
+concrete action on the diagonal, never from a functorial property it
+enjoys.
+
 **The priced import shelf,** honest grades attached -- pointers to
 check, never facts, until re-derived or re-verified:
 

@@ -186,6 +186,27 @@ remain separately supported. The statement remains author-recorded at status
 not be cited until it is independently re-verified or its dependency chain
 is re-established.  Stale does not assert that the proposition is false.
 
+The repair's shape is fixed by reconciliation audit; the repoint is not
+landed. What the residue closure and the M4 interface consume is the
+finite-depth affine-collapse package: the depth-`i` affine identity with
+its sign-linear window constant `C_i` (linear in `c`, hence negating
+under the twin) and the label transport that carries residue alphabets
+across it. The `depends_on` entry
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is decorative — no
+proof site on this row consumes its false compound-member price, so this
+row does not inherit that defect. The successor filing that carries the
+package, [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]], is
+refuted as stated on its clause (iv) bijection-identity sub-clause, not
+on the finite-depth clause this row needs — and a refuted row cannot
+supply a repoint. The corrected successor,
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], carries the
+package with that one clause narrowed and stands author-recorded at
+tier 0, unverified; the repoint is deliberately not applied to this row
+until L571 has survived independent whole-statement verification, and a
+fresh whole-row verification of this row must then be graded before
+`standing: stale` lifts. Terminally recorded for this campaign: the
+cards and ledger state the truth, and the remaining chain is named.
+
 **Source-fence pricing.** An abstract-level literature check corroborated
 the reconstruction against the paper's stated theorem and mechanism; the
 source fence survives that corroboration because a line-by-line audit
@@ -194,8 +215,13 @@ remains un-claimed.
 ## Roadmap
 
 - [ ] Re-establish the invalidated dependency chain before any new
-  citation or verification claim.
-
+  citation or verification claim. The reconciled supply is the
+  finite-depth affine-collapse package; its first successor filing
+  (L560) is refuted as stated, and the corrected successor
+  [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] is
+  filed at tier 0. Remaining: L571 survives independent whole-statement
+  verification, the repoint is applied, and a fresh whole-row
+  verification is graded — only then does `standing: stale` lift.
 - [x] Proved: the reconstruction M1-M5 with its exact facts (the
   one-odd-class identity, the level-18 census with all six tables
   identical, E[a] = 2, the conjugation identity) and the two-leg

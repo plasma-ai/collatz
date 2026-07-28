@@ -91,10 +91,10 @@ rests on:
 
 Indeed f(s) <= f(L3-1) since beta = (1+s)(1-gamma) <= L3(1-gamma) =
 L3 - 1; and L3^2 - L3 < 1 iff L3 < phi = (1+sqrt5)/2. Numerically
-phi - L3 = 0.03307. So mu := 1 - f(L3-1) = 1 + L3 - L3^2 = 0.0728564
+phi - L3 = 0.03307.... So mu := 1 - f(L3-1) = 1 + L3 - L3^2 ≈ 0.0728564
 is a uniform positive margin on the ENTIRE admissible drift range.
 (Machine CH0; root of f = 1 is s* = 0.62509, safely above the cap
-L3 - 1 = 0.58496.)
+L3 - 1 = 0.58496....)
 
 *Proof of Theorem J6.* Suppose such an orbit (x_n) exists; let K, beta
 be as in Lemma M and set K_2 := s*(K + L3 + 2) + K + 2. Since alpha is
@@ -204,7 +204,7 @@ Reading of the constants (the "why now" of the closure):
   stratum closes exactly when f(s) < 1 on the admissible range, i.e.
   (L3-1)L3 < 1, i.e. **L3 < phi**: the balanced stratum of 3n+1 dies
   because log2(3) is less than the golden ratio, with 3.3% to spare.
-  The same chain on 5n+1 (L5 = log2 5 = 2.3219 > phi) closes only
+  The same chain on 5n+1 (L5 = log2 5 = 2.3219... > phi) closes only
   s < 0.5338 of the admissible (0, 1.3219): a genuine 5n+1 residue
   remains, as it must — the mechanism is arithmetic, not formal.
 - The package's J5 fired one event from the worst-case tower position

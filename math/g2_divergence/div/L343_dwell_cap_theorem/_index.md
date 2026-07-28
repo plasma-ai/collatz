@@ -40,8 +40,8 @@ statement: |
   D_j = O(j); the per-block hover-dwell ledger obeys
   sum_{hover runs in B_j} dwell <= L*(j)^2; L335's (f) hover-kill
   criterion FIRES with D_j = 2 L*(j) - 1:
-  K1 = sum_{j>=2} L*(j)(2 L*(j) - 1) 2^{-j} = 1385/98 = 14.1327
-  (rounded) < 15, and the direct hover mass
+  K1 = sum_{j>=2} L*(j)(2 L*(j) - 1) 2^{-j} = 1385/98 ≈ 14.1327
+  < 15, and the direct hover mass
   K2 = sum_{j>=2} L*(j)^2 2^{-j} = 787/98 = 8.0306 (truncated) < 9
   (the exact rational values by L*'s period-3 pattern, _proof.md; the
   caps independently certified by exact partial sums plus a
@@ -66,14 +66,14 @@ statement: |
   ({5, 7} in B_2). No spectral certificate of this machine class can
   bound dwell.
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L325
   - L329
   - L330
   - L335
 created: 2026-07-24T11:39:02Z
-updated: 2026-07-24T11:39:47Z
+updated: 2026-07-27T14:18:17Z
 ---
 
 # g2_divergence/div/L343_dwell_cap_theorem
@@ -96,6 +96,9 @@ partial-sum-plus-tail certificates for K1 < 15 and K2 < 9 with the closed-form
 rationals bracketed, Terras completeness, the carry negation-conjugacy with
 transition-level isomorphism and equal path counts, and reference-orbit run
 caps. Exit 0 = green.
+
+[[g2_divergence/div/L343_dwell_cap_theorem/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the dwell-cap
+theorem. One directory per idea; tier-0 by construction.
 
 ***
 
@@ -142,9 +145,10 @@ L343 as the claim that closed the hover channel of its DIV face: the
 linear dwell cap by suffix composition, reducing the floor program to
 the single spray question]].
 
-**Current standing.** Recorded by its author in this corpus;
-tier 0 until an independent fresh-context adversarial verification
-re-earns the scrutiny grade. The statement's
+**Current standing.** Tier 1: an independent fresh-context
+adversarial verification ran on the whole displayed row and the row
+survived it, graded by the commissioning manager (the record
+below). The statement's
 (b)/(c) scope is exactly distinct-values orbits (every divergent
 orbit has pairwise distinct values, so the corollaries cover all
 divergent orbits); nothing here decides G0-shaped questions -- the
@@ -183,16 +187,47 @@ path-count/spectral certificates; it does not kill width-growing
 exact machines, and it says nothing about residue-vs-arc sharpening
 routes.
 
+**Tier 1.**  The commissioning manager (label
+`presail.collatz.filings`) graded the contract-complete report of the
+isolated fresh-context verifier (label `verify_l343`) against the
+whole displayed row -- the self-contained counting-law re-proof,
+clauses (a)--(d), every constant, fence, consequence sentence, and
+the reproducibility note -- frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier's
+strongest attack went at the definition everything composes
+through, reading "before first leaving it" over the full T-orbit
+rather than over its odd points: on that reading dwell_j would
+collapse and the suffix composition would break at the first
+valuation-2 run.  The attack failed because four independent
+surfaces fix the odd-point reading, L329's run definition among
+them, and every derivation goes through once it is anchored.  Its
+census leg then swept 524,286 odd points per map over blocks
+j = 2..19 with no finite dwell above 2 L*(j) - 1, and re-derived
+1385/98 and 787/98 exactly by a period-3 residue split sharing no
+code with this card's evidence.  The verdict is
+**refutation-failed**; the dependency audit passes, the consumed
+rows L325(a), L330(a) and L335(f) all standing at tier 1 with L329
+supplying definitions only; and the commissioner grades the report
+**pass**.  The whole row therefore holds at tier 1.  The adopted
+independent harness is preserved at
+[[g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|evidence/verify]].
+Two proof-page overstatements the verifier isolated are repaired in
+[[g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
+than carried: the infinite-branch equivalence is stated in the
+direction the argument proves, and letter-word realization carries
+its valuation-sum side condition.  Neither touches a displayed
+clause.
+
 ## Roadmap
 
-- [ ] Tier 0: the independent fresh-context adversarial
-  verification that re-earns the scrutiny grade has not run.
+- [x] Tier 1: the independent fresh-context adversarial
+  verification ran on the whole row, which survived it.
 
 **Next:**
 
-1. Adversarial verification -- the claim is consumed in-tree
-   (L393, L413, L416, L417 cite it), so the tier law calls for the
-   pass.
+1. The in-tree consumers -- L393, L413, L565, L566 cite this row --
+   each still carry their own verification burden; this row's tier 1
+   clears their dependency audits of it, nothing more.
 2. Attack the spray residual where it lives: the
    [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    door on L325, consuming clause (c)'s reduction -- without assuming a

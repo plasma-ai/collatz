@@ -109,3 +109,12 @@ defect-timing statement not contained in L363's rotation budget.
 Test any proposed transfer on the ten exact rungs and on the two
 recorded failed mutations before building on it; sharpening the
 coefficient estimate is not a reopening.
+
+The separate bounded-cohomology consumer of the same (rho, D)
+package has its direct Rademacher transfer settled at
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction]]:
+the prescribed D-sign defect there is the bounded coboundary
+delta(sgn D) and is twin-blind, while that entry's sharpened
+question stays open. This does not reopen the present route: it
+supplies neither rung availability nor intercept timing, and it
+leaves this route's obstruction and reopening condition unchanged.

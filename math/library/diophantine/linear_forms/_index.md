@@ -258,7 +258,7 @@ are prospective:
 break-ledger door's extreme m = 1 corner IS the Catalan equation,
 where the door expects no elementary closure -- exactly this paper's
 subject]], and
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419's S-unit
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568's S-unit
 conductor ladder D = |2^A - 3^K|, whose rung sizes are the Pillai
 gaps this paper bounds]].
 

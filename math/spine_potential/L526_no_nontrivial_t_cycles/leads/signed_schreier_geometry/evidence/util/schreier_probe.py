@@ -11,7 +11,9 @@ Checks:
     maps to one undirected T-component, every T-edge lifts to a GT word, and
     each s-fiber is one a-edge;
   * the negative GT control: exact negative T-cycles and a bounded
-    multi-source BFS from -1,...,-200.
+    multi-source BFS from -1,...,-200, combined into an exact orbit
+    count on that window (witnessed BFS merging bounds it from above,
+    distinct forward cycles from below).
 
 The BFS output is evidence only within the stated radius.  It is not treated
 as a proof that two infinite orbits are different.  The global residue
@@ -400,10 +402,37 @@ def negative_control() -> dict:
     assert len(set(anchors.values())) == 4
     assert {cycle_label(smap(n)) for n in anchors.values()} == {0, -1, -5, -17}
 
+    # Exact count on the window: a DSU union is recorded only on a
+    # witnessed meeting of balls, so each seed class lies inside one
+    # GT orbit and the classes bound the number of orbits meeting
+    # {-200,...,-1} from above; the cycle label is constant on each
+    # class and takes four distinct values, bounding it from below.
+    # The bounds meet, so the count is exactly four and the classes
+    # are the orbits restricted to the window.
+    bfs = negative_multisource()
+    assert not bfs["capped"]
+    class_labels = []
+    for comp in bfs["seed_components"]:
+        labels = {cycle_label(smap(n)) for n in comp}
+        assert len(labels) == 1, (comp[0], comp[-1], labels)
+        class_labels.append(labels.pop())
+    assert sorted(class_labels) == [-17, -5, -1, 0], class_labels
+    exact_count = len(bfs["seed_components"])
+    assert exact_count == len(set(class_labels)) == 4
+    assert [-2, -1] in bfs["seed_components"]
+
     return {
         "exact_T_cycles": {k: list(v) for k, v in cycles.items()},
         "GT_anchor_preimages_r(cycle_point)": anchors,
         "component_label_invariance_checks": labels_checked,
+        "negative_window_orbit_count": {
+            "window": [-200, -1],
+            "bfs_class_count_upper_bound": len(bfs["seed_components"]),
+            "distinct_cycle_label_lower_bound": len(set(class_labels)),
+            "exact_count": exact_count,
+            "class_sizes": [len(c) for c in bfs["seed_components"]],
+            "class_labels": class_labels,
+        },
         "logical_reading": (
             "The six global residue identities, the ba lift on 0 mod 6, "
             "and the a-edge description of every s-fiber prove that s "
@@ -412,9 +441,13 @@ def negative_control() -> dict:
             "negative cycles, together with the zero fixed point whose "
             "r-preimage is negative, therefore give at least four distinct "
             "GT orbits on negative integers; this conclusion is not inferred "
-            "from truncated BFS nonintersection."
+            "from truncated BFS nonintersection.  Combining the directions "
+            "-- witnessed BFS merging bounds the count from above, distinct "
+            "forward cycles bound it from below -- exactly four GT orbits "
+            "meet {-200,...,-1}, and the two-element class is the fiber "
+            "{-2,-1} over the fixed point 0."
         ),
-        "bfs": negative_multisource(),
+        "bfs": bfs,
     }
 
 
@@ -438,6 +471,9 @@ def main() -> None:
     print("candidate theorem: s bijects GT orbits on Z with undirected "
           "T-components (fiber a-edge + f/ba edge lifts)")
     neg = out["negative_control"]["bfs"]
+    print("negative window orbit count:", json.dumps(
+        out["negative_control"]["negative_window_orbit_count"],
+        sort_keys=True))
     print("negative BFS:", json.dumps({
         k: neg[k] for k in (
             "radius", "visited_vertices", "capped",

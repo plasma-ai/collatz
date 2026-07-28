@@ -1,0 +1,253 @@
+{
+  "conclusion": "The prime-field theorem reaches only D=5 and D=13 in the listed rungs, and <2> has index 1 at both. The first order-rich/index-4 rungs, D=7153 and D=5077565, are composite. Every listed later prose rung is composite as well. Thus no listed nontrivial L419 coset is in the theorem's prime-modulus domain; a residue-ring transfer or new prime-rung supply is a separate obligation. Even after such a transfer, a cardinality bound leaves the positions of the exceptional dlogs uncontrolled in anchored windows. The census adds: compositeness by any fixed small prime is one linear congruence on (A,K) via (LOC); the computable prime ladder rungs (D=5,13,139) all have index 1, but off the ladder 'prime => index 1' fails outright, so the prime horn is data-starved, not refuted.",
+  "counts": {
+    "all_listed_nontrivial_prime_coset_rungs": 0,
+    "all_listed_prime": 2,
+    "source_code_rungs": 4,
+    "source_composite": 2,
+    "source_prime": 2
+  },
+  "ladder_census": {
+    "ladder_rungs_matching_live_evidence": "4/4",
+    "prime_ladder_rungs_with_computed_index": [
+      [
+        5,
+        3,
+        5,
+        1
+      ],
+      [
+        8,
+        5,
+        13,
+        1
+      ],
+      [
+        11,
+        7,
+        139,
+        1
+      ]
+    ],
+    "prime_ladder_rungs_with_index_above_1": [],
+    "rungs_with_no_prime_factor_below_cap": [
+      [
+        46,
+        29
+      ]
+    ]
+  },
+  "loc_census": {
+    "comparisons": 101244,
+    "mismatches": 0,
+    "points_per_prime": 2301,
+    "primes_tested": 44
+  },
+  "off_ladder_census": {
+    "prime_conductors_below_2_26": 95,
+    "with_index_above_1": 55
+  },
+  "parsed_source_rungs": [
+    [
+      5,
+      3,
+      1
+    ],
+    [
+      8,
+      5,
+      5
+    ],
+    [
+      19,
+      12,
+      13
+    ],
+    [
+      27,
+      17,
+      7153
+    ]
+  ],
+  "prose_extension_pairs": [
+    [
+      46,
+      29
+    ],
+    [
+      65,
+      41
+    ],
+    [
+      84,
+      53
+    ],
+    [
+      149,
+      94
+    ]
+  ],
+  "published_statement": {
+    "domain": "prime p; multiplicative subgroup G of F_p^*; arithmetic progression I in F_p",
+    "numeric_warning": "o(1), p^(o(1)), and the large-p threshold are not explicit",
+    "shape": "|G\u2229I|=(1+o(1))|G||I|/p+R; |R|<(sqrt(|I|)+sqrt(|G|)+sqrt(|I|)|G|^(3/8)p^(-1/8))p^(o(1))"
+  },
+  "rows": [
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "arithmetic_support": "exact; factorization certified by exhaustive trial division",
+      "exact_count_when_prime_index_one": 1,
+      "factorization": "5",
+      "garaev_displayed_shape_at_H_floor_D_over_W": {
+        "H": 1,
+        "error_core_without_p_o1": 4.375312043867,
+        "main_term_without_1_plus_o1": 0.8,
+        "sum_core_not_a_certified_bound": 5.175312043867
+      },
+      "garaev_prime_theorem_applicable_by_modulus_type": true,
+      "index_phi_over_order": 1,
+      "is_prime": true,
+      "ord_D_2": 4,
+      "phi_D": 4,
+      "proper_divisor_compositeness_witness": null,
+      "scope": "source_code_rung",
+      "theta_logD_order": 0.861353116147
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "arithmetic_support": "exact; factorization certified by exhaustive trial division",
+      "exact_count_when_prime_index_one": 1,
+      "factorization": "13",
+      "garaev_displayed_shape_at_H_floor_D_over_W": {
+        "H": 1,
+        "error_core_without_p_o1": 6.306782150117,
+        "main_term_without_1_plus_o1": 0.923076923077,
+        "sum_core_not_a_certified_bound": 7.229859073194
+      },
+      "garaev_prime_theorem_applicable_by_modulus_type": true,
+      "index_phi_over_order": 1,
+      "is_prime": true,
+      "ord_D_2": 12,
+      "phi_D": 12,
+      "proper_divisor_compositeness_witness": null,
+      "scope": "source_code_rung",
+      "theta_logD_order": 0.968793649886
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "arithmetic_support": "exact; factorization certified by exhaustive trial division",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "23 * 311",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": 4,
+      "is_prime": false,
+      "ord_D_2": 1705,
+      "phi_D": 6820,
+      "proper_divisor_compositeness_witness": 23,
+      "scope": "source_code_rung",
+      "theta_logD_order": 0.838431510137
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "D_prev": 7153,
+      "K": 17,
+      "arithmetic_support": "exact; factorization certified by exhaustive trial division",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "5 * 71 * 14303",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": 4,
+      "is_prime": false,
+      "ord_D_2": 1001140,
+      "phi_D": 4004560,
+      "proper_divisor_compositeness_witness": 5,
+      "scope": "source_code_rung",
+      "theta_logD_order": 0.89484090275
+    },
+    {
+      "A": 46,
+      "D": 1738366812781,
+      "D_prev": null,
+      "K": 29,
+      "arithmetic_support": "compositeness exact by checked proper divisor; order/index need the full factorization and are not claimed",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "39409 * 44110909 (divisor certified; cofactor not factored)",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": "not computed (behind the factoring wall)",
+      "is_prime": false,
+      "ord_D_2": null,
+      "phi_D": null,
+      "proper_divisor_compositeness_witness": 39409,
+      "scope": "prose_extension",
+      "theta_logD_order": null
+    },
+    {
+      "A": 65,
+      "D": 420491770248316829,
+      "D_prev": null,
+      "K": 41,
+      "arithmetic_support": "compositeness exact by checked proper divisor; order/index need the full factorization and are not claimed",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "19 * 22131145802542991 (divisor certified; cofactor not factored)",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": "not computed (behind the factoring wall)",
+      "is_prime": false,
+      "ord_D_2": null,
+      "phi_D": null,
+      "proper_divisor_compositeness_witness": 19,
+      "scope": "prose_extension",
+      "theta_logD_order": null
+    },
+    {
+      "A": 84,
+      "D": 40432553845953101497907,
+      "D_prev": null,
+      "K": 53,
+      "arithmetic_support": "compositeness exact by checked proper divisor; order/index need the full factorization and are not claimed",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "11 * 3675686713268463772537 (divisor certified; cofactor not factored)",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": "not computed (behind the factoring wall)",
+      "is_prime": false,
+      "ord_D_2": null,
+      "phi_D": null,
+      "proper_divisor_compositeness_witness": 11,
+      "scope": "prose_extension",
+      "theta_logD_order": null
+    },
+    {
+      "A": 149,
+      "D": 6658797337875234031939788887132653648015943,
+      "D_prev": null,
+      "K": 94,
+      "arithmetic_support": "compositeness exact by checked proper divisor; order/index need the full factorization and are not claimed",
+      "exact_count_when_prime_index_one": null,
+      "factorization": "7 * 951256762553604861705684126733236235430849 (divisor certified; cofactor not factored)",
+      "garaev_displayed_shape_at_H_floor_D_over_W": null,
+      "garaev_prime_theorem_applicable_by_modulus_type": false,
+      "index_phi_over_order": "not computed (behind the factoring wall)",
+      "is_prime": false,
+      "ord_D_2": null,
+      "phi_D": null,
+      "proper_divisor_compositeness_witness": 7,
+      "scope": "prose_extension",
+      "theta_logD_order": null
+    }
+  ],
+  "source": "math/g2_divergence/L419_coset_minimum_reduction/evidence/main.py",
+  "window_W": 200000
+}

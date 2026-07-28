@@ -36,6 +36,14 @@ position, so this is a concrete object outside
 abelian-annihilation theorem]] -- and a "sign no-go" for this home
 does not stand as a theorem: what is on record is the weaker risk
 that generic Cuntz/K-theoretic invariants forget range position.
+The sibling
+[[wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go/_index|covariance-flip
+lead]] records a functorial-layer sweep which, if its own
+Kirchberg-Phillips hypotheses are verified at corpus grade, would
+strengthen this risk to a categorical fence. That sweep remains
+author-recorded under the verification condition on its card; until
+it lands, the weaker range-position risk and this card's refusal of
+a sign no-go theorem both remain in force.
 
 **Reformulation grade: equivalent, with an open leverage bridge.**
 The irreducibility condition is the conjecture in operator language;

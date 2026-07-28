@@ -22,16 +22,16 @@ updated: 2026-07-24T12:10:00Z
 **Status: open.**
 
 **The way in.** The coset-minimum reduction
-([[g2_divergence/L419_coset_minimum_reduction/_index|L419]]) pins every residual
+([[g2_divergence/L568_coset_minimum_reduction/_index|L568]]) pins every residual
 geometry the verified set names -- the hover wall, corner runs, the kernel's
 minimal representatives, and their twins -- to windowed small-representative
 events for one recursive coset family at S-unit conductors; the funnel
-identification ([[g2_divergence/L418_deep_funnel_identification/_index|L418]])
+identification ([[g2_divergence/L567_deep_funnel_identification/_index|L567]])
 adds that the CARRY-DEEP residual and the kernel-pointwise gap are the SAME
 object. The single missing piece is a lower-bound mechanism -- repulsion for
 windowed coset minima -- and one increment advances the deep horn, the kernel
 program, and the funnel simultaneously. Openers and discipline riders live on
-[[g2_divergence/L419_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L419's
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L568's
 center-gate door]].
 
 **Honesty rider.** Extreme-value terrain with no recorded

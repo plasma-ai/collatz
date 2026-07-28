@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T00:00:00Z
+updated: 2026-07-27T15:17:28Z
 ---
 
 # g2_divergence/div/L546_gap_forced_cheapness_floor/evidence
@@ -22,6 +22,8 @@ exhaustive exact census of returned down-windows with per-window checks of
 every displayed inequality and identity, the certified coefficient bracket,
 the corridor-slope comparisons under both live entrance constants, and the
 above-floor/antecedent population split.
+
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L546 returned-window row.
 
 ***
 

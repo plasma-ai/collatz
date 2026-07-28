@@ -45,8 +45,10 @@ each an involution; sources above) is transitive on N_0 exactly when
 the Collatz conjecture holds. The third generator is the sign-site:
 it is the unique generator whose moduli couple 2 and 3, and it
 implements the 3n+1 intertwining. Replacing it by the sign-blind
-tau_{0(3),2(3)} gives the control group G_5, which admits a finite
-descent set; G_T provably has none (both statements Kohl's).
+tau_{0(3),2(3)} gives the control group G_5, which Kohl 2017,
+Remark 2.3, reports is at least 5-transitive on N_0
+(GAP/RCWA-checked) and admits a finite descent set; the same remark
+contrasts this with G_T, which has no such finite set.
 
 **The exact correspondence.** Write r(x) = 2x - 1 on 1(3) and
 2x - 2 otherwise, with section s(n) = floor(n/2) + 1, so rs = 1 and
@@ -73,6 +75,21 @@ cycles. On the control side the explicit global G_5 descent set is
 and the residual classes 0, 4 mod 12 by the two length-two words --
 an unconditional five-word certificate (word length at most 2, all
 n > 0) realizing the descent-set existence Kohl asserts for G_5.
+On the window -200 <= n <= -1 the count is exact, not merely
+bounded: the radius-16 multi-source BFS records a union only on a
+witnessed meeting, so each seed class lies inside one orbit and
+the four classes bound the number of orbits meeting the window
+from above, while the orbits over the four cycle components above
+meet it at r(0) = -2, r(-1) = -4, r(-5) = -11, r(-17) = -35 and
+bound it from below by four. The bounds meet: exactly four
+G_T-orbits meet the window, the four classes are those orbits
+restricted to it (re-checked class by class by evidence/main.py),
+and the two-element class is precisely the fiber {-1,-2} over 0.
+The asymmetry is the general law behind every ball statement here
+and the sharpest form of why no radius reaches transitivity: ball
+merging bounds an orbit count from above on a finite window, only
+an invariant bounds it from below, and transitivity asserts the
+count is one on an infinite set.
 
 **Why the exactness is the obstruction.** The orbit partition is
 literally the T-component partition in lifted form, so orbit
@@ -81,11 +98,19 @@ freer: each generator moves s by at most one undirected T-edge, so a
 descending word of length l projects to an undirected T-path of
 length at most l -- descent statistics are functions of the
 fiber-decorated undirected T-graph, data the dynamics already
-carries. Quantitatively, the per-step edge lifts cost at most three
+carries. Ball and descent profiles are also finite-level word
+statistics: leg (b) of
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves/_index|the
+GGT symbolic instrument graves]], via L30 (tier 1), fences every
+such statistic as carrying no Collatz content. They therefore serve
+only as calibration against G_5 and the negative control, never as a
+separating invariant. Quantitatively, the per-step edge lifts cost
+at most three
 letters, giving the proved bound d(n) <= 3 sigma_T(s(n)) + 1 for the
 minimal descending word length d(n); so a stopping-time bound would
-yield a finite descent set, and Kohl's no-finite-descent-set theorem
-transfers back to the classical unboundedness of sigma_T. The
+yield a finite descent set, and Kohl's no-finite-descent-set
+assertion -- Remark 2.3, stated there without proof -- transfers back
+to the classical unboundedness of sigma_T. The
 converse comparison is open, and pointwise it is false: every odd n
 descends in one step (a: n -> n - 1), so only the envelope
 max{d(n) : sigma_T(s(n)) = sigma} is informative -- measured at

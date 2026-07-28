@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-27T16:38:33Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure/leads
@@ -34,23 +34,21 @@ Dead lead: compactness of the coefficient-survival cylinders produces a
 skeleton, but that b-blind class is not L9's integer threshold set S_V. The
 missing threshold/integrality bridge is exactly where +1 enters.
 
-[[g2_divergence/b1/L9_bad_set_structure/leads/erdos_ternary_pretest/_index|erdos_ternary_pretest/]]: Open lead: the banked certified Erdos ternary-digit table gains
-its consumer. Via the Sterin-Woods 15-state machine,
-Erdos-ternary is the cheapest flagship of the same statement
-class as never-dip non-realization -- an explicit orbit avoiding
-a digit-defined closed null set (dim ~0.63 vs ND's ~0.926-0.950)
--- and the natural pre-test any proposed realization instrument
-must decide or be excused from. BB(5)/Antihydra anchors
-machine-real Collatz-hardness at six states.
+[[g2_divergence/b1/L9_bad_set_structure/leads/erdos_ternary_pretest/_index|erdos_ternary_pretest/]]: Open lead: the certified Erdos ternary-digit table gains a consumer.
+Via the Sterin-Woods 15-state machine it is a cheap pre-test for any
+never-dip realization instrument: decide an explicit orbit avoiding a
+digit-defined closed null set, or explain why the method is inapplicable.
+BB(5)/Antihydra anchors machine-real Collatz hardness at six states. The
+decide/excuse/calibrate protocol and finite calibration are filed.
 
 [[g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import/_index|furstenberg_slicing_import/]]: Open lead: two instrument shapes with living technology pass the
 five fences on a logic-grade non-realization instrument --
 effective Diophantine control and Furstenberg-transversality
-dimension arguments (Shmerkin-Wu proved the x2/x3 intersection
-conjecture). The Collatz translation: a slicing statement for
+dimension arguments. The Collatz translation: a slicing statement for
 the never-dip class against the finite-support filtration of
-Z+; the bridge obligation is invariance transport; the compact
-skeleton grave names the +1-threshold toll.
+Z+; the bridge obligation is invariance transport; the
+summability leg of the toll is priced -- reciprocal sum below
+0.034 above the floor, either sign.
 
 ***
 

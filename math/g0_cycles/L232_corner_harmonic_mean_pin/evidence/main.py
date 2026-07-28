@@ -25,8 +25,8 @@ numeric facts the proof consumes, then runs the twin gate:
    WALKED from their seeds (not hardcoded element lists): Lemma 1
    holds with zero width on the 3n+1 trivial cycle, Lemma 1' on all
    three realized 3n-1 cycles; the 17-cycle's reciprocal sum
-   7708366599/39367553225 = 0.195805 and harmonic mean
-   275572872575/7708366599 = 35.75 reproduce exactly; the mirrored
+   7708366599/39367553225 = 0.195805... and harmonic mean
+   275572872575/7708366599 ≈ 35.75 (35.749839...) reproduce exactly; the mirrored
    enclosure admits the cycle (0.195805 <= 3|Lambda'| = 0.197001).
 
 Exact arithmetic only (integers and Fractions; the interval endpoints

@@ -79,7 +79,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-07-24T02:21:04Z
+updated: 2026-07-27T12:22:26Z
 ---
 
 # wall/wallb/d2_d3/L301_horizon_non_closure
@@ -105,6 +105,10 @@ the horizon (members beyond 2^190 in full mode), the LTE ladder reads, the
 conditional cone with interior point and the B1-domination demonstration, the
 depth-budget bijection instances, and the exhaustive deep-ender censuses at
 bitlen 16/18/20. Quick ~0.2 s, full ~1 s, exact integer arithmetic only.
+
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/_index|leads/]]: Leads on L301: durable observations serving the successor repair
+of this refuted row. One directory per lead, graded on filing,
+tier 0 by construction.
 
 ***
 
@@ -200,3 +204,8 @@ artifact filed — demandable, and priced accordingly.
   recorded above; the bar was not rewritten.
 - [x] No repair is carried under this immutable claim id.  A full replacement
   theorem, if established, must receive a new id and its own evidence.
+- [ ] Successor-repair groundwork — the exact JUMP_X1 read-vector closed
+  form, its maximal constancy classes (the grid class t == 3 (mod 4) is
+  C(1, 1)), and two latent scope defects in this claim's evidence gate:
+  [[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/_index|jumpx1_read_vector_classes]]
+  (probe green; the successor states the qualifier or the full partition).

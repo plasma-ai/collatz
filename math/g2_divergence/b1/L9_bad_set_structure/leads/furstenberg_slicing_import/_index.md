@@ -4,21 +4,30 @@ desc: |
   Open lead: two instrument shapes with living technology pass the
   five fences on a logic-grade non-realization instrument --
   effective Diophantine control and Furstenberg-transversality
-  dimension arguments (Shmerkin-Wu proved the x2/x3 intersection
-  conjecture). The Collatz translation: a slicing statement for
+  dimension arguments. The Collatz translation: a slicing statement for
   the never-dip class against the finite-support filtration of
-  Z+; the bridge obligation is invariance transport; the compact
-  skeleton grave names the +1-threshold toll.
+  Z+; the bridge obligation is invariance transport; the
+  summability leg of the toll is priced -- reciprocal sum below
+  0.034 above the floor, either sign.
 tags: []
 sources: []
 status: open
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-27T13:47:53Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import
 
 [[g2_divergence/b1/L9_bad_set_structure/leads/_index|..]]
+
+[[g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import/evidence/_index|evidence/]]: Machine support for the lead's priced bridge: the L47 survivor
+recursion cross-checked against literal word enumeration and
+L498's integer anchor hinges, the L497 and L498 bounds on the
+rebuilt counts at every level, exhaustive both-sign fidelity of
+the threshold-window chain at low starts and just above the
+floor, the exact rational reciprocal bound as a function of the
+floor with its toll floors, and the T_{3,-1} basin census
+pricing the twin.
 
 ***
 
@@ -79,6 +88,80 @@ ND -- a survival-cylinder class over the 2-adic shift with 3-adic
 recording -- to the x2/x3-invariant category, and state exactly
 which +1-dependent refinement of the class is sliced (the warning
 inherited from the grave).
+
+**One part of the toll is priced: the reciprocal sum above the
+floor.** The naive slicing statement addresses
+[[models_computation/L47_survival_sturmian_cocycle/_index|L47]]'s
+b-blind coefficient-survival class, and the compact-skeleton grave
+records why that alone dies. Before any dimension arithmetic, one
+quantitative part of what the import must deliver can be settled
+outright, and settling it moves the obligation rather than
+discharging it.
+
+Write the prefix identity in the form
+[[models_computation/L48_b_blindness_theorem/_index|L48]](iii)
+fixes, T_{3,b}^i(m) = (3^{a_i} m + rho_i) / 2^i with
+rho_{i+1} = 3^{v_i} rho_i + v_i b 2^i. At a FIRST coefficient
+deficit level i -- 3^{a_t} > 2^t for every t < i and 3^{a_i} < 2^i
+-- every term of the closed form for rho_i divides by 3^{a_i} to
+at most 1/3, because the surviving prefix gives 2^t / 3^{a_t} < 1
+at each earlier level; there are a_i such terms, so
+rho_i <= (a_i / 3) 3^{a_i}, and a deficit forces a_i < i. The
+descent side is the threshold inequality L48(iii) names and
+[[models_computation/L22_sigma_chi_agreement/_index|L22]] runs on:
+no dip at level i means rho_i >= m (2^i - 3^{a_i}) >= m, the last
+step because the coefficient gap is a positive integer. Together,
+m < (i / 3) 2^i. For b = -1 the remainder is nonpositive and the
+same identity forces a dip at the first deficit, so a minus start
+that never dips survives coefficients at every level.
+
+Localise this dyadically. With q(k) = ceil(log2(k/3)) and
+L(k) = k - 1 - q(k), the map i -> i 2^i is increasing and
+3 * 2^{q(k)} >= k > L(k), so (i/3) 2^i < 2^{k-1} for every
+i <= L(k). Hence every never-dipping m in (2^{k-1}, 2^k] survives
+coefficients through L(k) = k - O(log k) -- for the first block
+above the floor, L(69) = 63. By L47(iii) only N3(L(k)) residue
+classes mod 2^{L(k)} qualify, each occurring exactly 2^{k-1-L(k)}
+times in the block, so with
+[[models_computation/L498_m3_survival_upper_bound/_index|L498]]'s
+certified ratio bounding the tail,
+
+  sum over m in S_V of 1/m  <  0.0336,
+
+an exact rational, and the same bound holds verbatim for the minus
+twin's root set. The critical 1/m shape is therefore summable over
+the root set, with sum below one for any uniform constant below
+29.7.
+
+**What the price actually buys, and what it costs.** The bound is
+b-blind: both signs consume the same N3. Read as a function of the
+floor it becomes sharp about where the sign obligation lives. The
+reciprocal bound over never-dipping roots exceeding 2^{k0-1} falls
+below one only from k0 = 12, and reaches 0.0327 at k0 = 69, the
+[[g2_divergence/b1/L9_bad_set_structure/_index|L9]](b) floor -- so
+no counting bound of this shape pays the toll floor-free at any
+constant, while the certified floor clears the requirement by 44
+dyadic levels. The twin says the same thing from the other side:
+the three T_{3,-1} cycle minima 1, 5, 17 sit far below k0 = 12,
+their predecessor trees partition every censused initial segment
+of Z+ (proportions flat across two decades), and on such a segment
+per-root constants valid there must sum to at least one -- the
+door's "sum below one" clause fails at exactly the critical value,
+by a partition identity rather than an estimate. Under the door's
+own C/m ansatz the twin needs C at least 17 times the measured
+proportion of its largest basin, and the sum over its roots 5 and
+17 alone then exceeds one by half again.
+
+So the summability leg carries no sign information and needs to
+carry none: the floor carries all of it. What the slicing import
+must deliver is correspondingly narrowed -- not a summable decay,
+which is free above the floor, but the sign-sensitive quenched
+per-root estimate itself, with a uniform constant anywhere below
+about thirty and 44 dyadic levels of floor to work in. The
+[[g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/_index|annealed
+route]] stays dead: its quenched, per-root, and excursion gaps are
+untouched here, and its twin-blindness failure is confirmed, not
+answered.
 
 **Upgrade condition.** Shelve the two Annals papers under
 [[library/dynamics/rigidity/_index|the rigidity shelf]] with hook

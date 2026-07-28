@@ -82,7 +82,7 @@ bits on the saturated stratum.
 ***
 
 **Significance.** This files the structured half of registry row L397, the SAT
-input quoted by [[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].
+input quoted by [[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
 It separates a ledger gauge that telescopes from a positional gauge with a
 genuine subcapacity language.  The golden-mean language supplies an exponent
 gap, while the product DFA shows that exact positional saturation
@@ -133,6 +133,18 @@ This does not by itself give clause (b)'s stricter Cesàro upper gap
 hypothesis forces recurrent \(Z(x_i)=O(1)\) at saturated times -- or positive
 density of such times.  Thus it discharges no gap.
 
+**Clause (e) and the L562 seam.**  The digit seam independently graded in
+[[g2_divergence/L562_saturated_stretch_survival/_index|L562]] derives clause
+(e) directly.  On a 00-free odd \(x\) of length \(L\), the middle digits of
+\(3x+1\) record exactly where adjacent input bits agree, with a single leading
+one above the word, so \(s_2(3x+1)=1+\#\{1\le i\le L-1: x_i=x_{i-1}\}\); on a
+00-free word every agreement is a \(11\) pair, and summing over maximal
+one-blocks gives \(s_2(x)-Z(x)-1\) of them, whence
+\(s_2(3x+1)=s_2(x)-Z(x)\).  This is independent corroboration of clause (e)
+alone.  It does not recover the source row's undefined `Om, Y, D`, does not
+verify clauses (a)--(d), does not change this row's whole-row tier, and does
+not close the Cesàro-to-density gap the row leaves open.
+
 **Sign-site.** The \(+1\) enters the exact ledger at
 \(t_i=v_2(x_i+1)\).  It is not decorative: the identity
 \(s_2(x+1)=s_2(x)+1-t_i\) accounts for the whole toll term when
@@ -141,13 +153,13 @@ the distribution of this depth.  Erasing \(t_i\) would erase the sign-site and
 leave only the count-level coboundary that the source row fences.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter places the
-claim on L417's bounded-depth SAT branch, upstream of its Cesaro-to-density and
+claim on L566's bounded-depth SAT branch, upstream of its Cesaro-to-density and
 seam gaps]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The four-layer
 statement is relocated from registry row L397 as quoted on the in-tree
 [[g2_divergence/div/L335_circle_pinning_run_count_law/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
-door and in L417.  Those pages quote the source registry at recorded standing,
+door and in L566.  Those pages quote the source registry at recorded standing,
 so for the Cesàro theorem and the saturation-language identification the
 claim's warrant lives OUTSIDE the tree.  The ledger algebra and DFA obstruction
 have fresh executable certificates here, and clause (e) is proved in this tree

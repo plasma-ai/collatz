@@ -101,7 +101,7 @@ after Lemma H in [_proof.md](_proof.md)).
 **Honesty: what is NOT claimed.** 27/64 is not the k = 2 system's
 capacity, let alone the truth. The certified value sits below the
 J = 2 truncated-window frontier (~0.4261: the evidence shows
-273/640 = 0.4266 already infeasible for this class vector), which
+273/640 = 0.4265625 already infeasible for this class vector), which
 sits below the J = 3 frontier (~0.4350), which sits below the
 untruncated C-native k = 2 supremum — numerically indistinguishable
 from the shortcut-map value gamma_2 = 0.4365880 of Krasikov-Lagarias

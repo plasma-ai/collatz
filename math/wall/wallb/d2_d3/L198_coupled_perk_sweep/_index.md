@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L195]
 created: 2026-07-24T03:40:00Z
-updated: 2026-07-24T03:25:35Z
+updated: 2026-07-27T16:35:11Z
 ---
 
 # wall/wallb/d2_d3/L198_coupled_perk_sweep
@@ -83,6 +83,9 @@ realizing the exact C1 base at every K in [4, 24], the c = 1 shallow-edge
 traversal with LTE deltas and two exact interior points of the survival cone,
 the c = 2 overshoot with its empty instantiation table, and the fiber endpoints.
 Exact arithmetic; quick = full, < 1 s.
+
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/leads/_index|leads/]]: Leads on L198: durable observations about this row, one directory
+per lead, graded on filing, tier 0 by construction.
 
 ***
 

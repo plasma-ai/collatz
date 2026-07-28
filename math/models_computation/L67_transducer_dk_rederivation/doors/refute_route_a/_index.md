@@ -51,8 +51,8 @@ exactly four ways, and each names its attack:
    regenerate |T_rel|min, the |R_j|min table, the growth ratios, the
    wall locations, and the (3,+1)/(3,-1) identity from scratch and
    compare against the stated values. Ran and failed: regenerated
-   values equal the statement's table exactly (ratios 2477/821 =
-   3.02, 4435/943 = 4.70; walls at j = 7/7/6 at count 400,001).
+   values equal the statement's table exactly (ratios 2477/821 ≈
+   3.02, 4435/943 = 4.70...; walls at j = 7/7/6 at count 400,001).
 4. **The oracle range hides a high witness.** Agreement on a finite
    range plus isomorphism of minimal automata leaves no room for a
    divergence beyond the range (two equal minimal DFAs have no

@@ -7,7 +7,7 @@ desc: |
   structure on any realization ((F1) ramp density, (F2) the
   deep-entry floor, (F3) the patched telescope); the windowed
   survivor R_S is A survivor, not THE survivor. The carrier row
-  the four-gap reduction L417 rides. Map: T.
+  the four-gap reduction L566 rides. Map: T.
 tags: []
 sources: []
 id: L396
@@ -57,10 +57,10 @@ face itself is
 [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)'s
 never-cofinally-tame residual, consumed as the face definition. The
 four-gap reduction
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]] takes
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] takes
 its branch split and its forced structure from here; the funnel
 identification
-[[g2_divergence/L418_deep_funnel_identification/_index|L418]]
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]]
 lives entirely on the DEEP branch this claim names. The split
 itself is logically exhaustive (bounded or not); the claim's
 content is the forced structure and the repaired survivor
@@ -103,7 +103,7 @@ clause asserts NON-uniqueness (Q_S and {s_2(x+1) <= S} also pass
 both fences) — the weaker, honest form of the refuted over-claim.
 (4) The owed fresh pass on (F1)/(F2) is carried as the
 forced_structure_pass door, and the one consumer
-([[g2_divergence/L417_carry_four_gap_reduction/_index|L417]])
+([[g2_divergence/L566_carry_four_gap_reduction/_index|L566]])
 quotes this row at its tier-0 standing.
 
 **What this claim does NOT assert.** No branch is killed and no
@@ -111,7 +111,7 @@ survivor is unique. The split does not by itself make progress on
 kill(CARRY): its value is that the SAT branch inherits the
 saturation/occupancy forcing and the DEEP branch inherits the
 funnel -- both quoted at recorded standing in
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
 
 ## Roadmap
 
@@ -128,6 +128,6 @@ funnel -- both quoted at recorded standing in
 
 1. forced_structure_pass -- the cheapest owed item on the CARRY
    board; landing it puts a fully recorded-tier chain under the
-   SAT half of L417's reduction.
+   SAT half of L566's reduction.
 2. survivor_gate -- fund its two named slots against the class
    (R_S, Q_S, {s_2(x+1) <= S} all pass both fences).

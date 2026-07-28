@@ -90,14 +90,14 @@ statement: |
   FENCES.  Clauses (a)--(b) give no lower bound for any resulting
   coset-segment minimum.  Clause (c) is an obstruction, not a
   conductor-transport theorem, and therefore does not discharge
-  L418's identity-weld door.  Clause (d) requires one fixed
+  L567's identity-weld door.  Clause (d) requires one fixed
   expanding period and uniform prefix subcriticality; it is not
   uniform over periods varying with n.  Nothing here controls the
   aperiodic pointwise stratum.
   [map: plus odd Syracuse map; words are successive exact
   v_2(3x+1) valuations]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L548
 created: 2026-07-26T00:00:00Z
@@ -153,12 +153,13 @@ copy of this \(3/2\) injection propagated through the later blocks.  An
 argument that retained only the multiplicative slopes would erase the
 defects and be sign-blind.
 
-**Standing and provenance.** Recorded by the filing author; tier 0.  This is
-a new in-tree derivation from the displayed map convention and L548's filed
-DIV inequality, not relocated registry prose and not an assertion of external
-warrant.  The proof supplies the quantified argument; `evidence/main.py`
-checks its finite shadows but does not promote the claim.  No independent
-fresh-context adversarial pass has graded the whole statement.
+**Standing and provenance.** Tier 1, warranted inside this tree: the whole
+statement survived the independent fresh-context adversarial pass recorded
+below.  This is a new in-tree derivation from the displayed map convention
+and L548's filed DIV inequality, not relocated registry prose and not an
+assertion of external warrant.  The proof supplies the quantified argument;
+`evidence/main.py` checks its finite shadows but does not itself promote the
+claim.
 
 **How to verify.** Check the affine recurrence first, then the unique
 least-valuation term and the wrap exclusion in the proof.  For the conductor
@@ -177,15 +178,33 @@ high-precision redundant evaluation of the logarithmic constants.  Exit 0
 means every stated finite check passed; it does not prove the quantified
 clauses.
 
+**Tier 1.**  After promoting L548 first, the commissioning manager (label
+`presail.collatz.filings`) graded the contract-complete report of the
+isolated fresh-context verifier (label `verify_l557`) against the whole
+four-clause row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier was charged to
+refute the exact representative and factored-unit identities, conductor
+fence, uniform run-fraction hypotheses, decimal displays, and every scope
+sentence.  Its strongest attack hunted the only possible representative
+wrap (\(R_w=3\)); the exact final-unit residue excludes it, and a
+structurally disjoint orbit-recovered-carry harness found no counterexample
+while five planted defects were detected.  The sole consumed premise is
+L548's Corollary DIV, which already stands at tier 1 by the preceding grade
+in this same filing; the L548-before-L557 order is part of this record.
+The commissioner's verdict is **refutation-failed / contract met**, so the
+whole claim holds at tier 1.  The adopted independent harness is preserved
+at
+[[g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|evidence/verify]].
+
 ## Roadmap
 
 - [x] The any-defect identity, conductor fence, uniform run-fraction formula,
   sign-site, proof, and fresh finite evidence are present.
-- [ ] Independent fresh-context adversarial verification remains open; tier 0
-  is the only standing claimed.
+- [x] Independent fresh-context adversarial verification is complete: the
+  whole row survived, and tier 1 is the standing this tree warrants.
 
 **Next:**
 
 1. Seek a conductor-transport or index-three descent theorem; without one,
-   L418's identity-weld door remains walled.
+   L567's identity-weld door remains walled.
 2. Seek lower bounds for the finite coset-segment minima in clause (b).

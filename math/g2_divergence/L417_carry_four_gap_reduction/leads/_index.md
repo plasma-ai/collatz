@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-27T13:46:09Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction/leads
@@ -24,8 +24,8 @@ place the +1 as the affine defect that every computational
 costume must carry (auxiliary register, extra production, +D
 carry); a reformulation that removes the carry from the
 transition rule has moved it into the section, never killed it.
-Calibrates which machine reformulations can open tools. Tier-0
-lead material, not probed.
+Calibrates which machine reformulations can open tools; the
+costume table is filed. Tier-0 lead material, not probed.
 
 [[g2_divergence/L417_carry_four_gap_reduction/leads/efw_archimedean_seat_fence/_index|efw_archimedean_seat_fence/]]: Open lead: the geometric half of the machine-design
 law whose undecidability half the complexity-transfer compass

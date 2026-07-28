@@ -1,0 +1,60 @@
+{
+  "arithmetic": "exact integers and fractions; no floating point",
+  "checks": {
+    "ANCHOR_t_range_every_integer": [
+      2,
+      300
+    ],
+    "C_1_1_vector": [
+      -1,
+      1,
+      4,
+      2,
+      2
+    ],
+    "DESC_and_DESC_CLIMB_grid_range": [
+      1,
+      40
+    ],
+    "JUMP_X1_t_range_every_integer": [
+      2,
+      300
+    ],
+    "JUMP_X_t_range_every_odd": [
+      3,
+      300
+    ],
+    "L3_enclosure": [
+      "2^84 < 3^53",
+      "3^306 < 2^485"
+    ],
+    "LTE_j_range": [
+      1,
+      1200
+    ],
+    "class_partition_finite_window": [
+      -1000,
+      1000
+    ],
+    "family_reach_strictly_beyond_power": 190,
+    "observed_class_v_range": [
+      1,
+      8
+    ]
+  },
+  "claim": "L558",
+  "failures": [],
+  "high_member_bit_lengths": {
+    "ANCHOR": 300,
+    "DESC_CLIMB": 207,
+    "JUMP_X": 300,
+    "JUMP_X1": 301
+  },
+  "mode": "full",
+  "scope": {
+    "JUMP_X_domain": "odd t>=3",
+    "class_union": "Z \\ {0,1}; all admissible t>=2 are covered",
+    "global_partition_proved_in": "_proof.md",
+    "part_iii": "proof citation to tier-0 L198/L199; no machine re-proof and no certificate-validity claim"
+  }
+}

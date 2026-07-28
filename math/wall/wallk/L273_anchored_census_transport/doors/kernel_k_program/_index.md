@@ -1,17 +1,16 @@
 ---
 name: wall/wallk/L273_anchored_census_transport/doors/kernel_k_program
 desc: |
-  Dormant door recording the source program's 3-adic kernel (K)
-  estate at its recorded grades: the mirror slack calculus (row
-  L339, verified there), the exact aggregate (L404, verified there
-  -- K-MOM pseudorandomness + the counting law N_tau(Y) <=
-  2 Y^(log_3 2)), the pointwise strata floors (L403,
-  refuted-as-worded, repair wording certified), and the repaired
-  census certificates (L405, author-grade). The pointwise gap is
-  the residual.
+  Dormant door recording the source program's 3-adic kernel (K) estate at
+  recorded grades: mirror slack calculus (L339), exact aggregate (L404),
+  pointwise strata floors (L403, refuted-as-worded), census certificates
+  (L405). The calculus and census cores refile as L563/L564; L404 as L545;
+  L403 repaired narrowly as L548 -- all tier 0, transferring no source
+  grade and supplying no windowed coset-minimum lower bound. SBC and NK
+  stay source-only leads; the pointwise gap is the residual.
 status: dormant
 created: 2026-07-24T12:20:00Z
-updated: 2026-07-24T12:20:00Z
+updated: 2026-07-27T14:36:16Z
 ---
 
 # wall/wallk/L273_anchored_census_transport/doors/kernel_k_program
@@ -24,10 +23,20 @@ updated: 2026-07-24T12:20:00Z
 backward-walk minima censuses that this claim's transport theorem
 reads are POINTWISE facts about minimal representatives of 3-adic
 word classes, and the source program built a whole (K) kernel lane
-asking what floors those minima obey at every scale. None of its
-rows is refiled as a claim of this corpus; this door records the
-estate at its honest grades so nobody re-derives it blind or
-trusts it beyond them.
+asking what floors those minima obey at every scale. Two cores now
+have fresh in-tree reconstructions: the mirror calculus at
+[[wall/wallk/L563_mirror_calculus_package/_index|L563]] and the
+backward-walk census certificates at
+[[wall/wallk/L564_backward_walk_duality_certificates/_index|L564]],
+both proved at tier 0 without importing a source grade. Source ids
+L404 and L403 now have the qualified tier-0 filings
+[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
+and narrow
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
+respectively. None of these filings supplies the missing pointwise
+floor; this door keeps the rest of the estate at its honest
+standing so nobody re-derives it blind or trusts it beyond that
+standing.
 
 **The recorded estate (source-program standing throughout).**
 (1) THE MIRROR CALCULUS (source registry id L339, independently
@@ -49,8 +58,32 @@ REFUTATION -- round-2's Criterion SBC is unsatisfiable, killed by
 exact integer certificates on the ledger-compliant family
 G^k1 F G^k2; and the THETA* WEAK-DUALITY BOUND
 sup{H(p)/Abar(p) : drift(p) >= 0} <= 0.3592 (Gibbs certificate)
-over the full B = 2 block alphabet. (2) THE EXACT AGGREGATE
-(source id L404, independently verified there): THEOREM K-MOM,
+over the full B = 2 block alphabet.
+
+The fresh reconstruction
+[[wall/wallk/L563_mirror_calculus_package/_index|L563]] (proved,
+tier 0) files the follower class as clause (a), SI as (b), the
+end-class injection and excess-pattern repair as (c), LD/LD-X as
+(d) and (g), the conditional numerical kernel as (e), and the
+rational Gibbs certificate as (f). Clause (g) extends the tails to
+general c_0 with the binary/wider-alphabet distinction explicit;
+clause (e) proves the 2-adic class law and its irreducible
+uniformity hypothesis, not the source's undefined departure-chain
+semantics. That irreducibility contradicts the source sentence
+above: the law holds in NO refined stratum -- on x == 11 (mod 32)
+the class is L with probability 1, and on x == 27 (mod 32) the
+k = 1 law is (0, 1/3, 1/3, 1/3) -- so any use of NK pointwise or
+on a definable sub-stratum is dead, and the brick is a theorem,
+not a judgment. The missing chain semantics are named at
+[[wall/wallk/L563_mirror_calculus_package/leads/nk_departure_chain_naming/_index|nk_departure_chain_naming]].
+Criterion SBC is deliberately absent from L563: its missing
+definitions and fabrication risk live at
+[[wall/wallk/L563_mirror_calculus_package/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction]].
+
+(2) THE EXACT AGGREGATE
+(source id L404, independently verified there; now filed as
+[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
+at tier 0 and consumed only at that tier): THEOREM K-MOM,
 n-point two-sided pseudorandomness of the kernel at every 3-adic
 scale (exact Weyl sup 2^{m-1}), plus the counting-final Archimedean
 law N_tau(Y) <= 2 Y^{log_3 2} (exponent = the repeller dimension,
@@ -60,26 +93,39 @@ polynomially; moment barrier; tail truth 2^{-T} against proved
 0.631; extremes one-shot aperiodic) -- the Fourier, moment, and
 completion detours are QUANTITATIVELY CLOSED: the aggregate
 calculus cannot reach pointwise minima. (3) THE POINTWISE STRATA
-FLOORS (source id L403): Theorems NPT/BTF (periodic-tail and
+FLOORS (source id L403, re-derived and narrowed as
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 0):
+Theorems NPT/BTF (periodic-tail and
 block-tail minima floors, y >= (3^{pm} - c_P)/|D_P| off realized
 cycles, sign living entirely in the exception clause) are REFUTED
-AS WORDED in the source's own record, with the repair wording
-certified; they are not adopted here. (4) THE CENSUS CERTIFICATES
+AS WORDED in the source's own record. L548 carries only its repaired,
+narrow statement: the f=1 identity at a power-of-three conductor, no
+windowed lower bound and no S-unit conductor weld. (4) THE CENSUS CERTIFICATES
 (source id L405, author-grade): repaired backward-walk-duality
 certificates -- tau >= 55 forces minpos(gamma_w) > 10^9 for every
 w in {1,2}^tau except two explicit stems; exact odd-object minima
 at every tau <= 52; certificate completeness a theorem via the
 walk bijection.
 
-**Why dormant.** Nothing is known to be wrong with the mirror
-calculus or the aggregate (both verified at source); nobody in
-this corpus has pushed, and the lane's own five-direction gap
-measurement says the next move is NOT more aggregate calculus.
-Pushing this door means either refiling the mirror-calculus core
-as a claim with fresh evidence (the follower-class and end-residue
-clauses are exhaustively checkable by enumeration) or attacking
-the pointwise gap directly at the strata floors, in the repaired
-wording, against the L405 certificate terrain. The transport
+The fresh reconstruction
+[[wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]
+(proved, tier 0) files the walk bijection as clause (1), pruning
+completeness as (2), and names the two stems in (3). Clause (4)
+strengthens the source threshold from 10^9 to 5*10^9, proves 55
+optimal, and supplies the tau = 54 witness 971546410; clause (5)
+extends the exact odd off-stem minima through tau = 53 and records
+that the c_0 = 2 drift restriction changes them exactly at depths
+39 through 43.
+
+**Why dormant.** The old refiling option is complete for the
+mirror-calculus and census cores: L563 and L564 now carry their
+fresh in-tree reconstructions. The aggregate-vs-pointwise gap is
+not complete. L563 deliberately has no SBC theorem or
+source-chain interpretation, and L564 supplies certified threshold
+and minima terrain rather than a general pointwise lower bound.
+The remaining push is therefore a direct attack on the pointwise
+gap at the strata floors, from L545 and narrow L548 in the
+repaired wording, against L564's certificate terrain. The transport
 theorem of this claim is the discipline any such push must keep:
 uncoupled census reads transport to the mirror map, so a pointwise
 floor argument must either survive transport or declare its

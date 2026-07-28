@@ -61,9 +61,9 @@ boundary control, and the 123=3*41 arrival-premium identity.
 
 **Significance.** This relocates source registry row L400, the third witness
 of the deep funnel in
-[[g2_divergence/L418_deep_funnel_identification/_index|L418]] and one of the
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]] and one of the
 three independent directions used by the DEEP branch of
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417]].  Its value is the
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  Its value is the
 single-inequality target and its quantitative fences, not a new solution: the
 row itself says which low-complexity and Baker-transparent designs are already
 priced out.
@@ -103,7 +103,7 @@ The evidence leg checks that integer identity; it does not pretend to
 reconstruct the five absent constraints.
 
 **Standing and provenance.** Recorded by its author; tier 0.  This proposition
-quotes source registry row L400 from L417, L418, and the v3 source page; its
+quotes source registry row L400 from L566, L567, and the v3 source page; its
 source-side verification is not present here, so the claim's warrant lives
 OUTSIDE the tree.  The filing relocates the statement, never the warrant.
 Only the elementary decimal and density arithmetic is re-derived in-tree.
@@ -123,7 +123,7 @@ registry-only clauses, so it does not claim to check them.
 **What this claim does not assert.** It does not enumerate (R1)--(R5), define
 the registry-only complexity objects, spend a certified margin, or prove the
 deep-funnel residual.  It gives no pointwise or windowed coset-minimum bound;
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s missing clause
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing clause
 remains missing.  The rider is part of the proposition, not a roadmap item
 that this filing clears.
 
@@ -140,4 +140,4 @@ that this filing clears.
 1. Recover the definitions and exact list (R1)--(R5) from an admissible source
    before any consumer attempts to spend their margins.
 2. Keep the L401/L403 rider in force while auditing the single-inequality
-   typing against L418.
+   typing against L567.

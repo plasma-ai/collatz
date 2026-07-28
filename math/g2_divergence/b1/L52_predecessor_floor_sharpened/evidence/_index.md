@@ -52,7 +52,7 @@ strictly positive margins; min-normalization and the cmin
 identities; the Step F constant certification
 (c_* c_max)^64 2^486 <= 3^27 and Step B's c_*^64 2^162 <= 3^27; the
 feasibility frontier (theta = 28/64 fails in every class,
-273/640 = 0.4266 fails already -- a too-high exponent is rejected);
+273/640 = 0.4265625 fails already -- a too-high exponent is rejected);
 the 3n-1 mirror (term tables are the exact negation relabeling,
 certificate margins bit-identical); Step A's designated fertile
 non-cycle child for every fertile root up to the battery bound plus
