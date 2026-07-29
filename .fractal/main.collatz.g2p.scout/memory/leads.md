@@ -371,6 +371,19 @@ fan-out landing at the top of its booking.
   in the probe (realizer control is step (c)); creature: prices value
   packing, not word stats, by construction. Filed:
   routes/anchor_ladder_decomposition/ on L528's ladder. consumed: pending.
+  [mark, additive — probe step (i) SURVIVED: exact block reassembly
+  S(N) = Σ (A(N)/3)·Q_i^sc(N) over pd-cut blocks held byte-exactly with
+  the L325(c) telescope, reset law, and registered packing envelopes
+  checked per block — 271 records / 14,586 tame endpoints / 690,544
+  blocks / zero failures at probe bounds; periodic control reassembled
+  and was correctly denied a distinct-integer packing price. Evidence
+  FILED: routes/anchor_ladder_decomposition/evidence/ (main.py bare run
+  exits 0; committed profile 137 records / 6,807 endpoints / 354,023
+  blocks). The probed sharpening kept honest on the page: L325(c)
+  telescopes the UNFILTERED mass only — the supercritical filter across
+  anchor/tame clocks IS the clock-coupling residual, not assumed. Steps
+  (ii)/(iii) remain the gate (CUT-AT-PLAN this pass, gated on (i));
+  route page's next increment updated. Not-probed mark CLEARED.]
 - **least_realizer_stewart_floor** — grade: WORTH A NODE (not-probed).
   Posed sub-problem: the fixed-arity anchor-pair elimination lemma —
   couple the supercritical increment Δν banked between consecutive H2
@@ -388,6 +401,23 @@ fan-out landing at the top of its booking.
   Battery: word-surrogate falsification IS the probe's pass condition.
   Filed: routes/least_realizer_stewart_floor/ on L528's ladder.
   consumed: pending.
+  [mark, additive — probe FALSIFIED-AS-PROBED, displayed form only; the
+  realizer fence FIRED. Named brick: the interval-length degeneracy —
+  E = (3^o−2^ℓ)x_s + 2^ℓΓ collapses identically to 2^ℓ(x_{s'}−x_s), so
+  v2(E) = ℓ + v2(x_{s'}−x_s) ≥ ℓ ≥ o ≥ bank: the raw floor is a
+  word-level length tautology (present on every word realizer, hence
+  fence-killed by construction); the normalized floor v2(x_{s'}−x_s) ≥
+  bank is FALSE on both classes (13,513 pairs, integer banks to 19,
+  min excess 0 at every threshold, first breaks bank 1/excess 0 on
+  integer-small AND capped word). WHAT DIED: the displayed fixed-arity
+  consecutive-anchor elimination instantiation. WHAT LIVES: the
+  least-realizer normal form (untested), nonconsecutive-anchor
+  comparisons, value-bearing invariants not reducible to interval
+  length + endpoint congruence. refine: re-posed on the route page —
+  a dock that subtracts ALL interval-length valuation by construction
+  with an integer-only floor absent word-level. Evidence FILED:
+  routes/least_realizer_stewart_floor/evidence/ (main.py bare run exits
+  0, identity + mutation controls fire). Not-probed mark CLEARED.]
 - **sp2_same_type_anchor_recurrence** — grade: WORTH A NODE (not-probed;
   same open complex as the reset route's liminf coupling — AVL = SC_HIRC
   in chain coordinates; SP2 is the strictly smaller question). Posed
@@ -431,6 +461,23 @@ fan-out landing at the top of its booking.
   whether supercritical increments stall near resets, on the capped
   stream + H2-witness orbits. sign-site: the depth bits are bits of x+1
   (the +1 map's seam datum).
+  [mark, additive — PROBED, NO-SIGNAL under the registered
+  operationalization (one-lower-scale Ostrowski windows, causal reset
+  distance, stall = Δν ≤ 0): integer-side association real (near stalls
+  1460/3059 vs far 109/397, strict, persists at scales 5/12/41) but NOT
+  a correlation-not-word-statistics signal — both mandatory word
+  controls are all-near (offset ≤ 1) and stall often (1365/2047,
+  755/2047), so bounded-offset occupancy fires maximally word-level.
+  Depth audit closes the broader inference: every probed statistic is a
+  complete-word functional; missing piece named = the realizer bridge
+  (value-bearing coordinate — least-realizer stabilization defect,
+  integer packing, congruence excess after subtracting interval length —
+  or a proved asymptotic bridge to ladder stabilization); the design law
+  itself is NOT refuted (integer-realizability is itself non-finitary).
+  Note stands worth-a-note; now probed, FILED as
+  leads/class_minimum_inversion/ on L528's ladder per the filing law
+  (probe artifacts stay scratch per plan — no signal, exploratory
+  grade). Upgrade re-specified on the lead page.]
 - **no_published_cap_baseline** — grade: WORTH A NOTE (literature
   verdict, durable). NO published theorem-level cap mechanism at the
   SC_HIRC site; absence structured (measure/dimension lanes vacuous
@@ -490,3 +537,35 @@ filing law. Still pending outside this node's pen: the
 door_hardness_floor price tag AND the new count-level door restatement
 ask (both the parent's pen; both ride the outbox digest). Tranche state:
 see calibration.md.
+
+### Probe-queue execution pass (pre-registered SC_HIRC probes run whole;
+### marks above are this pass's product — no fan-out launched)
+
+Provenance: the three pre-registered probes (anchor-ladder step (i),
+Stewart-floor tabulation, Ostrowski-stall) ran to completion on the
+detached exact-arithmetic seat — verdicts + scripts + tables under
+tmp/experiment/probes/ while scratch survives; the DECISIVE artifacts
+are FILED in-repo (two evidence legs, both bare-run exit 0, cited in
+the marks above). All formulations were sharpened and recorded BEFORE
+output was examined; identity and mutation controls fired where
+registered. No probe output is ungraded.
+
+Cut-at-plan this pass (pricing or gating, never merits — standing rows
+unchanged): the Ψ commitment-profile + non-finitary family-cut fan-out
+(next armed survey question, width 4, F-A/F-B/F-C fenced, re-aimed at
+SC_HIRC(V, W+1)); windowed_coset_minima_survey2 (queue position 3,
+narrowed spec stands); anchor-ladder battery steps (ii)/(iii) (gated on
+step (i) by the route's own registration — (i) now passed, so the gate
+is OPEN for the next probe pass); MIN-GAP (parent directive, off the
+critical path).
+
+Ledger state after this pass: TERMINAL-CLEAN AND PROBE-CURRENT — the
+three worth-a-node routes carry no unexecuted first-probe marks
+(anchor-ladder step (i) survived; stewart-floor displayed form
+falsified with refine re-posed; reset-route liminf coupling remains the
+recorded open content, its probe being the route's open math rather
+than a pre-registered script). class_minimum_inversion is probed and
+filed as a lead. The next probe queue, in value order: anchor-ladder
+steps (ii)+(iii) (gate open), any re-posed stewart dock when a
+candidate invariant exists. Still pending outside this node's pen:
+unchanged (door price tag + count-level restatement, parent's pen).

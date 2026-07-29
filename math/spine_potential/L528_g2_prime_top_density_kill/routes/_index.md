@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T19:33:05Z
+updated: 2026-07-29T22:07:40Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -24,8 +24,9 @@ updated: 2026-07-29T19:33:05Z
 supercritical mass over the pd-anchor ladder — the Denjoy–Koksma/
 Ostrowski proof shape with per-block distinct-integer packing as the
 a.e./all crossing device; reduces the door's remaining obligation to
-the clock-coupling inequality alone. Pre-registered three-step probe;
-not yet probed.
+the clock-coupling inequality alone. Step (i) of the pre-registered
+battery is probed and survived (exact reassembly, machine evidence);
+steps (ii)–(iii) are the open gate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
@@ -63,12 +64,14 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap is
-equivalent to divergence (any rate) of the least integer realizing an
-enemy prefix with given supercritical count — attacked through a
-Q-twisted Stewart floor whose first missing lemma is a fixed-arity
-anchor-pair elimination at tame-constrained S-unit conductors.
-Pre-registered word-surrogate falsification probe; not yet probed.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
+is equivalent to divergence (any rate) of the least integer
+realizing an enemy prefix with given supercritical count. The
+displayed anchor-pair elimination form is FALSIFIED as probed: it
+collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
+tautology, and the normalized floor is empirically false; the
+normal form stands, and the open content is a re-posed
+value-bearing dock.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to

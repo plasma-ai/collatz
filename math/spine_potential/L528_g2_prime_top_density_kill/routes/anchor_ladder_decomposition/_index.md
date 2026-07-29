@@ -5,18 +5,25 @@ desc: |
   supercritical mass over the pd-anchor ladder — the Denjoy–Koksma/
   Ostrowski proof shape with per-block distinct-integer packing as the
   a.e./all crossing device; reduces the door's remaining obligation to
-  the clock-coupling inequality alone. Pre-registered three-step probe;
-  not yet probed.
+  the clock-coupling inequality alone. Step (i) of the pre-registered
+  battery is probed and survived (exact reassembly, machine evidence);
+  steps (ii)–(iii) are the open gate.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:55:00Z
-updated: 2026-07-29T19:55:00Z
+updated: 2026-07-29T22:06:35Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/_index|evidence/]]: Machine evidence for the route's step (i): the exact block
+decomposition of the supercritical mass S(N) at tame endpoints over
+consecutive-pd segments reassembles byte-exactly, with the L325(c)
+telescope, the reset law, and the registered packing envelopes
+checked per block on integer orbits and the capped rational control.
 
 ***
 
@@ -73,7 +80,7 @@ Sign-site: S's terms are positive exactly because c = +1 (the sign datum
 on L146's P2 leg); on the twin the carry changes sign and the CT cell is
 empty — the machinery fails vacuously at c = −1, as the lens requires.
 
-**Kill battery (pre-registered; the route is unprobed until it runs).**
+**Kill battery (pre-registered; step (i) run, steps (ii)–(iii) open).**
 Three steps, falsification-shaped: (i) derive the exact block
 decomposition of S(N) at a tame endpoint over consecutive-pd segments
 from the reset law + L325(c) alone (one page), with an exact-arithmetic
@@ -91,6 +98,20 @@ creature verdicts ride steps (i)–(iii) (the capped stream is the
 creature-side exhibit; the packing price consumes values, never word
 statistics); twin: vacuous (above).
 
-**First increment.** Step (i) alone — the derivation plus the reassembly
-script, filed under this route's `evidence/` when run; everything after
-is gated on its pass.
+**Step (i) stands** (machine evidence under this route's `evidence/`,
+exit 0 = green): the reassembly S(N) = Σ_i (A(N)/3)·Q_i^sc(N) over
+pd-cut blocks holds byte-exactly — committed profile 137 orbit records,
+6,807 tame endpoints, 354,023 blocks, 350,370 genuine consecutive-pd
+reset blocks, zero failures; a wider deterministic run (271 records,
+14,586 endpoints, 690,544 blocks) is clean, and the periodic rational
+control reassembles while correctly receiving no distinct-integer
+packing price. The sharpening the leg makes exact, kept honest here:
+L325(c) telescopes the UNFILTERED block mass only — the
+endpoint-dependent supercritical filter across the anchor and tame
+clocks is precisely the clock-coupling residual of paragraph (c), and
+the decomposition neither assumes nor advances it. Step (i) is
+bookkeeping made exact; the route's open content is untouched by it.
+
+**Next increment.** Step (ii) — the per-block packing-vs-mass comparison
+on honest orbits, with step (iii)'s mechanical-word control beside it;
+both file under this route's `evidence/` when run.

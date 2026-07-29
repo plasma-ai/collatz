@@ -9,12 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T13:53:10Z
+updated: 2026-07-29T22:07:40Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
+published per-class Diophantine cap self-excludes on escaping germs
+(Lagarias's Theorem E excepts exactly the class minimum, and a fixed
+germ is eventually the minimum of its own prefix classes), so a
+proof must read H2 depth certificates against the Ostrowski clock
+of tame returns. One stall operationalization is probed: the
+integer-side association is word-determined; the missing piece is
+a realizer bridge.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
