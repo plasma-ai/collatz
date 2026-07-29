@@ -220,12 +220,59 @@ above `5V/(5 − 2log_2 3)`, and the depth toll summed plus the slope runaway
 of (3) cap the average depth at that same constant; at `V = 0` the
 hypothesis `3d' ≤ 2g` contradicts slope runaway directly. Any attempt on
 this sub-problem must therefore inject a **non-pointwise** clearance budget,
-a **lower** bound on the even-step bank beyond `P > 1`, a mantissa
+~~a **lower** bound on the even-step bank beyond `P > 1`~~ (CLOSED — the
+docket movement below), a mantissa
 constraint from the cofactor lane, or a Diophantine finiteness on the
 unrolled hop equation (the g1 front's live S-unit candidate). This fence is
 machine-checked on the
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]
 lead's evidence.
+
+**Fence 3 docket movement — injection 2 (the even-bank floor): CLOSED, in
+both directions at the ledger level.** The floor law is true and its lower
+comparison is L379's f-bracket, already filed (tier 1, L379's own row;
+L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
+ledger-capped, `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}`, converging
+geometrically whenever the slope excess is linear — **on this route's own
+fence-witness stream** (`g_j = 1`; `d_j = 2` except `d_j = 1` at `j = 2^t`)
+the whole series is certified below 31, so any orbit realising that word has
+a bounded bank; and the bank's divergence is EQUIVALENT to the word
+criterion `Σ_j 2^{−R_j} = ∞` (mechanism kin at tier 1: L325(c)), so the bank
+carries no non-ledger content in either direction. The fence therefore
+*absorbs* injection 2 rather than being escaped by it. Filed at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]],
+tier 0, exact-integer evidence green.
+
+**The three that remain, with their obligation sharpened.** Injections 1
+(non-pointwise clearance budget), 3 (mantissa/cofactor — L428's lane) and 4
+(S-unit finiteness) stay live. Each now inherits a **named restrictive-sign
+consumer**: `reset_toll_ceiling` clause (f) with the bank retained,
+`A^3·3^{3O}·P^3 ≤ 2^{5τ+Q_r}·M^3`. What that changes is the bar — an
+injection must produce *growth* against that display, not merely a bound,
+because a bounded contribution is `O(1)` against companions linear in `τ`.
+
+**The residual corner is a chartered cell of the DIV-face program.**
+Injection 2's entire residue is the corner `Σ_j 1/x_{r_j} = ∞` under NT —
+necessary form: for every `ε > 0`, `R_j < (1+ε)log_2 j` infinitely often
+(sub-logarithmic runaway) — and via this route's own §(2)
+(`CT ⟺ liminf R_p < ∞`) plus the anchor/odd-point run comparison
+(`Σ_odd 1/x ≤ 3Σ_anchors 1/x_r`), that corner is **verbatim the `kill(FD)`
+cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)** — the
+second factor of FLOOR, with a filed reduction (L393(d)) to the two-band
+residual at the `2^j/j^{2+ε}` count shape (cone L330 + L343 + L341 + L535).
+The corner is **`(d,g)`-ledger-satisfiable jointly with NT and H2 at
+`V = 1`**: two explicit words over *this fence's own two block types* land
+inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and an
+adaptive-greedy word, exponent `1/2` — both machine-checked), the
+anchor-coordinate, H2-joint twins of L393(c)'s Terras-lifting fence. So the
+fence this route already carries against ledger-only arguments covers
+injection 2's residue too; **not claimed empty**, and **not a Diophantine
+region** (a vanishing-per-block-`Δ` construction would force the convergents
+of `log_2 3`, but the witnesses need none). Consequence for aiming: the
+corner belongs to the DIV-face program's two-band residual, which consumes
+Archimedean content exactly as this route's design law requires — it is not
+fresh territory for a CARRY-face pose, and if `kill(FD)` lands, the bank is
+bounded on the whole CARRY face and injection 2 is dead permanently.
 
 ## The posed sub-problem
 

@@ -5,18 +5,32 @@ desc: |
   area's named missing object, now with its fixed bar stated on the
   clearance currency — cost denominated in even steps and mantissa
   bank along the canonical next-pd witness windows, never in window
-  length — and a fragment ledger opened by the bounded-recycling
-  exclusion.
+  length — clause 1 now REPAIRED: the stated cost vocabulary is
+  provably empty (per-window, stretch-rate, and per-hop forms all
+  closed by executed witnesses), so a candidate must inject
+  arithmetic content and may target the exit price of the
+  near-critical regime alone. A fragment ledger carries the
+  bounded-recycling, bounded-bank, and flat-face exclusions
+  (surviving complement: the unbounded bank on the drop rail), with
+  the exact price displays and the B-a obstruction record.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T15:10:00Z
+updated: 2026-07-29T20:51:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1: the
+near-critical per-window witness family (cost < 3 at unbounded
+clearance, both endpoints globally pd), the iterated staircase
+(accumulated cost < 3L at demand exponential in L, realized by an
+exact convergent seed), and the stretch ledger (clearance and even
+steps split one budget; the mean-depth corollary) — exact integers,
+mutation-controlled.
 
 ***
 
@@ -34,6 +48,11 @@ the standing budget closes H1 on the repaired form directly.
 
 ## The bar (fixed before pricing; sole owner: this front)
 
+Row citations on this page read the repaired rows (L577's inclusive
+one-block recursion; L578 with the O = 0 branch; L579 inventory-scoped;
+L580 source-honest) — the consumed fragments are exactly the ones that
+survived the pooled verify pass.
+
 The door opens only on a claim of record `C` — candidate-proof rung or
 better, runnable evidence beside it — satisfying ALL of:
 
@@ -44,6 +63,149 @@ better, runnable evidence beside it — satisfying ALL of:
    denominated in even steps `E_n` and/or mantissa-bank increments
    `|Δ log2 m|` — never in window length `τ` alone. The bound must be a
    function `φ(Q)` with `φ(Q) → ∞` as `Q → ∞`.
+
+**CLAUSE 1 IS REPAIRED — the per-window form is unsatisfiable
+(obstruction of record, tier 0, witnesses executed).** No function `φ`
+with `φ(Q) → ∞` bounds the per-window cost `E + |Δ log₂ m|` from below on
+canonical next-pd witness windows. Witness family (uniform in `d ≥ 6`):
+with `d' = ⌈d·log₂3⌉` (exact: least `k` with `3^d ≤ 2^k`), let `m` be the
+least odd solution of `3^d·m ≡ −1 (mod 2^{d'+1})` with
+`v_2(3^d·m + 1) = d' + 1`, and take the seed `x_0 = 2^d·m − 1`. The first
+two anchors are both **globally pd**, the window between them has
+`E = 1`, and THEOREM U's `m_1·2^{d'+1} = 3^d·m_0 + 1` with
+`2^{d'−1} < 3^d ≤ 2^{d'}` gives `m_1 < m_0 < 4·m_1`, i.e.
+`|Δ log₂ m| < 2`, while `Q = 3d' − 2 → ∞`. Executed rows (exact integers,
+orbits run to 1):
+
+| `d` | `d'` | `Q` | `E` | `\|Δlog₂m\|` | pd(src), pd(dst) | seed bits | steps to 1 |
+|---|---|---|---|---|---|---|---|
+| 6 | 10 | 28 | 1 | [1.4844, 1.5000] | True, True | 18 | 89 |
+| 10 | 16 | 46 | 1 | [1.1406, 1.1562] | True, True | 26 | 232 |
+| 20 | 32 | 94 | 1 | [1.2969, 1.3125] | True, True | 53 | 306 |
+| 40 | 64 | 190 | 1 | [1.5938, 1.6094] | True, True | 103 | 846 |
+| 80 | 127 | 379 | 1 | [1.1875, 1.2031] | True, True | 206 | 1859 |
+
+Mechanism: near-critical landing (`d' = ⌈d·L3⌉`, gap 1) makes both the
+even-step count and the bank increment `O(1)` while the clearance is
+`≈ 3·L3·d`. The financing of a single large clearance comes from the
+**value**: L578(b)'s cap is satisfied with room because `log₂ x_e` is
+large (L578(f)'s scope statement, in force).
+
+**The accumulated reading dies too (iterated near-critical staircase).**
+For every `L`, iterating the same hop (`d_{i+1} = ⌈d_i·log₂3⌉`, gap 1)
+gives `L` consecutive next-pd windows each with `E = 1` and
+`|Δ log₂ m| < 2`, all endpoints globally pd, and `Q_i = 3d_{i+1} − 2`
+growing geometrically — accumulated cost `< 3L` against accumulated
+demand `Σ Q_i ≍ 3·log₂3·d_L`, exponential in `L`. So no stretch-rate law
+`Σcost ≥ φ(ΣQ)` or `Σcost/N ≥ φ(min Q)` holds either. Executed:
+`d_0 = 3`, 8 levels, word length 370 → a 369-bit seed reaching 1 in
+3,003 shortcut steps, realized depths `[3,5,8,13,21,34,54,86,137]`,
+per-window `Q = 13, 22, 37, 61, 100, 160, 256, 409`, accumulated cost
+`< 19.09` against `Σ Q = 1058`. (Realizability with pd for arbitrary
+`L`: the prescribed scores strictly decrease,
+`B_{i+1} − B_i = 3d_{i+1} − 5d_i − 2 ≤ −c·d_i + 1 < 0` for `d_i ≥ 5`,
+and the parity-cylinder completion note supplies the tail; the executed
+`d_0 = 3` start is covered by the direct global-pd check on the realized
+orbit.)
+
+**And the even-step column is an ANTI-cost in the accumulated ledger.**
+On any stretch of consecutive all-pd anchors with `Q_n > 0`,
+`Σ_{n<N} Q_n + 2Σ_{n<N} g_n = 3Σ_{n≤N} d_n − 3d_1` exactly (sum the
+unclipped reset identities). Clearance and even steps split ONE budget at
+rate 2:1, so more clearance forces FEWER even steps: an accumulated
+even-step lower law contradicts the ledger rather than merely lacking a
+proof. Corollary worth keeping: if `Q_n > V` on such a stretch then
+`3Σd_n > (N−1)(V+2) + 3d_1`, i.e. mean depth `> ≈ V/3` — sharper than
+the pointwise `d ≥ Q/5` of L578(e).
+
+**Therefore, of clause 1's stated cost vocabulary, nothing survives:**
+
+| column | status |
+|---|---|
+| even steps, per window | closed (`E = 1` at unbounded `Q`) |
+| even steps, accumulated | closed (an anti-cost, by the stretch ledger) |
+| bank increment, per window | closed (`\|Δlog₂m\| < 2` at unbounded `Q`) |
+| bank increment, accumulated / stretch rate | closed (`< 3L` at demand exponential in `L`) |
+| any per-hop functional of `(d, g, d', m, m')` | closed (≡ the reset entry, by the per-hop closure below) |
+| height `log₂ x_e` / bank LEVEL | **the only column left open** — but L578(b)–(d) already give the exact unconditional cap there, compatible with H1 on every divergent orbit (L578(f)) |
+
+**The refuting mechanism is divergent-side self-terminating (exact;
+composition of surviving fragments).** Along both witness families the
+bank strictly decreases (`m_{i+1} < m_i`, the exact bracket above), so an
+infinite tail of such hops on any orbit would have `g_n ≤ 1` and
+`m_n ≤ m_N`: a bounded-(g, m) anchor tail, which
+[[g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv) excludes on
+every divergent orbit. The configuration that kills every unconditional
+cost law therefore CANNOT persist on the divergent side: a divergent
+orbit leaves the near-critical gap-1 non-increasing-bank regime
+infinitely often. **The door's sharpened question (claim-sized, the next
+pose's natural target): price the EXIT** — at the hop where a maximal
+near-critical gap-1 non-increasing-bank stretch ends, either `g ≥ 2`
+(where the cofactor law is non-vacuous — every wild `gcd > 1` hop sits
+there) or the bank increases (the drop rail's free direction, closed per
+hop by the per-hop closure below); what does the exit hop pay, in which
+currency, and does the payment accumulate along H1? An H1-conditional law
+needs only this exit price; the regime itself is already excluded as a
+tail. Exit density is NOT claimed: L579(iv) yields exits infinitely
+often, and arbitrarily long finite near-critical stretches remain
+possible on divergent orbits (F-1's first-depth reading prices them).
+
+**Clause 1 is therefore replaced, not patched.** A candidate must inject
+arithmetic content — the cofactor law `gcd(m, m') | 2^g − 1` (L428),
+S-unit finiteness (L580), or a non-pointwise clearance budget — and may
+use the accounting only as bookkeeping around that injection. This is the
+reset-toll pre-kill screen's injection list, now the **only** remaining
+shape rather than one option among several. And the injection must be
+GLOBAL: adjoining the cofactor law `gcd(m, m') | 2^g − 1` as a per-window
+or per-stretch hypothesis repairs nothing, because on both refuting
+families every window has `g = 1`, where the carry is `2^1 − 1 = 1` and
+consecutive mantissas are forced coprime — the witnesses satisfy every
+consequence of the cofactor law, so cofactor-conditioned local laws are
+refuted by the same witnesses verbatim. (Census, exact integers, 152,980
+wild anchor hops: the identity holds with zero violations; 16,632 hops
+have `gcd(m, m') > 1` and every one has `g ≥ 2`; mutation control
+`gcd | 2^g + 1` fires 16,632 times.) The cofactor lane's live use is
+cross-hop arithmetic — the coset/equidistribution frame — never a local
+bar repair. Any candidate whose cost side lives entirely in
+`(E, Δlog₂m)` is dead on arrival and should be graded so without pricing.
+
+**And clause 1 additionally forbids per-hop functionals outright (the
+per-hop closure).** For a single anchor hop,
+`3(Δlog₂m − ε) = 3(L3·d − d' − g)` is a function of the integers
+`(d, g, d')` alone (substitute THEOREM U into the log), so the
+score-drop/bank identity
+
+    B(ρ) − B(ρ') = 3·Δlog₂m + c·d + 5g − 3ε = 5d + 2g − 3d'      (c = 5 − 3·L3)
+
+collapses to the integer identity, and `(3d' − 2g) + 5g = 3(d' + g)`
+shows L577(C)'s reset entry and the bank currency carry identical per-hop
+information — up to the telescope slack `0 < ε < log₂(1 + 2^g/3^d)` (the
+even-bank slack). Since the hop is autonomous (L577(D)), any per-hop law
+is a statement about one pair `(d, m)` and dies to one realizing pair.
+This is the exact form of the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
+ceiling]] for the per-hop class.
+
+**Obstruction record (dead candidate, do not retry).** The LOCK-ratchet
+linear law `E + (Δlog₂m)_+ ≥ ((5 − 3·L3)/5)·Q` is refuted on the flat
+family (`3d' = 5d + 2g`) at `(d, g, d') = (13, 2, 23)`, `Q = 65`, by the
+explicit 56-bit convergent orbit `46856990301342269` (reaches 1 in 333
+shortcut steps; the four scheduled anchors are globally pd; certificate
+`3^195 < 2^315`, i.e. `3^13 < 2^21`). Every flat hop lies inside L381
+LEMMA LOCK's own regime (`2·E·m_B ≤ X_f` with `X_f = 2x_j`, since
+`g·m' ≤ 2^{d'}m' − 1`), and THEOREM U with `3^5 < 2^8` forces `m' < m` on
+**every** flat hop (`5(d'+g−1) ≥ 8d ⟺ d + 25g ≥ 15`), so the family
+refutes every local law `E + (Δlog₂m)_+ ≥ φ(Q)` with `φ → ∞`. **LOCK
+fixes a landing level, not an increment direction**; and note the
+positive-part reading was bar-failing from the start, since this bar's
+currency is the absolute value. Restricting such a law to divergent tails
+by fiat is not a repair — it is the globality gap restated.
+
+Executed evidence for every display above, exact integers with mutation
+controls: `evidence/bar_currency_witness.py` (the per-window witness
+family), `evidence/iterated_staircase_witness.py` (the staircase),
+`evidence/stretch_ledger_check.py` (the stretch ledger and mean-depth
+corollary).
 
 2. **Quantifier discipline (mechanical).** Hypothesis exactly H1's reduced
    form — for every `V`, eventually every pd anchor has `Q_r > V` (TENDING;
@@ -73,7 +235,16 @@ better, runnable evidence beside it — satisfying ALL of:
    fails, the bound must not fire) and the `g ≡ 1` escape schedule
    `d_n = n + 2` (every anchor pd, `Q_n = 3d_n + 1 → ∞` — where the bound
    must fire and its growth be visible). A candidate whose harness cannot
-   run these three is not priced.
+   run these three is not priced. FOURTH MANDATORY SCHEDULE (the
+   strongest): the **near-critical staircase** — `d_{i+1} = ⌈d_i·log₂3⌉`,
+   `g_i = 1`, all anchors pd, `Q_i = 3d_{i+1} − 2`. A candidate that
+   fires on it is refuted outright, since the schedule is realized by
+   explicit positive convergent orbits with `E = 1` and `|Δ log₂ m| < 2`
+   per window at unbounded `Q`. Harness: `d_0 = 3` with 8 levels gives
+   the 369-bit seed of the repaired clause 1; the word is built by
+   parity-cylinder lifting with a **trailing even letter** (without it
+   the last run over-runs the prescribed depth — a realized depth of 22
+   for a prescribed 21 is the recorded failure mode).
 
 **Fragment ledger (partial credit; moves the docket, never opens the
 door).** An unconditional exclusion of a named structural sub-family of the
@@ -83,11 +254,175 @@ exactly. Ledger so far:
 - **F-1 ([[g1_tower/L579_bounded_recycling_exclusion/_index|L579]], tier
   read live):** bounded gaps + bounded mantissa bank — excluded fence-free
   past the explicit depth `d*(G, M)`; a gap-bounded stretch of length
-  `> ⌈B/2⌉²·G` forces its first depth `<= max(D_0, G, d*(G,B))`, so
-  sustaining one from first depth `d` needs bank `B > c·sqrt(d/G)`.
+  `> ⌈B/2⌉²·G` forces its first depth `<= max(D_0(G,B), G, d*(G,B))`
+  (exact, effective); on inventories where the `d*` term dominates this
+  is `B` on the order of `sqrt(d/(α·G))`, `α = log_3(log_2 3)` — the
+  explicit-constant form is not carried (L579's row states the
+  inventory-scoped asymptotics).
   Surviving complement: unbounded bank, or unbounded gaps, or bounded data
   recurring only in sparse non-consecutive patterns
   ([[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory).
+- **F-2 ([[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]], tier
+  read live; conditional on the cited Evertse import, ineffective):**
+  bounded mantissa bank — excluded on ALL anchors with no gap hypothesis:
+  for every fixed `M`, only finitely many consecutive-anchor hops have
+  both endpoint mantissas `≤ M` (so `> M` anchors have lower density
+  `≥ 1/2` and `limsup m_r = ∞`), and for every fixed `(M, K)`
+  bounded-bank returns within `K` hops die out — return-hop distance
+  `→ ∞`. Strictly deletes F-1's gap hypothesis on the bounded-bank
+  corner; the trade (elementary + effective vs. ineffective) is recorded
+  on both cards. **Surviving complement after F-2, named exactly: the
+  unbounded mantissa bank — one branch** — concretely, low-bank anchors
+  recurring only at hop distances tending to infinity, through high-bank
+  excursions. On the pd substream, consecutive low pairs are the corner
+  the
+  [[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion
+  route]] addresses (import-gated, unverified — a fragment candidate,
+  not yet a fragment); single-sided low returns remain fully open.
+- **F-3 (this front, tier 0, elementary + effective): the flat-face bank
+  price** (full account and evidence on
+  [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|the
+  flat-face lead]]). Every flat hop (`3d' = 5d + 2g`, i.e. zero score
+  drop, the maximal clearance face `Q = 5d`) satisfies
+  `(2m)^15 > 2^{d + 25g}`, hence `log₂ m > (d + 25g)/15 − 1`; in
+  particular no flat hop has `m = 1` (a Mersenne-type anchor can never
+  hop flat). A maximal run of `L` flat hops landing at depth `D` from
+  source bank `m_0` obeys
+  `log₂ m_0 ≥ (c/3)Σd_i + (5/3)Σg_i − Σε_i` (equality only if the run
+  lands at bank `m_L = 1`) and strictly
+  `log₂ m_0 > (c/5)·D − log₂(L+1)`, so
+  `D < 25·(log₂ m_0 + log₂(L+1))` (certificates `3^5 < 2^8` for
+  `c > 1/5`, and L579(vi)'s `Σε_i < log₂(L+1)` on distinct-value
+  orbits). Surviving complement, named exactly: the **drop rail** — hops
+  with score drop bounded away from 0, which the Archimedean clock funds
+  for free
+  ([[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]'s
+  wall) and which the per-hop closure above shows no per-hop currency
+  can charge. Evidence: 347,947 anchor hops over 20,000 odd seeds plus
+  eight fixed extras, 18,868 flat hops, zero failures, four mutation
+  controls firing; of 18,863 maximal flat runs, 18,861 have length 1 and
+  the only longer ones are the two engineered parity-cylinder lifts
+  (length 3 at 29 source-bank bits, length 4 at 55).
+
+## The price displays (tier 0, author-recorded; the exact account the
+rate law must beat)
+
+Setting: consecutive pd anchors `p_n` past L577's initial-segment fence,
+depths `δ_n`, mantissas `m_n` (`M_n = log2 m_n`), canonical next-pd
+witness windows (`τ_n = O_n + E_n`), clearances `Q_n`, absolute
+suffix-record scores `S_n = 3δ_n − 2p_n` (L578(e)); over a multi-window
+stretch `[p_a, p_b)`: `H` all-anchor hops, `A` total source depth, `E`
+total even mass, `L = A + E = p_b − p_a`, `ε` the L579(vi) telescope
+error, `c = 5 − 3·L3`, `c_6 = 5 − 3·log2(19/6)`.
+
+- **The per-anchor payment display.** At every positive-clearance pd
+  anchor of a divergent orbit past the value-floor index,
+  `3·M_n + (S_n − S_{n+1}) ≥ c_6·(δ_n + τ_n) − 3`: the clearance's
+  elapsed cost is paid out of exactly two archimedean accounts — the
+  mantissa bank and the record drop — with no third term. Carried by
+  L578(b) composed with L578(c)'s value-floor input (`c − 3·log2(19/18)
+  = c_6`; citation discipline: never L578(c)'s own display, which drops
+  the `Q_r` term) plus L577(D)'s run identity; `S_n − S_{n+1} = 5δ_n −
+  Q_n` from L578(e). Its sharper integer form is checked on the map's
+  evidence (the mantissa/record-margin pinch,
+  [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]]).
+- **The exact increment ledger (all-anchor index, no H1).**
+  `S_a − S_b − 3·(M_b − M_a) = c·A + 5E − 3ε = c·L + (5 − c)·E − 3ε`,
+  with `0 < ε < log2(H + 1) ≤ log2(E + 1)` — the error index is the
+  ALL-ANCHOR hop count `H`, never the pd-interval count (L579(vi) counts
+  hops; intervening non-pd anchors make `H` larger) — sharpening to
+  `S_a − S_b − 3(M_b − M_a) > c·(p_b − p_a)`. Two filing disciplines,
+  both load-bearing: (1) the pd-indexed substitution
+  `Σ(5δ_n − Q_n) = S_a − S_b` requires POSITIVE clearance at every
+  intervening pd interval (it fails on zero-clearance chains — counted,
+  never hidden, on the map's evidence); (2) a pd-indexed sum of the
+  per-anchor display produces bank LEVELS, and the only legal endpoint
+  substitution is summation by parts
+  (`Σ M_n = N·M_b − Σ (n−a+1)·(M_{n+1} − M_n)`) — an unweighted
+  replacement of `Σ M_n` by `M_b − M_a` is FALSE. All four forms are
+  checked exactly on the map's evidence (the composed-ledger checks).
+- **Average-demand display (tier 0; an average, NOT the pointwise bar —
+  compatible with cofinally many bounded `Q_r`).** On any divergent
+  slope-runaway orbit (the named face: `Σg_j < (log₂3 − 1)Σd_j`
+  eventually), summing the reset entries of the repaired one-block
+  recursion gives, eventually,
+  `Σ_{j≤n} Q_{r_j} ≥ (5 − 2·log₂3)·Σ_{j≤n} d_j − 3d_1 + 3` (certificate
+  `3^5 < 2^8`, so the coefficient exceeds 9/5). The constant-free display
+  `ΣQ ≥ (5 − 2log₂3)Σd` needs the strictly stronger growing-margin face
+  (`… − W` for every fixed `W`), which no corpus row supplies — on the
+  named face the additive `−3d_1 + 3` is part of the claim. Partial
+  credit under bar clause 2; opens nothing. (Adopted from the root's
+  staged derivation, adversarially walked on this front.)
+- **H2-overlap, run and stated:** every display above survives weakening
+  H1's TENDING hypothesis (divergence only, or H1 only through positive
+  clearance) — by bar clause 2 they open nothing; they are the price
+  board the rate law must compose against.
+
+## The exact B-a obstruction, and the two no-gos
+
+**Where the rate law fails today.** Solving the increment ledger for the
+bank change over any pd stretch:
+
+    3(M_b − M_a) = S_a − S_b − c·L − (5 − c)·E + 3ε,
+
+the only term that can force the right side up is the score drop
+`S_a − S_b` — and the record drop is UNIVERSAL and free: on every
+divergent orbit `S_b < S_a + 3M_a − c·(p_b − p_a) → −∞`, by the
+archimedean growth cap with LOCK's `δ ≤ log2(x+1)` alone — the same rate
+`c` as the demand, by two lines that never touch anchor arithmetic. So no
+standing row upper-bounds the drop below the cost, and the route "exclude
+sustained DROP on a divergent H1 orbit" is DEAD (walling brick a theorem;
+the walled route is
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]).
+
+**The two no-gos that shape any future candidate.**
+
+1. *Pairwise-Diophantine instruments cannot be the rate law* (structural
+   reading — prose judgment with two theorem-backed components). Call an
+   instrument pairwise-Diophantine if its only orbit input is, per anchor
+   pair, `(O, E, ν, m_A, m_B)` and its conclusion comes from a lower
+   bound on `|m_A·3^O − m_B·2^ν|`, equivalently on `‖O·L3 − β_u‖` —
+   L328, L376, L381/K5, the Matveev three-log table, and any Baker/Yu
+   effectivization of the S-unit exclusions are all of this shape. Every
+   `(d, g, D)` triple is locally realized (L379 L-dagger's forward
+   corollary, below), and height non-uniformity is forced: given `d, m`
+   and any `h`, `m' := round(m·3^d/2^h)` gives
+   `|m·3^d − m'·2^h| ≤ 2^{h−1}`, so any pairwise lower bound must degrade
+   in the mantissa bits — and the fragment ledger's single surviving
+   branch (unbounded bank) is exactly where the class dies. The rate law
+   must consume the recursion `m ↦ m' = (3^d·m + 2^g − 1)/2^{g+d'}` under
+   pd-record conditioning — cross-hop and dynamical.
+2. *The per-hop "bank price of a landing depth" is an identity, not a
+   law.* From THEOREM U, exactly `(log2 m + log2 m') − d' = 2·log2 m' +
+   g − d·L3 − log2 f` with `0 < log2 f < 1`: a deep landing can be
+   financed by a deep SOURCE instead of bank, and a deep source is free
+   (with both mantissas bounded the pinch is already filed and elementary
+   — L579(ii), no transcendence input). The measured slope-1 floor
+   `min bits = D + 2` over landing depths is the `2^N − 3` top-boundary
+   family's own signature (the standing enemy), not a law — the `m' = 1`
+   family (`3^d·m = 2^{g+d'} − 2^g + 1`, e.g. the anchor 27) breaks it
+   outright. Deep landings price nothing per-hop; only SUSTAINED depth
+   growth is priceable — L579(ii)/(iii)/(v)'s face, whose non-consecutive
+   version is L427(b), where F-2's bridge leg lands the first qualitative
+   rung. This re-derives, from the other side, the standing fence against
+   per-hop L328 pricing: that instrument prices the wrong object.
+
+**The exact missing input (unchanged in kind, sharper in address):** a
+pd-history-conditional, moving-threshold recurrence bound for
+NONCONSECUTIVE low-bank returns — after conditioning on the record event
+and prior hop data, a low return after a high excursion must have
+summably small access to the exact classes
+`3^d·m ≡ 1 − 2^g + 2^{g+d'} (mod 2^{g+d'+1})` — uniform at a threshold
+moving with `Q_n`, with the carry sign and LOCK/coset representatives
+retained. It must consume TENDING precisely to prevent sparse low
+returns; an argument seeing only arbitrarily-large `Q` belongs to L528.
+Ghost comparison: L34's ghost has neither finite-prime support, nor a
+nondegenerate unit relation, nor oriented integral trace access to those
+cosets. The nearest staged candidate on this address is the
+[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion
+route]] (consecutive low pairs only; import-gated; its named residue —
+single-sided returns, pair-max localization, levels → increments — is
+the distance to bar clause 1).
 
 ## Why this bar and not a weaker one (rationale, each fact carried by its
 row or lead)
@@ -113,7 +448,15 @@ row or lead)
   LEMMA L-dagger's forward corollary), and the two-completion cut criteria
   are unsatisfiable on positive orbits (the
   [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut-criterion
-  wall]]). What remains is a cross-hop, pd-history-conditional statement in
+  wall]]). And the fiber face is closed late: on the H1 witness stream,
+  every late consecutive-pd pair is ON its ratio's exceptional fiber
+  (`X > 41.2·ℓ²` eventually —
+  [[g1_tower/L381_u2_collar/leads/witness_stream_eventually_on_fiber/_index|the
+  witness-stream lead]], completing
+  [[g1_tower/L381_u2_collar/leads/fiber_condition_is_the_telescope_error/_index|the
+  fiber-condition identity]]), so K5-style off-fiber selection can never
+  fire there; only arithmetic lower bounds on `‖O·L3 − β_u‖` act on that
+  face. What remains is a cross-hop, pd-history-conditional statement in
   the even-step/bank currency — exactly this bar.
 
 **Discipline.** The shell's do-not-weaken warning is load-bearing: a rate

@@ -51,13 +51,16 @@ the sponsor's own words, verbatim:
 Scope: the solve campaign at the full program ceiling, the sub-50K aim binding
 what gets armed; the no-idle term (until the conjecture is solved every node has
 a job — the attack invariant of `wiki/nodes/steps.md`); no pushes; the captain
-holds commit authority on this repository for this mandate's duration (the
-blessing above supersedes sponsor-only commits; pushes stay forbidden); the
-port-return clause (a significant issue that cannot be easily remedied brings
-the ship back to port — orderly fractal shutdown, morning repair, re-launch on a
-fresh go); the tool-source freeze for the run (pinned non-editable PyPI installs
-in both resolving envs, re-checked at wind-down). Commit authority spends when
-the mandate ends.
+holds commit authority on this repository as a STANDING campaign grant — the
+sponsor made the blessing permanent in session ("Yes commit blessing is
+permanent (and I'd even commit to amend the directive that says otherwise,
+wherever it exists)"), superseding the original overnight scoping and the
+spends-when-the-mandate-ends line; pushes stay forbidden; periodic screened
+root→main merge-ups are sponsor-approved (the integration gate's screen fires at
+every one); the port-return clause (a significant issue that cannot be easily
+remedied brings the ship back to port — orderly fractal shutdown, repair,
+re-launch on a fresh go); the tool-source freeze for the run (pinned
+non-editable PyPI installs in both resolving envs, re-checked at wind-down).
 
 **Same-sitting amendments, the sponsor's words verbatim:**
 
