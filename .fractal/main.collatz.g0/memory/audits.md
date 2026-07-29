@@ -151,3 +151,25 @@ leans on L568 (fence held).
 seats archived the 2.1 records before writing); no compute left
 running (checked at RESOLVE, re-checked here: no venv python
 processes).
+
+**Filing note:** the evidence port surfaced one further arithmetic
+nit in this seat's own repair — the coarse ln-3 lower bound (1.0986)
+is too loose to certify the monotonicity threshold for the constant
+93871 — resolved by replacing the calculus step with a discrete
+staircase closure (x = q_14 3^t s gives log3 x <= 15.724 + t against
+x >= q_14 (1 + 2t); base and step are two integer comparisons), which
+is what the filed proof and evidence carry. The REVIEW filing commit
+is `92e35f0` (made before this token, so the token certifies the
+post-filing surface COMMIT re-verifies).
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 92e35f0, leaving no
+uncommitted claim-bearing diff), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

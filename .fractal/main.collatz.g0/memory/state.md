@@ -88,6 +88,58 @@ the c*-realization strengthening).
     committed yet. Too early to grade — on track as launched. First
     real trajectory judgment lands when its iteration 1 commit
     arrives.
+  - MANAGE 2.2 census: HEALTHY, producing. Iteration 1's SURVEY ran
+    48.6 min at $91.37 (real fan-out); graded-leads ledger radioed
+    (02AA39D5, prio 7 — its area2_shell_battery lead independently
+    corroborates L576's computational base; consumed with credit);
+    REVIEW in flight within timeout. Spend $200.66/750 recorded —
+    burn runs ~2x the $110/iter plan price via the fan-out's
+    sub-agent billing; at this rate the tranche buys ~3.5 iterations,
+    and the $375 (50%) judgment mark lands mid-iteration 2: judge
+    reorganization-vs-extension there. **Sponsor rulings 1+2 verified
+    on the LIVE config** (step_timeout 2h, sleep None — operator
+    edits confirmed on disk; the copy in my branch is the stale init
+    snapshot). Re-aim radioed post-REVIEW (85D984CB): area-3
+    staircase mechanisms, the magnitude-2 component, gcd quotient
+    control, the twin-area convention; residue programs + return-time
+    stay live. Future scout seeds: UNPACED (no --sleep) + 2h
+    step-timeout, both terms in the seed.
+
+## Commissioning record — verify_corner_rows (docket #1, in flight)
+
+- **Vehicle**: `main.collatz.g0.verify_corner_rows`, verify-profile
+  steward (five canonical fences, verify fills), started
+  2026-07-29T17:02Z. Frozen artifact: branch `main.collatz.g0`,
+  commit `92e35f0948…b4b0`.
+- **Docket, binding order**: L575 → L573 → L574 → L576 (batch-internal
+  citations: L573/L574 cite L575's fence; L576 last, heaviest — its
+  verdict is on the dossier, highest-risk surfaces named in its seed
+  and roadmap).
+- **Pricing arithmetic (the record)**: cap $150 vs author spend ~$135
+  → 25% ≈ $34, floor max($50, $34) = $50, sized ×3 for the four-row
+  pooled docket with heavy evidence re-runs → **$150**;
+  `--max-iter-cost` $75; step timeout 2h; 0/0/0 leaf; `--no-sync
+  --local`; scope math.
+- **Seed battery at spawn**: five fences byte-diffed whole vs canon —
+  only the four slot fills diverge; pins verified (EXECUTE
+  codex/gpt-5.6-sol/max detached; others claude/claude-fable-5/xhigh);
+  brace grep clean; codex math_prompt byte-identical to fence, config
+  key above first section; NODE.md greps green (commit sentence,
+  fleet term ≥-glyph verbatim, seed block byte-equal, charge subjects
+  = docket ids + pinned commit). Two defects caught-and-fixed
+  PRE-START (wrapped commit sentence; `>=` paraphrase of the fleet
+  term).
+- **Subscription forensics**: auto-wired rows (my outbox + public)
+  created at start 17:02:18Z, removed by parent-side backstop before
+  the child's first PLAN, table verified EMPTY, zero messages
+  consumed — **blind held** (caught-and-fixed, recorded). The seed's
+  first-plan self-check remains in force.
+- **Grading**: I grade the report against the contract per claim; the
+  ROOT countersigns seed-exclusion compliance and report grading
+  before any tier assertion (author = commissioner conflict; the tier
+  move is the countersigner's act). Countersign request rides COMMIT
+  2.2's outbox.
+- **50%/75% judgment marks**: $75 / $112.50.
 
 ## Spawn battery (captain's checklist, in force)
 
