@@ -242,6 +242,21 @@ statement shells; no tier rides any of them.
    rung, all but finitely many rungs with summable slack, or one sufficiently
    deep rung with orbit-uniform constants; its RIDER prevents spending the
    apparent margin before that quantifier and the conductor weld are proved.
+   RE-PRICED against the owning front's refutation certificates (its
+   forced-window reduction route, walled on the front's board with exact
+   certificates): the residual read as "a lower bound on a windowed
+   \(\langle2\rangle\)-coset minimum" is refuted over both forced-window
+   families as specified — L557's \(3^q\) decider is dead outright (at
+   logarithmically short runs every representative obeys
+   \(\mathrm{rep} < 3^{\tau} < 2^j\), so no lower bound of any strength
+   decides), and the S-unit family's window attains its minimum AT its
+   anchor, with tuples realized by orbits that reach \(1\), so the intended
+   bound is false over the family as specified. Design rule binding every
+   successor: the orbit's residue must sit strictly inside the window, or
+   the pinch is definitionally absent — a divergence-only word-condition
+   cut is the only repair shape. The windowed lower bound this entry
+   demands must be posed on windows meeting that rule; any pricing of this
+   entry that predates the rule is stale.
 
 10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
     adoption and the lanes' scope debts (owner:

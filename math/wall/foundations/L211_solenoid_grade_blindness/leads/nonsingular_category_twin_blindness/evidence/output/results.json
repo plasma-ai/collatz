@@ -1,0 +1,152 @@
+{
+  "C5_bridge_identities": {
+    "marked_steps_checked": 12240,
+    "max_theta_seen": "1152715613474752327/1152921504606846976"
+  },
+  "C5_defect_bound": [
+    {
+      "bound_survives_repeats": false,
+      "defect_sum_over_distinct": 0.5172476663663078,
+      "defect_sum_with_repeats": 10.183914333032975,
+      "distinct_odd_values": 42,
+      "distinct_value_bound": 0.9502005437535862,
+      "odd_steps": 71,
+      "start": 27
+    },
+    {
+      "bound_survives_repeats": false,
+      "defect_sum_over_distinct": 0.5272620738530859,
+      "defect_sum_with_repeats": 3.8605954071864192,
+      "distinct_odd_values": 63,
+      "distinct_value_bound": 1.0177758749960855,
+      "odd_steps": 73,
+      "start": 703
+    },
+    {
+      "bound_survives_repeats": false,
+      "defect_sum_over_distinct": 0.4425440394247216,
+      "defect_sum_with_repeats": 2.109210706091388,
+      "distinct_odd_values": 67,
+      "distinct_value_bound": 1.0280353211665083,
+      "odd_steps": 72,
+      "start": 9663
+    },
+    {
+      "bound_survives_repeats": true,
+      "defect_sum_over_distinct": 0.0008877180977592419,
+      "defect_sum_with_repeats": 0.0008877180977592419,
+      "distinct_odd_values": 78,
+      "distinct_value_bound": 1.0533709501797635,
+      "odd_steps": 78,
+      "start": 77671
+    }
+  ],
+  "C5_harmonic_bound": {
+    "max_r_checked": 200000,
+    "tightest_margin": 0.09026666666666666
+  },
+  "C5_l189_corridor": [
+    {
+      "corridor_respected": true,
+      "l189_floor": 0.22707036017242144,
+      "prefix_max_multiplier": 61.57882833480835,
+      "start": 27
+    },
+    {
+      "corridor_respected": true,
+      "l189_floor": 0.00872105223990808,
+      "prefix_max_multiplier": 138.5523637533188,
+      "start": 703
+    },
+    {
+      "corridor_respected": true,
+      "l189_floor": 0.000634471667665878,
+      "prefix_max_multiplier": 2805.6853660047054,
+      "start": 9663
+    },
+    {
+      "corridor_respected": true,
+      "l189_floor": 7.893421900909451e-05,
+      "prefix_max_multiplier": 7101.891082699411,
+      "start": 77671
+    }
+  ],
+  "C5_l63_transport": {
+    "correspondence": "m T-steps with r odd  <->  C-cut k = m + r, a = r, e = m",
+    "identity": "n_p = n_0 M_p P_p  (L63(i), tier 1)  ==  n_k = E_k e^{D_k}",
+    "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 1)",
+    "packing_cap_cuts_checked": 95,
+    "pairs_checked": 130
+  },
+  "C5_twin_identity": {
+    "marked_steps_checked": 320,
+    "orientation": "E_k >= n_k"
+  },
+  "C6_basis_dependence": {
+    "basis_2_3_thresholds": [
+      1,
+      2,
+      3,
+      8,
+      19,
+      65,
+      84
+    ],
+    "basis_2_6_thresholds": [
+      1,
+      2,
+      3,
+      5,
+      13,
+      31,
+      106
+    ],
+    "cap": 120
+  },
+  "C6_dense_translations": {
+    "A": "[1,5/4] u [10,41/4]",
+    "box": "|a|,|b| <= 4",
+    "slopes_realised": 81
+  },
+  "C6_word_length_balls": [
+    {
+      "ball_size": 16,
+      "interval_lower": "90/707",
+      "interval_upper": "18/101",
+      "word_length": 2
+    },
+    {
+      "ball_size": 52,
+      "interval_lower": "2209/15554",
+      "interval_upper": "2543/15554",
+      "word_length": 3
+    },
+    {
+      "ball_size": 160,
+      "interval_lower": "2047/13433",
+      "interval_upper": "2057/13433",
+      "word_length": 4
+    }
+  ],
+  "ladder_label": "tier 0, author-recorded; CONVERGE verdicts are rungs, not tiers",
+  "scope": "Finite exact replay of the identities and of the interval construction. The all-k identities, the divergence dichotomy, and the dichotomy theorem itself are proved textually in RESULTS_C5_C6.md; no pointwise Collatz conclusion is drawn.",
+  "status": "PASS",
+  "third_party_dependencies": [],
+  "twin_conjugacy": {
+    "cycle_transports": [
+      {
+        "minus_seed": 5,
+        "parity_word": "110",
+        "plus_seed": -5
+      },
+      {
+        "minus_seed": 17,
+        "parity_word": "11110111000",
+        "plus_seed": -17
+      }
+    ],
+    "orbit_steps_checked": 32000,
+    "residue_depths_checked": 12,
+    "scope_fence": "phi(Z_{>=1}) = Z_{<=-1}: the marked half-lattice is NOT preserved"
+  }
+}

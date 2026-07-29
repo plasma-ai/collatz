@@ -131,6 +131,23 @@ leg the depth side's self-tuning stream consumes]].
 drift quantum pair identity) is absorbed by this page's content; the
 old id is retired, not refiled.
 
+**Scope note for consumers (the anchor stream is not covered).** The zero
+law speaks of consecutive DEEP points (`v >= 2`) and does not extend to
+consecutive ANCHORS: an anchor of depth 1 is not deep, and equal-mantissa
+consecutive anchors occur — exact witnesses `3 → 1` (mantissa 1 frozen;
+`d = 2, g = 3`) and `23 → 5` (mantissa 3 frozen; `d = 3, g = 4`), both
+consistent with this row (in each the next anchor has depth 1, and for 23
+the first deep point after it is 35 with mantissa 9 ≠ 3, exactly as the
+statement requires). A consumer needing anchor-stream freshness cites the
+priced law instead: the cofactor divides the carry —
+`gcd(m, m') | 2^g − 1`, so freezing a mantissa `m` costs gap
+`g >= log2(m+1)` — on
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|L428's
+cofactor lead]] (the general window form is inside
+[[g1_tower/L381_u2_collar/_index|L381]]'s proof). Readings of this row as
+"the anchor stream is forced perpetually fresh" are wrong and were repaired
+where they occurred.
+
 ## Roadmap
 
 - [x] Proved: the corridor argument closes the consecutive germ face

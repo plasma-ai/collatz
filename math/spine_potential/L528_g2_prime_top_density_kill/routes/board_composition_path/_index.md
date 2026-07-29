@@ -6,9 +6,10 @@ desc: |
   L343/L393/L396 beneath) composed to the G2' kill. The board
   reaches L528, not L529 (the survivor is the H1 horn, cross-front,
   no discount); the sufficiency seam is HELD at this target's
-  scope through the face-freeze route; the pd runway lemma weakens
-  the widest gap to its H2-scoped form. g1 is the posed
-  sub-problem of record. Lead language throughout.
+  scope through the face-freeze route, with the SAT ⊆ H2 clause
+  kernel-checked; the pd runway lemma weakens the widest gap to
+  its H2-scoped form. g1 is the posed sub-problem of record. Lead
+  language throughout.
 tags: []
 sources: []
 status: open
@@ -43,16 +44,16 @@ Two facts frame the chain. First, the DIV and CARRY objects sit at different
 scopes, and the difference is the whole of this map's relation to its target.
 The DIV kill object is FLOOR (L393's reciprocal-sum floor, killing cofinal
 tameness on ALL divergent orbits), so the DIV half is bought at a strictly
-higher price than this target needs — the H2 conjunct is unspent there, as
-the face-freeze route's second posed sub-problem records. L396's CARRY face,
-by contrast, is the never-cofinally-tame branch of the working decomposition
+higher price than this target needs — the H2 conjunct is unspent there, as the
+face-freeze route's second posed sub-problem records. L396's CARRY face, by
+contrast, is the never-cofinally-tame branch of the working decomposition
 **of an H2 realization** (the area chapter's frame, which L396's "Setting as
-in L325" defers to, and L566's dichotomy clause), so it is exactly
-`FaceCARRY` and this board reaches L528. The board does NOT reach L529: the
-survivor is `Div ∧ ¬H2 ∧ NT`, which `Collatz.L527.h1_iff_not_h2` identifies
-as the H1 horn — L527's target, at full strength (see entry 4). Second, the
-assembly of the two faces into the shell is not this map's missing
-mathematics: it is the kernel-held `Collatz.L315.noDivergentOrbit_iff_kills`
+in L325" defers to, and L566's dichotomy clause), so it is exactly `FaceCARRY`
+and this board reaches L528. The board does NOT reach L529: the survivor is
+`Div ∧ ¬H2 ∧ NT`, which `Collatz.L527.h1_iff_not_h2` identifies as the H1
+horn — L527's target, at full strength (see entry 4). Second, the assembly of
+the two faces into the shell is not this map's missing mathematics: it is the
+kernel-held `Collatz.L315.noDivergentOrbit_iff_kills`
 (`L529.statement ↔ (L527.statement ∧ L528.statement)`, standard axiom trio),
 which the root's `cross_horn_live_board` map carries as its entry 1.
 
@@ -122,7 +123,7 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    door)**, with the ST-free fallback already financed — comfort margin,
    not a single point of failure.
 10. **GAP g4 — the threshold/convention pin (owner: L565's
-    `threshold_pinning` door).** Bookkeeping, closed with g1. After g0–g4:
+    `threshold_pinning` door).** Bookkeeping, closed with g1. After g1–g4:
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY
     face.
 11. **HELD — L396 (tier 0), the CARRY carrier.** The face definition and the
@@ -148,33 +149,36 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
 14. **GAP g6 — G2/SEAM (owner: L566's `seam_gap` door).** First move is an
     owner statement.
 15. **GAP g7 — price(DRS) (owner: L566's `drs_pricing` door).** g5–g7 close
-    SAT — by SAT ⊆ H2 (g0's clause), at either scoping.
+    SAT — by the SAT ⊆ H2 clause held at entry 4, at either scoping.
 16. **HELD — L567 + L568 (tier 0), the funnel identification and the
     coset-minimum reduction.** Scope carried: identification is naming, no
     bound anywhere; windowed table author-recorded; the 13-recurrence is
     data, dying at the (149,94) rung.
 17. **GAP g8 — the windowed coset-minimum bound (owner: L568's
     `windowed_minimum_bound` door).** The widest gap. The H2-scoped
-    weakening is legitimate for this target by g0(ii): a pd time of depth
+    weakening is legitimate for this target by entry 4's held seam: a pd
+    time of depth
     ≤ V forces v2(T^{k+j}(n)+1) ≤ V + (2/3)j for all j ≥ 0 (from D3's max
     attained at 0 — value-free), so on a DEEP∩H2 orbit every depth-a hit
     needs an anchor-free runway ≥ (3/2)(a − V) and anchor gaps are forced
     unbounded: the bound need only kill deep orbits that keep producing
     budget-respecting anchors, on anchor-desert windows — strictly weaker
-    than the board's L529-strength demand, and the first place the corpus
-    can spend L528's own hypothesis.
+    than an L529-strength (global-cell) demand, and the first place the
+    corpus can spend L528's own hypothesis.
 18. **GAP g9 — the identity weld (owner: L567's `identity_weld` door;
     candidate discharge: the exchange-weld route filed on L567).**
 19. **GAP g10 — the consumption quantifier and the L401 bookkeeping
     (owner: L566's `routes/rung_quantifier_lemma`; the repair an
     out-of-tree obligation).** Fix what g8 quantifies over; until then no
-    margin is spent. g8–g10 close DEEP; with g5–g7 and FLOOR, g0 delivers
-    the kill.
+    margin is spent. g8–g10 close DEEP; with g5–g7 and FLOOR, the held seam
+    link (entry 4) composes them into this target — L528, not L529 (see the
+    framing).
 
 Ordered gap docket: g1–g4 (DIV), g5–g7 (SAT), g8–g10 (DEEP); g1 is the posed
 sub-problem of record as the first break in chain order. This map targets
-L528; L529 additionally requires L527 (cross-front, g1's), and the assembly
-is `Collatz.L315.noDivergentOrbit_iff_kills`.
+L528; L529 additionally requires L527 (cross-front, g1's — the front, not
+this docket's gap g1), and the assembly is
+`Collatz.L315.noDivergentOrbit_iff_kills`.
 
 ## The weakest joint and its probe
 
@@ -193,7 +197,8 @@ defect in this map, never in the cited rows.
 
 ## Sign-site
 
-g0 is sign-free assembly. The DIV face is sign-light and ghost-answering:
+The seam link (entry 4) is sign-free assembly. The DIV face is sign-light
+and ghost-answering:
 its mechanism consumes integer block occupancy and residue rigidity — input
 the ghost ray (L34, tier 1) lacks. The +1 enters the path exactly twice: the
 v2(x+1) toll distribution on the SAT branch (the twin runs on the v2(x−1)
