@@ -1,9 +1,12 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes
 desc: |
-  The G2' shell's map shelf: end-to-end routes and reformulation
-  routes to the top-density kill, per the map form of anatomy --
-  the face-freeze anchor form, the board-composition path, the
+  The G2' shell's map shelf: the div_face_direct_kill map of record
+  (L315 held, the face split at the cofinal-tameness clock, the
+  direct DIV-face kill, the CARRY face), the dead
+  forced_window_reduction with its three obstruction certificates,
+  and four survey-filed routes awaiting the front's adoption -- the
+  face-freeze anchor form, the board-composition path, the
   omega-core reformulation, and the PD word-class dictionary.
 tags: []
 sources: []
@@ -50,12 +53,14 @@ immediately above the mechanical threshold, so comparator-shaped
 ***
 
 The shelf holds this kill's filed end-to-end maps and reformulation routes; the
-owning front adopts, ranks, or grades each dead. Four stand here, all open: the
-face-freeze anchor form, which fixes the DIV/CARRY face predicates of the
-working decomposition as exact functionals of the anchor stream and carries the
-two fences any CARRY killer must price; and the board-composition path, the
-omega-core reformulation, and the PD word-class dictionary, sighted from survey
-and awaiting the front's adoption. The cross-horn assembly that consumes this
-shell lives on [[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder;
-the lanes' own programs live in the [[g2_divergence/_index|g2_divergence area]],
-whose front owns adoption and ranking.
+owning front adopts, ranks, or grades each dead. Six stand here: the
+div_face_direct_kill map of record and the dead forced_window_reduction, both
+the front's own; and four sighted from survey and awaiting the front's
+adoption -- the face-freeze anchor form, which fixes the DIV/CARRY face
+predicates of the working decomposition as exact functionals of the anchor
+stream and carries the two fences any CARRY killer must price; and the
+board-composition path, the omega-core reformulation, and the PD word-class
+dictionary. The cross-horn assembly that consumes this shell lives on
+[[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder; the lanes'
+own programs live in the [[g2_divergence/_index|g2_divergence area]], whose
+front owns adoption and ranking.

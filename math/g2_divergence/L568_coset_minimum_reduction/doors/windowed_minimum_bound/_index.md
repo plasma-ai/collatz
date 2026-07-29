@@ -34,6 +34,24 @@ and [[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
 coset-coherence gap. What is missing is a repulsion mechanism:
 any theorem forcing windowed minima to grow.
 
+**Frontier: the family specification is now fenced from three sides.** Any
+window family carrying the bound must be non-finitary and divergence-only —
+three obstruction certificates, filed with runnable evidence on the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction
+route]] of the kill shell's ladder, close every finitary specification: (i)
+natural-conductor windows at short runs are vacuous by scale (3^tau < 2^j —
+no bound of any strength conflicts with the endpoint inequality; dead beyond
+repair); (ii) whole-prefix self-anchored windows have their minimum AT the
+anchor, equal to the orbit's own datum — the pinch's two sides are one
+integer, the bracket closing to L260(T3)'s floor below and the block bound
+above (dead as constructed); (iii) every family cut by finitary word
+conditions is populated by convergent orbits' initial segments, which
+realize small representatives and falsify the bound (probed 19/19 at
+realized positions). The design rule that survives: the orbit's residue must
+sit strictly inside the window, never at its extremum, and the defining
+conditions must be asymptotic/germ-scale — no convergent initial segment may
+satisfy them. Repulsion candidates below are priced against this fence.
+
 **Ways in (the source board's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and
