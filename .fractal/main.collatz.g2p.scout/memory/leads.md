@@ -154,17 +154,26 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   ≤ 2^{−e}/3 price each banked bit); enemy's tame returns exponentially
   sparse. Not a Psi (H2 does not read the tame clock). sign-site: rent's
   side of zero (Q>0 iff +1). upgrade: one-page lemma + evidence leg.
+  [mark, PREPARE reconciliation: no corpus entry behind this note at any
+  rung — filing debt flagged for REVIEW; natural home the
+  reset_chain_transience route page.]
 - **depth_stratified_packing_cap** — grade: WORTH A NOTE (instrument).
   Distinct odd values with v ≥ D in [2^j,2^{j+1}) number ≤ 2^{j−D}+1 ⟹
   deep-stratum reciprocal mass finite for any D(j) with Σ2^{−D(j)}<∞ —
   funding is log-log-shallow on every orbit; kills sourcing clause-(ii)
   growth from deep visits. Sign-blind by construction (instrument, never a
   decider). upgrade: fold into any funded reset/occupancy pose.
+  [mark, PREPARE reconciliation: no corpus entry behind this note — filing
+  debt flagged for REVIEW; home either route page (reset page's funding
+  clause is natural).]
 - **block_filling_exhibit** — grade: WORTH A NOTE (mintable composition).
   "Div∧CT forces R_j ≥ 2^j/(j² log^{1+ε} j) i.o. while R_j ≤ 2^{j−1}
   always" as its own claim page — population theorem shaping any future
   repulsion statement at the L568 terrain. upgrade: compose + evidence
   script (occupancy counter skeleton exists in the report).
+  [mark, PREPARE reconciliation: no corpus entry behind this note — filing
+  debt flagged for REVIEW; home the occupancy_capacity_squeeze route page
+  (it is that route's population theorem).]
 - **door_hardness_floor** — grade: WORTH A NOTE (price tag). The windowed
   coset-minimum object contains Erdős-class ×2-mod-3^k smallness problems
   as a shadow; rigidity-flavored routes inherit a.e.-typed conclusions.
