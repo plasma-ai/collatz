@@ -9,7 +9,9 @@ desc: |
   omega_core_reformulation, graded live, unadopted. 5:
   pd_word_class_dictionary, graded live, unadopted. 6:
   forced_window_reduction, dead with certificates and a
-  three-clause reopening condition.
+  three-clause reopening condition. Newly survey-filed, awaiting
+  adoption: reset_chain_transience and occupancy_capacity_squeeze,
+  the two DIV-face kill poses in orbit coordinates.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
@@ -73,14 +75,17 @@ immediately above the mechanical threshold, so comparator-shaped
 
 The shelf holds this kill's filed end-to-end maps and reformulation routes; the
 owning front adopts, ranks, or grades each dead, and the ranking of record is
-the desc above. Six stand here: the div_face_direct_kill map of record and the
-dead forced_window_reduction, both the front's own; the adopted face-freeze
+the desc above. Eight stand here: the div_face_direct_kill map of record and
+the dead forced_window_reduction, both the front's own; the adopted face-freeze
 anchor form, which fixes the DIV/CARRY face predicates of the working
 decomposition as exact functionals of the anchor stream and carries the two
 fences any CARRY killer must price; the adopted board-composition path (the
-second live map, carrying the scope repair); and the omega-core reformulation
-and PD word-class dictionary, graded live and unadopted. The cross-horn
-assembly that consumes this shell lives on
+second live map, carrying the scope repair); the omega-core reformulation
+and PD word-class dictionary, graded live and unadopted; and the two DIV-face
+kill poses in orbit coordinates, survey-filed and awaiting the front's
+adoption — the reset-chain transience recasting and the occupancy capacity
+squeeze, each with its missing object named and its dead sub-families fenced.
+The cross-horn assembly that consumes this shell lives on
 [[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder; the lanes'
 own programs live in the [[g2_divergence/_index|g2_divergence area]], whose
 front owns adoption and ranking.
