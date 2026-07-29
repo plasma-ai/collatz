@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-07-29T20:30:49Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -33,14 +33,22 @@ the tower horn every financing spike must convert already-held
 mantissa height. The posed sub-problem is the constant
 instantiation; bounds nothing until it lands.
 
-[[g1_tower/L428_shared_break_ledger/routes/depth_dlog_ruler/_index|depth_dlog_ruler/]]: The depth–dlog ruler: at every anchor hop with arrival level
-K = d'+g >= 3 the mantissa-carry phase must lie in <3> (an
-index-2 gate readable mod 8) and the current depth is pinned in
-one class mod 2^{K−2} — at deep arrivals EQUAL to the truncated
-base-3 discrete log of the phase. H1-tending becomes
-self-referential phase tracking along witness windows. Serves g1.
-Posed sub-problem: mint the dictionary/ruler and derive the
-phase-transport recursion.
+[[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/_index|coset_minimum_duality/]]: One purchase, both horns: THEOREM U's g ≡ 1 face is L561(e) with
+orbit slots (two-sign form), so the G1 demand stream and the
+coset-minimum estate sample ONE object rep_M(u·s^{−j}) with shared
+extremal realizers; one mint — bad-set law, proper-segment floor,
+cross-block rigidity — is the single remaining new-mathematics
+slot for both. Serves g1. Posed: the duality lemma, the import
+row, then the exact bad-set go/no-go.
+
+[[g1_tower/L428_shared_break_ledger/routes/depth_dlog_ruler/_index|depth_dlog_ruler/]]: The depth–dlog ruler: depth is pinned in one class mod 2^{K−2} by
+the mantissa-carry phase, equal at deep arrivals to its truncated
+base-3 dlog. The phase-transport recursion is now derived and
+verified at scale: the demand stream is the valuation ruler
+sampled along a one-variable dlog walk with poles at the two unit
+rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
+tracking class per scale. Serves g1. Posed: mint the dictionary,
+then the scale-doubling digit-overlap lemma.
 
 [[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the published 2-adic linear-forms
 cap on the coset demand, composed with the bank telescope, forces

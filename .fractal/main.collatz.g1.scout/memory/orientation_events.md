@@ -8,13 +8,44 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:00:00Z
-updated: 2026-07-29T15:00:00Z
+updated: 2026-07-29T20:26:36Z
 ---
 
 # orientation_events
 
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
+
+## 11.3 — SYNC read-flag miss (minor): read-but-important inbox rows skipped
+
+The 11.3 PREPARE brief directed SYNC to read the P7 ruling thread for
+replies ("SYNC should read the thread for replies with this context"). Both
+parent directives (6A4D6F23, the P7 ACCEPT ruling on the pin deviation;
+3FC27D7C, the P6 steering with the blocking S-unit novelty pass) were
+already marked read before SYNC's listing — `fractal radio messages` showed
+"0 unread (2 total)" — and SYNC stopped at the unread count plus the feed
+scan without opening the two read-but-important rows. REVIEW recovered them
+the same iteration (via the detached EXPERIMENT record's mention) and booked
+the ruling resolution in `leads.md`, so nothing was lost. Gap to carry: a
+read mark is not a consumed mark — SYNC's check must open rows the brief
+names regardless of unread status. First occurrence — not yet a pattern.
+
+## 11.2 — SURVEY fan-out pin deviation RECURRED (2nd occurrence, now a pattern)
+
+The 11.2 fan-out (run wf_453c806b-889, 6 agents) reproduced the 11.1
+deviation exactly: every `agent()` call pinned `model: 'opus'` per the
+workflow skill, every meta.json records the opus request, every recorded
+transcript row shows `claude-fable-5` served (6/6; effort pin held). Two
+consecutive iterations confirm the Workflow agent() surface serves the
+session model regardless of the model pin — canon-revision evidence for the
+operator (the pin-evidence law detects but cannot prevent). Handled per the
+11.2 plan's pre-decision: no relaunch (double-spend into the same
+substitution), PIN-DEVIATION flag carried on the weave manifest and onto
+every 11.2 ledger row at REVIEW, recurrence radioed to the parent on the P7
+thread (msg B1D5F22B, referencing pending ruling 6028A734). Fan-out
+otherwise clean: 6/6 delivered on-angle, 0 errors, 64.7 min, 1.20M subagent
+tokens, ~$105 fan-out burn (calibration datum: ~$17.5/agent at width 6 vs
+~$12/agent at 11.1's width 8 — deeper per-agent runs at lower width).
 
 ## 11.1 — SURVEY fan-out pin deviation (systemic): opus pinned, fable-5 served
 
