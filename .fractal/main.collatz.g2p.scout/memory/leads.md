@@ -117,6 +117,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark: CONSUMED — parent radio 782EB5AF: both worth-a-node routes are
   folded into the parent's frontier, to be graded at the parent's next
   PLAN against the new L581 ground.]
+  [mark, PREPARE reconciliation: the parent's adoption pass has now run
+  (shelf reranked on L528's routes/_index) — this route was NOT adopted
+  in it; it stands survey-filed awaiting adoption, listed after the six
+  ranked routes. Route page untouched upstream.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -145,6 +149,12 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   becomes finite per-block avoidance of the base rung's low-value offsets;
   re-aim the sub-lead there when next surveyed.]
   [mark: CONSUMED — parent radio 782EB5AF (see the reset row's mark).]
+  [mark, PREPARE reconciliation: same adoption-pass outcome as the reset
+  row — NOT adopted, stands survey-filed awaiting adoption; route page
+  untouched upstream. New bearing: L565's roadmap now carries the price
+  note that the FLOOR route and the H2-restricted door program both
+  stand, neither retiring the other — this route composes with the
+  former.]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -153,6 +163,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   reset_chain_transience route page. lens: sign-site = target −1 is the
   +1-map's sign-repelled climb core; does not transport to twin. upgrade:
   an all-point shrinking-target theorem = clause (ii) itself.
+  [mark, PREPARE reconciliation: the upgrade target is SUPERSEDED —
+  clause (ii) is now L581's theorem (tier 0 proved, on the ledger). Any
+  residual docking worth re-prices against the door's sole remaining
+  obligation, clause (iii) SC_HIRC(V, W+1).]
 - **sparse_clock_law** — grade: WORTH A NOTE (instrument, mintable).
   Along Div∧CT tame-time mantissa ≤ log2(time) + O(1) (rent increments
   ≤ 2^{−e}/3 price each banked bit); enemy's tame returns exponentially
@@ -199,6 +213,9 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   parent's next PLAN; the L568 door page has since moved (bar fixed,
   program record, design fences F-A/F-B/F-C, L581 row) — re-read before
   the next fan-out.]
+  [mark, PREPARE reconciliation: door page re-read after the 4.2 merge —
+  the program record is filed but the Erdős-class price tag is still
+  absent from it; consumed still pending, ask still the parent's pen.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
@@ -298,6 +315,11 @@ the decisive artifacts are FILED in-repo under the two routes' evidence/
   files written, zero scripts run); reasoning redacted. NOTHING
   RECOVERABLE. Returns to the survey queue unchanged — still the unique
   unsurveyed Ψ ground, top of the next armed fan-out.
+  [mark, PREPARE reconciliation: re-entry now FENCED by the door program
+  record's design fences F-A/F-B/F-C (non-value-comparable,
+  non-linear-corridor, tame-skeleton-reading) and re-aimed at clause
+  (iii) SC_HIRC(V, W+1) — clause (ii) is L581's theorem; the queue's
+  items 1–2 (SC_HIRC literature; L581 prior-art) outrank this angle.]
 - **angle_03_tail_events_symbolic** [mined-remainder mark]: record is
   orientation only (L146 sign-datum row, L34 ghost row, frontier reads;
   zero files written). NOTHING RECOVERABLE. Returns to queue as already
@@ -313,6 +335,11 @@ the decisive artifacts are FILED in-repo under the two routes' evidence/
   schedule window — harness bug, not a mathematical verdict). The angle's
   core question — the non-finitary family cut itself — was never reached:
   returns to the survey queue beside angle 01.
+  [mark, PREPARE reconciliation: same fencing as angle 01's mark — any
+  family-cut candidate must clear F-A/F-B/F-C, and the
+  forced_window_reduction reopening condition is now three clauses (the
+  cut's functional must be neither value-comparable nor
+  linear-corridor-triggered).]
 
 Ledger state: TERMINAL-CLEAN AND CORPUS-WHOLE — every row above is graded
 or carries its explicit mined-remainder mark; no fan-out output is
