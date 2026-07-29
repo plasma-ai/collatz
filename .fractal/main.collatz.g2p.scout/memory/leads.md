@@ -114,6 +114,9 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   run-length); the reset law is that dictionary's pd-time-scale trace.
   Compose, never duplicate — a cross-cite between the two route pages is
   REVIEW filing debt this iteration.]
+  [mark: CONSUMED — parent radio 782EB5AF: both worth-a-node routes are
+  folded into the parent's frontier, to be graded at the parent's next
+  PLAN against the new L581 ground.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -141,6 +144,7 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   profile along a twist-dlog walk, so the j^{2+ε} shave's repulsion pose
   becomes finite per-block avoidance of the base rung's low-value offsets;
   re-aim the sub-lead there when next surveyed.]
+  [mark: CONSUMED — parent radio 782EB5AF (see the reset row's mark).]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -157,6 +161,8 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note at any
   rung — filing debt flagged for REVIEW; natural home the
   reset_chain_transience route page.]
+  [mark: filing debt CLEARED — filed as a recorded funding-side instrument
+  on the reset_chain_transience route page.]
 - **depth_stratified_packing_cap** — grade: WORTH A NOTE (instrument).
   Distinct odd values with v ≥ D in [2^j,2^{j+1}) number ≤ 2^{j−D}+1 ⟹
   deep-stratum reciprocal mass finite for any D(j) with Σ2^{−D(j)}<∞ —
@@ -166,6 +172,9 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note — filing
   debt flagged for REVIEW; home either route page (reset page's funding
   clause is natural).]
+  [mark: filing debt CLEARED — filed beside the sparse-clock law in the
+  reset route page's recorded funding-side instruments block, with a
+  cross-link to the occupancy route.]
 - **block_filling_exhibit** — grade: WORTH A NOTE (mintable composition).
   "Div∧CT forces R_j ≥ 2^j/(j² log^{1+ε} j) i.o. while R_j ≤ 2^{j−1}
   always" as its own claim page — population theorem shaping any future
@@ -174,6 +183,11 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note — filing
   debt flagged for REVIEW; home the occupancy_capacity_squeeze route page
   (it is that route's population theorem).]
+  [mark: filing debt CLEARED — composed into the occupancy route page's
+  first increment as the explicit two-sided mint spec (statement plus
+  occupancy-counter evidence leg); the substance already lived in that
+  page's capacity-squeeze section, so the filing sharpens in place rather
+  than duplicating.]
 - **door_hardness_floor** — grade: WORTH A NOTE (price tag). The windowed
   coset-minimum object contains Erdős-class ×2-mod-3^k smallness problems
   as a shadow; rigidity-flavored routes inherit a.e.-typed conclusions.
@@ -181,6 +195,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   filed by this node.
   [mark, PREPARE reconciliation: L568's door page unchanged in the merge —
   the radioed price tag is not yet filed; consumed still pending.]
+  [mark: parent radio 782EB5AF — the price-tag ask is noted and rides the
+  parent's next PLAN; the L568 door page has since moved (bar fixed,
+  program record, design fences F-A/F-B/F-C, L581 row) — re-read before
+  the next fan-out.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
@@ -296,7 +314,10 @@ the decisive artifacts are FILED in-repo under the two routes' evidence/
   core question — the non-finitary family cut itself — was never reached:
   returns to the survey queue beside angle 01.
 
-Ledger state: TERMINAL-CLEAN — every row above is graded or carries its
-explicit mined-remainder mark; no fan-out output is silently ungraded.
-Still pending outside this node's pen: door_hardness_floor price tag
-(L568 door page unchanged; parent/captain's pen — radioed, not filed).
+Ledger state: TERMINAL-CLEAN AND CORPUS-WHOLE — every row above is graded
+or carries its explicit mined-remainder mark; no fan-out output is
+silently ungraded, and every worth-a-note observation has its corpus
+entry or a named non-filing reason. Still pending outside this node's
+pen: the door_hardness_floor price tag (parent/captain's pen — the ask
+rides the parent's next PLAN per radio 782EB5AF). Tranche re-armed and
+the survey queue re-aimed by the same message — see calibration.md.

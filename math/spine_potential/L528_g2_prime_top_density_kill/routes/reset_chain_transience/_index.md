@@ -102,6 +102,31 @@ constrains commitment to the single center −1 at anchor times; mechanisms
 converting growth into generic supercritical commitment, word entropy,
 occupancy, or equidistribution do not dock onto clause (iii).
 
+**Recorded funding-side instruments (author-recorded; each mintable as a
+one-page lemma with an evidence leg).** (i) *The sparse-clock law.* Along
+Div ∧ CT the funding ledger prices every banked bit: an odd point at scale
+e contributes rent at most 2^{−e}/3, and a divergent orbit's values are
+pairwise distinct, so accumulated funding by orbit time t is O(log t) and
+the mantissa at tame times obeys log2 x ≤ log2(time) + O(1) (via
+Δlog2 x = Δη̃ ± 2W along tame returns) — the enemy's tame returns are
+exponentially sparse: a tame return at mantissa m cannot occur before
+orbit time 2^{m − O(1)}. Explicitly NOT a clause-(iii) candidate — H2
+reads the anchor clock, never the tame clock (the clock-coupling gap
+above, read in the other direction) — the law shapes coupling candidates
+(any renewal accounting must survive exponentially sparse renewal times)
+rather than deciding anything. Sign-site: the rent's side of zero
+(funding increments positive exactly at c = +1; at c = −1 the CT cell is
+empty and the law's forcing side is vacuous). (ii) *The depth-stratified
+packing cap.* Pairwise-distinct odd values in B_j = [2^j, 2^{j+1}) with
+depth ≥ D number at most 2^{j−D} + 1, so for any depth schedule D(j) with
+Σ 2^{−D(j)} < ∞ the deep-stratum reciprocal mass along any orbit is
+finite — funding is log-log-shallow on EVERY orbit, and clause-(ii)
+growth can never be sourced from deep visits. Sign-blind by construction:
+an instrument that shapes any funded pose — the coupling here and the
+squeeze on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze]]
+— never a decider.
+
 **Sign story.** Clause (ii)'s forcing input is the funding stream η̃, whose
 increments are positive exactly because c = +1 (the sign datum read on
 L146's P2 leg; the funding product's side of one per
