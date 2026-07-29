@@ -11,21 +11,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-29T13:22:17Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
 
-[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]:
-Open lead: the forward-dynamics frame for divergence -- on Z_2 both twins are
-measure-preserving exact endomorphisms, type II_1 (the 3 is 2-adically
-invisible); adjoining the archimedean place makes it type III_1 flavored; the
-exact skew product over the shortcut map preserves Haar x e^{-t}dt because E[a]
-= 1 (Kesten kappa = 1). Divergence is a marked-lattice orbit escaping against
-the a.e. drift; the frame carries the Aaronson/Atkinson fences and the
-L30-grade quarantine.
+[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Dead lead: the measure frame for divergence. The skew product
+over the shortcut map preserves Haar x e^{-t}dt exactly
+(kappa = 1) and is totally dissipative, but it is a
+re-coordinatization of the drift identity: everything its
+marked-lattice bridge can say is carried by L31/L44/L63/L189 in
+sharper form, its type-III_1 reading belongs to the separate
+inverse-branch relation, and its rate probe is closed blind.
+Reopens only for an instrument that does not factor through the
+measure algebra.
 
 ***
 
