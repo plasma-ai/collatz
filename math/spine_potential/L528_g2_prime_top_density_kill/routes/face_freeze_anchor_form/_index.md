@@ -204,6 +204,29 @@ ledger layer, where it is provably inert — and it must be spent there at
 **unbounded precision** (value growth, mass, size: Archimedean content), never
 residue-locally, by the lifting fence above.
 
+**Fence 3 (the reset-toll ceiling).** The one-hop toll `3d' ≤ 2g + Q_r` and
+every rearrangement of it are closed to this sub-problem. Its Archimedean
+form `A^3 < 2^{5g+q_r}(m')^3` (with `A = x_e+1`, `q_r = max(0, 3d'−2g)`) is
+the honest hop cubed — `2^{3(d'+g)}(m')^3 = (A + 2^g − 1)^3` exactly, and
+`5g + q_r = 3(d'+g)` precisely when `3d' ≥ 2g` — so it is an *identity* on
+the local-demand branch and carries nothing beyond the hop there. Extending
+to arbitrary later times through the `(x+1)`-clock transfer of (1) and the
+clearance cone `3v_2(x_k+1) ≤ 2(k−e) + Q_r` yields
+`A^3 3^{3O} < 2^{5τ+Q_r}M^3`, whose window form re-derives to
+`Σ_j Q_{r_j} ≥ 3Σ_{j≥2}d_j − 2Σ_j g_j` — the anchor-clearance route's
+one-block recursion summed, up to the `0 < log_2 P` bank slack. Telescoping
+is vacuous: a kill through the telescoped form needs average sampled depth
+above `5V/(5 − 2log_2 3)`, and the depth toll summed plus the slope runaway
+of (3) cap the average depth at that same constant; at `V = 0` the
+hypothesis `3d' ≤ 2g` contradicts slope runaway directly. Any attempt on
+this sub-problem must therefore inject a **non-pointwise** clearance budget,
+a **lower** bound on the even-step bank beyond `P > 1`, a mantissa
+constraint from the cofactor lane, or a Diophantine finiteness on the
+unrolled hop equation (the g1 front's live S-unit candidate). This fence is
+machine-checked on the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]
+lead's evidence.
+
 ## The posed sub-problem
 
 **On the autonomous hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, show that the NT slope

@@ -29,6 +29,17 @@ What is checked
       2**(Q+5*tau) * 6**(3*tau)
           <= 8*x_e**3 * 19**(3*tau).
 
+* the composed bank/record ledger over multi-pd windows (chains of up to
+  six consecutive pd anchors): the exact increment ledger
+  S_a - S_b - 3(M_b - M_a) = c*A + 5E - 3*eps in cross-multiplied integer
+  form; the strict clock bound's conclusion
+  2^(S_a - S_b) * m_a^3 * 3^(3L) > 2^(5L); the pd-indexed score-telescope
+  substitution sum(5*delta_n - Q_n) = S_a - S_b, exact on chains whose
+  every interval has POSITIVE clearance and counted (never hidden) on the
+  zero-clearance boundary where it fails; and the summation-by-parts
+  identity for bank LEVELS (the only legal endpoint substitution) in
+  multiplicative integer form.
+
 The probe cannot test H1 or divergence.  It checks only the finite,
 per-block accounting used by the eventually-always implication.
 
@@ -40,7 +51,8 @@ The run is red unless it detects all of:
 * deleting the endpoint factor 2 from L521(e)'s exact integer
   inequality (the immediate source of A2);
 * adding one to B's exact Q accounting;
-* replacing the route's divisor 5 by 4 in the pd-block minimum.
+* replacing the route's divisor 5 by 4 in the pd-block minimum;
+* dropping the +1 from every hop carry in the increment ledger.
 
 Standard library only, exact integers only, deterministic.  A positional output
 path is accepted and defaults to ``results.json`` beside this script.
@@ -98,12 +110,17 @@ def run_probe() -> dict[str, object]:
         "L521e_integer_inequality": 0,
         "A2_integer_inequality": 0,
         "A3_tail_floor_six": 0,
+        "ledger_exact_increment": 0,
+        "ledger_strict_clock": 0,
+        "ledger_pd_substitution": 0,
+        "ledger_summation_by_parts": 0,
     }
     mutation_hits = {
         "sign_site_plus_to_minus": 0,
         "A2_endpoint_factor_two_deleted": 0,
         "B_margin_plus_one": 0,
         "pd_divisor_five_to_four": 0,
+        "ledger_carry_dropped": 0,
     }
     work = {
         "seeds": 0,
@@ -116,6 +133,9 @@ def run_probe() -> dict[str, object]:
         "tail_floor_six_windows": 0,
         "long_seed_steps": 0,
         "max_orbit_value_bits": 0,
+        "multi_pd_windows": 0,
+        "multi_pd_all_positive": 0,
+        "ledger_zero_clearance_boundary": 0,
     }
 
     for seed in SEEDS:
@@ -288,6 +308,132 @@ def run_probe() -> dict[str, object]:
                     if pinch_lhs > pinch_rhs:
                         failures["mantissa_record_margin_pinch"] += 1
 
+        # --- the composed bank/record ledger over multi-pd windows ---
+        # Chains of consecutive pd anchors p_0 < ... < p_N (2 <= N+1 <= 6
+        # pd anchors), every exit inside the harvested orbit.  Per chain:
+        # the exact increment ledger (A2a) in cross-multiplied integer
+        # form, the strict clock bound's conclusion (A2c with M_b >= 0
+        # folded in), the pd-indexed substitution (A2b) exactly on chains
+        # whose every interval has positive clearance -- with the
+        # zero-clearance boundary counted, never hidden -- and the
+        # summation-by-parts identity (the bank-LEVELS repair) in
+        # multiplicative integer form.
+        pd_anchor_idx = [
+            h
+            for h, r in enumerate(anchors)
+            if pd[r] and r + dep[r] < n and h + 1 < len(anchors)
+        ]
+        for ci in range(len(pd_anchor_idx)):
+            for cj in range(ci + 1, min(ci + 6, len(pd_anchor_idx))):
+                hs = pd_anchor_idx[ci : cj + 1]
+                ps = [anchors[hh] for hh in hs]
+                # chain members must be consecutive pd anchors: no other
+                # pd anchor strictly between successive members
+                consecutive = all(
+                    not any(
+                        pd[anchors[k]]
+                        for k in range(hs[t] + 1, hs[t + 1])
+                    )
+                    for t in range(len(hs) - 1)
+                )
+                if not consecutive:
+                    continue
+                a_idx, b_idx = ps[0], ps[-1]
+                L = b_idx - a_idx
+                m_a = (xs[a_idx] + 1) >> dep[a_idx]
+                m_b = (xs[b_idx] + 1) >> dep[b_idx]
+                # all-anchor hops inside [a_idx, b_idx)
+                hop_anchors = [
+                    r2 for r2 in anchors if a_idx <= r2 < b_idx
+                ] + [b_idx]
+                A_depth = 0
+                prod_num = 1
+                prod_den = 1
+                ok_hops = True
+                for t in range(len(hop_anchors) - 1):
+                    aa, bb = hop_anchors[t], hop_anchors[t + 1]
+                    dh = dep[aa]
+                    mh = (xs[aa] + 1) >> dh
+                    gh = bb - (aa + dh)
+                    if gh < 1:
+                        ok_hops = False
+                        break
+                    A_depth += dh
+                    den_h = (3**dh) * mh
+                    prod_num *= den_h + (2**gh) - 1
+                    prod_den *= den_h
+                if not ok_hops:
+                    continue
+                work["multi_pd_windows"] += 1
+                ds_ab = score[a_idx] - score[b_idx]
+                # (A2a) exact increment ledger, cross-multiplied
+                lhs_a2a = (m_a**3) * (3 ** (3 * A_depth)) * (prod_num**3)
+                rhs_a2a = (m_b**3) * (prod_den**3)
+                if ds_ab >= 0:
+                    lhs_a2a *= 2**ds_ab
+                else:
+                    rhs_a2a *= 2 ** (-ds_ab)
+                if lhs_a2a != rhs_a2a * (2 ** (5 * L)):
+                    failures["ledger_exact_increment"] += 1
+                # mutation: dropping the +1 from every hop's carry
+                # (num -> den + 2^g - 2) must break the identity
+                prod_num_mut = 1
+                for t in range(len(hop_anchors) - 1):
+                    aa, bb = hop_anchors[t], hop_anchors[t + 1]
+                    dh = dep[aa]
+                    mh = (xs[aa] + 1) >> dh
+                    gh = bb - (aa + dh)
+                    prod_num_mut *= (3**dh) * mh + (2**gh) - 2
+                lhs_mut = (m_a**3) * (3 ** (3 * A_depth)) * (prod_num_mut**3)
+                rhs_mut = (m_b**3) * (prod_den**3)
+                if ds_ab >= 0:
+                    lhs_mut *= 2**ds_ab
+                else:
+                    rhs_mut *= 2 ** (-ds_ab)
+                if lhs_mut != rhs_mut * (2 ** (5 * L)):
+                    mutation_hits["ledger_carry_dropped"] += 1
+                # (A2c) strict clock bound's conclusion:
+                # S_a - S_b - 3(M_b - M_a) > c*L, weakened by M_b >= 0 to
+                # 2^{S_a - S_b} * m_a^3 * 3^{3L} > 2^{5L}
+                lhs_a2c = (m_a**3) * (3 ** (3 * L))
+                rhs_a2c = 1
+                if ds_ab >= 0:
+                    lhs_a2c *= 2**ds_ab
+                else:
+                    rhs_a2c = 2 ** (-ds_ab)
+                if lhs_a2c <= rhs_a2c * (2 ** (5 * L)):
+                    failures["ledger_strict_clock"] += 1
+                # (A2b) the pd-indexed substitution: exact iff every
+                # intervening pd interval has positive clearance
+                qs = []
+                deltas = []
+                for t in range(len(ps) - 1):
+                    r_t = ps[t]
+                    e_t = r_t + dep[r_t]
+                    qs.append(d3[e_t])
+                    deltas.append(dep[r_t])
+                subst = sum(
+                    5 * deltas[t] - qs[t] for t in range(len(qs))
+                )
+                if all(qv > 0 for qv in qs):
+                    work["multi_pd_all_positive"] += 1
+                    if subst != ds_ab:
+                        failures["ledger_pd_substitution"] += 1
+                elif subst != ds_ab:
+                    work["ledger_zero_clearance_boundary"] += 1
+                # (A2-w) summation by parts on the pd-anchor bank levels,
+                # multiplicative integer form:
+                #   prod m_n * prod m_{n+1}^{n+1} == m_N^N * prod m_n^{n+1}
+                ms = [(xs[p] + 1) >> dep[p] for p in ps]
+                N_int = len(ms) - 1
+                lhs_w = 1
+                rhs_w = ms[-1] ** N_int
+                for t in range(N_int):
+                    lhs_w *= ms[t] * (ms[t + 1] ** (t + 1))
+                    rhs_w *= ms[t] ** (t + 1)
+                if lhs_w != rhs_w:
+                    failures["ledger_summation_by_parts"] += 1
+
     checks = {
         name: count == 0 for name, count in failures.items()
     }
@@ -299,6 +445,9 @@ def run_probe() -> dict[str, object]:
         and work["A2_windows"] == work["positive_Q_witnesses"]
         and work["tail_floor_six_windows"] > 100
         and work["long_seed_steps"] > 500
+        and work["multi_pd_windows"] > 1000
+        and work["multi_pd_all_positive"] > 100
+        and work["ledger_zero_clearance_boundary"] > 0
     )
     controls = {
         f"mutation_{name}_detected": count > 0

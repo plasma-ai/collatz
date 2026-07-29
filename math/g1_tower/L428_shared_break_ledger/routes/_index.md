@@ -1,14 +1,14 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes
 desc: |
-  The claim's route folder: posed sub-problems with mechanism,
-  evidence pointers, and a first probe, serving the demand rate law
-  (gap g1 of L527's clearance_rate_path map) — the burned-seed word
-  oracle, the depth–dlog ruler, and the linear-forms trichotomy.
-  Tier-0 by construction; one directory per route.
+  The claim's route shelf, serving the demand rate law (gap g1 of
+  L527's clearance_rate_path map): the collar-inertness consumption
+  design, the bounded-bank pd-pair three-log exclusion, the
+  burned-seed word oracle, the depth–dlog ruler, and the linear-forms
+  trichotomy. Tier-0 by construction; one directory per route.
 tags: []
 sources: []
-created: 2026-07-29T17:20:00Z
+created: 2026-07-29T17:42:30Z
 updated: 2026-07-29T19:21:32Z
 ---
 
@@ -51,3 +51,17 @@ per-window quantifier localization; gated on the linear-forms
 import row.
 
 ***
+
+Five routes stand on this claim, all serving its named missing object —
+the demand rate law. The collar-inertness consumption design is the
+lane the height-darkness pricing leaves effective machinery at this
+site — the thin collar where two-log and n-log bounds cap gap and next
+depth, so the 2-power skeleton can never finance clearance; its posed
+sub-problem is the constant instantiation. The pd-pair three-log
+exclusion is its archimedean sibling: a candidate proof of the pair-max
+bank law along pd anchors, gated on the linear-forms import row plus an
+independent re-derivation. The scout's survey filed the remaining
+three: the burned-seed word oracle (H1 realizability as a pure word
+problem), the depth–dlog ruler (depth pinned to the discrete log of the
+carry phase), and the linear-forms trichotomy (pay-or-certify at every
+deep hop, gated on the same import row).

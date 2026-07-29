@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L529.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T10:47:15Z
+updated: 2026-07-29T14:58:36Z
 ---
 
 # spine_potential/L529_no_divergent_orbit
@@ -40,7 +40,9 @@ two-horn assembly exposes the G1 and G2' obligations, the map
 prosecutes the pd ledger on the tower horn and the DIV KS-mass
 and CARRY coset boards on the bounded-depth horn, and the same
 assembly recombines them; five held links, five gaps, and the
-DIV/CARRY-to-H2 interface named rather than assumed.
+DIV/CARRY-to-H2 interface named rather than assumed. Beside it,
+the three-cell partition reformulation removes the tameness
+vocabulary from the target's statement.
 
 ***
 

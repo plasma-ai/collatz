@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-07-29T16:16:57Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction
@@ -137,7 +137,7 @@ Proved, tier 0 — author-recorded; the arguments originated on L527's ladder
 (the `anchor_clearance_reduction` route, now pointing here) and were walked
 whole and re-verified on independent implementations within this front; no
 independent fresh-context pass yet. The pooled verify docket (L577, L578,
-L579, the repaired L428) is staged at the commission's trigger; a fleet-level
+L579, L580, the repaired L428) is staged at the commission's trigger; a fleet-level
 pass on this reduction is staged at the root.
 
 **Literature flag (live until the scout's primary-source pass lands).** The
