@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-07-29T21:45:00Z
+updated: 2026-07-29T22:20:00Z
 ---
 
 # frontier
@@ -43,15 +43,20 @@ SURVIVED, audits.md 4.3):
   to infinity. ATTACK's named next swing: the all-scale representative
   estimate for the slow word's stage-end cylinders
   3^{O_m} n + c_m == 0 mod 2^{N_m}, then isolate the H2/CT-only step.
-- **Inbound convergence (merges next PREPARE):** the scout's final
-  fan-out produced the SAME shape from three independent agents —
+- **Inbound convergence (IN TREE since PREPARE 4.4):** the scout's
+  final fan-out produced the SAME shape from three independent agents —
   anchor_ladder_decomposition and least_realizer_stewart_floor (both
   worth-a-node routes on L528, pre-registered probes) target exactly
   the fixed-realizer/representative frontier; SP2 sharpening rides the
-  reset route. GRADE AGAINST the 4.3 product at next PLAN before any
-  fan-out; the count-level door ask (SC_HIRC discharges at nu <= B —
-  weaker than the S-cap, since L581 proves escape for nu directly) is a
-  door-bar refinement to grade and, if it survives, file on the door.
+  reset route (merged as first-increment (3) after the (2)-NEGATIVE
+  record — supersession union; PLAN adjudicates SP2 against the L582
+  witness fence: the staged binary witness recurs one anchor type at
+  seed 0, so SP2's forcing reading must survive obstruction (iv)'s
+  brick or state why the pigeonhole class escapes it). GRADE AGAINST
+  the 4.3 product at next PLAN before any fan-out; the count-level
+  door ask (SC_HIRC discharges at nu <= B — weaker than the S-cap,
+  since L581 proves escape for nu directly) is a door-bar refinement
+  to grade and, if it survives, file on the door.
 
 ## Filed (iteration 3; all tier 0)
 
@@ -100,15 +105,25 @@ SURVIVED, audits.md 4.3):
 - **Scout: RE-ARMED BY OPERATOR at $700** (sponsor directive 8F293F7F —
   it had finished honestly at $288/310; the operator restarted it with
   `--continue --max-cost=700`, unpaced + 2h). Custody of tranche
-  judgments back with this node. Healthy at census ($10.77 spent).
-  Standing sponsor pricing rule: scout tranches at OBSERVED iteration
-  cost (~$95–140), minimum 4 whole iterations, never the $78 basis. Its
-  final-iteration product (2 worth-a-node routes, SP2 sharpening, L581
-  prior-art clean 6/6, pre-registered probes) merges next PREPARE.
-- **l566_rung**: active, $132/250 (53%) — 50% judgment: RIDE (4/5 + 5/5
-  HELD chains, on charge). NODE.md go-opening REPAIRED (captain's F4);
-  waiver answered (L526 fix lands in my commit; no waiver; radio
-  84ED618B). Next judgment at 75% (~$188).
+  judgments back with this node. Healthy at census ($23.75 since
+  continue). Standing sponsor pricing rule: scout tranches at OBSERVED
+  iteration cost (~$95–140), minimum 4 whole iterations, never the $78
+  basis. Its final-iteration product MERGED at PREPARE 4.4 (2
+  worth-a-node routes on the shelf: anchor_ladder_decomposition +
+  least_realizer_stewart_floor; SP2 sharpening + funding-side
+  instruments on the reset route; leads/calibration currency).
+  Trajectory: on track — the 10.4–10.6 arc (survey → exhaustion hold →
+  honest terminal wind-down) is charter-clean.
+- **l566_rung**: active, $136/250 (54%) — 50% judgment stands: RIDE
+  (4/5 + 5/5 HELD chains, on charge). 13.2 MERGED at PREPARE 4.4: weld
+  interface r(o;k,s) on the route card with both-signs iff repair,
+  typed conductor-mismatch dependency, citation riders, evidence leg
+  44 checks / 9 mutation controls, audit survived. Trajectory: on
+  track and finishing-shaped. Its finish is blocked ONLY on the
+  display-gate offenses it radioed (L547 + L526, two-line waiver
+  requested) — MOOT: `tools display-gate` runs GREEN on this branch
+  post-merge (exit 0, 0 offending); SYNC answers the waiver radio: no
+  waiver, merge parent. Next judgment at 75% (~$188).
 - **verify_g2p_pool1** (pooled verify steward #1): SPAWNED, verified
   (brace grep clean, 01-PLAN byte-identical to fence, pins exact,
   math_prompt byte-identical, config key above section, $220/2h/blind
@@ -134,14 +149,23 @@ SURVIVED, audits.md 4.3):
   L302 repoint is front work after it.
 - **Count-level door ask** (scout): grade at next PLAN with artifacts
   in-tree.
-- **Research inbound (a3a67dc, merges next PREPARE)**: rho_coset
+- **Research inbound (IN TREE since PREPARE 4.4)**: rho_coset
   Upgrade (UW)/(UT) proved on my L568 lead (adoption/ranking mine;
   L585/L586 reserved, unminted; CONVERGE shape-2 mint recommendation
   on the entry); defect_word_supply_classification dead lead filed.
   Also arXiv:2607.24844 (Christoffel extremal structures) flagged
   citable-adjacent.
-- **Root 1.4 artifacts** (reset_toll_ceiling lead, Fence 3, two
-  graduates): merge next PREPARE; rank the graduates on the shelf then.
+- **Root 1.4–1.6 artifacts (IN TREE since PREPARE 4.4)**: the
+  even_bank_ledger_cap lead landed ON MY L528 LADDER (injection 2
+  closed both directions — sign + cap + word-decided equivalence;
+  residue identified as L393 kill(fd); fence-3 docket to three
+  injections; c2b corridor fence on cross-horn entry 6). Review/adopt
+  at PLAN; rank the graduates on the shelf.
+- **g1 verify wave (IN TREE)**: L577/L578/L579/L428/L580 adjudicated
+  refuted-as-stated and REPAIRED in the same wave (rows again
+  proved|0 on repaired statements). My map-of-record entry 2 cites
+  L577 — recheck the citation against the repaired tie-inclusive
+  recursion statement at PLAN.
 - **Literature debts**: L582 survey debt (on card); wallk walk-survival
   prior-art (before novelty claims); cross-horn entries 6 and 9 flags.
 - **Boxed-quadratic Q(i,j)**: still undesigned (root scout holds rows;
