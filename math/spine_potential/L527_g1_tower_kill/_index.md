@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T10:47:15Z
+updated: 2026-07-29T15:46:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill
@@ -37,7 +37,10 @@ composed no-bounded-recycling law with its fiber-threading residual).
 exactly on the anchor stream L379's THEOREM U governs, with the
 pd predicate positional and the clearance carrying a one-block
 recursion, so the rank-1 rate law and the hop identity share one
-coordinate system.
+coordinate system -- and the record-financing map, the numbered
+path from held rows to the kill with its gap narrowed to one
+induced hop (the first-attainer financing law, split into lower
+and upper laws).
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-29T10:47:43Z
+updated: 2026-07-29T15:46:34Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -59,6 +59,15 @@ reading. The exact repair: the anchor-stream condition equivalent
 to H1 is the clearance tending to infinity along pd anchors, not
 the depths.
 
+[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-bought: the demand rate law
+is unreachable from schedule-level data. A witness schedule
+satisfies every schedule-expressible constraint of the held price
+rows while realizing the tower horn; financing words are dense;
+every finite growing-spike staircase is genuinely realized and
+completes to a CONVERGENT orbit. The remaining content is the
+(d, m) coupling, input site isolated; carries the executable kill
+test.
+
 [[g1_tower/L428_shared_break_ledger/leads/two_completion_pin/_index|two_completion_pin/]]:
 Open lead: the two-completion pin L428's prose promises exists
 unnamed — L561's clause (e) identity 2^e M_n(k) = 1 + 3^n t,
@@ -68,6 +77,14 @@ minima at power-of-three conductors (L548 F1, L557 (b)) and
 demanded target. One proper-segment floor mod 3^n transports into
 a self-tuning rate constraint, paying the demand_rate_law door and
 the kernel-pointwise program at once.
+
+[[g1_tower/L428_shared_break_ledger/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Dead lead, killed constructively: no uniform bound on consecutive
+flat record decrements holds -- an exact seed realizes three zero
+decrements at its first pd anchors, and a schedule construction
+completed by a power-of-two tail realizes arbitrarily long flat
+anchor runs on convergent orbits. The surviving quarry is a
+state-dependent decrement law reading (d, m), never the schedule
+alone.
 
 ***
 

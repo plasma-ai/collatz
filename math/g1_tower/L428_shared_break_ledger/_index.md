@@ -44,7 +44,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-28T12:57:47Z
+updated: 2026-07-29T15:46:34Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -65,6 +65,12 @@ wall/g1_tower filings), the cross-break rate mint (the nexus's law
 with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
+
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: Routes of L428: the collar-inertness consumption design -- on the
+thin collar the effective two-log and n-log bounds cap gap and
+next depth (the 2-power skeleton can never finance clearance), the
+stem closed exactly by LTE, with the constant instantiation as the
+posed sub-problem.
 
 ***
 
