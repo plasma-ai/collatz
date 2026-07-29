@@ -1,24 +1,33 @@
 ---
 name: g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma
 desc: |
-  Open route: statement work fixing the rung quantifier
-  the coset-coherence inequality must satisfy -- every rung,
-  all-but-finitely-many with summable slack, or a single deep rung
-  with orbit-uniform constants. The consumers' clause text does not
-  visibly demand every-conductor repulsion, and the coset
-  quantifier is already pinned to one transported class per rung;
-  the determination re-prices the required theorem by an enormous
-  factor. RIDER-fenced. Tier-0 lead material.
+  Open route with its determination landed: no consumer clause
+  demands an every-rung bound. L568 (MISSING) and L567 (CONSEQUENCE)
+  are first-increment consumers one rung satisfies; L566
+  (DEEP)/(REDUCTION) fix no rung quantifier. Weakest candidate kill
+  reading: Q3U (rung and constants fixed BEFORE the orbit), owing a
+  common-rung incidence lemma. Q2 splits into finite and infinite
+  readings; every reading owes the same four base debts.
+  RIDER-fenced. Tier-0 lead material.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-26T07:40:35Z
+updated: 2026-07-29T18:45:47Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma
 
 [[g2_divergence/L566_carry_four_gap_reduction/routes/_index|..]]
+
+[[g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence/_index|evidence/]]: Machine evidence for the rung-quantifier determination: the
+pointwise deficit comparison, the telescoping supply bound
+against divergent dyadic demand, the Q3 margin ratio and its
+exact witness depths, finite exceptional-set accounting, and
+all-exponent certificates for the two RIDER fence facts --
+3^{2k_1} is never |2^A - 3^K| (sharp: 3 = |2^2 - 3^0| is), and
+<8> has index 3 in <2>. Exact integers and Fractions only;
+four mutation controls; exit 0 = green.
 
 ***
 
@@ -58,16 +67,189 @@ weaker-but-informative; bridge = L567's still-open identity-weld
 door, with L548 consumed only at its narrowed scope. Each direction and bridge is priced; none
 is assumed.
 
-**Posed sub-problem (what a child attacks).** Write the
-funnel-consumption lemma as statement work: the exact quantifier
-(Q1/Q2/Q3) each consumer clause needs, the dependency map onto live
-tier-0 rows L543--L545 plus blocked L401 and narrow L548, and the
-RIDER boundary -- what is stateable now versus certifiable only after the
-L401 repair and conductor weld. This is
-statement-design on the seam the scope-fence door already flags
-(full-period versus windowed), not new mathematics, and it changes
-the required theorem's strength class before anyone funds a bound
-attempt.
+## The determination (lead, tier-0)
+
+**The domain first: no Qi is well-formed until "rung" is fixed.** A
+rung is neither an arbitrary conductor nor an arbitrary coset. It
+ranges over L568 (RECURSIVE DOMAIN)'s ladder: at rung k, separately
+for each sign, the single transported class
+`C_{k,s} = s*3^{b_k}*(D_{k-1})^{-1}<2>` modulo the S-unit conductor
+`D_k = |2^{A_k} - 3^{K_k}|`. Write `P(k,s;T)` for the missing
+lower-bound inequality on the appropriate offset window of `C_{k,s}`
+with constants `T` -- a predicate NAME only; this route must not
+invent the bound. Its shape is fixed by L568 (SHAPE UNIQUENESS):
+offset-windowed, chain-deduped, per-prime family, index-carrying.
+L568 (BOTH SIGNS) keeps the two signs separate, so no minimum pooled
+over signs or cosets appears in any reading below.
+
+**The three readings, written as schemas.**
+
+- **Q1 (every rung):** there are orbit-independent constants `T` for
+  which `P(k,s;T)` holds at every admissible k, separately for each
+  sign the consumer requires.
+- **Q2F (cofinite rungs):** there are orbit-independent `T` and a
+  FINITE exceptional set E of rung/sign pairs with `P(k,s;T)` off E.
+- **Q3U (one uniform rung):** the rung and the constants precede the
+  orbit quantifier -- `there exist k* >= k_0 and T such that for
+  every DEEP orbit O, the event O supplies at k* consumes
+  P(k*,+;T)`, and separately for the minus sign when the full L568
+  two-sign family is advanced.
+
+Q3U is NOT "choose a favourable rung after seeing the orbit", and it
+is NOT `for every O there is k(O)`. That second form has a different
+quantifier order and is not a single-rung theorem at all: it needs
+the bound across the whole set of rungs an orbit may select, which
+is Q1 or Q2 wearing a Q3 label. Pinning this order is the route's
+first product.
+
+**Consumer-by-consumer verdict -- an honest split, not "the kill
+clause demands Q1".**
+
+- **L568 (MISSING) demands no Q-form; one rung satisfies it.** The
+  clause is an inventory statement -- "no row here or in the source
+  registry lower-bounds any windowed coset minimum" -- and a bound
+  on ONE member of the surviving family falsifies it. Reading Q1
+  into (MISSING) would strengthen the row. Read with (SHAPE
+  UNIQUENESS), (RECURSIVE DOMAIN), and (BOTH SIGNS), the purchase is
+  a single valid instance in the unique surviving shape.
+- **L567 (CONSEQUENCE) demands no Q-form; one rung advances it.**
+  "One windowed coset-minimum increment advances the deep-horn
+  program, the kernel-pointwise program, and this funnel
+  simultaneously." That promises shared leverage, not a
+  contradiction -- and L567 (RIDER) leaves the S-unit-family identity
+  as residual NAMING, so even advancement as a COMMON feed waits on
+  the weld.
+- **L566 (DEEP) fixes none of Q1/Q2/Q3.** It names the residual as
+  the windowed coset-minimum bound and carries no rung quantifier.
+  On the face-value L544(a) arithmetic Q3U is the weakest
+  POTENTIALLY sufficient kill form -- "potentially" is load-bearing:
+  neither common-rung incidence nor permission to spend that margin
+  appears anywhere in the clause.
+- **L566 (REDUCTION) fixes no Q-form.** It is a target map listing
+  the coset inequality among four gaps; a later gap-closing claim
+  states its own quantifier.
+- **L566 (RIDER), L567 (RIDER), and L544(e) select no Q-form and
+  block certification of every Q-form as a kill feed.** Registry
+  L401's repair is owed; L548's F1 leg is restricted to f=1 at
+  conductor 3^{2k_1} and supplies no lower bound and no S-unit weld.
+
+So the first-increment consumers are satisfied by the weakest
+reading, and the kill consumer is quantifier-UNDERDETERMINED. The
+re-pricing the route advertised is real, and it is a re-pricing of
+what the consumers demand -- not a discount on what a kill costs.
+
+**Q2's "summable slack" is two different statements.** With E
+finite, summability over E is automatic, so the price sheet's phrase
+carries content only if E may be infinite -- and then
+"all-but-finitely-many" is the wrong words for it. Split them:
+
+- **Q2F** (finite E) -- the bridge is an all-orbits cofinite-incidence
+  lemma. Given it, the escape is immediate: an unbounded supplied set
+  of rung/sign pairs cannot sit inside a finite E, so pick a supplied
+  rung above max E.
+- **Q2-infinite** (E infinite with summable slack) -- cofinality is
+  NOT enough. A sparse unbounded orbit support can lie wholly inside
+  an infinite summable set, so this reading owes a demand-weighted
+  avoidance hypothesis, not merely an unboundedness lemma.
+
+**The exact price, base first.** Every reading pays the same four
+base debts, and no reading escapes one by weakening the quantifier:
+
+1. Prove `P` in L568's unique shape on the single transported coset
+   per rung and sign (L568 (SHAPE UNIQUENESS), (RECURSIVE DOMAIN),
+   (BOTH SIGNS)). L545(c) names the pointwise family as the fundable
+   residual; L545(d) records that the aggregate calculus bounds no
+   pointwise or windowed minimum.
+2. Supply the depth/conductor consumption map. L543(e) gives a
+   per-block realizer CEILING (at most `max(1, 2^{j-E-l})` starts per
+   block), never a floor. L548's F1 identifies only the f=1
+   power-of-three object, and L548 FENCES supplies no minimum. The
+   weld to L568 needs conductor transport or a valid index-3 descent
+   -- L567 (RIDER)'s still-open door.
+3. For any reading whose contradiction runs through L544(a)'s
+   comparison -- which is the only quantitative engine the DEEP
+   clause names -- repair the L401 bookkeeping and obtain permission
+   to use the margin. L544(e) expressly forbids spending it now. A
+   reading that reaches the contradiction by some other engine owes
+   that engine instead, and owes it as a named claim.
+4. State and prove the local funnel-consumption implication that
+   turns the lower bound plus the quoted density ledger into a
+   contradiction. The elementary inequality is not that implication.
+
+**The quantifier surcharge on top.**
+
+- **Q1** owes no rung-selection lemma -- every consumer-selected rung
+  is covered. It buys that by proving the strongest arithmetic
+  theorem, and it still owes all four base debts.
+- **Q2F** owes the all-orbits cofinite-incidence lemma above, plus an
+  aggregation lemma that places exceptional slack in the same
+  normalized ledger without double-counting depth events.
+- **Q3U** owes a COMMON-RUNG INCIDENCE lemma: one k*, fixed before
+  the orbit, consumable by every DEEP orbit, with orbit-independent
+  constants. Unboundedness alone does not supply it -- as a pure
+  quantifier model, the two unbounded sets of even and of odd
+  integers share no member. (They are not asserted to be orbit
+  supports; they refute only the inference from unboundedness.)
+  L544(a)'s "depth-a hit density" is recorded source-provenance
+  wording and L544(e) quarantines its margin, so it cannot silently
+  supply this quantifier either.
+
+**The price sheet is a partial order, not a list.** Both surcharge
+bridges quantify over "the event a DEEP orbit supplies at rung k" --
+a relation between orbits and ladder conductors that does not exist
+in this corpus until base debt 2 lands. Until the depth-to-rung weld
+is written, the Q2F cofinite-incidence lemma and the Q3U common-rung
+incidence lemma are not merely unproved, they are not yet
+STATEABLE. So neither bridge can be funded first to cheapen the
+route: both are strictly downstream of the weld, and only Q1's
+surcharge (which is empty) is orderable ahead of it. A funder
+choosing between the readings today is choosing between arithmetic
+theorems of different strength, not between cheaper and dearer
+bridges.
+
+**A named hypothesis, carried not spent.** The step from Q2F to "a
+nonexceptional rung exists" needs the L568 ladder to carry
+infinitely many rungs. L568 (RECURSIVE DOMAIN) states a transport law
+and records exact minima at nine ladder rungs; the family's
+infinitude is not among the clauses. This route carries it as a
+named hypothesis of the Q2F bridge, to be discharged by whichever
+claim fixes the ladder's generation rule.
+
+**Stateable now versus certifiable later.** Stateable now: the
+domain, the three schemas, the consumer verdicts, the Q2 split, the
+implications between the bare bound schemas, and the exact
+integer/`Fraction` comparisons under `evidence/`. NOT certifiable
+now: common-rung or cofinite incidence, the L401/L544 margin, the
+3^{2k_1}-to-S-unit conductor weld, and any lower bound whatsoever.
+
+**Sign, twin, ghost, and the standing wall.** The +1 enters at the
+pinch twice: through the depth `d(x) = v_2(x+1)` that L543 and
+L544(a) count, and through the plus-map carry/conductor object --
+L548's F1 displays `gamma_w + 5` and places its representative in
+`4<8>` modulo 3^{2k_1}, while L568 transports the S-unit-conductor
+coset. A pooled-coset statistic erases exactly that placement, which
+is why the coset quantifier is not weakened here and why any pooled
+computation stays a calibration instrument. This determination is
+divergence-only and makes no cycle statement, so the 3n-1 twin's
+realized cycles do not refute it; L568 (BOTH SIGNS) instead requires
+sign-separated cosets. A matured kill would consume the genuine
+x2-x3 conductor datum that L566 (DESIGN LAW) requires of any
+DEEP-side kill -- arithmetic input the constant-itinerary ghost
+[[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] lacks, so a
+counting-only replacement fails the ghost test. Q2F additionally
+sits on the almost-all/all seam and closes it only with its
+all-orbits incidence lemma. Any matured kill must also price the
+standing wall separators
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260]] and
+[[wall/wallb/d1/L261_cf_ladder/_index|L261]], and
+[[wall/strips/L321_twin_strip_finiteness/_index|L321]]; this
+determination neither invokes nor bypasses them, and states no kill.
+
+**What the determination does NOT do.** It proves no windowed
+minimum bound, no incidence statement, no aggregation lemma, and no
+conductor weld; it spends no margin through L544, L401, or L548. The
+route stays open because the missing lemma is still missing -- what
+changed is that its required strength class is now written down.
 
 **Sign-site.** This route prices where the conductor object (the
 +1's shadow) is consumed by the funnel; its lens content is the

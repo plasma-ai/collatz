@@ -9,20 +9,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-29T18:45:47Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/routes
 
 [[g2_divergence/L566_carry_four_gap_reduction/_index|..]]
 
-[[g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]:
-Open route: statement work fixing the rung quantifier the coset-coherence
-inequality must satisfy -- every rung, all-but-finitely-many with summable
-slack, or a single deep rung with orbit-uniform constants. The consumers'
-clause text does not visibly demand every-conductor repulsion, and the coset
-quantifier is already pinned to one transported class per rung; the
-determination re-prices the required theorem by an enormous factor.
+[[g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route with its determination landed: no consumer clause
+demands an every-rung bound. L568 (MISSING) and L567 (CONSEQUENCE)
+are first-increment consumers one rung satisfies; L566
+(DEEP)/(REDUCTION) fix no rung quantifier. Weakest candidate kill
+reading: Q3U (rung and constants fixed BEFORE the orbit), owing a
+common-rung incidence lemma. Q2 splits into finite and infinite
+readings; every reading owes the same four base debts.
 RIDER-fenced. Tier-0 lead material.
 
 ***
