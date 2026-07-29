@@ -66,3 +66,23 @@ Spawn ledger: `verify_d1d3_thmr` $250 cap — priced at PLAN, spawn executes
 at MANAGE this iteration. Display-gate note: two offenders arrived with
 the parent merge (cross-front leads) — budget ~$1 for merged-content gate
 repairs on integration iterations.
+
+## 5.4 (recorded at REVIEW, 2026-07-29)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.9 | ~$0.8 | on target |
+| PLAN | $7 | ~$5.6 | incl. six ladder-page reads; fine |
+| ATTACK | $15 ± 7 | $11.34 (step row) | codex, exit 0, partial-result outcome honestly declared |
+| CONVERGE + RESOLVE | $28 ± 12 | ~$36 (by budget delta net of child spend) | over the midpoint CARRYING the problem: CONVERGE killed the headline (vacuity + null control) AND produced (UW)/(UT) + (DICH) + 7 rung indices; RESOLVE certified surjectivity at all settled rungs, factored (149,94) in full, ran the triggered literature search. Attack-grade spend per the charge |
+| REVIEW | $14 ± 5 | ~$30 (in flight) | heavy: proof re-walked + 2 fresh re-runs + TWO filings with composed evidence legs (4 pages + 2 main.py + 5 util copies) + lint iterations; price $20–30 when REVIEW must author evidence legs |
+| MANAGE | $6 ± 3 | pending | steward retire sign-off + model spot-check |
+| COMMIT | $2 | pending | two drafted radios to send |
+| **Envelope** | **~$78 (62–98)** | **~$88–92 projected** | inside range; note the REVIEW line doubles when the filings carry runnable evidence — next maturation plan prices REVIEW $18 ± 8 |
+
+Spawn ledger: none fired (as planned); capacity steward priced $150–250
+and HELD — its trigger (the O′-lot verdict) FIRED at RESOLVE, so 5.5
+prices it with the verdict in hand. Child `verify_d1d3_thmr` delivered
+both lots and signed off at $36.70 of $250 (7x under cap — steward
+pricing can come down: next verify steward priced at ~$100–150).
