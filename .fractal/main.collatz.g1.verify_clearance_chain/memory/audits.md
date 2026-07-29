@@ -9,6 +9,70 @@ updated: 2026-07-29T18:30:58Z
 
 # audits
 
+## claude-fable-5 — 2026-07-29T19:23:28Z — 14.2
+
+**Central product:** the harness-tracking repair (keeper harnesses relocated
+to tracked `$NODE_DIR/harness/L577|L578|L579/`, REPORT.md paths rewritten)
+plus the L578 and L579 sections of `$NODE_DIR/REPORT.md` ((a)–(e) and
+verdicts), both `refuted-as-stated`, with findings radioed to the
+commissioning parent (outbound UUIDs `D62BD85A`, `1A81D908`).
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+from artifacts fresh:
+
+- Contract check: the twenty level-2 headings are present, exact, and in
+  docket order with nothing extra (no premature `## Batch ordering`); both
+  (b) checklists file all sixteen items mapping 1:1 onto the frozen
+  charter's eight canonical modes + eight named patterns (read verbatim from
+  the frozen extraction); verdict words spelled in full; no tier word
+  anywhere (scan clean); header and independence updated (three outbound
+  UUIDs, zero inbox arrivals, subs `[]`, pin/extraction facts).
+- The L578 verdict's load-bearing exhibit reproduces on a THIRD route: my
+  definition-direct raw-orbit computation at
+  `tmp/audit/audit_14_2_checks.py` (fresh run, output read) confirms seed 1
+  yields a positive-clearance witness window with Q=1, tau=E=1, O=0, and
+  finds 55,290 such O=0 windows among 55,465 positive-Q windows scanned.
+  Frozen bytes confirm the textual ground: L134(iii) carries `k_S = a_S >=
+  1`, L63(ii) files `E_p = 0 at k_p = 0` as a separate branch, and L578's
+  card (line 52) and proof (line 81) write `log2 O` with no O >= 1 fence.
+  The author-evidence caveats also confirm in frozen bytes: `or True` at
+  `evidence/main.py` line 173 and the all-values (not odd-values) `>= 6`
+  floor guard at line 169.
+- The L579 verdict's exhibits verify exactly in my same fresh script:
+  3^200 < 2^317 and 317^50 < 3^21·200^50 (hence alpha = log_3(log_2 3) <
+  21/50; I additionally bracketed 2/5 < alpha via 2^19 < 3^12 and
+  (19/12)^5 > 9), and D_0(G,1) = G/(L3−1) > (5/3)G > (21/50)G with the
+  report's 250/63 ratio exact. Frozen bytes confirm the `~ 0.42` sentences
+  on card lines 50 and 62 and proof line 105, and the proof's "with
+  explicit `c`" (line 109) with no c displayed anywhere.
+- Report-killer hunt: (1) every claimed attack IS exhibited — both
+  refutation exhibits reproduced above, independent of author and EXECUTE
+  code; (2) no decoration legs — all three keeper harnesses re-ran fresh at
+  their exact recorded commands from their tracked paths (exit 0, PASS
+  lines, twelve saturation skeletons), and every mutation leg printed a
+  named failing input (L578: seeds 27/1/1/1915/1/27/27 across seven
+  mutations plus the documented monotone rejection of 5tau→4tau; L579: six
+  named failures on both carry signs; L577 keeper: named failures incl. the
+  2^g−1 → 2^g+1 skeleton mutation at seed 2^32−1). The author's
+  tautological leg is filed as a finding, not credited.
+- Scope check against the 14.2 plan: deliverables 1–3 landed whole;
+  fences held (no edits outside `$NODE_DIR`, no merge, no subscription, no
+  inbox read, live reads limited to the parent-branch ledger and radio).
+  L578's dual-reading dependency note is present as the plan required.
+
+**Fingerprint (audited-state token, recorded after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash: every
+14.2 change lives under the node tree or memory wiki, both excluded, so the
+corpus claim-bearing surface is untouched, as the fences require. Exact
+command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_clearance_chain/.fractal/main.collatz.g1.verify_clearance_chain/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_clearance_chain/.fractal/main.collatz.g1.verify_clearance_chain/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## claude-fable-5 — 2026-07-29T18:30:58Z — 14.1
 
 **Central product:** the L577 sections of `$NODE_DIR/REPORT.md` (Header,
