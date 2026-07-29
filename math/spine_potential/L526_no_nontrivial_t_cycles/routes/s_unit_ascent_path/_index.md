@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T16:45:00Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path
@@ -70,29 +70,46 @@ toward a global moving-target gcd bound.
    about the target while the gaps below stand.
 5. **Gap — close the complete metric area-2 shell (owner:
    [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|the
-   two_defect_frontier door]]).** The two-distinct-unit-defect
-   component is landed:
-   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]] closes it at
-   every convergent level j >= 4 (letter-valid at j = 3), tier 0 with a
-   complete candidate-proof dossier — the staircase normalization
-   cover, sized by L372's own facts, no prime of any conductor
-   consulted. The remaining content of this link is exactly the door's
-   two surviving poses: the independent adversarial audit of the
-   dossier (the tier move), and the magnitude-2 single-defect component
-   of the metric shell, which has its own collapse and is not a
-   sub-case. The link flips to held when L576's row holds a verified
-   tier and the magnitude-2 leg lands.
+   two_defect_frontier door]]).** The two halves have swapped states.
+   The single-seam component is landed stronger than posed:
+   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+   (candidate proof awaiting audit, `depends_on: [L328, L372]` —
+   tier-1 inputs only) closes it at EVERY magnitude
+   mu <= mu_max(j), not just mu = 2, with every mu >= 2 word
+   letter-invalid — zero cycle-exclusion content above the unit
+   case, and the shell's true difficulty index shown to be the seam
+   count r (r moved seams give exactly r + 1 collapse monomials),
+   not the metric area. The two-distinct-unit-defect component's
+   dossier ([[g0_cycles/L576_uniform_area2_exclusion/_index|L576]])
+   returned refuted-as-stated from its commissioned audit — Lemma SZ
+   underived, margins short by an exact 0.003433 — and is
+   open-in-repair with the exact spec on the door; the proposition
+   itself remains open and hit-free through j = 8. The sharpest pose
+   on this link is now the straddle class
+   ([[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|lead]]):
+   the one-shift cover closes 96.1% of the r = 2 family at j = 7
+   (100% of the 107184 in-window configurations), leaving 7357
+   residual configurations concentrated on the straddles (2514 of
+   2772 resist). The link flips to held when the repaired L576 and
+   L587 both hold verified tiers.
 6. **Gap — area-3 ascent with the sign boundary explicit (owner:
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
    new_arithmetic door]]).** What must exist: a faithful collapse and
    exclusion for the area-3 partitions (three units; a unit plus a
    magnitude-2 defect; one magnitude-3 defect), with the statement of
-   where sign or solutionhood first enters. The staircase law (n+1
-   normalizations for n defects) is the recorded first construction
-   step; L372's Theorem S forbids silently extending a sign-uniform
-   shell claim through area 4, and the twin-area convention (fixed 4
-   vs minimized 3) must be pinned first. Closing it tests whether the
-   normalization instrument scales beyond one stratum.
+   where sign or solutionhood first enters. Regrading fold (scoped):
+   the one-magnitude-3-defect partition is letter-invalid whole
+   (r = 1, mu = 3 — inside L587, cycle-vacuous); the
+   unit-plus-magnitude-2 partition RETAINS letter-valid content
+   (witness at j = 4: seams (4, 5), deltas (+2, +1) give the
+   letter-valid word (2,1,2,3,1,1,1,2,1,2,2,1), metric area 3); the
+   three-units partition is the r = 3 frontier that L372 clause (ii)
+   names. The staircase law (n+1 normalizations for n defects) is
+   the recorded first construction step; L372's Theorem S forbids
+   silently extending a sign-uniform shell claim through area 4, and
+   the twin-area convention (fixed 4 vs minimized 3) must be pinned
+   first. Closing it tests whether the normalization instrument
+   scales beyond one stratum.
 7. **Gap — convert bounded-defect ascent into a global word
    decomposition (owner:
    [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|the

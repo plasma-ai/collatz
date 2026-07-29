@@ -59,9 +59,9 @@ stack is the pinning stack — and diverge at every gap.
    slice cleared, the crossing-time expansion, the exact per-word budget
    functional, and the closed strip below the threshold — the census's
    cheapest stratum is already dead and its accounting discipline exists.
-6. **GAP r1 — descent word-faithfulness at the corner window (owner:
-   unowned; the natural home of its resolution is the full-window program
-   that L369's door structure names — the owning front prices it).** What
+6. **GAP r1 — descent word-faithfulness at the corner window (owner: the
+   G0 front, priced; the natural home of its resolution is the full-window
+   program that L369's door structure names).** What
    must exist: for every odd x in the window and every step index below
    the horizon 137528045312 (the Cor-29 convergent denominator), integer
    descent at j equals word descent at j, with ascent unconditionally
@@ -71,7 +71,13 @@ stack is the pinning stack — and diverge at every gap.
    one-page proof shape (rho-positivity branch + CF envelope) is drafted
    in the route's source survey. Delivers: window census = word census,
    and every class-level dip-cut sound with no per-class threshold check
-   below the horizon.
+   below the horizon. Pricing (the owning front's, recorded): claim-sized
+   leaf-crew material, one child, AND shape — its product composes into
+   this map, no rival route races it — at a $300 tranche cap (at least
+   two full leaf iterations at the front's observed burn plus wind-down
+   and reserve), 2h step timeout, leaf envelope, repository-standard
+   spawn terms; the claim id precondition is met from the front's block,
+   and the spawn is the front's MANAGE call.
 7. **GAP r2 — the certified class-level computation (owner: the front
    that prices g1's purchases).** Run the descent/budget certificates at
    parity-class level over the whole habitable window. Measured and
