@@ -47,3 +47,22 @@ REVIEW than a leaf needs).
 
 Spawn ledger: none this iteration (as planned). Child `bt_d1_d3_cell`
 iteration 1 complete on its own cap; its DEAD-arm report is 5.3 intake.
+
+## 5.3 (recorded at REVIEW, 2026-07-29)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.8 | ~$0.75 | on target |
+| PLAN | $6–8 | ~$6.3 | incl. web survey; fine |
+| ATTACK | $15 ± 7 | $13.74 | codex, exit 0, arm (b) delivered whole |
+| CONVERGE + RESOLVE | $32 ± 13 combined | ~$21 by budget delta | UNDER despite three continued-attack movements (G/H/M/J/O/K/N) — the capacity probes are cheap exact arithmetic; heavy value at light compute |
+| REVIEW | $14 ± 5 | ~$20 (in flight) | audit + two filings + three display repairs + fold |
+| MANAGE | $10 ± 4 | pending | steward spawn (plan §6) |
+| COMMIT | $2 | pending | |
+| **Envelope** | **~$85 (65–110)** | **~$66 + MANAGE/COMMIT ≈ $78–82 projected** | inside envelope; keep ~$90 as the planning number for maturation poses with a spawn |
+
+Spawn ledger: `verify_d1d3_thmr` $250 cap — priced at PLAN, spawn executes
+at MANAGE this iteration. Display-gate note: two offenders arrived with
+the parent merge (cross-front leads) — budget ~$1 for merged-content gate
+repairs on integration iterations.
