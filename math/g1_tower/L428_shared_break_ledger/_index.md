@@ -64,7 +64,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -85,7 +85,11 @@ with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
 
-[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: ...
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: The claim's route shelf, serving the demand rate law (gap g1 of
+L527's clearance_rate_path map): the collar-inertness consumption
+design, the bounded-bank pd-pair three-log exclusion, the
+burned-seed word oracle, the depth–dlog ruler, and the linear-forms
+trichotomy. Tier-0 by construction; one directory per route.
 
 ***
 

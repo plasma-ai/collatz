@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,15 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
+recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
+1915) slice of Zudilin math/0506086 — the construction's own
+optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
+1974, re-proved by Zudilin), and its 2-adic transposition puts
+(3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
+ladder-exactness and the absent +1 site; the AMV primary remains
+an unretired debt.
 
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at

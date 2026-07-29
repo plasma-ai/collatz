@@ -96,7 +96,7 @@ status: proved
 tier: 0
 depends_on: [L379, L29]
 created: 2026-07-29T14:55:00Z
-updated: 2026-07-29T14:32:03Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # g1_tower/L579_bounded_recycling_exclusion
@@ -115,6 +115,11 @@ saturation skeletons to N = 200, the LTE facts, the sparsity grid
 (139 types, 7 recurrent pairs, all green), in-vivo type
 recurrences, the depth-pinch certificates, the stretch scan against
 d*(G, M), and the bank telescope, with mutation controls.
+
+[[g1_tower/L579_bounded_recycling_exclusion/leads/_index|leads/]]: The claim's lead folder: durable observations serving the
+bounded-recycling exclusion's standing — currently the
+primary-source pass on the Pillai line against the sparsity
+assembly. Tier-0 by construction; one directory per idea.
 
 ***
 
