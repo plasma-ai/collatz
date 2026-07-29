@@ -36,6 +36,15 @@ six with `model_instructions_file` above the first section; NODE.md greps
 (the steward's foundations block was caught missing by the battery and
 inserted before start); config read-back green on all six.
 
+## Mandate amendments (of record in `helm/ledger.md`, Same-sitting amendments)
+
+Captain-side orchestration (sub-agents, workflows) is sponsor-covered and
+off-ledger, express approval standing. The armed decomposition is a starting
+allocation only: the captain holds reallocation discretion across the
+top-level lanes under the unchanged program ceiling and sub-50K aim — re-arms,
+re-prices, and concentration moves are captain's judgment, recorded in the
+ledger as they land.
+
 ## Claim-id ledger
 
 Captain's allocation to this node (radio 3450EB32, standing order 10):
@@ -73,12 +82,16 @@ block; blocks never overlap; mint in order.
 
 ## Verify wake
 
-Nothing staged for the tier channel yet. The anchor-clearance chain
-(clearance theorem + Theorems A–E) is three-passes-surviving but same-node
-throughout — tier 0, ladder-resident, no claim minted. It becomes a
-claim-minting candidate (g1's sub-block) the moment g1's chain goes
-load-bearing on it; the pooled verify docket prices then, per the verify-wake
-governor (4–6 claims or 3-deep on unverified ground).
+**Staged: an independent verify pass on L527's `anchor_clearance_reduction`
+route ((A)–(E)).** The filed `face_freeze_anchor_form` route on L528's ladder
+rides it wholesale (clauses (C)/(E) power the H2 hop form), and g1's chain
+leans on it too — the chain is now load-bearing on tier-0 author-recorded
+ground. Same-team walks exist (RESOLVE walked (A)–(E) whole, including (E)'s
+blockwise eventual-quantifier reading; (C)/(E) arithmetic machine-checked at
+scale) but no independent pass. Pool position: 1 item staged; the governor
+(4–6 claims pooled, or 3-deep on unverified ground) has not yet tripped —
+next PLAN prices when it does, or sooner if g2p adopts the route and builds
+on it. Claim-minting for the clearance chain remains g1's sub-block call.
 
 ## Steering debts
 
@@ -88,14 +101,52 @@ governor (4–6 claims or 3-deep on unverified ground).
   rows — never the outbox listing alone, which does not show parent-inbox
   sends. RESOLVE's "unsent radio" disagreement was a false negative;
   CONVERGE's send landed and the L573–L592 allocation answered it.
-- Next PLAN: the standing-thread default is the spine — candidate poses in
-  rank order: (1) the entry-10 face theorem's statement work (freeze the two
-  face predicates — the widest G2′ seam, spine-altitude statement design;
-  coordinate with g2p to avoid double-spend now that it stands); (2) push
-  the clearance recursion for a structural consequence at the spine level
-  (what does carry/reset forbid globally?); (3) compass reading n+1 falls
-  due at iteration 3 or the first re-arm.
-- Census cadence: all six fresh — first 50% tranche judgments are far off;
-  watch the scout's first survey (a fan-out returning in milliseconds with
-  zero agents is an args failure) and the steward's first verdict (unblocks
-  L558's chain and the L571 → L302 docket for g2p).
+- Spawn-battery standing rule (captain's repair notice, of record): at every
+  spawn, populate the child's `scripts/test.sh` with the standard gate
+  battery at seeding — non-inherit (fresh-seeded) children are where this
+  slips — and grep the escalation term in NODE.md before `node start`.
+- MANAGE steer executed (radios of record): g2p re-aim BB2A4BB3 (route
+  filed + unspent-H2 DIV target + Archimedean-mantissa CARRY design law +
+  semantic-adoption call + L393 lead offered inline — g2p files it with its
+  own pen or asks root to next iteration); g1 triage 3A005A76 (P8 pair
+  provisional and g1's to land + verify-wake notice + E1's standing-enemy
+  routing + L378 consumption confirmed); scout triage B0AF3D38 (six
+  worth-a-node items routed to g2p, seam_row_g0 reserved to root's deck,
+  discrepancy answered as fork-point lag — merge from local main.collatz,
+  recalibration approved within canon width 5–10); research ack 7439C6CB
+  (do-not-mint L585 endorsed, L585 stays unspent; process finding adopted
+  fleet-wide).
+- Root-deck adjudication owed at next PLAN: the scout's seam_row_g0
+  assembly proposal (FLOOR + kill(CARRY) ⟹ L529-strength, with the SAT⊆H2
+  clause) against the filed face-freeze route's F1 corollary (FLOOR ⟹
+  kill(FaceDIV) free) — overlap is real, the mint call is root's, id from
+  root's retained block only if the row adds standing the route does not
+  already carry. Adjudicate after the scout's filings merge.
+- Canon-friction staging debts (next REVIEW's pen, wiki/canon_friction.md):
+  (1) PLAN/ATTACK-seat process ask — grep the ledger for the OBJECT being
+  derived before deriving it (four fleet novelty misses in one iteration,
+  each one grep away; research's count); (2) harness ask — stamp the served
+  model into `fractal node activity` step-row metadata at step end (root
+  CONVERGE and research CONVERGE found the gap independently; rollout files
+  are the current fallback).
+- Next PLAN: candidate poses in rank order: (1) compass reading n+1 — due
+  (third iteration), with the concentration question answered on the
+  record; (2) the spine-level consequence hunt on the clearance recursion
+  (what does carry/reset forbid globally?) — now sharpened by the filed
+  route's successor sub-problem (NT slope runaway vs cofinal clearance
+  resets on the autonomous hop, two-layer-fenced: any attempt must consume
+  unbounded-precision mantissa content) — coordinate with g2p if it adopts;
+  (3) price the verify wake if the pool trips or adoption lands.
+- Census cadence: first 50% tranche judgments still far off; the steward's
+  first verdict unblocks L558's chain and the L571 → L302 docket for g2p;
+  scout iteration price ran ~$115 vs $78 armed (its own recalibration
+  pending — watch whether the tranche's iteration count holds).
+- Trajectory record: g1 is landing a rolling chain (Tschakaloff bridge
+  audited to a sharp published-criterion miss, special-schedule exclusions)
+  and radioing at the escalation channel; scout completed its first graded
+  survey (26 leads, 7 worth-a-node); the verify steward resumed after its
+  isolation-breach directive and is executing its pooled pass; g0 is
+  radio-quiet but healthy — long substantive attack turns (~50-min ATTACK
+  and CONVERGE at ~$16 each) mid-first-iteration, the right duration shape
+  for an open target; g2p and research mid-flight. All branches init-only
+  at last merge; no parked conflicts.

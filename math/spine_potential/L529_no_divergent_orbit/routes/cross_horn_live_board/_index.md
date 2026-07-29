@@ -5,8 +5,9 @@ desc: |
   partition.  The G1 branch runs from the pd ledger to the shared
   break-ledger rate law; the G2' branch runs through the DIV KS-mass
   composite and the CARRY four-gap/coset-minimum board.  Every live
-  tier and scope fence is carried, and the unproved DIV/CARRY-to-H2
-  interface is a gap rather than an implicit arrow.
+  tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
+  narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
+  with semantic adoption and the lanes' scope debts remaining.
 tags: []
 sources: []
 status: open
@@ -242,24 +243,40 @@ statement shells; no tier rides any of them.
    deep rung with orbit-uniform constants; its RIDER prevents spending the
    apparent margin before that quantifier and the conductor weld are proved.
 
-10. **GAP -- prove the exact H2-to-DIV/CARRY face theorem (owner:
+10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
+    adoption and the lanes' scope debts (owner:
     [[spine_potential/L528_g2_prime_top_density_kill/_index|the open L528
-    shell]], with prosecution on the g2_divergence direction-gap docket).**
-    What must exist is a theorem, in the repaired L527/L528 pd vocabulary,
-    partitioning every divergent bounded-depth-pd-subsequence witness into the
-    precisely defined DIV or CARRY class, plus the implication that killing
-    both classes kills H2.  The area chapter says explicitly that
-    \(G2'\Longleftrightarrow\operatorname{kill(DIV)}\wedge
-    \operatorname{kill(CARRY)}\) is working advice, not a theorem, and names a
-    converse/direction gap.  First construction: freeze the two face predicates
-    with all orbit-clock quantifiers and prove the two implications separately;
-    only then may entries 6, 8, and 9 cash out as L528.  Once this gap and the
-    G1 gap are closed, entry 1 assembles L527 and L528 to L529 in the kernel.
+    shell]], adoption and prosecution the g2p front's).**  The first
+    construction this entry demanded is done: the
+    [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
+    route]] freezes the two face predicates on the *global* L393
+    cofinal-tameness clock (FaceDIV = H2-realization and CT, FaceCARRY =
+    H2-realization and NT), with every quantifier explicit, and both
+    implications -- coverage/disjointness and
+    \(\mathrm{L528}\Longleftrightarrow\operatorname{kill}(\mathrm{FaceDIV})
+    \wedge\operatorname{kill}(\mathrm{FaceCARRY})\) -- are quantified logic
+    under that freeze, with the logical core machine-checked against the
+    kernel L528 shell (candidate proof; a scratch check, no tier).  What the
+    freeze does NOT close: the corpus's named direction gap
+    (FLOOR \(\Longleftrightarrow\) kill(DIV), fenced at L393(c)) is untouched;
+    the literal same-checkpoint reading of the area chapter's phrase is
+    obstructed (\(\neg\)ACT \(\not\Rightarrow\) NT -- grammar countermodel),
+    so reading the recorded working advice as the global freeze is a semantic
+    adoption the owning front must make on the record; and the lanes stand
+    asymmetrically to their faces -- L396/L566 target exactly FaceCARRY while
+    L393/L565 target the strictly larger \(\{Div\wedge CT\}\), so the H2
+    conjunct is unspent on the DIV face (the route's second posed
+    sub-problem).  Only after adoption may entries 6, 8, and 9 cash out as
+    L528.  Once this residual and the G1 gap are closed, entry 1 assembles
+    L527 and L528 to L529 in the kernel.
 
 The ordered gap docket is entries 3, 6, 8, 9, and 10.  Entry 3 is the posed
 sub-problem of record because it is the first break in chain order.  Entry 10
-is the widest logical seam: without it, even completed DIV and CARRY programs
-do not constitute a proof of L528 in this corpus.
+has narrowed from the widest logical seam to an adoption-plus-residuals gap:
+the face theorem exists at tier 0 under the global freeze, and completed DIV
+and CARRY programs would constitute L528 once the owning front adopts that
+freeze -- with the caveat that the DIV lane as it stands buys more than
+FaceDIV needs, at FLOOR's price.
 
 ## Composed warrant and adjacent-seam audit
 
