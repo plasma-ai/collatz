@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "T_tail_truncation_exact": true,
+    "N_naive_bridge_falsified": true,
+    "N_first_witness_as_quoted": true,
+    "P_pullback_holds": true,
+    "Q_clearance_characterization_holds": true,
+    "C_quoted_census_reproduces": true,
+    "control_P_detects_mutation": true,
+    "control_Q_detects_mutation": true
+  },
+  "census": {
+    "seed_count": 499,
+    "positive_depth_pd_times": 10139,
+    "noncanonical_positive_depth_pd_times": 4606,
+    "complete_blocks": 5469,
+    "max_steps_to_first_one": 113
+  },
+  "first_witness": {
+    "seed": 3,
+    "time": 1,
+    "value": 5,
+    "depth": 1,
+    "anchor_time": 0,
+    "anchor_value": 3,
+    "anchor_depth": 2
+  },
+  "all_pass": true
+}

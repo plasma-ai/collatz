@@ -79,7 +79,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-28T10:56:24Z
+updated: 2026-07-29T12:32:01Z
 ---
 
 # g2_divergence/L567_deep_funnel_identification
@@ -103,6 +103,9 @@ S-unit floor that chains the census transfer through the
 door's factor-4 and transport lemmas into a first windowed
 floor at S-unit conductors. Tier-0 by construction; one
 directory per idea.
+
+[[g2_divergence/L567_deep_funnel_identification/routes/_index|routes/]]: Routes on the funnel identification: researched approaches to
+welding the kernel-pointwise object to the S-unit coset family.
 
 ***
 
