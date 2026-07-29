@@ -46,8 +46,16 @@ statement: |
   the least D >= 1 violating this display (explicit, and certified
   computable with L3 < 8/5), NO SUCH WINDOW EXISTS WITH
   d_N > d*(G, M). Computed values (with the 8/5 upper certificate):
-  d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261; asymptotically
-  d*(G, M) ~ 0.42·ceil(M/2)^2·G. (iv) TAIL EXCLUSION (divergent
+  d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261. Asymptotics,
+  INVENTORY-SCOPED: with P = ceil(M/2)^2·G and α = log_3(log_2 3)
+  (≈ 0.4195, certified brackets from 3/2 < L3 < 8/5),
+  d*(G, M) = α·P + o(P) as P → ∞ at fixed M; the THRESHOLD of
+  (iii)/(v) is max(D_0, G, d*), and the d* term dominates it only on
+  inventories where α·ceil(M/2)^2 > 1/(L3 − 1) — e.g. M >= 5 fixed,
+  G → ∞. NO inventory-free asymptotic holds for the threshold: at
+  M = 1 the threshold is D_0 = G/(L3 − 1) + O(1) ≈ 1.71·G,
+  approximately 4× the α·P slope (exact counterinventory: B = 1,
+  G → ∞). (iv) TAIL EXCLUSION (divergent
   orbits). No divergent positive T-orbit has an infinite anchor tail
   on which g_n <= G and m_n <= M. (Divergence gives values -> ∞,
   consumed: L29(i); then x_{r_n} + 1 = 2^{d_n}·m_n <= 2^{d_n}·M
@@ -59,10 +67,13 @@ statement: |
   <= G whose FIRST depth exceeds max(D_0(G,B), G, d*(G,B)) contains
   a mantissa > B — equivalently, a gap-bounded stretch of length
   > ceil(B/2)^2·G with mantissas <= B forces its first depth
-  <= max(D_0, G, d*(G,B)) ~ 0.42·ceil(B/2)^2·G, so sustaining such a
-  stretch from first depth d requires bank B > c·sqrt(d/G) with an
-  explicit c (the first-depth reading; nothing here bounds the depth
-  a shorter stretch can REACH, which grows geometrically by (ii)).
+  <= max(D_0(G,B), G, d*(G,B)) (the exact, effective threshold; its
+  inventory-scoped asymptotic is (iii)'s). Inverting on inventories
+  where the d* term dominates gives first depth d sustainable only
+  with bank B on the order of sqrt(d/(α·G)); the explicit-constant
+  form of that inversion is NOT carried by this claim (the
+  first-depth reading; nothing here bounds the depth a shorter
+  stretch can REACH, which grows geometrically by (ii)).
   (vi) THE BANK TELESCOPE, EXACT (one line from THEOREM U per hop).
   Over any N consecutive hops, log2 m_N − log2 m_0 =
   Σ_{n<N}(L3·d_n − d_{n+1} − g_n) + Σ_{n<N} eps_n, with
@@ -96,7 +107,7 @@ status: proved
 tier: 0
 depends_on: [L379, L29]
 created: 2026-07-29T14:55:00Z
-updated: 2026-07-29T14:32:03Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # g1_tower/L579_bounded_recycling_exclusion
@@ -115,6 +126,11 @@ saturation skeletons to N = 200, the LTE facts, the sparsity grid
 (139 types, 7 recurrent pairs, all green), in-vivo type
 recurrences, the depth-pinch certificates, the stretch scan against
 d*(G, M), and the bank telescope, with mutation controls.
+
+[[g1_tower/L579_bounded_recycling_exclusion/leads/_index|leads/]]: The claim's lead folder: durable observations serving the
+bounded-recycling exclusion's standing — currently the
+primary-source pass on the Pillai line against the sparsity
+assembly. Tier-0 by construction; one directory per idea.
 
 ***
 
@@ -166,7 +182,7 @@ reversed THEOREM-U carry, LTE without the +1, the sparsity bound one power of
 Proved, tier 0 — author-recorded this front; the assembly was independently
 re-derived and its evidence freshly re-run under this front's adversarial
 audit; no independent fresh-context pass yet (the pooled verify docket with
-L577, L578, and the repaired L428 is staged at the commission's trigger).
+L577, L578, L580, and the repaired L428 is staged at the commission's trigger).
 
 **Novelty flag (live until the scout's primary-source pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),
@@ -186,12 +202,16 @@ literature check alongside the standing flags on
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence
   separations, but the a-side bound needs a new growth control —
-  claim-sized, spawn material.
+  claim-sized, spawn material. The qualitative rung is landed:
+  [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](b) (tier
+  read live; ineffective) gives return-hop distance → ∞ per fixed
+  (M, K); the open extension is the effective moving-threshold version.
 - [ ] Pillai-literature novelty check (scout docket).
 
 **Next:**
 
-1. The pooled verify pass (with L577, L578, and the repaired L428).
+1. The pooled verify pass (with L577, L578, L580, and the repaired L428).
 2. Extend the exclusion from consecutive stretches toward sparse
    recurrences (the named growth-control obstruction), against
-   [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory.
+   [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory —
+   from L580(b)'s qualitative rung toward the moving-threshold form.
