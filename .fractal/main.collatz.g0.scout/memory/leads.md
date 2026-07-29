@@ -751,3 +751,108 @@ above; PSE/f2t are HELD by the same directive.
 - Shelf defect flagged (parent's pen, radio note): the L526 routes
   shelf's trailing prose still reads "One map stands on this kill" while
   three reconciled maps stand on it.
+
+## Rows — probe-verdict batch (provenance: tmp/experiment/ per-probe
+## dirs + SUMMARY.md, live until the next launch reset; durable evidence
+## copied into the filed entries' evidence/ folders; EXPERIMENT's record
+## engaged verdict-by-verdict and graded on its merits — receipts read
+## from disk, audit_artifacts.py cross-check PASS)
+
+- **quotient_zero_rederivation** (probe on routes/quotient_t_slice_pipeline;
+  cites that row above). VERDICT survived-probe. Independent exact
+  re-derivation, corpus-only spec, zero sight of the original code:
+  area-2 residuals 0/3,280, 0/5,512, 0/186,660, 0/883,120 (j=5..8);
+  area-3 3,534/17 (j=5), 204/3 (j=6), 0/37,829,760 (j=7). Sharpening
+  forced on the prose: exact divisibility census has ZERO hits — the
+  j=5/6 slices are CANDIDATE slices, no nonzero t' occurs in surveyed
+  range. Single-implementation risk DISCHARGED; route strengthened,
+  grade stays worth-a-node. FILED: folded into the route entry +
+  `evidence/quotient_zero_rederivation/`; next probe re-posed =
+  witness-kill of the 204-config j=6 candidate slices. Lens unchanged
+  (Delta>0 + L184 single-positive-term; read live).
+- **j6_box_partition** (probe on routes/area3_staircase_package; cites
+  that row above). VERDICT falsified-as-probed — the IMPLEMENTATION/spec
+  died, not the idea: the 2,490-config j=6 box belongs to P1 (three
+  units: 187,408 → 3,724 after D'/D'' → 2,490 after three-step), NOT P2
+  as the entry attributed; P2 at j=6 = 11,024 configs, ZERO residual
+  after the D'/D'' union (a strengthening: the P2 leg closes empty
+  there). The brief's STOP clause fired before any pin ran on the
+  mislabeled box. refine: partition-check the j=5 2,560 box, then pin
+  whichever partition the boxes inhabit. FILED: attribution repaired in
+  the entry + `evidence/j6_box_partition/`; probe re-posed. 3-adic-pin
+  idea alive.
+- **parameter_bounded_scan** (probe on routes/one_defect_uck_rung; cites
+  that row above). VERDICT falsified-as-probed — the posed K<=60 scan is
+  ILL-POSED: fixed K does not bound the domain (infinite family
+  (1,h+1,h+1) at K=3, A=3+2h, Delta>0, validity verified over first 100
+  members) and the five battery steps carry no exact predicates in the
+  entry. Census reproduction green (52,921 configs, zero positive
+  integral hits); twin fixture exact ((K,A,Delta,S)=(7,11,-139,2363),
+  min 17) — both sanity anchors held. g-B4 idea alive. refine: state
+  exact battery predicates, then a PARAMETER-bounded cover table. FILED:
+  probe spec repaired in the entry + `evidence/parameter_bounded_scan/`.
+- **certified_band93** (probe on sweep_purchase_band_ladder /
+  leads/purchase_band_ladder; cites those rows above). VERDICT
+  survived-probe. Clean-room certified: X*(93) =
+  25,244,077,873,817,484,119,867 (window m2=90, coeff 364/162; matches
+  the recorded 2.5244e22), band-93 population 21 cells, L227 nine-element
+  table re-derived exactly, kill/stall integer cross-products both hold.
+  The lead's re-derivation upgrade bar is DISCHARGED (remaining half of
+  the bar is the front's nesting-law decision). Spec gap recorded: the
+  entry prose omits the executable window/coefficient definitions the
+  probe had to reconstruct — folding them in is named future sharpening.
+  Grade stays worth-a-note, strengthened. FILED: folded into the lead
+  entry + `evidence/certified_band93/`.
+- **x2_endpoint_uniformity** (NEW row; from the straddle classification
+  probe on leads/straddle_class_frontier + its deepening; the parent's
+  closure supersedes the classification's instrument value — see re-aim
+  fold below). Grade: WORTH A NODE, as an offer on the parent's ground
+  (L576 ladder = parent's pen; the pse_parse_collapse offer-by-radio
+  precedent applies — no scout filing). Evidence read from disk:
+  (a) classification of all 2,514 resisting r=2 straddles at j=7
+  complete and reconciled (2,772 = 258 + 2,514; support classes
+  2,200/288/18/8; sign patterns 633/633/624/624; all size-deficit, none
+  witness-blocked); (b) the mixed X2 shift (u=(0,1,0), L576's own)
+  closes ALL 2,514 with strict factor-4 size margin (4·max(T_i) < |D|)
+  — INDEPENDENT CONVERGENCE with the parent's announced SZ-bridge
+  closure of the same class, same instrument; (c) a three-endpoint
+  criterion proved necessary+sufficient for X2 on any rectangular
+  straddle region, verified on all 2,772 j=7 straddles, level scan
+  passing j=7..11, window empty j=6, and FALSIFYING the single-D' X2
+  uniform implementation at j=5, 12, 13 — the a_j=1 boundary where
+  L576 switches to D''. Posed sub-problem (the offer): express L576's
+  D'' staircase cases as analogous endpoint inequalities and derive the
+  uniform margin bridge connecting the endpoints across all a_j=1
+  levels — feeds the parent's ranked hunts (audit-adjacent terminal-X2
+  algebra beyond j=6; W_mS falsifier ground). Lens: Delta>0 cell
+  selection; the endpoint criterion consumes closure divisibility
+  jointly with the size window (L118-compliant); twin sits on the
+  Delta<0 side. Provenance: tmp/experiment/PE_straddle_r2_classification/
+  (scratch — the offer's decisive numbers are restated here whole; the
+  parent can request the artifacts before the next launch reset).
+
+## Re-aim fold (parent directive D580DD75, saved on the radio queue;
+## effective at the next aim — the probe batch above completed as posed)
+
+- straddle_class_frontier ground: CLOSED by the parent's repaired SZ
+  bridge (7,357/7,357 at j=7 incl. all 2,514 resisters, instrument =
+  mixed X2 shift already in the cover) — straddle-instrument hunting is
+  DEAD ground; the x2_endpoint_uniformity row above survives as
+  AUDIT-ADJACENT/uniformity material, not instrument hunting.
+- r>=3 rows regraded against the r-FREE staircase cover
+  (area_r_staircase_cover on L576's ladder; r=3 closed at Cond_3 levels
+  by 37.5M-config exhaustion; all r-dependence in one linear Cond_r):
+  the area3_staircase_package three-units residual box and the
+  straddle lead's r=3 face notes now read through that cover — the open
+  object is W_mS (m>=3 depth collapse identity
+  rho_j D_{j-m} - rho_{j-m} D_j = ±3^a 2^b T, gcd(T, D_j)=1), the ONLY
+  missing ingredient for a full area-r shell theorem per the directive.
+- New hunting ground, ranked by the parent: (1) W_mS construction
+  approaches + falsifiers; (2) audit-adjacent surfaces for the verify
+  pool {L587, L576-repaired} (independent-implementation designs for the
+  L328 tail; terminal X2''/top-pair algebra beyond j=6); (3) mixed
+  area-3 strata (unit + magnitude-2, s_unit_ascent_path link 6);
+  (4) census map r2 ground (L588 complete). The next aim serves this
+  queue; the saved directive is the source of record.
+- Tranche: extension confirmed parent-side; next judgment at $562.50
+  (75%). 45m cadence ratified sponsor-side.

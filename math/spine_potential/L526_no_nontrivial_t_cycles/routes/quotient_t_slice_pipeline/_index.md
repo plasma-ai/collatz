@@ -10,12 +10,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-29T23:11:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/_index|evidence/]]: Evidence for the quotient/t-slice route: the independent exact
+re-derivation of the quotient-zero table.
 
 ***
 
@@ -90,9 +93,21 @@ Prove the four-rung Cond3/SZ3 cover lemma against the measured tables
 (cover conditions as inequalities in consecutive convergent denominators,
 closed for large `j` by [[g1_tower/L328_rhin87_effective_measure/_index|L328]],
 tier 1); witness-kill the `j = 5, 6` exceptional slices; run the `j = 8`
-area-3 scan. First cheap probe: re-derive the `j = 5..8` area-2
-quotient-zero table by independent exact enumeration -- the route's
-weakest joint is that the 100% forcing rests on one implementation.
+area-3 scan. The route's former weakest joint -- the 100% forcing
+resting on one implementation -- is discharged: an independent exact
+enumeration (`evidence/quotient_zero_rederivation/`, built from this
+entry and the corpus alone, no sight of the original code) reproduces
+the table whole -- area-2 residuals `0/3,280`, `0/5,512`, `0/186,660`,
+`0/883,120` at `j = 5..8`; area-3 residual/`t'`-bound `3,534 / 17` at
+`j = 5`, `204 / 3` at `j = 6`, and `0 / 37,829,760` enumerated at
+`j = 7` -- with one sharpening the re-derivation forces on the prose:
+the exact divisibility census has ZERO hits, so no nonzero quotient
+`t'` actually occurs anywhere in surveyed range; the `j = 5, 6` slices
+are CANDIDATE slices (bounds `|t'| <= 17` resp. `<= 3` with their
+`v_2/v_3` inventories in `candidate_slices.tsv`), not occurring
+quotients. First cheap probe now: witness-kill the `j = 6` candidate
+slices (204 configurations, `|t'| <= 3`) -- the smallest live branch of
+the trichotomy.
 
 ## Lens
 

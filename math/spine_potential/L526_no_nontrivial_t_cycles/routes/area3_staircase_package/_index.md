@@ -12,12 +12,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-29T23:11:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/evidence/_index|evidence/]]: Evidence for the area-3 dossier route: the j=6 residual-box
+partition attribution.
 
 ***
 
@@ -57,9 +60,16 @@ measured tractability shape:
   (falls to base coprimality) and a mod-8 tie family. The underlying
   reason it is cheap is a general law worth carrying: even-magnitude
   defects contribute pure monomials (a magnitude-2 defect sits at 3-depth
-  `b + 1`), so `g = 2` defects never leave the 2-3-monomial world. The
-  open item here is the regime-W 3-adic pin on the measured residual
-  boxes at `j = 5, 6` (2,560 and 2,490 configurations respectively).
+  `b + 1`), so `g = 2` defects never leave the 2-3-monomial world.
+  Independent exact enumeration at `j = 6`
+  (`evidence/j6_box_partition/`) closes this leg's box outright there:
+  the unit-plus-magnitude-2 partition holds 11,024 configurations at
+  `j = 6` and ZERO survive the D'/D'' union -- the 2,490-configuration
+  residual box formerly attributed to this leg belongs to the
+  three-units partition (187,408 total, 3,724 after the D'/D'' union,
+  2,490 after the three-step system). The `j = 5` box (2,560) carries
+  the same attribution risk and needs the same partition check before
+  any pin is priced on it.
 - **Three-units (the honest residual).** The four-shift staircase closes
   everything at levels with partial quotient `a_j >= 3` (100% in a
   374,553-configuration sample at `j = 7`); the extended certificate
@@ -99,12 +109,16 @@ statement takes on this ground.
 
 ## Posed sub-problem
 
-(1) The regime-W 3-adic pin on the `j = 5, 6` residual boxes
-(2,560 + 2,490 configurations); (2) the magnitude-3-times-unit dossier --
-the area-1 case tree with bumped constants, written against the existing
-scans. First cheap probe: the pin on the `j = 6` box (2,490
-configurations, exact arithmetic) -- it is the smaller box and its
-failure would re-shape the partition plan before the dossier is priced.
+(1) The regime-W 3-adic pin on the residual boxes, now correctly
+attributed: the `j = 6` box (2,490 configurations) sits in the
+THREE-UNITS partition (`evidence/j6_box_partition/`), so the pin
+question there is the `r = 3` face's, not this leg's; the `j = 5` box
+(2,560) must be partition-checked first. (2) The
+magnitude-3-times-unit dossier -- the area-1 case tree with bumped
+constants, written against the existing scans. First cheap probe: the
+`j = 5` partition re-attribution (the `j = 6` mislabel was caught by
+exactly this check), then the pin on whichever partition the boxes
+actually inhabit.
 
 ## Lens
 

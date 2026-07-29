@@ -41,9 +41,13 @@ leaves no EXPERIMENT line — and even width 5 leaves only ~$2-3 after the
 $16 REVIEW+COMMIT reserve, so the plan's EXPERIMENT cap formula lands on
 stand-down. To actually FUND an EXPERIMENT line: either a no-launch
 (grade/probe-only) iteration, or the fan-out itself must shrink its weave
-cost — the width floor of 5 cannot go lower. The probe backlog is now
-deferred twice; the next PLAN funds it first or explicitly re-defers on the
-record.
+cost — the width floor of 5 cannot go lower. The no-launch probe iteration
+is PROVEN: a detached five-probe codex breadth pass (per-probe caps,
+strict-priority shortlist, briefs pre-written at SURVEY as a pure handoff)
+landed at ~$12 all-in against its $40 cap in ~39 min — no soft-cap
+overshoot on a capped breadth pass; the +17% overshoot pad applies to
+single long probes, not shortlisted breadth. A whole no-launch probe
+iteration prices ~$50-70 with grading and filing.
 
 ## Third fan-out telemetry (long-context seat cost — reprices SURVEY)
 
