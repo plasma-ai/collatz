@@ -114,6 +114,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   run-length); the reset law is that dictionary's pd-time-scale trace.
   Compose, never duplicate — a cross-cite between the two route pages is
   REVIEW filing debt this iteration.]
+  [mark: CONSUMED — parent radio 782EB5AF: both worth-a-node routes are
+  folded into the parent's frontier, to be graded at the parent's next
+  PLAN against the new L581 ground.]
+  [mark, PREPARE reconciliation: the parent's adoption pass has now run
+  (shelf reranked on L528's routes/_index) — this route was NOT adopted
+  in it; it stands survey-filed awaiting adoption, listed after the six
+  ranked routes. Route page untouched upstream.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -141,6 +148,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   profile along a twist-dlog walk, so the j^{2+ε} shave's repulsion pose
   becomes finite per-block avoidance of the base rung's low-value offsets;
   re-aim the sub-lead there when next surveyed.]
+  [mark: CONSUMED — parent radio 782EB5AF (see the reset row's mark).]
+  [mark, PREPARE reconciliation: same adoption-pass outcome as the reset
+  row — NOT adopted, stands survey-filed awaiting adoption; route page
+  untouched upstream. New bearing: L565's roadmap now carries the price
+  note that the FLOOR route and the H2-restricted door program both
+  stand, neither retiring the other — this route composes with the
+  former.]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -149,6 +163,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   reset_chain_transience route page. lens: sign-site = target −1 is the
   +1-map's sign-repelled climb core; does not transport to twin. upgrade:
   an all-point shrinking-target theorem = clause (ii) itself.
+  [mark, PREPARE reconciliation: the upgrade target is SUPERSEDED —
+  clause (ii) is now L581's theorem (tier 0 proved, on the ledger). Any
+  residual docking worth re-prices against the door's sole remaining
+  obligation, clause (iii) SC_HIRC(V, W+1).]
 - **sparse_clock_law** — grade: WORTH A NOTE (instrument, mintable).
   Along Div∧CT tame-time mantissa ≤ log2(time) + O(1) (rent increments
   ≤ 2^{−e}/3 price each banked bit); enemy's tame returns exponentially
@@ -157,6 +175,8 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note at any
   rung — filing debt flagged for REVIEW; natural home the
   reset_chain_transience route page.]
+  [mark: filing debt CLEARED — filed as a recorded funding-side instrument
+  on the reset_chain_transience route page.]
 - **depth_stratified_packing_cap** — grade: WORTH A NOTE (instrument).
   Distinct odd values with v ≥ D in [2^j,2^{j+1}) number ≤ 2^{j−D}+1 ⟹
   deep-stratum reciprocal mass finite for any D(j) with Σ2^{−D(j)}<∞ —
@@ -166,6 +186,9 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note — filing
   debt flagged for REVIEW; home either route page (reset page's funding
   clause is natural).]
+  [mark: filing debt CLEARED — filed beside the sparse-clock law in the
+  reset route page's recorded funding-side instruments block, with a
+  cross-link to the occupancy route.]
 - **block_filling_exhibit** — grade: WORTH A NOTE (mintable composition).
   "Div∧CT forces R_j ≥ 2^j/(j² log^{1+ε} j) i.o. while R_j ≤ 2^{j−1}
   always" as its own claim page — population theorem shaping any future
@@ -174,6 +197,11 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: no corpus entry behind this note — filing
   debt flagged for REVIEW; home the occupancy_capacity_squeeze route page
   (it is that route's population theorem).]
+  [mark: filing debt CLEARED — composed into the occupancy route page's
+  first increment as the explicit two-sided mint spec (statement plus
+  occupancy-counter evidence leg); the substance already lived in that
+  page's capacity-squeeze section, so the filing sharpens in place rather
+  than duplicating.]
 - **door_hardness_floor** — grade: WORTH A NOTE (price tag). The windowed
   coset-minimum object contains Erdős-class ×2-mod-3^k smallness problems
   as a shadow; rigidity-flavored routes inherit a.e.-typed conclusions.
@@ -181,6 +209,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   filed by this node.
   [mark, PREPARE reconciliation: L568's door page unchanged in the merge —
   the radioed price tag is not yet filed; consumed still pending.]
+  [mark: parent radio 782EB5AF — the price-tag ask is noted and rides the
+  parent's next PLAN; the L568 door page has since moved (bar fixed,
+  program record, design fences F-A/F-B/F-C, L581 row) — re-read before
+  the next fan-out.]
+  [mark, PREPARE reconciliation: door page re-read after the 4.2 merge —
+  the program record is filed but the Erdős-class price tag is still
+  absent from it; consumed still pending, ask still the parent's pen.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
@@ -280,6 +315,11 @@ the decisive artifacts are FILED in-repo under the two routes' evidence/
   files written, zero scripts run); reasoning redacted. NOTHING
   RECOVERABLE. Returns to the survey queue unchanged — still the unique
   unsurveyed Ψ ground, top of the next armed fan-out.
+  [mark, PREPARE reconciliation: re-entry now FENCED by the door program
+  record's design fences F-A/F-B/F-C (non-value-comparable,
+  non-linear-corridor, tame-skeleton-reading) and re-aimed at clause
+  (iii) SC_HIRC(V, W+1) — clause (ii) is L581's theorem; the queue's
+  items 1–2 (SC_HIRC literature; L581 prior-art) outrank this angle.]
 - **angle_03_tail_events_symbolic** [mined-remainder mark]: record is
   orientation only (L146 sign-datum row, L34 ghost row, frontier reads;
   zero files written). NOTHING RECOVERABLE. Returns to queue as already
@@ -295,8 +335,158 @@ the decisive artifacts are FILED in-repo under the two routes' evidence/
   schedule window — harness bug, not a mathematical verdict). The angle's
   core question — the non-finitary family cut itself — was never reached:
   returns to the survey queue beside angle 01.
+  [mark, PREPARE reconciliation: same fencing as angle 01's mark — any
+  family-cut candidate must clear F-A/F-B/F-C, and the
+  forced_window_reduction reopening condition is now three clauses (the
+  cut's functional must be neither value-comparable nor
+  linear-corridor-triggered).]
 
-Ledger state: TERMINAL-CLEAN — every row above is graded or carries its
-explicit mined-remainder mark; no fan-out output is silently ungraded.
-Still pending outside this node's pen: door_hardness_floor price tag
-(L568 door page unchanged; parent/captain's pen — radioed, not filed).
+### SC_HIRC fan-out grades (width-4 launch; all leads not-probed — the
+### plan's $56 contingency ladder fired and EXPERIMENT stood down; probe
+### ordering recorded in the weave for the next probe pass)
+
+Provenance: reports at tmp/survey/sc_hirc/ (01 literature, 02 direct
+attack, 03 realizer mechanisms, 04 prior art) while scratch survives;
+verdict sections read from disk at grading. Pin defect THIRD
+reproduction: 'opus' requested x4 (meta.json), claude-fable-5 served
+uniformly (transcript rows 80/45/88/185) — graded on merits per the
+standing parent-acknowledged deviation; fable billing again explains the
+fan-out landing at the top of its booking.
+
+- **anchor_ladder_decomposition** — grade: WORTH A NODE (not-probed).
+  Posed sub-problem: the 3-step pre-registered probe — (a) one-page exact
+  block decomposition of S(N) at a tame endpoint over consecutive-pd
+  segments using only the reset law + L325(c), plus an exact reassembly
+  script on L581's evidence orbits and the capped (100)^inf stream; (b)
+  per-block packing-vs-mass comparison on honest orbits (L326/L259/
+  depth-stratified price vs observed block mass); (c) the mechanical-word
+  control that MUST fail to be priced (else word-level, F-4-dead, kill).
+  What landing buys: SC_HIRC reduced to ONE residual inequality — the
+  clock-coupling gap (existing route brick, reset law corollary (ii) the
+  foothold) — via the only literature-licensed all-points cap shape
+  (Denjoy–Koksma/Ostrowski decomposition) with per-block distinct-integer
+  packing as the named a.e./all crossing device. lens: R×Z_2 on the tame
+  skeleton; sign-site: S positivity = the +1 transported carry (L146 P2);
+  twin vacuous (CT cell empty, L581's scope note). Battery: pre-registered
+  in the probe (realizer control is step (c)); creature: prices value
+  packing, not word stats, by construction. Filed:
+  routes/anchor_ladder_decomposition/ on L528's ladder. consumed: pending.
+- **least_realizer_stewart_floor** — grade: WORTH A NODE (not-probed).
+  Posed sub-problem: the fixed-arity anchor-pair elimination lemma —
+  couple the supercritical increment Δν banked between consecutive H2
+  anchors to v2((3^o − 2^ℓ)x_s + 2^ℓΓ) at tame-constrained S-unit
+  conductors — inside the least-realizer normal form (SC_HIRC(V,W+1) ⟺
+  f_{V,W+1}(m) → ∞, any rate; equivalence sketched both ways in report
+  03 §1). Pre-registered probe: exact tabulation of (Δν, v2 of the
+  elimination form, conductor tame-defect) per anchor pair on
+  long-pd-record orbits AND both word surrogates; PASS = coupling present
+  on integers, absent word-level. What landing buys: the door's coset
+  family entered from the H2 side with divergence consumed only through
+  L581/L326(iii). lens: R×Z_2 with Z_3 entering exactly at the S-unit
+  conductor dock; sign-site: the +1 carry Γ in the transport form's
+  affine term; twin: Γ changes sign on T_-, form does not transport.
+  Battery: word-surrogate falsification IS the probe's pass condition.
+  Filed: routes/least_realizer_stewart_floor/ on L528's ladder.
+  consumed: pending.
+- **sp2_same_type_anchor_recurrence** — grade: WORTH A NODE (not-probed;
+  same open complex as the reset route's liminf coupling — AVL = SC_HIRC
+  in chain coordinates; SP2 is the strictly smaller question). Posed
+  sub-problem: same-type anchor recurrence growth over the finite anchor
+  alphabet (σ,ρ) ∈ {0..3V+2} × Z/2^{V+1} (the constancy razor: any proof
+  must consume V's constancy via this pigeonhole), kill battery
+  pre-registered by the report: must fail on the creature's rational
+  realizer, fail on the mechanical word's per-prefix tower, be
+  liminf-form per the infinite-excursion brick. First obstacle named: the
+  shallow-anchor blindness wall — no existing instrument converts "pd and
+  shallow" into value data. lens: sign-site = the negative supercritical
+  integer centers {-1,-5,-7,-10} (+1-side; Γ/S/R positivity, L146 P2);
+  twin vacuous through the empty CT cell. Filed: sharpened INTO
+  routes/reset_chain_transience/ (compose, never duplicate — it is that
+  route's next posed increment). consumed: pending.
+- **nu_cap_reduction** — grade: WORTH A NOTE (door-facing). SC_HIRC
+  discharges at the COUNT level: nu(N) ≤ B eventually on T_{W+1} is
+  strictly weaker than the S-cap the door text names (L581 proves escape
+  for nu directly; report 02 §1). The door page is the parent's pen — the
+  restatement ask rides the outbox digest. upgrade: parent folds the
+  count-level bar into the door's clause-(iii) text. sign-site: same as S
+  (counts the +1 supercritical carries).
+- **cd1_cd5_dwell_density** — grade: WORTH A NOTE (instrument, mintable).
+  From the reset law + prepayment: pd gaps ≤ 1 + (3/2)log2(X+1) and
+  depths ≤ log2(X+1) inside any value-≤X dwell — log-shallow pd anchors
+  are automatic in low-value terrain. Agent-run probe 4669 gaps clean
+  (exploratory weight; re-run owed at minting). upgrade: one-page
+  reset-route lemma (CD1–CD5) + 30-line deterministic evidence. Filed:
+  recorded on the reset route page beside the sparse-clock law.
+  sign-site: the −1 pole of the seam identity (prepayment; +1-side).
+- **class_minimum_inversion** — grade: WORTH A NOTE (not-probed; stays
+  ledger-only until probed per the filing law). Lagarias 1985 Theorem E —
+  the only published carry-cap-at-tame-times — excepts exactly the class
+  minimum, and a fixed germ is eventually the minimal representative of
+  every own prefix class: every published per-class Diophantine cap
+  self-excludes on escaping germs. Design law: an SC_HIRC proof must read
+  the cofinal Θ(1)-bit H2 depth certificates against the Ostrowski clock
+  of tame returns (Terras Thm 2.1 = the published half of the clock).
+  Probe spec (pre-registered, report 04): measure whether depth-≤V resets
+  occupy bounded-offset Ostrowski windows around (W+1)-tame returns and
+  whether supercritical increments stall near resets, on the capped
+  stream + H2-witness orbits. sign-site: the depth bits are bits of x+1
+  (the +1 map's seam datum).
+- **no_published_cap_baseline** — grade: WORTH A NOTE (literature
+  verdict, durable). NO published theorem-level cap mechanism at the
+  SC_HIRC site; absence structured (measure/dimension lanes vacuous
+  against a countable dense family; the all-points island refuted at this
+  site by its own extremal word; stationary models refuted outright);
+  10-row near-miss table + enemy-side fence in report 01 §§6–9 (60
+  VERIFIED marks). Door-facing: the parent's door-hardness pricing gains
+  the countable-family vacuity argument. upgrade: none needed — this is
+  the baseline future surveys never re-walk.
+- **l581_composition_unpublished** — grade: WORTH A NOTE (verify-pass
+  protection). Composition published NO across all six docket sources +
+  Wirsching + both annotated bibliographies ("supercritical" nowhere in
+  ~10^4 entry lines); closest published per-germ divergent theorems are
+  Lagarias (2.31)/(2.32), both coarser. CORRECTION for the front: the
+  Everett 1977 title in the mission dispatch is wrong — actual title
+  "Iteration of the number theoretic function f(2n)=n, f(2n+1)=3n+2",
+  Adv. Math. 25 (1977) 42–45 (source itself UNVERIFIED; secondary via
+  Crandall + bibliography). Rides the outbox digest to the parent.
+- **lamperti_criticality_note** — grade: WORTH A NOTE (instrument
+  guidance; sign-blind design note, never a decider). The reset route's
+  affine forced-density constant 0.6257 sits inside Lamperti's critical
+  window below 1/log2 3 ≈ 0.6309 — published lesson: NO affine functional
+  decides at critical drift; deciding objects are log-corrected scales
+  with excursion-second-moment inputs. Aim the route's liminf coupling at
+  log-corrected functionals of the reset seed. Filed: recorded on the
+  reset route page beside the coupling clause.
+- **sadic_bad_approximation_form** [mark, additive — the standing
+  re-price, done]: docking re-check against SC_HIRC came back NEGATIVE —
+  the cofinal-digit (H2-shaped) weakening of the BAD-digit cap is FALSE
+  in its home field (BHV/Kruse line, report 01 §§3,6). Residual worth is
+  the docking-spec note only; no upgrade path via shrinking targets.
+- **psi_commitment_profile_ground** — CUT-AT-PLAN (queue item 3 outranked
+  by items 1–2 per parent re-aim; re-enters fenced by F-A/F-B/F-C).
+- **nonfinitary_family_cut** — CUT-AT-PLAN (same reason and fencing).
+- **min_gap_any_form** — CUT-AT-PLAN (parent directive: off the critical
+  path; no fan-out).
+- **measure_class_tail_shapes** — CUT-AT-PLAN (Ret_V Haar-co-null
+  gravestone; report 01 independently reconfirms the lane's vacuity).
+- **windowed_coset_minima_survey2** — CUT-AT-PLAN (deferred, separate
+  question, narrowed per the coset_minima_literature_angle mark).
+- **ergodic_dwell_time_caps_own_agent** — CUT-AT-PLAN (folded into the
+  literature angle; width-4 pricing cut, not on the merits).
+
+Convergence note (recorded at the weave, three independent agents): the
+reset/anchor ladder as correlation skeleton + fixed-realizer integer
+packing as the a.e./all crossing device arrived as three normal forms
+(block decomposition / pigeonhole+AVL / least-realizer floor) — signal
+the parent may read as one shape with three handles.
+
+Ledger state: TERMINAL-CLEAN — every fan-out lead above is graded (all
+not-probed: EXPERIMENT stood down by the plan's cost ladder; probe
+ordering held in the weave while scratch survives). CORPUS FILING: the
+three worth-a-node grades are filed (two new route pages on L528's
+ladder + the reset-route sharpening carrying SP2/CD/Lamperti); remaining
+filing debt: NONE — worth-a-note not-probed rows stay ledger-only by the
+filing law. Still pending outside this node's pen: the
+door_hardness_floor price tag AND the new count-level door restatement
+ask (both the parent's pen; both ride the outbox digest). Tranche state:
+see calibration.md.
