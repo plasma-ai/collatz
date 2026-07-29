@@ -1,9 +1,9 @@
 ---
 name: calibration
 desc: |
-  Recorded burn calibration for pricing fan-outs, and the standing
-  salvage state the next PLAN must adopt: ungraded weave backlog and
-  mineable killed-agent transcripts.
+  Recorded burn calibration for pricing fan-outs, and the terminal
+  tranche state: run ended on tranche exhaustion with the graded-lead
+  ledger terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -128,18 +128,18 @@ updated: 2026-07-29T15:16:23Z
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
 
-## Tranche state: EXHAUSTED FOR FULL ITERATIONS (next PLAN reads this)
+## Tranche state: TERMINAL — run ended on exhaustion
 
-- Recorded remaining $39.75 of $310 against the $31 reserve: usable
-  above the wind-down line ≈ $8.7 — LESS than every recorded iteration
-  shape, including the grade-light PROBE iteration (~$15–25) that
-  previously still fit. PLAN HOLDS all launches (no fan-out, no
-  EXPERIMENT compute, no probes) and idles at minimal cost pending the
-  parent's re-arm or retirement (second exhaustion radio sent; re-arm
-  history: 782EB5AF). If a re-arm lands, the highest-value first spend
-  is unchanged: the pre-registered probes in the weave's recorded order
+- The run ended inside the reserve window (~$30 remaining of $310
+  against the $31 reserve; usable above the wind-down line ≈ $0) with
+  no parent re-arm or retire directive on the radio (re-arm history:
+  782EB5AF, once). The graded-lead ledger stands terminal-clean — no
+  fan-out output ungraded, durable material filed on L528's ladder —
+  and the final handoff with whole-tranche arithmetic is on the outbox.
+- For any successor scout the parent arms: the highest-value first
+  spend is the pre-registered probes in the weave's recorded order
   (anchor-ladder step (i); Stewart-floor tabulation; Ostrowski-stall
-  probe).
+  probe), read from `memory/leads.md` and the filed route pages.
 - CLI caveat for future tranche checks: `fractal node cost spent`
   accepts at most ONE of --run/--iter/--step, and bare --iter rows sum
   past the current run's spend (they aggregate beyond the run) — read
