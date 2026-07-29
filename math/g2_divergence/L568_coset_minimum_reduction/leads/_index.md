@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T20:35:26Z
+updated: 2026-07-29T21:32:16Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -156,6 +156,14 @@ read; windowed minima and L561's kernel leg the g2 read. L85's ray primes are
 the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
 itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
 both. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
+fixed-window divergence of the minima, a two-line mint whose
+compatible-lift monotonicity is exact at small conductors with
+the stem degenerate family pinned; (b) an effective off-stem
+floor via the p-adic two-log (Bugeaud-Laurent shape), analytic
+constant untested. Pays the kernel program, never the S-unit
+gate -- the conductor fence is L557(c).
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/tower_pruning_transfer/_index|tower_pruning_transfer/]]:
 Open lead: L564's completeness mechanism -- least representatives monotone down

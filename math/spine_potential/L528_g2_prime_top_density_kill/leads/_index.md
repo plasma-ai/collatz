@@ -9,12 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T21:13:52Z
+updated: 2026-07-29T21:32:16Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
+(Evertse-Schlickewei-Schmidt) closes the recursive family
+qualitatively IF the consumer seam resolves anchored (bounded
+(m,s)); the five-term rank-two S-unit expansion is exact, and
+bounded m alone leaves s uncontrolled, so the seam cannot start
+in the generic zone. Standing obligations: the seam itself, the
+injectivity lemma, and the vanishing-subsum classification. Dies
+permanently if the seam resolves to the unbounded zone.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
 (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
@@ -27,6 +36,32 @@ Closes the ceiling's injection 2 in both directions at the ledger
 level, and identifies the surviving corner as L393's kill(FD)
 cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
 Machine-checked exact-integer.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
+directly (through the sign-datum consumption and the pinch),
+so a center-gate purchase would pay both horn branches at once.
+The affine/class identity is exact at scale with the negated-class
+mutation refuted and smallness-alone confirmed universal; the
+discriminatory content -- near-critical density and the cofinal
+bounded-depth weld -- is the untested half.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rig/_index|g2p_rig/]]: Open reformulation lead, equivalent direction: an orbit is
+non-divergent iff it is eventually periodic iff shallow-pd
+recurrence is cofinal at bounded depth -- the rigidity dress of
+the divergence dichotomy, absorbing the pole into the conclusion
+and opening the rigidity toolbox on the bounded-depth horn. Both
+implications close propositionally; the priced upgrade is the
+mint plus a bounded-length realizer census, which awaits a
+finite-word pd cylinder convention.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
+orbits have irrational generating functions) beside published
+rationality dichotomies of Mahler/holonomic type; the missing jaw
+is a second, 3-structured functional constraint forced by
+BoundedDepth + Div. Cell (a) is the right first target (regular
+support, finite depth alphabet, Mersenne-offset affine weights);
+the 3-side structure is the named gap where every automaticity
+import died.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
