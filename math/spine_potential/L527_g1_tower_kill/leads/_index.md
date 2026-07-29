@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T18:09:26Z
+updated: 2026-07-29T20:51:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,14 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
+clearance face Q = 5d) pays from the mantissa bank — per hop
+(2m)^15 > 2^(d+25g), so no Mersenne-type anchor hops flat; per run
+the source bank is exponential in the landing depth. Elementary +
+effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
+complement named: the drop rail, which the Archimedean clock funds
+for free. Bounds nothing about L527.
 
 [[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász

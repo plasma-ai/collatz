@@ -57,7 +57,16 @@ statement: |
   3^5 = 243 < 256 = 2^8), hence tau < 90X + 45/ln 2 + 15 and
   Q_r <= 3·log2 x_e + 3 + 3/(2 ln 2) + (1/2)·log2(90X + 45/ln 2 +
   15), i.e. 3·log2 x_e + O(log log x_e) with the displayed
-  constants. (e) THE DEMAND SIDE (under the tower horn H1, in its
+  constants. Part (d) is read at O >= 1 (its packing step consumes
+  log2 O via the L134(iii) span form, an O >= 1 estimate). The O = 0
+  boundary — witness windows with NO odd step — is admitted by
+  positive-clearance windows (witness family: gap-1 near-critical
+  windows, where the window is the single even step of the gap;
+  executed examples on the rank-1 door's repaired clause 1) and
+  carries the direct (b)-form with eta~ = 0: Q_r <= 3(log2 x_e + 1)
+  − 5E, i.e. tau = E < (3/5)(log2 x_e + 1) — no log2 O term and no
+  packing constant. Every display of (d) quantifies over windows
+  with O >= 1 only. (e) THE DEMAND SIDE (under the tower horn H1, in its
   TENDING form only): H1 holds iff Q_r -> infinity along pd anchors
   (L577's leg (E)). Then, eventually always at every pd anchor:
   d >= Q_r/5 -> infinity; D = (Q_r + 2·tau)/3 > (2/3)·tau — a

@@ -5,7 +5,8 @@ desc: |
   break ledger): via THEOREM U (L379) and the reduction (L577), H1
   is equivalent to the CLEARANCE tending to infinity along PD
   ANCHORS — never the depths (the record-margin separation
-  witnesses both failures). Freshness is priced by the cofactor
+  witnesses both non-entailments over the structural laws;
+  actual-orbit realizability open). Freshness is priced by the cofactor
   law. Closed on cycles by the ledger identity, open on divergent
   orbits; the first demand fragment is L579. Open composition
   claim. Map: T.
@@ -25,10 +26,18 @@ statement: |
   positional pd criterion all per L577), H1 holds iff for every V
   there is R such that every pd anchor r >= R has Q_r > V.
   INDEX-SET AND CURRENCY WARNING (the record-margin separation, this
-  claim's own ladder): "anchor depths tend to infinity" — on any
-  index set — is strictly weaker than H1, and the all-anchors coset
-  reading fails the forward direction too; both failures are
-  machine-witnessed. Per hop the tuning is a coset demand: taking
+  claim's own ladder): over the structural anchor-hop laws taken as
+  axioms, "anchor depths tend to infinity" — on any index set — does
+  NOT entail H1's clearance form, and the all-anchors coset reading
+  fails the forward direction too; both NON-ENTAILMENTS are
+  machine-witnessed by abstract schedules satisfying the laws.
+  Neither witness is a T-orbit and their arithmetic realizability is
+  OPEN, so no strictly-weaker claim is made for actual orbits: on
+  actual positive T-orbits the relation between the depth
+  formulations and H1 is open. The warning's operative content is
+  unchanged — the demand law must be stated ON THE CLEARANCE along
+  pd anchors, because over the structural laws nothing weaker
+  suffices. Per hop the tuning is a coset demand: taking
   v_2 of the hop identity m'·2^{d'+v} = 3^d·m + (2^v − 1) gives
   d_{k+1} + v_k = v_2(3^{d_k}·m_k + 2^{v_k} − 1), i.e.
   m_k ≡ 3^{−d_k}(1 − 2^{v_k}) mod 2^{d_{k+1}+v_k}; THEOREM U is
@@ -162,7 +171,9 @@ rank-1 door]].
 
 - [x] The headline equivalence repaired onto the clearance currency
   along pd anchors (L577 (E)); the old depth-quantified form is dead —
-  the record-margin separation witnesses both failure directions.
+  the record-margin separation witnesses both non-entailment
+  directions over the structural laws (schedule witnesses;
+  actual-orbit relation open).
 - [x] Freshness re-priced: the cofactor law replaces the false
   anchor-stream reading of L378's zero law.
 - [x] Closed on cycles by L379's ledger identity; the break ledger

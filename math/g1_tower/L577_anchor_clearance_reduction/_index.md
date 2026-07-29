@@ -32,11 +32,15 @@ statement: |
   max_{anchors rho>e}[3a_rho − 2(rho − e)]); restricted to anchors
   the pd predicate is POSITIONAL: rho_i is pd iff 3a_{rho_j} −
   3a_{rho_i} <= 2(rho_j − rho_i) for every later anchor rho_j. (C)
-  ONE-BLOCK RECURSION, CARRY/RESET DICHOTOMY: for consecutive anchors
-  r < r' with d' = a_{r'}, gap g = r' − e(r) >= 1: Q_r = max(0,
-  3d' − 2g, Q_{r'} − 2(d' + g)) — the clearance either RESETS to the
-  next block's own demand or is CARRIED with Q_{r'} = Q_r + 2(d'+g)
-  exactly (two units per elapsed step). (D) THE STREAM IS THEOREM U'S
+  ONE-BLOCK RECURSION (inclusive max; the branches can coincide): for
+  consecutive anchors r < r' with d' = a_{r'}, gap g = r' − e(r) >= 1:
+  Q_r = max(0, 3d' − 2g, Q_{r'} − 2(d' + g)) — the clearance RESETS to
+  the next block's own demand, or is CARRIED with
+  Q_{r'} = Q_r + 2(d'+g) exactly (two units per elapsed step); the two
+  branches are NOT exclusive (they attain together at seed 27, anchor
+  r = 18: d = 4, g = 1, d' = 1, Q_r = 1, Q_{r'} = 5, reset = carry = 1),
+  so any argument splitting on cases gives reset tie priority — no
+  statement here asserts "exactly one occurs". (D) THE STREAM IS THEOREM U'S
   STREAM: writing x_r + 1 = 2^d m_r (m_r odd), the block exits at
   x_{e(r)} = 3^d m_r − 1, g = v_2(3^d m_r − 1), and
   m_{r'}·2^{d'+g} = 3^d·m_r + (2^g − 1) — THEOREM U (L379,
