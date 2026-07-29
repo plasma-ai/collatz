@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T16:18:27Z
+updated: 2026-07-29T21:15:00Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes
@@ -23,5 +23,18 @@ hops EVER, in any pattern however sparse. Closes L427(b)'s
 bounded-data face fence-free; the elementary co-mint is the
 type-ladder law. Posed sub-problem: referee the one-line
 application, mint the import row, file the ceiling.
+
+[[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height/]]: Open route, partial law: a W-uniform effective endpoint
+bridge-height law (the three-log import applied once, after all
+intermediate mantissas cancel), composed with a cross-window height
+recursion elementary from L578(a)-(d), yields two effective moving
+thresholds for bounded-bank endpoint returns on late consecutive-pd
+stretches: K_M(t_-), linear in the stretch-minimum exit height, and
+H_0^M(Q), logarithmic in the current clearance via the geometric
+tail floor.  Import-conditional on the u != 1 face; the u = 1 face
+runs on L328 alone.  The surviving gap is a rate, not a comparison:
+H1's TENDING form leaves the onset index ineffective, and a
+logarithmic threshold against linear budgets does not compose to a
+kill (door bar clause 3) -- a fragment upgrade of F-2, not a door.
 
 ***
