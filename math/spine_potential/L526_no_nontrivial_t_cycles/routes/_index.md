@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T05:39:39Z
+updated: 2026-07-29T16:56:17Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -25,6 +25,14 @@ the integrality residue or the priced floor buy, and the
 remaining distance is the program-reliance leg plus a
 uniform-in-m instrument consuming Delta > 0. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
+exact cycle equation through the Christoffel kernel and the
+closed defect shells (area 1 held; area 2 landed at tier 0
+pending audit) to a global moving-target gcd upper bound
+composed with a certified finite remainder. Genuinely distinct
+from corner_integrality_path: no m = 92 pinning, no corner
+window, no per-m ladder. Lead language throughout.
 
 ***
 

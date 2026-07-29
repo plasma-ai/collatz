@@ -1,0 +1,164 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path
+desc: |
+  Open end-to-end map: the S-unit ascent to the G0 kill -- from the
+  exact cycle equation through the Christoffel kernel and the
+  closed defect shells (area 1 held; area 2 landed at tier 0
+  pending audit) to a global moving-target gcd upper bound
+  composed with a certified finite remainder. Genuinely distinct
+  from corner_integrality_path: no m = 92 pinning, no corner
+  window, no per-m ladder. Lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T16:45:00Z
+updated: 2026-07-29T16:45:00Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+***
+
+**Status: open.**
+
+An end-to-end map on the G0 kill, per the map form of `wiki/anatomy.md`:
+an ordered chain from the corpus as it stands to the fall, one link per
+numbered entry — held links to live rows (tier read live, never
+strengthened, scope-qualified), gap links naming their owners. Lead
+language throughout — the map asserts navigation, never standing. It is
+genuinely distinct from
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/_index|corner_integrality_path]]:
+it does not pin cycles to m = 92, buy the corner window, or iterate
+Hercher's band — it ascends from exact Bohm-Sontacchi divisibility
+toward a global moving-target gcd bound.
+
+## The chain
+
+1. **Held — [[g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
+   bijection (tier 2).** Positive charter-map cycles and shortcut-T
+   cycles determine each other with odd elements preserved and the
+   trivial cycle corresponding, so excluding every nontrivial shortcut
+   cycle proves exactly L526 and, through L315, supplies the G0
+   conjunct. No stepwise orbit identity across the two maps is
+   inferred.
+2. **Held — [[g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
+   the exact cycle equation (tier 2).** Every positive T-cycle supplies
+   positive integers A, K, an admissible word w, and
+   x_0 (2^A - 3^K) = rho(w) with 2^A - 3^K > 0. A global proof that
+   gcd(rho(w), 2^A - 3^K) < 2^A - 3^K for every nontrivial cycle-shaped
+   word excludes every such cycle — this is where the route consumes
+   the integrality defect Delta = 2^A - 3^K > 0.
+3. **Held — [[g0_cycles/L375_c1_kernel/_index|L375]], Christoffel-base
+   coprimality and the loophole cells (tier 2).** At every reduced
+   slope in the corridor, every rotation of the lower Christoffel word
+   has gcd(rho, D) = 1, and concatenation powers can support integer
+   cycles only for the three classical |D| = 1 words. This supplies the
+   exact zero-defect base and isolates the allowed loopholes. L337's
+   broader transport catalog is live only at tier 0 and is not part of
+   this map's warrant; the consecutive Wronskian identity the next
+   links need is carried inside L372.
+4. **Held — [[g0_cycles/L368_locked_block_exclusion/_index|L368]] and
+   [[g0_cycles/L372_area1_shell/_index|L372]], the closed initial
+   shells (tier 1, in their stated scopes).** L368 excludes positive
+   cycles wholly contained in one dyadic block; L372 excludes every
+   seam/wrap rotation with one signed unit height defect at every
+   convergent level j >= 3, consuming L328 only for its tail. These are
+   complementary low-complexity closures, not a partition of all cycle
+   words. The composed held prefix carries tier 1 and warrants nothing
+   about the target while the gaps below stand.
+5. **Gap — close the complete metric area-2 shell (owner:
+   [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|the
+   two_defect_frontier door]]).** The two-distinct-unit-defect
+   component is landed:
+   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]] closes it at
+   every convergent level j >= 4 (letter-valid at j = 3), tier 0 with a
+   complete candidate-proof dossier — the staircase normalization
+   cover, sized by L372's own facts, no prime of any conductor
+   consulted. The remaining content of this link is exactly the door's
+   two surviving poses: the independent adversarial audit of the
+   dossier (the tier move), and the magnitude-2 single-defect component
+   of the metric shell, which has its own collapse and is not a
+   sub-case. The link flips to held when L576's row holds a verified
+   tier and the magnitude-2 leg lands.
+6. **Gap — area-3 ascent with the sign boundary explicit (owner:
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
+   new_arithmetic door]]).** What must exist: a faithful collapse and
+   exclusion for the area-3 partitions (three units; a unit plus a
+   magnitude-2 defect; one magnitude-3 defect), with the statement of
+   where sign or solutionhood first enters. The staircase law (n+1
+   normalizations for n defects) is the recorded first construction
+   step; L372's Theorem S forbids silently extending a sign-uniform
+   shell claim through area 4, and the twin-area convention (fixed 4
+   vs minimized 3) must be pinned first. Closing it tests whether the
+   normalization instrument scales beyond one stratum.
+7. **Gap — convert bounded-defect ascent into a global word
+   decomposition (owner:
+   [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|the
+   bcz_gcd_upper_bound door]]).** Theorem M keeps every fixed-area
+   shell inside a top block-count band, so closing areas 2 and 3 alone
+   never approaches arbitrary cycle words. What must exist: a finite
+   rank/run decomposition or exceptional-locus theorem writing every
+   remaining cycle-shaped rho(w) as a controlled moving-target S-unit
+   sum with complexity parameters acceptable to a gcd theorem — the
+   step that turns the low-area mechanism into base cases of a genuine
+   global induction. First step: the exact quantifier-gap memo between
+   the needed growing-rank family and the strongest applicable
+   moving-target theorem, then the bounded-K moving-A subcase.
+8. **Gap — effective moving-target gcd upper bound (owner: the
+   bcz_gcd_upper_bound door).** What must exist: an effective estimate,
+   off the classified trivial-necklace powers,
+   log gcd(rho(w), 2^A - 3^K) <= eps A, with constants strong enough
+   that L328's lower control on |2^A - 3^K| makes the gcd strictly
+   smaller than the conductor outside a computable finite range. It
+   would exclude every sufficiently large nontrivial cycle directly by
+   L2. First step: quotient/nondegeneracy control for the collapsed
+   two-defect family — the recorded obstruction is that an unrestricted
+   quotient t blocks direct application of the published effective
+   4-term results (Bajpai–Bennett), and L184's proper-subsum theorem
+   cannot be imported until the sums are proved proper subsums of an
+   actual cycle equation.
+9. **Gap — certify the effective finite remainder (owners:
+   [[g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor/_index|L4's
+   kernel_verified_floor door]] and the BCZ door).** The gcd theorem
+   must emit an explicit numerical threshold; a verified
+   falls-below-start certificate through that threshold — or an
+   exhaustive exact word certificate derived from it — closes the
+   finite complement. L4 is tier 1 only as a conditional implication on
+   its named computational inputs and does not promise its present
+   2^71 floor exceeds the future threshold. First step: threshold
+   extraction, then a kernel-audited floor matched to that exact
+   number.
+10. **Gap — compose to L526 (owner: L526).** Once links 5–9 exist, any
+    hypothetical positive nontrivial T-cycle supplies the L2 equation:
+    below the certified threshold it dies at link 9, above it it
+    violates the gcd bound at link 8, and L1 returns exactly the
+    sanctioned G0 statement. The first composition audit checks
+    positivity, rotation, the trivial-necklace exceptions, and every
+    threshold inequality before this final link can flip to held.
+
+## Ordered gap docket
+
+The posed sub-problem of record is link 5's residue (the audit + the
+magnitude-2 leg). Dependency order: 5 -> 6 -> 7 -> 8 -> 9 -> 10; link 8
+can be attacked in parallel as theory but cannot be consumed before
+link 7 supplies the uniform family and quantifiers.
+
+## Sign-site
+
+At links 2 and 5 the +1 enters through rho, the accumulated
+inhomogeneous carry; its fingerprint after the unit collapse is the
+Wronskian monomial (-1)^j 2^{p_j + p_{j-1} - 2}. At link 8 positivity
+enters through D = 2^A - 3^K > 0 and the nondegeneracy/sign structure
+of an actual cycle equation. Area 4 is a sign wall, never another
+sign-blind shell rung.
+
+## Weakest joint and first probe
+
+The weakest joint is the jump from link 5 to link 8: a fixed-rank
+collapsed congruence is not a fixed-coefficient S-unit equality, and
+arbitrary cycle words have unbounded rank. L576's evidence records the
+concrete falsifier of the shortcut (the moving quotient and the generic
+five-monomial count), so link 7 is mandatory — without it this is a
+bare arrow-chain, not an end-to-end map.
