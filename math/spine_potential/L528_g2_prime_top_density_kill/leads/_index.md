@@ -45,3 +45,11 @@ any continuation must supply and the exact H2 bridge through
 L577(E); machine-checked exact-integer.
 
 ***
+
+Four leads stand on this kill, open: the mantissa-center dictionary; the
+rigidity reformulation (g2p_rig, equivalent direction, dichotomy bridge);
+the routing observation that the shallow horn reaches the kernel-pointwise
+object directly, so one center-gate purchase pays both horn branches
+(g2p_rep_routing); and the conditional coefficient-uniform S-unit rider
+(ess_rider), alive exactly while its consumer seam can still resolve
+anchored. Adoption and ranking are the owning front's.

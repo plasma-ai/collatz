@@ -1,0 +1,12 @@
+PASS check adaptive_partition
+PASS check adaptive_charge
+PASS check adaptive_mantissa
+PASS check adaptive_next_scale
+PASS check adaptive_cofactor
+PASS check local_family_hop
+PASS check local_family_kappa_half_mantissa
+PASS check local_family_depth_not_shallow
+PASS check domains_nonempty
+COUNTS {"adaptive_both_impossible_by_definition": 0, "adaptive_gap": 13919, "adaptive_mantissa": 44387, "local_models": 99, "sampled_hops": 58306}
+LOCAL_EXAMPLES [{"A_bits": 25, "d": 1, "d_prime": 8, "g": 12, "m_prime": 21, "n": 4}, {"A_bits": 37, "d": 1, "d_prime": 12, "g": 18, "m_prime": 69, "n": 6}, {"A_bits": 49, "d": 2, "d_prime": 16, "g": 24, "m_prime": 261, "n": 8}, {"A_bits": 61, "d": 1, "d_prime": 20, "g": 30, "m_prime": 1029, "n": 10}, {"A_bits": 73, "d": 1, "d_prime": 24, "g": 36, "m_prime": 4101, "n": 12}]
+PASS

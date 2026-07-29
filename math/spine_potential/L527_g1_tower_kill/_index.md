@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T17:48:28Z
+updated: 2026-07-29T18:00:07Z
 ---
 
 # spine_potential/L527_g1_tower_kill
