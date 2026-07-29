@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-07-29T23:41:42Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/evidence
@@ -23,5 +23,12 @@ ladder, and word recovery, with four mutation controls.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/results.json|results.json]]: The checker's committed output (zero evidentiary weight; re-run
 main.py to verify).
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+adversarial pass adjudicated the pre-repair statement
+refuted-as-stated -- the promised frozen Evertse-1984 SHA-256 was
+absent from the artifact -- while both S-unit reductions,
+nondegeneracy, place sets, and exponent-word recovery survived; the
+repaired statement on the card consumed those findings.
 
 ***
