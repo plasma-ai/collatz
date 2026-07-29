@@ -70,7 +70,7 @@ tier: 0
 depends_on:
   - L545
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-28T12:54:07Z
+updated: 2026-07-29T12:32:01Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction
@@ -99,6 +99,9 @@ twin-split fence, the pruned-tower floor generator), g0
 shared-wall imports, the single-seam composition, and the
 recorded dead ground. Tier-0 by construction; one directory per
 idea.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/_index|routes/]]: Routes on the coset-minimum reduction: researched approaches to
+the missing windowed lower bound at S-unit conductors.
 
 ***
 

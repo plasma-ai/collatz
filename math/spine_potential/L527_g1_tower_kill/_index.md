@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-29T10:47:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill
@@ -32,6 +32,12 @@ updated: 2026-07-24T12:22:14Z
 ranked ways in: the break-ledger rate law (the area's named missing object --
 the divergent-side demand a cascade cannot pay) and the recycling funnel (the
 composed no-bounded-recycling law with its fiber-threading residual).
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|routes/]]: Routes of L527: the anchor-clearance reduction -- H1 restated
+exactly on the anchor stream L379's THEOREM U governs, with the
+pd predicate positional and the clearance carrying a one-block
+recursion, so the rank-1 rate law and the hop identity share one
+coordinate system.
 
 ***
 
@@ -101,6 +107,12 @@ mathematics lives in the tower-descent corpus it names]].
   [[spine_potential/L527_g1_tower_kill/doors/recycling_funnel/_index|recycling_funnel]]
   (rank 2): the composed no-bounded-recycling law, open at the composition with
   the fiber-threading residual primary.
+- [ ]
+  [[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]]
+  -- equivalent reformulation, bridge proved in place: H1 restated on the
+  anchor stream THEOREM U governs, the pd predicate positional, the clearance
+  under an exact one-block recursion; the rank-1 door's demand law must be
+  stated on the clearance along pd anchors, not on the depths.
 - [ ] Dormant backlog:
   [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower]].
 

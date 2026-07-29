@@ -59,6 +59,25 @@ fresh go); the tool-source freeze for the run (pinned non-editable PyPI installs
 in both resolving envs, re-checked at wind-down). Commit authority spends when
 the mandate ends.
 
+**Same-sitting amendments, the sponsor's words verbatim:**
+
+> One thing I want to note: you are the captain and your working memory is
+> sacred — if you find yourself wanting to use a sub-agent or ultracode workflow
+> — do it. You have my express approval to use them as-needed. You do not need
+> to count them (or your own tokens) against the budget.
+
+> One more thought I had as I get ready for bed: feel free to rearrange the
+> budgets as-needed. These were just meant to be reasonable caps to get us
+> started with no strong opinion on how the money should be allocated across the
+> top-level lieutenants. Use your judgement.
+
+Scope: captain-side orchestration (sub-agents, workflows) is sponsor-covered and
+off-ledger, express approval standing; the armed decomposition below is a
+starting allocation, and the captain holds reallocation discretion across the
+top-level lanes under the unchanged program ceiling and sub-50K aim — re-arms,
+re-prices, and concentration moves are the captain's judgment, recorded here as
+they land.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
