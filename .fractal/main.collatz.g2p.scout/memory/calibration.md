@@ -10,6 +10,30 @@ updated: 2026-07-29T15:16:23Z
 
 # calibration
 
+## Fan-out burn — width-4 recording (newest; supersedes the width-6 row
+## below for forward pricing)
+
+- Width 4, opus-pinned/fable-served, literature-heavy briefs (WebFetch):
+  fan-out ≈ $57–60 including orchestrator polls; 33 min wall; 800K
+  subagent tokens; transcripts 0.6–5.4MB/agent (web payloads are the
+  context driver). Per-agent ≈ $14–15 — the fable-rate figure holds; web
+  usage pushes to the TOP of the $13–15 band, price $15/agent for
+  literature briefs.
+- Burn is NOT flat: ~$28 per 10-min window mid-run at width 4. The $56
+  contingency-ladder threshold fired; EXPERIMENT stand-down kept
+  REVIEW+COMMIT alive. Keep the ladder in every fan-out plan.
+- The $100/iter cap binds BEFORE the tranche: width 5 at fable rates +
+  full tail does NOT fit one iteration (priced NO-GO; width 4 fit with
+  $0 slack at the high end). Until the pin defect is fixed or the iter
+  cap is raised (~$120 restores width 5), width 4 is the honest maximum;
+  the deviation below the canon floor of 5 is recorded and was surfaced
+  to the parent.
+- Seat-holding poll shape on this box: foreground `sleep` is blocked by
+  the harness; `timeout 240-580 tail -n +K -f journal.jsonl | grep
+  --line-buffered -v -m N '"started"'` holds the turn and exits on
+  result events; poll windows also meter live fan-out burn (the pool
+  drop per window IS the agents' spend).
+
 ## Fan-out burn (recorded, replaces the PRIOR)
 
 - opus-5 at effort max under fleet load: ~$13–15 PER AGENT (the
@@ -103,3 +127,15 @@ updated: 2026-07-29T15:16:23Z
   L581 row) — re-read it before the next fan-out.
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
+
+## Tranche state: EXHAUSTED FOR FULL ITERATIONS (next PLAN reads this)
+
+- Recorded remaining ≈ $46 of $310 at COMMIT 10.4 against the $31
+  reserve: LESS than one fully priced fan-out iteration (~$83–91).
+  The next PLAN's feasibility recheck HOLDS the fan-out and idles at
+  minimal cost pending the parent's re-arm or retirement. What DOES
+  still fit if the parent re-aims without re-arming: one grade-light
+  PROBE iteration (~$15–25) running the pre-registered probes in the
+  weave's order (anchor-ladder step (i); Stewart-floor tabulation;
+  Ostrowski-stall probe) — the post-mortem on plan 10.4 names this as
+  the highest-value next spend.

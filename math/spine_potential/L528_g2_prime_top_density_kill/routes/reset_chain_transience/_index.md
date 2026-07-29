@@ -125,7 +125,24 @@ growth can never be sourced from deep visits. Sign-blind by construction:
 an instrument that shapes any funded pose — the coupling here and the
 squeeze on
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze]]
-— never a decider.
+— never a decider. (iii) *The dwell-density corollary (CD).* From the
+reset law plus the seam identity's prepayment: inside any dwell at value
+≤ X, consecutive-pd gaps are ≤ 1 + (3/2)·log2(X+1) and anchor depths are
+≤ log2(X+1) — log-shallow pd anchors are automatic in low-value terrain,
+so no coupling candidate may source its forcing from the mere existence
+of shallow anchors at bounded value. Mintable as a one-page lemma with a
+~30-line deterministic evidence leg (re-run owed at minting). Sign-site:
+the −1 pole of the seam identity (the prepayment is the +1 map's).
+(iv) *The criticality guidance (design note, sign-blind — never a
+decider).* The response-identity kill's forced-density constant 0.6257
+sits strictly inside the critical window below 1/log2 3 ≈ 0.6309; in the
+Lamperti classification of near-critical chains, no affine functional
+decides in that window and the deciding objects are logarithmically
+corrected scales with excursion-second-moment inputs — so the sought
+liminf-form coupling should be posed at log-corrected functionals of the
+reset seed (x·log x-scale in chain coordinates), not at re-weightings of
+the dead affine family: the affine failure was forced by the window, not
+by the coordinates.
 
 **Sign story.** Clause (ii)'s forcing input is the funding stream η̃, whose
 increments are positive exactly because c = +1 (the sign datum read on
@@ -158,6 +175,21 @@ against the transport-depletion clause of the
 center dictionary]]: whether following any period at bounded reset seed
 depletes commitment faster than shallow funding rebuilds it — with the
 clock-coupling gap stated as the first thing any candidate must survive.
+(3) *The same-type anchor recurrence pose (SP2 — the strictly smaller
+question inside the coupling).* H2 at depth V confines anchor data to the
+finite alphabet (σ, ρ) ∈ {0..3V+2} × Z/2^{V+1}, so some anchor type recurs
+cofinally (the constancy razor: any coupling proof must consume V's
+constancy through exactly this pigeonhole, since the dwell-density
+corollary (iii) makes shallow anchors automatic in low-value terrain and
+strips them of forcing power). The pose: does same-type anchor recurrence
+force growth of the recurring seed — the coupling restricted to one
+pigeonhole class? Pre-registered battery: must fail on the creature's
+rational realizer, fail on the mechanical word's per-prefix tower
+(consuming the fixed integer realizer at unbounded precision), name its
++1 site at the negative supercritical integer centers {−1, −5, −7, −10},
+and be liminf-form per the infinite-excursion brick. The named wall it
+attacks: no recorded instrument converts "pd and shallow" into value
+data — the shallow-anchor blindness this route's coupling must break.
 
 **Adjacent quarry entry (recorded here, ledger-carried).** The S-adic
 bad-approximation form: H2 at an anchor says the forward orbit's 2-adic
@@ -171,4 +203,10 @@ from closing an emptiness claim; the bridge that matters is an all-point
 statement — clause (ii) again. Its worth is the docking spec and the
 cleanest statement of why the +1 sign is load-bearing (the target −1 is
 the +1-map's sign-repelled climb core; on the twin the core is inhabited
-and the statement does not transport).
+and the statement does not transport). Docking re-check, negative: the
+cofinal-digit (H2-shaped) weakening of the bounded-digit reciprocal-sum
+cap is FALSE already in its home field (the Kruse/BHV line caps require
+ALL digits bounded; the almost-every-α failure of the cofinal version is
+recorded in that literature), so no shrinking-target import upgrades this
+entry — its residual worth is the docking spec and the sign statement
+above, nothing more.
