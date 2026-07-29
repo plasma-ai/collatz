@@ -31,10 +31,19 @@ license to skip the check.
 Width-6 fan-out, deep agents at effort max, fleet-loaded: ~38.5 min
 wall-clock, ~1.28M subagent tokens, ~$80 all-in (~$13.3/agent) — 45% above
 the $9.2/agent canon prior. Whole SURVEY step lands ~$92 with a lean weave.
+Width-5 fan-out, same pins, fleet-loaded: 32.4 min, ~1.09M subagent tokens,
+~$68 agents alone (~$13.6/agent — the per-agent burn is stable across
+widths); whole SURVEY step ~$81 including a five-report weave read. Pin
+behavior re-confirmed 5/5: requested opus/max, served claude-fable-5 on
+every recorded row.
 Pricing rule derived: at a $110 iteration ceiling, width 6 at measured burn
-leaves no EXPERIMENT line — price width 5 (~$67 fan-out) to fund
-EXPERIMENT + REVIEW honestly, or explicitly designate EXPERIMENT
-stand-down at PLAN time.
+leaves no EXPERIMENT line — and even width 5 leaves only ~$2-3 after the
+$16 REVIEW+COMMIT reserve, so the plan's EXPERIMENT cap formula lands on
+stand-down. To actually FUND an EXPERIMENT line: either a no-launch
+(grade/probe-only) iteration, or the fan-out itself must shrink its weave
+cost — the width floor of 5 cannot go lower. The probe backlog is now
+deferred twice; the next PLAN funds it first or explicitly re-defers on the
+record.
 
 ## Step-budget doctrine applied
 
