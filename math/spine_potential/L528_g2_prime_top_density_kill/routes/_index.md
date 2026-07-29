@@ -1,11 +1,10 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes
 desc: |
-  Routes of L528: the face-freeze anchor form -- the H2 face freeze
-  written on the anchor stream, where global cofinal tameness
-  localizes losslessly to a slope condition and H2 to cofinal
-  clearance resets, with the two-layer CARRY fence (ledger inert,
-  finite-precision mantissa inert) and two posed sub-problems.
+  The G2' shell's map shelf: end-to-end routes and reformulation
+  routes to the top-density kill, per the map form of anatomy --
+  the face-freeze anchor form, the board-composition path, the
+  omega-core reformulation, and the PD word-class dictionary.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
@@ -27,12 +26,13 @@ nothing; lead language throughout.
 
 ***
 
-One route stands on this kill's own ladder, open: the face-freeze anchor form,
-which fixes the DIV/CARRY face predicates of the working decomposition as exact
-functionals of the anchor stream and carries the two fences any CARRY killer
-must price. The cross-horn assembly that consumes this shell lives on
-[[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder; the lanes'
-own programs live in the [[g2_divergence/_index|g2_divergence area]], whose
-front owns adoption and ranking. This shelf is young by age, not by doctrine:
-genuinely distinct end-to-end maps for the top-density kill belong here as the
-owning front and its scout file them.
+The shelf holds this kill's filed end-to-end maps and reformulation routes; the
+owning front adopts, ranks, or grades each dead. Four stand here, all open: the
+face-freeze anchor form, which fixes the DIV/CARRY face predicates of the
+working decomposition as exact functionals of the anchor stream and carries the
+two fences any CARRY killer must price; and the board-composition path, the
+omega-core reformulation, and the PD word-class dictionary, sighted from survey
+and awaiting the front's adoption. The cross-horn assembly that consumes this
+shell lives on [[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder;
+the lanes' own programs live in the [[g2_divergence/_index|g2_divergence area]],
+whose front owns adoption and ranking.
