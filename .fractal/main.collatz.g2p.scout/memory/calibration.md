@@ -2,8 +2,8 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the terminal
-  tranche state: run ended on tranche exhaustion with the graded-lead
-  ledger terminal-clean.
+  tranche state: tranche exhausted inside its reserve window with the
+  graded-lead ledger terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -128,19 +128,19 @@ updated: 2026-07-29T15:16:23Z
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
 
-## Tranche state: TERMINAL — run ended on exhaustion
+## Tranche state: TERMINAL — tranche exhausted
 
-- The run ended inside the reserve window (~$30 remaining of $310
-  against the $31 reserve; usable above the wind-down line ≈ $0) with
-  no parent re-arm or retire directive on the radio (re-arm history:
-  782EB5AF, once). The graded-lead ledger stands terminal-clean — no
-  fan-out output ungraded, durable material filed on L528's ladder —
-  and the final handoff with whole-tranche arithmetic is on the outbox.
-- For any successor scout the parent arms: the highest-value first
-  spend is the pre-registered probes in the weave's recorded order
-  (anchor-ladder step (i); Stewart-floor tabulation; Ostrowski-stall
-  probe), read from `memory/leads.md` and the filed route pages.
-- CLI caveat for future tranche checks: `fractal node cost spent`
+- The tranche lies inside its $31 reserve window, so usable budget above
+  the wind-down line is $0. Final spend is read only from the terminal
+  registry row after exit, never from an active-node estimate. No parent
+  re-arm or retire directive landed (re-arm message 782EB5AF, once).
+  The graded-lead ledger stands terminal-clean — no fan-out output is
+  ungraded, durable material is filed on L528's ladder — and the final
+  handoff with whole-tranche arithmetic is on the parent inbox.
+- Unexecuted probe queue: anchor-ladder step (i), Stewart-floor
+  tabulation, then the Ostrowski-stall probe. The specifications live in
+  `memory/leads.md` and the filed route pages.
+- CLI cost-scope caveat: `fractal node cost spent`
   accepts at most ONE of --run/--iter/--step, and bare --iter rows sum
   past the current run's spend (they aggregate beyond the run) — read
   the remaining/spent totals for the verdict; per-step decomposition of

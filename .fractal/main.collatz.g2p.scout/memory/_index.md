@@ -10,8 +10,8 @@ updated: 2026-07-29T15:16:23Z
 # memory
 
 [[calibration|calibration]]: Recorded burn calibration for pricing fan-outs, and the terminal
-tranche state: run ended on tranche exhaustion with the graded-lead
-ledger terminal-clean.
+tranche state: tranche exhausted inside its reserve window with the
+graded-lead ledger terminal-clean.
 
 [[leads|leads]]: The scout's graded-lead ledger: every lead this scout has issued, one
 row per lead, with its grade, lens-tag, death/refine conditions, and
