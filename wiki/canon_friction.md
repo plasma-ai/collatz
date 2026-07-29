@@ -91,3 +91,30 @@ iterating.** The force-commit backstop can land over a child's wind-down
 sequence so its finish never books, and a node whose docket is met burns further
 iterations as an active node. Resolution: the backstop preserves a pending
 finish, or the finish ceremony is idempotent across a swallowed commit.
+
+## Derivation without a mandated corpus sweep
+
+**Nothing in the canon requires a pre-derivation sweep for the object about to
+be derived, and the fleet keeps paying for it.** Five novelty misses in two
+iterations — four caught at one node's CONVERGE in a single iteration, the fifth
+at the root's own attack seat — each one re-derived content the corpus already
+carried, and each was findable before the spend. The sharpest case shows the
+needed scope: the re-derived object lived not in the ledger but in a route's
+`evidence/_index.md`, so "grep the ledger" is insufficient as a rule — the sweep
+must cover the target claim's whole ladder, evidence indexes included. The
+control also exists: the same sweep, run BEFORE deriving at a finishing seat,
+found the tier-1 carrier of a bare-divergence density fact and turned a would-be
+derivation into a citation. Resolution: the attack canon absorbs a
+pre-derivation sweep duty — before deriving any object, sweep the ledger AND the
+target claim's ladder (routes, doors, evidence indexes) for it, and cite instead
+of derive on a hit.
+
+## Attribution the harness cannot attest
+
+**Step rows carry no served-model column, so seat-pin audits ride session
+rollout files.** The audit law requires record model stamps to match deployed
+step pins, but `fractal node activity` records no served model per step; two
+seats independently fell back to reading codex session rollouts to attribute an
+attack's served model, and a model-drop event is visible only when the harness
+happens to emit one. Resolution: the harness stamps the served model into each
+step row's metadata at step end, making pin audits mechanical.

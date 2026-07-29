@@ -160,3 +160,89 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.3 — the seam-row obstruction, the no-mint, and the three-cell partition
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-29T14:51:43Z. Iteration label: 1.3.
+
+**Records:** all three current and correctly pinned — ATTACK `1.3` (codex
+seat, no model_drop event on the step row, served as pinned per CONVERGE's
+intake), CONVERGE `1.3`/opus-5 (matches `steps/04-CONVERGE.md` pin), RESOLVE
+`1.3`/fable-5 (matches `steps/05-RESOLVE.md` pin). No record failure this
+iteration. Staged package digests verified whole (`package.sha256`, 7/7 OK).
+
+**Central claim audited:** the scope obstruction and its consequences — (a)
+gap g0(i) of `board_composition_path` (FLOOR ∧ kill(L396-CARRY) ⟹ L529) is
+dead as posed: L396's CARRY face is H2-scoped, so the composition's survivor
+is `Div ∧ ¬H2 ∧ NT` = the H1 horn (`Collatz.L527.h1_iff_not_h2`), all of
+L527's target with no bounded-depth fragment to peel off
+(`exists_isPd_iterate_ge`); (b) the no-mint adjudication (L587 unspent —
+the H2-scoped content already carried at route level by
+`face_freeze_anchor_form`); (c) the three-cell partition route staged for
+L529's ladder (`L528 ⟺ kill(a) ∧ kill(b)`, `L529 ⟺ kill(a) ∧ kill(b) ∧
+kill(c)`, hypothesis-free, kernel-checked in scratch on the standard trio).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. The scope adjudication re-read from the primary sources live (not the
+   records' quotes): `math/lemmas.md:359` — "the CARRY face is the
+   never-cofinally-tame branch of the G2' working decomposition" — and
+   `math/g2_divergence/_index.md:243` — the decomposition splits "a
+   hypothetical H2 realization". The face's subject is H2 realizations; the
+   obstruction's ground holds. CONVERGE's second, map-internal argument
+   (the map's own entry 17 legitimizes the H2-scoped weakening ⟹ L528,
+   contradicting its L529 framing) makes the verdict robust even if the
+   area wording were re-adjudicated.
+2. My own fresh run of the staged route evidence
+   (`tmp/review13/route_evidence_fresh.txt`, printed output read, EXIT=0):
+   all four checks PASS with nonzero counts (256,000 (seed,K) instances,
+   267,171 pd times; 36 constrained models; L529 form on all 64
+   unrestricted models), both mutation controls fire with printed witnesses
+   (the (2)-drop mutation kills on 11 models, every one containing a
+   bounded-depth H1 point — exactly the configuration the kernel lemma
+   excludes).
+3. The renamed Lean kernel core re-elaborated by me
+   (`tmp/review13/three_cell_lean_out.txt`, exit 0): all eight declarations
+   on the standard trio (one on a subset).
+4. The consumption map (RESOLVE's R-1) walked by hand from the kernel
+   definitions: only the L528 equivalence's forward direction consumes
+   BoundedDepth ⇒ H2 (cell (a) drops its horn conjunct); the L529
+   equivalence is constraint-free cover logic through the horn partition;
+   (3) feeds disjointness and the no-depth-split fact. Matches the staged
+   §(4) text after D1's fix.
+
+The break I hunted and did not find: a global (non-H2) reading of the
+working decomposition that would rescue g0(i) (the live area text
+forecloses it); a consumption slip in the three-cell equivalences (my walk
+matches R-1); a vacuous evidence pass (controls fire with witnesses).
+
+**Chain findings adopted:** CONVERGE F1–F7 and N1 (the two-clock seam
+already carried in `face_freeze_anchor_form/evidence/` — the fleet's fifth
+novelty miss, first on this deck, and the sharper lesson: the pre-derivation
+sweep must cover the target's whole ladder, evidence indexes included, not
+the ledger alone); S1's self-correction; RESOLVE D1–D4 hardenings, the
+CellBounded/CellUnboundedH2/CellH1 renaming, and R-3 (the L45(iii) tier-1
+carriage of the bare-divergence ascent density — the sweep fired correctly
+there, preventing miss six).
+
+**Not verified, held at stated standings:** FLOOR (every "under FLOOR"
+statement is conditional on a hypothesis the corpus does not hold);
+`board_composition_path` entries 5–19 beyond the g0/g8/docket passages;
+L396's forced-structure legs (g2p's fenced ground); the face-freeze route's
+(A)–(E) clearance contingency (not touched by the three-cell route); g1's
+L579 and pooled-verify request (unaudited child results — provisional,
+MANAGE's docket).
+
+Fingerprint (computed after all wrap-up writes): `dd6ffacc7dae7e70469cccbbe9c9d2b264ef7c40`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

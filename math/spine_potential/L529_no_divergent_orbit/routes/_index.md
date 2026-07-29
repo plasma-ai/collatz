@@ -6,11 +6,13 @@ desc: |
   prosecutes the pd ledger on the tower horn and the DIV KS-mass
   and CARRY coset boards on the bounded-depth horn, and the same
   assembly recombines them; five held links, five gaps, and the
-  DIV/CARRY-to-H2 interface named rather than assumed.
+  DIV/CARRY-to-H2 interface named rather than assumed. Beside it,
+  the three-cell partition reformulation removes the tameness
+  vocabulary from the target's statement.
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T12:52:39Z
+updated: 2026-07-29T14:58:03Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/routes
@@ -25,13 +27,24 @@ tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
 narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
 with semantic adoption and the lanes' scope debts remaining.
 
+[[spine_potential/L529_no_divergent_orbit/routes/three_cell_partition/_index|three_cell_partition/]]: Open reformulation route, equivalent direction: the divergence
+problem partitioned unconditionally into three cells -- bounded
+checkpoint depth (automatically H2), unbounded depth with H2, and
+H1 (automatically unbounded depth) -- with no tameness predicate
+and no FLOOR hypothesis in the statement. Refines the kernel
+two-horn partition by lifting L396's depth split off the CARRY
+face. Bounds nothing; lead language throughout.
+
 ***
 
 One map stands on this kill, open: the cross-horn board, the only chain the
 corpus currently supports from where it stands to the fall of divergence. It is
 necessarily AND-gated — the two-horn partition is a kernel fact, so both horns
 must be paid — and its ordered gap docket is the cross-horn posed sub-problem set
-until a rival shortens the path.
+until a rival shortens the path. Beside it stands one reformulation route, not a
+map: the three-cell partition, an equivalent statement of the target with the
+tameness vocabulary removed — navigation for whichever map consumes it, ranking
+the owning fronts'.
 
 The shelf is deliberately not a convention to imitate. This kill spans two fronts
 and expects a long campaign, so the portfolio duty holds in full: genuinely

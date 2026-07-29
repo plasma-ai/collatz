@@ -204,3 +204,96 @@ updated: 2026-07-29T11:38:41Z
   ```
 
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.
+
+## 7.4 — 2026-07-29T13:54:08Z — claude-fable-5 (attached AUDIT seat)
+
+- Model stamp: claude-fable-5 (Fable 5), attached AUDIT seat.
+- Iteration label: `7.4`.
+- Central product: the FILED whole-batch verification report
+  `memory/report.md` (no DRAFT marker) — Header, Independence, complete
+  (a)–(e) sections for L195/L196/L200, and the Verdicts section (L195
+  `refuted-as-stated`; L196 `refutation-failed` on content with the (e)
+  batch-internal L195 leg failed; L200 `refuted-as-stated`), plus the
+  keeper harness (`verify_l195.py`, `verify_l196.py`, `verify_l200.py`,
+  README, frozen outputs) and the same-iteration verdict radio `B8C870D2`
+  (prio 7, to `main.collatz`, visible in `fractal radio sent`).
+- **Verdict: SURVIVED** — not refuted by this pass. Grounds, each from my
+  own fresh artifacts under `tmp/audit/`:
+  - Execute record first-line stamp `7.4` verified; no backstop-failure
+    label on the last commit; `git status` shows node-seed paths only.
+  - Contract clause-by-clause against `wiki/nodes/verify.md` read fresh:
+    exactly the six mandated second-level headings (grep line numbers 10,
+    47, 82, 222, 375, 557); `DRAFT` count 0; (a)–(e) present per claim;
+    16 checklist verdicts per claim with not-applicable filed as verdicts;
+    ≤3 weakest steps re-derived per claim; strongest attacks exhibited;
+    verdict words spelled in full; batch ordering stated (L195 first, no
+    cycles); harness path, rerun commands, disjointness sentences, and
+    keeper adoption flags all named; Independence carries the four
+    isolation facts (base movement recorded WITH adjudication directive
+    C74AF749 — the honest state), the subscription check, and the three
+    UUIDs (DC55338E, 5523CAD5, C74AF749).
+  - L195 load-bearing witness re-derived from committed bytes myself:
+    `git show <pin>:.../L195.../evidence/main.py` lines 255–262 show
+    `if rng.random() < 0.5: x0 += 1` inside the 400-attempt corpus loop.
+    Fresh keeper leg C rerun printed `LEG C: REFUTATION CONFIRMED`,
+    the witness line, WOULD_FAIL_IF, exit 0
+    (`tmp/audit/l195_legc_rerun_7.4.txt`).
+  - L196 keeper rerun fresh at the README command printed
+    `L196 BACKWARD-RECONSTRUCTION LEG PASS`, 96 exact rows at rates
+    {1/1000, 1/3, 1/2, 5/7, 2/3, 999/1000} with period blocks to t=9000,
+    the executed ANCHOR-letter negative control, disjointness
+    (inverse-branch reconstruction, no forward T), exit 0
+    (`tmp/audit/l196_rerun_7.4.txt`). The report's arbitrary-p/q
+    floor-period realization derivation spot-checked by hand: fixed
+    residue class of t mod lcm(2,q) gives an eventually stable floor
+    phase (one-sided in the integral phase, e.g. ANCHOR's negative
+    correction), k eventually affine with increment p·lcm(2,q)/q, k and
+    t−k both divergent for 0<c<1 — sound.
+  - L200 keeper rerun fresh at the README command printed the exhibit
+    reproduction by affine composition (divergence exactly 31), the
+    197-case piecewise family, the 3168-case nondegenerate (t,w) family,
+    the corrupted-position-30 negative control, exit 0
+    (`tmp/audit/l200_rerun_7.4.txt`). The family re-derived by hand at
+    this seat independently: odd t (k=2t, o=(t+1)/2, D_x=1−t), even t
+    (k=2t+1 from 8<3^2<16, o=t/2+1, D_x=2−t), (t,w) scale s=t+2w−2 and
+    k=2s, endpoint-lift law 3^o·ℓ·2^4 — all agree. L199's pinned card
+    itself says "at most ONE (sporadic, not class-forced) member per
+    scale" and "the law kills CLASS-guaranteed realization only" — the
+    report's confrontation quotes the pin faithfully, and the exhibited
+    C_t is constructive (built around its known member x_t), so the
+    counterexample to consequence sentences (i)/(ii) as pinned is real;
+    the canon's own named pattern ("consequence sentences are claim
+    surfaces") licenses exactly this attack. The report honestly records
+    the k0>B budget law as untouched and names the narrower-reading
+    defense in (d).
+  - Dependency (e) checked against my own fresh sanctioned read
+    (`git show main.collatz:math/lemmas.md`): L167 proved/1, L199
+    proved/1, L195/L196/L200 proved/0, standing fields empty — matches
+    the report; pinned cards' `depends_on` verified at the pin (L196:
+    `[L195]`; L200: `[L199, L195]`) — the report's dual filings match.
+  - Report-killer hunt: no claimed-but-unexhibited attack (all three
+    decisive witnesses re-verified above); no tautological leg — every
+    keeper prints executed negative controls and named WOULD_FAIL_IF
+    inputs (L195: float signature vanishing; L196: mutated ANCHOR letter;
+    L200: corrupted position-30 letter, second member in a scale block).
+  - Fences: radio sent B8C870D2 matches the filed verdicts; subscriptions
+    `[]`; inbox 0 unread at this seat; no merges (`git log --merges
+    main.collatz..HEAD` empty at PREPARE); no writes outside the node
+    seed.
+- Note for the record (not a defect): the Independence section records the
+  merge-base as moved-with-adjudicated-cause rather than "unmoved" — the
+  honest command output under directive C74AF749; the commissioner grades
+  that reading at grade time, as the contract intends.
+- Fingerprint (after all writes): token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
+  claim-bearing surface outside the node tree is untouched), produced by
+  exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.
