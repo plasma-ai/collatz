@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T13:41:04Z
+updated: 2026-07-29T16:56:17Z
 ---
 
 # g0_cycles
@@ -410,6 +410,15 @@ corner cell (minimum <= X* < 2^74): s_1 <= 74; s_2 <= 114 when
 s_1 <= 26; s_2 <= 190. A family violating the caps contains no
 candidate word, however many words it holds -- the one-line
 pre-design check every corner family runs first. Map: shortcut T.
+
+[[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open): for every convergent
+level j >= 4, no word obtained from a rotation of the standard
+necklace by two distinct signed unit height defects has
+D_j | rho -- letter-valid or not; letter-valid at j = 3. Carries
+a complete tier-0 candidate-proof dossier (the staircase
+normalization cover, the two-step Wronskian lemma at a_j = 1,
+witness residues mod 2/3/4) whose independent adversarial audit
+is the open act. Map: exact (3x+c)/2^e steps.
 
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the

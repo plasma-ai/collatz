@@ -172,7 +172,21 @@ statement shells; no tier rides any of them.
    stated.  The first construction is L565's sharpest purchase: extend the
    exact far-band cap past \(10^5\), or prove the claimed
    \(2^{0.9502j}\)-type analytic tail with uniform constants, before composing
-   anything.  Nothing in this gap touches CARRY or proves the G2' interface.
+   anything.  Instrument fence, from the chartroom's D4 narrowing: the
+   weighted-capacity instrument space on this gap is priced for
+   regularly-varying gauges only — an explicit summable mod-3-weighted
+   witness (twin-blind, exact rational certificate) meets every weight-level
+   sub-duplication demand with deficit \(\lambda = 9/5\), so the binding
+   content is the tube-form level-uniformity clause alone, a flow-feasibility
+   condition on the beyond-\(\Theta\) tube tree's antichains (\(\lambda <
+   2^\theta\) binds; at KL grade \(\theta = 0.6637\) that is \(\lambda <
+   1.5841\), already excluding the mod-3 class at floor
+   \((3+\sqrt{13})/4\)); the Krasikov–Lagarias certificate route this entry
+   prices is untouched, and closing the G4 formulation gap means pinning the
+   height-to-tube map and root ensemble on
+   [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s residue tubes, not
+   only \(\Theta\).  Nothing in this gap touches CARRY or proves the G2'
+   interface.
 
 7. **HELD --
    [[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],

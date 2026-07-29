@@ -1,14 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path
 desc: |
-  Open end-to-end map: the live g2 board (L565/L566/L567/L568 with
-  L343/L393/L396 beneath) composed to the G2' kill. The board reaches
-  L528, not L529 — the CARRY face is H2-scoped, the survivor of the
-  global reading is the H1 horn (L527's target, cross-front) — with
-  the sufficiency seam held at target scope via the face-freeze
-  route, the SAT ⊆ H2 clause kernel-checked, and the pd runway lemma
-  legitimately weakening the widest gap to its H2-scoped form. Gap
-  docket g1–g10. Lead language throughout.
+  Open end-to-end map, adopted by the owning front as its second
+  live map: the live g2 board (L565/L566/L567/L568 with
+  L343/L393/L396 beneath) composed to the G2' kill. The board
+  reaches L528, not L529 (the survivor is the H1 horn, cross-front,
+  no discount); the sufficiency seam is HELD at this target's
+  scope through the face-freeze route (SAT ⊆ H2 kernel-checked);
+  the pd runway lemma weakens the widest gap to its H2-scoped
+  form. g1 is the posed sub-problem of record. Lead language
+  throughout.
 tags: []
 sources: []
 status: open
@@ -22,7 +23,18 @@ updated: 2026-07-29T12:30:53Z
 
 ***
 
-**Status: open.**
+**Status: open.** Adopted by the owning front (custody note: the framing
+and seam entries below carry the root-verified scope repair — the board
+reaches L528, not L529; the repair's grounds are the area chapter's
+H2-realization frame, L396's setting clause, L566's dichotomy clause, and
+the face-freeze route's frozen face theorem; the map contradicted itself on
+the point before the repair, its entry 17 already pricing the widest gap at
+the H2-scoped weakening). Adoption and ranking are the owning front's;
+this map ranks as the front's second live map, complementary to the direct
+DIV-face kill (`div_face_direct_kill`, the map of record) — the two share
+the CARRY face as their common hard core and differ on the DIV side (FLOOR
+here, at a strictly higher price than the target needs; the H2-spending
+strict candidate there).
 
 An end-to-end map on the G2' kill per the map form of `wiki/anatomy.md`; the
 map asserts navigation, never standing, and its composed warrant prices the
@@ -78,17 +90,19 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    either scoping, and no scope repair is owed on the SAT lane. What this
    link does NOT buy is a reduction: under FLOOR the `NT` conjunct is free,
    so `kill(FaceCARRY)` and L528 are the same statement. The link certifies
-   scope coverage — no divergent H2 orbit escapes the face the CARRY program
-   attacks — and the whole of L528 then rests on that face. **Semantic
-   adoption is the owning front's** (the global-reading adoption the
-   face-freeze route names). The L529 overshoot this board's rows suggest is
-   NOT available here: it needs L527, cross-front, and admits no discount,
-   since H1 forces unbounded checkpoint depth and the survivor cell is all
-   of L527's target. The clock seam this entry used to name as its weakest
-   joint is discharged and is in any case off this path: with L325(c)'s
-   `y_p = x_0 P_p`, `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus
-   `x_p → ∞` gives `R_p → ∞` — never cofinally tame in L393's own
-   definition, on tier-1 ground, with no second clock anywhere.
+   scope coverage — no divergent H2 orbit escapes the face the CARRY
+   program attacks — and the whole of L528 then rests on that face.
+   **Semantic adoption is the owning front's** (the global-reading adoption
+   the face-freeze route names — made on this shelf: the freeze is adopted
+   on the front's map of record with its clearance contingency named). The
+   L529 overshoot this board's rows suggest is NOT available here: it needs
+   L527, cross-front, and admits no discount, since H1 forces unbounded
+   checkpoint depth and the survivor cell is all of L527's target. The
+   clock seam this entry used to name as its weakest joint is discharged
+   and is in any case off this path: with L325(c)'s `y_p = x_0 P_p`,
+   `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
+   `R_p → ∞` — never cofinally tame in L393's own definition, on tier-1
+   ground, with no second clock anywhere.
 5. **HELD — L343 (tier 1) + L330 (tier 1) + L341 (tier 0), the DIV
    artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
    the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's

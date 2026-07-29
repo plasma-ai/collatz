@@ -92,9 +92,15 @@ partition carry same-team passes only; g2p's certificates are refutations
 of rival shapes, not survivals of a route; g1's chain is author-recorded at
 tier 0. The nearest candidate is the G1 anchor-clearance chain
 (L577 → L578/L579 → L428), entering its first independent cycle NOW via the
-front's pooled steward. TRIPWIRE, armed on the record: if that chain
-survives the steward's pass (cycle one) and then a second independent
-refutation cycle on the demand-law ground, full concentration on the G1
-clearance route is the pre-authorized default — the fleet redirects without
-further sign-off, and hesitation at that trigger, not boldness, is the
-failure mode. Nothing else is within one cycle of the trigger.
+front's pooled steward. TRIPWIRE, RE-ARMED per the sponsor's amended
+concentration doctrine (`helm/doctrine.md`, The voyage, night-1 amendment;
+the captain's re-arm directive is on the record): if that chain survives the
+steward's pass (cycle one) and then a second independent refutation cycle on
+the demand-law ground, the action is a concrete concentration PROPOSAL
+radioed to the captain at priority ≥ 7 — route, re-priced tranches, what
+each front keeps — and the fleet redirects only on the sponsor's approval;
+auto-fire is reserved for the budget endgame alone. Sponsor guidance on
+record: do not strip g0/g2p while the pipeline is young; a modest g1 tranche
+raise is available on merit via the normal re-arm path. Within-front
+boldness and the no-dilution law unchanged. Nothing else is within one cycle
+of the trigger.
