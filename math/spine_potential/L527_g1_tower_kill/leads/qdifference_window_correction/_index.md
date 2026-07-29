@@ -1,0 +1,96 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction
+desc: |
+  Primary-source transcription behind the q-difference fence: the
+  recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
+  1915) slice of Zudilin math/0506086 — the construction's own
+  optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
+  1974, re-proved by Zudilin), and its 2-adic transposition puts
+  (3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
+  ladder-exactness and the absent +1 site; the AMV primary remains
+  an unretired debt.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T17:20:00Z
+updated: 2026-07-29T16:16:57Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+***
+
+**Report of facts (tier-0; transcriptions from fetched primaries, never
+recall). Independence: fence maintenance on
+[[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|the
+cut-criterion wall]]'s scope clause — serves neither map gap directly;
+the wall lead itself is untouched (its owner adopts or declines the
+correction).**
+
+## The dictionary
+
+For `q = q1/q2`, `|q| > 1`, the school's parameter is
+`γ = log|q2|/log|q1|`; the height/contraction ratio is
+`ω = 1/(1 − γ)`. At a 2-adic place, `q = M/2^e` gives `ω_2 = log2(M)/e`;
+the Collatz pair `q = 3/2` has `ω_2 = L3 = 1.58496`. The fence's
+certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
+
+## The transcriptions
+
+- **Zudilin, math/0506086 (read whole).** Sole theorem: `T_q(z)`
+  irrational with an explicit measure for `γ < γ_0 = (3 − √5)/2` — i.e.
+  `ω` up to `φ = 1.618...` — with the construction credited verbatim to
+  Tschakaloff 1919 and Bundschuh 1974 (Satz 2). Section 3, verbatim: the
+  Szász 1915 method "requires the condition γ < 1/3 (which is worse,
+  since 1/3 < γ_0) corresponding to the simpler choice β = 0"; the shift
+  `β = (√5 − 1)/2` is optimal. Archimedean place only; `z ∈ Q \ {0}`.
+- **Baker-type q-measures (Leinonen, arXiv 1312.3819, with the
+  Väänänen–Zudilin attribution at γ = 0):** windows FAR below 1/3
+  (`Γ(1,1) ≈ 0.0486`, i.e. `ω < ≈1.051`).
+- **Linear-exponent class (Zudilin, arXiv 1601.02688):** integer base
+  only (γ = 0); no rational-base window in that line.
+- **Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335:**
+  PAYWALLED — not transcribed; no fetched source contains the "directly
+  relevant 2-adic q-difference theorem" the fence's phrasing suggests.
+  Named debts: D2 (AMV) and D3 (Matala-aho, Proc. Roy. Soc. Edinburgh A
+  132 (2002) — the found candidate for v-adic place-generality).
+
+## The arithmetic that decides
+
+`1/3 < log_3(3/2) < (3 − √5)/2`, equivalently
+`3/2 < L3 < 8/5 <= 144/89 < φ`, integer certificates `2^3 < 3^2`
+(the fence's — certifying only the β = 0 slice), `3^5 < 2^8`, and
+`3^89 < 2^144` (the window comparison at the golden convergent
+`β = 3/5`, where the 2-adic criterion reads
+`ω_2 < F(β) = (1+β)(3+β)/(β² + 2β + 2)`, `F(0) = 3/2`,
+`max F = φ`, `F(3/5) = 144/89 > L3`). The verbatim 2-adic transposition
+of Zudilin's integer forms was checked in exact integers: the predicted
+valuation `v_2(Ĩ_n) = e(n² + nm) + e(n+m)(n+m+1)/2` exact in 30/30
+cases; margins negative at β = 0 (trending to `(3/2 − L3)·n²` bits — the
+fence's certificate, empirically) and positive at β = 3/5 and 55/89
+(trending to `(72/25 − (89/50)·L3)·n²`); the out-of-window pair (7,2)
+fails hugely; the below-3/2 pair (5,4) passes at β = 0; dropping the
+`q1^{m(m−1)/2}` clearing factor leaves denominator exactly `3^36` at
+`(n, m) = (16, 9)` — the clearing is sharp. (The transposition is a
+~10-line mint over the fetched algebra, not a citation, until D2/D3 or a
+fresh verification lands.)
+
+## What still holds the lane shut (the faithful fence)
+
+Not the exponent arithmetic. Two reasons, both lens-grade: (i)
+**ladder-exactness** — every transcribed theorem concerns values of FIXED
+q-difference solutions on exact q-power ladders (the Padé multiplier buys
+its `n²` gain by vanishing at geometric nodes), and an exactly-linear
+Collatz exponent stream is an eventually periodic word, i.e. no divergent
+orbit; (ii) **no +1 site** — the machinery's arithmetic sites are the
+q-factorial carries `3^i − 2^i` (2-adic UNITS), never `v_2(x+1)`,
+`2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
+genuine T from the L34 ghost. Reopening events, restated for the wall's
+owner: R1 (citation — D2/D3 contain a p-adic window covering
+`ω_2 = L3`); R2 (mint — fresh verification of the 2-adic transposition);
+R3 (use — a NON-STATIONARY construction, Hecke–Mahler shape
+`Σ x^j·2^{⌊L3·j⌋}` attacked by Loxton–van der Poorten-style chains at
+the 2-adic place with window above L3: the only event that makes the
+lane an instrument).

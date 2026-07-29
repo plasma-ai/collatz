@@ -45,7 +45,7 @@ depends_on:
   - L325
   - L326
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T17:27:51Z
+updated: 2026-07-29T22:05:02Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
@@ -57,6 +57,8 @@ the exhaustive three-case analysis on the odd tame multiplier
 sequence, with L326(iii) consumed exactly once (null-limit case)
 and the realizability corollary for the critical mechanical word.
 
+[[g2_divergence/div/L581_supercritical_count_escape/doors/_index|doors/]]: ...
+
 [[g2_divergence/div/L581_supercritical_count_escape/evidence/_index|evidence/]]:
 Machine evidence for L581: the S/R/Gamma skeleton and count/ratio bracket
 exhaustively on all 4096 length-12 parity words with least positive
@@ -65,6 +67,9 @@ even-run and odd-step lemmas, the L325(c) factorization bridge, the
 mechanical schedule regenerated independently (multiplier band, bounded
 ratio, unbounded S along record highs), and the capped (100)^inf stream
 exhibit. Exact int/Fraction arithmetic; exit 0 = green.
+
+[[g2_divergence/div/L581_supercritical_count_escape/routes/_index|routes/]]: Route shelf of the supercritical count escape: sharpenings and
+successor statements of L581's escape mechanism.
 
 ***
 

@@ -4,14 +4,15 @@ desc: |
   Open route (lead): the DIV-face kill in reset-chain coordinates.
   An exact pd reset law recasts H2 as non-escape of a one-dimensional
   chain of reset seeds read at pd times; the face kill becomes chain
-  transience under Div and CT. The linear Lyapunov family is dead by
-  the response-identity kill; the missing object is a liminf-form
-  excursion inequality coupling banked funding to reset seeds.
+  transience under Div and CT. ADOPTED by the owning front (its
+  standing pose runs here). Linear Lyapunov family dead (response-identity
+  kill); seed-only excursion charges dead (L582 brick, obstruction iv);
+  the missing object is a funding-stream-at-base-value liminf coupling.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-29T16:48:23Z
+updated: 2026-07-29T21:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience
@@ -25,7 +26,8 @@ prefix and a certified D3 horizon.
 
 ***
 
-**Status: open.** Lead language throughout — this route records navigation
+**Status: open, ADOPTED by the owning front** (its standing pose runs in
+these coordinates). Lead language throughout — this route records navigation
 and author-recorded derivations, never standing. It serves the live map
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 at its entry 3 (the Psi bar object): it proposes the CANONICAL COORDINATES
@@ -101,6 +103,31 @@ pigeonhole fence in new coordinates). (iii) *One-center-thinness*: H2
 constrains commitment to the single center −1 at anchor times; mechanisms
 converting growth into generic supercritical commitment, word entropy,
 occupancy, or equidistribution do not dock onto clause (iii).
+(iv) *Transport depletion is dead as a seed-only mechanism*
+(author-recorded; the brick is
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]] with
+L260(T1), a theorem, not prose judgment). The first-increment test
+below — whether following a period at bounded reset seed depletes
+commitment faster than shallow funding rebuilds it — has a NEGATIVE
+verdict with an exact witness: a staged binary schedule with cofinal pd
+anchors of depth 0 and post-anchor reset seed 0, unbounded ordinary
+depths and multiplier peaks, width-1 tame endpoints with L581's strict
+mass S(N_m) > m/3, tail-relative escape from every fixed anchor
+(S_{s_m}(N_n − s_m) > (n−m)/3 at relative multiplier < 1), and — by
+L582 — a *convergent* positive-integer completion of every finite
+prefix. Hence no charge assigning a summable total from the
+bounded-seed transcript alone can exist: the same transcript occurs on
+convergent orbits with arbitrarily large prior S, and a shape-dependent
+charge growing on the deep spikes is not summable. The clock-coupling
+gap (obstruction (ii)) is *realised* by the witness, not assumed away:
+N_m is tame BEFORE the 1^{d_m} spike and s_m is shallow-pd AFTER it, at
+multiplier > (3/2)^{d_m}. **Reopening condition:** a charge that reads
+the funding stream at the germ's own base value (not the seed
+transcript) AND is non-finitary in the sense of obstruction (i).
+**Scope, loud:** the witness itself is excluded as a divergent-germ
+tail at every base value, twice over — by the subunit-carry inequality
+x_0 >= (1 − Γ(q_m))/A(q_m) >= 2^{d_m+2}, and independently by the door's
+F-D depth-corridor screen. It fences proof mechanisms, not orbits.
 
 **Recorded funding-side instruments (author-recorded; each mintable as a
 one-page lemma with an evidence leg).** (i) *The sparse-clock law.* Along
@@ -168,13 +195,16 @@ Bridge obligation: the liminf-form excursion inequality coupling banked
 funding η̃ to reset seeds — nothing else.
 
 **First increments.** (1) The reset-law lemma as its own claim page with an
-exact evidence script (one page; the check is ~30 lines, deterministic).
-(2) The coupling derivation attempt, sized 90-minutes-plus, tested first
-against the transport-depletion clause of the
-[[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa
-center dictionary]]: whether following any period at bounded reset seed
-depletes commitment faster than shallow funding rebuilds it — with the
-clock-coupling gap stated as the first thing any candidate must survive.
+exact evidence script (one page; the check is ~30 lines, deterministic) —
+still open; it mints when a filing consumes it load-bearing.
+(2) ANSWERED NEGATIVE (obstruction (iv) above): the transport-depletion
+coupling was attacked, and the seed-only form is dead with
+an exact witness — the surviving derivation target is the reopening
+condition of (iv), a funding-stream-at-base-value charge, against the
+thin-funding dichotomy recorded on the
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+lead (band-narrow enemies are mechanical and Theorem-Z-priced;
+band-wide enemies pay the graded altitude budget).
 (3) *The same-type anchor recurrence pose (SP2 — the strictly smaller
 question inside the coupling).* H2 at depth V confines anchor data to the
 finite alphabet (σ, ρ) ∈ {0..3V+2} × Z/2^{V+1}, so some anchor type recurs

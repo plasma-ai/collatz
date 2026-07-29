@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T13:41:04Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles
@@ -383,33 +383,61 @@ ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13, and
 the corner prime 17218217.
 Proved; map: Syr.
 
-[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 (M92+-SC, the sparse-comb conductor sieve): at the m = 92
-corner cell, all 69431718702602833040578557 sparse-comb words
-(isolated defect at t <= 26 plus a uniform 90-defect rear comb)
-have nonintegral fixed point in the live window
-(F + 2^58, 3T/2) -- none is a cycle word. The conductor prime
-17218217 | Delta decides the family up to one progression per
-(h, t); the exceptions die by certified fractional separation.
-Unconditional at the cell; zero integer-measure progress.
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 -- REFUTED AS STATED: the statement's all-member consequence
+"every member's x lies in one of 25 unit intervals" is false —
+member (h, t, r) = (2, 2, 16) has rear tail
+> 2 floor(T) (2/3)^16 > 3.4e19, so its x exceeds every listed
+endpoint. The primary nonintegrality theorem survives: all
+69431718702602833040578557 sparse-comb words at the m = 92 corner
+cell have nonintegral fixed point (conductor prime 17218217 kills
+the nonexceptional classes; exceptional progressions have
+r >= 154 and die by certified fractional separation). Repair =
+scope the interval sentence to the exceptional progressions.
 Map: shortcut T.
 
-[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 (the corner unit-interval certificate): at the m = 92 corner
-cell, a word with simple lowest deviation level t <= 26 whose
-remaining levels clear an explicit staircase has its fixed point
-strictly inside a certified unit interval -- nonintegral; no
-conductor prime, no floor, no ceiling. ~10^1691 words, complete
-at depth 2. Zero integer measure; Theorem G provably
-fence-vacuous on candidates (L575), the depth-2 corollary off
-the candidate set only by its own conclusion. Map: shortcut T.
+[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 -- REFUTED AS STATED: Corollary G2's census clause "exactly
+10395 pairs (t, t') are live" (with its complete/10395-interval
+consequences) is false — the inventory t <= 28, t' <= 400 is a
+necessary outer box whose liveness was never tested; (28, 400) is
+provably non-live (its x sits below F + 2^58, the L369-cleared
+slice), and exact reverse enumeration rules out 741 of the 10395
+pairs. Theorem G (depth 1), its staircase, and its ~10^1691-word
+coverage count survive. Repair = restate the depth-2 clause as
+the outer box with a real liveness test. Map: shortcut T.
 
-[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 (the corner deviation-gap fence): a candidate's word is its
-own orbit's letter sequence, so deviation POSITIONS are capped by
-element SIZES -- s_1 = v_2(n+1), gaps s_{m+1} - s_m =
-v_2(x_{s_m+1} + 1), and x_{s+1} < 3^s (n + 2^m)/2^{s+m}. At the
-corner cell (minimum <= X* < 2^74): s_1 <= 74; s_2 <= 114 when
-s_1 <= 26; s_2 <= 190. A family violating the caps contains no
-candidate word, however many words it holds -- the one-line
-pre-design check every corner family runs first. Map: shortcut T.
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 -- REFUTED AS STATED: the statement's unconditional cell
+identity "v_2(n Delta - 3^K) = v_2(n+1) for every odd n at any
+cell" is false (counterexample (K, A, n) = (1, 3, 7):
+v_2(32) = 5 != 3 = v_2(8)); it needs the omitted hypothesis
+v_2(n+1) < A. The orbit laws and the corner caps survive as a
+strictly narrower fragment (at the corner cell n + 1 < 2^74 << 2^A,
+so every corner application satisfies the missing hypothesis):
+s_1 = v_2(n+1), gap law, element bound; s_1 <= 74; s_2 <= 114 when
+s_1 <= 26; s_2 <= 190. Repair = restate under v_2(n+1) < A.
+Map: shortcut T.
+
+[[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; dossier REFUTED AS
+STATED by its commissioned audit): for every convergent level
+j >= 4, no word obtained from a rotation of the standard necklace
+by two distinct signed unit height defects has D_j | rho --
+letter-valid or not; letter-valid at j = 3. The candidate-proof
+dossier does not prove the uniform statement: Lemma SZ carries no
+derivation and its 3.47/2.47 margins do not follow from the
+declared imports (exact deficit: the dominant monomial needs
+c >= 3.473433..., witnessed by 40^300 * 2^55 > 3^1041). The
+underlying proposition remains open — independent exhaustive
+enumeration through j = 6 found no letter-valid hit. Repair spec
+on the owning door. Map: exact (3x+c)/2^e steps.
+
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
+convergent level j of log_2 3 satisfying L372's master condition Cond+(j), no
+formal word obtained from any rotation of the standard necklace s_j by a
+SINGLE signed height defect of ANY magnitude mu below an explicit linear
+bound has D_j dividing rho. The magnitude-1 case is L372's area-1 shell
+theorem, reproved here without its Regime W; magnitude 2 is the metric
+area-2 shell's single-seam component. Every word with mu >= 2 is
+letter-invalid, so the statement is formal-shell content with no
+cycle-exclusion consequence.
 
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the

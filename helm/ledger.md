@@ -51,13 +51,16 @@ the sponsor's own words, verbatim:
 Scope: the solve campaign at the full program ceiling, the sub-50K aim binding
 what gets armed; the no-idle term (until the conjecture is solved every node has
 a job — the attack invariant of `wiki/nodes/steps.md`); no pushes; the captain
-holds commit authority on this repository for this mandate's duration (the
-blessing above supersedes sponsor-only commits; pushes stay forbidden); the
-port-return clause (a significant issue that cannot be easily remedied brings
-the ship back to port — orderly fractal shutdown, morning repair, re-launch on a
-fresh go); the tool-source freeze for the run (pinned non-editable PyPI installs
-in both resolving envs, re-checked at wind-down). Commit authority spends when
-the mandate ends.
+holds commit authority on this repository as a STANDING campaign grant — the
+sponsor made the blessing permanent in session ("Yes commit blessing is
+permanent (and I'd even commit to amend the directive that says otherwise,
+wherever it exists)"), superseding the original overnight scoping and the
+spends-when-the-mandate-ends line; pushes stay forbidden; periodic screened
+root→main merge-ups are sponsor-approved (the integration gate's screen fires at
+every one); the port-return clause (a significant issue that cannot be easily
+remedied brings the ship back to port — orderly fractal shutdown, repair,
+re-launch on a fresh go); the tool-source freeze for the run (pinned
+non-editable PyPI installs in both resolving envs, re-checked at wind-down).
 
 **Same-sitting amendments, the sponsor's words verbatim:**
 
@@ -74,9 +77,23 @@ the mandate ends.
 Scope: captain-side orchestration (sub-agents, workflows) is sponsor-covered and
 off-ledger, express approval standing; the armed decomposition below is a
 starting allocation, and the captain holds reallocation discretion across the
-top-level lanes under the unchanged program ceiling and sub-50K aim — re-arms,
-re-prices, and concentration moves are the captain's judgment, recorded here as
-they land.
+top-level lanes under the unchanged program ceiling and sub-50K aim — re-arms
+and re-prices are the captain's judgment, recorded here as they land.
+
+**Concentration amendment, the sponsor's words verbatim:**
+
+> I think that it's so early in the 50K pipeline that we should not be
+> concentrating yet. Let's amend that directive to add the caveat to redirect
+> the fleet with sponsor approval or if we're approach the end of the budget.
+> ... my feeling is that we want to take down the whole conjecture and so we
+> shouldn't be taking away resources from g0 and g2p (adding a bit more budget
+> to g1 than the others seems reasonable though if you think we are close to a
+> breakthrough)
+
+Scope: a fleet-wide concentration redirect requires the sponsor's approval (the
+two-cycle trigger escalates a proposal, never fires the rudder), except in the
+budget endgame, where the prior pre-authorization stands. `helm/doctrine.md`
+(The voyage) carries the amended law.
 
 ## Armed
 

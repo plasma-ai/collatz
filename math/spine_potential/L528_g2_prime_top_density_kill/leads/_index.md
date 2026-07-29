@@ -34,3 +34,11 @@ realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
 
 ***
+
+Four leads stand on this kill, open: the mantissa-center dictionary; the
+rigidity reformulation (g2p_rig, equivalent direction, dichotomy bridge);
+the routing observation that the shallow horn reaches the kernel-pointwise
+object directly, so one center-gate purchase pays both horn branches
+(g2p_rep_routing); and the conditional coefficient-uniform S-unit rider
+(ess_rider), alive exactly while its consumer seam can still resolve
+anchored. Adoption and ranking are the owning front's.
