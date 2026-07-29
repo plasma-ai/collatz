@@ -46,10 +46,31 @@ Each row carries, in order:
 - **occupancy_capacity_squeeze** — idea: Div∧CT forces R_j >= 2^j/(j^2 log^{1+eps} j) i.o. (composition L393(b)+L330(a)+L343(c)/L547(c)) vs capacity 2^{j-1}; kill reduces to j^{2+eps} capacity shave in L568 coset coordinates; agent notes depth-only routes dead by 2^{-V} wall. grade: UNGRADED (report on disk: tmp/survey/02_entropy_value_complexity.md; not-probed). Reformulation-shaped — same grading debt.
 - **angle_01_commitment_profile** — NOT-SURVEYED (agent killed at salvage pre-report; transcript mineable, path in tmp/survey/LEADS.md). Never a grade.
 - **angle_03_tail_events_symbolic** — NOT-SURVEYED (killed pre-report; transcript mineable). Never a grade.
+  [mark, PREPARE reconciliation: the root scout's tail_event_family row is
+  DEAD with the gravestone "Ret_V is Haar-co-null: every measure-class
+  argument certifies the WRONG side of G2'" — the measure-class tail shapes
+  of this angle are covered dead terrain; what survives for any re-run is
+  singular/integrality instruments only (their note keeps max-plus Martin
+  boundary explicitly not killed).]
 - **angle_04_diophantine_functionals** — NOT-SURVEYED (killed pre-report; transcript mineable). Never a grade.
+  [mark, PREPARE reconciliation: the root scout's foreign_graveyard row
+  kills 11 imports at named sites — Baker-at-mantissas (L544(d)),
+  subspace/Ridout (q^{−δ} vs q^{−1−ε}, short an order), Pila–Wilkie
+  (rename), ×2×3 rigidity (L66 wall, BLMV 2009 ceiling), return-times
+  (L437 boundary) among them. Any re-run of this angle surveys only what
+  those graves do not name.]
 - **angle_05_nonfinitary_family_cut** — NOT-SURVEYED (killed pre-report; transcript mineable; its angle5_checks.py scratch exists). Never a grade.
 - **invariant_measure_angle** — grade: dead (at plan time): sign-blind at invariant-measure level; cannot name where +1 enters without importing P_p>1, whereupon it merges into commitment/tail angles. opt-in: a formulation naming its sign-site survives the cut.
 - **coset_minima_literature_angle** — grade: deferred-at-plan (NOT dead): ranked survey 2, separate question; re-enters as its own survey.
+  [mark, PREPARE reconciliation: the root scout's center_gate_frontier row
+  (its ledger, merged in) records a verified literature baseline — NO
+  published windowed-coset-minimum bound at S-unit conductors; counting
+  rich but position-blind; Zudilin diagonal-only; Stewart 1980 still
+  frontier; watch arithmetic holonomy bounds. Survey 2 NARROWS to the
+  mission's named source checks (Shparlinski 2014 prime-power at theorem
+  level; the 1999 Konyagin–Shparlinski book attribution) plus the
+  descend-to-base reshaping (repulsion = base-rung bad-offset avoidance);
+  never re-walk the baseline.]
 - **div_h2_nosplit_angle** — grade: dead (at plan time): map of record's shorten-question carries the standing answer (no CT/NT-free kill in corpus). opt-in: a reconciliation that moves the map.
 
 REVIEW shortfall note: grading pass could not run ($4 step budget; verification call consumed it). The two UNGRADED rows above are the priority debt; post-mortem owed on plan 10.1.
@@ -86,6 +107,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   not-probed (EXPERIMENT stood down); refine: the liminf coupling IS the
   open math — linear/affine Lyapunov family already dead
   (response-identity kill, recorded on the route page). consumed: pending.
+  [mark, PREPARE reconciliation: merged upstream by the parent (L528 route
+  index regenerated after scout merge); adoption still pending. The root
+  scout's pd_word_class_dictionary route now on L528's ladder stands on the
+  same two-line seam identity (T(x)+1 = 3(x+1)/2 ⟹ depth = parity
+  run-length); the reset law is that dictionary's pd-time-scale trace.
+  Compose, never duplicate — a cross-cite between the two route pages is
+  REVIEW filing debt this iteration.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -105,6 +133,14 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   math). FLAG: L393(b)-(c) is tier-0 load-bearing — verification task, not
   license. Dedupe at adoption: check root's omega_core/board_composition
   for prior staking. consumed: pending.
+  [mark, PREPARE reconciliation: dedupe check resolved — the root scout's
+  omega_core_reformulation and board_composition_path (now on disk) do not
+  stake the capacity question; no prior staking. New bearing: L568's
+  descend_to_base_sampling route (root scout) reshapes the coset-coordinates
+  sub-lead — anchored windowed minima sample ONE base rung's coset value
+  profile along a twist-dlog walk, so the j^{2+ε} shave's repulsion pose
+  becomes finite per-block avoidance of the base rung's low-value offsets;
+  re-aim the sub-lead there when next surveyed.]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -134,6 +170,8 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   as a shadow; rigidity-flavored routes inherit a.e.-typed conclusions.
   Filing home is the door page = parent/captain's pen — radioed, not
   filed by this node.
+  [mark, PREPARE reconciliation: L568's door page unchanged in the merge —
+  the radioed price tag is not yet filed; consumed still pending.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
