@@ -8,12 +8,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T12:53:25Z
+updated: 2026-07-29T13:05:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map: the live g2 board (L565/L566/L567/L568 with
+L343/L393/L396 beneath) composed to the G2' kill. The board as
+stated proves L529 strength; the assembly lemma welding both faces
+to any spine kill is minted nowhere — the map's posed sub-problem
+of record — and the pd runway lemma legitimately weakens the
+widest gap to its H2-scoped form. Lead language throughout.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -23,6 +30,20 @@ resets -- both face conjuncts live on one stream; no threading
 theorem needed. Two fences: neither the depth/gap ledger nor
 finite-depth mantissa residues close the frozen CARRY face. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/omega_core_reformulation/_index|omega_core_reformulation/]]: Open reformulation route: G2'-omega — no divergent orbit's 2-adic
+omega-limit set contains a pd point of checkpoint depth <= V —
+is STRONGER than L528 with a compactness-cheap forward bridge;
+the converse leak is confined by a pd agreement-cap inequality to
+logarithmic-rate accumulation, isolating the aperiodic pointwise
+kernel as the single residual. Lead language throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary/]]: Open route: the two-line seam dictionary — checkpoint depth is the
+parity word's remaining-run-length functional — makes L527/L528's
+horns verbatim word classes; every discrepancy-strip word of every
+width lies in the H2 class, which fattens to positive entropy
+immediately above the mechanical threshold, so comparator-shaped
+(z-lane) engines reach only the F3 corner. Lead language.
 
 ***
 
