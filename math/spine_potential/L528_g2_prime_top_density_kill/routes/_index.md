@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T14:58:03Z
+updated: 2026-07-29T15:15:24Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -27,6 +27,13 @@ route, the SAT ⊆ H2 clause kernel-checked, and the pd runway lemma
 legitimately weakening the widest gap to its H2-scoped form. Gap
 docket g1–g10. Lead language throughout.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
+cofinal-tameness clock, the DIV face killed directly as
+{Div and CT and H2} empty -- without FLOOR -- via a non-finitary
+commitment functional over the sign-repelled center family, then
+the CARRY face under the mantissa design law. One held link
+(L315, tier 2), three gaps with named owners.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
 (same W) to anchor boundaries, where it is a slope condition in
@@ -35,6 +42,14 @@ resets -- both face conjuncts live on one stream; no threading
 theorem needed. Two fences: neither the depth/gap ledger nor
 finite-depth mantissa residues close the frozen CARRY face. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction/]]: Dead route: the forced-window reduction of the DIV face to a
+windowed coset-minimum lower bound. Both pointwise deciders are
+refuted -- the local 3^q family by scale, the global whole-prefix
+family by anchor coincidence -- and every finitary family cut dies
+on convergent realizers. Reopening condition: a non-finitary,
+divergence-only family cut. The exact dictionary and the design
+rule survive as instruments.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/omega_core_reformulation/_index|omega_core_reformulation/]]: Open reformulation route: G2'-omega — no divergent orbit's 2-adic
 omega-limit set contains a pd point of checkpoint depth <= V —
