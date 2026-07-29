@@ -79,9 +79,51 @@ burst/overshoot structure, not raw magnitude.
 Exact-integer scan over 163,540 + 34,650 anchor hops (odd seeds to
 20,000 and 5,001 with skeletons to `N = 200`): the demanded valuation
 never exceeded `0.61·(1 + log2 m)(1 + g)(1 + log2 d)` — the cap's SHAPE
-with room. This checks an integer proxy only, NOT the transcribed
-constants `(C, κ)`: no evidence yet bears on Target B's constants or the
-burst gap. Sanity-harness expectations: the record-margin separation
+with room.
+
+The two-log constants now stand transcribed at report level (import row
+still owed; the transcription is carried second-hand until the source
+pass): Bugeaud–Laurent 1996 Corollaire 1, quoted verbatim in
+Pink–Ziegler arXiv:1604.04720 Theorem 2 (their eq. (8) is the published
+log isometry `ν_p(log_p ξ) = ν_p(ξ − 1)` that makes the cap literally a
+pole-repulsion radius), specializes at `p = 2` to prefactor
+`24·2/(log 2)^4 = 207.941` with `B = max{log b' + 0.0335, 10}`; the
+`B = 10` floor is active for ALL `d <= 21,300·ln m` (exact crossover
+`b' = e^{9.96651}`), where the cap is LINEAR in `log m` with NO log-d
+factor: `v_2(3^d·m + 1) <= 22,845·ln m = 15,835·log2 m` (`m ≠ ±3^k`;
+the degenerate corner is elementary and bounded by 2). So on that whole
+regime every deep `g ≡ 1` arrival certifies a bank floor
+`log2(m_n) >= (d_{n+1} + 1)/15,835` — the certify branch with all
+constants displayed. Brute calibration: max demand over `d < 3000`, odd
+`m < 1000` is 24 at `(1589, 773)` vs cap 151,923 — realized maxima sit
+four orders below the cap, which is why the cap feeds the certify
+branch, never a direct kill. Yu's n-log form (via Palojärvi–Seppälä
+arXiv:2107.00971 Thm A.2) is four orders worse at two logs and is the
+only tool past two constants.
+
+The burst regime gains a second, exponential floor (new import, one
+lemma): the Knight–Ellison bound `|2^j − 3^q| > 2.56^q/2` for `q > 12`
+(Rozier–Terracol arXiv:2502.00948 v5 Lemma B.1, derived from Ellison
+1971 Theorem 3; finite patch independently re-verified exactly for
+`q = 13..3000`, tightest margin 1.1658 at `q = 17`). As a per-block
+ledger floor `B + W/X >= F(D) = ln2·||D·log2 3||` with envelope
+`F(D) > max(ln2/(360·D^{13.3}), ln(1 + (2.56/3)^D/2))`: the Ellison leg
+dominates for `13 <= D <= 566` (computed crossover; 19+ orders above the
+polynomial floor at `D = 20`) — exactly this route's recorded burst
+regime — and forces exact-recycling block depth
+`D > ln(X/(4W))/0.1586` there, rising to `(X·ln2/(360·W))^{1/13.3}`
+beyond, fence-free and alive above the `κ = 57` horizon where the
+sqrt-recycling laws die. Carry positivity makes the floor one-sided
+(recycling blocks sit on the positive side; the twin lane on the
+negative) — sign-consuming, not sign-blind. The polynomial leg needs no
+import at all: the corpus's L328 (tier 1) IS Rhin 1987's proposition
+with the sharper packaging, so only the Ellison lemma is genuinely new.
+Honest limits: every such floor DECAYS in the block parameters — this
+machinery funds rigidity (nonzero per-block cost, resonance exclusion,
+recycling depth floors), never the GROWTH of `φ(Q)`, which must come
+from the demand structure (Target B's ratchet); and archimedean measures
+are blind to residues of dlogs mod the torus period — the dlog-residue
+rigidity stays the named missing mathematics. Sanity-harness expectations: the record-margin separation
 schedules must not fire (their `Q` stays bounded); the escape schedule
 pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills it.
 
@@ -94,7 +136,16 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
    Rhin. Verbatim carriers with constants located: Matveev's theorem as
    quoted in arXiv 1707.07229 §2 (archimedean) and Yu's lemma with
    constant table in de Weger, CWI Tract 65, Lemma 2.6 (2-adic,
-   `C_1(2,2) = 768523`, `C_1(2,3) = 476217`).
+   `C_1(2,2) = 768523`, `C_1(2,3) = 476217`); the two-log specialization
+   now transcribed above at report level via Pink–Ziegler's verbatim
+   quote — the row must still fetch the Bugeaud–Laurent original (or the
+   Bugeaud 2018 book restatement) per the quotation-at-minting law.
+1b. **The Ellison import (the burst leg's one new source):** Ellison 1971
+   Theorem 3 primary, covering Rozier–Terracol's Cases 1–2, with the
+   finite patch re-run (already independently verified to `q = 3000`);
+   evidence harness = the three-schedule check (silent on both
+   record-margin separation schedules, visibly charging the escape
+   schedule `d_n = n + 2`).
 2. The dictionary mint (the ruler route's business).
 3. The composition lemma (cap + telescope ⟹ trichotomy, Fragment A
    flagged, Target B) — claim-sized.

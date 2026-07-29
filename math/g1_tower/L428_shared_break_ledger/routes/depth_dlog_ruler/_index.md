@@ -1,14 +1,14 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes/depth_dlog_ruler
 desc: |
-  The depth–dlog ruler: at every anchor hop with arrival level
-  K = d'+g >= 3 the mantissa-carry phase must lie in <3> (an
-  index-2 gate readable mod 8) and the current depth is pinned in
-  one class mod 2^{K−2} — at deep arrivals EQUAL to the truncated
-  base-3 discrete log of the phase. H1-tending becomes
-  self-referential phase tracking along witness windows. Serves g1.
-  Posed sub-problem: mint the dictionary/ruler and derive the
-  phase-transport recursion.
+  The depth–dlog ruler: depth is pinned in one class mod 2^{K−2} by
+  the mantissa-carry phase, equal at deep arrivals to its truncated
+  base-3 dlog. The phase-transport recursion is now derived and
+  verified at scale: the demand stream is the valuation ruler
+  sampled along a one-variable dlog walk with poles at the two unit
+  rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
+  tracking class per scale. Serves g1. Posed: mint the dictionary,
+  then the scale-doubling digit-overlap lemma.
 tags: []
 sources: []
 status: open
@@ -76,6 +76,25 @@ zero exceptions. Mutation controls all fire: negated carry, dropped `+1`
 (the `m = 3^k` degeneracy), ruler shifted one class; the formal index-2
 gate rejects exactly half (3,456/6,912) of formal pairs.
 
+The transport recursion and its structure constants carry an independent
+re-implementation at scale: 500,181 odd seeds (below 1,000,001),
+11,521,388 hop occurrences, zero identity errors across the readout, all
+four sampling formulas, the multiplicative `Φ` recursion at three levels,
+the pole congruence (two-sided), the renormalization and sign law, the
+ladder identities (`v_2(dlog_3 t_k) = k − 1`, `k = 2..12`;
+`v_2(u_ν − Λ_3) = ν + 1`, `ν = 1..30`), and the one-class tracking census
+through `ν = 20` (`b*_20 = 2868503` among 2^21 odd classes); every
+mutation control fired at its predicted exact count (negated carry,
+dropped `+1`, shifted ruler, dropped sign each 2,250/2,250 deduplicated
+live hops; wrong-pole exactly the 556 hops with `ν >= 3`). Block law on
+rung-center distances: zero violations over 139,107 maximal
+constant-type blocks. One structure finding, scale-stratified honestly:
+a reproducible pd-conditioned anti-tracking effect exists at `ν = 1`
+ONLY (non-pd residual split 508:1,940 at the million-seed census, residue
+0 mod 8 carrying it; the `ν = 2, 3, 4` splits are null) — `b*_1` is
+exactly the class making the next hop live again, so this is a
+bookkeeping lemma candidate, never cross-scale rigidity evidence.
+
 ## Lens
 
 Completion pair: Z_2 depth at the address `−1` (`v_2(x+1)`, the run law)
@@ -86,36 +105,85 @@ the phase argument `1 − 2^g` (the Mersenne carry), at the tracked address
 [[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]'s ghost (any integer
 pair `(d, m)` generates a genuine orbit by hop autonomy, so synthetic
 comparators must be word-level with formal mantissas, where (R1)–(R3) are
-unsatisfiable as stated). Twin transport: the twin's carry shifts every
-phase; a kill built on phase arithmetic must locate its final pinch in the
-phase-shift recursion where the carry sign lives.
+unsatisfiable as stated). Creature honesty (sharper than a bare
+existence claim): the bounded-storage creature DOES carry the full walk
+(a complete exact anchor table on its 27-cycle — it is the inhabited
+pole of its own ladder rung, `5077565 = 2^{27} − 3^{17}`, base mantissa
+equal to its word functional exactly), so per-block walk solvability can
+never carry a rate law; the genuine map's discriminator is conductor
+absorption — the `+1` leaves every rung conductor unabsorbed beyond the
+two unit rungs, so every 2-adic approach to every pole costs exact
+archimedean bits (per-word cap
+`v_2(m·D_w − W_w) <= log2(m·D_w + W_w)`), refreshable only through the
+carry channel; at `c = D_w` the torus collapses and the approach is
+free. The whole identity layer is `3x + q`-covariant (the address
+recursion cancels q exactly) — a rate law reading only walk objects is
+pre-killed; the two non-covariant slots are carry positivity/pole
+vacancy (the plus lane's pole is vacant always; the twin's is hit) and
+the unabsorbed-conductor integrality above. Twin transport: the twin hop
+identity swaps the two poles exactly (its deep-demand target is
+`+(2^g−1)·3^{−d}`); a kill built on phase arithmetic must locate its
+final pinch at the pole-role swap or the `q = 1` ladder.
 
-## Posed sub-problem and first leg
+## The transport recursion (derived; the route's first leg landed)
 
-Mint (R1)–(R3) with the LTE-2 proof and the evidence harness, then derive
-and verify the **phase-transport recursion**: from THEOREM U,
-`θ_{n+1} ≡ θ_n − d_n − ind_3(carry unit) (mod 2^{j−2})` — the next phase
-is the current phase shifted by the current depth plus a carry correction
-whose `ind_3` is where the `+1` lives. The tracking demand then couples
-consecutive depths through the phase: a second-order recurrence ON THE
-DEPTH STREAM, conditional on the pd schedule. The missing theorem (the
-ruler-tracking exclusion): a per-window cost floor PLUS cross-window
-tracking incompatibility at positive rate — no published record-process
-statement has this dependence structure (regime-switching records,
-δ-records, and Markov-modulated extreme-value theory all condition the
-bar on something other than the holder's internal arithmetic). Honesty:
-log-size floors alone are archimedean-comfortable and do not compose to
-the kill; the incompatibility half is the new mathematics, and if genuine
-phase residuals show no structure beyond the recursion, its hardness is
-the coset-minimum wall's (L568) in new coordinates.
+With the full address `m = ε·3^θ` in `Z_2^× = {±1}×3^{Z_2}` and the walk
+coordinate `w = θ + d` (the address of `±3^d·m`), THEOREM U factors
+multiplicatively through `f = 1 + (2^g − 1)·ε·3^{−w}` with
+`v_2(f) = d' + g` exactly — the telescope factor carries the entire level
+drop. Writing `Φ = 2^{−(d'+g)}·f = m'·(3^d m)^{−1} ∈ Z_2^×`:
 
-Cheap next probes, specs ready: the phase-residual structure scan (pd
-anchors vs all anchors vs the geometric null, merged-orbit deduped) and
-the exact truncated-coset functional graph on
-`(d mod 2^{j−2}, m mod 2^j)`, `j = 8..20`, with its tilted spectral trend
-γ(j) — bounded away from 0 names the target constant; vanishing kills
-uniform-constant exponential φ shapes and re-denominates the expectation
-toward bank churn.
+```
+ε' = ε·ε(Φ),   θ' = w + dlog_3(ε(Φ)·Φ),   w' = θ' + d'
+```
+
+— the G1 analogue of the coset-minimum reduction's descent step
+`δ_k = dlog(3^K·e'^{−1})` with the prime roles swapped: this walk moves on
+the `⟨3⟩`-line mod `2^L` with steps from the unit parts of the `+1`'s
+telescope factors, and division by `2^{d'+g}` is pure level descent — one
+address bit consumed per T-step (`Σ(d'+g) = A`, the step index). On the
+live face (`ε = −1`, `w` even — the `g ≡ 1` deep-demand face; the mod-8
+gate recovered) everything collapses to one variable:
+`demand = 2 + v_2(w)`, `m' = −u(w)` with `u(w) = (3^w − 1)/2^{2+v_2(w)}`
+— **the demand stream is the valuation ruler sampled along a one-variable
+2-adic walk.** Equivalently, in mantissa coordinates the demand is
+`v_2(m − t(d,g))` with pole `t = −(2^g−1)·3^{−d}`: the rung-center family
+`m*(d,g) = (2^g−1)/(2^{d+g}−3^d)` has EXACTLY two integral members (all
+`d, g < 40`), the unit rungs `m*(1,1) = +1` (the trivial cycle) and
+`m*(2,1) = −1` (the twin fixed point) — the two poles are the two rungs
+where the S-unit ladder degenerates to a unit, and the `g ≡ 1` deep
+target is `−1` itself, the trivial cycle's sign-twin (three coincident
+identifications; the pole ladder `p_d = −1 − 2^d·3^{−d} → −1`).
+
+Structure constants, all exact: renormalized step
+`−m' = u_ν·(w/2^ν) mod 2^{ν+2}` at scale `ν = v_2(w)` with the
+half-Fermat ladder `u_ν = (3^{2^ν} − 1)/2^{ν+2} = Π_{k<ν}(3^{2^k}+1)/2 →
+Λ_3 = log_2adic(−3)/4` (`v_2(u_ν − Λ_3) = ν + 1` exactly; the ladder is
+realized as the first anchors of the Mersenne skeletons `2^{2^ν} − 1`);
+constant-scale blocks freeze the step to "AP mod 2^ν" ONLY (the step is
+mantissa-dependent above `ν + 2` bits — never import the S-unit family's
+full-precision AP wording); and per scale EXACTLY ONE steering class
+tracks (demand persists), closed form
+`b*_ν = (3^{ν+1}·u_ν)^{−1} mod 2^{ν+2}` — the zero-counting-slack finding
+as a theorem-shaped finite-table fact. Block law on rung-center
+distances: per-hop distance drop exactly `d + g`, block length
+`⌈v_0/(d+g)⌉ − 1` with the tail rule (`v_f > g` keeps the breaking hop).
+
+The missing theorem is now the **cross-block half alone**: the carry is
+the only channel that refreshes distance-to-pole bits after a break, and
+the needed statement — no positive orbit's address stream recites the
+`b*`-chain at pd times eventually always — must consume magnitude
+(financing) or the pd record; its 2-adic half is rigidity of the digit
+stream of `dlog_3(−Λ_3)` (one universal constant, where the S-unit family
+has many) against ladder-inverse words. First increment: the
+scale-doubling digit-overlap lemma — tracking at scale `2ν` forces the
+seed's address digits at scales `ν..2ν` to equal a ladder word twice
+(once as steering, once as the next block's position); quantify the
+overlap exactly. No published record-process statement has this
+dependence structure (perimeter re-verified against the fetched
+frontier), and log-size floors alone remain archimedean-comfortable —
+the incompatibility half is the new mathematics, hardness honestly the
+coset-minimum wall's in new coordinates.
 
 ## Standing debts
 
@@ -123,7 +191,11 @@ Novelty: (R1)–(R3) are elementary 2-adic group theory, surely
 known-to-experts in isolation; the mintable content is the assembly onto
 the anchor stream and the pd-record reading. Check against
 Rowland–Yassawi / Medina–Moll 2-adic valuation trees and the 2-adic
-conjugacy classics before any mint ships. The dlog reading at 2-power
+conjugacy classics before any mint ships — the polynomial-sequence half
+of that check is paid (the valuation-tree literature, arXiv 2012.10332
+fetched: periodic-vs-unbounded classification by 2-adic zeros, compatible
+with this frame, never treating exponential sequences or orbit streams);
+the conjugacy-classics half remains owed. The dlog reading at 2-power
 conductors is a THIRD conductor family beside L568's S-unit conductors
 and the `3^{2k_1}` stratum — the conductor-transport question recurs here
 and is not discharged by this route.
