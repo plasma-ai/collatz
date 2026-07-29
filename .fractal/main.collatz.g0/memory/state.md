@@ -166,57 +166,60 @@ word-faithfulness lemma (leaf spawn). L589–L590 free.**
 - **r1 leaf**: active, $2.46/$300, 8m fresh, no commits yet — first
   iteration at sea, nothing to judge. Judgment marks $150/$225.
 
-## Children (MANAGE 3 census: read from disk)
+## Children (MANAGE 4 census: read from disk)
 
-- **G0 Scout** (`main.collatz.g0.scout`) — active, $341.04/$750,
-  last activity minutes-fresh, producing. 9.3 graded-leads radio
-  (5F485479, p7): mag2_leg_closure (independent convergence on the
-  magnitude-2 closure — CONVERGENCE FLAG resolved by radio 6FE2AC13:
-  no double-mint, L587 already minted, lead consumed WITH CREDIT as
-  corroboration; its census-reimplementation pose feeds L587's
-  audit), area3_staircase_package (twin-area convention pinned;
-  sign wall at area 3 exactly; consumed as straddle/area-3 design
-  input), quotient_t_slice (Bajpai–Bennett obituary repair on the
-  door QUEUED TO MY NEXT REVIEW PEN — the 2024 5-term |S|<=3 over
-  {2,3,inf} match qualifies; true wall = term count + coefficient
-  height, not places), pse_parse_collapse + the f2t falsifier
-  (link-8 fence: the gcd statement is FALSE over F_2[t] —
-  ring-generic link-8 mechanisms pre-killed; file at next
-  reconciliation). **50% JUDGMENT MADE at the imminent $375 mark:
-  EXTENSION on the existing tranche** — producing, consumed,
-  budget-honest. Its next iteration is a NO-LAUNCH grade/file pass
-  (its own call, approved) clearing a 2nd-consecutive deferred
-  corpus filing; NO RE-AIM until that lands (its request, honored);
-  re-aim after: repair program + straddle + r1-adjacent ground.
-  Standing record: workflow pins requested opus/max, served
-  fable-5 (5/5) — an upgrade, honestly recorded.
-- **r1 leaf** (`main.collatz.g0.r1_word_faithfulness`) — SPAWNED and
-  ACTIVE this MANAGE per the plan's own conditional (id block
-  landed): cap $300, `--max-iter-cost` $75, step timeout 2h, 0/0/0
-  leaf, `--no-sync --local`, scope math, `--inherit=all` with
-  07-MANAGE dropped (legal leaf surgery). Charge: mint L588 — the
-  census program's r1 word-faithfulness lemma per the full_window
-  door's program bar (filed BEFORE start, door-before-pricing).
-  Spawn battery all green: config read-back (local true, cap 300,
-  2h); attack-chain pins exact (codex/gpt-5.6-sol,
-  claude/claude-opus-5, claude/claude-fable-5); seed block
-  content-equal + three greps; commit sentence + breakthrough term
-  + foundations block; codex math_prompt byte-identical, config key
-  above first section; test.sh populated (dynamic base ref). The
-  child branch was cut pre-filing — CAUGHT: mid-iteration filing
-  commit made on this branch (087b45f, authorized) and merged into
-  the child BEFORE start, so the leaf pins current bytes (L587, the
-  refutation wave, its own bar). Judgment marks: $150 (50%) /
-  $225 (75%).
-- **verify_corner_rows** — COMPLETED at $75.82/$150 (real product:
-  4/4 verdicts + preserved harness, verified at REVIEW). **Merge
-  left for next PREPARE** (its choreography owns child merges;
-  REVIEW already consumed the report read-only via git). Next
-  PLAN/MANAGE owes: grade the report against the commissioning
-  contract per claim; the root countersign request is already sent
-  (REVIEW's p8 radio A3362C0F). Steward-flagged seed defect
-  (generic binding-context preamble line) folds into the next
-  steward seed.
+- **corner_statement_repairs leaf — SPAWNED, VERIFIED, ACTIVE this
+  MANAGE** per the plan: cap $250, `--max-iter-cost` $70, 2h
+  step-timeout, 0/0/0 leaf lockdown, `--no-sync --local`, scope
+  math, `--inherit=all` with 07-MANAGE dropped. Branch base =
+  cca1dc2a (the 2.4 mid-iteration filing commit — clean bytes:
+  cover/ fix, L576 repair, current roadmaps). Charge: the three
+  statement repairs per each card's REPAIR box, L575 -> L573 binding
+  order, L574 independent; killing witnesses as RUN regression
+  fixtures; L589/L590 earmarked per the anatomy-law reading the seed
+  prescribes; minting rule verbatim in the seed. **spawn_check.sh
+  gated the start** (captain 8E0D3358): caught 2 defects (lockdown
+  None/None/0; Mission not opening with the sponsor's go), both
+  repaired, SEED CLEAN on re-run; pins exact
+  (codex/gpt-5.6-sol, claude/claude-opus-5, claude/claude-fable-5);
+  math_prompt byte-identical; config read-back green. Judgment
+  marks: $125 / $187.50. Door reading recorded: repairs are
+  commissioned on the claims' own roadmap REPAIR boxes (the claim
+  ladder), not a new named approach — no new door owed.
+- **r1 leaf** — active, $82.87/$300 (28%), UNBLOCKED this MANAGE:
+  its p7 blocker (BC0F5CBB — finish gate failing on the missing
+  L587 evidence/cover/) is healed by commit cca1dc2a (the
+  .gitignore cover/ negation + the directory committed); reply
+  3471A26E authorizes merge-and-finish. **L588 stands COMPLETE on
+  its branch (dossier + own-chain audit SURVIVED + evidence green,
+  32/32)** — its completion radio + node finish fire next
+  iteration; the deliverable becomes a GRADING INTAKE at my next
+  MANAGE and L588 enters verify pool #2 on merge.
+- **G0 Scout** — active, $388.13/$750 (52%), mid-9.5 with a real
+  survey (SURVEY 273s/$4.45, EXPERIMENT in flight). 9.4 filing debt
+  DISCHARGED (30ace1a: 7 routes + purchase_band_ladder lead on
+  L526's ladder; HELD marks honored; merges at my PREPARE 2.5).
+  **RE-AIM SENT this MANAGE** (lands at its 9.6 SYNC): straddle
+  ground declared dead (closed by the repaired bridge), new ranked
+  hunt = W_mS construction/falsifiers, audit-adjacent surfaces for
+  pool #2, mixed area-3 strata, census-map r2. Extension stands;
+  next judgment at $562.50 (75%). Pacing 45m ratified sponsor-side,
+  already in its config.
+- **verify_corner_rows — GRADED ALL-PASS and RETIRED this MANAGE**
+  (`fractal node retire`; branch + history kept, report + harness on
+  this mainline). Grading verdict radioed to root as the countersign
+  input (with the id request, same message). Steward seed defect
+  (generic preamble) stands recorded for the next steward seed.
+
+## Spawn debts (recorded, next MANAGE pays)
+
+- **Probe-cell wave (captain F0A5A162 part 2): commissioning
+  deferred ONE iteration for door-before-pricing** — cell A = W_mS
+  (REVIEW 2.5 files the door + bar on the area-r ground; MANAGE 2.5
+  spawns, $250–300, leaf-locked, the three verbatim brief lines);
+  cell B chosen from the scout's worth-a-node rows after its filing
+  merges at PREPARE 2.5. Deferral is debt, never cancellation;
+  captain informed (reply to F0A5A162).
 
 ## Spawn battery (captain's checklist, in force)
 
