@@ -114,3 +114,22 @@ open and informative in either direction — its failure would itself be the
 sharp stone "the demand can be financed forever on schedule-cheap prime
 mass." It is demand-rate ground; adoption and prosecution are the owning
 front's.
+
+**The saturation fence (sharpening; exact, with a written proof).** The
+law's bound is exactly attained on an unbounded family: for every `t ≥ 0`,
+the hop `(d, g, d') = (1, 2, 2)` with `m = 3(5 + 32t)`, `m' = 3(1 + 6t)`
+has `gcd(m, m') = 2^g − 1 = 3` — the full carry, at every height
+(Euclidean argument in `evidence/saturation_proof.md`, checked on all
+100,001 members through `t = 100000`; in the classified suffix, 18,650 of
+20,001 pairs are consecutive pd anchors with positive clearance `Q = 2`).
+And on financed windows generally there is no generic daylight between the
+carry and the recurring prime mass: over 5,272,477 exact windows
+(831,829 hops, 50,002 seeds; telescope, positivity, divisibility,
+size-bound, and first-attainer checks all green, three mutation controls
+fired), the bit-length margin `bits(C_r) − bits(p_max)` on the 25,073
+recurring-prime financed windows has minimum, median, and 75th percentile
+all 0 (maximum 11). Consequence for every consumer: unbounded height and
+pd financing alone cannot force actual-carry daylight — the spike-window
+budget lemma above must obtain its separation from the tower demand's
+large-spike/schedule-cheap condition, never from the divisibility law or
+ordinary financed-event statistics.

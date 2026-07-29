@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T20:30:01Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,14 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
+infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
+suffices for this shell even where effective rate-law programs
+rightly price such statements dead; the height-darkness opt-in
+(alpha) is the single gate now guarding the Baker, subspace, and
+zero-multiplicity corners, and its discharge would buy this shell
+more than a rate law.
 
 ***
 

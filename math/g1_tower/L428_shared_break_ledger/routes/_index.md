@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:45:30Z
-updated: 2026-07-29T15:45:30Z
+updated: 2026-07-29T20:31:29Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -25,6 +25,14 @@ the tower horn every financing spike must convert already-held
 mantissa height. The posed sub-problem is the constant
 instantiation; bounds nothing until it lands.
 
+[[g1_tower/L428_shared_break_ledger/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
+stream. At positive clearance, L577(C)'s RESET branch attains
+exactly at hops into pd anchors — the G2' reset chain and the G1
+induced pd skeleton are one renewal process, three meters are one
+account at three index sets, and the spacing law collapses the H2
+enemy's schedule freedom to one axis. Posed sub-problem: mint the
+biconditional, join, and spacing law with a fresh-context pass.
+
 ***
 
 One route stands on this claim: the collar-inertness consumption design,
@@ -35,3 +43,6 @@ every financing spike must convert already-held mantissa height. Its
 posed sub-problem is the constant instantiation; until that lands it
 bounds nothing, and the claim's named missing object — the demand rate
 law — is exactly what it would feed.
+
+The shelf holds routes serving both horns through the ledger's
+currencies, filed for the owning front to adopt, rank, or grade dead.

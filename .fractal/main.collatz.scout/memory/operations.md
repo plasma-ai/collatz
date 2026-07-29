@@ -65,3 +65,28 @@ the parent watches cadence × width, so a wider fan-out should trade against
 frequency, not stack on it. EXPERIMENT pin checks: recorded-row signature
 (duration/cost/exit) is the best-effort record when the dispatch log
 carries no model field — 6.3 precedent, disclosed each time.
+
+## 6.5 operational findings
+
+- **Pin**: first iteration under 6AEE2E31 with request and service agreeing —
+  every fan-out call pinned `model: 'fable', effort: 'max'`; all served rows
+  claude-fable-5 (journal wf_664f370b-3d5, meta.json x5). The pin check reads
+  served-model rows; this is now the working pattern.
+- **Held-turn fan-out**: the workflow skill's orphan warning respected by
+  holding the SURVEY turn open with timeout-bounded `tail -f` polls on the
+  run journal (`timeout 560 tail -n +6 -f journal.jsonl | grep -m1 .`) —
+  foreground `sleep` is blocked on this surface; blocking TaskOutput waits
+  are banned by the skill. ~3 polls covered a 34-minute fan-out. Subagent
+  burn bills live to the step's session budget: mid-flight budget drawdowns
+  are the agents running, not the polls.
+- **Session-budget shape**: REVIEW opened with a $40 session allowance after
+  a ~$100 iteration spend upstream; the grading + 8 corpus filings + gates
+  fit in ~$15. If REVIEW's allowance ever opens below ~$25 with a full weave
+  to grade, grade-first and defer filings to the ledger (they are legal
+  ledger-only until probed).
+- **EXPERIMENT contract worked**: the plan's shortlist rule (machine-checkable
+  + pass/fail + mutation control, cap 4 + standing E5) selected exactly the
+  probe-green tier of the weave; all five survived with three deepening
+  audits that materially changed grades (fixed-κ prose refuted, cofactor
+  saturation family, band-form adversarial audit). Adversarial deepening
+  audits are worth their line item — keep them in future EXPERIMENT briefs.

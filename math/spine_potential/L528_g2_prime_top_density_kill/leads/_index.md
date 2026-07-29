@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T18:43:37Z
+updated: 2026-07-29T20:30:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -41,6 +41,15 @@ and opening the rigidity toolbox on the bounded-depth horn. Both
 implications close propositionally; the priced upgrade is the
 mint plus a bounded-length realizer census, which awaits a
 finite-word pd cylinder convention.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
+orbits have irrational generating functions) beside published
+rationality dichotomies of Mahler/holonomic type; the missing jaw
+is a second, 3-structured functional constraint forced by
+BoundedDepth + Div. Cell (a) is the right first target (regular
+support, finite depth alphabet, Mersenne-offset affine weights);
+the 3-side structure is the named gap where every automaticity
+import died.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is

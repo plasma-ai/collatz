@@ -365,3 +365,260 @@ unanswered; decide file-with-consult-note vs hold). Dead rows: no opt-in
 condition met by the merged state; all stay dead. Ungraded debt: none.
 Fleet-width note for PLAN: g2p.scout is tranche-exhausted (no-fan-out), so
 g2p-adjacent ground is unscoutted again; g0 and g1 scouts at sea.
+
+## Iteration 6.5 grading notes (decisive evidence per row)
+
+Survey: 5/5 reports (workflow wf_664f370b-3d5, ~34 min, 828,975 subagent
+tokens; launched 18:59:03Z). PIN: every call requested fable/max (meta.json
+x5); ALL served rows claude-fable-5 — request and service agree per
+6AEE2E31. Weave `tmp/survey/LEADS.md` (29 entries + manifest; 6.4 residue
+archived shasum-verified at tmp/archive/survey_6.4/). EXPERIMENT: 5-probe
+docket (E5 standing + survey leads 1–4 per the plan's shortlist rule; the
+cap excluded the rest explicitly), all exact-integer, RERUN.log ends PASS,
+SHA256SUMS fixed; three deepening audits materially changed grades. tmp/
+paths are this-iteration provenance; decisive evidence inlined below and in
+the corpus filings.
+
+### Worth-a-node (4; all filed to corpus this iteration)
+
+- **rosetta_reset_is_pd (worth-a-node)**: probe — biconditional (Q_r>0:
+  RESET attains ⟺ next anchor pd) survived 42,352/42,352 positive-clearance
+  hops over 5,003 seeds; controls fired (carry-branch non-pd witness seed 27
+  anchors 26→30; zero-floor unguarded extension fails at seed 259; 3d'↦2d'
+  mutation fired); 2,040 branch ties valid attainments. Deepening: two-line
+  positional proof from L577(B); exact L305/L241 join via s = e − ⌈Q/5⌉,
+  3d' = 2h + D3(x_{s+1}) = 2g + Q, checkpoint slack 5⌈Q/5⌉ − Q ∈ {0..4},
+  33,096 join pairs green, gap-mutation controls fired; SCOPE: join needs
+  the current block to contain a pd time. Spacing identity folded as rider:
+  ρ'−ρ = δ + (3δ'−Q)/2 survived 36,672 pairs; bracket at minimal V≤3 green
+  36,643; Q>0 load-bearing (1,631/21,663 accidental at zero floor; seed-3
+  witness); 3↦2 and bracket-tighten mutations fired — schedule rigidity
+  only, one free axis left for the coupling. POSED SUB-PROBLEM (owner g1,
+  consumers g2p): mint biconditional + join + spacing as one claim with
+  fresh-context pass; discharges record_financing_map entry-6
+  last-argmax-is-pd and pd-reset-propagation as corollaries; converts the
+  two shells' reset vocabularies without translation loss. Lens: transfer
+  identity L577(B)/(C) verbatim; objects on v2(x+1) (run-law sign face);
+  bookkeeping — kill-use only through funding/mantissa injections
+  (twin-symmetric as bookkeeping, priced as such). FILED:
+  L428 routes/rosetta_reset_is_pd/ (evidence: probe + join probe + results).
+- **l581_band_form_U (worth-a-node)**: probe — exhaustive 16,384 length-14
+  words: 57,729 band endpoints, 184,125 J-indices, 15,945 crossings, zero
+  failures of subset/nu-bound/strict-S/factor-two-crossing; controls fired
+  (half-bit band jumpable, A: 3/2↦3/4; (10)^∞ has T_0 cofinite but only two
+  band times — distinct-values input cannot drop). proof_audit.md (4-step
+  derivation; only non-word import = L581's existing L326(iii)/L325(c)
+  bridge) + adversarial_audit.md (tail shift, ∀M quantifier, endpoints,
+  strictness, empty-count edge): NO GAP FOUND — candidate strict
+  strengthening: full limit along T_{W+1}\T_W, nu(N) ≥ |J∩[0,N)| → ∞,
+  S > nu/3, at the same single value consumption. POSED SUB-PROBLEM (owner
+  g2p): independent fresh-context refutation pass, then mint as the door's
+  sharper clause-(ii) row; carries annotation B2.2 (SC_HIRC as filed ⟺ the
+  face kill — clause (iii) is the face in new coordinates) and residual
+  B2.3 ((P1)⊥(P2) at integer realizability). Lens: completion pair at the
+  unjumpable one-halving band; +1 via S = carry sub-sum (L146 P3 in tail
+  coordinates); ghost consumes L326(iii)'s integer factorization; twin: CT
+  cell empty. FILED: L581 routes/band_form_escape/.
+- **sampled_hop_channel_dichotomy (worth-a-node, crude version dead —
+  refine)**: probe — display exact on 58,306 sampled hops/5,003 seeds
+  (charge, strict carry, three κ-channels); 5/3↦4/3 mutation fires at seed
+  7; no "neither" rows at κ=1/2. interpretation_audit REFUTED the survey
+  draft's fixed-κ=1/2 prose: premises yield only limsup d'/log2(x'+1) ≤
+  2κ/(3(1−κ)) and gcd(m,m')/m' < 2^{5V/3}·A^{(8/3)κ−1} — relative
+  shallowness does NOT follow, gcd vanishing only for κ < 3/8; exact local
+  countermodel family sits in the κ=1/2 mantissa branch with
+  d'/log2(x'+1) > 1/2. REPAIR (probed green, adaptive_probe on all 58,306
+  hops + 99 countermodel members): adaptive split at h(A)→∞, h = o(log A) —
+  g ≤ h: depth genuinely relative-o(1), mantissa carries A^{1−o(1)},
+  endpoint gcd subpower; g > h: superconstant (subpower) crash. refine:
+  file ONLY the adaptive-split or fixed-κ<3/8 formulation. POSED
+  SUB-PROBLEM (owner g2p): mint display + adaptive split (evidence green);
+  then the two arm first-steps (crash-vs-filler bookkeeping; backward-window
+  weld). Lens: per-hop exchange of R-price (2^{−g} crash) against Z_2
+  decommit; identities L379/L577(D)+(C) jointly; +1 = strict carry
+  positivity B = A + (2^g−1) > A; not statable on ghost; mantissa channel
+  unforceable on twin. FILED: load-bearing entry of
+  L528 routes/sampled_hop_dichotomy_direct/ (repaired prose).
+- **sampled_hop_dichotomy_direct, the draft third map (worth-a-node)**: the
+  direct {Div ∧ H2} spine (no CT/NT split): L315(t2) → L577+H2-bridge(t0)
+  → display mint (cheapest gap) → gap-channel arm (crash mass vs cone-legal
+  filler; L581 corollary as boundary exhibit) → mantissa-channel arm
+  (freshness/capacity at value scale; backward-word weld) → pigeonhole.
+  Filed with the audit repair and the honesty paragraph (if the front
+  grades the arms as SC_HIRC + capacity bar re-dressed, the residue is the
+  display + weld finding — informative either way). FILED:
+  L528 routes/sampled_hop_dichotomy_direct/.
+
+### Worth-a-note, probed (2)
+
+- **spacing_identity_export**: survived whole battery; schedule rigidity
+  only (every value consequence points divergence's way); folded into the
+  rosetta filing as its rider, not a separate directory.
+- **cofactor churn price (E5, the standing probe; consumer question on L428
+  leads/cofactor_divides_carry)**: survived-probe — telescoped window law
+  C_r green on 5,272,477 windows/831,829 hops/50,002 seeds, three controls
+  fired; NO GENERIC DAYLIGHT: bits(C_r) − bits(p_max) min/med/p75 = 0/0/0
+  (max 11) on 25,073 recurring-prime financed windows — the crude empirical
+  expectation is dead. Exact saturation obstruction (Euclidean proof, not
+  extrapolation): (d,g,d') = (1,2,2), m = 3(5+32t), m' = 3(1+6t) has
+  gcd(m,m') = 2^g − 1 = 3 for every t; 18,650/20,001 suffix pairs are
+  consecutive-pd with Q = 2 — unbounded height + pd financing alone cannot
+  force actual-carry daylight. refine: any separation consumes the H1
+  large-spike/schedule-cheap condition — the divisibility law and financed
+  statistics alone cannot carry it. SHARPENED IN PLACE:
+  L428 leads/cofactor_divides_carry/ (+ saturation evidence).
+
+### Worth-a-note, not-probed (EXPERIMENT cap; ledger-only until probed)
+
+Each names its probe; all carry the plan §2 lens frame; sources are the
+survey reports (provenance archived next reset; decisive content restated
+here).
+
+- **rozier_terracol_import** (05 §G): R–T (Discrete Math 2026,
+  arXiv:2502.00948, fetch-verified) — paradoxical windows = subcritical
+  windows carry-financed; Thm 4.2 bracket restarted at tail minima +
+  L326-cap upgrade ⟹ candidate Div-only exclusion law (tail-window slopes
+  ≤ o(1) nats subcritical); the funding-cap half of reset_chain's missing
+  object; residual (corpus-original): value-record ↔ depth-record coupling.
+  +1 = the carry E; ghost: A, E, h undefined; twin: bracket reverses.
+  Probe: re-derive bracket + tail-min pinch exactly; scan R–T's 593
+  exceptional windows for shallow-pd endpoints. NOT FILED to corpus yet
+  (agent-derived pinch unprobed); L577 literature-flag re-point radioed.
+- **prepaid_agreement_ledger** (03 L1): hop-window centers m*_w =
+  C_w/(2^A−3^D); ALL supercritical windows m* < 0 (C_w > 0 = the +1);
+  1-digit/clock-step spend law; prepayment ≤ log2 m + O(1); (2,1) flagship
+  = exact H2-at-V=1 enemy, center −1, uninhabitable (twin center +1
+  inhabited — sign-mortality). Probe: 30-line exact script mod 2^16 +
+  carry-sign/digit-drop mutations.
+- **refill_supply_census** (03 L3-probe): predicted laws (Σ refill digits
+  = O(log clock); tame growth = funding; 1/6 bit/block once-only); the
+  genuine-vs-CRT refill gap is the mechanism's measurable content. Probe
+  fully specified in the report (a day of script).
+- **kill_w_welded_bar** (03 L2): weakest sufficient form yet stated for
+  FaceDIV (summable per-block funding cap under Div+CT+H2-bridge inputs);
+  conversion exact (1/6 bit/block). Probe: banked_j profiles, no-false-fire
+  battery.
+- **refill_occupancy_drift_law** (03 L4/§4): the named missing object —
+  Foster–Lyapunov in (v2(m+1), funding) coordinates, five required
+  properties fencing all recorded kills; refill half = L428 demand_rate_law
+  door object on the g ≡ 1 face (EXPENSIVE; g1 ground).
+- **seam_refill_equals_depth_production** (03 §6): refill events and
+  depth-production events are one coincidence species at two loci (2-power
+  moduli), complementary to one_purchase_both_horns (3-power); one door
+  mint pays both shells. Filing deferred until the census probe runs.
+- **two_clock_correlation** (01 §5): SC_HIRC reduced (by ceiling absorption
+  + clock-coupling gap + F-C) to one liminf inequality H2-sample ↔ tame
+  returns; candidate shape via bank telescope. Probe: transport-depletion
+  test + bank bookkeeping across samples.
+- **one_injection_two_dresses** (02 §2/L4): H1 upper law and H2 excursion
+  law = two quantifier dresses of ONE injection, minted once at L428's
+  demand_rate_law door; window-bank determinism identity (bank column
+  determined by endpoints + word; tameness IS a bank floor) makes
+  injection #2 auto-supplied on FaceDIV, unavailable on FaceCARRY. Probe:
+  30-line Fraction check of both identities.
+- **h2_flat_spike_split** (02 L3): exhaustive H2 = flat (recurring
+  C-bounded shallow patches; churn/recurrence terrain; scale arithmetic
+  provably inert) ∪ spike (co-bounded-in-scale coset arithmetic, same
+  family as H1 one notch stronger); two terrains, not five. Probe: ~60-line
+  classifier on the battery.
+- **bounded_seed_cofactor_budget** (02 L5): cofactor window law at
+  bounded-seed resets — bank recurrence financed only by fresh-or-small
+  prime mass at schedule price; NOTE: the E5 saturation family now fences
+  the crude reading (daylight needs the H1 condition); refine carried.
+  Probe: port window check to pd-delimited bounded-seed windows.
+- **cross_face_composition** (02 L6): transience conclusions land on
+  L428's H1-condition — h-parameterized serial composition; keep the
+  h-ledger on L428; guards double-spending one injection. Structural.
+- **injection_refraction** (01 L3): ceiling's four injections refract —
+  #1 H1-side, #2 splits by face (FaceDIV qualitative half held via
+  L393(b); rate open), #3/#4 CARRY lanes on L428; wanted lemma: L579(iv)/(v)
+  tails → cofinal samples (an injection-3/4 consumer). Probe: carry-match
+  probe of cross_break_rate_mint + L579(iii) on H2 sub-windows.
+- **g8_reprice** (01 L5): windowed_minimum_bound door re-price three ways
+  (Archimedean desert floor from toll (f); global-only fence from (11/432)
+  + occupancy population; non-affine fence from response identity). Door =
+  not my pen: RADIOED to parent for the owner.
+- **gap_cost_dlog_law** (04 L4): ord(3 mod 2^k) = 2^{k−2} ⟹ g ≥ 3 forces
+  m ≡ 1,3 (8); gap g pins d in one class mod 2^{g−2}; tame-anchor deep
+  gaps = small-representative events at 2-power conductors (L568's mirror);
+  p-adic LFL import (Bugeaud–Laurent / Palojärvi–Seppälä, in library) caps
+  zero-runs polylog — hypothesis-fit check owed. Probe: 3-part census.
+- **subshift_X_T** (04 L3): itinerary subshift with profinite
+  characterization; DIV-face kill = empty integer fiber of the Div∧CT∧H2
+  cell; equivalent-direction reformulation, bridge cheap; boundary object
+  named (realizers in Z_2 \ Z_{>0}). Probe: forced-digit extraction for
+  the capped stream + mechanical word (would exhibit L581's corollary as a
+  2-adic witness).
+- **renewal_reformulation** (04 L2): band landings as regeneration cycles;
+  face kill = H2 extinguishes a renewal process Div∧CT sustains;
+  equivalent given (U); measure fence carried (organizer/calibrator, never
+  engine). Probe: joint point-process statistics (band vs cone anchors).
+- **perpetuity_kesten_null** (04 L2b): deterministic perpetuity Γ' = AΓ+b;
+  critical-Kesten null calibration bar for any (iii) candidate;
+  weaker-but-informative; no bridge claimable (measure fence). Probe:
+  simulate + fit + file the bar.
+- **tame_skeleton_geography** (04 D6): on Div∧CT the tame skeleton is
+  value-poly-capped, automatically 2-adically shallow, mantissa-poly-small;
+  pd∧tame anchors clearance-log-capped (index-set arithmetic only;
+  record-margin warning respected). Probe: direct check on long prefixes.
+- **christoffel_cell_extremals** (05 L5): licensed via the
+  ostrowski_sturmian_dead OPT-IN (log2 3 direction read at the tameness
+  band, NOT the pd boundary — gravestone + opt-in cited); max S(N) over
+  Cell(V,W,N) by corridor-preserving swaps; either outcome pays (enemy
+  family in closed form / word-level face closure); decides L581's
+  width-optimality question empirically. Probe: exhaustive N ≤ 24.
+- **tao_decay_instrument** (05 L6): Tao's proof-internal 3-adic Fourier
+  decay re-aimed at the two_completion_pin's conductors; import dies or
+  lives on the average-case→worst-case gap. Probe (decisive): worst-case
+  Fourier coefficient over ALL bounded-length words mod 3^n, n ≤ 8.
+- **baker_three_term_at_hop** (05 L4): Matveev at the hop under bounded
+  bank — d ≤ d*(M) or g ≥ d·log2 3 − κ(M)log d effectively; sharpens
+  L579's conditional face; honestly sign-blind at this clause (consumes
+  |carry| only — promotion needs a sign-consuming step); does not collide
+  with height-darkness (consumes the bounded-bank hypothesis). Probe:
+  census at synthetic banks + nondegeneracy lemma.
+- **automated_termination_at_face** (05 L3): Yolcu–Aaronson–Heule rewriting
+  aimed at the face with an H2(V)∧CT(W) monitor; representation-level
+  state = realizability built in; twin flip is a built-in consumption
+  test. Probe: toolchain on CT(W)-only monitor at W = 1.
+- **fat_or_empty** (05 L2): Applegate–Lagarias II (x^0.81 root-uniform) +
+  mod-3 tail lemma + backward closure ⟹ divergent set empty or
+  x^0.81-fat; named genuine-input theorem (ghost ray is THIN, O(log N) by
+  L34(d)); contrapositive kill-shape: o(x^0.81) counting suffices for
+  L529. Threshold must be read at source before filing. Probe: one-page
+  derivation + source read.
+- **model_H2_genericity** (05 §H): iid-like depth models have bounded-depth
+  pd anchors recurring a.s. — the model-typical enemy is H2, not H1;
+  ghost-grade as proof material; calibration only (fleet weighting +
+  occupancy constants).
+
+### Dead at plan time (CUT-AT-PLAN; graded rows, plan §4 reasons)
+
+- **pure_word_density_counting**: no sign-site answer; ghost-admitting
+  (L34); pre-killed per lens Axiom 2.
+- **reset_toll_evidence_rederivation**: audit SURVIVED upstream;
+  re-derivation ships nothing (novelty separate from rigor).
+- **twin_cycle_facing_angles**: off-face (L528 divergence-only; g0 ground).
+- **l529_rewidening**: five 6.4 leads unconsumed; deepening beats
+  re-widening (PREPARE aim note 4).
+
+### Filing-debt cleared (the four 6.5 PREPARE flags)
+
+- l529_eff_family FILED → L529 leads/l529_eff_family/ (reformulation row,
+  stronger direction, Π01 matrix; L34(d) ghost-family fence inline).
+- denominator_fibration FILED → L529 leads/denominator_fibration/ WITH
+  consult-note (g2p radio 4AD5B77A unanswered; g2p.scout tranche-exhausted
+  — holding gained nothing).
+- mahler_holonomic_pincer FILED → L528 leads/mahler_holonomic_pincer/
+  (missing-jaw statement work; cell (a) first target).
+- ineffectivity_quantifier_note FILED → L527
+  leads/ineffectivity_quantifier_note/ (quantifier bookkeeping; (α) opt-in
+  guard noted).
+
+### Radioed upward (not my pen)
+
+g8 door re-price; div_face_direct_kill entry-3 annotations (B2.2/B4 Psi^sc
+instantiation); L577 literature-flag re-point to Rozier–Terracol (withdrawn
+2605.13886); L393(b) tier-1 pass now triple-consumed (queue priority);
+pooled L577/L578/L579/L428 verify pass gains four-implementation collateral;
+face_freeze bank-symbol collision note (P vs Q_k).

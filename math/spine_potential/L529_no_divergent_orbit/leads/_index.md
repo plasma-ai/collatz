@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-29T18:01:13Z
+updated: 2026-07-29T20:30:01Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -27,6 +27,14 @@ stopping levels), so the forbidden object is always present and
 the channel carries no divergence information; the only mean-form
 equivalent is basin-anchored and oracle-circular.
 
+[[spine_potential/L529_no_divergent_orbit/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q
+preserves denominators, and the denominator-q fiber is exactly the
+3n+q family — the covariance family is one map's fibration. L529-Q
+(no rational divergence) is the covariance-saturated target; the
+bounded-storage coasting creature is realized as a genuine cycle in
+fiber q = 5077565, forcing cell-(a) legs to consume the
+conductor/height datum. Carries an open cross-front consult.
+
 [[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Dead lead: the measure frame for divergence. The skew product
 over the shortcut map preserves Haar x e^{-t}dt exactly
 (kappa = 1) and is totally dissipative, but it is a
@@ -36,6 +44,14 @@ sharper form, its type-III_1 reading belongs to the separate
 inverse-branch relation, and its rate probe is closed blind.
 Reopens only for an instrument that does not factor through the
 measure algebra.
+
+[[spine_potential/L529_no_divergent_orbit/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
+L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
+decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
+L529 yields a provably-total excursion bound. Axiom-level proofs of
+any L529-eff(f) are impossible by the ghost family; any bound's
+proof must consume carry data. The converse bridge is
+conjecture-shaped; a shelf lead, never a funding target.
 
 [[spine_potential/L529_no_divergent_orbit/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff V = max(id, V o T) has a pointwise-finite solution (minimal
