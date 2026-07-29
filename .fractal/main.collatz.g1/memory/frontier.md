@@ -190,7 +190,21 @@ burns wall-clock fast (sponsor ruling) — factor into 50%/75% judgments.
   seeding and read local:true + the armed cap back from config.json between
   init and start. Applied to the scout spawn (iteration 1): all green.
 
-## Subtree state (MANAGE 3.3 decisions of record)
+## Subtree state (MANAGE 3.3 decisions of record; PREPARE 3.4 merges landed)
+
+PREPARE 3.4 executed the deferred merges — steward at merge commit
+b63939e3, sparse at 8e6ecb02, scout bookkeeping+routes at 8c27d172; one
+add/add conflict (L427 routes/_index.md desc) resolved by rule, link rows
+regenerated, all gates green. Now due at MANAGE/REVIEW 3.4: steward
+retire-on-delivery + keeper-harness adoption; sparse retire + adoption
+pass (LaTeX→plaintext, frozen-PDF shelf at mint); scout exhaustion radio
+AE125688 raced the $850 re-arm (its 11.3 tranche check read the stale
+$450 cap) — SYNC answers it pointing at the armed registry cap; its 12.1
+opens on the B66DEA42 steer. Trajectories: steward delivered in full
+(graded 3.3); sparse delivered whole (graded 3.3, committed diff matches
+its claims — import row card-ready, threshold law candidate-proof,
+honestly fenced); scout on-track (fixed_target_escape serves map gap g1;
+coset_minimum_duality + depth_dlog_ruler expansion on L428; no drift).
 
 - **Verify steward `verify_clearance_chain`: COMPLETED, $87.73/$150.**
   Report GRADED per the commissioning contract: ACCEPTED / delivered in
