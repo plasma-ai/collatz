@@ -207,3 +207,87 @@ with bricks, 4 not-surveyed (transcripts mineable), 2 dead-at-plan +
 1 deferred-at-plan. New named bricks now on route pages: response-identity
 kill, infinite-excursion loophole, clock-coupling gap, one-center-thinness,
 2^{−V} wall, limit-joining blindness.
+
+### Salvage grades and probe folds (grade-only pass: mined transcripts + the two pre-registered probes; additive to the rows above)
+
+Provenance: the four killed transcripts were mined from disk (digests +
+manifest under tmp/survey/mined/ while scratch survives). Thinking blocks
+are REDACTED in stored transcripts — narrative reasoning unrecoverable;
+grades below read the surviving computational record only. Probe evidence:
+tmp/experiment/SUMMARY.md and verdicts.md (this-iteration provenance);
+the decisive artifacts are FILED in-repo under the two routes' evidence/
+(durable citations below).
+
+- **reset_chain_transience** [mark, additive] — probe SURVIVED: fresh
+  independent exact script (pd/fd classification from scratch, certified
+  D3 horizon, gap-consecutiveness checked directly) verified the reset law
+  on 7,006 consecutive-pd gaps, 32 seeds, values past bit-length 118, zero
+  failures. The coordinate identity only — the liminf coupling (the
+  route's open content) is untouched by any finite run. Evidence FILED:
+  routes/reset_chain_transience/evidence/ (main.py, committed profile
+  2,657 gaps, exits 0). Seam cross-cite to pd_word_class_dictionary filed
+  both ways (PREPARE's named filing debt — CLEARED).
+- **occupancy_capacity_squeeze** [mark, additive] — probe
+  FALSIFIED-AS-PROBED, crude local version only: the local null model
+  (pooled first-returns, j ≤ 23, 4.7M edges, exact) is capacity-shaped;
+  named brick: the return word (1,1,3) on e ≡ 55 (mod 64), conductor 5,
+  carry +19, supplies (11/432)·2^{j−1}+O(1) injective targets — positive
+  density from ONE word. The idea did NOT die: refine: the shave must be
+  GLOBAL (one-orbit correlations, H2/CT tail data, or growing-conductor
+  family structure); the local pose is fenced on the route page. Evidence
+  FILED: routes/occupancy_capacity_squeeze/evidence/ (main.py, exact
+  count-formula check through j = 80, exits 0). Route page sharpened with
+  the brick + the two salvage instruments below.
+- **backward_word_entry_injectivity** (salvaged from angle 05's record) —
+  grade: WORTH A NOTE (instrument, mintable; folded into the occupancy
+  route page — compose, never duplicate). Distinct entries into B_j with
+  full backward m(j)-windows (3^{m(j)} > 2^{j+1}) carry distinct window
+  words (three-line argument from L557's start-free congruence + scale),
+  so R_j ≤ p_x(m(j)) + m(j); with the forcing chain, Div∧CT forces
+  backward-window complexity at full 3-adic capacity i.o. — the capacity
+  shave restates as a complexity ceiling, in the same word coordinates
+  where pd_word_class_dictionary places H2. Salvage check: injectivity +
+  start-free pinning exact on 4 seeds / 107 entries (angle5_checks.py
+  CK1/CK2, copy in tmp/survey/mined/). lens: R×Z_2(+Z_3 via L557 carries);
+  sign-site: the window carry c_w (the +1's accumulated ledger), same
+  site as the sub-lead; creature consistent (eventually periodic word,
+  bounded p_x). upgrade: mint as a lemma page with evidence leg (re-run
+  owed at minting); the entries-only scope note (R_j counts entries, and
+  divergent orbits have distinct values) is already exact.
+- **coset_low_position_dictionary** (salvaged from angle 05's record) —
+  grade: WORTH A NOTE (instrument; composition check owed). For the model
+  walk M_n(k) = rep_{3^n}(2^{−1} 8^{−k}): low values s ≤ X are exactly the
+  units s ≡ 4,5 (mod 9), each realized at exactly ONE k per period, pinned
+  by 2^{3k+1} s ≡ 1 (mod 3^n) (2 primitive root mod 3^n; exact at
+  n = 5,6,7, X = 200; angle5_checks.py CK4). Makes base-rung low-offset
+  avoidance an explicit dlog-indexed congruence-avoidance question.
+  Recorded on the occupancy route's sub-lead with its named obligation:
+  identify the model walk with descend_to_base_sampling's twist-dlog walk
+  before consuming. lens: Z_3 coset side; sign enters at the walk's
+  defining carry (the 2^{−1} twist is the +1 map's).
+- **angle_01_commitment_profile** [mined-remainder mark — never a grade]:
+  transcript mined; computational record is orientation only (reads of
+  mantissa_center_dictionary evidence, ledger rows L241/L321/L568; zero
+  files written, zero scripts run); reasoning redacted. NOTHING
+  RECOVERABLE. Returns to the survey queue unchanged — still the unique
+  unsurveyed Ψ ground, top of the next armed fan-out.
+- **angle_03_tail_events_symbolic** [mined-remainder mark]: record is
+  orientation only (L146 sign-datum row, L34 ghost row, frontier reads;
+  zero files written). NOTHING RECOVERABLE. Returns to queue as already
+  narrowed by the tail_event_family gravestone fence (singular/integrality
+  instruments + max-plus Martin boundary only).
+- **angle_04_diophantine_functionals** [mined-remainder mark]: record is
+  orientation only (L548 NPT/BTF and L557 closed-form rows; zero files
+  written). NOTHING RECOVERABLE. Returns to queue as narrowed by the
+  foreign_graveyard fence (survey only what the 11 graves do not name).
+- **angle_05_nonfinitary_family_cut** [mined-remainder mark]: the two
+  instruments above are the salvage; its CK3 (schedule-separation harness)
+  FAILED on its own construction (Terras realizers measured outside the
+  schedule window — harness bug, not a mathematical verdict). The angle's
+  core question — the non-finitary family cut itself — was never reached:
+  returns to the survey queue beside angle 01.
+
+Ledger state: TERMINAL-CLEAN — every row above is graded or carries its
+explicit mined-remainder mark; no fan-out output is silently ungraded.
+Still pending outside this node's pen: door_hardness_floor price tag
+(L568 door page unchanged; parent/captain's pen — radioed, not filed).

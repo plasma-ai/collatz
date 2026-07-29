@@ -2,22 +2,28 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze
 desc: |
   Open route (lead): the DIV-face kill as a block-occupancy capacity
-  question. A composition of filed rows forces a divergent cofinally
-  tame orbit to fill a polynomial fraction of dyadic blocks infinitely
-  often; the trivial capacity bound is one j-power away; the missing
-  object is a capacity shave for H2-and-CT orbits, with the cheap
-  shave routes dead by named bricks and a live sub-lead in coset
-  coordinates.
+  question. Filed rows force a divergent cofinally tame orbit to
+  nearly fill dyadic blocks infinitely often; the missing object is a
+  capacity shave for H2-and-CT orbits. Cheap shave routes dead by
+  named bricks; the local coset sub-lead killed by an exact
+  positive-density family at conductor 5; the surviving bar is global
+  — equivalently a backward-word complexity ceiling.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-29T15:40:00Z
+updated: 2026-07-29T16:48:23Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/evidence/_index|evidence/]]: Machine evidence for the local-null obstruction on the return-affine
+sub-lead: an exact check that the single Syracuse return word (1,1,3)
+at conductor 5 supplies a positive-density injective family of
+first-return targets in every dyadic block, so no local j^-2 shave
+exists.
 
 ***
 
@@ -71,6 +77,36 @@ standings. Population consequence for the
 terrain: any repulsion statement must be shaped to survive an enemy
 realizing ~2^j/j² distinct residues per block.
 
+**The backward-word ceiling (exact instrument; the squeeze in complexity
+coordinates).** Let m(j) be minimal with 3^{m(j)} > 2^{j+1} (so
+m(j) = ceil((j+1)·log_3 2) and 3^{m(j)} ≤ 6·2^j). Two block entries
+carrying the same backward window of m(j) Syracuse exponents are EQUAL:
+by the start-free congruence on
+[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]'s frame the entry
+value is ≡ c_w 2^{−A_w} (mod 3^{m(j)}) — determined by the window word
+alone — and two values in B_j differ by less than 2^j < 3^{m(j)}.
+Divergent orbits have pairwise-distinct values, so
+
+    R_j ≤ p_x(m(j)) + m(j),
+
+p_x(m) the number of distinct length-m backward exponent windows along
+the orbit (the +m(j) covers entries without a full window; exact
+machine check in salvage: injectivity and start-free pinning verified on
+four convergent seeds, 107 full-window entries, zero failures — re-run
+owed at minting). Composed with the forcing chain, Div ∧ CT forces
+p_x(m) ≥ 3^m/poly(m) infinitely often along m = m(j): the enemy's
+exponent word must realize backward-window carries at essentially FULL
+3-adic capacity, infinitely often. The bar restates as a complexity
+ceiling — H2 ∧ CT capping p_x(m) polynomially below 3^m eventually — the
+same open object in word coordinates, which is exactly where the seam
+dictionary
+([[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary]])
+places H2. Inherited fences: the 2^{−V} wall brick below bars any
+per-step budget-counting proof of the ceiling (H2's anchors are cofinal
+only), and the creature is consistent (its word is eventually periodic,
+p_x bounded) — the ceiling must run through anchor structure, not window
+membership.
+
 **The bar (the route's missing object).** H2 ∧ CT ⟹ R_j ≤ 2^j/j^{2+ε}
 eventually — equivalently Psi < ∞, which through the chain above closes
 {Div ∧ CT ∧ H2} = ∅. Stated honestly: Psi is monotone, so clause (iii)
@@ -106,7 +142,28 @@ values reachable under the enemy's word-mass constraints — is
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]-reduction
 terrain in the coset-window coordinates carried by
 [[g2_divergence/L561_coset_segment_dichotomy/_index|L561]]'s (a) leg.
-No obstruction certificate hits this sub-lead yet; it is unpriced.
+*Local-null obstruction (recorded brick; machine evidence under
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/evidence/_index|evidence/]]).*
+The LOCAL reading of this sub-lead is dead: the single return word
+(1,1,3), on the class e ≡ 55 (mod 64), returns injectively into every
+block at the nontrivial conductor |2^5 − 3^3| = 5 with positive carry 19
+and supplies (11/432)·2^{j−1} + O(1) distinct first-return targets —
+capacity order from one fixed word, so local first-return compatibility
+(even discarding all conductor-1 edges) forces no j^{−2} shave. A pooled
+exact census over j ≤ 23 (4.7 million return edges, zero identity
+failures) agrees: the nontrivial-conductor reachable fraction stays at
+capacity order. The surviving shape is GLOBAL by necessity: the repulsion
+must consume correlations along one orbit, the H2/CT tail constraints, or
+growing-conductor family structure. An exact instrument for the
+base-rung avoidance pose exists in salvage: for the model coset walk
+M_n(k) = rep_{3^n}(2^{−1} 8^{−k}), the low values s ≤ X are exactly the
+units s ≡ 4, 5 (mod 9), each realized at exactly ONE k per period, pinned
+by 2^{3k+1} s ≡ 1 (mod 3^n) (2 is a primitive root mod 3^n; verified
+exactly at n = 5, 6, 7) — per-block avoidance of low offsets is an
+explicit dlog-indexed congruence-avoidance question; the identification
+of this model walk with the descend-to-base twist-dlog walk on
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s ladder is
+the composition to check before consuming it.
 
 **Sign story.** The sign is consumed at the chain's first link (ledger
 positivity P_p > 1, exactly c = +1); on the twin the whole forcing is
@@ -141,11 +198,12 @@ staked — check at adoption before pricing.
 **First increments.** (1) Grade the chain as one composed statement
 (composition-over-search; a page). (2) The named verification task:
 a tier-1 pass on L393's (b)-(c) legs — the chain's only tier-0
-load-bearing link and its sign-site. (3) Pre-registered null-model probe:
-measure reachable-set growth of the return-affine semigroup within a block
-(distinct entries vs. return-word mass spent) on long convergent orbits
-and designed budget-legal schedules at toy conductors — kill-first data on
-whether j^{−2} thinning is plausibly forced, before any repulsion theorem
-is priced. (4) If (3) survives, pose the bar at the L568 reduction's
-windowed-minimum terrain in coset coordinates (the defining condition is
-whole-tail, so the non-finitary design rule is satisfied by construction).
+load-bearing link and its sign-site. (3) The pre-registered null-model probe is
+EXECUTED, kill-first data delivered: the local model is capacity-shaped,
+not shave-shaped (the local-null obstruction above, with its evidence
+leg); local repulsion is unavailable. (4) Pose the bar at the L568
+reduction's windowed-minimum terrain in its GLOBAL form only — the local
+pose is fenced — with the backward-word ceiling as equivalent complexity
+coordinates; test any candidate cap first against the 2^{−V} wall brick
+and the (11/432) family (the defining condition is whole-tail, so the
+non-finitary design rule is satisfied by construction).

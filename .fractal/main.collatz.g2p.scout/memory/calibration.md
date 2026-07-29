@@ -23,18 +23,35 @@ updated: 2026-07-29T15:16:23Z
 - Polling the journal with timeout-bounded tail costs ~$0.2–0.5/poll;
   the big spend jumps are the agents' completed rounds landing.
 
-## Standing salvage state (adopt grade-first at next PLAN)
+## Salvage state: CONSUMED
 
-- Ungraded backlog: `tmp/survey/LEADS.md` (weave of run wf_1e6cc27a-95f)
-  + two full reports on disk: `tmp/survey/02_entropy_value_complexity.md`,
-  `tmp/survey/06_foreign_kill_shapes.md`. Both strongest-lead lines are
-  reformulation-shaped (reset-chain transience; occupancy capacity
-  shave) — grade them first.
-- Four killed agents (angles 01, 03, 04, 05) left full deep transcripts
-  (~540–600KB each) at the transcript dir recorded in LEADS.md — MINE
-  them with cheap readers next iteration instead of re-running angles.
-- EXPERIMENT stood down this iteration (budget); no probes run, no
-  verdicts exist.
+- The killed-transcript backlog is fully mined and graded; the ledger is
+  terminal-clean (see leads.md). Digests remain under `tmp/survey/mined/`
+  until the next launch-path reset; the extractor
+  `tmp/survey/mine_transcripts.py` is reusable for any future salvage.
+- The grade-only iteration shape (no fan-out: verify + mine at SURVEY,
+  two capped probes at EXPERIMENT, heavy REVIEW) recorded at ~$37 all-in:
+  PREPARE 5.63 + SYNC 0.63 + PLAN 2.98 + SURVEY 4.91 + EXPERIMENT 6.04 +
+  REVIEW 11.88 + COMMIT ~4.5. Use these line items to price any future
+  no-launch iteration.
+- EXPERIMENT seat verification basis on this box: the codex runtime log
+  (codex.err) timestamps the seat inside the step window; the model rides
+  the step frontmatter pin (gpt-5.6-sol) the loop dispatches — codex
+  seats expose no per-message model rows (only workflow subagent
+  transcripts do; cf. the pin finding below).
+
+## Transcript-salvage yield (verified at extraction)
+
+- Killed-agent jsonl transcripts REDACT thinking blocks in storage (empty
+  text + signature only): the agent's narrative reasoning is
+  unrecoverable. What mining recovers is the computational record —
+  Bash commands, Write/Edit file contents, tool_result outputs — plus
+  sparse assistant prose (deep readers emit almost no text before the
+  final report-write). Yield observed: ~50–70KB of substantive digest per
+  ~540–820KB transcript; extraction is scripted, in-context, minutes,
+  ~$0 agent spend (`tmp/survey/mine_transcripts.py` is the reusable
+  extractor). Price future salvage decisions on the computational
+  record only — never on the hope of recovering reasoning.
 
 ## Pin finding (verified; explains the burn)
 
@@ -48,16 +65,23 @@ updated: 2026-07-29T15:16:23Z
   higher tier), but pin evidence per the workflow skill cannot currently
   be satisfied as written.
 
-## Tranche state (recorded at iteration close)
+## Tranche state: EXHAUSTED FOR FAN-OUT (the next PLAN's budget recheck reads this)
 
-- Iteration spend ran to the ~$100/iter cap (fan-out overshoot; REVIEW
-  squeezed to ~$4 — grading completed at COMMIT instead). Tranche after
-  this iteration: ~$95-99 remaining, reserve ~$20. At RECORDED burn a
-  full-width fan-out iteration (~$110+) does NOT fit under the $100/iter
-  cap with grading tail. Next iteration MUST be the no-launch shape:
-  grade-first adoption is done; the priced work is (a) mine the four
-  killed-agent transcripts with cheap readers, (b) run the two
-  pre-registered probes (reset-law re-verify script; occupancy null-model
-  probe), (c) file mintable notes. That shape fits in ~$30-50. A new
-  fan-out needs the parent to raise the iter cap or accept width 4-5 at
-  fable pricing.
+- Standing tranche arithmetic (recorded figures): remaining ≈ $57 gross
+  after the grade-only iteration lands, reserve ≈ $20 inside it ⇒ ≈ $37
+  net for build. A fully priced fan-out iteration does NOT fit: recorded
+  full-width figure $105.93; even the defect-mitigated width-5 estimate
+  (~$46 fan-out + ~$18 tail ≈ $64) exceeds net headroom. The grade-only
+  shape (~$37) would fit once, but the ledger is terminal-clean — there
+  is NOTHING left to grade.
+- BINDING for the next PLAN: hold every fan-out, plan no new build work,
+  idle at minimal cost (SYNC the inbox, keep the outbox liveness line),
+  and wait on the parent's MANAGE event — re-arm with a fresh tranche,
+  authorize a narrower shape explicitly, or retire the scout. Radioed to
+  the parent at priority 9 at the iteration close.
+- If re-armed: the survey queue stands in plan
+  2026-07-29T16:13:08.908Z-10.2-grade_only_transcript_salvage.md (Ψ
+  angles 01 + 05 top, narrowed survey 2, untouched surveys 3/4, plus the
+  NEW backward-word complexity-ceiling target now on the occupancy route
+  page); price fan-outs at fable rates (~$13–15/agent) unless the
+  workflow pin defect is fixed upstream.

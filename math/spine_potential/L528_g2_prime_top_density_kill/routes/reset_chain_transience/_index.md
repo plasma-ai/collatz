@@ -11,12 +11,17 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-29T15:40:00Z
+updated: 2026-07-29T16:48:23Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/evidence/_index|evidence/]]: Machine evidence for the route's foundation: an independent exact
+re-verification of the pd reset law on thousands of consecutive-pd
+gaps at large scales, with full pd/fd classification of every sampled
+prefix and a certified D3 horizon.
 
 ***
 
@@ -33,16 +38,29 @@ by exactly +2 along fd points (read from L241's W2i/OL0 legs), hence
 
     3 v2(x_{s'} + 1) = D3(x_{s+1}) + 2(L − 1),   exactly.
 
-Author-recorded machine check: holds on 386 consecutive-pd gaps across five
-orbits, exact integer arithmetic; the evidence script is owed at first
-probe (committed outputs carry no evidentiary weight — the law above is a
-three-line derivation from L241's legs and re-verifies in seconds).
+Machine evidence under
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/evidence/_index|evidence/]]:
+an independent exact re-implementation (pd/fd classification from scratch,
+certified D3 horizon, consecutiveness of each gap checked directly)
+verifies the law on thousands of consecutive-pd gaps at values past
+100 bits with zero failures; an earlier author-recorded check (386 gaps,
+five orbits) agrees.
 Corollaries. (i) *Anchor clustering*: a pd time of depth ≤ V ends an
 fd-stretch of length ≤ 3V/2 + 1 with reset seed D3(x_{s+1}) ≤ 3V —
 bounded-depth pd times are "recently reset" points. (ii) *H2 as chain
 non-escape*: H2 holds iff liminf over pd times s of
 [D3(x_{s+1}) + 2·(gap after s)] < ∞ — iff the sequence of reset seeds read
 at pd times does not escape.
+
+**Seam identity shared with the word-class dictionary.** The reset law is
+the pd-time-scale trace of the two-line seam carried by
+[[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary]]:
+for odd x, T(x) + 1 = 3(x+1)/2, so depth is the parity word's
+remaining-run-length functional — the fd stretch between consecutive pd
+times is one word-run event, and reading its exact +2-per-step D3 rise at
+the endpoints gives the law above. The two routes consume one identity at
+two time scales (per-step word runs there, pd-to-pd resets here); any
+lemma minted for one is the other's carrier — compose, never duplicate.
 
 **Would-deliver.** {Div ∧ CT ∧ H2} = ∅, WITHOUT FLOOR: the face kill is
 exactly "Div ∧ CT forces the reset chain transient". A shape argument makes
