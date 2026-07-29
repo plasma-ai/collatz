@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T10:47:15Z
+updated: 2026-07-29T12:52:39Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/routes
@@ -21,8 +21,9 @@ updated: 2026-07-29T10:47:15Z
 partition.  The G1 branch runs from the pd ledger to the shared
 break-ledger rate law; the G2' branch runs through the DIV KS-mass
 composite and the CARRY four-gap/coset-minimum board.  Every live
-tier and scope fence is carried, and the unproved DIV/CARRY-to-H2
-interface is a gap rather than an implicit arrow.
+tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
+narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
+with semantic adoption and the lanes' scope debts remaining.
 
 ***
 

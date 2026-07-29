@@ -415,3 +415,10 @@ reading where a grade is pending; never assume the tier.
 2. The harness preserved runnable under your seed with rerun instructions,
    keeper-leg candidates flagged in the report, no uncommitted work, and the
    gates of your COMMIT fence green.
+
+## Escalation term (operator repair — the commission's standing line)
+
+A breakthrough candidate that survives your own chain's verification radios
+the root directly (`--node=main.collatz`) at priority ≥ 8 in the same
+iteration — hops are for work, never for the win signal; copy this line into
+every seed you author.

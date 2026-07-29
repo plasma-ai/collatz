@@ -1,4 +1,15 @@
 {
+  "exclude": {
+    "patterns": [
+      "audits.md",
+      "report.md",
+      "isolation_base.md",
+      "harness/*.py",
+      "harness/*.sh",
+      "harness/requirements.txt",
+      "harness/output/"
+    ]
+  },
   "naming": {
     "validate": [
       "ascii",
