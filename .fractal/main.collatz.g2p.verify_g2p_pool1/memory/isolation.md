@@ -1,0 +1,53 @@
+---
+name: isolation
+title: Isolation record (verify_g2p_pool1)
+desc: |
+  Frozen-branch isolation baseline, committed-byte extraction checks,
+  subscription emptiness, and sealed-inbox metadata for the verifier.
+tags: []
+sources: []
+created: 2026-07-29T22:17:25Z
+updated: 2026-07-29T22:17:25Z
+---
+
+# Isolation record (verify_g2p_pool1)
+
+Baseline merge-base, recorded iteration 1 PREPARE (2026-07-29T21:47Z), to be
+re-run and compared literally every later iteration:
+
+```
+git merge-base HEAD main.collatz.g2p
+f372071c8d662b6387106d16d5453362d52dcf81
+```
+
+HEAD at iteration 1 PREPARE: f372071c8d662b6387106d16d5453362d52dcf81
+(identical to the frozen artifact pin — branch sits exactly at the freeze).
+
+## Iteration 1 PREPARE check results (command output, read from disk)
+
+1. Committed-clean / no-merge: `git status` shows only the untracked node seed
+   `.fractal/main.collatz.g2p.verify_g2p_pool1/` (this node's own scaffold,
+   iteration 1 — no foreign edits, no tracked modifications).
+   `git rev-parse -q --verify MERGE_HEAD` exits 1 (no MERGE_HEAD).
+   `git log --merges main.collatz.g2p..HEAD` prints nothing (no merge commits).
+2. Base unmoved: merge-base = f372071c8d662b6387106d16d5453362d52dcf81
+   (baseline above; equals the frozen pin).
+3. Seed pin intact: `git cat-file -e f372071c8d662b6387106d16d5453362d52dcf81`
+   exits 0 ("pin resolves"); `git archive f372071c... <five lot paths>` lists
+   114 entries ("archive OK") — artifact readable from committed bytes.
+   Note: lot 5's door path is
+   `math/g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index.md`
+   (the mission's `doors/windowed_table_pass/_index.md` is relative to the
+   L568 claim directory; included in the L568 archive path).
+4. Subscription table EMPTY: `fractal radio subs` prints the header row only
+   (no auto-wired subscriptions; nothing to unsubscribe).
+
+## Inbox UUID log (sealed — metadata listing only, never read)
+
+Iteration 1 PREPARE: `fractal radio messages` → "0 unread (0 total)".
+No message UUIDs to log.
+
+## Seed integrity
+
+Iteration 1 PREPARE: `grep -rn '{{' steps/` printed nothing (exit 1) — no
+unfilled commissioning slots.
