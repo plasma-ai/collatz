@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T13:05:56Z
+updated: 2026-07-29T14:58:03Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -16,11 +16,13 @@ updated: 2026-07-29T13:05:56Z
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map: the live g2 board (L565/L566/L567/L568 with
-L343/L393/L396 beneath) composed to the G2' kill. The board as
-stated proves L529 strength; the assembly lemma welding both faces
-to any spine kill is minted nowhere — the map's posed sub-problem
-of record — and the pd runway lemma legitimately weakens the
-widest gap to its H2-scoped form. Lead language throughout.
+L343/L393/L396 beneath) composed to the G2' kill. The board reaches
+L528, not L529 — the CARRY face is H2-scoped, the survivor of the
+global reading is the H1 horn (L527's target, cross-front) — with
+the sufficiency seam held at target scope via the face-freeze
+route, the SAT ⊆ H2 clause kernel-checked, and the pd runway lemma
+legitimately weakening the widest gap to its H2-scoped form. Gap
+docket g1–g10. Lead language throughout.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
