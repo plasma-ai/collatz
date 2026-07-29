@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T14:12:58Z
+updated: 2026-07-29T16:01:43Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -41,9 +41,11 @@ functional.
 (L315 held, the face split at the cofinal-tameness clock, the
 direct DIV-face kill, the CARRY face), the dead
 forced_window_reduction with its three obstruction certificates,
-and four survey-filed routes awaiting the front's adoption -- the
+and six survey-filed routes awaiting the front's adoption -- the
 face-freeze anchor form, the board-composition path, the
-omega-core reformulation, and the PD word-class dictionary.
+omega-core reformulation, the PD word-class dictionary, the
+reset-chain transience recasting, and the occupancy capacity
+squeeze.
 
 ***
 
