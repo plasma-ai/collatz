@@ -24,9 +24,12 @@ updated: 2026-07-24T12:10:00Z
 **The way in.** The corner window is where the cycle front's
 next exclusions are already priced rather than conjectural. The
 live items, per the g0 chapter's own frontier: the named residue
--- whose statement of record is now
+-- whose statement of record,
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]],
-the sparse-comb family excluded whole at tier 0 -- the priced
+is refuted as stated on its interval-consequence clause (the
+sparse-comb nonintegrality core survives as a fragment; the
+repair spec is on the row, and the residue line re-poses from the
+repaired statements of L573/L574/L575) -- the priced
 floor raise (a computation owned by the operator, not this
 tree), and the window-restricted minimum sweep
 ([[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the

@@ -59,10 +59,13 @@ anchors `r < r'` with `d' = a_{r'}` and even-gap length `g = r' − e(r) >= 1`,
 Q_r = max( 0 , 3d' - 2g , Q_{r'} - 2(d' + g) )
 ```
 
-so exactly one of two things happens: the clearance **resets** to the next
-block's own demand `max(0, 3d' − 2g)`, forgetting the far future; or it is
-**carried**, and then `Q_{r'} = Q_r + 2(d' + g)` exactly — two units per
-elapsed time step, no approximation. *Argument.* Split the anchors `rho > r`
+so the clearance **resets** to the next block's own demand
+`max(0, 3d' − 2g)`, forgetting the far future, or is **carried**, with
+`Q_{r'} = Q_r + 2(d' + g)` exactly — two units per elapsed time step, no
+approximation; the two branches are NOT exclusive (seed 27, anchor `r = 18`
+attains both: `d = 4, g = 1, d' = 1, Q_r = 1, Q_{r'} = 5`,
+reset = carry = 1), so any argument splitting on cases gives reset tie
+priority. *Argument.* Split the anchors `rho > r`
 in (B) into `rho = r'`, contributing `3d' − 2g`, and `rho > r'`, whose terms
 shift by exactly `−2(d'+g)` when re-based at `e(r')`; the `max(0, ·)` commutes
 with that shift because the shift is by a positive amount.

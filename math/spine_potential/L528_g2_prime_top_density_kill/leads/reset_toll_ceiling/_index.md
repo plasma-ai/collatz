@@ -94,9 +94,14 @@ hop is L577(D), `2^{d'+g} m' = A + (2^g − 1) =: B`. The clearance is
   `k = e + τ`, and `O`, `E` the odd and even step counts on `[e,k)`, the exact
   `(x+1)` transfer `2^{τ+a}M = A·3^O·P_{e,k}` with
   `P_{e,k} = Π_{even t}(1 + 1/(x_t+1)) > 1`, together with the cone
-  `3a ≤ 2τ + Q_r`, gives `A^3 3^{3O} < 2^{5τ+Q_r}M^3`; equivalently
-  `5E + cO > 3log_2(A/M) − Q_r` with `c = 5 − 3log_2 3 > 0` (certificate
-  `3^3 < 2^5`), equivalently `τ > (3/2)R + (3/2)log_2(A/M) − Q_r/2` where
+  `3a ≤ 2τ + Q_r`, gives `A^3·3^{3O}·P_{e,k}^3 ≤ 2^{5τ+Q_r}·M^3` — the bank
+  retained, on the **restrictive** side, so this is the one place in the
+  instrument where a lower bound on `P` is usable; equivalently
+  `5E + cO ≥ 3log_2(A/M) − Q_r + 3log_2 P` with `c = 5 − 3log_2 3 > 0`
+  (certificate `3^3 < 2^5`). Dropping `P > 1` recovers the weaker display
+  `A^3 3^{3O} < 2^{5τ+Q_r}M^3`; equivalently
+  `5E + cO > 3log_2(A/M) − Q_r` with the same `c`, equivalently
+  `τ > (3/2)R + (3/2)log_2(A/M) − Q_r/2` where
   `R = (log_2 3 − 1)O − E` is the segment slope excess. Consequently a bounded
   odd part cannot recur within `o(log x_e)` of a bounded-clearance exit, and on
   the slope-runaway face the record-return form charges `(3/2 − o(1))` times the
@@ -148,11 +153,35 @@ ceiling:
 1. **A clearance-budget law** — any non-pointwise bound on `Σ_{j≤n} Q_{r_j}`,
    e.g. `o(n)`. Pointwise `Q_{r_j} ≤ 5V` is precisely what absorbs the
    telescope, so a pointwise strengthening cannot help however small `V` is.
-2. **A lower bound on the even-bank product `P` beyond `P > 1`.** This is the
-   only Archimedean term in the instrument and the only one the `(d,g)` ledger
-   cannot see; L578's `eta~` and L579(vi)'s `Σε_n < log_2(N+1)` record the
-   matching *upper* side, and the lower side is unclaimed. The
-   no-`(d,g)`-ledger fence points here.
+2. **~~A lower bound on the even-bank product `P`~~ — CLOSED: the bank is
+   ledger-decided.** The lower side is now claimed (the reset-toll floor term
+   `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 1, carried in
+   L379's own row — in these coordinates, sharper at `g = 1`), and it buys
+   nothing here for three independent reasons. (i) **Sign:** the bank enters
+   this page's ceiling as positive slack — `1 < 2^{ΣQ − S1}·P^3` with
+   `ΣQ − S1 ≥ 0` termwise by L577(C) — so a lower bound weakens the toll, and
+   only an *upper* bound on `P` could strengthen it. (ii) **Cap:** by
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](b),
+   `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}` in clause (f)'s own slope excess
+   `R_j` — a pure `(d,g)` quantity — so the bank does **not** carry content
+   the ledger cannot see; on any stream with linear slope excess the series
+   converges geometrically and the bank is bounded, including on the
+   face-freeze route's own fence-witness stream. (iii) **Equivalence:** by
+   even_bank_ledger_cap(e), `P_∞ = ∞ ⟺ Σ_j 2^{−R_j} = ∞ ⟺ Σ_j 1/x_{r_j} = ∞`
+   (mechanism kin at tier 1: L325(c)'s five-way dichotomy on the odd-point
+   clock) — the word decides the bank in both directions. The premise this
+   item rested on is withdrawn. **The one live residue is a chartered cell,
+   not a new lane:** the bank is unbounded iff `Σ_j 1/x_{r_j} = ∞`, which
+   under NT is L393(a)'s `kill(FD)` cell (necessary form: for every `ε > 0`,
+   `R_j < (1+ε)log_2 j` infinitely often — sub-logarithmic runaway; no
+   `O(1)`-window or positive-density form is forced). That cell is
+   `(d,g)`-ledger-satisfiable jointly with NT and H2 (even_bank_ledger_cap,
+   The surviving corner), owns a filed reduction (L393(d), the two-band
+   residual), and if `kill(FD)` lands the bank is bounded on the whole CARRY
+   face and this item is dead permanently. Clause (f) with `P` retained on
+   the left remains the restrictive-sign consumer for whatever growth a
+   non-ledger law might force (see even_bank_ledger_cap(d)); nothing weaker
+   reopens this item.
 3. **A constraint tying `m_{end}` to the window's `(d,g)` data** — the cofactor
    lane, `gcd(m, m') | 2^g − 1` on
    [[g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder.

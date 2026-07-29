@@ -20,7 +20,10 @@ updated: 2026-07-29T13:37:02Z
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py|main.py]]:
 entry point; exit 0 = green. Runtime ~30 s; writes its recorded
-tables (classes.tsv, base_floors.tsv, probe.txt) to output/.
+tables (classes.tsv, base_floors.tsv, probe.txt) to output/. The
+32MB classes.tsv is regenerate-on-demand and not committed:
+output/classes.tsv.summary freezes its sha256, row count, and
+header in its place.
 
 ***
 

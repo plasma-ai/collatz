@@ -11,19 +11,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:15:00Z
-updated: 2026-07-29T14:32:03Z
+updated: 2026-07-29T17:44:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/clearance_rate_path
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/evidence/_index|evidence/]]: The map's weakest-joint probe: exact-integer checks that the
-reduction's clearances and the price board's window certificates
-compose on the same windows — closed anchor form, canonical next-pd
-witness and its accounting identity, financing and L521(e)
-certificates, score-drop ledger, and the tail-floor certificate,
-with mutation controls.
+[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/evidence/_index|evidence/]]: The map's weakest-joint probe, exact integers: closed anchor form,
+canonical witness accounting, financing and L521(e) certificates,
+score-drop ledger, tail-floor certificate, and the composed
+bank/record ledger over multi-pd windows (exact increment ledger,
+strict clock bound, the positive-clearance substitution with its
+zero-clearance boundary counted, summation by parts), with mutation
+controls.
 
 ***
 
@@ -81,32 +82,98 @@ front's kill as its first gap in chain order is accepted as accurate.
    ([[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]): no
    divergent anchor tail with bounded gaps and bounded mantissa bank —
    fence-free, elementary (lifting-the-exponent + pigeonhole on hop types),
-   with the explicit threshold `d*(G, M)` and the bank-churn law on
-   gap-bounded stretches. The composed warrant through links 2–4 is the
-   minimum over the held links — tier 0, author-recorded, the pooled verify
-   docket's business — and warrants NOTHING about the target while the gaps
-   below stand open.
+   with the explicit threshold `max(D_0, G, d*(G, M))` and the
+   bank-churn law on gap-bounded stretches (inventory-scoped
+   asymptotics per the repaired row); and the bounded-bank S-unit exclusions
+   ([[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]], tier read
+   live; conditional on the cited Evertse import, ineffective): no
+   bounded-mantissa anchor tail WITH NO GAP HYPOTHESIS, and bounded-bank
+   returns within any fixed hop count die out — F-1's surviving complement
+   narrows to the unbounded bank, one branch. The composed price display
+   over any pd stretch is now exact (the rank-1 door's price displays):
+   `S_a − S_b − 3(M_b − M_a) = c·A + 5E − 3ε` with `0 < ε < log2(H+1)`
+   (`H` the all-anchor hop count — never the pd-interval count),
+   sharpening to `> c(p_b − p_a)`; and record descent at rate `c` is FREE
+   on every divergent orbit (the elementary archimedean cap in ledger
+   coordinates — the walled route
+   [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]),
+   so the alternation "bank vs. record-drop" is not a fork — the drop is
+   universal, and only the bank side carries demand content. The composed
+   warrant through links 2–4 is the minimum over the held links — tier 0,
+   author-recorded, the pooled verify docket's business — and warrants
+   NOTHING about the target while the gaps below stand open.
 
 5. **GAP g1 — THE demand rate law (owner: this shell's rank-1 door
    [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]],
    bar fixed in the door's own prose;
    [[g1_tower/L428_shared_break_ledger/doors/demand_rate_law/_index|L428's
    demand_rate_law door]] is the same object read from the ledger's side).**
-   What must exist: the eventually-always lower bound `φ(Q) → ∞` on
-   witness-window cost — even steps and/or bank increments, never window
-   length — which, composed with link 3's budget and link 4's telescope,
-   kills H1 for divergent orbits with all constants displayed. After link 4
-   the surviving face is pinned: unbounded bank or unbounded gaps,
-   density-adequate (every archimedean budget is comfortable there),
-   concretely the `g ≡ 1` regime's coset demand
+   What must exist (REPAIRED — the per-window form is proved
+   unsatisfiable, and the accumulated forms fall with it; the proofs and
+   executed witnesses live on the rank-1 door's repaired clause 1): an
+   eventually-always demand law that is NON-LOCAL (≥ 2 coupled windows,
+   charging the drop rail) or HEIGHT-ADMITTING (bank level / `log₂ x_e`,
+   where L578(b)–(d) hold the unconditional cap and clause 2's
+   H2-overlap check binds), or an ARITHMETIC INJECTION — which, composed
+   with link 3's budget and link 4's telescope, kills H1 for divergent
+   orbits with all constants displayed. Closed forms, each by proof +
+   witness: no per-window `φ(Q)` bound in `(E, |Δlog₂ m|)` (near-critical
+   gap-1 windows: cost < 3 at unbounded `Q`); no stretch-rate form (the
+   iterated staircase: cost < 3L at demand exponential in `L`); no
+   per-hop functional (≡ L577(C)'s reset entry, the reset-toll ceiling
+   made exact); accumulated even steps are an ANTI-cost
+   (`ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd stretches). After link
+   4 and its fragments the surviving face is pinned tighter: the unbounded
+   mantissa bank — concretely, low-bank pd anchors recurring only as
+   SINGLE-SIDED returns (one endpoint low) or at hop distances tending to
+   infinity, through high-bank excursions, in the density-adequate
+   `g ≡ 1` regime's coset demand
    `v_2(3^{d_n}·m_n + 1) = d_{n+1} + 1 → ∞` with a churning,
-   consecutively-coprime bank — a cross-hop, pd-history-conditional
-   covariance object (what the L34 ghost lacks and any candidate must
-   consume: carry sign, LOCK divisibility, coset representatives, bound
-   ACROSS hops conditional on the pd record). First construction step: the
-   sparse-recurrence extension of L579 (its named growth-control
-   obstruction), or the adaptive-coset anti-correlation posed on the
-   `g ≡ 1` face.
+   consecutively-coprime bank. On the fiber face the instruments are now
+   sorted
+   ([[g1_tower/L381_u2_collar/leads/witness_stream_eventually_on_fiber/_index|the
+   witness-stream lead]]): every late witness pair is ON its ratio's
+   exceptional fiber, so off-fiber selection (K5) is dead there and only
+   arithmetic lower bounds on `‖O·L3 − β_u‖` act — the archimedean
+   three-log route
+   ([[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]:
+   bounded-bank CONSECUTIVE pd pairs die past an explicit `δ*(M)`, giving
+   under H1 the pair-max bank law `≥ φ(Q_n) → ∞` at density 1/2,
+   import-gated, unverified) and the 2-adic per-hop route (this ladder's
+   `dlog_linear_forms_trichotomy`, burst-gap residual) — both gated on ONE
+   source-carried import row (linear forms in two/three logs, archimedean
+   and 2-adic legs). What remains between the strongest staged fragment
+   and the bar is exactly: (i) the import row's mint; (ii) single-sided
+   low returns; (iii) the localization from pair-max/density-1/2 (or
+   per-block ratchet) to per-window eventually-always — the burst gap;
+   (iv) levels → increments in the bar's currency. This is still a
+   cross-hop, pd-history-conditional covariance object (what the L34
+   ghost lacks and any candidate must consume: carry sign, LOCK
+   divisibility, coset representatives, bound ACROSS hops conditional on
+   the pd record). First construction step: the import row, then ONE of
+   the four injections — (1) a NON-POINTWISE clearance-budget law (any
+   bound `Σ_{j≤n} Q_{r_j} = o(n)`); (2) a LOWER bound on the even-bank
+   product `P` beyond `P > 1` (the upper side is held by L578's `η~` and
+   L579(vi); the lower side is unclaimed); (3) the cofactor lane
+   `gcd(m, m') | 2^g − 1` in its GLOBAL form (local conditioning is
+   vacuous where it matters: every `g = 1` hop is coprime, and both
+   closure witness families sit entirely at `g = 1` — the door's
+   repaired clause 1); (4) the S-unit bridge (L580, source-repair noted
+   on its card) — and the burst localization on the `g ≡ 1` face. The
+   sparse-recurrence extension of L579 is CLOSED as a construction step:
+   every reachable form of the reset-toll instrument reduces to L577(C)
+   summed, identity up to the even-bank slack (the
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
+   ceiling]], machine-checked; adopted here from the root's repricing).
+   The adaptive-coset anti-correlation on the `g ≡ 1` face survives as
+   the other first step. Sharpest local form of the remaining gap: at
+   fixed `(d, g)` the landing depth is exactly geometric over the
+   admissible coset class (`P(d' ≥ k) = 2^{−(k−1)}`, measured to four
+   decimals), while H1 demands `d_{i+1} ≥ k` eventually always at pd
+   anchors — the equidistribution gap, where injections (3) and (4) act;
+   and the divergent side must EXIT the near-critical gap-1
+   non-increasing-bank regime infinitely often (L579(iv) applied to the
+   witness mechanism), so the law may target the exit price alone.
 
 6. **GAP g2 — the recycling composition at full strength (owner: the
    rank-2 door
@@ -120,6 +187,20 @@ front's kill as its first gap in chain order is accepted as accurate.
 
 The ordered gap docket — entries 5 and 6 — is the map's posed sub-problem
 set; g1 is the posed sub-problem of record.
+
+**The α-family narrowing (routing note, discharged).** The "held link or
+narrowed gap" question on the special-schedule cross-completion pair is
+settled by the filed record: the special-schedule kill and the α-family
+criterion are carried as the
+[[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut-criterion
+wall]]'s corollary, with the honest subsumption reading on that lead's
+own page — every word in the criterion's reach is already excluded from
+divergent positive orbits by L63(iii) (linear `H_n` beats the criterion's
+reach), so the genuinely new content is irrationality over Q, which the
+horn does not need. The narrowing therefore annotates the held prefix (a
+walled instrument family, priced exactly) and does NOT shorten the gap
+docket: gap g1 is untouched by it. Runnable checks live in L578's
+evidence (S5/S6/S8).
 
 ## The weakest joint and its probe
 
@@ -145,9 +226,15 @@ that never reads one of these sites has not engaged this map.
 
 ## Composed-warrant honesty
 
-Links 2 and 4 (and L578 in link 3) are tier 0 — author-recorded this
-iteration; walked and re-verified within this front, same-team, not
-independent. The held prefix therefore warrants NAVIGATION ONLY until the
-pooled verify pass lands (docket: L577, L578, L579, the repaired L428 — 4
-rows, at the commission's trigger). Tier is read live at every use; nothing
-here strengthens a row.
+Links 2 and 4 (and L578 in link 3) are tier 0. The pooled verify pass
+has landed: all five docket rows (L577, L578, L579, the repaired L428,
+L580) came back refuted-as-stated with the load-bearing fragments
+surviving — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
+L579(i)–(iv)/(vi), the H1 ⟺ clearance equivalence, and L580's
+conditional reduction all held; the refutations hit the exclusivity
+wording, the O = 0 boundary, the inventory-free asymptotic and its
+missing constant, the schedule-vs-orbit separation overclaim, and the
+frozen-source claim — repairs filed on the rows. Grading per the
+commissioning contract is the owning front's; the held prefix warrants
+NAVIGATION ONLY, and tier is read live at every use. Tier is read live at every use;
+nothing here strengthens a row.

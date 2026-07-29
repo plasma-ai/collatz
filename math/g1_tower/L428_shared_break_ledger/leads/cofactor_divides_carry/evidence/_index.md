@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T20:31:09Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence
@@ -16,6 +16,16 @@ updated: 2026-07-29T14:30:41Z
 [[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|..]]
 
 [[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence/main.py|main.py]]: ...
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence/saturation_family.py|saturation_family.py]]: ...
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence/saturation_proof|saturation_proof]]: Euclidean proof that the family (d,g,d') = (1,2,2),
+m = 3(5+32t), m' = 3(1+6t) attains gcd(m, m') = 2^g - 1 = 3 for
+every t: the cofactor law is exactly saturated at every height.
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence/saturation_results.json|saturation_results.json]]: ...
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/evidence/window_census_probe.py|window_census_probe.py]]: ...
 
 ***
 
