@@ -27,6 +27,14 @@
   complete `evidence/` tree (`_index.md`, `main.py`, `util/marf.py`).
   The frozen `tools/` tree was separately extracted from the same pin solely
   as the runtime dependency of those author drivers.
+- **Frozen L564 paths read:**
+  `math/wall/wallk/L564_backward_walk_duality_certificates/_index.md`,
+  `math/wall/wallk/L564_backward_walk_duality_certificates/_proof.md`, and the
+  complete claim-level code tree
+  `math/wall/wallk/L564_backward_walk_duality_certificates/evidence/`
+  (`_index.md`, `main.py`, `util/census.py`, `util/spotcheck.py`, and both
+  generated census tables).  The organizing `leads/_index.md` was read only to
+  confirm that the three leads are outside the frozen claim.
 
 All claim and dependency bytes were obtained by `git archive` from the pin.
 No `math/` working-tree copy was used.
@@ -71,6 +79,17 @@ characters with SHA-256
 `b030e882e1c22e8c21529b66d3bb6d92b313205eebf9e4b22919d67260b0ed0e`.
 The continuation's subscription and inbox metadata outputs were again `[]`;
 there are still no inbox UUIDs to log.
+
+The Lot 3 continuation repeated the four isolation checks.  At PREPARE,
+`git status` printed “nothing to commit, working tree clean”; there was no
+`MERGE_HEAD` and the merge log was empty.  The merge-base remained
+`f372071c8d662b6387106d16d5453362d52dcf81`, the pin resolved as a commit, and
+a fresh `git archive` extraction enumerated all 16 files under the frozen L564
+tree.  The normalized card and seeded Lot 3 statement had identical SHA-256
+`dc7dfa7940f2c31ae2e960d88c3518bd2aced2c8cecc57e1a1926ba8a44b1afe`.
+Execution-opening and filing-time subscription listings were both `[]`;
+inbox metadata was likewise `[]` (zero total), so there are no UUIDs to log and
+the inbox seal remains intact.
 
 ## Lot 1 (L581) — restatement
 
@@ -514,6 +533,180 @@ restricts them away nor proves those augmented families survive the removed
 density-zero set.  Its assertion that the four/five inventoried families
 reassert “every inequality” is consequently an unproved load-bearing step.
 
+## Lot 3 (L564) — restatement
+
+For a binary Syracuse exponent word \(w=(a_1,\ldots,a_\tau)\) in orbit order,
+the claim associates the end class
+\[
+ \gamma_w=c_w2^{-A}\pmod {3^\tau},\qquad
+ c_w=\sum_{i=1}^{\tau}3^{\tau-i}2^{A_{i-1}}.
+\]
+Right extension is inverted by the integer walk
+\(W(z)=(2^{e(z)}z-1)/3\), which peels the *last* letter and therefore reads
+the word in reverse.  Left extension instead pins the old class modulo
+\(3^\tau\); this is the monotonicity used to make threshold pruning
+exhaustive.
+
+The two distinguished words at depth \(\tau\) are \(2^\tau\) and
+\(2^{\tau-1}1\), with representatives \(1\) and \(2\).  Their non-stem left
+children have representatives \(1+3^\tau\) and \(2+2\cdot3^\tau\).
+The census assertion says that these are the only classes at or below
+\(5\cdot10^9\) from depth \(55\) onward, and that \(55\) is sharp because the
+displayed depth-54 word has representative \(971\,546\,410<10^9\).
+Finally, clause (5) asserts an exact witnessed least-odd off-stem minimum at
+every depth through \(53\), with the \(c_0=2\) prefix-drift restriction changing
+exactly depths \(39,\ldots,43\).
+
+## Lot 3 (L564) — checklist
+
+1. **“Almost all” upgraded to “all”: not applicable.**  No measure-one or
+   density premise occurs.
+2. **Induction presupposing termination: passes.**  The induction is on word
+   depth after a finite census, not on an orbit stopping time.  Its printed
+   numerical justification contains a false inequality, treated below, but it
+   does not assume Collatz termination.
+3. **Probabilistic or averaging heuristic as proof: passes.**  All claim-bearing
+   steps are deterministic integer identities or exhaustive enumerations.
+4. **Circular use of a Collatz-equivalent assertion: passes.**  No Collatz
+   convergence statement is imported.
+5. **Exceptional sets dropped from density arguments: not applicable.**  There
+   is no density argument.
+6. **2-adic conjugacy misuse: not applicable.**  The card stays on
+   \(M_{3,+1}\), names the \(+1\) sign site, and makes no minus-side transport.
+7. **Finite verification used beyond base-case coverage: passes for clause
+   (4).**  The finite class census is coupled to a proved left-extension pin
+   and explicit stem-child formulas; those formulas carry the depth-55 cutoff
+   to all later depths.  The independent class-side leg reproduced the cutoff.
+8. **Relaxed/averaged convergence substituted for the orbit: not applicable.**
+   No relaxed dynamical system occurs.
+9. **Model-class transport instead of entailment: not applicable.**  No
+   axiom-system extension is classified.
+10. **Infinite-family uniformity from finitely many instances: passes.**  The
+    all-\(\tau\ge55\) quantifier follows symbolically once the retained set is
+    the two stems.  It is not extrapolated from the table alone.
+11. **Consequence sentences are claim surfaces: fails.**  Clause (5)'s
+    “with a word witness for every \(\tau\le53\)” is false at \(\tau=1\):
+    both one-letter words are excluded stems.  Separately, the literal
+    unqualified sentence that representatives \(1,2\) stay “below every
+    threshold” fails at the positive threshold \(Y=2\); the intended census
+    thresholds are much larger, but that qualifier is absent.
+12. **Sequence quantifiers carry inventory bounds: fails.**  Clause (5)
+    quantifies through \(\tau=1\) without requiring the off-stem inventory to
+    be nonempty.  The required repair is the explicit range
+    \(2\le\tau\le53\) (or an explicit empty-row convention without a witness).
+13. **Reproducibility notes are claims: fails.**  Both frozen reruns reproduce
+    an empty \(\tau=1\) row, yet print “least-positive-odd off-stem minima
+    CERTIFIED ... for tau in 1..53 with no gaps” (quick mode analogously says
+    \(1..29\)).  The full and quick regenerated tables are byte-identical to
+    the committed copies, so this is a reproducible false summary, not output
+    drift.
+14. **Verdict words spelled in full: passes for this report.**  The required
+    wording occurs once in the verdict section.
+15. **Certified-bracket functions fail loudly: not applicable.**  No capped
+    bracket or enclosure routine occurs.
+16. **Harness leg with no failing input: fails at the frozen
+    \(\tau=1\) boundary.**  The author code's internal certified set actually
+    starts at \(2\), but the printed range is hard-coded to start at \(1\);
+    no assertion asks for the promised depth-1 witness.  The verifier scope leg
+    goes red when the statement is repaired to \(2\le\tau\le53\), and every
+    other verifier leg executes named arithmetic mutations.
+
+## Lot 3 (L564) — weakest steps
+
+1. **Walk duality and the pin (survived).**  Splitting the carry at the last
+   letter gives
+   \[
+   2^{a_\tau}\gamma_w\equiv3\gamma_{w''}+1\pmod {3^\tau}.
+   \]
+   The residue modulo \(3\) uniquely selects \(a_\tau\in\{1,2\}\), after which
+   division by \(3\) recovers the suffix class.  Splitting at the first letter
+   instead gives
+   \(\gamma_{as}\equiv\gamma_s\pmod {3^{|s|}}\), so the least positive
+   representative cannot decrease.  A residue-first walk census through
+   \(\tau=12\) inspected 797,160 residue classes, 8,190 words, and 12,282
+   lifts; the survivor set, reverse word, pin, monotonicity, and one-dead-lift
+   law all agreed.
+
+2. **The infinite cutoff induction (statement survived; frozen proof line did
+   not).**  The stem telescopes give representatives \(1,2\), while their other
+   children give \(1+3^d\) and \(2+2\cdot3^d\).  The least \(d\) at which both
+   latter values exceed \(5\cdot10^9\) is \(21\), so the implication certainly
+   holds for every \(d\ge55\).  The frozen proof nevertheless says
+   \(3^{19}=1\,162\,261\,467>5\,000\,000\,000\), whose inequality is reversed.
+   Replacing \(19\) by \(21\) repairs this local proof defect; the independent
+   depth-56 census confirms that it does not falsify clause (4).
+
+3. **Pruned odd minima (survived only from depth 2).**  If a class
+   representative \(r>Y\) is pruned, its least odd member is either \(r\) or
+   \(r+3^\tau\), hence also exceeds \(Y\).  Thus a witnessed odd minimum at
+   most \(Y\) is globally exact.  The disjoint census reproduced every value
+   through depth 53 and the restricted-change set
+   \(\{39,40,41,42,43\}\).  At depth \(1\), however,
+   \[
+   \{1,2\}^1=\{(1),(2)\}
+     =\{2^{0}1,2^1\},
+   \]
+   so the off-stem set is empty and the promised minimizer/witness does not
+   exist.
+
+## Lot 3 (L564) — strongest attack
+
+The smallest admissible depth is already fatal to the statement.  At
+\(\tau=1\), the two stems are \(2^1=(2)\) and \(2^0 1=(1)\), which exhaust the
+binary word set.  Therefore the set over which clause (5) asks to minimize is
+empty.  Even if one adopts the extended-real convention
+\(\min\varnothing=+\infty\), there is no word attaining it, contradicting the
+explicit phrase “with a word witness for every \(\tau\le53\).”
+
+The frozen table confirms rather than repairs the counterexample: its first row
+prints `>5000000000` in all three off-stem columns and no bracketed word, while
+its summary calls the range \(1..53\) certified with no gaps.  The verifier
+scope leg enumerates the one-letter inventory directly.  Replacing the claim's
+range by \(2\le\tau\le53\) makes that detector fail, so it is sensitive to the
+mathematical repair rather than mere phrase presence.
+
+The attack was then checked against the rest of the claim rather than used as
+an excuse to stop.  The structurally disjoint class-side breadth-first lift
+processed 10,222,500 surviving lift transitions and made 5,144,861 exact
+assertions through depth 56.  It cross-checked 32,766 states by raw walks,
+matched all 56 frozen retained-count/minimum rows, found only two retained
+classes at depths 55 and 56, recovered the depth-54 representative
+\(971\,546\,410\), and recovered exactly the five drift-sensitive depths.  The
+frozen full driver independently reran 30,726,667 assertions and regenerated a
+byte-identical table.  Thus the counterexample is sharply localized:
+clauses (1), (2), the displayed algebra in (3), clause (4), and the repaired
+range \(2\le\tau\le53\) in (5) survived; the pinned all-depth-through-53
+witness statement did not.
+
+## Lot 3 (L564) — dependency check
+
+At filing time the mandated parent-ledger read used
+`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` at parent commit
+`dc7eab8c759a9aad567565a1301e03056373abae`.  Its L564 row exists with status
+`proved`, tier 0, no stale mark, and no dependency column entries.  After
+whitespace normalization and only the ledger's escaped-pipe reversal, its
+2,651-character statement had the same SHA-256
+`597038ba5a6ffeb9d5c6519549d0de9eb0d81f292bb9491b950131cf024a0ce8`
+as the frozen card.
+
+L564 consumes no external claim as a proof premise: `depends_on: []` is exact.
+The card expressly identifies the source-registry label `L405` as provenance,
+not a claim id or theorem used in the proof.  Contract part (e) therefore
+passes without a batch ordering or dual reading; L564's own author-recorded
+ledger standing is not an imported premise.
+
+## Lot 3 (L564) — verdict
+
+**refuted-as-stated.**  Clause (5) promises a witnessed off-stem minimum for
+every depth through \(53\), but at \(\tau=1\) the two named stems exhaust the
+binary alphabet, so neither a minimizer nor its promised word witness exists.
+The frozen evidence's empty row and false “certified 1..53” summary independently
+exhibit the same boundary failure.  A separate false inequality
+\(3^{19}>5\cdot10^9\) defects the proof of clause (4), although the corrected
+\(3^{21}\) bound and two disjoint census routes preserve that clause.  The
+minimal statement repair is to start clause (5) at \(\tau=2\) and to qualify
+the stem-threshold consequence by the intended \(Y>2\) range.
+
 ## Harness index
 
 Bootstrap (from the worktree root):
@@ -641,3 +834,79 @@ git archive f372071c8d662b6387106d16d5453362d52dcf81 \
 exact-arithmetic discipline, every failing input, and the same commands.
 `harness/lot2_l571/runtime.txt` records the executed CPython version and
 frozen-author runtime pins.
+
+Lot 3 bootstrap (from the worktree root):
+
+```sh
+NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+python3 -m venv "$NODE/tmp/venv_lot3"
+ART="$NODE/tmp/artifact_l564_20.3_fresh"
+mkdir -p "$ART"
+git archive f372071c8d662b6387106d16d5453362d52dcf81 \
+  math/wall/wallk/L564_backward_walk_duality_certificates \
+  | tar -x -C "$ART"
+```
+
+- `harness/lot3_l564/duality_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  "$NODE/tmp/venv_lot3/bin/python" \
+    "$NODE/harness/lot3_l564/duality_attack.py" --depth 12
+  ```
+
+- `harness/lot3_l564/class_census.py` — the structurally disjoint class-side
+  breadth-first reproduction leg:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  CLAIM="$NODE/tmp/artifact_l564_20.3_fresh/math/wall/wallk/L564_backward_walk_duality_certificates"
+  nice -n 5 "$NODE/tmp/venv_lot3/bin/python" \
+    "$NODE/harness/lot3_l564/class_census.py" \
+    --threshold 5000000000 --depth 56 --raw-cross-check-depth 14 \
+    --author-table "$CLAIM/evidence/output/census_table_full.txt" \
+    --json-output "$NODE/tmp/execute/lot3_class_census.json"
+  ```
+
+- `harness/lot3_l564/closed_form_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  "$NODE/tmp/venv_lot3/bin/python" \
+    "$NODE/harness/lot3_l564/closed_form_attack.py" --max-depth 300
+  ```
+
+- `harness/lot3_l564/scope_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  CLAIM="$NODE/tmp/artifact_l564_20.3_fresh/math/wall/wallk/L564_backward_walk_duality_certificates"
+  "$NODE/tmp/venv_lot3/bin/python" \
+    "$NODE/harness/lot3_l564/scope_attack.py" \
+    --card "$CLAIM/_index.md" --proof "$CLAIM/_proof.md" \
+    --table "$CLAIM/evidence/output/census_table_full.txt" \
+    --node "$NODE/NODE.md"
+  ```
+
+- Frozen author evidence baselines:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  CLAIM="$NODE/tmp/artifact_l564_20.3_fresh/math/wall/wallk/L564_backward_walk_duality_certificates"
+  cp "$CLAIM/evidence/output/census_table_quick.txt" \
+    "$NODE/tmp/execute/author_quick_committed.txt"
+  cp "$CLAIM/evidence/output/census_table_full.txt" \
+    "$NODE/tmp/execute/author_full_committed.txt"
+  "$NODE/tmp/venv_lot3/bin/python" "$CLAIM/evidence/main.py" --quick
+  "$NODE/tmp/venv_lot3/bin/python" "$CLAIM/evidence/main.py"
+  cmp "$NODE/tmp/execute/author_quick_committed.txt" \
+    "$CLAIM/evidence/output/census_table_quick.txt"
+  cmp "$NODE/tmp/execute/author_full_committed.txt" \
+    "$CLAIM/evidence/output/census_table_full.txt"
+  ```
+
+`harness/lot3_l564/README.md` records why class-side lift enumeration is
+structurally disjoint from the author's word-side carry DFS, every mutation
+control, the exact-arithmetic discipline, and the same bounded commands.
+`harness/lot3_l564/runtime.txt` records the executed CPython version, empty
+third-party dependency set, and measured bounds.

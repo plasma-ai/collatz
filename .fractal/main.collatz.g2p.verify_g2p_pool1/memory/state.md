@@ -25,9 +25,15 @@ updated: 2026-07-29T22:26:59Z
   four/five-family inventory. Harness preserved at `harness/lot2_l571/`
   (incremental word lifting, direct-definition ledger census, and citation-fit
   attack, each with mutation controls).
-- **Lot 3 (L564): next; then Lot 4 (L563).** Wallk pair, L564 before L563 (staging
-  order); heavy census compute (depth 55 / minima to 53) — budget the
-  disjoint legs accordingly.
+- **Lot 3 (L564): filed.** The report records the empty-inventory boundary at
+  \(\tau=1\): both binary words are the excluded stems, so clause (5)'s
+  promised witnessed off-stem minimum cannot exist.  The surviving range
+  \(2\le\tau\le53\), the depth-55 cutoff, and the duality were independently
+  reproduced by residue-first and class-side legs at `harness/lot3_l564/`.
+  The proof's separate false \(3^{19}>5\cdot10^9\) line and its \(3^{21}\)
+  repair are also filed.
+- **Lot 4 (L563): next.** Audit the seven-clause mirror-calculus package before
+  the final windowed-table pass.
 - **Lot 5 (windowed table):** independent 18-point recomputation per the
   L568 window conventions + `doors/windowed_table_pass` spec;
   machine-readable table + generator + disjoint reproduction leg; final iteration
@@ -45,5 +51,6 @@ updated: 2026-07-29T22:26:59Z
 - Parent branch moves while this node stays blind (it had advanced past the
   pin already); the (e) dependency read is always
   `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` at filing time.
-- Spend to date ≈ $28 of the $220 cap after the first lot — pacing holds
-  for one lot per iteration with the table pass and close-out in the last.
+- The remaining cap covers one whole lot per pass plus the final table and
+  close-out; preserve the attached audit/commit reserve rather than combining
+  unfinished lots.

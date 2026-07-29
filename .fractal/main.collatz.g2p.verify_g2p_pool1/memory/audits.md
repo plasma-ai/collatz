@@ -140,3 +140,90 @@ updated: 2026-07-29T23:05:30Z
       { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
         git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
           | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+
+## 20.3
+
+- **Model stamp:** claude-fable-5 (Fable 5), attached AUDIT seat.
+- **Timestamp:** 2026-07-29T23:44:53Z
+- **Central product:** the Lot 3 (L564) verdict-bearing sections of
+  `REPORT.md` on this node's seed, verdict `refuted-as-stated`, plus the
+  preserved harness `harness/lot3_l564/` (four verifier legs + frozen
+  author baselines).
+- **Verdict:** SURVIVED — not refuted by this pass.
+- **Reason:** Contract check (a)–(e) passes clause by clause: header block
+  carries the frozen L564 paths; the six mandated Lot 3 sections; a 16-item
+  checklist covering all eight canonical modes and all eight named patterns
+  with not-applicable filed as verdicts (fails filed on items 11, 12, 13,
+  16); three weakest steps re-derived; the strongest attack exhibited with
+  counts; (e) evaluated at filing time against parent committed ledger
+  bytes and re-verified at audit time (parent still `dc7eab8c`, L564 row
+  proved, tier 0, `depends_on: []`; my own normalization script reproduced
+  the report's statement SHA-256 `597038ba...` — ledger row and frozen card
+  statements normalized-equal); exactly one Lot 3 verdict word, spelled in
+  full (lots 1–2 still exactly one each; 3 verdict-word lines total in the
+  report). All verdict-bearing findings reproduced in this audit from a
+  FRESH `git archive` extraction of the pin into `tmp/audit/artifact/`
+  (16 files; full-table SHA-256 `d1f45936...` matches the execute record)
+  and fresh reruns judged from printed output: the central τ=1 finding
+  verified directly from frozen bytes with no harness in between — clause
+  (5) pins "with a word witness for every tau <= 53" while
+  {1,2}^1 = {(1),(2)} = {2^0 1, 2^1} is exactly the two excluded stems, so
+  the off-stem minimization domain at τ=1 is EMPTY; the frozen full table's
+  τ=1 row prints `>5000000000` in all three off-stem columns with no
+  witness; and the frozen summary line "least-positive-odd off-stem minima
+  CERTIFIED (value <= Y) for tau in 1..53 with no gaps" is false as printed
+  (census.py line 270 hard-codes "1.." while its own certified set starts
+  at 2; quick mode analogously prints "1..29"). The 3^19 proof defect
+  verified by exact arithmetic (3^19 = 1162261467 < 5*10^9; least
+  sufficient power 3^21 = 10460353203) against `_proof.md` line 116's
+  literal "3^19 = 1162261467 > Y" with Y fixed at 5*10^9. Fresh audit
+  reruns of all four legs from my own extraction: duality_attack --depth 12
+  → 797160 residue visits / 8190 words / 12282 lifts / 53255 assertions,
+  both mutations detected; class_census (Y=5e9, depth 56, raw cross-check
+  14) → 10222500 surviving lifts / 32766 raw-walk cross-checks / 5144861
+  assertions, all 56 author rows matched, retained=2 at τ=55/56, τ=54
+  off-stem 971546410, drift-change set exactly {39..43}, three mutations
+  detected, the [FINDING] τ=1 line printed; closed_form_attack
+  --max-depth 300 → 1812 assertions, stems/children closed forms to 300,
+  witness rep 971546410, least cutoff d=21, both mutations detected;
+  scope_attack → 14 assertions, NODE/card statement SHA `dc7dfa79...`
+  match, empty depends_on, all four findings, both synthetic-repair
+  mutation controls red. Author baseline: --quick 147467 and full 30726667
+  assertions, both regenerated tables byte-identical to committed copies
+  (cmp silent). Disjointness verified by code inspection, not README
+  trust: class_census.py's primitive is class-side BFS lifting
+  (candidate_rep = rep + k*3^depth; endpoint transport endpoint + k*2^A;
+  one-death law asserted on every node BEFORE the threshold cut;
+  monotonicity structural) versus the author's word-side DFS carry
+  recursion — different enumeration direction, generation object, and
+  update primitive; the incremental rule cross-validated against raw
+  integer walks through depth 14. No report-killer found: no
+  claimed-but-unexhibited attack (every count reproduced); no
+  pass-regardless leg (each leg's failing inputs named in README and each
+  mutation control observed firing in MY reruns; the scope leg's
+  detectors compute the inventory emptiness and the arithmetic falsity,
+  and go red under the synthetic repairs "2 <= tau <= 53" and 3^21).
+  Verdict-word adjudication: `refuted-as-stated` is warranted — the
+  pinned clause (5) quantifies through τ=1 without the inventory bound
+  (named checklist mode: sequence quantifiers carry inventory bounds),
+  the promised witness does not exist there, and the frozen evidence
+  reproducibly prints a false certification range (named mode:
+  reproducibility notes are claims); with only two verdict words,
+  refutation-failed would be false, and the report honestly scopes the
+  surviving fragments (clauses (1), (2), (3)'s displayed algebra, (4)
+  census-confirmed with a repairable proof-constant defect, and (5) on
+  the repaired range 2..53) for the commissioner's grading. No
+  out-of-fence writes: `git status` shows only this node's seed tree.
+- **Label corrections:** none needed — the report's labels match its
+  evidence; `memory/state.md` records lot 3 filed / lot 4 next;
+  independence section carries the Lot 3 continuation with the four
+  isolation results and the empty inbox log (0 total, no UUIDs).
+- **Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-input hash: no tracked corpus diff, and every untracked file
+  sits under the excluded node tree — the corpus surface is untouched).
+  Exact command run:
+
+      export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1" && cd "$(git rev-parse --show-toplevel)" &&
+      { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
+        git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
+          | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
