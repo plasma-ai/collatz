@@ -9,12 +9,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T17:33:31Z
+updated: 2026-07-29T21:13:52Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
+(2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
+instrument's clause (f) -- a pure (d,g) quantity -- and its
+divergence is EQUIVALENT to sum 2^{-R_j} = infinity: the word
+decides the bank, both directions. On any stream with linear slope
+excess the series converges geometrically, so the bank is bounded;
+this holds on the face-freeze route's own fence-witness stream.
+Closes the ceiling's injection 2 in both directions at the ledger
+level, and identifies the surviving corner as L393's kill(FD)
+cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
+Machine-checked exact-integer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
