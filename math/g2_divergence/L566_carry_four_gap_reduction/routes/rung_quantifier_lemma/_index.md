@@ -6,8 +6,11 @@ desc: |
   are first-increment consumers one rung satisfies; L566
   (DEEP)/(REDUCTION) fix no rung quantifier. Weakest candidate kill
   reading: Q3U (rung and constants fixed BEFORE the orbit), owing a
-  common-rung incidence lemma. Q2 splits into finite and infinite
-  readings; every reading owes the same four base debts.
+  common-rung incidence lemma. The depth-to-rung weld is now typed
+  as the interface predicate R(O;k,s), so the Q2F and Q3U
+  surcharges are well-formed conditionals; no certificate rule
+  producing an instance is constructed. Q2 splits into finite and
+  infinite readings; every reading owes the same four base debts.
   RIDER-fenced. Tier-0 lead material.
 tags: []
 sources: []
@@ -26,8 +29,13 @@ against divergent dyadic demand, the Q3 margin ratio and its
 exact witness depths, finite exceptional-set accounting, and
 all-exponent certificates for the two RIDER fence facts --
 3^{2k_1} is never |2^A - 3^K| (sharp: 3 = |2^2 - 3^0| is), and
-<8> has index 3 in <2>. Exact integers and Fractions only;
-four mutation controls; exit 0 = green.
+<8> has index 3 in <2>. The depth-to-rung interface extension
+computes typed transported-class specimens, sample orbit depth
+events, L543(e)'s exact supply ceiling, the rung/sign dependence
+of the computed classes under L568 (BOTH SIGNS)'s split
+condition, and the reduced-conductor separation of the
+exchange-weld family. Exact integers and Fractions only; nine
+mutation controls; exit 0 = green.
 
 ***
 
@@ -79,8 +87,14 @@ lower-bound inequality on the appropriate offset window of `C_{k,s}`
 with constants `T` -- a predicate NAME only; this route must not
 invent the bound. Its shape is fixed by L568 (SHAPE UNIQUENESS):
 offset-windowed, chain-deduped, per-prime family, index-carrying.
-L568 (BOTH SIGNS) keeps the two signs separate, so no minimum pooled
-over signs or cosets appears in any reading below.
+The pricing domain is the two-prime coset family: L568 (BOTH PRIMES,
+source row L408) reads the 2-side and 3-side residual geometries as
+digit ledgers of one rational and directs consumers to price the
+coset FAMILY.
+L568 (BOTH SIGNS) splits twin from plus data exactly when `-1` is not
+in `<2>` mod D, and the readings below keep the signs separate on
+either side of that condition, so no minimum pooled over signs or
+cosets appears in any of them.
 
 **The three readings, written as schemas.**
 
@@ -111,7 +125,10 @@ clause demands Q1".**
   on ONE member of the surviving family falsifies it. Reading Q1
   into (MISSING) would strengthen the row. Read with (SHAPE
   UNIQUENESS), (RECURSIVE DOMAIN), and (BOTH SIGNS), the purchase is
-  a single valid instance in the unique surviving shape.
+  a single valid instance in the unique surviving shape. The
+  [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L568-side
+  windowed-minimum program record]] likewise states its remaining bar
+  without adding a rung quantifier to (MISSING).
 - **L567 (CONSEQUENCE) demands no Q-form; one rung advances it.**
   "One windowed coset-minimum increment advances the deep-horn
   program, the kernel-pointwise program, and this funnel
@@ -194,15 +211,112 @@ base debts, and no reading escapes one by weakening the quantifier:
   wording and L544(e) quarantines its margin, so it cannot silently
   supply this quantifier either.
 
+**The depth-to-rung weld interface (lead schema; construction
+owed).** Write
+\[
+ {\cal R}(O;k,s)
+ \quad\text{read as: }O\text{ supplies rung }k\text{ at sign }s.
+\]
+This is a predicate NAME and a certificate interface, not an
+assertion that any instance is inhabited or that a rule producing
+instances has been constructed. A certificate for one true instance
+must meet all five obligations below.
+
+- **(W-DOM).** `O` is a hypothetical divergent distinct-values
+  positive T-orbit realizing L566's CARRY face and lying on its
+  (DEEP) unbounded-depth branch; `(k,s)` is an admissible ladder
+  rung/sign pair of L568 (RECURSIVE DOMAIN), with
+  `D_k=|2^{A_k}-3^{K_k}|` and the single class
+  `C_{k,s}=s*3^{b_k}*(D_{k-1})^{-1}<2>`. The two signs are carried
+  separately: L568 (BOTH SIGNS) splits twin from plus data exactly
+  when `-1` is not in `<2>` mod `D_k`, so a certificate must name its
+  sign whether or not the two classes coincide at that conductor.
+  Multiplicity, if later needed, is a separately named object and is
+  not part of `R`.
+- **(W-EVENT).** The orbit-side input to a certificate is an actual
+  odd point `x` of `O` with an actual depth event
+  `a=d(x)=v_2(x+1)`. This is exactly L543's depth convention and
+  the event type whose density L544(a) quotes. Saying `R` holds
+  must factor through such an event; a bare rung label unsupported
+  by a depth event is not a weld.
+- **(W-COSET).** The ladder-side output of the certificate is the
+  one class `C_{k,s}` from L568 (RECURSIVE DOMAIN), at the same
+  displayed sign under L568 (BOTH SIGNS). A pooled statistic over
+  cosets or signs cannot certify `R`; such a statistic remains
+  calibration only.
+- **(W-TRANSPORT).** The certificate must identify the end-class
+  datum selected on the orbit side with the displayed S-unit class
+  `C_{k,s}`. L548 (F1 IDENTITY WELD) proves an identity only on
+  `f=1`, at conductor `3^{2k_1}`, in `4<8>`; L548 FENCES gives no
+  minimum. L567 (RIDER) therefore still requires conductor
+  transport to `D_k` or a valid index-3 descent from `<8>` to
+  `<2>`. Neither is supplied here. The open
+  [[g2_divergence/L567_deep_funnel_identification/routes/exchange_weld/_index|exchange-weld
+  route]] records a proposed non-degenerate affine alternative but
+  also records failure of its general label-closure clause; lead
+  material is not a construction of `R`. That route also records the
+  transport arm from `3^{2k_1}` as structurally empty (its degenerate
+  fibers `d_P = 1` are exactly the realized-cycle words of both
+  signs), and it lands its classes at REDUCED S-unit conductors
+  `d_P = |2^{A_P} - 3^{|P|}|/gcd` rather than at `(W-DOM)`'s
+  unreduced `D_k`: at that route's own recorded `(19,12)` pivot,
+  `d_P = 2617 = |2^{15} - 3^{9}|/5` is coprime to the rung conductor
+  `7153`, and on the declared grid `A <= 200, K <= 130` it is not
+  itself of the form `|2^A - 3^K|` (a bounded-grid specimen; no
+  all-exponent claim is made, since one would ride the Baker/EIM
+  fence of L544(d)). So a discharge of `(W-TRANSPORT)` owes, as a
+  further named dependency, EITHER a widening of `(W-DOM)`'s
+  conductor family to reduced S-unit conductors -- re-checked against
+  L568 (RECURSIVE DOMAIN), whose transport law is stated at the
+  unreduced `D_k` -- OR a `D_k <-> d_P` reduction step landed as its
+  own claim. Neither is supplied.
+- **(W-CEIL).** Whenever a proposed construction assigns a fixed
+  L543(d) Syracuse-word/arrival demand of budget `E` and scale `l`
+  to starts in `B_j`, its certificate fiber must respect L543(e)'s
+  ceiling
+  `#starts <= max(1,2^{j-E-l})`. This is a ceiling only. L545(d)
+  and L548 FENCES supply no pointwise/windowed-minimum floor, so no
+  nonemptiness or multiplicity floor is part of the schema.
+
+With that interface named, the two surcharge bridges are now
+well-formed **conditionals**:
+
+- **Q2F bridge on `R`:**
+  \[
+    \forall s\in{\cal S}_{\rm req}\ \forall O\
+    \forall E_s\subseteq{\cal K}\quad
+    E_s\ {\rm finite}\Longrightarrow
+    \exists k\notin E_s\ {\cal R}(O;k,s).
+  \]
+  Equivalently, every DEEP orbit's supplied set lies in no finite
+  exceptional set, separately on the signs the consumer requires --
+  `E_s = {k : (k,s) in E}` is the sign slice of Q2F's finite
+  exceptional set of rung/sign pairs, and it is finite because `E` is.
+  Together with Q2F this selects a nonexceptional supplied pair;
+  the aggregation and local-consumption debts remain separate.
+- **Q3U bridge on `R`, one required sign at a time:**
+  \[
+    \exists k_\ast\ge k_0\quad\forall O\quad
+    {\cal R}(O;k_\ast,s).
+  \]
+  The Q3U constants `T`, like `k*`, are fixed before `O`; L568
+  (BOTH SIGNS) requires a separate signed statement when both
+  families are advanced. This is not
+  `forall O, exists k(O)`.
+
+Neither display constructs `R`, proves either incidence statement,
+or turns `P` into a contradiction. In particular (W-TRANSPORT), the
+L401/L544(e) margin permission, and the local funnel-consumption
+implication remain named debts.
+
 **The price sheet is a partial order, not a list.** Both surcharge
-bridges quantify over "the event a DEEP orbit supplies at rung k" --
-a relation between orbits and ladder conductors that does not exist
-in this corpus until base debt 2 lands. Until the depth-to-rung weld
-is written, the Q2F cofinite-incidence lemma and the Q3U common-rung
-incidence lemma are not merely unproved, they are not yet
-STATEABLE. So neither bridge can be funded first to cheapen the
-route: both are strictly downstream of the weld, and only Q1's
-surcharge (which is empty) is orderable ahead of it. A funder
+bridges now quantify over the displayed schema `R`, so they are
+stateable as conditionals. But no inhabiting certificate rule
+satisfying (W-DOM)--(W-CEIL) is constructed: naming the socket does
+not supply the weld. Consequently neither bridge can be proved or
+funded first to cheapen the route; both are strictly downstream of
+base debt 2's construction, and only Q1's surcharge (which is empty)
+is orderable ahead of it. The funding order is unchanged. A funder
 choosing between the readings today is choosing between arithmetic
 theorems of different strength, not between cheaper and dearer
 bridges.
@@ -216,10 +330,12 @@ named hypothesis of the Q2F bridge, to be discharged by whichever
 claim fixes the ladder's generation rule.
 
 **Stateable now versus certifiable later.** Stateable now: the
-domain, the three schemas, the consumer verdicts, the Q2 split, the
-implications between the bare bound schemas, and the exact
-integer/`Fraction` comparisons under `evidence/`. NOT certifiable
-now: common-rung or cofinite incidence, the L401/L544 margin, the
+domain, the three bound schemas, the `R` interface, the two
+incidence bridges as conditionals, the consumer verdicts, the Q2
+split, the implications between the bare bound schemas, and the
+exact integer/`Fraction` comparisons under `evidence/`. NOT
+certifiable now: construction or inhabitation of `R`, common-rung or
+cofinite incidence, the L401/L544 margin, the
 3^{2k_1}-to-S-unit conductor weld, and any lower bound whatsoever.
 
 **Sign, twin, ghost, and the standing wall.** The +1 enters at the
@@ -246,10 +362,12 @@ standing wall separators
 determination neither invokes nor bypasses them, and states no kill.
 
 **What the determination does NOT do.** It proves no windowed
-minimum bound, no incidence statement, no aggregation lemma, and no
-conductor weld; it spends no margin through L544, L401, or L548. The
-route stays open because the missing lemma is still missing -- what
-changed is that its required strength class is now written down.
+minimum bound, constructs no depth-to-rung relation, proves no
+incidence statement or aggregation lemma, and supplies no conductor
+weld; it spends no margin through L544, L401, or L548. The route
+stays open because the missing lemma and the weld construction are
+still missing -- what changed is that their interfaces and required
+strength classes are now written down.
 
 **Sign-site.** This route prices where the conductor object (the
 +1's shadow) is consumed by the funnel; its lens content is the

@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-29T17:36:54Z
-updated: 2026-07-29T18:50:07Z
+updated: 2026-07-29T20:18:05Z
 ---
 
 # memory
@@ -14,10 +14,12 @@ timestamp, iteration label, central claim, verdict
 (REFUTED/SURVIVED/UNRESOLVED/NO-OP) with reason, and the
 audited-state fingerprint appended after all writes.
 
-[[state|state]]: What stands: the rung-quantifier determination and its evidence
-leg are FILED on the route card and green under every gate except
-test.sh, which fails at baseline on a pre-existing out-of-surface
-display-gate offense in L547 (radioed to parent, 2D40CC86). The
-finish decision waits on that repair.
+[[state|state]]: What stands: the rung-quantifier determination, the depth-to-rung
+weld interface R(O;k,s), and the extended 44-check evidence leg
+are FILED on the route card and green under every gate except
+test.sh, which fails at baseline on TWO pre-existing
+out-of-surface display-gate offenses (L547 and L526 pages;
+radioed with parser-verified fixes). The finish decision waits on
+those repairs or waivers.
 
 ***
