@@ -84,4 +84,103 @@ updated: 2026-07-29T17:25:00Z
   note `/.fractal/` in `.git/info/exclude` also removes node-tree files
   from the untracked stream by construction).
 
+## 12.2
+
+- **Model stamp**: Claude (Fable 5), `claude-fable-5` (attached AUDIT seat).
+- **Timestamp**: 2026-07-29T18:18:06Z (`date -u`).
+- **Iteration label**: 12.2.
+- **Central product**: the verdict-bearing report
+  `.fractal/main.collatz.g0.verify_corner_rows/report/report.md` carrying
+  final `refuted-as-stated` verdicts for L575, L573, and L574 (L576
+  explicitly `PENDING — iteration 12.3`), with the preserved
+  exact-arithmetic harness at
+  `.fractal/main.collatz.g0.verify_corner_rows/harness/` and the author
+  rerun logs under the node's `tmp/run_logs/`.
+- **Verdict**: SURVIVED — not refuted by this pass; never "verified".
+- **Reason**, each fact re-derived at this seat from disk and fresh command
+  output, never from the record's self-assessment:
+  - Record integrity: `tmp/execute/RECORD.md` first line stamps `12.2`.
+    Tracked state shows changes only under the node tree — `git status`
+    lists no `math/`, `wiki/`, `helm/`, `lean/`, or `tools/` path; no fence
+    violation.
+  - Contract, clause by clause: the report has all 27 mandated second-level
+    headings in exact order (grep of `^## `); parts (a)-(e) plus Verdict
+    filled for the three discharged rows; all 16 checklist items — the 8
+    canonical modes and 8 named patterns, labels matching
+    `wiki/nodes/verify.md` verbatim — carry explicit per-claim verdicts
+    with not-applicable filed as a verdict; verdict words spelled in full;
+    header block (vehicle, branch, pin, rooted paths) and independence
+    section (four isolation facts from command output, merge-base history
+    with the adjudicated re-base, subscription history, inbox UUID
+    `07A6E4EA` sealed-unread) complete; `## Batch ordering` states the rule.
+    The (e) sections evaluate against the parent branch's live bytes and
+    rule the batch-internal L575 citations FAILING for L573/L574 (L575
+    refuted in this report), filing the dual reading without using it to
+    rescue either row — the contract's own when-in-doubt provision.
+  - Fresh re-run by this seat (printed output read, not recorded greens):
+    `(ulimit -t 1200; python3 harness/run_all.py)` →
+    `tmp/audit/12.2-audit-harness-rerun.log`, exit 0, every leg PASS:
+    L575 counterexample + caps 114/190/49/138/328389; L573 forward-log
+    permutation closing at 1, 337,650 classes, minimum first
+    representative 154 at (5846,11), exact family/exceptional totals,
+    (2,2,16) tail lower bound > 1; L574 inventory 10,395 with 741 pairs
+    ruled non-live sharp (368 coarse), explicit (28,400) non-live,
+    staircase 150/302, 1692-digit coverage.
+  - Independent third-route spot-checks by this seat (neither author nor
+    harness code): 80-digit `decimal` computation reproduces
+    floor(T) = 11235001691093021257301 exactly, certifies 3T/2 < X* and
+    T < 2^74, and reproduces the report's quoted L574 upper bounds
+    (sharp 1.3183...e17, coarse 2.2164...e17, both < 2^58); the L575
+    counterexample re-done by hand (7*5-3 = 32, v2 = 5 vs v2(8) = 3); the
+    L573 crossing identity x = T(1 + q^t + 2 q^r Σ(2q^h)^j - 2^91 q^K)
+    re-derived from S(w) = Σ 3^{K-1-j} 2^{c_j} at this seat; the L574
+    (28,400) membership in the card's inventory re-counted
+    (Σ_{t=2}^{28}(400-t) = 10395).
+  - Attack surfaces confirmed on the pinned bytes (whitespace-normalized
+    grep of the frozen cards): "for every odd n" (L575), "Every member's x
+    therefore lies in one of 25 unit intervals" (L573), "exactly 10395
+    pairs (t, t') are live" (L574). The refutations attack the literal
+    pinned statements.
+  - Filed findings re-verified: L575 `gap_bound.py` fresh log has exactly
+    14 leg PASS lines vs 15 advertised in the frozen evidence index and
+    `main.py` (second leg 12 as advertised); L574 fresh log has 24 PASS
+    vs 25 advertised; frozen `depth2.py:14` says verbatim "Exits 0
+    always: this is a census, and its output IS the result." and contains
+    zero PASS/FAIL strings — the decoration finding is real.
+  - Report-killer hunt: no claimed-but-unexhibited attack (all three are
+    runnable legs that this seat re-ran, plus hand re-derivations); no
+    always-green leg (each harness leg pins expected values and exits 1 on
+    mismatch; README names a concrete failing input per leg, e.g. n=1
+    inside the missing L575 domain, the amended exceptional-only L573
+    sentence, removal of (28,400) or a correctly filtered census for
+    L574). The L573 counterexample's reliance on the author's base
+    certificate is a sound refutation dichotomy: if b_2 > n_2 + 1/100
+    holds the member escapes all 25 intervals; if it fails the card's own
+    certificate clause is false — refuted-as-stated either way.
+  - Radio verification: sent listing shows finding UUIDs `6BC75254`,
+    `80F9720E`, `3254A7A2`, `8C3F6007` (priority 6) and status `602877FD`
+    (priority 5, explicitly not report-ready), matching the record. Inbox
+    still lists only sealed `07A6E4EA`; subscription table empty.
+  - No tier is asserted anywhere in the report; surviving fragments are
+    named without promotion; no claim id minted.
+- **For the next PLAN**: nothing to repair from this seat. The 12.3
+  remainder stands as `memory/state.md` records: L576 dossier audit, final
+  assembly, priority-7 report-ready radio, `node finish`.
+- **Fingerprint** (recorded after all writes; exact command text ran):
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_rows/.fractal/main.collatz.g0.verify_corner_rows/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_rows/.fractal/main.collatz.g0.verify_corner_rows/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash:
+  the claim-bearing corpus surface outside memory and the node tree has
+  zero tracked diff and zero untracked files — the entire product lives
+  under the node's own tree, where the verify profile's report and harness
+  belong; their post-audit integrity is the commissioner's to grade, and
+  `/.fractal/` in `.git/info/exclude` removes node-tree files from the
+  untracked stream by construction).
+
 ***

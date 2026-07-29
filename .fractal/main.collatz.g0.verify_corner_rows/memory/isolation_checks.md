@@ -83,4 +83,33 @@ report's independence section is assembled from these rows.
   untracked; committing the node's plan, report, and harness requires
   force-adding or a commissioner ruling that the exclusion supersedes.
 
+## Iteration 12.2
+
+All four blind checks green, each read from command output:
+
+- **Committed-clean / no merge residue**: `git status` — "nothing to
+  commit, working tree clean"; no `.git/MERGE_HEAD`;
+  `git log --merges main.collatz.g0..HEAD` printed nothing.
+- **Merge-base**: `git merge-base HEAD main.collatz.g0` =
+  `6b82e35420571a4c8d0253e04c83dffd267b504e` — equal to the re-based
+  baseline above (standing pre-adjudication term; adjudicated in 12.1).
+  Base unmoved since adjudication.
+- **Pin resolves**: `git cat-file -e 92e35f094817736fc7c8477bb1625e92b324b4b0`
+  exit 0. EXECUTE extracted exactly 3,908 regular files with
+  `git archive 92e35f094817736fc7c8477bb1625e92b324b4b0` into
+  `.fractal/main.collatz.g0.verify_corner_rows/tmp/frozen_92e35f0/`;
+  every docket read and every author evidence rerun used that extraction,
+  never the working-tree claim trees.
+- **Subscription table**: `fractal radio subs` printed the header row
+  only — EMPTY, nothing auto-wired to remove.
+- **Inbox**: `fractal radio messages` — exactly one arrival, the
+  already-logged `07A6E4EA` (see above); no new arrivals, no KILL/STOP.
+  Seal intact, body unread.
+- **Seed integrity**: `grep -rn '{{' .fractal/<node>/steps/` printed
+  nothing (exit 1).
+- **Final seal check after the three verdicts**: `fractal radio subs`
+  again printed only its header (EMPTY), and `fractal radio messages`
+  again listed only unread UUID `07A6E4EA`; no body was opened and no
+  subscription was added.
+
 ***
