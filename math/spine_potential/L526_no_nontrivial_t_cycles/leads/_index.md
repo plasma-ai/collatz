@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-28T12:58:23Z
+updated: 2026-07-29T13:38:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -113,6 +113,15 @@ generate an inverse monoid of partial injections, and the Paterson universal /
 Exel tight groupoid localizes it keeping the domains as idempotents. CGH's
 pseudogroup Folner/Tarski theory makes the amenability fence well-posed; the
 tight C*-algebra houses Mori's isometries.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
+window-restricted minimum sweep -- the 2999134612042387894158
+live odd corner minima at a measured mean 3.4956 odd steps to
+death, ~2^73.2 odd steps total, ~2.5x under the full floor raise
+to X*, though the raise buys a strictly stronger artifact. Rides
+s_1 = v_2(n+1) (L575), which shows the floor-adic decoder IS the
+census (rename self-kill). Carries the corner_window door's
+numeric pre-pricing bar. Tier 0; computational evidence.
 
 ***
 
