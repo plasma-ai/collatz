@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T12:52:39Z
+updated: 2026-07-29T13:05:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -31,11 +31,10 @@ behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
 center gate (one increment pays three programs), and the generating-function
 splice's priced closure.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: Routes of L528: the face-freeze anchor form -- the H2 face freeze
-written on the anchor stream, where global cofinal tameness
-localizes losslessly to a slope condition and H2 to cofinal
-clearance resets, with the two-layer CARRY fence (ledger inert,
-finite-precision mantissa inert) and two posed sub-problems.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: end-to-end routes and reformulation
+routes to the top-density kill, per the map form of anatomy --
+the face-freeze anchor form, the board-composition path, the
+omega-core reformulation, and the PD word-class dictionary.
 
 ***
 
