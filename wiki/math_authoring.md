@@ -128,6 +128,22 @@ page is how the `wiki` CLI behaves while you write one.
   Pre-commit excludes `math/` (the wiki gates own it), so mdformat never reflows
   claim pages at commit — and never run bare mdformat over `math/` yourself: it
   backslash-escapes wikilinks; `wiki update` owns the formatting.
+- **A list line that is wholly one code span reads as blank.** Lint's
+  wrap-mangle pass masks code spans before scanning, so a wrapped continuation
+  line consisting entirely of one code span masks to whitespace -- which resets
+  the scanner's open-list state, and the NEXT `- ` item is flagged as a "Wrapped
+  list marker" (the reported line is the item after the culprit, not the
+  culprit). Wrap so every line inside a list item keeps some prose: split a long
+  inline tuple list into per-element spans joined by prose commas rather than
+  one span broken across lines.
+- **Decimal displays: fix the direction AND the marker.** `tools display-gate`
+  classifies every parsed rational display by exact arithmetic; ROUND-UP always
+  offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
+  truncation marker (`0.403...`). So "fixing" a rounded-up display by rounding
+  it down without adding the marker keeps the gate red, and counting ROUND-UP
+  lines undercounts offenses. Check a proposed fix against the parser directly
+  (`tools.core.display_extinction.scan_text('x.md', text)` -- read
+  `hit.offending`) before filing or radioing it.
 - **A heading is one line.** Never wrap a long heading by starting its
   continuation line with another `##` (at any level) -- a wrapped pair parses as
   TWO headings to every markdown reader and breaks anchors, tables of contents,
