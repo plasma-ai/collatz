@@ -23,7 +23,7 @@ updated: 2026-07-29T13:53:10Z
 distinct values, the run mass carried by runs of dwell >= c log2 j is finite
 for every c > 1/log2 3 = 0.63093 -- sharpening the location constant of
 [[g2_divergence/div/L547_logarithmic_corset/_index|L547]](d)'s enemy form
-(c > 2/3 = 0.66667): an infinite-run-mass enemy's mass rides runs of dwell
+(c > 2/3 = 0.66666...): an infinite-run-mass enemy's mass rides runs of dwell
 below c log2 j for every c above the smaller threshold.
 
 **What it rests on.** A composition of two held rows, with no new
