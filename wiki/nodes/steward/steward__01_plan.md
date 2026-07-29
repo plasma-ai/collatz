@@ -88,10 +88,10 @@ outgrown the node is the parent's to re-scope: flag it for COMMIT's outbox line
 and never self-expand -- this node spawns nothing.
 
 **Price it -- whole iterations, against the remaining budget.** The loop is
-fixed -- four attached seats on one cached thread plus the detached AUDIT line
-item -- so an iteration's price is a near-constant of this node; what varies is
-EXECUTE's magnitude. Confirm the remaining budget (see Context) covers this
-iteration whole plus a wind-down COMMIT in reserve -- a steward that dies
+fixed -- four attached seats on one cached thread plus the detached EXECUTE
+line item -- so an iteration's price is a near-constant of this node; what
+varies is EXECUTE's magnitude. Confirm the remaining budget (see Context) covers
+this iteration whole plus a wind-down COMMIT in reserve -- a steward that dies
 between EXECUTE and AUDIT ships an unaudited product. When less than one whole
 iteration remains, the target IS the wind-down: reconcile every surface to its
 honest state and let COMMIT report it. Trim scope to fit, never the audit or the
@@ -100,8 +100,9 @@ gates.
 Create the plan with `fractal plan init --name=<short_descriptive_name>`
 (snake_case) -- it seeds a `# $ITER_REF <title>` heading and prints the path --
 and write the plan below the heading: target, done-condition, fences, price, and
-where the relevant artifacts live. EXECUTE works from this plan and the detached
-AUDIT reads it cold from `$PLANS_DIR`, so it must stand without this session.
-Re-read it against the budget and any blockers in memory, and trim to fit before
-moving on.
+where the relevant artifacts live. The detached EXECUTE reads this plan cold
+from `$PLANS_DIR` -- the plan is its complete brief, every input named or
+inlined -- and the attached AUDIT audits the product against it, so it must
+stand without this session. Re-read it against the budget and any blockers in
+memory, and trim to fit before moving on.
 ```

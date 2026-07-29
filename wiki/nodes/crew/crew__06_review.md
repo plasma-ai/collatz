@@ -69,7 +69,7 @@ never a recollection. A missing, stale, or wrong-model record FAILS: its
 claim never moves. Whatever subset fails, the step never stops: both movements
 run over what remains, and the grind never moves in-thread to fill the gap.
 
-**Movement one -- pick the central claim and try to REFUTE it, before anything
+**Movement one -- pick the central claim and REFUTE it, before anything
 files.** The subject is the surviving drafts under
 `$NODE_DIR/tmp/converge/promote/` and `$NODE_DIR/tmp/resolve/promote/`, the
 records beside them, and any tracked diff already present -- `git status`,
@@ -172,7 +172,7 @@ product composes with: the standing claims a surviving result now connects to
 and the path it shortens -- or that it connects to nothing yet, said plainly.
 A composition that could reach the kill does not die in this record: file it
 as a map-lead on the kill shell's ladder in the map grammar of
-`wiki/anatomy.md` -- a numbered chain, one link per entry argued in a
+`wiki/anatomy.md` -- a numbered list, one link per entry argued in a
 paragraph, held links labeled with live tiers, gaps named with owners --
 and where a landed result closes a charted gap, flip that map link to held
 in this same filing pass. A corpus that only gains rows is not
@@ -180,13 +180,14 @@ gaining ground; the connection named here is pose material the next PLAN
 spends.
 
 **Tier honesty and promotion staging.** This step earns no tier and nodes never
-self-promote: a claim goes load-bearing only through the late bulletproof gate
--- an isolated verify child or an operator workflow. Stage survivors mature
-enough for that gate as a promotion-candidates list in the post-mortem below,
-for the NEXT PLAN to price a verify child -- flag, never fire. Staging is the
-default for survivors: one held back names the maturity it lacks, and a claim
-the route ahead leans on left unstaged is a steer defect -- nothing settles
-into tier-0 comfort. Never state a tier without its `math/lemmas.md` row
+self-promote: a claim's tier -- and its consumption from outside the authoring
+subtree -- comes only through the late bulletproof gate -- an isolated verify
+child or an operator workflow. Stage survivors mature enough for that gate
+as a promotion-candidates list in the post-mortem below, for the NEXT PLAN
+to price a verify child -- flag, never fire. Staging is the default for
+survivors: one held back names the maturity it lacks, and a claim the route
+ahead leans on left unstaged is a steer defect -- nothing settles into
+tier-0 comfort. Never state a tier without its `math/lemmas.md` row
 (foundations cite ledger rows per your pointer block); Tier-0 language for
 everything not yet gated.
 

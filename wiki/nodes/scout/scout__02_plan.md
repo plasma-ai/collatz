@@ -114,8 +114,8 @@ dead" are not.
 
 **Pick the survey question.** One sharp question per survey, serving the
 parent's current frontier and framed for depth: the fan-out goes DEEP on
-creative ideas, far-reaching connections, and crazy theories -- genuinely trying
-to solve, unpolished but never shallow. Prefer the question whose best answer
+creative ideas, far-reaching connections, and crazy theories -- attacking to
+solve, unpolished but never shallow. Prefer the question whose best answer
 would be a breakthrough -- the reframing, the new invariant, the bridge from a
 foreign field: this problem will not fall to sharper bookkeeping on known
 routes, and the scout is where the tree hunts the arguments the problem has not

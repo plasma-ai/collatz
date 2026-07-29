@@ -56,8 +56,9 @@ left no work products on its branch is a failure to investigate -- confirm its
 agents actually ran and produced output -- never a win to book; a child at its
 cap with nothing produced is a stall, not a finish. Then steer:
 
-- **Over-spend calls land now, not at a child's cap.** NODE.md's
-  active-management law owns the rein-in basics; the census adds the timing --
+- **Over-spend calls land now, not at a child's cap.** The rein-in basics:
+  read the child's latest plan and spend row, then re-price, narrow, or kill
+  by NODE.md edit or radio, the decision recorded; the census adds the timing --
   decide this iteration -- and the re-price: a child whose scope legitimately
   grew gets re-priced rather than left to silently overshoot.
 - **Kill stalled children.** Slowness with progressing output is fleet load,
@@ -108,13 +109,13 @@ never ride implicitly:
 - **`--step-timeout` on every init** -- one wedged invocation otherwise stalls
   the child's loop forever while its subtree spends unmanaged. The timeout is
   hang defense, never a pace-setter: an attack-seat timeout (the detached
-  ATTACK, CONVERGE, and RESOLVE; a scout's EXPERIMENT) is NEVER under 30m --
-  long uninterrupted attack turns are where breakthroughs happen. Managers run
-  ~2h; start a fresh leaf at ~1h and lengthen its max toward ~2h as it
-  demonstrates discretion at choosing long vs short work. Tightening toward
-  the 30m floor takes truly terrible discretion (a child that just times out
-  every step) -- a retune event that should essentially never happen, never a
-  default.
+  ATTACK, CONVERGE, and RESOLVE; a scout's EXPERIMENT; a steward's EXECUTE) is
+  NEVER under 30m -- long uninterrupted attack turns are where breakthroughs
+  happen. Managers run ~2h; start a fresh leaf at ~1h and lengthen its max
+  toward ~2h as it demonstrates discretion at choosing long vs short work.
+  Tightening toward the 30m floor takes truly terrible discretion (a child
+  that just times out every step) -- a retune event that should essentially
+  never happen, never a default.
 - **`--no-sync` on every init** -- sync mode is retired fleet-wide: each loop's
   canonical SYNC step is the thread's radio contact. Steering by radio lands at
   the child's next SYNC; the scout's weave remains a line item of its priced
@@ -149,7 +150,7 @@ never ride implicitly:
   wins; cite, never re-prove), and this commit-authorization sentence verbatim:
   "The objective explicitly authorizes creating git commits on this node's
   branch at the COMMIT step, and mid-iteration when a step calls for it;
-  pushing is never authorized."
+  running git push yourself is never authorized."
 
 **Verify every spawn before booking it.** For each child spawned this
 iteration:
@@ -160,20 +161,21 @@ iteration:
    (ATTACK), `claude`/`claude-opus-5` (CONVERGE), `claude`/`claude-fable-5`
    (RESOLVE); any other reading is a defective seed. The child's compact seed
    block byte-compares equal to the parent's own block -- the definitive
-   fidelity check behind the three greps. On any freshly extracted seed (a
+   fidelity check behind node_authoring's three greps (sentinel heading,
+   masthead first line, Kafka opener). On any freshly extracted seed (a
    scout's or a steward's, or a re-seeded file), byte-diff each deployed step
    file WHOLE against its canonical fence -- extract per `node_types.md`
    (extraction matches the opening fence's own length) and `diff` -- a
    frontmatter read alone lets body drift ship; on a steward seed the only
    lawful divergence is the filled slot lines, so read the diff and confirm it
    is exactly the fills.
-2. Codex wiring, on codex-backed children only (any child whose steps pin
-   `agent: codex` -- crew children's ATTACK, and the scout's EXPERIMENT; verify,
-   kernel, and compute children have no codex surface and skip this check): the
-   child's `.codex/math_prompt.md` exists and is byte-identical to the
-   codex_math_instructions fence (extract per `node_types.md`, then `cmp`), and
-   its `config.toml` carries `model_instructions_file = "math_prompt.md"` ABOVE
-   the first `[section]` header -- below it the key lands inside that table,
+2. Codex wiring, on codex-backed children -- every child has one: crew
+   children's ATTACK, the scout's EXPERIMENT, and every steward's EXECUTE
+   all pin `agent: codex`: the child's `.codex/math_prompt.md` exists and
+   is byte-identical to the codex_math_instructions fence (extract per
+   `node_types.md`, then `cmp`), and its `config.toml` carries
+   `model_instructions_file = "math_prompt.md"` ABOVE the first
+   `[section]` header -- below it the key lands inside that table,
    silently names nothing, and the child attacks on the stock persona. Codex
    fail-closes on a missing file; only the bytes tell you which failure you
    have.

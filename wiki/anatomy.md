@@ -247,28 +247,29 @@ independent value graduates to its own claim and is linked.
 ## Evidence
 
 `main.py` is deterministic, states what it checks, exits nonzero on failure, and
-documents expected runtime; `--quick`/`--full` where a full run is expensive.
-Every file in `evidence/` has exactly one legal home: `util/` is Python only;
-`assets/` holds hand-placed inputs `main.py` reads (fixtures, pinned data —
-inputs are part of the claim and fair game for a verifier's scrutiny); `output/`
-contains exactly what `main.py` writes when it runs — nothing else may exist
-there. A claim may additionally carry `evidence/verify/`: independent
-verification legs written by the claim's fresh-context verifier (an alternative
-derivation or construction, written blind from the statement and preserved
-runnable) — they follow the same law as `main.py` legs (deterministic, exit 0 =
-green). A verify leg is a frozen verification record, not a continuously gated
-check: the per-commit batteries run a claim's primary `main.py`, and verify legs
-re-run at the ceremonies that touch their claim — adoption, promotion,
-re-verification, un-staling. Verify legs are **maintained, never re-derived**:
-mechanical maintenance — paths, filenames, comments, self-containment repairs —
-is legal and lives in git like every other edit, but the checks themselves are
-never edited; a check that needs changing gets a new leg (or dies honestly),
-never a quiet patch. Provenance is the origin commit and the diff history
-against it — no hashes, no seals. (The `_index.md` cards the wiki tooling
-maintains throughout are tool-owned and exempt from the legal-home rule.)
-Committing `output/` is a courtesy snapshot of one run, carrying zero
-evidentiary weight: the philosophy is to make verification on the reader's
-machine as frictionless as possible, not to exhibit bytes produced on ours.
+documents expected runtime; `--quick` where a full run is expensive (the default
+run is the full check). Every file in `evidence/` has exactly one legal home:
+`util/` is Python only; `assets/` holds hand-placed inputs `main.py` reads
+(fixtures, pinned data — inputs are part of the claim and fair game for a
+verifier's scrutiny); `output/` contains exactly what `main.py` writes when it
+runs — nothing else may exist there. A claim may additionally carry
+`evidence/verify/`: independent verification legs written by the claim's
+fresh-context verifier (an alternative derivation or construction, written blind
+from the statement and preserved runnable) — they follow the same law as
+`main.py` legs (deterministic, exit 0 = green). A verify leg is a frozen
+verification record, not a continuously gated check: the per-commit batteries
+run a claim's primary `main.py`, and verify legs re-run at the ceremonies that
+touch their claim — adoption, promotion, re-verification, un-staling. Verify
+legs are **maintained, never re-derived**: mechanical maintenance — paths,
+filenames, comments, self-containment repairs — is legal and lives in git like
+every other edit, but the checks themselves are never edited; a check that needs
+changing gets a new leg (or dies honestly), never a quiet patch. Provenance is
+the origin commit and the diff history against it — no hashes, no seals. (The
+`_index.md` cards the wiki tooling maintains throughout are tool-owned and
+exempt from the legal-home rule.) Committing `output/` is a courtesy snapshot of
+one run, carrying zero evidentiary weight: the philosophy is to make
+verification on the reader's machine as frictionless as possible, not to exhibit
+bytes produced on ours.
 
 A claim legitimately carried by two or more independent probes — where the
 independence is the point — takes the multi-probe shape: per-probe
@@ -323,7 +324,9 @@ so a page always discloses what its kernel proof rides on. A claim's `lean:`
 field names its fully qualified declaration; the reference linter's forward
 check verifies it against the manifest for tier-2 claims only — a `lean:` pin on
 a claim below tier 2 (a partial-warrant or vocabulary-landing pin) is not
-linter-checked and rests on source grep.
+covered by the forward check — a pin naming no surfaced declaration rests on
+source grep, while a claim that surfaces in the manifest has its pin gated by
+the backward check at any tier.
 
 ## Naming
 

@@ -55,7 +55,10 @@ did -- and check, lead by lead:
   rides a surviving grade's row, and the grades-travel bullet below reads that
   field, never a fourth verdict. An ungraded lead means REVIEW was cut short --
   grade it now, under REVIEW's grading rules; never commit a half-graded
-  ledger, and never let an ungraded lead ride as an implicit survivor.
+  ledger, and never let an ungraded lead ride as an implicit survivor. One
+  carve-out: an ungraded not-surveyed row naming its angle and manifest
+  status is ledger debt the next PREPARE reads -- never an ungraded lead to
+  grade here.
 - Every grade cites evidence that exists on disk at the cited in-repo path. A
   lead whose evidence is missing is a survey defect to record as such, never a
   lead to keep.

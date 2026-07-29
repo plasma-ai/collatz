@@ -32,9 +32,10 @@ A node's loop is its step files, run in filename order (`00-`, `01-`, ...) from
 design: an ordered sequence of seats, each seat carrying a fixed run mode
 (attached or detached) and a fixed model pin. The pins are fixed per
 `helm/orders.md`: pin changes are canon revisions, made between campaigns from
-the accomplishments ledger (`CAPTAIN.md`), never mid-run. Fleet-wide evidence
-accrues in that ledger — the operator's file, read by no node; direction to
-running nodes travels by radio, never through that file.
+the operator's accomplishments ledger, never mid-run. Fleet-wide evidence
+accrues in that ledger — the operator's own record, kept outside the committed
+tree and read by no node; direction to running nodes travels by radio, never
+through that ledger.
 
 **Attached and detached, defined once.** An attached step runs in the node's
 live loop cadence — interactive, operator-visible, part of the session the
@@ -53,12 +54,12 @@ Attachment earns work whose value comes from judgment applied against live state
 iteration, management, the commit gate. A detached step cannot ask questions, so
 its dispatching plan must pose everything it needs; an attached step can, so it
 carries the steering. Run length is protected law: an attack seat's step timeout
-(ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT) is never set under 30
-minutes, and a spawner lengthens a child's max — up to about 2 hours — as the
-child demonstrates discretion at choosing long against short work; long
-uninterrupted attack turns are where breakthroughs happen, and nothing in this
-canon trains a node toward short ones. The sizing mechanics are the crew MANAGE
-page's.
+(ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT, the steward's EXECUTE) is
+never set under 30 minutes, and a spawner lengthens a child's max — up to about
+2 hours — as the child demonstrates discretion at choosing long against short
+work; long uninterrupted attack turns are where breakthroughs happen, and
+nothing in this canon trains a node toward short ones. The sizing mechanics are
+the crew MANAGE page's.
 
 **Fence conflicts resolve toward containment.** When a plan's done-condition and
 a step's containment rule name incompatible product paths, literal simultaneous
@@ -72,15 +73,15 @@ rule is what tells a conforming run from an improvisation.
 detached on fable-5 by design: orientation is the loop's highest-token,
 lowest-judgment step — parent merges, diff sweeps, NODE.md re-reads — and
 running it detached keeps the attached session's context for the mathematics.
-Three disciplines make the detachment safe. PREPARE's entire product is its
-written boundary artifact — the deltas brief in the node's tmp, the ONLY carrier
-across the step boundary; nothing rides session memory. Substantive merge
-conflicts are PARKED fail-loud for attached PLAN — the deterministic rules apply
-detached, judgment never does. And PLAN spot-checks the brief against raw diff
-stats, so a thin brief is caught before it steers the iteration. A node whose
-briefs keep missing load-bearing deltas records the misses in its memory and
-radios its parent — canon-revision evidence for the operator's ledger, never a
-license to re-pin mid-run.
+Three disciplines make the detachment safe. PREPARE's product is on disk — the
+deltas brief in the node's tmp, with its parked-conflict and trajectory records
+in node memory; nothing rides session memory across the step boundary.
+Substantive merge conflicts are PARKED fail-loud for attached PLAN — the
+deterministic rules apply detached, judgment never does. And PLAN spot-checks
+the brief against raw diff stats, so a thin brief is caught before it steers the
+iteration. A node whose briefs keep missing load-bearing deltas records the
+misses in its memory and radios its parent — canon-revision evidence for the
+operator's ledger, never a license to re-pin mid-run.
 
 ## The fixed crew loop
 
@@ -106,15 +107,16 @@ The crew loop is nine steps, fixed:
 - `08-COMMIT` — attached, fable-5 — the commit and the gated finish.
 
 Effort is pinned in every fence beside the model, set by the seat: the attack
-seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT — run
-`effort: max`, the campaign-proven depth for the long detached grinds, and every
-other seat runs `effort: xhigh`. The loop is fixed: no menus, no optional steps,
-no per-node reshaping — a crew node's steps are these nine files, and a leaf's
-are eight. The one structural condition is MANAGE: required unless the node is a
-leaf, decided by structure, never judgment — a node with children, or a spawn
-allowance it may yet use, keeps it; a leaf has nothing to manage, and its seed
-drops that one file. REVIEW is unconditional, and its audit movement runs first
-in every iteration, however small: law compliance is not a judgment call.
+seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT, the
+steward's EXECUTE — run `effort: max`, the proven depth for the long detached
+grinds, and every other seat runs `effort: xhigh`. The loop is fixed: no menus,
+no optional steps, no per-node reshaping — a crew node's steps are these nine
+files, and a leaf's are eight. The one structural condition is MANAGE: required
+unless the node is a leaf, decided by structure, never judgment — a node with
+children, or a spawn allowance it may yet use, keeps it; a leaf has nothing to
+manage, and its seed drops that one file. REVIEW is unconditional, and its audit
+movement runs first in every iteration, however small: law compliance is not a
+judgment call.
 
 Two cold inheritance passes sit in the attack, and they answer the same charge
 at different depths: CONVERGE verifies every claim of the attack product at its

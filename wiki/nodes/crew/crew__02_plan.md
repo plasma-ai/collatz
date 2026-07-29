@@ -60,14 +60,15 @@ leftover convergence record blessing it is the second. Both are planning
 evidence from the dead iteration, never this run's output -- the `$ITER_REF`
 stamps on their first lines are what the downstream steps check.
 
-**Collect the orientation -- PREPARE ran detached.** Its entire product is the
-deltas brief at `$NODE_DIR/tmp/prepare_deltas.md`; nothing else crossed the step
-boundary. Read it, confirm its first line carries the current `$ITER_REF` --
-`tmp/` scratch persists across iterations and PREPARE can die on its step
-timeout like any detached seat, so a brief that is absent or carries a stale
-stamp is the previous iteration's orientation and a PREPARE failure: record it
-in node memory, and re-derive the orientation yourself from `git log` and
-`git diff` directly (parked-conflict and trajectory records also land in
+**Collect the orientation -- PREPARE ran detached.** Its product on disk is the
+deltas brief at `$NODE_DIR/tmp/prepare_deltas.md`, with parked-conflict and
+trajectory records beside it in `$MEMORY_DIR`; nothing rides session memory
+across the step boundary. Read it, confirm its first line carries the current
+`$ITER_REF` -- `tmp/` scratch persists across iterations and PREPARE can die on
+its step timeout like any detached seat, so a brief that is absent or carries
+a stale stamp is the previous iteration's orientation and a PREPARE failure:
+record it in node memory, and re-derive the orientation yourself from `git log`
+and `git diff` directly (parked-conflict and trajectory records also land in
 `$MEMORY_DIR`), never plan from a stale brief. Then spot-check it against the
 raw diff stats: using the pre-merge hash the brief records, run
 `git log --oneline <hash>..HEAD` and
@@ -176,26 +177,26 @@ own decomposition skip the survey.
 **Decompose before doing -- decision spoken aloud.** If `$MAX_DEPTH`,
 `$MAX_CHILDREN`, and `$MAX_DESCENDANTS` are not `0`, evaluate whether the work
 ahead has separable parts that child nodes should own -- and write the decision
-into the plan explicitly against the spawn triggers in NODE.md above: which
-triggers fire, which do not, and therefore what spawns and what stays with this
-node. Do not restate the triggers -- name the call you made against them. Name
-the shape: AND pieces (one child per needed piece; you integrate) versus OR
-routes (one child per route; first landing wins and MANAGE winds the losers
-down). For complex goals, plan as a manager -- a plan that spawns contains the
-actual spawn commands, not deferred TODOs, and every command carries its
-explicit `--max-cost` priced from your remaining budget (for a crew child, a
-whole number of fully priced fixed-loop iterations plus wind-down and reserve --
-a crew that can die between ATTACK and CONVERGE wasted the attack), its step
-profile, and its `--step-timeout` (attack-seat timeouts never under 30m; size
-longer -- up to ~2h -- for demonstrated discretion, per MANAGE's sizing law);
-nothing rides a default. MANAGE executes the
-spawns. There is no plan without a pose: 03-ATTACK runs unconditionally and
-reads the plan cold, so every plan, however management-heavy, carries an
-explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
-absent -- and smaller means a tighter question at the same height, never a
-lower aim. And a docket in children's hands never empties this one: while a
-lane is in flight the pose draws from what remains -- the subtree's
-filed-but-ungraded product to verify, an open claim in scope to refute,
+into the plan explicitly against the decomposition guidance in NODE.md above --
+where the commission names spawn triggers, which fire, which do not -- and
+therefore what spawns and what stays with this node. Do not restate the triggers
+-- name the call you made against them. Name the shape: AND pieces (one child
+per needed piece; you integrate) versus OR routes (one child per route; first
+landing wins and MANAGE winds the losers down). For complex goals, plan as a
+manager -- a plan that spawns contains the actual spawn commands, not deferred
+TODOs, and every command carries its explicit `--max-cost` priced from your
+remaining budget (for a crew child, a whole number of fully priced fixed-loop
+iterations plus wind-down and reserve -- a crew that can die between ATTACK and
+CONVERGE wasted the attack), its step profile, and its `--step-timeout`
+(attack-seat timeouts never under 30m; size longer -- up to ~2h -- for
+demonstrated discretion, per MANAGE's sizing law); nothing rides a default.
+MANAGE executes the spawns. There is no plan without a pose: 03-ATTACK runs
+unconditionally and reads the plan cold, so every plan, however
+management-heavy, carries an explicit attack pose -- on a heavy-MANAGE iteration
+the pose is smaller, never absent -- and smaller means a tighter question at the
+same height, never a lower aim. And a docket in children's hands never empties
+this one: while a lane is in flight the pose draws from what remains -- the
+subtree's filed-but-ungraded product to verify, an open claim in scope to refute,
 the standing rows to compose (wiring or filing what the composition
 exposes, per `wiki/weaving.md`'s standing hunt), the published frontier to
 survey against the standing pose -- and a plan whose pose amounts to waiting

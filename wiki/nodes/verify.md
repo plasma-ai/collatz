@@ -17,11 +17,11 @@ updated: 2026-07-24T21:07:58Z
 The commissioning ceremony behind [[anatomy]]'s tier law: tier 1 is earned by
 surviving an independent, fresh-context adversarial verification charged to
 refute the claim, and this page is the machinery of that pass. The author's own
-hygiene — an in-loop detached AUDIT step, a tandem exchange — can demote a
-claim, never promote it; the isolated vehicle commissioned here — a verify child
-or an operator-run verification workflow, per Vehicle isolation below — is the
-only road up. Nothing on this page carries route or approach information: any
-manager at any depth may run the ceremony.
+hygiene — an in-loop AUDIT step, a tandem exchange — can demote a claim, never
+promote it; the isolated vehicle commissioned here — a verify child or an
+operator-run verification workflow, per Vehicle isolation below — is the only
+road up. Nothing on this page carries route or approach information: any manager
+at any depth may run the ceremony.
 
 ## When to commission
 
@@ -68,9 +68,9 @@ deliberately not subscribed to anything — verify your subscription table is
 EMPTY at your first PLAN, unsubscribe anything auto-wired, record the check in
 your report, and do not subscribe to any channel before your verdict is filed."
 The parent-side post-start check (unsubscribe anything auto-wired, verify zero
-rows, record it in the commissioning record) is advisory defense-in-depth — run
-it, but never treat it as sufficient alone. When subscription rows are found
-late, read-forensics decide: zero messages consumed means the blind held
+rows, record it in the commissioning record) is an advisory backstop — run it,
+but never treat it as sufficient alone. When subscription rows are found late,
+read-forensics decide: zero messages consumed means the blind held
 (caught-and-fixed, recorded); nonzero means contamination, and the verdict
 requires a replacement verifier. Tandem cross-subscription is a recipe for
 tandem siblings only — never pattern-match it onto verifiers.
@@ -243,8 +243,8 @@ them, since the grader reads the report.
 
 A pass earns tier only when run by a named isolated vehicle — a spawned verify
 child under this charter, or an operator-run verification workflow — never a
-step of the author's own loop (an in-loop CONVERGE or RESOLVE, or the detached
-AUDIT), whatever the model split. The tier assertion names the vehicle; an
+step of the author's own loop (an in-loop CONVERGE or RESOLVE, or the steward's
+own AUDIT), whatever the model split. The tier assertion names the vehicle; an
 assertion whose named pass is a loop step is invalid on sight.
 
 ## Audit checklist — the canonical failure modes

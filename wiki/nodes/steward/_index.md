@@ -2,15 +2,15 @@
 name: nodes/steward
 desc: |
   The steward type — the one template for every non-crew, non-scout
-  node: five canonical step fences (PREPARE, PLAN, EXECUTE, AUDIT
-  detached, COMMIT), all fable-5 at xhigh, deployed byte-exact with
-  four named slots fixed by commissioning profile (verify, kernel,
-  compute, general). AUDIT is mandatory on every steward; PREPARE is
-  always present, its behavior the profile's.
+  node: five canonical step fences (PREPARE, PLAN, EXECUTE
+  detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed
+  byte-exact with four named slots fixed by commissioning profile
+  (verify, kernel, compute, general). AUDIT is mandatory on every
+  steward; PREPARE is always present, its behavior the profile's.
 tags: []
 sources: []
 created: 2026-07-25T01:15:33Z
-updated: 2026-07-25T23:32:15Z
+updated: 2026-07-29T07:11:24Z
 ---
 
 # nodes/steward
@@ -28,12 +28,14 @@ first, foundations re-read live, and the iteration's target posed with a
 disk-checkable done-condition, priced in whole iterations.
 
 [[nodes/steward/steward__02_execute|steward__02_execute]]: The steward's mission
-seat: the per-commission charge slot, then the universal discipline — stamped
-incremental record, printed artifacts over exit codes, bounded searches, fences
-held, surface left gate-clean.
+seat, detached on the attack model (gpt-5.6-sol at max): the per-commission
+charge slot worked cold from PLAN's brief, then the universal discipline —
+stamped incremental record, printed artifacts over exit codes, bounded searches,
+fences held, surface left gate-clean.
 
 [[nodes/steward/steward__03_audit|steward__03_audit]]: The steward's mandatory
-detached audit, before COMMIT every iteration: cold refutation of the central
+attached audit, before COMMIT every iteration — fable auditing the detached
+attack model's product, the crew REVIEW pattern: refutation of the central
 product per the profile's focus fill, verdict landed in the audit ledger the
 moment reached, the audited-state fingerprint computed last as COMMIT's
 finish-gate token.
@@ -66,8 +68,9 @@ copies its fills verbatim, and authors exactly one slot, EXECUTE_CHARGE, per its
 contract. Stewards are `--no-sync` single-mission leaves: no SYNC step (radio
 rides PREPARE where the profile allows it — the verify profile's inbox stays
 sealed — and the COMMIT outbox line), no MANAGE (stewards spawn nothing),
-NODE.md carrying the mission and the completion bar. Every seat pins
-`agent: claude` / `model: claude-fable-5` / `effort: xhigh` — no steward step is
-an attack seat. Verify commissioning (isolation, subscriptions, the report
-contract, pricing) remains [[nodes/verify|verify]]'s ceremony; the template is
-the step law under it.
+NODE.md carrying the mission and the completion bar. EXECUTE — the one attack
+seat — pins `agent: codex` / `model: gpt-5.6-sol` / `effort: max`, detached;
+every other seat pins `agent: claude` / `model: claude-fable-5` /
+`effort: xhigh`, attached. Verify commissioning (isolation, subscriptions, the
+report contract, pricing) remains [[nodes/verify|verify]]'s ceremony; the
+template is the step law under it.

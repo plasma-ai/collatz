@@ -38,20 +38,21 @@ after. Transfer identities are named by their carrying claims, never from memory
 of a richer catalogue. The live carriers: the T = F identity, on the cycles
 chapter's identity package (L371 — the cell threshold T = 3^K/Delta and the cell
 floor F = T(1 - (2/3)^K), exact at every cycle cell of both signs, with T - F =
-2^K/Delta > 0 and the strip [F, T] closed at the integer level); the floor-adic
-pinch, on the cycles chapter's corner-cell bottom slice (L369 — the floor-adic
-congruence forced on cycle minima near the floor, the transfer the tower
-chapter's return kills invoke by name); and the zero-run dictionary and the
-two-prime coset minimum, both on the divergence chapter's coset-minimum
-reduction (L568 — the 2-adic digits of -b/D have zero-run at offset t of length
-exactly v_2(b_t), and the 2-side and 3-side residual geometries are digit
-ledgers of one rational, jointly capped by the \<2,3>-coset minimum). The sign
-axiom's exhibit is the wall chapter's sign-datum pair (L146/L147): the
-backward-window inequality 2^E v_0 > q^r holds for every backward chain at c =
-+1 and fails at c = -1 — a pinch with its sign site named. An attack naming an
-identity no claim here carries is aiming with vapor — and the cure is minting,
-never retreat: a new transfer identity joins the arsenal by being proved and
-filed as its own carrying claim, then aimed with.
+2^K/Delta > 0 and the strip [F, T] closed at the integer level outside L371's
+exactly classified inhabited exceptions); the floor-adic pinch, on the cycles
+chapter's corner-cell bottom slice (L369 — the floor-adic congruence forced on
+cycle minima near the floor, the transfer the tower chapter's return kills
+invoke by name); and the zero-run dictionary and the two-prime coset minimum,
+both on the divergence chapter's coset-minimum reduction (L568 — the 2-adic
+digits of -b/D have zero-run at offset t of length exactly v_2(b_t), and the
+2-side and 3-side residual geometries are digit ledgers of one rational, jointly
+capped by the \<2,3>-coset minimum). The sign axiom's exhibit is the wall
+chapter's sign-datum pair (L146/L147): the backward-window inequality 2^E v_0 >
+q^r holds for every backward chain at c = +1 and fails at c = -1 — a pinch with
+its sign site named. An attack naming an identity no claim here carries is
+aiming with vapor — and the cure is minting, never retreat: a new transfer
+identity joins the arsenal by being proved and filed as its own carrying claim,
+then aimed with.
 
 The lens also scopes the wall, so it is neither under- nor over-applied.
 Twin-refutation covers exactly what the twin's cycles falsify: cycle-kills and
@@ -95,8 +96,8 @@ Three executable forms:
   growing with x — constant-blindness kills any mechanism reading only the
   growing terms.
 
-Calibration: the single most lethal instrument of the ideation campaigns — a
-quarter of all audited clusters died to it.
+Calibration: the single most lethal instrument on the record — a quarter of
+audited clusters die to it.
 
 ## The rename-of-live-lane novelty test
 
@@ -117,9 +118,9 @@ rigor (independent refutation) certifies that a derivation is correct; only a
 literature pass certifies that it is new, because a correct re-derivation
 survives every refutation attempt ever mounted at it. Attacks on named classical
 objects therefore survey the outside literature at PLAN time and target the
-published frontier, never a self-derived baseline. Calibration: a tree once
-rigorously re-derived published work without noticing — every internal pass was
-green, and none could have caught it.
+published frontier, never a self-derived baseline. Calibration: internal passes
+cannot catch a correct re-derivation — a tree that rigorously re-derives
+published work runs every refutation attempt green, and none could catch it.
 
 ## The creature test (wall-blindness audit)
 
@@ -170,16 +171,16 @@ compute, and priced the rest.
 Statistics over orbit ensembles must deduplicate merged orbits before hypothesis
 testing — forward orbits merge, so raw per-seed counts multiply the same event
 and manufacture significance. Calibration: 273 apparent Bonferroni exceedances
-dissolved to zero under dedup in the sign-asymmetry hunt (the corpus knows this
+dissolve to zero under dedup in the recorded totals (the corpus knows this
 practice as merged-orbit dedup; the wall chapter's unexecuted-portfolio riders
 and the divergence chapter's banked-instrument riders bind it on their consumers
 by name). The same discipline governs assignment: dedupe parallel work BEFORE
-maximum-effort spend — redundancy was the dominant failure mode of the largest
-proposal fleet (two-thirds of refusals), including mutual-redundancy deaths
-where two correct derivations of the same fact annihilated rather than
-reinforced. One assignment rule rides with this: enemy-construction work stakes
-its claims on WITNESSES — which clear as exhibits — never on relocalization
-theses, which read as indirection.
+maximum-effort spend — redundancy is the dominant failure mode of large proposal
+fleets (two-thirds of refusals in the recorded totals), including
+mutual-redundancy deaths where two correct derivations of the same fact
+annihilated rather than reinforced. One assignment rule rides with this:
+enemy-construction work stakes its claims on WITNESSES — which clear as exhibits
+— never on relocalization theses, which read as indirection.
 
 ## Composition over search
 
@@ -233,8 +234,8 @@ Two rulings, binding on any minting workflow: (i) no claim mints while a
 verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
 follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
 carries its fences, caps, and conditionals verbatim, never a strengthened
-paraphrase. Both rulings were paid for by demotions in which the defect was
-flagged before minting and the mint carried the flagged text anyway.
+paraphrase. Both rulings price one defect class: a mint carrying text a verifier
+had already flagged.
 
 Fleet design, run startup sequencing, and node conventions are the node canon's
 (wiki/nodes/); pre-registration needs no separate mechanics — anatomy.md's

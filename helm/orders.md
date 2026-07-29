@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
-updated: 2026-07-24T20:35:56Z
+updated: 2026-07-29T06:38:11Z
 ---
 
 # orders
@@ -30,15 +30,15 @@ closer to falling, with every mile of road bought staying bought. The floor is
 read only when the budget beaches the ship; every plan at every depth orients on
 home.
 
-## Current commission: the full campaign
+## Current commission: the solve campaign
 
 Solve the problem. The corpus stands rebuilt from first principles under the law
 of `wiki/anatomy.md` — claims the fundamental object, approaches their ladder of
 leads, routes, and doors, the mathematics in `math/`, the ship's method in
 `wiki/`, the kernel in `lean/`, tooling in `tools/`, the literature in
 `math/library/` — and the program charter is `helm/ledger.md`: the fleet sails
-at the conjecture itself, under the crew canon of `wiki/nodes/`, hunting the
-breakthroughs the Mission names.
+at the conjecture itself on the sponsor's go, under the crew canon of
+`wiki/nodes/`, hunting the breakthroughs the Mission names.
 
 ## Standing orders
 
@@ -54,33 +54,34 @@ breakthroughs the Mission names.
 05. **Verify by re-running.** Committed outputs carry zero evidentiary weight.
     Every claim's `evidence/main.py` is the warrant, designed for minimal
     friction-to-reverify.
-06. **Tier honesty, timelessly.** Tier 2 = the named Lean declaration exists in
-    this tree, passes the axiom audit, and renders the whole statement
-    faithfully, confirmed by a non-author statement audit. Tier 1 = survived an
-    independent fresh-context adversarial verification charged to refute it.
-    Tier 0 = recorded by its author. Assert nothing the current tree cannot
-    warrant; the full law is `wiki/anatomy.md`'s.
+06. **Tier honesty, timelessly.** Tiers are warranted by this tree alone. Assert
+    nothing the current tree cannot warrant; never promote your own work. The
+    law — the tier definitions and every qualifier — is `wiki/anatomy.md`'s.
 07. **Models.** Three models crew the tree — fable-5, opus-5, gpt-5.6-sol —
     every one a full crew member. Per-step pins are FIXED and live in the role
     step canons and `wiki/nodes/steps.md`; pin changes are canon revisions, made
-    between campaigns from the accomplishments ledger (`CAPTAIN.md`), never
-    mid-run. Effort is pinned in every step fence, by seat: `max` on the attack
-    seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT —
-    the campaign-proven depth for the long detached grinds; `xhigh` on every
-    other seat.
+    between campaigns from the operator's accomplishments ledger, never mid-run.
+    Effort is pinned in every step fence, by seat: `max` on the attack seats —
+    the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT, the
+    steward's EXECUTE — the campaign-proven depth for the long detached grinds;
+    `xhigh` on every other seat.
 08. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
     attack-seat step timeouts — the crew's detached ATTACK, CONVERGE, and
-    RESOLVE, the scout's detached EXPERIMENT — are never set under 30 minutes,
-    and the better a node's demonstrated discretion at choosing long vs short
-    work, the longer its parent sets its max, up to about 2 hours. Tightening
-    toward the 30-minute floor takes truly terrible discretion — a node that
-    just times out every step, a retune event that should essentially never
-    happen. No page or seed may train a node or spawner toward short attack
-    turns; non-attack seats and stewards are sized on their own terms.
+    RESOLVE, the scout's detached EXPERIMENT, the steward's detached EXECUTE —
+    are never set under 30 minutes, and the better a node's demonstrated
+    discretion at choosing long vs short work, the longer its parent sets its
+    max, up to about 2 hours. Tightening toward the 30-minute floor takes truly
+    terrible discretion — a node that just times out every step, a retune event
+    that should essentially never happen. No page or seed may train a node or
+    spawner toward short attack turns; non-attack seats are sized on their own
+    terms, a steward's commission-bounded EXECUTE included above the floor.
 09. **Gates.** `wiki update` + `wiki lint` clean on every wiki root; generated
     artifacts regenerate to an empty diff; `lake build` + axiom audit green in
-    `lean/`; `tools/` tests green; the reference linter clean.
+    `lean/`; `tools/` tests green; the reference linter clean; pre-commit clean
+    outside `math/` and `lean/`.
 10. **Claim ids.** Every genuine claim carries an L-id (bare slugs are
     ledger-invisible and forbidden). New ids mint from captain-allocated blocks,
-    issued by radio, and are never reused. Ledger lint enforces uniqueness at
-    every merge.
+    issued by radio; the captain allocates a block by reading the live ledger
+    (`math/lemmas.md`) — the next block starts at the highest existing id plus
+    one — and ids are never reused. Ledger lint enforces uniqueness at every
+    merge.

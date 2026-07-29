@@ -5,8 +5,8 @@ desc: |
   corpus must contain — the binding-context preamble and compact seed
   block, seed morale, the corpus rules restated for nodes,
   decomposition and envelopes, commissioning defaults, operator
-  discipline, wind-down, and the role-charter pattern. For this
-  campaign and every future one.
+  discipline, wind-down, and the role-charter pattern. For every
+  campaign.
 tags: []
 sources: []
 created: 2026-07-23T19:40:18Z
@@ -17,8 +17,8 @@ updated: 2026-07-24T21:05:51Z
 
 Node seeds are stripped at merge-up: nothing written in a NODE.md reaches the
 corpus. This page is therefore the durable side of the contract — the canon an
-operator authors every future NODE.md *from*, so that nodes built after this
-campaign inherit the structure designed during it.
+operator authors every future NODE.md *from*, so every campaign's nodes inherit
+the same structure.
 
 ## The preamble (every NODE.md, verbatim in spirit)
 
@@ -351,11 +351,13 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
   verifiers ran ~6x cheaper than deep cluster nesting at the same quality bar
   (~$12 vs ~$71 per claim blended). Orientation amortizes in pools; digests are
   paid once.
-- **Verification pricing**: a solo xhigh full-battery verifier runs
-  $25–50/claim; pooled dockets of 4–6 claims in dependency order run
-  ~$12–17/claim fully loaded (the [[nodes/area_manager|area_manager]] ceremony's
-  figures); previously-attacked claims price at the low end (~$5–10 marginal),
-  never-attacked at the high end (~$10–12) plus the self-design duty.
+- **Verification pricing**: a solo full-battery verifier (mission seat per the
+  steward pins) runs $25–50/claim — measured on the prior all-fable roster;
+  re-based from W2 actuals at the first steward close-out; pooled dockets of 4–6
+  claims in dependency order run ~$12–17/claim fully loaded (the
+  [[nodes/area_manager|area_manager]] ceremony's figures); previously-attacked
+  claims price at the low end (~$5–10 marginal), never-attacked at the high end
+  (~$10–12) plus the self-design duty.
 - **Adopt before finish**: a verifier's keeper legs live in its seed and are
   stripped at merge-up — second-route adoptions onto claims must happen while
   the verifier (or its manager) still runs.
@@ -416,8 +418,8 @@ The machinery reports success generously; these habits are what catch it.
   discretion-scaled max are [[nodes/steps|steps]]'s protected run-length law.
   Only truly terrible discretion (a child that just times out every step — a
   retune event that should essentially never happen) is grounds for tightening
-  toward the 30-minute floor. Non-attack seats and stewards are sized on their
-  own terms.
+  toward the 30-minute floor. Non-attack seats are sized on their own terms; a
+  steward's EXECUTE keeps the floor, its max sized to the bounded commission.
 - **Never write "green" you did not just run.**
 - **A battery that reads the working tree certifies the tree it read, never a
   commit.** A verdict quoted as evidence about a committed state carries an

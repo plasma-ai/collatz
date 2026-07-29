@@ -2,7 +2,7 @@
 name: nodes/codex_math_instructions
 desc: |
   The codex system layer — the replacement base prompt every step gpt-5.6-sol
-  crews (the crew ATTACK and the scout EXPERIMENT) runs under via
+  crews (the crew ATTACK, the scout EXPERIMENT, and the steward EXECUTE) runs under via
   model_instructions_file. The fenced block is the deployed file,
   byte-for-byte: extract it verbatim to the node's .codex/math_prompt.md,
   named by config.toml with the key above the first [section] header; children

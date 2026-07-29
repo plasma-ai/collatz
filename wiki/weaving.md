@@ -35,7 +35,7 @@ on the claim it would move or raising it to its parent, never by writing prose
 outside its mandate. When the connection is a chain worth real work — two or
 three recorded results that, composed, would move a kill — it files as a lead on
 the claim it would move, in the end-to-end map grammar where the chain runs to
-the kill itself ([[anatomy]]'s map form: a numbered chain, one link per entry
+the kill itself ([[anatomy]]'s map form: a numbered list, one link per entry
 argued in a paragraph, held links labeled, gaps named with owners), under
 [[anatomy]]'s lead law: where it points, what it rests on, what would upgrade
 it. The bar for filing is the lead law's own, and tier honesty is untouched: a
@@ -195,10 +195,10 @@ only when a woven edge demands a source the shelves lack, and only from
 open-access print. The PDF is the canonical object. A holding that is unwieldy
 or unreliable to read as page images is converted once, up front, never fought
 repeatedly: `mdconvert convert <in> <out>` (mdconvert is not published — install
-it from the workspace clone, editable
-(`pip install -e "$HOME/plasma/mdconvert[all]"`) or at least locally
-(`pip install "$HOME/plasma/mdconvert[all]"`); the `[all]` extra matters, since
-the patch adjudication below needs the non-default converters) writes the
+it from the workspace clone, editable (`pip install -e "../mdconvert[all]"` from
+the repo root — the clone sits at the workspace root beside this repository) or
+at least locally (`pip install "../mdconvert[all]"`); the `[all]` extra matters,
+since the patch adjudication below needs the non-default converters) writes the
 Markdown via its marker backend — the one converter that reconstructs display
 math as LaTeX — and captures every other converter's disagreement as a git-style
 patch under a hidden `.<file>/` directory beside it. Adjudicate before use: read

@@ -38,7 +38,7 @@ pass the very gate it exists to satisfy without an undocumented manual step.
 Resolution: the generator takes desc/content inputs, or emits lint-clean stubs
 and names the fill as part of the ceremony.
 
-## Attestation the harness does not carry
+## Delivery records the harness does not carry
 
 **Radio listings are not a delivery-complete view at either endpoint.** In the
 sender-side mode, a send can be delivered yet absent from its own outbox
@@ -61,6 +61,16 @@ reconstructed. A node that treats such prose as warrant files a placeholder.
 Resolution: flag a source capsule whose proposition quantifies over objects the
 capsule does not exhibit, so the obligation to reconstruct is visible before a
 lane budgets for carriage.
+
+## Laws without a committed runnable carrier
+
+**The integration gate's merge screen has no committed implementation.** The
+gate page states a full mechanical contract — merge-decision mode, verdict lines
+per check, nonzero exit on block, self-managed scratch worktrees, a pinnable
+revision anchor — but no `tools` subcommand or committed script carries it, so
+each campaign must author the screen as launch collateral before its first lane
+merge. Resolution: ship the screen as a `tools` subcommand implementing the
+page's contract, and point the page at it.
 
 ## Thresholds the canon states only qualitatively
 

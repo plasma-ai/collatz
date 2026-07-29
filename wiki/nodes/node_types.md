@@ -109,18 +109,20 @@ law.
 
 **Config guidance.** Sync mode is retired fleet-wide: every node is spawned
 `--no-sync`, and each loop's canonical `01-SYNC` step is the thread's radio
-contact — a directive radioed to any node lands at its next SYNC. This page owns
-the sync default; the sole lawful exception is a commission rider, written into
-each affected child's NODE.md at spawn time — a rider absent from the seed does
-not exist. Give a steering child a spawn allowance (`--max-depth`,
-`--max-children`, `--max-descendants`) sized to its role; spawn mechanics and
-the post-spawn verification battery are the crew MANAGE page's law. A
-single-mission crew leaf — MANAGE dropped, the leaf lockdown (spawn allowances
-0/0/0) — is additionally steered by editing its NODE.md, which it re-reads every
-step, and posts the one-line outbox update at COMMIT so it never looks dead and
-gets pruned. Caps and `--step-timeout` per the same commissioning defaults; a
-leaf that must decompose gets a small steering allowance and keeps MANAGE
-instead of the leaf lockdown.
+contact — a directive radioed to a crew or scout node lands at its next SYNC;
+stewards take radio per their profile's PREPARE and the detached EXECUTE's
+radio-first opening, and a verifier's inbox stays sealed until its verdict
+files. This page owns the sync default; the sole lawful exception is a
+commission rider, written into each affected child's NODE.md at spawn time — a
+rider absent from the seed does not exist. Give a steering child a spawn
+allowance (`--max-depth`, `--max-children`, `--max-descendants`) sized to its
+role; spawn mechanics and the post-spawn verification battery are the crew
+MANAGE page's law. A single-mission crew leaf — MANAGE dropped, the leaf
+lockdown (spawn allowances 0/0/0) — is additionally steered by editing its
+NODE.md, which it re-reads every step, and posts the one-line outbox update at
+COMMIT so it never looks dead and gets pruned. Caps and `--step-timeout` per the
+same commissioning defaults; a leaf that must decompose gets a small steering
+allowance and keeps MANAGE instead of the leaf lockdown.
 
 ## scout
 
@@ -206,11 +208,13 @@ One template for every non-crew, non-scout node — verify, kernel, and compute
 children, corpus-maintenance stewards, and any ad hoc node. Five canonical step
 fences, deployed byte-exact to every steward:
 `00-PREPARE, 01-PLAN, 02-EXECUTE, 03-AUDIT, 04-COMMIT` — the pages of
-[[nodes/steward/_index|steward]], with `detached: true` on AUDIT alone and
-`requires_approval: false` / `agent: claude` / `model: claude-fable-5` /
-`effort: xhigh` on all five (no steward step is an attack seat). No step is
-optional: AUDIT runs cold before COMMIT on every steward, every iteration, and
-PREPARE is always present — its boundary behavior is the profile's, not a
+[[nodes/steward/_index|steward]], with `detached: true` on EXECUTE alone — the
+steward's one attack seat, `agent: codex` / `model: gpt-5.6-sol` / `effort: max`
+— and `requires_approval: false` on all five, the other four pinned
+`agent: claude` / `model: claude-fable-5` / `effort: xhigh`. No step is
+optional: AUDIT runs attached before COMMIT on every steward, every iteration —
+fable auditing the detached attack model's product, the crew REVIEW pattern —
+and PREPARE is always present — its boundary behavior is the profile's, not a
 judgment.
 
 Four named slots carry everything that varies, per
@@ -239,10 +243,10 @@ proof — its harness lands as a runnable leg under the claim's `evidence/` per
 tracked homes, every write bound by `wiki/anatomy.md`.
 
 Every steward is a single-mission leaf: `--no-sync` (the steward loop carries no
-SYNC step — radio rides PREPARE where the profile allows it, and the COMMIT
-outbox line is the liveness signal), the leaf lockdown, no spawning, caps priced
-per spawn from the spawner's remaining budget, `--step-timeout` up to 1h where
-lake builds are in play.
+SYNC step — radio rides PREPARE where the profile allows it plus EXECUTE's
+radio-first opening, and the COMMIT outbox line is the liveness signal), the
+leaf lockdown, no spawning, caps priced per spawn from the spawner's remaining
+budget, `--step-timeout` up to 1h where lake builds are in play.
 
 ## Deployment and seeding
 
@@ -311,10 +315,10 @@ child's recorded step rows — read via `fractal node activity`, never the raw d
 
 ### Codex instructions staging
 
-Every step gpt-5.6-sol crews — the crew ATTACK and the scout's EXPERIMENT — runs
-under the campaign math instructions, not the stock codex persona. The node's
-codex config dir (`.codex/`) carries `math_prompt.md`, byte-identical to the
-bytes extracted from the
+Every step gpt-5.6-sol crews — the crew ATTACK, the scout's EXPERIMENT, and the
+steward's EXECUTE — runs under the campaign math instructions, not the stock
+codex persona. The node's codex config dir (`.codex/`) carries `math_prompt.md`,
+byte-identical to the bytes extracted from the
 [[nodes/codex_math_instructions|codex_math_instructions]] fence, staged beside
 `config.toml`, which names it with `model_instructions_file = "math_prompt.md"`
 — the key placed ABOVE the first `[section]` header, because below a header it

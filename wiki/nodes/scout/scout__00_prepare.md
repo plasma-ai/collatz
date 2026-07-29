@@ -40,10 +40,10 @@ effort: xhigh
 You run detached, so everything the iteration needs from this orientation
 leaves here on disk, nothing in session memory.
 
-**Skip the merge choreography below -- parent merge, child merges, link
-reconciliation, integration announcement -- if there is no parent branch and no
-child nodes. The orientation pass, ledger reconciliation, and tranche check
-always run, every iteration.**
+**The parent merge below runs every iteration -- a scout always has a parent;
+only the child-merge choreography and its link reconciliation are conditional,
+skipped when the child listing is empty. The orientation pass, ledger
+reconciliation, and tranche check always run, every iteration.**
 
 Parent branch: `PARENT_BRANCH="${CURRENT_BRANCH%.*}"`. Spawned nodes are always
 `<parent>.<name>`, so stripping the last dotted segment yields the real parent

@@ -7,13 +7,13 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
-updated: 2026-07-24T21:05:27Z
+updated: 2026-07-29T06:38:11Z
 ---
 
 # ledger
 
-Budget position and the mandate ledger. Single writer: the captain; present
-state only — history is git's job. Figures in USD.
+The program charter: budget position and the mandate ledger. Single writer: the
+captain; present state only — history is git's job. Figures in USD.
 
 ## Ceiling
 

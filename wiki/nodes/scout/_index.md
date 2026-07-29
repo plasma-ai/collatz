@@ -61,8 +61,8 @@ whole-tranche budget arithmetic.
 Every crew node that keeps MANAGE spawns one persistent scout — the sole
 exception being a node that solves its target in the first iteration; leaves and
 stewards spawn nothing and carry no scout of their own. The scout's job is to go
-deep — genuinely trying to solve, unpolished but never shallow — on creative
-ideas, far-reaching connections, and crazy theories, so the parent is saved from
+deep — attacking to solve, unpolished but never shallow — on creative ideas,
+far-reaching connections, and crazy theories, so the parent is saved from
 walking bad paths and steers by *graded* leads ("this route is live, I got to
 here"; "this dies at Y"). The scout is the tree's breakthrough-hunter: Collatz
 will fall only to true breakthroughs — arguments the problem has not yet met —

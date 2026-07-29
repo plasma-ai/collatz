@@ -1,10 +1,11 @@
 ---
 name: nodes/steward/steward__02_execute
 desc: |
-  The steward's mission seat: the per-commission charge slot, then the
-  universal discipline — stamped incremental record, printed artifacts
-  over exit codes, bounded searches, fences held, surface left
-  gate-clean.
+  The steward's mission seat, detached on the attack model
+  (gpt-5.6-sol at max): the per-commission charge slot worked cold
+  from PLAN's brief, then the universal discipline — stamped
+  incremental record, printed artifacts over exit codes, bounded
+  searches, fences held, surface left gate-clean.
 tags: []
 sources: []
 created: 2026-07-25T01:15:33Z
@@ -13,23 +14,26 @@ updated: 2026-07-25T01:15:33Z
 
 # nodes/steward/steward__02_execute
 
-Third step of the steward loop, deployed as `02-EXECUTE.md` — the mission work,
-whole. The `{{EXECUTE_CHARGE}}` slot is the one slot authored fresh per
-commission (its authoring contract is
-[[nodes/steward/steward__profiles|steward__profiles]]'s); everything after it is
-universal discipline: the stamped incremental `RECORD.md` AUDIT orients from,
-printed artifacts over exit codes, bounded searches, local scratch venvs, fences
-held, and the surface left gate-clean. The fenced block below is the deployable
-step file, byte-exact — its slot line is replaced per
+Third step of the steward loop, deployed as `02-EXECUTE.md` with
+`detached: true` — the mission work, whole, dispatched long and alone on the
+attack model (`agent: codex`, `model: gpt-5.6-sol`, `effort: max`): PLAN's brief
+is complete at dispatch and the attached AUDIT reads the product behind it. The
+`{{EXECUTE_CHARGE}}` slot is the one slot authored fresh per commission (its
+authoring contract is [[nodes/steward/steward__profiles|steward__profiles]]'s);
+everything after it is universal discipline: the stamped incremental `RECORD.md`
+AUDIT orients from, printed artifacts over exit codes, bounded searches, local
+scratch venvs, fences held, and the surface left gate-clean. The fenced block
+below is the deployable step file, byte-exact — its slot line is replaced per
 [[nodes/steward/steward__profiles|steward__profiles]] at seed time, and
 everything else deploys verbatim.
 
 ```markdown
 ---
 requires_approval: false
-agent: claude
-model: claude-fable-5
-effort: xhigh
+detached: true
+agent: codex
+model: gpt-5.6-sol
+effort: max
 ---
 
 ## Execute
@@ -40,10 +44,19 @@ presumptively important); act on a commissioning-parent directive that
 changes this step's work before proceeding. A profile that seals the inbox
 (verify) keeps its seal: KILL/STOP from the commissioning parent only.
 
-You are the execute step: the iteration's mission work, whole. Read this
-iteration's plan(s) in `$PLANS_DIR` -- the files headed with the current
-`$ITER_REF`; `fractal plan list` names them -- and deliver the plan's target to
-its done-condition, inside its fences. The charge below states the mission's
+You are the execute step: the iteration's mission work, whole -- detached, a
+fresh session; the plan is your complete brief. This seat is pinned
+`agent: codex`, `model: gpt-5.6-sol`, and the math layer IS your governing
+instructions -- preflight it before anything else: the instructions you are
+actually running under must carry the claim ladder and the seven outcome
+labels, and if either is missing you are misconfigured, whatever session is
+reading this. On a failed preflight: clear `$NODE_DIR/tmp/execute/` and begin
+`$NODE_DIR/tmp/execute/RECORD.md` with the current `$ITER_REF` on its first
+line, write `MISCONFIGURED -- math instructions absent` as the entire body
+beneath the stamp, and stop -- a loud no-op beats silent stock output. Read
+this iteration's plan(s) in `$PLANS_DIR` -- the files headed with the current
+`$ITER_REF`; `fractal plan list` names them -- and deliver the plan's target
+to its done-condition, inside its fences. The charge below states the mission's
 work and its artifact discipline; the discipline after it binds every mission.
 
 {{EXECUTE_CHARGE}}

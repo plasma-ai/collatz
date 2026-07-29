@@ -39,9 +39,11 @@ Slot mechanics, binding on the commissioner:
 - Verify the seed before `fractal node start`:
   `grep -rn '{''{' "$NODE_DIR/steps/"` prints nothing -- any hit is a seed
   defect; exactly five step files, one `## ` title each; `detached: true` in
-  `03-AUDIT.md` frontmatter only; `requires_approval: false` / `agent: claude` /
-  `model: claude-fable-5` / `effort: xhigh` in all five. The node re-runs the
-  brace grep at every PREPARE -- a backstop, never a substitute for this check.
+  `02-EXECUTE.md` frontmatter only; `agent: codex` / `model: gpt-5.6-sol` /
+  `effort: max` in `02-EXECUTE.md`; `requires_approval: false` in all five and
+  `agent: claude` / `model: claude-fable-5` / `effort: xhigh` in the other four.
+  The node re-runs the brace grep at every PREPARE -- a backstop, never a
+  substitute for this check.
 
 ## {{PREPARE_PROFILE}}
 
@@ -202,12 +204,12 @@ or loop language, no model comparisons. It states, in order:
 3. **The artifact discipline specifics** -- the shape of a delivered product
    (which report, leg, declaration, or page carries the result, and what
    claim-complete means for this mission), plus what `RECORD.md` must point at
-   for the cold AUDIT to find the central product. A mandated artifact names its
-   format by example -- one its standard consumer accepts (a checksum manifest
-   in two-space `sha256sum -c` form, never space-separated) -- and a mandated
-   mechanical check states its boundary behavior where its defining premise
-   degenerates (the smallest parameter case), so no deployer meets the boundary
-   alone.
+   for the attached AUDIT to find the central product. A mandated artifact names
+   its format by example -- one its standard consumer accepts (a checksum
+   manifest in two-space `sha256sum -c` form, never space-separated) -- and a
+   mandated mechanical check states its boundary behavior where its defining
+   premise degenerates (the smallest parameter case), so no deployer meets the
+   boundary alone.
 4. **The done shape** -- what a delivered iteration leaves on disk that AUDIT
    can attack and COMMIT can check against the Completion Requirements.
 

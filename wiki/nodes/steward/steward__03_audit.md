@@ -1,11 +1,12 @@
 ---
 name: nodes/steward/steward__03_audit
 desc: |
-  The steward's mandatory detached audit, before COMMIT every
-  iteration: cold refutation of the central product per the profile's
-  focus fill, verdict landed in the audit ledger the moment reached,
-  the audited-state fingerprint computed last as COMMIT's finish-gate
-  token.
+  The steward's mandatory attached audit, before COMMIT every
+  iteration — fable auditing the detached attack model's product,
+  the crew REVIEW pattern: refutation of the central product per the
+  profile's focus fill, verdict landed in the audit ledger the
+  moment reached, the audited-state fingerprint computed last as
+  COMMIT's finish-gate token.
 tags: []
 sources: []
 created: 2026-07-25T01:15:33Z
@@ -14,14 +15,17 @@ updated: 2026-07-25T01:15:33Z
 
 # nodes/steward/steward__03_audit
 
-Fourth step of the steward loop, deployed as `03-AUDIT.md` with `detached: true`
-— mandatory on every steward, every iteration, before COMMIT: the loop's one
-independence seat, a cold fresh session charged to refute the iteration's
-central product. The `{{AUDIT_FOCUS}}` fill fixes the audit surface per profile
-(report contract, statement fidelity, central recomputation, or corpus central
-claim). Its verdict lands in `$MEMORY_DIR/audits.md` the moment reached; the
-audited-state fingerprint — computed last, corrections included — is the token
-COMMIT's finish gate re-runs. Labels are this seat's whole pen:
+Fourth step of the steward loop, deployed as `03-AUDIT.md`, attached — mandatory
+on every steward, every iteration, before COMMIT: the audit seat in the thread
+that holds the plan, charged to refute the iteration's central product. Its
+independence is structural, the crew REVIEW pattern: the product under audit is
+the detached attack seat's — another model's cold work — the verdict lands
+before anything consumes it, and the orientation below reads artifacts, never
+the thread's recollection. The `{{AUDIT_FOCUS}}` fill fixes the audit surface
+per profile (report contract, statement fidelity, central recomputation, or
+corpus central claim). Its verdict lands in `$MEMORY_DIR/audits.md` the moment
+reached; the audited-state fingerprint — computed last, corrections included —
+is the token COMMIT's finish gate re-runs. Labels are this seat's whole pen:
 demotion-capable, promotion-incapable. The fenced block below is the deployable
 step file, byte-exact — its slot line is replaced per
 [[nodes/steward/steward__profiles|steward__profiles]] at seed time, and
@@ -30,7 +34,6 @@ everything else deploys verbatim.
 ````markdown
 ---
 requires_approval: false
-detached: true
 agent: claude
 model: claude-fable-5
 effort: xhigh
@@ -44,10 +47,12 @@ presumptively important); act on a commissioning-parent directive that
 changes this step's work before proceeding. A profile that seals the inbox
 (verify) keeps its seal: KILL/STOP from the commissioning parent only.
 
-You wake cold and detached -- a fresh session, no loyalty to the thread that
-produced this iteration's work -- the loop's one independence seat, charged to
-REFUTE the iteration's central product before COMMIT consumes your verdict.
-Orient from disk alone: NODE.md above for the mission, this iteration's plan(s)
+You run attached, in the thread that holds the plan, charged to REFUTE the
+iteration's central product before COMMIT consumes your verdict. Your
+independence is structural: the product under audit is the detached attack
+seat's -- another model's cold work -- and the verdict lands before anything
+consumes it. Orient from the artifacts, never the thread's recollection of
+them: NODE.md above for the mission, this iteration's plan(s)
 in `$PLANS_DIR` (the files headed with the current `$ITER_REF`;
 `fractal plan list` names them), the work record at
 `$NODE_DIR/tmp/execute/RECORD.md`, and the tracked state -- `git status`,

@@ -123,8 +123,7 @@ view* even when their source edits are perfectly disjoint. The screen reports
 this as a blocked candidate merge, because it cannot evaluate a tree it cannot
 build. The resolution is mechanical — take either side of the generated file,
 then regenerate — and it carries no implication about the work. Expect it on
-every merge after the first; both the conflict and the resolution have been
-executed, not just predicted.
+every merge after the first.
 
 **A branch-history BLOCK absent from the rehearsed target delta is not a lane
 defect.** It records already-published bytes appearing through a second history.
@@ -161,8 +160,8 @@ requires judgment before a new screen.
   nonetheless caught — regeneration itself refuses a claim page with no id, and
   freshness, lint and the reference linter each name it independently — so the
   discipline holds by depth, not by the id check. The same is true of an id
-  asserted only in a hand-appended ledger row: regeneration deletes the forged
-  row and freshness blocks the drift.
+  asserted only in a hand-appended ledger row: regeneration deletes the
+  hand-appended row and freshness blocks the drift.
 - **Deletion of a card that is not refuted.** No check names it. It is
   nonetheless caught, because a deleted card leaves a dangling generated link
   row that regeneration does not prune and lint refuses. That coverage is
@@ -171,13 +170,17 @@ requires judgment before a new screen.
 
 ## Running it
 
-The screen takes the candidate's owner, a target base and a head. In its
-merge-decision mode it prints the rehearsed tree identifier, one verdict line
-per check and a final verdict; a non-zero exit means at least one block or a
-failed baseline. It builds and destroys its own scratch worktrees — baseline and
-candidate, the conflict path included — so it is safe to invoke per merge.
-Reproduction is by re-run: the verdict lines are the product, and a committed
-log carries no weight.
+The screen's contract is this page; its runnable carrier is commissioned per
+campaign — an operator-authored script staged with the run's launch collateral
+until a `tools` subcommand ships (the standing ask is on the friction sheet),
+authored and validated before the first lane merge. The screen takes the
+candidate's owner, a target base and a head. In its merge-decision mode it
+prints the rehearsed tree identifier, one verdict line per check and a final
+verdict; a non-zero exit means at least one block or a failed baseline. It
+builds and destroys its own scratch worktrees — baseline and candidate, the
+conflict path included — so it is safe to invoke per merge. Reproduction is by
+re-run: the verdict lines are the product, and a committed log carries no
+weight.
 
 The revision the checks are run against is a second anchor beside the recorded
 hashes, and it is a first-class parameter — defaulting to `HEAD` for the merge

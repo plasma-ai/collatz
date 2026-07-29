@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
-updated: 2026-07-28T07:18:24Z
+updated: 2026-07-29T07:27:24Z
 ---
 
 # nodes
@@ -20,15 +20,15 @@ updated: 2026-07-28T07:18:24Z
 [[nodes/area_manager|area_manager]]: The area-manager charter: how an area of
 the old corpus is rewritten into math/ — cluster shape, cap pricing, verifier
 ceremony, tools contract, losslessness, and the tooling friction every scribe
-must know. Calibrated by the spine_potential pilot.
+must know. Calibrated by a landed exemplar (`math/spine_potential/`).
 
 [[nodes/codex_math_instructions|codex_math_instructions]]: The codex system
 layer — the replacement base prompt every step gpt-5.6-sol crews (the crew
-ATTACK and the scout EXPERIMENT) runs under via model_instructions_file. The
-fenced block is the deployed file, byte-for-byte: extract it verbatim to the
-node's .codex/math_prompt.md, named by config.toml with the key above the first
-[section] header; children receive it through fractal's seeding; codex fails
-closed if absent.
+ATTACK, the scout EXPERIMENT, and the steward EXECUTE) runs under via
+model_instructions_file. The fenced block is the deployed file, byte-for-byte:
+extract it verbatim to the node's .codex/math_prompt.md, named by config.toml
+with the key above the first [section] header; children receive it through
+fractal's seeding; codex fails closed if absent.
 
 [[nodes/crew/_index|crew/]]: The crew step-prompt canon, 00-PREPARE through
 08-COMMIT: the single attack-role profile for every crew node, root to leaf. The
@@ -40,7 +40,7 @@ extracted verbatim per node_types.
 NODE.md commissioned on this corpus must contain — the binding-context preamble
 and compact seed block, seed morale, the corpus rules restated for nodes,
 decomposition and envelopes, commissioning defaults, operator discipline,
-wind-down, and the role-charter pattern. For this campaign and every future one.
+wind-down, and the role-charter pattern. For every campaign.
 
 [[nodes/node_types|node_types]]: The corpus's node-type charter: the inventory
 of the two core node types (crew, scout) and the steward template with its four
@@ -62,11 +62,11 @@ literature license, the cache-optimality rationale for the pin layout, and the
 respect doctrine that governs the crew.
 
 [[nodes/steward/_index|steward/]]: The steward type — the one template for every
-non-crew, non-scout node: five canonical step fences (PREPARE, PLAN, EXECUTE,
-AUDIT detached, COMMIT), all fable-5 at xhigh, deployed byte-exact with four
-named slots fixed by commissioning profile (verify, kernel, compute, general).
-AUDIT is mandatory on every steward; PREPARE is always present, its behavior the
-profile's.
+non-crew, non-scout node: five canonical step fences (PREPARE, PLAN, EXECUTE
+detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed byte-exact with
+four named slots fixed by commissioning profile (verify, kernel, compute,
+general). AUDIT is mandatory on every steward; PREPARE is always present, its
+behavior the profile's.
 
 [[nodes/verify|verify]]: The verify charter: how a fresh-context verifier is
 commissioned, seeded, priced, and graded — the only road to tier 1. Seed

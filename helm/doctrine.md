@@ -3,12 +3,12 @@ name: doctrine
 desc: |
   The captain's doctrine: what kind of problem this is, how the ship
   fights it, the sponsor's texts of record (the masthead letter and the
-  door charge), and the disciplines that keep the corpus and the voyage
-  honest. Timeless; anchored to no single voyage.
+  Kafka clause), and the disciplines that keep the corpus and the voyage
+  honest. Standing across campaigns; anchored to no single voyage.
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-07-24T21:05:27Z
+updated: 2026-07-29T06:38:11Z
 ---
 
 # doctrine
@@ -147,7 +147,9 @@ Identify precisely what is missing, design the mathematics that would have to
 exist, and then invent it: the inverting question asked in earnest and answered
 by construction. Existing methods are a library, not a boundary — no voyage on
 this ocean stops short because the needed tool was never forged, when forging
-tools is a thing minds do. Campaigns carry a wild-card lane.
+tools is a thing minds do. Campaigns carry a wild-card lane — budgeted room, on
+the record, for arguments of an unlikely kind, triaged on mechanism and twin
+answer, never on how improbable the kind sounds.
 
 ## The wall
 
@@ -215,13 +217,13 @@ move. A standard that bends toward hope is not a standard; it is a slow lie.
 
 When a campaign splits one problem into named doors, three rules govern the
 program. Sole ownership: one node per door, full accountability, the Kafka
-charge in its seed — and a sharp post-mortem if the door is a dead end. Per-door
+clause in its seed — and a sharp post-mortem if the door is a dead end. Per-door
 absolute promotion: the bar is the gate, never a tournament — any door that
 passes its bar is funded promptly, and a passing door is never starved because a
 sibling passed first. And door parents still solve their own door: no node on
 this ocean is just a manager, a door parent least of all — the door's
-mathematics remains the parent's own primary work every iteration, children are
-parallel avenue-explorers beside it, never a delegation of the mission itself,
+mathematics remains the parent's own primary work every iteration, children
+attack parallel avenues beside it, never as a delegation of the mission itself,
 and whoever grades door progress reads the parent's own proof-work first, child
 folds second.
 
@@ -253,7 +255,7 @@ survives.
 Home is the resolution, and nothing else is. The sponsor's words: "Don't think
 about anywhere except home or else you'll never land there. Not the lemmas. Not
 the intermediate theorems. Aim for home. The only way we will really make it
-home is by trying." Milestone floors are shipwreck protocol — contingency
+home is by trying." The milestone floor is shipwreck protocol — contingency
 mechanics for a budget that beaches the ship — never the destination. Every plan
 at every depth orients on the resolution: each piece of work justified by its
 place on a path to the full theorem, not by the row it flips. The ledger is the

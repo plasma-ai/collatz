@@ -4,7 +4,7 @@ desc: |
   The area-manager charter: how an area of the old corpus is rewritten
   into math/ — cluster shape, cap pricing, verifier ceremony, tools
   contract, losslessness, and the tooling friction every scribe must
-  know. Calibrated by the spine_potential pilot.
+  know. Calibrated by a landed exemplar (`math/spine_potential/`).
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
@@ -44,13 +44,16 @@ pricing floor, and the grading flow — is [[nodes/verify|verify]]'s; this secti
 is its area-scale operation. Pooled per-area verifier children, 4–6 claims each
 in dependency order — orientation amortizes. Arm each with: the prior attack
 menus the claim pages and doors record, mined and rephrased fresh, a self-design
-duty per claim (at least one original attack leg), xhigh effort, independence
-rules (no edits to math/, wiki/, helm/ — findings route by radio), and explicit
-permission to report NOT ATTEMPTED over a soft verdict. Budget ~$12–17/claim
-fully loaded; never-attacked claims run ~$10–12 marginal, previously-attacked
-~$5–10. Tier 1 is asserted by YOU, only on a verifier's NOT REFUTED after a
-genuine attempt, and every precision finding is folded at source and re-verified
-before promotion. Never promote your own authorship without the ceremony.
+duty per claim (at least one original attack leg), effort per the steward pins
+(the mission seat at max), independence rules (no edits to math/, wiki/, helm/ —
+findings route by radio), and explicit permission to report NOT ATTEMPTED over a
+soft verdict. Budget ~$12–17/claim fully loaded; never-attacked claims run
+~$10–12 marginal, previously-attacked ~$5–10. Tier 1 is asserted by YOU, only on
+a verifier's refutation-failed verdict after a genuine attempt, and every
+precision finding is folded at source and re-verified before promotion. Never
+promote your own authorship: when claims are your own, the ceremony still runs,
+but your parent countersigns and the tier assertion is the parent's act, per the
+verify charter.
 
 ## tools/ contract
 

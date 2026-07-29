@@ -146,7 +146,7 @@ honest and every registered site is intact.
 
 `tools install-hooks [--path <repo root>]` writes the repo-local
 `.git/hooks/pre-push` backstop that refuses every push (`helm/orders.md`
-standing order 1: no node or operator ever pushes). In a linked worktree the
-hook lands in the clone's shared common git directory, guarding every checkout.
-Re-running is idempotent: the installer overwrites only its own hook and refuses
-to clobber a pre-push hook it did not write.
+standing order 1: no node ever pushes; the hook refuses every push as backstop).
+In a linked worktree the hook lands in the clone's shared common git directory,
+guarding every checkout. Re-running is idempotent: the installer overwrites only
+its own hook and refuses to clobber a pre-push hook it did not write.

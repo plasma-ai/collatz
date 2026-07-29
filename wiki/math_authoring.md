@@ -138,6 +138,7 @@ page is how the `wiki` CLI behaves while you write one.
   body is only generated link rows lints as `Empty content` -- write a short
   timeless family narrative after the `***` separator (what the family is, what
   its live door is), in addition to the `desc:` frontmatter.
-- **Cycle.** After adding or renaming pages: `wiki update --path math`, fix what
+- **Cycle.** After adding or renaming pages: `tools ledger` when claim
+  frontmatter changed, then `wiki update --path math`, fix what
   `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle
   on the wiki root you touched.

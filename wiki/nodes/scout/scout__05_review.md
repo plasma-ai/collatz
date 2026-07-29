@@ -129,7 +129,7 @@ grades, each with its bar, and no hedged middle states -- "maybe" and
 A surviving lead that runs to the kill files at full shape: when the graded
 evidence sketches an end-to-end path, the filing into the target claim's
 ladder is a map-lead in the map grammar of `wiki/anatomy.md` -- a numbered
-chain, one link per entry argued in a paragraph, held links labeled
+list, one link per entry argued in a paragraph, held links labeled
 with live tiers, gaps named with owners -- for the owning front to adopt,
 rank, or grade dead; a chain-shaped observation flattened into a one-line
 note is a buried map.
@@ -147,8 +147,9 @@ it is missing anyway, create it now with `desc:` frontmatter rather than let a
 grade vanish for want of a file. The ledger outlives the scratch that fed it:
 every entry inlines its decisive evidence -- the stated rule, the command run,
 the output that decided the grade -- or cites a durable in-repo path;
-`$NODE_DIR/tmp/` paths are this-iteration provenance the parent can still check
-through the digest window, never an entry's load-bearing citation. Entries are
+`$NODE_DIR/tmp/` paths are this-iteration provenance the parent can still
+check while the scratch survives -- between the digest note below and the next
+launch's reset -- never an entry's load-bearing citation. Entries are
 additive with their provenance: a regrade of a lead the parent may already have
 consumed lands as a new entry citing the old one, never a silent rewrite -- the
 parent re-arms this scout only against graded-and-consumed leads, and rewritten
@@ -162,7 +163,9 @@ breakthrough. Fire-and-forget; do not pause on a reply.
 **File the durable material into the corpus -- the shared record that outlives
 this node.** After the ledger, fold what deserves to outlive the node into the
 target claim's approach folders per `wiki/anatomy.md`'s ladder: a worth-a-note
-lead files as `leads/<slug>/`, a worth-a-node lead as `routes/<slug>/` carrying
+lead files as `leads/<slug>/` (a not-probed placeholder still awaiting its
+probe stays ledger-only until probed), a worth-a-node lead as `routes/<slug>/`
+carrying
 its posed sub-problem, mechanism, evidence pointers, and first probe -- each
 entry inlining its decisive evidence or citing a durable in-repo path, never
 `$NODE_DIR/tmp/` or node-memory paths the corpus cannot reach -- and a dead
