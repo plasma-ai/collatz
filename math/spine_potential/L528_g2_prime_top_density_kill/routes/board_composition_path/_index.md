@@ -6,10 +6,10 @@ desc: |
   L343/L393/L396 beneath) composed to the G2' kill. The board
   reaches L528, not L529 (the survivor is the H1 horn, cross-front,
   no discount); the sufficiency seam is HELD at this target's
-  scope through the face-freeze route, with the SAT ⊆ H2 clause
-  kernel-checked; the pd runway lemma weakens the widest gap to
-  its H2-scoped form. g1 is the posed sub-problem of record. Lead
-  language throughout.
+  scope through the face-freeze route (SAT ⊆ H2 kernel-checked);
+  the pd runway lemma weakens the widest gap to its H2-scoped
+  form. g1 is the posed sub-problem of record. Lead language
+  throughout.
 tags: []
 sources: []
 status: open

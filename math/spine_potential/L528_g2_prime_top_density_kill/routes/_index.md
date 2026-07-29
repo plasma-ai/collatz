@@ -5,17 +5,15 @@ desc: |
   div_face_direct_kill, the map of record (freeze held; entry 3
   reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
   at the global reading. 3: board_composition_path, ADOPTED with
-  the scope repair as the second live map. 4:
-  omega_core_reformulation, graded live, unadopted. 5:
+  the scope repair. 4: omega_core_reformulation and 5:
   pd_word_class_dictionary, graded live, unadopted. 6:
-  forced_window_reduction, dead with certificates and a
-  three-clause reopening condition. Newly survey-filed, awaiting
-  adoption: reset_chain_transience and occupancy_capacity_squeeze,
-  the two DIV-face kill poses in orbit coordinates.
+  forced_window_reduction, dead with certificates. Survey-filed,
+  awaiting adoption: reset_chain_transience and
+  occupancy_capacity_squeeze.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T17:28:37Z
+updated: 2026-07-29T17:45:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -27,9 +25,10 @@ live map: the live g2 board (L565/L566/L567/L568 with
 L343/L393/L396 beneath) composed to the G2' kill. The board
 reaches L528, not L529 (the survivor is the H1 horn, cross-front,
 no discount); the sufficiency seam is HELD at this target's
-scope through the face-freeze route; the pd runway lemma weakens
-the widest gap to its H2-scoped form. g1 is the posed
-sub-problem of record. Lead language throughout.
+scope through the face-freeze route (SAT ⊆ H2 kernel-checked);
+the pd runway lemma weakens the widest gap to its H2-scoped
+form. g1 is the posed sub-problem of record. Lead language
+throughout.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock, the DIV face killed directly as
@@ -57,6 +56,14 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
+question. Filed rows force a divergent cofinally tame orbit to
+nearly fill dyadic blocks infinitely often; the missing object is a
+capacity shave for H2-and-CT orbits. Cheap shave routes dead by
+named bricks; the local coset sub-lead killed by an exact
+positive-density family at conductor 5; the surviving bar is global
+— equivalently a backward-word complexity ceiling.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/omega_core_reformulation/_index|omega_core_reformulation/]]: Open reformulation route: G2'-omega — no divergent orbit's 2-adic
 omega-limit set contains a pd point of checkpoint depth <= V —
 is STRONGER than L528 with a compactness-cheap forward bridge;
@@ -70,6 +77,13 @@ horns verbatim word classes; every discrepancy-strip word of every
 width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
+An exact pd reset law recasts H2 as non-escape of a one-dimensional
+chain of reset seeds read at pd times; the face kill becomes chain
+transience under Div and CT. The linear Lyapunov family is dead by
+the response-identity kill; the missing object is a liminf-form
+excursion inequality coupling banked funding to reset seeds.
 
 ***
 

@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T17:28:37Z
+updated: 2026-07-29T17:45:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -41,11 +41,11 @@ functional.
 div_face_direct_kill, the map of record (freeze held; entry 3
 reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
 at the global reading. 3: board_composition_path, ADOPTED with
-the scope repair as the second live map. 4:
-omega_core_reformulation, graded live, unadopted. 5:
+the scope repair. 4: omega_core_reformulation and 5:
 pd_word_class_dictionary, graded live, unadopted. 6:
-forced_window_reduction, dead with certificates and a
-three-clause reopening condition.
+forced_window_reduction, dead with certificates. Survey-filed,
+awaiting adoption: reset_chain_transience and
+occupancy_capacity_squeeze.
 
 ***
 
