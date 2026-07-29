@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T14:32:03Z
+updated: 2026-07-29T15:46:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill
@@ -33,17 +33,14 @@ ranked ways in: the break-ledger rate law (the area's named missing object --
 the divergent-side demand a cascade cannot pay) and the recycling funnel (the
 composed no-bounded-recycling law with its fiber-threading residual).
 
-[[spine_potential/L527_g1_tower_kill/leads/_index|leads/]]: The kill shell's lead folder: durable graded observations on the
-tower horn — the cut-criterion wall (type-(19) two-completion cut
-criteria are unsatisfiable on positive orbits; their reach is the
-density-deficient regime the corpus already excludes). Tier-0 by
-construction; one directory per idea.
-
 [[spine_potential/L527_g1_tower_kill/routes/_index|routes/]]: Routes of L527: the anchor-clearance reduction -- H1 restated
 exactly on the anchor stream L379's THEOREM U governs, with the
 pd predicate positional and the clearance carrying a one-block
 recursion, so the rank-1 rate law and the hop identity share one
-coordinate system.
+coordinate system -- and the record-financing map, the numbered
+path from held rows to the kill with its gap narrowed to one
+induced hop (the first-attainer financing law, split into lower
+and upper laws).
 
 ***
 
