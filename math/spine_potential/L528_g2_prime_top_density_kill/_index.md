@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T14:12:58Z
+updated: 2026-07-29T17:28:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -37,13 +37,15 @@ sign-repelled supercritical centers, the pd horizon, the
 realizability fence), orientation for the direct kill's deciding
 functional.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: the div_face_direct_kill map of record
-(L315 held, the face split at the cofinal-tameness clock, the
-direct DIV-face kill, the CARRY face), the dead
-forced_window_reduction with its three obstruction certificates,
-and four survey-filed routes awaiting the front's adoption -- the
-face-freeze anchor form, the board-composition path, the
-omega-core reformulation, and the PD word-class dictionary.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf, ranked by the owning front. 1:
+div_face_direct_kill, the map of record (freeze held; entry 3
+reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
+at the global reading. 3: board_composition_path, ADOPTED with
+the scope repair as the second live map. 4:
+omega_core_reformulation, graded live, unadopted. 5:
+pd_word_class_dictionary, graded live, unadopted. 6:
+forced_window_reduction, dead with certificates and a
+three-clause reopening condition.
 
 ***
 
@@ -87,16 +89,24 @@ corpus it names]].
   dead with certificates:
   [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction]]
   (both pointwise deciders of the windowed coset-minimum reduction refuted —
-  scale, anchor coincidence, realizability; reopening condition: a
-  non-finitary divergence-only family cut).
+  scale, anchor coincidence, realizability; reopening condition, three
+  clauses on the route card: a non-finitary divergence-only family cut whose
+  functional is neither value-comparable nor linear-corridor-triggered).
 - [ ] Map of record:
   [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
-  (rank 0 — the front's live chain: L315 held → face split at the CT clock →
-  the direct DIV-face kill {Div∧CT∧H2}=∅ via the non-finitary Ψ functional →
-  the CARRY face), with the
+  (rank 0 — the front's live chain: L315 held → the face split HELD at the
+  adopted global freeze (clearance contingency named) → the direct DIV-face
+  kill {Div∧CT∧H2}=∅, reduced to the H2 cap SC_HIRC by
+  [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
+  clause-(ii) theorem → the CARRY face), with the
   [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary]]
   lead carrying its orientation (depth = commitment to the −1 core;
-  supercritical centers sign-repelled; the realizability fence).
+  supercritical centers sign-repelled; the realizability fence). Second
+  live map, adopted with the scope repair:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path]]
+  (FLOOR-priced DIV + the board's CARRY lanes; shares the CARRY face with
+  the map of record). The shelf ranking lives on
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]].
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass]]
   (rank 1, DIV face): the KS-mass closing composite, kill(S)'s single remaining
@@ -119,14 +129,17 @@ corpus it names]].
 
 **Next:**
 
-1. The direct DIV-face kill on the map of record: formulate the Ψ
-   commitment functional over the sign-repelled center family (the
-   [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|map]]'s
-   entry-3 gap, the door-bar object) and run its standing kill battery —
-   the convergent-realizer, creature, and twin legs.
-2. The face-split adoption read the iteration the freeze route reaches this
-   ladder — anchor-reading = global-reading at the CT level, adopted on the
-   record or challenged.
+1. The direct DIV-face kill on the map of record, at its reduced form: the
+   H2 cap SC_HIRC(V, W+1) — H2's cofinal depth-≤V pd resets bound the
+   supercritical mass S along the (W+1)-tame times of an escaping germ
+   (clause (ii) is
+   [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
+   theorem; the fences and program record live on the
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|door]]).
+2. The verify leg on the reduction's ground: fresh-context adversarial
+   verification of L581, pooled with the standing docket; and the
+   cross-front clearance contingency (L527's anchor-clearance clauses) at
+   the root's verify sequencing.
 3. Land the KS-mass composite -- closing the DIV face on all divergent
    orbits, with the same purchase paying the kill(FD) cell through the
    exact factorization.
