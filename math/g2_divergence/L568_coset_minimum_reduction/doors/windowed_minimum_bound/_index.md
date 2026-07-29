@@ -34,6 +34,108 @@ and [[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
 coset-coherence gap. What is missing is a repulsion mechanism:
 any theorem forcing windowed minima to grow.
 
+**Frontier: the family specification is now fenced from three sides.** Any
+window family carrying the bound must be non-finitary and divergence-only —
+three obstruction certificates, filed with runnable evidence on the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction
+route]] of the kill shell's ladder, close every finitary specification: (i)
+natural-conductor windows at short runs are vacuous by scale (3^tau < 2^j —
+no bound of any strength conflicts with the endpoint inequality; dead beyond
+repair); (ii) whole-prefix self-anchored windows have their minimum AT the
+anchor, equal to the orbit's own datum — the pinch's two sides are one
+integer, the bracket closing to L260(T3)'s floor below and the block bound
+above (dead as constructed); (iii) every family cut by finitary word
+conditions is populated by convergent orbits' initial segments, which
+realize small representatives and falsify the bound (probed 19/19 at
+realized positions). The design rule that survives: the orbit's residue must
+sit strictly inside the window, never at its extremum, and the defining
+conditions must be asymptotic/germ-scale — no convergent initial segment may
+satisfy them. Repulsion candidates below are priced against this fence.
+
+**The door program's bar (fixed before pricing; the G2' front owns this
+door).** The program's object is the deciding functional the fence above
+forces — the Psi object of the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill
+map]]'s entry 3: a functional Psi of the orbit's anchor-window data, read
+over the sign-repelled supercritical center family, such that (i) Psi is
+non-finitary — its defining conditions are asymptotic/germ-scale and no
+convergent orbit's initial segment satisfies them; (ii) Div and CT force
+limsup Psi = infinity; (iii) the H2 depth cap bounds Psi along the pd
+subsequence. The bar is met when a candidate survives the standing kill
+battery — the convergent-realizer battery (any finitary Psi dies on the
+tower witnesses), the creature battery (clause (ii) must consume value
+growth, never word statistics), and the twin one-liner (clause (ii) must
+fail vacuously on the twin, where the CT cell is empty by P_p < 1) — with
+clauses (ii) and (iii) carried by proof or by named proof obligations, and
+it is missed by any candidate a battery witness survives. Poses against
+this bar are sized to 90-minute-plus turns; a candidate's death is recorded
+on this door with its brick, never re-walked.
+
+**The program record at the bar (tier 0 throughout; the ledger row is the
+only tier authority).** One exact candidate family is constructed and
+battle-tested. The full transported-carry functional Psi = Psi^+ (the
+running max of the signed carry components S, R over tame endpoints)
+survives the standing battery — convergent-realizer, creature, twin,
+tower/full-slope separation, all with byte-identical re-runs — but its
+clause (ii) is TAUTOLOGICAL: Psi dominates the orbit value at tame times,
+and by fence F-A below its H2 cap (the HIRC obligation) is equivalent to
+the emptiness of the DIV face itself, a restatement rather than a
+reduction; the single-reset variant 1IRC is formally stronger with no
+proved converse. The surviving bar-aligned object is the STRICT
+supercritical candidate Psi^sc (the S-component alone): its clause (i)
+holds (the eligibility cut is a germ predicate no convergent initial
+segment satisfies), and its clause (ii) is carried by proof at width W+1 —
+[[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]: on
+every divergent, cofinally W-tame germ the supercritical count escapes
+along the (W+1)-tame times, divergence consumed exactly once through
+L326(iii). **The door's single remaining obligation is clause (iii) —
+SC_HIRC(V, W+1): H2's cofinal depth-<=V pd resets cap S along the
+(W+1)-tame times of an escaping germ.** Its standing fences: the critical
+mechanical word (an exact countermodel satisfying word-H2 at V=2, word-CT
+at W=2, with S unbounded along its record highs and every finite prefix
+realized by an honest positive integer orbit) shows no cap follows from
+the word ledger plus per-prefix realizability — any proof must consume a
+fixed integer realizer at unbounded precision; L581's corollary closes the
+realizability side (that word is realizable at no fixed integer, so the
+fence is necessarily per-prefix); and the capped (100)^inf stream
+(L581's evidence, `capped_stream.py`) shows capped H2 streams exist, so
+the clause is not word-vacuous.
+
+**Design fences on future candidates (test before pricing; each one line
+on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
+width W — bounded below at W-tame endpoints by c·(orbit value) − C — has
+its clause (iii) equivalent to the face's emptiness: the tame values of a
+divergent orbit are distinct positive integers, so a bounded such
+functional forces finitely many tame times
+([[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a)(e)'s
+counting); proving its cap IS the kill, never a step toward it. F-B
+(linear corridors): a divergent orbit's value at W-tame times is
+O(N^{1/9}) —
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]'s global
+P-cap through the exact factorization, equivalently
+[[wall/drift/L259_packing_consumption_cadence/_index|L259]]'s dwell-count
+ledger — so any firing condition of the shape
+limsup_tame (x_{r+N} − cN) = inf with fixed c > 0 never fires, and any
+residual allowance linear in N is vacuous on the face. F-C (tame
+skeleton): every index contributing to S at a W-tame endpoint is itself
+W-tame, so the strict candidate reads only the tame subsequence and its
+multipliers — a polynomially thin set (O(N^{1/9}) points via L326) — and a
+clause-(iii) proof must correlate H2's resets with the tame returns, not
+with the whole orbit.
+
+**Dead at this door (bricks cited, never re-walked).** The guessed local
+cap `Gamma_k <= (n+1) 2^{5 v2(x_k+1)}` at pd times is FALSE: 44 exact
+counterexamples among 87,696 genuine pd points over odd seeds below 5000,
+first at seed 27, time 45, value 4616, depth 0 — verified a genuine pd
+point under the untruncated D3; scope: the displayed coefficient-5 ansatz
+only. MIN-GAP (limsup_tame A(N)/min_{odd j<N} A(j) = inf) is sufficient
+for clause (ii) but NOT necessary (the critical mechanical word fires
+clause (ii) with ratio < 9 bounded), and a previously drafted equivalence
+claim was a direction slip — with L581 in hand the question is off the
+door's critical path entirely; it remains a well-posed open question about
+divergent germs with a probe on record (running max grows on every tested
+seed).
+
 **Ways in (the source board's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and

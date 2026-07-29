@@ -55,7 +55,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T08:23:09Z
+updated: 2026-07-29T13:55:00Z
 ---
 
 # g2_divergence/div/L547_logarithmic_corset
@@ -76,6 +76,11 @@ Q-tail); the harmonic-log divergence scan at c = 2/3 and c = 1/2;
 the dyadic p-series closing-cap comparison at eps = 1, 2 with its
 j/log2 j gain; the corset partition on four reference orbits; and
 the L343(a) run cap on each. Exit 0 = green.
+
+[[g2_divergence/div/L547_logarithmic_corset/leads/_index|leads/]]: Leads of L547: the location-threshold sharpening -- the high-dwell
+mass threshold improves from c > 2/3 to c > 1/log2 3 by composing
+L348(d)'s endpoint-residue count with L343(a)'s dwell cap, held
+rows only.
 
 ***
 

@@ -172,7 +172,21 @@ statement shells; no tier rides any of them.
    stated.  The first construction is L565's sharpest purchase: extend the
    exact far-band cap past \(10^5\), or prove the claimed
    \(2^{0.9502j}\)-type analytic tail with uniform constants, before composing
-   anything.  Nothing in this gap touches CARRY or proves the G2' interface.
+   anything.  Instrument fence, from the chartroom's D4 narrowing: the
+   weighted-capacity instrument space on this gap is priced for
+   regularly-varying gauges only — an explicit summable mod-3-weighted
+   witness (twin-blind, exact rational certificate) meets every weight-level
+   sub-duplication demand with deficit \(\lambda = 9/5\), so the binding
+   content is the tube-form level-uniformity clause alone, a flow-feasibility
+   condition on the beyond-\(\Theta\) tube tree's antichains (\(\lambda <
+   2^\theta\) binds; at KL grade \(\theta = 0.6637\) that is \(\lambda <
+   1.5841\), already excluding the mod-3 class at floor
+   \((3+\sqrt{13})/4\)); the Krasikov–Lagarias certificate route this entry
+   prices is untouched, and closing the G4 formulation gap means pinning the
+   height-to-tube map and root ensemble on
+   [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s residue tubes, not
+   only \(\Theta\).  Nothing in this gap touches CARRY or proves the G2'
+   interface.
 
 7. **HELD --
    [[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
@@ -242,6 +256,21 @@ statement shells; no tier rides any of them.
    rung, all but finitely many rungs with summable slack, or one sufficiently
    deep rung with orbit-uniform constants; its RIDER prevents spending the
    apparent margin before that quantifier and the conductor weld are proved.
+   RE-PRICED against the owning front's refutation certificates (its
+   forced-window reduction route, walled on the front's board with exact
+   certificates): the residual read as "a lower bound on a windowed
+   \(\langle2\rangle\)-coset minimum" is refuted over both forced-window
+   families as specified — L557's \(3^q\) decider is dead outright (at
+   logarithmically short runs every representative obeys
+   \(\mathrm{rep} < 3^{\tau} < 2^j\), so no lower bound of any strength
+   decides), and the S-unit family's window attains its minimum AT its
+   anchor, with tuples realized by orbits that reach \(1\), so the intended
+   bound is false over the family as specified. Design rule binding every
+   successor: the orbit's residue must sit strictly inside the window, or
+   the pinch is definitionally absent — a divergence-only word-condition
+   cut is the only repair shape. The windowed lower bound this entry
+   demands must be posed on windows meeting that rule; any pricing of this
+   entry that predates the rule is stale.
 
 10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
     adoption and the lanes' scope debts (owner:

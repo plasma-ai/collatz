@@ -1,0 +1,39 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/record_financing_map/evidence
+desc: |
+  Machine evidence for the financing identity and its localization
+  corollary: the exact cross-check of the three faces
+  (first-attainer form, record-ledger form, terminal-spike form) on
+  common seeds with mutation controls, and the one-line derivation
+  of the spike localization from the first-attainer identity.
+tags: []
+sources: []
+created: 2026-07-29T15:30:00Z
+updated: 2026-07-29T15:46:34Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/record_financing_map/evidence
+
+[[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/record_financing_map/evidence/localization_note|localization_note]]: The one-line derivation of the spike localization from the
+first-attainer identity: for consecutive pd anchors i < j with h
+the anchor immediately before j, 3d_j - 2g_h = Q_i + 2(e_h - e_i),
+replacing the carry-finiteness and last-maximizer detour and
+stopping exactly at the divergent-orbit spike ban.
+
+[[spine_potential/L527_g1_tower_kill/routes/record_financing_map/evidence/probe_cluster.py|probe_cluster.py]]:
+The three-face cross-check on common seeds: for every tested anchor the
+first later pd anchor is the first future maximizer and the first-attainer
+clearance formula holds; the record-ledger identity holds on every maximal
+positive-clearance stretch; carrying to the terminal reset yields the
+deferral-inflated spike; and every hop obeys the signed congruence exactly
+and not modulo one extra power of two — four independent mutation controls
+must fire or the run fails loud.
+
+***
+
+The probe takes its bounds on the command line (`--seed-max`, `--step-cap`,
+`--tail-steps`) and is fail-loud: any identity failure, any anchor whose
+financing attainer is not the first later pd anchor, or any mutation control
+that does not fire exits nonzero.

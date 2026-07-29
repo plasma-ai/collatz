@@ -1,0 +1,139 @@
+---
+name: audits
+desc: |
+  The audit ledger: one entry per iteration, appended at REVIEW —
+  model stamp, timestamp, iteration label, central claim, verdict
+  (REFUTED / SURVIVED / UNRESOLVED / NO-OP) with concrete reason,
+  and the audited-state fingerprint addendum.
+tags: []
+sources: []
+created: 2026-07-29T13:18:34Z
+updated: 2026-07-29T13:18:34Z
+---
+
+# audits
+
+## 5.1 — 2026-07-29T13:18:06Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Central claim audited:** the subsumption verdict — the L529 dissipative
+skew-product frame's entire bridge content (both directions, the price, the
+sign story) is carried at tier 1 by L31(i)–(ii), L44(v), L63(i),(ii),(v),
+and L189(1)–(3); consequently L585 does not mint and the lead dies as
+redundant. (CONVERGE's C5 finding, RESOLVE's Settlements 1–3.)
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the cited rows read verbatim from the
+live `math/lemmas.md` — L29/L31/L44/L63/L189 all `proved` tier 1, and the
+quoted clauses (L63(i) `n_p = n_0 M_p P_p`; L63(ii) `E_p <= 1/2 +
+(1/6) log k_p`; L63(v) sign direction; L189(1) `sup_j R_j = +infinity`;
+L189(2) `p^{5/6}` corridor with `e^{1/2}` analytic constant; L189(3) regime
+consequence) all present as quoted. (2) The transport identity re-derived by
+my own algebra: after m T-steps with r odd, the fiber coordinate is
+log n_0 + r log(3/2) − (m−r) log 2 = log(n_0 · 3^r/2^m) = log(n_0 M_p) at
+the C-cut k = m + r — L63's window multiplier exactly. (3) Both bridge
+directions checked against the row statements: fiber-unbounded ⟹ divergence
+via L63(i) (P_p ≥ 1) + L29's unbounded⟺divergent dichotomy; divergence ⟹
+fiber-unbounded via L189(1) at Syracuse arrival cuts (each a T-cut with
+R_j = M). (4) One computation re-run fresh by me with my own output path:
+`tmp/resolve/promote/main.py` → printed the transport certificate (130
+pairs), the L189 corridor replay, the C6 dichotomy legs (dense-return,
+wandering intervals at word-length radii 2/3/4, {2,3}/{2,6} basis shear),
+and the negation-conjugacy legs; `PASS C5 and C6 exact legs`, judged from
+printed output. (5) The staged drafts carry honest scope: the two
+fiber-escape readings split, the full-limit direction recorded open, RESOLVE's
+sufficient-not-equivalent correction incorporated, no tier asserted above
+the ledger.
+
+Chain provenance: ATTACK (gpt-5.6-sol per pin + codex rollout; step row
+carries no served-model field — recorded gap), CONVERGE (opus-5, matches
+pin), RESOLVE (fable-5, matches pin); all three records stamped 5.1. All
+five executables of the iteration re-ran byte-identical under three seats;
+this pass's fresh re-run makes the fourth.
+
+Secondary claims spot-checked: none refuted. RESOLVE's one recorded
+disagreement with CONVERGE (the open-remainder bullet's "equivalently" —
+actually sufficient-not-equivalent) verified correct by inspection of the
+packing-cap direction: bounded D_k with sub-(1/6)-log growth of log n_k is
+the counterexample shape.
+
+**Fingerprint addendum (computed after all writes, 2026-07-29T13:32Z):**
+token `a27874b15ae8eb8a1b2c44ef6c380aad77c30701`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 5.2 — 2026-07-29T15:37:05Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Central claim audited:** Theorem R (RESOLVE's finishing attack, the claim
+the filing narrative leans on hardest and the only major result no other
+seat touched): on the binary tube tree with B1's minimal node-gauge axioms
+and P ancestor-closed, a content satisfying sub-duplication (SD_lambda) and
+the tube floor (6) exists for SOME lambda > 0 iff for EVERY lambda > 0 iff
+the antichain-packing bound (AC) `sum_{u in A} 2^{-theta|u|} <= 1` holds for
+every finite antichain A in P — so clause (6)'s instrument question is a
+lambda-free combinatorial statement about the beyond-Theta family, with R2's
+one-antichain kill test and R1's conservation of difficulty.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) both proof legs walked by my own
+derivation — (i)=>(iii): the gauge transform g = c/(c(rt)(lambda/2^theta)^j)
+cancels lambda exactly (Sum g(children) <= 2^theta g(u)), the antichain
+lemma's induction is sound with base case A = {w} forced by comparability,
+and the leg uses neither ancestor-closure nor lambda, so R2's kill test is
+closure-free as claimed; (iii)=>(ii): S(u) finite by (AC), the DP recursion
+verified in both directions (ancestor-closure carrying the off-P cases and
+Ch(u)∩P = empty consistently), S(rt) = 1 via rt in P, and the constructed
+content checks (SD_lambda) on and off P and (6) with S >= 1. The three named
+risks in RESOLUTION.md are exactly the right audit points and all three
+pass. (2) One computation re-run fresh by me from a byte-verified copy
+(sha256 ed737f5c... identical), judged on printed output:
+`tmp/review/rerun/resolve_feasibility_check.py` printed T1 300/300 exact
+DP=antichain-sup agreements, T2/T4 exact (SD)+(6)+counting at lambda in
+{11/10, 3/2, 19/10} on two feasible families, T3's extracted 256-node
+infeasibility certificate (65536/6561 > 1), T5's caterpillar separation
+(indicator condition first fails j = 11 while (AC) feasible), T6's
+strictness witness (level counts compliant, antichain 316/243 > 1), T7's
+congruence-proxy infeasibility (S = 5344744/4782969 with a 46-node
+violating antichain), `ALL EXACT ASSERTIONS PASSED`, exit 0 — matching
+RESOLUTION.md's records exactly. (3) The upstream verdict map spot-checked
+at its sharpest point: CONVERGE's A2 (the plan's universal wrong-sign
+clause Disproved) — the oscillatory-delta counterexample construction read
+from d4_rv_no_go.md §4 and the |H|/2 > C margin confirmed against the
+recorded 80-digit independent re-derivation; RESOLVE's own spot-check of A2
+reproduced the JSON byte-identically. (4) Honest-scope checks: no artifact
+claims D4 closed (K4 grep clean per CONVERGE, banned-sentence fence
+repeated in draft 04); both CONVERGE self-corrections (0.6637 = Theta not
+theta; N9 deflating N5's bite to nil) are recorded in place and the staged
+drafts carry the corrected instantiations; Theorem R is labeled Candidate
+proof with named risks, never above.
+
+Chain provenance: ATTACK (step row 94, exit 0, empty metadata, pin
+gpt-5.6-sol — attribution off the step row per CONVERGE), CONVERGE
+(claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches pin); all
+three records stamped 5.2. d4_rv_check.py ran byte-identical under three
+seats; the feasibility certificates ran under RESOLVE and fresh under this
+seat.
+
+Secondary claims spot-checked: none refuted. B4's DOWNGRADE (numbers hold,
+"calibration" framing repaired by N4's 4/3-ambient measurement) verified
+consistent with the live card's own branching-factor sentence.
+
+**Fingerprint addendum (computed after all writes, 2026-07-29T16:02Z):**
+token `cd6515848ec6d945dcf0d7fde8f24c562df9a1d0`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

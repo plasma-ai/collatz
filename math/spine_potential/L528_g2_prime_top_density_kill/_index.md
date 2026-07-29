@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T13:05:56Z
+updated: 2026-07-29T17:45:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -31,10 +31,21 @@ behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
 center gate (one increment pays three programs), and the generating-function
 splice's priced closure.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: end-to-end routes and reformulation
-routes to the top-density kill, per the map form of anatomy --
-the face-freeze anchor form, the board-composition path, the
-omega-core reformulation, and the PD word-class dictionary.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|leads/]]: Leads of L528: the mantissa center dictionary -- the 2-adic center
+frame for the DIV face (depth as commitment to the -1 core,
+sign-repelled supercritical centers, the pd horizon, the
+realizability fence), orientation for the direct kill's deciding
+functional.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf, ranked by the owning front. 1:
+div_face_direct_kill, the map of record (freeze held; entry 3
+reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
+at the global reading. 3: board_composition_path, ADOPTED with
+the scope repair. 4: omega_core_reformulation and 5:
+pd_word_class_dictionary, graded live, unadopted. 6:
+forced_window_reduction, dead with certificates. Survey-filed,
+awaiting adoption: reset_chain_transience and
+occupancy_capacity_squeeze.
 
 ***
 
@@ -74,7 +85,28 @@ corpus it names]].
   pinch is ammunition for a killer, not part of the target); no tier
   rides a statement shell.
 - [x] Walled:
-  [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]].
+  [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]];
+  dead with certificates:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction]]
+  (both pointwise deciders of the windowed coset-minimum reduction refuted —
+  scale, anchor coincidence, realizability; reopening condition, three
+  clauses on the route card: a non-finitary divergence-only family cut whose
+  functional is neither value-comparable nor linear-corridor-triggered).
+- [ ] Map of record:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
+  (rank 0 — the front's live chain: L315 held → the face split HELD at the
+  adopted global freeze (clearance contingency named) → the direct DIV-face
+  kill {Div∧CT∧H2}=∅, reduced to the H2 cap SC_HIRC by
+  [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
+  clause-(ii) theorem → the CARRY face), with the
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary]]
+  lead carrying its orientation (depth = commitment to the −1 core;
+  supercritical centers sign-repelled; the realizability fence). Second
+  live map, adopted with the scope repair:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path]]
+  (FLOOR-priced DIV + the board's CARRY lanes; shares the CARRY face with
+  the map of record). The shelf ranking lives on
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]].
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass]]
   (rank 1, DIV face): the KS-mass closing composite, kill(S)'s single remaining
@@ -97,12 +129,26 @@ corpus it names]].
 
 **Next:**
 
-1. Land the KS-mass composite -- closing the DIV face on all divergent
+1. The direct DIV-face kill on the map of record, at its reduced form: the
+   H2 cap SC_HIRC(V, W+1) — H2's cofinal depth-≤V pd resets bound the
+   supercritical mass S along the (W+1)-tame times of an escaping germ
+   (clause (ii) is
+   [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
+   theorem; the fences and program record live on the
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|door]]).
+2. The verify leg on the reduction's ground: fresh-context adversarial
+   verification of L581, pooled with the standing docket; and the
+   cross-front clearance contingency (L527's anchor-clearance clauses) at
+   the root's verify sequencing.
+3. Land the KS-mass composite -- closing the DIV face on all divergent
    orbits, with the same purchase paying the kill(FD) cell through the
    exact factorization.
-2. Work the CARRY face's four gaps, the three bounded-branch gaps
+4. Work the CARRY face's four gaps, the three bounded-branch gaps
    first.
-3. Any increment on the coset-minimum center gate -- the hardest and
-   highest-leverage single purchase on the front.
-4. Pay down the zeta splice's priced closure: the verification debt,
+5. Any increment on the coset-minimum center gate -- the hardest and
+   highest-leverage single purchase on the front, now priced against the
+   non-finitary fence on
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|the
+   windowed_minimum_bound door]].
+6. Pay down the zeta splice's priced closure: the verification debt,
    the rotation-constant budget, the open full-family leg.
