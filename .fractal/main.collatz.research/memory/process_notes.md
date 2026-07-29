@@ -248,11 +248,20 @@ from root in the countersign radio, sent at 5.5 COMMIT).
   commit-auth sentence at both homes, fleet terms present, pins
   codex/gpt-5.6-sol/max on EXECUTE and claude/claude-fable-5/xhigh
   elsewhere, scoped read-only test.sh populated (steward #1's, 912B).
-  **Start executes at 5.5 COMMIT** (MANAGE's session died waiting on the
-  gate battery; the spawn debt is paid at COMMIT rather than deferred an
-  iteration — pin = the 5.5 filing commit; spawn_check.sh gate + final
-  docket extraction diff + post-start subscription check run before and
-  after start; actuals in the outbox line and 5.6 PREPARE's census).
+  **STARTED at 5.5 COMMIT** (MANAGE's session died waiting on the gate
+  battery; the spawn debt was paid at COMMIT rather than deferred an
+  iteration). Actuals: pin = `a5b4ddfd` (the 5.5 filing commit; NODE.md
+  pin substituted, 2 sites); final docket extraction at the pin
+  byte-identical to the verified preview except the pin line;
+  spawn_check.sh gate GREEN (`SEED CLEAN ... (steward)`); seed commit
+  `0aef139e` on the child branch (child branch bases at `c1bb0c22` —
+  the pin is reachable via the shared object store for `git archive`,
+  and the merge-base stays stable, so the isolation contract holds);
+  started, census row active at $0/$150; post-start subscription table
+  read `[]` (the `--blind` init held; nothing to unsubscribe). Verdicts
+  expected by radio at prio 6 to this node AND the root. 5.6 owes: the
+  50%/75% cap judgments as they come due, and the retire sign-off at
+  delivery.
 
 ## Session-death ledger (5.5, two events — operator-visible)
 
