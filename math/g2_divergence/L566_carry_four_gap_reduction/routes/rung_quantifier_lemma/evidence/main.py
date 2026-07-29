@@ -10,6 +10,22 @@ ceiling.  These specimens do not verify L568's ladder-generation law, prove a
 windowed-minimum bound, construct an orbit-to-rung relation, prove an incidence
 statement, supply a conductor weld, or permit spending L544's margin.
 
+The reduction-stability leg exhausts positive pivot words with length at most
+9 and budget at most 24 (at most 7 and 18 under ``--quick``), always evaluating
+the recorded (19,12)-pivot word separately.  It computes every reduced
+conductor, the full gcd census against four ladder conductors, the sign-split
+condition before and after reduction, unit-label lifts, and the recorded Euler
+certificate.  This finite leg refutes two proposed calibration assumptions:
+reduced labels need not lack unreduced unit avatars, and the two conductor
+families are not systematically coprime on the grid.
+
+A repetition-invariance group then proves the carry concatenation law on a
+fixed sub-grid and checks that the reduced pair (d_P, c'_P) and the label
+orbit are invariants of each grid word's primitive root: c_P and D_P acquire
+the same positive geometric multiplier, the ladder-equality stratum is
+exhibited as pure repetition orbits, and one named off-grid square realizes
+equality at the (19,12) specimen.
+
 The fence facts are certified for ALL exponents, not scanned: 3^{2k_1} is never
 |2^A - 3^K| by a two-case residue argument, and [<2>:<8>] = 3 modulo every
 3^n (n >= 2) by the primitive-root lifting criterion at the base.  The bounded
@@ -28,10 +44,12 @@ from __future__ import annotations
 
 import json
 import sys
+from collections import Counter
 from fractions import Fraction
-from math import gcd
+from functools import lru_cache
+from math import comb, gcd
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 from tools import Checker, evidence_parser
 
@@ -119,6 +137,111 @@ def syracuse_arrival(start: int, word: tuple[int, ...]) -> int | None:
     return value
 
 
+def positive_compositions(
+    total: int,
+    length: int,
+) -> Iterator[tuple[int, ...]]:
+    """Yield every positive composition of ``total`` into ``length`` parts."""
+    if length == 1:
+        yield (total,)
+        return
+    for first in range(1, total - length + 2):
+        for tail in positive_compositions(total - first, length - 1):
+            yield (first,) + tail
+
+
+def exchange_words(
+    length_cap: int,
+    budget_cap: int,
+) -> Iterator[tuple[int, ...]]:
+    """Yield the declared exchange-pivot grid deterministically."""
+    for length in range(1, length_cap + 1):
+        for budget in range(length, budget_cap + 1):
+            yield from positive_compositions(budget, length)
+
+
+def exchange_word_data(
+    word: tuple[int, ...],
+) -> tuple[int, int, int, int]:
+    """Return (p,A,c_P,D_P) in the exchange-weld page's convention."""
+    length = len(word)
+    budget = 0
+    carry = 0
+    for index, letter in enumerate(word):
+        carry += 3 ** (length - index - 1) * 2**budget
+        budget += letter
+    return length, budget, carry, 2**budget - 3**length
+
+
+def factor_integer(value: int) -> dict[int, int]:
+    """Factor a positive integer by exact trial division."""
+    if value < 1:
+        raise ValueError("factor_integer requires a positive integer")
+    answer: dict[int, int] = {}
+    divisor = 2
+    while divisor * divisor <= value:
+        while value % divisor == 0:
+            answer[divisor] = answer.get(divisor, 0) + 1
+            value //= divisor
+        divisor = 3 if divisor == 2 else divisor + 2
+    if value > 1:
+        answer[value] = answer.get(value, 0) + 1
+    return answer
+
+
+def euler_phi(value: int) -> int:
+    """Euler phi from an exact factorization."""
+    answer = value
+    for prime in factor_integer(value):
+        answer = answer // prime * (prime - 1)
+    return answer
+
+
+@lru_cache(maxsize=None)
+def exact_two_order(modulus: int) -> int:
+    """Return ord_modulus(2) for an odd modulus >= 3."""
+    if modulus < 3 or modulus % 2 == 0:
+        raise ValueError("exact_two_order requires an odd modulus >= 3")
+    order = euler_phi(modulus)
+    for prime in factor_integer(order):
+        while order % prime == 0 and pow(2, order // prime, modulus) == 1:
+            order //= prime
+    if pow(2, order, modulus) != 1:
+        raise AssertionError("order reduction failed")
+    return order
+
+
+@lru_cache(maxsize=None)
+def minus_one_in_two_group(modulus: int) -> bool | None:
+    """Return whether -1 is in <2>; modulus 1 is outside L568 and gives None."""
+    if modulus == 1:
+        return None
+    order = exact_two_order(modulus)
+    return order % 2 == 0 and pow(2, order // 2, modulus) == modulus - 1
+
+
+def unit_lifts(residue: int, reduced: int, raw: int) -> list[int]:
+    """List raw-unit representatives over one residue modulo ``reduced``."""
+    if raw % reduced:
+        raise ValueError("reduced modulus must divide the raw modulus")
+    return [
+        candidate
+        for candidate in range(residue % reduced, raw, reduced)
+        if gcd(candidate, raw) == 1
+    ]
+
+
+def word_primitive_root(
+    word: tuple[int, ...],
+) -> tuple[tuple[int, ...], int]:
+    """Return the shortest Q and the r >= 1 with ``word == Q * r``."""
+    length = len(word)
+    for period in range(1, length):
+        if length % period == 0 and word[:period] * (length // period) == word:
+            return word[:period], length // period
+    return word, 1
+
+
 def main() -> None:
     parser = evidence_parser(
         "Probe exact arithmetic pricing the L566 rung quantifiers and finite "
@@ -142,6 +265,11 @@ def main() -> None:
             "ceiling_floor",
             "signs_always_split",
             "reduced_is_s_unit",
+            "no_unreduced_avatar",
+            "conductor_families_coprime",
+            "reduction_preserves_split",
+            "euler_target_in_family",
+            "repetition_changes_reduced_conductor",
         ),
         help="deliberately assert one known-false mutant; the run must fail",
     )
@@ -813,7 +941,578 @@ def main() -> None:
         "gcd_with_ladder_rung": gcd(exchange_reduced_conductor, ladder_19_12),
     }
 
-    # J. Mutations: each false condition is rejected inside the green run -------
+    # J. Reduction-stability of the exchange-weld conductor --------------------
+    # This is a complete finite word grid, not an all-word theorem.  The pivot
+    # is evaluated explicitly in both modes but is not double-counted when it
+    # already belongs to the default grid.
+    exchange_length_cap, exchange_budget_cap = (
+        (7, 18) if arguments.quick else (9, 24)
+    )
+    exchange_word_count_expected = sum(
+        comb(budget - 1, length - 1)
+        for length in range(1, exchange_length_cap + 1)
+        for budget in range(length, exchange_budget_cap + 1)
+    )
+    ladder_conductors = (5, 13, 7_153, 5_077_565)
+    reduced_conductor_frequency: Counter[int] = Counter()
+    reduction_factor_frequency: Counter[int] = Counter()
+    overlap_histograms = {
+        conductor: Counter() for conductor in ladder_conductors
+    }
+    nondegenerate_overlap_histograms = {
+        conductor: Counter() for conductor in ladder_conductors
+    }
+    overlap_witnesses: dict[int, dict[str, Any]] = {}
+    equality_witnesses: dict[int, dict[str, Any]] = {}
+    sign_pattern_frequency: Counter[str] = Counter()
+    exchange_word_count = 0
+    exchange_nondegenerate_count = 0
+    genuine_reduction_count = 0
+    same_integer_label_lift_count = 0
+    least_residue_label_lift_count = 0
+    sign_flip_count = 0
+    all_reduced_labels_units = True
+    projection_direction_ok = True
+    same_integer_label_lift_witness: dict[str, Any] | None = None
+    same_integer_label_nonunit_witness: dict[str, Any] | None = None
+    sign_flip_witness: dict[str, Any] | None = None
+
+    def exchange_record(
+        word: tuple[int, ...],
+        carry: int,
+        raw: int,
+        common: int,
+        reduced: int,
+        normalized_carry: int,
+        raw_status: bool | None,
+        reduced_status: bool | None,
+        cofactor_status: bool | None,
+    ) -> dict[str, Any]:
+        """Compact exact witness row for the exchange census."""
+        return {
+            "word": list(word),
+            "p": len(word),
+            "A": sum(word),
+            "c_P": carry,
+            "raw_D": raw,
+            "gcd": common,
+            "d_P": reduced,
+            "c_prime": normalized_carry,
+            "raw_minus_one_in_two_group": raw_status,
+            "reduced_minus_one_in_two_group": reduced_status,
+            "cofactor_minus_one_in_two_group": cofactor_status,
+        }
+
+    for exchange_word in exchange_words(
+        exchange_length_cap,
+        exchange_budget_cap,
+    ):
+        _, exchange_budget, exchange_carry, exchange_signed_raw = (
+            exchange_word_data(exchange_word)
+        )
+        exchange_raw = abs(exchange_signed_raw)
+        exchange_common = gcd(exchange_carry, exchange_raw)
+        exchange_reduced = exchange_raw // exchange_common
+        exchange_c_prime = exchange_carry // exchange_common
+        exchange_word_count += 1
+        exchange_nondegenerate_count += int(exchange_reduced >= 3)
+        reduced_conductor_frequency[exchange_reduced] += 1
+        reduction_factor_frequency[exchange_common] += 1
+        all_reduced_labels_units = (
+            all_reduced_labels_units
+            and gcd(exchange_c_prime, exchange_reduced) == 1
+        )
+
+        exchange_raw_status = minus_one_in_two_group(exchange_raw)
+        exchange_reduced_status = minus_one_in_two_group(exchange_reduced)
+        exchange_cofactor_status = minus_one_in_two_group(exchange_common)
+        status_key = (
+            f"raw:{exchange_raw_status}"
+            f"/reduced:{exchange_reduced_status}"
+            f"/cofactor:{exchange_cofactor_status}"
+        )
+        sign_pattern_frequency[status_key] += 1
+        # Projection sends 2^e=-1 mod raw_D to the same equality mod d_P.
+        if exchange_reduced >= 3:
+            projection_direction_ok = projection_direction_ok and not (
+                exchange_raw_status is True
+                and exchange_reduced_status is not True
+            )
+
+        record = exchange_record(
+            exchange_word,
+            exchange_carry,
+            exchange_raw,
+            exchange_common,
+            exchange_reduced,
+            exchange_c_prime,
+            exchange_raw_status,
+            exchange_reduced_status,
+            exchange_cofactor_status,
+        )
+        for ladder_conductor in ladder_conductors:
+            overlap = gcd(exchange_reduced, ladder_conductor)
+            overlap_histograms[ladder_conductor][overlap] += 1
+            if exchange_reduced >= 3:
+                nondegenerate_overlap_histograms[ladder_conductor][
+                    overlap
+                ] += 1
+            if overlap > 1:
+                overlap_witnesses.setdefault(ladder_conductor, record)
+            if exchange_reduced == ladder_conductor:
+                equality_witnesses.setdefault(ladder_conductor, record)
+
+        genuine_reduction = exchange_common > 1 and exchange_reduced >= 3
+        if genuine_reduction:
+            genuine_reduction_count += 1
+            if exchange_raw_status != exchange_reduced_status:
+                sign_flip_count += 1
+                if sign_flip_witness is None:
+                    sign_flip_witness = record
+
+            # The m=1 label is a unit at raw_D whenever c'_P is.  Its
+            # reduction is exactly the exchange label at d_P because 2 is a
+            # unit at both odd moduli.
+            same_integer_lift = gcd(exchange_c_prime, exchange_raw) == 1
+            if same_integer_lift:
+                same_integer_label_lift_count += 1
+                if same_integer_label_lift_witness is None:
+                    raw_label = (
+                        -exchange_c_prime
+                        * pow(2, -exchange_budget, exchange_raw)
+                    ) % exchange_raw
+                    reduced_label = (
+                        -exchange_c_prime
+                        * pow(2, -exchange_budget, exchange_reduced)
+                    ) % exchange_reduced
+                    same_integer_label_lift_witness = {
+                        **record,
+                        "m": 1,
+                        "raw_label": raw_label,
+                        "reduced_label": reduced_label,
+                        "raw_label_reduces_correctly": (
+                            raw_label % exchange_reduced == reduced_label
+                        ),
+                    }
+            elif same_integer_label_nonunit_witness is None:
+                same_integer_label_nonunit_witness = record
+
+            least_residue_label = (
+                -exchange_c_prime
+                * pow(2, -exchange_budget, exchange_reduced)
+            ) % exchange_reduced
+            if gcd(least_residue_label, exchange_raw) == 1:
+                least_residue_label_lift_count += 1
+
+    exchange_grid_complete = (
+        exchange_word_count == exchange_word_count_expected
+    )
+    systematic_coprimality = all(
+        all(overlap == 1 for overlap in histogram)
+        for histogram in overlap_histograms.values()
+    )
+
+    exchange_pivot_word = (2, 2, 1, 2, 1, 2, 2, 1, 2)
+    pivot_p, pivot_budget, pivot_carry, pivot_signed_raw = exchange_word_data(
+        exchange_pivot_word
+    )
+    pivot_raw = abs(pivot_signed_raw)
+    pivot_common = gcd(pivot_carry, pivot_raw)
+    pivot_reduced = pivot_raw // pivot_common
+    pivot_c_prime = pivot_carry // pivot_common
+    pivot_convention_ok = (
+        pivot_p == 9
+        and pivot_budget == 15
+        and pivot_carry == 81_725
+        and pivot_raw == 13_085
+        and pivot_common == 5
+        and pivot_reduced == 2_617
+    )
+    pivot_label = (
+        -pivot_c_prime * pow(2, -pivot_budget, pivot_reduced)
+    ) % pivot_reduced
+    pivot_unit_lifts = unit_lifts(pivot_label, pivot_reduced, pivot_raw)
+    pivot_raw_cosets = {
+        power_two_coset(lift, pivot_raw) for lift in pivot_unit_lifts
+    }
+    pivot_avatar_ok = (
+        pivot_label == 2_016
+        and pivot_unit_lifts == [2_016, 4_633, 9_867, 12_484]
+        and len(pivot_raw_cosets) == 4
+        and sorted(min(members) for members in pivot_raw_cosets)
+        == [7, 11, 31, 73]
+    )
+
+    check(
+        "J grid: every declared exchange word is enumerated and the pivot "
+        "carry convention matches c_P=81725",
+        exchange_grid_complete and pivot_convention_ok,
+    )
+    check(
+        "J labels: gcd-normalization makes every reduced label a unit",
+        all_reduced_labels_units,
+    )
+    label_no_avatar_refuted = (
+        same_integer_label_lift_witness is not None
+        and same_integer_label_lift_witness[
+            "raw_label_reduces_correctly"
+        ]
+        and pivot_avatar_ok
+    )
+    check(
+        "J labels: the posed no-unreduced-avatar premise is refuted by exact "
+        "unit lifts",
+        label_no_avatar_refuted,
+    )
+    check(
+        "J conductors: systematic coprimality with all four ladder "
+        "conductors is refuted on the declared grid",
+        not systematic_coprimality
+        and set(overlap_witnesses) == set(ladder_conductors)
+        and 5 in equality_witnesses
+        and 13 in equality_witnesses,
+    )
+    check(
+        "J signs: reduction can merge split signs but never creates a split "
+        "under projection on the declared grid",
+        sign_flip_count > 0
+        and sign_flip_witness is not None
+        and projection_direction_ok,
+    )
+
+    ladder_sign_rows = []
+    ladder_sign_expected = {
+        5: (4, True),
+        13: (12, True),
+        7_153: (1_705, False),
+        5_077_565: (1_001_140, False),
+    }
+    ladder_sign_ok = True
+    for ladder_conductor in ladder_conductors:
+        order = exact_two_order(ladder_conductor)
+        inside = minus_one_in_two_group(ladder_conductor)
+        ladder_sign_ok = (
+            ladder_sign_ok
+            and (order, inside) == ladder_sign_expected[ladder_conductor]
+        )
+        ladder_sign_rows.append(
+            {
+                "D": ladder_conductor,
+                "ord_2": order,
+                "minus_one_in_two_group": inside,
+                "signs_split": not inside,
+            }
+        )
+    pivot_sign_ok = (
+        minus_one_in_two_group(pivot_raw) is True
+        and minus_one_in_two_group(pivot_reduced) is True
+        and minus_one_in_two_group(pivot_common) is True
+    )
+    check(
+        "J signs: pivot raw/reduced/cofactor and four ladder rows have the "
+        "recorded exact split statuses",
+        ladder_sign_ok and pivot_sign_ok,
+    )
+
+    euler_modulus = 2_617
+    euler_exponent = 1_308
+    euler_values = {
+        base: pow(base % euler_modulus, euler_exponent, euler_modulus)
+        for base in (-1, 2, 3, 2_109)
+    }
+    euler_obstruction_ok = (
+        euler_values[-1] == 1
+        and euler_values[2] == 1
+        and euler_values[3] == 1
+        and euler_values[2_109] == euler_modulus - 1
+    )
+    check(
+        "J obstruction: 2109 is outside <-1,2,3> mod 2617 by Euler criterion",
+        euler_obstruction_ok,
+    )
+    witnesses["reduction_stability"] = {
+        "scope": (
+            f"all positive words p<={exchange_length_cap}, "
+            f"A_P<={exchange_budget_cap}; finite only; pivot evaluated "
+            "explicitly in both modes"
+        ),
+        "word_count": exchange_word_count,
+        "nondegenerate_count": exchange_nondegenerate_count,
+        "genuine_reduction_count": genuine_reduction_count,
+        "same_integer_label_lift_count": same_integer_label_lift_count,
+        "least_residue_label_lift_count": least_residue_label_lift_count,
+        "raw_reduced_sign_flip_count": sign_flip_count,
+        "reduced_conductor_frequency": {
+            str(value): reduced_conductor_frequency[value]
+            for value in sorted(reduced_conductor_frequency)
+        },
+        "reduction_factor_frequency": {
+            str(value): reduction_factor_frequency[value]
+            for value in sorted(reduction_factor_frequency)
+        },
+        "ladder_gcd_histograms": {
+            str(conductor): {
+                str(overlap): histogram[overlap]
+                for overlap in sorted(histogram)
+            }
+            for conductor, histogram in overlap_histograms.items()
+        },
+        "nondegenerate_ladder_gcd_histograms": {
+            str(conductor): {
+                str(overlap): histogram[overlap]
+                for overlap in sorted(histogram)
+            }
+            for conductor, histogram in nondegenerate_overlap_histograms.items()
+        },
+        "overlap_witnesses": {
+            str(conductor): row
+            for conductor, row in overlap_witnesses.items()
+        },
+        "equality_witnesses": {
+            str(conductor): row
+            for conductor, row in equality_witnesses.items()
+        },
+        "same_integer_label_lift_witness": same_integer_label_lift_witness,
+        "same_integer_label_nonunit_witness": (
+            same_integer_label_nonunit_witness
+        ),
+        "pivot": {
+            "word": list(exchange_pivot_word),
+            "c_P": pivot_carry,
+            "raw_D": pivot_raw,
+            "gcd": pivot_common,
+            "d_P": pivot_reduced,
+            "c_prime": pivot_c_prime,
+            "m1_reduced_label": pivot_label,
+            "unit_lifts_mod_raw": pivot_unit_lifts,
+            "raw_coset_count": len(pivot_raw_cosets),
+            "raw_coset_minima": sorted(
+                min(members) for members in pivot_raw_cosets
+            ),
+        },
+        "sign_pattern_frequency": {
+            key: sign_pattern_frequency[key]
+            for key in sorted(sign_pattern_frequency)
+        },
+        "sign_flip_witness": sign_flip_witness,
+        "ladder_sign_rows": ladder_sign_rows,
+        "euler_obstruction": {
+            "modulus": euler_modulus,
+            "exponent": euler_exponent,
+            "powers": {str(base): value for base, value in euler_values.items()},
+        },
+    }
+
+    # K. Repetition invariance of the reduced exchange datum --------------------
+    # The reduced pair (d_P, c'_P) and the label orbit are invariants of a
+    # word's primitive root: c_P and D_P acquire the same positive geometric
+    # multiplier, so the gcd scales and the reduced quotients survive.  The
+    # grid sweep is a finite shadow of that algebra, not an all-word theorem,
+    # and the ladder-equality stratum is exhibited as pure repetition orbits.
+    concatenation_words = list(exchange_words(4, 8))
+    concatenation_pair_count = 0
+    concatenation_ok = True
+    for left_word in concatenation_words:
+        _, left_budget, left_carry, _ = exchange_word_data(left_word)
+        for right_word in concatenation_words:
+            right_length, _, right_carry, _ = exchange_word_data(right_word)
+            _, _, joined_carry, _ = exchange_word_data(left_word + right_word)
+            concatenation_pair_count += 1
+            concatenation_ok = concatenation_ok and (
+                joined_carry
+                == 3**right_length * left_carry + 2**left_budget * right_carry
+            )
+
+    repetition_case_count = 0
+    repetition_invariant_ok = True
+    repetition_multiplier_ok = True
+    repetition_label_ok = True
+    ladder_equality_rows: list[dict[str, Any]] = []
+    ladder_equality_primitive_count = 0
+    ladder_equality_merge_count = 0
+    reduced_conductors_all: set[int] = set()
+    reduced_conductors_primitive: set[int] = set()
+    for repetition_word in exchange_words(
+        exchange_length_cap,
+        exchange_budget_cap,
+    ):
+        _, word_budget, word_carry, word_signed = exchange_word_data(
+            repetition_word
+        )
+        word_raw = abs(word_signed)
+        word_common = gcd(word_carry, word_raw)
+        word_reduced = word_raw // word_common
+        root_word, root_power = word_primitive_root(repetition_word)
+        if word_reduced >= 3:
+            reduced_conductors_all.add(word_reduced)
+            if root_power == 1:
+                reduced_conductors_primitive.add(word_reduced)
+        if root_power > 1:
+            repetition_case_count += 1
+            root_length, root_budget, root_carry, root_signed = (
+                exchange_word_data(root_word)
+            )
+            root_common = gcd(root_carry, abs(root_signed))
+            multiplier = word_signed // root_signed
+            geometric_multiplier = sum(
+                2 ** (term * root_budget)
+                * 3 ** (root_length * (root_power - 1 - term))
+                for term in range(root_power)
+            )
+            repetition_multiplier_ok = (
+                repetition_multiplier_ok
+                and multiplier == geometric_multiplier
+                and word_signed == root_signed * multiplier
+            )
+            repetition_invariant_ok = repetition_invariant_ok and (
+                word_reduced == abs(root_signed) // root_common
+                and word_carry // word_common == root_carry // root_common
+                and word_carry == root_carry * multiplier
+                and word_common == root_common * multiplier
+            )
+            if word_reduced >= 3:
+                word_label = (
+                    -(word_carry // word_common)
+                    * pow(2, -word_budget, word_reduced)
+                ) % word_reduced
+                root_label = (
+                    -(root_carry // root_common)
+                    * pow(2, -root_budget * root_power, word_reduced)
+                ) % word_reduced
+                repetition_label_ok = (
+                    repetition_label_ok and word_label == root_label
+                )
+        if word_common > 1 and word_reduced in ladder_conductors:
+            equality_raw_status = minus_one_in_two_group(word_raw)
+            equality_reduced_status = minus_one_in_two_group(word_reduced)
+            ladder_equality_primitive_count += int(root_power == 1)
+            ladder_equality_merge_count += int(
+                equality_raw_status is False
+                and equality_reduced_status is True
+            )
+            ladder_equality_rows.append(
+                {
+                    "word": list(repetition_word),
+                    "root": list(root_word),
+                    "power": root_power,
+                    "h": word_common,
+                    "d_P": word_reduced,
+                    "raw_minus_one_in_two_group": equality_raw_status,
+                    "reduced_minus_one_in_two_group": equality_reduced_status,
+                }
+            )
+
+    repetition_expected_cases = 152 if arguments.quick else 888
+    repetition_expected_equality = (
+        {5: 11, 13: 3} if arguments.quick else {5: 19, 13: 5}
+    )
+    repetition_expected_merges = 12 if arguments.quick else 16
+    repetition_expected_conductors = 171 if arguments.quick else 412
+    check(
+        "K concatenation: c_(wQ) = 3^|Q| c_w + 2^(A_w) c_Q on all 26244 "
+        "pairs of the fixed (4,8) sub-grid",
+        concatenation_ok and concatenation_pair_count == 26_244,
+    )
+    check(
+        "K repetition: d_P and c'_P equal the primitive root's while c_P, "
+        "h_P, D_P scale, on every nonprimitive grid word",
+        repetition_invariant_ok
+        and repetition_case_count == repetition_expected_cases,
+    )
+    check(
+        "K multiplier: the repetition multiplier is exactly the geometric "
+        "sum over 2^(jA_Q) 3^(|Q|(r-1-j))",
+        repetition_multiplier_ok,
+    )
+    check(
+        "K labels: l_(Q^r,1) = l_(Q,r) on every nondegenerate nonprimitive "
+        "grid word",
+        repetition_label_ok,
+    )
+    equality_by_conductor = Counter(
+        row["d_P"] for row in ladder_equality_rows
+    )
+    check(
+        "K strata: every genuinely reduced ladder-equality grid word is a "
+        "proper repetition, none primitive, with the recorded sign-merge "
+        "count",
+        dict(equality_by_conductor) == repetition_expected_equality
+        and ladder_equality_primitive_count == 0
+        and all(row["power"] >= 2 for row in ladder_equality_rows)
+        and ladder_equality_merge_count == repetition_expected_merges,
+    )
+    off_grid_base = (2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1)
+    off_grid_square = off_grid_base * 2
+    base_length, base_budget, base_carry, base_signed = exchange_word_data(
+        off_grid_base
+    )
+    _, _, square_carry, square_signed = exchange_word_data(off_grid_square)
+    square_common = gcd(square_carry, abs(square_signed))
+    check(
+        "K off-grid: the (19,12) word 2^7 1^5 has |D|=7153 with h=1 and its "
+        "square reduces genuinely to d_P = 7153",
+        base_length == 12
+        and base_budget == 19
+        and abs(base_signed) == 7_153
+        and gcd(base_carry, abs(base_signed)) == 1
+        and square_common == 2**19 + 3**12
+        and abs(square_signed) // square_common == 7_153,
+    )
+    orbit_raw_conductors = []
+    orbit_all_raw_split = True
+    orbit_reduced_constant = True
+    for orbit_power in range(1, 5):
+        _, _, orbit_carry, orbit_signed = exchange_word_data(
+            (1, 5) * orbit_power
+        )
+        orbit_raw = abs(orbit_signed)
+        orbit_common = gcd(orbit_carry, orbit_raw)
+        orbit_raw_conductors.append(orbit_raw)
+        orbit_all_raw_split = (
+            orbit_all_raw_split
+            and minus_one_in_two_group(orbit_raw) is False
+        )
+        orbit_reduced_constant = (
+            orbit_reduced_constant
+            and orbit_raw // orbit_common == 11
+            and minus_one_in_two_group(orbit_raw // orbit_common) is True
+        )
+    check(
+        "K sign orbit: along (1,5)^r, r<=4, the raw conductor strictly "
+        "increases and every raw level splits while the reduced conductor "
+        "stays 11 with -1 in <2>",
+        orbit_raw_conductors == [55, 4_015, 261_415, 16_770_655]
+        and orbit_all_raw_split
+        and orbit_reduced_constant,
+    )
+    check(
+        "K census: every reduced conductor on the grid occurs at a "
+        "primitive word",
+        reduced_conductors_all == reduced_conductors_primitive
+        and len(reduced_conductors_all) == repetition_expected_conductors,
+    )
+    witnesses["repetition_invariance"] = {
+        "scope": (
+            f"nonprimitive words on the current grid "
+            f"(p<={exchange_length_cap}, A_P<={exchange_budget_cap}), the "
+            "fixed (4,8) concatenation sub-grid, the named off-grid (19,12) "
+            "witness, and the (1,5)^r orbit, r<=4; finite only"
+        ),
+        "concatenation_pair_count": concatenation_pair_count,
+        "nonprimitive_word_count": repetition_case_count,
+        "ladder_equality_rows": ladder_equality_rows,
+        "ladder_equality_merge_count": ladder_equality_merge_count,
+        "distinct_reduced_conductor_count": len(reduced_conductors_all),
+        "off_grid_witness": {
+            "base_word": list(off_grid_base),
+            "base_raw_D": abs(base_signed),
+            "square_h": square_common,
+            "square_d_P": abs(square_signed) // square_common,
+        },
+        "sign_orbit_raw_conductors": orbit_raw_conductors,
+    }
+
+    # L. Mutations: each false condition is rejected inside the green run -------
     tampered_supply_bound = sum(
         (Fraction(3, 5 * a**2) for a in range(2, 4)),
         Fraction(0),
@@ -837,6 +1536,13 @@ def main() -> None:
     )
     tampered_reduced_is_s_unit = (
         exchange_reduced_conductor in wide_s_unit_values
+    )
+    tampered_no_unreduced_avatar = not label_no_avatar_refuted
+    tampered_conductor_families_coprime = systematic_coprimality
+    tampered_reduction_preserves_split = sign_flip_count == 0
+    tampered_euler_target_in_family = euler_values[2_109] == 1
+    tampered_repetition_changes_reduced_conductor = (
+        not repetition_invariant_ok
     )
     check(
         "mutation control: exponent-two supply does not satisfy the 3/20 bound",
@@ -883,6 +1589,33 @@ def main() -> None:
         "mutation control: 'the route's reduced conductor is itself an S-unit "
         "conductor' is rejected",
         reduced_family_distinct and not tampered_reduced_is_s_unit,
+    )
+    check(
+        "mutation control: 'a reduced label has no unreduced unit avatar' is "
+        "rejected",
+        label_no_avatar_refuted and not tampered_no_unreduced_avatar,
+    )
+    check(
+        "mutation control: 'the reduced and ladder conductor families are "
+        "coprime on the grid' is rejected",
+        not systematic_coprimality
+        and not tampered_conductor_families_coprime,
+    )
+    check(
+        "mutation control: 'reduction always preserves the sign split' is "
+        "rejected",
+        sign_flip_count > 0 and not tampered_reduction_preserves_split,
+    )
+    check(
+        "mutation control: '2109 lies in <-1,2,3> by the Euler character' is "
+        "rejected",
+        euler_obstruction_ok and not tampered_euler_target_in_family,
+    )
+    check(
+        "mutation control: 'repetition changes the reduced datum' is "
+        "rejected",
+        repetition_invariant_ok
+        and not tampered_repetition_changes_reduced_conductor,
     )
     witnesses["mutations"] = {
         "supply_exponent_two_partial_a_2_to_3": fraction_text(
@@ -935,6 +1668,15 @@ def main() -> None:
         "ceiling_floor": tampered_ceiling_floor_claim,
         "signs_always_split": tampered_signs_always_split,
         "reduced_is_s_unit": tampered_reduced_is_s_unit,
+        "no_unreduced_avatar": tampered_no_unreduced_avatar,
+        "conductor_families_coprime": (
+            tampered_conductor_families_coprime
+        ),
+        "reduction_preserves_split": tampered_reduction_preserves_split,
+        "euler_target_in_family": tampered_euler_target_in_family,
+        "repetition_changes_reduced_conductor": (
+            tampered_repetition_changes_reduced_conductor
+        ),
     }
     if arguments.activate_mutant is not None:
         check(
