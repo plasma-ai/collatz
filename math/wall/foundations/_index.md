@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-07-23T22:20:41Z
+updated: 2026-07-29T23:28:42Z
 ---
 
 # wall/foundations
@@ -103,6 +103,11 @@ charter orbit, liminf share of t >= 2 odd steps >= log2(4/3); depth >= 3 is NOT
 density-forced — inhabited witness (10100)^inf, the itinerary of -5, shadowed by
 n = 27. Sign-blind throughout; sharp as a density bound (L44's marginal
 stratum). Proved; map: C, shortcut T in the drop identity.
+
+[[wall/foundations/L586_recorded_transport_pair_form/_index|L586_recorded_transport_pair_form/]]: Pair-form classification of the full D1-D3 recorded transport interface on
+all of Z: realized shift-tail itinerary classes plus one sharp global sign
+bit, with no further component-separating coordinate at fixed sign, the
+cyclic classification as the eventually-periodic sub-case.
 
 [[wall/foundations/L65_shadow_episode_structure/_index|L65_shadow_episode_structure/]]:
 L65 (shadow-episode structure): at an expanding golden-mean germ, entry at
