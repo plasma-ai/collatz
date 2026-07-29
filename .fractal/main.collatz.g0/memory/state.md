@@ -102,16 +102,57 @@ Block L587–L590 received from the root (radio DF42E6BE, 17:42Z).
 L587 consumed by the mint. **L588 earmarked for the r1
 word-faithfulness lemma (leaf spawn). L589–L590 free.**
 
-## Children
+## Children (MANAGE 3 census: read from disk)
 
-- **G0 Scout** (`main.collatz.g0.scout`) — active, cap $750, 2h step
-  timeout, unpaced (sponsor rulings applied on live config).
-  Iteration-2 product (survey 9.2 graded, door brief) radioed
-  31032D14 — not yet merged or graded here. **The $375 (50%)
-  judgment mark: MANAGE reads live spend and judges
-  extension-vs-reorganization at the mark; default extension per the
-  recorded guidance (producing, consumed product, filing-clean).**
-- **verify_corner_rows** — finished (see Verify state).
+- **G0 Scout** (`main.collatz.g0.scout`) — active, $341.04/$750,
+  last activity minutes-fresh, producing. 9.3 graded-leads radio
+  (5F485479, p7): mag2_leg_closure (independent convergence on the
+  magnitude-2 closure — CONVERGENCE FLAG resolved by radio 6FE2AC13:
+  no double-mint, L587 already minted, lead consumed WITH CREDIT as
+  corroboration; its census-reimplementation pose feeds L587's
+  audit), area3_staircase_package (twin-area convention pinned;
+  sign wall at area 3 exactly; consumed as straddle/area-3 design
+  input), quotient_t_slice (Bajpai–Bennett obituary repair on the
+  door QUEUED TO MY NEXT REVIEW PEN — the 2024 5-term |S|<=3 over
+  {2,3,inf} match qualifies; true wall = term count + coefficient
+  height, not places), pse_parse_collapse + the f2t falsifier
+  (link-8 fence: the gcd statement is FALSE over F_2[t] —
+  ring-generic link-8 mechanisms pre-killed; file at next
+  reconciliation). **50% JUDGMENT MADE at the imminent $375 mark:
+  EXTENSION on the existing tranche** — producing, consumed,
+  budget-honest. Its next iteration is a NO-LAUNCH grade/file pass
+  (its own call, approved) clearing a 2nd-consecutive deferred
+  corpus filing; NO RE-AIM until that lands (its request, honored);
+  re-aim after: repair program + straddle + r1-adjacent ground.
+  Standing record: workflow pins requested opus/max, served
+  fable-5 (5/5) — an upgrade, honestly recorded.
+- **r1 leaf** (`main.collatz.g0.r1_word_faithfulness`) — SPAWNED and
+  ACTIVE this MANAGE per the plan's own conditional (id block
+  landed): cap $300, `--max-iter-cost` $75, step timeout 2h, 0/0/0
+  leaf, `--no-sync --local`, scope math, `--inherit=all` with
+  07-MANAGE dropped (legal leaf surgery). Charge: mint L588 — the
+  census program's r1 word-faithfulness lemma per the full_window
+  door's program bar (filed BEFORE start, door-before-pricing).
+  Spawn battery all green: config read-back (local true, cap 300,
+  2h); attack-chain pins exact (codex/gpt-5.6-sol,
+  claude/claude-opus-5, claude/claude-fable-5); seed block
+  content-equal + three greps; commit sentence + breakthrough term
+  + foundations block; codex math_prompt byte-identical, config key
+  above first section; test.sh populated (dynamic base ref). The
+  child branch was cut pre-filing — CAUGHT: mid-iteration filing
+  commit made on this branch (087b45f, authorized) and merged into
+  the child BEFORE start, so the leaf pins current bytes (L587, the
+  refutation wave, its own bar). Judgment marks: $150 (50%) /
+  $225 (75%).
+- **verify_corner_rows** — COMPLETED at $75.82/$150 (real product:
+  4/4 verdicts + preserved harness, verified at REVIEW). **Merge
+  left for next PREPARE** (its choreography owns child merges;
+  REVIEW already consumed the report read-only via git). Next
+  PLAN/MANAGE owes: grade the report against the commissioning
+  contract per claim; the root countersign request is already sent
+  (REVIEW's p8 radio A3362C0F). Steward-flagged seed defect
+  (generic binding-context preamble line) folds into the next
+  steward seed.
 
 ## Spawn battery (captain's checklist, in force)
 

@@ -69,12 +69,14 @@ updated: 2026-07-29T13:41:03Z
   The pre-derivation sweep's mechanism-name pass (now a door
   protocol ruling) is the structural fix; PLAN should also treat a
   sub-$15 projection on a "new instrument" pose as a red flag.
-- Verify steward docket #1: finished inside its $150 cap (4 rows,
-  refutations on all 4, preserved harness with planted controls;
-  sign-off 803617A2). Exact spend not readable from this seat —
-  MANAGE reads the child's recorded spend at retirement and fills
-  this row; the floor-times-3 pricing rule held on the outcome
-  either way.
+- Verify steward docket #1: **$75.82 of $150 cap** (read from the
+  MANAGE census row; 4 rows, refutations on all 4, preserved harness
+  with planted controls; sign-off 803617A2). The floor-times-3
+  pricing rule held with ~2x headroom — price the next 4-row pooled
+  docket at $100–150 and expect ~$75–90.
+- Scout at the 50% mark: $341.04/$750 across 3 iterations ≈
+  $114/iter — matches its own repriced $115; the width-5/$110–115
+  rule is calibrated. Judgment: extension.
 
 ## Pricing rules confirmed
 

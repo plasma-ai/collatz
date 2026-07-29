@@ -5,8 +5,10 @@ desc: |
   cofinal-tameness clock, the DIV face killed directly as
   {Div and CT and H2} empty -- without FLOOR -- via a non-finitary
   commitment functional over the sign-repelled center family, then
-  the CARRY face under the mantissa design law. One held link
-  (L315, tier 2), three gaps with named owners.
+  the CARRY face under the mantissa design law. Two held links
+  (L315 tier 2; the freeze adopted at tier 0 with its clearance
+  contingency named), two gaps: entry 3 reduced to the H2 cap
+  SC_HIRC (clause ii is L581's theorem), entry 4 the CARRY face.
 tags: []
 sources: []
 status: open
@@ -40,17 +42,21 @@ that datum or it is wall-blind.
    exactly one horn, and the horn partition (H1 iff not H2) is kernel-held on
    L527's module.
 
-2. GAP -- the face split at the cofinal-tameness clock (owner: the root's
-   `routes/face_freeze_anchor_form` on this ladder, filed on the root's
-   branch and pending merge to this front's disk; the front's
-   semantic-adoption call -- anchor-reading = global-reading at the CT level
-   -- is owed the iteration the route lands here). What must exist: L528 iff
-   kill(FaceDIV) and kill(FaceCARRY), faces frozen on
-   [[g2_divergence/L393_exact_factorization/_index|L393]]'s global
-   cofinal-tameness clock (FaceDIV = H2real and CT, FaceCARRY = H2real and
-   NT), so the two faces can be prosecuted independently. Until that route is
-   on this disk and adopted, this map consumes the split as a gap, not a held
-   link; the first construction step here is the adoption read itself.
+2. HELD (route level, tier 0) -- the face split at the cofinal-tameness
+   clock, ADOPTED at the global reading from
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]:
+   its (3) proves the boundary restriction lossless (same W, both
+   directions, mutation-convicted), so anchor-reading = global-reading at
+   the CT level and L393/L396/L566 reach the frozen faces unchanged; its
+   (5) gives L528 iff kill(FaceDIV) and kill(FaceCARRY) as quantifier
+   logic; the route's evidence re-runs green (fresh runs of record on this
+   front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
+   reading) ride L527's `anchor_clearance_reduction` clauses (A)-(E),
+   author-recorded with no independent pass -- a cross-front verify
+   dependency (G1/root's ladder), flagged by radio; the CT leg ((1)-(3))
+   is self-contained at route level. The composed warrant of this map
+   remains its contiguous held prefix at the LOWEST tier on the chain --
+   entry 1 is tier 2, this entry is tier 0.
 
 3. GAP -- the DIV face killed directly: {Div and CT and H2} = empty, WITHOUT
    FLOOR (owner: this front; the door program's bar object). What must
@@ -75,13 +81,23 @@ that datum or it is wall-blind.
    budget alone admits full-slope divergent-grade schedules (no counting
    kill), every finite demand transcript is integer-realized by convergent
    orbits, and locating the pd anchors themselves reads Theta(log x) forward
-   bits. First construction step: formulate Psi as a commitment profile over
-   the center family at the anchor scales and run the standing kill battery
-   -- the convergent-realizer battery (any finitary Psi dies on the tower
-   witnesses), the creature battery (a word-statistics Psi dies on the
-   pure-coasting witness; clause (ii) must consume value growth), and the
-   twin one-liner (a sound Psi's clause (ii) must fail on the twin
-   vacuously, where the CT cell is empty by P_p < 1).
+   bits. STATUS after the door program's first swing: the first construction
+   step is TAKEN -- one exact candidate family built and battle-tested (the
+   full battery passed with byte-identical re-runs), the full
+   transported-carry functional shown TAUTOLOGICAL by the value-comparability fence
+   (its H2 cap restates the face; the fence and the program record live on
+   the [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|door]]),
+   and the surviving strict supercritical candidate has clause (ii) carried
+   by proof at width W+1 --
+   [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]
+   (tier 0, verify leg staged). This gap is thereby REDUCED: what must
+   exist is now clause (iii) alone -- SC_HIRC(V, W+1), the H2 cap on the
+   supercritical mass S along the (W+1)-tame times of an escaping germ --
+   fenced by the critical mechanical countermodel (a fixed integer realizer
+   at unbounded precision is required; per-prefix realizability provably
+   cannot close it) and shaped by the tame-skeleton fence (S reads only the
+   polynomially thin tame subsequence). The gap stays open; the face is not
+   killed.
 
 4. GAP -- the CARRY face (owner: the root's design-law terrain on the freeze
    route, out of this front's DIV docket). What must exist: a kill of

@@ -102,9 +102,17 @@ germ scales, over the aperiodic bulk above the periodic cores that
 
 **Reopening condition.** A non-finitary, divergence-only family cut: a
 specification of coset-representative events that (i) provably contains a
-divergent orbit's events and (ii) contains no event realized by any integer
-orbit's initial segment. Meeting (i) and (ii) simultaneously is the whole
-job; the surviving prosecution of that object is the live map
+divergent orbit's events, (ii) contains no event realized by any integer
+orbit's initial segment, and (iii) whose deciding functional is not
+comparable-from-below to the orbit value at tame endpoints and whose firing
+condition is not of linear-corridor shape — the door program proved that
+(i)+(ii) alone are satisfiable while buying nothing: a value-comparable
+functional's cap is equivalent to the DIV face itself (the tautology fence,
+on the [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|door]]'s
+design-fence section, standing on L325(a)(e)'s counting), and
+linear-corridor triggers never fire on the face (L326's O(N^{1/9}) tame
+value cap). Meeting all three is the job; the surviving prosecution of
+that object is the live map
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 (its Psi functional), and the door owning the windowed bound is
 [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]].
