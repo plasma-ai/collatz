@@ -1,0 +1,279 @@
+mag2-census
+{
+  "factor3_pin_obstruction": {
+    "gcd_3_D_all_levels_3_8": true,
+    "reason": "v3(C) can witness C != 0, but cannot exclude C=tD because v3(D)=0; size is load-bearing"
+  },
+  "i_sign_site": {
+    "loophole_ok": true,
+    "loopholes": [
+      {
+        "D": -1,
+        "abs_D": 1,
+        "j": 0,
+        "mechanism": "OUT_OF_SCOPE_ABS_D_1",
+        "p": 1,
+        "q": 1
+      },
+      {
+        "D": 1,
+        "abs_D": 1,
+        "j": 1,
+        "mechanism": "OUT_OF_SCOPE_ABS_D_1",
+        "p": 2,
+        "q": 1
+      },
+      {
+        "D": -1,
+        "abs_D": 1,
+        "j": 2,
+        "mechanism": "OUT_OF_SCOPE_ABS_D_1",
+        "p": 3,
+        "q": 2
+      }
+    ],
+    "twin": {
+      "D": -139,
+      "elements": [
+        17,
+        25,
+        37,
+        41,
+        55,
+        61,
+        91
+      ],
+      "hit_words": 7,
+      "magnitude2_intersection": 0,
+      "mechanism": "OUT_OF_SCOPE_NONCONVERGENT_AND_NONMEMBER",
+      "ok": true,
+      "valid_magnitude2_words": 0
+    }
+  },
+  "ii_candidate_scaling": {
+    "rotation_collapse_equivalence": true,
+    "unit_covariance_all_configs": true
+  },
+  "iii_L5": "PASS: uses exact D|rho and absolute seam/prefix-height data",
+  "iv_L118": "PASS: residue witness C'!=0 is coupled to global 0<|C'|<|D|; neither alone closes",
+  "stamp": "mag2-census",
+  "v_L167": "PASS: no descent or Lyapunov certificate occurs",
+  "vi_rename": {
+    "L372_object": "two monomials; unit defect beta=q-1-s and V=E_s or E_s-1",
+    "L576_object": "three monomials; two distinct seams; shifts T2/X2/H2",
+    "levels": {
+      "4": {
+        "area1_count": 24,
+        "intersection_area1": 0,
+        "intersection_l576": 0,
+        "l576_two_distinct_count": 264,
+        "magnitude_count": 24,
+        "q": 12
+      },
+      "5": {
+        "area1_count": 82,
+        "intersection_area1": 0,
+        "intersection_l576": 0,
+        "l576_two_distinct_count": 3280,
+        "magnitude_count": 82,
+        "q": 41
+      }
+    },
+    "new_object": "two monomials; defect beta=q-s; shifts t={0,1}",
+    "ok": true,
+    "repeated_seam_distinguishes_at_7_8": true,
+    "repeated_seam_l576_predicate": {
+      "3": {
+        "by_case": {},
+        "closed": 0,
+        "first_misses": [
+          {
+            "B": 4,
+            "V": 2,
+            "delta": 2,
+            "s": 1
+          },
+          {
+            "B": 4,
+            "V": 0,
+            "delta": -2,
+            "s": 1
+          },
+          {
+            "B": 3,
+            "V": 3,
+            "delta": 2,
+            "s": 2
+          },
+          {
+            "B": 3,
+            "V": 1,
+            "delta": -2,
+            "s": 2
+          },
+          {
+            "B": 2,
+            "V": 5,
+            "delta": 2,
+            "s": 3
+          },
+          {
+            "B": 2,
+            "V": 3,
+            "delta": -2,
+            "s": 3
+          },
+          {
+            "B": 1,
+            "V": 6,
+            "delta": 2,
+            "s": 4
+          },
+          {
+            "B": 1,
+            "V": 4,
+            "delta": -2,
+            "s": 4
+          }
+        ],
+        "missed": 10,
+        "total": 10
+      },
+      "4": {
+        "by_case": {
+          "H2": 8,
+          "T2": 5
+        },
+        "closed": 13,
+        "first_misses": [
+          {
+            "B": 8,
+            "V": 6,
+            "delta": 2,
+            "s": 4
+          },
+          {
+            "B": 7,
+            "V": 6,
+            "delta": -2,
+            "s": 5
+          },
+          {
+            "B": 6,
+            "V": 10,
+            "delta": 2,
+            "s": 6
+          },
+          {
+            "B": 6,
+            "V": 8,
+            "delta": -2,
+            "s": 6
+          },
+          {
+            "B": 5,
+            "V": 11,
+            "delta": 2,
+            "s": 7
+          },
+          {
+            "B": 5,
+            "V": 9,
+            "delta": -2,
+            "s": 7
+          },
+          {
+            "B": 4,
+            "V": 13,
+            "delta": 2,
+            "s": 8
+          },
+          {
+            "B": 4,
+            "V": 11,
+            "delta": -2,
+            "s": 8
+          }
+        ],
+        "missed": 11,
+        "total": 24
+      },
+      "5": {
+        "by_case": {
+          "H2": 32,
+          "T2": 49
+        },
+        "closed": 81,
+        "first_misses": [
+          {
+            "B": 29,
+            "V": 17,
+            "delta": -2,
+            "s": 12
+          }
+        ],
+        "missed": 1,
+        "total": 82
+      },
+      "6": {
+        "by_case": {
+          "H2": 11,
+          "T2": 94
+        },
+        "closed": 105,
+        "first_misses": [
+          {
+            "B": 0,
+            "V": 82,
+            "delta": -2,
+            "s": 53
+          }
+        ],
+        "missed": 1,
+        "total": 106
+      },
+      "7": {
+        "by_case": {
+          "H2": 117,
+          "T2": 494
+        },
+        "closed": 611,
+        "first_misses": [
+          {
+            "B": 253,
+            "V": 82,
+            "delta": -2,
+            "s": 53
+          }
+        ],
+        "missed": 1,
+        "total": 612
+      },
+      "8": {
+        "by_case": {
+          "H2": 629,
+          "T2": 699
+        },
+        "closed": 1328,
+        "first_misses": [
+          {
+            "B": 360,
+            "V": 483,
+            "delta": 2,
+            "s": 305
+          },
+          {
+            "B": 359,
+            "V": 483,
+            "delta": -2,
+            "s": 306
+          }
+        ],
+        "missed": 2,
+        "total": 1330
+      }
+    },
+    "shared_lemma": "L576 Lemma N and W2S are cited carriers",
+    "verdict": "not family membership or theorem rename; the literal repeated-seam T2/X2/H2 predicate still misses target rows, while factor-combination gives a new two-term cover"
+  }
+}

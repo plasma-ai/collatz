@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-29T16:56:17Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -32,14 +32,16 @@ level-uniform route needs primes of D_j with 2-3 rank T_ell on the order of q_j,
 a Stewart-grade input; the deepest known prime (17218217 | D_43, full rank) sits
 seven orders below the threshold at its own level.
 
-[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated, first leg won pending audit): extend the
-shell exclusion to the metric area-2 shell. The
-two-distinct-unit-defect component is closed at every convergent
-level by L576's staircase-normalization dossier (tier 0,
-candidate proof; the independent audit is the door's pass
-condition); the magnitude-2 single-defect component is the
-surviving attack pose. The recorded 4-term S-unit premise and
-the 92.8/76.0 percent split are repaired as unsupported.
+[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated): extend the shell exclusion to the metric
+area-2 shell. The two-distinct-unit-defect leg's dossier (L576)
+returned REFUTED-AS-STATED from its commissioned audit (Lemma SZ
+underived; exact 0.003433 margin deficit) — open-in-repair with
+an exact spec; the magnitude-2 single-defect leg is LANDED at
+every magnitude as L587 (candidate proof, tier-1 inputs only,
+letter-invalid hence cycle-vacuous above magnitude 1). The live
+frontier is the r = 2 straddle class. The recorded 4-term S-unit
+premise and the 92.8/76.0 percent split are repaired as
+unsupported.
 
 ***
 

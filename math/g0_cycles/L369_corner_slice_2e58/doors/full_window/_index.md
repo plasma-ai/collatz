@@ -86,3 +86,28 @@ excludes entire bands without per-candidate scans, e.g. an
 amplification of the floor-adic pinch that consumes the closure
 congruence x Delta = S(w) beyond its first crossing. Nothing known
 walls either route; the gap is scale, not soundness.
+
+**Program bar for route (i) — the census program (fixed; stated at
+the funding of its first priced work).** Route (i) is the mechanism
+of
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|the
+return_time_census_path map]]; its funded work passes this door in
+two planks, credited separately and only as follows:
+
+1. **Word-faithfulness (gap r1; the soundness plank).** A minted
+   claim proving: for every odd x in the corner window and every
+   step index below the horizon 137528045312, integer descent at j
+   equals word descent at j, with ascent unconditionally faithful
+   from rho > 0 — with runnable exact-arithmetic evidence for its
+   certified continued-fraction envelope (every proper-prefix
+   descent threshold at or below 8.32e21, strictly below the window
+   floor, through the horizon). Partial credit only as an exactly
+   scoped sub-horizon or sub-window statement with the obstruction
+   to the rest named. No tier is asserted by the author; the
+   claim enters the verify pool like any survivor.
+2. **The class-level computation (gap r2; the scale plank).**
+   Credited only against a validated port: first an
+   interval-restricted run on a 2^30 sub-band of the window with
+   exact soundness data reproduced (maximum descent threshold,
+   budget ceiling bracket), then the measured full-window price
+   re-quoted from the port before any at-scale commitment.
