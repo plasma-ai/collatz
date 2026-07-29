@@ -1,4 +1,10 @@
 {
+  "exclude": {
+    "patterns": [
+      "harness/*.py",
+      "harness/requirements.txt"
+    ]
+  },
   "naming": {
     "validate": [
       "ascii",
