@@ -43,7 +43,7 @@ statement: |
 status: open
 depends_on: [L376, L377, L378, L381, L426]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-24T05:17:21Z
+updated: 2026-07-29T20:18:36Z
 ---
 
 # g1_tower/L427_recycling_funnel
@@ -54,6 +54,11 @@ updated: 2026-07-24T05:17:21Z
 the leg-(b) discreteness glue with the K5/PS hypothesis reconciliation (the
 promotion path), and the above-fence boundary (what survives past the stacked
 fences and what a fence-free funnel would need).
+
+[[g1_tower/L427_recycling_funnel/routes/_index|routes/]]: Routes of L427: the effective moving-threshold bridge-height law on
+leg (b)'s named territory -- the W-uniform endpoint law, the
+cross-window height recursion, and the two moving thresholds it
+yields, import-conditional.
 
 ***
 
