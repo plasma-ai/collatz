@@ -12,12 +12,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T14:58:03Z
+updated: 2026-07-29T18:01:13Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/routes
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
+
+[[spine_potential/L529_no_divergent_orbit/routes/bare_cell_deep_entry_budget/_index|bare_cell_deep_entry_budget/]]: Open route: the deep-entry floor of the three-cell partition's
+posed sub-problem discharged NT-free on the bare cells -- the
+LOCK and the D3 tent pay the height and time readings, and an
+excursion join of held tier-1 rows forces the mean entry-depth
+floor 1/(log2 3 - 1) with a pointwise budget, a growth-graded
+floor, and a bounded-depth cap. The posed sub-problem is the
+mint of the repaired statement; the every-cut form is refuted.
 
 [[spine_potential/L529_no_divergent_orbit/routes/cross_horn_live_board/_index|cross_horn_live_board/]]: Draft open end-to-end map for L529 through the kernel-held two-horn
 partition.  The G1 branch runs from the pd ledger to the shared

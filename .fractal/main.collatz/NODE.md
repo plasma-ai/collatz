@@ -191,10 +191,13 @@ iteration, and at every re-arm decision):
   design.
 - **The concentration question.** Answer on the record: which single route, if
   any, now deserves three times its tranche? "None yet" is a legal answer and
-  must be argued like any other. When a candidate has survived two independent
-  refutation cycles, full concentration is the pre-authorized default
-  (`helm/doctrine.md`) — the fleet redirects without further sign-off, and
-  hesitation at that trigger is the failure mode, not boldness.
+  must be argued like any other. SPONSOR-AMENDED (night 1; the amended law is
+  `helm/doctrine.md`, The voyage — read it live): the three kills are a
+  conjunction, so when a candidate survives two independent refutation
+  cycles the trigger ESCALATES — radio the captain a concrete concentration
+  proposal at priority ≥ 7; the fleet redirects only on the sponsor's
+  approval, except in the budget endgame, where the prior pre-authorization
+  stands. Within a front, boldness remains the default.
 
 ## Fleet design
 
@@ -319,7 +322,10 @@ channel; the three hard waits are `wiki/anatomy.md`'s tier law.
   that sights a possible end-to-end path files it on the kill shell's ladder
   in `wiki/anatomy.md`'s map form — a numbered list, one link per entry
   argued in a paragraph — and the owning front adopts, ranks, or
-  grades it dead. Paced `--sleep` ~30min at this level, whole-iteration
+  grades it dead. UNPACED — no `--sleep` on any scout, and scout
+  step-timeouts ride the ~2h manager-rank ceiling (both sponsor-ruled on
+  night 1, verbatim in the operator's runlog; copy both terms into every
+  scout seed authored anywhere in this tree). Whole-iteration
   tranches, workflow skill staged into its seed before start.
 
 Every seed you write carries its kill at full force: a front's home is its
@@ -375,11 +381,12 @@ in the captain's reserve). The opening steward docket (#1, the
 L195/L196/L200 pooled verification) is priced at 150. Price every later
 child and every re-arm as a capped tranche from your REMAINING budget; never
 copy pools downward — the pricing rule propagates, the numbers do not.
-Concentration is pre-authorized (`helm/doctrine.md`, The voyage): when a
-candidate survives two independent refutation cycles, full concentration is
-the default — re-aim the fleet at it without further sign-off; above the
-floor, boldness is the default and dilution is the failure mode — never
-average the budget across comfort.
+Concentration is SPONSOR-GATED (`helm/doctrine.md`, The voyage, as amended
+night 1 — read it live): two survived independent refutation cycles escalate
+a concrete proposal to the captain for the sponsor's approval; full
+concentration without sign-off is reserved for the budget endgame alone.
+Within a front, boldness is the default and dilution is the failure mode —
+never average a lane's budget across comfort.
 
 **Sub-tree caps are living instruments, re-evaluated constantly — and
 reorganization comes before extension.** As any child's spend crosses 50% of

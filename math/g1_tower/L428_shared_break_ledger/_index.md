@@ -5,7 +5,8 @@ desc: |
   break ledger): via THEOREM U (L379) and the reduction (L577), H1
   is equivalent to the CLEARANCE tending to infinity along PD
   ANCHORS — never the depths (the record-margin separation
-  witnesses both failures). Freshness is priced by the cofactor
+  witnesses both non-entailments over the structural laws;
+  actual-orbit realizability open). Freshness is priced by the cofactor
   law. Closed on cycles by the ledger identity, open on divergent
   orbits; the first demand fragment is L579. Open composition
   claim. Map: T.
@@ -25,10 +26,18 @@ statement: |
   positional pd criterion all per L577), H1 holds iff for every V
   there is R such that every pd anchor r >= R has Q_r > V.
   INDEX-SET AND CURRENCY WARNING (the record-margin separation, this
-  claim's own ladder): "anchor depths tend to infinity" — on any
-  index set — is strictly weaker than H1, and the all-anchors coset
-  reading fails the forward direction too; both failures are
-  machine-witnessed. Per hop the tuning is a coset demand: taking
+  claim's own ladder): over the structural anchor-hop laws taken as
+  axioms, "anchor depths tend to infinity" — on any index set — does
+  NOT entail H1's clearance form, and the all-anchors coset reading
+  fails the forward direction too; both NON-ENTAILMENTS are
+  machine-witnessed by abstract schedules satisfying the laws.
+  Neither witness is a T-orbit and their arithmetic realizability is
+  OPEN, so no strictly-weaker claim is made for actual orbits: on
+  actual positive T-orbits the relation between the depth
+  formulations and H1 is open. The warning's operative content is
+  unchanged — the demand law must be stated ON THE CLEARANCE along
+  pd anchors, because over the structural laws nothing weaker
+  suffices. Per hop the tuning is a coset demand: taking
   v_2 of the hop identity m'·2^{d'+v} = 3^d·m + (2^v − 1) gives
   d_{k+1} + v_k = v_2(3^{d_k}·m_k + 2^{v_k} − 1), i.e.
   m_k ≡ 3^{−d_k}(1 − 2^{v_k}) mod 2^{d_{k+1}+v_k}; THEOREM U is
@@ -64,7 +73,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T18:09:26Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -84,6 +93,12 @@ wall/g1_tower filings), the cross-break rate mint (the nexus's law
 with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
+
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: The claim's route shelf, serving the demand rate law (gap g1 of
+L527's clearance_rate_path map): the collar-inertness consumption
+design, the bounded-bank pd-pair three-log exclusion, the
+burned-seed word oracle, the depth–dlog ruler, and the linear-forms
+trichotomy. Tier-0 by construction; one directory per route.
 
 ***
 
@@ -140,7 +155,7 @@ merely-unbounded form overlaps H2, and a G1 kill formalized against
 it would register false progress (the defect exhibit is preserved in
 L527's proof file). The repaired equivalence is assembled from
 proved legs but has had no independent adversarial pass as one
-statement; it rides the pooled verify docket (L577, L578, L579, this
+statement; it rides the pooled verify docket (L577, L578, L579, L580, this
 row) staged at the commission's trigger. The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
 on the surviving face (unbounded bank or gaps; concretely the g ≡ 1
@@ -156,7 +171,9 @@ rank-1 door]].
 
 - [x] The headline equivalence repaired onto the clearance currency
   along pd anchors (L577 (E)); the old depth-quantified form is dead —
-  the record-margin separation witnesses both failure directions.
+  the record-margin separation witnesses both non-entailment
+  directions over the structural laws (schedule witnesses;
+  actual-orbit relation open).
 - [x] Freshness re-priced: the cofactor law replaces the false
   anchor-stream reading of L378's zero law.
 - [x] Closed on cycles by L379's ledger identity; the break ledger

@@ -81,12 +81,24 @@ positive-integer exclusion, and not what the horn needs.
 **Scope fence (so the wall is not over-read).** This walls type-(19)
 criteria: one omitted term, one linear form `P_n = b·3^{J_n}(z + S_n)`. It
 does not wall two-form Padé/Siegel-type 2-adic constructions; those meet
-their own certified fence — the directly relevant 2-adic q-difference
-theorem admits ratio `B/A < 3/2` uniformly in its auxiliary parameter, while
-the value this route produces has height/contraction ratio `L3 > 3/2`
-(certificate `2^3 = 8 < 9 = 3^2`). Both foreign-field lanes are fenced, by
-different arguments. (The primary-source transcription of the q-difference
-fence rides the scout's docket and is not warranted by this lead.)
+their own fence, now primary-source-corrected
+([[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|the
+window correction]]): the previously recorded `B/A < 3/2` ceiling
+transcribes only the β = 0 (Szász 1915) slice of the q-difference
+measure — the construction's own optimized window is golden (`ω < φ`;
+Tschakaloff 1919, Bundschuh 1974, re-proved in Zudilin math/0506086),
+and its 2-adic transposition puts (3, 2) INSIDE the window
+(`L3 < 144/89 < φ`, certificate `3^89 < 2^144`), so the window
+arithmetic does NOT shut this lane. What shuts it, and keeps it shut:
+ladder-exactness (every transcribed theorem concerns values of fixed
+q-difference solutions on exact q-power ladders, and an exactly-linear
+Collatz exponent stream is an eventually periodic word — no divergent
+orbit) and the absent `+1` site (the machinery's arithmetic sites are
+the q-factorial carries `3^i − 2^i`, 2-adic UNITS — never `v_2(x+1)`,
+`2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
+genuine T from the L34 ghost). Both foreign-field lanes are fenced, by
+different arguments. Reopening events R1/R2/R3 and the unretired AMV
+primary debt (D2/D3) are recorded on the correction lead.
 
 **What would unwall it.** A criterion that survives `H_n` BOUNDED — one
 whose archimedean side does not need `3^{J_n}/2^{t_{J_n}} → 0`. Every

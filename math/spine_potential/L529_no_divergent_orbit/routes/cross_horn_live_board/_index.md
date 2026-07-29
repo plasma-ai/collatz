@@ -172,7 +172,34 @@ statement shells; no tier rides any of them.
    stated.  The first construction is L565's sharpest purchase: extend the
    exact far-band cap past \(10^5\), or prove the claimed
    \(2^{0.9502j}\)-type analytic tail with uniform constants, before composing
-   anything.  Nothing in this gap touches CARRY or proves the G2' interface.
+   anything.  Instrument fence, from the chartroom's D4 narrowing: the
+   weighted-capacity instrument space on this gap is priced for
+   regularly-varying gauges only — an explicit summable mod-3-weighted
+   witness (twin-blind, exact rational certificate) meets every weight-level
+   sub-duplication demand with deficit \(\lambda = 9/5\), so the binding
+   content is the tube-form level-uniformity clause alone, a flow-feasibility
+   condition on the beyond-\(\Theta\) tube tree's antichains (\(\lambda <
+   2^\theta\) binds; at KL grade \(\theta = 0.6637\) that is \(\lambda <
+   1.5841\), already excluding the mod-3 class at floor
+   \((3+\sqrt{13})/4\)); the Krasikov–Lagarias certificate route this entry
+   prices is untouched, and closing the G4 formulation gap means pinning the
+   height-to-tube map and root ensemble on
+   [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s residue tubes, not
+   only \(\Theta\).  Second instrument fence, from the owning front's
+   convergence pass on its door candidates: **no linear corridor** — any
+   DIV-face instrument whose trigger needs an \(x_N - \kappa N\)-type linear
+   residual allowance is pre-killed by
+   [[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] (tier 1:
+   \(x = O(N^{1/9})\) at tame times, equivalently L259's dwell-count ledger)
+   — the trigger set is empty and the allowance exceeds its own budget on
+   the face; check candidate hypotheses against the packing caps before
+   proving anything conditional on them.  Nothing in this gap touches CARRY
+   or proves the G2' interface — though its
+   [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
+   leg now also carries the CARRY side's closed injection-2 residue: the
+   `kill(FD)` cell is where the even-bank corner lands (see
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]),
+   so closing it retires that corner on both faces at once.
 
 7. **HELD --
    [[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
