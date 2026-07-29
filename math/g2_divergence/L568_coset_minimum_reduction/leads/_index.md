@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T18:00:07Z
+updated: 2026-07-29T22:23:12Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -63,6 +63,15 @@ prime-power machinery is tower-native -- Lemma 3.3 puts a full congruence
 subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
 fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
+2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
+class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
+mantissa is exactly the least representative of 3^(−d) mod 2^g —
+deep tame gaps ARE small-representative events at 2-power
+conductors. Fence: the fitted polylog zero-run coefficient 2 is
+FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
+without a theorem-level p-adic source.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
 Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'

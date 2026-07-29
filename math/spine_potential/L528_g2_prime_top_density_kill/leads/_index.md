@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T20:30:01Z
+updated: 2026-07-29T22:23:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -42,6 +42,15 @@ implications close propositionally; the priced upgrade is the
 mint plus a bounded-length realizer census, which awaits a
 finite-word pd cylinder convention.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
+distinct odd points in one dyadic block fund strictly less than
+1/6 bit — decided by exact sixth-power integer comparisons on
+every occupied block of four orbits, including the reconstructed
+302-bit geometric-tower realizer; capacities complete through
+j = 16; the duplicate-values control breaks the cap. KILL-W itself
+(the summable shave under Div + CT + H2) remains untested: finite
+convergent realizers cannot satisfy its antecedent.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
 orbits have irrational generating functions) beside published
 rationality dichotomies of Mahler/holonomic type; the missing jaw
@@ -59,6 +68,15 @@ budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
+impossible in principle — every CRT hop schedule is realized by a
+genuine positive integer on its whole finite prefix. The exhibit
+realizer (50,171 bits, 10,000 hops, every hop identity verified,
+W = 4-tame) shows LINEAR total refill on a genuine prefix, and a
+seed-dependent constant absorbs any finite trace. Reopens only as
+a refill law over one infinite divergent bounded-density
+bounded-depth orbit.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
 max, its Archimedean form is the honest hop cubed (an identity on
@@ -66,6 +84,14 @@ the local-demand branch), and the whole instrument reduces to
 L577(C) summed plus the even-bank slack. Names the four injections
 any continuation must supply and the exact H2 bridge through
 L577(E); machine-checked exact-integer.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/rozier_terracol_import/_index|rozier_terracol_import/]]: Rozier–Terracol's paradoxical windows (arXiv:2502.00948) are
+subcritical windows carry-financed; the bracket verified and
+independently re-enumerated (593 window pairs; 559/593 shallow at
+BOTH endpoints). The asymptotic Div-only exclusion instantiation is
+dead — no L326 consumption, and its o(1) slope needs unproved
+q = o(n). Surviving object: the exact finite tail-minimum bound,
+the sharpest priced form of the reset-chain funding-cap question.
 
 ***
 
