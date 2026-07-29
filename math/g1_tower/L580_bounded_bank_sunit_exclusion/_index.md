@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (frozen copy sha256 verified at import: see _proof.md)"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the BLOCKING primary-source verification rides the scout's standing docket)"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |

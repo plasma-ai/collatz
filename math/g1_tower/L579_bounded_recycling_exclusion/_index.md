@@ -46,8 +46,16 @@ statement: |
   the least D >= 1 violating this display (explicit, and certified
   computable with L3 < 8/5), NO SUCH WINDOW EXISTS WITH
   d_N > d*(G, M). Computed values (with the 8/5 upper certificate):
-  d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261; asymptotically
-  d*(G, M) ~ 0.42·ceil(M/2)^2·G. (iv) TAIL EXCLUSION (divergent
+  d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261. Asymptotics,
+  INVENTORY-SCOPED: with P = ceil(M/2)^2·G and α = log_3(log_2 3)
+  (≈ 0.4195, certified brackets from 3/2 < L3 < 8/5),
+  d*(G, M) = α·P + o(P) as P → ∞ at fixed M; the THRESHOLD of
+  (iii)/(v) is max(D_0, G, d*), and the d* term dominates it only on
+  inventories where α·ceil(M/2)^2 > 1/(L3 − 1) — e.g. M >= 5 fixed,
+  G → ∞. NO inventory-free asymptotic holds for the threshold: at
+  M = 1 the threshold is D_0 = G/(L3 − 1) + O(1) ≈ 1.71·G,
+  approximately 4× the α·P slope (exact counterinventory: B = 1,
+  G → ∞). (iv) TAIL EXCLUSION (divergent
   orbits). No divergent positive T-orbit has an infinite anchor tail
   on which g_n <= G and m_n <= M. (Divergence gives values -> ∞,
   consumed: L29(i); then x_{r_n} + 1 = 2^{d_n}·m_n <= 2^{d_n}·M
@@ -59,10 +67,13 @@ statement: |
   <= G whose FIRST depth exceeds max(D_0(G,B), G, d*(G,B)) contains
   a mantissa > B — equivalently, a gap-bounded stretch of length
   > ceil(B/2)^2·G with mantissas <= B forces its first depth
-  <= max(D_0, G, d*(G,B)) ~ 0.42·ceil(B/2)^2·G, so sustaining such a
-  stretch from first depth d requires bank B > c·sqrt(d/G) with an
-  explicit c (the first-depth reading; nothing here bounds the depth
-  a shorter stretch can REACH, which grows geometrically by (ii)).
+  <= max(D_0(G,B), G, d*(G,B)) (the exact, effective threshold; its
+  inventory-scoped asymptotic is (iii)'s). Inverting on inventories
+  where the d* term dominates gives first depth d sustainable only
+  with bank B on the order of sqrt(d/(α·G)); the explicit-constant
+  form of that inversion is NOT carried by this claim (the
+  first-depth reading; nothing here bounds the depth a shorter
+  stretch can REACH, which grows geometrically by (ii)).
   (vi) THE BANK TELESCOPE, EXACT (one line from THEOREM U per hop).
   Over any N consecutive hops, log2 m_N − log2 m_0 =
   Σ_{n<N}(L3·d_n − d_{n+1} − g_n) + Σ_{n<N} eps_n, with

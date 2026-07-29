@@ -147,3 +147,77 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 3.3
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-29T20:38:32Z
+- **Iteration:** 3.3
+- **Record stamps:** all three records current (`3.3`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session). ATTACK's activity row
+  carries no served-model column (CONVERGE verified and radioed the
+  instrumentation gap, BAAD2B63); codex layer corroborated by `.codex/`
+  state mtimes inside the step window. No record failures.
+- **Central claim audited:** R-1 + R-2, RESOLVE's own composition (the
+  least-passed load-bearing object: zero non-author passes; the door
+  repair and the next pose's re-aim lean on it): the cofactor law
+  `gcd(m, m') | 2^g − 1` is vacuous at `g = 1` and both door-closure
+  witness families sit entirely at `g = 1` (R-1); the refuting mechanism
+  (gap-1, non-increasing bank) cannot persist as an infinite anchor tail
+  on a divergent orbit — L579(iv) at `(G, M) = (1, m_N)` — so the door's
+  remaining question is the EXIT price of the near-critical regime (R-2).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: I walked both arguments independently — R-1 is two lines from
+  THEOREM U (an odd common divisor of `m, m'` divides
+  `m'·2^{d'+g} − 3^d·m = 2^g − 1`, which is 1 at `g = 1`), and R-2 is the
+  exact instantiation of L579(iv), whose live ledger text I re-read this
+  session and which states verbatim the needed exclusion (an infinite
+  tail of gap-1 non-increasing-bank hops is an infinite anchor tail with
+  `g_n ≤ 1`, `m_n ≤ m_N`); the steward's docket left (iv) standing by its
+  own dual reading. Fresh re-run of `resolve_checks.py` from a
+  digest-verified copy (sha256 32cf4152…a6af) in my own scratch
+  (`tmp/review_3_3/`): printed RESULT GREEN with every count matching the
+  record — 152,980 wild hops, cofactor identity 0 violations; 16,632
+  gcd>1 hops all at `g ≥ 2`, zero at `g = 1`; mutation control fires
+  16,632×; all five PROP-4 windows `g = 1`, coprime, bank bracket exact;
+  the 8-window staircase banks strictly decreasing 366→355 bits; the
+  seed-27 tie case (reset = carry = 1); the L579 asymptotic
+  counterinventory (claimed `0.42·G` off by uniform ×3.97, `D_0`
+  dominating).
+- **One calibration bound (not a defect, carried into the filing):**
+  L579(iv) yields exits infinitely often, never exit DENSITY —
+  arbitrarily long finite near-critical stretches remain possible on
+  divergent orbits (L579(v)'s `√(d/G)` first-depth reading prices them).
+  The filed door text must keep the exit-price question at exactly that
+  strength; checked at filing below.
+- **Steward intake state (provisional, child-authored):** all five docket
+  rows refuted-as-stated (sign-off 15D2565E; REPORT.md on its unmerged
+  branch at 472e3dd; grading is MANAGE's). Not adopted on faith: the two
+  decisive refutations were reproduced inside my own chain (seed-27 tie
+  by three independent implementations; the L579 asymptotic by RESOLVE's
+  own arithmetic), and PROP 4's `O = 0` windows independently corroborate
+  the L578(d) finding. The plan's steward-completion fence FIRED:
+  adoption verdict DEFERRED, row repairs file first — sequencing
+  respected in this REVIEW's filing order.
+- **Upstream chain state:** ATTACK's five legs all HELD by CONVERGE
+  (4 candidate proof + 1 failed approach, byte-identical reproduction,
+  independent re-derivation of the Leg-E kill); RESOLVE spot-checked
+  CONVERGE (digest-verified re-run, log identical from line 2),
+  full-depth verified (★)+PROP 1–6 (5 script re-runs byte-identical +
+  6 proof walks, two hairline wording notes staged as fixes), re-graded
+  every inherited leg against the steward's surviving fragments (no leg
+  consumes a refuted clause), and authored R-1/R-2. Zero disagreements
+  anywhere in the chain.
+
+### Fingerprint addendum (3.3)
+
+- **Audited-state token:** `97fad1338ead3282575294fd13d212fd8637f38e`
+- **Command as run** (from the worktree root, `NODE_DIR` set to this node):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

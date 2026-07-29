@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-29T17:44:25Z
+updated: 2026-07-29T20:42:31Z
 ---
 
 # g1_tower
@@ -132,7 +132,8 @@ fiber-threading + (t1). Open composition claim. Map: T.
 break ledger): via THEOREM U (L379) and the reduction (L577), H1
 is equivalent to the CLEARANCE tending to infinity along PD
 ANCHORS — never the depths (the record-margin separation
-witnesses both failures). Freshness is priced by the cofactor
+witnesses both non-entailments over the structural laws;
+actual-orbit realizability open). Freshness is priced by the cofactor
 law. Closed on cycles by the ledger identity, open on divergent
 orbits; the first demand fragment is L579. Open composition
 claim. Map: T.

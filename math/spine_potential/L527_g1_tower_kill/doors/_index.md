@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-07-29T20:51:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -19,10 +19,14 @@ updated: 2026-07-29T17:42:30Z
 area's named missing object, now with its fixed bar stated on the
 clearance currency — cost denominated in even steps and mantissa
 bank along the canonical next-pd witness windows, never in window
-length — a fragment ledger carrying the bounded-recycling and
-bounded-bank exclusions (surviving complement: the unbounded bank,
-one branch), and the exact price displays with the B-a obstruction
-record.
+length — clause 1 now REPAIRED: the stated cost vocabulary is
+provably empty (per-window, stretch-rate, and per-hop forms all
+closed by executed witnesses), so a candidate must inject
+arithmetic content and may target the exit price of the
+near-critical regime alone. A fragment ledger carries the
+bounded-recycling, bounded-bank, and flat-face exclusions
+(surviving complement: the unbounded bank on the drop rail), with
+the exact price displays and the B-a obstruction record.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

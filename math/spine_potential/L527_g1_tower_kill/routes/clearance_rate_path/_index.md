@@ -82,8 +82,9 @@ front's kill as its first gap in chain order is accepted as accurate.
    ([[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]): no
    divergent anchor tail with bounded gaps and bounded mantissa bank —
    fence-free, elementary (lifting-the-exponent + pigeonhole on hop types),
-   with the explicit threshold `d*(G, M)` and the bank-churn law on
-   gap-bounded stretches; and the bounded-bank S-unit exclusions
+   with the explicit threshold `max(D_0, G, d*(G, M))` and the
+   bank-churn law on gap-bounded stretches (inventory-scoped
+   asymptotics per the repaired row); and the bounded-bank S-unit exclusions
    ([[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]], tier read
    live; conditional on the cited Evertse import, ineffective): no
    bounded-mantissa anchor tail WITH NO GAP HYPOTHESIS, and bounded-bank
@@ -107,10 +108,21 @@ front's kill as its first gap in chain order is accepted as accurate.
    bar fixed in the door's own prose;
    [[g1_tower/L428_shared_break_ledger/doors/demand_rate_law/_index|L428's
    demand_rate_law door]] is the same object read from the ledger's side).**
-   What must exist: the eventually-always lower bound `φ(Q) → ∞` on
-   witness-window cost — even steps and/or bank increments, never window
-   length — which, composed with link 3's budget and link 4's telescope,
-   kills H1 for divergent orbits with all constants displayed. After link
+   What must exist (REPAIRED — the per-window form is proved
+   unsatisfiable, and the accumulated forms fall with it; the proofs and
+   executed witnesses live on the rank-1 door's repaired clause 1): an
+   eventually-always demand law that is NON-LOCAL (≥ 2 coupled windows,
+   charging the drop rail) or HEIGHT-ADMITTING (bank level / `log₂ x_e`,
+   where L578(b)–(d) hold the unconditional cap and clause 2's
+   H2-overlap check binds), or an ARITHMETIC INJECTION — which, composed
+   with link 3's budget and link 4's telescope, kills H1 for divergent
+   orbits with all constants displayed. Closed forms, each by proof +
+   witness: no per-window `φ(Q)` bound in `(E, |Δlog₂ m|)` (near-critical
+   gap-1 windows: cost < 3 at unbounded `Q`); no stretch-rate form (the
+   iterated staircase: cost < 3L at demand exponential in `L`); no
+   per-hop functional (≡ L577(C)'s reset entry, the reset-toll ceiling
+   made exact); accumulated even steps are an ANTI-cost
+   (`ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd stretches). After link
    4 and its fragments the surviving face is pinned tighter: the unbounded
    mantissa bank — concretely, low-bank pd anchors recurring only as
    SINGLE-SIDED returns (one endpoint low) or at hop distances tending to
@@ -138,9 +150,30 @@ front's kill as its first gap in chain order is accepted as accurate.
    cross-hop, pd-history-conditional covariance object (what the L34
    ghost lacks and any candidate must consume: carry sign, LOCK
    divisibility, coset representatives, bound ACROSS hops conditional on
-   the pd record). First construction step: the import row, then the
-   sparse-recurrence extension of L579 (its named growth-control
-   obstruction) and the burst localization on the `g ≡ 1` face.
+   the pd record). First construction step: the import row, then ONE of
+   the four injections — (1) a NON-POINTWISE clearance-budget law (any
+   bound `Σ_{j≤n} Q_{r_j} = o(n)`); (2) a LOWER bound on the even-bank
+   product `P` beyond `P > 1` (the upper side is held by L578's `η~` and
+   L579(vi); the lower side is unclaimed); (3) the cofactor lane
+   `gcd(m, m') | 2^g − 1` in its GLOBAL form (local conditioning is
+   vacuous where it matters: every `g = 1` hop is coprime, and both
+   closure witness families sit entirely at `g = 1` — the door's
+   repaired clause 1); (4) the S-unit bridge (L580, source-repair noted
+   on its card) — and the burst localization on the `g ≡ 1` face. The
+   sparse-recurrence extension of L579 is CLOSED as a construction step:
+   every reachable form of the reset-toll instrument reduces to L577(C)
+   summed, identity up to the even-bank slack (the
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
+   ceiling]], machine-checked; adopted here from the root's repricing).
+   The adaptive-coset anti-correlation on the `g ≡ 1` face survives as
+   the other first step. Sharpest local form of the remaining gap: at
+   fixed `(d, g)` the landing depth is exactly geometric over the
+   admissible coset class (`P(d' ≥ k) = 2^{−(k−1)}`, measured to four
+   decimals), while H1 demands `d_{i+1} ≥ k` eventually always at pd
+   anchors — the equidistribution gap, where injections (3) and (4) act;
+   and the divergent side must EXIT the near-critical gap-1
+   non-increasing-bank regime infinitely often (L579(iv) applied to the
+   witness mechanism), so the law may target the exit price alone.
 
 6. **GAP g2 — the recycling composition at full strength (owner: the
    rank-2 door
@@ -193,9 +226,15 @@ that never reads one of these sites has not engaged this map.
 
 ## Composed-warrant honesty
 
-Links 2 and 4 (and L578 in link 3) are tier 0 — author-recorded within
-this front; walked and re-verified in-front, same-team, not independent.
-The held prefix therefore warrants NAVIGATION ONLY until the pooled
-verify pass lands (docket: L577, L578, L579, the repaired L428, L580 — 5
-rows, at the commission's trigger). Tier is read live at every use;
+Links 2 and 4 (and L578 in link 3) are tier 0. The pooled verify pass
+has landed: all five docket rows (L577, L578, L579, the repaired L428,
+L580) came back refuted-as-stated with the load-bearing fragments
+surviving — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
+L579(i)–(iv)/(vi), the H1 ⟺ clearance equivalence, and L580's
+conditional reduction all held; the refutations hit the exclusivity
+wording, the O = 0 boundary, the inventory-free asymptotic and its
+missing constant, the schedule-vs-orbit separation overclaim, and the
+frozen-source claim — repairs filed on the rows. Grading per the
+commissioning contract is the owning front's; the held prefix warrants
+NAVIGATION ONLY, and tier is read live at every use. Tier is read live at every use;
 nothing here strengthens a row.
