@@ -64,7 +64,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T15:46:34Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -76,7 +76,8 @@ the divergent-side window-ledger demand law — the named missing object, its
 candidate instruments (coset minima, the lock-pinch [d2] price, the L305 stretch
 meter), and what the door is not.
 
-[[g1_tower/L428_shared_break_ledger/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the shared
+[[g1_tower/L428_shared_break_ledger/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the shared
 break ledger — the two-completion pin (L561's dictionary from
 kernel minima to the demanded 2-power form), the re-anchoring
 nexus (one minted law discharges the rate law's un-cross-wired
@@ -84,6 +85,12 @@ wall/g1_tower filings), the cross-break rate mint (the nexus's law
 with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
+
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: Routes of L428: the collar-inertness consumption design -- on the
+thin collar the effective two-log and n-log bounds cap gap and
+next depth (the 2-power skeleton can never finance clearance), the
+stem closed exactly by LTE, with the constant instantiation as the
+posed sub-problem.
 
 ***
 

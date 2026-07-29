@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-28T10:56:05Z
+updated: 2026-07-29T16:56:17Z
 ---
 
 # g0_cycles/L372_area1_shell
@@ -78,11 +78,12 @@ Cond+ master inequality and its L328 closure for all j >= 14, the cycle
 corollary, the overshoot theorems U/K/S/CG/M, the certificate saturation law,
 and the fence-cell prime.
 
-[[g0_cycles/L372_area1_shell/doors/_index|doors/]]: Doors of L372: the
-two-defect corner/straddle 4-term S-unit frontier, the mechanism's true boundary
-past the shell (open), the BCZ/subspace gcd-upper-bound road on the necklace
-conductor (open), and the level-uniform certificate route priced out by the
-saturation law (dormant).
+[[g0_cycles/L372_area1_shell/doors/_index|doors/]]: Doors of L372: the two-defect corner/straddle S-unit frontier,
+the mechanism's true boundary past the shell (open; the
+two-unit-defect leg won at tier 0 by L576 pending audit), the
+BCZ/subspace gcd-upper-bound road on the necklace conductor
+(open), and the level-uniform certificate route priced out by
+the saturation law (dormant).
 
 [[g0_cycles/L372_area1_shell/evidence/_index|evidence/]]: Machine evidence for
 L372, exact arithmetic throughout: the certified convergent table with sign
@@ -139,7 +140,12 @@ theorem can never reach low m, which is where the m = 92 fence cell
 package]]) does its accounting. Theorem S
 names the sign input: at area 4 the 3n-1 twin cycle is realized, so
 any push past area 4 that is uniform in the sign c is false as
-stated -- the wall is real, not an artifact. Theorem U kills
+stated -- the wall is real, not an artifact (convention flag: the
+twin word's prefix-height area is 4 under the fixed representative
+and 3 minimized over rotations of both necklaces, so the wall's
+location is stated only up to that unpinned convention -- recorded
+on the two_defect_frontier door, which consumes no "area 4 exactly"
+fence). Theorem U kills
 multiplicity at area 1 for all cell sizes; Theorem K removes entire
 defect sides at 491 levels by quadratic reciprocity alone;
 Theorem CG bounds how much old-prime mass any conductor can carry,
@@ -201,12 +207,19 @@ source derivation chain (an intermediate bound of the closure
 arithmetic, 76.79 as printed) rounds the true value 76.791 down;
 the corrected constant leaves the final closure inequality intact
 with margin ~28,000 at the q_12 threshold, and the evidence here
-checks the corrected chain. The area-2 strata at j = 7 and 8 close
-92.8 and 76.0 percent by the same single-unit mechanism; the
-remainder -- the two-defect corner/straddle 4-term S-unit family --
-is the open frontier
-([[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|the
-two-defect frontier door]]).
+checks the corrected chain. The two-defect corner/straddle family
+past the shell (the statement's clause (ii) names it "4-term S-unit"
+-- a historical misnomer: the collapsed object is three monomials,
+five with the unit conductor expanded; the exact object and the
+repair record are on
+[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|the
+two-defect frontier door]]) is closed whole at every convergent
+level by [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
+staircase-normalization dossier, tier 0 pending its independent
+audit; the previously recorded "92.8/76.0 percent single-unit
+closure at j = 7/8" carried no runnable derivation and is repaired
+as unsupported on the door (the reconstructions give 94.5/96.7
+whole-cyclic, rising not falling).
 A companion antipode-law generalization (every conductor
 m | 2^p - 3^q) exists in the source estate as its Theorem W; it is
 not credited by this claim and is recorded here only as lineage.
@@ -222,7 +235,7 @@ grounding of anything proved here.
 **Area frame.** [[g0_cycles/_index|The g0_cycles chapter frames this
 claim in the night-armada front: the shell theorem that retired the
 per-prime obstruction and renamed the frontier as the two-defect
-4-term S-unit family]].
+S-unit family]].
 
 ## Roadmap
 
@@ -240,8 +253,22 @@ per-prime obstruction and renamed the frontier as the two-defect
   internal impossibility (one nontrivial of 91 forces 90); corrected
   to 90 of 91, matching the recomputation and the claim's own
   passing CG leg.
-- [ ] Extend the exclusion to area 2 -- the two-defect corner/straddle 4-term
-  S-unit family, the mechanism's true boundary:
+- [x] Disclosed repair: the recorded "92.8/76.0 percent single-unit closure
+  of the area-2 strata at j = 7/8" had no runnable derivation and is not
+  reconstructible under any census convention tried; repaired as
+  unsupported, with the reconstructions recorded on the two_defect_frontier
+  door.
+- [x] Disclosed repair: the "4-term S-unit" naming of the two-defect
+  frontier (statement clause (ii) and body prose) is a misnomer -- the
+  collapsed object is three monomials, five with the unit conductor
+  expanded, a moving quotient as an equality; the exact object is on the
+  door and in L576's dossier. The statement's clause (ii) retains the
+  historical name; the mathematics it points at is unchanged.
+- [ ] Extend the exclusion to area 2 -- the two-unit-defect component is
+  closed at every convergent level by
+  [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (tier 0, candidate
+  proof; independent audit = the door's pass condition), and the
+  magnitude-2 single-defect component remains the open attack pose:
   [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier]].
 - [ ] The subspace-theorem gcd upper bound on Bohm-Sontacchi pairs -- finiteness
   of both twins' nontrivial cycles:
@@ -252,10 +279,12 @@ per-prime obstruction and renamed the frontier as the two-defect
 
 **Next:**
 
-1. The two-defect frontier: the single-unit mechanism already closes
-   92.8/76.0 percent of the area-2 strata at j = 7/8, so the remainder
-   is a genuinely new 4-term S-unit problem with fence-posts known
-   (Theorem M's m-band confinement; Theorem S's sign wall at area 4).
+1. The two-defect frontier: the two-unit-defect component is closed by
+   L576's staircase dossier pending its independent audit -- the door's
+   surviving poses are the audit itself and the magnitude-2 single-defect
+   component, with the fence-posts unchanged (Theorem M's m-band
+   confinement; Theorem S's sign wall at area 4, twin-area convention
+   flagged on the door).
 2. The BCZ/subspace road: months-scale theory, unwalked; sampled
    gcd decay is already BCZ-shaped, and success closes both twins'
    cycle finiteness with the verified floor finishing below threshold.

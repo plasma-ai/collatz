@@ -1,0 +1,214 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling
+desc: |
+  Lead: the reset-toll instrument on the bounded-clearance anchor
+  stream and its ceiling -- the local toll is L577(C) read off the
+  max, its Archimedean form is the honest hop cubed (an identity on
+  the local-demand branch), and the whole instrument reduces to
+  L577(C) summed plus the even-bank slack. Names the four injections
+  any continuation must supply and the exact H2 bridge through
+  L577(E); machine-checked exact-integer.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T17:20:00Z
+updated: 2026-07-29T17:34:05Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/_index|evidence/]]: Machine evidence for the reset-toll instrument and its ceiling:
+the anchor frame and hop, L577(C)'s recursion, the local toll and
+its exact-identity branch, the gap window, the global clearance
+cone with the exact (x+1) transfer, the single-charge cone, the
+reduction to L577(C) summed, the
+telescope's absorption, and the H2 bridge through L577(E) -- plus
+two sharpness families, four firing mutations, and the
+grammar/creature controls. Exact int/Fraction; 16 legs, exit 0 =
+green.
+
+***
+
+**Status: open.** Where it points: the frozen CARRY face of the G2' working
+decomposition — the joint slope-runaway ∧ H2 stream — as the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
+map]]'s posed sub-problem #1 poses it, in the clearance currency
+[[spine_potential/L527_g1_tower_kill/_index|L527]]'s rank-1 door states its
+demand in. What it rests on:
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (B), (C), (D), (E) and
+[[wall/foundations/L29_divergence_dichotomy/_index|L29]](i); clause (SEAM)
+alone also consumes
+[[g1_tower/L578_clearance_financing_cap/_index|L578]](c) — and the window
+clause below shows that consumption is removable on the local-demand branch.
+What would upgrade it: any one of the four named injections in **The
+ceiling** below; the instrument itself is closed.
+
+**Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
+and composes on tier-0 ground (L577, L578). Nothing on this page claims a
+verification tier. The reduction in **The ceiling** is what the page exists
+for; the toll clauses are recorded because the reduction is a statement *about*
+them.
+
+## The frame
+
+Anchor coordinates are L577's, carried verbatim: an anchor `r` has
+`x_r + 1 = 2^d m` (`d ≥ 1`, `m` odd), exactly `d` odd steps to its even exit
+`e = r + d`, exit value `x_e + 1 = 3^d m =: A`, gap `g = v_2(A − 1) ≥ 1` to the
+consecutive next anchor `r' = e + g` with `x_{r'} + 1 = 2^{d'} m'`. The honest
+hop is L577(D), `2^{d'+g} m' = A + (2^g − 1) =: B`. The clearance is
+`Q_r = D3(x_e) = max_{h≥0}(3 v_2(x_{e+h}+1) − 2h)`, an attained max, and
+`q_r := max(0, 3d' − 2g)` is the immediate local demand.
+
+## The toll clauses
+
+- **(a) Local depth toll.** `q_r ≤ Q_r` and `3d' ≤ 2g + q_r ≤ 2g + Q_r`. This
+  is L577(C)'s max read off its first two entries; it is not new content and
+  the page states so.
+- **(b) Archimedean form.** `A^3 < 2^{5g+q_r}(m')^3`, because
+  `2^{d'+g}m' = B > A` (the carry `2^g − 1` is strictly positive) and
+  `3(d'+g) ≤ 5g + q_r` by (a).
+- **(c) The identity branch (the deflation).** With
+  `θ_r := 5g + q_r − 3(d'+g) = 2g + q_r − 3d' ≥ 0`, the hop gives
+  `2^{3(d'+g)}(m')^3 = B^3` **exactly**, hence
+  `2^{5g+q_r}(m')^3 = 2^{θ_r} B^3`; and `θ_r = 0` **iff** `3d' ≥ 2g`. So on the
+  local-demand branch, clause (b) is `A^3 < B^3` — the honest hop cubed,
+  carrying no information beyond L577(D). The branch is the common one
+  (36,059 of the evidence battery's 48,028 hops).
+- **(d) The constant-width gap window.** On the branch `3d' ≥ 2g`,
+  `5g + q_r + 3log_2 m' = 3log_2 B` **exactly**; hence for any `V, M` with
+  `q_r ≤ 5V` and `m' ≤ M`,
+  `(3/5)log_2 B − (3/5)log_2 M − V ≤ g ≤ (3/5)log_2 B`,
+  an interval of width at most `V + (3/5)log_2 M` — a constant in the
+  hypothesis data, independent of the orbit position. **No divergence
+  hypothesis and no L578(c).** This is strictly sharper than the ratio reading
+  `g/log_2 A → 3/5`, which needs both.
+- **(e) Sparse consequence.** On a divergent orbit, along any infinite anchor
+  subsequence with one fixed `V` satisfying `Q_{r_j} ≤ 5V`: if
+  `g_j = o(log A_j)` then `log_2 m'_j / log_2 A_j → 1`. The upper half of that
+  limit is hypothesis-free: `g = v_2(A−1)` gives `2^g ≤ A − 1 < A`
+  unconditionally, hence `m' < A/2` always. Divergence is consumed only through
+  L29(i).
+- **(f) Global clearance-cone toll.** With `x_k + 1 = 2^a M` at any later time
+  `k = e + τ`, and `O`, `E` the odd and even step counts on `[e,k)`, the exact
+  `(x+1)` transfer `2^{τ+a}M = A·3^O·P_{e,k}` with
+  `P_{e,k} = Π_{even t}(1 + 1/(x_t+1)) > 1`, together with the cone
+  `3a ≤ 2τ + Q_r`, gives `A^3 3^{3O} < 2^{5τ+Q_r}M^3`; equivalently
+  `5E + cO > 3log_2(A/M) − Q_r` with `c = 5 − 3log_2 3 > 0` (certificate
+  `3^3 < 2^5`), equivalently `τ > (3/2)R + (3/2)log_2(A/M) − Q_r/2` where
+  `R = (log_2 3 − 1)O − E` is the segment slope excess. Consequently a bounded
+  odd part cannot recur within `o(log x_e)` of a bounded-clearance exit, and on
+  the slope-runaway face the record-return form charges `(3/2 − o(1))` times the
+  source depth infinitely often.
+- **(g) Single-charge cone.** If `Q_r ≤ 5V` then **every** later anchor `ρ_i`
+  obeys `3d_i ≤ 2(G_i + D_{i−1}) + Q_r`, with `G_i` the accumulated gaps and
+  `D_{i−1}` the accumulated depths — one charge for the whole tail. This is
+  L577(B)'s closed anchor form read directly, and it is the asymmetry the
+  ceiling turns on: the one-block recursion charges per element, the closed form
+  charges once.
+
+## The ceiling
+
+> Every consequence of the clauses above is, up to the even-bank slack
+> `0 < log_2 P`, the sum of L577(C)'s single entry `Q_r ≥ 3d' − 2g` over the
+> window.
+
+Taking `log_2` of the window form `27^{O}·m_{start}^3 < 2^{5E+ΣQ_j}·m_{end}^3`,
+substituting the exact transfer
+`log_2 m_{end} = d_{start} + log_2 m_{start} + ΔF + log_2 P − d_{end}` with
+`ΔF = (log_2 3 − 1)O − E`, and cancelling, the toll becomes exactly
+`Σ_j Q_j > 3O − 2E + 3d_{end} − 3d_{start} − 3log_2 P`; dropping `log_2 P > 0`
+leaves `Σ_j Q_j ≥ 3Σ_{j≥2}d_j − 2Σ_j g_j`, which is `Q_{r_j} ≥ 3d_{j+1} − 2g_j`
+summed. The reduction is an identity, not merely a bound: the window toll's
+multiplicative slack over `27^O m_{start}^3` **equals** `2^{ΣQ − S1}·P^3`
+exactly, `S1` the summed entry — machine-checked as an exact `Fraction`
+equality on the evidence battery's consecutive-anchor windows.
+
+**The telescope is vacuous, and here is why.** Summing the slope-excess form
+over an anchor subsequence telescopes both the prefix excess and the mantissa
+ratio, leaving
+`Σ_{j≤n} d_j < (c/5)O_n + E_n + (3/5)log_2(m_{n+1}/m_1) + (1/5)Σ_{j≤n}Q_{r_j}`.
+A kill through this display needs the right side forced below the left — with
+a pointwise charge `Q_{r_j} ≤ 5V` and a bounded bank, that requires the
+average sampled depth to exceed `5V/(5 − 2log_2 3)`. But the depth toll (a)
+summed, together with slope runaway `Σg_j < (log_2 3 − 1)Σd_j`, forces the
+average depth **below that same constant**: the telescope's bite is exactly
+spent by L577(C) summed, and nothing is left. At `V = 0` the display is
+non-vacuous but trivial for another reason: `Q_r ≡ 0` forces `3d' ≤ 2g`, so
+`E_n ≥ (3/2)(O_n − d_1)`, contradicting slope runaway outright. **Obstruction,
+stated for the record: the telescope is vacuous everywhere it is not
+trivial.**
+
+**Reopening condition.** This lead reopens only on an injection of content
+L577(C) does not carry. Three live inside the instrument, one arrives from
+outside it, and a continuation that names none of them is re-deriving the
+ceiling:
+
+1. **A clearance-budget law** — any non-pointwise bound on `Σ_{j≤n} Q_{r_j}`,
+   e.g. `o(n)`. Pointwise `Q_{r_j} ≤ 5V` is precisely what absorbs the
+   telescope, so a pointwise strengthening cannot help however small `V` is.
+2. **A lower bound on the even-bank product `P` beyond `P > 1`.** This is the
+   only Archimedean term in the instrument and the only one the `(d,g)` ledger
+   cannot see; L578's `eta~` and L579(vi)'s `Σε_n < log_2(N+1)` record the
+   matching *upper* side, and the lower side is unclaimed. The
+   no-`(d,g)`-ledger fence points here.
+3. **A constraint tying `m_{end}` to the window's `(d,g)` data** — the cofactor
+   lane, `gcd(m, m') | 2^g − 1` on
+   [[g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder.
+4. **Diophantine finiteness on the unrolled hop equation** — the g1 front's
+   S-unit bridge candidate (unrolling the hop over `W` blocks into a
+   `2W+2`-term S-unit equation, no vanishing proper subsum from the strict
+   `v_2` ladder, Evertse-type finiteness): for fixed endpoint-mantissa and
+   hop-count bounds, only finitely many anchor pairs — which would give
+   bounded-bank returns hop distance tending to infinity, subsuming the
+   record-return clause's non-consecutiveness conclusion. Carried here at its
+   honest rung: an author-side candidate on the g1 front's chain, **not**
+   independently verified, its external input (Evertse 1984) not yet checked
+   for hypothesis fit — a live candidate, never a held link.
+
+## The H2 bridge, stated exactly
+
+The hypothesis `Q_r ≤ 5V` is exactly what the top-density horn's negation
+supplies, through **L577(E)**. H2 gives cofinally many pd **times** of depth
+`≤ V`; pd times are generally interior to odd runs, but each positive-depth
+pd time forces its own block's **anchor** pd — the score `B_t = 3v_2(x_t+1) − 2t`
+falls by exactly 5 per step through a run, so a block's maximal score sits at
+its anchor — with `Q_r ≤ 5a ≤ 5V` by (E)'s iff (`a run point of depth a is pd
+iff 5a ≥ Q_r`); a depth-0 pd time forces the *previous* anchor pd with
+`Q_r = 0`. Conversely a pd anchor with `Q_r ≤ 5V` contains a pd run point of
+depth `≤ V` ((E)'s minimum pd depth `ceil(Q_r/5)` when `Q_r > 0`; every run
+point when `Q_r = 0`). So
+
+> H2 ⟺ some `V` has cofinally many **pd anchors** with `Q_r ≤ 5V`,
+
+which is the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
+route's §(4), here confirmed at the level of L577(E)'s clauses and
+machine-checked (evidence leg O). The coefficient `5` is (E)'s min-pd-depth
+factor. The toll clauses consume only `Q_r ≤ 5V` — pd-ness of the anchor is
+never used — so they apply verbatim on the H2-supplied anchor subsequence.
+
+## Fences
+
+- **No `(d,g)`-ledger-only content.** Clauses (a)–(e) are `(d,g)`-visible in
+  substance: their content is the depth toll `3d' ≤ 2g + q_r`, which the
+  grammar witness stream (`g_j = 1`, `d_j = 2` except `d_j = 1` at `j = 2^t`)
+  **satisfies** at `V = 1`, so the toll layer alone excludes nothing there;
+  clause (b) is inapplicable to the stream only because a `(d,g)` word supplies
+  neither `A` nor `m'`. Clauses (f)–(g) pass in substance, consuming
+  `log_2(A/M)`, the even-bank product, and the mantissa telescope. Both readings
+  are machine-checked.
+- **Not wall-blind.** The engine is the `c = 1` `(x+1)` clock: for
+  `T_c(x) = (3x+c)/2` the odd-step law is `2y' = 3y + (c−1)`, so the transfer
+  identity in (f) fails at every odd step unless `c = 1`. Checked against the
+  affine creature's exact 27-cycle (17 odd steps).
+- **Freshness is not claimed.** L378's zero law covers consecutive deep points
+  only (witnesses `3 → 1`, `23 → 5`); nothing here reads it as a freshness law
+  on the anchor stream.
+- **Scope, stated loud.** No clause here proves L527, L528, L529, that the
+  joint slope-runaway-and-top-density face is empty, or the conjecture. The
+  window clause (d) is a statement about the gap at a single hop; the sparse
+  clause (e) constrains one asymptotic corner of one subsequence; the global
+  clauses (f) price excursions and exclude nothing. Every eventual statement is
+  read past the first anchor (L577's initial-segment fence).

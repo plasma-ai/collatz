@@ -261,11 +261,16 @@ at every depth orients on the resolution: each piece of work justified by its
 place on a path to the full theorem, not by the row it flips. The ledger is the
 wake, not the harbor.
 
-The floor alone is protected; everything above it is stake. When a candidate
-survives two independent refutation cycles, full concentration is the
-pre-authorized default — the fleet redirects at it without further sign-off.
-Above the floor, boldness is the default and dilution is the failure mode; never
-average the budget across comfort.
+The floor alone is protected; everything above it is stake. The three kills are
+a conjunction — the conjecture falls only when all three fall — so a fleet-wide
+redirect is never a default while the pipeline is young: when a candidate
+survives two independent refutation cycles, the trigger ESCALATES — the captain
+carries a concrete concentration proposal to the sponsor, and the fleet
+redirects on his approval. Full concentration without sign-off is reserved for
+the budget endgame alone (the campaign approaching its ceiling), where landing
+one component well outranks landing three poorly. Within a front, boldness
+remains the default and dilution the failure mode; never average a lane's budget
+across comfort.
 
 The captain's scarce resource is judgment, not labor — an hour spent doing what
 a cheap agent can do is an hour not spent watching what only the captain can

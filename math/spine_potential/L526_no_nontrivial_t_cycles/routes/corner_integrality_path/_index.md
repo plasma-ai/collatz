@@ -117,9 +117,20 @@ navigation, never standing.
    new_arithmetic door]]).** The band-scale checks above m = 92
    extend the ladder per-m and never terminate on their own; the kill
    needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
-   m, and the named next stratum is the two-defect corner/straddle
-   four-term S-unit word family. This is the map's widest gap: the
-   area's barrier rows
+   m. The named next stratum -- the two-defect corner/straddle word
+   family past L372's shell -- is landed:
+   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]] closes it
+   at every convergent level (tier 0, candidate proof pending
+   independent audit), by staircase normalizations of the exact
+   collapse rather than by new S-unit machinery, and the surviving
+   frontier re-aims at the area-3 stratum and the
+   bounded-area-to-global bridge -- both charted with owners on
+   [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
+   s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is
+   the Delta-consuming shape this gap names. Theorem M's m-band fence
+   binds: bounded-area shells never reach the low-m corner
+   accounting, so g3's instrument matures on that map, never through
+   g1. This remains the map's widest gap: the area's barrier rows
    ([[g0_cycles/L5_real_relaxation_barrier/_index|L5]],
    [[g0_cycles/L118_joint_local_blindness/_index|L118]],
    [[g0_cycles/L167_marf_no_decrease_certificate/_index|L167]]) prove

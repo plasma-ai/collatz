@@ -246,3 +246,87 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.4 — the reset-toll coupling law, its ceiling, and the H2 bridge
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-29T17:25:40Z. Iteration label: 1.4.
+
+**Records:** all three current and correctly pinned — ATTACK `1.4` (codex
+seat, outcome self-declared Candidate proof), CONVERGE `1.4`/opus-5 (matches
+`steps/04-CONVERGE.md` pin), RESOLVE `1.4`/fable-5 (matches
+`steps/05-RESOLVE.md` pin). No record failure this iteration.
+
+**Central claim audited:** the composite the staged lead files — (a) the
+coupling law C1/C2 (local reset-toll `A^3 < 2^{5g+q_r}(m')^3` on the honest
+hop; global clearance-cone toll `A^3 3^{3O} < 2^{5τ+Q_r}M^3` with the NT
+record-return refinement) at candidate-proof rung on tier-0 ground
+(L577/L578(c)/L29(i)); (b) **the ceiling** (the iteration's lead finding):
+every consequence of the reset-toll instrument reduces, up to the even-bank
+slack `0 < log_2 P`, to L577(C)'s entry `Q_r ≥ 3d' − 2g` summed — an exact
+identity (window-toll slack over `27^O m_1^3` EQUALS `2^{ΣQ−S1}P^3`) — so the
+sparse-recurrence seam lemma both maps posed is closed as reachable by this
+instrument, remaining doors = four named injections; (c) the H2 bridge:
+`H2 ⟺ ∃V:` cofinally many pd ANCHORS with `Q_r ≤ 5V`, through L577(E).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. Hand re-derivations, my own, this session: C1's core chain (hop cubed;
+   `3(d'+g) ≤ 5g + q_r` with equality iff `3d' ≥ 2g` — both branches walked);
+   the ceiling identity by pure algebra (substituting the cubed exact `(x+1)`
+   transfer into the window toll's slack gives `2^{ΣQ−S1}P^3` exactly, `S1 =
+   Σ(3d_{j+1}−2g_j)`); the telescope-absorption constant coincidence (kill
+   threshold and forced average-depth cap both `5V/(5−2log_2 3)` — the
+   `(3−2λ) = (5−2log_2 3)` algebra checked); and RESOLVE's four-step pd-bridge
+   proof (within-run score fall of exactly 5, (E)'s iff both directions, the
+   depth-0 edge via the D3 max factoring — all four steps re-derived).
+2. Computational: fresh run of the staged evidence driver
+   (`tmp/review14/fresh_run.txt`, printed output read this session, EXIT 0)
+   — **byte-identical to the frozen output** (`diff` clean): 16 legs green,
+   ceiling identity on 11,493/11,493 windows, H2 bridge on 13,117 pd times /
+   7,936 pd anchors / 4,131 depth-0 edges, four mutations firing, grammar
+   (N5) and affine-creature (N6) controls both recorded with the correct
+   readings.
+
+**Disagreements adjudicated (both in RESOLVE's favor, on my own walk):**
+(1) CONVERGE's face-scope DOWNGRADE of the "cofinally many pd anchors"
+sentence is REFUTED — the sentence is true via L577(E); CONVERGE's substitute
+("anchors need not be pd") is itself wrong; its narrower hygiene point (cite
+the L577(E)+§(4) bridge explicitly) is adopted in the filed text. (2) TEL
+vacuity: conclusion stands; CONVERGE's one-line justification ran the
+inequality backwards (`n ≤ Σd` gives `V·n ≤ V·Σd`, not `≥`); the filed text
+carries RESOLVE's corrected absorption argument, which I verified by hand.
+
+The break I hunted and did not find: a direction slip in the ceiling identity
+(would make the closure claim empty — the algebra is exact both ways); a
+quantifier slip in C2(h)'s infinitely-often conclusion (one uniform V, one
+uniform M, prefix-excess argument confirmed); a grammar-stream PASS on the
+full instrument (would convict it as (d,g)-only — N5 records the correct
+split: toll layer satisfied, Archimedean clauses inapplicable); a creature
+pass (N6: the c≠1 odd-step law breaks the transfer at every odd step).
+
+**Not verified, held at stated standings:** L577/L578/L579 remain tier 0
+(g1's pooled steward docket is the verify channel; L577(E) is newly
+load-bearing through the H2 bridge — named in the verify-wake note); the
+S-unit fourth injection is g1's unverified candidate (Evertse hypothesis fit
+unchecked — carried at honest rung in the filed text); every asymptotic
+quantifier is proof-only (both drivers print the scope line); ATTACK's
+served-model attribution NOT VERIFIED (no model column in the activity table
+— the standing canon-friction entry covers it). g0's L576 breakthrough
+candidate and g2p's clause-(ii) theorem are unaudited child results —
+provisional, MANAGE's docket, not judged here.
+
+Fingerprint: appended after wrap-up writes land.
+
+Fingerprint (computed after all wrap-up writes): `9145af0902bc05c30b5cea5cd9f12a032ef5e464`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

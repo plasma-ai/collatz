@@ -230,12 +230,18 @@ stratum -- "exclusion needs one prime ell | D_j avoiding all sweep
 points; no known prime suffices" -- is therefore retired: the sweep
 points never needed prime-by-prime avoidance. What remains beyond
 the shell is the two-defect family: two +-1 defects at positions
-(m_1, m_2) reduce, by the same unit collapse, to a 4-term S-unit
-equation whose corner/straddle configurations are not covered by
-any single-unit regime argument
-([[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|door]]);
-the area-2 strata at j = 7 and 8 close 92.8 and 76.0 percent by the
-single-unit mechanism, and the remainder is exactly that family.
+(m_1, m_2) reduce, by the same unit collapse, to a THREE-monomial
+integer (five signed 2-3-monomials with the unit conductor expanded
+-- an earlier draft of this remark called it a "4-term S-unit
+equation", repaired as a miscount) whose corner/straddle
+configurations are not covered by any single-unit regime argument
+([[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|door]]).
+An earlier count of the single-unit mechanism's partial coverage of
+the area-2 strata (92.8/76.0 percent at j = 7/8) carried no runnable
+derivation and is repaired as unsupported on the door; the family is
+closed whole at every convergent level by
+[[g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
+staircase-normalization dossier, tier 0 pending independent audit.
 
 ## 7. Overshoot theorems
 
