@@ -1,0 +1,16 @@
+COMMAND: PYTHONPATH=<pin_tree>/tools gtimeout 60s <venv>/bin/python math/wall/wallb/d2_d3/L195_instrument_crosscheck/evidence/main.py --quick
+  [ok] enclosure witnesses 2^84 < 3^53 and 3^306 < 2^485
+  [ok] L3Lin signs: L3 - 84/53 > 0, L3 - 485/306 < 0, 2 - L3 > 0, 0 = 0
+  [ok] s1 schedule exact vs brute force (4 rates)
+  [ok] s2 degenerate on even x (nu2(x+1) = 0 => k = 0)
+  [ok] s2a fixed window a on nu2(x+1) = 0 members
+  [ok] random leg: every compared window MATCH-EXACT on (o, D, h0, h1)
+  [ok] random leg: endpoint identity 2^k x_k = 3^o x_0 + cp per window (against the canonical o)
+  [ok] random leg count: 371 compared (400 attempts minus orbits hitting 1)
+  [ok] random leg reach: members to 2^201, lengths to 64
+  [ok] family leg: every window MATCH-EXACT on (o, D, h0, h1)
+  [ok] family leg count: 192 = 3 t-values x 4 w-values x 4 families x 4 lengths
+  [ok] family leg reach: lengths to 182, members to 2^230
+ALL CHECKS PASS (12 checks)
+EXIT_CODE: 0
+
