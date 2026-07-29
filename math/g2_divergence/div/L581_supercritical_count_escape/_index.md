@@ -45,7 +45,7 @@ depends_on:
   - L325
   - L326
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T21:59:08Z
+updated: 2026-07-29T22:05:02Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
@@ -67,6 +67,9 @@ even-run and odd-step lemmas, the L325(c) factorization bridge, the
 mechanical schedule regenerated independently (multiplier band, bounded
 ratio, unbounded S along record highs), and the capped (100)^inf stream
 exhibit. Exact int/Fraction arithmetic; exit 0 = green.
+
+[[g2_divergence/div/L581_supercritical_count_escape/routes/_index|routes/]]: Route shelf of the supercritical count escape: sharpenings and
+successor statements of L581's escape mechanism.
 
 ***
 
