@@ -43,7 +43,7 @@ statement: |
 status: open
 depends_on: [L376, L377, L378, L381, L426]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-24T05:17:21Z
+updated: 2026-07-29T16:16:57Z
 ---
 
 # g1_tower/L427_recycling_funnel
@@ -54,6 +54,11 @@ updated: 2026-07-24T05:17:21Z
 the leg-(b) discreteness glue with the K5/PS hypothesis reconciliation (the
 promotion path), and the above-fence boundary (what survives past the stacked
 fences and what a fence-free funnel would need).
+
+[[g1_tower/L427_recycling_funnel/routes/_index|routes/]]: The claim's route folder: posed sub-problems serving the recycling
+composition (gap g2 of L527's clearance_rate_path map) and the
+sparse-recurrence territory of L427(b). Tier-0 by construction;
+one directory per route.
 
 ***
 

@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-07-29T14:32:03Z
+updated: 2026-07-29T16:16:57Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction
@@ -89,6 +89,11 @@ closed anchor form and one-block recursion of the clearance, the
 carry/reset dichotomy, THEOREM U's coordinates and hop autonomy,
 and the minimum-pd-depth clause -- each paired with a mutation
 control proving the check can fail.
+
+[[g1_tower/L577_anchor_clearance_reduction/leads/_index|leads/]]: The claim's lead folder: durable observations serving the
+anchor-clearance reduction's standing — currently the
+primary-source novelty pass on the two flagged preprints. Tier-0
+by construction; one directory per idea.
 
 ***
 

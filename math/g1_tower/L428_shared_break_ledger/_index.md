@@ -64,7 +64,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T16:16:57Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -84,6 +84,12 @@ wall/g1_tower filings), the cross-break rate mint (the nexus's law
 with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
+
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: The claim's route folder: posed sub-problems with mechanism,
+evidence pointers, and a first probe, serving the demand rate law
+(gap g1 of L527's clearance_rate_path map) — the burned-seed word
+oracle, the depth–dlog ruler, and the linear-forms trichotomy.
+Tier-0 by construction; one directory per route.
 
 ***
 

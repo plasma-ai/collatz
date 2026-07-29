@@ -1,0 +1,46 @@
+---
+name: orientation_events
+desc: |
+  Orientation QA log: PREPARE-brief misses and step-canon frictions
+  worth tracking across iterations. Recurring entries are
+  canon-revision evidence for the operator, never a license to re-pin
+  mid-run.
+tags: []
+sources: []
+created: 2026-07-29T15:00:00Z
+updated: 2026-07-29T15:00:00Z
+---
+
+# orientation_events
+
+One entry per event, newest first. An entry names the iteration, the
+artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
+
+## 11.1 — SURVEY fan-out pin deviation (systemic): opus pinned, fable-5 served
+
+Every `agent()` call in the 11.1 fan-out (run wf_53272f5e-5a1) pinned
+`model: 'opus'` + `effort: 'max'` per the workflow skill; each agent's
+meta.json records the opus request, but the recorded transcript rows show
+`claude-fable-5` (the session model, tier above opus) served ALL 8 agents —
+effort pin held. The Workflow agent() surface appears to serve the session
+model regardless of the model pin. Canon check 3 strictly voids wrong-model
+output; a relaunch would re-hit the same mapping and the tranche could not
+carry a redo through grading, so the scout did not relaunch: the weave
+carries a PIN-DEVIATION flag on every manifest row, REVIEW grades under the
+flag, and the parent was radioed at P7 (msg 6028A734) for the
+void-vs-accept ruling. Canon-revision evidence for the operator: on this
+surface the pin-evidence law (recorded rows) detects but cannot prevent the
+substitution. Fan-out otherwise clean: 8/8 delivered, 0 errors, ~40 min,
+1.40M subagent tokens; fan-out + polling ≈ $95 recorded (calibration datum).
+
+## 11.1 — PREPARE brief miss (minor): L378 scope note not named
+
+The 11.1 brief's spot-check surfaced one load-bearing delta the brief never
+named: `math/g1_tower/L378_consecutive_germ_empty/_index.md` (+17) gained a
+consumer scope note — the consecutive-germ zero law covers consecutive DEEP
+points only, NOT the anchor stream (equal-mantissa consecutive anchors occur;
+witnesses `3 → 1`, `23 → 5`); anchor-stream freshness cites the priced
+cofactor law `gcd(m, m') | 2^g − 1` instead. The brief carried the cofactor
+re-pricing bullet but not this file or its "anchor stream is not covered"
+correction. Read at PLAN; the fence rides this iteration's survey briefs.
+First occurrence — not yet a pattern.
