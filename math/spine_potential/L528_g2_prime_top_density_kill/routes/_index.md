@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T13:53:10Z
+updated: 2026-07-29T15:26:36Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -31,5 +31,20 @@ family by anchor coincidence -- and every finitary family cut dies
 on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
+question. A composition of filed rows forces a divergent cofinally
+tame orbit to fill a polynomial fraction of dyadic blocks infinitely
+often; the trivial capacity bound is one j-power away; the missing
+object is a capacity shave for H2-and-CT orbits, with the cheap
+shave routes dead by named bricks and a live sub-lead in coset
+coordinates.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
+An exact pd reset law recasts H2 as non-escape of a one-dimensional
+chain of reset seeds read at pd times; the face kill becomes chain
+transience under Div and CT. The linear Lyapunov family is dead by
+the response-identity kill; the missing object is a liminf-form
+excursion inequality coupling banked funding to reset seeds.
 
 ***
