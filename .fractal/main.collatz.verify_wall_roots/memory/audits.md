@@ -135,3 +135,72 @@ updated: 2026-07-29T11:38:41Z
   ```
 
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.
+
+## 7.3 — 2026-07-29T12:23:13Z — claude-fable-5 (attached AUDIT seat)
+
+- Model stamp: claude-fable-5 (Fable 5), attached AUDIT seat.
+- Iteration label: `7.3`.
+- Central product: none of record — the second parked isolation-breach hold.
+  The breach filed at 7.2 (recorded base
+  `5a653c701af5d55cf8c7e46b001febf8b2d43c72` vs current
+  `9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba`, cause outward: parent merged
+  this node's own init commit) persists unadjudicated; PREPARE sent
+  follow-up `5523CAD5` (prio 9, threaded on `DC55338E`). The plan
+  (`plans/2026-07-29T12:07:45.629Z-7.3-breach_hold_7_3.md`) suspended all
+  docket mathematics; EXECUTE delivered hold artifacts only.
+- Verdict: **NO-OP** — no mathematical claim of record to refute or bless.
+  The iteration delivered: the 7.3 Independence hold subsection in
+  `memory/report.md` (persistence facts, both outbound UUIDs, the sealed
+  arrival logged, exact hold economics); the sanctioned live-ledger
+  readiness snapshot in `memory/notes_l196_l200.md`; PREPARE's 7.3
+  observation in `memory/isolation_base.md` plus frozen keeper output;
+  exact-economics and gate scripts under `tmp/execute/`.
+- Audit evidence (all re-run fresh this seat under `tmp/audit/`, judged by
+  printed output): (1) execute record first-line stamp `7.3` verified.
+  (2) Diff containment: `git diff HEAD` shows exactly one hunk in
+  `report.md` (inside `## Independence`, before `## L195`) and one in
+  `notes_l196_l200.md` (before `## L196`), zero `^-` deletion lines in all
+  three memory files — pure appends; iteration-1 baseline line intact; no
+  verdict words, no (a)–(e) changes. (3) Keeper fresh run
+  (`tmp/audit/keeper_rerun_7.3.txt`): exit 0, four BLIND PASS lines,
+  BASE MOVED with unchanged hashes. (4) Live ledger read independently
+  (`git show main.collatz:math/lemmas.md`, right-edge fields): L167
+  proved/1, L199 proved/1, L195/L196/L200 proved/0, standing column empty
+  on all five — matches the snapshot exactly. (5) Economics: hand-check
+  102.626725 = 112.3970 − (13.8149505 − 4.0446755); 3 further holds →
+  61.1818735 ≥ 60, 4th → 47.366923 < 60 (so (A)-proceed by 7.7 on the
+  conservative model); fresh script rerun exit 0
+  (`tmp/audit/econ_rerun_7.3.txt`); falsifiability probe with
+  `--expect-high-holds 4` exits 1 — the gate can fail. (6) `wiki lint
+  --path memory` fresh: `No issues found.` (7) Inbox metadata at this
+  seat: one unread arrival `C74AF749` (prio 8, commissioning parent, reply
+  on the DC55338E breach thread, arrived mid-EXECUTE); subject is not
+  KILL/STOP, so the verify seal held — logged by UUID, unread, unactioned,
+  consistent with the execute record.
+- Audit-seat correction of its own slip: a mis-placed anchor heading was
+  briefly inserted mid-file in this ledger while landing this entry and
+  reverted in the next write; the 7.1/7.2 entries are byte-identical to
+  their committed form (verified by `git diff HEAD -- memory/audits.md`
+  showing only this appended entry).
+- Flag for the next PREPARE (the loop's first order of business, not this
+  seat's to act on): `C74AF749` is the commissioning parent's reply on this
+  node's own breach-adjudication thread — the very directive the hold waits
+  on. The verify seal names KILL/STOP as its sole exception and this
+  subject is not that; PREPARE's radio-first rule and the profile's
+  breach-adjudication paragraph ("reset versus replacement is the
+  commissioner's call") are where its handling is decided. The next PLAN
+  should resolve that tension explicitly rather than let the hold and the
+  waiting directive deadlock the docket against the budget line (7.7).
+- Fingerprint (after all writes): token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
+  claim-bearing surface outside the node tree is untouched), produced by
+  exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.

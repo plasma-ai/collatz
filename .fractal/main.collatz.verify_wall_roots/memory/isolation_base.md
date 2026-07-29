@@ -23,3 +23,16 @@ main.collatz. Worktree itself uncontaminated: status committed-clean, no
 MERGE_HEAD, `git log --merges main.collatz..HEAD` empty, pin 5a653c70 resolves,
 subscription table empty, inbox 0 arrivals. Baseline line above left untouched;
 reset-versus-proceed is the commissioner's call.
+
+## Iteration 7.3 PREPARE observation (2026-07-29T12:04Z) — NOT a re-record
+
+State unchanged from 7.2, every fact read from command output
+(`memory/harness/output/check_isolation_7.3.txt`, keeper exit 0): the four
+BLIND checks PASS (outside-node porcelain empty, no MERGE_HEAD, no merge
+commits in main.collatz..HEAD, pin 5a653c70 resolves, subscription table
+empty); BASE MOVED persists with identical hashes (recorded 5a653c70,
+current 9e55073); cause probes identical (9e55073 ancestor-of-main YES,
+8cbc883 NO, b58de37 NO; main.collatz tip still 2a737a8). Inbox 0 total —
+DC55338E still has 0 replies; no KILL/STOP. Breach remains unadjudicated:
+hold continues, no verification work posed; follow-up radioed on the
+DC55338E thread this iteration. Baseline line above left untouched.

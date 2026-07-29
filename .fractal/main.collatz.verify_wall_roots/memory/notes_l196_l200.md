@@ -9,6 +9,30 @@ updated: 2026-07-29T11:38:41Z
 
 # notes_l196_l200
 
+## 7.3 live-ledger readiness snapshot
+
+This is a readiness observation only, not the eventual dependency check. The
+sanctioned read-only command was exactly:
+
+```sh
+git show main.collatz:math/lemmas.md
+```
+
+The selected live rows printed:
+
+- L167: status `proved`, tier 1, no `standing: stale` mark;
+- L195: status `proved`, tier 0, no `standing: stale` mark;
+- L196: status `proved`, tier 0, no `standing: stale` mark;
+- L199: status `proved`, tier 1, no `standing: stale` mark;
+- L200: status `proved`, tier 0, no `standing: stale` mark.
+
+Thus the one out-of-batch dependency named for this docket, L199, currently
+meets the stated tier-at-least-1/no-stale readiness condition. L167, the
+canonical-evaluator source named by L195, also currently stands at tier 1.
+The ledger must be read again at actual filing time; this snapshot cannot be
+used in its place. The parsed command output was preserved and re-read at
+`tmp/execute/live_ledger_readiness_7.3.txt`.
+
 ## L196
 
 The four asymptotic rows were re-derived manually from the frozen proof:

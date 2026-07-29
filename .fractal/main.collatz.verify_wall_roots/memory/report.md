@@ -83,6 +83,45 @@ commissioner's reset-versus-proceed directive.  The runnable keeper and frozen
 printout are `memory/harness/check_isolation.sh` and
 `memory/harness/output/check_isolation_7.2.txt`.
 
+**Iteration 7.3 isolation hold.** The breach persists with identical hashes:
+the recorded base is
+`5a653c701af5d55cf8c7e46b001febf8b2d43c72`, while the current base is
+`9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba`. Parent `main.collatz` still
+points to `2a737a8be0f9c68becda21d0f5a91597a8bbea9d` (`merge
+main.collatz.verify_wall_roots`); `9e55073` is its ancestor, while `8cbc883`
+and `b58de37` are not. The four executable BLIND checks again printed PASS:
+outside-seed porcelain/no-merge, no upstream merge in this branch, pinned
+commit resolution, and an empty subscription table. The frozen, re-read
+output is `memory/harness/output/check_isolation_7.3.txt`.
+
+Inbox metadata initially printed zero unread and zero total, and PREPARE sent
+follow-up `5523CAD5` (priority 9) after `DC55338E` then showed zero replies.
+During EXECUTE a passive metadata recheck found one later commissioning-parent
+arrival, UUID `C74AF749`, priority 8. Its inherited subject is not KILL/STOP,
+so the verify-profile seal leaves it unread and unactioned. The root outbound
+thread consequently now shows two replies—this arrival and this node's own
+follow-up—while `5523CAD5` itself shows zero replies. The subscription table
+still prints `[]`; no channel was added. Thus there is no consumed
+commissioning-parent directive in this hold record, and the new arrival is
+logged by UUID without opening it.
+
+The EXECUTE budget snapshot printed `$112.3970` remaining. The lifecycle
+ledger prints the completed 7.2 hold cost as `$13.8149505`; current PREPARE
+plus PLAN cost is `$4.0446754999999997`. With a `$20` wind-down reserve and
+the docket-completion estimate `$25`–`$40`, exact decimal arithmetic models
+the current hold closing at `$102.6267249999999997`. At the conservative
+`$60 = $20 + $40` threshold, three further full-cost holds leave
+`$61.1818734999999997`, while a fourth leaves
+`$47.3669229999999997`; on that model (A)-proceed must therefore start no
+later than 7.7. At the optimistic `$45 = $20 + $25` threshold, four further
+holds remain fundable, placing the last start at 7.8. Independently of docket
+completion, five further full holds after the current one leave
+`$33.5519724999999997`; the sixth leaves
+`$19.7370219999999997` and enters the reserve. These are arithmetic
+projections, not a reset-versus-proceed policy. The exact inputs, assertions,
+and frozen printout are at `tmp/execute/hold_economics.py` and
+`tmp/execute/hold_economics_7.3.txt`.
+
 ## L195
 
 ### (a) Restatement in my own words
