@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-29T12:32:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -30,6 +30,9 @@ KS-mass closing composite (kill(S)'s single object, with the floor factorization
 behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
 center gate (one increment pays three programs), and the generating-function
 splice's priced closure.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: end-to-end routes and reformulation
+routes to the top-density kill, per the map form of anatomy.
 
 ***
 
