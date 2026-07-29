@@ -121,6 +121,19 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   (shelf reranked on L528's routes/_index) — this route was NOT adopted
   in it; it stands survey-filed awaiting adoption, listed after the six
   ranked routes. Route page untouched upstream.]
+  [mark: CONSUMED-ADOPTED — the route is now RANK 4 on L528's shelf,
+  "entry 3's canonical coordinates — its standing pose runs here." The
+  parent attacked increment (2) and answered it NEGATIVE: seed-only
+  transport-depletion charges are dead AS A FAMILY (new obstruction (iv)
+  on the route page; brick = L582, the newly minted finite-word
+  convergent-completion theorem, with an exact staged-binary witness).
+  The surviving derivation target is the recorded REOPENING CONDITION: a
+  charge reading the funding stream at the germ's own base value (not
+  the seed transcript), non-finitary per obstruction (i). SP2 pose (3)
+  and the funding-side instruments block stand unchanged. Any future
+  survey of this route's open content aims at the reopening condition,
+  against the thin-funding dichotomy (mechanical_pad_z_exposure) and the
+  door's new F-D depth-corridor fence.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -155,6 +168,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   note that the FLOOR route and the H2-restricted door program both
   stand, neither retiring the other — this route composes with the
   former.]
+  [mark, PREPARE reconciliation: the shelf rerank places this route at
+  rank 7, "survey-filed, held" — not adopted, not dead; page untouched
+  upstream. The descend-to-base re-aim mark above still governs the next
+  survey of its sub-lead.]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -216,6 +233,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   [mark, PREPARE reconciliation: door page re-read after the 4.2 merge —
   the program record is filed but the Erdős-class price tag is still
   absent from it; consumed still pending, ask still the parent's pen.]
+  [mark, PREPARE reconciliation: re-checked after the 4.4 merge against
+  BOTH door pages (L568's windowed_minimum_bound, now carrying L582/
+  thin-funding/F-D; and L581's new h2_cap_div) — the Erdős-class price
+  tag is absent from both; consumed still pending, parent's pen.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
@@ -440,6 +461,10 @@ fan-out landing at the top of its booking.
   restatement ask rides the outbox digest. upgrade: parent folds the
   count-level bar into the door's clause-(iii) text. sign-site: same as S
   (counts the +1 supercritical carries).
+  [mark: CONSUMED — L581's new door page (doors/h2_cap_div, the parent's
+  door program) carries the count-level bar verbatim: "Count-level
+  discharge suffices (nu <= B eventually contradicts L581)." The upgrade
+  landed; nothing further rides this row.]
 - **cd1_cd5_dwell_density** — grade: WORTH A NOTE (instrument, mintable).
   From the reset law + prepayment: pd gaps ≤ 1 + (3/2)log2(X+1) and
   depths ≤ log2(X+1) inside any value-≤X dwell — log-shallow pd anchors
@@ -569,3 +594,214 @@ filed as a lead. The next probe queue, in value order: anchor-ladder
 steps (ii)+(iii) (gate open), any re-posed stewart dock when a
 candidate invariant exists. Still pending outside this node's pen:
 unchanged (door price tag + count-level restatement, parent's pen).
+
+### Base-value-charge fan-out grades (width-4 launch, 3/4 delivered;
+### EXPERIMENT stood down on the plan's bottom ladder branch — ALL rows
+### not-probed; reports under tmp/survey/base_value_charge/ while
+### scratch survives; pin defect 4th reproduction, graded on merits per
+### 782EB5AF)
+
+- **stage_end_coset_factorization** — grade: WORTH A NODE (not-probed).
+  Arm A of the door's frontier implication collapses into arm B by the
+  exact factorization n_min(N) = D(N) + (xi_N − 1)/A(N), with
+  D(N) = 1/A(N) − G(N) word-only and xi_N the least member of the
+  stage-N value coset x_N + 3^{O(N)}Z above the carry floor
+  Gamma(N) + A(N); arm B ⟺ (xi_N − Gamma(N))/A(N) → ∞ on word-H2/CT
+  words with unbounded carry — the door's two arms become ONE object
+  with the Z_3 coset dock named explicitly, welded to the S-unit
+  windowed-minimum door. Posed sub-problem: (a) mint the identity layer
+  ((F1)–(F6), (R1)–(R7), saturation brick, climb-necessity dip cap,
+  coasting-trap law) with hardened evidence legs incl. the all-4096
+  length-12 exhaustive check; (b) probe (xi − Gamma)/A boundedness on
+  adversarial saturated-dip words, the critical mechanical word, and
+  genuine orbits; (c) the estimate itself at the tame subsequence
+  (three-distance/Ostrowski structure of 2^{-N} mod 3^O, deterministic
+  only; band-narrow via L261 CF ladder cited, never run). Evidence:
+  agent-run machine-verified identity legs (s1 I1–I8, s2 four families;
+  scratch/02 while it survives); FILED as
+  routes/stage_end_coset_factorization/ on L528's ladder. lens: R×Z_2
+  with the Z_3 dock exactly at the xi-coset; sign-site: the reservoir
+  sign (R1) — the +1's carry floor Gamma; twin vacuous (CT cell empty).
+  Battery: fixed realizer consumed at the landings xi_N ≤ x_N all N
+  (crossing named); word-level forcing impossible (saturated-dip enemy,
+  fence-consistent). refine field: clause-(ii)-side forcing of the
+  estimate is the honest open gap. consumed: pending.
+- **arm_a_falsified_as_normalized** — grade: DEAD (displayed
+  normalization only — the version, not the idea). Brick: the
+  saturation identity Gamma(q) = x_q·G(q)/(x_r + G(q)) makes
+  Gamma > 1 − eps at EVERY late time on every divergent germ — the
+  door-displayed configuration (A → 0 with Gamma ≤ 1 − eps) is
+  eventually ABSENT; arm A can only be a reductio's final line, never a
+  forcing target. Two-line identity, machine-checked (02 §2). refine:
+  the renormalized least-realizer form IS the stage_end_coset row
+  above. Door-facing: the frontier text is the parent's pen — rides the
+  digest.
+- **way_in_b_dead_v_blindness** — grade: DEAD (idea, for budget-only
+  compositions). Brick: V-blindness, theorem-shaped — no budget
+  instrument (F-D, graded form, L326, L259, packing caps,
+  distinct-value counting) has a depth-input slot, so a budget-only
+  count cap would hold on every divergent CT germ and contradict L581
+  (tier 0), unless it is secretly the unfunded full-face kill; and the
+  budget's entire count yield is the funding bank P (count–bank
+  exchange), i.e. F-A terrain at tame times. Crossings: the budget
+  family crosses neither (realizer-blind prefix-theorems; rate-only vs
+  rate-free H2). opt-in: an instrument with a genuine V slot. (04
+  §§2–4.) Door-facing verdict — rides the digest.
+- **count_bank_exchange** — grade: WORTH A NOTE (probed by agent-run
+  exact script, mint-ready). nu(N) ≤ x_{r+N}/2, hence
+  nu ≤ 2^W·x_r·P(N) on T_{W+1}, from L325(a) distinct values + the
+  affine identity only; makes the graded altitude budget = P composed
+  with distinct-value counting, and closes the currency loop
+  SC_HIRC ⟺ face emptiness ⟸ floor-on-H2-germs (L325(e)). Statement
+  inlined on the spray-dock route page (its mint step); upgrade:
+  one-page mint + evidence leg (scratch/04/sanity_budget.py E1 is 80%
+  of it). sign-site: S/nu count the +1 supercritical carries.
+- **fd_paying_witness_battery1prime** — grade: WORTH A NOTE (probed:
+  constructed + verified, 7 exact legs exit 0). An F-D-PAYING band-wide
+  staged witness (W=2, 12 stages, length 2182, base floor ~2^9 FLAT,
+  word-H2 via 24 certified shallow pd markers, unbounded nu,
+  L582-realized prefixes): F-D/subunit-carry exclusion excludes NOTHING
+  at base ≥ 2^9 — proposed standing battery addition (battery-1'): any
+  future charge carries the exclusion burden entirely by clause-(i)
+  non-finitarity + the fixed-realizer crossing. Door battery = parent's
+  pen — rides the digest. Filing debt (next iteration): harden
+  paying_witness.py into a durable evidence leg when the battery
+  addition is adopted.
+- **h2_conditioned_spray_dock** — grade: WORTH A NODE (not-probed;
+  map-lead). Dock SC_HIRC onto the floor program's spray residual with
+  H2's anchor-type pigeonhole as the pinning resource: held chain
+  L315(tier 2) → face split(route, tier 0) → L581(tier 0) → MINT
+  count–bank exchange → floor reduction L330(a)/L343/L335(f) (tier 1)
+  → GAP: the H2-conditioned spray cap (block-entry chain contraction
+  conditioned on the recurring anchor type (sigma, rho)) — where SP2
+  and the floor program MEET (neither page cites the other). Both
+  crossings named on the filed page. Posed sub-problem: the conditioned
+  contraction question + its probe (conditioned vs unconditioned
+  joint-entry-class counts on long-climb seeds 27/703/26623/77031, V ∈
+  {2,3}; harness = scratch/04/sanity_budget.py pd/D3 machinery).
+  FILED as routes/h2_conditioned_spray_dock/ on L528's ladder. lens:
+  R×Z_2; sign-site: entry values priced by the +1 funding bank (L146
+  P2, L393); twin vacuous. consumed: pending.
+- **phi_aff_critical_affine_charge** — grade: WORTH A NOTE (not-probed;
+  ledger-only per the filing law). The same-type anchor return map is
+  an exact affine recursion x' = Ax + B with B > 0 the +1 carry
+  (agent-verified in scratch); the critical random-difference-equation
+  dichotomy (Alsmeyer–Iksanov 2021 / BBE 1997 / Zerner 2018, abstracts
+  verified) imports as the light-payment forced profile; charge
+  Phi_aff posed with crossings named and three honest gaps (G1
+  total-to-cofinal, G2 type-alignment, G3 least-rep growth). Composes
+  with the reset route's SP2 pose (same pigeonhole coordinates) —
+  compose, never duplicate, at any filing. upgrade: probe P1 (below) +
+  a one-page comparator lemma; then file.
+- **band_narrow_decidable_now_P1** — grade: WORTH A NOTE (not-probed;
+  the probe IS the upgrade; TOP of the next probe queue). The
+  band-narrow (≤ L3) enemy stratum is mechanical (L320(c)) — one
+  Sturmian word per phase — so same-type return carries B_k and the
+  dispersion ledger are exact finite word computations: heavy at the
+  bounded-remainder comparator ⟹ band-narrow half violates the forced
+  profile (obligation contracts to band-wide, where F-D taxes); light
+  ⟹ comparator proven band-adaptive, CLT-scale instantiation killed on
+  record. Word-level countermodel-space grading, legitimate per the
+  mechanical_pad_z_exposure precedent. Cost: extend
+  scratch/03/affine_return_checks.py to lengths 1e5–1e6 exact.
+- **funding_even_bank_composition** — grade: WORTH A NOTE (probed:
+  exact identity legs; the owned composition check, ANSWERED both
+  ways). Base-value funding stream = anchor-coordinate even-bank
+  ledger up to the exact convergent boundary residual
+  log2(1 + 1/x_r) − log2(1 + 1/x_N); the L577(C)-summed toll is NOT
+  that object — it is the (d,g)-ledger part, the funding stream being
+  exactly the slack the reset-toll ceiling's reduction discards.
+  Filing debt (next touch of the reset route page or the two kin lead
+  pages): record the change of variables + residual; per-block
+  reservoir formula verified exact (scratch/02).
+- **saturated_dip_enemy** — grade: WORTH A NOTE (probed witness,
+  1600-step exact: word-H2 V=2 with 505 structural pd stage starts,
+  word-CT W=2, carry divergence-grade). The exact surviving word-level
+  enemy of any depletion charge: SATURATED-DIP schedule with GRADED
+  RECOVERY — word-level forcing of the depletion configuration is
+  impossible, as the realizer fence predicted. Two mintable structural
+  laws forced out: climb_necessity_dip_cap (dips shave 2^{d*} − 1
+  below bare positivity) and coasting_trap_law (the depth-1 coasting
+  fixed point is the convergent corner). Recorded on the
+  stage_end_coset_factorization route page (enemy section).
+- **sp2_tame_branch_price** — grade: WORTH A NOTE (instrument; the
+  agent's own honesty note: F-C sparsity read at a fixed type, NOT new
+  leverage). Distinct values in one residue class mod 2^{V+1} make
+  tame same-type recurrence funding demand linear in the recurrence
+  count; with L326, tame same-type anchors are i^9-sparse. Shaping
+  fact for SP2's renewal accounting; cross-note to the reset route's
+  SP2 block at next touch. Sign-blind by construction (instrument).
+- **bounded_depth_core** — grade: WORTH A NOTE (honesty datum for the
+  whole door program; door-facing — rides the digest). {Div∧CT∧H2} ⊇
+  {Div∧CT∧bounded-depth} (OL0(b): pd times recur on every orbit), so
+  the count cap's hard core is depth-free — an all-point BAD_2-shaped
+  avoidance statement where every depth-priced instrument is vacuous
+  and only singularity/integrality instruments survive the gravestone.
+  Any door pricing must carry this.
+- **psi_e_prepayment** — grade: DEAD (idea, at clause (ii)). Brick: the
+  CRT steering exhibit — near-Mersenne tame landings are log-sparse
+  but never starved (#{x < X : log2 odd(x+1) ≤ s} ~ 2^{s−1} log2 X
+  grows with the tame ceiling), and the word can force depth ≥ d at
+  chosen tame times with per-prefix realizers at bounded excess — so
+  Div∧CT does not force the F-D excess up and the evasion is
+  per-prefix realizable. opt-in: a variant naming the exact step where
+  it consumes the fixed realizer at unbounded precision.
+- **converse_exchange** — grade: DEAD (both forms). Pointwise ("low
+  depth forces low altitude") false by explicit witnesses at every
+  magnitude (x = 2^{V+1}k + 2^d − 1; L582(iii)/(iv) keeps shallow-pd
+  points at every altitude); clock-aligned averaged form word-false
+  (obstruction (ii) schedules, realized in the large by the paying
+  witness). The surviving statement of this shape is SP2 — cite, never
+  re-pose. opt-in: none visible.
+- **import_table_baseline** — grade: WORTH A NOTE (durable literature
+  baseline; never re-walk). Nine-row graded import table (03 §3):
+  critical affine recursion POSED (row 1); Lamperti window = design
+  law for comparators; Foster/Conley/max-plus converses = license that
+  the certificate search is complete; Kesten–Stigum = proof-shape
+  template (spine ≈ fixed realizer, re-anchored via the SP2
+  pigeonhole); derivative martingale/Seneta–Heyde = rate-class
+  predictions for arm B (non-affinity, log-corrections); Kesten–Goldie
+  pressure = computable invariant (probe P3); Erickson absorbed; RWRE
+  metaphor only; Chung–Fuchs/horofunction/shrinking-target dead
+  recorded. L9's annealed Kesten dock read and cited (composes, no
+  overlap staked).
+- **angle_01_cylinder_minima** — NOT-SURVEYED (never a grade): FAILED
+  in the manifest — original agent interrupted by the runtime
+  mid-compose, auto-retry killed at the salvage TaskStop; no report;
+  transcripts mineable (computational record only). Returns to the
+  queue at the top of the next armed fan-out — NOTE for the next PLAN:
+  the stage_end_coset row (xi-coset) and the spray-dock row partially
+  cover its ground from other directions; dedup the re-brief against
+  both before launch.
+- **CUT-AT-PLAN rows this pass** (plan's recorded reasons, never
+  merits): windowed_coset_minima_survey2 (deferred on sequencing;
+  narrowed spec stands — next survey candidate); measure-class/
+  tail-event shapes (Ret_V Haar-co-null gravestone); MIN-GAP any form
+  (parent directive); affine/linear Lyapunov re-weightings
+  (response-identity kill); word-statistic entropy/complexity
+  functionals (creature + conditional_complexity grave); (R-a) rung
+  compute (sibling ownership, ra_rung_cell).
+
+Convergence note for the parent (three independent agents): (a) the
+SP2/same-type-anchor pigeonhole is the ONLY recorded device giving the
+rate-free H2 hypothesis an input slot (charge coordinates, Phi_aff
+return map, spray-dock pinning resource — three arrivals); (b) the
+least-realizer/xi-coset object is arm A and arm B's common normal form.
+The front's H2-docking question is SP2-shaped from every direction
+surveyed.
+
+Next probe queue, in value order (EXPERIMENT stand-down carried it
+whole): (1) P1 Sturmian band-narrow decision; (2) (xi − Gamma)/A
+boundedness search; (3) anchor-ladder steps (ii)+(iii) (gate open,
+pre-registered); (4) H2-conditioned spray contraction statistic;
+(5) evidence hardening (identity layer all-4096; exchange mutation
+leg; P2/P3).
+
+Ledger state after this pass: whole — every fan-out lead graded, the
+failed angle recorded as ledger debt, CUT-AT-PLAN rows entered. CORPUS
+FILING: two worth-a-node routes filed on L528's ladder
+(stage_end_coset_factorization, h2_conditioned_spray_dock); named
+filing debt: paying-witness evidence hardening, funding/even-bank
+composition record, phi_aff filing after P1. Door-facing items riding
+the digest (parent's pen): arm-A frontier renormalization, way-in-(b)
+V-blindness verdict, battery-1' addition, bounded-depth-core datum.

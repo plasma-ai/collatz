@@ -28,8 +28,36 @@ updated: 2026-07-29T15:16:23Z
   the wider probe-bounds run is quoted in page prose as the wider
   deterministic run with its flags named.
 
-## Fan-out burn — width-4 recording (newest; supersedes the width-6 row
-## below for forward pricing)
+## Fan-out burn — width-4 theory-heavy recording (newest; price from this)
+
+- Width 4, opus-pinned/fable-served (pin defect FOURTH reproduction —
+  meta.json 'opus' x5 incl. one runtime auto-retry, served rows
+  claude-fable-5 uniform), theory-construction briefs with scratch
+  compute: agents alone ≈ $63; with orchestrator polls + verification +
+  weave ≈ $74 SURVEY-step total. Wall 33–53 min; three agents home by
+  ~45 min, one straggler. Per-agent ≈ $15–16 — theory briefs price like
+  literature briefs, NOT lighter; the deep-attack budget goes to
+  thinking + scratch scripts instead of web payloads.
+- Straggler/retry behavior observed once: an agent can be interrupted by
+  the runtime mid-final-compose (transcript row "[Request interrupted by
+  user]" without any operator action) and the workflow auto-retries the
+  same agent() key as a FRESH agent; the retry restarts the whole angle
+  (another ~$10-15 and 20+ min). Salvage law worked as written: TaskStop
+  at the budget threshold, weave from delivered reports, angle booked
+  FAILED with mineable transcripts. Consequence for pricing: a width-4
+  fan-out + EXPERIMENT + REVIEW + COMMIT does NOT fit the $100/iter cap
+  when one angle retries — the ladder must assume ~$70 SURVEY worst
+  case, i.e. EXPERIMENT stand-down is the LIKELY branch, not the edge
+  branch. Width 3, or a raised iter cap, restores probe headroom.
+- Poll shape that metered this run: timeout-bounded 'tail -n 0 -f
+  journal.jsonl | grep -m 1 <agentId>' windows of 150–580s; window cost
+  $0.25–0.5 when agents are inside one long API turn, $3–25 when
+  completed rounds land. Near-zero window cost with 15+ min transcript
+  silence = one long in-flight final turn, not a hang; burn spikes land
+  with the turn.
+
+## Fan-out burn — width-4 recording (superseded by the row above for
+## forward pricing; kept for the literature-brief per-agent figure)
 
 - Width 4, opus-pinned/fable-served, literature-heavy briefs (WebFetch):
   fan-out ≈ $57–60 including orchestrator polls; 33 min wall; 800K
@@ -145,6 +173,25 @@ updated: 2026-07-29T15:16:23Z
   L581 row) — re-read it before the next fan-out.
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
+
+## Tranche state: RE-ARMED at continue, SECOND time (fresh counter)
+
+- The operator continued the node again with a FRESH spend counter:
+  $700.00 remaining of $700.00 at the continue boundary, reserve $70,
+  $100/iter cap and 2h step timeout unchanged, iteration counter reset
+  (loop stamp 23.1 at the first post-continue PREPARE). No radio
+  directive accompanied it. The 782EB5AF terms stand: unpaced; width 4
+  is the honest fan-out maximum at fable rates until the pin defect is
+  fixed upstream. All recorded iteration shapes fit many times over —
+  tranche verdict PROCEED at every shape.
+- Probe queue at this re-arm: anchor-ladder steps (ii)+(iii) (gate OPEN
+  — step (i) survived); the stewart re-posed dock parked awaiting a
+  candidate value-bearing invariant (the map's new frontier phrasing,
+  least positive representatives of nested parity cylinders → ∞, is a
+  candidate shape). Open survey aims: the fenced Ψ/family-cut fan-out
+  re-aimed at obstruction (iv)'s reopening condition, and the narrowed
+  windowed_coset_minima_survey2 (value raised by the thin-funding
+  dichotomy).
 
 ## Tranche state: RE-ARMED at continue (operator config edit, no radio)
 

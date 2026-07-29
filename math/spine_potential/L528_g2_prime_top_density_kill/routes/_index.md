@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T22:07:40Z
+updated: 2026-07-29T23:50:07Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -63,6 +63,14 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
+spray residual, with H2's finite anchor-type alphabet as the pinning
+resource for block-entry chain contraction. Carried by a mint-ready
+count-bank exchange inequality (nu bounded by the funding bank at
+base value) that closes the currency loop between the count cap and
+the reciprocal-sum floor; the gap is the H2-conditioned spray cap,
+where the SP2 pigeonhole and the floor program meet.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer
 realizing an enemy prefix with given supercritical count. The
@@ -97,9 +105,28 @@ immediately above the mechanical threshold, so comparator-shaped
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
 chain of reset seeds read at pd times; the face kill becomes chain
-transience under Div and CT. The linear Lyapunov family is dead by
-the response-identity kill; the missing object is a liminf-form
-excursion inequality coupling banked funding to reset seeds.
+transience under Div and CT. ADOPTED by the owning front (its
+standing pose runs here). Linear Lyapunov family dead (response-identity
+kill); seed-only excursion charges dead (L582 brick, obstruction iv);
+the missing object is a funding-stream-at-base-value liminf coupling.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/sampled_hop_dichotomy_direct/_index|sampled_hop_dichotomy_direct/]]: Open route (sketch-map, unranked): a direct {Div ∧ H2} spine that
+never splits on CT/NT, built on one exact per-hop display — at every
+H2-sampled anchor (pd, Q_r <= 5V), log2 m' > log2 A − (5/3)(g + V),
+so with an adaptive threshold h(A) → ∞, h = o(log A), each sampled
+hop either spends g > h into the even run (superconstant value
+crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
+endpoint gcd. Two open arms close the two channels. For the owning
+front to adopt, rank, or grade dead.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
+realizer of every stage-N prefix factors exactly as
+n_min(N) = D(N) + (xi_N - 1)/A(N), so subunit-carry depletion (arm A)
+and cylinder-minima growth (arm B) are one object: the least member
+xi_N of the stage-end value coset must outrun the carry. Names the
+Z_3 coset dock explicitly; the displayed arm-A configuration is dead
+by the saturation identity; the surviving word-level enemy is the
+saturated-dip schedule.
 
 ***
 
