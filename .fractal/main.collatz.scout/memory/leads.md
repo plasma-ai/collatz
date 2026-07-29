@@ -622,3 +622,22 @@ instantiation); L577 literature-flag re-point to Rozier–Terracol (withdrawn
 2605.13886); L393(b) tier-1 pass now triple-consumed (queue priority);
 pooled L577/L578/L579/L428 verify pass gains four-implementation collateral;
 face_freeze bank-symbol collision note (P vs Q_k).
+
+## 6.6 PREPARE reconciliation (marks are additive; grades untouched)
+
+Parent merge "Already up to date" (pre-merge 29a6cb7c = HEAD unchanged); no
+children, no new radio (feed unchanged since the root's 17:49Z PREPARE 1.5
+post, all reconciled at 6.5), NODE.md unchanged. Nothing upstream has moved
+since my 6.5 COMMIT: every 6.5 filing (rosetta_reset_is_pd,
+l581_band_form_U/band_form_escape, sampled_hop_dichotomy_direct + its
+load-bearing entry, the four cleared filing-debt leads, the cofactor
+sharpening) stays filed-unconsumed; the 6.5 COMMIT digest has no reply.
+Consumption marks: none possible — no merged state to read them from.
+Blocked probes: ap_recurrence_test and boxed_quadratic_leg stay blocked
+(g2p radio 4AD5B77A still unanswered; g2p.scout tranche-exhausted). Filing
+debt: none (the not-probed exemption covers the 23 ledger-only 6.5 rows,
+each carrying its named probe; rozier_terracol_import stays unfiled pending
+its probe by design). Ungraded debt: none. Dead rows: no opt-in condition
+met; all stay dead. Orientation verdict carried to PLAN: unchanged state —
+deepen standing leads (the named-probe backlog), never re-run 6.5's survey
+against the same position.
