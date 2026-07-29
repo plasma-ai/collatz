@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T16:56:17Z
+updated: 2026-07-29T17:15:13Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -25,6 +25,14 @@ the integrality residue or the priced floor buy, and the
 remaining distance is the program-reliance leg plus a
 uniform-in-m instrument consuming Delta > 0. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|return_time_census_path/]]: Open end-to-end map: the return-time census path to the G0 kill --
+cycles are the descent-threshold equality points of the corner
+window, the window census equals the word census once descent
+word-faithfulness is proved, and the whole-window kill runs as a
+certified class-level descent/budget computation priced orders of
+magnitude under the whole-window sweep and the floor buy. Lead
+language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the
