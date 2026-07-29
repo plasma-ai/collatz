@@ -12,12 +12,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-29T15:46:34Z
+updated: 2026-07-29T18:00:07Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
 
 [[g1_tower/L428_shared_break_ledger/_index|..]]
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|cofactor_divides_carry/]]: The cofactor divides the carry: gcd(m, m') | 2^g − 1 at every
+anchor hop — one substitution from THEOREM U, with the general
+window form gcd | c' inside L381's proof (cite, never re-mint).
+Freezing a mantissa m costs gap g >= log2(m+1); gap-1 hops have
+coprime mantissas; a constant mantissa at gap 1 is the trivial
+cycle. The priced replacement for the false anchor-stream reading
+of L378's zero law.
 
 [[g1_tower/L428_shared_break_ledger/leads/cross_break_rate_mint/_index|cross_break_rate_mint/]]:
 Open lead: L527's two needs — the break-ledger rate law pricing

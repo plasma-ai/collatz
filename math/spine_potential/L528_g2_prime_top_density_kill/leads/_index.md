@@ -9,12 +9,38 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T13:53:10Z
+updated: 2026-07-29T18:02:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
+(Evertse-Schlickewei-Schmidt) closes the recursive family
+qualitatively IF the consumer seam resolves anchored (bounded
+(m,s)); the five-term rank-two S-unit expansion is exact, and
+bounded m alone leaves s uncontrolled, so the seam cannot start
+in the generic zone. Standing obligations: the seam itself, the
+injectivity lemma, and the vanishing-subsum classification. Dies
+permanently if the seam resolves to the unbounded zone.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
+directly (through the sign-datum consumption and the pinch),
+so a center-gate purchase would pay both horn branches at once.
+The affine/class identity is exact at scale with the negated-class
+mutation refuted and smallness-alone confirmed universal; the
+discriminatory content -- near-critical density and the cofinal
+bounded-depth weld -- is the untested half.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rig/_index|g2p_rig/]]: Open reformulation lead, equivalent direction: an orbit is
+non-divergent iff it is eventually periodic iff shallow-pd
+recurrence is cofinal at bounded depth -- the rigidity dress of
+the divergence dichotomy, absorbing the pole into the conclusion
+and opening the rigidity toolbox on the bounded-depth horn. Both
+implications close propositionally; the priced upgrade is the
+mint plus a bounded-length realizer census, which awaits a
+finite-word pd cylinder convention.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
@@ -25,3 +51,11 @@ realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
 
 ***
+
+Four leads stand on this kill, open: the mantissa-center dictionary; the
+rigidity reformulation (g2p_rig, equivalent direction, dichotomy bridge);
+the routing observation that the shallow horn reaches the kernel-pointwise
+object directly, so one center-gate purchase pays both horn branches
+(g2p_rep_routing); and the conditional coefficient-uniform S-unit rider
+(ess_rider), alive exactly while its consumer seam can still resolve
+anchored. Adoption and ranking are the owning front's.
