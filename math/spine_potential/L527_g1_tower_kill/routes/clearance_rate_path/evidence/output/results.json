@@ -1,0 +1,65 @@
+{
+  "all_pass": true,
+  "arithmetic": "Python arbitrary-precision integers only; no floats",
+  "base_failure_counts": {
+    "A2_integer_inequality": 0,
+    "A3_tail_floor_six": 0,
+    "B_two_thirds": 0,
+    "B_witness_accounting": 0,
+    "L521e_integer_inequality": 0,
+    "attainer_is_next_pd_anchor": 0,
+    "attainer_is_pd": 0,
+    "closed_Q": 0,
+    "mantissa_record_margin_pinch": 0,
+    "pd_anchor_cap": 0,
+    "pd_block_minimum": 0,
+    "pd_score_drop_ledger": 0,
+    "window_identity": 0
+  },
+  "checks": {
+    "A2_integer_inequality": true,
+    "A3_tail_floor_six": true,
+    "B_two_thirds": true,
+    "B_witness_accounting": true,
+    "L521e_integer_inequality": true,
+    "attainer_is_next_pd_anchor": true,
+    "attainer_is_pd": true,
+    "closed_Q": true,
+    "domain_exact": true,
+    "mantissa_record_margin_pinch": true,
+    "pd_anchor_cap": true,
+    "pd_block_minimum": true,
+    "pd_score_drop_ledger": true,
+    "window_identity": true
+  },
+  "domain": {
+    "engineered_seed": "2**60 - 1",
+    "ordinary_seeds": "[1,5000)",
+    "step_cap": 100000
+  },
+  "mutation_controls": {
+    "mutation_A2_endpoint_factor_two_deleted_detected": true,
+    "mutation_B_margin_plus_one_detected": true,
+    "mutation_pd_divisor_five_to_four_detected": true,
+    "mutation_sign_site_plus_to_minus_detected": true
+  },
+  "mutation_detection_counts": {
+    "A2_endpoint_factor_two_deleted": 2163,
+    "B_margin_plus_one": 42343,
+    "pd_divisor_five_to_four": 8611,
+    "sign_site_plus_to_minus": 4517
+  },
+  "python": "3.13.12",
+  "work": {
+    "A2_windows": 42343,
+    "anchors": 69005,
+    "complete_blocks": 64005,
+    "long_seed_steps": 550,
+    "max_orbit_value_bits": 96,
+    "pd_anchors": 58325,
+    "positive_Q_witnesses": 42343,
+    "seeds": 5000,
+    "tail_floor_six_windows": 42343,
+    "times": 264810
+  }
+}

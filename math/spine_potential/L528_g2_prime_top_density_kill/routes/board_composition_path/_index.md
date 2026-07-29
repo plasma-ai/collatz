@@ -2,11 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path
 desc: |
   Open end-to-end map: the live g2 board (L565/L566/L567/L568 with
-  L343/L393/L396 beneath) composed to the G2' kill. The board as
-  stated proves L529 strength; the assembly lemma welding both faces
-  to any spine kill is minted nowhere — the map's posed sub-problem
-  of record — and the pd runway lemma legitimately weakens the
-  widest gap to its H2-scoped form. Lead language throughout.
+  L343/L393/L396 beneath) composed to the G2' kill. The board reaches
+  L528, not L529 — the CARRY face is H2-scoped, the survivor of the
+  global reading is the H1 horn (L527's target, cross-front) — with
+  the sufficiency seam held at target scope via the face-freeze
+  route, the SAT ⊆ H2 clause kernel-checked, and the pd runway lemma
+  legitimately weakening the widest gap to its H2-scoped form. Gap
+  docket g1–g10. Lead language throughout.
 tags: []
 sources: []
 status: open
@@ -26,17 +28,22 @@ An end-to-end map on the G2' kill per the map form of `wiki/anatomy.md`; the
 map asserts navigation, never standing, and its composed warrant prices the
 contiguous held prefix only (entries 1–3: minimum tier 0, scope-qualified).
 
-Two facts frame the chain. First, the DIV+CARRY board as its rows are stated
-targets L529, not L528: the DIV kill object is FLOOR (L393's reciprocal-sum
-floor, killing cofinal tameness on ALL divergent orbits), and L396's CARRY
-face is orbit-scoped never-cofinally-tame — the pd vocabulary of the target
-is consumed nowhere on the critical path (it appears in `g2_divergence/` only
-as area-chapter framing and inside the L540/L566 no-go list). The overshoot
-is sound — L529 kills L528 vacuously — but it prices the DEEP gap at L529
-strength. Second, the assembly of the two faces into any spine kill is
-recorded only as working advice with an explicit honesty rider (the area
-chapter; non-assertion clauses on L565 and L566); no ledger row at any tier
-states it.
+Two facts frame the chain. First, the DIV and CARRY objects sit at different
+scopes, and the difference is the whole of this map's relation to its target.
+The DIV kill object is FLOOR (L393's reciprocal-sum floor, killing cofinal
+tameness on ALL divergent orbits), so the DIV half is bought at a strictly
+higher price than this target needs — the H2 conjunct is unspent there, as the
+face-freeze route's second posed sub-problem records. L396's CARRY face, by
+contrast, is the never-cofinally-tame branch of the working decomposition
+**of an H2 realization** (the area chapter's frame, which L396's "Setting as
+in L325" defers to, and L566's dichotomy clause), so it is exactly `FaceCARRY`
+and this board reaches L528. The board does NOT reach L529: the survivor is
+`Div ∧ ¬H2 ∧ NT`, which `Collatz.L527.h1_iff_not_h2` identifies as the H1
+horn — L527's target, at full strength (see entry 4). Second, the assembly of
+the two faces into the shell is not this map's missing mathematics: it is the
+kernel-held `Collatz.L315.noDivergentOrbit_iff_kills`
+(`L529.statement ↔ (L527.statement ∧ L528.statement)`, standard axiom trio),
+which the root's `cross_horn_live_board` map carries as its entry 1.
 
 ## The chain
 
@@ -56,21 +63,32 @@ states it.
    tameness on a divergent orbit forces divergent reciprocal sum; (a)
    FLOOR ⟺ kill(DIV) ∧ kill(FD). Clause (d)'s two-band reduction is not
    consumed: the chain proves FLOOR outright, which subsumes kill(FD).
-4. **GAP g0 — the sufficiency seam row (unowned; the posed sub-problem of
-   record).** What must exist, one page: (i) FLOOR and kill(CARRY, L396's
-   face) imply L529's statement — hence L528's and L527's vacuously; (ii)
-   the H2-scoped variant — FLOOR, kill(CARRY-SAT(D)) for all D, and
-   kill(DEEP∩H2) imply L528's statement — with the clause SAT ⊆ H2 (a
-   bounded-depth CARRY orbit has a bounded-depth pd subsequence, since pd
-   times recur — kernel fact on L527's shell). Proof shape: excluded middle
-   on cofinal tameness; the tame branch dies on FLOOR via links 2–3; the
-   rest is L396's face; W-tameness pinned to L325(e)'s T-clock form with
-   s_0-robustness stated. Delivers: the working decomposition flipped from
-   prose advice to a held link — the only quantifier-level mathematics
-   between the board and this shell. First construction step: pose statement
-   (i); its mechanical fences (depth-descent identity, the pd forward cap,
-   the exact drift identity x_k = x_0·3^{O_k}·2^{-k}·∏(1+1/(3x_j)), all
-   exact-arithmetic checkable) are the evidence leg's first probes.
+4. **HELD — the sufficiency seam, at this target's scope (tier 0,
+   route-level, scope-qualified).** What g0 asked for at L528 scope exists:
+   the
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face-freeze
+   route]]'s frozen face theorem gives
+   `L528 ⟺ kill(FaceDIV) ∧ kill(FaceCARRY)` as quantified logic under the
+   global freeze, with its logical core machine-checked against the kernel
+   L528 shell, and its FLOOR corollary gives `kill(FaceDIV)` free. The
+   `SAT ⊆ H2` clause this chain needs is a kernel consequence of
+   `Collatz.L527.exists_isPd_iterate_ge`: an orbit whose every checkpoint
+   depth is `≤ D` realizes H2 with witness `V = D`, since pd times recur
+   beyond every index — so the bounded-depth SAT branch is inside H2 at
+   either scoping, and no scope repair is owed on the SAT lane. What this
+   link does NOT buy is a reduction: under FLOOR the `NT` conjunct is free,
+   so `kill(FaceCARRY)` and L528 are the same statement. The link certifies
+   scope coverage — no divergent H2 orbit escapes the face the CARRY program
+   attacks — and the whole of L528 then rests on that face. **Semantic
+   adoption is the owning front's** (the global-reading adoption the
+   face-freeze route names). The L529 overshoot this board's rows suggest is
+   NOT available here: it needs L527, cross-front, and admits no discount,
+   since H1 forces unbounded checkpoint depth and the survivor cell is all
+   of L527's target. The clock seam this entry used to name as its weakest
+   joint is discharged and is in any case off this path: with L325(c)'s
+   `y_p = x_0 P_p`, `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus
+   `x_p → ∞` gives `R_p → ∞` — never cofinally tame in L393's own
+   definition, on tier-1 ground, with no second clock anywhere.
 5. **HELD — L343 (tier 1) + L330 (tier 1) + L341 (tier 0), the DIV
    artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
    the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's
@@ -91,7 +109,7 @@ states it.
    door)**, with the ST-free fallback already financed — comfort margin,
    not a single point of failure.
 10. **GAP g4 — the threshold/convention pin (owner: L565's
-    `threshold_pinning` door).** Bookkeeping, closed with g1. After g0–g4:
+    `threshold_pinning` door).** Bookkeeping, closed with g1. After g1–g4:
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY
     face.
 11. **HELD — L396 (tier 0), the CARRY carrier.** The face definition and the
@@ -117,37 +135,45 @@ states it.
 14. **GAP g6 — G2/SEAM (owner: L566's `seam_gap` door).** First move is an
     owner statement.
 15. **GAP g7 — price(DRS) (owner: L566's `drs_pricing` door).** g5–g7 close
-    SAT — by SAT ⊆ H2 (g0's clause), at either scoping.
+    SAT — by the SAT ⊆ H2 clause held at entry 4, at either scoping.
 16. **HELD — L567 + L568 (tier 0), the funnel identification and the
     coset-minimum reduction.** Scope carried: identification is naming, no
     bound anywhere; windowed table author-recorded; the 13-recurrence is
     data, dying at the (149,94) rung.
 17. **GAP g8 — the windowed coset-minimum bound (owner: L568's
     `windowed_minimum_bound` door).** The widest gap. The H2-scoped
-    weakening is legitimate for this target by g0(ii): a pd time of depth
+    weakening is legitimate for this target by entry 4's held seam: a pd
+    time of depth
     ≤ V forces v2(T^{k+j}(n)+1) ≤ V + (2/3)j for all j ≥ 0 (from D3's max
     attained at 0 — value-free), so on a DEEP∩H2 orbit every depth-a hit
     needs an anchor-free runway ≥ (3/2)(a − V) and anchor gaps are forced
     unbounded: the bound need only kill deep orbits that keep producing
     budget-respecting anchors, on anchor-desert windows — strictly weaker
-    than the board's L529-strength demand, and the first place the corpus
-    can spend L528's own hypothesis.
+    than an L529-strength (global-cell) demand, and the first place the
+    corpus can spend L528's own hypothesis.
 18. **GAP g9 — the identity weld (owner: L567's `identity_weld` door;
     candidate discharge: the exchange-weld route filed on L567).**
 19. **GAP g10 — the consumption quantifier and the L401 bookkeeping
     (owner: L566's `routes/rung_quantifier_lemma`; the repair an
     out-of-tree obligation).** Fix what g8 quantifies over; until then no
-    margin is spent. g8–g10 close DEEP; with g5–g7 and FLOOR, g0 delivers
-    the kill.
+    margin is spent. g8–g10 close DEEP; with g5–g7 and FLOOR, the held seam
+    link (entry 4) composes them into this target — L528, not L529 (see the
+    framing).
 
-Ordered gap docket: g0 (of record), g1–g4 (DIV), g5–g7 (SAT), g8–g10 (DEEP).
+Ordered gap docket: g1–g4 (DIV), g5–g7 (SAT), g8–g10 (DEEP); g1 is the posed
+sub-problem of record as the first break in chain order. This map targets
+L528; L529 additionally requires L527 (cross-front, g1's — the front, not
+this docket's gap g1), and the assembly is
+`Collatz.L315.noDivergentOrbit_iff_kills`.
 
 ## The weakest joint and its probe
 
-The L325(e)–L393 two-clock tameness seam compounded with the
-L343(c)/L330(a) run-mass cashing: W-tameness is T-clock relative to a start;
-cofinal tameness is Syracuse-clock via liminf R_p; the equivalence is
-asserted in L393's setting clause, not displayed. First cheap probe
+The weakest joint is now the L343(c)/L330(a) run-mass cashing alone. The
+L325(e)–L393 two-clock tameness seam is discharged: the face-freeze route
+displays the transport in both directions and its evidence convicts both
+wrong propagation directions, and this map's own path does not need it — in
+odd-point coordinates `R_p = x_p/(x_0 P_p)` by L325(c), so FLOOR plus
+divergence gives `R_p → ∞` directly. First cheap probe
 (evidence leg, exact arithmetic): the depth-descent identity, the pd forward
 cap and pd cofinality on long certified-pd orbits, the exact drift identity
 at every k ≤ 2000 in rational arithmetic, s_0-robustness of W-tame sets, the
@@ -157,7 +183,8 @@ defect in this map, never in the cited rows.
 
 ## Sign-site
 
-g0 is sign-free assembly. The DIV face is sign-light and ghost-answering:
+The seam link (entry 4) is sign-free assembly. The DIV face is sign-light
+and ghost-answering:
 its mechanism consumes integer block occupancy and residue rigidity — input
 the ghost ray (L34, tier 1) lacks. The +1 enters the path exactly twice: the
 v2(x+1) toll distribution on the SAT branch (the twin runs on the v2(x−1)

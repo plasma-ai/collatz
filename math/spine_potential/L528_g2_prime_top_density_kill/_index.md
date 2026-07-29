@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T13:05:56Z
+updated: 2026-07-29T14:12:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -31,9 +31,18 @@ behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
 center gate (one increment pays three programs), and the generating-function
 splice's priced closure.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: end-to-end routes and reformulation
-routes to the top-density kill, per the map form of anatomy --
-the face-freeze anchor form, the board-composition path, the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|leads/]]: Leads of L528: the mantissa center dictionary -- the 2-adic center
+frame for the DIV face (depth as commitment to the -1 core,
+sign-repelled supercritical centers, the pd horizon, the
+realizability fence), orientation for the direct kill's deciding
+functional.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: the div_face_direct_kill map of record
+(L315 held, the face split at the cofinal-tameness clock, the
+direct DIV-face kill, the CARRY face), the dead
+forced_window_reduction with its three obstruction certificates,
+and four survey-filed routes awaiting the front's adoption -- the
+face-freeze anchor form, the board-composition path, the
 omega-core reformulation, and the PD word-class dictionary.
 
 ***
@@ -74,7 +83,20 @@ corpus it names]].
   pinch is ammunition for a killer, not part of the target); no tier
   rides a statement shell.
 - [x] Walled:
-  [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]].
+  [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]];
+  dead with certificates:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction]]
+  (both pointwise deciders of the windowed coset-minimum reduction refuted —
+  scale, anchor coincidence, realizability; reopening condition: a
+  non-finitary divergence-only family cut).
+- [ ] Map of record:
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
+  (rank 0 — the front's live chain: L315 held → face split at the CT clock →
+  the direct DIV-face kill {Div∧CT∧H2}=∅ via the non-finitary Ψ functional →
+  the CARRY face), with the
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary]]
+  lead carrying its orientation (depth = commitment to the −1 core;
+  supercritical centers sign-repelled; the realizability fence).
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass]]
   (rank 1, DIV face): the KS-mass closing composite, kill(S)'s single remaining
@@ -97,12 +119,23 @@ corpus it names]].
 
 **Next:**
 
-1. Land the KS-mass composite -- closing the DIV face on all divergent
+1. The direct DIV-face kill on the map of record: formulate the Ψ
+   commitment functional over the sign-repelled center family (the
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|map]]'s
+   entry-3 gap, the door-bar object) and run its standing kill battery —
+   the convergent-realizer, creature, and twin legs.
+2. The face-split adoption read the iteration the freeze route reaches this
+   ladder — anchor-reading = global-reading at the CT level, adopted on the
+   record or challenged.
+3. Land the KS-mass composite -- closing the DIV face on all divergent
    orbits, with the same purchase paying the kill(FD) cell through the
    exact factorization.
-2. Work the CARRY face's four gaps, the three bounded-branch gaps
+4. Work the CARRY face's four gaps, the three bounded-branch gaps
    first.
-3. Any increment on the coset-minimum center gate -- the hardest and
-   highest-leverage single purchase on the front.
-4. Pay down the zeta splice's priced closure: the verification debt,
+5. Any increment on the coset-minimum center gate -- the hardest and
+   highest-leverage single purchase on the front, now priced against the
+   non-finitary fence on
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|the
+   windowed_minimum_bound door]].
+6. Pay down the zeta splice's priced closure: the verification debt,
    the rotation-constant budget, the open full-family leg.

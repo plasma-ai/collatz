@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/evidence
+name: g1_tower/L577_anchor_clearance_reduction/evidence
 desc: |
   Machine evidence for the anchor-clearance reduction: exhaustive
   exact-integer checks of the anchor-only record form of pd, the
@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T10:00:00Z
+updated: 2026-07-29T14:30:41Z
 ---
 
-# spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/evidence
+# g1_tower/L577_anchor_clearance_reduction/evidence
 
-[[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|..]]
+[[g1_tower/L577_anchor_clearance_reduction/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/evidence/main.py|main.py]]:
+[[g1_tower/L577_anchor_clearance_reduction/evidence/main.py|main.py]]:
 The weakest-joint probe: six exact-integer checks of the reduction's own
 statements plus six mutation controls (fourteen recorded booleans -- the tail
 truncation and the domain-size guard emit their own) -- exit 0 = every check
