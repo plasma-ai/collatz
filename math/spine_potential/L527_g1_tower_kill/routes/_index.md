@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T19:21:32Z
+updated: 2026-07-29T20:30:49Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -40,6 +40,15 @@ along the map's own docket (Fork B, the pd-anchor fixed-target
 face, sufficient with zero bridge; Fork C, the sparse-excursion
 complement, gap g2's territory). Serves g1. Posed: the
 word-functional truncated system with integer realizability.
+
+[[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
+assembly; the anchor-clearance equivalence; THEOREM U's telescope;
+the linear record-decay ceiling) runs to a gap exactly one induced
+hop wide -- the first-attainer financing law makes H1 a
+nearest-neighbor demand on consecutive pd anchors, split into a
+lower law (forced payment) and an upper law (the kill), with two
+machine-derived constraints any upper law must clear. Bounds
+nothing; lead language throughout.
 
 ***
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:48:12Z
-updated: 2026-07-29T20:15:00Z
+updated: 2026-07-29T20:26:36Z
 ---
 
 # leads
@@ -36,7 +36,14 @@ never silently disappears.
 
 All 11.1 rows carry the survey-wide PIN-DEVIATION flag (opus pinned,
 fable-5 served, 8/8 systemic, upgrade-direction; parent radioed P7
-6028A734, ruling pending) — grades below stand on the artifacts, which are
+6028A734, ruling pending → RESOLVED 11.3: parent ruling 6A4D6F23 ACCEPTS —
+the 11.1 leads stand exactly as graded, PIN-DEVIATION flags retained on
+every manifest row; grounds: systemic platform-level deviation,
+upgrade-direction with effort held, decisive arithmetic independently
+re-run or source-carried; canon note adopted — Workflow agent() serves the
+session model regardless of per-call pin, recorded rows are the only
+model-identity authority, consistent with root 1.4's fleet-wide scout pin
+ruling) — grades below stand on the artifacts, which are
 model-independent exact arithmetic and fetched sources.
 
 | name | idea | grade | lens | opt-in | refine | consumed |
@@ -84,8 +91,13 @@ model-independent exact arithmetic and fetched sources.
 
 All 11.2 rows carry the PIN-DEVIATION flag (opus pinned, fable-5 served,
 6/6, run wf_453c806b-889 — recurrence of P7 6028A734, radioed B1D5F22B,
-ruling pending); grades stand on artifacts (exact arithmetic + fetched
-sources). EXPERIMENT record: `tmp/experiment/SUMMARY.md` + AUDIT.json
+ruling pending → RESOLVED 11.3 by extension: ruling 6A4D6F23 replies to
+6028A734 and its grounds are expressly systemic ("the deviation is
+systemic and platform-level"; "future fan-out seeds from this pen will not
+rely on agent() pins for identity"), covering the identical 6/6 recurrence
+B1D5F22B; no separate reply received — flags retained, grades stand;
+parent may contradict at MANAGE); grades stand on artifacts (exact
+arithmetic + fetched sources). EXPERIMENT record: `tmp/experiment/SUMMARY.md` + AUDIT.json
 (P1 survived-probe at million-seed scale; P2 falsified-as-probed with the
 missing purchase localized). Parent directive 3FC27D7C honored: sparse crew
 owns import-row transcription; the S-unit novelty check is a blocking
@@ -126,6 +138,20 @@ diophantine_window_repulsion regraded by additive row below.
 | ergodic_shrinking_target | shrinking-target build without height slots | dead (CUT-AT-PLAN) | re-walks K1/E3 | the published height-restricted theorem (03's sweep: still unmet) | | |
 | chang_companion_pass | arXiv 2603.11066 primary-source pass (233pp) | dead (CUT-AT-PLAN; deferral) | serves no live filing this iteration | any filing that consumes Chang's residue-tree machinery (conditional_residue_trees probe) | | standing docket debt |
 | sparse_recurrence_repose | re-posing L579's sparse-recurrence extension | dead (CUT-AT-PLAN; deferral) | parent has not consumed 11.1's bounded_type_hop_ceiling filing | parent consumption or a MANAGE re-aim | | |
+
+## Tranche state (after 11.3 — the next PLAN's budget-feasibility input)
+
+TRANCHE EXHAUSTED for full iterations: $450 cap; recorded spend ≈ $335.3
+through 11.3 REVIEW (registry $323.53 at 11.3 PREPARE start + $11.78 in
+11.3 step rows) plus 11.3's COMMIT tail; reserve $45. Plannable remainder
+(< ~$70) is below the cheapest recorded full iteration ($150.77 at 11.1;
+$171.17 at 11.2) — NO new fan-out may launch until the parent re-arms a
+fresh tranche or retires the scout (MANAGE call; exhaustion radioed
+AE125688 at 11.3 PREPARE, restated in 11.3 COMMIT's parent note). Until
+then every iteration is the 11.3 shape: no-launch SURVEY, stand-down
+EXPERIMENT, confirm-clean REVIEW, terminal-clean COMMIT. First funded
+survey question on re-arm: the blocking S-unit novelty pass (3FC27D7C);
+then the not-probed placeholders (rows above) as licensed probe targets.
 
 ## Evidence notes (11.1)
 

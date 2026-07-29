@@ -8,13 +8,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:00:00Z
-updated: 2026-07-29T15:00:00Z
+updated: 2026-07-29T20:26:36Z
 ---
 
 # orientation_events
 
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
+
+## 11.3 — SYNC read-flag miss (minor): read-but-important inbox rows skipped
+
+The 11.3 PREPARE brief directed SYNC to read the P7 ruling thread for
+replies ("SYNC should read the thread for replies with this context"). Both
+parent directives (6A4D6F23, the P7 ACCEPT ruling on the pin deviation;
+3FC27D7C, the P6 steering with the blocking S-unit novelty pass) were
+already marked read before SYNC's listing — `fractal radio messages` showed
+"0 unread (2 total)" — and SYNC stopped at the unread count plus the feed
+scan without opening the two read-but-important rows. REVIEW recovered them
+the same iteration (via the detached EXPERIMENT record's mention) and booked
+the ruling resolution in `leads.md`, so nothing was lost. Gap to carry: a
+read mark is not a consumed mark — SYNC's check must open rows the brief
+names regardless of unread status. First occurrence — not yet a pattern.
 
 ## 11.2 — SURVEY fan-out pin deviation RECURRED (2nd occurrence, now a pattern)
 
