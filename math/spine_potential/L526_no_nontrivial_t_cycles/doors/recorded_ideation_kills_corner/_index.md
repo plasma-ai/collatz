@@ -39,7 +39,18 @@ against the brute sweep's 2^73.87. Scope: word-census inversion
 sieves at the corner. Opt-in: none at this design point; the
 floor price it lost to is carried on
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
-corner window's own pricing]].
+corner window's own pricing]]. Sharpened by the exact
+anticorrelation fence: the wall's cost is not per-word
+(closed-form strata are free) but the low-pattern count --
+depth-d coverage needs one certified residue per admissible low
+pattern, C(cut, d) of them, while the word count bought shrinks
+like K^{-(d-1)}
+([[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]'s
+route fence). The rough "brute sweep 2^73.87" scale is superseded
+by the measured prices on
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the
+window_minimum_sweep lead]] (window sweep 2^73.2; full raise
+~2^74.5).
 
 **Uniform tail artillery.** Two uniform-in-m analytic closers
 atop the proven corner reduction: two-log effective bounds
