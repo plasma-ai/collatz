@@ -15,6 +15,18 @@
   `math/g2_divergence/div/L325_divclose_equivalence_package/_proof.md`,
   `math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md`, and
   `math/g2_divergence/div/L326_mod3_sieved_packing_cap/_proof.md`.
+- **Frozen L571 paths read:**
+  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md`,
+  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md`, and the
+  complete code tree
+  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/`
+  (`_index.md`, `main.py`).
+- **Frozen L571 dependency-fit paths read:**
+  `math/g0_cycles/L167_marf_no_decrease_certificate/_index.md`,
+  `math/g0_cycles/L167_marf_no_decrease_certificate/_proof.md`, and its
+  complete `evidence/` tree (`_index.md`, `main.py`, `util/marf.py`).
+  The frozen `tools/` tree was separately extracted from the same pin solely
+  as the runtime dependency of those author drivers.
 
 All claim and dependency bytes were obtained by `git archive` from the pin.
 No `math/` working-tree copy was used.
@@ -47,6 +59,18 @@ The first-PLAN and filing-time `fractal radio subs --json` outputs were both
 `[]`; no subscription was removed or added.  Inbox metadata was listed but no
 message body was opened.  The UUID log is empty: both listings reported zero
 messages (`[]`).  The inbox seal therefore remained intact.
+
+The Lot 2 continuation repeated all four isolation checks from printed output.
+`git status --porcelain=v1` at PREPARE was empty; at filing it named only this
+verifier's seed files.  The merge log still had zero rows, the merge-base still
+printed `f372071c8d662b6387106d16d5453362d52dcf81`, and the pin still resolved.
+Fresh `git archive` extraction produced the complete L571 and L167 trees
+(15 files before the separately extracted frozen `tools/` runtime).  The
+normalized frozen L571 statement was found verbatim in NODE.md: 5,165
+characters with SHA-256
+`b030e882e1c22e8c21529b66d3bb6d92b313205eebf9e4b22919d67260b0ed0e`.
+The continuation's subscription and inbox metadata outputs were again `[]`;
+there are still no inbox UUIDs to log.
 
 ## Lot 1 (L581) — restatement
 
@@ -277,6 +301,219 @@ arithmetic promise).  The statement may be repairable by adding a genuine
 irrational-rotation/record proof or by narrowing/removing the corollary, but
 that proof is not in the frozen artifact.
 
+## Lot 2 (L571) — restatement
+
+The underlying shortcut family is
+\[
+T_{q,c}(x)=
+\begin{cases}
+x/2,&x\text{ even},\\
+(qx+c)/2,&x\text{ odd},
+\end{cases}
+\qquad q\text{ odd},\quad c\in\{-1,+1\},
+\]
+and its odd-to-odd Syracuse aggregation divides \(qx+c\) by its exact
+2-adic valuation.  Clause (i) says that, after \(i\) odd blocks, the exact
+affine identity
+\[
+n_i2^{A_i}=q^i n_0+
+c\sum_{j<i}q^{i-1-j}2^{A_j}
+\]
+makes every odd-modulus orbit label a function of the initial label and the
+exact exponent word.  This is explicitly finite-depth and includes negative
+odd starts.
+
+Clause (ii) gives a self-contained dyadic price sheet for the CLIMB, DESC,
+JUMP_X1, and JUMP_X witness families, including the corrected \(K=1\)
+EVEN3X1 member price: at \(T=7\) its union is \(170\bmod512\), density
+\(1/512\), and the five-family total is \(13/512\).  Clause (iii) uses CRT to
+say an odd-modulus label cannot erase a dyadic AP family, and uses upper
+natural density zero to retain arbitrarily large members of every such AP.
+Clause (iv) transports the priced families to \(3x-1\) by negation and proves,
+separately for each \((q,c)\in\{3,5,9\}\times\{\pm1\}\), that parity words are
+in bijection with classes modulo \(2^s\), with all-ones anchor
+\(-c(q-2)^{-1}\).
+
+Clause (v) imports the MARF language and Farkas closure of L167.  Thus its
+unqualified MARF quantifier inherits L167's arbitrary finite set \(U\) of
+legal linear-form observables, while \(K\in\{1,\ldots,12\}\) and
+\(m\in\{0,2,4\}\).  It claims that, for both \(3x+1\) and \(3x-1\), no such
+MARF decreases uniformly outside any upper-natural-density-zero exceptional
+set.  No \(q=5,9\) decrease kill is asserted.
+
+## Lot 2 (L571) — checklist
+
+1. **“Almost all” upgraded to “all”: not applicable.**  The exceptional-set
+   hypothesis is explicitly upper natural density zero.  The defect below is
+   an incomplete witness-family inventory, not an almost-everywhere premise
+   silently removed.
+2. **Induction presupposing termination: passes.**  The affine induction is on
+   a fixed finite odd-block depth, and no stopping-time induction occurs.
+3. **Probabilistic or averaging heuristic as proof: passes.**  Every surviving
+   arithmetic clause is deterministic and exact.
+4. **Circular use of a Collatz-equivalent assertion: passes.**  L167 is an
+   expressiveness theorem about a potential class, not an assumption of orbit
+   termination.
+5. **Exceptional sets dropped from density arguments: fails at the general-\(U\)
+   boundary.**  L571 proves that its four standard AP families and the
+   \(K=1\) compound family survive outside \(E\).  L167 explicitly requires
+   additional per-form families for window-tuned observables, but L571 neither
+   proves those families are positive-density APs nor otherwise proves that
+   they retain witnesses outside arbitrary \(E\).
+6. **2-adic conjugacy misuse: passes on the stated standard families.**
+   Negation is applied to integer residue classes, with residues negated and
+   moduli fixed; the direct twin census reproduced it.  The missing
+   general-\(U\) survival argument affects both signs rather than validating a
+   false conjugacy transport.
+7. **Finite verification used beyond base-case coverage: passes for the
+   retained clauses.**  The author driver is finite, but the affine, scaling,
+   CRT, and density conclusions have symbolic proofs.  It accurately says the
+   arbitrary-\(E\) implication is not machine-established.
+8. **Relaxed/averaged convergence substituted for the orbit: not applicable.**
+   The claim concerns pointwise MARF increments on actual shortcut windows.
+9. **Model-class transport instead of entailment: not applicable.**  No
+   axiom-system classification is used.
+10. **Infinite-family uniformity from finitely many instances: passes for
+    clauses (i)–(iv).**  Their all-depth and all-\(s\) assertions are proved
+    algebraically, not extrapolated from the evidence bounds.  The verdict
+    failure instead comes from a named family class absent from that proof.
+11. **Consequence sentences are claim surfaces: fails.**  The sentence
+    asserting the s4/s4b BAR conclusion invokes the whole L167 MARF class, but
+    its proof's statement that “every inequality” is witnessed off \(E\) is
+    unsupported for the window-tuned-\(U\) branch that L167 itself separates.
+12. **Sequence quantifiers carry inventory bounds: fails.**  The claim
+    inventories only four standard witness families plus EVEN3X1.  Its
+    universal MARF quantifier ranges over arbitrary finite \(U\), whose
+    window-tuned members require per-form augmented families not present in
+    that inventory.
+13. **Reproducibility notes are claims: passes.**  Frozen L571 reran with 12
+    printed checks; frozen L167 reran with 23, including the stated 32/32
+    certificate total.  Exact arithmetic and the reported corrected residue
+    and densities reproduced.
+14. **Verdict words spelled in full: passes for this report.**  The required
+    full wording occurs in the verdict section.
+15. **Certified-bracket functions fail loudly: not applicable.**  Neither
+    claim-bearing driver uses a capped numerical enclosure routine.
+16. **Harness leg with no failing input: passes for the verifier legs.**  The
+    affine leg detects a corrupt carry and wrong anchor; the ledger leg detects
+    the old compound price, a wrong residue, and a deleted family; the
+    citation-fit leg turns red when given a synthetic augmented-family
+    AP-survival discharge, a U_PRIMARY scope restriction, or a tuned
+    observable offset by one.
+
+## Lot 2 (L571) — weakest steps
+
+1. **Affine collapse and the per-family word bijections (survived).**  The
+   recurrence
+   \(n_{i+1}2^{A_i+a_i}=q(n_i2^{A_i})+c2^{A_i}\) proves the displayed
+   carry identity by induction.  Reduction modulo odd \(M\) is legitimate
+   because \(2^{A_i}\) is a unit.  For the shortcut parity map, a length-\(s\)
+   word class lifts uniquely: of the two lifts modulo \(2^{r+1}\) of a class
+   modulo \(2^r\), exactly one has the next prescribed parity.  The independent
+   leg checked 3,072,000 identity/label instances, including negative starts,
+   and constructed 24,576 classes by this lifting primitive.  The six maps
+   were individually bijective and pairwise distinct.
+
+2. **Price sheet, disjointness, and standard-family survival (survived).**
+   Scaling \(y\equiv a\pmod{2^s}\) by \(2^k\) produces one class modulo
+   \(2^{k+s}\), so the parameter-to-member factor is unavoidable.  Direct
+   complete-period set censuses reproduced every displayed representative
+   price, \(170\bmod512\), \(1/512\), and \(13/512\).  Since every recovered
+   class has power-of-two step, CRT gives exactly one occurrence of every
+   label modulo odd \(M\) in each \(M\)-member block.  If a zero-upper-density
+   set contained a tail of one of these APs, its upper density would be at
+   least that AP's positive density, a contradiction.  Thus the off-\(E\)
+   extension is valid for these inventoried families.
+
+3. **Transporting the whole L167 closure off \(E\) (did not survive).**  L167's
+   standard JUMP_X1 family supplies the pure recession inequality C3 only when
+   the other reads are pinned as \(t\) varies.  L167 explicitly records that
+   this fails for \(u_K(x)=x+2^K\) and invokes a per-form augmented family.
+   L571's Theorem 12 instead moves directly from survival of its Lemma 5
+   families to “every inequality of L167's system,” without supplying the
+   augmented family, its residue class, or its survival outside \(E\).
+   L167's tiered no-\(E\) conclusion alone cannot imply the weaker
+   off-\(E\) decrease impossibility.
+
+## Lot 2 (L571) — strongest attack
+
+Fix \(K\ge1\), \(t>K\), and
+\[
+y=2^t(2w+1)-1,\qquad x_0=2^K y.
+\]
+The standard JUMP_X1 window consists of \(K\) even steps and ends at \(y\).
+For the ordinary trailing-ones read,
+\[
+D_{x+1}=v_2(y+1)-v_2(x_0+1)=t.
+\]
+Now choose the legal L167 observable \(u_K(x)=x+2^K\).  Directly,
+\[
+v_2(u_K(x_0))=v_2(2^K(y+1))=K+t,\qquad
+v_2(u_K(y))=0,
+\]
+so
+\[
+D_{u_K}=-(K+t).
+\]
+Varying \(t\) therefore gives recession direction
+\(e_{x+1}-e_{u_K}\), not \(e_{x+1}\).  In particular
+\(\beta_{x+1}=\beta_{u_K}=1\) satisfies the actual slope inequality with
+equality, while the pure C3 inference \(\beta_{x+1}\le0\) would reject it.
+
+This is not an invented objection to L167.  Its frozen proof explicitly says
+that window-length-tuned forms make the standard generic target impossible,
+that the linear program loses C3, and that a per-form family augmentation is
+required (`_proof.md:160-170`).  The frozen L167 evidence independently prints
+only the exclusion: \(u_K\) reads \(t\)-deep on every JUMP_X1 start.  L571's
+off-\(E\) proof, however, names only the standard four AP families and the
+\(K=1\) compound family (`_proof.md:311-326`); neither “window-length-tuned”
+nor “per-form family augmentation” occurs anywhere in it.
+
+The preserved citation-fit leg constructed 3,072 such windows over
+\(K=1,\ldots,12\) and found the exact slope pair \((+1,-1)\) every time.  A
+synthetic proof text supplying an AP-tail survival result for the augmented
+family made its gap detector fail, a synthetic U_PRIMARY restriction removed
+the attacked scope, and changing \(u_K\) to \(x+2^K+1\) destroyed the
+collision, so the leg is not decorative.
+
+Thus, even granting L167 in full at its live standing, its theorem rules out a
+decrease valid on *all* sufficiently large integers.  L571 claims more:
+impossibility after an arbitrary density-zero exceptional set is removed.
+That extension requires survival of every witness-family type on which L167's
+closure depends.  It is proved for the standard/U_PRIMARY branch and left
+unproved for the explicitly separated window-tuned branch.  Restricting \(U\)
+to U_PRIMARY (or to L167's scale-independent genericity scope), or proving that
+every per-form augmentation contains a positive-density AP tail, would repair
+this attack; neither restriction nor proof is in the pin.
+
+## Lot 2 (L571) — dependency check
+
+At filing time the mandated command
+`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` read parent commit
+`dc7eab8c759a9aad567565a1301e03056373abae`.  Its printed row gives **L167**
+status `proved`, tier 1, with no `standing: stale` mark and no dependencies.
+L571 consumes L167's MARF definition, witness-system boundary, and Farkas
+closure.  L204 is mentioned only to contrast its false parameter price and is
+not consumed; L491, L48, and L70 are standing-page corroboration, not proof
+premises.  There is no batch-internal dependency in this lot.
+
+Contract part (e) therefore passes without dual reading.  The finding remains:
+L167's live theorem has the all-\(x\) quantifier, while L571's new
+off-exceptional-set conclusion needs a local witness-family survival argument
+that the dependency does not state and L571 does not supply for arbitrary
+finite \(U\).
+
+## Lot 2 (L571) — verdict
+
+**refuted-as-stated.**  Clauses (i)–(iv), the corrected compound price, and the
+off-\(E\) extension for the standard/U_PRIMARY witness inventory survived.
+The whole pinned clause (v), however, quantifies over the unqualified L167 MARF
+class and therefore arbitrary finite \(U\).  L167 itself separates
+window-tuned forms as requiring augmented witness families; L571 neither
+restricts them away nor proves those augmented families survive the removed
+density-zero set.  Its assertion that the four/five inventoried families
+reassert “every inequality” is consequently an unproved load-bearing step.
+
 ## Harness index
 
 Bootstrap (from the worktree root):
@@ -338,3 +575,69 @@ git archive f372071c8d662b6387106d16d5453362d52dcf81 \
 `harness/lot1_l581/README.md` records disjointness, every failing input, and
 the same commands.  `harness/lot1_l581/runtime.txt` records the executed
 CPython version and the empty third-party dependency set.
+
+Lot 2 bootstrap (from the worktree root):
+
+```sh
+NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+python3 -m venv "$NODE/tmp/venv"
+"$NODE/tmp/venv/bin/pip" install \
+  'typer==0.27.0' 'plasma-wiki==1.2.0'
+mkdir -p "$NODE/tmp/artifact"
+git archive f372071c8d662b6387106d16d5453362d52dcf81 \
+  math/wall/wallb/d4_d5/L571_affine_collapse_repair \
+  math/g0_cycles/L167_marf_no_decrease_certificate \
+  tools \
+  | tar -x -C "$NODE/tmp/artifact"
+```
+
+- `harness/lot2_l571/affine_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  "$NODE/tmp/venv/bin/python" \
+    "$NODE/harness/lot2_l571/affine_attack.py" \
+    --depth 24 --radius 4095 --lift-depth 12
+  ```
+
+- `harness/lot2_l571/ledger_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  "$NODE/tmp/venv/bin/python" \
+    "$NODE/harness/lot2_l571/ledger_attack.py" \
+    --representative 1 7 --representative 2 8 --representative 4 10 \
+    --max-layer-depth 12
+  ```
+
+- `harness/lot2_l571/citation_fit_attack.py`
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  ART="$NODE/tmp/artifact"
+  "$NODE/tmp/venv/bin/python" \
+    "$NODE/harness/lot2_l571/citation_fit_attack.py" \
+    --l571-index \
+      "$ART/math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md" \
+    --l571-proof \
+      "$ART/math/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md" \
+    --l167-proof \
+      "$ART/math/g0_cycles/L167_marf_no_decrease_certificate/_proof.md" \
+    --max-k 12 --t-count 4 --w-count 64
+  ```
+
+- Frozen author evidence baselines:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+  ART="$NODE/tmp/artifact"
+  PYTHONPATH="$ART/tools" "$NODE/tmp/venv/bin/python" \
+    "$ART/math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py"
+  PYTHONPATH="$ART/tools" "$NODE/tmp/venv/bin/python" \
+    "$ART/math/g0_cycles/L167_marf_no_decrease_certificate/evidence/main.py"
+  ```
+
+`harness/lot2_l571/README.md` records the independent primitives,
+exact-arithmetic discipline, every failing input, and the same commands.
+`harness/lot2_l571/runtime.txt` records the executed CPython version and
+frozen-author runtime pins.

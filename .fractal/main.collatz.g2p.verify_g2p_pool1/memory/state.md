@@ -18,15 +18,19 @@ updated: 2026-07-29T22:26:59Z
   Harness preserved at `harness/lot1_l581/` (four legs + README with rerun
   commands and failing inputs); venv bootstrap and extraction commands are in
   the report's Harness index.
-- **Lot 2 (L571): next.** Affine collapse repair — the big five-clause card;
-  L167 cited at tier 1 is the citation-fit surface; twin (3,-1) and family
-  q in {3,5,9} clauses need their own legs.
-- **Lot 3 (L564) then Lot 4 (L563):** wallk pair, L564 before L563 (staging
+- **Lot 2 (L571): filed.** The report records the exact arithmetic clauses
+  that survived and the load-bearing general-finite-\(U\) scope gap in clause
+  (v): L167 requires per-form witness augmentations for window-tuned reads,
+  while L571 proves off-exceptional-set survival only for its standard
+  four/five-family inventory. Harness preserved at `harness/lot2_l571/`
+  (incremental word lifting, direct-definition ledger census, and citation-fit
+  attack, each with mutation controls).
+- **Lot 3 (L564): next; then Lot 4 (L563).** Wallk pair, L564 before L563 (staging
   order); heavy census compute (depth 55 / minima to 53) — budget the
   disjoint legs accordingly.
 - **Lot 5 (windowed table):** independent 18-point recomputation per the
-  L568 window conventions + `doors/windowed_table_pass` spec; machine-
-  readable table + generator + disjoint reproduction leg; final iteration
+  L568 window conventions + `doors/windowed_table_pass` spec;
+  machine-readable table + generator + disjoint reproduction leg; final iteration
   also assembles the report, radios the per-lot verdict summary to the
   commissioning parent at priority 7, and fires the finish.
 
