@@ -56,7 +56,7 @@ status: proved
 tier: 1
 depends_on: [L328, L376]
 created: 2026-07-23T23:00:57Z
-updated: 2026-07-23T23:05:00Z
+updated: 2026-07-29T17:42:30Z
 ---
 
 # g1_tower/L381_u2_collar
@@ -89,6 +89,8 @@ validation with exact borderline decisions, the exception census, the ledger
 dictionary and K5/R/Q/LOCK legs on harvested T-orbit windows with negative
 controls, the BD amplifier battery through 10^105, the equal-delta lattice, and
 the K5 benchmark bracket. 20 checks; ~13 s default, ~6 s --quick, ~46 s --full.
+
+[[g1_tower/L381_u2_collar/leads/_index|leads/]]: ...
 
 ***
 

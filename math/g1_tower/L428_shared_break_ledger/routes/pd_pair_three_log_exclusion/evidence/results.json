@@ -1,0 +1,66 @@
+{
+ "checks": {
+  "B_cap": true,
+  "E_budget": true,
+  "H_le_E": true,
+  "L578a_pd_cap": true,
+  "R0_canonical_witness": true,
+  "R1_criterion": true,
+  "X_tail": true,
+  "depth_step": true,
+  "eps_bracket": true,
+  "escape_schedule": true,
+  "pair_ledger": true,
+  "tau_budget": true
+ },
+ "controls": {
+  "mut_carry_reversed_fires": true,
+  "mut_nonpd_cap_necessity_fires": true,
+  "mut_plus_one_dropped_fires": true,
+  "mut_witness_next_anchor_fires": true
+ },
+ "escape": {
+  "bank_bits": [
+   2765,
+   2764,
+   2764,
+   2764,
+   2765,
+   3965,
+   4002,
+   4041,
+   4080,
+   4119
+  ],
+  "growth_visible": true,
+  "ledger_failures": 0
+ },
+ "fails": {
+  "B_cap": 0,
+  "E_budget": 0,
+  "H_le_E": 0,
+  "L578a_pd_cap": 0,
+  "R0_canonical_witness": 0,
+  "R1_criterion": 0,
+  "X_tail": 0,
+  "depth_step": 0,
+  "eps_bracket": 0,
+  "pair_ledger": 0,
+  "tau_budget": 0
+ },
+ "muts": {
+  "carry_reversed": 76196,
+  "nonpd_cap_violations": 15685,
+  "plus_one_dropped": 76196,
+  "witness_next_anchor": 9428
+ },
+ "work": {
+  "anchors": 551420,
+  "cases": 2104,
+  "floor_windows": 76196,
+  "max_t": 316,
+  "pd_anchors": 114935,
+  "pd_pairs_posQ": 76196,
+  "t100_windows": 29662
+ }
+}

@@ -102,11 +102,15 @@ hops form a window contradicting (iii). ∎
 both `g_n` and `m_n` were bounded on an infinite tail, (iv) fires — so
 `limsup max(g_n, m_n) = ∞`. Quantitatively: a gap-`<= G` stretch of length
 `> ceil(B/2)^2·G` with mantissas `<= B` forces its first depth
-`<= max(D_0(G,B), G, d*(G,B))`, and `d*(G,B)` grows as `~ 0.42·ceil(B/2)^2·G`
-(the threshold where the exponential passes the linear side, with
-`log2 L3^{P+1} ~ 0.6438·P·(1/log2 3)` — the constant is certified in the
-evidence); solving for `B` gives the first-depth reading: sustaining such a
-stretch from first depth `d` needs `B > c·sqrt(d/G)` with explicit `c`.
+`<= max(D_0(G,B), G, d*(G,B))`, and `d*(G,B)` grows as `α·P + o(P)` with
+`P = ceil(B/2)^2·G` and `α = log_3(log_2 3) ≈ 0.4195` at fixed `B` (the
+threshold where the exponential passes the linear side; certified brackets
+from `3/2 < L3 < 8/5`). The threshold itself is `max(D_0, G, d*)`, and no
+inventory-free asymptotic holds for it (at `B = 1` the `D_0` term dominates
+by a factor ≈ 4). Inverting on inventories where the `d*` term dominates
+gives the first-depth reading: sustaining such a stretch from first depth `d`
+needs bank `B` on the order of `sqrt(d/(α·G))`; the explicit-constant form of
+that inversion is not carried by this claim.
 Nothing here bounds the depth a shorter stretch can reach — by (ii) depth
 multiplies by `~L3` per hop, so reached depth grows geometrically in stretch
 length.

@@ -1,0 +1,170 @@
+{
+ "audit": {
+  "cert_fail_and_k5value": 35,
+  "exact_off_fiber": 0,
+  "exact_on_fiber": 35,
+  "exponent_too_large_to_decide": 0
+ },
+ "audit_rows": [
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:113",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:226",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:267",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:301",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:401",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:452",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:475",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:534",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:535",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:602",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:633",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  },
+  {
+   "E": 1,
+   "H": 1,
+   "O": 1,
+   "label": "ord:713",
+   "mA": 57,
+   "mB": 43,
+   "min_even": 170,
+   "verdict": "ON fiber",
+   "xA": 113,
+   "xB": 85
+  }
+ ],
+ "failures": {
+  "cprime_odd": 0,
+  "ledger": 0,
+  "ledger_hopsum": 0,
+  "mut_carry": 0,
+  "mut_plusone": 0
+ },
+ "mutation_inflated_constant_escape_count": 397529,
+ "ok": true,
+ "work": {
+  "cases": 2355,
+  "escape": 194397,
+  "escape_and_k5value": 35,
+  "onfiber_certified": 428223,
+  "pairs": 622620
+ }
+}

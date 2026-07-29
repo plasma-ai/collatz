@@ -57,7 +57,16 @@ statement: |
   3^5 = 243 < 256 = 2^8), hence tau < 90X + 45/ln 2 + 15 and
   Q_r <= 3·log2 x_e + 3 + 3/(2 ln 2) + (1/2)·log2(90X + 45/ln 2 +
   15), i.e. 3·log2 x_e + O(log log x_e) with the displayed
-  constants. (e) THE DEMAND SIDE (under the tower horn H1, in its
+  constants. Part (d) is read at O >= 1 (its packing step consumes
+  log2 O via the L134(iii) span form, an O >= 1 estimate). The O = 0
+  boundary — witness windows with NO odd step — is admitted by
+  positive-clearance windows (witness family: gap-1 near-critical
+  windows, where the window is the single even step of the gap;
+  executed examples on the rank-1 door's repaired clause 1) and
+  carries the direct (b)-form with eta~ = 0: Q_r <= 3(log2 x_e + 1)
+  − 5E, i.e. tau = E < (3/5)(log2 x_e + 1) — no log2 O term and no
+  packing constant. Every display of (d) quantifies over windows
+  with O >= 1 only. (e) THE DEMAND SIDE (under the tower horn H1, in its
   TENDING form only): H1 holds iff Q_r -> infinity along pd anchors
   (L577's leg (E)). Then, eventually always at every pd anchor:
   d >= Q_r/5 -> infinity; D = (Q_r + 2·tau)/3 > (2/3)·tau — a
@@ -136,8 +145,24 @@ reproduced on an independent implementation over a battery including the
 
 Proved, tier 0 — author-recorded this front; walked and re-derived on two
 independent in-front implementations; no independent fresh-context pass yet
-(the pooled verify docket with L577, L579, and the repaired L428 is staged at
-the commission's trigger). Negative knowledge recorded beside the caps: the
+(the pooled verify docket with L577, L579, L580, and the repaired L428 is
+staged at the commission's trigger).
+
+**Scope note on leg (e) — the canonical witness is per-anchor, not
+H1-conditional.** At ANY pd anchor `r` with `Q_r > 0`, on ANY positive
+orbit, the earliest attaining witness of the clearance's closed maximum is
+exactly the next pd anchor — four lines from L577(B)'s positional
+criterion (the earliest attainer is pd by maximality; an earlier pd anchor
+would attain earlier by the criterion run backwards; no anchor lies inside
+the odd run). Leg (e) states the canonical-witness reading "under H1" only
+because there it is combined with eventual positive clearance; H1 buys
+"eventually every", never the identity itself. Hence
+`Q_n = 3δ_{n+1} − 2τ_n` and legs (c)/(d)'s witness-window budgets, where
+their own hypotheses hold, price the consecutive-pd window per-anchor.
+Machine-checked (with the "next anchor instead of next pd anchor" mutation
+control firing) in the
+[pd_pair_three_log_exclusion route's evidence](../L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+and on the map's evidence (the canonical-witness check). Negative knowledge recorded beside the caps: the
 record-drop currency is the clock (the score identity S_n − S_{n+1} =
 2(delta_n + tau_n) + 3(delta_n − delta_{n+1}) makes descent 2 per elapsed
 step identically, against a demand rate c < 2, certificate 3 > 2) — so
@@ -158,6 +183,12 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 
 **Next:**
 
-1. The pooled verify pass (with L577, L579, and the repaired L428).
-2. Compose with [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s
-   bank-churn law toward the door bar's phi(Q) demand.
+1. The pooled verify pass (with L577, L579, L580, and the repaired L428).
+2. The composition with
+   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s bank laws
+   is filed: the per-anchor payment display and the exact increment
+   ledger live as the rank-1 door's price displays (with their committed
+   checks on the map's evidence), and the phi(Q)-shaped candidate is the
+   [[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion
+   route]] (import-gated). Remaining composition distance is tracked
+   there and on the door.

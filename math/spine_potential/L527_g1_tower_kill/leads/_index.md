@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T20:51:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,31 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
+clearance face Q = 5d) pays from the mantissa bank — per hop
+(2m)^15 > 2^(d+25g), so no Mersenne-type anchor hops flat; per run
+the source bank is exponential in the landing depth. Elementary +
+effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
+complement named: the drop rail, which the Archimedean clock funds
+for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
+recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
+1915) slice of Zudilin math/0506086 — the construction's own
+optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
+1974, re-proved by Zudilin), and its 2-adic transposition puts
+(3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
+ladder-exactness and the absent +1 site; the AMV primary remains
+an unretired debt.
+
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
+orbit" is dead — the suffix-record score S = 3δ − 2p drops at
+linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
+Archimedean growth cap and the LOCK alone, no H1 input. DROP is
+universal, not one horn of a fork; any candidate that spends the
+record-drop account is spending an account the Archimedean cap
+already guarantees is unbounded.
 
 ***
 
