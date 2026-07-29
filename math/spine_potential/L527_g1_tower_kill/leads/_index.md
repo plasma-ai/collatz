@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T17:42:30Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,14 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
+orbit" is dead — the suffix-record score S = 3δ − 2p drops at
+linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
+Archimedean growth cap and the LOCK alone, no H1 input. DROP is
+universal, not one horn of a fork; any candidate that spends the
+record-drop account is spending an account the Archimedean cap
+already guarantees is unbounded.
 
 ***
 

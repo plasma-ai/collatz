@@ -64,7 +64,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T17:42:30Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -84,6 +84,8 @@ wall/g1_tower filings), the cross-break rate mint (the nexus's law
 with L351's break-crossing flow: L527's two needs, one filing),
 and one-purchase-both-horns (five links pay both horns of L529).
 Tier-0 by construction; one directory per idea.
+
+[[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: ...
 
 ***
 
@@ -140,7 +142,7 @@ merely-unbounded form overlaps H2, and a G1 kill formalized against
 it would register false progress (the defect exhibit is preserved in
 L527's proof file). The repaired equivalence is assembled from
 proved legs but has had no independent adversarial pass as one
-statement; it rides the pooled verify docket (L577, L578, L579, this
+statement; it rides the pooled verify docket (L577, L578, L579, L580, this
 row) staged at the commission's trigger. The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
 on the surviving face (unbounded bank or gaps; concretely the g ≡ 1

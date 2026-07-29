@@ -166,7 +166,7 @@ reversed THEOREM-U carry, LTE without the +1, the sparsity bound one power of
 Proved, tier 0 — author-recorded this front; the assembly was independently
 re-derived and its evidence freshly re-run under this front's adversarial
 audit; no independent fresh-context pass yet (the pooled verify docket with
-L577, L578, and the repaired L428 is staged at the commission's trigger).
+L577, L578, L580, and the repaired L428 is staged at the commission's trigger).
 
 **Novelty flag (live until the scout's primary-source pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),
@@ -186,12 +186,16 @@ literature check alongside the standing flags on
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence
   separations, but the a-side bound needs a new growth control —
-  claim-sized, spawn material.
+  claim-sized, spawn material. The qualitative rung is landed:
+  [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](b) (tier
+  read live; ineffective) gives return-hop distance → ∞ per fixed
+  (M, K); the open extension is the effective moving-threshold version.
 - [ ] Pillai-literature novelty check (scout docket).
 
 **Next:**
 
-1. The pooled verify pass (with L577, L578, and the repaired L428).
+1. The pooled verify pass (with L577, L578, L580, and the repaired L428).
 2. Extend the exclusion from consecutive stretches toward sparse
    recurrences (the named growth-control obstruction), against
-   [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory.
+   [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory —
+   from L580(b)'s qualitative rung toward the moving-threshold form.
