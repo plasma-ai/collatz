@@ -1,0 +1,44 @@
+---
+name: spine_potential/L529_no_divergent_orbit/routes
+desc: |
+  Routes of L529: the open cross-horn end-to-end map -- the kernel
+  two-horn assembly exposes the G1 and G2' obligations, the map
+  prosecutes the pd ledger on the tower horn and the DIV KS-mass
+  and CARRY coset boards on the bounded-depth horn, and the same
+  assembly recombines them; five held links, five gaps, and the
+  DIV/CARRY-to-H2 interface named rather than assumed.
+tags: []
+sources: []
+created: 2026-07-29T10:00:00Z
+updated: 2026-07-29T12:52:39Z
+---
+
+# spine_potential/L529_no_divergent_orbit/routes
+
+[[spine_potential/L529_no_divergent_orbit/_index|..]]
+
+[[spine_potential/L529_no_divergent_orbit/routes/cross_horn_live_board/_index|cross_horn_live_board/]]: Draft open end-to-end map for L529 through the kernel-held two-horn
+partition.  The G1 branch runs from the pd ledger to the shared
+break-ledger rate law; the G2' branch runs through the DIV KS-mass
+composite and the CARRY four-gap/coset-minimum board.  Every live
+tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
+narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
+with semantic adoption and the lanes' scope debts remaining.
+
+***
+
+One map stands on this kill, open: the cross-horn board, the only chain the
+corpus currently supports from where it stands to the fall of divergence. It is
+necessarily AND-gated — the two-horn partition is a kernel fact, so both horns
+must be paid — and its ordered gap docket is the cross-horn posed sub-problem set
+until a rival shortens the path.
+
+The shelf is deliberately not a convention to imitate. This kill spans two fronts
+and expects a long campaign, so the portfolio duty holds in full: genuinely
+distinct maps are welcome beside this one — a chain through a reformulation of
+either horn, or one that reaches the fall without the DIV/CARRY split — and a
+one-map shelf is a young portfolio owing growth, per the map form's own law.
+Custody note: the two horns' internal legs belong to the fronts that own
+[[spine_potential/L527_g1_tower_kill/_index|L527]] and
+[[spine_potential/L528_g2_prime_top_density_kill/_index|L528]]; what lives here is
+the cross-horn assembly, which belongs to neither front alone.

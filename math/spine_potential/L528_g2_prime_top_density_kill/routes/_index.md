@@ -1,15 +1,16 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes
 desc: |
-  Routes of L528: the div_face_direct_kill map of record (L315 held,
-  then the face split at the cofinal-tameness clock, the direct
-  DIV-face kill via a non-finitary commitment functional, and the
-  CARRY face), and the dead forced_window_reduction with its three
-  obstruction certificates (scale, anchor coincidence,
-  realizability).
+  The G2' shell's map shelf: the div_face_direct_kill map of record
+  (L315 held, the face split at the cofinal-tameness clock, the
+  direct DIV-face kill, the CARRY face), the dead
+  forced_window_reduction with its three obstruction certificates,
+  and four survey-filed routes awaiting the front's adoption -- the
+  face-freeze anchor form, the board-composition path, the
+  omega-core reformulation, and the PD word-class dictionary.
 tags: []
 sources: []
-created: 2026-07-29T13:53:10Z
+created: 2026-07-29T13:00:00Z
 updated: 2026-07-29T15:26:36Z
 ---
 
@@ -48,3 +49,16 @@ the response-identity kill; the missing object is a liminf-form
 excursion inequality coupling banked funding to reset seeds.
 
 ***
+
+The shelf holds this kill's filed end-to-end maps and reformulation routes; the
+owning front adopts, ranks, or grades each dead. Six stand here: the
+div_face_direct_kill map of record and the dead forced_window_reduction, both
+the front's own; and four sighted from survey and awaiting the front's
+adoption -- the face-freeze anchor form, which fixes the DIV/CARRY face
+predicates of the working decomposition as exact functionals of the anchor
+stream and carries the two fences any CARRY killer must price; and the
+board-composition path, the omega-core reformulation, and the PD word-class
+dictionary. The cross-horn assembly that consumes this shell lives on
+[[spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder; the lanes'
+own programs live in the [[g2_divergence/_index|g2_divergence area]], whose
+front owns adoption and ranking.

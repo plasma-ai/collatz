@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-28T11:05:05Z
+updated: 2026-07-29T10:47:43Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -49,6 +49,15 @@ anchored dip carrier on the deep-top face). One re-anchored-window
 rate law, minted here from L521's [d2] price and L380's ND
 rate/atlas, discharges all four and pays L527's break_ledger_rate
 door.
+
+[[g1_tower/L428_shared_break_ledger/leads/record_margin_separation/_index|record_margin_separation/]]: The record margin is not free: a schedule obeying every structural
+law of a shortcut-T depth sequence has anchor depths tending to
+infinity yet fails H1, so this claim's headline equivalence cannot
+be read off THEOREM U plus the pd-record pullback -- and a twin
+schedule fails the FORWARD direction under the all-anchors
+reading. The exact repair: the anchor-stream condition equivalent
+to H1 is the clearance tending to infinity along pd anchors, not
+the depths.
 
 [[g1_tower/L428_shared_break_ledger/leads/two_completion_pin/_index|two_completion_pin/]]:
 Open lead: the two-completion pin L428's prose promises exists

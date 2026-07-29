@@ -1,0 +1,65 @@
+FACE-FREEZE ANCHOR-FORM ROUTE -- MACHINE EVIDENCE
+python=3.13.12 implementation=cpython
+arithmetic=exact Python int/Fraction; dependencies=stdlib only
+
+SUITE A  the reformulation
+parameters: seeds=14 steps=160 W-range=[0, 1, 2, 5] D3-horizon=60
+
+CHECK 1  Section-1 bridge: global T-clock ratio == R_p / 2^s
+PASS exact odd-point identities checked=1183
+PASS mutation (offset dropped) killed=True
+
+CHECK 2  tameness propagates forward through even steps
+PASS even-step propagations checked=3521
+PASS mutation (odd-step propagation) killed=True
+
+CHECK 3  L325(e) base-time s_0 freedom is a fixed factor
+PASS base-shift identities checked=8806
+PASS control: factor depends on s_0 only, never on k (asserted as an identity above, so a k-dependent factor would have raised)
+
+CHECK 4  NEW (x+1)-clock transfer identity, exact
+PASS exact identities checked=2254
+PASS mutation (bank moved to odd steps) killed=True
+
+CHECK 5  NEW tameness == Archimedean value bound vs the bank
+PASS equivalences checked=9016
+PASS mutation (bank dropped) killed=True
+
+CHECK 6  NEW anchor-coordinate form of tameness
+PASS anchor-coordinate equivalences checked=3520
+PASS mutation (d/g swapped) killed=True
+
+CHECK 6b  NEW (3)'s lossless boundary restriction
+PASS boundary restriction lossless: odd-time pullbacks=3709 even-time advances=3509, same W throughout
+PASS mutation (forward run propagation) killed: fails at 68 instances
+PASS mutation (even-retreat) killed: fails at 25 instances
+
+CHECK 7  dependency: clearance one-block recursion (route (C))
+PASS recursion instances checked=492
+PASS mutation (wrong shift) killed=True
+
+CHECK 8  NEW: Q_r <= 5V  ==>  3 d' - 2 g <= 5V (hop form)
+PASS block/V pairs examined=2460 antecedent-true witnesses=1947
+PASS mutation (reverse implication) killed=True
+
+CHECK 9  NEW: tame time with large value forces bank growth
+PASS tame times checked=7334 of which forcing Q_k>1: 83
+warning: finite prefixes cannot witness divergence; the asymptotic step (Q_infinity = infinity) is proof-only
+
+SUITE B  the fence: joint NT/H2 witness stream
+parameters: blocks=400 W_max=12 horizon=40 V=1
+stream: g_j=1 for all j; d_j=2 except d_j=1 at j in {2^t} (9 sparse indices)
+PASS NT: 3^{D_i} > 2^{D_i+G_i+W} for all i >= I(W); I(W)=[18, 24, 29, 39, 45, 51, 56, 66, 72, 78, 83, 89, 95]
+PASS H2 with V=1: qualifying pd anchors=358 first=[1, 2, 3, 4, 5] last=[356, 357, 358]
+PASS hop inequality 3d'<=2g+5V at all 358 hits
+PASS mutation (all d_j=1) NT killed=True
+PASS mutation (all d_j=3) H2 killed=True
+
+PASS anchor-layer lift of the NT/H2 stream over 48 blocks: exactly one class per block, final modulus 2^139, witness m_0 has 139 bits
+PASS honest T-orbit from x_0 = 2^2 m_0 - 1 realizes all 48 prescribed blocks
+PASS mutation (d' = 0 prescribed, impossible by route (D)) killed: zero survivors at its block
+
+NOTE  Suite B's stream is a grammar object: no mantissa datum, no THEOREM U hop constraint.  It fences a route and says
+nothing about orbits; its anchor-layer lift realizes only FINITE prefixes -- no finite check witnesses divergence, NT, or H2.  Suite A's finite prefixes cannot witness divergence; the asymptotic steps are proof-only.
+
+OVERALL PASS

@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T13:55:00Z
+updated: 2026-07-29T14:12:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -37,12 +37,13 @@ sign-repelled supercritical centers, the pd horizon, the
 realizability fence), orientation for the direct kill's deciding
 functional.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: Routes of L528: the div_face_direct_kill map of record (L315 held,
-then the face split at the cofinal-tameness clock, the direct
-DIV-face kill via a non-finitary commitment functional, and the
-CARRY face), and the dead forced_window_reduction with its three
-obstruction certificates (scale, anchor coincidence,
-realizability).
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf: the div_face_direct_kill map of record
+(L315 held, the face split at the cofinal-tameness clock, the
+direct DIV-face kill, the CARRY face), the dead
+forced_window_reduction with its three obstruction certificates,
+and four survey-filed routes awaiting the front's adoption -- the
+face-freeze anchor form, the board-composition path, the
+omega-core reformulation, and the PD word-class dictionary.
 
 ***
 
