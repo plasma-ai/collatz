@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-07-29T21:32:16Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -75,6 +75,14 @@ max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
 of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
 no gap hypothesis). Mint gated on the import row plus an independent
 re-derivation.
+
+[[g1_tower/L428_shared_break_ledger/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
+stream. At positive clearance, L577(C)'s RESET branch attains
+exactly at hops into pd anchors — the G2' reset chain and the G1
+induced pd skeleton are one renewal process, three meters are one
+account at three index sets, and the spacing law collapses the H2
+enemy's schedule freedom to one axis. Posed sub-problem: mint the
+biconditional, join, and spacing law with a fresh-context pass.
 
 ***
 

@@ -47,6 +47,37 @@ updated: 2026-07-29T13:41:03Z
   pose is design- or instrument-shaped, and price REVIEW at $20–35
   on any iteration expected to mint.
 
+## Iteration 3 observed (recorded rows)
+
+- PREPARE $3.85 · SYNC $0.58 · PLAN $3.98 (+$5.20 for an
+  interrupted-and-resumed PLAN sub-step recorded separately) ·
+  ATTACK $9.52 (codex, ~36 min — HALF the prior two swings; the
+  transported-mechanism pose was cheap because the mechanism already
+  existed, which is itself the novelty-miss signal in cost form) ·
+  CONVERGE $20.06 (in band; the lead finding — the L372 transport,
+  the dependency cut, the all-magnitudes generalisation, the
+  straddle census — is the iteration's real product) · RESOLVE
+  $25.39 (top of band; the L587 filing form + three textual repairs
+  + map reconciliation draft) · REVIEW heavy (~$40+): the four-row
+  refutation wave landed mid-iteration and REVIEW carried witness
+  re-verification, four label corrections, the mint, two leads, the
+  door/map folds, and the hygiene steer — price REVIEW at $30–50
+  whenever a verify docket's verdicts land in-iteration.
+- **New rule: an ATTACK that comes in far UNDER band is a novelty
+  alarm, not a saving** — twice now the cheap swing meant the ground
+  was already held (2.1 statement-design; 2.3 the L372 transport).
+  The pre-derivation sweep's mechanism-name pass (now a door
+  protocol ruling) is the structural fix; PLAN should also treat a
+  sub-$15 projection on a "new instrument" pose as a red flag.
+- Verify steward docket #1: **$75.82 of $150 cap** (read from the
+  MANAGE census row; 4 rows, refutations on all 4, preserved harness
+  with planted controls; sign-off 803617A2). The floor-times-3
+  pricing rule held with ~2x headroom — price the next 4-row pooled
+  docket at $100–150 and expect ~$75–90.
+- Scout at the 50% mark: $341.04/$750 across 3 iterations ≈
+  $114/iter — matches its own repriced $115; the width-5/$110–115
+  rule is calibrated. Judgment: extension.
+
 ## Pricing rules confirmed
 
 - The venv at `tmp/venv-m92` (Python 3.13.12, stdlib only) is reused

@@ -1,0 +1,177 @@
+{
+  "all_pass": true,
+  "bounds": {
+    "seed_max": 5000,
+    "selected_large_seeds": [
+      27,
+      703,
+      26623,
+      1048575,
+      908577341
+    ],
+    "step_cap": 100000
+  },
+  "checks": {
+    "closed_clearance_form": true,
+    "domain_nonempty": true,
+    "one_block_recursion": true,
+    "positional_proof_translation": true,
+    "rosetta_biconditional_Q_positive": true
+  },
+  "counts": {
+    "anchors": 69018,
+    "branch_ties": 2040,
+    "carry_branch": 24711,
+    "hops": 64015,
+    "positive_clearance_hops": 42352,
+    "reset_branch": 39304,
+    "seeds": 5003,
+    "times": 264854,
+    "zero_floor_hops": 21663
+  },
+  "formulation": "For consecutive anchors r->r' with Q_r>0, Q_r=3d'-2g iff r' is pd; Q=0 is excluded.",
+  "mutation_controls": {
+    "coefficient_3_to_2_fails": true,
+    "declaring_nonpd_next_anchor_reset_fails": true,
+    "dropping_Q_positive_guard_fails": true
+  },
+  "witnesses": {
+    "base_failures": [],
+    "coefficient_mutation": [
+      {
+        "Q": 1,
+        "d_prime": 1,
+        "g": 1,
+        "r": 0,
+        "rp": 4,
+        "seed": 7
+      },
+      {
+        "Q": 7,
+        "d_prime": 3,
+        "g": 1,
+        "r": 0,
+        "rp": 2,
+        "seed": 9
+      },
+      {
+        "Q": 1,
+        "d_prime": 1,
+        "g": 1,
+        "r": 2,
+        "rp": 6,
+        "seed": 9
+      },
+      {
+        "Q": 1,
+        "d_prime": 1,
+        "g": 1,
+        "r": 0,
+        "rp": 3,
+        "seed": 11
+      },
+      {
+        "Q": 1,
+        "d_prime": 1,
+        "g": 1,
+        "r": 1,
+        "rp": 5,
+        "seed": 14
+      }
+    ],
+    "nonpd_mutation": [
+      {
+        "Q": 10,
+        "d_prime": 2,
+        "g": 1,
+        "r": 26,
+        "rp": 30,
+        "seed": 27
+      },
+      {
+        "Q": 10,
+        "d_prime": 2,
+        "g": 1,
+        "r": 23,
+        "rp": 27,
+        "seed": 31
+      },
+      {
+        "Q": 10,
+        "d_prime": 2,
+        "g": 1,
+        "r": 25,
+        "rp": 29,
+        "seed": 41
+      },
+      {
+        "Q": 10,
+        "d_prime": 2,
+        "g": 1,
+        "r": 22,
+        "rp": 26,
+        "seed": 47
+      },
+      {
+        "Q": 10,
+        "d_prime": 2,
+        "g": 1,
+        "r": 27,
+        "rp": 31,
+        "seed": 54
+      }
+    ],
+    "zero_floor_mutation": [
+      {
+        "Q": 0,
+        "d_prime": 1,
+        "floored_reset": true,
+        "g": 3,
+        "next_pd": false,
+        "r": 0,
+        "rp": 5,
+        "seed": 259
+      },
+      {
+        "Q": 0,
+        "d_prime": 1,
+        "floored_reset": true,
+        "g": 4,
+        "next_pd": false,
+        "r": 17,
+        "rp": 22,
+        "seed": 327
+      },
+      {
+        "Q": 0,
+        "d_prime": 1,
+        "floored_reset": true,
+        "g": 3,
+        "next_pd": false,
+        "r": 2,
+        "rp": 7,
+        "seed": 345
+      },
+      {
+        "Q": 0,
+        "d_prime": 1,
+        "floored_reset": true,
+        "g": 3,
+        "next_pd": false,
+        "r": 0,
+        "rp": 5,
+        "seed": 387
+      },
+      {
+        "Q": 0,
+        "d_prime": 1,
+        "floored_reset": true,
+        "g": 3,
+        "next_pd": false,
+        "r": 0,
+        "rp": 4,
+        "seed": 389
+      }
+    ]
+  }
+}

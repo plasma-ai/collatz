@@ -31,10 +31,36 @@ license to skip the check.
 Width-6 fan-out, deep agents at effort max, fleet-loaded: ~38.5 min
 wall-clock, ~1.28M subagent tokens, ~$80 all-in (~$13.3/agent) — 45% above
 the $9.2/agent canon prior. Whole SURVEY step lands ~$92 with a lean weave.
+Width-5 fan-out, same pins, fleet-loaded: 32.4 min, ~1.09M subagent tokens,
+~$68 agents alone (~$13.6/agent — the per-agent burn is stable across
+widths); whole SURVEY step ~$81 including a five-report weave read. Pin
+behavior re-confirmed 5/5: requested opus/max, served claude-fable-5 on
+every recorded row.
 Pricing rule derived: at a $110 iteration ceiling, width 6 at measured burn
-leaves no EXPERIMENT line — price width 5 (~$67 fan-out) to fund
-EXPERIMENT + REVIEW honestly, or explicitly designate EXPERIMENT
-stand-down at PLAN time.
+leaves no EXPERIMENT line — and even width 5 leaves only ~$2-3 after the
+$16 REVIEW+COMMIT reserve, so the plan's EXPERIMENT cap formula lands on
+stand-down. To actually FUND an EXPERIMENT line: either a no-launch
+(grade/probe-only) iteration, or the fan-out itself must shrink its weave
+cost — the width floor of 5 cannot go lower. The probe backlog is now
+deferred twice; the next PLAN funds it first or explicitly re-defers on the
+record.
+
+## Third fan-out telemetry (long-context seat cost — reprices SURVEY)
+
+Width-5 fan-out at the same pins, later in the branch's life (longer
+session context): agents ~43.2 min, 1.10M subagent tokens — agent burn
+stable — but the WHOLE SURVEY step landed ~$93 (vs ~$81 the first
+width-5 run): the orchestrator's seat-holding polls bill full context
+re-reads and grow with branch age (~$18 of polling + weave). Consequence
+realized: REVIEW's seat was left ~$4.7 under the $110 ceiling and could
+not grade; grading fell to COMMIT (allowed by the COMMIT canon, but the
+corpus filing deferred whole a SECOND time). Pricing rules derived:
+(1) price SURVEY at $95 all-in from now on; (2) the REVIEW line is a
+HARD FLOOR reserved before the fan-out is priced — if
+remaining-ceiling - SURVEY(95) - COMMIT(5.5) < REVIEW's need, shrink the
+iteration to a no-launch grade/file pass instead; (3) a filing-debt
+iteration (the current state) is exactly that no-launch pass: fund
+filing FIRST, fan out only if the ceiling still carries it whole.
 
 ## Step-budget doctrine applied
 

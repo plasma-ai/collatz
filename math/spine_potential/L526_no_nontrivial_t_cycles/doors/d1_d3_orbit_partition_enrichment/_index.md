@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-07-29T13:40:00Z
+updated: 2026-07-29T17:55:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment
@@ -67,10 +67,23 @@ exactly recorded at the transport-interface level, sharp enough that
 the dead cell stays dead. Anything the push produces of independent
 value graduates to its own claim and is linked.
 
-**Frontier.** At the threshold: the recorded partial translation and
-its two named defects (component-partition output; no G_5
-calibration) are the ground held; the enrichment candidates above are
-untested; nothing beyond the one-object card's recorded material has
-been pushed. The current push is a funded single-mission leaf crew of
-the chartroom (`bt_d1_d3_cell`), commissioned on exactly the bar
-above.
+**Frontier.** The funded interface push is complete. An obstruction
+candidate — that every enrichment factoring through the recorded transport
+interface is component-partition-determined, the interface carrying only
+realized words and the single global bit sign(c) — is recorded off-corpus
+pending independent fresh-context verification; the door remains open and no
+walling grade is asserted. The one shape that candidate leaves unclosed is
+an invariant computed outside the transported interface and merely received
+by it. For the index-theoretic reading of that shape the ground is recorded
+on the
+[[wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index|a-adic
+duality lead]]: the four standard instantiations fail their kill battery;
+the positivity projection is central on the interface algebra, so the
+P_+-defect there is zero (candidate proof); over any ambient
+compact-commutator algebra the P_+-pairing is a single Z-valued homomorphism
+— net flux across the positivity cut — so the pairing cannot be the
+sign-consuming step and every involution pairs to zero; and pairing bare
+order adjacency against a component projection is not Fredholm. Conditional
+on the obstruction candidate above, the index-theoretic reading closes into
+the recorded obstruction; the five-clause wake condition and the capacity
+fence live on that lead.

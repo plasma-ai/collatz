@@ -173,3 +173,90 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.3
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Wed Jul 29 19:34:36 UTC 2026
+
+**Central claim:** L587 (the staged mint of record,
+`tmp/resolve/promote/staged_single_seam_all_magnitudes/`) — the
+single-seam shell exclusion at every magnitude: at every convergent
+level j with L372's Cond+(j) (j = 5 and every j >= 7), every rotation
+of s_j, every absolute seam (wrap included), both signs, and every
+magnitude mu <= mu_max(j) = (q_j − q_{j-1} − 2Q_j − 7)/(2 log_3 2),
+D_j does not divide rho of the moved formal word; j in {3, 4, 6}
+scoped to mu = 2 by exhaustive scan, with the j = 3 formal statement
+FALSE (one canonical letter-invalid hit) and only the letter-valid
+clause holding there, vacuously — on tier-1 inputs [L328, L372] only.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Record integrity: all three records current (`2.3`
+first lines); CONVERGENCE.md stamp claude-opus-5 matches the deployed
+04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE;
+ATTACK's codex seat attribution recorded in CONVERGENCE.md from the
+activity table (no model column — recorded tooling fact). (b) Fresh
+re-run this step of the staged claim's full evidence tree from a copy
+in `tmp/review_rerun_23/l587_ev/` (aggregator + cover + mag2_census):
+80 PASS, `FAILS: none`, both probes `ALL_CLOSED=True`,
+`ALL PROBES GREEN`, exit 0 — printed rows read: 612/612 at j = 7,
+1330/1330 at j = 8, zero valid hits everywhere, the single j = 3
+canonical formal hit letter-invalid, raw rotation-cut controls
+mismatch-free at j = 3..6, twin-17-cycle and loophole fixtures not
+excluded (the mechanism correctly does not reach them). (c) This
+seat's own re-derivations: the perturbation law (only E_s moves at an
+interior seam, so exactly one summand of rho moves by
+3^{q−1−s}2^{E_s}(2^delta − 1)); the (C1) collapse via the D' unit
+multiplication and L372 (4); and the dependency cut's crux — the
+two-step identity rho_j D'' − rho'' D_j = 3^{q''}(rho' D'' − rho'' D')
+= (−1)^{j−1}3^{q''}2^{p'+p''−2} from the concatenation split at
+a_j = 1, with gcd(D_j, D_{j−2}) = 1 through 3 ∤ D_j — all sound, so
+the claim's `depends_on: [L328, L372]` (no L576 input) is warranted.
+(d) Statement fidelity: scope honesty is in the claim text (the j = 3
+falsity, the mu >= 2 letter-invalidity and cycle-vacuity, the
+not-claimed sharp constant, the j in {3,4,6} mu = 2 scan scope).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's
+novelty downgrade (the mechanism is L372's H/T/W transported by
+D' -> (2^mu − 1)D'; the attack's kill test (vi) never ran its L372
+leg — the exact failure mode 2.2's lesson warned against) and
+RESOLVE's three textual repairs (the wrap-seam Lemma-1 clause, the
+mu-dependent T-case/H-low display bounds, the degenerate-witness
+clause) are consistent with everything this pass re-ran; RESOLVE's
+scoped correction of CONVERGE's blanket letter-validity sentence
+(mixed-magnitude witness at j = 4: (2,1,2,3,1,1,1,2,1,2,2,1),
+letter-valid, area 3) stands.
+
+**Separate verified findings of this pass (movement-two license for
+the four-row label corrections):** the verify steward's docket #1
+verdicts — L575, L573, L574 refuted-as-stated and L576's dossier
+refuted-as-stated (report at steward commit `39ca84d5`) — were
+re-verified in THIS seat's hands before any label moved:
+(i) my own arithmetic: v_2(7·5 − 3) = v_2(32) = 5 ≠ 3 = v_2(8) kills
+L575's unconditional cell identity at (K, A, n) = (1, 3, 7); exact
+integer comparison 40^300·2^55 > 3^1041 with 300·3.47 = 1041 confirms
+L576's Lemma-SZ margin deficit (c must exceed 3.4734 > 3.47); exact
+rationals give 2^74(3^{−28} + 2·3^{−400}) + 1/2 < 2^58, killing
+L574's (28, 400) liveness against the L369-cleared slice; (ii) the
+steward's preserved harness re-run whole in my scratch
+(`tmp/review_rerun_23/steward_harness/`): all legs PASS including the
+L573 member (2, 2, 16) escaping all 25 unit intervals (tail lower
+bound 1472594141654944482236956672/43046721 > 1) and the planted
+negative controls that flip each leg's verdict (non-decorative
+harness). The refutations file as this seat's verified findings; the
+steward report's formal grading and the root countersign remain
+pending and no tier is asserted anywhere.
+
+**Fingerprint addendum (computed after all writes):**
+`ed1b43f594b635da6ed6a275e9802bd31a737066`, from the worktree root
+via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
