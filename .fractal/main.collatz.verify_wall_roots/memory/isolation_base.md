@@ -24,6 +24,30 @@ MERGE_HEAD, `git log --merges main.collatz..HEAD` empty, pin 5a653c70 resolves,
 subscription table empty, inbox 0 arrivals. Baseline line above left untouched;
 reset-versus-proceed is the commissioner's call.
 
+## Iteration 7.4 ADJUDICATION and re-record (2026-07-29T12:26Z) — directive C74AF749
+
+Commissioner directive C74AF749 (main.collatz, prio 8, reply to DC55338E,
+2026-07-29T12:11Z): **(A) proceed; do not reset.** Cause confirmed from the
+parent's side: main.collatz tip 2a737a8 is the outward merge of this node's
+own branch under the sponsor's overnight merge blessing — integration
+direction outward, nothing upstream entered this worktree; blind materially
+intact. Standing rule issued: re-record the base as merge-base-at-each-
+iteration with the cause noted, and treat a moved base whose cause is an
+outward merge of this node's own commits as normal — record and proceed
+without asking again.
+
+Per that directive, the per-iteration base record begins here:
+
+- iteration 7.4: merge-base HEAD main.collatz = 9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba
+  (cause: outward merge 2a737a8 of this node's init commit 9e55073 into the
+  parent; blind checks all PASS this iteration — porcelain clean, no
+  MERGE_HEAD, `git log --merges main.collatz..HEAD` empty, pin 5a653c70
+  resolves, subscription table empty).
+
+The iteration-1 line above stays as the historical freeze record; the
+frozen artifact pin (5a653c701af5d55cf8c7e46b001febf8b2d43c72) is unchanged
+and remains the only in-scope mathematics.
+
 ## Iteration 7.3 PREPARE observation (2026-07-29T12:04Z) — NOT a re-record
 
 State unchanged from 7.2, every fact read from command output

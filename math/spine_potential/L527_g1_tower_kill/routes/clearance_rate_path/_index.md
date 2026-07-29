@@ -1,0 +1,153 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/clearance_rate_path
+desc: |
+  End-to-end map for L527 through the clearance currency: the spine
+  iff, the anchor-clearance reduction, the financing price board,
+  and the demand fragments as held links; the demand rate law
+  (rank-1 door) and the recycling composition (rank-2 door) as the
+  ordered gap docket. Adopts the G1 leg of the root's cross-horn
+  live board onto L527's own ladder. Lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T15:15:00Z
+updated: 2026-07-29T14:32:03Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/clearance_rate_path
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/evidence/_index|evidence/]]: The map's weakest-joint probe: exact-integer checks that the
+reduction's clearances and the price board's window certificates
+compose on the same windows — closed anchor form, canonical next-pd
+witness and its accounting identity, financing and L521(e)
+certificates, score-drop ledger, and the tail-floor certificate,
+with mutation controls.
+
+***
+
+**Status: open. An end-to-end map in the sense of `wiki/anatomy.md`: it
+asserts navigation, never standing.** Adoption note, discharging
+adopt-or-challenge on the root's cross-horn live board
+([[spine_potential/L529_no_divergent_orbit/routes/cross_horn_live_board/_index|L529's
+ladder]]): this map ADOPTS that board's G1 leg (its entry 3) and restates it
+on L527's own ladder in the clearance currency; the board's pricing of this
+front's kill as its first gap in chain order is accepted as accurate.
+
+## The chain
+
+1. **HELD — [[spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
+   spine iff (tier 2).** The charter conjecture is equivalent, in the
+   kernel, to the three kills, and the kernel-held partition
+   (`Collatz.L527.h1_iff_not_h2`) makes this front's horn exactly not-H2 —
+   the link that makes this map's target the conjecture's tower front and
+   not a map-local artifact. The tier-2 row certifies L315's own statement;
+   no tier rides the open shells.
+
+2. **HELD — [[g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
+   anchor-clearance reduction (tier 0, read live; adopted from the root's
+   opening swing, minted this front).** H1 holds iff the clearance
+   `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
+   stream; the clearance obeys the one-block carry/reset recursion; the
+   stream is THEOREM U's
+   ([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, behind
+   it). Every later link speaks this vocabulary. Initial-segment fence
+   carried.
+
+3. **HELD — the price board:
+   [[g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 0, read
+   live) over [[g1_tower/L521_lock_pinch_package/_index|L521]],
+   [[wall/drift/L134_depth_capacity_ledger/_index|L134]],
+   [[wall/drift/L63_quantified_drift_floor/_index|L63]], and
+   [[wall/foundations/L29_divergence_dichotomy/_index|L29]] (all tier 1,
+   fences carried).** At pd anchors `Q <= 5d`; on every positive-clearance
+   witness window `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`,
+   certificate `2^5 > 3^3`); on a divergent tail the even-step budget
+   `E < (3/5)(log2 x_e + 1)` (integer certificate `32^E < 8·x_e^3`) and the
+   packing corrections. Negative knowledge the board carries (bar rationale
+   on the rank-1 door): the record-drop currency is the clock (descent
+   2/step identically against demand rate `c < 2`, certificate `3 > 2`);
+   L305's stretch meter is the clearance identity in last-pd/next-pd
+   coordinates, not a second bound; L328's per-hop deficit
+   `1/(360·d^{13.3})` sums convergently along geometric depths, so the
+   measure does not price the moving mantissa target per hop.
+
+4. **HELD — the demand fragments (tier 0, read live).** Freshness is
+   priced, never free: `gcd(m, m') | 2^g − 1` per hop
+   ([[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|the
+   cofactor lead]]; the general form inside L381's proof) — freezing costs
+   gap, gap-1 hops are coprime; and the bounded-recycling exclusion
+   ([[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]): no
+   divergent anchor tail with bounded gaps and bounded mantissa bank —
+   fence-free, elementary (lifting-the-exponent + pigeonhole on hop types),
+   with the explicit threshold `d*(G, M)` and the bank-churn law on
+   gap-bounded stretches. The composed warrant through links 2–4 is the
+   minimum over the held links — tier 0, author-recorded, the pooled verify
+   docket's business — and warrants NOTHING about the target while the gaps
+   below stand open.
+
+5. **GAP g1 — THE demand rate law (owner: this shell's rank-1 door
+   [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]],
+   bar fixed in the door's own prose;
+   [[g1_tower/L428_shared_break_ledger/doors/demand_rate_law/_index|L428's
+   demand_rate_law door]] is the same object read from the ledger's side).**
+   What must exist: the eventually-always lower bound `φ(Q) → ∞` on
+   witness-window cost — even steps and/or bank increments, never window
+   length — which, composed with link 3's budget and link 4's telescope,
+   kills H1 for divergent orbits with all constants displayed. After link 4
+   the surviving face is pinned: unbounded bank or unbounded gaps,
+   density-adequate (every archimedean budget is comfortable there),
+   concretely the `g ≡ 1` regime's coset demand
+   `v_2(3^{d_n}·m_n + 1) = d_{n+1} + 1 → ∞` with a churning,
+   consecutively-coprime bank — a cross-hop, pd-history-conditional
+   covariance object (what the L34 ghost lacks and any candidate must
+   consume: carry sign, LOCK divisibility, coset representatives, bound
+   ACROSS hops conditional on the pd record). First construction step: the
+   sparse-recurrence extension of L579 (its named growth-control
+   obstruction), or the adaptive-coset anti-correlation posed on the
+   `g ≡ 1` face.
+
+6. **GAP g2 — the recycling composition at full strength (owner: the
+   rank-2 door
+   [[spine_potential/L527_g1_tower_kill/doors/recycling_funnel/_index|recycling_funnel]];
+   [[g1_tower/L426_sqrt_recycling_cost/_index|L426]] and
+   [[g1_tower/L427_recycling_funnel/_index|L427]] its open claims).** The
+   complement link 4 leaves: sparse recurrences of bounded hop data
+   separated by unbounded excursions, and the fenced above-horizon face.
+   Fragments land on the rank-1 door's ledger per its partial-credit
+   clause.
+
+The ordered gap docket — entries 5 and 6 — is the map's posed sub-problem
+set; g1 is the posed sub-problem of record.
+
+## The weakest joint and its probe
+
+The weakest joint among the held links is the L577-to-L521(e) seam inside
+link 3: the reduction speaks clearances on the anchor stream; the price
+board speaks window products from the even exit. `evidence/main.py` checks,
+in exact integers on all seeds in `[1, 5000)` plus `2^60 − 1`: the closed
+anchor form and recursion, the canonical witness (= next pd anchor) and its
+accounting identity `Q = 3D − 2τ`, the financing and L521(e) integer
+certificates on the SAME windows, the score-drop ledger
+(`S_n − S_{n+1} = 5δ_n − Q_n >= 0`, telescope), and the tail-floor
+certificate — with mutation controls. Exit 0 = the seams compose; any
+failure is a defect in this map, never in the cited rows.
+
+## Sign-site
+
+The `+1` enters at `v_2(x+1)` (the run law — erase it and there is no
+anchor structure, no reduction); in the strictly positive Mersenne carry
+`2^g − 1` (the hop identity; the cofactor law's divisor; the LTE step of
+L579 lives on exactly this carry); and in L521(e)'s `(3x_j + 1)` window
+factors (the η mass the budget charges). A drift or word-count statement
+that never reads one of these sites has not engaged this map.
+
+## Composed-warrant honesty
+
+Links 2 and 4 (and L578 in link 3) are tier 0 — author-recorded this
+iteration; walked and re-verified within this front, same-team, not
+independent. The held prefix therefore warrants NAVIGATION ONLY until the
+pooled verify pass lands (docket: L577, L578, L579, the repaired L428 — 4
+rows, at the commission's trigger). Tier is read live at every use; nothing
+here strengthens a row.
