@@ -1,0 +1,9 @@
+COMMAND: gtimeout 120s <venv>/bin/python memory/harness/verify_l195.py --leg b
+PIN: 5a653c701af5d55cf8c7e46b001febf8b2d43c72
+PIN_TREE: .fractal/main.collatz.verify_wall_roots/tmp/pin_tree
+LEG B: s1 PASS; s2/s2a INTEGRALITY GAP CONFIRMED
+  s1_cases=1944; exact_power_boundaries=57; binary-search route agrees at every case.
+  WITNESS: x=3, c=1/3 gives s2 k=2/3 and s2a(a=5) k=17/3, not a nonnegative integer window length; the pinned statement gives no c-integrality/domain fence.
+  WOULD_FAIL_IF: any s1 defining inequality disagrees, or the named s2 witness becomes an integer/raises under an explicit domain guard.
+HARNESS VERDICT: frozen L195 is refuted-as-stated
+EXIT_CODE: 0

@@ -1,0 +1,22 @@
+COMMAND: gtimeout 120s <venv>/bin/python memory/harness/verify_l195.py --leg all
+PIN: 5a653c701af5d55cf8c7e46b001febf8b2d43c72
+PIN_TREE: .fractal/main.collatz.verify_wall_roots/tmp/pin_tree
+LEG A PASS: affine-composition evaluator MATCH-EXACT
+  compared=898; endpoint-singular-excluded=101; max_start_bits=335; max_k=130
+  DISJOINTNESS: frozen evaluators build forward orbit lists; this leg composes 2^i*x_i=A_i*x0+cp_i and obtains x_k by exact division.
+  WOULD_FAIL_IF: any (x0,k,m) gives a different (o,D,h0,h1), cp, or endpoint identity; the o+1 negative control is detected.
+LEG B: s1 PASS; s2/s2a INTEGRALITY GAP CONFIRMED
+  s1_cases=1944; exact_power_boundaries=57; binary-search route agrees at every case.
+  WITNESS: x=3, c=1/3 gives s2 k=2/3 and s2a(a=5) k=17/3, not a nonnegative integer window length; the pinned statement gives no c-integrality/domain fence.
+  WOULD_FAIL_IF: any s1 defining inequality disagrees, or the named s2 witness becomes an integer/raises under an explicit domain guard.
+LEG C: REFUTATION CONFIRMED — float on a claim-bearing path
+  enclosure witnesses PASS; fail-loud power cap raises OverflowError.
+  WITNESS: frozen L195 evidence/main.py:258 executes `rng.random() < 0.5` to choose each random-battery member.
+  This directly falsifies the statement clause `floats appear nowhere on a claim-bearing path`: the float branch selects the finite corpus whose 371 count and MATCH-EXACT result are claim content.
+  WOULD_FAIL_IF: the float literal/call disappears, moves, or the certified comparison returns instead of raising beyond its cap.
+LEG D: OVERBROAD SKIP WITNESS CONFIRMED
+  author_seed_attempts=400; skipped=29; endpoint_1=16; endpoint_2_clean=13; all 13 clean skipped windows also MATCH-EXACT.
+  WITNESS: attempt=18, x0=392, k=37, m=4, first internal hit of 1 at index 20, endpoint x_k=2.  Because D reads endpoints only, u=x-1 is 391 initially and 1 finally; nu2(0) is never read.
+  WOULD_FAIL_IF: exact integer reconstruction does not give the 29/16/13 split, or any allegedly clean witness has a vanishing endpoint form.
+HARNESS VERDICT: frozen L195 is refuted-as-stated
+EXIT_CODE: 0
