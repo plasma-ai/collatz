@@ -59,7 +59,7 @@ status: proved
 tier: 1
 depends_on: [L332, L376, L379]
 created: 2026-07-23T22:10:00Z
-updated: 2026-07-24T05:05:16Z
+updated: 2026-07-28T10:41:08Z
 ---
 
 # g1_tower/L380_theorem_nd
@@ -89,6 +89,16 @@ pd convention (V-0, ledger, bracket, climb input, ND-A/ND-B, ND, X-2' at every
 pair), the recorded gap-regime witness, the E-7 equality scan, the exhaustive
 deep-top box walk, the twin V <= 600 census, the three twin Dd = 3 scope
 witnesses, and the atlas spot certificates.
+
+[[g1_tower/L380_theorem_nd/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+deep-top pricing band. One open entry -- the twin-cycle sign
+site, identifying the saturator of d1's tight-cell corridor
+(W*(O), entry price anchored at the transported {5, 7, 10}
+cycle; L298/L307, behind L260's sign theorem) with the equality
+cell of this claim's twin all-tight rigidity, one integer
+compare 3^d m + sigma vs 2^{d+1} m at (d, m) = (2, 1). Tier-0
+by construction; one directory per idea.
 
 ***
 

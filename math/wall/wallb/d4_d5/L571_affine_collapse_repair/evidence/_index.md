@@ -7,8 +7,8 @@ desc: |
   every layer price by definition-scan over complete periods, the
   parameter-versus-member regression on the compound K = 1 family, the
   36 exclusion cells and the five-family census, twin transport, the
-  family-uniform bijection and anchors, exact CRT shares, and finite
-  AP-tail instances.
+  six distinct per-(q, c) bijections and anchors, exact CRT shares,
+  and finite AP-tail instances.
 tags: []
 sources: []
 created: 2026-07-27T14:10:38Z
@@ -23,8 +23,9 @@ updated: 2026-07-27T14:10:38Z
 integer/Fraction legs: collapse identity and transport at ~2^180 for all six
 (q, c), joint reconstruction, the scaling lemma, every layer price by
 definition-scan, the parameter-versus-member regression, the 36 exclusion cells,
-the K = 1 five-family census, twin transport, the (q, c)-uniform bijection and
-anchors, CRT shares, AP-tail instances; exit 0 iff all checks pass.
+the K = 1 five-family census, twin transport, the six distinct per-(q, c)
+bijections and anchors, CRT shares, AP-tail instances; exit 0 iff all
+checks pass.
 
 ***
 

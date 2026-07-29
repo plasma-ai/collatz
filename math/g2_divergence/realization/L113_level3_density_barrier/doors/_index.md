@@ -18,12 +18,12 @@ updated: 2026-07-23T22:03:06Z
 [[g2_divergence/realization/L113_level3_density_barrier/_index|..]]
 
 [[g2_divergence/realization/L113_level3_density_barrier/doors/plus1_native_modelhood/_index|plus1_native_modelhood/]]:
-Open door: re-emit a +1-native level-3 witness whose cap has a valid derivation.
-The draft accounting (odd-shift slop <= 1) is refuted -- deficits double under
-even steps, exact counterexample paths on the emitted witness -- and the
-corrected run-grouped deficit lemma demands root size >= 10748, above the
-emitted 10059. The theorem does not need this door (the +1 barrier rides L16
-transport); success would upgrade corroboration to a second independent
+Open door: re-emit a +1-native level-3 witness whose cap has a valid
+derivation. The draft accounting (odd-shift slop <= 1) is refuted -- deficits
+double under even steps, exact counterexample paths on the emitted witness --
+and the corrected run-grouped deficit lemma demands root size >= 10748, above
+the emitted 10059. The theorem does not need this door (the +1 barrier rides
+L16 transport); success would upgrade corroboration to a second independent
 modelhood proof.
 
 [[g2_divergence/realization/L113_level3_density_barrier/doors/strict_rise_2_to_3/_index|strict_rise_2_to_3/]]:

@@ -83,7 +83,12 @@ tree is the prefix tree, read through the halo law of
 points. This has two faces. Positively, it is the complete
 ultrametric half of the W1-shaped uniform-law target: an exact,
 k-uniform valuation formula and lower bound for the cycle-equation
-form D, with no transcendence input. Negatively, its very perfection
+form D, with no transcendence input. The same k-uniform bound
+2^ell <= |D| stands re-derived self-contained, at d = +1 and the
+m = 92 corner, as rigidity corollary W5 of
+[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+in-page word engine]] — a re-derivation, not a consumer of this
+page. Negatively, its very perfection
 is a no-go for counting arguments: injectivity pins the second
 moment of the residue distribution at exactly the random-injection
 value, so pairwise 2-adic data — this theorem's entire content —

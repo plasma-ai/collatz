@@ -31,7 +31,7 @@ Lemma D2-2 members. Exact arithmetic throughout; default (full grid) ~7 s,
 
 ***
 
-`main.py` is deterministic and self-contained (stdlib only, exact
-arithmetic). Default run ~1 s (K = 2 templates, reduced grid);
-`--full` ~7 s (all six templates, both signs, w up to ~2^180,
-~400k checks). Exit 0 iff every check passes.
+`main.py` is deterministic (exact arithmetic, built on the shared
+`tools` harness). Default run ~7 s (all six templates, both signs,
+w up to ~2^180, ~400k checks); `--quick` ~1 s (K = 2 templates,
+reduced grid). Exit 0 iff every check passes.

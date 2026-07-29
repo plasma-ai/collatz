@@ -51,7 +51,7 @@ depends_on:
   - L343
   - L533
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T08:12:12Z
+updated: 2026-07-28T10:51:05Z
 ---
 
 # g2_divergence/div/L534_corset_pivot_enemy_form
@@ -67,6 +67,15 @@ capacity-honesty calculation.
 [[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/_index|evidence/]]:
 Fresh exact checks for L534: the empty-band crossover, non-hover
 cap, logarithmic closing comparison, and capacity-honesty display.
+
+[[g2_divergence/div/L534_corset_pivot_enemy_form/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+corset-pivot enemy form -- currently the entropy-decrement lead,
+matching the capacity-honesty leg's demand for a non-counting
+cross-scale sparsity mechanism to Tao's published entropy
+decrement argument, with the return-gap pin as the candidate
+per-entry information cost. Tier-0 by construction; one
+directory per idea.
 
 ***
 
@@ -118,18 +127,19 @@ and so, with its own row independently verified, does this claim.
 `presail.collatz.filings`) graded the contract-complete report of the
 isolated fresh-context verifier (label `verify_l534`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
-The verifier was charged to refute the every-fixed-slope quantifier, hover closure, contrapositive,
-closing cap, and count-ceiling insufficiency fence.  Its strongest attack
-pressed the ceiling boundary for slopes arbitrarily close to \(2/3\) with
-exact scans through \(j=3000\) and an all-\(j\) integer certificate,
-using \(a=3/4\) as a live convicting control; it found no counterexample
-and no proof gap.  The report verdict is **refutation-failed**, and the
-commissioner grades the report **pass**.  The adopted independent
+The verifier was charged to refute the every-fixed-slope quantifier, hover
+closure, contrapositive, closing cap, and count-ceiling insufficiency fence.
+Its strongest attack pressed the ceiling boundary for slopes arbitrarily close
+to \(2/3\) with exact scans through \(j=3000\) and an all-\(j\) integer
+certificate, using \(a=3/4\) as a live convicting control; it found no
+counterexample and no proof gap.  The report verdict is **refutation-failed**,
+and the commissioner grades the report **pass**.  The adopted independent
 harness is preserved at
 [[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/verify/_index|evidence/verify]].
 The hover closure consumes L343(a)--(c) and the enemy-form mid-band closure
-consumes L533(a); both rows now stand at tier 1.  The filing order is L343, then L533, then this row, exactly the order the
-dependency chain requires, and it is part of this record.  The whole row therefore holds at tier 1.
+consumes L533(a); both rows now stand at tier 1.  The filing order is L343,
+then L533, then this row, exactly the order the dependency chain requires,
+and it is part of this record.  The whole row therefore holds at tier 1.
 
 ## Roadmap
 

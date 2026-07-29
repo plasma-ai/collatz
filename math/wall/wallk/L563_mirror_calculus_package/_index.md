@@ -111,7 +111,8 @@ updated: 2026-07-27T12:56:44Z
 
 [[wall/wallk/_index|..]]
 
-[[wall/wallk/L563_mirror_calculus_package/_proof|_proof]]: Proof for L563: the follower congruence both directions (prefix
+[[wall/wallk/L563_mirror_calculus_package/_proof|_proof]]:
+Proof for L563: the follower congruence both directions (prefix
 integrality, no even intermediate); the shifted SI identity, its
 telescope and tight Q_w bound; the end-class unit and forced
 backward reconstruction with excess-pattern repair; the LD tail
@@ -120,7 +121,8 @@ the Gibbs weak-duality lemma with rational certificate; and the
 general-c_0 tails from letterwise carry bounds, with the
 wider-alphabet failure of the binary-strength form.
 
-[[wall/wallk/L563_mirror_calculus_package/evidence/_index|evidence/]]: Machine evidence for L563: the follower class brute-forced over
+[[wall/wallk/L563_mirror_calculus_package/evidence/_index|evidence/]]:
+Machine evidence for L563: the follower class brute-forced over
 every odd residue, both signs; the SI identity, Q_w >= 0, the
 telescope, tight bound and exact epsilon window to tau = 7 over
 letters 1..6; the LD tail at every threshold to tau = 16; the
@@ -129,7 +131,8 @@ with the wider-alphabet witness family; exact departure class
 counts plus the mod-32 refinement failures; and the rational Gibbs
 certificate with its integer log2(3) audit.
 
-[[wall/wallk/L563_mirror_calculus_package/leads/_index|leads/]]: Leads of L563: the two source-package components that could not be
+[[wall/wallk/L563_mirror_calculus_package/leads/_index|leads/]]:
+Leads of L563: the two source-package components that could not be
 reconstructed as theorems, each filed with its missing definitions
 named — the SBC criterion (no recoverable definition, fabrication
 risk flagged on unsourced candidate constants) and the departure

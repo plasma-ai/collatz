@@ -19,19 +19,20 @@ The scout fan-out skill — the seed surface [[nodes/node_types|node_types]] nam
 at `$NODE_DIR/skills/workflow/`: its `SKILL.md` owns HOW the SURVEY fan-out is
 launched and where its run is recorded, and
 [[nodes/scout/scout__03_survey|scout__03_survey]] binds the scout to it — a seed
-missing that directory is defective, and the step's answer is the no-launch path
-plus a radio to the parent, never an improvised, unpinned fan-out. The ownership
-split is exact: the plan owns the width, the angles, and the price; the SURVEY
-step owns the briefs, the weave, and the verification; this skill owns only the
-launch mechanics and the run record. The stock node seed does not include it, so
-it propagates by copy: the root's copy is installed at operator stand-up, and
-the spawner copies its own vetted copy into each scout's `skills/` between
-`node init` and `node start`, verifying the directory exists before starting the
-scout. Everything outside the fence below is documentation; the fence content is
-the deployable file, extracted verbatim to `$NODE_DIR/skills/workflow/SKILL.md`
-— never edit the fence except by sponsor-ruled revision, and never let a
-formatter touch it (the marker is four backticks so the skeleton's inner fence
-rides within; extraction matches the opening fence's own length):
+missing that directory is defective, and the step's answer is the pre-flight
+skip case plus a parent radio, never an improvised, unpinned fan-out. The
+ownership split is exact: the plan owns the width, the angles, and the price;
+the SURVEY step owns the briefs, the weave, and the verification; this skill
+owns only the launch mechanics and the run record. The stock node seed does not
+include it, so it propagates by copy: the root's copy is installed at operator
+stand-up, and the spawner copies its own vetted copy into each scout's `skills/`
+between `node init` and `node start`, verifying the directory exists before
+starting the scout. Everything outside the fence below is documentation; the
+fence content is the deployable file, extracted verbatim to
+`$NODE_DIR/skills/workflow/SKILL.md` — never edit the fence except by
+sponsor-ruled revision, and never let a formatter touch it (the marker is four
+backticks so the skeleton's inner fence rides within; extraction matches the
+opening fence's own length):
 
 ````sh
 awk '!f && /^```+markdown$/ {n=length($0)-8; f=1; next} f && /^`+$/ && length($0)>=n {f=0} f' wiki/nodes/workflow.md

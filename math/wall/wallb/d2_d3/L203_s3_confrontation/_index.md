@@ -187,7 +187,8 @@ are exhaustive by the LP, not by enumeration.
 - G3 — (b4) and (c) are ROUTING verdicts: nothing here asserts the
   region-restricted class lives or dies (see the
   region_restricted_exit door; the region-door rows are cited bare
-  as L204/L205/L249/L302/L303 terrain).
+  as L204/L205/L249/L302/L303 terrain, with the refuted rows'
+  successors L571/L572).
 - G4 — K >= 2, q = 3 statement; mechanism machine-checked at
   q in {3, 5, 9}; no general-q theorem.
 - G5 — other zero-set semantics (zero sets that are not sublevel
@@ -204,7 +205,7 @@ alias disposition is re-proved self-contained here — the historical
 governance ruling on the shifted-potential shape is context, not a
 load-bearing citation. In-cluster: leg (a) consumes L202 (the
 subsumption target); Lemma V is proved here and cited in-cluster by
-L201 and L202. The door-2 growing-window stratum (L301, L246, L247,
+L202. The door-2 growing-window stratum (L301, L246, L247,
 L248 in this lane) is disjoint terrain — there the window length
 grows with the start; here the window is fixed at K and only what
 the requirement READS moves.
@@ -237,7 +238,7 @@ filed tier 0, the area verification ceremony re-grades.
   (0, 0, 0) and is finished by the value test, the pure-gamma cycle
   kill, or an honest routing.
 - [x] Lemma V proved here — the value map that outlives the verdict,
-  cited in-cluster by L201 and L202.
+  cited in-cluster by L202.
 - [x] Evidence leg green: 1296 pinned start profiles on the
   (q, K, m) grid, the 10-instance dichotomy battery, 9 complete
   digraph enumerations, the above-level re-kill.
@@ -258,13 +259,18 @@ filed tier 0, the area verification ceremony re-grades.
 
 **Next:**
 
-1. Area verification ceremony — Lemma V is load-bearing for L201 and
-   L202, and the frozen report's totality hunt is a ready refutation
-   script.
+1. Area verification ceremony — Lemma V is load-bearing for L202's
+   zero-set routing, and the frozen report's totality hunt is a ready
+   refutation script.
 2. Region-door work on the routed residuals consumes Lemma V's value
    map (recessions alpha, alpha + B0, alpha + B1); record outcomes
    on the region rows, not here.
 3. Extend the pure-gamma closure per-template by re-running the
-   2^(m+K) enumeration wherever a new (K, m) is needed; the
-   all-(K, m) connectivity proof waits on the 2-adic mixing material
-   in the fixed-template estate.
+   2^(m+K) enumeration wherever a new (K, m) is needed; for the
+   all-(K, m) statement, the 2-adic mixing the door wants already
+   stands theorem-grade in-lane:
+   [[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window
+   bijection (class mod 2^(k+d) = parity word plus endpoint
+   congruence)]] at (k, d) = (K, m) would give connectivity at every
+   template — the route is recorded on the general_km_connectivity
+   door.

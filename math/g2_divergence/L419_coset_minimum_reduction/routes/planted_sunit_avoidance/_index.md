@@ -1,14 +1,15 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 desc: |
-  Open route: at computed scales the anomalous small-value
-  supply of the coset family is exhaustively the planted two-term
-  S-unit orbit, injected by the mediant conductor identity -- so
-  the windowed bound reduces to a planted-value window-avoidance
-  congruence in pure 2-3 exponent arithmetic at the conductor, the
-  chain-dedup grounded as convergent structure. Bridge priced
-  against Tijdeman-class gaps and two-log forms: PSU-HEIGHT,
-  PSU-CONG, PSU-CF-SEP, PSU-PRIME. Tier-0 lead material.
+  Open route, premise as posed: the anomalous small-value supply
+  of the coset family is exhaustively the planted two-term S-unit
+  orbit, so the windowed bound reduces to a planted-value
+  window-avoidance congruence in 2-3 exponent arithmetic at the
+  conductor. The probe fired the declared kill condition at
+  A,K <= 12 (unplanted minima below D/(8I)); the surviving terrain
+  is A,K <= 8 -- re-scope or grave at the g2p front's adoption
+  docket. Bridge priced: four PSU obligations. Tier-0 lead
+  material.
 tags: []
 sources: []
 status: open
@@ -20,19 +21,26 @@ updated: 2026-07-28T02:08:10Z
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance/evidence/_index|evidence/]]: Deterministic bounded D6 probe of the planted-S-unit-avoidance route:
-the nine-rung transport ladder and mediant identity rebuilt, both-sign
-sweeps run, Euclid remainders factored against the confinement boundary,
-A,K <= 12 exhausted. Disclosed A,K <= 8 terrain passes every gate; A,K
-<= 12 fails the coset-minimum gate with unconditional witnesses -- the
-route's declared kill condition. Route evidence only; exit 0 iff every
-gate passes and the obstruction reproduces exactly.
+[[g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance/evidence/_index|evidence/]]:
+Deterministic bounded D6 probe of the planted-S-unit-avoidance route: the
+nine-rung transport ladder and mediant identity rebuilt, both-sign sweeps run,
+Euclid remainders factored against the confinement boundary, A,K <= 12
+exhausted. Disclosed A,K <= 8 terrain passes every gate; A,K <= 12 fails the
+coset-minimum gate with unconditional witnesses -- the route's declared kill
+condition. Route evidence only; exit 0 iff every gate passes and the
+obstruction reproduces exactly.
 
 ***
 
 **Status: open.** Data collected under a skeptic's brief plus a
 continued-fraction characterization, converging from independent
-directions on one named mechanism.
+directions on one named mechanism. The premise below stands as
+posed; the route's own evidence leg has fired the declared kill
+condition at the probed range -- at A,K <= 12, 317 of 1126 coset
+minima below D/(8I) are unplanted, with the unconditional witness
+m = 35 at D = 18659 -- so the surviving terrain is the disclosed
+A,K <= 8 grid. Adoption, re-scope, or grave is left to the g2p
+front's adoption docket.
 
 **The planted supply (author-recorded, exact integers, disclosed
 caps).** Over the conductor grid D = |2^A - 3^K|, A, K <= 8 (42
@@ -167,4 +175,7 @@ larger conductors (the caps above are disclosed); or a planted value
 INSIDE a wall-relevant window at any rung (author-recorded scans
 found none through window 2e5, four seeds per rung, rungs through
 (149,94)) -- either kills the reduction-to-avoidance and materializes
-the counterexample silhouette instead.
+the counterexample silhouette instead. The first condition HAS fired
+at the probed range: the evidence leg records the unplanted minima at
+A,K <= 12, leaving A,K <= 8 as the surviving terrain -- disposition
+belongs to the g2p front's adoption docket.

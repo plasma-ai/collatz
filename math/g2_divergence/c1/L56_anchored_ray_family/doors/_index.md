@@ -20,15 +20,15 @@ updated: 2026-07-23T20:37:26Z
 Open door: the missing ingredient of the exact-cover program -- depth-uniform,
 value-pinned (+1-specific) control of unit-anchor membership, the exact gap
 stated by clause (e). Records what is proved about why cheaper substitutes fail
-(modulus closure, class-blind level data, coefficient-only mechanisms, classical
-counting statistics) and the quantitative fence posts standing on the barrier
-side.
+(modulus closure, class-blind level data, coefficient-only mechanisms,
+classical counting statistics) and the quantitative fence posts standing on the
+barrier side.
 
 [[g2_divergence/c1/L56_anchored_ray_family/doors/sharp_per_depth_asymptotics/_index|sharp_per_depth_asymptotics/]]:
-Dormant door: sharpen the deliberately crude per-depth word bound (base
-(L + d)/2 + 4, exponent d) to true per-depth asymptotics for #(A_d cap [1, x]).
-The machinery is the word encoding of clause (d); no consumer needs sharpness,
-and no claim asserts the crude base is best.
+Dormant door: sharpen the deliberately crude per-depth word bound (base (L +
+d)/2 + 4, exponent d) to true per-depth asymptotics for #(A_d cap [1, x]). The
+machinery is the word encoding of clause (d); no consumer needs sharpness, and
+no claim asserts the crude base is best.
 
 ***
 

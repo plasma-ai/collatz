@@ -20,8 +20,8 @@ Open door (Q1): does ANY Level-M system -- any modulus, any odd offsets -- have
 a provably divergent orbit? By this claim it must have an aperiodic refined
 itinerary by design. A yes gives a statistics-compatible ARITHMETIC divergence
 model, a major constraint on no-divergence mechanisms; a proven no for some
-offset family is a genuine no-divergence mechanism beyond statistics. Open, both
-directions.
+offset family is a genuine no-divergence mechanism beyond statistics. Open,
+both directions.
 
 [[g2_divergence/b2/L35_periodic_itinerary_rigidity/doors/q5_level_m_density_bad_set/_index|q5_level_m_density_bad_set/]]:
 Open door (Q5): does any Level-M system have a PROVABLY positive-density bad

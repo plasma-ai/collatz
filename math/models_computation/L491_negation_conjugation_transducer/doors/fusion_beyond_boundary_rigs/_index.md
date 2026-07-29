@@ -44,6 +44,17 @@ question from both ends: at full precision fusion holds two-sided;
 at mod-2^j precision the nonzero cells are exactly where any
 projected pairing must fail one-sided.
 
+**A published automatic-class boundary.** For the automatic-class
+candidate the exact boundary is already on the shelves:
+[[library/dynamics/padic/_index|the p-adic dynamics shelf holds
+Anashin's automata-finiteness criterion, characterizing when a
+1-Lipschitz map Z_p -> Z_p is the function of a finite automaton
+purely by its van der Put coefficients]] -- a machine-independent
+state notion on precisely the LSB-first 1-Lipschitz transducer
+terrain this claim owns, for which no fixed-point boundary
+analysis like L70's exists. Tier-0 literature context: an
+instrument candidate for this program, consumed nowhere.
+
 **Dead end recorded.** Reading the deviation cells as distributed
 carry noise (one unfused pair per cell) -- the boundary law kills
 that picture on this rig: the cells are anchored at the reduced

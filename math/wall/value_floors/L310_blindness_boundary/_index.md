@@ -74,7 +74,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T23:20:00Z
-updated: 2026-07-23T23:19:36Z
+updated: 2026-07-29T03:33:00Z
 ---
 
 # wall/value_floors/L310_blindness_boundary
@@ -89,10 +89,11 @@ structural constancy of column reads along halving runs, and the assembly of the
 boundary with the cited kills.
 
 [[wall/value_floors/L310_blindness_boundary/doors/_index|doors/]]: Doors of
-L310: the open pricing of the two consumed column-blindness verdicts scoping the
-class-C kill, and the open residual hunt space above the boundary (anchor-stream
-functionals, the aggregation obstruction, the route to closing the hunt above
-the lag multiset).
+L310: the open pricing of the two consumed column-blindness verdicts scoping
+the class-C kill, and the walled residual-hunt record above the boundary (the
+gate sequence ran to completion -- L311, L312, L471 -- and everything above the
+lag multiset collapsed, the surviving value question routed to L312's integral
+upper wall).
 
 [[wall/value_floors/L310_blindness_boundary/evidence/_index|evidence/]]: Machine
 evidence for L310: coast anchors and the cone-data collapse in vivo on a

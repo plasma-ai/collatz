@@ -43,7 +43,7 @@ experiment, unrun unless marked otherwise.
   replication.** Mech: per-integer (certificate-type, witness)
   tuples with Merkle roots (a prototype measured a ~10^6:1
   verify asymmetry); a verified checker on sampled units mints a
-  named intermediate trust tier for convergence-floor sweeps.
+  named intermediate warrant tier for convergence-floor sweeps.
   Wall: exempt infrastructure -- witnesses are exact +1 carry
   data. First test: emit ledgers from a sweep kernel on 2^36
   windows (<5% overhead). Cost: about a day of automated compute;

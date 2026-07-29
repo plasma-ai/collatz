@@ -7,7 +7,7 @@ What this checks
    non-multiple of 5 with |4 g(n) - 5n| <= 4 and g(1) = 1, g(2) = 2;
    h is a parity-preserving bijection onto the non-multiples of 5
    with |4 h(n) - 5n| <= 8 and h(1) = 1, h(2) = 2; phi_G and phi_F
-   (m = 3, and m = 7 on --full) are parity-preserving order
+   (m = 3, and m = 7 unless --quick) are parity-preserving order
    isomorphisms partitioning Z+ with |phi_G(n) - 2mn| <= 4m and
    |(2m - 1) phi_F(n) - 2mn| <= 2(2m - 1).
 2. Structure of all three systems: both tracks forward-invariant,
@@ -18,10 +18,11 @@ What this checks
 3. The itinerary identity: on every track the k-itinerary of the
    point indexed by n is the genuine Terras parity word of n.
 4. Lemma T: the parity-word map on residues mod 2^k is a bijection
-   (all 2^k words hit exactly once), k up to 8 (10 on --full).
+   (all 2^k words hit exactly once), k up to 10 (--quick: 8).
 5. Ax2 in integer form for all three systems: |2 T(x) - x| <= 2 C1
    when pi(x) = 0, |2 T(x) - 3x| <= 2 C1 when pi(x) = 1, with
-   C1 = 4 (S_W), 6 (S_W'), 33 (S_W(3)), 77 (S_W(7), --full).
+   C1 = 4 (S_W), 6 (S_W'), 33 (S_W(3)), 77 (S_W(7), dropped by
+   --quick).
 6. Ax3 word counts, exhaustive over all 2^k words: S_W and S_W(m)
    within the uniform budget C2 = 2, S_W' within C2 = 8 (observed
    max deviation 3), at N = 10^3 (plus 10^4 by default), k <= 8

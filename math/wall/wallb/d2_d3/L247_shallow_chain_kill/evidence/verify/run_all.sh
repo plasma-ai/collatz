@@ -6,7 +6,7 @@
 set -uo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
-PY=${PLASMA_PY:-/Users/aturner/.pyenv/versions/plasma/bin/python}
+PY=${PLASMA_PY:-python3}
 fail=0
 
 echo "== leg A: author-route rerun from committed bytes at the pin =="

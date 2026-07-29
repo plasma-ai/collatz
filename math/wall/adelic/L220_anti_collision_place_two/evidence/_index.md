@@ -30,8 +30,6 @@ and the 330 = 330 bijection cross-check. No floats.
 
 ***
 
-***
-
 Run `python3 main.py` (full) or `python3 main.py --quick`. Exact
 integer arithmetic only; deterministic; exit 0 = green. Measured
 runtimes: ~0.1 s quick, ~1.9 s full (the exhaustive 1,307,504-word

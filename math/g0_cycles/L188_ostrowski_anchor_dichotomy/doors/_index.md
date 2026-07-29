@@ -38,7 +38,7 @@ a deeper certified ladder (terms, convergents, sign pattern) first.
 
 ***
 
-***
-
-Two dormant doors: deeper caps (pure computation past the certified
-202-term ladder) and the below-side mirror theory (unwritten).
+Two dormant doors -- deeper caps (pure computation past the certified
+202-term ladder) and the below-side mirror theory (unwritten) -- and the
+open Christoffel-cone route, the coordinate system for the residual
++1-cycle class.

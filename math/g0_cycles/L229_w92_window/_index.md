@@ -35,7 +35,7 @@ status: proved
 tier: 1
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-23T17:20:22Z
+updated: 2026-07-28T10:58:24Z
 ---
 
 # g0_cycles/L229_w92_window
@@ -62,6 +62,16 @@ premise at floor X* itself, the premise ceiling xbar_max(91) with the 12.15
 percent margin, and the second-window closure chain (X*(90) < xbar_max(91), the
 Cor-5 cap below xbar_max(90), the m2 = 90 premise above the cap).
 
+[[g0_cycles/L229_w92_window/leads/_index|leads/]]:
+Leads of L229: the corner rotation calculus (L363's
+deviation-multiset regularity through L120's displacement ball),
+the block residue automaton (the product automaton's residue half
+exists as L59(c) + L531's Lemma T), the zero-bin census layers
+(the door's missing estate now filed, the first test at
+p = 17218217 funded), the m92 windowed event (one repulsion
+purchase pays both dockets), and the assembly of those entries
+into one finite, gated, per-prime program.
+
 [[g0_cycles/L229_w92_window/obstruction_map|obstruction_map]]: The m = 92
 obstruction map: every classical analytic channel PROVED spent at the surviving
 corner cell (q', p') -- fractional-parts bounds, irrationality measures,
@@ -79,7 +89,7 @@ and the width kill ([[g0_cycles/L228_w92_width_kill/_index|L228]]) leave one
 exponent pair, and this theorem converts that survivor into a
 concrete trap -- any hypothetical 92-cycle lives at the corner cell
 (q', p') with its minimal element confined to a single explicit
-interval spanning less than one octave in ratio (3.745e21 to
+interval spanning about 2.2 octaves in ratio (3.745e21 to
 1.723e22). The lower end is a floor lift: 1.586x above the verified
 floor X0, extracted from the margin alone. The upper end is the kill
 threshold itself: a cycle whose minimum cleared X* would satisfy
@@ -163,8 +173,8 @@ this machinery is recorded on this claim's doors.
 ## Roadmap
 
 The proved theorem, the closed second-window caveat, and the rounding
-corrigendum are recorded in the standing prose above. Two doors stay
-open:
+corrigendum are recorded in the standing prose above. Two doors
+remain, one open, one dormant:
 
 - [ ] [[g0_cycles/L229_w92_window/doors/m92_residue/_index|m92_residue]]
   (open): the named residue target (M92)/(M92+) -- the one statement

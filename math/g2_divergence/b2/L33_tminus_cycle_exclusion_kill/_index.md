@@ -43,7 +43,7 @@ tier: 1
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:37:26Z
+updated: 2026-07-28T07:47:36Z
 ---
 
 # g2_divergence/b2/L33_tminus_cycle_exclusion_kill
@@ -63,11 +63,12 @@ j-uniform induction, with the degenerate (Nd) control marking the exact breaking
 point).
 
 [[g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/_index|evidence/]]:
-Machine evidence for L33: exhaustive Lemma-M word counts on residues for T,
-T_minus, and a mixed (Nd) system at j = 2 (all depths to 9), the degenerate
-negative control breaking without (Nd), the three T_minus cycles and the
-{5 * 2^m} non-reaching-1 family by exact orbit arithmetic, and the tight Ax3
-checked directly on integer ranges against the level-map prediction.
+Machine evidence for L33: exhaustive Lemma-M word counts on
+residues for T, T_minus, and mixed (Nd) systems at j = 2 and j = 3
+(all depths to 9), the degenerate negative control breaking without
+(Nd), the three T_minus cycles and the {5 * 2^m} non-reaching-1
+family by exact orbit arithmetic, and the tight Ax3 checked
+directly on integer ranges against the level-map prediction.
 
 ***
 

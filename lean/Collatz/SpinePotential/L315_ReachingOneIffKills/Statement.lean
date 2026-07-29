@@ -1,7 +1,6 @@
 /-
 Collatz/SpinePotential/L315_ReachingOneIffKills/Statement.lean -- the
-statement of claim L315 (the reaching-one iff). OPEN: statement only,
-no claim.
+statement of claim L315 (the reaching-one iff).
 
 Wiki claim: math/spine_potential/L315_reaching_one_iff_kills.
 Statement field: the charter conjecture is equivalent to the

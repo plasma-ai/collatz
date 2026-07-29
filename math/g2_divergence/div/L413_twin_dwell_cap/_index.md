@@ -75,7 +75,7 @@ depends_on:
   - L328
   - L343
 created: 2026-07-24T17:20:00Z
-updated: 2026-07-24T17:22:47Z
+updated: 2026-07-29T04:27:32Z
 ---
 
 # g2_divergence/div/L413_twin_dwell_cap
@@ -97,6 +97,15 @@ cross-check, the j-uniform Diophantine table covering every block to j = 4499
 import-free, the L328 closure certificates, the first-hit receipts, the
 exhaustive twin census with cycle detection and the {5, 7} inventory, and a
 falsifier control. Exit 0 = green.
+
+[[g2_divergence/div/L413_twin_dwell_cap/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the twin dwell cap --
+the two-log second measure: a Rhin-independent second cover of the j >= 4500
+leg's demand; the board supply hardening chain: five links clearing every
+recorded warrant rider on the G2' live board's supply lines; and the composed
+rider closure: three candidates closing the open rider and wiring the settled
+inventory, sharing chain infrastructure with G0's lock frontier. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -164,11 +173,22 @@ the plus side; (4) the constant is not claimed sharp (census truth
 in range: max finite twin dwell <= L*(j), saturating exactly at
 j in {4, 10} -- x = 21 in B_4, x = 1029 in B_10); (5) for j >= 4500
 the claim rides L328's leg alone, and L328's provenance grade
-(three-source restatement of Rhin 1987, primary bytes not in hand)
-travels with every such consumption; (6) whether any in-block twin
-cycle exists for j >= 3 is OPEN (census-clean to j = 18 in this
-corpus's evidence; the sparsity corollary bounds any inhabitant
-count by L*(j)).
+(load-bearing, primary-confirmed: Rhin 1987 held in tree and read
+direct) travels with every such consumption; (6) whether any in-block twin
+cycle exists for j >= 3 is not settled by this claim's own tree
+(census-clean to j = 18 in this corpus's evidence; the sparsity
+corollary bounds any inhabitant count by L*(j)). Item (6) is
+answered outside this claim's tree:
+[[g0_cycles/L368_locked_block_exclusion/_index|L368]](vi) proves,
+unconditionally and uniformly in j at its recorded tier 1, that
+the only in-block cycles of the 3n-1 twin are {1} in B_0 and
+{5, 7} in B_2 -- no in-block twin cycle exists for any j >= 3.
+Consumed alongside this claim, that twin rigidity empties (c)'s
+eventually-periodic alternative per run for every j >= 3 (the
+dwell cap holds outright there), collapses (d)'s in-block twin
+cycle sparsity bound L*(j) to zero, and certifies that the j = 2
+exception list every consumer of the L343/L413 pair must name is
+complete.
 
 **What this claim does NOT assert.** No twin analogue of L330's
 run-mass identity is claimed, so the plus side's reciprocal-floor
@@ -182,9 +202,14 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
 
 - [ ] Tier 0: the independent fresh-context adversarial
   verification that re-earns the scrutiny grade has not run.
-- [ ] Whether any in-block twin cycle exists for j >= 3 is open
-  (census-clean to j = 18; the sparsity corollary bounds any
-  inhabitant count by L*(j)).
+- [x] Whether any in-block twin cycle exists for j >= 3 is
+  answered in the negative by
+  [[g0_cycles/L368_locked_block_exclusion/_index|L368]](vi), whose
+  twin rigidity inventories the in-block cycles of the 3n-1 twin
+  as exactly {1} in B_0 and {5, 7} in B_2, unconditionally and
+  uniformly in j (tier 1 there); this claim's own census stays
+  clean to j = 18, and the sparsity corollary's bound L*(j) is
+  superseded by zero for j >= 3.
 
 **Next:**
 
@@ -192,9 +217,7 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
    every sign-blind dwell certificate silently asserts, so DIV
    consumers will lean on it.
 2. Harden the j >= 4500 leg: the claim rides L328 alone there
-   (primary bytes of Rhin 1987 not in hand); any effective
+   (provenance primary-confirmed on L328's card); any effective
    irrationality measure with exponent below ~26 closes the
    genuine 5.7-percent exponent gap, so improving L328's
    provenance -- or landing a second measure -- de-risks the leg.
-3. Push the j >= 3 in-block twin cycle question past the j = 18
-   census if a consumer needs the periodic branch inventoried.

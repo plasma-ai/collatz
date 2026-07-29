@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-23T19:30:28Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L372_area1_shell/evidence
@@ -20,7 +20,7 @@ updated: 2026-07-23T19:30:28Z
 [[g0_cycles/L372_area1_shell/_index|..]]
 
 [[g0_cycles/L372_area1_shell/evidence/main.py|main.py]]: entry point; exit
-0 = green. Runtime ~2 s with --quick, minutes full.
+0 = green. Runtime ~2 s with --quick, over an hour full.
 
 ***
 

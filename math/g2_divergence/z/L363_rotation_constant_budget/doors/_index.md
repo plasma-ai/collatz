@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:38:53Z
-updated: 2026-07-24T01:08:20Z
+updated: 2026-07-29T05:23:09Z
 ---
 
 # g2_divergence/z/L363_rotation_constant_budget/doors
@@ -17,27 +17,30 @@ updated: 2026-07-24T01:08:20Z
 [[g2_divergence/z/L363_rotation_constant_budget/_index|..]]
 
 [[g2_divergence/z/L363_rotation_constant_budget/doors/a13_overlap_transport/_index|a13_overlap_transport/]]:
-The once-hoped effective-side overlap ("an effective ~2^295 floor strictly below
-the computed b0 = 1000 ceiling"): the arithmetic is certified -- the threshold
-bracket (294.03, 294.05) re-derives from the effective-measure constants alone
--- but the composition is void: the two kills have opposite value-bound
-directions and disjoint word objects. Walled as a transport; the reopen price is
-a genuinely new bridging lemma.
+The once-hoped effective-side overlap ("an effective ~2^295 floor strictly
+below the computed b0 = 1000 ceiling"): the arithmetic is certified -- the
+threshold bracket (294.03, 294.05) re-derives from the effective-measure
+constants alone -- but the composition is void: the two kills have opposite
+value-bound directions and disjoint word objects. Walled as a transport; the
+reopen price is a genuinely new bridging lemma.
 
 [[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|m1_general_pair_debt/]]:
-The M1 leg of the composed closure: the general-consecutive-pair zero-window,
-demand, and membership lemmas the canonical-core closure still assumes.
-Verification debt, not open mathematics -- the proofs are filed at sibling claim
-L441 (the lock's partial closing theorem); what is owed is verified grade there,
-after which the canonical-core composed closure sheds its last hypothesis.
+The M1 leg of the composed closure: the general-consecutive-pair
+zero-window, demand, and membership lemmas the canonical-core
+closure still assumes. Verification debt, not open mathematics --
+the proofs are filed at sibling claim L441 (the lock's partial
+closing theorem), whose recorded tier-1 warrant meets the door's
+verified-grade condition; uncashed -- the canonical-core composed
+closure still owes its statement of record before it sheds its
+last hypothesis.
 
 [[g2_divergence/z/L363_rotation_constant_budget/doors/m3_full_family/_index|m3_full_family/]]:
 The M3 leg: extending the per-scale kill from the canonical word to the full
 slope-1/L3 mechanical family. Two exact branches -- M3-a (F0-offset supply + a
-recurring multiplicative CF-growth clause no effective irrationality measure can
-supply) and M3-b (offset zero-window run form; the longest-run probe was never
-measured). Quadratic supply certified infeasible on the ladder; bypassed for the
-fence sentence, live for the effective face.
+recurring multiplicative CF-growth clause no effective irrationality measure
+can supply) and M3-b (offset zero-window run form; the longest-run probe was
+never measured). Quadratic supply certified infeasible on the ladder; bypassed
+for the fence sentence, live for the effective face.
 
 ***
 

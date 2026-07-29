@@ -28,7 +28,7 @@ infeasibility is certified by a pencil-arithmetic chain that uses
 no solver at all).
 
 **The attack design.** Refute the claim by independent
-re-derivation, trusting nothing from the claim's own code. (i) The
+re-derivation, relying on nothing from the claim's own code. (i) The
 existence attack: re-encode both classes from the statement alone
 and search for a SAT point — any exact feasible measure refutes the
 claim outright, and the encoding is small enough that a solver

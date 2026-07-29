@@ -162,4 +162,4 @@ convention rider; N5 and its coprimality input; the prefix/tail
 recursion and the N5-general renormalization at all 78 pairs
 i < j <= 13; the N6 ladder instances (including gcd(D_4, D_11) = 23
 and the 929 sharpness leg); and exhaustive-rotation conductor
-maximality at small levels. ~5 s quick, ~30 s full.
+maximality at small levels. ~30 s in either mode.

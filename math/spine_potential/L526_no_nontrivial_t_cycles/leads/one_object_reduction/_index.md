@@ -1,0 +1,207 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction
+desc: |
+  Open lead: the one-object reduction of the Banach-Tarski program.
+  Its instrument obligations type as four carrier demands -- operator,
+  S-arithmetic boundary, Schreier, mass/capacity -- each with its own
+  additive sign-site, and under recorded clause-complete translations
+  the demands stay singletons: no cell merges two. Three partial
+  translations and two impossibility checkpoints price the gap; "one
+  Banach-Tarski invariant" becomes four typed constructions plus three
+  bridge theorems.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T07:30:00Z
+updated: 2026-07-28T07:30:00Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+The two-pole sandwich of the sibling
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient
+class-transposition sandwich]] invites a standing wish: one
+paradox-grade invariant that decides the sign. Typed against what the
+corpus records, the wish is not one object. The paradox-facing
+instrument obligations on record are four demands on four different
+carriers -- the carrier demands -- each posed on a committed card,
+each retaining the +1 at its own sign-site. The reduction lives beside
+the sandwich because the sandwich's design law is what makes the four
+one program; the demands themselves live where their carriers live.
+
+- **D1 (operator).** A stable, range-sensitive quantity of the pair
+  (pi, P_+) on l^2(Z) that separates the known 3n - 1 reducing
+  subspaces (the twin's inhabited cycle classes) and implies Mori
+  irreducibility non-tautologically; algebra-level data without P_+
+  does not count. Sign-site: the range shift e_n -> e_{3n+1}. Home:
+  [[wall/foundations/L66_no_affine_linearization/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]],
+  with
+  [[wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
+  and
+  [[wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]].
+- **D2 (S-arithmetic boundary).** An Aff(Z[1/6])-equivariant
+  instrument on the horocyclic product H^2 x T_2 x T_3 (the hyperbolic
+  plane with the 2- and 3-adic trees) reading the boundary coordinate,
+  separating the twin cycle words, and yielding a pointwise statement
+  about integral orbits, with the retained cocycle a non-coboundary
+  relative to a stated regularity class. Sign-site: the horocyclic
+  kick rho/2^E and the ordered boundary endpoint rho/(2^E - 3^k).
+  Home:
+  [[wall/foundations/L66_no_affine_linearization/leads/sarithmetic_affine_home/_index|sarithmetic_affine_home]].
+- **D3 (Schreier).** A Schreier-graph invariant of the
+  three-involution action meeting the four-part exclusion: it
+  separates the negative cycle components, degenerates on the G_5
+  control, implies the positive cycle kill, and is not a function of
+  the component partition, stopping times, descent depth, or raw ball
+  growth. Sign-site: the mixed-modulus involution tau_{1(4),2(6)}.
+  Home:
+  [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry]].
+- **D4 (mass/capacity).** A mass or capacity mu with a
+  sub-duplication estimate carrying the tube-form level-uniformity
+  clause, a height-versus-Haar normalization comparison, and retention
+  of the sign gate with its v_2(x + 1) threshold. Sign-site: the gated
+  inverse odd branch (2x - 1)/3. Home:
+  [[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]].
+
+**Vetting the sign-sites.** Each demand carries its sign-site as a
+clause, and a sign-site clause is an operational consumption claim:
+the built instrument's conclusion must change when the sign datum at
+that site is swapped. That test stands at tier 1 --
+[[wall/wallb/excursion/L333_consumption_battery/_index|L333's
+consumption battery]] makes CONSUMING-vs-BLIND machine-decidable
+through a flip harness and an invariance harness with planted
+cross-fed controls, and its cleaning-shift table shows the sign
+datum cannot be normalized away -- and the battery's roadmap asks
+for exactly this candidate stream: any proposed replacement
+sign-read runs both harnesses and controls before it earns theory
+investment. The docket's other vetting wire,
+[[wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]'s
+upgrade clause sending candidate pairings through
+[[wall/sign_datum/L154_signed_term_stress_test/_index|L154's trap
+check]], is the test shape the battery records as its precedent; the
+battery is its harness-grade form for a D1-D4 candidate's sign-site
+read.
+
+**The reduction relation, and the singleton partition.** Call one
+demand recorded-reducible to another when a clause-complete
+translation exists in corpus material alone: every clause of the
+target demand delivered, sign-site carried to sign-site, no target
+instrument inserted by hand. Under this relation the four demands
+partition as {{D1}, {D2}, {D3}, {D4}} -- all singletons; no
+off-diagonal cell closes. This is a statement about what the corpus
+records, NOT an intrinsic non-equivalence theorem: the demands may yet
+be equivalent as mathematics, but nothing on record makes them so, and
+until a bridge is proved, building one demand's instrument discharges
+nothing on the other three.
+
+**Three partial translations survive, at sketch strength.**
+
+- *Boundary to operator (D2 -> D1).* Pull the boundary observable back
+  to the diagonal integer trace and represent it on l^2(Z): with
+  s_3: e_n -> e_{3n}, u: e_n -> e_{n+1}, and P_odd the odd-coordinate
+  projection, the composite u s_3 P_odd sends e_n -> e_{3n+1} on odds
+  -- Mori's odd partial isometry, and the u^{+1} factor of the V_+
+  identity on
+  [[wall/foundations/L66_no_affine_linearization/leads/covariance_flip_no_go/_index|covariance_flip_no_go]];
+  the sign-site carries. Missing: stability, control-subspace
+  separation, and non-tautological irreducibility -- nothing in the
+  boundary demand's interface yields operator rigidity.
+- *Operator to Schreier (D1 -> D3).* The reducing-subspace lattice of
+  the concrete representation is the orbit partition (Mori's Lemma
+  4.2.2, as recorded on covariance_flip_no_go); P_+ transports to the
+  positive end and the range shift to tau_{1(4),2(6)}. But the output
+  is exactly the component-partition invariant D3's exclusion clause
+  forbids, and it carries no G_5 calibration.
+- *Schreier to boundary (D3 -> D2).* Each of Kohl's three class
+  transpositions acts on its interchanged classes by a partial affine
+  map, and the three forward germs are exactly the affine alphabet
+  {x + 1, 2x, (3x + 1)/2}; composing germs along a word recovers the
+  coefficient pair (3^k/2^E, rho/2^E) and with it the sign-site.
+  Missing: the global equivariant instrument, the regularity class,
+  and the pointwise theorem -- the whole upper half of D2.
+
+**Two impossibility checkpoints price the cells that remain.**
+
+*The finite-place sign loss (against D1 -> D2, scoped).* The
+positivity projection's diagonal function has no continuous extension
+to the profinite spectrum: the witness pair is (6^j, -6^j), two
+sequences converging to the same point 0 of Z_2 x Z_3 on which the
+indicator of positivity holds the values 1 and 0. Any translation
+factoring only through the finite-place C*-diagonal therefore loses
+the sign. The obstruction is categorical -- continuity, C* -- not
+information-theoretic: Z -> Z_2 is injective, so the sign IS a
+(wildly discontinuous) function of the finite-place image, and the
+unscoped slogan "any bridge forgetting the Archimedean seat loses the
+sign" is false and is not carried here. This is the placement
+[[wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]]
+records -- P_+ lies in the l^infinity diagonal and not in the
+C*-diagonal -- sharpened to an explicit witness.
+
+*The amenable-shadow lift (against D2 -> D3).* Every group
+homomorphism out of the amenable affine shadow Z[1/6] semidirect Z^2
+has amenable image -- push the invariant mean forward -- so no lift
+factoring through the shadow as a plain homomorphism reaches the
+non-amenable class-transposition pole; a viable translation must
+retain the parity-domain groupoid data. Its word-level strengthening
+is leg (d) of
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves/_index|the
+GGT symbolic instrument graves]]: the forward germ monoid is not
+right-Ore, so no group of fractions launders the domains away.
+
+*The mass column (D4 against the rest).* In its Haar/count incarnation
+D4 is mass-typed: a measure channel ends at nullity, never emptiness
+([[wall/foundations/L66_no_affine_linearization/_index|L66]], clause
+(5d)), so no recorded translation out of D4 yields the pointwise or
+component-level conclusions D1-D3 demand, and none of the reverse
+directions supplies a sub-duplication exponent. The column's own floor
+is exact: no power weight x^{-p} is both summable and strictly
+sub-duplicating -- the gated two-branch factor tends to
+F(p) = 2^{-p} + (3/2)^p, strictly convex with F(0) = F(1) = 2, so it
+dips below 2 exactly on 0 < p < 1, where x^{-p} is not summable -- and
+the unqualified point-capacity clause is tautological, since the
+resolvent weight w = sum_k lambda^{-k} P^k mu exists for every
+countable deterministic map and both signs: the vacuity
+[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
+records, whose tube-form uniformity clause carries all the content. A
+non-additive point capacity meeting these prices is the column's open
+escape, not a grave.
+
+**What replaces the one invariant.** The typed corpus gap: four
+constructions -- the D1 operator quantity; a specified compact/regular
+S-arithmetic cocycle with a pointwise trace theorem; the four-clause
+Schreier invariant; a quantitatively scaled capacity carrying the
+tube-form uniformity clause -- plus three bridge theorems: a
+marked-pair transport between the operator and boundary demands (the
+D1-D2 cell), a composition-compatible class-transposition lift
+retaining parity-domain data (the D2-D3 cell, fenced at the sibling
+sandwich), and an orbit-partition enrichment that outruns the
+component-partition exclusion (the D1-D3 cell, meeting at
+[[wall/foundations/L66_no_affine_linearization/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]]
+and
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry]]).
+"One Banach-Tarski invariant" names this list, and nothing shorter.
+
+**Not a reformulation.** A composition note over recorded instrument
+demands: it asserts no implication toward the conjecture or toward
+[[spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], so no
+bridge obligation arises; each demand's grade lives on its own card,
+and the singleton partition is a fact about the recorded corpus that
+moves nothing by itself.
+
+**Upgrade condition.** Two ways up. Close a cell: complete one of the
+three partial translations to clause-completeness with the sign-site
+carried -- a closed cell merges two demands and shortens the list; the
+D2-D3 cell is priced hardest (the amenable-shadow checkpoint plus the
+Ore leg), and the D2 -> D1 pull waits on any operator-rigidity clause.
+Or pose the intrinsic question: fix categories and morphisms for
+"stable quantity", "equivariant instrument", "graph invariant", and
+"capacity" under which a one-object theorem -- equivalence or provable
+non-equivalence of the demands -- is well posed; the recorded relation
+is the coarse shadow of that question, and either answer upgrades this
+card.

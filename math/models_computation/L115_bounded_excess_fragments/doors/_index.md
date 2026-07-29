@@ -39,8 +39,8 @@ Open door: sup_E of the certified fragment rates versus the full family's rate,
 and the uniform-in-E anti-coverage form blocked at the E0 = 12 crossing. A
 stronger certified full-family lower constant would reopen the mechanism;
 effective Diophantine control on the driving Sturmian slope (L328) is the input
-shape the failure analysis names as missing. A verification-round probe at
-L = 1024 blocks the window mechanism below 19/10 for every E >= 8, leaving E = 7
+shape the failure analysis names as missing. A verification-round probe at L =
+1024 blocks the window mechanism below 19/10 for every E >= 8, leaving E = 7
 the only genuinely undecided value.
 
 ***

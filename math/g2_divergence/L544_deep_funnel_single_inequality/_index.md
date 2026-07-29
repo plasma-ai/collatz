@@ -94,6 +94,26 @@ integer certificates above place the exact constant between consecutive
 four-decimal values.  No existing filed claim carries clauses (a), (b), (d),
 or the AM-9 assertion of (c).
 
+**The constant's other names.** Together with L402's canonicalization
+threshold, the constant of (c) is met on every kill front: on the cycles
+front as the lower edge of
+[[g0_cycles/L116_sdw_ceiling_anatomy/_index|L116(C)'s residual window after
+any total tower kill, K > 1.7095 m — the sole m-growing floor in the SdW
+range anatomy]]; on the tower front as
+[[g1_tower/L379_break_rewrite_dissolved/break_ledger|the twin mean-depth
+floor D/W > 1/(L3-1) on L379's break ledger, whose certified 41/24 repair
+(3^41 < 2^65) rounds the same constant downward]]; on the divergence front
+as the coefficient of
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|the gap floor
+g > (j-1)/(L3-1) that L546(a) forces at expensive down-windows (excess >= 2,
+an antecedent unwitnessed through its level-23 census), carrying the same
+strict bracket]].  All four names are the supercritical word-supply rate
+1/(L3-1), so a margin instrument beating the rate on one front names its
+target shape on the others; the clause-(c) bracket is the one reusable
+certificate.  These are naming edges, not inputs; the bracket is
+unconditional integer arithmetic, so citing it spends nothing under the
+rider (e).
+
 **Sign-site.** The \(+1\) enters the pinch through the depth
 \(a=v_2(x+1)\) whose hit density is priced in (a).  In the source ledger the
 deciding tax gap is \(123=3\cdot41\), explicitly identified as the \(+1\)'s

@@ -417,6 +417,6 @@ a Part II near-return battery at toy cells, the Remark 2 fence
 bracket 107 < 2^80 Lambda < 108, and the full twin-gate walk of
 section 7. Runtime ~0.2 s both modes; exit 0 iff all checks pass.
 
-Grade: **PROVED (reduction only)**, recorded by its author at
-tier 0. Nothing on this page excludes any wedge point; the m = 92
-corner remains open as the word-realization statement above.
+Grade: **PROVED (reduction only)**. Nothing on this page excludes
+any wedge point; the m = 92 corner remains open as the
+word-realization statement above.

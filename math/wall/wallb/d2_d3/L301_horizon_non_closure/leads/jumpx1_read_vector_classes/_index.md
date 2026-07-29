@@ -17,22 +17,22 @@ updated: 2026-07-27T12:22:26Z
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/leads/_index|..]]
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/evidence/_index|evidence/]]: Probe for the JUMP_X1 constancy-class lead: forward simulation of
-the tracked map through L301's own evidence module at every t in
-[8, 100], the LTE closed forms to j <= 200, the class partition,
-maximality, and the odd-t-only literal in the tracked gate. Exit 0
-= green; runtime well under 10 s.
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/evidence/_index|evidence/]]:
+Probe for the JUMP_X1 constancy-class lead: forward simulation of the tracked
+map through L301's own evidence module at every t in [8, 100], the LTE closed
+forms to j <= 200, the class partition, maximality, and the odd-t-only literal
+in the tracked gate. Exit 0 = green; runtime well under 10 s.
 
 ***
 
 **Where it points.** L301 is refuted as stated because part (ii) calls
 JUMP_X1 "a pure alpha row: every read constant" without a parameter
 restriction while the proof extracts constancy only on `t == 3 (mod 4)`.
-The successor repair (allocated id L558) must put that qualifier in the
-proposition. This lead settles the sharper question the qualifier invites —
-why 3 mod 4, whether the restriction is necessary, and what the best
-available statement is — so the successor can state the strongest true form
-rather than the minimal patch.
+The successor row L558 states that qualifier in the proposition. This lead
+records the sharper question the qualifier invites — why 3 mod 4, whether
+the restriction is necessary, and what the best available statement is —
+whose answer L558 states as the full fiber partition: the strongest true
+form rather than the minimal patch.
 
 **The observation.** Write `Lm(j) = nu2(3^j - 1)`, `Lp(j) = nu2(3^j + 1)`.
 For EVERY t >= 2, the JUMP_X1 increment vector over
@@ -80,9 +80,10 @@ restriction, baked in where the all-odd grid hides it):
   coordinate `D_{x+3}` as the literal `2`. That is `1 + Lp(t-1)` at ODD t
   only; at even t the true value is 3. The tracked grid
   (`base_t = 163`, step 4) is entirely odd, so the run stays green and the
-  restriction is invisible in the assertion itself. The successor's evidence
-  should assert the general closed form with its parity split, so the
-  restriction is visible where it is asserted.
+  restriction is invisible in the assertion itself. L558's evidence asserts
+  the general closed form with its explicit parity split, so the
+  restriction is visible where it is asserted and the odd-grid literal
+  defect is not repeated there.
 - `evidence/main.py` gates its grid reach at `bit_length >= 181`
   (i.e. >= 2^180) while the surrounding prose advertises members beyond
   2^190. The prose is true (grid t reaches 199); the gate is looser than
@@ -94,12 +95,17 @@ simulation of the tracked map through L301's own `window_profile` at every
 LTE closed forms to `j <= 200`, the class partition, maximality, and the
 odd-t-only literal, all as named checks, exit 0 = green.
 
-**What would upgrade it.** The successor claim stating the full-partition
-form (or the single-class qualifier) with this closed form in its evidence,
-then the verify channel's independent grade. Until then this is an
+**What would upgrade it.** Nothing further is owed: L558 states the
+full-partition form with the proposition-level qualifier, carries the
+parity-split closed form in its evidence, and its whole-statement
+fresh-context pass returned refutation-failed with the dual dependency
+grade. What this lead still tracks on its own are the two latent scope
+defects above, live in L301's tracked evidence gate. The card stands as an
 author-recorded observation, tier 0 by construction.
 
 Related pages: [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301]] —
 the refuted row whose statement defect this lead scopes;
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_proof|L301 proof]] — the frozen
-argument whose subsequence extraction the closed form generalizes.
+argument whose subsequence extraction the closed form generalizes;
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]] — the
+successor row stating the qualifier and full fiber partition.

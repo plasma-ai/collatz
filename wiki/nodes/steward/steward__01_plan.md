@@ -19,9 +19,10 @@ preempts mission work), consults the audit ledger first — a REFUTED verdict fr
 the last iteration is this iteration's first order of business — re-reads any
 foundations pointers live in the ledger, and poses the iteration's target with a
 disk-checkable done-condition, priced in whole iterations against the remaining
-budget. The fenced block below is the deployable step file, byte-exact — its
-slot line is replaced per [[nodes/steward/steward__profiles|steward__profiles]]
-at seed time, and everything else deploys verbatim.
+budget. The fenced block below is the deployable step file, byte-exact — the one
+steward fence without a slot
+([[nodes/steward/steward__profiles|steward__profiles]] fills the other four):
+the whole block deploys verbatim.
 
 ```markdown
 ---

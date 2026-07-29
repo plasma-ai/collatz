@@ -110,7 +110,7 @@ status: proved
 tier: 0
 depends_on: [L265]
 created: 2026-07-24T01:40:00Z
-updated: 2026-07-24T01:21:51Z
+updated: 2026-07-28T07:51:16Z
 ---
 
 # wall/wallb/d1/L266_every_horizon_demand
@@ -129,13 +129,14 @@ the dip ledger — the named frequency residual of the every-horizon demand (bou
 the forward Phi-dip profile and event size upgrades to event frequency), open on
 both sides.
 
-[[wall/wallb/d1/L266_every_horizon_demand/evidence/_index|evidence/]]: Machine
-evidence for L266: certificate and rate-constant replays, MF1's exact fd-ledger
-equality, the MF2 demand at every settled battery horizon, the G4 shape control,
-the self-pricing bound with its -1-stress failure witness, the crossing
-exhibit's exact bracket, the cascade replay by own CRT lift with the 115/0
-pd-shadow, and the OL1/OL7 instrument legs. Exact arithmetic; quick ~0.6 s, full
-~5 s; exit 0 = green.
+[[wall/wallb/d1/L266_every_horizon_demand/evidence/_index|evidence/]]:
+Machine evidence for L266: certificate and rate-constant replays,
+MF1's exact fd-ledger equality, the MF2 demand at every settled
+battery horizon, the G4 shape control, the self-pricing bound with
+its -1-stress failure witness, the crossing exhibit's exact
+bracket, the cascade replay by own CRT lift with the 115/0
+pd-shadow, and the OL1/OL7 instrument legs. Exact arithmetic;
+quick ~0.6 s, full ~0.7 s; exit 0 = green.
 
 ***
 
@@ -189,7 +190,7 @@ load-bearing). The one-sided factor-excess convention matches L265's
 one-sided cap: under-dense factors are unconstrained. The escalating
 cascade and its funded-hop shadow are the d1l5 lane's construction
 rows consumed as DATA — the recipe and the zero-funded count are
-independently replicated here by this claim's own lift, not trusted;
+independently replicated here by this claim's own lift, not assumed;
 the d1l5 alternation/exclusion finding (escalation keeps arrivals
 fd-or-tied while funded hops end pd) is cited as that lane's datum.
 This row stakes no claim on the coast/value side of manufacture (the
@@ -235,7 +236,7 @@ this round defines and does not claim.
   four corollaries (linear event-size floor, exact RL3a cap face,
   self-priced settlement, shape control), the crossing exhibit, and
   the cascade replay, every leg machine-checked in exact integer
-  arithmetic (quick ~0.6 s, full ~5 s, exit 0).
+  arithmetic (quick ~0.6 s, full ~0.7 s, exit 0).
 - [x] Tier 0 with the channel disclosed: the proof chain was
   independently re-derived on paper at verification with no gap,
   the self-pricing +1 confirmed exactly load-bearing, and coverage

@@ -1,10 +1,9 @@
 /-
 Collatz/SpinePotential/L315_ReachingOneIffKills/Proof.lean -- the
-kernel proof of claim L315 (the reaching-one iff). The wiki claim is
-OPEN pending promotion: `claim` below proves the equivalence between
-the charter conjecture and the three kills; it asserts NONE of the
-four component targets (the conjecture, G0, G1, G2'), which all
-remain open.
+kernel proof of claim L315 (the reaching-one iff): `claim` below
+proves the equivalence between the charter conjecture and the
+three kills; it asserts NONE of the four component targets (the
+conjecture, G0, G1, G2'), which all remain open.
 
 The two orbit atoms the assembly needs live here, inside this
 claim's namespace:

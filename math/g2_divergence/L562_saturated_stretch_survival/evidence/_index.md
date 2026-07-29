@@ -20,7 +20,8 @@ Deterministic exact-integer legs for the seam, both sides of the dichotomy,
 the two valuation branches, re-entry, the consecutive-run, boundary, and
 total-count fences, and the pinned grid counts, in quick and full modes.
 
-[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/_index|verify/]]: Independent generative attack on the whole L562 survival row: words built
+[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/_index|verify/]]:
+Independent generative attack on the whole L562 survival row: words built
 from block lengths and cross-tallied against a transfer-matrix recurrence,
 the seam as an XNOR mask identity, both branch families out to ~2^120, and
 the short and long displayed fences recomputed arrow by arrow.

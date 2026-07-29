@@ -28,7 +28,8 @@ for K1 < 15 and K2 < 9 with the closed-form rationals bracketed, Terras
 completeness at N = 1..12, the negation conjugacy with transition-level
 isomorphism and equal path counts, and reference-orbit run caps.
 
-[[g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|verify/]]: Independent second-route attack on the whole L343 dwell-cap row.
+[[g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|verify/]]:
+Independent second-route attack on the whole L343 dwell-cap row.
 
 ***
 

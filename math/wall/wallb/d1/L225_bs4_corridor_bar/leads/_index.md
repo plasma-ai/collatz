@@ -1,0 +1,39 @@
+---
+name: wall/wallb/d1/L225_bs4_corridor_bar/leads
+desc: |-
+  The claim's lead folder: RRW band pricing, the
+  Kontorovich-Lagarias large-deviations rate function read against
+  the corridor band's realizability-or-emptiness face. One
+  directory per idea.
+tags: []
+sources: []
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T10:50:23Z
+---
+
+# wall/wallb/d1/L225_bs4_corridor_bar/leads
+
+[[wall/wallb/d1/L225_bs4_corridor_bar/_index|..]]
+
+[[wall/wallb/d1/L225_bs4_corridor_bar/leads/rrw_band_pricing/_index|rrw_band_pricing/]]:
+Open lead (literature): the printed RRW large-deviations apparatus prices
+the corridor band. K-L eqs. 4.3-4.4's rate function g(a), M_RRW(theta) =
+(1/2)(2^theta + (2/3)^theta), costs a length-L window at tilted drift a at
+e^{-g(a)L} per seed, so band strata sustained for L = c log x carry model
+count x^{1 - c g(a) + o(1)} -- positive exponent throughout the band.
+Verdict: inhabited at model grade; an emptiness proof must consume input
+the model lacks. Tier-0 context.
+
+***
+
+One lead stands on this claim, open: RRW band pricing reads the
+corridor band's realizability-or-emptiness face against the printed
+large-deviations apparatus of the Kontorovich-Lagarias
+stochastic-models paper and finds the band inhabited at model grade —
+the rate function prices every band stratum at a positive model-count
+exponent throughout the band's Theta(log p) window lengths. The yield
+is a direction call on the claim's open face: an emptiness proof must
+consume input the model lacks — integrality, realization — and a
+realizability hunt can be steered by the model-optimal tilted profile.
+Its recorded upgrade is the exact-arithmetic evaluation of the rate
+function at the band's drift endpoints.

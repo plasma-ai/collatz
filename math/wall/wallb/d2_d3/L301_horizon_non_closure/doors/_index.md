@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:05Z
-updated: 2026-07-24T02:20:05Z
+updated: 2026-07-29T04:39:40Z
 ---
 
 # wall/wallb/d2_d3/L301_horizon_non_closure/doors
@@ -21,8 +21,9 @@ Open door: do deep-ending horizon windows exist at unbounded scale? The
 depth-budget law forbids class-guaranteed deep enders at c = 1, but sporadic
 ones exist at every small scale censused (frequencies ~2^(n-1-d)); a proof of
 unbounded-scale existence (e.g. backward-tree counting) is the front. Its
-re-arming role is gone (the candidate class is dead per L247); what remains live
-is the front's constructive content and its shallow twin.
+re-arming role is contingent, not gone (the class is conditionally dead per
+L247, on the open F-a supply hypothesis H_Fa); live either way are the front's
+constructive content and its shallow twin.
 
 ***
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 1: core lemmas of the balanced-word kill.
+"""Core lemmas of the balanced-word kill.
 
 Exact integer/Fraction arithmetic throughout.  Sections:
   C1  Lemma P (minus-leaf pricing law), fresh event sweep.

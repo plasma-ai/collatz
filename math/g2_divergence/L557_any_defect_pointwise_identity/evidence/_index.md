@@ -18,7 +18,8 @@ updated: 2026-07-27T15:17:28Z
 [[g2_divergence/L557_any_defect_pointwise_identity/evidence/main.py|main.py]]:
 deterministic exact-arithmetic checks.
 
-[[g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L557 any-defect identity row.
+[[g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|verify/]]:
+Independent second-route attack on the complete L557 any-defect identity row.
 
 ***
 

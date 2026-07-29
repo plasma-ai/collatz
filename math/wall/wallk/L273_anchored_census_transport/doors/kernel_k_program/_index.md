@@ -5,9 +5,9 @@ desc: |
   recorded grades: mirror slack calculus (L339), exact aggregate (L404),
   pointwise strata floors (L403, refuted-as-worded), census certificates
   (L405). The calculus and census cores refile as L563/L564; L404 as L545;
-  L403 repaired narrowly as L548 -- all tier 0, transferring no source
-  grade and supplying no windowed coset-minimum lower bound. SBC and NK
-  stay source-only leads; the pointwise gap is the residual.
+  L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, transferring
+  no source grade and supplying no windowed coset-minimum lower bound. SBC
+  and NK stay source-only leads; the pointwise gap is the residual.
 status: dormant
 created: 2026-07-24T12:20:00Z
 updated: 2026-07-27T14:36:16Z
@@ -29,14 +29,14 @@ have fresh in-tree reconstructions: the mirror calculus at
 backward-walk census certificates at
 [[wall/wallk/L564_backward_walk_duality_certificates/_index|L564]],
 both proved at tier 0 without importing a source grade. Source ids
-L404 and L403 now have the qualified tier-0 filings
+L404 and L403 now have the qualified filings
 [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-and narrow
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
-respectively. None of these filings supplies the missing pointwise
-floor; this door keeps the rest of the estate at its honest
-standing so nobody re-derives it blind or trusts it beyond that
-standing.
+(tier 0) and narrow
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+(tier 1), respectively. None of these filings supplies the
+missing pointwise floor; this door keeps the rest of the estate
+at its honest standing so nobody re-derives it blind or relies
+on it beyond that standing.
 
 **The recorded estate (source-program standing throughout).**
 (1) THE MIRROR CALCULUS (source registry id L339, independently
@@ -94,13 +94,16 @@ polynomially; moment barrier; tail truth 2^{-T} against proved
 completion detours are QUANTITATIVELY CLOSED: the aggregate
 calculus cannot reach pointwise minima. (3) THE POINTWISE STRATA
 FLOORS (source id L403, re-derived and narrowed as
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 0):
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 1):
 Theorems NPT/BTF (periodic-tail and
 block-tail minima floors, y >= (3^{pm} - c_P)/|D_P| off realized
 cycles, sign living entirely in the exception clause) are REFUTED
-AS WORDED in the source's own record. L548 carries only its repaired,
-narrow statement: the f=1 identity at a power-of-three conductor, no
-windowed lower bound and no S-unit conductor weld. (4) THE CENSUS CERTIFICATES
+AS WORDED in the source's own record. L548 carries the repaired
+package -- the signed NPT/BTF floors with the realized-cycle
+exception clause and scoped finite census, the expanding K-TAIL
+transport, the DIV run-fraction fence, and the f=1 identity at a
+power-of-three conductor -- supplying no windowed lower bound and
+no S-unit conductor weld. (4) THE CENSUS CERTIFICATES
 (source id L405, author-grade): repaired backward-walk-duality
 certificates -- tau >= 55 forces minpos(gamma_w) > 10^9 for every
 w in {1,2}^tau except two explicit stems; exact odd-object minima

@@ -3,9 +3,9 @@ name: nodes/crew/crew__08_commit
 desc: |
   The final commit-and-finish step of the crew loop — it kills
   background compute, runs the completion check behind the campaign's
-  stale-review and pinned-model finish gates, commits the iteration
-  through fractal commit, and signals node finish only over the
-  committed final text.
+  three finish gates — stale-review, pinned-model, refuted-requirement —
+  commits the iteration through fractal commit, and signals node finish
+  only over the committed final text.
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
@@ -14,17 +14,18 @@ updated: 2026-07-24T22:46:06Z
 
 # nodes/crew/crew__08_commit
 
-Eighth and final step of the crew loop, deployed as `08-COMMIT.md`; it runs
+Ninth and final step of the crew loop, deployed as `08-COMMIT.md`; it runs
 attached after MANAGE (or directly after REVIEW on a leaf, whose seed carries no
 MANAGE) and closes the iteration, pinned `agent: claude`,
 `model: claude-fable-5` — the commit gate is a judgment seat on the cached
 thread. It kills the node's background compute, runs the completion check behind
 the campaign's three finish gates — the REVIEW covered the final text, on its
 pinned model, and no requirement rests on a refuted claim — commits the
-iteration with `fractal commit`, and, only when the gates clear and the commit
-has landed, signals `fractal node finish`. The commit lands every iteration;
-finishing is the conditional act layered on top. The fenced block below is the
-deployable step file, byte-exact.
+iteration with `fractal commit`, posts the one-line outbox liveness signal, and,
+only when the gates clear and the commit has landed, signals
+`fractal node finish`. The commit lands every iteration; finishing is the
+conditional act layered on top. The fenced block below is the deployable step
+file, byte-exact.
 
 ````markdown
 ---
@@ -59,13 +60,10 @@ slip out after completion is signalled.
 2. **Completion check.** Finish only when the Completion Requirements section is
    non-empty and every requirement is met -- re-read against the delivered state
    on disk, never assumed -- AND every child is finished or killed
-   (`fractal node list`). Never self-complete with active children; never
-   self-complete on an empty section. This item DECIDES whether to finish; the
-   finish itself is the last item, after the commit lands -- and the
-   stale-review gate's token re-run below must read the surface as REVIEW left
-   it, before the commit moves it. Three campaign gates then bind, each read
-   from the artifact at decision time, never waved through on the assumption an
-   earlier step handled it:
+   (`fractal node list`). This item DECIDES whether to finish; the finish itself
+   is the last item, after the commit lands. Three campaign gates then bind,
+   each read from the artifact at decision time, never waved through on the
+   assumption an earlier step handled it:
 
    - **The REVIEW must have covered the FINAL text.** Read the node's audit
      ledger (`$MEMORY_DIR/audits.md`); its latest entry must be this
@@ -90,8 +88,9 @@ slip out after completion is signalled.
 
    - **The REVIEW must have run on its pinned model.** Check the model fractal
      recorded for THIS iteration's 06-REVIEW step -- the model that actually
-     served it, stamped on its step row, not the model the plan named or
-     `fractal node config get model` reports. Read the `model:` pin from the
+     served it, stamped on its step row and read via `fractal node activity`
+     (the recorded-rows surface, never the raw db), not the model the plan
+     named or `fractal node config get model` reports. Read the `model:` pin from the
      deployed `$NODE_DIR/steps/06-REVIEW.md` frontmatter: if a weather drop
      served anything other than that pinned model, the REVIEW is VOID (a model
      drop never excuses the gate). Recovery mirrors a stale review: commit this
@@ -136,13 +135,21 @@ slip out after completion is signalled.
    Reserve `--force` for a true last resort -- it bypasses the scope check *and*
    lint.
 
-4. **Finish -- only when the completion check cleared, and only after the commit
-   has landed.** Signalling completion is the iteration's last act, never before
-   the commit, so `fractal node finish` is judged against the committed final
-   text. First re-read the commit's own hook activity (`git diff HEAD~`): if a
-   hook rewrite touched a page REVIEW read, the review is now STALE -- do not
-   finish this iteration; the next iteration's REVIEW covers the settled text.
-   Otherwise: `fractal node finish --reason="<reason>"`.
+4. **Post the one-line outbox update -- every iteration, the liveness
+   signal.** Status and cost as one line: mission state, what landed, spend
+   against cap from the recorded spend never an estimate; when finishing, say
+   so; after a failed commit, mark the line UNCOMMITTED. Post it with
+   `fractal radio post "<line>" --subject="<subject>" --priority=<0-10>` -- it
+   lands on your own outbox channel by default. This node runs `--no-sync`:
+   silence reads as dead and gets pruned -- this broadcast is why yours never
+   does.
+
+5. **Finish -- only when the completion check cleared, and only after the commit
+   has landed.** First re-read the commit's own hook activity
+   (`git diff HEAD~`): if a hook rewrite touched a page REVIEW read, the review
+   is now STALE -- do not finish this iteration; the next iteration's REVIEW
+   covers the settled text. Otherwise:
+   `fractal node finish --reason="<reason>"`.
 
    After finishing, if your parent is the user (root) node, post a brief
    sign-off to them -- what you accomplished, the final state, and any decision

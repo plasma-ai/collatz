@@ -21,18 +21,16 @@ updated: 2026-07-26T09:40:56Z
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/evidence/_index|evidence/]]:
-Machine evidence for the signed Schreier geometry lead: the
-complete residue-class replay of Kohl's identities, the
-orbit/component correspondence checks, ball and descent profiles
-for G_T and G_5, the negative BFS control, the orbit-count
-corollary, and the descent-depth/stopping-time comparison.
+Machine evidence for the signed Schreier geometry lead: the complete
+residue-class replay of Kohl's identities, the orbit/component correspondence
+checks, ball and descent profiles for G_T and G_5, the negative BFS control,
+the orbit-count corollary, and the descent-depth/stopping-time comparison.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem]]:
-The section map s bijects G_T-orbits on Z with undirected
-T-components; corollaries: at least five G_T-orbits on Z with
-equality iff Collatz plus the negative-side analogue, the explicit
-five-word G_5 descent set, and the proved descent-depth bound
-d(n) <= 3 sigma_T(s(n)) + 1. Lead-language support for the
+The section map s bijects G_T-orbits on Z with undirected T-components;
+corollaries: at least five G_T-orbits on Z with equality iff Collatz plus the
+negative-side analogue, the explicit five-word G_5 descent set, and the proved
+descent-depth bound d(n) <= 3 sigma_T(s(n)) + 1. Lead-language support for the
 signed_schreier_geometry entry; tier 0 by construction.
 
 ***

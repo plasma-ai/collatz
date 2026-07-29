@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: [L17, L18, L138]
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-23T17:33:13Z
+updated: 2026-07-29T04:26:10Z
 ---
 
 # models_computation/L139_tie_forcing_theorem
@@ -60,8 +60,9 @@ boundary via L138).
 [[models_computation/L139_tie_forcing_theorem/doors/_index|doors/]]: Doors of
 L139: the refute_tie_forcing attack brief (off-grid structural probes and a
 complete disjunct-enumeration LP search for a strict per-residue-affine
-survivor, recorded for a fresh-context verifier) and the collapse_all_rates
-strengthening, walled by the machine-checked weakness example A(n) = n [3 | n].
+survivor, both executed by the fresh-context campaign; walled) and the
+collapse_all_rates strengthening, walled by the machine-checked weakness
+example A(n) = n [3 | n].
 
 [[models_computation/L139_tie_forcing_theorem/evidence/_index|evidence/]]:
 Machine evidence for L139 (tie-forcing): the -1 self-loop, the CRT walk, and the

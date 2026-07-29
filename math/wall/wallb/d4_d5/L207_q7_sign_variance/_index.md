@@ -124,7 +124,14 @@ input rather than claimed; the flag is resolved by
 [[wall/wallb/d4_d5/L208_point_fixed_truth_flip/_index|L208]], which proves the
 flip with the point held fixed. The
 [[wall/wallb/d4_d5/L207_q7_sign_variance/doors/point_coordinate_reading/_index|point_coordinate_reading]]
-door records the graduation.
+door records the graduation. (c) Clause (ii) is door-relevant on L147's side:
+[[wall/sign_datum/L147_sign_consumption_witnesses/doors/q7_cycle_existence/_index|L147's q7_cycle_existence door]]
+records that no M_{7,-1} cycle is known, with the r = 1 emptiness its
+only proved datum independent of this row; the all-r INTO-1 emptiness
+of (ii) bars any integral cycle of M_{7,-1} from passing through 1,
+so the door's open question reduces to anchor-free cycles. The door's certified
+consumption set for S_cyc stays {3, 5} either way -- this edge, like
+(a), carries no proof load.
 
 **Scope and fences.** Clause (ii) carries no fence: the emptiness
 proof is unconditional at every depth. Clause (i)'s replays are

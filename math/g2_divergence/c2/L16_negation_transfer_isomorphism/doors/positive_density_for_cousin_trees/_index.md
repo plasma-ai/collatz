@@ -4,9 +4,9 @@ desc: |
   Open door: upgrade the co-completeness barrier to a density
   barrier by proving a positive-density lower bound for tree_{-1}(5)
   (or tree_{-1}(17)). The census says ~1/3 empirically; nothing
-  proven exceeds exponent 1093/2500. The synthetic-model route to
-  density barriers graduated to the realization claims L88, L89,
-  L113.
+  proven exceeds exponent 6887/10000 (the windowed k = 9 rung, L58).
+  The synthetic-model route to density barriers graduated to the
+  realization claims L88, L89, L113.
 tags: []
 sources: []
 status: open

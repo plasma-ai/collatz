@@ -46,20 +46,19 @@ the corner over the C2 floor (0.51/(3(X0+1)) = 7.200e-23 <= 2^-73); harmonic
 mean 7.700928e41, maximal element > 2^139.14; with L229's window, >= 65 bits of
 internal spread.
 
-[[g0_cycles/L232_corner_harmonic_mean_pin/evidence/_index|evidence/]]: Machine evidence for L232: the pin's certified enclosures (Lambda(q')
-> 0, the F1 slack 7.200e-23 <= 2^-73, the pin 7.700928e41 and floor
-H_min > 7.70092775e41 (rounded down) > 2^139.14, the 65-bit spread
-against the
-window end), and the twin gate on exact rationals (17-cycle harmonic
-mean 35.75, mirrored ledger identity 2^11/3^7 zero-width, mirrored
-enclosure admits; Lemma 1/1' identities on the trivial and all three
-twin cycles).
+[[g0_cycles/L232_corner_harmonic_mean_pin/evidence/_index|evidence/]]: Machine
+evidence for L232: the pin's certified enclosures (Lambda(q') > 0, the F1 slack
+7.200e-23 <= 2^-73, the pin 7.700928e41 and floor H_min > 7.70092775e41
+(rounded down) > 2^139.14, the 65-bit spread against the window end), and the
+twin gate on exact rationals (17-cycle harmonic mean 35.75, mirrored ledger
+identity 2^11/3^7 zero-width, mirrored enclosure admits; Lemma 1/1' identities
+on the trivial and all three twin cycles).
 
 ***
 
 **Significance.** L232 turns the corner cell's exactly computed margin
 Lambda(q') into a size statement about any hypothetical cycle living
-there: the odd elements' harmonic mean is pinned to fifteen orders of
+there: the odd elements' harmonic mean is pinned to twenty orders of
 magnitude above the verified floor (2^139.14 against a floor of
 2^71 - 1), so some element is astronomically large, and — with the
 window of [[g0_cycles/L229_w92_window/_index|L229]] bounding the
@@ -87,7 +86,7 @@ children of the pinned cell).
 **How to verify.** Re-derive the proof from [_proof.md](_proof.md): the
 ledger identity, the two-sided squeeze, the pin, and the spread
 arithmetic. Then run the machine leg: `python3 evidence/main.py`
-(~0.3 s, BITS = 500; `--bits 700` for the stability rerun). The
+(~0.5 s, BITS = 500; `--bits 700` for the stability rerun). The
 evidence certifies the pin's enclosures (Lambda(q') > 0 inside
 [8.900755224e-23, 8.900755225e-23], the slack 0.51/(3(X0+1)) =
 7.200e-23 <= 2^-73 = 1.059e-22, the pin and floor prints, H_min >

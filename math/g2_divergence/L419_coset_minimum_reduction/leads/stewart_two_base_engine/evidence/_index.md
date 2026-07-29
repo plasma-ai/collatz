@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-26T07:40:35Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/evidence
@@ -17,11 +17,10 @@ updated: 2026-07-26T07:40:35Z
 [[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/_index|..]]
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/evidence/main.py|main.py]]:
-The priced-crossover check: parses the rung list from L419's live
-evidence, recomputes both signed full-period coset minima and z_max
-by exact integer arithmetic, and evaluates Stewart's displayed floor
-over the disclosed C sweep against the Poisson-scale window demand.
-Deterministic; runtime under 2 s.
+The priced-crossover check: parses the rung list from L419's live evidence,
+recomputes both signed full-period coset minima and z_max by exact integer
+arithmetic, and evaluates Stewart's displayed floor over the disclosed C sweep
+against the Poisson-scale window demand. Deterministic; runtime under 2 s.
 
 ***
 

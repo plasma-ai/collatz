@@ -74,6 +74,7 @@ depends_on:
   - L325
   - L343
   - L396
+  - L402
   - L418
   - L419
   - L548
@@ -85,7 +86,8 @@ updated: 2026-07-27T15:29:14Z
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]: Refutation of L417 as written: the proposition's registry
+[[g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]:
+Refutation of L417 as written: the proposition's registry
 predicate is false in the live tree; L566 is the qualified successor.
 
 [[g2_divergence/L417_carry_four_gap_reduction/doors/_index|doors/]]: The
@@ -99,7 +101,8 @@ deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
 integer power certificates; the quoted registry constants are named hypotheses,
 not re-derived. Exit 0 = green (~2 s).
 
-[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[g2_divergence/L417_carry_four_gap_reduction/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
 carry-face reduction -- the undecidability compass pricing where
 machine reformulations place the +1, and its geometric sibling
 fence: no vertex-transitive, purely 2-3-symbolic machine exists
@@ -107,11 +110,11 @@ fence: no vertex-transitive, purely 2-3-symbolic machine exists
 archimedean seat. Tier-0 by construction; one directory per
 idea.
 
-[[g2_divergence/L417_carry_four_gap_reduction/routes/_index|routes/]]: The claim's
-route folder: researched, actionable approaches to the four-gap reduction's
-residuals -- currently the rung quantifier lemma, statement work fixing what
-the coset-coherence inequality must actually quantify over. Tier-0 by construction;
-one directory per idea.
+[[g2_divergence/L417_carry_four_gap_reduction/routes/_index|routes/]]:
+The claim's route folder: researched, actionable approaches to the four-gap
+reduction's residuals -- currently the rung quantifier lemma, statement work
+fixing what the coset-coherence inequality must actually quantify over.
+Tier-0 by construction; one directory per idea.
 
 ***
 

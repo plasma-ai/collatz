@@ -53,7 +53,7 @@ preamble, Corollary 29).
   constant m/(704·2^60) (no 7/5), 60 summands — v3's constant is
   ≈ 1.42× stronger. Not consumed by the K-threshold legs of this
   claim; the m ≥ 92 clause DOES consume it, through Theorem 23's
-  iteration — a C++ case analysis with the same program-trust
+  iteration — a C++ case analysis with the same program-reliance
   character as Corollaries 24 and 29.
 - **Corollary 24, Table 1** (K lower bounds per m-range at the
   Definition-4 floor): the last row — for all m, K > 7.20·10^10 — is

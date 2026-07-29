@@ -146,8 +146,8 @@ backward-tree formalism (L14, sibling claim of this area; plain
 reference, cross-cluster). A depth-graded residual obstruction
 reaching the same missing ingredient from the builder's side
 (anchor depth >= c log x / log log x under positive density) is
-recorded with the missing-ingredient claims (L151/L162,
-siblings-to-come). Nothing here is built on either.
+recorded with the missing-ingredient claims (L151/L162, siblings,
+filed separately). Nothing here is built on either.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L57 as the barrier program's threshold theorem: value-pinned anchoring

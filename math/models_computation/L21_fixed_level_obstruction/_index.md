@@ -106,7 +106,9 @@ conjecture itself. The statement asserts exact counts to k = 40 as counts to
 k = 40 — no asymptotic claim is made. Survival depends only on the multiplier m,
 never on the additive constant b, so the (3, +1) and (3, -1) survivor counts
 coincide by construction; the multiplier-5 cousin counts N5(k) are recorded as
-contrast data in the evidence output, with no claim attached (see the
+contrast data in the evidence output, and the asymptotic claim attaches in a
+sibling cluster — L493's all-k floor N5(k)/2^k >= c5 > 0 and L492's assembled
+3-vs-5 contrast (see the
 [[models_computation/L21_fixed_level_obstruction/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast]]
 door).
 
@@ -168,7 +170,9 @@ proof. No Lean declaration exists for this claim in this tree.
 - [ ] Survivor density (N3(k)/2^k -> 0) cited as classical, not derived
   in-corpus:
   [[models_computation/L21_fixed_level_obstruction/doors/survivor_density/_index|survivor_density]].
-- [ ] Multiplier-5 contrast recorded as data with no claim attached:
+- [x] Multiplier-5 contrast recorded as data, its asymptotic claim
+  proved in the sibling cluster (L493's all-k floor, L492's
+  assembled contrast):
   [[models_computation/L21_fixed_level_obstruction/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast]].
 - [ ] No Lean declaration exists for this claim in this tree.
 
@@ -177,6 +181,3 @@ proof. No Lean declaration exists for this claim in this tree.
    that N3(k)/2^k -> 0 with an explicit rate, calibrated against the
    exact counts to k = 40 (the door sketches the large-deviation /
    ballot-refinement shape).
-2. Open the cousin_survivor_contrast door: prove the 5n+1 survivor
-   fraction stays bounded away from 0, upgrading the recorded N5(k)
-   trend to a claim.

@@ -37,9 +37,8 @@ Run `python main.py` (full) or `python main.py --quick`; exit 0 with
 34 checks in either mode is green. Quick ~0.2 s; full ~0.4 s, adding
 the O = 7 brute uniqueness scan (2^13 points), the denominator-floor
 induction to M = 200, and the 200001-point in-vivo scan (quick fences
-these at O <= 5, M <= 60, 20001). The transcript in `output/` is a
-courtesy snapshot of one full run -- every check is cheap to re-run
-and the bytes carry no evidentiary weight. The census enumerator is
+these at O <= 5, M <= 60, 20001). Every check is cheap to re-run
+and transcript bytes carry no evidentiary weight. The census enumerator is
 this file's own re-derivation (no cross-claim imports); its counts
 12/117 and 13/14/15 are checked against L298's committed census as
 data.

@@ -105,11 +105,11 @@ this row holds the point fixed -- strictly new content). The flip is
 carried by the order/orbit consequence at the fixed point: the same
 shell is an ascent class for one sign and a descent zone for the
 other, with the first-exit comparison of integral orbits reversing.
-It resolves the flag raised at L207(v)(b) -- the point-coordinate
-reading does instantiate a point-fixed truth-flip. It is NOT a kill
-of the door: every transport-covariant reading is sign-blind (the
-covariant controls verify this), so the door neither pivots nor
-folds on this row.
+It resolves the flag raised at L207's cross-reference (b) -- the
+point-coordinate reading does instantiate a point-fixed truth-flip.
+It is NOT a kill of the door: every transport-covariant reading is
+sign-blind (the covariant controls verify this), so the door neither
+pivots nor folds on this row.
 
 **Conventions.** The pair-protocol block and ORDER-COUPLING LINE of
 [[wall/wallb/d4_d5/L206_completion_criterion/_index|L206]] bind every
@@ -126,11 +126,11 @@ linear certificate, and no certificate is emitted.
 v_2(x - p_{q,c}) = v_2(x + c/q) = nu_2(qx + c) = e_{q,c}(x), since q
 is a 2-adic unit -- the next division depth of a map at x is the
 2-adic distance from x to that map's own pole. This identity is
-stated at [[wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207]](v)(b)
-and consumed here (it is also a one-line 2-adic fact, re-derived
-independently in this folder's evidence). Lemma S is the citation
-form in the metric normalization |2|_2 = 1/2: the shell
-{xi in Q_2 : |xi + 1/3|_2 = 1/2} is the single clopen coset
+stated at [[wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207]]'s
+cross-reference (b) and consumed here (it is also a one-line 2-adic
+fact, re-derived independently in this folder's evidence). Lemma S
+is the citation form in the metric normalization |2|_2 = 1/2: the
+shell {xi in Q_2 : |xi + 1/3|_2 = 1/2} is the single clopen coset
 3 + 4 Z_2, whose positive odd integer points are exactly S_3, and
 every climb anchor 2^t(2w+1) - 1 with t >= 2 belongs to it. The
 mint of the coordinate formalism is owned upstream; this row
@@ -170,7 +170,7 @@ control's ascent clause is fenced to x > 1: x = 1 lies on the
 trivial fixed point -- it does not ascend. An earlier form of that
 sentence carried no fence while the machine leg silently guarded
 x > 1; an adversarial verification refuted the unfenced sentence at
-exactly this point, and the fence was filed the same day (the
+exactly this point, and the fence was filed as the repair (the
 boundary note follows the precedent of L234's x = 1 remark). x = 1
 is the ONLY exception on that shell: for x == 1 mod 4 with x > 1,
 e_{3,-1}(x) = 1 and (3x-1)/2 > x strictly. The core theorem
@@ -228,9 +228,9 @@ off-by-one, checked the edge s = 2, verified the big members
 3*2^181 - 1 and 5*2^200 - 1, proved x = 1 is the only shell
 exception (grid to 10^5), and verified the machine guard is real.
 Neither verdict transfers tier. The coordinate identity consumed
-from L207(v)(b) was re-derived independently in both passes as a
-one-line 2-adic fact, and is re-derived again in this folder's
-evidence. The machine evidence rebuilds the full battery
+from L207's cross-reference (b) was re-derived independently in both
+passes as a one-line 2-adic fact, and is re-derived again in this
+folder's evidence. The machine evidence rebuilds the full battery
 (mirror-control leg first, then the letter, order, exit, dual-ball,
 covariant-control, and bookkeeping legs) and vendors the Lemma S
 legs as re-derivations; the fence's counterexample is asserted

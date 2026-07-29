@@ -38,5 +38,7 @@ sigma_j >= 0, where `../main.py` enumerates odd roots with
 sigma_j >= 1 only — plus the matched-pair rho identity beyond the
 main suite's cylinder fence and the three-channel sign recovery on
 long orbits. Run it exactly like a main evidence leg: `--quick`
-(~0.05 s) or full (~1.3 s); exit 0 = green. It is wired into the
-area test gate alongside the main legs.
+(~0.05 s) or full (~1.3 s); exit 0 = green. It is a frozen verification
+record: the per-commit battery runs the claim's primary `main.py` only,
+and this leg re-runs at the ceremonies that touch the claim — adoption,
+promotion, re-verification, un-staling.

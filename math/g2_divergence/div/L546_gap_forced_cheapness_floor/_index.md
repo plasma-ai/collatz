@@ -105,7 +105,8 @@ cheapness contrapositive, exact coefficient certificates, the
 excess identity with its run-mass criterion and geometric/dip
 floors, and a sharpness probe. Exit 0 = green.
 
-[[g2_divergence/div/L546_gap_forced_cheapness_floor/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
 gap-forced cheapness floor -- currently the one lead naming the
 mathematics clause (c) needs before the row can hold tier 1.
 Tier-0 by construction; one directory per idea.
@@ -158,6 +159,36 @@ that entrance scale are eventually cheap without an extra hypothesis.  This
 does **not** cover every window called “beyond-\(\Theta\)” in L565: a gap larger
 than \(1.7095(j-1)\) lies outside the contrapositive, and no conclusion about
 its excess is made.
+
+**The coefficient across the faces.** Clause (a)'s slope is carried on both
+kill faces.  On the wall,
+[[wall/wallb/connector/L402_am3_arrival_lock/_index|L402's canonicalization
+threshold names the same coefficient \(1/(\log_2 3-1)\), and its fidelity note
+consumes this claim's bracket certificate, recording the coincidence with the
+AM-9 slope as structural — both are the supercritical word-supply rate]],
+while [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544(c) reads
+the same four-decimal floor as the AM-9 complexity-slope kill and reconciles
+it to L402]].  The cycle face carries the constant unidentified:
+[[g0_cycles/L116_sdw_ceiling_anatomy/_index|L116(C)'s residual window after
+any total tower kill has lower edge \(1.7095\,m<K\) — the printed SdW
+Theorem 3(d) last-range constant, its only m-growing floor, numerically this
+claim's certified four-decimal floor]] — and inverted:
+[[g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282 proves the
+linear Farkas bar \(B=K(\log_2 3-1)\), the reciprocal slope, unbeatable by
+any degree-2 certificate at all sixteen registered \((K, m)\) grid
+instances, relative to its pre-registered family basis]].  The
+tower front meets the rate too:
+[[g1_tower/L379_break_rewrite_dissolved/break_ledger|L379's break ledger
+carries the twin mean-depth floor \(D/W>1/(\log_2 3-1)\), with its certified
+41/24 downward rounding \(3^{41}<2^{65}\)]].  The
+identification asserts navigation, never standing: read as one bound family —
+odd steps per net unit of 2-adic budget — it makes clause (a)'s
+carry-capacity pinch (\((3/2)^g\) financing the return height \(2^{j-1}\))
+the divergence-side mirror of L116's flat-case crossing of \(2^{K/m}\)
+against \(RK^{14.3}\), lets the integer-power bracket held here and at L544
+serve as the in-corpus certificate for a coefficient the cycle face carries
+only as a printed decimal, and flags that any m-aware sharpening at L116's
+N1/N2 doors has a j-aware candidate mirror on this floor.
 
 **Standing and provenance.** Recorded by the filing author; tier 0.  The
 proof is freshly derived from L341's map and down-window vocabulary.  The only

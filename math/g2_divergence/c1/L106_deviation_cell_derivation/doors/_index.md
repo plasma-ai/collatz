@@ -16,8 +16,8 @@ updated: 2026-07-23T20:37:26Z
 [[g2_divergence/c1/L106_deviation_cell_derivation/_index|..]]
 
 [[g2_divergence/c1/L106_deviation_cell_derivation/doors/column_closing_law/_index|column_closing_law/]]:
-Open door: prove the general column-closing law -- the exact l at which column j
-of the (m, +-1) deviation table closes, for all j. The named open item of the
+Open door: prove the general column-closing law -- the exact l at which column
+j of the (m, +-1) deviation table closes, for all j. The named open item of the
 claim. The mechanism is identified (rotation sweeps of chain constants mod m^a
 covering the boundary residues of the window); what is missing is a proved
 window-covering exactness statement.

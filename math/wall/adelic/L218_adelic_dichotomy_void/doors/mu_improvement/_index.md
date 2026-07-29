@@ -37,8 +37,8 @@ the frame never needs Lambda bounded below, so mu does not appear,
 and improvements to it are worth exactly nothing for the per-word
 exclusion duty. The places 2 and 3 cannot be squeezed to
 compensate: the local identities already realize the full modulus
-M = 2^N 3^K (Corollary A1 on the claim page — no candidate misses
-integrality by a small local margin), and the void's factor
+M = 2^N 3^K (the miss bound of clause (i) of the claim — no
+candidate misses integrality by a small local margin), and the void's factor
 2^K - 1 leaves no marginal regime for an analytic bound to
 adjudicate. Nor is there a partial trade back at infinity: on the
 arrangement side, the exact block ledger of a hypothetical cycle

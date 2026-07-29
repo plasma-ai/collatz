@@ -35,9 +35,10 @@ Two named extensions sit one definition away:
   eps mod 3^K (R0 = max over offsets of (b(r) + 3)/2). Undeveloped:
   which of the package's consequences survive the threshold -- the
   difference-inequality system of Theorem D should hold verbatim above
-  R0-dependent size cutoffs, and the L97-style floor engine (to be
-  linked when L97 lands in this theme) should then run with constants
-  degraded by R0, but nobody has written either down.
+  R0-dependent size cutoffs, and the
+  [[g2_divergence/bx/L97_backward_tree_floor/_index|L97]]-style floor
+  engine should then run with constants degraded by R0, but nobody
+  has written either down.
 - **The mixing question, other half.** Lemma C's refutation is
   labeling-independent; the j >= 2 mixing example is not -- it refutes
   the natural labels n mod 3^k, and BX2's rigidity strongly suggests

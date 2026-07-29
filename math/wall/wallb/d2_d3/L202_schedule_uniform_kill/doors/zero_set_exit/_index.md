@@ -28,7 +28,8 @@ Z above n0 (in the registered variants, at or below a potential
 level), demanding strict decrease only off Z. The requirement is
 then OFF on part of the range — region-restricted validity, the
 region door's object by definition (its rows are cited bare:
-L204, L205, L249, L302, L303).
+L204, L205, L249, L302, L303, with the refuted rows' successors
+L571/L572).
 
 **The state of the exit.** D3-UK's four steps each consume a strict
 inequality at specific family members; a zero of delta at the wrong

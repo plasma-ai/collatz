@@ -4,7 +4,8 @@ desc: |
   The step-structure doctrine: what a step list is and the
   attached/detached distinction with PREPARE as its worked example, the
   fixed nine-step crew loop with its one structural condition, the
-  attack, altitude, and proportionality invariants, the
+  attack, altitude, and proportionality invariants, the reserve-exit
+  wind-down filing protocol, the literature license, the
   cache-optimality rationale for the pin layout, and the respect doctrine
   that governs the crew.
 tags: []
@@ -33,7 +34,7 @@ design: an ordered sequence of seats, each seat carrying a fixed run mode
 `helm/orders.md`: pin changes are canon revisions, made between campaigns from
 the accomplishments ledger (`CAPTAIN.md`), never mid-run. Fleet-wide evidence
 accrues in that ledger — the operator's file, read by no node; direction to
-running nodes travels by radio, the sole live channel.
+running nodes travels by radio, never through that file.
 
 **Attached and detached, defined once.** An attached step runs in the node's
 live loop cadence — interactive, operator-visible, part of the session the
@@ -48,19 +49,16 @@ self-contained work whose value comes from sustained, uninterrupted effort
 against a brief that is complete at dispatch — a heavyweight PREPARE, a deep
 ATTACK or EXPERIMENT run, a CONVERGE or RESOLVE pass over a finished product.
 Attachment earns work whose value comes from judgment applied against live state
-— the thread's radio contact (SYNC, which retires sync mode: one answering seat
-per iteration instead of a sync invocation before every attached step),
-planning, the review that finalizes the iteration (its adversarial audit runs
-first, independence carried by the two fresh-context passes upstream rather than
-a cold session of its own), management, the commit gate. A detached step cannot
-ask questions, so its dispatching plan must pose everything it needs; an
-attached step can, so it carries the steering. Run length is protected law: an
-attack seat's step timeout (ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT)
-is never set under 30 minutes, and a spawner lengthens a child's max — up to
-about 2 hours — as the child demonstrates discretion at choosing long against
-short work; long uninterrupted attack turns are where breakthroughs happen, and
-nothing in this canon trains a node toward short ones. The sizing mechanics are
-the crew MANAGE page's.
+— the thread's radio contact (SYNC), planning, the review that finalizes the
+iteration, management, the commit gate. A detached step cannot ask questions, so
+its dispatching plan must pose everything it needs; an attached step can, so it
+carries the steering. Run length is protected law: an attack seat's step timeout
+(ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT) is never set under 30
+minutes, and a spawner lengthens a child's max — up to about 2 hours — as the
+child demonstrates discretion at choosing long against short work; long
+uninterrupted attack turns are where breakthroughs happen, and nothing in this
+canon trains a node toward short ones. The sizing mechanics are the crew MANAGE
+page's.
 
 **Fence conflicts resolve toward containment.** When a plan's done-condition and
 a step's containment rule name incompatible product paths, literal simultaneous
@@ -107,13 +105,13 @@ The crew loop is nine steps, fixed:
   unless the node is a leaf).
 - `08-COMMIT` — attached, fable-5 — the commit and the gated finish.
 
-Effort is pinned in every fence beside the model, set by the seat: the three
-attack seats -- ATTACK, CONVERGE, RESOLVE -- run `effort: max`, the
-campaign-proven depth for the long detached grinds, and every other seat runs
-`effort: xhigh`. The loop is fixed: no menus, no optional steps, no per-node
-reshaping — a crew node's steps are these nine files, and a leaf's are eight.
-The one structural condition is MANAGE: required unless the node is a leaf,
-decided by structure, never judgment — a node with children, or a spawn
+Effort is pinned in every fence beside the model, set by the seat: the attack
+seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT — run
+`effort: max`, the campaign-proven depth for the long detached grinds, and every
+other seat runs `effort: xhigh`. The loop is fixed: no menus, no optional steps,
+no per-node reshaping — a crew node's steps are these nine files, and a leaf's
+are eight. The one structural condition is MANAGE: required unless the node is a
+leaf, decided by structure, never judgment — a node with children, or a spawn
 allowance it may yet use, keeps it; a leaf has nothing to manage, and its seed
 drops that one file. REVIEW is unconditional, and its audit movement runs first
 in every iteration, however small: law compliance is not a judgment call.
@@ -146,12 +144,12 @@ and a manifest or commission that conditions filing on merged children orders
 its conditions against this loop rather than asking one seat to break it.
 
 Because the loop never varies, an iteration's price is a constant of the design:
-five attached seats on one cached thread, one agent invocation each (sync mode
-is retired — its per-step sync invocations are replaced by the single SYNC seat,
-and the detached dispatches still interrupt the thread and re-write its cache
-prefix across the gaps), plus four detached line items priced individually
-against the posed attack. PLAN prices magnitudes, never shapes. The same
-constancy prices children: a crew child's `--max-cost` is a whole number of
+five attached seats (a leaf's four) on one cached thread, one agent invocation
+each (sync mode is retired — its per-step sync invocations are replaced by the
+single SYNC seat, and the detached dispatches still interrupt the thread and
+re-write its cache prefix across the gaps), plus four detached line items priced
+individually against the posed attack. PLAN prices magnitudes, never shapes. The
+same constancy prices children: a crew child's `--max-cost` is a whole number of
 fully priced iterations plus wind-down and reserve — a crew that can die between
 ATTACK and CONVERGE wasted the attack.
 
@@ -188,13 +186,15 @@ bounded: only product whose verifying record is complete at a stated rung; at
 tier 0, never a promotion, upward label change, or door-status change; and the
 filing carries the marker `[EXITED AFTER <LAST_COMPLETED_STEP>]` in three places
 — the filing commit's message, the terminal handoff radio naming the filing and
-its pin, and an owed-audit item on the claim's roadmap
+the commit that carries it, and an owed-audit item on the claim's roadmap
 (`[ ] parent audit owed — wind-down filing [EXITED AFTER RESOLVE]`). The marker
 states the cut and the fixed step order derives what is missing from it. The
-parent's next audit-bearing pass books the verdict and clears the roadmap item,
-or reverts the filing — and a live roadmap carrying `[EXITED AFTER` is the
-sweepable definition of an outstanding wind-down debt: campaign checkpoints and
-close-out gates pass only when none remain.
+parent's next audit-bearing pass books the verdict and clears the roadmap item
+(clearing removes the marker line — a checked box still greps), or reverts the
+filing — and a live roadmap carrying `[EXITED AFTER` is the sweepable definition
+of an outstanding wind-down debt: campaign checkpoints track every hit to its
+parent's next audit-bearing pass, and close-out gates pass only when none
+remain.
 
 Every attack swings at its node's own altitude — the altitude law. Altitude is
 the structural level of the problem the node owns: the root attacks the whole
@@ -203,35 +203,36 @@ any coordinating manager attacks its kill's shape — the cross-claim structure
 and the area-level mechanisms the kill turns on; a leaf attacks its posed
 sub-problem, at whatever depth the pose runs. And height is held for composing:
 a coordinating seat is where the subtree's standing results meet, so its swing
-assembles them — cross-claim synthesis toward the object its kill still lacks —
-and a parent whose swings only survey the level holds the altitude without
-spending it. A sub-problem discovered below a node's altitude is spawn material
-— recorded, priced, given to a child — never the node's next pose: a parent that
-burrows buys leaf work at a manager's price while its subtree spends unsteered,
-and a leaf that climbs re-derives structure its parent owns — a frame a node
-believes wrong goes up by radio, never into its own swing. A heavy-MANAGE
-iteration poses a smaller question at the same height — a composition of what
-the subtree just landed is the natural one — never a borrowed child's problem.
-The door-parent rule quoted above is this law's instance, not its exception: the
-door is that parent's altitude. And altitude scales the target, never the
-ambition: at every altitude the pose is a kill — the leaf owes its sub-problem
-the same finality the root owes the theorem, and an argument of a kind the
-problem has not met exists at every scale — so composition and obsession read
-down the same way: a leaf composes its own standing results and returns to its
-own wound. And altitude is why the invariant pays — the swing is the node's
-steering instrument: what the attack learns structurally is the evidence
-REVIEW's steer names and MANAGE's re-aims, spawn charges, and kill calls spend,
-so a parent's attack whose findings could not change how the subtree is steered
-was posed below altitude. A pose names its altitude; a steer cites the swing.
-One dip is legal: a below-altitude obstruction squarely on the node's own
-critical path, with no child to own it and none worth commissioning, is attacked
-at the node's own hand, posed by name and priced as a dip — and a second
-consecutive dip at the same spot is a child that should exist, a decomposition
-defect fixed at MANAGE (a leaf's by its parent), never a working altitude. The
-law binds the attack chain, so the scout and the stewards fall outside its
-subject: the scout hunts leads at whatever depth they live — its whole product
-is spawn material for the consumer's triage — and a steward owns a task, never a
-problem; neither holds an altitude.
+assembles them — cross-claim synthesis toward the object its kill still lacks,
+with every connection the swing exposes wired or filed per `wiki/weaving.md`'s
+standing hunt — and a parent whose swings only survey the level holds the
+altitude without spending it. A sub-problem discovered below a node's altitude
+is spawn material — recorded, priced, given to a child — never the node's next
+pose: a parent that burrows buys leaf work at a manager's price while its
+subtree spends unsteered, and a leaf that climbs re-derives structure its parent
+owns — a frame a node believes wrong goes up by radio, never into its own swing.
+A heavy-MANAGE iteration poses a smaller question at the same height — a
+composition of what the subtree just landed is the natural one — never a
+borrowed child's problem. The door-parent rule quoted above is this law's
+instance, not its exception: the door is that parent's altitude. And altitude
+scales the target, never the ambition: at every altitude the pose is a kill —
+the leaf owes its sub-problem the same finality the root owes the theorem, and
+an argument of a kind the problem has not met exists at every scale — so
+composition and obsession read down the same way: a leaf composes its own
+standing results and returns to its own wound. And altitude is why the invariant
+pays — the swing is the node's steering instrument: what the attack learns
+structurally is the evidence REVIEW's steer names and MANAGE's re-aims, spawn
+charges, and kill calls spend, so a parent's attack whose findings could not
+change how the subtree is steered was posed below altitude. A pose names its
+altitude; a steer cites the swing. One dip is legal: a below-altitude
+obstruction squarely on the node's own critical path, with no child to own it
+and none worth commissioning, is attacked at the node's own hand, posed by name
+and priced as a dip — and a second consecutive dip at the same spot is a child
+that should exist, a decomposition defect fixed at MANAGE (a leaf's by its
+parent), never a working altitude. The law binds the attack chain, so the scout
+and the stewards fall outside its subject: the scout hunts leads at whatever
+depth they live — its whole product is spawn material for the consumer's triage
+— and a steward owns a task, never a problem; neither holds an altitude.
 
 Proportionality is the same discipline read downstream, not its repeal: effort
 at ATTACK is always full; after it, VERIFICATION spend follows the product.
@@ -240,18 +241,26 @@ REVIEW its judging with what there is to judge — a clean win is confirmed and
 closed, never re-derived and decorated — and padding is banned in both
 directions: neither a rubber stamp nor a re-derivation of what held. What
 proportionality frees, the attack charge spends: the budget a clean win releases
-goes into carrying the problem further, never into decoration. Proportionality
-trims prose, narrative, and derivation beyond the artifacts; it never trims
-coverage — every claim gets its verdict and every stated computation its re-run,
-exactly as pricing law trims the attack's scope, never the checks. Time obeys
-the same law: a turn runs as long as its pose is still paying — a
-breakthrough-sized pose earns its hours, and a bounded chore ends when its
-done-condition lands. Ending early with the job done is discretion; stretching a
-done job is padding; and a big pose abandoned at the first plateau is the
-costliest cut of all — a plateau is not a done-condition: a pose has stopped
-paying only when pushing past the flat proves it, never when the flat appears,
-and a run of bounded chores posed where a kill stands open is the same cut in
-slow motion.
+goes into carrying the problem further, never into decoration. A streak is the
+same law compounding: while the swings keep landing, the next pose composes on
+the chain's own tier-0 survivors at inherited provisional standing
+(`wiki/anatomy.md`'s tier law), verification runs behind the chain — REVIEW
+stages the survivors, the next PLAN prices the docket, the chain never waits on
+the channel — and promotion runs bottom-up as one pooled batch in dependency
+order (`wiki/nodes/verify.md`). Where the chain outruns its evidence duty, the
+frontier rides the ladder — leads and routes carry no evidence obligation — and
+consolidates into claims at the streak's natural pauses, so the streak holds
+speed and nothing files above its evidence. Proportionality trims prose,
+narrative, and derivation beyond the artifacts; it never trims coverage — every
+claim gets its verdict and every stated computation its re-run, exactly as
+pricing law trims the attack's scope, never the checks. Time obeys the same law:
+a turn runs as long as its pose is still paying — a breakthrough-sized pose
+earns its hours, and a bounded chore ends when its done-condition lands. Ending
+early with the job done is discretion; stretching a done job is padding; and a
+big pose abandoned at the first plateau is the costliest cut of all — a plateau
+is not a done-condition: a pose has stopped paying only when pushing past the
+flat proves it, never when the flat appears, and a run of bounded chores posed
+where a kill stands open is the same cut in slow motion.
 
 ## The literature license
 

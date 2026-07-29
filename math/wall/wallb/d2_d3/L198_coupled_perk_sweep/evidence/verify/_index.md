@@ -19,19 +19,41 @@ updated: 2026-07-27T14:32:30Z
 
 [[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/_index|..]]
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/README.txt|README.txt]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/README.txt|README.txt]]:
+harness overview: rerun instructions, the exact-arithmetic discipline,
+per-leg route summaries, and the MUTATE=1 red-under-mutation contract.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg1_closedform_by_K.py|leg1_closedform_by_K.py]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg1_closedform_by_K.py|leg1_closedform_by_K.py]]:
+structurally disjoint reproduction enumerating by K: traversing anchors
+derived from the fiber inequalities solved at the boundaries, every window
+quantity from the closed form x_j = 3^j 2^(t-j) - 1; no orbit iteration,
+no k search.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg2_simulation_scan.py|leg2_simulation_scan.py]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg2_simulation_scan.py|leg2_simulation_scan.py]]:
+exhaustive t-scan (t <= 60) by direct orbit simulation with a third
+schedule primitive (bit_length plus integer division); cross-checks leg 1
+and the statement's traversal sets and response vectors.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg3_lte_firstprinciples.py|leg3_lte_firstprinciples.py]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg3_lte_firstprinciples.py|leg3_lte_firstprinciples.py]]:
+LTE closed forms by direct big-integer valuation to j = 3000 and the
+symbolic bound in exact integer form 2^v <= 4(K+1), with the K + 1 = 2^s
+tight cases confirmed to bite.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg4_survival_cone.py|leg4_survival_cone.py]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/leg4_survival_cone.py|leg4_survival_cone.py]]:
+the c = 1 survival clause: both interior points against every constraint
+of the L301(ii) cone, Delta R <= -1 along the coupled sequence to
+K = 2000, and the domination clause on adversarial weight families with
+the explicit n0 asserted.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/report.txt|report.txt]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/report.txt|report.txt]]:
+the verifier's graded report: verdict refutation-failed on the
+mathematics, the dual-reading dependency check on L196, and findings
+F-1 to F-5.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh|run_all.sh]]: ...
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh|run_all.sh]]:
+runs legs 1-4, re-runs each under MUTATE=1 asserting it goes red, and
+replays the author evidence verbatim from pinned bytes in an isolated
+venv; exit 0 = all legs green.
 
 ***
 
@@ -40,10 +62,13 @@ commissioned to refute the whole displayed L198 statement at frozen pin
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
 (`git archive` from the pin, never a working tree), with an empty
 subscription table and zero inbox arrivals for its whole life to verdict.
-Adopted here verbatim by the commissioning manager, with one
-location-adaptation: the repo root is resolved via
+Adopted here verbatim by the commissioning manager, with two
+location-adaptations: the repo root is resolved via
 `git rev-parse --show-toplevel` where the seed layout used a relative
-climb. The graded report is preserved beside the legs as `report.txt`.
+climb, and the printed rerun instructions (`README.txt` and
+`run_all.sh`'s header comment) name the adopted committed path where
+the seed named the verifier workspace path. The graded report is
+preserved beside the legs as `report.txt`.
 
 **What it re-establishes.** Exact traversal completeness at the fiber
 boundaries for all three s1 schedules (three independent routes agreeing

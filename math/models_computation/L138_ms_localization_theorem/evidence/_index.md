@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:14:51Z
-updated: 2026-07-23T17:14:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L138_ms_localization_theorem/evidence

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-07-23T18:04:40Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L369_corner_slice_2e58/evidence
@@ -19,7 +19,7 @@ updated: 2026-07-23T18:04:40Z
 [[g0_cycles/L369_corner_slice_2e58/_index|..]]
 
 [[g0_cycles/L369_corner_slice_2e58/evidence/main.py|main.py]]: entry point; exit
-0 = green. Runtime ~0.2 s (--full ~1 min).
+0 = green. Runtime ~0.2 s (--full ~10 s).
 
 ***
 

@@ -93,10 +93,17 @@ certified by the evidence as safe-side enclosure comparisons:
 - **A floor raise to V = 2^75 - 1 would kill R* itself:** the
   threshold R* eps(V) drops below delta(R*) there, so the entire
   silent block would be dead and the T7 bound would advance from R*
-  to at least q_23 = 137,528,045,312. This is a certified
-  inequality about margins and thresholds, NOT a claim that such a
-  floor is available: no published verification reaches 2^75 - 1,
-  and the conditionality discipline of the claim page applies
+  to at least q_23 = 137,528,045,312. That comparison is the one
+  the evidence certifies; the 2^75 - 1 line is a cross-corpus
+  landmark (the L119 m = 93 verification-record scale), not the
+  minimum. By the same margin arithmetic, display-grade and outside
+  the evidence run: R* dies at any floor
+  V >= 4,358,487,209,795,430,953,243 (~2^71.88 display) — already
+  at V = 2^72 - 1, margin ratio ~1.08 display, consistent with
+  L367's h_2e74_purchase door. The certified inequality is about
+  margins and thresholds, NOT a claim that such a floor is
+  available: no published verification reaches these scales, and
+  the conditionality discipline of the claim page applies
   unchanged.
 
 What this page does NOT establish: that low-margin counts in the

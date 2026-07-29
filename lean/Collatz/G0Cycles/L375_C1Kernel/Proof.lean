@@ -265,7 +265,7 @@ theorem floor_split_left {p₁ q₁ p₂ q₂ i : ℕ} (hq₁ : 1 ≤ q₁) (hq�
     exact Nat.le_of_mul_le_mul_right h hq₁0
   have hhi : i * (p₁ + p₂) < (f + 1) * (q₁ + q₂) := by
     have hstep : (r + 1) * (q₁ + q₂) ≤ q₁ * (q₁ + q₂) :=
-      mul_le_mul_right' (Nat.succ_le_of_lt hr) _
+      mul_le_mul_left (Nat.succ_le_of_lt hr) _
     have h : i * (p₁ + p₂) * q₁ < (f + 1) * (q₁ + q₂) * q₁ := by
       nlinarith [hkey, hstep, hi, hq₂]
     exact lt_of_mul_lt_mul_right h (Nat.zero_le q₁)
@@ -289,7 +289,7 @@ theorem floor_split_right {p₁ q₁ p₂ q₂ j : ℕ} (hq₁ : 1 ≤ q₁) (hq
     exact Nat.le_of_mul_le_mul_right h hq₂0
   have hhi : (q₁ + j) * (p₁ + p₂) < (p₁ + g + 1) * (q₁ + q₂) := by
     have hstep : (s + 1) * (q₁ + q₂) ≤ q₂ * (q₁ + q₂) :=
-      mul_le_mul_right' (Nat.succ_le_of_lt hs) _
+      mul_le_mul_left (Nat.succ_le_of_lt hs) _
     have h : (q₁ + j) * (p₁ + p₂) * q₂ < (p₁ + g + 1) * (q₁ + q₂) * q₂ := by
       nlinarith [hkey, hstep, hq₁]
     exact lt_of_mul_lt_mul_right h (Nat.zero_le q₂)
@@ -311,7 +311,7 @@ theorem sum_map_sub_of_monotone {f : ℕ → ℕ} (hf : Monotone f) (n : ℕ) :
 
 theorem sum_mech (p : ℕ) {q : ℕ} (hq : 1 ≤ q) : (mech p q).sum = p := by
   have hmono : Monotone fun i : ℕ => i * p / q :=
-    fun a b hab => Nat.div_le_div_right (mul_le_mul_right' hab p)
+    fun a b hab => Nat.div_le_div_right (mul_le_mul_left hab p)
   have h := sum_map_sub_of_monotone hmono q
   simpa [mech, Nat.mul_div_cancel_left _ (show 0 < q by omega)] using h
 
@@ -358,9 +358,9 @@ private theorem isSternBrocotPair_mech_aux :
     · -- b < d : left step with parents (a, b) and (c - a, d - b)
       have hac : a < c := by
         by_contra hle
-        push_neg at hle
-        have h1 : c * b ≤ a * b := mul_le_mul_right' hle b
-        have h2 : a * (b + 1) ≤ a * d := mul_le_mul_left' (by omega) a
+        push Not at hle
+        have h1 : c * b ≤ a * b := mul_le_mul_left hle b
+        have h2 : a * (b + 1) ≤ a * d := mul_le_mul_right (by omega) a
         nlinarith [hdet, h1, h2]
       obtain ⟨e, rfl⟩ : ∃ e, c = a + e := ⟨c - a, by omega⟩
       obtain ⟨f, rfl⟩ : ∃ f, d = b + f := ⟨d - b, by omega⟩
@@ -370,17 +370,17 @@ private theorem isSternBrocotPair_mech_aux :
       have hdet'' : e * (b + f) = (a + e) * f + 1 := by nlinarith [hdet']
       have hfe : f ≤ e := by
         by_contra hlt'
-        push_neg at hlt'
-        have h1 : (b + f) * f ≤ (a + e) * f := mul_le_mul_right' hdc f
+        push Not at hlt'
+        have h1 : (b + f) * f ≤ (a + e) * f := mul_le_mul_left hdc f
         have h2 : (e + 1) * (b + f) ≤ f * (b + f) :=
-          mul_le_mul_right' (by omega) (b + f)
+          mul_le_mul_left (by omega) (b + f)
         nlinarith [hdet'', h1, h2]
       have he2 : e ≤ 2 * f := by
         by_contra hgt'
-        push_neg at hgt'
-        have h1 : (a + e) * f ≤ 2 * (b + f) * f := mul_le_mul_right' hc2 f
+        push Not at hgt'
+        have h1 : (a + e) * f ≤ 2 * (b + f) * f := mul_le_mul_left hc2 f
         have h2 : (2 * f + 1) * (b + f) ≤ e * (b + f) :=
-          mul_le_mul_right' (by omega) (b + f)
+          mul_le_mul_left (by omega) (b + f)
         nlinarith [hdet'', h1, h2]
       have hpair : IsSternBrocotPair (mech a b) (mech e f) :=
         ih a b e f (by omega) hb hf hba ha2 hfe he2 hdet'
@@ -390,8 +390,8 @@ private theorem isSternBrocotPair_mech_aux :
       subst heq
       have hac : a < c := by
         by_contra hle
-        push_neg at hle
-        have h1 : c * b ≤ a * b := mul_le_mul_right' hle b
+        push Not at hle
+        have h1 : c * b ≤ a * b := mul_le_mul_left hle b
         nlinarith [hdet, h1]
       obtain ⟨e, rfl⟩ : ∃ e, c = a + e := ⟨c - a, by omega⟩
       have he : 1 ≤ e := by omega
@@ -409,9 +409,9 @@ private theorem isSternBrocotPair_mech_aux :
     · -- d < b : right step with parents (a - c, b - d) and (c, d)
       have hca : c < a := by
         by_contra hle
-        push_neg at hle
-        have h1 : a * b ≤ c * b := mul_le_mul_right' hle b
-        have h2 : a * (d + 1) ≤ a * b := mul_le_mul_left' (by omega) a
+        push Not at hle
+        have h1 : a * b ≤ c * b := mul_le_mul_left hle b
+        have h2 : a * (d + 1) ≤ a * b := mul_le_mul_right (by omega) a
         nlinarith [hdet, h1, h2]
       obtain ⟨e, rfl⟩ : ∃ e, a = c + e := ⟨a - c, by omega⟩
       obtain ⟨f, rfl⟩ : ∃ f, b = d + f := ⟨b - d, by omega⟩
@@ -421,17 +421,17 @@ private theorem isSternBrocotPair_mech_aux :
       have hdet'' : (c + e) * f = e * (d + f) + 1 := by nlinarith [hdet']
       have hfe : f ≤ e := by
         by_contra hlt'
-        push_neg at hlt'
-        have h1 : (d + f) * f ≤ (c + e) * f := mul_le_mul_right' hba f
+        push Not at hlt'
+        have h1 : (d + f) * f ≤ (c + e) * f := mul_le_mul_left hba f
         have h2 : (e + 1) * (d + f) ≤ f * (d + f) :=
-          mul_le_mul_right' (by omega) (d + f)
+          mul_le_mul_left (by omega) (d + f)
         nlinarith [hdet'', h1, h2]
       have he2 : e ≤ 2 * f := by
         by_contra hgt'
-        push_neg at hgt'
-        have h1 : (c + e) * f ≤ 2 * (d + f) * f := mul_le_mul_right' ha2 f
+        push Not at hgt'
+        have h1 : (c + e) * f ≤ 2 * (d + f) * f := mul_le_mul_left ha2 f
         have h2 : (2 * f + 1) * (d + f) ≤ e * (d + f) :=
-          mul_le_mul_right' (by omega) (d + f)
+          mul_le_mul_left (by omega) (d + f)
         nlinarith [hdet'', h1, h2]
       have hpair : IsSternBrocotPair (mech e f) (mech c d) :=
         ih e f c d (by omega) hf hd hfe he2 hdc hc2 hdet'
@@ -506,9 +506,9 @@ theorem isChristoffel_mech {p q : ℕ} (hq : 1 ≤ q) (hqp : q ≤ p) (hp2 : p �
       ⟨(p * q₂ + 1) / q, Nat.div_mul_cancel hdvdn⟩
     have hp₂p : p₂ < p := by
       by_contra hle
-      push_neg at hle
-      have h1 : p * q ≤ p₂ * q := mul_le_mul_right' hle q
-      have h2 : p * (q₂ + 1) ≤ p * q := mul_le_mul_left' (by omega) p
+      push Not at hle
+      have h1 : p * q ≤ p₂ * q := mul_le_mul_left hle q
+      have h2 : p * (q₂ + 1) ≤ p * q := mul_le_mul_right (by omega) p
       nlinarith [hp₂q, h1, h2]
     obtain ⟨q₁, rfl⟩ : ∃ q₁, q = q₁ + q₂ := ⟨q - q₂, by omega⟩
     obtain ⟨p₁, rfl⟩ : ∃ p₁, p = p₁ + p₂ := ⟨p - p₂, by omega⟩
@@ -517,35 +517,35 @@ theorem isChristoffel_mech {p q : ℕ} (hq : 1 ≤ q) (hqp : q ≤ p) (hp2 : p �
     have hdetq : (p₁ + p₂) * q₁ = p₁ * (q₁ + q₂) + 1 := by nlinarith [hdetp]
     have hq₁p₁ : q₁ ≤ p₁ := by
       by_contra hlt'
-      push_neg at hlt'
+      push Not at hlt'
       have h1 : (q₁ + q₂ + 1) * q₁ ≤ (p₁ + p₂) * q₁ :=
-        mul_le_mul_right' (by omega) q₁
+        mul_le_mul_left (by omega) q₁
       have h2 : (p₁ + 1) * (q₁ + q₂) ≤ q₁ * (q₁ + q₂) :=
-        mul_le_mul_right' (by omega) (q₁ + q₂)
+        mul_le_mul_left (by omega) (q₁ + q₂)
       nlinarith [hdetq, h1, h2]
     have hp₁2 : p₁ ≤ 2 * q₁ := by
       by_contra hgt'
-      push_neg at hgt'
+      push Not at hgt'
       have h1 : (2 * q₁ + 1) * (q₁ + q₂) ≤ p₁ * (q₁ + q₂) :=
-        mul_le_mul_right' (by omega) (q₁ + q₂)
+        mul_le_mul_left (by omega) (q₁ + q₂)
       have h2 : (p₁ + p₂ + 1) * q₁ ≤ 2 * (q₁ + q₂) * q₁ :=
-        mul_le_mul_right' (by omega) q₁
+        mul_le_mul_left (by omega) q₁
       nlinarith [hdetq, h1, h2]
     have hq₂p₂ : q₂ ≤ p₂ := by
       by_contra hlt'
-      push_neg at hlt'
+      push Not at hlt'
       have h1 : (q₁ + q₂ + 1) * q₂ ≤ (p₁ + p₂) * q₂ :=
-        mul_le_mul_right' (by omega) q₂
+        mul_le_mul_left (by omega) q₂
       have h2 : (p₂ + 1) * (q₁ + q₂) ≤ q₂ * (q₁ + q₂) :=
-        mul_le_mul_right' (by omega) (q₁ + q₂)
+        mul_le_mul_left (by omega) (q₁ + q₂)
       nlinarith [hp₂q, h1, h2]
     have hp₂2 : p₂ ≤ 2 * q₂ := by
       by_contra hgt'
-      push_neg at hgt'
+      push Not at hgt'
       have h1 : (2 * q₂ + 1) * (q₁ + q₂) ≤ p₂ * (q₁ + q₂) :=
-        mul_le_mul_right' (by omega) (q₁ + q₂)
+        mul_le_mul_left (by omega) (q₁ + q₂)
       have h2 : (p₁ + p₂ + 1) * q₂ ≤ 2 * (q₁ + q₂) * q₂ :=
-        mul_le_mul_right' (by omega) q₂
+        mul_le_mul_left (by omega) q₂
       nlinarith [hp₂q, h1, h2]
     have hpair : IsSternBrocotPair (mech p₁ q₁) (mech p₂ q₂) :=
       isSternBrocotPair_mech hq₁1 hq₂1 hq₁p₁ hp₁2 hq₂p₂ hp₂2 hdetp
@@ -657,7 +657,7 @@ theorem two_pow_sub_three_pow_natAbs_eq_one {p q : ℕ} (hp : 1 ≤ p) (hq : 1 �
         _ ≤ 3 ^ q := Nat.pow_le_pow_right (by norm_num) hq
       have hple : p ≤ 2 := by
         by_contra hp3
-        push_neg at hp3
+        push Not at hp3
         obtain ⟨r, rfl⟩ : ∃ r, p = r + 3 := ⟨p - 3, by omega⟩
         have hl : (2:ℕ) ^ (r + 3) % 8 = 0 := by
           have he : (2:ℕ) ^ (r + 3) = 2 ^ r * 8 := by ring
@@ -725,7 +725,7 @@ theorem two_pow_sub_three_pow_natAbs_eq_one {p q : ℕ} (hp : 1 ≤ p) (hq : 1 �
         have h2i : 1 ≤ (2:ℕ) ^ i := Nat.one_le_pow _ _ (by norm_num)
         have hi1 : 1 ≤ i := by
           by_contra hi0
-          push_neg at hi0
+          push Not at hi0
           have : i = 0 := by omega
           subst this
           norm_num at hia

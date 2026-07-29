@@ -31,8 +31,6 @@ stated loud on the page; deterministic, no floats.
 
 ***
 
-***
-
 `main.py` (exact integer arithmetic, deterministic, exit 0 = green;
 ~0.1 s in `--quick` mode, ~0.1 s full) checks, in order: the corner
 family from scratch at t = 1..10 (rho = 608/527 2^(2t) + 27, the

@@ -35,7 +35,7 @@ tier: 1
 depends_on:
   - L189
 created: 2026-07-23T21:41:19Z
-updated: 2026-07-23T22:09:25Z
+updated: 2026-07-28T10:50:34Z
 ---
 
 # g2_divergence/b1/L192_bs4_excursion_profile
@@ -56,6 +56,17 @@ constants 10^(5/6) and 6^(5/6) as enclosures with the exact slope identity
 (minimality + assembled contradiction + seed monotonicity), and the 27-orbit
 anchor sanity (max ratio exactly 3^32/2^44, clearing the weak p = 41 demand). 9
 checks, exact arithmetic, no floats.
+
+[[g2_divergence/b1/L192_bs4_excursion_profile/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+excursion-demand instrument. Two leads stand: the published
+excursion record ladders (Oliveira e Silva, extended by
+Roosendaal) as calibration lanes for the kill-only bar and a
+first empirical probe of the corridor band; and the
+repeated-random-walk extremal-shape laws (Lagarias-Weiss,
+Kontorovich-Lagarias, Sinai) as theorem-grade described
+profiles for the demand gate. Tier-0 by construction; one
+directory per idea.
 
 ***
 

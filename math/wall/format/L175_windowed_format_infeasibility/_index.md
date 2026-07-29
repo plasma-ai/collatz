@@ -54,7 +54,7 @@ lean: Collatz.L175.claim
 depends_on:
   - L160
 created: 2026-07-23T23:20:00Z
-updated: 2026-07-23T23:09:01Z
+updated: 2026-07-28T10:36:53Z
 ---
 
 # wall/format/L175_windowed_format_infeasibility
@@ -77,6 +77,14 @@ Machine evidence for L175: the slot system (zero violations, 8 tight slots per
 gauge, acyclic tight graph, beta' slack >= 1), exact tail ratios at 21/20, the
 frozen 4-subinterval corner certificates in both gauges, the conjugacy table
 facts, the pin pair, and the consequence bigints. Quick ~1.5 s; full ~5 s.
+
+[[wall/format/L175_windowed_format_infeasibility/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+windowed-format ceiling theorem -- the level-3 Perron certificate
+nexus reading one exact-rational Krasikov-Lagarias feasible point
+as the certificate three doors in two areas wait on, with the
+exact-rational certificate genre proven elsewhere in the tree.
+Tier-0 by construction; one directory per idea.
 
 ***
 

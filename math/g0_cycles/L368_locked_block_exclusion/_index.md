@@ -8,7 +8,7 @@ desc: |
   (aperiodic backchain forbids genuine orbits), Theorem E (lock =
   death, one attracting cycle), Theorem S (trichotomy is a
   dichotomy); twin inventory exactly {1} and {5, 7}. Lock frontier
-  j = 18/20/23 exact, 24 interval, 25 negative. Proved; map: Syr.
+  j = 17-20/23 exact, 24 interval, 25 negative. Proved; map: Syr.
 tags: []
 sources: []
 id: L368
@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-07-23T20:25:21Z
+updated: 2026-07-29T03:08:04Z
 ---
 
 # g0_cycles/L368_locked_block_exclusion
@@ -69,7 +69,12 @@ sandwich exhaustively both signs, the word combinatorics with all-rotation
 coprimality and the twin loophole exactly located, the Catalan endgame, direct
 in-block inventories, the circle-map lemma stack, the lock census at the death
 blocks j = 2..13, and frontier corroboration at the recorded exact-grade lock
-parameters (quick ~ 5 s; full ~ 10 min).
+parameters (quick ~ 0.4 s; full ~ 2 min).
+
+[[g0_cycles/L368_locked_block_exclusion/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+locked-block exclusion. One directory per idea; tier-0 by
+construction.
 
 ***
 
@@ -91,7 +96,14 @@ E), the seam-degenerate case is empty (Theorem S), and a free backchain
 forbids genuine cycles outright with irrational rotation number (Theorem
 Lambda). Consequences priced elsewhere in the corpus: the escape branch of
 per-block dwell caps is empty at every block, and "no integer cycle point"
-hypotheses on locked-block corollaries are discharged j-uniformly.
+hypotheses on locked-block corollaries are discharged j-uniformly. On the
+twin side, the rigidity inventory (vi) settles the in-block cycle question
+left open on the twin dwell cap
+[[g2_divergence/div/L413_twin_dwell_cap/_index|L413]]: it empties L413(c)'s
+eventually-periodic alternative for every j >= 3 (the twin cap holds per
+run outright there), collapses L413(d)'s in-block twin cycle sparsity bound
+to zero, and certifies {5, 7} at j = 2 as the complete exception list the
+dwell-cap pair's consumers must name.
 
 **Scope fence.** Nothing here touches cycles meeting two or more binades -- the
 residual class of the cycle face (see the
@@ -102,7 +114,7 @@ L183); neither statement consumes the other.
 
 **How to verify.** Re-run
 [[g0_cycles/L368_locked_block_exclusion/evidence/_index|evidence/]]
-(`main.py --quick` ~ 5 s; full ~ minutes): letter forcing and the integer
+(`main.py --quick` ~ 0.4 s; full ~ minutes): letter forcing and the integer
 sandwich exhaustively at small blocks both signs, the word combinatorics
 and all-rotation coprimality with the twin loophole exactly located, the
 Catalan endgame both branches, direct in-block inventories, the circle-map
@@ -140,7 +152,7 @@ exclusion that widens the front beyond the W92* crown]].
   independent adversarial verification.
 - [x] Lock trichotomy settled as a dichotomy (Theorems Lambda, E, S);
   twin inventory exactly {1} and {5, 7}.
-- [x] Lock frontier recorded at honest grades: j = 18/20/23 exact, j = 24
+- [x] Lock frontier recorded at honest grades: j = 17-20/23 exact, j = 24
   interval, j = 25 an honest negative; j = 21/22 uncredited pending a
   PASS record.
 - [ ] Extend the rank-rotation mechanism past one binade -- the

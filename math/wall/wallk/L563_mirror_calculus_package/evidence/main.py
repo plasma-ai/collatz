@@ -20,7 +20,7 @@ Legs, all exact integer / rational arithmetic, no third-party dependencies:
   ``B = 2`` block alphabet, as a rational inequality with a directed-rounding
   audit trail and one integer audit for the ``log2 3`` bound.
 
-``--quick`` shortens the SI, LD, and general-c_0 grids.  Both modes print
+``--quick`` shortens the SI, EP, LD, and general-c_0 grids.  Both modes print
 every claimed number.
 """
 

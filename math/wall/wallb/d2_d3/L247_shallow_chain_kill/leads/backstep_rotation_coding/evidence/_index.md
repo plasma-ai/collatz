@@ -19,10 +19,10 @@ updated: 2026-07-27T18:41:15Z
 
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/_index|..]]
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/main.py|main.py]]: The
-probe entry point: exact-arithmetic legs L1-L4 (branch identity and
-maps, rational shadow, steered word test at 2^200, max deep run)
-with every count pinned; prints JSON and exits 0.
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/main.py|main.py]]:
+The probe entry point: exact-arithmetic legs L1-L4 (branch identity and maps,
+rational shadow, steered word test at 2^200, max deep run) with every count
+pinned; prints JSON and exits 0.
 
 ***
 

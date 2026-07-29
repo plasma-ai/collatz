@@ -73,7 +73,7 @@ against (that data is L50's).
 
 --quick shrinks the odd-x grids (~500 vs ~4000 points), the sigma
 depth (N <= 8 vs 12), and the segment length (r <= 6 vs 8); every
-identity is still checked exactly. Runtime: ~1 s quick, ~8 s full.
+identity is still checked exactly. Runtime: ~0.2 s quick, ~0.5 s full.
 Exit 0 iff all checks pass.
 """
 

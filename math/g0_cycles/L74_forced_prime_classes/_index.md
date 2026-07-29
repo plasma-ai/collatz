@@ -57,7 +57,14 @@ D mod 8 are {5, 7} for D > 0 but {1, 3} for |D| when D < 0, and at even k
 the cousin side forces no mod-8 class at all. Each forced class chains
 with the Legendre case table of
 [[g0_cycles/L73_divisor_lattice_structure/_index|L73]](vi): at a forced
-prime the case table converts one symbol value into the other.
+prime the case table converts one symbol value into the other. The
++-3 (mod 8) cells also carry a subgroup consequence: (2|p) = -1 there,
+so ord_p(2) is even and -1 lies in <2> mod p — a per-prime read of the
+fence predicate shared by
+[[wall/wallk/L273_anchored_census_transport/_index|L273's census
+transport (-1 in <2> mod q^r)]] and
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568's twin-split
+criterion at S-unit conductors]].
 
 **Convention.** Pure arithmetic about D(n, k) := 2^n - 3^k; no dynamical
 map enters. The facts reach cycles only through the cycle equation of the

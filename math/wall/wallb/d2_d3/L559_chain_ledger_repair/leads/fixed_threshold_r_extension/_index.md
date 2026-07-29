@@ -63,7 +63,7 @@ both-ends-shallow hop chains with all validity points at or above \(n_0\) *and
 arbitrarily large \(r\)*. That is exactly the obligation L559's statement
 declines to assert and its roadmap defers, and it is the obligation the
 backward-construction lane
-([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247, stale]]) would have to
+([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]) would have to
 discharge. The observations here narrow that obligation usefully: per-floor
 existence at moderate \(r\) is cheap, so the whole difficulty concentrates in
 making \(r\) unbounded at a fixed end — and fact 1 says the threshold will not

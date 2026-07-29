@@ -28,7 +28,7 @@ Verifies, in exact integer arithmetic throughout:
    element of every chain), mixed-sign censuses realize elements of
    both signs.
 
-Runtime: ~15 s with --quick, ~30 s full (all three big-cell
+Runtime: ~5 s with --quick, ~30 s full (all three big-cell
 bijection legs and the full 44-pair toy menu).
 """
 

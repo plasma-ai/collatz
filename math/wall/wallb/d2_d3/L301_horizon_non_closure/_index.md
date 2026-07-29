@@ -2,13 +2,14 @@
 name: wall/wallb/d2_d3/L301_horizon_non_closure
 desc: |
   REFUTED AS STATED — the frozen part-(iii) proof and consequence
-  consume tier-0 rows L199, L198, and L247. L301 (the horizon
+  consume rows L199, L198, and L247, all tier 0 at verdict
+  filing. L301 (the horizon
   non-closure): at the horizon schedule k(x) = floor(log2 x) the
   four class-realizable recession families force alpha = 0, and
   the necessary-conditions cone is NONEMPTY — the fixed-template
   kill's LP closure cannot be reproduced through class families at
-  c = 1. Not a validity statement: the class itself is dead
-  (L247). Map: T, q = 3.
+  c = 1. Not a validity statement: the class is conditionally
+  dead on H_Fa (L247). Map: T, q = 3.
 tags: []
 sources: []
 id: L301
@@ -106,7 +107,8 @@ conditional cone with interior point and the B1-domination demonstration, the
 depth-budget bijection instances, and the exhaustive deep-ender censuses at
 bitlen 16/18/20. Quick ~0.2 s, full ~1 s, exact integer arithmetic only.
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/_index|leads/]]: Leads on L301: durable observations serving the successor repair
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/_index|leads/]]:
+Leads on L301: durable observations serving the successor repair
 of this refuted row. One directory per lead, graded on filing,
 tier 0 by construction.
 
@@ -127,11 +129,14 @@ edge, the price of the escape is the whole Archimedean atom: growth
 pays the +k(L3 - 1) climb gain only by zeroing alpha, which leaves a
 pure 2-adic/congruence functional — and that surviving class is
 precisely what the chain ledger
-([[wall/wallb/d2_d3/L246_chain_ledger/_index|L246]]) telescopes to death
+([[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]], successor of
+the refuted [[wall/wallb/d2_d3/L246_chain_ledger/_index|L246]])
+telescopes against, conditionally on the H_Fa chain supply
 ([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]). The
 escape from the old kill and the exposure to the new one are the same
 event; this row records the first half timelessly, as the non-closure
-statement about L167's cone that remains true after the class died.
+statement about L167's cone that holds independently of the validity
+half's conditional resolution (L247).
 
 **Conventions.** Map T (shortcut convention), q = 3 with no general-q
 claim on this page. All committed sign decisions are integer power
@@ -164,16 +169,18 @@ evidence carries exhaustive small-scale censuses, consistent with a
 2^(n-1-d) depth heuristic); their existence at unbounded scale is open
 and is fenced as this claim's door. Nothing here re-arms the
 fixed-template kill at c = 1, and nothing here validates any concrete
-certificate — the validity half resolved negative
-([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]), by a NEW
-mechanism (the chain ledger), not by L167's.
+certificate — the validity half resolved conditionally negative on H_Fa
+([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]; the committed
+r <= 16 exhibits unconditional), by a NEW mechanism (the chain ledger,
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]]), not by
+L167's.
 
 **Area frame.** [[wall/_index|The wall chapter's double-edged grading
 recorded timelessly: the escape from the fixed-template kill genuinely
 succeeds — alpha = 0 forced, the remaining cone nonempty, no class
 family closes it — at the price of the whole Archimedean atom, and the
-non-closure half stays true about the kill's cone even after the class
-died by a different wall]].
+non-closure half stays true about the kill's cone even with the class
+conditionally dead, on H_Fa, by a different wall]].
 
 **Standing.** **REFUTED AS STATED.** The frozen part-(iii) consuming
 passage imports L199's depth-budget law and L198's coupled per-K survival,
@@ -187,8 +194,9 @@ slope forcing `alpha = 0`, and nonempty conditional cone—survived
 the independent attacks as proper fragments.  The full frozen row
 nevertheless cannot retain `proved` standing because whole-statement
 fidelity includes its consequence sentences and load-bearing imported
-steps.  No repaired theorem is filed under this id; any replacement
-must mint a new claim.
+steps.  No repaired theorem is filed under this id; the successor
+row, minted as its own claim, is
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]].
 
 **Archive reading notes.** An earlier record of this claim listed its
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an
@@ -202,8 +210,9 @@ artifact filed — demandable, and priced accordingly.
   frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of `stress.root.wallb_verify2`.
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.
-- [x] No repair is carried under this immutable claim id.  A full replacement
-  theorem, if established, must receive a new id and its own evidence.
+- [x] No repair is carried under this immutable claim id.  The replacement
+  theorem carries its own id and evidence:
+  [[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]].
 - [ ] Successor-repair groundwork — the exact JUMP_X1 read-vector closed
   form, its maximal constancy classes (the grid class t == 3 (mod 4) is
   C(1, 1)), and two latent scope defects in this claim's evidence gate:

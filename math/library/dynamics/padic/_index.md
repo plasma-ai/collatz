@@ -58,5 +58,16 @@ Mahler data]] and
 Mahler windows]] need for tail functionals beyond finite level, and raw material
 for
 [[wall/foundations/L289_exact_mahler_data/doors/transfer_operator_variant/_index|L289's
-dormant transfer-operator-variant door]]. (A circulating citation of this title
+dormant transfer-operator-variant door]]. On the models_computation side the
+hooks are likewise prospective, at the sign/state layer's open doors:
+[[models_computation/L491_negation_conjugation_transducer/doors/fusion_beyond_boundary_rigs/_index|L491's
+program to exercise its sufficient-only fusion principle on automatic-class
+state spaces]] -- the criterion supplies a machine-independent automatic-class
+state notion on the LSB-first 1-Lipschitz transducer terrain that claim owns --
+[[models_computation/L114_carry_language_nonregular/doors/nonregular_exact_tools/_index|L114's
+beyond-regular exact-tools program for coverage laws at depth-growing carry
+budgets]], and
+[[models_computation/L128_carry_bounded_atoms/doors/a1_prime_converse/_index|L128's
+A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
+circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)

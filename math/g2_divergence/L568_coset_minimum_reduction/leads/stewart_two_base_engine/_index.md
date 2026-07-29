@@ -4,10 +4,11 @@ desc: |
   Open lead: Stewart's effective two-base digit-sum
   theorem is the only published unconditional repulsion in exactly
   this arithmetic (one rational cannot be digit-simple in base 2
-  and base 3 at once, by Baker at the conductor); a
-  coset-conditioned transfer delivers doubly-logarithmic floors --
-  real repulsion, below the polylog target. Reformulation lead:
-  weaker-but-informative. Tier-0 lead material.
+  and base 3 at once, by Baker at the conductor). Bridge priced:
+  the executed crossover shows valid swept floors never exceed one
+  nonzero digit against 18-bit window demands -- nothing priced at
+  computed scales; the asymptotic value sits behind ST-ALIGN,
+  ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 tags: []
 sources: []
 status: open
@@ -54,12 +55,22 @@ bars spending that identification until the repair re-mints land, so
 the bridge may use only the raw 2-side ledger plus 3-adic valuations
 until then.
 
+**Diverged copy.** This copy diverged from its twin at
+[[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/_index|L419's copy]],
+which holds the transcribed Stewart 1980 Theorem 1 statement, the
+named bridge obligations (ST-ALIGN, ST-LOCALIZE, ST-SCALE), and the
+executed Poisson-scale crossover with its evidence leg -- adopt from
+there. In this subtree the twin's L417 RIDER reference reads as
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s RIDER,
+as the transfer sketch above already records.
+
 **Upgrade.** Any improvement of loglog to a log-power for the special
 rationals -b/D at S-unit conductors (the general theorem ignores the
 family's CF-ladder structure). **Kill:** if wall-relevant windowed
 events carry zero-runs shorter than the Baker loss, the engine prices
-nothing -- compute the crossover once the window anchors are
-identified.
+nothing -- the anchor-free Poisson-scale form is executed on the twin
+and prices nothing at computed scales; the anchored form stays owed
+once the window anchors are identified.
 
 **Sign-site.** Both ledgers of the one rational -b/D -- the digit
 recurrence -- and the conductor relation; squarely on the named

@@ -26,13 +26,13 @@ the corpus. Three binding companions travel with it —
 [[nodes/node_authoring|node_authoring]] (the node-authoring canon: the NODE.md
 skeleton, the corpus rules restated for nodes, and the commissioning defaults),
 [[nodes/steps|steps]] (the step-structure doctrine: the attached/detached run
-modes, the fixed crew loop and its invariants, and the model guide with the pin
-rationale), and the per-step pages under `wiki/nodes/`, which carry the
+modes, the fixed crew loop and its invariants, and the cache rationale for the
+pin layout), and the per-step pages under `wiki/nodes/`, which carry the
 deployable step files themselves.
 
 ## The node-type inventory
 
-Every node in the tree is one of five types, split into two families by how its
+Every node in the tree is one of six types, split into two families by how its
 steps are obtained.
 
 **Core types — canonical step pages, deployed by verbatim extraction.** The two
@@ -43,8 +43,8 @@ byte-exact (see Deploying step files).
 - **crew** — the attack role at every depth: the root, the branch managers, and
   the leaves all run the one fixed crew profile, whose sole structural variation
   is MANAGE, required unless the node is a leaf.
-- **scout** — one persistent lead-hunter per node, re-surveying as its parent's
-  work evolves.
+- **scout** — one persistent lead-hunter per managing crew node, re-surveying as
+  its parent's work evolves.
 
 **Steward children — one template, four profiles.** Every other node deploys the
 steward template of [[nodes/steward/_index|steward]]: five canonical fences with
@@ -57,26 +57,23 @@ different-kind children and are never `--inherit`ed from a crew parent.
 - **kernel** — a Lean formalization node that lifts a Tier-1 claim to Tier 2.
 - **compute** — a bounded numerical/search node (certificate checking,
   enumeration).
+- **general** — the corpus steward: judged maintenance and filing across tracked
+  homes.
 
 Three models crew the whole tree — fable-5, opus-5, and gpt-5.6-sol — and every
 one is a full crew member: each member's step is taken seriously and used to the
 maximum. The step inventories below carry the pins, and the pins are fixed per
-[[nodes/steps|steps]]'s fixed-loop doctrine: no menus, no optional steps — pin
-changes are canon revisions, made between campaigns from the accomplishments
-ledger, never mid-run. The model assignment in force for any campaign is
-`helm/orders.md`'s.
+[[nodes/steps|steps]]'s fixed-loop doctrine. The model assignment in force for
+any campaign is `helm/orders.md`'s.
 
 ## crew
 
 **When it is used.** At every attack node — the root, the branch managers, and
 the leaves all run the same fixed profile: the nine steps below deploy at every
 crew node, and the one structural condition is MANAGE — required unless the node
-is a leaf (a node with children, or a spawn allowance it may yet use, keeps it;
-a leaf has nothing to manage and drops it). The attached steps run in the node's
-live loop cadence; the detached steps are dispatched to run long and alone,
-their products collected at the step boundary — the run modes, PREPARE's
-detached design and its boundary-artifact discipline, and the fixed-loop
-doctrine are all [[nodes/steps|steps]]'s.
+is a leaf. The run modes, the leaf condition, PREPARE's detached design and its
+boundary-artifact discipline, and the fixed-loop doctrine are all
+[[nodes/steps|steps]]'s.
 
 **Step inventory** (deployed per Deploying step files below; pins fixed per
 [[nodes/steps|steps]]).
@@ -113,30 +110,30 @@ law.
 **Config guidance.** Sync mode is retired fleet-wide: every node is spawned
 `--no-sync`, and each loop's canonical `01-SYNC` step is the thread's radio
 contact — a directive radioed to any node lands at its next SYNC. This page owns
-the sync default; the sole lawful exception is a commission rider, and a rider
-that turns sync on for a class of children is written into each affected child's
-NODE.md at spawn time — a spawner reading this page alone spawns `--no-sync`,
-and a rider absent from the seed does not exist. Give a steering child a spawn
-allowance (`--max-depth`, `--max-children`, `--max-descendants`) sized to its
-role; spawn mechanics and the post-spawn verification battery are the crew
-MANAGE page's law. A single-mission crew leaf — MANAGE dropped, the leaf
-lockdown (spawn allowances 0/0/0) — is additionally steered by editing its
-NODE.md, which it re-reads every step, and posts the one-line outbox update at
-COMMIT so it never looks dead and gets pruned. Caps and `--step-timeout` per the
-same commissioning defaults; a leaf that must decompose gets a small steering
-allowance and keeps MANAGE instead of the leaf lockdown.
+the sync default; the sole lawful exception is a commission rider, written into
+each affected child's NODE.md at spawn time — a rider absent from the seed does
+not exist. Give a steering child a spawn allowance (`--max-depth`,
+`--max-children`, `--max-descendants`) sized to its role; spawn mechanics and
+the post-spawn verification battery are the crew MANAGE page's law. A
+single-mission crew leaf — MANAGE dropped, the leaf lockdown (spawn allowances
+0/0/0) — is additionally steered by editing its NODE.md, which it re-reads every
+step, and posts the one-line outbox update at COMMIT so it never looks dead and
+gets pruned. Caps and `--step-timeout` per the same commissioning defaults; a
+leaf that must decompose gets a small steering allowance and keeps MANAGE
+instead of the leaf lockdown.
 
 ## scout
 
-**When it is used.** One persistent scout per node, from the node's first
-iteration onward — the sole exception is a node that solves in iteration 1. The
-scout runs the whole time its parent runs, re-surveying as parent and sibling
-work evolves, so the parent is saved from walking bad paths and is steered by
-GRADED leads. It is the tree's breakthrough-hunter: the problem falls only to
-arguments it has not yet met, and the standing fan-out is where the tree first
-sights them. It is workflow-powered: width comes from a 5–10 agent fan-out at
-SURVEY, never from thinning the read. It produces leads, not verified claims, so
-it carries no crew-REVIEW audit movement and speaks Tier-0 language throughout.
+**When it is used.** One persistent scout per managing crew node, from the
+node's first iteration onward — the sole exception is a node that solves in
+iteration 1. The scout runs the whole time its parent runs, re-surveying as
+parent and sibling work evolves, so the parent is saved from walking bad paths
+and is steered by GRADED leads. It is the tree's breakthrough-hunter: the
+problem falls only to arguments it has not yet met, and the standing fan-out is
+where the tree first sights them. It is workflow-powered: width comes from a
+5–10 agent fan-out at SURVEY, never from thinning the read. It produces leads,
+not verified claims, so it carries no crew-REVIEW audit movement and speaks
+Tier-0 language throughout.
 
 **Step inventory** (deployed per Deploying step files below; pins fixed per
 [[nodes/steps|steps]]).
@@ -172,8 +169,9 @@ and radios the parent. The stock node seed does not include this skill, so it
 propagates by copy: the vetted master lives as the canonical fenced page
 [[nodes/workflow|workflow]] under `wiki/nodes/`, deployed by extraction like the
 step pages — the root's copy is extracted from it at operator stand-up, and the
-spawner copies that copy into each scout's `skills/` between `node init` and
-`node start`, verifying the directory exists before starting the scout.
+spawner copies its own vetted copy into each scout's `skills/` between
+`node init` and `node start`, verifying the directory exists before starting the
+scout.
 
 **Config guidance.** A scout is spawned `--no-sync` like every node — its
 `01-SYNC` step is the thread's radio contact, and the weave is a line item of
@@ -221,20 +219,20 @@ Four named slots carry everything that varies, per
 compute's frozen-brief input check; general's mainline merge), `AUDIT_FOCUS`
 (report contract; statement fidelity; central recomputation; corpus central
 claim), `GATES` (the kernel gate chain with the fresh manifest; the shared
-wiki/reflint/ledger/evidence chain for the rest), and `EXECUTE_CHARGE`, the one
+ledger/wiki/reflint/evidence chain for the rest), and `EXECUTE_CHARGE`, the one
 slot authored fresh per commission under the profiles page's contract. The
 commissioner deploys, fills, and verifies — exactly five files, one `##` title
 each, and `grep -rn '{''{'` over the seed printing nothing; a surviving slot
 token is a seed defect.
 
-The three named profiles keep their old purposes, unabbreviated: **verify** is
-the fresh-context refutation node, the tree's Tier-1 promotion channel —
-isolation is structural, its commissioning ceremony, report contract, and
-pricing remain [[nodes/verify|verify]]'s law, and in-loop passes elsewhere are
-hygiene, never a pass. **kernel** lifts an already-verified, known-useful claim
-into one Lean 4 proof — formalization only, never Lean-native proof search,
-under [[lean_authoring|lean_authoring]]'s law; Tier 2 promotes only per the tier
-law in [[anatomy]]. **compute** produces bounded computational evidence, never a
+The verify, kernel, and compute profiles, unabbreviated: **verify** is the
+fresh-context refutation node, the tree's Tier-1 promotion channel — isolation
+is structural, its commissioning ceremony, report contract, and pricing remain
+[[nodes/verify|verify]]'s law, and in-loop passes elsewhere are hygiene, never a
+pass. **kernel** lifts an already-verified, known-useful claim into one Lean 4
+proof — formalization only, never Lean-native proof search, under
+[[lean_authoring|lean_authoring]]'s law; Tier 2 promotes only per the tier law
+in [[anatomy]]. **compute** produces bounded computational evidence, never a
 proof — its harness lands as a runnable leg under the claim's `evidence/` per
 [[anatomy]], and finite verification is base-case coverage, never more. The
 **general** profile is the corpus steward — judged maintenance and filing across
@@ -263,12 +261,10 @@ and writing it as `$NODE_DIR/steps/<NN>-<NAME>.md`; the fence content is the
 deployable artifact, no placeholders and no elision, and everything outside the
 fence is documentation. Every canonical step's frontmatter —
 `requires_approval: false` on all steps, explicit `agent:`/`model:`/`effort:`
-pins on every step (`effort: max` on the three attack seats — ATTACK, CONVERGE,
-RESOLVE — and `effort: xhigh` on every other seat), `detached: true` on the
-detached seats (the crew's PREPARE, ATTACK, CONVERGE, and RESOLVE; the scout's
-PREPARE and EXPERIMENT) — rides inside the fence and deploys with it. Each node
-runs the step files in its own seed dir (`$NODE_DIR/steps/`), in filename order
-(`00-`, `01-`, ...).
+pins on every step (effort per [[nodes/steps|steps]]'s seat law),
+`detached: true` on the detached seats (per the step-inventory rows above) —
+rides inside the fence and deploys with it. Each node runs the step files in its
+own seed dir (`$NODE_DIR/steps/`), in filename order (`00-`, `01-`, ...).
 
 `--inherit=all` is the crew-to-crew rule — always `all`, never a subset, and
 there is no lawful hand-picked variant: a spawn that passes any narrower
@@ -302,8 +298,7 @@ propagates, the numbers do not.
 Model assignment is always explicit, never inherited — both `agent:` and
 `model:` on every step row (deployed verbatim from the step pages, the steward's
 one authored slot bound by its contract), and the model pinned on every workflow
-`agent()` call. The Claude side of the pin is the child's agent config, per
-[[nodes/node_authoring|node_authoring]]'s commissioning defaults:
+`agent()` call. The Claude side of the pin is the child's agent config:
 `--agent=claude` at init, then the child's `.claude/settings.json` set per the
 model policy in force and verified existence-first between `node init` and
 `node start` — never a `--model` flag at init. The codex side is the step row
@@ -311,7 +306,8 @@ plus the `.codex/` staging below. Nothing rides a node or session default; a
 tier-critical step that ran on the wrong model is void and re-runs — a model
 drop is an invocation-time event, and the gate converts a silent quality loss
 into a detectable, retryable one. MANAGE/COMMIT verify the pins on a spawned
-child's recorded step rows rather than trusting the plan.
+child's recorded step rows — read via `fractal node activity`, never the raw db
+— rather than taking the plan as given.
 
 ### Codex instructions staging
 
@@ -335,9 +331,10 @@ labels it already mandates.
 
 Every child's NODE.md is authored fresh. Its skeleton — the compact seed block
 copied verbatim with its sentinel heading grepped before `fractal node start`,
-then mission, role, budget, and radio/tandem wiring opening with the operator
-message verbatim — is [[nodes/node_authoring|node_authoring]]'s law: point
-there, restate nothing. On top of that skeleton, the spawner writes:
+then mission (opening with the sponsor's go message verbatim), role, budget, and
+radio/tandem wiring — is fixed here; each part's content is
+[[nodes/node_authoring|node_authoring]]'s law: point there, restate nothing. On
+top of that skeleton, the spawner writes:
 
 - the completion requirements — and, when the child attacks a target the corpus
   already bounds, an escalated-deliverable contract naming the number to beat,
@@ -384,7 +381,7 @@ them.
 skeleton and compact seed block, the corpus rules restated for nodes, and the
 commissioning defaults; it governs on any gap here. [[nodes/steps|steps]] — the
 step-structure doctrine: run modes, the fixed crew loop and its invariants, and
-the model guide with the pin rationale. [[nodes/verify|verify]] — the full
+the cache rationale for the pin layout. [[nodes/verify|verify]] — the full
 verify-child commissioning ceremony. [[lean_authoring|lean_authoring]] — the
 Lean law a kernel child works under. The per-step pages under `wiki/nodes/`
 carry the deployable step files for the two core types; the crew MANAGE page

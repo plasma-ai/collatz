@@ -174,8 +174,10 @@ bar-beating. QED.
 The decision layer over these rows -- the branch tree that is the
 product over families of the disjunctions, with DEATH of a branch
 certified by an exact Motzkin combination over Q[L3] -- is mechanical
-given Lemma R but is a separate result; see the quadratic alias
-decision door.
+given Lemma R but is a separate result: the plain-block decision is
+[[g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282]] and
+the signed-block decision is
+[[g0_cycles/L283_degree2_signed_block_verdict/_index|L283]].
 
 ## Lemma G (gauge normalization)
 

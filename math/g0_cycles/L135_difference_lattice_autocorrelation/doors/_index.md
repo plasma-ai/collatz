@@ -27,8 +27,8 @@ residual is the ascent_control door.
 
 [[g0_cycles/L135_difference_lattice_autocorrelation/doors/ascent_control/_index|ascent_control/]]:
 Door (open): the exact missing inequality of the separation route. Any bound
-log_2 A <= f(m, K) with f sublinear in K/m collapses the ceiling family
-K < c(m)*m*delta^m to K = O(m*(log K + f)) -- through this claim's Part C or the
+log_2 A <= f(m, K) with f sublinear in K/m collapses the ceiling family K <
+c(m)*m*delta^m to K = O(m*(log K + f)) -- through this claim's Part C or the
 minima-spread ceiling. The bound is provably closure-global: no local or
 word-side proof can exist, and even granted, the route still needs floor growth
 or an m-aware margin bound.

@@ -12,18 +12,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:33:57Z
-updated: 2026-07-23T23:12:32Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L129_dk_machine_rederivation/evidence
 
 [[models_computation/L129_dk_machine_rederivation/_index|..]]
 
-[[models_computation/L129_dk_machine_rederivation/evidence/main.py|main.py]]: Deterministic
-verifier (exit 0 = green; --quick ~0.2 s, full ~15 s): the affine prefix
-identity two ways at all three rigs, the descent trichotomy against direct
-orbit simulation, threshold-fold vs event-union DFA language equivalence per k,
-minimal-size and survivor tables against the recorded and DP values, the
+[[models_computation/L129_dk_machine_rederivation/evidence/main.py|main.py]]:
+Deterministic verifier (exit 0 = green; --quick ~0.2 s, full ~15 s): the affine
+prefix identity two ways at all three rigs, the descent trichotomy against
+direct orbit simulation, threshold-fold vs event-union DFA language equivalence
+per k, minimal-size and survivor tables against the recorded and DP values, the
 exhaustive-plus-adversarial oracle (straddle-and-lift samples at 63 bits),
 coefficient blindness, the stability levels, the b = -1 finite-piece inventory
 (1,755 pieces, semantic witness), ray bounds <= 1, and three

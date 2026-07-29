@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: [L15]
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-23T21:05:04Z
+updated: 2026-07-28T10:27:43Z
 ---
 
 # g2_divergence/realization/L88_shunt_ray_realization
@@ -65,6 +65,14 @@ event size <= 2^40 with exact maxima of n(x)/x (6/31 and 9/34), integer
 sufficient forms of both Theta((log x)^2) bounds, the crossover, the
 (viii)-violation witnesses, and negation equivariance. Exact arithmetic; ~0.1 s
 quick, ~0.3 s full.
+
+[[g2_divergence/realization/L88_shunt_ray_realization/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+realization program's gap ledger. Currently one open lead -- the
+Gibbs dual transport: the rational-multiplier weak-duality
+certificate format the corpus already runs in wall (L563(f)) and
+models_computation (L498), untransported to gap R-b's stationary
+LP for gamma*_k. Tier-0 by construction; one directory per idea.
 
 ***
 

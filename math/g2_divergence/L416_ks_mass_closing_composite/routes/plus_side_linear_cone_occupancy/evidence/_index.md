@@ -20,8 +20,8 @@ updated: 2026-07-27T00:00:00Z
 
 [[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/evidence/main.py|main.py]]:
 deterministic standard-library verifier, exact integer and `Fraction`
-arithmetic; expected runtime below five seconds; exit 0 means every stated check
-passed.
+arithmetic; expected runtime below five seconds; exit 0 means every stated
+check passed.
 
 ***
 

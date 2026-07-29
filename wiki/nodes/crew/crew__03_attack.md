@@ -25,7 +25,7 @@ govern claim discipline, staged as the session's system layer per
 attacking on a stock persona. The fenced step block below is the deployable step
 file, byte-exact.
 
-````markdown
+```markdown
 ---
 requires_approval: false
 detached: true
@@ -61,10 +61,10 @@ pinned `agent: codex`, `model: gpt-5.6-sol`, and the layer IS your governing
 instructions — the instructions you are actually running under must carry the
 claim ladder and the seven outcome labels, and if they carry neither you are
 misconfigured, whatever session is reading this. On a failed preflight: clear
-`$NODE_DIR/tmp/attack/` per the clean-surface bullet below, write
-`MISCONFIGURED — math instructions absent` as the entire body of
-`$NODE_DIR/tmp/attack/SUMMARY.md`, and stop — a loud no-op beats silent stock
-output. The step's specifics:
+`$NODE_DIR/tmp/attack/` and begin `$NODE_DIR/tmp/attack/SUMMARY.md` with the
+current `$ITER_REF` on its first line, both per the clean-surface bullet below;
+write `MISCONFIGURED — math instructions absent` as the entire body beneath the
+stamp, and stop — a loud no-op beats silent stock output. The step's specifics:
 
 - **Start from a clean surface.** `$NODE_DIR/tmp/attack/` survives between
   iterations. Before writing anything, clear the previous run's leftovers out
@@ -75,7 +75,7 @@ output. The step's specifics:
   evidence. A leftover `SUMMARY.md` that already carries the current
   `$ITER_REF` is a dead predecessor's partial from this same iteration, never
   your head start: archive it under `prev/` the same way — never delete it —
-  adopt nothing from it, and re-verify from scratch; a current stamp proves
+  adopt nothing from it, and re-attack from scratch; a current stamp proves
   when a record was started, not that its pass survived.
 - **Stay inside the plan's fences.** Attack the exact sub-problem the plan
   poses — the wall it works behind and only the walled doors it reopens —
@@ -140,5 +140,5 @@ output. The step's specifics:
 - **Attack only.** Do not commit, do not push, do not spawn nodes, do not write
   any tracked path — every work product stays under `$NODE_DIR/tmp/attack/`;
   the scratch venv is environment, not a work product, and lives beside it
-  under `$NODE_DIR/tmp/`. ```
-````
+  under `$NODE_DIR/tmp/`.
+```

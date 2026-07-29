@@ -115,7 +115,8 @@ exhibit as an exact identity, and a runtime cross-check against the canonical
 evaluator in L167's landed evidence. Runtimes: --quick ~0.1 s; full ~0.1 s.
 Exit 0 = green.
 
-[[wall/wallb/d2_d3/L201_threshold_table/leads/_index|leads/]]: Leads on L201: durable observations below the route rung. One
+[[wall/wallb/d2_d3/L201_threshold_table/leads/_index|leads/]]:
+Leads on L201: durable observations below the route rung. One
 directory per lead, graded on filing, tier 0 by construction.
 
 ***
@@ -252,13 +253,6 @@ commissioner's verdict is `refutation-failed / contract met`.
 pass by `stress.root.wallb_verify2`.  This pooled docket supplied no other
 promoted pass: L301, L246, and L249 were refuted as stated during the same
 grade.
-
-**Archive reading notes.** Verification context is cited by report and
-author throughout this lane, never by lot letter: the frozen archives carry
-two lot-letter systems offset by one, a reading hazard noted once here. An
-archival header of the source proof page carries a stale tier line and a
-stale suite count (11 vs 12 checks), both corrected by errata in the old
-record; the figures rebuilt on this page are the corrected ones.
 
 ## Roadmap
 

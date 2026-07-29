@@ -24,9 +24,9 @@ docstring/page agreement stays auditable; runtime = both filed runs.
 
 [[wall/wallb/d1/L261_cf_ladder/evidence/verify/leg_b_bitlength_tolerance_and_wider_floor.py|leg_b_bitlength_tolerance_and_wider_floor.py]]:
 original design: exact D bit-length adjudication (half-power square compare),
-strict factor-2 three-distance at all five filed lengths incl. the two the filed
-tracker skips, Theorem B widened to the p <= 12 census and 268 floor witnesses;
-mutation bites.
+strict factor-2 three-distance at all five filed lengths incl. the two the
+filed tracker skips, Theorem B widened to the p <= 12 census and 268 floor
+witnesses; mutation bites.
 
 ***
 

@@ -98,7 +98,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:40:00Z
-updated: 2026-07-24T02:31:26Z
+updated: 2026-07-28T07:51:30Z
 ---
 
 # wall/wallb/d1/L304_end_to_end_map
@@ -116,13 +116,13 @@ and the exact decomposition of the unclaimed amortization lemma into G0/G1/G2'.
 three named gaps of the exact decomposition — G0 (cycles), G1 (cascade/tower,
 the H1 kill), G2' (top-density, the H2 kill; wall named). All open.
 
-[[wall/wallb/d1/L304_end_to_end_map/evidence/_index|evidence/]]: Machine
-evidence for L304: two-route D3 with the certified stopping rule, the even
-attainers of D3 = 0, Phi integrality and the pd-point form, the anchor
-extraction, the (x+1)-clock and the exact AF(i) telescope (Fractions), the m(n)
-fence sweep to 10^5 (max m = 137 at n = 82411), climbers m = 1, anchored funding
-on
-> 100 windows, H1 forcing and H2 pinch in exact integer form, and
+[[wall/wallb/d1/L304_end_to_end_map/evidence/_index|evidence/]]:
+Machine evidence for L304: two-route D3 with the certified
+stopping rule, the even attainers of D3 = 0, Phi integrality and
+the pd-point form, the anchor extraction, the (x+1)-clock and the
+exact AF(i) telescope (Fractions), the m(n) fence sweep to 10^5
+(max m = 137 at n = 82411), climbers m = 1, anchored funding on
+over 100 windows, H1 forcing and H2 pinch in exact integer form, and
 the BL4 walk. Exact arithmetic in every verdict path.
 
 ***
@@ -191,7 +191,7 @@ rebuilt suite). Two display-hygiene records are carried: a broadcast summary
 once drifted to "D3 >= 1" — false on the even side (D3(4) = 0), while the page
 bytes were always correct, and the formal ruling (domain Z_{>=1}, bound D3 >=
 0, ">= 3 at odd" separate, no ">= 1" bound anywhere) is part of the record; and
-BL4's "depths \<= 2" is AT PD CHECKPOINTS — the raw walk visits depth 3.
+BL4's "depths <= 2" is AT PD CHECKPOINTS — the raw walk visits depth 3.
 Verification channel (stated so successors can price it): this row was the
 subject of a dedicated adversarial batch verification (refutation attempted and
 failed) whose verdict is SCOPED "modulo the named premise d1l5_1" — a
@@ -200,7 +200,7 @@ grade, never minted as a claim) that this rebuild preserves verbatim in the
 statement's deep-top clause; the verifier's record includes a self-caught and
 re-aimed first design of its AF(i) leg, disclosed in its own audit. The
 interface source [[spine_potential/L24_windowed_descent_schema/_index|L24, the
-windowed-descent interface this row wires the candidate into\]\] is the one
+windowed-descent interface this row wires the candidate into]] is the one
 in-tree dependency worth a link; L25, L29(1), L63(ii), L267 (the unfiled shell
 pointer-row — see the kernel-coverage note above), L315 and the sibling engine
 rows L260/L261 are bare ids; BL4 (wallb_d1_8) and FL3 (wallb_d1_10) are
@@ -226,8 +226,8 @@ cited by alias only.
   (density bookkeeping cannot suffice).
 - [ ]
   [[wall/wallb/d1/L304_end_to_end_map/doors/g1_cascade_tower/_index|g1_cascade_tower]]
-  — kill H1; the deep-top sub-face (depths diverging at liminf density
-  > = 1/L3) is H1's live content on divergent orbits.
+  — kill H1; the deep-top sub-face (depths diverging at liminf
+  density >= 1/L3) is H1's live content on divergent orbits.
 - [ ] [[wall/wallb/d1/L304_end_to_end_map/doors/g0_cycles/_index|g0_cycles]] —
   no nontrivial cycle; independent of the divergence horns, external floors
   cited, never tree-verified.

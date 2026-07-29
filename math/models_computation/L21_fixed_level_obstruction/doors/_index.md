@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-07-23T16:49:26Z
+updated: 2026-07-29T05:32:32Z
 ---
 
 # models_computation/L21_fixed_level_obstruction/doors
@@ -17,11 +17,15 @@ updated: 2026-07-23T16:49:26Z
 [[models_computation/L21_fixed_level_obstruction/_index|..]]
 
 [[models_computation/L21_fixed_level_obstruction/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast/]]:
-Dormant door: a claim-grade statement about cousin survivor densities. The
-survivor DP depends only on the multiplier (proved on the claim page), and the
-multiplier-5 counts N5(k) recorded in the evidence output show a visibly
-non-vanishing fraction — an observed trend, recorded and not claimed. Opening it
-means proving the 5n+1 survivor fraction stays bounded away from 0.
+Dormant door: a claim-grade statement about cousin survivor
+densities. The survivor DP depends only on the multiplier (proved
+on the claim page), and the multiplier-5 counts N5(k) recorded in
+the evidence output show a visibly non-vanishing fraction. The
+statement opening asked for is pinned by a sibling cluster:
+L493's all-k floor N5(k)/2^k >= c5 > 0 (explicit rational,
+~0.17319) and L492's assembled 3-vs-5 spectral-gap
+contrast; the door keeps only the contrast's home on this
+claim's terms.
 
 [[models_computation/L21_fixed_level_obstruction/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law/]]:
 Walled door: the refutation program against the dip law and the count table —

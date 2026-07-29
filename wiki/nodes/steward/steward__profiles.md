@@ -30,15 +30,18 @@ Slot mechanics, binding on the commissioner:
   PREPARE_PROFILE sheets, `<commit>` is a fill slot -- substitute the frozen
   artifact's literal pinned hash at deploy time (copied literally, the shell
   parses `<commit>` as an input redirection and the isolation check is
-  unusable). A declared-verbatim surface containing an unnamed angle-bracket
-  slot is a canon defect to fix here, never a deployment option.
+  unusable). The sheets' other angle-bracket tokens -- `<uuid>`, read from the
+  radio listing, and `<hash>`, the recorded pre-merge hash -- are runtime
+  placeholders the running node fills from its own command output: they deploy
+  as-is, never substituted at deploy time. A fill sheet containing an
+  angle-bracket token neither rule names is a canon defect to fix here, never a
+  deployment option.
 - Verify the seed before `fractal node start`:
   `grep -rn '{''{' "$NODE_DIR/steps/"` prints nothing -- any hit is a seed
   defect; exactly five step files, one `## ` title each; `detached: true` in
   `03-AUDIT.md` frontmatter only; `requires_approval: false` / `agent: claude` /
   `model: claude-fable-5` / `effort: xhigh` in all five. The node re-runs the
-  brace grep at every PREPARE -- defense in depth, never a substitute for this
-  check.
+  brace grep at every PREPARE -- a backstop, never a substitute for this check.
 
 ## {{PREPARE_PROFILE}}
 
@@ -52,9 +55,12 @@ world you judge, and staying blind to everything since the freeze is what
 your verdict is worth. Confirm the blind holds, each check read from
 command output:
 
-- Worktree committed-clean (`git status`) -- no `MERGE_HEAD`, no conflict
-  markers, no edits you did not make -- and no merge commit on your branch
-  (`git log --merges "${CURRENT_BRANCH%.*}"..HEAD` prints nothing).
+- Worktree committed-clean (`git status`) -- no uncommitted edits, yours or
+  foreign, no `MERGE_HEAD`, no conflict markers -- and no merge commit on
+  your branch (`git log --merges "${CURRENT_BRANCH%.*}"..HEAD` prints
+  nothing). A cut iteration's own residue is a breach by design: the
+  commissioner decides reset versus replacement, so radio it, never
+  self-repair.
 - Base unmoved: on the first iteration record
   `git merge-base HEAD "${CURRENT_BRANCH%.*}"` in `$MEMORY_DIR`; every
   later iteration re-run it and compare the literal hashes -- a moved base
@@ -183,13 +189,16 @@ or loop language, no model comparisons. It states, in order:
 2. **The write surface, exact** -- the tracked paths this steward writes, closed
    with the sentence that everything else is out of jurisdiction. Profile
    non-negotiables: verify -- report and harness under the node's own seed only,
-   never `math/`, `wiki/`, or `helm/`, findings routed by radio; kernel --
-   `lean/` plus the touched claim pages' `lean:` pins and rows the formalization
-   warrants, formalize-only, never Lean-native proof search; compute -- the
-   harness lands as a runnable leg under the claim's `evidence/` with rerun
-   instructions and exact-arithmetic discipline stated (a scratch-only harness
-   voids the recomputation leg); general -- the corpus homes the docket names,
-   every write into `math/` bound by `wiki/anatomy.md`.
+   never `math/`, `wiki/`, or `helm/`, findings routed by radio, and the (e)
+   dependency check's sanctioned live-ledger read named: the parent branch's
+   committed bytes (`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` --
+   read-only, never a merge); kernel -- `lean/` plus the touched claim pages'
+   `lean:` pins and rows the formalization warrants, formalize-only, never
+   Lean-native proof search; compute -- the harness lands as a runnable leg
+   under the claim's `evidence/` with rerun instructions and exact-arithmetic
+   discipline stated (a scratch-only harness voids the recomputation leg);
+   general -- the corpus homes the docket names, every write into `math/` bound
+   by `wiki/anatomy.md`.
 3. **The artifact discipline specifics** -- the shape of a delivered product
    (which report, leg, declaration, or page carries the result, and what
    claim-complete means for this mission), plus what `RECORD.md` must point at
@@ -216,15 +225,18 @@ pages. Check it against the report contract in `wiki/nodes/verify.md`,
 clause by clause, (a) through (e) per claim -- the restatement, the
 checklist verdicts item by item, the weakest steps re-derived, the
 strongest attack exhibited rather than asserted, the dependency check
-evaluated against the live `math/lemmas.md` -- a report missing any part is
-void, and void is a finding; verdict words spelled in full,
-refutation-failed versus refuted-as-stated, never an abbreviation. Then
-re-run the verdict's load-bearing evidence yourself: the attack or
-reproduction leg the verdict rides, executed fresh from the preserved
-harness at its stated rerun command. Hunt the two report-killers: an attack
-the report claims but cannot exhibit, and a leg that passes whether or not
-the claim holds -- for each leg, name the input that would make it fail.
-You audit the report; you never re-litigate the claim from scratch.
+evaluated against the live `math/lemmas.md`, read from the parent branch's
+committed bytes (`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` --
+read-only, never a merge), not this worktree's copy, which the no-merge
+blind froze at the branch point -- a report missing any part is void,
+and void is a finding; verdict words spelled in full, refutation-failed
+versus refuted-as-stated, never an abbreviation. Then re-run the
+verdict's load-bearing evidence yourself: the attack or reproduction leg
+the verdict rides, executed fresh from the preserved harness at its
+stated rerun command. Hunt the two report-killers: an attack the report
+claims but cannot exhibit, and a leg that passes whether or not the
+claim holds -- for each leg, name the input that would make it fail. You
+audit the report; you never re-litigate the claim from scratch.
 ```
 
 ### kernel
@@ -300,13 +312,28 @@ a break you did not introduce is a parked finding for the outbox line,
 never absorbed silently.
 ```
 
-### verify / compute / general (one shared fill, copied verbatim for any of the three)
+### verify
 
 ```
 Run, in order, each read from its own fresh printed output:
-`wiki update --path=math` then `wiki lint --path=math` clean;
-`tools reflint` clean; `tools ledger --check` clean (regenerate with
-`tools ledger` first when claim frontmatter moved); and every `evidence/`
+`wiki update --path=math --check` clean -- read-only, it writes nothing;
+pending changes it reports are a parked finding for the outbox line, never
+a write, `math/` is outside your jurisdiction -- then
+`wiki lint --path=math` clean; `tools reflint` clean;
+`tools ledger --check` clean; and every `evidence/` leg this iteration
+touched re-run green now -- each `main.py` fresh, its printed checks read,
+never a remembered green. Fix what you introduced and re-run to green; a
+break you did not introduce is a parked finding for the outbox line, never
+absorbed silently.
+```
+
+### compute / general (one shared fill, copied verbatim for either)
+
+```
+Run, in order, each read from its own fresh printed output:
+`tools ledger --check` clean (regenerate with `tools ledger` first when
+claim frontmatter moved); `wiki update --path=math` then
+`wiki lint --path=math` clean; `tools reflint` clean; and every `evidence/`
 leg this iteration touched re-run green now -- each `main.py` fresh, its
 printed checks read, never a remembered green. Fix what you introduced and
 re-run to green; a break you did not introduce is a parked finding for the

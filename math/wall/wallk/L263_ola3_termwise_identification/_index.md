@@ -83,7 +83,7 @@ status: proved
 tier: 0
 depends_on: [L223]
 created: 2026-07-23T22:40:00Z
-updated: 2026-07-23T22:28:34Z
+updated: 2026-07-29T03:47:55Z
 ---
 
 # wall/wallk/L263_ola3_termwise_identification
@@ -98,13 +98,13 @@ reduction of the three mass-factor comparisons to certified integer-interval
 inequalities at 2^-160, and the wall-program reading through the face
 identification of L223.
 
-[[wall/wallk/L263_ola3_termwise_identification/evidence/_index|evidence/]]:
-Machine evidence for L263: the three menu closed forms as exact polynomial
-identities to degree 195, the termwise-minimum letter table to n = 66 with the
-per-triple survivor table, the both-orientation channel closed forms on all 1554
-formal words of depth <= 4, the menu/placement-gap bijection counts by
-independent methods, and the five certified bracket comparisons at precision
-2^-160.
+[[wall/wallk/L263_ola3_termwise_identification/evidence/_index|evidence/]]: Machine evidence for L263: the three menu closed forms as exact
+polynomial identities to degree 195, the termwise-minimum letter
+table to n = 66 with the per-triple survivor table, the
+both-orientation channel closed forms on all 1554 formal words of
+depth <= 4, the menu/placement-gap bijection counts by
+independent methods, and the six certified bracket comparisons
+at precision 2^-160.
 
 ***
 
@@ -186,7 +186,7 @@ its forward fence is a fence, not a door. Machine evidence green
 in quick and full modes: the three polynomial identities to degree
 195, the termwise-minimum table to n = 66, the both-orientation
 closed forms on all 1554 words of depth <= 4, the placement-gap
-bijection counts at depth <= 4 and E <= 40, and the five
+bijection counts at depth <= 4 and E <= 40, and the six
 certified bracket comparisons at precision 2^-160 (both endpoints
 for kill-smallest; both alternatives supercritical at the bracket
 top and at 27/64) -- exact integer and rational arithmetic

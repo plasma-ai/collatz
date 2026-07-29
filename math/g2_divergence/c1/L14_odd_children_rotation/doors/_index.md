@@ -19,8 +19,8 @@ updated: 2026-07-23T20:37:26Z
 Open door: exploit the rotation's exactness by building the exact system that
 carries what finite residue data cannot -- the 3-adic phase tower (one level up
 per odd step) and the fractional log2-phase. Records the truncation autopsy
-direction and the substitution-presentation recipe that consumes the child-chain
-law. Status: open.
+direction and the substitution-presentation recipe that consumes the
+child-chain law. Status: open.
 
 ***
 

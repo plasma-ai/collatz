@@ -20,13 +20,13 @@ updated: 2026-07-23T12:54:06Z
 Door (walled, conditionally): discharge the give-back firing obligation from
 prefix-density data. The wall is the density envelope L31 -- no per-window
 density floor exists, and both cycles' block densities lie inside the
-divergence-compatible window -- so the door stands or falls with L31's standing,
-not with a theorem of this claim.
+divergence-compatible window -- so the door stands or falls with L31's
+standing, not with a theorem of this claim.
 
 [[spine_potential/L39_negative_cycle_shadows/doors/parametric_family_escape/_index|parametric_family_escape/]]:
-Door (walled by the statement's scope): escape the kill through parametric class
-families. The distance-to-shadow family splits the odd integers so that no
-single member hosts arbitrarily deep shadows, defeating the pigeonhole
+Door (walled by the statement's scope): escape the kill through parametric
+class families. The distance-to-shadow family splits the odd integers so that
+no single member hosts arbitrarily deep shadows, defeating the pigeonhole
 member-wise -- which is exactly why the claim is scoped to the finite-residue
 fragment; the family direction is resolved at the capstone.
 

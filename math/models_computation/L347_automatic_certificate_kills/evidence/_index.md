@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L347_automatic_certificate_kills/evidence

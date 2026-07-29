@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-07-24T04:07:19Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/sign_datum/L154_signed_term_stress_test/evidence
@@ -28,7 +28,8 @@ dichotomy with its separators and p = 7, the integrality-floor crossover at K =
 53/54 with the closed dominance chain and vacuity grid, floor-tracking on the
 pinned 42 MITM windows, and the calibration brackets.
 
-[[wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|verify/]]: Independent second verification route for L154: the campaign's
+[[wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|verify/]]:
+Independent second verification route for L154: the campaign's
 loud-cap cycle enumerator -- both eps and both signs to
 |x0| <= 400000 (twice the main suite's bound), an unresolved
 start exits loud instead of being silently skipped -- with the
@@ -49,8 +50,9 @@ identity (full: |x_0| <= 200000 both signs); the congruence-leg
 dichotomy with its separators and the p = 7 instance; the
 integrality-floor crossover at K = 53/54 with the closed dominance
 chain and the vacuity grid; floor-tracking on the pinned window data
-(assets/, 42 MITM windows, exact hunt CSVs); and the calibration
-brackets pinned to [2.0e-3, 1.16] at printed precision.
+(assets/, 42 MITM windows, exact hunt CSVs) with the ratio-to-floor
+band endpoints pinned to [2.0e-3, 1.16] at printed precision; and the
+calibration brackets.
 
 Enumeration-cap disclosure: `main.py`'s cycle sweep (`find_cycles`,
 step cap 256, value cap 64 x bound) silently drops any start that

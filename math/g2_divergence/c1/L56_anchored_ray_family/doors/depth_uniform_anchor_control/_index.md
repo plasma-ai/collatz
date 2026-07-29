@@ -34,14 +34,17 @@ depth-1 anchor of the charter map and periodic under the 3n-1 cousin),
 so no residue-class-level mechanism can carry it.
 
 **Why the cheap substitutes fail -- what is on record.** Each of the
-following is proved elsewhere in this area and closes one road into the
+following is proved elsewhere in the tree and closes one road into the
 gap. No single modulus 2 * 3^K determines even the one-step child
 counts (the closure obstruction on the child-count identity, L36, with
 explicit witnesses). Class-blind level-k derivations cap strictly below
 completeness (the falsifier theorem of the barrier cluster, L16).
 Coefficient-only mechanisms are sign-blind and refuted by the 3n-1
-cycles (L23). Counting statistics at the classical input grade provably
-force no density bound at all (the class-A barrier line, b2 family).
+cycles (the b-blindness theorem
+[[models_computation/L48_b_blindness_theorem/_index|L48]]; the prior
+registry's L23 row has no page in this tree). Counting statistics at
+the classical input grade provably force no density bound at all (the
+class-A barrier line, b2 family).
 Jointly: the gap is characterized from two sides -- this backward-tree
 side (the forcing of (e)) and the barrier side, whose certified
 level-exponent brackets (threshold floor L57; brackets L89, L113, L58)

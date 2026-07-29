@@ -19,20 +19,20 @@ updated: 2026-07-23T17:33:57Z
 [[models_computation/L129_dk_machine_rederivation/_index|..]]
 
 [[models_computation/L129_dk_machine_rederivation/doors/algebra_free_anchoring/_index|algebra_free_anchoring/]]:
-Open door: anchor the D_k re-derivation without the parity-prefix algebra beyond
-small k. The algebra-free transducer route (composition/projection from the
-one-step bit transducer, L67) certifies isomorphism with these automata only at
-k <= 6 for the m = 3 rigs and k <= 5 for (5, +1) — a documented composition
-wall; every larger k is anchored by the algebra plus exhaustive and adversarial
-semantics only.
+Open door: anchor the D_k re-derivation without the parity-prefix algebra
+beyond small k. The algebra-free transducer route (composition/projection from
+the one-step bit transducer, L67) certifies isomorphism with these automata
+only at k <= 6 for the m = 3 rigs and k <= 5 for (5, +1) — a documented
+composition wall; every larger k is anchored by the algebra plus exhaustive and
+adversarial semantics only.
 
 [[models_computation/L129_dk_machine_rederivation/doors/refute_the_rederivation/_index|refute_the_rederivation/]]:
 Walled door: the adversarial program against L129's artifacts — hand
-re-derivation of the trichotomy, independent recounts of the piece inventory and
-survivor tables, adversarial certificate probing at threshold-straddling members
-and beyond-band lifts, independent minimality and stability scans, and
-corruption negative-tests — every prong terminates in a re-derivation. Walled by
-re-running, not by authority.
+re-derivation of the trichotomy, independent recounts of the piece inventory
+and survivor tables, adversarial certificate probing at threshold-straddling
+members and beyond-band lifts, independent minimality and stability scans, and
+corruption negative-tests — every prong terminates in a re-derivation. Walled
+by re-running, not by authority.
 
 ***
 

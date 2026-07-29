@@ -5,9 +5,10 @@ desc: |
   zero-window, demand, and membership lemmas the canonical-core
   closure still assumes. Verification debt, not open mathematics --
   the proofs are filed at sibling claim L441 (the lock's partial
-  closing theorem); what is owed is verified grade there, after
-  which the canonical-core composed closure sheds its last
-  hypothesis.
+  closing theorem), whose recorded tier-1 warrant meets the door's
+  verified-grade condition; uncashed -- the canonical-core composed
+  closure still owes its statement of record before it sheds its
+  last hypothesis.
 status: open
 created: 2026-07-24T00:35:00Z
 updated: 2026-07-24T00:35:00Z
@@ -36,9 +37,21 @@ filed: they are Lemma S and Lemma D of the sibling claim
 argument and the chord/tangent bound |2^t - 1| <= |t|),
 machine-pinned at the certified rungs, with an independent second
 implementation already produced by the splice program's
-reproduction legs. What is owed is verified grade on that claim,
-not a derivation: this door's content has contracted to that
+reproduction legs. What the door names is verified grade on that
+claim, not a derivation: this door's content has contracted to that
 dependency edge.
+
+**Where the grade stands.** The condition this door names is
+recorded in-corpus:
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441's
+standing carries a tier-1 warrant -- an independent fresh-context
+refutation campaign re-derived Lemma S (the zero window), Lemma D
+(the demand), and Theorem L, including the exact per-scale sweep of
+all 23683 scales, and failed to refute the claim]]. Nothing has
+cashed it: the composed canonical-core closure this door conditions
+remains unminted, and the cash-out reads as a statement of record,
+not new mathematics -- though a freshly minted composed row would
+still owe its own grade.
 
 **What consumption buys.** With M1 landed at verified grade, the composed
 per-scale closure of the canonical core -- no integral orbit with window

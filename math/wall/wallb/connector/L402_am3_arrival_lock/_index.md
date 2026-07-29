@@ -99,7 +99,15 @@ this tree. This filing corrects the label's arithmetic; it does not
 re-derive the threshold. The coefficient is the same one named for
 the source program's AM-9 complexity-floor slope; the coincidence is
 structural (both are the supercritical word-supply rate) and is
-recorded on the v3 door's frontier paragraph.
+recorded on the v3 door's frontier paragraph. The same rate is met on
+the cycle-kill fronts:
+[[g0_cycles/L116_sdw_ceiling_anatomy/_index|L116(C)'s residual window
+after any total tower kill has lower edge K > 1.7095 m, the sole
+m-growing floor in the SdW range anatomy]], and
+[[g1_tower/L379_break_rewrite_dissolved/break_ledger|L379's break
+ledger carries the twin mean-depth floor D/W > 1/(L3 - 1), with its
+certified 41/24 downward rounding]] — naming edges only, consuming
+nothing here.
 
 **How to verify.** Clause (i) is exhaustively checkable:
 `evidence/main.py` walks every odd start x_0 < 60000 for s = 12

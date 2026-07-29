@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T13:05:08Z
-updated: 2026-07-27T19:29:21Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence

@@ -18,8 +18,8 @@ updated: 2026-07-24T03:39:31Z
 
 [[g2_divergence/realization/L131_joint_involution_statement/_index|..]]
 
-[[g2_divergence/realization/L131_joint_involution_statement/evidence/main.py|main.py]]: Exact
-integer verifier (~0.2 s quick, ~18 s full): the ord_{2^j}(3) table, the
+[[g2_divergence/realization/L131_joint_involution_statement/evidence/main.py|main.py]]:
+Exact integer verifier (~0.2 s quick, ~18 s full): the ord_{2^j}(3) table, the
 word <-> class chain-coding bijection per word at both signs (l <= 12), Lemma
 1's chain transport including the all-E fixed point, the state sets S_eps(l)
 to l = 22 derived congruence-natively with the count identity and set-level

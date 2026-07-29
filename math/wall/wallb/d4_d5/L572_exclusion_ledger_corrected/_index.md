@@ -5,7 +5,7 @@ desc: |
   exclusion ledger and density-0 robustness with the compound K = 1
   EVEN3X1 family priced at member scale (one class mod 2^(t+3) per
   depth, union density 2^-(t_min+2)); every other L204 clause
-  carried unchanged. No evidence, no tier; L560 proves the corrected
+  carried unchanged. No evidence, no tier; L571 proves the corrected
   sub-ledger independently. Map: shortcut T_{q,c}, committed
   instance (3, +1).
 tags: []
@@ -50,7 +50,7 @@ survived attack. This shell holds the corrected row under a live id
 so the estate's frontier has somewhere to route: the minimal_budget
 question and the positive-budget frontier continue here, and the
 narrow corrected sub-ledger already stands proved self-contained at
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]].
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].
 
 **Standing.** Open — a statement shell only. No tier rides a
 statement shell, and this card carries no evidence: the refutation
@@ -58,7 +58,7 @@ record, the surviving-clause inventory, and the finite
 counterexample live on
 [[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]], and the
 corrected compound sub-ledger's proof and regression live on
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]. The
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]. The
 statement consumes L204's display by explicit amendment — lawful for
 a shell against an immutable refuted id, and the statement's own
 closing clause obliges any proof filing to restate the row
@@ -80,7 +80,7 @@ positive-budget frontier carried unchanged from the refuted row]].
   clauses into this statement in full, so no clause is consumed by
   reference to the refuted card.
 - [ ] Evidence leg: extend
-  [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]'s
+  [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]'s
   z-versus-member regression to the full 36-row ledger at member
   scale; exact rationals throughout.
 - [ ] Adopt the minimal_budget program: the open budget question and

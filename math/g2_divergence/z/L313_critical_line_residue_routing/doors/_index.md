@@ -36,12 +36,13 @@ is the wall's corridor lane; this lane's contribution is the schedule-side
 interface. Open.
 
 [[g2_divergence/z/L313_critical_line_residue_routing/doors/f3_residual/_index|f3_residual/]]:
-Pointer door: F3's residual lives on the partial closing theorem L441, where the
-corner's per-scale kill is extended to every value scale b0 <= 23683 and the
-all-scale residual is named exactly as two statements -- (R-a) rung availability
-beyond the certified ladder and (R-b) the uniform-intercept timing lemma -- each
-with its own door there. The earlier irrationality-measure overclaim and its
-correction are carried on the availability door, not restated here. Open.
+Pointer door: F3's residual lives on the partial closing theorem L441, where
+the corner's per-scale kill is extended to every value scale b0 <= 23683 and
+the all-scale residual is named exactly as two statements -- (R-a) rung
+availability beyond the certified ladder and (R-b) the uniform-intercept timing
+lemma -- each with its own door there. The earlier irrationality-measure
+overclaim and its correction are carried on the availability door, not restated
+here. Open.
 
 [[g2_divergence/z/L313_critical_line_residue_routing/doors/schedule_switching/_index|schedule_switching/]]:
 The schedule-switching interface: the floor-word schedule is dead as an eternal

@@ -6,7 +6,7 @@ desc: |
   table to n = 66 with the per-triple survivor table, the
   both-orientation channel closed forms on all 1554 formal words of
   depth <= 4, the menu/placement-gap bijection counts by
-  independent methods, and the five certified bracket comparisons
+  independent methods, and the six certified bracket comparisons
   at precision 2^-160.
 tags: []
 sources: []

@@ -25,9 +25,9 @@ conversion) is the chain's later rounds' terrain.
 [[wall/wallb/d1/L293_manufacture_funnel/doors/score_horn_realizability/_index|score_horn_realizability/]]:
 Open door: can a divergent integral orbit sustain FN-i — cofinal manufacture
 score > M for every M, on one of the three per-road window forms? Every
-committed wall faces this horn: per-scale value caps kill fixed profiles, capped
-tails die, and the cascade tower is forced at sub-delta*_3 densities; what
-remains is realizability at unbounded scale.
+committed wall faces this horn: per-scale value caps kill fixed profiles,
+capped tails die, and the cascade tower is forced at sub-delta*_3 densities;
+what remains is realizability at unbounded scale.
 
 [[wall/wallb/d1/L293_manufacture_funnel/doors/uniform_score_window/_index|uniform_score_window/]]:
 Walled door: seek one window size, uniform across the three roads, on which the

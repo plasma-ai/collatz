@@ -11,15 +11,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-07-27T14:31:14Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/evidence
 
 [[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/_index|..]]
 
-[[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/evidence/main.py|main.py]]: The
-check entry point: runs both legs and fails if either does.
+[[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/evidence/main.py|main.py]]:
+The check entry point: runs both legs and fails if either does.
 
 ***
 

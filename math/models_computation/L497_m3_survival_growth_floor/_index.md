@@ -101,8 +101,7 @@ step matrices M_0 (g'(e) = g(e) + g(e-1)) and M_1
 (g'(e) = g(e+1) + g(e), mass at excess 0 shed) acting on the excess
 ladder from the base g_1 = [1]. b-blindness -- the identity of the
 b = +1 and b = -1 counts at every level -- is
-[[models_computation/L48_b_blindness_theorem/_index|L48]]; both
-certified
+[[models_computation/L48_b_blindness_theorem/_index|L48]]; both certified
 bounds hold verbatim for 3n-1 and 5n-1. No floats appear anywhere
 in this folder: every circle comparison P(d) vs P(e) reduces to the
 exact integer comparison of 2^{d-e} against m^{f(d)-f(e)}, with
@@ -181,4 +180,10 @@ refuted. No Lean declaration exists for this claim in this tree.
    better constants, diminishing returns.
 2. Frequency-weight the blocks with certified rational cell-length
    bounds via three-distance structure (route 2) -- the honest form of
-   the ergodic-frequency gain.
+   the ergodic-frequency gain; the door names the in-tree certified CF
+   ladder and zero-window data
+   ([[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441]])
+   this route would consume, and the deeper certified beta ladder --
+   [[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's 202-term
+   ladder of log2 3, whose exact convergent-error enclosures mirror
+   elementarily to the slope theta' = log_3 2]].

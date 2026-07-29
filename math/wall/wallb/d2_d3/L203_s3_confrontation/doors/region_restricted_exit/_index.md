@@ -21,7 +21,7 @@ updated: 2026-07-24T04:00:12Z
 Open — as a routing, not as a live door-3 approach: what exits here
 is no longer a vanishing schedule but region-restricted validity,
 owned by the region door (its rows cited bare: L204, L205, L249,
-L302, L303).
+L302, L303, with the refuted rows' successors L571/L572).
 
 **The approach.** Keep the certificate's requirement off (or
 non-strict) on a sublevel set {R <= r_0} and demand strict decrease

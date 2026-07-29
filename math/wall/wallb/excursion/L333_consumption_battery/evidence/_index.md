@@ -54,9 +54,9 @@ check names are transcribed verbatim from the computed objects
 (display slips historically came from paraphrase-time embellishment,
 never from the recorded facts), and byte-stability attestations
 should capture stdout only. Runtimes measured on the committed
-bytes: full ~0.12 s, --quick ~0.10 s (quick trims the P2 sweep to
+bytes: full ~2 s, --quick ~2 s (quick trims the P2 sweep to
 v_0 <= 501 and N1 to k <= 10; every verdict leg and every witness
-leg is kept). 25 checks, both modes exit 0.
+leg is kept). 26 checks, both modes exit 0.
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the wall
 steward adjudication of this claim (see the claim's standing and the verify

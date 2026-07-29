@@ -55,12 +55,12 @@ orbits, a level-W marginal-prefix sweep with a real-parameter band probe, the
 deep-shadow marginal witness, the box-graph data, cycle drift, and mutation
 falsifiability.
 
-[[spine_potential/L92_renormalized_value_identity/leads/_index|leads/]]: Leads of L92: one open observation -- the archimedean-primitive
-uniqueness candidate, a cheap kill-lemma extending the wall's
-pricing to the forward real channel: the renormalized value read
-at infinity is the forward coboundary primitive, exists exactly
-on the divergence window, and is claimed unique among bounded
-forward-determined affine-equivariant real coordinates there.
+[[spine_potential/L92_renormalized_value_identity/leads/_index|leads/]]:
+Leads of L92: one open observation -- the archimedean-primitive uniqueness
+candidate, a cheap kill-lemma extending the wall's pricing to the forward real
+channel: the renormalized value read at infinity is the forward coboundary
+primitive, exists exactly on the divergence window, and is claimed unique among
+bounded forward-determined affine-equivariant real coordinates there.
 
 ***
 

@@ -43,5 +43,3 @@ arithmetic is exact integer arithmetic; the checks re-verify each
 finite leg of the claim independently of the proof text: sections 1-4
 the package compliance of S_W, section 5 the engine roots and floors,
 section 6 the parity-preserving variant, section 7 the m = 3 variant.
-
-***

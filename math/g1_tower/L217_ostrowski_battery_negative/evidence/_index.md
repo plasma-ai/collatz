@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:28:19Z
-updated: 2026-07-23T21:06:07Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g1_tower/L217_ostrowski_battery_negative/evidence

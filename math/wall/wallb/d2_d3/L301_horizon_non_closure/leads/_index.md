@@ -14,17 +14,18 @@ updated: 2026-07-27T14:40:55Z
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|..]]
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/_index|jumpx1_read_vector_classes/]]: Lead for L301's successor repair: the exact closed form of the
-JUMP_X1 read vector at every t, its maximal constancy classes
-C(eps, v) partitioning Z, why the t == 3 (mod 4) qualifier is
-necessary, and two latent scope defects in L301's tracked evidence
-gate. Runnable probe under evidence/.
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/_index|jumpx1_read_vector_classes/]]:
+Lead for L301's successor repair: the exact closed form of the JUMP_X1 read
+vector at every t, its maximal constancy classes C(eps, v) partitioning Z, why
+the t == 3 (mod 4) qualifier is necessary, and two latent scope defects in
+L301's tracked evidence gate. Runnable probe under evidence/.
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/parameter_domain_boundaries/_index|parameter_domain_boundaries/]]: Two finite-parameter boundary corrections from the successor
-groundwork: the JUMP_X1 constancy classes C(eps, v) omit exactly
-0 and 1, so they partition Z \ {0,1} (still covering the whole
-admissible domain t >= 2), and the JUMP_X endpoint-4 formula
-requires odd t >= 3 (at t = 1 the x-1 endpoint read vanishes).
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/parameter_domain_boundaries/_index|parameter_domain_boundaries/]]:
+Two finite-parameter boundary corrections from the successor groundwork: the
+JUMP_X1 constancy classes C(eps, v) omit exactly 0 and 1, so they partition Z \
+{0,1} (still covering the whole admissible domain t >= 2), and the JUMP_X
+endpoint-4 formula requires odd t >= 3 (at t = 1 the x-1 endpoint read
+vanishes).
 
 ***
 

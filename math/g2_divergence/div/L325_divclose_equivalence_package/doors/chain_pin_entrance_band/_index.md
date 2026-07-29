@@ -24,9 +24,9 @@ updated: 2026-07-24T11:58:00Z
 the block-run entry-count cap, through the corridor channel. This door records
 that the source program already RAN one full pass at the sibling's contraction
 question and at the corridor entrance band, so that nobody re-derives it blind
-or trusts it beyond its grade. Everything below is the source program's rows of
-record (its registry ids L357 and L358) at author-grade (its Tier 0): recorded
-here, warranted nowhere in this tree.
+or relies on it beyond its grade. Everything below is the source program's
+rows of record (its registry ids L357 and L358) at author-grade (its Tier 0):
+recorded here, warranted nowhere in this tree.
 
 **What the pass established (recorded standing).** (1) CHAIN-PIN
 WELD: one-line lemmas D1-D5 (last return; unique realizer via the

@@ -27,14 +27,14 @@ no append-only files anywhere outside `helm/`.
 
 A claim is a single, precisely stated mathematical proposition. Every claim gets
 a folder under its area — at any depth: areas may organize their claims into
-thematic subtrees (`g2_divergence/backward_tree/L96_.../`), and deeper nesting
-for navigation is encouraged wherever a family of claims reads as a unit. A
-**claim directory** is exactly a directory named `L<id>_<slug>` whose
-`_index.md` carries the matching `id:` — the ledger generator enforces the
-bijection both ways and fails on mismatches or duplicates. An **organizing
-directory** is anything else: plain name, no `id:`, just a desc. Claims never
-nest inside claims. Reorganizing a subtree moves path-based links with it — fix
-them in the same commit; lint and the reference linter catch strays.
+thematic subtrees (`g2_divergence/bx/L96_.../`), and deeper nesting for
+navigation is encouraged wherever a family of claims reads as a unit. A **claim
+directory** is exactly a directory named `L<id>_<slug>` whose `_index.md`
+carries the matching `id:` — the ledger generator enforces the bijection both
+ways and fails on mismatches or duplicates. An **organizing directory** is
+anything else: plain name, no `id:`, just a desc. Claims never nest inside
+claims. Reorganizing a subtree moves path-based links with it — fix them in the
+same commit; lint and the reference linter catch strays.
 
 ```
 math/<area>/L<id>_<slug>/
@@ -54,20 +54,20 @@ math/<area>/L<id>_<slug>/
                        # fundamental object)
 ```
 
-`_index.md` frontmatter carries: `id` (L-number, immutable, next unused
-integer), `statement` (exact prose, map convention named), `status` (open |
-proved | refuted), `tier` (0/1/2; absent while open), `lean` (decl name, when
-formalized), `depends_on` (claim ids). An optional `standing` key takes exactly
-one sanctioned value, `stale` — a refuted premise has invalidated the claim's
-verification: the ledger row carries the mark, and the row warrants nothing
-until re-verified. A stale card may carry a fragment-survival note — a body
-section recording, with committed re-runnable evidence, that the claim's reads
-of the refuted row are proven to consume only fragments that survived the
-refutation; the note preserves the analysis and prices down the eventual
-re-verification, but it never lifts the mark: only the verify channel,
-re-proving the dependent whole, does that. The body: significance, how to
-verify, current standing, and the roadmap — timeless prose. A dead end reads
-like a textbook: this cannot work, because xyz.
+`_index.md` frontmatter carries: `id` (L-number, immutable, minted from a
+captain-allocated block per `helm/orders.md`), `statement` (exact prose, map
+convention named), `status` (open | proved | refuted), `tier` (0/1/2; absent
+while open), `lean` (decl name, when formalized), `depends_on` (claim ids). An
+optional `standing` key takes exactly one sanctioned value, `stale` — a refuted
+premise has invalidated the claim's verification: the ledger row carries the
+mark, and the row warrants nothing until re-verified. A stale card may carry a
+fragment-survival note — a body section recording, with committed re-runnable
+evidence, that the claim's reads of the refuted row are proven to consume only
+fragments that survived the refutation; the note preserves the analysis and
+prices down the eventual re-verification, but it never lifts the mark: only the
+verify channel, re-proving the dependent whole, does that. The body:
+significance, how to verify, current standing, and the roadmap — timeless prose.
+A dead end reads like a textbook: this cannot work, because xyz.
 
 `depends_on` declares substantive consumption, neither more nor less: a row owes
 a declared edge exactly when its statement or proof consumes the cited row's
@@ -83,14 +83,20 @@ exposure to any declared edge.
 
 Every claim's body carries a `## Roadmap` section: the claim's work state at a
 glance. Checkbox items — `[x]` delivered, `[ ]` open — followed by a short
-**Next** list of moves worth trying, ranked by what each buys toward the claim's
-fall, never by ease of the flip. An idea climbs the approach ladder — lead,
-route, door (see Leads and routes below) — and its item links whichever rung
-holds it: the roadmap points at leads, routes, and doors, never duplicates them.
-Roadmaps are pruned in place like every timeless surface: no dates, no session
-references; a checked box is a current fact, not a log entry, and delivered
-items fold into the standing prose (or drop) whenever the section is rewritten.
-A closed claim with nothing open says so in one line.
+**Next** list of moves aimed at the claim's fall, ranked by what each buys
+toward it, never by ease of the flip. Wherever the corpus aims a node — a Next
+list, a pose, a mission cell, a charge — the verb names the fall, never the
+attempt: refute, not attempt to refute; the fan-out attacks, it does not
+explore. An idea climbs the approach ladder — lead, route, door (see Leads and
+routes below) — and its item links whichever rung holds it: the roadmap points
+at leads, routes, and doors, never duplicates them. Roadmaps are pruned in place
+like every timeless surface: no dates, no session references; a checked box is a
+current fact, not a log entry, and delivered items fold into the standing prose
+(or drop) whenever the section is rewritten. One debt item is sanctioned
+verbatim: a wind-down filing's owed-audit item — the `[EXITED AFTER` marker of
+[[nodes/steps|steps]] — stands until the parent audit clears or reverts the
+filing, never pruned as a session reference. A closed claim with nothing open
+says so in one line.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
@@ -136,6 +142,58 @@ may equally name missing mathematics, designed: what must exist, what it would
 deliver against the claim, and the first construction step — what should exist
 is corpus material, never a wish.
 
+A route may run all the way to a kill: an **end-to-end map** is an ordinary
+route whose posed target is the claim itself, written as an ordered chain from
+the corpus as it stands to the fall, every link exactly one of two kinds — a
+**held link** (a labeled edge to a live ledger row carrying no standing mark —
+or a bundle of rows consumed together — tier read live and never strengthened,
+scope-qualified) or a **gap link** (missing mathematics in the designed-lead
+form above, pointing at the rung or open claim that owns its prosecution — an
+out-of-tree executor is noted on the owning rung; a gap with no owner files as a
+lead in the same commit). The composed warrant prices the contiguous held prefix
+only: the minimum tier over its held links, every scope qualification carried —
+a chain with any open gap warrants nothing about the target, and the map entry
+itself stays tier-0. The ordered gap docket is the map's posed sub-problem set,
+its first open gap the posed sub-problem of record; the first cheap probe
+falsifies the weakest joint — typically that two adjacent held rows' fence
+conditions actually compose — and every path states its sign-site. The notation
+is a numbered list, one link per entry in chain order, each entry a paragraph
+that argues its link — a few sentences where the link is plain, quite a bit
+longer where the argument needs it: a held entry names its rows as labeled
+edges, reads the tier live, carries its scope qualification, and says what the
+link buys toward the fall; a gap entry names its owner and states the missing
+mathematics in the designed-lead form — what must exist, what it delivers
+against the target, the first construction step. A bare arrow-chain is a sketch
+on the way to a map, never the filed form. The shape, variable parts in angle
+brackets, with elisions where a real map carries more:
+
+```
+1. HELD -- <rows>, <what the link is> (tier <read live>, <scope
+   qualification as the rows state it>). <Why these rows hold this
+   link: what they prove in their own terms, how their fences meet
+   the chain's frame, and what the link buys toward the fall -- as
+   long a paragraph as the argument needs. ...>
+2. HELD -- <the next rows> (tier <n>, conditional on <the stated
+   hypotheses>). <...>
+3. GAP -- <what must exist> (owner: <the rung or open claim that
+   owns its prosecution>). <The designed-lead form argued in place:
+   what must exist, what it delivers against the target, the first
+   construction step, and why the gap is priced where it is. ...>
+   ...
+n. GAP -- <the widest gap, stated honestly> (owner: <...>). <...>
+```
+
+Lead language throughout — a map asserts navigation, never standing — and a
+claim expecting a long campaign keeps several genuinely distinct end-to-end maps
+live at once — a newly opened portfolio grows to that state as its front's
+iterations land — unless the remaining path is obvious and short: when a landed
+row closes a gap the link flips to held in the same filing pass, and when a held
+row is refuted or marked stale the link flips back to gap at the next
+reconciliation. A sparse map shelf reads as a young portfolio owing growth,
+never as evidence the corpus works without maps: a kill shell with few or no
+maps is unfilled ground and an invitation to author them, and every seat that
+sights a path files it.
+
 Both rungs carry `status:` in `_index.md` frontmatter — exactly `open` or
 `dead`, every nuance in body prose — and a dead entry states its obstruction
 precisely enough that nobody re-walks the path, plus the condition that would
@@ -160,9 +218,7 @@ unranked record — speculation accumulates there, never on the claim's
 or refuted — the ladder closes with it: entries the closing fact moots are
 marked dead citing it or pruned, and material of independent value graduates to
 its own claim. The scout loop's grading pass is the canonical filing machinery
-([[nodes/scout/scout__05_review|scout__05_review]]); door creation belongs to
-the funding decision — the pricer files the door, in the same motion, before the
-work starts.
+([[nodes/scout/scout__05_review|scout__05_review]]).
 
 ## Doors
 
@@ -236,15 +292,21 @@ independent, fresh-context adversarial verification charged to refute it; **0**
 — recorded by its author. Never assert a tier the current tree cannot warrant.
 Never promote your own work.
 
-The trigger for verification is objective, never self-assessed: a claim must
-earn its tier before it goes load-bearing — before another claim's proof chain
-cites it, another line of work consumes it, or it is sent to the kernel; "the
-node feels done" is not the event. Until then an author-recorded claim is usable
-but provisional, and provisional standing propagates: anything built on a tier-0
-claim inherits it until the foundation is verified — a late-caught error's blast
-radius is thereby bounded to the subtree that knowingly built on the provisional
-claim. Early verification to de-risk a big bet is permitted at discretion; the
-trigger is the floor. The machinery of the pass lives in [[nodes/verify]].
+The trigger for verification is objective, never self-assessed: going
+load-bearing — another claim's proof chain citing it, another line of work
+consuming it, a kernel send ahead — is the event that commissions the pass,
+priced into the consuming plan; "the node feels done" is not the event, and the
+commission never halts the authoring chain's building. Three waits are hard: the
+kernel send, the tier assertion itself, and consumption from outside the
+authoring subtree — the author's own line, its descendants and the ancestors
+that grade and adopt its work; a sibling's tier-0 claim informs, never supports.
+Until the pass lands an author-recorded claim is usable within the authoring
+subtree but provisional, and provisional standing propagates: anything built
+there on a tier-0 claim inherits it until the foundation is verified — a
+late-caught error's blast radius is thereby bounded to the subtree that built on
+the provisional claim. Early verification to de-risk a big bet is permitted at
+discretion; the trigger is the floor. The machinery of the pass lives in
+[[nodes/verify]].
 
 ## Generated views
 

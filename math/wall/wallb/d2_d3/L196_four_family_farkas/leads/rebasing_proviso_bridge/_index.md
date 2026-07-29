@@ -1,0 +1,72 @@
+---
+name: wall/wallb/d2_d3/L196_four_family_farkas/leads/rebasing_proviso_bridge
+desc: |-
+  Lead: one unproved lemma is the same missing object on three
+  cards. The sole open door here needs the re-basing lemma — j >= 2
+  restores a constant D_{x+2} read and any finite U spoils only
+  finitely many j — whose fixed-K cure L167's statement already
+  carries (per-form family augmentation restores the kill), and
+  whose absence L202's fence F4 and L203 price as an inherited
+  hypothesis: the schedule-kill estate is certificate-grounded only
+  at U_PRIMARY. One proof discharges all three.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# wall/wallb/d2_d3/L196_four_family_farkas/leads/rebasing_proviso_bridge
+
+[[wall/wallb/d2_d3/L196_four_family_farkas/leads/_index|..]]
+
+***
+
+**Where it points.** One unproved lemma is the same missing object on three
+cards. This claim's only open face,
+[[wall/wallb/d2_d3/L196_four_family_farkas/doors/unrestricted_u_rebasing/_index|the
+unrestricted-U re-basing door]], needs exactly the re-basing lemma — j >= 2
+restores a constant D_{x+2} read and any finite U spoils only finitely many j
+(machine-probed, unproved) — after the committed D_{x+2}
+counter-instantiation, which this claim's own scope prose identifies as
+byte-for-byte the family-tuned-observable failure mode of the erratum genre
+recorded on L167 (F-D1-BN1). The statement of
+[[g0_cycles/L167_marf_no_decrease_certificate/_index|L167, which already
+carries the fixed-K form of the cure]] reads: window-length-tuned forms
+u = c(x + 2^K) need a per-form family augmentation, which restores the kill.
+And the cost of the lemma's absence is booked twice downstream:
+[[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4 prices
+the inheritance]] — "general finite U inherits the genericity proviso of
+L167's Blocks note VERBATIM, priced as a hypothesis" — and
+[[wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 takes general finite U
+under the same proviso, inherited exactly as on L202]]. The entire d2_d3
+schedule-kill estate is therefore certificate-grounded only at U_PRIMARY: in
+L202's own words, "only the U_PRIMARY class is certificate-grounded."
+
+**What it rests on.** Every endpoint is committed surface. The
+counter-instantiation and the j >= 2 re-basing probe are green in
+[[wall/wallb/d2_d3/L196_four_family_farkas/evidence/_index|this claim's
+evidence, whose scope fence asserts D_{x+2} growth at j = 1 and constancy at
+j = 2]]; the exclusion of scale-tuned forms at fixed K is mechanized in
+[[g0_cycles/L167_marf_no_decrease_certificate/evidence/_index|L167's
+evidence, which carries the scale-tuned-form exclusion among its checks]].
+Nothing here is a new mechanism — only the observation that the door on this
+card, the Blocks-note cure on L167, and the F4 proviso on L202/L203 are one
+statement wearing three names, and that its two halves already sit in two
+green harnesses waiting for the bridge.
+
+**What would upgrade it.** Prove the re-basing/per-form-augmentation lemma
+once, stated uniformly in the window schedule — fixed K and
+s1: k(x) = floor(c log2 x) together: for any finite U >= {x, x+1}, all but
+finitely many j-re-based jump families have pinned reads, and the finitely
+many spoiled j never intersect the directions the Farkas closure needs.
+Landed, the proof discharges this claim's sole door (the unrestricted-U
+kill) and in the same stroke converts the genericity proviso — L202's fence
+F4, inherited by L203 — from hypothesis to theorem across the schedule-kill
+estate, leaving it certificate-grounded at every finite U rather than at
+U_PRIMARY alone.
+
+**What it does not say.** Nothing here moves standing. The door stays open,
+the proviso stays priced as a hypothesis on L202 and L203 exactly as
+written, and this lead asserts navigation only: where one proof would land
+and what it would buy.

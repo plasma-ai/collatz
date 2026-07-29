@@ -39,9 +39,10 @@ climb 2^j x_j = 3^j x_0 + cp_j exactly.
 
 ## c = 1/2: deep traversal, the binding face, FAIL
 
-k(x_0) = floor(t/2) rounds so that each K in [4, 24] is traversed
-exactly twice, at t = 2K + 1 and 2K + 2. The window K sits well
-inside the climb: the endpoint x_K = 3^K 2^(t-K) - 1 has depth
+k(x_0) = floor((1/2) log2 x_0) = floor((t - 1)/2): each K in
+[4, 24] is traversed exactly twice, at t = 2K + 1 and 2K + 2. The
+window K sits well inside the climb: the endpoint
+x_K = 3^K 2^(t-K) - 1 has depth
 t - K >= K + 1 >= m + 1, so every U_PRIMARY read is pinned by the
 class and the exact response is the fixed-K CLIMB base vector:
 word 1^K, o = K, D_{x+1} = -K (the read nu2(x+1) falls from t to

@@ -175,8 +175,8 @@ on a 40x40 box, pressed the exactness and normalization clauses with planted-SAT
 and corrupted-dual controls in both directions, and ran an original 18-cell
 off-grid parameter extension (moduli coprime to the seeded set, both systems) —
 all UNSAT with verified duals. That campaign's j%16 duals and engine are
-preserved verbatim under `evidence/verify/` and re-checked on every suite run
-(see the
+preserved verbatim under `evidence/verify/` as a frozen verify leg, re-run at
+the ceremonies that touch this claim (see the
 [[models_computation/L137_macro_step_cone/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
 door for what remains open there). The registry dependency record for this claim
 named L17 and L18 only; the statement of record here additionally carries L138
@@ -201,8 +201,8 @@ door. No Lean declaration exists for this claim in this tree.
   (independent fresh-context campaign, own encoder and exact
   simplex, all 32 cells UNSAT plus an 18-cell off-grid extension).
 - [x] Evidence green in both modes; the verifying j%16 duals and the
-  campaign engine preserved under `evidence/verify/` and
-  re-checked on every run.
+  campaign engine preserved under `evidence/verify/` as a frozen
+  verify leg (re-run at the ceremonies that touch this claim).
 - [x] Grid-count incident preserved and procedurally walled at
   [[models_computation/L137_macro_step_cone/doors/grid_count_honesty/_index|grid_count_honesty]]
   (the inventory check enforces the count).

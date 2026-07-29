@@ -16,12 +16,12 @@ updated: 2026-07-24T03:05:04Z
 
 [[wall/wallb/d4_d5/L205_terras_instrument/_index|..]]
 
-[[wall/wallb/d4_d5/L205_terras_instrument/doors/infinite_never_descend/_index|infinite_never_descend/]]: Open door: the infinite-time never-descend set at q in {5, 9} --
-does {n : no T_5-iterate is ever below n} have positive lower
-density? The uniform finite-k cap D_k < 87/100 does not decide it:
-increasing unions of density-<= c sets need not keep upper density
-<= c below density 1. The finite-k form carries the full kill
-force either way.
+[[wall/wallb/d4_d5/L205_terras_instrument/doors/infinite_never_descend/_index|infinite_never_descend/]]:
+Open door: the infinite-time never-descend set at q in {5, 9} -- does {n : no
+T_5-iterate is ever below n} have positive lower density? The uniform finite-k
+cap D_k < 87/100 does not decide it: increasing unions of density-<= c sets
+need not keep upper density <= c below density 1. The finite-k form carries the
+full kill force either way.
 
 ***
 

@@ -87,7 +87,12 @@ geometric-carry-budget fragments W^(C) are themselves non-regular at every C]]
 and [[models_computation/L115_bounded_excess_fragments/_index|L115, which builds
 the bounded-excess truncations]] — see the
 [[models_computation/L69_terras_coding_nonregular/doors/bounded_carry_route/_index|bounded_carry_route]]
-door).
+door). A prospective consumer sits in the wall program:
+[[wall/wallk/L158_two_adic_datum_entailed/_index|L158's F7
+congruence-counting row is bridge-pending on exactly the fact this
+page's Lemma C2 carries — ord_{2^j}(3) = 2^{j-2} for j >= 3, so
+3^N mod 2^k is purely periodic in N — and stays self-hedged until
+that cite is folded into its expressibility table]].
 
 **Conventions.** The s-tape is read LSB-first, matching the reading
 direction pinned on

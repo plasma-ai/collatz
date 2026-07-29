@@ -50,6 +50,21 @@ program defined on the page of
 page's wedge pricing (iv) --
 supply the concrete families worth classifying first.
 
+**The instrument.** The operational side of the per-check question
+is built one area over:
+[[wall/wallb/excursion/L333_consumption_battery/_index|the wall's
+consumption battery makes sign-consumption machine-decidable per
+instance -- a read CONSUMES the sign datum iff its conclusion moves
+under the sign swap, adjudicated by a flip harness and an invariance
+harness with planted cross-fed controls -- and its cleaning-shift
+table shows no single affine shift normalizes the sign datum away]].
+A family classified here names which checks to feed it, and a
+candidate's claimed mu-breaking check earns theory investment only
+after surviving those harnesses at their finite windows. An
+instrument edge, not a localization: the battery tests reads one at
+a time and proves nothing about where a family's break must live --
+the lemma-grade upgrade stays this door's work.
+
 **Caution for openers.** Citing the claim page for "the break must
 be the value floor" is a misquote (Remark 2 is binding on
 citations): the theorem gives necessity of SOME mu-moved check.

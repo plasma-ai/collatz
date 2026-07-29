@@ -61,7 +61,7 @@ tier: 1
 depends_on:
   - L335
 created: 2026-07-24T01:10:00Z
-updated: 2026-07-24T01:18:58Z
+updated: 2026-07-28T10:21:11Z
 ---
 
 # g2_divergence/div/L348_run_count_law_kernel
@@ -94,6 +94,10 @@ P = 4..2000 (non-dyadic included), the dyadic threshold table with L3 = L**
 exact, the supersession grid, and the b134 witness re-verified exactly. Exit
 0 = green.
 
+[[g2_divergence/div/L348_run_count_law_kernel/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the run-count
+law kernel. One directory per idea; tier-0 by construction.
+
 ***
 
 The claim is the run-count law of
@@ -116,6 +120,18 @@ same inequality as the unique-rep threshold L**(j) of
 (3^{L-1} >= 2^{j+1}, with equality vacuous): the scale at which
 same-word repetition dies is exactly the scale at which the whole
 stratum turns linear.
+
+**Prospective consumer (bounded-depth occupancy).** Lemma T's
+choice-free pinning with its per-word cover floor(2P/3^m) + 1 and
+the letter dichotomy at the cut are the two assembly halves of the
+in-tree reconstruction that
+[[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]]
+ranks first on its roadmap: summing the per-word covers over the
+no-run-1^{B+1} word language -- counted by exactly the (B+1)-bonacci
+F_B that L542 quotes at registry standing -- would reproduce its
+bounded-depth occupancy cap on every window [P, 2P) rather than only
+dyadic blocks. The hook is prospective; L542 upgrades nothing until
+that assembly is written and audited.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L348 as the kernel form of its floor lane's run-count law: the

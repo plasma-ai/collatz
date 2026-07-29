@@ -19,10 +19,10 @@ updated: 2026-07-23T22:59:46Z
 
 [[wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171_connection_cocycle_nonconstant/]]:
 L171 (connection cocycle non-constant): on Chamberland's extension f_C of the
-shortcut map T, on the heteroclinic interval [-1, 0] (multipliers exactly 1/2 at
-0, 3/2 at -1), the connection cocycle E = s0 - s1 of the two Koenigs clocks is
-NOT constant: certified osc(E) >= 0.00398479854300 > 3.984e-3 (time units), with
-the strict dip chain E(X_LO) < E(-1/2) < E(X_HI) putting both signs on the
+shortcut map T, on the heteroclinic interval [-1, 0] (multipliers exactly 1/2
+at 0, 3/2 at -1), the connection cocycle E = s0 - s1 of the two Koenigs clocks
+is NOT constant: certified osc(E) >= 0.00398479854300 > 3.984e-3 (time units),
+with the strict dip chain E(X_LO) < E(-1/2) < E(X_HI) putting both signs on the
 anchored modulus. Proved; map: shortcut T via f_C.
 
 [[wall/smooth_flow/L177_flow_embedding_criterion/_index|L177_flow_embedding_criterion/]]:
@@ -31,8 +31,8 @@ connection data (endpoints fixed, multipliers exactly 1/2 at 0 and 3/2 at -1,
 f' > 0, f > id inside), the connection cocycle E = s0 - s1 is constant iff f
 embeds in a real-analytic multiplier-faithful flow iff f embeds in a merely
 endpoint-differentiable interpolating semiflow. Corollary with L171's certified
-floor: Chamberland's f_C admits NO interpolating semiflow. Proved; map: shortcut
-T via f_C.
+floor: Chamberland's f_C admits NO interpolating semiflow. Proved; map:
+shortcut T via f_C.
 
 [[wall/smooth_flow/L178_stage2_annihilation_test/_index|L178_stage2_annihilation_test/]]:
 L178 (stage-2 annihilation test): the explicit quadratic slope-faithful

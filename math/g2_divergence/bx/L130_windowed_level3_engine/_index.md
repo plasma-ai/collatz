@@ -162,7 +162,7 @@ is the registry-pinned form, unchanged (floor AND ceiling are the
 claim; the consequences named in the statement are proved in
 _proof.md's corollaries; the ladder values are explicitly excluded).
 The search that produced the pinned certificates used floating point;
-nothing here trusts it -- every load-bearing inequality is re-verified
+nothing here relies on it -- every load-bearing inequality is re-verified
 exactly from the pinned integers. Dependency note: depends_on lists
 [[g2_divergence/bx/L96_backward_package_bx/_index|L96]] (the BX
 package the engine's hypotheses instantiate) and

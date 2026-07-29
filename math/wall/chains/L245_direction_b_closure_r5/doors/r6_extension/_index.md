@@ -51,5 +51,4 @@ stays cheap; the open part is the infinite union). That frontier —
 with the observed trailing-one ladder on inherited census minima as
 its first data — is recorded on
 [[wall/chains/L224_c2b_theorem_r6/doors/r7_frontier/_index|L224's doors]],
-where the r = 6 objects
-that feed it live.
+where the r = 6 objects that feed it live.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:45:00Z
-updated: 2026-07-23T17:45:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L232_corner_harmonic_mean_pin/evidence

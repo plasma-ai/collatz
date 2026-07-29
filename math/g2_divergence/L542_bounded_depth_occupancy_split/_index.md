@@ -96,6 +96,19 @@ through a sign-blind occupancy estimate.  At \(B=1\), write \(x=4k+1\).  Then
 and the next odd point is at most \(3k+1<4k+1=x\) for \(k\ge1\).
 This is the explicit \(+1\)-bearing pinch that kills uniform depth one.
 
+**In-tree assembly route.** The universal occupancy proof this claim still
+owes (the roadmap's first move) has both assembly halves already filed at
+tier 1: [[g2_divergence/div/L348_run_count_law_kernel/_index|L348]] supplies
+Lemma T's choice-free pinning — two odd points sharing a length-\(m\) letter
+word of letter sum \(E\) are congruent mod \(2^E\) — with the per-word
+arithmetic-progression cover \(\lfloor 2P/3^m\rfloor+1\), and the letter
+dichotomy at the cut, window-uniform on every \([P,2P)\).  Summing those
+per-word covers over the no-run-\(1^{B+1}\) word language — whose count is
+exactly the \(F_B\) quoted here — would reproduce the occupancy cap in-tree
+on every window rather than only dyadic blocks, converting this registry
+quote into an owned theorem.  Nothing upgrades until that reconstruction is
+written and survives audit.
+
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter places this
 occupancy theorem on L566's SAT branch, opposite the still-open DRS pricing
 gap]].
@@ -139,6 +152,8 @@ stratum, and its mass is not priced here.
 **Next:**
 
 1. Reconstruct the residue-pinning proof of the universal occupancy cap and
-   audit the distinct-values and block-boundary quantifiers.
+   audit the distinct-values and block-boundary quantifiers, assembling from
+   [[g2_divergence/div/L348_run_count_law_kernel/_index|L348's tier-1,
+   window-uniform Lemma T pinning, per-word cover, and cut dichotomy]].
 2. Use the resulting exact thin-side theorem only as one arm of L566's split;
    attack the DRS arm separately rather than treating it as already priced.

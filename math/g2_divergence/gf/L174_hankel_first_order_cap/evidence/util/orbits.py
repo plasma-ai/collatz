@@ -6,7 +6,6 @@ T-norm (shortened):   T(x) = (a*x + k)/2 for odd x, x/2 for even x.
 All certificate-grade arithmetic is exact (int / fractions.Fraction);
 floats appear only in display strings and labeled proxies.
 
-Node: main.collatz.gf1 (approach family F8 genfun_divergence).
 Rerun: python3 orbits.py  (self-test), or import as a module.
 """
 

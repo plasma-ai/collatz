@@ -59,7 +59,9 @@ any single matrix's Perron root.
   input has a name: effective Diophantine control on the slope --
   [[g1_tower/L328_rhin87_effective_measure/_index|L328]]
   (held in g1_tower) bounds every CF-denominator step of
-  log_2 3 effectively, which is the shape of ingredient an
+  log_2 3 effectively -- control that transfers elementarily to
+  the slope log_m 2 at m = 3, the reciprocal of log2 3, whose CF
+  prepends a zero to log2 3's -- which is the shape of ingredient an
   effective periodic-vs-aperiodic comparison would consume. Caveat
   from the reopening record on
   [[models_computation/L492_survival_spectral_gap/_index|L492]]:

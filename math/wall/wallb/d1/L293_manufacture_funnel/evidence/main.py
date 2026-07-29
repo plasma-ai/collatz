@@ -55,8 +55,8 @@ slack 0 / min (iv) slack 12 / 1,031 dip segments, deepest
 mu_int = 3,696 stored in SigV = 1,035 / DEEPTOP (r, n, C) =
 (108, 248, 40), SigV = 2,251, 117,467 excess instances).
 
-Runtime: --quick ~1 s (DEEPTOP truncated to 120 letters, count
-guards as floors); full (default) ~3 s (committed counts exact).
+Runtime: --quick ~1 s (DEEPTOP truncated to 133 letters, count
+guards as floors); full (default) ~2 s (committed counts exact).
 """
 
 import sys

@@ -64,7 +64,7 @@ depends_on:
   - L433
   - L32
 created: 2026-07-23T22:45:00Z
-updated: 2026-07-23T22:50:45Z
+updated: 2026-07-28T12:54:52Z
 ---
 
 # g2_divergence/b2/L434_tao_consumption_map
@@ -89,6 +89,14 @@ truncation tail accounted) certifying the non-decay correction, unit support and
 the permanent mod-3 skew at law level, beta-symmetry of the TV distance, the T1
 Hoeffding and R-dichotomy arithmetic, and the anchored gap law by exhaustive
 enumeration.
+
+[[g2_divergence/b2/L434_tao_consumption_map/leads/_index|leads/]]:
+The claim's lead folder: headline decay pin (the [IMPORT-CS]
+pin exists at headline grade in Tao 2022's Proposition 1.17, a
+grade that dissolves the beta != 1 digit-complexity rider) and
+wegner offset transfer (Wegner's 3x+k relation as a printed
+constant-offset discharge of the same rider, with the [GAP-J2b]
+no-print boundary). One directory per idea.
 
 ***
 

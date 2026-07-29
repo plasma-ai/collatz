@@ -17,11 +17,11 @@ updated: 2026-07-23T23:27:45Z
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/doors/v3_pre_repay_recurrence/_index|v3_pre_repay_recurrence/]]:
 Open door: the pre-repay recurrence question -- the sharpened residual of the
-anchored lane. UC-4 confines all net anchor-ladder funding to the pre-repay legs
-(p, k*), so what remains is exactly: can a deep-cofinal orbit recur pre-repay
-arrival mass matching DL-1's escalation demand forever? Every constant is pinned
-on the proved rows; the realized 61-member cascade family is the test bench; any
-closing lemma must be quantitative, not structural.
+anchored lane. UC-4 confines all net anchor-ladder funding to the pre-repay
+legs (p, k*), so what remains is exactly: can a deep-cofinal orbit recur
+pre-repay arrival mass matching DL-1's escalation demand forever? Every
+constant is pinned on the proved rows; the realized 61-member cascade family is
+the test bench; any closing lemma must be quantitative, not structural.
 
 ***
 

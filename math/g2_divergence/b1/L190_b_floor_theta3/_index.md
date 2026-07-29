@@ -55,7 +55,8 @@ the two-line counting consumption of the k = 3 ladder rung (L148) at the even
 root 3m + 1 -- L104's Step 4' re-run one rung up, with the load-bearing
 interface check that the consumed floor's quantifiers cover even roots.
 
-[[g2_divergence/b1/L190_b_floor_theta3/evidence/_index|evidence/]]: Machine evidence for L190: the exact c_3 pin with certified
+[[g2_divergence/b1/L190_b_floor_theta3/evidence/_index|evidence/]]:
+Machine evidence for L190: the exact c_3 pin with certified
 decimal enclosure, the provenance identity (c_3 c_max)^256 2^3576
 <= 3^149 tying c_3 to L148's Step F certificate, exponent
 ordering, the two crossover brackets involving 149/256, the

@@ -35,6 +35,5 @@ Run `python main.py` (full) or `python main.py --quick`; exit 0
 with 12 checks (full) / 8 checks (quick) is green. Quick ~1 s;
 full ~2 min, dominated by the two exhaustive brutes (all
 C(26, 17) = 3,124,550 interior words at (17, 27), all
-C(29, 19) = 10,015,005 at (19, 30)) whose committed transcript in
-`output/` is a courtesy snapshot of one run -- the brutes are
-cheap enough to re-run and carry no evidentiary weight as bytes.
+C(29, 19) = 10,015,005 at (19, 30)) -- the brutes are cheap
+enough to re-run and carry no evidentiary weight as bytes.

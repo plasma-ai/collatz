@@ -66,8 +66,7 @@ length <= 9; ``--full`` at total length <= 12 (81,924 ordered pairs and
 cycle-word calibrations, and the full structural check battery.  Standard
 library only, deterministic, exact integers/fractions; runtime is under ten
 seconds in either mode.  Writes ``output/results.json`` (the committed copy
-is the quick run's, which is what the lane gate regenerates) and exits
-nonzero on any mismatch.
+is the quick run's) and exits nonzero on any mismatch.
 """
 
 from __future__ import annotations

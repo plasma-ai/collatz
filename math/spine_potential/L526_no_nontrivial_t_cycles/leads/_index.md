@@ -1,18 +1,18 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads
 desc: |
-  Leads of L526: the ambient class-transposition sandwich (the
-  amenable affine shadow vs paradoxical CT_{2,3}(Z), parity the
-  separating piece structure); the signed Schreier geometry (open)
-  -- Kohl's three-involution group, exact orbit/component
-  correspondence and signed calibration -- and the dead
-  geometric-group-theory instrument ledger: BNS/Sigma criticality,
-  word-language growth, and non-contracting self-similar
-  machinery, each with obstruction and reopening condition.
+  Leads of L526: the ambient class-transposition sandwich; the
+  Banach-Tarski gating protocol; the Tarski side of G_T; the germ
+  groupoid isotropy lead; the odometer full-group boundary; the
+  one-object reduction; the Schreier spectral measure; the signed
+  Schreier geometry; the dead geometric-group-theory instrument
+  ledger; the Bieri-Groves sigma closure, the literature pricing
+  of that ledger's leg (a); and the tight groupoid localization,
+  the literature pricing of that ledger's Ore leg (d).
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-27T16:38:33Z
+updated: 2026-07-28T12:58:23Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -20,40 +20,148 @@ updated: 2026-07-27T16:38:33Z
 [[spine_potential/L526_no_nontrivial_t_cycles/_index|..]]
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
-Open lead: closing the parity-branching piece structure into a group
-lands in Kohl's class-transposition group CT_{2,3}(Z) -- finitely
-generated, containing free subgroups, inside a simple group, with
-CT_2(Z) = Thompson's V, the clopen-paradoxical world -- while the affine
-shadow Z[1/6] semidirect Z^2 is amenable and Tarski-safe. The two poles
-sandwich the problem, parity is the piece structure separating them, and
-each pole enforces a design law on instruments.
+Open lead: closing the parity-branching piece structure into a group lands in
+Kohl's class-transposition group CT_{2,3}(Z) -- finitely generated, containing
+free subgroups, inside a simple group, with CT_2(Z) = Thompson's V, the
+clopen-paradoxical world -- while the affine shadow Z[1/6] semidirect Z^2 is
+amenable and Tarski-safe. The two poles sandwich the problem, parity is the
+piece structure separating them, and each pole enforces a design law on
+instruments.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]: Dead lead: four geometric-group-theory kills with reopening conditions:
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol/]]:
+Open lead: six recorded links order the Banach-Tarski entries into one gated
+protocol -- L269's certified atom counts as D1's acceptance test, L153(d) as
+D3's tier-2 anchored target, the Schreier spectral measure as the first
+fence-evading construction, the Tarski side as advance admissibility pricing,
+the sandwich/quasimorphism split as one design law, L333's battery as the
+vetting gate -- sharing one calibration set: the three negative cycle
+components.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/bieri_groves_sigma_closure/_index|bieri_groves_sigma_closure/]]:
+Open literature lead: Bieri-Strebel/Bieri-Groves valuation theory prices the
+graves ledger's leg (a) at citation grade -- Sigma^c of Z[1/6] over Z^2 (acting
+by x2, x3) is exactly the two finite-place directions, and the archimedean line
+(the drift character of L48's mean-blindness brick) lies inside Sigma because
+integer coefficients absorb expansion. The reopening condition is priced as
+impossibility inside the valuation framework. Tier-0 context.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]:
+Open lead: L153(d), kernel-held, proves a non-root closed +1 backward-chain
+relation EQUIVALENT to a nontrivial 3n+1 cycle, stated in the domain-retaining
+germ calculus the GGT grave's Ore leg demands back. In groupoid language the
+cycle kill is essential principality -- trivial isotropy off the root orbit --
+of the +1 germ groupoid, so D3's implies-the-kill clause becomes a
+groupoid-local target, with the three -1 relations (Kohl's negative components;
+L269's twin atoms) as pinned calibration.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]:
+Dead lead: four geometric-group-theory kills with reopening conditions:
 BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
 the faithful but non-contracting BS(1,3) automaton action; and failure of the
 forward affine germ monoid's right-Ore condition. The first and third remain
 author-recorded pending their named probes; the Ore obstruction is elementary.
 Tier-0 ladder material.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/gt_tarski_side/_index|gt_tarski_side/]]:
+Open literature lead: the sandwich pins the poles -- amenable affine shadow,
+F_2 inside CT_{2,3}(Z) -- but not where G_T = <a, b, c> itself sits on the
+Tarski line, and the design law's bite on the D3 Schreier demand turns on
+exactly that. Piecewise translations of a Cantor set are the habitat of
+Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
+three-involution group itself" is a well-posed first probe with named machinery
+on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]:
+Open literature lead: Juschenko-Monod (Theorem A) makes topological full groups
+of minimal Cantor systems amenable. The +1 map on Z_2 x Z_3 is a minimal
+odometer, and every multiplier-1 rcwa bijection with {2,3}-smooth moduli acts
+as piecewise powers of it, so the piecewise-translation stratum of the
+class-transposition world is certified amenable -- far above the affine shadow.
+Paradox enters CT_{2,3}(Z) only with nontrivial multipliers: sign-seeing
+instruments must consume expansion data.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction/_index|one_object_reduction/]]:
+Open lead: the one-object reduction of the Banach-Tarski program. Its
+instrument obligations type as four carrier demands -- operator, S-arithmetic
+boundary, Schreier, mass/capacity -- each with its own additive sign-site, and
+under recorded clause-complete translations the demands stay singletons: no
+cell merges two. Three partial translations and two impossibility checkpoints
+price the gap; "one Banach-Tarski invariant" becomes four typed constructions
+plus three bridge theorems.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/schreier_spectral_measure/_index|schreier_spectral_measure/]]:
+Open lead: Kohl's generators are involutions, so M = a + b + c is bounded
+self-adjoint on l^2(Z), reduced by every G_T-orbit, and its asymptotic spectral
+data (norm, atoms, spectral type, density of states) threads both recorded
+fences: each moment is a fenced finite-ball return probability, the limit is an
+infinite-tail invariant. Kesten's criterion makes component amenability a
+candidate separating datum; calibrations: the three negative cycle components
+and the G_5 control M_5.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry/]]:
 Open lead: Kohl's three-involution Collatz group turns reaching one into
-transitivity, and the section map s bijects its orbits on Z with the
-undirected T-components. That exactness is also the obstruction: the orbit
-partition IS the component partition, and descent statistics project to
-undirected T-paths, so neither supplies an invariant the dynamics does not
-already carry.
+transitivity, and the section map s bijects its orbits on Z with the undirected
+T-components. That exactness is also the obstruction: the orbit partition IS
+the component partition, and descent statistics project to undirected T-paths,
+so neither supplies an invariant the dynamics does not already carry.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/tight_groupoid_localization/_index|tight_groupoid_localization/]]:
+Open literature lead: the GGT grave's Ore leg (d) states its reopening
+condition -- a non-Ore localization retaining the domain calculus and the +1
+sign-site -- and that object is published technology: the Collatz germs
+generate an inverse monoid of partial injections, and the Paterson universal /
+Exel tight groupoid localizes it keeping the domains as idempotents. CGH's
+pseudogroup Folner/Tarski theory makes the amenability fence well-posed; the
+tight C*-algebra houses Mori's isometries.
 
 ***
 
-Three leads stand on this claim. The ambient class-transposition
-sandwich is open: it places Kohl's group in its ambient CT_{2,3}(Z),
-records the amenable/paradoxical sandwich with parity as the
-separating piece structure, and states the design law both poles
-enforce. The signed Schreier geometry of
+Eleven leads stand on this claim, ten open and one dead. The
+ambient class-transposition sandwich is open: it places Kohl's
+group in its ambient CT_{2,3}(Z), records the amenable/paradoxical
+sandwich with parity as the separating piece structure, and states
+the design law both poles enforce. The Banach-Tarski gating
+protocol is open: it orders the six recorded Banach-Tarski links
+into one gated protocol sharing one calibration set, the three
+negative cycle components. The germ groupoid isotropy anchor is
+open: it lands
+L153(d)'s kernel-grade equivalence on the ladder's two hardest
+recorded edges -- the D3 implies-the-kill clause and the Ore
+grave's groupoid reopening condition -- reading the cycle kill as
+trivial non-root isotropy of the +1 germ groupoid, with the three
+-1 relations as the pinned separating dataset. The Tarski-side
+literature lead is open: it poses where G_T itself sits on the
+Tarski line, with Juschenko-Monod extensive amenability as the
+named machinery. The odometer full-group boundary literature lead
+is open: Juschenko-Monod certifies the multiplier-1
+piecewise-translation stratum amenable, so paradox enters
+CT_{2,3}(Z) only with nontrivial multipliers. The one-object
+reduction is open: it types the recorded
+Banach-Tarski instrument obligations as four carrier demands with
+their sign-sites, records the all-singleton partition under recorded
+translations, and replaces the one-invariant wish with four typed
+constructions plus three bridge theorems. The Schreier spectral
+measure is open: it reads the involution sum M = a + b + c as a
+bounded self-adjoint operator whose asymptotic spectral data
+threads the recorded fences, with Kesten's criterion making
+component amenability a candidate separating datum. The signed
+Schreier geometry of
 Kohl's class-transposition group is open, filed with its exact
 correspondence, its five-orbit signed calibration, and the reduction
 that fences descent-statistic instruments. The
 geometric-group-theory instrument ledger is dead on arrival by
-design: three adjacent instrument-family kills -- BNS/Sigma
+design: four adjacent instrument-family kills -- BNS/Sigma
 criticality, word-language growth, non-contracting self-similar
-machinery -- retained so their obstructions are not re-walked.
+machinery, and the failed right-Ore localization of the forward
+germ monoid -- retained so their obstructions are not re-walked.
+The Bieri-Groves sigma closure is open: published
+Bieri-Strebel/Bieri-Groves valuation theory prices the graves
+ledger's leg (a) at citation grade -- Sigma^c of Z[1/6] over Z^2 is
+the two finite places only, the archimedean drift line absorbed --
+welds it to L48's mean-blindness brick, and prices the leg's
+reopening condition as an impossibility inside the valuation
+framework. The tight groupoid localization literature lead is
+open: the Paterson/Exel tight groupoid supplies the Ore grave's
+non-Ore, domain-retaining localization as published technology,
+with CGH's pseudogroup Folner/Tarski theory making the amenability
+fence well-posed.

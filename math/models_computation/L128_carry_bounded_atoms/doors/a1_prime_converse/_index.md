@@ -61,4 +61,12 @@ looks tractable. (2) Search for a splitting atom by raising the
 sandwich state cap at (3, +1), C = 2: the first cell where the
 sandwich was skipped is the first place a strict inequality
 atoms(binding) > signatures could appear. (3) The rerun line for
-the sandwich data is the claim's evidence in full mode.
+the sandwich data is the claim's evidence in full mode. (4) A
+published exact language for the terrain sits on the shelves:
+[[library/dynamics/padic/_index|the p-adic dynamics shelf holds
+Anashin's automata-finiteness criterion, characterizing finite-state
+1-Lipschitz maps purely by their van der Put coefficients]] — a
+machine-independent handle on exactly the finite-state boundary
+this door's atom = class question skirts (A1's own criterion:
+finitely many two-sided binding endpoints implies regular); tier-0
+literature context, consumed nowhere.

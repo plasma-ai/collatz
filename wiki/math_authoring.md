@@ -26,13 +26,14 @@ page is how the `wiki` CLI behaves while you write one.
   `[[spine_potential/_index|area chapter]]`,
   `[[spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target that
   names the directory without `/_index` does not resolve, and `wiki lint` does
-  not flag it -- check the form by eye, or by asking whether the target plus
-  `.md` exists on disk. Same-folder non-index pages can use plain relative
-  markdown links (`[_proof.md](_proof.md)`).
+  not flag it -- `tools reflint` does: its wikilink sweep resolves every
+  `[[target]]` under the wiki roots and reports the dangling ones. Same-folder
+  non-index pages can use plain relative markdown links
+  (`[_proof.md](_proof.md)`).
 - **Claim frontmatter.** Wiki fields (name, desc, tags, sources, created,
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
-  depends_on) coexist in one block; `wiki update` preserves the anatomy fields
-  and maintains `updated:`.
+  depends_on, and the optional standing) coexist in one block; `wiki update`
+  preserves the anatomy fields and maintains `updated:`.
 - **Generated stubs.** `wiki update --path math` creates `_index.md` stubs for
   new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
   the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
@@ -57,14 +58,13 @@ page is how the `wiki` CLI behaves while you write one.
   then `wiki update` + `wiki lint` until silent.
 - **The claim ledger is generated -- resolve its merge conflicts by
   regeneration.** `math/lemmas.md` is rebuilt from claim frontmatter by
-  `tools ledger` and by the update hook; hand edits are overwritten. When
-  parallel branches both add claims, every merge conflicts in `lemmas.md` --
-  never hand-merge the rows: take either side
-  (`git checkout --ours math/lemmas.md`), run `tools ledger` over the merged
-  filesystem, and commit the regenerated file.
+  `tools ledger`; hand edits are overwritten. When parallel branches both add
+  claims, every merge conflicts in `lemmas.md` -- never hand-merge the rows:
+  take either side (`git checkout --ours math/lemmas.md`), run `tools ledger`
+  over the merged filesystem, and commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
-  text to the hooks), and once committed they make `wiki update` refuse the
+  authored page text), and once committed they make `wiki update` refuse the
   whole path for every downstream branch that merges the commit. On the error,
   `grep -rn '<<<<<<<' --include='*.md'` the tree, resolve by checking the
   disputed wording against the pages it cites (prefer the side whose claims the
@@ -84,21 +84,22 @@ page is how the `wiki` CLI behaves while you write one.
 - **Generated descs propagate.** The link-row descriptions in an area
   `_index.md` are generated from each claim's own frontmatter `desc:`. Editing a
   link row by hand is silently overwritten on the next `wiki update` -- put the
-  wording you want in the claim's `desc:` and let it propagate. Lint caps a
-  `desc:` at 500 characters, which bites on statement-heavy claim descs --
-  compress the desc rather than fighting the cap; the exact statement belongs in
-  the `statement:` field.
+  wording you want in the claim's `desc:` and let it propagate. Lint notes a
+  `desc:` past 500 characters (a soft note that never fails the run), which
+  bites on statement-heavy claim descs -- compress the desc rather than fighting
+  the note; the exact statement belongs in the `statement:` field.
 - **Evidence exit codes.** An `evidence/main.py` signals PASS only through its
   exit status: end `main()` by returning or `sys.exit`-ing `checker.finish()`.
-  The harness's `summary()` prints the same PASS banner but returns truthy,
-  which books exit 1 on success -- check the exit path, not the banner.
+  The harness's `summary()` returns the same PASS banner as a (truthy) string,
+  so `sys.exit(checker.summary())` books exit 1 on success -- check the exit
+  path, not the banner.
 - **Never check with bare `assert`.** A leg built on bare `assert` (or a wrapper
   that asserts) passes vacuously under `python -O`: the asserts are stripped,
   the banner still prints, and exit 0 books green with zero verification
-  performed. Use the shared `tools.Checker` (explicit raises, `-O`-immune) -- it
-  is also the area convention for `main.py`. And when quoting an assertion count
-  as evidence weight, count substantive checks: a per-step termination guard
-  inside a loop can be >90 pct of a naive counter.
+  performed. Use the shared `tools.Checker` (explicit pass/fail records,
+  `-O`-immune) -- it is also the area convention for `main.py`. And when quoting
+  an assertion count as evidence weight, count substantive checks: a per-step
+  termination guard inside a loop can be >90 pct of a naive counter.
 - **Frozen checkers keep their frozen-era names.** A verifier checker preserved
   verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
   maintained, never re-derived — mechanical maintenance (paths, filenames,
@@ -116,8 +117,8 @@ page is how the `wiki` CLI behaves while you write one.
   (`find math -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
   hygiene, not a required pre-update step.
 - **Profile before believing a full mode is compute-heavy.** A 45-minute full
-  mode turned out to be a per-sample rebuild bug (a DFA construction sitting
-  inside a sample-generator loop; hoisting it gave 15 s at identical coverage).
+  mode can be nothing but a per-sample rebuild bug (a DFA construction sitting
+  inside a sample-generator loop; hoisted, the identical coverage ran in 15 s).
   Detached measurement runs also give no progress signal while stdout is
   buffered. Before recording a long measured runtime or splitting legs behind a
   `--deep` flag, profile the run piecewise with prints and a timeout -- most

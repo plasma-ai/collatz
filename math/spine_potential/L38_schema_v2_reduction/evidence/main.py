@@ -30,7 +30,7 @@ What this checks
    flag is rejected -- one class does not cover the odd residues.
 4. Rejection, legibility: a class with all-ones residue (7 mod 8)
    leaves its own t undetermined at class depth; the checker rejects
-   with the start-t witness rather than trusting an unread gauge.
+   with the start-t witness rather than relying on an unread gauge.
 5. Cross-validation against real orbits: for both accepted
    certificates, every class member n in range follows the
    class-determined symbol path exactly (same valuations, same

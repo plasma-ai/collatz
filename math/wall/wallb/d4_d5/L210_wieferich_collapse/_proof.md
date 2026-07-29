@@ -109,7 +109,7 @@ target e_pred = 1 gives a realized depth-2 chain with ORBIT word
 (1, e_1) and rho = q 2^0 + 2^{e_pred} = q + 2 = bar_{p^2}(2)
 (identity (q^2 - 4)/(q - 2) = q + 2) -- the cell is ATTAINED.
 
-**Verdicts (no linearity trusted in the decision).** Every
+**Verdicts (no linearity assumed in the decision).** Every
 candidate k solved from the progression is re-verified by direct
 modular exponentiation of 2^{e_0 + kd} mod p^4; the linearity
 itself is separately cross-checked on consecutive k. The decided

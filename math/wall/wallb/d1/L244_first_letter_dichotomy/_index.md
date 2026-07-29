@@ -61,14 +61,13 @@ any wall argument that branches on which neighbor is shallow can cite
 one congruence instead of a case analysis. This is the
 ownership-collapse face consumed by the door-1 engine's swap
 machinery; it is a formalization-lane row filed in this lane because
-the d1 engine consumes it (the wall swap machinery and L260's own
-kernel record live beside these declarations in the same Lean file).
+the d1 engine consumes it.
 
 **Conventions.** v_2 is the 2-adic valuation on nonzero integers
 (padicValInt 2 in the Lean delivery); q and v range over odd
 integers with q >= 3, both signs of v included. The statements are
 pure valuation arithmetic: no map, no orbit, no wall chart is
-consumed — the WallChart/Def-2 swap machinery sharing the Lean file
+consumed — the WallChart/Def-2 swap machinery of the door-1 engine
 is definitional context only, not a dependency of these
 declarations' statements.
 

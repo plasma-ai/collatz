@@ -18,20 +18,18 @@ updated: 2026-07-27T00:00:00Z
 [[wall/foundations/L66_no_affine_linearization/leads/renormalization_direction_cocycle/_index|..]]
 
 [[wall/foundations/L66_no_affine_linearization/leads/renormalization_direction_cocycle/evidence/main.py|main.py]]:
-Exact integer/rational checks at the ten L261-certified convergents.
-The script constructs L337's standard words, checks their length,
-letter sum, and prefix discrepancy, verifies the common second-order
-recurrence and its companion matrices, and checks all nine
-Wronskians. It then compares
-the raw axis chart rho/D with the inverse chart D/rho and the squared
-normalized wedge, checks the coarse q_j q_{j+1}/32 bounds where the
-next certified rung is available together with the unconditional
-last-term bound rho_j >= 2^(p_j - 2) and its Christoffel-free
-q_{j+1}/8 rate, and verifies that changing the
-Collatz sign flips rho and the oriented Wronskian while leaving D,
-the transfer matrices, and the absolute determinant unchanged. It
-closes with the endpoint sign alternation and the nested slope
-brackets around log_2 3 of width 1/(q_j q_{j+1}).
+Exact integer/rational checks at the ten L261-certified convergents. The script
+constructs L337's standard words, checks their length, letter sum, and prefix
+discrepancy, verifies the common second-order recurrence and its companion
+matrices, and checks all nine Wronskians. It then compares the raw axis chart
+rho/D with the inverse chart D/rho and the squared normalized wedge, checks the
+coarse q_j q_{j+1}/32 bounds where the next certified rung is available
+together with the unconditional last-term bound rho_j >= 2^(p_j - 2) and its
+Christoffel-free q_{j+1}/8 rate, and verifies that changing the Collatz sign
+flips rho and the oriented Wronskian while leaving D, the transfer matrices,
+and the absolute determinant unchanged. It closes with the endpoint sign
+alternation and the nested slope brackets around log_2 3 of width 1/(q_j
+q_{j+1}).
 
 ***
 

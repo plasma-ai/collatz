@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-24T12:40:00Z
-updated: 2026-07-24T12:24:31Z
+updated: 2026-07-28T10:39:05Z
 ---
 
 # g0_cycles/L351_spine_hover_root_kills
@@ -75,6 +75,13 @@ root-box distinguisher valuation, the twin mirror with its exact failure at
 x_min = 1, the master identity (Z[1/2] and integer regimes) and twin-flow
 recursion along sampled pair orbits, the twin-side mirror, and the S-bridge
 segment and hover-root readings.
+
+[[g0_cycles/L351_spine_hover_root_kills/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+hover-root arithmetic. One open entry — the twin-flow
+break-crossing transport, reading this claim's break-free defect
+recursion as the cross-map mechanism the g1 break ledger lacks.
+Tier-0 by construction; one directory per idea.
 
 ***
 
@@ -115,7 +122,7 @@ telescoping of S_x, and the S-bridge is the segment form of the
 same expansion. `evidence/main.py` re-verifies everything in exact
 integers and rationals (no floats): the ray table, the kill sweep,
 the identity and both defect flows along sampled orbits, and the
-S-bridge readings. ~2 s quick, ~10 s full.
+S-bridge readings. ~0.2 s quick, ~1.5 s full.
 
 **Standing.** Recorded by its author (tier 0): proofs
 self-contained in [_proof.md](_proof.md) modulo the cited L183 root

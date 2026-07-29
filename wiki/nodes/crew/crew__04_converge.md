@@ -92,24 +92,28 @@ genuinely carries this run's stamp -- never a stale artifact as fresh output. A
 half-written summary from a mid-run kill is worked the same way: verdict the
 claims that have evidence behind them and mark the rest NOT VERIFIED with the
 reason. Note in the record the model that actually served the attack, as its
-recorded step row shows -- attribution rides the record, and a drop-served
+recorded step row shows (read via `fractal node activity`, never the raw db
+and never the plan's claim) -- attribution rides the record, and a drop-served
 attack must never book its result under the pinned model's name.
 
 **Verify at the stated rungs -- verification, not archaeology.** For each claim
 the summary makes, go to the rung the attacker labelled it on -- its label on
 the claim ladder the math instructions own, recorded in `SUMMARY.md` -- and
-independently confirm it holds at THAT rung. Re-run every computation from its
-artifact yourself (a remembered result is a citation, not a check; never book
-"green" you did not just run), and walk each argument step by step. Read the
-produced output -- the printed claim, the numbers your re-run actually prints
--- never an exit code: a script that exits 0 having printed nothing verifies
-nothing. Re-derive tables from their stated rule rather than trusting the
-machine artifacts that generated them, and treat a suspiciously instant or
-empty "success" as a failure to investigate, never a result to book. Invented
-machinery gets the same treatment and no other: mathematics the attack designed
-and built is judged by its definitions and proofs at full adversarial strength
--- unfamiliarity is not a defect, and novelty is not a discount; a new tool
-that survives your attack is a result, whatever its pedigree. `date -u` at the
+independently confirm it holds at THAT rung. The ladder lives on disk:
+`$NODE_DIR/.codex/math_prompt.md` -- the staged math layer ATTACK ran under --
+read its claim ladder and outcome labels before your first verdict; never guess
+a rung's meaning. Re-run every computation from its artifact yourself (a
+remembered result is a citation, not a check; never book "green" you did not
+just run), and walk each argument step by step. Read the produced output -- the
+printed claim, the numbers your re-run actually prints -- never an exit code: a
+script that exits 0 having printed nothing verifies nothing. Re-derive tables
+from their stated rule rather than relying on the machine artifacts that
+generated them, and treat a suspiciously instant or empty "success" as a
+failure to investigate, never a result to book. Invented machinery gets the
+same treatment and no other: mathematics the attack designed and built is
+judged by its definitions and proofs at full adversarial strength --
+unfamiliarity is not a defect, and novelty is not a discount; a new tool that
+survives your attack is a result, whatever its pedigree. `date -u` at the
 moment of use; read versions, paths, and counts from disk when you use them,
 not from memory.
 

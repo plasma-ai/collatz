@@ -39,7 +39,7 @@ untested or open:
   lattice refinement supplies it. Open -- this is the wall.
 - **(b) The verified floor V as an input family.** The
   computational floor prices exact hits (x_0 = rho/D > V) in the
-  W3.5/W4.4 appearances, but was never itself stress-tested as a
+  W3.5/W4 appearances, but was never itself stress-tested as a
   missing-input candidate: whether a certificate family can
   consume V as an INPUT (rather than quote it as a fact) is
   untested. Still standing.

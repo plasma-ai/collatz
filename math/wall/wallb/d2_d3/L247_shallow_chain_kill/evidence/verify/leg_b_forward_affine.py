@@ -54,7 +54,7 @@ Checks — the input that would make each fail is named:
      (osc = 0: any chain kills every delta). FAILS IF some harvested
      budget exceeds osc(gamma) or no negative-budget pair arises.
 
-Rerun: /Users/aturner/.pyenv/versions/plasma/bin/python leg_b_forward_affine.py
+Rerun: python3 leg_b_forward_affine.py
 (any Python >= 3.11 works; stdlib only). Exit 0 = all checks pass.
 """
 

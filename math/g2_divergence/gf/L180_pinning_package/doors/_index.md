@@ -29,9 +29,9 @@ Open door: the named theorem target the package fences -- a Polya-Carlson/Szego
 analogue below radius 1 for integer series with one-step ratio set {1/2} u
 (3,4]. Five proven constraints from the package; two residual routes: (d) an
 odd-prime valuation-growth lemma (sharpened to an existing-theorem crossing via
-classical Borel-Dwork + window faithfulness + L172, with the 5x+1 kill-test duty
-attached) and (e) genuine p-adic meromorphic continuation (poles allowed; no
-known mechanism).
+classical Borel-Dwork + window faithfulness + L172, with the 5x+1 kill-test
+duty attached) and (e) genuine p-adic meromorphic continuation (poles allowed;
+no known mechanism).
 
 ***
 

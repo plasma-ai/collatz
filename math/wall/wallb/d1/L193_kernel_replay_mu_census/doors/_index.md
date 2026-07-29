@@ -1,9 +1,12 @@
 ---
 name: wall/wallb/d1/L193_kernel_replay_mu_census/doors
 desc: |
-  Doors of L193: the C2'b fence (open) — pair-claimed upstream,
+  Doors of L193: the open C2'b fence — pair-claimed upstream,
   checked nowhere at r >= 4 because its residue shift 27 exits every
-  enumerable exponent range of the census.
+  enumerable exponent range of the census — and the walled
+  theta-probe battery: the certified class-value column cannot
+  amortize the descent-certificate climb debt; verdicts carried at
+  their recorded grade.
 tags: []
 sources: []
 created: 2026-07-24T02:22:16Z
@@ -21,8 +24,8 @@ complete-in-range table can neither support nor refute it. Any consumer of C2'b
 must bring its own verification; this row's completeness is exactly E <= 20.
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/doors/theta_probe_battery/_index|theta_probe_battery/]]:
-Walled door: the exact-LP theta battery pricing the certified class-value (mu/V)
-column against the descent-certificate climb debt -- the dual-gap probe
+Walled door: the exact-LP theta battery pricing the certified class-value
+(mu/V) column against the descent-certificate climb debt -- the dual-gap probe
 (sub-criticality wall, critical-band thetas, sign asymmetry, the reindex
 substitution exact) and its recession successor (strict climb face invisible to
 any r <= 6 column; recession-limit theta = 0 exactly, sign-blind; coast rows
@@ -30,5 +33,8 @@ column-invisible by semantics). Verdicts carried at their recorded grade.
 
 ***
 
-One door: the C2'b fence, the replay row's single honest gap. The
-census is complete in range and silent beyond it by construction.
+Two doors. The C2'b fence is the replay row's honest gap: the census
+is complete in range and silent beyond it by construction. The
+theta-probe battery is walled — the recorded verdict that the
+certified class-value column cannot amortize the descent-certificate
+climb debt, carried at its grade.

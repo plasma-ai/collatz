@@ -15,8 +15,8 @@ updated: 2026-07-23T23:14:52Z
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|..]]
 
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/doors/mod9_27_successor_sieve/_index|mod9_27_successor_sieve/]]:
-Dormant door: deepen the mod-3 sieve to mod-9/27 successor-pair constraints (the
-congruence classes of consecutive odd points are linked, not free). Never
+Dormant door: deepen the mod-3 sieve to mod-9/27 successor-pair constraints
+(the congruence classes of consecutive odd points are linked, not free). Never
 explored beyond the pricing note, and pre-capped by L327's structural
 localization: any yield is constants-only -- sharper prices, never closure of
 the floor.

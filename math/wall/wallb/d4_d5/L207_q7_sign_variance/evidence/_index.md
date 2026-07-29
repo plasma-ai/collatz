@@ -39,4 +39,4 @@ emptiness through r <= 8 (the largest full period is
 3 * 7^7 = 2470629 states); `--quick` scans r <= 4. All other legs
 run identically in both modes.
 
-Runtimes (this machine): ~0.1 s `--quick`, ~0.4 s default full.
+Runtimes: ~0.1 s `--quick`, ~0.4 s default full.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T11:39:33Z
+updated: 2026-07-29T03:55:08Z
 ---
 
 # library/collatz
@@ -20,10 +20,13 @@ updated: 2026-07-25T11:39:33Z
 [[library/_index|..]]
 
 [[library/collatz/analytic/_index|analytic/]]: Analytic reformulations of the
-3x+1 problem: inverse-orbit generating functions and their natural boundaries
-(Bell-Lagarias), and the transfer-operator/functional-analysis reading of cycles
-and divergence (Neklyudov), and the difference-inequality density bounds
-(Krasikov-Lagarias).
+3x+1 problem: inverse-orbit generating functions and their natural
+boundaries (Bell-Lagarias, with the Bell-Miles-Ward Polya-Carlson
+dichotomy shelved beside it), the transfer-operator/functional-analysis
+reading of cycles and divergence (Neklyudov), the density-bounds line
+(Applegate-Lagarias I/II to the Krasikov-Lagarias x^0.84), Tao's
+almost-all-orbits log-density theorem, and the Bernstein/Bernstein-Lagarias
+2-adic conjugacy pair.
 
 [[library/collatz/computation/_index|computation/]]: Collatz-like functions as
 computation: De Mol's tag systems computing the Collatz iteration and her survey

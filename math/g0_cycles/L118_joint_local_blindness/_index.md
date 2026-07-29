@@ -147,6 +147,25 @@ realizers exist on both signs (the negative-side integer cycles
 realize their own words); sign enters only in the residual object,
 through positivity of the forced solution.
 
+**Cross-area alias.** Part (A)'s class-to-word bijection is an object
+other areas hold under their own names:
+[[wall/foundations/L30_golden_mean_conjugacy/_index|L30's level-k
+Terras bijection (clause (ii) of the golden-mean chart)]] and, refined
+by an endpoint congruence mod 2^d,
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
+(class mod 2^(k+d) = length-k parity word plus endpoint class,
+bijectively)]] -- the refined form being the 2-adic mixing recorded as
+the route on
+[[wall/wallb/d2_d3/L203_s3_confrontation/doors/general_km_connectivity/_index|L203's
+general_km_connectivity door]] for extending its pure-gamma closure
+past the committed digraph grid. In Syracuse-word parametrization the
+same realization law is
+[[g2_divergence/L543_depth_mantissa_factorization/_index|L543's
+realizer-class clauses (d)/(e) (tier 0, warrant outside the tree):
+exact-word realizers with an arrival class mod 2^l occupy one class
+mod 2^(E+l)]] -- the g2 DEEP supply chain's form, which this bijection
+(or L199's refinement) could re-base in-tree.
+
 **How to verify.** [_proof.md](_proof.md) derives the orbit affine
 formula, the bijection, the cylinder normal form, and the
 realization lemma from the map alone. `evidence/main.py`

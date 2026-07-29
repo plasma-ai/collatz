@@ -6,7 +6,7 @@ desc: |
   spectrum-gap arithmetic, the scoped attainer construction at all
   30 cells with truncation and spacing checks, the sub-threshold
   family structure, the bar-rider and funded-arrival families, and
-  the corner values. Quick ~1 s, full ~1 s; exit 0 = green.
+  the corner values. Quick ~1 s, full ~5 s; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-23T22:32:13Z

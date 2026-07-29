@@ -57,8 +57,8 @@ commit without finishing, never a quiet re-audit.
 
 **Completion check -- decided now, executed last.** Finish only when the
 Completion Requirements section is non-empty and every requirement is met,
-re-read against the delivered state on disk -- never self-complete on an empty
-section, and a requirement met "in spirit" is unmet. Two gates bind:
+re-read against the delivered state on disk -- a requirement met "in spirit" is
+unmet. Two gates bind:
 
 - **The audit entry must cover the text as it stands.** Read
   `$MEMORY_DIR/audits.md`: the latest entry must carry this iteration's
@@ -89,8 +89,11 @@ silently uncommitted.
 **Post the one-line outbox update -- every iteration, the liveness signal.**
 Status and cost as one line: mission state, what landed, spend against cap from
 the recorded spend never an estimate; when finishing, say so; after a failed
-commit, mark the line UNCOMMITTED. This node runs `--no-sync`: silence reads as
-dead and gets pruned -- this broadcast is why yours never does.
+commit, mark the line UNCOMMITTED. Post it with
+`fractal radio post "<line>" --subject="<subject>" --priority=<0-10>` -- it
+lands on your own outbox channel by default. This node runs `--no-sync`:
+silence reads as dead and gets pruned -- this broadcast is why yours never
+does.
 
 **Finish -- only when the completion check cleared and the commit landed, in
 THIS iteration, never deferred.** First re-read the commit's hook activity

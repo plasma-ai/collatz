@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-23T17:30:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L231_corner_both_signs_duty/evidence

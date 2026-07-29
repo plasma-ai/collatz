@@ -17,9 +17,9 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/c2/L16_negation_transfer_isomorphism/_index|..]]
 
-[[g2_divergence/c2/L16_negation_transfer_isomorphism/evidence/main.py|main.py]]: Exhaustive
-exact-integer checks of Theorem A's negation isomorphism (k <= 7 and
-five mixed-moduli cases against actual integer children), the
+[[g2_divergence/c2/L16_negation_transfer_isomorphism/evidence/main.py|main.py]]:
+Exhaustive exact-integer checks of Theorem A's negation isomorphism (k <= 7
+and five mixed-moduli cases against actual integer children), the
 entrywise word-count transport tables, certificate transport with
 bit-identical rate both signs at the witness compositions, the three
 T_{-1} cycles with pairwise disjointness, and the basin census to

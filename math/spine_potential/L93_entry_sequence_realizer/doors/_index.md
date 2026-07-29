@@ -19,8 +19,8 @@ updated: 2026-07-23T12:32:23Z
 Door (open): the family-line entry-sequence recurrence on its deep-cofinal
 germ-(-1) face -- how much total depth one positive orbit can accumulate across
 re-entries into negative-cycle germ shadows. Grounds: L189's excursion corridor
-and the anchored-depth machinery (L332, L334); the work is one unrun weld of the
-finite-cascade guard against this line's episode ledger.
+and the anchored-depth machinery (L332, L334); the work is one unrun weld of
+the finite-cascade guard against this line's episode ledger.
 
 [[spine_potential/L93_entry_sequence_realizer/doors/mixed_word_stage_two/_index|mixed_word_stage_two/]]:
 Dormant door: stage 2 of the realizer -- mixed word sequences, with the target

@@ -38,7 +38,5 @@ B(u) >= 0 over all 2^14 length-14 words; D1 at exact irrational intercepts. Exit
 
 ***
 
-***
-
 Run `python main.py --quick` (or full, no flag); exit 0 = green.
 Design notes and the ratio-pin provenance live in the module docstring.

@@ -35,7 +35,7 @@ Checks — the input that would make each fail is named:
      (the statement's 4^l is a correct special case). FAILS IF any
      bump changes the hop value.
 
-Rerun: /Users/aturner/.pyenv/versions/plasma/bin/python leg_c_lemma_attacks.py
+Rerun: python3 leg_c_lemma_attacks.py
 (any Python >= 3.11; stdlib only). Exit 0 = all checks pass.
 """
 

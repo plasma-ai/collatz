@@ -45,7 +45,7 @@ depends_on:
   - L149
   - L102
 created: 2026-07-23T21:41:19Z
-updated: 2026-07-23T22:09:25Z
+updated: 2026-07-28T10:46:40Z
 ---
 
 # g2_divergence/b1/L191_b_floor_theta4
@@ -59,7 +59,8 @@ root 3m + 1 -- L104's Step 4' re-run at the top certified rung, with the
 load-bearing interface check that the consumed floor's quantifiers cover even
 roots.
 
-[[g2_divergence/b1/L191_b_floor_theta4/evidence/_index|evidence/]]: Machine evidence for L191: the exact c_4 pin with certified
+[[g2_divergence/b1/L191_b_floor_theta4/evidence/_index|evidence/]]:
+Machine evidence for L191: the exact c_4 pin with certified
 decimal enclosure, the provenance identity (c_4 c_max)^64 2^2460
 <= 3^41 tying c_4 to the k = 4 rung's Step-F certificate, the
 full exponent ordering, both crossover brackets (149/256 -> 41/64
@@ -67,6 +68,15 @@ in (1e127, 1e128); 9/40 -> 41/64 in (2e27, 3e27)), the four-floor
 pointwise-max ladder, bridge hygiene, the end-to-end floor
 battery at even roots, and the sterile control at depth 2^100.
 20 checks, exact arithmetic, no floats.
+
+[[g2_divergence/b1/L191_b_floor_theta4/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+theta_4 B-floor -- the tree-search fence bypass reading
+Applegate-Lagarias I's minorant-vector rung mechanism as a
+format L149's rung-five fence never priced, its printed
+depth-30 exponent above the certified 41/64 frontier and
+consumable by the pre-authorized Step 4'. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -190,4 +200,7 @@ grade, its tier-1 scrutiny and L102 wall rider folded into the standing prose;
 any rung above 41/64 would lift it by the same pre-authorized Step 4' -- the
 counting ladder's k >= 5 tail is fenced at
 [[g2_divergence/b1/L149_kl_ladder_rung4/doors/rung_five_and_the_fence/_index|L149's
-rung_five_and_the_fence door]], so nothing moves here until that fence does.
+rung_five_and_the_fence door]] in its truncated congruence-cover format, and
+[[g2_divergence/b1/L191_b_floor_theta4/leads/tree_search_fence_bypass/_index|the
+tree_search_fence_bypass lead]] records the one candidate rung mechanism
+outside that format.

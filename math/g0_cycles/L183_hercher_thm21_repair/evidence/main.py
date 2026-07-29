@@ -21,7 +21,7 @@ What this checks
    spot-checked on exact dyadic cases.
 2. Lemma C (exponent-ladder monotonicity): v_l strictly decreasing in
    l, certified as l S(l+1) > (l+1) S(l) for every l on the grid
-   1..299 (--full: 1..1999), covering every window length any consumer
+   1..1999 (--quick: 1..299), covering every window length any consumer
    uses (m <= 276).
 3. Part A (the gap): (a) the printed step's middle inequality
    n^{delta^l} <= n^delta is false for l >= 2 (delta^l > delta
@@ -59,15 +59,17 @@ What this checks
    (equality) and fails for every m2 = 2..40. Theorem 21' therefore
    does not imply printed Theorem 21; consumer coverage is per-round
    machine check, never automatic.
-7. (--full) Consumer coverage, Corollary 24 rows 1-3: all 185 ladders
-   m = 92..276 at the JIS floor 695 2^60 (SdW band entry 7.5311e11)
-   re-run in repaired mode; per-band minima of the final certified K
-   bounds clear the row values K > 7.7692e19 (m <= 98), 2.7444e19
-   (m <= 117), 4.6403e18 (m <= 276), and the third band's minimum is
-   BELOW the printed 4.68e18 -- the row-3 print discrepancy (the
-   certified value is the round integer, not the printed rounding).
-8. (--full) m = 92 stall and transition: at X0 = 704 2^60 both width
-   modes stall at the same round count with identical final K bounds
+7. Consumer coverage, Corollary 24 rows 1-3 (skipped under --quick):
+   all 185 ladders m = 92..276 at the JIS floor 695 2^60 (SdW band
+   entry 7.5311e11) re-run in repaired mode; per-band minima of the
+   final certified K bounds clear the row values K > 7.7692e19
+   (m <= 98), 2.7444e19 (m <= 117), 4.6403e18 (m <= 276), and the
+   third band's minimum is BELOW the printed 4.68e18 -- the row-3
+   print discrepancy (the certified value is the round integer, not
+   the printed rounding).
+8. m = 92 stall and transition (skipped under --quick): at
+   X0 = 704 2^60 both width modes stall at the same round count
+   with identical final K bounds
    (the repair changes no fixpoint there); the exact m = 92
    transition floors are certified per mode by running the ladder at
    the adjacent integers (printed 17233559145608796768219 STALL /

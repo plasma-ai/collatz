@@ -19,8 +19,8 @@ updated: 2026-07-24T03:21:11Z
 [[wall/wallb/d4_d5/L302_tao_mechanism/doors/sigma_variant_refinement/_index|sigma_variant_refinement/]]:
 Open door: whether the full Tao-2019 argument's exceptional-set STRUCTURE --
 value-defined barriers, f(N)-threshold sets, fine 3-adic offset statistics --
-admits a sigma-variant refinement. Mechanism-level blindness does not decide it;
-mod-3 value data coupled to nu-parity is exactly where a sigma reader could
+admits a sigma-variant refinement. Mechanism-level blindness does not decide
+it; mod-3 value data coupled to nu-parity is exactly where a sigma reader could
 live, and any candidate must survive the affine-collapse constraint.
 
 ***

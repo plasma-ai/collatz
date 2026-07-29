@@ -3,11 +3,11 @@ name: wall/wallb/d1/L265_run_ledger/evidence
 desc: |
   Machine evidence for L265: the RL1 climb/value/census battery
   (engineered members to ~2^180), the RL2 mechanical-word cap scan
-  with side certificates, the RL-defer attainment and stretch
-  scans with the 0^100 witness, every certified constant (N1/N2/
-  N3, K_up, wall, collar, the 39-vs-41 boundary, the 2^20 collar),
-  the exact N*/N** headline rationals, and the in-vivo product/
-  anchor/chain legs. Quick and full both < 1 s, exit 0 = green.
+  with side certificates, the RL-defer attainment and stretch scans
+  with the 0^100 witness, every certified constant (N1/N2/N3, K_up,
+  wall, collar, the 39-vs-41 boundary, the 2^20 collar), the exact
+  N*/N** headline rationals, and the in-vivo product/anchor/chain
+  legs. Quick and full both < 1 s, exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-24T01:05:19Z

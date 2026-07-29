@@ -19,12 +19,12 @@ updated: 2026-07-23T17:07:51Z
 [[models_computation/L494_cf_spectral_family/_index|..]]
 
 [[models_computation/L494_cf_spectral_family/doors/factor_the_perron_polynomials/_index|factor_the_perron_polynomials/]]:
-Dormant door: certify the factorization of the characteristic polynomials chi of
-Q(p/q, E) and extract the minimal polynomial of each r_E (the unique irreducible
-factor with a root in the isolating interval). L494 deliberately stops at an
-annihilated, isolated algebraic number; a certified factorization would pin the
-exact algebraic degree of r_E and the layout of its conjugates, sharpening any
-future comparison arguments.
+Dormant door: certify the factorization of the characteristic polynomials chi
+of Q(p/q, E) and extract the minimal polynomial of each r_E (the unique
+irreducible factor with a root in the isolating interval). L494 deliberately
+stops at an annihilated, isolated algebraic number; a certified factorization
+would pin the exact algebraic degree of r_E and the layout of its conjugates,
+sharpening any future comparison arguments.
 
 [[models_computation/L494_cf_spectral_family/doors/pin_the_aperiodic_rate/_index|pin_the_aperiodic_rate/]]:
 Dormant door: supply the missing comparison mechanism between the periodic

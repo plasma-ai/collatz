@@ -15,11 +15,11 @@ updated: 2026-07-23T21:55:47Z
 [[wall/wallk/L144_ancestry_rate_recomputation/_index|..]]
 
 [[wall/wallk/L144_ancestry_rate_recomputation/doors/level_unbounded_composition/_index|level_unbounded_composition/]]:
-Open door: the level-unbounded composition structure the fixed-level kill cannot
-reach. The pinned ladder shows every fixed-level one-step engine is sign-blind
-and worth well under 7/16, but a mechanism composing across unboundedly many
-levels reads data no fixed-level bracket constrains -- the engine stratum's
-surviving shape.
+Open door: the level-unbounded composition structure the fixed-level kill
+cannot reach. The pinned ladder shows every fixed-level one-step engine is
+sign-blind and worth well under 7/16, but a mechanism composing across
+unboundedly many levels reads data no fixed-level bracket constrains -- the
+engine stratum's surviving shape.
 
 ***
 

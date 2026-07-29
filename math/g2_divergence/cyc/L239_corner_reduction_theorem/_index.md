@@ -108,9 +108,22 @@ consumes this claim's word engine and Theorem E* wholesale) stands.
 fixed-point lemma, the halo law v2(Delta(V) y - c(V)) =
 ell(W(y), V^inf), and the rigidity bound 2^ell <= |Delta| |n - x_+|
 are all derived from scratch in about a page, so this claim carries no
-dependency on any not-yet-filed claim. If the cycles-side area files
-that engine as claims of its own, the section-2 lemmas can be swapped
-for citations without touching the theorem.
+dependency on any not-yet-filed claim. That engine now stands filed
+standalone in the wall's adelic family under the same ids:
+[[wall/adelic/L219_halo_law/_index|L219 states the halo law with the
+residue normal form -- W1, W3, W4, and W6 here are its d = +1
+instance]], and
+[[wall/adelic/L221_deep_agreement_rigidity/_index|L221 states the
+rigidity and near-return classification -- W5 and Part II here are its
+R and R2 read at the elementary ceiling]]; the family's third row,
+[[wall/adelic/L220_anti_collision_place_two/_index|L220, carries as
+its scope corollary the same k-uniform bound 2^ell <= |D| that W5
+derives]]. The citation swap this paragraph fences is therefore
+available: the section-2 lemmas can be swapped for citations without
+touching the theorem. The swap is not yet an upgrade -- the wall rows
+stand author-recorded (tier 0) while section 2 survived this claim's
+tier-1 refutation campaign, so the self-contained derivation currently
+carries the stronger warrant.
 
 **Honesty: reduction only, and depth-blind.** Nothing here excludes
 any wedge point -- the theorem proves nothing about whether the
@@ -189,10 +202,17 @@ evidence.
   consumer or per-m family must respect the boundary.
 
 **Next:**
-1. If the cycles-side area files the word engine (halo law,
-   rigidity) as claims of its own, swap the _proof.md section-2
-   lemmas for citations -- the card already fences this as a
-   citation-only exchange, theorem untouched.
+1. The word engine now stands filed as
+   [[wall/adelic/L219_halo_law/_index|L219 (halo law and residue
+   normal form)]] and
+   [[wall/adelic/L221_deep_agreement_rigidity/_index|L221 (rigidity
+   and near-return classification)]], so the fenced citation-only
+   exchange of the _proof.md section-2 lemmas is executable, theorem
+   untouched. Sequence it with the wall rows' tier ladder: both list
+   their verification campaigns as open, and this page's section-2
+   re-derivation plus the 510-word exact battery are ready replay
+   material for those campaigns -- do not trade a tier-1-audited
+   derivation for tier-0 citations before the rows catch up.
 2. Before any general-m family of these reductions is minted, walk
    [[g2_divergence/cyc/L239_corner_reduction_theorem/doors/attack_general_m_fence/_index|attack_general_m_fence]]:
    the fence boundary and the ceil(log2 m) threshold jump at powers of two

@@ -12,7 +12,7 @@ What this checks
     evidence for the primitives; the statement's numbers were
     independently reproduced by three disjoint routes (forward
     deep-end sweep, state-deduped level DP, trial-division
-    predecessors) before the claim was trusted.
+    predecessors) before the claim was relied on.
 3.  B_cert(13..20) = 26,29,31,33,35,37,39,42, each >= 2l - 1 and
     monotone; global census budget 42 = B_cert(20) (census
     completeness: a window candidate at any l <= 20 needs

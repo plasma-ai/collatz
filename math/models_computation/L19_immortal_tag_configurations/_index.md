@@ -55,7 +55,7 @@ depends_on:
   - L17
   - L18
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-23T16:53:50Z
+updated: 2026-07-28T10:47:13Z
 ---
 
 # models_computation/L19_immortal_tag_configurations
@@ -80,6 +80,15 @@ two-pattern criterion with the exact 35/9 split, grounding of every first-hit
 pure-a value, the exhaustive census with third-cycle and guard tripwires and an
 armed-tripwire control, and mutation falsifiability (48 single-letter mutants,
 three production mutations).
+
+[[models_computation/L19_immortal_tag_configurations/leads/_index|leads/]]:
+Leads of L19: the immortality-tradition citation pin -- Hooper
+1966 (Turing-machine immortality undecidable, the founding
+result), Kari-Ollinger 2008 (immortality undecidable even in
+reversible computing), Wang 1963 (the tag/lag-system frame) --
+the three lineages the novelty door names, pinned as the
+attribution baseline and candidate census techniques for its
+charged, still-unexecuted search.
 
 ***
 

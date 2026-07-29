@@ -184,7 +184,41 @@ not about transport between the maps, and the two one-sided cells
 (P3's ride contrast, P4's cap) are precisely where transport fails.
 The battery is a reusable instrument: any proposed replacement read
 runs through the same two harnesses and controls before it earns
-theory investment (the test-shape precedent is L154's).
+theory investment (the test-shape precedent is L154's). The candidate
+stream that runs it is on record at two fronts: every carrier demand
+of
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction/_index|L526's
+one-object reduction]] carries a sign-site clause (the range shift,
+the horocyclic kick, the mixed-modulus involution, the gated inverse
+branch), and
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|L337's
+perpetuity-quasimorphism lead]] requires twin-oddness -- a conclusion
+that flips under the twin swap -- so both dockets' candidates run
+these harnesses before they earn theory investment.
+
+**Relation to the certificate-side sign fences.** The property this
+battery decides per instance -- does a read's conclusion move under
+the sign swap -- is the operational form of the property
+[[spine_potential/L143_negation_mirror_transfer/_index|L143 forces on
+every valid descent certificate over its ingredient dialect: at
+least one check moved by the mirror substitution mu, necessity
+proved, location never]] (that dialect writes the additive datum b
+where this stratum writes c). The battery is the instrument side of
+that fence turned per-obligation: a candidate mu-breaking read runs
+through the two harnesses and planted controls at finite window
+before it earns theory investment, and the cleaning-shift table
+closes the normalize-it-away escape -- no single affine shift
+removes the datum mu swaps. The localization program that would
+consume such runs is held at
+[[spine_potential/L143_negation_mirror_transfer/doors/locate_the_break/_index|L143's
+locate_the_break door]]. On the counting side, the invariance
+harness realizes as a standalone instrument the semantic control of
+[[models_computation/L48_b_blindness_theorem/doors/threshold_layer/_index|the
+hidden-sign audit held at L48's threshold_layer door -- flip the
+sign, require identical conclusion objects]] -- hardened here by the
+flip harness and the cross-fed controls that catch a failing
+detector. Instrument-to-program edges, a dependency in no direction:
+nothing here consumes or moves those claims.
 
 **Conventions.** Maps as fixed by the shared tools package:
 full-extraction odd chains INTO 1 (loop edges included) for P1-P4,

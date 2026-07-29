@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-07-23T17:02:57Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L136_q7_ladder_anatomy/evidence
@@ -28,7 +28,7 @@ util/exactreal.py); exits 0 iff every check passes; default ~3 s, --quick ~2 s,
 
 The load-bearing check is the calibration gate: the re-authored Q7
 engine must reproduce all seven printed rounds exactly before any
-claim-supporting run is trusted. Everything downstream (stall
+claim-supporting run is relied on. Everything downstream (stall
 replay, witness checks, coverage tails, the F' boundary) is
 certified interval arithmetic over that gated engine; the committed
 transcript has zero evidentiary weight -- re-run main.py.

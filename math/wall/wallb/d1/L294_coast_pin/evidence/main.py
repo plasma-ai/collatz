@@ -62,8 +62,8 @@ realized pins, k_max 6, zero skips / 71 chains, exit depths
 {2..6}, promptness 65-5-1 / 774 odd-pd pairs / 5 off-coast
 multi-depth cells).
 
-Runtime: --quick ~1 s (DEEPTOP truncated to 120 letters, count
-guards as floors); full (default) ~2 s (committed counts exact).
+Runtime: --quick ~0.5 s (DEEPTOP truncated to 120 letters, count
+guards as floors); full (default) ~0.8 s (committed counts exact).
 """
 
 import sys

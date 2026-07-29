@@ -1,11 +1,11 @@
 ---
 name: nodes/crew/crew__00_prepare
 desc: |
-  The detached orientation step of the crew loop — it processes the
-  radio inbox, merges upstream parent and ready-child work, verifies
-  each merge actually landed, parks conflicts it does not own fail-loud
-  for PLAN, records child trajectories for MANAGE, and writes the
-  deltas brief that is its entire product across the step boundary.
+  The detached orientation step of the crew loop — it merges upstream
+  parent and ready-child work, verifies each merge actually landed,
+  parks conflicts it does not own fail-loud for PLAN, records child
+  trajectories for MANAGE, and writes the deltas brief that is its
+  entire product across the step boundary.
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
@@ -15,18 +15,10 @@ updated: 2026-07-24T22:46:06Z
 # nodes/crew/crew__00_prepare
 
 First step of the crew loop, deployed as `00-PREPARE.md`; it runs with
-`detached: true` on `agent: claude`, `model: claude-fable-5` — orientation is
-the loop's highest-token, lowest-judgment step (parent merges, diff sweeps,
-NODE.md re-reads), and running it detached keeps the attached session's context
-for the mathematics. The pin is fixed per [[nodes/steps|steps]]: pin changes are
-canon revisions made between campaigns, never mid-run — a node whose deltas
-briefs keep missing load-bearing deltas records the misses and radios its
-parent, canon-revision evidence for the operator's ledger. Three disciplines
-make the detachment safe: the step's entire product is its written boundary
-artifact — the deltas brief in the node's tmp, the only carrier across the step
-boundary; substantive merge conflicts are parked fail-loud for attached PLAN,
-where the judgment lives; and PLAN spot-checks the brief against raw diff stats.
-The fenced block below is the deployable step file, byte-exact.
+`detached: true` on `agent: claude`, `model: claude-fable-5` — the pin, the
+detachment rationale, and the three disciplines that make the detachment safe
+are [[nodes/steps|steps]]'s, with PREPARE as the worked example. The fenced
+block below is the deployable step file, byte-exact.
 
 ```markdown
 ---
@@ -39,11 +31,9 @@ effort: xhigh
 
 ## Prepare
 
-You run detached -- dispatched outside the loop's attached cadence, your session
-never weaving into PLAN's -- so everything the iteration needs from this
-orientation leaves here on disk: the deltas brief at
-`$NODE_DIR/tmp/prepare_deltas.md` is your entire product, and nothing rides
-session memory across the step boundary.
+You run detached, so everything the iteration needs from this orientation
+leaves here on disk: the deltas brief at `$NODE_DIR/tmp/prepare_deltas.md` is
+your entire product, and nothing rides session memory across the step boundary.
 
 Parent branch: `PARENT_BRANCH="${CURRENT_BRANCH%.*}"`. Spawned nodes are always
 `<parent>.<name>`, so stripping the last dotted segment yields the real parent
@@ -87,7 +77,7 @@ across `.fractal/` directories.
 **Verify each merge landed -- read the result, not the exit code.** `git merge`
 exits 0 both for a real integration and for "Already up to date," so confirm
 from `git status`, `git log -1`, and `git log --first-parent --merges` which one
-you got before trusting it. On the parent merge, "Already up to date" is the
+you got before relying on it. On the parent merge, "Already up to date" is the
 normal steady state -- the parent simply has no new commits -- and is anomalous
 only when `git log $CURRENT_BRANCH..$PARENT_BRANCH` comes back nonempty (the
 parent is demonstrably ahead of the merge base yet nothing integrated); that
@@ -136,10 +126,12 @@ and missing descriptions is the parent's job at merge.
 
 **Announce integration.** When a merge brought in *materially new* work -- not a
 no-op/"Already up to date" merge, nor inherited scaffolding or `_index.md`
-link-row churn -- post a one-line outbox note naming what you integrated (e.g.
-"merged main.foo.bar's auth work") so the affected child and siblings see it via
-their feed. Skip the note for trivial/scaffolding-only merges (avoid empty
-per-iteration noise). It is a broadcast -- expect no reply.
+link-row churn -- post a one-line outbox note
+(`fractal radio post "<note>" --subject="<subject>" --priority=<0-10>`) naming
+what you integrated (e.g. "merged main.foo.bar's ledger work") so the affected
+child and siblings see it via their feed. Skip the note for
+trivial/scaffolding-only merges (avoid empty per-iteration noise). It is a
+broadcast -- expect no reply.
 
 **Write the deltas brief -- the step's entire product.** Read the change from
 the artifacts on disk, never from recollection:
@@ -148,16 +140,17 @@ exactly what arrived. Read those alongside the mission and any updated
 directives in the Instructions above and the mission-relevant pages the diff
 touched: claim-ledger rows added or moved in `math/lemmas.md`, doors newly
 walled or reopened, new claim pages, area chapter changes, sibling results
-landed. Write `$NODE_DIR/tmp/prepare_deltas.md` carrying: the literal pre-merge
-hash (PLAN spot-checks this brief against `git diff --stat <hash>..HEAD` -- a
-brief that hides a load-bearing delta is caught there); every NODE.md retune
-that bears on planning (radio is SYNC's, on the thread, after this step); each
-parked conflict with its paths and both sides' intent; the child-trajectory
-summary; and the mission-relevant deltas as a short list -- the ground PLAN
+landed. Write `$NODE_DIR/tmp/prepare_deltas.md` opening with the current
+`$ITER_REF` on its first line -- the stamp PLAN reads to tell this iteration's
+brief from a stale one -- and carrying: the literal pre-merge hash (PLAN
+spot-checks this brief against `git diff --stat <hash>..HEAD` -- a brief that
+hides a load-bearing delta is caught there); every NODE.md retune that bears
+on planning (radio is SYNC's, on the thread, after this step); each parked
+conflict with its paths and both sides' intent; the child-trajectory summary;
+and the mission-relevant deltas as a short list -- the ground PLAN
 poses from: the deltas steer the pose; the objective stays the aim. If the
 merge was "Already up to date" and nothing else moved, record exactly that: an
 unchanged-state note is a real orientation result, and PLAN then deepens
-standing work rather than re-orienting against unchanged state. This file is
-the only carrier across the step boundary -- an observation that matters and
-is not in the brief does not exist.
+standing work rather than re-orienting against unchanged state. An observation
+that matters and is not in the brief does not exist.
 ```

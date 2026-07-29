@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-26T07:40:35Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/evidence

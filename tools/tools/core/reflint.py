@@ -6,7 +6,7 @@ links that cross the ``math/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, generated files
 regenerate to an empty diff, the approach-ladder entries under
 ``math/`` obey the door law (per-rung status vocabulary, one slug per
-ladder, no nested ladders under lead or route entries), and -- once
+ladder, no nested ladders under lead or route entries), and -- when
 ``lean/`` exists -- the claim surface and ``lean/Manifest.json`` join
 coherently: tier-2 claims name manifest declarations, manifest
 claim-surface declarations belong to pinned claims whose status matches
@@ -318,7 +318,8 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
     recorded by ``lake exe audit``) must appear in that claim page's
     ``depends_on`` frontmatter -- the page discloses what the kernel
     proof actually rides on. While ``lean/`` is absent the check is
-    skipped with a note -- the lean corpus lands in a later phase.
+    skipped with a note -- the linter degrades gracefully on trees
+    without a lean project.
     """
     # skip gracefully while the lean corpus is absent
     lean_root = root / 'lean'

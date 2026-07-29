@@ -17,22 +17,23 @@ updated: 2026-07-24T01:37:38Z
 [[g2_divergence/div/L169_index_fixed_record_identity/_index|..]]
 
 [[g2_divergence/div/L169_index_fixed_record_identity/doors/driver_mass_columns/_index|driver_mass_columns/]]:
-Dormant door: extend the mass-scale record landscape (the recorded 2^32 Syracuse
-column) to the 3n-1 and 5x+1 drivers. Deliberately not rushed by the source: a
-3n-1 mass column needs its own stop-set/cycle semantics and an independent
-crosscheck lane. The deep-scan columns already cover the drivers at long-word
-scale and confirm the Syracuse verdict.
+Dormant door: extend the mass-scale record landscape (the recorded 2^32
+Syracuse column) to the 3n-1 and 5x+1 drivers. Deliberately not rushed by the
+source: a 3n-1 mass column needs its own stop-set/cycle semantics and an
+independent crosscheck lane. The deep-scan columns already cover the drivers at
+long-word scale and confirm the Syracuse verdict.
 
 [[g2_divergence/div/L169_index_fixed_record_identity/doors/lean_port/_index|lean_port/]]:
 Open door: formalize the record identity in Lean. The source author flags it
 straightforwardly mechanical -- induction over the orbit list plus ZMod (p^j)
-arithmetic -- and L170 rides the same scaffolding. Kernel formalization is owned
-by the lean lane; this door records the route and its assessed difficulty.
+arithmetic -- and L170 rides the same scaffolding. Kernel formalization is
+owned by the lean lane; this door records the route and its assessed
+difficulty.
 
 [[g2_divergence/div/L169_index_fixed_record_identity/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement/]]:
 Dormant door: refine the long-orbit-tail decomposition with a (pair-collision x
-window-sum) matrix. The recorded residual -- conditional concentration gap ~0.30
-at matched letter collision -- is structured as imperfect proxy-matching
+window-sum) matrix. The recorded residual -- conditional concentration gap
+~0.30 at matched letter collision -- is structured as imperfect proxy-matching
 predicts; the candidate mechanism is block-length >= 2 letter correlations (an
 entropy channel), not coset confinement. Named by the source as the natural
 refinement; never queued.

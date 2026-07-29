@@ -20,11 +20,10 @@ updated: 2026-07-27T00:00:00Z
 [[wall/foundations/L66_no_affine_linearization/leads/_index|..]]
 
 [[wall/foundations/L66_no_affine_linearization/leads/sarithmetic_affine_home/evidence/_index|evidence/]]:
-Machine evidence for the S-arithmetic affine home lead: the
-product-formula height check over all words of length at most 8
-and both signs, the twin-identity of the height layer, the axis
-endpoint = periodic core identification with its sign law, and
-the twin cycle transport checks.
+Machine evidence for the S-arithmetic affine home lead: the product-formula
+height check over all words of length at most 8 and both signs, the
+twin-identity of the height layer, the axis endpoint = periodic core
+identification with its sign law, and the twin cycle transport checks.
 
 ***
 

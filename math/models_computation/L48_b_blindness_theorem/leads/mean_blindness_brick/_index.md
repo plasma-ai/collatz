@@ -118,6 +118,28 @@ This entry carries what neither does: the mean/character/dual
 levels over the big group, the G0/G2' admissibility split, and the
 law statement with its naming caution.
 
+**The wall's other records.** The same amenable wall stands
+recorded at two more corners of the corpus.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|L526's
+class-transposition sandwich holds this same G as the amenable,
+Tarski-safe pole opposite the paradoxical CT_{2,3}(Z), parity the
+piece structure separating the poles]].
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|L337's
+perpetuity-quasimorphism lead holds the wall's sharpest recorded
+crack: the word semigroup sits freely inside the amenable structure
+group, so a bounded-defect instrument on words need not extend to
+the group whose only character is the drift Level 2 isolates]]. The
+BNS/Sigma register of the same toolbox is recorded dead at
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ggt_symbolic_instrument_graves/_index|leg
+(a) of L526's GGT graves -- Sigma invariants on the relevant
+metabelian affine groups read finite-place data alone,
+author-recorded pending that entry's named probe]]. An
+amenable-pole result aimed at cycle-front sign instruments files
+against all three records at once and is read against the
+free-semigroup escape, not spent per record. Navigation only: the
+neighbors are author-recorded leads, and no standing moves along
+these edges.
+
 **Upgrade condition.** File tier-0 with the two half-page proofs
 (Levels 1 and 2) and the machine legs run fresh -- the exact 6^{-n}
 Folner computation and the twisted-matrix conjugacy at several

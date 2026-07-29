@@ -22,8 +22,8 @@ surface -- the fastest map from an approach idea to its prior literature.
 Lagarias: annotated 3x+1 bibliography, part I (1963-1999), one entry per work.
 
 [[library/collatz/surveys/lagarias_2006_annotated_bibliography_2.pdf|lagarias_2006_annotated_bibliography_2.pdf]]:
-Lagarias: annotated 3x+1 bibliography, part II (2000-2009), same format and role
-as part I.
+Lagarias: annotated 3x+1 bibliography, part II (2000-2009), same format and
+role as part I.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:48:28Z
-updated: 2026-07-23T17:48:28Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L168_face_b_idempotent_types/evidence

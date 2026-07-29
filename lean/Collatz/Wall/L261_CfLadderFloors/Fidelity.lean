@@ -407,7 +407,7 @@ example : mechW.take 5 = [false, true, false, true, true] := by decide
 /-- RESTATEMENT PIN, literal fidelity for the whole window: every
 letter of `mechW` is the mechanical word's letter (the
 `mechCheck_spec` bracket-invariant route -- the literal is
-VERIFIED against the definition, not trusted). -/
+VERIFIED against the definition, not assumed). -/
 example (i : ℕ) (hi : i < 4200) :
     (mechW.getD i false = true ↔ mechLetter i = 1) :=
   mechW_letters i hi

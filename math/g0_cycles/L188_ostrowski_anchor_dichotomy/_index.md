@@ -35,7 +35,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T16:21:07Z
-updated: 2026-07-24T11:40:18Z
+updated: 2026-07-28T10:29:29Z
 ---
 
 # g0_cycles/L188_ostrowski_anchor_dichotomy
@@ -63,6 +63,15 @@ every b at caps 9, 10, 12, the 26-hit two-sided rung-15601 window census (both
 rays), and the R*-pilot at cap Mc = 23 (delta(R*) = F(21) exactly, below the
 1e-9 bar; window singleton).
 
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/leads/_index|leads/]]:
+Leads of L188: the parity-split mirror -- L217's geography
+companion already realizes the unwritten below-side theory's
+skeleton empirically (sign covariance as a CF parity split, first
+entrances three-distance-forced onto the record rays, 49/49
+sign-twin pairs resolved), the same rays this claim's two-sided
+rung-15601 census exhibits: a ready skeleton for the even-anchor
+floor/witness theory.
+
 ***
 
 **Significance.** Where [[g0_cycles/L187_rung_sum_completeness/_index|L187]]
@@ -87,6 +96,19 @@ convention.
 
 **The dependency on L187** is as regression target only -- the support
 theorem at (19, 22) re-proves it; nothing here consumes it as a premise.
+
+**A prospective consumer in the zeta lane.**
+[[g2_divergence/zeta/L270_ef_reduction_window_landing/doors/f_bound_deep_regime/_index|L270's
+f_bound_deep_regime door]] demands a convergent-gap bound on the
+near-critical cells of log2 3 -- cells where 3^k approaches 2^A --
+consumed through L270's citable interface as truncation control for
+the realization zeta; within the certified ladder, this claim's
+exactly attained anchor floors F(m) are certified per-k margin floors
+for exactly those approaches on the above side (2^n barely clearing
+3^k). The cells are two-sided, so a consumer taking this route would
+be the first to need the mirror theory of the dormant
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/doors/below_side_margins/_index|below_side_margins]]
+door. No consumption is recorded; the edge asserts navigation only.
 
 **Honesty: the even-anchor floor is two-case.** A single-case display
 ("even anchor m forces E(b) >= beta_{m+1} + beta_{M1+1}") is refuted as
@@ -141,7 +163,14 @@ parametric brute-force run at caps 5..13 over both parities matching
 every floor and argmin exactly (with the predicted single-case odd-cap
 violations and nothing else), and a self-validated unimodular strip
 pushed beyond the exhaustive caps with the bar exactly sharp -- failed
-to refute the claim.
+to refute the claim. Beyond this area, the evidence's certified
+202-term ladder is a named prospective input:
+[[models_computation/L497_m3_survival_growth_floor/doors/beat_the_worst_window/_index|the
+m = 3 survival floor's dormant frequency-weighting route asks for
+certified rational cell-length bounds via three-distance structure,
+whose cell lengths are integer combinations of this ladder's
+convergent errors after the elementary mirror to the reciprocal
+slope log_3 2]] -- a hook, not a dependency in either direction.
 
 **Estate note.** The old corpus's registry row L121 (the rung
 reflection identity delta(k0 - c) = 1 + delta(k0) - delta(c)) is
@@ -186,4 +215,6 @@ the certified caps]].
    as a judgment, not a theorem.
 3. Extend the ladder past cap 200 when a consumer needs a deeper cap
    -- pure computation at higher enclosure precision, no new
-   mathematics.
+   mathematics; most of that run already stands on
+   [[g1_tower/L376_no_u1_return_pw/_index|L376's 530-term certified CF of log2 3]],
+   and the deeper_caps door records the one ingredient it lacks.

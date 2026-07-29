@@ -4,12 +4,13 @@ desc: |
   The node canon: the authoring rules every future NODE.md inherits
   (node_authoring), the commissioning taxonomy (node_types), the step
   doctrine (steps), the verifier charter (verify), the per-role
-  charters and step canons (area_manager, crew, scout), and the
-  fenced agent instructions (codex_math_instructions).
+  charters and step canons (area_manager, crew, scout, steward), the
+  scout fan-out skill (workflow), and the fenced agent instructions
+  (codex_math_instructions).
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
-updated: 2026-07-26T22:47:39Z
+updated: 2026-07-28T07:18:24Z
 ---
 
 # nodes
@@ -48,16 +49,17 @@ agent/model pins and its deployment, config, and seeding rules. It closes the
 propagation recursion: an operator stands up the root from here, and every node
 seeds its own children from the corpus alone.
 
-[[nodes/scout/_index|scout/]]: The scout step canon: the six step prompts
+[[nodes/scout/_index|scout/]]: The scout step canon: the seven step prompts
 (00-PREPARE through 06-COMMIT) whose fenced blocks are the deployed step files,
-plus the design that binds them — one persistent scout per node, depth over
-polish, width from fan-out, the whole-iteration tranche.
+plus the design that binds them — one persistent scout per managing crew node,
+depth over polish, width from fan-out, the whole-iteration tranche.
 
 [[nodes/steps|steps]]: The step-structure doctrine: what a step list is and the
 attached/detached distinction with PREPARE as its worked example, the fixed
 nine-step crew loop with its one structural condition, the attack, altitude, and
-proportionality invariants, the cache-optimality rationale for the pin layout,
-and the respect doctrine that governs the crew.
+proportionality invariants, the reserve-exit wind-down filing protocol, the
+literature license, the cache-optimality rationale for the pin layout, and the
+respect doctrine that governs the crew.
 
 [[nodes/steward/_index|steward/]]: The steward type — the one template for every
 non-crew, non-scout node: five canonical step fences (PREPARE, PLAN, EXECUTE,

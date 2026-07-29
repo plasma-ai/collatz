@@ -20,14 +20,14 @@ updated: 2026-07-27T18:55:09Z
 
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/_index|..]]
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/_index|evidence/]]: Probe for the rotation coding: the exact branch identity and both
-exact normalized maps on every legal odd backstep below 40000
-(13332 instances), the rational shadow facts, the
-realized-versus-pure-rotation 20-symbol word agreement under mod-9
-unit-child steering at the 2^200 scale (267 agree, 0 disagree, 133
-skipped where no steering exists), and max deep run 2 realized and
-pure. A computation record for a lead — it prints its counts and
-exits 0; it gates no claim.
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/_index|evidence/]]:
+Probe for the rotation coding: the exact branch identity and both exact
+normalized maps on every legal odd backstep below 40000 (13332 instances), the
+rational shadow facts, the realized-versus-pure-rotation 20-symbol word
+agreement under mod-9 unit-child steering at the 2^200 scale (267 agree, 0
+disagree, 133 skipped where no steering exists), and max deep run 2 realized
+and pure. A computation record for a lead — it prints its counts and exits 0;
+it gates no claim.
 
 ***
 

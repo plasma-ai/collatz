@@ -105,7 +105,7 @@ depends_on:
   - L294
   - L295
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-24T02:21:10Z
+updated: 2026-07-29T04:37:40Z
 ---
 
 # wall/wallb/d1/L296_recert_quantum
@@ -120,8 +120,9 @@ split, tight via the constructed word 0 1 0 (110)^*; RC2 by exact integer
 arithmetic on the funded form against the ramp.
 
 [[wall/wallb/d1/L296_recert_quantum/doors/_index|doors/]]: Doors of L296: the
-open M >= 3 ramps (per-M minimum-N gauge expected, not a kill) and the open
-corridor floor cell (17, 27), which survives this claim's exact arithmetic.
+open M >= 3 ramps (recorded as they stand at this claim's arithmetic; the gauge
+is delivered on L299/L300, the saturation on L532) and the open corridor floor
+cell (17, 27), which survives this claim's exact arithmetic.
 
 [[wall/wallb/d1/L296_recert_quantum/evidence/_index|evidence/]]: Machine
 evidence for L296: the pd-cone ledger (902 pd times, apparatus-labeled) with the
@@ -228,8 +229,9 @@ row of its own.
   tightness leg (constructed extremal word against the independent DP)
   and the constant-3 exactness probe.
 - [ ] [[wall/wallb/d1/L296_recert_quantum/doors/m3_ramps/_index|m3_ramps]]
-  — the ramps at M >= 3 are unpriced here; the honest expectation is a
-  per-M minimum-N gauge on funded segments, not a kill.
+  — the ramps at M >= 3 are unpriced here; the door records the face as it
+  stands here (the pricing lives on its own rows — the M = 3 ramp and
+  corridor and the M >= 4 saturation terminal, L299/L300/L532).
 - [ ]
   [[wall/wallb/d1/L296_recert_quantum/doors/corridor_floor_cell/_index|corridor_floor_cell]]
   — (17, 27) survives this claim's exact arithmetic; the door records the face
@@ -240,9 +242,11 @@ row of its own.
 
 **Next:**
 
-1. Read past the word at the corridor floor — the integrality of the
-   orbit through the word, or the interaction of consecutive segments:
-   the two reads the floor-cell door names.
-2. Price the M >= 3 ramps by the same route (DP over the constraint
-   set, extremal word, integer feed-back into the funded form) toward
-   the per-M minimum-N gauge.
+1. Attack supercritical realization at the moved floor (19, 30) — the
+   subcritical pinch (L307) kills (17, 27) and every subcritical census cell,
+   and the surviving set's exact entry prices are the leverage for any
+   realize-or-exclude verdict there; the re-entry toll (L322) prices
+   consecutive tight re-entries.
+2. The M >= 3 lane is priced terminal (L299/L300 at M = 3; L532's corridor is
+   M-stationary at every M >= 4, no deeper depth to price); what remains there
+   is independent fresh-context verification of the saturation row.

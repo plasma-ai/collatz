@@ -72,7 +72,7 @@ status: proved
 tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-07-23T21:22:33Z
+updated: 2026-07-28T10:22:13Z
 ---
 
 # g1_tower/L379_break_rewrite_dissolved
@@ -107,6 +107,14 @@ exhaustively on both lanes, the dagger promotions on raw-orbit chains and exact
 cycles, the K-dagger census with break-coset congruences, the 80/662 and 51/418
 threshold minima, the E1/E2/E3 splices on exact grids, the realization
 constructor, and negative controls.
+
+[[g1_tower/L379_break_rewrite_dissolved/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+break-ledger residual. One open entry -- the two-horn orbit
+visitation identification, reading the break targets and the g2
+kernel's F1 pointwise object as windowed positional-visitation
+events for the single 2-orbit mod 3^n. Tier-0 by construction;
+one directory per idea.
 
 ***
 

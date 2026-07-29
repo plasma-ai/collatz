@@ -2,8 +2,9 @@
 name: tools
 desc: |
   The shared Python layer: what tools/ provides (maps, orbit calculus,
-  exact arithmetic, the evidence harness), the ledger generator and
-  reference linter contracts, and how evidence code builds on them.
+  exact arithmetic, the evidence harness), the ledger generator, reference
+  linter, display gate, and hook installer contracts, and how evidence
+  code builds on them.
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
@@ -74,33 +75,41 @@ L531 and L337.
 
 `tools ledger [--path <math root>] [--check]` regenerates `math/lemmas.md` from
 claim `_index.md` frontmatter: one row per claim with columns id | statement |
-area | status | tier | lean | link, sorted by id. A claim is any `L<id>_<slug>`
+area | status | tier | lean | link, sorted by id. A `standing: stale` mark
+renders inside the status cell (`proved (stale)`). A claim is any `L<id>_<slug>`
 folder holding an `_index.md` (`evidence/` and `library/` subtrees are never
 scanned); an empty corpus yields a valid empty ledger. Generation preserves the
 existing file's frontmatter byte-for-byte (the wiki sweep owns its stamps) and
 rewrites only the body, so the gate is regenerate-and-diff-empty. Malformed
-claim frontmatter (missing id or statement, id/folder mismatch, invalid status
-or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids) fails the
-run, naming every offending file.
+claim frontmatter (missing id or statement, id/folder mismatch, invalid status,
+standing, or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids)
+or a claim-shaped folder outside a legal claim home (under a ladder rung or
+inside another claim) fails the run, naming every offending file.
 
-The math wiki runs the same generator automatically: `math/.wiki/wiki.py`
-defines `MathWiki(Wiki)`, whose `update()` regenerates the ledger before the
-normal sweep (dry runs write nothing and report a stale ledger as a would-change
-file). Wiki hooks execute only for trusted roots, and trust is keyed to the
-resolved root path -- run `wiki trust --path math` once per clone (each worktree
-counts as its own clone) before the first `wiki update --path math`.
+Regeneration is explicit, never a side effect of a wiki sweep: `tools ledger`
+writes the view, `tools ledger --check` reports staleness without writing (exit
+1 when stale), and the gate battery runs the writer before
+`wiki update --path math` so a claim edit and its ledger row land together. A
+sweep run without it leaves the view stale until the check catches it.
 
 ## Reference linter contract
 
-`tools reflint [--path <repo root>]` checks three surfaces and exits nonzero on
+`tools reflint [--path <repo root>]` checks five surfaces and exits nonzero on
 findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
    including plain cross-root links between `math/` and `wiki/`. External URLs,
    anchors, and code-masked text are out of scope; absolute paths are findings.
-   Wikilinks belong to `wiki lint`.
-2. Generated files regenerate to an empty diff (today: the ledger).
-3. The claim surface and `lean/Manifest.json` join coherently, both directions.
+   Wikilinks belong to the wikilink sweep.
+2. Every wikilink under the wiki roots (`math/`, `wiki/`, `helm/`) resolves to a
+   page or asset -- `wiki lint` is blind to directory-form targets that never
+   arrive, so this sweep owns them; code-masked and placeholder targets never
+   count.
+3. Generated files regenerate to an empty diff (today: the ledger).
+4. Approach-ladder entries under `math/` obey the door law: per-rung status
+   vocabulary, one slug per ladder, no nested ladders under lead or route
+   entries.
+5. The claim surface and `lean/Manifest.json` join coherently, both directions.
    Forward: every `tier: 2` claim's `lean:` declaration appears in the manifest.
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
    list (the other claims whose namespace constants the proof closure reaches)
@@ -120,4 +129,24 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
 `declarations` array holds strings or objects carrying a `name` field. Anything
-else is a finding.
+else is a finding. Claim rows ride the object form's `claims` array (`id`: an
+`L<n>` string, `depends`: a list of `L<n>` strings); the kernel-dependency check
+reads only what the manifest records, so a manifest emitted without claim rows
+silently skips it.
+
+## Display gate contract
+
+`tools display-gate [--path <repo root>]` sweeps every `.md` and `.py` file
+under `math/`, parses each rational decimal display, and reports it with its
+source line and exact direction; the registered repaired and irrational sites
+must remain present and visible to the parser. Exit 0 means every display is
+honest and every registered site is intact.
+
+## Hooks contract
+
+`tools install-hooks [--path <repo root>]` writes the repo-local
+`.git/hooks/pre-push` backstop that refuses every push (`helm/orders.md`
+standing order 1: no node or operator ever pushes). In a linked worktree the
+hook lands in the clone's shared common git directory, guarding every checkout.
+Re-running is idempotent: the installer overwrites only its own hook and refuses
+to clobber a pre-push hook it did not write.

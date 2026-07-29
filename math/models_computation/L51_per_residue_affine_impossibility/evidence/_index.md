@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:31:34Z
-updated: 2026-07-23T17:31:34Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L51_per_residue_affine_impossibility/evidence

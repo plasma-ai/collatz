@@ -19,11 +19,11 @@ updated: 2026-07-23T21:22:40Z
 
 [[g2_divergence/kl/L102_kl_profile_transport/doors/covariance_breaking_inputs/_index|covariance_breaking_inputs/]]:
 Open door: what input CAN separate? The wall proves uniform-theta counting
-floors covariant at every exponent, so a separating proof must consume something
-that breaks conjugation-covariance. Recorded candidate families: 2-adic affine
-integrality / rho-positivity (the kind that blocks the two-track construction
-itself), class-naming anchoring, positional structure; plus the scope-clause
-loophole of a constant-VALUE-sensitive mechanism.
+floors covariant at every exponent, so a separating proof must consume
+something that breaks conjugation-covariance. Recorded candidate families:
+2-adic affine integrality / rho-positivity (the kind that blocks the two-track
+construction itself), class-naming anchoring, positional structure; plus the
+scope-clause loophole of a constant-VALUE-sensitive mechanism.
 
 ***
 

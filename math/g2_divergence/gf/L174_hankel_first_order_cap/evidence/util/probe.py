@@ -1,12 +1,12 @@
 """H1 go/no-go probe: Hankel determinant size vs 2-adic valuation.
 
-The H1 contradiction shape (it2 plan) needs v_2(D_m^(N)) > log_2
+The H1 contradiction shape needs v_2(D_m^(N)) > log_2
 |D_m^(N)| for all large m unless D_m^(N) = 0, i.e. ~c m^2 valuation
 growth with c > log_2 lambda (permutation bound, Lemma H1.a). This
 probe measures both sides exactly on real orbits of the three maps:
 
 - collapse controls (eventually periodic => Kronecker rank collapse,
-  T0.8 rank law re-verified empirically),
+  rank law re-verified empirically),
 - the D2 stand-in (5x+1 orbit of 7, the K1 control orbit),
 - wild transients (3x+1 orbit of 27 inside its preperiod window),
 - the climb-window vanish check (Lemma H1.c: a window inside one

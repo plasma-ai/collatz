@@ -18,8 +18,8 @@ updated: 2026-07-24T03:04:11Z
 [[wall/wallb/d4_d5/L250_anchor_product_law/_index|..]]
 
 [[wall/wallb/d4_d5/L250_anchor_product_law/doors/anchor_relative_labeling/_index|anchor_relative_labeling/]]:
-Walled: reading the (3511^2, 2, -1) emptiness as "c = -1 is the special sign" --
-any observable built on the map-sign label at a fixed anchor. The wall is
+Walled: reading the (3511^2, 2, -1) emptiness as "c = -1 is the special sign"
+-- any observable built on the map-sign label at a fixed anchor. The wall is
 L250(iv): every inventory datum depends only on s = c*a, so which map sign
 carries the emptiness is a function of the anchor the inventory is read at; the
 label is bookkeeping, the invariant is the product s.

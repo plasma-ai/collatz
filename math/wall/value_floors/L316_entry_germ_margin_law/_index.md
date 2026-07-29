@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:25:00Z
-updated: 2026-07-23T22:58:32Z
+updated: 2026-07-28T07:51:03Z
 ---
 
 # wall/value_floors/L316_entry_germ_margin_law
@@ -87,11 +87,12 @@ envelope, and the dormant classification of the class solutions excluded by the
 attainment truncation.
 
 [[wall/value_floors/L316_entry_germ_margin_law/evidence/_index|evidence/]]:
-Machine evidence for L316: the exhaustive 147,456-chain census with the any-root
-identity and a perturbed-floor control, the spectrum-gap arithmetic, the scoped
-attainer construction at all 30 cells with truncation and spacing checks, the
-sub-threshold family structure, the bar-rider and funded-arrival families, and
-the corner values. Quick ~1 s, full ~1 s; exit 0 = green.
+Machine evidence for L316: the exhaustive 147,456-chain census
+with the any-root identity and a perturbed-floor control, the
+spectrum-gap arithmetic, the scoped attainer construction at all
+30 cells with truncation and spacing checks, the sub-threshold
+family structure, the bar-rider and funded-arrival families, and
+the corner values. Quick ~1 s, full ~5 s; exit 0 = green.
 
 ***
 

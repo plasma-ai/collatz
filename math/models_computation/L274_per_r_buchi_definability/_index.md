@@ -76,7 +76,8 @@ two-track deciders from scratch (minimized 5/13/46/158 and 5/13/45/156) and
 proves the 8/8 prepend language equalities uncapped. ~0.2 s quick, ~30 s full;
 exact integers.
 
-[[models_computation/L274_per_r_buchi_definability/leads/_index|leads/]]: Leads of L274: the Buchi undefinability complement -- a 2026
+[[models_computation/L274_per_r_buchi_definability/leads/_index|leads/]]:
+Leads of L274: the Buchi undefinability complement -- a 2026
 preprint proving the arbitrary-step transition relation of
 generalized Collatz maps not definable in Buchi arithmetic, the
 external negative complement of the per-r positive result and a

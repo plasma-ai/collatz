@@ -74,7 +74,7 @@ check, never facts, until re-derived or re-verified:
   (memory-grade, unverified): the canonical branching system is
   computed to live on the tail-saturation of Z in Z_2, exactly
   Z[1/3] intersect Z_2 -- an elementary computation to re-derive
-  from scratch, never to trust as recorded here.
+  from scratch, never to assume as recorded here.
 - Kennedy's wandering-vector dichotomy for free semigroup algebras
   (memory-grade, unverified).
 - Laca-Raeburn KMS structure on the Toeplitz algebra of

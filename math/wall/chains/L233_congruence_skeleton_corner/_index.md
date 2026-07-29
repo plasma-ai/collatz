@@ -173,7 +173,7 @@ one family — is the lane's open program (doors). Source-side
 per-residue minimality (that 608 2^{2t} + 27 is minimal in its
 residue class) is known only at t <= 3, by enumeration; nothing here
 consumes it beyond that fence. The addendum's iff law is proved at
-every odd q; its census leg walks q <= 17 and the ladder counts are
+every odd q; its census leg walks q <= 31 and the ladder counts are
 data at the fence (r <= 5, E <= 16, letters <= 16), never a limit
 claim. Minima preservation (ladder equality) is open (doors); its
 equality locus is the subject of

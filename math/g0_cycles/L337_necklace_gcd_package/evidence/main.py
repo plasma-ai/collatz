@@ -32,8 +32,8 @@ Verifies, in exact integer arithmetic throughout:
    coprimality law, whose general form and kernel warrant live on
    L375).
 
-Runtime: ~5 s with --quick, ~30 s full (deeper rotation sweeps and
-more mod-p ladder primes).
+Runtime: ~30 s in either mode (--quick trims the rotation sweep,
+the mod-p ladder primes, and the random pairs).
 """
 
 import math

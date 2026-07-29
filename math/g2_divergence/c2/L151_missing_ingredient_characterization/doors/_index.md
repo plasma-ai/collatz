@@ -20,21 +20,21 @@ updated: 2026-07-23T22:54:23Z
 [[g2_divergence/c2/L151_missing_ingredient_characterization/doors/close_the_cover_half/_index|close_the_cover_half/]]:
 Door on L151: sufficiency's cover half -- upgrade the h = 1 bookkeeping theorem
 (exact self-propagation, zero discarded mass, L133) to exact COVER (residual
-emptiness). No h = 1 statement can decide it; it is exactly the depth-uniformity
-gap named on L56. Open.
+emptiness). No h = 1 statement can decide it; it is exactly the
+depth-uniformity gap named on L56. Open.
 
 [[g2_divergence/c2/L151_missing_ingredient_characterization/doors/close_the_falsifier_outright/_index|close_the_falsifier_outright/]]:
-Door on L151: close the falsifier leg outright -- prove the +1 cut family has no
-non-root closed relation. Walled: by the witness equivalence (_proof.md sec 5)
+Door on L151: close the falsifier leg outright -- prove the +1 cut family has
+no non-root closed relation. Walled: by the witness equivalence (_proof.md sec 5)
 this IS the no-nontrivial-3n+1-cycles half of the conjecture; the leg is not
-closable below resolution grade. The in-box census + equivalence is the terminal
-standing.
+closable below resolution grade. The in-box census + equivalence is the
+terminal standing.
 
 [[g2_divergence/c2/L151_missing_ingredient_characterization/doors/decide_the_affine_refinement_case/_index|decide_the_affine_refinement_case/]]:
 Door on L151: the affine-refinement case of MI-b's necessity -- does adding
 finitely many affine cuts at a fixed depth still fail one-generation
-determination (as pure-lattice data provably does, L152), or can a finite affine
-refinement close it? Open both sides.
+determination (as pure-lattice data provably does, L152), or can a finite
+affine refinement close it? Open both sides.
 
 [[g2_divergence/c2/L151_missing_ingredient_characterization/doors/prove_mi1_in_the_pinned_grammar/_index|prove_mi1_in_the_pinned_grammar/]]:
 Door on L151: prove MI-1 -- for every k, sign, and enrichment X in the pinned

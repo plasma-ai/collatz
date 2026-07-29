@@ -17,10 +17,10 @@ updated: 2026-07-23T21:03:59Z
 
 [[g2_divergence/realization/L89_level2_density_barrier/doors/enriched_level2_witness/_index|enriched_level2_witness/]]:
 Open door: does the level-2 barrier survive enrichment by the local per-class
-cap (viii)? M*'s per-class window counts have never been checked against (viii);
-a violation would demand a hardened witness, a pass would close level 2 at the
-enriched grade for this witness. Companion to L88's R-d door, which owns the
-general enrichment question.
+cap (viii)? M*'s per-class window counts have never been checked against
+(viii); a violation would demand a hardened witness, a pass would close level 2
+at the enriched grade for this witness. Companion to L88's R-d door, which owns
+the general enrichment question.
 
 ***
 

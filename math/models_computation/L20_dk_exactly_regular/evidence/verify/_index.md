@@ -51,7 +51,7 @@ text alone, completed
 before any author surface -- _proof.md, evidence code, or outputs --
 was opened, and are committed here verbatim. The comparator is a
 genuinely third semantics: a boolean geq-flag automaton, against the
-page evidence's relation-state form and the retired world's
+page evidence's relation-state form and the proof page's recorded
 ceil-halving form. Because minimal complete DFAs are unique up to
 isomorphism, the exact agreement of minimal counts from raw machines
 that differ (262,148 vs 262,154 states at k = 18 before

@@ -55,7 +55,8 @@ self-contained re-derivation of the surviving certificate layer:
 placement-minimum mechanism, six mass certificates, exact atlas identities,
 robustness NOs.
 
-[[g2_divergence/b1/L161_true_pessimal_exponent/_refutation|_refutation]]: The refutation of the headline as stated: Lemmas R1 and R2 and the
+[[g2_divergence/b1/L161_true_pessimal_exponent/_refutation|_refutation]]:
+The refutation of the headline as stated: Lemmas R1 and R2 and the
 witness at 13 -> 17, extracted per the corpus's refutation-file law.
 
 [[g2_divergence/b1/L161_true_pessimal_exponent/evidence/_index|evidence/]]:

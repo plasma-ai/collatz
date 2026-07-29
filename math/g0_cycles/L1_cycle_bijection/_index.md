@@ -87,7 +87,8 @@ BOTH maps confirming these are the only T-cycles and the only C-cycles in the
 searched ranges (with Phi bijecting the C-census onto the T-census directly),
 odd-element and
 length bookkeeping on each, and a mutation check that a corrupted insertion
-rule is caught. Runtime is a few seconds (`--quick` subsecond).
+rule is caught. Runtime is under a second (`--quick` and the full sweep
+alike).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Holding at tier 2: an independent

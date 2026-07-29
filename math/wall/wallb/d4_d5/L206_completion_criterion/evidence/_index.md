@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T02:31:54Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d4_d5/L206_completion_criterion/evidence
@@ -45,4 +45,4 @@ evidence home at runtime (custody: cited, never copied), re-proves
 its log2(3) enclosure witnesses, and exercises its Farkas
 cancellation on a known-answer kill with an armed negative control.
 
-Runtimes (this machine): ~0.1 s `--quick`, ~0.3 s default full.
+Runtimes: ~0.1 s `--quick`, ~0.3 s default full.

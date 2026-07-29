@@ -8,20 +8,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-29T04:19:09Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/leads
 
 [[g2_divergence/L565_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L565_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Open lead: the up-window tail read in the volume
+[[g2_divergence/L565_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]:
+Open lead: the up-window tail read in the volume
 register -- level-j window classes are Haar tubes of measure
 2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
 per-level window caps 2^(theta j), theta < 1, are exactly
 sub-duplication-rate statements for the inverse branching; the
 published engine of this shape is the Krasikov-Lagarias
-difference-inequality method. Tier-0 lead material, not probed.
+difference-inequality method. Tier-0 lead material, not probed;
+adoption reads the sharpened copy on L416's ladder.
 
 ***
 
@@ -31,9 +33,8 @@ measure 2^(-j), the KS-mass sum is dwell-charge times tube-volume,
 and the per-level caps of the composite's financing legs read as
 sub-duplication-rate statements for the inverse branching -- with
 the Krasikov-Lagarias difference-inequality method as the
-published engine of that shape. What would sharpen it is its own
-recorded probe: a bounded difference-inequality run at an
-unconditional per-level cap past the exact-certificate range,
-priced either way, since a failure would show the tail softer
-than recorded. The lead is DIV-face only by construction, and the
-composite spends none of it.
+published engine of that shape. What would sharpen it rides
+L416's ladder: the sharpened copy's transfer-certificate-first
+probe; adoption reads that copy, never this one. The lead is
+DIV-face only by construction, and the composite spends none of
+it.

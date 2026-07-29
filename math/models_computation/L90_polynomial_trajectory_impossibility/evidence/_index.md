@@ -22,7 +22,7 @@ Exact-integer corroboration (not proof-bearing) of the three arithmetic facts
 the prose proof consumes -- the Step-3 chain family under T, the primitive-root
 order ladder mod 3^B with its valuation ladder, and coprime-to-3 closure --
 plus the mirror +1-chain sign datum under T' and three mutation controls.
-`--quick` ~0.05 s, full ~0.6 s.
+`--quick` ~0.07 s, full ~0.09 s.
 
 ***
 

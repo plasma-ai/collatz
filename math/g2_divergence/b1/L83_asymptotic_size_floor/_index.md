@@ -60,7 +60,7 @@ tier: 1
 depends_on:
   - L9
 created: 2026-07-23T21:12:00Z
-updated: 2026-07-23T21:39:00Z
+updated: 2026-07-29T05:23:09Z
 ---
 
 # g2_divergence/b1/L83_asymptotic_size_floor
@@ -86,6 +86,17 @@ m'' == 2 mod 3, m'' = T(m) = C^2(m), parity coverage), the T-in-C bridge law,
 the trivial cycle, exact-integer brackets for gamma_11 and the display constant,
 and the exponent-ladder ordering. Documents the not-machine-checkable legs
 (ineffective Thm 6.1 threshold, numeric-LP feasible point, conditional B-side).
+
+[[g2_divergence/b1/L83_asymptotic_size_floor/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+record-exponent floor -- the certificate nexus reading one
+exact-rational K-L LP feasible point as the finite object three
+cards wait on, the ccchallenge pipeline tracking that
+certificate's external kernel-grade venue, the tree-search
+precedent reading the cycle-root door's routes out of a held 1995
+PDF, and the composed floor program binding four leads into one
+density-clash program. Tier-0 by construction; one directory per
+idea.
 
 ***
 
@@ -170,8 +181,8 @@ source is
   k = 2 system is printed in full in the paper's appendix. Method
   ceiling: lambda_k -> 2 iff x^{1-eps} bounds, open.
 - **Record status**: the 0.84 exponent stands as the record for this
-  counting shape as of late 2025 (independent restatements in later
-  arXiv literature concur).
+  counting shape (independent restatements in later arXiv literature
+  concur).
 
 **Map hygiene.** B is C-defined; the imported counts are T-counts.
 The bridge works at orbit-VALUE level: every T-iterate of n is also a

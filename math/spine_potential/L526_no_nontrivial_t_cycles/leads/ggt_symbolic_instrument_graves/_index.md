@@ -20,15 +20,15 @@ updated: 2026-07-27T00:00:00Z
 
 ***
 
-**Status: dead** (three obstructions with reopening conditions
+**Status: dead** (four obstructions with reopening conditions
 below; the entry is an honesty ledger, filed dead on arrival).
 
-Three instrument families adjacent to
+Four instrument families adjacent to
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry]]
 fail against the cycle front for reasons cheap to record and
 expensive to rediscover. The neighbor lead's recorded obstruction
 covers orbit, descent, and ball data only; the kills here fence
-three further families a geometric-group-theory push would reach
+four further families a geometric-group-theory push would reach
 for first.
 
 **(a) BNS/Sigma-invariant criticality.** Killed by the BS(1, 2)

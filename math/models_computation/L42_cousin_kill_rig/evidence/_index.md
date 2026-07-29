@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:10:51Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L42_cousin_kill_rig/evidence

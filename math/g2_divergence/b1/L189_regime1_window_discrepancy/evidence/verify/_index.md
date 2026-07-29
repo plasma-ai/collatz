@@ -44,5 +44,5 @@ orbits get nowhere near the certified kill); and the p* second route
 re-derives all four certified thresholds by a structurally different
 algorithm.
 
-**Runtime.** ~2 s on this box; no quick/full split (the `--quick`
-flag is accepted and ignored).
+**Runtime.** ~2 s; no quick/full split (the `--quick` flag is
+accepted and ignored).

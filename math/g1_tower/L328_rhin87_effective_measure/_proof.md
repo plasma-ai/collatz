@@ -52,9 +52,11 @@ Primary reference: G. Rhin, "Approximants de Padé et mesures
 effectives d'irrationalité", Séminaire de Théorie des Nombres, Paris
 1985-86 (ed. C. Goldstein), Progress in Mathematics 71, Birkhäuser,
 1987, pp. 155-164; the Proposition is on p. 160. MR 90k:11089, DOI
-10.1007/978-1-4757-4267-1_11. The primary bytes are not in hand
-(paywalled); the statement is established by three independent
-agreeing published restatements plus two digit-level cross-checks --
+10.1007/978-1-4757-4267-1_11. The primary text is held on the
+linear-forms shelf and read directly (p. 160 confirms the
+Proposition at H >= 2 with no threshold), and three independent
+agreeing published restatements plus two digit-level cross-checks
+corroborate it --
 the full provenance chain, with the exact quotes, lives in
 [sources_and_sharpening.md](sources_and_sharpening.md), and the
 decisive artifact (Wu 2000, thesis directed by Rhin, p. 82

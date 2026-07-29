@@ -38,7 +38,13 @@ is PROVED at [[g2_divergence/z/L363_rotation_constant_budget/_index|L363]]
 closed form), so the canonical core's composed per-scale closure is conditional
 on M1 alone -- see
 [[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
-for exactly what M1 states and where its proofs already live. The full family
+for exactly what M1 states and where its proofs already live. That package's
+carrier,
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441, records a
+tier-1 warrant covering the M1 lemmas -- Lemma S and Lemma D, re-derived along
+with Theorem L by an independent fresh-context campaign]], so what the canonical
+core still lacks is the composed statement of record, not verification of the
+package. The full family
 additionally needs M3 (growth clause or run form) -- see
 [[g2_divergence/z/L363_rotation_constant_budget/doors/m3_full_family/_index|m3_full_family]]
 for both branches and the certified-dead quadratic-supply sub-route.

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
-updated: 2026-07-26T01:43:23Z
+updated: 2026-07-28T06:59:51Z
 ---
 
 # helm
@@ -20,8 +20,9 @@ the ship fights it, the sponsor's texts of record (the masthead letter and the
 door charge), and the disciplines that keep the corpus and the voyage honest.
 Timeless; anchored to no single voyage.
 
-[[ledger|ledger]]: Budget position: ceiling, armed lanes, and the current
-totals. Single writer; current totals only.
+[[ledger|ledger]]: Budget position and the mandate ledger: ceiling, armed lanes,
+current totals, and every grant in the sponsor's own words. Single writer;
+present state only.
 
 [[orders|orders]]: The standing orders in force: the binding constraints every
 node and campaign on this corpus operates under. Single writer; pruned, never

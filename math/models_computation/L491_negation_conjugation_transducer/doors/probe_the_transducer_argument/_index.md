@@ -1,13 +1,14 @@
 ---
 name: models_computation/L491_negation_conjugation_transducer/doors/probe_the_transducer_argument
 desc: |
-  Open door (attack catalogue): this page has never been the target
-  of an independent fresh-context verification, so no walled
-  refutation program exists. Where an attacker should start: the
-  s = 0 corner of the two's-complement argument, the class-descent
-  induction, the tensor convention of the relation identity, and the
-  right-uniqueness bookkeeping of the fusion principle's one-sided
-  case.
+  Open door (attack catalogue): the catalogue's opening moves were
+  executed by the independent frozen fresh-context campaign
+  recorded on the claim page, which holds at tier 1 on that record;
+  the remaining entries stand for any deeper pass. Where an
+  attacker should start: the s = 0 corner of the two's-complement
+  argument, the class-descent induction, the tensor convention of
+  the relation identity, and the right-uniqueness bookkeeping of
+  the fusion principle's one-sided case.
 tags: []
 sources: []
 status: open
@@ -21,14 +22,13 @@ updated: 2026-07-23T18:05:00Z
 
 ***
 
-**Open.** Unlike its consequence page
-[[models_computation/L70_negation_pairing_law/_index|L70]], which
-survived a recorded independent attack program, this mechanism page
-has NO adversarial history: no fresh-context verification ever
-targeted it. The proofs are short and the machine legs are
-exhaustive on their ranges, but honesty requires the standing to say
-what it is -- author-side only. For the eventual attacker, the
-sharpest entry points:
+**Open.** The catalogue's opening moves were executed by the
+independent frozen fresh-context campaign recorded on the claim
+page -- the negative-t quantifier probe, the every-input transducer
+match, the set-difference involution, and the real-rig converse
+witness -- and the claim holds at tier 1 on that record. The
+remaining entries stand for any deeper pass. For the next attacker,
+the sharpest entry points:
 
 - **The s = 0 corner of Step 4.** The two's-complement carry
   argument silently handles the no-1 input (all zeros in, all zeros

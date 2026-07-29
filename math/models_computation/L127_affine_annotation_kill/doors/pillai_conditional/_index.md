@@ -6,8 +6,10 @@ desc: |
   (finitely many (j, a) with 2^j - m^a = c per fixed c; external,
   ineffective). The unconditional closure via the denominator
   realization engine (L108) displaced it; Pillai remains relevant
-  only to the global level-set form, where an elementary in-tree
-  replacement is still open.
+  only to the global level-set form, where L328's measure
+  discharges the ineffective input on the log2-3 rigs (m = 3, 9;
+  non-elementary); the elementary form and the other odd-m rigs
+  stay open.
 tags: []
 sources: []
 status: walled
@@ -43,3 +45,20 @@ that global form (avoiding the external ineffective input) is open;
 the fixed-weight special case (d = 2^j - m^a strictly increasing in
 j along any fixed-a subfamily) is the elementary fragment already
 in hand.
+
+**The log2-3 rigs: an effective in-tree replacement.** On the
+m = 3 rig (and m = 9, reading 9^a = 3^{2a}) the ineffective input
+can be discharged by the corpus's own measure:
+[[g1_tower/L328_rhin87_effective_measure/_index|L328's effective
+floor EIM(14.3, 360, 1) prices exactly the rational approximation
+the level-set equation forces]] — 2^j - 3^a = c puts
+|log2(3) - j/a| <= 2 |c| / (a 3^a ln 2) once 3^a >= 2 |c|, which
+against the floor 1/(360 a^(14.3)) bounds a explicitly (3^a below
+an explicit multiple of |c| a^(13.3)): named constants where Pillai
+is ineffective, so no single c recurs with unbounded ones-count
+on these rigs. The replacement is effective and in-tree at L328's
+recorded provenance grade (the measure consumes Rhin's published
+Proposition), though not elementary — the elementary fragment
+above keeps its interest, and the rigs of other odd m, for which
+the corpus holds no effective log2(m) analogue, stay
+external-conditional as recorded above.

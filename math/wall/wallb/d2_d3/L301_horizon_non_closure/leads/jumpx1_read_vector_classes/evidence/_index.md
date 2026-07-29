@@ -9,17 +9,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:21:19Z
-updated: 2026-07-27T12:21:19Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/evidence
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/_index|..]]
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/evidence/main.py|main.py]]: The
-probe entry point: named checks for the closed form, the LTE
-identities, the C(eps, v) partition and maximality, and the
-odd-t-only literal; writes a structured class table to output/.
+[[wall/wallb/d2_d3/L301_horizon_non_closure/leads/jumpx1_read_vector_classes/evidence/main.py|main.py]]:
+The probe entry point: named checks for the closed form, the LTE identities,
+the C(eps, v) partition and maximality, and the odd-t-only literal; writes a
+structured class table to output/.
 
 ***
 

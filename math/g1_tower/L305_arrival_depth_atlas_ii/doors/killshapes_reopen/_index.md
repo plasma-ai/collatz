@@ -5,8 +5,8 @@ desc: |
   unexecuted kill shapes -- the (v, m) moving-window pinch and the
   ch-1 price-gap push -- refunded by new currency: L328's certified
   u = 1 kill line (threshold collapse 2^11803 -> 2^295), the DL
-  mantissa ledger with DL-5 all-ones repulsion, and the Tier-1
-  landing of the run-ledger family (L265/L266). Funding verdict
+  mantissa ledger with DL-5 all-ones repulsion, and the landing
+  of the run-ledger family (L265/L266). Funding verdict
   with binding caveats; every fenced conclusion of the atlas stands
   as a consumable input, never relitigated.
 tags: []
@@ -87,9 +87,10 @@ pass added: consecutive deep points (v >= 2) never form a germ
 return (L378, unconditional), read jointly with the frozen bank and
 DL-5 as a pincer -- the germ face is polynomially thin and never
 consecutive above the certified threshold; consecutive-scale events
-are entirely bank-face. That read was a single-pass result with
-dual verification pending at record time; it is carried here as a
-constraint candidate, not a proved plank.
+are entirely bank-face. L378 stands proved at tier 1,
+unconditional; only the joint pincer read -- L378 composed with
+the frozen bank and DL-5 -- is carried as a constraint candidate,
+not a minted plank.
 
 **What this door is not.** Reopening is a funding verdict, not a
 mathematical result: nothing here asserts a kill, a closure, or a

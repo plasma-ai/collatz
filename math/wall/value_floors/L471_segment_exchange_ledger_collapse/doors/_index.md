@@ -18,8 +18,8 @@ updated: 2026-07-24T00:04:16Z
 The cap-3 exchange analogue: a seam lemma and closure theorem at depth cap 3,
 which would collapse the cap-3 reader hunt onto the lag multiset as at cap 2.
 The floor direction stands (L472), but the cap-3 clause inventory beyond the
-ramp -- the seam-signature source -- is uncommitted sibling terrain, and nothing
-downstream consumes the closure. Dormant.
+ramp -- the seam-signature source -- is uncommitted sibling terrain, and
+nothing downstream consumes the closure. Dormant.
 
 ***
 

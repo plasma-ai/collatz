@@ -51,6 +51,6 @@ S_W(m)) and C2 = 8 stated / 3 observed (S_W'); Ax-P on S_W' and
 S_W(m); the floor(N/5) and (1 - 1/(2m)) N - 4m bad-set counts; and
 the logarithmic-density certificate e^8 >= 2000 (integers) plus
 H_2000 >= 8 (exact rationals). The m = 3 instance runs end-to-end
-always; --full adds m = 7 and the N = 10^4 count sweeps. Runtime
+always; --quick drops m = 7 and the N = 10^4 count sweeps. Runtime
 ~0.1 s (--quick) / ~1 s (default); deterministic; exit 0 iff every
 check passes.

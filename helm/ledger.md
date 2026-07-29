@@ -1,8 +1,9 @@
 ---
 name: ledger
 desc: |
-  Budget position: ceiling, armed lanes, and the current totals.
-  Single writer; current totals only.
+  Budget position and the mandate ledger: ceiling, armed lanes, current
+  totals, and every grant in the sponsor's own words. Single writer;
+  present state only.
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
@@ -11,8 +12,8 @@ updated: 2026-07-24T21:05:27Z
 
 # ledger
 
-Budget position. Single writer: the captain; current totals only — history is
-git's job. Figures in USD.
+Budget position and the mandate ledger. Single writer: the captain; present
+state only — history is git's job. Figures in USD.
 
 ## Ceiling
 
@@ -21,6 +22,11 @@ campaign sails under the full program ceiling. **The goal is to solve for under
 50,000** — the ceiling is the wall, never the aim. Captain-side orchestration
 (sub-agents, panels) is sponsor-covered separately and does not draw on this
 ledger.
+
+## Mandates
+
+Nothing in force. The solve mandate's grant lands here verbatim, with its scope,
+on the sponsor's go.
 
 ## Armed
 

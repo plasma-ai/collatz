@@ -38,10 +38,10 @@ this door.
 Walled door: the refutation program against the cycle-reduction theorem and its
 procedure — dual independent deciders on seeded fuzz, from-scratch witness
 re-verification, exhaustive exact-length sweeps behind every VALID verdict, and
-adversarial families at each edge of the case analysis (near-critical convergent
-cycles, the 95-length pump, the q - 1 boundary, pure-cycle and empty-word
-acceptors). Walled by the complete minimal-word case analysis; every attack
-agrees with the theorem.
+adversarial families at each edge of the case analysis (near-critical
+convergent cycles, the 95-length pump, the q - 1 boundary, pure-cycle and
+empty-word acceptors). Walled by the complete minimal-word case analysis; every
+attack agrees with the theorem.
 
 ***
 

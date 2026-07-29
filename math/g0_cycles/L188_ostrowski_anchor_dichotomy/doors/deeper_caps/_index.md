@@ -28,3 +28,16 @@ enclosure precision -- the evidence's ladder builder escalates
 precision automatically, so the extension is a matter of runtime, not
 of new mathematics. Dormant because no consumer has needed a
 deeper cap.
+
+Most of that ladder already stands on record one area over:
+[[g1_tower/L376_no_u1_return_pw/_index|L376's evidence certifies the
+continued fraction of log2 3 through index 530 from an exact
+enclosure (dual-bracket agreement), pinning q_217 > 10^100 at 107
+digits]] -- three-hundred-plus certified terms past this door's
+202-term fence. Terms and convergents are exactly what that run
+certifies; the per-index sign certification is the one ingredient
+named above that L376's card does not state. A reopening therefore
+starts by running this claim's ladder builder against that record
+rather than from scratch. No consumption is recorded -- the edge
+asserts supply for a dormant program, and committed outputs are
+verified only by re-running.

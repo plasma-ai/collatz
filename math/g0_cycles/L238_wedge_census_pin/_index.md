@@ -3,12 +3,12 @@ name: g0_cycles/L238_wedge_census_pin
 desc: |
   L238 (certified wedge census pin): the complete list of exponent
   pairs (K, A) available to an m-cycle above the floor X0 = 2^71 - 1
-  is, for m = 92..105, exactly 7/18/35/60/103/173/282/453/737/1187/
-  1903/3044/4868/7795 cells -- 20,665 total, growth -> delta, the
-  m = 92 row exactly seven -- by certified-complete enumeration
-  (D1/D2-repaired), two implementations cell-for-cell. Conditional
-  on the wedge's graded inputs, consumed as printed. Proved; map:
-  shortcut C.
+  is, for m = 92..105, exactly
+  7/18/35/60/103/173/282/453/737/1187/1903/3044/4868/7795 cells --
+  20,665 total, growth -> delta, the m = 92 row exactly seven -- by
+  certified-complete enumeration (D1/D2-repaired), two
+  implementations cell-for-cell. Conditional on the wedge's graded
+  inputs, consumed as printed. Proved; map: shortcut C.
 tags: []
 sources: []
 id: L238

@@ -164,7 +164,8 @@ exact integers up to 16.4-million-bit operands at the mega rung.
 Four independent fresh-context adversarial passes re-derived every
 clause by hand and re-certified on disjoint implementations, zero
 mathematical defects; that history is recorded here as provenance
-only -- the tier recorded is the author's.
+only and warrants nothing -- the row's tier is carried by the
+independent campaign recorded below.
 
 **Fences.** Nothing here touches M1 (the general-pair zero-window and demand
 package remains a named hypothesis of the composed closure -- see the
@@ -259,9 +260,12 @@ evidence.
 **Next:**
 
 1. [[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
-   -- an independent verification pass at
-   [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441]] is the
-   whole remaining cost of the canonical-core composed closure.
+   -- the verification pass the door owes is recorded:
+   [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 stands
+   at tier 1, its refutation campaign re-deriving Lemma S, Lemma D, and
+   Theorem L with the exact per-scale sweep]]; the remaining cost of the
+   canonical-core composed closure is cashing that grade into a statement of
+   record.
 2. [[g2_divergence/z/L363_rotation_constant_budget/doors/m3_full_family/_index|m3_full_family]]
    -- start with M3-b's unmeasured longest-run probe (the cheaper branch; M3-a's
    CF-growth clause is open Diophantine terrain).

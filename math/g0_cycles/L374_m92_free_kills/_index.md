@@ -173,7 +173,8 @@ folded into Standing. The two honest residuals are:
 1. The floor buy: every spine window top satisfies
    X*_j(94) < 2^74 - 1 exactly, so a verified floor at 2^74 - 1
    retires the whole m = 94 spine duty at once — the same purchase
-   RC-0 prices.
+   [[g0_cycles/L367_rc0_statement/doors/h_2e74_purchase/_index|RC-0
+   prices on its h_2e74_purchase door]].
 2. Return-time mathematics on the wide-cell residual's orbit
    statistics — the alpha ~ 0.31 tails show drain-by-certificate has
    unbounded marginal cost, so only a window-wide inequality closes

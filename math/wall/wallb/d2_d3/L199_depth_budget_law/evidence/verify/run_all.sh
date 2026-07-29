@@ -12,8 +12,8 @@
 # evidence verbatim from the pinned bytes (reproducibility notes are
 # claims).
 #
-# Rerun from a clean checkout of this branch:
-#   bash .fractal/presail.collatz.wallb.verify_l199/attacks/run_all.sh
+# Rerun from a clean clone of this repo:
+#   bash math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh
 set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

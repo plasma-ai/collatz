@@ -15,8 +15,8 @@ q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
    at the tight cells up to O = 13 (quick) plus the full
    C(26,17) = 3,124,550-word brute at (17, 27) and the
    C(29,19) = 10,015,005-word full-wall brute at (19, 30) (full
-   mode; run-once-recorded in output/); uniqueness under the ramp
-   set alone at every odd O in 1..29.
+   mode); uniqueness under the ramp set alone at every odd O in
+   1..29.
 3. The funded tight ladder, exact: dead at EVERY odd O <= 15, alive
    at O = 17..23, slope certificate 15376 > 13448 (upward closure).
 4. WD2 threading at the ladder cells (17,27), (19,30), (21,33),

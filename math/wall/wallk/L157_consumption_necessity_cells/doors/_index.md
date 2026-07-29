@@ -26,7 +26,7 @@ classification first.
 ***
 
 One open door: the claim's own kill test. There are no walled or
-dormant approaches to record -- the theorem is young and its honest
-attack surface is exactly the door above, kept open so that every
-future candidate refutation is triaged against the documented
-smuggling shapes before it is believed.
+dormant approaches to record -- the theorem's honest attack
+surface is exactly the door above, kept open so that every future
+candidate refutation is triaged against the documented smuggling
+shapes before it is believed.

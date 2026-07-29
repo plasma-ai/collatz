@@ -320,7 +320,7 @@ forcing agreement exactly A), and the twin-gate walk (exact closure
 j = 0 for the three realized 3n-1 cycles inside their mirrored
 windows). Runtime ~0.2 s both modes; exit 0 iff all checks pass.
 
-Grade: **PROVED given the stated chain (conditional reduction)**,
-recorded by its author at tier 0. Nothing on this page excludes any
-wedge point; the m = 92 corner remains open as the word-realization
-statement, now at one bit of analytic slack.
+Grade: **PROVED given the stated chain (conditional reduction)**.
+Nothing on this page excludes any wedge point; the m = 92 corner
+remains open as the word-realization statement, now at one bit of
+analytic slack.

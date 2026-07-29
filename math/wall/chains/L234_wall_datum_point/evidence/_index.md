@@ -26,7 +26,7 @@ sigma-ray closed form and rate, pole separation with the forced letter flip,
 the K1-K4 truth tables (anchoring, port depth zero, blind reconstruction), the
 ord_{2^j}(3) calibration, the twin involution, the tower identity along
 forward segments (q in {3, 5, 9}, both signs), and the closed-chain
-specialization on the three small cycles. ~1 s quick, ~8 s full.
+specialization on the three small cycles. ~0.2 s quick, ~0.5 s full.
 
 ***
 

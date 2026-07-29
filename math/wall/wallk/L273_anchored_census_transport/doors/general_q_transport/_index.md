@@ -46,3 +46,18 @@ a standard condition, but its density and structure along q are not
 recorded here); and any consumer. Nothing is wrong with the route;
 nobody has pushed it. The claim page asserts q = 3 only, plus the
 fence facts.
+
+A prospective consumer of the classification stands on the
+divergence board: the same predicate at the S-unit conductors
+D = |2^A - 3^K| is the twin-split criterion of
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568's BOTH
+SIGNS clause -- twin and plus data split iff -1 is not in <2> mod
+D]], and its windowed-minimum door's sign economy prefers exactly
+the sign-blind side of the fence. The prime rungs among those
+conductors (D = 5 and 13 are certified rungs) sit
+directly in the per-q domain; at the composite ones the
+classification reaches them through their prime
+factors, where the condition is "ord_p(2) even" and
+[[g0_cycles/L73_divisor_lattice_structure/_index|L73's Legendre
+case table for primes p | 2^a - 3^b]] evaluates it one-sidedly
+((2|p) = -1 forces it). One classification pays both walls.

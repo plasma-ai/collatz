@@ -170,7 +170,7 @@ Load-bearing for (b)-(c)'s mechanism:
 [[g2_divergence/c1/L36_child_count_identity/_index|L36]] (child
 enumeration, closed-form totals, class-walk cycle, closure
 obstruction) -- consumed, and re-validated against brute force in
-the evidence rather than trusted blind. Channels (a) and (d) are
+the evidence rather than taken as given. Channels (a) and (d) are
 self-contained (exact witness + exhaustive enumeration).
 [evidence/main.py](evidence/main.py): 47 checks quick (~2 s), 49
 full (~2-4 min; x = 10^6 sweeps); exact integer arithmetic

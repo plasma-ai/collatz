@@ -1,0 +1,160 @@
+---
+name: g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/stratum_closure_chain
+desc: |
+  Open lead: four links in strict cost order close the width-L3
+  zero-entropy stratum at both wall doors pricing it. Link 1, zero
+  cost: L363's m1 door owes verified grade on this claim, and the
+  recorded tier-1 warrant meets it -- the composed canonical-core
+  closure is statement work only. Link 2, compute: (R-a)'s
+  sufficient form re-run over L188's 202-term ladder. Link 3,
+  mathematics: (R-b) at absolute F0 from L381's SEP plus Slater
+  timing. Link 4: L328 meets pinch_pipeline's reopening ask.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/stratum_closure_chain
+
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/_index|..]]
+
+***
+
+**Status: open.** A chain identification: four links in strict order of cost,
+every endpoint a recorded row read at its recorded standing, composing toward
+the closure of the width-L3 zero-entropy stratum — two of the wall doors
+pricing this face moved by one chain.
+
+**The observation.** Four links, ordered by what each costs.
+
+*Link 1 — zero cost, an uncashed door condition.* The
+[[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|m1_general_pair_debt
+door of L363 prices the composed canonical-core closure as verification debt —
+"what is owed is verified grade on that claim, not a derivation" — and itself
+records the grade as standing and uncashed]]: this claim's standing prose
+carries the tier-1 warrant (an independent fresh-context refutation campaign
+re-derived Lemma S, Lemma D, and Theorem L in full, exact per-scale sweep
+included, and failed to refute), which is exactly the condition the door
+names. The composed per-scale canonical-core closure — no integral T-orbit
+with window values <= 2^b0 walks the canonical word's shifted window, every
+b0, at rungs the A = 3 additive availability serves — is therefore mintable
+with zero new mathematics:
+[[g2_divergence/z/L363_rotation_constant_budget/_index|L363 supplies the
+constants side, the rotation-constant budget at A = 3 strict]], this claim
+supplies the lemma package ([_proof.md](../../_proof.md)), and
+[[g2_divergence/z/L362_zk_fence_sentence/_index|L362 holds the qualitative
+fence sentence — all intercepts, tail level, no effective content — whose
+effective gamma = 0 face the minted closure would state]].
+
+*Link 2 — compute.* The
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/doors/r_a_canonical_availability/_index|r_a_canonical_availability
+door]]'s recorded sufficient form h' >= max(h + b0 + 6 - floor(log2 q'),
+2h - q + 6) is per-rung arithmetic in the convergent quadruple (h, q, h', q')
+alone — Lemma D's chord/tangent bound never forms the deep rungs' ~10^95-bit
+integers — and
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's evidence already
+carries the exact certified 202-term CF ladder of log2 3, convergents to
+q ~ 1e95, sign pattern included, with per-anchor and even-site floors exactly
+attained across it]]. Re-running the exact-integer sweep there extends
+availability from b0 = 23683 to every scale the 202 rungs' arithmetic serves.
+The sibling
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/deep_rung_certification/_index|deep_rung_certification
+lead carries this link's navigation in full]].
+
+*Link 3 — the one genuinely mathematical step.* (R-b) — and the offset-supply
+half of
+[[g2_divergence/z/L363_rotation_constant_budget/doors/m3_full_family/_index|L363's
+m3_full_family door, whose M3-a branch names verbatim the same absolute-F0
+clause]] — at an absolute F0. Three supplies compose.
+[[g1_tower/L381_u2_collar/_index|L381's LEMMA SEP — for irrational alpha,
+every real beta, and every level k, at most one integer O in [0, q_{k+1}) has
+||O alpha - beta|| < theta_k/2 — held at tier 1 on its live page]] caps the
+fine defects at one per CF level uniformly in the intercept. Slater's
+return-time theorem (Noel B. Slater, "Gaps and steps for the sequence
+n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967) 1115-1123 — tier-0
+literature context, held nowhere in-tree) carries the every-gamma uniformity
+the door demands, with the
+[[library/dynamics/symbolic/_index|Alessandri-Berthe survey held on the
+symbolic-dynamics shelf — Pascal Alessandri and Valerie Berthe, "Three
+distance theorems and combinatorics on words", Enseign. Math. (2) 44 (1998)
+103-132 — as the three-distance citation base]]. And the Ostrowski margin
+bookkeeping stands certified in g0/g1:
+[[g0_cycles/L187_rung_sum_completeness/_index|L187's exactly-additive
+sub-eps* margin decomposition]], L188's floor tables (linked at link 2),
+[[g1_tower/L217_ostrowski_battery_negative/geography|L217's geography slice,
+which pins three-distance necessity of first entrances on the record
+family]], and
+[[g0_cycles/L46_records_are_rungs/_index|L46's records-are-rungs
+identification, tying the margin's record set to exactly the
+convergent/semiconvergent ladder the availability arithmetic serves]]. The
+test bed is in place: the
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing
+door]]'s engineered 12-cell intercept battery (measured best-rotation defects
+<= 4, zero ambiguous letters). Four sibling leads carry the pieces —
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/sep_intercept_supply/_index|sep_intercept_supply,
+the counting machinery]];
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/slater_return_times/_index|slater_return_times,
+the return-time shape]];
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/ostrowski_floor_transport/_index|ostrowski_floor_transport,
+the floor arithmetic]];
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/record_family_timing/_index|record_family_timing,
+the geography]] — and this link is their composition into one step: the step
+that converts links 1-2 from per-canonical-word to all intercepts at every
+served scale.
+
+*Link 4 — cash-out on the wall's separator inventory.*
+[[wall/strips/L321_twin_strip_finiteness/doors/pinch_pipeline/_index|L321's
+pinch_pipeline door names the width-L3 mechanical/Sturmian stratum as the
+walled route's surviving rigidification target, states its sole ask — an
+effective irrationality measure for L3 — and records the ask met in-corpus]]
+by [[g1_tower/L328_rhin87_effective_measure/_index|L328's EIM(14.3, 360, 1),
+the certified two-sided strict bound |L3 - m/o| > 1/(360 o^14.3), no
+exceptional denominator]], with the re-pricing correction (a measure serves
+the availability search bound, never the CF-growth lower clause) carried on
+this claim's availability door. What that wall door names as the remaining
+cost of all-scale rigidification — the z-lane residue plus the M1
+verification leg — is exactly what links 1-3 discharge, so the pinch route's
+surviving width-L3 rigidification residue routes into the z-lane the chain
+closes instead of standing as an unmet external want.
+
+**Where it points.** Both wall doors pricing this face.
+[[wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale/_index|The F3 = G2'-Z
+all-scale lock, whose decomposition into (R-a) rung availability plus (R-b)
+uniform-intercept timing is exactly links 2 and 3]] closes at every served
+scale and every intercept; and the bottom shell of the pinch terrain
+rigidifies at [[wall/strips/L321_twin_strip_finiteness/_index|L321, whose
++1-only pinch face is where the width-L3 stratum lives]]. Landing order is
+the cost order: links 1-2 are free and compute and land regardless; link 3
+alone is new mathematics, and it alone converts the closure from the
+canonical word to all intercepts; link 4 cashes the whole result on the
+wall's separator inventory.
+
+**What it rests on.** The endpoint pages as they stand: the two door
+conditions read verbatim (m1_general_pair_debt's "verified grade",
+pinch_pipeline's "effective irrationality measure for L3"); this claim's
+statement with its named residual (R-a)/(R-b) and its standing prose; L363's
+budget and its two doors; L362's fence sentence; L381's SEP, L188's ladder
+and floors, L187, L217, and L46 at their recorded standings; L328's measure.
+The dependency direction is safe: the g0/g1 supplies (L46, L187, L188, L217,
+L328, L381) consume nothing from g2/z, so a chain built on them preserves the
+acyclicity this claim's verification recorded, and L363 already consumes L328
+as the budget's effectivity companion — no edge flows back.
+
+**What would upgrade it.** Four recorded upgrades, one per link, in the cost
+order: (1) mint the composed canonical-core closure as its own claim citing
+this claim's recorded warrant — statement work only, and the minted row owes
+its own grade; (2) run the (R-a) exact-integer ladder sweep over L188's 202
+rungs and record the served scales; (3) derive the SEP-based absolute-F0
+defect bound at general gamma and test it against the 12-cell battery; (4)
+file the re-pricing note on L321's pinch_pipeline door recording that its
+named remaining cost is discharged by the chain. Any single link landing
+files as its own claim or note and sharpens this lead; link 3 landing
+promotes the chain from possibility to closure.
+
+**Fence.** Navigation and possibility only: nothing here moves standing,
+asserts a tier beyond what the cited pages record, mints the closure, or
+reopens the walled pinch route — pinch_pipeline stays walled, and its
+recorded correction travels with any re-pricing; literature stays tier-0
+context; every citation above is read at its recorded standing.

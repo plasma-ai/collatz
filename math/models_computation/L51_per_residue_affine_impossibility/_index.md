@@ -88,8 +88,7 @@ non-monotone and non-periodic; this claim closes the minimal
 syntactic family those forcings leave open: trajectories affine in
 n with coefficients keyed on finitely many residue classes. The
 kill is uniform in the modulus -- one statement empties the whole
-mod-M ladder, where the mod-2 instance had previously been decided
-by
+mod-M ladder, where the mod-2 instance had previously been decided by
 [[models_computation/L43_affine_measure_unsat/_index|L43]]'s
 exact cone computation and each further modulus would
 otherwise have needed its own machine run. The mechanism is worth

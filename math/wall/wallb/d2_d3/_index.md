@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-28T00:06:26Z
+updated: 2026-07-29T04:36:38Z
 ---
 
 # wall/wallb/d2_d3
@@ -30,53 +30,52 @@ map: T, q = 3.
 L196 (door-2 bar-FAIL, s1 with c < 1): for every rational c in (0, 1) there is
 NO growing-window certificate (R, delta > 0, n0) for k(x) = floor(c log2 x) in
 the MARF class over (m, U_PRIMARY). Four families (anchor, jump-x1, descent,
-jump-x) force four exact rows; a Farkas combination symbolic in c cancels B1 and
-B0 and yields alpha <= 0 and alpha > 0 — contradiction, uniform in n0. Proved;
-map: T, q = 3.
+jump-x) force four exact rows; a Farkas combination symbolic in c cancels B1
+and B0 and yields alpha <= 0 and alpha > 0 — contradiction, uniform in n0.
+Proved; map: T, q = 3.
 
 [[wall/wallb/d2_d3/L197_entry_blindness/_index|L197_entry_blindness/]]: L197
 (door-2 bar-FAIL, s2/s2a): the self-referential schedules die of
-entry-blindness. s2 (k(x) = c nu2(x+1)) is degenerate — every even x gets window
-0 and Delta R = 0 > -delta. The repair s2a (k(x) = a + c nu2(x+1)) fails at all
-nine mechanized (a, c) cells: every jump family enters at potential 0, so the
-window is FIXED = a exactly where growth had to pay, and the fixed-window kill
-fires at every scale. Proved; map: T, q = 3.
+entry-blindness. s2 (k(x) = c nu2(x+1)) is degenerate — every even x gets
+window 0 and Delta R = 0 > -delta. The repair s2a (k(x) = a + c nu2(x+1)) fails
+at all nine mechanized (a, c) cells: every jump family enters at potential 0,
+so the window is FIXED = a exactly where growth had to pay, and the
+fixed-window kill fires at every scale. Proved; map: T, q = 3.
 
 [[wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198_coupled_perk_sweep/]]:
-L198 (the per-K duty row, coupled reading): the anchor family's coupled sequence
-(t, K = k(x_0)) evaluated against each traversed K's kill cone, K <= 24 exact
-and symbolic beyond. c = 1/2: every K traversed twice, deep, realizing the
-fixed-K climb base exactly — FAIL. c = 1: every K traversed once at the shallow
-edge t = K+1, response = C1 base + LTE reads — survival satisfiable inside the
-forced alpha = 0 cone. c = 2: overshoot, no coupled instantiation exists.
-Proved; map: T, q = 3.
+L198 (the per-K duty row, coupled reading): the anchor family's coupled
+sequence (t, K = k(x_0)) evaluated against each traversed K's kill cone, K <=
+24 exact and symbolic beyond. c = 1/2: every K traversed twice, deep, realizing
+the fixed-K climb base exactly — FAIL. c = 1: every K traversed once at the
+shallow edge t = K+1, response = C1 base + LTE reads — survival satisfiable
+inside the forced alpha = 0 cone. c = 2: overshoot, no coupled instantiation
+exists. Proved; map: T, q = 3.
 
-[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: TIER 1 — independent fresh-context verification; refutation failed
-and the whole-statement contract was met. L199 (depth-budget law):
-for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
-T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
-word plus endpoint congruence mod 2^d meets every block iff
-k + d <= n - 1; past the boundary at most one sporadic member per
-scale. At the c = 1 horizon the budget is zero: L167's jump
-directions are class-unrealizable. Map: T, q = 3.
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: TIER
+1 — independent fresh-context verification; refutation failed and the
+whole-statement contract was met. L199 (depth-budget law): for every k, d >= 0,
+x mod 2^(k+d) |-> (k-window parity word, T^k(x) mod 2^d) is a bijection, so a
+class guaranteeing a length-k word plus endpoint congruence mod 2^d meets every
+block iff k + d <= n - 1; past the boundary at most one sporadic member per
+scale. At the c = 1 horizon the budget is zero: L167's jump directions are
+class-unrealizable. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200_beyond_horizon/]]: L200
-(beyond-horizon c > 1, parked): at c = 2 the window k0 = floor(2 log2 x) exceeds
-every start's pinnable bit budget — no residue class mod 2^B pins even the
-parity word of its own window once k0 > B (via L199's bijection). Both
-directions go vacuous: no class family can be built against the schedule, and no
-symbolic response exists for it. Parked as vacuous-not-live, not killed;
+(beyond-horizon c > 1, parked): at c = 2 the window k0 = floor(2 log2 x)
+exceeds every start's pinnable bit budget — no residue class mod 2^B pins even
+the parity word of its own window once k0 > B (via L199's bijection). Both
+directions go vacuous: no class family can be built against the schedule, and
+no symbolic response exists for it. Parked as vacuous-not-live, not killed;
 schedules with k(x) - log2 x -> +infinity inherit the verdict on the excess
 steps. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: TIER 1 — independent fresh-context verification; refutation
-failed and the whole-statement contract was met. L201 (door-3
-anchor-family threshold table): every polynomial-in-log rate
-delta(x) = c/t(x)^p still contradicts MARF schedule-validity on
-the anchor (CLIMB) family alone; the exact survival boundary of
-the anchor face is the correction scale Theta(1/x) — a necessary
-ceiling with an achievable witness, not a sufficient class.
-Map: T, q = 3.
+[[wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: TIER 1
+— independent fresh-context verification; refutation failed and the
+whole-statement contract was met. L201 (door-3 anchor-family threshold table):
+every polynomial-in-log rate delta(x) = c/t(x)^p still contradicts MARF
+schedule-validity on the anchor (CLIMB) family alone; the exact survival
+boundary of the anchor face is the correction scale Theta(1/x) — a necessary
+ceiling with an achievable witness, not a sufficient class. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202_schedule_uniform_kill/]]:
 L202 (D3-UK, the schedule-uniform kill): for every MARF template (K, m, U) with
@@ -96,56 +95,56 @@ the base-family value test, the pure-gamma cycle kill, or a routing to the
 region door finishes. Lemma V (the family start-value formulas) is proved here.
 Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L246_chain_ledger/_index|L246_chain_ledger/]]: REFUTED AS STATED — the frozen law imports tier-0 rows L301 and
-L247. L246 (the chain ledger law): horizon windows compose, so
-delta-validity telescopes along hop chains; with alpha = 0
-(forced, L301) the length-r drop is bounded by boundary 2-adic
-reads plus osc(gamma) — on both-ends == 2 mod 4 chains by
-osc(gamma) alone, beta-free. Corollary: valid candidates funnel
-n0-high orbits linearly deep into the 2-adic roots of their
-negative forms. Map: T, q = 3.
+[[wall/wallb/d2_d3/L246_chain_ledger/_index|L246_chain_ledger/]]: REFUTED AS
+STATED — the frozen law imports tier-0 rows L301 and L247. L246 (the chain
+ledger law): horizon windows compose, so delta-validity telescopes along hop
+chains; with alpha = 0 (forced, L301) the length-r drop is bounded by boundary
+2-adic reads plus osc(gamma) — on both-ends == 2 mod 4 chains by osc(gamma)
+alone, beta-free. Corollary: valid candidates funnel n0-high orbits linearly
+deep into the 2-adic roots of their negative forms. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]: GATE B RESOLVED — the whole displayed row survived fresh-context
-attack and the obsolete stale marker is removed at tier 0. L247 gives
-a conditional kill of the horizon class s1 at c = 1: alpha != 0 dies by
-L558's qualified slope rows (JUMP_X1 on t == 3 mod 4), while alpha = 0
-dies if the F-a chain-supply hypothesis holds. The seven finite
-exhibits are unconditional; F-a itself remains open. Map: T, q = 3.
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247_shallow_chain_kill/]]:
+GATE B RESOLVED — the whole displayed row survived fresh-context attack and the
+obsolete stale marker is removed at tier 0. L247 gives a conditional kill of
+the horizon class s1 at c = 1: alpha != 0 dies by L558's qualified slope rows
+(JUMP_X1 on t == 3 mod 4), while alpha = 0 dies if the F-a chain-supply
+hypothesis holds. The seven finite exhibits are unconditional; F-a itself
+remains open. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]: GATE B RESOLVED — after L247 was verified first in the same batch, the
+[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]:
+GATE B RESOLVED — after L247 was verified first in the same batch, the
 whole displayed row survived fresh-context attack and the obsolete
 stale marker is removed at tier 0. L248 (growth-tied amortization): weak
 cones force alpha = 0 at c = 1 and alpha = B0 = B1 = 0 at c < 1; chain
 composition kills reading A unconditionally at c < 1 and conditionally
-on H_Fa at c = 1, while reading B dies by slope arithmetic. Open band:
+on H_Fa at c = 1, and reading B dies by slope arithmetic. Open band:
 reading-A'' correction corridor. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301_horizon_non_closure/]]: REFUTED AS STATED — the frozen part-(iii) proof and consequence
-consume tier-0 rows L199, L198, and L247. L301 (the horizon
-non-closure): at the horizon schedule k(x) = floor(log2 x) the
-four class-realizable recession families force alpha = 0, and
-the necessary-conditions cone is NONEMPTY — the fixed-template
-kill's LP closure cannot be reproduced through class families at
-c = 1. Not a validity statement: the class itself is dead
-(L247). Map: T, q = 3.
+[[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301_horizon_non_closure/]]:
+REFUTED AS STATED — the frozen part-(iii) proof and consequence consume rows
+L199, L198, and L247, all tier 0 at verdict filing. L301 (the horizon
+non-closure): at the horizon schedule k(x) = floor(log2 x) the four
+class-realizable recession families force alpha = 0, and the
+necessary-conditions cone is NONEMPTY — the fixed-template kill's LP closure
+cannot be reproduced through class families at c = 1. Not a validity statement:
+the class is conditionally dead on H_Fa (L247). Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558_horizon_non_closure_repair/]]: L558, successor to refuted L301: exact horizon-family
-responses with JUMP_X1 classified on its maximal parameter
-classes; the pure-alpha row is asserted only on one fixed class
-(in particular t == 3 mod 4). The necessary cone is nonempty,
-so the registered class-family closure does not transport to the
-horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
-L198 (tier 0) and L199 (tier 1), so its dependency audit is dual
-and no tier lift is filed. Map: T, q = 3.
-
-[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559_chain_ledger_repair/]]: L559 (quantifier-honest successor to L246): horizon-window
-validity telescopes along composable shortcut-map hop chains.
-Under the explicit hypothesis alpha = 0, the drop is bounded by
-endpoint 2-adic reads and osc(gamma), and both-ends-shallow
-chains leave only the oriented gamma budget. The seven committed
-finite exhibits are priced at their exact validity-point
-thresholds; they make no all-threshold or unbounded-chain claim.
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558_horizon_non_closure_repair/]]:
+L558, successor to refuted L301: exact horizon-family responses with JUMP_X1
+classified on its maximal parameter classes; the pure-alpha row is asserted
+only on one fixed class (in particular t == 3 mod 4). The necessary cone is
+nonempty, so the registered class-family closure does not transport to the
+horizon. Parts (i)--(ii) are self-contained; part (iii) consumes L198 (tier 0)
+and L199 (tier 1), so its dependency audit is dual and no tier lift is filed.
 Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559_chain_ledger_repair/]]:
+L559 (quantifier-honest successor to L246): horizon-window validity telescopes
+along composable shortcut-map hop chains. Under the explicit hypothesis alpha =
+0, the drop is bounded by endpoint 2-adic reads and osc(gamma), and
+both-ends-shallow chains leave only the oriented gamma budget. The seven
+committed finite exhibits are priced at their exact validity-point thresholds;
+they make no all-threshold or unbounded-chain claim. Map: T, q = 3.
 
 ***
 
@@ -172,7 +171,7 @@ read.
 | shape | schedule | verdict | rows |
 |---|---|---|---|
 | s1, c in (0, 1) | k(x) = floor(c log2 x) | bar-FAIL: four-family Farkas closure in direction form | [[wall/wallb/d2_d3/L196_four_family_farkas/_index\|L196]] |
-| s1, c = 1 (the horizon) | k(x) = floor(log2 x) | DEAD: chain-ledger kill; the scoped bar-PASS stands as a non-closure statement about the fixed-template kill's cone, and the class has no valid member | [[wall/wallb/d2_d3/L247_shallow_chain_kill/_index\|L247]], with [[wall/wallb/d2_d3/L301_horizon_non_closure/_index\|L301]] and [[wall/wallb/d2_d3/L246_chain_ledger/_index\|L246]] |
+| s1, c = 1 (the horizon) | k(x) = floor(log2 x) | CONDITIONALLY DEAD (on H_Fa): chain-ledger kill — alpha != 0 dies by L558's qualified slope rows, alpha = 0 dies if the F-a chain-supply hypothesis holds (F-a open), and the committed r <= 16 exhibits price unconditional budgets at their recorded thresholds; the scoped bar-PASS stands as a non-closure statement about the fixed-template kill's cone (L558) | [[wall/wallb/d2_d3/L247_shallow_chain_kill/_index\|L247]] with successors [[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index\|L558]] and [[wall/wallb/d2_d3/L559_chain_ledger_repair/_index\|L559]]; refuted [[wall/wallb/d2_d3/L301_horizon_non_closure/_index\|L301]] and [[wall/wallb/d2_d3/L246_chain_ledger/_index\|L246]] as history |
 | s1, c = 2 (and any k(x) - log2 x -> +infinity) | k(x) = floor(2 log2 x) | BEYOND-HORIZON, parked as vacuous, not killed: the window word exceeds every pinnable budget | [[wall/wallb/d2_d3/L200_beyond_horizon/_index\|L200]], via [[wall/wallb/d2_d3/L199_depth_budget_law/_index\|L199]] |
 | s2 | k(x) = c nu2(x+1) | bar-FAIL, degenerate: window 0 on every even start | [[wall/wallb/d2_d3/L197_entry_blindness/_index\|L197]] |
 | s2a | k(x) = a + c nu2(x+1) | bar-FAIL: entry-blindness — every jump family enters at potential 0, the window is fixed there, and the fixed-window kill fires at every scale | [[wall/wallb/d2_d3/L197_entry_blindness/_index\|L197]] |
@@ -192,12 +191,14 @@ and the fixed-template Farkas closure reasserts in direction form
 degraded but sufficient. Growth at the natural scale (c = 1)
 escapes the fixed-template kill and dies at the same moment: the
 climb gain k(log2 3 - 1) is paid only by zeroing the Archimedean
-atom (alpha = 0 forced, L301 — the fixed-template cone provably
-cannot close through class families there, by L199's depth-budget
-law), and alpha = 0 leaves a pure 2-adic/congruence functional
-that composed windows telescope to death — hop chains with both
-ends congruent to 2 mod 4 force r\*delta <= osc(gamma) at every
-length (L246, L247); the escape and the exposure are the same
+atom (alpha = 0 forced on L558's fixed JUMP_X1 class — the
+fixed-template cone provably cannot close through class families
+there, by L199's depth-budget law), and alpha = 0 leaves a pure
+2-adic/congruence functional that composed windows telescope to
+death — hop chains with both ends congruent to 2 mod 4 force
+r\*delta <= osc(gamma) (L559); H_Fa would supply such chains at
+every length, and the committed r <= 16 exhibits are
+unconditional (L247); the escape and the exposure are the same
 event, and the wall hit is the chain ledger, new, this door's
 contribution. Growth past the natural scale (c > 1) is not a
 candidate but a vacuity (L200). Two boundary mechanisms complete

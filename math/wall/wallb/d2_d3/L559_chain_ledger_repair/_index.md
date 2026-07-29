@@ -135,13 +135,15 @@ updated: 2026-07-27T19:29:21Z
 
 [[wall/wallb/d2_d3/_index|..]]
 
-[[wall/wallb/d2_d3/L559_chain_ledger_repair/_proof|_proof]]: Self-contained proof of L559: composable horizon windows
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_proof|_proof]]:
+Self-contained proof of L559: composable horizon windows
 telescope; alpha-zero endpoint bounds give the chain ledger;
 shallow reads cancel; the funnel budget is a rearrangement; and
 exact finite evidence prices every committed chain at the
 minimum of its validity points.
 
-[[wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/_index|evidence/]]: Exact evidence for L559: shallow pinning and the plus sign-site;
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/_index|evidence/]]:
+Exact evidence for L559: shallow pinning and the plus sign-site;
 seven rebuilt shortcut-map chains with every hop, endpoint, bit
 length, and validity minimum checked; the ledger and oriented
 budget; the finite threshold gap; a charter-map negative control;
@@ -149,7 +151,8 @@ and forward cross-validation. Quick (~0.1 s) checks r <= 5; full
 (~1.1 s) checks all exhibits through r = 16. Exit 0 means every
 named finite check passes.
 
-[[wall/wallb/d2_d3/L559_chain_ledger_repair/leads/_index|leads/]]: Leads on the chain-ledger repair: durable observations about the
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/leads/_index|leads/]]:
+Leads on the chain-ledger repair: durable observations about the
 committed exhibits' thresholds and where the all-threshold
 direction would have to be proved rather than exhibited.
 
@@ -167,7 +170,7 @@ is deliberately excluded from that minimum because validity is applied at
 
 The refuted horizon-cone row
 [[wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301 is context for why no
-derivation of that hypothesis is imported]], and the stale backward-construction row
+derivation of that hypothesis is imported]], and the backward-construction row
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247 is context for where an
 all-threshold construction would have to be repaired]]. Neither row is a
 premise of L559; `depends_on` is empty and the proof below re-derives only the

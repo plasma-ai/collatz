@@ -20,15 +20,15 @@ first for what this repository is.
 
   ```sh
   pipx install plasma-wiki
-  wiki trust --path math
   wiki update --path math && wiki lint --path math
   wiki update --path wiki && wiki lint --path wiki
   wiki update --path helm && wiki lint --path helm
   git config merge.wiki.driver "wiki _merge %O %A %B %L %P"
   ```
 
-  `wiki trust` runs once per clone, before any update or lint — it enables the
-  ledger hook, and git worktrees inherit the clone's trust.
+  `math/lemmas.md` regenerates only when `tools ledger` runs, never as a side
+  effect of a wiki sweep — run it after any claim edit, before
+  `wiki update --path math`.
 
 - **Tools** (the shared package, generators, reference linter):
 
@@ -59,15 +59,15 @@ ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`.
 3. **Timelessness.** Corpus pages state what is true and why — never what
    happened when. The past is git's; the present is `helm/` (captain only,
    pruned not appended); scratch is `tmp/` (git-excluded).
-4. **Trust by re-running.** Committed outputs carry zero evidentiary weight.
+4. **Verify by re-running.** Committed outputs carry zero evidentiary weight.
    Every claim's `evidence/main.py` exits 0 or the claim is not green.
 5. **Generated views are never hand-edited**: `math/lemmas.md`,
    `lean/Manifest.json`, index link rows — fix the source, regenerate.
 6. **Gates before commits.** Wiki roots: `wiki update` + `wiki lint` clean.
    Lean: `lake build` + `lake exe audit --check` green. Tools: pytest green.
-   Everything: `tools reflint` clean. Pre-commit clean outside `math/` and
-   `lean/`.
-7. **Claim ids** are `L<n>`, immutable, never reused; new ids mint from the next
-   unused integer (ledger lint enforces uniqueness).
+   Everything: `tools ledger --check` and `tools reflint` clean. Pre-commit
+   clean outside `math/` and `lean/`.
+7. **Claim ids** are `L<n>`, immutable, never reused; new ids mint from
+   captain-allocated blocks issued by radio (ledger lint enforces uniqueness).
 8. **No references to other worlds**: no machine-local paths, no session
    artifacts, no prior-campaign archives in committed content.

@@ -19,19 +19,19 @@ updated: 2026-07-24T04:58:24Z
 
 [[models_computation/L108_denominator_realization/doors/boundary_strip_structure/_index|boundary_strip_structure/]]:
 Dormant door: characterize the boundary strip (j < s or a < t) exactly. The
-claim carves it out — the strip contributes at most finitely many extra residues
-per M, computable per instance, with no rigidity and no pumping (a class can be
-met exactly once there). A closed-form description of the strip residues and of
-which classes are strip-only would sharpen (ii)/(iii) into a statement about ALL
-valid pairs; no consumer needs it.
+claim carves it out — the strip contributes at most finitely many extra
+residues per M, computable per instance, with no rigidity and no pumping (a
+class can be met exactly once there). A closed-form description of the strip
+residues and of which classes are strip-only would sharpen (ii)/(iii) into a
+statement about ALL valid pairs; no consumer needs it.
 
 [[models_computation/L108_denominator_realization/doors/generalized_word_classes/_index|generalized_word_classes/]]:
-Dormant door: the one interface assumption. (iv-b) consumes the certificate-word
-definition as an interface — a word is a parity PREFIX of the covered integer's
-orbit with the exact validity inequality 3^(a_p) < 2^|p|. If a consumer
-generalizes the word class (non-prefix words, relaxed validity, richer
-alphabets), (iv-b) must be re-derived against the generalized definition;
-(i)-(iii) are class-independent and survive any such change.
+Dormant door: the one interface assumption. (iv-b) consumes the
+certificate-word definition as an interface — a word is a parity PREFIX of the
+covered integer's orbit with the exact validity inequality 3^(a_p) < 2^|p|. If
+a consumer generalizes the word class (non-prefix words, relaxed validity,
+richer alphabets), (iv-b) must be re-derived against the generalized
+definition; (i)-(iii) are class-independent and survive any such change.
 
 [[models_computation/L108_denominator_realization/doors/refute_the_realization/_index|refute_the_realization/]]:
 Walled door: the adversarial re-verification program against L108 — independent

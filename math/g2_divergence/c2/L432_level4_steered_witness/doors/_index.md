@@ -27,10 +27,10 @@ successor move; no attack exists. Open.
 
 [[g2_divergence/c2/L432_level4_steered_witness/doors/plus_native_modelhood/_index|plus_native_modelhood/]]:
 Door on L432: construct a native eps = +1 steered unfolding cap instead of
-riding the L16 transport. The R1 size law at +1 sends s to (2s - 1)/3 < (2/3) s,
-so the size-floor induction that drives the -1 modelhood fails in direction; the
-analogous level-3 draft was refuted on exactly this point. Transport makes the
-route unnecessary for every stated consequence. Dormant.
+riding the L16 transport. The R1 size law at +1 sends s to (2s - 1)/3 < (2/3)
+s, so the size-floor induction that drives the -1 modelhood fails in direction;
+the analogous level-3 draft was refuted on exactly this point. Transport makes
+the route unnecessary for every stated consequence. Dormant.
 
 ***
 

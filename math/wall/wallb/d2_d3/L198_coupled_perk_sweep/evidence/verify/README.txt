@@ -5,10 +5,10 @@ verification of L198 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
 (branch `presail.collatz.wallb`, claim directory
 `math/wall/wallb/d2_d3/L198_coupled_perk_sweep/`).
 
-Rerun everything from a clean clone of this branch:
+Rerun everything from a clean clone of this repo:
 
 ```sh
-bash .fractal/presail.collatz.wallb.verify_l198/attacks/run_all.sh
+bash math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
 ```
 
 Exit 0 iff every leg passes. Requires `python3` and `git` on PATH; no

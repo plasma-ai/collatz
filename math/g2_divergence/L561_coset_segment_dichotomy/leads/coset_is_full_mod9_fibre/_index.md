@@ -20,11 +20,11 @@ updated: 2026-07-27T14:52:53Z
 
 [[g2_divergence/L561_coset_segment_dichotomy/leads/_index|..]]
 
-[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/_index|evidence/]]: Machine evidence for the full-fibre lead: exact set equality
-C_n = S_n on a declared conductor grid, the conductor-free order
-statistics at every rank, the counting identity, the pinned
-positions of the value 5, and the exact best-window table B(n,L)
-recomputed by block decomposition.
+[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/_index|evidence/]]:
+Machine evidence for the full-fibre lead: exact set equality C_n = S_n on a
+declared conductor grid, the conductor-free order statistics at every rank, the
+counting identity, the pinned positions of the value 5, and the exact
+best-window table B(n,L) recomputed by block decomposition.
 
 ***
 

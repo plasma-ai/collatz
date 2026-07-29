@@ -75,7 +75,7 @@ relocated from registry row L395 as quoted in L566; that in-tree page itself
 quotes the source registry at recorded standing.  The constructive entropy
 witness and the pin-ceiling lemma are not present here, so in this tree the
 claim's warrant lives OUTSIDE the tree.  L325 supplies the face/map
-vocabulary; L343, at tier 0, is cited only as the object of the non-transfer
+vocabulary; L343, at tier 1, is cited only as the object of the non-transfer
 fence.  No warrant is inferred from the fact that L566 already quotes the row.
 
 **How to verify.** Compare the three clauses and fence against L566's SAT

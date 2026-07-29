@@ -21,19 +21,19 @@ updated: 2026-07-24T04:58:24Z
 [[models_computation/L138_ms_localization_theorem/doors/margin_without_common_denominator/_index|margin_without_common_denominator/]]:
 Dormant door: the margin/Q corollary's converse needs the boundary image to
 admit a common denominator — a Q_{>=0}-valued MS certificate whose boundary
-values do not have one yields strictness but no uniform margin, so the cone-side
-margin normalization does not apply to it. Charting which boundary-shape classes
-escape the common-denominator hypothesis (and whether any usefully do) is open;
-nothing downstream needs it.
+values do not have one yields strictness but no uniform margin, so the
+cone-side margin normalization does not apply to it. Charting which
+boundary-shape classes escape the common-denominator hypothesis (and whether
+any usefully do) is open; nothing downstream needs it.
 
 [[models_computation/L138_ms_localization_theorem/doors/refute_localization/_index|refute_localization/]]:
 Walled door: the refutation program against the localization — rebuild both
 steppers independently from the 2-tag rule and hunt a segment where the
-inventory fails (a second strict row, a non-final strict row, a wrong target), a
-grid state whose run halts before a pure-a word, a construction step violating
-its row condition, or a defect in the E(5) cycle on the D' side. Walled by the
-claim's own _proof.md: the sub-row table is a complete case split of the parses,
-and every probe agrees.
+inventory fails (a second strict row, a non-final strict row, a wrong target),
+a grid state whose run halts before a pure-a word, a construction step
+violating its row condition, or a defect in the E(5) cycle on the D' side.
+Walled by the claim's own _proof.md: the sub-row table is a complete case split
+of the parses, and every probe agrees.
 
 ***
 

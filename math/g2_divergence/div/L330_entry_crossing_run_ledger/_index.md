@@ -64,7 +64,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-23T23:42:07Z
+updated: 2026-07-28T07:48:55Z
 ---
 
 # g2_divergence/div/L330_entry_crossing_run_ledger
@@ -78,11 +78,13 @@ never-skip ascents from distinct values, landing parity mod 3, and the
 conditional hover kill as a geometric sum with the 49/50 < 1 exponent
 certificate.
 
-[[g2_divergence/div/L330_entry_crossing_run_ledger/doors/_index|doors/]]: Doors
-of L330: three recorded routes against the ledger's residuals -- single-step
-transport (walled: exactly conservative), LP composition of counting capacities
-(walled: pigeonhole-only binding with an explicit 1.78x-headroom flow), and the
-drift dwell-cap mechanism (dormant: reaches capacity order only, mooted by the
+[[g2_divergence/div/L330_entry_crossing_run_ledger/doors/_index|doors/]]:
+Doors of L330: four recorded routes against the ledger's residuals
+-- single-step transport (walled: exactly conservative), LP
+composition of counting capacities (walled: pigeonhole-only binding
+with an explicit 1.78x-headroom flow), dwell-blind pricing (walled:
+judgment on the source kill pair), and the drift dwell-cap
+mechanism (dormant: reaches capacity order only, mooted by the
 residue-side closure).
 
 [[g2_divergence/div/L330_entry_crossing_run_ledger/evidence/_index|evidence/]]:

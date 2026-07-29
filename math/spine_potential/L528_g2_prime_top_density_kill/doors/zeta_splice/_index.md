@@ -35,6 +35,19 @@ and the open full-family leg. The zeta lane's exact bookkeeping
 explicit formula) is the same sentence restated as 2-adic
 bookkeeping.
 
+**Where the debt stands.** The verification-debt leg is the
+splice's M1 package, priced at
+[[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|L363's
+m1_general_pair_debt door]] and carried at
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441,
+whose page records a tier-1 warrant: an independent fresh-context
+campaign re-derived Lemma S, Lemma D, and Theorem L in full]]. The
+canonical-core composed closure therefore owes a statement of
+record rather than verification of its parts -- and minted, that
+composed row would still owe its own grade, the caveat rank 4
+carries below. The full mechanical family stays behind the open
+full-family leg.
+
 **Why rank 4.** The lane is self-contained and cheap to verify
 forward, but its closure pays only this front -- unlike the
 center gate -- and its composed sentence still owes independent

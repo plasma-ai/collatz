@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:25:00Z
-updated: 2026-07-23T17:25:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L230_w92_closing_price/evidence

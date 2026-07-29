@@ -30,8 +30,8 @@ orbit, gap coordinates, 2-adic run conditions, without closure -- forces spread
 bounds R(m) on minima profiles. L118 proves the joint local system is exactly
 one parity-word cylinder (one congruence class mod 2^n and nothing more) and
 every tower profile is realized at every scale, so no profile constraint exists
-at this layer; any constraint must consume the closure divisibility D | rho plus
-the size window.
+at this layer; any constraint must consume the closure divisibility D | rho
+plus the size window.
 
 [[g0_cycles/L117_rotation_identity_catalog/doors/norm_form_reading/_index|norm_form_reading/]]:
 Door (walled, prose judgment): read P(X) = prod (X - y_j) as a norm form over a

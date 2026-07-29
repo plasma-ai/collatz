@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-07-23T22:26:30Z
+updated: 2026-07-28T10:44:16Z
 ---
 
 # wall/adelic/L219_halo_law
@@ -66,6 +66,10 @@ window-distance formula vs direct maxima, the depth-blindness witness packages
 at s = 7..12, and the wild-prime O2 sweep (all 15 wild p <= 59 witnessed). Quick
 ~0.1 s, full ~0.3 s.
 
+[[wall/adelic/L219_halo_law/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the halo
+law. One directory per idea; tier-0 by construction.
+
 ***
 
 **Significance.** The valuation of the cycle-equation discrepancy is
@@ -92,7 +96,23 @@ exponentially thin residue class. The same identity in the pointed
 one-twin coordinates of
 [[wall/adelic/L218_adelic_dichotomy_void/_index|L218]] is the exact
 2-adic pinning of the dichotomy's residue; this page is the
-both-twins, all-of-Z_2 form.
+both-twins, all-of-Z_2 form. The d = +1 instance of the whole
+engine — isometry, fixed point, halo law, residue normal form — is
+also re-proved self-contained, as section-2 lemmas W1/W3/W4/W6 of
+[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+corner reduction theorem, which consumes the law only through its
+own in-page derivation]] (a re-derivation, not a dependency in
+either direction; the citation swap L239 fences would route its
+engine to this page). The single-word instance already stands
+on the cycle front: at d = +1, V = (1) — branch fixed point -1 —
+Theorem H reads v2(y + 1) as the agreement of y's parity word with
+1^infinity, and
+[[g0_cycles/L135_difference_lattice_autocorrelation/_index|L135's
+Part B derives exactly this at T-cycle run starts (v2(z_i + 1) = k_i,
+starts of runs of length >= k in the single class -1 mod 2^k),
+independently, from the run condition]]; its printed-provenance
+rider routes through this page's Bernstein–Lagarias attribution
+rather than the cycle-bound literature.
 
 **Conventions.** T_d is the signed shortcut map; step counts are
 shortcut steps. The twin here is indexed by the sign d directly, NOT
@@ -170,4 +190,9 @@ checked exactly.
    but proves nothing there).
 2. Commission the independent fresh-context verification campaign the
    tier ladder requires; the exhaustive legs give a verifier exact
-   replay targets.
+   replay targets, and
+   [[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+   tier-1 refutation campaign has already re-derived the d = +1
+   engine lemmas by hand and battery-tested them over all 510 words
+   of length <= 8 in exact arithmetic]] — ready-made material, never
+   a substitute for the fresh-context pass this page needs.

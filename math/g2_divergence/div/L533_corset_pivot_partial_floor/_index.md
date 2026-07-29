@@ -150,19 +150,19 @@ verified, this claim stands at tier 1.
 `presail.collatz.filings`) graded the contract-complete report of the
 isolated fresh-context verifier (label `verify_l533`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
-The verifier was charged to refute clauses (a)--(c), every constant, the hover discharge, and every
-fixed-slope and uniformity fence.  Its strongest attack
+The verifier was charged to refute clauses (a)--(c), every constant, the hover
+discharge, and every fixed-slope and uniformity fence.  Its strongest attack
 exhaustively tested every admissible band floor through block \(j=17\),
 recomputed the three \(C(a)\) caps by a disjoint exact-tail method, and
-attacked the \(a=3/4\) emptiness boundary; it found no counterexample and
-no proof gap.  The report verdict is **refutation-failed**, and the
-commissioner grades the report **pass**.  The adopted independent
-harness is preserved at
+attacked the \(a=3/4\) emptiness boundary; it found no counterexample and no
+proof gap.  The report verdict is **refutation-failed**, and the commissioner
+grades the report **pass**.  The adopted independent harness is preserved at
 [[g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|evidence/verify]].
 Clause (c)'s hover discharge and equivalence sentence consume L343(a) and
 L343(c), and L343(b)'s exact constant was independently re-derived by the
-adopted leg; every consumed premise now stands at tier 1.  L343 is graded and promoted ahead of this row in the same filing, and that
-order is part of this record.  The whole row therefore holds at tier 1.
+adopted leg; every consumed premise now stands at tier 1.  L343 is graded and
+promoted ahead of this row in the same filing, and that order is part of this
+record.  The whole row therefore holds at tier 1.
 
 ## Roadmap
 

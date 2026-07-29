@@ -13,9 +13,12 @@ updated: 2026-07-27T12:52:50Z
 
 ## False predicate
 
-The proposition explicitly asserts:
+The card's standing prose glosses the statement as:
 
 > The statement says without qualification that every quoted registry row is “not refiled in this corpus”; this includes source id L404.
+
+The statement's own operative sentence is “Rows quoted "registry row" are the
+source registry's, at recorded standing, not refiled in this corpus.”
 
 That is a predicate about this repository's registry, so one live counter-row
 is enough to refute it. The current tree supplies:

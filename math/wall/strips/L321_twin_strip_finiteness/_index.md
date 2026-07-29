@@ -132,7 +132,15 @@ same terrain; the strip language itself is sign-blind, and its width
 stratification (finite language below width L3, a mechanical/Sturmian boundary
 stratum at width exactly L3, positive entropy above) is context here, carrying
 no claim weight on this page — it is filed as
-[[wall/strips/L320_pinch_width_classification/_index|L320]].
+[[wall/strips/L320_pinch_width_classification/_index|L320]]. Beyond the word
+level, the boundary stratum's fate is the z lane's:
+[[g2_divergence/z/L362_zk_fence_sentence/_index|L362 closes the width-L3
+mechanical stratum at tail level — no integral orbit tail realizes any
+slope-1/L3 mechanical word, both signs, every intercept]] — and the
+pinch_pipeline door's stated reopening condition, an effective irrationality
+measure for L3, is met in-corpus by
+[[g1_tower/L328_rhin87_effective_measure/_index|L328's EIM(14.3, 360, 1)]];
+the door carries the re-pricing and the routing of the surviving residue.
 
 **Conventions.** The signed shortcut twins T_s and their
 generalizations T_{q,s} as in the statement; the shared tools
@@ -211,6 +219,17 @@ door carries the face's open problem.
    (r_min(L, B) -> infinity for some width): the door's obligation
    inventory prices the entry — any such floor must read sign data
    at unbounded germ scales.
-2. Revisit the walled pipeline only on its stated reopening
-   condition: an effective irrationality measure for L3, aimed at
-   the width-L3 mechanical stratum rather than periodic cores.
+2. Revisit the walled pipeline: its stated reopening condition —
+   an effective irrationality measure for L3, aimed at the
+   width-L3 mechanical stratum rather than periodic cores — is met
+   in-corpus by
+   [[g1_tower/L328_rhin87_effective_measure/_index|L328's
+   EIM(14.3, 360, 1)]], with the stratum's tail-level closure at
+   [[g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and the
+   effective per-scale face at
+   [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441]]
+   and
+   [[g2_divergence/z/L363_rotation_constant_budget/_index|L363]];
+   the door re-prices what the fired measure buys (availability
+   arithmetic, never the CF-growth lower-bound clause) and routes
+   the residue to the z-lane doors.

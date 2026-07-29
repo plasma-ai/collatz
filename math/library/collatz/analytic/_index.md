@@ -1,11 +1,14 @@
 ---
 name: library/collatz/analytic
 desc: |
-  Analytic reformulations of the 3x+1 problem: inverse-orbit generating
-  functions and their natural boundaries (Bell-Lagarias), and the
-  transfer-operator/functional-analysis reading of cycles and divergence
-  (Neklyudov), and the difference-inequality density bounds
-  (Krasikov-Lagarias).
+  Analytic reformulations of the
+  3x+1 problem: inverse-orbit generating functions and their natural
+  boundaries (Bell-Lagarias, with the Bell-Miles-Ward Polya-Carlson
+  dichotomy shelved beside it), the transfer-operator/functional-analysis
+  reading of cycles and divergence (Neklyudov), the density-bounds line
+  (Applegate-Lagarias I/II to the Krasikov-Lagarias x^0.84), Tao's
+  almost-all-orbits log-density theorem, and the Bernstein/Bernstein-Lagarias
+  2-adic conjugacy pair.
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
@@ -17,8 +20,8 @@ updated: 2026-07-25T02:49:47Z
 [[library/collatz/_index|..]]
 
 [[library/collatz/analytic/applegate_lagarias_1995_density_bounds_1.pdf|applegate_lagarias_1995_density_bounds_1.pdf]]:
-Applegate-Lagarias (1995), part I: tree-search density bounds -- pruned backward
-trees to depth 30 certify pi_a(x) >= x^0.65.
+Applegate-Lagarias (1995), part I: tree-search density bounds -- pruned
+backward trees to depth 30 certify pi_a(x) >= x^0.65.
 
 [[library/collatz/analytic/applegate_lagarias_1995_density_bounds_2.pdf|applegate_lagarias_1995_density_bounds_2.pdf]]:
 Applegate-Lagarias (1995), part II: Krasikov's difference inequalities as a
@@ -39,8 +42,8 @@ Bernstein (1994): the 3N+1 conjecture restated non-iteratively as Z^+ contained
 in Phi((1/3)Z), via the 2-adic permutation Phi.
 
 [[library/collatz/analytic/bernstein_lagarias_1996_conjugacy_map.pdf|bernstein_lagarias_1996_conjugacy_map.pdf]]:
-Bernstein-Lagarias (1996): the 3x+1 conjugacy map Phi with Phi o S o
-Phi^{-1} = T, studied through its induced permutations mod 2^n.
+Bernstein-Lagarias (1996): the 3x+1 conjugacy map Phi with Phi o S o Phi^{-1} =
+T, studied through its induced permutations mod 2^n.
 
 [[library/collatz/analytic/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|krasikov_lagarias_2003_bounds_difference_inequalities.pdf]]:
 Krasikov-Lagarias (2003): the x^0.84 density lower bound from systems of
@@ -48,8 +51,8 @@ difference inequalities -- the strongest unconditional bound of its kind.
 
 [[library/collatz/analytic/neklyudov_2021_functional_analysis_collatz.pdf|neklyudov_2021_functional_analysis_collatz.pdf]]:
 Neklyudov (2021): a composition/transfer-operator dictionary for Collatz --
-cycles and divergent trajectories as fixed-point classes, with an index bound on
-the number of cycles.
+cycles and divergent trajectories as fixed-point classes, with an index bound
+on the number of cycles.
 
 [[library/collatz/analytic/tao_2019_almost_all_orbits.pdf|tao_2019_almost_all_orbits.pdf]]:
 Tao (2019): almost all Collatz orbits attain almost bounded values in
@@ -179,9 +182,10 @@ abstract import whose exact quantifiers
 character_sum_import door mandates pinning from this paper]] before any
 load-bearing use. On the wall, [[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302
 classifies a self-contained reconstruction of the paper's mechanism behind a
-source fence]] -- cited from memory, the line-by-line audit that would retire
-the fence deliberately not claimed; this holding is what that audit would read
--- with
+source fence]] -- stale verification, not refuted: its terminal residue clause
+consumes refuted-as-stated L249, so the row warrants nothing until re-verified;
+cited from memory, the line-by-line audit that would retire the fence
+deliberately not claimed; this holding is what that audit would read -- with
 [[wall/wallb/d4_d5/L302_tao_mechanism/doors/sigma_variant_refinement/_index|the
 open sigma_variant_refinement door]] on the exceptional-set structure.
 Prospective beyond that:

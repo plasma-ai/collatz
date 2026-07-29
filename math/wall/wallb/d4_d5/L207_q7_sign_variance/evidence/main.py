@@ -32,7 +32,7 @@ What this checks
 6. q = 3 symmetry: 2 is a primitive root mod 3^r (r <= 6), the
    c = +1 criterion attains at every r <= 8, and the c = -1
    all-ones 1-loop 1 -> 1 (3 - 1 = 2) replays at r = 5.
-7. The point-coordinate identity of clause (v)(b):
+7. The point-coordinate identity of cross-reference (b):
    e(v) = nu_2(q v + c) = v_2(v + c/q) on a grid of odd v at
    q in {3, 7}, both signs (exact Fraction valuations).
 
@@ -190,7 +190,7 @@ def main():
                   v_final == 1 and word == [1] * 5
                   and rho_of_word(3, word) == bar_q(3, 5))
 
-    # -- 7. the point-coordinate identity of (v)(b) ---------------------
+    # -- 7. the point-coordinate identity of (b) -----------------------
     identity_ok = True
     for q in (3, 7):
         for c in (1, -1):

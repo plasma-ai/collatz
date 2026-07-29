@@ -78,8 +78,9 @@ timestamp; the `$ITER_REF` label; the central product; exactly one verdict --
 `REFUTED` / `SURVIVED` / `UNRESOLVED` / `NO-OP` -- and a concrete reason. No
 hedged middle: `REFUTED` names the defect precisely enough that the next PLAN
 can act on it; `UNRESOLVED` names what stays open and why; `SURVIVED` says "not
-refuted by this pass", never "verified". One addendum is legal -- the
-fingerprint below: a tokenless entry blocks the finish, never the commit.
+refuted by this pass", never "verified". Two later addenda are legal -- a
+REFUTED verdict's correction extension, then, last, the fingerprint below: a
+tokenless entry blocks the finish, never the commit.
 
 **A REFUTED label is corrected in the tracked files now.** When the verdict
 refutes what tracked text says -- an overstated label, a count the rerun
@@ -100,7 +101,10 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 The token hashes the claim-bearing surface -- the tracked project diff plus
-untracked project files, memory wiki and node tree excluded. COMMIT re-runs it
-AS RECORDED before the commit moves the surface -- a mismatch, like a missing
-token, blocks the finish, never the commit.
+untracked project files, memory wiki and node tree excluded. A product living
+under the node's own tree -- the verify profile's report and harness -- sits
+outside the hash: there the token certifies the corpus surface alone, and the
+report's post-audit integrity is the commissioner's to grade, never this
+gate's. COMMIT re-runs it AS RECORDED before the commit moves the surface -- a
+mismatch, like a missing token, blocks the finish, never the commit.
 ````

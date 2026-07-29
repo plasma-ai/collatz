@@ -7,7 +7,7 @@ window is k0(x) = floor(log2 x) = n - 1 for EVERY x in [2^(n-1), 2^n)
 
 Route: independent of the author's power-bracketing routine — k0 is
 computed as bit_length - 1 and then CERTIFIED by the exact integer
-bracket 2^k0 <= x < 2^(k0+1) (so the leg does not trust bit_length
+bracket 2^k0 <= x < 2^(k0+1) (so the leg does not assume bit_length
 semantics either); the iff with block membership is checked in both
 directions over FULL blocks at n in {2..14} and at boundary/interior
 points of large blocks n in {40, 64}.

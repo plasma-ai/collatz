@@ -24,7 +24,7 @@ enumerated INTO-1 chain in the completed window (6,303 chains at c = +1, 6,413
 at c = -1) with the mispaired-sign negative control, backward-BFS baselines
 B_1^+(r) = 2r and B_1^-(r) = r, the RX2 tower replayed step by step with
 sharpness and maximality controls, and the RX3 self-loop with its mod-9
-exclusivity scan. ~1 s, both modes identical.
+exclusivity scan. ~0.1 s, both modes identical.
 
 ***
 

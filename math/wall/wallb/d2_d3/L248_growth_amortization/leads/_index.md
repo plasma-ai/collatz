@@ -13,23 +13,22 @@ updated: 2026-07-28T00:06:26Z
 
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/_index|chain_supply_entropy_budget/]]: A priced supply obstruction against the correction corridor's
-chain half: the horizon hop's bitlen law bitlen(hop x) = L3*d +
-O(1) (exact, machine-checked) plus an entropy count of hop-word
-densities heuristically predicts a Theta(log bitlen) cap for
-both-ends-shallow chains at every shrink schedule — corrections
-in the corridor grow faster.
-Heuristic barrier, NOT a kill: the independence assumption is
-unproved. Also exposes ~11x constructor headroom that does not
+[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/_index|chain_supply_entropy_budget/]]:
+A priced supply obstruction against the correction corridor's chain half: the
+horizon hop's bitlen law bitlen(hop x) = L3*d + O(1) (exact, machine-checked)
+plus an entropy count of hop-word densities heuristically predicts a Theta(log
+bitlen) cap for both-ends-shallow chains at every shrink schedule — corrections
+in the corridor grow faster. Heuristic barrier, NOT a kill: the independence
+assumption is unproved. Also exposes ~11x constructor headroom that does not
 close the corridor.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/leads/plain_bar_subsumption/_index|plain_bar_subsumption/]]: A single-hop plain-bar certificate telescopes, along any chain whose
-intermediate hops stay above n0, into a Reading-A certificate at
-C = 0. So L248's fence-free (A, c in (0,1)) kill IMPLIES the plain
-bar's conclusion, widening it from registered rational c to every
-real c and from m in {0, 2, 4} to every m. Subsumption at statement
-level only: both proofs share the four-family machinery, so this is
-a refutation coupling, not independence.
+[[wall/wallb/d2_d3/L248_growth_amortization/leads/plain_bar_subsumption/_index|plain_bar_subsumption/]]:
+A single-hop plain-bar certificate telescopes, along any chain whose
+intermediate hops stay above n0, into a Reading-A certificate at C = 0. So
+L248's fence-free (A, c in (0,1)) kill IMPLIES the plain bar's conclusion,
+widening it from registered rational c to every real c and from m in {0, 2, 4}
+to every m. Subsumption at statement level only: both proofs share the
+four-family machinery, so this is a refutation coupling, not independence.
 
 ***
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:37Z
-updated: 2026-07-24T07:19:39Z
+updated: 2026-07-29T03:42:24Z
 ---
 
 # wall/wallb/d1/L322_reentry_toll/doors
@@ -17,12 +17,12 @@ updated: 2026-07-24T07:19:39Z
 [[wall/wallb/d1/L322_reentry_toll/_index|..]]
 
 [[wall/wallb/d1/L322_reentry_toll/doors/build_heads_p6/_index|build_heads_p6/]]:
-Open door: the second-germ consumption read (the build-heads ledger's P6 cell).
-Does a consumption battery of L333's type, extended to sign-reads, type this
-claim's v_2(x + 7) corridor pricing as a legitimate sign-read (CONSUMING) or as
-blind? The companion supercritical-sign cell (P5) was delivered CONSUMING (owner
-acceptance unrecorded -- settled-with-caveat); P6 is the remaining open cell. A
-typing/funding verdict, not a mathematical result.
+Open door: the second-germ consumption read (the build-heads P6 cell). Does a
+consumption battery of L333's type, extended to sign-reads, type this claim's
+v_2(x + 7) corridor pricing as a legitimate sign-read (CONSUMING) or as blind?
+The companion supercritical-sign cell (P5) was delivered CONSUMING (owner
+acceptance unrecorded -- settled-with-caveat); P6 is the remaining open cell.
+A typing/funding verdict, not a mathematical result.
 
 ***
 

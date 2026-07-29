@@ -10,7 +10,8 @@ marker. Exact displays always pass.
 Markdown-emphasis lead-ins and parenthesised equals are parsed deliberately.
 The only exclusions are the two semantic L148 fixture vectors, pinned by path
 and display text. Exponent-form displays are outside this rule and disclosed in
-``OUT_OF_SCOPE``; the current exact examples are ``27328/2^20 = 0.026062…``,
+``OUT_OF_SCOPE``; the current exact examples are
+``27328/2^20 = 0.02606201171875``,
 ``(3/2)^3 = 3.375``, and ``(347/10) 2^9 - 5 = 17761.4``.
 
 ``REGISTERED_IRRATIONAL`` separately pins and certifies the six irrational
@@ -403,13 +404,6 @@ REGISTERED_IRRATIONAL = (
         'two_log3_minus_three',
         '0.16992',
         'prefix',
-    ),
-    IrrationalExpectation(
-        'math/g2_divergence/z/L346_balanced_word_kill/lemma_package.md',
-        '2 L3 - 3 ≈ 0.16993',
-        'two_log3_minus_three',
-        '0.16993',
-        'approx',
     ),
     IrrationalExpectation(
         'math/g2_divergence/z/L346_balanced_word_kill/lemma_package.md',

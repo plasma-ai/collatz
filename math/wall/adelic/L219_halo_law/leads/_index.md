@@ -1,0 +1,35 @@
+---
+name: wall/adelic/L219_halo_law/leads
+desc: |
+  The claim's lead folder: durable graded observations on the halo
+  law. One directory per idea; tier-0 by construction.
+tags: []
+sources: []
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T13:01:53Z
+---
+
+# wall/adelic/L219_halo_law/leads
+
+[[wall/adelic/L219_halo_law/_index|..]]
+
+[[wall/adelic/L219_halo_law/leads/chim_wild_prime_cap/_index|chim_wild_prime_cap/]]:
+Open lead: Chim 2025 (J. Number Theory 266, two p-adic logarithms) bounds
+v_p(alpha1^b1 - alpha2^b2) with explicit constants and log B dependence. At
+(2, 3): an effective per-prime cap v_p(2^A - 3^K) <= C(p) log max(A, K) for
+every wild p >= 5 -- the terrain where L219's O2 door holds no law, L221's
+Form C(i) names a factorization black box, and L75's smoothness cap names
+Bugeaud-Laurent's quadratic bound beside Yu's C(p) log B linear one. No shelf
+copy. Tier-0 lead material.
+
+***
+
+One lead stands on this claim, open: the Chim wild-prime cap -- a
+published two-logarithm bound (Chim 2025) whose (2, 3)
+specialization is an effective per-prime cap v_p(2^A - 3^K) <=
+C(p) log max(A, K) at every wild prime p >= 5, a published
+effective per-prime cap on the wild-prime terrain where this
+claim's open door holds no law and the wall's wild-places frontier
+names nothing that computes v_p(Delta). The lead is a navigation
+observation only -- it names a published instrument and its corpus
+windows and asserts nothing about standing.

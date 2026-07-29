@@ -48,7 +48,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-07-23T22:56:06Z
+updated: 2026-07-28T07:48:29Z
 ---
 
 # g2_divergence/div/L325_divclose_equivalence_package
@@ -62,10 +62,12 @@ five-way equivalence, and the window ledger for the self-contained DIV-CLOSE
 form.
 
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/_index|doors/]]:
-Program-level doors of the reciprocal-sum floor, carried here by the five-way
-equivalence: the live spray/chain-pinning attack on the sole surviving residual,
-and the dormant face-internal contradiction route blocked on a sweeper
-instrument.
+Program-level doors of the reciprocal-sum floor, carried here by
+the five-way equivalence: the live spray/chain-pinning attack on
+the sole surviving residual, the dormant recorded author-grade
+chain-pin/entrance-band pass with its middle-band residual, and
+the dormant face-internal contradiction route blocked on a
+sweeper instrument.
 
 [[g2_divergence/div/L325_divclose_equivalence_package/evidence/_index|evidence/]]:
 Machine evidence for L325: exhaustive mod-3 congruence sweep, exact
@@ -124,8 +126,8 @@ bounded, not just log;
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] cuts
 that log rate by a further 1/3.
 
-**Program standing (the frontier, as of the last full pass of the lane).** The
-floor reduces along this lane to run-mass convergence (the run-mass identity of
+**Program standing (the frontier).** The floor reduces along this lane to
+run-mass convergence (the run-mass identity of
 [[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]), and the
 residual splits into a hover part (long dwells in one block) and a spray part
 (entry counts across blocks). The hover residual is closed on distinct-values

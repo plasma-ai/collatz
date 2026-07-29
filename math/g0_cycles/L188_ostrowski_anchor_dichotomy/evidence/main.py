@@ -9,15 +9,15 @@ largest odd index <= Mc - 1 and M2 for the largest even index <= Mc - 1.
 What this checks
 ----------------
 1. Ladder: CF terms and convergents of theta computed exactly to depth
-   62 (--full: 202, the full certified ladder depth of the claim), the
+   202 (the full certified ladder depth of the claim; --quick: 62), the
    eta sign pattern (-1)^j certified per index (no enclosure straddles
    zero), and the (19, 22)-instance anchors shared with L187.
 2. Window lemma W numerics: beta_1 = 2 - theta in (0.4150, 0.4151) and
    beta_0 = theta - 1 < 0.585 certified, so max E < 1/2 and the wrap
    branch is empty for any bar <= 1/2 -- for every cap in the table,
    beta_1 - beta_{M2+1} < 1/2 as an exact comparison.
-3. Anchor floors F (per cap in {12, 17, 22, 30}; --full adds
-   {60, 100, 200}): for every odd anchor m the two-case floor
+3. Anchor floors F (per cap in {12, 17, 22, 30, 60, 100, 200};
+   --quick drops 60/100/200): for every odd anchor m the two-case floor
    F(m) = beta_{m+1} + beta_{M2+1} (m <= M2 - 1), F(M1) = beta_{M1}
    (M1 > M2), with the attaining witness b_F(m) = q_{M2+1} - q_{m+1}
    (resp. the bare convergent q_{M1}): witness in range, its greedy
@@ -39,8 +39,8 @@ What this checks
    site i = 20 is dead in both cases (a_21 = 1; 17 < 19), so
    eps5 = beta_18 + beta_21 -- L187's threshold, as an exact form
    identity. The claim's (19, 22) instance re-proves L187.
-7. Exhaustive dichotomy scan (caps 9 and 10; --full adds 12): for
-   EVERY b in [1, q_Mc), greedy Ostrowski digits with all legality
+7. Exhaustive dichotomy scan (caps 9, 10, and 12; --quick drops 12):
+   for EVERY b in [1, q_Mc), greedy Ostrowski digits with all legality
    constraints asserted, then: every b with delta(b) < 1/2 has an odd
    anchor (lowest nonzero digit index) -- the dichotomy is
    one-directional, an odd anchor does not force delta < 1/2; among
@@ -76,8 +76,8 @@ What this checks
     the cap-23 domain of the support machinery (R* > q_22 puts it
     beyond any cap-22 instance); and the window census against the
     1e-9 bar returns EXACTLY one hit, R* itself (--quick scans the
-    +/- 10^4 subwindow, --full the full 2,000,001-point window; both
-    pin the singleton).
+    +/- 10^4 subwindow, the default run the full 2,000,001-point
+    window; both pin the singleton).
 
 Exact arithmetic only (integers and Fractions; no floats). Every
 inequality is decided by a certified log2(3) enclosure with automatic

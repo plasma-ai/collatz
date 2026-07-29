@@ -19,7 +19,7 @@ updated: 2026-07-24T01:05:18Z
 [[wall/wallb/d1/L293_manufacture_funnel/_index|..]]
 
 [[wall/wallb/d1/L293_manufacture_funnel/evidence/main.py|main.py]]:
-Exact-integer verifier (20 checks, exit 0 = green, ~3 s full / ~1 s
+Exact-integer verifier (20 checks, exit 0 = green, ~2 s full / ~1 s
 --quick): Lemma AS's per-gap defer, defer-sum, count-floor, and
 density-floor inequalities at every battery pd pair ((iii) realized
 tight), AS0 with the forward coast cap at every even pd, the

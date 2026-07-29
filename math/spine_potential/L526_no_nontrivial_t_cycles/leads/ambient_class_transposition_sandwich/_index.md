@@ -72,21 +72,48 @@ pole in geometric coordinates is
 sarithmetic_affine_home lead]]; the operator face of the same
 paradox is the K_*(O_2) = 0 risk recorded on
 [[wall/foundations/L66_no_affine_linearization/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]].
+The analytic registers of the amenable pole's blindness -- the
+integers null for every invariant mean, characters seeing only
+drift, twisted spectra twin-identical -- are recorded on
+[[models_computation/L48_b_blindness_theorem/leads/mean_blindness_brick/_index|L48's
+mean_blindness_brick, which runs those three levels over this same
+Z[1/6] semidirect Z^2 and carries the law's G0/G2' admissibility
+split]] -- an author-recorded lead, cited for navigation, not
+standing.
 
+**The same law in word-cocycle coordinates.** The two poles restate,
+pole for pole, the structural split recorded on
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/_index|L337's
+perpetuity-quasimorphism lead]]: its ax+b structure group --
+solvable, hence amenable, carrying no bounded-cohomology class at
+all, so any package-built instrument extending to it homogenizes to
+a multiple of alpha -- is the mean-blind amenable pole in cocycle
+coordinates, and its other horn -- counting instruments that read
+only the letter sequence, hence are twin-blind -- is the
+paradox-trivialized pole, the cone/positivity data where the sign lives
+destroyed. That lead poses the residual gap as its open question --
+a twin-odd, bounded-defect, nonzero-class instrument on the free
+word semigroup -- and this entry supplies the same gap's
+ingredients without posing it: the free non-amenable object (F_2
+inside CT_{2,3}(Z), via Bleak and Salazar-Diaz above) and the twin
+fence below, which prices any candidate read off the abstract group
+type alone as end-blind. One target, one amenability kill, one
+twin-blindness kill test, stated in two languages.
 
-**Scope of the forward affine germ shadow.** For the two forward germs
-a:x->2x and b:x->(3x+1)/2, the abstract affine monoid first collides at length
-8: 256 words give 254 maps, with
+**Scope of the forward affine germ shadow.** For the two forward
+germs a:x->2x and b:x->(3x+1)/2, the abstract affine monoid first
+collides at length 8: 256 words give 254 maps, with
 abbbaaaa=baaaabab=108x+38 and one further collision pair
-abbbabaa=baaababb.  This is not a collision of realizable Schreier paths: a
-has even image and b has odd domain, so no word containing the factor ab is
-realizable over any integer, and every colliding word contains ab.  Since the
-multiplier pins a forward word's letter counts, the only forward words
-computing each colliding map are the two ab-containing census words:
-realizing either map at an integer forces inverse directions.  The census
-therefore diagnoses loss in the abstract
-affine shadow only and supplies no orbit statement.  Its additive sign-site is
-the +1 inside b; erasing domains erases where that term is legal.
+abbbabaa=baaababb. This is not a collision of realizable Schreier
+paths: a has even image and b has odd domain, so no word containing
+the factor ab is realizable over any integer, and every colliding
+word contains ab. Since the multiplier pins a forward word's letter
+counts, the only forward words computing each colliding map are the
+two ab-containing census words: realizing either map at an integer
+forces inverse directions. The census therefore diagnoses loss in
+the abstract affine shadow only and supplies no orbit statement.
+Its additive sign-site is the +1 inside b; erasing domains erases
+where that term is legal.
 
 **The self-similar branch of the amenable pole is separately dead.**
 Before reaching for limit-space or self-similar machinery on these
@@ -113,15 +140,16 @@ contraction is hereditary downward. Suppose a self-similar action of
 <x2, x3, +1> on X* were contracting: there would be a finite set N
 such that every element's sections g|_v lie in N once |v| is large.
 Any section-closed subgroup H then has all its deep sections in the
-finite set N intersect H, so H's action is contracting too. Leg (c) records a self-similar automaton action whose generator sections
-lie in the generated group; this, rather than finite-state alone, makes
-the subgroup section-closed.  Finite-state additionally says each element
-has only finitely many sections. Hence every
+finite set N intersect H, so H's action is contracting too. Leg (c)
+records a self-similar automaton action whose generator sections
+lie in the generated group; this, rather than finite-state alone,
+makes the subgroup section-closed. Finite-state additionally says
+each element has only finitely many sections. Hence every
 self-similar action of <x2, x3, +1> restricting to leg (c)'s
 BS(1, 3) automaton action is non-contracting, and a campaign cannot
 route around leg (c) by enlarging the generating set: contraction
 would descend to the sub-action that does not have it. The escape is
-downward or sideways, never upward — precisely leg (c)'s recorded
+downward or sideways, never upward -- precisely leg (c)'s recorded
 reopening condition, that some induced sub-action be contracting,
 which asks for a different recursion rather than a bigger group.
 This inherits leg (c)'s grade: the non-contraction it leans on

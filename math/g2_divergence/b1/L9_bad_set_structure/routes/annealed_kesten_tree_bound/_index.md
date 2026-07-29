@@ -19,11 +19,10 @@ updated: 2026-07-26T09:40:56Z
 [[g2_divergence/b1/L9_bad_set_structure/routes/_index|..]]
 
 [[g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/evidence/_index|evidence/]]:
-Machine evidence for the dead annealed route: the exact Kesten
-matrix normalization, exact rational killed-population sums at
-two decades of scale, the twin-blindness and non-summability
-obstruction checks, and the exhaustive within-window vs full
-membership census at the calibration roots.
+Machine evidence for the dead annealed route: the exact Kesten matrix
+normalization, exact rational killed-population sums at two decades of scale,
+the twin-blindness and non-summability obstruction checks, and the exhaustive
+within-window vs full membership census at the calibration roots.
 
 ***
 

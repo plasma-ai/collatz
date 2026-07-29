@@ -18,7 +18,8 @@ updated: 2026-07-27T17:44:59Z
 [[g2_divergence/L561_coset_segment_dichotomy/evidence/main.py|main.py]]:
 deterministic exact-integer checks.
 
-[[g2_divergence/L561_coset_segment_dichotomy/evidence/verify/_index|verify/]]: Independent dyadic-reverse attack on the whole L561 coset-segment row:
+[[g2_divergence/L561_coset_segment_dichotomy/evidence/verify/_index|verify/]]:
+Independent dyadic-reverse attack on the whole L561 coset-segment row:
 first-return order discovery, set-equality of the cube subgroup, the
 membership-built coset and its exact mod-9 image, unique full-period
 minima, and the carry identity solved from the dyadic side alone.

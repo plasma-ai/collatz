@@ -5,7 +5,7 @@ desc: |
   the composite member 15, the walked append law with the q = 5
   repair witness, the margin fixed points, the corner-family walk
   with pairing identities, the last-letter invariance sweep, and
-  the 41/21 vs 34/9 ladder census. Quick ~0.1 s, full ~0.2 s.
+  the 41/21 vs 34/9 ladder census. Quick ~0.1 s and full ~0.2 s.
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z

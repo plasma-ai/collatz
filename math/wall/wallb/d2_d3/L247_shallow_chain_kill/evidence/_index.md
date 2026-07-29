@@ -28,7 +28,8 @@ reproduces the r = 12/16 committed sha256 digests), and the kill
 arithmetic -- osc/r ceilings strictly decreasing, with the m = 4 chain
 response sum +9/2 > 0 in full mode. Integers and Fractions only.
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/_index|verify/]]: Adopted keeper harnesses from two fresh-context whole-row
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/_index|verify/]]:
+Adopted keeper harnesses from two fresh-context whole-row
 verifications of L247, both charged to refute, both
 refutation-failed. Historical-pin legs: author-route rerun, a
 disjoint forward-affine route, adversarial backward-lemma attacks.

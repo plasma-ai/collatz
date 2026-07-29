@@ -105,9 +105,9 @@ nothing about divergence. The relaxation direction is one-sided by
 construction; the lower-bound direction is
 [[models_computation/L497_m3_survival_growth_floor/_index|L497]]'s.
 The exact growth rate is expected strictly below r3 (the relaxation
-discards every
-prefix constraint), and no limit existence is claimed -- see the
-doors for what tightening or a limit statement would have to supply.
+discards every prefix constraint), and no limit existence is claimed --
+see the doors for what tightening or a limit statement would have to
+supply.
 
 **Area frame.** [[models_computation/_index|The models_computation
 chapter frames the survival-spectra lane this claim caps from above:

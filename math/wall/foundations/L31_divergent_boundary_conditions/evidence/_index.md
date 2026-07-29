@@ -32,7 +32,7 @@ ledger in exact Fractions, the 0-run/valuation identity, the cycle facts
 ***
 
 `main.py` (exact integer and Fraction arithmetic, deterministic,
-exit 0 = green; `--quick` ~0.6 s, full ~3.5 s) checks, in order: the
+exit 0 = green; `--quick` ~0.5 s, full ~3 s) checks, in order: the
 integer power certificates behind every constant in the statement —
 the rigidity room 2^60 > 6^23 digit-exact with 23/60 - 1/3 = 1/20,
 the threshold comparisons 6 < 8, 24 > 20, 20/3 > 6, and the quoted

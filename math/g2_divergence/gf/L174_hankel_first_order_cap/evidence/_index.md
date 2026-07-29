@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:00:00Z
-updated: 2026-07-24T06:56:22Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/gf/L174_hankel_first_order_cap/evidence

@@ -94,7 +94,7 @@ status: proved
 tier: 0
 depends_on: [L29, L30, L31, L290]
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-28T10:34:56Z
 ---
 
 # wall/foundations/L66_no_affine_linearization
@@ -124,14 +124,15 @@ cycle), the solenoid coboundary identity in Z[1/6], the one-cylinder realizing
 sets, and the window/Chernoff certificate chain. Exact arithmetic; quick ~0.1 s,
 full ~0.2 s; exit 0 = green.
 
-[[wall/foundations/L66_no_affine_linearization/leads/_index|leads/]]: Leads of L66, five open, one dead: the a-adic duality orbit
-transport (the one solenoid-to-archimedean functor), the Mori
-reducing-subspace reformulation (+1 as range shift), the
-renormalization-direction reading of L337's (rho, D) cocycle,
-the S-arithmetic affine home (the sign on the archimedean
-boundary), the covariance-flip no-go (the functorial layer is
-sign-blind), and the dead Livsic direction (rigidity transports
-the wrong way; the frame survives as organizer).
+[[wall/foundations/L66_no_affine_linearization/leads/_index|leads/]]:
+Leads of L66, seven open, one dead: the a-adic duality orbit
+transport, the Mori reducing-subspace reformulation, the
+atom-count reference (L269's atoms as the probe's target),
+the renormalization-direction reading of L337's cocycle, the
+S-arithmetic affine home, the covariance-flip no-go (the
+functorial layer is sign-blind), the Exel-Pardo self-similar
+C*-home (both expansions, no contraction needed), and the
+dead Livsic direction (the frame survives as organizer).
 
 ***
 

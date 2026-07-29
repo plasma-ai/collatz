@@ -35,7 +35,7 @@ e <= 2.71828183, the main ray's recorded prefix, strict growth, rate
 d_m >= 4 (5/4)^m and per-step Ax2 error, the part-(a) budget sweep
 (ghost count <= 9 N^(1/2), Ax3 total <= 12 N^(1/2), compared in
 squared form), the u = (1, 1, 0) instance (intermediates exceed block
-starts, 9/8 growth, the 51 N^(1/2) + 4 and 60 N^(1/2) budgets), and
+starts, 9/8 growth, the 51 N^(1/2) + 3 and 60 N^(1/2) budgets), and
 the u = 0^7 1^12 counterexample enumerated to its exact horizon --
 3,689 points below 10^4 against the uniform budget's 1,000, plus its
 divergence mechanics. Runtime ~0.05 s (--quick) / ~0.3 s (default);

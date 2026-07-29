@@ -1,0 +1,133 @@
+---
+name: wall/wallb/d2_d3/L196_four_family_farkas/leads/one_pass_estate_discharge
+desc: |-
+  Lead: the verification pass this claim owes jointly with L200 —
+  the tier-0 root pair every schedule-kill lift above L559 consumes
+  — composes with one lemma into an estate-wide discharge. The
+  sibling re-basing lead un-hypothesizes L202/L203's general-U
+  proviso; L199's tier-1 bijection at (k, d) = (K, m) makes L203's
+  s3 closure template-universal; the same bijection re-bases
+  L543(d)/(e), cleaning the L566/L567 DEEP supply chain; the
+  kl_ladder_transfer machinery closes the last open flank.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# wall/wallb/d2_d3/L196_four_family_farkas/leads/one_pass_estate_discharge
+
+[[wall/wallb/d2_d3/L196_four_family_farkas/leads/_index|..]]
+
+***
+
+**Where it points.** One verification pass, carrying one lemma, discharges
+the whole d2_d3 schedule-kill estate — four links, each already recorded at
+its own site; this entry records their composition and the single occasion
+they share. This claim and
+[[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200, the beyond-horizon
+vacuity verdict]] both stand tier 0, and every schedule-kill lift above
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559, the tier-1
+chain-ledger repair]] consumes the pair —
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198's coupled sweep]],
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247's shallow-chain
+kill]], and
+[[wall/wallb/d2_d3/L248_growth_amortization/_index|L248's growth
+amortization]] all declare both, and
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the horizon
+non-closure repair, whose premise chain reaches the pair through L198]] — so
+the pair's verification pass sits under every promotion in the estate.
+Composed at that pass:
+
+- LINK 1 (this claim, L167, L202, L203).
+  [[wall/wallb/d2_d3/L196_four_family_farkas/leads/rebasing_proviso_bridge/_index|The
+  sibling lead already records that the re-basing/per-form-augmentation
+  lemma — j >= 2 restores a constant D_{x+2} read and any finite U spoils
+  only finitely many j — is one statement wearing three names]]: this
+  claim's sole open face
+  [[wall/wallb/d2_d3/L196_four_family_farkas/doors/unrestricted_u_rebasing/_index|(the
+  unrestricted-U re-basing door)]], the Blocks-note cure carried by
+  [[g0_cycles/L167_marf_no_decrease_certificate/_index|L167, the mechanized
+  fixed-K exclusion]], and the proviso
+  [[wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4
+  prices as a hypothesis]] and
+  [[wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 inherits verbatim]].
+  Proved during the pass, the lemma discharges the door and converts the
+  estate's general-U hypothesis to theorem.
+
+- LINK 2 (L203, L199, L118, L30).
+  [[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's tier-1 window
+  bijection — class mod 2^(k+d) = length-k parity word plus endpoint
+  congruence mod 2^d, bijectively]] instantiated at (k, d) = (K, m) is the
+  route
+  [[wall/wallb/d2_d3/L203_s3_confrontation/doors/general_km_connectivity/_index|L203's
+  general_km_connectivity door already records: the K-window transition
+  digraph on Z/2^m comes out COMPLETE for K >= m, strongly connected via
+  composed windows for K < m]] — so the s3 pure-gamma closure (b3) becomes
+  template-universal beyond the committed (K, m) grid. The same object
+  stands cross-area as
+  [[g0_cycles/L118_joint_local_blindness/_index|L118 part (A), the
+  class-to-word bijection]] and
+  [[wall/foundations/L30_golden_mean_conjugacy/_index|L30's level-k Terras
+  bijection (clause (ii))]], but only L199's form carries the endpoint
+  congruence the completeness argument reads.
+
+- LINK 3 (L199, L148, L149, L130, L40).
+  [[wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index|L199's
+  only open door — deep-ending horizon windows at unbounded scale — names a
+  Krasikov-Lagarias-style backward-tree count as its route]], and
+  [[wall/wallb/d2_d3/L199_depth_budget_law/leads/kl_ladder_transfer/_index|the
+  kl_ladder_transfer lead already points that route at machinery certified
+  in the divergence area]]:
+  [[g2_divergence/b1/L148_kl_ladder_rung3/_index|L148's mod-27 rung]] and
+  [[g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's mod-81 rung]] — the
+  root-uniform Perron floors — on
+  [[g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40's
+  mod-9 fertility substrate]], with
+  [[g2_divergence/bx/L130_windowed_level3_engine/_index|L130's windowed
+  ray-block booking]] as the candidate format for the root-comparable
+  regime the sporadic question lives in. This is the estate's one open
+  flank after the horizon corollary; only the adaptation remains.
+
+- LINK 4 (L543, L199, L118, L10). The same L199 re-read re-bases
+  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
+  (d)/(e) — Syracuse-word realizer classes, tier 0 with warrant outside the
+  tree at source registry row L399]] through the word dictionary
+  (E, l) = (k, d) that L543's own cross-area alias and first roadmap move
+  name — with
+  [[g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a'), the same
+  realization clause on C-words]] as the C-side form — removing the
+  outside-tree warrant from the supply chain feeding
+  [[g2_divergence/L566_carry_four_gap_reduction/_index|L566's DEEP
+  branch]] and
+  [[g2_divergence/L567_deep_funnel_identification/_index|L567's witness
+  (i)]]. The bijection is spent twice, across areas, in one reading.
+
+**What it rests on.** Every endpoint is committed surface, and every link is
+already recorded at its own site — the sibling lead here, the recorded-route
+paragraph on L203's door, the lead folder on L199, the cross-area alias and
+roadmap on L543. Nothing here is a new mechanism. What this entry adds is
+the composition: the four sites share one hinge — L199's bijection plus the
+unproved re-basing lemma — and one occasion — the verification pass this
+claim owes jointly with L200 — so the work schedules as a single pass with
+estate-wide yield rather than four independent errands.
+
+**What would upgrade it.** In order, within the pass: (1) prove the
+re-basing/per-form-augmentation lemma once, stated uniformly in the window
+schedule — fixed K and s1: k(x) = floor(c log2 x) together; this claim's
+committed j >= 2 machine probe and L167's mechanized scale-tuned-form
+exclusion are the two green harnesses the proof must bridge. (2) File the
+(K, m) completeness corollary on L203's door, written against that door's
+digraph definition with its own evidence, citing L199 at (k, d) = (K, m).
+(3) Re-base L543(d)/(e) through the word dictionary, cleaning the L566/L567
+supply chain. (4) Run the sporadic-census adaptation in the order the
+kl_ladder_transfer lead states, closing or retiring the estate's last open
+flank.
+
+**What it does not say.** Nothing here moves standing. This claim and L200
+stand tier 0 as filed; the door stays open; the proviso stays priced as a
+hypothesis on L202 and L203 exactly as written; L543's warrant stays outside
+the tree until the re-basing is actually filed; the sporadic face stays open
+in both directions. Navigation and composition only: where one pass would
+land, and what it would buy.

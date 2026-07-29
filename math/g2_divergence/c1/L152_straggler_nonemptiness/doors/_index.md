@@ -17,10 +17,10 @@ updated: 2026-07-23T20:57:34Z
 
 [[g2_divergence/c1/L152_straggler_nonemptiness/doors/affine_refinement_case/_index|affine_refinement_case/]]:
 Open door: the affine half of the coarsening question. L152 kills every
-pure-lattice key; whether every FIXED finite refinement by affine cuts (additive
-2^j terms) also leaves stragglers at every depth is the standing conjecture, and
-the obstruction to reusing L152's construction is that the pivot thresholds ARE
-affine cuts.
+pure-lattice key; whether every FIXED finite refinement by affine cuts
+(additive 2^j terms) also leaves stragglers at every depth is the standing
+conjecture, and the obstruction to reusing L152's construction is that the
+pivot thresholds ARE affine cuts.
 
 ***
 

@@ -28,7 +28,7 @@ elements of that coset cluster at generic offsets. At deeper rungs
 (author-recorded windowed scans, window 2e5, rungs through (149,94))
 windowed minima sit at the Poisson D/W scale with no planted value in
 any window. **Zone I** (anchor-local offsets, up to ~log2 D): covered
-today, unconditionally, by the anchored floors and transport descent
+unconditionally, by the anchored floors and transport descent
 of
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|transport_window_induction]];
 the floors provably cover only a ~log2(D)/ord fraction of offsets.

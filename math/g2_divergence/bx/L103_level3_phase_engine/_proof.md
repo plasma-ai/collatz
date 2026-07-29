@@ -90,7 +90,7 @@ with u, AND for eps = -1 with the pulled-back vector
 u^-(a) := u(-a mod 27) verified DIRECTLY against the (-1)-system tables
 -- 36 integer inequalities in all; the pullback preserves the value
 multiset, so u_min and u_max are shared. (The search that produced u
-used floating point and is not trusted; every inequality is re-verified
+used floating point and is not relied on; every inequality is re-verified
 exactly from the pinned integers.)
 
 ## Theorem (floor)

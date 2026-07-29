@@ -172,12 +172,12 @@ inputs it consumes
 [[wall/chains/L213_last_letter_shift/_index|L213's shift frame]],
 [[wall/chains/L216_direction_b_confinement/_index|L216's confinement]],
 [[wall/wallk/L185_blind_bar_attainment/_index|L185's attainment order
-fact\]\], [[wall/wallk/L186_realized_class_congruence/_index|L186's level-0
-congruence\]\]) are cited in prose there.
+fact]], [[wall/wallk/L186_realized_class_congruence/_index|L186's level-0
+congruence]]) are cited in prose there.
 
 **Area frame.** [[wall/_index|The wall chapter frames the r \<= 5 closure as
 the wr2 estate's class-minimum kill delivered on its range: the value-reading
-design space's sign content there is exactly the proved mu-shift identity\]\].
+design space's sign content there is exactly the proved mu-shift identity]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
 0\. Machine evidence green in quick and full modes. The r >= 6 extension door is

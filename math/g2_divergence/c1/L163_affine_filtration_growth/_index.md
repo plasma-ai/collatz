@@ -180,9 +180,9 @@ first free coordinate, every witness integer, the uniform-in-even-K
 child-scale stability, and the mod-3 anatomy by hand; confirmed
 39/40 checks green both modes with a 4/4 mutation battery convicting
 red in under 0.25 s (including the crippled-bucket-key probe showing
-the one-generation-exactness scan has real teeth); verified full
-ARC-HANDOFF door coverage (the charged item -- all blocked items and
-the successor recipe present with provenance); and mounted original
+the one-generation-exactness scan has real teeth); verified full door
+coverage (all blocked items and the successor recipe present with
+provenance); and mounted original
 attacks (clean-room re-verification of both witness pairs with K(v)
 computed by direct maximum, an even-K family scan K = 4..64 showing
 every even K is a full witness with zero sigma_1 flips, and an

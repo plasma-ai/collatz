@@ -37,18 +37,20 @@ pricing only the remaining work. Fire `node finish` in the iteration that meets
 the requirements, not the next one; the loop's budget check trails the
 iteration, so a cap sized to the solve alone strands a done child `exited`.
 
-## Verifier ceremony (the only road to tier 1)
+## Verifier ceremony (per the verify charter)
 
-Pooled per-area verifier children, 4–6 claims each in dependency order —
-orientation amortizes. Arm each with: the prior attack menus the claim pages and
-doors record, mined and rephrased fresh, a self-design duty per claim (at least
-one original attack leg), xhigh effort, independence rules (no edits to math/,
-wiki/, helm/ — findings route by radio), and explicit permission to report NOT
-ATTEMPTED over a soft verdict. Budget ~$12–17/claim fully loaded; never-attacked
-claims run ~$10–12 marginal, previously-attacked ~$5–10. Tier 1 is asserted by
-YOU, only on a verifier's NOT REFUTED after a genuine attempt, and every
-precision finding is folded at source and re-verified before promotion. Never
-promote your own authorship without the ceremony.
+The binding ceremony — the seed and its exclusions, the report contract, the
+pricing floor, and the grading flow — is [[nodes/verify|verify]]'s; this section
+is its area-scale operation. Pooled per-area verifier children, 4–6 claims each
+in dependency order — orientation amortizes. Arm each with: the prior attack
+menus the claim pages and doors record, mined and rephrased fresh, a self-design
+duty per claim (at least one original attack leg), xhigh effort, independence
+rules (no edits to math/, wiki/, helm/ — findings route by radio), and explicit
+permission to report NOT ATTEMPTED over a soft verdict. Budget ~$12–17/claim
+fully loaded; never-attacked claims run ~$10–12 marginal, previously-attacked
+~$5–10. Tier 1 is asserted by YOU, only on a verifier's NOT REFUTED after a
+genuine attempt, and every precision finding is folded at source and re-verified
+before promotion. Never promote your own authorship without the ceremony.
 
 ## tools/ contract
 
@@ -87,10 +89,9 @@ tagged to the area appears in the claim contract or the rejection list.
 07. Iteration-cost caps are soft; the total cap is the binding gate.
 08. `evidence/util/` and `evidence/output/` are excluded from wiki management
     (settings) — no `_index.md`, no descs needed there.
-09. The math wiki defines a `.wiki/wiki.py` hook (regenerates `math/lemmas.md`);
-    trust is recorded per wiki root path, so every fresh worktree refuses
-    `wiki update --path math` until that node runs `wiki trust --path math`
-    once.
+09. `math/lemmas.md` regenerates only when `tools ledger` runs — never as a side
+    effect of `wiki update --path math`, so a claim edit swept without it leaves
+    the view stale until `tools ledger --check` fails the gate.
 10. `evidence/__pycache__/` is covered by the math wiki's exclude patterns —
     `wiki update` ignores it; pruning is optional hygiene.
 

@@ -6,9 +6,9 @@ desc: |
   any single further instance (the per-r procedure stays cheap).
   First data: the trailing-one ladder mu_-(r+1, E+1) =
   3 mu_-(r, E) + 2^E, an injection proved at every r whose
-  minima-preservation
-  is unproved; the census grows by new top classes only, counts
-  2/4/5, boundedness unproved. Both outcomes of any run are wins.
+  minima-preservation is unproved; the census grows by new top
+  classes only, counts 2/4/5, boundedness unproved. Both outcomes
+  of any run are wins.
 tags: []
 sources: []
 status: open

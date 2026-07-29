@@ -274,8 +274,9 @@ machine-checked at every cell.
 
 ## 5. Proposition J7 (first step off the balanced stratum: rotation words, complexity 2n)
 
-Status: proof written below in full; machine leg `checks_j7.py` /
-`checks_j7.py` verifies the threshold algebra (J7A: s_3* = 0.27326, regime
+Status: proof written below in full; machine leg `checks_j7.py`
+verifies the threshold algebra (J7A: the exact root
+s_3* = 0.27325... — 5-dp machine display 0.27326 — and regime
 validity), the GS' structure (J7B: S_m = two SINGLETON visit streams,
 zero adjacent pairs — geometry genuinely different from the Sturmian
 pair structure — with per-stream return gaps exactly in
@@ -288,7 +289,7 @@ functional avoids it entirely via exact affine inversion). Confidence:
 higher than medium on structure and constants; H' unaudited.
 
 Setting: a (binary) rotation word of angle alpha (irrational) and
-interval length... c in (0,1), phase rho: w_t = [ {t*alpha + rho} in
+interval length c in (0,1), phase rho: w_t = [ {t*alpha + rho} in
 [1-c, 1) ], with c not in Z + alpha*Z (else the word is
 Sturmian-equivalent / covered by J6 up to the classical identifications). These
 words have factor complexity 2n (Alessandri–Berthé; classical import)
@@ -346,7 +347,7 @@ word (any irrational alpha, any phase, any interval with
 c not in Z + alpha*Z) with drift s = c*L3 - 1 in (0, s_3*), where s_3*
 is the root of 2*nu*s^2 + (1+3*nu)*s + nu - 1 = 0, nu := 1 - gamma:
 
-    s_3* = 0.27325...   (i.e. ones-density c < 0.80320...).
+    s_3* = 0.27325...   (i.e. ones-density c < 0.80333...).
 
 (For s < 0 the H'-supply makes the orbit bounded — dead; s = 0 needs
 the P± logarithmic-supply variant, not claimed here.) In the u_1 = beta

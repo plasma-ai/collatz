@@ -171,9 +171,9 @@ Statistics over orbit ensembles must deduplicate merged orbits before hypothesis
 testing — forward orbits merge, so raw per-seed counts multiply the same event
 and manufacture significance. Calibration: 273 apparent Bonferroni exceedances
 dissolved to zero under dedup in the sign-asymmetry hunt (the corpus knows this
-practice as funnel dedup; the wall chapter's unexecuted-portfolio riders and the
-divergence chapter's banked-instrument riders bind it on their consumers by
-name). The same discipline governs assignment: dedupe parallel work BEFORE
+practice as merged-orbit dedup; the wall chapter's unexecuted-portfolio riders
+and the divergence chapter's banked-instrument riders bind it on their consumers
+by name). The same discipline governs assignment: dedupe parallel work BEFORE
 maximum-effort spend — redundancy was the dominant failure mode of the largest
 proposal fleet (two-thirds of refusals), including mutual-redundancy deaths
 where two correct derivations of the same fact annihilated rather than
@@ -224,7 +224,8 @@ never supports, and no proof chain cites one. The home is the approach ladder
 (anatomy.md): a proposed instrument records as a route — `routes/<slug>/` under
 the claim it would serve, or under that claim's door where one already owns the
 approach — and escalation into funded work, the commitment that creates a door,
-is the captain's call, never the record's.
+is the call of whoever prices that work — the owning front, or the captain where
+no front owns the ground — never the record's.
 
 ## Process law (minting)
 

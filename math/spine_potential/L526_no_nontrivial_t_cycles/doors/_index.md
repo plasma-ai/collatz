@@ -32,19 +32,19 @@ S-unit word family above the closed area-1 shell.
 Walled door: graded ideation kills targeting the cycle corner -- the syllable
 sieve, uniform tail artillery, adelic capacity, and the Hochman bridge -- each
 with its kill mechanism, its reusable falsification fixture, and its opt-in.
-Negative knowledge; all kills recorded-only (Tier-0 capped) except where a cited
-row carries its own tier.
+Negative knowledge; all kills recorded-only (Tier-0 capped) except where a
+cited row carries its own tier.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles/]]:
 Dormant door: the graded backlog of unexplored cycle-side approaches --
 ideation-sweep one-liners judged meritorious, never pushed past their first
-tests. Negative space with value: each entry names a mechanism, its wall answer,
-and a priced first test.
+tests. Negative space with value: each entry names a mechanism, its wall
+answer, and a priced first test.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/wild_primes/_index|wild_primes/]]:
 Open door (rank 3, no handle): at primes p >= 5 the word map is a p-adic
-isometry and no instrument in the corpus reads it -- an honest wall, recorded so
-nobody mistakes silence for coverage.
+isometry and no instrument in the corpus reads it -- an honest wall, recorded
+so nobody mistakes silence for coverage.
 
 ***
 

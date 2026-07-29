@@ -23,10 +23,10 @@ updated: 2026-07-23T21:29:10Z
 Open door: design an empirical control of Lemma F's recursion that exercises
 deep-shift activations (s > 21 of smax = 54). The direct route -- exact
 box-closure counts at heights y > 54 -- is infeasible (counts grow like
-box^theta ~ 2^{0.64 * 54}). The proof does not need it (Lemma F is shift-uniform
-and fully proved); the control's coverage asymmetry is the k = 4 rung's one
-stated verification limitation, and closing it cheaply is a real, open design
-problem.
+box^theta ~ 2^{0.64 * 54}). The proof does not need it (Lemma F is
+shift-uniform and fully proved); the control's coverage asymmetry is the k = 4
+rung's one stated verification limitation, and closing it cheaply is a real,
+open design problem.
 
 [[g2_divergence/b1/L149_kl_ladder_rung4/doors/rung_five_and_the_fence/_index|rung_five_and_the_fence/]]:
 Dormant door: the k = 5 system (classes mod 243, min-over-lifts at mod 729, 162

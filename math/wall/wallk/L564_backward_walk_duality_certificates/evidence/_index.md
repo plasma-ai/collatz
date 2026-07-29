@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-27T12:54:01Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates/evidence

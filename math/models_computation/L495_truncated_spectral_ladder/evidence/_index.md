@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-07-25T01:20:50Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L495_truncated_spectral_ladder/evidence

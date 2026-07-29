@@ -1,0 +1,141 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path
+desc: |
+  Open end-to-end map: the corner-window path to the G0 kill --
+  the cycle equation and the Hercher ladder pin the band
+  frontier's cycles to the m = 92 corner cell, the corner dies by
+  the integrality residue or the priced floor buy, and the
+  remaining distance is the program-reliance leg plus a
+  uniform-in-m instrument consuming Delta > 0. Lead language
+  throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T14:00:00Z
+updated: 2026-07-29T05:23:09Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/evidence/_index|evidence/]]:
+Machine evidence for the corner-window map: the weakest-joint
+probe -- exact-arithmetic seam checks that the held links' fence
+conditions compose (the exponent dictionary, the closing price
+against its printed brackets, the window against the price, the
+map-convention seam, the cycle equation at the trivial cycle).
+
+***
+
+**Status: open.**
+
+An end-to-end map on the G0 kill, per the map form of `wiki/anatomy.md`:
+an ordered chain from the corpus as it stands to the fall, one link per
+numbered entry, each entry arguing its link -- a held link to live rows
+(tier read live, never strengthened, scope-qualified) or a gap link
+naming its owner. Lead language throughout -- the map asserts
+navigation, never standing.
+
+## The chain
+
+1. **Held -- [[g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
+   bijection (tier 2).** Charter-map cycles and T-cycles determine
+   each other, odd elements preserved, so the kill statement's T-side
+   frame is the sanctioned one and every later link speaks it. This
+   is the link that makes the map's target the charter conjecture's
+   cycle front and not a map-local artifact.
+2. **Held -- [[g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
+   the cycle equation and admissibility (tier 2).** A T-cycle
+   traversal satisfies the exact equation
+   x_0 (2^n - 3^k) = rho_n, positive cycles force 2^n > 3^k, and the
+   admissible position sets are bracketed exactly. Every corner
+   quantity downstream -- the exponent pair, the corner cell, the
+   width test -- is arithmetic on this equation's objects.
+3. **Held --
+   [[g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]'s
+   m >= 92 clause with the
+   [[g0_cycles/L119_hercher_ladder_stall/_index|L119]] /
+   [[g0_cycles/L183_hercher_thm21_repair/_index|L183]] certified
+   stall and repair (tier 1, conditional on their stated legs).**
+   The m <= 91 exclusion reads off L4's
+   unconditional-at-the-published-floor clause, and the ladder's
+   certified stall at m = 92 -- even at X_0 = 2^71 - 1 -- reads off
+   L119 through L183's repaired Theorem 21' chain. This link closes
+   everything below the band frontier and names the frontier itself:
+   m = 92 is where the war is.
+4. **Held -- [[g0_cycles/L227_w92_cor5_population/_index|L227]],
+   [[g0_cycles/L228_w92_width_kill/_index|L228]],
+   [[g0_cycles/L229_w92_window/_index|L229]], and
+   [[g0_cycles/L230_w92_closing_price/_index|L230]], the m = 92
+   corner pinned and priced (tier 1, conditional on C2/C7/C8 +
+   Theorem 21' as stated hypotheses).** Every nontrivial positive
+   cycle at the band frontier is pinned to the corner cell
+   (q', p') = (205632218873398596256, 325919355854421968365) with
+   minimal element in L229's single window, and L230 prices the
+   cell's death exactly: the least floor X* whose width test excludes
+   it. The composed warrant through this held prefix is the minimum
+   of its links -- tier 1, conditional -- and warrants nothing about
+   the target while the gaps below stand open.
+5. **Gap g1 -- kill the corner cell (owner:
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
+   corner_window door]]).** The posed sub-problem of record, with two
+   priced purchases: the named one-bit-slack integrality residue M92+
+   at the corner cell (arithmetic, in-tree -- the first construction
+   step is posing the residue statement as a claim), or the floor buy
+   to X* = 17233559145553948757361 (a computation owned by the
+   operator, not this tree; L230 certifies the price both ways).
+   Either purchase closes m = 92 outright; the residue is the in-tree
+   swing.
+6. **Gap g2 -- the program-reliance leg at full strength (owner:
+   [[g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor/_index|L4's
+   kernel_verified_floor door]]).** C2's floor provenance is the one
+   program-reliance leg the pinned rows consume, and the owning
+   door's priced kernel-decide ladder is what must exist: the
+   convergence floor re-established at kernel grade. C7 (the SdW
+   printed ceiling band) is printed mathematics, consumed from the
+   library shelf at printed strength like any literature citation;
+   C8 (the certified stall) rides L119, a held row the chain already
+   names.
+7. **Gap g3 -- every m > 92 at once (owner:
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
+   new_arithmetic door]]).** The band-scale checks above m = 92
+   extend the ladder per-m and never terminate on their own; the kill
+   needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
+   m, and the named next stratum is the two-defect corner/straddle
+   four-term S-unit word family. This is the map's widest gap: the
+   area's barrier rows
+   ([[g0_cycles/L5_real_relaxation_barrier/_index|L5]],
+   [[g0_cycles/L118_joint_local_blindness/_index|L118]],
+   [[g0_cycles/L167_marf_no_decrease_certificate/_index|L167]]) prove
+   whole method families never close it, so a candidate instrument is
+   tested against the barriers before anything builds on it.
+
+The ordered gap docket -- entries 5 through 7 -- is the map's posed
+sub-problem set, g1 its posed sub-problem of record.
+
+## The weakest joint and its probe
+
+The weakest joint among the held links is the L2-to-L227 seam: L2
+speaks the shortcut map T on the nonzero integers in exponent pair
+(k, n); the W92 rows speak the shortcut map C in (K, A = K + L). The
+first cheap probe (evidence/main.py) checks in exact arithmetic that
+the fence conditions actually compose: the two displayed maps are the
+same function, the exponent dictionary q' + L = p' holds to the last
+digit, L230's price sits inside two of its printed brackets (the
+2^73.8676 enclosure and the 7.30x floor ratio), the L229 window's
+printed upper end outward-rounds the price, and L2's cycle equation
+reproduces the trivial cycle the kill statement keeps. Exit 0 = the
+seams compose; any failure is a defect in this map, never in the
+cited rows.
+
+## Sign-site
+
+The route's sign shows first at the corner cell: g1 landing by the
+integrality residue closes m = 92 without the floor buy -- the first
+observable win, and the cheapest test of whether the corner-window
+reading of the frontier is right. On the floor-buy branch the sign is
+the operator's verification crossing X*; on g2 the sign is the
+kernel-decide ladder climbing its priced rungs toward the published
+floor; on g3 the sign is a Delta-consuming statement surviving the
+barrier test at the first S-unit stratum.

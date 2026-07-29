@@ -97,8 +97,11 @@ also admits ghost-style and two-track witnesses, and the backward
 (Krasikov-Lagarias) grade admits the S_W family too -- the full
 backward package with both attractors floored -- so the no-go
 extends beyond bare counting; those extensions are their own claims
-(ids L99 and L100) and are out of scope here. What dies at the
-BX rung is the log-thin ghost SHAPE
+(the Tao-grade side on
+[[g2_divergence/b2/L437_tao_grade_boundary/_index|L437]], resting
+on the compliance verdicts of L435; the backward side ids L99 and
+L100) and are out of scope here. What dies at the BX rung is the
+log-thin ghost SHAPE
 ([[g2_divergence/bx/L98_bx2_ancestry_structure/_index|L98]](iv)),
 not the positive-density bad set: no proven rung of the ladder
 excludes S_W(m).
@@ -110,7 +113,7 @@ family's construction and its machine checks are L49's: this claim
 deliberately consumes the family as a cited dependency (retype
 discipline -- one canonical construction, one page owning its
 verification), so it rises exactly with L49 and its evidence estate.
-This page carries no evidence directory of its own: every
+This page carries no primary evidence of its own: every
 machine-checkable computation in the statement is the family's, and
 duplicating those checks here would fork their canonical home.
 

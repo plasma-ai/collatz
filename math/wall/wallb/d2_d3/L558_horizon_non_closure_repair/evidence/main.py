@@ -491,8 +491,9 @@ def main() -> int:
             "class_union": "Z \\ {0,1}; all admissible t>=2 are covered",
             "JUMP_X_domain": "odd t>=3",
             "part_iii": (
-                "proof citation to tier-0 L198/L199; no machine re-proof and "
-                "no certificate-validity claim"
+                "proof citation to L198/L199 (tiers read off their live "
+                "ledger rows); no machine re-proof and no "
+                "certificate-validity claim"
             ),
         },
         "high_member_bit_lengths": {

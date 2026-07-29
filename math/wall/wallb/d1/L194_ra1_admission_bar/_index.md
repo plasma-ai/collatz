@@ -105,7 +105,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:20:00Z
-updated: 2026-07-24T01:05:40Z
+updated: 2026-07-29T04:31:54Z
 ---
 
 # wall/wallb/d1/L194_ra1_admission_bar
@@ -119,10 +119,13 @@ re-indexing; the recession theorem from the (x+1)-clock growth identity; the
 jump responses by W0 plus prepayment; the class exit by the witness pair against
 the fixed-template response shape; the bar clauses assembled.
 
-[[wall/wallb/d1/L194_ra1_admission_bar/doors/_index|doors/]]: Doors of L194: the
-open tail-loud validity face (the candidate's honest door — approach-positivity
-is priced by the ledger rows, not repaired here) and the walled first-draft
-class-exit route through delta-validity consequences.
+[[wall/wallb/d1/L194_ra1_admission_bar/doors/_index|doors/]]:
+Doors of L194: the open tail-loud validity face (the candidate's
+honest door — approach-positivity is priced by the ledger rows,
+not repaired here), the walled first-draft class-exit route
+through delta-validity consequences, and the walled s1
+bounded-scale class (bar-FAIL as a whole class: bounded scales
+freeze at depth).
 
 [[wall/wallb/d1/L194_ra1_admission_bar/evidence/_index|evidence/]]: Machine
 evidence for L194: the certificate trio, W0 sweep, the W1 anchor grid with

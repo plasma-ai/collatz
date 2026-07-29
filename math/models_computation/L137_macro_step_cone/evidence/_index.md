@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-07-25T01:20:50Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L137_macro_step_cone/evidence

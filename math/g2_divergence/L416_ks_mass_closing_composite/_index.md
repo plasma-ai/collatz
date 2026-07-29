@@ -57,26 +57,31 @@ updated: 2026-07-27T13:29:45Z
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L416_ks_mass_closing_composite/_refutation|_refutation]]: Refutation of L416 as written: the proposition's registry
+[[g2_divergence/L416_ks_mass_closing_composite/_refutation|_refutation]]:
+Refutation of L416 as written: the proposition's registry
 predicate is false in the live tree; L565 is the qualified successor.
 
-[[g2_divergence/L416_ks_mass_closing_composite/doors/_index|doors/]]: The composite's honest gaps as doors: the composed write-up
+[[g2_divergence/L416_ks_mass_closing_composite/doors/_index|doors/]]:
+The composite's honest gaps as doors: the composed write-up
 (G1), the up-window tail past the exact-certificate range (G2),
 Lemma ST's scope (G3), and the threshold/convention pin (G4).
 
-[[g2_divergence/L416_ks_mass_closing_composite/evidence/_index|evidence/]]: Machine evidence for L416: the composition's convergence
+[[g2_divergence/L416_ks_mass_closing_composite/evidence/_index|evidence/]]:
+Machine evidence for L416: the composition's convergence
 arithmetic verified exactly with the financing caps as named
 hypotheses -- threshold comparison, both charge routes'
 summability (termwise integer bounds + telescoping closed
 forms), the analytic tail's geometric domination via integer
 certificates, and the below-threshold constant. Exit 0 = green.
 
-[[g2_divergence/L416_ks_mass_closing_composite/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[g2_divergence/L416_ks_mass_closing_composite/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
 KS-mass composite and its up-window tail -- the volume-register
 duplication reading of the G2 door. Tier-0 by construction; one
 directory per idea.
 
-[[g2_divergence/L416_ks_mass_closing_composite/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
+[[g2_divergence/L416_ks_mass_closing_composite/routes/_index|routes/]]:
+The claim's route folder: researched, actionable approaches to
 the composite's open doors -- currently the strip-face occupancy
 reformulation purchased from the lambda ledger's linear cone.
 Tier-0 by construction; one directory per idea.

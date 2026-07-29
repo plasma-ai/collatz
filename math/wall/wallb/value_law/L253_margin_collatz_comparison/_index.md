@@ -89,7 +89,7 @@ status: proved
 tier: 1
 depends_on: [L214, L233, L245]
 created: 2026-07-23T23:05:00Z
-updated: 2026-07-23T23:16:53Z
+updated: 2026-07-29T03:45:51Z
 ---
 
 # wall/wallb/value_law/L253_margin_collatz_comparison
@@ -110,8 +110,8 @@ ends-complementarity verdict to a theorem.
 Machine evidence for L253: the loop-iff census to q <= 33 with the composite
 member 15, the walked append law with the q = 5 repair witness, the margin fixed
 points, the corner-family walk with pairing identities, the last-letter
-invariance sweep, and the 41/21 vs 34/9 ladder census. Quick ~0.1 s, full ~0.2
-s.
+invariance sweep, and the 41/21 vs 34/9 ladder census. Quick ~0.1 s and full
+~0.2 s.
 
 ***
 
@@ -188,8 +188,9 @@ composite-member and repair witnesses, the walked append law with
 margin fixed points and the q = 3-only Collatz-step identification,
 the corner-family walk with the pairing-depth identities, the
 last-letter invariance sweep behind (iii), and the 41/21 vs 34/9
-ladder census -- all in exact integer arithmetic. Recorded by its
-author.
+ladder census -- all in exact integer arithmetic. Tier 1: survived
+the wall steward's adversarial adjudication (NOT REFUTED); the
+second-route legs A/B are committed runnable under `evidence/verify/`.
 
 ## Roadmap
 

@@ -18,13 +18,13 @@ updated: 2026-07-25T02:49:47Z
 
 [[library/diophantine/rational_approximation/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|calegari_dimitrov_tang_2024_holonomy_bounds.pdf]]:
 Calegari-Dimitrov-Tang (2024): the full holonomy-bounds development
-(irrationality of L(2, chi_-3)) whose effective irrationality machinery the 2025
-survey trails.
+(irrationality of L(2, chi_-3)) whose effective irrationality machinery the
+2025 survey trails.
 
 [[library/diophantine/rational_approximation/calegari_dimitrov_tang_2025_holonomy_bounds.pdf|calegari_dimitrov_tang_2025_holonomy_bounds.pdf]]:
 Calegari-Dimitrov-Tang (2025): arithmetic holonomy bounds for effective
-Diophantine approximation -- the modern frontier for effectivity upgrades to log
-2 / log 3 irrationality measures.
+Diophantine approximation -- the modern frontier for effectivity upgrades to
+log 2 / log 3 irrationality measures.
 
 [[library/diophantine/rational_approximation/mahler_1968_powers_three_halves.pdf|mahler_1968_powers_three_halves.pdf]]:
 Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n --

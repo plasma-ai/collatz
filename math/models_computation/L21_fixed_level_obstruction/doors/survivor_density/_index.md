@@ -20,8 +20,9 @@ updated: 2026-07-23T16:45:00Z
 
 ***
 
-**Dormant** (no in-corpus derivation exists; the claim
-deliberately does not assert the density statement).
+**Dormant** (the density decay lives in sibling claims — see below;
+no derivation on this door's own ballot-refinement terms exists,
+and the claim deliberately does not assert the density statement).
 
 **What the door wants.** The claim proves the never-dipped classes
 are nonempty at every level and counts them exactly to k = 40; the
@@ -44,6 +45,20 @@ k = 20 down to 0.00582334 at k = 40, and a proposed bound
 2^{-c k + o(k)} must be consistent with that slow decay (the decay
 in range is far slower than any fixed exponential with large c —
 fitting c is part of the door's work, not this page's claim).
+
+**What a sibling cluster now pins.** The quantified thinning this
+door wants exists in-corpus at the growth level:
+[[models_computation/L498_m3_survival_upper_bound/_index|L498's
+all-k bound N3(k)^65 <= R^k states the density decay outright --
+N3(k)/2^k <= (r3/2)^k < (966/1000)^k, geometric with an exact
+rational ratio bound]], and
+[[models_computation/L497_m3_survival_growth_floor/_index|L497's
+all-k floor pins the survival growth into the window from 19/10 up
+to r3]], confining the fraction's k-th root asymptotically to the
+band from 19/20 to r3/2 (no limit existence is claimed on either
+row of that pair). What remains this door's own is the
+self-contained ballot-refinement proof shape sketched above, if a
+consumer wants it on this page's terms.
 
 **Why it stays dormant.** No current claim in this cluster needs
 the density statement: the obstruction (this page) is an existence

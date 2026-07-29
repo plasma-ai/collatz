@@ -47,7 +47,7 @@ in-folder per the area's evidence self-containment law):
    hop, points >= 41; pay-quantum and funded-fraction DATA lines
    printed, fenced (convergent prefixes).
 
-Runtime: --quick ~2 s (trimmed battery), full (default) ~10 s — the
+Runtime: --quick and full (default) both < 1 s — the
 heavy step is the exact-Fraction horizon sweep over all windows.
 """
 

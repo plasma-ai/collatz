@@ -19,13 +19,13 @@ updated: 2026-07-27T13:46:09Z
 
 [[g2_divergence/L416_ks_mass_closing_composite/routes/_index|..]]
 
-[[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/evidence/_index|evidence/]]: Exact evidence for the plus-side linear-cone route: exhaustive
-box scans certifying the box-scoped maxima (52 at B=2 below 2^14,
-106 at B=3 below 2^17, each attained uniquely), prefixwise checks
-of the Lambda ledger and certified rational checks of the
-displayed linear cone, and the windowed-pigeonhole and syndetic
-checks behind the purchase paragraph, on four real in-strip
-rides. Integer/Fraction arithmetic only.
+[[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/evidence/_index|evidence/]]:
+Exact evidence for the plus-side linear-cone route: exhaustive box scans
+certifying the box-scoped maxima (52 at B=2 below 2^14, 106 at B=3 below 2^17,
+each attained uniquely), prefixwise checks of the Lambda ledger and certified
+rational checks of the displayed linear cone, and the windowed-pigeonhole and
+syndetic checks behind the purchase paragraph, on four real in-strip rides.
+Integer/Fraction arithmetic only.
 
 ***
 

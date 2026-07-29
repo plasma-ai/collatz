@@ -47,7 +47,7 @@ mechanism coupling run structure to Diophantine approximation
 quality. The same profile-blindness is stated globally by
 [[g0_cycles/L118_joint_local_blindness/_index|L118's joint-local
 blindness theorem]], and its (N1)/(N2) pairing with floor growth is
-pinned as the G-u1 pair on
+pinned as the pair of named routes on
 [[g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's ceiling anatomy]].
 
 **What entering here buys.**

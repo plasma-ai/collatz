@@ -28,7 +28,7 @@ funded, all 116 unfunded violating as negative control), the RL1
 replay and exact display-constant tables, the run-entry lemma
 (exhaustive k < 5000 plus 71 in-vivo chain exits), the run-cap
 density and corridor certificates with the synthetic M = 1 kill,
-and the FR-c certificate. Quick ~1 s, full ~2 s.
+and the FR-c certificate. Quick ~1 s, full ~1.2 s.
 
 [[wall/wallb/d1/L295_flat_return_ledger/evidence/verify/_index|verify/]]:
 Independent second route for L295: the five realized (19, 30) funded

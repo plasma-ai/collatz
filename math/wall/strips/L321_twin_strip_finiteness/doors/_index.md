@@ -42,4 +42,8 @@ any candidate floor must clear. The
 [[wall/strips/L321_twin_strip_finiteness/doors/pinch_pipeline/_index|pinch_pipeline]]
 door records the walled route through periodic-core structure, together with its
 repaired target (the width-L3 mechanical stratum and the
-effective-irrationality-measure ask).
+effective-irrationality-measure ask). The ask is met in-corpus —
+[[g1_tower/L328_rhin87_effective_measure/_index|L328 records the effective
+irrationality measure EIM(14.3, 360, 1) for L3 at tier 1]] — and the door
+carries the re-pricing: what the fired measure buys there, and the z-lane
+routing of the surviving residue.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:28:19Z
-updated: 2026-07-23T21:00:26Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g1_tower/L328_rhin87_effective_measure/evidence

@@ -135,11 +135,11 @@ controls; it is not the proof.
 
 ## Standing
 
-Proved, tier 1: survived the residue-verifier pass charged to refute it (3/3
-clauses not refuted, zero findings) — the in-campaign fresh-context warrant its
-promotion commit records. No Lean declaration is planned for this claim. The
-statement's class boundary is exact: one fixed modulus M, finitely many residue
-classes, polynomial pieces of bounded degree, values factoring through Q_{>=0}.
+Proved; holding at tier 1: an independent fresh-context residue-verifier pass
+charged to refute it left all three clauses standing (3/3 not refuted, zero
+findings). No Lean declaration is planned for this claim. The statement's class
+boundary is exact: one fixed modulus M, finitely many residue classes,
+polynomial pieces of bounded degree, values factoring through Q_{>=0}.
 Everything outside that boundary — non-integer growth exponents,
 super-polynomial forms, unbounded 2-adic keying, lexicographic/ordinal targets,
 non-factoring measures — is explicitly NOT covered and lives behind the
@@ -154,6 +154,8 @@ classes at the endgame).
   per-residue-polynomial encoding trajectory, for any degree and any
   modulus; K1' closes the polynomial-refinement ladder, K3' transfers
   the boundary to MS macro-step certificates.
+- [x] Tier 1: survived the independent fresh-context residue-verifier
+  pass charged to refute it (3/3 clauses not refuted, zero findings).
 - [x] Evidence green in quick and full modes: chain families, the
   primitive-root flood, coprime-to-3 closure, the mirror sign datum,
   and mutation controls.
@@ -171,9 +173,7 @@ classes at the endgame).
 
 **Next:**
 
-1. Resolve the tier record — fresh-context verification per the
-   standing, or correct whichever surface is stale.
-2. Lift L51's util/lp harness from (lambda_r, c_r) to (a_r, b_r, c_r)
+1. Lift L51's util/lp harness from (lambda_r, c_r) to (a_r, b_r, c_r)
    and file the d = 2 grid as an evidence leg (window_system_stress).
-3. Formulate the unbounded-2-adic-keying shape to decision-ready form —
+2. Formulate the unbounded-2-adic-keying shape to decision-ready form —
    the door places it closest to the proof's own machinery.

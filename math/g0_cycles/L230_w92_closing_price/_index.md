@@ -40,19 +40,19 @@ updated: 2026-07-23T17:25:05Z
 
 [[g0_cycles/_index|..]]
 
-[[g0_cycles/L230_w92_closing_price/_proof|_proof]]: Proof of L230 (Corollary 7):
-the closing floor price in closed form -- the width test at floor X kills the
-surviving cell exactly when 1/X <= Lambda(q') - wsum(q'), so the least closing
-integer is X* = ceil(1/(Lambda(q') - wsum(q'))) = 17233559145553948757361, with
-the ceil-enclosure exact, the premise certified at X* itself, and the transition
-certified on both sides.
+[[g0_cycles/L230_w92_closing_price/_proof|_proof]]: Proof of L230 (Corollary
+7): the closing floor price in closed form -- the width test at floor X kills
+the surviving cell exactly when 1/X <= Lambda(q') - wsum(q'), so the least
+closing integer is X* = ceil(1/(Lambda(q') - wsum(q'))) =
+17233559145553948757361, with the ceil-enclosure exact, the premise certified
+at X* itself, and the transition certified on both sides.
 
-[[g0_cycles/L230_w92_closing_price/evidence/_index|evidence/]]: Machine evidence
-for L230: the survivor's margin width
-Lambda(q') - wsum(q', 91) = 5.80263190e-23, the exact ceil-enclosure of the
-closing price X* = 17233559145553948757361, the two-sided transition in exact
-rational arithmetic (floor X* kills, X* - 1 stalls), the m2 = 91 premise at
-floor X* itself, and the context prints 2^73.8676 and 7.30x the verified floor.
+[[g0_cycles/L230_w92_closing_price/evidence/_index|evidence/]]: Machine
+evidence for L230: the survivor's margin width Lambda(q') - wsum(q', 91) =
+5.80263190e-23, the exact ceil-enclosure of the closing price X* =
+17233559145553948757361, the two-sided transition in exact rational arithmetic
+(floor X* kills, X* - 1 stalls), the m2 = 91 premise at floor X* itself, and
+the context prints 2^73.8676 and 7.30x the verified floor.
 
 ***
 
@@ -135,4 +135,9 @@ two-sided transition are delivered, while the external computation
 procuring the exact X* floor stated above (which would close m = 92)
 and the remaining unprocured population live on
 [[g0_cycles/L229_w92_window/doors/m92_residue/_index|L229's
-m92_residue door]].
+m92_residue door]]. The multi-target procurement line that clears X*
+with margin -- a verified floor at 2^74 - 1, since X* = 2^73.8676
+lies below it -- is priced on
+[[g0_cycles/L367_rc0_statement/doors/h_2e74_purchase/_index|RC-0's
+h_2e74_purchase door, whose ledger consumes this claim's closing
+price as its m = 92 clearing threshold]].

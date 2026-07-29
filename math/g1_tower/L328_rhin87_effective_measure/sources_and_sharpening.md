@@ -27,12 +27,14 @@ from, what was examined and excluded, and the one known sharpening.
 
 ## The provenance chain for Rhin's Proposition
 
-Primary (not in hand -- paywalled): G. Rhin, "Approximants de Padé et
+Primary (held in-tree at
+[[library/diophantine/linear_forms/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]
+and read directly): G. Rhin, "Approximants de Padé et
 mesures effectives d'irrationalité", Séminaire de Théorie des
 Nombres, Paris 1985-86, Progress in Mathematics 71, Birkhäuser, 1987,
 pp. 155-164, Proposition on p. 160. MR 90k:11089.
 
-Three independent restatements establish the statement:
+Three independent restatements corroborate the statement:
 
 1. **Wu 2000 (doctoral thesis directed by G. Rhin).** Qiang Wu,
    "Mesure d'indépendance linéaire de logarithmes et diamètre
@@ -79,7 +81,7 @@ under the same height convention; Zudilin 2004 (arXiv:math/0404523, Theorem 3
 Proposition III-1.1 in Wu's thesis (and Zudilin's rescaled quadratics are the
 same polynomials: 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z). All
 five sources restate one and the same Proposition, and the primary text itself
-is now held on the linear-forms shelf and read directly: p. 160 confirms
+is held on the linear-forms shelf and read directly: p. 160 confirms
 inequality (7) at H >= 2 with no threshold, the effectively calculable H0
 attaching only to the asymptotic companion (8). The transcription question is
 closed against the printed original.
@@ -103,7 +105,7 @@ closed against the printed original.
 - **Holonomy program** (Calegari-Dimitrov-Tang genre, incl.
   arXiv:2408.15403 and arXiv:2510.04156): no named (mu, kappa, q0)
   for the (ln 2, ln 3) plane as of the sweep behind this claim;
-  both installments are now held at
+  both installments are held at
   [[library/diophantine/rational_approximation/_index|the
   rational-approximation shelf, whose two Calegari-Dimitrov-Tang
   cards carry this page's re-check charge]] -- the re-check itself

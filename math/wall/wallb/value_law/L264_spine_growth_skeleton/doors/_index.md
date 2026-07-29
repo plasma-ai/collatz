@@ -17,11 +17,12 @@ updated: 2026-07-24T00:19:19Z
 [[wall/wallb/value_law/L264_spine_growth_skeleton/_index|..]]
 
 [[wall/wallb/value_law/L264_spine_growth_skeleton/doors/spine_growth_mechanism/_index|spine_growth_mechanism/]]:
-Open door: the spine-growth mechanism -- a closed form or growth law for B_u(r),
-equivalently the shortest-vector structure of the realized residue-class complex
-mod D_r. The increments wobble in {1, 2, 3, 4} with no period at r <= 7; the
-recorded program: rung-side ray/death analysis, deeper increment tables by
-state-deduped DP, the residue-only fence, and sign transport.
+Open door: the spine-growth mechanism -- a closed form or growth law for
+B_u(r), equivalently the shortest-vector structure of the realized
+residue-class complex mod D_r. The increments wobble in {1, 2, 3, 4} with no
+period at r <= 7; the recorded program: rung-side ray/death analysis, deeper
+increment tables by state-deduped DP, the residue-only fence, and sign
+transport.
 
 ***
 

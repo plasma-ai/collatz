@@ -27,8 +27,8 @@ area-shared vocabulary module:
   `towerOK_lastMod_iff`/`rhoSetE`/`muE`/ `blocked_floor_sharp` names stay
   load-bearing for the L224 landing; the census leaf `Census.lean` consumes the
   L224 reflection layer).
-- Vocabulary landing without a claim surface (a proved card whose card discloses
-  a kernel scope narrower than its statement; the disclosed fragments land as
+- Vocabulary landing without a claim surface (a proved card that discloses a
+  kernel scope narrower than its statement; the disclosed fragments land as
   plain `namespace Collatz` decls and the card pin names them):
   `L224_C2bTheoremR6` (pin `Collatz.veryHigh_bound`). The module headers carry
   provenance plus an explicit NOT-covered disclosure. This shape is disclosed

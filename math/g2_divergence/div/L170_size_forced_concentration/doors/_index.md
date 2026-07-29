@@ -16,11 +16,12 @@ updated: 2026-07-24T01:37:38Z
 [[g2_divergence/div/L170_size_forced_concentration/_index|..]]
 
 [[g2_divergence/div/L170_size_forced_concentration/doors/realizability_direction/_index|realizability_direction/]]:
-Open door: the sign-carrying OPPOSITE direction of the record dialectic -- which
-letter words, with which entropy/degeneracy statistics, are realized by integer
-orbits of a given driver. L170 is the sign-blind confinement half; any rigidity
-mechanism must put its driver-distinguishing premises here, because the recorded
-measurements show letter-level non-degeneracy does not distinguish the drivers.
+Open door: the sign-carrying OPPOSITE direction of the record dialectic --
+which letter words, with which entropy/degeneracy statistics, are realized by
+integer orbits of a given driver. L170 is the sign-blind confinement half; any
+rigidity mechanism must put its driver-distinguishing premises here, because
+the recorded measurements show letter-level non-degeneracy does not distinguish
+the drivers.
 
 ***
 

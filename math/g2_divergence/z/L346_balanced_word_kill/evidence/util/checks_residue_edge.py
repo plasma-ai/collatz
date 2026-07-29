@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 5: the residue boundary.
+"""The residue boundary.
 
 Angle with s just ABOVE 1/sqrt(5) (worst-case guaranteed event is
 negative there): does single-event pricing still kill random phases

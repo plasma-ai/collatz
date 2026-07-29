@@ -23,7 +23,8 @@ window -- the pin 2^(E+1) > 3^g, word rigidity mod 2^E with the per-word exit
 cap, the Theorem T3 per-(g, E) cell bound, cheap-E confinement, and no-skip
 first returns. Seconds; j = 14 under a minute.
 
-[[g2_divergence/div/L341_spray_window_census/evidence/verify/_index|verify/]]: Independent second-route attack on the whole L341 spray-window census row.
+[[g2_divergence/div/L341_spray_window_census/evidence/verify/_index|verify/]]:
+Independent second-route attack on the whole L341 spray-window census row.
 
 ***
 

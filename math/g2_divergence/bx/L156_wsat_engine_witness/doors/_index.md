@@ -17,20 +17,20 @@ updated: 2026-07-23T21:24:21Z
 
 [[g2_divergence/bx/L156_wsat_engine_witness/_index|..]]
 
-[[g2_divergence/bx/L156_wsat_engine_witness/doors/counting_compatible_surgery/_index|counting_compatible_surgery/]]: Open door: extend the non-entailment from the engine subset to
-full class A by a counting-compatible surgery -- a witness that
-violates SL(i)'s upper face while ALSO satisfying Ax1's two-sided
-counting (and Ax3), which W-SAT provably does not (sizes inflate
->= 5/4 over distinct labels; sizes non-integral). The full-class
-non-entailment is OPEN until such a witness exists or is walled.
+[[g2_divergence/bx/L156_wsat_engine_witness/doors/counting_compatible_surgery/_index|counting_compatible_surgery/]]:
+Open door: extend the non-entailment from the engine subset to full class A by
+a counting-compatible surgery -- a witness that violates SL(i)'s upper face
+while ALSO satisfying Ax1's two-sided counting (and Ax3), which W-SAT provably
+does not (sizes inflate >= 5/4 over distinct labels; sizes non-integral). The
+full-class non-entailment is OPEN until such a witness exists or is walled.
 
 [[g2_divergence/bx/L156_wsat_engine_witness/doors/exponent_mode_witness/_index|exponent_mode_witness/]]:
 Open door: the breakage-zone exponent-mode witness -- surger sizes at the fast
-per-odd-step rate 2^(-31/32) (ledger gain 63/32 in (31/16, 2), breaking the 1/16
-retardation floor). Lemma-S compatible (2^63 > 3^32) but properness-obstructed
-in amortized form: unbounded fast steps drive size/label -> 0. Sharp
-statement = properness forces an amortized alpha-window in-class while the
-per-step window stays non-entailed; certificate is successor work.
+per-odd-step rate 2^(-31/32) (ledger gain 63/32 in (31/16, 2), breaking the
+1/16 retardation floor). Lemma-S compatible (2^63 > 3^32) but
+properness-obstructed in amortized form: unbounded fast steps drive size/label
+-> 0. Sharp statement = properness forces an amortized alpha-window in-class
+while the per-step window stays non-entailed; certificate is successor work.
 
 [[g2_divergence/bx/L156_wsat_engine_witness/doors/threshold_rung_spec/_index|threshold_rung_spec/]]:
 Open door: the threshold-rung successor spec -- an in-class windowed engine
@@ -44,8 +44,8 @@ conditional-in-class or needs the witness-vs-hypothesis split stated.
 Walled door: the unfenced statement (W-SAT properness at EVERY admissible root,
 periodic allowed). Cannot work: five eps = -1 periodic roots {10, 34, 68, 82,
 136} break finite-sublevel properness -- the backward cycle laps contract
-(slopes 8/9 and 2048/2187 < 1), piling infinitely many bounded-size nodes on the
-cycle labels -- and u0 = 2 at eps = +1 breaks label injectivity. The
+(slopes 8/9 and 2048/2187 < 1), piling infinitely many bounded-size nodes on
+the cycle labels -- and u0 = 2 at eps = +1 breaks label injectivity. The
 non-periodicity fence is the repair and is part of the claim.
 
 ***

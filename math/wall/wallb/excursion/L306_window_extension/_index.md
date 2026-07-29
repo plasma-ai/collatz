@@ -131,7 +131,7 @@ L297's census is continuity, not independence: its primitives compute
 the same objects as the ledger suite; the numbers were independently
 reproduced by three disjoint routes (forward deep-end sweep,
 state-deduped level DP, trial-division predecessors) before the claim
-was trusted. Certification in range is superseded one cell up and
+was relied on. Certification in range is superseded one cell up and
 then refuted from r = 22 by
 [[wall/wallb/excursion/L314_diagonal_break/_index|L314]], which
 consumes this page's census machinery and margin watch.
@@ -154,7 +154,7 @@ consumes this page's census machinery and margin watch.
 
 1. Independent fresh-context verification to earn tier 1; the
    census numbers were already reproduced by three disjoint routes
-   before trust, which is the natural attack surface to repeat
-   fresh.
+   before being relied on, which is the natural attack surface
+   to repeat fresh.
 2. The frontier is not here: pushes on the diagonal belong to L314
    and its successors -- this page's claims are finite and closed.

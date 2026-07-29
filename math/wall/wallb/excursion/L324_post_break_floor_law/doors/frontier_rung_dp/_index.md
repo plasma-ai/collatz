@@ -4,8 +4,8 @@ desc: |
   Seed this page's state-deduped level DP at each of the eleven
   frontier rungs, both signs, r <= 26, and read their increment
   tables the way this stratum read the anchor's. Gate 0: reproduce
-  the committed r <= 7 rung tables exactly before trusting any new
-  cell. Open.
+  the committed r <= 7 rung tables exactly before relying on any
+  new cell. Open.
 tags: []
 sources: []
 status: open
@@ -24,7 +24,7 @@ cheap: it runs both signs to r = 28 in seconds at the anchor, and rung trees are
 structurally SIMPLER (no loop edge at the root). The open leg: seed the same DP
 at each of the eleven frontier rungs, both signs, to r <= 26, and read the
 resulting B_u/dB_u increment tables through this stratum's lens (floors, splits,
-ray segments, deaths). Gate 0, before trusting any new cell: reproduce the
+ray segments, deaths). Gate 0, before relying on any new cell: reproduce the
 committed r <= 7 rung tables exactly -- the pinned regression values live with
 the spine-growth estate. The value-law reading of those tables (the D_r
 regularity program around L264/L272) belongs to the value-law stratum; this door

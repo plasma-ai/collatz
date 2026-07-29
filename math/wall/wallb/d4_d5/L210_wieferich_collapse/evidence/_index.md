@@ -33,7 +33,7 @@ congruence-certified, and the Lemma B consistency legs. ~0.1 s.
 `main.py` is self-contained: orders by divisor descent, every
 membership decided by a cyclic-order test AND a group-theory-free
 full-period scan, every sweep candidate re-verified by direct
-modular exponentiation (no linearity trusted in any decision), and
+modular exponentiation (no linearity assumed in any decision), and
 the three committed witnesses (e_1 = 200246592, 417672710,
 19148594400) asserted exactly and congruence-certified -- the
 FENCE is loud: these exceed any literal replay cap, so the
@@ -44,4 +44,4 @@ shortens the linearity cross-check to 300 k; default full realizes
 and verifies all d targets (364 and 1755 per sign) with 2000-k
 linearity.
 
-Runtimes (this machine): ~0.07 s `--quick`, ~0.08 s default full.
+Runtimes: ~0.07 s `--quick`, ~0.08 s default full.

@@ -28,7 +28,7 @@ every segment run, so a refutation would need a word-level
 counterexample, and none exists at any tested k).
 
 **The attack design.** Refute the rig by independent re-derivation,
-trusting nothing from the claim's own code. (i) Re-implement the tag
+assuming nothing from the claim's own code. (i) Re-implement the tag
 step from the statement's conventions alone and compare the full run
 trace from a^k against the stated inventories word-for-word,
 reporting the exact word and step index of any mismatch — the

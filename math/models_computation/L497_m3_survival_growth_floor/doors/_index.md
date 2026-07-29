@@ -30,8 +30,8 @@ must satisfy are recorded here.
 Walled door: port the m = 5 positive-fraction survival mechanism (the death
 ledger of L493, rate exactly 2) to m = 3. The wall is a theorem: L498 gives
 N3(k)/2^k <= (966/1000)^k, so the m = 3 never-dip fraction tends to 0 and no
-positive-fraction statement is available -- the ledger's convergence input fails
-at m = 3 for a structural reason, not a bookkeeping one.
+positive-fraction statement is available -- the ledger's convergence input
+fails at m = 3 for a structural reason, not a bookkeeping one.
 
 ***
 

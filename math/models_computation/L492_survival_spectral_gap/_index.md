@@ -34,7 +34,7 @@ status: proved
 tier: 1
 depends_on: [L47, L48, L493, L498]
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-23T16:45:04Z
+updated: 2026-07-28T10:43:46Z
 ---
 
 # models_computation/L492_survival_spectral_gap
@@ -60,6 +60,15 @@ recomputed through the full L493 pipeline, per-level bounds c5
 2^k <= N5(k) <= 2^k and N3(k)^65 <= R^k on the whole computed range with an
 independent cross-check DP, exact test vectors, and two mutation legs. Exact
 integer and Fraction arithmetic; quick ~0.1 s, full ~0.5 s.
+
+[[models_computation/L492_survival_spectral_gap/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+survival spectral gap -- the Tao diagonal-decay shadow reading
+the reopened spectral program's priced sub-Markov operator as
+exactly the Lemma 1.12 recursion of Tao (arXiv:1909.03562), with
+Proposition 1.17's diagonal-regime decay as the published partial
+shadow both branches of the door's gap(j) kill test now read
+against. Tier-0 by construction; one directory per idea.
 
 ***
 
@@ -110,7 +119,7 @@ N3(k)^65 <= R^k this assembly consumes as a dependency]] (also covered by the
 evidence's direct per-k re-verification), and the separation is one exact
 rational comparison. Machine evidence green in quick and full modes; the
 evidence re-verifies the sibling's inequality directly at every computed level
-rather than trusting it, so this page's green does not depend on the sibling's
+rather than assuming it, so this page's green does not depend on the sibling's
 artifacts. Holding at tier 1: an independent fresh-context refutation campaign
 checked c5 2^k <= N5(k) <= 2^k exactly at every k <= 700 with its own DP counts
 and the exact c5 rational (which, with the independent closure of L493's every-k

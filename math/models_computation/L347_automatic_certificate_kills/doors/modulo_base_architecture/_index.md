@@ -46,8 +46,8 @@ verbatim.
 
 **Recorded results (construction record of this claim).** At threshold 2^16 with
 r = 1: tail size N = 3 UNSAT in a single solver call (about 8 s; the base
-discharges 322 of 2421 POS obligations), N = 4 UNSAT (about 115 s). N = 5 sat in
-the hard-SAT regime at session close — consistent with the
+discharges 322 of 2421 POS obligations), N = 4 UNSAT (about 115 s). N = 5 sat
+unresolved in the hard-SAT regime — consistent with the
 [[models_computation/L347_automatic_certificate_kills/doors/n5_window/_index|n5_window]]
 wall.
 

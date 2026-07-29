@@ -43,7 +43,7 @@ Membership u in <2> mod p^k uses the unique-subgroup test in the
 cyclic group (Z/p^k)*: u in <2> iff u^{ord_{p^k}(2)} == 1. Exact
 integer arithmetic only; deterministic. Exit 0 iff all pass.
 
-Runtime: ~1 s (--quick), ~3 s (default = full depth caps).
+Runtime: ~0.1 s (--quick and default full alike).
 """
 
 import sys

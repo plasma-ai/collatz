@@ -78,7 +78,8 @@ coefficients, corrected Mobius display plus the spurious-factor mutation check),
 and the determinant packaging by two independent exact routes with trace and
 exp-log legs, on fresh atoms and on the pinned full-depth atom sets.
 
-[[g2_divergence/zeta/L269_realized_zeta_atomicity/leads/_index|leads/]]: Leads of L269: one open observation -- the audit obligation on
+[[g2_divergence/zeta/L269_realized_zeta_atomicity/leads/_index|leads/]]:
+Leads of L269: one open observation -- the audit obligation on
 the published Fredholm-index bound for cycle count
 (Berg-Meinardus; Neklyudov, in-library), with the twin as the
 acceptance test: any sound reading must output at least 3 on

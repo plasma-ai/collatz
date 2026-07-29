@@ -29,8 +29,8 @@ v_2(x - p_{q,c}) = v_2(x + c/q) = v_2((qx + c)/q) = nu_2(qx + c) =
 e_{q,c}(x), since v_2(q) = 0 (q odd). The next division depth of a
 map at x is the 2-adic distance from x to that map's own pole. This
 is the identity stated at
-[[wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207]](v)(b),
-re-derived here in one line.
+[[wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207]]'s
+cross-reference (b), re-derived here in one line.
 
 ## 1. Lemma S (the shell as a clopen coset)
 

@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:37:26Z
+updated: 2026-07-28T10:51:29Z
 ---
 
 # g2_divergence/c1/L14_odd_children_rotation
@@ -61,6 +61,14 @@ Machine evidence for L14: child formulas vs brute force both signs, single
 identity numerically and by orders, depth-D rigidity sufficiency (D <= 8 full)
 with minimality witnesses D = 2..6, the u = 1 self-loop, and the cousin
 conjugation.
+
+[[g2_divergence/c1/L14_odd_children_rotation/leads/_index|leads/]]:
+The claim's lead folder: graded observations on the phase-tower
+exact-system door. One entry stands -- Wirsching's published
+predecessor-density program read as a worked instance of the
+door's substitution-presentation recipe, with his Conjectures 1-3
+as the published form of the door's self-propagation question.
+One directory per idea.
 
 ***
 
@@ -102,6 +110,24 @@ carry the phase as a coordinate -- is recorded at
 up by L36's doors. The phase tower (types refine one level per odd step,
 never closing at a finite level) is the precise object a self-referential
 exact cover must exploit.
+
+**Cousin walk (navigation).** The same cyclic 3-power tower carries a
+second power-of-2 walk one lane over:
+[[g2_divergence/L561_coset_segment_dichotomy/_index|L561's inverse-cube
+coset walk M_n(k) = rep(2^{-1} 8^{-k} mod 3^n) -- a genuine unit-group
+walk, the exponent progression -(3k+1) in discrete-log-base-2
+coordinates -- whose open item is the order of visitation on proper
+segments, never which values occur]]. The rotation sigma is its affine
+cousin with multiplier 4 = 2^2, but an analogue, not a sibling under one
+chart: over Z[1/3] the conjugation x -> x + 1/3 turns sigma into
+multiplication by 4, and no such conjugation exists mod 3^h -- 3 is not
+invertible, and exactly that failure is what makes sigma a single full
+cycle on all of Z/3^h, units and non-units alike, rather than a
+unit-group rotation -- so sigma carries no discrete-log coordinate. What
+this claim's rigidity clause (R) and phase-tower doctrine transport --
+positional data one 3-adic level at a time -- is candidate visitation
+tooling for that need, at the stated gap: the exactness here is
+full-cycle, and L561's need is proper-segment.
 
 **Provenance (honesty).** The ingredients are classical in essence: the
 v -> 4v + 1 predecessor relation and the 3-adic layering appear in

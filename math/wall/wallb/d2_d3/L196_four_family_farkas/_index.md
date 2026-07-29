@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T02:35:00Z
-updated: 2026-07-24T02:33:04Z
+updated: 2026-07-28T10:26:30Z
 ---
 
 # wall/wallb/d2_d3/L196_four_family_farkas
@@ -78,6 +78,11 @@ responses on grids to 2^196-2^207, the anchor equality refutation, descent
 cp = 0 exact, the Farkas closure over symbolic L3-pairs at five rationals in (0,
 1), and the D_{x+2} counter-instantiation with j >= 2 re-basing. Exact
 arithmetic; quick = full, < 5 s.
+
+[[wall/wallb/d2_d3/L196_four_family_farkas/leads/_index|leads/]]:
+Leads on the four-family Farkas kill: durable observations about
+where the scoped U_PRIMARY kill's open unrestricted-U face meets
+the rest of the corpus.
 
 ***
 
@@ -119,8 +124,9 @@ unrestricted-U form is recoverable is the open face of this claim
 (see the door below): re-basing the jump families at j >= 2 restores
 a constant D_{x+2} read (machine-checked), and any finite U excludes
 only finitely many j, but no proof is filed. Nothing is claimed
-about c = 1 (the horizon schedule, whose fate is the L301/L247
-story) or c > 1 (L200's vacuity).
+about c = 1 (the horizon schedule, whose fate is the L558/L559
+story with L247 — L301, the original horizon row, is refuted) or
+c > 1 (L200's vacuity).
 
 **Area frame.** [[wall/_index|The wall chapter's kill-first grading with
 its scope carried honestly: the growing-window candidate class dies by

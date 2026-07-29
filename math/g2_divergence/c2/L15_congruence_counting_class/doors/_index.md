@@ -19,8 +19,8 @@ updated: 2026-07-23T20:37:26Z
 Open door: push the certified fixed-game exponent ladder -- higher levels k,
 bigger Bellman search caps, richer weight seeds -- toward the decisive sup
 question sup_k gamma*_k = 1. The k = 4 two-sided bracket and the realization
-caps at k = 2, 3 bound the arena; the windowed schema (L58) is the proven way to
-extend rungs without leaving the class.
+caps at k = 2, 3 bound the arena; the windowed schema (L58) is the proven way
+to extend rungs without leaving the class.
 
 ***
 

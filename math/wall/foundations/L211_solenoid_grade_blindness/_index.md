@@ -74,7 +74,7 @@ status: proved
 tier: 0
 depends_on: [L66]
 created: 2026-07-23T21:55:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-28T10:30:44Z
 ---
 
 # wall/foundations/L211_solenoid_grade_blindness
@@ -103,11 +103,14 @@ independent trajectories, and the general-segment and INTO-1 congruence faces
 with the 7 -> 11 -> 17 endpoint witness. Exact arithmetic; quick ~0.1 s, full
 ~0.2 s; exit 0 = green.
 
-[[wall/foundations/L211_solenoid_grade_blindness/leads/_index|leads/]]: Leads of L211: the nonsingular-category twin blindness -- the
+[[wall/foundations/L211_solenoid_grade_blindness/leads/_index|leads/]]:
+Leads of L211: the nonsingular-category twin blindness -- the
 one-line negation conjugacy on Z_2 that upgrades the
 grammar-scoped twin-blindness rows (L16, L143, L211, L48) to the
 full nonsingular category, with the marked positive half-lattice
-as the only surviving asymmetric datum.
+as the only surviving asymmetric datum; and the twin-odd
+quasimorphism watch -- L337's perpetuity-quasimorphism hunt as the
+watch candidate for the dormant nonabelian_compactifications door.
 
 ***
 

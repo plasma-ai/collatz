@@ -1,14 +1,14 @@
 ---
 name: models_computation/L137_macro_step_cone/doors/refute_the_cone
 desc: |
-  Attack brief against L137: every committed refutation surface —
-  independent re-derivation of both row tables from the tag rules,
-  an independent encoder and exact simplex re-deciding grid cells,
-  independent dual verification, and probes of the exactness
-  argument's sub-cone split. Recorded as the standing attack
-  design; prior verification outcomes warrant nothing here and the
-  door stays open until a fresh-context verifier runs the program
-  against this tree's artifacts.
+  Walled attack brief against L137: table re-derivation, sub-cone
+  split probe, independent dual verification, independent
+  re-decision, and normalization presses. The program was run by
+  the independent fresh-context campaign with zero breaches; its
+  encoder/simplex and j%16 duals are preserved verbatim under
+  evidence/verify/ as the frozen verify leg, re-run at the
+  ceremonies that touch this claim. The wall reopens on a failing
+  dual, a SAT cell, or a demonstrated missing D-side table row.
 tags: []
 sources: []
 status: walled
@@ -22,7 +22,11 @@ updated: 2026-07-23T18:01:26Z
 
 ***
 
-**Attack surfaces, in decreasing order of leverage.**
+**Walled record.** The five attack surfaces below, in decreasing
+order of leverage, stand as the door's reopening program — that
+program remains the door's value. Each surface carries what the
+independent fresh-context campaign did when it ran the program
+with zero breaches.
 
 1. **The tables.** Everything rests on the row tables being exactly
    the step relation on the invariant language. Attack: re-derive
@@ -32,7 +36,9 @@ updated: 2026-07-23T18:01:26Z
    already does the word-level cross-validation, and the D'-side
    emptiness survives even a spurious-row defect (a relaxation's
    UNSAT still yields emptiness), but a MISSING row on the D side
-   would break exactness — the sharpest single target.
+   would break exactness — the sharpest single target. The campaign
+   extracted both tables by raw simulation on a 40x40 box and
+   matched them against the claim's tables.
 2. **The sub-cone split.** Exactness needs the residue splits
    u = M t + off to partition each guard region bijectively and the
    key residues to be constant per sub-cone. Attack: enumerate
@@ -40,21 +46,22 @@ updated: 2026-07-23T18:01:26Z
    candidate coefficient vector, and compare against the generated
    constraint evaluation — any state where the two disagree
    convicts the generator. (A box check cannot prove the split; it
-   can refute it cheaply.)
+   can refute it cheaply.) The campaign pressed states in a box and
+   found no disagreement.
 3. **The duals.** Re-verify all thirty committed certificates with
    an independent checker: regenerate the systems from an
    independent generator, match rows semantically (not textually),
    and check y >= 0, y^T A <= 0, y^T b > 0 in independent exact
-   arithmetic. A single failing dual reopens its cell.
+   arithmetic. A single failing dual reopens its cell. The campaign
+   verified all thirty on-disk duals under the independent checker.
 4. **The decision claim itself.** Re-run the LP per cell with an
    independent encoder and simplex; a SAT anywhere in the grid
    refutes the claim outright (and on the D side would be
    lemma-grade news — the falsifier gates in the original search
-   harness were built for exactly that event and never fired).
-   During the original verification an independent implementation
-   re-decided cells including both j%16 systems and agreed UNSAT
-   throughout; those outcomes are history, not evidence — a
-   fresh-context verifier should re-run, not cite.
+   harness were built for exactly that event and never fired). The
+   campaign re-decided all 32 cells UNSAT with self-verified duals,
+   including both j%16 systems, plus an 18-cell off-grid extension;
+   the engine and its duals are frozen in-tree.
 5. **The normalization prose.** (N1)-(N4) are the only steps
    between "the LP is UNSAT" and "the class is empty". Attack: find
    a per-shape-affine keyed MS certificate that survives outside
@@ -62,3 +69,11 @@ updated: 2026-07-23T18:01:26Z
    common denominator trick, or a key pattern the global shift
    breaks. The proof's (V)-normalization argument closes each of
    these; a counterexample to any single step reopens every cell.
+   The campaign pressed exactness and normalization with
+   planted-SAT and corrupted-dual controls in both directions.
+
+**The wall.** The brick is the frozen verify leg at
+`evidence/verify/`: the campaign's encoder/simplex and both j%16
+duals, preserved verbatim and re-run at the ceremonies that touch
+this claim. The door reopens on a failing dual, a SAT cell, or a
+demonstrated missing D-side table row.

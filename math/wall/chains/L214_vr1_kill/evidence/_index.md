@@ -17,7 +17,7 @@ updated: 2026-07-23T20:39:16Z
 [[wall/chains/L214_vr1_kill/_index|..]]
 
 [[wall/chains/L214_vr1_kill/evidence/main.py|main.py]]:
-Exact-integer verifier (no floats, exit 0 = green, ~1.5 s full /
+Exact-integer verifier (no floats, exit 0 = green, ~0.5 s full /
 ~0.2 s --quick): Lemma M's LTE units and the Phi-partner identity on
 all 422 primary chains, the M2 congruence, Lemma A's unique bar
 attainers at sign-negated anchor residues (14/16), the -1

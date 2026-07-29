@@ -3,7 +3,7 @@ name: integration_gate
 desc: |
   The mechanical screen a lane candidate passes before it reaches the
   integration branch: the seven checks, what BLOCK, FLAG and BASELINE
-  mean, true-target-delta attribution across cross-merges, the verdicts
+  mean, rehearsed-target-delta attribution across cross-merges, the verdicts
   the screen cannot reach, and the merge facts a reader needs before
   treating a BLOCK as a defect.
 tags: []
@@ -15,10 +15,10 @@ updated: 2026-07-27T12:52:06Z
 # integration_gate
 
 A lane candidate is screened before it merges. The screen is mechanical: it
-decides path ownership, id discipline, custody, generated-view freshness and
-lint cleanliness, and it decides nothing about whether the mathematics inside an
-owned folder is true. Anything it cannot decide is named here rather than left
-to be discovered at the merge.
+decides path ownership, id discipline, custody, refuted standing, generated-view
+freshness and lint cleanliness, and it decides nothing about whether the
+mathematics inside an owned folder is true. Anything it cannot decide is named
+here rather than left to be discovered at the merge.
 
 The discipline is the same at every altitude. A lane manager merging its own
 sub-children screens them exactly as the integration branch screens the lane.
@@ -70,14 +70,15 @@ complete repair list.
 
 - **C1 scope containment.** Every changed path lies in a surface the candidate's
   docket owns. Shared admissions are the generated claim ledger (screened by C5)
-  and the shared wiki root. A candidate's own orchestration seed is admitted;
-  another node's is not.
+  and the shared wiki root. A candidate's own orchestration seed is admitted —
+  its descendants' seeds included, since a descendant's branch extends the
+  candidate's name; a node's outside the subtree is not.
 - **C2 custody.** A card under another owner's custody is byte-untouched — its
   claim page and its generated ledger row both. The custodian itself is exempt,
   by name.
 - **C3 id discipline.** Every claim id the delta introduces falls in the
   candidate's allocated block; no refuted or retired id is re-minted; no id
-  collides with the merge base, the integration base, or another block; a claim
+  collides with the merge base, the target base, or another block; a claim
   folder's name and its frontmatter id agree. A claim is recognised by the
   corpus frontmatter contract — its index page declares `id: L<n>` — so a lead,
   route or evidence path that merely wears a claim-shaped name is not misread as
@@ -86,8 +87,10 @@ complete repair list.
   including a fresh mint born above tier 0 — is flagged for judgment. Authorship
   cannot be detected mechanically, so the screen flags and a reader rules.
 - **C5 generated-view freshness.** The candidate is merged in a disposable
-  worktree, the math wiki is regenerated, and the claim ledger is compared byte
-  for byte. Drift means the generated view was hand-edited or left stale.
+  worktree, the claim ledger is regenerated with `tools ledger`, and the result
+  is compared byte for byte against the merged tree's ledger (equivalently,
+  `tools ledger --check` gates the worktree). Drift means the generated view was
+  hand-edited or left stale.
 - **C6 gate battery.** Wiki lint runs on every wiki root the delta touches — the
   math root always, the shared and helm roots whenever they are written — and
   the reference linter runs on the merged candidate. A `lean/` touch is flagged

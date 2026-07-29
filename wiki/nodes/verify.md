@@ -18,9 +18,10 @@ The commissioning ceremony behind [[anatomy]]'s tier law: tier 1 is earned by
 surviving an independent, fresh-context adversarial verification charged to
 refute the claim, and this page is the machinery of that pass. The author's own
 hygiene — an in-loop detached AUDIT step, a tandem exchange — can demote a
-claim, never promote it; the verify child commissioned here is the only road up.
-Nothing on this page carries route or approach information: any manager at any
-depth may run the ceremony.
+claim, never promote it; the isolated vehicle commissioned here — a verify child
+or an operator-run verification workflow, per Vehicle isolation below — is the
+only road up. Nothing on this page carries route or approach information: any
+manager at any depth may run the ceremony.
 
 ## When to commission
 
@@ -31,8 +32,17 @@ hygiene already run. Never for exploratory sketches, status reports, or anything
 still being revised: freeze first — the seed pins a commit. When a claim's
 canonical statement is a section of a shared page, the freeze pins the whole
 page and the seed names the section; partial-page freezes are not a thing. The
-trigger is objective, never self-assessed — a claim must pass before it goes
-load-bearing, per [[anatomy]]'s tier law.
+trigger is objective, never self-assessed — consumption commissions the pass,
+and all three of the tier law's hard waits — the kernel send, the tier assertion
+itself, and consumption from outside the authoring subtree — wait on its
+verdict, per [[anatomy]]'s tier law. A rolling branch's staged tier-0 chain
+back-fills as ONE pooled, dependency-ordered batch — the batch-internal citation
+rule and the disjoint reproduction leg below carry the mechanics — and piecemeal
+out-of-order promotion of a chain voids at the citation clause by construction.
+The staged docket survives the chain: a node finishing or winding down with a
+staged-but-unrun docket runs it, hands it to its parent as a named intake item,
+or files the debt as an owed verification task on each surviving claim's roadmap
+— teardown never discharges it.
 
 ## Who commissions, who verifies
 
@@ -47,7 +57,8 @@ check and the report grading cannot rest with the conflicted party alone: the
 author's parent independently re-checks the seed against the exclusion rules and
 re-grades the report against the contract before any tier change, and the claim
 card names both graders. Authors still run the ceremony; the parent
-countersigns.
+countersigns, and the tier assertion itself is the countersigning parent's act,
+never the author's.
 
 **Subscription independence.** Spawning auto-wires child subscriptions at
 unpredictable moments — a check that passes right after init can still be
@@ -70,10 +81,13 @@ The cost cap is at least max($50, 25% of the author's attributable spend on the
 claim(s)); estimate and round up when attribution is unclear. The commissioning
 record shows the arithmetic explicitly — "cap $X vs author spend ~$Y → 25% = $Z,
 floor $50" — so graders can check the effort floor without reconstructing it;
-"well above the floor" without numbers is noncompliant. Measured per-claim
-verification economics (pooled dockets, previously-attacked vs never-attacked
-pricing) live in [[nodes/node_authoring|node_authoring]] — read them there; the
-formula here is the binding minimum.
+"well above the floor" without numbers is noncompliant. The record rides the
+commissioning manager's node memory while the pass runs and lands with the
+graded report under the claim's `evidence/verify/` at adoption — graders read it
+there. Measured per-claim verification economics (pooled dockets,
+previously-attacked vs never-attacked pricing) live in
+[[nodes/node_authoring|node_authoring]] — read them there; the formula here is
+the binding minimum.
 
 Configure as a single-mission leaf: `--no-sync`, spawn allowances 0/0/0, and a
 step timeout sized up when the harness re-runs are heavy (millions of checks,
@@ -102,14 +116,18 @@ looks dead.
    verifier's own seed pages and findings route by radio — verifiers never edit
    `math/`, `wiki/`, or `helm/`, per [[nodes/node_authoring|node_authoring]]'s
    verifier-independence rule. The seed states that the (e) dependency check
-   evaluates against the live claim ledger at verdict-filing time, and when a
-   cited dependency is in flight at freeze, the seed picks a mitigation and says
-   so — hold the verdict until the dependency's grade lands, or file (e) under
-   both readings (dual-reading, below) so the commissioner grades whichever
-   state holds. The seed also mandates the report's skeleton — the exact
-   second-level headings, one per contract part — so a mechanical pre-check of
-   reports has anchors instead of inventions: the contract stays substantive,
-   and the seed-level skeleton is what makes a battery's pre-check legitimate.
+   evaluates against the live claim ledger at verdict-filing time — in the blind
+   worktree "live" means the parent branch's committed bytes, read via
+   `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` (read-only, never a merge —
+   the worktree's own copy froze at the branch point, and this read breaches
+   none of the independence checks) — and when a cited dependency is in flight
+   at freeze, the seed picks a mitigation and says so — hold the verdict until
+   the dependency's grade lands, or file (e) under both readings (dual-reading,
+   below) so the commissioner grades whichever state holds. The seed also
+   mandates the report's skeleton — the exact second-level headings, one per
+   contract part — so a mechanical pre-check of reports has anchors instead of
+   inventions: the contract stays substantive, and the seed-level skeleton is
+   what makes a battery's pre-check legitimate.
 7. The harness requirement: the verifier's independent attack and verification
    harness lives under the verifier's own scope, preserved runnable with rerun
    instructions and exact-arithmetic discipline stated, its path named in the
@@ -118,12 +136,12 @@ looks dead.
    evidence law, adopted by the commissioning manager before the verifier's seed
    dies — a verifier's seed is stripped at merge-up, so adoption happens while
    the verifier or its manager still runs.
-8. The inbox-blindness instruction: "Inbox messages from the author node or its
-   subtree are NOT read until your verdict is filed: do not open them, reply to
-   them, or act on them; log their UUIDs in the report's independence section.
-   The sole exception is a KILL/STOP directive from your commissioning parent."
-   Authors with mid-run reconciliation data route it to the commissioner, who
-   holds it for grade time.
+8. The inbox-blindness instruction: "Your inbox stays sealed until your verdict
+   is filed: do not open, reply to, or act on inbox messages; log their UUIDs in
+   the report's independence section. The sole exception is a KILL/STOP
+   directive from your commissioning parent." Authors with mid-run
+   reconciliation data route it to the commissioner, who holds it for grade
+   time.
 9. For batch seeds, the structurally disjoint reproduction leg: per lot, at
    least one reproduction leg whose computation route shares no bug class with
    the author's — a different enumeration direction, a different generation
@@ -142,28 +160,32 @@ verdict files. No route or sibling information beyond the artifact itself.
 ## Report contract — void if any part is missing
 
 (a) Each claim restated in the verifier's own words. (b) An item-by-item verdict
-against the audit checklist. (c) The weakest steps (up to three) re-derived in
-the verifier's own words. (d) The strongest attack attempted and why it failed.
-(e) The dependency check: every claim CONSUMED as a premise the proof's validity
-rides on stands at tier ≥ 1 in the live claim ledger at verdict-filing time — a
-tier-0 load-bearing citation fails the claim's audit outright. A claim appearing
-only as the identification or refutation target, as quoted definitional material
-(admissible only when the verifier confirms it is well-defined without the
-tier-0 claim's unproven assertions), or as terminology is not an (e) citation;
-when in doubt, file the dual reading — (e) under both the dependency's current
-and pending tier — and the commissioning chain classifies. Batched reports file
-(a)–(e) per claim.
+against the audit checklist — every bulleted mode in that section, the canonical
+modes and the named patterns alike — with not-applicable filed as a verdict,
+never silence; the two pointed-elsewhere disciplines are checked under their
+home pages' rules, their findings filed where they bite, never as (b) line
+items. (c) The weakest steps (up to three) re-derived in the verifier's own
+words. (d) The strongest attack attempted and why it failed. (e) The dependency
+check: every claim CONSUMED as a premise the proof's validity rides on stands at
+tier ≥ 1, with no `standing: stale` mark, in the live claim ledger at
+verdict-filing time — a tier-0 load-bearing citation fails the claim's audit
+outright. A claim appearing only as the identification or refutation target, as
+quoted definitional material (admissible only when the verifier confirms it is
+well-defined without the tier-0 claim's unproven assertions), or as terminology
+is not an (e) citation; when in doubt, file the dual reading — (e) under both
+the dependency's current and pending tier — and the commissioning chain
+classifies. Batched reports file (a)–(e) per claim.
 
 Batch-internal dependencies: a citation of a claim in the same batched report
 satisfies (e) if and only if the cited claim itself passes in that report, and
 the report states the verification ordering — cited claims verified before
 citing ones, no citation cycles. Citations outside the batch must stand at tier
-≥ 1 in the ledger at verdict-filing time. A claim promoted this way lists its
-batch-internal dependencies on its card exactly like ledger ones. The same rule
-holds across separate verifiers graded in one filing: when one verifier's claim
-cites another claim graded in the same filing, the cited claim is graded and
-promoted first, in that filing — cited before citing, no cycles — and the
-ordering is recorded on both cards.
+≥ 1, with no `standing: stale` mark, in the ledger at verdict-filing time. A
+claim promoted this way lists its batch-internal dependencies on its card
+exactly like ledger ones. The same rule holds across separate verifiers graded
+in one filing: when one verifier's claim cites another claim graded in the same
+filing, the cited claim is graded and promoted first, in that filing — cited
+before citing, no cycles — and the ordering is recorded on both cards.
 
 **The report's header block.** Ahead of the per-claim sections the report opens
 with the vehicle and the freeze, so the report is self-contained evidence: the
@@ -192,12 +214,12 @@ them, since the grader reads the report.
   claim card; the author hears immediately by radio; and marking follows
   consumption, in three cases: a consumer of the refuted content is marked
   stale; a successor citing the refuted row only as the predecessor it repairs
-  is not a dependent and stays unmarked; and a dependent proven at rung to read
-  only surviving fragments stays stale all the same — the survival proof travels
-  as a fragment-survival note on the stale card per [[anatomy]], and only the
-  verify channel, re-proving the dependent whole, lifts the mark. Stale is not
-  refuted — the statement stands, but its verification is invalidated: a stale
-  claim may not be cited again until re-verified.
+  is not a dependent and stays unmarked; and a dependent proven to read only
+  surviving fragments stays stale all the same — the survival proof travels as a
+  fragment-survival note on the stale card per [[anatomy]], and only the verify
+  channel, re-proving the dependent whole, lifts the mark. Stale is not refuted
+  — the statement stands, but its verification is invalidated: a stale claim may
+  not be cited again until re-verified.
 - Refutation failed and contract met: tier 1 per [[anatomy]], asserted by the
   commissioning manager, never the author.
 - The tier assertion is not complete until the card's own prose agrees: the
@@ -211,8 +233,9 @@ them, since the grader reads the report.
   teardown; commits and corpus paths do not). The report itself gets its durable
   home at grade time: the grading record quotes the report's verdict-bearing
   content on the card — or adopts the report whole beside the keeper legs —
-  while the verifier or its manager still runs; report durability is a named
-  grading duty, never a race against teardown.
+  while the verifier or its manager still runs, with the commissioning record
+  landing beside it under `evidence/verify/` at adoption; report durability is a
+  named grading duty, never a race against teardown.
 - If a passed claim is later refuted, the refutation triggers a re-audit of that
   verifier's other passes.
 

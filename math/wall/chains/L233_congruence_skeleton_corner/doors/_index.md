@@ -36,8 +36,6 @@ and no mechanism for general t is known.
 
 ***
 
-***
-
 Three doors, all open: the full cokernel characterization (extend
 the cascade closure beyond the corner family), minima preservation
 on the trailing-loop ladder (the append injection proves <=;

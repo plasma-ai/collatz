@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L4_conditional_cycle_length_floor/doors/hardened_cor29_rerun
 desc: |
-  Door (open): discharge the program-trust leg of L4 by a hardened
+  Door (open): discharge the program-reliance leg of L4 by a hardened
   re-execution of Hercher's Corollary-29 computation -- race-free,
   exact or outward-rounded arithmetic. No cheap certificate exists
   (the proof object is the whole pruning tree); the run is bounded
@@ -27,7 +27,7 @@ updated: 2026-07-23T17:05:00Z
 a shared-variable race on the holdout count (one-sided-unsound — a
 real holdout can be masked by interleaving) and prune decisions in
 uncontrolled double-precision arithmetic (no directed rounding). Can
-the program-trust leg be discharged independently?
+the program-reliance leg be discharged independently?
 
 **Why a replay is not enough.** There is no cheap certificate: the
 proof object is the entire (near-deterministic) pruning tree, and a
@@ -48,4 +48,4 @@ separately.
 **What it buys.** A green hardened run removes leg (ii) of L4's
 conditionality: the conclusion would then be conditional on the
 Barina floor alone, and every downstream consumer of K > 1.375·10^11
-could drop the program-trust provenance note.
+could drop the program-reliance provenance note.

@@ -2,7 +2,7 @@
 name: g2_divergence/div/L343_dwell_cap_theorem/leads/corset_chain_dependency_hub
 desc: |
   Open lead: L343 is the dependency hub of the div corset chain. Three
-  displayed rows -- L533, L547, and (transitively, through L533) L534 --
+  displayed rows -- L533, L547, and (directly and again through L533) L534 --
   consume L343's clauses (a), (b), and (c) inside their own discharge
   arguments, so each is gated by L343's standing rather than by its own
   reasoning. One verification of L343 lifts the gate on all three;

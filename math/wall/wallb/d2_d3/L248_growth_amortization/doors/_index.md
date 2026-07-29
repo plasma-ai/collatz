@@ -13,7 +13,8 @@ updated: 2026-07-27T18:54:11Z
 
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index|correction_corridor/]]: The reading-A'' fence: x-dependent correction budgets in the
+[[wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index|correction_corridor/]]:
+The reading-A'' fence: x-dependent correction budgets in the
 band C(x) = omega(log log x) AND o(log x) keep their cone
 forced, while no committed chain theorem uniformly beats them —
 the door's residual open corridor. Closing it needs a chain-supply

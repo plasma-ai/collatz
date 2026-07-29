@@ -128,9 +128,9 @@ is in [_proof.md](_proof.md) and needs only pencil arithmetic.
 **Standing.** Proved. The decision is machine-made but
 exact: every arithmetic step is over Q, the simplex is deterministic
 and terminating, and every UNSAT verdict carries an independently
-re-checked Farkas dual, so trust reduces to the encoding argument
-(_proof.md, "Exact encoding") plus the word-level simulators — both
-of which the evidence re-validates rather than trusts. Holding at
+re-checked Farkas dual, so the assumed base reduces to the encoding
+argument (_proof.md, "Exact encoding") plus the word-level simulators — both
+of which the evidence re-validates rather than assumes. Holding at
 tier 1: an independent fresh-context refutation campaign re-derived
 the transition relation on L18's canonical states from the
 statement text alone, reproduced the system shapes exactly with its

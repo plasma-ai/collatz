@@ -62,8 +62,15 @@ stamps on their first lines are what the downstream steps check.
 
 **Collect the orientation -- PREPARE ran detached.** Its entire product is the
 deltas brief at `$NODE_DIR/tmp/prepare_deltas.md`; nothing else crossed the step
-boundary. Read it, then spot-check it against the raw diff stats: using the
-pre-merge hash the brief records, run `git log --oneline <hash>..HEAD` and
+boundary. Read it, confirm its first line carries the current `$ITER_REF` --
+`tmp/` scratch persists across iterations and PREPARE can die on its step
+timeout like any detached seat, so a brief that is absent or carries a stale
+stamp is the previous iteration's orientation and a PREPARE failure: record it
+in node memory, and re-derive the orientation yourself from `git log` and
+`git diff` directly (parked-conflict and trajectory records also land in
+`$MEMORY_DIR`), never plan from a stale brief. Then spot-check it against the
+raw diff stats: using the pre-merge hash the brief records, run
+`git log --oneline <hash>..HEAD` and
 `git diff --stat <hash>..HEAD` and confirm the brief accounts for every
 load-bearing delta -- a file the stats show heavily changed that the brief never
 mentions is a miss: read that change yourself now, and record the miss in node
@@ -94,17 +101,25 @@ names a refuted or relocated row, record the live row state in the plan and flag
 the stale pointer to your parent on the radio -- only the spawner repairs a
 child's NODE.md, never the node itself. Cite, never re-prove. A row you need at
 a tier it does not currently hold is a verification task to put in the plan,
-never a license to build on it as if the tier were held.
+never a license to build on it as if the tier were held. Building itself is
+never the banned act: composing at tier 0 on your own chain's tier-0 ground is
+always lawful -- the chain's survivors carry inherited provisional standing
+and the pose composes on them at full speed -- what is banned is claiming
+warrant the tree does not hold or building on an outside subtree's tier-0 row
+(it informs, never supports, per the tier law), and the verification task
+rides the plan while the chain rolls.
 
 **Lens first.** Before posing anything, state in the plan: the completion pair
 this iteration attacks, the transfer identity it rides, and the sign-site it
-prices -- exactly where the +1 enters the instrument's pinch. An instrument
-that cannot say where the +1 enters its pinch is pre-killed: spend no ATTACK on
-it -- record the pre-kill and its reason in the plan, and reframe until the
-sign-site is explicit or pose a different sub-problem. A hedged lens ("attack
-the cycle structure generally") buys a hedged attack and an unverifiable claim;
-force it sharp before any compute is priced. The lens presumes a mathematical
-pose: when the iteration's pose is a management or integration instrument --
+prices -- exactly where the +1 enters the instrument's pinch
+(`wiki/approach_vetting.md`, the lens: the vocabulary, and the live transfer
+identities named by their carrying claims). An instrument that cannot say
+where the +1 enters its pinch is pre-killed: spend no ATTACK on it -- record
+the pre-kill and its reason in the plan, and reframe until the sign-site is
+explicit or pose a different sub-problem. A hedged lens ("attack the cycle
+structure generally") buys a hedged attack and an unverifiable claim; force it
+sharp before any compute is priced. The lens presumes a mathematical pose:
+when the iteration's pose is a management or integration instrument --
 commissioning a fleet, reconciling a merge, auditing a docket -- there is no
 transfer and no sign-site to name, and the plan declares the lens inapplicable
 and says why. The declaration is a recognized move, never an evasion; what
@@ -121,18 +136,22 @@ behavior when the work completes within the swing -- the detached seats can
 finish a docket in-iteration, and a fence whose subject can vanish
 mid-iteration says what binds then, so the resolving seat never has to
 adjudicate it against the completion requirement. The pose sits at this node's
-own altitude -- the problem this node owns, at the level it owns it
-(`wiki/nodes/steps.md`, the altitude law) -- and names that altitude: a
-sub-problem sized for a node below this one is spawn material for the
+own altitude (`wiki/nodes/steps.md`, the altitude law) and names that altitude:
+a sub-problem sized for a node below this one is spawn material for the
 decomposition, never the pose (a leaf radios it up), and a dip -- a
 below-altitude obstruction on your own critical path, no child to own it, none
 worth commissioning -- is posed only by name and priced as one; a second
-consecutive dip at the same spot is a child this plan spawns. The default pose
-is the standing thread: a wound the steer marked continue is pushed again from
-its frontier -- a new target enters when the old one lands, walls, or is
-retired on the record, never because a fresh iteration prefers a fresh start.
-An invention pose is equally legal at every altitude: when the obstruction is
-that the needed mathematics does not exist,
+consecutive dip at the same spot is a child this plan spawns -- a leaf's by its
+parent, radioed up. The default pose is the standing thread: a wound the steer
+marked continue is pushed again from its frontier -- a new target enters when
+the old one lands, walls, or is retired on the record, never because a fresh
+iteration prefers a fresh start. Where your kill's ladder carries end-to-end
+maps (`wiki/anatomy.md`, the map form), the pose names the map-gap it serves.
+A pose that serves no charted gap declares its independence and the reason --
+a recognized move graded at full strength, never an evasion; a pose that
+believes in an uncharted path files its sketch as a lead in the same iteration.
+That is how new maps are born. An invention pose is equally legal at every
+altitude: when the obstruction is that the needed mathematics does not exist,
 design-it-precisely-and-take-its-first-construction-step is a full-strength
 pose with a checkable done-condition. And pose for the win: solving Collatz
 will take true breakthroughs, and the pose is where this loop decides to hunt
@@ -176,14 +195,13 @@ explicit attack pose -- on a heavy-MANAGE iteration the pose is smaller, never
 absent -- and smaller means a tighter question at the same height, never a
 lower aim. And a docket in children's hands never empties this one: while a
 lane is in flight the pose draws from what remains -- the subtree's
-filed-but-ungraded product to verify, an open claim in scope to attempt to
-refute, the standing rows to compose, the published frontier to survey against
-the standing pose -- and a plan whose pose amounts to waiting on a child is
-exactly as defective as a plan with no pose: doing nothing is never among the
-options this step prices. The pose is where the decomposition insight comes
-from -- a manager who has not fought the problem this iteration is designing
-children from memory -- so read last iteration's attack product and the
-children's feedback as this decomposition's evidence. Plan the post-spawn
+filed-but-ungraded product to verify, an open claim in scope to refute,
+the standing rows to compose (wiring or filing what the composition
+exposes, per `wiki/weaving.md`'s standing hunt), the published frontier to
+survey against the standing pose -- and a plan whose pose amounts to waiting
+on a child is exactly as defective as a plan with no pose. Read last
+iteration's attack product and the children's feedback as this decomposition's
+evidence (`wiki/nodes/steps.md`, the attack invariant). Plan the post-spawn
 verification beside each spawn (a codex-attacking child's `.codex/math_prompt.md`
 byte-identical to the codex_math_instructions fence; `agent:` and `model:`
 pins visible in its step files) -- read the artifact, never the exit code.
@@ -205,13 +223,14 @@ charge; record that divergence as calibration for the next plan's pricing,
 never as a defect. Spawns and scout tranches bill against your remaining budget,
 never the iteration cap: every spawn the plan fires this iteration (each child's
 `--max-cost` plus its integration cost), and, when this iteration arms or
-re-arms the scout, its tranche as a whole number of fully priced scout
-iterations (fan-out + weave + EXPERIMENT + REVIEW + COMMIT each -- a scout that
-can die between fan-out and grading is mispriced). Price codex-capped line items
-expecting soft-cap overshoot (~+17%, proportionally worse on small caps): a
-light iteration's ATTACK gets a modest floor cap, never a fantasy-small one. If
-the line items exceed their ledger, trim the attack's scope, never the checks --
-narrow the target, never the aim.
+re-arms the scout (the persistent lead-hunter every managing crew node keeps,
+per `wiki/nodes/scout/` -- leaves carry none), its tranche as a whole number
+of fully priced scout iterations (fan-out + weave + EXPERIMENT + REVIEW +
+COMMIT each -- a scout that can die between fan-out and grading is mispriced).
+Price codex-capped line items expecting soft-cap overshoot (~+17%,
+proportionally worse on small caps): a light iteration's ATTACK gets a modest
+floor cap, never a fantasy-small one. If the line items exceed their ledger,
+trim the attack's scope, never the checks -- narrow the target, never the aim.
 
 **Delegate the attack; plan the continuation.** The iteration's full-force
 attempt belongs to the crew member seated at ATTACK: write the posed problem
@@ -228,11 +247,11 @@ proportion to it -- their attack legs spend to the distance left to the
 done-condition, never to the product's weight. A plan that only poses the
 attack has no continuation and is not a plan. And the continuation names its
 executors by write license: memory-drain edits, tracked-path repairs, and
-one-keystroke fixes never land on a write-fenced detached seat -- the detached
-seats write scratch only, and REVIEW holds the filing pen -- so a defect a
-write-fenced seat finds is staged in scratch with its exact fix, never
-applied. The same rule binds a close-out manifest at wind-down: per artifact
-class, name the seat licensed to execute the edit.
+one-keystroke fixes never land on a write-fenced detached seat -- the attack
+chain's detached seats write scratch only, and REVIEW holds the filing pen --
+so a defect a write-fenced seat finds is staged in scratch with its exact fix,
+never applied. The same rule binds a close-out manifest at wind-down: per
+artifact class, name the seat licensed to execute the edit.
 
 Decide what to do next from the goals and accumulated context, then create the
 plan file with `fractal plan init --name=<short_descriptive_name>` (snake_case)

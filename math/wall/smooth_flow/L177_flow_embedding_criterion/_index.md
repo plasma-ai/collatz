@@ -167,7 +167,7 @@ kills every interpolating semiflow for f_C]].
 **Standing.** Proved (see [_proof.md](_proof.md)); the equivalence is
 exact mathematics with one classical citation (Koenigs
 linearization) used only in direction (1) => (2). Machine evidence
-green in quick (~25 s) and full (~95 s) modes. The corollary's
+green in quick (~21 s) and full (~2 min) modes. The corollary's
 dependency chain is mechanical: this criterion plus L171's certified
 floor.
 

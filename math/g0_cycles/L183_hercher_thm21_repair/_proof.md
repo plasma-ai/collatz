@@ -288,7 +288,7 @@ and both width formulas with audited bound directions (window terms
 with certified floor(v_l) >= 4096 take the over-bound 3/(2^{v_l}-1)
 <= 6 2^-4096 instead of an astronomical exact power), and the
 least-denominator step by classical simplest-fraction descent on a
-certified superset interval. Quick mode (~5 s) certifies Lemma C on
+certified superset interval. Quick mode (< 1 s) certifies Lemma C on
 the grid l < 300, the part-A counter-configuration, the seven-round
 calibration in both width modes with exact integer match, the
 per-round strict tightening, and the m2 = 2 reversal; full mode

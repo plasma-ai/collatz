@@ -24,15 +24,15 @@ priced increments carried.
 
 [[spine_potential/L529_no_divergent_orbit/doors/recorded_ideation_kills_divergence/_index|recorded_ideation_kills_divergence/]]:
 Walled door: graded ideation kills targeting divergence directly -- pole
-repulsion and two-pole horoball geometry -- each carrying its kill mechanism and
-a reusable falsification fixture (the constant-blindness lemma-shape; the
+repulsion and two-pole horoball geometry -- each carrying its kill mechanism
+and a reusable falsification fixture (the constant-blindness lemma-shape; the
 order-cap-on-twin-cycles check). Recorded-only judgments, Tier-0 capped except
 where cited rows carry their own tier.
 
 [[spine_potential/L529_no_divergent_orbit/doors/two_horn_factoring/_index|two_horn_factoring/]]:
 Open door (the only known route): kill both horns -- the tower kill and the
-top-density kill -- and assemble this claim from the kernel-proved partition; no
-corpus instrument attacks divergence without first splitting on the pd depth
+top-density kill -- and assemble this claim from the kernel-proved partition;
+no corpus instrument attacks divergence without first splitting on the pd depth
 behavior.
 
 [[spine_potential/L529_no_divergent_orbit/doors/unexplored_leads_cross_gap/_index|unexplored_leads_cross_gap/]]:
@@ -46,7 +46,10 @@ tests.
 One live door by honest count: the corpus contains no instrument
 that rules out divergence whole, and the horn partition is
 kernel-proved, so the assembled target's ways in are exactly its
-factors' ways in. Beside it, one dormant door holds the graded
-backlog of cross-gap approaches -- unified atlases, wall
-meta-theorems, synthesis pipelines -- named by a systematic
-ideation sweep and never pushed; none is a route until pushed.
+factors' ways in. Beside it: two dormant doors -- the derandomization-transfer
+compiler (never funded, never built, both kill tests unrun) and
+the graded backlog of cross-gap approaches (unified atlases,
+wall meta-theorems, synthesis pipelines), named by a systematic
+ideation sweep and never pushed -- neither a route until pushed;
+and one walled door recording the graded ideation kills against
+divergence, reopening only on an entry's own opt-in.

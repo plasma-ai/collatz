@@ -18,20 +18,18 @@ updated: 2026-07-26T09:40:56Z
 [[g0_cycles/L337_necklace_gcd_package/routes/_index|..]]
 
 [[g0_cycles/L337_necklace_gcd_package/routes/critical_hecke_mahler_cocycle/evidence/_index|evidence/]]:
-Machine evidence for the dead Hecke-Mahler route: exact ladder
-regeneration against L261's certified convergents, L337 (N1)/(N2)
-replay, the phase law at all ten rungs and 243 auxiliary CF
-families, the area identity, the two recorded failed variants,
-and the asymptotic's numerical brackets.
+Machine evidence for the dead Hecke-Mahler route: exact ladder regeneration
+against L261's certified convergents, L337 (N1)/(N2) replay, the phase law at
+all ten rungs and 243 auxiliary CF families, the area identity, the two
+recorded failed variants, and the asymptotic's numerical brackets.
 
 [[g0_cycles/L337_necklace_gcd_package/routes/critical_hecke_mahler_cocycle/phase_law_and_asymptotic|phase_law_and_asymptotic]]:
-Proofs for the dead route's exact content: the adjacent-fraction
-factorization of mechanical words along the CF of log2 3, the
-resulting all-level phase law t_j = p_j - q_j - [j odd] for the
-standard word, the boundary asymptotic rho_j/(q_j 3^(q_j-1)) ->
-3/(4 log 2) with effective exponent B_j, the signed core
-corollary, and the area identity A = 2 rho + D. Lead-language
-support at tier 0; the route obstruction lives on the entry card.
+Proofs for the dead route's exact content: the adjacent-fraction factorization
+of mechanical words along the CF of log2 3, the resulting all-level phase law
+t_j = p_j - q_j - [j odd] for the standard word, the boundary asymptotic
+rho_j/(q_j 3^(q_j-1)) -> 3/(4 log 2) with effective exponent B_j, the signed
+core corollary, and the area identity A = 2 rho + D. Lead-language support at
+tier 0; the route obstruction lives on the entry card.
 
 ***
 

@@ -107,8 +107,9 @@ identification is exact and walked: the +1 partner word, ORBIT order
     rho = 527 * 2^{2t} + 27,
     81 v_0 = 2^{2t + 35} - 527 * 2^{2t} - 27,
 
-machine-checked t = 1..8 (and the t-generic formulas are one-line
-inductions on the walk). Both readings consume the same regularity
+machine-checked t = 1..12 in the evidence's full mode, t = 1..4
+quick (and the t-generic formulas are one-line inductions on the
+walk). Both readings consume the same regularity
 skeleton; what the lattice chart records as the offset's SIGN, the
 pairing chart records as the pole-reflection DIRECTION. One datum,
 two charts -- neither side carries residue content the other lacks.
@@ -157,7 +158,7 @@ q rho + 2^E, v_0' = v_0 on walked appends across all loop-admitting
 walked pairs, including the repair witness q = 5, c = -1, word (6)
 with rho' = 69; margin fixed points s = c at every admitting walked
 pair and the q = 3-only Collatz-step forms; the corner-family walk
-t = 1..8 with the pairing identities v_2(v + v_0) = 2t,
+t = 1..12 full (t = 1..4 quick) with the pairing identities v_2(v + v_0) = 2t,
 v_2(v_0 - v) = 1; the last-letter invariance sweep and the
 prefix-supported word polynomial; and the ladder census 41/21
 (c = -1), 34/9 (c = +1) at the stated fence.

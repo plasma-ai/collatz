@@ -38,10 +38,13 @@ concrete reopenings:
   rates reopens the uniform-in-E form at once — the share bound's
   decay condition becomes available at every E. The current 19/10
   at L = 512 is a window artifact, not a known optimum.
-- **The undecided zone E in {7,...,11}.** Neither certificate
-  reaches 19/10 at L = 512 (uppers 39/20, lowers 15/8 and 17/9).
-  Larger L may move this boundary in either direction; the
-  computation is mechanical but the window products grow with L.
+- **The undecided value E = 7.** At L = 1024 the E = 8 lower
+  certificate passes the 19/10 frontier, so by the certified-set
+  nesting the window mechanism can never place any E >= 8 below
+  19/10; E = 7 is the only genuinely undecided value (its exact
+  bracket still straddles 19/10 at L = 1024). Larger L may decide
+  E = 7 — the computation is mechanical but the window products
+  grow with L.
 - **Diophantine input.** The failure analysis for pushing the
   window mechanism (and the related unproven window-monotonicity
   advisory) names a missing input shape: effective control on the

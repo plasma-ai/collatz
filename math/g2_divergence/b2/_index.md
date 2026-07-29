@@ -89,7 +89,8 @@ the model bad set is forced. Kill: Tight(h, K) counting with h = o(log N)
 excludes periodic-itinerary divergence -- finer input than Tao's argument
 consumes. Proved; map: model members.
 
-[[g2_divergence/b2/L49_two_track_witness/_index|L49_two_track_witness/]]: L49 (two-track witness): explicit class-A members built by
+[[g2_divergence/b2/L49_two_track_witness/_index|L49_two_track_witness/]]:
+L49 (two-track witness): explicit class-A members built by
 conjugating two copies of the genuine shortcut map onto a
 partition of Z+ -- S_W at (1, 4, 2) with bad-set lower density
 >= 1/5 and uniform O(1) itinerary discrepancy, the Ax-P variant

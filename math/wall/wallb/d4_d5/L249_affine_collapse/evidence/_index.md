@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:53:23Z
-updated: 2026-07-26T15:41:46Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d4_d5/L249_affine_collapse/evidence

@@ -19,10 +19,11 @@ updated: 2026-07-23T20:37:26Z
 
 [[g2_divergence/b1/L40_root_uniform_predecessor_pressure/doors/count_more_of_the_tree/_index|count_more_of_the_tree/]]:
 Dormant door: the slack inventory of the 9/40 window accounting -- worst-case
-exponent charging, uncounted sterile rays and even nodes, single-level counting.
-Its class-tracked branch (states mod 3^k, min-over-lifts, exact-rational Perron
-certificates) graduated to the ladder claims L52/L148/L149; the residual slack
-(union over levels, ray mass) remains unexploited.
+exponent charging, uncounted sterile rays and even nodes, single-level
+counting. Its class-tracked branch (states mod 3^k, min-over-lifts,
+exact-rational Perron certificates) graduated to the ladder claims
+L52/L148/L149; the residual slack (union over levels, ray mass) remains
+unexploited.
 
 [[g2_divergence/b1/L40_root_uniform_predecessor_pressure/doors/literature_transfer/_index|literature_transfer/]]:
 Dormant door: derive a C-native predecessor floor by transferring

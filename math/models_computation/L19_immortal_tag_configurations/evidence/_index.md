@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/evidence

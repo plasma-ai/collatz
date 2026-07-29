@@ -129,7 +129,7 @@ depends_on:
   - L329
   - L330
 created: 2026-07-24T00:20:00Z
-updated: 2026-07-24T00:18:41Z
+updated: 2026-07-28T07:48:32Z
 ---
 
 # g2_divergence/div/L335_circle_pinning_run_count_law
@@ -145,10 +145,12 @@ tails for the sharpened suppression, and the widened hover-kill criterion with
 its 13/12 certificate.
 
 [[g2_divergence/div/L335_circle_pinning_run_count_law/doors/_index|doors/]]:
-Doors of L335: two dormant halves of one integer-realizability attack -- the
-EIM-direct hover cap (archimedean-2-adic shape mismatch, waiting on a coupling
-lemma) and the miss-rate probe (demoted to sharpening-only after the source
-registry's dwell-cap theorem closed the hover target).
+Doors of L335: the open saturation/occupancy route into criterion
+(f) from the depth dial, and two dormant halves of one
+integer-realizability attack -- the EIM-direct hover cap
+(archimedean-2-adic shape mismatch, waiting on a coupling lemma)
+and the miss-rate probe (demoted to sharpening-only after the
+source registry's dwell-cap theorem closed the hover target).
 
 [[g2_divergence/div/L335_circle_pinning_run_count_law/evidence/_index|evidence/]]:
 Machine evidence for L335: exact-rational circle-lemma sweeps, a fresh
@@ -214,7 +216,14 @@ on its own page (law vs instrument).
 
 **What this claim does NOT assert.** No integer realizability: cells
 and arcs bound integer realizers from above, and nothing here claims
-any word is realized by an integer. No dwell cap: the hover channel
+any word is realized by an integer. (The existence half lives in
+spine_potential:
+[[spine_potential/L93_entry_sequence_realizer/_index|L93's Lemma V
+makes every finite valuation word -- position ignored -- exactly one
+nonempty odd residue class]], so an arc empty of integers never
+witnesses an unrealizable word, only realizers sitting outside the
+position window the arc tracks; context, not an input.) No dwell
+cap: the hover channel
 is unbounded by this package alone -- only the closing criterion is
 narrowed. No cross-scale coupling: (c) is per-block counting, and
 the occupancy ceiling

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:26Z
-updated: 2026-07-27T14:32:30Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d4_d5/L204_exclusion_ledger/evidence
@@ -23,7 +23,8 @@ enumerations, disjointness, the 36-row ledger, AP-tail positivity, the E_g
 non-escape, general-q anchors with twin transport, Farkas signs; exit 0 iff all
 checks pass.
 
-[[wall/wallb/d4_d5/L204_exclusion_ledger/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
+[[wall/wallb/d4_d5/L204_exclusion_ledger/evidence/verify/_index|verify/]]:
+Adopted keeper harness from the fresh-context whole-row
 verification of L204 (charged to refute; verdict
 refuted-as-stated): the compound EVEN3X1 slice is one class mod
 2^(t+3) with union density 2^-(t_min+2) against the displayed

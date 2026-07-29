@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 2: the jaws.
+"""The jaws.
 
 J1  Agreement lemma: agr(c_alpha, s_m^inf) = q_{m+1} + q_m - 2.
 J2  Jaw 2 (characteristic phase): exact demand table + true minimal

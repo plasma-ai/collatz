@@ -137,6 +137,30 @@ modulo \(2\), but their first Syracuse letters are respectively \(2\) and
 the exact equality uses \(2^{E+1}\).  The evidence leg keeps this example as
 a negative control rather than silently adopting the stronger wording.
 
+**Cross-area alias (the in-tree tier-1 form).** The congruence-realization
+content of clauses (d)/(e) is an object other areas hold under their own
+names.  The dictionary sends the Syracuse word \((v_1,\dots,v_r)\) to the
+length-\(E\) T-parity word \(1\,0^{v_1-1}\cdots 1\,0^{v_r-1}\), with
+\(S^r=T^E\) on its realizers, so this page's \((E,l)\) is \((k,d)\) in
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
+(wall, tier 1): x mod 2^(k+d) |-> (length-k parity word, endpoint class mod
+2^d) bijectively, with at most ONE sporadic, not class-forced, member per
+scale past the budget]]; the two proofs run the same affine-bijection
+mechanism, this page backward through inverse letters, L199's forward on
+T-branches.  The unrefined bijection is
+[[g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (g0, tier 1):
+the joint local system of a circuit pattern is exactly its parity-word
+cylinder, one class mod 2^(n(w)) and nothing more]], and the same
+realization clause on C-words is
+[[g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 1):
+each admissible finite C-prefix is realized by exactly one residue class
+mod 2^t]].  The navigation point: re-basing (d)/(e) on the in-tree tier-1
+bijection would remove this card's outside-tree warrant from the supply
+chain feeding L566's DEEP branch and L567's witness (i), and would import
+L199's class-forced-versus-sporadic vocabulary, exactly the fence a DEEP
+consumer needs when it prices sporadic realizers.  Aliasing asserts
+navigation, never standing; nothing here lifts this claim above tier 0.
+
 **Sign-site.** The \(+1\) enters at the pinch itself: depth is
 \(d(x)=v_2(x+1)\), so the pole of the plus lane is the first register in the
 factorization.  Clause (d) reads the other \(+1\), in every affine Syracuse
@@ -186,7 +210,14 @@ No schedule count from the external registry is adopted.
 
 **Next:**
 
-1. Audit clause (d) against the source registry's convention for “scale,”
+1. Re-base clauses (d)/(e) on the in-tree tier-1 bijection, through the
+   word dictionary in the cross-area alias above:
+   [[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection]]
+   at \((k,d)=(E,l)\), or
+   [[g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]].  This is
+   the one move that removes an outside-tree warrant from the CARRY/DEEP
+   supply chain feeding L566 and L567.
+2. Audit clause (d) against the source registry's convention for “scale,”
    preserving the \(2^{E+1}\) exact-word fence.
-2. Re-run both evidence modes before any consumer spends the congruence-class
+3. Re-run both evidence modes before any consumer spends the congruence-class
    formulation.

@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-28T10:50:23Z
 ---
 
 # g0_cycles/L337_necklace_gcd_package
@@ -74,11 +74,14 @@ N5-general at all 78 pairs, N6 instances with the gcd(D_4, D_11) = 23 and
 929-sharpness legs, and exhaustive-rotation conductor maximality at small
 levels.
 
-[[g0_cycles/L337_necklace_gcd_package/leads/_index|leads/]]: Leads of L337: the perpetuity/quasimorphism direction -- the
+[[g0_cycles/L337_necklace_gcd_package/leads/_index|leads/]]:
+Leads of L337: the perpetuity/quasimorphism direction -- the
 Kesten perpetuity at the E[A] = 1 boundary whose twin primitive
 is -X in law, forcing sign-seeing instruments into bounded
 cohomology, with the (rho, D) package and its Wronskian as the
-Collatz analog of the Rademacher/Dedekind reciprocity data.
+Collatz analog of the Rademacher/Dedekind reciprocity data --
+and two literature leads serving that direction's instrument
+need: Fukuhara symbol reconstruction and Rolli syllable weights.
 
 [[g0_cycles/L337_necklace_gcd_package/routes/_index|routes/]]: Routes of L337:
 the dead critical Hecke-Mahler cocycle route -- the standard-word rho ladder
@@ -122,6 +125,26 @@ which are the load-bearing clauses for conductor-sieve consumers.
 The shell theorem on the same ladder objects is
 [[g0_cycles/L372_area1_shell/_index|L372]].
 
+**The divergence board reads the same forms.** The G2' center gate
+consumes this package's shapes at the S-unit conductors
+|2^A - 3^K|: the ladder transport law of
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568 — the
+hover coset at rung k is +-3^b (D_{k-1})^{-1}<2>, verified at its
+eight consecutive certified rung pairs]] is N5's coset shape (a
+signed 2-3-smooth unit times the previous determinant's inverse,
+read in <2>-coordinates, 2- and 3-powers interchanging mod D_j via
+2^{p_j} == 3^{q_j}); its conductor step identity
+e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' is an N1 instance, wired on
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|L568's
+ladder_step_closure lead]] with the gcd riders answered by N5's
+coprimality and N6; and
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L568's
+windowed_minimum_bound door names the general transport form —
+N5-general's renormalization shape — as its opening move]]. The
+edge is navigation only: no standing transfers in either direction,
+and L568's ladder includes semiconvergent rungs beyond the
+standard-word levels these closed forms are stated on.
+
 **How to verify.** [_proof.md](_proof.md) derives everything from the
 concatenation law in half a page each: the shared bilinear law is a
 two-line expansion, the closed form telescopes (X_j = -d_j X_{j-1}
@@ -135,8 +158,8 @@ and mod primes to j = 43, the convention rider, coprimality + N5,
 the tail recursion and renormalization at all 78 pairs i < j <= 13,
 the N6 instances (gcd(D_4, D_11) = 23; the 929 | D_7 sharpness leg
 with a non-Christoffel word realizing the failure), and
-exhaustive-rotation conductor maximality at small levels. ~5 s
-quick, ~30 s full.
+exhaustive-rotation conductor maximality at small levels. ~30 s in
+either mode.
 
 **Standing.** Recorded by its author (tier 0): proofs self-contained
 in [_proof.md](_proof.md) modulo the cited L375 inputs, evidence green
@@ -163,5 +186,8 @@ conductor-sieve consumers read]].
 1. Independent fresh-context adversarial verification — the residue
    closed forms (N5, N5-general) are the load-bearing clauses for
    [[g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U7) conductor-sieve
-   consumption, so the tier-1 pass is due before that chain leans on
-   them.
+   consumption, and
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|L568's
+   windowed_minimum_bound door names the same general transport form
+   as its opening move]], so the tier-1 pass is due before either
+   chain leans on them.

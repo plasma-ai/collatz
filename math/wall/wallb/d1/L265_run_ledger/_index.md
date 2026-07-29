@@ -110,7 +110,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-07-24T01:06:16Z
+updated: 2026-07-29T03:33:37Z
 ---
 
 # wall/wallb/d1/L265_run_ledger
@@ -130,13 +130,13 @@ survivors of the anchored discrepancy kill — the critical line
 never crosses) and the run-unbounded residue (the F2 face: manufacture beyond
 every cap, priced at rate 2/3 but with no frequency floor claimed).
 
-[[wall/wallb/d1/L265_run_ledger/evidence/_index|evidence/]]: Machine evidence
-for L265: the RL1 climb/value/census battery (engineered members to ~2^180), the
-RL2 mechanical-word cap scan with side certificates, the RL-defer attainment and
-stretch scans with the 0^100 witness, every certified constant (N1/N2/ N3, K_up,
-wall, collar, the 39-vs-41 boundary, the 2^20 collar), the exact N*/N** headline
-rationals, and the in-vivo product/ anchor/chain legs. Quick and full both < 1
-s, exit 0 = green.
+[[wall/wallb/d1/L265_run_ledger/evidence/_index|evidence/]]: Machine evidence for L265: the RL1 climb/value/census battery
+(engineered members to ~2^180), the RL2 mechanical-word cap scan
+with side certificates, the RL-defer attainment and stretch scans
+with the 0^100 witness, every certified constant (N1/N2/N3, K_up,
+wall, collar, the 39-vs-41 boundary, the 2^20 collar), the exact
+N*/N** headline rationals, and the in-vivo product/anchor/chain
+legs. Quick and full both < 1 s, exit 0 = green.
 
 ***
 
@@ -188,9 +188,9 @@ of 1/L3, 3^665 > 2^1054): RL2's run cap holds at every slope
 regardless of side, and the battery carries side certificates so the
 labels are themselves checked. Consumed as committed, cited bare:
 L194 (the candidate's admission record), L29(1), L304 (AF(i)/M3/M1),
-L261 (the CF rung certificates, replayed not trusted), and the
+L261 (the CF rung certificates, replayed not assumed), and the
 arrival-atlas and chain-ledger data rows of the d1l5 lane (constants
-replayed not trusted — the CL2 coupling below).
+replayed not assumed — the CL2 coupling below).
 
 **Area frame.** [[wall/_index|The wall chapter's grading of survivors
 run on the F1 face: after this row's unconditional-in-value kill of the

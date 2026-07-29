@@ -22,7 +22,7 @@ rational log enclosures):
 6. Corollary B2: the strip census criterion at cells with Delta > 2^K.
 7. The ledger certificates: p = 17218217 (primality, p | Delta,
    ord_p(2) = 40609, the three corner residues, spine j <= 8) and
-   p = 9343 at the q45 cell (all three residues); in --full, the
+   p = 9343 at the q45 cell (all three residues); in the full run, the
    exhaustive sweeps confirming each is the only determinant prime
    below 2e7.
 8. Window parameters by exact enclosure: b1 = 74 at the corner,

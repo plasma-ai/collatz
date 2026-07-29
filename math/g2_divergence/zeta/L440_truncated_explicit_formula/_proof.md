@@ -122,6 +122,6 @@ fixed point. Consequently "for every A, the d = +1 deep-range
 survivor set is {1, 2} for 2|A and empty otherwise" holds iff the
 d = +1 system has no positive cycle other than {1, 2} -- the cycle
 half of Collatz, equivalently (via
-[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]
-(c)(iii)) the atomic form of the realization zeta. This is a
+[[g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]
+part (c)) the atomic form of the realization zeta. This is a
 reformulation; nothing on this page decides it.

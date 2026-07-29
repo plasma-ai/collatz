@@ -42,7 +42,7 @@ L <= 3, a run entering at offset k has 3L <= 2k):
    segments, of which 4 sit at the exceptional cell N = 3 (all
    with O = 1, interior word 0 1) and 0 have M_seg = 3.
 
-Runtime: --quick ~1 s; full (default) ~50 s (the m = 17 ledger
+Runtime: --quick ~0.2 s; full (default) ~1 s (the m = 17 ledger
 enumeration and the N <= 240 sweeps).
 """
 

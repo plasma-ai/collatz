@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-23T16:50:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L75_ray_zsygmondy/evidence

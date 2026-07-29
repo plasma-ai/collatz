@@ -18,9 +18,9 @@ updated: 2026-07-24T02:19:14Z
 
 [[g2_divergence/b1/L191_b_floor_theta4/evidence/_index|..]]
 
-[[g2_divergence/b1/L191_b_floor_theta4/evidence/verify/main.py|main.py]]: Certifies
-c_4's tightness by an independent integer-root enclosure of K4 (the
-filed constant sits just below, boundary-exact), locates both
+[[g2_divergence/b1/L191_b_floor_theta4/evidence/verify/main.py|main.py]]:
+Certifies c_4's tightness by an independent integer-root enclosure of
+K4 (the filed constant sits just below, boundary-exact), locates both
 crossover points of the D = 1280 comparison by its own exact
 bisection on 10^128-scale integers instead of consuming the pinned
 brackets, and pins the vacuity boundary where the c_4 demand

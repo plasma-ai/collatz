@@ -40,7 +40,7 @@ What this checks
    cannot be raised by any amount; strict < excludes b*.
 8. Harness falsifiability: the branch-and-bound enumerator is
    cross-checked against a direct exhaustive scan at a small cap
-   (all b < q_11, bar beta_8; --full widens to b < q_13, bar beta_10),
+   (all b < q_13, bar beta_10; --quick trims to b < q_11, bar beta_8),
    and a mutated threshold (eps* widened past beta_17's rung) must and
    does admit new hits outside the pair set.
 

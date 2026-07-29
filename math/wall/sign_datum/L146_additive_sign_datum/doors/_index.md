@@ -22,8 +22,8 @@ absorbing the sign c simultaneously on the window, cycle-side, and class-label
 channels would demote the datum to bookkeeping and re-aim the wall program at
 the verified floor. Affine absorbers are excluded (no affine linearization of C
 on Z_2 -- L66); rational linearization exists only over Z[1/(q-1)]; the halving
-step forces position dependence on any single-shift absorber. Nothing excludes a
-non-affine one.
+step forces position dependence on any single-shift absorber. Nothing excludes
+a non-affine one.
 
 [[wall/sign_datum/L146_additive_sign_datum/doors/port_depth_separation/_index|port_depth_separation/]]:
 Open door: separate the port-depth strata. Three linked conjectures on the

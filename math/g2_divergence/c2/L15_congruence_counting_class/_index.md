@@ -181,7 +181,9 @@ question sup_k gamma*_k = 1.
 **Next:**
 1. Push the k = 4 floor past the k = 3 cap 0.7875 -- the door's next
    cross-level comparison.
-2. Extend the exhaustive-cap computations to k = 4.
+2. Tighten the k = 4 ceiling through L164's tighten_the_ceiling door --
+   richer move classes (triples, annealing-style walks, lifted level-3
+   runners-up); exhaustive sweeps are out of reach at k = 4 (L432).
 3. Chase sup_k gamma*_k = 1 -- either answer is structural for the
    whole method family.
 4. Restate the anchor for mixed 2^j 3^k moduli to extend growth

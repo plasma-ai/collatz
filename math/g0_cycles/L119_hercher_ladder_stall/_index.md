@@ -197,7 +197,7 @@ certificate, the ceiling enclosure and semiconvergent identity, the
 by-product rows m <= 100/124/186/669 as exact fixpoints, the
 Cor-24 stall-mode gate, the defective-print certificate, and the
 floor ladder 2^72 - 1 .. 2^75 - 1 with the sharp 2^74 - 1
-exclusion. `--quick` runs in about a minute; `--full` adds the
+exclusion. `--quick` runs in a couple of seconds; `--full` adds the
 deeper floor scan m = 92..100 and the transition-pair pin.
 
 **Standing.** Proved, in the honest-negative sense: the machinery's exhaustion
@@ -216,7 +216,7 @@ walled -- refuted by exhibited witness convergents at every computed m), and the
 surviving integrality route at the witnessed convergents
 ([[g0_cycles/L119_hercher_ladder_stall/doors/integrality_at_witnessed_convergents/_index|integrality_at_witnessed_convergents]]).
 Floor growth alone is priced out in [_proof.md](_proof.md) part E: punching the
-ladder through at general m demands verified floors of bit-length ~0.585 m --
+ladder through at general m demands verified floors of bit-length ~0.66 m --
 verified ranges of size delta^m, the ceiling itself -- so the floor route is
 brute force restated, not an amplifier.
 
@@ -254,7 +254,7 @@ C8 input]].
   walled -- refuted by exhibited witness convergents at every computed m.
 - [x] Floor growth priced out ([_proof.md](_proof.md) part E):
   punching through at general m needs verified floors of bit-length
-  ~0.585 m -- brute force restated.
+  ~0.66 m -- brute force restated.
 - [ ]
   [[g0_cycles/L119_hercher_ladder_stall/doors/integrality_at_witnessed_convergents/_index|integrality_at_witnessed_convergents]]
   -- per-witness exclusions by integrality/counting input at the odd-index

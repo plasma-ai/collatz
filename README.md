@@ -30,9 +30,9 @@ the exact state of the war on each of them.
   the periodic cores, twin-strip finiteness (L321). Page of record:
   `math/wall/_index.md`.
 - **The campaign board, as claims.** The single remaining object of kill(S) —
-  the divergence program's summability leg (L416) — the CARRY four-gap reduction
-  (L417), and the coset-minimum center gate (L419), with their doors.
-- **379 claims across six areas**, every one carrying its statement and
+  the divergence program's summability leg (L565) — the CARRY four-gap reduction
+  (L566), and the coset-minimum center gate (L568), with their doors.
+- **409 claims across six areas**, every one carrying its statement and
   standing; runnable evidence and doors wherever the corpus law requires them.
 
 ## Layout
@@ -52,7 +52,7 @@ and ranked routes.
 
 ## Verify everything yourself
 
-Nothing in this repository asks to be trusted; it asks to be re-run.
+Nothing in this repository asks to be taken on faith; it asks to be re-run.
 
 ```sh
 # the kernel corpus: build + universal audit (no roster, no silence)

@@ -24,7 +24,7 @@ floor-in-p display as the sufficient comparison 3^{6 k_p} * 20 * p * n_0^6 >=
 2^{6 e_p} at every qualifying cut of the charter rides (27, 703, 64; full mode
 adds 871 and 63728127), the LB = 20 < e^3 certificate, the insertion step k_p
 <= p, and a teeth probe on manufactured non-orbit data; the calculus legs are
-named, not machine-checked. `--quick` ~0.1 s, full ~1.5 s.
+named, not machine-checked. `--quick` ~0.1 s, full ~0.1 s.
 
 ***
 

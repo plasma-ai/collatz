@@ -69,7 +69,7 @@ itself is proved at every odd q by one line of algebra.
 cross-check (t <= 2), the parity grid, and the census range
 (q <= 19); the class closure, frontier, pairing law, and the full
 ladder census (the load-bearing counts) run identically in both
-modes. Runtime: ~1 s quick, ~2 s full. Exit 0 iff all checks pass.
+modes. Runtime: ~0.1 s quick, ~0.1 s full. Exit 0 iff all checks pass.
 """
 
 import sys

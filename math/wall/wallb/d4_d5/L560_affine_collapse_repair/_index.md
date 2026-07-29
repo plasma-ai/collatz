@@ -109,7 +109,8 @@ updated: 2026-07-27T14:10:55Z
 
 [[wall/wallb/d4_d5/_index|..]]
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/_proof|_proof]]: Proof of L560: the affine collapse identity and label transport by
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_proof|_proof]]:
+Proof of L560: the affine collapse identity and label transport by
 induction, the corrected self-contained exclusion sub-ledger
 (scaling lemma, five killer layers, disjointness, deep-tail costs
 inside their scope), AP-tail survival and the natural-density-zero
@@ -117,7 +118,8 @@ corollary, twin transport of every price, and the s4/s4b BAR
 verdict at q = 3 off an upper-natural-density-zero exceptional set,
 citing tier-1 L167 for the Farkas closure only.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index|evidence/]]: Machine evidence for L560: the affine identity and label transport
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index|evidence/]]:
+Machine evidence for L560: the affine identity and label transport
 at members ~2^180 for all six (q, c) and odd M in {3, 5, 7, 9, 15},
 pointwise joint reconstruction, the scaling lemma exhaustively,
 every layer price by definition-scan over complete periods, the

@@ -24,8 +24,11 @@ anywhere in the corpus.
 
 ***
 
-One door: the claim itself is a closed verdict (the two dead shapes
-s1a and s2-literal are buried in the claim's scope prose, walled by
-the theorem on the page), and the single live face it leaves is the
-minimal-budget bracket -- the gap between the ledger's vanishing
-escape floor and the Terras family's realized budget.
+One door: the row is refuted as stated at one locus (the compound
+EVEN3X1 member price); the s1a/s2-literal burials and the
+minimal-budget bracket survive as fragments untouched by the defect
+and route through the open successor shell
+[[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]].
+The door's live face remains the minimal-budget bracket -- the gap
+between the ledger's vanishing escape floor and the Terras family's
+realized budget.

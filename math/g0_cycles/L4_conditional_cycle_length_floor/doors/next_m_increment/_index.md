@@ -20,9 +20,9 @@ updated: 2026-07-23T17:05:00Z
 
 ***
 
-**Status: walled** (by a theorem-grade computation: L119, the Hercher
-ladder stall — a certified exact-arithmetic re-run; cited in plain
-text pending that page).
+**Status: walled** (by a theorem-grade computation:
+[[g0_cycles/L119_hercher_ladder_stall/_index|L119, the Hercher ladder
+stall]] — a certified exact-arithmetic re-run).
 
 **The question.** m ≥ 92 (no m-cycle with m ≤ 91 local minima) is
 unconditional at the published floor. Does the raised Barina floor

@@ -25,7 +25,7 @@ chains with exact letters, margin identities, and closed-form numerators; the
 nu* < nu undercut with gap 3^4 2^(2t); the blocked read; the C2'a residue
 bookkeeping) and P1/S1-S4 (last-letter parity, germ coordinates, the T-orbit
 staircase, the W2(i) back-propagation identity, the strictly negative span
-response). `--quick` 86 checks, full 156; under 1 s either way.
+response). `--quick` 92 checks, full 167; under 1 s either way.
 
 ***
 
@@ -46,6 +46,6 @@ both sides; S4 the strictly negative span response by exact integer
 comparison. A header check certifies the stopping-rule constant
 3^3 < 2^5 and the backward derivation of the fixed tail from v_4 = 1.
 
-Runtimes: `--quick` executes 86 checks (t = 1..5 plus the t = 87
-structural member) in well under 1 s; full mode executes 156 checks
+Runtimes: `--quick` executes 92 checks (t = 1..5 plus the t = 87
+structural member) in well under 1 s; full mode executes 167 checks
 (t = 1..10 plus 87), also under 1 s. Exit 0 = green in both modes.

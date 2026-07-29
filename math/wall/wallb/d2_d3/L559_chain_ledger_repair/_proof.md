@@ -160,7 +160,7 @@ a budget for any chain actually given.
 ## 5. The finite constructor claim
 
 The remaining assertions are finite and are discharged by the full run of
-`evidence/main.py`. Its trusted arithmetic base is Python's arbitrary-precision
+`evidence/main.py`. Its assumed arithmetic base is Python's arbitrary-precision
 integers and `fractions.Fraction`; no floating-point value enters a verdict.
 For each of the seven values
 \[

@@ -16,11 +16,12 @@ updated: 2026-07-27T16:38:33Z
 
 [[g2_divergence/L417_carry_four_gap_reduction/_index|..]]
 
-[[g2_divergence/L417_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route: fixes whether coset coherence is required at every rung,
-all but finitely many rungs with summable slack, or one deep rung with
-orbit-uniform constants. No consumer clause textually requires the strongest
-Q1 form; on the quoted arithmetic, Q3 is the weakest potentially sufficient
-kill form. RIDER-fenced, tier-0 route material.
+[[g2_divergence/L417_carry_four_gap_reduction/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]:
+Open route: fixes whether coset coherence is required at every rung, all but
+finitely many rungs with summable slack, or one deep rung with orbit-uniform
+constants. No consumer clause textually requires the strongest Q1 form; on the
+quoted arithmetic, Q3 is the weakest potentially sufficient kill form.
+RIDER-fenced, tier-0 route material.
 
 ***
 

@@ -34,14 +34,14 @@ the spent-places theorem: the FULL 2-adic and FULL 3-adic
 expansions of xi_w are word-determined identities (the two pinning
 congruences of the proof), realizing the entire modulus
 M = 2^N 3^K — the largest modulus the two S-unit primes can
-furnish at exponents (K, N) — and Corollary A1 shows no candidate
-fails integrality by a small local margin. Hence no per-word
-congruence or valuation refinement at 2 or 3 — however clever,
-including any strengthening of the LTE ruler, the dlog closure,
-mod-4 dichotomies, or halo-type laws — can add exclusion power
-beyond the window test. Any route claiming 2/3-adic leverage must
-in fact be consuming either the wild places or the archimedean
-window through the residue reformulation.
+furnish at exponents (K, N) — and the certified void (L218 clause
+(ii)) shows no candidate fails integrality by a small local
+margin. Hence no per-word congruence or valuation refinement at 2
+or 3 — however clever, including any strengthening of the LTE
+ruler, the dlog closure, mod-4 dichotomies, or halo-type laws —
+can add exclusion power beyond the window test. Any route claiming
+2/3-adic leverage must in fact be consuming either the wild places
+or the archimedean window through the residue reformulation.
 
 **Bounds versus identities (the calibration).** The quantitative
 gap between the best p-adic transcendence bounds and the identities

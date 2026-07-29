@@ -7,7 +7,8 @@ desc: |
   separator's own map family, and the windowed coset-minimum bound
   is equivalent to a quiet-window visitation statement for it; mod
   D the carry vanishes, so the object is a section statement, not a
-  quotient statement. Tier-0 lead material, not probed.
+  quotient statement. Tier-0 lead material; identifications
+  (i)-(iii) machine-checked at the (19,12) conductor.
 tags: []
 sources: []
 status: open
@@ -40,9 +41,14 @@ lower bound (this claim's MISSING object) is EQUIVALENT to a quiet-window
 visitation statement: the machine, started at the anchor register value,
 does not visit registers below the window's floor during the window.
 
-Implication direction: equivalent. Bridge obligation: the identifications
-(i)-(iii) -- elementary, author-recorded, unverified by a second reader;
-first probe below.
+Implication direction: equivalent. Bridge obligation: discharged, and
+priced at zero -- the identifications (i)-(iii) are verified by the probed
+copy on the predecessor ladder
+([[g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|the probed twin]],
+evidence leg at D = 7153: anchor b_0 = 13^(-1) = 2201, one complete orbit
+of period 1705 = ord_D(2), 843 carries, both directions of the window
+event), with (iii) definitional -- a tautology of min once the orbit
+identity b_t = b_0 2^(-t) mod D is in hand.
 
 **The quotient/section law.**
 Mod D the transition is b -> b * 2^(-1) mod D: the carry is INVISIBLE in
@@ -60,9 +66,15 @@ q = 1, s = +D on the section -- the twin-strip apparatus applied to the
 borrow machine itself; whether its positivity mechanism has a q = 1
 analog on the section is a sharp, checkable question.
 
-**First probe.** Verify (i)-(iii) numerically at the (19,12) rung
-(D = 7153): digit stream, coset orbit, window event all from one
-machine run, exact integer arithmetic. It has not been run.
+**Pricing.** The bridge costs nothing because the reformulation is a
+restatement: the equivalence transports the question into the section
+coordinate and does not constrain the minimum there by so much as one unit,
+so the whole of this lead's difficulty is the quantitative bound. Reading
+the equivalence as evidence of quantitative repulsion is the specific error
+the pricing forecloses, and an instrument that only re-expresses the
+section event -- the quiet-window reading included -- is pre-priced dead
+alongside the quotient-factoring ones, for the same reason at one remove.
+Adoption reads the probed copy on L419's ladder.
 
 **Registers.** State machine: B_D itself -- the +1 (here the +D carry)
 sits in the odd transition, nowhere else. Geometric: quotient rotation

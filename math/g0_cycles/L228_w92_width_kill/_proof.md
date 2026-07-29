@@ -106,9 +106,9 @@ twins' honest floors (m2 = m branch, no B1 term), with the twin margin
 |Lambda'| = K ln3 - A ln2: the mirrored widths exceed the margins at
 every realized cycle --
 
-    {1} (K, A) = (1, 1): |Lambda'| = 0.4055 < 1.0000 (2.5x) {5, 7} (K, A) = (2,
-    3): |Lambda'| = 0.1178 < 0.3333 (2.8x) 17-cycle (K, A) = (7, 11): |Lambda'|
-    = 0.0657 < 0.2777 (4.2x)
+    {1}      (K, A) = (1, 1):  |Lambda'| = 0.4055 < 1.0000 (2.5x)
+    {5, 7}   (K, A) = (2, 3):  |Lambda'| = 0.1178 < 0.3333 (2.8x)
+    17-cycle (K, A) = (7, 11): |Lambda'| = 0.0657 < 0.2777 (4.2x)
 
 -- so the mirrored test admits all three (a real cycle must satisfy margin <
 width, and does). The kill mechanism fires only where margins tower over widths,

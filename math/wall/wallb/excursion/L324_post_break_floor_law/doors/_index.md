@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:17:48Z
-updated: 2026-07-24T01:17:48Z
+updated: 2026-07-29T00:34:26Z
 ---
 
 # wall/wallb/excursion/L324_post_break_floor_law/doors
@@ -26,7 +26,7 @@ claim with its own census), not re-verification of this one. Open.
 Seed this page's state-deduped level DP at each of the eleven frontier rungs,
 both signs, r <= 26, and read their increment tables the way this stratum read
 the anchor's. Gate 0: reproduce the committed r <= 7 rung tables exactly before
-trusting any new cell. Open.
+relying on any new cell. Open.
 
 ***
 

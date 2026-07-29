@@ -177,11 +177,11 @@ never pinned. The proof is on [_proof.md](_proof.md); the upstream inputs
 [[wall/chains/L213_last_letter_shift/_index|L213's shift frame]],
 [[wall/chains/L216_direction_b_confinement/_index|L216's confinement]],
 [[wall/wallk/L186_realized_class_congruence/_index|L186's level-0
-congruence\]\]) are cited in prose there.
+congruence]]) are cited in prose there.
 
 **Area frame.** [[wall/_index|The wall chapter frames the r \<= 6 closure as
 the wr2 estate's executed frontier: C2'b a theorem through r = 6, with the
-missing uniform-in-r mechanism named on the open r7 door\]\].
+missing uniform-in-r mechanism named on the open r7 door]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
 0\. Machine evidence green in quick and full modes. This claim is kernel-bearing

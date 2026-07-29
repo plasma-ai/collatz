@@ -218,8 +218,8 @@ splitting them off, are what a promotion of this row needs.
   page's own argument, not location or dependency standing.
 
 **Next:**
-1. Charge the in-tree independent verification: the census core is consumed by
-   L325's
+1. Charge the fresh whole-row pass the grading record requires: the census
+   core is consumed by L325's
    [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    door, so the claim is load-bearing and the tier floor applies.
 2. Re-derive the analytic clauses in-tree, starting with Corollary

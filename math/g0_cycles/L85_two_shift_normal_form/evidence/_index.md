@@ -6,7 +6,8 @@ desc: |
   stratum p = 73), finite-box tiling formulas vs enumeration past
   2T, the k = 2 criterion and AP period, the odd-M scan to 4000 plus
   the sporadic witness p = 2,177,087,039 and the (d,T)-parity
-  dichotomy against direct search on every prime below 1000, the coset itinerary by membership tests, and d | K on
+  dichotomy against direct search on every prime below 1000, the
+  coset itinerary by membership tests, and d | K on
   the reference ray primes. Exit 0 = green; ~0.2 s quick, ~0.3 s
   full.
 tags: []

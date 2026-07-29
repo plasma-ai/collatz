@@ -10,14 +10,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-28T04:10:44Z
+updated: 2026-07-29T04:36:38Z
 ---
 
 # wall/wallb/d4_d5
 
 [[wall/wallb/_index|..]]
 
-[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204_exclusion_ledger/]]: REFUTED AS STATED — clause (i)'s compound EVEN3X1 parenthetical
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204_exclusion_ledger/]]:
+REFUTED AS STATED — clause (i)'s compound EVEN3X1 parenthetical
 prices the member set {2z : ...} at the z-parameter figures (one
 class mod 2^(t+2), union density 2^-(t_min+1)); the member figures
 are one class mod 2^(t+3) and 2^-(t_min+2). L204 (exclusion
@@ -78,7 +79,8 @@ prime; the gap terrain is confined to p^k, k >= 2, p Wieferich. The W4 level-2
 sweep decides the first confined cells: three attain, one is empty -- no gap
 cell exhibited anywhere. Proved; map: charter family per L206.
 
-[[wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]: REFUTED AS STATED — the frozen BAR-verdict proof consumes the
+[[wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]:
+REFUTED AS STATED — the frozen BAR-verdict proof consumes the
 tier-0 L204 exclusion ledger. L249 (general affine collapse):
 every Syracuse-orbit label n_i mod m is a word-affine function
 of the initial label, so joint value-residue exceptional sets
@@ -146,7 +148,8 @@ replacement spec (the open door). Carries the program charge, five-leg admission
 bar, and leg-(iii) T1/T2/T3 protocol that bind the shape rows. Proved; map:
 charter family.
 
-[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — the statement's terminal residue clause
+[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]:
+STALE VERIFICATION — the statement's terminal residue clause
 consumes refuted-as-stated L249; this row is not itself refuted.
 L302 (Tao-2019 mechanism classification): the strongest known
 measure-relaxed decrease has its mechanism reconstructed as
@@ -155,7 +158,8 @@ leg inverts the drift fuel at q = 5. Source fence on-row: the
 classification binds to the reconstruction, not the paper.
 Map: Syracuse aggregation of shortcut T_{q,c}.
 
-[[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: STALE VERIFICATION — category-3(a) keeps this fragment-survival
+[[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]:
+STALE VERIFICATION — the marking rule keeps this fragment-survival
 dependent of refuted L204 stale. The sanctioned note records
 three enumerated clauses but does not lift the mark; only the
 verify channel re-proving the dependent whole does.
@@ -164,7 +168,8 @@ measure-relaxed decrease shape -- pairing caps validity density
 at 1/2 at every depth, so the exceptional set never tends to 0.
 Sigma-blind: v_p erases sign(c_w). Proved; map: shortcut T_{q,c}.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560_affine_collapse_repair/]]: REFUTED AS STATED — statement (iv)'s sub-clause "the word<->class
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560_affine_collapse_repair/]]:
+REFUTED AS STATED — statement (iv)'s sub-clause "the word<->class
 bijection is identical" is false: the six maps are pairwise
 distinct and the all-ones anchors differ already mod 4; every
 other clause survived verification. Successor to refuted L249;
@@ -172,7 +177,8 @@ the one-clause narrowing is refiled as L571. L560: labels are
 word-affine, cannot eat, carry no sign; word-side eating priced
 by a self-contained AP sub-ledger. Map: shortcut T_{q,c}.
 
-[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571_affine_collapse_repair/]]: Successor to refuted-as-stated L560 (one clause narrowed: the six
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571_affine_collapse_repair/]]:
+Successor to refuted-as-stated L560 (one clause narrowed: the six
 word<->class maps are per-family bijections, NOT one identical
 map); the consumed exclusion rows are proved here, never
 imported. Orbit labels n_i mod M are word-affine in the initial
@@ -181,11 +187,12 @@ word-side eating is priced by a self-contained AP sub-ledger with
 the corrected K = 1 compound member price. s4/s4b dead at q = 3
 and twin off upper-density-0 sets. Map: shortcut T_{q,c}.
 
-[[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572_exclusion_ledger_corrected/]]: OPEN statement shell — the full successor to refuted L204: the
+[[wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572_exclusion_ledger_corrected/]]:
+OPEN statement shell — the full successor to refuted L204: the
 exclusion ledger and density-0 robustness with the compound K = 1
 EVEN3X1 family priced at member scale (one class mod 2^(t+3) per
 depth, union density 2^-(t_min+2)); every other L204 clause
-carried unchanged. No evidence, no tier; L560 proves the corrected
+carried unchanged. No evidence, no tier; L571 proves the corrected
 sub-ledger independently. Map: shortcut T_{q,c}, committed
 instance (3, +1).
 
@@ -284,8 +291,12 @@ is the affine-over-congruence structure of the map itself.
 
 The door-4 program ran under a standing kill-only pre-gate (a corridor-bar rider
 held pending activation constants); the constants never arrived, the gate never
-armed, and its refusal counter closed at zero. The five rows and this obituary
-synthesis survived two independent adversarial audits (door-program
-verification, refutation-failed; independent re-verification, confirmed). Each
-row page carries its own shape's post-mortem and self-contained machine
-evidence; this synthesis is the door-level reading of those verdicts.
+armed, and its refusal counter closed at zero. Of the five door-4 rows, L205
+stands; L204 and L249 are REFUTED AS STATED in this tree (the compound EVEN3X1
+member price, and its import), and L302 and L303 carry stale-verification
+marks. The door-level verdicts stand on their current warrants: s4/s4b ride the
+proved successor L571; s1a/s2 ride surviving L204 fragments pending the open
+successor shell L572; the two prior adversarial audits are history that does
+not transfer as warrant. Each row page carries its own shape's post-mortem and
+self-contained machine evidence; this synthesis is the door-level reading of
+those verdicts.

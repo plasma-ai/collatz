@@ -75,7 +75,8 @@ annotation formula with the parity lemma, the two exact periodicities (the
 lemma, the face theorem via the ultrametric trichotomy, the sign-at-one-point
 reading, and the forced one-bit-skeleton remark that is part of the claim.
 
-[[wall/wallk/L223_ola1_face_identification/doors/_index|doors/]]: Doors of L223: one open door collecting the residuals -- the
+[[wall/wallk/L223_ola1_face_identification/doors/_index|doors/]]:
+Doors of L223: one open door collecting the residuals -- the
 proved-but-unexercised tie case, the unbuilt FROM-1/any-root and
 other-q analogs, and the standing consumer obligation to read the
 >= 2 branch rather than the forced one-bit skeleton.

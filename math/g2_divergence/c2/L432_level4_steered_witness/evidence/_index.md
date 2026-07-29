@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:37:10Z
-updated: 2026-07-24T03:39:31Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/c2/L432_level4_steered_witness/evidence

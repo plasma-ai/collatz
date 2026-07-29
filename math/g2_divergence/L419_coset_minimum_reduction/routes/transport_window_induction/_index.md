@@ -12,19 +12,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-27T14:02:26Z
+updated: 2026-07-28T08:14:54Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/_index|evidence/]]: Bounded route evidence for transport_window_induction: exact
-conductor-step, descent-carry, Bezout-walk, anchored-floor,
-anchor-zone, collapse-rung, 18-row prediction, and finite
-telescoped-loss checks on the prescribed ladder through
-(149,94), on both signs. Route evidence only: no claim,
-verification tier, adoption, ranking, or missing minimum bound.
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/_index|evidence/]]:
+Bounded route evidence for transport_window_induction: exact conductor-step,
+descent-carry, Bezout-walk, anchored-floor, anchor-zone, collapse-rung, 18-row
+prediction, and finite telescoped-loss checks on the prescribed ladder through
+(149,94), on both signs. Discrepancy of record: the ladder omits spine rung
+(5,3) (steps (3,2)-(5,3), (5,3)-(8,5) untested); canonical list unadjudicated
+(g2p front, at adoption). Route evidence only: no claim, tier, adoption,
+ranking, or missing minimum bound.
 
 ***
 

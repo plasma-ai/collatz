@@ -117,8 +117,8 @@ rationals; no floats): every S2 clause against direct box counts,
 the XOR criterion over every prime with 9 in <2> in range (full
 mode reproduces the 30,611-prime census below 500,000 with zero
 failures), the J identities and bound for a battery of squarefree
-moduli, and the three exact sharpness equalities. ~5 s quick,
-~60 s full.
+moduli, and the three exact sharpness equalities. ~0.2 s quick,
+~0.5 s full.
 
 **Area frame.** [[g0_cycles/_index|The g0_cycles chapter frames this claim as
 the conductor-sieve arithmetic of the area: which cells a divisor of D

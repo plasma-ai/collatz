@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:10:29Z
-updated: 2026-07-23T17:10:29Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L41_trajectory_forcing_kill/evidence

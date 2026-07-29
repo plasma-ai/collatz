@@ -7,7 +7,7 @@ desc: |
   loophole exactly located, the Catalan endgame, direct in-block
   inventories, the circle-map lemma stack, the lock census at the
   death blocks j = 2..13, and frontier corroboration at the
-  recorded exact-grade lock parameters (quick ~ 5 s; full ~ 10
+  recorded exact-grade lock parameters (quick ~ 0.4 s; full ~ 2
   min).
 tags: []
 sources: []
@@ -21,8 +21,8 @@ updated: 2026-07-23T20:24:44Z
 
 [[g0_cycles/L368_locked_block_exclusion/evidence/main.py|main.py]]: The full
 check suite (129 checks in full mode, 67 in --quick); deterministic, exits 0 on
-green; --quick ~ 5 s, full ~ 10 minutes (dominated by the j = 13 death
-re-derivation and the j = 17..23 frontier corroboration).
+green; --quick ~ 0.4 s, full ~ 2 minutes (dominated by the j = 13 death
+re-derivation and the j = 20 divide-and-conquer rho).
 
 ***
 

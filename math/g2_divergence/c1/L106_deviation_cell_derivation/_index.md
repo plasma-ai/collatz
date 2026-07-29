@@ -3,7 +3,8 @@ name: g2_divergence/c1/L106_deviation_cell_derivation
 desc: |
   L106 (deviation cell derivation): backward-window derivation of
   the deviation cells of the (m, b) Terras rigs -- states are
-  backward chain constants passing a congruence-plus-window test; the boundary law is re-proved inline; every column j opens
+  backward chain constants passing a congruence-plus-window test;
+  the boundary law is re-proved inline; every column j opens
   at l = ord_{2^j}(m) via a unique all-odd state whose sign is a
   trichotomy in u* mod 2^j; for m = 3 every column opens with
   Delta = +1; the 12-cell m = 3 table is derived and re-verified by

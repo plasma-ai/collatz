@@ -16,11 +16,11 @@ updated: 2026-07-24T02:31:54Z
 [[wall/wallb/d4_d5/L207_q7_sign_variance/_index|..]]
 
 [[wall/wallb/d4_d5/L207_q7_sign_variance/doors/point_coordinate_reading/_index|point_coordinate_reading/]]:
-Dormant door: read the letter as a 2-adic point coordinate (e(v) = v_2(v + c/q),
-distance to the map's odd pole) and ask whether the q = 7 dichotomy instantiates
-a point-fixed truth flip. The question graduated: L208 proves the flip with the
-point held fixed. What stays dormant is pushing the coordinate reading beyond
-the flip -- the flip-atom rows L255-L258 are that continuation.
+Dormant door: read the letter as a 2-adic point coordinate (e(v) = v_2(v +
+c/q), distance to the map's odd pole) and ask whether the q = 7 dichotomy
+instantiates a point-fixed truth flip. The question graduated: L208 proves the
+flip with the point held fixed. What stays dormant is pushing the coordinate
+reading beyond the flip -- the flip-atom rows L255-L258 are that continuation.
 
 ***
 

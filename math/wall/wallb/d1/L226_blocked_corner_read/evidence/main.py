@@ -44,8 +44,8 @@ S3  W2(i) back-propagation identity, machine-checked at every t:
 S4  span response strictly negative: 24 Delta log2 x + 5 Delta D3
     < 0 from v_0 to bottom by exact integer comparison.
 
-Runtime: --quick < 1 s (86 checks, t = 1..5 + 87); full < 1 s
-(156 checks, t = 1..10 + 87). Exit 0 = all checks pass.
+Runtime: --quick < 1 s (92 checks, t = 1..5 + 87); full < 1 s
+(167 checks, t = 1..10 + 87). Exit 0 = all checks pass.
 """
 
 from tools import Checker, evidence_parser, v2

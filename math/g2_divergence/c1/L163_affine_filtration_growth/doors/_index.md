@@ -19,9 +19,9 @@ updated: 2026-07-23T21:04:26Z
 
 [[g2_divergence/c1/L163_affine_filtration_growth/doors/all_even_k_uniformity/_index|all_even_k_uniformity/]]:
 Open door: all-even-K uniformity of the L163(c) witness family -- prove the
-sigma_1 margins never obstruct, so the exact-equality pair (N1 = 17 2^(K-1),
-N1 - 3) is a (b)-witness at EVERY even K. The head branches are uniform already;
-the window-tail branches need the accumulation machinery of L152's separation
+sigma_1 margins never obstruct, so the exact-equality pair (N1 = 17 2^(K-1), N1 - 3)
+is a (b)-witness at EVERY even K. The head branches are uniform already; the
+window-tail branches need the accumulation machinery of L152's separation
 section.
 
 [[g2_divergence/c1/L163_affine_filtration_growth/doors/census_constancy/_index|census_constancy/]]:
@@ -32,8 +32,8 @@ numerical target the exact-cover program leaves. Includes the
 second-implementation and D2-grading-projection attack recipes.
 
 [[g2_divergence/c1/L163_affine_filtration_growth/doors/g_induction/_index|g_induction/]]:
-Open door: the g -> g+1 filtration induction for every g. L163 is the g = 1 -> 2
-case; the (a)-identity supplies the generation-g+1 cut family from the
+Open door: the g -> g+1 filtration induction for every g. L163 is the g = 1 ->
+2 case; the (a)-identity supplies the generation-g+1 cut family from the
 generation-g family; what is missing is the witness step at general g -- for
 every g, a pair equal on Phi_g and different at generation g+1.
 
@@ -41,7 +41,8 @@ every g, a pair equal on Phi_g and different at generation g+1.
 Open door: the self-similar presentation of the affine filtration. Candidate
 substitution S (p 2^i -> p 2^(i+m), 3^b -> 3^(b+1), c 2^j -> 3c 2^j, adjoin p
 2^i) from L163(a); the build is the exact equality cuts(g+1) = S(cuts(g)) -- no
-cut missing, none extra -- with a kill-first transition-stability test per rung.
+cut missing, none extra -- with a kill-first transition-stability test per
+rung.
 
 ***
 

@@ -5,9 +5,10 @@ desc: |
   close m = 92 outright. The window top sits about 2^74 above the
   cell floor and the first-order census to that height is order
   5.6 * 10^20 candidates, so rung-by-rung enumeration cannot reach
-  it (cost roughly quadratic in height); needs either the class-tree
-  DP at scale with certified frontier accounting, or a new
-  bottom-slice mechanism that kills whole bands without enumeration.
+  it (cost scales as the census, about 46x per 4x-height rung);
+  needs either the class-tree DP at scale with certified frontier
+  accounting, or a new bottom-slice mechanism that kills whole bands
+  without enumeration.
 tags: []
 sources: []
 status: open
@@ -31,11 +32,11 @@ attack the same window from below: clearing the whole habitable
 height — about 2^73.9 above the cell floor — would close m = 92
 without any floor raise.
 
-**The scale gap.** The first-order candidate census grows
-essentially linearly in slice height (about 4x per rung), and the
-scan cost roughly quadratically; the census to the window top is of
-order 5.6 * 10^20 candidates. Direct enumeration is out by a factor
-of about 10^11 over the completed 2^58 record.
+**The scale gap.** The first-order candidate census grows about
+46x per 4x-height rung on the certified ladder, and the scan cost
+scales as the census; the census to the window top is of order
+5.6 * 10^20 candidates. Direct enumeration is out by a factor of
+about 10^11 over the completed 2^58 record.
 
 **The flicker structure of the residual.** The first-order
 candidates carry exact structural laws — consequences of the

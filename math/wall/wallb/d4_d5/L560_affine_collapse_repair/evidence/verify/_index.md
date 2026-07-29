@@ -18,19 +18,40 @@ updated: 2026-07-27T16:35:11Z
 
 [[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index|..]]
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/README.txt|README.txt]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/README.txt|README.txt]]:
+provenance and rerun instructions: the pinned commit, per-leg summaries with
+their structural-disjointness notes, and the leg 5 verbatim-rerun recipe.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg1_affine_stepwise.py|leg1_affine_stepwise.py]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg1_affine_stepwise.py|leg1_affine_stepwise.py]]:
+clause (i) by a structurally disjoint route: label sequences rebuilt by the
+one-step transport recurrence — never forming q^i or C_i — against true
+orbits, both signs, all six (q, c); the closed form cross-checked on the same
+orbits.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg2_ledger_unaligned.py|leg2_ledger_unaligned.py]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg2_ledger_unaligned.py|leg2_ledger_unaligned.py]]:
+clause (ii): every layer class derived by its own modular solving and counted
+on unaligned windows by definition-scan and closed-form floor arithmetic;
+pairwise disjointness and the exact prices including 170 mod 512 and 13/512
+at K = 1, T = 7; the refuted L204 figures fail by count.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg3_sign_family.py|leg3_sign_family.py]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg3_sign_family.py|leg3_sign_family.py]]:
+clause (iv), the refutation leg: twin transport and the per-(q, c) anchor
+sheet reproduced, then every one of the 15 pairs of distinct (q, c) word maps
+exhibited differing at s <= 4 (the all-ones anchors already differ mod 4) —
+the leg passes by encoding the refutation.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg4_noneating_aptail.py|leg4_noneating_aptail.py]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/leg4_noneating_aptail.py|leg4_noneating_aptail.py]]:
+clause (iii): each layer type meets every residue class mod odd M exactly
+once over unaligned w-intervals, and AP-tail instances sit in the 1/M band,
+strictly positive, with the density-0 (perfect squares) probe to 10^12.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/report.txt|report.txt]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/report.txt|report.txt]]:
+the graded whole-row verification report (verdict refuted-as-stated):
+per-clause grades, the refutation locus, and the surviving clauses.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/run_all.sh|run_all.sh]]: ...
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/run_all.sh|run_all.sh]]:
+runner: legs 1-4 plus leg 5, the author evidence rerun verbatim from frozen
+bytes at the pin; exit 0 = all legs pass.
 
 ***
 

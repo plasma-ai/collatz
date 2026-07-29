@@ -45,7 +45,7 @@ survey question this iteration poses, and whether the remaining budget covers
 the WHOLE iteration that answers it --
 fan-out + weave + EXPERIMENT + REVIEW + COMMIT. The iteration exists to hand the
 parent GRADED leads. Planning is cheap: do not burn survey budget deliberating
--- the fan-out explores, the plan just aims it.
+-- the fan-out attacks, the plan just aims it.
 
 **Check for interrupted work.** If a prior iteration was interrupted there may
 be uncommitted changes (`git diff`, `git status`), or the last commit may be a
@@ -68,22 +68,28 @@ Explore the project to understand its current state.
 
 **Read PREPARE's deltas from disk -- they are binding input.** Open
 `$NODE_DIR/tmp/prepare_deltas.md`: it is 00-PREPARE's only carrier across the
-step boundary -- the parent's retuning directives (cadence, survey width, focus)
-to apply to this plan, the survey targets the merge surfaced, the
+step boundary -- the parent's NODE.md-carried retuning directives (cadence,
+survey width, focus) to apply to this plan (radio retunes are SYNC's, already
+on this thread), the survey targets the merge surfaced, the
 dead-versus-refine distinctions on ledger rows, and, on tranche shortfall, the
 constraint "no new fan-out: grade what is ungraded, bring the ledger
 terminal-clean", which makes this iteration a grade-only plan (below). Nothing
 from PREPARE's orientation rides session memory into this step -- aim the survey
-at exactly what the file lists. Then spot-check the brief against the raw diff
-stats: using the pre-merge hash the brief records, run
+at exactly what the file lists. Confirm its first line carries the current
+`$ITER_REF`, then spot-check the brief against the raw diff stats: using the
+pre-merge hash the brief records, run
 `git log --oneline <hash>..HEAD` and `git diff --stat <hash>..HEAD` and confirm
 the brief accounts for every load-bearing delta -- a file the stats show heavily
 changed that the brief never mentions is a miss: read that change yourself now,
 and record the miss in node memory and surface it to your parent -- recurring
 misses are canon-revision evidence for the operator, never a license to re-pin
-mid-run. If the file is absent, PREPARE was interrupted: reconstruct the
-orientation from the artifacts it reads (the merged diff, the Instructions
-above, `$MEMORY_DIR/leads.md`) before planning any fan-out.
+mid-run. If the file is absent or its first line carries a stale stamp --
+`tmp/` scratch persists across iterations and PREPARE can die on its step
+timeout like any detached seat -- it is the previous iteration's orientation
+and a PREPARE failure: record it in node memory, and reconstruct the
+orientation yourself from the artifacts PREPARE reads (the merged diff, the
+Instructions above, `$MEMORY_DIR/leads.md`) before planning any fan-out --
+never plan from a stale brief.
 
 **Reconcile the foundations first.** The first act of planning proper: read the
 foundations pointer block's claim rows LIVE in `math/lemmas.md` and reconcile --
@@ -114,16 +120,17 @@ would be a breakthrough -- the reframing, the new invariant, the bridge from a
 foreign field: this problem will not fall to sharper bookkeeping on known
 routes, and the scout is where the tree hunts the arguments the problem has not
 yet met. Pose it lens-first: the plan states the completion pair, the transfer
-identity, and the sign-site the survey prices -- REVIEW's lens-tags on surviving
-leads are read relative to THIS statement, so it lives in the plan, not in
-memory at grading time. An angle that cannot say where the +1 enters its pinch
-is pre-killed -- cut it at PLAN rather than spend an agent discovering it, and
+identity, and the sign-site the survey prices (`wiki/approach_vetting.md`, the
+lens: the vocabulary, the scoped tag meanings, and the live transfer identities
+named by their carrying claims) -- REVIEW's lens-tags on surviving leads are
+read relative to THIS statement, so it lives in the plan, not in memory at
+grading time. An angle that cannot say where the +1 enters its pinch is
+pre-killed -- cut it at PLAN rather than spend an agent discovering it, and
 list the cut angle in the plan with its reason so REVIEW enters it on the lead
 sheet with the rest. Name the fences (the wall, plus walled doors and graded
 dead leads with their stated opt-in conditions -- dead ends are graded, never
-forbidden, and reopen exactly by meeting the stated condition) and the
-done-condition: what a fully graded lead sheet answering this question looks
-like, so REVIEW can grade cleanly.
+forbidden) and the done-condition: what a fully graded lead sheet answering
+this question looks like, so REVIEW can grade cleanly.
 
 **Literature survey on classical objects.** When the question targets a named
 classical object (cycle bounds, stopping times, 2-adic structure), survey the
@@ -139,12 +146,13 @@ survey agent -- named angles each worth a deep genuine attempt, never
 the tree: design survey prompts, never spawn commands -- the scout spawns no
 children. Two guards go into the plan as literal text, not intentions:
 
-- **The pin.** Every `agent()` call pins `model: claude-opus-5` explicitly and
-  carries the ultracode directive -- the fan-out's shape is the fable-5
-  orchestrator directing opus-5 deep readers at full effort. Write into the plan
-  the exact `agent()` call form SURVEY will copy verbatim. Nothing rides a
-  session default: the pin on each call is the only guard that survives a
-  session-helm drift.
+- **The pin.** Every `agent()` call pins the model explicitly --
+  `model: 'opus'` (claude-opus-5), exactly as the workflow skill's call form
+  (`$NODE_DIR/skills/workflow/SKILL.md`) spells it -- and carries the ultracode
+  directive -- the fan-out's shape is the fable-5 orchestrator directing opus-5
+  deep readers at full effort. Write into the plan the exact `agent()` call form
+  SURVEY will copy verbatim. Nothing rides a session default: the pin on each
+  call is the only guard that survives a session-helm drift.
 - **The evidence.** Assign each agent an output path under
   `$NODE_DIR/tmp/survey/` and list the expected artifacts in the plan. SURVEY
   verifies the agents actually ran by reading those artifacts against this
@@ -155,23 +163,25 @@ children. Two guards go into the plan as literal text, not intentions:
 Also name what SURVEY hands EXPERIMENT: the shortlist rule for which leads
 gpt-5.6-sol works and the budget the step carries -- the breadth-first probe
 pass plus the deepening of survivors it affords. EXPERIMENT runs detached, so
-its brief must be complete at dispatch: nothing steers it mid-flight, and a
-question the plan leaves open is a question it cannot ask -- state the fences,
-the shortlist rule, and any per-lead budget here, in the plan. Its verdicts come
-back as evidence for REVIEW, which grades EVERY lead this iteration produces.
+its brief must be complete at dispatch: state the fences, the shortlist rule,
+and any per-lead budget here, in the plan. Its verdicts come back as evidence
+for REVIEW, which grades EVERY lead this iteration produces.
 
 **Price the whole iteration -- the go/no-go gate.** Write the price as line
 items in the plan, priced from RECORDED spend, never from optimism. The
-telemetry lives in this node's recorded step rows (`fractal status`) and the
-Context spend figures; reconcile the previous plan's pricing table
+telemetry lives in this node's recorded step rows (`fractal node activity`)
+and the Context spend figures; reconcile the previous plan's pricing table
 (`fractal plan list`) against what those rows show actually landed -- each
 iteration's table is the calibration record the next PLAN prices from. On the
-first iteration use a conservative prior, label it PRIOR, and replace it with
-telemetry next time:
+first iteration use a conservative prior anchored to the measured Scout-pricing
+row of `wiki/nodes/node_authoring.md` (~$78 fully loaded at width 5, the SURVEY
+fan-out alone ~$46; a grade-first no-launch iteration ~$72), label it PRIOR,
+and replace it with telemetry next time:
 
 - fan-out: N agents x per-agent burn (opus-5 at ultracode, N within the 5-10
   width);
-- weave overhead: the synced cadence bills ~2 agent invocations per step;
+- weave overhead: SURVEY's attached orchestrator invocation (sync mode is
+  retired; an attached seat bills one agent invocation);
 - EXPERIMENT: gpt-5.6-sol's detached line -- the probe pass plus the deepening
   budget -- padded for codex soft-cap overshoot (~+17% observed, proportionally
   worse on small caps);

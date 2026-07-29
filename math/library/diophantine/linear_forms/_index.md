@@ -46,26 +46,27 @@ form in logarithms -- the tool for 2-adic and 3-adic divisibility constraints.
 [[library/diophantine/linear_forms/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]:
 Rhin (1987): effective irrationality measures for linear forms in the
 logarithms of small rationals via Pade approximation -- the proposition
-Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind
-log 2 / log 3 measures.
+Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log 2 /
+log 3 measures.
 
 [[library/diophantine/linear_forms/simons_de_weger_2010_mcycles_bounds.pdf|simons_de_weger_2010_mcycles_bounds.pdf]]:
 Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem -- the
 refereed application whose Lemma 12 proof consumes Rhin's proposition with the
 height-over-(u1, u2) convention.
 
-[[library/diophantine/linear_forms/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]: Waldschmidt (2016 version): lecture notes on linear independence
-of logarithms of algebraic numbers; ch. 12 restates Rhin's
-|b0 + b1 log 2 + b2 log 3| >= B^(-13.3) for B >= 2.
+[[library/diophantine/linear_forms/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]:
+Waldschmidt (2016 version): lecture notes on linear independence of logarithms
+of algebraic numbers; ch. 12 restates Rhin's |b0 + b1 log 2 + b2 log 3| >=
+B^(-13.3) for B >= 2.
 
 [[library/diophantine/linear_forms/wu_2000_linear_independence_thesis.pdf|wu_2000_linear_independence_thesis.pdf]]:
 Wu (2000): doctoral thesis (dir. Rhin) with the complete formal statement of
-Rhin's proposition (p. 82, Prop. III-1.1) -- the primary printed source for
-the |Lambda| >= H^(-13.3) measure.
+Rhin's proposition (p. 82, Prop. III-1.1) -- the primary printed source for the
+|Lambda| >= H^(-13.3) measure.
 
-[[library/diophantine/linear_forms/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]]: Wu (2003): explicit linear independence measures for 1, log 2,
-log 3, log 5 -- usable numeric exponents for lower-bounding
-|a log 2 - b log 3|.
+[[library/diophantine/linear_forms/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]]:
+Wu (2003): explicit linear independence measures for 1, log 2, log 3, log 5 --
+usable numeric exponents for lower-bounding |a log 2 - b log 3|.
 
 [[library/diophantine/linear_forms/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]]:
 Yamada (2025): sharpening of Laurent's two-logarithm bound for the argument of
@@ -205,7 +206,7 @@ effectively calculable H0 attaching only to the asymptotic companion
 (8) at exponent 7.616 -- confirmed by direct read of the held pages,
 settling exactly the seam
 [[g1_tower/L328_rhin87_effective_measure/_index|L328's provenance
-chain consumed through restatements until this copy arrived]].
+chain otherwise consumes only through restatements]].
 [[g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|g0's L411
 declares its UK-2 import unverified against this French original
 (22x slack) -- the read is now possible from this card]];

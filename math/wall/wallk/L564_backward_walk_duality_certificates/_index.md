@@ -67,34 +67,39 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-27T14:36:16Z
+updated: 2026-07-28T11:04:15Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates
 
 [[wall/wallk/_index|..]]
 
-[[wall/wallk/L564_backward_walk_duality_certificates/_proof|_proof]]: Proof for L564: the left-extension pin and the walk inverse give the
+[[wall/wallk/L564_backward_walk_duality_certificates/_proof|_proof]]:
+Proof for L564: the left-extension pin and the walk inverse give the
 duality and the monotone-pruning completeness lemma; telescoping
 gives the stem carries 4^tau - 3^tau and the two off-stem closed
 forms 1 + 3^tau, 2 + 2*3^tau; the closed forms plus an exhaustive
 pruned enumeration to depth 56 give the census certificate for every
 tau >= 55 with 55 optimal.
 
-[[wall/wallk/L564_backward_walk_duality_certificates/evidence/_index|evidence/]]: Machine evidence for L564: the walk bijection by brute force over
+[[wall/wallk/L564_backward_walk_duality_certificates/evidence/_index|evidence/]]:
+Machine evidence for L564: the walk bijection by brute force over
 every residue class modulo 3^tau, the threshold-pruned census with
 the left-extension pin and representative monotonicity asserted on
 every edge, the retained counts and four per-depth minima with word
 witnesses, and the stem/off-stem closed forms rebuilt from the
 definition alone.
 
-[[wall/wallk/L564_backward_walk_duality_certificates/leads/_index|leads/]]: Leads of L564: the walk-survival reformulation — clause (5)'s
+[[wall/wallk/L564_backward_walk_duality_certificates/leads/_index|leads/]]:
+Leads of L564: the walk-survival reformulation — clause (5)'s
 census minimum re-read as the survival record of the
-minimal-exponent backward walk, the two stems explained as the
-basin of its unique fixed point, and the estate's residual
-pointwise gap restated as one sentence about a single
-deterministic orbit structure (mechanism classical, formulation
-unverified against deeper literature).
+minimal-exponent backward walk, the residual pointwise gap as
+one orbit question; the F1 off-stem census floor — clause (4)
+along L548's F1 identity, flooring the f=1 end-class object and
+early positions of L561's coset walk; and the four-move supply
+weld — prior-art rider, L557 any-defect identification, census
+as floor generator, L543-to-L199 re-base, one line to the
+center gate.
 
 ***
 

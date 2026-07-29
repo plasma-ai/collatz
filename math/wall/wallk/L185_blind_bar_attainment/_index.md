@@ -148,7 +148,7 @@ identically zero at both signs]].
 
 **Standing.** Proved. Evidence green in both modes
 (`evidence/main.py`): full replays the witness family through
-r = 6 (numbers at the 2^243 scale) and an exhaustive both-sign
+r = 6 (numbers at the 2^249 scale) and an exhaustive both-sign
 INTO-1 census; `--quick` stops the family at r = 5 and shrinks the
 census. The grade is the author's (tier 0).
 

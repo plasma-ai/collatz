@@ -190,7 +190,7 @@ shape as the
 homogeneous law. FC3 is its execution:
 certified per-(ratio, decade) floors D_u(O) >= 1/(kappa_eff O)
 through O <= 10^105 for all 226 non-3-smooth odd coprime ratios of
-height <= 33 (evidence check 7 re-derives the battery; quality
+height <= 33 (evidence check 8 re-derives the battery; quality
 numbers on [[g1_tower/L381_u2_collar/collar_map|collar_map]]). The
 amplifier self-reports resonance: at u = 3^j the values
 ||q_k beta_u|| collapse to ~ j/q_{k+1} scale and no level is

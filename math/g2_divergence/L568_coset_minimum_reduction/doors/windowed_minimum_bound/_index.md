@@ -47,3 +47,20 @@ character-sum route here); and the prime-power analogue at 3^tau
 only; sign economy prefers sign-blind conductors (-1 in <2>, twin
 data free). The factoring wall stands -- next rungs are 100+-digit
 S-units, so windowed minima remain the only extensible form.
+
+**The opening move's proved arithmetic.** The transport-recursion
+induction's general form is not bare terrain: on the G0 side,
+[[g0_cycles/L337_necklace_gcd_package/_index|L337's residue closed
+forms -- N5 places rho_j in the coset +-(D_{j-1})^{-1}<2> mod D_j
+on the convergent ladder, the transport law's signed
+unit-times-inverse shape, and N5-general renormalizes rho at any
+deeper level to a shallow conductor affinely with a pure 3-power
+coefficient]] are proved in-tree, and the ladder step identity
+behind the recursion is the word-general N1 law (recorded on the
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure
+lead]]). Scope honestly: L337 stands at its author's tier 0 with
+the adversarial pass owed, and its closed forms are stated on the
+standard-word (convergent) ladder -- the same forms
+[[g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U7) conductor-sieve
+clause consumes on the cycle side, so one tier-1 pass serves both
+areas.

@@ -40,7 +40,7 @@ h <= 8000 -- the printed check lines and this index describe the
 executed behavior.
 
 **What it adds.** The ladder itself is certified from scratch rather
-than trusted: the CF recurrence, the determinant +-1 identity, and
+than assumed: the CF recurrence, the determinant +-1 identity, and
 alternating sides against the exact power oracle. Lemma A and Lemma B
 are re-implemented by routes disjoint from the primary evidence
 (intercept-formula word generation vs direct rotation; Horner-composed

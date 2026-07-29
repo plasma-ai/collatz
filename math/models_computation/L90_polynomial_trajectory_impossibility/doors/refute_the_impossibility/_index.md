@@ -85,5 +85,5 @@ wholesale; an independent tag stepper re-deriving the segment
 facts (a^n -> a^(T(n)) in the inventoried step counts,
 first-pure-a re-entry, pre-step lengths >= 2) over a large range
 of n, plus Step-0 halving runs, checks the consumed interface
-rather than trusting it. A census of this shape has been run to
+rather than assuming it. A census of this shape has been run to
 n = 3000 and k <= 12 independently of the author harness.

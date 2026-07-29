@@ -26,7 +26,8 @@ zero-depth-budget horizon under s1, and the sporadic endpoint-depth census at n
 in {16, 18, 20}. Full 0.8 s (17 checks); `--quick` 0.3 s (drops the n = 20
 census).
 
-[[wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
+[[wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|verify/]]:
+Adopted keeper harness from the fresh-context whole-row
 verification of L199 (charged to refute; verdict refutation-failed,
 contract met — the tier-1 pass): explicit inverse construction of
 the word/endpoint bijection, closed-form budget-floor counting, the

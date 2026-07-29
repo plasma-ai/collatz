@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# THIRD implementation of the Route 4 wedge census (H4 kill test, node cen1).
+# THIRD implementation of the Route 4 wedge census (H4 kill test).
 # Written from scratch; shares no code with route4_exact.py (impl #1) or
 # verify_route4_independent.py (impl #2). Independence choices:
 #   * certified ln2, ln(3/2) via MERCATOR series -ln(1-x) = sum x^k/k at
@@ -657,14 +657,14 @@ for n in (4, 5, 6, 8, 9, 10):
 print("     n! > C(ceil(n delta)-1, n-1) verified exactly for ALL 4 <= n <= 60")
 print("     (worst ratio %.2fx at n = %d); ESS-verbatim only at n = p-1;"
       % (worst[1], worst[0]))
-print("     elsewhere via the cen1 padding remark (Tier 0, page proof)")
+print("     elsewhere via the padding remark (page proof)")
 
 # ---------------------------------------------------------------------------
 # [12] dump my census + summary
 # ---------------------------------------------------------------------------
 
 out = dict(
-    node="main.collatz.cen1", implementation="third (independent code path)",
+    implementation="third (independent code path)",
     theta_lo=str(THETA[0]), theta_hi=str(THETA[1]),
     proxy=dict(qstar=QSTAR, jstar=JSTAR, err_le=float(ERR), pad=PAD),
     wrap_guard=dict(qJ=QTP[JG], min_norm_ge=float(MIN_NORM)),

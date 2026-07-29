@@ -33,7 +33,7 @@ depends_on:
   - L2
   - L3
 created: 2026-07-23T17:10:00Z
-updated: 2026-07-23T17:04:01Z
+updated: 2026-07-29T04:19:20Z
 ---
 
 # g0_cycles/L5_real_relaxation_barrier
@@ -45,11 +45,12 @@ irrationality of log_2 3, upper convergents, the equal-elements real witness,
 the floor bound, and the barrier consequences with the exact list of relaxed
 constraints.
 
-[[g0_cycles/L5_real_relaxation_barrier/doors/_index|doors/]]: Doors of L5: the
-full-orbit-chain sharpening (open; dip branch empirically closed at record
-rungs) and the S-unit/subspace recast of the cycle equation (walled: the unknown
-minimum is neither an S-unit nor a fixed coefficient, and counting cannot reach
-emptiness).
+[[g0_cycles/L5_real_relaxation_barrier/doors/_index|doors/]]:
+Doors of L5: the full-orbit-chain sharpening (open; dip branch
+closed at record rungs by the proved L86 octave law) and the
+S-unit/subspace recast of the cycle equation (walled: the unknown
+minimum is neither an S-unit nor a fixed coefficient, and counting
+cannot reach emptiness).
 
 [[g0_cycles/L5_real_relaxation_barrier/evidence/_index|evidence/]]: Machine
 evidence for L5: certified upper-convergent enumeration, exact witness
@@ -152,7 +153,7 @@ shapes where every downstream hunt must go]].
 1. The full-orbit-chain question at generic tight rungs
    (partial-quotient spikes): either outcome is progress — a proved
    extension of the barrier, or a rotation dip that is itself a new
-   exclusion mechanism. The dip branch is already empirically closed
-   at record rungs (the L86 octave law).
+   exclusion mechanism. The dip branch is closed at record rungs by
+   the proved L86 octave law.
 2. Land the drafted banded-barrier consumer statement in an actual
    chain, per the open door's record.

@@ -142,20 +142,21 @@ independently verified this claim stands at tier 1 too.
 `presail.collatz.filings`) graded the contract-complete report of the
 isolated fresh-context verifier (label `verify_l547`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
-The verifier was charged to refute convergence for \(c>2/3\), divergence of the defining majorant for
-\(c\le2/3\), the log-weighted floor and enemy form, and every
-non-uniformity fence.  Its strongest attack
-targeted the per-block lower bound at small \(j\), including the ceiling
-and exact-integer edge cases, then ran an exact-bracket scan through
+The verifier was charged to refute convergence for \(c>2/3\), divergence
+of the defining majorant for \(c\le2/3\), the log-weighted floor and enemy
+form, and every non-uniformity fence.  Its strongest attack targeted the
+per-block lower bound at small \(j\), including the ceiling and
+exact-integer edge cases, then ran an exact-bracket scan through
 \(j=8192\) at three boundary-side \(c\)-values with a \(c=4/5\) control
-that convicts at \(j=33\); it found no counterexample and no proof gap.  The report verdict is **refutation-failed**, and the
-commissioner grades the report **pass**.  The adopted independent
-harness is preserved at
+that convicts at \(j=33\); it found no counterexample and no proof gap.
+The report verdict is **refutation-failed**, and the commissioner grades
+the report **pass**.  The adopted independent harness is preserved at
 [[g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]].
 Clauses (c)--(e) consume L343(a)'s dwell cap and L343(b)'s hover ledger,
 and L329, L330 and L335 were already at tier 1; every consumed premise now
-stands at tier 1.  L343 is graded and promoted ahead of this row in the same filing, and that
-order is part of this record.  The whole row therefore holds at tier 1.
+stands at tier 1.  L343 is graded and promoted ahead of this row in the
+same filing, and that order is part of this record.  The whole row
+therefore holds at tier 1.
 
 ## Roadmap
 

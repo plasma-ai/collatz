@@ -192,7 +192,7 @@ pinned. The proof is on [_proof.md](_proof.md).
 
 **Area frame.** [[wall/_index|The wall chapter frames the wall-datum point as
 the wr2 estate's coordinate mint: the pole -c/q whose 2-adic chart the known
-letter-reading exhibits are adjudicated against\]\].
+letter-reading exhibits are adjudicated against]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
 0\. Machine evidence green in quick and full modes. The claim is an assembly

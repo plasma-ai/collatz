@@ -8,11 +8,11 @@ desc: |
   lo sweep with T^j-fixed-point attainers, coverage sweep, 1,755
   pieces), the set-level partition diff between the b signs
   (2/4/2048 residues at k = 2/3/12), and mutation probes. Exact
-  integer arithmetic; quick ~0.1 s, full ~0.6 s.
+  integer arithmetic; quick ~0.1 s, full ~0.4 s.
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-23T21:17:19Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L68_congruence_covering_partition/evidence

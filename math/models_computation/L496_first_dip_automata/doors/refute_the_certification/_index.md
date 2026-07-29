@@ -28,7 +28,7 @@ independent event route never shares fold data with route 1.
 changes languages while keeping sizes plausible -- an actual
 defect of this shape was caught during authoring by the two-route
 cross-check on (5,+1) at level 5, which is the strongest
-single reason to trust C9's design. (3) The encoding bridge:
+single reason to rely on C9's design. (3) The encoding bridge:
 acceptance of a padded or empty word, or of n = 1, would break the
 arithmetic transfer; canonicity rejections are checked explicitly.
 (4) The identity layer: C13 ties the g vector to the independently

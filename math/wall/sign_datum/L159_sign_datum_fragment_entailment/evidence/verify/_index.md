@@ -45,5 +45,7 @@ c = +1, (5, 0, -1) at c = -1) by scanning everything below it --
 the minimality scan the main suite does not carry; and the
 sign-swap twin closes the minus side at every B in the box via
 N = 2^B. Run it exactly like a main evidence leg: `--quick`
-(~0.03 s) or full (~0.05 s); exit 0 = green. It is wired into the
-area test gate alongside the main legs.
+(~0.03 s) or full (~0.05 s); exit 0 = green. It is a frozen
+verification record: the per-commit battery runs the primary
+`main.py` only, and this leg re-runs at the ceremonies that
+touch the claim.

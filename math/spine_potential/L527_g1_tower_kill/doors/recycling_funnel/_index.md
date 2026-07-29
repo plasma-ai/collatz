@@ -2,7 +2,8 @@
 name: spine_potential/L527_g1_tower_kill/doors/recycling_funnel
 desc: |
   Open door (rank 2): the no-bounded-recycling funnel composes
-  the proved sqrt-height cost law and collar legs into the
+  the sqrt-height cost law (itself an open composition) and the
+  proved collar leg into the
   statement that a tower orbit cannot finance itself by
   recycling; open at the composition, with the fiber-threading
   residual as its primary object.
@@ -22,9 +23,10 @@ updated: 2026-07-24T12:10:00Z
 **Status: open.**
 
 **The way in.** The funnel
-([[g1_tower/L427_recycling_funnel/_index|L427]]) composes the
-proved legs -- the sqrt-height cost law
-([[g1_tower/L426_sqrt_recycling_cost/_index|L426]]) and the u >= 2
+([[g1_tower/L427_recycling_funnel/_index|L427]]) composes its two
+legs -- the sqrt-height cost law
+([[g1_tower/L426_sqrt_recycling_cost/_index|L426]], itself an open
+composition row) and the proved u >= 2
 collar ([[g1_tower/L381_u2_collar/_index|L381]]) -- into the
 statement that a tower realization cannot finance its
 re-anchorings by bounded recycling. The composition is open (its

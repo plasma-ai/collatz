@@ -18,10 +18,8 @@ updated: 2026-07-23T22:07:41Z
 Dormant door: certify osc(E) two-sidedly (an adaptive interval cover of one
 clock period bounds sup E and inf E from both sides, the same machinery that
 certifies the L178 upper bound), replacing the two-pin floor by an enclosure of
-the oscillation itself. The machinery exists; no consumer demands the upper side
-for the undeformed map.
-
-***
+the oscillation itself. The machinery exists; no consumer demands the upper
+side for the undeformed map.
 
 ***
 

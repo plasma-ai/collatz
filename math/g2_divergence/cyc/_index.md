@@ -41,7 +41,8 @@ sides of every threshold. At X_0 = 2^71-1 the band-head fire set is {91, 92}; at
 the corner-closing price X* the set is {91..97} -- five new rows. Word-class
 pricing only. Proved; map: shortcut C.
 
-[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239_corner_reduction_theorem/]]: L239 (corner reduction theorem): Theorem E* -- the m = 92 corner
+[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239_corner_reduction_theorem/]]:
+L239 (corner reduction theorem): Theorem E* -- the m = 92 corner
 cell (K, A) = (q_43, p_43) carries an m = 92 cycle IFF a finite
 word-realization statement holds, in four equivalent forms, at the
 elementary Cor-5 ceiling x_c = 92/Lambda(q') ~ 2^79.77; slack

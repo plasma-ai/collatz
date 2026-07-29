@@ -51,7 +51,7 @@ breakthroughs the Mission names.
     Anything dropped is dropped by explicit decision, reported to the captain.
 04. **No old-world references** in committed content. The rewritten corpus
     stands alone.
-05. **Trust by re-running.** Committed outputs carry zero evidentiary weight.
+05. **Verify by re-running.** Committed outputs carry zero evidentiary weight.
     Every claim's `evidence/main.py` is the warrant, designed for minimal
     friction-to-reverify.
 06. **Tier honesty, timelessly.** Tier 2 = the named Lean declaration exists in
@@ -64,9 +64,10 @@ breakthroughs the Mission names.
     every one a full crew member. Per-step pins are FIXED and live in the role
     step canons and `wiki/nodes/steps.md`; pin changes are canon revisions, made
     between campaigns from the accomplishments ledger (`CAPTAIN.md`), never
-    mid-run. Effort is pinned in every step fence, by seat: `max` on the three
-    attack seats — ATTACK, CONVERGE, RESOLVE — the campaign-proven depth for the
-    long detached grinds; `xhigh` on every other seat.
+    mid-run. Effort is pinned in every step fence, by seat: `max` on the attack
+    seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT —
+    the campaign-proven depth for the long detached grinds; `xhigh` on every
+    other seat.
 08. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
     attack-seat step timeouts — the crew's detached ATTACK, CONVERGE, and
     RESOLVE, the scout's detached EXPERIMENT — are never set under 30 minutes,
@@ -77,10 +78,9 @@ breakthroughs the Mission names.
     happen. No page or seed may train a node or spawner toward short attack
     turns; non-attack seats and stewards are sized on their own terms.
 09. **Gates.** `wiki update` + `wiki lint` clean on every wiki root; generated
-    artifacts regenerate to an empty diff; `lake build` + axiom audit green once
-    `lean/` lands; `tools/` tests green; the reference linter clean.
+    artifacts regenerate to an empty diff; `lake build` + axiom audit green in
+    `lean/`; `tools/` tests green; the reference linter clean.
 10. **Claim ids.** Every genuine claim carries an L-id (bare slugs are
     ledger-invisible and forbidden). New ids mint from captain-allocated blocks,
-    issued by radio; fresh mints begin at L558 (the captain's registry holds
-    L558–L564 returned unconsumed and grantable). Ledger lint enforces
-    uniqueness at every merge.
+    issued by radio, and are never reused. Ledger lint enforces uniqueness at
+    every merge.

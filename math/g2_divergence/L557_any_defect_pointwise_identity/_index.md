@@ -101,7 +101,7 @@ tier: 1
 depends_on:
   - L548
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T13:12:59Z
+updated: 2026-07-28T10:23:33Z
 ---
 
 # g2_divergence/L557_any_defect_pointwise_identity
@@ -119,6 +119,14 @@ Fresh exact-arithmetic checks for L557: affine sign-site,
 any-defect representative identity, factored units, one- and
 two-defect shapes, power-of-three conductor disjointness,
 subgroup index, and the uniform-alpha DIV coefficient.
+
+[[g2_divergence/L557_any_defect_pointwise_identity/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+any-defect pointwise object -- currently the off-stem census
+weld, identifying this claim's end class with the wallk census
+terrain and transporting its certified floors into the
+coset-segment coordinates. Tier-0 by construction; one
+directory per idea.
 
 ***
 

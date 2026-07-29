@@ -18,9 +18,9 @@ updated: 2026-07-23T17:55:59Z
 
 [[models_computation/L496_first_dip_automata/doors/close_the_horizon/_index|close_the_horizon/]]:
 Dormant door: lift the per-level certified family to a uniform-in-j
-characterization -- a single machine object or theorem deciding F_j for every j.
-The obstruction is the growing-modulus territory: level-j data lives mod 2^j, so
-no fixed-modulus automaton family covers all j at once.
+characterization -- a single machine object or theorem deciding F_j for every
+j. The obstruction is the growing-modulus territory: level-j data lives mod
+2^j, so no fixed-modulus automaton family covers all j at once.
 
 [[models_computation/L496_first_dip_automata/doors/refute_the_certification/_index|refute_the_certification/]]:
 Attack door: where a refutation of L496 would have to land -- the sweep (one

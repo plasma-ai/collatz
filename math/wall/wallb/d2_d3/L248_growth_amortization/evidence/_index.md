@@ -24,9 +24,11 @@ C)/16, reading B's slope system infeasible for every delta > 0, power-of-2
 chains at c in {1/2, 2/3} with gamma difference exactly 0 (r unbounded, no
 delta at C = 0), weak-cone forcing alpha = B0 = B1 = 0, the one-hop scoping
 exhibit hop(2^200) = 1, and the finite backward-chain envelope used as
-chain-scale fence data without an asymptotic inference. ~1 s quick, ~8 s full.
+chain-scale fence data without an asymptotic inference. ~0.1 s quick,
+~0.8 s full.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/evidence/verify/_index|verify/]]: Adopted keeper legs from the fresh-context whole-row Gate B
+[[wall/wallb/d2_d3/L248_growth_amortization/evidence/verify/_index|verify/]]:
+Adopted keeper legs from the fresh-context whole-row Gate B
 verification of L248: the weak slope cone re-derived as polynomial
 identities in c with its own exact power-comparison schedule, the
 power-of-2 scoping and fence-free c < 1 kill rebuilt forward from

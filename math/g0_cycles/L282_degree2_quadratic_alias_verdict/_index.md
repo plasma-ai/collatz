@@ -39,18 +39,18 @@ float LP as finder only, exact Motzkin reconstruction over Q(L3) at every dead
 leaf, independent re-verification rebuilding each branch from its path labels,
 and dead-leaf counts pinned to the recorded verdict table.
 
-[[g0_cycles/L282_degree2_quadratic_alias_verdict/doors/_index|doors/]]: Doors of
-L282: one dormant door -- upgrading the relative verdict (death against the
+[[g0_cycles/L282_degree2_quadratic_alias_verdict/doors/_index|doors/]]: Doors
+of L282: one dormant door -- upgrading the relative verdict (death against the
 pre-registered family basis) to absolute degree-2 death, via a completeness
-theorem for the registered rows or a separating candidate that names the missing
-family.
+theorem for the registered rows or a separating candidate that names the
+missing family.
 
 [[g0_cycles/L282_degree2_quadratic_alias_verdict/evidence/_index|evidence/]]:
 Machine evidence for L282: the full decision layer re-implemented from scratch
--- registered basis, lex branch tree,
-float-finder / exact-Motzkin-reconstruction split, independent certificate
-re-verification, and provenance pins to the recorded verdict table. Quick mode
-decides the four m = 0 instances K <= 4; full mode decides all sixteen.
+-- registered basis, lex branch tree, float-finder /
+exact-Motzkin-reconstruction split, independent certificate re-verification,
+and provenance pins to the recorded verdict table. Quick mode decides the four
+m = 0 instances K <= 4; full mode decides all sixteen.
 
 ***
 
@@ -75,6 +75,20 @@ could have admitted; what it does not do is certify that the full
 program's value equals the bar. A degree-2 revival would have to
 present a certificate that beats the bar on all registered families —
 the verdict here says no such certificate exists.
+
+The bar has a cross-face identity: its slope L3 - 1 is the reciprocal
+of the supercritical-supply rate 1/(L3 - 1), odd steps per net unit of
+2-adic budget.
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546(a)
+certifies the strict bracket 1.7095 < 1/(L3 - 1) < 1.7096 and proves
+the divergence-face gap-forced floor: D >= 2 forces
+g > (j - 1)/(L3 - 1), an antecedent witness-free through level 23]];
+on this face the same constant is the lower edge of
+[[g0_cycles/L116_sdw_ceiling_anatomy/_index|L116(C)'s residual window
+1.7095 m < K after any total tower kill]]. The identification is
+navigation only: what dies here at degree 2, relative to the registered
+basis, is every certificate that would beat the linear form of the
+constant the divergence face prices as a gap floor.
 
 ## How to verify
 

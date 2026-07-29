@@ -20,8 +20,8 @@ updated: 2026-07-23T18:14:37Z
 
 [[g0_cycles/L179_marf_checker_benchmarks/doors/basin_certificates/_index|basin_certificates/]]:
 Door (walled): MARF-class certification of basin descent -- "every orbit above
-n0 descends into the known cycle basin" -- for the 3n-1 twin or for T. Walled by
-L167: the expressiveness kill transports to the twin (B3: at n0 = 136 basin
+n0 descends into the known cycle basin" -- for the 3n-1 twin or for T. Walled
+by L167: the expressiveness kill transports to the twin (B3: at n0 = 136 basin
 descent is TRUE yet all 148 templates die by family witnesses above the basin),
 so the class cannot state the true theorem; and a language strong enough to
 certify twin basin descent would be deciding a statement of the open
@@ -29,11 +29,11 @@ conjecture's own strength.
 
 [[g0_cycles/L179_marf_checker_benchmarks/doors/nu2_native_termination/_index|nu2_native_termination/]]:
 Door (open): positive use of the certificate language -- exact termination
-certification for nu2-native shift-and-add loops beyond binary GCD. The GCD pass
-needed tuple-mode state and order guards, carried by an ad-hoc polynomial route;
-S7 shows the one-variable PASS path is real when reads pin or pay. The open lane
-is a guard-complete tuple-mode class prover with the same exactness contract
-(every sign an integer power comparison).
+certification for nu2-native shift-and-add loops beyond binary GCD. The GCD
+pass needed tuple-mode state and order guards, carried by an ad-hoc polynomial
+route; S7 shows the one-variable PASS path is real when reads pin or pay. The
+open lane is a guard-complete tuple-mode class prover with the same exactness
+contract (every sign an integer power comparison).
 
 ***
 

@@ -30,10 +30,10 @@ further is open on this claim itself.
 [[g2_divergence/b2/L34_ghost_ray_divergence/doors/uniform_robustness/_index|uniform_robustness/]]:
 Walled door: the original form of part (d), claiming the u-driven ghost
 constructions stay class-A members with constants UNIFORM over the driving word
-u. Refuted by exact counterexample u = 0^7 1^12 (expansion ratio
-3^12/2^19 ~ 1.0136): 3,689 ray points of size <= 10^4 against the uniform
-budget's 1,000. The wall is the counting identity itself -- the log-density
-constant p / log(3^a 2^(-p)) is unbounded as the ratio approaches 1.
+u. Refuted by exact counterexample u = 0^7 1^12 (expansion ratio 3^12/2^19 ~
+1.0136): 3,689 ray points of size <= 10^4 against the uniform budget's 1,000.
+The wall is the counting identity itself -- the log-density constant p /
+log(3^a 2^(-p)) is unbounded as the ratio approaches 1.
 
 ***
 

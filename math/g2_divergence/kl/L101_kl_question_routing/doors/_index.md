@@ -18,11 +18,11 @@ updated: 2026-07-23T21:16:39Z
 
 [[g2_divergence/kl/L101_kl_question_routing/doors/level2_perron_certificate/_index|level2_perron_certificate/]]:
 Open door: the level-2 phase-matrix Perron certificate (integer vector u,
-rational rho, M u >= rho u componentwise) for the forced live-live-dead pattern.
-Its Perron root is simultaneously the honest class exponent for the pattern and
-the feasibility boundary for R(2)'s density demand. The routing half lands here;
-the engine half (lifting the class exponent above 1/4) targets the engine claim
-L97.
+rational rho, M u >= rho u componentwise) for the forced live-live-dead
+pattern. Its Perron root is simultaneously the honest class exponent for the
+pattern and the feasibility boundary for R(2)'s density demand. The routing
+half lands here; the engine half (lifting the class exponent above 1/4) targets
+the engine claim L97.
 
 [[g2_divergence/kl/L101_kl_question_routing/doors/routing_problem_rk/_index|routing_problem_rk/]]:
 Open door: the routing problem R(K) itself -- the word-balance and density core

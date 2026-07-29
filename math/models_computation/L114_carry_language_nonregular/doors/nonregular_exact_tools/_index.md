@@ -47,6 +47,18 @@ decidable in linear time by the integer carry walk, and the
 per-depth data (endpoint tables, coverage counts) is effectively
 computable, so the obstruction is uniformity, not computability.
 
+**A published candidate coordinate system.** The shelves already
+hold one exact formalism pitched at this terrain:
+[[library/dynamics/padic/_index|the p-adic dynamics shelf holds
+Anashin's automata-finiteness criterion — when a 1-Lipschitz map
+Z_p -> Z_p is the function of a finite automaton, read purely off
+its van der Put coefficients]]. The criterion is
+machine-independent: the van der Put coefficient language is an
+exact coordinate system in which the finite-state boundary is
+characterized coefficient-by-coefficient, so it is a candidate
+carrier for exact data above that boundary on this door's
+carry-walk terrain — tier-0 literature context, consumed nowhere.
+
 **Why it matters.** This is the only surviving route to
 coverage-law statements beyond bounded depth on this frontier:
 every regular-tools program at fixed C is closed by the theorem,

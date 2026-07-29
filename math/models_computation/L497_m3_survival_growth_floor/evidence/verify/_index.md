@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L497_m3_survival_growth_floor/evidence/verify
@@ -57,9 +57,8 @@ self-containment law -- the verifier's machine-local staging path
 replaced by `tempfile.gettempdir()` (in both committed scripts) and
 a session-memory reference dropped from `iv_survival.py`'s
 docstring; the verification logic is byte-untouched. Frozen as
-repaired
-before any author surface was opened, and is committed here
-verbatim. Its legs: window-equals-block with interiority and the
+repaired before any author surface was opened. Its legs:
+window-equals-block with interiority and the
 superset claim for m in {3, 5} at L in {3, 5, 8, 13} to j <= 1500
 plus spot checks at the certificate lengths L = 512/256; colsum
 monotonicity in the excess (including a naive-recomputation diff);
@@ -72,7 +71,7 @@ planted-mutation leg (a lax excess floor must be caught).
 **Inputs.** `N_counts.json` is the verifier's own DP survival counts
 N3, N5 for k <= 700,
 produced by the also-committed `iv_survival.py` (its `dp_N`; the
-file is the verifier's word-side implementation
+file is the verifier's word-side implementation)
 -- so the floor comparison is against counts the page's author never
 touched. `run.py` regenerates the cache from `iv_survival.dp_N` if
 it is ever missing.

@@ -101,7 +101,7 @@ def orbit_word(n, k, system):
 def main():
     arguments = evidence_parser(
         'Verify the load-bearing computations of L33: Lemma-M word '
-        'counts on both signs and a mixed j = 2 system, the '
+        'counts on both signs and mixed j = 2 and j = 3 systems, the '
         'degenerate (Nd) negative control, the three T_minus cycles '
         'and the infinite non-reaching-1 family, and the tight Ax3 '
         'on integer ranges.').parse_args()

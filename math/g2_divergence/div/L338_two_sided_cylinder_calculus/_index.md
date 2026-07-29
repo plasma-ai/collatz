@@ -60,7 +60,7 @@ depends_on:
   - L329
   - L335
 created: 2026-07-24T00:44:26Z
-updated: 2026-07-24T00:45:04Z
+updated: 2026-07-28T07:48:46Z
 ---
 
 # g2_divergence/div/L338_two_sided_cylinder_calculus
@@ -75,10 +75,13 @@ law with the exact strictness set, and Lemma R by exact-word residue class
 inside a pigeonholed itinerary arc.
 
 [[g2_divergence/div/L338_two_sided_cylinder_calculus/doors/_index|doors/]]:
-Doors of L338: two open routes -- the kernel port (relocate the recorded Theorem
-F Lean artifact into the repo lean tree; lean lane owns execution) and the
-exceedance-tail census (extend the exact max-dwell census past j = 4096, test
-the ~3^{-k} tail, and state the block-form coupling conjecture that would close
+Doors of L338: three open routes -- the kernel port (relocate the
+recorded Theorem F Lean artifact into the repo lean tree; lean
+lane owns execution), the corridor-injectivity plank (Lemma U
+plus a certified sub-capacity occupancy exponent; twice vetted
+sound, never proved out), and the exceedance-tail census (extend
+the exact max-dwell census past j = 4096, test the ~3^{-k} tail,
+and state the block-form coupling conjecture that would close
 the hover channel via L335).
 
 [[g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/_index|evidence/]]:

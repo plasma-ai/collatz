@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import/evidence

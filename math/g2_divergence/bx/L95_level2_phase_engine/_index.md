@@ -144,7 +144,7 @@ non-periodicity hypothesis is consumed only through the engine lineage's
 tree structure (and is what the KL-Count conversion is priced on); the
 hypothesis is retained exactly as pinned. The claim holds at tier 1:
 an independent fresh-context refutation campaign -- the filed
-statement matched to row b2_7 with every constant identical (rate
+statement matched to the row of record with every constant identical (rate
 certificates, c0 arithmetic, the ceiling chain, the rho* bracket and
 gap certificate, all application points) and the converted-constant
 caveat carried with an explicit not-claimed line, every load-bearing

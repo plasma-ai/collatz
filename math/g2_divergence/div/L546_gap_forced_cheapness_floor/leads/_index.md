@@ -15,13 +15,13 @@ updated: 2026-07-27T15:44:53Z
 
 [[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|..]]
 
-[[g2_divergence/div/L546_gap_forced_cheapness_floor/leads/clause_c_off_source_standing/_index|clause_c_off_source_standing/]]: Open lead: clause (c) reaches its two conclusions through L341(iv)
-and L341(vi), and L341(vi) is one of L341's analytic clauses,
-recorded at source standing rather than re-derived in-tree.  So no
-promotion of L341's row puts in-tree warrant under that sentence,
-and this row's tier ceiling is structural, not a queue position.
-What must exist: either an in-tree derivation of the entrance-scale
-comparison, or a clause (c) that stands on this row's own clause
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/leads/clause_c_off_source_standing/_index|clause_c_off_source_standing/]]:
+Open lead: clause (c) reaches its two conclusions through L341(iv) and
+L341(vi), and L341(vi) is one of L341's analytic clauses, recorded at source
+standing rather than re-derived in-tree. So no promotion of L341's row puts
+in-tree warrant under that sentence, and this row's tier ceiling is structural,
+not a queue position. What must exist: either an in-tree derivation of the
+entrance-scale comparison, or a clause (c) that stands on this row's own clause
 (d) plus D < 2 alone.
 
 ***

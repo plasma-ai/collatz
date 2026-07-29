@@ -19,7 +19,7 @@ updated: 2026-07-24T12:24:31Z
 [[g0_cycles/L351_spine_hover_root_kills/_index|..]]
 
 [[g0_cycles/L351_spine_hover_root_kills/evidence/main.py|main.py]]: Exact
-verifier (exit 0 = green, 13 checks, ~2 s --quick, ~10 s full): the ray
+verifier (exit 0 = green, 13 checks, ~0.2 s --quick, ~1.5 s full): the ray
 table N = -(2^k+1)/3 with its integrality, the mod-4 pin sweep, the
 R3-1(b) step-1 kill on the whole (k, x_min) grid including random
 1e12-scale minima, the root-box distinguisher v_2(3N + 1 - 2^k) = k + 1,

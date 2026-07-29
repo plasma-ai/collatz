@@ -1,0 +1,97 @@
+---
+name: g1_tower/L428_shared_break_ledger/leads
+desc: |
+  The claim's lead folder: durable graded observations on the shared
+  break ledger — the two-completion pin (L561's dictionary from
+  kernel minima to the demanded 2-power form), the re-anchoring
+  nexus (one minted law discharges the rate law's un-cross-wired
+  wall/g1_tower filings), the cross-break rate mint (the nexus's law
+  with L351's break-crossing flow: L527's two needs, one filing),
+  and one-purchase-both-horns (five links pay both horns of L529).
+  Tier-0 by construction; one directory per idea.
+tags: []
+sources: []
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T11:05:05Z
+---
+
+# g1_tower/L428_shared_break_ledger/leads
+
+[[g1_tower/L428_shared_break_ledger/_index|..]]
+
+[[g1_tower/L428_shared_break_ledger/leads/cross_break_rate_mint/_index|cross_break_rate_mint/]]:
+Open lead: L527's two needs — the break-ledger rate law pricing
+re-anchorings, and tower-descent results from the g1_tower corpus
+— land as ONE filing. Compose the re-anchoring nexus (the rate
+law minted here from L521's [d2] price and L380's ND rate/atlas,
+discharging L242/L304) with the break-crossing engine (L351's
+mu-recursion and master identity, a defect flow with no break
+condition, supplying the transport L379 records the tight-hop
+recursion lacks).
+
+[[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns/]]:
+Open lead: the chain — five links make one windowed repulsion
+increment at power-of-three conductors pay both horns of L529 plus
+a G0 bonus. The joint family e -> rep_{3^n}(2^{-e}) unifies L379's
+break targets with L548's F1 kernel minima (sign = exponent shift
+by 3^{n-1}; stride-3 AP = the index-3 descent L567 names missing);
+L564's census generates certified windowed floors; the sibling
+leads convert them and mint the rate law; L351's twin-flow
+recursion welds the ledger across breaks.
+
+[[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
+Open lead: the named missing object — the divergent-side
+window-ledger demand law — is filed on both sides of the
+wall/g1_tower boundary un-cross-wired: L521's re-anchored
+deficit-window recurrence, L242's moving-window carrier priced
+afresh at each start, L304's exhibit-grade premise d1l5_1 (finite
+anchored dip carrier on the deep-top face). One re-anchored-window
+rate law, minted here from L521's [d2] price and L380's ND
+rate/atlas, discharges all four and pays L527's break_ledger_rate
+door.
+
+[[g1_tower/L428_shared_break_ledger/leads/two_completion_pin/_index|two_completion_pin/]]:
+Open lead: the two-completion pin L428's prose promises exists
+unnamed — L561's clause (e) identity 2^e M_n(k) = 1 + 3^n t,
+t = rep_{2^e}(-3^{-n}), converts exactly between the kernel coset
+minima at power-of-three conductors (L548 F1, L557 (b)) and
+2-power-modulus representatives of -3^{-n}, the shape of L428's
+demanded target. One proper-segment floor mod 3^n transports into
+a self-tuning rate constraint, paying the demand_rate_law door and
+the kernel-pointwise program at once.
+
+***
+
+Four leads stand on this claim, all open, all aimed at the named missing
+object. The two-completion pin records the 3-adic road: the estates are
+landed rows, L561's clause (e) is the exact dictionary between their
+power-of-three-conductor coset minima and the 2-power-modulus
+representatives this claim's self-tuning demand names, and one
+conductor-growing proper-segment floor mod 3^n would transport across it
+into the missing rate law — the demand_rate_law door paid from the other
+completion; what would sharpen it to a route is the conversion written as
+one lemma and checked on the realized break census. The re-anchoring nexus
+records the boundary road: the same missing object is filed on both sides
+of the wall/g1_tower boundary un-cross-wired (L521's re-anchored
+deficit-window recurrence, L242's carrier priced afresh at each start,
+L304's exhibit-grade premise d1l5_1), and one re-anchored-window rate law
+minted in this claim's slot discharges all four filings and pays L527's
+break_ledger_rate door; what would sharpen it to a route is the
+cross-wiring recorded as labeled edges. The cross-break rate mint records
+the composition of the nexus with the break-crossing engine: the rate law
+written once in this claim's slot, consuming L521's [d2] price and L380's
+ND rate/atlas as instruments and carrying L351's twin-flow recursion as
+its cross-break transport, so that L527's two needs land as one filing;
+what would sharpen it to a route is the carry-match probe, checking
+whether L379's Mersenne carry 2^v - 1 appears as the shifted carry sum
+S_y(r) - 2^k S_x(r) on L379's realized break census (the all-deep
+witnesses x_0 = 3, 23, 39, 5631), a verified match welding the two
+candidates. One-purchase-both-horns records the synthesis over both: five
+links — the joint family e -> rep_{3^n}(2^{-e}) unifying the break
+targets with the kernel minima, L564's certified census as the floor
+generator, the pin as the converter, the rate law minted in this claim's
+slot, L351's twin-flow recursion as the candidate break crossing — chain
+so that one windowed repulsion increment at power-of-three conductors
+pays both horns of L529 with a G0 bonus riding L379's fenced caps; what
+would sharpen it to a route is the joint-family statement machine-checked
+at small conductors and filed as its own claim.

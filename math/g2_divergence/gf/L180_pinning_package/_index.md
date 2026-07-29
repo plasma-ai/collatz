@@ -55,7 +55,7 @@ status: proved
 tier: 1
 depends_on: [L172]
 created: 2026-07-23T22:45:00Z
-updated: 2026-07-23T22:37:32Z
+updated: 2026-07-28T10:41:55Z
 ---
 
 # g2_divergence/gf/L180_pinning_package
@@ -81,6 +81,14 @@ exact support and closed forms, special primes, the gap law on every consecutive
 odd-step pair (incl. T-norm climbs), the Prop-W lock/recur dichotomy,
 faithfulness algebra as truncated formal identities, the family C construction,
 and mutation controls. Exact arithmetic; exit 0 = green.
+
+[[g2_divergence/gf/L180_pinning_package/leads/_index|leads/]]:
+Leads of L180: one open observation -- the div-corridor narrowing
+of the Remark-I AP branch: L325's mod-3 lemma plus forward
+closure kill every AP with 3 not dividing d, and L327's per-block
+capacity prices the all-odd case, confining survivors to 3 | d
+with offset prime to 3 (6 | d all-odd). Narrowed, not closed; the
+door's no-D2-leverage fence stands.
 
 ***
 

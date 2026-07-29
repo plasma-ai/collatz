@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 4 (J4): return-gap structure of the splitting set.
+"""J4: return-gap structure of the splitting set.
 
 For a Sturmian word w of angle alpha (any phase), the mismatch set
 S_m = { t : w[t] != w[t + q_m] } drives the demand game: hitting times

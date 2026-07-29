@@ -30,7 +30,7 @@ What this checks
 Every verdict is an exact integer comparison; no floats.
 Deterministic; exit 0 iff all checks pass.
 
-Runtime: ~1 s. --quick and the default full mode run the same
+Runtime: ~0.1 s. --quick and the default full mode run the same
 checks (the full window is already fast); --quick is accepted for
 harness uniformity.
 """

@@ -20,26 +20,22 @@ updated: 2026-07-24T06:18:09Z
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/_index|..]]
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify/leg_a_bridge_sweep.py|leg_a_bridge_sweep.py]]:
-independent reproduction of the bridge-clause kill, with D3
-evaluated by a forward scan under a bit-length majorant stopping
-rule proved in-line rather than the evidence's cube-certificate
-rule: the x = 27 spot witness reproduces, the odd sweep of [13, 1e5]
-confirms the clause holds at every pd point and fails at every
-non-pd point with the counts pinned, and the failing side is shown
-to be exactly the lower bound; deterministic exact integers, stdlib
-only.
+independent reproduction of the bridge-clause kill, with D3 evaluated by a
+forward scan under a bit-length majorant stopping rule proved in-line rather
+than the evidence's cube-certificate rule: the x = 27 spot witness reproduces,
+the odd sweep of [13, 1e5] confirms the clause holds at every pd point and
+fails at every non-pd point with the counts pinned, and the failing side is
+shown to be exactly the lower bound; deterministic exact integers, stdlib only.
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify/leg_b_clause_dichotomy.py|leg_b_clause_dichotomy.py]]:
-an original structural adjudication rather than a reproduction of
-any sweep: D3 comes from the backward recurrence
-D3(x) = max(3 v(x), D3(T x) - 2) propagated from the absorber and
-cross-validated against a literal bounded scan on x <= 4096, and the
-dichotomy is proved on [13, 2e5] over both parities -- pd points
-satisfy the repaired clause, non-pd points reverse it by more than
-two bits via the integer gap D3 - 3v >= 1. It also places the
-x >= 13 fence exactly (pd x = 11 breaks the upper bound as integers,
-x = 13 holds) and pins the filed wording's first counterexamples at
-x = 14 and odd x = 27.
+an original structural adjudication rather than a reproduction of any sweep: D3
+comes from the backward recurrence D3(x) = max(3 v(x), D3(T x) - 2) propagated
+from the absorber and cross-validated against a literal bounded scan on x <=
+4096, and the dichotomy is proved on [13, 2e5] over both parities -- pd points
+satisfy the repaired clause, non-pd points reverse it by more than two bits via
+the integer gap D3 - 3v >= 1. It also places the x >= 13 fence exactly (pd x =
+11 breaks the upper bound as integers, x = 13 holds) and pins the filed
+wording's first counterexamples at x = 14 and odd x = 27.
 
 ***
 

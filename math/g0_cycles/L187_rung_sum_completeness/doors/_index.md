@@ -23,7 +23,5 @@ exactly attained).
 
 ***
 
-***
-
 One walled door: raising the completeness bar above eps*, dead by
 exact attainment of the threshold at the floor witness q_21 - q_18.

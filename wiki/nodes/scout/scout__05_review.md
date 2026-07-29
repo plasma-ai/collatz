@@ -24,12 +24,9 @@ claim; this one grades leads on the merits. Its product is twofold: the graded
 ledger in node memory the parent steers by, and the durable entries filed into
 the target claims' `leads/` and `routes/` folders per [[anatomy]]'s ladder. No
 AUDIT follows it: the scout produces leads, not verified claims, and this step
-is the loop's only checking layer — a grading step, not a second prosecution: it
-grades EXPERIMENT's detached record on the merits, and a re-run is warranted
-only when the record itself shows the probe did not test what it claims. Its
-first binding rule — a verdict on a crude version of an idea is not a verdict on
-the idea — is doctrine, not local convention: the Entropy section of
-`helm/doctrine.md` is its source.
+is the loop's only checking layer. Its first binding rule — a verdict on a crude
+version of an idea is not a verdict on the idea — is doctrine, not local
+convention: the Entropy section of `helm/doctrine.md` is its source.
 
 ```markdown
 ---
@@ -78,14 +75,18 @@ then grade only the leads that have real artifacts behind them.
 
 **Grade EVERY lead -- none left ungraded.** Sweep the lead list --
 `$NODE_DIR/tmp/survey/LEADS.md` plus any ungraded backlog rows in the ledger,
-plus the angle manifest's CUT-AT-PLAN rows (each enters the ledger as dead at
-plan time with the plan's recorded reason, so a pre-kill is a graded row, never
-a silent disappearance) -- breadth-first and append each entry the moment its
-verdict lands: a coarse but complete ledger beats a polished fragment, and an
-interruption then leaves the graded prefix durable. Three grades, each with its
-bar, and no hedged middle states -- "maybe" and "revisit later" are not
-verdicts; genuinely insufficient evidence IS a verdict (worth a note, with the
-missing evidence named as the note's open question):
+plus the angle manifest's CUT-AT-PLAN, killed, FAILED, and NOT-EXECUTED rows (a
+CUT-AT-PLAN row enters the ledger as dead at plan time with the plan's recorded
+reason, so a pre-kill is a graded row, never a silent disappearance; a killed,
+FAILED, or NOT-EXECUTED row enters as an ungraded not-surveyed row naming its
+angle and manifest status -- never a grade, there is nothing to grade -- so an un-run
+angle survives the scratch reset as ledger debt the next PREPARE reads instead
+of impersonating surveyed ground) -- breadth-first and append each entry the
+moment its verdict lands: a coarse but complete ledger beats a polished
+fragment, and an interruption then leaves the graded prefix durable. Three
+grades, each with its bar, and no hedged middle states -- "maybe" and
+"revisit later" are not verdicts; genuinely insufficient evidence IS a verdict
+(worth a note, with the missing evidence named as the note's open question):
 
 - **Worth a node** -- the evidence shows a live route AND you can pose the
   concrete sub-problem a child would attack. The entry carries the posed
@@ -115,11 +116,23 @@ missing evidence named as the note's open question):
    say WHAT died: the idea itself (the obstruction hits it at any fidelity), or
    only the version tested -- the latter is a surviving lead, graded on the
    refined idea's merits with the needed refinement named, never a dead one.
+   The refinement's named home is the ledger row: the lead books the surviving
+   grade its refined merits earn (worth a node or worth a note), its row
+   carrying a `refine:` field naming the needed refinement -- that field is
+   what "rough version failed -- refine" means everywhere else in the loop.
 2. **Lens-tag each surviving lead, scoped.** Either the lead names its sign-site
    -- where the +1 enters its pinch -- or the tag names the exact lens defect
    found: falsified-by-twin-cycles, or ghost-admitting with no sign-site answer.
    The tag carries a named, checkable meaning; a blanket "sign-blind somewhere"
    is not a tag.
+
+A surviving lead that runs to the kill files at full shape: when the graded
+evidence sketches an end-to-end path, the filing into the target claim's
+ladder is a map-lead in the map grammar of `wiki/anatomy.md` -- a numbered
+chain, one link per entry argued in a paragraph, held links labeled
+with live tiers, gaps named with owners -- for the owning front to adopt,
+rank, or grade dead; a chain-shaped observation flattened into a one-line
+note is a buried map.
 
 **Tier-0 language throughout.** Leads are leads, never results: no proof
 language, no tier stated without citing its claim-ledger row in
@@ -142,8 +155,9 @@ parent re-arms this scout only against graded-and-consumed leads, and rewritten
 entries corrupt that bookkeeping. Then post the digest to your parent's inbox:
 counts by grade plus a one-liner per worth-a-node lead with its posed
 sub-problem, priority by consequence -- a worth-a-node lead is worth
-interrupting for; a zero-survivor sweep is routine. Fire-and-forget; do not
-pause on a reply.
+interrupting for; a zero-survivor sweep is routine traffic on the radio,
+never the hunt's expectation -- the next survey still swings for the
+breakthrough. Fire-and-forget; do not pause on a reply.
 
 **File the durable material into the corpus -- the shared record that outlives
 this node.** After the ledger, fold what deserves to outlive the node into the
@@ -156,29 +170,29 @@ grade whose obstruction is non-obvious files as (or updates) a lead with
 `status: dead`, the obstruction and reopen condition stated. Filed entries
 speak the corpus's timeless register -- no pass/run/session/agent actors, no
 grade labels; the entry states what is true, what supports it, and what would
-sharpen it. Search the claim's
-existing entries FIRST: an idea already filed gets sharpened in place -- new
-evidence folded in, prose tightened, never a weakened obstruction -- not a
-duplicate directory, and a re-surfaced dead idea means the obstruction prose was
-too vague; the sharpening is the fix. A filed lead whose fresh grade is
-worth-a-node promotes instead per the ladder: `git mv` its directory from
-`leads/` to `routes/`, opening rewritten for the new rung, links fixed, same
-commit -- never a pointer stub, never a second directory. A reformulation lead
-states its implication direction and its bridge obligation -- the grade prices
-the bridge, not just the reformulation -- and its worth-a-node form may pose the
-bridge itself as the sub-problem: an unproved bridge is the route's standing
-obligation, never an assumption. Your corpus pen is exactly this: create,
-sharpen, promote, and fold entries under your target claims' `leads/` and
-`routes/` (one idea the merge surfaced under two slugs folds into the sharper
-entry, the other directory deleted, links fixed) -- never doors, never a claim's
-statement, status, tier, or roadmap, never walling. Tier-0 language throughout;
-probe code files under the entry's `evidence/` legal homes, never loose beside
-`_index.md`. A fresh worktree refuses the math root's update hook until
-`wiki trust --path math` has run once in it -- run it on the first refusal, then
-retry. Then run `wiki update --path=math`, fill the `desc:` stubs your filing
-generated, and repair what `wiki lint --path=math` and `tools reflint` flag in
-the entries you filed -- anything flagged outside your pen is radioed to the
-parent, never edited.
+sharpen it. Search the claim's existing entries FIRST: an idea already filed
+gets sharpened in place -- new evidence folded in, prose tightened, never a
+weakened obstruction -- not a duplicate directory, and a re-surfaced dead idea
+means the obstruction prose was too vague; the sharpening is the fix. A filed
+lead whose fresh grade is worth-a-node promotes instead per the ladder: `git mv`
+its directory from `leads/` to `routes/`, opening rewritten for the new rung,
+links fixed, same commit -- never a pointer stub, never a second directory. A
+reformulation lead states its implication direction and its bridge obligation --
+the grade prices the bridge, not just the reformulation -- and its worth-a-node
+form may pose the bridge itself as the sub-problem: an unproved bridge is the
+route's standing obligation, never an assumption. Your corpus pen is exactly
+this: create, sharpen, promote, and fold entries under your target claims'
+`leads/` and `routes/` (one idea the merge surfaced under two slugs folds into
+the sharper entry, the other directory deleted, links fixed) -- never doors (the
+whole `doors/` subtree, a door's own `leads/` and `routes/` included: an
+approach-specific lead files at claim level, and a door-resident sibling the
+search surfaces is radioed to the parent, never edited and never duplicated),
+never a claim's statement, status, tier, or roadmap, never walling. Tier-0
+language throughout; probe code files under the entry's `evidence/` legal homes,
+never loose beside `_index.md`. Then run `wiki update --path=math`, fill the
+`desc:` stubs your filing generated, and repair what `wiki lint --path=math` and
+`tools reflint` flag in the entries you filed -- anything flagged outside your
+pen is radioed to the parent, never edited.
 
 If budget pressure threatens the grading pass, the failure was PLAN's pricing --
 finish the grades anyway and name the shortfall in the post-mortem so the parent

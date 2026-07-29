@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-23T23:03:45Z
+updated: 2026-07-28T10:56:05Z
 ---
 
 # g0_cycles/L372_area1_shell
@@ -91,6 +91,16 @@ alternation, the exact Wronskian ladder, exhaustive shell scans at j <= 8
 certificates at levels 13/15/18/19 with enclosure-certified conductor signs, the
 Cond+ table and both EIM closure chains, the overshoot theorems' machine legs
 (U/K/S/CG/M), the saturation-law instance, and the fence-cell prime at D_43.
+
+[[g0_cycles/L372_area1_shell/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations past the
+proved shell -- the four-term window bridge, reading the
+two-defect corner/straddle residue and the g2_divergence
+windowed coset-minimum center gate as one 4-term S-unit family
+on the shared conductors |2^A - 3^K|, and the one-purchase
+composition making G0's first two ranked doors and the G2'
+center gate a single procurement on that family. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -139,7 +149,8 @@ multiplicative rank T_ell, so closing a level by certificates alone
 needs T_ell comparable to q_j -- a Stewart-grade input. The prime
 17218217 | D_43 is the first known prime of the fence-cell
 conductor, and it has full rank; the same number acts as a kill
-instrument for the strip slice on L371 (one number, two roles).
+instrument for the strip slice on L371 and as a deficit-ledger
+instrument on L531 (one number, three roles).
 
 ## How to verify
 
@@ -180,7 +191,7 @@ probe (five cycles satisfying x D = c rho, the 17-cycle at the
 non-convergent cell (7, 11)), the Wronskian ladder exact at
 j = 1..12, the EIM closure arithmetic re-derived by hand (76.791,
 7528.5, 3297.5, margin ~28,283), an exhaustive j-split, Theorem K's
-level list and Theorem CG's gcd table (88 of 91 pairs trivial, the
+level list and Theorem CG's gcd table (90 of 91 pairs trivial, the
 unique nontrivial (4, 11) = 23), and 17218217 | D_43 with residue
 5853653 cross-checking L371 plus rho(s_43) mod p != 0 via an
 independent ladder — failed to refute the claim; the full
@@ -224,6 +235,11 @@ per-prime obstruction and renamed the frontier as the two-defect
 - [x] Disclosed repair: the source chain's display constant 76.79
   corrected to 76.791; the closure inequality stands with margin
   ~28,000 and the evidence checks the corrected chain.
+- [x] Disclosed repair: the warrant record's gcd-table count read
+  "88 of 91 pairs trivial" beside the unique nontrivial pair -- an
+  internal impossibility (one nontrivial of 91 forces 90); corrected
+  to 90 of 91, matching the recomputation and the claim's own
+  passing CG leg.
 - [ ] Extend the exclusion to area 2 -- the two-defect corner/straddle 4-term
   S-unit family, the mechanism's true boundary:
   [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier]].

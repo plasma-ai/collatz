@@ -111,7 +111,7 @@ windows [Bhi/2, Bhi] and binary per-cell retirement schedules.
 | 1 | 0 (provably none) | 0 (provably none; _proof.md Proposition P2) | -- |
 | 2 | 283/1000 = 0.2830 | 917/2500 = 0.3668 | +0.084 |
 | 3 | 3881/10000 (L15 row) | not searched | -- |
-| 4 | 1093/2500 (L15 row) | not searched | -- |
+| 4 | 1093/2500 (L15 row) | not searched here -- the level-4 windowed floor 321/500 = 0.6420 (staged window search, D = 78) is certified and filed with [[g2_divergence/c2/L164_level4_barrier_bracket/_index|L164]] | -- |
 | 5 | 4641/10000 = 0.4641 | 3077/5000 = 0.6154 | +0.151 |
 | 6 | 99/200 = 0.4950 | 6317/10000 = 0.6317 | +0.137 |
 | 7 | 2561/5000 = 0.5122 | 82/125 = 0.6560 | +0.144 |
@@ -290,7 +290,7 @@ exhaustive D = 5 sweep (1,048,575 subsets x both signs, 64x the filed frontier,
 best ratio exactly 1) -- failed to refute the claim. The campaign's one
 prominent finding (the k = 5..9 table rows had no in-tree verification path --
 the old witness certificates were not carried over, so the headline 6887/10000
-rested on out-of-tree trust) is folded in [evidence/](evidence/) as it stands:
+rested on out-of-tree warrant) is folded in [evidence/](evidence/) as it stands:
 the full witness estate is filed under `assets/` and re-verified from scratch by
 leg 9. The campaign's harness is preserved verbatim as
 [[g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|verify]]
@@ -315,4 +315,5 @@ evidence (with a documented committer quick gate).
 2. Exercise the per-class partial-retirement policy family -- the
    plausible carrier of the remaining gap to the Krasikov-Lagarias
    0.84 reference.
-3. Run the unsearched windowed rows at k = 3 and k = 4.
+3. Run the unsearched windowed row at k = 3 (the k = 4 windowed
+   floor lives with L164).

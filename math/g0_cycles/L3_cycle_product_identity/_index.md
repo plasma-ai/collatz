@@ -76,7 +76,9 @@ conditional cycle length floor),
 the sufficient condition k^2 <= x_min covers exactly k <= isqrt(2^71) =
 48 592 007 999, about 4.86 * 10^10: any nontrivial positive cycle with at
 most that many odd steps would have n/k a literal convergent of log_2 3.
-Second, conditional on the same floor,
+Second, conditional on BOTH of L4's named computational inputs --
+the same 2^71 floor and Hercher's Corollary-29 computation, a
+program-reliance leg --
 [[g0_cycles/L4_conditional_cycle_length_floor/_index|L4]] places
 K > 1.375 * 10^11 odd
 elements in every nontrivial cycle -- *above* this window. So at the 2^71

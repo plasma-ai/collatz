@@ -109,7 +109,14 @@ faces, certificate-level and state-level, of the same negation
 mechanism, connected by the shared bridge identity). The
 language-level shadow of this law -- a self-contained re-proof of the
 conjugation at the level of carry languages -- appears inside L128's
-development; neither result depends on the other.
+development; neither result depends on the other. The wall's
+repaired terminal row meets the same phenomenon this law
+legislates -- per-rig maps distinct while counts agree exactly:
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571's clause
+(iv) narrows its refuted predecessor's "identical" claim about the
+six word<->class bijections to per-(q, c) bijectivity with
+family-uniform counts]] -- corroborating prose in both directions,
+a dependency in neither.
 
 **Conventions.** Class prefix words are forced parity words: the
 first l parities of the T-orbit of any representative, well defined

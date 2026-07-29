@@ -67,7 +67,7 @@ definition pins first-stop, and any-stop obligations are a superset)
 **What survives.** The attack design itself, as the standing
 falsification protocol for this claim: any future strengthening or
 re-statement of the reduction should be re-run against the same
-finite-model battery before it is trusted (bad systems with cycles
+finite-model battery before it is relied on (bad systems with cycles
 and tails; empty-prefix and never-firing rules; threshold grids
 straddling the sup-achieving class). The wall is honest judgment
 about search exhaustion within its finite scope -- zero hits over the

@@ -14,7 +14,8 @@ updated: 2026-07-27T13:29:45Z
 
 [[g2_divergence/L565_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up/]]: Open door (gap G1): the composite exists only as a composition --
+[[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up/]]:
+Open door (gap G1): the composite exists only as a composition --
 the window-to-run-to-mass bookkeeping (visit cap + dwell charge +
 the L330/L343 ledger) has never been written as ONE argument or
 verified as such. L536--L539 now stand separately at tier 0,

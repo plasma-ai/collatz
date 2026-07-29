@@ -45,7 +45,14 @@ reachability for a specific sign, find the consuming step or reject
 the tag; (4) as a semantic control, re-run the claim's machine legs
 with the sign flipped and require identical survival-layer numbers.
 Step (4) is realized for this page's own objects by the evidence's
-four-rig set construction.
+four-rig set construction. It also has a standalone form one area
+over: [[wall/wallb/excursion/L333_consumption_battery/_index|the
+wall's consumption battery runs exactly this control as its
+invariance harness -- the conclusion objects compared for equality
+at both signs -- paired with a flip harness and planted cross-fed
+controls that catch a failing detector]]; an audit charged against a
+b-blind-tagged claim can feed the claim's reads through those
+harnesses at finite window as its semantic leg.
 
 **Why the door stays on this page.** The claim page binds the label
 discipline for the cluster; this door is where the discipline's

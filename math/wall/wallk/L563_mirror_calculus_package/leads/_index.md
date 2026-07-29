@@ -17,21 +17,20 @@ updated: 2026-07-27T12:56:44Z
 
 [[wall/wallk/L563_mirror_calculus_package/_index|..]]
 
-[[wall/wallk/L563_mirror_calculus_package/leads/nk_departure_chain_naming/_index|nk_departure_chain_naming/]]: Open lead: the source calls L563 clause (e)'s law "the departure
-chain's one-step renewal kernel", but nothing accessible defines
-the chain, a maximal depth-two run, or the class names L/X/x/S;
-the clause is filed as a self-contained 2-adic lemma with the
-names as labels. Bonus theorem: the uniformity hypothesis is
-irreducible — the law fails on every refinement of the entry
-stratum — so pointwise or sub-stratum use of NK is walled by a
-theorem.
+[[wall/wallk/L563_mirror_calculus_package/leads/nk_departure_chain_naming/_index|nk_departure_chain_naming/]]:
+Open lead: the source calls L563 clause (e)'s law "the departure chain's
+one-step renewal kernel", but nothing accessible defines the chain, a maximal
+depth-two run, or the class names L/X/x/S; the clause is filed as a
+self-contained 2-adic lemma with the names as labels. Bonus theorem: the
+uniformity hypothesis is irreducible — the law fails on every refinement of the
+entry stratum — so pointwise or sub-stratum use of NK is walled by a theorem.
 
-[[wall/wallk/L563_mirror_calculus_package/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction/]]: Open lead: the source's SBC refutation ("round-2 Criterion SBC is
-unsatisfiable on the ledger-compliant family G^k1 F G^k2") cannot
-be filed — every needed definition is unrecorded: the criterion,
-the round index, the ledger, G and F, D, kappa_*. Constant-matching
-reconstruction is the named next step; four candidate values in
-working material are unsourced and must never be filed as
+[[wall/wallk/L563_mirror_calculus_package/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction/]]:
+Open lead: the source's SBC refutation ("round-2 Criterion SBC is unsatisfiable
+on the ledger-compliant family G^k1 F G^k2") cannot be filed — every needed
+definition is unrecorded: the criterion, the round index, the ledger, G and F,
+D, kappa_*. Constant-matching reconstruction is the named next step; four
+candidate values in working material are unsourced and must never be filed as
 recovered source data.
 
 ***

@@ -74,4 +74,6 @@ floor holds verbatim with bare positions present.
 [[wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|verify/]]
 carries the verification campaign's blind statement-only
 reproduction leg, adopted runnable under the anatomy's second-route
-provision and wired into the area test gate.
+provision — a frozen verification record, re-run at the ceremonies
+that touch this claim (the per-commit battery runs the primary
+main.py only).

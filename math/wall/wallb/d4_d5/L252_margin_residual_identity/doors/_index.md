@@ -15,10 +15,10 @@ updated: 2026-07-24T03:39:43Z
 [[wall/wallb/d4_d5/L252_margin_residual_identity/_index|..]]
 
 [[wall/wallb/d4_d5/L252_margin_residual_identity/doors/replacement_reader/_index|replacement_reader/]]:
-What any replacement for the margin-reader shape must read: attainment structure
-of the receding class rather than the margin datum itself. Priced by the terrain
-— L251 proves attain-or-empty at every fenced odd prime power, leaving the s-law
-of L250 as the only prime-power sign structure. Open.
+What any replacement for the margin-reader shape must read: attainment
+structure of the receding class rather than the margin datum itself. Priced by
+the terrain — L251 proves attain-or-empty at every fenced odd prime power,
+leaving the s-law of L250 as the only prime-power sign structure. Open.
 
 ***
 

@@ -19,8 +19,8 @@ improve the linear constants of (ii) by the factor 6^W.
 
 [[spine_potential/L92_renormalized_value_identity/doors/refute_by_band_boundary/_index|refute_by_band_boundary/]]:
 Walled door: refute L92 by hunting band-boundary or equality-case failures of
-the pinch. Cannot work -- (i)/(i') are exact identities and (ii) is a product of
-interval memberships.
+the pinch. Cannot work -- (i)/(i') are exact identities and (ii) is a product
+of interval memberships.
 
 ***
 

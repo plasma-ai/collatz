@@ -16,9 +16,9 @@ updated: 2026-07-23T12:12:21Z
 
 [[spine_potential/L37_vt_transition_structure/doors/general_map_transfer/_index|general_map_transfer/]]:
 Door (walled): carry the deterministic spine (ii) to general odd (a,b) Syracuse
-maps, or to the weaker scope v2(a-b) = 1. Walled by the converse half of (ii) in
-_proof.md: the exact spine characterizes a - b = 2; explicit witness maps break
-every wider scope.
+maps, or to the weaker scope v2(a-b) = 1. Walled by the converse half of (ii)
+in _proof.md: the exact spine characterizes a - b = 2; explicit witness maps
+break every wider scope.
 
 [[spine_potential/L37_vt_transition_structure/doors/refutation_by_scan/_index|refutation_by_scan/]]:
 Door (walled): refute the claim by independent re-implementation and exhaustive

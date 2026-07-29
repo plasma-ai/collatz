@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 3: SER-P one-defect extension vs measured m(k).
+"""SER-P one-defect extension vs measured m(k).
 
 D1  m(k) for the run-capped (R=2) divergence-compatible language,
-    k <= 26 (reproduces + extends mountains#2 exp2 table).
+    k <= 26 (computed exactly).
 D2  LEMMA SER-1D on the corridor one-defect family
     w = (011)^a 0 (011)^b : exact minimal realizers vs the bound
       n >= max( F(a),  2 F(b) (8/9)^a - A_P/9^a ),

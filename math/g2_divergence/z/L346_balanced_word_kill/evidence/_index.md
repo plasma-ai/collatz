@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:31:19Z
-updated: 2026-07-24T06:31:19Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/z/L346_balanced_word_kill/evidence

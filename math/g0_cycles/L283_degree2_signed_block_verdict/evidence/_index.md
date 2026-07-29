@@ -27,7 +27,7 @@ with pinned dead/feasible counts and independent re-verification of every exact
 death certificate plus ablation invariance, the canonical exhibit R = a_L + a_E
 with exact margin K above the Farkas bar at both signs and certified-interval
 violation hunts, and the twin plain-catalog DEATH decisions at c = -1.
-`--quick` (default) runs the K = 2 battery in a few minutes; `--full` adds
+`--quick` (default) runs the K = 2 battery in under a minute; `--full` adds
 K = 4.
 
 ***

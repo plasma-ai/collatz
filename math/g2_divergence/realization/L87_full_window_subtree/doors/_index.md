@@ -24,10 +24,11 @@ quantifying how much density fixed windows forgo.
 
 [[g2_divergence/realization/L87_full_window_subtree/doors/t0_window_variant/_index|t0_window_variant/]]:
 Walled door: the t >= 0 window variant (keep children t = 0..3^h - 1). Every
-eps = 1 node keeps the contracting child v_0 = (2u - 1)/3 < u, descending chains
-break complete enumeration, and the observed near-density exponent of that
-variant is an artifact of boundary-truncated counting. A denser windowed system
-wanting t = 0 mass must carry the contraction bookkeeping as first-class state.
+eps = 1 node keeps the contracting child v_0 = (2u - 1)/3 < u, descending
+chains break complete enumeration, and the observed near-density exponent of
+that variant is an artifact of boundary-truncated counting. A denser windowed
+system wanting t = 0 mass must carry the contraction bookkeeping as first-class
+state.
 
 ***
 

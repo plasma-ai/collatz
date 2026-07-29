@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "exponent_dictionary": true,
+    "price_log2_enclosure": true,
+    "price_floor_ratio": true,
+    "window_upper_rounds_price": true,
+    "map_convention_seam": true,
+    "cycle_equation_trivial": true
+  },
+  "all_pass": true
+}

@@ -51,6 +51,35 @@ same discipline is why
 [[g2_divergence/zeta/L440_truncated_explicit_formula/doors/middle_range_decay/_index|middle_range_decay]]
 warns against |Delta(V) y - d C(V)| lower-bound routes.)
 
+**The in-corpus sources.** Both demanded forms stand recorded in
+this corpus's Diophantine lanes, unconsumed here.
+[[g1_tower/L328_rhin87_effective_measure/_index|L328 holds "how
+tightly": the effective irrationality measure EIM(14.3, 360, 1)
+for log2 3 -- two-sided, strict, every constant explicit -- lower
+bounds the distance of k log2 3 from every integer A, hence the
+cell margin 2^A - 3^k in absolute value; and it holds "how often"
+in its equivalent CF-denominator control
+q_(k+1) < 360 q_k^(133/10)]].
+[[g1_tower/L376_no_u1_return_pw/_index|L376's certified continued
+fraction of log2 3 pins the exact inventory below its fence: max
+quotient 55 through index 217, first exceedance a_218 = 100]].
+Within the 202-term certified ladder,
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's anchor
+floors F(m), each exactly attained by convergent-difference
+witnesses, price the per-k margins sharper]] -- for above-side
+margins (2^A > 3^k) only, per that claim's stated scope; the
+mirrored side of the cells is its unwritten
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/doors/below_side_margins/_index|below_side_margins]]
+door. The one-directional shape this door demands has a working
+precedent:
+[[g2_divergence/div/L413_twin_dwell_cap/_index|L413 consumes L328
+exactly this way -- the non-branching of its twin cut chain is
+bought by lower bounds on the distance of q log2 3 from the
+nearest integer, via L328 for all j >= 95, its provenance grade
+traveling]]. None of this is itself a bound on F_d: converting
+the measure into a cell-inventory count uniform in A is this
+door's open work.
+
 **Program context.** This bound is the second named revival condition of the
 dormant operator/Fredholm door
 [[g2_divergence/zeta/L269_realized_zeta_atomicity/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion]];

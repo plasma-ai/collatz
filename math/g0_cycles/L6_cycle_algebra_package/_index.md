@@ -90,7 +90,7 @@ was authored by the verifying party after the verification pin, so author
 and sole checker coincided for that step. The proof here re-derives it
 from scratch ([_proof.md](_proof.md), part (vii)); the historical flag is
 recorded so that any future formalization treats this step as
-requiring its own scrutiny rather than inherited trust.
+requiring its own scrutiny rather than an inherited warrant.
 
 **How to verify.** [_proof.md](_proof.md) proves all seven parts in order,
 each self-contained. `evidence/main.py` exercises every part: the
@@ -136,5 +136,5 @@ question graduated to
   campaign failed to refute.
 - [x] The part (vii) bridge minimality-transfer step is re-derived from
   scratch, and its historical provenance defect stands disclosed: any
-  future formalization owes that step its own scrutiny, not inherited
-  trust.
+  future formalization owes that step its own scrutiny, not an inherited
+  warrant.

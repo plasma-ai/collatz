@@ -16,8 +16,8 @@ updated: 2026-07-27T00:00:00Z
 
 [[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/_index|..]]
 
-[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/main.py|main.py]]: deterministic
-exact-integer checks for the lead.
+[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/main.py|main.py]]:
+deterministic exact-integer checks for the lead.
 
 ***
 

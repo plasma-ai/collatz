@@ -33,8 +33,6 @@ each must satisfy are recorded here.
 
 ***
 
-***
-
 Two dormant programs: tightening the certified upper rate (which
 must re-consume prefix constraints -- the endpoint mechanism
 saturates at the entropy of log_3 2) and proving that the growth

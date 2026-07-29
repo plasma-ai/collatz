@@ -40,12 +40,15 @@ structural: yes means congruence counting alone certifies trees of
 full polynomial growth (and the co-completeness barrier of L16
 self-strengthens toward x^{1-o(1)}); no means a uniform sub-1 barrier
 holds across all levels, a wall for the entire method family. The
-freshest data points are a two-sided k = 4 bracket
-(gamma*_4 in [0.6420, 0.8406), the floor already above the k = 2 cap)
-and the monotone model-projection structure on the barrier side; both
-live with the realization-barrier siblings. Named concrete moves:
-push the k = 4 floor past the k = 3 cap 0.7875 (the next cross-level
-comparison), and extend the exhaustive-cap computations to k = 4.
+freshest data points are a two-sided k = 4 bracket (gamma*_4 in
+[0.6420, 0.8406), the floor already above the k = 2 cap -- the
+bracket claim L164, this theme) and the monotone model-projection
+structure on the barrier side (L113, with the realization-barrier
+siblings). Named concrete moves: push the k = 4 floor past the k = 3
+cap 0.7875 (the next cross-level comparison), and tighten the k = 4
+ceiling through L164's tighten_the_ceiling door (triples,
+annealing-style walks, lifted level-3 runners-up -- exhaustive sweeps
+are out of reach at k = 4, per L432).
 
 **Why this door stays on this claim.** gamma*_k is this claim's
 object; every rung raised here mechanically strengthens the barrier

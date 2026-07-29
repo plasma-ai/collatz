@@ -14,8 +14,9 @@ updated: 2026-07-26T12:23:40Z
 
 Use the map and down-window convention in
 [[g2_divergence/div/L341_spray_window_census/_index|L341]].  The proof uses
-only the raw endpoint conditions and \(v_i\ge1\), except that the last sentence
-of part 4 invokes L341(iv) after cheapness has been proved.
+only the raw endpoint conditions and \(v_i\ge1\), except in section 5, which
+invokes L341(iv)'s \(E\)-confinement after cheapness has been proved and
+quotes L341(vi)'s entrance slope for the corridor comparison.
 
 ## 1. Exact affine transfer
 
@@ -280,7 +281,10 @@ antecedent of clause (a).
 
 ## 8. Scope audit
 
-The proof never counts windows, invokes no analytic clause of L341, and uses no
-orbit-wide distinctness assumption.  It applies separately to every returned
-odd-point Syracuse window.  It also does not reverse (8): a gap above the floor
-need not be expensive.
+The proof never counts windows and uses no orbit-wide distinctness assumption.
+Its only L341 imports are the two disclosed in section 5: clause (iv)'s
+\(E\)-confinement, consumed after cheapness has been proved, and clause (vi)'s
+quoted entrance slope — an analytic clause, recorded at source standing — in
+the corridor comparison.  It applies separately to every returned odd-point
+Syracuse window.  It also does not reverse (8): a gap above the floor need not
+be expensive.

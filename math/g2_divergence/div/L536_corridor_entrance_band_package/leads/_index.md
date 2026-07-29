@@ -1,0 +1,41 @@
+---
+name: g2_divergence/div/L536_corridor_entrance_band_package/leads
+desc: |-
+  The claim's lead folder: durable graded observations on the
+  corridor entrance-band package -- the bracket-engine weld matching
+  its n=1200 recomputation and factor-enumeration obligations to the
+  L494/L495 certified exact-rational bracket engine and L348's
+  integer Sturmian complexity kernel. Tier-0 by construction; one
+  directory per idea.
+tags: []
+sources: []
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T10:32:46Z
+---
+
+# g2_divergence/div/L536_corridor_entrance_band_package/leads
+
+[[g2_divergence/div/L536_corridor_entrance_band_package/_index|..]]
+
+[[g2_divergence/div/L536_corridor_entrance_band_package/leads/bracket_engine_weld/_index|bracket_engine_weld/]]:
+Open lead: L536's two named promotion obligations -- recompute the n=1200
+exact-rational Collatz-Wielandt brackets from an independently specified
+cocycle, and prove the asserted "complexity = n+1" factor enumeration -- match
+tier-1 machinery standing in-tree: the L494/L495 certified exact-rational
+bracket engine and L348(c)'s integer Sturmian proof p_W(m) <= m+1. One weld to
+check: n+1 must count the Sturmian driving skeleton, not confined words. Tier-0
+lead material, not probed.
+
+***
+
+One lead stands on this claim, open: the bracket-engine weld, which
+matches L536's two named promotion obligations -- the independent
+n=1200 exact-rational bracket recomputation and the unproved
+"complexity = n+1" factor enumeration -- to tier-1 machinery already
+standing in-tree: the L494/L495 certified exact-rational bracket
+engine and L348(c)'s integer-only Sturmian complexity proof, with one
+weld to check (the enumerated factor set must be the Sturmian driving
+skeleton, not the positive-entropy confined-word language). What
+would sharpen it is its own recorded upgrade: specify the corridor
+cocycle matrices in-tree, rerun the brackets on the engine's guard
+suite, and attach a left-special-uniqueness completeness proof.

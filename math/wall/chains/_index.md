@@ -80,7 +80,8 @@ the unique survivor is the fixed tail (1, 8, 26) at cost frontier R* = 527
 exactly 2t (pole reflection +-3^{-1} mod 2^{2t}). Addendum: the margin-Collatz
 lemma. Proved; map: Syracuse q = 3.
 
-[[wall/chains/L234_wall_datum_point/_index|L234_wall_datum_point/]]: L234 (the wall datum is a point): for the family M_{q,c},
+[[wall/chains/L234_wall_datum_point/_index|L234_wall_datum_point/]]:
+L234 (the wall datum is a point): for the family M_{q,c},
 p_{q,c} := -c/q is a point of Z_2 presented by four faces
 (displacement, ray accumulation, closed-chain cocycle
 evaluation, sigma-ray attractor), with the coordinate identity

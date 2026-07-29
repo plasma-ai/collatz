@@ -34,13 +34,3 @@ question, narrowed by this claim and its neighbors to exactly the
 aperiodic-itinerary case. The other two open questions mined from the
 same program (Level-M divergence and Level-M positive-density bad
 sets) live on L35, the claim that owns the class-A/Level-M boundary.
-
-[[g2_divergence/b2/L49_two_track_witness/doors/q2_aperiodic_o1_divergence/_index|q2_aperiodic_o1_divergence/]]:
-Open door (Q2, divergent component): does the uniform-O(1) discrepancy subclass
-of class A admit an APERIODIC-itinerary divergent member? L49 settles the
-positive-density component of the O(1) boundary (fat bad sets exist at C2 = 2);
-L34's ghost is divergent but costs Theta(log N) word-count discrepancy, and
-periodic-itinerary divergence is excluded under o(log N)-tight counting. The
-aperiodic divergent case is exactly what remains.
-
-***

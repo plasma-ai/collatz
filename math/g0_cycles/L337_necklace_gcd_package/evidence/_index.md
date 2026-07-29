@@ -20,13 +20,13 @@ updated: 2026-07-24T11:50:04Z
 [[g0_cycles/L337_necklace_gcd_package/_index|..]]
 
 [[g0_cycles/L337_necklace_gcd_package/evidence/main.py|main.py]]: entry point;
-exit 0 = green. Runtime ~5 s with --quick, ~30 s full.
+exit 0 = green. Runtime ~30 s in either mode.
 
 ***
 
-Run `python3 main.py --quick` for the fast pass (19 checks, ~5 s) or
+Run `python3 main.py --quick` for the trimmed pass (19 checks) or
 `python3 main.py` for the full run (more mod-p ladder primes, more
-random pairs, and the j <= 8 exhaustive rotation sweep; ~30 s). Exact
-integer arithmetic throughout — the only real-number object is the
-exact rational enclosure of log2 3 that certifies the ladder's
-partial quotients.
+random pairs, and the j <= 8 exhaustive rotation sweep); ~30 s in
+either mode. Exact integer arithmetic throughout — the only
+real-number object is the exact rational enclosure of log2 3 that
+certifies the ladder's partial quotients.

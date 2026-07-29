@@ -20,12 +20,12 @@ updated: 2026-07-27T14:22:18Z
 
 [[wall/foundations/L66_no_affine_linearization/leads/_index|..]]
 
-[[wall/foundations/L66_no_affine_linearization/leads/renormalization_direction_cocycle/evidence/_index|evidence/]]: Exact first probe of the renormalization-direction reading: the
-standard words and companion transfers at L261's ten certified
-rungs, all nine Wronskians, the distinction between the singular
-axis chart and genuine projective separation, the unconditional
-last-term bound with its Christoffel-free rate, sign covariance,
-endpoint alternation, and the nested slope brackets at log_2 3.
+[[wall/foundations/L66_no_affine_linearization/leads/renormalization_direction_cocycle/evidence/_index|evidence/]]:
+Exact first probe of the renormalization-direction reading: the standard words
+and companion transfers at L261's ten certified rungs, all nine Wronskians, the
+distinction between the singular axis chart and genuine projective separation,
+the unconditional last-term bound with its Christoffel-free rate, sign
+covariance, endpoint alternation, and the nested slope brackets at log_2 3.
 
 ***
 

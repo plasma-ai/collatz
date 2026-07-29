@@ -15,9 +15,11 @@ updated: 2026-07-27T17:44:59Z
 
 [[g2_divergence/L562_saturated_stretch_survival/evidence/_index|..]]
 
-[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/independent_nuclei.py|independent_nuclei.py]]: ...
+[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/independent_nuclei.py|independent_nuclei.py]]:
+...
 
-[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/main.py|main.py]]: ...
+[[g2_divergence/L562_saturated_stretch_survival/evidence/verify/main.py|main.py]]:
+...
 
 ***
 

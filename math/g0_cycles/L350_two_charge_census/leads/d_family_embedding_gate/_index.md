@@ -1,0 +1,90 @@
+---
+name: g0_cycles/L350_two_charge_census/leads/d_family_embedding_gate
+desc: |
+  Open literature lead: the d-family algebra here is the in-tree
+  half of the published 3x+d embedding (Belaga-Mignotte, Exp.
+  Math. 7:2 (1998)): every admissible cyclic word is an integer
+  3x+d cycle at d its own determinant and multiples -- so any
+  (M92)/(M92+) residue candidate not consuming d = 1 integrality
+  (D | rho at d = 1) is false in the member realizing the corner
+  word class. A runnable general-d falsifier gate stronger than
+  the c = +-1 twin gate. Tier-0 context.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# g0_cycles/L350_two_charge_census/leads/d_family_embedding_gate
+
+[[g0_cycles/L350_two_charge_census/leads/_index|..]]
+
+***
+
+**Status: open.** The corpus's d-family algebra is the in-tree
+half of a published embedding, and the embedding's other half is
+cited nowhere on the tree. In-tree:
+[[g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the
+rational side -- every parity vector is realized by a rational
+T_d-cycle at d = +-1, and that cycle is integral iff D | rho]],
+and this claim realizes corner-cell pair statistics as censuses
+of closed two-charge (3x+d)-type chains riding the divisors of
+q = 2^21 + 3^13, the cofactor of the doubled-cell determinant
+Delta2 = p q. Published (tier-0 context, cited as literature, not
+refiled; no shelf copy yet): E. G. Belaga and M. Mignotte,
+"Embedding the 3x+1 Conjecture in a 3x+d Context", Experimental
+Mathematics 7:2 (1998), 145-151, prove -- Prop. 3.11 with Remark
+3.13, via the Prop. 3.6 integrality criterion -- that every
+admissible cyclic word (rotations distinct, 2^{p_k} > 3^k) is
+realized as an integer 3x+d cycle with d the word's own
+determinant 2^{p_k} - 3^k and with its multiples; the primitive
+divisor-determined d = D/gcd(D, rho) follows from the same
+criterion -- cf.
+[[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|the
+in-tree fibration lemma on L372's bcz_gcd_upper_bound door: every
+word at cell (K, A) realizes exactly one primitive 3x+d cycle
+with d = D/gcd(D, rho)]].
+
+**The gate.** In the embedding no corner word class is ever empty
+as dynamics: every admissible word IS an integer cycle somewhere
+in the d-family, and d = 1 membership is exactly the integrality
+event D | rho. So any candidate (M92)/(M92+) corner-emptying
+residue statement that does not consume d = 1 integrality -- D |
+rho at d = 1 -- is false in the 3x+d member realizing the corner
+word class, falsely so by an exhibitable witness. This is a
+runnable general-d falsifier gate strictly stronger than the
+existing c = +-1 twin gate --
+[[g0_cycles/L229_w92_window/doors/m92_residue/_index|the twin
+duty on the (M92)/(M92+) door: any true statement implying (M92)
+must consume Delta > 0, else the 3n-1 twin refutes it by
+witness]] -- already run mechanically at the corner on
+[[g0_cycles/L228_w92_width_kill/_index|L228's twin-gate leg (the
+realized 3n-1 cycles admitted at factors 2.5x-4.2x)]] and
+[[g0_cycles/L232_corner_harmonic_mean_pin/_index|L232's twin gate
+on exact rationals (the 17-cycle's harmonic mean reproduced;
+nothing that exists excluded)]]. The twin gate tests one member,
+d = -1; the embedding gate tests a member per admissible word
+class, and this claim's per-d' censuses at the divisors of q --
+the honest 3x+149 cycle among them -- are already-enumerated
+witnesses at the doubled corner cell.
+
+**Where it chains.** [[g0_cycles/_index|The chapter's ranked
+residue M92+ -- the one-bit-slack integrality statement at the
+corner cell, what a genuinely new idea must prove, consuming
+Delta > 0]]: the d-family gate prices in advance which
+residue-statement shapes can possibly empty the corner trap,
+before any candidate is spent on the one cell that matters.
+
+**Upgrade.** Two steps. Hold the embedding statement against the
+printed paper -- a library shelf acquisition; the citation above
+is carried in prose only until the PDF sits under the shelf --
+then wire a d-family control leg into every M92+ residue
+candidate before it is spent: this claim's corner censuses supply
+the witness data, and a candidate that empties a nonempty
+d-family member is refuted by witness before it says anything
+about d = 1. **Kill:** if the printed criterion does not deliver
+the realization at the corner word class as stated -- e.g. the
+admissibility hypotheses exclude the corner cell's words -- this
+entry records that verdict and the gate reverts to the c = +-1
+twin gate alone.

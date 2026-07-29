@@ -24,15 +24,14 @@ wallb_verify2's directed-rounding exact logarithm primitive.
 wallb_verify2's family, forcing, and depth-budget attack.
 
 [[wall/wallb/d2_d3/L301_horizon_non_closure/evidence/verify/leg_a_families_and_budget.py|leg_a_families_and_budget.py]]:
-verifier-authored leg written blind from the frozen statement and
-proof, integers only: verifies the depth-budget bijection by an
-ALGEBRAIC route (per-word affine endpoint increment with 3^o odd,
-where the author enumerates residues into a set and counts), checks
-the LTE closed forms to j = 2000, the five families at the horizon on
-a deep grid past 2^190, the LTE ladders, the non-constancy exhibit
-behind the wording finding, and the cone rows, and reproduces the
-census histograms at n in {16, 18, 20} by forward simulation (named
-honestly as a reproduction, not a disjoint leg). Exit 0 = green.
+verifier-authored leg written blind from the frozen statement and proof,
+integers only: verifies the depth-budget bijection by an ALGEBRAIC route
+(per-word affine endpoint increment with 3^o odd, where the author enumerates
+residues into a set and counts), checks the LTE closed forms to j = 2000, the
+five families at the horizon on a deep grid past 2^190, the LTE ladders, the
+non-constancy exhibit behind the wording finding, and the cone rows, and
+reproduces the census histograms at n in {16, 18, 20} by forward simulation
+(named honestly as a reproduction, not a disjoint leg). Exit 0 = green.
 
 ***
 

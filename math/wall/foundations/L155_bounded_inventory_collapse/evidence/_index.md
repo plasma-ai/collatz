@@ -29,7 +29,7 @@ bounded-inventory germ grid against the 27-orbit and 15099's first 60 values.
 
 `main.py` (exact integer/Fraction arithmetic on the shared tools
 harness, deterministic, exit 0 = green; `--quick` ~0.2 s, full
-~1.7 s) checks, in order: the necessity witness family exactly at
+~1.5 s) checks, in order: the necessity witness family exactly at
 j = 1..40 (quick: 1..20) -- each word (100)^j (10)^j is golden-mean
 and expanding, its fixed point x_j is recomputed in closed form with
 v_2(x_j - 1) = 2j + 1, the bounded orbit 1 -> 4 -> 2 realizes

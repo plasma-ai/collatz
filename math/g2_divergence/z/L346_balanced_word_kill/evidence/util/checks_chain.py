@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 2 -- machine leg for Theorem J6 (two-step chain) and BK-2.
+"""Machine leg for Theorem J6 (two-step chain) and BK-2.
 
 Sections:
   CH0: threshold algebra -- f(s) = s(1 + (1+s)(1-gamma)) < 1 on the whole
@@ -17,7 +17,7 @@ Sections:
        delay the first mismatch at a deep scale (incl. the E0/E1-balancing
        t0* ~ q_{m+1}/(1+s)); verify the certified floor stays >= rate*q_m.
 
-Conventions match round 1 (../round1/proof_balanced_kill.md):
+Conventions match the lemma package (../../lemma_package.md):
 T(x) = (3x+1)/2 if x odd else x/2; word w_t = parity of T^t(x);
 mechanical word w_t = 1 iff {t*alpha + rho} in [1-alpha, 1);
 L3 = log2(3), gamma = 1/L3, s = alpha*L3 - 1, beta = (1+s)(1-gamma).

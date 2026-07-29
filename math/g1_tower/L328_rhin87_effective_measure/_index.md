@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-07-25T22:20:38Z
+updated: 2026-07-28T12:53:18Z
 ---
 
 # g1_tower/L328_rhin87_effective_measure
@@ -65,6 +65,14 @@ certification (series brackets, integer-monomial Gauss-map CF, shared log2
 enclosure), the measure on all certified convergents/semiconvergents and a dense
 rational battery, both planted negative controls, the CF-denominator control
 form, and the consumption threshold by two unrelated routes.
+
+[[g1_tower/L328_rhin87_effective_measure/leads/_index|leads/]]:
+Leads of L328: the holonomy ICM installment -- the published
+proceedings form of the held Calegari-Dimitrov-Tang survey yields
+polynomial-shape effective measures with printed exponents but
+still names no (mu, kappa, q0) for the (ln 2, ln 3) plane; the
+source ledger's holonomy exclusion stands at this installment, and
+its re-check remains open against the held full development.
 
 [[g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|sources_and_sharpening]]:
 The L328 source ledger: the held primary and its corroborating chain for Rhin's
@@ -93,7 +101,26 @@ measures (do not transfer to the ratio ln 3/ln 2), asymptotic records
 (no printed validity threshold) -- Rhin's 1987 Proposition is the
 only input with every constant in print; see
 [sources_and_sharpening.md](sources_and_sharpening.md) for the full
-candidate ledger and the sharpening bench.
+candidate ledger and the sharpening bench. The wall names this
+object too:
+[[wall/strips/L321_twin_strip_finiteness/doors/pinch_pipeline/_index|the
+strip face's walled pinch_pipeline door (on L321) states as its
+sole reopening condition exactly this measure, aimed at rigidifying
+the width-L3 mechanical/Sturmian stratum]] -- with the scope caveat
+that a measure serves the availability arithmetic there (taming
+partial quotients), never a recurring CF-growth lower bound; that
+correction and the routing of the residue ride on the door and on
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/doors/r_a_canonical_availability/_index|L441's
+availability door]]. Beyond the tower, the
+measure is the named missing ingredient of the models_computation
+survival line's periodic-vs-aperiodic comparison:
+[[models_computation/L47_survival_sturmian_cocycle/doors/exact_rate/_index|L47's
+exact_rate door]] and
+[[models_computation/L492_survival_spectral_gap/doors/reopened_spectral_program/_index|L492's
+reopened spectral program]] record it as the effective Diophantine
+control on the driving Sturmian slope (the reciprocal of log2 3, an
+elementary transfer) -- prospective consumption gated behind those
+doors' own riders, not a dependency in either direction.
 
 **Provenance grade (load-bearing, primary-confirmed).** The primary
 Rhin 1987 text is held on
@@ -115,6 +142,19 @@ read, the residual transcription risk is closed; every named source
 is held at the shelf. Full chain:
 [_proof.md](_proof.md) and
 [sources_and_sharpening.md](sources_and_sharpening.md).
+
+**A third consumption interface (prospective).** Beside the two
+consumers above, the divergence area's zeta lane publishes a demand
+shaped for this claim:
+[[g2_divergence/zeta/L270_ef_reduction_window_landing/doors/f_bound_deep_regime/_index|L270's
+f_bound_deep_regime door]] asks for a convergent-gap bound on the
+near-critical cells of log2 3 -- how often and how tightly 3^k can
+approach 2^A -- produced in a Diophantine lane and consumed through
+L270's citable interface as truncation control for the realization
+zeta. This measure is the "how tightly" floor at every cell and the
+CF-denominator control the "how often"; the door stands open, no
+consumption is recorded, and nothing on this page rides on the
+edge.
 
 **How to verify.** Re-derive the statement against [_proof.md](_proof.md):
 the exact normalization identity, the four window power comparisons
@@ -141,14 +181,16 @@ single-shot integer bit-length pin and a rational bracket).
 **Standing.** Proved, in the precise sense the page states: the
 derivation from Rhin's Proposition to EIM(14.3, 360, 1) is exact and
 machine-certified end to end, and the source theorem itself is
-consumed as published under the three-source provenance grade above
--- the one honest caveat this claim carries. The claim consumes no
-Collatz mathematics and no other claim in this corpus; the
-consumption line's depth-reduction formula (including its 53/100
-constant) is consumed as conditional arithmetic whose provenance
-rides with the G1 u=1 reduction, not with this measure -- what is
-certified here is the arithmetic OF the consumption: the threshold
-value, its interval, and the safe rounding direction
+consumed as published under the load-bearing, primary-confirmed
+provenance grade above -- trusted as published on a single
+Pade-approximant chain, one method, one primary, one derivation
+(the single-source rider the two_log_second_measure lead prices).
+The claim consumes no Collatz mathematics and no other claim in this
+corpus; the consumption line's depth-reduction formula (including
+its 53/100 constant) is consumed as conditional arithmetic whose
+provenance rides with the G1 u=1 reduction, not with this measure
+-- what is certified here is the arithmetic OF the consumption:
+the threshold value, its interval, and the safe rounding direction
 53/100 > log2(1/ln 2). The claim has survived an independent
 fresh-context adversarial verification charged to refute it, which
 attacked the provenance chain (own transcription of the pinned page
@@ -161,8 +203,8 @@ scratch before reading the original -- refutation failed on every
 surface, zero defects. Its strongest checks are folded into
 `evidence/main.py`. That pass is the tier-1 warrant of record for
 this claim -- an independent, fresh-context adversarial verification
-charged to refute it, exactly the scrutiny the tier law names, run
-inside this campaign with its checks folded into the evidence above.
+charged to refute it, exactly the scrutiny the tier law names, with
+its checks folded into the evidence above.
 Nothing above tier 1 rests on it: promotion beyond runs only through
 the kernel. The known sharpening (an asymptotic exponent
 7.6155 with no printed validity threshold, expected kill gain to
@@ -181,8 +223,9 @@ stack every return-side kill is priced against]].
   triple-route L3 certification, both planted negative controls, and
   the consumption threshold (294.03, 294.05) by two unrelated routes.
 - [x] Provenance grade stated and load-bearing: the Proposition is
-  consumed as published under the three-source chain with two
-  digit-level cross-checks; residual risk assessed LOW.
+  consumed as published under the primary-plus-corroboration chain
+  with two digit-level cross-checks; residual transcription risk
+  closed by the direct primary read.
 - [x] The primary Rhin 1987 text is held on the linear-forms shelf
   and read directly: Proposition p. 160 confirms (7) at H >= 2 with
   no threshold, H0 attaching only to companion (8) -- the provenance

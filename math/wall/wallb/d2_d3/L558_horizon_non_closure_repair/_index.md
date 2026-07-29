@@ -115,14 +115,16 @@ updated: 2026-07-27T19:29:21Z
 
 [[wall/wallb/d2_d3/_index|..]]
 
-[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_proof|_proof]]: Direct derivation of every horizon-family response, the two
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_proof|_proof]]:
+Direct derivation of every horizon-family response, the two
 2-adic exponent formulas and the exact JUMP_X1 parameter fibers;
 qualified slope extraction forces alpha = 0 and leaves a
 nonempty conditional cone. L198 and L199 are then consumed only
 for the scoped failure of the registered fixed-template
 class-family closure; their live tiers are 0 and 1 respectively.
 
-[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/_index|evidence/]]: Deterministic exact-arithmetic evidence for L558: the L3
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/_index|evidence/]]:
+Deterministic exact-arithmetic evidence for L558: the L3
 enclosure, LTE formulas, general all-parity JUMP_X1 response on
 every t in a contiguous range, bounded constancy-class checks,
 all remaining family formulas and boundary cases, strict grid

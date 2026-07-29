@@ -26,7 +26,8 @@ feasibility at 149/256 is re-proved with inf weights and the frontier
 infeasible with sup weights -- a direction the one-sided author
 harness cannot certify. Also re-verifies the Step F / Step B integer
 certifications from the pinned c_3 and runs adverse-side mutation
-controls; ~8 s full, ~4 s `--quick`.
+controls; ~10 s in either mode (`--quick` only lowers the ray
+representatives per class; the enclosure proofs dominate).
 
 ***
 
@@ -57,6 +58,6 @@ tightness bracketing (c_3 + 2^-64 breaks Step F), plus mutation
 teeth (the c_25 bump flips exactly its class check; cmin coupling
 stays bounded).
 
-**Running it.** `python3 main.py` (~10 s; `--quick` also ~10 s on
-this machine -- it lowers only the ray representative count and the
-enclosure proofs dominate; exit 0 = green).
+**Running it.** `python3 main.py` (~10 s; `--quick` also ~10 s --
+it lowers only the ray representative count and the enclosure
+proofs dominate; exit 0 = green).

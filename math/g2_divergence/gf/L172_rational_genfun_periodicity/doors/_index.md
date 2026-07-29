@@ -1,11 +1,13 @@
 ---
 name: g2_divergence/gf/L172_rational_genfun_periodicity/doors
 desc: |
-  Doors of L172. Two doors: the open prior-art positioning task for
-  the proof's back half (verify the reported Lagarias 1990
-  Cor. 2.1b citation; keep the sec.-7 novelty sweep fresh), and the
-  dormant holonomic upgrade target (Rubel's problem; wakes only if
-  the literature moves).
+  Doors of L172. Five doors: the open prior-art positioning task for
+  the proof's back half (verify the reported Lagarias 1990 Cor. 2.1b
+  citation; keep the sec.-7 novelty sweep fresh); three dormant
+  channels -- the parity-series probe, the V-bridge variation family,
+  and the holonomic upgrade target (Rubel's problem; wakes only if
+  the literature moves); and the walled sign-detection door (closed,
+  grades carried).
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
@@ -17,17 +19,18 @@ updated: 2026-07-24T14:50:52Z
 [[g2_divergence/gf/L172_rational_genfun_periodicity/_index|..]]
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/doors/mt2_holonomic_upgrade/_index|mt2_holonomic_upgrade/]]:
-Dormant upgrade door: strengthen L172's biconditional from rational to holonomic
--- "F_n holonomic implies n eventually periodic" -- via a holonomic
+Dormant upgrade door: strengthen L172's biconditional from rational to
+holonomic -- "F_n holonomic implies n eventually periodic" -- via a holonomic
 Skolem-Mahler-Lech theorem. That theorem is Rubel's problem, open in the
-literature; the partial result is Bell-Burris-Yeats (arXiv:1105.6078). Fence: no
-outcome touches the D2 exclusion hole. Parked until the literature moves.
+literature; the partial result is Bell-Burris-Yeats (arXiv:1105.6078). Fence:
+no outcome touches the D2 exclusion hole. Parked until the literature moves.
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/doors/parity_series_probe/_index|parity_series_probe/]]:
 Dormant door: Probe D -- the parity-series divergence probe pi_n(z) = sum (a_k
-mod 2) z^k, with the unconditional iff chain "no divergent orbits <=> every pi_n
-rational <=> no pi_n natural boundary" (Szego plus this claim's growth-free
-steps); case-split-free by construction and never opened by any increment.
+mod 2) z^k, with the unconditional iff chain "no divergent orbits <=> every
+pi_n rational <=> no pi_n natural boundary" (Szego plus this claim's
+growth-free steps); case-split-free by construction and never opened by any
+increment.
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/doors/prior_art_positioning/_index|prior_art_positioning/]]:
 Open scholarship door: pin down the citable prior art for the back half of
@@ -53,11 +56,15 @@ why naive boundary-rigidity transfers fail on V.
 
 ***
 
-The claim is proved; neither door is rescue. The open door is
+The claim is proved; no door is rescue. The open door is
 scholarship: fixing where the novelty line falls between the front
 half (rationality forces a periodic parity word) and the back half's
-reported prior art. The dormant door is an upgrade target gated on an
-open problem of the external literature (a holonomic
-Skolem-Mahler-Lech theorem, Rubel's problem): it would widen the
+reported prior art. Three dormant channels are parked: the
+parity-series probe (the lane's cheapest untouched formal surface),
+the V-bridge variation family, and the holonomic upgrade target gated
+on an open problem of the external literature (a holonomic
+Skolem-Mahler-Lech theorem, Rubel's problem) -- it would widen the
 kernel's exclusion from rational to holonomic, and it explicitly
-cannot touch the D2 hole. No door outcome can demote the claim.
+cannot touch the D2 hole. The sign-detection probe-design space is
+closed and recorded on the walled door. No door outcome can demote
+the claim.

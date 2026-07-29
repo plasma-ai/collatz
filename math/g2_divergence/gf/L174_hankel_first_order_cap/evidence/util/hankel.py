@@ -8,7 +8,6 @@ finite  <=>  D_m^(N) = 0 for all large m, N.
 All determinant/rank arithmetic is exact (int / fractions.Fraction);
 floats appear only in display strings and labeled proxies.
 
-Node: main.collatz.gf1 (approach family F8 genfun_divergence).
 Rerun: python3 hankel.py  (self-test), or import as a module.
 """
 
@@ -91,8 +90,8 @@ def hankel_rank_window(seq, m, N=0):
     """Exact rank of H_m^(N) -- the Kronecker rank restricted to the
     window [N, N + 2m - 2]; stabilizes at the true Hankel rank for
     eventually periodic sequences once the window covers preperiod +
-    period (T0.8 lemma: rank = s + deg Q_red; cited, re-verified
-    empirically in the self-test, not re-derived)."""
+    period (rank = s + deg Q_red; cited, re-verified empirically in
+    the self-test, not re-derived)."""
     return rank_exact(hankel_matrix(seq, m, N))
 
 
@@ -146,7 +145,7 @@ if __name__ == "__main__":
     assert det_exact([[0, 1], [1, 0]]) == -1        # pivoting path
     assert v2(40) == 3 and v2(-40) == 3 and v2(7) == 0 and v2(0) is None
 
-    # sparsify_op preserves |det| (unimodularity, E2 of the it2 plan)
+    # sparsify_op preserves |det| (unimodularity)
     mat = hankel_matrix(orbit(27, 30), 5, 2)
     assert abs(det_exact(sparsify_op(mat))) == abs(det_exact(mat))
 

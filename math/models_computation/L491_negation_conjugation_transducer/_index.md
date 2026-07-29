@@ -45,7 +45,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-23T18:03:09Z
+updated: 2026-07-28T07:49:27Z
 ---
 
 # models_computation/L491_negation_conjugation_transducer
@@ -60,12 +60,15 @@ and the counting argument for the fusion principle with its one-sided and
 two-sided cases.
 
 [[models_computation/L491_negation_conjugation_transducer/doors/_index|doors/]]:
-Doors of L491: the open program to make the sufficient-only fusion principle
-earn its keep on state notions with no fixed-point boundary analysis, and the
-standing attack catalogue for a mechanism page that has never been an
-independent verification target.
+Doors of L491: the open program to make the sufficient-only fusion
+principle earn its keep on state notions with no fixed-point
+boundary analysis, the standing attack catalogue (its opening
+moves executed by the tier-1 campaign), and the walled
+sign-instrument null map -- the graded map of instrument classes
+that cannot read the sign on the transducer/valuation terrain.
 
-[[models_computation/L491_negation_conjugation_transducer/evidence/_index|evidence/]]: Machine evidence for L491: conjugation and word equality on
+[[models_computation/L491_negation_conjugation_transducer/evidence/_index|evidence/]]:
+Machine evidence for L491: conjugation and word equality on
 |x| <= 3000 for all four rigs, the one-step affine identity
 (l <= 10), transducer-vs-arithmetic negation on every input
 (l <= 14), the relation involution as exact set equality (l <= 14,
@@ -100,7 +103,13 @@ analysis exists, such as weighted or automatic-class state spaces.
 Content split: this page owns the conjugation, the class descent, the
 relation involution, the transducer, and the fusion principle; L70
 owns every extension-state consequence (transport, count identity,
-deviation law) and all deviation-cell data.
+deviation law) and all deviation-cell data. The wall's repaired
+terminal row computes the same object under another name:
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571's clause
+(iv) transports its AP-layer exclusion prices to the (3, -1) twin
+by this same negation conjugation -- residues negated, moduli and
+counts unchanged -- proved there from its own definitions, nothing
+imported from this page]].
 
 **Conventions.** Residue classes mod 2^l are read LSB-first as
 length-l words over {0,1}; the transducer processes the class track
@@ -184,7 +193,7 @@ opening moves. No Lean declaration exists for this claim in this tree.
    analysis -- weighted or automatic-class state spaces -- where
    Psi_l is right-unique one-sided only, so the >= clause decides
    something L70 cannot (fusion_beyond_boundary_rigs).
-2. Run the uncatalogued attack entries: the s = 0 corner of the
+2. Run the remaining attack catalogue entries: the s = 0 corner of the
    two's-complement argument, the class-descent induction, the
    tensor convention, and the one-sided right-uniqueness bookkeeping
    (probe_the_transducer_argument).

@@ -177,7 +177,7 @@ built to satisfy]].
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L156 as the witness fencing its engine subset: W-SAT satisfies the
 engines' hypothesis set while violating their conclusion shape at a
-periodic root]].
+non-periodic root]].
 
 **Standing.** Proved at the FENCED statement by the self-contained
 argument in [_proof.md](_proof.md).
@@ -187,7 +187,7 @@ refutation is part of the record, and the unfenced form is not
 claimed anywhere on this page. The claim holds at tier 1: an
 independent fresh-context refutation campaign -- the fenced form
 scrutinized hardest -- matched the filed statement to the
-registry-pinned form with the F-bv2-4 caveat carried verbatim and
+registry-pinned form with the recorded caveat carried verbatim and
 the unfenced history declared in all four places; re-derived the
 proof by hand (Ratio-Floor both cases and gauges, the two-line
 injectivity-under-fence argument, the Size-Floor induction, the

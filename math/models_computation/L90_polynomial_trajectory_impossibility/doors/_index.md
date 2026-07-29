@@ -31,21 +31,22 @@ non-polynomial growth; no candidate is formulated to decision-ready shape.
 Walled door: the adversarial program against L90 — an existence attack (any
 per-residue-polynomial measure witness refutes outright), independent
 step-by-step re-derivation with symbolic chain verification, exact-rational
-trajectory-window UNSAT systems with independently re-verified Farkas duals, the
-D' mirror-chain falsifier, and an independent segment-fact census. Walled by the
-re-derived proof and the evidence legs; the sharpest probes are recorded here so
-a future attacker starts warm.
+trajectory-window UNSAT systems with independently re-verified Farkas duals,
+the D' mirror-chain falsifier, and an independent segment-fact census. Walled
+by the re-derived proof and the evidence legs; the sharpest probes are recorded
+here so a future attacker starts warm.
 
 [[models_computation/L90_polynomial_trajectory_impossibility/doors/window_system_stress/_index|window_system_stress/]]:
 Dormant door: close the gap between "proved" and "machine-stressed" for the
-claim's own harness — exact trajectory-window UNSAT systems (necessary-condition
-instances for small moduli at d = 2 and beyond, with Farkas duals verified by an
-independent checker), the cone/LP corroboration the claim page does not ship.
-The design exists and has been executed adversarially; a claim-local
-re-authoring on the shared harness is the open task.
+claim's own harness — exact trajectory-window UNSAT systems
+(necessary-condition instances for small moduli at d = 2 and beyond, with
+Farkas duals verified by an independent checker), the cone/LP corroboration the
+claim page does not ship. The design exists and has been executed
+adversarially; a claim-local re-authoring on the shared harness is the open
+task.
 
 ***
 
 The doors of L90: a walled adversarial program against the
-impossibility and a dormant residual-gap frontier, each on its
-own page.
+impossibility, a dormant residual-gap frontier, and a dormant
+window-system stress program, each on its own page.

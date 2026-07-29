@@ -28,11 +28,11 @@ inside the window.
 [[wall/sign_datum/L159_sign_datum_fragment_entailment/doors/prop3_below_induction/_index|prop3_below_induction/]]:
 Open door: below the induction line the port does not substitute. Conjectured
 (with a proof sketch): over A0 -- the exponent quantifier available but no
-exponent-inventory induction -- no finite depth d makes A0 + Blind_F + Port_d(F)
-entail the universal S_att(M_{3,+1}). The sketch is a nonstandard-exponent
-compactness argument; the named gap is verifying that the committed sign-blind
-class data smuggles no exponent induction. The A0 row of the claim's verdict
-table is conditional on this door.
+exponent-inventory induction -- no finite depth d makes A0 + Blind_F +
+Port_d(F) entail the universal S_att(M_{3,+1}). The sketch is a
+nonstandard-exponent compactness argument; the named gap is verifying that the
+committed sign-blind class data smuggles no exponent induction. The A0 row of
+the claim's verdict table is conditional on this door.
 
 ***
 

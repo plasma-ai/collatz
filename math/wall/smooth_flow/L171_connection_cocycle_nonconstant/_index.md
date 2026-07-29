@@ -139,6 +139,10 @@ The four symbolic inputs are cos(-pi) = -1, sin(-pi) = 0, cos(0) = 1, sin(0) =
 mode re-runs the whole certificate at raised precision (320 bits, stop radius
 2^-96).
 
+**Area frame.** [[wall/_index|The wall chapter frames the oscillation
+floor as the smooth-flow family's stage-1 brick: the one semi-global
+smooth invariant beyond the multiplier family, certified nonzero\]\].
+
 **Standing.** Proved (see [_proof.md](_proof.md)). Machine evidence green in
 quick (~20 s) and full (~80 s) modes. The proof is the certificate: the
 mathematics reduces the statement to finitely many strict interval comparisons,
@@ -163,7 +167,4 @@ machine.
    family's conversion (L177) and kill (L178), so its author-grade standing
    propagates to the family verdict.
 2. The dormant enclosure door, only if a consumer arrives that needs the upper
-   side for the undeformed map. **Area frame.** [[wall/_index|The wall chapter
-   frames the oscillation floor as the smooth-flow family's stage-1 brick: the
-   one semi-global smooth invariant beyond the multiplier family, certified
-   nonzero\]\].
+   side for the undeformed map.

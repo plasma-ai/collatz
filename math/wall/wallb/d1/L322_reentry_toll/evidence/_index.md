@@ -48,9 +48,8 @@ running the complete 30-member anchor grid (t up to 241), the 27-
 and 18-member jump grids, and the 10^5 shift-exclusion scan (quick
 fences these to 9/8/8 members and 2 * 10^4). Every D3_7 value is
 horizon-capped at 700, stated loud in the transcript -- the cap is
-a fence, not a finiteness claim. The transcript in `output/` is a
-courtesy snapshot of one full run -- every check is cheap to re-run
-and the bytes carry no evidentiary weight. The census enumerator and
+a fence, not a finiteness claim. Every check is cheap to re-run and
+transcript bytes carry no evidentiary weight. The census enumerator and
 the jump-family constructor are this file's own re-derivations (no
 cross-claim imports); the 13/14/15 census counts are checked against
 L298's committed census as data, and the toll rungs r_1..r_4 are

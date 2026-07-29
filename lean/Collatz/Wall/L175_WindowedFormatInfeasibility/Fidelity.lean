@@ -263,15 +263,15 @@ example : T3RFeasible (-37) (50331 / 50000 : ℚ) 1 ∧
     ¬ T3RFeasible (-37) (100663 / 100000 : ℚ) 1 :=
   ⟨w3_feasible_pos, successor_pos _ le_rfl⟩
 
-/-- Probe 2 (the previously-open region above the point pin is now
-dead): a rate strictly inside the formerly open window, `q = 1.00664`,
+/-- Probe 2 (the region above the point pin -- open under the point kill
+alone -- is dead): a rate strictly inside that window, `q = 1.00664`,
 is killed. -/
 example : ¬ T3RFeasible (-37) (100664 / 100000 : ℚ) 1 :=
   successor_pos _ (by norm_num)
 
 /-- Probe 3 (the vivid upward-transfer instance, closed): at `q = 2` the `G = -37`
-booking's `q^37` self-loop blew up the point certificate; the
-potential-conjugated tail now kills `q = 2` outright, both gauges. -/
+booking's `q^37` self-loop blows up the point certificate; the
+potential-conjugated tail kills `q = 2` outright, both gauges. -/
 example : ¬ T3RFeasible (-37) 2 1 ∧ ¬ T3RFeasible (-37) 2 (-1) :=
   ⟨tail_pos 2 (by norm_num), tail_neg 2 (by norm_num)⟩
 

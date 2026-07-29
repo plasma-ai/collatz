@@ -111,7 +111,7 @@ sign at all, and the decomposition of the 0.17 lands entirely inside
 the windowed format (it separates genuine certificates from the class
 engine within one format at one sign -- a budget-tightness magnitude,
 not a sign effect; the exact pricing is
-[[wall/format/L160_windowed_format_recomputation/_index|L160]]'s W4
+[[wall/format/L160_windowed_format_recomputation/_index|L160]]'s delta
 reconciliation). The exact equality behind the identical pins is the
 theorem of [[wall/wallk/L182_engine_gauge_transport/_index|L182]]; this
 page supplies the per-sign computation that the equality survives
@@ -180,7 +180,7 @@ produce candidate vectors, never in a check.
   certificates, grid pins, power comparisons -- exact arithmetic in
   every check.
 - [x] The fixed-level sign attribution is killed: the 0.17 surplus
-  decomposes entirely inside the windowed format (L160's W4
+  decomposes entirely inside the windowed format (L160's delta
   reconciliation), with no fixed-level one-step engine seeing the
   sign.
 - [ ]

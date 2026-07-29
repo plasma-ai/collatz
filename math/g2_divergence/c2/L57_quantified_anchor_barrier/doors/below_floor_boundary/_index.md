@@ -57,6 +57,6 @@ exists, closes the level-1 case; until then k = 1 is open exactly
 like every other level.
 
 A resolution of any front feeds the missing-ingredient program
-(L151/L162, siblings-to-come): B1-v2 says an exact cover must
+(L151/L162, sibling claims): B1-v2 says an exact cover must
 consume an anchor of the class of 1 below 3^k - 1, and this door
 is where the mathematical status of such anchors gets decided.

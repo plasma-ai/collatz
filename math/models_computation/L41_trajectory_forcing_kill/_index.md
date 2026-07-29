@@ -50,7 +50,7 @@ depends_on:
   - L17
   - L51
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-23T17:10:53Z
+updated: 2026-07-28T12:57:30Z
 ---
 
 # models_computation/L41_trajectory_forcing_kill
@@ -76,6 +76,14 @@ strict-decrease failures on sampled (C1)-(C3) members, the (C4) dichotomy on
 single-rate arctic samples, Lemma-N per-residue form detection with the pinned
 dim-3 witness, and the rate-propagation arithmetic. Exact integers,
 deterministic; ~0.1 s --quick, ~0.4 s full.
+
+[[models_computation/L41_trajectory_forcing_kill/leads/_index|leads/]]:
+Leads of L41: the YAH encoding boundary -- the published
+Yolcu-Aaronson-Heule automated-termination program that
+SAT-searches interpretation classes among those the kill ladder
+empties, but over mixed binary-ternary string encodings the
+kills do not yet cover; either a kill-transport fence or a live
+certificate door and a new L42-style rig.
 
 ***
 

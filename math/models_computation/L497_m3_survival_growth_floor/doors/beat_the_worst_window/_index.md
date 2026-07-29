@@ -43,7 +43,41 @@ constraint: frequencies must enter through exact certified bounds
 on cell lengths (integer power comparisons again, via three-distance
 structure), not through ergodic limits invoked without rate -- a
 frequency claim without a certified error term reintroduces exactly
-the uniformity gap the worst-window floor was built to avoid.
+the uniformity gap the worst-window floor was built to avoid. One
+certified frequency input already exists in-tree, on the other lane
+that runs this word:
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441,
+whose Lemma S pins this driving word to a rotation of a rung's
+Christoffel profile on zero windows as long as the next convergent
+-- certified block-frequency data on exactly this word -- riding its
+ten-convergent certified CF ladder for log2 3 = 1/theta'
+(determinant and straddle certificates)]]. Prospective hook only:
+nothing in this claim consumes L441, and the word identity (s_j here
+is the z lane's canonical W(j-1), both floor-difference words of
+slope log_3 2) is read off the two statements as they stand; the
+cell-length ladder itself is the held input below.
+
+**Inputs held for route 2.** The certified cell-length input is
+already in the corpus: by three-distance structure the cell lengths
+of the breakpoint partition are integer combinations of the
+convergent errors of the slope theta' = log_3 2, and
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's evidence
+carries the certified 202-term ladder of theta = log2 3 (exact
+enclosures of the convergent errors beta_j), which mirrors
+elementarily to the ladder of theta']] (a convergent p/q of theta
+is the convergent q/p of theta' = 1/theta, with error beta_j /
+theta). The all-depth form of the same need -- effective Diophantine
+control on the slope, named at
+[[models_computation/L47_survival_sturmian_cocycle/doors/exact_rate/_index|L47's
+exact_rate door]] and on
+[[models_computation/L492_survival_spectral_gap/doors/reopened_spectral_program/_index|L492's
+reopened spectral program]] -- is supplied at m = 3 by
+[[g1_tower/L328_rhin87_effective_measure/_index|L328's
+EIM(14.3, 360, 1) for log2 3, whose CF-denominator control transfers
+to the reciprocal slope elementarily]]; but a finite-window
+certificate here never needs L328 (that program's binding rider:
+convergents are explicitly computable to any depth), so this route
+cites the ladder, not the measure.
 
 **Route 3: carry the boundary excess distribution.** Chaining drops
 to colsum_0 at every window boundary (shift monotonicity's worst

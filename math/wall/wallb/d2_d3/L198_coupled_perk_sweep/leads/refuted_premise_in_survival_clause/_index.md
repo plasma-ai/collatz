@@ -23,9 +23,12 @@ updated: 2026-07-27T16:35:11Z
 statement, in its `c = 1` clause, reads: "SURVIVAL holds along the coupled
 sequence inside the forced `alpha = 0` cone **(L301)**: the survival side is an
 EXISTENCE (satisfiability) claim, not a validity theorem". The pointed-at row
-L301 is `refuted`. A sibling row that consumed L301 —
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]] — carries
-`standing: stale` for that reason; L198 carries no such mark.
+L301 is `refuted`. The sibling kill row
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]], whose
+consumption rides `depends_on` edges to the live L558/L559
+re-derivations rather than to L301, carries no `standing:` mark;
+L198, whose only tie to L301 is statement prose, carries none
+either.
 
 **Why this is narrow, and what it is not.** The `alpha = 0` cone is not lost
 with L301. Its two forcing rows are re-derived from scratch in
@@ -42,8 +45,9 @@ unchanged; what is stale is the citation, not the mathematics.
 for a prover:
 
 1. Does a statement-level *pointer* to a refuted row — as against a
-   `depends_on` edge consuming it — trigger the `stale` mark? L247's mark came
-   through `depends_on`; L198's reference is inside its statement prose only.
+   `depends_on` edge consuming it — trigger the `stale` mark? L247's
+   consumption is a `depends_on` edge; L198's reference is inside its
+   statement prose only.
    Standing custody's current reading is graph-edge: the mark propagates
    along `depends_on` edges, not statement-prose pointers, so L198 carries
    no mark; a fragment-level refinement of that reading is a chartroom

@@ -55,6 +55,6 @@
     "JUMP_X_domain": "odd t>=3",
     "class_union": "Z \\ {0,1}; all admissible t>=2 are covered",
     "global_partition_proved_in": "_proof.md",
-    "part_iii": "proof citation to tier-0 L198/L199; no machine re-proof and no certificate-validity claim"
+    "part_iii": "proof citation to L198/L199 (tiers read off their live ledger rows); no machine re-proof and no certificate-validity claim"
   }
 }

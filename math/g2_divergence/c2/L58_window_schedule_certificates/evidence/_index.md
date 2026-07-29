@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:37Z
-updated: 2026-07-24T04:28:55Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/c2/L58_window_schedule_certificates/evidence

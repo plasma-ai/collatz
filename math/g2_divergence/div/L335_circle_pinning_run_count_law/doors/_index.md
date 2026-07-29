@@ -1,11 +1,12 @@
 ---
 name: g2_divergence/div/L335_circle_pinning_run_count_law/doors
 desc: |
-  Doors of L335: two dormant halves of one integer-realizability
-  attack -- the EIM-direct hover cap (archimedean-2-adic shape
-  mismatch, waiting on a coupling lemma) and the miss-rate probe
-  (demoted to sharpening-only after the source registry's
-  dwell-cap theorem closed the hover target).
+  Doors of L335: the open saturation/occupancy route into criterion
+  (f) from the depth dial, and two dormant halves of one
+  integer-realizability attack -- the EIM-direct hover cap
+  (archimedean-2-adic shape mismatch, waiting on a coupling lemma)
+  and the miss-rate probe (demoted to sharpening-only after the
+  source registry's dwell-cap theorem closed the hover target).
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
@@ -25,21 +26,23 @@ archimedean-2-adic coupling lemma at depth E ~ (3/2)L.
 
 [[g2_divergence/div/L335_circle_pinning_run_count_law/doors/realizability_miss_rate/_index|realizability_miss_rate/]]:
 Dormant (demoted to sharpening-only): the integer-realizability miss-rate probe
--- for a word class w at level m ~ L*(j), does the unique residue representative
-mod 2^{E_w} land in arc(w)? Each miss kills a hover candidate; any polylog miss
-rate closes hover via (f). The hover target was since closed by the dwell-cap
-theorem L343, so this door survives only as a sharpening/independent-route
-probe.
+-- for a word class w at level m ~ L*(j), does the unique residue
+representative mod 2^{E_w} land in arc(w)? Each miss kills a hover candidate;
+any polylog miss rate closes hover via (f). The hover target was since closed
+by the dwell-cap theorem L343, so this door survives only as a
+sharpening/independent-route probe.
 
 [[g2_divergence/div/L335_circle_pinning_run_count_law/doors/saturation_occupancy_route/_index|saturation_occupancy_route/]]:
 Open door: close L335's hover/occupancy channel from the depth dial -- the
 per-step carry ledger, the two-gauge saturation split, golden-mean positional
-rigidity, and unconditional (B+1)-bonacci occupancy caps whose conditional forms
-land exactly in criterion (f)'s shape (per-run dwell cap 2^{beta j}, beta = log2
-phi < 1). Two named gaps (Cesaro-to-density; the seam-collapse pinch) and two
-proved no-gos fence the route.
+rigidity, and unconditional (B+1)-bonacci occupancy caps whose conditional
+forms land exactly in criterion (f)'s shape (per-run dwell cap 2^{beta j}, beta
+= log2 phi < 1). Two named gaps (Cesaro-to-density; the seam-collapse pinch)
+and two proved no-gos fence the route.
 
 ***
 
-Both doors are dormant halves of one integer-realizability attack;
-neither is live while the recorded dwell-cap theorem stands.
+The saturation/occupancy route is open -- an independent second route into
+criterion (f) from the depth dial. The EIM and miss-rate doors are dormant
+halves of one integer-realizability attack; neither is live while the
+recorded dwell-cap theorem stands.

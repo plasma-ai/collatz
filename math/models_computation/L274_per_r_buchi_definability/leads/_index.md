@@ -18,12 +18,11 @@ updated: 2026-07-27T00:00:00Z
 
 [[models_computation/L274_per_r_buchi_definability/leads/buchi_undefinability_complement/_index|buchi_undefinability_complement/]]:
 Open lead: a 2026 preprint (arXiv:2601.12772) proves the arbitrary-step
-transition relation of generalized Collatz maps is not definable in
-Buchi arithmetic -- the exact negative complement of L274's per-r
-positive definability, externally corroborating and partially scooping
-the per-r/uniform boundary. Prior-art honesty and boundary protection;
-the exact statement is unaudited and the citation stands at pointer
-grade.
+transition relation of generalized Collatz maps is not definable in Buchi
+arithmetic -- the exact negative complement of L274's per-r positive
+definability, externally corroborating and partially scooping the per-r/uniform
+boundary. Prior-art honesty and boundary protection; the exact statement is
+unaudited and the citation stands at pointer grade.
 
 ***
 

@@ -67,7 +67,7 @@ tier: 1
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-07-23T21:28:02Z
+updated: 2026-07-28T10:37:54Z
 ---
 
 # models_computation/L347_automatic_certificate_kills
@@ -98,6 +98,15 @@ relaxed-closure variant, the exact 40-survivor residue control at m = 33), the
 collapse lemma forward/backward with mutation controls, pumping mechanics on
 random machines, the two-state control, and pinned-asset consistency for the
 SAT-derived N = 4 window. Quick ~5 s, full ~30 s.
+
+[[models_computation/L347_automatic_certificate_kills/leads/_index|leads/]]:
+Leads of L347: the divisor-lattice transport -- Lemma C's
+divisibility events at zero margins are L6's integrality
+criterion at concatenated parity words, the same object under
+two names, so the g0_cycles divisor estate (L73's rank-2
+lattice, L74's forced prime classes, L79's ray structure)
+transports to the depth-unbounded fooling census as an
+arithmetic skeleton.
 
 ***
 

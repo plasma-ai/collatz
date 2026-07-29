@@ -251,11 +251,11 @@ claim.
   contract (template point, exact Farkas certificate) to kernel
   descent-schema instantiation at near-zero marginal tier-2 cost
   -- making tier honesty STRUCTURAL for the whole synthesis
-  program (the LP searches, the kernel trusts, synthesis can
+  program (the LP searches, the kernel warrants, synthesis can
   never promote itself). Wall: exempt as infrastructure; the
   +1-reading obligation rides the compiled template. First test:
   $100 -- compile a toy instance into a descent-schema instance
-  in a sandbox plus axiom audit. Cost: $100.
+  in scratch plus axiom audit. Cost: $100.
 - **UNSAT-core mining: solvers restate committed kills as their
   strongest true generalization.** Triage rank 10 of the sweep.
   Mech: encode each committed kill as bit-vector SMT with NAMED

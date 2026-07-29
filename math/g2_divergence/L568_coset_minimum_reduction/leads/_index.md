@@ -4,101 +4,212 @@ desc: |
   The claim's lead folder: durable graded observations on the
   windowed coset-minimum object -- zone localization of the missing
   repulsion, the ladder step identity, published-engine transfers
-  (Stewart two-base, subgroup-interval counts, number-wall
-  certificates), and the recorded dead ground. Tier-0 by
-  construction; one directory per idea.
+  (Stewart two-base, subgroup-interval counts, number walls, BLMV
+  effective x2x3, Lagarias ternary), in-corpus imports (the
+  twin-split fence, the pruned-tower floor generator), g0
+  shared-wall imports, the single-seam composition, and the
+  recorded dead ground. Tier-0 by construction; one directory per
+  idea.
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-26T23:27:57Z
+updated: 2026-07-29T04:20:21Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
 
 [[g2_divergence/L568_coset_minimum_reduction/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/affine_iwasawa_walk_home/_index|affine_iwasawa_walk_home/]]: Open lead: the orbit's per-step affine maps compose to
-a walk on the ax+b group read as the hyperbolic plane -- the
-strip coordinate is the walk's height, the lambda ledger IS the
-horocycle coordinate, and the periodic-core realizer of the walls
-is the walk's boundary fixed point; the two-register master frame
-in which machine and geometry are one object. Tier-0 lead
-material, not probed.
+[[g2_divergence/L568_coset_minimum_reduction/leads/affine_iwasawa_walk_home/_index|affine_iwasawa_walk_home/]]:
+Open lead: the orbit's per-step affine maps compose to a walk on the ax+b group
+read as the hyperbolic plane -- the strip coordinate is the walk's height, the
+lambda ledger IS the horocycle coordinate, and the periodic-core realizer of
+the walls is the walk's boundary fixed point; the two-register master frame in
+which machine and geometry are one object. Tier-0 lead material, not probed.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]: Open lead: the borrow machine B_D -- odd b emits 1 and
+[[g2_divergence/L568_coset_minimum_reduction/leads/antipode_dlog_forcing/_index|antipode_dlog_forcing/]]:
+Open lead: g0's L349 antipode law is the corpus's only proved pointwise
+dlog-position law at conductors of shape 2^A - 3^K -- at the r = 2 rung family
+(divisors of 2^E - 9), order parity either expels -3 from <2> outright or
+FORCES dlog_2(-3) to the box antipode E(n+1)/2 mod n, landing decided by order
+arithmetic alone. Exactly the genre of the dlog-avoidance lead's missing
+pointwise clause and L561's asked-for positional statement. Tier-0 lead
+material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]:
+Open lead: the borrow machine B_D -- odd b emits 1 and
 maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
 digit recurrence, IS the q = 1, s = +D member of the sign
 separator's own map family, and the windowed coset-minimum bound
 is equivalent to a quiet-window visitation statement for it; mod
 D the carry vanishes, so the object is a section statement, not a
-quotient statement. Tier-0 lead material, not probed.
+quotient statement. Tier-0 lead material; identifications
+(i)-(iii) machine-checked at the (19,12) conductor.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: published subgroup-interval counts bound the
+[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]:
+Open lead: published subgroup-interval counts bound the
 NUMBER of small coset elements, so the windowed bound restates
 equivalently as discrete-log avoidance -- the dlogs of the few
 small elements avoid the wall-relevant windows. Relocates the
-mystery from minimum size to dlog position. Tier-0 lead material.
+mystery from minimum size to dlog position. Tier-0 lead
+material, not probed; adoption reads the probed copy on L419's
+ladder.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity
-e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' explains the ladder's observed
-recurrences as step data and gives family closure across step
-changes, including the first irregular step -- deprecating the
-13-recurrence in favor of the law. Tier-0 lead material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration/_index|effective_density_calibration/]]:
+Open lead: BLMV's effective x2x3 results are the only unconditional effective
+technology on the windowed object's 3-power analogue, L561's inverse-cube
+orbit: the headline triple-log density excludes N=3^n verbatim, but the
+prime-power machinery is tower-native -- Lemma 3.3 puts a full congruence
+subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
+fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
+floor can live. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
+Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'
+explains the ladder's observed recurrences as step data and gives family
+closure across step changes, including the first irregular step -- deprecating
+the 13-recurrence in favor of the law. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]:
+Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is the published
+home of the question shared by L548's F1 minimand, L379's break targets, and
+this claim's windowed minima with their 3^tau analogue -- powers of 2 entering
+shallow 3-adic neighborhoods of small integers -- framed 3-adically like the
+coset families, where the Stewart entry is framed by digit sums. No shelf card,
+absent from the lead sheet; L9's Erdos-ternary lead records a different
+connection. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]:
-Dead lead: repulsion from modulus-averaged or modulus-constructed
-mechanisms -- Linnik dispersion and large-sieve averages,
-Graham-Ringrose Omega-constructions, effective x2x3 density --
-cannot reach the pointwise per-rung object; obstructions and
-reopen conditions recorded so the ground is not re-walked.
+Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms --
+Linnik dispersion and large-sieve averages, Graham-Ringrose
+Omega-constructions, effective x2x3 density -- cannot reach the pointwise
+per-rung object; obstructions and reopen conditions recorded so the ground is
+not re-walked.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/number_wall_certificates/_index|number_wall_certificates/]]: Open lead: the refuted t-adic Littlewood conjecture over
+[[g2_divergence/L568_coset_minimum_reduction/leads/number_wall_certificates/_index|number_wall_certificates/]]:
+Open lead: the refuted t-adic Littlewood conjecture over
 F_3 is the one published theorem of exactly this
 weighted-windowed-repulsion shape, proved by number walls --
 finite local Hankel certificates propagated by a self-similar
 substitution rule; the transfer is a certificate FORMAT, hunting a
-substitution law along the mediant recursion. Low odds, high
-ceiling, cheap first test. Tier-0 lead material.
+substitution law along the mediant recursion. Venue verified (Duke
+Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
+material.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
+[[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]:
+Open lead: the claim's ladder, reconstructed from the ladder_step_closure
+e'-sequence and its evidence's D_prev data, shares with L337's convergent
+ladder the rungs (3,2), (8,5), (19,12), (65,41), (84,53); there N5 makes the
+hover coset the <2>-coset of the rung word's cycle numerator rho, whose
+rotation orbit is a <2,3>-orbit -- a windowed floor at a shared rung also
+floors cycle-equation residues, paying G2' and G0 at once. Tier-0 lead
+material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
+Open lead: five recorded candidates together arm most of the windowed-minimum
+door's named terrain -- the transport-recursion opener (L337 N1/N5), per-rung
+twin-split verdicts (the four-name fence + Hasse, CRT at composite conductors),
+the d4_d5 order/index ledger, a certified 3-power floor family
+(L564/L548/L561), and the weld's priced descent half -- isolating the
+composition's residual to one seam: conductor transport across L557(c)'s fence.
+Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/stabilization_index_import/_index|stabilization_index_import/]]:
+Open lead: the per-rung order/index data the dlog-avoidance reformulation is
+starved of is the same <2>-membership/index arithmetic the wall's d4_d5 stratum
+already decides -- L206's Lemma B power-residue criterion, L251's Theorem S
+quotient stabilization (membership decided once at level w), L210's Wieferich
+order stall. L251's own named need, the composite-q CRT criterion, IS the
+S-unit-conductor demand: one build pays both areas. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]:
+Open lead: Stewart's effective two-base digit-sum
 theorem is the only published unconditional repulsion in exactly
 this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor); a
-coset-conditioned transfer delivers doubly-logarithmic floors --
-real repulsion, below the polylog target. Reformulation lead:
-weaker-but-informative. Tier-0 lead material.
+and base 3 at once, by Baker at the conductor). Bridge priced:
+the executed crossover shows valid swept floors never exceed one
+nonzero digit against 18-bit window demands -- nothing priced at
+computed scales; the asymptotic value sits behind ST-ALIGN,
+ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
-period-deep, far from the anchored windows -- the center gate
-splits into an anchor-local zone controlled unconditionally by
-size forcing and transport, and a generic-offset zone where the
-missing repulsion actually lives. Tier-0 lead material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/sub_period_convergence/_index|sub_period_convergence/]]:
+Open lead: g0 and g2 independently localize their residuals to one object,
+neither citing the other -- minima/zero-fibers of incomplete <2>-orbit segments
+below period scale. L85's corner-vs-box wall and L84's P_L(c) ask are the F_p
+read; windowed minima and L561's kernel leg the g2 read. L85's ray primes are
+the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
+itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
+both. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/tower_pruning_transfer/_index|tower_pruning_transfer/]]:
+Open lead: L564's completeness mechanism -- least representatives monotone down
+the 3-power tower, so a threshold-pruned census is exhaustive -- holds verbatim
+for the cube-coset family M_n(k) = rep_{3^n}(2^{-1}8^{-k}) that L548's F1 weld
+makes the kernel-pointwise end-class object, turning an L564-style pruned tower
+census into a certified windowed-floor generator at power-of-three conductors.
+S-unit transport stays the recorded gap. Tier-0 lead material, not probed.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/twin_split_fence_classification/_index|twin_split_fence_classification/]]:
+Open lead: one sign-split predicate stands under four names -- this claim's
+twin-split criterion at S-unit conductors (-1 in <2> mod D), L273's transport
+fence, L207's ord-parity law at non-Wieferich prime powers, L147's 2-power
+fiber inside the symmetric side -- with most pairings unwired. Deciding it at
+composite D is the CRT move L251's habitat door names; the per-rung verdict
+prices the windowed table's twin rows before repulsion is funded. Tier-0 lead
+material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization/]]:
+Open lead: the board's pinned danger witnesses all sit period-deep, far from
+the anchored windows -- the center gate splits into an anchor-local zone
+controlled unconditionally by size forcing and transport, and a generic-offset
+zone where the missing repulsion actually lives. Tier-0 lead material.
 
 ***
 
-Eight leads stand on this claim, seven open and one dead. Two
-localize the missing object: the zone-localization entry splits
-the center gate into an anchor-local zone covered unconditionally
-by floors and transport and a generic-offset zone where the
-repulsion actually lives, and the step-closure entry replaces the
-observed 13-recurrence with the exact conductor step identity and
-its family closure. Two recast it: the borrow-machine entry makes
-the windowed bound a quiet-window visitation statement and
-derives the quotient/section law that pre-prices quotient-blind
-instruments dead, while the affine-walk entry offers the
-two-register master frame in which strips, ledgers, and realizers
-are one walk's height, horocycle, and boundary datum. Three
-transfer published engines at honestly stated strength: Stewart's
-two-base digit-sum theorem (real unconditional repulsion,
-doubly-logarithmic, below the polylog target), subgroup-interval
-counts (the bound restated as dlog avoidance of a short list),
-and number-wall certificates (a certificate format hunting a
-substitution law along the mediant recursion -- low odds, high
-ceiling, cheap first test). The dead entry records why
-modulus-averaged and modulus-constructed mechanisms cannot reach
-the pointwise per-rung object, with exact reopen conditions so
-the ground is not re-walked. Each open entry carries the recorded
-upgrade or probe that would sharpen it -- the frame's two checks,
-the closure check at the irregular steps, the anchor-lattice
-distances, the Baker-loss crossover, the number wall at the first
-certified rungs.
+Seventeen leads stand on this claim, sixteen open and one dead.
+Two localize the missing object: the zone-localization entry
+splits the center gate into an anchor-local zone covered
+unconditionally by floors and transport and a generic-offset zone
+where the repulsion actually lives, and the step-closure entry
+replaces the observed 13-recurrence with the exact conductor step
+identity and its family closure. Two recast it: the
+borrow-machine entry makes the windowed bound a quiet-window
+visitation statement and derives the quotient/section law that
+pre-prices quotient-blind instruments dead, while the affine-walk
+entry offers the two-register master frame in which strips,
+ledgers, and realizers are one walk's height, horocycle, and
+boundary datum. Five transfer published engines at honestly
+stated strength: Stewart's two-base digit-sum theorem (real
+unconditional repulsion, doubly-logarithmic, below the polylog
+target), subgroup-interval counts (the bound restated as dlog
+avoidance of a short list), number-wall certificates (a
+certificate format hunting a substitution law along the mediant
+recursion -- low odds, high ceiling, cheap first test), BLMV's
+effective x2x3 machinery (tower-native calibration of where a
+floor can live), and Lagarias's ternary expansions of powers of 2
+(the published 3-adic home of the shared powers-of-2 question).
+Four import in-corpus machinery: the stabilization-index entry
+points the dlog lead's order/index demand at the wall's d4_d5
+membership and stabilization theorems, whose own named
+composite-q CRT need is the S-unit-conductor demand -- one build
+pays both areas; the tower-pruning entry turns L564's pruned
+tower census into a certified windowed-floor generator at 3-power
+conductors; the twin-split entry names the one sign-split
+predicate standing under four names, decided at composite D by
+L251's CRT move; and the rho-coset entry uses L337 N5 to make a
+windowed floor at a shared rung pay G2' and G0 at once. Two
+name a cross-area shared wall: the antipode entry brings L349's
+pointwise dlog-position law as the genre of the dlog lead's
+missing clause, and the sub-period entry localizes both areas'
+residuals to sub-period <2>-orbit segments, named in
+mutually-usable L84/L85 coordinates. One composes: the
+single-seam entry has five recorded candidates isolating the
+residual to the L557(c) conductor-transport seam. The dead entry
+records why modulus-averaged and modulus-constructed mechanisms
+cannot reach the pointwise per-rung object, with exact reopen
+conditions so the ground is not re-walked. Each open entry
+carries the recorded upgrade or probe that would sharpen it --
+the frame's two checks, the closure check at the irregular steps,
+the anchor-lattice distances, the Baker-loss crossover, the
+number wall at the first certified rungs, the composite-CRT
+instantiation at the certified rungs.

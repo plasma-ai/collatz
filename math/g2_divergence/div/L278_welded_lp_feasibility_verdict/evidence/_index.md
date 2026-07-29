@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:23:58Z
-updated: 2026-07-24T06:23:58Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/div/L278_welded_lp_feasibility_verdict/evidence

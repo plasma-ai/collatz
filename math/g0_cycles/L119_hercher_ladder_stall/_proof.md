@@ -220,13 +220,14 @@ Lemma 22's output is <= 1/eps + 1), whereas the endgame branch
 m2 = m opens only at K >= S(m) log_2((162/97) X_0),
 S(m) = (delta^m - 1)/(delta - 1) ~ 1.71 delta^m. Punch-through
 therefore forces the required floor X_0_req(m) to grow at ceiling
-scale delta^m (0.585 bits per unit m asymptotically; the measured
-0.25 bits/m over m = 92..100 is the pre-asymptotic regime). On the
+scale delta^m (~0.66 bits per unit m asymptotically, log_2 delta =
+0.6644; the measured 0.25 bits/m over m = 92..100 is the
+pre-asymptotic regime). On the
 premise side, the endgame branch is enterable below the ceiling only
 while log_2((162/97) X_0(m)) <= 1.4784 (delta - 1) m (1 + o(1)) ~
 0.865 m: floor bits can be SPENT at most linearly in m. Combined,
 extending the exclusion to all m by floor growth demands verified
-floors of bit-length ~0.585 m -- verified ranges of size delta^m,
+floors of bit-length ~0.66 m -- verified ranges of size delta^m,
 which is the ceiling itself. The floor route is brute force
 restated. Hercher's Remark 25 anticipates only "slightly better
 results in Corollary 24" from floor growth; the quantized rung

@@ -81,7 +81,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-07-24T01:08:36Z
+updated: 2026-07-29T05:32:32Z
 ---
 
 # g2_divergence/z/L441_cf_lock_partial_closing_theorem
@@ -112,6 +112,17 @@ battery, the demand at all nine pairs, kill-rung rotation-constant data via an
 incremental recurrence, and Theorem L's 14 kill rows, exact boundary, and full
 23683-scale sweep under both the recorded and repaired constants. Exact
 integers; no floats.
+
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/leads/_index|leads/]]:
+The claim's lead folder: graded observations --
+deep-rung certification, (R-a) over L188's 202-term CF ladder;
+record-family timing, (R-b) to three-distance first-entrance
+geography; SEP intercept supply, tier-1 SEP/PW-2 counting as the
+(R-b) machinery; Slater return times, the F0 clause's
+return-time shape; Ostrowski floor transport, the
+exactly-additive floors as the absolute-F0 source; stratum
+closure chain, four cost-ordered links closing the stratum at
+the wall's pricing. One per idea.
 
 ***
 
@@ -185,6 +196,21 @@ binds every clause. The subcritical zero window (S2) is proved on
 [0, h'-2]; the realized first defect at h + h' - 1 is a machine
 fact recorded for sharpness, not a proved general position.
 
+**The same word in models_computation.** The canonical word is not
+this lane's private object: it drives the survival cluster's never-dip
+counts letter for letter.
+[[models_computation/L47_survival_sturmian_cocycle/_index|L47, the
+survival Sturmian cocycle, whose clause (i) driving word s_{j+1} =
+nu_3(j+1) - nu_3(j) -- the characteristic Sturmian word of slope
+log_3 2 -- equals W(j) at m = 3]] generates the never-dipped
+residue-class counts from exactly this parity schedule, and
+[[models_computation/L497_m3_survival_growth_floor/_index|L497
+maintains a parallel certified ladder on the word -- the breakpoint
+partition of the circle whose interval blocks cover its every window,
+certified at window length 512]] where this claim's ladder is the ten
+CF convergents of L3. Same-object navigation only: neither lane
+consumes the other, and no standing moves across the identification.
+
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L441 as the partial closing theorem of its z lane: the CF-lock killing
 the canonical word at every certified value scale, filed as the
@@ -198,7 +224,10 @@ claim [[g2_divergence/z/L363_rotation_constant_budget/_index|L363]]
 both in hand the canonical-core composed closure is conditional on
 registry-grade verification of exactly this claim's lemma package -- see
 [[g2_divergence/z/L363_rotation_constant_budget/doors/m1_general_pair_debt/_index|L363's
-m1_general_pair_debt door]] for the consumption shape. The
+m1_general_pair_debt door]] for the consumption shape. The verified grade that
+door names is recorded on this page -- the tier-1 warrant below, whose campaign
+re-derived Lemma S, Lemma D, and Theorem L in full -- so what the composed
+closure still lacks is its own statement of record. The
 [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/doors/r_a_canonical_availability/_index|r_a_canonical_availability]]
 door carries the availability residual (including the earlier
 irrationality-measure overclaim and its correction), and the

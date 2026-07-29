@@ -99,7 +99,7 @@ defines the certificate exactly, and runs the descent argument.
 5n+1) -- valuation sequences and landing residues both checked directly
 against actual orbits -- implements the full certificate checker in exact
 arithmetic
-(recomputing windows from (B1), never trusting the certificate's own
+(recomputing windows from (B1), never assuming the certificate's own
 claims), verifies threshold exactness in both directions, exercises the
 stall guard, and proves the harness falsifiable by mutation.
 

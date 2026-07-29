@@ -89,7 +89,7 @@ the two conventions across the corpus is the subject of L371, the
 T = F repair.)
 
 **How to verify.** Run `evidence/main.py` (~0.2 s; `--full` adds a
-complete smaller-slice kill run, ~1 min). It rebuilds every consumed
+complete smaller-slice kill run, ~10 s). It rebuilds every consumed
 constant from scratch by directed-rounding integer series — the
 floor, the working constant floor(T' 2^220) bit-for-bit (89 digits),
 and the 200 band edges with their no-tie audits — then recomputes

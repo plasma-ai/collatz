@@ -5,8 +5,11 @@ desc: |
   conductor-step, descent-carry, Bezout-walk, anchored-floor,
   anchor-zone, collapse-rung, 18-row prediction, and finite
   telescoped-loss checks on the prescribed ladder through
-  (149,94), on both signs. Route evidence only: no claim,
-  verification tier, adoption, ranking, or missing minimum bound.
+  (149,94), on both signs. Discrepancy of record: the ladder
+  omits spine rung (5,3) (steps (3,2)-(5,3), (5,3)-(8,5)
+  untested); canonical list unadjudicated (g2p front, at
+  adoption). Route evidence only: no claim, tier, adoption,
+  ranking, or missing minimum bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
@@ -20,9 +23,9 @@ updated: 2026-07-27T14:02:26Z
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/main.py|main.py]]:
 is a deterministic exact-integer/Fraction probe of the route mechanism. An
 executed run prints all ten check families, a ten-rung table with both index
-conventions, the 18-row prediction artifact, and one terminal
-`tools.Checker` verdict. It exits nonzero after collecting every failed
-predicate; in particular, check 8 runs even if an earlier predicate fails.
+conventions, the 18-row prediction artifact, and one terminal `tools.Checker`
+verdict. It exits nonzero after collecting every failed predicate; in
+particular, check 8 runs even if an earlier predicate fails.
 
 ***
 
@@ -47,13 +50,20 @@ Only from predecessor \((19,12)\) onward does every step equal an earlier
 route rung.
 
 **Coverage against the route's own count.** The route page records the step
-identity at eight consecutive certified rung pairs and asks for a machine leg
-over rungs 3–8; the ladder above has ten rungs and therefore nine pairs. The
-evidence checks all nine on both signs, a strict superset of both counts. The
-discrepancy is one of reconstruction, not of coverage: the ladder here is
-derived from the route's own arithmetic — the tight cell's denominator fixes
-the predecessor — rather than read off the route page, which names its rungs
-but defines no ladder or rung index.
+identity at eight consecutive certified rung pairs; the ladder above has ten
+rungs and therefore nine pairs, and the evidence checks all nine on both
+signs, one pair more than the route's count. The discrepancy is one of
+reconstruction: the ladder here is derived from the route's own arithmetic —
+the tight cell's denominator fixes the predecessor — rather than read off the
+route page, whose Rung-convention spine differs from this reconstruction and
+fixes no rung index; whether the two untested spine steps are a coverage gap
+turns on which list is canonical (see Discrepancy of record below).
+
+**Discrepancy of record.** The route's own Rung-convention section defines a
+transport spine that includes \((5,3)\); the reconstructed ladder above omits
+\((5,3)\) and adds \((1,1),(2,1)\), so spine steps \((3,2)\)–\((5,3)\) and
+\((5,3)\)–\((8,5)\) are untested here. Which list is canonical is
+unadjudicated — the g2p front rules it at adoption.
 
 **S2 — the carry sign-site.** For sign \(\sigma\), direct offset \(u\), and
 one consecutive pair, the program generates
@@ -230,4 +240,4 @@ inequality outside the enumerated grid, any asymptotic window bound, or
 L419's missing windowed coset-minimum bound. In particular, the loss sum does
 not prove that successively transported, shifted minima form one compatible
 all-rung chain. This page is route evidence only: it changes no claim tier,
-route status, adoption, ranking, or L247/L248/L302 standing.
+route status, adoption, or ranking.

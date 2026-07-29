@@ -17,15 +17,14 @@ updated: 2026-07-27T00:12:28Z
 
 [[spine_potential/L92_renormalized_value_identity/_index|..]]
 
-[[spine_potential/L92_renormalized_value_identity/leads/archimedean_primitive_uniqueness/_index|archimedean_primitive_uniqueness/]]: Open lead: a cheap kill-lemma candidate extending the wall's
-pricing to the archimedean forward channel. The real place's
-forward coboundary primitive is
-y_inf = x_0 + (1/3) sum_j 2^{e_j}/3^j -- L92's renormalized
-value read at infinity -- and the series converges precisely on
-the divergence window. The claimed lemma: y_inf is the unique
-bounded forward-determined affine-equivariant real coordinate on
-the window class, so every such instrument factors through
-(R_n, y_inf).
+[[spine_potential/L92_renormalized_value_identity/leads/archimedean_primitive_uniqueness/_index|archimedean_primitive_uniqueness/]]:
+Open lead: a cheap kill-lemma candidate extending the wall's pricing to the
+archimedean forward channel. The real place's forward coboundary primitive is
+y_inf = x_0 + (1/3) sum_j 2^{e_j}/3^j -- L92's renormalized value read at
+infinity -- and the series converges precisely on the divergence window. The
+claimed lemma: y_inf is the unique bounded forward-determined
+affine-equivariant real coordinate on the window class, so every such
+instrument factors through (R_n, y_inf).
 
 ***
 

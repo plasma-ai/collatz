@@ -220,8 +220,11 @@ proposition.  The general affine identity, label transport, backward word
 solve, regular-cell census, and twin relabeling survived as proper fragments.
 The full frozen row nevertheless cannot retain `proved` standing because
 whole-statement fidelity includes its consequence sentences and load-bearing
-imported steps.  No repaired theorem is filed under this id; any replacement
-must mint a new claim.
+imported steps.  No repaired theorem is filed under this id; the replacement
+chain minted its own claims: the self-contained restoration
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] (itself refuted
+as stated) and its one-clause narrowing
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].
 
 ## Roadmap
 
@@ -230,5 +233,13 @@ must mint a new claim.
   `stress.root.wallb_verify2`.
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.
-- [x] No repair is carried under this immutable claim id.  A full replacement
-  theorem, if established, must receive a new id and its own evidence.
+- [x] No repair is carried under this immutable claim id.  The replacement
+  theorems carry their own ids and evidence:
+  [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] (refuted as
+  stated in turn) and its one-clause narrowing
+  [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].
+
+**Next.** Nothing on this id -- the refutation is terminal. The successor
+chain runs through [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]
+to [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], which
+carries the row's surviving content.

@@ -126,7 +126,7 @@ charter conclusion for every n >= 1. QED.
 
 1. **Operational form.** `evidence/main.py` implements the checks
    (C1)-(C4) exactly (integers and Fractions; the code recomputes windows
-   from (B1) and never trusts the certificate's own claims) and reports
+   from (B1) and never assumes the certificate's own claims) and reports
    N** for (C5), stall guard included. The prose theorem is the authority;
    the code is its executable shadow.
 2. **This schema is provably empty for its own potential class.**

@@ -27,8 +27,6 @@ geometric null.
 
 ***
 
-***
-
 The single recorded approach is walled by the theorem's own
 perfection: complete pairwise knowledge fixes the L2 mass exactly
 and nothing finer. The fence — what non-pairwise input could still

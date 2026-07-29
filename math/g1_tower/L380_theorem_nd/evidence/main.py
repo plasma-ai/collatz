@@ -55,7 +55,7 @@ from tools.core.exactlog import log2_enclosure
 
 parser = evidence_parser(__doc__)
 parser.add_argument('--full', action='store_true',
-                    help='walk the recorded B(64,22) box (~10 min)')
+                    help='walk the recorded B(64,22) box (~45 s)')
 arguments = parser.parse_args()
 checker = Checker()
 

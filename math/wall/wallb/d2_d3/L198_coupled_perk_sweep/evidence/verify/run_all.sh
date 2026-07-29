@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # run_all.sh — every leg of the verify_l198 attack harness; exits 0
-# iff all legs pass. Rerun from a clean clone of this branch:
-#   bash .fractal/presail.collatz.wallb.verify_l198/attacks/run_all.sh
+# iff all legs pass. Rerun from a clean clone of this repo:
+#   bash math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
 # Requirements: python3 and git on PATH; network not required.
 # Exact-arithmetic discipline: every leg is integer-only (no floats on
 # any claim-bearing path); see each leg's docstring.

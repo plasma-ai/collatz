@@ -20,9 +20,9 @@ updated: 2026-07-24T07:19:39Z
 [[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/_index|..]]
 
 [[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/leg_a_reproduction_and_wider_census.py|leg_a_reproduction_and_wider_census.py]]:
-filed evidence re-run green plus wider censuses: AW-1 exhaustive below 2^17 both
-signs, AW-2 plus-side exceptions to 2e5 exactly {3, 7, 11}, twin census empty to
-2e5.
+filed evidence re-run green plus wider censuses: AW-1 exhaustive below 2^17
+both signs, AW-2 plus-side exceptions to 2e5 exactly {3, 7, 11}, twin census
+empty to 2e5.
 
 [[wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/leg_b_anchor_gap_engine.py|leg_b_anchor_gap_engine.py]]:
 original design: independent anchor engine (backward-recurrence D3

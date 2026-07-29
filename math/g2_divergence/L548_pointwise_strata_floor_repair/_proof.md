@@ -150,7 +150,7 @@ guard: the largest completed path lengths were \(141\) for \(3n+1\) and
 The program separately reconstructs every exponent word.  Only the first
 plus cycle and the first two minus cycles use the alphabet \(\{1,2\}\),
 giving the scoped finite sets in the statement.  This is a finite
-computer-assisted clause with Python exact integers as its trusted arithmetic
+computer-assisted clause with Python exact integers as its assumed arithmetic
 base; it is not used to prove the general classification in Section 3.
 
 ## 5. BTF

@@ -17,10 +17,10 @@ updated: 2026-07-23T21:15:54Z
 [[wall/foundations/L289_exact_mahler_data/_index|..]]
 
 [[wall/foundations/L289_exact_mahler_data/doors/transfer_operator_variant/_index|transfer_operator_variant/]]:
-Dormant door: the predecessor-sum (transfer) operator
-(Lf)(y) = f(2y) + 1_{2Z_2}(y) f((y-1)/3) admits the same exact Mahler treatment
-via the two-branch binomial transforms of (4d) -- backward orbit data in place
-of forward composition. Undeveloped: nothing downstream needs it, and the
+Dormant door: the predecessor-sum (transfer) operator (Lf)(y) = f(2y) +
+1_{2Z_2}(y) f((y-1)/3) admits the same exact Mahler treatment via the
+two-branch binomial transforms of (4d) -- backward orbit data in place of
+forward composition. Undeveloped: nothing downstream needs it, and the
 finite-window kill of L290 applies to its windows identically.
 
 ***

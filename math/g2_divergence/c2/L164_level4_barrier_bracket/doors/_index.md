@@ -17,10 +17,10 @@ updated: 2026-07-23T22:05:04Z
 
 [[g2_divergence/c2/L164_level4_barrier_bracket/doors/extend_the_floor/_index|extend_the_floor/]]:
 Door on L164: raise the level-4 floor 321/500 with deeper or richer window
-certificates. The staged search's own growth data (~+0.004 per odd-depth step in
-the fixed-game band, +0.0049 at the windowed top edge o = 16 -> 18) shows the
-engine stopped at its budget, not at a wall; the partial-retirement certificate
-family is unexplored at level 4. Open.
+certificates. The staged search's own growth data (~+0.004 per odd-depth step
+in the fixed-game band, +0.0049 at the windowed top edge o = 16 -> 18) shows
+the engine stopped at its budget, not at a wall; the partial-retirement
+certificate family is unexplored at level 4. Open.
 
 [[g2_divergence/c2/L164_level4_barrier_bracket/doors/tighten_the_ceiling/_index|tighten_the_ceiling/]]:
 Door on L164: lower the level-4 ceiling 1 + log2(44769/50000) by finding a

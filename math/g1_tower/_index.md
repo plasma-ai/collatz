@@ -288,7 +288,8 @@ with their gaps in standing prose: the sqrt-height cost law
 ([[g1_tower/L426_sqrt_recycling_cost/_index|L426]] — the AM-GM join of
 its two proved legs and the constant pin), the recycling funnel
 ([[g1_tower/L427_recycling_funnel/_index|L427]] — the composition of its
-proved legs into one funnel statement), and the shared break ledger
+legs, proved except that leg (a) rides L426, itself an open
+composition, into one funnel statement), and the shared break ledger
 ([[g1_tower/L428_shared_break_ledger/_index|L428]] — the divergent-side
 rate law, the area's named missing object). Past the filed claims, what
 remains is carried on the claims' own pages as doors: the

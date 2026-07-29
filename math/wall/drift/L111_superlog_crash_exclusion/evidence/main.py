@@ -35,7 +35,7 @@ rearranges carries its own machine evidence on the L63 page.
 Exact integer/Fraction arithmetic only; no floats. Deterministic.
 Exit 0 iff all checks pass.
 
-Runtime: ~0.1 s (--quick), ~1.5 s (default = full; the cost is the
+Runtime: ~0.1 s (--quick), ~0.1 s (default = full; the cost is the
 big-integer comparison along the 63728127 ride).
 """
 

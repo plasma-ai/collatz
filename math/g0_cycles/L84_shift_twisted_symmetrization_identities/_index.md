@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-23T17:05:00Z
+updated: 2026-07-28T10:42:28Z
 ---
 
 # g0_cycles/L84_shift_twisted_symmetrization_identities
@@ -62,6 +62,15 @@ degenerate weights, the spike corollary and k = 2 closed form, the
 avoider-criterion witnesses (p = 17 order branch, p = 13 range branch sharp at
 n = 11, p = 5 hit control), and the avoider rungs at tight windows against an
 independent DP. Exit 0 = green; ~0.1 s quick, ~0.2 s full.
+
+[[g0_cycles/L84_shift_twisted_symmetrization_identities/leads/_index|leads/]]:
+Leads of L84: one durable observation -- the Lagarias ensemble
+equidistribution bounds (Acta Arith. 56, 1990, Section 4):
+published upper bounds on residue multiplicities of the
+Bohm-Sontacchi numerator ensemble, the printed analytic
+antecedent of the residue-census lane's exact object family;
+ensemble-grade only -- the fixed-k slice and sub-period regimes
+L84/L85 need are not covered.
 
 ***
 

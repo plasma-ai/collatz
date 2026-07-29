@@ -18,9 +18,9 @@ updated: 2026-07-23T20:37:10Z
 [[g2_divergence/c2/L57_quantified_anchor_barrier/doors/below_floor_boundary/_index|below_floor_boundary/]]:
 Open door: the below-floor boundary. No pullback or union-of-pullbacks
 countermodel exists for anchors below 3^k - 1, so the derivability question
-there is genuinely open, on three fronts: synthetic below-floor models at
-k >= 2, the dilation band A in [2, 3^k - 1), and the k = 1 band A in [2, 8).
-Status: open.
+there is genuinely open, on three fronts: synthetic below-floor models at k >=
+2, the dilation band A in [2, 3^k - 1), and the k = 1 band A in [2, 8). Status:
+open.
 
 [[g2_divergence/c2/L57_quantified_anchor_barrier/doors/rescaling_rescue/_index|rescaling_rescue/]]:
 Walled door: rescale (dilate) a pullback model to cheat the anchor threshold

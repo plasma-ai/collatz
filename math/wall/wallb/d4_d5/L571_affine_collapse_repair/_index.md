@@ -106,14 +106,15 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-07-27T14:10:55Z
+updated: 2026-07-29T03:49:24Z
 ---
 
 # wall/wallb/d4_d5/L571_affine_collapse_repair
 
 [[wall/wallb/d4_d5/_index|..]]
 
-[[wall/wallb/d4_d5/L571_affine_collapse_repair/_proof|_proof]]: Proof of L571: the affine collapse identity and label transport by
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_proof|_proof]]:
+Proof of L571: the affine collapse identity and label transport by
 induction, the corrected self-contained exclusion sub-ledger
 (scaling lemma, five killer layers, disjointness, deep-tail costs
 inside their scope), AP-tail survival and the natural-density-zero
@@ -121,14 +122,15 @@ corollary, twin transport of every price, and the s4/s4b BAR
 verdict at q = 3 off an upper-natural-density-zero exceptional set,
 citing tier-1 L167 for the Farkas closure only.
 
-[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|evidence/]]: Machine evidence for L571: the affine identity and label transport
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|evidence/]]:
+Machine evidence for L571: the affine identity and label transport
 at members ~2^180 for all six (q, c) and odd M in {3, 5, 7, 9, 15},
 pointwise joint reconstruction, the scaling lemma exhaustively,
 every layer price by definition-scan over complete periods, the
 parameter-versus-member regression on the compound K = 1 family, the
 36 exclusion cells and the five-family census, twin transport, the
-family-uniform bijection and anchors, exact CRT shares, and finite
-AP-tail instances.
+six distinct per-(q, c) bijections and anchors, exact CRT shares,
+and finite AP-tail instances.
 
 ***
 
@@ -157,6 +159,26 @@ twin engages both — `v_2(x - 1)` and `3z - 1` — and the price sheet is uncha
 because negation is a bijection of each layer onto its mirror with the residues
 negated and the moduli fixed. "No sign content" is that proved equality, never a
 sign-blind heuristic.
+
+**In-corpus corroboration.** The negation mechanism of (iv) stands at theorem
+grade in models_computation, on this same shortcut family, under other names —
+corroboration a verifier can check the narrowed clause against, never an input:
+this row imports nothing from those pages.
+[[models_computation/L491_negation_conjugation_transducer/_index|L491 proves
+the conjugation `T_{m,-b}(-x) = -T_{m,b}(x)` — `(q, c)` here is its `(m, b)` —
+and its prefix-relation involution at tier 1: residues negated by `neg_l` with
+moduli and counts unchanged, the mechanism clause (iv)'s layer transport
+instantiates on the AP layers]].
+[[models_computation/L48_b_blindness_theorem/_index|L48's clause (ii), at tier
+1, is the set-level precedent for the narrowed wording: the `(m, -b)` never-dip
+set is the exact mod-`2^k` negation of the `(m, b)` set — counts equal while
+the sets are disjoint at `m = 3`, `k >= 2`]]. And
+[[models_computation/L70_negation_pairing_law/_index|L70's deviation law, at
+tier 1, is the recorded boundary theory for how per-rig maps differ while
+counts agree: the sign of `b` localized to the one exceptional class `s = 0`,
+deviations `Delta in {-1, 0, +1}`]] — exactly the failure mode behind the
+predecessor's refuted "identical" wording, which clause (iv) narrows to
+per-`(q, c)` bijectivity.
 
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row
@@ -205,4 +227,7 @@ where the predecessor overreached), Lemma 4's converse direction (that
 disjointness case, and the exact place where L167's Farkas closure is invoked
 on the realizations that survive off `E`. The predecessor's verification
 already attacked every clause this row keeps (its harness is adopted at
-L560's `evidence/verify/`) — a verifier should still read this row whole.
+L560's `evidence/verify/`) — a verifier should still read this row whole. The
+narrowed clause (iv) can additionally be checked against its tier-1 in-corpus
+corroboration (L491, L48, L70 — the corroboration paragraph above), which
+records the same distinct-maps-equal-counts boundary theory independently.

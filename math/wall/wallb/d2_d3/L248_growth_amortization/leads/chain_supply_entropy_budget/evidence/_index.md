@@ -18,10 +18,10 @@ updated: 2026-07-27T16:35:11Z
 
 [[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/main.py|main.py]]: The
-probe entry point: prints the exact law-(*) residuals, the entropy
-constants (1 - H2(1/L3) = 0.050044, lambda* = 0.9653844), the
-schedule budget, and the constructor comparison as JSON; exit 0.
+[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/main.py|main.py]]:
+The probe entry point: prints the exact law-(*) residuals, the entropy
+constants (1 - H2(1/L3) = 0.050044, lambda* = 0.9653844), the schedule budget,
+and the constructor comparison as JSON; exit 0.
 
 ***
 

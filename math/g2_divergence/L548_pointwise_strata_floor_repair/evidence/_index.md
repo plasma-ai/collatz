@@ -22,7 +22,8 @@ actual-follower exception; K-RUN/K-TAIL and the DIV algebra; both
 subcritical SI-window bounds; the two wording-regression witnesses; and the
 F1 coset-segment identity.
 
-[[g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L548 NPT/BTF/K-TAIL/DIV/F1 package.
+[[g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|verify/]]:
+Independent second-route attack on the complete L548 NPT/BTF/K-TAIL/DIV/F1 package.
 
 ***
 

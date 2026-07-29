@@ -4,8 +4,11 @@ desc: |
   Sharpening the corner threshold from p' + 27 toward p' + 7: the
   literature's window refinement (Simons-de Weger Cor. 5) reduces
   the effective ceiling so the certified slack drops to ~log2 92 ~
-  6.53 bits. Unpushed; a certified-arithmetic re-derivation of the
-  refined row would be the move.
+  6.53 bits. The certified re-derivation stands self-contained on
+  L239 (the Cor-5 ceiling via the climb product identity, threshold
+  p' + 7, slack pinned under log2 92); waking is a citation of that
+  certification plus a restatement in this page's both-twins
+  conventions.
 tags: []
 sources: []
 status: dormant
@@ -33,3 +36,13 @@ refined ceiling in the same exact rational interval arithmetic as
 the main certification and re-run the sandwich. The gate: a
 certified enclosure of the refined x_max with the product pinned
 between consecutive powers of 2.
+
+The gate's content already stands met one area over:
+[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239
+re-derives the Cor-5 ceiling self-contained (the climb product
+identity) and certifies the sharpened threshold p' + 7, the slack
+pinned at 6.523 < log2 92 < 6.524]] — transcendence-free, with the
+product Lambda(q') x_c = 92 exact by the definition x_c =
+92/Lambda(q'). Waking this door is therefore a citation of L239's
+certification, not a new computation; what a wake would add here is
+only the restatement in this page's both-twins conventions.

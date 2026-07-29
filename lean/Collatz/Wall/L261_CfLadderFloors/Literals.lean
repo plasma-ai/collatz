@@ -3,7 +3,7 @@ Collatz/Wall/L261_CfLadderFloors/Literals.lean -- the generated
 literals of claim L261: the canonical mechanical word of slope
 1/log2(3) to 4200 letters and the Christoffel rung profiles
 ((84,53), (1054,665), the (8,5) subcritical rung, the (19,12)
-supercritical rung). The literals carry no trust of their own: the
+supercritical rung). The literals carry no warrant of their own: the
 letters are verified in-kernel against the closed-form word by
 `mechW_letters` in `MechWord.lean`. Isolated in this leaf so the
 4200-letter literals sit outside every other rebuild cone.

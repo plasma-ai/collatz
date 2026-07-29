@@ -20,7 +20,8 @@ are interface failure points: the amortization lemma requires G0 outright. Named
 for honesty; external verified floors are cited, never tree-verified.
 Independent of the divergence horns.
 
-[[wall/wallb/d1/L304_end_to_end_map/doors/g1_cascade_tower/_index|g1_cascade_tower/]]: Open door: G1 — kill H1, the cascade/tower horn. Depths tend to
+[[wall/wallb/d1/L304_end_to_end_map/doors/g1_cascade_tower/_index|g1_cascade_tower/]]:
+Open door: G1 — kill H1, the cascade/tower horn. Depths tend to
 infinity along pd times; the linear rate is proved wherever density
 dips, and the DEEP-TOP sub-face (depths diverging at liminf density
 >= 1/L3) is named, not constrained. On divergent orbits the deep-top

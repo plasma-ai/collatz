@@ -81,7 +81,7 @@ constraints over 9 variables (plain) and 44 over 18 (mod-2).
 Exact computation (`evidence/main.py`): the parameter tables are
 first re-validated row by row against raw word-level 2-tag
 simulators on a grid of cone points — the table is checked, not
-trusted — then both systems are decided by Phase-I simplex over
+assumed — then both systems are decided by Phase-I simplex over
 Fraction arithmetic with Bland's rule (deterministic, terminating,
 no floats). Both are UNSAT, and each UNSAT verdict carries a Farkas
 dual y >= 0 with y^T A <= 0 componentwise and y^T b > 0,

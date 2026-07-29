@@ -27,7 +27,7 @@ What this checks
 Exact integer arithmetic only; no floats. Deterministic. Exit 0 iff
 all checks pass.
 
-Runtime: ~0.1 s (--quick, k <= 10, N <= 500), ~2 s (default = full,
+Runtime: ~0.1 s (--quick, k <= 10, N <= 500), ~0.2 s (default = full,
 k <= 14, N <= 3000).
 """
 

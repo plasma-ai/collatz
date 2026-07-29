@@ -16,9 +16,9 @@ updated: 2026-07-23T23:15:58Z
 
 [[wall/wallb/value_law/L243_mu_equality_locus/doors/anchor_cycle_generalization/_index|anchor_cycle_generalization/]]:
 Extend the last-step dichotomy and EQ-CHAR from period-1 anchor self-loops to
-period-k anchor cycles, with the (5, +1) 2-cycle {1, 3} and its block law
-rho'' = 25 rho + 7 2^E as the first worked instance. Dormant: named extension,
-no attempt recorded.
+period-k anchor cycles, with the (5, +1) 2-cycle {1, 3} and its block law rho''
+= 25 rho + 7 2^E as the first worked instance. Dormant: named extension, no
+attempt recorded.
 
 [[wall/wallb/value_law/L243_mu_equality_locus/doors/slack_threshold_law/_index|slack_threshold_law/]]:
 The exact equality criterion as a slack law: EQ(r, E) iff the cell's slack is

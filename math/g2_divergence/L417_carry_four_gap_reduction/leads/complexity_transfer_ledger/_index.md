@@ -63,13 +63,11 @@ discarded here only when its observable puts the affine defect in the same
 place as a cheaper row and opens no additional sign-consuming functional.
 Nothing in the table certifies an instrument or spends the L417 RIDER.
 
-**Sign-site.** Each surviving row names the transition, register, production,
-or coordinate at which the affine increment is still present.  A proposed use
-that never reads that marked object is a sign-blind heuristic regardless of
-the costume's vocabulary.
-
 **Sign-site.** The lead is ABOUT sign-site placement -- its content is
-the placement audit itself.
+the placement audit itself. Each surviving row names the transition,
+register, production, or coordinate at which the affine increment is
+still present; a proposed use that never reads that marked object is a
+sign-blind heuristic regardless of the costume's vocabulary.
 
 **Fences.** Compass only: no instrument proposed, nothing consumed;
 the L417 RIDER untouched. No probe has been run; the costume table

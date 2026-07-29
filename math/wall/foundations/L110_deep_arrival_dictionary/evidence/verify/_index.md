@@ -38,4 +38,6 @@ the statement's full rational-germ generality — the stratum where
 `../main.py` is definitional — and independently re-derives the
 supersession witness family. Run it exactly like a main evidence
 leg: `--quick` (~0.05 s) or full (~0.1 s); exit 0 = green. It is
-wired into the area test gate alongside the main legs.
+a frozen verification record: per-commit batteries run the
+primary `main.py` only, and this leg re-runs at the ceremonies
+that touch the claim.

@@ -97,7 +97,9 @@ to 1, and cannot yield d(B_S) = 0 in any density notion. QED (iii).
   backward (Krasikov-Lagarias) grade are out of scope here; the
   S_W family in fact survives both -- it admits the full backward
   package with both of its attractors floored -- and those
-  extensions of the no-go are their own claims (ids L99, L100).
+  extensions of the no-go are their own claims (Tao grade: L437,
+  with the compliance verdicts of L435; backward grade: L99,
+  L100).
 - **Relabeling-covariance context (inform, not support).** The
   witnesses arise from the genuine map by order isomorphisms, so
   uniform counting floors transfer into them verbatim

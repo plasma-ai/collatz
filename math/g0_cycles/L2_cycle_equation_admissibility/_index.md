@@ -102,8 +102,8 @@ four known cycles (positive and negative), the rho bounds and both equality
 characterizations exhaustively over every admissible position set for all
 n <= 12, minimum normalization on the positive fixture, and the
 integral-realizer scan supporting the 2-adic remark (every nonzero integral
-realizer with word length <= 14 is parity-faithful). Runtime a few seconds
-(`--quick` trims the exhaustive ranges).
+realizer with word length <= 14 is parity-faithful). Runtime well under a
+second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Holding at tier 2: an independent

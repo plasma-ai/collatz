@@ -51,7 +51,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-28T10:48:50Z
 ---
 
 # wall/foundations/L30_golden_mean_conjugacy
@@ -72,8 +72,10 @@ Fibonacci, the itinerary identity pi = psi o Q with the no-11 certificate, the
 preimage-count shadow mod 2^k, the exact-Fraction Markov ledger with the
 nonatomicity bound, and the Haar defect counts.
 
-[[wall/foundations/L30_golden_mean_conjugacy/leads/_index|leads/]]: Leads of L30: the Matthews cousin falsifiers -- proved divergent
-trajectories of generalized 3x+1 maps with provably non-generic
+[[wall/foundations/L30_golden_mean_conjugacy/leads/_index|leads/]]:
+Leads of L30: the Matthews cousin falsifiers -- pinned citations
+for the Matthews-Watts a.e. model and the Matthews-Leigh provably
+divergent F_q[x] trajectories with provably non-generic
 distribution, upgrading the conjectural 5x+1 display to a
 theorem-grade fence against a.e.-to-pointwise transfer.
 
@@ -112,6 +114,19 @@ true-for-the-integers: the measure clause may never support a
 pointwise integer claim, here or downstream. What (v) legitimately
 supplies is the reference frequency 1/3 that pointwise claims are
 measured against — never a proof that any orbit attains it.
+
+**Cross-area alias.** Clause (ii)'s level-k bijection is an object
+other areas hold under their own names:
+[[g0_cycles/L118_joint_local_blindness/_index|L118's class-to-word
+bijection, whose joint local system of a circuit pattern is exactly
+one parity cylinder]] and, refined by an endpoint congruence mod 2^d,
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window
+bijection (class mod 2^(k+d) = length-k parity word plus endpoint
+class, bijectively)]] — the refined form being the 2-adic mixing
+recorded as the route on
+[[wall/wallb/d2_d3/L203_s3_confrontation/doors/general_km_connectivity/_index|L203's
+general_km_connectivity door]] for extending its pure-gamma closure
+past the committed digraph grid.
 
 **Area frame.** [[wall/_index|The wall chapter frames this claim as
 the symbolic chart behind its shift-side grading: the golden-mean

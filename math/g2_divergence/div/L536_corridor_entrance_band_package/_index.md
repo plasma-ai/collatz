@@ -65,7 +65,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T09:11:20Z
+updated: 2026-07-28T10:32:46Z
 ---
 
 # g2_divergence/div/L536_corridor_entrance_band_package
@@ -77,6 +77,14 @@ Exact finite checks for L536's displayed constants: rational
 enclosures of log2(3), x*, and the ceiling slope; bracket ordering
 and deficit tests; the entropy reciprocal; and coefficient-shape
 consistency for Theorem U.
+
+[[g2_divergence/div/L536_corridor_entrance_band_package/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+corridor entrance-band package -- the bracket-engine weld matching
+its n=1200 recomputation and factor-enumeration obligations to the
+L494/L495 certified exact-rational bracket engine and L348's
+integer Sturmian complexity kernel. Tier-0 by construction; one
+directory per idea.
 
 ***
 

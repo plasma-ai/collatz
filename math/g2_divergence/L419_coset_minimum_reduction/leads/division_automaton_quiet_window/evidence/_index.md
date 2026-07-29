@@ -20,19 +20,17 @@ updated: 2026-07-27T13:48:59Z
 [[g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|..]]
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/division_automaton_quiet_window/evidence/main.py|main.py]]:
-Probe C for the borrow-machine/quiet-window bridge at D = 7153.
-Computes the complete B_D orbit of b0 = 13^{-1} mod D (period 1705,
-843 odd carries) in exact integers; checks (i) the emitted word
-satisfies b0 + D*w_n = 2^n*b_n at every prefix, closes the full
-period, and has zero-run length v_2(b_t) at all 1705 cyclic offsets;
-(ii) B_D equals T_(1,+D) on every integer in (0,D), the section and
-unit section are invariant, and every odd transition consumes
-exactly +D (the sign-site); (iii) at all 1705 offsets, ten window
-lengths, and fixed plus window-adapted floors -- 219257 thresholded
-windows, both true and false event instances forced -- the direct
-windowed coset-minimum event holds iff the B_D run visits no
-register below the floor. Deterministic, standard library,
-sub-second.
+Probe C for the borrow-machine/quiet-window bridge at D = 7153. Computes the
+complete B_D orbit of b0 = 13^{-1} mod D (period 1705, 843 odd carries) in
+exact integers; checks (i) the emitted word satisfies b0 + D*w_n = 2^n*b_n at
+every prefix, closes the full period, and has zero-run length v_2(b_t) at all
+1705 cyclic offsets; (ii) B_D equals T_(1,+D) on every integer in (0,D), the
+section and unit section are invariant, and every odd transition consumes
+exactly +D (the sign-site); (iii) at all 1705 offsets, ten window lengths, and
+fixed plus window-adapted floors -- 219257 thresholded windows, both true and
+false event instances forced -- the direct windowed coset-minimum event holds
+iff the B_D run visits no register below the floor. Deterministic, standard
+library, sub-second.
 
 ***
 

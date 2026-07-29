@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-24T02:23:22Z
+updated: 2026-07-29T03:34:12Z
 ---
 
 # wall/wallb/d1/L193_kernel_replay_mu_census
@@ -98,9 +98,11 @@ bar-empty corner with its W1-tight read, the C2'b fence, and the forward-scan
 second route with its completeness bound.
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/doors/_index|doors/]]: Doors of
-L193: the C2'b fence (open) — pair-claimed upstream, checked nowhere at r >= 4
+L193: the open C2'b fence — pair-claimed upstream, checked nowhere at r >= 4
 because its residue shift 27 exits every enumerable exponent range of the
-census.
+census — and the walled theta-probe battery: the certified class-value column
+cannot amortize the descent-certificate climb debt; verdicts carried at their
+recorded grade.
 
 [[wall/wallb/d1/L193_kernel_replay_mu_census/evidence/_index|evidence/]]:
 Machine evidence for L193: LTE exactness and the attainment family at r <= 6,
@@ -115,8 +117,8 @@ every verdict path; forward-scan second route compared cell-for-cell.
 **Significance.** The lane's ground-truth row. Everything the door-1
 engine later prices — bar attainment, sign variance, per-class minima
 — rests on a kernel record that was produced once (L185's lane) and
-is trusted here only by full independent reproduction: same theorems,
-different hands, different code path. The census is the part the
+is relied on here only through full independent reproduction: same
+theorems, different hands, different code path. The census is the part the
 kernel's own fences excluded: the complete both-sign minimum table in
 range, which exhibits sign variance everywhere (all 43 both-sign
 classes), pins the auditor's corner (2,10)+ as bar-empty by a

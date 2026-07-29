@@ -70,7 +70,7 @@ tier: 0
 depends_on:
   - L545
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T13:29:45Z
+updated: 2026-07-28T12:54:07Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction
@@ -89,12 +89,16 @@ property verified over randomized conductors and the first ladder rungs. The
 nine-rung minima table and all windowed constants stay at recorded standing.
 Exit 0 = green.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/_index|leads/]]: The claim's
-lead folder: durable graded observations on the windowed coset-minimum object
--- zone localization of the missing repulsion, the ladder step identity,
-published-engine transfers (Stewart two-base, subgroup-interval counts,
-number-wall certificates), and the recorded dead ground. Tier-0 by
-construction; one directory per idea.
+[[g2_divergence/L568_coset_minimum_reduction/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+windowed coset-minimum object -- zone localization of the missing
+repulsion, the ladder step identity, published-engine transfers
+(Stewart two-base, subgroup-interval counts, number walls, BLMV
+effective x2x3, Lagarias ternary), in-corpus imports (the
+twin-split fence, the pruned-tower floor generator), g0
+shared-wall imports, the single-seam composition, and the
+recorded dead ground. Tier-0 by construction; one directory per
+idea.
 
 ***
 
@@ -102,8 +106,11 @@ construction; one directory per idea.
 [planted-S-unit route](../L419_coset_minimum_reduction/routes/planted_sunit_avoidance/_index.md)
 and
 [transport-window route](../L419_coset_minimum_reduction/routes/transport_window_induction/_index.md)
-remain byte-for-byte at their predecessor paths. They target L568's corrected
-object, but no local L568 route directory is asserted.
+remain at their predecessor paths. They target L568's corrected object, but no
+local L568 route directory is asserted. The planted-S-unit probe fired that
+route's declared kill condition at its probed range (A,K <= 12; the surviving
+terrain is A,K <= 8) -- re-scope or grave sits with the g2p front's adoption
+docket.
 
 **Significance.** This is the board's center gate. The source
 program's verified set kept finding the same object at the bottom
@@ -124,6 +131,33 @@ structure: statement design is closed.
 L568 as the endpoint reduction of its CARRY program: the funnel
 narrowed to a coset-minimum question with its identity clauses
 machine-verified]].
+
+**The twin-split fence is a shared predicate.** The BOTH SIGNS
+clause's split criterion -- twin and plus data are independent iff
+-1 is not in <2> mod D -- is the same subgroup fence
+[[wall/wallk/L273_anchored_census_transport/_index|L273 proves its
+anchored-census transport through at prime-power conductors (-1 in
+<2> mod q^r, exact, both sides inhabited)]], and the classification
+and density of odd q across that fence is the named unbuilt item of
+[[wall/wallk/L273_anchored_census_transport/doors/general_q_transport/_index|L273's
+general-q transport door]]. One classification pays both walls: it
+decides at which conductors this claim's 3n-1 twin geometry (always
+the negated coset -b<2>) is independent data rather than a
+relabeling of the plus data -- the same predicate the
+windowed-minimum door's sign-economy rider reads (prefer sign-blind
+conductors, -1 in <2>, twin data free) -- and it answers L273's
+transport-blindness boundary. At a prime factor p the fence reads
+exactly "ord_p(2) even" (-1 is the cyclic unit group's unique
+involution), and on the primes of this family
+[[g0_cycles/L73_divisor_lattice_structure/_index|L73's Legendre case
+table pins the p mod 8/12/24 classes of primes p | 2^a - 3^b]] --
+the in-corpus evaluation tool, one-sided: (2|p) = -1 forces
+ord_p(2) even -- with
+[[g0_cycles/L74_forced_prime_classes/_index|L74's forcing table
+landing a prime factor in the +-3 mod 8 cells on the K-odd rows]],
+where that symbol is -1 and the per-prime fence holds. The
+conductor-level fence at composite D is stricter than its per-prime
+reads; the edge asserts navigation, no standing moves.
 
 **Standing (a composition, recorded honestly).** Recorded by its
 author; tier 0. The reduction retains source provenance for ids
@@ -188,4 +222,7 @@ here asserts the windowed table's constants.
    generation rule; write the windowed transport corollary.
 3. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
    -- open with the transport-recursion induction (the general transport form,
-   not the observed 13-recurrence).
+   not the observed 13-recurrence); its proved arithmetic is
+   [[g0_cycles/L337_necklace_gcd_package/_index|L337's N1/N5/N5-general closed
+   forms -- the bilinear step law and the +-(D_{j-1})^{-1}<2> residue coset on
+   the convergent ladder]].

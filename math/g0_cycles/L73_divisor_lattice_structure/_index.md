@@ -66,7 +66,16 @@ the per-prime window collinearity claim, and the per-prime valuations along
 rays in [[g0_cycles/L76_ray_padic_rigidity/_index|L76]]. The Legendre
 constraint (vi) chains with the forced prime classes of
 [[g0_cycles/L74_forced_prime_classes/_index|L74]]: at a forced prime the
-case table converts one symbol value into the other.
+case table converts one symbol value into the other. The same table
+serves a fence read far from this band: -1 lies in <2> mod p exactly
+when ord_p(2) is even (-1 is the unique involution of F_p^*), and
+(2|p) = -1 forces that — so the case table evaluates, one-sidedly and
+prime by prime on this family, the subgroup fence
+[[wall/wallk/L273_anchored_census_transport/_index|L273's
+anchored-census transport runs through (-1 in <2> mod q^r)]] and the
+twin-split criterion of
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568's BOTH SIGNS
+clause at S-unit conductors]].
 
 **Convention.** The statements are pure arithmetic about the integers
 D(n, k) := 2^n - 3^k; no dynamical map enters. They reach cycles only

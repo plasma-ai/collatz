@@ -192,6 +192,25 @@ inhabited, for example by the \((5,7)\) and 17-cycle families.  An argument
 omitting this positivity would be sign-blind and would falsely include the
 contracting plus-map word \((2)^m\) at \(y=1\).
 
+**Wall placement.**  The exception-structure placement of the sign is the
+shape two wall strata independently ruled a sign-consuming statement must
+take.  The door-4 measure instrument's disposition —
+[[wall/wallb/d4_d5/L205_terras_instrument/_index|L205 proves its
+word-defined exceptional budgets carry no sign content, so a sign-consuming
+measure statement must put sign-variant content into the exceptional-set
+structure itself]] — is what NPT and BTF realize: the floors are sign-blind
+after the absolute-value carry repair, and every sign-variant fact lives in
+the realized-cycle exception inventory that the bounded census splits by
+sign (\(\{1\}\) on plus against \((1)\), \((5,7)\), \((17,\dots,91)\) on
+minus).  That inventory joins word and value, exactly the coupled read
+[[wall/wallk/L273_anchored_census_transport/_index|L273's blindness
+corollary leaves open to sign-variance — uncoupled census reads transport
+to the mirror map with equal soundness and prove no sign-variant orbit
+statement]], so this row keeps the census stratum's discipline by declaring
+its coupled read rather than surviving transport.  Navigation only: neither
+wall row is consumed by the proof, and this row's standing is unchanged by
+the placement.
+
 **Standing and provenance.** Tier 1, warranted inside this tree: the whole
 statement survived the independent fresh-context adversarial pass recorded
 below.  The proposition repairs and re-authors a source-registry row whose
@@ -245,3 +264,8 @@ The adopted independent harness is preserved at
    conductor-transport step from \(3^{2k_1}\) or an index-3 descent from
    \(\langle8\rangle\) to \(\langle2\rangle\); neither exists in this
    corpus, so no consumer discharge rides this identity as it stands.
+3. Composition along the chain (L343 → L533 → L534, L547,
+   this row → L557): killer design on the CARRY face should couple to the
+   realized-cycle exception inventory — where the sign already lives at
+   tier 1 — rather than re-attempt the word-defined budgets the wall has
+   priced dead (the wall-placement paragraph above carries both edges).

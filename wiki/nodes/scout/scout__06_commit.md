@@ -2,8 +2,9 @@
 name: nodes/scout/scout__06_commit
 desc: |
   The closing step of the scout loop — kill leftover compute, prove the
-  graded ledger whole, commit it, and radio the parent the graded top
-  leads with whole-tranche budget arithmetic.
+  graded ledger whole, commit it, post the one-line outbox liveness
+  update, and radio the parent the graded top leads with whole-tranche
+  budget arithmetic.
 tags: []
 sources: []
 created: 2026-07-24T21:07:58Z
@@ -12,14 +13,13 @@ updated: 2026-07-24T21:07:58Z
 
 # nodes/scout/scout__06_commit
 
-Sixth and final step of the scout loop, deployed as `06-COMMIT.md`; it follows
+Seventh and final step of the scout loop, deployed as `06-COMMIT.md`; it follows
 05-REVIEW's lead-grading and closes the iteration before the loop's `--sleep`
 re-fires 00-PREPARE. Runs attached on the claude agent pinned to claude-fable-5
 — the closing gate, its pin fixed per [[nodes/steps|steps]]. The closing radio
-note is where the tranche law surfaces to the parent: exhaustion is a MANAGE
-event raised loudly while at least one whole iteration still remains, and
-retirement or re-arming is always the parent's call. The fenced block below is
-the deployable step file, byte-exact; everything outside it is documentation.
+note is where the tranche law surfaces to the parent, and the step posts the
+one-line outbox liveness signal every iteration. The fenced block below is the
+deployable step file, byte-exact; everything outside it is documentation.
 
 ````markdown
 ---
@@ -51,9 +51,11 @@ did -- and check, lead by lead:
 
 - Every lead this survey surfaced carries a grade (worth a node / worth a
   note / dead), and every surviving lead carries its lens tag with its scoped
-  meaning only. An ungraded lead means REVIEW was cut short -- grade it now,
-  under REVIEW's grading rules; never commit a half-graded ledger, and never let
-  an ungraded lead ride as an implicit survivor.
+  meaning only. A version-only death is no fourth grade: its `refine:` field
+  rides a surviving grade's row, and the grades-travel bullet below reads that
+  field, never a fourth verdict. An ungraded lead means REVIEW was cut short --
+  grade it now, under REVIEW's grading rules; never commit a half-graded
+  ledger, and never let an ungraded lead ride as an implicit survivor.
 - Every grade cites evidence that exists on disk at the cited in-repo path. A
   lead whose evidence is missing is a survey defect to record as such, never a
   lead to keep.
@@ -131,11 +133,18 @@ Then finish and commit:
    goes out, graded from the on-disk ledger and marked UNCOMMITTED, so the
    parent knows the grades stand but the cited paths are not yet mergeable.
 
+**Post the one-line outbox update -- every iteration, the liveness signal.**
+Status and cost as one line: mission state, what landed, spend against cap from
+the recorded spend never an estimate; when finishing, say so; after a failed
+commit, mark the line UNCOMMITTED. Post it with
+`fractal radio post "<line>" --subject="<subject>" --priority=<0-10>` -- it
+lands on your own outbox channel by default. Silence across iteration
+boundaries reads as dead -- this broadcast is why yours never does.
+
 **Radio the parent the top leads.** The parent walks or skips paths on this note
 -- it is the survey's product, and it goes out every iteration, whether or not
 anything survived. Read the committed ledger from disk (never from session
-memory; on a failed commit, the on-disk ledger, with the note marked
-UNCOMMITTED) and send one note:
+memory) and send one note:
 `fractal radio send "<note>" --parent --subject="<subject>" --priority=<0-10>`
 -- fire-and-forget; do not wait for a reply. The note carries:
 

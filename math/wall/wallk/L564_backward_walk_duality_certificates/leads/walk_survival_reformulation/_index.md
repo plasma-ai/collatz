@@ -6,7 +6,7 @@ desc: |
   survives tau steps — because clause (1)'s walk reads each word's
   letters in reverse. Consequences: the two stems of clause (3) are
   exactly the basin of the walk's unique fixed point (proved), the
-  census table re-derives by an unrelated method (tau <= 35), and
+  census table re-derives by an unrelated method (tau <= 32), and
   the estate's residual pointwise gap becomes one sentence about a
   single deterministic orbit structure.
 tags: []
@@ -20,13 +20,13 @@ updated: 2026-07-27T14:36:16Z
 
 [[wall/wallk/L564_backward_walk_duality_certificates/leads/_index|..]]
 
-[[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/evidence/_index|evidence/]]: Runnable check for the walk-survival reformulation: the
-reverse-reading mechanism by full enumeration at every tau <= 12
-(8,190 words, zero mismatches), and the census minimum re-derived
-by integer walk-survival records against L564's committed
-min-off-stem column (31 rows MATCH, tau = 1 vacuous by the
-y < 3^tau side condition). Exit 0 = green; pure stdout, writes
-nothing; runtime well under a minute.
+[[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/evidence/_index|evidence/]]:
+Runnable check for the walk-survival reformulation: the reverse-reading
+mechanism by full enumeration at every tau <= 12 (8,190 words, zero
+mismatches), and the census minimum re-derived by integer walk-survival records
+against L564's committed min-off-stem column (31 rows MATCH, tau = 1 vacuous by
+the y < 3^tau side condition). Exit 0 = green; pure stdout, writes nothing;
+runtime well under a minute.
 
 ***
 
@@ -97,11 +97,11 @@ and re-runnable at
 (`evidence/main.py`, exit 0 = green): the reverse-reading identity
 exhaustively at `tau <= 12`; the census minimum re-derived by integer
 dynamics, agreeing with the committed clause-(5) table at every
-`tau = 2..35` (34 of 34 comparable rows, at two independent scan bounds);
-and no `y <= 1.2*10^7` surviving past 400 steps, deepest `S = 35`. The fixed
-point and preimage facts are proved outright. The equivalence is proved GIVEN the
-identity, whose exhaustive check stops at `tau = 12`; a proof of the identity for
-all `tau` from clause (1) is owed and is the first thing to write.
+`tau = 2..32` (31 of 31 comparable rows); and no `y <= 2*10^6` surviving
+past 400 steps, deepest `S = 32`. The fixed point and preimage facts are
+proved outright. The equivalence is proved GIVEN the identity, whose
+exhaustive check stops at `tau = 12`; a proof of the identity for all `tau`
+from clause (1) is owed and is the first thing to write.
 
 **Not evidence, and flagged as such.** The walk's `e = 2` branch multiplies by
 about `4/3` and its `e = 1` branch by about `2/3`, so equidistribution of

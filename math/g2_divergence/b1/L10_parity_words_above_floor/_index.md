@@ -152,6 +152,20 @@ is realized by a full residue class mod 2^t. Any impossibility proof
 must consume unbounded-scale information. This is why the corpus treats
 bounded-residue attacks on B-words as dead on arrival.
 
+**Cross-area alias.** (a')'s one-class-per-prefix law is an object other
+areas hold under their own names:
+[[g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (tier 1)
+states it on T-words as the cylinder normal form -- a circuit pattern's
+joint local system is exactly one class mod 2^{n(w)} and nothing more]];
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
+(tier 1) prices the refined form in bits -- a class mod 2^(k+d) buys
+exactly a length-k parity word plus an endpoint class mod 2^d, with at
+most one sporadic member per scale past the budget]]; and
+[[g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
+(d)/(e) (tier 0, warrant outside the tree) state it for Syracuse words
+in the DEEP supply chain -- one realizer class mod 2^{E+l} per word and
+arrival class]].
+
 **Cousin calibration.** The machinery is cousin-safe (it asserts
 constraints, never emptiness), and the calibration is mandatory reading
 for any consumer. On 5n+1, (a) holds verbatim, (b)'s factors become

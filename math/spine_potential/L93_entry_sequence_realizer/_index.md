@@ -85,6 +85,23 @@ structure, or the infinite horizon. The
 [[spine_potential/L93_entry_sequence_realizer/doors/family_entry_recurrence/_index|family_entry_recurrence]]
 door holds the open program that takes up exactly that boundary.
 
+**The div-lane fence pair.** The g2_divergence DIV lane states the same
+design law from its side, and neither side consumes the other:
+[[g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329's fence (f)
+proves no word-level dwell cap exists over the reals, routing every
+bounded-dwell result through integer realizability]], and
+[[g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335 fences
+its real-arc counting as bounding integer realizers from above only]].
+Lemma V supplies the integer half: every finite valuation word is
+realized by explicit positive integers, so a div-lane dwell or
+entry-count mechanism built on finite words alone is dead over the
+integers too, position ignored. What the lane's theorems actually read
+is the coupling the dual contract leaves readable -- the position/value
+pricing of L329(c)'s Terras pinning, which
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343 spent by suffix
+composition to close the hover channel, leaving entry counts (the spray
+residual) as the lane's sole open residual]].
+
 **Conventions.** A periodic word W with v-labels V = (v_1, ..., v_P) and
 sigma = sum v_i is expanding iff a^P > 2^sigma; its 2-adic periodic point
 x_W = rho/(2^sigma - a^P) is a rational with odd denominator, hence an odd

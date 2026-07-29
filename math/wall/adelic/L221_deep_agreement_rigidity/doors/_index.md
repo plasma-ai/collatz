@@ -5,12 +5,13 @@ desc: |
   the Form C sufficient variants, and the g(A) bit-position target
   — the honest map of what any exclusion argument at the corner
   cell must overcome) and the dormant corner-slack sharpening (the
-  literature's refined window row would drop the certified slack
-  from ~26.55 to ~6.53 bits; unpushed).
+  literature's refined window row drops the certified slack from
+  ~26.55 to ~6.53 bits, its certification standing one area over
+  on L239).
 tags: []
 sources: []
 created: 2026-07-23T23:07:27Z
-updated: 2026-07-23T23:07:27Z
+updated: 2026-07-29T05:23:09Z
 ---
 
 # wall/adelic/L221_deep_agreement_rigidity/doors
@@ -18,10 +19,14 @@ updated: 2026-07-23T23:07:27Z
 [[wall/adelic/L221_deep_agreement_rigidity/_index|..]]
 
 [[wall/adelic/L221_deep_agreement_rigidity/doors/corner_slack_sharpening/_index|corner_slack_sharpening/]]:
-Sharpening the corner threshold from p' + 27 toward p' + 7: the literature's
-window refinement (Simons-de Weger Cor. 5) reduces the effective ceiling so the
-certified slack drops to ~log2 92 ~ 6.53 bits. Unpushed; a certified-arithmetic
-re-derivation of the refined row would be the move.
+Sharpening the corner threshold from p' + 27 toward p' + 7: the
+literature's window refinement (Simons-de Weger Cor. 5) reduces
+the effective ceiling so the certified slack drops to ~log2 92 ~
+6.53 bits. The certified re-derivation stands self-contained on
+L239 (the Cor-5 ceiling via the climb product identity, threshold
+p' + 7, slack pinned under log2 92); waking is a citation of that
+certification plus a restatement in this page's both-twins
+conventions.
 
 [[wall/adelic/L221_deep_agreement_rigidity/doors/wild_places_obstruction/_index|wild_places_obstruction/]]:
 The family's honest frontier: what any exclusion argument at the corner cell

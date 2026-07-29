@@ -144,6 +144,7 @@ other div-lane instruments.
 machine legs under `evidence/util/` re-verify every claimed numeric:
 `checks_core.py` (pricing-law core, all-ones case, assertion-gated),
 `checks_jaws.py` (J1-J3 jaw constants, assertion-gated),
+`checks_defect.py` (one-defect extension floors, assertion-gated),
 `checks_chain.py` (the squeeze: CH0 threshold algebra, CH1 certified
 floors over 5 angles x 5 phases x 8-13 scales, CH2 exact-integer
 end-to-end verification on true minimal realizers -- no floats, CH3
@@ -151,9 +152,9 @@ adversarial boundary phases; assertion-gated), `checks_j7.py` (J7
 threshold algebra and per-stream two-value gap structure; J7C floors
 printed transparently, non-monotone by design), plus the
 transparency probes `checks_gaps.py`, `checks_edge_pm.py`,
-`checks_residue_edge.py`, `checks_defect.py` (data prints backing
-the package's empirical sections). `evidence/main.py` runs all
-eight and gates on exit codes plus the assertion banners.
+`checks_residue_edge.py` (data prints backing the package's
+empirical sections). `evidence/main.py` runs all eight and gates on
+exit codes plus the assertion banners.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L346 as the balanced-word kill of its z lane: the 3-specific squeeze

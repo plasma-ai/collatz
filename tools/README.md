@@ -1,7 +1,8 @@
 # tools
 
 Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
-ledger generator, and the reference linter.
+ledger generator, the reference linter, the display-extinction gate, and the
+repo-local hook installer.
 
 The package holds the logic the corpus's machine evidence shares, so every
 claim's `evidence/main.py` states its check against one set of exactly-defined
@@ -25,6 +26,9 @@ primitives instead of restating them:
   `evidence/main.py` argument parser (`--quick`).
 - `tools.core.ledger` -- the generator behind `math/lemmas.md`.
 - `tools.core.reflint` -- the repository reference linter.
+- `tools.core.display_extinction` -- the display-equality extinction gate behind
+  `tools display-gate` (rational and registered irrational decimal displays
+  under `math/`).
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
 
@@ -50,9 +54,9 @@ tools ledger --path math
 tools ledger --path math --check   # report staleness; exit 1 when stale
 ```
 
-The math wiki regenerates the ledger automatically before every sweep via its
-`math/.wiki/wiki.py` hook (a `Wiki` subclass whose `update()` calls the same
-generator), so `wiki update --path math` keeps the view current.
+The ledger is regenerated explicitly, never as a side effect of a wiki sweep:
+run `tools ledger` after any claim edit and before `wiki update --path math`,
+and let `--check` catch a stale view at the gate.
 
 Lint every reference surface of the repository:
 
@@ -63,12 +67,27 @@ tools reflint --path .
 The linter checks that every relative markdown path reference resolves
 (including plain cross-root links between `math/` and `wiki/`), that every
 wikilink under the wiki roots (`math/`, `wiki/`, `helm/`) resolves to a page or
-asset, that generated files regenerate to an empty diff, and -- once `lean/`
-exists -- that every tier-2 claim's `lean:` declaration appears in
-`lean/Manifest.json` and every claim-surface declaration there belongs to a
-tier-2 claim. While `lean/` is absent the manifest check is skipped with a note
-on stderr. Findings print as `path:line: message` diagnostics; the exit code is
-the contract (0 clean, 1 findings).
+asset, that generated files regenerate to an empty diff, that approach-ladder
+entries under `math/` obey the door law (per-rung status vocabulary, one slug
+per ladder, no nested ladders under lead or route entries), and -- when `lean/`
+is present -- that the claim surface and `lean/Manifest.json` name each other
+exactly: tier-2 claims name manifest declarations, manifest claim-surface
+declarations belong to pinned claims whose status matches what was declared, and
+every kernel dependency the manifest records for a claim is disclosed in that
+claim's `depends_on` frontmatter. While `lean/` is absent the manifest check is
+skipped with a note on stderr. Findings print as `path:line: message`
+diagnostics; the exit code is the contract (0 clean, 1 findings).
+
+Gate the decimal displays of the math tree:
+
+```shell
+tools display-gate --path .
+```
+
+The gate scans every `.md` and `.py` file under `math/`, reports each parsed
+rational display with its original source line and exact direction, and verifies
+the registered repaired and irrational sites; exit 0 means every display is
+honest and every required site remains present and visible to the parser.
 
 Install the repo-local git hooks (the pre-push backstop):
 

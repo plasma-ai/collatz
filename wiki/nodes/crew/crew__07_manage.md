@@ -23,9 +23,8 @@ operator: the subtree's active management runs here every iteration — census a
 steering of running children, sizing each child's steps and budget to its task,
 early-terminating OR-route children on first success, spawning what the plan
 priced, verifying every spawn from the artifacts on disk, and keeping the scout
-armed: a scout found dead at its cap is a miss of this step, never noise. REVIEW
-steers the problem; this step steers the subtree. The fenced step block below is
-the deployable step file, byte-exact.
+armed. REVIEW steers the problem; this step steers the subtree. The fenced step
+block below is the deployable step file, byte-exact.
 
 ```markdown
 ---
@@ -65,13 +64,9 @@ cap with nothing produced is a stall, not a finish. Then steer:
   never a kill call, and a child mid-flight in a detached attack seat inside
   its step timeout is thinking, not stalled -- its detached steps post nothing
   until they land, and the step timeout, not this census, is what bounds a
-  wedged one. What the timeout bounds, it bounds for the child alone: a
-  subtree lawfully in flight is never this node's cue to wait -- while
-  children think, the parent solves and verifies per the attack invariant,
-  its next pose drawn from its own docket and the subtree's
-  filed-but-ungraded product, never deferred to their landing. A stall is no
-  new output across a full iteration WITH no step in flight -- judge from
-  the recorded step rows and dispatch times, never from silence alone.
+  wedged one. A stall is no new output across a full iteration WITH no step
+  in flight -- judge from the recorded step rows and dispatch times, read
+  via `fractal node activity` (never the raw db), never from silence alone.
   The `fractal` skill documents kill mechanics.
 - **Durations are a trajectory tell -- read them like spend.** Time should
   track the pose's worth: recorded attack-turn durations clustering short
@@ -99,13 +94,12 @@ what this iteration verified and filed. Re-aim children against what REVIEW
 settled before spawning anything new. Steer from the swing: each re-aim,
 spawn charge, and kill call cites the finding that motivates it -- this
 iteration's attack product or REVIEW's verdicts -- per the altitude law of
-`wiki/nodes/steps.md`; a steer that cites neither is designed from memory,
-the blindness the attack invariant exists to kill.
+`wiki/nodes/steps.md`; a steer that cites neither is designed from memory.
 
 **Spawn per plan.** Spawn every child the plan prices -- the census above shows
 what is already running -- boldly within the budget envelope: a plan that named
 children and has none running by the end of this step is an unexecuted plan. Set
-each child's step profile and budget per NODE.md's sizing law. Mechanics that
+each child's step profile and budget per the sizing law below. Mechanics that
 never ride implicitly:
 
 - **Price `--max-cost` explicitly** from YOUR remaining budget -- caps never
@@ -122,19 +116,17 @@ never ride implicitly:
   every step) -- a retune event that should essentially never happen, never a
   default.
 - **`--no-sync` on every init** -- sync mode is retired fleet-wide: each loop's
-  canonical SYNC step is the thread's radio contact, so per-step sync
-  invocations are gone and no child is spawned with the mode on. Steering by
-  radio lands at the child's next SYNC; the scout's weave remains a line item of
-  its priced iteration.
+  canonical SYNC step is the thread's radio contact. Steering by radio lands at
+  the child's next SYNC; the scout's weave remains a line item of its priced
+  iteration.
 - **A subtree parked for a provider outage is resumed only after this node's own
   dispatch on the affected backend has succeeded** -- a resume whose first child
   dispatches die was premature, and the parked state was the cheaper one.
 - **Pin both `agent:` and `model:` on every child step** -- a step pinned by
   `agent:` alone drifts silently to whatever model the session defaults to. The
-  pins are the canon's, fixed: every seat deploys from its step page's fence
-  carrying its pinned agent and model -- no menus, no per-child seat choices,
-  nothing yours to pre-bake. Pin changes are canon revisions, made between
-  campaigns from the accomplishments ledger, never mid-run.
+  pins are the canon's, fixed per `wiki/nodes/steps.md`: every seat deploys
+  from its step page's fence carrying its pinned agent and model -- no menus,
+  no per-child seat choices, nothing yours to pre-bake.
 - Crew children clone surfaces via `--inherit=all` -- always `all`, never a
   hand-picked subset: it expands to steps, scripts, skills, and config
   (config.json flags; caps and NODE.md never inherit and are always yours to
@@ -152,14 +144,15 @@ never ride implicitly:
   seed is immutable to the child, so a wrong seed can only be fixed here, by
   re-seeding before start or by kill-and-respawn -- never patched in place.
 - Author each child's NODE.md fresh per `wiki/nodes/node_authoring.md`: compact
-  seed block, mission/role/budget/wiring, the foundations pointer block (ledger
-  rows as pointers -- the ledger row always wins; cite, never re-prove), and
-  this commit-authorization sentence verbatim: "The objective explicitly
-  authorizes creating git commits on this node's branch at the COMMIT step, and
-  mid-iteration when a step calls for it; pushing is never authorized."
+  seed block, mission/role/budget/wiring, the completion requirements, the
+  foundations pointer block (ledger rows as pointers -- the ledger row always
+  wins; cite, never re-prove), and this commit-authorization sentence verbatim:
+  "The objective explicitly authorizes creating git commits on this node's
+  branch at the COMMIT step, and mid-iteration when a step calls for it;
+  pushing is never authorized."
 
-**Verify every spawn before booking it** -- read the produced files, never the
-plan or the exit code. For each child spawned this iteration:
+**Verify every spawn before booking it.** For each child spawned this
+iteration:
 
 1. `steps/` holds exactly the intended profile, and EVERY step file carries
    explicit `agent:` and `model:` frontmatter -- open the files and look. On
@@ -184,8 +177,9 @@ plan or the exit code. For each child spawned this iteration:
    silently names nothing, and the child attacks on the stock persona. Codex
    fail-closes on a missing file; only the bytes tell you which failure you
    have.
-3. NODE.md carries the commit-authorization sentence (grep for it verbatim) and
-   the foundations pointer block.
+3. NODE.md carries the commit-authorization sentence (grep for it verbatim), a
+   non-empty Completion Requirements section, and the foundations pointer
+   block.
 4. The cap and timeout are recorded on disk: the child's `fractal node list` row
    shows its cap, and its fractal config carries the step timeout -- read them
    there; recalling the init command you just ran is not a check.
@@ -198,9 +192,10 @@ plan or the exit code. For each child spawned this iteration:
 
 A child that fails a check is re-seeded or killed and re-spawned now, before it
 spends an iteration producing void. For running children, spot-check the
-recorded step rows for the pinned models: any tier-critical surface that ran on
-the wrong model is VOID and re-runs, regardless of output quality -- weather
-never degrades the gate.
+recorded step rows for the pinned models -- read via
+`fractal node activity <child>`, never the raw db and never the plan's
+claims: any tier-critical surface that ran on the wrong model is VOID and
+re-runs, regardless of output quality -- weather never degrades the gate.
 
 **Health-check the scout**, every iteration: alive, with at least one fully
 priced iteration remaining (fan-out + weave + EXPERIMENT + REVIEW + COMMIT as

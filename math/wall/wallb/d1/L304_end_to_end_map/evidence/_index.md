@@ -6,7 +6,7 @@ desc: |
   the pd-point form, the anchor extraction, the (x+1)-clock and the
   exact AF(i) telescope (Fractions), the m(n) fence sweep to 10^5
   (max m = 137 at n = 82411), climbers m = 1, anchored funding on
-  > 100 windows, H1 forcing and H2 pinch in exact integer form, and
+  over 100 windows, H1 forcing and H2 pinch in exact integer form, and
   the BL4 walk. Exact arithmetic in every verdict path.
 tags: []
 sources: []

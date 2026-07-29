@@ -18,11 +18,11 @@ updated: 2026-07-23T16:54:10Z
 
 [[g0_cycles/L118_joint_local_blindness/doors/closure_coupled_profile_constraint/_index|closure_coupled_profile_constraint/]]:
 Door (open): the residual object for profile constraints after joint-local
-blindness. Any constraint on realizable minima profiles must couple the cylinder
-class c(w) mod 2^n -- a 2-adic address -- to the Archimedean size of the forced
-solution rho(w)/D(w), across the single closure congruence D | rho plus the size
-window. No catalog identity and no local argument does this; the door is the
-question of what does.
+blindness. Any constraint on realizable minima profiles must couple the
+cylinder class c(w) mod 2^n -- a 2-adic address -- to the Archimedean size of
+the forced solution rho(w)/D(w), across the single closure congruence D | rho
+plus the size window. No catalog identity and no local argument does this; the
+door is the question of what does.
 
 ***
 

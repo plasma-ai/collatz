@@ -16,12 +16,13 @@ updated: 2026-07-23T21:07:18Z
 [[wall/sign_datum/L154_signed_term_stress_test/_index|..]]
 
 [[wall/sign_datum/L154_signed_term_stress_test/doors/open_input_families/_index|open_input_families/]]:
-Open door: the input families the stress test leaves genuinely open. (a) m-aware
-margin floors -- the typed gap itself, lower bounds Lambda > eta^(-K/m)-grade
-independent of the correction product; (b) the verified floor V as an input
-family, still standing and untested beyond its pricing appearances; (c) the
-windowed-format channel (L130's engine) as an input family, its in-format delta
-certified but never stress-tested as a missing input.
+Open door: the input families the stress test leaves genuinely open. (a)
+m-aware margin floors -- the typed gap itself, lower bounds Lambda >
+eta^(-K/m)-grade independent of the correction product; (b) the verified floor
+V as an input family, still standing and untested beyond its pricing
+appearances; (c) the windowed-format channel (L130's engine) as an input
+family, its in-format delta certified but never stress-tested as a missing
+input.
 
 ***
 

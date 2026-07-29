@@ -35,7 +35,7 @@ status: proved
 tier: 1
 depends_on: [L1, L3, L46, L119, L153, L183, L186, L224, L229, L230, L237, L238, L245, L337, L346, L349, L351, L375]
 created: 2026-07-23T21:30:00Z
-updated: 2026-07-23T21:34:35Z
+updated: 2026-07-29T00:34:26Z
 ---
 
 # g0_cycles/L367_rc0_statement
@@ -55,11 +55,18 @@ the dead Hercher and Christoffel ends) and the 2^74 - 1 verification purchase
 (one floor raise retiring the R* singleton, the m = 92 clearing threshold, and
 the all-upper subclass through m = 98). Both open.
 
-[[g0_cycles/L367_rc0_statement/evidence/_index|evidence/]]: Machine evidence for
-the RC-0 statement: Theorem E exhaustively, twin sign receipts, mod-4 pin,
+[[g0_cycles/L367_rc0_statement/evidence/_index|evidence/]]: Machine evidence
+for the RC-0 statement: Theorem E exhaustively, twin sign receipts, mod-4 pin,
 word-sum floor, K = 2 kill, the Christoffel coprimality sweep with its unique
 divisibility hit, the elementary D = +-1 closures, the slope envelope, and the
 R* dead-test certificate by exact rational log enclosures.
+
+[[g0_cycles/L367_rc0_statement/leads/_index|leads/]]: Leads of L367: the
+double-billed purchase — three links (the refereed Barina 2025 print of the
+2^71 floor, the joint G0-plus-L271 benefit ledger of the single 2^74 - 1
+procurement, L4's kernel-decide warrant-root ladder at L271's certified
+constants) compose the full justification story of the chapter's priced floor
+raise. Tier-0 by construction; one directory per idea.
 
 ***
 

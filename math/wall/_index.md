@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-07-24T05:10:00Z
+updated: 2026-07-29T05:23:09Z
 ---
 
 # wall
@@ -75,10 +75,11 @@ the sign split at the orientation cap, and the boundary of what cone-collapsed
 reader data can certify.
 
 [[wall/wallb/_index|wallb/]]: The mixed-scale signed-functional door: shapes
-that read multiple 2-adic scales with sign-dependent coefficients, run through a
-kill-first admission bar before any theory. Holds the connector and anchored-W2
-endgame stratum: the s5 bar verdict, the pre-payment ledger, and the anchored
-depth-law chain (AW, DL, UC).
+that read multiple 2-adic scales with sign-dependent coefficients,
+run through a kill-first admission bar before any theory. Holds the
+connector and anchored-W2 endgame stratum: the s5 bar verdict, the
+pre-payment ledger, the anchored depth-law chain (AW, DL, UC),
+and the adopted AM-3 arrival-mantissa lock (L402).
 
 [[wall/wallk/_index|wallk/]]: The wallk family: the skeptic program's engine and
 census terrain — level-k ancestry-rate engines with their exact Perron brackets

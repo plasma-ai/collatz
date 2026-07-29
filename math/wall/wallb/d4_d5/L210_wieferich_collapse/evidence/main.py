@@ -34,7 +34,7 @@ What this checks
    sweep linearity 2^{kd} == 1 + k b p^2 mod p^4 exact on
    consecutive k; every one of the d predecessor letter targets is
    realized and DIRECTLY verified by modular exponentiation (no
-   linearity trusted in the decision); the minimal witnesses are
+   linearity assumed in the decision); the minimal witnesses are
    exactly e_1 = 200246592 at (1093^2, 2, +1), 417672710 at
    (1093^2, 2, -1), 19148594400 at (3511^2, 2, +1), each
    congruence-certified (integrality + letter-target legs;

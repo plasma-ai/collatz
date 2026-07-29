@@ -37,8 +37,6 @@ expectation but proves nothing there.
 
 ***
 
-***
-
 One door is open and one is walled. The open door is a genuine
 mathematical question about wild primes; the walled door records
 why the law's own completeness at 2 cannot be converted into a

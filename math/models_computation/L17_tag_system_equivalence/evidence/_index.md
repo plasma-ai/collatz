@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:29:20Z
-updated: 2026-07-23T16:29:20Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L17_tag_system_equivalence/evidence

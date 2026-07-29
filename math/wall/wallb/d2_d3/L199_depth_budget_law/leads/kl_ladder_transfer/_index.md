@@ -1,0 +1,105 @@
+---
+name: wall/wallb/d2_d3/L199_depth_budget_law/leads/kl_ladder_transfer
+desc: |-
+  Open lead: the Krasikov-Lagarias-style backward-tree count that
+  the sporadic_deep_enders door names as its natural attack is
+  already built in the divergence area — L148/L149's root-uniform
+  predecessor floors (mod-27/mod-81 Perron certificates, exact
+  rational constants), L40's mod-9 fertility substrate, L130's
+  windowed booking for the root-comparable regime the sporadic
+  question lives in. The gaps are regime (fixed-root vs
+  root-comparable) and map (C vs T). Tier-0 lead material.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# wall/wallb/d2_d3/L199_depth_budget_law/leads/kl_ladder_transfer
+
+[[wall/wallb/d2_d3/L199_depth_budget_law/leads/_index|..]]
+
+***
+
+**Status: open.** The door names the style; the corpus already holds
+the machinery.
+[[wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index|The
+sporadic_deep_enders door — existence of deep-ending horizon windows
+at unbounded scale, open in both directions — names a
+Krasikov-Lagarias-style backward-tree count as the natural attack]],
+and that count is built and certified in the divergence area's
+ladder:
+[[g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the k = 3 rung —
+every root m not divisible by 3 has P_m(x) >= c_3 (x/m)^(149/256) for
+all real x >= m, a mod-27 congruence-cover Perron certificate with
+explicit certified rational constants]],
+[[g2_divergence/b1/L149_kl_ladder_rung4/_index|L149, the k = 4 rung
+lifting the exponent to 41/64 by the mod-81 class system — above
+Krasikov-Lagarias's untruncated k = 3 value]], both standing on
+[[g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40's
+base rung, the mod-9 fertility substrate — absolute constants, no
+exceptional roots, no convergence input]]. No b1/bx card is cited
+anywhere on this claim or its door — the door names the style, not
+the built cards — and this entry is the pointer.
+
+**Why the fit is exact.** By the parent claim's bijection, a
+deep-ending horizon window carries, for its own parity word, exactly
+one residue class mod 2^(k0+d) — length-k0 word plus endpoint
+congruence mod 2^d — and at the horizon every depth d >= 1 puts that
+class past the budget boundary, where the claim caps it at one
+sporadic member per scale. Whether the member exists is a
+least-representative event for the (word, endpoint-depth) class, and
+the census's 2^(n-1-d) heuristic is precisely one-member-per-class
+equidistribution over those classes. The rung floors count members of
+a root's preimage tree inside dyadic blocks; run with a deep endpoint
+as the root, they count exactly the population the sporadic question
+asks about — the two counts meet at the class-forced-versus-sporadic
+boundary that is the claim's own fence.
+
+**The gaps, stated.** The rungs are fixed-root: the floor
+c_k (x/m)^theta_k gains strength with x/m, so at a root comparable to
+the block — the endpoint within a bounded ratio of the members that
+must reach it, x/m = O(1) — it degenerates to a constant, and the
+sporadic question lives exactly there.
+[[g2_divergence/bx/L130_windowed_level3_engine/_index|L130's windowed
+ray-block booking — the ancestry floor c_w (x/s~)^gamma_w with
+gamma_w > 7/16, window P = 40, on hypotheses identical to the
+one-step engine — is the candidate format for that regime]], rather
+than L148/L149's fixed-root form. The second gap is the map: the
+rungs live on the charter map C, the horizon on the shortcut T (L130
+is abstract class-A in shortcut form), so the transfer owes the
+dictionary explicitly.
+
+**Literature.** Ilia Krasikov and Jeffrey C. Lagarias, *Bounds for
+the 3x+1 Problem using Difference Inequalities*, Acta Arithmetica 109
+(2003) 237-258 (arXiv:math/0205002), is the printed source of the
+style, held as
+[[library/collatz/analytic/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
+analytic shelf's Krasikov-Lagarias card — reference-only here: this
+entry spends the corpus rungs, not the paper's printed bounds]].
+Tier-0 context; it verifies nothing.
+
+**Chains toward.** The sporadic face is the one open flank of the
+c = 1 horizon kill: the parent corollary makes
+[[g0_cycles/L167_marf_no_decrease_certificate/_index|L167's
+JUMP_X1/JUMP_X recession directions — the climb-entry jump that kills
+every MARF template]] class-unrealizable at the horizon schedule, and
+[[wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the
+horizon non-closure repair, holds the estate's standing statement
+that the registered class-family closure does not transport to
+c = 1]]. Deciding the sporadic face either re-arms the jump
+directions sporadically against c = 1 or retires them at the horizon
+for good — either verdict closes the flank. Navigation only; nothing
+here moves standing.
+
+**Upgrade.** In order: (1) adapt the rung certificates to the
+root-comparable regime — the fixed-root form is vacuous at
+x/m = O(1), so the adaptation is a windowed booking in L130's format
+plus the explicit C-to-T dictionary; (2) run the door's calibration
+census at scales past n = 20 against the 2^(n-1-d) heuristic — the
+cheap probe pricing whether the count has the strength a re-arm
+needs. Either the adapted floor yields deep-enders at unbounded scale
+— the door's existence proof, and this entry promotes to a route — or
+the adaptation hits an obstruction, which files here so the door's
+named route carries its true price.

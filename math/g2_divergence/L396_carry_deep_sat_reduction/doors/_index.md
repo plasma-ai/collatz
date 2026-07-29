@@ -23,9 +23,9 @@ recorded-tier chain under the SAT half of the four-gap reduction.
 
 [[g2_divergence/L396_carry_deep_sat_reduction/doors/survivor_gate/_index|survivor_gate/]]:
 Open door: the reduction's second gate targets a survivor CLASS (R_S, Q_S,
-{s_2(x+1) <= S} all pass both fences -- uniqueness is refuted); the two fundable
-slots are the gate lemma and the sigma-indexed census statement. Design the gate
-against the class, not against R_S alone.
+{s_2(x+1) <= S} all pass both fences -- uniqueness is refuted); the two
+fundable slots are the gate lemma and the sigma-indexed census statement.
+Design the gate against the class, not against R_S alone.
 
 ***
 

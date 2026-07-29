@@ -114,7 +114,7 @@ same wall statement from opposite sides.
 
 **Honesty: what the bracket claims.** Only the pinned two-sided bracket
 rho*_3 in [1307498, 1307500]/10^6 is claimed. The search that produced
-the pinned certificate used floating point; nothing here trusts it --
+the pinned certificate used floating point; nothing here relies on it --
 every load-bearing inequality is re-verified exactly from the pinned
 integers, and the harness re-derives the transfer system itself from the
 BX algebra. The eps = -1 case is verified directly against the
@@ -147,7 +147,7 @@ against the ceiling's sharpness -- exhibit a member saturating Lemma S's
 2-Lipschitz bound at odd steps -- is walled: the saturation is
 Ax2-infeasible (see the door). The claim holds at tier 1: an
 independent fresh-context refutation campaign -- the filed statement
-matched to row b2_9 with every constant and certificate an exact
+matched to the row of record with every constant and certificate an exact
 restatement, the mod-27 system re-derived by hand (the 18-cycle, all
 nine O-enabled classes, the live set with its children, the lift-set
 partition, the negation intertwining including child-class negation

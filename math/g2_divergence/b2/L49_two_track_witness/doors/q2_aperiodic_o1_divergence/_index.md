@@ -46,8 +46,9 @@ arithmetic members
 ([[g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]], a
 Level-M theorem) but class-wide at any counting grade tight enough to
 be o(log N) -- which contains the O(1) subclass. (That class-wide
-exclusion is recorded in this area's extension suite, at author grade
-below this page's; the Level-M instance of the kill is L35's theorem.)
+exclusion is (beta-1) of the Tao-grade boundary capstone
+[[g2_divergence/b2/L437_tao_grade_boundary/_index|L437]]; the Level-M
+instance of the kill is L35's theorem.)
 
 **What survives, exactly.** An aperiodic-itinerary divergent member of
 the O(1) subclass is excluded by none of the above: the pigeonhole

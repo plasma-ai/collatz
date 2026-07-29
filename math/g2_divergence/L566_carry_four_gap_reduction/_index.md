@@ -95,7 +95,7 @@ depends_on:
   - L567
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T12:52:50Z
+updated: 2026-07-28T10:28:17Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction
@@ -113,13 +113,15 @@ deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
 integer power certificates; the quoted registry constants are named hypotheses,
 not re-derived. Exit 0 = green (~2 s).
 
-[[g2_divergence/L566_carry_four_gap_reduction/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[g2_divergence/L566_carry_four_gap_reduction/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
 carry-face reduction -- the undecidability compass pricing where
-machine reformulations place the +1, and its geometric sibling
+machine reformulations place the +1; its geometric sibling
 fence: no vertex-transitive, purely 2-3-symbolic machine exists
 (Eskin-Fisher-Whyte), so every good machine must carry the
-archimedean seat. Tier-0 by construction; one directory per
-idea.
+archimedean seat; and the amazing-matrix carry null, the
+literature null model for the G1 saturation frequency. Tier-0 by
+construction; one directory per idea.
 
 [[g2_divergence/L566_carry_four_gap_reduction/routes/_index|routes/]]: The claim's
 route folder: researched, actionable approaches to the four-gap reduction's

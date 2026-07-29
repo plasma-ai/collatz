@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 2 -- machine leg for Proposition J7 (rotation words,
+"""Machine leg for Proposition J7 (rotation words,
 complexity 2n: codings of irrational rotations by an interval [1-c, 1)
 with c not in Z + alpha*Z).
 

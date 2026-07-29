@@ -106,7 +106,8 @@ the open tight-class remainder -- whether the O(1)-slack tight class admits any
 divergent member at all, with its two faces (aperiodic spreading; non-split
 periodic divergence at Ax5-supplied depth) stated exactly.
 
-[[g2_divergence/b2/L437_tao_grade_boundary/evidence/_index|evidence/]]: Machine evidence for L437: exact log-nullity inputs (ghost-ray
+[[g2_divergence/b2/L437_tao_grade_boundary/evidence/_index|evidence/]]:
+Machine evidence for L437: exact log-nullity inputs (ghost-ray
 growth and partial sums), convention-bridge spot checks (C/T/Syr
 minima, odd-part containment), the S_W(m) full-grade facts at
 m in {3, 5} (partition, conjugacy, planted cycle, joint box error
@@ -181,7 +182,7 @@ CRT is made about it. The kill lemmas concern eventually periodic
 itineraries only; whether the O(1)-slack tight class admits ANY
 divergent member remains open, with two distinct faces recorded in the
 door (see doors/): aperiodic spreading, and non-split periodic
-divergence at Ax3-supplied depth -- (beta-1) consumes full depth
+divergence at Ax5-supplied depth -- (beta-1) consumes full depth
 k = ceil(log2 N), beyond Ax5's k <= (1/2) log2 N supply, and (beta-2)
 needs the split S = S0 + R with S0 separately tight.
 

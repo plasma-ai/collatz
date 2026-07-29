@@ -218,7 +218,7 @@ re-proved; FN's proof consumes TR-c's roads as given. L261's
 per-scale value caps, L242's dichotomy, and the arrival-atlas terrain
 are cited interpretively in the funnel reading only and carry no
 proof weight here. Witness families (the G4 deferral witness, the
-eng(t, 1) grid to t = 64, the 240-letter DEEPTOP stretch, the 39-bit
+eng(t, 1) grid to t = 64, the 250-letter DEEPTOP stretch, the 39-bit
 (1,1,0)^13 member) are finite engineered grids with caps stated on
 every evidence block.
 

@@ -26,7 +26,8 @@ definition-scan, the parameter-versus-member regression, the 36 exclusion cells,
 the K = 1 five-family census, twin transport, the (q, c)-uniform bijection and
 anchors, CRT shares, AP-tail instances; exit 0 iff all checks pass.
 
-[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/_index|verify/]]:
+Adopted keeper harness from the fresh-context whole-row
 verification of L560 (charged to refute; verdict
 refuted-as-stated): statement (iv)'s "the word<->class bijection
 is identical" is false — the 15 pairs of maps differ at s <= 4

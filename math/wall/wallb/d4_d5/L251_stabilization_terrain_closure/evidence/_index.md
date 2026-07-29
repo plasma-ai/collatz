@@ -23,8 +23,8 @@ Exact-integer verifier: Wieferich depths at the five small primes and at
 p^{max(0, k-w)} with exact minimality, kernel containment, the one-decision
 constancy, and the stall cut with the u*_p(+1) Theorem-W face -- the Corollary
 T reductions and verdicts at both Wieferich primes, fence-interior consistency
-at moduli up to 3511^9, and the 96-cell terrain-closure re-derivation. ~1 s
-quick, ~3 s full.
+at moduli up to 3511^9, and the 96-cell terrain-closure re-derivation. ~0.1 s
+quick and full.
 
 ***
 

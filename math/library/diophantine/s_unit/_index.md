@@ -28,9 +28,9 @@ Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
 points -- the general moving-target form of the gcd bound.
 
 [[library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf]]:
-Evertse-Schlickewei-Schmidt (2002): uniform bound on the number of nondegenerate
-solutions of linear equations in n variables from a multiplicative group of
-finite rank.
+Evertse-Schlickewei-Schmidt (2002): uniform bound on the number of
+nondegenerate solutions of linear equations in n variables from a
+multiplicative group of finite rank.
 
 [[library/diophantine/s_unit/stewart_2013_divisors_lucas_lehmer.pdf|stewart_2013_divisors_lucas_lehmer.pdf]]:
 Stewart (2013): the greatest prime factor of Lucas and Lehmer numbers grows
@@ -97,7 +97,7 @@ Bugeaud-Corvaja-Zannier gcd bound (factorization of 2^p' - 3^q').
 
 Jan-Hendrik Evertse, Hans Peter Schlickewei, and Wolfgang M. Schmidt,
 *Linear equations in variables which lie in a multiplicative group*,
-Ann. of Math. 155 (2002) 1-30 (author preprint from Evertse's Leiden
+Ann. of Math. 155 (2002) 807-836 (author preprint from Evertse's Leiden
 page; 33 pp.). For a subgroup Gamma of finite rank r in (K*)^n over a
 field of characteristic 0, the equation a1 x1 + ... + an xn = 1 has at
 most exp((6n)^{3n}(r+1)) nondegenerate solutions in Gamma — the

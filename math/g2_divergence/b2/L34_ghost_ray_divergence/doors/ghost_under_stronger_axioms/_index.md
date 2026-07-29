@@ -46,13 +46,16 @@ T-invariant, backward-closed, logarithmically thin divergent set", is
 unsatisfiable once backward-tree axioms BX(eps, 2) join Ax1-Ax3 -- S*
 fails the first backward-tree axiom at every ghost (no ghost has
 preimages in the required geometry), and the exclusion is class-wide,
-strictly stronger than the two arithmetic-members-only exclusions
-(2-adic integrality via
-[[g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]], and the
-o(log N)-tight counting refinement). Divergence witnesses above the BX
-rung must therefore abandon the sparse-ray shape entirely; the
-two-track relabeling mechanism (the L49 witness family) is the shape
-that survives every proven rung.
+strictly stronger than the arithmetic-members-only exclusion (2-adic
+integrality via
+[[g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]]) and
+the conditional tight-counting kill (the beta legs of
+[[g2_divergence/b2/L437_tao_grade_boundary/_index|L437]], which bite
+only where o(log N)-tight counting holds -- an input the class axioms
+do not supply). Divergence witnesses above the BX rung must therefore
+abandon the sparse-ray shape entirely; the two-track relabeling
+mechanism (the L49 witness family) is the shape that survives every
+proven rung.
 
 **Why dormant, not open or walled.** Nothing remains to decide on this
 claim: part (c)'s scope is stated honestly, and both extension

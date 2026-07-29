@@ -35,7 +35,7 @@ Verifies, in exact arithmetic (integers and rationals) throughout:
    bound (integer comparison after squaring) — the r >= 3 hypothesis
    is load-bearing.
 
-Runtime: ~4 s with --quick, ~40 s full (E <= 41, the 500,000 XOR
+Runtime: ~0.2 s with --quick, ~0.5 s full (E <= 41, the 500,000 XOR
 census, r = 5 at more moduli).
 """
 

@@ -119,7 +119,19 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
   (cert 3^41 < 2^65: L3 < 65/41 gives 1/(L3 - 1) > 41/24), and
   41/24 = 1.70833... < 1/(L3 - 1) so the direction is derivable. The
   plus-lane gloss "mean hop depth < 12/7" (S-dagger (a)) is the
-  derivable direction and stands.
+  derivable direction and stands. The constant met here is the
+  corpus-wide supercritical word-supply rate:
+  [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544(c)
+  certifies the strict bracket 1.7095 < 1/(L3 - 1) < 1.7096 by exact
+  integer power certificates — unconditional arithmetic, no margin
+  spent under its rider]]; the same rate is
+  [[g0_cycles/L116_sdw_ceiling_anatomy/_index|the lower edge
+  K > 1.7095 m of the residual window L116(C) leaves open after any
+  total tower kill]] and
+  [[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|the gap
+  floor g > (j - 1)/(L3 - 1) that L546(a) forces at expensive
+  down-windows]]. Naming edges, not inputs: an instrument beating
+  the rate on one front names its target shape on the others.
 - Secondary annotations, none load-bearing: the predecessor's
   deep-return hunt was structurally blind to terminal-depth-1
   returns (the return test ran after the depth cutoff); the blind

@@ -6,7 +6,7 @@ What this checks
 1. Table validation: all 14 rows of the D and D' parameter tables
    word-stepped against the raw 2-tag simulators on a grid of cone
    points (4 x 4 quick, 8 x 8 full) — the tables are checked, not
-   trusted.
+   assumed.
 2. (i) plain-affine D: the decrease system (11 decrease rows + 9
    nonneg = 20 constraints over 9 variables) is UNSAT; a Farkas
    dual is extracted and independently verified exactly.
@@ -39,7 +39,7 @@ Exact Fraction/integer arithmetic only; deterministic. Built on the
 shared ``tools`` harness; tables, encoding, simplex, and Farkas
 machinery live in util/affine.py. Exit 0 iff all checks pass.
 
-Runtime: ~1 s (--quick), ~2 s (default = full).
+Runtime: ~0.13 s (--quick), ~0.22 s (default = full).
 """
 
 import sys

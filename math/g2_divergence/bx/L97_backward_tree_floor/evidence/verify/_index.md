@@ -44,5 +44,5 @@ sets -- zero kills. The tree leg rebuilds the derived tree to depth
 14, beyond the primary evidence's 12, both signs, with all
 invariants.
 
-**Running it.** `python3 main.py` (<1 s on this box; the `--quick`
+**Running it.** `python3 main.py` (<1 s; the `--quick`
 flag is accepted and ignored; exit 0 = green).

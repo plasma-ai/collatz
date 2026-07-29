@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:08:47Z
-updated: 2026-07-23T17:08:47Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L184_cycle_subsum_nondegeneracy/evidence

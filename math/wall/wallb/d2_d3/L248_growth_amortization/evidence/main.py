@@ -44,8 +44,8 @@ The hop/read/constructor machinery below is a fresh trimmed
 re-derivation of the door-2 exact core, vendored per the evidence
 self-containment ruling.
 
-Runtime: --quick ~1 s (chains r <= 5, streamed s <= 500); full
-~8 s (chains r <= 16, streamed s <= 4001 + the end-to-end bridge).
+Runtime: --quick ~0.1 s (chains r <= 5, streamed s <= 500); full
+~0.8 s (chains r <= 16, streamed s <= 4001 + the end-to-end bridge).
 Exit 0 = all checks pass.
 """
 

@@ -56,8 +56,11 @@ On a finite integer window this computes exact reach sets. Window
 ceil(log2(139 * 100)) = 14. For any window integer n != 17 the halo
 law factors D = -139 (n - 17) with 139 odd, so the agreement is
 v2(n - 17) <= log2(n + 17) < 7 — far below threshold. Hence the
-reach set at depth 14 is exactly {17}, and each rotation of V
-reaches exactly its own orbit element (25, 37, 55, 82, 41, 61, 91, 136, 68, 34).
+reach set at depth 14 is exactly {17}, and each rotation of V whose
+orbit element lies in the window reaches exactly that element (25,
+37, 55, 82, 41, 61, 91, 68, 34); the rotation with fixed point 136
+sits outside (0, 100), and its reach set at depth 14 is empty
+(v2(n - 136) <= 7 for window n).
 
 ## R2: near-return classification
 

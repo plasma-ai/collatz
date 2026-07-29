@@ -16,12 +16,12 @@ updated: 2026-07-24T00:19:53Z
 [[wall/wallb/d1/L241_prepayment_ledger/_index|..]]
 
 [[wall/wallb/d1/L241_prepayment_ledger/doors/checkpoint_depth_tower/_index|checkpoint_depth_tower/]]:
-Open door: kill the checkpoint-depth tower — the persistent ledger-funded escape
-whose checkpoint depths grow linearly. The ledger does not kill it (the C-step
-budget holds with definite slack on the engineered tail-loud prefix); it lives
-in the named gap e2_8(iii), arrival-depth tracking at the expanding germ, with
-this claim's exact constants (delta*_B, the 5/3 escalation, the 2/3 checkpoint
-budget) as the reading any closure must beat.
+Open door: kill the checkpoint-depth tower — the persistent ledger-funded
+escape whose checkpoint depths grow linearly. The ledger does not kill it (the
+C-step budget holds with definite slack on the engineered tail-loud prefix); it
+lives in the named gap e2_8(iii), arrival-depth tracking at the expanding germ,
+with this claim's exact constants (delta*_B, the 5/3 escalation, the 2/3
+checkpoint budget) as the reading any closure must beat.
 
 [[wall/wallb/d1/L241_prepayment_ledger/doors/unresolved_density_band/_index|unresolved_density_band/]]:
 Open door: pd-windows with odd density at or above delta*_B and rising

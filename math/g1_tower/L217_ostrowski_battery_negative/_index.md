@@ -119,7 +119,7 @@ which is the sense in which this claim is proved.
 **How to verify.** Read [protocol.md](protocol.md) against the
 statement, then run `python3 evidence/main.py --quick` (~1 s:
 the full 98-table target battery, twin table, on-lattice discovery,
-and geography spot checks) or in full mode (no flag, ~5 s: adds
+and geography spot checks) or in full mode (no flag, ~3 s: adds
 the 404-table control ensemble, the exact C5 counts and z, the C6
 neighbor-clustered control groups, and the control-manifest counts and
 deficits). The evidence recomputes everything from first principles

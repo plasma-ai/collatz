@@ -21,16 +21,17 @@ updated: 2026-07-23T21:03:59Z
 Open door (gap R-d): does a level-1 model of (i)-(vii) PLUS the local per-class
 cap (viii) with sub-polynomial total count exist? The forced-collision identity
 kills the shunt-ray family and any same-parity-shunt variant; no (viii)-aware
-derivation certifying level-1 growth is known either. Either answer is progress.
-The parity-of-E-runs axis is eliminated by entailment (L132); the hunt narrows
-to the value/anchor channel.
+derivation certifying level-1 growth is known either. Either answer is
+progress. The parity-of-E-runs axis is eliminated by entailment (L132); the
+hunt narrows to the value/anchor channel.
 
 [[g2_divergence/realization/L88_shunt_ray_realization/doors/stationary_value_equality/_index|stationary_value_equality/]]:
 Open door (gap R-b): is gamma-model_k = gamma*_k for k >= 2 -- does the best
 stationary steered witness attain the game value? The candidate route is LP
-duality between the Bellman recursion of the split-adversary game and stationary
-schedules. The weak route (one schedule with certified spectral exponent < 1 per
-level) is delivered at k = 2 and k = 3; equality is open at every k >= 2.
+duality between the Bellman recursion of the split-adversary game and
+stationary schedules. The weak route (one schedule with certified spectral
+exponent < 1 per level) is delivered at k = 2 and k = 3; equality is open at
+every k >= 2.
 
 ***
 

@@ -26,8 +26,8 @@ stand at tier 0 (author-recorded).
 
 [[wall/foundations/L290_mahler_windows_level_blind/doors/tail_functional_survivors/_index|tail_functional_survivors/]]:
 Open door: the named survivors of the finite-window kill -- coefficient decay
-slopes (= residue levels via the L289 dictionary), full itinerary languages, and
-the empirical-limit statistics V(s). Any Mahler/Fourier foothold on the
+slopes (= residue levels via the L289 dictionary), full itinerary languages,
+and the empirical-limit statistics V(s). Any Mahler/Fourier foothold on the
 divergence problem must be a TAIL-functional rigidity statement in these
 quantities; finite windows are dead by this claim.
 
@@ -36,5 +36,5 @@ quantities; finite windows are dead by this claim.
 Two open doors, no walled ones -- the walls here ARE the claim.
 The survivors door records what the kill deliberately leaves alive
 (the tail functionals any future Mahler/Fourier attempt must live
-in); the estate-verification door records the standing trust demand
+in); the estate-verification door records the standing warrant demand
 for the L289/L290 pair.

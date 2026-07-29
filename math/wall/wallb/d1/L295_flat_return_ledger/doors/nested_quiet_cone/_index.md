@@ -38,8 +38,7 @@ column shape prices the coast.
 
 **The priced edge.** The first cross-certificate face of this
 residual is the re-certification quantum
-([[wall/wallb/d1/L296_recert_quantum/_index|L296]]): every FR0
-re-issue
+([[wall/wallb/d1/L296_recert_quantum/_index|L296]]): every FR0 re-issue
 costs the following segment three integer units on the 3O-vs-2N
 ledger at M = 2, which narrows the corridor at its live floor without
 closing this door.

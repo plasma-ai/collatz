@@ -37,8 +37,8 @@ decision does not depend on it.
 
 [[models_computation/L140_nonaffine_boundary_empty/doors/refute_the_shape_kills/_index|refute_the_shape_kills/]]:
 Open attack brief against both shape kills: re-derive F1-F3 and the
-key-periodicity reduction independently, re-realize the forced halving-cycle tie
-families with an independent stepper, probe the localization hand-off (does
+key-periodicity reduction independently, re-realize the forced halving-cycle
+tie families with an independent stepper, probe the localization hand-off (does
 every lex/piecewise-affine candidate really route through L138's boundary
 condition), and hunt for a shape-(a) secondary or shape-(b) cutoff that escapes
 the flat-tie instances. Recorded for a fresh-context verifier; no prior

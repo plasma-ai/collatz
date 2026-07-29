@@ -20,13 +20,13 @@ updated: 2026-07-24T07:22:46Z
 [[wall/wallb/excursion/L333_consumption_battery/evidence/_index|..]]
 
 [[wall/wallb/excursion/L333_consumption_battery/evidence/verify/leg_a_battery_reproduction.py|leg_a_battery_reproduction.py]]:
-independent battery reproduction: own backward BFS, forward letter reader, chain
-enumerator, shortcut map; P1-P4, N1, cleaning shifts; ~2 s.
+independent battery reproduction: own backward BFS, forward letter reader,
+chain enumerator, shortcut map; P1-P4, N1, cleaning shifts; ~2 s.
 
 [[wall/wallb/excursion/L333_consumption_battery/evidence/verify/leg_b_p1_short_circuit_and_break22.py|leg_b_p1_short_circuit_and_break22.py]]:
 original design: the swapped-slope diagonal comparison actually executed (fails
-every r <= 8 both signs), source pin on the repaired diagonals-first p1_law, and
-the break-at-22 ladder (B_1^+(22) = 43 < 44, B_1^-(r) = r); ~40 s.
+every r <= 8 both signs), source pin on the repaired diagonals-first p1_law,
+and the break-at-22 ladder (B_1^+(22) = 43 < 44, B_1^-(r) = r); ~40 s.
 
 ***
 

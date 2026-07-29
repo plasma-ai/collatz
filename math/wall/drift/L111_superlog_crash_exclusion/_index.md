@@ -78,7 +78,7 @@ display, and it is deliberately not folded into L63: statements never grow in
 place. A claim's verified statement is the exact object scrutiny covered; a
 strengthening -- even one the existing proof already yields -- is a successor
 claim with its own id and its own scrutiny, never an in-place edit that would
-inherit trust it was not examined for. The
+inherit a warrant it was not examined for. The
 [[wall/drift/L63_quantified_drift_floor/doors/sharpen_the_squeeze/_index|sharpen_the_squeeze]]
 door on L63 records the continuation from the other side.
 

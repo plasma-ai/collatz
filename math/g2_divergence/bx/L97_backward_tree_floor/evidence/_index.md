@@ -41,4 +41,4 @@ _proof.md Steps 1-3 (steering distance, branch types, unit labels,
 2^d disjoint counts, the 16^d size bound, and return paths without
 revisits), and checks the floor as the integer inequality
 (2 count)^4 s~ >= x on true ancestor sets decided by forward
-iteration. Exact integers throughout; ~0.2 s quick, ~0.4 s full.
+iteration. Exact integers throughout; ~0.2 s quick, ~1 s full.

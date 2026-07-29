@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-27T12:54:01Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallk/L563_mirror_calculus_package/evidence
@@ -76,6 +76,6 @@ of the `eps` split.
   witness `lambda`, the exact rational `Z`, and the fact that `theta = 0.35919`
   admits no certificate.
 
-`--quick` runs the same legs on shortened SI, LD, and general-`c_0` grids
+`--quick` runs the same legs on shortened SI, EP, LD, and general-`c_0` grids
 (~25 s); the full mode runs the grids above (~30 s). Both print every number
 the claim states.

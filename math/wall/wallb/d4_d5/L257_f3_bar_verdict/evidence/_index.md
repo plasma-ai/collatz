@@ -20,7 +20,7 @@ updated: 2026-07-24T04:21:06Z
 [[wall/wallb/d4_d5/L257_f3_bar_verdict/_index|..]]
 
 [[wall/wallb/d4_d5/L257_f3_bar_verdict/evidence/main.py|main.py]]: Fourteen-leg
-exact integer verifier (~7 s, `--quick` == full): the window population with
+exact integer verifier (~5 s, `--quick` == full): the window population with
 member <=> realized cell-exact on all 133 cells (87192 chains, strict-sense
 blocked count 0), the six per-chain integrity flags on all 6609 full-window
 chains, the published-anchor citation checks, the shift-identity cross-check

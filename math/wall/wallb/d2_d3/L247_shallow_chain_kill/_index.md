@@ -91,7 +91,8 @@ updated: 2026-07-27T22:49:04Z
 
 [[wall/wallb/d2_d3/_index|..]]
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_proof|_proof]]: Proof of the shallow-chain kill: alpha != 0 dies by L558's
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/_proof|_proof]]:
+Proof of the shallow-chain kill: alpha != 0 dies by L558's
 qualified slope rows; alpha = 0 dies by L559's shallow ledger against
 the backward construction, whose correctness (legality, stage
 invariant, dichotomy, no-3-deep, X4 trick) is proved here.
@@ -108,7 +109,8 @@ committed envelope; r = 12/16 starts reproduce the committed sha256 digests;
 live no-3-deep assertion; osc/r ceilings). Quick ~0.1 s (r <= 5); full ~0.8 s
 (r <= 16 + digests + the m = 4 +9/2 datum). Exit 0 = green.
 
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/_index|leads/]]: Leads on L247: durable observations about this row, one directory
+[[wall/wallb/d2_d3/L247_shallow_chain_kill/leads/_index|leads/]]:
+Leads on L247: durable observations about this row, one directory
 per lead, graded on filing, tier 0 by construction.
 
 ***
@@ -230,8 +232,9 @@ verification surface is priced honestly.
   constructor, r = 12/16 starts reproducing the committed digests,
   the no-3-deep lemma asserted live.
 - [x] Adversarially hardened: full-contract review and fresh-code
-  confirmation with beyond-envelope probes (r = 20, n0 = 2^300) are
-  survived attack surfaces; no prior scrutiny transfers as tier.
+  confirmation with beyond-envelope probes (r = 20 at n0 = 2^60;
+  r = 6 at n0 = 2^300) are survived attack surfaces; no prior
+  scrutiny transfers as tier.
 - [ ]
   [[wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index|margin_events]]
   — fence F-a, the one theory gap: prove H_Fa by controlling bumped-itinerary

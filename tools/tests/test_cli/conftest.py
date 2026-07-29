@@ -30,23 +30,6 @@ def tools_binary() -> str:
     return result
 
 
-@functools.cache
-def wiki_binary() -> str:
-    """Resolve the installed ``wiki`` console script, venv-first.
-
-    The wiki-hook suite drives the real ``wiki`` CLI against a scratch
-    math root; skips (never fails) when plasma-wiki is not installed.
-    """
-    # resolve beside the running interpreter first
-    executable = pathlib.Path(sys.executable)
-    result = shutil.which('wiki', path=f'{executable.parent}')
-    if result is None:
-        result = shutil.which('wiki')
-    if result is None:
-        pytest.skip('wiki console script is not installed')
-    return result
-
-
 def run_tools(
     cwd: pathlib.Path,
     *args: str,
@@ -57,21 +40,6 @@ def run_tools(
         cwd=cwd,
         capture_output=True,
         text=True,
-    )
-
-
-def run_wiki(
-    cwd: pathlib.Path,
-    *args: str,
-    env: dict[str, str],
-) -> subprocess.CompletedProcess:
-    """Run the installed ``wiki`` CLI in ``cwd`` under ``env``, capturing output."""
-    return subprocess.run(
-        [wiki_binary(), *args],
-        cwd=cwd,
-        capture_output=True,
-        text=True,
-        env=env,
     )
 
 

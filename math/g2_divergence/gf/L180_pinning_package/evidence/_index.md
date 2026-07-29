@@ -38,6 +38,6 @@ never touches, every window stream recurrently returning to v_2 = nu. Exit
 ***
 
 Run `python3 main.py` (full, ~0.5 s) or `python3 main.py --quick`
-(~0.3 s); exit 0 = green. The docstring's "What this checks" list is
+(~0.2 s); exit 0 = green. The docstring's "What this checks" list is
 the check-by-check contract; every mechanism named in _proof.md is
 exercised on all six covered systems.

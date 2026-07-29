@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-07-27T18:42:06Z
+updated: 2026-07-28T13:04:11Z
 ---
 
 # collatz
@@ -24,13 +24,13 @@ laws.
 
 [[canon_friction|canon_friction]]: The standing register of where the canon
 chafes: ceremony that costs more than it buys, fences that mis-fit the work,
-laws that fight the docket, and tooling whose defaults fail closed. Entries are
+laws that fight the docket, and tooling whose defaults misfire. Entries are
 pruned as the canon absorbs them.
 
 [[integration_gate|integration_gate]]: The mechanical screen a lane candidate
 passes before it reaches the integration branch: the seven checks, what BLOCK,
-FLAG and BASELINE mean, true-target-delta attribution across cross-merges, the
-verdicts the screen cannot reach, and the merge facts a reader needs before
+FLAG and BASELINE mean, rehearsed-target-delta attribution across cross-merges,
+the verdicts the screen cannot reach, and the merge facts a reader needs before
 treating a BLOCK as a defect.
 
 [[lean_authoring|lean_authoring]]: Mechanics of authoring claim folders under
@@ -50,7 +50,7 @@ cluster specifics see lean_wall_windows.
 [[lean_wall_windows|lean_wall_windows]]: The windowed level-3 format vocabulary
 in the Wall Lean corpus: what the L175 claim folder carries as shared `namespace
 Collatz` leaves, the dedup/de-privatization decisions, and the build gotchas
-future masons of this cluster (an eventual L160 owner, lane-2 siblings) need.
+future masons of this cluster (an eventual L160 owner and its siblings) need.
 
 [[math_authoring|math_authoring]]: Mechanics of authoring claim pages under
 math/ with the wiki CLI: name normalization, link forms, generated stubs,
@@ -60,12 +60,13 @@ law); this page is the tooling how-to.
 [[nodes/_index|nodes/]]: The node canon: the authoring rules every future
 NODE.md inherits (node_authoring), the commissioning taxonomy (node_types), the
 step doctrine (steps), the verifier charter (verify), the per-role charters and
-step canons (area_manager, crew, scout), and the fenced agent instructions
-(codex_math_instructions).
+step canons (area_manager, crew, scout, steward), the scout fan-out skill
+(workflow), and the fenced agent instructions (codex_math_instructions).
 
 [[tools|tools]]: The shared Python layer: what tools/ provides (maps, orbit
-calculus, exact arithmetic, the evidence harness), the ledger generator and
-reference linter contracts, and how evidence code builds on them.
+calculus, exact arithmetic, the evidence harness), the ledger generator,
+reference linter, display gate, and hook installer contracts, and how evidence
+code builds on them.
 
 [[weaving|weaving]]: The weaving contract: how a labeled edge is written into
 the corpus, what its label owes, where an edge may and may not live, the roadmap

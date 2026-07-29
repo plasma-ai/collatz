@@ -121,6 +121,6 @@ The excursion reduction — B_1^+(r) = 2r for all r iff every
 excursion of length l has letter sum >= 2l — follows from the
 excursion decomposition theorem EX0 of
 [[wall/wallb/excursion/L297_excursion_ledger/_index|L297]], where
-it is proved as a corollary. Its dated resolution (negative at
+it is proved as a corollary. Its resolution (negative at
 r = 22, both sides failing together, the iff intact) is recorded in
 the statement bracket.

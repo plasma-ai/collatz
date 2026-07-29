@@ -28,8 +28,6 @@ opposite-truth witnesses, and the O2 wild-prime sweep to p <= 59.
 
 ***
 
-***
-
 Run `python3 main.py` (full) or `python3 main.py --quick`. Exact
 integer arithmetic only; deterministic; exit 0 = green. Measured
 runtimes: ~0.1 s quick, ~0.3 s full.

@@ -43,7 +43,7 @@ What this checks
    the lift-set partition.
 
 Exact integer/Fraction arithmetic only; no floats (the search that
-produced the pinned vectors used floats and is NOT trusted -- every
+produced the pinned vectors used floats and is NOT relied on -- every
 load-bearing inequality is re-verified from the pinned integers).
 Deterministic. Exit 0 iff all checks pass.
 

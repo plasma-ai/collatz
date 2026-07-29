@@ -3,13 +3,14 @@ name: models_computation/L139_tie_forcing_theorem/doors
 desc: |
   Doors of L139: the refute_tie_forcing attack brief (off-grid
   structural probes and a complete disjunct-enumeration LP search
-  for a strict per-residue-affine survivor, recorded for a
-  fresh-context verifier) and the collapse_all_rates strengthening,
-  walled by the machine-checked weakness example A(n) = n [3 | n].
+  for a strict per-residue-affine survivor, both executed by the
+  fresh-context campaign; walled) and the collapse_all_rates
+  strengthening, walled by the machine-checked weakness example
+  A(n) = n [3 | n].
 tags: []
 sources: []
 created: 2026-07-23T17:32:37Z
-updated: 2026-07-23T17:32:37Z
+updated: 2026-07-29T04:26:10Z
 ---
 
 # models_computation/L139_tie_forcing_theorem/doors
@@ -28,12 +29,15 @@ by the machine-checked example on the claim's evidence.
 Attack program against L139 and its Corollary S: structural re-verification of
 the proof's objects at moduli off the author grid, and a complete
 disjunct-enumeration LP search for a strictly T-monotone per-residue-affine
-survivor at P = 4 and P = 8 with honest eventually-semantics. Every structural
-probe agrees with the proof; the claim page's evidence folds the off-grid moduli
-in. The LP attack awaits an independent re-run.
+survivor at P = 4 and P = 8 with honest eventually-semantics. Both designs
+executed by the fresh-context campaign: every probe agrees (the evidence folds
+these moduli in); the LP search is empty at P = 4 and P = 8. Walled; reopens on
+a SAT pattern or an off-grid probe failure.
 
 ***
 
-The attack brief is open (recorded for a fresh-context verifier);
-the strengthening is walled by an explicit counterexample. Neither
-door conditions the theorem, whose proof stands on its own.
+Both doors are walled: the attack program by the fresh-context
+campaign's execution of both designs (every probe agrees; the LP
+search is empty at P = 4 and P = 8), the strengthening by an
+explicit counterexample. Neither door conditions the theorem,
+whose proof stands on its own.

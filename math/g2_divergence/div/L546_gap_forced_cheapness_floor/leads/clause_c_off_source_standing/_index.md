@@ -63,8 +63,7 @@ separate deliverable:
 
 **Fence.**  Neither construction touches the mathematics of clauses
 (a), (b), (d), (e) or (f), and neither says anything about Collatz
-divergence.  A separate defect of the proof page, filed here so it is
-not lost: section 8's scope audit asserts that the proof "invokes no
-analytic clause of L341" while section 5 quotes L341(vi), and the
-proof's preamble discloses only the L341(iv) use and places it in
-part 4, where both uses are in fact in section 5.
+divergence.  The proof page carries the same two L341 uses in its
+section 5, disclosed in its preamble and its section 8 scope audit;
+a re-authoring of clause (c) under construction 2 edits that section
+in the same motion.

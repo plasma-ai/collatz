@@ -20,9 +20,10 @@ updated: 2026-07-23T22:07:41Z
 Door (walled): the many-move delta-lattice hunt -- exact MITM window
 optimization of |rho mod D|/D over sliding windows of |T| pairwise non-adjacent
 double-2 sites, at rungs k = 971, 15601, 190537. Calibrated negative: certified
-window optima track the information floor D/3^|T| at distribution level, with no
-onset of concentration as D grows from 1530 to ~302,000 bits; lattice reduction
-is structurally out (far-CVP: box optimum ~ D 3^-|T| far above lambda_1).
+window optima track the information floor D/3^|T| at distribution level, with
+no onset of concentration as D grows from 1530 to ~302,000 bits; lattice
+reduction is structurally out (far-CVP: box optimum ~ D 3^-|T| far above
+lambda_1).
 
 ***
 

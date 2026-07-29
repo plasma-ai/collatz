@@ -24,7 +24,7 @@ Walled by the claim's own proof -- the brick is a theorem; the hunts
 are re-armed in the claim's evidence.
 
 **The approach.** Attack (i)-(iii) with independent implementations,
-trusting nothing from the claim's own machinery. Four hunts. (1) Height
+relying on nothing from the claim's own machinery. Four hunts. (1) Height
 spectrum: recompute H = v2(c - xi') over ALL ordered pairs of distinct
 germ points of the three cycles and hunt a pair breaking H_max = 5 at
 (-5, -37). (2) Lock-in: fuzz integer entries at every phase of every

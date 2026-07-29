@@ -18,7 +18,8 @@ updated: 2026-07-27T14:23:37Z
 
 [[g2_divergence/b1/L9_bad_set_structure/leads/_index|..]]
 
-[[g2_divergence/b1/L9_bad_set_structure/leads/erdos_ternary_pretest/evidence/_index|evidence/]]: Machine support for the lead's pre-test protocol: the CALIBRATE
+[[g2_divergence/b1/L9_bad_set_structure/leads/erdos_ternary_pretest/evidence/_index|evidence/]]:
+Machine support for the lead's pre-test protocol: the CALIBRATE
 clause's finite calibration, reconstructing the base-3 digits of
 2^n by two independent exact integer methods for every exponent
 through 10^4 and checking that the digit-2-free exponent set is
@@ -73,7 +74,7 @@ non-realization instrument for the never-dip class consumes spend,
 it must clear exactly one of the first two clauses; the third fixes
 the finite calibration.
 
-1. **DECIDE.** Run the instrument on the b-free Erdős flagship,
+1. **DECIDE.** Run the instrument on the b-free Erdos flagship,
    whose dynamics is pure multiplication by 2 with no additive
    constant and whose digit-avoidance set has dimension about 0.63,
    against the never-dip range [0.926, 0.950]. It must settle the

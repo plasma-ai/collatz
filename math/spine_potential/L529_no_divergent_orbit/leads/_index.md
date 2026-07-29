@@ -18,14 +18,14 @@ updated: 2026-07-27T00:12:28Z
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
 
-[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Open lead: the forward-dynamics frame for divergence -- on Z_2
-both twins are measure-preserving exact endomorphisms, type II_1
-(the 3 is 2-adically invisible); adjoining the archimedean place
-makes it type III_1 flavored; the exact skew product over the
-shortcut map preserves Haar x e^{-t}dt because E[a] = 1 (Kesten
-kappa = 1). Divergence is a marked-lattice orbit escaping
-against the a.e. drift; the frame carries the Aaronson/Atkinson
-fences and the L30-grade quarantine.
+[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]:
+Open lead: the forward-dynamics frame for divergence -- on Z_2 both twins are
+measure-preserving exact endomorphisms, type II_1 (the 3 is 2-adically
+invisible); adjoining the archimedean place makes it type III_1 flavored; the
+exact skew product over the shortcut map preserves Haar x e^{-t}dt because E[a]
+= 1 (Kesten kappa = 1). Divergence is a marked-lattice orbit escaping against
+the a.e. drift; the frame carries the Aaronson/Atkinson fences and the
+L30-grade quarantine.
 
 ***
 

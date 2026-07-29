@@ -175,6 +175,16 @@ aperiodicity, so nothing here contradicts the known 3n-1 cycles, and no
 sign-blind proof of any full conjecture is attempted -- this is a word-stratum
 exclusion.
 
+**The same word in models_computation.** The gamma = 0 member of the
+fenced family is, letter for letter, the driving word of
+[[models_computation/L47_survival_sturmian_cocycle/_index|L47, the
+survival Sturmian cocycle: its clause (i) word -- the characteristic
+Sturmian word of slope log_3 2 -- is W_0 shifted by one index
+(s_{j+1} = W_0(j)) at m = 3]], where the same schedule generates the
+never-dip survival counts rather than pricing orbit tails. Different
+questions on one word; same-object navigation only, and neither lane
+consumes the other.
+
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L362 as the closed fence sentence of its z lane: the zK question
 settled outright on both signs without the M1/M2/M3 hypotheses]].
@@ -237,9 +247,12 @@ deep as that claim's verification tier.
    supplier row lifts the plus side's assurance to this claim's own
    tier.
 2. [[g2_divergence/z/L362_zk_fence_sentence/doors/effective_face/_index|effective_face]]
-   -- discharge M1 (the single named hypothesis for the canonical core) via the
-   route carried on
-   [[g2_divergence/z/L363_rotation_constant_budget/_index|L363]].
+   -- cash M1 (the single named hypothesis for the canonical core): its lemma
+   package is verified at
+   [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 (tier 1
+   on its page)]], so the route carried on
+   [[g2_divergence/z/L363_rotation_constant_budget/_index|L363]] owes a
+   statement of record, not new mathematics.
 3. [[g2_divergence/z/L362_zk_fence_sentence/doors/m3_bypass_receipt/_index|m3_bypass_receipt]]
    -- press the full-family legs on L363's M3 door if the effective face is to
    cover every intercept.

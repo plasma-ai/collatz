@@ -33,7 +33,7 @@ Exact integer arithmetic only; deterministic, no sampling, no
 floats. Built on the shared ``tools`` harness (Checker transcript,
 standard --quick flag).
 
-Runtime: ~0.05 s (--quick), ~0.6 s (default = full).
+Runtime: ~0.07 s (--quick), ~0.09 s (default = full).
 """
 
 import sys

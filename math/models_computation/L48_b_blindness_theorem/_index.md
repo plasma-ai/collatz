@@ -53,7 +53,7 @@ status: proved
 tier: 1
 depends_on: [L47]
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-28T10:52:54Z
 ---
 
 # models_computation/L48_b_blindness_theorem
@@ -79,11 +79,15 @@ disjointness with its k = 1 and m = 5 scope boundaries, the never-dipping
 T_{3,-1} cycle, exhaustive rho <= 0 for b = -1, and two mutation-falsifiability
 legs. Exact integer arithmetic; quick ~0.1 s, full ~0.4 s.
 
-[[models_computation/L48_b_blindness_theorem/leads/_index|leads/]]: Leads of L48: the mean-blindness brick -- the theorem's blindness
+[[models_computation/L48_b_blindness_theorem/leads/_index|leads/]]:
+Leads of L48: the mean-blindness brick -- the theorem's blindness
 run three levels up the amenable toolbox (invariant means,
 characters, twisted spectra), the sign-is-cone-data law with its
 binding naming caution, and the exemption clause re-pointing the
-amenable toolbox at L261's (R-b).
+amenable toolbox at L261's (R-b) -- and the orbit-equivalence
+blindness level: by Dye and Connes-Feldman-Weiss the quarantined
+measured dynamics sits in the unique hyperfinite class, fencing
+every orbit-equivalence-level instrument.
 
 ***
 
@@ -121,6 +125,17 @@ what a counting structure can express (the survival cocycle computes
 the same numbers for both signs). They share the conjugation identity
 of clause (ii) and the same falsifying cycle, and this page's (iii)
 is the counting-side shadow of L143's fixed-point argument.
+
+**Relation to the wall-side twin transport.** Clause (ii)'s shape --
+per-sign sets exchanged by exact negation, counts equal, the sets
+themselves distinct -- recurs at the wall's repaired terminal row:
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571's clause
+(iv) transports every AP-layer exclusion price to the (3, -1) twin
+bijectively with residues negated and counts unchanged, and narrows
+its refuted predecessor's "identical" wording to per-(q, c)
+bijectivity]] -- the counting-side pattern this clause records at
+theorem grade; a corroborating edge, a dependency in neither
+direction.
 
 **Area frame.** [[models_computation/_index|The models_computation
 chapter frames the sign discipline this claim legislates: the

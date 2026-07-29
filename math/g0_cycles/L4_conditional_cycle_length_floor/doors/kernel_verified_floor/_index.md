@@ -1,13 +1,13 @@
 ---
 name: g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor
 desc: |
-  Open door: replace the program-trust convergence floor in this
+  Open door: replace the program-reliance convergence floor in this
   claim's premise with a kernel-verified one. A chunked
   kernel-decide pattern (census checker + proved soundness chain +
   strong induction, no mathlib, no native_decide) is landed at
   H(2^20) grade in its source campaign; its priced ladder reaches a
   kernel floor near 2^48 — below the unverified 2^71/2^74 sweeps,
-  but of strictly higher trust grade than any floor this claim can
+  but of strictly higher warrant grade than any floor this claim can
   cite.
 tags: []
 sources: []
@@ -23,12 +23,12 @@ updated: 2026-07-23T23:01:20Z
 ***
 
 **What it buys this claim.** The m >= 92 clause consumes a
-verification floor at program-trust grade (C++ sweeps; the
-program-trust rider is explicit in _proof.md). No kernel-verified
+verification floor at program-reliance grade (C++ sweeps; the
+program-reliance rider is explicit in _proof.md). No kernel-verified
 Collatz convergence floor exists anywhere; this door's route
 produces one — "every 1 <= n < N reaches 1" as a genuine kernel
 theorem — so the floor premise, at whatever height the ladder is
-funded to, stops being the weakest link in the trust chain.
+funded to, stops being the weakest link in the warrant chain.
 
 **The landed pattern (source campaign, recorded).** A standalone
 Lean module: census checker plus a proved soundness chain plus a

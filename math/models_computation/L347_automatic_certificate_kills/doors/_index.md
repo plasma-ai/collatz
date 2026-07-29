@@ -22,10 +22,10 @@ updated: 2026-07-23T21:28:02Z
 [[models_computation/L347_automatic_certificate_kills/doors/modulo_base_architecture/_index|modulo_base_architecture/]]:
 Dormant. The certificate-direction reopening: search U_total = B u U with B = D
 u D^2 u ... u D^r an exact regular base (seed holds by construction) and U a
-small searched tail. Sound both ways: any P1 certificate contains B, so modulo-B
-UNSAT at size N also kills the plain N-state class. Recorded: N = 3 and N = 4
-tails UNSAT at threshold 2^16 with r = 1; the live search is N = 6..16, r = 2..4
-— a surviving candidate would be a G0 proof.
+small searched tail. Sound both ways: any P1 certificate contains B, so
+modulo-B UNSAT at size N also kills the plain N-state class. Recorded: N = 3
+and N = 4 tails UNSAT at threshold 2^16 with r = 1; the live search is N =
+6..16, r = 2..4 — a surviving candidate would be a G0 proof.
 
 [[models_computation/L347_automatic_certificate_kills/doors/n4_window_reverification/_index|n4_window_reverification/]]:
 Dormant. Re-establish the twelve N = 4 window verdicts (m in [39, 51), full
@@ -36,9 +36,9 @@ search over complete 4-state machines (sound pruning inherits the enumeration
 warrant grade). Acceptance bar stated in place.
 
 [[models_computation/L347_automatic_certificate_kills/doors/n5_window/_index|n5_window/]]:
-Open. The N = 5 uniform kill: window [40, 100) (sixty residues,
-Lambda = lcm(1..5) = 60) is fixed by Theorem P, but the word system sits in a
-hard-SAT regime; partial windows prove nothing (residue subtlety). Ways in: SAT
+Open. The N = 5 uniform kill: window [40, 100) (sixty residues, Lambda =
+lcm(1..5) = 60) is fixed by Theorem P, but the word system sits in a hard-SAT
+regime; partial windows prove nothing (residue subtlety). Ways in: SAT
 portfolio, symmetry-broken pruned enumeration, or a Lambda-reduction lemma.
 Compute-bound, not idea-bound; the family frontier is bracketed in [5, 16].
 
@@ -56,9 +56,9 @@ Open. Any impossibility proof uniform in the threshold must find obligations
 that are neither threshold-straddling (a 16-state machine satisfies the whole
 instrumented family; verdicts encode one structural bit) nor shared-suffix
 fooling (empty where enumerated at high thresholds). The named candidate:
-inductivity chains — (b)-closure obligations with conditional antecedents, where
-the N >= 5 hardness empirically lives. Carries the corrected scoping of the
-refuted 16-state saturation claim.
+inductivity chains — (b)-closure obligations with conditional antecedents,
+where the N >= 5 hardness empirically lives. Carries the corrected scoping of
+the refuted 16-state saturation claim.
 
 ***
 

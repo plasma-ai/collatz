@@ -29,7 +29,7 @@ Verifies, in exact integers and rationals (no floats):
    the hover-root reading S = x_0 Delta + 2^{p-k} N when the segment
    endpoint is the root state 2^k x_0 + N.
 
-Runtime: ~2 s with --quick, ~10 s full (wider grids, longer orbits).
+Runtime: ~0.2 s with --quick, ~1.5 s full (wider grids, longer orbits).
 """
 
 import random

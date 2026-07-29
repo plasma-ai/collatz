@@ -17,9 +17,9 @@ updated: 2026-07-25T11:39:33Z
 [[library/collatz/_index|..]]
 
 [[library/collatz/real_dynamics/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]]:
-Chamberland (1996): the entire extension f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi x)
-of the shortcut map -- the primary source of the smooth-flow family's central
-object.
+Chamberland (1996): the entire extension f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi
+x) of the shortcut map -- the primary source of the smooth-flow family's
+central object.
 
 [[library/collatz/real_dynamics/konstadinidis_2006_real_3x1.pdf|konstadinidis_2006_real_3x1.pdf]]:
 Konstadinidis (2006): a single continuous extension of the 3n+1 function to the

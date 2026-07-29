@@ -41,7 +41,8 @@ exactly (2/3)C1: the engine subset entails neither the face nor its additive
 constant. Not a full class-A member; full-class non-entailment OPEN. Proved
 (fenced); map: genuine eps-systems as label carriers.
 
-[[g2_divergence/bx/L71_counting_grade_nogo/_index|L71_counting_grade_nogo/]]: L71 (counting-grade no-go): nothing derivable from Ax1-Ax3, nor
+[[g2_divergence/bx/L71_counting_grade_nogo/_index|L71_counting_grade_nogo/]]:
+L71 (counting-grade no-go): nothing derivable from Ax1-Ax3, nor
 from Ax1-Ax3 + Ax-P, proves the model-internal bad set B_S null
 (natural or logarithmic density) or uniformly bounded below
 density 1: the two-track members S_W(m) of L49 satisfy every

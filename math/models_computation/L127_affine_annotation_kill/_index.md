@@ -228,4 +228,8 @@ planned for this claim.
 3. Replace the external Pillai input on the global level-set form with
    elementary in-tree arithmetic, starting from the fixed-weight fragment
    already in hand
-   ([[models_computation/L127_affine_annotation_kill/doors/pillai_conditional/_index|pillai_conditional]]).
+   ([[models_computation/L127_affine_annotation_kill/doors/pillai_conditional/_index|pillai_conditional]];
+   for the log2-3 rigs the door records the effective, non-elementary
+   discharge through
+   [[g1_tower/L328_rhin87_effective_measure/_index|L328's measure]] — the
+   elementary form and the other odd m remain the open part).

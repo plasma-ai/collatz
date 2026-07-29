@@ -16,16 +16,16 @@ updated: 2026-07-23T22:41:09Z
 
 [[wall/value_floors/L316_entry_germ_margin_law/doors/sharper_entry_floors/_index|sharper_entry_floors/]]:
 Strengthening any entry-read value floor past L316's envelope: walled by L316's
-own attainment and bar-rider clauses -- every pointwise improvement in (d, r) is
-falsified by an attainer, and every germ-blind improvement above the bar by a
-bar-rider.
+own attainment and bar-rider clauses -- every pointwise improvement in (d, r)
+is falsified by an attainer, and every germ-blind improvement above the bar by
+a bar-rider.
 
 [[wall/value_floors/L316_entry_germ_margin_law/doors/truncation_bite/_index|truncation_bite/]]:
 Classifying the class solutions below L316's attainment truncation: the two
-algebraic families (plus root -1, minus root the pole) exist at every r; whether
-they are the ONLY sub-threshold class solutions is verified to r = 20 and open
-in general. Dormant -- the truncation itself is exact and proved; nothing
-downstream consumes the excluded region.
+algebraic families (plus root -1, minus root the pole) exist at every r;
+whether they are the ONLY sub-threshold class solutions is verified to r = 20
+and open in general. Dormant -- the truncation itself is exact and proved;
+nothing downstream consumes the excluded region.
 
 ***
 

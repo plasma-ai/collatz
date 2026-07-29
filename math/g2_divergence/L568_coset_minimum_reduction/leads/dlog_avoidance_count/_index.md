@@ -5,7 +5,9 @@ desc: |
   NUMBER of small coset elements, so the windowed bound restates
   equivalently as discrete-log avoidance -- the dlogs of the few
   small elements avoid the wall-relevant windows. Relocates the
-  mystery from minimum size to dlog position. Tier-0 lead material.
+  mystery from minimum size to dlog position. Tier-0 lead
+  material, not probed; adoption reads the probed copy on L419's
+  ladder.
 tags: []
 sources: []
 status: open
@@ -28,6 +30,13 @@ rings, Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
 refinements -- upper bounds on the number of coset elements below y,
 nontrivial once the order of 2 mod D is a power of D (author-recorded
 at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4).
+
+**Pre-probe copy.** This copy predates the lead's bridge-pricing
+probe: the probed copy, with its transcribed anchor, named
+obligations (DL-DOMAIN, DL-POSITION, DL-ANCHOR), and evidence leg,
+rides L419's ladder at
+[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|L419's copy]],
+and adoption reads the probed copy, never this one.
 
 **The reformulation (equivalent).** Given |C ∩ [1, y]| <= E, the
 windowed statement becomes: the window violates the bound only if the

@@ -45,6 +45,22 @@ thresholds]]. The recorded
 alternative at 2^75 - 1 buys the same set at roughly twice the
 compute; the 2^74 - 1 line is the efficient frontier.
 
+**Riders on the same purchase.** The ledger above is not the whole
+buy. In this chapter,
+[[g0_cycles/L374_m92_free_kills/_index|L374 certifies every m = 94
+spine-window top below the line exactly (X*_j(94) < 2^74 - 1)]], so
+the same floor retires the whole m = 94 spine duty its ladder
+closures leave open. Across areas,
+[[g2_divergence/div/L271_taut_crash_absorption/_index|L271's
+basin-avoidance row form is parametric in a certified basin bound V
+throughout]]: its slack-floor row R3 reads 3n + 1 > V * 2^D, it
+cites external verification records of exactly this class as its
+larger V inputs, and the (C1) semantics pin — falls-below-start
+composing to converges-to-1 below the floor — is the reaches-1
+reading a certified basin bound needs. The one purchase is therefore
+priced against both kills' benefit ledgers: the G0 targets above,
+and the G2' rows that sharpen with V.
+
 **Cost model and status.** This is a verified-computation purchase
 (distributed convergence verification of the class that produced
 the current 2^71 floor), not new mathematics. It stays open until

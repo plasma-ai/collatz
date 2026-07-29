@@ -29,9 +29,9 @@ killers pinned to E <= 60 with the congruence-parity argument.
 
 [[wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/leg_c_own_census_engine.py|leg_c_own_census_engine.py]]:
 original design: fresh census engine re-deriving the LS partition + literal
-v_0-set bijection at every realized cell, LS-REC vs fresh INTO-u censuses, every
-pinned count, the underbid exhibit, the (6,8) guard, the (5,+1) block law, and
-the general-q counts; mutations bite.
+v_0-set bijection at every realized cell, LS-REC vs fresh INTO-u censuses,
+every pinned count, the underbid exhibit, the (6,8) guard, the (5,+1) block
+law, and the general-q counts; mutations bite.
 
 ***
 

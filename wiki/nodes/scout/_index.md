@@ -1,14 +1,15 @@
 ---
 name: nodes/scout
 desc: |
-  The scout step canon: the six step prompts (00-PREPARE through
+  The scout step canon: the seven step prompts (00-PREPARE through
   06-COMMIT) whose fenced blocks are the deployed step files,
-  plus the design that binds them — one persistent scout per node,
-  depth over polish, width from fan-out, the whole-iteration tranche.
+  plus the design that binds them — one persistent scout per
+  managing crew node, depth over polish, width from fan-out, the
+  whole-iteration tranche.
 tags: []
 sources: []
 created: 2026-07-24T21:07:58Z
-updated: 2026-07-26T01:27:57Z
+updated: 2026-07-28T13:03:55Z
 ---
 
 # nodes/scout
@@ -51,15 +52,17 @@ parent steers by, and files the durable material into the target claims' leads/
 and routes/ folders per the anatomy ladder.
 
 [[nodes/scout/scout__06_commit|scout__06_commit]]: The closing step of the scout
-loop — kill leftover compute, prove the graded ledger whole, commit it, and
-radio the parent the graded top leads with whole-tranche budget arithmetic.
+loop — kill leftover compute, prove the graded ledger whole, commit it, post the
+one-line outbox liveness update, and radio the parent the graded top leads with
+whole-tranche budget arithmetic.
 
 ***
 
-Every node spawns one persistent scout — the sole exception being a node that
-solves its target in the first iteration. The scout's job is to go deep —
-genuinely trying to solve, unpolished but never shallow — on creative ideas,
-far-reaching connections, and crazy theories, so the parent is saved from
+Every crew node that keeps MANAGE spawns one persistent scout — the sole
+exception being a node that solves its target in the first iteration; leaves and
+stewards spawn nothing and carry no scout of their own. The scout's job is to go
+deep — genuinely trying to solve, unpolished but never shallow — on creative
+ideas, far-reaching connections, and crazy theories, so the parent is saved from
 walking bad paths and steers by *graded* leads ("this route is live, I got to
 here"; "this dies at Y"). The scout is the tree's breakthrough-hunter: Collatz
 will fall only to true breakthroughs — arguments the problem has not yet met —
@@ -79,8 +82,8 @@ events, never noise: the parent re-arms a fresh tranche only against
 graded-and-consumed leads, retuning cadence and width per telemetry at each
 renewal, or deliberately retires the scout with its leads graded into the
 record. A scout found dead at its cap is a MANAGE miss on the parent. Scout
-spend is the tree's watch variable — a continuous fan-out on every node
-dominates quietly, governed by sleep cadence times survey width.
+spend is the tree's watch variable — a continuous fan-out on every managing crew
+node dominates quietly, governed by sleep cadence times survey width.
 
 The loop runs 00-PREPARE (fable-5, detached) → 01-SYNC (fable-5) → 02-PLAN
 (fable-5) → 03-SURVEY (fable-5 orchestrating the opus-5 ultracode fan-out) →

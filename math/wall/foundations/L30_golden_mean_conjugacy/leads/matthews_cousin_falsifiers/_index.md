@@ -1,18 +1,19 @@
 ---
 name: wall/foundations/L30_golden_mean_conjugacy/leads/matthews_cousin_falsifiers
 desc: |
-  Open lead: Matthews exhibits divergent trajectories of
-  generalized 3x+1 maps with regularity provably violating the
-  expected uniform distribution, and Matthews-Leigh give a provably
-  divergent trajectory over F_q[x] -- proved cousin counterexamples
-  to a.e.-to-pointwise transfer, strictly sharper than the
-  conjectural 5x+1 display. Hardens L30's quarantine with a citable
-  theorem in place of a heuristic display.
+  Open lead: the cousin falsifiers pin to verified citations --
+  Matthews-Watts 1984 (Acta Arith. 43: the a.e. model, strong
+  mixing on Z_d, conditional growth under uniform distribution
+  mod d) and Matthews-Leigh 1987 (J. Number Theory 25: provably
+  divergent F_q[x] trajectories whose regular behavior violates
+  the expected uniformity) -- a theorem-grade falsifier of
+  a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
+  display. The papers are absent and want acquisition rows.
 tags: []
 sources: []
 status: open
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-28T09:00:00Z
 ---
 
 # wall/foundations/L30_golden_mean_conjugacy/leads/matthews_cousin_falsifiers
@@ -25,18 +26,39 @@ updated: 2026-07-27T00:00:00Z
 
 **The falsifiers.** In the generalized 3x+1 category,
 almost-everywhere-to-pointwise transfer is FALSE at cousins, and
-provably so -- both assertions are pointers to check at corpus
-grade, not facts of record: Matthews exhibits divergent
-trajectories of generalized 3x+1 maps with "unexpected regularity,"
-provably NOT obeying the expected uniform distribution, and
-Matthews-Leigh (1987) give a provably divergent trajectory in the
-F_q[x] setting. Any proposed "typical orbit realizes the drift" or
+provably so. The two assertions now pin to distinct sources, each
+checked against the annotated bibliography on the corpus shelf and
+the publisher's abstract -- tier-0 context, not corpus-grade
+verification: Matthews-Watts supply the a.e. model, Matthews-Leigh
+the falsifier. Any proposed "typical orbit realizes the drift" or
 equidistribution-to-pointwise mechanism must fail on these examples
 or explain why not.
 
+**The pinned citations.** K. R. Matthews and A. M. Watts, "A
+generalization of Hasse's generalization of the Syracuse algorithm",
+Acta Arithmetica 43 (1984), 167-175 (MR 85i:11068): for the maps
+T(x) = (m_i x - r_i)/d on residue branches i mod d, IF a trajectory
+is unbounded AND uniformly distributed mod d THEN m_1 ... m_d > d^d
+and |T^(k)(m)|^{1/k} -> (m_1 ... m_d)^{1/d}/d; and T extends to Z_d,
+where it is strongly mixing, with almost every omega in Z_d
+equidistributed mod d^k for all k -- the a.e. model. K. R. Matthews
+and G. M. Leigh, "A generalization of the Syracuse algorithm to
+F_q[x]" (the publisher renders the title with "in F_q[x]"), J.
+Number Theory 25 (1987), 274-278 (MR 88f:11116): maps of the same
+shape on F_q[x] with PROVABLY divergent trajectories whose "regular
+behavior" does not obey the expected uniformity of distribution --
+the theorem-grade falsifier of a.e.-to-pointwise transfer, in place
+of the conjectural 5x+1 display. Supporting Markov-chain frame:
+G. M. Leigh, "A Markov process underlying the generalized Syracuse
+algorithm", Acta Arithmetica 46 (1986), 125-143 (MR 87i:11099). All
+three pin against
+[[library/collatz/surveys/lagarias_2003_annotated_bibliography_1.pdf|the
+shelf's Lagarias annotated bibliography, part I -- entries 123, 122,
+and 114 respectively]].
+
 **What this upgrades.** The corpus's present falsifier for
 a.e.-transfer instruments is conjectural: the believed-divergent
-5x+1 cousin displays (the cousin clause of
+5x+1 cousin displays (clause (vi) COUSIN DISPLAYS of
 [[wall/foundations/L31_divergent_boundary_conditions/_index|L31]];
 the cousin contrast on
 [[wall/foundations/L155_bounded_inventory_collapse/_index|L155]]).
@@ -46,16 +68,33 @@ not a belief. It hardens
 [[wall/foundations/L30_golden_mean_conjugacy/_index|L30]]'s own
 quarantine -- clause (v)'s discipline that no shift-side statistic
 supports a pointwise integer claim, with Z+ null for every relevant
-invariant measure -- with a citable counterexample category.
+invariant measure -- with a citable counterexample category. That is
+the chain toward G2': measure-channel discipline, fencing every
+a.e.-grade instrument on the divergence kill.
+
+**Secondary bridge.** Recorded nowhere else in the corpus: the
+Matthews-Leigh divergent trajectories are candidate raw material for
+the "no" side of
+[[wall/foundations/L29_divergence_dichotomy/doors/lambda_meets_z_plus/_index|L29's
+dormant lambda_meets_z_plus door, whose no-instance wants a
+consistent model of a divergent orbit whose odd terms escape every
+fixed residue tower]] -- a provably divergent trajectory with
+provably non-uniform residue behavior is exactly the kind of model
+that freedom needs, transplanted from F_q[x]. Navigation only: the
+setting differs, the door stays dormant under its own law, and
+nothing here answers its question.
 
 **Library state.** The corpus library holds only Matthews-Watts
 ergodicity, catalogued as an obstruction
-([[library/collatz/_index|the Collatz catalog]]); the
-divergent-example papers are absent and want acquisition rows.
+([[library/collatz/_index|the Collatz catalog]]), and the annotated
+bibliography that pins the entries above; the divergent-example
+papers themselves are absent and want acquisition rows.
 
 **Upgrade condition.** Verify the two Matthews sources at corpus
-grade. Then file with a falsifier table -- each in-corpus
-a.e.-grade instrument against whether it distinguishes the cousins
--- and add the library acquisition rows. Kill condition: if the
-cousins' non-generic distribution depends on features the charter
-map provably lacks, record that instead.
+grade -- the pinned citations locate them but do not meet this bar:
+acquire the PDFs, read the divergent-trajectory constructions. Then
+file with a falsifier table -- each in-corpus a.e.-grade instrument
+against whether it distinguishes the cousins -- and add the library
+acquisition rows. Kill condition: if the cousins' non-generic
+distribution depends on features the charter map provably lacks,
+record that instead.

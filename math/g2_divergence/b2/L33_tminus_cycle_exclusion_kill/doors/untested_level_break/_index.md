@@ -26,8 +26,8 @@ updated: 2026-07-23T20:36:25Z
 [_proof.md](../../_proof.md), a theorem; the sweep is corroboration).
 
 **The approach.** Lemma M's machine evidence checks the uniform
-word count exhaustively only at small depths (k <= 8) and small levels
-(j <= 2). A refuter conjectures the theorem is an artifact of the
+word count exhaustively only at small depths (k <= 9) and small levels
+(j <= 3). A refuter conjectures the theorem is an artifact of the
 tested range and hunts a break: a depth where some word is realized by
 more (or fewer) than 2^j residue classes, an offset table at j >= 2
 where the count skews, or a well-defined system whose offsets collide

@@ -32,7 +32,5 @@ no floats.
 
 ***
 
-***
-
 Run `python main.py` (--quick trims the ladder depth, cap tables,
 and scans). Exact arithmetic only; exit 0 means every check passed.

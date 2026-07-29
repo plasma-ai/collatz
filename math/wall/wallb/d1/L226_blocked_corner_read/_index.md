@@ -164,8 +164,8 @@ sign datum loudly instead of building on silently transported minima]].
 formula — integrality, exact letters, both numerators, the Phi
 transport, the gap, the germ coordinates, the staircase, the W2(i)
 identity, the negative span response — is machine-checked at every
-replayed t by this claim folder's evidence (156 executed checks full,
-86 quick, exit 0 both). One honest-repair record is part of the row's
+replayed t by this claim folder's evidence (167 executed checks full,
+92 quick, exit 0 both). One honest-repair record is part of the row's
 surface, kept with credit: the first draft claimed "D3 = O(1) on the
 whole orbit window" and the machine refuted it — the continuation's
 own small-value depths back-propagate through the identity — so the
@@ -188,7 +188,7 @@ Closed — nothing open; a replay-plus-read row whose yield is the two
 lane-binding fences, and no door exists.
 
 - [x] Proved as stated: every formula machine-checked at every
-  replayed t (156 checks full, 86 quick, exit 0 both), with the
+  replayed t (167 checks full, 92 quick, exit 0 both), with the
   honest D3 repair disclosed and the repaired span-structural form
   standing.
 - [x] Tier 0 with the channel disclosed: fresh-context

@@ -26,16 +26,16 @@ rho/threshold.
 
 [[models_computation/L109_all_degrees_annotation_kill/_index|L109_all_degrees_annotation_kill/]]:
 L109 (all-degrees annotation kill): no fixed-modulus per-residue POLYNOMIAL
-family — signatures (j, a_p, val(p)) mod M, forms in Q[x, y, z] of ANY degrees —
-represents the certificate annotation s: p -> s_p on dip words, nor N: p -> N_p,
-nor the pair, for the Terras rig and both cousin rigs (verbatim any odd m >= 3,
-b = +-1). Exponential-polynomial rigidity (Lemma E) collapses the coefficients
-triangularly; the two-row slope comparison kills the family. Self-contained;
-proved.
+family — signatures (j, a_p, val(p)) mod M, forms in Q[x, y, z] of ANY degrees
+— represents the certificate annotation s: p -> s_p on dip words, nor N: p ->
+N_p, nor the pair, for the Terras rig and both cousin rigs (verbatim any odd m
+>= 3, b = +-1). Exponential-polynomial rigidity (Lemma E) collapses the
+coefficients triangularly; the two-row slope comparison kills the family.
+Self-contained; proved.
 
 [[models_computation/L114_carry_language_nonregular/_index|L114_carry_language_nonregular/]]:
-L114 (carry language non-regular): for every rig (m, b) with m in {3, 5} and
-b = +-1, and EVERY fixed integer C >= 1, the carry-bounded language W^(C) of
+L114 (carry language non-regular): for every rig (m, b) with m in {3, 5} and b
+= +-1, and EVERY fixed integer C >= 1, the carry-bounded language W^(C) of
 abstract LSB-first parity words whose carries satisfy |rho_i| <= C 2^i is NOT
 regular — infinite Myhill-Nerode index, by a sign-frame reduction, an endpoint
 orbit with exact m-power denominators, and a constructive carry-density
@@ -43,8 +43,8 @@ pullback. No fixed-carry-budget DFA exists at any C. Proved; map: shortcut T.
 
 [[models_computation/L115_bounded_excess_fragments/_index|L115_bounded_excess_fragments/]]:
 L115 (bounded-excess fragments): the height-E truncations of the survival
-cocycle, with exact shed/escape ledgers. Per-E all-k window rate brackets
-(m = 3, L = 512; m = 5, L = 256); a corrected anti-coverage theorem for the
+cocycle, with exact shed/escape ledgers. Per-E all-k window rate brackets (m =
+3, L = 512; m = 5, L = 256); a corrected anti-coverage theorem for the
 certified set E in {2,4,5,6} along a dyadic subsequence (J1 = 18409),
 uniform-in-E form blocked for this window mechanism by the crossing E0 = 12;
 balanced-ray and all-ones witnesses. b-blind coefficient layer. Proved; map:
@@ -52,12 +52,12 @@ shortcut T.
 
 [[models_computation/L127_affine_annotation_kill/_index|L127_affine_annotation_kill/]]:
 L127 (affine annotation kill): for every rig (m odd >= 3, b = +-1) the
-certificate annotation map p -> (s_p, N_p) admits no fixed-modulus affine-family
-representation in the word data (j, a_p, val(p)) — witnessed by an explicit
-six-word certificate per modulus on two-ones classes, whose class closed form is
-a linear form in two independent exponentials. Single-parameter subfamilies can
-be affine; richer inputs are out of scope. Proved; map: certificate words over
-cousin rigs (annotation layer).
+certificate annotation map p -> (s_p, N_p) admits no fixed-modulus
+affine-family representation in the word data (j, a_p, val(p)) — witnessed by
+an explicit six-word certificate per modulus on two-ones classes, whose class
+closed form is a linear form in two independent exponentials. Single-parameter
+subfamilies can be affine; richer inputs are out of scope. Proved; map:
+certificate words over cousin rigs (annotation layer).
 
 [[models_computation/L128_carry_bounded_atoms/_index|L128_carry_bounded_atoms/]]:
 L128 (carry-bounded atoms): the structure bundle of the fixed-C carry language
@@ -88,11 +88,11 @@ measures. Map: shortcut T.
 
 [[models_computation/L138_ms_localization_theorem/_index|L138_ms_localization_theorem/]]:
 L138 (MS localization theorem): for any map phi from Z_{>=1} into any
-well-founded order, a macro-step certificate with boundary trajectory phi exists
-iff phi(n) > phi(T(n)) for every n >= 2 — the macro-step interior absorbs
-completely, so deciding "MS with boundary shape X" is exactly deciding "strict
-T-monovariant of shape X". Pins the T1-T7 sub-row naming. Corollary: MS of the
-3n-1 rig D' is empty outright (the E(5) cycle). Proved; map: shortcut T.
+well-founded order, a macro-step certificate with boundary trajectory phi
+exists iff phi(n) > phi(T(n)) for every n >= 2 — the macro-step interior
+absorbs completely, so deciding "MS with boundary shape X" is exactly deciding
+"strict T-monovariant of shape X". Pins the T1-T7 sub-row naming. Corollary: MS
+of the 3n-1 rig D' is empty outright (the E(5) cycle). Proved; map: shortcut T.
 
 [[models_computation/L139_tie_forcing_theorem/_index|L139_tie_forcing_theorem/]]:
 L139 (tie-forcing theorem): every weakly T-monotone A: Z_{>=1} -> Q_{>=0} that
@@ -108,8 +108,8 @@ are decided empty, unconditionally. (a) No MS certificate has a
 lexicographic-pair boundary (eventually per-residue-polynomial primary into
 Q_{>=0}, secondary any function of v_2(n+1) into any well-founded order); the
 same holds for capped-key secondaries g(n mod Q, min(v_2(n+1), K)). (b) No MS
-certificate has a v_2-keyed piecewise-affine boundary, for any cutoff K. Proved;
-map: shortcut T.
+certificate has a v_2-keyed piecewise-affine boundary, for any cutoff K.
+Proved; map: shortcut T.
 
 [[models_computation/L141_threshold_boundary_resolved/_index|L141_threshold_boundary_resolved/]]:
 L141 (threshold boundary resolved): the third seeded non-affine MS boundary
@@ -122,10 +122,10 @@ satisfies (GM). Map: shortcut T.
 
 [[models_computation/L17_tag_system_equivalence/_index|L17_tag_system_equivalence/]]:
 L17 (tag system equivalence): De Mol's 2-tag system D (P(a) = bc, P(b) = a,
-P(c) = aaa) run from a^n computes the shortcut map T segment-by-segment -- exact
-word inventories, n steps per even segment, n+1 per odd, halt word "a" -- and
-halts iff the T-orbit (equivalently the charter C-orbit) of n reaches 1. The
-area's bridge claim: dependents quantify over D-trajectories through this
+P(c) = aaa) run from a^n computes the shortcut map T segment-by-segment --
+exact word inventories, n steps per even segment, n+1 per odd, halt word "a" --
+and halts iff the T-orbit (equivalently the charter C-orbit) of n reaches 1.
+The area's bridge claim: dependents quantify over D-trajectories through this
 inventory. Proved; map: T native, C bridged.
 
 [[models_computation/L18_regular_over_approximation/_index|L18_regular_over_approximation/]]:
@@ -137,11 +137,11 @@ of R is equivalent to termination on the encodings alone -- exactly the
 conjecture. Proved; map: tag system D, T via the L18 delta clause.
 
 [[models_computation/L19_immortal_tag_configurations/_index|L19_immortal_tag_configurations/]]:
-L19 (immortal tag configurations): De Mol's system D has immortal configurations
--- two explicit periodic words, periods 4 (from aabcabcaaa) and 40 (from a^9 bc
-a^3), minimal -- and all 265,719 nonempty words of length <= 11 are classified
-(halt / first-reach-pure-a-then-halt / exactly these two cycles; zero
-unresolved). Both cycles avoid L18's invariant R. Corollary: no GLOBAL
+L19 (immortal tag configurations): De Mol's system D has immortal
+configurations -- two explicit periodic words, periods 4 (from aabcabcaaa) and
+40 (from a^9 bc a^3), minimal -- and all 265,719 nonempty words of length <= 11
+are classified (halt / first-reach-pure-a-then-halt / exactly these two cycles;
+zero unresolved). Both cycles avoid L18's invariant R. Corollary: no GLOBAL
 termination certificate for D exists; certificate search must relativize.
 Proved; map: tag system D.
 
@@ -157,42 +157,41 @@ the cluster's encoding convention. Proved; map: shortcut T at (3, +1).
 L21 (fixed-level obstruction, exact): for the shortcut map T, never-dipped
 residue classes mod 2^k are nonempty at every level k (all-ones class witness;
 exact DP counts to k = 40, N3(40) = 6,402,835,000), first dips occur exactly at
-the Beatty levels floor(a log2 3) + 1, and a dipped class certifies descent only
-for members above an explicit threshold — n = 1 realizes the obstruction.
+the Beatty levels floor(a log2 3) + 1, and a dipped class certifies descent
+only for members above an explicit threshold — n = 1 realizes the obstruction.
 Proved; map: shortcut T at (3, +1).
 
 [[models_computation/L22_sigma_chi_agreement/_index|L22_sigma_chi_agreement/]]:
-L22 (sigma/chi agreement through level 30): for the shortcut map T,
-sigma(n) = chi(n) for EVERY n > 1 with chi(n) <= 30 — a per-class certificate
-over all 1,166,059 residue classes first dipping at levels <= 30, zero
-violations, n = 1 the unique threshold-tight point. Bounded quantifier chi <= 30
-explicit: NOT the full coefficient stopping conjecture. Proved; map: shortcut T
-at (3, +1).
+L22 (sigma/chi agreement through level 30): for the shortcut map T, sigma(n) =
+chi(n) for EVERY n > 1 with chi(n) <= 30 — a per-class certificate over all
+1,166,059 residue classes first dipping at levels <= 30, zero violations, n = 1
+the unique threshold-tight point. Bounded quantifier chi <= 30 explicit: NOT
+the full coefficient stopping conjecture. Proved; map: shortcut T at (3, +1).
 
 [[models_computation/L274_per_r_buchi_definability/_index|L274_per_r_buchi_definability/]]:
 L274 (per-r Buchi definability): over the committed INTO-1 odd-chain domain at
 q = 3 (full extraction, orbit words), the realized register set Real_r^c is
-defined, for every FIXED r >= 1 and both signs c = +-1, by one existential FO(N,
-+, V_2) formula — hence 2-automatic, with every per-class floor question
+defined, for every FIXED r >= 1 and both signs c = +-1, by one existential
+FO(N, +, V_2) formula — hence 2-automatic, with every per-class floor question
 decidable. With tower collapse (R-a), positivity automaticity (R-b), TWIN-DISJ,
 and the cycle-face reduction CYC-A. No uniform-in-r claim. Proved.
 
 [[models_computation/L275_per_r_decider_artifact/_index|L275_per_r_decider_artifact/]]:
 L275 (the definability decider artifact): L274's decision procedure realized as
 synchronized 2-track lsd-first automata at r <= 4, both signs, no length caps;
-source gates all green (mu = fixture on 148 cells; V = the committed X2 tables);
-the c = -1 cycle face at m <= 7 is SAT at exactly the three known cycles, the
-nontrivial c = +1 face UNSAT. Adopted row of record; the cycle-face headline
-corroborated in-tree by bounded census. Map: FO(N, +, V_2), r <= 4.
+source gates all green (mu = fixture on 148 cells; V = the committed X2
+tables); the c = -1 cycle face at m <= 7 is SAT at exactly the three known
+cycles, the nontrivial c = +1 face UNSAT. Adopted row of record; the cycle-face
+headline corroborated in-tree by bounded census. Map: FO(N, +, V_2), r <= 4.
 
 [[models_computation/L347_automatic_certificate_kills/_index|L347_automatic_certificate_kills/]]:
 L347 (automatic-certificate uniform kills): threshold pumping turns finite
 window UNSATs into all-threshold kills for P1 descent certificates
-(padding-stable LSB-first 2-tape DFAs,
-descent-seed + inductivity + irreflexivity, complete-DFA state count); no P1
-certificate with <= 3 states (solver-free, 4.25M machines) or <= 4 states exists
-at ANY threshold; the side-condition collapse puts shared-suffix fooling pairs
-in bijection with divisibility events q | RHS — no depth bound. Proved.
+(padding-stable LSB-first 2-tape DFAs, descent-seed + inductivity +
+irreflexivity, complete-DFA state count); no P1 certificate with <= 3 states
+(solver-free, 4.25M machines) or <= 4 states exists at ANY threshold; the
+side-condition collapse puts shared-suffix fooling pairs in bijection with
+divisibility events q | RHS — no depth bound. Proved.
 
 [[models_computation/L41_trajectory_forcing_kill/_index|L41_trajectory_forcing_kill/]]:
 L41 (trajectory forcing kill): any strictly step-decreasing measure for D on a
@@ -203,21 +202,21 @@ certificate classes: additive weights, monotone algebras, standard matrix-N,
 arctic and tropical (via Lemma N plus L51). Proved; map: shortcut T via the L17
 bridge.
 
-[[models_computation/L42_cousin_kill_rig/_index|L42_cousin_kill_rig/]]: L42 (the
-3n-1 kill rig): flipping one production of De Mol's system (a -> cb for bc) and
-shifting the unary encoding by one gives a 2-tag system D' computing the 3n-1
-shortcut T' exactly; the immortal encoding cycle E(5) -> E(7) -> E(10) -> E(5)
-(20 steps) makes termination on encodings FALSE. Sign gate: any certificate
-argument for D invariant under [bc -> cb, unit shift] is unsound. Proved; map:
-3n-1 shortcut T' (cousin rig).
+[[models_computation/L42_cousin_kill_rig/_index|L42_cousin_kill_rig/]]: L42
+(the 3n-1 kill rig): flipping one production of De Mol's system (a -> cb for
+bc) and shifting the unary encoding by one gives a 2-tag system D' computing
+the 3n-1 shortcut T' exactly; the immortal encoding cycle E(5) -> E(7) -> E(10)
+-> E(5) (20 steps) makes termination on encodings FALSE. Sign gate: any
+certificate argument for D invariant under [bc -> cb, unit shift] is unsound.
+Proved; map: 3n-1 shortcut T' (cousin rig).
 
 [[models_computation/L43_affine_measure_unsat/_index|L43_affine_measure_unsat/]]:
 L43 (affine measure UNSAT): mod-2-refined per-shape affine measures (alpha,
-beta, gamma coefficient banks keyed on the a-count parity, per shape of De Mol's
-D) contain no R-relative termination certificate: the exact linear system (44
-constraints / 18 vars) is UNSAT over Q, with a 7-constraint minimal core whose
-infeasibility is checkable by hand. The c-phase flips a-count parity every step,
-welding both parity banks. Proved; map: 3n+1 shortcut T on a^n.
+beta, gamma coefficient banks keyed on the a-count parity, per shape of De
+Mol's D) contain no R-relative termination certificate: the exact linear system
+(44 constraints / 18 vars) is UNSAT over Q, with a 7-constraint minimal core
+whose infeasibility is checkable by hand. The c-phase flips a-count parity
+every step, welding both parity banks. Proved; map: 3n+1 shortcut T on a^n.
 
 [[models_computation/L47_survival_sturmian_cocycle/_index|L47_survival_sturmian_cocycle/]]:
 L47 (survival Sturmian cocycle): for the shortcut cousin family T_{m,b}, the
@@ -232,57 +231,57 @@ b enters no defining object.
 L48 (b-blindness theorem): the L47 survival structure is blind to the additive
 constant -- b appears in no defining object, so every survival-derived quantity
 coincides for T_{m,+1} and T_{m,-1}; at class level the (m,-b) never-dipped set
-is the exact mod-2^k negation of the (m,b) set (counts equal; disjoint for
-m = 3, k >= 2); so survival-derived statements are structure facts bounded away
+is the exact mod-2^k negation of the (m,b) set (counts equal; disjoint for m =
+3, k >= 2); so survival-derived statements are structure facts bounded away
 from deciding convergence -- the sign lives in the threshold layer. Proved.
 
 [[models_computation/L491_negation_conjugation_transducer/_index|L491_negation_conjugation_transducer/]]:
-L491 (negation conjugation transducer): the conjugation
-T_{m,-b}(-x) = -T_{m,b}(x) with equal parity words for every integer, its
-prefix-relation form R_l^{(m,-b)} = (neg_l tensor id) R_l^{(m,b)} with
-neg_l(s) = (2^l - s) mod 2^l realized by an explicit 2-state LSB-first
-transducer, and the sufficient-only fusion principle for reachable-state count
-coincidence. The mechanism half of the negation pairing; the extension-state
-consequences are L70's. Map: shortcut T_{m,b}, LSB-first residue words.
+L491 (negation conjugation transducer): the conjugation T_{m,-b}(-x) =
+-T_{m,b}(x) with equal parity words for every integer, its prefix-relation form
+R_l^{(m,-b)} = (neg_l tensor id) R_l^{(m,b)} with neg_l(s) = (2^l - s) mod 2^l
+realized by an explicit 2-state LSB-first transducer, and the sufficient-only
+fusion principle for reachable-state count coincidence. The mechanism half of
+the negation pairing; the extension-state consequences are L70's. Map: shortcut
+T_{m,b}, LSB-first residue words.
 
 [[models_computation/L492_survival_spectral_gap/_index|L492_survival_spectral_gap/]]:
 L492 (survival_spectral_gap): the certified m = 3 vs m = 5 survival gap for the
-shortcut cousin family -- for every k, c5 2^k <= N5(k) <= 2^k while
-N3(k)^65 <= R^k with R = 65^65/(24^24 41^41) < 2^65; per-level separation
-(2^65/R)^(1/65) > 6721/6500 (~3.5 percent per level, compounding). b enters no
-object: the gap holds verbatim for the 3n-1 and 5n-1 rigs, is m-driven
-(criticality log_m 2 vs 1/2), and cannot by itself decide convergence. Proved.
+shortcut cousin family -- for every k, c5 2^k <= N5(k) <= 2^k while N3(k)^65 <=
+R^k with R = 65^65/(24^24 41^41) < 2^65; per-level separation (2^65/R)^(1/65) >
+6721/6500 (~3.5 percent per level, compounding). b enters no object: the gap
+holds verbatim for the 3n-1 and 5n-1 rigs, is m-driven (criticality log_m 2 vs
+1/2), and cannot by itself decide convergence. Proved.
 
 [[models_computation/L493_m5_survival_lower_bound/_index|L493_m5_survival_lower_bound/]]:
 L493 (m5_survival_lower_bound): all-k positive survival for m = 5 -- the
 never-dip class fraction N5(k)/2^k of the shortcut rigs T_{5,b} is
 non-increasing and bounded below by an explicit positive rational c5 (display
 ~0.17319) for every k >= 1, by an exact weight (supermartingale) bound on the
-death ledger with jump census from the single integer inequality 2^30 < 5^13 and
-exact base point k0 = 600. b-blind: holds verbatim for 5n-1; bounded away from
-convergence. Proved.
+death ledger with jump census from the single integer inequality 2^30 < 5^13
+and exact base point k0 = 600. b-blind: holds verbatim for 5n-1; bounded away
+from convergence. Proved.
 
 [[models_computation/L494_cf_spectral_family/_index|L494_cf_spectral_family/]]:
-L494 (CF spectral family): for each continued-fraction convergent p/q of log_m 2
-(m in {3, 5}) the slope-p/q periodic rig's truncated block transfer product
+L494 (CF spectral family): for each continued-fraction convergent p/q of log_m
+2 (m in {3, 5}) the slope-p/q periodic rig's truncated block transfer product
 Q(p/q, E) has exact algebraic Perron data -- monic integer char poly,
 Sturm-isolated dominant root r_E, certified primitivity -- and the all-heights
 bracket r_E <= rho(Q(p/q, E')) <= R(p,q) = q^q/(p^p (q-p)^(q-p)) with R exactly
 rational. Slope-only layer: no m, no b in the matrices.
 
 [[models_computation/L495_truncated_spectral_ladder/_index|L495_truncated_spectral_ladder/]]:
-L495 (truncated spectral ladder): along the rung ladder of truncation heights E,
-the CF-convergent block products Q(p/q, E) of L494 carry per-rung exact Perron
-data with three strict certificates -- strict envelope r_E < R(p,q), strict rung
-monotonicity r_E < r_{E'}, and the per-rung per-step gap
+L495 (truncated spectral ladder): along the rung ladder of truncation heights
+E, the CF-convergent block products Q(p/q, E) of L494 carry per-rung exact
+Perron data with three strict certificates -- strict envelope r_E < R(p,q),
+strict rung monotonicity r_E < r_{E'}, and the per-rung per-step gap
 r_{3,E}^(1/65) < r_{5,E}^(1/7) at the flagships 41/65 vs 3/7 -- plus exact
 placement of the certified true-word window brackets against the periodic
 intervals. Slope-only; sup_E stays open.
 
 [[models_computation/L496_first_dip_automata/_index|L496_first_dip_automata/]]:
-L496 (first-dip automata family): for rigs (m,b) in {(3,+1), (3,-1), (5,+1)} and
-levels j up to 18/18/12, the exact stopping-level set F_j = {n : sigma_T(n) = j}
-is regular in base 2 with a certified minimal complete DFA over canonical
+L496 (first-dip automata family): for rigs (m,b) in {(3,+1), (3,-1), (5,+1)}
+and levels j up to 18/18/12, the exact stopping-level set F_j = {n : sigma_T(n)
+= j} is regular in base 2 with a certified minimal complete DFA over canonical
 LSB-first encodings; two independent constructions isomorphic, partition of the
 dip sets certified, emptiness exactly off the Beatty staircase, survivor
 complement identity against N3/N5. The drift layer is sign-blind; six minimal
@@ -291,10 +290,10 @@ sizes move with b.
 [[models_computation/L497_m3_survival_growth_floor/_index|L497_m3_survival_growth_floor/]]:
 L497 (m3 survival growth floor): certified all-k LOWER bounds on the never-dip
 survival counts -- N3(k) >= (19/10)^(k-512) and N5(k) >= (99/50)^(k-256) for
-every k >= 1, by the breakpoint partition of the circle (the L+1 interval blocks
-exactly cover all windows of the Sturmian driving word), shift monotonicity of
-window column sums, and one integer threshold inequality per rig. With L498 the
-m = 3 growth is pinned to [19/10, r3]. b-blind.
+every k >= 1, by the breakpoint partition of the circle (the L+1 interval
+blocks exactly cover all windows of the Sturmian driving word), shift
+monotonicity of window column sums, and one integer threshold inequality per
+rig. With L498 the m = 3 growth is pinned to [19/10, r3]. b-blind.
 
 [[models_computation/L498_m3_survival_upper_bound/_index|L498_m3_survival_upper_bound/]]:
 L498 (m3 survival upper bound): all-k upper bound on the m = 3 never-dip
@@ -302,34 +301,34 @@ survival count -- N3(k)^65 <= R^k with R = 65^65/(24^24 41^41) < 2^65, by
 endpoint relaxation, the rational tilt t = 41/24, and the Beatty floor 65
 nu3(k) >= 41k + 1 from the single integer inequality 3^41 < 2^65. The growth
 rate is at most r3 = R^(1/65), isolated in (19319/10000, 1932/1000); never-dip
-class density decays geometrically. b-blind; upper bound only; matched pair with
-L497.
+class density decays geometrically. b-blind; upper bound only; matched pair
+with L497.
 
 [[models_computation/L50_cousin_rig_state_datum/_index|L50_cousin_rig_state_datum/]]:
 L50 (the cousin-rig state datum, corrected form): exact unreduced
-reachable-state counts are identical for (3,+1) vs (3,-1) at every level
-l = 1..24; the mod-2^j refinements agree except twelve listed transient off-by-1
-cells; saturation caps ord_{2^j}(m) 2^j agree across all three rigs except at
-j = 2, where (5,+1) separates. Machine datum adopted from the dual-verified row
+reachable-state counts are identical for (3,+1) vs (3,-1) at every level l =
+1..24; the mod-2^j refinements agree except twelve listed transient off-by-1
+cells; saturation caps ord_{2^j}(m) 2^j agree across all three rigs except at j
+= 2, where (5,+1) separates. Machine datum adopted from the dual-verified row
 of record; cap arithmetic re-verified in-tree. Map: cousin rigs T_{m,b}.
 
 [[models_computation/L51_per_residue_affine_impossibility/_index|L51_per_residue_affine_impossibility/]]:
 L51 (per-residue affine impossibility): no termination measure for D on any
-step-closed set containing the encodings, with values in Q>=0, has an eventually
-per-residue-affine encoding trajectory t(n) = lambda_r n + c_r (n = r mod M) --
-any modulus M, any rates, any constants. Kills every finite-modulus affine
-refinement at once and, composed with L41's Lemma N, the arctic and tropical
-classes. Proved; map: shortcut T via the L17 bridge; the L42 mirror instances
-run UNSAT likewise.
+step-closed set containing the encodings, with values in Q>=0, has an
+eventually per-residue-affine encoding trajectory t(n) = lambda_r n + c_r (n =
+r mod M) -- any modulus M, any rates, any constants. Kills every finite-modulus
+affine refinement at once and, composed with L41's Lemma N, the arctic and
+tropical classes. Proved; map: shortcut T via the L17 bridge; the L42 mirror
+instances run UNSAT likewise.
 
 [[models_computation/L67_transducer_dk_rederivation/_index|L67_transducer_dk_rederivation/]]:
-L67 (transducer D_k re-derivation): the level-k dipped sets D_k for the shortcut
-rigs (3,+1), (3,-1), (5,+1), re-derived algebra-free from the bit-level one-step
-relation by generic composition, comparison, projection, and minimization;
-machine-isomorphic per reached k (k <= 6, 6, 5) to the automata of the
-parity-prefix-algebra construction, with fresh integer oracles. Compose wall and
-exact |R_j| growth data included. Map: shortcut T_{m,b}, base-2 LSB-first
-canonical encodings.
+L67 (transducer D_k re-derivation): the level-k dipped sets D_k for the
+shortcut rigs (3,+1), (3,-1), (5,+1), re-derived algebra-free from the
+bit-level one-step relation by generic composition, comparison, projection, and
+minimization; machine-isomorphic per reached k (k <= 6, 6, 5) to the automata
+of the parity-prefix-algebra construction, with fresh integer oracles. Compose
+wall and exact |R_j| growth data included. Map: shortcut T_{m,b}, base-2
+LSB-first canonical encodings.
 
 [[models_computation/L68_congruence_covering_partition/_index|L68_congruence_covering_partition/]]:
 L68 (congruence-covering partition): residues mod 2^k partition exactly into
@@ -349,22 +348,22 @@ extension states mod 2^j, saturating ord_{2^j}(3) * 2^j = 2^{2j-2} for j >= 3.
 Proved; map: shortcut T at (3, +1).
 
 [[models_computation/L70_negation_pairing_law/_index|L70_negation_pairing_law/]]:
-L70 (negation pairing law): class negation conjugates the (m,+1) extension-state
-rig into the (m,-1) rig exactly -- word transport, state transport
-phi(A,u) = (A, A-u) off the unique EXCEPTIONAL class s = 0, exact
+L70 (negation pairing law): class negation conjugates the (m,+1)
+extension-state rig into the (m,-1) rig exactly -- word transport, state
+transport phi(A,u) = (A, A-u) off the unique EXCEPTIONAL class s = 0, exact
 reachable-state count identity at every prefix length, and the mod-2^j boundary
-deviation law Delta in {-1,0,+1} pinning every recorded deviation cell for m = 3
-and m = 5. Sign enters state geometry only at the one-point boundary. Map:
+deviation law Delta in {-1,0,+1} pinning every recorded deviation cell for m =
+3 and m = 5. Sign enters state geometry only at the one-point boundary. Map:
 shortcut T_{m,b}, residue classes mod 2^l.
 
 [[models_computation/L90_polynomial_trajectory_impossibility/_index|L90_polynomial_trajectory_impossibility/]]:
 L90 (polynomial trajectory impossibility): no termination measure for D on any
-step-closed set containing the encodings, with values in Q>=0, has an eventually
-per-residue-polynomial encoding trajectory t(n) = P_r(n) (deg <= d, n = r mod M)
--- ANY degree d, ANY modulus M, any coefficients. Lifts L51 (the d = 1 case) by
-degree monotonicity, degree-drop at chain bottoms, and a primitive-root flood
-closure; transfers to MS boundary trajectories (K3'). Proved; map: shortcut T
-via the L17 bridge.
+step-closed set containing the encodings, with values in Q>=0, has an
+eventually per-residue-polynomial encoding trajectory t(n) = P_r(n) (deg <= d,
+n = r mod M) -- ANY degree d, ANY modulus M, any coefficients. Lifts L51 (the d
+= 1 case) by degree monotonicity, degree-drop at chain bottoms, and a
+primitive-root flood closure; transfers to MS boundary trajectories (K3').
+Proved; map: shortcut T via the L17 bridge.
 
 [[models_computation/L91_certificate_validity_decidable/_index|L91_certificate_validity_decidable/]]:
 L91 (certificate validity decidable): for every odd m >= 3, validity of an
@@ -501,7 +500,8 @@ repaired claim's Standing carries that full ledger
 ([[models_computation/L68_congruence_covering_partition/_index|L68]]).
 Eleven claims additionally preserve their verifier's independent
 machinery under `evidence/verify/` — maintained, never re-derived,
-per the corpus law — and re-run by the suite. The remaining three hold on a
+per the corpus law — frozen verification records, re-run at the
+ceremonies that touch their claim. The remaining three hold on a
 residue-verifier warrant — charged to refute, each campaign returned
 not refuted with zero findings:
 [[models_computation/L42_cousin_kill_rig/_index|L42]],

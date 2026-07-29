@@ -173,8 +173,10 @@ uniformly in m, and S_W admits the full backward-tree package jointly
 with its density->=-1/5 bad set -- so Tao-type log-density and
 Krasikov-Lagarias-grade backward counting inputs, as axiomatized there,
 still cannot force a density bound. Those results are carried by claims
-outside this folder (the bx/ and kl/ extension suites of this area);
-this page's own no-go is scoped to Ax1-Ax3 (+ Ax-P) only.
+outside this folder (the Tao-grade axiom cluster capped by
+[[g2_divergence/b2/L437_tao_grade_boundary/_index|L437]], and the bx/
+and kl/ extension suites of this area); this page's own no-go is scoped
+to Ax1-Ax3 (+ Ax-P) only.
 
 **Doors.** One genuinely distinct open attack is recorded against the
 uniform-O(1) boundary this witness populates: this claim settles the

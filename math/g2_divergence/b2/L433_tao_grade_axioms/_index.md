@@ -153,7 +153,7 @@ grade]].
 themselves are definitions (a class is being carved); the proved content
 is the derived structure L1-L5 and the conservativity of the extension.
 The dependency graph records L32 alone: the rigidity-mirror analogy to
-L35 in the design notes below is motivational, and no proof step
+L35 in the design notes above is motivational, and no proof step
 consumes L35 content. The claim holds at tier 1: an independent
 fresh-context refutation campaign -- the filed statement matched
 clause-for-clause to the declared provenance (Ax4 and Ax5 verbatim, all

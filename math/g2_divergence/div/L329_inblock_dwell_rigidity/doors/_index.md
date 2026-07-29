@@ -19,19 +19,20 @@ updated: 2026-07-23T23:41:07Z
 [[g2_divergence/div/L329_inblock_dwell_rigidity/doors/dwell_one_entry_pinning/_index|dwell_one_entry_pinning/]]:
 Walled door: extend L329(c)'s residue pinning to dwell-1 runs (empty internal
 word, E_min(1) = 0 -- the law prices nothing at L = 1). Walled by an exact
-census-plus-derivation fence: the dwell-1 entry-slot set has density EXACTLY 4/9
-of block odds (complete mod-24 x band-cell derivation), pinning exponent
+census-plus-derivation fence: the dwell-1 entry-slot set has density EXACTLY
+4/9 of block odds (complete mod-24 x band-cell derivation), pinning exponent
 log2(9/4) CONSTANT in j; slot sets are unions of residue classes at bounded
 modulus and can never have density o(1/j^2), while closing the spray residual
 needs ~(2+eps) log2 j bits per entry.
 
 [[g2_divergence/div/L329_inblock_dwell_rigidity/doors/multiblock_pinning/_index|multiblock_pinning/]]:
 Open door (reopened from a scope-bounded kill): extend the single-block word
-pinning of L329(c) to position-tracked multi-block (D-block) words. The original
-entropy kill (free valuation shift = positive entropy) was a one-paragraph
-judgment whose deciding quantity H(D) was never computed; for fixed-D two-sided
-position-tracked windows H(D) < 1 strictly, and a certified H_ub(D) table (exact
-interval-IFS count + Fekete subadditivity) is the stated gate.
+pinning of L329(c) to position-tracked multi-block (D-block) words. The
+original entropy kill (free valuation shift = positive entropy) was a
+one-paragraph judgment whose deciding quantity H(D) was never computed; for
+fixed-D two-sided position-tracked windows H(D) < 1 strictly, and a certified
+H_ub(D) table (exact interval-IFS count + Fekete subadditivity) is the stated
+gate.
 
 [[g2_divergence/div/L329_inblock_dwell_rigidity/doors/r2_via_l320_strip_languages/_index|r2_via_l320_strip_languages/]]:
 Walled door: import sub-L3 strip-language finiteness (the L320 lane) to bound
@@ -44,11 +45,11 @@ at any verification tier of L320; consumption guard carried on L329 itself.
 [[g2_divergence/div/L329_inblock_dwell_rigidity/doors/word_combinatorial_hover_caps/_index|word_combinatorial_hover_caps/]]:
 Walled door: cap an individual hover run's dwell by in-block word combinatorics
 alone. Walled by L329(f), a theorem: for every j, arbitrarily long forced words
-have nonempty real-interval realizer sets (greedy corridor coding of rotation by
-log2(3)-1), so no absolute dwell cap exists at word level. The live edge is
+have nonempty real-interval realizer sets (greedy corridor coding of rotation
+by log2(3)-1), so no absolute dwell cap exists at word level. The live edge is
 exactly OUTSIDE the wall: integer realizability of the word classes, which
-L329(c) prices -- the route the source program's later dwell-cap theorem in fact
-took.
+L329(c) prices -- the route the source program's later dwell-cap theorem in
+fact took.
 
 ***
 

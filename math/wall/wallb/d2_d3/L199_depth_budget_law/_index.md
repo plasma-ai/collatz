@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
-updated: 2026-07-24T03:17:49Z
+updated: 2026-07-28T10:36:53Z
 ---
 
 # wall/wallb/d2_d3/L199_depth_budget_law
@@ -85,6 +85,14 @@ exact c = 1 horizon window, and the full sporadic census at n in {16, 18, 20}
 with the n = 18 histogram pinned. Exact arithmetic; full 0.8 s, --quick 0.3 s
 (drops n = 20).
 
+[[wall/wallb/d2_d3/L199_depth_budget_law/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the open
+sporadic face — currently one entry, pointing the
+sporadic_deep_enders door's named Krasikov-Lagarias route at the
+backward-count ladder already built in the divergence area and
+recording the regime and map gaps the transfer must close. Tier-0
+by construction; one directory per idea.
+
 ***
 
 **Significance.** Door 2's central structure theorem: it prices, in
@@ -99,7 +107,28 @@ that close L167's fixed-K kill cone are class-unrealizable there.
 That single fact splits the door's verdicts: at c < 1 the surplus
 ~n(1-c) is exactly what L196's jump families spend, and at c > 1 even
 the window's own word exceeds the budget
-([[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]).
+([[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]). The bijection
+lemma also serves outside this door: it is the theorem-grade form of
+the 2-adic mixing that
+[[wall/wallb/d2_d3/L203_s3_confrontation/doors/general_km_connectivity/_index|L203's
+general_km_connectivity door]] names as the route past its committed
+pure-gamma (K, m) grid — instantiated at (k, d) = (K, m) it would make
+the K-window transition digraph on Z/2^m complete for K >= m, every
+edge realized by a full residue class mod 2^(K+m), with composed
+windows covering K < m. It serves the divergence area the same way:
+[[g2_divergence/L543_depth_mantissa_factorization/_index|L543's
+clauses (d)/(e) (tier 0, warrant outside the tree) state the same
+congruence-realization law in Syracuse-word parametrization —
+realizers of a word with budget E and arrival class mod 2^l occupy
+one class mod 2^(E+l), which is (k, d) = (E, l) here under the word
+dictionary 1 0^(v_1-1) ... 1 0^(v_r-1), S^r = T^E]] — the
+supply-chain input to the DEEP branch of
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and
+witness (i) of
+[[g2_divergence/L567_deep_funnel_identification/_index|L567]], so a
+re-basing of L543(d)/(e) on this bijection would ground that chain
+in-tree and hand the DEEP consumers this law's
+class-forced-versus-sporadic fence for pricing sporadic realizers.
 
 **Conventions.** Window data and reads as on
 [[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195]]. The

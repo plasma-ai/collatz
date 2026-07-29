@@ -54,7 +54,7 @@ tier: 0
 depends_on:
   - L219
 created: 2026-07-23T23:00:00Z
-updated: 2026-07-23T23:07:54Z
+updated: 2026-07-29T05:23:09Z
 ---
 
 # wall/adelic/L221_deep_agreement_rigidity
@@ -69,12 +69,14 @@ of surviving drifts, and the corner certification by rational interval
 arithmetic (atanh series with tail bounds). Includes the worked counterexample
 showing R2's in-window candidate-word hypothesis cannot be dropped.
 
-[[wall/adelic/L221_deep_agreement_rigidity/doors/_index|doors/]]: Doors of L221:
-the open wild-places obstruction terrain (O1-O4, the Form C sufficient variants,
-and the g(A) bit-position target — the honest map of what any exclusion argument
-at the corner cell must overcome) and the dormant corner-slack sharpening (the
-literature's refined window row would drop the certified slack from ~26.55 to
-~6.53 bits; unpushed).
+[[wall/adelic/L221_deep_agreement_rigidity/doors/_index|doors/]]:
+Doors of L221: the open wild-places obstruction terrain (O1-O4,
+the Form C sufficient variants, and the g(A) bit-position target
+— the honest map of what any exclusion argument at the corner
+cell must overcome) and the dormant corner-slack sharpening (the
+literature's refined window row drops the certified slack from
+~26.55 to ~6.53 bits, its certification standing one area over
+on L239).
 
 [[wall/adelic/L221_deep_agreement_rigidity/evidence/_index|evidence/]]: Machine
 evidence for L221: R exhaustive on small cells both twins; the exact (0, 100)
@@ -105,7 +107,15 @@ corner the whole chain is certified in rational interval arithmetic:
 agreement with an in-window candidate word is an exact cycle — the
 decisive depth that the depth-blindness wall on L219's walled
 [[wall/adelic/L219_halo_law/doors/halo_depth_exclusion/_index|halo-depth
-door]] proves no shallower functional can reach. Rigidity FORCES
+door]] proves no shallower functional can reach. The same forcing,
+run at the elementary Cor-5 ceiling x_c = 92/Lambda(q') ~ 2^{79.77}
+in place of the imported window row, stands certified
+transcendence-free on
+[[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239, whose
+Theorem E* pins the corner threshold at p' + 7 — slack log2 92, under
+seven bits, the sharpened instance the dormant corner-slack door
+below describes — with the engine re-proved self-contained there, not
+consumed from this page]]. Rigidity FORCES
 cycles from deep
 agreement; it never excludes anything: the twins' realized cycles are
 exactly the equality cases, and any exclusion argument must arrive
@@ -177,7 +187,10 @@ set of window integers with agreement >= 14 is EXACTLY {17} — not a
 superset, not empty. The other window integers' agreements with
 V^infinity are computed by the halo law as v2(n - 17) shifted by the
 unit Delta: the deepest non-member agreement in the window is 6 (at n = 81).
-Each rotation of V reaches exactly the corresponding orbit element.
+Each rotation of V whose orbit element lies in the window reaches
+exactly that element; the rotation with fixed point 136 sits outside
+(0, 100), and its reach set at depth 14 is empty (v2(n - 136) <= 7
+for window n).
 Rigidity finds the realized cycle and nothing else — the equality
 case is the twins' existence, which is why any future exclusion
 bound must consume sign(Delta) (the soundness duties recorded on
@@ -225,7 +238,10 @@ at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
 - [ ] Corner slack sharpening from ~26.55 toward ~6.53 bits via the literature's
   refined window row —
   [[wall/adelic/L221_deep_agreement_rigidity/doors/corner_slack_sharpening/_index|corner_slack_sharpening]]
-  (dormant: nothing downstream consumes the difference).
+  (dormant: nothing downstream consumes the difference; the sharpened
+  certification already stands, self-contained, on
+  [[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+  page]], so waking is citation, not computation).
 - [ ] Tier 0 — author-recorded only; independent fresh-context
   adversarial verification is what a tier-1 assertion would need.
 
@@ -236,7 +252,16 @@ at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
    could aim for, with the four obstructions as the honest map.
 2. Commission the independent fresh-context verification campaign the
    tier ladder requires; the certified-arithmetic legs replay from
-   scratch.
+   scratch, and
+   [[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+   tier-1 refutation campaign has already re-derived the d = +1
+   rigidity and Part-II drift mechanics by hand, with empirical
+   sub-threshold drift forced to zero at the ceiling]] — ready-made
+   material, never a substitute for the fresh-context pass this page
+   needs.
 3. Wake the corner-slack door only if a consumer of the sharper
-   threshold appears; the move is a certified-arithmetic re-derivation
-   of the refined window row.
+   threshold appears; the certified-arithmetic re-derivation of the
+   refined window row already stands on
+   [[g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
+   page (the Cor-5 ceiling self-contained, threshold p' + 7)]], so
+   the move is a citation, not a computation.

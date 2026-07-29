@@ -18,7 +18,7 @@ updated: 2026-07-23T21:40:21Z
 [[g1_tower/L305_arrival_depth_atlas_ii/_index|..]]
 
 [[g1_tower/L305_arrival_depth_atlas_ii/evidence/main.py|main.py]]: entry point;
-exit 0 = green. Runtime ~2 min (--quick ~1 s).
+exit 0 = green. Runtime ~5 s (--quick ~1 s).
 
 ***
 

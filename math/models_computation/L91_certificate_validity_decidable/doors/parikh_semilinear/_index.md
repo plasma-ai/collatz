@@ -34,7 +34,7 @@ m^a >= 2^n? Over each linear set this is a question about an
 exponential inequality along finitely many integer rays, decidable
 by exact comparison of growth rates along the period vectors.
 
-**Why it is dormant, not open.** The route is believed sound but
+**Why it is dormant, not open.** The route is sound in outline but
 was never carried past a sketch, and there is no reason to carry
 it: the cycle-reduction theorem proves the same decidability
 self-contained — violation iff a short accepting path violates or a

@@ -99,7 +99,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-07-24T01:51:25Z
+updated: 2026-07-28T10:49:50Z
 ---
 
 # wall/wallb/d1/L225_bs4_corridor_bar
@@ -125,6 +125,11 @@ contradiction point), and the profile legs B1–B5 — staircase exactness with
 p0 = 468047722515 and t_55 = 183, tail-quiet climbs, truncation kills, band
 certificates, and a 382-window soundness sweep. Exact integers and Fractions in
 every verdict path.
+
+[[wall/wallb/d1/L225_bs4_corridor_bar/leads/_index|leads/]]: The claim's lead
+folder: RRW band pricing, the Kontorovich-Lagarias large-deviations rate
+function read against the corridor band's realizability-or-emptiness face. One
+directory per idea.
 
 ***
 

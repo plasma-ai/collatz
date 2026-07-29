@@ -70,7 +70,7 @@ b_i >= 2: a legal donor) and some j with b_j < c_j; move one even
 step from block i to block j. The L1 distance sum_t |b_t - c_t|
 strictly drops by 2, so this greedy path reaches c in exactly
 (1/2) sum_t |b_t - c_t| moves, every intermediate a valid
-shape-(n, k) word with the donor holding c >= 2 at each step.
+shape-(n, k) word with the donor's entry holding >= 2 at each step.
 Reversibility: each move is undone by a legal move (the recipient
 block now holds >= 2), so the reversed path is a valid move sequence
 from target to base. Hence the many-move achievable rho-set at the

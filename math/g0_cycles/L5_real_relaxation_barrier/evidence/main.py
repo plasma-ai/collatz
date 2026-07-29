@@ -14,7 +14,7 @@ What this checks
 2. Certified-vs-exact side agreement: on every convergent with
    n <= 600 the enclosure classification agrees with the exact
    integer power comparison of 2^n and 3^k (the certified path is
-   trusted for the astronomically large later convergents).
+   relied on for the astronomically large later convergents).
 3. Exact witness inequality at B = 1: a real solution with all x_j
    equal and x* >= 1 exists at (n, k) iff (4/3)^k >= 2^n / 3^k, i.e.
    n <= 2k; verified for every upper convergent found.

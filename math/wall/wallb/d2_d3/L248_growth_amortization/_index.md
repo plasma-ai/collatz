@@ -6,7 +6,7 @@ desc: |
   stale marker is removed at tier 0. L248 (growth-tied amortization): weak
   cones force alpha = 0 at c = 1 and alpha = B0 = B1 = 0 at c < 1; chain
   composition kills reading A unconditionally at c < 1 and conditionally
-  on H_Fa at c = 1, while reading B dies by slope arithmetic. Open band:
+  on H_Fa at c = 1, and reading B dies by slope arithmetic. Open band:
   reading-A'' correction corridor. Map: T, q = 3.
 tags: []
 sources: []
@@ -110,7 +110,8 @@ updated: 2026-07-27T22:49:04Z
 
 [[wall/wallb/d2_d3/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/_proof|_proof]]: Proof that growth-tied amortization fails: the scoping lemma,
+[[wall/wallb/d2_d3/L248_growth_amortization/_proof|_proof]]:
+Proof that growth-tied amortization fails: the scoping lemma,
 the slope-survival lemma (constants and vanishing errors drop
 out of slope extraction; the degraded weak cones force
 alpha = 0 at c = 1 and the triple zero at c < 1), the four
@@ -129,7 +130,8 @@ power-of-2 hop identity streamed plus the r = 20/40 exponent-recursion chains
 with exact (1-c, 1) cancellations, the hop(2^200) = 1 scoping exhibit, and the
 chain-scale fence data. Quick ~0.1 s; full ~0.8 s. Exit 0 = green.
 
-[[wall/wallb/d2_d3/L248_growth_amortization/leads/_index|leads/]]: Leads on L248: durable observations about this row, one directory
+[[wall/wallb/d2_d3/L248_growth_amortization/leads/_index|leads/]]:
+Leads on L248: durable observations about this row, one directory
 per lead, graded on filing, tier 0 by construction.
 
 ***
@@ -293,13 +295,10 @@ obsolete `standing: stale` marker and retains tier 0.
 
 **Next:**
 
-1. Gate-B whole-row verification — attack the repaired in-cluster
-   inputs (L558, L559, and reconciled L247) together, including the
-   fixed-class and finite-threshold qualifiers.
-2. Attack the corridor's chain half: both-ends-shallow chains with
+1. Attack the corridor's chain half: both-ends-shallow chains with
    length comparable to bitlen(x_1) would kill every correction in
    the named o(log x) band; for a specified correction the exact
    target is only r*delta - C(x_1) -> +infinity.
-3. The corridor's atom half (an atom reading beyond-budget orbit
+2. The corridor's atom half (an atom reading beyond-budget orbit
    data) is value-reading, the wall program's hunted object — route
    any progress there, not through this door.

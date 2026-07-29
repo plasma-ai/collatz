@@ -46,7 +46,7 @@ tier: 1
 lean: Collatz.L172.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-07-23T23:06:30Z
+updated: 2026-07-28T13:53:18Z
 ---
 
 # g2_divergence/gf/L172_rational_genfun_periodicity
@@ -61,11 +61,14 @@ subsequence to the fixed point; assembly by determinism. With the
 expanding-cycle realization table, the Bell-Lagarias sec.-7 instantiation, and
 an independent Skolem-Mahler-Lech spine.
 
-[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/_index|doors/]]: Doors
-of L172. Two doors: the open prior-art positioning task for the proof's back
-half (verify the reported Lagarias 1990 Cor. 2.1b citation; keep the sec.-7
-novelty sweep fresh), and the dormant holonomic upgrade target (Rubel's problem;
-wakes only if the literature moves).
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/_index|doors/]]:
+Doors of L172. Five doors: the open prior-art positioning task for
+the proof's back half (verify the reported Lagarias 1990 Cor. 2.1b
+citation; keep the sec.-7 novelty sweep fresh); three dormant
+channels -- the parity-series probe, the V-bridge variation family,
+and the holonomic upgrade target (Rubel's problem; wakes only if
+the literature moves); and the walled sign-detection door (closed,
+grades carried).
 
 [[g2_divergence/gf/L172_rational_genfun_periodicity/evidence/_index|evidence/]]:
 Machine evidence for L172: exact return-map data for the expanding-cycle
@@ -73,6 +76,16 @@ realization table (3x-1 cycles, mirrors, 5x+1 companions), the C1 identity
 (1 - z^p) F_n = polynomial on ~200 eventually periodic orbits across all six
 covered systems, the onset sharpening, parity structure, the 5x+1-of-7
 divergent-side control, and mutation controls. Exact arithmetic; exit 0 = green.
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/leads/_index|leads/]]:
+The claim's lead folder: graded observations, one directory per
+idea -- the Lagarias 1990 scan readings (the Cor. 2.1b + p. 37
+dichotomy behind the novelty fence, and Cor. 2.1a's fixed-k
+distinctness as published prior art for L212's rho-peeling core),
+the parity-holonomic rationality leg (vdP-Shparlinski 1996 /
+Bell-Chen 2017, Carlson 1921 scoping mt2's gate to D2), and the
+lane hardening pass composing four recorded links so one
+absorption pass hardens the whole gf lane.
 
 ***
 
@@ -141,6 +154,15 @@ close to known 2-adic arguments around Lagarias's periodicity conjecture) is
 tracked by the open door
 [[g2_divergence/gf/L172_rational_genfun_periodicity/doors/prior_art_positioning/_index|prior_art_positioning]];
 the novelty framing of the Bell-Lagarias resolution is unaffected either way.
+Whatever that door's literature verdict, the corpus already holds the back
+half's rigidity object at tier 2 on the 3n+1 diagonal:
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule rigidity (T1)
+proves that an eventually periodic parity word forces an eventual cycle, via
+the unique 2-adic realizer of the period-composite affine map -- the same
+object Steps 4-6 deliver, stated for T on the positive integers (a = 3, k = 1,
+sigma = 1)]] -- an in-corpus anchor for the back half independent of the
+citation check, with those Steps 4-6 the (a, k, sigma)-uniform generalization
+the wall can cite off that diagonal.
 The upgrade of the biconditional from rational to holonomic -- gated on a
 holonomic Skolem-Mahler-Lech theorem (Rubel's problem, open; partial result
 Bell-Burris-Yeats arXiv:1105.6078) and explicitly unable to touch the D2 hole --

@@ -16,12 +16,12 @@ updated: 2026-07-24T14:15:11Z
 [[wall/sign_datum/L415_blind_f_ownership/_index|..]]
 
 [[wall/sign_datum/L415_blind_f_ownership/doors/recorded_ideation_kills_sign/_index|recorded_ideation_kills_sign/]]:
-Walled door: graded ideation kills of proposals claiming sign consumption on the
-mu-table / V-table terrain -- the mu compiler, tropical/Perron amortizer,
-proof-rule escalation, membership kernel, the parked sign-is-complex-conjugation
-probe, and sign-split invariant objects. Each entry carries its kill mechanism,
-grade, and opt-in. Recorded-only judgments, Tier-0 capped except where cited
-rows carry their own tier.
+Walled door: graded ideation kills of proposals claiming sign consumption on
+the mu-table / V-table terrain -- the mu compiler, tropical/Perron amortizer,
+proof-rule escalation, membership kernel, the parked
+sign-is-complex-conjugation probe, and sign-split invariant objects. Each entry
+carries its kill mechanism, grade, and opt-in. Recorded-only judgments, Tier-0
+capped except where cited rows carry their own tier.
 
 ***
 

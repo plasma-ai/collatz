@@ -24,8 +24,8 @@ composes and weaves, the fan-out agents carry the width. It is the scout's width
 engine — width comes from the 5–10-agent fan-out. The fan-out mechanics are
 owned by the workflow skill the scout seed carries at
 `$NODE_DIR/skills/workflow/`; a seed missing that directory is defective, and
-the step's answer is the no-launch path plus a radio to the parent — never an
-improvised, unpinned fan-out. Everything outside the fence below is
+the step's answer is the pre-flight skip case plus a radio to the parent — never
+an improvised, unpinned fan-out. Everything outside the fence below is
 documentation; the fence content is the deployable step file, extracted
 verbatim.
 
@@ -53,12 +53,12 @@ session composes the briefs and weaves the returns, and the width itself is
 carried by opus-5 agents at ultracode, one per angle, dispatched at full effort.
 Execute exactly the fan-out the plan prices: never widen past the priced width
 however promising the angles look, and never swap the fan-out's model — the pins
-are fixed; a pin change is a canon revision, never a running node's call. When
-the plan launches no fan-out — a grade-only or wind-down plan, a tranche
-shortfall, adopted interrupted work with ungraded artifacts — take the no-launch
-path below instead. Only when a plan that DOES pose a fan-out carries no priced
-width is that a plan defect: run width 5, self-priced at the pre-flight below,
-and record the gap in memory so the next PLAN prices it.
+are fixed per `wiki/nodes/steps.md`. When the plan launches no fan-out — a
+grade-only or wind-down plan, a tranche shortfall, adopted interrupted work with
+ungraded artifacts — take the no-launch path below instead. Only when a plan
+that DOES pose a fan-out carries no priced width is that a plan defect: run
+width 5, self-priced at the pre-flight below, and record the gap in memory so
+the next PLAN prices it.
 
 **The no-launch path.** On a plan that launches no fan-out, this step launches
 no agents and resets nothing: the existing reports and `LEADS.md` under
@@ -66,8 +66,9 @@ no agents and resets nothing: the existing reports and `LEADS.md` under
 and deleting or relocating them destroys 05-REVIEW's input. Only verify: check
 the existing fan-out artifacts against the pre-registered list in the plan that
 launched them — every report present with real content, the woven `LEADS.md`
-closing with its angle manifest — leaving every file byte-untouched, and record
-any gap you find in that manifest rather than re-running agents no plan priced.
+closing with its angle manifest — leaving the report files byte-untouched, and
+record any gap you find in that manifest rather than re-running agents no plan
+priced: the angle manifest in `LEADS.md` is the one file this path writes.
 Then skip the launch machinery below entirely and pick up at the memory and
 radio tails; 04-EXPERIMENT and 05-REVIEW run against the ungraded backlog per
 the plan's orders.
@@ -99,8 +100,7 @@ Before this launch writes anything, move any previous contents aside (outside
 is rewritten fresh every survey, and every check and weave below reads ONLY this
 launch's report set. One exception: when a plan adopts interrupted work or names
 ungraded backlog rows beside the fresh fan-out, keep exactly what the plan names
-— the weave below carries those rows forward marked as backlog, never as this
-launch's output.
+— the weave below carries those rows forward.
 
 **Compose the briefs.** One agent per angle, angles disjoint by construction.
 Fan-out agents start cold — nothing from this session reaches them except the
@@ -119,6 +119,11 @@ carries:
 - the posed sub-problem, its done-condition, and the fences: the wall, and each
   walled door or graded dead lead named as opt-in only under its stated
   condition;
+- A survey that sights a possible end-to-end path to the kill sketches it as
+  a map-lead on the kill shell's ladder, in the map grammar of
+  `wiki/anatomy.md` — a numbered chain, one link per entry argued in a
+  paragraph, held links labeled with live tiers, gaps named with owners —
+  and the front adopts, ranks, or grades it dead.
 - Tier-0 language law: everything produced is a lead, never a claim of record —
   an agent that believes it proved something still files it as a lead for
   EXPERIMENT to probe and REVIEW to grade;
@@ -137,11 +142,10 @@ problem falls only to true breakthroughs, so each brief sends its agent swinging
 for the reframing, the new invariant, the bridge from a foreign field — the
 reformulation quarry by name: a related statement, equivalent or stronger, whose
 proved bridge would open foreign tools on the target — honest about what came
-back, never "realistic" about what to attempt. A cold agent hears none of the
-campaign's charge except what its brief carries. That depth is what the
-ultracode dispatch buys, so each brief's scope assumes the full effort behind
-it. A tidy list of unexplored "directions one might consider" is a failed agent;
-the closing strongest-lead requirement is the hedge-killer.
+back, never "realistic" about what to attempt. That depth is what the ultracode
+dispatch buys, so each brief's scope assumes the full effort behind it. A tidy
+list of unexplored "directions one might consider" is a failed agent; the
+closing strongest-lead requirement is the hedge-killer.
 
 **Launch pinned; verify it ran.** Run the fan-out per the workflow skill the
 scout seed carries at `$NODE_DIR/skills/workflow/` (its `SKILL.md` owns the
@@ -149,10 +153,11 @@ fan-out mechanics), noting `date -u` at launch. If that skill directory is
 absent, the seed is defective: never improvise an unpinned ad-hoc fan-out —
 radio the parent at high priority and handle the iteration as the pre-flight
 skip case above. EVERY `agent()` call pins the model explicitly —
-`claude-opus-5`, never a session default: a drifted session default silently
-swaps models on exactly this surface — and carries the ultracode directive the
-plan's call form fixes. When the workflow returns, treat "success" as UNVERIFIED
-until three checks pass — read from artifacts, never exit codes:
+`model: 'opus'` (claude-opus-5), as the skill's call form spells it — never a
+session default: a drifted session default silently swaps models on exactly
+this surface — and carries the ultracode directive the plan's call form fixes.
+When the workflow returns, treat "success" as UNVERIFIED until three checks
+pass — read from artifacts, never exit codes:
 
 1. **Duration and cost are plausible** for N deep agents. Instant success is
    failure: a fan-out returning in milliseconds with zero agents run, or

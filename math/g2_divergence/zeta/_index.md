@@ -17,8 +17,8 @@ updated: 2026-07-23T23:39:35Z
 
 [[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268_chi_completeness_rotation/]]:
 L268 (chi-completeness with rotation identity): a word W is realized by a
-positive cycle of the Syracuse-form map T_c iff sign(2^E - 3^r) = sign(c)
-and |d| divides |c| R(W); the rotation identity 2^{a_1} R(sigma W) = 3 R(W) + d
+positive cycle of the Syracuse-form map T_c iff sign(2^E - 3^r) = sign(c) and
+|d| divides |c| R(W); the rotation identity 2^{a_1} R(sigma W) = 3 R(W) + d
 makes the divisibility rotation-stable with exact valuations. Plus truncation
 exactness of the atom census: structural exactness unconditionally, and a
 no-near-cycle margin 2^r - 1 conditional on the quoted external P1 input.
@@ -39,16 +39,16 @@ A, L) is exactly the total window-landing count of the 2^A branch fixed points
 x_d(V) mod 2^j, as a partition -- the truncated explicit formula's realization
 content is pure landing data. For j > L the landings split atoms + near + far:
 proved near cutoff 2^j <= 3|Delta(V)|2^L, far support only on the near-critical
-cells |2^A - 3^k| < 3^k 2^{A-L-1}; F == 0 verified A <= 12, L = 16. Proved; map:
-shortcut T_d on Z_2.
+cells |2^A - 3^k| < 3^k 2^{A-L-1}; F == 0 verified A <= 12, L = 16. Proved;
+map: shortcut T_d on Z_2.
 
 [[g2_divergence/zeta/L438_blind_main_term/_index|L438_blind_main_term/]]: L438
 (blind main term): over the 2^A branch words V of the shortcut map T_d, the
 count of depth-A cycle-equation discrepancies v2(Delta(V) y - d C(V)) >= j
 equals 2^{A-j} for 0 <= j <= A -- independent of y AND of the sign d. The bulk
 of the truncated realization object is provably sign-dead; all twin separation
-must live in the finite defect. Engine: the itinerary isometry and the halo law,
-re-derived. Proved; map: shortcut T_d on Z_2.
+must live in the finite defect. Engine: the itinerary isometry and the halo
+law, re-derived. Proved; map: shortcut T_d on Z_2.
 
 [[g2_divergence/zeta/L439_stratum_anticollision_conductor/_index|L439_stratum_anticollision_conductor/]]:
 L439 (within-stratum anti-collision): for distinct branch words V, W of equal
@@ -60,12 +60,12 @@ proved, not fitted. Cross-stratum the valuation-agreement equality fails
 
 [[g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440_truncated_explicit_formula/]]:
 L440 (truncated explicit formula): per y, the depth-A word side is a blind
-geometric main term plus ONE defect monomial; window counts are 2^{A+L-j} in the
-blind range; deep range j >= j*(A, L) survivors are exactly the realized cycle
-elements of period dividing A (counts = census values under A <= L, 2^L >= 136).
-The only sign-consuming term is the atom positivity bit; the +1 deep reading is
-equivalent to the cycle half of Collatz. Middle range: measured only. Proved;
-map: shortcut T_d on Z_2.
+geometric main term plus ONE defect monomial; window counts are 2^{A+L-j} in
+the blind range; deep range j >= j*(A, L) survivors are exactly the realized
+cycle elements of period dividing A (counts = census values under A <= L, 2^L
+>= 136). The only sign-consuming term is the atom positivity bit; the +1 deep
+reading is equivalent to the cycle half of Collatz. Middle range: measured
+only. Proved; map: shortcut T_d on Z_2.
 
 ***
 

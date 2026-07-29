@@ -55,7 +55,7 @@ are replayed by verify/main.py (independent leg, T + D3
 only).
 
 Runtime: --quick ~1 s (DEEPTOP truncated to 120 letters, count
-guards as floors); full (default) ~2 s (committed counts exact).
+guards as floors); full (default) ~1.2 s (committed counts exact).
 """
 
 import sys

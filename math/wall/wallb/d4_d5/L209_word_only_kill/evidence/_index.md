@@ -45,4 +45,4 @@ The INTO-1 backward tree honors the loud fence: depth <= 4,
 letters e <= 20 (the witness pair sits at depth 2). `--quick`
 trims the family grid to t <= 200; default full runs t <= 601.
 
-Runtimes (this machine): ~0.07 s `--quick`, ~0.07 s default full.
+Runtimes: ~0.07 s `--quick`, ~0.07 s default full.

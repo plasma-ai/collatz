@@ -7,7 +7,8 @@ desc: |
   per-level window caps 2^(theta j), theta < 1, are exactly
   sub-duplication-rate statements for the inverse branching; the
   published engine of this shape is the Krasikov-Lagarias
-  difference-inequality method. Tier-0 lead material, not probed.
+  difference-inequality method. Tier-0 lead material, not probed;
+  adoption reads the sharpened copy on L416's ladder.
 tags: []
 sources: []
 status: open
@@ -37,6 +38,12 @@ the Krasikov-Lagarias difference-inequality method (Acta Arith. 109
 (2003) 237-258, density exponent x^0.84; Applegate-Lagarias density
 bounds -- citations verified against the published record,
 author-recorded).
+
+**Pre-sharpening copy.** This copy predates the lead's sharpening: the
+sharpened copy -- the transfer-certificate-first probe, the three-leg
+density-to-window bridge, and the vacuity clause -- rides L416's ladder at
+[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|L416's copy]],
+and adoption reads the sharpened copy, never this one.
 
 **Cheapest decisive probe.** A bounded difference-inequality run
 targeting: per-level beyond-Theta window count <= 2^(0.96 j) for all

@@ -4,7 +4,8 @@ desc: |
   Door, mostly closed: verifying Farkas duals for both j%16 grid
   cells live in this tree — a fresh-context verifier's independent
   encoder and exact simplex, committed verbatim under
-  evidence/verify/ and re-checked on every suite run.
+  evidence/verify/ as a frozen verify leg, re-run at the ceremonies
+  that touch this claim.
   The pair's decision of record stays by-theorem. Remaining delta:
   the statement-level recount of the grid as 32 certificate-backed
   cells, which amends the verified statement and so waits on a
@@ -50,8 +51,9 @@ artifacts are committed verbatim in this tree under
 regenerates both 212-row systems from the preserved encoder, diffs
 labels and shapes against the pinned records, re-checks the three
 dual conditions in exact arithmetic, and rejects a corrupted dual
-— re-run on every suite pass. The pair is therefore
-certificate-backed by an independent committed route.
+— a frozen verify leg, re-run at the ceremonies that touch this
+claim. The pair is therefore certificate-backed by an independent
+committed route.
 
 **What separates this from fully closed.** The statement of
 record deliberately says "no direct LP dual is on disk for that

@@ -117,7 +117,7 @@ against the independent survivor DP, audits every margin, verifies
 the unique tight point, runs an independent whole-number
 sigma-vs-chi scan on the shared ``tools`` orbit functions, and
 carries mutation-falsifiability probes. Any independent verifier
-should re-implement the class/margin encoding rather than trust
+should re-implement the class/margin encoding rather than rely on
 this artifact: the load-bearing step is that the enumeration covers
 exactly the first-dip prefixes and each margin is the least member
 exceeding 1 times d_p minus rho_p.

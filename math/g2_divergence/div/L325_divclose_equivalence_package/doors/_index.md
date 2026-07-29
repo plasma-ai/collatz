@@ -3,8 +3,10 @@ name: g2_divergence/div/L325_divclose_equivalence_package/doors
 desc: |
   Program-level doors of the reciprocal-sum floor, carried here by
   the five-way equivalence: the live spray/chain-pinning attack on
-  the sole surviving residual, and the dormant face-internal
-  contradiction route blocked on a sweeper instrument.
+  the sole surviving residual, the dormant recorded author-grade
+  chain-pin/entrance-band pass with its middle-band residual, and
+  the dormant face-internal contradiction route blocked on a
+  sweeper instrument.
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
@@ -17,29 +19,29 @@ updated: 2026-07-24T12:18:18Z
 
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band/]]:
 Dormant door recording the source program's EXECUTED pass at the contraction
-question and the corridor entrance band (its rows L357/L358, recorded standing):
-the chain-pin weld lemmas D1-D5, the tilt-survival theorem closing the entrance
-band uniformly in width, the ceiling theorem killing per-letter Collatz-Wielandt
-certificates, and exact-rational CW brackets h_2..h_6 at n = 1200 -- residual:
-the middle-band wedge. Author-grade; caveats stated.
+question and the corridor entrance band (its rows L357/L358, recorded
+standing): the chain-pin weld lemmas D1-D5, the tilt-survival theorem closing
+the entrance band uniformly in width, the ceiling theorem killing per-letter
+Collatz-Wielandt certificates, and exact-rational CW brackets h_2..h_6 at n =
+1200 -- residual: the middle-band wedge. Author-grade; caveats stated.
 
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/face_internal_contradiction/_index|face_internal_contradiction/]]:
-Dormant program door (R4): derive a contradiction from the DIV face's own forced
-structure -- cofinal W-tame times + infinite reciprocal sum + a sweeper demand
--- by coupling the ninth-power peak law and the (2/5)ln banking rate along one
-scale ladder. Blocked on an instrument: it needs a proved sweeper pin ("cofinal
-W-tame returns force near-exhaustive harmonic sweeping below the running peak"),
-which no verified claim supplies.
+Dormant program door (R4): derive a contradiction from the DIV face's own
+forced structure -- cofinal W-tame times + infinite reciprocal sum + a sweeper
+demand -- by coupling the ninth-power peak law and the (2/5)ln banking rate
+along one scale ladder. Blocked on an instrument: it needs a proved sweeper pin
+("cofinal W-tame returns force near-exhaustive harmonic sweeping below the
+running peak"), which no verified claim supplies.
 
 [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning/]]:
 The live program door: cap the block-run entry counts R_j at the summable
 log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps))) suffices) via chain
 pinning -- consecutive j-runs of one orbit are deterministically chained, a
-two-run joint pin is already priced by the return-gap pin 2^(E+1) > 3^g, and the
-OPEN contraction question is whether joint entry-pair class counts grow strictly
-slower than the product of the single counts.
+two-run joint pin is already priced by the return-gap pin 2^(E+1) > 3^g, and
+the OPEN contraction question is whether joint entry-pair class counts grow
+strictly slower than the product of the single counts.
 
 ***
 
-The two doors carry the program frontier: what would close the DIV
+The three doors carry the program frontier: what would close the DIV
 floor is readable from their statements and status.

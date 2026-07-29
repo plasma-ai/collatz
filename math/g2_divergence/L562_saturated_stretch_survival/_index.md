@@ -70,12 +70,14 @@ updated: 2026-07-27T00:00:00Z
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L562_saturated_stretch_survival/_proof|_proof]]: Elementary proof of L562 from a digit-by-digit seam identity
+[[g2_divergence/L562_saturated_stretch_survival/_proof|_proof]]:
+Elementary proof of L562 from a digit-by-digit seam identity
 for 3x+1, including the exceptional a=1 carry branch,
 survival dichotomy, non-boundary re-entry, consecutive bound,
 and all boundary and total-count fences.
 
-[[g2_divergence/L562_saturated_stretch_survival/evidence/_index|evidence/]]: Deterministic exact-integer corroboration of L562 on every odd
+[[g2_divergence/L562_saturated_stretch_survival/evidence/_index|evidence/]]:
+Deterministic exact-integer corroboration of L562 on every odd
 00-free input below 2^18 in quick mode and below 2^22 in full
 mode, including the exceptional a=1 sign-site, re-entry,
 consecutive-run, total-count fence, and boundary witnesses.

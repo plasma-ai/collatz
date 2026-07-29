@@ -53,8 +53,9 @@ sign-blind, and
 its exact width stratification — finite below width log2(3), a
 single mechanical/Sturmian boundary stratum at width exactly
 log2(3), positive entropy above — filed thin as the named supplier
-of the fence sentence L362's killed class, with no kill of its own
-on either sign. The lane's live door is the
+of the killed class of
+[[g2_divergence/z/L362_zk_fence_sentence/_index|the fence sentence
+L362]], with no kill of its own on either sign. The lane's live door is the
 missing +1 floor on L321: no committed instrument bounds how long an
 integer's 3n+1 word can ride a strip, and any instrument that could
 must read the sign of the additive stream at unbounded germ scales.

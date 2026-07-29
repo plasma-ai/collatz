@@ -32,13 +32,13 @@ and left unformalized until a use case appears. Structural contrast worth
 keeping: D's known cycles avoid its invariant, D' cycles inside a*.
 
 [[models_computation/L42_cousin_kill_rig/doors/refute_the_rig/_index|refute_the_rig/]]:
-Walled door: the adversarial re-verification program against the rig — re-derive
-both segment inventories from the statement alone with an independent simulator,
-re-run composition and both cycles, sweep the bridge identity T'(n) = -T(-n) to
-10^6 on both parities, and check the D-side convention (D computes the 3n+1
-shortcut on a^n). Walled by the exactness of the inventories (_proof.md
-(i)/(ii)): every word of every run is pinned in closed form, leaving no regime
-for a mismatch to hide in.
+Walled door: the adversarial re-verification program against the rig —
+re-derive both segment inventories from the statement alone with an independent
+simulator, re-run composition and both cycles, sweep the bridge identity T'(n)
+= -T(-n) to 10^6 on both parities, and check the D-side convention (D computes
+the 3n+1 shortcut on a^n). Walled by the exactness of the inventories
+(_proof.md (i)/(ii)): every word of every run is pinned in closed form, leaving
+no regime for a mismatch to hide in.
 
 ***
 

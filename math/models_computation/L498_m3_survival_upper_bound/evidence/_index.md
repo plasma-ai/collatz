@@ -28,8 +28,6 @@ strict relaxation, un-shiftable interval).
 
 ***
 
-***
-
 One entry point, `main.py`, six legs A-F: the two integer
 inequalities, the swept Beatty floor, the exact tilt identity, the
 isolating interval, the per-k chain against a locally rebuilt

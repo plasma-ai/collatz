@@ -60,11 +60,10 @@ text alone, completed
 before any author surface -- _proof.md, evidence code, or outputs --
 was opened, and are committed here verbatim, together with the
 verifier's shared preserved library `dk_lib.py` which
-`l69_core.py` imports for the shortcut map. The freeze note
-discloses that `l69_core.py` was inherited from a killed session
-with two defects fixed pre-exposure from self-derived identities
-(the affine identity T^l(s + 2^l m) = T^l(s) + 3^a m and modular
-LTE); no author surface informed either fix. The table script is a
+`l69_core.py` imports for the shortcut map. `l69_core.py` carried
+two defects fixed pre-exposure from self-derived identities (the
+affine identity T^l(s + 2^l m) = T^l(s) + 3^a m and modular LTE);
+no author surface informed either fix. The table script is a
 genuinely third codepath: the page's evidence builds the automata
 by leveled-DAG suffix signatures and predicts counts by the
 Theorem-2 formula, while this construction enumerates a trie over

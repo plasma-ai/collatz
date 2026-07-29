@@ -20,12 +20,12 @@ updated: 2026-07-24T04:58:24Z
 [[models_computation/L43_affine_measure_unsat/_index|..]]
 
 [[models_computation/L43_affine_measure_unsat/doors/failure_geometry_diagnostics/_index|failure_geometry_diagnostics/]]:
-Dormant door: the minimal infeasible core as a sign-seeing diagnostic. D's cores
-concentrate on the odd-segment growth path while D''s plain core is {T2' corner,
-T5' corner} on the even branch — the UNSAT verdicts are sign-blind but the
-failure geometry is not. Open: turn core location into a systematic instrument
-for classifying WHERE a certificate class fails across the (m, b) rig family,
-rather than only whether.
+Dormant door: the minimal infeasible core as a sign-seeing diagnostic. D's
+cores concentrate on the odd-segment growth path while D''s plain core is {T2'
+corner, T5' corner} on the even branch — the UNSAT verdicts are sign-blind but
+the failure geometry is not. Open: turn core location into a systematic
+instrument for classifying WHERE a certificate class fails across the (m, b)
+rig family, rather than only whether.
 
 [[models_computation/L43_affine_measure_unsat/doors/non_affine_certificates/_index|non_affine_certificates/]]:
 Dormant door: certificate classes outside the affine world. The parity weld
@@ -47,5 +47,5 @@ Walled by the verified duals and the hand-checkable core chain.
 ***
 
 The doors of L43: a walled adversarial program against the UNSAT
-verdicts and a dormant non-affine certificate frontier, each on
-its own page.
+verdicts, a dormant non-affine certificate frontier, and a dormant
+failure-geometry diagnostic, each on its own page.

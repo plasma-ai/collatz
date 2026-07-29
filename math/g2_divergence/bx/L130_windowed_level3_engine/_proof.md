@@ -168,8 +168,8 @@ This is 18 exact rational inequalities for eps = +1, verified
 componentwise by the evidence, AND 18 more for eps = -1 with the
 pulled-back vector u^-(a) := u(-a mod 27) verified directly against
 the (-1)-system tables (the pullback preserves the value multiset,
-also checked). The float search that PRODUCED this vector is not
-trusted and not needed: (T3R) is re-verified exactly from the pinned
+also checked). The float search that PRODUCED this vector is neither
+relied on nor needed: (T3R) is re-verified exactly from the pinned
 integers.
 
 ## 5. Theorem (floor)

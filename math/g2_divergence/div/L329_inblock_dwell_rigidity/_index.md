@@ -142,6 +142,18 @@ orbits by the dwell-cap theorem
 which routes through residue/suffix composition -- i.e. through the
 integer-realizability side that (f) points to, vindicating the
 fence. L343 is not part of this claim; nothing here consumes it.
+The fence also holds one grade deeper than (f) states it: on the
+bare valuation word,
+[[spine_potential/L93_entry_sequence_realizer/_index|L93's Lemma V
+makes every finite valuation word exactly one NONEMPTY odd residue
+class, its stage-1 realizer chaining any finite depth schedule
+through explicit positive integers]] -- so finite words are
+unobstructed over the integers too, position ignored, and what a
+sound dwell mechanism can still read is exactly the position/value
+coupling that (c) prices; L93's dual contract names the same
+boundary from its side (value growth, cross-word handoff, or the
+infinite horizon). L93 too is context, not an input; nothing here
+consumes it.
 
 **What this claim does NOT assert.** No summable-over-blocks bound:
 delta(L_0) is per-block density, and the (d) fence is part of the

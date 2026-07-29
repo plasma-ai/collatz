@@ -22,17 +22,17 @@ Chamberland (2015): weighted averages over 3x+1 orbits and the
 functional-equation structure behind the contracts-on-average heuristic.
 
 [[library/collatz/stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]]:
-Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1 problems --
-the canonical negative control separating what heuristics predict from what they
-prove.
+Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1 problems
+-- the canonical negative control separating what heuristics predict from what
+they prove.
 
 [[library/collatz/stochastic_models/korec_1994_density_estimate.pdf|korec_1994_density_estimate.pdf]]:
 Korec (1994): the set of n whose trajectory dips below n^theta has density 1,
 for every theta > log 3 / log 4.
 
 [[library/collatz/stochastic_models/terras_1976_stopping_time_problem.pdf|terras_1976_stopping_time_problem.pdf]]:
-Terras (1976): the stopping time has a limiting distribution F with F(k) -> 0 --
-almost every n stops; the parity-vector engine's founding paper.
+Terras (1976): the stopping time has a limiting distribution F with F(k) -> 0
+-- almost every n stops; the parity-vector engine's founding paper.
 
 ***
 
@@ -59,11 +59,21 @@ Alex V. Kontorovich and Jeffrey C. Lagarias, *Stochastic models for the 3x+1 and
 The 3x+1 Problem", AMS, 2010; 66 pp.). Builds the repeated-random-walk and
 branching-process models for 3x+1 orbits side by side with their 5x+1 twins,
 where the same heuristics predict divergence — the canonical negative control
-against arguments that "prove too much". No corpus page cites this paper; it is
-held as the literature home of the believed-divergence of 5x+1 that the corpus
-wields pervasively as falsifier discipline: [[g1_tower/_index|the g1 area
-chapter's graded scope bound rejects on sight any tower proof whose premises
-hold at the 5x+1 cousin]],
+against arguments that "prove too much". Consumed at lead grade only — tier-0
+context that moves no standing:
+[[wall/wallb/d1/L225_bs4_corridor_bar/leads/rrw_band_pricing/_index|L225's
+rrw_band_pricing lead reads eqs. 4.3-4.4's RRW rate function and Theorem 4.2
+against the corridor band]],
+[[g2_divergence/b1/L192_bs4_excursion_profile/leads/rrw_extremal_shapes/_index|L192's
+rrw_extremal_shapes lead runs Theorems 4.1-4.4's excursion laws and the
+two-segment extremal shape at the p^{5/6} bar]], and
+[[g0_cycles/L135_difference_lattice_autocorrelation/leads/sinai_structure_source/_index|L135's
+sinai_structure_source lead reads sec. 5.1's Structure Theorem restatement
+(Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is held as the
+literature home of the believed-divergence of 5x+1 that the corpus wields
+pervasively as falsifier discipline: [[g1_tower/_index|the g1 area chapter's
+graded scope bound rejects on sight any tower proof whose premises hold at the
+5x+1 cousin]],
 [[g2_divergence/gf/L180_pinning_package/doors/mt1_below_radius_one_criterion/_index|L180's
 mt1 door attaches the 5x+1 kill test to its residual route (d)]],
 [[g2_divergence/_index|the g2 chapter's Z_5 transport test declares any
@@ -110,7 +120,13 @@ correspondence -- every valuation word is exactly one odd residue class]] and
 densities tiling the odds]] restate this paper's word/residue machinery in
 valuation-word vocabulary, never naming Terras. The coefficient stopping time is
 housed at [[models_computation/L22_sigma_chi_agreement/_index|L22's sigma-chi
-agreement claim]].
+agreement claim]]. Prospective:
+[[g0_cycles/L135_difference_lattice_autocorrelation/leads/terras_run_start_source/_index|the
+terras_run_start_source lead names this primary text the decisive read for
+L135's Part B run-start rider -- the coding theorem at the all-ones word]] and
+[[g2_divergence/b1/L83_asymptotic_size_floor/leads/ccchallenge_pipeline/_index|L83's
+ccchallenge_pipeline lead cites the held scan in its source row]] -- open
+leads, nothing yet consumed at warranted grade.
 
 ### korec_1994_density_estimate.pdf
 

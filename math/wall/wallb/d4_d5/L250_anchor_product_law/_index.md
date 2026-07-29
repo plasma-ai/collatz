@@ -132,8 +132,7 @@ interior prune the same enumeration counts 34/11/14/6. The negation
 bijection and the count transport hold under BOTH conventions, and
 the evidence verifies both. (An audit note first
 pinned this convention after the bare counts proved irreproducible
-from prose alone; the convention is stated primary here, the date
-kept as provenance.)
+from prose alone; the convention is stated primary here.)
 
 **Label and adjudication scope.** The asymmetry source is
 exponent-constrained solvability of 2^e == s mod q^r — group theory

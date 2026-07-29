@@ -5,7 +5,8 @@ desc: |
   order pair through the admission bar (L323), the connector-lane
   pre-payment ledger (L331), and the anchored theorem chain — the
   anchored depth law AW (L332), the deep-horn ladder law DL (L334),
-  and the undercut ledger UC (L336).
+  and the undercut ledger UC (L336) — and the adopted AM-3
+  arrival-mantissa lock (L402).
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
@@ -37,19 +38,19 @@ Open program result; map: T.
 L332 (THEOREM AW, the anchored depth law): at every K-local Phi-anchor of depth
 d >= 2 (x_p >= 13, K >= p + d - 1) the climb is pd-free, C_p sits in the
 tight-future window (3d - 5, 3d], and the repay is within slack 4 of saturation
--- depth escalation at rate 2/3 forced; the zero-premium face d > r is empty
-(d = r the single boundary word); the twin pd instrument collapses on pole
-orbits. Anchored dichotomy: shallow premium horn vs deep ladder horn. Proved;
-map: T, q = 3.
+-- depth escalation at rate 2/3 forced; the zero-premium face d > r is empty (d
+= r the single boundary word); the twin pd instrument collapses on pole orbits.
+Anchored dichotomy: shallow premium horn vs deep ladder horn. Proved; map: T, q
+= 3.
 
 [[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334_theorem_dl_deep_horn_ladder/]]:
 L334 (THEOREM DL, the deep-horn ladder law): THEOREM AW's repay mined in
 mantissa/headroom coordinates y = x + 1 = 2^v m. At every deep K-local anchor
 the repay lands beyond the cash step and escalates depth at rate 5/3 (no rest
-point), hops are time-bounded by headroom, repays contract it, and anchors carry
-a linear-in-depth headroom floor -- the all-ones face is repelled at d >= 17;
-cascades are finite, forcing undercuts infinitely often on deep-cofinal orbits.
-Proved; map: T, q = 3.
+point), hops are time-bounded by headroom, repays contract it, and anchors
+carry a linear-in-depth headroom floor -- the all-ones face is repelled at d >=
+17; cascades are finite, forcing undercuts infinitely often on deep-cofinal
+orbits. Proved; map: T, q = 3.
 
 [[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336_theorem_uc_undercut_ledger/]]:
 L336 (THEOREM UC, the undercut ledger): the y-form pd instrument Phi_y = m^24
@@ -61,21 +62,19 @@ linear speed limit. Realized two-hop cascade: 61 members, least 2139. Proved;
 map: T, q = 3.
 
 [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402_am3_arrival_lock/]]:
-L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
-arrival mantissa is word-determined mod 3^o(s), and past the
-threshold s* <= (1/(L3 - 1)) log2 y_0 (1.7095 is only its
-four-decimal floor) it EQUALS the canonical representative in
-[1, 3^o(s)). Any hypothetical deep-horn orbit has a 100%
-canonical tail, typing the v3 wall as x2-x3 coset
-equidistribution. Adopted row of record; the word-determination
-congruence re-verified exhaustively in-tree. Map: T, plus lane,
-per L336's setting.
+L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every arrival mantissa
+is word-determined mod 3^o(s), and past the threshold s* <= (1/(L3 - 1)) log2
+y_0 (1.7095 is only its four-decimal floor) it EQUALS the canonical
+representative in [1, 3^o(s)). Any hypothetical deep-horn orbit has a 100%
+canonical tail, typing the v3 wall as x2-x3 coset equidistribution. Adopted row
+of record; the word-determination congruence re-verified exhaustively in-tree.
+Map: T, plus lane, per L336's setting.
 
 ***
 
 The connector stratum is where the mixed-scale signed-functional
 program meets the corridor's residency arithmetic and the anchored
-reading of divergent orbits. Its five claims fall in two lanes. The
+reading of divergent orbits. Its six claims fall in two lanes. The
 instrument lane: the two-germ signed order pair s5 passes the
 admission bar (L323) and receives its first theory act, the
 pre-payment ledger (L331) — s5 taxes corridor entries, never
@@ -87,4 +86,8 @@ depth law, L332); the repay obeys exact headroom bookkeeping that
 expels the all-ones family and forces undercut events on deep-cofinal
 orbits (the deep-horn ladder law, L334); and the undercut itself is
 priced by an exactly linear y-form ledger whose only funding channel
-is deep arrivals (the undercut ledger, L336).
+is deep arrivals (the undercut ledger, L336); and the adopted AM-3
+arrival-mantissa lock (L402) rides the same anchored lane, typing
+that lane's residual — every arrival mantissa is word-determined
+and, past an explicit threshold, canonical, so the open recurrence
+question is x2-x3 coset equidistribution, never exotic mantissas.

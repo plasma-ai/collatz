@@ -168,8 +168,9 @@ proposition.  The telescope, boundary-read inequality, and beta-free
 shallow form survived as conditional/self-contained fragments.  The full
 frozen row nevertheless cannot retain `proved` standing because
 whole-statement fidelity includes its consequence sentences and load-bearing
-imported steps.  No repaired theorem is filed under this id; any replacement
-must mint a new claim.
+imported steps.  No repaired theorem is filed under this id; the successor
+row is the quantifier-honest
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]].
 
 **Archive reading notes.** The committed chain data is map-convention
 sensitive: under the charter map C the committed chains provably fail — a

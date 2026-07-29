@@ -116,8 +116,8 @@ u-component satisfies u === 0 (mod 128) on the plus rig (checked
 exactly in the machine evidence, full mode), so (1,0) is reachable
 and (1,1) is not: the first j = 7 deviation cell sits at exactly
 l = 32, with the same sign as every verified cell. The j = 8 twin
-(first opportunity l = 64) is stated by (iii) as a bound only and
-remains untested (see the
+(first opportunity l = 64) and the j = 9 twin at l = 128 are settled
+by the same one-class collapse (see the
 [[wall/drift/L64_zero_state_carry_defect/doors/j8_twin/_index|j8_twin]]
 door).
 

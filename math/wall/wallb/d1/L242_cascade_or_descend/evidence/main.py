@@ -34,7 +34,7 @@ q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
 6. In-vivo at scale: the dichotomy and the funded-window displays on
    an off-base window of an orbit seeded near 2^181.
 
-Runtime: --quick ~2 s; full (default) ~6 s.
+Runtime: --quick ~1 s; full (default) ~4 s.
 """
 
 import sys

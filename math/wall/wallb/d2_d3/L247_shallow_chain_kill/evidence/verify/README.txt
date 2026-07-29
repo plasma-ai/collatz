@@ -4,7 +4,7 @@ Independent attack and verification harness for the whole-row
 verification of L247 (`math/wall/wallb/d2_d3/L247_shallow_chain_kill`)
 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, run by verify steward
 `presail.collatz.wallb.verify_l247`. The report consuming these legs is
-`../report/REPORT.md`.
+`report.txt` beside the legs.
 
 ## Rerun
 
@@ -12,12 +12,10 @@ at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, run by verify steward
 bash run_all.sh        # runs every leg; exit 0 iff all pass
 ```
 
-`../scripts/test.sh` invokes `run_all.sh` automatically. The Python
-interpreter defaults to the repo's plasma env
-(`/Users/aturner/.pyenv/versions/plasma/bin/python`, override with
+The Python interpreter defaults to `python3` (override with
 `PLASMA_PY=...`); legs B and C are stdlib-only and run on any
 Python >= 3.11. Leg A extracts committed bytes fresh from the pin on
-every run (into `../tmp/leg_a_work/`, wiped first), so a clean state is
+every run (into a temp directory, wiped on exit), so a clean state is
 re-established by the leg itself.
 
 ## Exact-arithmetic discipline

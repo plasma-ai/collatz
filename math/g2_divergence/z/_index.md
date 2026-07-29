@@ -19,8 +19,8 @@ updated: 2026-07-24T06:32:19Z
 [[g2_divergence/_index|..]]
 
 [[g2_divergence/z/L313_critical_line_residue_routing/_index|L313_critical_line_residue_routing/]]:
-L313 (the lock's F1 routing): the critical-line residue of the wall's F1 face --
-divergent tail words at density 1/L3, uncapped at every fixed rational
+L313 (the lock's F1 routing): the critical-line residue of the wall's F1 face
+-- divergent tail words at density 1/L3, uncapped at every fixed rational
 subcritical slope -- partitions exactly into the zero-entropy corner (-> F3),
 the pinch band (-> the H2 corridor terrain, straddle certified by integer
 compares), and cofinal supercritical excursions (-> F2). Five not-capped
@@ -40,9 +40,9 @@ word-complexity stratum above periodic on the divergence side. Proved.
 nonzero integer under the shortcut Collatz map has a tail whose parity word
 equals the slope-1/log2(3) lower mechanical word W_gamma -- sign-blind, by
 composition: the plus side rides supplier L346 (Sturmian kill at drift 0), the
-minus side is elementary (conjugation to the 3n-1 twin makes the affine constant
-nonpositive). Upper codings covered at tail level. Proved; fence sentence only,
-no effective content.
+minus side is elementary (conjugation to the 3n-1 twin makes the affine
+constant nonpositive). Upper codings covered at tail level. Proved; fence
+sentence only, no effective content.
 
 [[g2_divergence/z/L363_rotation_constant_budget/_index|L363_rotation_constant_budget/]]:
 L363 (rotation-constant budget, M2 at A = 3 strict): every rotation of the
@@ -54,13 +54,13 @@ argmax = previous convergent numerator, extremal ratio limits. Proved; the
 splice's M2 leg discharged.
 
 [[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441_cf_lock_partial_closing_theorem/]]:
-L441 (the CF lock's partial closing theorem): at the aligned phase the canonical
-parity schedule agrees with the rung comparator on the zero window [1, h'-2],
-with quadratic defect bound 2(L+1)^2/(hh') + 4(L+1)/h' + 2; the demand D
-q' < 2^h holds in integer form; and Theorem L kills the canonical word at every
-value scale b0 <= 23683 on the certified ladder, boundary exact. The residual is
-named exactly: availability beyond the ladder (R-a) and the uniform-intercept
-timing lemma (R-b). Proved.
+L441 (the CF lock's partial closing theorem): at the aligned phase the
+canonical parity schedule agrees with the rung comparator on the zero window
+[1, h'-2], with quadratic defect bound 2(L+1)^2/(hh') + 4(L+1)/h' + 2; the
+demand D q' < 2^h holds in integer form; and Theorem L kills the canonical word
+at every value scale b0 <= 23683 on the certified ladder, boundary exact. The
+residual is named exactly: availability beyond the ladder (R-a) and the
+uniform-intercept timing lemma (R-b). Proved.
 
 ***
 

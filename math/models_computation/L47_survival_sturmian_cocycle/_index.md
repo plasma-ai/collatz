@@ -95,13 +95,33 @@ question becomes a cocycle Lyapunov-rate question (see the
 door). The multiplier m enters ONLY through the driving word; the additive
 constant b enters nowhere, which is the seed of L48.
 
+**The same word runs the z lane.** At m = 3 the driving word is the
+g2_divergence z lane's canonical mechanical word, letter for letter: with
+beta = log_3 2, clause (i)'s word -- the characteristic Sturmian word of
+slope log_3 2 -- is W(n) = floor((n+1) beta) - floor(n beta) shifted by
+one index (s_{j+1} = W(j)), the zero-entropy parity schedule that
+[[g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 kills
+at every certified value scale b0 <= 23683 (Theorem L, riding a
+ten-convergent certified CF ladder for log2 3)]] and that
+[[g2_divergence/z/L362_zk_fence_sentence/_index|L362 fences at tail
+level: no integral orbit tail realizes any slope-1/L3 lower mechanical
+word, at any intercept]]. The lanes ask different questions of the one
+word -- here, which residue classes its coefficient domination lets
+survive; there, whether any orbit tail realizes it as a parity word --
+and its window economics are computed twice: the survival side's interval
+blocks ([[models_computation/L497_m3_survival_growth_floor/_index|L497,
+whose breakpoint partition covers every window of this driving word]])
+and the z lane's zero windows are exchanges on the same word. Same-object
+identification, navigation only: neither lane consumes the other, and no
+standing moves across it.
+
 **Area frame.** [[models_computation/_index|The models_computation
 chapter frames the survival-spectra lane this claim generates: every
 cousin-family survival count in the area flows through this cocycle
 identification]].
 
 **How to verify.** Run `evidence/main.py` (`--quick` ~0.1 s, full
-~1 s; exact integer arithmetic only). It certifies nu_m per level by
+~0.8 s; exact integer arithmetic only). It certifies nu_m per level by
 the two-sided integer test, iterates the cocycle with every (iv)
 identity asserted per level, recomputes N_m(k) by a structurally
 different DP carrying (level, ones-count) with no excess coordinate,

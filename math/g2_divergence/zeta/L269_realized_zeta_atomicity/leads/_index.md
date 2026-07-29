@@ -18,14 +18,13 @@ updated: 2026-07-27T00:00:00Z
 [[g2_divergence/zeta/L269_realized_zeta_atomicity/_index|..]]
 
 [[g2_divergence/zeta/L269_realized_zeta_atomicity/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit/]]:
-Open lead: the published Fredholm-index bound on cycle count
-(Berg-Meinardus; Neklyudov, in-library) sits unaudited -- cycle
-finiteness is open, so the claim is conditional, non-effective, or
-gapped. The twin calibrates the audit: any sound reading must output
-at least 3 on 3n-1; a mechanism blind to the difference is vacuous and
-gets recorded as such. An author-recorded reading finds the paper's
-quantitative skeleton sign-covariant throughout, the index never
-computed a priori.
+Open lead: the published Fredholm-index bound on cycle count (Berg-Meinardus;
+Neklyudov, in-library) sits unaudited -- cycle finiteness is open, so the claim
+is conditional, non-effective, or gapped. The twin calibrates the audit: any
+sound reading must output at least 3 on 3n-1; a mechanism blind to the
+difference is vacuous and gets recorded as such. An author-recorded reading
+finds the paper's quantitative skeleton sign-covariant throughout, the index
+never computed a priori.
 
 ***
 

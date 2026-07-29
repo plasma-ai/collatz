@@ -19,17 +19,17 @@ updated: 2026-07-23T17:15:38Z
 
 [[models_computation/L69_terras_coding_nonregular/doors/bounded_carry_route/_index|bounded_carry_route/]]:
 Dormant door (reopening elsewhere): with R non-automatic, any automatic
-certificate family must route around the full coding relation. The live route is
-bounded-carry sub-relations — regular by construction — and the exact question
-is which coverage fragments survive the bound; that program is owned by the
-carry-language pages (L114, L115), with this theorem as its wall.
+certificate family must route around the full coding relation. The live route
+is bounded-carry sub-relations — regular by construction — and the exact
+question is which coverage fragments survive the bound; that program is owned
+by the carry-language pages (L114, L115), with this theorem as its wall.
 
 [[models_computation/L69_terras_coding_nonregular/doors/per_length_saturation/_index|per_length_saturation/]]:
 Dormant door: prove per-length saturation — that the states of live prefixes of
 each single length l (large enough in terms of j) already realize all
 ord_{2^j}(3) * 2^j residue pairs mod 2^j. The claim proves saturation over all
-lengths together; per-length attainment is machine-observed (all caps hit by
-l = 22 for j <= 6) but unproved.
+lengths together; per-length attainment is machine-observed (all caps hit by l
+= 22 for j <= 6) but unproved.
 
 [[models_computation/L69_terras_coding_nonregular/doors/refute_the_characterization/_index|refute_the_characterization/]]:
 Walled door: the adversarial program against the nonregularity theorem and the

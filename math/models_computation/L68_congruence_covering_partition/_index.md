@@ -73,7 +73,7 @@ status: proved
 tier: 1
 depends_on: [L20, L21]
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-23T19:37:06Z
+updated: 2026-07-28T07:49:39Z
 ---
 
 # models_computation/L68_congruence_covering_partition
@@ -94,13 +94,14 @@ recount, and the repaired novelty clause), and the open program for a growth law
 of the minimal ND_k automaton sizes.
 
 [[models_computation/L68_congruence_covering_partition/evidence/_index|evidence/]]:
-Machine evidence for L68: alive-class enumeration with exact orbit data,
-recorded survivor tables and exact |ND_k|min, staircase and partition
-arithmetic, definitional oracle to k = 10, lattice DP to k = 40, layer-2
-dichotomy (per-first-dip lo sweep with T^j-fixed-point attainers, coverage
-sweep, 1,755 pieces), the set-level partition diff between the b signs (2/4/2048
-residues at k = 2/3/12), and mutation probes. Exact integer arithmetic; quick
-~0.1 s, full ~0.6 s.
+Machine evidence for L68: alive-class enumeration with exact
+orbit data, recorded survivor tables and exact |ND_k|min,
+staircase and partition arithmetic, definitional oracle to
+k = 10, lattice DP to k = 40, layer-2 dichotomy (per-first-dip
+lo sweep with T^j-fixed-point attainers, coverage sweep, 1,755
+pieces), the set-level partition diff between the b signs
+(2/4/2048 residues at k = 2/3/12), and mutation probes. Exact
+integer arithmetic; quick ~0.1 s, full ~0.4 s.
 
 ***
 
@@ -117,8 +118,7 @@ not a residue fact: the drift condition reads only the odd-step
 count a_j, and parity words biject with classes
 ([[models_computation/L21_fixed_level_obstruction/_index|L21, whose
 Terras-bijection convention and survivor tables this page consumes]]),
-but a_j
-itself depends on b through the orbit parities, and the partitions
+but a_j itself depends on b through the orbit parities, and the partitions
 differ as set systems from k = 2 on (1 mod 4 separates the signs;
 the evidence pins the exact diff counts). An argument consuming the
 partition SETS can therefore see the sign; one consuming only the
@@ -131,11 +131,11 @@ obstruction ledger: the counts here cross-validate the survivor data
 of L21 (and the b = +1 threshold-slack datum re-derives
 [[models_computation/L20_dk_exactly_regular/_index|the M_c in
 {0, 1} boundary fact of L20]]) through a DP that shares no code or
-representation
-with either. The dip condition depends on a class only through its
-odd-step count, so survivors are counted by a pure lattice walk --
-that collapse from residue enumeration to a two-parameter DP is what
-makes the k = 40 cross-check cheap and exact.
+representation with either. The dip condition depends on a class
+only through its odd-step count, so survivors are counted by a
+pure lattice walk -- that collapse from residue enumeration to a
+two-parameter DP is what makes the k = 40 cross-check cheap and
+exact.
 
 **Conventions.** ND_k and the first-dip families are languages of
 words of exactly k letters over {0, 1}: the LSB-first base-2 digits
@@ -155,7 +155,7 @@ the partition layer whose sign split the area's coverage arguments
 must respect]].
 
 **How to verify.** Run `evidence/main.py` (`--quick` ~0.1 s;
-default = full ~0.6 s measured). It expands alive classes
+default = full ~0.4 s measured). It expands alive classes
 level-by-level carrying exact orbit values (asserting the affine
 sibling identity against direct T-orbit simulation on every instance
 with representative <= 2^14), rebuilds ND_k and its minimal sizes by

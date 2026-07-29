@@ -20,11 +20,32 @@ literature, and corpus states *why* — a labeled edge, never a naked link. This
 page is how that edge is written so it is true, so it survives the tooling, and
 so a reader can tell a load-bearing edge from a decorative one.
 
+## The standing hunt
+
+The weave is not only maintenance. Every seat that works the corpus is charged
+to hunt connections its work exposes: a mechanism this card shares with a
+distant one, an object two areas compute under different names, a recorded
+result that composes with the one under attack toward a docket the chart ranks.
+When both ends are recorded, wire the connection as a labeled edge then and
+there — an edge that dies in a step transcript is corpus the ship paid for and
+never received. The hunt binds every seat; the wiring surface does not — a seat
+whose mandate stops short of claim prose (a scout's ends at its target claims'
+`leads/` and `routes/`) discharges the hunt by filing the connection as a lead
+on the claim it would move or raising it to its parent, never by writing prose
+outside its mandate. When the connection is a chain worth real work — two or
+three recorded results that, composed, would move a kill — it files as a lead on
+the claim it would move, in the end-to-end map grammar where the chain runs to
+the kill itself ([[anatomy]]'s map form: a numbered chain, one link per entry
+argued in a paragraph, held links labeled, gaps named with owners), under
+[[anatomy]]'s lead law: where it points, what it rests on, what would upgrade
+it. The bar for filing is the lead law's own, and tier honesty is untouched: a
+hunted connection asserts navigation and possibility, never standing.
+
 ## What an edge owes
 
 An edge is a claim about two pages. It is written only when its reason can be
 stated from both endpoint pages **as they stand** — read the consuming page's
-proof or register to learn the role the input actually plays, then read the
+proof or `statement:` to learn the role the input actually plays, then read the
 target's `statement:` or `desc:` to confirm the target really supplies it.
 
 - **The label states the role, not the name.**
@@ -52,12 +73,10 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   only through another claim's import, the edge says so — link the shelf as the
   chain behind *that claim's* imported input rather than implying the page reads
   the source directly.
-- **A bare id is a legal citation with a different meaning.** Anatomy reserves
-  the unlinked `L<n>` for a read or interpretive context rather than a
-  proof-chain edge, and requires the page to say so explicitly. A weave pass
-  converts a bare id to a labeled edge only where the page's own prose shows a
-  consumed input; where the page states an interpretive-context use, the bare id
-  stays and the statement stays with it.
+- **A bare id is a legal citation with a different meaning** — anatomy's bare-id
+  rule. A weave pass converts a bare id to a labeled edge only where the page's
+  own prose shows a consumed input; where the page states an
+  interpretive-context use, the bare id stays and the statement stays with it.
 - **A posture line is a fence; a consumption paragraph beats it.** Pages declare
   dependency posture in explicit phrases — "cited as a bare id", "bare row", a
   Standing list opening "Cited in prose, outside this cluster:" — and the ids
@@ -106,14 +125,15 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   index lint as broken. A claim reaches its own doors, and another claim's
   doors, through labeled prose edges.
 
-- **Wikilink form is the explicit `/_index`, and the linter will not save you.**
-  A link whose target names a claim, door, or shelf **directory** without
-  `/_index` does not resolve as a wikilink — and `wiki lint` does not flag it.
-  Check the form by eye, or by asking whether each target plus `.md` exists on
-  disk. Repairing this form is a weave task in its own right: it converts an
-  edge that does not arrive into one that does, and a dependency row linked this
-  way still reads as unwoven to any census. A label may wrap across lines — the
-  corpus does this widely — but the target may not.
+- **Wikilink form is the explicit `/_index`, and `wiki lint` will not save
+  you.** A link whose target names a claim, door, or shelf **directory** without
+  `/_index` does not resolve as a wikilink — `wiki lint` does not flag it;
+  `tools reflint`'s wikilink sweep does, as a dangling wikilink (the test is
+  whether each target plus `.md` exists on disk). Repairing this form is a weave
+  task in its own right: it converts an edge that does not arrive into one that
+  does, and a dependency row linked this way still reads as unwoven to any
+  census. A label may wrap across lines — the corpus does this widely — but the
+  target may not.
 
 - **Wikilinks resolve within one wiki root only.** A reference from `wiki/` to
   `math/` is a plain path, and the reference linter checks any inline markdown
@@ -130,9 +150,9 @@ input, grouped by the part of the claim each serves.
 
 ## The roadmap currency test
 
-Anatomy rules that a checked box is a current fact rather than a log entry, and
-that delivered items fold into the standing prose or drop when the section is
-rewritten. Folding is the step that gets skipped, so it is the step to check:
+Anatomy rules that delivered items fold into the standing prose or drop when the
+section is rewritten. Folding is the step that gets skipped, so it is the step
+to check:
 
 1. **Read the item's fact, then look for it on the page.** A delivered item
    whose fact is already stated in the standing prose (or in the page's `desc:`)
@@ -152,8 +172,9 @@ rewritten. Folding is the step that gets skipped, so it is the step to check:
    item may move onto the lead, route, or door that owns it — but only after
    reading that page and confirming it carries the substance; the roadmap points
    at leads, routes, and doors and never duplicates them.
-3. **Rank what remains.** The **Next** list is moves worth trying, ranked. A
-   closed claim with nothing open says so in one line and carries no Next list.
+3. **Rank what remains.** The **Next** list is moves aimed at the claim's fall,
+   ranked by what each buys toward it, never by ease of the flip. A closed claim
+   with nothing open says so in one line and carries no Next list.
 4. **The section is prose plus checkboxes, never a changelog.** No dates, no
    session references, no history.
 
@@ -180,9 +201,9 @@ it from the workspace clone, editable
 the patch adjudication below needs the non-default converters) writes the
 Markdown via its marker backend — the one converter that reconstructs display
 math as LaTeX — and captures every other converter's disagreement as a git-style
-patch under a hidden `.<file>/` directory beside it. Adjudicate before trusting:
-read the patch files, settle each real disagreement against the PDF's own page
-image, fold the fixes into the `.md`, then delete the patch directories. The
+patch under a hidden `.<file>/` directory beside it. Adjudicate before use: read
+the patch files, settle each real disagreement against the PDF's own page image,
+fold the fixes into the `.md`, then delete the patch directories. The
 adjudicated `.md` is held beside its PDF as a reading companion — the PDF stays
 canonical, and provenance-grade citations (page, display, equation number) are
 still read against it. A holding that defeats even conversion is recorded as
@@ -222,14 +243,14 @@ decide the numbers, and both are easy to get wrong:
   target that ends in `doors/_index` also excludes links to *other* claims'
   doors, which are exactly the substantive cross-claim edges being counted.
 
-Under a real YAML parse and a parent-matched door rule, the census currently
-reads clean: every claim page's dependency rows are labeled body edges across
-all six areas, every claim carries its area frame, door flags stand adjudicated
-under the two overstatement classes below, and the shelf catalogs carry
-converted hooks — the bare ids that remain are lawful interpretive-context
-citations under anatomy's bare-id rule, each beside a real edge or a recorded
-reason. The census is re-derived, never quoted: re-run it before trusting any
-number, and measure fresh whenever new claims land.
+Under a real YAML parse and a parent-matched door rule, the census reads clean
+when every claim page's dependency rows are labeled body edges across all six
+areas, every claim carries its area frame, door flags stand adjudicated under
+the two overstatement classes below, and the shelf catalogs carry converted
+hooks — the bare ids that remain are lawful interpretive-context citations under
+anatomy's bare-id rule, each beside a real edge or a recorded reason. The census
+is re-derived, never quoted: re-run it before relying on any number, and measure
+fresh whenever new claims land.
 
 Two reasons a census overstates the work, both worth checking before a page is
 touched. First, **a row absent from the body is often recorded in `statement:`**

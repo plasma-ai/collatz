@@ -22,7 +22,7 @@ verification of Lemma L at r <= 6, Theorem S chain by chain on the 422
 backward-walk chains at r <= 4, E <= 20 (the down-shifted and blocked splits,
 both signs), the 60 in-range Theorem S+ table pairs, and the exact r = 1 case;
 full mode adds the 319310-word extended tower sweep with the zero-undercut
-blocked hunt. `--quick` ~0.15 s, full ~0.7 s; r = 5 sits beyond every cap
+blocked hunt. `--quick` ~0.11 s, full ~0.41 s; r = 5 sits beyond every cap
 checked here.
 
 ***

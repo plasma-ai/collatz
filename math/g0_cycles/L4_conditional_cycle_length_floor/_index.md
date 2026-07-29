@@ -3,7 +3,7 @@ name: g0_cycles/L4_conditional_cycle_length_floor
 desc: |
   L4 (conditional cycle length floor): conditional on BOTH the
   Barina 2^71 verification floor and Hercher's Corollary-29
-  computation (program-trust leg, certifier defects recorded), every
+  computation (program-reliance leg, certifier defects recorded), every
   nontrivial positive T-cycle contains K > 1.375*10^11 odd elements;
   previous unconditional bound K > 7.20*10^10. Carries the m-vs-K
   correction: the raised floor buys the next K-threshold, not the
@@ -38,7 +38,7 @@ depends_on:
   - L119
   - L183
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-23T23:03:45Z
+updated: 2026-07-29T00:34:26Z
 ---
 
 # g0_cycles/L4_conditional_cycle_length_floor
@@ -51,16 +51,22 @@ exact external-input pins with the version reconciliation, and the m-vs-K
 correction.
 
 [[g0_cycles/L4_conditional_cycle_length_floor/doors/_index|doors/]]: Doors of
-L4: the hardened Corollary-29 re-execution (open; the only independent discharge
-of the program-trust leg), the next-m-increment push (walled: the per-m
-iteration stalls at m = 92 even at the raised floor), and the kernel-verified
-floor ladder (open: replace the program-trust floor premise with a kernel
-theorem).
+L4: the hardened Corollary-29 re-execution (open; the only independent
+discharge of the program-reliance leg), the next-m-increment push (walled: the
+per-m iteration stalls at m = 92 even at the raised floor), and the
+kernel-verified floor ladder (open: replace the program-reliance floor premise
+with a kernel theorem).
 
 [[g0_cycles/L4_conditional_cycle_length_floor/evidence/_index|evidence/]]:
-Machine evidence for L4: exact floor arithmetic, certified SdW ceiling enclosure
-at m = 92, threshold comparisons, and the falls-below-start exclusion shape at a
-toy floor. Run: python main.py [--quick].
+Machine evidence for L4: exact floor arithmetic, certified SdW ceiling
+enclosure at m = 92, threshold comparisons, and the falls-below-start exclusion
+shape at a toy floor. Run: python main.py [--quick].
+
+[[g0_cycles/L4_conditional_cycle_length_floor/leads/_index|leads/]]: Leads of
+L4: the kernel-census confluence (three areas — this claim's
+kernel-verified-floor door, L271's certified basin bounds at exactly V = 2^32
+and 2^40, L19's kernel census clause — name one missing verified-reflection
+kernel-census build). Tier-0 by construction; one directory per idea.
 
 ***
 
@@ -125,10 +131,10 @@ an exclusion-logic rebuild with 3n-1 twin control (non-fallers exactly {1,
 claim. The conditionality is dual and must be stated wherever the
 conclusion is used; the unconditional fallback K > 7.20·10^10 (the
 version-stable all-m row of Hercher's Corollary 24) needs only the
-published floor, not the 2^71 hypothesis, but shares the program-trust
+published floor, not the 2^71 hypothesis, but shares the program-reliance
 character of the underlying case analyses. The m ≥ 92 clause carries its
 own provenance: Theorem 23's iteration consumes Corollary-19-grade C++
-case analyses (the same program-trust character) and the printed-false
+case analyses (the same program-reliance character) and the printed-false
 Theorem 21, repaired as Theorem 21′ — the machine-checked consumer map
 of [[g0_cycles/L183_hercher_thm21_repair/_index|L183]] covers Theorem
 23, so the clause stands on the repaired statement; and the "m ≥ 93 is
@@ -142,7 +148,7 @@ charter conventions verbatim.
 
 **Literature.** [[library/collatz/cycles/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,
-the program-trust leg, and the version-stable Corollary-24 fallback
+the program-reliance leg, and the version-stable Corollary-24 fallback
 row -- consumed at their printed statements]];
 [[library/collatz/cycles/_index|the same shelf's Barina card grounds
 the verification-floor hypothesis's provenance]] -- the held paper
@@ -157,26 +163,26 @@ barrier computation downstream consumes]].
 ## Roadmap
 
 The proved implication, its tier warrant, and the m-vs-K correction are
-recorded in the prose above. The open work is the two trust legs plus
+recorded in the prose above. The open work is the two reliance legs plus
 one walled push:
 
 - [x] The next-m-increment push is walled by the performed
   [[g0_cycles/L119_hercher_ladder_stall/_index|L119 stall]] — reopening costs
   floor growth of verification-record scale (X_0 on the order of 2^75):
   [[g0_cycles/L4_conditional_cycle_length_floor/doors/next_m_increment/_index|next_m_increment]].
-- [ ] Discharge the program-trust leg by a hardened re-execution of Corollary 29
-  (race-free, exact or outward-rounded arithmetic):
+- [ ] Discharge the program-reliance leg by a hardened re-execution of
+  Corollary 29 (race-free, exact or outward-rounded arithmetic):
   [[g0_cycles/L4_conditional_cycle_length_floor/doors/hardened_cor29_rerun/_index|hardened_cor29_rerun]].
-- [ ] Replace the program-trust convergence floor with a kernel-verified one via
-  the chunked kernel-decide ladder:
+- [ ] Replace the program-reliance convergence floor with a kernel-verified
+  one via the chunked kernel-decide ladder:
   [[g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor/_index|kernel_verified_floor]].
 
 **Next:**
 
 1. The hardened Corollary-29 re-execution — the only independent
-   discharge of the program-trust leg; embarrassingly parallel,
+   discharge of the program-reliance leg; embarrassingly parallel,
    bounded above by the published five-week single-machine scale,
    with the two-tier partial-certificate design available.
 2. Fund the kernel floor ladder: H(2^32) at roughly two core-days,
    then H(2^40)/H(2^48) — below the 2^71 premise but of strictly
-   higher trust grade than any floor this claim can cite.
+   higher warrant grade than any floor this claim can cite.

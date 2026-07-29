@@ -21,12 +21,12 @@ updated: 2026-07-27T16:35:11Z
 
 [[wall/wallb/d2_d3/L248_growth_amortization/leads/_index|..]]
 
-[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/_index|evidence/]]: Probe for the chain-supply entropy budget: the exact bitlen law
-residuals along 12 consecutive horizon hops from a 401-bit shallow
-start, the flat-hop cost 1 - H2(1/L3), the critical shrink factor
-lambda* by bisection, the affordability function g, and the
-committed constructor's distance from the ceiling. A computation
-record for a heuristic lead — it prints its constants and exits 0;
+[[wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/_index|evidence/]]:
+Probe for the chain-supply entropy budget: the exact bitlen law residuals along
+12 consecutive horizon hops from a 401-bit shallow start, the flat-hop cost 1 -
+H2(1/L3), the critical shrink factor lambda* by bisection, the affordability
+function g, and the committed constructor's distance from the ceiling. A
+computation record for a heuristic lead — it prints its constants and exits 0;
 it gates no claim.
 
 ***
@@ -55,7 +55,7 @@ bitlen(hop(x)) = L3 * d + O(1).                                    (*)
 bookkeeping, not a model: it is the same `+1`-free accounting the wall's MARF
 slope rows already use, applied to the horizon schedule. Checked directly — 12
 consecutive hops from a 401-bit `x == 2 mod 4` start, `max |bitlen(hop x) - L3 d|
-= 1.80` bits (`new_chain_entropy_barrier.py`, key `law_star_max_abs_residual`).
+= 1.80` bits (`evidence/main.py`, key `law_star_max_abs_residual`).
 
 **What (\*) costs.** A hop that shrinks bitlen by factor `lambda` needs odd-step
 density `d/k = lambda / L3`. The typical density `1/2` gives

@@ -20,10 +20,10 @@ updated: 2026-07-27T16:38:33Z
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/evidence/_index|evidence/]]: The Stewart crossover check: recomputes both signed coset
-minima at L419's live rungs, sweeps the published floor over
-disclosed constants against the recorded window demand, and
-exits nonzero if any valid swept floor reaches the demand.
+[[g2_divergence/L419_coset_minimum_reduction/leads/stewart_two_base_engine/evidence/_index|evidence/]]:
+The Stewart crossover check: recomputes both signed coset minima at L419's live
+rungs, sweeps the published floor over disclosed constants against the recorded
+window demand, and exits nonzero if any valid swept floor reaches the demand.
 Exit 0 = green.
 
 ***

@@ -24,14 +24,11 @@ refutation-charged, on the iteration's claim-bearing product, before anything
 files — then the wrap-up that settles the iteration: the filing pen (this seat
 alone opens the corpus), the grade, the steer, the memory fold, the post-mortem,
 and the audited-state fingerprint COMMIT's finish gate re-runs. One honesty note
-belongs in the open: the thread that posed the plan audits its outcome. The
-guards are structural, never exhortative — the verdict lands in the ledger
-before any filing it could flatter, and the independence a cold session would
-buy is carried instead by the two detached fresh-context passes upstream,
-CONVERGE re-litigating the assault and RESOLVE re-verifying everything it stands
-on. It is unconditional: law compliance is not a judgment call, and no iteration
-is exempt, however small. The fenced block below is the deployable step file,
-byte-exact.
+belongs in the open: the thread that posed the plan audits its outcome, and the
+guards are structural, never exhortative — the fixed order above, and the two
+detached fresh-context passes upstream. It is unconditional: law compliance is
+not a judgment call, and no iteration is exempt, however small. The fenced block
+below is the deployable step file, byte-exact.
 
 ````markdown
 ---
@@ -85,10 +82,10 @@ computation that does not reproduce, the label that overstates its evidence -- a
 `proved` that is a sketch, a rung no artifact supports. Re-run ONE computation
 freshly in `$NODE_DIR/tmp/`, judged by the PRINTED output you produce now, never
 a recorded "green" or a bare exit code; keep the re-run bounded on its command
-line -- a missing library is an environment fault, not a failed reproduction. An argued central claim gets
-its most load-bearing step re-derived from the stated rule instead. Do not audit
-a child's internals: a claim on an unaudited child result is provisional, noted,
-never refuted here.
+line -- a missing library is an environment fault, not a failed reproduction.
+An argued central claim gets its most load-bearing step re-derived from the
+stated rule instead. Do not audit a child's internals: a claim on an unaudited
+child result is provisional, noted, never refuted here.
 
 **Nothing to audit is an honest verdict.** A product with no claim of record --
 pure management, scaffolding, record failures all the way down -- gets no
@@ -113,8 +110,7 @@ reason. No hedged middle: `REFUTED` names the defect precisely enough that the
 next PLAN can act on it; `UNRESOLVED` names what stays open and why; `SURVIVED`
 says "not refuted by this pass," never "verified" -- hygiene, not a tier. The
 entry takes one later addendum, the fingerprint below; until it lands the finish
-gate reads it as stale: a death mid-wrap-up still leaves the verdict on record,
-and the tokenless entry blocks the finish, never the commit.
+gate reads it as stale: a death mid-wrap-up still leaves the verdict on record.
 
 **Movement two -- wrap up: the verdict binds the filing.** First record each
 record failure as this iteration's failed approach, naming whose stamp broke --
@@ -169,12 +165,17 @@ a full-altitude swing that missed outranks a safe hit that settled nothing --
 the sharp post-mortem is every miss's duty, never its credit toward done. The
 steer carries what the attack settled structurally -- which decomposition held,
 which mechanism carried, which route ran thin -- per the altitude law of
-`wiki/nodes/steps.md`: the swing is the steering instrument, and a pose whose
-findings could not have changed the steer sat below altitude and grades with a
-token pose's standing -- child-sized work swung with no dip named in the plan
-grades the same way. And name what the product composes with: the standing
-claims a surviving result now connects to and the path it shortens -- or that
-it connects to nothing yet, said plainly. A corpus that only gains rows is not
+`wiki/nodes/steps.md`: a pose whose findings could not have changed the steer
+sat below altitude and grades with a token pose's standing -- child-sized work
+swung with no dip named in the plan grades the same way. And name what the
+product composes with: the standing claims a surviving result now connects to
+and the path it shortens -- or that it connects to nothing yet, said plainly.
+A composition that could reach the kill does not die in this record: file it
+as a map-lead on the kill shell's ladder in the map grammar of
+`wiki/anatomy.md` -- a numbered chain, one link per entry argued in a
+paragraph, held links labeled with live tiers, gaps named with owners --
+and where a landed result closes a charted gap, flip that map link to held
+in this same filing pass. A corpus that only gains rows is not
 gaining ground; the connection named here is pose material the next PLAN
 spends.
 

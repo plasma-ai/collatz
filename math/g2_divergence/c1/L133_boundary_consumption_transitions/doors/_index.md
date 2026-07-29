@@ -22,25 +22,25 @@ updated: 2026-07-23T20:52:12Z
 [[g2_divergence/c1/L133_boundary_consumption_transitions/doors/census_constancy/_index|census_constancy/]]:
 Open door: the 10-straggler census. Two targets: (i) prove the straggler set is
 nonempty for EVERY fixed pure-lattice depth b (measured constant at b <= 5);
-(ii) census constancy -- the same 10 states in every measured range, conjectured
-constant in general. The sharpest kill-or-confirm numerical target the
-transition system leaves: a range where the census changes kills the constancy
-reading; a proved realization argument confirms (i).
+(ii) census constancy -- the same 10 states in every measured range,
+conjectured constant in general. The sharpest kill-or-confirm numerical target
+the transition system leaves: a range where the census changes kills the
+constancy reading; a proved realization argument confirms (i).
 
 [[g2_divergence/c1/L133_boundary_consumption_transitions/doors/higher_window_levels/_index|higher_window_levels/]]:
 Dormant door: the h >= 2 transition system -- windows graded mod 3^h, states
-built from u mod 3^(h+2) with 3^h-refined affine cuts. The h = 1 construction is
-expected to transcribe verbatim (same pullback algebra, same one-generation
+built from u mod 3^(h+2) with 3^h-refined affine cuts. The h = 1 construction
+is expected to transcribe verbatim (same pullback algebra, same one-generation
 exactness, same growing filtration one level up); no derivation or run was
 performed, and nothing depends on it.
 
 [[g2_divergence/c1/L133_boundary_consumption_transitions/doors/substitution_presentation/_index|substitution_presentation/]]:
 Open door: prove the affine filtration is SELF-SIMILAR -- the generation-(g+1)
 cut family equals the generation-g family composed with one fixed affine
-substitution S. The substitution candidate is read off the proved one-generation
-pullback law; the open content is the exact equality of cut families at every
-rung (none missing, none extra). If it lands, the claim becomes a
-substitution-dynamical exactness statement.
+substitution S. The substitution candidate is read off the proved
+one-generation pullback law; the open content is the exact equality of cut
+families at every rung (none missing, none extra). If it lands, the claim
+becomes a substitution-dynamical exactness statement.
 
 ***
 

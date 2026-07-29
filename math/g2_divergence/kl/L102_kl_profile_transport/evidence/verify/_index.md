@@ -46,6 +46,5 @@ tracks, three m-values, boundary roots included, at the Corollary-3
 exponent 27/64 — and documents the (0,1] pin on c as load-bearing
 (a c > 1 instance genuinely breaks the gap-range absorption).
 
-**Runtime.** ~2 s on this box (the 18 exact-arithmetic sweeps
-dominate); no quick/full split (the `--quick` flag is accepted and
-ignored).
+**Runtime.** ~2 s (the 18 exact-arithmetic sweeps dominate); no
+quick/full split (the `--quick` flag is accepted and ignored).

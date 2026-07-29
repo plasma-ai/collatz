@@ -25,13 +25,13 @@ beta_7, residency invisible to every fixed integer shift. The door closes
 downward if a constancy-restoring representation of s5's class lands.
 
 [[wall/wallb/connector/L323_s5_bar_verdict/doors/tq7_intermediate_face/_index|tq7_intermediate_face/]]:
-Open door: the graded intermediate faces between TQ7's two. For
-2(t-1-K)/3 < d < 2(t-1)/3 the class m == -3^{-(t-2)} + 2^d mod 2^{d+1} has
-exhaustion depth exactly d and responds at least 3d - 2(t-1-K), strictly inside
-(0, 2K): the two faces are the endpoints of a graded staircase, and the graded
-classes exponentially outnumber the saturated face. Scope-bound: the bound is
-per-class from the exhaustion slot alone; tail slots are unpinned, so no
-full-spectrum claim exists.
+Open door: the graded intermediate faces between TQ7's two. For 2(t-1-K)/3 < d
+< 2(t-1)/3 the class m == -3^{-(t-2)} + 2^d mod 2^{d+1} has exhaustion depth
+exactly d and responds at least 3d - 2(t-1-K), strictly inside (0, 2K): the two
+faces are the endpoints of a graded staircase, and the graded classes
+exponentially outnumber the saturated face. Scope-bound: the bound is per-class
+from the exhaustion slot alone; tail slots are unpinned, so no full-spectrum
+claim exists.
 
 ***
 

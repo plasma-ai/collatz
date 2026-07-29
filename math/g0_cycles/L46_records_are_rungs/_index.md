@@ -123,7 +123,9 @@ values of R*, n_min(R*), and the charter-map length floor; a final
 section certifies the silent-block facts of
 [[g0_cycles/L46_records_are_rungs/silent_block|silent_block]]
 (additivity over R* on sampled offsets, the empty wrap exception,
-the block frontier at 2^71, and the 2^75 - 1 floor-raise price). The
+the block frontier at 2^71, and the 2^75 - 1 floor-raise price;
+the minimal killing floor ~2^71.88 display is recorded on
+silent_block, outside the evidence run). The
 proof in [_proof.md](_proof.md) is elementary and self-contained given
 the standard continued-fraction facts it names.
 
@@ -174,7 +176,8 @@ the vocabulary the counting stratum runs on]].
 - [x] The silent block (R*, q_23) settled on
   [[g0_cycles/L46_records_are_rungs/silent_block|silent_block]]:
   additivity continues exactly over R*, only R* is live there at
-  the 2^71 floor, and the 2^75 - 1 floor-raise price is recorded.
+  the 2^71 floor, and the floor-raise pricing is recorded (minimal
+  killing floor ~2^71.88 display; 2^75 - 1 the landmark line).
 - [ ] Killing R* itself -- beyond the product-form pinch by proof;
   needs residue-class machinery of the Hercher kind (L119/L183 hold
   that frontier) or the floor raise priced on silent_block.

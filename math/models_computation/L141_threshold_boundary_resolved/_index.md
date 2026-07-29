@@ -43,7 +43,7 @@ status: proved
 tier: 1
 depends_on: [L138, L139]
 created: 2026-07-23T19:00:00Z
-updated: 2026-07-23T18:50:14Z
+updated: 2026-07-28T10:52:45Z
 ---
 
 # models_computation/L141_threshold_boundary_resolved
@@ -72,6 +72,16 @@ direct T iteration (all parity words to j = 10), the threshold equivalence in
 both directions, the absorption bookkeeping on a concrete M = 64 form, the DC1
 sign layer (rho' <= 0; the uncovered D' cycle to j = 60), and mutation probes
 for each. Exact integer arithmetic; quick about 0.1 s, full about 0.2 s.
+
+[[models_computation/L141_threshold_boundary_resolved/leads/_index|leads/]]:
+Leads of L141: the growing-modulus confluence -- four
+monovariant-impossibility estates (MS boundaries, MARF potentials,
+schema v1, schema v2) terminating at the same growing-modulus
+frontier, one mechanism under the kills, one discharge interface
+(L24), and the crosswalk that would make kills transport -- and
+the tame/wild dichotomy -- the (GM) fence matched to Kohl's
+published tame/wild divide for residue-class-wise affine
+mappings, the existing toolbox for the surviving regime.
 
 ***
 

@@ -26,8 +26,8 @@ load-bearing use, together with the beta != 1 transfer rider.
 Open door [GAP-FP]: the first-passage/restart implication -- the one row of the
 consumption map with no class-level proof. Prove that the law of (first-passage
 value, next itinerary letters) at the stopping time tau matches rotated F x
-geometric words with error summable over the epoch sequence; consumes Ax5 at
-m' >= 1 plus Ax2 drift above the floor.
+geometric words with error summable over the epoch sequence; consumes Ax5 at m'
+>= 1 plus Ax2 drift above the floor.
 
 ***
 

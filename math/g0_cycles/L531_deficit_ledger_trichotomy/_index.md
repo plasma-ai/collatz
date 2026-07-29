@@ -62,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L371]
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T11:39:25Z
+updated: 2026-07-28T10:37:30Z
 ---
 
 # g0_cycles/L531_deficit_ledger_trichotomy
@@ -84,6 +84,11 @@ W(500), the crossover model's entry rungs and per-rung threshold monotonicity,
 exact Lemma T fits, the trichotomy scan, freshly constructed all-survive
 families at p = 13 and 17218217 with perturbation controls, and the flicker
 family's strata.
+
+[[g0_cycles/L531_deficit_ledger_trichotomy/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+deficit ledger and survivor trichotomy. One directory per idea;
+tier-0 by construction.
 
 ***
 

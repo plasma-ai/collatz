@@ -14,14 +14,14 @@ updated: 2026-07-27T13:45:08Z
 
 [[wall/wallb/d2_d3/L559_chain_ledger_repair/_index|..]]
 
-[[wall/wallb/d2_d3/L559_chain_ledger_repair/leads/fixed_threshold_r_extension/_index|fixed_threshold_r_extension/]]: Lead: the backward constructor's per-exhibit threshold is
-independent of chain length. At a fixed chain end z the validity
-minimum M'_r is one integer for every r >= 2, with M'_1 = 2 M'_2,
-so lengthening a chain sharpens the osc(gamma)/r budget at no
-threshold cost. Seeded near 2^100 the same construction reaches
-r = 20 with the threshold pinned at bit-length 160: the region
-above 2^85 is untouched because the fixture hardcodes its seed at
-2^60, not because the construction fails there.
+[[wall/wallb/d2_d3/L559_chain_ledger_repair/leads/fixed_threshold_r_extension/_index|fixed_threshold_r_extension/]]:
+Lead: the backward constructor's per-exhibit threshold is independent of chain
+length. At a fixed chain end z the validity minimum M'_r is one integer for
+every r >= 2, with M'_1 = 2 M'_2, so lengthening a chain sharpens the
+osc(gamma)/r budget at no threshold cost. Seeded near 2^100 the same
+construction reaches r = 20 with the threshold pinned at bit-length 160: the
+region above 2^85 is untouched because the fixture hardcodes its seed at 2^60,
+not because the construction fails there.
 
 ***
 

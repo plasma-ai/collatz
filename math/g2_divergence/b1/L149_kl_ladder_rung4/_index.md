@@ -155,7 +155,7 @@ real, quarter-integer heights) crosses activation thresholds only for shifts
 s <= 21 of smax = 54: exercising deeper thresholds needs exact closure counts in
 boxes of size ~2^{22..54} w, which is infeasible (the count itself grows like
 box^theta). Unlike at k = 3, where a single check at y = 20 > smax = 18
-exercised the full eighteen-term sum, the k = 4 full-sum case y > 54 has never
+exercised the full six-term sum, the k = 4 full-sum case y > 54 has never
 been empirically exercised. What covers the deep-shift rows instead: the
 ground-truth leg verifies every table row at every shift <= 54 on the real C-map
 (child edges in both directions, lift-image exactness, forced descent), and

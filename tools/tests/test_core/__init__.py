@@ -1,5 +1,6 @@
 """Tests for ``tools`` core."""
 
+from .test_display_extinction import *
 from .test_dyadic import *
 from .test_exactlog import *
 from .test_harness import *

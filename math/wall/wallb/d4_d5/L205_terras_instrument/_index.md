@@ -104,7 +104,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T03:05:50Z
+updated: 2026-07-28T10:40:40Z
 ---
 
 # wall/wallb/d4_d5/L205_terras_instrument
@@ -130,6 +130,14 @@ raise, twin word-set identity, exact budget tables to K = 64 with all pinned
 values, the bar exhibit at members ~2^186, forcing constants and the telescoped
 endpoint inequality, both supermartingale caps in integer form, the exact
 descent DP, and the q = 3 control grid.
+
+[[wall/wallb/d4_d5/L205_terras_instrument/leads/_index|leads/]]:
+Leads of L205: the m5 survival supply -- the
+infinite_never_descend door's named candidate (the exact DP's
+class refinement) already stands word-level in
+models_computation as L47's cocycle DP with L493's all-k floor,
+the host's D_k table its exact complement, L492's criticality
+dichotomy the host's one multiplier port under another name.
 
 ***
 
@@ -202,6 +210,21 @@ port, and it is a multiplier port, not a sign port. The door
 conclusion this row feeds: a measure statement that consumes the sign
 must put sign-variant content into the exceptional-set structure
 itself -- word-defined exceptional sets provably cannot carry it.
+That demanded shape now stands realized at tier 1 in the kernel
+strata lane:
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's
+NPT/BTF floors are sign-blind after an absolute-value carry repair,
+with every sign-variant fact in the exceptional-set structure -- the
+realized-cycle exception inventory, {1} on the plus map against
+(1), (5, 7), (17, 25, 37, 55, 41, 61, 91) on the minus map in its
+bounded census]] -- an exception set indexed by realized cycles, not
+by words, so the sign sits exactly where this row's disposition
+routes it. The census stratum states the same routing law one
+instrument over:
+[[wall/wallk/L273_anchored_census_transport/_index|L273's blindness
+corollary -- uncoupled reads of the anchored censuses transport to
+the mirror map with equal soundness, so sign-variance must live in
+coupled or integer-grade reads]].
 
 **How to verify.** [_proof.md](_proof.md) carries the validity
 equivalence, the budget combinatorics, the forcing telescoping, both

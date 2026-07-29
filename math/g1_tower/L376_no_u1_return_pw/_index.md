@@ -133,6 +133,27 @@ Statement hygiene inherited from the draft of
 record: the X_f >= N hypothesis of the earlier charter form is
 unnecessary and dropped; E >= 1 is a consequence, not a hypothesis.
 
+**A prospective consumer of the fence facts.** The exact
+continued-fraction inventory certified here below the fence -- max
+quotient 55 through index 217, first exceedance a_218 = 100 -- is
+the "how often" data demanded by
+[[g2_divergence/zeta/L270_ef_reduction_window_landing/doors/f_bound_deep_regime/_index|L270's
+f_bound_deep_regime door, which asks for a convergent-gap bound on
+the near-critical cells of log2 3 consumed through L270's citable
+interface]]; no consumption is recorded, and nothing on this page
+rides on the edge.
+
+**A prospective consumer of the certified ladder itself.** The
+continued fraction of log2(3) certified here through index 530 is
+the deeper certified ladder that
+[[g0_cycles/L188_ostrowski_anchor_dichotomy/doors/deeper_caps/_index|L188's
+dormant deeper_caps door names as the only depth-limited ingredient
+for extending its anchor floors and attained witnesses past its
+202-term, cap-200 fence]]; of the three ingredients that door lists
+(terms, convergents, per-index sign certification), the first two
+are certified here and the third is not stated on this page. No
+consumption is recorded, and nothing on this page rides on the edge.
+
 **Area frame.** [[g1_tower/_index|The g1_tower chapter frames this
 claim as the gate leg of the return-side collapse: the fenced PW
 price every u = 1 mantissa return pays, joined downstream by the

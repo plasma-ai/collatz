@@ -32,9 +32,10 @@ effort: xhigh
 
 ## Sync
 
-The thread's radio contact -- once per iteration, here, and nowhere else: sync
-mode is retired, PREPARE never touches the inbox, and what this seat reads and
-answers is the loop's entire live-channel surface. Process the inbox on this
+The thread's radio contact -- once per iteration, here: sync mode is retired,
+PREPARE never touches the inbox, and every other seat's Radio-first check reads
+only what its subject or priority marks important, holding everything else for
+this seat -- the loop's one answering seat. Process the inbox on this
 attached thread: list what arrived (`fractal radio messages`), read it
 (`fractal radio read <uuid>` -- reading marks it read as this node), answer what
 needs answering -- a sibling blocked on your reply, an ack where a sender must

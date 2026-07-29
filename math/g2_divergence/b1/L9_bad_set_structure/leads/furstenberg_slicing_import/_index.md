@@ -20,14 +20,13 @@ updated: 2026-07-27T13:47:53Z
 
 [[g2_divergence/b1/L9_bad_set_structure/leads/_index|..]]
 
-[[g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import/evidence/_index|evidence/]]: Machine support for the lead's priced bridge: the L47 survivor
-recursion cross-checked against literal word enumeration and
-L498's integer anchor hinges, the L497 and L498 bounds on the
-rebuilt counts at every level, exhaustive both-sign fidelity of
-the threshold-window chain at low starts and just above the
-floor, the exact rational reciprocal bound as a function of the
-floor with its toll floors, and the T_{3,-1} basin census
-pricing the twin.
+[[g2_divergence/b1/L9_bad_set_structure/leads/furstenberg_slicing_import/evidence/_index|evidence/]]:
+Machine support for the lead's priced bridge: the L47 survivor recursion
+cross-checked against literal word enumeration and L498's integer anchor
+hinges, the L497 and L498 bounds on the rebuilt counts at every level,
+exhaustive both-sign fidelity of the threshold-window chain at low starts and
+just above the floor, the exact rational reciprocal bound as a function of the
+floor with its toll floors, and the T_{3,-1} basin census pricing the twin.
 
 ***
 

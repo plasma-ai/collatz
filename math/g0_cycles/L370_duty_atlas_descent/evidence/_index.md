@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:33:31Z
-updated: 2026-07-23T18:33:31Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g0_cycles/L370_duty_atlas_descent/evidence

@@ -16,17 +16,15 @@ updated: 2026-07-24T21:07:58Z
 First step of the scout loop, deployed as `00-PREPARE.md`; it runs with
 `detached: true` on `agent: claude`, `model: claude-fable-5` — orientation is a
 long careful read-and-reconcile, run detached to keep the attached session's
-context for the leads, and the pin is fixed per [[nodes/steps|steps]]: pin
-changes are canon revisions made between campaigns, never mid-run — a scout
-whose deltas briefs keep missing load-bearing deltas records the misses and
-radios its parent, canon-revision evidence for the operator's ledger. It opens
+context for the leads, and the pin is fixed per [[nodes/steps|steps]]. It opens
 each iteration and feeds 02-PLAN, which prices the survey fan-out from what this
 step writes to disk. Beyond the stock merge choreography, it hands PLAN every
-cross-step directive via `$NODE_DIR/tmp/prepare_deltas.md`, reconciles the
-scout's graded-lead ledger, and ends with a whole-tranche solvency check — the
-scout's cap is a whole number of fully priced iterations, and no survey may
-start that cannot be carried through grading. The fenced block below is the
-deployable step file, byte-exact; everything outside it is documentation.
+NODE.md-carried directive via `$NODE_DIR/tmp/prepare_deltas.md` (radio retunes
+are SYNC's, on the thread), reconciles the scout's graded-lead ledger, and ends
+with a whole-tranche solvency check — the scout's cap is a whole number of fully
+priced iterations, and no survey may start that cannot be carried through
+grading. The fenced block below is the deployable step file, byte-exact;
+everything outside it is documentation.
 
 ```markdown
 ---
@@ -39,9 +37,8 @@ effort: xhigh
 
 ## Prepare
 
-You run detached -- dispatched outside the loop's attached cadence, your session
-never weaving into PLAN's -- so everything the iteration needs from this
-orientation leaves here on disk, nothing in session memory.
+You run detached, so everything the iteration needs from this orientation
+leaves here on disk, nothing in session memory.
 
 **Skip the merge choreography below -- parent merge, child merges, link
 reconciliation, integration announcement -- if there is no parent branch and no
@@ -119,10 +116,12 @@ and missing descriptions is the parent's job at merge.
 
 **Announce integration.** When a merge brought in *materially new* work -- not a
 no-op/"Already up to date" merge, nor inherited scaffolding or `_index.md`
-link-row churn -- post a one-line outbox note naming what you integrated (e.g.
-"merged main.foo.bar's auth work") so the affected child and siblings see it via
-their feed. Skip the note for trivial/scaffolding-only merges (avoid empty
-per-iteration noise). It is a broadcast -- expect no reply.
+link-row churn -- post a one-line outbox note
+(`fractal radio post "<note>" --subject="<subject>" --priority=<0-10>`) naming
+what you integrated (e.g. "merged main.foo.bar's lemma work") so the affected
+child and siblings see it via their feed. Skip the note for
+trivial/scaffolding-only merges (avoid empty per-iteration noise). It is a
+broadcast -- expect no reply.
 
 **Absorb the fresh parent state.** The parent merge is why re-surveying is worth
 anything: you survey against the parent's CURRENT position, and a survey aimed
@@ -131,25 +130,28 @@ change from the artifacts on disk, never from recollection of a prior iteration
 -- `git log --oneline $PRE_MERGE..HEAD` and `git diff $PRE_MERGE..HEAD` show
 exactly what arrived; read those alongside the mission and any updated
 directives in the Instructions above (your parent retunes you -- cadence, survey
-width, focus -- by radio or NODE.md edits; record each directive in
-`$NODE_DIR/tmp/prepare_deltas.md` below and apply it at PLAN) and the
+width, focus -- by NODE.md edits read here and by radio directives that land
+at SYNC, on the thread, after this step; record each NODE.md-carried directive
+in `$NODE_DIR/tmp/prepare_deltas.md` below and apply it at PLAN) and the
 mission-relevant pages the diff touched: claim-ledger rows added or moved in
 `math/lemmas.md`, doors newly walled or reopened, new claim pages, area chapter
 changes, sibling results landed. Write the deltas as a short list in
-`$NODE_DIR/tmp/prepare_deltas.md`, carrying the literal pre-merge hash (PLAN
-spot-checks this brief against `git diff --stat <hash>..HEAD` -- a brief that
-hides a load-bearing delta is caught there) -- PLAN aims the next survey at
-exactly these, and this file is the only carrier across the step boundary:
-nothing from this orientation rides session memory into PLAN. If the merge was
-"Already up to date" and nothing else moved, record exactly that in the same
-file: an unchanged-state note is a real orientation result, and PLAN then
-deepens standing leads rather than re-running last iteration's survey against
-unchanged state.
+`$NODE_DIR/tmp/prepare_deltas.md`, opening with the current `$ITER_REF` on its
+first line -- the stamp PLAN reads to tell this iteration's brief from a stale
+one -- and carrying the literal pre-merge hash (PLAN spot-checks this brief
+against `git diff --stat <hash>..HEAD` -- a brief that hides a load-bearing
+delta is caught there) -- PLAN aims the next survey at exactly these, and this
+file is the only carrier across the step boundary. If
+the merge was "Already up to date" and nothing else moved, record exactly that
+in the same file: an unchanged-state note is a real orientation result, and
+PLAN then deepens standing leads rather than re-running last iteration's
+survey against unchanged state.
 
 **Reconcile the graded-lead ledger.** Read `$MEMORY_DIR/leads.md` end to end --
 the ledger of every lead this scout has issued, one row per lead: name, one-line
 idea, grade (worth a node / worth a note / dead), lens-tag, opt-in condition
-when dead, and whether the parent consumed it. If it does not exist (first
+when dead, the needed refinement (`refine:`) when only a version died, and
+whether the parent consumed it. If it does not exist (first
 iteration), create it now with `desc:` frontmatter and a legend naming those
 columns, then `wiki update --path=$MEMORY_DIR` -- every later step assumes it
 exists: REVIEW grades into it, and a missing ledger makes grades vanish

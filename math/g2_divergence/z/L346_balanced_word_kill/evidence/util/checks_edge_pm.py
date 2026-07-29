@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pod_P12 round 1, part 6: the edge (alpha ~ gamma) with LEMMA P+-.
+"""The edge (alpha ~ gamma) with LEMMA P+-.
 
 Probe j3b exposed the EDGE COINCIDENCE: at s = 0 every long
 q_m-agreement position carries a SUBCRITICAL window (the window count

@@ -18,14 +18,14 @@ updated: 2026-07-24T03:39:43Z
 
 [[wall/wallb/d4_d5/L252_margin_residual_identity/_index|..]]
 
-[[wall/wallb/d4_d5/L252_margin_residual_identity/evidence/main.py|main.py]]: Deterministic
-verifier (exit 0 = green, ~0.1 s both modes; 19 checks): Lemma M0 and the P-C
-congruence on the full 1256-chain backward enumeration with the frozen
-mu-symmetric per-cell counts, the P-R two-tier bounds with the named
+[[wall/wallb/d4_d5/L252_margin_residual_identity/evidence/main.py|main.py]]:
+Deterministic verifier (exit 0 = green, ~0.1 s both modes; 19 checks): Lemma
+M0 and the P-C congruence on the full 1256-chain backward enumeration with the
+frozen mu-symmetric per-cell counts, the P-R two-tier bounds with the named
 sharp-bound witness, the committed q = 9 example, the P-W window legs on the
-four kill families (216 windows in full mode) with the general-q analogues, the
-realization-face census (42 classes / 110 chains), the P-V and P-T legs, and
-the 144-window mechanical gate against the canonical evaluator.
+four kill families (216 windows in full mode) with the general-q analogues,
+the realization-face census (42 classes / 110 chains), the P-V and P-T legs,
+and the 144-window mechanical gate against the canonical evaluator.
 
 ***
 

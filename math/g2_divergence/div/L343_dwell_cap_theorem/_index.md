@@ -97,7 +97,8 @@ rationals bracketed, Terras completeness, the carry negation-conjugacy with
 transition-level isomorphism and equal path counts, and reference-orbit run
 caps. Exit 0 = green.
 
-[[g2_divergence/div/L343_dwell_cap_theorem/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the dwell-cap
+[[g2_divergence/div/L343_dwell_cap_theorem/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the dwell-cap
 theorem. One directory per idea; tier-0 by construction.
 
 ***
@@ -225,9 +226,13 @@ clause.
 
 **Next:**
 
-1. The in-tree consumers -- L393, L413, L565, L566 cite this row --
-   each still carry their own verification burden; this row's tier 1
-   clears their dependency audits of it, nothing more.
+1. Seven in-tree consumers stand proved at tier 0 -- L341, L393, L413,
+   L535, L540, L565, L566 cite this row -- and each still carries its
+   own verification burden; this row's tier 1 clears their dependency
+   audits of it, nothing more. The remaining citing rows either hold
+   tier 1 on their own fresh-context verifications (L533, L534, L547,
+   the corset chain), with their dependency audits of this row cleared,
+   or are refuted (L416, L417) with no burden left to carry.
 2. Attack the spray residual where it lives: the
    [[g2_divergence/div/L325_divclose_equivalence_package/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    door on L325, consuming clause (c)'s reduction -- without assuming a

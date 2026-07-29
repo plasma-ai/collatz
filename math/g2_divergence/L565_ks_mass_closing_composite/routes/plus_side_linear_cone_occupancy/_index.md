@@ -7,7 +7,8 @@ desc: |
   the density-one dyadic-occupancy adversary -- plus-side in-strip
   finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
   weaker than the KS-mass close, priced in occupancy mass rather
-  than ledger positivity. Tier-0 lead material, not probed.
+  than ledger positivity. Tier-0 lead material, not probed;
+  adoption reads the probed copy on L416's ladder.
 tags: []
 sources: []
 status: open
@@ -25,6 +26,11 @@ updated: 2026-07-26T09:15:00Z
 face, built on the twin-side pricing of the sign separator
 [[wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the live
 ledger row).
+
+**Pre-probe copy.** This copy predates the route's first probe: the probed
+copy, with its evidence leg, rides L416's ladder at
+[[g2_divergence/L416_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/_index|L416's copy]],
+and adoption reads the probed copy, never this one.
 
 **The linear cone (author-recorded derivation, four displayed lines from
 L321(i) alone).** Let a T-orbit from x_0 have its parity word in STRIP(B)

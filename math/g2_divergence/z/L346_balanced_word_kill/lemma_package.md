@@ -271,9 +271,9 @@ the J2 probe (demand up to 764.5 bits at k_m = 1362 on the 1-tail angle,
 true realizer 2^{1360}; the edge angle log2(3) shows the alternating
 supercritical scales with demand 492 at k_m = 567, realizer 2^{564}).
 
-This is, to the knowledge of the recording pass (corpus and
-literature searched), the first divergence-side rigidity statement one full
-complexity stratum above the periodic kill (L11 / L260): it excludes
+This is, to our knowledge (corpus and literature searched), the
+first divergence-side rigidity statement one full complexity stratum
+above the periodic kill (L11 / L260): it excludes
 an uncountable-in-closure, complexity-(n+1) family at every drift,
 not by statistics but by 2-adic-to-Archimedean pricing at unbounded
 scales.
@@ -427,8 +427,7 @@ the stretch w_{n+q_m} = w_n, so the letter entering the sliding
 window always equals the letter leaving), and the machine probe
 (the J3b probe) shows the frozen count at every long-agreement position
 is the subcritical one — every long q_m-agreement at the edge is
-agreement with a POSITIVE pole. (First derivation of J5(c) died
-here; retraction recorded in log.md.) The repair is Lemma P±: the
+agreement with a POSITIVE pole. The repair is Lemma P±: the
 orbit diverges, so x_{n*} != pole, and with u = u(n*),
 Q = 2^{q_m} - 3^{o_u} (either sign), |Q| <= 2^{q_m}(1 + 2^{0.585
 q_m - q_m}) <= 2^{q_m + 1}, P = A_u <= 2^{1.585 q_m + 0.6} <=
@@ -459,14 +458,15 @@ d+1 for d >= 3, which would contradict the two-value run law
 instantly) does NOT fire on them, because on a bounded-run orbit the
 Phi = x^24 2^{15v} local minima sit at v = 1 points (the climb burn
 rate 24(L3-1) - 15 = -0.96 < 0 puts anchors at run ends), and DL-1
-requires anchor depth >= 2 — consistent with d1_30's own loud fence
-("no claim that deep anchors recur on divergent orbits"). The
+requires anchor depth >= 2 — consistent with the deep-horn ladder's
+own loud fence (no claim that deep anchors recur on divergent
+orbits). The
 squeeze-stage instruments for the residue are therefore: (i) the
 multi-scale max-plus closure over the two-value gap renormalization
 (the adversary phase must make the early window avoid long gaps at
 EVERY scale simultaneously; Ostrowski digit constraints per scale;
-finite computation per quotient bound — exactly the idea card's
-program A residue), and (ii) the 3-adic defect-transfer (SER pitch
+finite computation per quotient bound), and (ii) the 3-adic
+defect-transfer (SER pitch
 2), which prices the 0-letters (single evens, density 1-alpha) on
 the 3-adic side where these words are extreme.
 
@@ -512,20 +512,20 @@ by Lemma P; invert the affine composition n = (y 2^{la+ld} - A_P)/
 3^{o_P}. QED
 
 For the corridor block u = 011 (A = 10, q = 1, pole -10, the L298
-floor-word block; slope 2/3, s_corr = 2 L3 - 3 ≈ 0.16993/3... exactly
-2L3 - 3 ≈ 0.16993): the two floors trade at 3a = 3b - a(2L3 - 3) -
-O(1), giving the exponent floor over all one-defect splits of length
-k:
+floor-word block; slope 2/3, per-letter drift s_corr = (2L3 - 3)/3 ≈
+0.05664, per-period drift exactly 2L3 - 3 ≈ 0.16993): the two floors
+trade at 3a = 3b - a(2L3 - 3) - O(1), giving the exponent floor over
+all one-defect splits of length k:
 
     m_1D(k) >= 2^{delta_1D k - O(1)},
-    delta_1D = 1/(2 + (2L3 - 3)/3 * 3) ... = 3/(6 + (2L3-3)) = 0.4863.
+    delta_1D = 1/(2 + (2L3 - 3)/3) = 3/(6 + (2L3-3)) = 0.4862.
 
 Machine D2: bound verified on all 64 (a,b) grid words; pessimal-split
 exponents at k = 31, 61 match; measured R=2 stratum minima m(k) ~
-2^{0.66k} (D1, reproducing mountains#2 exp2 and extending to k = 26)
+2^{0.66k} (D1, computed to k = 26)
 sit strictly above the one-defect floor, as they must (the stratum
-constrains far more than one defect). KILL TEST of the idea card
-("cannot beat 2^{o(k)}") — PASSED with delta_1D = 0.486.
+constrains far more than one defect). The "cannot beat 2^{o(k)}"
+KILL TEST — PASSED with delta_1D = 0.486.
 
 Iterating SER-1D along multi-defect decompositions is the same
 demand/supply game as sec. 7 with the corridor as "angle" — one
@@ -555,8 +555,8 @@ bars sign-blind proofs of the CONJECTURE; a divergence-word rigidity
 theorem true for both signs asserts nothing the twin falsifies, and
 the stratum where the twin DOES differ (periodic words) is priced by
 the genuinely signed layer. Sign-blind STATISTICS still cannot see
-any of secs. 4-8 (the twin's word census is IDENTICAL at every k;
-mountains#2 tables) — the mechanism is arithmetic (residue pinning to
+any of secs. 4-8 (the twin's word census is IDENTICAL at every k) —
+the mechanism is arithmetic (residue pinning to
 named skeleton points), not distributional. The L329(f) fence is
 honored: everything here lives on the integer side (the words are
 realizable over R arbitrarily long; the kill is 2-adic-integral).

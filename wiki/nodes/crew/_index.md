@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
-updated: 2026-07-25T22:29:29Z
+updated: 2026-07-28T06:58:32Z
 ---
 
 # nodes/crew
@@ -17,10 +17,10 @@ updated: 2026-07-25T22:29:29Z
 [[nodes/_index|..]]
 
 [[nodes/crew/crew__00_prepare|crew__00_prepare]]: The detached orientation step
-of the crew loop — it processes the radio inbox, merges upstream parent and
-ready-child work, verifies each merge actually landed, parks conflicts it does
-not own fail-loud for PLAN, records child trajectories for MANAGE, and writes
-the deltas brief that is its entire product across the step boundary.
+of the crew loop — it merges upstream parent and ready-child work, verifies each
+merge actually landed, parks conflicts it does not own fail-loud for PLAN,
+records child trajectories for MANAGE, and writes the deltas brief that is its
+entire product across the step boundary.
 
 [[nodes/crew/crew__01_sync|crew__01_sync]]: The attached sync step of the crew
 loop — the thread's one radio contact per iteration, before planning: inbox read
@@ -67,9 +67,9 @@ on-disk spawn verification, and the scout health-check.
 
 [[nodes/crew/crew__08_commit|crew__08_commit]]: The final commit-and-finish step
 of the crew loop — it kills background compute, runs the completion check behind
-the campaign's stale-review and pinned-model finish gates, commits the iteration
-through fractal commit, and signals node finish only over the committed final
-text.
+the campaign's three finish gates — stale-review, pinned-model,
+refuted-requirement — commits the iteration through fractal commit, and signals
+node finish only over the committed final text.
 
 ***
 
@@ -87,10 +87,11 @@ the state of the work: the adversarial audit first, then the filing, the grade,
 and the steer. No menus, no optional steps, no per-node reshaping: the one
 structural condition is 07-MANAGE, required unless the node is a leaf, whose
 seed drops that one file and keeps every other step. Every crew node attacks its
-problem every iteration — a heavy-MANAGE iteration attacks lightly, never not at
-all — and downstream spend follows the product: a clean win is confirmed and
-closed, never re-derived and decorated. REVIEW is unconditional, its audit
-movement first in every iteration: law compliance is never a judgment call.
+problem every iteration — a heavy-MANAGE iteration attacks a tighter question at
+the same height, never a lower aim and never not at all — and downstream spend
+follows the product: a clean win is confirmed and closed, never re-derived and
+decorated. REVIEW is unconditional, its audit movement first in every iteration:
+law compliance is never a judgment call.
 
 Every attached seat (SYNC, PLAN, REVIEW, MANAGE, COMMIT) runs fable-5 at xhigh —
 one cached thread; every detached seat runs fresh (PREPARE on fable-5 at xhigh;

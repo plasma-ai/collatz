@@ -5,37 +5,54 @@ desc: |
   coset modulo 3^n -- the mod-9 localisation is an equality, not an
   inclusion, so a full period's value set is completely pinned and
   conductor-free, and what stays open for proper segments is the
-  order of visitation, never which values occur.  Tier-0 by
-  construction; one directory per idea.
+  order of visitation, never which values occur; and the
+  Konyagin-Shparlinski long-window law, the literature cap on
+  where a proper-segment floor can live.  Tier-0 by construction;
+  one directory per idea.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T14:52:53Z
+updated: 2026-07-28T10:21:28Z
 ---
 
 # g2_divergence/L561_coset_segment_dichotomy/leads
 
 [[g2_divergence/L561_coset_segment_dichotomy/_index|..]]
 
-[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/_index|coset_is_full_mod9_fibre/]]: Open lead: L561's mod-9 localisation is an equality, not an
-inclusion -- the coset 2^{-1}<8> is exactly the residues 4 and 5
-modulo 9 below 3^n, by inclusion plus a cardinality count against
-clause (a).  A full period's value set is therefore conductor-free,
-clause (d)'s obstruction becomes quantitative, and the open
-proper-segment question relocates from which values occur to where
-the orbit visits them.  The executed probe below prices that
-question.
+[[g2_divergence/L561_coset_segment_dichotomy/leads/character_sum_long_window_law/_index|character_sum_long_window_law/]]:
+Open lead (literature): the Konyagin--Shparlinski tract's character-sum bounds
+for exponential functions at prime-power moduli -- q = 3^n with 2 a primitive
+root the strongest case -- force equidistribution of windowed segments of
+L561's inverse-cube orbit once the window length passes an explicit power of
+the order, so the windowed minimum goes small above the crossover and L568's
+missing repulsion localizes to short windows on the kernel branch. Tier-0
+context.
+
+[[g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/_index|coset_is_full_mod9_fibre/]]:
+Open lead: L561's mod-9 localisation is an equality, not an inclusion -- the
+coset 2^{-1}<8> is exactly the residues 4 and 5 modulo 9 below 3^n, by
+inclusion plus a cardinality count against clause (a). A full period's value
+set is therefore conductor-free, clause (d)'s obstruction becomes quantitative,
+and the open proper-segment question relocates from which values occur to where
+the orbit visits them. The executed probe below prices that question.
 
 ***
 
-One lead stands on this claim, open.  It reads L561's clause (b) as an
-equality rather than an inclusion: the coset is not merely contained in the
-residues congruent to 4 or 5 modulo 9, it is exactly the set of all of them
-below the conductor.  A counting step against clause (a) closes the gap.  The
-consequence is that a complete period's value set is fully determined and
+Two leads stand on this claim, both open.  The first reads L561's clause (b)
+as an equality rather than an inclusion: the coset is not merely contained in
+the residues congruent to 4 or 5 modulo 9, it is exactly the set of all of
+them below the conductor.  A counting step against clause (a) closes the gap.
+The consequence is that a complete period's value set is fully determined and
 independent of the conductor, so clause (d)'s obstruction is quantitative --
 any proposed growing floor fails on a growing set of positions, not at one
 witness -- and the open proper-segment question is relocated: it is a question
 about where the orbit of multiplication by the inverse cube visits the small
 values, never about which values are available.  What would sharpen it to a
-route is a positional statement for that orbit.
+route is a positional statement for that orbit.  The second is a literature
+lead on exactly that ask's long-window half: the Konyagin-Shparlinski tract's
+character-sum bounds at prime-power moduli -- q = 3^n with 2 a primitive root
+the strongest case -- force equidistribution of windowed segments above an
+explicit crossover length, so no conductor-growing floor lives on a long
+window and the genuinely open ground shrinks to short windows.  What would
+upgrade it is recomputing the tract's exponents at q = 3^n and stating the
+crossover against the wall-relevant window scale.

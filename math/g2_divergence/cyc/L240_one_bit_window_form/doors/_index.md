@@ -18,8 +18,8 @@ updated: 2026-07-23T23:44:43Z
 [[g2_divergence/cyc/L240_one_bit_window_form/doors/recertify_on_x_star_move/_index|recertify_on_x_star_move/]]:
 Standing re-certification duty: the claim consumes the wedge-hybrid price
 integer X* = 17233559145553948757361 as an exact named constant and does not
-re-derive wsum(q'). If the window theorem's X* ever moves by even one digit, the
-Lambda * X* product certification (_proof.md section 3) must be rerun -- a
+re-derive wsum(q'). If the window theorem's X* ever moves by even one digit,
+the Lambda * X* product certification (_proof.md section 3) must be rerun -- a
 one-line change in evidence/main.py, which takes X* as a named constant at the
 top. Dormant: X* is pinned by a two-codebase 23-digit agreement; no move is
 expected.

@@ -19,9 +19,9 @@ updated: 2026-07-23T21:33:47Z
 [[g2_divergence/realization/L131_joint_involution_statement/doors/general_m_instance_tables/_index|general_m_instance_tables/]]:
 Open door: run the chain-native derivation at general odd multipliers m and
 match full instance tables across the three formalisms. The transport lemma and
-boundary law hold verbatim for every odd m, and L106's dictionary and trichotomy
-are already general-m theorems; what is missing is the derived cell tables
-themselves beyond the m = 5 first-column facts.
+boundary law hold verbatim for every odd m, and L106's dictionary and
+trichotomy are already general-m theorems; what is missing is the derived cell
+tables themselves beyond the m = 5 first-column facts.
 
 ***
 

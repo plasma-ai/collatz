@@ -18,20 +18,20 @@ updated: 2026-07-27T16:38:33Z
 
 [[g0_cycles/L337_necklace_gcd_package/leads/_index|..]]
 
-[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/defect_and_coboundary|defect_and_coboundary]]: Proofs for the settled sub-results: the D-sign defect is
-delta(sgn D), hence a bounded coboundary; its ladder-Wronskian orientation
-law and failed immediate repairs; the amenable ax+b structure group and its
-character alpha; twin-odd class-zero and twin-blind nonzero-class examples;
-and the exact Kesten-Goldie boundary hypotheses. Tier-0 support; the open
-question remains on the lead card.
+[[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/defect_and_coboundary|defect_and_coboundary]]:
+Proofs for the settled sub-results: the D-sign defect is delta(sgn D), hence a
+bounded coboundary; its ladder-Wronskian orientation law and failed immediate
+repairs; the amenable ax+b structure group and its character alpha; twin-odd
+class-zero and twin-blind nonzero-class examples; and the exact Kesten-Goldie
+boundary hypotheses. Tier-0 support; the open question remains on the lead
+card.
 
 [[g0_cycles/L337_necklace_gcd_package/leads/perpetuity_quasimorphism_direction/evidence/_index|evidence/]]:
-Machine evidence for the perpetuity/quasimorphism lead: the exact
-kill test for the D-sign deformed-Rademacher defect (coboundary
-identity and 2-cocycle sweep, homogenization witness scan, the
-nine ladder Wronskian pairs, four twin cycle-word calibrations),
-the ax+b structure-group battery, the counting-class and sgn-rho
-cheap halves, the named-correction obstructions, and the exact
+Machine evidence for the perpetuity/quasimorphism lead: the exact kill test for
+the D-sign deformed-Rademacher defect (coboundary identity and 2-cocycle sweep,
+homogenization witness scan, the nine ladder Wronskian pairs, four twin
+cycle-word calibrations), the ax+b structure-group battery, the counting-class
+and sgn-rho cheap halves, the named-correction obstructions, and the exact
 Kesten-Goldie boundary certificates.
 
 ***
@@ -164,6 +164,35 @@ those funnel back through the ax+b structure group, where the only
 character is alpha. The gap between the two is where a surviving
 candidate has to live.
 
+The same split in group coordinates is the design law of
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|L526's
+ambient class-transposition sandwich]]: closing the parity-branching
+dynamics into a group sandwiches it between the amenable affine
+shadow Z[1/6] semidirect Z^2, where instruments are mean-blind --
+this ax+b funnel seen from the ambient group -- and the paradoxical
+class-transposition pole, where the paradox destroys exactly the
+cone/positivity data in which the sign lives -- the counting side's
+letter-sequence blindness in group dress. Its twin fence (the
+end-swap n -> -n conjugates the 3n + 1 data to the 3n - 1 data
+inside the same group germ, so no invariant of the abstract group
+type alone can decide the sign) restates the twin-blind horn at the
+ambient group, and it supplies the gap's free non-amenable object --
+F_2 inside CT_{2,3}(Z), via Bleak and Salazar-Diaz -- without posing
+the gap's question. The two entries hunt one gap under one
+amenability kill and one twin-blindness fence.
+
+The analytic depth of that amenability kill is recorded on
+[[models_computation/L48_b_blindness_theorem/leads/mean_blindness_brick/_index|L48's
+mean_blindness_brick, which runs the same wall three levels up the
+amenable toolbox over the same affine group Z[1/6] semidirect Z^2
+-- Z null for every invariant mean, every character factoring
+through the drift (alpha in these coordinates), twisted spectra
+twin-identical]]. So an instrument that funnels through the
+structure group is blind at every averaged register, not only in
+its bounded cohomology, and the escape has to stay on the free word
+semigroup at every one of them. Navigation only: the brick is an
+author-recorded lead, and no standing moves along the edge.
+
 **What a surviving instrument must satisfy.** Three properties, and
 the conjunction is what is scarce -- not any one of them:
 
@@ -181,6 +210,17 @@ vanishes identically while its defect grows without bound along the
 standard words. Between a bounded instrument whose class is zero
 and an unbounded one whose homogenization is zero is precisely the
 gap a surviving candidate must occupy.
+
+Property 1 has a ready harness. "Conclusion changes under the twin
+flip" is, in the wall's coordinates, the c-swap consumption test
+[[wall/wallb/excursion/L333_consumption_battery/_index|L333]] holds
+at tier 1 as a machine-decidable property -- a flip detector and an
+invariance detector with planted cross-fed controls, plus the
+cleaning-shift table showing the sign datum cannot be normalized
+away -- and that battery's roadmap asks for exactly this candidate
+stream: any proposed sign-read runs both harnesses before it earns
+theory investment. A candidate here files its twin-oddness through
+the battery before it is believed.
 
 **Relation to the dead route.** The
 [[g0_cycles/L337_necklace_gcd_package/routes/critical_hecke_mahler_cocycle/_index|critical_hecke_mahler_cocycle]]

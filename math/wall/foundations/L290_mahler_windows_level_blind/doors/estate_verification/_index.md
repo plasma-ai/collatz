@@ -20,7 +20,7 @@ updated: 2026-07-23T21:40:00Z
 
 ***
 
-**Status: open** (a standing trust demand, not a mathematical gap:
+**Status: open** (a standing warrant demand, not a mathematical gap:
 no error is known or suspected; the claims simply have not yet
 survived scrutiny independent of their author).
 

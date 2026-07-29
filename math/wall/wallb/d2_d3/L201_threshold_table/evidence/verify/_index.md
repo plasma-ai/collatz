@@ -24,7 +24,7 @@ wallb_verify2's directed-rounding exact logarithm primitive.
 wallb_verify2's exact, adversarial anchor/grid reproduction.
 
 [[wall/wallb/d2_d3/L201_threshold_table/evidence/verify/leg_a_disjoint.py|leg_a_disjoint.py]]:
-wallb_verify2's structurally disjoint leg A, written blind from the
+verifier-authored structurally disjoint leg A, written blind from the
 frozen statement at the pinned commit: window endpoints come from
 direct simulation of T (the author's endpoint identity is tested,
 not assumed), nu2 from a divmod loop, and the decisive schedule

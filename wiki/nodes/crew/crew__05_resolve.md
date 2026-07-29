@@ -95,7 +95,7 @@ scratch is the loop working, not failing.
 **Verify what you stand on -- inheritance is earned, not assumed.** CONVERGE was
 claim-complete: every attack claim already carries a verdict at a rung. Do not
 re-run its whole pass -- that is the padding proportionality bans. Instead:
-spot-check the record before trusting its map (pick one HELD verdict and re-run
+spot-check the record before adopting its map (pick one HELD verdict and re-run
 its cited computation or walk its cited argument, confirming the artifact says
 what the record says), and then verify at full depth every claim your own attack
 builds on -- re-run the computation from its artifact yourself and read the
@@ -128,15 +128,18 @@ discipline; every new claim lands in the record with its ladder label, its
 evidence on disk beside it, and, for computations, the exact re-run command
 -- bound every search up front on the command line itself, and treat a
 suspiciously instant or empty "success" as a failure to investigate, never
-a result to book. The breakthrough charge binds hardest here: the verified
-ground makes visible the reframing, the new invariant, the bridge from a
-foreign field that closes the distance -- hunt it, and hold the invention
-license at full strength: where closing the distance needs mathematics that
-does not exist, design it and build it here -- the finishing attack is
-licensed to construct, and machinery you build that stands on its own is
-staged as its own claim draft, never buried inside a proof, and when a
-result of a kind the problem has not met lands, flag it loud as the
-record's lead finding, at exactly the rung its artifacts support.
+a result to book. The claim ladder is the math layer's: read the ladder and
+its outcome labels from `$NODE_DIR/.codex/math_prompt.md` -- the staged
+instructions ATTACK ran under -- before labelling your own claims. The
+breakthrough charge binds hardest here: the verified ground makes visible
+the reframing, the new invariant, the bridge from a foreign field that
+closes the distance -- hunt it, and hold the invention license at full
+strength: where closing the distance needs mathematics that does not exist,
+design it and build it here -- the finishing attack is licensed to
+construct, and machinery you build that stands on its own is staged as its
+own claim draft, never buried inside a proof, and when a result of a kind
+the problem has not met lands, flag it loud as the record's lead finding,
+at exactly the rung its artifacts support.
 
 **Stage the filing.** For each claim of yours whose evidence supports promotion
 -- and each inherited draft you extended -- leave a corpus-shaped draft under

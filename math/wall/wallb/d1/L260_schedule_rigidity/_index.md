@@ -160,7 +160,14 @@ s, exit 0 = green.
 for. T1 says periodic parity schedules are RIGID: each has exactly one
 2-adic realizer, the rational fixed point of its affine composite, so
 no orbit floats a periodic schedule off its cycle — an
-eventually-periodic word forces an eventual cycle. T2 reads the sign
+eventually-periodic word forces an eventual cycle. That rigidity leg
+is not 3n+1-special:
+[[g2_divergence/gf/L172_rational_genfun_periodicity/_index|the back
+half of L172's proof of Lemma A (its Steps 4-6) proves the same
+eventually-periodic-word-forces-eventual-cycle statement uniformly in
+(a, k, sigma) — every parity-driven affine system (ax+k)/2^sigma with
+odd a >= 3 and odd k, both normalizations, all integer seeds]] — the
+family-uniform form to cite off the 3n+1 diagonal. T2 reads the sign
 of that realizer: every supercritical periodic schedule (ones-density
 above 1/L3) has a NEGATIVE realizer, so the periodic core of the H2
 wall's top-density shape — the canonical (1,1,0)^inf word among them —

@@ -31,7 +31,5 @@ that must admit new hits. Integers and Fractions only, no floats.
 
 ***
 
-***
-
 Run `python main.py` (--quick for the reduced cross-check scan).
 Exact arithmetic only; exit 0 means every check passed.

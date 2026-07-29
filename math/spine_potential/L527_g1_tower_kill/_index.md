@@ -54,7 +54,7 @@ and attained: every term is bounded by log2((x+1)^3) through the
 finiteness lemma), so the sup over the integers is an honest max. These
 facts are kernel-proved inside the statement module itself
 (`Collatz.L527.d3Term_le_bound`, `d3_isGreatest`), so an auditor of the
-statement never needs a proof file to trust the definitions. pd times
+statement never needs a proof file to rely on the definitions. pd times
 recur beyond every index on every orbit (`exists_isPd_iterate_ge`, in
 this claim's auxiliary proof file), which is what makes the horn a
 non-vacuous quantification.

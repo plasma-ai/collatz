@@ -4,10 +4,11 @@ desc: |
   Open door: does M_{7,-1} have any integral cycle? The cycle
   schema S_cyc's swap flip at q = 7 needs one to exist; the side
   law only constrains the side of cycles that exist. The r = 1
-  case is provably empty, bounded scans find none, and if
-  M_{7,-1} is cycle-free then S_cyc is vacuously true and
-  swap-invariant at q = 7. The certified consumption set for
-  S_cyc stays {3, 5} until a witness or an emptiness proof lands.
+  case is provably empty, bounded scans find none, L207(ii) closes
+  the anchor at all lengths (the open question is anchor-free
+  cycles), and if M_{7,-1} is cycle-free then S_cyc is vacuously
+  true and swap-invariant at q = 7. S_cyc's certified consumption
+  set stays {3, 5} until a witness or an emptiness proof lands.
 tags: []
 sources: []
 status: open
@@ -32,6 +33,19 @@ cycle identity with one odd step reads x_0 (2^E - 7) = -1, which
 has no positive solution), and bounded scans -- every seed up to
 the documented bound, iterated with a drop-below-seed stopping rule
 and a step cap -- detect none.
+
+**The anchor is closed at every length.**
+[[wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207]](ii) records a
+complete, fence-free proof that the (7, -1) INTO-1 inventory is empty
+at every r >= 1: the final step of any chain into 1 reads
+7 v_{r-1} - 1 = 2^e, forcing 2^e == 6 mod 7 against the period-3
+cycle {2, 4, 1} of 2 mod 7. In this door's convention no backward
+M_{7,-1}-chain roots at v_0 = 1, and a cycle through 1 read backward
+from 1 would be one -- so no integral cycle of M_{7,-1} passes
+through 1 at any length. That strengthens this door's fence datum
+beyond the r = 1 emptiness and the bounded scans, and reduces the
+open question to anchor-free cycles: a witness, if one exists, has
+r >= 2 and avoids the value 1.
 
 **The vacuity fence.** If M_{7,-1} is cycle-free, S_cyc is
 vacuously TRUE there and swap-INVARIANT at q = 7: the schema would

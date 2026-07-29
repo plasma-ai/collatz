@@ -31,6 +31,31 @@ which is a statement about the 2-adic mixing of T-words; a
 prose-level form of it exists in the fixed-template estate (L167's
 annex material), and nothing in this claim relies on it.
 
+**The recorded route.** The mixing statement the approach names
+already stands theorem-grade in this lane, as
+[[wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window
+bijection (class mod 2^(k+d) = length-k parity word plus endpoint
+congruence mod 2^d, bijectively)]]. Instantiate (k, d) = (K, m): for
+K >= m each vertex a mod 2^m admits 2^(K-m) parity words consistent
+with a, and for each such word the bijection realizes every endpoint
+class b mod 2^m from exactly one full residue class mod 2^(m+K)
+inside a — so the K-window transition digraph on Z/2^m would be
+COMPLETE, not merely strongly connected, each edge realized by a full
+residue class mod 2^(m+K) and hence above every n0 (the same per-edge
+realization the committed enumeration certifies cell by cell); for
+K < m, ceil(m/K) composed windows via the bijection at word length jK
+give every ordered pair a path, i.e. strong connectivity. The same
+object stands cross-area under two other names —
+[[g0_cycles/L118_joint_local_blindness/_index|L118's class-to-word
+bijection, whose joint local system is exactly one parity cylinder
+with every profile realized at every scale]] and
+[[wall/foundations/L30_golden_mean_conjugacy/_index|L30's level-k
+Terras bijection (clause (ii))]] — though only L199's form carries
+the endpoint congruence the completeness argument reads. A route, not
+a closure: the door closes only by a pose that writes the
+instantiation down against this claim's digraph definition, with its
+own evidence.
+
 **What would close it.** Either a proof of strong connectivity for
 all K >= 2, m >= 0 (then (b3) closes at every template), or a
 per-template enumeration on demand — the digraph is computable for

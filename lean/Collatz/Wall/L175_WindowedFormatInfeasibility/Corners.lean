@@ -180,7 +180,7 @@ theorem not_t3rFeasible_Icc_of_cornerCertM37 {qln qld qhn qhd : ℕ}
       have hwtp : winWt q (-37) p = (1 / q) ^ (64 * p - 37) := by
         unfold winWt
         rw [show (64 * (p : ℤ) + -37) = ((64 * p - 37 : ℕ) : ℤ) from by
-          push_cast; omega]
+          omega]
         exact zpow_natCast _ _
       rw [hwtp]
       have hql' : (qln : ℚ) ≤ q * qld := by

@@ -160,7 +160,8 @@ L258: the open replacement_spec door — the six-clause price of any surviving
 pole-choice consumer, the strip between W-DET and BS-3; the program's residual
 face, priced and open.
 
-[[wall/wallb/d4_d5/L258_flip_atom_face_obituary/evidence/_index|evidence/]]: Machine evidence for L258: a self-contained count-reader over
+[[wall/wallb/d4_d5/L258_flip_atom_face_obituary/evidence/_index|evidence/]]:
+Machine evidence for L258: a self-contained count-reader over
 pinned per-shape summaries — kill-map structure (6 + 6 + 8 = 20,
 killing legs legal), per-wall lemma/source consistency, spec/wall
 coverage, the quoted counts (10154, 87192, 1210, 12240, 41/41,
@@ -291,7 +292,7 @@ sentence (f1 row), and the per-chain integrity-flag scope 6609
 full-window chains vs the 87192 total population (f3 row) — with
 zero verdict-affecting findings. All three notes are folded into
 the sibling rows' statements in this tree as primary content
-(L255's segment-battery recipe, L256's theorem-backed BC_j
+(L255's CONG_k domain restriction, L256's theorem-backed BC_j
 sentence, L257's scope corrigendum), so this row inherits the
 corrected scopes by construction.
 

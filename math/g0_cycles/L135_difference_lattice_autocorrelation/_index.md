@@ -41,7 +41,7 @@ status: proved
 tier: 1
 depends_on: [L3, L5, L116, L118]
 created: 2026-07-23T16:30:00Z
-updated: 2026-07-23T16:37:23Z
+updated: 2026-07-29T00:18:33Z
 ---
 
 # g0_cycles/L135_difference_lattice_autocorrelation
@@ -66,6 +66,15 @@ autocorrelation on the trivial and cousin cycles, run-start separation and
 bookkeeping with the -17 sharpness witness, segment sign-uniformity, the
 certified two-sided c_3 enclosure, the algebraic-conjugacy door witnesses, and
 mutation falsifiability. Exact arithmetic; ~0.1 s.
+
+[[g0_cycles/L135_difference_lattice_autocorrelation/leads/_index|leads/]]:
+Leads of L135: two printed-source hunts for Part B's provenance
+rider -- the Terras run-start source (the rider is the Terras 1976
+parity-vector coding theorem at the all-ones word; the primary
+text is held on the collatz shelf) and the Sinai structure source
+(the ergodic line prints the single-AP realizer as Sinai's
+Structure Theorem, restated in the held Kontorovich-Lagarias
+paper). Either closing demotes Part B to a citation.
 
 ***
 
@@ -126,7 +135,17 @@ with Part B: the run-start separation, elementary as it is, has no located
 printed source in the Simons--de Weger or Hercher line (their chains bound
 one-step heights via convergents, not congruence separations of run starts); if
 a printed source is located, Part B demotes to a citation without content
-change.
+change. The separation is the halo law's single-word instance:
+[[wall/adelic/L219_halo_law/_index|L219's Theorem H at d = +1, V = (1) --
+branch fixed point x_+((1)) = -1, the very point Part B excludes as
+degenerate -- reads v_2(y + 1) as the agreement length of y's parity word
+with 1^infinity, which at a maximal run start is exactly v_2(z_i + 1) = k_i
+and the single class -1 mod 2^k]]. L219 credits the underlying isometry to
+the printed Bernstein--Lagarias conjugacy
+([[library/collatz/analytic/_index|the analytic shelf's held card]], read
+here only through L219's attribution, never directly), so the rider's
+printed-source hunt runs through that line rather than the cycle-bound
+literature searched above.
 
 **How to verify.** [_proof.md](_proof.md) proves all three parts; A and
 B are self-contained given the cylinder bijection (L118, part A) and
@@ -188,7 +207,14 @@ folded into Standing. Two live obligations remain:
 - [ ] Part B provenance rider: the run-start separation has no
   located printed source in the Simons--de Weger or Hercher line;
   if one is found, Part B demotes to a citation without content
-  change.
+  change. The separation is the halo law's single-word instance
+  ([[wall/adelic/L219_halo_law/_index|L219's Theorem H at V = (1);
+  the provenance paragraph above states the specialization]]), so
+  the hunt runs through L219's Bernstein--Lagarias attribution
+  line and
+  [[g0_cycles/L135_difference_lattice_autocorrelation/leads/_index|the
+  two filed printed-source leads]], not only the cycle-bound
+  literature.
 
 **Next:**
 
@@ -196,5 +222,12 @@ folded into Standing. Two live obligations remain:
    proof can exist), so any attack routes through the closure
    congruence; even granted, the route still needs floor growth or
    an m-aware margin bound.
-2. Settle the Part B provenance rider: locate a printed source or
-   record its absence.
+2. Settle the Part B provenance rider: work the two filed leads --
+   [[g0_cycles/L135_difference_lattice_autocorrelation/leads/terras_run_start_source/_index|the
+   Terras run-start source, a primary-text read on the held Terras
+   1976 scan]] and
+   [[g0_cycles/L135_difference_lattice_autocorrelation/leads/sinai_structure_source/_index|the
+   Sinai structure source, the single-AP realizer print in the held
+   Kontorovich--Lagarias restatement]] -- with L219's
+   Bernstein--Lagarias attribution line standing as the independent
+   second path; either lead's endpoint closes the rider.

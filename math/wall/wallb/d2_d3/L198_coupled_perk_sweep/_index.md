@@ -84,7 +84,8 @@ traversal with LTE deltas and two exact interior points of the survival cone,
 the c = 2 overshoot with its empty instantiation table, and the fiber endpoints.
 Exact arithmetic; quick = full, < 1 s.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/leads/_index|leads/]]: Leads on L198: durable observations about this row, one directory
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/leads/_index|leads/]]:
+Leads on L198: durable observations about this row, one directory
 per lead, graded on filing, tier 0 by construction.
 
 ***
@@ -151,7 +152,18 @@ examined this row; the mis-citation is corrected here); that
 verification re-proved the LTE identities from
 scratch, re-checked cone satisfiability with the unconstrained
 beta_{x+3} free, and located the F-D2-1 ruling matching the adopted
-duty reading verbatim. No promotion ceremony was executed for
+duty reading verbatim. The row's strongest scrutiny is the
+whole-row fresh-context verification charged to refute it at frozen
+pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`: verdict
+refutation-failed on the mathematics, five real findings (F-1..F-5:
+provenance, narrative, a proof-page erratum, the refuted-row
+"(L301)" descriptor, a notation collision), all textual and none
+felling; the verifier's keeper harness and graded report are
+adopted at
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|evidence/verify]],
+and its audit files the c = 1/2 consumption of L196 (tier 0) as the
+edge on which the row's (e) audit does not pass at the current
+ledger. No promotion ceremony was executed for
 this row; tier is 0 as filed: authored here; verification
 ceremonies belong to the area manager.
 
@@ -169,6 +181,12 @@ ceremonies belong to the area manager.
   verification (LTE re-proved from scratch, cone satisfiability
   re-checked, the F-D2-1 ruling located verbatim); tier 0 as filed —
   authored here.
+- [x] Whole-row fresh-context verification charged to refute:
+  refutation-failed at frozen pin
+  `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`; findings F-1..F-5
+  textual only, none felling; keeper harness and graded report
+  adopted under `evidence/verify/`; tier stays 0 through the L196
+  tier-0 consumption edge under the audit's (e).
 - [ ] Area-manager verification ceremony against the pooled report of
   record; tier stands 0 as filed until then.
 

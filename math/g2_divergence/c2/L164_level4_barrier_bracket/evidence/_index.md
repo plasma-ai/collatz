@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:05:04Z
-updated: 2026-07-24T05:14:54Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/c2/L164_level4_barrier_bracket/evidence

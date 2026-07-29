@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T14:02:53Z
+updated: 2026-07-28T07:50:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -28,10 +28,10 @@ tower forces only O(1) visits per deep band while discrepancy machinery prices
 visit RATES with growing budgets. Kill recorded-only; salvage named.
 
 [[spine_potential/L527_g1_tower_kill/doors/recycling_funnel/_index|recycling_funnel/]]:
-Open door (rank 2): the no-bounded-recycling funnel composes the proved
-sqrt-height cost law and collar legs into the statement that a tower orbit
-cannot finance itself by recycling; open at the composition, with the
-fiber-threading residual as its primary object.
+Open door (rank 2): the no-bounded-recycling funnel composes the sqrt-height
+cost law (itself an open composition) and the proved collar leg into the
+statement that a tower orbit cannot finance itself by recycling; open at the
+composition, with the fiber-threading residual as its primary object.
 
 [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower/]]:
 Dormant door: the graded backlog of unexplored tower-side approaches --

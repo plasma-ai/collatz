@@ -16,9 +16,9 @@ updated: 2026-07-23T23:13:02Z
 [[g2_divergence/b2/L437_tao_grade_boundary/_index|..]]
 
 [[g2_divergence/b2/L437_tao_grade_boundary/doors/tight_class_remainder/_index|tight_class_remainder/]]:
-Open door: does the O(1)-slack tight class admit ANY divergent member? Two faces
-neither kill lemma covers -- aperiodic-itinerary families that spread their
-excess across boxes, and periodic-itinerary divergence inside a NON-SPLIT
+Open door: does the O(1)-slack tight class admit ANY divergent member? Two
+faces neither kill lemma covers -- aperiodic-itinerary families that spread
+their excess across boxes, and periodic-itinerary divergence inside a NON-SPLIT
 O(1)-tight member at Ax5-supplied depth. The absorption lemma is slack-limited,
 not shape-limited, and closes neither.
 

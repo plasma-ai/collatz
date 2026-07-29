@@ -50,8 +50,7 @@ iff r^6 <= 2. So every rational r with r^6 <= 2 is a certified
 floor: rho*(M*, +1) >= 2^(1/6).
 
 *Ceiling (any rational s with s^6 >= 2).* A selection picks one
-lift of 2's trio (any one certifies a ceiling); take sigma(2) = 4
-and
+lift of 2's trio (any one certifies a ceiling); take sigma(2) = 4 and
 v = the same geometric vector at parameter s. Then
 (M_sigma v)(a) = v(2a) = s v(a) for a != 2, and (M_sigma v)(2) =
 v(4) + v(4) = 2 <= s v(2) = s^6 iff s^6 >= 2. So every rational

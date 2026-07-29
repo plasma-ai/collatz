@@ -19,7 +19,7 @@ updated: 2026-07-24T06:47:39Z
 [[wall/strips/L320_pinch_width_classification/_index|..]]
 
 [[wall/strips/L320_pinch_width_classification/evidence/main.py|main.py]]:
-Independent refutation driver for lots 5 and 6 (L320/L321), sharing no code
+Independent refutation driver for L320/L321, sharing no code
 with the authoring pod: integer strip and branch-threshold certificates, the
 exact Lambda ledger and speedometer on random orbits (q in {3, 5, 9}, both
 signs), forced-run and DP census deaths with exact N_L counts, the slope-1/L3

@@ -26,7 +26,8 @@ count bound, the extremal minima with the 1687/1000 dividend cap, the sieved
 window form, and the in-vivo climb prefix of 26623. `--quick` ~0.2 s, full ~1 s
 (the 10^5-term scale sweep).
 
-[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify/]]: Second-route check for L326 from the fresh-context adversarial
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify/]]:
+Second-route check for L326 from the fresh-context adversarial
 round: fresh greedy recomputation of every extremal packing
 minimum (1266/2571, 6247/18775, 6676, the 1687/1000 dividend),
 the global and window ninth-power caps verified against certified

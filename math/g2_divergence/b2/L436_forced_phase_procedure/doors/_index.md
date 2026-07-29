@@ -16,10 +16,10 @@ updated: 2026-07-23T22:27:15Z
 [[g2_divergence/b2/L436_forced_phase_procedure/_index|..]]
 
 [[g2_divergence/b2/L436_forced_phase_procedure/doors/mixed_offset_classification/_index|mixed_offset_classification/]]:
-Open door [GAP-J2a']: classify which mixed-offset Level-M systems (j >= 2) admit
-an Ax4 phase at all. Conjecturally none, by the deviation-dynamics mechanism;
-three named missing pieces -- the infinite-tree escape argument, non-anchor
-cycles, and cycle-free components.
+Open door [GAP-J2a']: classify which mixed-offset Level-M systems (j >= 2)
+admit an Ax4 phase at all. Conjecturally none, by the deviation-dynamics
+mechanism; three named missing pieces -- the infinite-tree escape argument,
+non-anchor cycles, and cycle-free components.
 
 ***
 

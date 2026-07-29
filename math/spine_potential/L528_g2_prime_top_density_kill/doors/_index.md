@@ -24,8 +24,8 @@ on the bounded branch and the fourth is the whole unbounded branch.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|coset_minimum_gate/]]:
 Open door (rank 3, the center gate): the windowed coset-minimum bound -- the
-CARRY-DEEP residual, the kernel pointwise gap, and the funnel are one object, so
-one repulsion increment advances three programs at once. The hardest and the
+CARRY-DEEP residual, the kernel pointwise gap, and the funnel are one object,
+so one repulsion increment advances three programs at once. The hardest and the
 highest-leverage single purchase on the front.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass/]]:
@@ -36,8 +36,8 @@ through the exact factorization the same purchase pays the kill(FD) cell.
 [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant/]]:
 Walled door: the twisted continuant -- one invariant meant to price both
 corridor cycles and hover dwell. Killed by corridor telescoping: realized
-in-block words self-cancel their own Archimedean drift, so the valuation pricing
-can never bind. Kill recorded-only; salvage and retry fences named.
+in-block words self-cancel their own Archimedean drift, so the valuation
+pricing can never bind. Kill recorded-only; salvage and retry fences named.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_div_carry/_index|unexplored_leads_div_carry/]]:
 Dormant door: the graded backlog of unexplored approaches to the DIV/CARRY face

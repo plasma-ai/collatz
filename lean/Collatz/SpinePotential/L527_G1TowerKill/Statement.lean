@@ -29,7 +29,7 @@ Rendering notes:
   (`d3Term_le_bound`, certificate 3^3 < 2^5 entering as
   `27^k ≤ 32^k`), so `d3_isGreatest` certifies the "attained max" the
   prose defines -- those facts are proved HERE so a statement auditor
-  never needs a proof file to trust the definitions.
+  never needs a proof file to rely on the definitions.
 * Everything is total on ℕ (junk values documented: `d3 0 = 0`); the
   statement hypothesizes `1 ≤ n` where the prose domain is Z_{>=1}.
 * `DivergentOrbit` is claim L529's shared divergence notion.

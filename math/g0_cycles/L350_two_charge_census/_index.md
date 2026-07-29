@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-07-24T12:50:00Z
+updated: 2026-07-28T10:40:07Z
 ---
 
 # g0_cycles/L350_two_charge_census
@@ -62,6 +62,15 @@ ensemble, the bijection at three charges (100343 pairs — chains regenerate the
 words, fully injective, per-d' spot values), exhaustive window-scan vs bijection
 set equality at the toy cells over a 44-pair charge menu, the balanced-cut rider
 shown load-bearing, and the sign structure.
+
+[[g0_cycles/L350_two_charge_census/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations past the
+proved census identity -- currently the d-family embedding gate,
+reading the corpus's d-family algebra as the in-tree half of the
+published Belaga-Mignotte 3x+d embedding and extracting a
+runnable general-d falsifier gate over (M92)/(M92+) residue
+candidates at the corner cell. Tier-0 by construction; one
+directory per idea.
 
 ***
 
@@ -104,7 +113,7 @@ determinant arithmetic, all seven T values over the full ensemble,
 the bijection at charges (1,1), (3,-1), (13,3) with per-d' spot
 values, exhaustive scan-vs-image set equality at the toy cells
 (5,8) and (5,9) across 44 charge pairs, the load-bearing balanced
-cut, and sign structure. ~15 s quick, ~30 s full.
+cut, and sign structure. ~5 s quick, ~30 s full.
 
 **Standing.** Recorded by its author (tier 0): proof self-contained
 in [_proof.md](_proof.md), evidence green in both modes, awaiting an

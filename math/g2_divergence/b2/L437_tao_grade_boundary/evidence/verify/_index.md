@@ -59,6 +59,5 @@ expanding-ray block-start floor, tight-CRT N-part consumption
 Leg D extends the convention-bridge sweep to n <= 20000 (evidence:
 2000).
 
-**Running it.** `python3 main.py` (~1 s on this machine, ~40 s
-quoted by its author; `--quick` ~0.1 s shrinks only the enumeration
-sizes; exit 0 = green).
+**Running it.** `python3 main.py` (~1 s; `--quick` ~0.1 s shrinks
+only the enumeration sizes; exit 0 = green).

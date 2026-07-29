@@ -40,8 +40,12 @@ not just heights.
 **Status.** Open; nothing beyond the necessity census is claimed.
 Killing all 178 rows at 2^71 closes the free half of the residual at
 that floor; the depth-taxed half is the s2 door. For divergence
-purposes the rows are already void:
-[[g1_tower/L427_recycling_funnel/_index|the recycling funnel's u = 1
-leg shows the census binds at most a finite prefix of any divergent
-tail]] — this door's kill is the absolute closure the cycles face
-and the lane's own completeness still want.
+purposes the rows are already void by this claim's own 2^88 zero
+census plus an elementary pigeonhole: a divergent orbit spends at
+most 2^88 steps below 2^88, so its tail is a positive T-orbit
+staying >= 2^88, where GU forbids every u = 1 return with
+O <= 10^12 — the census binds at most a finite prefix of any
+divergent tail, the reading recorded on the u = 1 leg of
+[[g1_tower/L427_recycling_funnel/_index|the recycling funnel, an
+open composition row]] — this door's kill is the absolute closure
+the cycles face and the lane's own completeness still want.

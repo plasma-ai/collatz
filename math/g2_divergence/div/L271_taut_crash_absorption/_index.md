@@ -88,7 +88,7 @@ a basin-avoiding orbit must pay at every odd step (LP row R3), and
 (iv) is the sign control that keeps every row honest -- the same
 table machinery holds at c = -1 while absorption fails there by
 witness, so any row derived from this page can be tested against the
-(5, 7) twin cycle before it is trusted. The assembly of these rows
+(5, 7) twin cycle before it is relied on. The assembly of these rows
 into window LPs, and the lemmas that make the assembly legal, are on
 [row_form.md](row_form.md).
 
@@ -124,7 +124,18 @@ records as machine-certified are:
 
 External verification records (~2^71, literature) are cited as
 nothing more than potential larger V inputs slotting into the same
-parametric statements.
+parametric statements. The one recorded procurement line for such an
+input is cross-area:
+[[g0_cycles/L367_rc0_statement/doors/h_2e74_purchase/_index|RC-0's
+2^74 - 1 verification-purchase door prices a published,
+semantics-pinned floor raise]] whose G0 targets (a certified-live
+odd-count singleton, the m = 92 clearing threshold, the m = 94 spine
+duty) already justify the buy -- this claim rides the same purchase
+free, since a floor certified at 2^74 - 1 slots here as a basin
+bound roughly 8x those records, and the semantics pin that door
+demands (falls-below-start composing to converges-to-1 below the
+floor) is exactly the reaches-1 reading a certified basin bound
+requires.
 
 **Non-strengthening record.** Two corpus families were examined for
 conjunction with (iii) and found non-strengthening, which is why
@@ -229,7 +240,10 @@ evidence.
    w ~ 2^40.5 at V = 2^32) down to exactly-solvable window sizes.
 2. Slot a larger certified basin bound into the parametric
    statement: the external ~2^71 verification records are cited as
-   exactly such V inputs -- every row sharpens with V.
+   exactly such V inputs -- every row sharpens with V, and
+   [[g0_cycles/L367_rc0_statement/doors/h_2e74_purchase/_index|RC-0's
+   2^74 - 1 purchase door]] is the recorded procurement line for the
+   next one.
 3. Develop
    [[g2_divergence/div/L271_taut_crash_absorption/doors/bs4_cadence/_index|bs4_cadence]]
    only as a schedule cutter: its satisfaction admits nothing, per the rider.

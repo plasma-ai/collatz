@@ -165,7 +165,7 @@ at rig (3, +1) already infeasible for N.
   Together they wall off the two natural cheap descriptions of the
   annotation layer.
 - **Thematic kinship only.** Affine linearization of the MAP on the
-  2-adics (a separate collapse result in the old spectral corpus,
+  2-adics (a separate collapse result, the wall area's
   L66 row) concerns the map, not the annotation of certificate
   words; kinship (division by 3 against 2-adic structure) is
   thematic, not logical.

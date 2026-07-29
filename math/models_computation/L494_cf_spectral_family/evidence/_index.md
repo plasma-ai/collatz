@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-07-25T01:20:07Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L494_cf_spectral_family/evidence

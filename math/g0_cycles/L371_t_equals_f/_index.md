@@ -168,7 +168,7 @@ residues); and the realized-cycle gates. The window parameters b1 and the
 corner constants (T's print, the digit count) are certified by exact
 rational log enclosures rather than floating-point evaluation, so no clause
 carries a numerics rider. Runtime: seconds in `--quick`, a few minutes in
-`--full` (the K <= 10^5 sweep and K <= 60 all-A reduction audit).
+the default full run (the K <= 10^5 sweep and K <= 60 all-A reduction audit).
 
 **Standing.** Proved by the self-contained arguments in
 [_proof.md](_proof.md) and re-verified green here. The strip closure is

@@ -18,8 +18,8 @@ updated: 2026-07-23T13:12:14Z
 [[spine_potential/L142_syracuse_wedge_price/doors/cousin_transport/_index|cousin_transport/]]:
 Walled door: transport the quarter-bit deficit to cousin maps and read
 convergence off it. Walled by clause (iii) for 5x+1 (the line flips: the
-identical derivation yields an above-natural ceiling, inhabited by the orbit
-of 7) and by the claim's own scope for 3n-1 (the deficit transports verbatim but
+identical derivation yields an above-natural ceiling, inhabited by the orbit of 7)
+and by the claim's own scope for 3n-1 (the deficit transports verbatim but
 prices ascents only -- 3n-1 fails convergence through its other cycles, so no
 convergence reading exists).
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:07:41Z
-updated: 2026-07-25T00:56:51Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/smooth_flow/L171_connection_cocycle_nonconstant/evidence
@@ -30,7 +30,7 @@ exact Fraction comparison of enclosure endpoints.
 ***
 
 `main.py` (exact integer/Fraction arithmetic, deterministic, exit
-0 = green; `--quick` ~20 s, full ~1.5 min) checks, in order: the
+0 = green; `--quick` ~20 s, full ~80 s) checks, in order: the
 exact rational identity f_C(n) = T(n) against tools.collatz_t and
 the parity formula; the certified end-segment constants (M2, RHO,
 Q_LO; M2G, GP_END) with RHO < 1 and GP_END > 1; the middle-zone

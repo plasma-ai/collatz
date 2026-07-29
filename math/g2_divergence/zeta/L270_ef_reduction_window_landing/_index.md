@@ -222,7 +222,12 @@ evidence, closing the coverage gap.
 1. [[g2_divergence/zeta/L270_ef_reduction_window_landing/doors/f_bound_deep_regime/_index|f_bound_deep_regime]]
    -- source a convergent-gap bound on the near-critical cell inventory and
    consume it through the citable interface (no operator machinery needed;
-   proving one in-lane would be linear-forms creep).
+   proving one in-lane would be linear-forms creep). The door names the
+   in-corpus sources holding the demanded forms:
+   [[g1_tower/L328_rhin87_effective_measure/_index|L328's effective measure
+   with its CF-denominator control]], sharpened within ladder range by
+   [[g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's exactly attained
+   anchor floors]].
 2. [[g2_divergence/zeta/L270_ef_reduction_window_landing/doors/sharp_g_collapse/_index|sharp_g_collapse]]
    -- attack equidistribution of {x_d(V) mod 2^j} on A < j <= A log2 3; the
    pinned (-1, 6) straggler is the boundary datum any proof must respect.

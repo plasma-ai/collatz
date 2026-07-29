@@ -257,6 +257,5 @@ beside this one.
 - T1 consumes Ax4's algebra plus word counts (Ax5 at m' = 0) ONLY.
   Joint boxes (m' >= 1) are consumed by nothing proved on this page;
   they exist to feed [GAP-FP].
-- The claim is Tier-0 throughout and enters no proof chain. Nothing
-  here asserts anything about the genuine bad set B; class and model
-  statements, and statements about proofs, only.
+- Nothing here asserts anything about the genuine bad set B; class
+  and model statements, and statements about proofs, only.

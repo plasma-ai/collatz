@@ -1,7 +1,7 @@
 ---
 name: wall/wallb/d4_d5/L303_valuation_windows
 desc: |
-  STALE VERIFICATION — category-3(a) keeps this fragment-survival
+  STALE VERIFICATION — the marking rule keeps this fragment-survival
   dependent of refuted L204 stale. The sanctioned note records
   three enumerated clauses but does not lift the mark; only the
   verify channel re-proving the dependent whole does.
@@ -216,8 +216,8 @@ directions -- is held at the
 [[wall/wallb/d4_d5/L303_valuation_windows/doors/full_union_density/_index|full_union_density]]
 door.
 
-**STALE VERIFICATION — sanctioned category-3(a) fragment-survival note.**
-Category 3(a) keeps a fragment-survival dependent stale: survival evidence
+**STALE VERIFICATION — sanctioned fragment-survival note.**
+The marking rule keeps a fragment-survival dependent stale: survival evidence
 rides the card as this sanctioned note, and only the verify channel
 re-proving the dependent whole lifts the mark. The note records why the L204
 defect does not refute this row; it neither lifts the stale mark nor licenses
@@ -245,7 +245,7 @@ L204(ii) names no layer density (its hypothesis class is "contains no AP-tail"
 and x -> 2x carries an AP to an AP), (iii) reads only that an AP has positive
 density and never its value, and (iv)'s necessity floor
 2 * 2^-(K+T0(E)) is exactly the two JUMP unions -- a lower bound that further
-families can only raise. The stale mark therefore records the category-3(a)
+families can only raise. The stale mark therefore records the fragment-survival
 dependence even though the sanctioned note isolates surviving fragments; the
 survival finding is not an exemption. This row's verification remains held
 until the verify channel re-proves the dependent whole; only that whole-row

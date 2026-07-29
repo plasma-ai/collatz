@@ -60,9 +60,11 @@ fences and what a fence-free funnel would need).
 ## Significance
 
 The funnel is the area's organizing reduction: G1's return side
-reduces to fiber-threading + (t1). Each leg is owned by a proved
-claim of the band — [[g1_tower/L426_sqrt_recycling_cost/_index|L426]] +
-[[g1_tower/L377_u1_residual_collapse/_index|L377]] kill u = 1,
+reduces to fiber-threading + (t1). Legs (b) and (c) are owned by
+proved claims of the band, and leg (a) rides
+[[g1_tower/L426_sqrt_recycling_cost/_index|L426]] — itself an open
+composition row, consumed as posed, not as proved — plus
+[[g1_tower/L377_u1_residual_collapse/_index|L377]] to kill u = 1,
 [[g1_tower/L381_u2_collar/_index|L381]] kills or corners every fixed
 u != 1, [[g1_tower/L378_consecutive_germ_empty/_index|L378]] empties the
 consecutive germ face — and what survives is exactly the
@@ -83,8 +85,10 @@ exact arithmetic from the home claims' certified constants.
 
 ## Current standing
 
-Open. This is a composition claim assembled from proved rows, and
-its gaps are the composition's own: (1) the discreteness glue on
+Open. This is a composition claim assembled from the band's rows —
+proved, except that leg (a) rides L426, itself an open composition
+claim, as posed, not as proved — and its gaps are the composition's
+own plus L426's: (1) the discreteness glue on
 leg (b) — the u != 1 transport of L377's LEMMA Q, with L381's
 THEOREM PS/BM as the same mechanism on phase increments — is the
 row's own argument and has had no adversarial pass; (2) the standing
@@ -93,7 +97,11 @@ LOCK) are stated on L381 per leg but not yet reconciled into one
 statement here; (3) leg (c)'s long-range face is rate-priced, not a
 zero law — the polynomial-quantum ceiling forbids better by
 EIM-genre means, and the v >= 3 all-m consecutive closure stays open
-(L378's open door). (t1) is untouched and unclaimed by this row.
+(L378's open door); (4) leg (a) inherits L426's two open gaps — the
+AM-GM join is that row's own glue with no adversarial pass as one
+statement, and the constant c is unpinned (the bracket [0.11, 0.22]
+stands until the pin is ruled) — doored on L426's own card
+(c_pin_and_join). (t1) is untouched and unclaimed by this row.
 Gaps (1) and (2) are one door —
 [doors/leg_b_glue](doors/leg_b_glue/_index.md), the promotion path,
 which states exactly what a hostile pass must check; the fence
@@ -115,9 +123,11 @@ it leaves as the remaining war]].
 
 ## Roadmap
 
-- [x] Legs (a) and (c) cite finished theorems whole: L426 + L377
-  kill u = 1 on a divergent tail; L378 empties the consecutive germ
-  face, with the long-range face rate-priced at X^{-1/2}.
+- [x] Leg (c) cites a finished theorem whole: L378 empties the
+  consecutive germ face, with the long-range face rate-priced at
+  X^{-1/2}. Leg (a)'s u = 1 kill on a divergent tail cites L377
+  whole and rides L426 — an open composition row — as posed, not
+  as proved.
 - [x] The reduction is stated: below the stacked fences, G1's return
   side reduces to fiber-threading (L381) plus (t1).
 - [ ] [[g1_tower/L427_recycling_funnel/doors/leg_b_glue/_index|leg_b_glue]]

@@ -1,0 +1,125 @@
+---
+name: g2_divergence/gf/L172_rational_genfun_periodicity/leads/lagarias_1990_cor21b
+desc: |-
+  Open lead: the prior_art_positioning door's citation task, read
+  against the openly served scan of Lagarias, Acta Arith. 56
+  (1990). Cor. 2.1b (top of p. 38) plus the p. 37 dichotomy state
+  exactly L172's back half for T = 3x+1 on Q[(2)] -- proved by
+  2-adic injectivity of the parity map, not the valuation escape,
+  and only for the single map (3, 1, 1). The fence holds; L172's
+  uniform (a, k, sigma) back half exceeds the prior art in scope.
+  Sec.-7 sweep re-run: negative.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-07-28T09:00:00Z
+---
+
+# g2_divergence/gf/L172_rational_genfun_periodicity/leads/lagarias_1990_cor21b
+
+[[g2_divergence/gf/L172_rational_genfun_periodicity/leads/_index|..]]
+
+***
+
+**Status: open.** A literature lead: the one citation the claim's only
+open door asks to verify has been read against the paper itself, and
+the reading confirms the reported positioning while sharpening it --
+the prior art's mechanism and scope are both narrower than the
+recorded fence needs to assume. Literature is tier-0 context
+throughout; nothing below asserts standing, and the door closes only
+by its own recorded tasks being absorbed, never by this lead existing.
+
+**The observation.** The
+[[g2_divergence/gf/L172_rational_genfun_periodicity/doors/prior_art_positioning/_index|prior_art_positioning
+door's first task asks to verify the reported "Lagarias 1990
+Cor. 2.1b + p. 37 dichotomy" citation against the paper, which it
+records as not yet in the corpus library]]. Read against the openly
+served scan (J. C. Lagarias, "The set of rational cycles for the 3x+1
+problem", Acta Arith. 56 (1990), no. 1, 33-53; scan served openly at
+matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf; doi
+10.4064/aa-56-1-33-53), the citation checks out at every declared
+point. Theorem 2.1 (p. 36) states: "Given any 0-1 vector v = (v_0,
+..., v_{n-1}) there is a unique x in Q[(2)] which is periodic of
+period n under iteration by the 3x+1 function T, and whose parity
+sequence starts with v", with the explicit formula
+x(v) = (2^n - 3^{v_0+...+v_{n-1}})^{-1} sum_j v_j
+3^{v_{j+1}+...+v_{n-1}} 2^j; p. 34 credits the result: "Theorem 2.1
+is essentially due to Böhm and Sontacchi [4] (who however only study
+integer cycles), and is also proved in Gurwood [8]" (C. Bohm and G.
+Sontacchi, "On the existence of cycles of given length in integer
+sequences like x_{n+1} = x_n/2 if x_n even, and x_{n+1} = 3x_n + 1
+otherwise", Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur.
+(8) 64 (1978), 260-264; C. Gurwood, "On periodicity in Collatz's
+conjecture", preprint, Lagarias 1990 ref. 8). The dichotomy sits at
+the bottom of p. 37: "It is easily checked that any trajectory is
+either eventually periodic or divergent", with aperiodic defined as
+not eventually periodic. Corollary 2.1b sits at the top of p. 38:
+"Any divergent trajectory must have an aperiodic parity sequence" --
+and its contrapositive plus the p. 37 dichotomy is exactly the
+statement of L172's back half (an eventually periodic parity word
+forces an eventually periodic orbit) for T = 3x+1 on Q[(2)].
+
+**Mechanism and scope: the fence holds, and narrows.** Lagarias
+proves the corollary via injectivity of the parity-sequence map
+x -> b(x) on Q[(2)] -- "proved more generally for all x in the 2-adic
+integers Z_2", citing his ref. 10 (J. C. Lagarias, "The 3x+1 problem
+and its generalizations", Amer. Math. Monthly 92 (1985), 3-23) --
+plus Theorem 2.1's periodic-point realization, not via
+[_proof.md](../../_proof.md)'s affine return map and 2-adic valuation
+escape. And the prior art's scope is the single map
+(a, k, sigma) = (3, 1, 1) on Q[(2)], not the
+[[g2_divergence/gf/L172_rational_genfun_periodicity/_index|claim's
+uniform (a, k, sigma) family -- every odd a >= 3, every odd k, both
+normalizations, all integer seeds]]. So the pre-declared novelty
+fence in [_proof.md](../../_proof.md)'s attribution section holds
+exactly as recorded -- the content claimed as new narrows to the
+front half (Fatou plus the mod-2 companion pigeonhole) plus the
+assembly -- and the reading adds one refinement the recorded fence
+does not state: the back half itself exceeds the reported prior art
+in scope, since the prior art covers only (3, 1, 1) on Q[(2)] while
+Steps 4-6 are uniform in (a, k, sigma). The in-corpus anchor is
+untouched either way:
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule
+rigidity holds the back half's rigidity object at tier 2 on the 3n+1
+diagonal, independent of any citation check]].
+
+**Consistency and the sweep.** Two checks agree.
+[[library/collatz/analytic/bell_lagarias_2014_genfun_natural_boundaries.pdf|Bell-Lagarias
+2015 cite Lagarias 1990 (their ref. 14) and still state the
+section-7 forward-orbit rationality problem as open]] -- consistent
+with the prior art stopping short of the front half. And the door's
+second task, the post-2015 novelty sweep for a section-7 resolution,
+stands re-run and negative: no theorem-grade published resolution of
+forward-orbit generating-function rationality, only preprint or
+self-published Collatz items, none addressing the question at
+theorem grade -- dated evidence of novelty, never of correctness, per
+the attribution section's own framing.
+
+**What it chains toward.** G1/G2' through the generating-function
+lane's entry claim: this reading closes out the claim's only open
+door, hardening the Bell-Lagarias-resolution novelty line -- the
+door's own second task requires exactly this refreshed sweep before
+any external claim of the resolution.
+
+**What it rests on.** The endpoint pages as they stand: the door's
+two recorded tasks and its fence (no outcome demotes the claim);
+[_proof.md](../../_proof.md)'s attribution section with its
+pre-declared novelty line; the claim statement's uniform
+(a, k, sigma) scope; the Bell-Lagarias shelf copy for the consistency
+check. Lagarias 1990 itself is tier-0 literature context -- read
+directly from the openly served scan, cited in full above, held
+nowhere on the shelves, consumed by no proof.
+
+**What would upgrade it.** Absorb the now-verified citation into
+[_proof.md](../../_proof.md)'s attribution section as verified prior
+art (the door's first task); library-add the openly served matwbn
+scan to the shelves with a card noting Cor. 2.1b's exact page (38)
+and mechanism (2-adic injectivity, not valuation escape); record the
+refreshed negative section-7 sweep in the same motion -- the three
+edits that let the door close under its own law.
+
+**Fence.** Navigation and possibility only: literature is tier-0
+context, never verification; nothing here moves standing, asserts a
+tier, or closes the door -- the door's status flips only when the
+pages that own its tasks absorb them.

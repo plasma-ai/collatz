@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-26T09:40:56Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # g2_divergence/b1/L9_bad_set_structure/routes/annealed_kesten_tree_bound/evidence

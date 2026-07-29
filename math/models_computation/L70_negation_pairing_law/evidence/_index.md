@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-23T18:05:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L70_negation_pairing_law/evidence

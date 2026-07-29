@@ -82,8 +82,7 @@ above run in reverse.) QED
 
 **Word-set and cell-set periodicity.** Closure under
 single-position shifts in both directions makes the realized word
-set a
-union of full per-letter residue classes mod D_r, with no
+set a union of full per-letter residue classes mod D_r, with no
 pre-period: every letter value f_j >= 1 connects to its residue
 representative in [1, D_r] by down-shifts. ("2 is a unit mod q^r"
 is what makes D_r exist and the residue classes well-defined.)

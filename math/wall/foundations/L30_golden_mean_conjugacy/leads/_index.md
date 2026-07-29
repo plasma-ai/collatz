@@ -1,14 +1,15 @@
 ---
 name: wall/foundations/L30_golden_mean_conjugacy/leads
 desc: |
-  Leads of L30: the Matthews cousin falsifiers -- proved divergent
-  trajectories of generalized 3x+1 maps with provably non-generic
+  Leads of L30: the Matthews cousin falsifiers -- pinned citations
+  for the Matthews-Watts a.e. model and the Matthews-Leigh provably
+  divergent F_q[x] trajectories with provably non-generic
   distribution, upgrading the conjectural 5x+1 display to a
   theorem-grade fence against a.e.-to-pointwise transfer.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-07-28T10:47:13Z
 ---
 
 # wall/foundations/L30_golden_mean_conjugacy/leads
@@ -16,12 +17,13 @@ updated: 2026-07-27T00:00:00Z
 [[wall/foundations/L30_golden_mean_conjugacy/_index|..]]
 
 [[wall/foundations/L30_golden_mean_conjugacy/leads/matthews_cousin_falsifiers/_index|matthews_cousin_falsifiers/]]:
-Open lead: Matthews exhibits divergent trajectories of generalized 3x+1
-maps with regularity provably violating the expected uniform
-distribution, and Matthews-Leigh give a provably divergent trajectory
-over F_q[x] -- proved cousin counterexamples to a.e.-to-pointwise
-transfer, strictly sharper than the conjectural 5x+1 display. Hardens
-L30's quarantine with a citable theorem in place of a heuristic display.
+Open lead: the cousin falsifiers pin to verified citations -- Matthews-Watts
+1984 (Acta Arith. 43: the a.e. model, strong mixing on Z_d, conditional growth
+under uniform distribution mod d) and Matthews-Leigh 1987 (J. Number Theory 25:
+provably divergent F_q[x] trajectories whose regular behavior violates the
+expected uniformity) -- a theorem-grade falsifier of a.e.-to-pointwise
+transfer, sharper than the conjectural 5x+1 display. The papers are absent and
+want acquisition rows.
 
 ***
 

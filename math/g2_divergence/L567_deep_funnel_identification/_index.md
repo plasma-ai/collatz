@@ -79,7 +79,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T12:52:50Z
+updated: 2026-07-28T10:56:24Z
 ---
 
 # g2_divergence/L567_deep_funnel_identification
@@ -92,6 +92,17 @@ identity in [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
 stops at conductor 3^{2k_1}; the funnel weld to L568 remains
 citable only as residual NAMING until a conductor-transport or
 index-3 descent claim is filed.
+
+[[g2_divergence/L567_deep_funnel_identification/leads/_index|leads/]]:
+The claim's lead folder: durable graded observations on the
+funnel's owed identity weld -- the stride-window descent that
+reduces the door's index-3 half to statement work in L568's
+window grammar, the d4_d5 descent template that names the
+wall rows carrying the descent's proof legs, and the composed
+S-unit floor that chains the census transfer through the
+door's factor-4 and transport lemmas into a first windowed
+floor at S-unit conductors. Tier-0 by construction; one
+directory per idea.
 
 ***
 
@@ -118,7 +129,7 @@ The identification composes live L402 with the live tier-0
 filings L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]],
 L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and
 L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
-plus registry id L403's repaired and narrowed tier-0 filing
+plus registry id L403's repaired and narrowed tier-1 filing
 [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]. Each is
 consumed at its own tier; no source grade transfers. The registry-location
 defect is repaired, but the funnel statement itself has had no independent

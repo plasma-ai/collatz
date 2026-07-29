@@ -25,7 +25,8 @@ endpoint reads and two exact interior points of the survival cone, the c = 2
 overshoot with no coupled instantiation, the supporting s1 fiber endpoints, and
 the s2a contrast.
 
-[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
+[[wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|verify/]]:
+Adopted keeper harness from the fresh-context whole-row
 verification of L198 (charged to refute; verdict
 refutation-failed): three structurally disjoint reproductions of
 the coupled per-K sweep — closed-form by-K enumeration, a

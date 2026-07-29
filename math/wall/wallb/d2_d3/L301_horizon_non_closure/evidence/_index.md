@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:05Z
-updated: 2026-07-26T15:41:46Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d2_d3/L301_horizon_non_closure/evidence

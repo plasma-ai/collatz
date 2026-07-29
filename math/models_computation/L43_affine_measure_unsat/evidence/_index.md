@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-23T18:20:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # models_computation/L43_affine_measure_unsat/evidence
@@ -25,8 +25,8 @@ both decrease systems UNSAT with independently verified exact Farkas duals,
 certifies the pinned 7-constraint mod-2 core deletion-minimal (each single
 deletion SAT with a verified witness) and the mistranslated core SAT, checks
 the D' soundness gate with its distinct plain-affine core, and runs the
-mutation probes. Exact Fractions on the shared tools harness; `--quick` ~1 s,
-full ~2 s.
+mutation probes. Exact Fractions on the shared tools harness; `--quick`
+~0.13 s, full ~0.22 s.
 
 ***
 

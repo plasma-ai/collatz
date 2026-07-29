@@ -26,9 +26,9 @@ measure exponent mu is absent from the frame, so improving it buys exactly
 nothing per word.
 
 [[wall/adelic/L218_adelic_dichotomy_void/doors/two_three_adic_leverage/_index|two_three_adic_leverage/]]:
-Walled door: extract additional per-word exclusion power from the places 2 and 3
-— sharper congruences, LTE strengthenings, dlog refinements, halo-type laws, or
-p-adic transcendence bounds at p = 2, 3. The wall is L218 clause (iii) in
+Walled door: extract additional per-word exclusion power from the places 2 and
+3 — sharper congruences, LTE strengthenings, dlog refinements, halo-type laws,
+or p-adic transcendence bounds at p = 2, 3. The wall is L218 clause (iii) in
 per-word form: the local expansions of xi_w are word-determined identities
 realizing the full modulus 2^N 3^K; there is nothing left at 2 or 3 for a
 per-word argument to extract. Ensemble arguments are out of this door's scope.

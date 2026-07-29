@@ -73,7 +73,7 @@ Open. This is a composition claim: both inputs are proved claims of
 this area, but the AM-GM join is this row's own glue and has had no
 adversarial pass as one statement. The constant c is not yet pinned:
 the E-form and the N+2-form of the hyperbola differ by ~2x
-(0.2206 vs ~0.11), and any consumer must take c from ONE named form —
+(0.2205 vs ~0.11), and any consumer must take c from ONE named form —
 the statement carries the bracket [0.11, 0.22] until the pin is
 ruled. Both gaps and the shape of the proof are doored at
 [doors/c_pin_and_join](doors/c_pin_and_join/_index.md) — the row's

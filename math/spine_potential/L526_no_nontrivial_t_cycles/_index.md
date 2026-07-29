@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L526.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-29T05:39:39Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles
@@ -28,14 +28,23 @@ and the floor buy), genuinely new arithmetic past the proved barriers
 (Delta-consuming instruments, the next S-unit word stratum), and the unhandled
 wild primes.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|leads/]]: Leads of L526: the ambient class-transposition sandwich (the
-amenable affine shadow vs paradoxical CT_{2,3}(Z), parity the
-separating piece structure); the signed Schreier geometry (open)
--- Kohl's three-involution group, exact orbit/component
-correspondence and signed calibration -- and the dead
-geometric-group-theory instrument ledger: BNS/Sigma criticality,
-word-language growth, and non-contracting self-similar
-machinery, each with obstruction and reopening condition.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|leads/]]:
+Leads of L526: the ambient class-transposition sandwich; the
+Banach-Tarski gating protocol; the Tarski side of G_T; the germ
+groupoid isotropy lead; the odometer full-group boundary; the
+one-object reduction; the Schreier spectral measure; the signed
+Schreier geometry; the dead geometric-group-theory instrument
+ledger; the Bieri-Groves sigma closure, the literature pricing
+of that ledger's leg (a); and the tight groupoid localization,
+the literature pricing of that ledger's Ore leg (d).
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|routes/]]:
+Routes of L526: the open corner-window end-to-end map -- the
+cycle equation and the Hercher ladder pin the band frontier's
+cycles to the m = 92 corner cell, the corner dies by the
+integrality residue or the priced floor buy, and the remaining
+distance is the program-reliance leg plus a uniform-in-m Delta
+instrument.
 
 ***
 

@@ -19,174 +19,167 @@ updated: 2026-07-27T16:53:27Z
 
 [[g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]:
 L393 (exact floor factorization): FLOOR <=> kill(DIV) AND kill(FD) by the R_p
-dichotomy; the fake-DIV cell (cofinally tame, convergent run mass, divergent) is
-empty, with a quantified dip cost; the V1 converse is a provability gap, fenced
-over Z_2 and +1-exclusive at the deficit-ledger layer; kill(FD) reduces to the
-two-band residual that owns kill(S). Proved (the reduction clause conditional on
-a recorded weld); map: T / Syracuse odd points.
+dichotomy; the fake-DIV cell (cofinally tame, convergent run mass, divergent)
+is empty, with a quantified dip cost; the V1 converse is a provability gap,
+fenced over Z_2 and +1-exclusive at the deficit-ledger layer; kill(FD) reduces
+to the two-band residual that owns kill(S). Proved (the reduction clause
+conditional on a recorded weld); map: T / Syracuse odd points.
 
-[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]: L396 (the CARRY depth split, repaired -- kill(CARRY) <=
-kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
-exhaustively by whether orbit depths are bounded, with forced
-structure on any realization ((F1) ramp density, (F2) the
-deep-entry floor, (F3) the patched telescope); the windowed
-survivor R_S is A survivor, not THE survivor. The carrier row
-the four-gap reduction L566 rides. Map: T.
+[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]:
+L396 (the CARRY depth split, repaired -- kill(CARRY) <= kill(CARRY-DEEP) AND
+kill(CARRY-SAT(D))): the CARRY face splits exhaustively by whether orbit depths
+are bounded, with forced structure on any realization ((F1) ramp density, (F2)
+the deep-entry floor, (F3) the patched telescope); the windowed survivor R_S is
+A survivor, not THE survivor. The carrier row the four-gap reduction L566
+rides. Map: T.
 
-[[g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
-financing source rows are not refiled is false because L536--L539
-now stand at tier 0. The mathematical core is not refuted;
-qualified successor: L565.
+[[g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]:
+L416 — REFUTED AS WRITTEN: its blanket assertion that the financing source rows
+are not refiled is false because L536--L539 now stand at tier 0. The
+mathematical core is not refuted; qualified successor: L565.
 
-[[g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]: L417 — REFUTED AS WRITTEN: its blanket assertion that the
-composed source rows are not refiled is false because L540--L545
-now stand at tier 0. The mathematical core is not refuted;
-qualified successor: L566.
+[[g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]:
+L417 — REFUTED AS WRITTEN: its blanket assertion that the composed source rows
+are not refiled is false because L540--L545 now stand at tier 0. The
+mathematical core is not refuted; qualified successor: L566.
 
-[[g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its “not refiled except L402”
-registry predicate is false because L543--L545 now stand at tier 0.
-The mathematical core is not refuted; qualified successor: L567.
+[[g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]:
+L418 — REFUTED AS WRITTEN: its “not refiled except L402” registry predicate is
+false because L543--L545 now stand at tier 0. The mathematical core is not
+refuted; qualified successor: L567.
 
-[[g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket “not refiled” predicate
-is false for source id L404, now L545 at tier 0. Source ids
-L385/L406/L408/L409/L410 remain source-only. The mathematical
-core is not refuted; qualified successor: L568.
+[[g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]:
+L419 — REFUTED AS WRITTEN: its blanket “not refiled” predicate is false for
+source id L404, now L545 at tier 0. Source ids L385/L406/L408/L409/L410 remain
+source-only. The mathematical core is not refuted; qualified successor: L568.
 
 [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]:
-L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
-import cone, the source registry's chain probe caps the
-short-gap spray channel by 2^{0.9501j+o(j)}, proves that an
-O(j)-strength cross-run counting transplant is impossible, and
-records summable weighted mass on every remaining window class.
+L539 (the chain-suffix visit cap): on its exact L330/L341(vi) import cone, the
+source registry's chain probe caps the short-gap spray channel by
+2^{0.9501j+o(j)}, proves that an O(j)-strength cross-run counting transplant is
+impossible, and records summable weighted mass on every remaining window class.
 Map: T / Syracuse odd points.
 
-[[g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]: L540 (the CARRY window trilemma): registry row L395
-constructively refutes zero-entropy collapse at 1.5056439
-bits/step, prices every union of odd dyadic classes at deficit
-log2(3)-3/2 = 0.0849625... bits/step, and records that the +1 pole
-leaves the trivial cycle in every bounded-depth window. Map: T.
+[[g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]:
+L540 (the CARRY window trilemma): registry row L395 constructively refutes
+zero-entropy collapse at 1.5056439 bits/step, prices every union of odd dyadic
+classes at deficit log2(3)-3/2 = 0.0849625... bits/step, and records that the
++1 pole leaves the trivial cycle in every bounded-depth window. Map: T.
 
 [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]:
-L541 (the bounded-depth saturation ledger and DFA obstruction):
-an exact Kummer carry ledger and discounted conservation law,
-the source registry's two-gauge Cesaro split, golden-mean
-no-00 positional language, the finite theorem that no odd u
-survives four successive triplings in that language, and the
-in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
-stratum. Map: T / Syracuse odd points.
+L541 (the bounded-depth saturation ledger and DFA obstruction): an exact Kummer
+carry ledger and discounted conservation law, the source registry's two-gauge
+Cesaro split, golden-mean no-00 positional language, the finite theorem that no
+odd u survives four successive triplings in that language, and the in-tree seam
+identity s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum. Map: T / Syracuse
+odd points.
 
 [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]:
-L542 (the bounded-depth occupancy split): a distinct-values orbit
-with v_2(x+1)<=B occupies block B_j in at most the
-(B+1)-bonacci word count F_B(j+1), hence has reciprocal mass
-below 2^{B+3}-6; depth one is killed outright, and the remaining
-SAT branch splits between this thin stratum and DRS. Map: T /
-Syracuse odd points.
+L542 (the bounded-depth occupancy split): a distinct-values orbit with
+v_2(x+1)<=B occupies block B_j in at most the (B+1)-bonacci word count
+F_B(j+1), hence has reciprocal mass below 2^{B+3}-6; depth one is killed
+outright, and the remaining SAT branch splits between this thin stratum and
+DRS. Map: T / Syracuse odd points.
 
 [[g2_divergence/L543_depth_mantissa_factorization/_index|L543_depth_mantissa_factorization/]]:
-L543 (depth--mantissa factorization): at odd plus-lane points,
-2-adic agreement factors exactly into the shallower depth and,
-at equal depth, mantissa agreement; high-scale revisits are
-thereby confined to equal-depth schedules, Syracuse-word
-realizers occupy the quoted classes, and per-block realizer
-supply obeys the exact ceiling max(1, 2^(j-E-l)), so in-block
-supply dies at scale l >= j. Map: shortcut T on the plus lane
-and its Syracuse odd-point return.
+L543 (depth--mantissa factorization): at odd plus-lane points, 2-adic agreement
+factors exactly into the shallower depth and, at equal depth, mantissa
+agreement; high-scale revisits are thereby confined to equal-depth schedules,
+Syracuse-word realizers occupy the quoted classes, and per-block realizer
+supply obeys the exact ceiling max(1, 2^(j-E-l)), so in-block supply dies at
+scale l >= j. Map: shortcut T on the plus lane and its Syracuse odd-point
+return.
 
 [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]:
-L544 (deep-funnel single inequality): registry row L400 records
-the depth-a demand 1/(a+1) against available mass 3/(5a^3), its
-five-constraint round-4 restatement, the AM-9 complexity floor,
-and the lambda >= 1 Baker fence, with the repair rider intact.
-Map: shortcut T on the plus lane.
+L544 (deep-funnel single inequality): registry row L400 records the depth-a
+demand 1/(a+1) against available mass 3/(5a^3), its five-constraint round-4
+restatement, the AM-9 complexity floor, and the lambda >= 1 Baker fence, with
+the repair rider intact. Map: shortcut T on the plus lane.
 
 [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545_kernel_exact_aggregate_and_pricing/]]:
-L545 (kernel exact aggregate and pricing): source registry row
-L404 records THEOREM K-MOM at every 3-adic scale, the counting law
-N_tau(Y) <= 2Y^(log_3 2), and a five-direction quantitative
-closure of aggregate detours; the residual is pointwise
-coset-segment minima, not another aggregate estimate. Map: charter
+L545 (kernel exact aggregate and pricing): source registry row L404 records
+THEOREM K-MOM at every 3-adic scale, the counting law N_tau(Y) <= 2Y^(log_3 2),
+and a five-direction quantitative closure of aggregate detours; the residual is
+pointwise coset-segment minima, not another aggregate estimate. Map: charter
 family M_{3,c}, c=+1/-1, in Syracuse block form.
 
 [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548_pointwise_strata_floor_repair/]]:
-L548 (repaired pointwise-strata floor package): signed periodic
-tails and block tails obey exact min-representative floors with
-the any-alphabet exception classified as precisely the realized
-cycles; on the plus map, expanding-tail transport removes that
-exception and yields the DIV run-fraction fence; on the f=1
-no-11 stratum the pointwise kernel is exactly a coset-segment
-minimum at power-of-three ladder conductors. Map: signed odd
-Syracuse maps, with K-TAIL/DIV/F1 specialized to 3n+1.
+L548 (repaired pointwise-strata floor package): signed periodic tails and block
+tails obey exact min-representative floors with the any-alphabet exception
+classified as precisely the realized cycles; on the plus map, expanding-tail
+transport removes that exception and yields the DIV run-fraction fence; on the
+f=1 no-11 stratum the pointwise kernel is exactly a coset-segment minimum at
+power-of-three ladder conductors. Map: signed odd Syracuse maps, with
+K-TAIL/DIV/F1 specialized to 3n+1.
 
 [[g2_divergence/L557_any_defect_pointwise_identity/_index|L557_any_defect_pointwise_identity/]]:
-L557 (any-defect pointwise identity): the f=1 F1 identity of
-L548 telescopes over every word G^{k_0}FG^{k_1}F...FG^{k_f},
-with an exact least-representative formula and a controlled
-factored unit; every resulting power-of-three conductor is
-disjoint from the S-unit conductors, and L548's DIV inequality
-yields the exact alpha-dependent uniform run-fraction fence.
-Map: the plus odd Syracuse map.
+L557 (any-defect pointwise identity): the f=1 F1 identity of L548 telescopes
+over every word G^{k_0}FG^{k_1}F...FG^{k_f}, with an exact least-representative
+formula and a controlled factored unit; every resulting power-of-three
+conductor is disjoint from the S-unit conductors, and L548's DIV inequality
+yields the exact alpha-dependent uniform run-fraction fence. Map: the plus odd
+Syracuse map.
 
-[[g2_divergence/L561_coset_segment_dichotomy/_index|L561_coset_segment_dichotomy/]]: L561 (coset-segment dichotomy): modulo every 3^n with n>=2,
-the coset 2^{-1}<8> is the cube coset reducing to {4,5}
-modulo 9.  Its full-period least positive representative has
-the unique minimum 4, while each representative in the
-canonical period window satisfies an exact dyadic--triadic
-carry identity.  Map: none.
+[[g2_divergence/L561_coset_segment_dichotomy/_index|L561_coset_segment_dichotomy/]]:
+L561 (coset-segment dichotomy): modulo every 3^n with n>=2, the coset 2^{-1}<8>
+is the cube coset reducing to {4,5} modulo 9. Its full-period least positive
+representative has the unique minimum 4, while each representative in the
+canonical period window satisfies an exact dyadic--triadic carry identity. Map:
+none.
 
-[[g2_divergence/L562_saturated_stretch_survival/_index|L562_saturated_stretch_survival/]]: L562 (saturated-stretch survival): an exact binary seam proves
-that a 00-free odd Syracuse point has a 00-free image exactly
-on words 1^a(01)^m, with the exceptional a=1 power-of-two
-branch isolated, non-boundary re-entry only at a=2, and no
-three consecutive saturated points above 1.
+[[g2_divergence/L562_saturated_stretch_survival/_index|L562_saturated_stretch_survival/]]:
+L562 (saturated-stretch survival): an exact binary seam proves that a 00-free
+odd Syracuse point has a 00-free image exactly on words 1^a(01)^m, with the
+exceptional a=1 power-of-two branch isolated, non-boundary re-entry only at
+a=2, and no three consecutive saturated points above 1.
 
-[[g2_divergence/L565_ks_mass_closing_composite/_index|L565_ks_mass_closing_composite/]]: L565 (the KS-mass closing composite for kill(S)): for every
-distinct-values positive T-orbit the charged beyond-threshold
-window mass sum_j (g*(j)+1) N^bT_j 2^{-j} is finite -- financed
-leg by leg from recorded corridor caps; given it, run mass is
-finite (L343) and the reciprocal-sum floor follows (L330), so
-the (S)-leg and with it the DIV face close on all divergent
-orbits. A composition claim: kill(S)'s single remaining object,
-its honest gaps carried as doors. Map: T / Syracuse odd points.
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565_ks_mass_closing_composite/]]:
+L565 (the KS-mass closing composite for kill(S)): for every distinct-values
+positive T-orbit the charged beyond-threshold window mass sum_j (g*(j)+1)
+N^bT_j 2^{-j} is finite -- financed leg by leg from recorded corridor caps;
+given it, run mass is finite (L343) and the reciprocal-sum floor follows
+(L330), so the (S)-leg and with it the DIV face close on all divergent orbits.
+A composition claim: kill(S)'s single remaining object, its honest gaps carried
+as doors. Map: T / Syracuse odd points.
 
-[[g2_divergence/L566_carry_four_gap_reduction/_index|L566_carry_four_gap_reduction/]]: L566 (the CARRY reduction -- kill(CARRY) in four named gaps): for
-a hypothetical divergent T-orbit realizing the CARRY face, the
-depth dichotomy on the carrier L396 forces saturation/occupancy
-structure on the bounded branch and funnels the unbounded branch
-into the deep-funnel object, with every other known instrument
-class fenced at the live rows' own tier 0 -- kill(CARRY)
-reduces to exactly four named gaps, carried as this claim's
-doors. A target map, not a kill. Map: T.
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566_carry_four_gap_reduction/]]:
+L566 (the CARRY reduction -- kill(CARRY) in four named gaps): for a
+hypothetical divergent T-orbit realizing the CARRY face, the depth dichotomy on
+the carrier L396 forces saturation/occupancy structure on the bounded branch
+and funnels the unbounded branch into the deep-funnel object, with every other
+known instrument class fenced at the live rows' own tier 0 -- kill(CARRY)
+reduces to exactly four named gaps, carried as this claim's doors. A target
+map, not a kill. Map: T.
 
-[[g2_divergence/L567_deep_funnel_identification/_index|L567_deep_funnel_identification/]]: L567 (the deep funnel -- one object): the CARRY-DEEP residual
-(the v3 object), the 3-adic kernel's pointwise gap, and the
-coset-minimum target are one object, multiply witnessed from
-three independent directions (depth-mantissa expulsion,
-arrival-mantissa canonicalization, the single-inequality form),
-with every Fourier/moment/completion detour priced closed. One
-coset-minimum increment advances all three programs -- fund the
-gate once. A target-map identification. Map: T.
+[[g2_divergence/L567_deep_funnel_identification/_index|L567_deep_funnel_identification/]]:
+L567 (the deep funnel -- one object): the CARRY-DEEP residual (the v3 object),
+the 3-adic kernel's pointwise gap, and the coset-minimum target are one object,
+multiply witnessed from three independent directions (depth-mantissa expulsion,
+arrival-mantissa canonicalization, the single-inequality form), with every
+Fourier/moment/completion detour priced closed. One coset-minimum increment
+advances all three programs -- fund the gate once. A target-map identification.
+Map: T.
 
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568_coset_minimum_reduction/]]: L568 (the coset-minimum reduction, complete and pinned): every
-residual geometry the source program's verified set names --
-hover zero-runs, corner one-runs, the kernel's periodic-tail
-minimal representatives, and their 3n-1 twins -- is exactly and
-bidirectionally an offset-windowed small-representative event
-for one recursive family of <2>-cosets at S-unit conductors;
-the bound itself is the single missing object (the board's
-center gate). Map: T + 3n-1 twin.
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568_coset_minimum_reduction/]]:
+L568 (the coset-minimum reduction, complete and pinned): every residual
+geometry the source program's verified set names -- hover zero-runs, corner
+one-runs, the kernel's periodic-tail minimal representatives, and their 3n-1
+twins -- is exactly and bidirectionally an offset-windowed small-representative
+event for one recursive family of <2>-cosets at S-unit conductors; the bound
+itself is the single missing object (the board's center gate). Map: T + 3n-1
+twin.
 
 [[g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the
 predecessor-pressure ladder: B's skeleton and floor, the parity-word calculus
 above it, and root-uniform lower bounds on backward-tree growth.
 
-[[g2_divergence/b2/_index|b2/]]: The class-A statistics no-go suite: statistical
-axioms for orbit statistics, the T-minus kill, itinerary rigidity, and the
-witnesses showing statistics alone cannot bound the bad set.
+[[g2_divergence/b2/_index|b2/]]: The class-A statistics no-go suite:
+statistical axioms for orbit statistics, the T-minus kill, itinerary rigidity,
+and the witnesses showing statistics alone cannot bound the bad set.
 
-[[g2_divergence/bx/_index|bx/]]: The BX backward-explosion package: the backward
-tree's phase engines and the counting-grade no-go -- what backward growth alone
-can and cannot certify.
+[[g2_divergence/bx/_index|bx/]]: The BX backward-explosion package: the
+backward tree's phase engines and the counting-grade no-go -- what backward
+growth alone can and cannot certify.
 
 [[g2_divergence/c1/_index|c1/]]: The exact backward tree: preimage
 characterization, the ancestry graph, the odd-children rotation and its
@@ -205,12 +198,12 @@ absorption, the reciprocal-sum floor program, and the kernel run-count law --
 the direct attack on emptying the divergent set.
 
 [[g2_divergence/gf/_index|gf/]]: The orbit generating-function lane: rational
-generating functions force eventual periodicity (the Bell--Lagarias resolution),
-the pinning package, and the analytic-family framework that prices the
-transcendence route to divergence.
+generating functions force eventual periodicity (the Bell--Lagarias
+resolution), the pinning package, and the analytic-family framework that prices
+the transcendence route to divergence.
 
-[[g2_divergence/kl/_index|kl/]]: The S_W/KL interlock: the full S_W package, the
-KL-Count interlock, Q(KL) routing, and KL-profile transport.
+[[g2_divergence/kl/_index|kl/]]: The S_W/KL interlock: the full S_W package,
+the KL-Count interlock, Q(KL) routing, and KL-profile transport.
 
 [[g2_divergence/realization/_index|realization/]]: Realization barriers:
 windowed-subtree, shunt-ray, and level-2/3 density barriers, and the joint
@@ -219,14 +212,14 @@ involution tying one negation symmetry across three formalisms.
 [[g2_divergence/z/_index|z/]]: The G2'-Z lane: the all-scale continued-fraction
 condition on divergent schedules and its splice program -- the face audit and
 per-face verdicts of the CF lock (certified reductions, the partial closing
-theorem on the canonical mechanical word), and the splice verdict pricing what a
-composed G2'-Z closure still owes (verification debt, rotation-constant budget,
-the open full-family leg).
+theorem on the canonical mechanical word), and the splice verdict pricing what
+a composed G2'-Z closure still owes (verification debt, rotation-constant
+budget, the open full-family leg).
 
-[[g2_divergence/zeta/_index|zeta/]]: The realization-zeta lane: chi-completeness
-and the rotation identity, realized-zeta atomicity and the determinant identity,
-and the truncated explicit formula -- the cycle question restated as exact
-2-adic bookkeeping.
+[[g2_divergence/zeta/_index|zeta/]]: The realization-zeta lane:
+chi-completeness and the rotation identity, realized-zeta atomicity and the
+determinant identity, and the truncated explicit formula -- the cycle question
+restated as exact 2-adic bookkeeping.
 
 ***
 
@@ -597,25 +590,25 @@ corner, the certified pinch band, and cofinal supercritical excursions —
 routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
-**What stands, what remains.** The area's ledger holds 130 claims
-across twelve theme lanes: 125 proved and five refuted as stated
+**What stands, what remains.** The area's ledger holds 132 claims
+across twelve theme lanes: 127 proved and five refuted as stated
 ([[g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]] and the
 four registry-defective predecessors L416--L419, each kept on the ledger with
 its refutation and qualified successor; L161's mathematical successor is
 [[g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
-Ninety-five of them hold at tier 1 — an independent fresh-context
+One hundred three of them hold at tier 1 — an independent fresh-context
 verification standing — and the offset-sum telescope
 ([[g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]) is
-additionally kernel-checked at tier 2, while thirty-four rows hold at
-tier 0, author-recorded and not yet through the verification
-ceremony: the earlier filings
+additionally kernel-checked at tier 2, while twenty-eight rows hold at
+tier 0: the four registry-defective predecessors L416--L419 named above,
+and twenty-four author-recorded filings not yet through the verification
+ceremony — the earlier filings
 [[g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
 [[g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278]],
 and [[g2_divergence/z/L346_balanced_word_kill/_index|L346]], and the
 DIV/CARRY composition layer
 ([[g2_divergence/div/L341_spray_window_census/_index|L341]],
-[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]],
 [[g2_divergence/div/L413_twin_dwell_cap/_index|L413]],
 [[g2_divergence/L393_exact_factorization/_index|L393]],
 [[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
@@ -624,10 +617,10 @@ DIV/CARRY composition layer
 [[g2_divergence/L567_deep_funnel_identification/_index|L567]],
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]), and the
 source-registry filing tranche
-([[g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]]
-through [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]])
-together with the any-defect follow-up
-[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]].
+([[g2_divergence/div/L535_chain_pin_weld/_index|L535]]
+through [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]])
+together with the gap-forced cheapness floor
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]].
 What stands, taken together: exact structure theory of the bad set
 and its parity words; a certified power-law floor ladder with its
 exponent-complete fence; a poisoned-class no-go corpus running from
@@ -639,12 +632,15 @@ the word/zeta instruments; the corner's continued-fraction pins; the
 div lane's dwell, cylinder, and run-count laws; and the z lane's
 fence, lock, routing, and budget theorems. None of it closes G2':
 the divergence face of the conjecture remains open, and the area's
-honest frontier is its doors. One hundred two open doors name the
-missing statements exactly — among them the H2 pinch kill and the
-corridor closure (wall-owned terrain), the F3 all-scale lock behind
-its (R-a)/(R-b) residuals, the DIV-CLOSE occupancy criterion, the
-D2 slow-renewal mechanism, and the direction gap of the DIV/CARRY
-working decomposition. Twenty-two walled doors carry proofs that
+honest frontier is its doors. One hundred two open doors on the
+live rows name the missing statements exactly — among them the H2
+pinch kill and the corridor closure (wall-owned terrain), the F3
+all-scale lock behind its (R-a)/(R-b) residuals, the DIV-CLOSE
+occupancy criterion, the D2 slow-renewal mechanism, and the
+direction gap of the DIV/CARRY working decomposition. The four
+registry-defective predecessors L416--L419 carry twelve more open
+doors — superseded copies whose live counterparts ride their
+successors L565--L568. Twenty-two walled doors carry proofs that
 their routes cannot work, and thirty-three dormant doors preserve
 upgrade paths that lack a handle. A reader asking what a
 divergence proof would need reads the open doors; a reader asking

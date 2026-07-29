@@ -41,7 +41,9 @@ area 4.
 ***
 
 Anything a door produces of independent value graduates to its own
-claim; the walling vocabulary of the area chapter applies. Both doors
-here sit on the far side of the shell theorem's mechanism: one asks
-what replaces the single-unit collapse at area 2, the other prices
-the certificate route the mechanism made unnecessary at area 1.
+claim; the walling vocabulary of the area chapter applies. All three
+doors here sit on the far side of the shell theorem's mechanism: one
+asks what replaces the single-unit collapse at area 2, one recasts
+the no-nontrivial-cycles statement as a gcd upper bound for subspace
+machinery, and one prices the certificate route the mechanism made
+unnecessary at area 1.

@@ -55,7 +55,7 @@ Legs (mirroring the executed source battery):
      gate-rejection over all sixteen decisions.
 
 Deterministic; exact arithmetic in every verdict-bearing statement.
-Runtime: --quick (default) ~ the K = 2 battery, a few minutes;
+Runtime: --quick (default) ~ the K = 2 battery, under a minute;
 --full adds K = 4 (documented in _index.md).
 Exit 0 iff every check passes.
 """

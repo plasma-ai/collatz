@@ -12,7 +12,7 @@
 set -uo pipefail
 
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
-PY=${PLASMA_PY:-/Users/aturner/.pyenv/versions/plasma/bin/python}
+PY=${PLASMA_PY:-python3}
 HERE="$(cd "$(dirname "$0")" && pwd)"
 # adopted-copy adaptation: original computed NODE/REPO from the verifier
 # seed layout and used node-dir scratch; the adopted home resolves the

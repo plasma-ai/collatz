@@ -108,8 +108,8 @@ the trivial 3n+1 cycle sits below the window, consistent with the
 V-floor). Exact integer/rational arithmetic throughout; both modes
 run in under a second.
 
-**Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
-L82 as the bad-set lane's cycle-facing corollary: the combined
+**Area frame.** [[g2_divergence/_index|The g2_divergence chapter is
+the claim's area home: L82 sits in its bad-set lane as the combined
 two-mechanism window on nontrivial-cycle odd density]].
 
 **Standing.** Proved: the derivation in [_proof.md](_proof.md) is

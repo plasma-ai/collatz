@@ -23,29 +23,29 @@ updated: 2026-07-24T01:19:44Z
 Dormant door: a second-representative census design for the coupling-deficit
 calibration. The pinning-census observable family is statistically exhausted at
 ~2 sigma (position channel uniform at KS 0.083, existence +1.5 sigma, deep tail
-~1.6-1.7 sigma; densifying to j = 4096 added zero events), and the hover channel
-it calibrated was closed in the source program. Dormant until someone needs the
-coupling channel measured past 2 sigma.
+~1.6-1.7 sigma; densifying to j = 4096 added zero events), and the hover
+channel it calibrated was closed in the source program. Dormant until someone
+needs the coupling channel measured past 2 sigma.
 
 [[g2_divergence/div/L348_run_count_law_kernel/doors/cross_block_complexity/_index|cross_block_complexity/]]:
 Open door: extend the discrete Sturmian argument CROSS-BLOCK -- words over the
 block-transition alphabet with a zone-separation analogue at block exits --
-toward a global corridor-complexity bound. The in-window proof is window-uniform
-(any [P, 2P)), which is exactly the shape a corridor argument consumes; the
-missing piece is the exit/entry letter calculus between windows.
+toward a global corridor-complexity bound. The in-window proof is
+window-uniform (any [P, 2P)), which is exactly the shape a corridor argument
+consumes; the missing piece is the exit/entry letter calculus between windows.
 
 [[g2_divergence/div/L348_run_count_law_kernel/doors/cutpoint_congruence_weld/_index|cutpoint_congruence_weld/]]:
-Open door: formalize the CORRECTED cut-point congruence v_2(y
-3^nu - n) = S_{nu-1} + v_2(3 x_{nu-1} + 1) -- exactly S_nu for nu <= m-1,
-only >= S_nu at the seam nu = m (the form claimed exact at every truncation was
-refuted at the seam; counterexamples at j = 6 and j = 11). Payoff: the weld
-kernel on both sides (existence and measure-neutrality); reduced by the source
-program's closure of the hover channel.
+Open door: formalize the CORRECTED cut-point congruence v_2(y 3^nu - n) =
+S_{nu-1} + v_2(3 x_{nu-1} + 1) -- exactly S_nu for nu <= m-1, only >= S_nu at
+the seam nu = m (the form claimed exact at every truncation was refuted at the
+seam; counterexamples at j = 6 and j = 11). Payoff: the weld kernel on both
+sides (existence and measure-neutrality); reduced by the source program's
+closure of the hover channel.
 
 [[g2_divergence/div/L348_run_count_law_kernel/doors/kernel_port/_index|kernel_port/]]:
-Open door: port the recorded RunCount.lean artifact (core-only;
-run_count / Sturmian / Lemma T theorem stack, dwell bridged to the honest
-T-orbit) into the repository lean tree and its audit gate, registering the
+Open door: port the recorded RunCount.lean artifact (core-only; run_count /
+Sturmian / Lemma T theorem stack, dwell bridged to the honest T-orbit) into the
+repository lean tree and its audit gate, registering the
 supersedes-by-improvement relation against the L335(c)/(d)/(e) constants.
 Execution belongs to the lean lane; until it lands, L348's kernel standing is
 provenance prose and tiers here rest on _proof.md.

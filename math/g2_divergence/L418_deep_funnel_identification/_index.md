@@ -57,6 +57,7 @@ statement: |
 status: refuted
 tier: 0
 depends_on:
+  - L402
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
@@ -67,10 +68,12 @@ updated: 2026-07-27T13:29:45Z
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]: Refutation of L418 as written: the proposition's registry
+[[g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]:
+Refutation of L418 as written: the proposition's registry
 predicate is false in the live tree; L567 is the qualified successor.
 
-[[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]: The funnel's one owed item as a door: the identity weld.  The F1
+[[g2_divergence/L418_deep_funnel_identification/doors/_index|doors/]]:
+The funnel's one owed item as a door: the identity weld.  The F1
 identity in [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
 stops at conductor 3^{2k_1}; the funnel weld to L419 remains
 citable only as residual NAMING until a conductor-transport or

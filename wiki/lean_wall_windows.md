@@ -4,7 +4,7 @@ desc: >
   The windowed level-3 format vocabulary in the Wall Lean corpus: what
   the L175 claim folder carries as shared `namespace Collatz` leaves,
   the dedup/de-privatization decisions, and the build gotchas future
-  masons of this cluster (an eventual L160 owner, lane-2 siblings)
+  masons of this cluster (an eventual L160 owner and its siblings)
   need.
 created: 2026-07-24T07:18:48Z
 updated: 2026-07-24T07:18:48Z
@@ -25,12 +25,13 @@ that vocabulary lives as shared leaves INSIDE the folder, in plain
   its derived `Decidable` instance), `child9`, `rayClass`, `winWt`, `liftMin`,
   `winTransfer`, `T3RFeasible`, the cleared-integer certificate shapes
   (`liftMinN`/`winSumN`/`winSelN`/`vmaxN`, `FeasCert27`, `FeasCertM37`,
-  `SelValid`, `CeilCert27`), the SELC selections `selPos`/`selNeg` (+ validity),
-  the cast bridges, the feasibility bridges `t3rFeasible_of_feasCert27/M37`,
-  `t3rFeasible_mono_27`, the ceiling bridge `not_t3rFeasible_of_ceilCert27`, the
-  logb digit quartet `logb_ge/gt/lt/le_of_pow`, and `feasSet`/`gammaW`/`gammaZ`.
-  Helpers that were `private` in the frozen L160 module and re-proved verbatim
-  by the frozen L175 module are de-privatized here once: `rayClass_mem_range`,
+  `SelValid`, `CeilCert27`), the adversary lift selections `selPos`/`selNeg` (+
+  validity), the cast bridges, the feasibility bridges
+  `t3rFeasible_of_feasCert27/M37`, `t3rFeasible_mono_27`, the ceiling bridge
+  `not_t3rFeasible_of_ceilCert27`, the logb digit quartet
+  `logb_ge/gt/lt/le_of_pow`, and `feasSet`/`gammaW`/`gammaZ`. Helpers that were
+  `private` in the frozen L160 module and re-proved verbatim by the frozen L175
+  module are de-privatized here once: `rayClass_mem_range`,
   `liftMin_le_of_trio`, `winWt_nonneg`, the logb quartet.
 - `Certificates.lean` — the W1/W3 integer certificate vectors and kernel-checked
   pins: `uW1pos/neg`, `vW1pos/neg`, `uW3pos/neg`, `vW3pos/neg`, `w1_feasible_*`,

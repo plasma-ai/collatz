@@ -105,11 +105,6 @@ wall-relevant event at the chosen rung, that the quoted margin is consumable,
 and that L548's own-conductor coset is the L419 S-unit transported coset.  No
 part of this statement work spends those assertions.
 
-**Sign-site.**  The transported conductor/coset is the \(+1\)'s arithmetic
-shadow.  Every Q-form consumes that marked class in its offset window; a bound
-pooled over all cosets, or a quotient-only rotation bound, misses the sign-site
-and is not a consumer feed.
-
 **Posed sub-problem (what a child attacks).** Write the
 funnel-consumption lemma as statement work: the exact quantifier
 (Q1/Q2/Q3) each consumer clause needs, the dependency map onto the
@@ -124,7 +119,10 @@ RIDER blocks -- the unfiled source rows (registry L399, L400), the
 quarantined margin (registry L401), and the conductor-transport/index-descent
 weld -- none of it dischargeable by further statement work here.
 
-**Sign-site.** This route prices where the conductor object (the
-+1's shadow) is consumed by the funnel; its lens content is the
-consumer-side placement, and the RIDER fence is carried explicitly
-rather than spent.
+**Sign-site.** The transported conductor/coset is the \(+1\)'s
+arithmetic shadow, and this route prices where that conductor object
+is consumed by the funnel: its lens content is the consumer-side
+placement, with the RIDER fence carried explicitly rather than spent.
+Every Q-form consumes that marked class in its offset window; a bound
+pooled over all cosets, or a quotient-only rotation bound, misses the
+sign-site and is not a consumer feed.

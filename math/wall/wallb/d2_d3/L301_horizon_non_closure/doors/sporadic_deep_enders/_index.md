@@ -6,9 +6,9 @@ desc: |
   enders at c = 1, but sporadic ones exist at every small scale
   censused (frequencies ~2^(n-1-d)); a proof of unbounded-scale
   existence (e.g. backward-tree counting) is the front. Its
-  re-arming role is gone (the candidate class is dead per L247);
-  what remains live is the front's constructive content and its
-  shallow twin.
+  re-arming role is contingent, not gone (the class is conditionally
+  dead per L247, on the open F-a supply hypothesis H_Fa); live either
+  way are the front's constructive content and its shallow twin.
 tags: []
 sources: []
 status: open
@@ -45,19 +45,20 @@ exhausts the pinnable budget), and the jump family cannot supply them (its
 window spans its whole climb; members with w >= 1 exit into the unpinned tail).
 Sporadic deep enders carry uncontrolled mixed words.
 
-**What changed when the class died.** With the s1 c = 1 candidate
-class proven empty (the chain-ledger kill,
-[[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]), there is no live
-candidate left for the front to re-arm anything against: settling (i)
-would no longer change any verdict on this door program. The front
-stays open on its own terms because its constructive content outlived
-its original role — the existence question is the deep twin of the
-shallow-chain existence question that the kill construction answered
+**The re-arming role, now conditional.** With the s1 c = 1 candidate class
+conditionally dead — the chain-ledger kill
+([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]) assumes the F-a
+supply hypothesis H_Fa, which remains open — the re-arming role is contingent
+rather than gone: on L247's standing no live candidate is left to re-arm
+anything against and settling (i) changes no verdict, while a refutation of
+H_Fa would reopen the class and with it this front's original role. The front
+stays open on its own terms because its constructive content stands apart from
+that role — the existence question is the deep twin of the shallow-chain
+existence question that the kill construction answered
 ([[wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]] constructs
-both-ends-SHALLOW chains of every length; the open
-half here asks for the DEEP-ending mirror at unbounded scale), and
-the corridor fence of the amortization post-mortem
+both-ends-SHALLOW chains of every length; the open half here asks for the
+DEEP-ending mirror at unbounded scale), and the corridor fence of the
+amortization post-mortem
 ([[wall/wallb/d2_d3/L248_growth_amortization/_index|L248]]) names
-long-shallow-chain existence as the constructive question whose deep
-twin this is. Both sides remain worth hunting; nothing on the claim
-forecloses either.
+long-shallow-chain existence as the constructive question whose deep twin this
+is. Both sides remain worth hunting; nothing on the claim forecloses either.

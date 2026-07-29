@@ -11,16 +11,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:45:00Z
-updated: 2026-07-24T05:45:00Z
+updated: 2026-07-28T10:09:56Z
 ---
 
 # wall/wallb/d4_d5/L258_flip_atom_face_obituary/evidence
 
 [[wall/wallb/d4_d5/L258_flip_atom_face_obituary/_index|..]]
 
-[[wall/wallb/d4_d5/L258_flip_atom_face_obituary/evidence/main.py|main.py]]: Self-contained
-count-reader for the assembly row: validates the twenty-class kill
-map's structure and leg vocabulary, the seven walls' lemma/source
+[[wall/wallb/d4_d5/L258_flip_atom_face_obituary/evidence/main.py|main.py]]:
+Self-contained count-reader for the assembly row: validates the twenty-class
+kill map's structure and leg vocabulary, the seven walls' lemma/source
 consistency, the replacement spec's clause/wall coverage, and the
 quoted counts (10154, 87192, 1210, 12240, 41/41, 1256) against the
 provenance-pinned assets, plus direct exact corroborations -- the

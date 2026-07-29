@@ -32,8 +32,8 @@ gap is genuine, not definitional.
 [[spine_potential/L62_t_gauge_capstone/doors/refutation_probes/_index|refutation_probes/]]:
 Door (walled): the adversarial battery against the dichotomy's edges -- rules
 built to slip between the two cases, independent Lemma A rebuilds, CRT planting
-attacks on Lemma B', tiling-bound stress, and threshold-clearing attacks on c_W.
-Every design is preserved as a machine leg; the battery's one mathematical
+attacks on Lemma B', tiling-bound stress, and threshold-clearing attacks on
+c_W. Every design is preserved as a machine leg; the battery's one mathematical
 boundary fact is that the naive tiling bound without the dip factor is false.
 
 ***

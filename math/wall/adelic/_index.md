@@ -41,7 +41,8 @@ periodized words, at most A - 1. So V -> C(V) mod 2^A is injective per stratum
 and the full 2-adic collision tree of the k-term sums IS the prefix tree. The
 ultrametric half of W1, exact and k-uniform. Proved; map: signed shortcut T_d.
 
-[[wall/adelic/L221_deep_agreement_rigidity/_index|L221_deep_agreement_rigidity/]]: L221 (deep-agreement rigidity, R/R1/R2): for the signed shortcut
+[[wall/adelic/L221_deep_agreement_rigidity/_index|L221_deep_agreement_rigidity/]]:
+L221 (deep-agreement rigidity, R/R1/R2): for the signed shortcut
 maps, an integer whose parity itinerary agrees with a candidate
 word's periodization for ell letters satisfies 2^ell <=
 |Delta(V) n - d C(V)|; past the threshold log2(|Delta| x_max) on

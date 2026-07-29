@@ -20,7 +20,8 @@ updated: 2026-07-27T16:38:33Z
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/evidence/_index|evidence/]]: The DL-DOMAIN pricing check: certifies the prime/composite
+[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/evidence/_index|evidence/]]:
+The DL-DOMAIN pricing check: certifies the prime/composite
 applicability seam at the listed rungs, verifies the (LOC)
 divisibility locus exhaustively over a stated box, and
 re-derives the ladder and off-ladder index censuses with graded

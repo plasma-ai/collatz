@@ -41,17 +41,16 @@ updated: 2026-07-23T17:29:23Z
 
 [[g0_cycles/L231_corner_both_signs_duty/_proof|_proof]]: Proof of L231
 (composite C2): at the corner cell any hypothetical cycle word with m >= 2
-blocks carries both signs -- all-upper squeezes every block's odd count to
-l_b >= q_43 by the best-approximation theorem (overflowing the odd budget at
-m >= 2), all-lower contradicts Lambda(q') > 0. Pinned CF facts only.
+blocks carries both signs -- all-upper squeezes every block's odd count to l_b
+>= q_43 by the best-approximation theorem (overflowing the odd budget at m >=
+2), all-lower contradicts Lambda(q') > 0. Pinned CF facts only.
 
 [[g0_cycles/L231_corner_both_signs_duty/evidence/_index|evidence/]]: Machine
 evidence for L231: the pinned CF facts the proof consumes, certified -- the
 convergent chain against the pinned constants (q_42, q_43, q_44), the squeeze
-chain
-eps_42 = 4.78315665e-21 > 1/(q_42 + q_43) = 2.99785e-21 > eps_43 = 1.28410754e-22,
-the consistency window 1/eps_43 = 7.7875e21 in (q_42 + q_43, q_43 + q_44), and
-Lambda(q') > 0.
+chain eps_42 = 4.78315665e-21 > 1/(q_42 + q_43) = 2.99785e-21 > eps_43 =
+1.28410754e-22, the consistency window 1/eps_43 = 7.7875e21 in (q_42 + q_43,
+q_43 + q_44), and Lambda(q') > 0.
 
 ***
 

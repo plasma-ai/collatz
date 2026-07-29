@@ -119,10 +119,11 @@ floor grows), 1.4784 m delta^m (91 <= m <= 515619), 15.109 m delta^m
 three later ranges floor-free up to negligible fudges; lower bounds
 1.1173e17, 7.5311e11, 9.0240e8 per range, and K > 1.7095 m as the
 only m-GROWING floor (last range). The m-free floors are
-conditionality-split: K > 1.375e11 is conditional on the 2^71
-verification floor (L4 territory), K > 7.20e10 stands on the
-published Hercher corollary (arXiv:2201.00406v3 = JIS 26 art.
-23.3.5, Cor 24 last row).
+conditionality-split: K > 1.375e11 is conditional on BOTH the 2^71
+verification floor and Hercher's Corollary-29 computation, a
+program-reliance leg (L4 territory; L4's conditionality is dual),
+K > 7.20e10 stands on the published Hercher corollary
+(arXiv:2201.00406v3 = JIS 26 art. 23.3.5, Cor 24 last row).
 
 **Border provenance (the paper's own commentary).** The closing
 section of the Simons-de Weger preprint (Sec. 8, p. 16) prices each
@@ -166,7 +167,7 @@ discipline frame (which layer may see which input) is L5's. The
 conditional cycle-length floor K > 1.375e11 used in the window
 arithmetic below is L4 territory and enters only prose-conditionally.
 
-**The floor window (part-D arithmetic).** Against the flat ceiling
+**The floor window (standing arithmetic).** Against the flat ceiling
 at maximal polynomial confinement R = m, the conditional floor
 1.375e11 keeps the window K in (1.375e11, m(15.3 log_2 K + c*))
 empty for small m -- the floor exceeds the flat ceiling -- and the
@@ -176,6 +177,32 @@ crossover m*, where the window first opens, is certified two-sidedly:
 the conditional floor leaves the flat window open, which is part
 (C)'s point: floors of fixed size cannot close a window whose lower
 edge grows only linearly in m.
+
+**The window coefficient across the corpus.** Part (C)'s lower edge
+K > 1.7095 m enters this page purely as the printed Theorem 3(d)
+last-range constant; the same four decimals are elsewhere in the corpus
+the certified floor of the supercritical-supply rate 1/(delta - 1) --
+odd steps per net unit of 2-adic budget.
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546(a)
+certifies the strict bracket 1.7095 < 1/(delta - 1) < 1.7096 by exact
+integer powers and proves the divergence face's gap-forced floor --
+g > (j - 1)/(delta - 1) for any expensive returned window (excess
+D >= 2, an antecedent L546 fences as having no known witness) --
+whose carry-capacity pinch is the divergence-side mirror of part
+(B)'s sign-blind flat crossing]];
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544(c)
+records the same floor as the AM-9 complexity-slope kill, reconciled
+to L402's canonicalization threshold as the supercritical word-supply
+rate]]; on the tower front,
+[[g1_tower/L379_break_rewrite_dissolved/break_ledger|L379's break
+ledger carries the same rate as the twin mean-depth floor, with its
+certified 41/24 downward rounding]]. The identification is
+navigation, not standing: it hands the
+window coefficient an in-corpus, transcendence-free certificate of
+value beyond the printed decimal, and flags that any m-aware
+sharpening at the N1 and N2 doors has a j-aware candidate mirror on
+the divergence face's gap floor — a margin instrument beating the
+rate on one front names its target shape on the others.
 
 **How to verify.** [_proof.md](_proof.md) contains the full five-step
 derivation and the sign audit. `evidence/main.py` re-verifies every

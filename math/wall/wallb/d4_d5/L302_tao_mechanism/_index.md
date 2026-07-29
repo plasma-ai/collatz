@@ -204,8 +204,9 @@ package with that one clause narrowed and stands author-recorded at
 tier 0, unverified; the repoint is deliberately not applied to this row
 until L571 has survived independent whole-statement verification, and a
 fresh whole-row verification of this row must then be graded before
-`standing: stale` lifts. Terminally recorded for this campaign: the
-cards and ledger state the truth, and the remaining chain is named.
+`standing: stale` lifts. Terminal until the corrected supply chain is
+verified whole: the cards and ledger state the truth, and the remaining
+chain is named.
 
 **Source-fence pricing.** An abstract-level literature check corroborated
 the reconstruction against the paper's stated theorem and mechanism; the

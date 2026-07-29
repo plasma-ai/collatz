@@ -21,7 +21,8 @@ consequence, dyadic-block p-series certificates for the closing
 logarithmic cap at eps = 1 and 2, and the j/18 capacity-envelope
 display from L330(b)'s constants at slope a = 1/3.
 
-[[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/verify/_index|verify/]]: Independent second-route attack on the complete L534 enemy-form row.
+[[g2_divergence/div/L534_corset_pivot_enemy_form/evidence/verify/_index|verify/]]:
+Independent second-route attack on the complete L534 enemy-form row.
 
 ***
 
