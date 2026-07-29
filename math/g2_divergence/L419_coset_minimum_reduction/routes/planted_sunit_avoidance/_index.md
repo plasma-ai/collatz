@@ -1,18 +1,19 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 desc: |
-  Open route, premise as posed: the anomalous small-value supply
-  of the coset family is exhaustively the planted two-term S-unit
-  orbit, so the windowed bound reduces to a planted-value
-  window-avoidance congruence in 2-3 exponent arithmetic at the
-  conductor. The probe fired the declared kill condition at
-  A,K <= 12 (unplanted minima below D/(8I)); the surviving terrain
-  is A,K <= 8 -- re-scope or grave at the g2p front's adoption
-  docket. Bridge priced: four PSU obligations. Tier-0 lead
-  material.
+  Dead route (graved at the owning front's adoption pass): the
+  premise -- the anomalous small-value supply of the coset family
+  is exhaustively the planted two-term S-unit orbit -- is refuted
+  by the route's own declared kill condition, fired and re-verified
+  at A,K <= 12: 317 of 1126 coset minima below D/(8I) are unplanted
+  (unconditional witness m = 35 at D = 18659, 2-3-free), so
+  bounding the planted family bounds nothing about the windowed
+  coset minimum. The A,K <= 8 survival is small-sample (few minima
+  clear D/(8I) there at all). Brick: the probe's exact witnesses.
+  Reopening condition on the card.
 tags: []
 sources: []
-status: open
+status: dead
 created: 2026-07-26T07:37:13Z
 updated: 2026-07-28T02:08:10Z
 ---
@@ -32,15 +33,26 @@ obstruction reproduces exactly.
 
 ***
 
-**Status: open.** Data collected under a skeptic's brief plus a
-continued-fraction characterization, converging from independent
-directions on one named mechanism. The premise below stands as
-posed; the route's own evidence leg has fired the declared kill
-condition at the probed range -- at A,K <= 12, 317 of 1126 coset
-minima below D/(8I) are unplanted, with the unconditional witness
-m = 35 at D = 18659 -- so the surviving terrain is the disclosed
-A,K <= 8 grid. Adoption, re-scope, or grave is left to the g2p
-front's adoption docket.
+**Status: dead — graved at the owning front's adoption pass.** The route's
+own declared kill condition fired and reproduces exactly on a fresh run of
+the evidence leg (exit 0; 77 checks; the obstruction re-verified): at
+A,K <= 12, 317 of 1126 coset minima below D/(8I) are unplanted, with the
+unconditional witness m = 35 at D = 18659, 2-3-free — so the premise (the
+anomalous small-value supply is EXHAUSTIVELY the planted two-term S-unit
+orbit) is false, and bounding the planted family bounds nothing about the
+windowed coset minimum: the unplanted supply falls entirely to the
+Poisson-bulk leg, which this card itself rates calibration grade. This is a
+mechanism kill, not a range kill — the disclosed A,K <= 8 survival is a
+small-sample fact (conductors below 6561 with small index; few minima clear
+D/(8I) at all). Brick: the probe's exact unconditional witnesses (the
+evidence leg reproduces them; theorem-grade). **Reopening condition:** a
+supply classification that predicts the unplanted A,K <= 12 minima (an
+extension of the planted family covering the witnesses), or a proof that
+the planted enrichment persists on a specified infinite conductor family —
+either restores a premise the reduction can stand on. Data collected under
+a skeptic's brief plus a continued-fraction characterization; the exact
+mediant identity and the per-coset index-carrying design rule survive as
+instruments below.
 
 **The planted supply (author-recorded, exact integers, disclosed
 caps).** Over the conductor grid D = |2^A - 3^K|, A, K <= 8 (42

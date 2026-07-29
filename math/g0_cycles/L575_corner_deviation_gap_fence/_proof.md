@@ -1,0 +1,121 @@
+---
+name: g0_cycles/L575_corner_deviation_gap_fence/_proof
+desc: |
+  Proof of L575: the letter and run laws from L45's drop identity,
+  the exact first-carry identity, the closed-form element bound
+  after m deviations, the corner caps by integer comparison, the
+  design fence, and the record of the superseded iterated bound.
+tags: []
+sources: []
+created: 2026-07-29T13:37:02Z
+updated: 2026-07-29T13:37:02Z
+---
+
+# g0_cycles/L575_corner_deviation_gap_fence/_proof
+
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|..]]
+
+***
+
+Proof, in the statement's notation. Throughout, x_1 = n is the cycle
+minimum, x_{i+1} = (3 x_i + 1)/2^{a_i} the odd orbit, and the word is
+the orbit's own letter sequence -- the observation the whole fence
+rests on.
+
+## 1. The letter and run laws
+
+For odd x: x = 4k+3 gives 3x+1 = 2(6k+5), so v_2(3x+1) = 1; x = 4k+1
+gives 3x+1 = 4(3k+1), so v_2(3x+1) >= 2. Hence a_i = 1 iff
+x_i == 3 (mod 4). If v_2(x+1) = k >= 2, write x = 2^k m - 1 (m odd):
+(3x+1)/2 = 3*2^{k-1} m - 1, so the letter is 1 and the successor has
+v_2(.+1) = k-1; induction down to v_2(.+1) = 1, where x == 1 (mod 4)
+and the letter is >= 2. So exactly k-1 letters equal to 1 precede the
+next deviation. These are [[wall/foundations/L45_depth2_reentry_forcing/_index|L45]]'s
+drop identity (t(n) = v_2(n+1); t >= 2 steps are the v = 1 spine
+steps) read in word-position form. Consequently s_1 = v_2(n+1), and
+s_{m+1} - s_m = v_2(x_{s_m + 1} + 1) for every m >= 1.
+
+The cell form of the first law: at any cell (K, A) with
+Delta = 2^A - 3^K, for odd n,
+n Delta - 3^K = n 2^A - (n+1) 3^K, and v_2(n+1) <= log_2(n+1) < A,
+so v_2(n Delta - 3^K) = v_2(n+1). (This is the bridge between the
+fence and the floor-adic mechanism of
+[[g0_cycles/L369_corner_slice_2e58/_index|L369]]: the "2-adic decoder"
+of a window integer is the Syracuse orbit itself.)
+
+## 2. The exact first carry
+
+With no deviation before level t = s_1, the partial sums are
+c_j = j, so the carry after t steps is exactly
+rho_t = sum_{j=0}^{t-1} 3^{t-1-j} 2^j = 3^t - 2^t, giving
+
+    x_{t+1} = (3^t n + 3^t - 2^t) / 2^{t + d_t} = (3^t (n+1) - 2^t) / 2^{t + d_t}
+
+with d_t = a_t - 1 >= 1; d_t = 1 is the weakest case.
+
+## 3. The element bound after m deviations
+
+Write c_j = j + d_j with d_j the accumulated excess (nondecreasing,
+d_{s_m} >= m after m deviations, total d at the cut). Then
+
+    rho_s = sum_{j<s} 3^{s-1-j} 2^{c_j} <= 2^d sum_{j<s} 3^{s-1-j} 2^j
+          = 2^d (3^s - 2^s),
+
+so
+
+    x_{s+1} = (3^s n + rho_s) / 2^{s+d}
+            <= 3^s n / 2^{s+d} + (3^s - 2^s)/2^s
+            <  3^s (n + 2^m) / 2^{s+m}        (using d >= m).
+
+## 4. The corner caps, by integer comparison
+
+A gap of size k demands 2^k | (x+1), hence 2^k <= x + 1. With
+n <= X* < 2^74 (X* + 1 < 2^74, so also s_1 = v_2(n+1) <= 73; the
+stated s_1 <= 74 is the sound round cap):
+
+- **s_2 given s_1 = t:** from step 2,
+  2^{s_2 - t} <= x_{t+1} + 1 <= (3^t (X*+1) + 2^t)/2^{t+1}, i.e.
+  2^{s_2 + 1} <= 3^t (X*+1) + 2^t. The cap is maximised at t = 26
+  among t <= 26, where it equals 114 (3^26 * 2^73 + 2^25 < 2^115);
+  over all t <= 74 it is maximised at t = 74, where it equals 190.
+  Reaching s_2 >= 150 needs 2^{151} <= 3^t (X*+1) + 2^t, i.e.
+  t >= 49.
+- **Comb spacing:** for a word with m = 2 deviations below its comb
+  (L573's shape: levels t, then r = s_2, then the comb r + jh), the
+  gap cap at s = r <= 114 from step 3 is
+  2^{h + r + 2} <= 3^r (X* + 4) + 2^{r+2}, maximised at r = 114,
+  where h <= 138. With t in [2,26], r in [max(16, t+2), 114]
+  (2397 pairs) and h in [2,138] (137 values), at most
+  2397 * 137 = 328389 sparse-comb triples are candidate-relevant --
+  an over-count by construction (the per-(t, r) caps are below the
+  uniform ones), which is the safe direction for a vacuity claim.
+
+The readable form in the statement's (iii) --
+s_{m+1} - s_m <= log_2(X*) + s_m log_2(3/2) - m -- is the base-2
+logarithm of step 3's bound; the evidence certifies every displayed
+cap by the exact integer comparison, never by a float.
+
+## 5. The design fence
+
+If a family's stated level pattern violates any cap in (i)-(ii), then
+no candidate word (min-rotation word of a hypothetical corner cycle
+with minimum in the window) has that pattern, by steps 1-4: the
+pattern demands a gap larger than the orbit element at that point can
+supply. The family may still contain astronomically many WORDS -- the
+caps constrain candidates, not words -- which is exactly why a word
+count is not a progress metric on this ground.
+
+## The superseded iterated bound (kept as an obstruction record)
+
+A tempting "simpler" cap iterates all-ascent steps
+b <- (3b+1)/2 for s_m - 1 steps and divides by 2^m once at the end.
+That quantity is NOT an upper bound on x_{s_m + 1}: dividing late
+loses the undivided +1 carries -- for c > 1,
+step(x/c) - step(x)/c = (1 - 1/c)/2 > 0, so the true orbit (which
+divides early, at the deviations) runs strictly above the estimate.
+Witness (evidence leg 2): n = 3, s = 6, m = 5 -- the true element is
+1, the "bound" is 940/1024. At the corner the iterated form yields
+h <= 137 and 325992 relevant triples: an under-cap that would claim
+vacuity the tree has not proved. The closed form of step 3 is the
+rigorous one; its caps (114 / 190 / 49 / 138 / 328389) are the
+constants of record.

@@ -10,61 +10,91 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:50:05Z
-updated: 2026-07-29T10:50:05Z
+updated: 2026-07-29T15:20:00Z
 ---
 
 # compass
 
-## Reading of record (baseline)
+## Reading of record
 
-Taken at the fleet's commissioning, from the live corpus alone. This is the
-baseline reading: the shorten-question starts counting from here.
+**G0 (L526, no nontrivial cycles).** Shortest conceivable path: unchanged —
+the `corner_integrality_path` map's gap docket, the corner-cell integrality
+chain through the M92+ residue door consuming Δ = 2^A − 3^K > 0 at the
+one-bit-slack corner cell. Nothing new is filed on L526's ladder this
+window: the front is mid-iteration on long attack turns with its own scout
+at sea, and its first filings arrive with its first merges. No challenge is
+possible against an unmoved shelf; the reading stands on the map as filed.
 
-**G0 (L526, no nontrivial cycles).** Shortest conceivable path: the
-`corner_integrality_path` map on L526's ladder — the corner-cell integrality
-chain through the M92+ residue door, consuming Δ = 2^A − 3^K > 0 at the
-one-bit-slack corner cell, with the floor raise to X* as the fallback
-lengthener. The algebraic stratum below it is kernel-anchored (cycle
-bijection, cycle equation, C1 packages at tier 2), so the whole distance is
-concentrated in that map's gap docket. The front's first job is not to find a
-path but to shorten this one.
+**G1 (L527, no deep divergence).** Path unchanged in LENGTH — the missing
+object is still the demand law on the clearance (nothing yet bounds or
+forces Q_r → ∞ along pd anchors) — but materially hardened in STANDING: the
+anchor-clearance reduction is now minted (L577), flanked by L578 (the
+clearance financing cap with the exact (E,O) even-step budget) and L579
+(the bounded-recycling exclusion, fence-free — a counterexample family
+killed), with the repaired L428 equivalence filed; the `break_ledger_rate`
+door bar is fixed in the clearance currency; the front's
+`clearance_rate_path` map adopted the cross-horn G1 leg; and the four-claim
+chain is entering its first independent verify pass (the front's pooled
+steward, commissioned from its tranche on this deck's direction). From the
+G2′ side the kernel now pins the price floor: H1 orbits are all
+unbounded-depth (no bounded-depth fragment of G1 peels off onto the g2
+board), so the cross-front dependency is L527 at full strength. One theorem
+long, on minted ground.
 
-**G1 (L527, no deep divergence).** Shortest conceivable path: the
-break-ledger rate law, now stated where THEOREM U lives — via the
-`anchor_clearance_reduction` route on L527's ladder, H1 is exactly the
-clearance Q_r → ∞ along pd anchors, the pd predicate is positional on the
-anchor stream, and the clearance obeys an exact one-block carry/reset
-recursion in the hop data (m′2^{d′+g} = 3^d m + (2^g − 1), autonomous).
-The demand law must be stated on the clearance, not the depths ("anchor
-depths → ∞" is strictly weaker than H1 over the structural laws — both
-directions of L428's headline are now priced on its ladder). Handles the
-corpus already owns: L378 freshness, L381 LOCK, L305/L521 budget rows — all
-tier 1 with fences that stop short of divergence statements. The path is one
-theorem long but that theorem is the area's named missing object; nothing
-bounds the clearance yet.
+**G2′ (L528, no bounded-depth divergence).** The reading moved most here —
+in honesty, not length. The board-composition map is corrected: it reaches
+L528, never L529 (its CARRY face is H2-scoped; the global reading's
+survivor is the H1 horn), and its advertised assembly gap g0 is dissolved —
+the sufficiency seam exists at target scope via the face-freeze route and
+is scope certification, not a reduction (under FLOOR, kill(FaceCARRY) and
+L528 are the same statement). The true depths stand exactly where the
+docket now says: FLOOR (g1–g4, L565's four debts), SAT (g5–g7, the
+distributional v2(x+1) toll under the recorded design law), DEEP (g8–g10,
+the windowed coset-minimum bound — re-priced under the owning front's
+design rule: the orbit's residue strictly inside the window or the pinch is
+definitionally absent). The face-freeze route is semantically adopted by
+the front (merge pending). The three-cell partition on L529's ladder now
+states both divergence targets tameness-free (bounded-depth /
+unbounded∩H2 / H1 — the lanes exactly), removing the scope-conflation
+defect class that produced this window's dead weld. On the DIV lane's
+instrument space, the chartroom's finding fences it: weighted-capacity
+instruments are RV-gauge-only (an explicit summable mod-3 witness escapes;
+the binding content is the tube-form level-uniformity clause; its G4 means
+pinning the height-to-tube map on L260's residue tubes) — the
+Krasikov–Lagarias certificate route is untouched. The d2_d3 wall roots
+L195/L200 are refuted-as-stated (repairs the front's), so any alternative
+through that cluster carries a repair obligation. Shortest conceivable
+path: unchanged in count — FLOOR + SAT + DEEP through the held seam, with
+g8 the deepest water and the map's one sign-consuming inequality.
 
-**G2′ (L528, no bounded-depth divergence).** Longest of the three. The
-`cross_horn_live_board` map's G2′ leg prices it: the DIV branch needs L565's
-four KS-mass debts closed plus L393's two-band cash-out; the CARRY branch
-needs the SAT density upgrade (entry 8) and the DEEP coset weld + windowed
-minimum bound (entry 9, the deepest water — no row lower-bounds any windowed
-coset minimum); and above both sits the widest seam, entry 10: the
-H2-to-DIV/CARRY face theorem, which the area chapter itself records as
-working advice, not a theorem. Entry 10 is statement-work (freeze the two
-face predicates, prove two implications) and may be shorter than it looks;
-the coset bound is the true depth. Until entry 10 exists, completed DIV and
-CARRY programs would still not constitute L528.
+**The assembly (L529 → theorem).** Carried at kernel strength
+(`Collatz.L315.noDivergentOrbit_iff_kills` + the horn partition); the
+three-cell partition is its tameness-free restatement. Nothing is owed at
+the spine level this window.
 
-**Shorten-question:** baseline — nothing to compare. Within the
-commissioning iteration itself the G1 path NARROWED, not shortened: the
-entry-3 vocabulary boundary (local hop carries vs global future-envelope) is
-removed and the demand law's currency is pinned exactly, but no gap closed
-and no shell moved.
+**Shorten-question: NO path shortened since the previous reading.** G1 held
+length while its ground hardened from route-prose to minted claims with an
+exclusion result; G2′ had its honest length RESTORED — the board's
+L529-strength advertisement was an illusion whose removal prevents
+mispriced tranches (negative-length information, the cheapest kind); G0 is
+unmoved on disk. The fleet's gates are green and standing is rising, but no
+gap on any kill shell closed this window — acceptable this early, and the
+corrective steers in force (no tranche on the dead weld, the
+strictly-inside design rule on g8, the RV-only fence on the capacity lane)
+all prevent length-illusions rather than add distance. Nearest genuine
+shortening candidates in sight: g1's demand law (if the block-margin
+criterion's α-family generalizes past its honest "not L527" scoping), and
+g8 posed under the design rule.
 
-**Concentration question:** none yet. No route has survived even one
-independent refutation cycle under this campaign (the anchor-clearance chain
-has survived in-tree passes only — same-node sessions, no tier); the fleet
-deploys at the sponsor's fixed opening allocation, and the earliest
-legitimate concentration signal is a front's door program surviving two
-independent refutation cycles. Hesitation past that trigger, not before it,
-is the failure mode.
+**Concentration question: none yet — argued.** No route has survived even
+one independent refutation cycle: the face-freeze route and the three-cell
+partition carry same-team passes only; g2p's certificates are refutations
+of rival shapes, not survivals of a route; g1's chain is author-recorded at
+tier 0. The nearest candidate is the G1 anchor-clearance chain
+(L577 → L578/L579 → L428), entering its first independent cycle NOW via the
+front's pooled steward. TRIPWIRE, armed on the record: if that chain
+survives the steward's pass (cycle one) and then a second independent
+refutation cycle on the demand-law ground, full concentration on the G1
+clearance route is the pre-authorized default — the fleet redirects without
+further sign-off, and hesitation at that trigger, not boldness, is the
+failure mode. Nothing else is within one cycle of the trigger.

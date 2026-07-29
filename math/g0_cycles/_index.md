@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T04:39:40Z
+updated: 2026-07-29T13:41:04Z
 ---
 
 # g0_cycles
@@ -383,6 +383,34 @@ ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13, and
 the corner prime 17218217.
 Proved; map: Syr.
 
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 (M92+-SC, the sparse-comb conductor sieve): at the m = 92
+corner cell, all 69431718702602833040578557 sparse-comb words
+(isolated defect at t <= 26 plus a uniform 90-defect rear comb)
+have nonintegral fixed point in the live window
+(F + 2^58, 3T/2) -- none is a cycle word. The conductor prime
+17218217 | Delta decides the family up to one progression per
+(h, t); the exceptions die by certified fractional separation.
+Unconditional at the cell; zero integer-measure progress.
+Map: shortcut T.
+
+[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 (the corner unit-interval certificate): at the m = 92 corner
+cell, a word with simple lowest deviation level t <= 26 whose
+remaining levels clear an explicit staircase has its fixed point
+strictly inside a certified unit interval -- nonintegral; no
+conductor prime, no floor, no ceiling. ~10^1691 words, complete
+at depth 2. Zero integer measure; Theorem G provably
+fence-vacuous on candidates (L575), the depth-2 corollary off
+the candidate set only by its own conclusion. Map: shortcut T.
+
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 (the corner deviation-gap fence): a candidate's word is its
+own orbit's letter sequence, so deviation POSITIONS are capped by
+element SIZES -- s_1 = v_2(n+1), gaps s_{m+1} - s_m =
+v_2(x_{s_m+1} + 1), and x_{s+1} < 3^s (n + 2^m)/2^{s+m}. At the
+corner cell (minimum <= X* < 2^74): s_1 <= 74; s_2 <= 114 when
+s_1 <= 26; s_2 <= 190. A family violating the caps contains no
+candidate word, however many words it holds -- the one-line
+pre-design check every corner family runs first. Map: shortcut T.
+
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the
 cycle-equation congruence frame are the corner entry of a product of unipotent
@@ -753,9 +781,10 @@ chapter asserts none beyond that.
 **What remains.** The question itself: no proof excludes a
 nontrivial cycle, and the area's own barrier theorems (L5, L118,
 L167, the obstruction map) prove that whole families of known
-methods never will. Concretely open: the named residue M92+ — the
-one-bit-slack integrality statement at the corner cell — and any
-genuinely new arithmetic consuming Delta > 0; the priced floor
+methods never will. Concretely open: the named residue M92+ — whose statement of record
+is now L573 (the sparse-comb family excluded whole, tier 0, zero
+integer measure), fenced by L575 and priced against the measured
+sweep bar — and any genuinely new arithmetic consuming Delta > 0; the priced floor
 raise to X*, a computation owned by the operator, not this tree;
 the band-scale verification gaps above m = 92 (odd-index champion
 checks and witness floor-provenance), checkable computations rather
