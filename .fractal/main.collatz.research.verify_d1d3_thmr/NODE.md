@@ -359,3 +359,12 @@ reading and let the commissioning chain classify.
    `wiki/`, `helm/`, no subscriptions before the verdict, no spawns, no
    mints, no tier assertions — your report speaks candidate-verdict
    language only; tier moves are the commissioning chain's.
+
+## Pre-adjudication term (standing, from the commissioning root's mitigation)
+
+A moved merge-base whose cause probes show ONLY the parent's outward merge of
+this node's own commits, with every blind check green, is recorded and
+PROCEEDED THROUGH — record the re-based merge-base with the cause noted and
+continue the mission; no hold, no directive wait. Any other cause (upstream
+commits you did not author entering your worktree, a failed blind check)
+holds and radios the commissioning parent as before.
