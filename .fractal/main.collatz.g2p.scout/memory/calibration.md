@@ -130,12 +130,18 @@ updated: 2026-07-29T15:16:23Z
 
 ## Tranche state: EXHAUSTED FOR FULL ITERATIONS (next PLAN reads this)
 
-- Recorded remaining ≈ $46 of $310 at COMMIT 10.4 against the $31
-  reserve: LESS than one fully priced fan-out iteration (~$83–91).
-  The next PLAN's feasibility recheck HOLDS the fan-out and idles at
-  minimal cost pending the parent's re-arm or retirement. What DOES
-  still fit if the parent re-aims without re-arming: one grade-light
-  PROBE iteration (~$15–25) running the pre-registered probes in the
-  weave's order (anchor-ladder step (i); Stewart-floor tabulation;
-  Ostrowski-stall probe) — the post-mortem on plan 10.4 names this as
-  the highest-value next spend.
+- Recorded remaining $39.75 of $310 against the $31 reserve: usable
+  above the wind-down line ≈ $8.7 — LESS than every recorded iteration
+  shape, including the grade-light PROBE iteration (~$15–25) that
+  previously still fit. PLAN HOLDS all launches (no fan-out, no
+  EXPERIMENT compute, no probes) and idles at minimal cost pending the
+  parent's re-arm or retirement (second exhaustion radio sent; re-arm
+  history: 782EB5AF). If a re-arm lands, the highest-value first spend
+  is unchanged: the pre-registered probes in the weave's recorded order
+  (anchor-ladder step (i); Stewart-floor tabulation; Ostrowski-stall
+  probe).
+- CLI caveat for future tranche checks: `fractal node cost spent`
+  accepts at most ONE of --run/--iter/--step, and bare --iter rows sum
+  past the current run's spend (they aggregate beyond the run) — read
+  the remaining/spent totals for the verdict; per-step decomposition of
+  a past iteration is not retrievable in one flag.
