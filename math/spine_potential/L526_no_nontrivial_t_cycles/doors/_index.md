@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T14:15:11Z
+updated: 2026-07-29T13:29:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -21,6 +21,15 @@ Open door (rank 1, purchase-shaped): the corner cell's remaining objects are
 priced -- the named one-bit-slack integrality residue, the floor raise
 (operator-owned), and the band-scale verification gaps above m = 92; the
 certified duty atlas makes post-buy live sets mechanical.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
+the one-object reduction -- an orbit-partition enrichment carrying
+operator data (the transported P_+ germ, compression data of the
+odd partial isometry) into a Schreier-graph invariant that meets
+D3's four-part exclusion, or the sharpened obstruction that no
+enrichment factoring through the recorded transport interface
+can. Bar: the four exclusion clauses plus L333's consumption
+battery, all exact at toy scale.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|new_arithmetic/]]:
 Open door (rank 2, research): the area's barrier theorems prove whole method
