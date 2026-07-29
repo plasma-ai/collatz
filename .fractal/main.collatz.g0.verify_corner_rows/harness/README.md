@@ -1,6 +1,6 @@
 # Corner-row independent verifier
 
-This preserved harness audits the frozen L575/L573/L574 lot at commit
+This preserved harness audits the frozen L575/L573/L574/L576 lot at commit
 `92e35f094817736fc7c8477bb1625e92b324b4b0`.  It uses only Python integer
 arithmetic and `fractions.Fraction`; no binary floating point or library
 transcendental enters a certifying comparison.
@@ -26,6 +26,10 @@ PY="$(command -v python3)"
   .fractal/main.collatz.g0.verify_corner_rows/harness/l573/check.py)
 (ulimit -t 60; "$PY" \
   .fractal/main.collatz.g0.verify_corner_rows/harness/l574/check.py)
+(ulimit -t 1200; "$PY" \
+  .fractal/main.collatz.g0.verify_corner_rows/harness/l576/check.py)
+(ulimit -t 60; "$PY" \
+  .fractal/main.collatz.g0.verify_corner_rows/harness/l576/proof_gap.py)
 ```
 
 ## Structural disjointness
@@ -46,6 +50,19 @@ PY="$(command -v python3)"
   `(t',t)` order and applies a sufficient *non-liveness* upper bound to every
   pair, using both the coarse exact bound `T < 2^74` and the certified sharp
   integer upper bound.
+- **L576:** the author uses Wronskian collapses, three normalization shifts,
+  and the SZ/CV analytic case tree.  This leg instead locks the continued-
+  fraction prefix inside an independently certified rational interval, builds
+  each perturbed letter sequence explicitly, and recomputes the defining
+  Bohm--Sontacchi sum for every rotation, unordered distinct seam pair, and
+  sign pair at levels 3 through 6.  It shares neither the collapse identity nor
+  the certificate primitive with the author route.  It exhausts 20, 3,168,
+  134,480, and 292,136 rotation-labelled configurations respectively.
+  The companion `proof_gap.py` uses closed integer-power comparisons to audit
+  the claimed SZ and EIM constants: it shows that the declared coarse
+  `|theta| <= 1/12` input requires a margin strictly larger than 3.47, while
+  separately confirming that the EIM proof's later integer ceilings remain
+  safe despite its displayed rounded-down intermediate coefficients.
 
 ## Inputs that make the legs fail
 
@@ -61,8 +78,17 @@ PY="$(command -v python3)"
   liveness threshold/window constants change enough to reverse its exact upper
   comparison, or if the pinned 10,395 count is replaced by a correctly
   filtered inventory.
+- L576 fails on any divisibility hit at levels 4, 5, or 6, on any
+  letter-valid hit at level 3, if the four formal level-3 configurations per
+  fixed rotation do not reproduce, or if the certified continued-fraction
+  prefix changes.  A planted negative control also shows that replacing
+  `D_4` by `1` flips the checked no-hit predicate.  The proof-gap leg ceases to
+  exhibit the SZ defect if the 3.47/2.47 constants are repaired to
+  3.48/2.48 or if a genuinely proved sharper theta input is added; its planted
+  3.48 comparison checks exactly that boundary.
 
 Exit 0 means the harness reproduced the surviving constants and verified the
-three reported statement-level defects.  It does **not** mean the pinned claims
+three reported statement-level defects and the bounded L576 boundary.  It does
+**not** mean the pinned claims
 survived; the counterexample checks are expected to pass precisely when the
 pinned statements are false.

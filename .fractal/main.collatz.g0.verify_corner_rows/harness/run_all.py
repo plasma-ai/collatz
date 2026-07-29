@@ -15,6 +15,8 @@ LEGS = (
     HERE / "l575" / "check.py",
     HERE / "l573" / "check.py",
     HERE / "l574" / "check.py",
+    HERE / "l576" / "check.py",
+    HERE / "l576" / "proof_gap.py",
 )
 
 print(f"interpreter={sys.executable}")

@@ -183,4 +183,113 @@ updated: 2026-07-29T17:25:00Z
   `/.fractal/` in `.git/info/exclude` removes node-tree files from the
   untracked stream by construction).
 
+## 12.3
+
+- **Model stamp**: Claude (Fable 5), `claude-fable-5` (attached AUDIT seat).
+- **Timestamp**: 2026-07-29T19:05:56Z (`date -u`).
+- **Iteration label**: 12.3.
+- **Central product**: the completed verdict-bearing report
+  `.fractal/main.collatz.g0.verify_corner_rows/report/report.md` — all
+  four docket rows now carry parts (a)-(e) and full-word verdicts
+  (L575, L573, L574 `refuted-as-stated`, unchanged from the 12.2-audited
+  bytes; L576 `refuted-as-stated (dossier verdict)` newly filed) — with
+  the new preserved legs `harness/l576/check.py` and
+  `harness/l576/proof_gap.py` wired into `run_all.py`, the author L576
+  rerun log, and the priority-7 report-ready radio.
+- **Verdict**: SURVIVED — not refuted by this pass; never "verified".
+- **Reason**, each fact re-derived at this seat from disk and fresh
+  command output, never from the record's self-assessment:
+  - Record integrity: `tmp/execute/RECORD.md` first line stamps `12.3`.
+    `git status` lists changes only under the node tree — no `math/`,
+    `wiki/`, `helm/`, `lean/`, or `tools/` path; no fence violation.
+    The report diff against HEAD removes ONLY the L576 PENDING
+    placeholders and 12.2-era caveat sentences; the three
+    already-audited verdict bodies are untouched.
+  - Contract, clause by clause: 27/27 mandated second-level headings in
+    exact order (fresh grep); `PENDING` count 0; 16 checklist bullets
+    per claim with labels matching the frozen
+    `wiki/nodes/verify.md` canon verbatim; verdict words spelled in
+    full; header block and independence section complete (four
+    isolation facts from command output, adjudicated re-based
+    merge-base history, subscription history including the
+    auto-wired-then-removed rows, sealed inbox UUID `07A6E4EA`);
+    `## Batch ordering` closed with the strict rule stated and L576
+    correctly recorded as having no batch-internal edge.
+  - Fresh (e) re-read at this seat
+    (`git show main.collatz.g0:math/lemmas.md`): L2 tier 2;
+    L45/L229/L328/L370/L372 tier 1; zero `standing: stale` marks —
+    matching every (e) section.
+  - Fresh re-run by this seat (printed output read):
+    `(ulimit -t 1200; tmp/venv_12_3/bin/python harness/run_all.py)` →
+    `tmp/audit/12.3-audit-harness-rerun.log`, exit 0, every leg PASS —
+    including L576's exhaustive j=3 boundary (20 rotation-labelled
+    formal hits, 4 per rotation, 0 letter-valid), j=4/5/6 exhaustive
+    no-hit enumeration (3,168 / 134,480 / 292,136 configurations), the
+    planted `D_4=1` negative control, and proof_gap's nine exact
+    comparisons with the planted 3.48 repair control.
+  - Independent third-route verification by this seat (neither author
+    nor harness code): direct Python bigint comparison reproduces
+    `40^300 * 2^55 > 3^1041` AND `< 3^1044` — the needed SZ constant
+    lies strictly between 3.47 and 3.48; the H2a obligation was
+    re-derived by hand from the pinned declared imports ((S) 0.3
+    coefficient at `_proof.md:48`, (V) −2.1 at `:51`, |theta| <= 1/12
+    at `:53`) as c >= 1 + log_3(10/3) + (2.1 + 1/12) log_3 2 —
+    algebraically identical to the report's
+    1 + log_3(40/3) + (11/60) log_3 2 = 3.473433... > 3.47; the EIM
+    coefficients reproduce exactly (A = 312900721/10000 > 31290.07,
+    B = 1366035099/100000 > 13660.35) with the report's "ceilings
+    remain safe" reading confirmed (3A < 93871, 3B+12 < 40994).
+  - Attack surfaces anchored on the pinned bytes: `_proof.md:255-262`
+    carry the 3.47/2.47 margins; `:241` heads Lemma SZ with constants
+    asserted "derived from (S), (V), theta" and NO derivation
+    following, machine validation finite (j = 6, 7, 8);
+    `evidence/util/uniform_check.py:209-220` implements the STRONGER
+    threshold `3^x >= 49 q_{j+1}` (log_3 49 ~ 3.543), confirming the
+    report's finding that the code evades the prose constant; the
+    author rerun log shows closure at j=5..8 only — no j=3/j=4 census,
+    as the reproducibility hit states.
+  - Byte fidelity: all six pinned L576 sources SHA-256-match
+    `git show` of the pin. The fresh extraction now holds 3,910 files
+    = 3,908 archive regular files + 1 archive symlink is excluded from
+    `find -type f` + 2 `__pycache__/*.pyc` compiled into the scratch
+    copy by the author rerun — judged bytes unaffected; the report's
+    "3,908 regular files" is the count as printed at extraction time.
+  - Radio verification: sent listing shows finding UUID `7A6B6C8E`
+    (priority 6, SZ constant gap) and report-ready UUID `B4C66F0D`
+    (priority 7, target `main.collatz.g0`, subject carrying all four
+    per-claim verdicts in binding order), matching the record. Inbox
+    still lists only sealed `07A6E4EA`; subscription table prints its
+    header only.
+  - Report-killer hunt: no claimed-but-unexhibited attack — the SZ-gap
+    attack is a preserved runnable leg plus this seat's independent
+    hand re-derivation, and the exhaustive boundary enumeration is
+    preserved; no always-green leg — both new legs carry planted
+    controls that flip their verdicts, the README names a concrete
+    failing input per leg and explicitly states the exit-0 semantics
+    (counterexample legs pass exactly when the pinned statements are
+    false).
+  - No tier asserted anywhere; L576's verdict is filed on the dossier
+    with the underlying proposition explicitly left open; no claim id
+    minted.
+- **For the next step**: nothing to repair from this seat. COMMIT lands
+  the surviving bytes (force-add past the machine-local `/.fractal/`
+  exclude), restates the standing preamble-swap flag on the outbox
+  line, and fires `node finish` — the docket is discharged.
+- **Fingerprint** (recorded after all writes; exact command text ran):
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_rows/.fractal/main.collatz.g0.verify_corner_rows/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_rows/.fractal/main.collatz.g0.verify_corner_rows/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input
+  hash again: the claim-bearing corpus surface outside memory and the
+  node tree has zero tracked diff and zero untracked files — the whole
+  12.3 product lives under the node's own tree, whose post-audit
+  integrity is the commissioner's to grade; `/.fractal/` in
+  `.git/info/exclude` removes node-tree files from the untracked
+  stream by construction).
+
 ***

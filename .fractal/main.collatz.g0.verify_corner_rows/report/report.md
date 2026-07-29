@@ -23,28 +23,32 @@
   `tmp/frozen_92e35f0/math/g0_cycles/L574_corner_unit_interval_certificate/_proof.md`,
   and the complete code tree
   `tmp/frozen_92e35f0/math/g0_cycles/L574_corner_unit_interval_certificate/evidence/`.
-- **L576 rooted reads reserved for the next pass:**
+- **L576 rooted reads:**
   `tmp/frozen_92e35f0/math/g0_cycles/L576_uniform_area2_exclusion/_index.md`,
   `tmp/frozen_92e35f0/math/g0_cycles/L576_uniform_area2_exclusion/_proof.md`,
-  and
+  and the complete code tree
   `tmp/frozen_92e35f0/math/g0_cycles/L576_uniform_area2_exclusion/evidence/`.
-  This report does not yet adjudicate that dossier.
+  Its imported facts were checked at
+  `tmp/frozen_92e35f0/math/g0_cycles/L372_area1_shell/` and
+  `tmp/frozen_92e35f0/math/g1_tower/L328_rhin87_effective_measure/`.
 - **Ledger context:** the pinned `tmp/frozen_92e35f0/math/lemmas.md`; the
   clause-(e) filing read instead used the parent branch's committed bytes,
   `git show main.collatz.g0:math/lemmas.md`.
 - **Author reruns:** complete printed logs are
   `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.2-L575-main.log`,
   `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.2-L573-main.log`,
+  `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.2-L574-main.log`,
   and
-  `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.2-L574-main.log`.
-  All three author entry points printed their advertised final all-pass line
+  `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.3-L576-main.log`.
+  All four author entry points printed their advertised final all-pass line
   and recorded author and pipeline exit code 0. L573's three newly generated
-  tables were byte-identical to the pinned snapshots.
+  tables were byte-identical to the pinned snapshots. L576 printed exact
+  closure at levels 5 through 8, but no level-3 or level-4 census.
 - **Independent harness:**
   `.fractal/main.collatz.g0.verify_corner_rows/harness/`, with exact bounded
   rerun commands and failure inputs in `harness/README.md`. Its aggregate log
   is
-  `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.2-independent-harness.log`.
+  `.fractal/main.collatz.g0.verify_corner_rows/tmp/run_logs/12.3-independent-harness.log`.
   It uses integers and `fractions.Fraction` only and recorded exit code 0.
 
 ## Independence
@@ -66,9 +70,9 @@
   92e35f094817736fc7c8477bb1625e92b324b4b0` printed `commit`, and
   `git rev-parse <pin>^{commit}` printed the literal pin.
 - **Archive fact:** the fresh archive extraction printed 3,908 regular files;
-  the docket manifest and SHA-256 hashes of every docket source file were
-  printed and read. All mathematical and author-code reads came from this
-  extraction.
+  the L576 manifest and SHA-256 hashes of all six L576 source files were
+  printed and read, as were the earlier docket manifests. All mathematical
+  and author-code reads came from fresh pinned extractions.
 - **Subscriptions:** the first-plan record found two automatically wired
   parent subscriptions and removed them before any feed was listed or read.
   Subsequent checks, including the fresh EXECUTE check, printed `[]`.
@@ -84,7 +88,11 @@
   family count, recovering all 337,650 classes and exact totals. L575 uses
   direct bit-length caps rather than exponent-increment searches. L574
   enumerates pairs in the reverse direction and applies an actual non-liveness
-  predicate absent from the author's census.
+  predicate absent from the author's census. For L576 the author uses
+  Wronskian collapse and normalized size/residue certificates; the verifier
+  instead trapped \(\log_2 3\) between exact rational endpoints, built each
+  perturbed letter sequence, and recomputed the defining \(\rho\)-sum for
+  every rotation, seam pair, and sign pair through level 6.
 
 ## L575 (a) Restatement
 
@@ -430,29 +438,153 @@ surviving fragment only.
 
 ## L576 (a) Restatement
 
-PENDING — iteration 12.3. The dossier will be restated after its pinned proof
-and utility code are audited in full.
+For each continued-fraction convergent \((q_j,p_j)\) of \(\log_2 3\), L576
+starts from the standard cyclic word \(s_j\). A defect transfers one unit
+between the two letters adjacent to a seam, so two defects at distinct seams
+change exactly two cyclic height coordinates while preserving length and total
+weight. The claim says that no such formal two-defect sequence has
+\(D_j=2^{p_j}-3^{q_j}\) dividing its Bohm--Sontacchi numerator at any
+\(j\ge4\), without requiring the changed letters to stay positive. At \(j=3\)
+it asserts only the letter-valid version and identifies four formal,
+letter-invalid hits. The cycle corollary uses divisibility necessity and
+rotation transport; the magnitude-two, one-seam part of metric area two is
+expressly outside scope.
+
+The dossier tries to prove this by collapsing the two perturbation monomials
+against either \(D_{j-1}\) or, when \(a_j=1\), \(D_{j-2}\); normalizing the
+result in three staircase frames; bounding each of its three monomials below a
+quarter of \(|D_j|\); and certifying nonzero residue modulo \(2,3,\) or \(4\).
+Finite levels close by scan, while Lemmas SZ and CV are intended to make this
+uniform.
 
 ## L576 (b) Checklist
 
-PENDING — iteration 12.3. No checklist verdict is filed yet.
+- **"almost all" quietly upgraded to "all": not applicable.** No density or
+  almost-everywhere premise appears.
+- **induction that presupposes termination: passed.** The standard-word
+  recursion is finite at each fixed level, and the EIM tail's discrete
+  \(t\)-argument has an explicit base and positive step margin.
+- **probabilistic or averaging heuristics presented as proofs: not
+  applicable.** Every claimed mechanism is deterministic.
+- **circular use of a statement equivalent to Collatz: passed.** The
+  divisibility obstruction and continued-fraction estimates do not assume
+  cycle exclusion.
+- **exceptional sets dropped from density arguments: not applicable.** There
+  is no density argument or exceptional set.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:
+  not applicable.** The cycle corollary uses the exact integer
+  Bohm--Sontacchi equation, not a shift conjugacy.
+- **finite verification (~2^71) cited as more than base-case coverage: hit.**
+  The only machine validation of the SZ/CV case tree is finite
+  (\(j=6,7,8\)), while the proof invokes SZ uniformly for every higher level.
+- **convergence of a relaxed or averaged system standing in for the actual
+  orbit: not applicable.** No relaxed dynamics is used.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system or certificate-class extension is classified.
+- **Uniformity over an infinite family asserted from finitely many instances:
+  hit.** Lemma SZ is the all-level bridge, but its conditions are stated
+  without proof and checked only at finite levels. The stated imported
+  \(\theta\)-bound does not even supply one displayed constant.
+- **Consequence sentences are claim surfaces: hit.** The cycle corollary's
+  transport is sound conditional on Theorem A2, but Theorem A2 is not proved
+  by the dossier, so the unconditional “no integer periodic orbit” sentence
+  is likewise unsupported.
+- **Sequence quantifiers carry inventory bounds in the claim text: passed.**
+  Levels \(j\ge4\), distinct cyclic seams, both signs, the \(j=3\)
+  letter-valid exception, and the omitted magnitude-two component are all
+  stated explicitly.
+- **Reproducibility notes are claims: hit.** The proof relies on exhaustive
+  \(j=3,4\) scans, but `evidence/main.py` begins at \(j=5\).
+  `cond_check()` only prints values and its return is not incorporated into
+  the driver verdict. The claimed “verbatim” analytic implementation replaces
+  the displayed margins by the stronger common threshold
+  \(3^x\ge49q_{j+1}\).
+- **Verdict words spelled in full: passed in this report.** The dossier
+  verdict below is written `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: not applicable.** No capped
+  enclosure routine supplies the proof; the continued-fraction and tail checks
+  use exact, terminating integer comparisons.
+- **A harness leg with no failing input is decoration: hit in the author
+  evidence.** `cond_check()` cannot turn the aggregate result red, and the
+  entry point has no \(j=3,4\) leg. The verifier legs fail on any hit at
+  \(j=4,5,6\), on a letter-valid \(j=3\) hit, or when the 3.47 margin is
+  repaired to a value that actually clears the coarse bound.
 
 ## L576 (c) Weakest steps
 
-PENDING — iteration 12.3.
+1. **Collapse and normalization.** A seam move changes one height and hence one
+   summand of \(\rho\). Rotation transport gives
+   \(2^{h_i}\rho(\operatorname{rot}_i w)\equiv3^i\rho(w)\pmod D\);
+   multiplication by \(D_{j-1}\), followed by L372's Wronskian, yields the
+   stated three-monomial collapse. The two-step identity follows by expanding
+   \(s_j=s_{j-1}^{a_j}s_{j-2}\); at \(a_j=1\),
+   \(\gcd(D_j,D_{j-2})=1\). These exact steps survived direct reconstruction.
+2. **SZ's dominant H2a term.** In the H2 frame the Wronskian monomial's
+   certificate term is
+   \[
+   4\,2^{p'-2-V_1}3^{s_2+1}.
+   \]
+   From only the dossier's declared
+   \(V_1\ge s_1\alpha-2.1\), \(p'=q'\alpha+\theta'\),
+   \(|\theta'|\le1/12\), and
+   \(|D|>0.3\,3^q/q_{j+1}\), the margin
+   \(g\le q-q'-\log_3q_{j+1}-c\) proves this term at most \(|D|\)
+   only if
+   \[
+   c\ge 1+\log_3(40/3)+(11/60)\log_3 2
+     =3.473433\ldots.
+   \]
+   The dossier uses \(c=3.47\). Exactly,
+   \(40^{300}2^{55}>3^{1041}\). No sharper imported \(\theta\)-fact or
+   replacement estimate is proved. The same deficit appears at the 2.47
+   D-double-prime margin.
+3. **The other named seams.** The \(a_j=1\) lambda tie can only occur at
+   seams \((q-1,q)\); its four sign cases reduce to W2 or W3 and term bounds
+   \(24\,3^{q''},24|D''|,32|D''|\), so this attack did not produce a
+   counterexample. The \(j-2\) instance of (S) is a legal re-indexing and
+   already holds at the first boundary \(D_4=-7153\). Four EIM applications
+   are also the correct count. However the displayed coefficients
+   \(31290.07\) and \(13660.35\) are both rounded down from
+   \(31290.0721\) and \(13660.35099\); the subsequent ceilings 93871 and
+   40994 are large enough, so that bad line is repairable.
 
 ## L576 (d) Strongest attack
 
-PENDING — iteration 12.3.
+The counterexample search itself failed: a definition-first enumeration,
+sharing neither collapse nor certificate code with the author, exhausted every
+rotation, unordered pair of distinct seams, and sign pair through \(j=6\).
+It found 20 rotation-labelled hits at \(j=3\), four per fixed rotation and all
+letter-invalid, and zero hits among 3,168, 134,480, and 292,136 configurations
+at \(j=4,5,6\).
+
+The proof attack succeeded. Lemma SZ contains no derivation at all; the exact
+calculation in part (c) shows that its advertised inputs fall short of its
+3.47 condition. The author's code evades that boundary by using
+\(\log_3 49\approx3.543\) and tests only finitely many levels. Thus neither the
+page nor its evidence proves the uniform implication that carries every
+\(j\ge9\). The preserved attack is
+`harness/l576/proof_gap.py`; `harness/l576/check.py` is the structurally
+disjoint finite reproduction. Each has a planted input described in the
+README that reverses its verdict.
 
 ## L576 (e) Dependencies
 
-PENDING — iteration 12.3. The live rows currently show L328 and L372 proved at
-tier 1 and unmarked, but this is not yet the dossier's final dependency read.
+At verdict filing, the sanctioned read
+`git show main.collatz.g0:math/lemmas.md` showed L328 and L372 proved at tier
+1, with no `standing: stale` mark. L372 supplies the Wronskian, size,
+balanced-height, rotation, and Bohm--Sontacchi facts; L328 supplies the
+CF-denominator bound. The first legal \(j-2\) use of (S) is valid by
+re-indexing L372. L576 has no batch-internal dependency and consumes no other
+claim. Clause (e) passes; the failure is internal to the new SZ bridge.
 
 ## L576 Verdict
 
-PENDING — iteration 12.3. No verdict has been filed.
+**refuted-as-stated (dossier verdict).** The pinned `_proof.md` does not prove
+the uniform statement: a load-bearing all-level lemma is unsupported, one of
+its declared constants does not follow from its declared inputs, and finite
+checks cannot close the missing quantifier. This verdict is not a
+counterexample to the underlying mathematical proposition, which remains open;
+it answers the commissioned question whether this dossier proves it.
 
 ## Batch ordering
 
@@ -460,6 +592,8 @@ The binding order is L575 before L573 and L574, then L576. L575 was audited
 first and is **refuted-as-stated**. L573 and L574 were then audited and are
 each independently **refuted-as-stated**; neither can use L575 as a passing
 batch-internal dependency. The narrower corner-cap fragment was recomputed only
-to localize blast radius, not to alter the strict batch ruling. L576 remains
-undischarged and comes last; no report-ready signal or completion claim is
-made until that dossier receives parts (a)–(e) and a verdict.
+to localize blast radius, not to alter the strict batch ruling. L576 was
+audited last and is **refuted-as-stated on its dossier**; it cites only the
+external L328/L372 rows and therefore has no batch-internal ordering edge.
+All four docket rows now have parts (a)–(e) and a filed verdict in the binding
+order.

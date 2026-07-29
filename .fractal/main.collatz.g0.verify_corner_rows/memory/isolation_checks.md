@@ -112,4 +112,35 @@ All four blind checks green, each read from command output:
   again listed only unread UUID `07A6E4EA`; no body was opened and no
   subscription was added.
 
+## Iteration 12.3
+
+All four blind checks green, each read from command output:
+
+- **Committed-clean / no merge residue**: `git status` — "nothing to
+  commit, working tree clean"; no `.git/MERGE_HEAD` (worktree gitdir
+  `/Users/aturner/plasma/collatz/.git/worktrees/main.collatz.g0.verify_corner_rows`
+  carries none); `git log --merges main.collatz.g0..HEAD` printed
+  nothing (exit 0, empty output).
+
+- **Merge-base**: `git merge-base HEAD main.collatz.g0` =
+  `6b82e35420571a4c8d0253e04c83dffd267b504e` — equal to the re-based
+  baseline recorded under the standing pre-adjudication term (12.1).
+  Base unmoved.
+
+- **Pin resolves**: `git cat-file -e 92e35f094817736fc7c8477bb1625e92b324b4b0`
+  exit 0 ("PIN RESOLVES" echoed). The 12.2 scratch extraction
+  `tmp/frozen_92e35f0/` no longer exists on disk — EXECUTE re-extracts
+  fresh via `git archive 92e35f094817736fc7c8477bb1625e92b324b4b0`
+  before any L576 read; no working-tree bytes are judged.
+
+- **Subscription table**: `fractal radio subs` printed the header row
+  only — EMPTY.
+
+- **Inbox**: `fractal radio messages` — exactly one arrival, the
+  already-logged `07A6E4EA` (priority 8, sender `main`, subject noted in
+  12.1; body never opened); no new arrivals, no KILL/STOP. Seal intact.
+
+- **Seed integrity**: `grep -rn '{{' .fractal/<node>/steps/` printed
+  nothing (exit 1) — no unfilled commissioning slots.
+
 ***
