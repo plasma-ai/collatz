@@ -7,10 +7,46 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-29T20:05:00Z
+updated: 2026-07-29T20:35:00Z
 ---
 
 # state
+
+## Iteration 4 (2.4) — filed this REVIEW
+
+- **L576 dossier CANDIDATE-REPAIRED** (pose 1 of two_defect_frontier,
+  the door's pass condition): Lemma SZ re-derived at exact integer
+  predicates 49q_{j+1}/16q_{j+1} (the old 3.47/2.47 margins were a
+  rounding artifact PLUS one genuinely unsound machine predicate —
+  log3 15 = 2.46497 < 2.474, threshold moved to 16). Whole `_proof.md`
+  spliced and filed; evidence rebuilt (three edits: 16q threshold,
+  cond_check verdict threaded, finite_scan leg 4) and green from the
+  tracked tree in this seat's own run. Binding margin is (K1)
+  40^15·2^4 < 49^15 (0.0165 in log3) — any audit checks (K1) first.
+  Audit verdict 2.4: SURVIVED (three independent hands, zero
+  discrepancies). Tier 0; the independent audit is the open act.
+- **The straddle class (pose 2) closed by the same bridge**, same
+  audit pending: 7357/7357 at j = 7 (all 2514 resisting straddles),
+  4628/4628 at j = 6; j = 5 is a finite-scan level. The instrument
+  was the mixed X2 = (1,0) shift already in the cover.
+- **area_r_staircase_cover lead FILED**
+  (`math/g0_cycles/L576_uniform_area2_exclusion/leads/`) — the
+  CONVERGE lead finding: the staircase cover is r-free; r = 3 closed
+  at Cond_3 levels (37.5M-config direct exhaustion at j = 7, zero
+  hits); the whole cost of raising r is Cond_r + the depth-m collapse
+  **W_mS (m >= 3) — claim-sized spawn material for PLAN 2.5**. NO
+  r >= 4 claim (Theorem-S fence, twin-area convention unpinned — the
+  door's question). Straddle lead's "r >= 3 = 4-term S-unit frontier"
+  classification corrected in place.
+- **Estate repaired**: `.gitignore` cover/ coverage-pattern was
+  silently swallowing L587's `evidence/cover/` (root cause of the
+  r1-leaf/scout-flagged dangling wikilink AND of L587's evidence
+  being unrunnable from a fresh clone) — scoped negation added,
+  cover/ now commit-visible; window_minimum_sweep 0.403 display
+  gate fixed; L526 routes/_index prose updated to the three-map
+  shelf; straddle + L587 evidence desc stubs filled.
+- **BB obituary reason repaired on the door** (term count +
+  coefficient height, not places; obituary stands).
 
 ## Filed and standing
 
@@ -65,16 +101,23 @@ updated: 2026-07-29T20:05:00Z
 
 - **Docket #1: DISCHARGED, 4/4 refuted-as-stated.** Steward
   `main.collatz.g0.verify_corner_rows` signed off (node finish
-  fired); deliverables on its branch at commit 39ca84d (report +
+  fired); deliverables MERGED at PREPARE 4 (cd0b1b3b: report +
   preserved harness with planted controls — verified non-decorative
-  by this node). PREPARE next iteration merges the branch; MANAGE/
-  next PLAN owns: grade the report against the contract per claim,
-  request the root countersign, then retire/clean the child. The
-  steward flagged its own seed defect (generic binding-context
-  preamble line vs the verify charter's fence) — fold into the next
-  steward seed.
-- **Pool #2: {L587}** (1 of 4–6; depth 1 on tier-1 ground, on-map —
-  no forced wait). Stage new survivors here.
+  by this node). MANAGE (this iteration) owns: grade the report
+  against the contract per claim, then retire/clean the child; the
+  root countersign is BOOKED (7988C94C — root re-grades with my
+  grading in hand; tier motion is theirs). The steward flagged its
+  own seed defect (generic binding-context preamble line vs the
+  verify charter's fence) — fold into the next steward seed.
+- **Pool #2: {L587, L576-repaired-dossier}** (2 of 4–6; the pooled
+  pass prices at PLAN when the pool reaches 4 or the repair leaf's
+  re-mints land). The repaired dossier's audit brief = the
+  highest-risk surfaces on L576's Standing (splice fidelity;
+  terminal X2''/top-pair beyond j = 6; the L328 tail; j = 3
+  statement fidelity; no third W2S implementation exists). Standing
+  rule from the captain (F0A5A162 part 3): keep >= 1 verify steward
+  at sea whenever >= 4 unverified mints stand; re-mints from
+  refuted-as-stated rows enter cycle one immediately on filing.
 
 ## Map state (three maps live on L526's ladder)
 
@@ -101,6 +144,27 @@ answers ride COMMIT's outbox):
 Block L587–L590 received from the root (radio DF42E6BE, 17:42Z).
 L587 consumed by the mint. **L588 earmarked for the r1
 word-faithfulness lemma (leaf spawn). L589–L590 free.**
+
+## Children (PREPARE 4 update, judged from committed diffs)
+
+- **verify_corner_rows: branch MERGED at PREPARE 4** (cd0b1b3b; report
+  + independent harness + audit ledger now on this mainline at
+  `.fractal/main.collatz.g0.verify_corner_rows/report/report.md`).
+  Committed report confirms the radio verdicts: 4/4 refuted-as-stated
+  in binding order (L575 -> L573/L574 -> L576 dossier), each with
+  parts (a)-(e), disjoint-reproduction harness, exact witnesses (L575:
+  K=1,A=3,n=7 kills the unconditional cell formula; missing fence is
+  v_2(n+1) < A). Grading vs the commissioning contract + root
+  countersign remain the open acts (below).
+- **scout 9.3 MERGED at PREPARE 4** (916e522a): committed lead rows
+  match the 5F485479 radio claims — second-chain-hunt batch +
+  s-unit gap-chain batch on `memory/leads.md`; REVIEW-starved grading
+  honestly recorded in the rows themselves; filing debt (2nd
+  consecutive deferred corpus filing) confirmed carried on disk.
+  Scout now 23m-fresh on its next iteration — per the approved plan
+  that iteration is the NO-LAUNCH grade/file pass. $341.04/$750.
+- **r1 leaf**: active, $2.46/$300, 8m fresh, no commits yet — first
+  iteration at sea, nothing to judge. Judgment marks $150/$225.
 
 ## Children (MANAGE 3 census: read from disk)
 
@@ -166,21 +230,38 @@ line (steward-flagged defect).
 
 ## Next moves (standing charges)
 
-- **The repair program is the front's new docket**: L573/L574/L575
-  statement repairs (each roadmap has the exact spec — small,
-  claim-sized, spawn material or one consolidated repair pose) and
-  the L576 SZ repair (door pose 1 — the heaviest and most
-  valuable). The straddle class (door pose 2) is the sharpest new
-  attack object on this ground.
-- **r1 leaf spawn** — licensed, priced ($300, L588); MANAGE's call.
-- **Door program**: at sea (two poses on two_defect_frontier);
-  next-iteration ATTACK poses from the door docket per PLAN's
-  ranking of SZ-repair vs straddle vs r1 support.
-- **Breakthrough protocol state**: 2.2's L576 breakthrough-candidate
-  radio is WALKED BACK this iteration (priority-8 correction to the
-  root; honesty first). L587 is NOT a breakthrough (a transport and
-  generalisation of tier-1 ground over a cycle-vacuous family —
-  CONVERGE and RESOLVE concur); no >= 8 flag fired for it.
-- **Countersign + grading**: steward report grading (mine) + root
-  countersign (theirs) before any tier motion on the four rows or
-  fragment promotions.
+- **MANAGE 2.4 docket (owed this iteration, after REVIEW)**: steward
+  grading per claim + retirement; corner_statement_repairs leaf
+  spawn ($250, L589/L590 earmarked, L575-first order) — run
+  `scripts/spawn_check.sh <branch> crew-leaf` BEFORE start (captain
+  directive 8E0D3358, mechanized gate); scout + r1 health reads;
+  id-block request radio to root (p5). Captain width steer
+  (F0A5A162) executes FROM THIS MANAGE: door program formalization
+  on the corner-window/Lemma-SZ ground (bar before pricing; r1 leaf
+  folds under or beside it), ~2 close-or-kill probe cells on top
+  worth-a-node leads ($250-300 each, three verbatim lines in every
+  brief), max ~2 ungraded intakes queued.
+- **PLAN 2.5 docket**: W_mS (m >= 3, the area-r lead's named gap) is
+  the sharpest new claim-sized spawn candidate; verify pool at 2 of
+  4-6 (prices the pooled pass at 4); scout re-aim after its filing
+  landed (repair program + straddle-successor + r1-adjacent ground,
+  now updated by the r-free finding); full three-map reconciliation
+  due 2.6.
+- **REVIEW standing rule (captain F0A5A162 part 4, in force)**:
+  before any mint, check every fence stated in the proof prose
+  appears in the minted statement.
+- **Scout pacing (sponsor ruling A5E5D2B8)**: all future scout seeds
+  carry --sleep 45m + 2h step-timeout; my scout's config already
+  updated, loads at its next run start.
+- **Breakthrough protocol state**: COMMIT 2.4 fires the priority->=8
+  radio to the root IF the repaired bridge stands after this REVIEW
+  (it does — audit SURVIVED): the metric area-2 shell holds
+  candidate uniform proofs on BOTH components (L576 repaired + L587,
+  each tier 0, audits open), citing the 2.2 walk-back so the root
+  sees the difference — this time the bridge is DERIVED and
+  reproduces by three independent hands. The area-r lead rides the
+  same message at exact scope (r = 3 at Cond_3 levels, candidate;
+  W_mS the named gap; NO r >= 4 claim).
+- **Estate note for the outbox**: the display-gate sweep still
+  flags math/wall/wallk/L563 `_proof.md:181` (ROUND-DOWN) — wall
+  ground, not mine; mention at COMMIT for its owner.
