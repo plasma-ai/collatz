@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-07-29T22:10:33Z
 ---
 
 # g0_cycles
@@ -438,6 +438,14 @@ theorem, reproved here without its Regime W; magnitude 2 is the metric
 area-2 shell's single-seam component. Every word with mu >= 2 is
 letter-invalid, so the statement is formal-shell content with no
 cycle-exclusion consequence.
+
+[[g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof awaiting adversarial audit): below the
+convergent horizon 137528045312, word descent and integer descent agree at
+every index of every Syracuse orbit prefix that stays above 8.32e21; word
+ascent is faithful unconditionally from the positive +1 carry. A certified
+upper one-sided continued-fraction envelope keeps every proper-prefix descent
+threshold below that floor, which lies strictly below the explicit odd corner
+window.
 
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the
