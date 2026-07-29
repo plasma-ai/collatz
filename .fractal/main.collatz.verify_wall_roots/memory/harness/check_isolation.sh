@@ -96,7 +96,8 @@ else
                 "$commit" "$answer"
         done
     fi
-    printf '%s\n' 'ADJUDICATION: pending commissioning-parent reply to msg DC55338E'
+    printf '%s\n' \
+        'ADJUDICATION: directive C74AF749 says proceed; movement is the parent outward-merge of this node'\''s own initialization commit'
 fi
 
 printf '%s\n' \

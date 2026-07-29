@@ -1,4 +1,3 @@
-COMMAND: gtimeout 120s <venv>/bin/python memory/harness/verify_l195.py --leg all
 PIN: 5a653c701af5d55cf8c7e46b001febf8b2d43c72
 PIN_TREE: .fractal/main.collatz.verify_wall_roots/tmp/pin_tree
 LEG A PASS: affine-composition evaluator MATCH-EXACT
@@ -19,4 +18,4 @@ LEG D: OVERBROAD SKIP WITNESS CONFIRMED
   WITNESS: attempt=18, x0=392, k=37, m=4, first internal hit of 1 at index 20, endpoint x_k=2.  Because D reads endpoints only, u=x-1 is 391 initially and 1 finally; nu2(0) is never read.
   WOULD_FAIL_IF: exact integer reconstruction does not give the 29/16/13 split, or any allegedly clean witness has a vanishing endpoint form.
 HARNESS VERDICT: frozen L195 is refuted-as-stated
-EXIT_CODE: 0
+EXIT_CODE=0
