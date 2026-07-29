@@ -91,7 +91,7 @@ same measured mean that is ~2.6e22 ~ 2^74.5 odd steps.
 
 **Verdict: the window-restricted sweep is ~2.5x cheaper than the
 floor raise** (2999134612042387894158 / 7436187952059563075257 =
-0.403), needs no new mathematics, and reaches the same conclusion
+0.403...), needs no new mathematics, and reaches the same conclusion
 for m = 92 under the same hypotheses (L229's C2/C7/C8 + Theorem
 21'). Two honest riders: (a) the raise buys a strictly stronger
 artifact -- a blanket no-cycle floor at X*, the object

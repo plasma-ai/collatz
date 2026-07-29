@@ -45,7 +45,7 @@ depends_on:
   - L325
   - L326
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T17:27:51Z
+updated: 2026-07-29T21:59:08Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
@@ -56,6 +56,8 @@ updated: 2026-07-29T17:27:51Z
 the exhaustive three-case analysis on the odd tame multiplier
 sequence, with L326(iii) consumed exactly once (null-limit case)
 and the realizability corollary for the critical mechanical word.
+
+[[g2_divergence/div/L581_supercritical_count_escape/doors/_index|doors/]]: ...
 
 [[g2_divergence/div/L581_supercritical_count_escape/evidence/_index|evidence/]]:
 Machine evidence for L581: the S/R/Gamma skeleton and count/ratio bracket

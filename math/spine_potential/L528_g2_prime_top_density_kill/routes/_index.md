@@ -2,18 +2,17 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes
 desc: |
   The G2' shell's map shelf, ranked by the owning front. 1:
-  div_face_direct_kill, the map of record (freeze held; entry 3
-  reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
-  at the global reading. 3: board_composition_path, ADOPTED with
-  the scope repair. 4: omega_core_reformulation and 5:
-  pd_word_class_dictionary, graded live, unadopted. 6:
-  forced_window_reduction, dead with certificates. Survey-filed,
-  awaiting adoption: reset_chain_transience and
-  occupancy_capacity_squeeze.
+  div_face_direct_kill, the map of record (entry 3 = SC_HIRC,
+  mechanism space priced). 2: face_freeze_anchor_form, ADOPTED.
+  3: board_composition_path, ADOPTED. 4: reset_chain_transience,
+  ADOPTED (entry 3's canonical coordinates). 5:
+  omega_core_reformulation and 6: pd_word_class_dictionary, live,
+  unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
+  8: forced_window_reduction, dead with certificates.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T17:45:47Z
+updated: 2026-07-29T21:24:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -81,9 +80,10 @@ immediately above the mechanical threshold, so comparator-shaped
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
 chain of reset seeds read at pd times; the face kill becomes chain
-transience under Div and CT. The linear Lyapunov family is dead by
-the response-identity kill; the missing object is a liminf-form
-excursion inequality coupling banked funding to reset seeds.
+transience under Div and CT. ADOPTED by the owning front (its
+standing pose runs here). Linear Lyapunov family dead (response-identity
+kill); seed-only excursion charges dead (L582 brick, obstruction iv);
+the missing object is a funding-stream-at-base-value liminf coupling.
 
 ***
 

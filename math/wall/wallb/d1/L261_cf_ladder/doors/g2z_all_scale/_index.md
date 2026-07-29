@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T02:00:00Z
+updated: 2026-07-29T21:32:00Z
 ---
 
 # wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale
@@ -35,7 +35,24 @@ certified ten terms once b0 > 23683; and (R-b) the
 UNIFORM-INTERCEPT TIMING LEMMA — a three-distance bound making the
 defect-supply estimate O(L^2/(p_k p_{k+1})) uniform over the
 intercept (phase) quantifier, so the supply-vs-demand gap closes for
-every window position rather than the computed ones. Do NOT cite
+every window position rather than the computed ones.
+
+(R-a) now carries an exact per-rung refinement (author-recorded; the
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+lead, with a runnable exact-ceiling battery): at each certified
+straddling rung the b0 column extends by computation up to a
+STRUCTURAL ceiling set by the CF agreement length
+L* = p_k + p_{k+1} − 1 — prefix windows fire up to exactly
+b0 = floor((L* − 1)/2 − log2 D_k) (208 at rung (84,53), 11849 at rung
+(1054,665), both exact), and the shifted window (dodging the plateau's
+single position-0 defect, a new Theorem-A instance) up to exactly
+b0 = floor(L* − 1 − log2 D_k) = 24739 at (1054,665) — consistent with
+this door's recorded 23683 boundary for the intercept-0 family. The
+general formula is a conjecture with two exact data points; the
+per-rung ceilings are proved statements. Each next certified rung buys
+a bounded b0 band and no more; the defect-supply estimate is loose on
+the plateau by an unbounded factor (min defects = 1 for all
+L in [2400, 25780] at (1054,665)). Do NOT cite
 the aside that a finite irrationality measure for log2 3 would
 suffice: a measure bound upper-bounds partial-quotient growth and so
 serves availability, but the closing conditions need recurring LOWER
