@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-28T07:30:00Z
-updated: 2026-07-28T07:30:00Z
+updated: 2026-07-29T15:45:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction
@@ -160,17 +160,56 @@ D4 is mass-typed: a measure channel ends at nullity, never emptiness
 (5d)), so no recorded translation out of D4 yields the pointwise or
 component-level conclusions D1-D3 demand, and none of the reverse
 directions supplies a sub-duplication exponent. The column's own floor
-is exact: no power weight x^{-p} is both summable and strictly
-sub-duplicating -- the gated two-branch factor tends to
-F(p) = 2^{-p} + (3/2)^p, strictly convex with F(0) = F(1) = 2, so it
-dips below 2 exactly on 0 < p < 1, where x^{-p} is not summable -- and
-the unqualified point-capacity clause is tautological, since the
-resolvent weight w = sum_k lambda^{-k} P^k mu exists for every
-countable deterministic map and both signs: the vacuity
-[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
-records, whose tube-form uniformity clause carries all the content. A
-non-additive point capacity meeting these prices is the column's open
-escape, not a grave.
+is exact and extends past powers. For the gated branches the two-branch
+factor is R_w(x) = [w(2x) + w((2x - 1)/3)]/w(x) at x == 2 (mod 3), and no
+positive regularly varying point weight w(x) = x^{-rho} L(x), rho >= 0, is
+both summable and uniformly strictly sub-duplicating (R_w <= 2 - eps at
+every large gated x): for rho < 1 Potter bounds force nonsummability; for
+rho >= 1 uniform convergence of slow variation gives
+R_w(x) -> F(rho) = 2^{-rho} + (3/2)^rho, which is strictly convex with
+F(0) = F(1) = 2, so it dips below 2 exactly on 0 < rho < 1 -- precisely the
+non-summable window -- and exceeds 2 for rho > 1. At rho = 1 the limit is
+exactly 2 for every slowly varying L, so no fixed deficit survives. The
+boundary's second-order sign needs a fence: it is > 2 when the logarithmic
+derivative delta(x) = -x L'(x)/L(x) is positive and locally ratio-regular
+(including L = (log x)^{-a}, a > 1), but normalized/Zygmund slow variation
+alone does not force it -- a smooth normalized summable weight with
+oscillatory delta crosses both sides of 2. The no-go stands regardless,
+because it rests on the limit 2, not on a universal sign. The unqualified
+point-capacity clause is tautological, since the resolvent weight
+w = sum_k lambda^{-k} P^k mu exists for every countable deterministic map
+and both signs; the regularly-varying floor now says something about that
+vacuity -- no resolvent weight is regularly varying, so every witness of
+bare sub-duplication is necessarily irregular at some scale. A maxitive
+capacity is vacuous outright: maxitivity and disjoint superadditivity are
+contradictory on any level family with two members of positive content, so
+maxitivity supplies no tube count at all.
+
+*The weight-level clauses are jointly satisfiable, so the column's content
+is the tube-form uniformity clause alone.* The mod-3 residue-modulated
+weight w(n) = h(n mod 3) n^{-41/40} with h(0) = h(2) = 1, h(1) = 2/5 is
+summable, satisfies sum over Ch(n) of w <= (9/5) w(n) at every n >= 9, and
+is two-sided comparable to the regularly varying gauge n^{-41/40}
+(constants 2/5 and 1). It fails only the level-uniformity clause (its
+floor, read at the max-height tube of each level, decays at 2^{-41/40} per
+level). So an asymptotic proportionality to a regularly varying gauge is
+what the floor consumes; coarse two-sided comparability is not enough, and
+neither global disjoint superadditivity nor a regularly-varying-comparable
+height gauge is excluded. Satisfiability is in fact cheap at every
+lambda > 1, since the shortcut map's pushforward preserves total mass and
+the resolvent weight is then summable with Pw <= lambda w pointwise; so
+the further necessary condition lambda < 2^theta -- a summable weight
+cannot keep a level floor that does not decay -- is correct but never
+binding. The sharpened proofs, the escape witness, the finite probe and
+the formulation gap live on
+[[g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]].
+A non-additive point capacity is no longer the column's only open escape;
+the open escape is any content meeting the tube-form level-uniformity
+clause, and such a content exists -- for every lambda at once -- exactly
+when the beyond-Theta family's finite antichains all satisfy
+sum over A of 2^{-theta |u|} <= 1, an antichain-uniform strengthening of
+the target count (the feasibility theorem on the same card). This narrows
+where the difficulty lives; it does not close the D4 column.
 
 **What replaces the one invariant.** The typed corpus gap: four
 constructions -- the D1 operator quantity; a specified compact/regular

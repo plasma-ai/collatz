@@ -68,3 +68,72 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.2 — 2026-07-29T15:37:05Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Central claim audited:** Theorem R (RESOLVE's finishing attack, the claim
+the filing narrative leans on hardest and the only major result no other
+seat touched): on the binary tube tree with B1's minimal node-gauge axioms
+and P ancestor-closed, a content satisfying sub-duplication (SD_lambda) and
+the tube floor (6) exists for SOME lambda > 0 iff for EVERY lambda > 0 iff
+the antichain-packing bound (AC) `sum_{u in A} 2^{-theta|u|} <= 1` holds for
+every finite antichain A in P — so clause (6)'s instrument question is a
+lambda-free combinatorial statement about the beyond-Theta family, with R2's
+one-antichain kill test and R1's conservation of difficulty.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) both proof legs walked by my own
+derivation — (i)=>(iii): the gauge transform g = c/(c(rt)(lambda/2^theta)^j)
+cancels lambda exactly (Sum g(children) <= 2^theta g(u)), the antichain
+lemma's induction is sound with base case A = {w} forced by comparability,
+and the leg uses neither ancestor-closure nor lambda, so R2's kill test is
+closure-free as claimed; (iii)=>(ii): S(u) finite by (AC), the DP recursion
+verified in both directions (ancestor-closure carrying the off-P cases and
+Ch(u)∩P = empty consistently), S(rt) = 1 via rt in P, and the constructed
+content checks (SD_lambda) on and off P and (6) with S >= 1. The three named
+risks in RESOLUTION.md are exactly the right audit points and all three
+pass. (2) One computation re-run fresh by me from a byte-verified copy
+(sha256 ed737f5c... identical), judged on printed output:
+`tmp/review/rerun/resolve_feasibility_check.py` printed T1 300/300 exact
+DP=antichain-sup agreements, T2/T4 exact (SD)+(6)+counting at lambda in
+{11/10, 3/2, 19/10} on two feasible families, T3's extracted 256-node
+infeasibility certificate (65536/6561 > 1), T5's caterpillar separation
+(indicator condition first fails j = 11 while (AC) feasible), T6's
+strictness witness (level counts compliant, antichain 316/243 > 1), T7's
+congruence-proxy infeasibility (S = 5344744/4782969 with a 46-node
+violating antichain), `ALL EXACT ASSERTIONS PASSED`, exit 0 — matching
+RESOLUTION.md's records exactly. (3) The upstream verdict map spot-checked
+at its sharpest point: CONVERGE's A2 (the plan's universal wrong-sign
+clause Disproved) — the oscillatory-delta counterexample construction read
+from d4_rv_no_go.md §4 and the |H|/2 > C margin confirmed against the
+recorded 80-digit independent re-derivation; RESOLVE's own spot-check of A2
+reproduced the JSON byte-identically. (4) Honest-scope checks: no artifact
+claims D4 closed (K4 grep clean per CONVERGE, banned-sentence fence
+repeated in draft 04); both CONVERGE self-corrections (0.6637 = Theta not
+theta; N9 deflating N5's bite to nil) are recorded in place and the staged
+drafts carry the corrected instantiations; Theorem R is labeled Candidate
+proof with named risks, never above.
+
+Chain provenance: ATTACK (step row 94, exit 0, empty metadata, pin
+gpt-5.6-sol — attribution off the step row per CONVERGE), CONVERGE
+(claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches pin); all
+three records stamped 5.2. d4_rv_check.py ran byte-identical under three
+seats; the feasibility certificates ran under RESOLVE and fresh under this
+seat.
+
+Secondary claims spot-checked: none refuted. B4's DOWNGRADE (numbers hold,
+"calibration" framing repaired by N4's 4/3-ambient measurement) verified
+consistent with the live card's own branching-factor sentence.
+
+**Fingerprint addendum (computed after all writes, 2026-07-29T16:02Z):**
+token `cd6515848ec6d945dcf0d7fde8f24c562df9a1d0`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
