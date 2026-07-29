@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-29T19:50:58Z
+updated: 2026-07-29T21:19:55Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -88,6 +88,14 @@ under recorded clause-complete translations the demands stay singletons: no
 cell merges two. Three partial translations and two impossibility checkpoints
 price the gap; "one Banach-Tarski invariant" becomes four typed constructions
 plus three bridge theorems.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/purchase_band_ladder/_index|purchase_band_ladder/]]: Open lead: the purchase economics of the corner ground as measured law
+-- the three purchase artifacts (class census, window sweep, floor
+raise) nest strictly in strength in the reverse order of price, the
+band ladder above the corner is a measured sequence of single purchases
+that never terminates, and the engine rather than any artifact is the
+tower's real currency. Consumable by the purchase docket of the maps of
+record. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/schreier_spectral_measure/_index|schreier_spectral_measure/]]:
 Open lead: Kohl's generators are involutions, so M = a + b + c is bounded
