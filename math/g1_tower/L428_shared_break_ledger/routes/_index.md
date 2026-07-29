@@ -1,11 +1,11 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes
 desc: |
-  Routes of L428: the collar-inertness consumption design (thin-collar
-  two-log and n-log caps -- the 2-power skeleton can never finance
-  clearance, stem closed by LTE, constant instantiation posed) and the
-  bounded-bank pd-pair three-log exclusion (candidate proof, gated on
-  the linear-forms import row).
+  The claim's route shelf, serving the demand rate law (gap g1 of
+  L527's clearance_rate_path map): the collar-inertness consumption
+  design, the bounded-bank pd-pair three-log exclusion, the
+  burned-seed word oracle, the depth–dlog ruler, and the linear-forms
+  trichotomy. Tier-0 by construction; one directory per route.
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
@@ -16,6 +16,14 @@ updated: 2026-07-29T17:42:30Z
 
 [[g1_tower/L428_shared_break_ledger/_index|..]]
 
+[[g1_tower/L428_shared_break_ledger/routes/burned_seed_word_oracle/_index|burned_seed_word_oracle/]]: The burned-seed reduction: on every divergent anchor tail the
+mantissa stream eventually equals an explicit word functional, so
+the g ≡ 1 coset demand becomes a seed-free family of valuation
+identities with an effective, growing seed floor per mismatch —
+H1 realizability as a pure word problem. Serves gap g1. Posed
+sub-problem: mint the reduction (pin, collapse, oracle, floor)
+and attack the word-block pigeonhole it opens at unbounded bank.
+
 [[g1_tower/L428_shared_break_ledger/routes/collar_inertness/_index|collar_inertness/]]: Open route: split the mantissa m = 3^a m~; on the thin collar
 h(m~) <= d/(C1 (log d)^2), the effective two-log bound caps the
 gap (no crash) and the effective n-log bound caps the next depth
@@ -24,6 +32,24 @@ gap (no crash) and the effective n-log bound caps the next depth
 the tower horn every financing spike must convert already-held
 mantissa height. The posed sub-problem is the constant
 instantiation; bounds nothing until it lands.
+
+[[g1_tower/L428_shared_break_ledger/routes/depth_dlog_ruler/_index|depth_dlog_ruler/]]: The depth–dlog ruler: at every anchor hop with arrival level
+K = d'+g >= 3 the mantissa-carry phase must lie in <3> (an
+index-2 gate readable mod 8) and the current depth is pinned in
+one class mod 2^{K−2} — at deep arrivals EQUAL to the truncated
+base-3 discrete log of the phase. H1-tending becomes
+self-referential phase tracking along witness windows. Serves g1.
+Posed sub-problem: mint the dictionary/ruler and derive the
+phase-transport recursion.
+
+[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the published 2-adic linear-forms
+cap on the coset demand, composed with the bank telescope, forces
+every hop of a deep g ≡ 1 tail to pay bank churn at rate ~L3·d,
+or even steps, or certify bank level >= c·d/polylog(d) — shrinking
+the demand rate law's missing object to a burst-localization
+question. Serves gap g1. Posed sub-problem: the burst gap — the
+per-window quantifier localization; gated on the linear-forms
+import row.
 
 [[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Open route (candidate proof, conditional on the unminted linear-forms
 import row): the bounded-bank consecutive-pd-pair exclusion — the
@@ -37,14 +63,16 @@ re-derivation.
 
 ***
 
-Two routes stand on this claim. The collar-inertness consumption design
-is the one lane the height-darkness pricing leaves effective machinery
-at this site — the thin collar where two-log and n-log bounds cap gap
-and next depth, so the 2-power skeleton can never finance clearance and
-every financing spike must convert already-held mantissa height. Its
-posed sub-problem is the constant instantiation; until that lands it
-bounds nothing, and the claim's named missing object — the demand rate
-law — is exactly what it would feed. The pd-pair three-log exclusion is
-its archimedean sibling: a candidate proof of the pair-max bank law
-along pd anchors, gated on the linear-forms import row plus an
-independent re-derivation.
+Five routes stand on this claim, all serving its named missing object —
+the demand rate law. The collar-inertness consumption design is the
+lane the height-darkness pricing leaves effective machinery at this
+site — the thin collar where two-log and n-log bounds cap gap and next
+depth, so the 2-power skeleton can never finance clearance; its posed
+sub-problem is the constant instantiation. The pd-pair three-log
+exclusion is its archimedean sibling: a candidate proof of the pair-max
+bank law along pd anchors, gated on the linear-forms import row plus an
+independent re-derivation. The scout's survey filed the remaining
+three: the burned-seed word oracle (H1 realizability as a pure word
+problem), the depth–dlog ruler (depth pinned to the discrete log of the
+carry phase), and the linear-forms trichotomy (pay-or-certify at every
+deep hop, gated on the same import row).
