@@ -61,6 +61,28 @@ contamination.
 PREPARE and again before EXECUTE. There are no arrival UUIDs to log and no
 KILL/STOP directive.
 
+**Iteration 7.2 isolation hold.** A fresh four-check pass printed:
+(1) PASS for committed-clean/no-merge—the porcelain output outside this node
+seed was empty, `MERGE_HEAD` was absent, and
+`git log --merges main.collatz..HEAD` had no rows; (2) FAIL for the literal
+base-unmoved check, because the recorded
+`5a653c701af5d55cf8c7e46b001febf8b2d43c72` and current
+`9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba` merge-base hashes differ;
+(3) PASS because the pinned commit still resolves; and (4) PASS because the
+subscription table is still empty.  The cause probes establish outward
+integration only: parent `main.collatz` merged this node's own init commit
+`9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba`, while this node's later
+`8cbc883f91c90a091c28e69a9df5eb2065e245b0` commit is not a parent-branch
+ancestor.  Nothing upstream entered this worktree.
+
+The breach was sent to the commissioning parent as outbound message
+`DC55338E` (priority 9); its metadata still showed zero replies at PLAN.
+Inbox metadata remains zero total, so there is still no arrival UUID or
+KILL/STOP directive.  The L195/L196/L200 docket is **HELD** pending the
+commissioner's reset-versus-proceed directive.  The runnable keeper and frozen
+printout are `memory/harness/check_isolation.sh` and
+`memory/harness/output/check_isolation_7.2.txt`.
+
 ## L195
 
 ### (a) Restatement in my own words

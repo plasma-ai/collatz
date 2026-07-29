@@ -102,6 +102,33 @@ Every claim-bearing comparison in the keeper uses Python integers or
 `fractions.Fraction`; floats decide nothing.  Every search is finite on the
 command line (`gtimeout`) and internally bounded by explicit case lists.
 
+## check_isolation.sh
+
+Run the isolation-forensics keeper candidate from the worktree root:
+
+```sh
+gtimeout 30s \
+  .fractal/main.collatz.verify_wall_roots/memory/harness/check_isolation.sh
+```
+
+The frozen printed output is
+`output/check_isolation_7.2.txt`.  In the current state it prints PASS for
+the four BLIND checks, `BASE MOVED` from
+`5a653c701af5d55cf8c7e46b001febf8b2d43c72` to
+`9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba`, the per-commit cause probes,
+and `HARNESS VERDICT: PASS`.  The status check requires porcelain to be empty
+outside this node seed, whose own report and harness writes necessarily remain
+visible during EXECUTE, and separately requires `MERGE_HEAD` to be absent.
+
+The script exits 1 exactly when an executable BLIND check fails: out-of-node
+dirt or `MERGE_HEAD`, a merge commit in `main.collatz..HEAD`, an unresolved
+freeze pin, or a nonempty subscription table.  If `fractal` is unavailable,
+the subscription check prints SKIPPED rather than failing.  Base movement is
+reported with cause probes but is deliberately non-failing because its
+adjudication belongs to the commissioning parent.  The script uses POSIX shell
+and Git, plus the optional local `fractal` query; it uses neither network nor
+floating-point arithmetic.
+
 ## L200 singleton-class attack candidate
 
 This exact construction is preserved for the dependency-ordered continuation;

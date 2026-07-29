@@ -82,3 +82,56 @@ updated: 2026-07-29T11:38:41Z
   ```
 
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.
+
+## 7.2 — 2026-07-29T11:59:59Z — claude-fable-5 (attached AUDIT seat)
+
+- Model stamp: claude-fable-5 (Fable 5), attached AUDIT seat.
+- Iteration label: `7.2`.
+- Central product: none of record — a parked isolation-breach hold. PREPARE
+  filed the moved-merge-base breach fail-loud (recorded baseline
+  `5a653c701af5d55cf8c7e46b001febf8b2d43c72` vs current
+  `9e550734dcb0d1d9aa94bb739a4c13b4c3c5d2ba`; cause: parent merged this
+  node's own init commit; radioed `DC55338E`, priority 9, 0 replies at every
+  check this iteration). The plan suspended all docket mathematics; EXECUTE
+  delivered the honest-idle forensics only.
+- Verdict: **NO-OP** — no mathematical claim of record to refute or bless;
+  the iteration delivered the stop's forensics instead: the runnable keeper
+  candidate `memory/harness/check_isolation.sh`, its frozen printout
+  `memory/harness/output/check_isolation_7.2.txt`, the Independence-only
+  hold record in `memory/report.md`, and clean memory-wiki gates.
+- Audit evidence (all re-run fresh this seat, judged by printed output):
+  (1) `sh -n` exit 0; a fresh run printed the four BLIND PASS lines,
+  `BASE MOVED` with both cause probes (`9e55073` YES / `8cbc883` NO),
+  the DC55338E adjudication line, and true exit 0 — matching the frozen
+  printout byte-for-byte except that file's appended `EXIT_CODE: 0` capture
+  line. (2) Sensitivity probe: with a transient untracked canary file
+  outside the node tree the script printed `BLIND STATUS/NO-MERGE: FAIL`
+  and exited 1 — the harness is falsifiable, not a rubber stamp; canary
+  removed before fingerprinting. (3) Fence containment: the report diff is
+  a single +22-line hunk inside `## Independence` (old `## L195` at 64 →
+  new 86, exactly +22); the added text matches command output with no
+  overstatement. (4) `isolation_base.md` diff has no deletion lines — the
+  iteration-1 baseline line is intact, and the script's sed parse matches
+  only that line. (5) `wiki lint --path memory` fresh: `No issues found.`
+  (6) `git status --porcelain` shows node-tree paths only; the wiki-gate
+  repair (settings.json exclude patterns + index descriptions) is
+  documented in the execute record and touches no verdict text. Execute
+  record stamp `7.2` verified; inbox metadata empty at this seat (no
+  KILL/STOP).
+- Note for the record: the script's status check excludes the node seed —
+  weaker than PREPARE's whole-tree check by design, and documented in the
+  harness README; PREPARE's own post-commit whole-tree check remains the
+  binding blind guard.
+- Fingerprint (after all writes): token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
+  claim-bearing surface outside the node tree is untouched), produced by
+  exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_wall_roots/.fractal/main.collatz.verify_wall_roots`.
