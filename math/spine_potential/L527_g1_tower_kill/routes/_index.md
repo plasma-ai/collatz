@@ -12,21 +12,26 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T15:45:30Z
+updated: 2026-07-29T17:48:28Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction/]]: Open reformulation route, equivalent direction: the checkpoint
-potential D3, the pd predicate, and the H1 horn are functions of
-the ANCHOR stream alone -- the odd-run starts THEOREM U (L379)
-hops between. The clearance Q_r = D3 at the first even exit has a
-closed anchor form and an exact one-block recursion with a
-carry/reset dichotomy, so H1 becomes a rate demand written in
-THEOREM U's own coordinates. Bounds nothing; lead language
-throughout.
+[[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction/]]: Reformulation route, equivalent direction, realized as a claim of
+record: H1 restated exactly on the anchor stream THEOREM U
+governs, with the pd predicate positional and the clearance under
+an exact one-block carry/reset recursion — the full statement,
+proof, and evidence now live at L577. This entry keeps the route's
+posed sub-problem and its falsification condition.
+
+[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
+iff, the anchor-clearance reduction, the financing price board,
+and the demand fragments as held links; the demand rate law
+(rank-1 door) and the recycling composition (rank-2 door) as the
+ordered gap docket. Adopts the G1 leg of the root's cross-horn
+live board onto L527's own ladder. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
 assembly; the anchor-clearance equivalence; THEOREM U's telescope;

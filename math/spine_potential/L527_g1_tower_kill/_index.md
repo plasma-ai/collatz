@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T15:46:34Z
+updated: 2026-07-29T17:48:28Z
 ---
 
 # spine_potential/L527_g1_tower_kill
@@ -32,6 +32,12 @@ updated: 2026-07-29T15:46:34Z
 ranked ways in: the break-ledger rate law (the area's named missing object --
 the divergent-side demand a cascade cannot pay) and the recycling funnel (the
 composed no-bounded-recycling law with its fiber-threading residual).
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|leads/]]: The kill shell's lead folder: durable graded observations on the
+tower horn — the cut-criterion wall (type-(19) two-completion cut
+criteria are unsatisfiable on positive orbits; their reach is the
+density-deficient regime the corpus already excludes). Tier-0 by
+construction; one directory per idea.
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|routes/]]: Routes of L527: the anchor-clearance reduction -- H1 restated
 exactly on the anchor stream L379's THEOREM U governs, with the
