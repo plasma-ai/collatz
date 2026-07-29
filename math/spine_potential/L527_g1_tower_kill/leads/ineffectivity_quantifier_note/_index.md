@@ -1,0 +1,46 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note
+desc: |
+  Quantifier bookkeeping (standing note): the tower horn is an
+  infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
+  suffices for this shell even where effective rate-law programs
+  rightly price such statements dead; the height-darkness opt-in
+  (alpha) is the single gate now guarding the Baker, subspace, and
+  zero-multiplicity corners, and its discharge would buy this shell
+  more than a rate law.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T20:16:00Z
+updated: 2026-07-29T20:16:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+***
+
+**Status: open (standing quantifier note; tier-0).**
+
+**The observation.** The shell's statement negates an infinitude (depths
+tending to infinity along pd times), so ANY per-orbit finiteness statement
+— fully ineffective, no rate, no bound — suffices at this shell's level:
+"only finitely many pd depth records" needs no effective content to kill
+the horn on that orbit. Effective-rate programs price ineffective
+finiteness dead for THEIR object (a rate law), and rightly; this shell's
+quantifier is weaker, and the two prices must not be conflated when
+grading imports (Baker-type, subspace, zero-multiplicity finiteness all
+return ineffective finiteness natively).
+
+**The gate.** All three import corners currently die at one recorded
+stone — demand events carry no positive valuation/height exponent — whose
+single opt-in (a height-datum discharge) therefore guards the whole
+corner. This note records what a future discharge BUYS at this shell:
+per-orbit ineffective finiteness, i.e. the horn itself, not merely a rate
+fragment. Currently uninhabited; the note changes consumers' pricing, not
+the shelf's status.
+
+**Lens.** Bookkeeping (no exclusion claimed): the sign enters only through
+whatever instrument inhabits the note; an instrument that cannot name its
++1 site stays pre-killed regardless of quantifier savings.

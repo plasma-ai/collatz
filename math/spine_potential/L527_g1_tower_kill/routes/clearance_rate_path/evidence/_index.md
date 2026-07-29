@@ -1,12 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/evidence
 desc: |
-  The map's weakest-joint probe: exact-integer checks that the
-  reduction's clearances and the price board's window certificates
-  compose on the same windows — closed anchor form, canonical next-pd
-  witness and its accounting identity, financing and L521(e)
-  certificates, score-drop ledger, and the tail-floor certificate,
-  with mutation controls.
+  The map's weakest-joint probe, exact integers: closed anchor form,
+  canonical witness accounting, financing and L521(e) certificates,
+  score-drop ledger, tail-floor certificate, and the composed
+  bank/record ledger over multi-pd windows (exact increment ledger,
+  strict clock bound, the positive-clearance substitution with its
+  zero-clearance boundary counted, summation by parts), with mutation
+  controls.
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z

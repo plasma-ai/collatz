@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-28T10:56:05Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L372_area1_shell/leads
@@ -38,6 +38,13 @@ doors and the G2' center gate one funding decision: one
 repulsion instrument on the joint 4-term S-unit family, L337's
 N1/N5/N5-general the transport law, L184 the sign leg, tested
 on three doors at once. Tier-0 lead material.
+
+[[g0_cycles/L372_area1_shell/leads/regime_w_eliminable/_index|regime_w_eliminable/]]: L372's Regime W -- the quotient / mod-3^b argument that covers the window
+between Regime H and Regime T -- is eliminable. Replacing it with the
+H-shift in which the coordinatewise 2-minimum is attained by the Wronskian
+monomial rather than the defect closes every window position by a size bound
+plus a mod-3 witness, under L372's own Cond+(j). Verified exhaustively at
+every configuration of levels j = 5, 7, 8 for the area-1 family itself.
 
 ***
 

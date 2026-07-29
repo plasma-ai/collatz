@@ -1,14 +1,16 @@
 ---
 name: g0_cycles/L575_corner_deviation_gap_fence
 desc: |
-  L575 (the corner deviation-gap fence): a candidate's word is its
-  own orbit's letter sequence, so deviation POSITIONS are capped by
-  element SIZES -- s_1 = v_2(n+1), gaps s_{m+1} - s_m =
-  v_2(x_{s_m+1} + 1), and x_{s+1} < 3^s (n + 2^m)/2^{s+m}. At the
-  corner cell (minimum <= X* < 2^74): s_1 <= 74; s_2 <= 114 when
-  s_1 <= 26; s_2 <= 190. A family violating the caps contains no
-  candidate word, however many words it holds -- the one-line
-  pre-design check every corner family runs first. Map: shortcut T.
+  L575 -- REFUTED AS STATED: the statement's unconditional cell
+  identity "v_2(n Delta - 3^K) = v_2(n+1) for every odd n at any
+  cell" is false (counterexample (K, A, n) = (1, 3, 7):
+  v_2(32) = 5 != 3 = v_2(8)); it needs the omitted hypothesis
+  v_2(n+1) < A. The orbit laws and the corner caps survive as a
+  strictly narrower fragment (at the corner cell n + 1 < 2^74 << 2^A,
+  so every corner application satisfies the missing hypothesis):
+  s_1 = v_2(n+1), gap law, element bound; s_1 <= 74; s_2 <= 114 when
+  s_1 <= 26; s_2 <= 190. Repair = restate under v_2(n+1) < A.
+  Map: shortcut T.
 tags: []
 sources: []
 id: L575
@@ -55,11 +57,11 @@ statement: |
   SdW printed ceiling band), C8 (the 21'-certified ladder stall
   K >= q' -- L119), and Theorem 21' (L183); no input from SdW
   Lemma 7. [map: shortcut T]
-status: proved
+status: refuted
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L575_corner_deviation_gap_fence
@@ -70,6 +72,12 @@ updated: 2026-07-29T13:37:02Z
 the exact first-carry identity, the closed-form element bound
 after m deviations, the corner caps by integer comparison, the
 design fence, and the record of the superseded iterated bound.
+
+[[g0_cycles/L575_corner_deviation_gap_fence/_refutation|_refutation]]: Refutation of L575 as stated: the unconditional cell valuation
+identity v_2(n Delta - 3^K) = v_2(n+1) is false at
+(K, A, n) = (1, 3, 7); it requires the omitted hypothesis
+v_2(n+1) < A. The orbit laws and corner caps survive under that
+hypothesis.
 
 [[g0_cycles/L575_corner_deviation_gap_fence/evidence/_index|evidence/]]: Machine evidence for L575, two independently written legs: the
 fence (letter/run laws brute-forced, the closed-form caps
@@ -117,21 +125,39 @@ verdicts in exact rational arithmetic; leg 2 re-derives every cap in
 pure integer arithmetic with no shared code and exhibits the witness
 against the superseded iterated bound.
 
-**Standing.** Proved at tier 0, author-recorded. Enters the verify
-pool with L573/L574; its constants are consumed by both rows' scope
-clauses, so its audit is the pool's highest-leverage item.
+**Standing.** Refuted as stated: the independent verify pass (docket
+#1, pinned commit 92e35f0) refuted the statement's unconditional cell
+identity, and the refutation was re-verified by the commissioning
+front in its own arithmetic before this label moved
+([_refutation.md](_refutation.md)). The orbit laws, the corner caps,
+and the design fence survive as a strictly narrower fragment under
+the missing hypothesis v_2(n+1) < A — every corner application
+satisfies it (n + 1 <= 2^74 << 2^A) — and the caps were re-derived by
+the independent pass through a route different from both author legs.
+Fragment survival is recorded, not promoted: the verify channel
+re-proving the restated whole is what lifts anything. The steward
+report's formal grading and the root countersign of the commissioning
+are pending; no tier is asserted.
 
 ## Roadmap
 
 - [x] Laws, caps, and design fence proved and certified two
-  independent ways.
-- [x] Vacuity verdicts on L573/L574 delivered.
-- [ ] Independent adversarial audit (the verify pool; this row's
-  audit also discharges the scope clauses on L573 and L574).
+  independent ways (author legs; the caps additionally re-derived by
+  the independent refutation pass).
+- [x] Vacuity verdicts on L573/L574 delivered (both rows now refuted
+  as stated on their own consequence clauses; the fence's verdicts
+  bind their surviving fragments unchanged).
+- [x] Independent adversarial audit returned: refuted-as-stated on
+  the unconditional cell identity ([_refutation.md](_refutation.md)).
+- [ ] REPAIR (the successor statement): restate (i)'s cell identity
+  under the explicit hypothesis v_2(n+1) < A (equivalently
+  n + 1 < 2^A) and re-enter the verify channel as the restated
+  whole; the 15-vs-14 check-count defect in the evidence
+  documentation is repaired in the same pass.
 - [ ] Depth extension if a successor family needs it: caps on s_3 and
   beyond follow from the same element bound (the m = 2 instance
-  already gives the h <= 138 comb cap); file as a sharpening of this
-  row, never a new claim.
+  already gives the h <= 138 comb cap); file as a sharpening of the
+  repaired row, never a new claim.
 
-**Next:** apply, don't extend -- every future corner family design
-starts by checking (iii).
+**Next:** the repair above, then apply, don't extend -- every future
+corner family design starts by checking (iii).

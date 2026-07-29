@@ -1,15 +1,16 @@
 ---
 name: g0_cycles/L372_area1_shell/doors
 desc: |
-  Doors of L372: the two-defect corner/straddle 4-term S-unit
-  frontier, the mechanism's true boundary past the shell (open),
-  the BCZ/subspace gcd-upper-bound road on the necklace conductor
+  Doors of L372: the two-defect corner/straddle S-unit frontier,
+  the mechanism's true boundary past the shell (open; the
+  two-unit-defect leg won at tier 0 by L576 pending audit), the
+  BCZ/subspace gcd-upper-bound road on the necklace conductor
   (open), and the level-uniform certificate route priced out by
   the saturation law (dormant).
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-23T23:03:45Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -31,12 +32,16 @@ level-uniform route needs primes of D_j with 2-3 rank T_ell on the order of q_j,
 a Stewart-grade input; the deepest known prime (17218217 | D_43, full rank) sits
 seven orders below the threshold at its own level.
 
-[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier/]]:
-Open door: extend the shell exclusion to area 2 -- two +-1 defects reduce to a
-4-term S-unit equation whose corner/straddle configurations escape every
-single-unit regime argument; the area-2 strata at j = 7/8 already close
-92.8/76.0 percent by the single-unit mechanism, and the sign wall sits at
-area 4.
+[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated): extend the shell exclusion to the metric
+area-2 shell. The two-distinct-unit-defect leg's dossier (L576)
+returned REFUTED-AS-STATED from its commissioned audit (Lemma SZ
+underived; exact 0.003433 margin deficit) — open-in-repair with
+an exact spec; the magnitude-2 single-defect leg is LANDED at
+every magnitude as L587 (candidate proof, tier-1 inputs only,
+letter-invalid hence cycle-vacuous above magnitude 1). The live
+frontier is the r = 2 straddle class. The recorded 4-term S-unit
+premise and the 92.8/76.0 percent split are repaired as
+unsupported.
 
 ***
 

@@ -1,14 +1,15 @@
 ---
 name: g0_cycles/L574_corner_unit_interval_certificate
 desc: |
-  L574 (the corner unit-interval certificate): at the m = 92 corner
-  cell, a word with simple lowest deviation level t <= 26 whose
-  remaining levels clear an explicit staircase has its fixed point
-  strictly inside a certified unit interval -- nonintegral; no
-  conductor prime, no floor, no ceiling. ~10^1691 words, complete
-  at depth 2. Zero integer measure; Theorem G provably
-  fence-vacuous on candidates (L575), the depth-2 corollary off
-  the candidate set only by its own conclusion. Map: shortcut T.
+  L574 -- REFUTED AS STATED: Corollary G2's census clause "exactly
+  10395 pairs (t, t') are live" (with its complete/10395-interval
+  consequences) is false — the inventory t <= 28, t' <= 400 is a
+  necessary outer box whose liveness was never tested; (28, 400) is
+  provably non-live (its x sits below F + 2^58, the L369-cleared
+  slice), and exact reverse enumeration rules out 741 of the 10395
+  pairs. Theorem G (depth 1), its staircase, and its ~10^1691-word
+  coverage count survive. Repair = restate the depth-2 clause as
+  the outer box with a real liveness test. Map: shortcut T.
 tags: []
 sources: []
 id: L574
@@ -57,11 +58,11 @@ statement: |
   L119), and Theorem 21' (L183); no input from SdW Lemma 7. The
   fixed-cell theorem itself consumes none of them.
   [map: shortcut T]
-status: proved
+status: refuted
 tier: 0
 depends_on: [L2, L229, L370]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate
@@ -73,6 +74,12 @@ x = b_t + tail - corr, the certified base sandwich, the staircase
 bound, liveness, the saturation identity, the exhaustive falsehood
 control, subsumption of L573's tail half, and the exact
 anticorrelation fence on the whole route.
+
+[[g0_cycles/L574_corner_unit_interval_certificate/_refutation|_refutation]]: Refutation of L574 as stated: Corollary G2's clause "exactly
+10395 pairs (t, t') are live" is false — (28, 400) is provably
+non-live (its fixed point sits below the L369-cleared 2^58
+slice), and exact reverse enumeration rules out 741 of the
+10395 pairs. Theorem G at depth 1 is untouched.
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/_index|evidence/]]: Machine evidence for L574, two legs: Theorem G (certified 1200-bit
 T sandwich validated by exponentiating back, the 25 base floors,
@@ -128,17 +135,35 @@ its clauses:
 both legs (`util/theorem_g.py`, 25 checks; `util/depth2.py`, the
 complete depth-2 census) and exits 0 iff both pass.
 
-**Standing.** Proved at tier 0, author-recorded, with no non-author
-audit -- this row enters the verify pool behind L573 and warrants
-nothing more until the audit lands.
+**Standing.** Refuted as stated: the independent verify pass (docket
+#1, pinned commit 92e35f0) refuted Corollary G2's exact-live-census
+clause, re-verified by the commissioning front before this label
+moved ([_refutation.md](_refutation.md)). Theorem G at depth 1 — the
+interval decomposition, the staircase endpoints (150, 302), and the
+1692-digit coverage count — survived the independent pass; a
+surviving fragment, recorded not promoted. The census evidence leg is
+additionally recorded as non-failing decoration (it exits 0
+unconditionally); the repair replaces it with a leg that fails on any
+census mismatch. The statement's candidate-vacuity clause cites L575,
+itself refuted as stated. The steward report's formal grading and the
+root countersign are pending; no tier is asserted.
 
 ## Roadmap
 
-- [x] Theorem G proved and certified; Corollary G2 complete (no
-  exceptional progressions at depth 2).
+- [x] Theorem G (depth 1) proved and certified; staircase and
+  coverage count re-derived by the independent pass.
 - [x] Saturation passed by exact identity; falsehood control
   exhaustive at small cells, zero false kills.
-- [ ] Independent adversarial audit (the verify pool).
+- [x] Independent adversarial audit returned: refuted-as-stated on
+  the depth-2 exact-live-census clause
+  ([_refutation.md](_refutation.md)).
+- [ ] REPAIR (the successor statement): restate Corollary G2 over
+  the necessary outer box t <= 28, t' <= 400 with liveness as a
+  tested predicate (exact reverse enumeration already rules out 741
+  pairs; (28, 400) is the recorded witness), replace the
+  non-failing census leg with a failing one, repair the 25-vs-24
+  check-count note, and re-enter the verify channel as the restated
+  whole.
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's
   anticorrelation), and the honest successor question -- indexing the

@@ -1,14 +1,16 @@
 ---
 name: g0_cycles/L573_m92_sparse_comb_conductor_sieve
 desc: |
-  L573 (M92+-SC, the sparse-comb conductor sieve): at the m = 92
-  corner cell, all 69431718702602833040578557 sparse-comb words
-  (isolated defect at t <= 26 plus a uniform 90-defect rear comb)
-  have nonintegral fixed point in the live window
-  (F + 2^58, 3T/2) -- none is a cycle word. The conductor prime
-  17218217 | Delta decides the family up to one progression per
-  (h, t); the exceptions die by certified fractional separation.
-  Unconditional at the cell; zero integer-measure progress.
+  L573 -- REFUTED AS STATED: the statement's all-member consequence
+  "every member's x lies in one of 25 unit intervals" is false —
+  member (h, t, r) = (2, 2, 16) has rear tail
+  > 2 floor(T) (2/3)^16 > 3.4e19, so its x exceeds every listed
+  endpoint. The primary nonintegrality theorem survives: all
+  69431718702602833040578557 sparse-comb words at the m = 92 corner
+  cell have nonintegral fixed point (conductor prime 17218217 kills
+  the nonexceptional classes; exceptional progressions have
+  r >= 154 and die by certified fractional separation). Repair =
+  scope the interval sentence to the exceptional progressions.
   Map: shortcut T.
 tags: []
 sources: []
@@ -59,11 +61,11 @@ statement: |
   21'-certified ladder stall K >= q' -- L119), and Theorem 21'
   (L183); no input from SdW Lemma 7. The fixed-cell theorem itself
   consumes none of them. [map: shortcut T]
-status: proved
+status: refuted
 tier: 0
 depends_on: [L2, L229, L370]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-07-29T19:48:53Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -75,6 +77,12 @@ crossing-level expansion and the exact one-bit location, the
 conductor reduction to C_t + D_h z^r at p = 17218217, and the
 emptying of every exceptional progression by certified base floors
 and the r >= 145 tail guard.
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation|_refutation]]: Refutation of L573 as stated: the all-member consequence "every
+member's x lies in one of 25 unit intervals" is false — member
+(h, t, r) = (2, 2, 16) has rear tail > 1, so x = b_2 + tail
+exceeds n_2 + 1, the largest listed endpoint. The primary
+nonintegrality theorem is untouched.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality and primitivity certificates
 at p = 17218217, all 337650 exception-class certificates with
@@ -139,23 +147,37 @@ including the saturation fixture (all 35 words at (K,A) = (5,8) fail
 c = 1 closure and realize at c* = Delta = 13) and the twin controls
 (the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (2)).
 
-**Standing.** Proved at tier 0, author-recorded: every load-bearing
-step carries an author-side independent re-derivation and every
-recorded table reproduces byte-identically from the evidence, but no
-non-author audit exists. Enters the verify pool; the row warrants
-tier 1 only after independent fresh-context adversarial verification.
+**Standing.** Refuted as stated: the independent verify pass (docket
+#1, pinned commit 92e35f0) refuted the statement's all-member
+unit-interval consequence, re-verified by the commissioning front
+before this label moved ([_refutation.md](_refutation.md)). The
+primary nonintegrality theorem — the count, the modular sieve, the
+first exceptional representative at 154, and the exceptional
+enclosure — survived the independent pass's strongest attacks and its
+full forward-log permutation re-derivation (337650 classes recovered
+exactly); it is a surviving fragment, recorded not promoted. The
+statement's candidate-relevance clause also cites L575, itself now
+refuted as stated (its surviving caps are what the clause consumes —
+fragment survival is not a batch pass). The steward report's formal
+grading and the root countersign are pending; no tier is asserted.
 
 ## Roadmap
 
-- [x] The family excluded whole: conductor sieve + certified
-  fractional separation, all counts exact.
+- [x] The primary exclusion survived independent attack: conductor
+  sieve + certified fractional separation, counts and first
+  exceptional representative re-derived independently.
 - [x] Saturation and twin fixtures pass (the +1 is consumed at
   Delta | S; no transport to c* = Delta).
-- [ ] Independent adversarial audit (the verify pool; tier 1 gate).
+- [x] Independent adversarial audit returned: refuted-as-stated on
+  the all-member 25-unit-interval consequence
+  ([_refutation.md](_refutation.md)).
+- [ ] REPAIR (the successor statement): scope the interval sentence
+  to the exceptional progressions (r >= 154), restate the
+  candidate-relevance clause against L575's repaired fence, and
+  re-enter the verify channel as the restated whole.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
-  clears [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]'s
-  design fence first.
+  clears the repaired fence first.
 
 **Next:** nothing on this row itself moves the kill; the front's next
 swing is priced on

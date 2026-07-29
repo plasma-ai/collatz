@@ -1,0 +1,98 @@
+---
+name: g2_divergence/div/L582_finite_word_convergent_completion
+desc: |
+  L582 (finite-word convergent completion): every finite nonzero
+  parity word has an honest positive-integer completion to a power
+  of two -- the realizer is exact, (2^E - c_u)/3^O with E solving a
+  primitive-root congruence -- so every finite pd/reset/tame
+  transcript occurs on convergent orbits. Upgrades the door's
+  19/19 realizability probe to an all-words theorem; the brick
+  under the transport-depletion verdict. Map: T, shortcut clock.
+tags: []
+sources: []
+id: L582
+statement: |
+  Setting: positive shortcut orbit T(x) = (3x+1)/2 (x odd), x/2
+  (x even); the parity word of an orbit records x_j mod 2 before
+  each step. For a finite binary word u of length N with O >= 1
+  ones, put O(j) = #{i < j : u_i = 1} and the affine carry
+  c_u = sum over one-positions j of 3^{O-O(j)-1} 2^j, so that
+  following u maps x to T_u(x) = (3^O x + c_u)/2^N. CLAIM:
+  (i) gcd(c_u, 3) = 1 (the last one-position contributes 2^{j*},
+  every earlier one a positive power of 3);
+  (ii) ord_{3^O}(2) = 2*3^{O-1} = phi(3^O), i.e. 2 is a primitive
+  root mod 3^O;
+  (iii) hence there are arbitrarily large integers E with
+  2^E == c_u (mod 3^O), and for every such E with E >= N+2 and
+  2^E > c_u, the integer n_E = (2^E - c_u)/3^O is a positive
+  integer whose T-orbit realizes u, satisfies T_u(n_E) = 2^{E-N},
+  and therefore reaches 1;
+  (iv) consequently EVERY finite nonzero parity word is realized
+  by a positive-integer orbit that converges, and every D3/pd
+  certificate displayed inside u remains valid on the completion:
+  the tail 0^{E-N} (10)^inf places its first one at distance >= 2
+  from the cutoff, so every tail contribution to a D3 score inside
+  u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
+  coordinates; the bijection step cites L260(T1), tier 2]
+status: proved
+tier: 0
+depends_on:
+  - L260
+created: 2026-07-29T21:15:00Z
+updated: 2026-07-29T21:15:00Z
+---
+
+# g2_divergence/div/L582_finite_word_convergent_completion
+
+[[g2_divergence/div/_index|..]]
+
+[[g2_divergence/div/L582_finite_word_convergent_completion/_proof|_proof]]: Proof of L582: the carry-unit congruence, the primitive-root
+order induction (with the evenness step displayed), the
+bijection step through L260(T1), and the tail-score preservation
+of displayed pd certificates.
+
+[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]:
+Machine evidence for L582: exhaustive materialisation over all 502
+nonzero words of length 1..8 -- carry, discrete log over the 3-smooth
+order, realizer n_E, true T-orbit run with parity-word match,
+power-of-two endpoint, and convergence to 1 -- plus the primitive-root
+certificate at O = 3039. Exact integer arithmetic; exit 0 = green.
+
+***
+
+**Significance.** The realizability side of the
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+door's critical-mechanical-word fence, carried as a theorem for ALL
+words: any finite transcript of pd/reset-seed certificates, tame
+multiplier inequalities, depth and multiplier-peak witnesses, and exact
+branch realization occurs on an honest CONVERGENT positive-integer
+orbit — so no finite or local bound derived from such a transcript can
+prove the door's clause (iii) (SC_HIRC), and a proof must consume one
+fixed escaping integer at unbounded precision. This is the brick under
+the transport-depletion verdict on the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience]]
+route (its first-increment coupling test, answered NEGATIVE), and it
+upgrades the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction]]
+fence (iii)'s 19/19 realizability probe to an exhaustive statement.
+
+**Novelty, honestly.** No novelty is claimed. The parity-vector
+bijection is folklore (L260's own honesty clause records this); the
+primitive-root fact is classical; the completion-to-a-power-of-two
+construction is elementary and plausibly folklore in the 3x+1
+literature (Terras/Everett parity-vector results, Lagarias's surveys).
+The survey debt rides the roadmap below and is paid before any novelty
+language. What is corpus-new is only the exhaustive form replacing the
+recorded probe.
+
+## Roadmap
+
+- [ ] **Verify leg (staged):** fresh-context adversarial pass — the
+  proof is four short steps + one tier-2 citation; pool with the
+  owning front's next verify docket (the in-flight steward docket is
+  pinned to a commit that predates this claim and does not include it).
+- [ ] **Survey debt:** the parity-vector completion literature
+  (Terras 1976, Everett 1977 — "Iteration of the number theoretic
+  function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —
+  and Lagarias's surveys) read before any novelty language is added
+  here or at any consumer.
