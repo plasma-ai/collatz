@@ -35,7 +35,13 @@ carriers, neither stating it:
 [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]] (a
 different axis) and
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s zero-run
-dictionary (the periodic-word digit-ledger version).
+dictionary (the periodic-word digit-ledger version). The same seam read at
+the pd time scale is the exact reset law carried by
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience]]
+(machine evidence under that route): an fd stretch between consecutive pd
+times is one word-run event, and its endpoint arithmetic is the reset
+chain's transition — one identity at two time scales; a lemma minted for
+either route is the other's carrier.
 
 **Two consequences worth the mint.**
 

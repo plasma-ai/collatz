@@ -7,27 +7,35 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-07-29T13:57:35Z
+updated: 2026-07-29T17:35:00Z
 ---
 
 # calibration
 
-Current picture (through iteration 1's REVIEW):
+Current picture (through iteration 2's REVIEW):
 
-- **Whole own-thread iteration (9 seats)**: planned ceiling ~$340; recorded
-  ~$70–90 (PREPARE+SYNC+PLAN ≈ $7, ATTACK $24.88 recorded from the codex
-  rollout, CONVERGE+RESOLVE ≈ $33, REVIEW in progress ≈ $15–20). The plan
-  overestimated the detached seats by roughly 4x; the overrun direction was
-  depth, not padding — both CONVERGE and RESOLVE carried the problem further
-  (C1–C5, RES-1..4) inside their lines. Next PLAN prices: ATTACK ≤ $40,
-  CONVERGE ≤ $40, RESOLVE ≤ $40, attached seats ≈ $25 total, iteration
-  ceiling ≈ $150.
-- **Scout tranche**: $200 armed as ~3 scout iterations à $60 + wind-down.
-  No observed scout burn yet; recalibrate at first re-arm from its recorded
-  per-iteration cost.
-- **Leaf pricing floor** (two full iterations of own observed burn): with
-  ~$80/iteration observed, a leaf crew's minimum solve tranche prices at
-  ~$160 + wind-down + reserve → ~$220 floor; the iteration-2 wave should
-  price leaves at $220–350 depending on pose weight.
-- **Time**: ATTACK ran 73 minutes of its 2h ceiling; no step timed out; the
-  detached records were complete on first collection.
+- **Iteration 2 planned vs recorded**: planned ceiling ≈ $175
+  (ATTACK ≤ 40, CONVERGE ≤ 40, RESOLVE ≤ 40, REVIEW ≤ 25, attached rest
+  ≈ 30). Recorded: ATTACK $19.80 (76 min of 2h), RESOLVE ≈ $16 (~80 min),
+  CONVERGE ≈ $20 (inferred from the budget delta net of scout burn),
+  REVIEW ≈ $26–30 (heavy filing pass: mint + adoption docket + grave),
+  attached rest ≈ $15. Whole own-thread iteration ≈ $95–105 vs $175
+  planned — overestimate ~1.7x, better than iteration 1's 4x. The
+  overrun direction inside lines was again DEPTH (CONVERGE ran two extra
+  attack passes and self-superseded twice — spend per the attack charge,
+  booked as calibration): next PLAN prices ATTACK ≤ $30, CONVERGE ≤ $35,
+  RESOLVE ≤ $30, REVIEW ≤ $30 when a mint or adoption docket rides it
+  (≤ $20 otherwise), iteration ceiling ≈ $150.
+- **Scout burn, observed**: full-width iteration $105.93; defect-mitigated
+  width-5 ≈ $64; tranche $200 exhausted in ~2 iterations ($55.40 left,
+  ~$35 net of reserve). A re-arm should price a whole-iteration tranche at
+  ≈ $110–130/iteration (unpaced seeds burn wall-clock faster — sponsor
+  ruling — but per-iteration cost is the binding number).
+- **Leaf pricing floor**: own observed burn now ≈ $95–105/iteration →
+  two-iteration solve floor ≈ $200; the $250 cap priced for l566_rung
+  stands (low end + margin). Next wave: $250–350 per leaf.
+- **Verify steward pricing** (pool at governor, 4 claims): root's docket
+  #1 armed at $150 for 3 claims — price ours at ≈ $150–200 for 4 claims,
+  dependency-ordered (L571 → L302 chain inside it).
+- **Time**: no step timed out; ATTACK 76 min, RESOLVE ~80 min; detached
+  records complete on first collection both iterations.

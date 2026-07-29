@@ -167,6 +167,16 @@ without re-verification.
 
 ## Roadmap
 
+- [x] Adopted onto the owning front's working board at tier-0 standing,
+  with the price note of record: this row's target ({divergent and
+  cofinally tame} empty, via FLOOR) buys MORE than the frozen DIV face
+  needs — the H2 conjunct is unspent here, and the H2-restricted
+  alternative (the strict-candidate program on the
+  [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound
+  door]], clause (ii) carried by
+  [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]])
+  attacks a smaller cell with one more hypothesis in hand. Both prices
+  stand on the shelf; neither retires the other.
 - [x] The financing rows are live tier-0 filings with source
   provenance retained: L358 -> [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
   L382 -> [[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
