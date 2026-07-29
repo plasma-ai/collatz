@@ -45,6 +45,23 @@ cost — the width floor of 5 cannot go lower. The probe backlog is now
 deferred twice; the next PLAN funds it first or explicitly re-defers on the
 record.
 
+## Third fan-out telemetry (long-context seat cost — reprices SURVEY)
+
+Width-5 fan-out at the same pins, later in the branch's life (longer
+session context): agents ~43.2 min, 1.10M subagent tokens — agent burn
+stable — but the WHOLE SURVEY step landed ~$93 (vs ~$81 the first
+width-5 run): the orchestrator's seat-holding polls bill full context
+re-reads and grow with branch age (~$18 of polling + weave). Consequence
+realized: REVIEW's seat was left ~$4.7 under the $110 ceiling and could
+not grade; grading fell to COMMIT (allowed by the COMMIT canon, but the
+corpus filing deferred whole a SECOND time). Pricing rules derived:
+(1) price SURVEY at $95 all-in from now on; (2) the REVIEW line is a
+HARD FLOOR reserved before the fan-out is priced — if
+remaining-ceiling - SURVEY(95) - COMMIT(5.5) < REVIEW's need, shrink the
+iteration to a no-launch grade/file pass instead; (3) a filing-debt
+iteration (the current state) is exactly that no-launch pass: fund
+filing FIRST, fan out only if the ceiling still carries it whole.
+
 ## Step-budget doctrine applied
 
 When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
