@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-29T21:19:55Z
+updated: 2026-07-29T22:57:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -113,16 +113,13 @@ T-components. That exactness is also the obstruction: the orbit partition IS
 the component partition, and descent statistics project to undirected T-paths,
 so neither supplies an invariant the dynamics does not already carry.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is not "the two-defect family" -- it is the
-STRADDLE class. The one-shift generalisation of the two-shift cover closes
-96.1% of the r=2 unit-defect family at level 7, including 100% of the 107184
-configurations whose two seams both lie inside the common T/H window. The
-residual is 7357 configurations, 2514 of them straddles (seams on opposite
-sides of the window, so no single unit shift (2^p/3^q)^t brings both defect
-monomials under the conductor). Level 6's window is empty, which is why
-a_j = 1 levels with small q_{j-2} are the awkward ones. The shell's
-difficulty index is the SEAM COUNT r (r moved seams give exactly r+1
-collapse monomials), not the metric area.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
+opposite sides of the T/H window, where no single unit shift
+serves both defect monomials. The one-shift cover closes 96.1% of
+the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
+is closed per-configuration by the repaired L576 bridge's mixed
+X2 shift, audit pending. The shell's difficulty index is the seam
+count r (r + 1 collapse monomials), not the metric area.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/tight_groupoid_localization/_index|tight_groupoid_localization/]]:
 Open literature lead: the GGT grave's Ore leg (d) states its reopening

@@ -69,7 +69,181 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
 
-## 5.2 — 2026-07-29T15:37:05Z
+## 5.3 — 2026-07-29T17:48:15Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Central claim audited:** Theorem M with its net-flux formula — for ANY
+C*-algebra B on l^2(Z) whose P_+-commutators are compact, the compression
+b -> P_+ b P_+ mod compacts is a *-homomorphism into the Calkin algebra of
+the positive ray, so the index pairing of F = 2P_+ - 1 with K_1(B) is ONE
+group homomorphism K_1(B) -> Z, concretely the net flux
+index(P_+ w P_+) = #{n>0 : w(n)<=0} - #{m>0 : w^-1(m)<=0}, every involution
+pairing to zero — plus its consequence Corollary N (conditional on the
+child's Theorem O': the external-index survivor shape closes into the
+recorded D1-D3 obstruction). This is the fence the whole staged filing
+leans on (the lens amendment: externality never buys non-commutation; the
+pairing can never be the sign-consuming step).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) every leg of M re-derived by my own
+algebra: multiplicativity mod compacts via (1-P)b'P = (1-P)[b',P]; K_1 of
+the Calkin algebra = Z via the six-term sequence with K_*(B(H)) = 0; the
+pairing = index of the compression, definitionally; the net-flux
+kernel/cokernel identification for bijections with finite crossing sets
+(ker = span{e_n : n>0, w(n)<=0}, coker indexed by {m>0 : w^-1(m)<=0});
+involutions: the two defect sets literally coincide when w = w^-1, so
+index = 0 directly. (2) The two soft spots probed adversarially: (i) rcwa
+class transpositions have unbounded displacement but FINITE crossing sets
+(positive-slope affine pieces), so the pairing is defined and zero on them;
+a negative-slope involution like n -> -n has non-compact [P_+, W] and the
+pairing is undefined-not-false there — the filed prose's scope
+(compact-commutator algebras) covers this. (ii) The even/K_0 escape (ASS
+pairs (P_+, q) for non-diagonal q) needs P_+ - q compact, which
+[P_+, q]-compactness does not supply — and the staged prose scopes itself
+to "the P_+-index reading" throughout. No overreach found. (3) One
+computation re-run fresh by me from a digest-verified copy
+(45a2f8a9..., byte-equal to tmp/converge/new/functional_probe.py), my own
+output path, judged on printed output: M1 zero index on all 6
+cut-preserving unitaries, M2 index(u^k) = -k for |k| <= 3, three products
+additive, per-permutation table with the load-bearing rows — the three
+crossing swaps and both crossing G_5 class transpositions at crossings=2,
+index=0, stable across windows 64/128/256/512; output JSON byte-equal to
+the preserved artifact (4a0f7453...8bf2173). (4) The chain beneath M
+spot-checked at its sharpest points: Lemma A ([P_+,V_c] = 0, walked —
+T_c preserves sign of every nonzero integer, T_c(0) = 0); Theorem H's
+pairing normalization (P_+ u P_+ restricted to the positive ray is the
+unilateral shift, index -1); C2's periodicity kill (clopen => periodic mod
+2^a 3^b => both defect spaces infinite). (5) Both staged filings checked
+against the plan's write license (aadic lead sharpening + door Frontier
+honesty only; no walling, no grade change, no mint, no new entry, no
+one-object-card edit) and against the live target pages' anchor text —
+both anchors present verbatim; the door draft correctly strips the
+node-dir mention and keeps status open.
+
+Secondary claims spot-checked: C4's wording DOWNGRADE (Tr[P,u] = 0; the
+±1 quantity is Tr(u*P_+u - P_+)) confirmed by direct computation of the
+rank-one nilpotent e_1 (x) e_0*; RESOLVE's own new catch (CAPACITY §2(3)
+"rank two" -> rank one, [F,u] = 2[P,u]) confirmed; the promote drafts
+carry neither slip. Novelty facts: CONVERGE's corpus sweep terms verified
+against its record; RESOLVE's three-query web pass closes the literature
+item at web-indexed depth (MathSciNet-grade sweep named open). The
+odometer_full_group_boundary convergence is disclosed in the filed prose
+with the honest division (amenability message vs capacity number).
+
+Chain provenance: ATTACK (pin gpt-5.6-sol, exit 0, $13.74 — **pin + NOT
+VERIFIED**: the activity schema carries no served-model field and a
+bounded search of the sanctioned rollout-file fallback (~/.codex/sessions,
+worktree .codex) found no rollout in the 16:12–16:55Z ATTACK window;
+recorded per root directive 9FC86043), CONVERGE (claude-opus-5, matches
+pin), RESOLVE (claude-fable-5, matches pin); all three records stamped
+5.3. Both attack drivers re-ran byte-equal under CONVERGE and RESOLVE;
+all five drivers re-ran byte-equal under RESOLVE; this pass's fresh
+functional_probe re-run makes the third independent seat on Theorem M's
+evidence.
+
+**Fingerprint addendum (computed after all writes, 2026-07-29T18:20Z):**
+token `5ddabf95b197707462019484de740a7df94de562`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 5.4 — 2026-07-29T20:23:49Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Central claim audited:** the (UW)/(UT) unimodular Wronskian transport
+theorem (CONVERGE's C11, RESOLVE-confirmed, staged as promote/01) — for
+every unimodular pair of cells (Stern–Brocot neighbours, A_u K_v − A_v K_u
+= −1), the adjacent Wronskian W(w_u, w_v) = ρ(w_u)D(w_v) − ρ(w_v)D(w_u)
+is the positive {2,3}-monomial 2^x 3^b with (x,b) from an explicit
+descent, and at every mediant ρ(w_m)D(w_v) ≡ +2^x 3^{b+K_v},
+ρ(w_m)D(w_u) ≡ −2^{A_u+x} 3^b (mod D_m) — the hover coset of L568's
+RECURSIVE DOMAIN identified constructively at every rung with the sign
+resolved by parent side, plus the parent–mediant conductor coprimality
+corollary. This is the result the g2p front will lean on (the
+`rho_coset_identification` lead's named Upgrade), and it files as proved
+at tier-0 standing.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the whole proof re-derived by my
+own algebra — (L1) both cocycle laws (index split for ρ; cross-term
+cancellation for D); (L2) both descent laws (four-term expansions,
+factors 2^{E(x)} and 3^{|y|}); (L3) both floor identities including the
+determinant computations K_u A − A_u K = +1 and A K_v − A_v K = −1, both
+no-carry bounds (rK + i ≤ KK_u − K_v; sK + K_v − j ≤ KK_v − K_u − j), and
+the junction letter at i = K_u + 1; the descent's three branches (base
+K_u = K_v forces (1,1) by unimodularity, W = 2^{A_u}; A_v ≥ 1 always, so
+the t/s cells stay in range; unimodularity and the mediant relation
+re-checked for (t,v) and (u,s); termination by strict K_u + K_v
+decrease); (UT) from (L2) mod D_m with the sign from the subtraction
+side; D_m odd since A = A_u + A_v ≥ 1; and the coprimality corollary
+(common prime divides 2^x 3^{b+K_v}, but D ≡ ±1 mod 3 and odd). No gap
+found; RESOLVE's added coprimality corollary is exactly the repair the
+draft needed and is correct. (2) One computation re-run fresh by me from
+a digest-verified copy (sha256 b8e273bd… matching both the original and
+converge/MANIFEST.sha256), my own output path, judged on printed output:
+`tmp/review/rerun/ut_general.py` at the recorded bound 26 → 820/820 on
+all three assertions (UW exponents vs direct factorization; both UT
+congruences), AND at bound 24 → 694/694 (a sample the record never ran —
+an independent instance set). (3) The RESOLUTION spot-check (movement
+two's boundary check): `independent_occupancy.py` re-run fresh
+(digest fb986e54… matches resolve/MANIFEST.sha256) — pooled occupancy
+ALL cosets at D = 18659 (18/18), 58025 (100/100), 530417 (620+620→640/640
+pooled), non-target coverage = target coverage = 100% where nonempty,
+the 43/97 split reproduced as the lane tail — exactly as RESOLUTION R0
+records. (4) The co-load-bearing kill (C2, the vacuity of the P1
+coverage predicate) checked at its logic: a predicate satisfied by every
+unit residue at all 27 witness-bearing conductors discriminates nothing;
+the null control (1097/1097 non-targets covered at the identical rate)
+seals it; the third-implementation confirmation is (3) above. One
+honest scope note verified in the staged prose: the kill covers THIS
+boolean coverage predicate — a depth-stratified least-depth comparison
+(targets vs non-targets) was never run by any seat, and the staged
+obstruction record correctly claims no theorem against all defect-supply
+classifications (prose-judgment brick, reopening space left honest).
+(5) Tier honesty in both drafts checked: proved-statement language is
+tier-0 author-recorded throughout, no mint (L585–L586 untouched per the
+plan fence), no door walled, no front grade touched; the novelty scoping
+carries RESOLVE's bounded-search wording ("not found in a bounded
+search", never "novel"), (L3) cited as classical (BLRS/Reutenauer), and
+the in-tree novelty facts (C7 re-derivation ships nothing, C6's (5,3)
+degenerate witness, C9 triviality) are recorded in the chain and graded
+below in the post-mortem, not hidden.
+
+Chain provenance: ATTACK (pin gpt-5.6-sol, step row 277 exit 0, $11.34,
+empty metadata — **pin + NOT VERIFIED**, no served-model field, per the
+standing attribution rule), CONVERGE (claude-opus-5, matches pin),
+RESOLVE (claude-fable-5, matches pin); all three records stamped 5.4.
+The eleven load-bearing drivers ran under three seats (ATTACK authored
+four + audits, CONVERGE authored seven + reran all, RESOLVE reran all
+eleven digest-matched); this pass's two fresh re-runs make the fourth
+seat on ut_general and independent_occupancy.
+
+Secondary claims spot-checked: none refuted. CONVERGE's C2 vacuity
+verdict, C12/C13 rung-domain kill and indices (I = 1,1,4,4,48,112,32,
+1920 with the (149,94) factorization 7^3·30809·1765553·1009273943·
+353617911534038093791), and RESOLVE's R1/R4 certified surjectivity
+(depth ≤ 2 everywhere) are adopted at their recorded verdicts after the
+spot-checks above; the one inherited prose error (CONVERGE's "no factor
+below budget" at (149,94)) was already caught and corrected by RESOLVE
+(R2) — 7 | D is hand-checkable and confirms RESOLVE's reading.
+
+**Fingerprint addendum (computed after all writes, 2026-07-29T20:52Z):**
+token `8c3f82f961f3cfa089e474ea5c165f723a4c7664`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
 
 **Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
 

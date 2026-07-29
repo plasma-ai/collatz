@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T19:50:13Z
-updated: 2026-07-29T19:50:13Z
+updated: 2026-07-29T22:35:39Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes/evidence
@@ -20,7 +20,10 @@ updated: 2026-07-29T19:50:13Z
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/_index|cover/]]: ...
 
-[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/_index|mag2_census/]]: ...
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/_index|mag2_census/]]: The exhaustive magnitude-2 single-seam census at j = 3..8 with
+per-configuration verdicts and the kill-test fixtures (twin
+control, loophole cells, covariance); regenerates output/ when
+run. Exact integer arithmetic, deterministic.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/main.py|main.py]]: ...
 

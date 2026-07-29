@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T21:19:55Z
+updated: 2026-07-29T22:57:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -96,12 +96,13 @@ throughout.
 
 ***
 
-One map stands on this kill, open: the corner-window path, the
-formalization of the front's ranked door order as a single chain to
-the fall. The kill expects a long campaign, so the portfolio duty
-holds: genuinely distinct maps are welcome beside it -- a map through
-the new-arithmetic door directly, or through a reformulation -- and
-the gap docket of the map of record is the front's posed sub-problem
-set until a rival shortens the path. A one-map shelf is a young
-portfolio owing growth, per the map form's own law -- an invitation
-to author rivals, never a convention to imitate.
+Three end-to-end maps stand on this kill, open: the corner-window
+path (the map of record, the formalization of the front's ranked
+door order as a single chain to the fall), the S-unit ascent, and
+the return-time census. The kill expects a long campaign, so the
+portfolio duty holds: genuinely distinct maps and route studies are
+welcome beside them -- a map through the new-arithmetic door
+directly, or through a reformulation -- and the gap docket of the
+map of record is the front's posed sub-problem set until a rival
+shortens the path. The shelf grows by authored rivals, never by
+imitation of the incumbent's shape.

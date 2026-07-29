@@ -81,17 +81,19 @@ toward a global moving-target gcd bound.
    count r (r moved seams give exactly r + 1 collapse monomials),
    not the metric area. The two-distinct-unit-defect component's
    dossier ([[g0_cycles/L576_uniform_area2_exclusion/_index|L576]])
-   returned refuted-as-stated from its commissioned audit — Lemma SZ
-   underived, margins short by an exact 0.003433 — and is
-   open-in-repair with the exact spec on the door; the proposition
-   itself remains open and hit-free through j = 8. The sharpest pose
-   on this link is now the straddle class
-   ([[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|lead]]):
-   the one-shift cover closes 96.1% of the r = 2 family at j = 7
-   (100% of the 107184 in-window configurations), leaving 7357
-   residual configurations concentrated on the straddles (2514 of
-   2772 resist). The link flips to held when the repaired L576 and
-   L587 both hold verified tiers.
+   is CANDIDATE-REPAIRED, audit pending: after the commissioned
+   audit refuted the old bridge (Lemma SZ underived, margins short
+   by an exact 0.003433), Lemma SZ was re-derived at exact integer
+   predicates (49 q_{j+1} / 16 q_{j+1}) with every constant carrying
+   its integer witness; the repaired cover closes the whole family —
+   per-configuration verdicts on the full residual including all
+   2514 resisting straddles at j = 7 (the straddle instrument turned
+   out to be the mixed X2 = (1,0) shift already in the three-shift
+   cover); the straddle-class census stands on
+   [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|the
+   lead]]. Both halves of this link now hold candidate uniform
+   proofs at tier 0. The link flips to held when the repaired L576
+   and L587 both hold verified tiers.
 6. **Gap — area-3 ascent with the sign boundary explicit (owner:
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
    new_arithmetic door]]).** What must exist: a faithful collapse and
