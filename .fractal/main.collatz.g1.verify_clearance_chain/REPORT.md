@@ -18,6 +18,14 @@
   - `math/g1_tower/L579_bounded_recycling_exclusion/_proof.md`
   - `math/g1_tower/L579_bounded_recycling_exclusion/evidence/`
     (the complete code tree)
+  - `math/g1_tower/L428_shared_break_ledger/_index.md`
+  - `math/g1_tower/L428_shared_break_ledger/leads/record_margin_separation/_index.md`
+  - `math/g1_tower/L428_shared_break_ledger/leads/record_margin_separation/evidence/`
+    (the complete code tree)
+  - `math/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md`
+  - `math/g1_tower/L580_bounded_bank_sunit_exclusion/_proof.md`
+  - `math/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/`
+    (the complete code tree)
 - **Frozen context paths read:**
   - `math/lemmas.md`
   - `math/g1_tower/L379_break_rewrite_dissolved/_index.md`
@@ -42,6 +50,8 @@
   - `.fractal/main.collatz.g1.verify_clearance_chain/harness/L577/`
   - `.fractal/main.collatz.g1.verify_clearance_chain/harness/L578/`
   - `.fractal/main.collatz.g1.verify_clearance_chain/harness/L579/`
+  - `.fractal/main.collatz.g1.verify_clearance_chain/harness/L428_repair/`
+  - `.fractal/main.collatz.g1.verify_clearance_chain/harness/L580/`
 
 ## Independence
 
@@ -57,17 +67,20 @@
   printed `commit`.
 - The artifact was extracted by
   `git archive a5e5451d0d6605183beb2ce10b43ca6afa5ae0de | tar -x`,
-  and the fresh post-extraction listing printed the rooted L577, L578, and
-  L579 directories. SHA-256 values were printed for the frozen verifier
-  charter and both new claim cards. The working-tree copies of `math/` were
-  not used for adjudication.
+  and the fresh post-extraction listings printed the rooted L577, L578, L579,
+  and L428-repair directories. SHA-256 values were printed for the frozen
+  verifier charter and the adjudicated cards. The working-tree copies of
+  `math/` were not used for adjudication.
 - Passive inbox listings printed `[]` at EXECUTE entry and again at filing.
   There were no arrival UUIDs, and no inbox body was opened.
 - `fractal radio subs --json` printed `[]` at both checks. No subscription
   existed or was added.
-- Outbound findings were sent only after confirmation: UUID `51236B77` for
-  L577, `D62BD85A` for L578, and `1A81D908` for L579. Outbound reporting does
+- Outbound findings were sent only after the corresponding verdict was filed:
+  UUID `51236B77` for L577, `D62BD85A` for L578, `1A81D908` for L579,
+  `877694FD` for L428-repair, and `3B1FE6B6` for L580. Outbound reporting does
   not open the inbox.
+- The final priority-7 report-ready signal was sent after all five verdicts
+  and the batch ordering were filed, UUID `4F464D76`.
 
 ## L577 (a) Restatement
 
@@ -872,3 +885,525 @@ order parameters are controlled, with
 \(\alpha=\log_3(\log_23)\), treats the maximum with \(D_0\) separately,
 and either displays and proves the bank-floor constant or deletes that
 consequence.
+
+## L428-repair (a) Restatement
+
+The subject is the repaired statement surface on the open L428 card, not a
+proof of its missing divergent-side rate law.  For a positive shortcut-\(T\)
+orbit, let \(r\) range over maximal-odd-run anchors, let
+\(d_r=v_2(x_r+1)\), let \(e(r)=r+d_r\), and put
+\[
+ Q_r=D_3(x_{e(r)}).
+\]
+The repaired headline asserts the exact eventually-always equivalence
+\[
+ \forall V\ \exists K\ \forall k\ge K,\quad
+   \operatorname{pd}(k)\Longrightarrow v_2(x_k+1)>V
+\]
+if and only if
+\[
+ \forall W\ \exists R\ \forall\text{ pd anchors }r\ge R,\quad Q_r>W.
+\]
+The initial finite segment before the first anchor is fenced out only because
+both predicates are eventual.
+
+For consecutive anchors the hop identity
+\[
+ m_{k+1}2^{d_{k+1}+v_k}
+   =3^{d_k}m_k+(2^{v_k}-1)
+\]
+is read as the exact coset condition
+\[
+ d_{k+1}+v_k
+   =v_2(3^{d_k}m_k+2^{v_k}-1),\qquad
+ m_k\equiv3^{-d_k}(1-2^{v_k})
+       \pmod {2^{d_{k+1}+v_k}}.
+\]
+Thus the clearance is a global demand computed from the same anchor stream
+whose individual hops satisfy these cosets.
+
+The repaired card also asserts that the superseded condition “anchor depths
+tend to infinity” is strictly weaker than H1, on any anchor index set, and
+that the all-anchor reading fails in the opposite direction; it says both
+failures are machine-witnessed.  The cited ladder supplies two infinite
+run/gap schedules: increasing depths with gaps \(2i\), and alternating deep
+and depth-1 blocks with unit gaps.  The ladder expressly says that neither
+schedule is a \(T\)-orbit and that arithmetic realizability is open.
+
+## L428-repair (b) Checklist
+
+The following are the item-by-item verdicts against the frozen checklist.
+
+1. **“almost all” quietly upgraded to “all” — not-applicable.** The repaired
+   predicates are eventually-all predicates on explicitly named pd inventories;
+   no almost-everywhere premise occurs.
+2. **induction that presupposes termination — not-applicable.** The repair uses
+   block identities and suffix records, not induction on stopping time.
+3. **probabilistic or averaging heuristics presented as proofs —
+   not-applicable.** All displayed calculations are deterministic.
+4. **circular use of a statement equivalent to Collatz — pass for the repaired
+   algebra, failed dependency filed in part (e).** H1 is the property being
+   reformulated, not assumed to prove itself.  The open L527 conclusion is not
+   consumed.
+5. **exceptional sets dropped from density arguments — not-applicable.** There
+   is no density argument.
+6. **2-adic conjugacy misuse — true-for-the-shift is not
+   true-for-the-integers — finding.** The two old-depth countermodels are
+   admissible abstract parity/run schedules, but no positive integer orbit is
+   supplied.  Transporting their separation to the actual-orbit class is
+   exactly the missing realizability step.
+7. **finite verification (~\(2^{71}\)) cited as more than base-case coverage —
+   pass for the abstract schedules, finding for the card's coverage
+   sentence.** Closed-form tail inequalities make the two schedule statements
+   genuinely infinite; however, no finite or infinite computation in the
+   evidence establishes integer-orbit realizability.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit — finding.** The relaxed run/gap schedules are used to advertise
+   failed implications in the positive shortcut-\(T\)-orbit setting.  They
+   establish only failure of derivability from the selected structural laws.
+9. **Model-class transport instead of entailment — finding.** A countermodel in
+   the larger class of abstract depth schedules does not refute an implication
+   in the smaller class of realizable positive-integer orbits.  The ladder
+   itself names the missing entailment/realizability obligation.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — pass within the relaxed model.** The clearance formulas follow from
+    exact score differences for every block; they are not extrapolated from
+    400 cases.
+11. **Consequence sentences are claim surfaces — finding.** The card's
+    “strictly weaker” and “both failures are machine-witnessed” consequences
+    exceed the ladder's admitted scope.  In addition, “on any index set” is
+    incompatible with the next clause: on all anchors the card says the
+    forward implication fails, so that condition is incomparable rather than
+    strictly weaker.
+12. **Sequence quantifiers carry inventory bounds in the claim text —
+    finding.** The repaired \(Q_r\) predicate correctly names pd anchors, but
+    the old-depth warning says “on any index set” without distinguishing
+    all anchors from pd anchors or actual orbits from abstract schedules.
+13. **Reproducibility notes are claims — finding.** The frozen command reran
+    successfully and printed that the separations stand “over the structural
+    laws.”  That output does not reproduce the stronger actual-orbit wording
+    on the card.
+14. **Verdict words spelled in full — not-applicable to the frozen author
+    artifact.** It carries no verifier verdict.  This report uses the full
+    verdict word.
+15. **Certified-bracket functions fail loudly — not-applicable.** No capped
+    bracket or enclosure routine is used.
+16. **A harness leg with no failing input is decoration — finding for the
+    actual-orbit clause.** The author has genuine mutations for both abstract
+    schedule computations, but no leg can fail when THEOREM-U realizability is
+    absent.  The independent leg names the missing-seed/mantissa data as the
+    failing input and gives separate algebraic mutations for every retained
+    formula.
+
+The neighbouring ensemble-deduplication discipline is inapplicable.  Under
+the evidence-tests-each-clause discipline, the untested actual-orbit
+strictness sentence is a finding.
+
+## L428-repair (c) Weakest steps
+
+1. **The repaired H1 transfer.**  In a block with clearance \(Q_r\), a run
+   point of depth \(a\) is pd exactly when \(5a\ge Q_r\).  Every
+   positive-depth pd time pulls back to a pd anchor.  If an even exit is pd,
+   then \(Q_r=0\) and its owning anchor is pd as well.  Hence all sufficiently
+   late pd times lie in sufficiently late pd-anchor blocks.  The block's
+   minimum pd depth is \(0\) when \(Q_r=0\), and
+   \(\lceil Q_r/5\rceil\) otherwise.  Rescaling the bound by \(5\) proves
+   the equivalence of the two tending predicates.  No merely-unbounded
+   quantifier enters.
+2. **The coset conversion.**  The next mantissa is odd, so the left side of
+   THEOREM U has valuation exactly \(d_{k+1}+v_k\).  Equality gives the
+   valuation formula, and multiplication by the odd inverse of \(3^{d_k}\)
+   gives the congruence.  This is pointwise.  It identifies the hop data from
+   which the global clearance is computed; by itself it proves no rate law.
+3. **The record-margin countermodels.**  For blocks \(d_i=i,\ g_i=2i\),
+   \[
+   r_i={3(i-1)i\over2},\qquad S_{i+1}-S_i=3-6i<0,\qquad
+   Q_i=\max(0,3-i).
+   \]
+   Thus every late exit is depth-zero pd in the abstract schedule.  In the
+   alternating schedule \(d_i=i\) for odd \(i\), \(d_i=1\) for even \(i\),
+   and \(g_i=1\),
+   \[
+   Q_i=3i\quad(i\ {\rm odd}),\qquad
+   Q_i=3i+1\quad(i\ {\rm even}),
+   \]
+   while consecutive deep absolute scores differ by \(-2i\).
+   Consequently only the deep late anchors are pd and their minimum pd depth
+   is \(\lceil3i/5\rceil\).  These calculations are correct, but they take
+   place in the abstract schedule class.  No \(m_i\) sequence or positive
+   starting integer is produced.
+
+## L428-repair (d) Strongest attack
+
+The strongest attack is the model-class boundary in the card's own ladder.
+The L428 statement is set on positive shortcut-\(T\) orbits and says the
+old anchor-depth formulation is strictly weaker, with both implication
+failures machine-witnessed.  Yet the cited witness page states:
+
+- neither construction exhibits a \(T\)-orbit;
+- neither construction claims to;
+- realizing even the first schedule arithmetically imposes additional
+  divisibility constraints; and
+- the schedules establish only separation “over the structural laws.”
+
+This is fatal to the advertised strict logical relation on actual orbits.  A
+counterexample in a larger relaxed model proves that the selected structural
+laws do not entail the implication; it does not prove that the implication is
+false after restricting to realizable positive-integer orbits.  The forward
+schedule would in particular realize an H1 orbit, so promoting it to an actual
+witness would supply precisely the kind of divergent positive orbit not
+presently exhibited by the artifact.
+
+The frozen author command was rerun exactly:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/frozen/math/g1_tower/L428_shared_break_ledger/leads/record_margin_separation/evidence/main.py
+```
+
+It printed all 17 selected checks as `PASS`, reported
+`zero_clearance_blocks=298`, `depth0_pd_times=22350`, and
+`depth1_anchors=150`, and exited \(0\).  Its final scope sentence was
+“both separations stand ... over the structural laws.”  The output is
+preserved at
+`.fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/L428_author_record_margin_output.txt`.
+
+The structurally disjoint reproduction is
+`.fractal/main.collatz.g1.verify_clearance_chain/harness/L428_repair/main.py`.
+Its exact rerun command is:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_clearance_chain/harness/L428_repair/main.py \
+  --blocks 160 \
+  --saturation-hops 8 \
+  --output .fractal/main.collatz.g1.verify_clearance_chain/harness/L428_repair/results.json
+```
+
+Unlike the author's per-time arrays and reverse suffix recurrence, it uses
+closed block formulas and direct all-later-anchor comparisons.  The fresh run
+found zero formula failures, printed all twelve saturation skeletons
+\(2^N-1,2^N-3,2^N-5\) for \(N=32,64,128,256\), and reproduced the exact scope
+gap.  Its concrete failing inputs are: block \(3\) under
+\(g_i=2i-1\), block \(3\) with the threshold \(5a\) mutated to \(4a\),
+shallow block \(2\) when all anchors are mislabeled pd, block \(2\) when its
+depth \(1\) is mutated to \(2\), seed \(2^{32}-1\) when \(v_2(x+1)\) is
+mutated to \(v_2(x-1)\), and the first backward block when an abstract
+\((r,d,g)\) record is mislabeled an actual orbit despite its missing seed,
+values, and mantissas.
+
+The repaired \(Q_r\)-along-pd-anchors equivalence itself survived this attack.
+The false surface is the claim that the ladder's relaxed countermodels already
+establish strictness and both implication failures for the card's actual-orbit
+setting.
+
+## L428-repair (e) Dependencies
+
+The live dependency read was repeated from the parent branch's committed
+ledger at filing; no merge was performed.
+
+| Row | Live ledger reading | Classification for L428-repair |
+| --- | --- | --- |
+| L379 | `proved`, numeric ledger value `1`, no stale mark | Supplies THEOREM U and the cycle-only ledger identity.  The hop hypotheses and the pointwise coset conversion match. |
+| L378 | `proved`, numeric ledger value `1`, no stale mark | Supplies only the consecutive-deep zero law whose limited scope the repaired card now states correctly. |
+| L381 | `proved`, numeric ledger value `1`, no stale mark | Supplies the general cofactor/LOCK context with the stated \(2Em_B\le X_f\) fence.  The one-hop gcd consequence also follows directly from THEOREM U. |
+| L577 | `proved`, numeric ledger value `0`, no stale mark | Batch-internal and load-bearing for the closed clearance, pd criterion, recursion, and H1 transfer.  Under the binding whole-row rule it fails because L577's verdict in this report is **refuted-as-stated**.  Under the requested fragment reading, L577(B), the inclusive recursion formula in (C), and (E) survived; only the false exclusivity consequence is unused here. |
+| L579 | `proved`, numeric ledger value `0`, no stale mark | Batch-internal and consumed by the “first fragment in hand” sentence.  The whole-row rule fails because L579's verdict here is **refuted-as-stated**.  Under the fragment reading, its bounded-\((g,m)\)-tail exclusion survived; the false asymptotic consequence is not needed by L428's qualitative sentence. |
+| L527, L427 | open identification/positioning targets | Neither open conclusion is assumed. |
+
+Thus the strict batch-internal dependency reading fails twice.  The
+fragment-level reading preserves the core repaired equivalence but cannot
+repair the independent model-class overclaim in the record-margin sentence.
+
+## L428-repair Verdict
+
+**refuted-as-stated.**  The exact equivalence between H1 and
+\(Q_r\to\infty\) along pd anchors, with the eventual initial-segment fence,
+survived independent re-derivation.  The pinned repair nevertheless says that
+old anchor-depth formulations are strictly weaker and that both implication
+failures are machine-witnessed in its positive-orbit setting.  Its own ladder
+admits that both witnesses are only abstract schedules, not \(T\)-orbits, and
+that their arithmetic realizability is open.  Moreover, both batch-internal
+premises L577 and L579 failed as whole rows.  A correct repair limits the
+record-margin statement to non-entailment over the stated abstract schedule
+laws (and says the actual-orbit relation remains open), or supplies the missing
+realizability theorem, while citing repaired versions of the two failed rows.
+
+## L580 (a) Restatement
+
+For consecutive anchors write
+\[
+ x_r+1=2^d m,\qquad
+ m'2^{d'+g}=3^d m+(2^g-1),
+ \qquad d,d',g\ge1,
+\]
+with odd endpoint mantissas.  Conditional on the cited qualitative Evertse
+finiteness theorem for nondegenerate projective \(S\)-unit equations, L580
+asserts two exclusions on a divergent positive shortcut-\(T\) orbit.
+
+1. For each fixed \(M\), only finitely many single hops have both endpoint
+   mantissas at most \(M\).  Hence sufficiently late low-bank anchors are
+   isolated, the complementary anchors have lower density at least \(1/2\) in
+   all-anchor index, and the anchor mantissas have infinite limsup.
+2. For each fixed \(M,K\), only finitely many pairs of anchors with both
+   endpoint mantissas at most \(M\) are separated by at most \(K\) hops.
+   Thus, if low-bank anchors recur infinitely often, the hop distances between
+   consecutive such returns tend to infinity.
+
+For leg (a), a fixed endpoint pair gives the four-term equation
+\[
+ m3^d+2^g-m'2^{g+d'}-1=0.                         \tag{1}
+\]
+For a \(W\)-hop bridge put
+\[
+ a_i=d_{i+1}+g_i,\quad A_i=\sum_{j<i}a_j,
+ \quad D_i=\sum_{j=i}^{W-1}d_j.
+\]
+Iteration gives
+\[
+ m_W2^{A_W}=m_0 3^{D_0}+
+   \sum_{i<W}(2^{g_i}-1)2^{A_i}3^{D_{i+1}},       \tag{2}
+\]
+whose expanded \(2W+2\)-term equation contains only the endpoint mantissas.
+The claimed place set is generated by \(2,3,m_0,m_W\); the proof claims no
+proper subsum vanishes and that labelled projective term ratios recover every
+\(d_i,g_i\).  Pairwise distinct values on a divergent orbit then convert
+finitely many exponent words into finitely many visits.
+
+The imported theorem is consumed only as a published result; its proof is not
+part of this audit.  The card additionally makes an auditable source-carriage
+claim: its source line says a frozen-copy SHA-256 is recorded in `_proof.md`.
+The result is explicitly qualitative and ineffective, per fixed \(M,K\), with
+no conclusion \(m_r\to\infty\), no clearance comparison, and no transfer from
+all anchors to the pd substream.
+
+## L580 (b) Checklist
+
+The following are the item-by-item verdicts against the frozen checklist.
+
+1. **“almost all” quietly upgraded to “all” — not-applicable.** The theorem
+   gives a finite exceptional prefix for each fixed parameter choice and its
+   consequences retain that quantifier.  The density conclusion follows from
+   eventual absence of adjacent low anchors, not from an almost-everywhere
+   premise.
+2. **induction that presupposes termination — pass.** The induction proving
+   (2) is on the fixed finite bridge width \(W\), with the one-hop identity as
+   base and no stopping-time assumption.
+3. **probabilistic or averaging heuristics presented as proofs —
+   not-applicable.** The reduction and all consequences are deterministic.
+4. **circular use of a statement equivalent to Collatz — pass for the
+   reduction, failed dependency filed in part (e).** No H1 conclusion is
+   assumed.  Divergence is a named hypothesis and is used only for the
+   visit-once fact.
+5. **exceptional sets dropped from density arguments — pass.** Removing the
+   finite prefix changes no lower asymptotic density.  A binary tail with no
+   two adjacent low anchors has at least one high anchor in every adjacent
+   pair, giving lower density at least \(1/2\).
+6. **2-adic conjugacy misuse — true-for-the-shift is not
+   true-for-the-integers — not-applicable.** The valuation ladder is applied
+   to an integer equation satisfied by actual anchor chains; no conjugacy or
+   shift-model transport occurs.
+7. **finite verification (~\(2^{71}\)) cited as more than base-case coverage —
+   pass.** The author computation is labelled an evidence harness, while the
+   infinite finiteness statements are derived from the imported theorem.  No
+   finite orbit bound is promoted to a proof.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit — not-applicable.** The argument embeds actual anchor equations into
+   a larger \(S\)-unit solution set; finiteness of that larger set validly
+   implies finiteness of its actual-orbit subset.
+9. **Model-class transport instead of entailment — pass.** The only enlarged
+   class is the labelled nondegenerate \(S\)-unit solution class.  The proof
+   checks that every relevant anchor word maps into that class and consumes a
+   finiteness statement for the larger class, the correct implication
+   direction.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — pass.** The place set and term count are fixed only after fixing endpoint
+    mantissas and \(W\).  The proof then takes a finite union over
+    \(m_0,m_W\le M\) and \(1\le W\le K\).  It claims neither an effective nor
+    a uniform cutoff as \(M,K\) vary.
+11. **Consequence sentences are claim surfaces — finding.** The mathematical
+    consequences in (a) and (b) survive re-derivation, but the source line's
+    consequence “frozen copy sha256 verified at import: see `_proof.md`” is
+    false in the pinned artifact: the proof has no hash and the archive has no
+    copy of the cited 1984 paper.
+12. **Sequence quantifiers carry inventory bounds in the claim text — pass.**
+    Leg (a) ranges over consecutive anchor hops for fixed \(M\); leg (b) over
+    all endpoint pairs for fixed \(M,K\); the return-distance conclusion
+    quantifies over the low-bank subsequence.  Divergence is present exactly
+    where visit-once is needed.
+13. **Reproducibility notes are claims — finding.** The author evidence command
+    reran with the recorded coverage counts, but the independently searchable
+    frozen artifact does not contain the promised SHA-256 in `_proof.md` or a
+    frozen 1984 source copy.  The only occurrence of the promise is on the
+    card itself.
+14. **Verdict words spelled in full — not-applicable to the frozen author
+    artifact.** It carries no verifier verdict.  This report uses the full
+    verdict word.
+15. **Certified-bracket functions fail loudly — not-applicable.** Neither the
+    proof nor its evidence relies on a capped enclosure or certified-bracket
+    routine.
+16. **A harness leg with no failing input is decoration — finding for source
+    carriage, pass for the arithmetic legs.** The author's arithmetic mutations
+    do fire, but it has no leg for the promised frozen-copy hash.  The
+    independent harness names witnesses for reversed carry, omitted positive
+    depths, a corrupted prefix exponent, swapped projective coordinates,
+    omitted endpoint primes, and the wrong \(x-1\) valuation; its source leg
+    would fail if a frozen Evertse-1984 carrier and its matching SHA-256 in
+    `_proof.md` were present.
+
+The neighbouring ensemble-deduplication discipline is inapplicable.  Under
+the evidence-tests-each-clause discipline, the uncaptured source-carriage
+sentence is the failed clause.
+
+## L580 (c) Weakest steps
+
+1. **Imported theorem and place sets.**  Evertse's Theorem 1, specialized to
+   \(K=\mathbb Q\) and its \((1,0,S)\)-admissible case, gives finitely many
+   projective solutions to a fixed labelled linear equation in nonzero
+   \(S\)-units when no proper nonempty subsum vanishes.  For (1),
+   \(S=\{\infty,2,3\}\cup\{p:p\mid mm'\}\).  For (2), only primes dividing
+   \(2\cdot3\cdot m_0m_W\) occur.  These are finite after the endpoints are
+   fixed, and the coordinate count is fixed after \(W\) is fixed.  The cited
+   theorem therefore has the needed mathematical scope.
+2. **One-hop nondegeneracy.**  In (1), \(m3^d\) and \(-1\) are odd while the
+   other terms are even.  Opposite-sign two-term cancellations would require
+   \(m3^d=m'2^{g+d'}\), \(m3^d=1\), \(2^g=m'2^{g+d'}\), or \(2^g=1\), each
+   impossible using \(d,d',g\ge1\).  A zero three-term subsum would leave a
+   zero singleton.  Thus every relevant four-term solution is nondegenerate.
+   The fixed `-1` coordinate selects one representative of each projective
+   class, and the labelled powers recover \(d,g,d'\).
+3. **Bridge identity and nondegeneracy.**  Multiplying the first \(W-1\) bridge
+   identity by \(3^{d_{W-1}}\) and substituting the last hop proves (2).  In
+   its expanded sum exactly \(3^{D_1}\) and \(-m_0 3^{D_0}\) are odd.  The
+   remaining valuations occur in the strict order
+   \[
+   g_0<A_1<A_1+g_1<A_2<\cdots<A_{W-1}+g_{W-1}<A_W,
+   \]
+   since every intervening depth is positive.  A zero subsum with one odd
+   term fails by parity; one with no odd terms has a unique least valuation;
+   one with both would have a nonempty zero complement with none.  Hence no
+   proper subsum vanishes.
+4. **Recovery and orbit count.**  With labelled positive terms \(P_i\) and
+   negative carry terms \(N_i\), the projective ratios
+   \(N_i/P_i=2^{g_i}\), \(P_{i+1}/N_i=(2/3)^{d_{i+1}}\), and the two endpoint
+   ratios recover the complete exponent word.  A fixed word and \(m_0\) fix
+   the source anchor \(2^{d_0}m_0-1\); pairwise distinctness on a divergent
+   orbit permits at most one visit.  Finite unions over the bounded endpoint
+   and width inventories finish both legs.
+
+## L580 (d) Strongest attack
+
+The strongest mathematical attack targeted vanishing proper subsums and loss
+of exponent information under projectivization.  It failed.  Positivity of all
+depths and gaps is load-bearing: if \(d=d'=0,m=m'=1,g=1\), the mutated
+four-term list \([1,2,-2,-1]\) has the proper zero subsum \(2-2\).  Under the
+stated positive hypotheses, the parity census and strict valuation ladder
+exclude every subsum type.  The labelled projective ratios are invariant under
+common scaling and determine all exponents, so projectivization loses no word
+information.  The primary NUMDAM copy of Evertse's 1984 paper was also read:
+Theorem 1 has precisely the needed fixed-field, finite-place, fixed-coordinate,
+nondegenerate projective finiteness specialization.  This audit does not
+purport to re-prove that published theorem.
+
+A separate reproducibility attack succeeded.  The frozen card's citation says
+that a frozen copy was SHA-256 verified and that the hash appears in
+`_proof.md`.  A search of every frozen byte found only that sentence; the proof
+contains neither a hash nor a carrier path, and the archived library has no
+copy of the 1984 article.  For comparison only, the independently fetched
+NUMDAM PDF used in this audit has SHA-256
+`5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`.
+That post-pin scratch download cannot satisfy a frozen-artifact promise.
+
+The frozen author evidence was rerun exactly:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/frozen/math/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/main.py \
+  .fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/L580_author_evidence_results.json
+```
+
+It exited \(0\), reported zero failures in seven base legs, fired all four
+mutations, and printed `bridge_windows=1650930`, `hops=334324`, and
+`saturation_members=513`.  Its output is preserved at
+`.fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/L580_author_evidence_output.txt`.
+
+The structurally disjoint reproduction is
+`.fractal/main.collatz.g1.verify_clearance_chain/harness/L580/main.py`.  Its
+exact rerun command is:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_clearance_chain/harness/L580/main.py \
+  --d-max 3 \
+  --g-max 3 \
+  --endpoint-m-max 63 \
+  --source-m-cap 1000000 \
+  --bridge-w-max 3 \
+  --saturation-hops 6 \
+  --frozen-root .fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/frozen \
+  --output .fractal/main.collatz.g1.verify_clearance_chain/harness/L580/results.json
+```
+
+Unlike the author's forward orbit harvesting and direct bit-mask enumeration,
+this harness generates valid chains backward from endpoints and exponent
+words, checks proper subsums by a meet-in-the-middle algorithm, and recovers
+words from rational projective ratios after multiplying every coordinate by
+\(35\).  The accepted run generated 139, 187, and 284 chains at widths 1, 2,
+and 3, respectively, with zero arithmetic failures.  It exercised all twelve
+required saturation skeletons \(2^N-1,2^N-3,2^N-5\) for
+\(N=32,64,128,256\).  The six concrete mathematical failing inputs are printed
+in its output; the source-carriage mutation is a frozen Evertse-1984 file
+together with its actual SHA-256 in the proof, which would make the
+missing-carrier check fail.  The
+printed output is preserved at
+`.fractal/main.collatz.g1.verify_clearance_chain/tmp/execute/L580_independent_harness_output.txt`.
+
+Thus the reduction to the imported theorem survived, but the card's frozen
+source-carriage claim did not.
+
+## L580 (e) Dependencies
+
+The live dependency read was repeated from the parent branch's committed
+ledger at filing; no merge was performed.
+
+| Row/source | Live reading | Classification for L580 |
+| --- | --- | --- |
+| L379 | `proved`, numeric ledger value `1`, no stale mark | Supplies THEOREM U.  Its positive carry and all hop-domain hypotheses match both reductions. |
+| L29 | `proved`, numeric ledger value `1`, no stale mark | Part (i) supplies pairwise distinct values on a divergent orbit, exactly at the visit-once step. |
+| L577 | `proved`, numeric ledger value `0`, no stale mark | Batch-internal citation for transporting THEOREM U to this anchor stream.  Under the binding whole-row rule it fails because L577 is **refuted-as-stated** here.  Under the requested fragment reading, L577(D) survived and is sufficient. |
+| L579 | `proved`, numeric ledger value `0`, no stale mark | Batch-internal comparison for the “strictly strengthens” consequence.  The whole-row rule fails because L579 is **refuted-as-stated** here; its qualitative bounded-tail exclusion in (iv) survived and the comparison itself remains correct. |
+| L376 | `proved`, numeric ledger value `1`, no stale mark | Positioning only.  Its \(u=1\) fenced return exclusion is not used to prove either S-unit leg. |
+| L381 | `proved`, numeric ledger value `1`, no stale mark | Positioning only.  Its exceptional-fiber result is not used to prove either S-unit leg. |
+| Evertse 1984, Theorem 1 / Corollary 1 | Published import, not a ledger row | The original theorem statement was checked from the cited NUMDAM paper.  Fixed field, finite places, fixed coordinate count, nonzero terms, projective form, and absence of proper zero subsums all match.  The paper's proof was not audited. |
+
+The strict batch-internal dependency check therefore fails even though the
+specific L577(D) and L579(iv) fragments consumed by the mathematics survived.
+Independently, the pinned source-carriage note fails its own reproducibility
+check.
+
+## L580 Verdict
+
+**refuted-as-stated.**  Conditional on the cited Evertse theorem, the two
+S-unit reductions, both nondegeneracy arguments, both place sets, exponent-word
+recovery, visit-once use, and mathematical consequences survived the strongest
+attacks.  The pinned card nevertheless makes a false frozen-source claim: the
+promised SHA-256 is absent from `_proof.md` and no cited 1984 copy is carried by
+the frozen artifact.  Its strict batch-internal L577 and L579 dependencies also
+fail as whole rows.  Minimal repair is to carry the cited source and record its
+verified hash (or delete the frozen-copy assertion), then cite repaired
+statements of the two surviving fragments.
+
+## Batch ordering
+
+The docket was verified in the binding dependency order:
+
+1. L577 — **refuted-as-stated**;
+2. L578 — **refuted-as-stated**;
+3. L579 — **refuted-as-stated**;
+4. L428-repair — **refuted-as-stated**;
+5. L580 — **refuted-as-stated**.
+
+There is no batch citation cycle.  L577 was adjudicated before every row that
+cites its anchor-stream legs; L579 was adjudicated before L428-repair and L580
+used its qualitative exclusion.  Under the binding whole-row rule, those
+internal citations do not pass because the cited rows did not pass.  For the
+commissioner's requested dual reading, the specific fragments actually used by
+later mathematics did survive: L577(B), the inclusive formula in L577(C),
+L577(D), L577(E), and L579(iv).  Those fragment-level survivals do not erase
+any row's independent as-stated finding.

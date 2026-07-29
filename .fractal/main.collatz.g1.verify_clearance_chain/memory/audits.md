@@ -9,6 +9,92 @@ updated: 2026-07-29T18:30:58Z
 
 # audits
 
+## claude-fable-5 — 2026-07-29T20:14:01Z — 14.3
+
+**Central product:** the L428-repair and L580 sections of
+`$NODE_DIR/REPORT.md` ((a)–(e) and verdicts, both `refuted-as-stated`), the
+closing `## Batch ordering` section completing the five-row report, the
+tracked harnesses `harness/L428_repair/` and `harness/L580/`, the findings
+radioed to the commissioning parent (outbound UUIDs `877694FD`, `3B1FE6B6`),
+and the priority-7 report-ready signal (outbound UUID `4F464D76`) with all
+five verdicts in the subject.
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+from artifacts fresh:
+
+- Contract check: the report now carries exactly the 33 mandated level-2
+  headings in docket order, closing with `## Batch ordering`; both new (b)
+  checklists file all sixteen items mapping 1:1 onto the frozen charter's
+  sixteen bullets (counted fresh from `git show <pin>:wiki/nodes/verify.md`);
+  verdict words spelled in full (fifteen `refuted-as-stated`, no
+  abbreviation); no tier word anywhere (scan clean); Header and Independence
+  complete, and all six outbound sends (five priority-8 findings, one
+  priority-7 report-ready) exist in `fractal radio sent` with matching
+  subjects, priorities, and UUIDs. Inbox 0 total at every listing;
+  subscriptions empty; no merge commit on the branch.
+- The L428-repair verdict's dispositive exhibit reproduces on my own routes,
+  disjoint from both the author's and EXECUTE's code. Textual: `git show` at
+  the pin (never the extraction) confirms the card's warning sentence
+  ("…on any index set — is strictly weaker than H1 … both failures are
+  machine-witnessed") and the ladder's own admission ("Both constructions
+  refute **inferences** over schedules. Neither exhibits a `T`-orbit and
+  neither claims one … What they establish is that over the structural
+  laws…"), so the actual-orbit strictness overclaim stands on committed
+  bytes. Arithmetic: my definition-direct schedule computation at
+  `tmp/audit/audit_14_3_checks.py` (fresh run, output read) verified every
+  quoted formula — r_i = 3(i−1)i/2, Q_i = max(0, 3−i), ΔS = 3−6i on schedule
+  1 (52 trusted depth-0 pd exits past block 2), Q_i = 3i / 3i+1 on schedule
+  2 with shallow anchors eventually non-pd and the leg-(E) 5a >= Q criterion
+  consistent — and its gap-mutation control broke the formula (not
+  decoration).
+- The L580 verdict's dispositive exhibit reproduces on my own route:
+  `git show <pin>` prints the card's source line promising "(frozen copy
+  sha256 verified at import: see _proof.md)"; a fresh 64-hex grep over every
+  file of the frozen L580 tree printed nothing; and `git ls-tree -r` at the
+  pin shows the diophantine library carries Evertse 2014/2023 and
+  Evertse–Schlickewei–Schmidt 2002 but no 1984 Compositio paper. The
+  false-source-carriage finding stands on committed bytes.
+- Report-killer hunt: (1) every claimed attack IS exhibited — both
+  dispositive exhibits reproduced above; (2) no decoration — both harnesses
+  re-ran fresh at their exact recorded commands (outputs read: L428 zero
+  algebraic failures, twelve saturation skeletons, six named mutation
+  failing inputs matching the report's list; L580 chain counts 139/187/284,
+  610 projective tuples, twelve skeletons, six named mutation failing
+  inputs, citation-carriage leg printing `promised_on_card=true`,
+  `sha256_values_in_proof=[]`, `missing_promised_carrier=true` with its
+  would-fail input named).
+- (e) checks: my own tail-column parse of
+  `git show main.collatz.g1:math/lemmas.md` matches the report's tables
+  (outside load-bearing rows at numeric value 1; docket rows at 0; L428
+  open); parent head `3ec9fe34b2b56ee0f835951dd44ffe1f04e273ed` matches
+  EXECUTE's recorded read; the dual whole-row/fragment reading is filed for
+  the batch-internal L577/L579 citations exactly as the commissioning terms
+  require.
+- Scope check against the 14.3 plan: deliverables landed whole; fences held
+  (tracked modifications are REPORT.md and node memory only; untracked
+  additions are the two harness directories and the plan file; no edit
+  outside the node tree, no merge, no subscription, no inbox read).
+- Named robustness note, non-blocking (no label is false): the L580
+  harness's recorded rerun command points `--frozen-root` at the untracked
+  scratch extraction `tmp/execute/frozen`, and its README does not itself
+  restate the `git archive` recreation command (it is recorded in the
+  report's Independence section and in RECORD.md). The command reproduced
+  fresh at audit time; a future grader on a clean clone must compose the two
+  recorded commands.
+
+**Fingerprint (audited-state token, recorded after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash, correct
+here: every 14.3 change lives under the node tree or the memory wiki, both
+excluded, so the corpus claim-bearing surface is untouched, as the fences
+require. Exact command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_clearance_chain/.fractal/main.collatz.g1.verify_clearance_chain/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_clearance_chain/.fractal/main.collatz.g1.verify_clearance_chain/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## claude-fable-5 — 2026-07-29T19:23:28Z — 14.2
 
 **Central product:** the harness-tracking repair (keeper harnesses relocated
