@@ -1,0 +1,30 @@
+---
+name: isolation
+desc: Isolation-blind check records per iteration (merge-base baseline, pin, clean state, subscriptions) for the report's independence section.
+tags: []
+sources: []
+created: 2026-07-30T21:43:38Z
+updated: 2026-07-30T21:43:38Z
+---
+
+# isolation
+
+Baseline recorded at iteration 67.1 (first iteration). Every later PREPARE
+re-runs these commands and compares against the literal values here; any
+mismatch is an ISOLATION BREACH (fail-loud, radio parent, no repair).
+
+- **Merge-base baseline** (`git merge-base HEAD main.collatz.g0`):
+  `f599dd371ed6ffdf1770f38837add4c962064b94`
+- **Frozen pin** (`git cat-file -e f5846e4a723a0204af3de740b1ea7deb75f726ec`):
+  resolves (exit 0) — all lot reads via `git archive` from this commit, never
+  a working tree.
+- **Committed-clean**: `git status` shows only the node's own untracked
+  `.fractal/main.collatz.g0.verify_pool6/` scaffold (present in the seed
+  snapshot); no `MERGE_HEAD`, no conflict markers;
+  `git log --merges main.collatz.g0..HEAD` prints nothing.
+- **Subscription table**: EMPTY at 67.1 (`fractal radio subs` — header row
+  only, nothing auto-wired, nothing to unsubscribe).
+- **Inbox at 67.1**: 0 unread, 0 total — no arrivals to log by UUID yet; seal
+  held.
+
+***
