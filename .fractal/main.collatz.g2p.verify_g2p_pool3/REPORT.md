@@ -3,9 +3,9 @@
 - **Vehicle:** `main.collatz.g2p.verify_g2p_pool3`
 - **Branch:** `main.collatz.g2p.verify_g2p_pool3`
 - **Pinned commit:** `bfee10d38d829b5326df0e757213070aea9bde8d`
-- **Verification order:** L571 first; L584, L581, and the
-  `rung_transfer_break` lead remain pending. When reached, L584 precedes L581
-  because L581's corollary consumes L584 Theorem C.
+- **Verification order:** L571 was verified first and L584 second. L581 and
+  the `rung_transfer_break` lead remain pending. L584 precedes L581 because
+  L581's corollary consumes L584 Theorem C.
 - **Frozen pages/code read for Lot 1:**
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md`
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md`
@@ -13,18 +13,34 @@
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py`
   - `math/g0_cycles/L167_marf_no_decrease_certificate/_index.md`
   - `math/g0_cycles/L167_marf_no_decrease_certificate/_proof.md`
+- **Frozen pages/code read for Lot 2:**
+  - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
+  - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/`
+    (the index, all four Python legs, driver, and committed output)
+  - `math/wall/wallb/d1/L261_cf_ladder/_index.md` and `_proof.md`
+  - `math/g2_divergence/z/L363_rotation_constant_budget/_index.md` and
+    `_proof.md`
+  - `math/g2_divergence/z/L346_balanced_word_kill/_index.md`, `_proof.md`,
+    and `lemma_package.md`
+  - `math/wall/strips/L320_pinch_width_classification/_index.md` and
+    `_proof.md`
+  - `math/g2_divergence/z/L362_zk_fence_sentence/_index.md` and `_proof.md`
+  - `math/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index.md`
+    and `_proof.md`
 
 Every listed artifact was extracted with `git archive` from the pin. No target
-file was read from a working tree. L167 was read only to audit the one
-load-bearing import that L571 declares.
+file was read from a working tree. L167 was read only to audit L571's import;
+the six extra rows were read only to audit L584's interfaces and dependencies.
 
 ## Independence
 
 1. **Committed base/no merge.** At the pre-filing snapshot,
-   `git status --short --branch` printed the branch header and only
-   `?? .fractal/main.collatz.g2p.verify_g2p_pool3/`; there was no tracked
-   project diff. `git rev-parse -q --verify MERGE_HEAD` printed no object and
-   the explicit wrapper printed `MERGE_HEAD=NONE`.
+   `git status --short --branch` printed the branch header, three modified
+   node-local report/memory files, and node-local untracked plan/harness paths,
+   all below `.fractal/main.collatz.g2p.verify_g2p_pool3/`; there was no
+   project diff outside the verifier seed. `git rev-parse -q --verify
+   MERGE_HEAD` printed no object and the explicit wrapper printed
+   `MERGE_HEAD=NONE`.
    `git log --merges main.collatz.g2p..HEAD` printed no commit. The node seed is
    the spawner-created, as-yet-uncommitted verification surface; no `math/`,
    `wiki/`, `helm/`, `lean/`, or `tools/` path changed.
@@ -42,20 +58,28 @@ load-bearing import that L571 declares.
    .fractal/main.collatz.g2p.verify_g2p_pool3/tmp/execute/frozen`.
    It printed 15 files. For each extracted file, `git hash-object` agreed with
    `git rev-parse PIN:path`; all 15 comparison lines printed `MATCH`.
+   Lot 2 was independently extracted with
+   `git archive bfee10d38d829b5326df0e757213070aea9bde8d
+   math/g2_divergence/z/L584_canonical_word_values_form_all_scale | tar -xf -
+   -C .fractal/main.collatz.g2p.verify_g2p_pool3/tmp/execute/frozen`.
+   Its nine target-file SHA-256 values are preserved in
+   `tmp/execute/l584_sha256.txt`; the card's frozen Git blob is
+   `2bfa9911735c9590103019a367bfb8341481c186`. The cited interfaces were
+   extracted in the same archive-only manner.
 
 The PREPARE template also contained the older resolving ancestor
 `f372071c8d662b6387106d16d5453362d52dcf81`. The mission, `HEAD`, the
 merge-base, and the quoted card text all select `bfee10d3...`; every lot read
 used that mission pin. This stale template fill did not alter the freeze.
 
-**Subscription independence.** The first PLAN check and both EXECUTE checks of
-`fractal radio subs --json` printed `[]`. Nothing was auto-wired and this node
-has subscribed to no channel.
+**Subscription independence.** The first PLAN check and every EXECUTE
+pre-filing check of `fractal radio subs --json` printed `[]`. Nothing was
+auto-wired and this node has subscribed to no channel.
 
-**Inbox UUID log.** Passive metadata listings at PLAN, EXECUTE start, and
-immediately before filing each printed `0 unread (0 total)` and `[]`. There are
-no UUIDs to log. No inbox body, feed, sibling report, author plan, or author
-memory was opened.
+**Inbox UUID log.** Passive `fractal radio messages --json` metadata listings
+at PLAN, EXECUTE start, and immediately before each filing printed
+`0 unread (0 total)` and `[]`. There are no UUIDs to log. No inbox body, feed,
+sibling report, author plan, or author memory was opened.
 
 ## Harness index
 
@@ -96,6 +120,57 @@ forward. Leg 1 instead decides membership from the original predicates; Leg 2
 starts from every word and solves preimages backward. Thus a wrong author class
 derivation is not shared by either reproduction route. Leg 3 attacks the
 proof/import seam that the author's L571 evidence explicitly leaves to L167.
+
+Lot 2 adds one frozen baseline and three independent legs:
+
+4. `harness/lot2_l584/rerun_author.sh`
+
+   ```sh
+   PYTHON=.fractal/main.collatz.g2p.verify_g2p_pool3/tmp/venv_l584/bin/python sh .fractal/main.collatz.g2p.verify_g2p_pool3/harness/lot2_l584/rerun_author.sh .
+   ```
+
+   This is a baseline only: it re-extracts the committed target into a fresh
+   temporary directory and runs the author's four legs. It does not count as a
+   disjoint reproduction.
+5. `harness/lot2_l584/leg_a_plateau.py`
+
+   ```sh
+   .fractal/main.collatz.g2p.verify_g2p_pool3/tmp/venv_l584/bin/python .fractal/main.collatz.g2p.verify_g2p_pool3/harness/lot2_l584/leg_a_plateau.py --root . --max-h 1054
+   ```
+
+   This generates \(e(n)\) by independent big-integer binary searches and
+   compares letters directly over every phase. The author advances powers and
+   uses packed XOR/popcount. Five supercritical rungs through \((1054,665)\)
+   gave endpoint minima \((1,2,0,1)\).
+6. `harness/lot2_l584/leg_b_ladder_ineq.py`
+
+   ```sh
+   .fractal/main.collatz.g2p.verify_g2p_pool3/tmp/venv_l584/bin/python .fractal/main.collatz.g2p.verify_g2p_pool3/harness/lot2_l584/leg_b_ladder_ineq.py --root . --max-h 301994 --ln2-terms 32
+   ```
+
+   A Stern--Brocot walk discovers the ladder rather than accepting a typed
+   recurrence. A rational atanh-series enclosure replaces the author's decimal
+   lower surrogate. It certified D+ at seven supercritical rungs, checked six
+   Theorem-C boundary rows, and recomputed the three actual-\(c_{\max}\)
+   entering ceilings.
+7. `harness/lot2_l584/leg_c_values.py`
+
+   ```sh
+   .fractal/main.collatz.g2p.verify_g2p_pool3/tmp/venv_l584/bin/python .fractal/main.collatz.g2p.verify_g2p_pool3/harness/lot2_l584/leg_c_values.py --root . --max-factor-h 84 --scan-limit 30000 --carry-length 24 --max-reverse-h 1054
+   ```
+
+   This enumerates the complete length-\(\Lambda\) Sturmian factor languages,
+   rather than six Decimal intercepts, and solves parity residues backwards,
+   rather than lifting starts forwards. It found all \(36,231,2106\) factors
+   at the first three bounded rungs, checked 3274 normalized carry terms, and
+   printed the three statement-arithmetic witnesses.
+
+All Lot-2 claim decisions in the independent legs use Python integers or
+`fractions.Fraction`; the only finite caps are explicit command-line
+arguments. Leg A's `-1` to `+1` mid-cell mutation, Leg B's \(B_{\rm safe}+1\)
+boundary, and Leg C's \(\Lambda\) to \(N\) mutation are named failing inputs.
+The complete-factor and reverse-preimage directions cannot share the author's
+sampled-intercept/forward-lift bug class.
 
 ## Lot 1 (L571) — restatement
 
@@ -290,27 +365,282 @@ reader, multiplier, density, or finite-window fences.
 
 ## Lot 2 (L584) — restatement
 
-PENDING — not read or verified under the bounded current plan.
+For the positive shortcut Collatz map
+\[
+T(x)=\begin{cases}(3x+1)/2&x\ \text{odd},\\x/2&x\ \text{even},\end{cases}
+\]
+put \(\alpha=\log_2 3\), \(\beta=1/\alpha\), and let \(W\) be the
+intercept-zero lower mechanical word of slope \(\beta\). At a supercritical
+continued-fraction convergent \(h/q<\alpha\), let \(h'/q'\) and \(h''/q''\)
+be the next two convergents, let \(C\) be the aligned length-\(h\) rational
+mid-cell word, and set
+\[
+ D=3^q-2^h,\qquad N=h+h'-2,\qquad
+ \Lambda=N+h''+h'-1.
+\]
+
+Lemma P claims, for every such rung, exact agreement
+\(W(n)=C(n\bmod h)\) on \(1\le n\le N\), with defects at the two adjacent
+endpoints, and further claims the exact minimum Hamming defects over all
+\(h\) phases. Lemma D+ places \(D\) strictly between
+\((\ln 2/2)2^h/q'\) and \(2^h/q'\).
+
+For \(h'\ge8\), Theorem C defines
+\[
+ M=q'(2^{h'-2}-2q),\qquad
+ B_{\rm safe}=\lfloor\log_2(M-1)\rfloor
+\]
+and claims that \(D2^B+c_{\max}<2^N\) for every
+\(0\le B\le B_{\rm safe}\). L261 Theorem A at zero defects then excludes a
+positive integral orbit realization of the shifted plateau at that value
+scale. Theorem U combines this with the Sturmian recurrence function:
+every length-\(\Lambda\) factor at every intercept contains the length-\(N\)
+plateau, so no such positive orbit window can have all its values at most
+\(2^B\). Its entering-value variant uses
+\(x_t\le3x_0+t+1\). Corollary U-prime says \(d\) Hamming defects require
+length at least \((d+1)\Lambda\), because one of at most \(d+1\) clean runs
+then has length at least \(\Lambda\).
+
+The all-scale conclusion uses the values form, not an intercept timing
+hypothesis; the old residuals (R-a) and (R-b) are said to be dissolved, not
+proved. The claimed new content is finite-window, per-rung, effective
+exclusion, not L362's already known tail sentence. The row expressly does
+not handle band-wide excursions, bound deviation cost, compose an excursion
+count, or prove L528. The word arithmetic is sign-blind, but the kill is not:
+the \(+1\) sign enters at L261's positive affine floor, and no \(3x-1\)
+analogue is claimed.
 
 ## Lot 2 (L584) — checklist
 
-PENDING — no checklist findings filed.
+| Audit mode | Verdict |
+|---|---|
+| “Almost all” upgraded to “all” | Not triggered. The factor-set and recurrence statements are deterministic and quantify every intercept; no measure-one premise is used. |
+| Induction presupposes termination | Not triggered. Continued-fraction recurrences and the U-prime run decomposition are finite at each rung and assume no orbit termination. |
+| Probabilistic/averaging heuristic as proof | Not triggered in the core chain. The random-orbit statistics in the scope paragraph are explicitly only measured context and do not carry the exclusion. |
+| Circular use of a Collatz-equivalent statement | Not triggered in Theorems C/U. L261 is a finite parity-window floor, not convergence. The separate tier failure below is a dependency-warrant failure, not a hidden use of Collatz. |
+| Exceptional sets dropped | Not applicable. No exceptional-set or density conclusion occurs. |
+| 2-adic conjugacy misuse | Not triggered. The proof invokes L261 only for actual positive integral windows. The 2-adic constructions in evidence are probes, not promoted orbit existence; the minus-sign and ghost cases are fenced out. |
+| Finite verification overreach | **Failed.** The exact all-phase endpoint assertion in Lemma P is universal over every supercritical rung, but the card supplies no phase/Hamming translation proof. The cited initial-power theorem does not state that translation, and the primary evidence checks only seven rungs. |
+| Relaxed/averaged convergence substituted for the orbit | Not triggered. The contradiction is applied to the actual affine evolution on a finite integral window. |
+| Model-class transport instead of entailment | Not triggered in the sign discussion: the row explicitly refuses to transport the \(+1\) floor to the twin. The L320 band-narrow identification is instead adjudicated as a dependency below. |
+| Infinite-family uniformity from finite instances | **Failed for two ancillary clauses.** Seven phase sweeps do not prove the exact all-rung phase minima. Also, “the least serving rung has \(h'\sim b\)” is not derived from unbounded successors and would require control of overshoot across partial-quotient jumps; no such CF-growth input is carried. |
+| Consequence sentences as separate surfaces | **Failed.** The claimed \(\Lambda/N\) window price lists \(\Lambda+N\), not \(\Lambda\), at all three examples. The band-narrow closure also consumes tier-0 L320(c). Both are claim surfaces even though the central U implication survives its bounded attacks. |
+| Sequence quantifier missing an inventory bound | Not triggered in the theorem clauses. Rungs, factors, \(B\), \(d\), and window lengths are quantified explicitly. The informal least-serving asymptotic fails for lack of proof, not for a missing orbit inventory. |
+| Reproducibility notes as claims | The frozen driver was rerun from re-extracted bytes and printed all four named legs passing. But its intercept leg checks occurrence start \(s\le\Lambda\), hence asks for \(\Lambda+N\) letters; it does not test the theorem's length-\(\Lambda\) containment. The machine-cap description therefore overstates that leg's coverage. |
+| Verdict words abbreviated | Not triggered in this report. |
+| Certified-bracket cap artifact | Not triggered. The author Decimal leg checks two exact convergent brackets and a \(10^{-60}\) guard; the independent complete-language leg uses no Decimal arithmetic. No capped routine returns an uncertified endpoint. |
+| Harness leg with no failing input | **Triggered for the author occurrence leg as a test of Theorem U's exact length.** Moving a target start into \((\Lambda-N,\Lambda]\) still passes its assertion although the occurrence is not contained in a length-\(\Lambda\) window. The independent leg instead fails on an explicit length-\(N\) avoiding factor. |
+
+Adjacent-discipline checks:
+
+- **Merged-orbit deduplication:** not applicable; no ensemble significance
+  claim carries mathematical load.
+- **Evidence tests its own clauses:** failed on the universal all-phase
+  translation, the exact length-\(\Lambda\) occurrence boundary, the
+  least-serving asymptotic, and the L320-dependent band-narrow consequence.
+  The independent complete-factor leg repairs only the bounded occurrence
+  coverage; it cannot turn those missing universal arguments into proof.
 
 ## Lot 2 (L584) — weakest steps
 
-PENDING — no derivation filed.
+**1. Lemma P's fixed phase is elementary; its all-phase endpoint is not
+proved on the card.** Write
+\(\varepsilon=q/h-\beta\). Consecutive-convergent bracketing gives
+\[
+ 0<\varepsilon<\frac1{hh'}.
+\]
+With \(f_n=\lfloor n\beta\rfloor\) and
+\(g_n=\lfloor nq/h-1/(2h)\rfloor\), compare the fractional residue
+\((nq\bmod h)/h\) with \(n\varepsilon\). For
+\(1\le n<h+h'\), residues at least \(2/h\) are safe because
+\(n\varepsilon<1/h+1/h'<2/h\). Residue \(1/h\) occurs only at integers
+congruent to \(h'\pmod h\), whose largest representative below \(h+h'\)
+is \(h'\); there \(h'\varepsilon<1/h\). Multiples of \(h\) are also safe.
+Thus \(f_n=g_n\) through \(n=h+h'-1\), which proves the displayed fixed-phase
+agreement and the initial defect; the \(h=1\) toy rung is checked directly.
+
+The next mediant remains on the \(q/h\) side of \(\beta\), so at
+\(n=h+h'\) the residue \(1/h\) is crossed and the next defect occurs.
+This proves the fixed-phase portion needed by C. It does **not** prove that
+the minimum over every other rotation is exactly \(2\) at the next prefix
+endpoint. Berthé--Holton--Zamboni, Proposition 3.3 and section 4.2, gives
+the characteristic word's initial-power length
+\(q_k+q_{k+1}-2\), but the frozen card contains no argument translating
+that result to the four exact all-phase Hamming minima. The seven exhaustive
+sweeps and the independent five-rung sweep are evidence, not a universal
+proof.
+
+**2. Lemma D+ and Theorem C survive exact re-derivation.** Put
+\(\delta=\alpha-h/q\) and \(t=q\delta\). Then
+\[
+ D=2^h(2^t-1),\qquad
+ \frac1{q+q'}<t<\frac1{q'}.
+\]
+Since \(q<q'\) and
+\((\ln 2)t<2^t-1<t\), the strict D+ sandwich follows. For
+\(2^B\le M-1\),
+\[
+\begin{aligned}
+D2^B
+&<\frac{2^h}{q'}(M-1)\\
+&=2^N-2q\,2^h-\frac{2^h}{q'}.
+\end{aligned}
+\]
+L363 supplies
+\(c_{\max}<q3^q<q2^{h+1}=2q\,2^h\), leaving strict positive slack.
+For \(h'\ge8\), \(h'/q'<2\) gives \(q'\ge5\), while \(q<h'\);
+substitution in
+\[
+M-1-2^{h'-2}=(q'-1)2^{h'-2}-2qq'-1
+\]
+and \(q\le h'-1\) give the lower bound
+\(4\cdot2^{h'-2}-10h'+9>0\) for \(h'\ge8\). Thus \(M>1\) and
+\(M-1\ge2^{h'-2}\), hence
+\(B_{\rm safe}\ge h'-2\). L261 Theorem A with \(d=0,L=N,X=2^B\)
+would require \(2^N\le D2^B+c_{\max}\), exactly the contradiction used.
+
+**3. Theorem U's recurrence and carry bounds survive, but two quantitative
+glosses do not.** The denominators of the convergents of \(\beta\) are the
+numerators \(h,h',h''\). Since \(h'\le N<h''\), the classical Sturmian
+recurrence formula is
+\[
+ R_\beta(N)=N-1+h''+h'=\Lambda.
+\]
+Thus every length-\(\Lambda\) factor contains the shifted plateau; no extra
+\(N\) letters are needed. For a carry born at a one in position \(j<t\),
+1-balance applied to the length-\((t-j)\) block beginning with that one gives
+\[
+ \#\{\text{ones after }j\}
+ \le \lceil(t-j)\beta\rceil-1
+ =\lfloor(t-j)\beta\rfloor.
+\]
+Consequently its normalized contribution is at most
+\(3^{\lfloor(t-j)\beta\rfloor}2^{j-t}\le1\). Together with
+\(3^{k(t)}\le3\,2^t\), this proves \(x_t\le3x_0+t+1\); the initially
+suspect carry sentence is sound.
+
+Deleting \(d\) defects leaves at most \(d+1\) runs and \(L-d\) clean
+letters. If \(L\ge(d+1)\Lambda\), then
+\((L-d)/(d+1)>\Lambda-1\), so one run has integral length at least
+\(\Lambda\). Finally, \(h''=a_{k+2}h'+h\) gives exactly
+\[
+\Lambda=(2+a_{k+2})h'+2h-3.
+\]
+These formulas do not imply that the *least* rung serving an arbitrary
+intermediate \(b\) has \(h'\sim b\) without an overshoot bound.
 
 ## Lot 2 (L584) — strongest attack
 
-PENDING — no attack filed.
+The first attack targeted the carry estimate, the plan's likeliest local
+failure. Complete factor languages through length 24 supplied 3274 individual
+carry terms; none exceeded one after normalization, and the block argument
+above explains why. The attack failed.
+
+The next attack replaced the author's six sampled intercepts with complete
+factor languages. Exact power-race generation found all \(36\), \(231\), and
+\(2106\) factors of lengths \(35\), \(230\), and \(2105\). Every factor
+contained the plateau within its \(\Lambda\) letters. Backward parity solving
+then found least positive realizers of bit lengths \(9,81,564,25777\) at four
+rungs, always above the corresponding \(B_{\rm safe}=8,68,491,24738\).
+Stern--Brocot discovery, certified rational bounds for \(\ln 2\), and exact
+integer ceiling tests likewise found no counterexample to D+ or C through the
+declared caps.
+
+That complete-language attack exposed a real statement error. Direct
+substitution into the card's own definitions gives
+
+| rung | \(N\) | \(\Lambda=N+h''+h'-1\) | stated “window” |
+|---|---:|---:|---:|
+| \((19,12)\) | 82 | 230 | \(312=230+82\) |
+| \((84,53)\) | 567 | 2105 | \(2672=2105+567\) |
+| \((1054,665)\) | 25779 | 101013 | \(126792=101013+25779\) |
+
+The sentence says the length price is the factor \(\Lambda/N\), and U and
+U-prime both quantify windows of length \(\Lambda\), but every displayed
+numerator is \(\Lambda+N\). This is not rounding or convention. The frozen
+`intercept_uniform.py` explains the error: it checks only that an occurrence
+*starts* by position \(\Lambda\), then reports `occ_bound + N`; the recurrence
+function instead says the occurrence is already *contained* in
+\(\Lambda\) letters. Leg C prints all three identities.
+
+A literature attack found an independent proof gap. The cited
+[initial-powers paper](https://www.impan.pl/shop/en/publication/transaction/download/product/82056)
+does supply the characteristic initial-power numerator in section 4.2, but
+does not state L584's exact minimum-Hamming-\(2\) result over all rational
+mid-cell phases. The card says that translation is “proved here,” yet gives
+no translation argument and has no proof page. Finite sweeps cannot close
+that universal clause.
+
+Concrete falsifiers and coverage tests:
+
+| Leg | Input or mutation |
+|---|---|
+| Author plateau / verifier A | Change the mid-cell numerator offset from \(-1\) to \(+1\); already \(C(0)\) changes and the endpoint tuple fails. |
+| Author ceiling / verifier B | At \((3,2)\), raise the guaranteed ceiling from \(8\) to \(9\); \(D2^9+c_{\max}<2^9\) is false. |
+| Author intercept | Place the first target start in \((\Lambda-N,\Lambda]\): its assertion still passes although a length-\(\Lambda\) container does not contain the target. |
+| Verifier complete-language leg | Replace \(\Lambda\) by \(N=9\); the printed factor `000100010100010100` avoids the plateau. |
+| U-prime pigeonhole | Lower \(L=(d+1)\Lambda\) by one and distribute defects evenly; every clean run can have length at most \(\Lambda-1\). |
+
+Thus the central per-rung exclusion survived the strongest finite and
+algebraic attacks, but the statement whole did not.
 
 ## Lot 2 (L584) — dependency check
 
-PENDING — no dependency ruling filed.
+At filing time the parent branch was
+`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. A fresh sanctioned read
+
+```sh
+git show main.collatz.g2p:math/lemmas.md
+```
+
+parsed on unescaped table separators as follows:
+
+```text
+id=L261 area=wall          status=proved tier=2 lean=Collatz.L261.claim
+id=L320 area=wall          status=proved tier=0
+id=L346 area=g2_divergence status=proved tier=0
+id=L362 area=g2_divergence status=proved tier=1
+id=L363 area=g2_divergence status=proved tier=1
+id=L441 area=g2_divergence status=proved tier=1
+id=L584 area=g2_divergence status=proved tier=0
+```
+
+No row carries `standing: stale`.
+
+- L261 Theorem A is the kill carrier and passes (e) at tier 2.
+- L363's rotation-constant bound passes at tier 1.
+- L441 and L362 are comparison/scope rows, both tier 1.
+- The card says its recurrence input is already imported in L346's lemma
+  package and invokes L346 Theorem J3. Under the literal reading that L346
+  carries this premise, (e) fails because L346 is tier 0 and is omitted from
+  `depends_on`. Under the alternative reading, the card restates the complete
+  classical Morse--Hedlund recurrence theorem and L346 merely identifies an
+  earlier use; the primary recurrence formula
+  \(R_\beta(n)=n-1+q_k+q_{k-1}\) then carries the occurrence step directly and
+  L346 is not load-bearing. Both readings are filed as required.
+- There is no ambiguity for the scope consequence “band-narrow =
+  mechanical by L320(c).” That identification is the sole entailment turning
+  U's mechanical-factor kill into the asserted band-narrow door closure.
+  L320 is tier 0, is omitted from `depends_on`, and therefore fails (e) for
+  the statement whole. Calling it a “plain-text pin” does not make its
+  unverified mathematical content definitional.
+
+The external recurrence formula was checked against
+[Berthé--Cesaratto--Rotondo--Vallée--Viola, Proposition 2](https://www.irif.fr/~berthe/Articles/mfcs.pdf):
+for \(h'\le N<h''\) it gives \(R_\beta(N)=\Lambda\). That check repairs no
+corpus-tier failure in the separate L320 consequence.
 
 ## Lot 2 (L584) — verdict
 
-PENDING — no outcome filed.
+**refuted-as-stated**
+
+Three independent defects suffice: the displayed window-price consequence is
+arithmetically false, the universal exact all-phase endpoint translation is
+asserted without a proof that its cited theorem supplies, and the band-narrow
+closure consumes tier-0 L320(c). The fixed-phase plateau, D+ sandwich,
+Theorem-C inequality, recurrence-based core of Theorem U, carry bound, and
+U-prime pigeonhole nevertheless survived the independent attacks above. This
+verdict does not claim a counterexample to that narrower core.
 
 ## Lot 3 (L581) — restatement
 
