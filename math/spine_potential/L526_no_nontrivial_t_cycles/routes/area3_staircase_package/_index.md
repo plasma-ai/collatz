@@ -15,12 +15,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-30T02:30:00Z
+updated: 2026-07-30T02:58:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/evidence/_index|evidence/]]: Evidence for the area-3 dossier route: the j=6 residual-box
+partition attribution.
 
 ***
 

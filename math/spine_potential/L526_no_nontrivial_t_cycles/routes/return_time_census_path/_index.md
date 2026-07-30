@@ -12,12 +12,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-07-29T15:20:00Z
+updated: 2026-07-30T02:58:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the validated toy
+transcription of the shared-prefix class recursion (the r2 plank's
+design datum).
 
 ***
 
