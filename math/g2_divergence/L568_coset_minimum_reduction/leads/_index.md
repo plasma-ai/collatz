@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T04:42:27Z
+updated: 2026-07-30T04:57:29Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -124,6 +124,14 @@ substitution rule; the transfer is a certificate FORMAT, hunting a
 substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
+inventory level: no Shparlinski 2014 prime-power paper exists; the
+1999 Konyagin-Shparlinski book carries no pointwise short-window
+prime-power statement; the p = 3, k growing, full-index regime is
+Korobov's, all equidistribution (enemy direction). The one pointwise
+repulsion species at theorem level is the p-adic two-log floor
+(Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,
