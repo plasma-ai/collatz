@@ -213,3 +213,14 @@ updated: 2026-07-29T13:41:03Z
   cruxes, REVIEW's adjudication compresses to re-verification +
   mechanical execution — price REVIEW $30–45 on manifest-driven
   waves, reserving $40–65 for waves where REVIEW must author.
+
+## Seeding lesson (2.8 COMMIT, captain 51A2BE86)
+
+- Pool #4's init dropped explicit `--max-depth=0 --max-children=0`
+  (only `--max-descendants=0` was set — functionally locked, but the
+  fleet invariant wants explicit 0/0/0 for uniform greps).
+  Operator-fixed live, no restart, gate clean. BINDING for every
+  future lockdown-leaf commission: pass all three flags explicitly at
+  init — `--max-depth=0 --max-children=0 --max-descendants=0` — and
+  read all three back from config.json in the same read-back that
+  checks `local: true` and the cap.

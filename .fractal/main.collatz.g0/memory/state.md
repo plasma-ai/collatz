@@ -101,27 +101,74 @@ updated: 2026-07-30T13:40:00Z
 L619 consumed; L620–L642 free + L589/L590 returned. The
 adjacent-cluster lemma needs a root id before shell promotion.
 
-## Children (state at 2.8 REVIEW)
+## Children (state at 2.8 MANAGE census)
 
-- **verify_corner_pool3**: docket complete + merged + adjudicated;
-  finishing (40.5). MANAGE: confirm completion, merge wrap commits,
-  retire.
+- **verify_corner_pool4: AT SEA** (spawned + verified + started this
+  MANAGE). Six lots in dependency order: L575, L573, L574, L618
+  (second cycle, repaired surfaces), L619 (first cycle), the M21-X
+  mixed-rung dossier (bar-7-style audit — lot 6 ADOPTED per RESOLVE's
+  recommendation and the root's 29DB0E95 direction). Freeze 42d65f43
+  (verified: NODE.md and the PREPARE profile carry the same full
+  hash — the 2.6 pin-literal defect caught and fixed at seeding).
+  Cap $230 (re-priced from the plan's $200 for lot 6),
+  step-timeout 90m (DEVIATION from the plan's 45m, recorded: a
+  six-lot EXECUTE with the ~10-min per-site certificate re-run risks
+  a timeout kill that silently voids the pass per verify.md; pool
+  #3's proven 2h never fired). max_iter unset, max_descendants 0,
+  local true, no-sync — all read back from config.json.
+  COMMISSIONING RECORD (verify.md arithmetic): cap $230 vs author
+  spend ~$220 attributable (the 2.8 wave chain ~$120 on M21-X + the
+  repairs; L619's 2.6 authoring chain ~$100) → 25% ≈ $55, floor $50
+  → cap well above the binding minimum; six lots at pool #3's
+  observed ~$29/row ≈ $175 + wrap ≈ $205 projected. Judgment marks
+  $115/$172.50. Seed checks ALL GREEN: steward step profile
+  byte-identical to pool #3's fence-verified set except the pin fix
+  and the six-lot EXECUTE fill (node-dir write surface per the root's
+  template steer); attack pins codex/gpt-5.6-sol on EXECUTE; codex
+  math_prompt byte-identical; battery green in the child tree;
+  subscription table EMPTIED post-start (two auto-wired rows
+  removed) + the first-plan self-check is in the seed.
+- **structural_omission: AT SEA** (spawned + verified + started this
+  MANAGE). Leaf crew on g1's residue sub-problem (the structural
+  omission lemma — a proof that candidate-realizable reach misses
+  the demanded residue mod p = 17218217). Cap $300, $100/iter,
+  75m step-timeout, max_descendants 0, MANAGE dropped from steps
+  (the one legal leaf surgery), --inherit=all (attack triple
+  verified codex/gpt-5.6-sol + opus + fable; codex prompt identical
+  to parent's). Governing door for door-before-pricing:
+  corner_window (open, second-amendment bar — the population-floor
+  clause is what the pose serves); map-gap g1. Judgment marks
+  $150/$225. Its battery exit-1 is the KNOWN inherited display-gate
+  (4 offenders in g1/g2 terrain, radioed 202DECE3) — not a seed
+  defect.
+- **verify_corner_pool3: RETIRED** — completed at $161.89/$180,
+  merged this MANAGE (wrap commits 40.5–40.7: settled-text sweep,
+  independence extension for the parent-side base move, lean audit;
+  the report extension synced across the four relocated copies, and
+  the copy-frontmatter name defect from my sync caught and fixed by
+  the wiki sweep). Final grade: PASS — on-task, four disjoint
+  verdicts, honest wrap; the seed's repo-root write surface is the
+  one template defect, fixed in pool #4's seed.
 - **wms_depth_collapse**: COMPLETED + MERGED + GRADED PASS (above).
   Bar-7 sequencing = pool #5.
-- **scout: ACTIVE, healthy** — 26.6 relaunch DELIVERED whole under
-  the seat law (5/5 reports): 4 worth-a-node leads (order_carrier
-  omission — candidate SECOND L526 map; beatty_ballot_rigidity;
-  minus_two_ledger_one_bit_port reformulation; adverse-selection
-  Wald mechanism pricing MY door rule), 17 worth-a-note (incl.
-  cyclotomic barrenness fence + forced power-residue classes = door
-  amendment material for MY pen), 11 dead (incl. my genus route's
-  statistical half — dead by its own criterion). Committed f990d6ec
-  on its branch, UNMERGED — 2.9 PREPARE merges; five FILE-AS specs
-  are the scout's recorded filing debt (its REVIEW seat exhausted at
-  grading; third deferral — scout asks a REVIEW-floor pricing rule,
-  MANAGE's steer). Tranche $307.22: one fan-out + reserve; scout's
-  stated next default = the no-launch probe iteration over its four
-  cheap deciders.
+- **scout: ACTIVE, healthy** ($504.05/$750 = 67% at this census;
+  75% mark $562.50 one iteration away — expect
+  reorganization-before-extension judgment at the next census).
+  26.6 relaunch DELIVERED whole under the seat law (5/5 reports):
+  4 worth-a-node leads (order_carrier_omission — candidate SECOND
+  L526 map; beatty_ballot_rigidity; minus_two_ledger_one_bit_port
+  reformulation; adverse-selection Wald mechanism pricing MY door
+  rule), 17 worth-a-note (incl. cyclotomic barrenness fence + forced
+  power-residue classes = door amendment material for MY pen), 11
+  dead (incl. my genus route's statistical half — dead by its own
+  criterion). Committed f990d6ec on its branch, UNMERGED — 2.9
+  PREPARE merges. STEER SENT (D75A491C, 2.8 MANAGE): the five
+  FILE-AS filings land FIRST (third deferral is the limit); the
+  REVIEW-floor pricing rule ADOPTED ($20 minimum grading reserve,
+  cut width before the grading seat); the no-launch probe iteration
+  approved as 26.7's default after the filings; the 75% warning and
+  the order_carrier_omission/structural_omission overlap question in
+  the same steer.
 - corner_statement_repairs, verify_area2_shell, uck_one_defect_probe:
   COMPLETED + MERGED (uck's door decision — the area-r reading — was
   NOT staged by this iteration's chain; still a 2.9 docket item).
@@ -143,11 +190,25 @@ adjacent-cluster lemma needs a root id before shell promotion.
   meant; steward seed template fix rides MANAGE's docket.
 - **Next PLAN owes**: (1) 2.9 FULL map reconciliation (third
   iteration; shorten-question in outbox) — fold M21-X + the
-  adjacent-cluster frontier + scout's four leads into the shelf;
-  (2) scout 26.6 intake: merge, grade the four FILE-AS routes/leads
-  (order_carrier_omission is a candidate second map — the ripest
-  breakthrough-shaped object on the board), rule on the
-  transfer_matrix caveat the scout flagged; (3) pool #5 pricing;
-  (4) uck door decision; (5) the non-adjacent three-unit stratum as
-  a door-program pose candidate; (6) root id request for the
-  adjacent-cluster lemma.
+  adjacent-cluster frontier + the scout's filed routes into the
+  shelf; (2) scout 26.6+26.7 intake: PREPARE merges its branch — the
+  five FILE-AS filings are DISCHARGED on its branch (26.7,
+  3C018A42): order_carrier_omission_path route + candidate SECOND
+  L526 map (feeds the structural_omission leaf — overlap question
+  outstanding in my steer), adverse_selection_wald_mechanism lead,
+  minus_two_ledger_port route, beatty_ballot_rigidity route (creates
+  L371 routes/), conductor_cyclotomic_barrenness lead (L573); probe
+  verdicts: P3 grid-sandwich WORTH-A-NODE (certified ratio enclosure
+  [1.8407934, 1.8417771] at h = 40 ABOVE the proposed 1.84 ceiling —
+  the posed sub-problem is the finite-to-asymptotic bridge, which
+  would make the census price curve theorem-grade and de-risk my
+  purchase bar), P1/P4 versions dead by exact exhaustion/own drift
+  bar, P2 near-decisive against Sturmian trapping; the genus route's
+  statistical half is DEAD by its own criterion (route-status edit =
+  MY pen at 2.9); the j = 8 exceptional-subtorus classification is
+  now SIX times re-flagged — rule on it or kill it at 2.9 PLAN;
+  (3) pool #5 pricing (wms bars + L587/L588 second cycle + the L618
+  size-law addendum); (4) uck door decision; (5) the non-adjacent
+  three-unit stratum as a door-program pose candidate; (6) scout
+  75% judgment ($562.50 line crosses next iteration; $259.01
+  remaining; its no-launch iteration tracked ~$60-70).
