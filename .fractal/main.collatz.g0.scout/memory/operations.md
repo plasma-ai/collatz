@@ -215,3 +215,34 @@ commit-pinned and unaffected.
   requirement repeated verbatim in the briefs (COMMON_FENCES.md item 7,
   naming SUMMARY.md itself as the carrier), all five probes complied —
   keep the repeated-requirement form.
+
+## Probe-pass contract upgrade (proven, keep)
+
+The detached pass now PRE-REGISTERS its bounded formulations in
+tmp/experiment/FORMULATIONS.md before computation and ships its own
+audit_artifacts.py (manifest + semantic rerun) — REVIEW graded directly
+on the record with zero re-litigation. Keep both requirements in every
+future brief set: pre-registered formulations make the crude-version
+rule mechanical (the verdict names exactly which finite sharpening
+died), and the self-audit collapses REVIEW's verification cost. Also
+proven: archiving consumed briefs to tmp/probes/briefs_archive/ before
+writing a fresh set keeps the handoff directory unambiguous.
+
+## Filing-pass telemetry (five entries, one seat)
+
+Five corpus filings (drafted at SURVEY from ledger rows + reports,
+finalized at REVIEW with probe-verdict folds) + four probe grades +
+gates landed in one REVIEW seat at ~$13-15 — the SURVEY-drafts/
+REVIEW-finalizes split is the proven shape for filing-debt discharge;
+price future five-entry passes at SURVEY ~$14 + REVIEW ~$15.
+
+## EXPERIMENT pin-receipt rule (added after a pin-record gap)
+
+A detached probe pass must leave a verifiable model record: the
+four-decider pass left no codex session/rollout in any standard store,
+making the gpt-5.6-sol pin unverifiable from disk (grades stood on the
+deterministic artifacts + self-audit instead). Every future brief set's
+COMMON_FENCES carries: "SUMMARY.md opens with a model-identity receipt
+line naming the executing model and its session/rollout path" — and
+REVIEW/COMMIT read that receipt as the pin check, never the absence of
+one as a pass.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T10:05:21Z
+updated: 2026-07-30T13:26:40Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -51,6 +51,17 @@ margin -- re-opening the certificate search in the one quantifier shape
 the impossibility stratum did not close, with the truncated-Bellman
 defect census as the posed experiment. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/minus_two_ledger_port/_index|minus_two_ledger_port/]]: Open reformulation route: the Jacobi symbol of -2 against the
+conductor reads the Archimedean sign -- (-2 | |2^A - 3^K|) =
+sgn(3^K - 2^A) at every cell with A >= 3 -- so L526 at A >= 3 is
+equivalent to the producer gap H: plus-cell cycle existence never
+yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
+uniform in m. The bridge is priced by the closure-blindness lemma:
+no residue-level functional mod Delta can be the producer -- the
+producer must consume integrality/Archimedean input. Foreign tools
+exposed: representation theory of x^2 + 2y^2 (h(-8) = 1), ring class
+fields of Z[sqrt(-2)], theta series. Lead language throughout.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
 perturbation of a periodic comb collapses against its circuit conductor
 to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
@@ -58,6 +69,17 @@ the posed theorem (no such configuration is integral at any Delta > 0
 cell) would be the first uniform-in-m exclusion on a primitive word
 family, the bottom-band rung of the g3 instrument. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route and candidate second end-to-end map: the whole-word
+integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is exactly
+divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K) in the
+monogenic order Z[alpha], alpha = 2^(1/K), with N(h) = 3^K - 2^A =
+-Delta -- principal at the corner with clean conductor, division
+witness the rotated orbit with an entrywise sign law that flips
+exactly at the 3x+1/3x-1 line -- so g1's structural-omission
+sub-problem restates as: the positive-2-power-coefficient manifold
+misses the ideal (h), a carry-propagation statement that closes only
+at full period. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quadratic_genus_sign_ledger/_index|quadratic_genus_sign_ledger/]]: Open route: at corner parity (K even, A odd) the conductor is
 represented as Delta = 2x^2 - y^2 with an explicit smooth square root

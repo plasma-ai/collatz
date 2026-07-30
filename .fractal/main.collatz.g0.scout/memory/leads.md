@@ -858,6 +858,32 @@ above; PSE/f2t are HELD by the same directive.
   three reconciled maps stand on it. MARK (consumed): FIXED by the
   parent — the shelf now reads "Three end-to-end maps stand on this
   kill" (corner-window path, S-unit ascent, return-time census).
+- MARK (merged state, pool #3 wave): verify_corner_pool3 filed ALL FOUR
+  verdicts refuted-as-stated at frozen pin cc80536b — L575 (necessity
+  sentence asserts 150 where exact arithmetic gives 139; the repaired
+  mathematical fence itself SURVIVED the attacks), L573 (proof/evidence
+  method mismatch + part (e) consumes tier-0 L575), L574 (predecessor
+  page's 2^30 figure is really ~2^57.6 though < 2^58 holds; "both signs"
+  control skips 953 nonpositive-Delta words; part (e) consumes L575),
+  L618 (load-bearing L337(N2) at tier 0 + depends_on omits L372(iii);
+  identities survived a fourth disjoint route). Harness + report at repo
+  root (harness/L573..L618/, report/report.md; relocation is parent
+  intake). Ledger rows UNCHANGED (all still proved/tier 0) —
+  adjudication + repairs are the parent's 2.8; L575(iii) stays usable as
+  the tier-0 pre-design fence with the verdict noted when cited.
+- MARK (merged state, cell A): the selector theorem LANDED on the
+  area_r_usable_depth_collapse door (single-parameter selector proved at
+  j >= 8, hardened-for-minting, full verdict package + s1_size_lemma +
+  j8/horizon frame rules). The 26.3 offers (wms_size_law_lemma headline
+  = area-r reopen condition; pincer selector) remain unconsumed —
+  parent 2.8 intake decides; do not re-propose either. CUT H2's opt-in
+  (parent re-opens the W_mS ground to the scout) still unmet.
+- MARK (merged state, upstream): L683 garcia_tal_floor at TIER 1 on the
+  spine commons — divergence-side reciprocal-sum floor, explicitly
+  decides nothing on L526 (no cycles-side lead regrade). g1_tower minted
+  L599/L600/L601 + amended L577(F) (the other front's ground). Root runs
+  a standing VERIFY POOL line (second-cycle dockets on one-cycle
+  survivors) — the corner docket may see further re-verify waves.
 
 ## Rows — probe-verdict batch (provenance: tmp/experiment/ per-probe
 ## dirs + SUMMARY.md, live until the next launch reset; durable evidence
@@ -1872,6 +1898,14 @@ Marks on standing rows (additive; the prior rows stand):
   No scout action. MARK (merged state, 2.7): unchanged — package
   intact at its path, no pool #3 verdict in the 2.7 merge (pool #2
   was the adjudicated docket); keep waiting.
+  MARK (merged state): pool #3's L618 verdict IS IN — refuted-as-stated
+  on dependency/fidelity grounds (frozen proof imports L337(N2) as
+  load-bearing while the ledger holds L337 at tier 0; `depends_on`
+  omits the consumed L372(iii); the identities themselves survived a
+  fourth disjoint exact-integer route — report/report.md). The parent's
+  standing rule is concrete: the addendum files only AFTER the L618
+  adjudication/repair (parent 2.8 pose material). Package intact at its
+  path; still no scout action.
 - **red_reduction_corridor_covering**: MARK (the <<NUMERIC>> caveat
   LIFTED on the single-seam ground — the row's refine field
   discharged there). Exact recompute: deficit_j = p_j - bits|D_j|
@@ -2071,6 +2105,10 @@ served claude-fable-5 every recorded row. EXPERIMENT stood down per plan
 fan-out are DISCHARGED by this batch (same briefs, fresh agents, graded
 below). Lens tags are relative to the 26.6 plan's lens statement.
 
+MARK (merged state): this batch is on the parent's mainline (merged at
+its 2.8 PREPARE, commit 63c19d97); consumption/adjudication ranks at the
+parent's 2.8 PLAN — no consumed marks yet; watch the next merge.
+
 ### Worth a node (4)
 
 - **order_carrier_omission** (angle 01; report tmp/survey/01_*.md) — the
@@ -2184,7 +2222,13 @@ below). Lens tags are relative to the 26.6 plan's lens statement.
   leads/adverse_selection_wald_mechanism/ — deliberately a LEAD beside the
   funded route (an instrument offer to the census route's owner; a new
   route directory beside return_time_census_path would duplicate its
-  ground; fold rule dominates).
+  ground; fold rule dominates). MARK (merged state): the L526 routes
+  shelf's corner_integrality_path desc now carries the purchase band
+  of record — "a PURCHASE rigorously priced in [2^56.15, 2^64.44]
+  class operations, never a finite-horizon theorem (the all-odd class
+  walls every horizon h <= 72)" — the exact bar this lead's mechanism
+  upgrades sampled -> theorem-grade; filing value RAISED, wording of
+  the entry should cite the shelf's band verbatim.
 
 ### Worth a note
 
@@ -2201,7 +2245,13 @@ below). Lens tags are relative to the 26.6 plan's lens statement.
   instrument-excluding fence; sign enters only via which conductor is
   factored; nothing a twin cycle could falsify. FILE AS: L573
   leads/conductor_cyclotomic_barrenness/ (door amendment is the parent's
-  pen — offered by radio, never edited here).
+  pen — offered by radio, never edited here). MARK (merged state): pool
+  #3 filed L573 refuted-as-stated (proof/evidence method-description
+  mismatch + part (e) consuming tier-0 L575; the fixed-cell theorem,
+  interval enclosure, threshold 145, and candidate-scope arithmetic all
+  SURVIVED — report/report.md). Filing proceeds — the lead is about the
+  corner conductor's arithmetic, not L573's statement — but the entry
+  acknowledges the live verdict state; adjudication is the parent's 2.8.
 - **power_residue_forced_class_law** (angles 01+03, INDEPENDENT
   convergence, both verified at 17218217) — 2 is an 8th AND 53rd power
   (01) / a 32nd-power residue via smooth explicit roots (03) mod every
@@ -2368,3 +2418,149 @@ probe code homes under evidence/ if carried. After filing: wiki update
 --path=math, fill desc stubs, wiki lint --path=math, tools reflint;
 math_authoring lint rule minded (no bare code-span continuation lines).
 REVIEW pricing shortfall named in the plan post-mortem.
+
+MARK (merged state, verified on disk at PREPARE): the five filings are
+UNDISCHARGED — none of the five paths exist (L526 routes/ and leads/
+listings checked; L573 leads/ holds only fixed_conductor_class_demands;
+L371_t_equals_f has no routes/ dir yet — the beatty filing creates it).
+tmp/survey/ provenance intact (5 reports + LEADS.md). This is the top
+REVIEW debt of the current iteration, priced BEFORE any new fan-out.
+
+## Rows — corner-decider probe batch (provenance: tmp/experiment/
+## P1_unit_defect, P2_zp_fiber, P3_grid_sandwich, P4_cocycle_renorm +
+## SUMMARY.md + FORMULATIONS.md, live until the next pass reset;
+## audit_artifacts.py: MANIFEST 68 files PASS, semantic rerun PASS all
+## four; formulations pre-registered before computation; graded at
+## REVIEW under the 26.7 plan's batch lens statement; every decisive
+## number below read from SUMMARY.md/artifacts at this seat)
+
+- **P1 unit_defect_spectrum_probe — VERSION DEAD, idea survives
+  (refine)**. The registered low-complexity container model
+  {+-g^a (g-1)^b : b <= 8} union {+-g^a +- g^b} is FALSIFIED by exact
+  exhaustion at all three plus cells (5,311,735 / 86,493,225 /
+  3,796,297,200 words; balanced window |defect| <= 10^6; attained
+  distinct defects 1,317,059 / 169,773 / 168,517; model in-window
+  values only 353 / 7 / 7; intersections 221 / 0 / 1). Least absolute
+  defects 1 / 10 / 1, NO zero — unit-distance misses at two of three
+  cells. Twin kill test behaved exactly as demanded: (7,11) exhaust
+  attains zero (S = 5699 = 41*139). (17,27) spectrum independently
+  regenerated byte-identical. Crude-version rule applied: the DEAD
+  thing is the tested finite g-expression family; the
+  structural-omission idea survives. refine: the next invariant must
+  separate divisibility from ATTAINED +-1 defects; the
+  witness-carry-pattern leg (coefficient classes mod small 2-powers
+  along the L-shift orbit of near-miss witnesses) is the open probe.
+  Lens: sign-site unchanged (Delta > 0 selection + coefficient
+  positivity; twin answer verified by the attained twin zero).
+  CONSUMED: folded into the filed
+  L526 routes/order_carrier_omission_path/ (probe section + gap 5
+  width).
+- **P2 zp_fiber_probe — worth a note (near-decisive negative against
+  trapping; registered criterion unmet)**. Ballot+budget fiber-image
+  DP at eight toy conductors, depths to 32, with the 111,623 depth-25
+  anchor independently reproduced: seven primes p <= 131071 saturate
+  FULLY; at p = 524287 (= 2^19 - 1) depth 32 covers 524,281/524,287
+  with the deficit shrinking 18,181 -> 1,156 -> 6 over the last three
+  depths, the six missing residues carrying NO additive or
+  multiplier-coset structure (3 has full order 524,286); the
+  constrained walk covers 182 MORE residues than the unrestricted
+  control at comparable sample size — the OPPOSITE of Sturmian-block
+  localization. Neither registered outcome booked (A requires
+  all-prime saturation; B requires a stable trap); the evidence
+  opposes the omission-mechanism hypothesis at fiber level. refine:
+  decide the six residues at one additional bounded depth (cheap,
+  probe backlog rank 1). Lens: sign-blind fiber measurement; the
+  demand's cell-specificity carries the sign, per the filed entries.
+  CONSUMED: folded into L526 routes/minus_two_ledger_port/ (lemma
+  support) and L371 routes/beatty_ballot_rigidity/ (substrate
+  consumers).
+- **P3 grid_sandwich — worth a node (instrument offer on funded
+  ground; the census route's owner adjudicates)**. The exact-height
+  monotone grid CERTIFIED a sound finite one-step ratio enclosure at
+  the corner tree: N_40/N_39 in [921637746/500674187,
+  921887483/500542349] = [1.8407934..., 1.8417771...], exact width
+  < 10^-3, at R = 65536; order sandwich soundness argued from
+  downward-closedness of the live budget set; anchor 111,623
+  reproduced; independent audit recomputed all 3,268 increment
+  fractions. Two honest findings: grid RESOLUTION is not the
+  obstruction at toy depth, and the certified local ratio lies wholly
+  ABOVE the previously proposed 1.84 asymptotic ceiling — the target
+  band needs re-estimation upward (the measured 1.8113 -> 1.823 drift
+  had not converged). Entropy-cone exponent corrected on exact
+  evaluation: 0.8477509... < 0.8570255... (margin stands). POSED
+  SUB-PROBLEM (the worth-a-node core): prove the finite-to-asymptotic
+  bridge — a submultiplicativity/renormalization theorem for the
+  exact-height grid counts — which would convert the certified local
+  ratios into a proved two-sided growth-rate enclosure and make the
+  census price curve theorem-grade (the corner's purchase bar of
+  record). Buys: the operator's purchase decision de-risked; the
+  Wald-mechanism lead's clause (ii) completed. Lens: pricing
+  instrument, sign-blind as a cost model; +1 sites per the filed
+  lead (b_A = (x+1)Delta carrier, Delta > 0 selection). CONSUMED:
+  folded into L526 leads/adverse_selection_wald_mechanism/ (grid leg
+  updated with the certified enclosure and the bridge as the named
+  obstruction).
+- **P4 cocycle_renorm — VERSION DEAD (its own kill test fired), idea
+  conditioned on P3's bridge (refine)**. The registered R = 4096
+  fugacity-weighted instantiation is worthless as posed: certified
+  z = 1 width 1974989143393513/125304822704196828 = 0.0157614... >
+  drift 147/12500 = 0.01176 — the pre-named killer fired exactly as
+  posed. What survived: the CF-block renormalization identity
+  P_n = P_{n-2} P_{n-1}^{a_n} passed ENTRYWISE at all seven tested
+  recurrence levels (the identity making certified interval products
+  along the CF ladder possible), and P3's R = 65536 unweighted grid
+  DOES beat the drift width — so the failure is
+  resolution/weighted-ordering specific, not the cocycle program.
+  refine: (a) an ordering theorem for z > 1 rounded partition
+  functions (favorable rounding lowers weights while enlarging the
+  path set — the two columns are unordered as computed); (b)
+  high-resolution weighted runs only AFTER P3's bridge exists. Lens:
+  L48-shaped scoping stands (unweighted spectral data sign-blind; the
+  budget pin is the +1 carrier). CONSUMED: folded into L371
+  routes/beatty_ballot_rigidity/ (what-it-buys section, measured
+  status).
+
+### Marks: filing debt DISCHARGED (all five, on disk, gates green)
+
+The five corpus filings specified by the FILE AS lines are FILED:
+L526 routes/order_carrier_omission_path/ (route + candidate second
+map, probe-updated), L526 leads/adverse_selection_wald_mechanism/
+(shelf band cited verbatim; grid leg updated with P3's certificate),
+L526 routes/minus_two_ledger_port/ (reformulation contract; P2 lemma
+support folded), L371 routes/beatty_ballot_rigidity/ (creates L371's
+routes/ ladder; P4/P2 measured status folded), L573
+leads/conductor_cyclotomic_barrenness/ (power-residue law folded;
+L573 verdict state acknowledged in-entry). Gates at filing: wiki
+update --path math (6 new links, 5 files), wiki lint --path math
+0 issues (2 hyphen dangles fixed in-pass; remaining notes are other
+fronts' ground), tools reflint clean, tools ledger --check clean.
+Generated-link side effects to state on the radio: new link rows +
+timestamps on L526 routes/_index.md and leads/_index.md, L371
+_index.md (new routes/ ladder row) and routes/_index.md, L573
+leads/_index.md.
+
+### Probe backlog (re-ranked after the decider batch)
+
+(1) P2 six-residue decision at p = 524287, one additional bounded
+depth (cheap, decisive for the fiber negative); (2) witness-carry
+invariant leg at (17,27) near-misses (P1's surviving open leg);
+(3) x0-pin census j in {8,10}; (4) RED clustered-seam casework;
+(5) census r2 port (licence re-read + fence); (6) j = 8
+exceptional-subtorus classification (SIX times carried — re-flag to
+parent); (7) G1 mixed rung re-spec. The P3 bridge and the P4 ordering
+theorem are NOT probe-backlog items — they are posed sub-problems for
+the parent's pricing (worth-a-node row above and refine field).
+
+### Infra note on the decider batch (pin-record gap, recorded at COMMIT)
+
+The EXPERIMENT model pin for the four-decider pass is NOT verifiable
+from disk: no codex session/rollout from the pass exists in the
+standard stores (the prior pass's rollout shows gpt-5.6-sol rows; this
+pass left none), and the step activity record carries no model column
+(recorded row: 1843.6 s, $10.68, exit 0). The grades above therefore
+rest ONLY on the artifacts — deterministic exact-arithmetic sources +
+raw tables + SHA256 manifests + the pass's own semantic-rerun audit
+(AUDIT.out: all PASS), which carry the verdicts regardless of the
+generating model. Deviation surfaced to the parent on the radio; fix
+forward: every future probe brief set demands a model-identity receipt
+line in SUMMARY.md (added to COMMON_FENCES for the next pass).
