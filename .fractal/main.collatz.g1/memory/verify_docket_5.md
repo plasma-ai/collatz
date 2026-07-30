@@ -5,8 +5,8 @@ desc: |
   steward (verify_supply_package): the supply crew's mint package
   L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
   staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-  joint package). Priced at PLAN 3.8 ($150); freeze pin set at
-  MANAGE 3.8 commissioning. Status: STAGED — spawns at MANAGE 3.8.
+  joint package). Priced at PLAN 3.8 ($150). Status: SPAWNED +
+  STARTED at COMMIT 3.8, freeze pin 837cce4d.
 tags: []
 sources: []
 created: 2026-07-30T09:58:00Z
@@ -15,10 +15,12 @@ updated: 2026-07-30T09:58:00Z
 
 # verify_docket_5
 
-**Status: STAGED at PLAN 3.8 — spawns at MANAGE 3.8. Steward name:
-`verify_supply_package`; $150 from this front's remaining tranche;
-freeze pin = MANAGE 3.8's mid-iteration freeze commit (set at
-commissioning and recorded here).** Template: the `verify_docket_4`
+**Status: SPAWNED + STARTED at COMMIT 3.8 (the MANAGE session died
+mid-battery with the seed staged-and-verified; the spawn completed at
+the COMMIT seat — seed CLEAN on the captain's gate twice, config
+read-back green). Steward `verify_supply_package`; $150 armed; freeze
+pin = `837cce4d04f7ea8f7e5a7578a0c5de1de2d27382` (the 3.8 commit);
+commissioning radio sent at start.** Template: the `verify_docket_4`
 memory page, verbatim in kind (docket #1 economics: five rows at
 $87.73/$150; docket #2A/#2B: $99.68/$55.14). Commissioning routes
 through `wiki/nodes/verify.md`; the steward deploys from
