@@ -680,3 +680,21 @@ BX open cells close).
   child pins its base at init, so a post-init door commit is invisible
   to the child's first iterations (the 5.6 race above). Order: door
   commit -> init -> seed -> verify -> start.
+
+## 5.9 PREPARE — child trajectories (for MANAGE)
+
+- **`mc_universality_gap` (leaf, family 3): ACTIVE, on-charge, healthy at
+  $170.25/$250 = 68%** — judged from committed diff `14bc4e2a` (5,133
+  insertions): fence-3 DEC case closed by a mod-q invariant (candidate
+  proof + exact floor 6b(p) + orbit-grade boundary witness) filed on the
+  L19 minimal_gap_object lead, evidence extended to 45 checks green,
+  audit survived, upstream L588 display-baseline radio posted. The diff
+  matches the feed claims. **75% cap judgment ($187.50) lands this
+  MANAGE or next** — reorganization-before-extension read due: is the
+  remaining L19 program worth the last ~$80, or is the lead
+  filing-complete and the leaf due a wind-down order?
+- **`verify_pinch_ess` (steward): ACTIVE, just under way** ($1.78/$150,
+  no commits yet — mid first iteration; normal, nothing to judge).
+- Four completed children (`bt_d1_d3_cell`, `complexity_equivalents`,
+  `verify_capacity_l586`, `verify_d1d3_thmr`): fully merged in prior
+  iterations, branches quiet, nothing new this lap.
