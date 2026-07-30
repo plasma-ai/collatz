@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-30T17:53:30Z
+updated: 2026-07-30T22:37:39Z
 ---
 
 # memory
@@ -21,5 +21,10 @@ row per lead, with its grade, lens-tag, death/refine conditions, and
 parent consumption. REVIEW grades into it; PREPARE reconciles it
 against merged state. Rows are never silently removed; marks beside a
 grade are additive, never rewrites.
+
+[[prepare_quality|prepare_quality]]: Standing record of PREPARE deltas-brief misses (load-bearing merged
+deltas the brief failed to name), kept as canon-revision evidence for
+the operator. Recurring misses are the signal; a single miss is noted
+and worked around at PLAN.
 
 ***
