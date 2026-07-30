@@ -106,14 +106,16 @@ passes + this seat's own re-runs):
   F-D-pricing / entropy-rate / contiguity; seed/gap-only charges;
   fast witness; nu-for-S switch; MIN-GAP over-growth; affine family.)
 
-## Subtree (state after MANAGE 4.5)
+## Subtree (state after PREPARE 4.6)
 
-MANAGE 4.5 executed: **l566_rung, ra_rung_cell, verify_g2p_pool1
-RETIRED** (parked, branches kept — all merged at PREPARE 4.5, products
-filed at REVIEW 4.5). **pool2 and wall_estate merges DEFERRED to
-PREPARE 4.6** with reason: this node's 4.5 filings are uncommitted
-until COMMIT and PREPARE owns the merge choreography (same rule as
-4.4's pool1 deferral); retire both at MANAGE 4.6 after integration.
+PREPARE 4.6 executed the 4.5-deferred merge queue: **pool2 (52d30f4e),
+wall_estate (2d32f16b), scout 23.3 (881385ac) all merged --no-ff**,
+plus the parent wave (00a6fdcd; brings the root's
+escape_time_complexity_floor lead onto L528's shelf). Zero conflicts;
+ledger --check, reflint, all three wiki lints green (one link-row
+reconciliation committed, a3bc7ba). **Retire pool2 and wall_estate at
+MANAGE 4.6** (both complete; retirement was 4.5's stated plan).
+l566_rung, ra_rung_cell, verify_g2p_pool1 remain RETIRED (4.5).
 Scout steered (A78A1367: captain's program relayed on its ask +
 first-probe outcome + P-descent stays top + route grading at 4.6);
 root escalation sent (3925D9CC: L588:194 fix relay + the recurring
@@ -175,10 +177,15 @@ gate unmet — recorded); no re-arms.
 
 ## Pending and gated
 
-- **PREPARE 4.6 merge queue**: pool2 (complete steward), scout 25c0b9b;
-  parent merge brings f0b84ffb (research consolidation) when root
-  integrates it. MERGE BEFORE POSING on transport_window_induction /
-  ladder_step_closure ground.
+- **PREPARE 4.6 merge queue: CLEARED** (pool2, wall_estate, scout,
+  parent all integrated; see Subtree). **f0b84ffb (research
+  consolidation) is STILL NOT in this tree** — it sits on the sibling
+  main.collatz.research branch, unmerged at the root as of the 4.6
+  parent wave; the research commit also carries an L585 tier-1
+  countersign that this tree's live ledger does NOT yet show (L585
+  reads tier 0 here — never assume the higher tier). MERGE BEFORE
+  POSING on transport_window_induction / ladder_step_closure ground
+  still gates; coordinate by radio, never cross-merge a sibling.
 - **Docket #3 (verify)**: NOT spawned at 4.5 (subjects not frozen:
   wall_estate mints awaited ids; pool2 verdicts now re-price the whole
   docket). 4.6 PLAN re-prices: L584 + repaired L581/L571 spans + the
