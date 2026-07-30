@@ -1,3 +1,15 @@
+---
+name: merge_base
+title: Merge-base record (isolation check)
+desc: |
+  Frozen-parent merge-base record used to detect an isolation breach before
+  candidate verdict filing.
+tags: []
+sources: []
+created: 2026-07-30T22:40:31Z
+updated: 2026-07-30T22:40:31Z
+---
+
 # Merge-base record (isolation check)
 
 First recorded at iteration 63.1 (PREPARE), read from command output.
