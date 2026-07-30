@@ -303,3 +303,79 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 ***
+
+**Model**: Claude Fable 5 (claude-fable-5) — attached AUDIT seat.
+**Timestamp**: 2026-07-30T18:38:29Z. **Iteration**: 49.6.
+**Central product**: the lot-6 M21-X mixed-rung dossier verdict in
+`report/report.md` (filed `refuted-as-stated` on the dossier's
+if-and-only-if exit contract at `mixed_rung.md:382–384`, mathematical
+exclusion surviving) plus the six-leg preserved harness
+`harness/lot6_mixed_rung/` and the six-lot `memory/state.md` rollup.
+
+**Verdict: SURVIVED** — not refuted by this pass. Reasons, each from
+output produced fresh in this seat under `tmp/audit/lot6/`:
+(1) contract check against `wiki/nodes/verify.md` — parts (a)–(e) all
+present, verdict words spelled in full, exact witness pinned (the j=7
+mutant with 104 analytic size failures and observed exit 0);
+(2) the verdict-bearing surface verified at the frozen bytes: the
+extraction of `mixed_rung.md` from pin 42d65f43 shows the sentence
+"each exits 0 iff all its checks pass" at lines 382–384 exactly as the
+report pins it, and the extracted 119-line `per_site_certificate.py`
+has no `sys.exit`/`SystemExit`/final-Boolean gate — its `szf`/`wf`
+counters flow only to prints; the single `assert q - B == s + delta`
+at line 72 is an internal coordinate identity, not a size/witness
+gate, so the report's "no exit-determining predicate [for its
+accumulated failures]" reading holds and no label correction is
+needed;
+(3) the attack the verdict rides re-run fresh at its stated command —
+real exit 0 with `REAL LEG PASS: ATTACK CONFIRMED -- j=7 analytic size
+failures=104, but the archived checker still exits 0`, control exit 1
+with `CONTROL FLIPPED: the planted repaired gate exits nonzero on the
+same analytic failures` (`leg6_{real,control}_rerun.txt`); leg 6's pass
+predicate (`analytic_failures > 0 and returncode == 0`) fails exactly
+when the author checker has a working gate, so the leg is not
+decorative;
+(4) the complete battery re-run fresh
+(`timeout 900 env PYTHONDONTWRITEBYTECODE=1 python3
+harness/lot6_mixed_rung/run_all.py --repo-root .`) exited 0 printing
+`M21-X COMPLETE HARNESS: 6 REAL LEGS PASS; 6 CONTROLS FLIPPED`, with
+every advertised count reproduced (146,008 cyclic / 145,996 interior,
+zero legal hits, 362 full-word identities, 1,076 wrap splits, exact
+4/15–2/27–2/81–191/60–LC arithmetic, author battery 64,711 T + 81,297
+H with five base-only size failures, all K1–K5) and all six named
+control signatures observed (`full_harness_rerun.txt`);
+(5) hand re-derivations in this seat: rho(2,1,1,0,4) =
+81+108+72+48+16 = 325 = 25·13 against D_3 = 13; the (M+) factor
+3·3+4 = 13 and (M−) factor 3+6 = 9 giving −2^{E_r−1}3^{q−r};
+1/12+1/12+1/10 = 4/15 < 1; 2+11/10+1/12 = 191/60;
+(16/5−2)Q+(12−8) = (6/5)Q+4 — all matching the report's (b)/(c);
+(6) the (e) read re-run in this seat: parent tip
+`11dfffd078518e226be80963eaa61d2e5956c4ca`, ledger SHA-256
+`66c3cdc6525bbb9e596966d1bd631d0f04874bb93b4bbd8342bb76a44a341215`,
+both matching the report; L372 and L328 `proved` tier 1, zero
+`standing: stale` marks;
+(7) disjointness held: legs 1–4 reference no author code path (grep
+over the four legs matched only the word "census" in leg 1's own
+docstring), and leg 1's route (direct rotation numerators, three
+directly changed letters) uses neither lifted coordinates nor frames;
+(8) the tracked writes are exactly the plan's surfaces (report lot-6
+section + header line, harness/lot6_mixed_rung/, memory/state.md,
+independence item 11); no tier or bar motion is asserted anywhere in
+the new text — the no-motion sentence is explicit in both the header
+and state.md. RECORD.md carries the 49.6 first-line stamp.
+
+No tracked-file label correction needed: the report claims only
+pre-adjudication standing.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+empty-input hash — every 49.6 write lives under the node tree or memory,
+exactly as a verify steward's must), produced by:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+***

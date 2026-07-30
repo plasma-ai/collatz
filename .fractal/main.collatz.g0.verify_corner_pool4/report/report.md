@@ -53,6 +53,17 @@ enumeration and formal closure replay found no failure.  Frozen author evidence
 reproduced with exactly 16 PASS rows and every advertised count.  This is a
 pre-adjudication report finding only; no tier motion is asserted.
 
+**Pre-adjudication lot-6 verdict: refuted-as-stated.**  The mathematical
+M21-X exclusion survived: the two-family classification, coalescence,
+wrap-congruence transport, endpoint bounds, T/H frames, all-\(j\) closure, and
+the two finite census conventions were independently reproduced.  The dossier
+nevertheless falsely says that each of its four exact programs exits 0 if and
+only if all its checks pass.  The archived `per_site_certificate.py` merely
+prints its accumulated failures and falls off the end with exit 0.  A mutation
+creating 104 analytic size failures at \(j=7\) still exited 0; adding the
+missing nonzero gate made the same input exit 1.  This is a pre-adjudication
+finding only; it moves neither a tier nor the door’s bar.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
@@ -128,6 +139,14 @@ pre-adjudication report finding only; no tier motion is asserted.
   - `math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/output/result.json`
   - `math/g0_cycles/L372_area1_shell/_index.md`
   - `math/g0_cycles/L372_area1_shell/_proof.md`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung.md`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/census.py`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/per_site_certificate.py`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/independent_audit.py`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/kill_tests.py`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output/`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_independent/`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_kill/`
   - `math/g0_cycles/L375_c1_kernel/_index.md`
   - `math/g0_cycles/L375_c1_kernel/_proof.md`
   - `math/lemmas.md`
@@ -160,7 +179,15 @@ pre-adjudication report finding only; no tier motion is asserted.
   `harness/lot5_l619/leg4_closure_exclusion.py`,
   `harness/lot5_l619/leg5_author_run.py`, and
   `harness/lot5_l619/run_all.py`; rerun instructions are in
-  `harness/lot5_l619/README.md`.
+  `harness/lot5_l619/README.md`; and
+  `harness/lot6_mixed_rung/leg1_direct_necklace.py`,
+  `harness/lot6_mixed_rung/leg2_coalescence.py`,
+  `harness/lot6_mixed_rung/leg3_wrap_transport.py`,
+  `harness/lot6_mixed_rung/leg4_frame_arithmetic.py`,
+  `harness/lot6_mixed_rung/leg5_author_battery.py`,
+  `harness/lot6_mixed_rung/leg6_per_site_gate_attack.py`, and
+  `harness/lot6_mixed_rung/run_all.py`; rerun instructions are in
+  `harness/lot6_mixed_rung/README.md`.
 
 ## Independence
 
@@ -260,6 +287,24 @@ All facts below were read from command output.
     no KILL/STOP directive arrived, and there is no arrival UUID.  The 49.4
     predecessor scratch was archived under `tmp/execute/prev/` and never
     adopted.
+11. **Lot-6 continuation checks.** At EXECUTE opening, HEAD was
+    `1db728cb53382259686df2b5fc8387a6a2f0536a`, `MERGE_HEAD` was absent,
+    `git log --merges main.collatz.g0..HEAD` printed no row, and the merge
+    base again printed
+    `75ea091a412e9ef7a95d7db48bf0936c161fa989`.  The sole status row was the
+    current untracked 49.6 plan.  A fresh `git archive` extraction of the
+    complete L372 shell and frozen ledger was 1,843,200 bytes with SHA-256
+    `2beee537419441ea101ca49ae068847842d8bfe6ed7cf54a4bb2b83db430cbf8`;
+    the dossier hash was `0f01611f6ddfbb4f559a3b52bd7302db7d3b434f584aa92380a9905ef6283f78`,
+    the per-site checker hash
+    `d7b220295ce5dd447316ebaf89022d287a52ebc38d856778c45b12875e413709`,
+    and the frozen ledger hash
+    `f58e8557af0fda82f2297feac03ff92a4cbddaf6bfa91666aad95da0b618ba59`.
+    The subscription table printed `[]`; inbox metadata printed
+    `0 unread (0 total; --all shows everything)` and `[]`.  No body was
+    opened, no KILL/STOP directive arrived, and there is no arrival UUID.
+    The 49.5 predecessor scratch was archived under `tmp/execute/prev/` and
+    never adopted.
 
 ## Lot 1 — L575
 
@@ -1897,24 +1942,427 @@ least 1 with no stale mark.  Part (e) passes.
 
 ## Lot 6 — M21-X mixed-rung dossier
 
-**NOT YET VERIFIED — pending.**
+**Verdict: refuted-as-stated.**  The candidate mathematical theorem and its
+cycle consequence survived the audit.  The dossier as a whole did not:
+`mixed_rung.md:382–384` says each of four exact programs exits 0 if and only
+if all its checks pass, but
+`evidence/mixed_rung/per_site_certificate.py:26–119` has no
+exit-determining predicate.  It accumulates and prints size/witness failures,
+then reaches end-of-file and exits 0.  The exact mutation attack in part (d)
+made this defect observable at an analytic \(j=7\) level.  This verdict is a
+pre-adjudication finding at the dossier’s candidate rung.  It moves neither a
+tier nor the door’s bar.
 
 ### (a) Restatement
 
-Pending.
+Let \(p_j/q_j\) be the convergents of
+\(\alpha=\log_2 3\), let
+\[
+s_j=(e_0,\ldots,e_{q_j-1}),\qquad
+E_r=\sum_{i<r}e_i,\qquad
+D_j=2^{p_j}-3^{q_j},
+\]
+and define
+\[
+\rho(w)=\sum_{i=0}^{q_j-1}3^{q_j-1-i}2^{E_i}.
+\]
+A seam move \((r,d)\) transfers \(d\) units from \(e_r\) to
+\(e_{r-1}\), with cyclic indices.  A mixed \(2+1\) configuration uses
+distinct seams with magnitudes 2 and 1 and must leave every letter positive.
+
+In my own words, M21-X says that no such legal mixed perturbation of any
+rotation of the standard necklace has \(\rho(w')\equiv0\pmod {D_j}\), at any
+level \(j\ge3\).  The proof classifies all legal configurations into
+\[
+P_r=((r,+2),(r+1,+1)),\qquad
+N_r=((r,-1),(r+1,-2)),
+\]
+proves a uniform exclusion for every legal site when \(j\ge7\), and closes
+\(j=3,4,5,6\) by exact finite tables.  The cyclic convention contains
+\(2q_j\) formal \(P/N\) sites; the interior fixed-cut convention contains
+\(2(q_j-2)\), without multiplying by rotations.
+
+Since an integer periodic orbit with offset \(c=\pm1\) necessarily satisfies
+\(xD_j=c\rho(w')\), nondivisibility excludes an integer cycle with such a
+parity word, for either sign of \(x\).  The dossier does **not** exclude the
+three-distinct-unit area-3 component, area 4, nonconvergent cells, or L526.
+Letter validity is part of the theorem, not a dispensable convenience.
 
 ### (b) Audit-checklist verdicts
 
-Pending.
+#### Commission-specific surfaces
+
+1. **M21 classification and coalescence — survived.**  A magnitude-\(2\)
+   transfer from a \(1/2\)-letter necessarily makes its donor nonpositive.
+   A distinct unit seam can repair that same letter only from the adjacent
+   side.  The two possible orientations are exactly \(P_r\) and \(N_r\).
+   Direct positivity then gives
+   \(e_r=e_{r+1}=2\) for \(P_r\) and
+   \(e_{r-1}=e_r=2\) for \(N_r\); no third orientation survives.  Verifier
+   leg 2 checked all 145,996 interior legal sites and, without importing the
+   collapsed formulas, obtained carry coefficients \(9+4=13\) and
+   \(-3-6=-9\).  It also rebuilt 362 complete perturbed words through
+   \(j=8\).
+2. **Letter-validity fence — survived and is load-bearing.**  For
+   \(s_3=(2,1,2,1,2)\), the formal \(N_3\) move gives
+   \[
+   w'=(2,1,1,0,4),\quad
+   \rho(w')=81+108+72+48+16=325=25\cdot13,
+   \]
+   while \(D_3=2^8-3^5=13\).  The zero letter excludes it from the theorem.
+   Leg 1’s control recovered this exact witness and also found its rotated
+   formal representative \(N_4\); it found no legal hit.
+3. **Wrap transport — survived.**  Verifier leg 3 recomputed both
+   concatenations at all 1,076 nontrivial splits of \(s_j\),
+   \(3\le j\le8\), and checked the exact identity
+   \[
+   3^i\rho(uv)-2^{E(u)}\rho(vu)=-D_j\rho(u).
+   \]
+   It separately checked equivalence of the two hit congruences.  The dossier
+   uses this equivalence, not a false equality of original-cut numerators.
+4. **Lifted endpoints and normalization — survived.**  The proof treats
+   \(E_{-1}=-e_{q-1}\), \(E_0=0\), and \(E_q=p\) explicitly.  In all three
+   endpoint regimes \(A-V\ge1\); the detailed inequalities are in part (c).
+   Negative powers appear only as units modulo \(|D_j|\), where
+   \(\gcd(6,D_j)=1\), and are cleared before the size comparison.
+5. **Frames T and H — survived.**  Exact verifier arithmetic reproduced
+   \[
+   \frac4{15}<1,\qquad \frac2{27}<\frac3{10},\qquad
+   \frac2{81}<\frac3{10},\qquad
+   2+\frac{11}{10}+\frac1{12}=\frac{191}{60}<4,
+   \]
+   and
+   \[
+   \left(\frac{16}{5}-2\right)Q+(12-8)
+   =\frac65Q+4.
+   \]
+   Eight finite theta brackets were also checked by exact integer-power
+   comparisons.  The T/H mod-\(2\)/mod-\(3\) witnesses are strict and the
+   two frames partition all legal sites for \(j\ge7\).
+6. **L372 source fidelity — survived.**  At L372’s own frozen proof sites,
+   identity (4) is exactly (W); the “Size facts used throughout” give the
+   \(3/10\) lower and \(4/5\) previous-level upper bounds in (S); its
+   balanced-path corollary gives (V) on the interior coordinates used here;
+   and its master condition is exactly
+   \(q-q'\ge(16/5)\log_3q^++12\), with \(j\ge7\) finite coverage and L328
+   closure for every \(j\ge14\).  The dossier does not strengthen any of
+   these inputs.
+7. **Finite census and author battery — survived numerically.**  A fresh
+   archived run reproduced 146,008 cyclic and 145,996 interior legal sites,
+   zero legal hits, 64,711 T sites and 81,297 H sites, zero witness failures,
+   and five size failures only at \(j=3,4,6\).  The independent author audit
+   rebuilt 2,164 formal configurations through \(j=8\) with zero legal hits.
+   All K1–K5 families (seven printed subchecks) returned true.
+8. **Reproducibility exit contract — refuted.**  The statement
+   “four independent exact programs … each exits 0 iff all its checks pass”
+   at `mixed_rung.md:382–384` is false.  The per-site checker increments
+   `szf` and `wf` at lines 79–101 and prints them at lines 111–119, but has
+   neither a final Boolean nor `SystemExit`.  Replacing only its modulus line
+   by `M = 1 if j == 7 else abs(D)` caused all 104 legal \(j=7\) sites to
+   print size failures (109 total), yet the process exited 0.  The identical
+   mutant with a planted nonzero gate exited 1.  This is the
+   verdict-bearing defect; it does not refute the mathematical exclusion.
+9. **Cycle consequence and scope fences — survived.**  The conclusion uses
+   only the necessary equation \(xD=c\rho\), so it is valid for \(c=\pm1\)
+   and either sign of the integer.  It makes no all-\(c\) claim.  The
+   nonconvergent \(3x-1\) cell, area 4, L526, and the distinct-unit area-3
+   branch remain expressly outside scope.
+
+#### Canonical failure modes
+
+- **“Almost all” upgraded to “all” — not found.**  The all-site theorem comes
+  from the symbolic T/H partition; finite tables are confined to their stated
+  levels.
+- **Induction presupposing termination — not applicable.**  Standard-word
+  recursion and the finite site scans have explicit finite indices; no orbit
+  termination is assumed.
+- **Probabilistic or averaging heuristic as proof — not found.**  All
+  decisions are exact divisibility, parity, or size comparisons.
+- **Circular use of a Collatz-equivalent statement — not found.**  The proof
+  assumes only a candidate hit and rules it out; the cycle equation is used in
+  its necessary direction.
+- **Exceptional sets dropped from density reasoning — not found.**  There is
+  no density argument, and the letter-invalid set is explicitly excluded and
+  exhibited by the \(325\) witness.
+- **2-adic conjugacy misuse — not found.**  Modular inverse powers are units
+  in a finite residue ring; no conclusion is transported from the full
+  \(2\)-adic shift to the positive integers.
+- **Finite verification sold as more than base cases — not found in the
+  mathematics.**  Uniformity beyond the census follows from (W)/(S)/(V)/(LC)
+  and L328, not extrapolation.  The separate executable-claim overstatement is
+  the exit-gate finding above.
+- **Relaxed or averaged convergence substituted for an orbit — not
+  applicable.**  No convergence argument occurs.
+
+#### Named patterns
+
+- **Model-class transport instead of entailment — not applicable.**  No
+  axiom-system extension is classified.
+- **Infinite-family uniformity from finite instances — survived.**  The
+  \(j\ge14\) tail is the explicit L328-backed proof; the \(j\le13\) scan is
+  not presented as its source.
+- **Consequence sentences — survived mathematically.**  The integer-cycle
+  consequence and every NOT-claimed fence were audited separately.  The
+  reproducibility consequence at lines 382–384 failed separately.
+- **Sequence inventory bounds — survived.**  The inventory is exactly the
+  \(q_j\) cyclic adjacent pairs with two formal orientations, restricted by
+  positivity.  The fixed-cut inventory is exactly \(1\le r\le q_j-2\).
+- **Reproducibility notes — refuted.**  Counts and commands reproduced, but
+  the asserted if-and-only-if exit behavior did not.
+- **Verdict words spelled in full — survived.**  This report uses
+  `refuted-as-stated` and `refutation-failed` only in their full meanings.
+- **Certified-bracket functions fail loudly — not otherwise applicable.**
+  The continued-fraction and size checks use exact powers rather than a
+  capped enclosure routine.  The neighboring fail-loud obligation is exactly
+  what the per-site entry point violates.
+- **Decorative harness leg — refuted on the frozen per-site acceptance
+  surface; not found in the verifier harness.**  Falsifying its analytic size
+  checks does not change the author process exit, so those checks are
+  decorative with respect to acceptance.  Each of the six verifier legs has a
+  named control that printed `CONTROL FLIPPED` and exited nonzero.
+
+The neighboring disciplines were checked at their own homes.  No
+orbit-ensemble statistic occurs, so deduplication is inapplicable.  The
+evidence-tests-its-own-clauses discipline fails at the same per-site exit gate;
+the mathematical statement clauses have independent verifier coverage.
 
 ### (c) Weakest steps re-derived
 
-Pending.
+1. **Why exactly two families, and why the constants are \(13\) and
+   \(-1\cdot3^2\).**  A seam \((r,d)\) changes only the carry at height
+   \(E_r\).  For \(d=+2\), positivity forces a \(+1\) repair from seam
+   \(r+1\), giving \(P_r\) and \(e_r=e_{r+1}=2\).  The two separate carry
+   changes are
+   \[
+   3\cdot2^{E_r}3^{q-r-1},
+   \qquad
+   2^{E_r+2}3^{q-r-2}.
+   \]
+   Factoring \(2^{E_r}3^{q-r-2}\) leaves \(9+4=13\), proving (M+).
+   For a magnitude-\(-2\) donor, the only repair is the \(-1\) seam on the
+   other side, namely \(N_r\), and positivity forces
+   \(e_{r-1}=e_r=2\).  The two changes are
+   \[
+   -2^{E_r-1}3^{q-r-1},
+   \qquad
+   -3\cdot2^{E_r}3^{q-r-2}.
+   \]
+   Relative to \(2^{E_r-1}3^{q-r-2}\), their coefficients are \(-3\) and
+   \(-6\), hence
+   \[
+   \rho(N_r)-\rho(s_j)=-2^{E_r-1}3^{q-r}.
+   \]
+   The derivation uses \(e_r=2\), explaining exactly why the zero-letter
+   witness lies outside it.
+
+2. **Wrap equivalence, Wronskian collapse, and endpoint positivity.**  The
+   concatenation law
+   \[
+   \rho(uv)=3^{|v|}\rho(u)+2^{E(u)}\rho(v)
+   \]
+   gives, for \(i=|u|\), \(h=E(u)\), and \(p=E(uv)\),
+   \[
+   \begin{aligned}
+   3^i\rho(uv)-2^h\rho(vu)
+    &=\bigl(3^{|u|+|v|}-2^{E(u)+E(v)}\bigr)\rho(u)\\
+    &=-D_j\rho(u).
+   \end{aligned}
+   \]
+   Thus rotation multiplies a numerator by a \(2\)-\(3\) unit modulo
+   \(D_j\); zero congruence is equivalent, although literal numerators at a
+   wrap need not agree.  After rotation makes the pair interior, (M+) or
+   (M-) therefore yields
+   \[
+   \rho_j+\eta c2^V3^B\equiv0\pmod {D_j}.
+   \]
+   Multiplication by \(U=D_{j-1}\) and L372’s exact (W) gives the binomial
+   \[
+   C=(-1)^j2^A+\eta cU2^V3^B\equiv0\pmod {D_j},
+   \qquad A=p+p'-2.
+   \]
+   No candidate L576 or L618 predicate enters.
+
+   The three boundary coordinates are safe.  For \(P\) at \(r=-1\),
+   \(V=-e_{q-1}<0\).  For \(P\) with \(0\le r\le q-2\),
+   \(p-E_r\ge q-r\ge2\), so \(A-V\ge p'\).  For \(N\) with
+   \(1\le r\le q\), \(V=E_r-1\) and
+   \(p-E_r\ge q-r\), so \(A-V\ge p'-1>0\) at \(j\ge7\).
+
+3. **The strict T/H size closure.**  Put \(\ell=\log_3 2<1\) and
+   \(\theta_n=p_n-q_n\alpha\).  From (V) and
+   \(|\theta_j|,|\theta_{j-1}|<1/12\),
+   \[
+   \log_3 2^{A-V}
+   \le q+q'-r+
+      \ell\left(\theta_j+\theta_{j-1}+\frac1{10}\right)
+   <q+q'-r+1,
+   \]
+   since \(1/12+1/12+1/10=4/15<1\).  Also
+   \(c|U|\le13|U|<(52/(5q))3^{q'}<3^{q'}\) for \(q\ge306\).
+   In Frame T, \(r\ge q'+Q+4\) therefore makes both terms smaller than
+   \(3^{q-Q-3}\), while parity or reduction modulo 3 proves nonzero:
+   \[
+   0<|C_T|<\frac2{27}\frac{3^q}{q^+}
+   <\frac3{10}\frac{3^q}{q^+}<|D_j|.
+   \]
+
+   Outside T, trade the defect once by
+   \((V,B)\mapsto(V+p,B-q)\), clear the common unit, and split at
+   \(V=p'-2\).  The resulting integers are exactly
+   \[
+   C_H=(-1)^j2^{p'-2-V}3^{q-B}+\eta cU
+   \]
+   or
+   \[
+   C_H=(-1)^j3^{q-B}+\eta cU2^{V-p'+2}.
+   \]
+   They are nonzero modulo 3 because \(q-B\ge1\) and \(3\nmid cU\).
+   The second exponent obeys
+   \[
+   V-p'+2\le(r-q')\alpha+
+      2+\frac{11}{10}+\frac1{12}
+   =(r-q')\alpha+\frac{191}{60}<(r-q')\alpha+4.
+   \]
+   H gives each term \(<3^{q'+Q+8}\), and (LC) gives
+   \[
+   q-Q-(q'+Q+8)\ge
+   \left(\frac{16}{5}-2\right)Q+(12-8)
+   =\frac65Q+4>4.
+   \]
+   Hence
+   \[
+   0<|C_H|<
+   \frac2{81}\frac{3^q}{q^+}
+   <\frac3{10}\frac{3^q}{q^+}<|D_j|.
+   \]
+   This closes every \(j\ge7\) site.  The exact \(j=3,4,5,6\) table closes
+   the base; L372/L328 supply the all-\(j\) LC input rather than a finite
+   extrapolation.
 
 ### (d) Strongest attack and outcome
 
-Pending.
+The strongest successful attack targeted evidence gating rather than the
+already well-defended congruence.  From a fresh archive, verifier leg 6 changed
+only
+
+```text
+M = abs(D)
+```
+
+to
+
+```text
+M = 1 if j == 7 else abs(D)
+```
+
+inside `per_site_certificate.py`.  This falsifies every analytic size
+certificate at \(j=7\) while leaving enumeration and reporting intact.  The
+mutant printed
+
+```text
+j= 7 ... valid_sites=104 ... size_fail=104 wit_fail=0
+...
+size failures: 109   witness failures: 0
+observed_exit=0
+REAL LEG PASS: ATTACK CONFIRMED
+```
+
+The control appended a conditional acceptance gate requiring the dossier's
+exact advertised totals (including exactly the five documented base-level
+size failures) to the same mutant.  It printed the same 104 analytic failures,
+exited 1, and printed `CONTROL FLIPPED`.  Thus the report does not merely infer
+a missing gate from source: it exhibits an input on which the advertised exit
+equivalence is false.
+
+The mathematical attack was structurally disjoint.  The author census uses
+lifted \((r,V,B)\) representatives, coalesced defect formulas, and T/H
+normalization.  Verifier leg 1 instead:
+
+1. constructs each standard necklace from its concatenation recursion;
+2. advances the **exact integer numerator** of each successive rotation using
+   \(\rho(ev)=3^{q-1}+2^e\rho(v)\) and
+   \(\rho(ve)=3\rho(v)+2^{p-e}\);
+3. changes the three affected letters directly at displayed positions
+   \(0,1,2\);
+4. evaluates the two changed carry summands separately and tests divisibility
+   by \(|D_j|\).
+
+It uses neither lifted coordinates nor either frame.  It checked all levels
+\(3\le j\le13\), rebuilt every one of the 2,164 formal words through \(j=8\),
+matched 146,008 cyclic and 145,996 interior legal sites, and found zero legal
+hits.  Hence the evidence-surface refutation is not being used to conceal a
+failed mathematical reproduction.
+
+For the individual verifier runs below, set
+
+```sh
+H=.fractal/main.collatz.g0.verify_corner_pool4/harness/lot6_mixed_rung
+```
+
+The exact invocations and observed outcomes were:
+
+| Leg | Real command | Control command | Observed outcome |
+| --- | --- | --- | --- |
+| 1 | `python3 "$H/leg1_direct_necklace.py"` | `python3 "$H/leg1_direct_necklace.py" --control-admit-invalid` | real 0; control 1, exact \(325=25\cdot13\) witness |
+| 2 | `python3 "$H/leg2_coalescence.py"` | `python3 "$H/leg2_coalescence.py" --control-bad-exponent` | real 0; control 1, direct \(13\) versus planted \(26\) |
+| 3 | `python3 "$H/leg3_wrap_transport.py"` | `python3 "$H/leg3_wrap_transport.py" --control-bad-sign` | real 0; control 1, exact \(-13\) versus planted \(+13\) |
+| 4 | `python3 "$H/leg4_frame_arithmetic.py"` | `python3 "$H/leg4_frame_arithmetic.py" --control-bad-constant` | real 0; control 1, \(191/60\ne191/61\) |
+| 5 | `python3 "$H/leg5_author_battery.py" --repo-root .` | `python3 "$H/leg5_author_battery.py" --repo-root . --control-expected-count` | real 0; control 1, 146,008 versus planted 146,009 |
+| 6 | `python3 "$H/leg6_per_site_gate_attack.py" --repo-root .` | `python3 "$H/leg6_per_site_gate_attack.py" --repo-root . --control-repaired-gate` | real 0 confirms attack; conditional-gate control 1 |
+
+Every control printed `CONTROL FLIPPED`; its nonzero exit is the expected
+negative result.
+
+The complete preserved run, under Python 3.13.12 with standard-library-only
+verifier code, was:
+
+```sh
+timeout 900s env PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot6_mixed_rung/run_all.py \
+  --repo-root .
+```
+
+It printed, in particular:
+
+```text
+leg 1: 146008 cyclic / 145996 interior, zero legal hits
+leg 2: 145996 coalescences; 362 full-word identities through j=8
+leg 3: 1076 exact wrap splits through j=8
+leg 4: exact 4/15, 2/27, 2/81, 191/60, and LC arithmetic
+leg 5: all four archived author programs and advertised counts reproduced
+leg 6: 104 planted analytic failures still gave author exit 0
+M21-X COMPLETE HARNESS: 6 REAL LEGS PASS; 6 CONTROLS FLIPPED
+```
+
+The controls respectively admitted the \(325\) invalid hit, shifted the M+
+exponent, reversed the wrap identity sign, changed \(191/60\) to \(191/61\),
+changed the expected cyclic total to 146,009, and supplied the absent
+per-site nonzero gate.  Every control printed `CONTROL FLIPPED` and exited
+nonzero.  The commands are also preserved in
+`harness/lot6_mixed_rung/README.md`.
 
 ### (e) Dependency check
 
-Pending.
+The sole live-parent content read was
+`git show main.collatz.g0:math/lemmas.md`.  At verdict filing,
+`main.collatz.g0` resolved to
+`11dfffd078518e226be80963eaa61d2e5956c4ca`; those ledger bytes had SHA-256
+`66c3cdc6525bbb9e596966d1bd631d0f04874bb93b4bbd8342bb76a44a341215`.
+The frozen ledger hash was
+`f58e8557af0fda82f2297feac03ff92a4cbddaf6bfa91666aad95da0b618ba59`.
+
+| Row | Actual use in M21-X | Live standing | Stale |
+| --- | --- | ---: | --- |
+| L372 | (W), (S), (V), (LC), standard-word/cycle framework | proved, tier 1 | absent |
+| L328 | effective irrationality-measure closure of (LC) for every \(j\ge14\), expressly named in the dossier and L372 | proved, tier 1 | absent |
+| L5/L118/L167 | barrier and method-fence context only; not premises | proved, tier 1 | absent |
+| L526 | expressly excluded target | open, no tier | absent |
+| L576 | comparison/rejected rename only; no result imported | open, no tier | absent |
+| L618 | explicitly not imported | proved, tier 0 | absent |
+
+L372’s own proof sites carry exactly the four facts used; its live ledger row
+also discloses L328 behind the all-\(j\) closure.  The open and tier-0 rows in
+the table are identification, scope, or nonconsumption surfaces, not
+load-bearing citations.  M21-X cites no earlier lot in this batch.  Thus part
+(e) passes under the strict dependency rule; it does not cure the independent
+reproducibility-surface refutation.
