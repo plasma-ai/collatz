@@ -6,7 +6,9 @@ desc: |
   swept under v_2(n+1) < A, the predecessor witness checked outside
   that fence, and the closed-form caps
   s_2 <= 114 / 190, the s_1 >= 49 band condition, the h <= 138 comb
-  cap, and the vacuity verdicts on L573/L574; 15 checks), and a
+  cap, and the vacuity verdicts on L573/L574 -- L573's r >= 145
+  tail threshold verified against its exact guard inequality rather
+  than asserted as a literal comparison; 15 checks), and a
   no-shared-code re-derivation of every cap in pure integer
   arithmetic including the witness that the superseded iterated
   bound is not an element upper bound (12 checks).

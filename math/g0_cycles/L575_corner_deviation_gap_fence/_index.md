@@ -44,7 +44,9 @@ statement: |
   s_1 <= 74 (indeed <= 73); if s_1 <= 26 then s_2 <= 114 (the cap
   t + max{k : 2^{k+t+1} <= 3^t (X*+1) + 2^t}, maximised at t = 26);
   unconditionally s_2 <= 190; and s_2 >= 150 forces s_1 >= 49. A
-  sparse-comb word (L573's family) can be a candidate word only
+  sparse-comb word (L573's family) can be a candidate word (that is,
+  the min-rotation word of a hypothetical corner cycle whose minimum
+  lies in the window just stated) only
   with r <= 114 and comb spacing h <= 138 (the m = 2 gap cap at
   r = 114), i.e. for at most 2397 * 137 = 328389 of its parameter
   triples. (iii) THE DESIGN FENCE: a corner word family whose
@@ -160,7 +162,10 @@ restated whole is the open act; no independent tier is asserted.
 - [x] REPAIR: the cell identity is restated under
   v_2(n+1) < A; the stronger corner size fence is explicit, and the
   missing regression makes the documented 15-check leg contain
-  exactly 15 exit-determining checks.
+  exactly 15 exit-determining checks -- each falsifiable by
+  perturbing the content it asserts, the tail-threshold comparison
+  bound to L573's exact guard inequality rather than to two
+  literals.
 - [ ] Independent adversarial audit of the restated whole.
 - [ ] Depth extension if a successor family needs it: caps on s_3 and
   beyond follow from the same element bound (the m = 2 instance
