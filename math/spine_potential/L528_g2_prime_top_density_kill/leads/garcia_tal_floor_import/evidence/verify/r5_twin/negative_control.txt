@@ -1,0 +1,4 @@
+usage: check.py [-h] [--max-n MAX_N] [--max-depth MAX_DEPTH]
+                [--census-power CENSUS_POWER] [--sign {-1,1}]
+check.py: error: argument --sign: invalid choice: '0' (choose from -1, 1)
+negative-control exit status: 2

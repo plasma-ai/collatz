@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:25:00Z
-updated: 2026-07-29T21:25:00Z
+updated: 2026-07-30T05:00:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure
@@ -142,6 +142,26 @@ profile's periodic extension at a phase, cell fire test
    both sides). The family has NO remaining life at any base; (R-b)
    is not needed at all in the values form (L584 Theorem U absorbs
    the intercept via the occurrence input at a one-bit price).
+
+**The (50508,31867) rung's runnable legs (adopted evidence, graded).**
+The third exact point's full certificate chain is runnable at
+`evidence/ra_next_rung/`: `indep_cf.py` (the rung and its subcritical
+flank certified by exact power comparisons + Stern–Brocot mediant
+descent; D = 3^31867 − 2^50508 at 50491 bits; plateau prediction
+L* = 176250 = p + p′ − 1), `indep_z.py --stage new` (the exhaustive
+defect staircase over all 50508 phases, both cells' exact fire
+boundaries — prefix b0 = 37633, shifted b0 = 125758, each verified
+firing and failing one above — and the stage-2 frontier conversion),
+`ceiling_law_derived.py` (Lemma A/Lemma B/Corollary C exact at every
+measured rung), and `plateau_zero_row.py` (the zero-row theorem at all
+certified rungs). All four re-run green from this home. Grading note at
+adoption: the derivation prose's Lemma A gloss overstates the ceiling
+by exactly one at the two D = 1 rungs — the exact side condition is
+item 4's (L584's corrected form); the ceilings asserted here are the
+exact integer comparisons, which are unaffected. The conditional
+frontier sentence carries its rider verbatim: the exclusion rides L261
+Theorem A (tier 2, cited) and this lead's stage-2 pad conversion,
+which is author-recorded prose not audited by the cell's chain.
 
 **Consequence for ranking** (prose judgment): the chart's F3 all-scale
 CF lock is not a parallel route to the DIV-face kill — it is UPSTREAM

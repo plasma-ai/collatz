@@ -86,11 +86,18 @@ statement: |
   family has the same class count and the price sheet is
   family-uniform. A q = 5, 9 decrease kill is NOT claimed.
 
-  (v) VERDICT (BAR-FAIL for s4 and s4b, kill-only). At the committed
-  instance (3, +1) and its twin (3, -1), for every template (K, m) in
-  the grid and every E of UPPER NATURAL DENSITY 0: there is no MARF R,
-  no delta > 0 and no n_0 with R(T^K x) - R(x) <= -delta for all
-  x >= n_0 with x not in E. Consequently no statement of shape s4 (the
+  (v) VERDICT (BAR-FAIL for s4 and s4b on the witnessed inventory,
+  kill-only). At the committed instance (3, +1) and its twin (3, -1),
+  for every template (K, m) in the grid and every E of UPPER NATURAL
+  DENSITY 0: there is no MARF R drawn from the witnessed closure
+  inventory -- the four standard unions and the K = 1 compound (fifth)
+  family, the classes on which L167's Farkas closure is instantiated
+  here -- no delta > 0 and no n_0 with R(T^K x) - R(x) <= -delta for
+  all x >= n_0 with x not in E. MARF readers OUTSIDE that inventory
+  (the window-tuned residue classes admitted by L167's
+  arbitrary-finite-U quantifier) are NOT excluded by this proof: that
+  branch is unproved and carries no load in this row or its consumers.
+  Within the witnessed scope, no statement of shape s4 (the
   orbit-value joint reader) or s4b (its general residue-alphabet
   extension) supports a decrease: the reader's residue coordinate is
   word data plus one non-eating initial label by (i) and (iii), its
@@ -106,7 +113,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-07-29T03:49:24Z
+updated: 2026-07-30T04:50:00Z
 ---
 
 # wall/wallb/d4_d5/L571_affine_collapse_repair

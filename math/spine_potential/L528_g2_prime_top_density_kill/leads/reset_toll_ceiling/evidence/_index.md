@@ -6,8 +6,9 @@ desc: |
   its exact-identity branch, the gap window, the global clearance
   cone with the exact (x+1) transfer, the single-charge cone, the
   reduction to L577(C) summed, the
-  telescope's absorption, and the H2 bridge through L577(E) -- plus
-  two sharpness families, four firing mutations, and the
+  telescope's consecutive-tail obstruction and its cofinal-subsequence
+  falsifier, and the H2 bridge through L577(E) -- plus two sharpness
+  families, the bank-sign counterinput, firing mutations, and the
   grammar/creature controls. Exact int/Fraction; 16 legs, exit 0 =
   green.
 tags: []
@@ -67,20 +68,27 @@ statements that mention it are converted to integer comparisons of powers
 - **H** — the cone `3a ≤ 2τ + Q_r` at arbitrary later times, the global toll
   `A^3 3^{3O} < 2^{5τ+Q_r}M^3`, and the exact `(x+1)` transfer
   `2^{τ+a}M = A·3^O·P_{e,k}` multiplied out independently in `Fraction`
-  arithmetic with `P_{e,k} > 1` checked separately.
+  arithmetic with `P_{e,k} > 1` checked separately; the retained-bank form
+  `A^3 3^{3O}P_{e,k}^3 ≤ 2^{5τ+Q_r}M^3` is then checked directly.
 - **I** — the record-return toll on slope-record pairs, with the record
   condition `F(r') ≥ F(r)` decided exactly as `3^{ΔO} ≥ 2^{Δt}`, and the
   consecutive-pair consequence `3^d ≥ 2^{d+g}`.
 - **J** — the single-charge cone at every later anchor, with the block layout
   `ρ_i = e + G_i + D_{i−1}` verified as an identity at each index.
-- **K** — the ceiling: the window form, the L577(C)-summed bound, and the
-  identity showing the toll's `P`-free lower bound *is* that bound.
-- **L** — the telescope on strides 1, 2 and 3. The absorption and the `V = 0`
-  triviality are printed as arithmetic, not as checks, because they are
-  statements about the display rather than instances of it: a kill through the
-  telescope needs average sampled depth above `5V/(5 − 2log_2 3)`, and the
-  depth toll summed plus slope runaway cap the average depth at that same
-  constant.
+- **K** — the ceiling: the window form, the exact slack identity
+  `slack = 2^{ΣQ−S1}P^3`, and the L577(C)-summed bound checked
+  **independently**. The counterinput `(S1,ΣQ,P)=(1,0,4/3)` makes the slack
+  `32/27 > 1` while `ΣQ ≥ S1` is false, so the bank cannot be dropped in that
+  direction.
+- **L** — the telescope on strides 1, 2 and 3, followed by a native
+  quantifier-seam leg. The two periodic max-plus words
+  `(d,g)=((9,2,2,2,2),(1,1,1,1,1))` and
+  `((9,1,2,2,2,2),(2,1,1,1,1,1))` satisfy the cofinal-selected premise and
+  falsify the claimed absorption at `V=1` and `V=0`; the exact seed-63 finite
+  window corroborates the same index substitution. The obstruction passes
+  when scoped to a **consecutive anchor tail** because neither word has
+  tailwise bounded clearance. A live mutation changing that scope back to
+  “cofinal selected anchors” must fail.
 - **M1**, **M2** — the two sharpness families re-derived from their stated
   rules (never tabulated): the odd-Mersenne family, which lands on the identity
   branch, and the bounded-bank seam family on the `3/5` financing seam.
@@ -96,8 +104,9 @@ statements that mention it are converted to integer comparisons of powers
 - **O** — the H2 bridge through L577(E): the pd-iff `5a ≥ Q_r` at every run
   point; every positive-depth pd time sits in a block whose anchor is itself
   pd with `Q ≤ 5a`; depth-0 pd times land on the previous anchor with `Q = 0`;
-  and a pd anchor's block realizes the minimum pd depth `ceil(Q_r/5)`
-  (`Q_r > 0`) or is all-pd (`Q_r = 0`) — the finite content of
+  and a pd anchor's block realizes the minimum positive pd depth
+  `ceil(Q_r/5)` when `Q_r > 0`, while the `Q_r=V=0` bridge uses the pd even
+  exit of depth zero — the finite content of
   `H2 ⟺ ∃V:` cofinally many pd anchors with `Q_r ≤ 5V`.
 
 ## Scope, stated loud

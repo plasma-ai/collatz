@@ -178,7 +178,9 @@ a lap that only watches child lanes is burn.
 **Your opening docket (the chart's ranked routes, yours to sequence):**
 
 - **The Banach–Tarski reformulation program** on the
-  L9/L66/L337/L416/L417/L419/L526/L529 leads ladders, led by the one-object
+  L9/L66/L337/L416/L417/L526/L529 leads ladders (L419 reads REFUTED on the
+  live ledger — its ladder items route via the live successor rows, never
+  the dead row), led by the one-object
   reduction (the four carrier demands staying singletons under recorded
   translations). Every reformulation entry states its implication direction
   (equivalent / stronger / weaker-but-informative) and prices its bridge

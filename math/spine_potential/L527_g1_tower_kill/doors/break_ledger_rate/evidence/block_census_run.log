@@ -1,0 +1,8 @@
+stamp=3.5
+RESULT PASS
+output=.fractal/main.collatz.g1/tmp/attack/block_census_results.json
+anchor_hops=1888645
+nonempty_blocks_raw=364232
+nonempty_blocks_unique=18140
+v3_advertised_failures=13488
+pilot_pose_pair_reproduced=False

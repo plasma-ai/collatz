@@ -55,7 +55,7 @@ depends_on:
   - L17
   - L18
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-28T10:47:13Z
+updated: 2026-07-30T04:37:22Z
 ---
 
 # models_computation/L19_immortal_tag_configurations
@@ -68,10 +68,12 @@ computations (the period-40 trace in the appendix), the census method with its
 tripwires and grounding, the two-pattern R-avoidance argument, and the corollary
 that no global termination certificate exists.
 
-[[models_computation/L19_immortal_tag_configurations/doors/_index|doors/]]:
-Doors of L19: the walled refutation program against the witnesses and the census
-(including the successful, repaired attack on the R-avoidance prose), and the
-open literature-novelty question.
+[[models_computation/L19_immortal_tag_configurations/doors/_index|doors/]]: Doors of L19: the walled refutation program against the witnesses
+and the census (including the successful, repaired attack on the
+R-avoidance prose), the open literature-novelty question, and the
+open minimal-programmable-extension door -- the arithmetic-side
+boundary between the exact instance and the Conway-programmable
+family.
 
 [[models_computation/L19_immortal_tag_configurations/evidence/_index|evidence/]]:
 Machine evidence for L19: both periodic traces word-by-word with minimality and
@@ -81,14 +83,15 @@ pure-a value, the exhaustive census with third-cycle and guard tripwires and an
 armed-tripwire control, and mutation falsifiability (48 single-letter mutants,
 three production mutations).
 
-[[models_computation/L19_immortal_tag_configurations/leads/_index|leads/]]:
-Leads of L19: the immortality-tradition citation pin -- Hooper
+[[models_computation/L19_immortal_tag_configurations/leads/_index|leads/]]: Leads of L19: the immortality-tradition citation pin -- Hooper
 1966 (Turing-machine immortality undecidable, the founding
 result), Kari-Ollinger 2008 (immortality undecidable even in
 reversible computing), Wang 1963 (the tag/lag-system frame) --
 the three lineages the novelty door names, pinned as the
 attribution baseline and candidate census techniques for its
-charged, still-unexecuted search.
+charged, still-unexecuted search; and the minimal-gap object --
+the first pass at the minimal_programmable_extension door's bar,
+with the compiler probe, three fences, and the priced bridge.
 
 ***
 
@@ -210,6 +213,14 @@ exists or is named for this claim.
   whole-statement coverage is realistic. A witnesses-plus-avoidance
   fragment would be a disclosed partial warrant, never
   whole-statement coverage.
+- [ ] The arithmetic-side boundary is chartered at the
+  [[models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/_index|minimal_programmable_extension]]
+  door; the first pass at its bar (a) is filed on the
+  [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|minimal_gap_object]]
+  lead (tier 0): compiler probe green at modulus 6Q, the single-completion fence
+  with its exact criterion, the open-band modulus axis, the state-sharing
+  bound. Open there: the reachability-restricted gap, the decrement-routed
+  sharing case, GCF(3).
 
 **Next:**
 1. Search the tag-system immortality literature (the

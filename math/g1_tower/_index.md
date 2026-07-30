@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-29T20:42:31Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower
@@ -174,6 +174,77 @@ both endpoint mantissas <= M (no gap hypothesis), and for fixed
 within K hops — bounded-bank returns have hop distance tending to
 infinity. Conditional on the cited Evertse theorem (ineffective); the
 door's F-ledger complement narrows to the unbounded bank. Map: T.
+
+[[g1_tower/L591_linear_forms_import_row/_index|L591_linear_forms_import_row/]]: L591 (the explicit linear-forms import row, archimedean + 2-adic):
+three source-carried lower-bound theorems — the Matveev-lineage
+archimedean carrier (Ddamulira–Luca–Rakotomalala arXiv 1707.07229v1,
+§2 Thm 2), the Yu-lineage 2-adic bound (de Weger, CWI Tract 65,
+Lemma 2.6, full printed constant table), and Bugeaud–Laurent's
+sharper two-log 2-adic bound (JNT 61 (1996), Thm 3) — with
+source-literal specializations, three consumer interfaces (C1–C3),
+the degenerate-case ledger, and SHA-256 source pins. Consumed as
+published; single-source import on each leg. Map: none consumed.
+
+[[g1_tower/L592_moving_threshold_bridge_height/_index|L592_moving_threshold_bridge_height/]]: L592 (the moving-threshold bridge-height law; candidate proof,
+import-conditional on the u ≠ 1 face via L591's interface C1, the
+u = 1 face on L328 alone): a W-uniform effective endpoint
+bridge-height law (the import applied once, after all intermediate
+mantissas cancel), composed with the cross-window height recursion
+(H-REC)/(H-DROP), yields two effective moving thresholds for
+bounded-bank endpoint returns on late consecutive-pd stretches —
+K_M(t_-) linear in the stretch-minimum exit height, and H_0^M(Q)
+logarithmic in the current clearance via the geometric tail floor.
+A lower SPACING law, not a payment/supply law. Map: T.
+
+[[g1_tower/L593_first_attainer_financing_law/_index|L593_first_attainer_financing_law/]]: L593 (the first-attainer financing law): for every anchor the
+clearance is financed exactly by the FIRST pd anchor after it —
+four faces of one object (first-attainer, nearest-neighbour, record
+ledger, terminal spike), with the two repairs (reset tie priority;
+Q > 0 on the unclipped forms) part of the statement, the scope
+correction reading the row as a sharpening of L578(e), and the L305
+join (a join, not a rename). Composed with L577(E), H1 becomes a
+nearest-neighbour demand on consecutive pd anchors, TENDING
+preserved termwise. Map: T.
+
+[[g1_tower/L594_exit_regime_r1_r2/_index|L594_exit_regime_r1_r2/]]: L594 (R-1/R-2, the near-critical exit regime — one card, two
+parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
+across a gap-1 hop are coprime, so every cofactor-conditioned local
+law is satisfied vacuously on the near-critical regime and repairs
+nothing there; R-2, divergent-side self-termination — the
+near-critical gap-1 non-increasing-bank regime cannot persist as a
+tail on a divergent orbit (L579(iv)), so a divergent orbit leaves
+it infinitely often. Exit density is not claimed. Map: T.
+
+[[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595_pd_pair_three_log_exclusion/]]: L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
+route; conditional on the L591 archimedean import for the u ≠ 1
+face): past an explicit depth δ*(M) no positive-clearance pd anchor
+of a divergent orbit has both pair mantissas ≤ M, and under H1 the
+pair-max bank law max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd
+anchors. Pair-max at density 1/2; levels, never increments. Map: T.
+
+[[g1_tower/L596_coset_minimum_duality_lemma/_index|L596_coset_minimum_duality_lemma/]]: L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
+same integer identity under the slot renaming (e, n, M, t) ↔
+(d'+1, d, m', m) — the coset-minimum estate and the G1 demand
+stream sample one object, with shared extremal realizers and
+two-sign completeness on the real stream; the family crossing is
+walled (L557(c)) and nothing transports across conductor faces.
+Map: T.
+
+[[g1_tower/L597_saturated_flat_family/_index|L597_saturated_flat_family/]]: L597 (the saturated flat family): for every d >= 1 an explicit
+anchor hop of the shortcut map with gap g in {2,3,4}, cofactor law
+saturated (gcd(m, m') = 2^g - 1), score preserved (flat), local
+reset entry 5d unbounded, and m' < m — both factors of any
+cofactor-novelty-shaped payment exactly one. The wall against
+clearance-priced exit bars; a LOCAL family, chaining impossible.
+Map: T.
+
+[[g1_tower/L598_nonincreasing_bank_trio/_index|L598_nonincreasing_bank_trio/]]: L598 (the non-increasing-bank trio, three objects at three rungs):
+NBT — no divergent orbit's bank can stop rising (proved, effective,
+elementary + L328); NBT-F — frozen hops land logarithmically
+shallow, 2^(10 d') < 1080^10 * d^133 per hop (proved); NBT-Q — deep
+non-increasing runs are bank-length-priced, N <= 2*m_0 + 1 at
+depths >= 99 below the physical ceiling (candidate proof awaiting
+adversarial audit — the rung is part of the statement). Map: T.
 
 ***
 

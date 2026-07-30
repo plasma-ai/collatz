@@ -33,10 +33,12 @@ statement: |
   word/orbit arithmetic. COROLLARY (realizability of the critical
   mechanical word): the mechanical word w from
   e(n) = max{j : 3^j <= 2^n} (multipliers in (1/3,3)) fires the
-  same conclusion through its record highs with BOUNDED ratio --
-  and it is not realizable as an infinite positive integer orbit:
-  a fixed realizer would be divergent with bounded multiplier,
-  contradicting L326(iii). [map: T, shortcut clock; tail-window
+  same conclusion through its record highs with BOUNDED ratio on
+  the computed schedule -- and it is not realizable as an infinite
+  positive integer orbit: every fixed entering value is excluded
+  at some prefix length by L584's Theorem C (all-scale values-form
+  exclusion; B_safe >= h'-2 unbounded along the rung ladder), the
+  tail sentence being L362's. [map: T, shortcut clock; tail-window
   coordinates; the width increment W -> W+1 is load-bearing in
   case 1b and not claimed optimal]
 status: proved
@@ -44,8 +46,10 @@ tier: 0
 depends_on:
   - L325
   - L326
+  - L362
+  - L584
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T22:05:02Z
+updated: 2026-07-30T04:50:00Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
