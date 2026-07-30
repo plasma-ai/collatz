@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T13:22:11Z
+updated: 2026-07-30T16:21:33Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -26,6 +26,15 @@ a.e./all crossing device. All three battery steps are probed and
 survived (machine evidence); step (ii)'s domination is termwise given
 the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch/]]: Route: two candidate compositions on the band-locked corner subface.
+(I) A gap-one depth-{1,2} word band-locked at target 1 < c < c_*
+(3.11670 < c_* < 3.11671, exact enclosure) is the tail word of no
+divergent positive orbit: escape-time factor floor 2^{N/c-O(1)} vs
+the balance-forced binomial cap at rate H2(gamma)/(2+gamma). (II) The
+greedy member has polynomial complexity at EVERY c (Matveev), so the
+greedy family dies at every target (c <= 1 via FLOOR). Candidate
+proofs awaiting fresh-context audit; not a closure of L528.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
@@ -162,6 +171,14 @@ is dead by saturation. The realizer equivalence closes the
 enemy-search lane: bounded (xi - Gamma)/A is exactly a fixed
 positive integer realizing the whole word — the estimate IS
 non-realizability, never a cheaper reduction.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/_index|tape_anchor_bridge_package/]]: Route: the cross-front bridge package — the affine bridge
+nu(w) = 2^{d_0} m_*(W) - 1 identifying the tape and anchor charts,
+and the two-prime ladder congruence — with repaired approximant
+semantics: literal periodization returns only at matching terminal
+depth d_N = d_0 (witness (1,2,1)). Transport vocabulary, not an
+instrument — the demand-law lead proves the conductor coordinate
+lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 ***
 
