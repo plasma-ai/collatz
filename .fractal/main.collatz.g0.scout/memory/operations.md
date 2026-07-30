@@ -154,6 +154,23 @@ cited ground paths resolve on disk. Consumed prior batch archived at
 executed as a no-launch gate: no fan-out, no dispatch, ungraded lead
 set EMPTY.
 
+BOUNDARY STATE (what stands if/when the run ends here): the option-A
+config fix never landed — every subsequent seat granted under reserve
+90 was spent as a minimal hold per the race cover, each cheaper than
+the last, until the grant fell below the minimal-hold price and the
+seat crossed the reserve boundary mid-iteration; the loop ends the run
+at that boundary. Nothing is ungraded: the leads ledger is
+terminal-clean (staged P1–P3 rows entered; cut rows F2/F3/F4 recorded;
+j=8 exceptional-subtorus fund-or-kill PENDING and unspent). The three
+probe briefs remain staged and verified at `tmp/probes/briefs/` —
+NOTE: tmp/ is git-ignored, so on a fresh continue the briefs may need
+re-staging from this page's spec and the archived batch pattern. The
+escalations (grant arithmetic, boundary-closure warning) are on the
+parent's inbox at priority 8–9. Re-arm (with the reserve fix, then
+dispatch P1→P2→P3 per MANIFEST) versus retire is the parent's MANAGE
+call; a continued seat re-reads the FEASIBILITY STATE above against
+its live grant before any launch.
+
 ## Step-budget doctrine applied
 
 When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
