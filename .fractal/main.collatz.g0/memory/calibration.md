@@ -224,3 +224,53 @@ updated: 2026-07-29T13:41:03Z
   init — `--max-depth=0 --max-children=0 --max-descendants=0` — and
   read all three back from config.json in the same read-back that
   checks `local: true` and the cap.
+
+## Iteration 9 (2.9) observed
+
+- ATTACK **$28.40** (codex, 110 min) — top half of the $18–40 design
+  band, novelty alarm not fired; the composition pose (DE) priced
+  true. Seven claims delivered with an honest partial: the pose's OR
+  branch (exact obstruction with witness) is what landed, and the
+  spend matched a real design swing.
+- CONVERGE its BIGGEST surplus to date: beyond 7/7 verification
+  (five independent programs), it produced NEW-1 (Theorem R, 65–130×
+  reach), NEW-2 (DE(b) decided j ≤ 117 on 120 certified digits),
+  NEW-3 (the obstruction generalized to every finite prefix), NEW-4
+  (the 1-heavy-run residue shape), plus the certified-digit tool.
+  Sixth-plus confirmation: new-work headroom is the NORM on
+  design/composition poses — and on an obstruction-shaped outcome the
+  surplus lands as the next pose's ground, the most valuable shape yet.
+- RESOLVE ~$18 (under its $20–35 band) and closed rider R2 itself
+  (the (S2) exact leg) — a verification seat completing the pose's
+  named debt is the manifest-shape working as intended.
+- REVIEW (this seat, at the fold): the audit (own sixth implementation
+  of the wall + adjudication of the one chain disagreement) plus the
+  heaviest manifest execution yet (six new door pages, the H4 surgery
+  across nine reference sites, the full third-iteration map
+  reconciliation, four ruling edits, L576-SZ repair) — the exact-hunk
+  EDIT_MANIFEST again compressed adjudication; mechanical file
+  assembly delegated to one subagent under digest/read verification.
+- Chain-disagreement calibration point: CONVERGE recorded a "minor
+  defect" in C1's seam-range step that RESOLVE's re-derivation showed
+  sound as written (the classical 1/q_{j+1} ≤ 1/5 bracket vs the
+  loose |θ| < 1 pricing). REVIEW adjudicated for RESOLVE with its own
+  arithmetic (needs 2 − α ≈ 0.415). Lesson: "standard convergent
+  error" citations should display their bracket — one line prevents a
+  seat-hour of re-derivation.
+
+## Iteration 9 (2.9) recorded rows (COMMIT addendum)
+
+- PREPARE $4.67 · SYNC $0.77 · PLAN $7.34 · ATTACK $28.40 (110 min) ·
+  CONVERGE $14.45 (60 min — UNDER its $25–50 band despite the biggest
+  new-work surplus yet; the opus seat is cheap when the attack product
+  is clean and its own drivers are small exact programs) · RESOLVE
+  $18.81 (30 min, under band, including its own (S2) leg) · REVIEW
+  $58.20 (32 min — at the $40–65 band's top: the audit + the heaviest
+  manifest execution yet + subagent-assisted assembly; the subagent
+  route held fidelity under digest/read verification and is the shape
+  to keep for 6+-file filing waves) · MANAGE $26.05 (top of its $8–15
+  band, overrun priced as depth: a full steward commissioning with
+  seed surgery + three censuses + two steers — price MANAGE $15–30 on
+  commissioning iterations) · own-thread total ≈ $158.68 vs the
+  planned $125–219. Divergences: CONVERGE under band (clean-product
+  compression), MANAGE over (commissioning); both recorded above.

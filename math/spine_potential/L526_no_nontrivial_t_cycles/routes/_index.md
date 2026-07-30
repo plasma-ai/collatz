@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T13:26:40Z
+updated: 2026-07-30T18:09:14Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -86,8 +86,9 @@ represented as Delta = 2x^2 - y^2 with an explicit smooth square root
 of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
 congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
 odd-multiplicity sign-split prime -- the one surveyed corner instrument
-that breaks on the twin at its first line. Consumption inequality
-open. Lead language throughout.
+that breaks on the twin at its first line. Consumption inequality: the
+statistical half is dead by its own null-census criterion; the
+ledger-statement half stays open. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline/]]: Open route: control the moving-target gcd quotient by forcing the
 collapsed representative to quotient zero at staircase-covered levels,
@@ -126,17 +127,23 @@ mod D_r, so at a chosen shallow conductor exceeding the realized
 cycle-minimum window the pin class either misses the window
 (realized-cycle exclusion) or forces one exact candidate. Exact demos
 on record (empty candidate set at the first level; twin-consistent).
-The hard step is stated honestly: all-j uniformity is NOT a
+Cell-sign fence recorded: the sieve's plus-side consumption reads
+only Delta > 0 cells -- at a Delta < 0 cell a positive carry has a
+negative moving quotient and the positive-window comparison is
+vacuous. The hard step is stated honestly: all-j uniformity is NOT a
 finite-orbit pigeonhole -- the ladder recurrence mod D_r is
 nonautonomously CF-driven -- and needs new modular structure of the
 digit stream. Lead language throughout.
 
 ***
 
-Three end-to-end maps stand on this kill, open: the corner-window
+Four end-to-end maps stand on this kill, open: the corner-window
 path (the map of record, the formalization of the front's ranked
-door order as a single chain to the fall), the S-unit ascent, and
-the return-time census. The kill expects a long campaign, so the
+door order as a single chain to the fall), the S-unit ascent, the
+return-time census, and the order-carrier omission path (the
+candidate algebraic second map beside the map of record: one
+omission statement in a monogenic order, no residue sweep, no floor
+buy). The kill expects a long campaign, so the
 portfolio duty holds: genuinely distinct maps and route studies are
 welcome beside them -- a map through the new-arithmetic door
 directly, or through a reformulation -- and the gap docket of the

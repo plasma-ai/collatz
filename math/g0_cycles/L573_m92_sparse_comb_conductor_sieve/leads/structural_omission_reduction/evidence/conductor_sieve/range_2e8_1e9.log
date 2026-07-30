@@ -1,0 +1,6 @@
+CONTROL known divisor p=17218217 divides Delta: 1 (expect 1)
+CONTROL planted nondivisor 17218219 divides Delta: 0 (expect 0)
+progress at 204194303, primes tested 219375, hits 0
+progress at 472629759, primes tested 13908496, hits 0
+progress at 741065215, primes tested 27187247, hits 0
+DONE range [200000000, 1000000000]: primes tested 39768597, divisors found 0

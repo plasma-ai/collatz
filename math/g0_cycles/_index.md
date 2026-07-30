@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T17:46:02Z
 ---
 
 # g0_cycles
@@ -465,7 +465,9 @@ m = 2 instance; the matching-sum S-unit form of K; the gcd law
 gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
 EXACTLY cross-conductor coprimality, never new information); the
 depth-3 closed form, odd and prime to 3. No Archimedean bound on
-K is claimed. Proved; map: exact (3x+1)/2^e steps.
+K is claimed BY THIS CLAIM; the candidate size-law addendum
+(size_law_addendum, tier 0, audit pending) carries the two-sided
+growth law separately. Proved; map: exact (3x+1)/2^e steps.
 
 [[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619_corner_prefix_budget_exclusion/]]: L619 (corner-prefix budget exclusion): at the m = 92 corner cell, the
 exact prefix carry budget B_k = b/3^f of any orbit that closes at the

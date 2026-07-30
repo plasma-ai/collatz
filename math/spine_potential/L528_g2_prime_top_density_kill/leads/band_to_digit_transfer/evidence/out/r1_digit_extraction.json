@@ -1,0 +1,41 @@
+{
+  "A": {
+    "states": 72000,
+    "mutation_fired": 63000
+  },
+  "B": {
+    "words": 19683
+  },
+  "C": {
+    "states": 6561,
+    "sharpness_fired": 6561
+  },
+  "D": {
+    "member_c": {
+      "hops": 300,
+      "coherence_checks": 299,
+      "H_last": 834
+    },
+    "all_P": {
+      "hops": 300,
+      "coherence_checks": 299,
+      "H_last": 834
+    },
+    "PQ_alternating": {
+      "hops": 300,
+      "coherence_checks": 299,
+      "H_last": 834
+    },
+    "QP_alternating": {
+      "hops": 300,
+      "coherence_checks": 299,
+      "H_last": 834
+    },
+    "constant_d2": {
+      "hops": 300,
+      "coherence_checks": 299,
+      "H_last": 900
+    }
+  },
+  "fails": []
+}

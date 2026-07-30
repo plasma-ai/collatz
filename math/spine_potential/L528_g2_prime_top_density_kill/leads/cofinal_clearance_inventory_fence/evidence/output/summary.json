@@ -1,0 +1,144 @@
+{
+  "family_P": {
+    "anchors": 3321,
+    "last_K": 80,
+    "last_Q": 484,
+    "selected": 80,
+    "selected_density": [
+      80,
+      3321
+    ],
+    "skipped_mass": 544320
+  },
+  "family_P_mixed": {
+    "anchors": 797,
+    "last_K": 11,
+    "last_Q": 88,
+    "selected": 73,
+    "selected_density": [
+      73,
+      797
+    ],
+    "skipped_mass": 48786
+  },
+  "family_Z": {
+    "anchors": 1951,
+    "last_K": 60,
+    "selected": 60,
+    "selected_density": [
+      60,
+      1951
+    ],
+    "skipped_mass": 243804
+  },
+  "periodic": {
+    "V0_Q": [
+      0,
+      4,
+      7,
+      13,
+      19,
+      25
+    ],
+    "V1_Q": [
+      4,
+      7,
+      13,
+      19,
+      25
+    ]
+  },
+  "scope": "max-plus grammar; no infinite positive-orbit realization asserted",
+  "seed63": {
+    "E": 5,
+    "O": 11,
+    "Q": 0,
+    "anchors": [
+      0,
+      16
+    ],
+    "depth": 6
+  },
+  "steering": [
+    {
+      "D": 18,
+      "E": 9,
+      "G": 1,
+      "H": 2,
+      "Hnext": 18,
+      "K": 8,
+      "side": "high",
+      "turn": 1
+    },
+    {
+      "D": 38,
+      "E": 26,
+      "G": 16,
+      "H": 18,
+      "Hnext": 14,
+      "K": 1,
+      "side": "low",
+      "turn": 2
+    },
+    {
+      "D": 54,
+      "E": 28,
+      "G": 1,
+      "H": 14,
+      "Hnext": 4,
+      "K": 1,
+      "side": "high",
+      "turn": 3
+    },
+    {
+      "D": 60,
+      "E": 45,
+      "G": 16,
+      "H": 4,
+      "Hnext": 14,
+      "K": 1,
+      "side": "low",
+      "turn": 4
+    },
+    {
+      "D": 202,
+      "E": 110,
+      "G": 1,
+      "H": 14,
+      "Hnext": 130,
+      "K": 64,
+      "side": "high",
+      "turn": 5
+    },
+    {
+      "D": 334,
+      "E": 239,
+      "G": 128,
+      "H": 130,
+      "Hnext": 88,
+      "K": 1,
+      "side": "low",
+      "turn": 6
+    },
+    {
+      "D": 424,
+      "E": 241,
+      "G": 1,
+      "H": 88,
+      "Hnext": 4,
+      "K": 1,
+      "side": "high",
+      "turn": 7
+    },
+    {
+      "D": 430,
+      "E": 274,
+      "G": 32,
+      "H": 4,
+      "Hnext": 24,
+      "K": 1,
+      "side": "low",
+      "turn": 8
+    }
+  ]
+}

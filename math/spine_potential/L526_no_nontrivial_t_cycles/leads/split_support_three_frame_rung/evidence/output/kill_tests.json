@@ -1,0 +1,21 @@
+{
+  "twin_cell": {
+    "p": 11,
+    "q": 7,
+    "Delta": -139,
+    "rho_word": 2363,
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "is_convergent": false,
+    "is_semiconvergent_p3_plus_p2": true,
+    "direct_hit": true
+  },
+  "scope_result": "Delta < 0 semiconvergent mirror; outside the probed positive convergent j=5..7 cells"
+}

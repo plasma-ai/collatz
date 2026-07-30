@@ -744,3 +744,102 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.9 — the L328 wall (C2 + NEW-3) and the verified selector arc
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Thu Jul 30 17:22:21 UTC 2026. **Iteration:** 2.9.
+
+**Central claim audited:** the iteration's lead finding — C2 + NEW-3,
+the L328 wall: no argument whose Diophantine input is L328's effective
+measure (or anything it dominates) together with ANY finite certified
+prefix of log_2 3's continued fraction can prove DE(b), witnessed by
+beta_n = [certified prefix; 2,2,2,...] — beta_n satisfies L328's own
+inequality STRICTLY more strongly than log_2 3 does (all digits <= 55
+for n <= 120, so |beta − p/q| > 1/(57 q^2) > 1/(360 q^{143/10})),
+agrees with log_2 3 on every certified digit, confines its
+W1-admissible depths to the prefix (the 2-tail forces
+N_r = p_{r−1} − p_r − 21 < 0), and has an explicit finite killing
+level (j*(10) = 950) beyond which every depth fails (W) while (G)
+holds and Cond_3 fails — exactly the levels the selector exists for.
+Audited beside it: the surviving selector arc the wall reframes (C1
+adjacent-depth window, C4 H4-deletion, C5–C7 renewal ladder, NEW-1/2/4,
+RESOLVE's (S2) leg) and rider R1's j = 8 closure (C3).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_29/audit_c2_wall.py` — SIXTH methodologically
+distinct implementation: own convergent recursion, own W/G transcribed
+live from `selector_theorem.md:82–95` this step, 9^{m−2} materialised
+exactly, no floats): ALL CHECKS PASSED, printed output read — the
+ten-digit cylinder proved by two exact big-int power comparisons
+(2^24727 > 3^15601, 2^25781 < 3^16266); admissible depths in 3..948
+exactly {6, 8} with N_6 = 212, N_8 = 21544 (matching all five prior
+implementations); W2's exact flip at r = 8 between j = 949 (pass) and
+j = 950 (fail) and NO depth passing at 950; (G) holding at 950 for
+both depths (the death is W, never G); Cond_3's first disjunct failing
+identically on the tail (q_j − 3q_{j−1} = q_{j−2} − q_{j−1} < 0); the
+L328 interface dominated with margin (q_{k+1} <= 25 q_k, exact
+10th-power rows). Planted control (window widened one 9-step) exits 1.
+(b) Hand re-derivations this seat: the (W)-to-W1 algebra
+2(p'−p) − (p'+p−2) − 23 = p' − 3p − 21 (transcription verbatim-faithful
+— no straw man); the 2-tail kill; the Cond_3 tail identity; the
+badly-approximable domination; NEW-3's finite-prefix generalization
+(finitely many admissible depths, each with fixed (W)-LHS, against a
+strictly increasing unbounded RHS — a monotonicity argument, sound).
+(c) Record integrity: all three records current (`2.9` first lines);
+CONVERGENCE.md stamp claude-opus-5 matches the deployed 04-CONVERGE
+pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE; RESOLVE
+archived the 2.8 leftover before writing; ATTACK's activity row
+carries no model column (recorded operator gap — CONVERGE flagged it;
+$28.40, 110 min, inside the plan's band, novelty alarm not fired).
+
+**Adjudication of the one recorded disagreement (C1's seam-range
+step):** RESOLVE's reading ADOPTED. The printed chain needs
+p_j < alpha*q_j + (2 − alpha) with 2 − alpha ≈ 0.415; the classical
+bracket |q_j alpha − p_j| < 1/q_{j+1} <= 1/5 (j >= 2) supplies it
+amply, and "the standard convergent error" reads as that bracket —
+the chain is sound as written; CONVERGE priced the error at the loose
+|theta| < 1 form. Repair executed at filing: one display line naming
+the 1/5 bracket (no (S2) dependency added). No verdict changes.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's 7/7
+HELD (its C4 walk includes exhaustive shape-uniqueness enumeration and
+the (13,15) exception recomputed from the corpus A-rule; its C3
+verification includes a fully independent reimplementation with the
+floor-rule word construction); RESOLVE's spot-check of C4 (PASS), its
+(S2) exact leg (11/11 rows, both controls flip, constants confirming
+s1_size_lemma's Step 7 — honestly labelled NOT novel), and its
+EDIT_MANIFEST. The four breakthrough flags stand as ranked: (1) the
+wall, method-independent; (2) H4 deleted from a tracked hypothesis
+set; (3) the binding constraint moved to (G) with the ceiling shown
+intrinsic (~0.83 exponent slack read on the live page); (4) DE(b)
+DECIDED on j = 8..117 (all 68 Cond_3-failing levels certified) with
+the residue sharpened to 1-heavy runs vs the log_2 q ceiling.
+
+**Also of record:** DE as posed is NOT proved — the done-condition
+lands on its OR branch (exact obstruction filed with witness; partials
+graded honestly); NEW-1/3/4 are single-mind material fenced
+not-to-be-composed-on until pool #5's lot returns; the (S2)
+self-containment gap is closed by RESOLVE's displayed leg; DE(c)
+beyond m = 2 stays open (41/62 short tails coprime — failure of the
+sufficient test is not a shared factor). RESOLVE's p8 root radio
+(28197948) carried the win-shaped signal with tier honesty — correct
+per the fleet term.
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 89b835b8 — the REVIEW
+filing commit, made before this token so pool #5's freeze pins
+committed bytes — leaving no uncommitted claim-bearing diff), from the
+worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
