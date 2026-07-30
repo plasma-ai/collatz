@@ -209,3 +209,91 @@ updated: 2026-07-30T16:11:53Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 53.4
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T18:12:49Z (`date -u`).
+- **Iteration label:** 53.4.
+- **Central product:** REPORT.md lot 4 (diagonal_exposure_wall +
+  anchored_cost_sign_separation) adjudication — six contract sections
+  filed, lot-level verdict `refuted-as-stated` with per-result
+  disposition — plus the preserved disjoint harness
+  `harness/l581_leads/independent_leads.py` (+ README) and the author-leg
+  re-runs recorded in Harness index entries 10–12.
+- **Verdict:** SURVIVED — not refuted by this pass, never "verified".
+- **Reason:** The verdict's five load-bearing catches were re-established
+  from artifacts, not from the record. (1) Every attacked sentence exists
+  verbatim in frozen bytes at this seat's own grep: DEW's "Delta+ is the
+  exposure coordinate of the retired position-aware" (card line 39) with
+  the asserted "e_N = bit_N(n)" (line 46) and no `:=` definition anywhere
+  on the card; ACSS's universal "For every n and every a >= bitlen(n), on
+  each lane" (line 58) with zero occurrences of "finite depth"; the
+  "| anchored | unbounded |" table row (line 84); "can never be a
+  component of any KILL" (line 88); DEW's "bounded-multiplicity" BW-FRESH
+  sentence (line 82); and the author census's fixed-point skip at frozen
+  `twin_separation.py:56` (`if sign < 0 and n == 1:`). (2) This seat's own
+  from-scratch forward-map script (`tmp/audit/53_4/own_witness_check.py`,
+  neither the author's sweep loops nor the harness's closed-affine
+  states) independently reconfirmed the load-bearing exact facts: the
+  three pinch witnesses (1,2,d=1,Z=0), (25,6,d=2,Z=0), (27,18,d=4,Z=1)
+  with zero window exposure; e_N == bit_N(n) at every tested cell; the
+  mirror orbit of 1 constant over 64 steps (the v_2(0) pole); the plus
+  orbit of 1 carrying no d>=3 anchor in 128 steps and hence zero deep-run
+  budget (the "unbounded" countermodel); the n=1 exposure profile e_0=1,
+  rest 0 (the BW-FRESH countermodel); a 1,715-deep-cell mirror sweep with
+  all 669 zero-cost cells at residue +1 and the depth-3 evenness
+  criterion exceptionless both directions; zero plus-lane deep zero-cost
+  cells — `OWN_WITNESS_CHECK_PASS`, exit 0 (one logic bug in this seat's
+  own first draft was found and fixed before use; the product was never
+  implicated). Fresh re-runs in `tmp/audit/53_4/`: the disjoint harness's
+  exact README command exited 0 printing the same censuses
+  (38071,7717,0)/(33498,7008,2659), 32,764 cylinder identities, the
+  disjoint-range census (32781,7095,2600) with full +1-residue coverage,
+  all five FINDING lines, `EXPECTED_FINDINGS=5`, and
+  `L581_LEADS_DISJOINT_AUDIT_PASS`; all NINE mutation teeth re-run fresh
+  by this seat exited 1 at their named sites (finding-suppression teeth
+  fail the expected-findings-set check — the findings are
+  computation-backed in source, lines 285–410: the fixed-point gap
+  computes the constant mirror orbit AND requires the card sentence
+  verbatim; the BW-FRESH and budget gaps compute n=1's 64/64 positive
+  prefixes and 0-deep-anchor inventory; the definition gap checks card
+  text; the sentences are sanity-bound). Both frozen author legs re-run
+  fresh by this seat exited 0 printing their verdict lines, and all three
+  regenerated `out/*.json` artifacts byte-matched `git show` at the pin —
+  no stale artifact, no printed-verdict/JSON contradiction (the lot-2/3
+  pass-regardless pattern does not recur here); the author legs' missing
+  gates (mirror pole, BW-FRESH multiplicity, infinite Z-inventory,
+  categorical ruling) are filed honestly as checklist item 16. Contract
+  mechanics verified from disk: 30/30 mandated headings + Independence +
+  Harness index; exactly four lot-level verdict tokens, all spelled in
+  full; 6 PENDING stubs confined to lot 5; diff hunks confined to
+  header/Independence/Harness-index/lot-4 block (lots 1–3 bodies
+  untouched per the hunk map); header discloses the lot-4 subject and
+  context reads; RECORD.md stamped 53.4. Checklist maps one-to-one to
+  `wiki/nodes/verify.md` (8 canonical modes = items 1–8, 8 named patterns
+  = items 9–16, generalize-every-catch = item 17, both pointed
+  disciplines adjudicated). Dependency check verified: parent tip
+  `0745ba5658…` matches this seat's own `git rev-parse`; this seat's own
+  ledger reads confirm L146 t1, L265 t0, L321 t1, L334 t1, L581 t0, all
+  `proved`, matching the report's (e) filings; the L146 interpreted-c
+  fence citation is supported by the row's own port-grading text
+  (sign-blind class data `Blind_F` composed with the oriented diagram
+  atom in `A_F + Blind_F + Port_{d*}`), checked in the raw row bytes; no
+  core result cites the L581 row, so the dual reading is correctly
+  conditional. Fences held: only REPORT.md and memory/isolation.md
+  modified; new files confined to `harness/l581_leads/` and the 53.4
+  plan; subscriptions header-only and inbox 0/0 at this seat's own final
+  check; audit scratch under `tmp/` is git-excluded.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  corpus surface — this node's products live under its own tree, excluded
+  by design; identical to 53.1–53.3's token), via, run from the repo
+  toplevel with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

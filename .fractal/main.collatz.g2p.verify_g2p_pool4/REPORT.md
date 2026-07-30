@@ -29,6 +29,15 @@
   `floor_forced_word_law`, `repetition_length_rigidity`,
   `aggregate_clearance_is_ledger_visible`, and `h2_cap_div`, plus
   `repetition_length_rigidity/evidence/{survivor_word.py,sharpened.py}`.
+- **Lot 4 frozen lead pages read:**
+  - `math/g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/_index.md`
+  - `math/g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/_index.md`
+- **Lot 4 frozen code/evidence trees read:** both lead-local `evidence/`
+  trees in full, including `main.py`, `exposure_zfloor_battery.py`,
+  `pinch_scope_check.py`, `twin_separation.py`, and all three committed
+  `out/*.json` artifacts.
+- **Lot 4 frozen context read solely to resolve definitions and dependency
+  attribution:** the L581 host card and proof and the `h2_cap_div` door card.
 - **Frozen verification contract read:** `wiki/nodes/verify.md`.
 - **Frozen provenance source read only for the adopted harness's exact command:**
   `.fractal/main.collatz.verify_l393a/REPORT.md`, via `git show` at the pin.
@@ -50,17 +59,22 @@ consumed below.
    later modifications are confined to this verifier's node seed. Lot 3
    PREPARE again printed an empty porcelain status, no `MERGE_HEAD`, and no
    merge commits between the parent and this branch; EXECUTE found only the
-   PLAN/memory edits made inside this node.
+   PLAN/memory edits made inside this node. Lot 4 PREPARE again printed an
+   empty porcelain status, no `MERGE_HEAD`, and no merge commits; EXECUTE
+   began with only its PLAN and isolation-memory edits inside the verifier
+   seed.
 2. **Merge-base check.** `git merge-base HEAD main.collatz.g2p` printed
    `97dee8c3ceefca73a2079e4a4250a6d240d02449`, unchanged from PREPARE and
    exactly equal to the pin. The parent ref had advanced outward to
    `0745ba5658eb08bd22e338986502a5f69ae29144`; the verifier merge-base did not
    move. Lot 3 PREPARE and verdict-time EXECUTE both reproduced the same
    merge-base; the parent tip remained
-   `0745ba5658eb08bd22e338986502a5f69ae29144`.
+   `0745ba5658eb08bd22e338986502a5f69ae29144`. Lot 4 PREPARE and EXECUTE
+   reproduced the same literal merge-base and parent tip.
 3. **Pin-resolution check.** `git cat-file -t
    97dee8c3ceefca73a2079e4a4250a6d240d02449` printed `commit`.
-   Lot 3 PREPARE repeated the check successfully.
+   Lot 3 and Lot 4 PREPARE repeated the check successfully; Lot 4 EXECUTE's
+   `git cat-file -e` check also succeeded.
 4. **Committed-byte extraction check.** A PREPARE extraction was archived, then
    `git archive 97dee8c3ceefca73a2079e4a4250a6d240d02449 | tar -xf - -C
    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen` was run afresh.
@@ -73,16 +87,26 @@ consumed below.
    For Lot 3, the card, evidence card, and three Python legs likewise matched
    independent `git show` streams; the card hash was
    `c7155ce823d261d5681a74b6e2fb78ca9dbc8e626e112b556941565a038ff3b8`.
+   Lot 4 EXECUTE made a second fresh `git archive` extraction under
+   `tmp/execute/frozen/`. The DEW and ACSS card hashes were respectively
+   `a320e600265705f5cc3bc37179bfaffde4ee519e646d82f914e5ba1fe73bb048`
+   and
+   `9295b010a9516601dc1614eef291c2ea644608c45fda1652af49072840723c2e`;
+   both author-source hashes were independently bound in the preserved
+   harness.
 5. **Subscription independence.** PREPARE found and removed the two auto-wired
    parent subscriptions before consuming any message. PLAN and two EXECUTE
    checks printed the empty table `[]`; no subscription was added. Lot 2
    PREPARE, PLAN, and EXECUTE rechecks also printed `[]`. Lot 3 PREPARE, PLAN,
-   and EXECUTE again printed `[]`; no subscription was added.
+   and EXECUTE again printed `[]`; no subscription was added. Lot 4 PREPARE
+   and EXECUTE repeated `[]`; no subscription was added.
 6. **Inbox UUID log.** PREPARE, PLAN, and both EXECUTE metadata-only listings
    printed zero messages (`[]`). There are no UUIDs to log. No body was opened.
    Lot 2's PREPARE, PLAN, and EXECUTE metadata-only listings were likewise
    empty. Lot 3 PREPARE, PLAN, and EXECUTE also listed zero messages, so the
-   UUID log remains empty and no body has been opened.
+   UUID log remains empty and no body has been opened. Lot 4 PREPARE and
+   EXECUTE again listed `0 unread (0 total)` with JSON `[]`; there are still
+   no UUIDs, and no body has been opened.
 
 ## Harness index
 
@@ -292,6 +316,66 @@ outputs are under
    run with bounded depth 12 and exited nonzero at their named sites. Captures:
    `tmp/execute/independent_fence_normal.txt`,
    `independent_fence_teeth.txt`, and `tooth_*.txt`.
+
+10. **Frozen Lot 4 DEW author aggregate.** Exact supported-interpreter rerun:
+
+    ```sh
+    (
+      cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/frozen/math/g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/evidence &&
+      "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv_53_4/bin/python" main.py
+    )
+    ```
+
+    The node-local venv is Python 3.13.12 with empty `pip freeze`, within the
+    repository's declared Python range; its exact zero-dependency bootstrap
+    is recorded in `harness/l581_leads/README.md`. The run printed 4,164
+    late cells, 530 deep cells, zero identity/run/floor failures, minimum \(Z^+=1\),
+    10,000 exposure cells with zero failures, both shallow witnesses, and
+    `DIAGONAL_EXPOSURE_WALL_PASS`. Both regenerated JSON files were
+    byte-identical to the committed artifacts. Capture:
+    `tmp/execute/author_dew_main_venv.txt`. A preserved Python 3.9.6 failure
+    on `int.bit_count` is an out-of-range interpreter control, not booked as
+    a mathematical finding.
+
+11. **Frozen Lot 4 ACSS author aggregate.** Exact rerun:
+
+    ```sh
+    (
+      cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/frozen/math/g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/evidence &&
+      "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv_53_4/bin/python" main.py
+    )
+    ```
+
+    It printed the pinned plus census
+    `(late,deep,zero)=(38071,7717,0)`, mirror census
+    `(33498,7008,2659)`, zero identity/run failures, the group verdict, and
+    `ANCHORED_COST_SIGN_SEPARATION_PASS`. The regenerated JSON was
+    byte-identical. Capture: `tmp/execute/author_acss_main_venv.txt`.
+
+12. **This verifier's structurally disjoint Lot 4 reproduction**
+    (`.fractal/main.collatz.g2p.verify_g2p_pool4/harness/l581_leads/independent_leads.py`).
+    Exact bounded rerun:
+
+    ```sh
+    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv_53_4/bin/python \
+      .fractal/main.collatz.g2p.verify_g2p_pool4/harness/l581_leads/independent_leads.py \
+      --frozen-root .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/frozen \
+      --steps 48 --pinned-max-seed 4001 \
+      --disjoint-min-seed 4003 --disjoint-max-seed 8001 \
+      --group-max-depth 12 --exposure-depth 13 --mutation none
+    ```
+
+    It never calls either forward map: states come from the closed affine
+    numerator, exposure is exhausted cylinder-first, and
+    \(\langle3\rangle\bmod 2^d\) is fully enumerated rather than certified
+    modulo 8. It checked 32,764 cylinders, reproduced both pinned censuses,
+    found 2,600 zero-cost mirror cells on a disjoint seed interval (all at
+    residue \(+1\)), and printed five statement findings followed by
+    `EXPECTED_FINDINGS=5` and `L581_LEADS_DISJOINT_AUDIT_PASS`. Its nine
+    mutations are specified in `harness/l581_leads/README.md`; all nine
+    exited nonzero at their named sites. Captures:
+    `tmp/execute/independent_leads_normal.txt`,
+    `independent_leads_teeth_summary.txt`, and `tooth_*.txt`.
 
 ## Lot 1 (L393(a)+(b) repaired) — restatement
 
@@ -1266,27 +1350,386 @@ tier-0 load-bearing lead. This is a finding on a lead, not a ledger move.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — restatement
 
-PENDING — not yet adjudicated.
+Both subjects are tier-0 leads. They use the shortcut clock: \(w_j\) is the
+parity before step \(j\), \(O_a=\sum_{j<a}w_j\), and
+\(u_a=3^{-O_a}\in\mathbb Z_2\).
+
+The DEW page asserts four result clusters.
+
+1. **Exposure inertness (Statement A).** Its intended operational reading,
+   recovered from the evidence, is
+   \[
+   e_N=\operatorname{bit}_N(q_N)\mathbin{\mathsf{xor}}w_N,\qquad
+   \Delta^+[a,b)=\sum_{N=a}^{b-1}e_N,
+   \]
+   where \(q_N\) is the length-\(N\) parity-cylinder realizer. The asserted
+   identity is \(e_N=\operatorname{bit}_N(n)\) for every \(N\). Hence every
+   window starting at \(a\ge\operatorname{bitlen}(n)\) has zero diagonal
+   charge, and the total exposure is \(\operatorname{popcount}(n)\). The
+   durable card itself does **not** give the displayed operational
+   definitions: it identifies \(\Delta^+\) only as a coordinate of a
+   “retired position-aware supplier design.”
+2. **Deep anchored floor (Statement B).** For a late anchor
+   \(a\ge\operatorname{bitlen}(n)\), with
+   \(d_a=v_2(x_a+1)\ge3\), the next \(d_a\) parities are all one and
+   \[
+   Z^+[a,a+d_a)
+     =d_a-\operatorname{popcount}(u_a\bmod 2^{d_a})\ge1.
+   \]
+   Equality \(Z^+=0\) would force \(3^{O_a}\equiv-1\pmod{2^{d_a}}\),
+   impossible for \(d_a\ge3\). The floor is tight, and the lateness
+   hypothesis cannot simply be deleted.
+3. **Scoped pinch.** Statements A and B hold together at every late
+   \(d_a\ge3\) cell, so \(Z^+>0\) does not transfer to positive diagonal
+   charge. Without the depth restriction the two exact late cells
+   \((n,a,d,Z,\Delta)=(1,2,1,0,0)\) and \((25,6,2,0,0)\) refute positivity;
+   \((27,18,4,1,0)\) is the deep control.
+4. **Consequences.** The page walls BW-EXPOSE, calls BW-FRESH's count mode a
+   bounded-multiplicity injection into the finite set bits of \(n\), and
+   says the whole diagonal species has budget \(\operatorname{popcount}(n)\).
+   It then calls \(Z^+\) an unbounded replacement currency and points to the
+   sign-separation lead.
+
+The ACSS page asserts three further clusters.
+
+5. **Two-lane separation, with an omitted pole.** On the plus lane
+   \(d_a=v_2(x_a+1)\); on the mirror \(3x-1\) lane
+   \(d_a=v_2(x_a-1)\). The page quantifies over every \(n\) and every late
+   \(a\) on both lanes, without a finite-depth exception. At a late
+   finite-depth anchor the run is \(1^{d_a}\), and
+   \[
+   Z^+=d_a-\operatorname{popcount}(u_a),\qquad
+   Z^-=d_a-\operatorname{popcount}(-u_a)
+   \quad(\bmod 2^{d_a}).
+   \]
+   Consequently
+   \[
+   Z^+=0\iff3^{O_a}\equiv-1\pmod{2^{d_a}},\qquad
+   Z^-=0\iff3^{O_a}\equiv+1\pmod{2^{d_a}}.
+   \]
+   On the mirror fixed point \(n=1\), however, \(x_a=1\) and
+   \(d_a=v_2(0)=+\infty\) at every \(a\), so the displayed finite word and
+   modulus are not defined. The author census explicitly skips this orbit.
+6. **Group asymmetry.** At every depth \(d\ge3\), \(-1\notin\langle3\rangle
+   \pmod{2^d}\), whereas \(+1\) is the identity. Thus the plus floor is
+   exceptionless, while every mirror anchor with
+   \(\operatorname{ord}_{2^d}(3)\mid O_a\) has zero cost. At depth three,
+   this is exactly the even-\(O_a\) condition. The pinned finite census
+   reports no plus zero and 2,659 mirror zeros.
+7. **Currency consequences.** The comparison table labels diagonal exposure
+   bounded and sign-blind, but labels the total \(Z^+\) budget “unbounded”
+   and sign-sensitive. It then rules that a sign-blind statement “can never
+   be a component of any KILL” and that any reactivation of the insurance
+   program must build on \(Z^+\). The page separately disclaims any
+   divergence kill, any L528 progress, and any claim that the local floor
+   funds the residual.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical failure modes
+
+1. **“Almost all” upgraded to “all” — failed in the currency consequence,
+   not in the exact identities.** The algebra proves the exposure and
+   anchored formulas for every anchor satisfying their hypotheses. But a
+   local floor at each deep anchor is upgraded to an unqualified “unbounded”
+   total budget without proving that the relevant orbit has infinitely many
+   deep anchors.
+2. **Induction presupposing termination — not applicable.** The core
+   arguments are finite affine identities and a finite-group calculation.
+3. **Probabilistic or averaging heuristic presented as proof — avoided in
+   the core.** “Thousands” in the mirror census is finite corroboration, not
+   the proof of the iff; the exact group argument proves the iff. The census
+   gives no proof of an infinite budget, however.
+4. **Circular use of a Collatz-equivalent statement — avoided.** Neither
+   core lead assumes divergence, FLOOR, PF-H2-minus, or L528. The broad
+   currency rulings fail by over-entailment, not by circularity.
+5. **Exceptional sets dropped from density arguments — failed at the domain
+   boundary, not in a density estimate.** No density theorem is used, but the
+   universal ACSS quantifier drops the mirror fixed point \(1\), where
+   \(v_2(x_a-1)=+\infty\). The evidence silently excludes it. The other
+   missing object is an inventory of deep anchors.
+6. **2-adic conjugacy misuse — avoided.** The proof uses only finite bits of
+   the actual integer orbit's cylinder realizer, with
+   \(n<2^a\) supplying the no-carry step. It does not infer positivity from a
+   generic 2-adic orbit.
+7. **Finite verification overclaimed — failed at the omitted pole and in the
+   consequence support.** The finite censuses reproduce on their actual
+   finite-depth domain, and the group proof supplies the finite-depth
+   plus/mirror separation. But the mirror code skips seed \(1\), so it does
+   not gate the page's literal every-\(n\) statement. No finite horizon can
+   establish the unqualified “total budget: unbounded” entry either.
+8. **Relaxed or averaged convergence substituted for the actual orbit —
+   not applicable.** Every census cell is an actual finite orbit cell, and
+   no convergence conclusion is drawn.
+
+### Named patterns
+
+9. **Model-class transport instead of entailment — failed in the categorical
+   sign-blind ruling.** Sign-blindness says a statement cannot distinguish
+   the lanes *by itself*. It does not imply the statement cannot be used in a
+   proof that also consumes a sign-sensitive premise. The two-point model
+   \(S=(\mathrm T,\mathrm T)\), \(P=(\mathrm T,\mathrm F)\),
+   \(K=S\land P=(\mathrm T,\mathrm F)\) is an entailment countermodel to
+   “never a component.” This is also the boundary stated by the imported
+   tier-1 L146 interpreted-\(c\) fence: a sign-blind \(c\)-free theorem can
+   attach to the map's datum through an oriented diagram conjunct.
+10. **Infinite-family uniformity from finite instances — failed in the
+    unbounded-budget entry.** Statement B is conditional per cell. Neither
+    the displayed census nor the theorem proves an infinite deep-cell
+    inventory on an arbitrary orbit.
+11. **Consequence sentences audited — failed three times.**
+
+    - Statement A alone does not give BW-FRESH's missing bounded-multiplicity
+      hypothesis.
+    - A per-deep-cell \(Z^+\ge1\) floor does not give unbounded total
+      \(Z^+\) on every orbit.
+    - “Cannot supply the sign distinction alone” does not imply “can never
+      be a component of any KILL”; still less does the comparison of two
+      currencies prove every future insurance route must use \(Z^+\).
+
+    The BW-EXPOSE wall and the \(\operatorname{popcount}(n)\) cap do follow
+    under the evidence's operational exposure definition.
+12. **Sequence quantifiers carry inventory bounds — failed.** The
+    unbounded-budget claim omits “infinitely many \(d_a\ge3\) anchors.” The
+    BW-FRESH conclusion omits the interval-family/multiplicity hypothesis.
+    ACSS's every-anchor quantifier omits \(d_a<\infty\). DEW also omits a
+    durable definition of the very sequence \(e_N\) and its interval
+    aggregation.
+13. **Reproducibility notes — survived on a supported interpreter.** Both
+    frozen wrappers reran from archive bytes, printed their expected verdicts,
+    and regenerated all three JSON artifacts byte-identically. The initial
+    Python 3.9.6 `bit_count` failure is below the repository's declared
+    Python floor and is not a result defect. The ACSS source's explicit
+    fixed-point skip limits its pass to finite-depth mirror cells. The
+    independent affine/group route reproduced every author count it targeted.
+14. **Full adjudication-token discipline — satisfied.** This lot has one
+    formal lot-level token in its final section.
+15. **Certified brackets fail loudly — not applicable.** Every verdict is an
+    integer congruence or count; no capped numerical enclosure occurs.
+16. **Harness legs have failing inputs — satisfied for the checked
+    mathematics, absent for the prose consequences.** The author DEW wrapper
+    gates identity, run, floor, exposure, and both shallow assertions; ACSS
+    gates both all-cell identities, run structure, plus nonvanishing, and
+    mirror existence after skipping the fixed point. The independent route
+    demonstrated nine nonzero
+    mutations, including reversed exposure, the false \(d=2\) floor, the
+    swapped lane target, truncated all-zero coverage, suppression of the
+    fixed-point defect, and suppression of each consequence countermodel. No
+    author leg checks the literal mirror pole, BW-FRESH multiplicity, an
+    infinite \(Z\)-inventory, or the categorical KILL ruling.
+17. **Generalize every catch — completed on both lead pages.** The
+    local-to-total and sign-blind-to-unusable implications were checked across
+    every consequence paragraph. The same defect appears in “any reactivation
+    must build on \(Z^+\)”; no second local floor was promoted to an infinite
+    budget elsewhere on these two pages.
+
+The two pointed disciplines were also checked. Orbit-ensemble deduplication is
+not applicable: the seed counts are not used for a significance statistic, and
+the exact zero-failure statements are invariant under duplicate merged tails.
+The evidence-tests-its-own-clauses discipline fails at the prose boundary:
+the legs test the two core identities on their enumerated finite-depth domain,
+the group consequence, and the shallow scope, but not the omitted mirror pole,
+undefined DEW vocabulary, BW-FRESH multiplicity, unbounded total budget, or
+the categorical sign-blind ruling.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — weakest steps
 
-PENDING — not yet adjudicated.
+### 1. The exposure identity — and the missing definition
+
+Let the lane sign be \(\varepsilon\in\{+1,-1\}\), and let the length-\(N\)
+affine channel be
+\[
+2^N x_N=3^{O_N}n+\varepsilon c_N.
+\]
+With \(u_N=3^{-O_N}\), the cylinder realizer is
+\[
+q_N=-\varepsilon c_Nu_N
+    =n-2^Nu_Nx_N\quad\text{in }\mathbb Z_2.
+\]
+Modulo \(2^{N+1}\), \(u_N\) is odd and
+\(\operatorname{bit}_0(x_N)=w_N\). Since \(q_N-n\) is divisible by \(2^N\),
+\[
+\operatorname{bit}_N(q_N)
+ =\operatorname{bit}_N(n)\mathbin{\mathsf{xor}}w_N.
+\]
+Thus the evidence definition
+\(e_N=\operatorname{bit}_N(q_N)\mathbin{\mathsf{xor}}w_N\) gives
+\(e_N=\operatorname{bit}_N(n)\) on both signs. Summing gives the
+\(\operatorname{popcount}(n)\) budget and zero charge after the bitlength.
+The derivation is exact and survived 32,764 cylinder-first checks.
+
+What does not survive is statement self-containment. The frozen DEW page never
+states the definition of \(e_N\) just used or says that
+\(\Delta[a,b)=\sum_{N=a}^{b-1}e_N\); it points only to a retired design. The
+identity proves a theorem once that missing definition is imported from code,
+but it cannot define an unspecified currency retroactively.
+
+### 2. The two anchored-cost formulas
+
+At a late anchor \(n<2^a\), the same affine identity gives
+\[
+q_a=n+2^az_a,\qquad z_a=-u_ax_a.
+\]
+There is no carry into positions \(a+s\), so
+\(\operatorname{bit}_{a+s}(q_a)=\operatorname{bit}_s(z_a)\).
+
+On the plus lane \(x_a=2^dm-1\), hence \(z_a\equiv u_a\pmod{2^d}\).
+On the mirror \(x_a=2^dm+1\), hence
+\(z_a\equiv-u_a\pmod{2^d}\). In either case the following \(d\) parities are
+all one. The Hamming defects are therefore exactly
+\[
+Z^+=d-\operatorname{popcount}(u_a),\qquad
+Z^-=d-\operatorname{popcount}(-u_a).
+\]
+All signs, the no-carry hypothesis, and the finite-depth condition are used.
+
+It follows that \(Z^+=0\) iff \(u_a=-1\), equivalently
+\(3^{O_a}=-1\pmod{2^d}\), while \(Z^-=0\) iff \(u_a=1\), equivalently
+\(3^{O_a}=1\pmod{2^d}\). Full subgroup enumeration for \(3\le d\le12\)
+gave \(|\langle3\rangle|=2^{d-2}\),
+\(-1\notin\langle3\rangle\), and
+\(\langle-1\rangle\langle3\rangle=(\mathbb Z/2^d\mathbb Z)^\times\).
+At \(d=3\), \(\operatorname{ord}_8(3)=2\), proving the even-\(O_a\) mirror
+criterion in both directions.
+
+This derivation requires finite \(d\). On the mirror orbit
+\(1,1,1,\ldots\), every \(d_a=v_2(1-1)=+\infty\). Neither a finite word of
+length \(d_a\), the integer \(2^{d_a}\), nor popcount modulo that integer is
+defined. Thus the formulas survive exactly after adding
+“\(d_a<\infty\)” (equivalently, excluding the mirror fixed point); the card's
+literal every-\(n\), every-late-\(a\) quantifier does not.
+
+### 3. Why the local floors do not imply the currency rulings
+
+The plus orbit of \(n=1\) is \(1,2,1,2,\ldots\). Its finite depths are one at
+the odd cells and zero at the even cells; there is no \(d\ge3\) anchor.
+Consequently its total deep-run \(Z^+\) budget is zero. This does not refute
+the conditional floor \(Z^+\ge1\) at a deep cell. It refutes the unqualified
+reading of the table and exhibits the missing implication:
+\[
+\bigl(\forall a\in D,\ Z_a\ge1\bigr)
+\not\Longrightarrow
+\sum_{a\in D}Z_a=\infty
+\quad\text{without }|D|=\infty.
+\]
+
+Likewise, under the evidence definition, \(n=1\) has \(e_0=1\) and
+\(e_N=0\) for \(N\ge1\). Every interval \([0,b)\), \(b\ge1\), has positive
+diagonal charge. Statement A alone therefore permits arbitrarily many
+positive intervals through the same unique set bit; bounded multiplicity
+requires a separate restriction on the allowed interval family.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — strongest attack
 
-PENDING — not yet adjudicated.
+The strongest attack is four exact countermodels/domain checks plus a
+definition audit.
+
+1. **Missing object on DEW.** The frozen page contains the literal phrase
+   “exposure coordinate of the retired position-aware supplier design,” but
+   no equation defining either \(e_N\) or \(\Delta[a,b)\). Searches over the
+   entire frozen tree found the operational equation only in this lead's
+   evidence source. Thus the brick can be reconstructed and proved, but the
+   durable assertion does not itself specify the object it walls routes with.
+2. **Mirror fixed-point pole.** Direct affine generation gives
+   \(T_-^a(1)=1\) for every \(a\), hence \(d_a=v_2(0)=+\infty\). ACSS's
+   universal statement still forms a length-\(d_a\) finite word and reduces
+   modulo \(2^{d_a}\); its author source instead skips seed \(1\). A
+   finite-depth exception is load-bearing.
+3. **BW-FRESH non-entailment.** For \(n=1\), the intervals
+   \([0,1),[0,2),\ldots,[0,M)\) all have positive diagonal charge and all
+   meet the same one-point exposed set. Since \(M\) is arbitrary, Statement A
+   alone gives no uniform multiplicity bound. The missing family restriction
+   is load-bearing.
+4. **Bounded \(Z\)-budget witness.** The actual plus orbit
+   \(1\leftrightarrow2\) has no deep cell and hence zero total deep-run
+   \(Z^+\) budget. The repair is not to weaken Statement B; it is to qualify
+   “unbounded” by an independently proved infinite deep-anchor inventory.
+5. **Entailment countermodel to the sign ruling.** Let a sign-blind lemma
+   \(S\) be true on both lanes and a sign-sensitive premise \(P\) true only on
+   the plus lane. Then \(S\land P\) is plus-only, with \(S\) genuinely one of
+   its components. This refutes the categorical component ban while
+   preserving the valid conclusion that \(S\) cannot create the sign split by
+   itself. L146's interpreted-\(c\) fence gives the corpus-level version of
+   the same composition: a sign-blind arithmetic theorem may be attached by
+   an oriented atom.
+
+The preserved harness exhibits all five catches and binds both cards and both
+author sources by SHA-256. Its disjoint mathematical route uses closed affine
+states instead of either forward map, full subgroup enumeration instead of
+the author's mod-8 certificate, and exhaustive cylinder words instead of seed
+sampling. It reproduced the exact author counts, checked every one of the
+2,659 pinned mirror zero cells and another 2,600 on a disjoint seed interval,
+and then all nine mutation teeth failed nonzero at their named sites.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — dependency check
 
-PENDING — not yet adjudicated.
+This check uses committed `main.collatz.g2p:math/lemmas.md` at verdict time
+(parent tip `0745ba5658eb08bd22e338986502a5f69ae29144`) and is filed per
+asserted cluster.
+
+1. **DEW Statement A.** The displayed exposure identity is elementary from
+   the affine cylinder equation and was re-derived without a ledger premise.
+   The “retired design” is not a claim row or durable definition; that is the
+   statement defect, not a dependency. The mirror extension likewise follows
+   from the signed affine equation.
+2. **DEW Statement B and the scoped pinch.** The card cites L265(RL1) for the
+   depth/run law and L334(DL-2) for the same dynamics. Live L265 is `proved`,
+   tier 0, non-stale; L334 is `proved`, tier 1, non-stale. A tier-0 lead may
+   record the L265 input, but this dependency would block claim-row promotion.
+   The run law and cost formula were independently derived here, so the
+   arithmetic result itself does not need L265 for this audit. The finite
+   group fact is elementary.
+3. **DEW consequences.** BW-EXPOSE and BW-FRESH are names of retired
+   instruments, not ledger rows; no durable page at the pin defines their
+   full interval inventories. The sign-split sentence cites ACSS. Verification
+   order is DEW's exact identity and ACSS's exact separation first, followed
+   by both pages' consequence paragraphs; there is no batch-internal cycle.
+4. **ACSS separation.** The page imports L146(P3), `proved`, tier 1,
+   non-stale, for the signed affine channel; L260(T1), `proved`, tier 2,
+   non-stale, for parity-cylinder realization; L265(RL1), tier 0, for the
+   depth/run dictionary; and L334, tier 1, for the twin dynamics. L265 again
+   prevents promotion while it is consumed, though the elementary derivation
+   above avoids it. L147 is corroborating sign context, not required. None of
+   these dependencies repairs the omitted mirror pole. Under the standard
+   extended convention \(v_2(0)=+\infty\); if \(v_2(0)\) is instead left
+   undefined, the unscoped finite formulas are even less well-formed.
+5. **ACSS group asymmetry.** No external theorem is required beyond the
+   separation formula: direct enumeration and the mod-8 proof both establish
+   \(-1\notin\langle3\rangle\) for \(d\ge3\), while \(+1\) is the identity.
+6. **ACSS currency consequences.** L321 is `proved`, tier 1, non-stale and
+   supplies the plus-only strip obstruction being discussed. It does not
+   entail that every component of a KILL must itself be sign-sensitive, nor
+   that \(Z^+\) is the unique future currency. More directly, the live tier-1
+   L146 statement expressly rejects the broader claim that sign-blind input is
+   barred from every interpreted-\(c\) consequence: a sign-blind theorem may
+   combine with the oriented diagram axiom. L310 is tier 0 and L338 tier 1,
+   but both appear only as prior-art context, not premises of these rulings.
+
+L260/L261 are tier 2; L146/L147, L321, L334, L338, and L582 are tier 1;
+L265, L310, and L581 are tier 0; none of these rows is stale. Neither lead's
+exact arithmetic consumes any L581 clause. The `h2_cap_div` link is instrument
+context only, so the announced in-flight L581 dual reading is not triggered
+for the core results. If the broad “any reactivation” ruling were instead
+read as consuming the host theorem transitively, it would inherit L581's
+tier-0/pending-refutation exposure and fail more strongly. There is no
+batch-internal citation cycle.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — verdict
 
-PENDING — not yet adjudicated.
+**refuted-as-stated**
+
+Per-result disposition: DEW's exposure identity and
+\(\operatorname{popcount}(n)\) cap survive under the evidence's operational
+definition, but the card does not durably define that object; the exact deep
+\(Z^+\) floor, its tightness, the shallow counterexamples, and the
+depth-\(\ge3\) pinch survive; BW-EXPOSE survives under the same definition,
+while the BW-FRESH bounded-multiplicity consequence does not follow from A
+alone. ACSS's two signed cost formulas and both iff statements survive on
+finite-depth anchors, as do the plus nonvanishing theorem, the depth-three
+mirror criterion, and both finite censuses; its literal every-anchor surface
+fails at the mirror fixed point. Its unqualified unbounded-total-budget table
+and categorical sign-blind-component/mandatory-\(Z^+\) rulings also fall.
+This is a finding on two tier-0 leads, not a ledger move.
 
 ## Lot 5 (L582 verification record) — restatement
 
