@@ -625,18 +625,34 @@ Claim-minting for the clearance chain remains g1's sub-block call.
 ## MANAGE docket standing (executed this pass; what remains)
 
 - **Census of record (current):** five standing children at sea, no
-  stalls, no over-spend. Caps RE-ARMED by the captain on disk (root
-  34,996; g0 6,200; g1 7,000; research 3,800; g2p 7,500 unchanged) —
-  confirmed intentional to research (D6DED64E) and g1 (07C850FC) against
-  the sponsor's recorded mandate; helm/ledger.md Armed rows owed at the
-  captain's pen (relayed, 9B53B996). Spends: g0 2,297/6,200 (37%), g1
-  2,474/7,000 (35%), g2p 2,137/7,500 (28%), research 1,266/3,800 (33%),
-  scout 405/2,496 (~19 iterations solvent). g2p 4.7 ROLLING (ATTACK +
-  CONVERGE completed; one RESOLVE agent-error retried immediately — its
-  4.6 CONVERGE failure adjudicated a ONE-OFF; a third consecutive
-  agent-error is the escalation trigger). research.mc_universality_gap
-  172/250 (69%) — research's judgment, watch only. g1.scout re-armed by
-  g1 to 1,750 (its call, on disk).
+  stalls, no over-spend at root's level. The captain's 35K top-up is now
+  IN THE LEDGER (helm/ledger.md Armed table matches the on-disk caps:
+  root 34,996; g0 6,200; g1 7,000; g2p 7,500; research 3,800; own-deck
+  3,500) with TWO NEW ROOT INSTRUMENTS this deck operates: the VERIFY
+  POOL (2,900, standing — first charge: second-cycle dockets on the six
+  one-cycle survivors [FLOOR/L683, L582, L581 principal implication,
+  repaired SZ bridge, L594, L596], then the L393(a) regrade, mint
+  verifications, the cross-front port-consistency battery, remint wakes;
+  the pool commissions and reports, never authors/grades/promotes) and
+  the TRIGGER TRANCHE (1,450, lane-less — converts only on a named
+  trigger with a recorded ledger charter: L393(a) certification surge, a
+  two-cycle concentration escalation, or second-cycle refutation of a
+  core object; unreleased balance retires to the margin at wind-down).
+  Port-program lane TABLED at $0, pre-chartered ~2,500 from the margin,
+  arming only on its named triggers. Spends: g0 2,334/6,200 (38%), g1
+  2,531/7,000 (36%), g2p 2,151/7,500 (29%), research 1,290/3,800 (34%),
+  scout 428/2,496 (solvent). g2p WATCH ESCALATED: 4.7 FAILED ON RESOLVE
+  (agent error exit 1; REVIEW/MANAGE/COMMIT never ran; two plans
+  force-committed: res_band_wide_supplier +
+  chain_resumption_filings_steering) — that is the SECOND consecutive
+  iteration killed by an agent error (4.6 CONVERGE was adjudicated a
+  one-off); the standing trigger fires on a THIRD consecutive
+  agent-error: if 4.8 (now mid-flight, PREPARE merges committed) dies
+  the same way, escalate — diagnose its step timeouts/config and radio
+  the captain. research.mc_universality_gap 181/250 (72%) — research's
+  judgment, watch only. g1.supply mid-first-iteration (159/450);
+  verify_corner_pool3 active 89/180 with L575/L573 verdicts
+  (refuted-as-stated) already committed on its branch — g0's grading.
 - **verify_carry_shelf AT SEA (docket #2):** $180 cap, 2h steps, 0/0/0
   lockdown, --no-sync --local, freeze `c94a7329` (a mid-iteration commit
   carrying this window's REVIEW filings — the FLOOR sections ride lots
@@ -661,12 +677,18 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   for the sibling's name, docket nouns, and pin hashes — sibling fills
   are seed defects even when the binding section is correct.
 - **verify_l393a — decisions of record:** COMPLETED ($22.91/150,
-  refuted-as-stated on L393(a)+(b)). Merge its branch at next PREPARE
-  (reason: standing merge-at-completion choreography); ROOT GRADES the
-  report at next REVIEW (the GT-FLOOR grading pattern — from merged
-  bytes); keeper-leg adoption into the claim's evidence/verify/ follows
-  the grading; the §(d) repair shapes route to g2p AFTER grading (notice
-  already sent, BB78580A).
+  refuted-as-stated on L393(a)+(b)) and its branch is MERGED — the
+  report is on this branch at `.fractal/main.collatz.verify_l393a/
+  REPORT.md` (552 lines, own audit SURVIVED), harness at its
+  `scripts/verify_l393_ab.py`. ROOT GRADES the report at next REVIEW
+  (the GT-FLOOR grading pattern — from merged bytes); keeper-leg
+  adoption into the claim's evidence/verify/ follows the grading; the
+  §(d) repair shapes route to g2p AFTER grading (notice already sent,
+  BB78580A). The ledger's Position paragraph states the L393(a)
+  equivalence is "certified both directions pending a one-sentence
+  repair" and the kill(DIV)+kill(FD) landing waits on the regrade — the
+  grading is the deck's highest-leverage single act, and an L393(a)
+  certification surge is a NAMED trigger-tranche conversion trigger.
 - **Scout p8 triage of record:** the Tschakaloff ramp-tape candidate
   ROUTED TO G1 (targeted: L527's tape lane; 07C850FC) with the
   non-author audit g1's to commission; scout owes the durable filing
@@ -682,6 +704,31 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   endpoints [2^56.15, 2^64.44] survive. Steer nothing by the projected
   interior until g0's REVIEW files; the compass already reads the
   rigorous endpoints only.
+- **Misplaced-artifact defect (MANAGE routes to g0):** a 933-line verify
+  report sits at repo top level `report/report.md` — it is
+  verify_area2_shell's docket report, the path also touched by
+  verify_corner_pool3's commits; unreferenced by any corpus page.
+  Steward reports belong in the steward's node dir (the
+  verify_wall_roots/verify_l393a pattern), never at corpus top level.
+  Steer g0 to relocate and fix its steward seed template; root deletes
+  only after g0's in-flight stewards (corner_pool3 active) stop writing
+  the path.
+- **Law delta binding every future mint/repair:** approach_vetting.md now
+  carries a FOURTH minting ruling — the evidence-gating mutation audit
+  (every check in an evidence leg must be exit-determining in the
+  content sense; mechanical form: mutation audit in a scratch copy;
+  born from the corner rows' bare-literal `145 > 114` check and a
+  missing digest gate). Write it into steward dockets and expect fronts
+  to run it at minting and at every repair; math_authoring.md gained a
+  lint note (bare path continuation lines read as link rows).
+- **Ledger row deltas of record:** new mints L599–L601 (g1 tape/sust
+  wave: record_skeleton_package, post_tape_universality,
+  tape_infinitude_form — all proved/t0) and L619 (g0
+  corner_prefix_budget_exclusion, proved/t0); L575 and L577 statements
+  amended in place (proved/t0 both sides). g1 adjudicated its mint wave
+  L591–L598: six refuted-as-stated with named repairs at its pen,
+  L594 + L596 refutation-failed — those two are now on the one-cycle
+  survivor list the verify pool's second-cycle dockets draw from.
 
 - **EXECUTED, radios of record:** L585 countersign ASSERTED and delivered
   (D603BD9C to research: tier-1 warrant on 2a–2d licensed, row edit the
