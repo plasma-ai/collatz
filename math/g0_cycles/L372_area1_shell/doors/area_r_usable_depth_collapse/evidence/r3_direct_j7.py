@@ -1,4 +1,4 @@
-"""2.4 CONVERGE — direct exhaustive r=3 hit scan at j=7 (a Cond_3 level).
+"""Direct exhaustive r=3 hit scan at j=7 (a Cond_3 level).
 
 Pure definition-first check: no cover, no certificate.  If the generalized
 staircase claim is right, this must return zero hits.
@@ -42,7 +42,7 @@ for s1,s2,s3 in itertools.combinations(rng,3):
                 total+=1
                 if (base+x3)%D==0:
                     hits.append((s1,s2,s3))
-print("2.4")
+print("area_r evidence")
 print(f"j={j} q={q} interior-seam triples x 8 signs: configs={total} HITS={len(hits)}")
 print("hits:",hits[:10])
 print("VERDICT: zero hits confirms the generalized area-3 exclusion at j=7 directly."

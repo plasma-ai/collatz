@@ -1,4 +1,4 @@
-"""2.1  Measuring, not guessing: what the corner window's minimum test costs.
+"""Measuring, not guessing: what the corner window's minimum test costs.
 
 The forced level sequence of a candidate minimum n is not an extra mechanism --
 it IS n's Syracuse trajectory.  Exactly: mod 2^B, Delta = -3^K, so

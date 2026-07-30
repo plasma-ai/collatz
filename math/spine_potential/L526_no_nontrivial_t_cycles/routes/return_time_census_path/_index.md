@@ -61,17 +61,20 @@ stack is the pinning stack — and diverge at every gap.
    cheapest stratum is already dead and its accounting discipline exists.
 6. **GAP r1 — descent word-faithfulness at the corner window (owner: the
    G0 front, priced; the natural home of its resolution is the full-window
-   program that L369's door structure names).** What
-   must exist: for every odd x in the window and every step index below
-   the horizon 137528045312 (the Cor-29 convergent denominator), integer
-   descent at j equals word descent at j, with ascent unconditionally
-   faithful from rho > 0. Support so far: a certified continued-fraction
-   envelope keeps every proper-prefix descent threshold at or below
-   8.32e21, strictly below the window floor, through the horizon; the
-   one-page proof shape (rho-positivity branch + CF envelope) is drafted
-   in the route's source survey. Delivers: window census = word census,
-   and every class-level dip-cut sound with no per-class threshold check
-   below the horizon. Pricing (the owning front's, recorded): claim-sized
+   program that L369's door structure names).** What must exist: for
+   every odd x in the explicit corner window and every
+   1 <= j < 137528045312 (the Cor-29 convergent denominator), word
+   ascent implies integer ascent unconditionally from rho_j > 0, while
+   word descent equals integer descent whenever the proper-prefix orbit
+   stays strictly above 8320000000000000000000. In particular the first
+   descent predicates agree below the horizon, and the frame holds
+   identically for a hypothesized cycle minimum — the only configuration
+   this map ever evaluates, by L2's minimum rotation. Support: a
+   certified continued-fraction envelope bounds the normalized descent
+   threshold throughout the strict horizon; on the initial sub-horizon
+   j <= 122 the frame is deleted outright. Delivers: window census =
+   word census for the minimum-orbit candidates, and every first-dip
+   class cut sound with no per-class threshold check below the horizon. Pricing (the owning front's, recorded): claim-sized
    leaf-crew material, one child, AND shape — its product composes into
    this map, no rival route races it — at a $300 tranche cap (at least
    two full leaf iterations at the front's observed burn plus wind-down

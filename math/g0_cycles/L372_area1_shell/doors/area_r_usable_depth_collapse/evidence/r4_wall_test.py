@@ -1,4 +1,4 @@
-"""2.4 CONVERGE — adversarial test of the area-r derivation AT the wall (r=4,5).
+"""Adversarial test of the area-r derivation AT the wall (r=4,5).
 
 Theorem S (L372 clause iii, fence text in L372/_index.md:139-147): at area 4 the
 3n-1 twin cycle is realized, so any sign-uniform push PAST area 4 is false as
@@ -42,7 +42,7 @@ def setup(j):
         inc[(s,1)]=t; inc[(s,-1)]=(-t*inv2)%D
     return q,D,rho0,inc,letters
 
-print("2.4")
+print("area_r evidence")
 print("# Falsification attempt: area-r staircase derivation at r = 4 and r = 5")
 print()
 for j, r, nsample in ((7,4,400_000), (9,4,200_000), (9,5,200_000), (7,5,200_000)):

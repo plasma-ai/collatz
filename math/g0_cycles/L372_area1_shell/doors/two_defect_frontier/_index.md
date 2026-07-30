@@ -10,9 +10,10 @@ desc: |
   every magnitude as L587 (candidate proof, tier-1 inputs only,
   letter-invalid hence cycle-vacuous above magnitude 1). The live
   frontier is the independent audit of the repaired dossier; the
-  r >= 3 family is re-classified by the area_r_staircase_cover
-  lead. The recorded 4-term S-unit premise and the 92.8/76.0
-  percent split are repaired as unsupported.
+  r >= 3 family is re-classified by the area_r_usable_depth_collapse
+  door (promoted from the area_r_staircase_cover lead). The recorded
+  4-term S-unit premise and the 92.8/76.0 percent split are repaired
+  as unsupported.
 tags: []
 sources: []
 statement: |

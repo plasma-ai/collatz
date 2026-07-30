@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T22:57:21Z
+updated: 2026-07-30T02:24:28Z
 ---
 
 # g0_cycles
@@ -463,6 +463,17 @@ arguments built solely from the identity over R, a floor, and true Archimedean
 size bounds cannot be uniform in k: uniform exclusion must consume integrality,
 orbit-realizability, or the positional structure of rho. Proved; map: shortcut
 T.
+
+[[g0_cycles/L618_depth_m_collapse_identity/_index|L618_depth_m_collapse_identity/]]: L618 (depth-m collapse identity package): the exact transfer
+determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
+K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
+with initial data (0,1) on L337(N1)'s shared recurrence — the
+depth-m generalization of L337(N2)'s adjacent Wronskian, with W2S
+the m = 2 instance; the matching-sum S-unit form of K; the gcd law
+gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
+EXACTLY cross-conductor coprimality, never new information); the
+depth-3 closed form, odd and prime to 3. No Archimedean bound on
+K is claimed. Proved; map: exact (3x+1)/2^e steps.
 
 [[g0_cycles/L6_cycle_algebra_package/_index|L6_cycle_algebra_package/]]: L6
 (cycle algebra package): the parity-vector algebra of the generalized-sign

@@ -140,11 +140,16 @@ navigation, never standing.
    the mixed X2 shift already in the cover), pending the same audit.
    The instrument note gains the Cond_r pointer: the staircase cover
    is r-free (the
-   [[g0_cycles/L576_uniform_area2_exclusion/leads/area_r_staircase_cover/_index|area_r_staircase_cover
-   lead]]) -- one linear level condition Cond_r plus the depth-m
-   collapse W_mS is the entire cost of raising the seam count, so
-   the r >= 3 door question is where this gap's "every m > 92 at
-   once" pressure goes next. The surviving frontier re-aims at the
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse
+   door]], promoted from the area_r_staircase_cover lead) -- one
+   linear level condition Cond_r plus the usable depth collapse
+   UC_mS is the entire cost of raising the seam count, so the
+   r >= 3 door question is where this gap's "every m > 92 at
+   once" pressure goes next. The area-3 side's engine (the depth-m
+   collapse identity L618 + the UC_mS pose) is at sea on that door
+   with a priced cell; the Delta-consumption side's first
+   uniform-in-m probe (one_defect_uck_rung) is at sea as a second
+   probe cell. The surviving frontier re-aims at the
    area-3 mixed strata and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
