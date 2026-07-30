@@ -8,12 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:30:00Z
-updated: 2026-07-29T17:32:48Z
+updated: 2026-07-30T18:40:36Z
 ---
 
 # g2_divergence/L393_exact_factorization/leads
 
 [[g2_divergence/L393_exact_factorization/_index|..]]
+
+[[g2_divergence/L393_exact_factorization/leads/family_n_band_unrealizable/_index|family_n_band_unrealizable/]]: Lead: every Family-N word of the band sub-family (G_n identically
+0, Delta_0 >= 7) — the members for which the sparse-selection
+fence proves a divergent ledger series for every n — is
+orbit-unrealizable by a divergent positive orbit. Warrant chain:
+the FLOOR import plus the floor_forced_word_law sieve; the
+sub-family scoping is load-bearing. Consumes no L393 clause.
+Tier 0.
 
 [[g2_divergence/L393_exact_factorization/leads/short_b_derivation/_index|short_b_derivation/]]: Worth-a-note lead: clause (b) (the fake-DIV cell is empty) follows
 in two lines from L325's own transfer identity 2^{e_p} x_p = 3^p x_0

@@ -13,14 +13,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:25:00Z
-updated: 2026-07-30T04:42:27Z
+updated: 2026-07-30T18:40:36Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/evidence/_index|evidence/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/evidence/_index|evidence/]]: Machine evidence for the rung-transfer break, labelled by what each
+file actually checks: main.py asserts the refutations and both
+circularity identities (exit 0 = green); adversarial.py asserts only
+its four guarded-fragment R2 rows (membership, scalar, anchor-lift,
+and onset outputs are printed reports); window_census.py prints the
+census with no expected-value predicate. The asserting reproduction
+of the report-only data is the verify steward's independent legs.
 
 ***
 
@@ -43,8 +49,31 @@ claimed, so the standing kill battery of the
 door]] does not attach; it attaches to any successor candidate posed
 with content. Runnable evidence: `evidence/main.py` (the refutations
 and both circularity identities; stdlib, exact integers, deterministic),
-`evidence/adversarial.py` (the binding decomposition), and
-`evidence/window_census.py` (the exhaustive membership census).
+`evidence/adversarial.py` (the binding decomposition; only its four
+guarded-fragment R2 rows are assertions — the membership, scalar,
+anchor-lift, and onset quantities are printed reports), and
+`evidence/window_census.py` (the exhaustive membership census, printed
+as a report with no expected-value predicate).
+
+**Verification and repair record.** Independent fresh-context
+adjudication by the verify steward node
+`main.collatz.g2p.verify_g2p_pool3` (commit 50226448) is
+**refuted-as-stated at lot level**, with 12 of 14 asserted results
+surviving on structurally disjoint legs: the three refutations, both
+circularity identities and the pinned cocycle, the zero-hit membership
+censuses and single-shift laws, the anchor-perfect lifts, the guarded
+fragment with its four μ-rows, the 14-cell scalar data, the twin seam,
+and the alternate-ladder robustness. Three defects were found; the
+present formulation repairs them in place: the onset-within-one clause
+is narrowed to the bit-length surrogate its battery actually prints,
+with the two counterexample cells recorded below as the narrowing
+witness; the CIRC-2 consequence sentence is reworded to the equivalence
+the identity proves, not an impossibility; and the two author evidence
+legs with no failing input (`window_census.py`, and all but the R2 rows
+of `adversarial.py`) are relabelled as printed reports here and on the
+evidence index — their assertion-bearing reproduction is the steward's
+independent legs. No surviving formula changes. The lead remains
+author-recorded.
 
 **The objects (L568's pinned statement form; b = 0, ⟨2⟩-side).** Along
 the transport spine `(3,2), (5,3), (8,5), (19,12), (27,17), (46,29),
@@ -123,9 +152,12 @@ Two consequences, both exact:
    `r_t = [−σ 2^t D_k^{-1}]_{D_{k-1}}` and `u` are functions of `t` alone,
    `Ω(t) ≥ −E` **is** `y_t ≥ (D_k r_t + σ 2^u − E)/D_{k-1}`.
 
-**Therefore a winding-repulsion hypothesis of that shape cannot be a
-hypothesis of a proof of the windowed bound**, and the escape via the
-wrap-bit cocycle is the same circle. What survives as a genuine unknown
+**Therefore a winding-repulsion hypothesis of that shape is no
+reduction: by (CIRC-2) it is the windowed bound itself restated, so
+posing it assumes the target** — an equivalent proof obligation, not a
+proved impossibility (an independent proof of it would be an
+independent proof of the bound) — and the escape via the wrap-bit
+cocycle is the same circle. What survives as a genuine unknown
 of the rung-recursion route is only the head/window re-anchoring
 interface — whose membership form is measured dead at the pinned window
 below, leaving the dominance form stated there as the route's single
@@ -200,9 +232,17 @@ data) holds identically at both signs — they consume no sign, so per
 the wall doctrine they prove nothing the twin does not also satisfy:
 scaffolding, never kill material. The break itself is where the sign
 lives: the lost lift's onset is magnitude-driven and sign-symmetric
-(first `λ ≠ 0` within 1 of `log2(D_k D_{k-1})` at every pair, both
-signs), while the wrap-bit streams and the first-breaking cell are
-sign-dependent.
+(the first `λ ≠ 0` lands at the same offset for both signs, within 1
+of the battery's printed bit-length surrogate
+`⌊log2(D_k D_{k-1})⌋` at every pair — report-only data), while the
+wrap-bit streams and the first-breaking cell are sign-dependent. The
+real-logarithm reading of that onset law ("first `λ ≠ 0` within 1 of
+`log2(D_k D_{k-1})` at every pair, both signs") is false; the
+narrowing witness is two spine cells: at `(46,29) → (65,41)` both
+signs have `λ_t = 0` through `t = 97` and `λ_98 = ∓1` while
+`D_k D_{k-1} > 2^99`, so `log2(D_k D_{k-1}) − 98 > 1`; at
+`(84,53) → (149,94)` the first nonzero lift is `λ_216 = ∓1` while
+`D_k D_{k-1} > 2^217`.
 
 **Scope.** `b = 0` on the ⟨2⟩ side only; the nine pinned spine rungs,
 both signs, `t ∈ [0, 200000)`, doubling and halving orientations. The
