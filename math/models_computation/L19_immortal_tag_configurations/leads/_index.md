@@ -13,7 +13,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T06:50:56Z
+updated: 2026-07-30T10:39:23Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads
@@ -40,7 +40,13 @@ the modulus axis has no decidable floor above m = 1, so the band
 from the instance to Kascak's 396 is open on both sides; and
 state sharing is exactly bisimulation reduction -- the DEC case
 closed, the least modulus exactly 6 b(P), and the closure
-grade-sharp (false at orbit-only correctness). Tier 0.
+grade-sharp (false at orbit-only correctness). The explicit published route is decided: Ivanov's U_2 quotients to
+270 classes, so the route prices at 1620 > 396, dead by exact
+computation; the below-side floor is b(P) >= 6 (no five-class
+machine is weakly universal), so the residual window is b(P) in
+[6, 65] at candidate-proof grade on both sides; and a single
+completion is enterable at orbit grade by an explicit modulus-3
+witness on a designated finite orbit. Tier 0.
 
 ***
 
