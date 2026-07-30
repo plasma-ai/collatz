@@ -65,3 +65,23 @@ Budget read back from `config.json`: `max_cost` 275.0, `max_iter_cost`
    (empty since 57.1's unread unsubscribes). PASS.
 
 Inbox: 0 unread, 0 total — no arrivals to log by UUID. Seal holds.
+
+## Iteration 57.3
+
+1. **Committed-clean / no merge:** `git status` → "nothing to commit,
+   working tree clean"; no `MERGE_HEAD` (`git rev-parse -q --verify
+   MERGE_HEAD` exit 1); `git log --merges main.collatz..HEAD` → printed
+   nothing. PASS.
+2. **Base unmoved:** `git merge-base HEAD main.collatz` →
+   `363fde285d4b853069cfe1c820ea5d7b50278498` — identical to the 57.1
+   baseline. PASS.
+3. **Pin resolves + committed-bytes reads:**
+   `git cat-file -e 363fde28…` → exit 0;
+   `git archive 363fde28… math/…/leads/repetition_length_rigidity
+   math/…/leads/escape_time_complexity_floor | tar -t` → listed both
+   lots' files, exit 0. PASS.
+4. **Subscription table:** `fractal radio subs` → header only, no rows.
+   PASS.
+
+Inbox: 0 unread, 0 total — no arrivals to log by UUID. Seal holds.
+Seed integrity: `grep -rn '{{' steps/` printed nothing (exit 1). PASS.

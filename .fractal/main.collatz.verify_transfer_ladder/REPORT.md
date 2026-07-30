@@ -6,16 +6,17 @@
   verify steward.
 - **Frozen branch:** `main.collatz`.
 - **Pinned commit:** `363fde285d4b853069cfe1c820ea5d7b50278498`.
-- **Verification order in this report:** Lot 1, then Lot 2, then Lot 3.
-  Lots 2--3 consume Lot 1's growth-band section; the batch-internal
-  dependency consequences are recorded explicitly in their respective
-  dependency checks. Lot 2's forward citation of Lot 3 is reconciled in
-  Lot 3(e).
+- **Verification order in this report:** Lots 1, 2, 3, 4, and 5, in that
+  order. Lots 2--3 consume Lot 1's growth-band section; Lot 5 imports Lot
+  3's transfer consequences and frames Lot 4's repetition reading. Every
+  batch-internal dependency is reconciled in the consuming lot's part (e).
 - **Frozen claim and code trees read:**
 
   - `math/spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/`
   - `math/spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/`
   - `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/`
+  - `math/spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/`
+  - `math/spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/`
 
 - **Frozen dependency pages face-read:**
 
@@ -28,12 +29,22 @@
   - `math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index.md`
   - `math/wall/wallb/d1/L260_schedule_rigidity/_index.md`
   - `math/g2_divergence/zeta/L268_chi_completeness_rotation/_index.md`
+  - `math/wall/foundations/L29_divergence_dichotomy/_index.md`
+  - `math/wall/foundations/L31_divergent_boundary_conditions/_index.md`
+  - `math/wall/foundations/L45_depth2_reentry_forcing/_index.md`
+  - `math/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md`
+  - `math/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md`
+  - `math/g2_divergence/div/L325_divclose_equivalence_package/_index.md`
+  - `math/g1_tower/L521_lock_pinch_package/_index.md`
+  - `math/g1_tower/L577_anchor_clearance_reduction/_index.md`
+  - `math/spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index.md`
 
 - **Governing and live-tier surfaces read:** `wiki/anatomy.md`,
   `wiki/nodes/verify.md`, `wiki/approach_vetting.md`, and the parent
   branch's committed `math/lemmas.md`. The latter was read by `git show`,
   never by merging the parent.
-- **Artifact acquisition:** the three frozen trees were extracted with
+- **Artifact acquisition:** the five frozen lot trees and each cited
+  dependency face were extracted with
   `git archive 363fde285d4b853069cfe1c820ea5d7b50278498`; no verdict rests on
   working-tree bytes.
 - **Arithmetic:** every verifier verdict-bearing check uses Python integers
@@ -46,12 +57,12 @@ under the corpus law a whole-page refutation remains a refutation.
 
 ## Independence
 
-The following first-pass results were printed during PREPARE/EXECUTE and are
-preserved in
+The first-pass results for Lots 1--2 were printed during PREPARE/EXECUTE and
+are preserved in
 `.fractal/main.collatz.verify_transfer_ladder/tmp/execute/prev/from_57.1/independence.txt`.
-The current Lot 3 isolation print is also recorded in
+The later fresh isolation prints are recorded in
 `.fractal/main.collatz.verify_transfer_ladder/memory/isolation.md` and quoted
-again in that lot's Independence section.
+again in the corresponding lot sections.
 
 ```text
 ## worktree and merge state
@@ -80,11 +91,10 @@ Thus:
 4. the audited artifact came from `git archive` at that pin, not a working
    tree.
 
-The subscription table and inbox were empty. Neither frozen lot contains an
-`audit.md`; the independent attack list was fixed in
-`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/attack_lists.md`
-before either evidence tree was opened. No other node's `.fractal` surface was
-read.
+The subscription table and inbox were empty at every PREPARE. None of the
+five frozen lot trees contains an `audit.md`. Each independent attack list
+was fixed on this node's own surface before that lot's committed output was
+opened. No other node's `.fractal` surface was read.
 
 ## Lot 1 — `floor_forced_word_law`
 
@@ -2527,3 +2537,1493 @@ argument can be repaired because \(x^\theta\) is algebraic; for arbitrary
 real \(\theta\), the half-open formulation is the safe one.
 
 That surviving core remains tier 0 here. This verifier promotes nothing.
+
+## Lot 4 — `repetition_length_rigidity`
+
+### (a) Restatement
+
+#### Rungs, map, and the finite law
+
+The frozen page is an open, author-recorded tier-0 lead. It labels the
+repetition law and its basic corollary as **proved statements**, the
+early-square lemma and the post-adjudication rigidity architecture as
+**candidate proofs**, the occurrence scans and density wall as
+**computational evidence**, and the currency judgment and pinch conjecture as
+**heuristic**. It asserts no verification tier and does not claim a \(G_2'\)
+kill.
+
+The map is the shortcut map
+
+\[
+T(x)=
+\begin{cases}
+(3x+1)/2,&x\text{ odd},\\
+x/2,&x\text{ even},
+\end{cases}
+\]
+
+and parity is recorded before each step. For every positive integer \(x\),
+every time \(k\), every finite parity block \(w\) of length \(L\) having
+\(O\) odd letters, and every number \(j\) of consecutive copies for which the
+orbit from \(k\) begins \(w^j\), the page asserts
+
+\[
+2^{L(j-1)}\mid x_{k+L}-x_k. \tag{R}
+\]
+
+Consequently either \(x_{k+L}=x_k\), giving a period-\(L\) cycle, or
+
+\[
+L(j-1)\le \log_2|x_{k+L}-x_k|
+\le \log_2\max(x_k,x_{k+L}).
+\]
+
+On a divergent positive orbit the page invokes L29(i), transported from the
+charter clock to the shortcut subsequence, to say that all shortcut values
+are distinct; hence only the nonzero alternative occurs.
+
+For \(w=110\), with \((O,L,c_w)=(2,3,5)\), the affine map fixes \(-5\) and
+sends \(x+5\) to \(9(x+5)/8\). Thus a length-\(j\) run has the sharper
+residue form
+
+\[
+(110)^j\quad\Longleftrightarrow\quad 8^j\mid x_t+5
+\]
+
+when read as the corresponding parity-cylinder condition, and in particular
+\(\log_2(x_t+5)\ge3j\). For \(w=10\), the fixed point is \(1\) and
+\(x-1\) is multiplied by \(3/4\). The page cites the mechanism of L11(3)
+and L35 but gives the shortcut proof in full, explicitly declining a literal
+cross-map transport.
+
+#### Enemy grammar, corollary, and early squares
+
+For the grammar \(g_i=1\), \(d_i=2\) except at positive powers of two where
+\(d_i=1\), the interval between exceptional indices \(2^k\) and \(2^{k+1}\)
+contains \(j_k=2^k-1\) consecutive \(110\) blocks. The sharp residue form
+demands \(3(2^k-1)\) bits at its start. Both grammar blocks obey
+
+\[
+x'+7\le\frac98(x+7),
+\qquad
+9^{100}<8^{100}2^{17},
+\]
+
+so the available height is less than
+\(\log_2(x_0+7)+0.17\,2^k\). The page concludes that every fixed seed
+abandons the infinite grammar. Its advertised crossover block indices are
+\(32,512,524288\) for seed-bit budgets \(64,1024,10^6\).
+
+Every finite prefix remains parity-cylinder realizable. On the minimal
+cylinder seeds at \(8,16,\ldots,512\) blocks, the displayed valuations are
+\[
+9,21,45,96,190,383,768
+\]
+against demands
+\[
+9,21,45,93,189,381,765;
+\]
+the page therefore calls the constraint saturated to within three bits, not
+an obstruction to finite-prefix completion.
+
+For a bounded-depth divergent orbit and a repeated segment of total length
+\(M\) starting at time \(t\), the stated corollary is
+
+\[
+M\le\log_2(x_0+4)+(\log_2 3-1)t+O(L),
+\qquad \log_2 3-1<0.585.
+\]
+
+Its prose reading is that no one block can asymptotically occupy more than a
+\(0.585\) fraction of elapsed time, with the displayed seed and \(O(L)\)
+terms retained. The reciprocal \(1/(\log_2 3-1)\) is compared with L544(c)'s
+quarantined \(1.7095\) floor; L544 is expressly tier 0 and not consumed.
+
+The equality-corner inventory is every \(d\)-word over \(\{1,2\}\) with
+\(g\equiv1\) and 1-density below
+\[
+2-\frac1{\log_2 3-1}.
+\]
+For such a member, parity odd density is at most \(2/3\). Hence a period-\(L\)
+square beginning at \(t\le L\) demands \(L\) bits while the certified clock
+supply through \(t+L\) is at most \(0.39(t+L)+O(1)\le0.78L+O(1)\).
+The candidate early-square lemma therefore says that unbounded early
+squares, in particular unbounded prefix squares, preclude positive
+realization.
+
+The finite reach inventory is stated exactly:
+
+- the powers-of-two enemy has excess \(3750\) bits and growing;
+- the characteristic Sturmian member has prefix-square periods
+  \(47,94,843,1686,15127\), reaching \(3831\) bits of excess;
+- the morphic word \(0\mapsto0100,1\mapsto0000\) creates 4-powers and
+  reaches \(17552\) bits of excess;
+- the square-free-coded construction nevertheless has a parity square of
+  period \(11264\), with \(2881\) bits of excess;
+- an exact bounded-demand search finds a density-\(0.3317\) word with
+  maximum measured demand \(22\), while the listed density windows through
+  \([0.295,0.310]\) each hit the \(60000\)-backtrack wall and
+  \([0.310,0.340]\) finds a word.
+
+These are only finite computational statements. The page expressly refuses
+to infer a theorem from the wall.
+
+#### The adjudicated pinch and the explicit member
+
+The literal pinch heuristic says that every equality-corner member has
+unbounded repetition demand. Its intended consequence—that unbounded demand
+lets (R) kill every member—is expressly adjudicated false. The repaired open
+question is whether demand **minus available clock supply** is unbounded.
+
+Write
+
+\[
+B_m=10(110)^m,\qquad P=B_3B_4,\qquad Q=B_4B_3
+\]
+
+and define the one-sided infinite code
+
+\[
+c=PQQQPQPPPPPP\;P^3QP^4QP^5QP^6Q\cdots .
+\]
+
+The initial 12 macroletters are machine-selected; the tail has strictly
+increasing \(P\)-run lengths separated by one \(Q\). Both \(P\) and \(Q\)
+have length \(25\), 16 odd letters, nine \(d\)-letters, and exactly two
+\(d=1\) letters. Thus the page claims that \(c\) has exact 1-density
+\(2/9\), \(g\equiv1\), every anchor pd, H2 at \(V=1\), and NT margin gain at
+least \(19/53\) bits per macroletter, certified by
+\[
+2^{84}<3^{53}.
+\]
+
+The post-adjudication rigidity clauses are:
+
+1. **Claim A, candidate proof plus finite machine check.** The infinite
+   parity word \(c\) has no square of period \(L>25\) starting at
+   \(t\le L\). The page advertises a check through \(302400\) letters and
+   concludes that every finite code prefix is an early-square survivor.
+2. **Claim B, candidate proof plus finite machine check.** There is a finite
+   \(S_0\), reported as \(906\), such that every maximal periodic stretch
+   \((t,L,j)\) of the infinite word satisfies
+   \[
+   L(j-1)\le S_0+\log_2 A(t),\qquad A(t)=3^{O_t}/2^t,
+   \]
+   with the integer form
+   \[
+   2^{L(j-1)+t}\le2^{S_0}3^{O_t}. \tag{A}
+   \]
+   It reports the same \(S_0\) at \(100000\)- and \(300000\)-letter
+   horizons, a largest observed deficit \(904.99\) near \(t=60500\), and
+   negative deficits for new repetitions past about \(240000\).
+3. **Claim C.** The word has the family membership just stated.
+4. **Claim D.** For every \(\{P,Q\}\) member, \(\gamma=1\), while
+   \(\rho\) gains at least \(19/53\) per macroletter, so
+   \(\sum 2^{-\rho_j}\) converges geometrically.
+
+The candidate proof architecture says:
+
+- `010` marks exactly the \(B_3/B_4\)-segment boundaries, with one-unit edge
+  slop;
+- strictly increasing defect gaps make consecutive-gap sums nonrepeating,
+  supposedly classifying every window with at least two defects;
+- inside \(P^g\), the \(d=1\) residue set is \(\{0,4\}\pmod9\), whose only
+  translational stabilizer is \(0\);
+- sub-code repetitions, \(P\)-run powers, defect-pair squares, and edge
+  variants have only \(O(g)\) demand at start time \(\Theta(g^2)\), so
+  demand minus clock supply is bounded.
+
+The page then separates the early-square sieve from the full law. It states
+that sieve-clean \(P\)-padded tails can still be law-dead, while \(c\) is
+intended to be both sieve-clean and law-affordable. It does **not** claim
+that \(c\) is realized by a positive integer; indeed it says the orbit-level
+density pinch excludes this whole fence family. It disclaims
+nonconsecutive recurrence, clearance, mantissa information, plus/twin
+separation, and any result on L527/L528/L529.
+
+#### Evidence and reproducibility fences
+
+The frozen `main.py` runs exactly three scripts:
+`repetition_law.py`, `enemy_refutation.py`, and `sharpened.py`.
+`family_and_evasion.py` and `pinning.py` are separate finite drivers.
+`survivor_word.py` is separately advertised as the \(c\)-census driver. The
+page also reports an independent second implementation on all seeds below
+\(3000\), \(L\le7\), with \(132516\) repetitions, although that
+implementation is not present in the frozen tree. The evidence index says
+the drivers use exact `int`/`Fraction`, standard library only, and exit zero
+when green.
+
+### (b) Checklist verdicts
+
+1. **“Almost all” upgraded to “all” — pass.** The density wall is kept
+   computational and the explicit member \(c\) is used to retract its
+   whole-density extrapolation. No almost-everywhere orbit statement is
+   promoted to all orbits.
+2. **Induction presupposes termination — pass.** The affine-block induction
+   is finite. The construction of \(c\) is by an explicit increasing-run
+   formula, not by assuming an orbit terminates.
+3. **Probabilistic/averaging heuristic presented as proof — pass.** The
+   Bernoulli sample, density wall, and pinch are labelled as computation or
+   heuristic. The page does not use them to prove Claim A or Claim B.
+4. **Circular use of a Collatz-equivalent statement — pass.** The law is a
+   conditional restriction on any orbit word and the page explicitly
+   disclaims a kill. Neither no-divergence nor eventual termination is
+   assumed.
+5. **Exceptional sets dropped from density arguments — pass.** The
+   density-\(2/9\) member is precisely an exhibited exception to the wall's
+   proposed reading, and the page narrows the extrapolation accordingly.
+6. **2-adic conjugacy misuse — pass.** Finite cylinder realizability is not
+   promoted to realization by one positive integer. The page states that
+   \(c\)'s realizability remains open at the word level and is excluded by a
+   separate orbit-level pinch.
+7. **Finite verification used beyond base-case coverage — fail.** Claims A
+   and B quantify over the infinite word. Their proposed inventory proof
+   contains the false gap-sum sentence exhibited below; the finite scan
+   cannot replace that missing argument. Moreover the pinned executable
+   reaches \(100275\), not the page's advertised \(302400\), letters.
+8. **Relaxed/averaged convergence substituted for an orbit — pass.** The
+   rational/formal family and \(\rho\)-series are never called positive
+   integer orbits. The page says explicitly that law-affordability is not
+   realizability.
+9. **Model-class transport instead of entailment — pass.** The page does not
+   infer genuine-orbit existence from membership in its formal equality
+   family. The remaining H2-membership dependency issue is filed under (e),
+   not disguised as an entailment.
+10. **Infinite-family uniformity from finitely many instances — fail.** The
+    universal Claim A/Claim B inventory is supported by one finite executable
+    horizon plus a candidate classification whose gap clause is false. The
+    separately claimed \(300000\)-letter horizon and second implementation
+    are not reproducible from the frozen bytes.
+11. **Consequence sentences are claim surfaces — fail.** The sentence
+    “strictly increasing defect gaps, so sums of consecutive gaps never
+    repeat” is false on the stated arithmetic tail:
+    \(5+6+7=18\), while \(18\) is itself a later gap. The frozen
+    `sharpened.py` also prints that \(v_2(x_t+5)\) matches \(3j\) “on the
+    nose,” while its own exact row at 64 blocks is \(96\) versus \(93\).
+12. **Sequence quantifiers carry inventory bounds — pass.** The infinite
+    object is explicitly inventoried by a 12-letter start and the
+    \(P^gQ\) tail; the finite search windows, periods, density ranges, and
+    backtrack cap are stated. The defect is the proof of the inventory
+    classification, not a missing inventory.
+13. **Reproducibility notes are claims — fail.** The archived
+    `survivor_word.py` prints \(N=100275\), not \(302400\); it uses
+    `math.log2(3)` floats to rank \(78368\) stretches despite the evidence
+    index's “Exact int/Fraction” sentence; and the reported independent
+    \(132516\)-case implementation is absent. The three-law-leg `main.py`
+    does not run the survivor driver.
+14. **Verdict words spelled in full — not applicable to the frozen page.**
+    It carries no verifier verdict. This report uses the full required word.
+15. **Certified-bracket functions fail loudly — not applicable as a capped
+    bracket routine, but an arithmetic-model defect is present.** No
+    certified-bracket function returns a cap artifact. The survivor census
+    instead makes float decisions under an exact-arithmetic advertisement;
+    that mismatch is filed under items 7, 10, and 13.
+16. **Harness leg with no failing input — fail for the frozen T-D leg.**
+    `survivor_word.py` purports to check a geometric-tail bound with the
+    input-independent predicate `2**19 > 1`; a false tail constant would
+    still pass. Its law and square legs have real red inputs. The independent
+    keeper names red inputs for every leg and the injected law exponent
+    fails at \(x=59,w=110,j=2,L=3\).
+
+Under the neighbouring disciplines:
+
+- **Dedupe before testing — not applicable.** The word scans are
+  deterministic occurrence censuses, not orbit-ensemble statistics.
+- **Evidence tests the page's own clauses — fail.** No frozen executable
+  supplies the stated \(302400\)-letter run, and T-D's printed conclusion is
+  not tested by its predicate.
+- **Claim/rung labels — pass.** The page distinguishes proofs, candidate
+  proofs, finite computation, heuristic, and failed consequence at tier 0.
+  This honesty does not cure the false candidate-proof clause or
+  reproducibility sentences.
+
+### (c) Weakest steps re-derived
+
+#### 1. Repetition divisibility and its divergent-orbit reading
+
+On one pass through \(w\), write
+\[
+\phi(y)=\frac{3^Oy+c_w}{2^L}.
+\]
+For \(X_m=x_{k+mL}\) and \(D_m=X_m-X_{m-1}\),
+\[
+D_{m+1}=\phi(X_m)-\phi(X_{m-1})
+=\frac{3^O}{2^L}D_m.
+\]
+Thus
+\[
+D_j=\frac{3^{O(j-1)}}{2^{L(j-1)}}D_1.
+\]
+The left side is an integer. Since \(3\) is odd,
+\(2^{L(j-1)}\mid D_1=x_{k+L}-x_k\), proving (R). If \(D_1\ne0\), its
+absolute value is at least \(2^{L(j-1)}\), giving the logarithmic bound.
+L29(i), live tier 1, supplies \(D_1\ne0\) on a divergent shortcut
+subsequence. The keeper enumerated all \(1270\) word/copy cylinders with
+\(L\le7,j\le5\), rather than sampling terminating seeds, and found no
+failure.
+
+For \(110\),
+\[
+T^3(x)=\frac{9x+5}{8},\qquad
+T^3(x)+5=\frac98(x+5).
+\]
+Induction through \(j\) copies gives the residue
+\(x\equiv-5\pmod{8^j}\). The independent residue enumeration checked all
+\(37448\) residues through \(j=5\). The analogous computation for \(10\)
+gives \(x\equiv1\pmod{4^j}\), checked on \(1364\) residues. The cycle branch
+is not discarded: \(x=1\) realizes \((10)^4\) with zero two-step
+difference.
+
+#### 2. Enemy kill and early-square budget
+
+The exact \(110\) residue condition makes a run of \(j\) copies demand
+\(3j\) bits. The two grammar maps satisfy the common \(x+7\) inequality:
+\[
+8(T^3(x)+7)=9(x+7)-2\le9(x+7)
+\]
+on a \(110\) block, and
+\[
+8(T^2(x)+7)=6x+58\le9x+63=9(x+7)
+\]
+on a \(10\) block for \(x\ge1\). Hence after at most \(2^k\) blocks the
+supply is bounded by
+\[
+\log_2(x_0+7)+2^k\log_2(9/8)
+<\log_2(x_0+7)+0.17\,2^k.
+\]
+Since the next \(110\)-run has \(2^k-1\) copies, its \(3(2^k-1)\) demand
+eventually exceeds that bound for every fixed \(x_0\). This core survives.
+
+For an early square \(w^2\) at \(t\le L\), (R) demands \(L\) bits.
+Every \(\{1,2\},g=1\) parity interval has at most \(2/3\) odd steps up to an
+endpoint constant. The height supply through \(t+L\) is therefore at most
+\[
+\log_2(x_0+4)+0.585\frac23(t+L)+O(1)
+\le \log_2(x_0+4)+0.78L+O(1).
+\]
+Unbounded \(L\) is impossible. This proves the unbounded-early-square
+criterion, with its seed constant and endpoint terms visible.
+
+#### 3. Post-adjudication rigidity: what derives and where it breaks
+
+Direct expansion gives
+\[
+|P|=|Q|=25,\qquad O(P)=O(Q)=16,
+\]
+and \(P,Q\) differ only at zero-based positions \(12,13\). Parsing either
+macroletter into odd-run depths gives
+\[
+(1,2,2,2,1,2,2,2,2),
+\]
+so the 1-density is \(2/9\). Also
+\[
+16\left(\frac{84}{53}-1\right)-9=\frac{19}{53}>0,
+\]
+which proves the advertised macroletter drift lower bound and, after
+absorbing the finitely many within-macro offsets, geometric convergence of
+the \(\rho\)-series.
+
+The marker clause is local and survives: exhaustive concatenation of all
+\(2^6\) six-segment \(B_3/B_4\) type words found `010` exactly one position
+before each segment boundary and nowhere else. Within a \(P\)-run,
+\(\{0,4\}+\rho=\{0,4\}\pmod9\) indeed forces \(\rho=0\pmod9\).
+The run powers and adjacent-defect squares have \(O(g)\) demand at
+\(\Theta(g^2)\) macroletter time, so their deficits are bounded and
+eventually negative.
+
+The claimed complete inventory does **not** follow from the printed gap
+sentence. In the arithmetic tail, consecutive \(Q\)-positions begin
+\[
+3,8,14,21,29,\ldots,146,164,\ldots,
+\]
+so the gaps begin \(5,6,7,\ldots,18,\ldots\), and
+\[
+(21-3)=5+6+7=18=(164-146).
+\]
+Thus distinct consecutive-gap intervals have the same sum. A narrower
+repair may still work: a genuine square containing at least two defects in
+each copy should force equality of **corresponding adjacent individual
+gaps**, which strict increase would contradict. That implication, including
+the page's one-unit edge slop and the one-defect boundary cases, is not
+proved in the frozen text. Until it is, Claim A and the exhaustive
+periodicity inventory needed for Claim B remain candidate statements rather
+than derived infinite theorems.
+
+The selected observed Claim B certificate is genuine. Rebuilding \(c\)
+directly gives
+\[
+(t,L,j,O_t)=(60514,1775,2,38729),
+\]
+the two length-\(1775\) factors agree, and the minimum integer \(S\) for
+\[
+2^{1775+60514}\le2^S3^{38729}
+\]
+is \(S=905\). Thus the page's safe \(S_0=906\) covers this worst displayed
+stretch, although “attained” should not be read as equality at that input.
+This finite certificate does not supply the missing infinite inventory.
+
+### (d) Strongest attack
+
+#### Exact counterexample and consequence-sentence attacks
+
+The verdict-carrying counterexample is entirely within the page's own
+arithmetic tail:
+
+```text
+tail Q positions: 3,8,14,21,...,146,164,...
+first consecutive gaps: 5,6,7,...
+5+6+7 = 18
+later consecutive one-gap sum: 164-146 = 18
+```
+
+This refutes the sentence at pinned `_index.md:270-272` that increasing
+defect gaps imply nonrepetition of all consecutive-gap sums. It does not by
+itself produce a square in \(c\); it refutes the stated proof clause used to
+classify all possible squares. The repair must replace that sentence with
+the precise adjacent-gap correspondence forced by a square and prove the
+edge cases.
+
+Three independent reproducibility attacks also land:
+
+1. Pinned `_index.md:239-240` advertises a \(302400\)-letter Claim A check.
+   Frozen `survivor_word.py` has a fixed \(100000\)-letter target and prints
+   \(N=100275\); no \(302400\)-letter mode or output is present.
+2. Pinned `evidence/_index.md:13-14` says exact `int`/`Fraction`, but
+   `survivor_word.py:162,190,201-215` uses `math.log2(3)` floats to rank
+   \(78401\) stretches and exact-checks only 33 near-binding ones. The
+   50-bit guard is ample numerically here, but the evidence description is
+   false.
+3. Pinned `sharpened.py:116` prints “matches \(3j\) on the nose.” Its own
+   fresh table prints, at \(n=64\), demand \(93\) and valuation \(96\).
+   The page's more careful “margin at most three” sentence survives; the
+   executable consequence sentence does not.
+
+The T-D check at `survivor_word.py:275-276` is decorative:
+`2**19 > 1` does not test the displayed geometric sum or its claimed
+constant. The page's reported second \(132516\)-case implementation also has
+no frozen code or log and carries no evidentiary weight.
+
+#### Frozen evidence reruns
+
+All commands ran against the fresh `git archive` extraction, under Python
+3.13.12 in a stdlib-only venv. The exact commands and complete stdout are
+under
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/evidence_outputs/lot4/`.
+
+```sh
+timeout 600s \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/venv-57.3/bin/python -u \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/execute/frozen/363fde285d4b853069cfe1c820ea5d7b50278498/lot4/math/spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/main.py
+```
+
+The printed terminal line was:
+
+```text
+EVIDENCE PASS: all three legs green
+```
+
+The printed law count was \(97337\), sharpness \(97337/97337\), and the
+enemy/sharp tables reproduced the committed integers.
+
+```sh
+timeout 900s \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/venv-57.3/bin/python -u \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/execute/frozen/363fde285d4b853069cfe1c820ea5d7b50278498/lot4/math/spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/family_and_evasion.py
+```
+
+It printed the four family checks, the four dead-construction scans, the
+density-open control, the NT-window wall, and:
+
+```text
+OVERALL PASS
+```
+
+Running frozen `pinning.py` from its evidence directory under
+`timeout 900s` reproduced all five windows and ended:
+
+```text
+window [0.310, 0.340]: FOUND 1200 blocks, actual 1-density 398/1200 = 0.3317, parity len 3202, exact-scanner max N1 demand = 22 bits
+done
+```
+
+Finally:
+
+```sh
+timeout 900s \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/venv-57.3/bin/python -u \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/execute/frozen/363fde285d4b853069cfe1c820ea5d7b50278498/lot4/math/spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/survivor_word.py
+```
+
+printed, in relevant part:
+
+```text
+INFO  built c-prefix: start=PQQQPQPPPPPP, 4011 codes, N = 100275 parity letters, final run length ~89
+PASS T-A: no square of period L > 25 starts at t <= L anywhere in the 100275-letter prefix
+PASS T-B census: 78401 maximal periodic stretches with a full square, max period 2200
+PASS T-B: exact certificate ... for the 33 near-binding stretches, S0 = 906
+INFO  remaining 78368 stretches sit > 50 bits inside the budget by the sorted float ranking ...
+RESOLVE_SURVIVOR_WORD_PASS
+```
+
+These outputs support their stated finite runs, not Claims A and B at
+infinite horizon.
+
+#### Structurally disjoint keeper
+
+The keeper is
+`.fractal/main.collatz.verify_transfer_ladder/harness/repetition_rigidity_audit.py`.
+It imports no lot code. Its law leg enumerates all finite words and inverts
+their parity cylinders, rather than scanning terminating seeds. Its
+verdict-carrying leg works on exact \(Q\)-defect positions and gap sums,
+sharing no scanner primitive with the lot's XOR/erode implementation.
+
+Exact rerun command:
+
+```sh
+timeout 300s \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/venv-57.3/bin/python -u \
+  .fractal/main.collatz.verify_transfer_ladder/harness/repetition_rigidity_audit.py \
+  --max-length 7 --max-copies 5
+```
+
+Printed output:
+
+```text
+PASS all-word cylinder law [cases=1270 L<= 7 j<= 5]
+PASS cycle alternative is retained [x=1 w=10 j=4 x_{k+L}-x_k=0]
+PASS 110 shifted-residue biconditional [residue_cases=37448 j<= 5]
+PASS 10 shifted-residue biconditional [residue_cases=1364 j<= 5]
+PASS P/Q macro geometry [|P|=25 |Q|=25 differing_zero_based=(12, 13)]
+PASS 010 marker lemma finite local exhaust [segment_type_words=64]
+PASS macro family density [d-profile=[1, 2, 2, 2, 1, 2, 2, 2, 2] 1-density=2/9]
+PASS NT rate certificate [2^84=19342813113834066795298816 3^53=19383245667680019896796723 gain=19/53]
+PASS page's gap-sum nonrepetition sentence is false [gaps[0:3]=(5,6,7), gap[13]=18; intervals=(3,21) and (146,164)]
+PASS independent direct-string worst-stretch reproduction [(t,L,j,O_t)=(60514,1775,2,38729) minimum_integer_S=905]
+FAIL INPUTS law=(advertised parity cylinder with divisibility failure); sharp=(x,j with shifted residue/parity disagreement); marker=(segment types with 010 off-boundary); density=(P or Q with d-profile not 2/9); gap_sum=(actual tail lacking 5+6+7=18); affordability=(60514,1775,2,38729) not square/certified
+REPETITION_RIGIDITY_AUDIT PASS reproduced=law+sharp_shifts+marker+density+selected_S0 refuted=gap_sum_nonrepetition
+```
+
+The red-control command with `--inject law` exited 1 and printed:
+
+```text
+FAIL all-word cylinder law [x=59 w=110 j=2 L=3 exponent=4]
+REPETITION_RIGIDITY_AUDIT FAIL count=1 failures=['all-word cylinder law']
+```
+
+Thus the law leg is not pass-regardless decoration. Every normal leg names
+the exact input that would turn it red.
+
+#### Repair shape and novelty
+
+- Replace pinned `_index.md:270-272` by a correctly quantified lemma that a
+  square with at least two defects per copy preserves corresponding adjacent
+  gaps; prove the marker edge slop, single-defect, and word-edge cases. Until
+  then, label Claims A/B as finite evidence only.
+- Either make the \(302400\)-letter horizon runnable from frozen code and
+  preserve its output, or lower `_index.md:239-250` to the actual
+  \(100275\)-letter run.
+- Replace the exact-arithmetic advertisement by the actual mixed
+  float-plus-guard method, or use certified rational logarithm intervals for
+  every ranked stretch. Replace T-D's tautology by a check of the claimed
+  geometric sum.
+- Change `sharpened.py:116` to “equals or exceeds \(3j\), with observed
+  excess at most three bits.”
+- For the equality-family membership consequence, inline the needed
+  anchor/H2 argument or wait until L577 is held at tier at least 1.
+
+No external literature theorem is load-bearing. The finite divisibility law
+is an elementary sharpening of the locally cited L11/L35 mechanism; the
+frozen claim of local novelty (“not found in the sweep”) is not needed for
+the verdict and is not independently elevated here.
+
+### (e) Dependency check
+
+The live parent ledger was read by the sanctioned command
+
+```sh
+git show main.collatz:math/lemmas.md
+```
+
+and the exact queried rows are preserved at
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/live_ledger_rows_lot4.txt`.
+
+- **L29 — proved, live tier 1.** Clause (i) supplies divergence to infinity
+  and pairwise distinct charter values. Every shortcut iterate is a charter
+  iterate, so its use to select the nonzero branch of (R) is valid.
+- **L325 — proved, live tier 1.** Its exact renormalized-value ledger
+  \(x_t=x_0A(t)\widetilde P\), with \(\widetilde P\ge1\), is within the
+  pinned statement/proof and supports only the affordability reading. It
+  does not prove \(c\) realizable.
+- **L11 and L35 — each proved at live tier 1.** They are mechanism and
+  standing citations. The shortcut finite law is nevertheless re-proved
+  inline, so neither cross-convention statement is a hidden premise.
+- **L544 — proved at live tier 0.** The page explicitly quarantines it and
+  independently derives its own repetition budget. This is a comparison,
+  not a load-bearing citation.
+- **L577 and L578 — each proved at live tier 0.** The narrow word-level
+  law, Claim A, and the finite Claim B census do not need them. The stronger
+  Claim C sentence that \(c\) is a full H2 equality-family member, however,
+  invokes L577(C)'s anchor-clearance interpretation through the cited
+  `aggregate_clearance_is_ledger_visible` page. Under the strict reading
+  this is a load-bearing tier-0 citation and fails (e). Under the narrow
+  reading, the score/clearance algebra is re-derived in
+  `family_and_evasion.py`, but no independent tier is created; the result
+  remains tier 0 either way.
+- **L579/L580 — live tier 0.** They appear only to delimit untouched
+  nonconsecutive recurrence. No conclusion from either enters a proof.
+- **L34 — live tier 1.** The ghost is mentioned only as a scope comparison,
+  not as a premise.
+- **L527/L528/L529 — open, no live tier.** They are target shells and scope
+  labels. The page does not adjudicate them.
+- **L428 — open, no live tier.** Its ladder is cited as prior location of
+  finite-prefix completion mechanisms. The enemy finite-prefix examples are
+  independently constructed in the frozen evidence; no open L428
+  conclusion is needed for the repetition law or its refutation.
+- **Batch Lots 1–3 — each `refuted-as-stated`.** Lot 4 does not consume
+  their failed growth band, demand law, or CAP law. Its law and construction
+  are independently stated. No batch-failed premise is used.
+- **Lot 5 forward pointer.** The statement that the reciprocal complexity
+  floor has a sharper in-tree proof points to the next docket lot. It is
+  framing, not a premise of Lot 4's law or \(c\)-construction. It receives
+  its own later verdict and cannot be treated as already held here.
+
+No frozen sentence promotes a tier-0 row to tier 1 or 2. The page accurately
+calls L544 tier 0. The strict H2-membership reading has the tier-0 L577 defect
+just stated.
+
+### Independence
+
+The current PREPARE results are preserved in
+`.fractal/main.collatz.verify_transfer_ladder/memory/isolation.md`. Their
+printed content was:
+
+```text
+1. git status: nothing to commit, working tree clean
+   MERGE_HEAD: absent
+   git log --merges main.collatz..HEAD: no output
+2. git merge-base HEAD main.collatz:
+   363fde285d4b853069cfe1c820ea5d7b50278498
+3. git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498:
+   pin resolved
+4. git archive 363fde28... repetition_length_rigidity
+   escape_time_complexity_floor | tar -t:
+   listed both frozen lot trees
+```
+
+The subscription command printed a header with no rows. The inbox command
+printed `0 unread (0 total; --all shows everything)` and `[]`; there were no
+UUIDs to log. The Lot 4 attack list was fixed at
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/attack_list_lot4.md`
+before the three committed logs were read. The frozen tree contains no
+`audit.md`. Every artifact read was from the named pinned lot or cited
+dependency paths, the sanctioned live ledger, or this node's own surface. No
+other node's `.fractal` directory was read, no subscription was added, and
+no merge was performed.
+
+### Verdict — **refuted-as-stated**
+
+The frozen whole page is **refuted-as-stated**.
+
+The exact arithmetic-tail input
+
+\[
+(5,6,7;\,18),\qquad 5+6+7=18,
+\]
+
+refutes the stated gap-rigidity implication that increasing defect gaps make
+all consecutive-gap sums nonrepeating. That clause is a load-bearing part of
+the candidate inventory used for the infinite Claim A/Claim B conclusions.
+The unreproducible \(302400\)-letter horizon, false exact-arithmetic
+advertisement, decorative T-D check, false “on the nose” output sentence, and
+strict tier-0 L577 reading are independent defects.
+
+**Surviving core:** the finite repetition divisibility law, its sharp
+\(110\) and \(10\) shifted residue forms, the enemy-grammar infinite
+refutation, the bounded-depth repetition budget with additive terms, the
+unbounded-early-square kill lemma, the four finite construction scans and
+density-wall data, the explicit \(P,Q,c\) formula, its macro geometry and
+density \(2/9\), the \(19/53\) drift certificate, the marker lemma,
+within-\(P\) translational rigidity, the finite \(100275\)-letter Claim A/B
+census, and the selected \(S_0=906\) affordability certificates all survived
+attack. The page is also correct that unbounded absolute demand alone is
+toothless and that law-affordability does not imply orbit realizability.
+
+Claims A and B at infinite horizon may be repairable by the narrower
+adjacent-gap lemma, but that repair is not in the frozen artifact. The entire
+surviving core remains tier 0 here; this verifier promotes nothing.
+
+## Lot 5 — `escape_time_complexity_floor`
+
+### (a) Restatement
+
+#### Rung labels, conventions, and the escape law
+
+The frozen page is an open, author-recorded tier-0 lead. It calls “Theorems
+A, B, C and their corollaries” **candidate proofs awaiting adversarial
+audit**, the finite battery **computational evidence**, and the “what this
+buys” reading **prose judgment**. It asserts no verification tier. There is,
+however, no statement labelled Theorem C anywhere on the page; the rung
+inventory therefore has a dangling label.
+
+The shortcut map is
+
+\[
+T(x)=
+\begin{cases}
+(3x+1)/2,&x\text{ odd},\\
+x/2,&x\text{ even},
+\end{cases}
+\]
+
+parity is read before each step, \(w\) is the resulting one-sided binary
+word, \(p_w(N)\) is the number of its distinct length-\(N\) factors,
+\(O_j\) is the number of odd letters before time \(j\), and
+
+\[
+\alpha=\log_2 3-1,\qquad
+\kappa=\alpha^{-1},\qquad
+C=\log_2(x_0+1).
+\]
+
+**Theorem A** quantifies over every positive integer \(x_0\) whose
+shortcut-\(T\) orbit \((x_j)\) has pairwise distinct values, and every
+nonnegative integer factor length \(N\) for which
+
+\[
+\tau(N):=\min\{j\ge0:x_j+1>2^N\}
+\]
+
+exists. It says that the factors of \(w\) beginning at
+\(0,\ldots,\tau(N)-1\) are pairwise distinct and hence
+\[
+p_w(N)\ge\tau(N).
+\]
+For a divergent positive orbit, L29(i) supplies distinctness after taking the
+shortcut orbit as a subsequence of the charter orbit, and divergence makes
+\(\tau(N)\) finite for every \(N\). The page also makes two scope claims:
+the cutoff is sharp because real-orbit witnesses can make the factor at
+position \(\tau(N)\) collide with an earlier factor, and the same proof
+holds on any finite distinct-value orbit prefix long enough to contain every
+factor compared.
+
+**Corollary A1** uses the universal height bound
+\[
+x_j+1\le(x_0+1)2^{\alpha j}
+\]
+to claim, for every \(N\),
+\[
+p_w(N)\ge\tau(N)\ge
+1+\left\lfloor\frac{N-C}{\alpha}\right\rfloor
+>\kappa\bigl(N-\log_2(x_0+1)\bigr). \tag{A1}
+\]
+It identifies the weakest, maximal-growth slope as the \(1.7095\) value
+recorded in tier-0 L544(c), but says expressly that no part of L544(e), no
+margin from L544(a)--(d), and no undefined \(y^\ast\) is used. The page
+also reports a finite sample of 198 windows: 126 strict improvements over
+the \(\kappa\)-floor, median ratios \(3.000\) overall and \(4.181\) on 51
+windows whose floor is at least 8, and the deepest displayed window
+\((x_0,N,\text{floor},\tau)=(27,12,13,45)\).
+
+**Corollary A2** quantifies over every finite pairwise-distinct list
+\(x_0,\ldots,x_J\), every nonnegative \(N\), and
+\(X_J=\max_{j\le J}x_j\). It claims that the number of distinct
+length-\(N\) factors at positions \(0,\ldots,J\) is at least
+\[
+\frac{J+1}{\left\lceil X_J/2^N\right\rceil}. \tag{A2}
+\]
+The page says this specializes to Theorem A when \(X_J<2^N\).
+
+#### Growth grading and bounded depth
+
+For every divergent positive orbit, **Theorem B** defines
+\[
+G:=\limsup_{j\to\infty}\frac{\log_2(x_j+1)}j\in[0,\alpha]
+\]
+and claims
+\[
+\liminf_{N\to\infty}\frac{p_w(N)}N\ge\frac1G. \tag{B}
+\]
+The \(G=0\) case is not assigned an explicit extended-real convention in the
+frozen statement; its proof can only mean that the left side is infinite.
+The page describes this as the escape floor graded by the orbit's own growth
+rate, and says that the common object shared with the cited entry and
+repetition readings is the already-held archimedean growth budget, not a new
+identity. L31(i)--(ii), L521's IDENTITY, and L11's affine-block mechanism
+are cited for that contextual reading.
+
+**Corollary B2** writes an orbit word as
+\[
+1^{a_1}0^{b_1}1^{a_2}0^{b_2}\cdots ,
+\quad
+a_r=v_2(x+1),\quad b_r=v_2(3x+1)-1\ge1.
+\]
+If there are \(A\ge1\) and a finite point after which every \(a_r\le A\),
+then it claims
+\[
+\delta\le\frac A{A+1},\qquad
+G\le\frac A{A+1}\log_2 3-1,
+\]
+and, whenever the latter ceiling is positive,
+\[
+\liminf_N\frac{p_w(N)}N
+\ge
+\frac1{(A/(A+1))\log_2 3-1}. \tag{B2}
+\]
+The exact-power table gives growth ceilings respectively below
+\(-2075,567,1888,3209,4409\), divided by \(10^4\), for
+\(A=1,2,3,5,10\), and reciprocal slope floors
+\(17.63\ldots,5.296\ldots,3.116\ldots,2.268\ldots\) for the four positive
+rows. The negative \(A=1\) row is instead an extinction statement: no
+divergent orbit can have every excursion depth equal to 1. The page calls
+this an NT-free instance of tier-1 L45(iii).
+
+#### Envelope law and imported transfer consequences
+
+For every distinct-value positive orbit and every nondecreasing function
+\(\Phi\) satisfying
+\[
+x_n+1\le\Phi(n)\qquad(n\ge0),
+\]
+the page asserts, for every integer \(K\ge1\),
+\[
+2^K+2\le\Phi(p_w(K)). \tag{E}
+\]
+Its contrapositive says that if some \(K\) has
+\(2^K+2>\Phi(p_w(K))\), the word has no such realizer. The page identifies
+Theorem A, Corollary A1, and the repetition law as instances of the same
+pigeonhole mechanism.
+
+It then imports two conclusions from the frozen Lot 3 page. First, the
+near-critical greedy witness of Lot 1 is said to be excluded under its
+quadratic band. Second, the **CAP LAW** claims that, for every word/envelope
+pair and constants \(\gamma,h>0\) satisfying
+\[
+\Phi(n)\ge2^{\gamma n}\quad(n\ge0),\qquad
+p_w(K)\ge2^{hK}\quad(K\ge1),
+\]
+one has
+\[
+\Phi(p_w(K))\ge2^{\gamma2^{hK}}>2^K+2
+\quad\text{for every }K\ge1, \tag{CAP}
+\]
+so (E) “never fires.” It further says that both hypotheses hold on every
+member of the cited `post_floor_counting_fence` witness family.
+
+#### Exact finite correction package
+
+For every finite distinct-value orbit prefix and each admissible
+\(j\), put
+\[
+U_i=x_i+1,\quad E_j=j-O_j,\quad
+Q_j=\prod_{\substack{0\le i<j\\x_i\ {\rm even}}}
+\left(1+\frac1{U_i}\right).
+\]
+The page states the exact pole identity
+\[
+U_j2^j=U_0\,3^{O_j}Q_j. \tag{P}
+\]
+
+**Lemma Q** says
+\[
+1\le Q_j,\qquad Q_j^2\le2E_j+1. \tag{Q}
+\]
+The lower constant is attained before the first even step. The exponent
+\(1/2\) is said to be exact because, for every \(E\ge0\),
+\[
+W_E:=\prod_{m=1}^E\left(1+\frac1{2m+1}\right)
+\]
+satisfies
+\[
+\frac{2E+3}{3}\le W_E^2\le2E+1. \tag{W}
+\]
+Consequently, for every such \(j\), the **two-sided exchange** is the exact
+integer inequality
+\[
+(U_0\,3^{O_j})^2
+\le(U_j2^j)^2
+\le(U_0\,3^{O_j})^2(2E_j+1). \tag{X}
+\]
+The page concludes on a divergent orbit that
+\[
+G=\limsup_j\frac{O_j\log_2 3-j}{j},
+\]
+with the correction bounded by
+\(\tfrac12\log_2(2j+1)\), and makes clear that no Cesàro averaging is used.
+
+The **finite floor criterion** quantifies over a distinct-value prefix,
+integers \(j,N\ge0\), and assumes the word supplies \(O_i\) through time
+\(j\). If
+\[
+(U_0\,3^{O_i})^2(2j+1)\le4^{N+i}
+\qquad\text{for every }0\le i\le j, \tag{F}
+\]
+then
+\[
+\max_{i\le j}(x_i+1)\le2^N,\qquad
+\tau(N)>j,\qquad p_w(N)\ge j+1.
+\]
+The page calls Theorem B the \(j\to\infty\) limit of this criterion and
+describes its correction as explicitly logarithmic.
+
+Finally, for every \(A\ge1\) and every finite prefix whose odd states among
+\(x_0,\ldots,x_{j-1}\) all have entry depth at most \(A\), the **sharp
+bounded-depth budget** is
+\[
+(A+1)O_j\le A(j+1), \tag{D}
+\]
+with equality on the length-\(A\) prefix \(1^A\) begun at depth \(A\).
+At \(A=1\), any all-depth-1 distinct-value prefix of length \(j\) must obey
+\[
+4\cdot4^j\le3U_0^2\,3^j(2j+1). \tag{D1}
+\]
+Thus the page claims that no infinite distinct-value positive orbit can have
+all its odd values congruent to \(1\bmod4\), and that the maximum possible
+prefix length is explicit in \(x_0\).
+
+The page loudly disclaims a Collatz kill, a complexity upper bound, any
+attack on L528's weaker bounded-depth pd-subsequence hypothesis, a literature
+priority claim, or the minting/adoption/ranking of a route. It names the
+missing ingredient as a linear upper bound below \(N/G\); the available
+exponential word-class upper bounds do not conflict with the linear floor.
+The frozen evidence page promises nine exact-integer/Fraction legs behind
+one `OVERALL=PASS`, with default bounds reproducing the quoted counters and
+every check implemented as an assertion.
+
+### (b) Checklist verdicts
+
+1. **“Almost all” upgraded to “all” — pass for the escape core.** Theorem A
+   is pointwise and conditional on distinctness. The finite sample is not
+   used to generalize its measured median to all orbits.
+2. **Induction presupposes termination — pass.** The induction for
+   \(W_E\) is a finite induction on \(E\); no Collatz stopping assertion is
+   hidden in it.
+3. **Probabilistic/averaging heuristic presented as proof — pass for the
+   core, fail for the imported family reading.** The growth grading uses a
+   limsup argument and an explicit logarithmic correction, not a random-word
+   heuristic. But the CAP consequence transports exponential cardinality of
+   a word family to exponential complexity of each member; the periodic
+   member below refutes that transport.
+4. **Circular use of a Collatz-equivalent statement — pass.** Divergence is
+   a hypothesis used to derive necessary conditions. The page does not
+   assume that no divergent orbit exists.
+5. **Exceptional sets dropped from density arguments — fail.** The
+   post-FLOOR family contains the periodic member
+   \((10)(110)^3\) repeated. Its positive drift does not give positive
+   entropy: its period is 11 and \(p_w(K)\le11\). It is an exhibited
+   exception to the claimed memberwise CAP premise.
+6. **2-adic conjugacy misuse — pass.** L260's finite
+   word-to-residue equivalence is used only to compare actual orbit
+   positions. No arbitrary 2-adic word is promoted to a positive-integer
+   orbit.
+7. **Finite verification used beyond its range — fail.** The finite driver
+   correctly tests only bounded samples. Separately, the page infers CAP for
+   every \(K\ge1\) from an asymptotic exponential comparison and omits the
+   finitely many small \(K\); \(K=1\) is a counterexample.
+8. **Relaxed/averaged convergence substituted for an orbit — pass.** The
+   \(\limsup\) proof begins with an actual hypothetical divergent orbit, and
+   Lemma Q gives a pointwise correction. There is no relaxed optimizer.
+9. **Model-class transport instead of entailment — fail.** Exponential
+   family size does not entail exponential subword complexity for each
+   member. The period-11 member is the exact failed input.
+10. **Infinite-family uniformity from finitely many instances — fail.**
+    The claim that (E) never fires for every \(K\) is only eventually true
+    for arbitrary positive \(\gamma,h\). The needed finite threshold depends
+    on both constants.
+11. **Consequence sentences are claim surfaces — fail.** The CAP sentence
+    and the assertion that both CAP hypotheses hold throughout the
+    post-FLOOR family are false as stated. The exact counterexamples are
+    exhibited in part (d).
+12. **Sequence-quantifier inventory — fail on CAP, pass on the finite
+    package.** Theorem A, A2, Lemma Q, (F), and (D) identify their prefixes,
+    indices, and fences. CAP does not distinguish “all sufficiently large
+    \(K\)” from “every \(K\),” and the class-to-member quantifier is invalid.
+    The \(G=0\) case of Theorem B should also state its extended-real
+    convention explicitly.
+13. **Reproducibility notes match the executable — pass.** A fresh run
+    printed all advertised default counters, `OVERALL=PASS`, empty stderr,
+    and an output file byte-identical to stdout. The code uses integers and
+    `Fraction`. The separate rung sentence still has the dangling
+    “Theorem C” label.
+14. **Neighbour deduplication — not applicable.** The page neither creates
+    a claim row nor invokes a same-statement neighbour as independent
+    corroboration. The common-budget citations are labelled as context.
+15. **Certified bracket/interval endpoints — not applicable.** No verdict
+    rests on floating-point or interval arithmetic. The slope table is
+    certified by integer power comparisons, and both verifier
+    counterexamples use exact powers.
+16. **Harness legs are loud and nondecorative — pass.** The frozen driver
+    uses assertions. The disjoint keeper names a red input for every leg,
+    and changing its finite-floor implication with `--inject floor` made it
+    exit nonzero at the exact input \((x_0,N,j)=(2,3,1)\).
+
+Additional contract checks:
+
+- **Whole-statement and consequence coverage — fail.** The escape, growth,
+  pole, exchange, and finite-budget clauses survived, but the CAP and
+  post-FLOOR consequence sentences did not.
+- **Rung fidelity — fail.** “Theorems A, B, C” at pinned `_index.md:37`
+  names a nonexistent Theorem C. Repair by deleting “C” or labelling the
+  intended finite theorem explicitly.
+- **Evidence ownership — fail for the whole page.** The driver genuinely
+  checks all nine listed finite legs, but contains no leg capable of testing
+  CAP's universal quantifier or the family-to-member implication. Its
+  `OVERALL=PASS` therefore supports the advertised finite battery, not the
+  whole page.
+- **Novelty fence — pass.** The page calls the parity-vector bijection
+  folklore, acknowledges L544's source-registry slope, and claims only an
+  in-tree proof and grading without priority.
+
+### (c) Weakest steps re-derived
+
+#### 1. The escape floor, both finite counts, and growth grading
+
+Suppose \(0\le i<j<\tau(N)\) and the two length-\(N\) factors agree.
+L260(T1), with parity read before each shortcut step, gives
+\[
+x_i\equiv x_j\pmod{2^N}.
+\]
+Distinctness makes their difference a nonzero multiple of \(2^N\), so
+\[
+2^N\le |x_j-x_i|
+\le\max(x_i,x_j)-1
+<\max(x_i+1,x_j+1)\le2^N,
+\]
+a contradiction. This proves Theorem A. It also identifies the red input
+that would break it: two distinct values below the escape fence in the same
+residue class.
+
+For the height estimate, an odd step gives
+\[
+U_{j+1}=\frac32U_j,
+\]
+whereas an even step gives
+\[
+U_{j+1}=\frac{U_j+1}{2}<U_j.
+\]
+Thus \(U_j\le U_0(3/2)^j=U_0\,2^{\alpha j}\). Every integer
+\(j\le(N-C)/\alpha\) remains at height at most \(2^N\), so
+\(\tau(N)>\lfloor(N-C)/\alpha\rfloor\), proving (A1), including the
+automatic negative-floor cases.
+
+For A2, each factor determines one residue modulo \(2^N\). Among the
+integers \(1,\ldots,X_J\), one residue class contains at most
+\(\lceil X_J/2^N\rceil\) values. Since the orbit values are distinct, each
+factor occurs at most that many times among \(J+1\) positions; division gives
+(A2).
+
+If \(G'>G\) and \(G'>0\), there is \(j_0\) such that
+\(x_j+1\le2^{G'j}\) for \(j\ge j_0\). Let
+\(B=\max_{j<j_0}(x_j+1)\). For all sufficiently large \(N\), every
+\(i\le\lfloor N/G'\rfloor\) satisfies
+\[
+x_i+1\le\max(B,2^N)=2^N.
+\]
+Therefore
+\[
+\tau(N)>\lfloor N/G'\rfloor,\qquad
+\liminf_N\frac{p_w(N)}N\ge\frac1{G'}.
+\]
+Letting \(G'\downarrow G>0\) proves (B). If \(G=0\), applying this argument
+to every \(G'>0\) makes the liminf infinite; this is the missing explicit
+extended-real convention, not a mathematical failure.
+
+#### 2. Bounded depth and the envelope inequality
+
+After discarding the finite prefix before the eventual depth ceiling, every
+maximal 1-run has length at most \(A\), while between successive 1-runs
+there is at least one 0. If \(R\) 1-runs meet a prefix of \(j\) letters,
+then
+\[
+O_j\le AR,\qquad j-O_j\ge R-1.
+\]
+Eliminating \(R\) gives
+\[
+(A+1)O_j\le A(j+1).
+\]
+Finite initial letters disappear in the density limit, so
+\(\limsup O_j/j\le A/(A+1)\). Combining this with the exact word-statistic
+formula for \(G\) gives B2. At \(A=1\), the upper growth rate is negative;
+an unbounded orbit is therefore impossible. This checks the endpoint and
+the “eventually” fence rather than silently treating it as an all-prefix
+hypothesis.
+
+For (E), inspect the \(p_w(K)+1\) positions
+\(0,\ldots,p_w(K)\). Two carry the same length-\(K\) factor. Their distinct
+positive values are congruent modulo \(2^K\), hence the larger is at least
+\(2^K+1\) and its \(U\)-value is at least \(2^K+2\). Monotonicity of
+\(\Phi\) bounds that same \(U\)-value above by
+\(\Phi(p_w(K))\), proving (E).
+
+The CAP step does not follow. Its hypotheses prove only
+\[
+\Phi(p_w(K))\ge2^{\gamma2^{hK}}.
+\]
+To dominate \(2^K+2\) one still needs
+\[
+\gamma2^{hK}>\log_2(2^K+2).
+\]
+For fixed positive \(\gamma,h\), this holds for all sufficiently large
+\(K\), not for every \(K\). CAP's finite-\(K\) quantifier is the earliest
+unsupported implication.
+
+#### 3. Pole correction, extremality, exchange, and the finite criterion
+
+At an odd state,
+\[
+U_{i+1}=\frac32U_i;
+\]
+at an even state,
+\[
+U_{i+1}=\frac{U_i+1}{2}
+=\frac{U_i}{2}\left(1+\frac1{U_i}\right).
+\]
+Multiplication over \(i<j\) proves (P).
+
+All even \(x_i\) in a distinct-value prefix are different positive even
+integers. If listed increasingly, the \(r\)-th is at least \(2r\), so its
+\(U\)-value is at least \(2r+1\), and
+\[
+Q_j\le W_{E_j}.
+\]
+The upper induction for (W) multiplies by
+\(((2E+2)/(2E+1))^2\); the required step is
+\[
+(2E-1)(2E+2)^2\le(2E+1)^3,
+\]
+whose right side minus left side is \(6E+5>0\). For the lower bound,
+\[
+(2m+2)^2\ge(2m+1)(2m+3)
+\]
+telescopes after multiplication. This proves (Q), including exponent
+sharpness, using rational arithmetic only. Squaring (P) and substituting
+(Q) gives (X).
+
+If (F) holds, then \(E_i\le i\le j\), so for every \(i\le j\),
+\[
+(U_i2^i)^2
+=(U_0\,3^{O_i})^2Q_i^2
+\le(U_0\,3^{O_i})^2(2E_i+1)
+\le(U_0\,3^{O_i})^2(2j+1)
+\le4^{N+i}.
+\]
+Canceling \(4^i\) gives \(U_i\le2^N\). Therefore
+\(\tau(N)>j\), and Theorem A gives \(p_w(N)\ge j+1\). This also checks that
+the prefix must contain enough orbit values and parity letters for every
+index through \(j\).
+
+For \(A=1\), (D) gives \(2O_j\le j+1\). Substituting that count into the
+upper half of (X), using \(E_j\le j\), yields
+\[
+(U_j2^j)^2
+\le U_0^2\,3^{j+1}(2j+1),
+\]
+equivalently the page's necessary inequality
+\[
+4\cdot4^j\le3U_0^2\,3^j(2j+1)
+\]
+because positivity gives \(U_j=x_j+1\ge2\).
+Its right-to-left exponential ratio tends to zero, so at fixed \(x_0\) the
+permitted prefix length is finite. The fresh exhaustive word budget and
+direct orbit checks found no exception.
+
+### (d) Strongest attack
+
+#### Frozen evidence rerun
+
+The frozen driver was run from extracted pinned bytes in the fresh,
+stdlib-only Python 3.13.12 environment. The exact command, recorded at
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/evidence_outputs/lot5/main/COMMAND.txt`,
+was:
+
+```sh
+timeout 600s "$NODE/tmp/venv-57.3/bin/python" -u \
+  "$BASE/main.py" --output "$OUT/report.txt"
+```
+
+Its printed output was read, not inferred from its exit code:
+
+```text
+OVERALL=PASS
+
+[factor_and_escape]
+factor_residue_identification_checks=622050
+factor_residue_identification_failures=0
+escape_windows=198
+distinct_prefix_factors_certified=3322
+kappa_dominance_checks=198
+kappa_dominance_failures=0
+strictly_above_kappa_floor=126
+median_tau_over_kappa_floor_x1000=3000
+deep_windows_kappa_floor_ge_8=51
+median_deep_tau_over_kappa_floor_x1000=4181
+max_kappa_floor_window_tau=45
+max_kappa_floor_window_floor=13
+cutoff_sharpness_witnesses=10
+counting_form_checks=198
+counting_form_failures=0
+
+[pole_identity]
+pole_identity_checks=2762
+q_below_one=0
+
+[bounded_depth]
+A1_growth_ceiling_lt=-2075/10000 (nonpositive: no divergence)
+A2_growth_ceiling_lt=567/10000
+A2_complexity_slope_gt=10000/567
+A3_growth_ceiling_lt=1888/10000
+A3_complexity_slope_gt=10000/1888
+A5_growth_ceiling_lt=3209/10000
+A5_complexity_slope_gt=10000/3209
+A10_growth_ceiling_lt=4409/10000
+A10_complexity_slope_gt=10000/4409
+
+[finite_form_prefix_legs]
+lemma_q_checks=10012
+q_equals_one_witnesses=300
+q_gt_2_witnesses=283
+max_q_x1000=2488
+domination_checks=5079
+two_sided_exchange_checks=10012
+bounded_depth_budget_checks=9716
+budget_equality_witnesses=190
+extinction_checks=302
+max_all_depth1_prefix=41
+
+[worst_case_sharpness]
+worst_case_sharpness_checks=2000
+
+[finite_floor]
+finite_floor_criteria_certified=1967
+finite_floor_heights_certified=1967
+escaped_windows=393
+capped_windows=1574
+median_tau_over_certified_floor_x1000_escaped=3000
+```
+
+The explicit output file was byte-identical to stdout and stderr was empty.
+The run reproduces the advertised finite battery. It cannot verify CAP's
+universal quantifier.
+
+#### Structurally disjoint reproduction
+
+The keeper
+`.fractal/main.collatz.verify_transfer_ladder/harness/escape_complexity_audit.py`
+does not import or execute the frozen driver. It independently:
+
+- inverts every binary cylinder through \(N=12\) by modular affine
+  composition rather than sampling orbit factor pairs;
+- checks all distinct-value escape windows for seeds through 300;
+- enumerates distinct even subsets for Lemma Q's extremizer;
+- exhausts finite run words for the bounded-depth budget;
+- recomputes the pole identity and finite criterion directly; and
+- tests CAP symbolically by fourth powers.
+
+Its exact rerun command is:
+
+```sh
+timeout 300s \
+  .fractal/main.collatz.verify_transfer_ladder/tmp/venv-57.3/bin/python -u \
+  .fractal/main.collatz.verify_transfer_ladder/harness/escape_complexity_audit.py \
+  --max-word-n 12 --max-seed 300 --max-n 12 --max-worst-e 2000
+```
+
+The printed output, preserved beside that command under
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/harness/57.3/lot5/`,
+was:
+
+```text
+PASS word-side parity-cylinder inversion [all_words=8190 N<= 12]
+PASS finite escape-floor factors [windows=2498 seeds<= 300 N<= 12]
+PASS CAP hypotheses at (gamma,h,K)=(1/4,1,1) [p_w(1)=2=2^1 Phi(2)^4=64]
+PASS CAP every-K conclusion is false [Phi(2)^4=64<4^4=256]
+PASS Lemma Q extremal recurrence [E=1..2000]
+PASS distinct-even extremizer [subsets=218 universe=(2, 4, 6, 8, 10, 12, 14, 16)]
+PASS bounded-depth word budget [cases=95591 equality_witnesses=20]
+PASS direct pole identity [checks=9500]
+PASS finite floor criterion [checks=13259]
+PASS red control rejects false equal-factor input [(x_i,x_j,N)=(1,2,1)]
+FAIL INPUTS bijection=(N,word,residue collision); escape=(x0,N,i,j below tau with equal factor); cap=(1/4,1,1) if 64>=256; lemma_Q=(E or distinct-even set outside bounds); depth=(A,j,O with (A+1)O>A(j+1)); pole=(x0,i with identity mismatch); floor=(x0,N,j satisfying criterion but exceeding height); red=(1,2,1 falsely equal)
+ESCAPE_COMPLEXITY_AUDIT PASS reproduced=word_residues+escape_floor+lemma_Q+depth_budget+pole+finite_floor refuted=cap_every_K
+```
+
+Every leg names the exact input that would make it fail. As a loud-failure
+control, the same keeper with `--inject floor` exited nonzero and printed
+
+```text
+FAIL finite floor criterion [x0=2 N=3 j=1]
+ESCAPE_COMPLEXITY_AUDIT FAIL count=1 failures=['finite floor criterion']
+```
+
+Thus the finite-floor leg is not decorative.
+
+#### Exact counterexamples and repair shapes
+
+Let \(w\) be the one-sided binary word formed by concatenating, for lengths
+\(1,2,3,\ldots\), every binary word of each length. Every length-\(K\)
+binary word occurs, so
+\[
+p_w(K)=2^K\qquad(K\ge1).
+\]
+Set
+\[
+h=1,\qquad\gamma=\frac14,\qquad
+\Phi(n)=2^{1+n/4}.
+\]
+Then \(\Phi\) is nondecreasing,
+\(\Phi(n)\ge2^{n/4}\), and \(p_w(K)\ge2^K\) for every admissible argument.
+At \(K=1\), however,
+\[
+\Phi(p_w(1))^4=\Phi(2)^4=2^6=64
+<256=4^4=(2^1+2)^4.
+\]
+The firing condition holds. The exact failed input is
+\[
+(\gamma,h,K)=\left(\frac14,1,1\right).
+\]
+This refutes the frozen “for every \(K\)” and “never fires” conclusions,
+while leaving the eventual comparison intact.
+
+Independently, the cited post-FLOOR family contains the periodic word with
+period
+\[
+(10)(110)^3.
+\]
+It has seven odd letters in eleven steps and positive linear drift because
+\[
+3^7=2187>2048=2^{11}.
+\]
+Yet its subword complexity is at most its period:
+\[
+p_w(K)\le11\qquad(K\ge1).
+\]
+It therefore falsifies the claim that every member of that family satisfies
+CAP's exponential-complexity hypothesis.
+
+The repair locations and shapes are:
+
+- pinned `_index.md:165-171`: replace “never fires” by “does not fire for
+  all sufficiently large \(K\),” or add and verify a finite-\(K\) condition
+  depending on \(\gamma,h\); do not infer memberwise complexity from family
+  cardinality;
+- pinned `_index.md:37`: remove the nonexistent “Theorem C” label or add an
+  actual labelled theorem and align the evidence inventory;
+- pinned `_index.md:107-112`: state \(1/0=+\infty\) in the extended-real
+  sense, or split Theorem B into \(G>0\) and \(G=0\) clauses; and
+- every categorical use of Lots 1, 3, or 4: cite a separately scoped,
+  independently held surviving fragment rather than the failed whole page.
+
+No external literature theorem is needed for the proof core or either exact
+counterexample. The frozen novelty disclaimer is appropriately
+conservative.
+
+### (e) Dependency check
+
+The live parent ledger was read only through
+
+```sh
+git show main.collatz:math/lemmas.md
+```
+
+The exact relevant rows are preserved at
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/live_ledger_rows_lot5.txt`.
+Their verdicts are:
+
+- **L260 — proved at live tier 2.** L260(T1)'s shortcut
+  words-to-residues bijection is exactly the congruence used in Theorem A
+  and (E). Its parity-before-step convention matches this page.
+- **L29 — proved at live tier 1.** L29(i) supplies distinctness of a
+  divergent charter orbit. The shortcut orbit is a subsequence, so the
+  use at `_index.md:63-67` is within the held statement.
+- **L45 — proved at live tier 1.** L45(i)'s entry-depth/run-length identity
+  is the operative premise for (D), and L45(iii) is only a correctly
+  labelled comparison for the \(A=1\) consequence.
+- **L31, L521, and L11 — each proved at live tier 1.** They are cited as
+  common-object or mechanism context. The page proves the pole identity and
+  growth bookkeeping it actually uses, so no stronger conclusion is
+  imported from these rows.
+- **L544 — proved at live tier 0.** The page accurately calls its role a
+  source-registry comparison and explicitly refuses L544(e)'s rider. No
+  tier-0 L544 assertion is needed for A, B, or the finite package.
+- **L527, L528, and L529 — open with no live tier.** They are target shells
+  and scope fences only. The page correctly disclaims closing any of them.
+- **Lot 1 / `floor_forced_word_law` — batch-internal failure.** Its whole
+  frozen page is `refuted-as-stated`. The near-critical witness and band
+  fragments may have survived locally, but the greedy exclusion cannot
+  cite the failed whole lot as a held dependency without republishing and
+  verifying the exact fragment.
+- **Lot 3 / `band_to_digit_transfer` — batch-internal failure.** Its CAP
+  LAW is the exact false consequence re-exhibited here. Lot 5's categorical
+  import therefore fails both mathematical entailment and batch dependency.
+- **Lot 4 / `repetition_length_rigidity` — batch-internal failure.** The
+  finite repetition law survived Lot 4, but the frozen page as a whole is
+  `refuted-as-stated`. The sentence that its growth reading is “already
+  un-relaxed” must cite a separately held law fragment if it is meant as a
+  dependency rather than historical framing.
+- **`post_floor_counting_fence` — author-recorded tier-0 lead.** Family
+  cardinality does not prove memberwise exponential subword complexity, and
+  its own period-11 member refutes that transport. It does not satisfy the
+  CAP consequence's premise.
+
+No frozen sentence falsely assigns tier 1 or 2 to L544 or to an open shell.
+The dependency defects instead arise from categorical use of batch-failed
+and tier-0 lead surfaces. Theorem A, A1, A2, B, B2, (E), Lemma Q, (X), (F),
+and (D) were re-derived independently above; their surviving mathematics
+does not repair those whole-page consequence failures.
+
+### Independence
+
+The current PREPARE results are preserved in
+`.fractal/main.collatz.verify_transfer_ladder/memory/isolation.md`. Their
+printed content was:
+
+```text
+1. git status: nothing to commit, working tree clean
+   MERGE_HEAD: absent
+   git log --merges main.collatz..HEAD: no output
+2. git merge-base HEAD main.collatz:
+   363fde285d4b853069cfe1c820ea5d7b50278498
+3. git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498:
+   pin resolved
+4. git archive 363fde28... repetition_length_rigidity
+   escape_time_complexity_floor | tar -t:
+   listed both frozen lot trees
+```
+
+The subscription command printed a header with no rows. The inbox command
+printed `0 unread (0 total; --all shows everything)` and `[]`; there were no
+UUIDs to log. The Lot 5 attack list was fixed at
+`.fractal/main.collatz.verify_transfer_ladder/tmp/execute/attack_list_lot5.md`
+before the committed `run.log` was read. The frozen tree contains no
+`audit.md`. Every artifact read was from the named pinned lot or cited
+dependency paths, the sanctioned live ledger, or this node's own surface. No
+other node's `.fractal` directory was read, no subscription was added, and
+no merge was performed.
+
+### Verdict — **refuted-as-stated**
+
+The frozen whole page is **refuted-as-stated**.
+
+The exact input
+\[
+(\gamma,h,K)=\left(\frac14,1,1\right),\qquad
+\Phi(2)^4=64<256=(2^1+2)^4,
+\]
+refutes CAP's universal “never fires” consequence. The period-11 member
+\((10)(110)^3\) independently refutes the claim that every member of the
+post-FLOOR family supplies CAP's exponential-complexity hypothesis.
+The dangling Theorem C label, unstated \(G=0\) convention, and failed
+batch dependencies are additional statement defects.
+
+**Surviving core:** Theorem A's exact escape-time floor and sharp finite
+cutoff, A1's constant-free \(\kappa\)-floor, A2's residue-class count,
+Theorem B with the explicit \(G=0\) interpretation, B2's eventual-depth
+slope grading and \(A=1\) extinction, the envelope inequality (E) and its
+contrapositive firing law, CAP's corrected eventual non-firing statement,
+the exact pole identity, Lemma Q with exponent-sharp extremizer, the
+two-sided exchange, the word-intrinsic finite-floor criterion, the sharp
+bounded-depth budget, the explicit all-depth-1 finite extinction bound, and
+all nine finite evidence legs survived adversarial attack.
+
+Nothing here proves a complexity upper bound, attacks L528's weaker
+bounded-pd-subsequence face, or closes L527/L528/L529. The entire surviving
+core remains tier 0 here; this verifier promotes nothing.

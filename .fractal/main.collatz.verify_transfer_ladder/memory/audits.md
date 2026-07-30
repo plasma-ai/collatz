@@ -125,3 +125,82 @@ updated: 2026-07-30T20:01:17Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_transfer_ladder/.fractal/main.collatz.verify_transfer_ladder/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## claude-fable-5 — Thu Jul 30 21:53:16 UTC 2026 — 57.3
+
+- **Central product:** the Lot 4 (`repetition_length_rigidity`,
+  `REPORT.md:2541-3253`, verdict at 3223) and Lot 5
+  (`escape_time_complexity_floor`, `REPORT.md:3255-4029`, verdict at
+  4002) sections of the verdict-bearing report, each closed
+  `refuted-as-stated`, with keepers
+  `harness/repetition_rigidity_audit.py` and
+  `harness/escape_complexity_audit.py`, RECORD.md's Iteration 57.3 block,
+  and `memory/state.md` showing all five docket lots closed.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified".
+- **Reason (what was re-run and re-derived fresh in `tmp/audit/57.3/`,
+  judged by printed output):**
+  1. Both keepers rerun fresh at their exact recorded commands; stdout
+     byte-identical to the preserved outputs (`cmp` → IDENTICAL for both).
+     Terminal lines: `REPETITION_RIGIDITY_AUDIT PASS
+     reproduced=law+sharp_shifts+marker+density+selected_S0
+     refuted=gap_sum_nonrepetition` and `ESCAPE_COMPLEXITY_AUDIT PASS
+     reproduced=word_residues+escape_floor+lemma_Q+depth_budget+pole+finite_floor
+     refuted=cap_every_K`; both FAIL INPUTS lines name each leg's failing
+     input.
+  2. Red controls rerun fresh: `--inject law` exited 1 printing
+     `FAIL all-word cylinder law [x=59 w=110 j=2 L=3 exponent=4]`;
+     `--inject floor` exited 1 printing
+     `FAIL finite floor criterion [x0=2 N=3 j=1]`. Neither
+     verdict-carrying leg is decoration.
+  3. Both keeper sources read line by line: every verdict-carrying leg
+     computes from constructed objects with exact integers/Fractions
+     (cylinder inversion, built arithmetic tail, direct-string worst
+     stretch, fourth-power CAP arithmetic); the inject hooks mutate real
+     inputs; no pass-regardless claim leg found.
+  4. Counterexample arithmetic re-derived by hand: tail Q positions
+     3,8,14,21,…,146,164 give gaps 5,6,7,…,18 with 21−3 = 5+6+7 = 18 =
+     164−146 (two distinct consecutive-gap intervals, equal sums);
+     Φ(2)^4 = 2^6 = 64 < 256 = (2^1+2)^4 at (γ,h,K)=(1/4,1,1) with both
+     CAP hypotheses holding; (10)(110)^3 has 7 ones/11 letters,
+     3^7=2187>2048=2^11, p_w(K) ≤ 11.
+  5. Fidelity of every attacked sentence checked against pinned bytes:
+     lot 4 `_index.md` gap-rigidity sentence ("sums of consecutive gaps
+     never repeat") and the 302,400-letter Claim A advertisement are
+     verbatim; the page's own table at line 123 shows valuation 96 vs
+     demand 93 beside `sharpened.py:116`'s "on the nose" print; frozen
+     `survivor_word.py` has `TARGET_LETTERS = 100_000` (line 73),
+     `math.log2(3)` float ranking (160–226), and the input-independent
+     `check(2 ** 19 > 1, …)` (line 276) under the evidence index's "Exact
+     int/Fraction" sentence; lot 5's rung sentence names "Theorems A, B,
+     C" while only A and B exist on the page; the CAP "never fires" and
+     "Both hypotheses … hold on post_floor_counting_fence's witness
+     family" sentences are verbatim; the fence page's own statement is an
+     explicit periodic member (its lines 47, 90).
+  6. Live-ledger (e) claims re-read myself
+     (`git show main.collatz:math/lemmas.md`): L260 tier 2;
+     L11/L29/L31/L34/L45/L325/L521/L35 tier 1; L544/L577/L578/L579/L580
+     tier 0; L527/L528/L529 open — every tier sentence in both (e)
+     sections matches.
+  7. Contract check from the artifacts: both sections carry (a)–(e) +
+     Independence (the four 57.3 isolation results as command output,
+     matching `memory/isolation.md`), 16 checklist verdicts each with
+     not-applicable filed as verdicts, verdict words spelled in full,
+     surviving cores named, no self-promotion ("remains tier 0 here").
+     The +10 shift of prior-lot anchors traced to the report header's
+     legitimate extension (order sentence, frozen-tree and face-read
+     lists); `REPORT.md:99/775/1442` re-verified as the Lot 1/2/3
+     headings; state.md and RECORD.md anchors verified against my own
+     reads. Execute record stamped 57.3. No report-killer found: every
+     claimed attack is exhibited with printed output and exact integers.
+- **Fingerprint (audited-state token, computed after all writes):**
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-stream hash: the
+  claim-bearing corpus surface outside the node tree is untouched, as a
+  verify steward's must be. Exact command run:
+
+  ```bash
+  export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_transfer_ladder/.fractal/main.collatz.verify_transfer_ladder"
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_transfer_ladder/.fractal/main.collatz.verify_transfer_ladder/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_transfer_ladder/.fractal/main.collatz.verify_transfer_ladder/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
