@@ -85,6 +85,46 @@ root-pen ground). Pattern note: the brief's wiki scan names the four
 binding-context pages; small non-binding wiki deltas can slip — the
 spot-check catches them, no canon revision warranted yet.
 
+## Standing steer in force (parent MANAGE, saved radio C667093D)
+
+ONE final survey iteration is approved — this run's LAST — re-aimed at
+three angles: (1) published state of gcd(2^d−1, 3^d−1) (Ailon–Rudnick
+and effective kin: proved vs conditional vs open; feeds DE(c), the
+door's tail-gcd leg); (2) published CF digit-statistics/run-length
+results usable against the 1-heavy-run residue (named target: no run
+averaging digit < 3/2 may outlive the (G) ceiling ≈ 3.27·log2 q_{r+1})
+plus S-unit/3-monomial effective bounds for the non-adjacent stratum —
+large-prime-factors-of-2^A−3^K literature legitimate here (the leaf's
+finding killed g1's word-frame residue route; surviving shapes there:
+one more prime factor of Delta, threshold 3.33e8 / sieve clean to
+1e11, or mod-Delta integrality); (3) the scout's own backlog rank 1
+(one more bounded depth on the standing top lead). Terms: ceiling
+$110, width 5–6, COMMIT must land with >= $35 still in tranche; the
+residue after it is wind-down ground (final grading + outbox handoff);
+the parent's next census takes retire-vs-re-arm. P3 grid-sandwich
+spawn DEFERRED to the parent (grade stands). Tranche-history question
+answered: lifetime $932.60 = prior chained runs via parent_run_id,
+budgets per-run, no breach — discharged.
+
+NUMBERING NOTE: the directive names the final survey "26.9" but was
+written before the probe pass (which IS 26.9) reported; the approved
+final survey is therefore the NEXT iteration. ACK with this correction
+and the feasibility arithmetic radioed at the probe pass's COMMIT.
+
+FEASIBILITY STATE the next PLAN must read (empirically confirmed: each
+seat's granted budget = tranche remaining − $90, seen at three seats):
+under the current loop config (reserve $90, max $130/iter), the
+granted next-iteration ceiling is ~remaining−90 ≈ $40 — below the
+cheapest recorded whole iteration ($53.61 probe shape) and far below
+the approved survey. AND at recorded prices the width-5 fan-out shape
+($122.9–124.5 all-in) violates the directive's own >= $35 residue
+floor at ~$130 remaining; the shape that fits the directive's floor is
+the probe/no-launch execution of the three angles (~$55–75 all-in)
+IF the loop reserve is lowered to ~$35. Decision radioed to the
+parent; next PLAN executes whatever config/answer stands at its gate —
+no launch that cannot be carried through grading, under either
+constraint set.
+
 ## Step-budget doctrine applied
 
 When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
@@ -265,3 +305,15 @@ one as a pass.
   tmp/probes/prior_artifacts/ BEFORE dispatch) worked as designed: the
   pass reset tmp/experiment/ and both P1/P3 read their inputs from the
   preserved copies.
+- Cell-sign preflight is a STANDING requirement, both ends: a
+  census-style probe opens by deciding the sign of every selected
+  cell's conductor exactly (integer power comparison), and the brief
+  AUTHOR checks the same signs at compose time — a census posed at
+  cells on the wrong Delta side wastes the probe's cap. Recorded
+  catch: a pre-registered preflight killed a mis-posed non-adjacent
+  x0-pin census (both posed cells D_j < 0) before its ~386M-row
+  spend, and forced an honest retro-correction of the route's
+  first-run evidence (the connected-family 100% window-miss at those
+  cells was mechanism demonstration, not plus-side exclusion). The
+  even/odd-j conductor-side alternation in the standard indexing is
+  the one-line check.

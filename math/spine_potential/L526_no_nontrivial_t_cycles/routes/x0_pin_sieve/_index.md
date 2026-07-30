@@ -7,7 +7,10 @@ desc: |
   cycle-minimum window the pin class either misses the window
   (realized-cycle exclusion) or forces one exact candidate. Exact demos
   on record (empty candidate set at the first level; twin-consistent).
-  The hard step is stated honestly: all-j uniformity is NOT a
+  Cell-sign fence recorded: the sieve's plus-side consumption reads
+  only Delta > 0 cells -- at a Delta < 0 cell a positive carry has a
+  negative moving quotient and the positive-window comparison is
+  vacuous. The hard step is stated honestly: all-j uniformity is NOT a
   finite-orbit pigeonhole -- the ladder recurrence mod D_r is
   nonautonomously CF-driven -- and needs new modular structure of the
   digit stream. Lead language throughout.
@@ -15,7 +18,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:39:32Z
-updated: 2026-07-30T07:40:10Z
+updated: 2026-07-30T18:00:19Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve
@@ -24,8 +27,9 @@ updated: 2026-07-30T07:40:10Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/evidence/_index|evidence/]]: Evidence for the x0-pin sieve route: the exact first-level demo
 (empty candidate set at j = 5 through D_4 = -7153) and the
-twin-consistency control, with the executable witness record for the
-nonautonomy obstruction to any finite-orbit uniformity shortcut.
+twin-consistency control, the executable witness record for the
+nonautonomy obstruction to any finite-orbit uniformity shortcut, and
+the cell-sign preflight fixing the Delta > 0 cell fence.
 
 ***
 
@@ -123,9 +127,27 @@ the window: 100% measured exclusion on the tested families. The twin
 control is inhabited exactly as the sign law demands: the twin's pin
 class is 17 at both conductors -- its realized x_0 = 17. What this
 buys: evidence-grade support for the sieve mechanism at correctly
-sized conductors, on a finite connected sharpening. The honest open
-leg: the fully non-adjacent O(q^3) family census, and survivor
-structure at any conductor/level pair that leaves in-window
+sized conductors, on a finite connected sharpening.
+
+**Cell-sign fence (exact; sign_preflight evidence below).** The cells
+that census posed sit on the wrong conductor side: at j = 8,
+2^1054 < 3^665, and at j = 10, 2^50508 < 3^31867, so
+D_j = 2^{p_j} - 3^{q_j} < 0 at both (CF parity alternation — even j is
+the Delta < 0 side in this indexing, as j = 5 is the Delta > 0 side).
+A positive carry rho(w') then forces the actual moving quotient
+rho(w')/D_j NEGATIVE before any residue arithmetic, so membership of
+its pin class in the positive realized window 1 <= x_0 <= q_j q_{j+1}
+is not evidence about plus-side realized cycles — positive cycles
+force 2^n > 3^k (L2, tier 2, read live). The connected-family record
+above therefore stands as a mechanism demonstration (the modular
+arithmetic and the conductor-depth condition behave exactly as
+stated), but its 100% window-miss rate at D_5 carries no plus-side
+exclusion content; the j = 5 demo, at a Delta > 0 cell, is unaffected.
+The twin control transports unchanged (pin classes 4 mod 13 and
+17 mod 7153 inhabit the realized x_0 = 17). The honest open leg,
+re-posed: the non-adjacent family census AT Delta > 0 cells (odd j in
+this indexing), the conductor/window pair re-priced there, and
+survivor structure at any conductor/level pair that leaves in-window
 survivors.
 
 ## Honest scope and what a landing buys

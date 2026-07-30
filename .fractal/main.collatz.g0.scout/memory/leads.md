@@ -2760,3 +2760,124 @@ sub-problem); (2) F2 j = 8 census (the trimmed cubic leg, if the parent
 wants the finite evidence extended); (3) non-adjacent-family x0-pin
 census (P4's honest gap); (4) census r2 port (CUT F2 — parent's call);
 (5) j = 8 exceptional-subtorus classification (escalated fund-or-kill).
+
+## Rows — envelope-hardening + x0-pin sign batch (provenance: tmp/experiment/
+## P1_three_frame_envelope_hardening, P2_x0_pin_nonadjacent_census +
+## SUMMARY.md + FORMULATIONS.md, live until the next pass reset; model
+## receipt PRESENT (gpt-5.6-sol + rollout line); audit_artifacts.py:
+## AUDIT: PASS (fresh-dir semantic reruns + SHA256 manifest); graded at
+## REVIEW under the 26.9 plan's batch lens statement; every decisive
+## number below read from the artifacts at this seat — witnesses and the
+## P2 sign comparisons additionally re-run independently in-seat)
+
+Worth a node:
+
+- **three_frame_corridor_wrap_hardening** (P1 — additive upgrade on the
+  standing split_support_three_frame_rung row; upgrade folded IN PLACE,
+  no new entry). All three named obligations of the rung now carry
+  author-candidate-proof discharges: (i) hardened constants — fixed-cut
+  corridor (c_1, c_0) = (3, 15), regions N/H1/H2/X with multipliers
+  116/148/596/412 (V_e vs p'−2 subcase split into H1/H2), coverage
+  closed by exact witnesses 3^15 = 14,348,907 > 148·412 = 60,976 and
+  3^16 = 43,046,721 > 596·116·412 = 28,484,032 (both re-verified
+  in-seat); (ii) one-corridor coverage — table j = 7..20 by pure
+  integer-power comparison (CF prefix certified by exact rational
+  atanh-series intervals): Cond+ holds at EVERY level, corridor fails
+  exactly at {12, 13, 15, 18, 19} = the a_j = 1 levels = the
+  negative-raw-margin levels (three coincident characterizations,
+  from envelope/result.json); (iii) rotation/wrap transport — the
+  rotation-unit identity 2^h rho(vu) == 3^i rho(uv) (mod D_j)
+  (gcd(6, D_j) = 1), seam law E_i' − E_i = −d_0 + d_i, four-case
+  seam-zero normal form m·U·rho(w') == h(−1)^j 2^A + U(T_e + T_l) with
+  m in {1,2,3,6,12}, |h| in {1,2,3,6}, stripped coefficients still
+  {1,5,7}, giving the cyclic corridor (3, 20) with regions
+  228/596/8568/1412 closed by 3^13 > 596·1412 and
+  3^20 > 8568·228·1412 (re-verified in-seat). Exact audit: 986,166
+  cyclic rows at j = 7, 8 (5,026 seam-zero; fixed-cut 168,555/810,753
+  reproduced as literal subsets), ZERO divisibility hits, normal form +
+  taxonomy + 0 < |C'| < |D_j| on every row, 1,200/level direct
+  reconstructions stratified over inhabited seam cases. Sample
+  provenance corrected in-record (historical j = 12: 80/406 at 200
+  pairs, j = 13: 37/216 at 150 pairs — reproduced exactly; 500-pair
+  adversarial reruns 313/1,013 and 141/857 retained). Posed
+  sub-problem (now verification-shaped): independent fresh-context
+  adversarial acceptance of the four-case normal form and the envelope
+  inequality chains — then the door owner's adoption call. A landing
+  buys the split-support rung at ALL corridor levels and isolates open
+  area-3 ground to the a_j = 1 negative-margin levels + the
+  three-singleton family. Lens: Delta > 0 convergent-cell selection +
+  explicit eta signs; the divisibility certificate is sign-valid on
+  either conductor side, plus-cycle consumption selects Delta > 0.
+  Kill tests: adjacent coalescence control 1,960/1,960 zero
+  mismatches; twin semiconvergent (1,1,1,2,1,1,4) at (11,7),
+  Delta = −139 < 0, retained as the mirror hit outside scope.
+  L575(iii): N/A (no corner word family), stated in-record. FILED:
+  leads/split_support_three_frame_rung updated in place (desc, corridor
+  record, wrap-transport section, sharpen pointer) + evidence
+  (envelope_hardening.py, cyclic_wrap_census.py, cyclic_wrap_frames.py,
+  output/envelope|cyclic_wrap|cyclic_frames|base_census).
+- (grade context: the standing row was already worth-a-node on the
+  strength of the finite record; this batch's probe DISCHARGED its
+  posed sub-problem at candidate strength, so the surviving posed
+  sub-problem is adversarial acceptance — a verify-shaped node, the
+  parent's to spawn or the door owner's to adopt; radioed.)
+
+Worth a note:
+
+- **x0_pin_cell_sign_fence** (P2 — falsified-as-probed by the
+  pre-registered sign preflight; version-death, NOT idea-death;
+  additive on the x0_pin_sieve route row and a RETRO-CORRECTION on the
+  x0_pin_census_first_run row, both left textually intact per the
+  additive rule). The registered full non-adjacent census at
+  j in {8, 10} died before its ~386M-row spend: exact power
+  comparisons give 2^1054 < 3^665 and 2^50508 < 3^31867, so D_8 < 0
+  and D_10 < 0 — a positive carry rho(w') has NEGATIVE moving quotient
+  rho(w')/D_j at both cells, and pin-class membership in the positive
+  window 1 <= x_0 <= q_j·q_{j+1} is vacuous as plus-side evidence
+  (both comparisons re-run independently in-seat; positive cycles
+  force 2^n > 3^k per L2 t2). Consequence for the FIRST-RUN row: the
+  connected-family "100% window-miss at D_5" (71,214 rows, j = 8/10)
+  is a mechanism demonstration only — modular arithmetic and the
+  conductor-depth condition behave as stated — but carries NO plus-side
+  exclusion content; the j = 5 demo (Delta > 0 cell) is unaffected;
+  the twin control is inhabited exactly (pin classes 4 mod 13,
+  17 mod 7153 contain x_0 = 17). refine: rerun the non-adjacent census
+  at Delta > 0 cells (odd j in this indexing) with the
+  conductor/window pair re-priced there — the sieve mechanism and the
+  quotient-class law are untouched by this correction. FILED: the
+  cell-sign fence folded into routes/x0_pin_sieve in place (desc, the
+  run-record correction paragraph, the re-posed open leg) + evidence
+  (sign_preflight/). Lens: joint window x pin congruence per the
+  route; the batch's registered sign-site check is exactly what fired
+  — the lens working as designed, recorded as such.
+
+Cut at plan (entered per the manifest, reasons of record):
+
+- **CUT F1 width-5 fan-out on any question** — dead at plan: pricing
+  gate NO-GO ($122.9–124.5 recorded all-in vs the $89.06
+  net-of-reserve ceiling); re-enters on a parent re-arm.
+- **CUT F2 F2 j = 8 census extension** — dead at plan: conditioned on
+  a parent re-aim that has not landed; the dense-comparability wall
+  already recorded with zero hits in 7,339,554 exact rows at j = 7.
+  Opt-in: the parent's re-aim names it.
+- **CUT F3 census r2 port** — dead at plan: funded-program ground (the
+  front's plank); re-offer by radio only.
+- **CUT F4 j = 8 exceptional-subtorus classification** — dead at plan:
+  fund-or-kill escalated on the record, parent verdict PENDING; never
+  spend ahead of the verdict.
+
+Batch bookkeeping: two briefs dispatched detached under the $25 pass
+cap (strict priority P1 → P2); BOTH completed — P2 by its registered
+preflight kill, the correct cheap outcome (the sign fence fired before
+the census spend, exactly as pre-registered). FORMULATIONS.md
+pre-registered before computation (including the P1 wrap second stage,
+registered after the fixed-cut survival and before the wrap
+computation); model receipt present; AUDIT: PASS. No fan-out launched;
+nothing ungraded. Probe backlog after this batch (re-ranked): (1)
+independent adversarial acceptance of the wrap normal form + envelope
+chains (verification-shaped — the parent's node to spawn or the door
+owner's to adopt; the scout does not self-verify its own batch); (2)
+the repaired x0-pin census at Delta > 0 cells (odd j), conductor/window
+re-priced; (3) F2 j = 8 census extension (parent re-aim gate,
+unchanged); (4) census r2 port (offer only); (5) j = 8
+exceptional-subtorus (verdict pending).

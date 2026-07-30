@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T15:42:39Z
+updated: 2026-07-30T18:00:19Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -137,10 +137,13 @@ so neither supplies an invariant the dynamics does not already carry.
 carry monomials with stripped coefficients in {1,5,7}; three shift
 frames close all 979,308 interior configurations at j = 7, 8
 exactly, nonzero legs proved by unique least valuation. Candidate
-rung: cover at every Cond+ level with corridor margin
-q_j - 2 q_{j-1} >= c_1 log_3 q_{j+1} + c_0; fails exactly at the
-a_j = 1 levels. The three-singleton residue is a dense-comparability
-wall, not coefficient growth.
+rung at author-candidate-proof strength: fixed-cut coverage under
+the corridor q_j - 2 q_{j-1} >= 3 log_3 q_{j+1} + 15 and, via a
+rotation-unit transport with a four-case seam-zero normal form,
+cyclic coverage at constant 20; through j = 20 the corridor fails
+exactly at the a_j = 1 negative-margin levels {12, 13, 15, 18, 19}.
+Independent adversarial acceptance open. The three-singleton residue
+is a dense-comparability wall, not coefficient growth.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift

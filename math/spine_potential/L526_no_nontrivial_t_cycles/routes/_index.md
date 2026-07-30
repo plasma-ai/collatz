@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T13:26:40Z
+updated: 2026-07-30T18:00:19Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -126,7 +126,10 @@ mod D_r, so at a chosen shallow conductor exceeding the realized
 cycle-minimum window the pin class either misses the window
 (realized-cycle exclusion) or forces one exact candidate. Exact demos
 on record (empty candidate set at the first level; twin-consistent).
-The hard step is stated honestly: all-j uniformity is NOT a
+Cell-sign fence recorded: the sieve's plus-side consumption reads
+only Delta > 0 cells -- at a Delta < 0 cell a positive carry has a
+negative moving quotient and the positive-window comparison is
+vacuous. The hard step is stated honestly: all-j uniformity is NOT a
 finite-orbit pigeonhole -- the ladder recurrence mod D_r is
 nonautonomously CF-driven -- and needs new modular structure of the
 digit stream. Lead language throughout.
