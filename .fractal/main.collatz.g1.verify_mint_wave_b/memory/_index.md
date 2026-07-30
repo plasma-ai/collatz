@@ -4,7 +4,7 @@ desc: Current isolation, report, and docket-state memory for this verifier.
 tags: []
 sources: []
 created: 2026-07-30T03:08:27Z
-updated: 2026-07-30T03:54:58Z
+updated: 2026-07-30T04:34:34Z
 ---
 
 # memory
@@ -13,7 +13,7 @@ updated: 2026-07-30T03:54:58Z
 
 [[isolation|isolation]]: Current isolation baseline and blind-verification boundary facts.
 
-[[report|report]]: Draft verdict-bearing report for the frozen L594-L596 verification docket.
+[[report|report]]: Verdict-bearing report for the frozen L594-L596 verification docket.
 
 [[state|state]]: Current verification-docket position and next required work.
 

@@ -8,7 +8,8 @@ floating-point value decides any verifier leg. The scratch interpreter used for
 the recorded runs was CPython 3.13.12 in `tmp/venv37_1`; `pip freeze` was empty,
 so there are no third-party dependencies. The three author logs normalize the
 node-root prefix to the literal `$NODE_DIR`; no mathematical output was
-normalized.
+normalized. The final fresh author reruns use `tmp/artifact_37_2/`, extracted
+from `git archive` as recorded in `tmp/execute/RECORD.md`.
 
 Set the node root and interpreter from the repository root:
 
@@ -23,17 +24,30 @@ use a CPython 3.13.12 executable to run
 `python3 -m venv "$NODE_DIR/tmp/venv37_1"` and confirm
 `"$PY" -m pip freeze` prints nothing.
 
-## Author evidence
-
-First extract the full frozen tree exactly as recorded in
-`tmp/execute/RECORD.md`, then run:
+Create a new frozen extraction without reading any claim working-tree byte:
 
 ```sh
-(cd "$NODE_DIR/tmp/artifact/math/g1_tower/L594_exit_regime_r1_r2/evidence" &&
+PIN=70354aa19b6aa4987e52373e1a79f5f6dce4df49
+ARCHIVE="$(mktemp "$NODE_DIR/tmp/frozen_70354aa1.XXXXXX")"
+ARTIFACT_DIR="$(mktemp -d "$NODE_DIR/tmp/artifact_70354aa1.XXXXXX")"
+git archive --format=tar --output="$ARCHIVE" "$PIN"
+shasum -a 256 "$ARCHIVE"
+tar -xf "$ARCHIVE" -C "$ARTIFACT_DIR"
+```
+
+The hash must be
+`07792a07d490397282b03c4509ab1272eb6861986453d226c50adbc36123069c`.
+
+## Author evidence
+
+With `ARTIFACT_DIR` set by the extraction above, run:
+
+```sh
+(cd "$ARTIFACT_DIR/math/g1_tower/L594_exit_regime_r1_r2/evidence" &&
   "$PY" main.py)
-(cd "$NODE_DIR/tmp/artifact/math/g1_tower/L595_pd_pair_three_log_exclusion/evidence" &&
+(cd "$ARTIFACT_DIR/math/g1_tower/L595_pd_pair_three_log_exclusion/evidence" &&
   "$PY" main.py)
-(cd "$NODE_DIR/tmp/artifact/math/g1_tower/L596_coset_minimum_duality_lemma/evidence" &&
+(cd "$ARTIFACT_DIR/math/g1_tower/L596_coset_minimum_duality_lemma/evidence" &&
   "$PY" main.py)
 ```
 
@@ -130,3 +144,100 @@ Failing input: shifting the claimed landing depth upward by one makes
 ```
 
 The observed red record is `logs/L594_reverse_witness_negative.log`.
+
+## L595 verifier legs
+
+### Certified \(\delta^*(M)\) recomputation — structurally disjoint leg
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l595_delta_star.py \
+    --m-values 1,3,9 --target-shift 0)
+```
+
+Printed record: `logs/L595_delta_star.log`. The author evidence never evaluates
+\(\delta^*(M)\). This verifier uses a different primitive entirely: exact
+`Fraction` intervals, integer square-root brackets for \(\sqrt3\), certified
+positive-series remainders for every logarithm, and integer bisection. It
+certifies failure at \(\delta-1\), success at \(\delta\), and derivative below
+\(19/30\) at the crossing. It obtains
+
+```text
+delta*(1) = 35951313184772
+delta*(3) = 259805692301158
+delta*(9) = 528922733917028
+```
+
+Failing input: shifting the reported target by \(+1\) must make the leg red:
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l595_delta_star.py \
+    --m-values 3 --target-shift 1)
+```
+
+The observed red record is `logs/L595_delta_star_negative.log`.
+
+### Consecutive-pd-pair counterexample search
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l595_pd_pairs.py \
+    --seed-max 3000 --max-anchor-hops 20000 \
+    --skeleton-hops 96 --bank-max 9 \
+    --delta-threshold 528922733917028)
+```
+
+Printed record: `logs/L595_pd_pairs.log`. This route jumps directly between
+anchors and reverse-scans anchor scores. It never constructs the author's
+pointwise shortcut-\(T\) orbit, per-time depth array, or per-time suffix array.
+It checks 11,250 positive-clearance consecutive-pd pairs by exact
+cross-products and includes all 12 standing saturation skeletons
+\(2^N-1,2^N-3,2^N-5\), \(N\in\{64,128,256,1024\}\), through 96 anchor hops.
+Its printed coverage line explicitly disclaims any inference about existence of
+a divergent orbit.
+
+Failing input: lowering the certified threshold to \(1\) makes the observed
+pair `(seed,time,time',depth,m,m') = (7,0,4,3,1,7)` violate the mutated
+boundary:
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l595_pd_pairs.py \
+    --seed-max 3000 --max-anchor-hops 20000 \
+    --skeleton-hops 96 --bank-max 9 --delta-threshold 1)
+```
+
+The observed red record is `logs/L595_pd_pairs_negative.log`.
+
+## L596 verifier leg — structurally disjoint
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l596_duality_scan.py \
+    --depth-max 32 --mantissa-max 4095 \
+    --skeleton-hops 64 --r2-scan-max 8192)
+```
+
+Printed record: `logs/L596_duality_scan.log`. The author uses modular inverses
+and pointwise orbit enumeration. The verifier instead generates \(M_n(k)\)
+through the exact quotient recurrence \(M\mapsto(M+j3^n)/8\), finds \(R2\) by
+forward candidate scan, and exhausts a rectangular \((d,m)\) anchor-coordinate
+grid. These routes cannot share modular-inverse, pointwise-orbit,
+anchor-recognition, or horizon bugs. The leg also checks the 12 standing
+saturation skeletons.
+
+The L561(e) face has \(n\ge2\) and \(e=3k+1\). The default leg respects the
+card's disjoint-domain fence and prints the first gap-1 tuple outside that face.
+Failing input: deleting the fence with `--require-all-l561` makes that tuple
+turn the leg red:
+
+```sh
+(cd "$NODE_DIR/harness" &&
+  "$PY" l596_duality_scan.py \
+    --depth-max 32 --mantissa-max 4095 \
+    --skeleton-hops 64 --r2-scan-max 8192 \
+    --require-all-l561)
+```
+
+The observed red record is `logs/L596_duality_scan_negative.log`.

@@ -22,9 +22,11 @@ from HEAD. `MERGE_HEAD` is absent, an exact conflict-marker scan prints nothing,
 and `git log --merges main.collatz.g1..HEAD` prints nothing.
 
 The pin resolves as a commit. A full `git archive` extraction from it contains
-7,172 tar entries and 4,495 regular files; its SHA-256 is
+7,172 tar entries and 4,494 regular files; its SHA-256 is
 `07792a07d490397282b03c4509ab1272eb6861986453d226c50adbc36123069c`.
-All claim, proof, and author-evidence reads come from that extraction.
+The earlier scratch count of 4,495 included the extraction-local `.pin`
+marker, which is not a tar member. All claim, proof, and author-evidence reads
+come from that extraction.
 
 The subscription table is empty. The sealed inbox contains unread UUID
 `8CCBCD98`, a commissioning message rather than KILL/STOP; its body remains

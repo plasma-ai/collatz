@@ -2,7 +2,7 @@ claim=L596
 pin=70354aa19b6aa4987e52373e1a79f5f6dce4df49
 python=$NODE_DIR/tmp/venv37_1/bin/python
 Python 3.13.12
-command=(cd tmp/artifact/math/g1_tower/L596_coset_minimum_duality_lemma/evidence && $NODE_DIR/tmp/venv37_1/bin/python main.py)
+command=(cd $NODE_DIR/tmp/artifact_37_2/math/g1_tower/L596_coset_minimum_duality_lemma/evidence && $NODE_DIR/tmp/venv37_1/bin/python main.py)
 --- output ---
 PASS  realizer_identity_small
 PASS  realizer_identity_scale
