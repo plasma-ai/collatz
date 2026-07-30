@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T22:33:42Z
+updated: 2026-07-30T00:28:36Z
 ---
 
 # g0_cycles
@@ -383,38 +383,29 @@ ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13, and
 the corner prime 17218217.
 Proved; map: Syr.
 
-[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 -- REFUTED AS STATED: the statement's all-member consequence
-"every member's x lies in one of 25 unit intervals" is false —
-member (h, t, r) = (2, 2, 16) has rear tail
-> 2 floor(T) (2/3)^16 > 3.4e19, so its x exceeds every listed
-endpoint. The primary nonintegrality theorem survives: all
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 -- repaired sparse-comb conductor sieve. All
 69431718702602833040578557 sparse-comb words at the m = 92 corner
 cell have nonintegral fixed point (conductor prime 17218217 kills
 the nonexceptional classes; exceptional progressions have
 r >= 154 and die by certified fractional separation). Repair =
-scope the interval sentence to the exceptional progressions.
-Map: shortcut T.
+the 25-unit-interval enclosure is stated only for the exceptional
+progressions, and candidate relevance is scoped by L575's repaired
+valuation fence. Map: shortcut T.
 
-[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 -- REFUTED AS STATED: Corollary G2's census clause "exactly
-10395 pairs (t, t') are live" (with its complete/10395-interval
-consequences) is false — the inventory t <= 28, t' <= 400 is a
-necessary outer box whose liveness was never tested; (28, 400) is
-provably non-live (its x sits below F + 2^58, the L369-cleared
-slice), and exact reverse enumeration rules out 741 of the 10395
-pairs. Theorem G (depth 1), its staircase, and its ~10^1691-word
-coverage count survive. Repair = restate the depth-2 clause as
-the outer box with a real liveness test. Map: shortcut T.
+[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 -- repaired corner unit-interval certificate. Theorem G
+(depth 1) stands. Corollary G2 is stated over the necessary outer
+box 2 <= t < t' <= 400, t <= 28, with an exact liveness
+predicate: 9654 pairs certify covered words live and 741 certify
+them non-live; (28,400) is the regression witness. All 10395 bases
+are certified off the integers. Map: shortcut T.
 
-[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 -- REFUTED AS STATED: the statement's unconditional cell
-identity "v_2(n Delta - 3^K) = v_2(n+1) for every odd n at any
-cell" is false (counterexample (K, A, n) = (1, 3, 7):
-v_2(32) = 5 != 3 = v_2(8)); it needs the omitted hypothesis
-v_2(n+1) < A. The orbit laws and the corner caps survive as a
-strictly narrower fragment (at the corner cell n + 1 < 2^74 << 2^A,
-so every corner application satisfies the missing hypothesis):
-s_1 = v_2(n+1), gap law, element bound; s_1 <= 74; s_2 <= 114 when
-s_1 <= 26; s_2 <= 190. Repair = restate under v_2(n+1) < A.
-Map: shortcut T.
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 -- repaired corner deviation-gap fence. The odd-orbit laws
+are unconditional. At a cell (K,A), the valuation translation
+v_2(n Delta - 3^K) = v_2(n+1) is asserted only when
+v_2(n+1) < A; the corner window satisfies the stronger size fence
+n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 74,
+s_2 <= 114 when s_1 <= 26, s_2 <= 190 in general, and h <= 138
+for the sparse-comb candidate range. Map: shortcut T.
 
 [[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
 candidate proof awaiting adversarial audit): for every convergent

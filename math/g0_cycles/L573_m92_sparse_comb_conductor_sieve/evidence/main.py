@@ -1,5 +1,4 @@
-2.1
-"""Exact probe for the M92+ sparse-comb conductor sieve.
+"""2.1  Exact probe for the M92+ sparse-comb conductor sieve.
 
 The driver uses only the Python standard library.  It writes its artifacts to
 ``--out-dir`` (default: ``output`` beside this file) so that an auditor can
@@ -356,7 +355,7 @@ def main() -> int:
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     checks = Checks()
-    lines = ["2.1", "M92+ sparse-comb conductor probe", ""]
+    lines = ["M92+ sparse-comb conductor probe", ""]
 
     # 1. Prime, conductor, and primitive-root certificates.
     p = DELTA_PRIME
@@ -516,7 +515,8 @@ def main() -> int:
         "certified analytic T sandwich reproduces floor(T)",
         t_lo >> T_BITS == t_hi >> T_BITS == FLOOR_T,
     )
-    base_rows = ["2.1", "t\tbase_floor"]
+    base_rows = ["t\tbase_floor"]
+    base_intervals: dict[int, tuple[Fraction, Fraction, int]] = {}
     bases_separated = True
     for t in range(T_MIN, T_MAX + 1):
         multiplier_num = 3**t + 2**t
@@ -534,6 +534,7 @@ def main() -> int:
         bases_separated &= floor_lo == floor_hi
         bases_separated &= lo - floor_lo > Fraction(1, 100)
         bases_separated &= hi - floor_hi < Fraction(99, 100)
+        base_intervals[t] = (lo, hi, floor_lo)
         base_rows.append(f"{t}\t{floor_lo}")
     # The exact sufficient inequality
     # 18*2^74*(2/3)^r < 1/100 first holds at r=145.
@@ -565,6 +566,33 @@ def main() -> int:
         and tail_below_cent
         and INTEGRAL_SURVIVOR_CAP == 0
         and GUARANTEED_NONINTEGRAL == EXPECTED_FAMILY_TOTAL,
+    )
+
+    # Regression for the consequence sentence that killed the predecessor.
+    # This admissible small-r word is nonexceptional, hence outside the
+    # repaired exceptional-only interval clause.  Its first positive rear term
+    # already exceeds one, while a nonzero conductor residue still proves
+    # Delta does not divide S.
+    wh, wt, wr = 2, 2, 16
+    wlo = max(R_BASE_MIN, wt + 2)
+    whi = K - 89 * wh - 2
+    wexp = classes[(wh, wt)]
+    wres = corner_residue_from_definition(wt, wr, wh, p)
+    wlo_base, _, wn = base_intervals[wt]
+    tail_lower = Fraction(2 * FLOOR_T * 2**wr, 3**wr)
+    witness_ok = (
+        wlo <= wr <= whi
+        and wr % ORDER != wexp
+        and wres != 0
+        and tail_lower > 1
+        and wlo_base > wn + Fraction(1, 100)
+        and wlo_base + tail_lower > wn + 1
+    )
+    checks.check(
+        "predecessor witness (h,t,r)=(2,2,16): nonexceptional, "
+        "rear tail > 1 so the old all-member interval sentence fails, "
+        "but S mod p != 0 so Delta does not divide S",
+        witness_ok,
     )
     checks.check(
         "spacing frontier: h=13508,t=9 has exception r=97 and its "
