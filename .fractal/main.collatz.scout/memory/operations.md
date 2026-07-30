@@ -282,3 +282,50 @@ carries no model field — 6.3 precedent, disclosed each time.
   the served-model pin check greps `"model":"..."` from the agent
   jsonl's assistant rows. Poll pattern that held the seat: `for` loop
   with `sleep 30` inside one Bash call, explicit timeout 600000.
+
+## 24.5 operational findings (SURVEY, no-launch)
+
+- **PREPARE staging misses root-level custody artifacts**: the 24.5
+  PREPARE stage of `tmp/experiment/` → `tmp/archive/24_4_stage/` copied
+  the five probe DIRS + rozier2019.txt but NOT the experiment-root
+  custody files (PROBE_REGISTER.md, SHA256SUMS, RERUN_ALL.sh +
+  rerun_all.*, SUMMARY.md, VERIFICATION.md, validators) — exactly the
+  read-back manifest the minting-law audit consumes. SURVEY caught and
+  repaired it pre-purge (96/96 checksums OK; staged dirs diff-identical
+  to live). Rule for any future stage: a probe-evidence stage copies the
+  scratch ROOT's register/checksum/rerun files alongside the probe dirs,
+  then verifies `shasum -c` from the staged copy.
+
+## 24.5 operational findings (REVIEW, filing wave)
+
+- **Filing-wave pricing (calibration)**: the five-filing wave + gates +
+  ledger ran ~$23–26 on the REVIEW seat (vs $25 nominal / $35 protected
+  ceiling priced at PLAN) — the protected line held. Whole-iteration
+  shape (no fan-out, EXPERIMENT stood down): well under the 6.6 $40.9
+  precedent through REVIEW.
+- **EXPERIMENT purge defect → hardened purge spec (binding on 24.6)**:
+  the detached seat's blanket `find -mindepth 1 -delete` ignored the
+  brief's carve-out and deleted the custody-frozen 06_e5_garcia_tal/;
+  it then stood down per plan and recorded the defect honestly. Rule:
+  every future EXPERIMENT brief specifies the purge as an explicit
+  per-directory allowlist (delete ONLY named dirs), requires a
+  pre-reset listing recorded into the summary, and orders
+  stand-down-before-delete on any ambiguity. Custody incident radioed
+  root p7 (26392EE3); freeze likely closed-as-overtaken (L683 t1
+  in-tree, package consumed) — await ruling.
+- **Survey-agent inline scripts are never contract legs**: scratch_03's
+  p7/p8b/probes.py are print-only (zero assertions) — a mint obligation
+  phrased "evidence re-running P1/P7/P8b" costs a fresh contract-grade
+  leg AUTHORED, not a copy. The hop_cancellation_chain entry cites
+  those figures as agent-inline evidence and names the re-run as its
+  upgrade; budget mints accordingly.
+- **Evidence re-packaging pattern that worked**: thin `main.py`
+  aggregator + byte-identical staged legs under `util/` + fresh run
+  compared JSON-equal (modulo elapsed_seconds) against the staged 24.4
+  results + one scratch-copy content mutation per new leg (law (iv)).
+  Reproduction-equality is a cheap, strong fidelity check — keep it in
+  every future filing wave.
+- **Mutation-direction pitfall**: loosening a bound is NOT a law-(iv)
+  mutation (a more permissive predicate still passes); falsify content
+  by TIGHTENING the asserted bound or perturbing the asserted constant
+  so genuine content must fail the check.

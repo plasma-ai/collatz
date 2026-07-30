@@ -1654,3 +1654,166 @@ before any scratch reset); (2) even_carry_corridor L528 lead (P1 green);
 one entry — convergences C-B/C-C). Carried older debt unchanged:
 (iii)/(iv)/(v), vojta_overlay L526-side, monks_ap. Ungraded debt: NONE —
 all 22 weave entries + 5 cut rows graded above.
+
+### 24.5 PREPARE reconciliation marks (additive)
+
+Against the root 1.10 seven-merge wave (merge `a99671b4`, pre-merge
+`abf7c28f`):
+
+- **tschakaloff_ramp_seed_irrationality**: L599/L600/L601 now MINTED
+  proved/t0 and L683 proved/t1 (ledger read live) — all "mint pending"
+  tier language in the row is stale; cite rows live. g1 did NOT file
+  the lead (L527 leads/ checked live — no tschakaloff entry): filing
+  debt #1 stands, ground clear. DEDUPE at filing against g1's new
+  `phi_conjugacy_dictionary` (published-coordinates frame) and the
+  existing `qdifference_window_correction`. Probe artifacts staged to
+  `tmp/archive/24_4_stage/05_tschakaloff_ramp/` this PREPARE.
+- **prior_art_verdict_tif — CONSUMED (g1)**: g1 filed
+  `L527 leads/phi_conjugacy_dictionary` (ν = published shift-conjugacy
+  verbatim; TIF* in published coordinates = a slice of the open half of
+  the Periodicity Conjecture) — the embargo-discharge attribution frame
+  visibly absorbed into the front's own lead.
+- **positionality_dictionary_244 — CONSUMED (g1)**: g1 filed
+  `L527 leads/tape_bit_dictionary` (η_N = ω_N ⊕ (y_N mod 2) exact, with
+  the orbit decomposition) — the routed dictionary content now lives as
+  a front-owned lead with evidence.
+- **garcia_tal_floor_close / gt_docket_24_3**: L683 minted proved/t1 of
+  record; root 1.9 consumed the FLOOR package whole (no divergent orbit
+  cofinally tame via L683 + L325(e)). Rows fully consumed. Custody
+  freeze on `tmp/experiment/06_e5_garcia_tal/` kept (no explicit lift
+  on record).
+- **three_jaw_pinch_stewart — adjudication-risk mark**: the row cites
+  L592 spacing; g1's verify dockets returned six of L591–L598
+  refuted-as-stated with named repairs (L594 + L596 survived); ledger
+  rows still read proved/t0 pending g1 repairs. Any filing consuming
+  this row re-reads L592 live and prices the risk in prose.
+- **cuts_244_plan — C3 reopen condition FIRED**: verify_l393a returned
+  L393(a)+(b) refuted-as-stated (merged; root grades at its REVIEW).
+  C3 (post-FLOOR FaceCARRY board) may legally reopen, but root 1.9's
+  corner relocation (NT ∧ H2 ∧ convergent-ledger at sharp c=1, killable
+  only by mantissa/integrality, clearance-beyond-max-plus, or word
+  rigidity) supersedes the board's old shape — PLAN weighs; filing debt
+  outranks new fan-out.
+- **qdifference_second_jaw_offer**: no visible pincer-owner uptake in
+  this merge — unchanged.
+- **ap_recurrence_test / boxed_quadratic_leg**: unchanged; g2p 4.7
+  failed on RESOLVE (second consecutive agent error, root watching
+  4.8); radio 4AD5B77A still unanswered.
+
+## Iteration 24.5 REVIEW record (filing wave landed; probe stood down; custody incident)
+
+Run verification from artifacts: NO fan-out this iteration (plan cut C1 —
+filing debt outranks; the 24.4 reports in tmp/survey/ are byte-untouched
+and already graded). SURVEY verified the staged archive against the
+plan's pre-registered list and REPAIRED a staging gap pre-purge (the
+experiment-root custody files — PROBE_REGISTER.md, SHA256SUMS, RERUN_ALL,
+SUMMARY/VERIFICATION + validators — were never staged; copied to
+`tmp/archive/24_4_stage/`, 96/96 checksums OK). EXPERIMENT STOOD DOWN on
+the plan's scratch-fence condition: its own SUMMARY.md records the
+defect honestly — the blanket `find -mindepth 1 -delete` reset never
+implemented the carve-out, `tmp/experiment/06_e5_garcia_tal/` is gone,
+no computation ran.
+
+### Probe verdict row (mark on existing row, additive)
+
+- **ap_recurrence_test — STOOD DOWN on scratch-fence conflict (24.5
+  EXPERIMENT)**: not a probe verdict; the row stays not-probed and
+  remains the prime standing probe target for 24.6. The unblock basis
+  holds (windowed table in-tree at
+  `math/g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/`).
+  24.6 EXPERIMENT brief must carry a HARDENED purge spec: explicit
+  per-directory allowlist, pre-reset `ls -la` recorded to the summary,
+  and stand-down-before-delete on any ambiguity.
+
+### Custody incident (E95D85B4 freeze)
+
+`tmp/experiment/06_e5_garcia_tal/` DELETED by the 24.5 EXPERIMENT
+scratch reset (carve-out unimplemented; seat stood down per plan and
+recorded the defect). Node-locally unrecoverable (git-excluded scratch;
+staged SHA256SUMS covers the P1–P5 tree only, no 06_ entries).
+Consumption was complete BEFORE the loss: L683 minted proved/t1 in-tree
+with evidence, four keeper verify legs live under
+`L528 leads/garcia_tal_floor_import/evidence/verify/`, root 1.9 consumed
+the FLOOR package whole; the freeze was precautionary post-consumption.
+Radioed root p7 (26392EE3) asking: rule the freeze closed-as-overtaken
+or order recovery from the verify chain's records. No scout-side
+recovery path exists. Carve-out row is now MOOT pending the root's
+ruling — future EXPERIMENT briefs need no 06_ carve-out once ruled
+closed; the hardened-purge rule above binds regardless.
+
+### Filing record (24.5) — the wave landed whole
+
+Filed this iteration (pen: shell ladders only, tier-0 register; every
+packaged leg ran green in-tree, reproduced its 24.4 staged results
+exactly modulo timing, and passed the lens process-law (iv) audit —
+check sites surveyed from code, scratch-copy content mutations flipped
+legs nonzero naming their checks):
+
+1. **`L527 leads/tschakaloff_ramp_seed_irrationality/`** — THE ROOT-OWED
+   ACTION (78D999A6) DISCHARGED. Map-grammar card (4-link chain: L601
+   held t0 / AP-ramp mint gap with candidate proof in-entry / L577 held
+   t0 / transfer gap honest); derivation.md + audit.md + literature.md
+   adapted from the staged package; evidence = 4 exit-determining legs
+   (collapse 4096-bit, 64-case grid + 28 forms, independent seam check,
+   AMV window) + Zudilin/Vaananen sources in assets. Dedupe done live:
+   cross-linked to phi_conjugacy_dictionary (open-half placement),
+   qdifference_window_correction (its two named gaps — ladder-exactness
+   and the +1 site — are exactly what the ramp family supplies),
+   tape_infinitude_form. Mutation audit: falsified collapse coefficient
+   → exit 1 naming nu_equals_collapsed_mod_2K; off-by-one valuation →
+   exit 1 through main.py.
+2. **`L528 leads/even_carry_corridor/`** — dip-localized form filed;
+   band-landing surrogate recorded false in-entry (ratios to 5.5e5);
+   corridor walls = L325(a) t1 + the elementary cap. Mutation audit:
+   tightened dip bound → exit 1 naming `dip bound failure seed=27`.
+3. **`L528 routes/harmonic_mass_reformulation/`** — L528'S FIRST MAP
+   (the empty map shelf now carries one): 4-link chain (L325(e) t1 held
+   / bridge gap with four-line candidate proof in derivation.md +
+   harness / div_face_direct_kill entry-2 held route-level / MASS-TaoCC
+   gap priced via L434 T3 t1 — one named exponent beyond Tao 2019).
+   Reformulation contract: weaker-but-informative, sufficient for the
+   FaceDIV half; bridge obligation stated as link 2.
+4. **`L528 leads/ess_rider/` SHARPENED IN PLACE** (Fragment A folded
+   as the vanishing-subsum-classification probed state): plus/pure-plant
+   split + twin emptiness survive exhaustively (854,558 events, 1,053
+   subsums, twin 0); crude rule "degeneracy ⟹ planted" FALSE with the
+   (1,2,1,3,4,2,3,−1) witness (587/2,311); open refinement named =
+   monomial-equality stratification. Evidence leg added (harness-gated
+   exit; finding read from JSON).
+5. **`L527 leads/hop_cancellation_chain/`** — F2/F3/F4 trio folded as
+   one entry (convergences C-B/C-C noted in-entry as the two lanes onto
+   one object); evidence = the EXPERIMENT-hardened P4 leg (ramp
+   truncation vacuity + contained F4 checks + mutations); the 692/692
+   (P7) and 687/687 (P8b) figures cited AS AGENT-INLINE EVIDENCE — the
+   scratch_03 scripts are print-only (zero assertions, not contract
+   legs, NOT packaged); the contract-grade P1/P7/P8b re-run is the
+   entry's named upgrade. The g=1 rail named as the hard corner.
+
+Gates: `wiki update/lint --path math` clean (0 issues), `tools ledger
+--check` clean, `tools reflint` clean.
+
+Consumption marks on graded rows (additive): tschakaloff row — FILED
+24.5, root-owed action discharged; hop_cancellation_chain row — FILED
+24.5 (trio folded); even_carry_corridor row — FILED 24.5;
+harmonic_mass_reformulation row — FILED 24.5 as the L528 map;
+ess_rider/s_unit_visibility_ceiling mark — Fragment A folded in place.
+
+### Debt position after the wave
+
+Named 24.5 filing debt: CLEARED (all five). Carried older debt,
+explicitly carried again (seat budget went to the five-filing spine +
+custody incident handling, per the plan's stop rule): (iii) foreign-tool
+trimmed filing (deprioritized honestly; ledger row
+alpha_star_crash_train inlines survivors); (iv) frontier_baseline_24_1
+items (a)–(d) onto L528's ladder (filable from ledger text); (v) C6
+repaired-text grep sweep; vojta_overlay L526-side sharpening of
+s_unit_ascent_path (ledger row inlines the operative pricing); monks_ap
+import at L526/L529 claim level; vaananen_2009_survey.pdf library
+acquisition (the PDF rides the tschakaloff entry's assets meanwhile).
+Ungraded debt: NONE. Cuts of record this iteration (from the 24.5
+plan, graded dead-at-plan): C1 new fan-out (reopens 24.6; presumptive
+question = the corner-word mantissa-realizability frontier per root
+2.0); C2 post-FLOOR FaceCARRY board reopen (gate fired but root 1.9's
+corner relocation supersedes the old shape — deferred into C1's 24.6
+question, not reopened stale); C3 boxed_quadratic_leg probe (still
+blocked on g2p radio 4AD5B77A).
