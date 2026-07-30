@@ -45,3 +45,23 @@ Seed integrity: `grep -rn '{{' steps/` printed nothing (exit 1). PASS.
 
 Budget read back from `config.json`: `max_cost` 275.0, `max_iter_cost`
 80.0, `reserve_budget` 27.5 — matches the seed.
+
+## Iteration 57.2
+
+1. **Committed-clean / no merge:** `git status` → "nothing to commit,
+   working tree clean" (node dir committed at 57.1's COMMIT); no
+   `MERGE_HEAD` (`git rev-parse -q --verify MERGE_HEAD` exit 1); no
+   conflict markers in tracked `*.md` (only the documentation mention in
+   `wiki/math_authoring.md:74`). `git log --merges main.collatz..HEAD` →
+   printed nothing. PASS.
+2. **Base unmoved:** `git merge-base HEAD main.collatz` →
+   `363fde285d4b853069cfe1c820ea5d7b50278498` — identical to the 57.1
+   baseline. PASS.
+3. **Pin resolves + committed-bytes reads:**
+   `git cat-file -e 363fde28…` → exit 0;
+   `git archive 363fde28… math/…/leads/band_to_digit_transfer | tar -t`
+   → listed the lot's files, exit 0. PASS.
+4. **Subscription table:** `fractal radio subs` → header only, no rows
+   (empty since 57.1's unread unsubscribes). PASS.
+
+Inbox: 0 unread, 0 total — no arrivals to log by UUID. Seal holds.
