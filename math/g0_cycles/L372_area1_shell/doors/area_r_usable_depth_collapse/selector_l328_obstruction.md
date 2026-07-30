@@ -84,6 +84,14 @@ Explicit killing level for n = 10: **j\*(10) = 950** (bisection; the r = 8
 comparison at j = 950 is 21600 bits against 21609 bits, so the failure is real
 but narrow, and permanent since the right side increases).
 
+The kill is a (W) expiration, not a (G) failure: at j\* = 950 the last
+active depth (r = 8) still satisfies (G) while (W) fails there — the
+2-bar self-repairs the coefficient gap forever and expires every
+window. Moreover Cond_3 fails at every level of the 2-bar tail
+(q_j < 3q_{j-1} throughout), so DE(b)'s restriction to Cond_3-failing
+levels gives the family no escape. (Clause attribution: 2.10,
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set|demand_set]].)
+
     python3 evidence/depth_free/de_b_certificate.py > /tmp/de_b.json   # prints JSON to stdout; exit 0
     # read: generalised_obstruction, explicit_killing_levels
 
