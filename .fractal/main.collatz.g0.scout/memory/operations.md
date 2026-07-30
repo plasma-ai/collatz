@@ -246,3 +246,22 @@ COMMON_FENCES carries: "SUMMARY.md opens with a model-identity receipt
 line naming the executing model and its session/rollout path" — and
 REVIEW/COMMIT read that receipt as the pin check, never the absence of
 one as a pass.
+
+## Probe-pass contract: receipt + scope-precision addenda
+
+- The model-identity receipt requirement (COMMON_FENCES item 1) was
+  complied with on its first pass: SUMMARY.md opened with
+  `MODEL: gpt-5.6-sol; ROLLOUT: <node/iter/step identifier>`. The
+  fix-forward works; keep the requirement verbatim in every brief set.
+- Brief-scope precision: a brief that names a stratum loosely ("the
+  route's named word families", "the area-3 stratum") licenses the pass
+  to narrow to a tractable sharpening — this pass narrowed the x0-pin
+  census to the CONNECTED area-3 families and disclosed it in-record
+  (honest, and the disclosure made the grade clean). Future briefs
+  either name the exact enumeration family or state the narrowing
+  license explicitly, so the registered outcome and the executed scope
+  cannot drift apart silently.
+- The preserve-first pattern (copy prior-pass inputs to
+  tmp/probes/prior_artifacts/ BEFORE dispatch) worked as designed: the
+  pass reset tmp/experiment/ and both P1/P3 read their inputs from the
+  preserved copies.

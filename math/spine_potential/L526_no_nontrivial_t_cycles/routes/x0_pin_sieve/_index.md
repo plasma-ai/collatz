@@ -100,7 +100,7 @@ on the ladder, owned by no door.
    horizon. Gap owner: this route (nothing published does this step);
    any claimant prices it before consuming the sieve uniformly.
 
-## First probe (posed)
+## First probe (posed, and first leg run)
 
 The avoidance census at D_4/D_5 across the area-3 stratum at
 j in {8, 10}, reading survivor structure: what fraction of pin classes
@@ -108,6 +108,25 @@ miss the window, and whether survivors cluster. The j = 10 leg keeps
 out of the j = 8 in-cell frame ground -- the sieve is a different
 instrument class and reads only pin-class-vs-window membership, never
 frame certificates.
+
+**Run record (connected sharpening; exact arithmetic).** The census
+was run on the CONNECTED area-3 sharpening -- every fixed-cut interior
+three-consecutive-unit configuration plus both mixed 2+1 families --
+which is a finite sharpening, not the full non-adjacent stratum (the
+open leg below). Results: at D_4 = 7153 the window
+1 <= x_0 <= q_j q_{j+1} is WIDER than the modulus, and all 1,449 j = 8
+rows and all 69,765 j = 10 rows land with multiple in-window
+candidates (zero misses) -- the conductor-depth condition
+q_r >~ log_3(q_j q_{j+1}) genuinely binds, exactly as stated above. At
+|D_5| = 420,491,770,248,316,829 every one of the 71,214 rows MISSES
+the window: 100% measured exclusion on the tested families. The twin
+control is inhabited exactly as the sign law demands: the twin's pin
+class is 17 at both conductors -- its realized x_0 = 17. What this
+buys: evidence-grade support for the sieve mechanism at correctly
+sized conductors, on a finite connected sharpening. The honest open
+leg: the fully non-adjacent O(q^3) family census, and survivor
+structure at any conductor/level pair that leaves in-window
+survivors.
 
 ## Honest scope and what a landing buys
 

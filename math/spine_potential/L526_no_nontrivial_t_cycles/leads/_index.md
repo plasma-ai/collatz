@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T13:26:40Z
+updated: 2026-07-30T15:42:39Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -132,6 +132,15 @@ transitivity, and the section map s bijects its orbits on Z with the undirected
 T-components. That exactness is also the obstruction: the orbit partition IS
 the component partition, and descent statistics project to undirected T-paths,
 so neither supplies an invariant the dynamics does not already carry.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung/]]: Lead (tier 0): on the area-3 split-support stratum the defect is two
+carry monomials with stripped coefficients in {1,5,7}; three shift
+frames close all 979,308 interior configurations at j = 7, 8
+exactly, nonzero legs proved by unique least valuation. Candidate
+rung: cover at every Cond+ level with corridor margin
+q_j - 2 q_{j-1} >= c_1 log_3 q_{j+1} + c_0; fails exactly at the
+a_j = 1 levels. The three-singleton residue is a dense-comparability
+wall, not coefficient growth.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift
