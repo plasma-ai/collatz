@@ -3,40 +3,28 @@ name: spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 desc: |
   The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
   realizing a V-sustainable pd-interval of clock length L bounded below
-  by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
-  fixed-t rung is candidate-proved: a prefix with exactly t zero letters
-  forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
-  j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-  6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
-  by the relaxation wall (every size-aggregation floor from the relaxed
-  currency caps at d_V bits; the gap is the congruence phase), so the
-  counting face must fund G_V: the ACCEPT census with its ordered-minima
-  growth signal, the exact conversion candidates A/B (corrected
-  constants), and the factor-vs-prefix bridge as the remaining open
-  obstruction.
+  by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
+  fixed-t rung is candidate-proved; the printed shelf holds no
+  antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
+  counting face must fund G_V — census growth signal, the exact r_V
+  selection threshold, the fixed-F ordered-residue mechanism open.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T09:20:00Z
-updated: 2026-07-30T11:39:48Z
+updated: 2026-07-30T13:40:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The lead's machine faces: residue_floor.py enumerates min I_0(j, j-t)
-exactly by cylinder residues (validated against a direct carry
-recurrence through j = 12); check_proved_floor.py checks every
-enumerated minimum against the candidate proof's rational certificate;
-relaxation_probe.py verifies the flat size-relaxed witness rows in
-exact Fraction arithmetic with the d-1 boundary mutation firing;
-candidate_b_probe.py verifies the defined-c e.p. prefix floor and
-refutes the order-only column; census_audit.py and census_source.py
-verify the ACCEPT census (bijection, three semantics, direct-vs-tree
-agreement, gauge and ledger mutations); floor_scan.py is the ordered
-minima scanner behind the growth signal. main.py runs the bounded legs
-and exits 0 iff every decisive check is green.
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The lead's machine faces: exact enumerators and certificates for the
+fixed-t rung, the relaxation-wall witnesses, the defined-c prefix
+floor, the ACCEPT census (bijection, semantics agreement, gauge and
+ledger mutations), the ordered-minima scanner, and the
+selection-price table with the r_V threshold checker. main.py runs
+the bounded legs and exits 0 iff every decisive check is green.
 
 ***
 
@@ -239,12 +227,45 @@ over the class, the coset-minimum vocabulary of L596. Adjacency stated
 anchors consuming L580(b)'s bridge; this census is seed-side ACCEPT
 counting on the cylinder tree — different object, no shared display.
 
+**The selection price (the cover-start allowance F, measured and then
+closed by an exact threshold).** Exhaustive exact tables over every
+integer level `N = 16..28` at every `F` (268,402,688 class-level nodes;
+independently re-validated against both corpus source semantics on all
+32,768 odd residues at `N = 16` — 2,097,152 comparisons, zero
+disagreements; extended to `N = 32`, 4,294,934,528 nodes, all overlap
+cells byte-identical): at every tested level the first nonempty
+allowance is CONSTANT in `N` — `F_min(V) = 3, 4, 5, 7` at
+`V = 1, 2, 4, 8` — and a self-contained candidate argument
+(`evidence/threshold_lemma.md`) gives the exact all-`N` nonemptiness
+threshold `r_V = min{r ≥ 2 : 2·3^{r−1} − 2^{r−1} > V·2^r}`, necessity
+from the all-ones-prefix gauge ceiling before the last V-dip,
+sufficiency by the constructive word `1^{r_V−1}0 1^{N−r_V}` — checked
+adversarially on every odd class at `N = 2..13`, every `V = 1..64`,
+every `F` (6,264,870 predicate evaluations, zero failures; weakening
+the strict inequality fires at `V = 1`). Consequence, stated as the
+honest redirect: mere NONEMPTINESS has a constant explicit selection
+price, so it cannot supply an ordered-residue floor — while the least
+accepted residue keeps growing in the deepened box (at `F` fixed just
+above threshold, `N = 16 → 32`: `V = 4`: 239 → 2287; `V = 8`:
+959 → 6591; counts strictly increase, so depletion and least-element
+growth stay cleanly separated). The ordered-residue problem therefore
+lives at FIXED `F = r_V`: control the least numerical representative
+there (or prove a realizability transfer from the outer surrogate to
+true orbits). The gauge-no-carry mutation changes every `V`-row of the
+table (the census feels the carry at every allowance); the
+coefficient-2 ledger mutation fires on every `V ≥ 2` row at the smaller
+populated allowances and can have slack at `F ≥ 14` — the two controls
+separate the two load-bearing mechanisms without overclaiming
+per-cell sensitivity.
+
 ## What would sharpen this
 
 An adversarial walk of the fixed-t candidate proof and of the
 relaxation wall's flat construction (each one page, elementary); the
 `t = 2` closed-form parametrization through the Lemma 6.1 mechanism as
-a sharper base; the ordered-residue MECHANISM behind the growth signal
-(why does the minimum survivor grow — entropy cannot fund it, so what
-does); and the count-vs-F selection-price table (the first measurement
-of obstruction 2's selection price, posed, never landed).
+a sharper base; an adversarial walk of the nonemptiness-threshold
+candidate argument (`evidence/threshold_lemma.md`, one page); and the
+ordered-residue MECHANISM at fixed `F = r_V` — why does the minimum
+survivor grow (entropy cannot fund it), and does any least-representative
+control or outer-to-true-orbit realizability transfer exist — the one
+question the closed selection price leaves standing.

@@ -16,6 +16,27 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.3 — node CONTINUED (process restart) mid-iteration; zero loss; loop resumed at 01-SYNC
+
+The node process was restarted between the mid-iteration state commit
+(a6840137) and the downstream seats; continue-mode cleanup found a
+clean tree (nothing lost) and the node scratch
+(`$NODE_DIR/tmp/survey/`, `prepare_deltas.md`) survived intact —
+re-verified at the resumed seats (reports 518/506/571 lines, weave 12
+entries, src01 SHA256SUMS OK; the workflow run's agent transcripts
+survive in the session store as a recovery path had scratch been
+lost). The resumed 01-SYNC found a quiet inbox; 02-PLAN adopted the
+plan unmodified and annotated its EXECUTION RECORD with a CONTINUE
+EVENT section; 03-SURVEY ran its no-launch verification (one gap: the
+weave manifest's "513 lines" for report 01 was a 5-line under-count,
+corrected in the manifest); 04-EXPERIMENT/05-REVIEW ran as planned.
+Lesson worth carrying: a mid-iteration state commit + an execution
+record in the plan file is exactly what makes a continue cheap — the
+resumed seats re-derived nothing. One false alarm to avoid repeating:
+the corpus-law `tmp/` is the WORKTREE-ROOT scratch, but the node's
+scratch is `$NODE_DIR/tmp/` — a continue check that looks at the wrong
+one reads total loss where there is none.
+
 ## 20.3 — PREPARE seat overran the step boundary: SYNC + PLAN + debt tranche + SURVEY fan-out executed inside the PREPARE session
 
 The 20.3 PREPARE session (harness 19.7) carried the whole front half of

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T11:39:48Z
+updated: 2026-07-30T13:40:30Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -118,17 +118,11 @@ answer.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
 realizing a V-sustainable pd-interval of clock length L bounded below
-by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
-fixed-t rung is candidate-proved: a prefix with exactly t zero letters
-forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
-j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
-by the relaxation wall (every size-aggregation floor from the relaxed
-currency caps at d_V bits; the gap is the congruence phase), so the
-counting face must fund G_V: the ACCEPT census with its ordered-minima
-growth signal, the exact conversion candidates A/B (corrected
-constants), and the factor-vs-prefix bridge as the remaining open
-obstruction.
+by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
+fixed-t rung is candidate-proved; the printed shelf holds no
+antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
+counting face must fund G_V — census growth signal, the exact r_V
+selection threshold, the fixed-F ordered-residue mechanism open.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
