@@ -210,6 +210,61 @@ printed only its header, so the table was empty. `fractal radio messages --json`
 printed `0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID
 arrived, no body was opened, and the KILL/STOP exception was unexercised.
 
+### Completion-pass continuation isolation (40.5)
+
+Before completion work began, `git status` printed “nothing to commit, working
+tree clean” at `f205b0d6c2943c135cd885d8225728af542a36cf`; there was no
+`MERGE_HEAD`, and `git log --merges main.collatz.g0..HEAD` printed no rows.
+`git merge-base HEAD main.collatz.g0` printed
+`cc80536bce517002b68f5ef7319a0ccdbaa940da`, literally matching the first-pass
+base. Both that mission pin and the older, disclosed profile pin resolved as
+commits.
+
+A fresh `git archive` extraction of
+`math/g0_cycles/L618_depth_m_collapse_identity` at the mission pin listed the
+claim directory from committed bytes. `fractal radio subs` printed only its
+header, so the subscription table remained empty.
+`fractal radio messages --json` printed
+`0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID arrived and
+no body was opened.
+
+### Parent-side base movement after the filed verdicts (40.6)
+
+Before the 40.6 plan wrote its seed files, `git status` printed “nothing to
+commit, working tree clean” at `32e44b75e1207fd33935e823b55ef9b4ac1ee4e6`; there
+was no `MERGE_HEAD` or conflict residue.
+`git log --merges cc80536bce517002b68f5ef7319a0ccdbaa940da..HEAD` printed no
+rows, so no merge commit entered this verifier branch after the freeze.
+
+The literal base comparison did move:
+
+```text
+git merge-base HEAD main.collatz.g0
+f205b0d6c2943c135cd885d8225728af542a36cf
+first-pass base
+cc80536bce517002b68f5ef7319a0ccdbaa940da
+```
+
+The direction check was one-way and explicit.
+`git log -1 --format='%H %s' main.collatz.g0` printed parent tip
+`2ee77c2b7e52c98cb87ab7a8b6e3cf353627295d`, whose subject says its PREPARE
+census recorded merged children and trajectories.
+`git merge-base --is-ancestor f205b0d6c2943c135cd885d8225728af542a36cf main.collatz.g0`
+succeeded, while
+`git diff --name-status f205b0d6c2943c135cd885d8225728af542a36cf..HEAD -- report harness`
+printed nothing. Thus the parent integrated this verifier's already-filed
+product through `f205b0d6…`; no parent byte entered this worktree.
+
+All four pre-adjudication verdicts were filed at `f205b0d6…` before that base
+movement: L575, L573, L574, and L618 each read `refuted-as-stated`. Their frozen
+world remains commit `cc80536bce517002b68f5ef7319a0ccdbaa940da`; none relies on
+post-freeze parent state. Both pins still resolved as commits, and a fresh
+`git archive` inventory at the mission pin listed the L575 claim directory.
+`fractal radio subs --json` printed `[]`; `fractal radio messages --json`
+printed `0 unread (0 total; --all shows everything)` and `[]`. The base-move
+finding was sent to the commissioning parent at priority 8 as radio message
+`82E0ED65`; reset versus replacement remained the commissioner's decision.
+
 ## L575 (a) Restatement
 
 For a positive odd Syracuse orbit \[ x\_{i+1}=\\frac{3x_i+1}{2^{a_i}}, \\qquad
