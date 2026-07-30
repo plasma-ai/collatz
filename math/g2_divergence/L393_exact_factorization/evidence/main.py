@@ -27,6 +27,15 @@ What this checks
    distinct up to entry into the terminal cycle at 1 (the
    distinct-values hypothesis of the emptiness argument is real on
    the scanned data).
+5. The clause-(a) cell logic, exhaustively: the four-cell partition
+   (every (tame, finite) axis input lands in exactly one cell), the
+   displayed factorization FLOOR <=> kill(DIV) AND kill(FD) over all
+   16 occupancy masks with FLOOR/kill(DIV)/kill(FD) computed from
+   their definitions, the clause-(b) whole-side identification
+   kill(DIV) <=> (A u B empty) on the masks where (b) holds, and the
+   independence witness: on the A-only mask (1,0,0,0) the displayed
+   equivalence holds by recomputation while the fake-DIV cell is
+   inhabited -- clause (b) is used in neither direction.
 
 Exact integer/Fraction arithmetic in every verdict path; no floats.
 Deterministic. Exit 0 iff all checks pass.
@@ -35,6 +44,7 @@ Runtime: ~1 s (--quick and full identical; the cost is the N = 200
 Terras lift's big-integer orbit).
 """
 
+import itertools
 import sys
 from fractions import Fraction
 
@@ -59,6 +69,44 @@ def odd_points(seed):
         x, _ = syr_step(x)
         points.append(x)
     return points
+
+
+# ---- 5. clause-(a) cell logic: partition, factorization, independence --------
+# Cells over divergent orbits: A = tame & finite-sum, B = tame & infinite-sum,
+# C = escape & finite-sum, D = escape & infinite-sum. An occupancy mask says
+# which cells are inhabited; FLOOR / kill(DIV) / kill(FD) are COMPUTED from
+# their definitions on each mask, never asserted.
+partition_ok = True
+for tame, finite in itertools.product((False, True), repeat=2):
+    cells = (tame and finite, tame and not finite,
+             not tame and finite, not tame and not finite)
+    partition_ok &= sum(cells) == 1
+checker.check("(a) four-cell partition: 4/4 axis inputs land in one cell", partition_ok)
+
+factorization_ok = True
+identification_ok = True
+for a, b, c, d in itertools.product((False, True), repeat=4):
+    floor = not (b or d)          # FLOOR: both divergent-sum cells empty
+    kill_div = not b              # narrow cell definition, repair shape 1
+    kill_fd = not d
+    factorization_ok &= floor == (kill_div and kill_fd)
+    if not a:                     # clause (b) holds on this mask
+        identification_ok &= kill_div == (not (a or b))
+checker.check("(a) FLOOR iff kill(DIV) and kill(FD): 16/16 masks, computed", factorization_ok)
+checker.check("(b) whole-side identification kill(DIV) iff A u B empty, under (b)", identification_ok)
+
+# Independence witness (the repaired attribution's content): on the A-only
+# mask the fake-DIV cell is INHABITED, yet the displayed equivalence holds by
+# the same recomputation -- so clause (b) is used in neither direction.
+# Falsifiable: corrupting any definition above (e.g. floor = not (a or b or d))
+# breaks the 16/16 check at named masks, and a factorization that consumed (b)
+# would fail HERE, where (b) is false.
+a, b, c, d = True, False, False, False
+floor = not (b or d)
+kill_div = not b
+kill_fd = not d
+independence_ok = a and floor and kill_div and kill_fd and floor == (kill_div and kill_fd)
+checker.check("(a) independence witness (1,0,0,0): fake-DIV inhabited, equivalence holds", independence_ok)
 
 
 # ---- 1 + 2. ledger identities, tame-value bound, dip cost --------------------

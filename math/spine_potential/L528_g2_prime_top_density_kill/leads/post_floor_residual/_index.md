@@ -5,14 +5,16 @@ desc: |
   Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
   alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
   statement (tier-0 warrant); the instrument-shape theorem proves the
-  FLOOR-series out is the dyadic-occupancy obligation restated, so
-  the rank sits on forcing NT to fail or forcing non-divergence. NT
-  does not separate the L34 ghost; the twin duty is non-transport.
+  FLOOR-series out is the dyadic-occupancy obligation restated; the
+  mantissa-clock collapse narrows out (ii)'s datum space to the
+  Archimedean stabilization survivor, so the rank sits on forcing
+  non-divergence first, forcing NT to fail second. NT does not
+  separate the L34 ghost; the twin duty is non-transport.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:25:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
@@ -25,8 +27,10 @@ bases, widths 0-6) it checks the door tame clock equals L325(e)'s
 W-tame set elementwise, A = R at odd points with the Syracuse
 cross-representation, and the tame-value bound; on the L34 ghost it
 verifies the exact last-tame-time law floor(W/(log2(3)-1)) at
-widths 0-8. Alignment and separation only; proves nothing about
-divergent orbits.
+widths 0-8; plus the mantissa-clock leg (the two-sided bound
+2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
+orbits, exact, with a dropped-factor negative control). Alignment
+and separation only; proves nothing about divergent orbits.
 
 ***
 
@@ -115,13 +119,70 @@ per-cell currency for it is a notation for the occupancy bound (a
 log-weighted currency inherits the same trap with a log factor). The
 rank accordingly sits on:
 
+- **(iii) force non-divergence**: the direct route, unchanged — now
+  RANKED FIRST: out (ii)'s instrument space is a single named datum
+  (the collapse below), so (iii)'s center-gate value-side lane is the
+  wider opening;
 - **(ii) force NT to fail**: with NT now a theorem on divergent orbits,
   showing H2 forces cofinal tameness on a divergent orbit closes the
   residual by contradicting a theorem the tree holds — the old
   pd-clock-to-tame-clock interface returns AIMED THE OTHER WAY (the
-  same hard 2-adic/Archimedean coupling; not cheap, but the one out
-  whose target is a theorem rather than a bound);
-- **(iii) force non-divergence**: the direct route, unchanged.
+  same hard 2-adic/Archimedean coupling); RANKED SECOND after the
+  datum collapse below: the surviving instruments must consume the
+  Archimedean stabilization datum through an orbit-level law, a single
+  named mechanism rather than a space to search.
+
+## The datum question, narrowed to one survivor
+
+The exact residue datum at a bounded-depth pd cell is word data — at
+every index, d_j = v_2(x_j+1) = d iff the parity block is 1^d 0 iff
+x_j ≡ 2^d − 1 (mod 2^{d+1})
+([[wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1, tier 0, plus
+the definition of v_2) — so residue-coupling proposals die on the
+counting fence with no further argument. Beyond the residues, exactly
+three candidate data existed for a bridge; two are circular by a
+proved two-sided bound. With d_k = v_2(x_k+1), m_k = (x_k+1)/2^{d_k}
+odd, and two times k_0 < k_1 at depths ≤ V, the clock ratio
+A = 3^O/2^{k_1−k_0} and correction P = prod(1 + 1/(3x_j)) over the
+segment satisfy exactly
+
+> 2^{−(V+1)} A ≤ m_{k_1}/m_{k_0} ≤ 2^{V+1} P A
+
+(proof: m_{k_1}/m_{k_0} = ((x_{k_1}+1)/(x_{k_0}+1))·2^{d_{k_0}−d_{k_1}};
+the depth factor lies in [2^{−V}, 2^V]; (x+1)/x ∈ [1,2]; L325's ledger
+gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
+P ≤ P_∞ < ∞
+([[spine_potential/L683_garcia_tal_floor/_index|L683]] tier 1 through
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
+tier 1), so bounded-depth mantissa ratios and the clock agree up to
+the fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
+bounded mantissa ratio" and "infinitely many fixed-width tame times"
+are the same statement up to a width shift of V + 1 + log2 P_∞ — and
+NT (a theorem here) says the second is false. The datum table:
+
+| candidate datum beyond the residues | status |
+|---|---|
+| quantitative bounds on bounded-depth mantissas m_k | dead — the mantissa is the clock up to 2^{V+1}P_∞ |
+| the absolute orbit value | dead — x_{k_1}/x_{k_0} = AP literally |
+| Archimedean stabilization of the least representatives r_N | **the sole survivor** |
+
+The survivor is the height coordinate the counting fence's
+no-free-lunch step already identifies: w is the parity word of a fixed
+nonnegative integer n iff r_N = n for all large N. The one word-level
+mechanism on this ladder for forcing it — consecutive-repetition
+arithmetic
+([[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]])
+— is itself fence-crossed at word level (the law-affordable member c
+on that page), so a bridge must consume the stabilization datum
+through an ORBIT-LEVEL law; the working model is the O(log N / N)
+density pinch on bounded-depth pd times, the one non-word-level law
+that provably cuts every fence word. Fences: the L34 ghost has no
+x+1 depth register and fails the exact odd-step relation at its first
+transition (12 ≠ 13); the twin bound transports at v_2(x−1) with
+P_− = prod(1 − 1/(3x_j)) ≤ 1, but L683 has no twin counterpart, so
+the NT consequence does not transport — no twin kill follows.
+`evidence/mantissa_clock.py` checks the two-sided bound with exact
+Fractions on real orbits, with a dropped-factor mutation tooth.
 
 ## Standing fence: NT does not separate the ghost
 
