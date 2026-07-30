@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T09:36:38Z
+updated: 2026-07-30T11:39:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -84,7 +84,12 @@ unbounded high-clearance episodes, and every positional corpus law
 satisfied, its finite prefixes realized by genuine integer orbits.
 Consequence: a finitisation proof must consume ν(w)-integrality on the
 DIV* ∧ ¬H1(episode-unbounded) word class; RDX-TIF is a second
-Bernstein–Lagarias slice, disjoint from TIF*'s.
+Bernstein–Lagarias slice, disjoint from TIF*'s. The steering lemma
+(frontier-digit identity + two-gap freedom) prescribes one realizer
+digit per cycle inside the class: explicit enemy words with
+non-integer, even 2-adically irrational, realizers at candidate level,
+and the S3 decision-robustness bar — any RDX proof must consume the
+rigid stretches uniformly.
 
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
@@ -117,9 +122,13 @@ by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
 fixed-t rung is candidate-proved: a prefix with exactly t zero letters
 forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
 j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-6.1 is the solved supercritical base case; the two named obstructions
-(t growing linearly on sustainable intervals; the factor-vs-prefix
-bridge) are the lead's open content.
+6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
+by the relaxation wall (every size-aggregation floor from the relaxed
+currency caps at d_V bits; the gap is the congruence phase), so the
+counting face must fund G_V: the ACCEPT census with its ordered-minima
+growth signal, the exact conversion candidates A/B (corrected
+constants), and the factor-vs-prefix bridge as the remaining open
+obstruction.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
