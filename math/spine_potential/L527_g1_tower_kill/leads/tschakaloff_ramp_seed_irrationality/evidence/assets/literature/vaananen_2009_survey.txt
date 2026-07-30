@@ -1,0 +1,1496 @@
+数理解析研究所講究録
+第 1665 巻 2009 年 47-59
+
+47
+
+On arithmetic properties of q-series
+Keijo V\"a\"an\"anen
+University of Oulu, Finland
+
+1
+
+Introduction
+
+In this paper we shall give a survey on recent results on arithmetic properties of qseries. These are values of solutions of q-difference equations, the analogues of differential
+defined by
+equations, where the derivative is replaced by the q-difference operator
+$\Delta_{q}$
+
+$\Delta_{q}f(z)=\frac{f(qz)-f(z)}{qz-z}$
+
+$(q\neq 1)$
+
+.
+
+For example the differential equation $f’(z)=f(z)$ becomes
+$\triangle_{q}f(z)=f(z)$
+
+or
+
+$f(qz)=(1+(q-1)z)f(z)$ .
+
+If $|q|<1$ , then the solution satisfying $f(0)=1$ is
+
+.
+
+$\prod_{j=0}^{\infty}(1+q^{j}(q-1)z)^{-1}$
+
+After replacing $(q-1)z$ by
+
+$z$
+
+we obtain the function
+
+$\exp_{q}(z)=\prod_{j=0}^{\infty}(1+q^{j}z)^{-1}$
+
+$(z\neq-q^{-j}, j=0,1, \ldots)$
+
+.
+
+A similar consideration of $\Delta_{Q}f(z)=f(z)$ with $|Q|>1$ gives the function
+$E_{Q}(z)= \prod_{j=1}^{\infty}(1+\frac{z}{Q^{j}})$
+
+which is connected to $\exp_{q}(z)$ by the relation
+$E_{1/q}(z)\exp_{q}(qz)=1$
+
+.
+
+,
+
+48
+In the following we shall assume that $0<|q|<1$ and denote $Q=q^{-1}$ . As a q-analogue
+of the exponential function we choose the entire function
+
+$E_{Q}(z)= \prod_{j=1}^{\infty}(1+\frac{z}{Q^{j}})=\sum_{n=0}^{\infty}\frac{z^{n}}{\prod_{k=1}^{n}(Q^{k}-1)}$
+
+satisfying $E_{Q}(Qz)=(1+z)E_{Q}(z)$ . By using
+
+$q$
+
+we have
+
+$e_{q}(z)= \prod_{j=1}^{\infty}(1+q^{j}z)=\sum_{n=0}^{\infty}(\prod_{k=1}^{n}\frac{q^{k}}{1-q^{k}})z^{n}=E_{Q}(z)$
+
+.
+
+This function is a special case $M(x)=qx,$ $N(x)=1-qx$ of more general series
+$f_{q}(z)= \sum_{n=0}^{\infty}(\prod_{k=0}^{n-1}R(q^{k}))z^{n}$
+
+,
+
+$R(x)= \frac{M(x)}{N(x)}$
+
+,
+
+(1)
+
+where $M(x)$ and $N(x)$ are polynomials with $N(O)=1$ . This function satisfies a qdifference equation
+
+$Jf(z)=f(qz)$ ,
+
+$\{N(J/q)-zM(J)\}f(z)=N(q^{-1})$ ,
+
+and it has also many other interesting special cases, for example the q-hypergeometric
+series
+,
+$r \Phi s(_{b_{1},..,b_{s}}^{a_{1},..\cdot,a_{f}}|z)=\sum_{n=0}^{\infty}\frac{(a_{1})_{n}.\cdot.\cdot\cdot(a_{r})_{n}}{(b_{1})_{n}\cdot(b_{s})_{n}(q)_{n}}q^{(s+1-r)()_{Z^{n}}}n2$
+
+where $(a)_{0}=1$ , $(a)_{n}=(1-a)\cdots(1-aq^{n-1})$ , $n\geq 1$ .
+.
+In this survey we are mainly interested in q-series obtained as values of different
+already
+excellent
+two
+since
+there
+are
+results
+recent
+mainly
+to
+Our aim is to concentrate
+survey papers by Bundschuh [Bl], [B2] on earlier results of this topic.
+the field of rational numbers, by $K$ an algebraic number field
+We shall denote by
+the ring of integers of $K$ . In particular, if $K$ is an imaginary quadratic field
+and by
+it will be denoted by .
+$f_{q}(z)$
+
+$\mathbb{Q}$
+
+$O_{K}$
+
+$I$
+
+2
+
+Tschakaloff function
+
+Historically the first q-series studied arithmetically are the values of Tschakaloff function
+$T_{q}(z)= \sum_{\mathfrak{n}=0}^{\infty}q(\begin{array}{l}n+12\end{array})$
+
+,
+
+49
+which is closely related to Jacobi’s theta series
+$\theta(q, z)=\sum_{n=-\infty}^{\infty}q^{n^{2}}z^{n}$
+
+.
+
+is the special case $M(x)=qx,$ $N(x)\equiv 1$ of (1). Already in 1921 Tschakaloff
+Clearly
+[Ts] proved using Hermite‘s method the linear independence (over ) of the numbers
+$T_{q}(z)$
+
+$I$
+
+1,
+
+$T_{q}(\alpha_{j})$
+
+,
+
+$j=1,$
+
+$\ldots,$
+
+$m$
+
+,
+
+if $Q\in O_{I}$ (or more generally is nearly an integer meaning that in absolute values the
+satisfy
+denominator is small in comparision to the nominator) and
+$l|$
+
+$\dagger 1$
+
+$\alpha_{j}\in I^{*}$
+
+$\frac{\alpha_{i}}{\alpha_{j}}\not\in q^{Z}$
+
+if
+
+,
+
+$i\neq j$
+
+.
+
+$(\alpha)$
+
+In 1949 Skolem [Sk] did the same, by using more arithmetic Hilbert’s method, for the
+numbers
+,
+1,
+$m;i=0,1,$
+$j=1,$
+$T_{q}^{(i)}(\alpha_{j}))$
+
+$\ldots$
+
+$\ldots,$
+
+when is replaced by Q.
+By a quantitative form of linear independence we mean a linear independence measure
+, which is a lower bound of the form
+,
+of linearly independent numbers 1,
+$I$
+
+$\beta_{1},$
+
+$\ldots$
+
+$\beta_{m}$
+
+$|h_{0}+h_{1}\beta_{1}+\cdots+h_{m}\beta_{m}|>H^{-\mu}$
+
+with $H= \max|h_{j}|$ large enough, say $H\geq H_{0}$ . By Dirichlet’s box
+for all
+principle we know that $\mu\geq m$ for real numbers . If we consider linear independence
+and $H$ is replaced by the absolute height of defined on p. 5.
+over $K$ , then
+A quantitative form of Tschakaloff’s result was given in [BS], and of Skolem’s result
+in [Kal] and [VWl], see also [VW2] for p-adic case and [KSV] for more general $K$ . In
+these results the measures are rather sharp and is about twice the best possible value.
+We note that in all these results is assumed to be nearly an integer, but one naturally
+conjectures that this assumption should not be needed.
+,
+is an interesting open problem. In the special case
+The transcendence of
+all
+, the transcendence follows from the famous results of Nesterenko [Ne2] for
+and theta series, for further
+algebraic
+$0<|q|<1$ , by using the connection of
+the only result in this direction is by
+applications of [Ne2] see [DNNS]. For general
+both of the numbers
+B\’ezivin [B\’ez2], who proved that for a nearly integer
+[Cho].
+field,
+also
+see
+quadratic
+number
+a
+belong
+to
+and
+cannot
+is
+with different integers
+The first approach to the linear independence of
+is
+given in [AV4]. This is essentially improved recently in [VZ3], where following result
+proved by using a new scaling argument.
+$\underline{h}\in \mathbb{Z}^{m+1}$
+
+$\beta_{j}$
+
+$\underline{h}\in K^{m+1}$
+
+$\underline{h}$
+
+$\mu$
+
+$Q$
+
+$\alpha=q^{k}$
+
+$T_{q}(\alpha)$
+
+$k\in \mathbb{Z}$
+
+$T_{q}(z)$
+
+$q,$
+
+$\alpha$
+
+$Q\in \mathbb{Q}^{*}$
+
+$\alpha\neq 0$
+
+$T_{q}(\alpha)$
+
+$T_{q:}(\alpha)$
+
+$q_{i}$
+
+50
+and let
+Theorem 1 ([VZ3]). Assume that
+such that all the numbers
+for $i\neq j$ are irrational.
+rationals, then the numbers
+1,
+$Q\in \mathbb{Z}\backslash \{0,$ $\pm 1\}$
+
+$t_{1},$
+
+$\sqrt{t_{i}}/t_{j}$
+
+$T_{q^{c_{1}}}(\beta_{1}),$
+
+$\ldots,$
+
+$t_{d}$
+
+$\ldots,$
+
+If
+
+be positive integers
+$\beta_{d}$
+
+$\beta_{1},$
+
+$\ldots,$
+
+are nonzero
+
+$T_{q^{\ell_{d}}}(\beta_{d})$
+
+are linearly independent over Q.
+$i\neq j$ , are
+The case $d=2$ is considered in [VZ2]. If some of the numbers
+and .
+rationals, then we need extra assumptions on multiplicative independence of
+independent
+if
+linearly
+are
+and
+For example the numbers 1,
+and are multiplicatively independent.
+These results imply also linear independence of the values of theta series.
+$\sqrt{t_{i}/t_{j}},$
+
+$\beta_{\dot{t}}$
+
+$T_{q}(\beta),$ $T_{q^{2}}(\beta)$
+
+$q$
+
+$\beta\in \mathbb{Q}^{*}$
+
+$T_{q^{4}}(\beta)$
+
+$q$
+
+Theorem 2 ([VZ3]). Let
+be distinct. Then the numbers
+
+$\beta\in \mathbb{Q}^{*}$
+
+1,
+
+and
+
+$q$
+
+be multiplicatively independent, and let
+
+$t_{1},$
+
+$\ldots$
+
+,
+
+$t_{d}$
+
+$\theta(q^{t_{d}}, \beta)$
+
+$\theta(q^{t_{1}}, \beta),$
+
+$\ldots,$
+
+are linearly independent over Q.
+
+3
+
+Results by using ideas of Siegel’s method
+
+Let us first note a useful connection between some functions $f_{q}(z)$ in (1) and the function
+$g(z)=g(z, \alpha)=\sum_{n=0}^{\infty}\frac{q^{s(\begin{array}{l}n+12\end{array})s\mathfrak{n}}}{a(qz)\cdots a(q^{n}z)}\alpha^{n}$
+
+,
+
+(2)
+
+where $a(z)$ is a polynomial satisfying $a(O)=1$ . This function $g(z)$ is defined for all
+satisfying $a(q^{k}z)\neq 0,$ $k=1,2,$ , and it satisfies a Poincar\’e type functional equation
+
+$z$
+
+$\ldots$
+
+$\alpha(qz)^{s}g(qz)=a(qz)f(z)-a(qz)$
+
+Clearly we have a connection
+$g(1, \alpha)=f(\alpha)$
+
+.
+(3)
+
+,
+
+where $f(z)=f_{q}(z)$ with $M(x)=(qx)^{s}$ and $N(x)=a(qx)$ , more precisely
+$f(z)= \sum_{n=0}^{\infty}\frac{q^{s.(\begin{array}{l}n+12\end{array})}}{a(q)\cdot\cdot a(q^{n})}z^{n}$
+
+.
+
+(4)
+
+This suggests to study the solutions of a system of functional equations
+$\overline{y}(qz)=A(z)\overline{y}(z)+\overline{B}(z)$
+
+,
+
+(5)
+
+51
+are rational
+where the elements of the matrix $A(z)$ and the components of the vector
+functions.
+The arithmetic properties of E-and G-function solutions of the system of differential
+equations corresponding to (5) are successfully studied by Siegel’s method (see e.g. [Sh]),
+and therefore it is natural to try to apply the ideas of this method also to the consideration
+of (5). The key result in the analytic part of this method is Shidlovskii’s lemma, and in
+AMV] an analogue of this result is given for the system (5) if $A(z)$ is nonsingular,
+and independently by Bertrand [Be], see also [AVl] for some special cases. To get the
+arithmetic part to work we use in [AMV] Pad\’e-type approximations of the second kind
+constructed by Siegel’s lemma together with Chudnovsky’s [Ch] ideas for G- function
+considerations, and restrict our studies to the special case of (5), namely to
+$\overline{B}(z)$
+
+$[$
+
+$z^{s}\overline{y}(qz)=a(z)C\overline{y}(z)+\overline{b}(z)$
+
+(6)
+
+,
+
+where is a positive integer, $C$ is a nonsingular constant matrix with elements from $K$ ,
+$a(z)$ and the components
+belong to $K[z],$ $a(O)=1,$ $t=\deg a(z)\leq s$ and
+of
+$s$
+
+$b_{i}(z)$
+
+$\deg b_{i}(z)\leq s$
+
+$\overline{b}(z)$
+
+.
+
+To state the main result of [AMV] we introduce some notations. Let $d=[K:\mathbb{Q}]$ ,
+by
+, and define the (absolute) height of
+
+$d_{w}=[K_{w} :
+
+$\alpha\in K^{*}$
+
+\mathbb{Q}_{w}]$
+
+$h( \alpha)=\prod_{w}\max\{1, |\alpha|_{w}^{d_{w}/d}\}$
+
+,
+
+where the product is over all places of $K$ and the valuations
+,
+usual way. Furthermore, for nonzero
+
+are normalized in the
+
+$|\cdot|_{w}$
+
+$\overline{l}=(l_{1}, \ldots, l_{m})\in K^{m}$
+
+$h( \overline{l})=\prod_{w}\max\{1, |\overline{l}|_{w^{w}}^{d/d}\}$
+
+,
+
+$| \overline{l}|_{w}=\max\{|l_{i}|_{w}\}$
+
+.
+
+We now fix a place of $K$ and assume that $q\in K^{*}$ satisfies $|q|_{v}<1$ . Then (6) has
+converging in some neighbourhood of the origin and by
+a unique analytic solution
+using (6) this can be continued to any $z\in K_{v}$ satisfying $a(zq^{k})\neq 0,$ $k=0,1,$ .By
+defining
+$v$
+
+$\overline{f}(z)$
+
+$\ldots$
+
+$\lambda=\lambda(v, q)=\frac{d\log h(q)}{d_{v}\log|q|_{v}}$
+
+$(\leq-1, =-\lambda(v, Q))$
+
+we can state the following result for the components
+
+$f_{i}(z)$
+
+of
+
+$\overline{f}(z)$
+
+.
+
+, $f_{m}(z)$ are linearly indeTheorem 3 ([AMV]). Assume that the functions 1, $f_{1}(z),$
+. There exists an
+$k=0,1,$
+satisfy
+pendent over $K(z)$ , and let
+$(\in
+K_{v})$
+$\Lambda>1$
+are linearly
+,
+such that the numbers 1,
+effective constant
+, there exists a
+independent over $K$ , if -A $<\lambda\leq-1$ . Moreover, for a given
+such that
+positive constant $H_{0}=H_{0}((6))\epsilon,$
+$\ldots$
+
+$\alpha\in K^{*}$
+
+$a(\alpha q^{k})\neq 0,$
+$f_{1}(\alpha),$
+
+$\ldots$
+
+$\ldots$
+
+$f_{m}(\alpha)$
+
+$\epsilon>0$
+
+$\alpha)$
+
+$|l_{0}+l_{1}f_{1}(\alpha)+\cdots+l_{m}f_{m}(\alpha)|_{v}>H^{-\mu-\epsilon}$
+
+for all
+
+$\overline{l}\in K^{m+1},\overline{l}\neq\overline{0}$
+
+, where $H= \max\{h(\overline{l}), H_{0}\}$ and
+
+$\mu=\frac{d\Lambda}{d_{w}(\Lambda+\lambda)}$
+
+.
+
+52
+Remarks.
+
+1 The constant
+$)$
+
+$H_{0}$
+
+above is not effective in general.
+
+2 In many important cases $\lambda=-1$ (see [AMV]), and in this case
+$)$
+
+$\mu\leq\frac{d}{d_{v}}\frac{8m}{8m-1}(8sm^{2}+(s+4)m+\frac{s}{3}+2)=\mathcal{O}(m^{2})$
+
+.
+
+is nearly an
+3 Generally the condition -A $<\lambda\leq-1$ corresponds the condition
+integer“ of the rational case. It restricts the possible values of and an improvement
+removing this would be important.
+The irrationality of the values of $g(z)$ satisfying a Poincar\’e type functional equation
+and was proved in [Dl] and a quantitative
+$z^{s}g(qz)=a(z)g(z)+b(z)$ with polynomials
+measure with applications using (3) in [AKVI], [AKV2] and $|AKV3]$ . The special case
+was
+was considered in [Vl] and a measure
+of (6) with diagonal matrix
+$|VZ1]$
+.
+in
+to
+cases
+obtained, and this was improved in certain
+We now give an application of (3) and Theorem 3, for the details see [AMV]. Let
+and define
+,
+$\uparrow|Q$
+
+$)$
+
+$q$
+
+$b$
+
+$a$
+
+$\mu=\mathcal{O}(m^{3})$
+
+$C$
+
+$\mu=\mathcal{O}(m^{2})$
+
+$\alpha_{1},$
+
+$\ldots$
+
+$\alpha_{m}\in K^{*}$
+
+$f_{j\mu\nu}(z)= \sum_{n=0}^{\infty}\frac{q^{s(\begin{array}{l}n+12\end{array})}}{a(qz)\cdots a(q^{n}z)}n^{\nu}(q^{\mu}\alpha_{j})^{n}$
+
+,
+
+, . These functions satisfy a system of
+$s-1;\nu=0,1,$
+$m;\mu=0,1,$
+$j=1,$
+functional equations of type (6) and are together with 1 linearly independent over $K(z)$
+for all and
+is satisfied and in the case $\deg a(z)=s$ also
+if the condition
+, where
+is the leading coefficient of $a(z)$ . Thus Theorem 3 can be applied
+$n=s,$ $s+1,$
+and with (3) we get the following result on the values of
+$l$
+
+$\ldots$
+
+$\ldots,$
+
+$\ldots,$
+
+$i$
+
+$\alpha_{i}q^{n}\neq a_{s}$
+
+$(\alpha)$
+
+$a_{s}$
+
+$\ldots$
+
+$\phi_{\mu\nu}(z)=\sum_{n=0}^{\infty}\frac{q^{s(\begin{array}{l}n+12\end{array})}n^{\nu}}{a(q)\cdots a(q^{n})}(q^{\mu}z)^{n}$
+
+$\mu=0,1,$ $\ldots,$ $s-1;\nu=0,1,$
+
+$\ldots$
+
+,
+
+.
+
+satisfy the above conditions and assume that
+Theorem 4 ([AMV]). Let
+$a(q^{k})\neq 0$ ,
+. Then there enists a $\Lambda>1$ such that the numbers
+$k=1,2,$
+, , are linearly independent over
+$(\in K_{v})$ ,
+, $s-1;\nu=0,1,$
+$m;\mu=0,1,$
+$j=1,$
+$K$ ,
+if -A $<\lambda\leq-1$ . Further, the measure of Theorem 3 holds true for these numbers
+with $m$ replaced by $M=ms(l+1)$ .
+$\alpha_{1},$
+
+$\ldots,$
+
+$\alpha_{m}$
+
+$1,$
+
+$\phi_{\mu\nu}(\alpha_{j})$
+
+$\ldots$
+
+$l$
+
+$\ldots$
+
+$\ldots,$
+
+$\ldots$
+
+, q-exponential funcIn particular Theorem 4 applies to the Tschakaloff function
+$s=1,$ $a(z)\equiv 1$ ;
+choices
+by
+the
+using
+and a q-analogue of the Bessel function
+tion
+,
+$s=1,$ $a(z)=1-z;s=2,$ $a(z)=(1-z)^{2}$ , respectively. For the numbers 1,
+with $M=m(l+1)$ . In the case
+, it gives a measure
+$m;\nu=0,1,$
+$j=1,$
+$T_{q}(z)$
+
+$e_{q}(z)$
+
+$e_{q}^{(\nu)}(\alpha_{j})$
+
+$l$
+
+$\ldots,$
+
+$\ldots$
+
+$\mathcal{O}(M^{2})$
+
+53
+in [M2] by using explicit
+$l=0$ (no derivatives) this is very recently improved to
+Pad\’e approximation construction and (3).
+In the special case $t=\deg a(z)<s,$ $a(z)=(1-b_{1}z)\cdots(1-b_{t}z)$ , $b_{i}\in K^{*}$ , Stihl
+St] proved Theorem 4 in the archimedean case without the derivatives, if $K=\mathbb{Q}$ or ,
+Katsurada [Ka2] did the same with derivatives, and the case of general $K$ and is studied
+in [SV]. All these works use explicit Pad\’e approximations of the second kind and in the
+$\mathcal{O}(m)$
+
+$I$
+
+$|$
+
+$v$
+
+in Theorem 4.
+obtained there is better than
+In the general case $t\leq s,$ $a(z)\in K[z]$ Theorem 4 with $l=0$ and without powers
+in the case
+. The qualitative part without powers
+is proved in [Vl] with
+or follows already from the paper of B\’ezivin [B\’ezl], where a completely different
+method is used.
+
+measure
+
+$\mu=\mathcal{O}(M^{2})$
+
+$\mu=\mathcal{O}(M)$
+
+$q^{\mu}$
+
+$\mu=\mathcal{O}(m^{3})$
+
+$I$
+
+$K=\mathbb{Q}$
+
+4
+
+$q^{\mu}$
+
+Results by B\’ezivin’s method
+
+In 1988 B\’ezivin [B\’ezl] studied the function
+
+$\phi(z)=\sum_{n=0}^{\infty}\frac{z^{n}}{\prod_{k=0}^{n}A(k)}$
+
+,
+
+where $\{A(n)\}$ is a linear recurrence sequence of the form
+$A(n)=\lambda_{1}\theta_{1}^{n}+\cdots+\lambda_{h}\theta_{h}^{n}$
+
+$\theta_{h}$
+
+$\theta_{1},$
+
+$\ldots,$
+
+are nonzero algebraic integers and
+
+Assuming that $A(n)\in I^{*},$
+B\’ezivin proved the following result, where
+.
+by
+
+,
+
+$n=0,1,$
+
+$\ldots$
+
+,
+
+$\lambda_{1},$
+
+,
+
+are nonzero algebraic numbers.
+
+,
+and $1=\theta_{h}<|\theta_{h-1}|$ if
+denotes the multiplicative group generated
+
+$|\theta_{1}|>|\theta_{2}|\geq\cdots\geq|\theta_{h}|\geq 1$
+
+$G$
+
+$\lambda_{h}$
+
+$\ldots$
+
+,
+
+$|\theta_{h}|=1$
+
+$\theta_{h}$
+
+$\theta_{1},$
+
+$\ldots,$
+
+Theorem 5 ([B\’ezl]). The numbers
+1,
+
+$\phi^{(\nu)}(\alpha_{j})$
+
+,
+
+are linearly independent over , if
+.
+$I$
+
+$j=1,$
+$\alpha_{j}\in I^{*}$
+
+$\ldots,$
+
+$m;\nu=0,1,$
+
+satisfy
+
+$l$
+
+$\ldots,$
+
+$\alpha_{i}/\alpha_{j}\not\in G$
+
+,
+
+for
+
+$i\neq j$
+
+, and in the case
+
+$\theta_{h}=1\lambda_{h}\alpha_{j}^{-1}\not\in G$
+
+On noting that
+$\sum_{n=0}^{\infty}\frac{q^{s.(\begin{array}{l}n+12\end{array})}}{a(q)\cdot\cdot a(q^{n})}z^{n}=\sum_{n=0}^{\infty}\frac{z^{n}}{p(Q)\cdots p(Q^{n})}$
+
+where $p(x)=x^{s}a( \frac{1}{x})$ , we get linear independence of 1,
+integer in
+such that $|Q|>1$ .
+$I$
+
+$\varphi_{0\nu}(\alpha_{j})$
+
+,
+
+in Theorem 4, if
+
+$Q$
+
+is an
+
+54
+Let us now introduce a generalized linear independence. Assume that
+for all $w\in M$ , a finite set of places of
+are functions defined at $\alpha\in K$ with
+$K$ . We say that
+are linearly independent over $K$ with respect to $M$ , if
+$\phi_{1}(z),$
+
+$\ldots,$
+
+$\phi_{m}(z)$
+
+$\phi_{j}(\alpha)\in K_{w}$
+
+$\phi_{1}(\alpha),$
+
+$\ldots,$
+
+$\phi_{m}(\alpha)$
+
+$a_{1}\phi_{1}(\alpha)+’\cdot\cdot+a_{m}\phi_{m}(\alpha)=0$
+
+,
+
+$\overline{a}=(a_{1}, \ldots, a_{m})\in K^{m}$
+
+,
+
+. Clearly we have usual linear independence over $K$ ,
+for all $w\in M$ implies
+in
+if $M$ is a set of one place.
+B\’ezivin [B\’ezl] proved in fact linear independence of the numbers 1,
+over $K$
+$K$
+Andr\’e
+[An] proved this kind of
+with respect to the set of all infinite places of . In 2000
+result for
+and
+when $M=\{w||q|_{w}<1\}$ . The methods used in these proofs
+are based on rationality criterion of Borel and Dwork type, see [Am]. Recently in a joint
+work with Amou [AV3] we generalized Theorem 5 for algebraic (not necessarily integers),
+again by using Borel-Dwork rationality criterion. As a corollary we obtain the linear
+independence over $K$ of the numbers in Theorem 4 with respect to $M=\{w||q|_{w}<1\}$ .
+In particular, if $Q$ is a Pisot number, then these numbers are linearly independent over
+$K$ . We also have analogous results for more general series
+$\overline{a}=\overline{0}$
+
+$K_{w}$
+
+$\phi^{(\nu)}(\alpha_{j})$
+
+$T_{q}(\alpha_{j})$
+
+$e_{q}(\alpha_{j}))$
+
+$\theta_{i}$
+
+$F(z)=1+ \sum_{\mathfrak{n}=1}^{\infty}\frac{z^{n}}{\prod_{k=1}^{n}p(Q_{1}^{k},\ldots,Q_{r}^{k})}$
+
+,
+
+are multiplicatively independent elements of
+where $p\in K[x_{1}, \ldots, x_{r}]$ and
+.
+To give a brief sketch of the main idea of these proofs we define for formal power series
+$Q_{1},$
+
+$\ldots,$
+
+$K^{*}$
+
+$Q_{f}$
+
+$g(z)= \sum_{n=0}^{\infty}c_{n}z^{n}\in K[[z]]$
+
+the operation
+$g^{*}(z)= \sum_{n=0}^{\infty}B(n)c_{n}z^{n}$
+
+Then for any
+
+,
+
+$B(n)= \prod_{k=0}^{n}A(k)$
+
+.
+
+$\alpha\in K^{*}$
+
+$(zg( \alpha z))^{*}=z\sum_{1=1}^{h}\lambda_{i}\theta_{i}g^{*}(\alpha\theta_{i}z)$
+
+,
+
+and
+$\phi\cdot(\alpha z)=\frac{1}{1-\alpha z}$
+
+.
+
+Assuming now
+$a_{0}+ \sum_{j=1}^{m}a_{j}\phi(\alpha_{j})=0$
+
+,
+
+$\overline{a}\in K^{m+1},\overline{a}\neq\overline{0}$
+
+,
+
+55
+in
+
+$K_{w}$
+
+for all $w \in M=\{w|\max_{i}\{|\theta_{i}|_{w}>1\}\}$ we define
+
+$F(z)=a_{0}+ \sum_{j=1}^{m}a_{j}\phi(\alpha_{j}z)$
+
+,
+
+$G(z)= \frac{F(z)}{z-1}$
+
+.
+
+The Borel-Dwork rationality criterion can be applied to show that $G^{*}(z)$ is a rational
+function, say $G^{*}(z)=C(z)/D(z)$ . By using the above properties of -operation we now
+have
+$*$
+
+$F^{*}(z)=z \sum_{i=1}^{h}\lambda_{i}\theta_{i}\frac{C(\theta_{1}z)}{D(\theta_{i}z)}-\frac{C(z)}{D(z)}$
+
+.
+
+Then a careful consideration of the poles gives a contradiction,
+
+5
+
+Other functions
+
+$f_{q}(z)$
+
+The above results belong essentially to the case $M(x)=x^{s},$ $\deg N(x)\leq s$ of (1).
+Some other cases are considered for example in [AM], $[BoZ]$ , [CZ], [Chi], [Ml] and [MV2].
+Often these results say that at least a certain amount of the given numbers are linearly
+independent. One of the most general results of this type is a recent work of Bundschuh
+[B3], where he considers linear independence of certain values of the infinite product
+$F_{0}(z)= \prod_{j=0}^{\infty}M(zq^{mj})$
+
+and the series
+$F_{h}(z)= \sum_{j=0}^{\infty}q^{hmj}\prod_{i=0}^{j-1}M(zq^{mi})$
+
+,
+
+$|q|<1,$ $M\in I[x]$ with $M(0)=1$ is of exact degree , and $m,$ $h\in$ N.
+where
+Clearly this is essentially the case $N(x)\equiv 1$ of (1). Very recently the results of [B3] were
+slightly generalized and improved in [BV4], where we proved the following result.
+$l$
+
+$Q\in \mathcal{O}_{I},$
+
+Theorem 6 ([BV4]). Assume that
+solution of
+
+$q$
+
+is as above and
+
+$G$
+
+is an entire transcendental
+
+$G(Q^{m}z)=R_{0}(z)G(z)+R_{1}(z)$
+
+$R_{1}\in I[z]$ such that $G(O)=1$
+with
+if $R_{1}(0)=0$ , and $R_{4}(0)\in q^{N}$ if $R_{1}(0)\neq 0$ .
+satisfy the condition
+Let
+for every $k\geq m$ . Then, for every real
+number $\delta\in[0,1]$ satisfying
+$R_{0},$
+
+$\alpha\in I^{*}$
+
+$R_{4}(\alpha q^{k})\neq 0$
+
+$(m+1)^{2}>(1-\delta)2l(m+1)+\delta^{2}l^{2}m$ ,
+
+$l=\deg R_{0}$ ,
+
+56
+the dimension estimate
+$\dim_{I}\{I+\sum_{\mu=0}^{m-1}$ $I$ $G( \alpha
+
+q^{\mu})\}\geq\frac{(m+1)^{2}+l(m+2)-2(1-\delta)l(m+1)}{l(m+2+\delta^{2}lm)}$
+
+holds.
+The proof of Theorem 6 uses explicit approximation constructions and Nesterenko’s
+dimension estimate. Note that the above $F_{h}(z)$ are special cases, where $R_{0}(z)=$
+$q^{-hm}M(q^{m}z)$ and $R_{1}(z)=1-\delta_{h,0}$ (
+is the Kronecker symbol). Theorem 6 gives a
+nontrivial lower bound for the dimension if $m\geq 2l-2$ . Asymptotically, for fixed and
+$marrow\infty$ , the best value $m/l$ is obtained with $\delta=0$ .
+In the case $l=1$ [B3] gives nearly the best possible value $m$ for the dimension. In
+this case the results of AMV] can be used to prove that the dimension is maximal $m+1$ ,
+see V2].
+One further interesting class of functions under active studies recently are the functions
+connected to the special case $N(x)=M(qx)$ of $f_{q}(x)$ in (1). The q-logarithmic function
+$[Ne1|$
+
+$\delta_{h,0}$
+
+$l$
+
+$[$
+
+$[$
+
+$l_{q}(z)= \log_{q}(1-z)=\sum_{n=1}^{\infty}\frac{q^{n}z^{n}}{1-q^{n}}=z\sum_{n=1}^{\infty}\frac{q^{n}}{1-q^{n_{Z}}}$
+
+$(|z|<|Q|)$
+
+is the main example of such functions. Since
+$z \frac{e_{q}’(z)}{e_{q}(z)}=-l_{q}(-z)$
+
+,
+
+$|\alpha|<|Q|$ , follows already
+and
+with
+the irrationality of
+from [B\’ezl]. After that there are several quantitative refinements of this result, see e.g.
+[Bol], [BVl] and [MVl]. The best known bound is given in [MVZ].
+$Q\in \mathbb{Z}\backslash \{0, \pm 1\}$
+
+$l_{q}(\alpha)$
+
+Theorem 7 ([MVZ]). Let
+the irrationality exponent of
+
+$Q\in \mathbb{Z}\backslash \{0, \pm 1\}$
+
+$l_{q}(\alpha)$
+
+$\alpha\in \mathbb{Q}^{*},$
+
+and
+
+$\alpha\in \mathbb{Q}^{*}$
+
+be such that
+
+,7633... .
+
+As usual the irrationality exponent of a real irrational number
+
+the inequality
+
+$l_{q}(z)$
+
+$\gamma$
+
+is defined by
+
+$| \gamma-\frac{a}{b}|\leq b^{-c}$
+
+has only finitely many solutions
+Interesting special values of
+
+. Then
+
+satisfies
+$\mu(l_{q}(\alpha))\leq 3$
+
+$\mu(\gamma)=\inf\{c\in \mathbb{R}|$
+
+$|\alpha|<|Q|$
+
+$(a, b)\in \mathbb{Z}\cross \mathbb{N}\}$
+
+.
+
+are
+
+$l_{q}(1)= \sum_{n=1}^{\infty}\frac{q^{n}}{1-q^{n}}=\zeta_{q}(1)$
+
+and
+
+$l_{q}(-1)= \sum_{n=1}^{\infty}\frac{(-q)^{n}}{1-q^{n}}=\log_{q}2$
+
+,
+
+57
+the q-analogs of the harmonic series
+and , namely
+q-analogs of
+$\zeta(2)$
+
+$\zeta(1)$
+
+and log2. In particular, these numbers and the
+
+$\pi$
+
+$l_{q}’(1)= \sum_{n=1}^{\infty}\frac{q^{n}}{(1-q^{n})^{2}}=(_{q}(2)$
+
+and
+
+$\pi_{q}=1+4\sum_{n=1}^{\infty}\frac{(-1)^{n-1}q^{2n-1}}{1-q^{2n-1}}$
+
+,
+
+and some related numbers have been intensively studied recently, see [ATa], [Ass], [Bol],
+[BV2], [BV3], [BZl], [BZ2], [MVZ], [Ta], [Zl], [Z2], [Z3], [Z4]. Best estimates for irrationality exponents are
+,9383...,
+$\mu(\zeta_{q}(2))\leq 4$ ,0786... ,
+
+,4649...,
+,5037...
+
+$\mu(\zeta_{q}(1))\leq 2$
+
+$\mu(\log_{q}2)\leq 2$
+
+$\mu(\pi_{q})\leq 6$
+
+is closely connected
+given in [MVZ], [Z3], [Z2] and [BZ2], respectively. Note that also
+equals $il_{q^{2}}(-1)-$
+, namely the series in the definition of
+to the special values of
+. In the proofs of these results there are different ways to construct the needed
+approximation forms, but a common feature of all these proofs is a very careful and
+delicate arithmetic consideration of denominators by using the properties of cyclotomic
+polynomials. It is just at this point where one gets advantage in considering the points
+$\alpha=\pm 1$
+instead of general .
+follows from Nesterenko’s [Ne2]
+and
+We note that even the trancendence of
+is still
+and
+of
+,
+the
+transcendence
+but
+algebraic
+$0<|q|<1$
+results for all
+an open question. Furthermore, we refer to $[KrRZ]$ and [P] for studies on q-analogs of
+more general -values.
+not much is
+Concerning the question on linear independence of the values of
+proved
+who
+for $Q\in$
+[Ta],
+known. The first result in this direction is given by Tachiya
+of each of the following sets:
+the linear independence over
+$\pi_{q}$
+
+$l_{q}(z)$
+
+$\pi_{q}$
+
+$il_{q}(i)$
+
+$\alpha$
+
+$\zeta_{q}(2)$
+
+$\pi_{q}$
+
+$\zeta_{q}(1)$
+
+$\log_{q}2$
+
+$q,$
+
+$\zeta$
+
+$l_{q}(z)$
+
+$I$
+
+$\mathbb{Z}\backslash \{0, \pm 1\}$
+
+1, $l_{q}(1),$ $l_{q}(-1)$ $(or 1, \zeta_{q}(1), \log_{q}2)$ ;
+;
+1, $l_{q}(1),$
+$(or 1, \zeta_{q}(1), \zeta_{q}(2))$ .
+1, $l_{q}(1),$
+$l_{q^{2}}(1)$
+
+$l_{q}’(1)$
+
+The quantitative refinement of this result is given in [BV2] and [Z4] with linear independence measure $\mu=14$ , 8369..., and for general $K$ in [BV3].
+One of the most interesting and important problems in this field is certainly the
+question on linear independence of
+
+1,
+
+$l_{q}^{(\nu)}(\alpha_{j})$
+
+,
+
+$j=1,$
+
+$\ldots,$
+
+$m;\nu=0,1,$
+
+$l$
+
+$\ldots,$
+
+,
+
+satisfying
+(or even more general ) and
+with
+Even some partial progress in this question would be of great interest.
+$Q\in \mathbb{Z}\backslash \{0, \pm 1\}$
+
+$Q$
+
+$\alpha_{j}\in \mathbb{Q}^{*}$
+
+$(\alpha)$
+
+and $|\alpha_{j}|<Q$ .
+
+Aknowledgement. The author is grateful to Masaaki Amou for careful reading of the
+manuscript and useful comments improving it.
+
+58
+
+References
+$[ATa]KAmanoMath$ and Y.Tachiya, On the irrationality measure for certain series, to appear in Monatsh.
+
+Am Y. Amice, Les nombres p-adiques, Presses Universitaire de France, collection SUP14, Paris, 1975.
+AKVI] M. Amou, M. Katsurada and K. V\"a\"an\"anen, Acta Arith. XCIX. 4 (2001), 389-407.
+[AKV2] M. Amou, M. Katsurada and K. V\"a\"an\"anen, in: Number Theory $||Proc$ . of the Turku Symposium
+on Number Theory in memory of Kustaa Inkeri , Matti Jutila and Tauno Mets\"ankyl\"a (Eds.), Walter
+de Gryuter, Berlin, New York (2001), 5-17.
+AKV3] M. Amou, M. Katsurada and K. V\"a\"an\"anen, in: Analytic Number Theory, the joint Proceedings
+of the China-Japan Number Theory Conference, C. Jia and K. Matsumoto (Eds.), Kluwer, Dordrecht
+2002), 17-25.
+[AM] M. Amou and T. Matala-aho, in Number theoretic methods (Iizuka, 2001), Dev. Math., 8, Kluwer
+Acad. Publ., Dordrecht, 2002, 15-29.
+AMV M. Amou, T. Matala-aho and K. V\"a\"an\"anen, Acta Arith. 127 (4) (2007), 309-335.
+AVl M. Amou and K. V\"a\"an\"anen, Aequationes Math. 65 (2003), 93-101.
+AV2 M. Amou and K. V\"aan\"anen, J. of Number Theory 96 (2002), 89-104.
+[AV3] M. Amou and K. Va\"an\"anen, The Ramanujan J. 9 (3) (2005), 317-339.
+AV4 M. Amou and K. V 五五 nanen, Monatsh. Math. 144 2005 , 1-11.
+An] Y. Andr6, Ann. of Math. 151 (2000), 741-756.
+Ass Van Assche, The Rmanujan J. 5 (2001), 295-310.
+(Be] D. Bertrand, Multiplicity estimates for q-difference operators, in: Diophantine Geometry, Scuola
+Norm. Sup. Pisa, to appear.
+B\’ezl] J.-P. B\’ezivin, Manuscripta Math. 6 (1988), 103-129.
+B\’ez2 J.-P. B\’ezivin, Math. Nachr. 190 (1998), 31-42.
+Bol P. B. Borwein, J. Number Theory 37 (1991), 253-259.
+Bo2 P. B. Borwein, Math. Proc. Cambridge Philos. Soc. 112 (1992), 141-146.
+$[BoZ|$ P. B. Borwein and P. Zhou, in: Approximation Theory IX, Vol. 1, Innov. Appl. Math., Vanderbilt
+Univ. Press, Nashville, TN, 1998, 51-58.
+. of the Turku Symposium on Number Theory in memory
+Bl] P. Bundschuh, in: Number Theory
+of Kustaa Inkeri“, Matti Jutila and Tauno Mets\"ankyl\"a (Eds.), Walter de Gryuter, Berlin, New York
+(2001), 25-42.
+[B2] P. Bundschuh, in: Analytic number theory-expectations for the 21st century, Surikaiseki-kenkyusho
+Kokyuroku 1219 (2001), 110-121.
+[B3] P. Bundschuh, Int. J. Number Theory 4 (2008), 1-19.
+[BS] P. Bundschuh and I. Shiokawa, Results Math. 7 (1984), 130-144.
+[BVl] P. Bundschuh and K. V\"a\"an\"anen, Compositio Mathematica 91 (1994), 175-199.
+BV2 P. Bundschuh and K. V 五五 n\"anen, Results Math. 47 2005 , 33-44.
+[BV3] P. Bundschuh and K. V\"aan\"anen, Acta Arith. 120 (2) (2005), 197-209.
+BV4 P. Bundschuh and K. V\"a\"an\"anen, Arithmetical results on certain q-series, Submitted.
+[BZl] P. Bundschuh and W. Zudilin, Rational approximations to a q-analogue of and some other qseries, in: Proc. of the 70th birthday conference in honour of W. M. Schmidt, Springer-Verlag, to
+appear, 17 pp.
+[BZ2] P. Bundschuh and W. Zudilin, Math. Scand. 101 (2007), 104-122.
+$[$
+
+$)$
+
+$[$
+
+$\dagger 1$
+
+$[$
+
+$($
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$($
+
+$)$
+
+$[$
+
+$[$
+
+$]$
+
+$[$
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$\dagger lProc$
+
+$[$
+
+$[$
+
+$]$
+
+$[$
+
+$]$
+
+$($
+
+$)$
+
+$\pi$
+
+59
+Chi V. G. Chirskii, Moscow Univ. Math. Bull. 52 (1997), 35-37.
+(CZ] S. Choi and P. Zhou, On linear independence of a certain multivariate infinite product, Canad.
+Math. Bull., to appear.
+[Cho] R. Choulet, Collect. Math. 52 (1) (2001), 1-20.
+Ch D. V. Chudnovsky and G. V. Chudnovsky, in : Lecture Notes in Math. 1135, Springer, 1985, 9-51.
+(Dl] D. Duverney, J. Th\’eorie des Nombres Bordeaux 8 (1996), 443-447.
+[DNNS] D. Duverney, Ke. Nishioka, Ku. Nishioka, I. Shiokawa, Proc. Japan Acad. Ser. A Math. Sci. 72
+$[$
+
+$[$
+
+$)$
+
+$)$
+
+(1996), 202-203.
+[Kal] M. Katsurada, Results Math. 14 (1988), 318-329.
+Ka2 M. Katsurada, Math. Ann. 284 (1989), 449-460.
+$[KrRZ]$ C. Krattenthaler, T. Rivoal and W. Zudilin, Journal of the Inst. of Math. Jussien 5 (1) (2006),
+$($
+
+$]$
+
+53-79.
+
+$[Ksvl_{20\dot{0}6),85- 1oi}^{LKoivu1a.O}$
+
+. Sankilampi and K. V\"a\"an\"anen, JP Jour. Algebra, Number Theory&Appl. 6 (1)
+
+[Ml] T. Matala-aho, Proc. Roy. Soc. Edinburgh Sect. A 132 (2002), 639-659.
+[M2] T. Matala-aho, On q-analogues of divergent and exponential series, Submitted.
+$[MV1|$ T. Matala-aho and K.
+, Bull. Austral. Math. Soc. Vol. 58 (1998), 15-31.
+[MV2] T. Matala-aho and K. Va\"an\"anen, The Ramanujan J. 4 (2000), 13-28.
+[MVZ] T. Matala-aho, K. V\"a\"an\"anen and W. Zudilin, Mathematics of Computation, Vol. 75 (254) (2006),
+$V\ddot{a}\ddot{a}n\ddot{a}nen$
+
+879-889.
+[Nel] Yu. V. Nesterenko, Vest. Mosk. Univ., Ser. I 40 (1985), 46-49.
+[Ne2] Yu. V. Nesterenko, Mat. Sb. 187 (1996), 65-96.
+[P] Yu. A. Pupyrev, Math. Notes 78 (2005), 563-568.
+[SV] O. Sankilampi and K. V\"a\"an\"anen, Results Math. 50 (2007), 141-153.
+[Sh] A. B. Shidlovskii, Transcendental numbres, de Gruyter Stud. Math. 12, de Gruyter, Berlin, New
+York, 1989.
+[Sk] T. Skolem, in: Den llte Skand. Math. Kongr. Trondheim (1949), 77-98.
+[St] Th. Stihl, Math. Ann. 268 (1984), 21-41.
+[Ta] Y. Tachiya, Tokyo J. Math. 27 (2004), 75-85.
+[Ts] L. Tschakaloff, $M$ ath. Ann. 84 (1921), 100 -114.
+[Vl] K. Va\"an\"anen, ath. Ann. 325 (2003), 123-136.
+[V2] K. Vaan\"anen, Remarks on linear independence of certain q-series, Mathematics, University of Oulu,
+$\cdot$
+
+$M$
+
+Preprint, May 2007, $6pp$ .
+[VZl] K. V 五五 n\"anen and W. Zudilin, Canad. Math. Bull., Vol. 48 (1) (2005), 147-160.
+[VZ2] K. V 五五 nnen and W. Zudilin, Uspekhi Mat. Nauk, Vol. 62 (1) (2007), 197-198.
+[VZ3] K. Va\"an\"anen and W. Zudilin, Linear independence of values of Tschakaloff functions with different
+parameters, Submitted.
+VWl] K. V\"a\"an\"anen and R. Walliser, Manuscripta Math. 65 (1989), 199-212.
+[VW2] K. Vaan\"anen and R. Walliser, J. of Number Theory 39 (1991), 225-236.
+[Zl] W.Zudilin, Manuscripta Math. 107 (2002), 463-477.
+[Z2] W.Zudlin, Mat. Sb. 193 (8) (2002), 49-70.
+[Z3] W. Zudilin, Acta Arith. 111 (2) (2004), 153-164.
+[Z4] W. Zudilin, Zap. Nauchn. Sem. S.-Petersburg. Otdel. Mat. Inst. Steklov. (POMI) 322 (2005), 107$[$
+
+124.
+
+

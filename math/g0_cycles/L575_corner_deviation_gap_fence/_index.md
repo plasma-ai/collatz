@@ -5,8 +5,8 @@ desc: |
   are unconditional. At a cell (K,A), the valuation translation
   v_2(n Delta - 3^K) = v_2(n+1) is asserted only when
   v_2(n+1) < A; the corner window satisfies the stronger size fence
-  n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 74,
-  s_2 <= 114 when s_1 <= 26, s_2 <= 190 in general, and h <= 138
+  n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 72,
+  s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
   for the sparse-comb candidate range. Map: shortcut T.
 tags: []
 sources: []
@@ -38,19 +38,25 @@ statement: |
   not asserted to be equivalent to it. (ii) THE CORNER CAPS: at the
   corner cell
   (K, A) = (205632218873398596256, 325919355854421968365), for any
-  cycle whose minimum n satisfies n <= X* = 17233559145553948757361
-  and n+1 < 2^74 < 2^A (the window of L229; hence the cell
-  translation's valuation fence holds):
-  s_1 <= 74 (indeed <= 73); if s_1 <= 26 then s_2 <= 114 (the cap
+  cycle whose minimum n satisfies t_0 < n <= X*, with
+  t_0 = 11235001691093021257301 the certified corner floor and
+  X* = 17233559145553948757361 (the corner window of L229/L230, as on
+  L619; hence n+1 <= X*+1 < 2^74 < 2^A and the cell translation's
+  valuation fence holds):
+  s_1 <= 72, with equality only for
+  n = 3*2^72 - 1 = 14167099448608935641087 (the window is a strict
+  sub-octave, 2^73 < t_0 < X* < 2^74, so v_2(n+1) = 73 is uninhabited
+  and v_2(n+1) = 72 forces u = 3); if s_1 <= 26 then s_2 <= 114 (the cap
   t + max{k : 2^{k+t+1} <= 3^t (X*+1) + 2^t}, maximised at t = 26);
-  unconditionally s_2 <= 190; and s_2 >= 150 forces s_1 >= 49. A
+  unconditionally s_2 <= 186 (the m = 1 gap inequality at s_1 = 72);
+  and s_2 >= 150 forces s_1 >= 49. A
   sparse-comb word (L573's family) can be a candidate word (that is,
   the min-rotation word of a hypothetical corner cycle whose minimum
   lies in the window just stated) only
   with r <= 114 and comb spacing h <= 138 (the m = 2 gap cap at
   r = 114), i.e. for at most 2397 * 137 = 328389 of its parameter
   triples. (iii) THE DESIGN FENCE: a corner word family whose
-  deviation levels violate s_1 <= 74 or, for some m, the exact necessary
+  deviation levels violate s_1 <= 72 or, for some m, the exact necessary
   inequality
   2^{s_{m+1}+m} < 3^{s_m}(X*+2^m)+2^{s_m+m}
   (equivalently,
@@ -168,7 +174,22 @@ restated whole is the open act; no independent tier is asserted.
   perturbing the content it asserts, the tail-threshold comparison
   bound to L573's exact guard inequality rather than to two
   literals.
-- [ ] Independent adversarial audit of the restated whole.
+- [x] Clause (ii)'s first-deviation cap sharpened to s_1 <= 72 with
+  the pinned extremal integer, the window floor made explicit in the
+  hypothesis (load-bearing: without t_0 < n, n + 1 = 2^73 is
+  admissible), and the unconditional s_2 ceiling moved 190 -> 186
+  (`evidence/first_deviation_cap/`, exact integers, self-anchored on
+  the filed 114/190 rows).
+- [ ] Independent adversarial audit of the restated whole (the pool
+  at sea judges the pre-sharpening artifact; the cap edit joins the
+  pool #4 docket).
+- [ ] The sweep-backed cap beyond size: the deep all-odd sweep
+  (return_time_census_path `evidence/allodd_deep_sweep/`, two
+  independent implementations, 340,978,513 integers, zero survivors)
+  gives s_1 <= 43 and hence s_2 <= 141 at COMPUTATIONAL-EVIDENCE
+  provenance -- consume it only at that provenance until an
+  independent re-run rides a pooled verify docket; the statement
+  clause carries the proved 72/186 caps, never these.
 - [ ] Depth extension if a successor family needs it: caps on s_3 and
   beyond follow from the same element bound (the m = 2 instance
   already gives the h <= 138 comb cap); file as a sharpening of the

@@ -762,3 +762,77 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.9 — 2026-07-30T10:00:12Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.9`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.9`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.9`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects; both promote/ trees in scope.
+
+**Central claim audited:** the loss-law reconciliation lemma and the staged
+route-page consequence structure standing on it — (i) the route's raw carry
+is the dossier's s_t = r_t + λ_t·D_{k−1}, and under the strengthened lemma's
+guard 3^β·2^t < D_k the canonical range forces λ_t = 0, so the dossier's
+(LIFT) and unguarded (COLL) witnesses (t = 9, 2^9 > 13) sit OUTSIDE the
+lemma's antecedent and refute only the period-reduced form, while (CHAIN)
+kills head-membership only; (ii) the (a)(ii) verdict — the route's
+scalar/telescoping corollary dies (exact substitution brick; 0/200000
+membership; unguarded pinned window; N-A), the guarded one-step lemma
+survives; (iii) the weld SEPARATION — dominance, DL-ANCHOR, and the
+anchor-side bit are separate proof obligations with no recorded implication
+in either direction, so the route's residual price is LARGER than the page
+recorded (five clauses, not one theorem) and no adoption fires; (iv)
+CONVERGE's N-A anti-telescope (index-preserving iteration dies at step two:
+2^{T_k} > D_k/2 ≥ D_{k−1}; anchor bound T ≤ 2) and N-B hypothesis redundancy
+(gcd(D,D_p)=1 ⟹ gcd(e',D_p)=1).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the trapping argument re-derived by
+my own hand, both sign branches — σ=+1: −1 < s < D_p by size, s ≠ 0 by the
+unit residue (needs gcd(D_p,6)=1, gcd(e',D_p)=1); σ=−1: 0 < s ≤ D_p by
+size with s = D_p excluded because D_p | 3^β·2^t is impossible — the minus
+branch genuinely needs the residue/coprimality argument, size alone permits
+s = D_p. (2) One computation re-run fresh by me with my own implementation
+and output path (`tmp/review/rerun_5_9/review_audit.py`, written at this
+seat from raw definitions, judged on printed output —
+`review_audit.log`): all four dossier witness tuples reproduced including
+guard status; a 346-cell guarded census at (19,12)→(27,17), both signs,
+β ≤ K_p — every lift zero, canonical range holds, residue formula matches;
+N-A's guard arithmetic at all seven non-seed pairs (second step unguarded
+everywhere; telescope bound T ≤ 2 from D_min = 5); N-B on my own 10,789-pair
+box, 0 counterexamples. Sentinel `REVIEW_5_9_AUDIT_ALL_CHECKS_PASS`. (3) The
+staged filing surface audited against the mandated downgrades: 0 hits for
+"disjoint/orthogonal"; no "iff guarded"; the N-A index-preserving scope
+sentence present (the seam the captain's E5477BA0 drifted-package workshop
+requires); the five-clause price present; tier text only cites other rows'
+ledger tiers. (4) The staged evidence leg `loss_law.py` re-run from its
+staged location: 14 × ok, `ROUTE_EVIDENCE_ALL_CHECKS_PASS`, exit 0. (5) The
+live route page's internal contradiction (telescope sentence vs. the
+cannot-telescope brick) confirmed by direct read — the rewrite is owed.
+Chain integrity: CONVERGE and RESOLVE each re-ran byte-verified copies with
+own out-paths; three-way byte-identical JSON digests recorded in their
+records; RESOLVE's claims table carries no unresolved disagreement.
+
+**Known limits carried honestly (not defects):** ATTACK's serving model is
+NOT VERIFIED from the step row (field absent, not contradicted — operator
+note); the dominance census is 14 cells of evidence, never a theorem; N-C's
+rigidity is search-box bounded (i ≤ 40, j ≤ 4000); the true-minimum
+exponents 0.93–0.95 are finite data at seven pairs; everything filed is
+tier-0 author work at its stated rung.
+
+**Audited-state fingerprint (addendum, computed after all writes):**
+`b7a6b989b1ccbc94675b358ddd403e199663e971`, from the worktree root,
+exact command as run (NODE_DIR was set in the running environment to the
+value exported below; the export is recorded inline per the 5.1
+precedent so the re-run is environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

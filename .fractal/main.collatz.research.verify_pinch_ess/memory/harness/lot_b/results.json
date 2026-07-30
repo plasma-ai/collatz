@@ -1,0 +1,58 @@
+{
+  "B_1_exponent_equals_4_times_18_to_9": true,
+  "B_W_exponents": {
+    "1": 793437161472,
+    "2": 86093442000000000000000,
+    "3": 98022344406257600133435742733991936,
+    "4": 595156957869992413006407429985415319034622115840
+  },
+  "arithmetic": "Python int and Fraction only; no floating point",
+  "generation": "raw shortcut-map parity runs",
+  "max_W": 4,
+  "max_seed": 10000,
+  "mutation": {
+    "reversed_bridge_sign_rejected": true
+  },
+  "sentinel": "LOT_B_ESS_STRUCTURE_PASS",
+  "step_cap": 1000,
+  "symbolic": [
+    {
+      "W": 1,
+      "constant_offset_mutation_rejected": true,
+      "coordinates": 3,
+      "parameters": 3,
+      "rank": 3,
+      "recovery_injective": true
+    },
+    {
+      "W": 2,
+      "constant_offset_mutation_rejected": true,
+      "coordinates": 5,
+      "parameters": 5,
+      "rank": 5,
+      "recovery_injective": true
+    },
+    {
+      "W": 3,
+      "constant_offset_mutation_rejected": true,
+      "coordinates": 7,
+      "parameters": 7,
+      "rank": 7,
+      "recovery_injective": true
+    },
+    {
+      "W": 4,
+      "constant_offset_mutation_rejected": true,
+      "coordinates": 9,
+      "parameters": 9,
+      "rank": 9,
+      "recovery_injective": true
+    }
+  ],
+  "unique_chains_checked": {
+    "1": 5000,
+    "2": 5000,
+    "3": 5000,
+    "4": 5000
+  }
+}

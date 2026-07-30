@@ -181,10 +181,14 @@ row, own-chain candidate — and is recorded here at conditional standing
 only. Its independent verification returned a statement-surface
 refutation of L588's unqualified descent-index sentence (exact witness
 \(x = 1\): \(j = 1\) is a word-descent index while the orbit of 1 never
-strictly descends); the repair shape is the explicit \(x > X_w\) frame
-L588's own proof derives, and every corner-window element satisfies
-\(x > X_w\), so the FRAMED form is what this part cites. Adjudication
-and repair ride the L588 row.
+strictly descends); the sentence is REPAIRED on the L588 row with the
+explicit \(x > X_w\) frame its own proof derives, and every
+corner-window element satisfies \(x > X_w\) (the window sits above
+\(1.35\,X_w\)), so the FRAMED sentence — now the row's statement of
+record — is exactly what this part cites. The remaining condition is
+L588's own standing (open row, candidate; pool #4 re-verification of
+the repaired statement is its named verify debt), never a missing
+qualifier.
 
 For an odd landing after \(j\) Syracuse steps, the coefficient decision
 is \(2^{c_j} \gtrless 3^j\); equality is impossible by unique

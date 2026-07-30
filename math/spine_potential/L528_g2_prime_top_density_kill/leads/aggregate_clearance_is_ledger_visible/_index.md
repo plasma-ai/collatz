@@ -144,7 +144,8 @@ holds for EVERY d-word over `{1,2}` with `g ≡ 1`: the score drop is
 a strict suffix record (hence pd) with positional clearance
 `Q_i = 3d_{i+1} − 2 ∈ {1,4}`, L577(C) holds with reset attained and carry ≤ 0,
 and H2 holds at `V = 1`; NT holds iff the margin `(L3−1)D_n − n → ∞`, which
-limsup 1-density `< 2 − 1/(L3−1)` (= 0.29047…) forces; and the lift and the
+limsup 1-density `< 2 − 1/(L3−1)` (∈ (0.29048, 0.29049); exact brackets
+`3^21369 > 2^33869` and `3^170951 < 2^270951`) forces; and the lift and the
 completions are word-agnostic. The powers-of-two schedule is one member. **The
 injection-1 question on this corner is therefore a question about
 low-density binary words**, and the
@@ -154,7 +155,9 @@ Sturmian slope `√5−2`, a morphic word, a square-free-coded word).
 
 ## 3. What this closes, stated exactly
 
-**It closes:** any non-pointwise clearance budget derivable from (i) the
+**It closes:** any non-pointwise clearance budget stronger than the witness
+family's linear saturation (the family satisfies `Σ Q_i ≤ 4N`, so only
+budgets demanding more than that are separated) derivable from (i) the
 depth/position ledger alone — the grammar is a ledger model that saturates the
 toll; (ii) ordered-field reasoning from the exact transfer identities alone —
 the rational lift satisfies them with linear `ΣQ`; (iii) finite-cylinder or
@@ -195,11 +198,9 @@ five height pairs; 502 exhaustive short words; the affine-creature control) and
 an independent re-implementation from the L577/L578 statements reproduce the same
 numbers, including `Q = 3d' − 2τ` checked rather than assumed on every window,
 the positional clearance and L577(C) verified on the grammar, and the
-brute-forced cylinder residue and discrete log reproducing the witness seed. A
-second, fully disjoint implementation (own seed ranges: 20,200 seeds, 105,792
-chains, 433,757 windows; the earliest attainer checked positionally to be the
-next pd anchor on every window; the lift re-run at the full 4,096-block scale;
-the completion and its 1,501-bit height shift rebuilt from the cylinder residue
-and discrete log up) reproduced every identity with both mutations failing on
-every window. The family checks live in the `repetition_length_rigidity`
-lead's evidence on this ladder.
+brute-forced cylinder residue and discrete log reproducing the witness seed.
+The in-tree runnable evidence is `evidence/main.py` alone; no second
+implementation is preserved in this tree, and no unpreserved run carries
+evidentiary weight here (independent disjoint verification of this page is
+the verify wake's business, on the verify record). The family checks live in
+the `repetition_length_rigidity` lead's evidence on this ladder.

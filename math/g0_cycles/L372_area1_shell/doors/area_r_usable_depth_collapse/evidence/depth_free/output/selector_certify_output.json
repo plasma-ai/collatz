@@ -1,0 +1,934 @@
+{
+  "arithmetic": "exact integers and Fraction only",
+  "claim": "The ladder-only H3 conditions and finite H4 data imply the symmetric finite-frame selector at every stated level.",
+  "cross_conductor_honesty": {
+    "horizon_selected_gcds": {
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "8": 1
+    },
+    "resonance_j11_m7": 23,
+    "size_and_H4_checked_before_gcd_in_driver": true,
+    "universal_gcd_claim": false
+  },
+  "expected_counts_pinned": {
+    "base_all_cyclic": [
+      80,
+      1760,
+      85280,
+      187408
+    ],
+    "base_interior_only": [
+      32,
+      1320,
+      79040,
+      176800
+    ],
+    "j10_11_12_13": "120/120 each, cross-depth",
+    "j8": "797/797, full rebuild"
+  },
+  "failures": [],
+  "kill_tests": {
+    "1_twin": {
+      "D": -139,
+      "divisible": true,
+      "pair_7_11_is_convergent": false,
+      "result": "PASS",
+      "rho": 2363
+    },
+    "2_m2_W2S": {
+      "instances": [
+        {
+          "K_equals_Aj": true,
+          "integer_identity": true,
+          "j": 8,
+          "predicate_tuple_checks": 32,
+          "r": 6
+        },
+        {
+          "K_equals_Aj": true,
+          "integer_identity": true,
+          "j": 10,
+          "predicate_tuple_checks": 32,
+          "r": 8
+        }
+      ],
+      "result": "PASS: predicate-for-predicate"
+    },
+    "3_c_scaling_covariance": {
+      "c_minus_one_negates_exactly": true,
+      "c_star_size_predicate_fires": false,
+      "result": "PASS: exclusion uses residue/divisibility"
+    },
+    "4_barrier_fences_in_statement": {
+      "L118": true,
+      "L167": true,
+      "L5": true,
+      "result": "PASS"
+    },
+    "5_census_conventions": {
+      "all_cyclic_absolute_seams": [
+        80,
+        1760,
+        85280,
+        187408
+      ],
+      "interior_only_standard_cut": [
+        32,
+        1320,
+        79040,
+        176800
+      ],
+      "result": "PASS"
+    }
+  },
+  "levels": {
+    "10": {
+      "Cond3_fails": true,
+      "H3": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "epsilon_plus_003_lt_1": true,
+        "four_Delta_gt_b_plus_19": true,
+        "gap": true,
+        "window": true,
+        "window_exponent": 21544
+      },
+      "H4_valuation": {
+        "blocks": [
+          {
+            "S1": 16265,
+            "d1": -1,
+            "equal_height_subcases": [
+              [
+                16930,
+                -1,
+                2108
+              ]
+            ],
+            "last_term_v2_floor": 23672,
+            "v2_block2": 1054,
+            "worst_block_v2": 2108
+          }
+        ],
+        "closed": true,
+        "parity_rule": true,
+        "tie_slice_S3": 31201,
+        "u_equals_b_shapes": [
+          [
+            16265,
+            -1
+          ]
+        ],
+        "v3_K": 665
+      },
+      "b": 25779,
+      "branch_controls": {
+        "branches": {
+          "F0": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              678,
+              680,
+              682
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F1": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1357,
+              2035
+            ],
+            "signs": [
+              -1,
+              -1,
+              1
+            ],
+            "unit_chain": true
+          },
+          "F2": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1356,
+              2035
+            ],
+            "signs": [
+              -1,
+              1,
+              1
+            ],
+            "unit_chain": true
+          },
+          "F3": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              3,
+              5
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          }
+        },
+        "branches_checked": 4
+      },
+      "endpoint_proof": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "all_4M_lt_D": true,
+        "base_symbolic_bounds_conservative": {
+          "F0.base": true,
+          "F1.base": true,
+          "F2.base": true,
+          "F3.base": true
+        },
+        "defect_symbolic_bounds_conservative": {
+          "F0.defect": true,
+          "F1.defect1": true,
+          "F1.defect2": true,
+          "F1.defect3": true,
+          "F2.defect12": true,
+          "F2.defect3": true,
+          "F3.defect": true
+        },
+        "families": 11,
+        "true_base_over_defect_gap_floor_bits": {
+          "F0.defect": 14,
+          "F1.defect1": 15,
+          "F1.defect2": 15,
+          "F1.defect3": 14,
+          "F2.defect12": 14,
+          "F2.defect3": 16,
+          "F3.defect": 14
+        }
+      },
+      "frame_fit": {
+        "A_lt_B_lt_C_le_q_minus_2": true,
+        "E_C_plus_1_le_b_plus_1": true
+      },
+      "gcd_Dr_Dj": 1,
+      "height_formula": {
+        "indices_checked": 31868,
+        "last_height": 50508,
+        "last_index": 31867
+      },
+      "j": 10,
+      "m": 2,
+      "p_j": 50508,
+      "q_j": 31867,
+      "r": 8,
+      "sample_control": {
+        "case_mix": {
+          "F0": 112,
+          "F1": 7,
+          "F2": 1
+        },
+        "certified": 120,
+        "cross_depth_checks": 120,
+        "full_rebuilds": 0,
+        "letter_valid_tested": 120,
+        "seed": 1010,
+        "self_check_failures": 0
+      },
+      "thresholds": {
+        "A": 678,
+        "B": 1356,
+        "C": 2034
+      }
+    },
+    "11": {
+      "Cond3_fails": true,
+      "H3": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "epsilon_plus_003_lt_1": true,
+        "four_Delta_gt_b_plus_19": true,
+        "gap": true,
+        "window": true,
+        "window_exponent": 21544
+      },
+      "H4_valuation": {
+        "blocks": [
+          {
+            "S1": 16265,
+            "d1": -1,
+            "equal_height_subcases": [
+              [
+                16930,
+                -1,
+                2108
+              ]
+            ],
+            "last_term_v2_floor": 99961,
+            "v2_block2": 1054,
+            "worst_block_v2": 2108
+          }
+        ],
+        "closed": true,
+        "parity_rule": true,
+        "tie_slice_S3": 79334,
+        "u_equals_b_shapes": [
+          [
+            16265,
+            -1
+          ]
+        ],
+        "v3_K": 0
+      },
+      "b": 25779,
+      "branch_controls": {
+        "branches": {
+          "F0": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              679,
+              681,
+              683
+            ],
+            "signs": [
+              1,
+              1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F1": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1359,
+              2038
+            ],
+            "signs": [
+              -1,
+              -1,
+              1
+            ],
+            "unit_chain": true
+          },
+          "F2": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1358,
+              2038
+            ],
+            "signs": [
+              -1,
+              1,
+              1
+            ],
+            "unit_chain": true
+          },
+          "F3": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              3,
+              5
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          }
+        },
+        "branches_checked": 4
+      },
+      "endpoint_proof": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "all_4M_lt_D": true,
+        "base_symbolic_bounds_conservative": {
+          "F0.base": true,
+          "F1.base": true,
+          "F2.base": true,
+          "F3.base": true
+        },
+        "defect_symbolic_bounds_conservative": {
+          "F0.defect": true,
+          "F1.defect1": true,
+          "F1.defect2": true,
+          "F1.defect3": true,
+          "F2.defect12": true,
+          "F2.defect3": true,
+          "F3.defect": true
+        },
+        "families": 11,
+        "true_base_over_defect_gap_floor_bits": {
+          "F0.defect": 15,
+          "F1.defect1": 15,
+          "F1.defect2": 17,
+          "F1.defect3": 15,
+          "F2.defect12": 15,
+          "F2.defect3": 17,
+          "F3.defect": 15
+        }
+      },
+      "frame_fit": {
+        "A_lt_B_lt_C_le_q_minus_2": true,
+        "E_C_plus_1_le_b_plus_1": true
+      },
+      "gcd_Dr_Dj": 1,
+      "height_formula": {
+        "indices_checked": 79336,
+        "last_height": 125743,
+        "last_index": 79335
+      },
+      "j": 11,
+      "m": 3,
+      "p_j": 125743,
+      "q_j": 79335,
+      "r": 8,
+      "sample_control": {
+        "case_mix": {
+          "F0": 113,
+          "F1": 7
+        },
+        "certified": 120,
+        "cross_depth_checks": 120,
+        "full_rebuilds": 0,
+        "letter_valid_tested": 120,
+        "seed": 1011,
+        "self_check_failures": 0
+      },
+      "thresholds": {
+        "A": 679,
+        "B": 1358,
+        "C": 2037
+      }
+    },
+    "12": {
+      "Cond3_fails": true,
+      "H3": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "epsilon_plus_003_lt_1": true,
+        "four_Delta_gt_b_plus_19": true,
+        "gap": true,
+        "window": true,
+        "window_exponent": 21544
+      },
+      "H4_valuation": {
+        "blocks": [
+          {
+            "S1": 16265,
+            "d1": -1,
+            "equal_height_subcases": [
+              [
+                16930,
+                -1,
+                2108
+              ]
+            ],
+            "last_term_v2_floor": 149415,
+            "v2_block2": 1054,
+            "worst_block_v2": 2108
+          }
+        ],
+        "closed": true,
+        "parity_rule": true,
+        "tie_slice_S3": 110536,
+        "u_equals_b_shapes": [
+          [
+            16265,
+            -1
+          ]
+        ],
+        "v3_K": 665
+      },
+      "b": 25779,
+      "branch_controls": {
+        "branches": {
+          "F0": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              680,
+              682,
+              684
+            ],
+            "signs": [
+              -1,
+              -1,
+              1
+            ],
+            "unit_chain": true
+          },
+          "F1": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1361,
+              2041
+            ],
+            "signs": [
+              -1,
+              1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F2": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1360,
+              2041
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F3": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              3,
+              5
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          }
+        },
+        "branches_checked": 4
+      },
+      "endpoint_proof": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "all_4M_lt_D": true,
+        "base_symbolic_bounds_conservative": {
+          "F0.base": true,
+          "F1.base": true,
+          "F2.base": true,
+          "F3.base": true
+        },
+        "defect_symbolic_bounds_conservative": {
+          "F0.defect": true,
+          "F1.defect1": true,
+          "F1.defect2": true,
+          "F1.defect3": true,
+          "F2.defect12": true,
+          "F2.defect3": true,
+          "F3.defect": true
+        },
+        "families": 11,
+        "true_base_over_defect_gap_floor_bits": {
+          "F0.defect": 16,
+          "F1.defect1": 17,
+          "F1.defect2": 18,
+          "F1.defect3": 16,
+          "F2.defect12": 16,
+          "F2.defect3": 17,
+          "F3.defect": 16
+        }
+      },
+      "frame_fit": {
+        "A_lt_B_lt_C_le_q_minus_2": true,
+        "E_C_plus_1_le_b_plus_1": true
+      },
+      "gcd_Dr_Dj": 1,
+      "height_formula": {
+        "indices_checked": 111203,
+        "last_height": 176251,
+        "last_index": 111202
+      },
+      "j": 12,
+      "m": 4,
+      "p_j": 176251,
+      "q_j": 111202,
+      "r": 8,
+      "sample_control": {
+        "case_mix": {
+          "F0": 119,
+          "F1": 1
+        },
+        "certified": 120,
+        "cross_depth_checks": 120,
+        "full_rebuilds": 0,
+        "letter_valid_tested": 120,
+        "seed": 1012,
+        "self_check_failures": 0
+      },
+      "thresholds": {
+        "A": 680,
+        "B": 1360,
+        "C": 2040
+      }
+    },
+    "13": {
+      "Cond3_fails": true,
+      "H3": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "epsilon_plus_003_lt_1": true,
+        "four_Delta_gt_b_plus_19": true,
+        "gap": true,
+        "window": true,
+        "window_exponent": 21544
+      },
+      "H4_valuation": {
+        "blocks": [
+          {
+            "S1": 16265,
+            "d1": -1,
+            "equal_height_subcases": [
+              [
+                16930,
+                -1,
+                2108
+              ]
+            ],
+            "last_term_v2_floor": 276212,
+            "v2_block2": 1054,
+            "worst_block_v2": 2108
+          }
+        ],
+        "closed": true,
+        "parity_rule": true,
+        "tie_slice_S3": 190536,
+        "u_equals_b_shapes": [
+          [
+            16265,
+            -1
+          ]
+        ],
+        "v3_K": 0
+      },
+      "b": 25779,
+      "branch_controls": {
+        "branches": {
+          "F0": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              684,
+              686,
+              688
+            ],
+            "signs": [
+              1,
+              1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F1": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1369,
+              2053
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F2": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              1368,
+              2053
+            ],
+            "signs": [
+              -1,
+              1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F3": {
+            "cross_depth": 5,
+            "letter_valid": true,
+            "seams": [
+              1,
+              3,
+              5
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          }
+        },
+        "branches_checked": 4
+      },
+      "endpoint_proof": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "all_4M_lt_D": true,
+        "base_symbolic_bounds_conservative": {
+          "F0.base": true,
+          "F1.base": true,
+          "F2.base": true,
+          "F3.base": true
+        },
+        "defect_symbolic_bounds_conservative": {
+          "F0.defect": true,
+          "F1.defect1": true,
+          "F1.defect2": true,
+          "F1.defect3": true,
+          "F2.defect12": true,
+          "F2.defect3": true,
+          "F3.defect": true
+        },
+        "families": 11,
+        "true_base_over_defect_gap_floor_bits": {
+          "F0.defect": 17,
+          "F1.defect1": 17,
+          "F1.defect2": 18,
+          "F1.defect3": 17,
+          "F2.defect12": 17,
+          "F2.defect3": 18,
+          "F3.defect": 17
+        }
+      },
+      "frame_fit": {
+        "A_lt_B_lt_C_le_q_minus_2": true,
+        "E_C_plus_1_le_b_plus_1": true
+      },
+      "gcd_Dr_Dj": 1,
+      "height_formula": {
+        "indices_checked": 190538,
+        "last_height": 301994,
+        "last_index": 190537
+      },
+      "j": 13,
+      "m": 5,
+      "p_j": 301994,
+      "q_j": 190537,
+      "r": 8,
+      "sample_control": {
+        "case_mix": {
+          "F0": 119,
+          "F1": 1
+        },
+        "certified": 120,
+        "cross_depth_checks": 120,
+        "full_rebuilds": 0,
+        "letter_valid_tested": 120,
+        "seed": 1013,
+        "self_check_failures": 0
+      },
+      "thresholds": {
+        "A": 684,
+        "B": 1368,
+        "C": 2052
+      }
+    },
+    "8": {
+      "Cond3_fails": true,
+      "H3": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "epsilon_plus_003_lt_1": true,
+        "four_Delta_gt_b_plus_19": true,
+        "gap": true,
+        "window": true,
+        "window_exponent": 212
+      },
+      "H4_valuation": {
+        "blocks": [
+          {
+            "S1": 358,
+            "d1": -1,
+            "equal_height_subcases": [
+              [
+                411,
+                -1,
+                168
+              ]
+            ],
+            "last_term_v2_floor": 400,
+            "v2_block2": 84,
+            "worst_block_v2": 168
+          }
+        ],
+        "closed": true,
+        "parity_rule": true,
+        "tie_slice_S3": 611,
+        "u_equals_b_shapes": [
+          [
+            358,
+            -1
+          ]
+        ],
+        "v3_K": 53
+      },
+      "b": 567,
+      "branch_controls": {
+        "branches": {
+          "F0": {
+            "cross_depth": 3,
+            "letter_valid": true,
+            "seams": [
+              64,
+              66,
+              68
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F1": {
+            "cross_depth": 3,
+            "letter_valid": true,
+            "seams": [
+              1,
+              129,
+              193
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F2": {
+            "cross_depth": 3,
+            "letter_valid": true,
+            "seams": [
+              1,
+              128,
+              193
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          },
+          "F3": {
+            "cross_depth": 3,
+            "letter_valid": true,
+            "seams": [
+              1,
+              3,
+              5
+            ],
+            "signs": [
+              -1,
+              -1,
+              -1
+            ],
+            "unit_chain": true
+          }
+        },
+        "branches_checked": 4
+      },
+      "endpoint_proof": {
+        "R_alpha_lt_1": true,
+        "R_p_lt_1": true,
+        "all_4M_lt_D": true,
+        "base_symbolic_bounds_conservative": {
+          "F0.base": true,
+          "F1.base": true,
+          "F2.base": true,
+          "F3.base": true
+        },
+        "defect_symbolic_bounds_conservative": {
+          "F0.defect": true,
+          "F1.defect1": true,
+          "F1.defect2": true,
+          "F1.defect3": true,
+          "F2.defect12": true,
+          "F2.defect3": true,
+          "F3.defect": true
+        },
+        "families": 11,
+        "true_base_over_defect_gap_floor_bits": {
+          "F0.defect": 8,
+          "F1.defect1": 9,
+          "F1.defect2": 9,
+          "F1.defect3": 8,
+          "F2.defect12": 8,
+          "F2.defect3": 10,
+          "F3.defect": 8
+        }
+      },
+      "frame_fit": {
+        "A_lt_B_lt_C_le_q_minus_2": true,
+        "E_C_plus_1_le_b_plus_1": true
+      },
+      "gcd_Dr_Dj": 1,
+      "height_formula": {
+        "indices_checked": 666,
+        "last_height": 1054,
+        "last_index": 665
+      },
+      "j": 8,
+      "m": 2,
+      "p_j": 1054,
+      "q_j": 665,
+      "r": 6,
+      "sample_control": {
+        "case_mix": {
+          "F0": 571,
+          "F1": 171,
+          "F2": 47,
+          "F3": 8
+        },
+        "certified": 797,
+        "cross_depth_checks": 0,
+        "full_rebuilds": 797,
+        "letter_valid_tested": 797,
+        "seed": 1008,
+        "self_check_failures": 0
+      },
+      "thresholds": {
+        "A": 64,
+        "B": 128,
+        "C": 192
+      }
+    }
+  },
+  "python": "3.13.12",
+  "standing": "candidate proof awaiting adversarial audit; tier 0"
+}

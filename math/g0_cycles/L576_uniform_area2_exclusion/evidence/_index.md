@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T16:45:00Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L576_uniform_area2_exclusion/evidence
@@ -24,6 +24,12 @@ updated: 2026-07-29T16:45:00Z
 [[g0_cycles/L576_uniform_area2_exclusion/evidence/main.py|main.py]]:
 entry point; exit 0 = green. Runtime ~5 min, standard library only;
 runs the four legs of util/ in order.
+
+[[g0_cycles/L576_uniform_area2_exclusion/evidence/verify/_index|verify/]]: The keeper harness and graded report of the pool #2 independent
+verification (refutation-failed: the repaired dossier survived a
+four-leg disjoint attack -- finite ground truth, W2S surface, margin
+splice, tail interlocks -- with three non-load-bearing findings
+disclosed); every leg carries a planted flipping control.
 
 ***
 

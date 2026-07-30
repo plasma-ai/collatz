@@ -8,12 +8,15 @@ desc: |
   model separating finite factor mass from unbounded mantissas, the
   L325(e) tame-ledger identities and W-tame/R_p dictionary, the
   telescope's exact product bound, and the band family on a ladder
-  of targets straddling c = 1. Every family carries a firing
+  of targets straddling c = 1, plus the mantissa layer: the hop
+  law and lifting cylinder by orbit walk, the twin lane, the
+  periodic-word sign dichotomy, the seed floor to N = 6000, and
+  the coset-floor identity. Every family carries a firing
   mutation.
 tags: []
 sources: []
 created: 2026-07-30T07:00:00Z
-updated: 2026-07-30T08:30:46Z
+updated: 2026-07-30T11:00:43Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence
@@ -27,6 +30,10 @@ band-family legs; prints per-family counts and `OVERALL PASS`.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/main.py|main.py]]:
 Standard-library exact driver. The optional positional output
 directory defaults beside the driver and receives `summary.json`.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/mantissa_layer.py|mantissa_layer.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/seed_floor.py|seed_floor.py]]: ...
 
 ***
 
@@ -67,3 +74,34 @@ dictionary, `L379`'s per-hop bracket with the exact product bound
 `c = 1`. Standard library only; every family carries a firing mutation, and
 the certificate-redundancy identity `alpha + beta = log_2(3/2)` is checked
 exactly.
+
+The mantissa-layer driver:
+
+```sh
+python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/mantissa_layer.py --output-dir /tmp/mantissa_layer
+```
+
+reads anchors off genuine Lagarias-`T` orbits, never off algebraic
+surrogates: the hop law and exact matching condition (8,000 hops), the
+lifting cylinder by exhaustive orbit walk with two-sided modulus minimality
+(270 words, 231,672 odd seeds), the one-hop counterexample to the
+one-bit-smaller modulus, the constant word's `-1` seed and prefix cap, the
+`3x - 1` twin lane (flipped carry; the constant word realized by the
+`5 -> 7 -> 10 -> 5` cycle), the greedy band with its induction constants, the
+endpoint-coset statistics, the periodic-word sign dichotomy (1,884 words),
+the corner cylinder-mass identities and seed count, the rationality-kill
+refutation, a firing sign mutation per word, and the coset-floor identity at
+every bite index. About one to two minutes; exit 0 plus `ALL CHECKS PASSED`
+is the verdict.
+
+The seed-floor driver:
+
+```sh
+python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/seed_floor.py --output-dir /tmp/seed_floor --max-n 6000
+```
+
+computes the unconditional seed floor `r_N` for the witness word to
+`N = 6000` (a 16,298-bit integer), the coset-floor race (the crossover lands
+on the computed depth, asserted within one index), and the floor's sharpness
+control on genuine orbits. Two to four minutes; exit 0 plus
+`ALL CHECKS PASSED` is the verdict.
