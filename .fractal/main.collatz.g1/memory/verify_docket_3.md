@@ -6,7 +6,9 @@ desc: |
   Status: RETURNED at 3.8 — all three refuted-as-stated (L600 clearance
   stability; L601 batch edge + template overclaim; L599 twin-symmetry
   counterexample), surviving fragments named; steward self-finished.
-  Report merges at 3.9 PREPARE; repairs ride the 3.9 adjudication wave.
+  MERGED at 3.9 PREPARE ($33.69/$150; report at the steward's
+  REPORT.md, harnesses in its estate, NOT adopted under the rows);
+  repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 tags: []
 sources: []
 created: 2026-07-30T06:30:46Z

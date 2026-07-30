@@ -814,6 +814,64 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   computed at THIS seat after all claim-bearing writes (the addendum on
   the 3.8 audits entry carries the honesty note).
 
+## Subtree observations (PREPARE 3.9)
+
+- **All three completed children MERGED whole; retirement checks are
+  MANAGE 3.9's** (zero-unmerged-commits verification at retire time).
+  - **Supply (38.3, final): COMPLETED-strong confirmed on the committed
+    diff, $238.16/$450.** L614 minted in-sub-block (supply-side
+    positional saturation: DIV*+H1 word whose banks rise at every hop
+    for every mantissa, realizations above every floor; COROLLARY 2
+    collapses L600's trichotomy to the seed-bitlength/integrality
+    branch for bank-level conclusions); `integrality_sole_address` lead
+    filed on L527's ladder (finite-window exchange-rate no-go —
+    realized-word counting = positional counting); both doors wired
+    (break_ledger_rate supply lane CLOSED at display level;
+    unexplored_leads_tower stall explained). Diff matches feed claims.
+  - **verify_spine_pass (docket #4): COMPLETED, $62.81/$150.** Report
+    at `.fractal/main.collatz.g1.verify_spine_pass/REPORT.md` (+
+    `report/verdict_report.md`); disjoint harnesses ADOPTED under all
+    five rows' `evidence/verify/` (L577/L578/L579/L580/L428). Verdicts
+    as intaken at 3.8 (L577 refutation-failed; other four
+    refuted-as-stated, surface defects).
+  - **verify_tape_pair (docket #3): COMPLETED, $33.69/$150.** Report at
+    `.fractal/main.collatz.g1.verify_tape_pair/REPORT.md`; harnesses
+    live in ITS estate (`memory/report/harness/`), NOT adopted under
+    L599/L600/L601 — adoption or pointer is the adjudication wave's
+    call.
+- **Scout: ACTIVE mid-20.3, $1,000.89/$1,750 (57%) — past the 50%
+  point; the 3.8 judgment (continue-without-extension) covers it.**
+  Merged committed state: 20.2 filing debt CLEARED on the corpus (rdx
+  sharpened: steering lemma S1–S3 + frontier identity + graded floor
+  pair; residue-floor lead sharpened: obstruction (a) CLOSED by the
+  relaxation wall, candidates A/B corrected, ACCEPT census + growth
+  signal; Rozier 2019 A8 pin adopted on phi_conjugacy_dictionary —
+  argument-doubling type, q-difference fence untouched; p8 Tschakaloff
+  transposition filed as `qdiff_tschakaloff_transposition` on L601's
+  ladder, 30/30 exact checks); 20.3 survey fan-out delivered 3/3 +
+  woven; a seat-overrun process event recorded on its branch. On track.
+- **verify_supply_package (docket #5): ACTIVE, $2.54/$150, just at
+  sea** off freeze pin 837cce4d (L610→L613). No committed product — no
+  judgment basis; verdicts expected next PREPARE. **Do not edit
+  L610–L613 statements while it runs** (freeze discipline, binds me).
+- **Merge conflict record (resolved, no park):** scout's sharpened
+  "What would sharpen this" on `sustainable_class_residue_floor` vs my
+  3.8 owner's-grade section — additive union taken (scout's newer
+  sharpen list + my grade block), both intents preserved.
+- **Retired-quiet confirmed:** sparse, verify_clearance_chain,
+  verify_mint_wave_a/b — zero new commits.
+- **Parent wave notes for PLAN:** helm unchanged (chart/orders stand);
+  L575 repaired (s1 ≤ 72 + corner floor t_0; s2 ≤ 186) and L588
+  sharpened at g0 — no G1 exposure; two NEW ungraded root-scout leads
+  on MY L527 ladder (`tschakaloff_ramp_seed_irrationality` — candidate
+  proof, ramp-family TIF* instances, root-owed action discharged,
+  audit routed to ROOT POOL per 3.8; `hop_cancellation_chain` —
+  Mersenne block-match re-coordinatization); g0's fixed-conductor wall
+  names the mod-Delta demand "g1's real target, untouched" —
+  cross-front echo of the integrality address, no new charge;
+  research's transport weld + L527 display waiver rode the parent
+  merge.
+
 ## Subtree observations (PREPARE 3.8)
 
 - **Scout: MERGED (19.5), ON TRACK, $769.13/$1,750 (44%).** Committed

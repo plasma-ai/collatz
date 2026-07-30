@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T12:55:37Z
+updated: 2026-07-30T13:32:34Z
 ---
 
 # memory
@@ -36,21 +36,25 @@ at the finish gate.
 Status: RETURNED at 3.8 — all three refuted-as-stated (L600 clearance
 stability; L601 batch edge + template overclaim; L599 twin-symmetry
 counterexample), surviving fragments named; steward self-finished.
-Report merges at 3.9 PREPARE; repairs ride the 3.9 adjudication wave.
+MERGED at 3.9 PREPARE ($33.69/$150; report at the steward's
+REPORT.md, harnesses in its estate, NOT adopted under the rows);
+repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 
 [[verify_docket_4|verify_docket_4]]: The commissioning spec for this front's fourth pooled verify steward
 (verify_spine_pass): the repaired spine rows L577 -> L578 -> L579 ->
 L580 -> L428. Status: RETURNED at 3.8 — L577 PASSED; the other four
 refuted-as-stated on evidence/card-surface defects, mathematics
-surviving; L594's tier gate does NOT clear. Report merges at 3.9
-PREPARE; repairs ride the 3.9 adjudication wave.
+surviving; L594's tier gate does NOT clear. MERGED at 3.9 PREPARE
+($62.81/$150; REPORT.md + report/verdict_report.md on the steward;
+disjoint harnesses adopted under all five rows' evidence/verify/);
+repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 
 [[verify_docket_5|verify_docket_5]]: The staged commissioning spec for this front's fifth pooled verify
 steward (verify_supply_package): the supply crew's mint package
 L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
 staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-joint package). Priced at PLAN 3.8 ($150); freeze pin set at
-MANAGE 3.8 commissioning. Status: STAGED — spawns at MANAGE 3.8.
+joint package). Priced at PLAN 3.8 ($150). Status: SPAWNED +
+STARTED at COMMIT 3.8, freeze pin 837cce4d.
 
 ***
 

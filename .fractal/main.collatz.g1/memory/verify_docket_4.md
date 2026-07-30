@@ -5,8 +5,10 @@ desc: |
   (verify_spine_pass): the repaired spine rows L577 -> L578 -> L579 ->
   L580 -> L428. Status: RETURNED at 3.8 — L577 PASSED; the other four
   refuted-as-stated on evidence/card-surface defects, mathematics
-  surviving; L594's tier gate does NOT clear. Report merges at 3.9
-  PREPARE; repairs ride the 3.9 adjudication wave.
+  surviving; L594's tier gate does NOT clear. MERGED at 3.9 PREPARE
+  ($62.81/$150; REPORT.md + report/verdict_report.md on the steward;
+  disjoint harnesses adopted under all five rows' evidence/verify/);
+  repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 tags: []
 sources: []
 created: 2026-07-30T09:00:00Z
