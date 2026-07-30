@@ -85,3 +85,107 @@ The token is the empty-input hash: the claim-bearing corpus surface (tracked
 diff plus untracked files, memory wiki and node tree excluded) is empty — the
 report and harness live entirely under this node's own tree, outside the hash
 by the verify profile's rule.
+
+## 42.2
+
+**Model:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+**Timestamp:** 2026-07-30T10:50:50Z (`date -u`).
+**Label:** 42.2.
+**Central product:** the verdict-bearing three-lot report extension
+(`REPORT.md` sections `Lot 3 — cofinal_clearance_inventory_fence`,
+`Lot 4 — near_critical_sparse_selection_fence`,
+`Lot 5 — aggregate_clearance_is_ledger_visible`, with the updated
+`RECORD.md` and `harness/lot{3,4,5}/verify_lot{3,4,5}.py`) filed by the
+detached EXECUTE seat, closing the five-lot docket.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived fresh under `tmp/audit/`:
+
+- **Contract, clause by clause (`wiki/nodes/verify.md`):** all three new lot
+  sections carry (a)–(e) plus Independence in the exact skeleton; (b) files
+  all 8 canonical modes and all 8 named patterns item by item (16 items
+  counted in each lot, not-applicable filed as verdicts, defects filed where
+  found); (c) re-derives the docket-named weakest steps (Lot 3's global-score
+  dominance and Q=0 boundary; Lot 4's clearance/pd set, the `aΔ ≥ 41/20`
+  reachability reduction, the growth invariant re-derived to exactly
+  `3^220 > 2^341` at `Δ_n = 7`, and both `Δ_0 ∈ {3,4}` mutations to exact
+  false certificates `3^60 ≥ 2^101` / `3^100 ≥ 2^161`; Lot 5's identity,
+  completion, and window steps); (d) exhibits every attack with the exact
+  rerun command beside printed output; (e) reads the live parent ledger; all
+  three verdict words are spelled in full; the report-level Independence
+  section carries the iteration-42.2 isolation refresh; `RECORD.md` points at
+  all five sections and legs with no unadjudicated remainder. No missing
+  part; not void.
+- **Load-bearing evidence re-run fresh (audit scratch, exact stated commands
+  `ulimit -t 600; python3 harness/lot{3,4,5}/verify_lot{3,4,5}.py`):** all
+  three legs completed and their printed outputs match the report's quoted
+  blocks byte-for-byte (mechanical comparison printed `lot3 match: True`,
+  `lot4 match: True`, `lot5 match: True`; captures
+  `tmp/audit/lot{3,4,5}_rerun.txt`).
+- **The Lot 4 refutation is exhibited, not asserted:** the frozen bytes at
+  the cited location (lines 132–137 of the pinned page) carry the sentence
+  "the selected density vanishes exactly when `G_n + L_n → ∞`"; the harness
+  builds the countermodel `G_n=0, L_(2k)=1, L_(2k+1)=2k+2, Δ_0=3` with its
+  own suffix-max ledger machinery and `require`-gates every structural fact
+  (pd exactly at the deep anchors, anchor count `M²+4M`, density `2/(M+4)`,
+  `L_(2k)=1` for all k) before printing the refutation — density tends to
+  zero while `G_n+L_n` does not tend to infinity, a genuine failing input for
+  the page's iff, with the Cesàro repair named.
+- **The Lot 5 refutation is exhibited, not asserted — all four defects
+  verified against frozen bytes at this seat:** (1) the page's
+  `(= 0.29047…)` display is false — I re-derived the bracketing certificates
+  independently (`3^21369 > 2^33869` and `3^170951 < 2^270951` both re-run
+  as exact big-integer comparisons, and the Fraction algebra mapping them to
+  `0.29048 < 2−1/(log₂3−1) < 0.29049` re-checked exactly); (2) the two
+  H1-scoped `L578(e)` labels sit at exactly frozen `evidence/main.py` lines
+  17 and 297; (3) the advertised 20,200-seed / 105,792-chain /
+  433,757-window second implementation exists nowhere at the pin (my own
+  `git grep` sweep over the pinned `math/spine_potential/` tree returned
+  only the Lot 5 page itself and an unrelated L526 stdout dump; the
+  `repetition_length_rigidity` evidence tree contains no such driver);
+  (4) frozen line 157 literally claims to close "any non-pointwise clearance
+  budget" derivable from the ledger alone, while the family itself satisfies
+  the ledger-derivable non-pointwise law `ΣQ_i ≤ 4N` — the literal-scope
+  defect is real and the qualifier repair is the right shape.
+- **Tautology hunt over verdict-carrying legs:** Lot 3's leg carries 36
+  `require` gates plus scan-cap raises and names its mutation inputs
+  (`P(1,2)`, `Z(1,2)`, the 20-block density floor, alternating slope
+  targets); Lot 4's and Lot 5's legs are `require`/`need`-gated with named
+  failure tags throughout, and Lot 5's frozen-surface checks are anchored to
+  pinned bytes via `git show`/`git ls-tree` at the pin (each would fail if
+  the frozen text differed). No leg passes independent of the claims.
+- **Report hash integrity:** all eleven quoted SHA-256 hashes (three pages,
+  six evidence files, two committed logs) reproduce exactly from the pinned
+  bytes.
+- **(e) live-ledger fidelity:** my own `git rev-parse` reads give parent head
+  `91c1fca6f2386723ecd7151886b2c49aaa4deac2` and ledger blob
+  `1c8ff2c6ceefc1c8c4ca6110e450f1d65beb9051`, matching the report; live
+  tiers re-read at this seat (L577/L578/L579/L580/L393 tier 0,
+  L379/L325/L683/L11/L35 tier 1, L428/L527 open) match every (e) row.
+- **Disclosure handled honestly:** the accidental worktree context query is
+  disclosed in Lot 5's Independence with a blob-id MATCH audit against the
+  pin for all seven touched files; all adjudicative reads used pinned bytes.
+- **Surfaces:** `git status` shows nothing tracked touched outside the node
+  directory; the work record carries the current `42.2` stamp.
+
+No label correction required: no tracked text overstates what the evidence
+supports (the report promotes nothing, states the tier-0 holds explicitly,
+and each refuted lot's surviving fragments are named as survivals, not
+promoted).
+
+**Fingerprint (last write):**
+
+```text
+$ cd "$(git rev-parse --show-toplevel)" &&
+  NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_carry_shelf/.fractal/main.collatz.verify_carry_shelf;
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_carry_shelf/.fractal/main.collatz.verify_carry_shelf/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_carry_shelf/.fractal/main.collatz.verify_carry_shelf/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+```
+
+The token is the empty-input hash: the claim-bearing corpus surface (tracked
+diff plus untracked files, memory wiki and node tree excluded) is empty — the
+report extension and the three new harness legs live entirely under this
+node's own tree, outside the hash by the verify profile's rule.

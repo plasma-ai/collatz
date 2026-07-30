@@ -41,10 +41,32 @@ at the freeze; merge-base = HEAD = mission pin).
    (`fractal radio unsub --node=main.collatz --channel={public,outbox}`);
    `fractal radio subs` now prints an empty table (header only).
 
+## Iteration 42.2 checks (all green)
+
+1. **Committed-clean / no merge**: `git status` → "nothing to commit, working
+   tree clean" (node scaffold now committed on-branch at 0d29c8d5); no
+   `MERGE_HEAD`; `git log --merges main.collatz..HEAD` prints nothing
+   (exit 0, empty output).
+2. **Base unmoved**: `git merge-base HEAD main.collatz` →
+   `c94a7329c1042d84e801c2b19aa64c3d75d83af3` — literal match with the
+   iteration-42.1 recording above. No drift.
+3. **Seed pins resolve**: `git cat-file -e ca13c57a...` → exit 0;
+   `git cat-file -e c94a7329...` → exit 0. Artifact extraction re-verified:
+   `git archive c94a7329... math/.../L528.../leads/ | tar -t` → exit 0, all
+   five docket lot directories present
+   (`reset_toll_ceiling`, `even_bank_ledger_cap`,
+   `cofinal_clearance_inventory_fence` visible in listing head plus
+   `near_critical_sparse_selection_fence`, `aggregate_clearance_is_ledger_visible`).
+4. **Subscription table**: `fractal radio subs` → header only (empty). Still
+   unsubscribed from everything.
+
 ## Inbox log (sealed; metadata only)
 
 Iteration 42.1: `fractal radio messages` → 0 unread (0 total). No arrivals to
 log by UUID. No KILL/STOP.
+
+Iteration 42.2: `fractal radio messages` → 0 unread (0 total). No arrivals to
+log by UUID. No KILL/STOP. Seal holds.
 
 ## Seed anomaly (recorded, non-blocking; radioed to commissioner)
 
