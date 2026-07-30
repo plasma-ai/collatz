@@ -4,7 +4,8 @@ desc: |
   Open route (lead): the band form of the count escape — on every
   divergent tail with T_W infinite, the increment set T_{W+1}\T_W is
   infinite and along it, in FULL LIMIT, nu(N) >= |J ∩ [0,N)| → ∞ and
-  S(N) > nu(N)/3, at the same single value consumption (L326(iii)
+  S(N) > nu(N)/3 for all sufficiently late band times, at the same
+  single value consumption (L326(iii)
   once). One case, no case analysis; the width increment's role is
   the unjumpable one-halving landing band. Posed sub-problem: one
   independent fresh-context refutation pass, then the mint.
@@ -38,9 +39,15 @@ increment set `T_{W+1} \ T_W` is infinite, and along it — in full limit,
 not limsup —
 
 ```
-nu(N) >= |J ∩ [0, N)| → ∞ ,     S(N) > nu(N)/3 ,
+nu(N) >= |J ∩ [0, N)| → ∞ ,
+S(N) > nu(N)/3 for all sufficiently late N ∈ B_W (B_W = T_{W+1} \ T_W),
 J = { odd j : A(j) <= 2^W } (infinite by the word-only counting lemma).
 ```
+
+The sufficiently-late qualifier is the pooled verify steward's product-pin
+from its independent route pass (label `main.collatz.g2p.verify_g2p_pool2`):
+an early band time with nu(N) = 0 has S(N) = 0, so the strict clause holds
+exactly from the first positive prefix count on.
 
 **Mechanism.** L326(iii) (tier read live) forces `limsup A = ∞` through the
 L325(c) bridge already inside L581's proof; cofinal W-tameness supplies

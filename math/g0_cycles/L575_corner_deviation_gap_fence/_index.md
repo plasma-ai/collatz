@@ -180,9 +180,15 @@ restated whole is the open act; no independent tier is asserted.
   admissible), and the unconditional s_2 ceiling moved 190 -> 186
   (`evidence/first_deviation_cap/`, exact integers, self-anchored on
   the filed 114/190 rows).
-- [ ] Independent adversarial audit of the restated whole (the pool
-  at sea judges the pre-sharpening artifact; the cap edit joins the
-  pool #4 docket).
+- [x] Pool #3 independent verification: refuted-as-stated on the pinned
+  necessity sentence (gap_bound.py:24, 150 stated as necessary; exact
+  certified threshold 139, J = 2 attains) and the denominator-shifted
+  guard (independent_caps.py:167); both repaired in place, evidence
+  green at 28 PASS rows with the planted 4c regression. The
+  mathematical core survived all attacks. Keeper harness:
+  evidence/verify/ (pool #3 steward, frozen-pin instrument).
+- [ ] Pool #4 re-verification of the repaired surfaces and the cap
+  edit (verify debt, priced with the pool).
 - [ ] The sweep-backed cap beyond size: the deep all-odd sweep
   (return_time_census_path `evidence/allodd_deep_sweep/`, two
   independent implementations, 340,978,513 integers, zero survivors)

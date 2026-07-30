@@ -522,3 +522,17 @@ for the steer only (open, untiered — nothing in it is cited as
 established). This lead BOUNDS NOTHING: it is a strength calibration
 and an instrument record, not a step toward L527; the witness is an
 abstract sequence with no claimed integral realisation.
+
+## Steering verdict of record on (S) (the owning front's adoption)
+
+**De-prioritize (S)-direct effort — ADOPTED, with the reason on the
+record.** The scout's finitisation-gap grading and the burst-cooldown
+witness `w*`
+([[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]])
+locate the whole difficulty of (S) in its finitisation step and prove
+that step is not positionally closable; independently, the supply
+lane's route-(i) corollary (a witness word carries `DIV* ∧ H1` outright
+with no low bank) shows "consume the infinite tail" is insufficient by
+itself for bank-level conclusions. Effort on (S) routes through the
+RDX/integrality face or through the counting face (the residue-floor
+lead), never through sequence-level (S) manipulation.

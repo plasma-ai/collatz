@@ -84,9 +84,9 @@ Exact enumeration (independent refutation-first verifier green on all
   the type-A exit-gap law is prefix-independent geometric:
   `P(g = t | first exit type A) = 2^{1−t}` — shares 1/2 and 1/4 at
   `g = 2, 3` always. The door's measured period-2 oscillation (length-2
-  window: `g=3` share `24785/32287 = 0.7676`, `g=2` share
-  `4840/32287 = 0.1499`; length-1 window: `g=2` share
-  `26371/54272 = 0.4859`, `g=3` share `14804/54272 = 0.2728` — the
+  window: `g=3` share `24785/32287 = 0.7676...`, `g=2` share
+  `4840/32287 = 0.1499...`; length-1 window: `g=2` share
+  `26371/54272 = 0.4859...`, `g=3` share `14804/54272 = 0.2727...` — the
   full histograms reproduced exactly by a raw-T independent rerun) is
   therefore a property of the NON-HAAR orbit-generated entry multiset,
   not of any unconditioned cylinder tree — exactly the self-selection

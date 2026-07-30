@@ -1,0 +1,13 @@
+{
+ "identity": {
+  "events_checked": 243,
+  "worst_relative_offset_error": "13/243",
+  "worst_float": 0.053497942386831275
+ },
+ "probe": {
+  "tested": 40446,
+  "jmax": 60,
+  "R": 600,
+  "hits": []
+ }
+}

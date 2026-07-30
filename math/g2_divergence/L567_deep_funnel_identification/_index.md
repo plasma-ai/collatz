@@ -1,81 +1,39 @@
 ---
 name: g2_divergence/L567_deep_funnel_identification
 desc: |
-  L567 (the deep funnel -- one object): the CARRY-DEEP residual
-  (the v3 object), the 3-adic kernel's pointwise gap, and the
-  coset-minimum target are one object, multiply witnessed from
-  three independent directions (depth-mantissa expulsion,
-  arrival-mantissa canonicalization, the single-inequality form),
-  with every Fourier/moment/completion detour priced closed. One
-  coset-minimum increment advances all three programs -- fund the
-  gate once. A target-map identification. Map: T.
+  L567 (conditional funnel transfer -- refuted as stated by the
+  pool2 pooled verification, re-scoped in place): the
+  depth-mantissa identity v_2(x - x') = min(d, d') (d != d') or
+  d + v_2(m - m') (d = d') holds unconditionally; L548's f = 1
+  kernel identity stops at conductor 3^{2k_1}, not an L568
+  window; and IF a bidirectional inventory/transport theorem
+  lands, THEN L568 windowed-minimum lower bounds transfer to the
+  inventoried stratum. No one-object identity. Map: T.
 tags: []
 sources: []
 id: L567
 statement: |
-  Source registry ids L399, L400, and L404 are now live tier-0
-  filings, respectively
-  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]],
-  [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and
-  [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]];
-  L402 remains filed as
-  [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]. Each live
-  row is consumed at its own tier; no source-registry grade transfers.
-  (IDENTIFICATION): the CARRY-DEEP residual (the v3 object -- the
-  unbounded-depth branch residual of the CARRY face's depth
-  split), the 3-adic kernel's pointwise gap (the source program's
-  (K)-pointwise object), and the coset-minimum target (L568) are
-  ONE object, multiply witnessed from three independent
-  directions: (i) depth-mantissa factorization (source registry
-  row L399, filed as
-  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]] at tier 0): v_2(x - x') factors as min(d, d') plus mantissa
-  agreement; unbounded-scale germ revisits are expelled into
-  equal-depth mantissa-agreement schedules; scale-l realizers
-  occupy one class mod 2^{E+l}; supply is dead at l >= j. (ii)
-  arrival-mantissa canonicalization (registry row L402): arrival
-  mantissas are word-determined mod 3^{o(s)} and, past an
-  explicit threshold, EQUAL the canonical representative -- the
-  infinite tail of any hypothetical deep-horn orbit is 100%
-  canonical, and the wall is typed as x2-x3 coset
-  equidistribution. (iii) the single-inequality form (source
-  registry row L400, filed as
-  [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] at
-  tier 0): depth-a hit density 1/(a+1) against available mass
-  3/(5a^3), with the aperiodic complexity floor (slope 1.7095)
-  and the lambda >= 1 fence killing the design space around it.
-  (PRICING, source registry row L404, filed as
-  [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-  at tier 0): every Fourier/moment/completion
-  detour is quantitatively closed (exact two-sided
-  pseudorandomness at every 3-adic scale; the counting law
-  N_tau(Y) <= 2 Y^{log_3 2}), and the fundable residual is named:
-  coset-segment minima at ladder conductors -- L568's family.
-  (CONSEQUENCE): one windowed coset-minimum increment advances
-  the deep-horn program, the kernel-pointwise program, and this
-  funnel simultaneously -- L568's missing bound is the gate; do
-  not fund the same lane twice. (RIDER): registry id L403's
-  certified repaired wording is filed as
-  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].
-  Its F1 leg identifies the kernel-pointwise object on f=1 with
-  the corresponding coset-segment minimum at the power-of-three
-  conductor 3^{2k_1}.  It supplies no lower bound for that
-  minimum and no weld to an S-unit coset family: for
-  \(k_1\ge1\), \(3^{2k_1}\) is never of the form
-  \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
-  \(\langle2\rangle\).  The funnel weld to L568 therefore remains citable
-  only as residual NAMING under L548, not as an identity with L568's
-  S-unit-conductor family.  Discharge requires a
-  conductor-transport step from \(3^{2k_1}\) or an index-3 descent
-  from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
-  own claim — neither exists in this corpus.  A target-map identification,
-  not progress on the target.
+  Setting: the shortcut map T(x) = (3x+1)/2 for odd x, x/2 for
+  even x, as in L325. (DEPTH-MANTISSA IDENTITY, unconditional):
+  if x != x' and x + 1 = 2^d m, x' + 1 = 2^{d'} m' with m, m'
+  odd, then v_2(x - x') = min(d, d') when d != d', and
+  v_2(x - x') = d + v_2(m - m') when d = d'. (CONDITIONAL FUNNEL
+  TRANSFER): L548 identifies its f = 1 kernel object with a
+  4<8>-segment minimum modulo 3^{2k_1}, but this is not an L568
+  window: for k >= 1, 3^{2k} is never an S-unit conductor
+  |2^A - 3^K|, and <8> has index 3 in <2> mod 3^{2k}. Suppose a
+  new theorem supplies, for every event in a stated DEEP/kernel
+  stratum, (i) a signed admissible L568 rung and anchored window,
+  (ii) a bidirectional conductor transport or valid index-3
+  descent identifying the event's representative with that
+  window, and (iii) preservation of the consumer inequality. Then
+  a lower bound for those L568 windowed minima gives the
+  corresponding lower bound on that stated stratum. No "one
+  object", universal tail, or all-three-program consequence is
+  asserted without these hypotheses.
 status: proved
 tier: 0
 depends_on:
-  - L402
-  - L543
-  - L544
-  - L545
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
@@ -109,98 +67,108 @@ welding the kernel-pointwise object to the S-unit coset family.
 
 ***
 
-**Significance.** The funnel is why the board has a CENTER gate
-instead of three separate campaigns: the deep-horn residual that
-[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s DEEP
-branch isolates, the 3-adic kernel's pointwise gap, and the
-windowed coset-minimum target of
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568]] are
-identified as one object -- so a single increment on L568's
-missing bound pays three programs at once, and conversely no
-program of the three should be funded as its own lane. The three
-witnesses are independent in mechanism (2-adic expulsion, 3-adic
-canonicalization, density pricing), which is what earns the word
-"funnel" rather than "analogy".
+**Significance.** The funnel lane's honest residue: one unconditional
+elementary identity, one proved obstruction, and one conditional transfer
+sentence. The one-object identification this id once asserted -- the
+CARRY-DEEP residual, the 3-adic kernel's pointwise gap, and the coset-minimum
+target of [[g2_divergence/L568_coset_minimum_reduction/_index|L568]] as ONE
+object, multiply witnessed from three directions -- is refuted as stated: its
+own rider says the essential L548-to-L568 weld is residual naming, not an
+identity. What remains navigational is the mechanism-level analogy among
+2-adic expulsion, 3-adic canonicalization, and the density inequality --
+retained only as route motivation, never as warrant. The transfer sentence is
+transitivity and says nothing until the inventory map is supplied; supplying
+it is the
+[[g2_divergence/L567_deep_funnel_identification/doors/identity_weld/_index|identity_weld]]
+door.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L567 as the funnel identification of its CARRY program: the DEEP
 residual, the 3-adic kernel gap, and the coset-minimum target
 witnessed as one object from three directions]].
 
-**Standing (a composition, recorded honestly).** Recorded by its author; tier 0.
-The identification composes live L402 with the live tier-0
-filings L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]],
-L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and
-L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
-plus registry id L403's repaired and narrowed tier-1 filing
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]. Each is
-consumed at its own tier; no source grade transfers. The registry-location
-defect is repaired, but the funnel statement itself has had no independent
-adversarial pass, and the identified object IS the open
-problem: nothing lower-bounds any windowed coset minimum (that is
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing clause, not
-this claim's). The one owed item of this claim's own is the door:
-[[g2_divergence/L567_deep_funnel_identification/doors/identity_weld/_index|identity_weld]];
-under [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], the
-funnel weld to L568 remains residual NAMING until one of the two bridge claims
-is filed.
+**Standing (refuted as stated; re-scoped in place).** Recorded by its author;
+tier 0. The row's original statement was **refuted as stated** by independent
+pooled fresh-context verification charged to refute it -- the pool2 steward,
+whose report is committed at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 3), with its
+runnable harness beside it at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l567/`. The statement now
+carried is the re-scoped warranted clause set: the depth-mantissa identity,
+the conductor/subgroup obstruction, and the conditional transfer. The original
+statement is superseded -- retained in git and quoted whole in the report's
+lot-3 restatement -- and, per the L416--L419 precedent, a superseded statement
+stays citable, never relied on. What survives, warranted: the depth-mantissa
+identity, with elementary proof (subtracting the displays gives
+x - x' = 2^d m - 2^{d'} m'; for d < d' factor out 2^d and the remaining
+factor is odd, symmetrically for d' < d; for d = d' distinctness gives
+v_2(x - x') = d + v_2(m - m')) -- pool2 additionally checked 523,776 distinct
+odd pairs through 2047 and 344,405 nonvacuous expulsion scales; the
+conductor/subgroup obstruction (3^{2k} is not an S-unit conductor for k >= 1,
+and <8> has index 3 in <2> mod 3^{2k}), independently re-derived by pool2 by
+the mod-3/mod-8 plus LTE argument recorded on
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s page -- the
+finite pool2 sweep is an independent check, not the proof of its unbounded
+quantifier; and the conditional transfer, which is transitivity. The
+obstruction proves the funnel weld is MISSING; nothing on this page supplies
+it.
 
-**How to verify.** The claim's warrant is compositional over its
-named inputs. Every quantitative display on this page (the
-1/(a+1) vs 3/(5a^3) densities, the complexity slope 1.7095, the
-counting law N_tau(Y) <= 2 Y^{log_3 2}, the lambda >= 1 fence) retains
-source-registry provenance but is consumed from live L543--L545 and L402 at
-their own tier 0 — a machine leg cannot add content to those quotations, so
-this page carries no independent proof of them. The reader's checklist: (1) each of the three
-witnesses names its registry row and a distinct mechanism (2-adic
-expulsion, 3-adic canonicalization, density pricing) — the
-independence earning "funnel" is mechanism-level, checkable by
-reading; (2) the identification asserts naming, never a bound —
-confirm no clause lower-bounds a coset minimum (that is
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
-missing clause); (3) the RIDER records that
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
-proves the f = 1 identity only at conductor \(3^{2k_1}\), while its
-N3 arithmetic leaves the funnel weld to L568 citable only as
-residual NAMING until a conductor-transport or index-3 descent
-claim is filed; the identity_weld door carries exactly that
-obstruction and those two ways in; (4) the CONSEQUENCE clause follows from the
-identification by transitivity alone.
+**Defect record (pool2, lot 3).** The exact defects of the superseded
+statement, each with the audit's finding:
 
-**What this claim does NOT assert.** No progress on the target:
-the funnel re-points lanes, it does not bound anything. The f = 1
-identity in
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
-does NOT assert a funnel weld to L568: it supplies no lower bound
-and no S-unit-conductor transport, so that weld remains residual
-NAMING. Nothing
-here touches the SAT branch or kill(DIV).
+| Defect | Audit finding |
+|---|---|
+| Internal contradiction | IDENTIFICATION said the three residuals "are ONE object"; the rider said the L548-to-L568 relation is residual naming, NOT an identity, and opened the identity_weld door. |
+| Missing conductor map | L548/L557 live at power-of-three conductors and <8>; L568 lives at S-unit conductors and <2>. |
+| Missing global inventory | No map joins every L543 pair schedule and L402 word class to an offset, rung, sign, and window in L568. |
+| Unwarranted universality | L402's 100%-tail canonicalization and typing are source-only; finite word-determination checks do not prove them. |
+| Pricing as identity evidence | Density and aggregate-method prices constrain possible methods; they do not prove equality of objects. |
+| Evidence absence | The superseded statement had no own evidence tree for the central identity. |
+| Contract (e) | L402/L543/L544/L545 are tier 0 and were substantively consumed; L568 failed in the same verification batch. |
+
+**How to verify.** The depth-mantissa identity and the obstruction are
+elementary: read the proofs in the standing paragraph and re-derive them. The
+conditional transfer is propositional. The reader's checklist: (1) no clause
+asserts a one-object identity, a universal tail, or any all-three-program
+consequence except under hypotheses (i)--(iii); (2) the obstruction
+parenthetical in the statement is exactly why L548's f = 1 identity is not an
+L568 window; (3) nothing on this page lower-bounds any coset minimum (that is
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing object,
+not this claim's).
+
+**What this claim does NOT assert.** No one-object identity, no progress on
+the target: the transfer sentence re-points lanes only if its hypotheses are
+supplied, and none is. The f = 1 identity in
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] does NOT
+assert a funnel weld to L568: it supplies no lower bound and no
+S-unit-conductor transport, so that weld remains residual NAMING. The rows
+L402, L543, L544, L545 are cited above as bare ids in the defect record only
+-- read context, not consumption; the mechanism analogy they once witnessed is
+route motivation, never warrant. Nothing here touches the SAT branch or
+kill(DIV).
 
 ## Roadmap
 
-- [x] The three composed source rows now stand as live tier-0
-  filings: L399 ->
-  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]], L400 ->
-  [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and L404 ->
-  [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]];
-  [[wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] remains filed.
-  Each is consumed only at its own tier, and the funnel statement itself
-  has had no independent adversarial pass.
+- [x] Refuted as stated by the pool2 pooled verification (lot 3) and
+  re-scoped in place onto the warranted clause set; the defect record above
+  carries the exact findings.
+- [x] The surviving arithmetic stands with proof on this page: the
+  depth-mantissa identity and the conductor/subgroup obstruction (the latter
+  shared with [[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
+  rider record).
 - [ ]
   [[g2_divergence/L567_deep_funnel_identification/doors/identity_weld/_index|identity_weld]]
-  -- registry id L403's repaired wording is
-  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], but
-  the funnel weld to L568 remains citable only as residual NAMING until a
-  conductor-transport or index-3 descent claim is filed.
+  -- the transfer's hypotheses (i)--(iii) as one obligation: a bidirectional
+  inventory onto signed, anchored L568 windows via a conductor-transport
+  claim or an index-3 descent claim, landed as its own claim.
 
 **Next:**
 
-1. Fund the gate once: the windowed coset-minimum bound, L568's
-   missing clause -- the identified object itself; by the
-   CONSEQUENCE clause one increment there pays the deep-horn,
-   kernel-pointwise, and funnel programs simultaneously.
-2. identity_weld -- bridge
+1. identity_weld -- supply the inventory map: bridge
    [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s
    own-conductor F1 identity to L568 by a conductor-transport claim
-   or an index-3 descent claim; until one is filed, the funnel weld
-   remains residual NAMING.
+   or an index-3 descent claim; the obstruction on this page prices
+   why nothing weaker discharges hypothesis (ii).
+2. The windowed coset-minimum bound (L568's missing object) -- the
+   transfer's payoff is empty until a lower bound exists to
+   transfer; fund the gate once, on L568's door.

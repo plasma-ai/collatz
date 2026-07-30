@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:40:00Z
-updated: 2026-07-30T04:40:00Z
+updated: 2026-07-30T11:25:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary
@@ -77,8 +77,9 @@ PROBE 1).
   printed disclaimer "not related to the 3x + 1 Conjecture in any
   immediate way" — the only published study of Φ's internal structure
   disclaims contact; Φ and Φ⁻¹ are nowhere differentiable (no analytic
-  transfer, consistent with the q-difference lane's recorded absence of
-  a carrying functional equation).
+  transfer; printed functional equations for the pair DO exist — of
+  argument-doubling type, see the Rozier pin below — but none of
+  q-difference type, so the q-difference lane's fence stands untouched).
 
 ## The nearest-miss record (what is provably absent in print)
 
@@ -96,6 +97,37 @@ the seed side. (4) The autonomous single-orbit digit-avoidance genre's
 difficulty bar is the Erdős 2^n-ternary conjecture (open since 1979);
 adaptivity cuts both ways against it: it destroys the sampling-rigidity
 slack but supplies the hop identity, which the Erdős problem lacks.
+
+## The Rozier 2019 pin (adopted)
+
+O. Rozier, "Parity sequences of the 3x+1 map on the 2-adic integers and
+Euclidean embedding", Integers 19 (2019), article A8 (arXiv 1805.00133),
+fetched at theorem level — the nearest printed contact with Φ's internal
+structure beyond Bernstein–Lagarias:
+
+- **Theorem 2 is a PRINTED functional-equation pair for the conjugacy**:
+  `Φ(2z) = 2Φ(z)`, `Φ(2z+1) = (2Φ(z) − 1)/3` (equivalently
+  `Q⁻¹(2x) = 2Q⁻¹(x)` and its odd companion) — argument-doubling
+  (self-similar, 1-Lipschitz) type, NOT q-difference (`z → z^q`) type;
+  the q-difference fence is untouched. Φ is thereby the address map of
+  the affine 2-adic IFS `{2x, (2x−1)/3}` (measure-genre relatives are
+  ghost-admitting — a frame, not a lead). Independently verified at
+  exact points: the seed-side pair at `z = 0, −1, 1` and the word-side
+  `u(2x+1) = (2u(x)−1)/3` at `x = −1` (`u = −1`) and `x = 0`
+  (`u(1) = −1/3`).
+- Lemma 1 / Theorem 1 / Corollary 2 print the inverse-transform formula
+  — verbatim this page's `ν(w)` series and its complementary form
+  `x = −1 − Σ (1−s_k)·2^k·3^{−σ_k}`.
+- Corollary 3 proves `Q^{2^k}(x) ≡ x (mod 2^{k+4})` and Theorem 5
+  proves ergodicity of Q on unions of 2-adic balls centered at its
+  cycle elements — the closest printed objects to "2-adic distance to a
+  periodic orbit" along these maps (distance under Φ, not along
+  T-orbits).
+
+This pin re-prices the previous nearest-miss recollection that no
+carrying functional equation for the pair exists in print: one exists,
+of doubling type; the absence that matters to the fenced lane (a
+q-difference-type equation) is confirmed, not weakened.
 
 ## What would sharpen it
 

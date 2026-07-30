@@ -33,8 +33,32 @@ the H2-scoped weakening). Adoption and ranking are the owning front's;
 this map ranks as the front's second live map, complementary to the direct
 DIV-face kill (`div_face_direct_kill`, the map of record) — the two share
 the CARRY face as their common hard core and differ on the DIV side (FLOOR
-here, at a strictly higher price than the target needs; the H2-spending
-strict candidate there).
+here; the H2-spending strict candidate there).
+
+**Two-lane wedge, adjudicated; and the post-FLOOR convergence.** The
+standing ranking question (the two maps named different last DIV objects)
+is settled: `div_face_direct_kill` stays the map of record, on hypothesis
+economy — its DIV side never priced FLOOR — and this map ranks second, not
+as a loser but as the value-side supply chain. Post-FLOOR the discriminating
+fact is moot in substance: FLOOR is minted
+([[spine_potential/L683_garcia_tal_floor/_index|L683]], tier 1), this map's
+DIV half is bought at corpus price, and BOTH maps converge on the same
+single residual — the CARRY face, PF-H2-minus on the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]
+lead. This map's board composition (the g1–g9 gap chain below) is the
+standing inventory of value-side mechanisms that residual can consume.
+
+**The recomposed board composite (spine dependency list).** The board rows'
+honest conditional recomposition — the strongest composite the tree
+warrants, every unwarranted clause converted to a named hypothesis, twin
+and ghost answered, separator pricing stated — is graded at
+conditional/candidate-proof rung, with its consistency layer independently
+witnessed twice (a full verification pass and a second disjoint
+re-implementation at a later resolution seat). Its hypothesis normal form
+IS this spine's dependency list: the composite stands exactly on the
+re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
+their pages) plus the tier-1 band it cites; nothing in it leans on a
+refuted-as-stated clause.
 
 An end-to-end map on the G2' kill per the map form of `wiki/anatomy.md`; the
 map asserts navigation, never standing, and its composed warrant prices the

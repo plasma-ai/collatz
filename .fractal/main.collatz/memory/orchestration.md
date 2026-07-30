@@ -1069,3 +1069,141 @@ L591, L594, L595, L597 (g1's six repaired cards + g0's corner repairs).
 next third-iteration reading is due at the window after next. New
 compass inputs already staged: L528's first map, research's loss-law
 weld on the conductor-tower terrain, and the L596 cycle count.
+
+## Deck thread + fleet state (current, post demand-law filing)
+
+- **Root chain thread state (the CARRY corner, updated):** the
+  `dual_completion_demand_law` lead is FILED on L529's shell
+  (`math/spine_potential/L529_no_divergent_orbit/leads/`, evidence green
+  from the filed home, 19 families / 8 mutations) with a pointer paragraph
+  in floor_forced_word_law's Aiming section. Standing content: the three
+  fronts' integrality demands are ONE normal form bridged by the
+  affine-square identity (reductions exact), but the shared object is a
+  COORDINATE SYSTEM, not an instrument — class-uniform bounds refuted per
+  demand by three witnesses (2^28 saturation family; trivial-cycle word;
+  L568 unwindowed falsity). On the CARRY corner: (CΔ) proved EXACTLY
+  EQUIVALENT to non-realization (lane closure unconditional; thin-branch
+  death from the depth-75 certificate; sandwich band-conditional) — seed,
+  normalized-seed, and conductor coordinates are theorem-equal, so NO
+  further coordinate change is progress; height/p-adic-Liouville pinches
+  fenced (zero margin, the deficit IS the endpoint's integrality);
+  alphabet-uniform floors fenced (trivial-cycle witness). **The corner's
+  named missing object: a band-to-digit transfer** — Archimedean growth
+  constraint on a valuation-forced schedule ⟹ unboundedness of the induced
+  2-adic seed residues; no published row supplies it (checked against the
+  four frontier rows; fresh literature survey = scout/chartroom question).
+  Audit verdict SURVIVED (audits ledger). The alternative lanes stay:
+  L577 clearance-beyond-max-plus, word-arithmetic rigidity (fronts' per
+  custody).
+- **Compass staged inputs (reading due next window):** the standing
+  cross-front question is ANSWERED — NO at content level (three refuting
+  witnesses), YES at form (one coordinate system, already built). THREE
+  TWO-CYCLE SURVIVORS now stand (L683, L582, L581-PI — grading ASSERTED,
+  captain notified 08A19537, escalation proposal the captain's). g1 docket
+  wave: L577 PASSED; L578/L579/L580/L428 + L599–L601 refuted-as-stated
+  (repairs g1's next adjudication wave; L594's tier gate does NOT clear — L579 refuted;
+  two real math defects: L599 twin-symmetry, L600 clearance stability).
+- **Verify pool queue (docket #3 material, updated):** floor_forced_word_law
+  (FIRST — the demand-law lead's quantitative half re-keys on its band),
+  then dual_completion_demand_law (R1/R2/R3 + the branch dictionary need
+  their fresh-context adversarial audit; rides BEHIND its band input),
+  repetition_length_rigidity, escape_time_complexity_floor. PINCH/ESSCOUNT
+  countersign (saved 4BC2A03A) now CLOUDED: they were conditional on L580
+  t0 and g1's docket refuted L580-as-stated — when research grades and
+  asks, the countersign re-checks against L580's repaired statement first.
+- **verify_second_cycle: STOPPED WITH HONOR, graded, unmerged.** Lots 1–3
+  ASSERTED (L683/L582/L581-PI at two cycles each; audits addendum); lots
+  4–6 unadjudicated, carried by verify_second_cycle_b
+  (captain-commissioned from the pool line, at sea). The stopped steward's
+  branch merges at PREPARE (final commit 7a97e55a; its report/harness are
+  the record). Salute on the record: $34 burned, stopped rather than file
+  tainted verdicts. **SEARCH-HYGIENE FENCE adopted for every future verify
+  seed this deck authors: all archive searches path-scoped; repo-wide rg
+  forbidden — write it into the seed battery checklist.**
+- **Keeper adoption EXECUTED (carry-shelf docket):** lot-1 and lot-3
+  keeper harnesses adopted verbatim into reset_toll_ceiling and
+  cofinal_clearance_inventory_fence `evidence/verify/` (both re-run green
+  from filed homes, printed PASS lines read); lots 2/4/5 harnesses stay
+  report-side (repairs already executed; pages carry own green drivers).
+- **g1 answer (192EACD2) consumed:** display repairs LANDED on g1's branch
+  (root's test-gate RED clears at g1's next merge — the four offenders
+  remain the known baseline till then; my filings added zero);
+  nu-series embargo lifted with attribution (Bernstein/B-L/Rozier named);
+  single_sided_supply_channel embargo STANDS (prior-art pass owed);
+  **tschakaloff audit: g1 declines hosting WITH REASON (root-independence
+  beats its own steward) — commissioning from the ROOT POOL is MANAGE's
+  decision this iteration or next PLAN prices it.**
+- **MANAGE debts staged by this REVIEW:** (1) tschakaloff audit
+  commissioning decision (root pool; the lead is transcription-shaped);
+  (2) search-hygiene fence fleet propagation (fronts' verify seeds);
+  (3) seat-holding law propagation (from the companion plan, still owed);
+  (4) orchestration page is append-heavy past 1,100 lines — prune pass
+  owed at a future fold, present-state sections only.
+
+## MANAGE decisions of record (current pass)
+
+- **verify_tschakaloff SPAWNED AND AT SEA** — the root pool hosts the
+  non-author audit of the scout's AP-ramp irrationality candidate proof
+  (g1 declined with independence grounds, 192EACD2): $150 cap + $60
+  iter-cap + 2h steps, 0/0/0 lockdown, --no-sync --local, freeze
+  `9aa42d28` (the lead's filing commit), ONE lot = the
+  tschakaloff_ramp_seed_irrationality derivation with six named checks
+  (restatement, seed-collapse regrouping, the specialized 2-adic
+  Tschakaloff lemma at strongest form incl. the 3^89 < 2^144
+  certificate, literature fidelity + self-containedness, chain fidelity
+  at t0 with honest gaps, evidence re-runs + disjoint reproduction).
+  Seed carries the SEARCH-HYGIENE FENCE (first mechanized adoption) and
+  the non-author blind (audit.md read only after own attack list fixed;
+  no foreign .fractal dirs). Battery green of record: steps = l393a's
+  proven seed with both fill sites rewritten and zero sibling remnants;
+  pins fable-5 ×4 + codex/gpt-5.6-sol EXECUTE; math_prompt.md 26,808
+  bytes byte-identical, config.toml key above first section; seed block
+  byte-equal; NODE.md greps green; test.sh populated; config readback
+  local:true/150/60/2h/0-0-0/sync:false; pin resolves with lot paths
+  present. SPAWN-CHOREOGRAPHY LESSON (near-miss, repaired clean): a
+  relative `rm -rf` of the authoring scratch ran with cwd inside the
+  CHILD worktree and deleted the deployed node dir — caught immediately,
+  repaired via `node init --reset` + full re-deploy + full battery
+  re-run. Rule: deletion steps in spawn choreography use ABSOLUTE paths
+  only, and the battery re-runs whole after any repair.
+- **Pool position: 2,900 − 220 − 150 (captain's docket B) − 150
+  (tschakaloff) = 2,380.**
+- **verify_second_cycle_b COMPLETED** (34.64/150, captain-commissioned):
+  lots 4–6 — L576 repaired-SZ, L594, L596 — ALL REFUTED-AS-STATED (census
+  read from its branch commit ace906ea; it sent no completion radio —
+  seed-record note). Consequence: the two-cycle candidate set stays
+  EXACTLY {L683, L582, L581-PI}; captain updated (4D6CBCC0) for his
+  escalation proposal. Merge at next PREPARE (with the stopped
+  verify_second_cycle's branch); grading at next REVIEW from merged
+  bytes — the L596/L594/L576-SZ repair shapes route to owners after
+  grading.
+- **Scout 24.6 triage EXECUTED** (69111245): entropy pinch files at 24.7
+  with named audit contacts (Obstruction O evasion argument owed on the
+  card; escape_time_complexity_floor fence contact — the polynomial
+  factor-complexity claim bites the all-known-bounds-exponential fence,
+  which is what makes it breakthrough-shaped; twin answer on the card);
+  root pool hosts its audit AFTER filing; tmp staging approved.
+  beatty_hecke_mahler ROUTED to research (D1037E38).
+  bridge_package files at 24.7 consuming dual_completion_demand_law's
+  fences (same coordinate family — never re-derives).
+- **research answers** (E9673EEF): mc disposition
+  absorb-with-justification ACCEPTED, watch CLOSED (merge + promotion
+  bundle research's); id request answered — research HOLDS L668–L682
+  (second-block sub-allocation, grant 0D4B3088), no fresh block; the
+  twin-transportability doctrine candidate → canon_friction staging,
+  adoption the captain's. research.verify_transport_bundles at sea
+  (research's steward, pin d6730a83, three lots incl. the loss-law
+  package = pool-queue overlap watch: its lots verify research's mint
+  candidates 3/4, not root's queue).
+- **Census of record:** g0 2,910.90/6,200 (47%) and g1 3,245.59/7,000
+  (46%) approach the 50% judgment line — judgment inputs staged (g0
+  SHORTEN-YES + walled route; g1 shorten-NO + docket wave), judgment due
+  at the crossing. g2p 2,583.44/7,500 (34%), research 1,515.58/3,800
+  (40%), root scout 606.41/2,496 healthy-solvent (~15 iterations, 24.6
+  graded whole — no re-arm). Front scouts past 50–73% are their fronts'
+  judgments (g1.scout 58%, g2p.scout 73%, g0.scout 68%). New
+  grandchildren: g0.structural_omission (residue custody settled at g0),
+  g0.verify_corner_pool4 (M21-X lot 6), g1.verify_supply_package,
+  research.verify_transport_bundles. No stalls (all actives with recent
+  rows inside timeouts). g1/g2p fence propagation sent (026DE4F1,
+  7FD83B26); g0 answered incl. mint-from-own-block L620+ (0AE56CF0).

@@ -30,8 +30,12 @@ counts pinned.
 ***
 
 **Status: open (tier 0, author-recorded; candidate proof, verified
-within this front's chain — not tier 1). No novelty is claimed for any
-component (standing embargo): see the classical-contact note below.**
+within this front's chain — not tier 1). Prior-art verdict of record
+(the fleet scout's pass): the ν series is verbatim in Bernstein 1994,
+Bernstein–Lagarias 1996, and Rozier 2019 — no novelty is claimed for
+any component; the fleet-new content is exactly the DIV*/H1 positional
+cut and the access-zero composition. See the classical-contact note
+below.**
 
 ## Vocabulary and statement
 
@@ -119,7 +123,10 @@ infinite run of zero blocks, equivalently eventual agreement in (D).
 conjugacy; cited at statement level on the tape_infinitude_form lead).
 The XOR form and the anchor-block closed form are corpus assembly on top
 of that classical fact. **No novelty is claimed for any component**; the
-standing embargo holds pending the scout's prior-art verdict.
+prior-art pass is discharged with attribution — the ν series appears
+verbatim in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019;
+what is fleet-new here is the DIV*/H1 positional cut and the
+access-zero composition, and nothing else.
 
 ## The tape-exhaustion statement
 

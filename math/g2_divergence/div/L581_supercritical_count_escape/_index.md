@@ -49,7 +49,7 @@ depends_on:
   - L362
   - L584
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T04:50:00Z
+updated: 2026-07-30T11:49:09Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
@@ -71,6 +71,10 @@ even-run and odd-step lemmas, the L325(c) factorization bridge, the
 mechanical schedule regenerated independently (multiplier band, bounded
 ratio, unbounded S along record highs), and the capped (100)^inf stream
 exhibit. Exact int/Fraction arithmetic; exit 0 = green.
+
+[[g2_divergence/div/L581_supercritical_count_escape/leads/_index|leads/]]: L581's leads shelf: the post-FLOOR wall and sign records — the
+diagonal-exposure wall (Statement A the brick; the pinch scoped to
+depth >= 3) and the anchored cost's plus/mirror sign separation.
 
 [[g2_divergence/div/L581_supercritical_count_escape/routes/_index|routes/]]: Route shelf of the supercritical count escape: sharpenings and
 successor statements of L581's escape mechanism.

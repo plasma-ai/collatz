@@ -12,7 +12,35 @@ updated: 2026-07-29T17:35:00Z
 
 # calibration
 
-Current picture (through iteration 5's REVIEW):
+Current picture (through iteration 8's REVIEW):
+
+- **Iterations 6-7 (both died at detached seats, zero filed output)**:
+  their planned CONVERGE/RESOLVE lines effectively transferred to 4.7
+  and 4.8 as adopted-dossier verification; the two-iteration failure
+  cost ~$180 of detached-seat spend that produced verified-but-unfiled
+  product 4.8 then landed. Lesson priced in: incremental record
+  discipline is now in every detached-seat contract (a seat death loses
+  minutes, not the record), and REVIEW parallelizes mechanical filing
+  packages to subagents when the docket is 3+ iterations of backlog.
+- **Iteration 8 planned vs recorded**: planned ceiling ≈ $440 (ATTACK
+  35, CONVERGE ≤ 150, RESOLVE ≤ 120, REVIEW ≤ 90, MANAGE ≤ 20,
+  attached rest ≈ 25). Recorded: ATTACK ≈ $9 (codex, under cap),
+  CONVERGE + RESOLVE ≈ $65 by budget delta (WELL under their $270 of
+  lines — the heavy verification had already happened at 4.7 and was
+  adopted, not repeated; the seats sized to done-condition distance
+  exactly as priced); REVIEW ≈ $60-75 including three parallel filing
+  subagents (~$25 of subagent tokens) on the campaign's heaviest
+  filing docket (4 board-row repairs + L582 tier move + 5 new leads +
+  2 map reconciliations + door retirement + mints). Iteration total
+  ≈ $150-170 vs $440 ceiling — the overestimate came from pricing the
+  chain as if 4.7's verification had not happened. NEXT
+  confirm-and-close pricing: CONVERGE ≤ $60, RESOLVE ≤ $40 when the
+  heavy pass is adopted; keep the full lines only for fresh heavy
+  product.
+- **Steward/verify pricing unchanged**: $250 for 4-6 subjects stands
+  (pool3 armed at that number).
+
+Previous picture (through iteration 5's REVIEW):
 
 - **Iteration 5 planned vs recorded**: planned ceiling ≈ $430–450
   (ATTACK cap 35, CONVERGE ≤ 150, RESOLVE ≤ 120, REVIEW ≤ 55, MANAGE

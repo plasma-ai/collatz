@@ -6,8 +6,9 @@ desc: |
   equivalently as discrete-log avoidance -- the dlogs of the few
   small elements avoid the wall-relevant windows. Relocates the
   mystery from minimum size to dlog position. Tier-0 lead
-  material, not probed; adoption reads the probed copy on L419's
-  ladder.
+  material, not probed; adoption reads the live probed copy on
+  L419's ladder (L419 itself is refuted-as-written terrain:
+  citable, never relied on).
 tags: []
 sources: []
 status: open
@@ -32,11 +33,14 @@ nontrivial once the order of 2 mod D is a power of D (author-recorded
 at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4).
 
 **Pre-probe copy.** This copy predates the lead's bridge-pricing
-probe: the probed copy, with its transcribed anchor, named
-obligations (DL-DOMAIN, DL-POSITION, DL-ANCHOR), and evidence leg,
-rides L419's ladder at
-[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|L419's copy]],
-and adoption reads the probed copy, never this one.
+probe: the live probed material — the transcribed anchor, the named
+obligations (DL-DOMAIN, DL-POSITION, DL-ANCHOR), the (PRUNE)
+incidence sieve with its census, and the evidence leg — is
+[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|the probed copy]],
+and adoption reads that probed material, never this one. Its host
+claim L419 is refuted-as-written terrain: citable, never relied on —
+the probed copy is consumed as the lead's own record, and nothing
+adopted from it consumes L419's claim surface.
 
 **The reformulation (equivalent).** Given |C ∩ [1, y]| <= E, the
 windowed statement becomes: the window violates the bound only if the

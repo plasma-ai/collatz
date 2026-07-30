@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T10:39:47Z
+updated: 2026-07-30T12:08:21Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -48,13 +48,13 @@ sign-sensitive dock appendages are dead as probed; the open joints
 are the forcing side.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
-cofinal-tameness clock, the DIV face killed directly as
-{Div and CT and H2} empty -- without FLOOR -- via a non-finitary
-commitment functional over the sign-repelled center family, then
-the CARRY face under the mantissa design law. Two held links
+cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze adopted at tier 0 with its clearance
-contingency named), two gaps: entry 3 reduced to the H2 cap
-SC_HIRC (clause ii is L581's theorem), entry 4 the CARRY face.
+contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
+both tier 1, its WITHOUT-FLOOR programme insurance only), one
+gap: entry 4, the CARRY face, owned by this front, is the whole
+remaining obligation and equals the unsplit {Div and H2} = empty
+(the PF-H2-minus residual lead).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly

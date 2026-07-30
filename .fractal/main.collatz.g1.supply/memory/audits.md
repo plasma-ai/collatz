@@ -112,3 +112,74 @@ cd "$(git rev-parse --show-toplevel)" &&
 
 (`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply`
 in the recording session's environment.)
+
+## 38.3
+
+model: claude-fable-5 (REVIEW seat, this session's identity)
+timestamp: 2026-07-30T11:04:09Z
+label: 38.3
+
+**Central claim audited:** the L614 package as staged at RESOLVE
+(`tmp/resolve/promote/L614_supply_side_positional_saturation/`) — the
+supply-side positional saturation word (clauses (a)–(e): every anchor pd
+with `Q_i = 3d_{i+1} − 2` by two routes, H1 via L577(E)'s iff, DIV* via
+block-boundary minima, bank rise at every hop for every mantissa via L600
+LEMMA A's exact certificates, realizations above every floor via the
+composed source class + L30(ii) + L600 THEOREM 2) and its two corollaries
+(the display-currency supply-side no-go at L613(e)'s scope; the collapse of
+L600's trichotomy to the seed-bitlength/integrality branch for bank-level
+conclusions) — the result the door's injection (b) record and the lane's
+routing will lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Reason: (i) independent walk in this session, from the staged final bytes
+against the rows read live: the score decrement `3d_{i+1} − 5d_i − 2 < 0`
+re-derived for both rays (linear: `1 − 2d_i`; variant: `≤ (−d_i − 1)/2`);
+`Q_i = 3d_{i+1} − 2` re-derived from L577(B)'s closed form (suffix max at
+the first later anchor because scores strictly decrease, gap offset
+`r_{i+1} − e_i = 1`) and matched against L578(b) at `(τ,O,E) = (1,0,1)`;
+DIV* recomputed (`P` at block boundaries = `Π 3^{d_j}/2^{d_j+1}`, each
+factor > 1 at `d ≥ 2`, factors → ∞, `S_N ≥ 0`); clause (d)'s thresholds
+checked by hand (`2^{d+2} < 3^d` iff `d ≥ 4`; `3^4 = 81 > 64`); clause
+(e)'s bridge recurrences (`A/D/C`), the terminal-oddness pinning, the
+oddness of the class residue (`C_W` odd by induction), and the raw-prefix
+identity `d_0 + A_W + 1 = Σ d_i + W + 1` all re-derived — no break found.
+Verbatim row-quote checks: L600 LEMMA A (`2^{d'+g} < 3^d ⟹ m' > m`
+unconditionally), L600 THEOREM 2 (`w_0 = 1` hypothesis satisfied), L600
+COROLLARY's (i)/(ii)/(iii) menu with (iii) pre-killed through L326, and
+L601's "the single non-positional input in the problem is integrality of
+ν(w)" — all faithful on the cards as filed. Corollary 2's final clause is
+L601's own filed dichotomy instantiated at bank level with the witness
+closing the tail branch; Corollary 1 carries L613(e)'s scoping shape
+("compositions consuming the ENUMERATED displays, never 'no argument can
+ever'"). (ii) Fresh re-run of the staged evidence from a review-owned,
+digest-verified copy (`81216bcb…`, byte-identical in converge/resolve/review
+locations): printed five cases ALL TRUE (both rays, floors to `10^50`),
+`all_certificates_hold=True`, all six negative controls fired
+(`wrong_residue_breaks_word`, `shallow_ray_breaks_lemmaA`,
+`increasing_score_ray_not_all_pd`, the L578(b) exact flip-point pair),
+`RESULT PASS`, exit 0. Records: ATTACK/CONVERGE/RESOLVE all stamped 38.3;
+CONVERGE/RESOLVE model stamps match the deployed step pins (opus-5,
+fable-5); ATTACK's served model remains unrecoverable from the activity
+surface (no model column — the standing operator-flagged note, adopted
+again). The CONVERGE (D) downgrade (the ultrapower phrasing → Partial
+result, superseded by the caveat-free restatement) is endorsed: the staged
+statement carries no nonstandard step and is the statement the artifacts
+support.
+
+**Fingerprint addendum (computed after all 38.3 writes):**
+`75422a8f88b0f69fb4ff75c3c1a412deedf89b77`, from the worktree root via
+exactly:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply`
+in the recording session's environment. The 38.3 filings — the L614
+directory and the integrality_sole_address lead — are untracked at
+recording time and inside the hashed surface; the plan file under the node
+tree and the memory wiki are excluded by construction.)

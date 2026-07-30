@@ -1,0 +1,242 @@
+{
+  "alpha_certificates": {
+    "15849_over_10000_pow1000_gt_3pow419": true,
+    "317_over_200_pow50_lt_3pow21": true,
+    "L3_gt_15849_over_10000": true,
+    "L3_lt_317_over_200": true
+  },
+  "bounds": {
+    "a_max": 64,
+    "b_max": 40,
+    "gap_max": 6,
+    "hop_cap": 20000,
+    "odd_max": 33,
+    "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_spine_pass/.fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L579/results.json",
+    "seed_limit": 3000,
+    "threshold_search_cap": 1000
+  },
+  "ceiling_inversion_gap": {
+    "B": 5,
+    "B_equals_2k_minus_1": true,
+    "B_ge_2k_is_false": false,
+    "ceil_B_over_2": 3,
+    "scope": "fixed odd B, G tends to infinity"
+  },
+  "failures": [],
+  "finite_mathematical_core_pass": true,
+  "full_package_refutation": {
+    "author_N3_mutation_control_inverted": true,
+    "ceiling_to_constant_2_inference_unproved_at_fixed_odd_B": true
+  },
+  "lte": {
+    "bound": 2000,
+    "failures": [],
+    "mutation_failing_inputs": {
+      "LTE_delete_plus_one": {
+        "actual": 1,
+        "mutated": 0,
+        "t": 2
+      }
+    }
+  },
+  "orbits": {
+    "counts": {
+      "hops": 46885,
+      "seeds": 3013
+    },
+    "failures": [],
+    "mutation_failing_inputs": {
+      "cofactor_carry_minus_to_plus": {
+        "g": 4,
+        "gcd": 3,
+        "i": 0,
+        "m": 3,
+        "m_next": 3,
+        "mutated_carry": 17,
+        "remainder": 2,
+        "seed": 23
+      },
+      "hop_reverse_carry": {
+        "i": 0,
+        "left": 4,
+        "mutated_right": 2,
+        "seed": 1
+      },
+      "ii_lower_plus_1_to_plus_2": {
+        "i": 0,
+        "left": 4,
+        "mutated_right": 5,
+        "seed": 1
+      },
+      "vi_N_plus_1_to_N": {
+        "N": 1,
+        "mutated_bound": 1,
+        "product": "4/3",
+        "seed": 1
+      },
+      "vi_upper_bracket_replaced_by_lower_endpoint": {
+        "N": 1,
+        "f": "4/3",
+        "mutated_strict_upper": "4/3",
+        "seed": 1
+      }
+    },
+    "saturation_skeletons": [
+      {
+        "anchors": 63,
+        "hops": 62,
+        "reverse_carry_mutation_fails": true,
+        "seed": 4294967295
+      },
+      {
+        "anchors": 64,
+        "hops": 63,
+        "reverse_carry_mutation_fails": true,
+        "seed": 4294967293
+      },
+      {
+        "anchors": 68,
+        "hops": 67,
+        "reverse_carry_mutation_fails": true,
+        "seed": 4294967291
+      },
+      {
+        "anchors": 133,
+        "hops": 132,
+        "reverse_carry_mutation_fails": true,
+        "seed": 18446744073709551615
+      },
+      {
+        "anchors": 134,
+        "hops": 133,
+        "reverse_carry_mutation_fails": true,
+        "seed": 18446744073709551613
+      },
+      {
+        "anchors": 102,
+        "hops": 101,
+        "reverse_carry_mutation_fails": true,
+        "seed": 18446744073709551611
+      },
+      {
+        "anchors": 229,
+        "hops": 228,
+        "reverse_carry_mutation_fails": true,
+        "seed": 340282366920938463463374607431768211455
+      },
+      {
+        "anchors": 233,
+        "hops": 232,
+        "reverse_carry_mutation_fails": true,
+        "seed": 340282366920938463463374607431768211453
+      },
+      {
+        "anchors": 263,
+        "hops": 262,
+        "reverse_carry_mutation_fails": true,
+        "seed": 340282366920938463463374607431768211451
+      },
+      {
+        "anchors": 411,
+        "hops": 410,
+        "reverse_carry_mutation_fails": true,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+      },
+      {
+        "anchors": 420,
+        "hops": 419,
+        "reverse_carry_mutation_fails": true,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639933
+      },
+      {
+        "anchors": 375,
+        "hops": 374,
+        "reverse_carry_mutation_fails": true,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639931
+      }
+    ],
+    "stretch_best": {
+      "G1_M9": {
+        "first_depth": 1,
+        "length": 3,
+        "seed": 1
+      },
+      "G2_M9": {
+        "first_depth": 1,
+        "length": 3,
+        "seed": 1
+      },
+      "G3_M27": {
+        "first_depth": 1,
+        "length": 9,
+        "seed": 33
+      }
+    },
+    "stretch_violations": {
+      "G1_M9": 0,
+      "G2_M9": 0,
+      "G3_M27": 0
+    }
+  },
+  "reverse_pillai_grid": {
+    "failures": [],
+    "inhabited_signed_types": 277,
+    "mutation_failing_inputs": {
+      "separation_delete_factor_3": {
+        "mutated_left": 2,
+        "one": [
+          1,
+          1
+        ],
+        "right": 6,
+        "two": [
+          3,
+          2
+        ],
+        "type": [
+          1,
+          1,
+          -1
+        ]
+      }
+    },
+    "negative_pairs": 11,
+    "pairs": 18,
+    "positive_pairs": 7
+  },
+  "route": {
+    "author_orbits": "individual shortcut-T steps",
+    "author_recurrence": "fix b, test power-of-two quotient",
+    "author_telescope": "cross-multiplied integer accumulator",
+    "shared_relevant_bug_class": false,
+    "verifier_orbits": "whole-anchor algebraic jumps",
+    "verifier_recurrence": "fix a, recognize a power of three",
+    "verifier_telescope": "direct Fraction product"
+  },
+  "thresholds": [
+    {
+      "G": 1,
+      "M": 9,
+      "P": 25,
+      "lowered_mutation": 16,
+      "twice_log_upper": 8,
+      "upper": 17
+    },
+    {
+      "G": 2,
+      "M": 9,
+      "P": 50,
+      "lowered_mutation": 27,
+      "twice_log_upper": 8,
+      "upper": 28
+    },
+    {
+      "G": 3,
+      "M": 27,
+      "P": 588,
+      "lowered_mutation": 260,
+      "twice_log_upper": 10,
+      "upper": 261
+    }
+  ]
+}
