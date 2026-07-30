@@ -12,6 +12,29 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- FOURTH recording, three-item mint-hardening + dock-re-pose queue (a
+  guard-boundary descent leg, an exhaustive twelve-rung floor scan
+  through a 1040-bit conductor, and a three-candidate sign-sensitive
+  dock probe with a pre-committed refutation-first null battery at two
+  full odd-seed domains plus a per-seam fibre census): EXPERIMENT line
+  ≈ $6.7 — far under the $20 line; the seat spent its slack on the
+  precommitted Q3 adversarial deepening instead of the below-line
+  exploratory item (correct per the plan's value order). All probe
+  scripts CLI-parameterized and fast at their registered domains
+  (0.1–7.6 s each) — filing them as evidence legs driven at FULL
+  registered domains cost nothing this time (driver total ~25 s).
+- SEAT BEHAVIOR (hardened lesson): the codex seat PURGES tmp/experiment/
+  WHOLE at step start — not just the dispatch copy: the PRIOR pass's
+  probe scratch (probes_cg, its MANIFEST, verification.log, SUMMARY)
+  was destroyed before the new queue ran. Nothing durable was lost
+  because the prior decisive artifacts were already FILED in-repo at
+  REVIEW the same iteration they were produced. LAW: never leave a
+  decisive artifact only in tmp/experiment/ across an iteration
+  boundary; quote wider-run numbers into route-page prose at the same
+  REVIEW that grades them. A falsified-as-probed probe script exits 1
+  by design — evidence drivers must accept the expected exit and
+  assert the JSON verdict fields.
+
 - THIRD recording, three-probe center-gate queue (a breadth+repair
   descent-law probe, a floor probe plus a full 2^22-seed C++ dock scan
   with an independent Python audit, an exhaustive S-unit enumeration

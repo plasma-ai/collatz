@@ -1360,3 +1360,174 @@ stage_end Q2 first; spray-dock blocked on class-map spec; phi_aff P2/P3
 deprioritized word-side). Ledger state: TERMINAL-CLEAN AND PROBE-CURRENT
 — every queue item this pass produced is graded above; no ungraded
 remainder.
+
+### PREPARE reconciliation marks (pool2 adjudication + rung_transfer_break
+### merge wave; additive beside the grades above — no re-grades)
+
+Context absorbed at the merge (details in tmp/prepare_deltas.md while
+scratch survives): the fresh-context pool (`verify_g2p_pool2`, pinned at
+dc7eab8c) filed **L565/L566/L567/L568 refuted-as-stated** (overstatement
+adjudications — open gaps and tier-floor failures, not arithmetic kills;
+L568's elementary coset identities survived a disjoint exact attack),
+**L582 refutation-failed**, and an executed L581 band-route pass. The
+parent's responding plan (`board_recomposition_prosecution`) is on disk
+UNEXECUTED — its iteration died before RESOLVE/REVIEW/MANAGE/COMMIT.
+
+- **center_gate_descent_equivalence** [mark, additive — CONSUMPTION IN
+  PROGRESS]: the parent's frontier names the filed route
+  (center_gate_descent_transfer) as candidate supplier (a) for (RES) on
+  h2_cap_div, noted MERGEABLE; adoption not yet booked (the parent's
+  acting steps never ran). Second mark: the owed census reconciliation
+  is CLOSED — the rung_transfer_break lead page, now merged, carries the
+  relay's numbers verbatim (one exact shift per hit-carrying pair: 1686
+  at 7153, 1001113 at 5077565 with misses exactly t<27,
+  1146192361748037144726 at 4.04e22 with misses exactly t<84; membership
+  0/200000 at (46,29)→(65,41) and (65,41)→(84,53); δ=−27/−84 at the
+  anchor-perfect pairs; σ′ flip rules) — no discrepancy; the descent law
+  touches neither the dead membership interface nor the lost lift λ.
+  Consonance now stands on the merged page, not only the relay. Third
+  mark: pool2 names L568's central defect as "an explicitly unwritten
+  transport corollary" — the exact slot the guarded descent mint spec
+  supplies toward; the carried-queue priority of the mint spec is
+  CONFIRMED, and any new pose at the windowed_minimum_bound door is
+  bound by the parent's door guidance (NOT another transfer shape —
+  position/anchor content or a different repulsion species; dominance is
+  the surviving interface).
+- **lemma_f_monomial_window_floor** [mark, additive]: pool2's L568
+  verdict lists "multiple asserted clauses have no evidence leg" among
+  the as-stated defects — the Lemma F floor mint (first in-corpus lower
+  bound for the (MISSING) slot) gains standing as recomposition supply;
+  grade any successor dock against the recomposed board, not the
+  as-stated L568.
+- **rung_finiteness_ess** [mark, additive]: the E3 verification docket
+  ask (independent proof audit of the rank-8 candidate criterion + the
+  infinite-spine pin) was NOT in pool2's docket, and the parent's MANAGE
+  never ran — the ask is STILL OUTSTANDING; re-surface it in the COMMIT
+  digest.
+- **Survey-1 (Ψ-shape) oriented state** [orientation mark, no row]: the
+  root scout's escape_time_complexity_floor lead now sits on L528's
+  shelf (subword-complexity floor p_w(N) ≥ τ(N), exact, with a finite
+  machine-checkable form) — Ψ-shape-adjacent; compose against it, never
+  re-propose it.
+- **Board-composed rows generally** [orientation mark]: rows above that
+  compose with L565–L568 as stated now compose with the recomposition
+  target; no grades change — worth-a-node/worth-a-note standings are
+  unaffected, dead rows stay dead (no opt-in condition fired in this
+  wave).
+
+### Mint-hardening + dock re-pose probe pass (Q1/Q2/Q3 run whole on the
+### detached exact-arithmetic seat; marks additive to the center-gate
+### rows above — no fan-out launched)
+
+Provenance: verdicts + scripts + tables under tmp/experiment/probes_ms/
+(per-item PRECOMMIT blocks written before output was examined; fresh
+MANIFEST.sha256 + verification.log, cross-check PASS) while scratch
+survives. SEAT BEHAVIOR NOTE: the seat purged tmp/experiment/ whole at
+step start — the prior pass's probes_cg scratch is GONE (its decisive
+artifacts were already filed in-repo, so nothing durable was lost; see
+calibration.md). Decisive artifacts FILED in-repo at
+routes/center_gate_descent_transfer/evidence/ — four new legs
+(e1_guard_boundary, e2_floor_exhaustive, e2_dock_sign_null_audit,
+e2_dock_seam_fibres) plus the states source (e2_dock_sign_states);
+driver main.py asserts all verdict fields, bare run exit 0 in ~25s
+(falsified-by-design legs exit 1, accepted and asserted from JSON).
+
+- **center_gate_descent_equivalence** [mark, additive — Q1 PROBED:
+  guard-boundary extension SURVIVED on the identities; the sharpened
+  M5-at-every-boundary demand falsified exactly at the finite
+  calibration cell; MINT SPEC DELIVERED]. All 46 registered admissible
+  cells + all 16 exact largest-admissible-T boundary cells
+  (T_∂ = ⌊log2(D_{k−1}−1)⌋): zero D1/D2/D2f failures, zero failures in
+  EITHER directed D4 transport inequality, zero normalized-minimum
+  failures; M6 convicted. Only failures: two M5_position_empty rows at
+  (5,3)→(8,5), T = 2, both signs — exact structural fact (⟨2⟩ mod 5
+  alternates 1,2; |3/13 − 1/5| = 2/65 < boundary fuzz 4/65; no arc CAN
+  escape), a mutation-control scope exception, never an identity
+  failure. THE MINT SPEC IS WRITTEN on the route page: guarded form
+  (2^T < D_{k−1} in the statement), position-teeth demoted to evidence
+  with the calibration cell listed as the scope exception, the
+  does-not-touch clauses (dead membership interface, lost lift λ),
+  self-weld clause, evidence seed named, and the adoption slot (pool2's
+  "explicitly unwritten transport corollary" on L568) named as
+  recomposition supply. Parent's pen mints. Evidence FILED
+  (e1_guard_boundary). consumed: pending (adoption).
+- **lemma_f_monomial_window_floor** [mark, additive — Q2 PROBED:
+  SURVIVED exhaustively; MINT SPEC DELIVERED with the elementary proof
+  template]. Twelve-current-rung expanded chain (19,12)→(1054,665)
+  (1040-bit conductor), both signs, both canonical labels, every
+  monomial 3^b·2^i ≤ D_k/2: 616,240 monomials, 2,464,960 signed cells,
+  ZERO failures; u = 1 mutation m = 0 at every rung; all eleven twin
+  rotations c_w = 139m. The seat's proof note extracts the two-sign
+  elementary argument (engaged and checked at grading: σ = +1 gives
+  zu − M = mD with m < 0 killed by 0 < M < D and m = 0 killed by u ∤ M
+  so zu ≥ D + M; σ = −1 gives zu + M = mD, m ≥ 1, zu ≥ D − M; common
+  floor z|u| ≥ D − M, sharp at m = 1) — the mint rides the argument,
+  the scans check its hypotheses. MINT SPEC WRITTEN on the route page
+  with exactly three ladder obligations (label properties at every
+  rung; window cut; label family exactly {D_{k−1}, |e′_k|}). EMPTY-II
+  (mid-range position-aware repulsion) remains the open remainder.
+  Evidence FILED (e2_floor_exhaustive). consumed: pending (adoption).
+- **[dock re-pose verdict — Q3 PROBED: FALSIFIED-AS-PROBED, all three
+  census-level candidates; the refine NARROWS]** (marks the standing
+  refine on the lemma-F/D2-dock row and route gap (v)). Candidates
+  pre-registered before any run: S1 = carry address ⊕ seam valuation
+  ν2(x_N+1) at docking time; S2 = ⊕ (anchor sign, sgn e′); S3 = ⊕ exact
+  reservoir sign Γ. Breadth rule passed all three (TV_gs 19119/36233
+  for S1, 12150/36233 for S2/S3, twin TV up to 1) — the seat's OWN
+  pre-committed adversarial deepening then killed each: S2/S3 take ONE
+  added-datum value on the positive census (constant map tags,
+  bijective to the dead carry partition; the twin separation is only
+  the tag); S1 nonconstant (10 values at 2^16, 14 at 2^18) but
+  incremental genuine-vs-shuffle TV 6969/36233 vs same-support null max
+  8192/36233, and 17891/139913 vs 20053/139913 — signal ≤ the exact
+  sparsity cost of appending ANY same-support datum; fibre census at
+  2^18: every bulk seam fibre (d = 0..5) occupies 1,781–7,104 carry
+  classes vs the declared 169-class target, 0/6 pass. WHAT DIED: the
+  census-level sign-sensitive appendage family at the (19,12) dock
+  granularity — STRENGTHENED FENCE recorded on the route page
+  (seam/sign/carry appendages saturate at census granularity too).
+  WHAT LIVES: the rare-fibre loophole, exact and named — deep-seam
+  fibres d = 9..13 (93/139,913 events) DO fall below 169 classes; a
+  dock revives only through a theorem forcing cofinal docked returns
+  into rare increasing-depth seam fibres, which no finite-prefix census
+  supplies. refine: the dock question is now FORCING-SIDE content
+  (joints (α)/(β) on the route page) or a datum no per-event census
+  carries — any census-granular re-pose without one of those is
+  pre-killed by this fence. lens: sign-site engaged exactly as the
+  refine demanded — the seam datum IS the +1's depth bits (L146 P2
+  site) and the twin was priced (constant-tag separation convicted as
+  meaningless); the kill is that the sign data available at census
+  granularity carries no docking information, not that the sign-site
+  was wrong. Evidence FILED (e2_dock_sign_null_audit at 2^16,
+  e2_dock_seam_fibres at 2^18, states source filed; wider 2^18 audit
+  quoted in page prose).
+- **s_unit_reformulation_quarry** [mark, additive — the owed §6 grading
+  DONE; row CONSUMED into the composed route]. Report 03 §6 read whole
+  at grading: (Q-a) Pillai-with-bounded-coefficients — BRIDGE FAILS
+  (magnitude blindness: the (RES) event is not a small value of the
+  form, c_N ~ 2^N; Bennett's two-solutions-per-c same verdict) — dead
+  as a quarry entry, kept as a library row; (Q-b) 2-adic realizer
+  transcendence — RENAME of the target in parity-vector coordinates
+  (rename-of-live-lane test fires; no Mahler-method functional equation
+  exists at theorem level) — dead; (Q-c) RUNG-FINITENESS itself — IS
+  the quarry, and it is ALREADY FILED as mechanism B on the composed
+  route page with implication direction (RUNG-FINITENESS + (α)(β)(γ) ⟹
+  no bounded realizer survives ⟹ (RES) second arm ⟹ SC_HIRC(V,W+1)
+  through L581 ⟹ DIV face empty) and bridge obligations exactly the
+  route's named joints with owners. Compose, never duplicate: no
+  separate corpus entry; nothing further rides this row.
+
+Carried queue after this pass, in value order: (1) BOTH mint specs
+DELIVERED on the route page — adoption is the parent's pen (the descent
+spec is pool2's named L568 transport-corollary slot; the floor spec is
+the (MISSING)-slot lower bound); (2) the E3 verification docket
+(rank-8 candidate criterion + infinite-spine pin) — STILL OUTSTANDING,
+verify-pool-shaped, re-surfaced in the digest; (3) EMPTY-II (mid-range
+position-aware repulsion at any unbounded rate) — the floor's open
+remainder, a next-survey candidate beside the fenced Ψ-ground fan-out;
+(4) the dock question — forcing-side per the narrowed refine above,
+after (α)/(β). Below-line unchanged (stewart re-pose consumes stage_end
+Q2 first; spray-dock blocked on class-map spec; phi_aff P2/P3
+deprioritized word-side). Ledger state: TERMINAL-CLEAN AND
+PROBE-CURRENT — every probe output this pass is graded above; no
+ungraded remainder.

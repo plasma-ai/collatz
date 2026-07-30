@@ -1,16 +1,18 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence
 desc: |
-  Machine evidence for the route's three pre-registered probes: the
-  admissible-window descent-law leg (identities, mutation and position
-  teeth on every guard-satisfying cell), the monomial-window floor leg
-  with its D2 dock-death audit (the dock's carry classes saturate — dead
-  as posed), and the exhaustive anchored-smallness enumeration with exact
-  degeneracy classification (zero events at every rung past (19,12)).
+  Machine evidence for the route's pre-registered probes: the
+  admissible-window descent-law leg with its exact guard-boundary
+  extension, the monomial-window floor legs (three-rung and exhaustive
+  twelve-rung through the 1040-bit conductor), the D2 dock-death audit
+  plus the sign-sensitive dock candidates' null-calibrated and
+  per-seam-fibre audits (all three candidate states die), and the
+  exhaustive anchored-smallness enumeration with exact degeneracy
+  classification.
 tags: []
 sources: []
 created: 2026-07-30T05:20:00Z
-updated: 2026-07-30T06:03:36Z
+updated: 2026-07-30T07:55:20Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence
@@ -21,17 +23,29 @@ updated: 2026-07-30T06:03:36Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e1_descent_probe.py|e1_descent_probe.py]]: the shared displayed forms and spine-pair data the descent legs load.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e1_guard_boundary.py|e1_guard_boundary.py]]: the exact guard-boundary extension of the descent leg (detail below).
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_audit.py|e2_dock_audit.py]]: the independent D2 dock-death audit (detail below).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibres.py|e2_dock_seam_fibres.py]]: the per-seam fibre census closing the S1 rescue reading (detail below).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_sign_null_audit.py|e2_dock_sign_null_audit.py]]: the null-calibrated adversarial audit of the candidate states (detail below).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_sign_states.py|e2_dock_sign_states.py]]: source of record for the sign-sensitive dock candidate states S1/S2/S3 and their breadth census (superseded by the two audit legs, which carry the verdict).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_floor_exhaustive.py|e2_floor_exhaustive.py]]: the exhaustive twelve-rung floor leg (detail below).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_floor_probe.py|e2_floor_probe.py]]: the monomial-window floor leg (detail below).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e3_rung_events.py|e3_rung_events.py]]: the exhaustive anchored-smallness enumeration leg (detail below).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/main.py|main.py]]:
-the driver — runs the four sibling legs at their registered domains and
+the driver — runs the sibling legs at their registered domains and
 asserts the decisive verdict fields; stdlib only, exact `int`/`Fraction`
 arithmetic on every decisive path inside the legs, no floating point.
-Exit 0 means every assertion passed (bare run ~3 s).
+Legs whose registered verdict is falsified-as-probed exit 1 by design;
+the driver accepts that exit and asserts their JSON verdict fields.
+Exit 0 means every assertion passed (bare run ~25 s).
 
 ***
 
@@ -99,6 +113,67 @@ window/degeneracy machinery excludes the known small element). A wider
 run of the same enumeration extended six rungs through (1054,665) with
 zero further events and classified all 125 non-t=0 degeneracies into the
 four predicted cancelling-pair types.
+
+**Leg 5 —
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e1_guard_boundary.py|e1_guard_boundary.py]]
+(loads
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e1_descent_probe.py|e1_descent_probe.py]]).**
+The exact guard-boundary extension of Leg 1: the 46 registered
+admissible cells PLUS the 16 boundary cells at the unique largest
+admissible width T_∂ = ⌊log2(D_{k−1}−1)⌋ per pair, every offset
+0 ≤ t < T, both directed normalized transport inequalities (D4)
+recorded separately, exact per-cell fuzz 3^b·2^T/(D_k·D_{k−1}). Zero
+identity, transport, or normalized-minimum failures anywhere. The only
+recorded failures are the two pre-committed M5-position-empty rows at
+the finite calibration cell (5,3)→(8,5), T = 2, both signs — there the
+representatives of ⟨2⟩ mod 5 alternate 1,2, every length-two arc has
+minimum 1, and the normalized difference |3/13 − 1/5| = 2/65 sits
+inside the boundary fuzz 4/65, so no arc can escape: a structural
+scope fact about position teeth at the smallest modulus, not a
+descent-law failure. Consequence carried to the route page: the
+position-teeth clause is evidence at the registered nontrivial cells,
+never a hypothesis or conclusion of the algebraic descent equivalence,
+and the (5,3)→(8,5), T = 2 cell is the listed calibration exception.
+
+**Leg 6 —
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_floor_exhaustive.py|e2_floor_exhaustive.py]].**
+The exhaustive floor scan on the twelve-current-rung expanded chain
+from (19,12) through (1054,665) (the 1040-bit conductor): both signs,
+both canonical labels u ∈ {D_{k−1}, |e′_k|}, every monomial
+3^b·2^i ≤ D_k/2 — 616,240 monomials, 2,464,960 signed label-monomial
+cells before exact label coincidences, ZERO floor failures, zero
+label-scope or gcd failures; the u = 1 mutation exhibits m = 0 at every
+rung; all eleven twin-cycle rotations return with c_w = 139m. Scope:
+exactly the two-label family, nothing wider.
+
+**Leg 7 —
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_sign_null_audit.py|e2_dock_sign_null_audit.py]]
+(states defined in
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_sign_states.py|e2_dock_sign_states.py]]).**
+The null-calibrated adversarial audit of the three sign-sensitive dock
+candidate states at the registered odd-seed domain < 2^16 (full scan,
+36,233 deduped events): S2 (anchor sign, sgn e′) and S3 (reservoir
+sign) take exactly ONE added-datum value on the positive census — they
+are map tags, bijective to the dead carry partition, not strictly
+stronger states; S1 (seam valuation ν2(x_N+1) at the docking time) is
+nonconstant (10 values) but its incremental genuine-vs-shuffle TV
+6969/36233 does not beat the eight-replica same-support null battery
+(max 8192/36233) — the apparent signal is no larger than the exact
+sparsity cost of appending any same-support datum. A wider run at
+< 2^18 (139,913 events, 14 seam values) reproduces the kill:
+incremental TV 17891/139913 against null max 20053/139913.
+
+**Leg 8 —
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibres.py|e2_dock_seam_fibres.py]].**
+The per-seam fibre census at the registered odd-seed domain < 2^18,
+closing the S1 rescue reading: every bulk seam fibre (d = 0..5, each
+with ≥ 1% of the 139,913 events) occupies 1,781–7,104 carry classes —
+all far above the declared 169-class dock target; 0 of 6 bulk fibres
+pass. The rare deep-seam fibres (d = 9..13, 93 of 139,913 events)
+fall below 169 classes and are the recorded UNFORCED loophole: without
+a theorem forcing cofinal docked returns into rare increasing-depth
+seam fibres — which no finite-prefix census supplies — the census
+neither uses nor rules out that reading.
 
 **What none of this checks.** These are finite lead probes: no leg
 supplies an asymptotic repulsion statement, none bears on the forcing
