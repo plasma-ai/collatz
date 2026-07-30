@@ -56,8 +56,6 @@ the prescribed bit on every one of 256 words, the corrected
 finite-prefix identity holds on an exact-rational grid, and an
 explicit parity word refutes the discarded sequence dichotomy.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/repair_output/_index|repair_output/]]: ...
-
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/weld_dichotomy.py|weld_dichotomy.py]]: Clauses (a)-(d) and (g): the seed-1 universal kill at all eight
 rungs, unit lifts with identical prefixes, the coset index and
 sheet split at (19,12), the exact 249,944-of-524,288 prefix count
