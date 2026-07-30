@@ -1,0 +1,18 @@
+PASS  tail_truncation_exact
+PASS  check_A
+PASS  check_B
+PASS  check_C
+PASS  check_C2
+PASS  check_D
+PASS  check_E
+PASS  domain_nonempty
+PASS  control_A_detects_mutation
+PASS  control_B_detects_mutation
+PASS  control_C_detects_mutation
+PASS  control_C2_detects_mutation
+PASS  control_D_detects_mutation
+PASS  control_E_detects_mutation
+work: times=267621 anchors=69665 blocks=64651 hops=64651 carries=4632 inner=855336
+anchor reduction holds on every tested orbit
+
+exit_status=0
