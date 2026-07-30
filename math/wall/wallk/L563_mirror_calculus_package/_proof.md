@@ -182,7 +182,7 @@ series with explicit tail remainders,
 
 ```
 Z <= 249997656895900844623021127653 / 250000000000000000000000000000
-   = 0.999990627583603... <= 1,
+   < 0.99999063 <= 1,
 ```
 
 so `theta* <= 0.3592`. The bound is essentially optimal for this alphabet: the

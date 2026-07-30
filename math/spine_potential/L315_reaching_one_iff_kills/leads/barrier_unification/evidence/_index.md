@@ -1,29 +1,32 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence
 desc: |
-  Four exact-integer legs: live-row fidelity for every row the
+  Five exact-integer/Boolean legs: live-row fidelity for every row the
   lead cites (fifteen tier-pinned carrying rows, ten quoted
   rows); the two direction-law premises (the ghost ray's strict
   divergence from size 4, the three closed T_{-1} cycles with
   their exact tree census at the certified counting exponent);
+  the corrected universal-companion truth table and concrete
+  some-companion countermodel;
   the Type-M ceiling dichotomy over the enumerated offset range;
   and the surviving ray at each checked finite modulus.
 tags: []
 sources: []
 created: 2026-07-30T06:50:39Z
-updated: 2026-07-30T06:50:39Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index|..]]
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/main.py|main.py]]: The four-leg exact-integer check: ledger row fidelity, the two
-direction-law premises, the (Nd) balanced-branching dichotomy,
-and the finite-modulus surviving ray. Stdlib only, no floats;
-exit 0 only when every check passes.
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/main.py|main.py]]: The five-leg exact-integer/Boolean check: ledger row fidelity, the two
+free-upgrade premises, the corrected direction-law truth table
+and countermodel, the (Nd) balanced-branching dichotomy, and the
+finite-modulus surviving ray. Stdlib only, no floats; exit 0
+only when every check passes.
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/run.log|run.log]]: A reference transcript of the ten expected output lines; carries
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/run.log|run.log]]: A reference transcript of the eleven expected output lines; carries
 no evidentiary weight — re-run the script.
 
 ***
@@ -36,7 +39,11 @@ a promotion of a tier-0 row does not; (leg 2a)
 the L34 ghost sizes from 4 increase strictly, never attain 1, and satisfy the
 exact bound `d_m·4^m >= 4·5^m`; (leg 2b) the three `T_{-1}` cycles of 1, 5, 17
 are closed, their trees partition `[1, N]` exactly, and each cousin tree's
-count passes the exact test `count^2500 >= N^1093`; (leg 3) all enumerated
+count passes the exact test `count^2500 >= N^1093`; (leg 2c) the two
+universal direction-law forms agree on the complete two-atom truth table,
+while the concrete valuations `M=(COL=0,Q=0)` and `N=(COL=1,Q=0)` verify that
+one recorded companion can upgrade although `COL` does not entail `Q`;
+(leg 3) all enumerated
 (WD)+(Nd) mixed-offset systems have balanced parity branching while the named
 (Nd)-failing system sends every odd value to an odd value yet violates Ax3 by
 order N; (leg 4) the partial-exactness ray at each checked modulus `2^k` takes
@@ -56,5 +63,5 @@ python3 \
 Expected sentinel (final line):
 
 ```text
-PASS: live rows stand, both direction-law premises hold exactly, the Type-M ceiling dichotomy holds on the enumerated range, and the ghost survives affine exactness at every checked finite modulus
+PASS: live rows stand, both free-upgrade premises and the corrected direction-law countermodel hold exactly, the Type-M ceiling dichotomy holds on the enumerated range, and the ghost survives affine exactness at every checked finite modulus
 ```

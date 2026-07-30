@@ -1,0 +1,102 @@
+{
+  "CV3_failed": {
+    "violate": {
+      "v_distribution": {
+        "0": 400
+      },
+      "b_parity": {
+        "0": 400
+      },
+      "depth_one_count": 1
+    },
+    "satisfy": {
+      "v_distribution": {
+        "0": 400
+      },
+      "b_parity": {
+        "0": 400
+      },
+      "depth_one_count": 1
+    }
+  },
+  "CV4_constant_word": {
+    "indices": 59,
+    "closed_form": "b_N = 3^{D_N} - 1"
+  },
+  "CV4_necessity": {
+    "rows": [
+      {
+        "m0_bits": 1,
+        "odd_indices": 61
+      },
+      {
+        "m0_bits": 5,
+        "odd_indices": 72
+      },
+      {
+        "m0_bits": 10,
+        "odd_indices": 83
+      },
+      {
+        "m0_bits": 21,
+        "odd_indices": 109
+      },
+      {
+        "m0_bits": 61,
+        "odd_indices": 202
+      },
+      {
+        "m0_bits": 131,
+        "odd_indices": 349
+      }
+    ]
+  },
+  "CV4_enemy": {
+    "rows": [
+      {
+        "word": "member_c",
+        "tests": 399,
+        "even_b": 202,
+        "even_density": 0.5063,
+        "certified_floor_bits": 1109,
+        "least_rep_bits": 1109,
+        "H": 1109,
+        "certificate_minus_least_rep_bits": 0
+      },
+      {
+        "word": "all_P",
+        "tests": 399,
+        "even_b": 193,
+        "even_density": 0.4837,
+        "certified_floor_bits": 1100,
+        "least_rep_bits": 1108,
+        "H": 1109,
+        "certificate_minus_least_rep_bits": -8
+      },
+      {
+        "word": "PQ_alternating",
+        "tests": 399,
+        "even_b": 207,
+        "even_density": 0.5188,
+        "certified_floor_bits": 1109,
+        "least_rep_bits": 1108,
+        "H": 1109,
+        "certificate_minus_least_rep_bits": 1
+      },
+      {
+        "word": "QP_alternating",
+        "tests": 399,
+        "even_b": 196,
+        "even_density": 0.4912,
+        "certified_floor_bits": 1109,
+        "least_rep_bits": 1103,
+        "H": 1109,
+        "certificate_minus_least_rep_bits": 6
+      }
+    ]
+  },
+  "CV4_mutation": {
+    "odd_but_escaping_indices": 145
+  },
+  "result": "PASS"
+}

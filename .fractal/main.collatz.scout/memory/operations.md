@@ -329,3 +329,28 @@ carries no model field — 6.3 precedent, disclosed each time.
   mutation (a more permissive predicate still passes); falsify content
   by TIGHTENING the asserted bound or perturbing the asserted constant
   so genuine content must fail the check.
+
+## 24.8 operational findings (SURVEY)
+
+- **Width-7 fable fan-out pricing datum (first at this width)**:
+  wf_3c5c5bc1-81c, launched 16:34:16Z, complete 17:04 (28.0 min), 7/7,
+  0 errors, 0 retries, 1,302,008 subagent tokens, 173 tool uses. Billed
+  ~$72 to the SURVEY session launch->completion (vs $64.4 planned =
+  7 x $9.2) — ~$2.5/min at width 7 with two literature-heavy angles,
+  consistent with the ops §24.4 hot-rate rule. Next PLAN prices width-7
+  at ~$75 nominal / ~$85 with retry contingency, width-5 rules
+  unchanged.
+- **Pin pattern held again (ruling 6AEE2E31)**: request meta.json
+  `fable` x7; served message.model claude-fable-5 on all 7 transcripts.
+  The plan's §4 call form carried the skill-literal `model: 'opus'`;
+  launch correctly deviated per the standing ruling and the deviation is
+  recorded on the weave — future PLANs should write the call form with
+  `model: 'fable'` directly so plan and launch agree.
+- **Poll pattern**: seq-loop with `sleep 30` + explicit timeout 600000
+  held the seat over four windows; early 3-poll spawn check caught
+  nothing wrong (7 journal rows at T+2 min). Reports landed T+20 to
+  T+30 min under the 35/45-minute brief time budget.
+- **Iteration flex fired**: SURVEY close ≈ $90 of the $120 iter cap ->
+  EXPERIMENT flexed to ~$10/two probes on the weave handoff (plan §6
+  rule); REVIEW's $14 protected line untouched. The plan's backlog
+  probes carry to 24.9.

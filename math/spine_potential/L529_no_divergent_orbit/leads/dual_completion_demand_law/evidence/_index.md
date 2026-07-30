@@ -12,12 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:00:00Z
-updated: 2026-07-30T13:34:09Z
+updated: 2026-07-30T19:02:01Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence
 
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|..]]
+
+[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence/evidence_output/_index|evidence_output/]]: ...
 
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence/main.py|main.py]]: ...
 

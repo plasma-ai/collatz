@@ -106,6 +106,19 @@ regime-split the defect position, close large parameters by
 s-unit ascent architecture itself. This route is that template's
 bottom-band instantiation; the shell is its top-band one.
 
+**Door transport note (the owning front's cross-reading).** In cell
+coordinates this route is the one-defect instance of the
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+door's collapse template: D(C) plays D_{j−1}, the six-monomial relation
+plays the depth continuant's collapse, the regime split over b0 plays
+the door's seam-spread frames, and L328 closes large parameters on both
+sides. The door's 2.9 machinery does NOT transport as theorems (its
+selector consumes the convergent ladder's (W)/(G) data, which has no
+comb analogue yet); what transports is the battery ORDER — size first,
+valuation second, gcd last — and the door's normalization lesson (the
+T-form ruling on L618's size law). Cross-reading only; no mint rides
+this note (the front's ruling: audit debt first, pool #6 horizon).
+
 ## Posed sub-problem
 
 Prove: no one-defect configuration at any `Delta > 0` cell has

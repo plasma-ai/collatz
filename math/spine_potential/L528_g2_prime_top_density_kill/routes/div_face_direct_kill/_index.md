@@ -168,7 +168,20 @@ that datum or it is wall-blind.
    cylinder representatives, consumed through an orbit-level law), and
    its program rides the
    [[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge]]
-   door with the bar fixed. No finite-precision/residue-local instrument
+   door with the bar fixed. Out (ii)'s named missing object (the
+   band-to-digit transfer) is BUILT at tier 0 on
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
+   exact digit extraction, the lift-correct L568 weld, and the transfer
+   identity with its high/low-lift dichotomy. **The map does not
+   shorten**: the anchored engine hypothesis is an equivalent
+   formulation of the kill on the corner class (the interface identity
+   F_N = log_2(rbar_N + S_N)), so no separable arithmetic leg was
+   removed; what changed is the datum's coordinates — the branch
+   criterion states it as a mod-8 congruence demand on the
+   conductor-canonical representatives, with a modulus-2 sufficient
+   form (the parity criterion) as the cheapest live target — and the
+   out-(iii)-first rank now has a theorem behind it where it rested on
+   lead + map judgment. No finite-precision/residue-local instrument
    closes this face (the finite-word fence, L582's brick; local residues
    are word data by L265 RL1); H2 is spent at the mantissa layer at
    unbounded precision (value growth, mass, size); the counting/word-level
