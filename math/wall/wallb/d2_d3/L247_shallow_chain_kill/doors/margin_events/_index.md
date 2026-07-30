@@ -3,12 +3,14 @@ name: wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events
 desc: |
   The F-a fence: the all-(n0, r) chain-existence clause rests on
   the landing analysis except at margin events. Every event needs
-  drift |eta| > 1 and in-window-ness is the word condition
-  j + S_j <= beta_j + 2l - 2; the family (3^(t+3)+5)/16 gives
-  in-window l = 2 events at every scale, so floor-guarded
-  avoidance is dead; no m = -1 event is ever l=1-in-window. Bar:
-  prove blocking impossible on every z-ladder rung or exhibit it;
-  the remaining sub-obligation is in-window l = 1, |m| >= 5.
+  drift |eta| > 1; in-window-ness is the word condition
+  d := j + S_j - beta_j + 2 <= 2l; the family (3^(t+3)+5)/16 gives
+  in-window l = 2 events (d = 4) at every scale, so floor-guarded
+  avoidance is dead; no m = -1 event is ever l=1-in-window; every
+  negative-margin event fires within d steps of its margin's own
+  2-adic gate. Bar: prove blocking impossible on every z-ladder
+  rung or exhibit it; the open l = 1 classes are m <= -5 (a
+  <= 3-step boundary layer) and m > 0 (the e-drop side).
 status: open
 created: 2026-07-24T02:37:50Z
 updated: 2026-07-30T01:57:04Z
@@ -195,35 +197,162 @@ demands in-window events at BOTH l = 1 and l = 2 at one head, and
 in the complete event-state box t <= 600, -23 <= m < 0 and
 t <= 200, 0 < m <= 11 (6,933 events) there is no in-window event
 with m != -1 at either level and no head with both levels margined
-in-window at any epoch.
+in-window at any epoch. Extended coverage, all of it evidence and
+none of it a floor claim: exhaustive over every unit head < 2^30,
+both bump levels — zero in-window l = 1 events, no first mismatch
+with offset d <= 3 (d defined below), and every event with d < 6
+in that domain has m = -1 (completeness certificate: d is
+non-decreasing along the walk, so the walk may stop when d first
+reaches the target floor); the wider event-state box t <= 500,
+every odd unit margin |m| <= 1001, depth t + 300 — 5,643 events,
+125 in-window, all m = -1 at l = 2, zero in-window l = 1, margin
+census {-127: 4, -85: 10, -71: 16, -47: 3, -7: 731, -5: 1214,
+-1: 3653, +1: 11, +229: 1}; the in-window algebraic locus
+h = (3^(j+1) + r)/2^dd, dd <= 2 (the event-center identity divided
+by 2^t: the offset is log2(3^(j+1)/h) pinned to an integer, so an
+in-window l = 1 head sits within a factor 4 of 3^(j+1)) swept with
+zero first mismatches at d <= 2 for |r| <= 4000 at j <= 50 and
+|r| <= 800 at j <= 85, heads to 136 bits — the small-|r| slice
+only, |r| being a priori unbounded; 3-adic perturbations
+head_t + s*3^r of family members (1,496 heads to 84 bits): no
+offset below 4, and every low-offset survivor is itself a family
+member — the family is 3-adically rigid; gate-form checks: every
+first mismatch over unit heads < 2^16 (466 events, 456 with
+m < 0) satisfies the gate law k* + 1 <= j <= k* + 1 + d by
+assertion, and the pure-orbit deficit identity is asserted for
+every odd unit |m| <= 20001 to depth 400.
 
 **What closing it needs.** Blocking a rung requires in-window margin
-events at BOTH l = 1 and l = 2 at the same head. Two exact laws now
+events at BOTH l = 1 and l = 2 at the same head. Two exact laws
 bound this: (i) the window law above — in-window iff
 j + S_j <= beta_j + 2l - 2, a pure word condition; (ii) every
 m = -1 event has j + S_j >= beta_j + 2 (its spine forces the gate
 gap and the post-gate gap, which the even-variant head reduction
 cannot remove), so NO m = -1 event is ever inside the l = 1 window,
 and the in-window l = 2 events with m = -1 are exactly the family
-above. The one remaining sub-obligation is therefore: no in-window
-l = 1 event with |m| >= 5 exists at any legal head (m = -1 is
-killed by (ii); |m| in {2, 3, 4} is impossible mod 2 / mod 3;
-m = +1 needs drift eta <= -1, observed only far out-of-window).
-Such an event must satisfy zeta_j > 5 (a heavy gap word, by the
-drift threshold) AND j + S_j <= beta_j (a gap-light window
-condition) simultaneously — the quantified tension between these
-two is the next brick. A blocking rung additionally needs the same
+above. The remaining sub-obligation is that no in-window l = 1
+event exists at any legal head: m = -1 is killed by (ii);
+|m| in {2, 3, 4} is impossible mod 2 / mod 3; the open classes are
+m <= -5 and m > 0. A blocking rung additionally needs the same
 head to carry an in-window l = 2 event, i.e. (within the swept box)
 to be a family head. Alternatively the counterexample arm: exhibit
 a rung whose stage head carries in-window events at both l = 1 and
-l = 2. Consumers of the all-threshold construction — including
+l = 2.
+
+**The offset variable.** At a first mismatch put
+d := (j + S_j) - beta_j + 2 = j + D - bitlen(h) + 2, D the
+deep-epoch count before j (the two forms agree by the bit-length
+ledger beta_j = bitlen(h) + S_j - D). The window law reads: an
+l = 1 event is in-window exactly when d <= 2, an l = 2 event
+exactly when d <= 4; the family above sits at d = 4 — the window's
+last row — and (ii) is the statement d >= 4 on the m = -1 class.
+On the two open classes the exhaustive head-side minima are d >= 7
+(m <= -5, attained at head 37367, m = -85, j = 13) and d >= 8
+(m > 0) over all unit heads < 2^28, and d >= 6 for both through
+2^30 — finite-domain evidence, not floors (the m > 0 minimum
+already moved 33 -> 16 -> 12 inside the tested range). A "separate
+d = 3 from d = 4" brick would be a statement about the m = -1
+class, which (ii) already settles.
+
+**The location form.** The carry identity
+3^j x_j = 2^(S_j+j) x_0 - c_j plus the event threshold force the
+supercritical price 3^(j+1) < 2^(j+D+2) at every margin event,
+either margin sign; with D <= j an in-window l = 1 event needs both
+
+    bitlen(h)/2 <= j < (bitlen(h)+2)/log2 3 - 1,
+    D/j in [log2 3 - 1, 1],
+
+a band of relative width ~ 0.13 bitlen(h) in the first-mismatch
+epoch, with the deep word held above the critical density
+log2 3 - 1 = 0.58496 over the whole prefix. The measured minimum
+of j/bitlen(h) over every exhaustively found first mismatch is
+0.7143 (h < 2^18), 0.7000 (< 2^22), 0.6923 (< 2^26) — above the
+ceiling 1/log2 3 = 0.63093 and decreasing with the domain — and
+every minimiser is a family member, so the decrease is the family
+walking to its own limit ((t+2)/bitlen(head_t) -> 1/log2 3 from
+above), not drift toward a counterexample. The corridor ceiling is
+therefore sharp at the family: no cruder epoch/density bound can
+close the l = 1 arm, and any proof must separate d = 4 from
+d <= 2 at the family's asymptotic ratio, not away from it.
+
+**The gate form of the P- obligation (state-side).** Write the
+chain downward from an event x_j = 3*2^t + m: the descent states
+are the forward Syracuse orbit of the event state, and — with Q_k
+the partial valuation sums and C_k the event-side carry — the
+exact deviation identity
+x_{j-k} = 3^(k+1) 2^(t-Q_k) + (3^k m + C_k)/2^(Q_k) holds with no
+hypothesis. Below the margin's own 2-adic gate
+(k* = min{k : v2(3 m_k + 1) >= t - Q_k}, m_k the margin's signed
+Syracuse orbit) the deviation IS that orbit, the descent word is
+the orbit's valuation word, and each row's steering legality is
+decided by m_k mod 9 alone. For m < 0 the deviation is negative
+while governed — exactly zeta_k = |m| - |m_k| * 2^(Q_k)/3^k < |m| —
+while an event needs zeta_j > |m|; so every negative-margin event
+fires strictly after its margin's gate, and since Q_{k*+1} >= t
+and Q_j = t + d exactly, it fires within d steps of it:
+k* + 1 <= j <= k* + 1 + d (odd heads; an even head 2^(e0) h' adds
+e0). An in-window l = 1 event with m <= -5 is therefore confined
+to a <= 3-step boundary layer at Q in [t, t+2] past the gate, on a
+pre-gate spine that is m-intrinsic — the two-sided tension ("heavy
+word AND light window") is now a statement about <= 3 steps and
+the margin classes whose orbits are spine-legal to their gate. The
+layer is where the (3^(t+3)+5)/16 family lives (m = -1, layer rows
+exactly the gate + post-gate rows (ii) prices); the open question
+is whether any |m| >= 5 orbit reaches its gate spine-legally with
+the layer's <= 2 spare valuation units.
+
+**The P+ arm.** A positive-margin event requires the companion to
+lose its whole 2l-bit lead first: the drift defect identity
+eta_j = zeta_j - zeta'_j 2^(-e_j) (zeta' the companion's carry
+quotient — the exact identity behind eta_j < zeta_j above) gives
+eta_j >= zeta_j/2 > 0 whenever e_k >= 1 for all 1 <= k <= j, while
+a positive margin needs eta_j <= -1. So P+ is closed on the
+e >= 1 side, and the open P+ side is exactly the e-drop
+configurations; the missing input is a comparison between the base
+and companion carries at the epochs where their words differ.
+
+**Sign.** The d >= 4 floor is genuinely 3n+1-specific and fails on
+the twin at every scale: for every k the 3n-1 head
+h_k = (9^(k+2) - 1)/8 has its first mismatch at epoch 2k + 3 with
+d = 3 and margin +1 (verified k <= 25, largest 83 bits). The
+door-sufficient statement d >= 3 is, by contrast, satisfied on
+both signs on all present evidence — the sign consumption of this
+fence is carried upstream by the backward-window datum, not by the
+fence lemma itself; the gate form's negative-orbit argument
+consumes the +1 through the carry recursion and is not derived on
+the twin.
+
+**Brick.** Exclude d <= 2 on the two open margin classes.
+Deep-count / no-three-deep alone cannot: the supercritical price
+forces deep density > 0.58496 while no-three-deep permits 2/3, and
+the surviving corridor has positive entropy;
+[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+values-form kill blocks replacing that corridor by a
+mechanical/band-narrow word; the needed input is value-side. On
+the P- side the brick is the boundary layer: which margins
+m <= -5 have orbits spine-legal to their gate AND can spend the
+layer's <= 2 spare valuation units so the drift crosses |m| at a
+legal row. On the P+ side it is the base-vs-companion carry
+comparison at word-divergence epochs.
+
+**Reopening / falsification.** Any one of: a legal unit head whose
+first mismatch has d <= 2 (the counterexample arm — blocking
+additionally needs an in-window l = 2 event at the same head); a
+first mismatch with j/bitlen(h) < 1/log2 3; a value-side
+separation of the +1 carry from the cut on the
+[0.585, 0.667]-density corridor; or an emptied boundary layer,
+which closes P- outright.
+
+Consumers of the all-threshold construction — including
 [[wall/wallb/d2_d3/L248_growth_amortization/_index|L248]]'s
 c = 1 amortized kill — inherit this fence verbatim where they invoke
 unbounded chain length; every quantitative refutation with r <= 16
 is unconditional. The terrain pricing stands:
 [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]] price the gap-word
-excess that Case-B (gap-rich) words must carry, and
+excess that Case-B (gap-rich) words must carry — with the pre-gate
+word confined to the margin's own orbit word by the gate form, the
+CF terrain prices only the post-gate layer — and
 [[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s effective
 measure is NOT consumed by the exact laws above — the family shows
 no irrationality-measure strengthening could have proved the

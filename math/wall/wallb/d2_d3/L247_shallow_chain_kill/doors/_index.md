@@ -5,7 +5,7 @@ desc: |
   all-(n0, r) chain-existence clause (open) and the F-b finite-U
   extension remark (dormant, unclaimed).
 created: 2026-07-24T02:38:12Z
-updated: 2026-07-30T02:02:37Z
+updated: 2026-07-30T04:37:55Z
 ---
 
 # wall/wallb/d2_d3/L247_shallow_chain_kill/doors
@@ -20,12 +20,14 @@ read). Unclaimed; formalize only if something downstream needs it.
 
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index|margin_events/]]: The F-a fence: the all-(n0, r) chain-existence clause rests on
 the landing analysis except at margin events. Every event needs
-drift |eta| > 1 and in-window-ness is the word condition
-j + S_j <= beta_j + 2l - 2; the family (3^(t+3)+5)/16 gives
-in-window l = 2 events at every scale, so floor-guarded
-avoidance is dead; no m = -1 event is ever l=1-in-window. Bar:
-prove blocking impossible on every z-ladder rung or exhibit it;
-the remaining sub-obligation is in-window l = 1, |m| >= 5.
+drift |eta| > 1; in-window-ness is the word condition
+d := j + S_j - beta_j + 2 <= 2l; the family (3^(t+3)+5)/16 gives
+in-window l = 2 events (d = 4) at every scale, so floor-guarded
+avoidance is dead; no m = -1 event is ever l=1-in-window; every
+negative-margin event fires within d steps of its margin's own
+2-adic gate. Bar: prove blocking impossible on every z-ladder
+rung or exhibit it; the open l = 1 classes are m <= -5 (a
+<= 3-step boundary layer) and m > 0 (the e-drop side).
 
 ***
 
