@@ -1,6 +1,8 @@
 ---
 name: memory
-desc: ...
+desc: |
+  Node memory for the verify steward auditing the two L528 route lots:
+  the PREPARE isolation audit trail and the in-loop audit verdict ledger.
 tags: []
 sources: []
 created: 2026-07-30T19:02:49Z
