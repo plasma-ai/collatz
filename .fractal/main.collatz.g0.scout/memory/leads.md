@@ -938,9 +938,21 @@ Worth a node:
   problem plus a cover-lift. Lens: Delta > 0 convergent-cell selection;
   +1 enters via rho's term positivity; the reduction consumes closure
   integrality jointly with the ladder (L5/L118-compliant). Consumption:
-  radioed to parent this iteration with decisive numbers restated whole
-  (artifacts on disk until next launch reset; falsifier certificate
-  restated in the radio and re-derivable from the (b) numbers alone).
+  radioed to parent with decisive numbers restated whole (artifacts on
+  disk until next launch reset; falsifier certificate restated in the
+  radio and re-derivable from the (b) numbers alone). MARK (merged
+  state): parent merge returned no new state — no reply, no corpus
+  trace of the adaptive-depth offer yet; offer stands, watch the next
+  merge. MARK (radio 8EDCA34E): CONSUMED — independently confirmed by
+  three finders; rides the parent's new area_r_usable_depth_collapse
+  door as bar item 5 (this row's 87-pair chart cited as tier-0
+  selector-feasibility evidence) and pose docket item 2 (the
+  adaptive-depth lemma, probe cell A scope); the universal gcd clause
+  is dead parent-side (Theorem CG brick), the level-restricted depth-3
+  clause confirmed everywhere reachable — the pose died on size, not
+  gcd; L618 carries the identity package (parent-side, not yet merged
+  here). The adaptive-depth ground continues in the adaptive-depth
+  probe batch rows below.
 - **x2_endpoint_dpp_extension** (P2; deepens the standing
   x2_endpoint_uniformity row — additive, that row stands; audit-adjacent
   ground = directive item 2; offer on the parent's pen, radio
@@ -961,7 +973,14 @@ Worth a node:
   batch's PE_straddle_r2_classification artifacts were removed by this
   pass's scratch reset before parent consumption (anticipated in that
   row's provenance note); decisive numbers remain restated whole in the
-  standing row; fresh P2 artifacts on disk this batch.
+  standing row; fresh P2 artifacts on disk this batch. MARK (radio
+  8EDCA34E): the endpoint offer is BOOKED parent-side for 2.6+
+  (verify-pool/wave candidate). CORRECTION rides the
+  x2_endpoint_margin_correction row in the adaptive-depth probe batch
+  below: the "margins GROW with j" support language is falsified at
+  j = 15 (ratio in [14,15) vs ~24.99 at j = 13) — uniformity must ride
+  the fixed (S)/(V) coefficient bound, not monotone margins; the
+  factor-4 certificate itself still passes at j = 15.
 
 Route-strengthening verdicts (rows cite the standing worth-a-node rows;
 routes stay worth-a-node):
@@ -1030,3 +1049,170 @@ requirement or drop it). Scratch relocations by the pass: briefs moved
 to tmp/probes/briefs; prior PA-PE probe dirs REMOVED (x2 artifacts gone
 pre-consumption — see the P2 row MARK). No fan-out launched; nothing
 ungraded; filing completed in-batch (per-row FILED marks).
+
+## Rows — adaptive-depth probe batch (provenance: tmp/experiment/
+## per-probe dirs + SUMMARY.md + AUDIT.txt cross-check PASS, live until
+## the next launch reset; durable evidence copied into filed entries'
+## evidence/ folders; decisive numbers below read from the artifacts at
+## this REVIEW seat, not from the summaries; graded under the plan's
+## lens statement in plans/...26.2-probe_deepening_adaptive_depth_wms.md)
+
+Worth a node (offers on the parent's pen, radio consumption per the
+wms/x2 precedent):
+
+- **adaptive_depth_window_falsifier** (probe of record on the wms row's
+  refine field — the parent's pose docket item 2 ground, probe cell A
+  scope per 8EDCA34E). FALSIFIED-AS-PROBED: every fixed-window
+  adaptive-depth bound W <= 2. Decisive certificates (exact, read from
+  long_run_certificate.json / adjacent_certificate.json): the signed
+  determinants H_k = p_j q_k - p_k q_j obey H_{k+1} = a_{k+1} H_k +
+  H_{k-1} with consecutive values COPRIME — one fixed prime cannot
+  witness adjacent resonances (re-derived) — but DIFFERENT primes chain:
+  j <= 500 search (primes <= 1e5) found 133 adjacent witnessed runs
+  incl. six length-3 runs, first certified (j;m,P) = (171;42,5),
+  (171;43,71), (171;44,5); the j <= 10,000 extension found three maximal
+  LENGTH-FIVE runs, first certified at j = 3357, m = 851..855 with
+  primes (47,19,23,5,23), orders (23,18,11,4,11), each order dividing
+  its h — so any surviving uniform window bound has W >= 3, and no
+  fixed W is safe from longer runs on current evidence (runs certified
+  only through j <= 1e4). Census: 629 rows j <= 60, m <= 12 (613 exact
+  B_h-lane rows, 16 explicitly non-certifying sieve rows), 16 exact
+  resonances. Crude-version rule: what DIED is the fixed-small-window
+  IMPLEMENTATION class; the adaptive-depth IDEA survives, sharpened to
+  an order-spectrum covering problem — bound the resonance-run length
+  from (i) the reusable constraint: a prime reappearing at depths u < v
+  has its common 2/3-order dividing the intervening CF transfer
+  continuant (verified in the five-run: 23's order 11 divides
+  a_2504 = 22), plus (ii) D_j's distinct-prime budget. Posed
+  sub-problem (the offer): exactly that covering bound — it is docket
+  item 2's real content and should be posed BEFORE any W <= 2 design
+  spends in probe cell A. Lens: per the plan's statement (completion
+  pair R x Z_2/Z_3 on the Wronskian collapse; sign-site rho term
+  positivity + Delta > 0 cell selection); the falsifier consumes
+  divisibility structure jointly with the ladder — L5/L118-compliant,
+  and as a negative result on selector design it walls nothing.
+  Consumption: radio this iteration (COMMIT).
+- **simultaneous_selector_pinch** (probe of record on the wms row's
+  size legs; independent convergence with the parent's own "the pose
+  died on size, not gcd" — 8EDCA34E). SURVIVED-PROBE. Decisive rows
+  (breadth.json, exact): at j = 11 the depth table is m = 3/4/5/6 pass
+  gcd AND the reconstructed size clause 4|T| < |D_11| with slack
+  24,706 / 1,514 / 459 / 120 bits; m = 7 fails gcd (23); m = 8 regains
+  gcd 1 but FAILS size (T at 125,729 bits vs |D_11| at 125,725) —
+  adaptive COPRIMALITY ALONE IS INSUFFICIENT; depth 6 is the
+  simultaneous repair at the exemplar. Exact Cond_3 chart j <= 20: the
+  true failing levels are {7, 9, 14, 16, 17, 20} (the brief's guessed
+  {8,10,12} corrected by measurement). Depth 3 passes both legs at all
+  tested failing levels j = 6, 8, 10, 11, 12, 13, 15 (j = 15
+  materialized exactly, 301,962 bits of slack); the finite bases
+  j = 4, 5 fail size; j = 18, 19 hit the time bound — NO verdict there.
+  Caveat kept honest: the size clause is a RECONSTRUCTION (the cover
+  lead names W_mS without a general depth-m size inequality); the
+  probe's LIFT_SKETCH.md names the staircase-normalizer, uniform-size,
+  gcd-window, and finite-base obligations. Posed sub-problem (the
+  offer): a bounded-window selector for SIMULTANEOUS
+  gcd-and-normalizer-size, with m = 8 at j = 11 as its first falsifier
+  fixture. Lens: as the plan's statement; the selector consumes closure
+  divisibility jointly with the size window (L118-compliant by
+  construction). Consumption: radio this iteration (COMMIT).
+- **x2_endpoint_margin_correction** (deepens AND CORRECTS the standing
+  x2_endpoint_uniformity / x2_endpoint_dpp_extension rows — additive,
+  those rows stand; the offer is BOOKED parent-side for 2.6+ per
+  8EDCA34E, so this correction is consequence-grade for the verify
+  pool). SURVIVED-PROBE with an adversarial finding. Decisive rows
+  (result.json, exact): qualifying scan (a_14, a_15, a_16) = (55, 1, 4)
+  — only j = 15 is an a_j = 1 level in 14..16; the full D''/X2''
+  endpoint reduction exhausted 10,590,715 nonterminal inner-edge rows
+  plus all 8 terminal lambda variants; maxima bit lengths 17,087,885 /
+  17,087,862 / 17,087,862 vs |D_15| at 17,087,889 bits; every exact
+  factor-4 inequality PASSES with floor(|D|/max M_i) = 14. THE
+  CORRECTION: the margin-GROWTH mechanism is FALSE — the j = 15 ratio
+  lies in [14, 15), BELOW j = 13's ~24.99; the standing rows' "margins
+  GROW with j" support language must not be consumed as a uniformity
+  mechanism; uniformity must ride the fixed (S)/(V) coefficient bound
+  (the 197/60 coefficient — direct audit of that fixed worst-case
+  inequality is the named theorem route). THEOREM_SKETCH.md names the
+  obligations: inner-edge localization, fixed-coefficient audit,
+  a_j = 1 switch handling, terminal Xtop, and the separate top-pair
+  family. Positive side: j = 15 is the largest exhaustive endpoint
+  stress test yet (10.6M rows) and the certificate STILL passes with
+  factor 14. Lens: unchanged from the standing rows. Consumption: radio
+  this iteration at raised priority (COMMIT) — the booked offer's
+  support language needs this correction before the verify pool prices
+  it.
+
+Route-strengthening verdicts (rows cite the standing worth-a-node rows;
+routes stay worth-a-node):
+
+- **j5_witness_kill_close** (probe of record on
+  routes/quotient_t_slice_pipeline). SURVIVED-PROBE: the j = 5
+  candidate branch CLOSES — route-faithful exact re-enumeration (D1
+  collapse only; the D2 system applies only at a_j = 1 levels and
+  a_5 = 3) reproduced all 85,280 signed three-seam configurations and
+  exactly the 3,534 candidate rows, zero direct divisibility hits, and
+  the bounded witness ladder {2^e, 3^e}, e <= 4, killed every one:
+  1,067 mod 2 / 142 mod 4 / 118 mod 8 / 1,471 mod 3 / 410 mod 9 / 290
+  mod 27 / 36 mod 81 — ZERO survivors, no factoring of D_5 (result.json
+  histogram cross-summed to 3,534 at this seat). Implementation-level
+  falsification retained honestly: the crude cross-level D1+D2
+  generalization did NOT reproduce the candidate count — that kills
+  only the crude version (route-faithful is D1-only at a_j != 1
+  levels), never the quotient idea. Both bounded exceptional t-slices
+  of the route's trichotomy are now closed; the j = 8
+  exceptional-subtorus classification was NOT started (deepening budget
+  went to P1/P2/P4) — it stays the route's first cheap probe. FILED:
+  evidence + prose in the route entry (evidence/j5_witness_kill/).
+  Lens: the route entry's (Delta > 0 cell selection + L184
+  single-positive-term structure, read there).
+- **census_pathmerge_port** (design datum for
+  routes/return_time_census_path, r2 plank). SURVIVED-PROBE: the
+  path-merging sieve (Angeltveit arXiv:2602.10466, Lemmas 2.7-2.8 —
+  the paper's named sieve, not DP memoization) ports classwise-exactly
+  onto the validated shared-prefix mini-port: prune state
+  (n_0, m, k, f) when m == 2 (mod 3) and (2m-1)/3 < n_0; exactness by
+  the affine identity T^k(n_0 + 2^k a) = m + 3^f a with
+  2*3^(f-1) <= 2^k (the smaller predecessor persists across the whole
+  pruned class). ZERO survivor-bitvector mismatches vs direct
+  T-iteration with the same predicate at N = 20/22/24 (5,505,024
+  inputs); visited nodes down 18.755% / 16.787% / 17.948%; N = 24
+  state rate 0.175332 -> 0.143862 states/input. Next same-tree port:
+  odd-even-even; mod-9 and corner-budget act at different or more
+  expensive layers. FILED: evidence + prose in the route entry
+  (evidence/pathmerge_miniport/). Sign-site note unchanged from the
+  census_r2_miniport row (the +1 enters through the (3x+1)/2 carry in
+  the descent transfer).
+
+Dead at plan (recorded reasons; entered per the manifest):
+
+- **CUT-AT-PLAN F1 width-5 W_mS fan-out** (carried) — go/no-go NO-GO at
+  recorded prices (~$124.5 vs the $110 ceiling with REVIEW's floor
+  reserved). RESOLVED mid-iteration by 8EDCA34E: the parent APPROVED a
+  ~$130 fan-out-iteration ceiling; probe shape stays the default
+  between fan-outs. The next PLAN prices the fan-out under the new
+  ceiling — this cut does not carry forward as a constraint.
+- **CUT-AT-PLAN F2 width 3-4 fan-out** — violates the scout canon width
+  floor of 5 ("width from the fan-out, never from thinning the read").
+- **CUT-AT-PLAN F3 raw j=8 3.9e8-config exhaustive scan as a probe** —
+  oversized for a capped breadth pass; the structured subtorus version
+  rides the quotient route's next-probe line instead.
+- **CUT-AT-PLAN F4 mixed area-3 stratum probing** — the prior batch's
+  partition check closed the mixed stratum EMPTY at j = 5 and j = 6
+  under the D'/D'' union; its live residual is three-units ground,
+  carried by the two W_mS rows above.
+- **CUT-AT-PLAN F5 straddle-instrument angles** — DEAD ground per the
+  parent's SZ-bridge closure (D580DD75); opt-in only via a parent
+  re-open.
+
+Batch bookkeeping: EXPERIMENT ran the five-probe detached pass inside
+its $40 cap with all five briefs completed breadth-first before
+deepening; the brief contract HELD this time — every per-probe
+SUMMARY.md closes with the literal VERDICT:/STRONGEST: lines (the
+repeated requirement worked; keep it). Run-level audit AUDIT.txt: PASS
+(receipts, verdicts, master outcomes consistent). One P1 bitset
+extension and the P2 j = 18/19 rows hit their explicit time bounds and
+carry NO verdict — recorded here so they never impersonate charted
+ground. No fan-out launched; nothing ungraded; filings completed
+in-batch (per-row FILED marks). Radio 8EDCA34E consumed at this seat:
+wms offer CONSUMED (door bar item 5 + docket item 2, L618 parent-side),
+x2 offer BOOKED for 2.6+, fan-out ceiling raised to ~$130 — MARK
+addenda on the standing rows.

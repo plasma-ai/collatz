@@ -89,11 +89,15 @@ A five-probe detached codex pass (strict priority, per-probe caps,
 briefs pre-written at SURVEY as a pure handoff) landed ~$13.5 against
 its $40 cap including its own semantic-rerun audit; the whole no-launch
 iteration tracks toward ~$45-55 all-in — comfortably half the fan-out
-shape. Standing pricing conclusion: with SURVEY at $95 all-in, the
-width-5 fan-out prices ~$121 against the $110 ceiling with REVIEW's
-floor reserved — STRUCTURALLY over until the parent's MANAGE decision
-(ceiling raise / cadence ratification / seat-economics retune); the
-probe shape is the funded default meanwhile.
+shape. THE MANAGE DECISION LANDED (parent radio 8EDCA34E): the
+fan-out-iteration ceiling is raised to ~$130 (the $110-115 rule
+predates branch-age growth); the probe shape stays the DEFAULT between
+fan-outs; tranche arithmetic otherwise unchanged, next judgment at
+$562.50 spent. Pricing consequence: a width-5 fan-out iteration at the
+recorded ~$124.5 all-in (SURVEY $95 + REVIEW floor $12 + COMMIT $7.5 +
+front/PLAN ~$10) now FITS under the fan-out ceiling with ~$5 headroom —
+the next PLAN may price a fan-out again; keep the REVIEW floor reserved
+first and EXPERIMENT stood down on fan-out iterations.
 
 ## Probe-pass operational lessons
 
@@ -106,4 +110,7 @@ probe shape is the funded default meanwhile.
 - Brief-contract deviation observed: probe REPORTs may omit the literal
   closing VERDICT:/STRONGEST: lines, carrying outcomes in SUMMARY.md
   instead — content unaffected when the audit reruns semantically;
-  keep reading SUMMARY.md as the master record.
+  keep reading SUMMARY.md as the master record. UPDATE: with the
+  requirement repeated verbatim in the briefs (COMMON_FENCES.md item 7,
+  naming SUMMARY.md itself as the carrier), all five probes complied —
+  keep the repeated-requirement form.

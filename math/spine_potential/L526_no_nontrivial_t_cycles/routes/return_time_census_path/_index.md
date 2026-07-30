@@ -99,8 +99,14 @@ stack is the pinning stack — and diverge at every gap.
    T-iteration on all 5,505,024 inputs `n == 3 (mod 4)` below
    `2^20/2^22/2^24` with a falling DP-state rate (0.2421 -> 0.1753
    states per input) and linear-depth memory -- a design datum for the
-   port, which still owes the production path-merging, odd-even-even,
-   mod-9, and corner-budget sieves.
+   port. The first of its four owed production sieves is now ported and
+   validated the same way (`evidence/pathmerge_miniport/`): the
+   path-merging prune propagates classwise-exactly by the affine
+   identity `T^k(n_0 + 2^k a) = m + 3^f a` with `2*3^(f-1) <= 2^k`,
+   zero survivor-bitvector mismatches on the same 5,505,024 inputs,
+   visited nodes down 16.8-18.8% and the N = 24 state rate down to
+   0.1439 states per input. Still owed: the odd-even-even sieve (the
+   next same-tree prune), then mod-9 and the corner-budget layers.
 8. **CLOSE.** With r1 and r2 landed, the corner cell dies by census and
    the band frontier of link 3 leaves no cell standing below it: the G0
    kill follows through links 1–2. What remains above this map is exactly
