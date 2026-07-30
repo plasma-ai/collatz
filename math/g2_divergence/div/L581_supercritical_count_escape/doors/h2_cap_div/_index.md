@@ -1,19 +1,19 @@
 ---
 name: g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div
 desc: |
-  Open door (the G2' front's door program): the H2-CAP DIV kill --
-  SC_HIRC(V, W+1), the H2 depth cap on supercritical mass along the
-  (W+1)-tame times of an escaping germ; with L581 it empties the
-  DIV face {Div and CT and H2} without FLOOR. Count-level discharge
-  suffices (nu <= B eventually contradicts L581). The enemy space's
-  band-narrow half is DEAD in the values form (L584, all scales, all
-  intercepts); the surviving obligation is (RES) on the band-wide
-  half. Sole ownership; bar fixed before pricing.
+  Door RETIRED TO INSURANCE post-FLOOR: SC_HIRC's object family
+  (escaping germs with cofinal W-tameness) is EMPTY on divergent
+  orbits by L683 + L325(e) (tier 1 both), so the WITHOUT-FLOOR
+  programme survives only as insurance against L683's loss. The
+  door's L581/SC_HIRC structure and dead-list bricks are
+  FLOOR-independent (audited row by row); reopening condition:
+  L683 refuted or downgraded. Live successor obligation:
+  PF-H2-minus on the L528 ladder's post_floor_residual lead.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T22:00:00Z
-updated: 2026-07-29T22:00:00Z
+updated: 2026-07-30T11:40:00Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div
@@ -22,10 +22,39 @@ updated: 2026-07-29T22:00:00Z
 
 ***
 
-**Status: open. Sole ownership: the G2′ front. The bar below is fixed
-BEFORE any pricing; poses against it are sized to 90-minute-plus turns;
-a candidate's death is recorded on this door with its brick, never
-re-walked.**
+**Status: RETIRED TO INSURANCE (post-FLOOR). Sole ownership: the G2′
+front. The bar below stays fixed; a candidate's death is recorded on
+this door with its brick, never re-walked.**
+
+**Post-FLOOR status (the retirement, with its bricks).** With
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) and
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+(tier 1), every divergent orbit has, for every tail base and fixed
+width, only finitely many W-tame times — so this door's object family
+(escaping germs with CT_W) is EMPTY, and clause by clause: the SC_HIRC
+object is VACUOUS on divergent orbits; bar 1's eventual count cap holds
+as the empty-tail cap (an emptiness fact, not an H2/nu estimate); bar
+2's fixed-realizer crossing is vacuous FOR THIS DOOR but survives as a
+methodological fence on the successor face; bar 3's
+pd-clock-to-tame-clock coupling debt is DEAD AS AN OBLIGATION — the
+endpoint set is eventually empty; it was dropped, not constructively
+solved, and it must NOT reappear on the successor face under a new name
+(though it returns AIMED THE OTHER WAY as the residual's out (ii):
+forcing cofinal tameness on a divergent orbit would now contradict a
+tier-1 theorem); (RES)'s "escaping, cofinally W-tame" antecedent is
+empty. The windowed_minimum_bound program record's clause (ii) is
+vacuous and clause (iii) closes ONLY in the instantiated SC_HIRC scope
+— the detached all-pd-times reading stays open and lives on the
+successor. **Insurance audit**: L581's row, the dead-list bricks below,
+and the bar's structure consume no L683 — the door reopens exactly if
+L683 is refuted or downgraded, and until then it cannot advance L528
+while L683 + L325(e) is consumable. The live successor obligation is
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|PF-H2-minus]]
+(equivalent to L528 on the same two rows), with the counting route
+closed against the full post-FLOOR hypothesis set by explicit witness
+([[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+— the door's pre-FLOOR "no counting kill" verdict transfers with a
+concrete witness).
 
 **The object.** SC_HIRC(V, W+1): for every fixed V, on every escaping
 germ — a divergent positive T-orbit tail with CT_W (cofinal W-tameness)
@@ -152,4 +181,34 @@ rung window at any rung, scale, or intercept, and satisfies every
 word-level ledger — the word-free reading is trivially true and feeds
 nothing). Reopening for the last: verify L581's S-escape along the
 saturating schedule (the one unverified leg, bounded, named on the
-chain's record).
+chain's record). Added post-FLOOR: **the diagonal-exposure species as
+any cost-floor currency** — walled by the exposure-inertness wall
+(brick: Statement A on
+[[g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall]]:
+the diagonal charge is identically zero at every anchor past the
+seed's bitlength, at EVERY depth, so the species' total orbit budget
+is the constant popcount(n); the wall is undamaged by the pinch
+statement's repaired depth scope, and the species is additionally
+sign-blind —
+[[g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation]]
+— so it could never have consumed L321's plus-only obstruction);
+**weight-blind per-cell currencies** — DEMOTED, not killed: a per-cell
+currency whose contributions are bounded independently of the cell's
+value scale supplies NO LEVERAGE on the successor residual (its mass
+at value scale 2^j is bounded by B·V_j, so any lower bound on the mass
+strong enough to force a FLOOR series to diverge is equivalent to the
+dyadic-occupancy bound it was meant to produce — a reparametrization
+of the obligation, not a mechanism; and the instrument-shape theorem
+on the residual lead shows the same trap catches log-weighted
+currencies with a log factor). The surviving currency criterion, both
+duties: sign-sensitive at the +1 carry (the anchored Z+ passes; the
+diagonal fails) AND dominated by the FLOOR series' own terms with an
+independent proof of divergence — which is the occupancy bound itself,
+so out (i) instruments are notation, and reactivation poses should aim
+at the residual's outs (ii)/(iii). **Word-only per-block instantiation
+of KILL-W** — KILLED (root-relayed verdict, booked here); the KILL-W
+antecedent's CT face and the corner NT face are complementary
+post-split faces (post-FLOOR: the CT face is empty; the corner face is
+the successor); the occupancy-bar-implies-summable-funding leg
+SURVIVED with the refine that its supplier needs seed/mantissa input —
+live material for the successor face, not this door.

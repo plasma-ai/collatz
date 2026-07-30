@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L600]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T09:04:59Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # g1_tower/L601_tape_infinitude_form
@@ -73,6 +73,10 @@ tabled, the identity x_N = P_N(n + S_N) holds exactly at 120
 prefixes for nine seeds with DIV* separating divergent-shaped
 templates from real convergent orbits, and the card note's
 H1-forces-divergence sanity face.
+
+[[g1_tower/L601_tape_infinitude_form/leads/_index|leads/]]: The tape-infinitude form's lead folder: durable graded observations
+on realizer non-integrality machinery. Tier-0 by construction; one
+directory per idea.
 
 ***
 
@@ -287,8 +291,11 @@ TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
 dictionary page recording the identification is cited as inline code —
 `math/spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/`
 — pending its landing in-tree; the novelty seam is clean per its
-primary-source pass, and no novelty is claimed for any component
-(standing embargo).
+primary-source pass, and no novelty is claimed for any component. The
+prior-art pass is discharged with attribution: the ν series is verbatim
+in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019; the
+fleet-new content is the DIV*/H1 positional cut and the access-zero
+composition.
 
 ## What this does NOT establish
 

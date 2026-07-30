@@ -215,3 +215,25 @@ arbitrary cycle words have unbounded rank. L576's evidence records the
 concrete falsifier of the shortcut (the moving quotient and the generic
 five-monomial count), so link 7 is mandatory — without it this is a
 bare arrow-chain, not an end-to-end map.
+
+## Conditional pricing (the Vojta/moving-gcd overlay)
+
+What the strongest conditional hypotheses would and would not buy at
+links 7–9, priced so nobody re-buys the survey. The subspace-school
+moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
+conditional completion = Vojta for blowups, Silverman 2005) is the ONLY
+conditional family in the published record aimed at this route's
+integrality channel `gcd(ρ, Δ)` — the channel that size estimates cannot
+fake. Even granting Vojta IN FULL: link 7 stands (the entire conditional
+inventory is RANK-BLIND — it prices fixed-rank families, and
+unbounded-rank decomposition is exactly what link 7 must supply — the
+lane's hardest mapped fact), and link 9 stands (there is no explicit
+Vojta; the BCZ genre's ineffectivity — its own Remark 5 — is inherited
+by every conditional completion, and its Remark 2 shows fixed-shape gcds
+infinitely often superpolynomial, so the slack is tight, not lazy).
+Unconditionally the family is mean-only at this site: the target height
+violates every `o(h)` moving-target hypothesis, and the anchor-zone
+windowed form is conditional and covers only the planted stratum.
+Direction of the overlay: weaker-but-informative; its bridge obligation
+is links 7 and 9 exactly — a conditional-hypothesis attack on this route
+that does not first pose those two links is pre-priced dead here.

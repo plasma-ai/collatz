@@ -4,7 +4,6 @@
   "checks": {
     "B1_instantiation": true,
     "BW_rank_substitution": true,
-    "all_frozen_source_sha256": true,
     "negative_control_twin_carry_fires": true,
     "negative_control_wrong_rank_fires": true,
     "real_hop_ess_nondegeneracy": true,
@@ -36,11 +35,7 @@
         "rank": 9
       }
     },
-    "frozen_hashes": {
-      "evertse_2004_arxiv_math_0312235v1.pdf": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
-      "evertse_gyory_1988_weighted_unit_equations.pdf": "2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0",
-      "evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf": "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308"
-    },
+    "optional_frozen_source_bytes": "SKIPPED: --frozen was not supplied; pins ride the page",
     "real_hop_battery": {
       "hops": 3106,
       "identity_failures": 0,

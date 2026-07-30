@@ -1,72 +1,48 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite
 desc: |
-  L565 (the KS-mass closing composite for kill(S)): for every
-  distinct-values positive T-orbit the charged beyond-threshold
-  window mass sum_j (g*(j)+1) N^bT_j 2^{-j} is finite -- financed
-  leg by leg from recorded corridor caps; given it, run mass is
-  finite (L343) and the reciprocal-sum floor follows (L330), so
-  the (S)-leg and with it the DIV face close on all divergent
-  orbits. A composition claim: kill(S)'s single remaining object,
-  its honest gaps carried as doors. Map: T / Syracuse odd points.
+  L565 (conditional KS-mass cashing lemma -- refuted as stated by
+  the pool2 pooled verification, re-scoped in place): under five
+  named financing hypotheses (exhaustive window-class allocation,
+  per-class charge/count caps, an all-levels up-exit tail,
+  convention routing, dominance over sum_j j R_j 2^{-j}) the
+  charged beyond-threshold window mass is finite, and L343(c) +
+  L330(a) cash finite run mass and the reciprocal-sum floor. No
+  unconditional DIV closure. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L565
 statement: |
   Setting as in L325/L343: T(x) = (3x+1)/2 for odd x, x/2 for even
-  x; distinct-values positive T-orbits (all divergent orbits). In
-  the corridor-window vocabulary of the source registry's rows
-  (id L341 filed as [[g2_divergence/div/L341_spray_window_census/_index|L341]];
-  source id L358 filed as
-  [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]]
-  at tier 0, and source id L383 filed as
-  [[g2_divergence/div/L538_far_band_window_cap/_index|L538]] at
-  tier 0): N^bT_j is the orbit's lifetime count of non-dipping
-  beyond-Theta_eps level-j windows, and g*(j) + 1 ~ 0.664 j + 1 is
-  Lemma ST's per-window dwell charge. (KS-MASS): for every
-  distinct-values positive T-orbit,
-  sum_j (g*(j) + 1) N^bT_j 2^{-j} < infinity. FINANCING, leg by
-  leg, consuming each live filing at its own tier 0 (source
-  provenance retained; no source grade transfers): the wedge kill
-  (source registry row L382, filed as
-  [[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]]
-  -- lifetime corridor down-window counts <= 2^j/j^4 for all
-  j >= 2311, exact-integer closure at all large j), the far-band cap
-  (source registry row L383, filed as
-  [[g2_divergence/div/L538_far_band_window_cap/_index|L538]] --
-  exact-integer cap <= 2^j/j^3 on j in [994, 100000], any exit
-  type at gap > r(j) + 1; corroborating <= 2^j/j^4 for j >= 1279;
-  analytic ~2^{0.9502 j} per level beyond; plus Lemma ST), and the
-  chain-suffix visit cap (source registry row L390, filed as
-  [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539]] on the
-  exact import cone {L330, L341 T3a}) converting window counts to
-  run counts.
-  CLOSING CHAIN, no new mathematics given (KS-mass): L390's
-  corollary (every other window class carries summable weighted
-  mass) gives total run mass finite by L343(c)'s single-residual
-  reduction, hence the reciprocal-sum floor by L330(a)'s run-mass
-  identity -- the (S)-leg closes, and with it the DIV face on
-  distinct-values (= all divergent) orbits; kill(CARRY) and the
-  G2' sufficiency rider are untouched by design. TWO INDEPENDENT
-  CHARGE ROUTES, both financed: primary (Lemma ST's g*+1 charge;
-  the threshold comparison Theta_eps(j) ~ 0.6637 j > r(j) + 1
-  ~ 0.6309 j + 1 for all j >= 40 routes every beyond-Theta
-  non-dipping window through the far-band cap) and ST-free
-  (charge 2 L*(j) - 1 per run times the chain factor ~ 0.66 j,
-  closing on the j^4-shaped caps). HONEST GAPS carried as this
-  claim's doors: the composed write-up (G1), the up-window tail
-  past j = 100000 (G2), Lemma ST's beyond-Theta scope (G3), the
-  threshold/window-convention pin (G4).
+  x; distinct-values positive T-orbits (all divergent orbits).
+  N^bT_j is the orbit's lifetime count of non-dipping
+  beyond-threshold level-j windows under the pinned convention,
+  g*(j) + 1 is Lemma ST's per-window dwell charge, and R_j is the
+  level-j run count. (CONDITIONAL KS-MASS CASHING LEMMA): fix a
+  distinct-values positive T-orbit and one pinned corridor/window
+  convention. Assume: (1) the orbit's level-j entries admit an
+  exhaustive disjoint allocation into the stated window classes,
+  with the stated visit-to-run multiplicities; (2) every
+  non-dipping beyond-threshold class satisfies either (i) the
+  Lemma-ST O(j) charge and an eventual O(2^j/j^3) count, or (ii)
+  the ST-free O(j^2) charge and an eventual O(2^j/j^4) count; (3)
+  the up-exit class satisfies such a bound at ALL sufficiently
+  large levels, not merely through 10^5; (4) the exact threshold
+  functions and the pinned convention route every relevant window
+  into one of these classes; and (5) the resulting charged-window
+  sum dominates sum_j j R_j 2^{-j}. Then
+  sum_j (g*(j) + 1) N^bT_j 2^{-j} < infinity in the primary case
+  (and the corresponding ST-free charged sum is finite in case
+  (ii)). Consequently sum_j j R_j 2^{-j} < infinity, so L343(c)
+  and L330(a) imply finite run mass and the reciprocal-sum floor
+  on this orbit. This is a conditional theorem schema, not an
+  unconditional claim about any Collatz orbit.
 status: proved
 tier: 0
 depends_on:
   - L325
   - L330
   - L343
-  - L536
-  - L537
-  - L538
-  - L539
 created: 2026-07-27T12:52:50Z
 updated: 2026-07-27T12:52:50Z
 ---
@@ -99,74 +75,95 @@ linear cone. Tier-0 by construction; one directory per idea.
 
 ***
 
-**Significance.** This is kill(S)'s single remaining object. After
-the dwell-cap theorem
+**Significance.** This is kill(S)'s recorded closing shape, carried at its
+warranted strength: a conditional cashing lemma. After the dwell-cap theorem
 [[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] closed the
 hover channel, the DIV face's floor program reduced to the spray
-residual (S) -- entry counts across blocks -- and this composite is
-the recorded closing shape for it: a charged mass bound on
-beyond-threshold windows which, fed through the chain-suffix visit
-cap and the run-mass ledger
-([[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a)),
-delivers the reciprocal-sum floor on every distinct-values orbit.
-Because every divergent orbit has pairwise distinct values, the
-composite closes the DIV face outright; and by the factorization
-[[g2_divergence/L393_exact_factorization/_index|L393]](d), the same
-two-band closure simultaneously pays the kill(FD) cell -- one
-purchase, both cells of the floor.
+residual (S) -- entry counts across blocks -- and this row records the
+cashing arithmetic for it: IF a charged mass bound on beyond-threshold
+windows is financed leg by leg (the five hypotheses), THEN the
+window-to-run conversion and the run-mass ledger
+([[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a))
+deliver the reciprocal-sum floor on that orbit. The unconditional
+composite this id once asserted -- KS-MASS as a theorem on every
+distinct-values orbit, closing the (S)-leg and the DIV face outright --
+is refuted as stated; the defect record below carries the exact
+witnesses, and no DIV-face closure is asserted on this page.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L565 as the closing composite of its spray frontier: the KS-mass
 bound financed leg by leg, whose two-band closure would pay both
 cells of the floor]].
 
-**Standing (a composition, recorded honestly).** Recorded by its author; tier 0.
-The setting and closing chain consume the filed lane at its own tiers: the face
-vocabulary and dyadic form are
-[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]'s, the
-single-residual reduction is
-[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c)'s, and the run-mass
-cashing is
-[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a)'s. The
-composite has never been written as ONE verified argument. Its financing legs
-now stand separately in this tree, with source provenance retained:
-source id L358 as
-[[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
-L382 as
-[[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-L383 as [[g2_divergence/div/L538_far_band_window_cap/_index|L538]], and
-L390 as [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], each
-author-recorded at tier 0. This composite consumes those live rows at their own
-tier; no source-registry grade transfers. The registry-location defect is
-therefore repaired, but the re-earned-tier and whole-composition adversarial
-pass remain open, and until the write-up door closes kill(S) stands at recorded
-strength only. The convergence arithmetic
-itself is elementary and checkable given the caps -- `evidence/main.py` verifies
-it exactly (threshold comparison, both charge routes' summability, the analytic
-tail's geometric domination) with the caps taken as named hypotheses. The four
-honest gaps are this claim's doors:
-[[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up]]
-(G1 -- also the same orbit-run-decomposition object the source program's kernel
-spine needs),
-[[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|up_window_tail]]
-(G2 -- the sharpest single purchase left on the face),
-[[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope]]
-(G3), and
-[[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning]]
-(G4).
+**Standing (refuted as stated; re-scoped in place).** Recorded by its author;
+tier 0. The row's original unconditional statement was **refuted as stated** by
+independent pooled fresh-context verification charged to refute it -- the pool2
+steward, whose report is committed at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 1), with its
+runnable countermodel harness beside it at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l565/`. The statement now
+carried is the re-scoped warranted clause set: a conditional cashing lemma
+whose five hypotheses name exactly what the refutation showed missing. The
+original statement is superseded -- retained in git and quoted whole in the
+report's lot-1 restatement -- and, per the L416--L419 precedent, a superseded
+statement stays citable, never relied on. What survives, warranted: the primary
+arithmetic implication (if g(j) + 1 <= C j and N_j <= C' 2^j/j^3 for all
+sufficiently large j, then sum_j (g(j) + 1) N_j 2^{-j} < infinity, by
+comparison with C C' sum j^{-2}); the ST-free implication (charge at most
+C j^2 per charged window against eventual counts N_j <= C' 2^j/j^4); the proxy
+threshold arithmetic 0.6637 j > 0.6309 j + 1 <=> j >= 31 for integral j -- a
+statement about the rounded leading slopes only, NOT a comparison of the exact
+functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
+[[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) and
+[[g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a), both tier
+1, with L343 already discharging the hover channel. No unconditional bound on
+the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
+no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
+the caps as named hypotheses) and the independent pool2 leg both support the
+surviving arithmetic; the pool2 leg additionally supplies logical
+countermodels proving that finite certification plus quoted slopes does not
+entail the universal orbit assertion.
+
+**Defect record (pool2, lot 1).** The exact defects of the superseded
+statement, each with the audit's witness or missing-warrant citation:
+
+| Defect | Location / type | Audit witness or missing warrant |
+|---|---|---|
+| G1, composed write-up | Missing entailment | No disjoint/exhaustive allocation of every entry R_j to the charged window classes; L539 merely quotes the all-other-classes conclusion. |
+| G2, up-window tail | Infinite-family gap | The exact range stops at j = 100000. The pool2 countermodel N_j = 0 up to 100000, N_j = floor(2^j/j) afterward satisfies the finite-range package and has every charged term at least 83/250. |
+| G3, Lemma-ST scope | Quantifier/scope gap | ST is stated for crossing windows; the superseded statement applied it to every beyond-threshold non-dipping window. The j^4 fallback is only conditional until its cap covers the same exhaustive class. |
+| G4, convention/threshold pin | Definition gap | The superseded statement substituted rounded leading slopes for the exact functions. The exact countermodel Theta-hat(j) = ceil(6637 j / 10000), R-hat(j) = floor(6309 j / 10000) + 2 has equality at j = 40. |
+| Source caps | Contract-(e) and content gap | L536--L539 are tier 0 and their own evidence expressly does not prove the cocycle/Paley-Zygmund theorem, hidden-factor count, far-band asymptotic, visit cap, or class partition. |
+| Consequence language | Overclaim | "(S)-leg closes" and "DIV face closes" were asserted unconditionally while G1--G4 stand open. |
+
+**Ranking note.**
+[[g2_divergence/L585_regular_variation_capacity_package/_index|L585]], the
+regular-variation capacity package, stands at tier 1 on the live ledger and
+ranks into this lane as FENCE plus prosecution target: its floor and resolvent
+clauses fence the weight-design space (no positive regularly varying weight is
+both summable and uniformly strictly sub-duplicating, so every witness of bare
+sub-duplication is irregular at some scale), and its Theorem R converts
+level-uniform content feasibility into finite-antichain packing -- prosecutable
+on the pinned beyond-Theta tube family, exactly the window family this row's
+hypotheses charge. Its tier-1 standing is read live from the ledger; the
+countersign is the root's.
 
 **What this claim does NOT assert (G5).** FLOOR additionally needs
 kill(FD) -- delivered only through
 [[g2_divergence/L393_exact_factorization/_index|L393]](d), whose
 reduction rides the corridor weld at recorded standing; that link
-is outside this composition and stays flagged there. Nothing here
+is outside this lemma and stays flagged there. Nothing here
 touches kill(CARRY) or the G2' sufficiency rider (G2' <=> kill(DIV)
 AND kill(CARRY) remains working advice, not a theorem). No claim is
 made that the financing legs' certificates transfer to this corpus
-without re-verification.
+without re-verification, and none of hypotheses (1)--(5) is asserted
+to hold on any orbit.
 
 ## Roadmap
 
+- [x] Refuted as stated by the pool2 pooled verification (lot 1) and
+  re-scoped in place onto the warranted conditional clause set; the defect
+  record above carries the exact witnesses.
 - [x] Adopted onto the owning front's working board at tier-0 standing,
   with the price note of record: this row's target ({divergent and
   cofinally tame} empty, via FLOOR) buys MORE than the frozen DIV face
@@ -177,36 +174,40 @@ without re-verification.
   [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]])
   attacks a smaller cell with one more hypothesis in hand. Both prices
   stand on the shelf; neither retires the other.
-- [x] The financing rows are live tier-0 filings with source
+- [x] The financing legs stand as live tier-0 filings with source
   provenance retained: L358 -> [[g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
   L382 -> [[g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
   L383 -> [[g2_divergence/div/L538_far_band_window_cap/_index|L538]], and
   L390 -> [[g2_divergence/L539_chain_suffix_visit_cap/_index|L539]].
-  They are consumed only at their own tier; the composed write-up and
-  independent adversarial pass remain open.
+  The re-scoped statement consumes none of them: hypotheses (1)--(5) name
+  what a financed instantiation must prove, and the defect record prices
+  why the current filings do not prove it.
 - [ ]
   [[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up]]
-  (G1),
+  (G1 -- discharges hypothesis (1)),
   [[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|up_window_tail]]
-  (G2),
+  (G2 -- discharges hypothesis (3)),
   [[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope]]
-  (G3),
+  (G3 -- discharges hypothesis (2)(i)'s scope),
   [[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning]]
-  (G4) -- the four honest gaps.
+  (G4 -- discharges hypothesis (4)) -- the recorded defects as doors.
 
 **Next:**
 
 1. up_window_tail (G2) -- the sharpest single purchase left on the
    DIV face: extend the exact far-band certificate past
    j = 100000, or prove the analytic ~2^{0.9502 j} law as a
-   theorem.
+   theorem; the pool2 countermodel shows nothing weaker closes
+   hypothesis (3).
 2. composed_write_up (G1) -- write the window-to-run-to-mass
-   bookkeeping as ONE verified argument, consuming the live tier-0
-   filings L536--L539 at their re-earned tiers; it is also the
-   orbit-run-decomposition object
-   the source program's kernel spine needs.
-3. lemma_st_scope (G3) -- confirm ST's beyond-Theta scope at
-   write-up, or route around it via the ST-free charge on the
-   j^4-shaped caps.
+   bookkeeping as ONE verified argument delivering hypothesis (1)'s
+   exhaustive disjoint allocation; it is also the
+   orbit-run-decomposition object the source program's kernel spine
+   needs.
+3. lemma_st_scope (G3) -- prove ST on the beyond-threshold
+   non-dipping class, or route around it via the ST-free charge on
+   the j^4-shaped caps at the same exhaustive scope.
 4. threshold_pinning (G4) -- pin one wedge-kill variant and one
-   window convention through every leg of the write-up.
+   window convention through every leg, comparing the exact
+   functions rather than the rounded slopes (the exact countermodel
+   in the defect record marks the trap).

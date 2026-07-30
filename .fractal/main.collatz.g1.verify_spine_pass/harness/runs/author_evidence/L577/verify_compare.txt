@@ -1,0 +1,3 @@
+committed_vs_fresh=MATCH
+c6b84f801264747c386436db14a4107f2b035d7422cacf84307e3a6e061b1f3e  .fractal/main.collatz.g1.verify_spine_pass/harness/runs/author_evidence/L577/verify_committed_results.json
+c6b84f801264747c386436db14a4107f2b035d7422cacf84307e3a6e061b1f3e  .fractal/main.collatz.g1.verify_spine_pass/harness/runs/author_evidence/L577/verify_fresh_results.json

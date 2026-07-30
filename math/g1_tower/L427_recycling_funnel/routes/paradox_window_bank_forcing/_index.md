@@ -190,3 +190,14 @@ consumer aiming at L527's horn must add the demand structure — this
 route buys the bounded face of the recycling composition, not the rate
 law. Not a clearance-size bar and not an adaptive-congruence bar (the
 charges are window-Diophantine); the walled lanes are untouched.
+
+## Owner's grade of the latest push (the front that owns this route)
+
+**ADOPTED.** Steps 2–3 discharged import-free at the harmonic reading
+(candidate proofs: the distinctness-majorization box and the
+divergent-orbit rate `h ≥ j/(2 + ln j)`) is real route progress on
+L427(b)'s bounded face, and the cropping/transfer gate's death-as-posed
+carries a value-sourced certificate — a clean kill, settled ground. The
+open content is correctly located on the mantissa face; that face is
+owned by the hop-ceiling route's churn conversion and no duplicate pose
+opens here.

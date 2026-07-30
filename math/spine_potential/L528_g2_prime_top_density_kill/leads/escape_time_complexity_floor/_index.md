@@ -148,6 +148,28 @@ The `A = 1` row re-derives, NT-free and from the growth budget alone, that a
 divergent orbit cannot have every excursion of depth 1 — an instance of
 [[wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 1).
 
+**One inequality carries Theorem A, Corollary A1, and the repetition law.**
+With `Φ` any nondecreasing envelope satisfying `x_n + 1 ≤ Φ(n)` on a
+distinct-value positive `T`-orbit, the same pigeonhole gives
+`2^K + 2 ≤ Φ(p_w(K))` for every `K` — proof: among the `p_w(K)+1` positions
+`0…p_w(K)` two carry the same length-`K` factor, so L260(T1) makes their
+values congruent mod `2^K`, distinctness makes them differ, and both lie
+below `Φ(p_w(K))`. Theorem A is the case `Φ ≡ 2^K` below `τ(K)`;
+Corollary A1 is `Φ(n) = (x_0+1)2^{αn}`; `repetition_length_rigidity`'s law
+is the case of two consecutive block copies at `K = L(j−1)`. The
+**contrapositive is the exclusion law**: a word `w` with an envelope `Φ`
+admitting some `K` with `2^K + 2 > Φ(p_w(K))` has no such realizer. Two
+consequences are worked on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
+the exclusion of `floor_forced_word_law`'s near-critical greedy witness
+under its quadratic band, and a **cap law** — if `Φ(n) ≥ 2^{γn}` and
+`p_w(K) ≥ 2^{hK}` with `γ, h > 0`, then `Φ(p_w(K)) ≥ 2^{γ2^{hK}}` and the
+inequality never fires, so this mechanism cannot reach any
+positive-entropy word realized at positive exponential growth. Both
+hypotheses of the cap law hold on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]'s
+witness family.
+
 ## The finite form: an explicit correction bound
 
 Everything above has a finite, machine-checkable form, because the one

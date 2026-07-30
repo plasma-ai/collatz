@@ -1,0 +1,134 @@
+{
+  "confirmed": true,
+  "group": [
+    {
+      "d": 3,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 7,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 4,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 15,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 5,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 31,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 6,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 63,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 7,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 127,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 8,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 255,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 9,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 511,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 10,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 1023,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 11,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 2047,
+      "plus_one_in_span_of_3": true
+    },
+    {
+      "d": 12,
+      "minus_one_in_span_of_3": false,
+      "minus_one_mod_2d": 4095,
+      "plus_one_in_span_of_3": true
+    }
+  ],
+  "iter": "4.8",
+  "plus": {
+    "deep_cells_d_ge_3": 7717,
+    "deep_cells_with_Z_zero": 0,
+    "identity_failures": 0,
+    "late_cells": 38071,
+    "residues_3O_at_zero_cells": [],
+    "run_structure_failures": 0,
+    "zero_witnesses": []
+  },
+  "twin": {
+    "deep_cells_d_ge_3": 7008,
+    "deep_cells_with_Z_zero": 2659,
+    "identity_failures": 0,
+    "late_cells": 33498,
+    "residues_3O_at_zero_cells": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "run_structure_failures": 0,
+    "zero_witnesses": [
+      {
+        "3^O mod 2^d": 1,
+        "O": 4,
+        "a": 5,
+        "d": 3,
+        "n": 17
+      },
+      {
+        "3^O mod 2^d": 1,
+        "O": 8,
+        "a": 12,
+        "d": 3,
+        "n": 17
+      },
+      {
+        "3^O mod 2^d": 1,
+        "O": 18,
+        "a": 27,
+        "d": 3,
+        "n": 17
+      },
+      {
+        "3^O mod 2^d": 1,
+        "O": 22,
+        "a": 34,
+        "d": 3,
+        "n": 17
+      },
+      {
+        "3^O mod 2^d": 1,
+        "O": 28,
+        "a": 44,
+        "d": 4,
+        "n": 17
+      },
+      {
+        "3^O mod 2^d": 1,
+        "O": 4,
+        "a": 6,
+        "d": 3,
+        "n": 21
+      }
+    ]
+  }
+}

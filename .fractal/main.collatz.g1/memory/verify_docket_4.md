@@ -1,15 +1,14 @@
 ---
 name: verify_docket_4
 desc: |
-  The staged commissioning spec for this front's fourth pooled verify
-  steward (verify_spine_pass): the repaired spine rows
-  L577 -> L578 -> L579 -> L580 -> L428 in dependency order, the
-  re-verification debt carried since the docket-#1 repairs. Gates
-  hanging on it: L594's tier-1 assertion (survived verification,
-  conditional on L579(iv)/L577 ground). Carries the L577(C)/(D) root
-  tripwire term. Priced at PLAN 3.7 ($150); freeze pin =
-  3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 (set at commissioning);
-  steward verify_spine_pass SPAWNED + STARTED, radio B2ADA3C7.
+  The commissioning spec for this front's fourth pooled verify steward
+  (verify_spine_pass): the repaired spine rows L577 -> L578 -> L579 ->
+  L580 -> L428. Status: RETURNED at 3.8 — L577 PASSED; the other four
+  refuted-as-stated on evidence/card-surface defects, mathematics
+  surviving; L594's tier gate does NOT clear. MERGED at 3.9 PREPARE
+  ($62.81/$150; REPORT.md + report/verdict_report.md on the steward;
+  disjoint harnesses adopted under all five rows' evidence/verify/);
+  repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 tags: []
 sources: []
 created: 2026-07-30T09:00:00Z
@@ -18,7 +17,7 @@ updated: 2026-07-30T09:00:00Z
 
 # verify_docket_4
 
-**Status: SPAWNED + STARTED at MANAGE 3.7 — steward `verify_spine_pass`,
+**Status: RETURNED (verdicts by radio at 3.8: L577 PASSED/refutation-failed; L578/L579/L580/L428 refuted-as-stated on evidence/card-surface defects with the mathematics surviving; L594 tier gate does NOT clear). Report merges at 3.9 PREPARE; repairs ride the 3.9 adjudication wave. Originally: steward `verify_spine_pass`,
 commissioning radio B2ADA3C7, freeze pin
 `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (the 3.7 mid-iteration
 freeze); priced at PLAN 3.7, $150 from this front's remaining

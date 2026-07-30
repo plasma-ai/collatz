@@ -1,0 +1,1 @@
+/opt/homebrew/bin/timeout 600s .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python .fractal/main.collatz.g1.verify_spine_pass/harness/l578_disjoint.py --seed-limit 3000 --hop-cap 20000 --output .fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L578/results.json

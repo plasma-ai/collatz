@@ -24,6 +24,15 @@ updated: 2026-07-30T04:42:27Z
 
 ***
 
+**Independent corroboration (recorded after the research
+consolidation merged).** The consolidation's transport-window
+induction and conductor-step material independently reproduce this
+dossier's anchor phases (delta = -27 / -84), sign-prime rules, and
+0-hit membership walls on its own harnesses — two disjoint
+implementations agreeing on the break's exact seams (see
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]'s
+closed-form transport, which carries the shared identity layer).
+
 **Status: open.** What a fixed-window rung-to-rung transfer of
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s windowed
 coset minima can and cannot be, with the exact quantity that fails to

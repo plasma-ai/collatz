@@ -1,0 +1,24 @@
+{
+  "fails": {
+    "bridge_identity": 0,
+    "nondegenerate_hop": 0,
+    "ratio_recovery": 0,
+    "sunit_four_term": 0,
+    "theorem_u": 0,
+    "two_odd_census": 0,
+    "valuation_ladder": 0
+  },
+  "mutations_detected": {
+    "mut_carry_reversed": true,
+    "mut_degenerate_sum": true,
+    "mut_ladder_shuffled": true,
+    "mut_plus_one_dropped": true
+  },
+  "ok": true,
+  "work": {
+    "bridge_windows": 1650930,
+    "cases": 2069,
+    "hops": 334324,
+    "saturation_members": 513
+  }
+}

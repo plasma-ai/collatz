@@ -8,12 +8,16 @@ desc: |
   grammar as an infinite object, kills every equality-corner member
   with unbounded early squares, and re-aims the H2 enemy design
   space into word complexity, where a measured density wall pinches
-  the corner against NT.
+  the corner against NT. The law's reach has an explicit ceiling:
+  the law-affordable member c (density 2/9, sieve-clean, entire
+  repetition inventory affordable past seed 906 bits) — the pinch
+  conjecture's kill-consequence reading is false as posed and must
+  be demand-minus-supply-relative to carry a kill.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:07:18Z
-updated: 2026-07-30T00:08:29Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
@@ -25,8 +29,12 @@ on 97k real repetitions with a sharpness control firing on every
 case; the enemy grammar's prefixes obeying the law with the exact
 crossover table; the 8^j | x+5 form with saturation; the
 member-family checks on four words; the early-square demo; the
-scans of the four dead constructions; the density-wall windows.
-Exact int/Fraction, stdlib only; every driver exits 0 = green.
+scans of the four dead constructions; the density-wall windows;
+and the law-affordable member census (survivor_word.py: T-A no
+early squares on the 100k prefix, the S0 = 906 affordability
+certificate on every near-binding stretch, family membership, the
+(F) gamma/rho closure). Exact int/Fraction, stdlib only; every
+driver exits 0 = green.
 
 ***
 
@@ -185,18 +193,127 @@ for evasions).
   instantly. **Empirically, bounded-demand members start near density ~1/3
   while NT requires < 0.29047: the two constraints did not overlap at any
   tested parameter.**
-- **The pinch conjecture (heuristic, precisely posed).** Every `{1,2}/g≡1`
+- **The pinch conjecture (heuristic, precisely posed — consequence
+  ADJUDICATED, see the law-affordable member below).** Every `{1,2}/g≡1`
   word with 1-density < `2 − 1/(L3−1)` has unbounded parity repetition
-  demand. If proved, this law alone kills the ENTIRE equality corner as
-  infinite honest realizations, and the surviving H2 design space needs
-  richer data (depths ≥ 3 or gaps ≥ 2). The constraint tree is finitely
-  branching, so the infinite-member question is equivalent to all finite
-  lengths being legal (König) — a finite combinatorial question per length.
+  demand. The literal statement is TRUE on the explicit member c below
+  (its run-power demands `25(g−1)` are unbounded) — **and toothless
+  there**: the unbounded demands sit where the orbit supply has already
+  outgrown them, so the intended kill-consequence ("this law alone
+  kills the ENTIRE equality corner as infinite honest realizations")
+  is **FALSE** — c is an infinite corner member the law rejects at no
+  sufficiently large seed. The conjecture carries a kill only if
+  re-posed demand-MINUS-SUPPLY-relative (unbounded `L(j−1) − log2 A(t)`
+  over the word's stretches), and in that form it is OPEN with c as
+  the first mandatory test case. The constraint tree is finitely
+  branching, so the infinite-member question is equivalent to all
+  finite lengths being legal (König) — and the sieve tree's
+  infinitude is now settled constructively (below).
 - **Test-relative honesty.** A bounded-demand member evades the law AS
   STATED (consecutive repetitions); it is not thereby realizable —
   non-consecutive recurrence arithmetic (L579/L580's face) is untouched by
   this page, and a WALL from a greedy 60k-backtrack search is evidence,
-  never proof.
+  never proof. **The wall's extrapolation is now scoped by the member
+  below**: the search's proxy predicate (no large squares ANYWHERE,
+  exponent < 5) is strictly stronger than law-affordability — late long
+  squares are affordable — so the wall's measurement stands at its own
+  predicate, and its reading as "the law's reach covers all densities
+  below 0.29047" does not: a density-2/9 law-affordable member exists.
+
+## The law's reach has an explicit ceiling: the law-affordable member
+
+**The word.** With `P = B_3B_4`, `Q = B_4B_3` (`B_m = 10(110)^m`), the
+{P,Q} code
+
+> **c = PQQQPQPPPPPP · P³ Q P⁴ Q P⁵ Q P⁶ Q …**
+
+— a machine-picked 12-code early-square-survivor start, then
+arithmetic P-runs of strictly increasing length separated by single Q
+defects. c's parity word is a `{1,2}/g≡1` d-word of 1-density exactly
+2/9 < 0.29048 (NT margin gaining ≥ 19/53 bits per macroletter,
+certificate `2^84 < 3^53`), every anchor pd, H2 at V = 1 — a full
+member of the joint NT∧H2 equality family
+([[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate_clearance_is_ledger_visible]])
+and of its fixed-length {P,Q} sub-family (the counting fence's page).
+
+**Claim A (sieve leg; candidate proof + machine check to 302,400
+letters).** c's parity word has NO square of period L > 25 starting at
+t ≤ L. Hence every code prefix of c is an early-square survivor: the
+survivor tree is infinite by explicit branch, the König step above
+discharged constructively.
+
+**Claim B (law leg; candidate proof + machine check).** There is a
+finite S0 (the census measures S0 = 906 bits, attained near
+t ≈ 60,500) such that EVERY maximal periodic stretch (t, L, j) of c
+satisfies `L(j−1) ≤ S0 + log2 A(t)`, `A(t) = 3^{O_t}/2^t`, with
+exact-integer certificate `2^{L(j−1)+t} ≤ 2^{S0}·3^{O_t}` on every
+near-binding stretch — identical S0 at the 100k and 300k horizons,
+per-bucket worst deficits rising to 904.99 bits (t ≈ 60.5k), turning,
+and flipping sign (−131 bits at t ≈ 265k): every new repetition past
+t ≈ 240k is affordable outright, matching the design arithmetic
+(deficit ≈ 25g − 0.1797g², maximal near g = 70, negative past
+g = 139). Since on a divergent realization
+`log2 x_t = log2 x_0 + log2 A(t) + log2 P̃` with `P̃ ≥ 1` exactly
+(L325's ledger), every demand of the law is AFFORDABLE for every seed
+with `log2 x_0 ≥ S0`: **the law rejects no sufficiently large seed as
+a realizer of c — the strongest currently-filed word-arithmetic
+instrument on this ladder admits an explicit infinite equality-corner
+word.**
+
+**Why c works (proof architecture, candidate rung).** (1) Marker
+lemma: in any {P,Q} parity word, "010" occurs exactly at segment
+boundaries (segments S3 = 10(110)³, S4 = 10(110)⁴; zeros are 3 apart
+within a segment, 2 apart across a boundary), so a parity square of
+period L ≥ 26 forces the segment-type word to repeat — with a REAL
+one-unit edge slop (S3 is both prefix-11 and suffix-11 of S4; P and Q
+differ at exactly parity positions {12,13} of the code), which is what
+killed naive starts. (2) Gap rigidity: the defect gaps strictly
+increase, so sums of consecutive gaps never repeat — a code window
+holding ≥ 2 defects in its left copy would repeat one; single-defect
+windows ARE periodic (the defect-pair squares, present by
+construction). (3) Within-run rigidity: inside P-runs the d-word is
+(122212222)^g, 1-set at {0,4} mod 9, and {0,4}+ρ ≡ {0,4} (mod 9)
+forces ρ ≡ 0 (mod 9) — long within-run periodicities are exactly the
+run powers. (4) Inventory and budget: sub-code constants, run powers
+P^g (demand 25(g−1)), defect-pair squares (demand ≈ 25g), edge-slop
+variants — all at parity position ≈ 25g²/2 where the clock supply is
+0.3594·g²/2 + O(g) bits, so the deficit is bounded; and every
+period->25 item sits at t ≫ its period, so never early past the
+machine-checked start.
+
+**The sieve is not the law (standing correction).** The early-square
+sieve (kill iff a period-L square starts at t ≤ L) is the reach of the
+early-square KILL LEMMA above, not of the law: on this family the
+law's true supply is the clock (≈ 0.0144 bits/letter), so at seed S it
+kills every square of period `L > (S + 0.0144t)/(1 − 0.0144)` — at
+t = 10^5 roughly 66× more than the sieve. The survivor tree therefore
+mixes law-dead branches with law-affordable ones: every P-padded tail
+(`PQQQPQ P^k`, k → ∞) is sieve-clean yet realized by NO positive
+integer — divergent horn: demand 25(k−1) beats S + 0.3594k + log2 P_∞
+at an explicit k (k = 4 at S = 64); bounded horn: a bounded positive
+orbit is eventually periodic with a subcritical cycle word, while
+every rotation of P^∞ has (O, L) = (16k, 25k), supercritical by
+`3^16 > 2^25`. c, by contrast, is BOTH sieve-clean AND law-affordable.
+Sieve-survivorship must never be read as law-affordability.
+
+**Scope, stated loud.** c is NOT claimed realizable — realizability of
+an infinite word by one positive integer is PF-H2⁻'s own subject; this
+member defeats ONE instrument (consecutive-repetition arithmetic at
+word level). The orbit-level O(log N / N) density pinch on
+bounded-depth pd times already excludes every fence-family word — c
+included — as an actual orbit word; nothing here weakens that. What c
+establishes is instrument-inventory information: an out-(ii) killer
+must consume MORE than word data + consecutive-repetition arithmetic —
+exactly the counting fence's barrier line ("one fixed integer at
+unbounded precision — the value side"), now with the last word-level
+mechanism on this ladder fence-crossed. The law's twin form is
+sign-blind (the same affine composition runs at v_2(x−1)), so c's
+evasion is twin-valid and no plus/twin separation is claimed. The L34
+ghost is not a {P,Q} word (it fails the exact odd-step relation at its
+first transition); the ghost duty is carried by the fence pages cited.
+`evidence/survivor_word.py` is the census driver (T-A, the S0 = 906
+certificate with near-binding exact checks, family membership, and the
+(F) γ/ρ closure), ~3 minutes, exit 0 = green.
 
 ## How to verify
 
