@@ -561,3 +561,43 @@ cd "$(git rev-parse --show-toplevel)" &&
   completion decision. Both seats declined the breakthrough flag with
   reasons; I concur — C6/C8 are a sharper instance of the corpus's
   covariance-kill move, not a new kind of argument.
+
+### Fingerprint addendum (3.7 — computed at COMMIT; honesty note)
+
+- **Operational record:** the REVIEW process died after this entry's
+  verdict landed and mid-way through its two delegated filing agents;
+  both agents were resumed from transcripts at MANAGE and delivered
+  whole; MANAGE also executed the queued door repairs, the flag
+  adjudications (L328→L591 and L29→L592 depends_on; the L592 surrogate
+  print label), and the mid-iteration freeze commit `3b0c8dd0`
+  (authorized) that pinned the claim-bearing surface for the two
+  steward spawns. So ALL claim-bearing writes this iteration are
+  COMMITTED at the freeze, and the token below is git's empty-input
+  hash — the certification that zero uncommitted or untracked
+  claim-bearing bytes exist at COMMIT: the audited surface of record
+  IS the freeze commit `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`.
+  The verdict above covers the audited cluster as filed (the corrected
+  door draft is the one on disk; grep confirms the false C5 sentence
+  appears nowhere). Post-verdict MANAGE-seat edits (the door
+  walls-narrowing, depends_on additions, label fixes) follow the
+  3.6 precedent: this iteration does not finish, so no finish gate
+  reads this entry, and the FULL filed surface gets its fresh REVIEW
+  at 3.8 per the stale-review rule.
+- **Audited-state token:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-input hash — committed-clean surface).
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Gates at token time (run at MANAGE after the last claim-bearing
+  write, before the freeze): `tools ledger` + `--check` green (L596 →
+  proved|1; repaired descs regenerated); `tools reflint` clean;
+  `wiki update`/`lint` green on math (advisory notes only) and memory;
+  `test.sh` exit 0 (display gate: 4 recorded offenders, all
+  direction-labeled honest roundings or other-estate rows of record).

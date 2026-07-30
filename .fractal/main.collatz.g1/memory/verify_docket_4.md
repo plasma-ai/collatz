@@ -7,8 +7,9 @@ desc: |
   re-verification debt carried since the docket-#1 repairs. Gates
   hanging on it: L594's tier-1 assertion (survived verification,
   conditional on L579(iv)/L577 ground). Carries the L577(C)/(D) root
-  tripwire term. Priced at PLAN 3.7 ($150); freeze pin = the 3.7
-  mid-iteration freeze commit (set at commissioning).
+  tripwire term. Priced at PLAN 3.7 ($150); freeze pin =
+  3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 (set at commissioning);
+  steward verify_spine_pass SPAWNED + STARTED, radio B2ADA3C7.
 tags: []
 sources: []
 created: 2026-07-30T09:00:00Z
@@ -17,8 +18,11 @@ updated: 2026-07-30T09:00:00Z
 
 # verify_docket_4
 
-**Status: STAGED AT MANAGE 3.7 — priced at PLAN 3.7 ($150 cap from this
-front's remaining tranche).** Template: the `verify_docket_2` /
+**Status: SPAWNED + STARTED at MANAGE 3.7 — steward `verify_spine_pass`,
+commissioning radio B2ADA3C7, freeze pin
+`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (the 3.7 mid-iteration
+freeze); priced at PLAN 3.7, $150 from this front's remaining
+tranche.** Template: the `verify_docket_2` /
 `verify_docket_3` memory pages (docket #1 economics: five rows at
 $87.73/$150). Commissioning routes through `wiki/nodes/verify.md`; the
 steward deploys from `wiki/nodes/steward/` with fills only — bounded

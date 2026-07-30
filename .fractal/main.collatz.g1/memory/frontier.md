@@ -593,12 +593,15 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
 
 - **Stewards verify_mint_wave_a/b RETIRED** (merged, zero unmerged
   commits verified; final spends $99.68 and $55.14 of $150 each).
-- **Steward #3 (verify_tape_pair)** commissioned this iteration off the
-  3.7 mid-iteration freeze (the 3.6 pin went stale when L601's card
-  gained the C7 note — re-pin per the plan's deviation rule); **steward
-  #4 (verify_spine_pass)** spec written (memory/verify_docket_4.md),
-  spawned same freeze if the seat had clean time, else 3.8's first
-  debt.
+- **BOTH stewards SPAWNED + STARTED off the 3.7 mid-iteration freeze
+  3b0c8dd0**: #3 verify_tape_pair (L600→L601→L599 + dip spares,
+  radio 5CC529CC; the 3.6 pin went stale when L601's card gained the
+  C7 note — re-pinned per the plan's deviation rule) and #4
+  verify_spine_pass (L577→L578→L579→L580→L428, radio B2ADA3C7; the
+  L577(C)/(D) tripwire + L594 tier gate ride it). Both passed the
+  full spawn battery (steps byte-identical to seed, seed block
+  byte-identical, codex wiring verified, spawn_check SEED CLEAN,
+  config read-back: local/cap 150/2h/iter 75).
 - **Supply steered** (4224AF35, p7): five certified display repairs on
   bounded_type_hop_ceiling post-date its seed pin ef8c6132 — read the
   live route page before any two_run_collapse assembly. No re-aim.
