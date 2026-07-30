@@ -6,33 +6,40 @@ desc: |
   integrality below, FLOOR's finite bank at the 2^rho scale above --
   making the corner kill EQUIVALENT to a computable word law. The
   anchored T=0 repulsion form collapses to the face statement by an
-  exact storage identity; the surviving levers are the windowed T>=1
-  forms, the mantissa depth factor, and the many-log pose on the
-  deposit recursion.
+  exact storage identity; the windowed forms carry no residue
+  information beyond the endpoint (dead by sigma-algebra equality);
+  the surviving levers are the mantissa rate statement and the
+  many-log pose on the deposit recursion.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-30T13:22:11Z
+updated: 2026-07-30T21:10:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic: the per-step carry
-law vs the deposit recursion and (MASTER) on all 147 blocks of four
-honest transients, the anchor factorisation via the exact even-step
-bank product, the pinch identity on all 140 past-threshold blocks
-(both counts pinned), and the A1 storage identity plus the exact
-Gamma increment law on 323,847 exhaustive word prefixes; main.py
-exits 0 = green, every check mutation-audited.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic and the pooled
+identity audit: (MASTER), the deposit recursion, the anchor
+factorisation and the pinch on all 147/140 transient blocks; A1 with
+the Gamma law and strict Phi-monotonicity on 323,847 prefixes; the
+projected mantissa display (U) with its exact-cylinder
+counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
+pin; the cylinder bridge; defect localization; the coherence-enemy
+chain; the 3x-1 twin break-site exhibit. Exit 0 = green; every check
+count-pinned and mutation-audited.
 
 ***
 
 **Status: open route (tier 0 throughout; a map — it asserts navigation,
-never standing). Three candidate lemmas and one candidate identity carry
-the chain's gaps; every one is audit-owed and stated as such.**
+never standing). The pooled identity audit is filed on this page: gap 4
+is verdicted (the jaw and pinch lemmas carry candidate proofs, the
+coherence lemma is refuted as stated with its surviving repairs beside
+it), the storage identity and its extension family carry candidate
+proofs with boundary cases classified, and gap 5's lever list matches
+the audit's verdicts.**
 
 ## The object
 
@@ -63,7 +70,18 @@ coordinate). The mantissa coordinate `G_N` (the same residue read at the
 mantissa `m_N = (x_{r_N}+1)/2^{d_N}`) differs by the endpoint depth
 factor exactly: `G_N / 2^{rho_N} = 2^{d_0 - d_N} (s_N + C_N/3^{D_N})` —
 the two normalizations are NOT interchangeable, and the difference is
-load-bearing below.
+load-bearing below. Here `s_N` is the least positive member of the
+**projected integrality cylinder**
+`{s >= 1 : 3^{D_N} s + C_N = 0 mod 2^{H_N}}`, one class mod `2^{H_N}`,
+with `H_N = L_N + d_N - d_0` the mantissa clock and `C_N` the mantissa
+carry `C_{i+1} = 3^{d_i} C_i + 2^{H_i}(2^{g_i} - 1)`. It is **not** the
+least member of the exact endpoint-depth cylinder mod `2^{H_N+1}`:
+under that reading the display is false, and
+`(d_0, g_0, d_1) = (1,1,2)` is the counterexample — projected seed `5`
+gives `8/3 = 8/3`, the exact-depth seed `13` (realized by
+`25 -> 38 -> 19`, endpoint mantissa `5`) gives `20/3`. The next
+cylinder supplies the endpoint oddness a finite terminal prefix lacks,
+which is why the projected convention is the right one.
 
 **Corner word** = NT (`rho_j -> infinity`), convergent ledger
 (`sum 2^{-rho_j} < infinity`), H2_V-word (cofinally
@@ -92,26 +110,85 @@ corner a fortiori (L577(C)/the freeze's transfer).
 3. HELD — L10(a')/L115(i) (proved, tier 1 read live): (MASTER) and
    one-class-per-prefix disjointness. Buys: the identity both faces of
    the instrument reduce from.
-4. GAP — **the three candidate lemmas** (owner: this front; audit is the
-   posed verification task). (i) The 3-adic jaw: `m_N >= G_N`
-   unconditionally (hop integrality mod `3^{D_N}`, seed-free,
-   elementary). (ii) The **pinch lemma B1**: on a realized corner word,
-   past the effective threshold `(n+1) P_j < 2^{N_j}`,
-   `rep_{3^{D_j}}(c_j 2^{-N_j}) = x_{r_j} = (n+1) 2^{rho_j} P_j - 1`
-   exactly — the residue functional is pinned to the finite orbit
-   constant `(n+1) P_inf` forever (`evidence/main.py`: exact on all 147
-   blocks of four honest transients, all 140 past-threshold blocks pass
-   the pinch). (iii) The **coherence lemma**: a word with
-   `G_N < 2^{rho_N + c}` for all large `N` and NT has every hop, at
-   every large `N`, an exact integer identity (`K_N = 0`: a multiple of `3^{D_{N+1}}`
-   strictly smaller than it is zero — the sizes sit exponentially below
-   the conductor since `2 - log2 3 > 2/5`), so the word IS the orbit
-   word of one of its own `G` values, realized and divergent.
-   Consequence, the **equivalence**: the moved-corner kill
-   `{Div ∧ NT ∧ H2 ∧ sum 2^{-rho} < infinity} = empty` is EQUIVALENT to
-   the computable word law — *no corner word keeps `log2 G_N - rho_N`
-   bounded* — with the kill direction needing only the criterion half.
-   No orbit quantifier remains.
+4. AUDITED (tier 0 throughout; candidate proofs awaiting adversarial audit,
+   author-recorded) — **the three candidate lemmas, verdicted**. (i) The
+   3-adic jaw `m_N >= G_N`: **proved** from `2^{H_N} m_N = Q_N m_0 + C_N` and
+   `1 <= G_N <= Q_N` with `m_N > 0`; "unconditional" means no corner/NT/H2/
+   FLOOR/seed hypothesis, but the statement still presumes a positive integral
+   endpoint. (ii) The **pinch lemma B1**: **proved** — `(n+1) P_j < 2^{N_j}`
+   with the anchor factorisation gives `0 < x_{r_j} < 3^{D_j}`, so the residue
+   is its own positive representative; past `J` with `2^{N_J} > (n+1) P_inf`
+   the threshold holds for every `j >= J`, no asymptotics. Conditional on the
+   finite bank from step 2, not on any post-FLOOR lead. (iii) The **coherence
+   lemma is REFUTED AS STATED**: the anchor-scale bound plus NT does not force
+   `K_N = 0`. The uncontrolled factor is the endpoint depth `2^{d_{N+1}}`,
+   absent from the same-index conductor. Because `2` is a primitive root mod
+   every `3^D`, a word may hold `G_N = 1` forever by choosing each next depth
+   in the congruence class `2^{1+d_{N+1}} = 3^{d_N}+1 (mod 3^{D_{N+1}})` and
+   adding multiples of `ord_{3^{D_{N+1}}}(2)`; the first defects are explicit,
+   `(d_0,d_1,d_2) = (1,3,17)` with `g = 1` giving `K_0 = 4`, `K_1 = 3236`, and
+   the next depth is `6,543,101,591`. Three exact repairs, all audited:
+   - **natural scale.** `G_N <= B 2^{rho~_N}`, `2^{rho~_N} = 3^{D_N}/2^{H_N}`,
+     for all large `N` forces `K_N = 0` eventually (the two size terms die on
+     `H_N -> infinity`, the carry term on NT), hence a realized positive tail
+     orbit with exact depths and gaps, divergent under NT.
+   - **defect localization.** Under the anchor bound at both ends of a hop and
+     `L_N >= c+2`, `K_N != 0` forces `d_{N+1} > d_N + L_N - c - 2`: the next
+     depth exceeds the whole elapsed hop count. So the anchor-scale lemma holds
+     at every hop of sub-elapsed depth growth, and any counterexample doubles
+     its elapsed length every two hops (`L_N >~ 2^{N/2}`, depths at least
+     exponential in `N`).
+   - **finite alphabets.** On any fixed finite letter alphabet the depths are
+     bounded, so the previous item applies at every large `N`: lemma (iii) is
+     **true as originally written on every finite alphabet**.
+   - **the slack ratchet.** With `s_N = rho_N + c - log2 G_N` (the anchor bound
+     is `s_N > 0`) and `u_N = s_N - d_N`, an exact hop gives
+     `u_{N+1} = u_N - log2(1 + (2^{g_N}-1)/(3^{d_N} G_N)) <= u_N`, so `u` never
+     rises across an exact hop; a defect at `N` drives
+     `u_{N+1} < -(2 - log2 3)(L_N + d_N) - (1 + log2(3/2))N + 2c + 1`. Since
+     the bound reads `d_M > -u_M`, one defect pins every later depth above
+     `(2 - log2 3)(L_N + d_N)`: a dodge is a permanent commitment, at rate
+     exactly the page's own `2 - log2 3`. (That constant does not repair the
+     lemma — the quantifier mismatch there is one full hop — but it is the
+     ratchet rate.) Hence the corner-class question is one budget inequality:
+     can a word repay `rho` fast enough to fund H2_V gaps of the order of its
+     own ratcheted depth floor, infinitely often, without `u_M` falling below
+     `-d_M`?
+
+   What H2 buys, exactly: under the anchor bound, every H2_V index is an exact
+   hop — H2_V's clause `3 d_{N+1} <= 2 g_N + 5V` and a nonzero defect are
+   incompatible once `L_N >= c+2` and
+   `L_N + d_N >= (5c+5V+6)/(3 - 2 log2(3/2))`, which holds at
+   every H2_V index past `~1.37(c+V)+2`. H2_V is cofinal, so this gives
+   exactness at infinitely many indices, not on a tail; **for the corner class
+   lemma (iii) is OPEN**, with the obstruction named — a corner counterexample
+   must place infinitely many defects at non-H2 indices, each paying a depth
+   jump past the elapsed length. Between consecutive defects the word is a real
+   orbit segment of the integer `2^{d_A} G_A - 1` (every `G_N` odd and
+   `v2(3^{d_N} G_N - 1) = g_N` exactly on a defect-free stretch), so a
+   corner-class counterexample is exactly a chain of real orbit segments glued
+   at defect indices, every H2_V index interior to a segment; the credible
+   repair channel is the H2-to-all-indices question, not tighter budget
+   inequalities (prose judgment).
+
+   Consequence, the **equivalence, now in the anchor coordinate and free of
+   lemma (iii)**: for any word, `Phi_j <= B` infinitely often forces one
+   positive integer to realize the whole word (A1 plus the nesting of the
+   prefix cylinders makes `n_min(j)` a nondecreasing integer ladder bounded
+   along an infinite index set, hence eventually constant, and the stabilized
+   value lies in every cylinder) — indeed `Phi_j` is strictly increasing on
+   every word (`n_min` nondecreasing, `Gamma` strictly increasing), so
+   `liminf Phi_j = lim Phi_j` unconditionally —; under NT that realizer
+   diverges; and conversely B1 keeps `Phi_j <= (n+1) P_inf` on every realized
+   divergent orbit. Hence
+   `{Div ∧ NT ∧ H2 ∧ sum 2^{-rho} < infinity} = empty` is EQUIVALENT to *no
+   corner word keeps `Phi_j` bounded along a subsequence*, and on NT words
+   bounded-infinitely-often and bounded-eventually coincide by the strict
+   monotonicity — the criterion carries no i.o./all slack. The mantissa-scale
+   criterion (*no corner word keeps `log2 G_N - rho~_N` bounded*) is
+   equivalent to the same kill via the natural-scale repair, so the two
+   normalizations have the same extension on the corner class. No orbit
+   quantifier remains.
 5. GAP — **the repulsion itself, with the anchored form corrected**
    (owner: the door program for the windowed forms; this front for the
    mantissa side). The survey's weakest anchored form X1 (*for every
@@ -132,7 +209,9 @@ corner a fortiori (L577(C)/the freeze's transfer).
    (`evidence/main.py`: every prefix of every `(d,g)` word with
    `d, g <= 3`, length `<= 5`, 323,847 checks; an independent probe run
    checked 597,870 words to length 6) with the boundary case (a seed
-   class touching `2^{N_j} - Gamma_j`) part of the owed audit. The
+   class touching `2^{N_j} - Gamma_j`) classified in the fences below:
+   equality does not wrap, and both bad branches are excluded on anchor
+   words by a candidate proof filed with this audit. The
    anchor coincidence of
    [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction]]'s
    obstruction (ii) therefore returns at the T=0 offset: the anchored
@@ -140,19 +219,30 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|counting fence]]'s
    no-free-lunch step (a bounded-height word is eventually a fixed
    integer's orbit word — the restatement is PF-H2-minus itself) is the
-   same fact one level up. **What survives as genuine leverage:** (a)
-   the windowed forms X2 (`T_j >= 1`; minimum over offsets
-   `|t - N_j| <= T_j` — the orbit's residue sits strictly interior to
-   the window, the door's recorded design rule, and A1 pins only the
-   `t = N_j` endpoint); (b) the mantissa-`G` normalization, whose
-   endpoint depth factor `2^{d_0 - d_N}` is exactly what A1 does not
-   see — controlling it is this front's posed sub-problem; (c) the
-   p-adic many-log pose on the deposit recursion (H2 consumed as the
-   finite deposit alphabet at resets), for which the windowed statement
-   is the target form. Uniformity over an ADAPTIVELY CHOSEN word from
-   the NT-and-H2 class — the fence's height-calibration shape — is the
-   species any of the three must prove; a sharper bound at fixed data
-   is not the demand.
+   same fact one level up. **What survives as genuine leverage:** (a) **dead**
+   — the windowed forms X2 carry no residue information beyond the endpoint.
+   For every deterministic offset `t >= 0`,
+   `rep_{3^{D_j}}(c_j 2^{-t}) = 2^{N_j - t} rep_{3^{D_j}}(c_j 2^{-N_j})` as
+   congruences, and multiplication by a power of two permutes the `3^{D_j}`
+   positive representatives, so conditional on the public data
+   `(3^{D_j}, N_j, I_j)` any nonempty window generates exactly the endpoint's
+   sigma-algebra — including windows that omit `t = N_j`. That is a theorem;
+   the inference that it kills the lever is prose judgment, valid because the
+   door's recorded leverage for X2 was informational ("the orbit's residue
+   sits strictly interior to the window"). Reopening condition: a genuinely
+   new estimate on the deterministic power-of-two orbit of one datum, never
+   interior information. The statement that A1 pins only the `t = N_j`
+   endpoint is false in the information-theoretic sense and is withdrawn.
+   (b) The mantissa-`G` normalization survives **only as a rate statement**:
+   its endpoint depth factor `2^{d_0 - d_N}` cannot separate the criteria,
+   since the anchor and mantissa word laws are both equivalent to the kill
+   and hence to each other. What is open is whether an unbounded-rate
+   repulsion, uniform over adaptively chosen corner words, is easier to prove
+   in the mantissa clock. (c) The p-adic many-log pose on the deposit
+   recursion (H2 consumed as the finite deposit alphabet at resets),
+   unchanged; the windowed statement is still its target form. Uniformity
+   over an ADAPTIVELY CHOSEN word from the NT-and-H2 class is the species any
+   surviving lever must prove.
 6. HELD —
    [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
    with the L577 contingency named (tier 0), frame
@@ -181,6 +271,20 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   in the anchor coordinate, infinitely many bounded-offset returns
   already force `n_min` stabilization directly; the gap question stays
   meaningful only for the mantissa-`G` normalization.
+- **Pooled identity audit** (exact integer arithmetic; A1, the `Gamma`
+  increment law, the window reconstruction, the deposit and `Delta`-weld closed
+  forms on 323,847 anchor prefixes and 199,287 mantissa words at letters
+  `<= 3`, length `<= 5`; an independent second leg at letters up to 20 and
+  length up to 12, plus engineered shrinking and deep-run families, 468,733
+  prefixes): zero failures, zero wraps. CLOSURE, projected (U), B1 and the jaw
+  exact on all 147 blocks of the four honest transients and on 636 blocks of 53
+  seeds; B1 on every past-threshold block (140 and 454 respectively).
+- **Coherence defect census**: the minimal depth choice is usually the *exact*
+  hop, and the dodge costs depth of order the conductor
+  (`ord_{3^{21}}(2) = 6,973,568,802` against a next depth of
+  `6,543,101,591`); 17,918 random hops obey the three-term defect bound and the
+  localization implication with no exception, and the H2 constant chain is
+  clean on 17,632 grid points.
 
 ## Fences
 
@@ -210,6 +314,34 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   plus-lane-only; on the twin the deposits alternate and the class dies
   at cycle closure (`c' ≡ 0 mod 3^D - 2^N` — the 139-exhibit). Two
   named break sites; the twin one-liner passes.
+- **A1 is a near-miss, not a comfortable inequality.** A1 holds exactly when
+  `n_min(j) + Gamma_j <= 2^{N_j}`, and equality does not wrap (it gives
+  `rep = 3^{D_j}`); on anchor words strict wrap is excluded because a
+  nonpositive class member would have to map to a positive residue under the
+  plus shortcut map, which preserves the nonpositive half-line, and equality is
+  excluded because `c_j` is odd and `c_j = -2^{N_{j-1}+d_j} mod 3`, so
+  `3^{D_j}` never divides it. The margin is thin: an engineered shrinking word
+  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999279` at
+  `N_j = 233`. No size argument can prove A1 — the orbit-positivity step is
+  load-bearing, and it needs the finite-word cylinder bijection (the
+  divisibility class *is* the parity cylinder, and the parity vector of the
+  first `N_j` steps depends only on the seed mod `2^{N_j}`, nonpositive seeds
+  included).
+- **Endpoint two-sided pinching is dead by exact closure.** On a realized
+  orbit `(n+1) P_j = 2^{N_j}(x_{r_j}+1)/3^{D_j} = n + Gamma_j + 2^{-rho_j}`
+  identically, so upper and lower jaws read at the same `j` meet with no slack.
+  The identity is a theorem (given the anchor factorisation); that it kills the
+  lever is prose judgment. Reopening condition: any lever that does not read
+  both jaws at the same index.
+- **Twin/sign, exhibited.** The `+1` enters the conversion twice —
+  `Gamma_j >= 0` makes `Phi_j` an upper bound for the cylinder minimum, and the
+  even-step bank `P_j >= 1` turns NT into divergence. Both fail on `3x-1`,
+  where the deposits are negative and the bank runs below one. The realized
+  3-cycle `5 -> 7 -> 10 -> 5` is an NT word with a convergent ledger
+  (`3^{2j} > 2^{3j}`, ledger ratio `8/9`) whose bank is exactly `(8/9)^j` and
+  whose minus-lane closure `(n-1) P_j = n + Gamma_j - 2^{-rho_j}` holds
+  identically: realized, not divergent. Two named break sites, both with
+  exhibits.
 
 ## Kin
 
@@ -229,12 +361,26 @@ for NT.
 per-step carry law against the deposit recursion and (MASTER) on all
 147 blocks of the four honest transients; the anchor factorisation with
 the exact even-step bank product; the pinch identity on all 140
-past-threshold blocks (both counts pinned); the A1 storage identity and
-the exact `Gamma` increment law on every prefix of every `(d,g)` word
-with `d, g <= 3`, length `<= 5` (323,847 prefixes). Every check is
-exit-determining and mutation-audited. What the leg cannot do is seek
-the falsifier that matters — a divergent orbit; it exists to stop a
-wrong identity, recursion, or normalization from being built on.
+past-threshold blocks (both counts pinned); the A1 storage identity,
+the exact `Gamma` increment law, and strict `Phi` monotonicity on every
+prefix of every `(d,g)` word with `d, g <= 3`, length `<= 5` (323,847
+prefixes); the projected mantissa display (U) with the jaw on every
+mantissa word with letters `<= 3`, length `<= 4` (22,140 words), with
+the exact-cylinder counterexample `(1,1,2)` reproduced as a failure of
+the other convention; CLOSURE, the B1 display, the mantissa relation
+and the jaw on every transient block (147/140 pinned); the exact wrap
+proximity `1594208/1594323` on the engineered shrinking word (the pin
+that stops any "A1 has room" claim); the cylinder bridge A1's proof
+consumes (follows-the-word iff in-the-class, nonpositive members stay
+nonpositive); defect localization and the three-term bound on 8,609
+deterministic hops; the coherence-enemy chain (`K = 4, 3236`, next
+depth `6,543,101,591` held modularly, `ord_{3^k}(2) = 2*3^{k-1}`); and
+the `3x-1` twin 3-cycle break-site exhibit (negative deposits, bank
+`(8/9)^j < 1`, minus-lane closure exact). Every check is
+exit-determining, count-pinned, and mutation-audited (the record is in
+`evidence/_index.md`). What the leg cannot do is seek the falsifier
+that matters — a divergent orbit; it exists to stop a wrong identity,
+recursion, or normalization from being built on.
 
 ## Lens
 
@@ -249,15 +395,15 @@ cannot enter.
 
 ## What would sharpen this
 
-The posed sub-problem, in order: (1) the audit of the three candidate
-lemmas and A1 (including the A1 boundary case and the coherence
-argument's exceptions at small `N`) — a verification task, cleanly
-child-shaped; (2) the windowed X2 pose at `T_j >= 1` on the kernel
-face, where A1 pins only the endpoint and the door's interior-position
-leverage is intact; (3) the mantissa-`G` depth-factor control (what
-does H2 say about `d_N` recurrence at the anchors — the one factor
-separating the two normalizations); (4) the many-log pose on the
-deposit recursion at the enemy-anchored family. A theorem of shape (2),
-(3), or (4) at any unbounded rate, uniform over adaptively chosen
-corner words, closes gap 5; gap 4's audit is cheap by comparison and
-unlocks the equivalence either way.
+The posed sub-problem, in order: (1) the rate statement on the
+mantissa-`G` normalization at any unbounded rate, uniform over adaptively chosen corner
+words — the only surviving content of lever (b), since the normalizations are
+equivalent as criteria; (2) the many-log pose on the deposit recursion at the
+enemy-anchored family, for which the S-unit weld
+`c_j = Delta_j + sum 3^{D_j-D_i} 2^{N_{i-1}+d_i}(2^{g_i}-1)` is the native
+transport and supplies no descent by itself; (3) gap-4 lemma (iii) for the
+corner class, where the only surviving enemy shape is defects at infinitely
+many non-H2 indices, each paying a depth jump past the elapsed hop count — an
+H2-to-all-indices theorem would close it, and a cofinal reset clause will not;
+(4) the windowed pose only if a new estimate on the deterministic
+power-of-two orbit appears. A theorem of shape (1) or (2) closes gap 5.
