@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T10:01:27Z
+updated: 2026-07-30T13:27:09Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes
@@ -36,7 +36,12 @@ D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
 forms are dead by exact bricks; sign, beta, and phase transport
 in closed form; the consumer attachment owes five separate
 clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
-POSITION/COHERENCE).
+POSITION/COHERENCE). The drifted-family identification is exact
+(fan modes, ladder-exponent drifts, no certificate input); its
+missing quantitative input IS L568's (MISSING) windowed coset
+minimum at the predecessor conductor (the 3-power twist removes
+the discrete log); four workshop scalar interfaces are dead by
+exact witnesses.
 Tier-0 lead material; nothing here is a claim of record.
 
 ***

@@ -1046,6 +1046,29 @@ def section_grade_boundary() -> None:
     )
 
 
+
+def section_decision() -> None:
+    print("\n14. the 65-class decision, the floor b(P) >= 6, the orbit witness")
+    import subprocess
+    root = Path(__file__).resolve().parent
+    table = root / "data" / "u2_machine.json"
+    runs = [
+        ("b_of_u2_from_table_check.py", [str(table)]),
+        ("five_class_decidable_check.py", []),
+        ("leg_b_orbit_check.py", []),
+        ("five_class_screen_check.py", [str(OUTPUT / "five_class_screen"), "4", "400"]),
+    ] + ([] if QUICK else [
+        ("five_class_floor_check.py", [str(table), str(OUTPUT / "five_class_floor")]),
+    ])
+    for name, args in runs:
+        proc = subprocess.run(
+            [sys.executable, str(root / "checks" / name), *args],
+            capture_output=True, text=True)
+        ok = proc.returncode == 0 and "[FAIL]" not in proc.stdout
+        check(f"decision battery: {name} green", ok,
+              (proc.stdout.strip().splitlines() or ["<no output>"])[-1])
+
+
 def main() -> int:
     section_compiler()
     section_mutation()
@@ -1059,6 +1082,7 @@ def main() -> int:
     section_compiler_sweep()
     section_exact_modulus()
     section_grade_boundary()
+    section_decision()
     print()
     if FAILURES:
         print(f"FAILED ({len(FAILURES)}):")
