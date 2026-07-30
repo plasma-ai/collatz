@@ -4,7 +4,7 @@ desc: Persistent state for the supply-package verification vehicle.
 tags: []
 sources: []
 created: 2026-07-30T13:16:39Z
-updated: 2026-07-30T15:37:05Z
+updated: 2026-07-30T16:27:23Z
 ---
 
 # memory
@@ -15,7 +15,7 @@ updated: 2026-07-30T15:37:05Z
 
 [[report|report]]: Adversarial verification report for the frozen L610--L613 supply package.
 
-[[state|state]]: Current adjudication state and the next docket row.
+[[state|state]]: Current adjudication state of the discharged four-row supply package.
 
 ***
 
