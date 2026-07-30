@@ -1,0 +1,161 @@
+{
+  "j": 7,
+  "workers": 4,
+  "configs": 37829760,
+  "residual": 0,
+  "zeros": 0,
+  "tmax": 0,
+  "first_shift": [
+    20212508,
+    10948692,
+    5082839,
+    1585721
+  ],
+  "seconds": 31.302485942840576,
+  "rows": [
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2511250,
+        1373888,
+        641684,
+        201898
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2511250,
+        1373888,
+        643685,
+        199897
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2511250,
+        1381258,
+        636320,
+        199892
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2511250,
+        1381226,
+        638272,
+        197972
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2541877,
+        1356123,
+        632303,
+        198417
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2541877,
+        1356123,
+        634236,
+        196484
+      ]
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2541877,
+        1363093,
+        627221,
+        196529
+      ]
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "configs": 4728720,
+      "residual": 0,
+      "zeros": 0,
+      "tmax": 0,
+      "first": null,
+      "first_shift": [
+        2541877,
+        1363093,
+        629118,
+        194632
+      ]
+    }
+  ]
+}
