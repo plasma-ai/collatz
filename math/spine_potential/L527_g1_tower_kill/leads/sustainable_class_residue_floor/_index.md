@@ -7,9 +7,13 @@ desc: |
   fixed-t rung is candidate-proved: a prefix with exactly t zero letters
   forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
   j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-  6.1 is the solved supercritical base case; the two named obstructions
-  (t growing linearly on sustainable intervals; the factor-vs-prefix
-  bridge) are the lead's open content.
+  6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
+  by the relaxation wall (every size-aggregation floor from the relaxed
+  currency caps at d_V bits; the gap is the congruence phase), so the
+  counting face must fund G_V: the ACCEPT census with its ordered-minima
+  growth signal, the exact conversion candidates A/B (corrected
+  constants), and the factor-vs-prefix bridge as the remaining open
+  obstruction.
 tags: []
 sources: []
 status: open
@@ -58,7 +62,13 @@ cardinality) and against the
 (an integer floor is not a universal implication from word-level laws:
 the ghost has no integer residue, and the rare-dips witnesses cannot be
 posed against it). Sign-site: the `x + 1` depth shift and the carry
-inverses `2^{−l} mod 3^k` — the floor object is carry-determined.
+inverses `2^{−l} mod 3^k` — the floor object is carry-determined. The
+twin certificate makes the sign-consumption exact: under `3x − 1` the
+3-bit seed 5 realizes `(110)^∞` forever (`5 → 7 → 10 → 5`), so the
+`G_V` floor is FALSE on the twin — any proof of a growing floor is
+sign-consuming through the positive Mersenne carry forcing the flat
+family's `ν` negative (machine face: 3,000 exact minus-steps match the
+3-cycle; the plus-sign mutation destroys it).
 
 ## The fixed-t rung (candidate proof; the solved base)
 
@@ -111,18 +121,34 @@ the printed depth-demand shelf contains exactly the local 2-adic cap
 antecedent. The fixed-t rung above generalizes the Lemma 6.1 mechanism
 from `t = 1` to every fixed `t`.
 
-## The two named obstructions (the open content)
+## The two named obstructions (obstruction (a) now CLOSED, not repaired)
 
-1. **t grows on sustainable intervals.** `A_t ≈ (log₂3)^t` degenerates
-   exponentially; on a V-sustainable interval the zero count `t` is
-   generally proportional to the clock length, so the fixed-t floor is
-   vacuous there. The needed step: cap the *effective* `t` using the
-   sustainable class's own structure — the R-A pd-sparsity law prices
-   the class's clock/depth geometry (sustained stretches bank more than
-   `2/5` of clock in odd mass plus `V/5` per anchor); whether that
-   converts into a sub-linear effective zero count, or into a different
-   aggregation of the run inequality that survives linear `t`, is the
-   posed sub-problem.
+1. **t grows on sustainable intervals — closed by the relaxation wall.**
+   `A_t ≈ (log₂3)^t` degenerates exponentially; on a V-sustainable
+   interval the zero count `t` is generally proportional to the clock
+   length, so the fixed-t floor is vacuous there. The hoped-for repair
+   (cap the effective `t` via R-A, or re-aggregate the run inequality)
+   is DEAD as a size argument, by an explicit wall: the size-relaxed
+   system — the positional laws (P), the real-orbit ledger (L), and the
+   `m ≥ 1` shadows (I₀), with the congruence constraints dropped —
+   admits for every `V` the flat witness `(1^{d_V}0)^∞`,
+   `d_V = ⌊(V+2)/3⌋ + 1`, whose relaxed seed has `d_V` bits yet
+   sustains EVERY window length (all anchors pd, `Q = 3d_V − 2 > V`,
+   gauge `> V` past an `O(V)` warmup; exact Fraction arithmetic,
+   `evidence/relaxation_probe.py`, the `d_V − 1` boundary mutation
+   destroying `Q > V` on every row — the strict depth choice is
+   load-bearing). Hence every size-aggregation floor derivable from
+   (P) + (L) + (I₀) — fixed-t, R-A-capped, pd-anchor telescope,
+   depth-weighted, two-scale, any reweighting — is capped at `d_V` bits
+   uniformly in the window length. Truth on the integers is exponential
+   on the SAME word: `ν((110)^∞) = −5` and `R_K = 2^K − 5` (verified
+   `K = 3..120`) — the whole gap is the congruence phase the relaxation
+   drops. Scope stated carefully: the wall's quantifier covers
+   arguments consuming exactly the formalized (P) + (L) + (I₀)
+   currency, never "every unnamed aggregation"; and it is sign-blind
+   as a wall (method-class kill, not a kill leg) — the residual
+   carrier is the sign and phase of the accumulated carry `C_N`, never
+   its size. **Verdict: the counting face below must fund `G_V`.**
 2. **The factor-vs-prefix bridge.** The floor charges the window's
    prefix; deep sustainable windows of a small seed are word-factors,
    and a residue floor for a factor constrains only `x_k mod 2^L` —
@@ -130,20 +156,92 @@ from `t = 1` to every fixed `t`.
    selection avoids this only if the sustainable class is thin enough
    that prefix freedom is not free — the entropy pricing
    (`G_V(L) ≈ 2^{(1−H_V)L}`, the C-SUST linear-`F(B)` shape; observed
-   SUST data run smaller) is heuristic, not proof.
+   SUST data run smaller) is heuristic, not proof. And the entropy
+   route to thinness is itself DEAD: R-A's zero-density cap is
+   `t < 3W/5` with `3/5 > 1/2`, so the binomial class count contains
+   the whole lower half — `2^{W−1} ≤ Σ ≤ 2^W`, normalized exponent
+   `→ 1` exactly (computed `0.9999999999998` at `W = 1000`): ZERO
+   asymptotic entropy headroom. Any thinness pricing must come from an
+   ordered-residue mechanism, not letter counting.
 
 Calibration inherited verbatim from the SUST lead: every enumerated or
 sampled seed terminates, so finiteness on searched domains is a
 triviality — the machine faces measure shape only and are no evidence
 for (S).
 
+## The two conversion candidates (folded, with corrected constants)
+
+**Candidate A (depth above gauge; exact, stalls alone).** For every
+orbit time, `n ≥ x_k/Δ_n(k)` — algebra from
+`(3^O n + C)/(3^O + C) ≤ n ⟺ n ≥ 1` with `C ≥ 0` — and at anchors
+`n ≥ (2^d m − 1)/Δ`: the seed pays exactly for depth above gauge. This
+is the counting face's conversion bridge (congruence-forced mantissa
+growth → seed floor), and it stalls alone: inside the relaxation wall,
+the flat family's stall exponent is a constant (`≈ 27` bits on w\*).
+Machine face: 1,005,000 time checks and 428,400 anchor-form checks
+green (odd `n < 10^4`, 200 steps); the no-carry gauge mutation fails
+immediately. The `+1` enters through the gauge's carry and
+`x + 1 = 2^d m`.
+
+**Candidate B (the e.p. prefix floor; corrected constants only).** For
+eventually periodic `w` with `ν(w) ∉ Z_{≥0}` and
+`c(w) =` (digit preperiod) + (digit period) of `ν(w)`'s binary tail:
+`R_K ≥ 2^{K − c(w)}` — two lines from L601's dictionary. This retires
+every periodic counter-configuration and localizes the enemy class of
+`G_V` to non-e.p. words; it is sign-consuming through `ν(w) ∉ Z_{≥0}`
+(on the twin, `ν = +5` and the floor fails). **Correction of record:**
+the order-only instantiation `c = ord_den(2)` is FALSE — smallest
+counterexample `ν = −5` (preperiod 3, period 1, `c = 4` not `1`, and
+`−5 mod 8 = 3 < 2^{3−1}`); the corrected exact constants for the flat
+words `d = 2..8` are `c = 4, 14, 26, 184, 32, 1938, 1450`
+(`evidence/candidate_b_probe.py`: defined-c lemma zero violations, `K`
+through 7772; the order-only column violates at `d = 2`; `c − 1` also
+passes on this table — the defined `c` is proved sufficient, not
+tight). Any consumer quotes the defined-`c` form only.
+
+## The counting face (the census surrogate and the growth signal)
+
+The obstruction-(a) verdict routes all funding here. The outer
+predicate `ACCEPT(C; N, V, F)` (read off the cylinder tree, carry
+inverses `2^{−l} mod 3^k` building the branching — the `+1` site) with
+the candidate proof that it OVER-counts (the safe direction): the
+census minimum at level `N` is a certified lower bound on every
+realizer of a V-sustainable pd-interval covering `[F, N]`, with no
+equidistribution input. Machine faces, bounded legs re-run by
+`evidence/main.py` (exit-determining), scale legs recorded from the
+detached run: three semantics agree exhaustively at `N = 16` (32,768
+words, residue bijection exact); direct and tree enumerators agree
+through the complete `N = 28` census (counts 19,571,160 / 7,869,072 /
+2,761,126 / 771,495 at `V = 1/2/4/8`; min `C = 27/27/27/703`); the
+ordered scan of odd `C < 2^20` shows the exact minima GROW —
+`N = 120`: 16,063 / 35,655 / 270,271 / 288,615; `N = 200`: 312,603 /
+837,799 at `V = 1, 2` (`V = 4, 8` exceeded the scan: min `≥ 2^20`) —
+the counting face's first empirical growth signal; the true-cover
+search at `N = 16`, `n < 2^18` found 10,009 / 3,856 / 693 / 62
+realizers with ZERO outer-property violations. Mutation honesty: the
+census FEELS the carry (the gauge-no-carry mutation changes every
+count; the ledger coefficient-2 mutation changes counts at `V ≥ 2`);
+the inverse-only mutation `3^{−O} → 5^{−O}` leaves counts unchanged BY
+CONSTRUCTION (it permutes residues and changes collisions only) and is
+not an honest control. Honest separations, said loudly: count
+depletion is NOT a least-element floor (the growth signal is data, not
+mechanism), and the aggregation-vs-counting split is one problem in
+coset coordinates — the exact residual of the analytic face is the
+least positive representative of `−C_K·3^{−O_K} (mod 2^K)` minimized
+over the class, the coset-minimum vocabulary of L596. Adjacency stated
+(non-overlap): L612/L613 are orbit-side hop and pair censuses on
+anchors consuming L580(b)'s bridge; this census is seed-side ACCEPT
+counting on the cylinder tree — different object, no shared display.
+
 ## What would sharpen this
 
-An adversarial walk of the fixed-t candidate proof (one page,
-elementary); the `t = 2` closed-form parametrization through the Lemma
-6.1 mechanism (two applications of the inverse-power structure) as a
-sharper base; and either obstruction 1 or 2 turned into a posed
-inequality — obstruction 1 first, since R-A already prices the class.
+An adversarial walk of the fixed-t candidate proof and of the
+relaxation wall's flat construction (each one page, elementary); the
+`t = 2` closed-form parametrization through the Lemma 6.1 mechanism as
+a sharper base; the ordered-residue MECHANISM behind the growth signal
+(why does the minimum survivor grow — entropy cannot fund it, so what
+does); and the count-vs-F selection-price table (the first measurement
+of obstruction 2's selection price, posed, never landed).
 
 ## Owner's grade (the front that owns this ladder)
 
