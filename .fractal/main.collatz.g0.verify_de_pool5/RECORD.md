@@ -3,7 +3,7 @@
 Frozen artifact:
 `89b835b86671272d3df6294079cd1d5f69274f8f` on `main.collatz.g0`.
 
-Last completed execute pass: `55.2`.
+Last completed execute pass: `55.3`.
 
 ## Filed
 
@@ -31,11 +31,28 @@ Last completed execute pass: `55.2`.
    Runnable exhibit:
    `.fractal/main.collatz.g0.verify_de_pool5/harness/lot2/run_all.py`.
 
+3. `j8_frame_rule` plus `horizon_frame_rule` —
+   **refuted-as-stated** on both pages. Their finite frame mathematics,
+   threshold triples \((64,229,293)\) and \((683,8132,15581)\), corner
+   reduction, staircase comparison, and valuation witnesses survived the
+   independent exact route. Two page surfaces fell: the j8 checker accepts the
+   false dossier threshold \(S_1\ge63\) because it does not bind that theorem
+   clause to its hard-coded \(64\), and the horizon exact-data table labels
+   integer floor logarithms as logarithms. The commissioned `797/797` and
+   `120/120` counts were also traced to `selector_certify.py`, not the two
+   target checkers; that is an intake attribution finding rather than a target
+   page error. Current part (e) additionally remains blocked under the strict
+   proof-prose reading by the declared tier-0 L618 input. Verdict and
+   derivations:
+   `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 3.
+   Runnable exhibit:
+   `.fractal/main.collatz.g0.verify_de_pool5/harness/lot3/run_all.py`.
+
 ## Open
 
 The next binding lot is:
 
-3. the `j8_frame_rule` + `horizon_frame_rule` pair.
+4. the five-page DE dossier and its certificates.
 
-Lots 4–6 remain unaudited in docket order. No tier or door-bar motion has been
+Lots 5–6 remain unaudited in docket order. No tier or door-bar motion has been
 made.

@@ -185,3 +185,102 @@ Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again �
 the claim-bearing corpus surface is untouched; the entire lot-2 product lives
 under the excluded node tree, whose post-audit integrity is the
 commissioner's to grade).
+
+## 55.3
+
+**Model:** Claude Fable 5 (`claude-fable-5`, attached AUDIT seat)
+**Timestamp:** 2026-07-30T20:58:42Z
+**Central product:** the lot-3 (`j8_frame_rule` + `horizon_frame_rule`)
+verdict section of `report/report.md` — verdict `refuted-as-stated` on both
+pages (the j8 checker's unwatched precise-statement threshold; the horizon
+exact-data table's floor logarithms labeled as logarithms; the finite frame
+mathematics, both threshold triples, Lemmas E/R/V surviving the independent
+exact route) — plus the `harness/lot3/` exhibit and the
+RECORD.md/independence-section updates.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from fresh artifacts, never the record's self-assessment:
+
+- **Contract check (verify.md, clause by clause).** Parts (a)–(e) all
+  substantive per page: (a) restates both frame rules with the four staircase
+  cases and scope fences; (b) covers all eight canonical modes and all eight
+  named patterns item-by-item with not-applicable filed as verdicts, plus the
+  two pointed-elsewhere disciplines (evidence-tests-its-own-clauses failing on
+  `j8_frame_rule.md` at its home rule); (c) re-derives three weakest steps per
+  page (this seat re-checked the corner-reduction/threshold shape, the
+  Lemma-R convergent-grid argument, and the F_0 parity/tie route — each
+  sound); (d) exhibits both source-surface attacks with stated rerun
+  commands; (e) is filed dual-reading per verify.md's sanctioned mitigation —
+  strict-reading FAIL on the declared tier-0 L618(i)/(iii) consumption
+  (verified at source: frozen `j8_frame_rule.md` lines 20 and 138 consume
+  L618 explicitly), pending-reading clear, page verdicts riding the source
+  witnesses either way. Verdict words spelled in full throughout.
+- **Both refutation witnesses verified at source with this seat's own
+  arithmetic.** (1) The frozen `rule_certify_j8.py`'s `kill_tests` gates
+  census strings and fence phrases in the precise-statement block but never
+  compares the F_0 threshold to its hard-coded 64; the mutation target
+  `F_0&S_1\ge64` (page line 76) sits inside the PRECISE STATEMENT sentinels
+  (lines 26–134). The mutation is genuinely false: with K_{6,8} read from
+  this seat's fresh author-checker JSON (571 bits), exact integer comparison
+  gives 4·K_{6,8}·2^468 > |D_8| = 3^665 − 2^1054, E_63 = 100 via
+  2^101 < 3^64 < 2^102, and the minimal admissible m_2 is exactly 100 — the
+  threshold is one-bit sharp exactly where the theorem puts it. (2) The
+  frozen `horizon_frame_rule.md` line 187 headers read `log2|D_j|` and
+  `log2 K_{8,j}`; the frozen `horizon_rule_prove.py` computes
+  `bit_length() - 1` at lines 275/503/510-511/538; this seat's exact check:
+  |D_10| = 3^31867 − 2^50508 is odd, not a power of two, floor log2 = 50490 =
+  the table entry — false as labeled.
+- **The intake-attribution finding verified.** The commissioned `797/797` and
+  `120/120` counts live in `selector_certify.py` (docstring line 14, count
+  assignment line 826, summary lines 868–869); `rule_certify_j8.py` prints no
+  797-count (the grep hit is a digit run inside a large integer) and
+  `horizon_rule_prove.py` no 120/120. The target pages' own counts
+  (599/27,342/84,588/291 endpoint rows, LCG 600/600, structured 4,449/4,449;
+  horizon 154/146/155/157 with boxes 678/679/679/683 and shared triple
+  (683, 8132, 15581)) all match this seat's fresh reruns of both checkers
+  (exit 0 each, transcripts `tmp/audit/author_j8.txt`,
+  `tmp/audit/author_horizon.txt`, JSON `tmp/audit/j8_out.json`).
+- **Load-bearing evidence re-run fresh** (`tmp/audit/rerun_lot3.txt`, printed
+  output read this pass): `tmp/venv/bin/python harness/lot3/run_all.py
+  --frozen-root tmp/frozen` ended `LOT3 HARNESS PASSED: 4/4 clean/finding
+  legs passed and 7/7 planted controls/repairs flipped to nonzero`, 11/11
+  runner verdicts PASS, exit 0.
+- **No decorative leg.** The four frame_exact controls are parameter
+  perturbations through the real computation path (`j8_A = 63`,
+  `shared_A = 682`, slope `p + q`, cap `p8` — read at source, not
+  short-circuits); `dossier_mutation.py` invokes the frozen checker
+  behaviorally with the genuinely gated census phrase as its flipping
+  control; the table-label repair inserts floors through the real detection
+  path; `checker_attribution.py` fails iff the counts sit other than where
+  claimed. Each leg has a nameable failing input. No floats in verifier legs
+  (grep clean).
+- **Fences held.** `git status` lists only node-local files; no tracked
+  corpus file touched; no merge; inbox `0 unread (0 total)`; subscriptions
+  header-only. RECORD.md is current, names lot 4 next, and its lot-3 summary
+  matches the verified witnesses. The report's independence section carries
+  the 55.3 isolation re-checks.
+
+No tracked-text correction needed: no overstated label found — the report,
+RECORD.md, and the execute record state exactly what the reruns support.
+Quality observation (not a defect requiring correction): the same frozen
+"exact finite data" table prints two-decimal ratios (975.05 / 196.74 /
+138.06 / 1.443) in its `|D_j|/(4M)` column — the same imprecision class as
+the flagged floor-label columns, unflagged by the report; the page is
+already refuted-as-stated on that very table, so the verdict is unaffected,
+but the commissioner may want the observation at grading.
+
+**Fingerprint** (command run verbatim as recorded below; the whole product
+lives under the node tree, so the token certifies the corpus surface alone):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again —
+the claim-bearing corpus surface is untouched; the entire lot-3 product lives
+under the excluded node tree, whose post-audit integrity is the
+commissioner's to grade).

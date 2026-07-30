@@ -3,7 +3,7 @@
 **Vehicle:** `main.collatz.g0.verify_de_pool5` (isolated verify steward)  
 **Commissioning branch:** `main.collatz.g0`  
 **Frozen commit:** `89b835b86671272d3df6294079cd1d5f69274f8f`  
-**Batch state:** pre-adjudication; two of six lots audited. No tier or door-bar
+**Batch state:** pre-adjudication; three of six lots audited. No tier or door-bar
 motion is asserted here.
 
 The frozen artifact was extracted with:
@@ -14,7 +14,7 @@ git archive 89b835b86671272d3df6294079cd1d5f69274f8f |
   tar -x -C .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
 ```
 
-The frozen read set through lot 2, always under that extracted root, was:
+The frozen read set through lot 3, always under that extracted root, was:
 
 - `wiki/nodes/verify.md`;
 - `math/lemmas.md`;
@@ -29,7 +29,16 @@ The frozen read set through lot 2, always under that extracted root, was:
   (candidate context, never support);
 - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/selector_certify.py`;
 - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/selector_reduction.py`;
-- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/de_b_certificate.py`.
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/de_b_certificate.py`;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/j8_frame_rule.md`;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/horizon_frame_rule.md`;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/rule_certify_j8.py`;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/horizon_rule_prove.py`;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index.md`
+  (consulted only to trace the commissioned checker count attribution); and
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/`
+  as the frozen code tree used by the named drivers, including their imported
+  `util/` modules.
 
 The sole live-parent read was
 `git show main.collatz.g0:math/lemmas.md`, for part (e). No live working tree
@@ -45,7 +54,10 @@ or other branch content was read.
   55.2 PREPARE, after the lot-1 commit, status printed nothing. At lot-2
   verdict filing it listed only the expected node-local 55.2 plan, harness,
   report work, and PREPARE memory; there was still no `MERGE_HEAD` and the
-  merge log still printed nothing.
+  merge log still printed nothing. At iteration 55.3 PREPARE and lot-3
+  extraction it again listed only node-local verifier artifacts; there was no
+  `MERGE_HEAD`, and `git log --merges main.collatz.g0..HEAD` again printed
+  nothing.
 - **Invariant base.** `git merge-base HEAD main.collatz.g0` printed
   `89b835b86671272d3df6294079cd1d5f69274f8f` both before the audit and at
   verdict filing.
@@ -53,14 +65,18 @@ or other branch content was read.
   89b835b86671272d3df6294079cd1d5f69274f8f` printed `commit`.
 - **Committed-byte intake.** `git archive` extracted the pin. The check
   `git show <pin>:math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/s1_size_lemma.md
-  | diff - <extracted-page>` printed nothing.
+  | diff - <extracted-page>` printed nothing. Lot 3 repeated the comparison
+  for both frame-rule pages and both target checkers; all four printed
+  `BYTES_MATCH`, with SHA-256 values preserved in
+  `tmp/execute/isolation_and_extraction.txt`.
 - **Subscriptions.** The first-plan check found two automatic subscriptions,
   `main.collatz.g0/public` and `main.collatz.g0/outbox`. Neither feed had been
   read. Both were removed; `fractal radio subs --json` then printed `[]` and
   the mandatory first PLAN for iteration 55.2 began with that table already
   empty. It still printed `[]` at the lot-2 verdict filing. This was
   caught-and-fixed auto-wiring in iteration 55.1, not consumed-message
-  contamination. No subscription was added.
+  contamination. At iteration 55.3 PREPARE, extraction, and lot-3 filing it
+  again printed `[]`. No subscription was added.
 - **Inbox.** Passive listings printed `0 unread (0 total)` and `[]`. There
   were no arrival UUIDs. The inbox remained sealed.
 - **Single-mind fence.** No NEW-1/NEW-3/NEW-4 page was read or consumed.
@@ -79,14 +95,26 @@ or other branch content was read.
   enumeration, mechanical-height construction, exhaustive rational
   endpoint scans, and direct numerator sums. The mathematical leg imports no
   frozen checker; the separate coverage leg intentionally invokes the frozen
-  checker against mutations of its own claimed surface.
+  checker against mutations of its own claimed surface. For lot 3, the author
+  checkers construct standard-word data and use the continuant recurrence plus
+  their own endpoint/census routines. The verifier instead certified rational
+  atanh bounds for \(\log_2 3\), formed heights mechanically from floors,
+  enumerated \(K\) by direct path matchings, scanned exact monomial endpoints,
+  and rebuilt the exceptional tie census independently. No target checker is
+  imported by that mathematical leg. A separate source-coverage leg
+  intentionally invokes `rule_certify_j8.py` against controlled dossier
+  mutations.
 - **L618 consumption.** Lot 1 used only the recurrence restated on its page.
   Lot 2's target proof does consume L618(i)'s transfer determinant and the
   recurrence/valuation consequences of L618(ii); those clauses remain tier-0
   candidate inputs and are explicitly flagged in part (e), not treated as
   support. The verifier independently checked the matching recurrence and a
   direct determinant instance at \(j=8\), but did not re-audit L618's
-  universal identity or its size-law addendum.
+  universal identity or its size-law addendum. Lot 3 likewise makes no
+  universal L618 claim: it directly recomputed every continuant, determinant,
+  gcd, and valuation instance used at the five finite pairs. Its part (e)
+  separately records the stricter proof-prose reading under which the
+  page-level appeals to tier-0 L618/L337 remain load-bearing.
 
 ## Lot 1 — `s1_size_lemma`
 
@@ -685,27 +713,303 @@ pre-adjudication and moves no tier or door bar.
 
 ## Lot 3 — frame-rule pair
 
-**NOT YET AUDITED — no verdict.**
+**Overall verdict: refuted-as-stated.**
+
+- `j8_frame_rule.md`: **refuted-as-stated.** Candidate theorem \(R_8\)'s
+  mathematics survived independent exact reproduction, but its named checker
+  accepts a dossier in which the theorem's sharp \(F_0\) threshold is changed
+  from \(64\) to the false value \(63\). This leaves a precise-statement clause
+  unwatched and violates the evidence-tests-its-own-clauses discipline.
+- `horizon_frame_rule.md`: **refuted-as-stated.** Candidate theorem H and its
+  shared threshold triple survived independent exact reproduction, but the
+  exact-data table labels two integer columns as logarithms even though the
+  certificate computes their floors. The \(j=10\) determinant is an exact
+  witness that the displayed \(50{,}490\) is not
+  \(\log_2|D_{10}|\).
+
+Both are pre-adjudication findings. They move no tier or door bar.
 
 ### (a) Restatement
 
-NOT YET AUDITED.
+#### `j8_frame_rule.md`
+
+At the standard convergent cell
+\((q_8,p_8)=(665,1054)\), choose three distinct interior seams
+\(1\le S_1<S_2<S_3\le664\) and letter-valid signs \(d_i\). At depth
+\(r=6\), set \(b=567\), \(u_i=E_{S_i}-[d_i=-1]\), and form the base and
+three defect monomials
+
+\[
+T_0=-K_{6,8}2^b,\qquad
+T_i=\operatorname{sgn}(D_6)d_i|D_6|2^{u_i}3^{664-S_i}.
+\]
+
+Each term may be traded once by
+\((e_2,e_3)\mapsto(e_2+p_8,e_3-q_8)\). After fixing the redundant global
+trade, the page chooses one of four staircase prefixes:
+
+\[
+\begin{array}{c|c|c}
+F_0&S_1\ge64&(0,0,0,0)\\
+F_3&S_1\le63,\ S_3\le293&(0,1,1,1)\\
+F_2&S_1\le63,\ S_3\ge294,\ S_2\le229&(0,1,1,0)\\
+F_1&S_1\le63,\ S_3\ge294,\ S_2\ge230&(0,1,0,0).
+\end{array}
+\]
+
+The claim is that these cases are total and disjoint, every normalized
+monomial is \(<|D_8|/4\), the normalized sum \(C'\) is nonzero, and the
+inverse-free congruence
+\[
+2^{m_2}C'\equiv3^{-m_3}D_6\rho(w')\pmod{D_8}
+\]
+holds with \(m_2\ge0\), \(m_3\le0\). Thus
+\(0<|C'|<|D_8|\) and \(D_8\nmid\rho(w')\). The scope is exactly the
+finite, interior, standard-cut, three-unit \(j=8\) problem; no wrap,
+semiconvergent, area-4, or descent conclusion is asserted.
+
+#### `horizon_frame_rule.md`
+
+The second page uses the same monomials and four staircase cases at fixed
+depth \(r=8\), now for
+\(j\in\{10,11,12,13\}\), and claims that one shared triple
+\[
+(A,B,C)=(683,8132,15581)
+\]
+certifies all four levels. Its three proof components are:
+
+1. **Lemma E:** the eleven normalized-monomial families factor into constants
+   and one-coordinate staircase maxima, reducing each rectangle to corners
+   and prefix/suffix maxima of \(R_s=2^{E_s}/3^s\);
+2. **Lemma R:** for \(1\le t<s\le q_j-1\),
+   \[
+   R_s>R_t\quad\Longleftrightarrow\quad
+   (E_s-E_t)q_j>(s-t)p_j;
+   \]
+3. **Lemma V:** \(F_1,F_2,F_3\) have a unique 3-adically least term, while
+   the single possible \(F_0\) tie slice is separated by parity,
+   letter-validity, and finite exact 2-adic blocks.
+
+Together with the four finite conductor gcds, these give the same strict
+coefficient window, nonzero normalized sum, inverse-free congruence, and
+divisibility exclusion as \(R_8\), only at the four named levels. The page
+explicitly does not claim a fixed-depth/trade-free rule or a selector uniform
+over all higher levels.
 
 ### (b) Audit-checklist verdicts
 
-NOT YET AUDITED.
+The following item-by-item dispositions apply to both pages unless a page is
+named.
+
+| Failure mode | Verdict |
+|---|---|
+| “Almost all” upgraded to “all” | Absent. The finite seam inventory is explicit and the corner reduction is exact. |
+| Induction presupposes termination | Absent. Prefix/suffix scans have the stated finite bounds; no Collatz-orbit induction occurs. |
+| Probabilistic/averaging heuristic used as proof | Absent. The LCG and structured samples are controls only; the endpoint and valuation certificates are exact and total. |
+| Circular use of a Collatz-equivalent statement | Absent. The conclusion is a finite determinant divisibility exclusion, not global termination. |
+| Exceptional sets dropped from density reasoning | Absent. There is no density argument, and the \(F_0\) tie slice is handled explicitly. |
+| 2-adic conjugacy misuse | Absent. The proof uses integer valuations and congruences only. |
+| Finite verification cited beyond its scope | Absent. \(R_8\) claims only \(j=8\); H claims only \(j=10,\ldots,13\). The fixed-depth pessimism fence remains explicit. |
+| Relaxed/averaged convergence substituted for an orbit | Absent. No convergence argument occurs. |
+| Model-class transport instead of entailment | Absent. The \(3n-1\) twin and nonconvergent cells are fenced out; no syntactic analogy is used as an implication. |
+| Infinite-family uniformity inferred from finite instances | Absent. Lemmas E and R are symbolic; the level-free part of Lemma V is proved algebraically for \(F_1,F_2,F_3\), while the \(F_0\) blocks and all Archimedean claims remain finite-level data. |
+| Consequence sentences overstate the display | The mathematical consequences survived. The horizon table is nevertheless false as labeled: its integer “log2” entries are floors. |
+| Sequence inventory not bounded in the claim | Absent. Every quantified seam lies in \(\{1,\ldots,q_j-1\}\), and every level is named. |
+| Reproducibility-note mismatch | The target runs completed, but the commissioned `797/797` and `120/120` counts are not outputs of these target checkers; they belong to `selector_certify.py`. The target pages accurately state their own counts. Separately, the j8 checker fails to bind its sharp threshold back to the dossier. |
+| Verdict words abbreviated | Absent: every disposition is spelled `refuted-as-stated`. |
+| Certified bracket silently returned at a cap | Absent. The independent atanh/continued-fraction enclosure raises on exhaustion; the target decisions use exact integers and do not return a capped numerical enclosure. |
+| Decorative harness leg | Absent. Seven controls or repairs return nonzero, including exact off-by-one thresholds, a false valuation cap, and a false Lemma-R slope. |
+
+For the two neighbouring disciplines: dedupe-before-testing is not applicable
+because neither page makes a statistical orbit-ensemble claim.
+Evidence-tests-its-own-clauses **fails on `j8_frame_rule.md`**: changing the
+precise theorem's \(F_0\) line from \(S_1\ge64\) to \(S_1\ge63\) leaves
+`rule_certify_j8.py` green, although changing a genuinely gated census phrase
+makes it fail. On `horizon_frame_rule.md`, the checker-to-prose comparison
+catches the false exact-data headers directly.
 
 ### (c) Weakest steps re-derived
 
-NOT YET AUDITED.
+#### `j8_frame_rule.md`
+
+1. **Corner reduction and sharp thresholds.** A traded defect has 2-exponent
+   at least \(p_8-1>b\), so it cannot set \(m_2\); the last traded defect sets
+   \(m_3\). Because the standard-word letters are \(1\) or \(2\),
+   \(u_1\le u_2\le u_3\). Substitution gives exactly the page's four
+   \(m_2,m_3\) rows and eleven monomial families. Direct matching enumeration
+   of \(K_{6,8}\), independent mechanical heights, and exact integer
+   comparisons reproduced the sharp selector triple
+   \((64,229,293)\), the endpoint-row census
+   \(599/27{,}342/84{,}588/291\), and all four stated worst endpoints.
+
+2. **The \(F_0\) valuation exception.** The base has
+   \(v_3(K_{6,8})=53\), so the only possible least-3-adic tie is
+   \(S_3=611\). The independent slice census reproduced the sole \(u=b\)
+   shape \((S_1,d_1)=(358,-1)\),
+   \(v_2(X_0+X_1)=84\), worst block valuation \(168\), and last-defect
+   valuation \(400\). It also found 626 potential tie rows and 297
+   letter-valid even-minimum rows; every one retained a finite strict
+   valuation witness. Thus \(C'\ne0\).
+
+3. **Transfer and conductor step.** At the single finite pair \((6,8)\), direct
+   integer reconstruction verified the transfer determinant, the no-inverse
+   sign of \(m_2,m_3\), and \(\gcd(D_6,D_8)=1\). With each of four terms
+   \(<|D_8|/4\), the strict triangle inequality gives
+   \(0<|C'|<|D_8|\); the modular exclusion follows without a positivity
+   assumption.
+
+#### `horizon_frame_rule.md`
+
+1. **Lemma E.** Replacing a sign-dependent minimum by
+   \(\min(b,E_{\rm lo}-1)\) only enlarges each bound. The remaining seam
+   variable occurs either as \(R_s=2^{E_s}/3^s\) or as
+   \(2^{\max(0,E_s-b)}3^{-s}\); the latter is decreasing before its breakpoint
+   and a scaled \(R_s\) after it. Thus corners plus one prefix/suffix maximum
+   exhaust each family. Exact reconstruction gave the four feasible boxes
+   \[
+   \begin{array}{c|c}
+   j&(A,B_{\min},B_{\max},C)\\ \hline
+   10&(678,1354,14909,15587)\\
+   11&(679,1357,14906,15585)\\
+   12&(679,1358,14906,15585)\\
+   13&(683,1366,14898,15581),
+   \end{array}
+   \]
+   so the shared triple lies in all four boxes and clears all 44 decisive
+   family inequalities.
+
+2. **Lemma R.** Since
+   \[
+   \left|\alpha-\frac{p_j}{q_j}\right|
+     <\frac1{q_jq_{j+1}}
+   \]
+   and \(0<s-t<q_j<q_{j+1}\), replacing \((s-t)\alpha\) by
+   \((s-t)p_j/q_j\) changes it by \(<1/q_j\). The latter comparison lies on a
+   \(1/q_j\) grid. Equality would force \(q_j\mid(s-t)\), impossible here.
+   The integer staircase test therefore has the claimed sign. A second check
+   against direct exact-power comparisons agreed on 800 fixed pairs; the
+   planted slope perturbation failed at \((j,t,s)=(8,1,64)\).
+
+3. **Lemma V.** In \(F_1,F_2,F_3\), the last traded defect is the unique term
+   of normalized 3-exponent zero. In \(F_0\), the parity law gives
+   \(v_3(K_{8,j})=q_8\) for even \(j-8\) and \(0\) for odd \(j-8\).
+   On the corresponding tie slice, an even multiplicity at the least
+   2-valuation forces \(u_1=b\); the apparent \(u_1=u_2\) alternative is
+   letter-invalid. Independent exact blocks reproduced the level-invariant
+   values \(p_8=1054\) and \(2p_8=2108\) and showed the last-defect valuation
+   strictly larger at every named level. The control strengthening the block
+   cap to \(p_8\) failed.
 
 ### (d) Strongest attack
 
-NOT YET AUDITED.
+The frozen author evidence was run from the archive with 300-second
+command-line bounds:
+
+```sh
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT/.fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free"
+timeout 300 \
+  "$REPO_ROOT/.fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python" \
+  rule_certify_j8.py \
+  --dossier ../../j8_frame_rule.md \
+  --output output/rule_certify_j8_output.json
+timeout 300 \
+  "$REPO_ROOT/.fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python" \
+  horizon_rule_prove.py
+```
+
+Both returned zero. The first printed 5,049 certified full rebuilds:
+600 LCG and 4,449 structured cases, plus exact endpoint rows. The second ended
+`ALL SECTIONS PASSED` and printed 154, 146, 155, and 157 certified rows at
+\(j=10,11,12,13\), respectively. These are not the commissioned
+`797/797` and `120/120` counts; both of those strings occur in
+`selector_certify.py`. This count attribution is an intake-brief finding, not
+a false statement on either target page.
+
+The disjoint reproduction is:
+
+```sh
+.fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/run_all.py \
+  --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+```
+
+Its preserved transcript is
+`harness/lot3/transcripts/independent_run.txt`. It ended
+`LOT3 HARNESS PASSED: 4/4 clean/finding legs passed and 7/7 planted
+controls/repairs flipped to nonzero.` The exact threshold, corner, Lemma-R,
+and valuation attacks all failed to refute the two mathematical frame rules.
+
+Two source-surface attacks did refute the pinned pages:
+
+1. **Unwatched j8 threshold.** Mutating only the precise-statement row
+   \(F_0:S_1\ge64\) to \(S_1\ge63\) leaves the frozen checker at return code
+   zero because the arithmetic implementation hard-codes 64 but never compares
+   that value with the dossier. The mutation is genuinely false. At
+   \((S_1,S_2,S_3)=(63,100,200)\) and
+   \((d_1,d_2,d_3)=(-1,-1,-1)\), all three decremented letters are 2 and the
+   moves are separated, so the configuration is letter-valid. Exact
+   \(E_{63}=100\) gives \(m_2=99\), and the normalized base magnitude is
+   \[
+   M=K_{6,8}2^{567-99}=K_{6,8}2^{468},\qquad
+   4M>2^{1054}-3^{665}=|D_8|.
+   \]
+   The control mutation of the genuinely gated census phrase is rejected.
+   Thus the exhibit attacks source fidelity rather than merely observing that
+   a program happens to accept all input.
+
+2. **False horizon table headers.** The certificate assigns
+   `bit_length()-1` to the columns labeled
+   \(\log_2|D_j|\) and \(\log_2K_{8,j}\). At \(j=10\),
+   \[
+   D_{10}=2^{50508}-3^{31867}
+   \]
+   is odd and greater than one, hence is not a power of two. The exact integer
+   comparison gives
+   \(\lfloor\log_2|D_{10}|\rfloor=50490\), so the table's integer
+   \(50{,}490\) cannot equal the logarithm its header asserts. Inserting floor
+   operators removes the finding and makes the planted repair leg nonzero.
 
 ### (e) Dependency check
 
-NOT YET AUDITED.
+The sanctioned live-parent read at verdict filing showed L328 and L372 at
+tier 1, L375 at tier 2, and L337 and L618 at tier 0, with no stale marker on
+any of those rows.
+
+#### `j8_frame_rule.md`
+
+The page explicitly consumes L618(i)'s transfer determinant and names
+L618(iii); L618 remains tier 0. On the strict proof-prose reading, part (e)
+therefore **fails**, even though the page declares that candidate standing
+honestly and makes no silent promotion. L372/Theorem CG stands at tier 1 and
+L375(i) at tier 2. No L328 consequence is consumed. Under the pending reading,
+an accepted L618 core identity would remove the external dependency failure.
+Independently of that pending row, this lot directly reconstructed the one
+finite transfer identity, continuant, valuation data, and conductor gcd, so
+the mathematical \(j=8\) instance survived without assuming a universal
+tier-0 statement.
+
+#### `horizon_frame_rule.md`
+
+The same strict reading **fails** on L618(i)/(iii), which are used for the
+transfer and continuant recurrence at tier 0. L337 is named at tier 0 in the
+standing paragraph but supplies no proof inference not already attributed to
+L618; under the foundation's stipulated reading it is prior-occurrence
+lineage, not an additional load-bearing premise. L372/Theorem CG and L375(i)
+stand at adequate tiers. L328 is not consumed. The cross-reference to
+`j8_frame_rule.md` supplies notation and trade conventions only; those
+definitions were checked to be well-defined and independently reconstructed,
+so it is not batch-internal mathematical support and does not promote the
+refuted page.
+
+Under a pending L618 acceptance, the cited external dependencies would clear.
+Under the current ledger they do not. The independent finite route directly
+verified all four continuants, transfer determinants, gcds, and valuation
+instances, so theorem H's finite mathematics survived under that replacement
+route. Neither replacement route constitutes a re-audit of L618's universal
+identity or its size-law addendum. The two page verdicts remain
+`refuted-as-stated` on their exact source witnesses regardless of the later
+dependency grade.
 
 ## Lot 4 — DE dossier
 
