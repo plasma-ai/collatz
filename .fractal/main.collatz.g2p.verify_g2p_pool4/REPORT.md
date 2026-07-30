@@ -18,6 +18,17 @@
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/evidence/`,
   including `_index.md`, `main.py`, `mantissa_clock.py`,
   `q2_clock_ghost.py`, and `out/q2_branch.json`.
+- **Lot 3 frozen lead page read:**
+  `math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index.md`.
+- **Lot 3 frozen code/evidence tree read:**
+  `math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/evidence/`,
+  including `_index.md`, `main.py`, `word_fence.py`,
+  `cocycle_collapse.py`, and all four `out/*.json` artifacts.
+- **Lot 3 frozen context read solely to resolve definitions and cited
+  attributions:** the cards for `post_floor_residual`,
+  `floor_forced_word_law`, `repetition_length_rigidity`,
+  `aggregate_clearance_is_ledger_visible`, and `h2_cap_div`, plus
+  `repetition_length_rigidity/evidence/{survivor_word.py,sharpened.py}`.
 - **Frozen verification contract read:** `wiki/nodes/verify.md`.
 - **Frozen provenance source read only for the adopted harness's exact command:**
   `.fractal/main.collatz.verify_l393a/REPORT.md`, via `git show` at the pin.
@@ -36,14 +47,20 @@ consumed below.
    outside-node status check after the harness runs printed nothing. At the
    next PREPARE, before Lot 2 work, `git status --porcelain` was empty,
    `MERGE_HEAD` remained absent, and the merge-log query remained empty. The
-   later modifications are confined to this verifier's node seed.
+   later modifications are confined to this verifier's node seed. Lot 3
+   PREPARE again printed an empty porcelain status, no `MERGE_HEAD`, and no
+   merge commits between the parent and this branch; EXECUTE found only the
+   PLAN/memory edits made inside this node.
 2. **Merge-base check.** `git merge-base HEAD main.collatz.g2p` printed
    `97dee8c3ceefca73a2079e4a4250a6d240d02449`, unchanged from PREPARE and
    exactly equal to the pin. The parent ref had advanced outward to
    `0745ba5658eb08bd22e338986502a5f69ae29144`; the verifier merge-base did not
-   move.
+   move. Lot 3 PREPARE and verdict-time EXECUTE both reproduced the same
+   merge-base; the parent tip remained
+   `0745ba5658eb08bd22e338986502a5f69ae29144`.
 3. **Pin-resolution check.** `git cat-file -t
    97dee8c3ceefca73a2079e4a4250a6d240d02449` printed `commit`.
+   Lot 3 PREPARE repeated the check successfully.
 4. **Committed-byte extraction check.** A PREPARE extraction was archived, then
    `git archive 97dee8c3ceefca73a2079e4a4250a6d240d02449 | tar -xf - -C
    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen` was run afresh.
@@ -53,14 +70,19 @@ consumed below.
    the pin, never from a subject working tree. Before the Lot 2 verdict, fresh
    SHA-256 comparisons between independent `git show` streams and archive
    files matched for its lead card, evidence card, and all three Python legs.
+   For Lot 3, the card, evidence card, and three Python legs likewise matched
+   independent `git show` streams; the card hash was
+   `c7155ce823d261d5681a74b6e2fb78ca9dbc8e626e112b556941565a038ff3b8`.
 5. **Subscription independence.** PREPARE found and removed the two auto-wired
    parent subscriptions before consuming any message. PLAN and two EXECUTE
    checks printed the empty table `[]`; no subscription was added. Lot 2
-   PREPARE, PLAN, and EXECUTE rechecks also printed `[]`.
+   PREPARE, PLAN, and EXECUTE rechecks also printed `[]`. Lot 3 PREPARE, PLAN,
+   and EXECUTE again printed `[]`; no subscription was added.
 6. **Inbox UUID log.** PREPARE, PLAN, and both EXECUTE metadata-only listings
    printed zero messages (`[]`). There are no UUIDs to log. No body was opened.
    Lot 2's PREPARE, PLAN, and EXECUTE metadata-only listings were likewise
-   empty, so the UUID log remains empty.
+   empty. Lot 3 PREPARE, PLAN, and EXECUTE also listed zero messages, so the
+   UUID log remains empty and no body has been opened.
 
 ## Harness index
 
@@ -204,6 +226,72 @@ outputs are under
    their named legs. Captures:
    `tmp/execute/independent_residual_normal.txt` and
    `tmp/execute/independent_residual_teeth.txt`.
+
+7. **Frozen Lot 3 periodic-witness author legs.** Exact aggregate rerun:
+
+   ```sh
+   (
+     cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen/math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/evidence &&
+     "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv/bin/python" main.py
+   )
+   ```
+
+   It regenerated `fence_p60.json`, `fence_p120.json`, and
+   `fence_p240.json` byte-identically. At each horizon its driver printed
+   `NO_COUNTERMODEL_IN_THIS_FAMILY`; the wrapper then printed
+   `POST_FLOOR_COUNTING_FENCE_PASS`. The direct fourth-artifact rerun was:
+
+   ```sh
+   (
+     cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen/math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/evidence &&
+     "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv/bin/python" \
+       word_fence.py --m 3 --periods 60 --depth-cap 1 \
+       --output "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/word_fence_fresh.json"
+   )
+   ```
+
+   It again printed `NO_COUNTERMODEL_IN_THIS_FAMILY`, and the fresh JSON was
+   byte-identical to committed `fence_m3_p60.json`. Captures:
+   `tmp/execute/author_main.txt`, `author_word_fence.txt`,
+   `author_out_{before,after}.sha256`, and `word_fence_compare.txt`.
+
+8. **Frozen Lot 3 cocycle author leg.** Exact rerun:
+
+   ```sh
+   (
+     cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen/math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/evidence &&
+     "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv/bin/python" cocycle_collapse.py
+   )
+   ```
+
+   It printed 244 plus pairs, 8/8 complete telescoping chains, 44,787 genuine
+   twin pairs, both sign mutations firing, and `COCYCLE_COLLAPSE_PASS`.
+   Capture: `tmp/execute/author_cocycle.txt`.
+
+9. **This verifier's structurally disjoint Lot 3 reproduction**
+   (`.fractal/main.collatz.g2p.verify_g2p_pool4/harness/fence/independent_fence.py`).
+   Exact bounded rerun:
+
+   ```sh
+   python3 .fractal/main.collatz.g2p.verify_g2p_pool4/harness/fence/independent_fence.py \
+     --frozen-root .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen \
+     --periods 240 \
+     --survivor-depth 18 \
+     --max-run 12 \
+     --mutation none
+   ```
+
+   This route uses closed periodic transfers, inverse affine congruences,
+   per-bin dynamic programming, and bit-mask square detection rather than the
+   author legs' forward schedule, incremental cylinder lift, and sampled
+   orbits. It reproduced the last-tame table, exact cocycle identities,
+   crossover table, and saturation valuation; enumerated 1,507 early-square
+   survivors at code depth 18; and printed three explicit findings followed by
+   `FENCE_DISJOINT_AUDIT_PASS`. Its nine mutations and the frozen-card hash
+   tooth are specified in `harness/fence/README.md`; all nine mutations were
+   run with bounded depth 12 and exited nonzero at their named sites. Captures:
+   `tmp/execute/independent_fence_normal.txt`,
+   `independent_fence_teeth.txt`, and `tooth_*.txt`.
 
 ## Lot 1 (L393(a)+(b) repaired) — restatement
 
@@ -800,27 +888,381 @@ not a ledger move.
 
 ## Lot 3 (post_floor_counting_fence) — restatement
 
-PENDING — not yet adjudicated.
+The page records six result clusters, all in the positive shortcut-\(T\)
+convention and all at lead tier 0.
+
+1. **Periodic fence and five-clause witness.** The infinite parity word with
+   period
+   \[
+   (1,1),(2,1),(2,1),(2,1),
+   \qquad\text{equivalently }10(110)^3,
+   \]
+   is asserted to have: geometrically growing clock ratio
+   \(A(N)=3^{O(N)}/2^N\); finite fixed-width tame sets; summable dyadic
+   occupancy, in fact uniformly bounded occupancy counts; average odd-run
+   length at least \(1/(\log_2 3-1)\); and depth-one pd times of positive
+   density. The consequence is a model fence: the listed word-only
+   FLOOR/H2 laws, even with positive-density H2, cannot by themselves prove
+   PF-H2-minus.
+2. **Forced-package coverage.** The same word is said to satisfy the
+   word-visible forced package: every even gap is one, the anchor ledger
+   \(\rho\) grows linearly, and the associated series have geometric
+   majorants along every finite-cylinder realizer. Thus adding (PACKAGE)
+   does not separate the word witness.
+3. **Positive entropy and the barrier.** The enemy is asserted to be an
+   exponential family, not one periodic accident. The Terras
+   word-to-residue bijection then separates abundant length-\(N\) words from
+   the much smaller inventory of bounded positive realizers. The page
+   concludes that a successful residual proof must cross from word data to
+   one fixed integer at unbounded precision; it also reports six
+   deterministic pseudo-random examples.
+4. **Residue scope.** At any odd point,
+   \[
+   v_2(x_j+1)=d
+   \iff \text{the parity block from \(j\) is }1^d0
+   \iff x_j\equiv2^d-1\pmod {2^{d+1}}.
+   \]
+   Hence furnishing every local \(x+1\) residue and compatible finite
+   cylinders adds no information beyond the word.
+5. **Cocycle subsumption.** For consecutive depth-one cells, with \(g\)
+   intervening zeros and next-run length \(s\), \(x+1=2m\) obeys
+   \[
+   2^{g+s}m'=3^sm+3^{s-1}(2^g-1),
+   \]
+   while the \(3x-1\) twin has the opposite sign. Multiplication of
+   \(m'=Am+b\), followed by L325's product ledger, gives
+   \[
+   \prod_{i<q}\left(1-\frac{b_i}{m_{i+1}}\right)
+   =\frac{m_0(2m_q-1)}
+          {m_q(2m_0-1)P_{0,q}}
+   \ge \frac1{2P_\infty}.
+   \]
+   The precise vanishing-product instrument is therefore subsumed by the
+   FLOOR ledger; no twin FLOOR conclusion is claimed.
+6. **Repetition restriction and the fixed \(\{P,Q\}\) family.** The page
+   imports the repetition demand
+   \(L(j-1)\le\log_2\max(x_k,x_{k+L})\), gives four exact abandonment
+   indices, and reports the \(P^{40}\) saturation
+   \(v_2(x_{25}-x_0)=976\) against demand 975. It then says the law kills
+   every witness code with unbounded repetitions, while also naming the
+   explicit infinite law-affordable code
+   \[
+   c=PQQQPQPPPPPP\cdot P^3QP^4QP^5QP^6Q\cdots .
+   \]
+   Here \(P=B_3B_4\), \(Q=B_4B_3\), \(B_m=10(110)^m\). Every macroletter has
+   length 25, 16 ones, and nine depth-one cells. The page places this as a
+   subfamily of the earlier \(\{1,2\}\)-depth family, reports an
+   early-square survivor fraction near \(0.55\%\), and claims family-wide
+   (F) closure, including the measured \(N=600\) cap \(V_j\le47\).
 
 ## Lot 3 (post_floor_counting_fence) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical failure modes
+
+1. **“Almost all” upgraded to “all” — failed in the survivor paragraph.**
+   A finite early-square survivor table plus one infinite branch is reported
+   as an essentially full-entropy, law-surviving subfamily. The table counts
+   sieve survivors, while the same paragraph admits that the sieve contains
+   law-dead \(P\)-padded branches. No argument upgrades that finite/sieve
+   inventory to all law-affordable survivors or a positive asymptotic
+   fraction.
+2. **Induction presupposing termination — not applicable.** The periodic
+   and cocycle proofs use closed identities, not stopping-time induction. The
+   finite survivor-tree extension was treated only as a bounded computation.
+3. **Probabilistic or averaging heuristic presented as proof — failed only
+   in the advertised support, not the entropy theorem.** Six unnamed
+   “pseudo-random” schedules are not evidence of entropy or of absence of a
+   measure-zero artefact. The fixed-length \(P/Q\) code does independently
+   prove the core \(2^{\Omega(N)}\) statement, so the finite examples are
+   unnecessary but their reproducibility claim remains unsupported.
+4. **Circular use of a Collatz-equivalent statement — avoided in the exact
+   results.** The page explicitly identifies “one fixed positive integer at
+   every precision” as PF-H2-minus itself and does not use that bridge to
+   prove the word fence. The broader “no counting proof, however lopsided”
+   language is valid only for the stated word-model entailment class; read as
+   a theorem about every possible counting argument, that class is undefined.
+5. **Exceptional sets dropped from density arguments — failed in result 6.**
+   The early-square survivor count includes law-dead branches; the explicit
+   \(c\) proves only nonemptiness of the law-affordable set. Removing the
+   law-dead part before asserting a \(0.55\%\) law-survivor fraction is a
+   load-bearing, unperformed restriction.
+6. **2-adic conjugacy misuse — avoided.** The page correctly distinguishes
+   finite residue-cylinder realizers from one positive integer realizing the
+   infinite word. Neither the periodic word nor \(c\) is called an orbit
+   counterexample.
+7. **Finite verification overclaimed — failed twice.** The finite survivor
+   table does not prove full entropy rate. More concretely, the claimed
+   family-wide \(N=600\) certificate \(V_j\le47\) is false: exhaustive
+   per-bin dynamic programming finds a 24-macroletter code with \(V_3=48\).
+8. **Relaxed/averaged convergence substituted for the actual orbit —
+   avoided in the central scope.** The witness is deliberately a word model,
+   and the page says it asserts nothing about orbits. The package statement is
+   valid only as uniform finite-prefix majorants; it must not be read as the
+   existence of an infinite positive realizer.
+
+### Named patterns
+
+9. **Model-class transport instead of entailment — partially failed.** The
+   explicit word supplies a genuine countermodel to deductions from its five
+   stated word predicates. That is an entailment argument. The stronger
+   instrument sentences (“any proof must consume…”, “any bridge whose only
+   Archimedean input…”) do not define a formal class of allowed premises and
+   therefore do not follow merely from the countermodel or the lower bound on
+   one product.
+10. **Infinite-family uniformity from finite instances — failed.** The
+    \(V_j\le47\) number was measured on unspecified “structurally different”
+    codes, then placed in a family-wide closure sentence. The explicit code
+    \(P^5Q^3P^{16}\) refutes it. The entropy-rate assertion likewise lacks an
+    infinite-family proof for the law-affordable subset.
+11. **Consequence sentences audited — failed.** Three independent
+    consequence surfaces do not survive:
+
+    - all committed author JSON says no countermodel exists, yet the wrapper
+      announces the fence pass;
+    - “kills every witness code with unbounded repetitions” contradicts the
+      displayed \(c\), whose \(P\)-runs are unbounded and whose whole
+      repetition inventory is then called law-affordable;
+    - boundedness away from zero kills a product-to-zero mechanism, but does
+      not by itself prove that every bridge using the product as an input is
+      impossible.
+
+12. **Sequence inventory and quantifier bounds — failed.** Repetition demand
+    is relative to the value at the repetition start. “Unbounded
+    repetitions” alone omits that supply coordinate: repetitions placed
+    quadratically late can all be affordable, exactly as the page's own
+    \(c\) illustrates. The \(0.55\%\) sentence also fails to name whether its
+    inventory is sieve-surviving or law-affordable.
+13. **Reproducibility notes — refuted.** Fresh frozen-byte reruns matched all
+    four JSON artifacts, but each artifact has
+    `countermodel_exists: false` and each direct driver run prints
+    `NO_COUNTERMODEL_IN_THIS_FAMILY`. `main.py` does not read that field and
+    still prints its pass marker. Neither the six pseudo-random schedules nor
+    the \(V_j\le47\) sample has a named runnable leg in this evidence tree.
+14. **Full adjudication-token discipline — satisfied.** This lot carries one
+    formal token in its final section.
+15. **Certified brackets fail loudly — not applicable.** The exact claims
+    reduce to integer power comparisons. The author driver emits two display
+    floats, but no capped enclosure is used as a proof; the independent leg
+    replaces both thresholds by integer certificates.
+16. **Harness legs have failing inputs — mixed.** The cocycle leg has two
+    effective sign mutations, and the word driver has the \(m=2\) control.
+    The aggregate fence leg nevertheless passes while its own driver verdict
+    is false, so it has no effective failing input for the advertised
+    “countermodel exists” output. The independent leg has nine demonstrated
+    nonzero mutations plus a changed-card hash tooth.
+17. **Generalize every catch — completed on the lot surface.** The
+    finite-to-uniform, sieve-to-law, start-free repetition, and
+    pass-regardless-output patterns were checked against all six result
+    clusters. No second numerical family cap was found; the periodic
+    \(m=3\) occupancy has a direct uniform bound independent of the finite
+    horizon. This verifier owns no corpus row on which to run a promotion
+    query.
+
+The two pointed disciplines were also checked. Ensemble deduplication is not
+applicable: no orbit-ensemble significance statistic is used. The
+evidence-tests-its-own-clauses discipline fails: the frozen legs test the
+periodic prefix and cocycle identities, but do not test positive entropy,
+residue scope, forced-package coverage, the repetition table, the survivor
+classification, or the \(P/Q\) family certificate.
 
 ## Lot 3 (post_floor_counting_fence) — weakest steps
 
-PENDING — not yet adjudicated.
+### 1. The periodic and positive-entropy word constructions
+
+For \(m=3\), one period is \(10(110)^3\), of length 11 with seven ones
+and four maximal odd runs. Its clock multiplier is
+\[
+f=\frac{3^7}{2^{11}}=\frac{2187}{2048}>1,
+\]
+whereas \(m=2\) has \(3^5/2^8<1\). Thus at every fixed within-period
+offset \(A=f^q a_r\to\infty\), proving NT. Since \(f^{11}\ge2\), at any
+one of the seven odd offsets at most 11 period indices can lie in a fixed
+dyadic bin. Hence \(V_j\le77\) for every \(j\); after finitely many negative
+bins,
+\[
+\sum_j\frac{V_j}{2^j}\le 77\sum_{j\ge0}2^{-j}<\infty.
+\]
+The average run is \(7/4\), and
+\[
+\frac74>\frac1{\log_2 3-1}
+\iff 3^7>2^{11}.
+\]
+Every one of the four run endpoints per period is a depth-one pd cell: the
+nearest future depth-two arrival is two steps away and contributes
+\(3\cdot2-2\cdot2=2<3\); later depths are still at most two. Thus the exact
+density is \(4/11\).
+
+For the entropy family, \(P\ne Q\) are fixed-length 25 words, each with 16
+ones and nine runs. Every \(q\)-letter code therefore decodes uniquely,
+giving exactly \(2^q\) words of length \(25q\), with common macro multiplier
+\(3^{16}/2^{25}>1\) and depth-one pd density \(9/25\). The gap is one
+throughout, and
+\[
+\Delta\rho=16(\log_2 3-1)-9>\frac{19}{53},
+\]
+equivalent to the recorded certificate \(3^{53}>2^{84}\). This proves the
+core positive-entropy and geometric-ledger claims without six sampled
+schedules.
+
+The remaining finite-realizer package bounds follow from the same clock
+growth, not from existence of an infinite realizer. On any realized prefix,
+the exact positive-orbit ledger gives \(x_k=x_0A(k)P(k)\ge A(k)\). Hence
+anchor reciprocals are bounded by a geometric sequence. With gap \(g=1\),
+L379's inequalities give \(0<u_j<1/x_{r_{j+1}}\) and
+\(2^{g_j}/A_j\le2u_j\), so the even-bank and carry series have the same
+geometric majorant. This is uniform over finite cylinders and is the precise
+word-level sense in which (PACKAGE) adds no separation.
+
+### 2. The cocycle and its exact floor
+
+Starting with \(x=2m-1\), one odd step gives \(3m-1\). After \(g\) even
+steps and the first \(s-1\) odd steps of the next run, the next depth-one
+cell \(x'=2m'-1\) satisfies
+\[
+2^{g+s}m'=3^sm+3^{s-1}(2^g-1).
+\]
+Replacing \(x=2m+1\) and \(3x+1\) by \(3x-1\) changes only the carry sign,
+proving the twin formula. Write
+\[
+A_i=\frac{3^{s_i}}{2^{g_i+s_i}},\qquad
+b_i=\frac{3^{s_i-1}(2^{g_i}-1)}{2^{g_i+s_i}}.
+\]
+Then \(A_im_i=m_{i+1}-b_i\), so multiplication telescopes:
+\[
+\prod A_i=\frac{m_q}{m_0}
+ \prod_i\left(1-\frac{b_i}{m_{i+1}}\right).
+\]
+L325's exact ledger gives
+\(\prod A_i=(2m_q-1)/((2m_0-1)P_{0,q})\), yielding identity (c).
+For positive integer \(m_0,m_q\),
+\[
+\frac{m_0}{2m_0-1}>\frac12,\qquad
+\frac{2m_q-1}{m_q}\ge1.
+\]
+Thus the correction product is at least \(1/(2P_{0,q})\), hence at least
+\(1/(2P_\infty)\). This proves the exact identities and the vanishing-route
+obstruction, but not the page's undefined universal claim about every
+possible use of that bounded product.
+
+### 3. The repetition restriction and its missing coordinate
+
+For a \(j\)-fold repetition of a 25-letter, 16-one macroblock, the page's
+affordability condition is exactly
+\[
+2^S3^{16j}\ge 2^{25j}2^{25(j-1)}.
+\]
+Checking this inequality at \(j-1\) and its strict failure at \(j\)
+reproduces
+\[
+(S,j)=(64,4),(256,12),(1024,43),(10^6,40585).
+\]
+An inverse affine congruence for \(P^{40}\), rather than an orbit walk,
+gives a 999-bit least residue and
+\(v_2(x_{25}-x_0)=976\), one bit above demand 975.
+
+The calculation also exposes the missing quantifier: the demand is compared
+with value supply at the repetition's start, not with repetition length
+alone. The displayed \(c\) has \(P\)-runs \(4,5,6,\ldots\) after its first
+merged run, hence unbounded repetitions, while their start positions grow
+quadratically. Calling that same code law-affordable directly contradicts
+the unqualified universal kill sentence.
 
 ## Lot 3 (post_floor_counting_fence) — strongest attack
 
-PENDING — not yet adjudicated.
+The strongest attack combined three exact, structurally independent catches.
+
+1. **An explicit finite counterexample to the family certificate.** At the
+   page's \(N=600\) horizon, take the 24-macroletter word
+   \[
+   P^5Q^3P^{16}
+   =\texttt{PPPPPQQQPPPPPPPPPPPPPPPP}.
+   \]
+   Using the same bin convention as `word_fence.py`,
+   \(\lfloor\log_2 A\rfloor\) after odd letters, it has \(V_3=48\), not at
+   most 47. Since \(P\) and \(Q\) have the same macro-boundary multiplier,
+   choices at different macro positions are independent for any fixed bin.
+   Per-bin dynamic programming over all \(2^{24}\) codes proves 48 is the
+   exact maximum and reconstructs the displayed maximizer. The direct
+   reconstructed-word count agrees.
+2. **A statement-level internal contradiction.** The sentence “kills every
+   witness code with unbounded repetitions” and the later assertion that
+   \(c=PQQQPQPPPPPP\cdot P^3QP^4QP^5Q\cdots\) is an infinite
+   law-affordable survivor cannot both hold. The harness parses bounded
+   prefixes of the literal formula and exposes runs through \(P^{12}\);
+   the ellipsis formula itself supplies all later run lengths. No Collatz
+   orbit assumption is involved.
+3. **A pass-regardless author leg.** All four committed JSON artifacts
+   contain `"countermodel_exists": false`; fresh byte-identical reruns print
+   `NO_COUNTERMODEL_IN_THIS_FAMILY`. Inspection shows why:
+   `word_fence.py` calls a row “good” only when its visit maximum is at most
+   4, although the \(m=3\) rows have maxima 74 or 75. The aggregate wrapper
+   never reads this Boolean; it checks only that the maxima stay flat and
+   prints its pass marker. The mathematical bounded-occupancy witness
+   survives with the direct bound 77, but the advertised evidence verdict
+   does not test it coherently.
+
+The independent normal command printed all three catches,
+1,507/262,144 early-square survivors at depth 18, the exact cocycle and
+crossover reproductions, and its audit-pass marker. All nine mutation inputs
+then exited nonzero at their named checks. This is not a discrepancy caused
+by stale committed output: the regenerated author JSON matched byte for byte.
 
 ## Lot 3 (post_floor_counting_fence) — dependency check
 
-PENDING — not yet adjudicated.
+This check uses committed `main.collatz.g2p:math/lemmas.md` at verdict time
+(parent tip `0745ba5658eb08bd22e338986502a5f69ae29144`) and is filed per
+result.
+
+1. **Periodic fence.** The page cites L265(RL1) for the run/depth
+   dictionary. L265 is `proved`, tier 0, non-stale. That citation is lawful
+   on a tier-0 lead but cannot support a tier-1 promotion. The dictionary and
+   every other five-clause calculation were independently derived above, so
+   the mathematical word result does not need to consume L265 in this audit.
+2. **Forced package.** The named `floor_forced_word_law` object is itself a
+   tier-0 lead, not a ledger row. Its underlying rows used here are L379,
+   L325, and L683, all `proved`, tier 1, non-stale; nevertheless the composed
+   package remains tier 0 exactly as the page discloses. Result 2 is therefore
+   valid lead material, not promotion ground.
+3. **Entropy/barrier.** The parity-cylinder bijection citation L260 is
+   `proved`, tier 2, non-stale. L582's finite convergent completions are
+   `proved`, tier 1, non-stale. The linked `h2_cap_div` door is roadmap
+   context, not a premise. The positive-entropy construction was derived
+   directly.
+4. **Residue extension.** L265(RL1) is again tier 0; L582(iii)-(iv) is tier
+   1. Thus the exact residue result is honest at lead level but would fail
+   clause (e) if promoted as a verified claim while still consuming L265.
+   The elementary closed formula independently proves the equivalence here.
+5. **Cocycle.** Identity (c) consumes L325(c), and the uniform
+   \(P_\infty\) floor consumes L683; both are `proved`, tier 1, non-stale.
+   L146/L147, also `proved`, tier 1, agree with the twin sign reversal but
+   are not needed for the displayed algebra.
+6. **Repetition restriction.** The target page substantively consumes the
+   tier-0 `repetition_length_rigidity` and
+   `aggregate_clearance_is_ledger_visible` leads. L11 and L35, both
+   `proved`, tier 1, support the basic repetition mechanism, but they do not
+   prove the advertised survivor fraction or the full infinite
+   law-affordability of \(c\). The latter remains a candidate proof plus
+   bounded computation on the cited lead. Therefore result 6 fails the strict
+   dependency clause in addition to its internal false sentences.
+
+No asserted result cites the L581 row. The link through `h2_cap_div` is
+contextual and consumes no L581 clause, so the announced in-flight dual
+reading has no effect. There is no batch-internal citation cycle.
 
 ## Lot 3 (post_floor_counting_fence) — verdict
 
-PENDING — not yet adjudicated.
+**refuted-as-stated**
+
+Per-result disposition: the five-clause periodic word theorem survives, but
+its frozen evidence verdict falls; the direct forced-package majorants
+survive at tier-0 lead scope; the \(P/Q\) positive-entropy core survives,
+while the six-schedule and law-survivor-rate support is unproved; the local
+residue equivalence survives with its tier-0 dependency disclosed; cocycle
+(a), the twin sign, identity (c), and the \(1/(2P)\) floor survive, while the
+universal instrument consequence outruns them; and the witness-restriction
+cluster falls on the unbounded-repetition contradiction, the explicit
+\(V_3=48\) counterexample, the sieve/law inventory conflation, and its
+tier-0 load-bearing lead. This is a finding on a lead, not a ledger move.
 
 ## Lot 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — restatement
 

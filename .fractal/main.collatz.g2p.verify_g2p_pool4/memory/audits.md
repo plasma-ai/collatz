@@ -149,3 +149,63 @@ updated: 2026-07-30T16:11:53Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 53.3
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T17:22:56Z (`date -u`).
+- **Iteration label:** 53.3.
+- **Central product:** REPORT.md lot 3 (post_floor_counting_fence)
+  adjudication — six contract sections filed, lot-level verdict
+  `refuted-as-stated` with per-result disposition — plus the preserved
+  disjoint harness `harness/fence/independent_fence.py` (+ README) and the
+  author-leg re-runs recorded in Harness index entries 7–9.
+- **Verdict:** SURVIVED — not refuted by this pass, never "verified".
+- **Reason:** The verdict's three load-bearing catches were re-established
+  from artifacts, not from the record. (1) Family-certificate counterexample:
+  this seat recomputed V_3 for `P^5Q^3P^16` at N=600 FROM SCRATCH (own
+  20-line integer script in `tmp/audit/`, bit-length bin convention read
+  from frozen `word_fence.py` source) → V_3 = 48, the unique bin exceeding
+  47 — independently confirming the harness's exhaustive-DP result
+  (`cap=48,bin=3,code=PPPPPQQQPPPPPPPPPPPPPPPP`) against the frozen page's
+  "V_j ≤ 47 uniform at N = 600" sentence (page line 221). (2) Internal
+  contradiction: both sentences read verbatim on the frozen card — "kills
+  every witness code with unbounded repetitions" (line 181) vs the
+  law-affordable infinite survivor c bullet (line 200ff). (3)
+  Pass-regardless author leg: read from frozen bytes — `word_fence.py:143`
+  gates `good` on `max_visits_per_dyadic_block <= 4` while every committed
+  JSON records m=3 maxima 74/75, so all four artifacts carry
+  `countermodel_exists: false` and print `NO_COUNTERMODEL_IN_THIS_FAMILY`;
+  `main.py` never reads that Boolean and prints
+  `POST_FLOOR_COUNTING_FENCE_PASS` — checklist item 16 files this honestly
+  as the aggregate leg's missing effective failing input. Fresh re-runs in
+  `tmp/audit/`: the disjoint harness's exact normal command exited 0
+  printing all three FINDING lines, `EXPECTED_FINDINGS=3`,
+  survivors 1507/262144 at q=18, the p240 last-tame table, crossover pairs
+  (64,4)/(256,12)/(1024,43)/(10^6,40585) matching the page's displayed
+  indices, and saturation v2=976; two mutation teeth
+  (`erase_cap48_code`, `ignore_author_self_negation`) fired nonzero at
+  their named sites. Contract mechanics verified from disk: 30/30 mandated
+  headings + Independence + Harness index; exactly three lot-level verdict
+  tokens, all spelled in full; 12 PENDING stubs confined to lots 4–5; diff
+  hunks confined to header/Independence/Harness-index/lot-3 block (lots 1–2
+  bodies untouched); header discloses the lot-3 subject and context reads;
+  RECORD.md stamped 53.3. Dependency check verified: parent tip
+  `0745ba5658…` matches this seat's own `git rev-parse`; spot-checked rows
+  L11/L35/L379 proved tier 1 and L265 tier 0 in the live parent ledger,
+  matching the report's (e) filings; no lot-3 result cites the L581 row, so
+  no dual reading is owed. Fences held: only REPORT.md and
+  memory/isolation.md modified; new files confined to `harness/fence/` and
+  the 53.3 plan; subscriptions `[]` and inbox 0/0 at this seat's own check.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  corpus surface — this node's products live under its own tree, excluded
+  by design; identical to 53.1's and 53.2's token), via, run from the repo
+  toplevel with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
