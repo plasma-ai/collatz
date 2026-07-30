@@ -116,6 +116,14 @@ exponent pair.
 - Independent adversarial audit -- the open act; enters the verify
   pool's next docket (the pool at sea on L575/L573/L574/L618 does not
   carry this row; it is new debt).
+- The fixed-conductor fence on any residue extension of this
+  instrument: the demand a fixed prime p | Delta forces is x-free
+  (b_A - S = Delta identically), so counting against the admissible
+  completion set is its only lever and enumerative certificates are
+  dominated at every depth
+  ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+  fixed_conductor_class_demands lead]]); a residue-grade successor to
+  this row's budget predicate must be a structural omission proof.
 - The L588-conditional coefficient branch (proof dossier part II) files
   as a conditional extension when L588's verification settles. Its
   verification pass returned a statement-surface refutation of L588's

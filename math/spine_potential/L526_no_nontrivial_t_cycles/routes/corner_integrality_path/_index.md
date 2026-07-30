@@ -103,7 +103,19 @@ navigation, never standing.
    sibling
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|return_time_census_path]]
    (no finite horizon closes it -- the census kill is a purchase, so
-   the residue remains this map's in-tree theorem swing). The second
+   the residue remains this map's in-tree theorem swing). The
+   residue half is now FENCED at fixed conductor: the class-level
+   demand any fixed prime p | Delta forces is x-free
+   (b_A - S = Delta identically), its whole power is counting
+   against the admissible completion set, and every enumerative
+   fixed-conductor certificate is dominated at every depth
+   ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+   fixed_conductor_class_demands lead]]; conductor uniqueness,
+   reach bound, crossover k ~ 48.3) -- the surviving shape on this
+   half is a STRUCTURAL OMISSION PROOF (a proof, never an
+   enumeration, that the candidate-realizable reach misses the
+   demanded residue), which is therefore g1's posed residue
+   sub-problem. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies
    the price both ways). A third purchase is priced by measurement:

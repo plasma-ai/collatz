@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/README
+title: L588 independent verification harness
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T09:47:37Z
+updated: 2026-07-30T09:47:37Z
+---
+
 # L588 independent verification harness
 
 These four verifier-written legs use only Python's standard library. Every
@@ -7,10 +17,10 @@ They do not import or execute the candidate's evidence code.
 Run the ordinary legs from the repository root:
 
 ```sh
-python3 harness/L588/frame_scope.py
-python3 harness/L588/theta_star.py
-python3 harness/L588/corner_window.py
-python3 harness/L588/envelope_iv.py
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/frame_scope.py
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/theta_star.py
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/corner_window.py
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/envelope_iv.py
 ```
 
 The first leg exhibits the exact consequence-surface counterexample at `x = 1`;
@@ -21,10 +31,10 @@ advertised attack succeeds.
 Each leg also has a planted mathematical control:
 
 ```sh
-python3 harness/L588/frame_scope.py --control nonstrict-descent
-python3 harness/L588/theta_star.py --control include-horizon
-python3 harness/L588/corner_window.py --control decrement-A
-python3 harness/L588/envelope_iv.py --control lower-floor
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/frame_scope.py --control nonstrict-descent
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/theta_star.py --control include-horizon
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/corner_window.py --control decrement-A
+python3 math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/envelope_iv.py --control lower-floor
 ```
 
 The controls respectively replace strict integer descent by non-strict descent
@@ -36,7 +46,7 @@ lower the clause-(iv) odd floor to `9e21`. Every control must print
 The aggregate runner demonstrates both ordinary and controlled behavior:
 
 ```sh
-bash harness/L588/run_all.sh
+bash math/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/run_all.sh
 ```
 
 The arithmetic route is structurally disjoint from the author's certificate:

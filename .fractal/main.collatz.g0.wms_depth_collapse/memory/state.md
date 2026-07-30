@@ -1,103 +1,107 @@
 ---
 name: state
 desc: |
-  Node state of record — verdict path, artifacts of record with digests,
-  the 32.2 frontier, and pricing calibration. Pruned, never appended:
-  this page states what is true now.
+  Node state of record — verdict path, the filed verdict package with
+  digests, the open remainder, and pricing calibration. Pruned, never
+  appended: this page states what is true now.
 created: 2026-07-30T05:37:35Z
-updated: 2026-07-30T05:37:35Z
+updated: 2026-07-30T09:13:52Z
 ---
 
 # state
 
-## Position after 32.1
+## Position after 32.2 (the verdict iteration)
 
-**Verdict path: rule-holds — completion path 2 (hardened-for-minting).**
-The failure branch was correctly not taken (no falsifier exists on the
-attempted frame list). All four done-condition items of the 32.1 plan
-graded MET (RESOLVE section 3, audited at REVIEW). REVIEW audit verdict:
-SURVIVED (see audits page).
+**Verdict: hardened-for-minting at candidate rung — completion path 2.**
+The selector theorem (bar item 4) landed, was verified by two detached
+fresh-context seats plus this REVIEW's own audit (verdict SURVIVED, see
+audits page), and the whole verdict package is FILED into the door
+directory on this branch. Remaining acts: COMMIT posts the completion
+radio (priority 7, `main.collatz.g0`) and fires `fractal node finish`.
 
-Bar coverage as it stands (all tier 0, author-recorded, audit open):
+Bar coverage (all tier 0, author-recorded, audit open; bar 7 = the
+non-author audit is the parent chain's act):
 
-- **Bar item 3 — covered whole at candidate-proof rung.** j = 8 by
-  ATTACK's rule R_8 (four cases F_0/F_3/F_2/F_1, depth r = 6, m = 2);
-  j = 10,11,12,13 by CONVERGE's Theorem H draft (shared threshold triple
-  (A,B,C) = (683, 8132, 15581), depth index r = 8, Lemmas E/R/V).
-- **Bar item 4 — open, reduced to selector assembly.** CONVERGE reduced
-  it to one size lemma (S1); RESOLVE PROVED (S1) (C-R1, explicit
-  Archimedean window for K_{r,j}) plus (S2) — the remaining work is the
-  selector theorem assembly (obligations i–iii, RESOLUTION.md section 5).
-- Bar items 1/2/5 met at candidate standing (L618 dossier; exact base
-  tables both conventions; gcd-after-size with the CG fence). Bar 6 out
-  of this cell's charge; bar 7 is the parent chain's act.
+- **Bar 1** met (L618 dossier, candidate).
+- **Bar 2** met — base boundary j = 3,4,5,6 verbatim, both census
+  conventions, inside every filed statement.
+- **Bar 3** covered whole: exact rule at j = 8 (`j8_frame_rule.md`),
+  shared-threshold rule at j = 10..13 (`horizon_frame_rule.md`), and
+  the selector's independent five-level re-closure.
+- **Bar 4** met at the per-level-hypothesis strength the proofs force:
+  `selector_theorem.md` — the single-parameter selector
+  A = min{a >= 2 : 3^{a+1}|D_j| > 2^{b+5}K_{r,j}}, (A, 2A, 3A), under
+  (H2) coprimality, (W)/(G) exact ladder conditions, (H4) finite tie
+  data; hypotheses IMPLY the three UC_mS clauses (nothing assumed).
+  Quantifier honesty inside the statement ((H1) scoping-only; reading
+  (b) — unconditional depth existence — NOT claimed).
+- **Bar 5** met — gcd tested only after size, the staged hypothesis
+  order; CG fence in the statement.
+- Kill battery (5 tests) RUN inside `selector_certify.py`.
 
-## Artifacts of record (scratch, staged for 32.2 / the verdict staging)
+## Filed package (committed paths; digests = the audited staged bytes)
 
-All under `.fractal/main.collatz.g0.wms_depth_collapse/tmp/`; digests
-are the bytes verdicted.
+Door dir `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/`:
 
-| artifact | digest (sha256) | standing |
-|---|---|---|
-| `attack/rule_dossier.md` (REPAIRED at REVIEW: move line `(e_{S_i}, e_{S_i+1})`, tie line `e_{S_2}=1`) | `3745f6ed04807497b20a593cf53e2a810f7cad6619811854bec11b81ab1d8e70` | candidate proof, j = 8 |
-| `attack/rule_certify_j8.py` (exit 0 on the repaired dossier, report canonically identical to booked) | `6f8bded1a2fa92f4583af30ff6ed6f28eebe1649163b51574165719564f4cc14` | exact checker |
-| `converge/promote/horizon_extension_draft.md` | `fb1830029a6193518eb8d2ba439fb7e1abba4d6b56040b4faf281a6bc512e193` | candidate proof, j = 10..13 |
-| `converge/horizon_rule_prove.py` | `cd884d2b967895ad0b41715b672a477f1ec41bf68d2234d903100dd92db61660` | exact checker |
-| `converge/promote/selector_reduction_draft.md` | `e7f02b6da0b2c117a38a81b568c8adf73c666e33f51f5d7d6d8e0caca0084d09` | bar-4 reduction note |
-| `converge/selector_reduction.py` | `6725e6e569d28d9965bbaa9be7ce9d5838c041ac0a0dda2d08047fce4d7990b1` | validated measurement |
-| `resolve/promote/s1_size_lemma_draft.md` | `8710a88ff5fcde75ce004f062280ebcad7945302762a4fb08b0db6ef205102a0` | (S1)+(S2)+Delta candidate proof |
-| `resolve/s1_size_lemma_check.py` (re-run green at REVIEW, 24 PASS) | `2ca61aea2a273beaa0d92ce7bfb7b598b23b5e693bbb98a72454b20fe0dedcb1` | exact checker |
+| file | sha256 (as staged/filed) |
+|---|---|
+| `j8_frame_rule.md` | `76e38b6bf0ac237920aa4ac59ba181ce361ea8a8bcfb4c773624b4006504eda0` |
+| `horizon_frame_rule.md` | `a194e9bc07f9513be3b3439135787b39d17bfab85cabcc3a4fc2a0f84c206a70` |
+| `selector_reduction.md` | `6b40591ef97b0a4164c65a1bc363961d23194107c7145875b69250b920e27b36` |
+| `s1_size_lemma.md` | `132da4e55234f4fe217145f81e63dbfade1f5fa370075132118b2af836bab18d` |
+| `selector_theorem.md` | `925634a30b3a763a3a78d92a459eba3e38c85ce433ef5cf45f8a309adc381f2d` |
+| `depth_reach.md` | `b161bdbfbdca58094a0d835d4b954c083b879ba481aca0f652489aeae2fbd442` |
 
-The pre-repair dossier digest `10ddaa71…` is what CONVERGE/RESOLVE
-verdicted; the delta is exactly the two named repair lines (confirmed by
-independent derivation at REVIEW; checker re-run green on the repaired
-bytes, report unchanged).
+Six checkers in `evidence/depth_free/` (rule_certify_j8, selector_certify
+byte-identical to verdicted digests; horizon_rule_prove, s1_size_lemma_check,
+selector_reduction path-repaired per manifest; depth_reach_check new), six
+report snapshots in `output/`, four `_index` edits applied (door desc,
+frontier paragraph, two evidence descs; bar NOT touched). Full map:
+`tmp/resolve/32.2/staging_manifest.md` (19/19 digests verified at filing).
+Note frontmatter `created`/`updated` stamps were normalized by
+`wiki update --path math` after filing, so committed page bytes = staged
+bytes + stamp lines; statement blocks unchanged.
 
-## Frontier for 32.2 (the pose material)
+## Open remainder (what this node did NOT close)
 
-The selector theorem (bar item 4) per RESOLUTION.md section 5:
-hypotheses (H1) Cond_3-failing convergent j >= 8; (H2) depth r <= j-2,
-gcd(D_r, D_j) = 1; (H3) Corollary D's inequality (proved sufficient
-window condition, now unconditional given S1/S2); (H4) the depth's
-finite tie-slice data. Obligations: (i) the eleven-family endpoint
-comparisons made symbolic (F_0 worked as template in RESOLUTION.md
-appendix; formula-vs-true gaps conservative at every horizon level);
-(ii) Lemma V's slice hypothesis folded as (H4); (iii) the universal
-quantifier: framed-mu form or per-level (H3) hypothesis (C-R5: the
-quantifier is q_{j+1}-loaded — a giant partial quotient sinks any fixed
-depth, so the all-levels form is irrationality-measure-framed).
-At statement time: full five-test kill battery re-run, census
-conventions in the statement, j = 3,4,5,6 boundary verbatim, then STAGE
-(door directory + evidence/depth_free/), completion radio at priority 7,
-`node finish`.
+- **Depth existence at every level** (bar 4's reading (b)): open, exactly
+  as filed — `depth_reach.md` reduces it to bounding runs of consecutive
+  partial quotients a_i <= 2 of log2 3 (level-free invariant
+  N_r = p_{r+1} - 3p_r - 21; admissible iff a_{r+1} >= 3; giant quotient
+  self-repairing). No claim it is provable.
+- **Bar 6** (mixed 2+1 rung): outside this cell's charge, untouched.
+- Reach beyond j = 27 is a floor; CF digits a_17..a_29 rest on the 32.1
+  reduction note's pinned list (tier 0), marked in the filed page.
+- The parent's STEER `4|T| = 125,729` figure: unreconciled, parent owns
+  (radioed `330F1427`); STEER item 2's Cond_3 inversion also radioed.
+- Binding margin honesty: the theorem's true headroom is a factor 1.5371
+  (F0.base, j = 11) — ~0.62 bits; A is forced at 4 of 5 levels (slack
+  only at j = 12). Any sharpening of (S1)/(S2) constants eats into this.
+- The door `_index.md` status line "Program priced: one close-or-kill
+  probe cell (`wms_depth_collapse`)…" predates this staging, goes stale
+  at node finish; pruning it is the parent's call (flagged in the
+  completion radio).
 
-Known calibration: (S1) residual 0.7769 bits at (r,j) = (11,13)
-(consecutive-ones CF region) vs CONVERGE's 0.5-bit measurement on its
-45-pair domain — both correct on their domains; the draft carries the
-reconciliation. F_2's j = 8 margin is 1.96x (under one bit of headroom):
-threshold triples are near-forced, never slack.
+## Pricing calibration (final)
 
-## Pricing calibration (for the next plan)
-
-32.1 actuals: PREPARE $0.92, SYNC $0.51, PLAN $4.02, ATTACK $18.58
-(priced $50 — codex-capped seat ran far under), CONVERGE $11.21 (priced
-$12), RESOLVE $18.29 (priced $6 — overran its line carrying the problem
-further: proved S1; per the attack-charge rule this is calibration, not
-defect), REVIEW+COMMIT remainder. Iteration total well under the $85
-cap; tranche $300 with ~$230 remaining at REVIEW — one full iteration
-plus wind-down comfortably inside cap minus reserve.
+32.2 actuals: PREPARE ~$1, SYNC ~$0.5, PLAN ~$4.5, ATTACK $16.80 (priced
+$35 — codex seat again ran far under), CONVERGE + RESOLVE within lines,
+REVIEW ~$10 (audit + filing + gates). Iteration inside the $85 cap;
+tranche $300 with roughly half unspent at finish — probe-cell ATTACK
+lines can be priced ~$20-25 against this codex profile.
 
 ## Process learnings
 
-- The whole-statement fidelity failure mode of record: the dossier's
-  move-definition was off by one from its own u_i formula and the
-  committed instrument convention — caught by CONVERGE, confirmed
-  independently twice. Statement conventions must be derived against
-  the instrument of record (`combined_frame.py`: `letters[s-1] += d;
-  letters[s] -= d`), never restated from memory.
-- The activity table's ATTACK rows carry no model field; the model that
-  served ATTACK is unrecoverable from the record (CONVERGE flagged for
-  the operator; carried in the parent radio traffic).
-- A first-draft driver that hardcoded the CF of log2(3) from memory was
-  wrong from index 18 on; the three-precision stability check caught it.
-  Never take the CF from memory — compute and pin it.
+- Statement conventions derive against the committed instrument
+  (`combined_frame.py`: `letters[s-1] += d; letters[s] -= d`), never
+  from memory (32.1's defect class; re-confirmed binding at 32.2 filing).
+- Never take the CF of log2 3 from memory or a remembered walk shape:
+  this REVIEW's own Stern-Brocot checker dropped a_1 (run-length
+  alignment when a_1 = 1 collapses the leading run) — caught by the
+  pinned q-list assert; the a_1 = 1 bracket (8 < 9) must be its own
+  exact step.
+- The activity schema carries no model field for detached seats; the
+  model that served ATTACK is unrecoverable from the record (radioed;
+  operator ledger item).
+- Manifest-driven filing works: exact old→new blocks + per-file digests
+  let the attached seat file mechanically with zero in-thread authoring.

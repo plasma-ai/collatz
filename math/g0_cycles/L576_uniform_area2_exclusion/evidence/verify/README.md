@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L576_uniform_area2_exclusion/evidence/verify/README
+title: L576 independent verification harness
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T09:47:37Z
+updated: 2026-07-30T09:47:37Z
+---
+
 # L576 independent verification harness
 
 These four legs were written from the frozen statement and definitions. They do
@@ -8,20 +18,20 @@ no harness verdict depends on floating-point arithmetic.
 Run from the repository root with the system CPython 3 interpreter:
 
 ```sh
-python3 harness/L576/finite_ground_truth.py
-python3 harness/L576/margin_splice.py
-python3 harness/L576/tail_interlocks.py
-python3 harness/L576/w2s_surface.py
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/finite_ground_truth.py
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/margin_splice.py
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/tail_interlocks.py
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/w2s_surface.py
 ```
 
 Each ordinary command prints `VERDICT=PASS` and exits 0 exactly when its stated
 checks pass. Each leg has a mathematical negative control:
 
 ```sh
-python3 harness/L576/finite_ground_truth.py --control bad-conductor
-python3 harness/L576/margin_splice.py --control weaken-49
-python3 harness/L576/tail_interlocks.py --control exponent-133
-python3 harness/L576/w2s_surface.py --control wrong-sign
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/finite_ground_truth.py --control bad-conductor
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/margin_splice.py --control weaken-49
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/tail_interlocks.py --control exponent-133
+python3 math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/w2s_surface.py --control wrong-sign
 ```
 
 The four controls respectively replace `D_4` by `1`, replace the SZ constant

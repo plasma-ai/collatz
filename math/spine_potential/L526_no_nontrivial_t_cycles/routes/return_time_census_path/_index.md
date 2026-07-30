@@ -90,13 +90,14 @@ stack is the pinning stack — and diverge at every gap.
    and the spawn is the front's MANAGE call.
    Delivered at candidate: L588 (open row, candidate dossier) is the
    frame, graded PASS against the repaired bar; its independent
-   verification is pool #2's row 3. The gap closes when that
-   verification survives — the pool's report returned a
-   statement-surface refutation (the unqualified descent-index
-   sentence; exact witness x = 1, outside the window) whose repair
-   shape is the explicit x > X_w frame the proof itself derives,
-   satisfied by every corner-window element; adjudication and repair
-   ride the L588 row.
+   verification (pool #2's row 3) returned a statement-surface
+   refutation — the unqualified descent-index sentence, exact witness
+   x = 1, outside the window — now REPAIRED in place with the
+   explicit x > X_w frame the proof itself derives, satisfied by
+   every corner-window element (the window sits entirely above
+   1.35 X_w). The keeper harness rides the row's `evidence/verify/`.
+   Remaining before this gap closes: pool #4 re-verification of the
+   repaired statement (the named verify debt on the L588 roadmap).
 7. **GAP r2 — the certified class-level computation (owner: the front
    that prices g1's purchases).** The class-level instrument now exists
    at candidate: the corner-prefix budget exclusion
@@ -148,12 +149,18 @@ stack is the pinning stack — and diverge at every gap.
    The price, bracketed rigorously from both sides (both ends exact
    word-DP computations, no growth fit): 2^56.15 <= census price <=
    2^64.44 in the bar's 3.5-per-exclusion currency (2^56.93 / 2^65.14
-   at the measured 6-odd-steps-per-deep-survivor rate); projected
-   interior from measured growth 2^59.7–2^62.6 (labelled projection —
-   the per-bit class-node growth DRIFTS upward, 1.79350 -> 1.82306
-   over h = 25..34, so no single fitted rate is a floor); optimum
+   at the measured 6-odd-steps-per-deep-survivor rate); the
+   previously projected interior 2^59.7–2^62.6 is INVALIDATED by the
+   adverse-selection correction (the census remainder is the
+   low-budget ascending integers, whose amortized marginal sweep cost
+   is 17.20 ± 0.05 odd steps at h = 70 — 4.92x the flat mean, at 250M
+   production samples with two calibration anchors reproducing filed
+   values), so the realistic finishing price sits near the rigorous
+   ceiling — the endpoints stand, the interior does not; optimum
    horizon ~ h = 70, set by the window width 2^72.345 independently of
-   the growth rate. The route's previously recorded 2^62.3 T-steps sits
+   the growth rate. Every remainder price on this ground is stated
+   conditionally on survival, never as flat-mean-times-count (the
+   corner_window door's second amendment carries the rule). The route's previously recorded 2^62.3 T-steps sits
    inside the bracket. Attribution: the rigorous ceiling uses prefix
    amortization of the plain descent census alone (the published
    recursion of V. Angeltveit, arXiv:2602.10466); the budget cut buys
@@ -169,11 +176,25 @@ stack is the pinning stack — and diverge at every gap.
    and at h >= 73 no residue class mod 2^h holds more than one window
    representative (2^73 exceeds the width 5998557454460927500058 =
    2^72.345), so the class recursion degenerates to the individual
-   sweep. Every finite-horizon run therefore ends with a live remainder
-   to sweep individually; the census's kill is the priced purchase
+   sweep — and that sweep is cheap exactly where the class is small:
+   the all-odd branch is CLOSED at every depth h >= 44 (every one of
+   the 340,978,513 window integers with v_2(n+1) >= 44 descends below
+   itself; two independent exhaustive implementations, zero
+   survivors — `evidence/allodd_deep_sweep/`, computational evidence,
+   the reduction a candidate proof), so no census run carries the
+   all-odd class in its live remainder above depth 43, and the wall
+   is a SHALLOW-depth wall whose cost doubles per level down
+   (~6e21/2^h members at depth h). The brick's conclusion is
+   untouched: the finite-horizon cost is dominated by the other
+   surviving classes, every finite-horizon run still ends with a live
+   remainder, the census's kill is the priced purchase
    above (rigorously between 2^56.15 and 2^64.44), and the operator
    decision it feeds is purchase-vs-integrality-route, not
-   theorem-vs-theorem. What remains above this map is exactly what
+   theorem-vs-theorem. Priced against the door's bar, the deep sweep
+   itself is a structural kill of the named wall and a price
+   NEGATIVE (~2^36 odd steps buying 2^30.15) — the wall is made of
+   the window's most expensive integers, and sweeping it is never a
+   purchase. What remains above this map is exactly what
    remains above its sibling — the conditional legs of links 3–4 — so
    the two maps rise or fall on the same held prefix while their kills
    are independent.
@@ -194,7 +215,18 @@ schedule-deviation lead]] carries the statement). The census tree is
 therefore critical, and the next ingredient must be integrality-grade:
 the divisibility Delta | b_A is not a prefix predicate at any depth
 (mod 3 it is fixed by the TRAILING even-step pattern), which is the
-sibling corner_integrality_path's g1, not this map's. Sharpening left
+sibling corner_integrality_path's g1, not this map's. Integrality-grade
+update: the fixed-conductor residue demand at the corner is x-free
+(b_A − S = Delta identically), so its whole power is counting —
+p ≈ 2^24.04 against an exhibited L575-admissible completion family of
+2^28 surjecting onto Z/p — and every enumerative fixed-conductor
+certificate is dominated at every depth (reach bound
+|R_k| ≤ 2^{72.345−k}, crossover k ≈ 48.3). The surviving shape on g1's
+residue half is a structural omission proof: a proof, not an
+enumeration, that the candidate-realizable reach misses the demanded
+residue
+([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+fixed_conductor_class_demands lead]]). Sharpening left
 on this map: (a) verify the uniformity certificate at deeper horizons
 (the h <= 34 endpoint sign-uniformity is the driver's own check, not an
 independent certificate); (b) the primary-source literature check on

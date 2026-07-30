@@ -44,6 +44,18 @@ empties the window under exactly the hypotheses the window already
 carries (L229's C2/C7/C8 + Theorem 21', quoted on the map's link 4).
 Full text: [_statement.md](_statement.md).
 
+**Conditional companion (binding on every remainder price).** The
+3.4956 mean is correct window-wide and OPTIMISTIC for the remainder
+of any sound class-level instrument: survivors are the low-budget
+ascending integers, and their amortized marginal cost is measured at
+12.63 odd steps at horizon 25 (3.61x), 14.84 at 40 (4.24x), and
+17.20 ± 0.05 at 70 (4.92x) — 250M exact-uniform samples, two
+calibration anchors reproducing this lead's mean at 0.4% and the
+census's exact horizon-25 survivor count at 1.1%. Any purchase
+comparison prices remainders conditionally on survival (the
+corner_window door's second amendment carries the rule and the
+corrected scores).
+
 **What it rests on.** The measured mean 3.4956 odd steps to first
 descent (evidence, deterministic); the exact live population
 2999134612042387894158
