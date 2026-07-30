@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-07-30T13:12:38Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -29,7 +29,9 @@ depth-free frame rule is proved at the whole close-or-kill horizon
 rule at j = 10..13, and bar item 4's conditional uniform selector
 with its proved size package; the exact base tables close
 j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
-named rung (two explicit one-parameter families); the magnitude-3
+named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
+adjacent carries coalesce to one binomial defect before the Wronskian;
+bar 7's audit outstanding); the magnitude-3
 partition is cycle-vacuous. Promoted from
 L576's area_r_staircase_cover lead; its research record is kept
 whole below.

@@ -21,7 +21,10 @@ Checks
   1  the letter law and the run law, brute-forced
      plus the repaired cell identity and predecessor regression witness
   2  the exact bound on s_2 given s_1 <= 26, and the general s_1 <= 74 bound
-  3  vacuity: Theorem G needs s_2 >= 150 > 114 -- no candidate can satisfy it
+  3  vacuity: exact Theorem-G (G2) forces s_2 >= 139 > 114; the uniform
+     sufficient staircase starts at P_2 = 150 (s_2 = 139 attains at J = 2;
+     s_2 = 138 fails even at the bracket's lower endpoint) -- no candidate
+     can satisfy it
   4  what survives: the candidate-relevant part of M92+-SC is r <= 114, killed
      by the conductor prime alone (the tail argument needs r >= 145)
 Exits 0 iff every check passes.

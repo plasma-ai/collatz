@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/README
+title: L574 independent verifier
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
 # L574 independent verifier
 
 This harness audits claim L574 at frozen commit
@@ -7,14 +17,14 @@ author module.
 Run the independent mathematical legs:
 
 ```sh
-python3 harness/L574/main.py --repo-root . \
+python3 math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py --repo-root . \
   --out-dir /tmp/l574-independent
 ```
 
 Run the same legs and demonstrate every planted negative control:
 
 ```sh
-python3 harness/L574/main.py --repo-root . \
+python3 math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py --repo-root . \
   --out-dir /tmp/l574-controls --controls
 ```
 
@@ -22,8 +32,8 @@ Exhibit the frozen numerical-sentence refutation and its one-token repaired
 control:
 
 ```sh
-python3 harness/L574/statement_surface_attack.py --repo-root .
-python3 harness/L574/statement_surface_attack.py --repo-root . --controls
+python3 math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/statement_surface_attack.py --repo-root .
+python3 math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/statement_surface_attack.py --repo-root . --controls
 ```
 
 Leg A brackets `T` with correctly-rounded Decimal logarithms/exponentials,

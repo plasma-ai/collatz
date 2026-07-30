@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L618_depth_m_collapse_identity/evidence/verify/README
+title: L618 independent verifier
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
 # L618 independent verifier
 
 This harness audits claim L618 at frozen commit
@@ -7,14 +17,14 @@ import no author code.
 Run all real legs, including a fresh reproduction of the frozen author evidence:
 
 ```sh
-python3 harness/L618/main.py --repo-root . \
+python3 math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/main.py --repo-root . \
   --out-dir /tmp/l618-independent
 ```
 
 Run the same legs and demonstrate every planted negative control:
 
 ```sh
-python3 harness/L618/main.py --repo-root . \
+python3 math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/main.py --repo-root . \
   --out-dir /tmp/l618-controls --controls
 ```
 
@@ -43,3 +53,10 @@ weight, the monomial inventory in both directions, universal coprimality, the
 All loops have fixed input bounds. Standard library only; typical runtime is
 under three minutes, dominated by 91 exact Stein-gcd comparisons and the
 16.8-million-bit `j=14` construction.
+
+Post-adjudication note (owning front): the surface attack grades the
+FROZEN pin `cc80536b`, where L337 was a declared load-bearing tier-0
+import and `depends_on` omitted L372 — it correctly KEEPS FIRING there
+forever. The working-tree dossier was repaired by self-containment
+(N2/N6 proved in-dossier, `depends_on: [L372, L375]`); the repaired
+tree is graded by the next pool's fresh instrument, never by this pin.

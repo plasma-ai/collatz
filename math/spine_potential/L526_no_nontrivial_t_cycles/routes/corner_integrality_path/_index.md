@@ -166,11 +166,16 @@ navigation, never standing.
    UC_mS is the entire cost of raising the seam count, so the
    r >= 3 door question is where this gap's "every m > 92 at
    once" pressure goes next. The area-3 side's engine (the depth-m
-   collapse identity L618 + the UC_mS pose) is at sea on that door
-   with a priced cell; the Delta-consumption side's first
+   collapse identity L618 + the UC_mS pose) has returned its first
+   products on that door: the frame rule at the whole close-or-kill
+   horizon and the mixed 2+1 rung (Theorem M21-X, the door's bar
+   item 6) both stand at candidate, bar-7 audits outstanding, and the
+   adjacent-support generalization is a filed lead; the
+   Delta-consumption side's first
    uniform-in-m probe (one_defect_uck_rung) is at sea as a second
    probe cell. The surviving frontier re-aims at the
-   area-3 mixed strata and the
+   area-3 NON-adjacent three-unit stratum, the depth-existence
+   residue, and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
    s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is
