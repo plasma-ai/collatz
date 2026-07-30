@@ -266,3 +266,30 @@ observed burn, min 4 whole iterations (sponsor directive 301335FA).
   leaf crew (~$400, 3.5's plan writes the command — see Spawn material);
   docket #2's steward at first post-mint MANAGE. Reserve discipline: an
   integration iteration stays in hand before any spawn wave.
+
+## Subtree observations (PREPARE 3.5)
+
+- **Id escalation E9489F00 ANSWERED (root radio B0B4C049): L591–L592
+  granted** against the 8-item queue's head (items 1–2: the
+  linear_forms_import_row mint, the moving-threshold law); the next 6 of
+  my 8 are promised first-in-line when the captain grants the root's
+  fresh block L593–L612 (root ask E8FF75A4, P8). The mint wave is
+  therefore FUNDED for two claims — verify_docket_2's trigger (first
+  post-mint MANAGE) is now reachable this iteration. Radio-me tripwire
+  in the grant's terms: any repair touching L577(C)'s max entries or
+  (D)'s hop form re-opens the root's chain base — radio the root in the
+  same iteration. Root's next PLAN reads my repair specs before pricing
+  its own pooled pass (reset_toll_ceiling + even_bank_ledger_cap).
+- **Scout: ACTIVE, on-track, mid-iteration (run 19)** — only internal
+  node state committed (prepare-orientation config/leads marks); NOT
+  merged at 3.5 (no product; skip per the mid-iteration rule). Registry
+  live: cap $1,150, last activity minutes old. Its committed tranche
+  arithmetic reads the stale pre-3.4 cap ($850 — it planned "two full
+  iterations + fan-out" on $424.7 plannable, understating by the $300
+  bump); correct at SYNC steering, no defect. Orientation otherwise
+  exact: steered survey B66DEA42 first (blocking S-unit novelty pass,
+  sharpened by L580's source repair), burst gap next; marked
+  sparse_recurrence_repose MOOT (map-of-record closure); knows the
+  import-row mint was id-blocked — the B0B4C049 grant unblocks it.
+- **Sparse + verify_clearance_chain: retired-quiet confirmed** (zero
+  new commits on both branches at 3.5 — steady state).
