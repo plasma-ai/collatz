@@ -4,13 +4,14 @@ desc: |
   Tier-0 record: TIF* holds outright on the eventually-periodic
   parity-word class, with no H1 hypothesis -- the divergent regime
   forces the 2-adic seed to be a NEGATIVE rational, which never
-  terminates. Hence every TIF* counterexample word is aperiodic, and
-  L568's exact-rational currency is empty on the class.
+  terminates. Hence every TIF* counterexample word is aperiodic.
+  The former exact-rational disjointness claim is false; the converse
+  rational-to-periodic implication is an open Periodicity Conjecture.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-30T21:18:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif
@@ -21,13 +22,33 @@ updated: 2026-07-30T13:27:09Z
 several depths, DIV* iff 3^k > 2^p measured on six periodic words,
 nu < 0 with nonzero high-band bits, the eventually-periodic formula
 matched against the raw residue in 24 cases, and the bridge lead's
-gcd-23 witness confirmed outside the DIV* class, with a
-one-mutation scratch-copy audit.
+gcd-23 witness confirmed outside the DIV* class, the one-way
+implication isolated, and the exact 1110 overlap witness checked,
+with a three-mutation scratch-copy audit.
 
 ***
 
 **Status: open; tier 0 throughout.** The mathematics below is classical;
 what is recorded here is its consequence for this corpus's tape route.
+
+## Independent grading fold
+
+This repair folds the independent verifier ruling at frozen pin
+`89da162e0e860cd1f33198fa0d9eb0bb927b322a`
+(`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`,
+report commit `1703e424`). The audit independently reconstructed the
+periodic formulas and the structured-weld consequence rather than trusting
+the package's evidence output; its subscription table was empty, its inbox
+remained sealed at 0/0, and it read committed-byte archives. It preserved
+(1)--(3), the eventual-periodic
+TIF* theorem, and the aperiodicity of every TIF* counterexample. It refuted
+the advertised exact-rational disjointness: only eventual periodicity
+implies rationality here, while the reverse implication is the open
+Periodicity Conjecture. The exact witness below also directly refutes bare
+disjointness. This section records a candidate repair only, not a tier
+promotion. Parts (1)--(2) are self-contained. Part (3) is proved directly
+below; L601 names the same digit criterion but is not a premise, and its
+tier-0 status therefore carries no dependency load.
 
 ## Statement
 
@@ -61,29 +82,47 @@ prefix, the cylinder identity `2^Lx_L = 3^{O_L}ν + C_L` and
 `x_L = −C_p/D` give the displayed formula. `C_p > 0` for a nonzero period
 and `C_L ≥ 0`, so `ν < 0`.
 
-(3) is L601's card, cited not re-proved. ∎
+For (3), finite binary support in \(\mathbb Z_2\) is literally a finite sum
+of nonnegative powers of two, hence a nonnegative ordinary integer.
+Conversely every nonnegative integer has finite binary support. A negative
+rational 2-adic integer cannot be a nonnegative integer, so its expansion
+does not terminate. This is also L601's named digit criterion, but the
+argument here is self-contained. ∎
 
 ## Consequence for the structured-numerator weld
 
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s currency is
-the 2-adic expansion of an **exact rational** `−b/D`; a word's tape is
-such a rational exactly when the word is eventually periodic. By the
-statement above, the `DIV* ∧ H1` class contains **no** eventually
-periodic word. So L568's exact vocabulary and L601's target word class
-are **disjoint**: no TIF* word's tape is literally an L568 coset object.
-Only per-rung truncations can be — and
-[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]
-shows truncations carry no information. The two records close the weld
-obligation from both sides.
+the 2-adic expansion of an **exact rational** `−b/D`. Eventually periodic
+parity words have rational tapes, but the converse is not available: for
+the parity-vector conjugacy it is precisely the still-open
+Bernstein--Lagarias Periodicity Conjecture (the reverse implication in
+[[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|the conjugacy dictionary]]).
+Thus the previous claimed equivalence and route closure do not follow.
+
+Bare disjointness is false even before that open bridge is considered.
+For the purely periodic word with period `1110`,
+
+    k = 3,  p = 4,  C_p = 19,  D = 3^3 - 2^4 = 11,
+    ν = -19/11.
+
+This is an exact rational and, by (1)--(3), has infinitely many nonzero
+binary digits and satisfies TIF*. Exact-rational tapes and TIF*-satisfying
+tapes therefore overlap. The valid narrower conclusion is only this:
+eventually periodic words cannot be TIF* counterexamples. Conditional on
+the open rational-to-eventually-periodic implication, the same exclusion
+would hold for every rational parity seed in the divergent regime. No
+unconditional L568 weld is obtained.
 
 ## Classical-contact embargo
 
-The classification of eventually periodic parity vectors by rational
+The implication from eventually periodic parity vectors to rational
 2-adic points, and the sign argument that the divergent regime yields a
-negative fixed point, is classical (Lagarias 1985; Bernstein 1994;
+negative fixed point, are classical (Lagarias 1985; Bernstein 1994;
 Bernstein–Lagarias 1996). **No novelty is claimed for (1)–(3).** The
-corpus-local content is the disjointness consequence, which the tape
-route needed and did not have.
+reverse rational-to-periodic implication must not be imported as
+classical: it is open. The corpus-local contribution here is the repaired
+dependency statement and exact counterexample to the former disjointness
+claim.
 
 ## Kill tests
 
@@ -93,17 +132,21 @@ route needed and did not have.
 2. **Creature:** objects are `C_p`, `C_L`, `D = 3^k − 2^p`, `ν` — live
    carriers of L601 and L337; no new creature.
 3. **Scope:** the record excludes eventually periodic words from the
-   TIF* class. It does **not** bound anything on the aperiodic class,
-   and it must never be cited as progress toward TIF* itself.
+   TIF*-*counterexample* class. It does **not** exclude them from TIF*
+   (indeed it proves they satisfy it), does not bound anything on the
+   aperiodic class, and must never be cited as progress toward TIF* itself
+   or as an unconditional exact-rational classification.
 
 ## Evidence
 
-`evidence/main.py` runs `periodic_tif.py` beside it (5 exit-determining
+`evidence/main.py` runs `periodic_tif.py` and `consequence_check.py`
+beside it (8 exit-determining
 checks: the periodic-point formula as an exact 2-adic identity at depths
 through 80 bits, `DIV* ⟺ 3^k > 2^p` on six periodic words, `ν < 0` with a
 nonzero bit in every high band checked, the eventually-periodic formula
 against the raw residue in 24 prefix cases, and the bridge lead's gcd-23
 witness word confirmed **outside** the `DIV*` class —
-`P_N(1+S_N) = 0.0098`, flat). `evidence/mutation_audit.py` plants a
-wrong-sign conductor on a scratch copy and requires it to exit nonzero at
-the named check.
+`P_N(1+S_N) = 0.0098`, flat), the one-way implication truth table, and
+the exact `1110` overlap witness. `evidence/mutation_audit.py` plants a
+wrong-sign conductor, reverses the implication, and corrupts `C_p` on
+scratch copies; each must exit nonzero at its named check.

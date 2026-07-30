@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Evidence leg for the eventually_periodic_tif lead (tier 0).
 
-Runs the independent checker `periodic_tif.py` beside this driver and
-requires it to exit 0 with `RESULT PASS`, zero failures, at least the recorded
+Runs the independent checkers `periodic_tif.py` and `consequence_check.py`
+beside this driver and requires each to exit 0 with `RESULT PASS`, zero failures, at least the recorded
 number of named checks, and every required named check present.
 Exit-determining: any missing PASS, any FAIL line, any nonzero child exit, or
 a check count below the recorded floor makes this driver exit nonzero.
@@ -34,6 +34,14 @@ MODULES: dict[str, tuple[int, tuple[str, ...]]] = {
             "N1(iii) divergent-regime periodic words have nu < 0",
             "N1(iv) eventually periodic",
             "N1(v) the gcd-23 witness word fails DIV*",
+        ),
+    ),
+    "consequence_check.py": (
+        3,
+        (
+            "B1 the proved implication E=>R does not supply",
+            "B2 pure period 1110 has the exact rational tape",
+            "B3 the exact-rational 1110 tape also satisfies",
         ),
     ),
 }

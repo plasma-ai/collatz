@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T16:07:06Z
+updated: 2026-07-30T21:18:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -48,8 +48,9 @@ identity.
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
 parity-word class, with no H1 hypothesis -- the divergent regime
 forces the 2-adic seed to be a NEGATIVE rational, which never
-terminates. Hence every TIF* counterexample word is aperiodic, and
-L568's exact-rational currency is empty on the class.
+terminates. Hence every TIF* counterexample word is aperiodic.
+The former exact-rational disjointness claim is false; the converse
+rational-to-periodic implication is an open Periodicity Conjecture.
 
 [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
 clearance face Q = 5d) pays from the mantissa bank — per hop
@@ -203,14 +204,13 @@ rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy/]]: Tier-0 obstruction record: the TAPE bridge's canonical numerator is
-an equidistributed bijective image of the parity prefix, so its
-residue modulo the S-unit conductor carries no word structure. Any
-weld of the tape into L568's coset family is vacuous (free lift) or
-false (canonical lift) unless its lift rule reads the tape TAIL; the
-family-uniform band-forcing route from L568's missing bound is dead
-the same way; and the bridge's rung-numerator family is a bijective
-re-encoding of nu(w), so no bridge-internal coordinate can help.
-Closes the structured-numerator obligation as posed.
+an equidistributed bijective image of the parity prefix. The
+existential weld is vacuous, the canonical weld is false, and the
+lift-freedom theorem closes the prefix-determined rule axis (every
+predicate realizable; height budget H < D is the priced reopening).
+The band-run obstruction survives with its sheets re-attributed via
+the zero-run sign lemma, and the band-vacuity theorem reclassifies
+the band route as a restatement of L527 on the integer slice.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
