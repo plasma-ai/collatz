@@ -315,3 +315,90 @@ updated: 2026-07-29T23:05:30Z
       { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
         git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
           | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+
+## 20.5
+
+- **Model stamp:** claude-fable-5 (Fable 5), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T01:41:07Z
+- **Central product:** the Lot 5 (windowed table) product sections of
+  `REPORT.md` on this node's seed — the independently recomputed 18-row
+  anchored windowed rung/sign minima table — plus the preserved harness
+  `harness/lot5_windowed_table/` (two disjoint generators, convention
+  ledger, two dual-reading tables, mutation controls, consistency riders).
+- **Verdict:** SURVIVED — not refuted by this pass.
+- **Reason:** Contract check passes clause by clause: the six mandated
+  Lot 5 sections (the sixth is `— product`, correctly carrying the
+  commissioned table instead of a verdict word — the contract pins verdict
+  words to lots 1–4 only, and the report has exactly four
+  `refuted-as-stated` lines, zero in the Lot 5 range); the REPORT.md diff
+  is 299 pure insertions, so lots 1–4 verdict-bearing bytes are untouched
+  and only the shared `## Independence` (now carrying the fifth
+  continuation's four isolation results and the still-empty inbox UUID
+  log) and `## Harness index` (lot 5 bootstrap + exact aggregate rerun +
+  rider commands) grew; the dependency section's live read verified at
+  this seat (`git show main.collatz.g2p:math/lemmas.md`, parent still
+  `dc7eab8c`, L568 `proved` tier 0 with card `depends_on: [L545]`, L545
+  `proved` tier 0, no in-flight state requiring a dual reading). All
+  verdict-bearing computation reproduced fresh at this seat: a FRESH
+  `git archive` extraction of the pin (64 files) into `tmp/audit/` and a
+  FRESH venv ran the exact README aggregate command and printed
+  `LOT5_AGGREGATE PASS` with byte-identical leg tables at the report's
+  stated SHA-256 (`0a54b76d...`), the b1 dual reading at `d382f390...`,
+  the convention ledger at `e638448e...`, and all three mutation controls
+  firing at the exact values the report quotes (deep anchor
+  `a0+1` -> minimum/witness change + broken anchor congruence;
+  `(27,17),-` five-to-four-offset boundary `33363@4` -> `319433@0`;
+  `(19,12)` sign flip `1@370` -> `11@820`). INDEPENDENT recomputation at
+  this seat, code written fresh at audit (not the harness's), reproduced
+  ALL 16 nonempty rows exactly — minima, earliest witnesses, and chain
+  counts — and verified every witness congruence
+  `m == sign * D_prev^{-1} * 2^t (mod D)`; periods 4/12/1705 at the small
+  rungs confirm the full-cycle truncation convention. Convention pins
+  verified against frozen bytes directly: the step-error chain
+  `+1,-1,-139,+13,-7153,-7153,-7153,420491770248316829` re-derived
+  exactly (forcing the degenerate first rung `(3,2)`, correcting the
+  PLAN's `(2,1)` guess — EXECUTE re-derived rather than trusted, as
+  briefed); the frozen `descend_to_base_sampling` route's worked
+  instances (`1@370` planted head at `(19,12)`; `33363@4` for the
+  `(27,17)` minus five-offset window) match the product table and the
+  boundary control verbatim; window length 2e5 and the
+  doubling/halving orientation split are quoted from the frozen
+  `window_zone_localization` lead; the chain-head rule (odd elements
+  below D/2, one per maximal run) instantiates the statement's EXACTNESS
+  clause; the five disclosed interpretation ambiguities are preserved
+  machine-readably in `convention_ledger.json` with both dual-reading
+  tables committed beside the primary. The two legs are structurally
+  disjoint by code inspection at this seat: leg A walks forward by
+  `x -> 2x mod D` from the offset-0 anchor with early period stop; leg B
+  jumps to exponent 199999 by modular powering and walks the whole
+  interval backward via the unique predecessor halving map — different
+  direction, transition primitive, and stopping rule; both also differ
+  from the retained author routes (bounded carry-quotient transport scan;
+  planted-value census). The completion requirement's product shape is
+  met: machine-readable CSV, one row per rung/sign with rung, sign,
+  window offset, minimum, and per-prime witness exponents (`2^t 3^0`),
+  the two degenerate `D=1` rows explicit and empty, and the report's
+  inline table equal to the CSV (verified independently row by row at
+  this seat; CSV SHA-256 re-hashed and matching). No report-killer found:
+  no claimed-but-unexhibited attack (every count, hash, and control value
+  reproduced); no pass-regardless leg (controls fire, failing inputs
+  named in the README, and the audit's own independent implementation
+  agrees on all 32 minima/witness cells). The consistency rider's scope
+  finding (the full-period divisor sieve does not transplant to a fixed
+  window: `39/3 = 13` lands at offset 202742, outside `[0,200000)`)
+  reproduces from the preserved JSON and is honestly fenced in the
+  report. No out-of-fence writes: `git status` shows only this node's
+  seed tree; `math/`, `wiki/`, `helm/` untouched.
+- **Label corrections:** none needed — the report's labels match its
+  evidence; the product asserts no consumer-window constant, no
+  index-family exhaustiveness, and no claim verdict, exactly as the
+  frozen door and the commissioning mission scope it.
+- **Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-input hash: no tracked corpus diff, and every untracked file
+  sits under the excluded node tree — the corpus surface is untouched).
+  Exact command run:
+
+      export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1" && cd "$(git rev-parse --show-toplevel)" &&
+      { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
+        git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
+          | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin

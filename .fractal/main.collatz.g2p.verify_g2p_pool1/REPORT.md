@@ -44,6 +44,15 @@
   `util/gibbs_certificate.py`).  The organizing `leads/_index.md` and its two
   lead cards were read only to confirm that SBC and the departure-chain naming
   remain outside the frozen claim.
+- **Frozen Lot 5 paths read:** the complete committed trees
+  `math/g2_divergence/L568_coset_minimum_reduction/` and
+  `math/g2_divergence/L419_coset_minimum_reduction/` (including each
+  `_index.md`, door, lead, route, and evidence file), plus
+  `math/g0_cycles/L337_necklace_gcd_package/_index.md`,
+  `math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md`, and
+  `math/g2_divergence/_index.md`.  The complete extraction contains 64 files;
+  its per-file SHA-256 manifest is
+  `tmp/execute/lot5_artifact_sha256.txt`.
 
 All claim and dependency bytes were obtained by `git archive` from the pin.
 No `math/` working-tree copy was used.
@@ -111,6 +120,20 @@ normalized frozen card and seeded Lot 4 statement had identical SHA-256
 PREPARE and EXECUTE subscription listings were both `[]`; inbox metadata was
 also `[]` (zero total), so the inbox UUID log remains empty and no message body
 was opened.
+
+The Lot 5 continuation repeated the four isolation checks once more.  At
+PREPARE, `git status --porcelain` printed nothing, there was no `MERGE_HEAD`,
+and the merge log was empty.  The merge-base again printed
+`f372071c8d662b6387106d16d5453362d52dcf81`; the pin resolved; the five-lot
+archive inventory again contained 114 entries; and
+`git diff --stat f372071c8d662b6387106d16d5453362d52dcf81..HEAD -- math wiki
+helm lean tools` printed nothing.  EXECUTE made two fresh Lot-5-only
+extractions from that pin.  The first contained 64 files with a complete
+SHA-256 manifest; the second was used for the aggregate rerun, independently
+of the first extraction.  PREPARE and EXECUTE subscription listings were both
+`[]`, and both inbox metadata listings were `[]` (zero total).  The inbox UUID
+log therefore remains empty; no message body was opened and no subscription
+was added.
 
 ## Lot 1 (L581) — restatement
 
@@ -955,6 +978,231 @@ quantify \(j\in\mathbb Z_{\ge1}\).  Clauses (a), (d), (f), the plus-side
 content of (b),(c),(g), and the corrected core of (e) survived the independent
 attacks.
 
+## Lot 5 (windowed table) — restatement
+
+The frozen specification is the `windowed_table_pass` door under L568,
+together with L568's exactness and recursive-domain clauses.  For the
+nine-rung transport spine
+\[
+(A_k,K_k)=(3,2),(5,3),(8,5),(19,12),(27,17),(46,29),
+(65,41),(84,53),(149,94),
+\]
+put \(D_k=|2^{A_k}-3^{K_k}|\).  At each nondegenerate rung and sign
+\(\sigma\in\{+1,-1\}\), the primary anchored row uses
+\[
+ a_{k,\sigma}\equiv \sigma D_{k-1}^{-1}\pmod {D_k},\qquad
+ x_{k,\sigma}(t)=[a_{k,\sigma}2^t]_{D_k},
+ \qquad 0\le t<200000,
+\]
+where brackets mean the representative in \((0,D_k)\).  A chain head is
+retained exactly when \(x_{k,\sigma}(t)\) is odd and
+\(2x_{k,\sigma}(t)<D_k\); repeated heads are deduplicated.  The row minimum is
+the least retained head, with the earliest exponent \(t\) as witness.  If the
+doubling period closes before 200000, only its first traversal is retained.
+For \(D_1=1\), the unit section is empty and both sign rows are explicit empty
+rows.
+
+This interpretation is pinned as follows, all from the frozen archive.
+
+- L568 `_index.md:36-53` identifies maximal runs with “run-closing odd coset
+  elements,” specifies them as the odd elements below \(D/2\), and gives the
+  rung anchor family \(\pm3^bD_{k-1}^{-1}\langle2\rangle\).
+- L568 `evidence/main.py:200-216` instantiates the finite identity leg at
+  \(b=0\), namely the two anchors \(\pm D_{k-1}^{-1}\).
+- L568 `leads/window_zone_localization/_index.md:22-47` records length
+  \(2\cdot10^5\), explicitly distinguishes doubling from halving offsets, and
+  says that the consumer-window anchors are still unidentified.
+- L568 `routes/descend_to_base_sampling/_index.md:24-39` fixes the worked
+  doubling orientation by locating \(1\) at offset \(370\) for \((19,12)\).
+  The equivalent halving orientation places that same point at offset \(1335\).
+
+The exact step-error chain in the frozen route forces the displayed spine:
+\((3,2)\), not \((2,1)\), is its unit-conductor first rung.  The frozen
+alternate route that lists ten approximants and omits \((5,3)\) is not used.
+The machine-readable interpretation record, including both conflicts, is
+`harness/lot5_windowed_table/convention_ledger.json`.
+
+## Lot 5 (windowed table) — checklist
+
+1. **Almost-all versus all:** not applicable.  The product is an exhaustive
+   calculation on 18 explicitly listed finite rows, not an asymptotic claim.
+2. **Termination-presupposing induction:** not applicable.  Both legs have the
+   command-line bound 200000; the forward leg may stop only after detecting a
+   repeated unit state, while the reverse leg always performs the whole bounded
+   traversal.
+3. **Probabilistic or averaging proof:** absent.  Every reported cell is
+   obtained by exact modular arithmetic; the Poisson-scale comment in the
+   frozen lead is not used.
+4. **Circular Collatz-equivalent premise:** not applicable.  The computation is
+   a finite unit-group enumeration.
+5. **Dropped exceptional set:** not applicable; no density or exceptional-set
+   statement is made.
+6. **2-adic conjugacy misuse:** checked rather than assumed.  Doubling and
+   digit-stream halving are different offset orientations; their two tables
+   differ in 15 of 18 rows and are preserved separately.
+7. **Finite verification overreach:** fenced.  The table establishes only the
+   displayed rungs, signs, \(b=0\) anchors, and offset interval; it supplies no
+   all-conductor or growing-window bound.
+8. **Relaxed-system convergence:** not applicable; no relaxation or limiting
+   system enters.
+9. **Model-class transport:** not applicable.  No syntactic extension or model
+   classification is asserted.
+10. **Infinite-family uniformity:** absent.  Constants retain their rung and
+    window dependence.
+11. **Consequence surface:** checked.  Neither the unresolved
+    consumer-window identification nor the full index-carrying family is
+    inferred from this anchored table; the full-period divisor sieve is also
+    not transported to the finite window.
+12. **Sequence inventory:** explicit: nine displayed rungs, two signs,
+    \(b=0\), and offsets \(0\le t<200000\), with full-cycle truncation only
+    after exact period detection.
+13. **Reproducibility:** a second fresh `git archive` extraction and fresh
+    output directory produced two byte-identical tables and printed
+    `LOT5_AGGREGATE PASS`; the common SHA-256 is
+    `0a54b76dee8e9d2e541540b56c2757ad07b8fb58300a670d391c037e9684b126`.
+14. **Claim-standing words:** not applicable to this commissioned
+    computational product; lots 1--4 alone receive claim verdicts.
+15. **Certified brackets:** not applicable.  There are no floating-point
+    brackets, iteration-derived enclosures, or cap artifacts.
+16. **Falsifiable harness legs:** present.  Anchor, last-offset, and sign
+    mutations all change an exact output or break the witness congruence.
+
+## Lot 5 (windowed table) — weakest steps
+
+1. **Rung inventory.**  The frozen prose says “nine rungs” but does not put
+   their complete list in L568's statement.  Re-deriving the frozen step
+   identities gives signed errors
+   \(1,-1,-139,13,-7153,-7153,-7153,420491770248316829\), which selects the
+   nine-rung spine in the restatement.  A separately retained ten-rung route
+   is incompatible with that eight-step inventory.  The product therefore
+   names, rather than hides, the selected inventory.
+2. **Offset orientation.**  The rational digit recurrence walks by modular
+   halving, while the worked window functional and the \(1@370\) example walk
+   by doubling.  These are inverse orientations, not equal finite windows.
+   The primary table follows the worked doubling offsets; the independently
+   generated halving-oriented table is preserved at
+   `harness/lot5_windowed_table/alternative_halving.csv`.
+3. **Anchor family.**  The general transport form contains \(3^b\), whereas
+   the frozen finite identity leg fixes \(b=0\).  At \((149,94)\), the frozen
+   route records two \(\langle2\rangle\)-classes per sign indexed by \(b\bmod
+   2\).  Thus an 18-row sign/rung table cannot itself be the exhaustive
+   index-carrying family.  The present product is explicitly the anchored
+   \(b=0\) slice; `indexed_b1_alternative.csv` records the other inexpensive
+   reading, and no consumer-window identification is claimed.
+
+## Lot 5 (windowed table) — strongest attack
+
+Leg A starts at the exact anchor and enumerates
+\(x\mapsto2x\bmod D\) in increasing exponent order, terminating at a detected
+period or the explicit window end.  Leg B jumps directly to exponent 199999
+by modular powering and walks exponents downward using the unique section
+predecessor
+\[
+x\longmapsto\begin{cases}x/2,&x\ {\rm even},\\(x+D)/2,&x\ {\rm odd}.
+\end{cases}
+\]
+It scans the full interval and resolves the earliest witness while moving
+backward.  The legs share only the re-derived rung input and CSV schema: their
+directions, state transitions, loop termination, and minimum-selection code
+are different.  They emitted byte-identical 18-row CSV files.
+
+Three attacks demonstrate that agreement is not tautological.
+
+- Adding \(1\) to the deepest \(+\) anchor changes
+  \(5130111581206483321944110452938511917@108286\) to
+  \(38670678345764250768615151470437896385@13929\), and the mutated witness
+  fails the \(b=0\) anchor congruence.
+- For \((27,17)\), sign \(-\), the five-offset window has \(33363@4\);
+  shortening it to four offsets gives \(319433@0\).
+- At \((19,12)\), changing \(+\) to \(-\) changes the full-period result from
+  \(1@370\) to \(11@820\).
+
+The exact control record is
+`harness/lot5_windowed_table/mutation_results.json`.  The retained author
+computations do not enumerate this object by either verifier primitive: the
+table-like transport leg scans bounded carry quotients, and the planted route
+tests a planted-value census.  The reproduction is therefore structurally
+disjoint from both.
+
+The finite consistency rider also caught the exact scope boundary of the
+full-period divisor sieve.  At \(D=5077565\), the plus-window minimum is
+\(39@143853\), yet \(3\mid39\) and
+\(3=2^{942251}\pmod D\).  Dividing gives \(13\) in the same target coset, but
+its target offset is \(202742\), outside \([0,200000)\).  Thus the frozen
+full-period sieve cannot be used to prune a fixed window without carrying the
+offset translation; the table generator does not make that invalid pruning.
+
+For the scale rider, the exact values \(mW/D\) at deep rungs are:
+
+- rung 5: plus \(1560000/1015513\); minus \(4040000/1015513\);
+- rung 6: plus \(2042811400000/1738366812781\); minus
+  \(3868859000000/1738366812781\);
+- rung 7: plus \(711018613183400000/420491770248316829\); minus
+  \(491144956386200000/420491770248316829\);
+- rung 8: plus
+  \(39819419521698545000000/40432553845953101497907\); minus
+  \(100410310742824235400000/40432553845953101497907\);
+- rung 9: plus
+  \(1026022316241296664388822090587702383400000/
+  6658797337875234031939788887132653648015943\); minus
+  \(3112792385102206243316031162791291764200000/
+  6658797337875234031939788887132653648015943\).
+
+These are exact diagnostics, not a Poisson or probability claim.  The
+machine-readable calculation is
+`harness/lot5_windowed_table/consistency_riders.json`, SHA-256
+`c2ea5f2760edfd3d4bed016219c25851b9ce8f0fa3230dfce800200bf02e92b9`.
+
+## Lot 5 (windowed table) — dependency check
+
+At filing time,
+`git show main.collatz.g2p:math/lemmas.md` read parent commit
+`dc7eab8c759a9aad567565a1301e03056373abae`.  Its exact rows list L568 as
+`proved`, tier 0, and the live L568 card has `depends_on: [L545]`; L545 is
+likewise listed `proved`, tier 0, with `depends_on: []`.
+
+This product does not consume L545's kernel assertions.  It treats L568 as the
+definition of the finite object under recomputation and checks every used
+identity directly in integer arithmetic.  Consequently L545 is not a premise
+of the table.  Conversely, this finite product neither verifies L568's whole
+reduction nor repairs the standing of its load-bearing tier-0 dependency.
+There was no in-flight ledger state requiring a second reading.
+
+## Lot 5 (windowed table) — product
+
+The table below is the requested anchored \(b=0\), doubling-offset product.
+Each nonempty witness means \(2^t3^0\); the window offset is zero and the
+nominal window is \([0,200000)\) in every row.
+
+| rung \((A,K)\) | sign | window offset | minimum | witness exponents |
+| --- | ---: | ---: | ---: | --- |
+| 1 \((3,2)\) | \(+1\) | 0 | empty | no unit residues (\(D=1\)) |
+| 1 \((3,2)\) | \(-1\) | 0 | empty | no unit residues (\(D=1\)) |
+| 2 \((5,3)\) | \(+1\) | 0 | 1 | \(2^0 3^0\) |
+| 2 \((5,3)\) | \(-1\) | 0 | 1 | \(2^2 3^0\) |
+| 3 \((8,5)\) | \(+1\) | 0 | 1 | \(2^9 3^0\) |
+| 3 \((8,5)\) | \(-1\) | 0 | 1 | \(2^3 3^0\) |
+| 4 \((19,12)\) | \(+1\) | 0 | 1 | \(2^{370}3^0\) |
+| 4 \((19,12)\) | \(-1\) | 0 | 11 | \(2^{820}3^0\) |
+| 5 \((27,17)\) | \(+1\) | 0 | 39 | \(2^{143853}3^0\) |
+| 5 \((27,17)\) | \(-1\) | 0 | 101 | \(2^{191353}3^0\) |
+| 6 \((46,29)\) | \(+1\) | 0 | 10214057 | \(2^{63905}3^0\) |
+| 6 \((46,29)\) | \(-1\) | 0 | 19344295 | \(2^{71736}3^0\) |
+| 7 \((65,41)\) | \(+1\) | 0 | 3555093065917 | \(2^{194712}3^0\) |
+| 7 \((65,41)\) | \(-1\) | 0 | 2455724781931 | \(2^{55079}3^0\) |
+| 8 \((84,53)\) | \(+1\) | 0 | 199097097608492725 | \(2^{51809}3^0\) |
+| 8 \((84,53)\) | \(-1\) | 0 | 502051553714121177 | \(2^{89445}3^0\) |
+| 9 \((149,94)\) | \(+1\) | 0 | 5130111581206483321944110452938511917 | \(2^{108286}3^0\) |
+| 9 \((149,94)\) | \(-1\) | 0 | 15563961925511031216580155813956458821 | \(2^{159890}3^0\) |
+
+The canonical machine-readable artifact, including \(D,D_{\rm prev}\),
+effective window length, detected period, chain count, status, and witnesses,
+is `harness/lot5_windowed_table/windowed_table.csv`; its SHA-256 is
+`0a54b76dee8e9d2e541540b56c2757ad07b8fb58300a670d391c037e9684b126`.
+The two independent generators, dual readings, exact convention ledger, and
+firing controls are beside it.  No all-index or consumer-window constant is
+asserted.
+
 ## Harness index
 
 Bootstrap (from the worktree root):
@@ -1227,3 +1475,54 @@ git show main.collatz.g2p:math/lemmas.md \
 exact-arithmetic discipline, every failing input, and the same commands.
 `harness/lot4_l563/runtime.txt` records CPython 3.13.12, the empty
 third-party set, exact bounds, assertion counts, and measured runtimes.
+
+Lot 5 bootstrap and exact aggregate rerun (from the worktree root):
+
+```sh
+NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+PIN=f372071c8d662b6387106d16d5453362d52dcf81
+mkdir -p "$NODE/tmp"
+ART="$(mktemp -d "$NODE/tmp/lot5_artifact.XXXXXX")"
+git archive "$PIN" \
+  math/g2_divergence/L568_coset_minimum_reduction \
+  math/g2_divergence/L419_coset_minimum_reduction \
+  math/g0_cycles/L337_necklace_gcd_package/_index.md \
+  math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md \
+  math/g2_divergence/_index.md \
+  | tar -x -C "$ART"
+VENV="$(mktemp -d "$NODE/tmp/venv_lot5.XXXXXX")"
+python3 -m venv "$VENV"
+PY="$VENV/bin/python"
+H="$NODE/harness/lot5_windowed_table"
+OUT="$(mktemp -d "$NODE/tmp/lot5_rerun.XXXXXX")"
+nice -n 5 "$PY" "$H/main.py" \
+  --artifact "$ART" \
+  --window-offset 0 --window-length 200000 \
+  --anchor-three-exponent 0 \
+  --expected "$H/windowed_table.csv" \
+  --expected-b1 "$H/indexed_b1_alternative.csv" \
+  --expected-alternative "$H/alternative_halving.csv" \
+  --expected-convention "$H/convention_ledger.json" \
+  --expected-mutations "$H/mutation_results.json" \
+  --output-dir "$OUT"
+"$PY" "$H/consistency_riders.py" \
+  --table "$H/windowed_table.csv" \
+  --max-modulus 6000000 --max-steps 6000000 --deep-rung-min 5 \
+  --output "$H/consistency_riders.json"
+```
+
+The aggregate invokes:
+
+- `harness/lot5_windowed_table/convention_audit.py`;
+- `harness/lot5_windowed_table/leg_a_doubling_scan.py`;
+- `harness/lot5_windowed_table/leg_b_reverse_halving.py`;
+- `harness/lot5_windowed_table/alternative_halving_scan.py`; and
+- `harness/lot5_windowed_table/mutation_controls.py`.
+
+The separately listed exact consistency rider is
+`harness/lot5_windowed_table/consistency_riders.py`.
+`harness/lot5_windowed_table/README.md` records the convention pins,
+structural disjointness, exact-arithmetic discipline, dual readings, and each
+failing input.  `harness/lot5_windowed_table/runtime.txt` records CPython
+3.13.12, the empty third-party dependency set, the explicit bounds, and the
+measured aggregate runtime.

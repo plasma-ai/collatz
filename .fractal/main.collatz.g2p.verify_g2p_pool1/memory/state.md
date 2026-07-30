@@ -40,23 +40,35 @@ updated: 2026-07-29T22:26:59Z
   kernel, refuting the no-refinement consequence.  Exact forward, tail,
   cylinder, algebraic-Gibbs, and scope legs are preserved at
   `harness/lot4_l563/`.
-- **Lot 5 (windowed table): next.** Independent 18-point recomputation per the
-  L568 window conventions + `doors/windowed_table_pass` spec;
-  machine-readable table + generator + disjoint reproduction leg; final iteration
-  also assembles the report, radios the per-lot verdict summary to the
-  commissioning parent at priority 7, and fires the finish.
+- **Lot 5 (windowed table): filed.** The anchored \(b=0\), direct-doubling
+  table has 18 rung/sign rows, including two explicit empty rows at the
+  forced unit-conductor rung \((3,2)\).  Forward doubling and reverse halving
+  enumerations agree byte for byte at
+  `harness/lot5_windowed_table/windowed_table.csv`.  The convention ledger
+  discloses three load-bearing scope limits: the separate retained ladder
+  inventory, the inverse halving-offset reading, and the omitted \(3^b\)
+  index classes.  Both cheap dual readings and three firing mutations are
+  preserved beside the table.  The exact consistency rider also locates the
+  full-period sieve's window boundary: at \(D=5077565\), \(39@143853\) has
+  principal divisor \(3\), but the quotient \(13\) occurs only at target
+  offset \(202742\), outside the fixed window.
+- **Docket complete.** `REPORT.md` contains all four claim verdicts and the
+  Lot 5 computational product, all required section anchors, all five
+  isolation records, the sealed empty inbox UUID log, and exact rerun commands
+  for every harness.  Only commissioning closure remains: independently audit
+  the current state, record its fingerprint, radio the priority-7 five-lot
+  summary, commit, and fire the finish signal.
 
 ## Standing facts
 
 - Report grows lot by lot on `REPORT.md`; no empty stubs for unfiled lots.
-- `tmp/` (node scratch) is git-excluded and dies between iterations: the
-  venv at `tmp/venv/` and artifact extractions must be re-created per the
-  report's bootstrap commands; treat stale `tmp/` records accordingly.
+- `tmp/` is ephemeral, git-excluded node scratch: the venv and artifact
+  extractions must be re-created from the report's bootstrap commands; treat
+  any surviving scratch record as non-durable.
 - Isolation baseline and inbox/subscription log: `memory/isolation.md`
   (merge-base = frozen pin `f372071c...`; update each PREPARE).
 - Parent branch moves while this node stays blind (it had advanced past the
   pin already); the (e) dependency read is always
   `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` at filing time.
-- The remaining cap covers one whole lot per pass plus the final table and
-  close-out; preserve the attached audit/commit reserve rather than combining
-  unfinished lots.
+- Preserve the remaining budget for the final audit and commit ceremony; no
+  mathematical docket item remains open.
