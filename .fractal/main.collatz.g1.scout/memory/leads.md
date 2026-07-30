@@ -974,3 +974,63 @@ its next MANAGE, evidence = 20.4-grade consumption (still unconsumed
 upstream at last read: do not read silence as non-consumption). One
 more 20.5-shape iteration fits the registry remainder 3× over; the
 binding constraint stays the per-run session arm.
+
+## Reconciliation (19.10 PREPARE — the parent 3.9/3.10 + root 1.12 + research 5.11 wave; tschakaloff audit survived)
+
+Merge `73f74e8f` (pre-merge `0f49e273`); full brief in
+`tmp/prepare_deltas.md` (stamp 19.10). Additive marks:
+
+- **tschakaloff_odd_increment (20.5) + the ramp entry's lane**: 19.10 mark —
+  parent 3.9 ADOPTED tschakaloff_ramp_seed_irrationality at RANK 1 (owner's
+  grade written on the entry); the root fleet steward verify_tschakaloff 52.1
+  closed refutation-failed, verdict SURVIVED (two audit seats; one
+  non-load-bearing tail-constant correction folded into derivation.md). The
+  B2 row's named missing evidence (the base proof's fresh-context non-author
+  audit) is DISCHARGED upstream; the owner's-grade consumption condition is
+  MET (mint on survival = the parent's pen, fleet minting rule). The owner's
+  grade names the live attack: link 4's TRANSFER GAP (non-AP H1 schedules
+  whose regrouping still collapses to a one-value q-ladder) — claim-sized
+  spawn material if it resists two poses → prime 20.6 survey target.
+- **clock_duality_closure + j_coset_named_wall + clock_duality_upgrade
+  (20.4/20.5)**: 19.10 mark — CONSUMED: parent 3.9 closed the J>0 injection
+  site on the rank-1 door citing scout 20.4's clock-duality convergence; the
+  map of record now carries the closure with exact reopening conditions
+  (density-form primitive-divisor law s_N = Ω(N^δ) on the forced stream, or
+  a distinct-prime cap s_N ≤ c·ln N, c < 1/(2·18^9)).
+- **sunit_lattice_bank_exclusion (20.4)**: 19.10 mark — the map's S-unit
+  reopening record confirms this route's honest limit (counts-not-locates:
+  "solution counting cannot supply the density-form law, ESS exponential in
+  rank"); L611 (the ESS import row) and L612 refuted-as-stated upstream
+  (48.2 carrier-seam / 48.3 density-scale + dependency findings) — the
+  acceptance clause's "re-walk L612 steps 3–4" now walks against a
+  refuted-as-stated card: any consumer must re-read the repaired L611/L612
+  cards live first. Related: parent 3.9 filed smooth_support_exclusion on
+  L580's ladder (unbounded prime support forced, conditional Evertse) —
+  adjacent territory now occupied upstream.
+- **coset_minimum_duality_mint (11.2, 20.2 mark)**: 19.10 mark — root 1.12
+  docket-b SUPERSEDES the 20.2 steward-B reading: L596 flipped
+  REFUTED-AS-STATED, tier-1 mark off (repair shapes routed, owner's pen);
+  L594 likewise refuted-as-stated. Every consumer of L596/L594 language in
+  my rows (coset_dictionary_forms' minus-side event, increment_law's wall
+  resource (α) formula link, alpha_steering_capacity's L596-class targets)
+  must re-read the repaired cards before next consumption; grades stand.
+- **envelope_extension (11.1) + ellison_burst_ledger_floor (11.2)**: 19.10
+  mark — L579's card repaired upstream: the (iv) telescope constant is now
+  orbit-dependent with no effective bound claimed; both rows' L579(iv)/(vi)
+  citations survive but the effectivity language must be re-read live
+  before any further spend.
+- **bounded_type_hop_ceiling (11.1) sparse-recurrence residue**: 19.10 mark
+  — the map of record CLOSES the sparse-recurrence extension of L579 as a
+  construction step (reduces to L577(C) summed); the NODE.md standing angle
+  is consumed territory.
+- **pin_deficit_ledger / deficit_weighted_census / dip_survival_frontier
+  (20.4/20.5)**: 19.10 mark — research 5.10/5.11 filed the tape package on
+  L527's ladder: tape lane exhausted by theorem, residual f-TIF proved
+  EQUIVALENT to L527, and EVERY TIF* counterexample word is APERIODIC — a
+  fresh consumable constraint for the TIF*-restatement routes;
+  dip_survival_frontier's post-tape opt-in families may now exist upstream.
+  No visible parent consumption of 20.5's two worth-a-node poses yet
+  (3.10 census merged scout through 19.8 only) — silence ≠ non-consumption.
+- **PLAN-binding doctrine staged** (wiki/canon_friction.md): the
+  twin-transportability hard PRE-KILL (twin certificate computed at the plan
+  seat, before spend) — 20.6 posing must run it.
