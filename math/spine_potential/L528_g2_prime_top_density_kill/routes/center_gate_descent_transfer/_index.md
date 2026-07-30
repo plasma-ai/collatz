@@ -2,23 +2,33 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer
 desc: |
   Open route (tier-0 lead material): the center gate reduced to
-  per-rung arc repulsion by an exact zero-loss descent equivalence —
-  rung-k anchored windowed coset minima equal rung-(k-1) minima of the
-  semiconvergent-error coset on an explicit arc, no discrete log — with
-  three per-rung mechanism candidates (monomial-window floor, ESS
-  rung-finiteness, two-log anchored base floor) feeding the
-  rung-transfer induction toward (RES) on h2_cap_div. Probes
-  pre-registered, not yet run.
+  per-rung arc repulsion by an exact zero-loss descent equivalence (no
+  discrete log), feeding the rung-transfer induction toward (RES) on
+  h2_cap_div. Two mint-ready specs stand for the owning front's pen:
+  the guarded descent law (boundary-hardened, calibration exception
+  listed) and the monomial-window floor (exhaustive twelve-rung leg
+  plus the elementary two-sign argument). The census-level
+  sign-sensitive dock appendages are dead as probed; the open joints
+  are the forcing side.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T04:05:00Z
-updated: 2026-07-30T04:05:00Z
+updated: 2026-07-30T07:55:52Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/evidence/_index|evidence/]]: Machine evidence for the route's pre-registered probes: the
+admissible-window descent-law leg with its exact guard-boundary
+extension, the monomial-window floor legs (three-rung and exhaustive
+twelve-rung through the 1040-bit conductor), the D2 dock-death audit
+plus the sign-sensitive dock candidates' null-calibrated and
+per-seam-fibre audits (all three candidate states die), and the
+exhaustive anchored-smallness enumeration with exact degeneracy
+classification.
 
 ***
 
@@ -52,11 +62,58 @@ to a per-rung statement at one explicit arc per rung:
    (family → family with zero twist), which is exactly why
    [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]'s
    computed closure quantity is literally 1 at (149,94). Recorded exact
-   check: the congruence chain holds at every offset t ∈ [0,8) at all
+   checks: the congruence chain holds at every offset t ∈ [0,8) at all
    seven computable consecutive spine pairs (5,3)→(8,5) through
    (84,53)→(149,94), both landings, with four mutation controls
    breaking as required and a six-decimal normalized-minima invariance
-   exhibit at (27,17)→(19,12). Fence carried with it: descent to ONE
+   exhibit at (27,17)→(19,12); and at scale (both signs, the 3-index
+   split carried at (149,94)) the law passes at every offset for
+   T ∈ {16,64,256} with the depth-budget law exact at T = 2^16 and the
+   loss-model mutation convicted, while an independent implementation
+   of the transport convention reproduces the recorded 18/18 windowed
+   table including the tight 549 row. **The admissibility guard is part
+   of the statement:** the arc-position content is carried by the
+   tolerance 3^b·2^T/(D_k·D_{k−1}), which is vacuous unless
+   2^T < D_{k−1} — on the unguarded grid the position teeth cannot bite
+   at 16 large-T cells, and that unguarded instantiation is dead as
+   posed. On the guarded domain (46 admissible cells, T ∈ {4..64}) the
+   law survives whole with zero failures and a random-arc escape in
+   every cell (position-aware, never vacuous); the arc minima show no
+   one-sided planted-smallness signal against the Poisson null; and the
+   exact guard-boundary extension (the 16 cells at the unique largest
+   admissible width T_∂ = ⌊log2(D_{k−1}−1)⌋ per pair, every offset,
+   both directed transport inequalities recorded separately) passes
+   with zero identity, transport, or normalized-minimum failures.
+   **Mint spec (mint-ready; the owning front holds the minting pen —
+   this route supplies).** Statement to mint, on the guarded form only:
+   for consecutive expanded spine rungs with conductors D_k, D_{k−1}
+   and semiconvergent error e′_k, and any window width T with
+   2^T < D_{k−1} — the admissibility guard is PART OF THE STATEMENT,
+   never a side condition — the descent chain above holds at every
+   offset t ∈ [0,T), and the normalized unordered windowed minimum of
+   the rung-k transported coset on [0,T) agrees with that of the
+   rung-(k−1) coset −(e′_k)^{−1}⟨2⟩ on the explicit arc
+   −A_{k−1}+[0,T), both directions, within additive fuzz
+   3^b·2^T/(D_k·D_{k−1}) (base form 2^T/(D_k·D_{k−1})). Clauses the
+   mint carries: (a) position-teeth is EVIDENCE at the registered
+   nontrivial cells, never a hypothesis or conclusion of the algebraic
+   equivalence — at the finite calibration cell (5,3)→(8,5), T = 2 the
+   teeth cannot bite by exact arithmetic (representatives of ⟨2⟩ mod 5
+   alternate 1,2, so every length-two arc has minimum 1, and
+   |3/13 − 1/5| = 2/65 lies inside the boundary fuzz 4/65): the listed
+   scope exception, a structural fact about the smallest modulus, not
+   a law failure; (b) the law takes no integer lift of the transported
+   carry and touches neither the dead previous-pinned-window MEMBERSHIP
+   interface (0/200000 at both probed pairs, per
+   [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break]])
+   nor the lost lift λ; (c) steps with e′_k = ±e_{k−2} are self-welds
+   (zero twist). Evidence seed: the admissible-window and
+   guard-boundary legs in `evidence/` (driver exit 0). Adoption slot:
+   the recorded central as-stated defect of
+   [[g2_divergence/L568_coset_minimum_reduction/_index|L568]] is an
+   explicitly unwritten transport corollary — this spec is that
+   corollary's posed form, supplied for the board recomposition.
+   Fence carried with it: descent to ONE
    fixed base rung is dead exactly — the per-step loss
    3^{c_{i−1}}·|e′_i| (computed spine table, 1.58 to 77.56 bits per
    step) lets a Poisson-scale smallness event survive at most one
@@ -70,23 +127,100 @@ to a per-rung statement at one explicit arc per rung:
    ladder, no hypothesis on the continued fraction of log2 3. Exact
    instance at rung (19,12): windowed minimum 361 against unwindowed
    collapse to 1 and floor 26 — the floor explains the recorded
-   principal-collapse pin rather than merely respecting it. What it
-   does not give: the mid-range (position-aware) regime and the
-   germ-side dock — named gaps below.
+   principal-collapse pin rather than merely respecting it. Recorded
+   exact checks: at (19,12), (65,41), (84,53), both signs, labels
+   u ∈ {D_{k−1}, |e′_k|}, every representative satisfies the stronger
+   per-cell form z·|u| ≥ D_k − 3^b·2^i, with the smooth-label mutation
+   exhibiting m = 0 exactly and the twin 17-cycle inhabiting its family
+   at c_w = 139m; and exhaustively on the twelve-current-rung expanded
+   chain (19,12) through the 1040-bit conductor at (1054,665) — 616,240
+   monomials, both signs and labels, ZERO failures (the exhaustive leg
+   in `evidence/`). **Mint spec (mint-ready; the owning front holds the
+   minting pen).** The finite scans are not the reason the floor holds
+   — the two-sign elementary argument is the mint: for integers
+   0 < M < D, gcd(D,u) = 1, u > 1, gcd(u,6) = 1 (so u ∤ M for the
+   monomial M = 3^b·2^i), and z ∈ {1,…,D−1} the least positive
+   representative of σMu^{−1} (mod D), σ = +1 gives zu − M = mD with
+   m < 0 killed by 0 < M < D and m = 0 killed by u ∤ M, hence
+   zu ≥ D + M; σ = −1 gives zu + M = mD with m ≥ 1 from zu > 0, hence
+   zu ≥ D − M; both signs obey the common floor z·|u| ≥ D − M, sharp
+   exactly at m = 1 (the recorded zero-slack cells), and the u = 1
+   smooth mutation shows the hypothesis u > 1 is exactly what the
+   floor consumes. The mint's only ladder-specific obligations, exactly
+   three: (a) the canonical labels satisfy u > 1, gcd(u,6) = 1,
+   gcd(u,D_k) = 1 at every rung (machine-checked on the twelve finite
+   rungs; a ladder fact to cite or prove at uncomputed rungs); (b) the
+   monomial cut supplies 0 < M ≤ D_k/2 < D_k; (c) the label family is
+   stated exactly as {D_{k−1}, |e′_k|} — no unproved extension to
+   accumulated non-unit products. **The D2 dock is dead
+   as posed:** docked carry classes at the (W, bounded-depth horizon,
+   folded monomial address) granularity fill ALL 7,153 classes of the
+   (19,12) conductor over the full odd-seed census below 2^22
+   (2,799,430 deduped events, 1,675,895 reduced configurations against
+   the declared polylog census 169), match the shuffled-word control
+   (exact sample TV 85450/1000000 ≤ 1/5), and saturate the twin map
+   identically — the compression carries no information
+   (word-statistics-saturated and twin-blind). Any replacement dock
+   must condition on data strictly stronger than that state AND price
+   the identical twin saturation — a sign-sensitive state, per the
+   sign-site. **The three census-level sign-sensitive appendages are
+   dead as probed** (the null-audit and seam-fibre legs in
+   `evidence/`): appending the anchor/e′ sign pair or the exact
+   reservoir sign to the folded carry address adds a CONSTANT map tag
+   (one value on the whole positive census — bijective to the dead
+   carry partition, and its twin separation is only the tag); appending
+   the seam valuation ν2(x_N + 1) at the docking time is nonconstant
+   (10 values below 2^16, 14 below 2^18) but its incremental
+   genuine-vs-shuffle total variation does not beat the same-support
+   null battery at either domain (6969/36233 against null max
+   8192/36233; 17891/139913 against 20053/139913) — the apparent signal
+   is exactly the sparsity cost of appending any same-support datum —
+   and every bulk seam fibre occupies 1,781–7,104 carry classes against
+   the declared 169-class target (0 of 6 pass). Strengthened fence: at
+   census granularity, seam/sign/carry appendages saturate too. The one
+   surviving reading is the RARE-FIBRE loophole — the deep-seam fibres
+   (93 of 139,913 events) do fall below 169 classes, so a dock revives
+   only through a theorem forcing cofinal docked returns into rare,
+   increasing-depth seam fibres, which no finite-prefix census
+   supplies: forcing-side content, owned by the (α)/(β) joints below.
+   What the floor does not give: the mid-range
+   (position-aware) regime and the germ-side dock — named gaps below.
 3. **Mechanism B — rung-finiteness by coefficient-uniform S-unit
-   finiteness (posed lemma with proof skeleton; verification docket
-   owed).** An anchored smallness event at rung k (0 < y ≤ C in the
-   transported coset, window 3^b·2^i ∈ [D_k/2^w, 2^w·D_k]) unfolds
-   exactly into a five-monomial vanishing S-unit combination with
-   coefficients bounded by (C, w) in the rank-2 group ⟨2,3⟩;
-   Evertse–Schlickewei–Schmidt (Ann. of Math. 155 (2002)) bounds
-   nondegenerate solutions uniformly over coefficients and rungs;
-   distinct rungs give distinct solutions; vanishing proper subsums die
-   elementarily at large k (A_k − A_{k−1} ≥ A_{k−2} → ∞, gcd(D,6) = 1).
-   Posed conclusion: for every (C,w), only finitely many rungs admit an
-   anchored smallness event. Ineffective in which rungs (ESS) —
-   soundness of the in-reductio use is exactly what independent
-   verification must decide; effective in the per-tuple count.
+   finiteness (candidate criterion with a written proof argument;
+   independent audit owed).** An anchored smallness event at rung k
+   (0 < y ≤ C in the transported coset, window
+   3^b·2^i ∈ [D_k/2^w, 2^w·D_k]) unfolds exactly into a five-monomial
+   vanishing S-unit combination with coefficients bounded by (C, w);
+   after normalization the safe ambient group is ⟨2,3⟩⁴ of rank 8 (the
+   rank-2 reading is false — the repair changes only the numerical
+   solution count, exp(24¹²·9) via Evertse–Schlickewei–Schmidt, Ann. of
+   Math. 155 (2002), Thm 1.1), one solution encodes at most one rung
+   (2-/3-adic valuations on the fourth coordinate), and every
+   degenerate identity contains a vanishing two-term subsum (the
+   complement of a vanishing proper subsum also vanishes), so ten
+   unordered pairs exhaust degeneracy — each pair eventually impossible
+   by nonzero conductors, D_k∤y-type divisibilities, divergent exponent
+   gaps, or prime-adic valuation; t = 0 forces D_{k−1} = 1 (a finite
+   initial exception). The needed conductor asymptotics (D_k → ∞,
+   D_{k−1}/D_k → 0, divergent gaps) hold on every cofinal increasing
+   subsequence of expanded principal/intermediate convergents from the
+   Farey-interval bound plus the held effective irrationality measure
+   [[g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1 per
+   the ledger) alone.
+   Candidate conclusion (general form): any integer-pair ladder with
+   divergent exponents and exponent gaps, D_k → ∞, and
+   D_{k−1}/D_k = O(1) admits anchored (C,w) events at only finitely
+   many rungs. The ineffectivity worry dissolves at quantifier level —
+   only finiteness is consumed, no cutoff extracted, so the in-reductio
+   use is sound as written. Exhaustive finite check at (C,w) = (10³,10):
+   34,183 events all at (5,3)/(8,5)/(19,12), ZERO at every rung from
+   (27,17) through (149,94) and six further rungs through (1054,665);
+   no coefficient tuple recurs across all nontrivial rungs; the (19,12)
+   principal small element's thirteen y = 1 hits all fail the window
+   clause. Named remaining dependency: the route's infinite spine is
+   not yet pinned as a cofinal expanded-convergent subsequence (or the
+   three growth hypotheses verified directly on the intended domain) —
+   the earliest unresolved formal joint in the route application.
 4. **Mechanism C — the two-log anchored base floor (theorem-level
    source; the base-case feed).** Bugeaud–Laurent (1996), Cor. 1, at
    (p; α1, α2) = (3; 2, m): ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m,
@@ -116,34 +250,53 @@ to a per-rung statement at one explicit arc per rung:
    forcing's sign asymmetry lives upstream of the sign-symmetric
    equation level).
 
-**Gaps, named with owners.** (i) The uniform-cap forcing joint — what
-the escaping germ forces about window budgets per rung — is the
+**Gaps, named with owners — the route's open content is now the forcing
+side.** (i) The uniform-cap forcing joint (α) — what the escaping germ
+forces about anchored events and window budgets per rung — is the
 captain's rung-transfer program interface (the door's way-in (e); the
-front composes, never duplicates). (ii) The mid-range position-aware
+front composes, never duplicates); this is where the sign-site lives:
+the equation level is sign-symmetric, and the ghost, carrying no
+conductor/coset event stream, must be excluded here, never by mechanism
+B. (ii) The window-budget joint (β) and the mid-range position-aware
 regime between the monomial floor's window and the two-log floor's
-anchor is open mathematics — any unbounded rate suffices; owner: this
-route's next survey pass. (iii) The verification docket on mechanism B's
-unfolding and degeneracy enumeration, and on the in-reductio use of
-ineffective finiteness; owner: the front's verify pool at adoption.
-(iv) The dock's two-clock alignment (pd clock vs tame clock) — the
-door's bar clause 3; owner: the dock poser with the captain's program.
+anchor — any unbounded rate suffices; owner: this route's next survey
+pass. (iii) The independent audit of mechanism B's candidate criterion
+(rank-8 normalization, ten-pair degeneracy table, L328-only
+asymptotics) and the infinite-spine pin it consumes; owner: the front's
+verify pool at adoption. (iv) The dock's two-clock alignment (pd clock
+vs tame clock) — the door's bar clause 3; owner: the dock poser with
+the captain's program. (v) The replacement for the dead D2 dock — the census-level
+sign-sensitive appendages (seam valuation, anchor/e′ sign, reservoir
+sign) are dead as probed per the mechanism-A block, so a surviving dock
+must either read a datum no per-event census carries or arrive as the
+rare-fibre cofinal-forcing theorem; owner: this route's next survey
+pass, after (α)/(β) sharpen what the dock must carry.
 
-**First probes (pre-registered, not yet run; the route's evidence legs
-land here when they run).** (P-descent) Nine computable spine rungs
-through (149,94), both signs, T ∈ {16, 64, 256}: the displayed descent
-identities at scale; arc-vs-family normalized minima agreement within
-2^T/(D·D′); arc minima against the Poisson null and the recorded
-windowed table; the depth-budget law. Identity controls: t = 0 cells
-reproduce the recorded nine-rung anchor minima; self-welding steps show
-closure 1. Mutation controls: displayed-form breakers, random-arc
-position teeth, loss-factor removal must overpredict. (P-floor) The
-monomial-window floor identity with mutations at rungs (19,12),
-(65,41), (84,53), plus the dock death test (docked carry classes
-against the polylog census, shuffled-word and twin-map controls,
-decision rule pre-committed). (P-finiteness) The nine-rung enumeration
-of all anchored smallness events at (C,w) = (10³, 10), degeneracy
-classified by exact subsum tests, with the mutation control at random
-odd conductors of matched size and both-signs symmetry check.
+**Probes (all three run; outcomes folded into the mechanism blocks
+above, decisive legs in `evidence/`, bare run exit 0).** (P-descent)
+survived on the admissible domain with the guard 2^T < D_{k−1} adopted
+into the statement; the unguarded large-T instantiation is dead as
+posed (vacuous tolerance — position teeth cannot bite there); the
+recorded windowed table independently reproduced 18/18. (P-floor)
+survived (stronger per-cell form z·|u| ≥ D_k − 3^b·2^i); its D2 dock
+died as posed on the pre-committed decision rule — census and the
+replacement-dock condition recorded in the mechanism-A block and gap
+(v). (P-finiteness) survived exhaustively (zero events past (19,12)
+through (1054,665); the known small element excluded by the window
+clause exactly as required), and its deepening produced the mechanism-B
+candidate criterion now awaiting the gap-(iii) audit.
+(P-guard-boundary) the descent identities and both transport
+directions survived every exact largest-admissible-T boundary cell;
+the sharpened demand that position teeth bite at EVERY boundary cell
+is falsified exactly at the finite (5,3)→(8,5), T = 2 calibration —
+retained in the mint spec as the listed scope exception, never a
+silent narrowing. (P-floor-exhaustive) survived the full twelve-rung
+enumeration — the floor's mint spec now rides the elementary two-sign
+argument with the finite scans as its hypothesis checks.
+(P-dock-signs) the three census-level sign-sensitive appendages died
+on the pre-committed null-calibrated and fibre rules; the strengthened
+fence and the rare-fibre loophole are recorded in the mechanism-A
+block and gap (v).
 
 **What landing buys.** The center gate stops being a family of unposed
 window statements at every rung and becomes: one finite factoring-free
