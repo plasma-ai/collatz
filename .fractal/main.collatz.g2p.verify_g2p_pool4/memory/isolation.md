@@ -38,3 +38,17 @@ updated: 2026-07-30T16:07:40Z
 
 - `grep -rn '{{' <node>/steps/` printed nothing (exit 1) — no unfilled
   commissioning slots.
+
+## Iteration 2 re-check (PREPARE, 2026-07-30T16:14Z)
+
+- **Merge-base**: re-ran → `97dee8c3ceefca73a2079e4a4250a6d240d02449` —
+  literal match to the baseline above. Base unmoved.
+- **Committed-clean / no-merge**: `git status --porcelain` empty (the seed dir
+  is now committed via 53.1's COMMIT `6816aa62`); no MERGE_HEAD; no merge
+  commits vs parent; no conflict markers in the tree.
+- **Pin resolves**: `git cat-file -e 97dee8c3…` exit 0; frozen extraction
+  `<node>/tmp/frozen/` verified identical to the pin's top-level tree via
+  `git ls-tree` (`harness/`, `report/` are genuine pin dirs).
+- **Subscriptions EMPTY**: `fractal radio subs` header only. Inbox: 0 unread,
+  0 total — no UUIDs to log. Seal holds.
+- **Seed integrity**: `grep -rn '{{' <node>/steps/` printed nothing (exit 1).

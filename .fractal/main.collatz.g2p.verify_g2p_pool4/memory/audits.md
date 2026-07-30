@@ -69,3 +69,83 @@ updated: 2026-07-30T16:11:53Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 53.2
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T16:44:47Z
+- **Iteration:** 53.2
+- **Central product:** the Lot 2 (post_floor_residual) adjudication in
+  `.fractal/main.collatz.g2p.verify_g2p_pool4/REPORT.md` — all six mandated
+  lot-2 sections filed with the single lot-level verdict `refuted-as-stated`
+  (per-result: PF-H2-minus equivalence, mantissa inequality (1), and the
+  (PACKAGE) filing rule survive; the instrument-shape theorem, the exhaustive
+  datum-collapse/survivor table, and the width-zero ghost last-element law
+  fall) — plus the preserved disjoint harness at
+  `.fractal/main.collatz.g2p.verify_g2p_pool4/harness/residual/`.
+- **Verdict:** SURVIVED
+- **Reason:** not refuted by this pass. Statement-of-record fidelity checked
+  against the frozen card directly: the attacked sentences exist verbatim —
+  the instrument paragraph's "needs c(cell) <= K/x_cell … so C = infinity is
+  EQUIVALENT to … i.e. to the dyadic-occupancy lower bound" (card lines
+  110–116), the "exactly three candidate data existed" / "sole survivor"
+  table (144, 161–167), and the ghost "last tame time exactly
+  floor(W/(log2(3)-1)) … at widths 0-8" (191–192, with the evidence card's
+  own "widths 0-8" scope) — so the three falls attack what the page asserts,
+  and the three survivals are proved in the report by re-derivation this
+  seat checked line by line (the B⇒E Boolean reduction on L683 + L325(e);
+  the m-ratio chain m_{k1}/m_{k0} = AP·((1+1/x_{k1})/(1+1/x_{k0}))·
+  2^{d_{k0}-d_{k1}} with factors in [1/2,2] × [2^-V,2^V] and P ≥ 1; the
+  PACKAGE conditional equivalence). The countermodels are exact and correct
+  by this seat's own derivation: a_j=1/j vs c_j=1/j^2 (domination without
+  equivalence), block-regrouping of 2^-j (equal mass, unbounded ratio — kills
+  the "needs" quantifier), n_j=ceil(2^j/j) (divergent reciprocal mass with
+  n_j/2^j → 0, within the odd-integer shell inventory for j ≥ 3), and
+  T_0 = ∅ (3^N > 2^N for all N ≥ 1) against the displayed floor 0. Fresh
+  re-runs by this seat under `tmp/audit/53_2/`: the independent harness
+  normal pass reproduced every reported count exactly (card SHA e3034996…,
+  10 Boolean models, 12,282 word-first segments and endpoint identities,
+  4,094 same-clock distinct-absolute-value pairs, sparse density 1/64, ghost
+  reverse boundaries 0..64 with W=0 → None, PACKAGE countermodel
+  (True,True,False), exit 0); all six programmatic teeth plus the
+  changed-frozen-byte tooth re-run fresh failed exit 1 each at exactly their
+  named legs; the author ghost leg re-run fresh printed `{0: 0, …}` — the
+  sentinel-as-member defect witnessed live, with the sentinel line confirmed
+  at `q2_clock_ghost.py:131` (`last = tame[-1] if tame else 0`), and its
+  regenerated JSON byte-identical to the committed artifact (SHA 79ba742a…),
+  proving the finding is a statement defect, not a stale-output artifact;
+  the author mantissa leg re-run fresh printed 0 bound violations and 72,419
+  dropped-factor negative-control violations, exit 0. Contract check: header
+  block discloses the lot-2 reads; Independence carries the four isolation
+  results with the 53.2 re-checks folded per item and an empty UUID log;
+  Harness index gives exact rerun commands for the author legs and the
+  independent harness; all 17 checklist items (8 canonical modes + 9 named
+  patterns, mapped one-to-one against `wiki/nodes/verify.md`) plus both
+  pointed disciplines adjudicated, none silent; the (e) check per asserted
+  result matches this seat's own live-ledger reads (L683/L325/L146/L147/L582
+  proved tier 1, L260/L261 tier 2, L265 tier 0, L528 open; no L581 row
+  citation in the five results, so no dual reading owed — the L581-ladder
+  lead pointers in the "must do" inventory are tier-0 context, named as such
+  in the report); exactly two verdict tokens in the file, both spelled in
+  full (lots 1 and 2); lots 3–5 remain 18 PENDING stubs; lot 1 unchanged.
+  No claimed attack is unexhibited; no independent leg passes regardless of
+  its claim (every leg has a demonstrated failing input) — the one
+  pass-regardless author leg (ghost at W=0) is itself filed as checklist
+  finding 16. Fences held: changes confined to the node tree (REPORT.md,
+  memory/isolation.md, harness/residual/, the 53.2 plan file); subscriptions
+  empty and inbox 0/0 at this seat's own check. RECORD.md carries the live
+  53.2 stamp. Note for COMMIT (not a defect): `harness/residual/` contains
+  no `__pycache__`; the audit scratch lives under `tmp/` and is
+  git-excluded.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  corpus surface — this node's products live under its own tree, excluded
+  by design; identical to 53.1's token), via, run from the repo toplevel
+  with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
