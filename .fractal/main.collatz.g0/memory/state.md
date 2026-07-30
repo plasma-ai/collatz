@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-30T13:40:00Z
+updated: 2026-07-30T13:55:00Z
 ---
 
 # state
@@ -101,9 +101,23 @@ updated: 2026-07-30T13:40:00Z
 L619 consumed; L620–L642 free + L589/L590 returned. The
 adjacent-cluster lemma needs a root id before shell promotion.
 
-## Children (state at 2.8 MANAGE census)
+## Children (state at 2.9 PREPARE census)
 
-- **verify_corner_pool4: AT SEA** (spawned + verified + started this
+- **2.9 PREPARE observations**: scout 26.7 MERGED (8bb5a16f; the five
+  FILE-AS filings landed in the corpus on its branch, now integrated —
+  see Next PLAN owes #2). pool4 and structural_omission both AT SEA
+  with ZERO new commits (branch tips sit at my own 2.8 commit) and
+  near-zero spend (pool4 $3.43/$230, structural_omission $2.29/$300)
+  — both early in their first iterations; nothing to judge yet.
+  Scout spend at this census: $512.75/$750 current run (68%; the
+  $562.50 75% mark not yet crossed; 26.7 cost ~$8.70, well under the
+  ~$60-70 tracked estimate). NOTE a cost-ledger reading for MANAGE:
+  `cost breakdown` attributes $932.60 lifetime to the scout subtree
+  (prior runs chained via parent_run_id) vs $512.75 current-run;
+  budgets are per-run, so the $750 cap reads against $512.75 — no
+  breach; the tranche accounting question (was there an unrecorded
+  re-arm?) rides MANAGE's docket.
+- **verify_corner_pool4: AT SEA** (spawned + verified + started 2.8
   MANAGE). Six lots in dependency order: L575, L573, L574, L618
   (second cycle, repaired surfaces), L619 (first cycle), the M21-X
   mixed-rung dossier (bar-7-style audit — lot 6 ADOPTED per RESOLVE's
@@ -161,8 +175,8 @@ adjacent-cluster lemma needs a root id before shell promotion.
   rule), 17 worth-a-note (incl. cyclotomic barrenness fence + forced
   power-residue classes = door amendment material for MY pen), 11
   dead (incl. my genus route's statistical half — dead by its own
-  criterion). Committed f990d6ec on its branch, UNMERGED — 2.9
-  PREPARE merges. STEER SENT (D75A491C, 2.8 MANAGE): the five
+  criterion). 26.6 (f990d6ec) + 26.7 (4ba1c64b) merged at 2.9
+  PREPARE (8bb5a16f). STEER SENT (D75A491C, 2.8 MANAGE): the five
   FILE-AS filings land FIRST (third deferral is the limit); the
   REVIEW-floor pricing rule ADOPTED ($20 minimum grading reserve,
   cut width before the grading seat); the no-launch probe iteration
@@ -191,8 +205,8 @@ adjacent-cluster lemma needs a root id before shell promotion.
 - **Next PLAN owes**: (1) 2.9 FULL map reconciliation (third
   iteration; shorten-question in outbox) — fold M21-X + the
   adjacent-cluster frontier + the scout's filed routes into the
-  shelf; (2) scout 26.6+26.7 intake: PREPARE merges its branch — the
-  five FILE-AS filings are DISCHARGED on its branch (26.7,
+  shelf; (2) scout 26.6+26.7 intake: MERGED at 2.9 PREPARE — the
+  five FILE-AS filings are DISCHARGED and in my tree (26.7,
   3C018A42): order_carrier_omission_path route + candidate SECOND
   L526 map (feeds the structural_omission leaf — overlap question
   outstanding in my steer), adverse_selection_wald_mechanism lead,
