@@ -6,7 +6,7 @@ desc: |
   probe verdict NO-GO filed on the route, part 2 untouched (iteration
   2's pose), plus calibration and environment facts for the next plan.
 created: 2026-07-30T06:46:25Z
-updated: 2026-07-30T06:46:25Z
+updated: 2026-07-30T07:00:34Z
 ---
 
 # state
@@ -67,17 +67,20 @@ forces it.
 
 ## Standing reconciliations owed
 
-- **Pinned-vs-live route divergence:** the live
-  `bounded_type_hop_ceiling` route page still lacks the scout's two-run
-  sharpening (built from the PIN at scout commit ef8c6132); the
-  sharpened text arrives via the parent's scout integration. On that
-  merge, reconcile the route text against L610 as filed (the mint
-  pointer line is already on the page) — note the corrected calibration
-  (9.4e13, not 7.5e13) if the incoming text still carries the old one.
-- **L591 steward exposure:** L610 composes L591 at tier 0; if a steward
-  repair lands on (A.4)/(C.2)/(C.3), rebase L610 at the next PREPARE.
-- Parent FYI (F1907DAE): 3.6 minted L599–L601 upstream; the tape/SUST
-  vocabulary lands on the next parent merge.
+- **Pinned-vs-live route divergence — DISCHARGED at 38.2 PREPARE:** the
+  scout's certified display repairs merged; the live page's sharpened
+  display (`d ≤ 2.7e12·H·(ln H+36)`) is consistent with L610's
+  refutation of the flat `const·ln M` form; the mint pointer with the
+  corrected 9.4e13 calibration survived. No contradiction; no action.
+- **L591 steward exposure — TRIPWIRE NOT FIRED (38.2 PREPARE):** the
+  steward adjudicated L591 refuted-as-stated, but the false piece is
+  the fixed-type `c=0` family consequence only; (A.4)/(C.2)/(C.3) —
+  everything L610 consumes — survived the audit. No rebase. Disclose
+  L591's refuted-as-stated status when citing until the named repair
+  lands; re-check at each parent merge.
+- Parent FYI (F1907DAE): L599–L601 landed with the 38.2 merge (L600 =
+  post-tape universality, L601 = TIF*); obstruction-class pointers now
+  resolve to claim rows.
 
 ## Calibration (38.1 priced vs spent)
 
