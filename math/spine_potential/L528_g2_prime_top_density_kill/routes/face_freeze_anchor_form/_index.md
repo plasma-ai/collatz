@@ -404,14 +404,26 @@ swapped, wrong recursion shift, reversed implication, and two stream mutations.
 What the probe cannot do is seek the falsifier that matters, a divergent orbit.
 It exists to stop a wrong identity or a wrong recursion from being built on.
 
-## Literature flag for the front's survey
+## Literature standing (the owed survey, delivered)
 
 `v2(T(x)+1) = v2(x+1) - 1` and the `x+1` coordinates are elementary and already
 recorded as such in this corpus; the bank identity of (1) is an immediate
 consequence, and **no novelty is claimed for it** against the classical
-parity-vector, `2`-adic conjugacy and stopping-time literature. A survey is owed
-before any statement here is fixed for filing as a claim of record. Flag, not a
-survey.
+parity-vector, `2`-adic conjugacy and stopping-time literature. The owed survey
+was run at theorem level (full-text sweeps of two annotated bibliographies for
+bank-product identities): the `(x+1)`-clock EVEN-STEP bank product
+`Q_k = prod_{even steps}(1 + 1/(x_i+1))` is elementary and **unpublished as
+stated** — every bank-product identity found in the indexed literature is
+odd-clock. Nearest published kin, to cite wherever a statement here is fixed
+for filing: Crandall 1978 (`C_{q,r}` analysis) and Eliahou 1993–Rozier
+Lemma 2.5 (`T^j(n)/n = 2^{-j} prod(3 + 1/m_k)`) — the odd-clock duals;
+Kuttler 1994 (`T^k(2^k n - 1) = 3^k n - 1`, the run law's iterated form,
+folklore as recorded); Pan 2000 (the monotone bank functional `D_k`, odd-step
+factor `(3/4)(1 + 1/(3x))`). Also recorded here for the next touch of that
+row: Rozier's Theorem 2.6 mechanism (distinct-values bank cap
+`prod(1 + 1/(3m)) = O(j^{1/6})`) is the published sibling of L579(vi)'s
+`log2(N+1)` distinct-values telescope error. No priority risk found;
+tier-0 survey verdict, not a claim of record.
 
 ## What this entry deliberately does not do
 

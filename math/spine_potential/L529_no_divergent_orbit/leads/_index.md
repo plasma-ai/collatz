@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-29T20:30:01Z
+updated: 2026-07-30T15:24:20Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -44,6 +44,24 @@ sharper form, its type-III_1 reading belongs to the separate
 inverse-branch relation, and its rate probe is closed blind.
 Reopens only for an instrument that does not factor through the
 measure algebra.
+
+[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law/]]: Lead: the three fronts' integrality demands are one normal form
+(one-sided small-representative avoidance on a 3^D-vs-2^H affine
+lattice) bridged by the affine-square identity. Reductions exact,
+but the shared object is a coordinate system, not an instrument
+(three refuting witnesses). On the CARRY corner (C-Delta) is
+proved exactly equivalent to non-realization: no further
+coordinate change is progress; height/Liouville pinches have zero
+margin. Missing object: a band-to-digit transfer. Tier 0.
+
+[[spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master: every
+non-eventually-periodic anchor word with rho_N -> infinity has
+V(W) not in Z_{>0} — equivalent to the UNION of the two divergence
+shells' integrality contents (weaker-but-informative vs L529);
+published coordinates: the integer slice of Bernstein–Lagarias
+Periodicity, open half, expanding words — no published partial
+result. MI: L568's named-missing windowed coset-minimum bound; three
+window regimes = the three shells' filters. Bridges priced. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
 L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01

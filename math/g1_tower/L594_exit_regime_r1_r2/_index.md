@@ -43,7 +43,7 @@ statement: |
   REGIME INFINITELY OFTEN. (Exit DENSITY is not claimed: L579(iv) yields
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
-status: proved
+status: refuted
 tier: 0
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
@@ -106,7 +106,24 @@ the committed probes.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; authored and verified same-chain
+Refuted as stated, tier 0 — a second independent cycle (the root pool's
+second-cycle docket, lot 2, structurally disjoint from the first
+vehicle) refuted the card AS PRINTED on two defects, graded at the root
+pen: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
+card labels the result `proved` — the composition is valid but the
+result is CONDITIONAL until L579(iv) survives an independent pass (and
+L579 is itself refuted-as-stated in the owner's adjudication wave, so
+the condition is live); (2) the exact wild-subcorpus census is not
+reproducible from the frozen artifact (its generator is absent — an
+unauditable whole-statement clause; the count was not numerically
+contradicted). R-1 SURVIVES both cycles outright (the cofactor law
+`s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
+Repair is the owner's pen: restate R-2 as an explicit conditional (or
+prove the bounded-tail exclusion in place), and commit the census
+generator with pinned counts or delete the census sentence. The
+paragraph below records the FIRST cycle's result, kept for the record.
+
+First cycle: authored and verified same-chain
 (non-author within the front). The pinned statement survived an
 independent fresh-context adversarial verification charged to refute it,
 reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`:
@@ -116,9 +133,14 @@ immediate); R-2 is a valid composition conditional on L579(iv) — the
 pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
 the infinitely-often quantifier) failed — and the census totals
 reproduced on a disjoint direct-anchor route. The tier assertion stays
-gated on the verification of the consumed rows L577/L579 (a pooled
-dependency-ordered verify pass is staged); the consequence sentence is
-pinned to its colon clause's narrow reading in the statement. Row
+gated on the verification of the consumed rows L577/L579, and the gate
+does not clear: L577's leg is met (the pooled dependency-ordered pass
+adjudicated L577 refutation-failed), L579's is not (that pass adjudicated
+L579's package refuted-as-stated on evidence and consequence surfaces; the
+consumed (iv) fragment survived the pass's independent rederivation, and
+L579's card is repaired) — the gate now reads: gated on L579's repaired
+card surviving a verification pass; this row stays tier 0. The consequence
+sentence is pinned to its colon clause's narrow reading in the statement. Row
 citations read live tiers: L379 tier 1 (fenced to hop identities), L577
 and L579 tier 0, L428 open (machinery citation).
 
@@ -130,11 +152,13 @@ and L579 tier 0, L428 open (machinery citation).
 - [x] Independent fresh-context adversarial verification (run at the pin
   above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
   consequence sentence pinned to its colon clause's narrow reading).
-- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
-  over the consumed spine rows (L577, L579).
+- [ ] Tier assertion: gated on L579's repaired card surviving a
+  verification pass (L577's leg of the gate is met: refutation-failed
+  under the pooled dependency-ordered pass).
 
 **Next:**
 
-1. The pooled dependency-ordered verify pass over the consumed spine rows.
+1. L579's repaired card through a verification pass (the remaining leg of
+   this row's tier gate).
 2. Consumers: the door's exit-price pose (what does the exit hop pay, in
    which currency) composes against this card's regime facts.

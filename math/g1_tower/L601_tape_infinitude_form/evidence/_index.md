@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:40:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower/L601_tape_infinitude_form/evidence
@@ -26,6 +26,14 @@ orbits, and the contrapositive shape on bounded orbits.
 [[g1_tower/L601_tape_infinitude_form/evidence/main.py|main.py]]: ...
 
 [[g1_tower/L601_tape_infinitude_form/evidence/tape_infinitude.py|tape_infinitude.py]]: ...
+
+[[g1_tower/L601_tape_infinitude_form/evidence/verify/_index|verify/]]: The keeper harness legs of the independent adversarial pass that
+re-derived and confirmed the core nu/DIV*/H1 proposition, the
+boundary cases, the exact sandwich and the naive-form fence while
+the pinned card fell on its batch edge and template overclaim --
+the repaired card consumed those findings. Closed-formula
+cylinder/boundary reproduction plus the H1-weakening fence witness
+(unbounded pd depths, recurrent depth 2: DIV* holds, H1 fails).
 
 ***
 

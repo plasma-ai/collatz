@@ -162,3 +162,25 @@ seats independently fell back to reading codex session rollouts to attribute an
 attack's served model, and a model-drop event is visible only when the harness
 happens to emit one. Resolution: the harness stamps the served model into each
 step row's metadata at step end, making pin audits mechanical.
+
+## A rejection rule the lens runs but does not yet state as doctrine
+
+**Twin-transportability as a hard pre-kill: an argument that spends nothing at
+its named sign-sites is rejected before any work is priced.** The lens's
+covariance kill test asks where the +1 enters an instrument's pinch, but it is
+stated as a test to run, not as a rejection rule with a certificate: a
+transfer-step argument that spends nothing at its named sign-sites is
+twin-transportable — it works verbatim on the `3n−1` lane, where the target
+statement is false (the twin's small cycles are the standing countermodel) — so
+its kill content is zero and the twin answer is the certificate. The in-class
+exemplar is the weld dichotomy's (g) kill pattern
+(`math/spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy`, clause
+(g)): the kill transfers inside the `DIV* ∧ H1` class exactly because its
+hypotheses are limit conditions and its sign consumption is localized in a named
+imported carrier — the pattern a lawful kill exhibits and the rule tests
+against. Where it bites: instruments maturing on the reformulation ladders
+repeatedly reach the same death by the covariance test after spend, when the
+twin certificate was computable at the plan seat for free. Resolution:
+`wiki/approach_vetting.md`'s kill tests absorb the rule in rejection form — an
+instrument whose candidate argument is twin-transportable at its named
+sign-sites is pre-killed, recorded with the twin witness, and spared any spend.

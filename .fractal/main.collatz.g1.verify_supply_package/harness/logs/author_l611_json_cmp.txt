@@ -1,0 +1,5 @@
+COMMAND: cmp <node>/tmp/author_l611_results.json <frozen-evidence>/results.json
+CMP_EXIT=0
+SHA256:
+acc3201a41c4b03ef7c3e34ec0e5476dd3d3bfd0b0db8d9465d5b9e981c97cf8  <node>/tmp/author_l611_results.json
+acc3201a41c4b03ef7c3e34ec0e5476dd3d3bfd0b0db8d9465d5b9e981c97cf8  <node>/tmp/frozen_837cce4d/math/g1_tower/L611_ess_uniform_count_import_row/evidence/results.json

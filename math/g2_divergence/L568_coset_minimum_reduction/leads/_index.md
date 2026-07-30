@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T06:13:04Z
+updated: 2026-07-30T11:48:33Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -58,14 +58,14 @@ D the carry vanishes, so the object is a section statement, not a
 quotient statement. Tier-0 lead material; identifications
 (i)-(iii) machine-checked at the (19,12) conductor.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]:
-Open lead: published subgroup-interval counts bound the
+[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: published subgroup-interval counts bound the
 NUMBER of small coset elements, so the windowed bound restates
 equivalently as discrete-log avoidance -- the dlogs of the few
 small elements avoid the wall-relevant windows. Relocates the
 mystery from minimum size to dlog position. Tier-0 lead
-material, not probed; adoption reads the probed copy on L419's
-ladder.
+material, not probed; adoption reads the live probed copy on
+L419's ladder (L419 itself is refuted-as-written terrain:
+citable, never relied on).
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration/_index|effective_density_calibration/]]:
 Open lead: BLMV's effective x2x3 results are the only unconditional effective

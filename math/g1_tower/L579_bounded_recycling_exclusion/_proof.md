@@ -125,6 +125,15 @@ gives `0 < eps_n < log2(1 + 1/x_{r_{n+1}})`, equivalently the integer check
 pairwise-distinct values (L29(i) supplies this on divergent orbits), the `N`
 anchor values `x_{r_{n+1}}` are distinct positive integers, so the multiset
 `{1/x_{r_{n+1}}}` is majorized termwise (after sorting) by `{1/k : k = 1…N}`
-and `Σ eps_n < Σ_{k<=N} log2(1 + 1/k) = log2(N+1)` exactly. The claim's
-NOT-claimed clause bounds what this proves: no divergence of the accumulated
-deficit is asserted on general gap-bounded tails. ∎
+and `Σ eps_n < Σ_{k<=N} log2(1 + 1/k) = log2(N+1)` exactly. On a DIVERGENT
+orbit the error is an orbit constant: `eps_n = log2(1 + u_n) <= u_n/ln 2`
+(from `ln(1 + t) <= t` at `t = u_n > 0`) with
+`u_n = (2^{g_n} − 1)/(3^{d_n}·m_n) < 1/x_{r_{n+1}}` (the f-bracket above);
+anchor values are odd points of the orbit, so FLOOR
+([[spine_potential/L683_garcia_tal_floor/_index|L683]], consumed here: a
+divergent positive T-orbit's reciprocal sum over its odd points converges)
+gives `Σ_n eps_n <= (Σ_n 1/x_{r_{n+1}})/ln 2 < ∞` — the claim's `C`, an
+orbit-dependent constant with no effective bound claimed, making the deficit
+certificate N-free on divergent orbits. The claim's NOT-claimed clause
+bounds what this proves: no divergence of the accumulated deficit is
+asserted anywhere; on general tails the log-in-count display is the claim. ∎

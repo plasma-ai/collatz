@@ -7,7 +7,7 @@ desc: |
   monotone under left extension, so threshold pruning is complete;
   off the stems 2^tau and 2^(tau-1)1, tau >= 55 forces
   minpos > 5*10^9, with 55 optimal (tau = 54: 971546410); exact odd
-  off-stem minima tabulated to tau = 53. Proved, tier 0; map:
+  off-stem minima tabulated for 2 <= tau <= 53. Proved, tier 0; map:
   M_{3,+1}, Syracuse block form, orbit-order words.
 tags: []
 sources: []
@@ -39,7 +39,7 @@ statement: |
 
   (3) STEMS. c(2^tau) = c(2^(tau-1) 1) = 4^tau - 3^tau for every tau,
       with rep_{3^tau}(gamma) equal to 1 and 2 respectively, so both
-      stems stay below every threshold at every depth. Their two
+      stems stay below every threshold Y > 2 at every depth. Their two
       off-stem left extensions have the closed-form representatives
       rep(1.2^tau) = 1 + 3^tau and rep(1.2^(tau-1) 1) = 2 + 2*3^tau.
 
@@ -52,7 +52,8 @@ statement: |
 
   (5) MINIMA. The least positive odd representative, minimised over
       off-stem w in {1,2}^tau, is tabulated exactly with a word witness
-      for every tau <= 53 (evidence output). Restricting further to
+      for every 2 <= tau <= 53 (evidence output; at tau = 1 the two
+      stems exhaust {1,2}^1, so no off-stem word exists). Restricting further to
       prefix-drift-subcritical words at c_0 = 2 (A_i <= i log_2 3 + 2
       for every i) changes the value at exactly five of those depths,
       tau = 39, 40, 41, 42, 43; at every other tau <= 53 the two minima
@@ -132,6 +133,15 @@ two stems, shows the threshold optimal, and strengthens `10^9` to `5*10^9`.
 
 ## Roadmap
 
+- [x] Independent fresh-context adversarial verification ran
+  (verify pool, lot 3): refuted-as-stated on clause (5)'s tau = 1
+  boundary (no off-stem word exists at tau = 1) and a false
+  3^19-vs-5e9 inequality in clause (4)'s proof (the corrected 3^21
+  bound preserves the clause); repaired in place — clause (5) now
+  starts at tau = 2, clause (3)'s threshold consequence is qualified
+  to Y > 2, and the proof carries the corrected certificate. The
+  REPAIRED statement's independent re-verification has not run; the
+  row stays tier 0.
 - [ ] Extend the certified odd-minima table past `tau = 53` (needs a higher
   threshold; `tau = 54`'s off-stem odd minimum already exceeds `5*10^9`).
 - [ ] Settle the separate both-parity scan over `3 <= z <= 10^9` and its

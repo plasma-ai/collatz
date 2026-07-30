@@ -1,0 +1,23 @@
+command: .fractal/main.collatz.g1.verify_supply_package/tmp/venv_l612/bin/python .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/evidence/main.py --root .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612 --output .fractal/main.collatz.g1.verify_supply_package/tmp/author_l612_results.json
+Python 3.13.12
+PASS  B1_equals_exp_4_times_18_pow_9
+PASS  exhaustive_window_packing
+PASS  exponent_matrix_full_column_rank_W1_W4
+PASS  negative_control_count_does_not_locate_last_exception
+PASS  negative_control_floor_instead_of_ceil_fires
+PASS  negative_control_twin_carry_fires
+PASS  negative_control_word_mutation_fires
+PASS  negative_control_wrong_rank_fires
+PASS  real_bridge_and_normalized_identities
+PASS  real_full_subsum_scans_including_W2
+PASS  real_two_odd_and_valuation_ladder
+PASS  real_word_recovery
+exponent ranks: {"1": {"columns": 3, "rank": 3, "rows": 6}, "2": {"columns": 5, "rank": 5, "rows": 10}, "3": {"columns": 7, "rank": 7, "rows": 14}, "4": {"columns": 9, "rank": 9, "rows": 18}}
+real windows: {"1": 8000, "2": 8000, "3": 8000, "4": 8000}
+subsum windows: {"1": 5000, "2": 5000, "3": 1000, "4": 500}
+late exception index: 1000
+wrote .fractal/main.collatz.g1.verify_supply_package/tmp/author_l612_results.json
+author_exit=0
+CMP PASS generated results.json byte-identical to frozen results.json
+cmp_exit=0
+final_author_suite_exit=0

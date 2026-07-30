@@ -1,0 +1,12 @@
+COMMAND: git archive 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382 [L611/PDF/library paths] | tar -x -C .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d
+ARCHIVE_EXIT_CODE=0
+EXTRACTED FILES:
+math/g1_tower/L611_ess_uniform_count_import_row/_index.md
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/_index.md
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/assets/SHA256SUMS
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/results.json
+PRIMARY PDF:
+math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf
+LIBRARY INDEX:
+math/library/diophantine/s_unit/_index.md

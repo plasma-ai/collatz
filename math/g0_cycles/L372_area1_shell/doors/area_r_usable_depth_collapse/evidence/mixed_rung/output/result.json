@@ -1,0 +1,113 @@
+{
+  "all_ok": true,
+  "arithmetic": "exact integers",
+  "boundary_transport_failures": 0,
+  "census_scope": {
+    "cyclic": "two formal P/N patterns at each of q adjacent cyclic seam pairs",
+    "interior": "the fixed-cut subset r=1,...,q-2; no multiplication by rotations",
+    "letter_valid_only_for_the_zero_hit_claim": true,
+    "levels": [
+      3,
+      13
+    ]
+  },
+  "cf": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    1,
+    5,
+    2,
+    23,
+    2,
+    2,
+    1,
+    1,
+    55
+  ],
+  "cf_expected": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    1,
+    5,
+    2,
+    23,
+    2,
+    2,
+    1,
+    1,
+    55
+  ],
+  "cf_ok": true,
+  "convergents_3_to_14": {
+    "10": [
+      50508,
+      31867
+    ],
+    "11": [
+      125743,
+      79335
+    ],
+    "12": [
+      176251,
+      111202
+    ],
+    "13": [
+      301994,
+      190537
+    ],
+    "14": [
+      16785921,
+      10590737
+    ],
+    "3": [
+      8,
+      5
+    ],
+    "4": [
+      19,
+      12
+    ],
+    "5": [
+      65,
+      41
+    ],
+    "6": [
+      84,
+      53
+    ],
+    "7": [
+      485,
+      306
+    ],
+    "8": [
+      1054,
+      665
+    ],
+    "9": [
+      24727,
+      15601
+    ]
+  },
+  "cyclic_letter_valid_expected": 146008,
+  "cyclic_letter_valid_hits": 0,
+  "cyclic_letter_valid_total": 146008,
+  "cyclic_letter_valid_total_ok": true,
+  "interior_letter_valid_hits": 0,
+  "interior_letter_valid_total": 145996,
+  "normalization_failures": 0,
+  "planted_controls": {
+    "divisible_by_3_coefficient_rejected": true,
+    "lost_parity_bit_rejected": true,
+    "planted_hit_detected": true,
+    "strict_size_equality_rejected": true
+  },
+  "planted_controls_ok": true
+}

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-07-30T11:48:33Z
 ---
 
 # g2_divergence
@@ -133,41 +133,41 @@ odd Syracuse point has a 00-free image exactly on words 1^a(01)^m, with the
 exceptional a=1 power-of-two branch isolated, non-boundary re-entry only at
 a=2, and no three consecutive saturated points above 1.
 
-[[g2_divergence/L565_ks_mass_closing_composite/_index|L565_ks_mass_closing_composite/]]:
-L565 (the KS-mass closing composite for kill(S)): for every distinct-values
-positive T-orbit the charged beyond-threshold window mass sum_j (g*(j)+1)
-N^bT_j 2^{-j} is finite -- financed leg by leg from recorded corridor caps;
-given it, run mass is finite (L343) and the reciprocal-sum floor follows
-(L330), so the (S)-leg and with it the DIV face close on all divergent orbits.
-A composition claim: kill(S)'s single remaining object, its honest gaps carried
-as doors. Map: T / Syracuse odd points.
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565_ks_mass_closing_composite/]]: L565 (conditional KS-mass cashing lemma -- refuted as stated by
+the pool2 pooled verification, re-scoped in place): under five
+named financing hypotheses (exhaustive window-class allocation,
+per-class charge/count caps, an all-levels up-exit tail,
+convention routing, dominance over sum_j j R_j 2^{-j}) the
+charged beyond-threshold window mass is finite, and L343(c) +
+L330(a) cash finite run mass and the reciprocal-sum floor. No
+unconditional DIV closure. Map: T / Syracuse odd points.
 
-[[g2_divergence/L566_carry_four_gap_reduction/_index|L566_carry_four_gap_reduction/]]:
-L566 (the CARRY reduction -- kill(CARRY) in four named gaps): for a
-hypothetical divergent T-orbit realizing the CARRY face, the depth dichotomy on
-the carrier L396 forces saturation/occupancy structure on the bounded branch
-and funnels the unbounded branch into the deep-funnel object, with every other
-known instrument class fenced at the live rows' own tier 0 -- kill(CARRY)
-reduces to exactly four named gaps, carried as this claim's doors. A target
-map, not a kill. Map: T.
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566_carry_four_gap_reduction/]]: L566 (conditional CARRY branch template -- refuted as stated by
+the pool2 pooled verification, re-scoped in place): for a
+CARRY-face orbit with carrier depth d_i = v_2(x_i + 1), IF a
+proved SAT package kills every bounded-depth alternative and a
+proved DEEP inventory/weld plus a consumer-strength windowed
+bound kills every unbounded-depth orbit, THEN the face is
+empty. Sufficiency only; no four-gap exhaustiveness, no branch
+theorems, no universal design laws. Map: T.
 
-[[g2_divergence/L567_deep_funnel_identification/_index|L567_deep_funnel_identification/]]:
-L567 (the deep funnel -- one object): the CARRY-DEEP residual (the v3 object),
-the 3-adic kernel's pointwise gap, and the coset-minimum target are one object,
-multiply witnessed from three independent directions (depth-mantissa expulsion,
-arrival-mantissa canonicalization, the single-inequality form), with every
-Fourier/moment/completion detour priced closed. One coset-minimum increment
-advances all three programs -- fund the gate once. A target-map identification.
-Map: T.
+[[g2_divergence/L567_deep_funnel_identification/_index|L567_deep_funnel_identification/]]: L567 (conditional funnel transfer -- refuted as stated by the
+pool2 pooled verification, re-scoped in place): the
+depth-mantissa identity v_2(x - x') = min(d, d') (d != d') or
+d + v_2(m - m') (d = d') holds unconditionally; L548's f = 1
+kernel identity stops at conductor 3^{2k_1}, not an L568
+window; and IF a bidirectional inventory/transport theorem
+lands, THEN L568 windowed-minimum lower bounds transfer to the
+inventoried stratum. No one-object identity. Map: T.
 
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568_coset_minimum_reduction/]]:
-L568 (the coset-minimum reduction, complete and pinned): every residual
-geometry the source program's verified set names -- hover zero-runs, corner
-one-runs, the kernel's periodic-tail minimal representatives, and their 3n-1
-twins -- is exactly and bidirectionally an offset-windowed small-representative
-event for one recursive family of <2>-cosets at S-unit conductors; the bound
-itself is the single missing object (the board's center gate). Map: T + 3n-1
-twin.
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568_coset_minimum_reduction/]]: L568 (elementary coset dictionary + conditional reduction --
+refuted as stated by the pool2 pooled verification, re-scoped
+in place): for every odd D >= 3 and unit b, the
+zero-run/twin/sieve dictionary holds unconditionally; IF an
+exhaustive bidirectional inventory theorem carries lift,
+anchor, and the 2/3-prime identification across every rung,
+THEN windowed-minimum lower bounds transfer to exactly that
+class. The bound stays the missing object. Map: T + 3n-1 twin.
 
 [[g2_divergence/L585_regular_variation_capacity_package/_index|L585_regular_variation_capacity_package/]]: The regular-variation obstruction, its sharp index-one fence and resolvent
 corollary, and the exact finite-antichain criterion for a

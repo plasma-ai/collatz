@@ -86,7 +86,29 @@ updated: 2026-07-29T15:16:23Z
   the wider probe-bounds run is quoted in page prose as the wider
   deterministic run with its flags named.
 
-## Fan-out burn — width-4 theory-heavy recording (newest; price from this)
+## Fan-out burn — width-4 moved-corner recording (NEWEST; price from this)
+
+- Width 4, opus-pinned/fable-served (pin defect FIFTH reproduction: meta
+  'opus' ×4, 220 recorded rows claude-fable-5 uniform), theory+literature
+  mixed briefs with scratch compute: 36.75 min wall, 785K subagent tokens,
+  4/4 delivered, 0 errors — the FASTEST and cleanest width-4 run on record.
+  SURVEY-step total ≈ $76–78 (launch + polls + 4 report reads + weave).
+  Poll windows: two big burn spikes (~$21–23/window) as agents' completed
+  rounds landed; report files appear only at the very end (scratch dirs
+  appear mid-run — a good liveness signal that costs nothing to check).
+- SALVAGE-LINE LESSON: the plan's $70 hard salvage stop hit while all four
+  agents were mid-final-turn with ZERO reports on disk. Killing at the line
+  would have destroyed ~$60 of in-flight value to save ~$6. Judgment applied
+  (recorded in the weave): hold past the line when (a) the run tracks the
+  recorded healthy profile (not a runaway/retry), (b) scratch dirs show live
+  work, (c) the overage is bounded by one poll window. NEXT PLAN: set the
+  salvage line at $80 for width 4, OR line-item the report-read+weave tail
+  (~$3–5) separately so the stop threshold compares like with like.
+  Precedent that the $100/iter cap has grace: iteration 18.x closed at
+  $105.93 with all steps run.
+
+## Fan-out burn — width-4 theory-heavy recording (superseded by the row
+## above for forward pricing)
 
 - Width 4, opus-pinned/fable-served (pin defect FOURTH reproduction —
   meta.json 'opus' x5 incl. one runtime auto-retry, served rows

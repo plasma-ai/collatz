@@ -27,6 +27,10 @@ mutations. Standard library only; no floating point in any decision.
 
 ***
 
+**Adopted by the owning front as a standing design fence** beside the
+cofinal-clearance fence; both bind every pose against the post-FLOOR
+residual.
+
 **Lead, tier 0 (author-recorded).** THEOREM N and its closed forms are a
 **candidate proof awaiting adversarial audit**; the finite replay is
 **computational evidence** with its scope stated. No verification tier is

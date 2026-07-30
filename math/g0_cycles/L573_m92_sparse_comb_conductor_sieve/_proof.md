@@ -62,9 +62,10 @@ This proves F + 2^58 < x < 3T/2 < X*.
 Exact certificates give p = 17218217 prime,
 p - 1 = 2^3 * 53 * 40609 with prime cofactors, p | Delta with
 2^A == 3^K == 5853653 (mod p), and z = 2 * 3^{-1} (mod p) of exact
-order p - 1 (the evidence certifies primitivity by the exhaustive log
-table: the orbit closes at k = p - 1 having hit p - 1 distinct
-classes). Reducing (1) modulo p and collecting the r-dependence:
+order p - 1 (the evidence certifies primitivity by prime-cofactor
+exponent tests: z^{p-1} == 1 and z^{(p-1)/q} != 1 for each prime
+q | p - 1, the `primitive_checks` list of evidence/main.py). Reducing
+(1) modulo p and collecting the r-dependence:
 
     S(w_{h,t,r}) == C_t + D_h z^r  (mod p),                            (2)
     C_t = 3^K (1 + z^t) - 2^{K+91},

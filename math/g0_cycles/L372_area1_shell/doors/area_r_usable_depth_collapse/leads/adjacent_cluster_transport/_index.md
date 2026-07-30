@@ -1,0 +1,109 @@
+---
+name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
+desc: |
+  Lead (candidate, tier 0): the mixed rung's coalescence is not special
+  to 2+1 — any letter-valid defect cluster on CONSECUTIVE heights
+  coalesces to one carry monomial eta c 2^V 3^B before the Wronskian,
+  and M21-X's T/H transport closes it wherever |c'| |D_{j-1}| <
+  3^{q_{j-1}} (implied by |c'| < (5/4) q_j) and Cond+ holds. Instantiated
+  at the area-3 three-consecutive-unit stratum: all 32 coefficient
+  cases nonzero, |c'| <= 47, per-site certificate green at j = 7,8,
+  envelope closure exact at j = 7..13, uniform for j >= 14 via L328.
+  The genuinely open area-3 shape is non-adjacent support. Needs a
+  claim id from the root before promotion to a shell.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
+# g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: ...
+
+***
+
+**Standing: candidate proof, author-recorded (tier 0); needs a claim id
+before any shell promotion, and the non-author audit before any tier
+motion.**
+
+## The observation
+
+The mixed 2+1 rung's decisive step — adjacent defect terms coalesce into one
+carry monomial *before* the Wronskian is applied — is not special to a 2+1 pair.
+For a defect cluster supported on **consecutive** heights E_r … E_{r+k}, the
+k+1 increments share a common 2-power and a common 3-power, so
+
+    rho(w') - rho(s_j) = eta * c * 2^V * 3^B,
+    B = q_j - r - k - 1,   c an explicit integer in the cluster's
+                           sign pattern and local letters.
+
+The T/H transport of the mixed rung then applies **verbatim**: the coefficient 13
+is used in exactly two places — the budget c|D_{j-1}| < 3^{q_{j-1}} and the two
+nonvanishing witnesses (c odd, 3 nmid c, both automatic after stripping 2s and
+3s from c).
+
+## Statement (candidate)
+
+Let w' be a letter-valid perturbation of a rotation of s_j whose height defect is
+supported on consecutive positions r..r+k, with coalesced coefficient c != 0
+stripped to c' odd and prime to 3, and let V, B be as above. If
+
+    |c'| * |D_{j-1}| < 3^{q_{j-1}}     and     A - V >= 1,
+
+then D_j does not divide rho(w') at every convergent level where L372's
+Cond+(j) holds. Since L372(S) gives |D_{j-1}| < (4/5) 3^{q_{j-1}}/q_j, the
+budget is implied by **|c'| < (5/4) q_j**.
+
+Proof: the mixed rung's sections 2-3 with 13 replaced by |c'|. Only two constants
+move, both in the H frame and both absorbed by Cond+: stripping 2s can only
+RAISE V, so the T bound (which uses V's lower bound) is unchanged; the H case
+(10) uses V's upper bound, and V <= E_r + 2 widens its second term to
+3^{r+4+2 log_3 2} < 3^{r+6}, while q - B = r + delta with delta <= 3 gives the
+first term <= 3^{r+3} and case (9) <= 3^{q'+4}. Every H term is then
+< 3^{q'+Q+10}, and Cond+ leaves margin q - Q - (q'+Q+10) >= 1.2 Q + 2 > 0.
+
+## Instantiation: the area-3 three-consecutive-unit stratum
+
+This is the **adjacent-support part** of the door's remaining three-distinct-unit
+component (the reduction of record's "exactly two items").
+
+- Coefficient table computed exactly over all **32** cases (8 sign patterns x 4
+  local letter patterns (e_r, e_{r+1}) in {1,2}^2): every c is **nonzero**;
+  max |c| = 74, stripping to |c'| <= 47 (the attained values are 1, 5, 7, 11,
+  13, 17, 19, 23, 29, 31, 37, 47). Budget: 47 * (4/5)/306 = 0.123 < 1, so the
+  budget holds at every j >= 7.
+- The coalescence identity holds **literally** at all 1,960 letter-valid interior
+  adjacent unit triples over j = 3..8, checked against direct perturbed-word rho:
+  zero mismatches.
+- The exact per-site T/H certificate closes **every** site at j = 7 (558 sites)
+  and j = 8 (1,224 sites): zero failures. All failures sit at j in {3,4,6} — the
+  same finite base the mixed rung leaves to exact tables; j = 5 also closes by
+  frame.
+- Envelope closure verified exactly at **j = 7..13** with the widened constants
+  (47|D_{j-1}| < 3^{q'}, T envelope, widened H envelope 2*3^{q'+10} q^+ < |D_j|,
+  Cond+): all true. For j >= 14 Cond+ is L372's L328 closure, so the argument is
+  uniform.
+
+Evidence: `evidence/new_adjacent_cluster.py` (table + literal identity +
+per-site certificate; per-site legs run at j = 3..8 — j >= 9 per-site is
+open, envelope-only) and `evidence/new_cluster_envelope.py` (per-level
+envelope closure at j = 7..13). Logs beside them under `evidence/`.
+
+## What this does NOT do
+
+It does not touch the **non-adjacent** three-unit support, where no coalescence
+occurs and the object remains a genuine 3-monomial S-unit sum. That is the
+sharpened area-3 frontier and is the honest next pose. It asserts no tier, and
+it does not touch L526.
+
+## Why it is worth filing
+
+It converts the mixed rung from a one-family result into a **reusable transport
+lemma with an explicit coefficient budget**, and it says something the door does
+not currently record: at area 3 the difficulty is not the number of defects but
+whether their support is connected. Every fully-adjacent cluster of width w dies
+as soon as 2^{2w+1} < (5/4) q_j — at j >= 7 that already covers w <= 3.

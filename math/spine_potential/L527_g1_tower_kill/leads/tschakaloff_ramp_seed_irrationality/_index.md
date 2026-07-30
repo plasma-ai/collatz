@@ -215,3 +215,27 @@ Novelty is unresolved
 the located p-adic Tschakaloff primaries were not fetched and
 hypothesis-checked, and the argument is written self-contained so that
 validity does not rest on novelty.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 1 of the 3.9 intake.** The first explicit, infinite,
+named DIV\*-and-H1 family carrying TIF\*'s conclusion — the exact
+object the integrality address
+([[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|integrality_sole_address]])
+demands and the only candidate instrument on file that consumes
+integer realization rather than positional data. The candidate proof
+is self-contained with four exit-determining legs; the non-author
+audit is commissioned at the fleet pool (the front's commissioning
+answer of record), and the mint on survival is this front's, gated by
+the fleet minting rule. Consumption condition: no G1 chain leans on
+the family's irrationality until the audit survives; until then the
+lead navigates (link 4's transfer gap — non-AP H1 schedules whose
+regrouping still collapses to a one-value q-ladder — is the named
+attack and is claim-sized spawn material if it resists two poses).
+Composes with
+[[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain]]
+(the deposit series is the same object in exit-scale coordinates) and
+gains weight from the S-unit/radical and coset closures on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door: with those currencies priced out, the integrality address
+carries the surviving injection load.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T03:32:21Z
+updated: 2026-07-30T15:27:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -27,6 +27,17 @@ no explicit c_eta, and the held Rhin measure dominates every
 fixed-eta abc bound asymptotically. Machine-checked radical
 identity and twin fixture; primary-source scope audit of the one
 refereed abc-to-Collatz conditional.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/_index|adverse_selection_wald_mechanism/]]: Open lead: the corner census's adverse-selection correction has a
+mechanism -- survivors of the exact descent+budget cuts are
+Cramer-tilted meanders at the corner's own density 1/log2(3), their
+kill price obeys an exact Wald first-passage identity, and five
+recorded production numbers reproduce from the two-parameter
+fluctuation model with zero fitted constants. An instrument offer to
+the return-time census route's owner: the posed one-page
+optional-stopping note plus the monotone (v,B)-grid sandwich would
+upgrade the census price curve -- the corner's purchase bar of record
+-- from sampled to theorem-grade. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in
@@ -79,6 +90,14 @@ exactly that. Piecewise translations of a Cantor set are the habitat of
 Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/_index|monks_ap_sufficiency/]]: Reformulation lead (literature import): the conjecture — and
+separately the nontrivial-cycle and divergent-orbit conjectures —
+is restatable on ANY single arithmetic progression {A + Bn}
+(Kenneth Monks 2006, Proc. AMS 134). Direction: equivalent; the
+bridge is published, so the entry is pure domain freedom: any
+future positive argument may choose one AP to its liking. No
+corpus consumer yet; twin-transports verbatim (consumes nothing).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]:
 Open literature lead: Juschenko-Monod (Theorem A) makes topological full groups

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T14:02:53Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/doors
@@ -32,6 +32,16 @@ highest-leverage single purchase on the front.
 Open door (rank 1, DIV face): the KS-mass closing composite is kill(S)'s single
 remaining object -- landing it closes the DIV face on all divergent orbits, and
 through the exact factorization the same purchase pays the kill(FD) cell.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
+tier-1 theorem on divergent orbits, L683 + L325(e)) from H2. The
+instrument space is narrowed by theorem to one datum — Archimedean
+stabilization of the least cylinder representatives — consumed
+through an orbit-level law; word data, local residues,
+bounded-depth mantissa bounds, absolute-value bounds, the
+accumulated depth-1 carry-correction product, and word-level
+consecutive-repetition arithmetic are all fence-crossed with
+bricks. Bar fixed before pricing.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant/]]:
 Walled door: the twisted continuant -- one invariant meant to price both

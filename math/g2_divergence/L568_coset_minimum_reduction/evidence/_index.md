@@ -37,3 +37,12 @@ clauses -- the residual-geometry reduction, the transport law, the
 nine-rung minima, and every windowed constant -- stay at recorded standing; their owed
 verifications are the claim's doors, and this leg is NOT a
 substitute for the windowed-table pass.
+
+The elementary identity layer this leg certifies additionally carries two
+independent re-derivations, recorded as author-side verification notes on the
+claim page (tier unchanged): the pool2 steward's structurally disjoint
+exact-arithmetic harness (committed with its report under
+`.fractal/main.collatz.g2p.verify_g2p_pool2/`), and a second author-side
+re-derivation whose independent harness reproduced the same sweep totals
+exactly and added the exactness identity S*D = b*(2^P - 1) and the
+z_max >= 1 rider.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower
@@ -255,16 +255,19 @@ rate, financing horizon, clearance caps, carry tax,
 last-argmax-is-pd, tie-safe pd-reset propagation, terminal-reset
 deferral inflation, and the (★) score/bank identity by citation.
 Bookkeeping consolidation; bounds nothing; not a discriminator;
-twin-symmetric throughout. Map: T.
+plus-lane (3x+1) only — the twin carry has the opposite sign (the
+5→7→10→5 fence on the card). Map: T.
 
 [[g1_tower/L600_post_tape_universality/_index|L600_post_tape_universality/]]: L600 (post-tape universality, the finite-window obstruction
-theorem): every finite word of positional anchor-stream data —
-parities, depths, gaps, bank comparisons, regime/exit types,
-stretch lengths, 3-adic writes, pd flags, clearance thresholds —
+theorem): every finite odd-start parity word — with the window
+data it determines: depths and gaps of in-window runs, bank
+comparisons, regime/exit types, stretch lengths, 3-adic writes —
 is realized on a positive integer orbit strictly after tape
 exhaustion, with access payment exactly 0. No finite-window
-positional conditioning forces a new inverse-cylinder bit; deletes
-a class of proofs, kills nothing. Map: T.
+positional conditioning forces a new inverse-cylinder bit; pd
+flags and clearances are NOT window data — they read the unbounded
+future (the clearance fence on the card). Deletes a class of
+proofs, kills nothing. Map: T.
 
 [[g1_tower/L601_tape_infinitude_form/_index|L601_tape_infinitude_form/]]: L601 (the tape-infinitude form): L527 with the block machinery
 removed — divergence and H1 are exactly positional

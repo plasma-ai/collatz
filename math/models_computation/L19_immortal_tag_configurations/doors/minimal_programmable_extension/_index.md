@@ -66,13 +66,19 @@ with the former DEC exception closed, and the least modulus is exactly
 The door remains open outside that discipline, and the closure is exactly
 as wide as its grade: at orbit-only correctness the modulus bound is false
 outright (a six-configuration witness at modulus 6 against \(6b(P)=12\)),
-so an exact below-side one grade down must be re-derived from scratch —
-while whether an orbit-only simulation can enter a single completion,
-Fence 1's named gap, remains open. Its other next pushes: nonseparable,
+so an exact below-side one grade down must be re-derived from scratch — and orbit-grade single-completion entry, Fence 1's named gap, is settled
+**enterable at toy grade** on the lead (an explicit modulus-3 GCF reproducing
+a designated finite orbit), with the unbounded-universal orbit-grade case
+open. Its other next pushes: nonseparable,
 phase-varying, or microcoded encodings; \(\mathrm{GCF}(3)\) reachability;
-and an actual universal construction below modulus 396 — which, by the
-exact floor, this route reaches exactly when a compatible universal
-two-counter machine with at most 65 bisimulation classes exists.
+and an actual universal construction below modulus 396 — where the explicit
+published route is now decided against: Ivanov's 278-state weakly universal
+two-counter machine quotients to exactly 270 bisimulation classes, so this
+route prices it at \(6\cdot270=1620>396\) (tier 0, conditional on the exact
+floor; comparison-currency qualifier on the lead), and the residual is
+two-sided at candidate-proof grade — a strict beat needs a compatible
+universal machine with \(b(P)\in[6,65]\) (\(m\in[36,390]\), 66 ties), the
+floor \(b(P)\ge6\) carried by the lead's five-class decidability theorem.
 
 **Why this door hangs on L19.** L19 fixes the instance fence on the tag side:
 the immortal configurations, and the corollary that a global termination
