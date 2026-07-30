@@ -195,8 +195,14 @@ on this front's disk; if either already composes L393(b) + L330(a) +
 L343(c)/L547(c) into an occupancy statement, the squeeze here is partially
 staked — check at adoption before pricing.
 
-**First increments.** (1) Grade the chain as one composed statement
-(composition-over-search; a page). (2) The named verification task:
+**First increments.** (1) Mint the block-filling exhibit: the two-sided
+population statement — Div ∧ CT forces R_j ≥ 2^j/(j² log^{1+ε} j)
+infinitely often while R_j ≤ 2^{j−1} always — as its own claim page
+(composition-over-search over the legs cited in the forcing chain above),
+with an exact occupancy-counter evidence leg (count R_j along sampled
+orbits and the filed realizer, checking each cited leg's ingredient in the
+composed inequality); it is the population theorem any repulsion statement
+at the L568 terrain must be shaped against. (2) The named verification task:
 a tier-1 pass on L393's (b)-(c) legs — the chain's only tier-0
 load-bearing link and its sign-site. (3) The pre-registered null-model probe is
 EXECUTED, kill-first data delivered: the local model is capacity-shaped,

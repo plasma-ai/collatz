@@ -1,18 +1,18 @@
 ---
 name: g0_cycles/L576_uniform_area2_exclusion
 desc: |
-  L576 (the uniform area-2 exclusion, open; dossier REFUTED AS
-  STATED by its commissioned audit): for every convergent level
-  j >= 4, no word obtained from a rotation of the standard necklace
-  by two distinct signed unit height defects has D_j | rho --
-  letter-valid or not; letter-valid at j = 3. The candidate-proof
-  dossier does not prove the uniform statement: Lemma SZ carries no
-  derivation and its 3.47/2.47 margins do not follow from the
-  declared imports (exact deficit: the dominant monomial needs
-  c >= 3.473433..., witnessed by 40^300 * 2^55 > 3^1041). The
-  underlying proposition remains open — independent exhaustive
-  enumeration through j = 6 found no letter-valid hit. Repair spec
-  on the owning door. Map: exact (3x+c)/2^e steps.
+  L576 (the uniform area-2 exclusion, open; repaired dossier is a
+  candidate proof awaiting adversarial audit): for every convergent
+  level j >= 4, no word obtained from a rotation of the standard
+  necklace by two distinct signed unit height defects has
+  D_j | rho — letter-valid or not; letter-valid at j = 3. The
+  predecessor dossier was refuted as stated by its commissioned
+  audit (Lemma SZ underived; 3.47/2.47 margins short by an exact
+  0.003433); the repaired dossier derives the bridge from the same
+  declared imports with exact integer predicates 49 q_{j+1} and
+  16 q_{j+1} (the deficit was decimal rounding, not missing
+  arithmetic). Independent audit of the repaired whole is the open
+  act. Map: exact (3x+c)/2^e steps.
 tags: []
 sources: []
 id: L576
@@ -44,7 +44,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T16:56:17Z
+updated: 2026-07-29T22:35:39Z
 ---
 
 # g0_cycles/L576_uniform_area2_exclusion
@@ -52,20 +52,29 @@ updated: 2026-07-29T16:56:17Z
 [[g0_cycles/_index|..]]
 
 [[g0_cycles/L576_uniform_area2_exclusion/_proof|_proof]]: Proof dossier for L576 (candidate proof awaiting adversarial
-audit): the exact two-defect collapse, the normalization lemma,
-the two-step Wronskian lemma W2S, absolute seam coordinates and
-the staircase cover, the witness lemmas, the per-case size lemma,
-the cover lemma under Cond2/Cond2'', and the level closure with
-the corrected four-application EIM tail.
+audit; the repaired successor of the audited dossier): the exact
+two-defect collapse, the normalization lemma, the two-step
+Wronskian lemma W2S, absolute seam coordinates and the staircase
+cover, the witness lemmas, the repaired size lemma with exact
+integer predicates (49 q_{j+1} / 16 q_{j+1}) and its term-by-term
+derivation, the cover lemma under Cond2/Cond2'' with exact
+interlocks, and the level closure with the exact-display
+four-application EIM tail.
 
 [[g0_cycles/L576_uniform_area2_exclusion/evidence/_index|evidence/]]: Machine evidence for L576, exact integer arithmetic: exhaustive
 two-defect census with per-configuration soundness at j = 5, 6
 (j = 6 through the D''-collapse), full staircase closure with the
 analytic cover tree at j = 7, 8, the one-step and two-step
 Wronskian identities exact per level, the Cond2/Cond2'' integer
-table at j = 4..13, the branch-analysis closures at j = 14, 15,
-16, and the corrected four-application EIM tail boundary
-instance at q_14.
+table at j = 4..13 with its expected-pattern verdict threaded
+into the driver, the branch-analysis closures at j = 14, 15, 16,
+the corrected four-application EIM tail boundary instance at
+q_14, and the definition-first exhaustive finite base scan at
+j = 3, 4, 5.
+
+[[g0_cycles/L576_uniform_area2_exclusion/leads/_index|leads/]]: Leads of L576, the uniform area-2 exclusion: observations and
+generalization candidates riding the claim's staircase machinery,
+each with its own runnable evidence.
 
 ***
 
@@ -104,44 +113,48 @@ bound; neither leg fires alone. No L167 descent object appears.
 **How to verify.** Walk
 [[g0_cycles/L576_uniform_area2_exclusion/_proof|_proof]] top to
 bottom (the collapse and W2S are a page of exact identities; the
-witness lemmas are two lines each; Lemma SZ's constants are the
-audit's highest-risk surface and are machine-validated at the
-enumerable levels; Lemma CV's interlocks are four lines of
-arithmetic; the level closure is exact integer checks plus the
+witness lemmas are two lines each; Lemma SZ now states exact integer
+predicates as the theorem and carries its full term-by-term
+derivation — the audit's highest-risk surface, machine-validated at
+the enumerable levels; Lemma CV's interlocks are three exact integer
+comparisons; the level closure is exact integer checks plus the
 four-application L328 tail). Then run `python3 evidence/main.py`
-(exact arithmetic, ~5 min): exhaustive closure at j = 5..8, the
-identity and Cond tables, and the tail boundary instance, exit 0 =
+(exact arithmetic, minutes, stdlib only): exhaustive closure at
+j = 5..8, the identity and Cond tables (verdict threaded), the tail
+boundary instance, and the finite base scan at j = 3, 4, 5; exit 0 =
 green.
 
-**Standing.** Open; the dossier is refuted as stated by its
+**Standing.** Open; the dossier standing is **candidate proof
+awaiting adversarial audit** (tier 0, author-recorded) — the
+repaired successor of a dossier refuted as stated by its
 commissioned independent audit (docket #1, pinned commit 92e35f0),
-with the killing arithmetic re-verified by the commissioning front:
-Lemma SZ — the all-level bridge — carries no derivation, and from
-only the dossier's declared imports ((S), (V), the theta bound) its
-dominant H2a margin requires
-c >= 1 + log_3(40/3) + (11/60) log_3 2 = 3.473433..., exactly
-witnessed by the integer comparison 40^300 * 2^55 > 3^1041 against
-the dossier's c = 3.47 (300 * 3.47 = 1041); the same 0.003433
-deficit hits the 2.47 alpha margin. Finite checks cannot close the
-missing quantifier, so the uniform statement is unproved as pinned.
-The verdict is NOT a counterexample to the proposition: the audit's
-own definition-first enumeration exhausted every rotation, seam
-pair, and sign pair through j = 6 (3168, 134480, 292136
-configurations at j = 4, 5, 6) and found zero hits beyond the four
-recorded letter-invalid j = 3 hits. Surviving fragments: the
-collapse and two-step identities (independently reconstructed), the
-finite-level closures at j <= 8, the lambda-tie case analysis, the
-(S) re-indexing at level j-2, and the four-application EIM tail
-line (its displayed coefficients round down but the ceilings 93871
-and 40994 hold — repairable). Repair spec on the owning door
-([[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier]]):
-re-derive the H2a/T2-beta/X2'' margins at >= 3.474 (and the alpha
-margin at >= 2.474) or replace the SZ bridge; the Cond+-only
-condition analysis and the three-line W2S-from-L372 derivation
-standing in
-[[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] are
-transplant candidates. The steward report's formal grading and the
-root countersign are pending; no tier is asserted.
+with the killing arithmetic re-verified by the commissioning front
+and retained in the proof's correction records. What the audit
+killed and the repair replaces: Lemma SZ's asserted 3.53/3.47/3.36/
+2.47 margins (underived; the dominant H2a requirement is exactly
+c >= 1 + log3(40/3) + (11/60) log3 2 = 3.473433..., witnessed by
+40^300 * 2^55 > 3^1041) and the machine's alpha threshold 15 q_{j+1}
+(log3 15 = 2.46497... < 2.474, unsound). The repaired Lemma SZ
+states rounding-free integer predicates (49 q_{j+1}, 16 q_{j+1}) as
+the theorem, derives every bound from the same declared imports
+((S), (V), theta at |theta| <= 1/12 — no sharper import consumed),
+and proves the cover interlocks exactly (49^2 < 3^11, 49^3 < 3^11,
+49^2 * 16 < 3^12); the binding margin of the whole chain is the
+two-theta T2/X2 line 40^15 * 2^4 < 49^15 (ratio 1.311962...). Every
+audit finding is discharged: the derivation exists on the page, the
+EIM displays are exact, the evidence gains the j = 3, 4, 5
+definition-first scan leg, the 16 q_{j+1} threshold, and the
+Cond-table verdict threaded into the driver's exit code. The audit's
+witness family rides the companion probe as a regression fixture.
+The repaired whole re-enters the verify channel (staged for the next
+pooled verify pass); independent fresh-context audit is the open
+act, and no tier is asserted. Highest-risk surfaces for that audit,
+recorded by the repairing iteration: splice fidelity of the repaired
+sections against the unchanged collapse/normalization/W2S/rotation
+sections; the general terminal X2''/top-pair algebra beyond the
+exhaustively tested a_j = 1 level (j = 6; symbolically re-derived
+and adversarially spot-checked at j = 12, 13 in the iteration
+record); the L328-dependent tail; whole-statement fidelity at j = 3.
 
 ## Roadmap
 
@@ -151,11 +164,20 @@ root countersign are pending; no tier is asserted.
   refuted-as-stated on the uniform bridge (Lemma SZ underived; the
   3.47/2.47 margins under-derived by an exact 0.003433) — the
   finite-level machinery and identities survived.
-- [ ] REPAIR (the dossier's successor): close the SZ gap — margins
-  at >= 3.474/2.474 from sharper imports, or a replacement bridge;
-  weigh the L587 transplants (Cond+-only conditions; W2S from L372
-  alone) which would also cut this dossier's own condition chain;
-  then re-enter the verify channel as the repaired whole.
+- [x] REPAIR (the dossier's successor): the SZ gap closed by
+  derivation from the same declared imports — exact integer
+  predicates 49 q_{j+1} / 16 q_{j+1} stated as the theorem, the
+  term-by-term size derivation on the page, exact cover interlocks,
+  exact tail displays, and the evidence's alpha threshold, Cond
+  verdict, and finite-base legs repaired; the L587 transplants were
+  weighed and not consumed (the bridge re-derives W2S organization
+  from L372 alone, so no new audit exposure is inherited). The
+  repaired whole stands at candidate proof awaiting adversarial
+  audit, tier 0.
+- [ ] Independent fresh-context adversarial audit of the REPAIRED
+  dossier (the open act; staged into the verify channel's next
+  pooled pass with the recorded highest-risk surfaces as the attack
+  map).
 - [x] The magnitude-2 single-defect component of the metric area-2
   shell: landed at every magnitude as
   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]

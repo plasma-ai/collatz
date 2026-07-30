@@ -8,18 +8,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:10:00Z
+updated: 2026-07-29T21:24:28Z
 ---
 
 # g2_divergence/L396_carry_deep_sat_reduction/doors
 
 [[g2_divergence/L396_carry_deep_sat_reduction/_index|..]]
 
-[[g2_divergence/L396_carry_deep_sat_reduction/doors/forced_structure_pass/_index|forced_structure_pass/]]:
-Open door: the carrier's forced-structure legs (F1) ramp density and (F2)
-deep-entry floor are three-line arguments that never received an independent
-pass -- the cheapest owed item on the CARRY board. Landing it puts a fully
-recorded-tier chain under the SAT half of the four-gap reduction.
+[[g2_divergence/L396_carry_deep_sat_reduction/doors/forced_structure_pass/_index|forced_structure_pass/]]: Open door, half discharged: (F1) ramp density's bare-divergence
+form is carried at tier 1 by citation (L45(iii)/(i)), with the
+NT sharpening a displayed three-liner; (F2) the deep-entry
+floor remains the open half. Landing F2 puts a fully
+recorded-tier chain under the SAT half of the four-gap
+reduction.
 
 [[g2_divergence/L396_carry_deep_sat_reduction/doors/survivor_gate/_index|survivor_gate/]]:
 Open door: the reduction's second gate targets a survivor CLASS (R_S, Q_S,

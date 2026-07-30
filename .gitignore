@@ -75,7 +75,10 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+# "cover" is mathematical vocabulary in the corpus (staircase covers);
+# the coverage-tool pattern above must not swallow math evidence dirs
 !math/**/cover/
+!math/**/cover/**
 
 # Translations
 *.mo

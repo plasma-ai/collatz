@@ -1,0 +1,121 @@
+{
+  "benchmark": "run <= 2*ceil(log2(d+1))",
+  "bounds": {
+    "d": [
+      1,
+      1000000
+    ],
+    "expanded_bits": 256,
+    "original_bits": 64,
+    "runs": "internal zero runs bracketed by one bits"
+  },
+  "failures": 6,
+  "first_failure_certificate": {
+    "L": 3,
+    "bracketing_one_bits": [
+      73,
+      81
+    ],
+    "conductor_g": 81,
+    "congruence": "3^5*m == 1 (mod 2^81)",
+    "d": 5,
+    "least_positive_representative_m": "9950006745799417075771",
+    "m_bits": 74,
+    "run": 7,
+    "visible_below_original_bit_horizon": false,
+    "zero_bits": [
+      74,
+      80
+    ]
+  },
+  "first_failures": [
+    {
+      "L": 3,
+      "bracketing_one_bits": [
+        73,
+        81
+      ],
+      "d": 5,
+      "run": 7,
+      "zero_bits": [
+        74,
+        80
+      ]
+    },
+    {
+      "L": 3,
+      "bracketing_one_bits": [
+        233,
+        243
+      ],
+      "d": 6,
+      "run": 9,
+      "zero_bits": [
+        234,
+        242
+      ]
+    },
+    {
+      "L": 4,
+      "bracketing_one_bits": [
+        180,
+        190
+      ],
+      "d": 12,
+      "run": 9,
+      "zero_bits": [
+        181,
+        189
+      ]
+    },
+    {
+      "L": 4,
+      "bracketing_one_bits": [
+        209,
+        219
+      ],
+      "d": 14,
+      "run": 9,
+      "zero_bits": [
+        210,
+        218
+      ]
+    },
+    {
+      "L": 5,
+      "bracketing_one_bits": [
+        156,
+        168
+      ],
+      "d": 30,
+      "run": 11,
+      "zero_bits": [
+        157,
+        167
+      ]
+    },
+    {
+      "L": 5,
+      "bracketing_one_bits": [
+        212,
+        224
+      ],
+      "d": 31,
+      "run": 11,
+      "zero_bits": [
+        213,
+        223
+      ]
+    }
+  ],
+  "global_max": {
+    "d": 308414,
+    "run": 26,
+    "zero_bits": [
+      9,
+      34
+    ]
+  },
+  "original_horizon_would_find_failure": false,
+  "scope": "falsifies the fitted constant 2, not the elementary dlog law or a general polylogarithmic theorem"
+}

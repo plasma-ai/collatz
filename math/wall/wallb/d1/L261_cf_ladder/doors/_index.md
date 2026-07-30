@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:56:00Z
-updated: 2026-07-24T14:50:52Z
+updated: 2026-07-30T01:32:13Z
 ---
 
 # wall/wallb/d1/L261_cf_ladder/doors
@@ -23,12 +23,14 @@ the near-periodic part of the face (sustained profile agreement needs
 exponentially large values); the entropic part — many defects against every
 fixed profile — is untouched and joins F1's unbounded-discrepancy residue.
 
-[[wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale/_index|g2z_all_scale/]]:
-G2'-Z, the all-scale statement: no integral orbit tail realizes any slope-1/L3
-mechanical word. Theorem Z certifies kills per-scale and per-computed-rung only;
-closing all scales decomposes into (R-a) rung availability beyond the certified
-ladder (b0 > 23683) and (R-b) a uniform-intercept timing lemma (three-distance).
-Irrationality-measure bounds are not a route.
+[[wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale/_index|g2z_all_scale/]]: G2'-Z, re-scoped to the values form: the tail-level SENTENCE (no
+integral orbit tail realizes any slope-1/L3 mechanical word) is
+proved at tier 1 by L362; the door's live content was the
+finite-window values form with effective per-rung ceilings, and
+L584 now carries it at every scale and every intercept -- (R-a)
+and (R-b) both dissolved, not proved. What remains open here is
+refinement only; the enemy-space frontier moved to the band-wide
+half (h2_cap_div) and the entropic bulk.
 
 [[wall/wallb/d1/L261_cf_ladder/doors/incompressibility_ledger/_index|incompressibility_ledger/]]:
 Walled door: the incompressibility/Kraft ledger route -- the halo law as a

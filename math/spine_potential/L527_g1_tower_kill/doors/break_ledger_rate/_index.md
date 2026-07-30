@@ -1,35 +1,31 @@
 ---
 name: spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 desc: |
-  Open door (rank 1): the divergent-side demand rate law, the g1
-  area's named missing object, now with its fixed bar stated on the
-  clearance currency — cost denominated in even steps and mantissa
-  bank along the canonical next-pd witness windows, never in window
-  length — clause 1 now REPAIRED: the stated cost vocabulary is
-  provably empty (per-window, stretch-rate, and per-hop forms all
-  closed by executed witnesses), so a candidate must inject
-  arithmetic content and may target the exit price of the
-  near-critical regime alone. A fragment ledger carries the
-  bounded-recycling, bounded-bank, and flat-face exclusions
-  (surviving complement: the unbounded bank on the drop rail), with
-  the exact price displays and the B-a obstruction record.
+  Open door (rank 1): the divergent-side demand rate law, with its
+  fixed bar on the clearance currency. Clause 1 REPAIRED: the stated
+  cost vocabulary is provably empty — candidates must inject
+  arithmetic content. The exit question is measured (the census);
+  its first candidate class is dead by theorem (the saturated flat
+  family); the height column carries the threshold law's
+  spacing-not-payment verdict. A fragment ledger, price displays,
+  and obstruction records carry the rest.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T20:51:48Z
+updated: 2026-07-29T23:44:48Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1: the
-near-critical per-window witness family (cost < 3 at unbounded
-clearance, both endpoints globally pd), the iterated staircase
-(accumulated cost < 3L at demand exponential in L, realized by an
-exact convergent seed), and the stretch ledger (clearance and even
-steps split one budget; the mean-depth corollary) — exact integers,
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1 (the
+per-window family, the iterated staircase, the stretch ledger),
+the exit census driver with its independent re-implementation
+(the sharpened question measured; CGN's globality kill), and the
+saturated flat family driver with its orbit-replaying control
+(the wall against clearance-priced exit bars) — exact integers,
 mutation-controlled.
 
 ***
@@ -186,6 +182,55 @@ This is the exact form of the
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
 ceiling]] for the per-hop class.
 
+## The exit census (the sharpened question, measured; tier 0, computational evidence)
+
+Domain, stated exactly: 100,554 deduplicated seeds — every `1 <= n < 100000`,
+the fixed closure/witness seeds, and the odd saturation skeletons `2^N - 1`,
+`2^N - 3`, `2^N - 5` for `2 <= N <= 200`. Every orbit reaches 1 below 500,000
+shortcut-T steps; 32 periodic tail steps certify suffix maxima. THIS IS A
+FINITE CENSUS AND ESTABLISHES NOTHING ABOUT DIVERGENT ORBITS.
+
+Regime: a hop is near-critical iff `g = 1` and `m' <= m`. A GENERALIZED EXIT
+is any complement hop — the extension is necessary, since the mandatory
+`g = 1, d_n = n+2` escape schedule can live forever on bank-increase hops and
+so never follows a nonempty regime stretch.
+
+- 1,888,645 anchor hops; 1,354,874 generalized exits; 364,232 nonempty
+  maximal regime stretches; 990,642 zero-prelude complement hops.
+  Conservation: `1888645 = 1354874 + 533771` (regime hops), exact.
+- Stretch lengths: `1:232594, 2:97105, 3:31808, 4:2134, 5:550, 6:30, 7:11`.
+  No stretch reaches F-1's length trigger `L > ceil(m_first/2)^2`, and none
+  has first depth above the safe `D_0` comparison. F-1 supplies no observed
+  exit payment. (Sharp edge: a length-2 stretch with first bank `B = 1`
+  WOULD trip the length trigger; none exists, because a regime hop out of
+  `B = 1` needs `2^{d'+1} = 3^d + 1`, forcing `d = 1` — the trivial cycle,
+  whose outgoing hop is not recorded.)
+- Exit classification, all generalized exits: `g>=2 only 790,842`,
+  `joint 197,827`, `g=1 bank rise 366,205`; cofactor share 72.97%.
+  After a nonempty stretch: `183,434 / 73,158 / 107,640`; cofactor share
+  70.45%.
+- Per-currency ranges over all generalized exits: `Δd` in `[-199, 196]`
+  (603,557 / 463,487 / 287,830 by sign); `ΔQ` on pd projection in
+  `[-61, 30]` (471,926 / 267,318 / 610,000 over the 1,349,244 pd-projected
+  exits); `Δlog₂m` in `[-197.4150, 313.4075]` (747,310 / 43,532 / 564,032);
+  `Δlog₂ x_e` on the 728,779 eligible pd windows in `[-5.9017, 11.4541]`.
+- Cofactor identity: zero failures on 1,888,645 anchor hops; `s = gcd(m,m')`
+  and `2^g - 1` both odd, so the sign-site valuation is
+  `v_2(3^d m + 2^g - 1) = g + d'`; the wrong-divisor mutation `s | 2^g + 1`
+  fires 202,674 times.
+- Equal-bank exits (`m' = m`) number 43,532 and NONE follows a nonempty
+  stretch. The exact zero is structural, not a bookkeeping artifact: every
+  such exit has `(m, d, g, d')` in `{(1,2,3,1), (3,3,4,1)}` — the tail hops
+  `3 -> 1` and `23 -> 5` — and both force `m | 2^g - 1`.
+
+Runnable checks: `evidence/exit_price_probe.py --seed-max 100000
+--step-cap 500000` (ends `RESULT GREEN`, eight planted mutations fire), and
+the independent re-implementation `evidence/independent_census_control.py`
+(anchors derived by walking maximal odd runs rather than the depth test;
+prints `CONTROL RESULT GREEN` with exact agreement on every count above —
+three passes on record: author, one fresh-context re-implementation, one
+digest-verified re-run with byte-identical output).
+
 **Obstruction record (dead candidate, do not retry).** The LOCK-ratchet
 linear law `E + (Δlog₂m)_+ ≥ ((5 − 3·L3)/5)·Q` is refuted on the flat
 family (`3d' = 5d + 2g`) at `(d, g, d') = (13, 2, 23)`, `Q = 65`, by the
@@ -206,6 +251,88 @@ controls: `evidence/bar_currency_witness.py` (the per-window witness
 family), `evidence/iterated_staircase_witness.py` (the staircase),
 `evidence/stretch_ledger_check.py` (the stretch ledger and mean-depth
 corollary).
+
+**THE SATURATED FLAT FAMILY — the wall against clearance-priced exit bars
+(proved statement, tier 0, own-chain; the proof walked line by line by a
+non-author fresh-context pass within this front's chain — not tier 1, the
+pass is same-chain).** For every `d >= 1` choose `g in {2,3,4}` with
+`d + g = 0 (mod 3)`, and put
+
+    d' = (5d + 2g)/3,  A = d' + g = 5(d+g)/3,  s = 2^g - 1,
+    b = the odd representative of 2^{-A} mod 3^d,
+    a = (2^A b - 1)/3^d,  m = s·a,  m' = s·b.
+
+Then `(m, d) -> (m', d')` with gap `g` is a genuine anchor hop of the
+shortcut map (verified by replaying the actual orbit: exactly `d` odd steps,
+then exactly `g` halvings, landing on `2^{d'} m' - 1`), and:
+
+- `gcd(m, m') = s = 2^g - 1` (the cofactor law is SATURATED);
+- `m'·2^{d'+g} = 3^d·m + (2^g - 1)` exactly, with source depth `d`, gap `g`
+  and landing depth `d'` all exact;
+- the hop is flat: `5d + 2g - 3d' = 0` — the score `3·v_2(x+1) - 2k` is
+  preserved across it;
+- its local reset entry is `3d' - 2g = 5d`, unbounded;
+- `m' < m`, from `2^5 > 3^3`.
+
+Consequently both factors of any cofactor-novelty-shaped payment are
+exactly one: `(2^g - 1)/gcd(m,m') = 1` and `max(1, m'/m) = 1`.
+
+**What it walls.** No bar on exit payments can be extracted from clearance
+size alone, and no counting or equidistribution argument over finitely many
+adaptive cosets can force the novelty factor above 1: for every `d` there
+is a hop whose novelty is identically 1 at local reset entry `5d`. The dead
+class is *any exit-price bar derived from the joint satisfaction of
+finitely many adaptive congruences* — the "multiply conditional coset
+costs" class. This wall is theorem-backed, not prose judgment.
+
+**Scope, loud.** This is a LOCAL anchor-hop family. It asserts neither
+global pd nor divergence, and naive chaining is impossible: `m' < m`
+strictly, so consecutive applications strictly decrease a positive integer.
+
+Runnable checks: `evidence/saturated_flat_family.py --d-max 300` (ends
+`RESULT GREEN`; two mutations fire) and the independent control
+`evidence/independent_flat_family_control.py --d-max 400` (replays the
+actual shortcut-T orbit per `d`, verifies score preservation, recomputes
+the payment as 1 against a saturated prior-carry lcm; prints
+`CONTROL RESULT GREEN`, `failure_count: 0`).
+
+**Obstruction record — CGN, the first bar-shaped exit-price candidate, and
+its death (a failed approach and the obstruction it revealed; tier 0).**
+CGN (cofactor-global novelty): with `L_{j-1} = lcm(c_1..c_{j-1})` over
+earlier exit carries `c_i`, `n_j = (c_j/s_j)/gcd(c_j/s_j, L_{j-1})`, on a
+divergent H1 orbit past the eventually-always `Q > V` onset, every block of
+`K(V) = ceil(log2(V+1))` successive generalized exits was proposed to
+satisfy `prod n_j·max(1, m'/m) >= 2^V`. It clears the four mechanical shape
+screens (403 `(d,g,d')` keys carry more than one payment; history- and
+cofactor-erasure mutations fire on 621,667 and 35,481 census exits; it does
+not fire inside the realized near-critical staircase, which has zero
+generalized exits; it is not pairwise). It then dies at globality:
+
+- 1,010,351 exact finite H1-block proxies run on the census corpus; 407,452
+  violate CGN (independently reproduced from separate code, exact agreement
+  on all three headline numbers including the 97,932 orbits tested).
+- The constructive eight-transition flat schedule has six generalized exits
+  and total CGN payment exactly one.
+- The 20-event growing-spike schedule is realized with exact coupling and
+  strictly growing spike scores `13..127`.
+
+**The obstruction, precisely.** These witnesses are convergent-orbit
+prefixes and therefore do NOT refute the divergent-H1-conditional
+inequality. What they refute is the proposed DERIVATION: any argument
+reading only finitely many adaptive congruences would prove the
+finite-block proxy too, and the proxy is false on 40.3% of tested blocks.
+The algebraic core of the refutation is the saturated flat family above:
+novelty is identically 1 at arbitrarily large local reset entry.
+
+**Reopening condition.** A genuinely global theorem, derived from H1 rather
+than assumed, excluding recurrent saturated/repeated-support exits or
+forcing compensating bank rise on a divergent tail. Without that content
+the entire "multiply conditional coset costs" class should not be retried.
+
+**Do not retry (recorded):** pure finite-cylinder equidistribution; local
+cofactor conditioning; nonempty-stretch exits without zero-prelude
+coverage; the H-REC/H-DROP comparison as an increment sign (both signs
+occur — the height column below).
 
 2. **Quantifier discipline (mechanical).** Hypothesis exactly H1's reduced
    form — for every `V`, eventually every pd anchor has `Q_r > V` (TENDING;
@@ -255,10 +382,11 @@ exactly. Ledger so far:
   read live):** bounded gaps + bounded mantissa bank — excluded fence-free
   past the explicit depth `d*(G, M)`; a gap-bounded stretch of length
   `> ⌈B/2⌉²·G` forces its first depth `<= max(D_0(G,B), G, d*(G,B))`
-  (exact, effective); on inventories where the `d*` term dominates this
-  is `B` on the order of `sqrt(d/(α·G))`, `α = log_3(log_2 3)` — the
-  explicit-constant form is not carried (L579's row states the
-  inventory-scoped asymptotics).
+  (exact, effective); on inventories where the `d*` term dominates
+  (per L579(iii)'s asymptotic — e.g. `M >= 5` fixed, `G → ∞`), inverting
+  `d*(G, B) = α·⌈B/2⌉²·G + o(P)` with `α = log_3(log_2 3)` gives
+  `B >= 2·sqrt(d/(α·G))·(1 + o(1))` — the constant is 2, and the `o(1)`
+  is (iii)'s inventory-scoped `o(P)` error, carried, never dropped.
   Surviving complement: unbounded bank, or unbounded gaps, or bounded data
   recurring only in sparse non-consecutive patterns
   ([[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory).
@@ -303,6 +431,61 @@ exactly. Ledger so far:
   controls firing; of 18,863 maximal flat runs, 18,861 have length 1 and
   the only longer ones are the two engineered parity-cylinder lifts
   (length 3 at 29 source-bank bits, length 4 at 55).
+
+## The height/bank-LEVEL column (the one open cost column): spacing, not payment
+
+The moving-threshold bridge-height law
+([[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]],
+this front's custody) composed at the exit. **Split by rung — do not merge
+these.**
+
+1. *Proved statement (tier 0, import-free).* At an eligible pd-projected
+   exit window, with `t = log₂ x_e + 1`:
+   `t >= (log₂ 3)·d >= (log₂ 3)·Q/5 > 19Q/60`. The three steps are
+   `2·x_e >= x_e + 1 = 3^d·m` with `m >= 1`; `Q <= 5d` at a pd anchor
+   (L578(a); re-derived independently and checked with zero violations at
+   EVERY pd anchor of the census corpus); and
+   `3^12 = 531441 > 524288 = 2^19`.
+2. *Computational evidence (tier 0).* On all 728,779 eligible windows of
+   the exit census, H-REC and H-DROP hold with zero failures in the exact
+   integer forms `x' < 2^190·x^102` and `8·x'^5 > x^2` (equivalently
+   `2t/5 < t' < 102t + 89`), and the planted false constant `4/5`
+   (`2·x'^5 > x^4`) fails 3,578 times, so the `2/5` is not vacuous. Height
+   change: 238,640 positive, 490,139 negative, 0 zero; range
+   `[-5.9017, 11.4541]` bits. **H-REC/H-DROP therefore give no increment
+   sign.**
+3. *Proved statement (tier 0).* On a divergent orbit, generalized exits
+   occur infinitely often: a tail of non-exits has `g = 1` and `m' <= m`,
+   hence bounded `(g, m)`, which
+   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv) excludes.
+4. *Conditional result — conditional on the UNMINTED linear-forms import
+   row.* For `u != 1`, the W-uniform endpoint lower bound composes with the
+   staged height law to `H > K_M(t_-)` and `H > H_0^M(Q)` with
+   `H_0^M(Q) ~ log_{5/2}(Q/C_M)`. The `u = 1` face uses
+   [[g1_tower/L328_rhin87_effective_measure/_index|L328]] and is
+   import-free. NOTHING DOWNSTREAM MAY TREAT THIS ITEM AS ESTABLISHED.
+5. *A failed approach and the obstruction it revealed (tier 0).* The
+   accumulation attempt fails. Item 4 is a lower SPACING law: bounded-bank
+   two-sided returns must lie far apart. A kill needs the opposite,
+   supply-side statement. "Exits infinitely often" (item 3) plus
+   "bounded-bank returns increasingly far apart" (item 4) is fully
+   consistent — no divergent sum of height increments, no contradiction
+   with L578's linear height budgets. The four named blockers: single-sided
+   low returns are outside the endpoint law; high-bank excursions are
+   outside its bounded-`M` antecedent; `H_0^M(Q)` grows only
+   logarithmically; H1 gives an ineffective onset, not exit density.
+
+**The open column, restated:** force low-bank recurrence inside
+`H_0^M(Q)`, or prove a different additive global exit payment. The first
+effective supply-side fragment in this currency is the non-increasing-bank
+lead
+([[g1_tower/L579_bounded_recycling_exclusion/leads/nonincreasing_bank_tail_exclusion/_index|nonincreasing_bank_tail_exclusion]]):
+the bank rises infinitely often on every divergent orbit (effective proof
+of a special case of F-2's tail consequence), frozen hops land
+logarithmically shallow (per-hop, elementary + L328), and deep
+non-increasing runs are bank-length-priced (`N <= 2·m_0 + 1` at depths
+`>= 99` below the physical ceiling) — supply-side LENGTH pricing; the
+FREQUENCY (density) law is still the named missing object.
 
 ## The price displays (tier 0, author-recorded; the exact account the
 rate law must beat)

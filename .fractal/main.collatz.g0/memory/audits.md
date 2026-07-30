@@ -260,3 +260,65 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.4 — the SZ bridge repair (pose 1 of two_defect_frontier)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's identity. **Timestamp:** 2026-07-29T22:23:16Z (`date -u`).
+**Iteration:** 2.4.
+
+**Central claim audited:** the repaired Lemma SZ — L576's uniform
+bridge re-derived at the exact integer predicates 3^x >= 49·q_{j+1}
+and 3^x >= 16·q_{j+1} — closes the whole two-distinct-unit-defect
+family at every level (Cond2/Cond2'' cover for 6 <= j <= 13, L328
+tail for j >= 14, finite scans at j = 3, 4, 5), restoring the L576
+dossier to candidate proof awaiting adversarial audit (tier 0).
+
+**Verdict: SURVIVED** — not refuted by this pass; not "verified", no
+tier asserted. The hunt, in this seat's own hands (all fresh, logs in
+`tmp/review/`): (i) `audit_constants.py` — 12/12 exact-integer checks
+of the load-bearing constants from witnesses I derived myself,
+including the killing-witness pair (3.47 fails by 40^300·2^55 >
+3^1041; 3.474 clears by 40^1500·2^275 < 3^5211), the binding two-θ
+line (K1) 40^15·2^4 < 49^15 with margin < 26/1500 in log3, the alpha
+soundness flip (15^500 < 3^1237 < 16^500 — the old machine predicate
+was genuinely unsound, so the repair is a real mathematical change),
+the three interlocks, and both EIM ceilings as exact rationals;
+(ii) the staged evidence (tracked evidence + RESOLVE's three edits,
+diff-confirmed to be exactly three) re-run whole in my scratch
+(`evidence_check_run.log`): census closed 186660/186660 and
+883120/883120 by predicate, zero witness failures, cover tree
+uncovered=0 at j = 6, 7, 8, cond table matches the expected pattern,
+tail 7/7, finite scans 4/0/0 hits none letter-valid, ALL GREEN, exit
+0 — judged on printed output; (iii) the binding derivation step
+walked fresh from the stated rule: |θ| <= 1/12 twice + 0.1 = 4/15
+exactly, closed by (K1); (iv) the captain's minting-rule lens
+(F0A5A162 part 4): every proof-prose fence appears in the statement
+(convergent levels j >= 4; j = 3 scoped letter-valid with the four
+formal hits named; magnitude-2 component excluded by name; imports
+declared) — statement block byte-identical to the tracked page, id
+and status unmoved. Chain concurrence: CONVERGE (Opus 5) re-derived
+all ten monomial rows + both λ-tie exception tables from Lemma N and
+exhausted the theorem definition-first to j = 8; RESOLVE (Fable 5)
+25/25 constants + spliced-page fidelity (R3). Three independent
+hands, zero discrepancies.
+
+**Also of record:** the lead finding (CONVERGE §6.2, the r-free
+staircase cover; r = 3 closed at Cond3 levels, candidate; W_mS the
+named gap) is NOT the audited central claim — it files as a tier-0
+lead on its own evidence (re-run green by RESOLVE; 37.5M-config
+direct exhaustion at j = 7 recorded in its logs). The `cond_check`
+decoration leg the commissioned audit flagged is closed by the staged
+evidence edits (verified in my re-run: leg 2's verdict now threads
+into the driver verdict).
+
+**Fingerprint addendum (computed after all writes):**
+`1f230961a6cede6848e44242a4bf5e7359581215`, from the worktree root
+via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
