@@ -13,7 +13,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T10:39:23Z
+updated: 2026-07-30T21:18:38Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads
@@ -36,10 +36,12 @@ the bridge obligation states exactly what a family-to-instance
 hardness transfer would need. Three fences: no prime-power branch
 modulus admits a step-exact separable two-counter simulation
 (single-completion fence, with its exact arithmetic criterion);
-the modulus axis has no decidable floor above m = 1, so the band
-from the instance to Kascak's 396 is open on both sides; and
+modulus 1 is decidable and every even-modulus decider would decide
+exact-map reachability, while Kascak's partial-OLOA modulus 396 is
+only a qualified benchmark until a totalization bridge is proved; and
 state sharing is exactly bisimulation reduction -- the DEC case
-closed, the least modulus exactly 6 b(P), and the closure
+closed, the least modulus within the coupled m = 6Q discipline
+exactly 6 b(P), and the closure
 grade-sharp (false at orbit-only correctness). The explicit published route is decided: Ivanov's U_2 quotients to
 270 classes, so the route prices at 1620 > 396, dead by exact
 computation; the below-side floor is b(P) >= 6 (no five-class

@@ -13,7 +13,8 @@ desc: |
   six-phase slope table, 22400-row DEC-target grid, bisimilar
   division-cascade control, solved re-derivation with nothing
   hard-coded, and 75005-compiler non-vacuous sweep; the least
-  modulus attained at exactly 6 b(P); and the grade boundary --
+  modulus attained at exactly 6 b(P) within the coupled m=6Q
+  discipline; and the grade boundary --
   the certified orbit-only witness at m = 6 against 6 b(P) = 12,
   the 27000-case profile grid, and the 3897-witness census.
 tags: []
@@ -39,8 +40,9 @@ minute-scale sweeps skipped).
 Run `python3 main.py`; exit 0 = green. The full run is the check; `--quick` is
 a smoke test that skips the two minute-scale sweeps (sections 11 and 13's
 profile grid and census) and section 12's three-state half. Standard library
-only, exact integers and `Fraction` throughout, no input files, no floating
-point, deterministic (two runs produce identical output). Helper legs live in
+only, exact integers and `Fraction` throughout, deterministic (two runs produce
+identical output). Section 14 reads the committed input
+`data/u2_machine.json`; all other tables are derived. Helper legs live in
 `util/` and are driven by `main.py`, which writes their JSON reports to
 `output/`.
 
@@ -48,6 +50,15 @@ The branch tables are **built from the displayed branch formulas**, not read fro
 any stored artifact, so the run re-derives the compiler rather than replaying it.
 The checks print their own claim and the numbers read:
 
+- the repaired modulus-1 identity, the missing totalization bridge, and the
+  coupled-\(6Q\) scope are checked exactly, with three killing scratch-copy
+  mutations;
+- the bounded-microcode denominator/masking and radical probes run at
+  prime-power and composite moduli; a fresh exact checker guards T′'s
+  valuation threshold and refutes the former pointwise reading of G; both
+  original probes' planted-fault twins must exit nonzero;
+- the one-step two-adic-island obstruction is checked on 1,024 exact
+  reachable four-point cells, and decrement erasure is a killing fault twin;
 - the decoder \((1+2^x3^y)\bmod6\) separates the four counter statuses and never
   hits 0;
 - the offset compiler is step-exact on `doubling` and `zero_test` over
@@ -56,7 +67,7 @@ The checks print their own claim and the numbers read:
   `HALT` state, and a seven-state machine zero-testing both counters — with
   encode/decode round-trips and branch integrality and positivity checked on each
   residue class, 5,925 configuration checks in total;
-- \(6Q\) is the least semantic period of every generated table carrying a
+- \(6Q\) is the least semantic period of every generated coupled-\(6Q\) table carrying a
   non-`HALT` instruction; the all-`HALT` machine compiles to the identity, of
   modulus 1;
 - perturbing one live branch by \(+1\) breaks the step-exactness check;
@@ -116,7 +127,8 @@ The checks print their own claim and the numbers read:
 - the bound is attained: all 169 two-state and all 15,625 three-state programs
   compile at \(Q=b(P)\) with labels equal to the bisimulation class —
   step-exact on \([0,6]^2\), integral and positive on whole classes — so
-  inside the discipline the least modulus is exactly \(6\,b(P)\);
+  inside the coupled \(m=6Q\) discipline the least modulus is exactly
+  \(6\,b(P)\);
 - the grade boundary: with both states unrestricted all 360 cross-type joint
   systems are inconsistent, while reachability profiles open **6,126** of the
   27,000 (profile, profile, phase, type, type) cases to genuine cross-type

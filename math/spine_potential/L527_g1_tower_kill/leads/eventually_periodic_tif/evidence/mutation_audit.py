@@ -30,6 +30,20 @@ MUTATIONS: dict[str, tuple[str, str, str, str]] = {
         "    divergent = 3**k > (1 << p)\n    D = 3**k + (1 << p)\n    for A in (p, 2 * p, 3 * p, 60):",
         "N1(i) purely periodic",
     ),
+    # silently reverse the one-way implication
+    "reverse_implication": (
+        "consequence_check.py",
+        "    converse = (not R) or E",
+        "    converse = (not E) or R",
+        "B1 the proved implication",
+    ),
+    # corrupt the conductor numerator for the 1110 witness
+    "witness_conductor": (
+        "consequence_check.py",
+        "    return o, c",
+        "    return o, c + 1",
+        "B2 pure period 1110",
+    ),
 }
 
 COUNT_RE = re.compile(r"^CHECKS=(\d+) FAILURES=(\d+)$", re.M)
