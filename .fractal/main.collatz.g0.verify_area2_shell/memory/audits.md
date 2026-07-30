@@ -72,6 +72,7 @@ updated: 2026-07-30T03:31:28Z
      `harness/L587/__pycache__/` is git-ignored (`!!` in
      `git status --ignored`), so it cannot be committed and sits outside
      the fingerprint — checked, non-issue.
+
 - **Notes for the next PLAN (no defect, informational):** the verdict
   wording — refuted-as-stated on the complete pinned artifact while the
   exclusion conclusion itself survived the counterexample search — is the
@@ -173,3 +174,94 @@ updated: 2026-07-30T03:31:28Z
   project files, memory wiki and node tree excluded). Recorded after the
   verdict entry and both corrections; no claim-bearing surface was written
   by this seat.
+
+## Iteration 31.3
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T05:13:28Z. **Label:** 31.3.
+- **Central product:** the L588 row-3 section of `report/report.md` —
+  pre-adjudication verdict **refuted-as-stated** on an exact `x = 1`
+  witness against the canonical first-descent consequence sentence — plus
+  the four-leg disjoint harness `harness/L588/`.
+- **Verdict: SURVIVED** — not refuted by this pass. Concrete grounds, each
+  re-derived from artifacts or my own fresh runs, never the record's
+  self-assessment:
+  1. **Witness re-verified from committed bytes and by hand.** From
+     `git show <pin>:.../_index.md` (my own read): the "Consequently the
+     first integer-descent index equals the first word-descent index
+     whenever either is below J" sentence carries no floor, frame, or
+     `x > 1` qualifier; the ledger row 438 at the pin carries it verbatim.
+     Hand arithmetic: `x = 1` gives `a_1 = v_2(4) = 2`, `c_1 = 2`,
+     `2^2 = 4 > 3`, so the first word-descent index is `1 < J`, while
+     `x_j = 1` for every `j` — no strict integer-descent index exists.
+  2. **The strongest counter-reading fails.** I attacked the refutation
+     per the execute record's own pointer. (a) Scope defense: clause
+     (ii)'s hypothesis is bound inside its own if-then sentence; the
+     consequence sentence states its only condition as "whenever either
+     is below J", which `x = 1` satisfies. (b) Presupposition defense
+     (the equality claim fails to refer when no integer-descent index
+     exists, hence vacuous): even granting it, the sentence's second
+     conjunct — "the two predicates agree at every index through that
+     first descent" — fails concretely at `j = 1` (word predicate true,
+     integer predicate false), with "that first descent" referring to the
+     existing first word-descent index. (c) The proof's own corollary
+     derivation (`_proof.md` lines ~396–400, read from the pin) assumes
+     `x > X_w` explicitly, confirming the statement dropped its intended
+     hypothesis. The refuted-as-stated verdict is robust under every
+     reading I could construct.
+  3. **Load-bearing evidence re-run fresh.** `bash harness/L588/run_all.sh`
+     from the repository root, transcript preserved at
+     `tmp/audit/l588/run_all_audit.txt`: all four ordinary legs printed
+     `FAILURES=0`, `VERDICT=PASS`; all four planted controls printed
+     `VERDICT=FAIL` with failures 1/1/2/2 and expected exit 1;
+     `SUITE=PASS`, exit 0. The witness line printed fresh:
+     `X1_WITNESS=x=1 first_word=1 first_strict_integer=None
+     fixed_orbit=True`. No decorative leg: each leg's named failing input
+     is its demonstrated control; `frame_scope.py`'s witness check is
+     structurally live (requires `first_word == 1` and no strict integer
+     index; the `nonstrict-descent` control flips exactly it).
+  4. **Report-killer hunt.** Attack claimed and exhibited: yes — exact
+     witness, runnable command, fresh output. Leg passing regardless: no —
+     controls flip every leg. Author-code independence: AST-level import
+     scan shows stdlib only (`argparse`, `decimal`, `fractions`, `math`);
+     zero author-path literals in any leg (my own grep).
+  5. **Contract clause-by-clause.** (a) restated in the verifier's words
+     with the five-clause skeleton and the scope fences; (b) all 8
+     canonical modes + all 8 named patterns each with a filed verdict,
+     plus 7 docket-specific surfaces (including the W2S third-carrier
+     correction, kept as a reproducibility-surface note, not support);
+     (c) three weakest steps re-derived; (d) strongest attack exhibited
+     with exact rerun and control commands; (e) re-run myself:
+     `git show main.collatz.g0:math/lemmas.md` gives L1/L2 at tier 2,
+     L369/L370/L371 at tier 1; the frozen card carries `depends_on: []`
+     (line 74); the ledger's only `stale` matches sit on L302/L303
+     (map-convention rows, terminology-only here — the card restates the
+     odd-Syracuse definition inline), so no (e) citation is stale or
+     tier-0. Verdict words spelled in full; "moves no tier" stated; the
+     pending stub is gone; exactly one of each L588 heading.
+  6. **Fences held.** My own span hashes: the L587 section
+     (`dacad797404a2b5b...`) and L576 section (`43b4bf4e3e501c29...`)
+     byte-identical between worktree and HEAD; `harness/L587/` and
+     `harness/L576/` untouched; the independence section's item 8 matches
+     `memory/isolation.md` § 31.3 fact for fact.
+- **Disclosed finding (non-load-bearing by the contract's own void
+  test):** the report's header block was not extended with a "Frozen L588
+  surfaces read" bullet or with `harness/L588` under "Verifier artifacts"
+  (rows 1–2 practice extended the header per row). Every L588 byte read
+  IS resolvable inside the report — the L588 verdict section lists all
+  five frozen files by rooted path and names the verifier artifacts — so
+  `wiki/nodes/verify.md`'s stated void criterion ("a report whose reader
+  cannot resolve what was read, or who read it") is not met. This seat's
+  pen is labels only, so the omission is disclosed, not repaired: COMMIT
+  should name it in the completion radio so the commissioner can accept
+  the placement or fix it at adoption. Also noted: EXECUTE's one-line
+  lint touch to this ledger (a blank line) changed no content — checked,
+  non-issue.
+- **Audited-state fingerprint (recorded last, after all writes):**
+  `10a0dc7cca5c81f15ad2d4b3572df593ebb38bdf`, produced by exactly the same
+  command text as the entries above (tracked project diff plus untracked
+  project files, memory wiki and node tree excluded; `NODE_DIR` confirmed
+  as this node's `.fractal` directory at run time). Recorded after the
+  verdict entry; no correction extension was needed (SURVIVED, labels
+  accurate as filed) and no claim-bearing surface was written by this
+  seat.
