@@ -1,0 +1,1 @@
+/opt/homebrew/bin/timeout 300s /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_spine_pass/.fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python math/g1_tower/L577_anchor_clearance_reduction/evidence/main.py
