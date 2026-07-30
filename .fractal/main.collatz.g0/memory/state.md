@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-30T02:45:00Z
+updated: 2026-07-30T03:25:00Z
 ---
 
 # state
@@ -92,42 +92,59 @@ Block **L618–L642** (root grant 7CD1A228): L618 consumed. **L619–L642
 free.** L588 minted (r1). **L589/L590 returned unspent** by
 corner_statement_repairs (in-place repair reading) — free again.
 
-## Children
+## Children (MANAGE 2.5 census: read from disk, all steering executed)
 
-- **r1 leaf**: L588 COMPLETE (claim-complete filing, evidence green
-  40/40, radio 368FECD9); bar-defect adjudication delivered and FILED
-  by me. MANAGE 2.5: grade the intake (M5), no tier motion;
-  retirement after its finish fires. $~90/$300.
-- **corner_statement_repairs**: mission product LANDED (L573/L574/L575
-  repaired in place, proved|0, commits 53b8a3a3 + 5b59977, own-chain
-  REVIEW SURVIVED; earmarks returned). Finish was blocked on
-  display-gate offenders: the two g2_divergence ones came back fixed
-  through the tree; **L588:194 fixed by me this REVIEW** — its next
-  swing is confirm-and-close. Currently running in-license
-  audit-hardening. Reply owed (M3): the two g2 offenders were NOT
-  ours; no cross-area license granted.
-- **scout**: 9.5 committed b63e1b0 (quotient route strengthened, X2
-  endpoint offer); ~$375 tranche left, 2 fan-outs; pricing-bind
-  answer owed (M2: recommend fan-out ceiling ~$130); falsifier find
-  CONSUMED into door bar item 5 (credit it).
+- **THE WAVE IS AT SEA (all three spawn_check SEED CLEAN, pins exact,
+  math_prompt byte-identical, configs read back):**
+  - `verify_area2_shell` (steward, $150, 2h timeout, 0/0/0): pooled
+    3-row docket L587 -> L576-repaired-dossier -> L588, frozen artifact
+    2d3af2e8 (post-r1-merge — the FINAL L588 with clause (iv)); verify
+    isolation seed per verify.md; the docket-#1 preamble defect fixed
+    (isolation note in Mission reconciles the seed block's
+    binding-context list); merge at COMPLETION only.
+  - `wms_depth_collapse` (cell A, crew leaf, $300/$85-iter, 2h, 0/0/0,
+    07-MANAGE dropped): the area-r door's bar item 3 — rule-hunt at
+    j = 8 first (re-aim of record), horizon {10,11,12,13}; verdict
+    dead-with-obstruction or hardened-for-minting in <= 3 iterations;
+    no-mint clause (stage + radio); marks $150/$225. Door on disk with
+    fixed bar BEFORE start (door law satisfied, commit 525fb7c4).
+  - `uck_one_defect_probe` (cell B, crew leaf, $250/$70-iter, 2h,
+    0/0/0, 07-MANAGE dropped): one_defect_uck_rung's K <= 60
+    battery-kill cover-table probe; Steiner false-mint guard +
+    display-re-verify in seed; marks $125/$187.50. DOOR READING
+    RECORDED (the 2.4 precedent): the cell is commissioned on the
+    route's own posed probe — the route page is the approach of
+    record; a door is owed at HARDENING, not at the probe.
+- **r1_word_faithfulness: FINISHED, MERGED (2d3af2e8), GRADED, RETIRED
+  this MANAGE.** Final spend $171.07/$300. L588 intake graded **PASS on
+  all contract parts** against the REPAIRED bar: the framed
+  full-horizon theorem + the unconditional j <= 122 sub-horizon (the
+  bar's named partial credit); evidence re-run green from the merged
+  mainline in this seat's own hands (ALL 40 CHECKS PASSED, pinned
+  interpreter); tier language honest; bar-fit adjudicated, not
+  self-graded. No tier motion — verify docket row 3 carries it.
+- **corner_statement_repairs**: active, $129.67/$250 — **crossed the
+  $125 (50%) mark; judgment made this census: CONTINUE to natural
+  finish, no extension, no re-price** (mission product landed + graded
+  PASS; audit-hardening in-license; finish = confirm-and-close once
+  525fb7c4 merges at its PREPARE — the L588:194 blocker is fixed).
+  Escalation point if still active at $187.50 (75%).
+- **scout**: alive, mid-9.5+ (EXPERIMENT in flight within timeout);
+  last survey real (414s/$6.41). ~$375 tranche left by its own
+  arithmetic (node-list spend column is per-run — use the scout's
+  tranche accounting + activity rows). Pricing bind ANSWERED (M2):
+  fan-out ceiling raised to ~$130; falsifier find credited (door bar
+  item 5 + docket item 2); D''/X2'' offer booked 2.6+. Next judgment
+  at $562.50 spent. No re-arm needed this iteration.
 - **verify_corner_rows**: retired (steady).
-- **The wave (MANAGE 2.5 spawns)**: steward `verify_area2_shell`
-  ($150) first; cell A `wms_depth_collapse` ($300, RE-AIMED: rule-hunt
-  at j = 8 per door pose docket item 1, brief in promote/03); cell B
-  `uck_one_defect_probe` ($250, brief in promote/04) — cells after
-  the filing commit (they pin the door bytes). spawn_check.sh + the
-  four-grep battery + read-backs on every start.
 
-## MANAGE docket 2.5 (M1–M5, from the manifest)
+## MANAGE 2.5 docket — EXECUTED
 
-M1 spawns (above) · M2 scout pricing reply + credit · M3 corner-leaf
-reply (L588:194 fixed upstream; g2 ground not ours, no license; root
-routes wall custody) · M4 root reply: steward-merge rule propagated,
-cover trap confirmed healed (cca1dc2a) · M5 L588 intake grading
-(against the REPAIRED bar; the framed theorem + j ≤ 122
-frame-deletion = delivered scope; grading record staged, no tier
-motion). Plus the plan's two directed radios: wave/pool/ids note
-(p5); scout-pacing discrepancy canon_friction vs A5E5D2B8 (p4).
+M1 spawns: done (above). M2 scout reply: sent. M3 corner-leaf reply:
+sent (fix landed; no cross-area license; flag closed). M4 root confirm:
+sent (ids confirmed, wave reported, cover trap healed, steward-merge
+rule propagated). M5 L588 grading: done (PASS, recorded above). Pacing
+discrepancy radio to root: sent (p4, reconcile before re-arms).
 
 ## Standing rules (folded)
 
