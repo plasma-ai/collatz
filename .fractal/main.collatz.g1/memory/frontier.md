@@ -625,46 +625,47 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   verdict-before-filing guard held. Fingerprint computed at COMMIT
   per the 3.6 precedent.
 
-## Subtree observations (PREPARE 3.7)
+## Subtree observations (PREPARE 3.8)
 
-- **Scout: MERGED (19.3–19.5), ON TRACK, $592.60/$1,750 (34%).**
-  Committed diff matches feed claims. Delivered: the divergent-side
-  Evertse/ESS sweep verdict of record onto L580's
-  cycle_lineage_prior_pass (one non-load-bearing 3x+1 contact in 1,684
-  records; three named non-cycle linear-forms contacts — the S-unit
-  novelty embargo's factual basis is discharged once the card names
-  Rozier–Terracol + Kontorovich–Miller; card flag = our pen); new L527
-  route sparse_bank_stratification (green probe) + lead
-  phi_conjugacy_dictionary; L427 diagonal_return_ceiling +
-  paradox_window_bank_forcing routes and five certified display repairs
-  on bounded_type_hop_ceiling; L428 burst_energy_floor /
-  coset_minimum_duality / dlog_linear_forms_trichotomy routes +
-  quantized_record_improvement lead; L579 pillai_source_pass. 19.5
-  worth-a-node pair: import-free diagonal return ceiling + self-measured
-  box law. p2 paradox endpoint dictionary falsified-as-probed; p1
-  occupancy census survived-probe.
-- **Steward A (verify_mint_wave_a): COMPLETED + MERGED, $99.68/$150.**
-  Docket #2A fully discharged — L591, L592, L593, L598, L597 ALL
-  refuted-as-stated, each with named localized repairs and surviving
-  cores; L597's is the one substantive mathematical kill (d=1, g=2,
-  m≡7 mod 24 adaptive-coset family forces novelty 3 at unbounded
-  landing depth — the universal wall consequence is false). Report:
-  `.fractal/main.collatz.g1.verify_mint_wave_a/memory/report.md`.
-  Retire at MANAGE 3.7.
-- **Steward B (verify_mint_wave_b): COMPLETED + MERGED, $55.14/$150.**
-  Docket #2B discharged — L594 refutation-failed (dual reading filed:
-  clause (e) hinges on L579 at tier 0; commissioner classifies), L595
-  refuted-as-stated (undefined c'' + omitted inversion; conditional
-  pairwise exclusion survived as fragment), L596 refutation-failed.
-  Report: `.fractal/main.collatz.g1.verify_mint_wave_b/memory/report.md`.
-  Retire at MANAGE 3.7.
-- **L577 tripwire: NOT FIRED by any of the eight adjudicated rows**
-  (both reports state it explicitly).
-- **Supply: ACTIVE, mid-FIRST iteration, $72.21/$450 (16%), no
-  committed product yet** — no judgment basis; first trajectory read
-  next PREPARE. Judgment points $225/$337 far off.
-- **Sparse + verify_clearance_chain: retired-quiet confirmed** (zero
-  new commits — steady state).
+- **Scout: MERGED (19.5), ON TRACK, $769.13/$1,750 (44%).** Committed
+  diff matches feed claims. Delivered: the finitisation-gap grading
+  whole (4 worth-a-node: rdx splitting + w* word witness close the
+  positional face; de-prioritize (s)); three new L527 leads with exit-0
+  evidence (rdx_finitisation_splitting w/ 348-line wstar_probe,
+  sustainable_class_residue_floor — fixed-t prefix floor
+  candidate-proved, exhaustive to j=60, compactified_sag_gauge —
+  COMPACT gauge ceiling named missing-and-not-free); L427
+  paradox_window_bank_forcing updated (steps 2–3 discharged
+  import-free; cropping gate dead-as-posed); r-t 6.2 open + niu
+  withdrawn settled; experiment 11/15 probed, all survived, 4
+  corrections. Report:
+  `.fractal/main.collatz.g1.scout/memory/reports/19.5-finitisation_gap_prior_art_and_rare_dips.md`.
+  **Crosses the 50% judgment point (~$875) within the next iteration —
+  MANAGE owes the subtree judgment (reorganization before extension).**
+- **Supply: MERGED (38.1–38.2), ON TRACK, $164.52/$450 (37%),
+  exceptional density.** Four mints, all inside its L610–L617 sub-block
+  (checked in its NODE.md): L610 two-run hop ceiling (corrected 9.4e13
+  calibration; its own posed 7.5e13 form refuted by certificate —
+  honest self-correction), L611 ESS/E-G uniform-count import row (ESS
+  2002 primary pass discharged), L612 low-low hop census (five-step
+  assembly, two independent verification passes), L613 pair-uniform
+  census rate (+ eulerian ceiling = the census-route no-go for part 3).
+  Plus single_sided_supply_channel lead on L527's ladder and the
+  class-wide bad_m no-go on coset_minimum_duality. 50% judgment point
+  ($225) approaching in ~1–2 iterations.
+- **Stewards #3 (verify_tape_pair, $2.82/$150) + #4 (verify_spine_pass,
+  $3.87/$150): ACTIVE, mid-FIRST iteration off freeze 3b0c8dd0, no
+  committed product** — no judgment basis; docket returns expected next
+  PREPARE.
+- **Sparse + verify_clearance_chain + mint-wave stewards:
+  retired-quiet confirmed** (zero new commits — steady state).
+- **Merge conflict record (resolved, no park):** supply's mint note vs
+  my 3.7 grade record on L580's ess_uniform_count lead page — additive
+  union taken, both blocks kept.
+- **Upstream flags for PLAN:** L683 Garcia–Tal FLOOR landed tier 1
+  (the L579(vi)/FLOOR repair queued in Debts is now unblocked); L393
+  refuted-as-stated at root (check G1 exposure); 35K top-up chartered
+  a root verify pool + trigger tranche (helm/ledger.md).
 - **Standing tripwire (carried from the B0B4C049 grant):** any repair
   touching L577(C)'s max entries or (D)'s hop form re-opens the root's
   chain base — radio the root in the same iteration.
