@@ -51,6 +51,16 @@ L613 in progress. Repairs queue for the 3.10 adjudication wave after
 the report merges; freeze discipline on L610–L613 statements binds
 until the docket closes.
 
+**3.10 PREPARE census: the steward's 48.1–48.3 commits MERGED** —
+written adjudications for L610, L611, L612 (all refuted-as-stated,
+matching the radioed verdicts) now on this branch at
+`.fractal/main.collatz.g1.verify_supply_package/memory/report.md`
+with harnesses/logs/audits. The report's L613 sections are stubs
+("Pending after L612"): the L613 write-up rides the steward's
+in-flight iteration 48.4 (node active, $85.87/$150). MANAGE 3.10:
+merge 48.4 when it lands, grade all four verdicts, retire the
+steward, execute repairs, then the docket #6 spawn decision.
+
 **Status: SPAWNED + STARTED at COMMIT 3.8 (the MANAGE session died
 mid-battery with the seed staged-and-verified; the spawn completed at
 the COMMIT seat — seed CLEAN on the captain's gate twice, config
