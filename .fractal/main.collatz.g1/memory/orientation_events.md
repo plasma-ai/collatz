@@ -12,6 +12,18 @@ updated: 2026-07-29T11:20:00Z
 
 # orientation_events
 
+## PREPARE 3.8 brief omission (benign, recorded at PLAN 3.8)
+
+The 3.8 deltas brief did not mention the diff's largest single change:
+the 337,652-line deletion of
+`math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv`,
+arriving with the parent wave (a generated evidence output pruned in
+g0's estate). Read at PLAN: pure artifact deletion, other estate, zero
+G1 bearing — the brief's mission-relevant coverage was otherwise
+complete. First occurrence of a brief miss for this node; not yet a
+pattern worth a parent radio. Lesson: the spot-check's numstat sort
+catches what a prose brief skips; keep running it.
+
 ## Start-of-campaign merge race (settled)
 
 Iteration 1: the root's opening swing (`a2f2d0f` — the L527

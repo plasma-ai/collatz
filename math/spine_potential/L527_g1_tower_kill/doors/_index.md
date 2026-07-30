@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T09:18:05Z
+updated: 2026-07-30T12:56:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -30,7 +30,8 @@ novelty, per L597's repaired card); the height column carries the
 threshold law's
 spacing-not-payment verdict; the menu-resolution law walls the
 rational-shift menu class and classifies every fixed polynomial
-2-adic observable as mu*depth + O(1). A fragment ledger, price
+2-adic observable as mu*depth + O(1); the J/over-depth column is
+closed by the auto-funding wall extension. A fragment ledger, price
 displays, and obstruction records carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:

@@ -6,12 +6,14 @@ desc: |
   from divergence alone (bounded-bank pairs stop, after an explicit count),
   and the surviving channel — a low landing from a high source — is priced
   by the kappa = 1 share-of-bit-length floor. Not a density law; the
-  frequency question is the named open object.
+  frequency question is the named open object — answered negatively for
+  the display currency by L614, whose surviving address is the
+  integrality lead.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T06:40:00Z
-updated: 2026-07-30T06:40:00Z
+updated: 2026-07-30T11:04:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel
@@ -147,6 +149,20 @@ The census currency's answer to item 1 is priced on
 window bank-record rate, provably nothing faster and no onset index from
 any multiplicity bound — the frequency law needs a currency that is not
 a multiplicity bound.
+
+The display currency's answer to item 1 is
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]], and it is
+negative outright: an explicit word carries DIV\* and H1 — by L601 the
+complete positional content of the horn — while every realization's bank
+rises at every hop, with realizations above every floor, so no composition
+consuming only positional data plus DIV\*, H1 and the displayed
+L577/L578/L598/L600/L610/L612/L613 statements can force even one low
+landing (COROLLARY 1); and consuming the infinite tail is insufficient by
+itself for bank-level conclusions (COROLLARY 2 — the collapse of L600's
+trichotomy). The surviving address is seed-bitlength non-uniformity — the
+integrality of `ν(w)` — whose finite-window no-go and routing live on
+[[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|the
+integrality-sole-address lead]].
 
 No novelty is claimed (standing embargo pending the scout's prior-art
 verdict); the components are classical and named as such.

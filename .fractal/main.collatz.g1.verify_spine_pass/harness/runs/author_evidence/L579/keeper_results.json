@@ -1,0 +1,206 @@
+{
+  "bounds": {
+    "a_max": 60,
+    "b_max": 60,
+    "carry_max": 15,
+    "hop_cap": 20000,
+    "odd_max": 15,
+    "output": "/tmp/L579_verify_results.json",
+    "seed_limit": 1500,
+    "threshold_search_cap": 1000
+  },
+  "failures": [],
+  "finite_claim_checks_pass": true,
+  "lte_and_order": {
+    "bounds": {
+      "k_max": 8,
+      "t_max": 486
+    },
+    "failures": [],
+    "mutation_failing_inputs": {
+      "mutation_i_LTE_delete_plus_one": {
+        "actual": 1,
+        "mutated": 0,
+        "t": 2
+      }
+    }
+  },
+  "orbit_counts": {
+    "hops": 22724,
+    "seeds": 1513
+  },
+  "orbit_mutation_failing_inputs": {
+    "mutation_hop_reverse_carry": {
+      "i": 0,
+      "left": 4,
+      "right_mutated": 2,
+      "seed": 1
+    },
+    "mutation_vi_log_bound_N_plus_1_to_N": {
+      "N": 1,
+      "mutated_bound": 1,
+      "product_f": "4/3",
+      "seed": 1
+    }
+  },
+  "recurrence_sparsity": {
+    "bounds": {
+      "a_max": 60,
+      "absolute_carry_max": 15,
+      "b_max": 60,
+      "odd_max": 15
+    },
+    "failures": [],
+    "inhabited_signed_types": 162,
+    "mutation_failing_inputs": {
+      "mutation_i_delete_factor_3_plus": {
+        "c": 5,
+        "left_mutated": 2,
+        "mu": 1,
+        "mup": 1,
+        "one": [
+          3,
+          1
+        ],
+        "right": 6,
+        "two": [
+          5,
+          3
+        ]
+      },
+      "mutation_i_delete_factor_3_twin": {
+        "c": -1,
+        "left_mutated": 2,
+        "mu": 1,
+        "mup": 1,
+        "one": [
+          1,
+          1
+        ],
+        "right": 6,
+        "two": [
+          3,
+          2
+        ]
+      }
+    },
+    "negative_c_pairs": 15,
+    "pairs": 26,
+    "positive_c_pairs": 11
+  },
+  "route": {
+    "author_orbits": "raw shortcut-T stepping",
+    "author_recurrences": "fix b then test a power-of-two quotient",
+    "author_telescope": "cross-multiplied integer prefix",
+    "shared_bug_class": false,
+    "verifier_orbits": "closed anchor-batch jumps",
+    "verifier_recurrences": "Cartesian (a,b) generation of signed c",
+    "verifier_telescope": "direct Fraction product"
+  },
+  "saturation_skeletons": [
+    {
+      "anchors": 63,
+      "hops": 62,
+      "seed": 4294967295
+    },
+    {
+      "anchors": 64,
+      "hops": 63,
+      "seed": 4294967293
+    },
+    {
+      "anchors": 68,
+      "hops": 67,
+      "seed": 4294967291
+    },
+    {
+      "anchors": 133,
+      "hops": 132,
+      "seed": 18446744073709551615
+    },
+    {
+      "anchors": 134,
+      "hops": 133,
+      "seed": 18446744073709551613
+    },
+    {
+      "anchors": 102,
+      "hops": 101,
+      "seed": 18446744073709551611
+    },
+    {
+      "anchors": 229,
+      "hops": 228,
+      "seed": 340282366920938463463374607431768211455
+    },
+    {
+      "anchors": 233,
+      "hops": 232,
+      "seed": 340282366920938463463374607431768211453
+    },
+    {
+      "anchors": 263,
+      "hops": 262,
+      "seed": 340282366920938463463374607431768211451
+    },
+    {
+      "anchors": 411,
+      "hops": 410,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+    },
+    {
+      "anchors": 420,
+      "hops": 419,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639933
+    },
+    {
+      "anchors": 375,
+      "hops": 374,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639931
+    }
+  ],
+  "thresholds_and_asymptotic_attack": {
+    "certified_thresholds": {
+      "G1_M9": {
+        "P": 25,
+        "advertised_upper": 17,
+        "certified_upper_threshold": 17,
+        "twice_log_upper": 8
+      },
+      "G2_M9": {
+        "P": 50,
+        "advertised_upper": 28,
+        "certified_upper_threshold": 28,
+        "twice_log_upper": 8
+      },
+      "G3_M27": {
+        "P": 588,
+        "advertised_upper": 261,
+        "certified_upper_threshold": 261,
+        "twice_log_upper": 10
+      }
+    },
+    "failures": [],
+    "literal_0_42_coefficient_refutation": {
+      "317_over_200_pow50_lt_3pow21": true,
+      "L3_lt_317_over_200": true,
+      "therefore_true_alpha_lt_21_over_50": true
+    },
+    "max_asymptotic_inventory_counterfamily": {
+      "D0_gt_5G_over_3_from_L3_lt_8_over_5": true,
+      "P_equals_G": true,
+      "asymptotic_equivalence_false": true,
+      "claimed_scale_coefficient": "21/50",
+      "inventory": "B=1, G tends to infinity",
+      "lower_to_claimed_ratio_gt": "250/63"
+    },
+    "mutation_failing_inputs": {
+      "mutation_iii_lower_each_dstar_upper_by_one": {
+        "G": 1,
+        "M": 9,
+        "first_certified_violation": 17,
+        "mutated_upper": 16
+      }
+    }
+  }
+}

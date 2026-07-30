@@ -125,7 +125,14 @@ front's kill as its first gap in chain order is accepted as accurate.
    iterated staircase: cost < 3L at demand exponential in `L`); no
    per-hop functional (≡ L577(C)'s reset entry, the reset-toll ceiling
    made exact); accumulated even steps are an ANTI-cost
-   (`ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd stretches). After link
+   (`ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd stretches). The
+   `J`/over-depth currency is likewise closed, by the auto-funding wall
+   extension (the door's wall-extension block: the pd-block chain
+   identity makes `ΣJ` the record-drop account ÷ 5, which the
+   Archimedean cap supplies free), and the surviving injection site
+   sharpens to the `J > 0` event's 2-adic coset cost
+   ([[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|the
+   dictionary lead]]'s successor re-aim). After link
    4 and its fragments the surviving face is pinned tighter: the unbounded
    mantissa bank — concretely, low-bank pd anchors recurring only as
    SINGLE-SIDED returns (one endpoint low) or at hop distances tending to

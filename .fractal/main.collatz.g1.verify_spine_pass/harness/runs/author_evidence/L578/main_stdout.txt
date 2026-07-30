@@ -1,0 +1,299 @@
+{
+  "S2_route_and_targets": {
+    "A1_lock": true,
+    "A1_nonpd_seen": true,
+    "A1_pd_cap": true,
+    "A1_windows": 56739,
+    "A2_integer_certificate": true,
+    "A2_sharp_certificate": true,
+    "A2_windows": 47523,
+    "A3_tail_floor_six": true,
+    "A3_windows": 23491,
+    "A_anchor_only_record": true,
+    "B_closed_anchor_form": true,
+    "B_two_thirds": true,
+    "C_gap_positive": true,
+    "C_one_block_recursion": true,
+    "D_theorem_U": true,
+    "E_min_pd_depth": true,
+    "L521e_integer_form": true,
+    "anchors": 62817,
+    "canonical_witness_is_next_pd_anchor": true,
+    "eq19_score_drop": true,
+    "eq1_attaining_identity": true,
+    "eq1_tau_positive": true,
+    "eq21_pinch": true,
+    "even_exit_value": true,
+    "orbits": 3004,
+    "run_law_exact_decrement": true,
+    "times": 196743
+  },
+  "S3_defects_D1": {
+    "D1_confirmed": true,
+    "D1_theorem_U_holds": true,
+    "L378_intact": true,
+    "from_23": {
+      "L378_consecutive_deep_intact": true,
+      "anchor": 23,
+      "d": 3,
+      "d_next": 1,
+      "equal_mantissa": true,
+      "even_exit": 80,
+      "first_deep_after": [
+        35,
+        9
+      ],
+      "g": 4,
+      "m": 3,
+      "m_next": 3,
+      "next_anchor": 5,
+      "theorem_U": [
+        96,
+        96
+      ]
+    },
+    "from_3": {
+      "L378_consecutive_deep_intact": true,
+      "anchor": 3,
+      "d": 2,
+      "d_next": 1,
+      "equal_mantissa": true,
+      "even_exit": 8,
+      "first_deep_after": null,
+      "g": 3,
+      "m": 1,
+      "m_next": 1,
+      "next_anchor": 1,
+      "theorem_U": [
+        16,
+        16
+      ]
+    }
+  },
+  "S4_frontier_C1": {
+    "C1_exact_class": true,
+    "cases": 6591,
+    "mutation_depth_at_least_only": 1058
+  },
+  "S5_frontier_C6": {
+    "Q_equals_n_plus_5": true,
+    "all_anchors_pd_scores_descend": true,
+    "cut_hypotheses_decay": true,
+    "eq19b_block_margin_identity": true,
+    "eq21_JR": true,
+    "eq23_block_sum_identity": true,
+    "eq24_decay_bound": true,
+    "eq26_source_lower_bound": [
+      [
+        34,
+        "165422615987009200791729"
+      ],
+      [
+        35,
+        "234358348425794731820207"
+      ],
+      [
+        36,
+        "147564640599078837613850"
+      ]
+    ],
+    "family": {
+      "alpha=1/1": {
+        "Q_first_last": [
+          5,
+          40
+        ],
+        "Q_lower_bound_claim": true,
+        "Q_rate_positive": true,
+        "alpha_above_L3_minus_1": true,
+        "alpha_below_3_2": true,
+        "block_margin_positive": true,
+        "scores_descend": true
+      },
+      "alpha=149/100": {
+        "Q_first_last": [
+          3,
+          2
+        ],
+        "Q_lower_bound_claim": true,
+        "Q_rate_positive": true,
+        "alpha_above_L3_minus_1": true,
+        "alpha_below_3_2": true,
+        "block_margin_positive": true,
+        "scores_descend": true
+      },
+      "alpha=3/5": {
+        "Q_first_last": [
+          5,
+          68
+        ],
+        "Q_lower_bound_claim": true,
+        "Q_rate_positive": true,
+        "alpha_above_L3_minus_1": true,
+        "alpha_below_3_2": true,
+        "block_margin_positive": true,
+        "scores_descend": true
+      },
+      "alpha=7/5": {
+        "Q_first_last": [
+          3,
+          10
+        ],
+        "Q_lower_bound_claim": true,
+        "Q_rate_positive": true,
+        "alpha_above_L3_minus_1": true,
+        "alpha_below_3_2": true,
+        "block_margin_positive": true,
+        "scores_descend": true
+      }
+    },
+    "first_limit_is_3_4_pow_J": true
+  },
+  "S6_deficit_identity": {
+    "archimedean_floor_holds": true,
+    "cut_identity_exact": true,
+    "family_H_grows_linearly": true,
+    "family_beats_log_cap": true,
+    "min_value_seen": [
+      "1",
+      {
+        "J": 1,
+        "seed": 1,
+        "t_J": 2
+      }
+    ],
+    "samples": [
+      {
+        "ones": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "seed": 1
+      },
+      {
+        "ones": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "seed": 2
+      },
+      {
+        "ones": [
+          0,
+          1,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "seed": 3
+      },
+      {
+        "ones": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ],
+        "seed": 4
+      },
+      {
+        "ones": [
+          0,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ],
+        "seed": 5
+      }
+    ],
+    "second_hypothesis_at_least_one": true
+  },
+  "S7_eo_sharpening": {
+    "N1_E_ge_g": true,
+    "N1_even_budget": true,
+    "N1_gap_budget": true,
+    "N1_i_integer": true,
+    "N1_ii": true,
+    "N1_iii_integer": true,
+    "max_E": 7,
+    "max_E_over_bound": [
+      7,
+      3968,
+      34359738368,
+      499810041856
+    ],
+    "mutations_that_fire": {
+      "coeff_3_5_to_1_5": true,
+      "drop_factor_8": false,
+      "exp3_to_1": true,
+      "exp3_to_2": true
+    },
+    "tail6_windows": 23425,
+    "windows": 47433,
+    "worst_ratio_den": 1,
+    "worst_ratio_num": 0
+  },
+  "S8_score_identity_walls": {
+    "W1_floor_identity_integers": true,
+    "W1_min_is_at_least_one": true,
+    "W1_min_of_vanishing_quantity": [
+      "1",
+      {
+        "J": 1,
+        "seed": 1
+      }
+    ],
+    "W1_value_identity_integers": true,
+    "W3_c_less_than_two_certificate": true,
+    "W3_pd_blocks": 5877,
+    "W3_record_drop_telescope_identity": true,
+    "W3_slow_growth_makes_23_vacuous": true
+  },
+  "S9_pd_clock_pacing": {
+    "N2_a_tau_bound": true,
+    "N2_b_clock_pacing": true,
+    "N2_c_lock_mass": true,
+    "chains": 2094,
+    "pairs": 7884
+  },
+  "mutations": {
+    "M1_pd_cap_five_to_four_breaks": true,
+    "M2_mersenne_carry_reversed_breaks": true,
+    "M3_periodic_word_second_limit_bounded_away": true,
+    "M4_A2_certificate_mutations_that_fire": {
+      "drop_factor_8": false,
+      "three_pow_3tau_to_3tau_minus_3": false,
+      "x_cubed_to_squared": true
+    },
+    "M4b_A2_endpoint_factor_deleted_breaks_NOT_A_CHECK": "False"
+  }
+}
+
+S2 orbits=3004 times=196743 anchors=62817 A1=56739 A2=47523 A3=23491
+S4 C1 cases=6591 mutation_caught=1058
+S6 min of (19)'s vanishing quantity over real orbits = 1
+
+ALL INDEPENDENT CHECKS PASS.  Mutation controls: see the `mutations_that_fire` maps -- a False there means that control does NOT discriminate on this domain and is reported as such, never as a control.
