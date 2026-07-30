@@ -8,10 +8,11 @@ desc: |
   and its gcd clause is EXACTLY cross-conductor coprimality (no new
   information), so the whole open content is Archimedean: a proved
   size bound on the normalized collapse. First rung r = 3. The
-  depth-free frame (m >= 2, one-step lattice trades) certifies every
-  configuration sampled at the whole close-or-kill horizon
-  j in {8,10,11,12,13}; the exact base tables close j = 3,4,5,6 in
-  both census conventions. The mixed 2+1 partition is a separate
+  depth-free frame rule is proved at the whole close-or-kill horizon
+  (candidate, tier 0): the exact rule at j = 8, the shared-threshold
+  rule at j = 10..13, and bar item 4's conditional uniform selector
+  with its proved size package; the exact base tables close
+  j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
   named rung (two explicit one-parameter families); the magnitude-3
   partition is cycle-vacuous. Promoted from
   L576's area_r_staircase_cover lead; its research record is kept
@@ -34,12 +35,21 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-07-30T09:16:32Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
 
 [[g0_cycles/L372_area1_shell/doors/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]: Candidate claims R1–R5: the selector window's first leg collapses to
+the level-free invariant N_r = p_{r+1} - 3p_r - 21; admissibility
+forces a partial quotient a_{r+1} >= 3 (so depth 3 is inadmissible at
+every level, a theorem); a reach bound through small-quotient
+stretches; and the direction correction — the obstruction to an
+all-levels selector is an exponentially long run of SMALL partial
+quotients, while a giant quotient is self-repairing for existence.
+Checker: evidence/depth_free/depth_reach_check.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/_index|evidence/]]: Exact-integer checks for the area-r usable-depth-collapse door.
 main.py runs the balanced-word fact, Cond_r at r = 2..5, the
@@ -52,6 +62,44 @@ certificate). r4_wall_test.py is the falsification attempt at
 r = 4,5. depth_free/ is the depth-free frame's certificate search:
 the exact base table at j <= 6 and the deterministic horizon
 samples at j = 8 and j = 10..13.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/horizon_frame_rule|horizon_frame_rule]]: Candidate theorem H: the four-case frame rule at depth index 8 with
+the one shared threshold triple (683, 8132, 15581) certifies every
+letter-valid interior three-unit configuration at j = 10, 11, 12, 13
+— Lemma E (corner reduction), Lemma R (exact O(1) staircase
+comparison), Lemma V (valuation witness). Discharges bar item 3's
+four remaining horizon levels. Checker:
+evidence/depth_free/horizon_rule_prove.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/j8_frame_rule|j8_frame_rule]]: Candidate theorem R_8: at level j = 8 (depth 6, m = 2), the four-case
+frame rule F_0/F_3/F_2/F_1 with thresholds (64, 229, 293) certifies
+every letter-valid interior three-unit configuration — all normalized
+magnitudes below |D_8|/4, C' nonzero by explicit valuation witnesses,
+inverse-free unit chain. Discharges bar item 3's j = 8 leg. Checker:
+evidence/depth_free/rule_certify_j8.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/s1_size_lemma|s1_size_lemma]]: Candidate Lemmas S1/S2 and Corollary D: the explicit two-sided
+Archimedean window for L618's depth continuant K_{r,j} (all constants
+explicit, two-line induction on the recurrence), the classical
+conductor size, and the proved lower bound on the feasibility window
+Delta — the size leg the selector theorem's (Gaps)/(D) chain
+consumes. Checker: evidence/depth_free/s1_size_lemma_check.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]: Reduction note: bar item 4's residue is threshold feasibility, the
+criterion is the window Delta(r,j) = log2|D_j| - log2 K_{r,j} - b/2 >
+O(1) with window width C - A = 2 Delta/alpha + O(1), and the whole
+obligation reduces through (S1)/(S2) to a geometric-vs-logarithmic
+race in the ladder data. (S1) is proved on s1_size_lemma; the
+selector built on this reduction is selector_theorem. Driver:
+evidence/depth_free/selector_reduction.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]: Bar item 4's selector theorem at candidate rung: one exact integer A
+(thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
+three UC_mS(j,3) clauses at every depth passing the exact ladder
+window (W), the coefficient gap (G), the finite tie datum (H4), and
+cross-conductor coprimality — uniform as an implication over
+convergent levels j >= 8; existence of such a depth at every level is
+not claimed. Checker: evidence/depth_free/selector_certify.py.
 
 ***
 
@@ -66,12 +114,35 @@ proof, tier 0, audit open — verified by three independent
 implementations plus a rational-elimination check), the
 definition-first base tables at j = 3,4,5,6 (zero letter-valid hits
 in BOTH census conventions), the r = 3 staircase cover at Cond_3
-levels (candidate), and the depth-free frame's sampled-clean horizon
-(below). Standing obstruction: NO proved Archimedean bound on the
-normalized collapse — UC_mS clauses 2–3 are open at every
-Cond_3-failing level above the base; the door passes or dies there.
-Where the next push enters: the exact finite frame rule at j = 8
-(bar item 3, amended prior — hunt the rule, not the falsifier).
+levels (candidate), and — all candidate, tier 0, audit open — the
+frame rule proved at the whole horizon
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/j8_frame_rule|j8_frame_rule]]
+at j = 8,
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/horizon_frame_rule|horizon_frame_rule]]
+at j = 10..13), the proved size package
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/s1_size_lemma|s1_size_lemma]]:
+(S1)/(S2)/Corollary D — the Archimedean bound on the normalized
+collapse that was this door's standing obstruction), and bar item
+4's conditional uniform selector
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]],
+one exact integer A with (A, 2A, 3A), hypotheses imply the three
+UC_mS clauses at every convergent level j >= 8; the
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]
+note is the map between them and the bar). Standing obstruction:
+depth EXISTENCE at every level — the selector is uniform as an
+implication, and no theorem yet proves every Cond_3-failing level
+admits a depth passing (W)/(G)/(H4) with coprime conductor;
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]
+reduces that residue exactly (level-free invariant
+N_r = p_{r+1} − 3p_r − 21, admissibility ⟺ a_{r+1} >= 3 with
+p_{r−1} >= 21 at equality, reach law R4) and corrects its
+direction: the enemy is an exponentially long run of partial
+quotients a_i <= 2, not one giant quotient (a giant quotient is
+self-repairing for existence). Where the next push enters: the
+all-levels depth-existence theorem at the displayed window — a
+digit-run bound on the CF of log_2 3 (the framed-mu convention, or
+per-level hypotheses as filed) — and the separate mixed 2+1 rung
+(bar item 6).
 
 ## Program
 

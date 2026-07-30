@@ -15,21 +15,29 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:50:00Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-07-30T09:16:32Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|..]]
 
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/_index|depth_free/]]: The depth-free frame's certificate search: main.py wraps the three
-drivers in util/ and asserts their printed counts — the exact base
-table at j = 3,4,5,6 (certified 0/8, 34/283, 10,738/15,424,
-35,820/36,144, zero self-check failures), the j = 8 samples (600
-uniform + 197 structured, all certified, full congruence-rebuild
-self-check), and the j = 10..13 samples (120 each, all certified,
-cross-depth self-check). --quick runs the base table and the j = 8
-sample (~5 min); the full run (~15-20 min) adds j = 10..13.
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/_index|depth_free/]]: The depth-free frame's certificate search and the frame-rule proof
+checkers. main.py wraps the three drivers in util/ and asserts
+their printed counts — the exact base table at j = 3,4,5,6
+(certified 0/8, 34/283, 10,738/15,424, 35,820/36,144, zero
+self-check failures), the j = 8 samples (600 uniform + 197
+structured, all certified, full congruence-rebuild self-check), and
+the j = 10..13 samples (120 each, all certified, cross-depth
+self-check); --quick runs the base table and the j = 8 sample
+(~5 min); the full run (~15-20 min) adds j = 10..13. Beside the
+wrapper, six standalone exact checkers certify the door's frame-rule
+pages (run each from this directory; see each page's runnable
+check): rule_certify_j8.py (j8_frame_rule), horizon_rule_prove.py
+(horizon_frame_rule), s1_size_lemma_check.py (s1_size_lemma),
+selector_reduction.py (selector_reduction, validated measurement),
+selector_certify.py (selector_theorem), depth_reach_check.py
+(depth_reach).
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/main.py|main.py]]: ...
 

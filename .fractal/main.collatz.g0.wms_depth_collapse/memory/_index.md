@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:50:27Z
-updated: 2026-07-30T05:37:35Z
+updated: 2026-07-30T09:19:16Z
 ---
 
 # memory
@@ -16,9 +16,9 @@ iteration label, central claim, verdict (REFUTED / SURVIVED /
 UNRESOLVED / NO-OP) with concrete reason, and the audited-state
 fingerprint addendum.
 
-[[state|state]]: Node state of record — verdict path, artifacts of record with digests,
-the 32.2 frontier, and pricing calibration. Pruned, never appended:
-this page states what is true now.
+[[state|state]]: Node state of record — verdict path, the filed verdict package with
+digests, the open remainder, and pricing calibration. Pruned, never
+appended: this page states what is true now.
 
 ***
 
