@@ -1034,3 +1034,178 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Audit — dual-completion demand law + exact-equivalence chain
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+Timestamp: 2026-07-30T13:28:08Z. Iteration label: 1.11.
+
+**Central claim audited:** the iteration's load-bearing composite — RESOLVE's
+R3 exact-equivalence theorem on the CARRY corner: (CΔ) ⟺ `(r̄_N)` unbounded
+⟺ `(r_N)` unbounded ⟺ `m_* ∉ Z_{>0}`, resting on R1 (lane closure,
+UNCONDITIONAL) and R2 (thin-branch death from the depth-75 certificate),
+with A1's sandwich band-conditional — the result the staged
+`dual_completion_demand_law` lead and every re-aim in the steer lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass. Legs, each fresh at this
+seat: (1) R1's proof hand-walked hunting a break: `r̄_N = [m_*]_{2^{H_N}}`
+is forced by the single-class fence (proved per-hop for this word, Lemma
+C(1), 6000 hops; hypothesis stated for the general case); bounded `r̄ ≤ B`
+zeroes every bit of `m_*` at positions ≥ ⌈log₂(B+1)⌉ as `H_N ↑ ∞`, so `m_*`
+is a finite-binary odd nonnegative integer — `m_* ∈ Z_{>0}` and `(r_N)`
+eventually constant; converses trivial. No break found. (2) R2's
+downward-closure walked: an all-ones truncation forces all-ones at every
+lower depth, so the exact certificate `r̄_75 ≠ 2^{H_75} − 1` kills the thin
+branch for all N ≥ 75 (conditionality through `C_N < 2Δ_N` honestly
+carried). (3) A1's sandwich walked both directions with R2 completing ⟸
+(D2's repair verified as a repair). (4) Fresh re-run, REVIEW-owned scratch,
+printed output read: `lane_closure.py` (digest
+6b80b06beb06a46ec978f9e449f5f9c4888e05534b76380b00e352c2cfcc3991) →
+`PASS: 12 named checks; 5 mutations convicted`; staged evidence leg at
+`--max-n 600` → `PASS: 19 check families/instances; 8 mutations convicted`
+— both match the records' recorded lines. Conditionality tracked honestly
+throughout: R3 is conditional on the filed tier-0 growth band
+(`floor_forced_word_law`, own-chain, pooled verify queue); R1 is
+unconditional. The corner's kill remains OPEN — the pass proves
+target-equivalences and fences, no instrument.
+
+### Addendum — second-cycle partial report grading (captain's directive 880BE184)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+Timestamp: 2026-07-30T13:28:08Z+session. Iteration label: 1.11.
+
+**Grading verdict: ASSERTED (ACCEPT) — lots 1–3 of the verify_second_cycle
+docket, refutation-failed on L683 (GT-FLOOR), L582 (finite-word convergent
+completion), and L581's principal implication.** Legs, each fresh at this
+seat, from the steward's branch bytes (`main.collatz.verify_second_cycle`,
+final commit 7a97e55a):
+
+1. Commit-boundary check: all three verdicts + disjoint harnesses landed at
+   45.1 (5c91c557), PRE-incident; the 45.2 commit (7a97e55a) is append-only
+   — the Unadjudicated-remainder section, the RECORD.md incident bullet,
+   isolation_checks, and the 45.2 plan. `git diff 5c91c557..7a97e55a` on
+   REPORT.md shows +17 appended lines and zero edits to lot 1–3 text.
+2. Incident scope: the breaching search printed first-cycle
+   `verify_mint_wave_b` surfaces — lot 4/5 terrain (L594/L596's cycle-1
+   vehicles). Lots 1–3's first-cycle vehicles (garcia_tal, pool1, pool2)
+   are disjoint from every tainted path; the report's per-lot independence
+   records (merge-base unmoved at pin 91c1fca6, git-archive reads, sealed
+   inbox, own code + own seed 68320260730) are present and coherent.
+3. Spot re-run, REVIEW-owned scratch, printed output read: lot 1's
+   structurally disjoint `check.py` at the exact recorded arguments →
+   all six PASS lines BYTE-MATCH the report (identities=4225980,
+   max-sum=277/144, Abel-majorant=349/144); negative control
+   `--drop-abel-endpoint` on the recorded bounded domain prints the exact
+   recorded FAIL line with the same refuting fractions — red-capable.
+4. Fidelity: lot 1's restatement carries L683's fences whole (kill sentence
+   excluded and dependency-held at L393(a); no divergent-orbit existence
+   claim; twin as finite control only) — matches the live row (proved/t1).
+
+**What the grading licenses:** the three refutation-failed verdicts are
+certified at root's grading rung. Each of L683, L582, and L581-PI now
+holds TWO survived independent refutation cycles. NO tier motion from this
+grading (L683 stays t1; L582/L581 tier moves are their owners' pens with
+the grading record); the concentration-amendment escalation input is the
+captain's to carry to the sponsor. Lots 4–6 (L594, L596, repaired-SZ) are
+unadjudicated — verify_second_cycle_b (captain-commissioned) carries them.
+
+**Salute, on the record:** the stopped steward burned $34 and stopped
+rather than file tainted verdicts — the isolation law held exactly when it
+mattered most. Its lots 1–3 product is accepted whole; its stop is the
+docket discipline working, not a failure. The search-hygiene fence
+(path-scoped archive searches only; no repo-wide rg in verify seeds) is
+adopted into every future verify seed this deck authors.
+
+Fingerprint (computed after all wrap-up writes — the lead filing, the
+pointer paragraph, both keeper adoptions, the desc trims, the memory
+fold, and both post-mortems): `bbc40d8726cf171c8f76870a1ad6becb4feafb54`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 1.12 — the band-to-digit transfer (attack chain audit)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat's own
+session identity. Timestamp: Thu Jul 30 15:58:23 UTC 2026. Iteration
+label: 1.12.
+
+**Central claim audited:** the exact near-critical (c = 2) greedy word on
+`floor_forced_word_law` has no positive-integer realizer — sup_N r_N =
+sup_N r̄_N = ∞ (C2 in CONVERGENCE.md), via the composition: formula (11)
+exactness + the O(q^4) factor-complexity bound + the quadratic band +
+the collision/congruence contradiction (L260 T1 tier 2 as engine).
+
+**Verdict: SURVIVED** — not refuted by this pass. Basis: (1) all three
+records stamped 1.12 with model stamps matching the deployed pins
+(CONVERGE opus-5, RESOLVE fable-5); (2) this seat hand-walked the
+contradiction chain (pigeonhole on ≤ C_q + 1 starts → equal parity
+factors of length ℓ ≥ 2q → X_s ≡ X_t mod 2^ℓ by the Terras bijection →
+X_s ≠ X_t by aperiodicity via unique factorization on the per-period
+ρ-drift → 2^{2q} < 16(M+2)(t+2)^2 with t polynomial in q — exponential
+against polynomial closes it); (3) fresh re-run of the staged evidence
+`promote/band_to_digit_transfer/evidence/main.py` in this seat's own
+scratch (`tmp/review_12/`), digest-matched a9859dda…, printed output
+read: BAND_TO_DIGIT_TRANSFER PASS depth=2000 factor_starts=1800
+certificates=4 family=3 gates=6, 91 ok / 0 FAIL; (4) RESOLUTION
+spot-check re-run: MIDDLE_ROW_CHECKS PASS depth=3000 starts=2700
+checks=40 fails=0 certificates=4 and MUTATION_CONTROLS PASS controls=6
+escaped=0, both from staged copies in review scratch, printed output
+read. CONVERGE's two independent implementations and RESOLVE's third
+had already cross-confirmed with zero disagreements; this seat's pass
+found no break either.
+
+**Adopted downgrades ride the filing** (CONVERGE's, confirmed): C1
+design law = corollary of filed+published mechanism (Dubickas;
+`escape_time_complexity_floor` Theorem A) — files as N5's firing
+condition citing Theorem A, never re-deriving; C4 CARRY reduction =
+restatement of the equivalence already on the target page; C5's
+out-(ii) witness FAILED as live-gap witness (periodic, m† = −2465/139 <
+0 — killed by the periodic sign closure on the same page); q = 16
+"first equal pair" → "an equal pair among starts ≥ 75". Rungs: candidate
+proof awaiting adversarial audit (tier 0) throughout; computational
+evidence at stated ranges. No tier above 0 asserted; L684–L692 unminted.
+
+### 1.12 addendum — second-cycle docket B graded (three lots, from merged bytes)
+
+All three verdicts ASSERTED at the root grading rung, each dispositive
+finding re-verified arithmetically at this seat (not adopted from the
+report): **Lot 3, L596** — refuted-as-stated (converse of the floor
+implication tautologically true, m' = r + q·3^d; both two-sign "exactly"
+sentences missing next-modulus exclusions, witnesses d=1,m=3 / d=1,m=5
+re-computed; M_16(6) = 1497515 < M_16(9) = 1768513 re-computed) — card
+flipped refuted/tier 0 (the tier-1 mark came off; first-cycle record
+preserved on the card), ledger regenerated; core identity + renaming +
+no-converse fence survive both cycles; repair g1's. **Lot 2, L594** —
+refuted-as-stated (R-2 consumes L579(iv) tier-0 load-bearing while
+labeled proved; wild-subcorpus census unauditable) — card flipped
+refuted/tier 0; R-1 survives both cycles; repair g1's. **Lot 1,
+L576-SZ** — refuted-as-stated (Lemma SZ "j ≥ 4" covered only at j ≥ 6 +
+exhaustive j = 6,7,8; the omitted j = 5 clause is TRUE by the verifier's
+own 3,698/3,698 enumeration; 4^60·2^197 < 205^60 re-verified) — card
+status already `open`, no flip; repair g0's (restate j ≥ 6 or add the
+j = 5 leg). Consumer sweep: no depends_on consumers of L594/L596;
+text mentions are vocabulary-only (L428's coset_minimum_duality route
+flagged to g1 at MANAGE). **The two-cycle survivor set stands exactly
+{L683, L582, L581-PI}** — no lot reached two cycles.
+
+Fingerprint (computed after ALL wrap-up writes — the transfer lead
+filing + evidence legs, both pointer paragraphs, the L596/L594 card
+flips + ledger regeneration, the compass rewrite, the orchestration
+prune, and both post-mortems): `6e430fc09788b381746ab504e135f61477b2e62b`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

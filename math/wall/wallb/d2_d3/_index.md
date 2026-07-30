@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-29T23:41:55Z
+updated: 2026-07-30T11:48:33Z
 ---
 
 # wall/wallb/d2_d3
@@ -146,6 +146,42 @@ along composable shortcut-map hop chains. Under the explicit hypothesis alpha =
 both-ends-shallow chains leave only the oriented gamma budget. The seven
 committed finite exhibits are priced at their exact validity-point thresholds;
 they make no all-threshold or unbounded-chain claim. Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L643_margin_gate_theorem/_index|L643_margin_gate_theorem/]]: L643 (the margin-event gate theorem, G1-G4): exact deviation
+identity below any margin event; below the margin's own 2-adic
+gate the chain's descent word and deviation ARE the margin's
+signed Syracuse orbit, every pre-gate row's steering decided by m
+alone; every negative-margin event fires strictly post-gate,
+within d steps (k*+1 <= j <= k*+1+d); an in-window l=1 event with
+m <= -5 is confined to a <= 3-step layer at Q in [t, t+2].
+Candidate proof, tier 0. Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644_drift_carry_identity_and_p1/]]: L644 (the drift/carry defect identity and the P+ arm): eta_j =
+zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j
+unconditionally (I); every positive-margin event must spend the
+companion's 2l-bit lead first (P1), forcing S_j >= 2l (C1); the
+H2-conditional epoch corridor for in-window l=1 events (K);
+addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
+of the door's published identity), valuation-1 run rigidity (V),
+the valuation budget (B). Candidate proof, tier 0. Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L645_drift_threshold/_index|L645_drift_threshold/]]: L645 (the drift-threshold lemma, T1-T6): the normalized companion
+drift eta_j of a 4^l-bumped head is word-determined; the companion
+margin is m(y_j) = 2^(e_j)(m_j + eta_j) exactly; the margin-event
+criterion is an exact interval condition; every event requires
+|eta_j| > 1 and zeta_j > 1 (the word envelope); gap-0 words are
+event-free at every head and every bump level; the Case A/B split
+of the margin_events door obligation. Candidate proof, tier 0.
+Map: T, q = 3.
+
+[[wall/wallb/d2_d3/L646_spine_window_family/_index|L646_spine_window_family/]]: L646 (the event spine, the window law, and the in-window family):
+the states between head and margin event are one deterministic
+forward Syracuse chain per event state (t, m); an event is inside
+the level-l compared window iff j + S_j <= beta_j + 2l - 2; no
+m = -1 event is ever l=1-in-window; the in-window m = -1 events
+at l = 2 are exactly the family (3^(t+3)+5)/16, t = 0 mod 4, at
+every scale, with the firing lemma closed. Candidate proof,
+tier 0. Map: T, q = 3.
 
 ***
 

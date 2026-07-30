@@ -1,0 +1,78 @@
+{
+  "all_ok": true,
+  "checks": {
+    "K1_twin_cell_outside_convergent_scope": true,
+    "K2_m2_wronskian_exact_all_levels": true,
+    "K2_no_L618_predicate_rename": true,
+    "K3_c_plus_minus_covariance": true,
+    "K3_planted_nonunit_scope_violation_detected": true,
+    "K4_barrier_and_scope_surface": true,
+    "K5_census_conventions_quantified": true
+  },
+  "scaling_samples": [
+    {
+      "j": 3,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 4,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 5,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 6,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 7,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 8,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 9,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 10,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 11,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 12,
+      "minus": false,
+      "plus": false
+    },
+    {
+      "j": 13,
+      "minus": false,
+      "plus": false
+    }
+  ],
+  "surface_subchecks": {
+    "**L118:**": true,
+    "**L167:**": true,
+    "**L5:**": true,
+    "global conductor-size window": true,
+    "integer closure congruence": true,
+    "no descent functional": true,
+    "nonconvergent": true
+  }
+}

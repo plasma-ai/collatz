@@ -12,7 +12,13 @@ desc: |
   from the instance to Kascak's 396 is open on both sides; and
   state sharing is exactly bisimulation reduction -- the DEC case
   closed, the least modulus exactly 6 b(P), and the closure
-  grade-sharp (false at orbit-only correctness). Tier 0.
+  grade-sharp (false at orbit-only correctness). The explicit published route is decided: Ivanov's U_2 quotients to
+  270 classes, so the route prices at 1620 > 396, dead by exact
+  computation; the below-side floor is b(P) >= 6 (no five-class
+  machine is weakly universal), so the residual window is b(P) in
+  [6, 65] at candidate-proof grade on both sides; and a single
+  completion is enterable at orbit grade by an explicit modulus-3
+  witness on a designated finite orbit. Tier 0.
 tags: []
 sources: []
 status: open
@@ -267,6 +273,49 @@ state.** The instance reads one prime and has one state; the family's known
 universality mechanisms need at least two primes and, exactly in this discipline,
 one modulo-\(Q\) label per behavioral bisimulation class.
 
+## The orbit-grade witness: a single completion is enterable at orbit grade
+
+Fence 1's named gap — a simulation required to be correct only on the forward
+orbit of a designated start is not excluded — is answered in the direction
+**enterable**, at toy finite-orbit grade (candidate proof, explicit
+existential witness, tier 0). The modulus-3 generalized Collatz function
+\[
+g(n)=
+\begin{cases}
+(n+84)/3,&n\equiv0\pmod3,\\
+(n+83)/3,&n\equiv1\pmod3,\\
+n,&n\equiv2\pmod3
+\end{cases}
+\]
+— a genuine GCF, each branch integral on its whole class, branch modulus a
+prime power, hence a single completion — reproduces step for step the whole
+encoded forward orbit
+\[
+52\longmapsto45\longmapsto43\longmapsto42\longmapsto42
+\]
+of the two-state program \(0:\operatorname{DECJZ}(1,\to1,\to0)\),
+\(1:\operatorname{DECJZ}(0,\to1,\to0)\) from \((0,1,1)\), under the lead's
+separable offset encoding \(E(s,x,y)=2(20+2^x3^y)+s\); the four steps
+exercise the zero and the nonzero branch of `DECJZ` on each counter, and
+\(E\) is injective on the orbit.
+
+The claim is exactly as wide as its grade, and three boundaries hold it
+there. It does not touch Fence 1 or Fence 1′, whose step-exact statements
+force two branch primes and \(6\mid m\) — the witness's correctness is
+demanded on one designated finite orbit only, where the arbitrary defects
+\(84/3\) and \(83/3\) can be fitted to the orbit's five values. It is not an
+unbounded universal orbit simulation — whether an orbit-grade
+single-completion GCF can carry unbounded universal computation is open, and
+that question, not this witness, is what a family-to-instance bridge would
+need. And on the same search's declared domain (169 two-state programs, 25
+seeds, the fixed encoding \(C=20\), \(Q=2\), the stated fitter), modulus 2
+admits **no** such witness while modulus 3 admits exactly this one —
+computational evidence bounded to that domain, not a global modulus-2
+impossibility. This is the same orbit-only grade at which the sharing
+closure's \(6\,b(P)\) bound fails (the grade boundary above), and the two
+facts point the same way: the orbit-restricted regime is genuinely cheaper
+than the step-exact one, on both the completion axis and the sharing axis.
+
 ## Extension-axis card
 
 Each row: the anchor, where the exact \(+1\) sits after the extension, the tool
@@ -344,7 +393,8 @@ small-modulus probe and the axis price.
 
 At the minimal stride \(Q=q\) the modulus is \(6q\), so this route beats 396
 exactly when a compatible universal two-counter machine has at most 65 states
-(66 ties). The route must therefore either cross the 65-state threshold or
+(66 ties) — sufficient, not sharp; the class currency below sharpens it, and
+the decision it prices is recorded in the 65-class section. The route must therefore either cross the 65-state threshold or
 compile richer instructions without expanding them into elementary states. That
 is a sharp obligation inside this compiler, not a lower bound for all GCF
 constructions.
@@ -379,6 +429,114 @@ it. The exhaustive check (all 169 two-state and all 15,625 three-state
 programs compile at \(Q=b(P)\), labels equal to the bisimulation class) is
 computational evidence for \(q\le3\); the argument above is the general
 statement and is a candidate proof.
+
+## The 65-class decision and the below-side floor
+
+The compiler probe's obligation is decided against its explicit published
+route, and the below side of the band now carries a floor of its own.
+Everything here is tier 0: the class counts are finite computer-assisted
+candidate proofs, the quotient and floor arguments are candidate proofs
+awaiting adversarial audit, and the decision against the explicit route is a
+conditional result riding the exact-floor theorem above.
+
+**The explicit route prices out at 1620.** Ivanov's published 278-state weakly
+universal elementary two-register machine \(U_2\) (Ivanov 2015, §5.2 and
+Appendix; 165 `INC` + 112 `DECJZ` + 1 `HALT`) has coarsest
+instruction-labelled bisimulation with exactly
+\[
+b(U_2)=b(U_2/{\sim})=270
+\]
+classes — computed by two independent algorithms (signature refinement and
+greatest-fixed-point deletion) that agree on the partition, with exactly four
+non-singleton classes,
+\(\{45,150,270\}\), \(\{46,151,271\}\), \(\{200,230,256\}\),
+\(\{201,231,257\}\), and the `HALT` class a singleton (candidate proof, finite
+computer-assisted). The quotient retains \(U_2\)'s weak universality
+(candidate proof, argument): the projection onto classes commutes with every
+machine step, preserves both counters verbatim, and leaves the sole halt
+state a singleton, so the same total recursive encoder and decoder witness
+universality — and the argument uses nothing specific to \(U_2\), so it holds
+for any elementary two-counter machine. Ivanov's universality theorem is
+imported, never re-proved here. Hence, conditional on the exact-floor theorem
+above,
+\[
+m_{\min}(U_2/{\sim})=6\cdot270=1620>396 :
+\]
+**the published-\(U_2\) route does not beat Kaščák's modulus.** That route is
+dead, and its walling brick is this exact computation — behavioural size, not
+logical incompatibility; it excludes nothing in the residual window below,
+so the door stays open. The comparison itself carries a currency qualifier:
+the two records differ in instruction discipline, encoded-input convention,
+partial-function convention, and halting convention, so \(1620\) against
+\(396\) compares branch moduli of universal reachability mechanisms, not
+isomorphic machine formats. Kaščák's primary 1992 chapter is access-walled
+and unread in this tree — the value 396 rides Lagarias's annotated
+bibliography at authoritative-secondary grade; Ivanov's thesis was reached at
+primary. The generic route through a universal register machine compiled to
+two counters stays dead qualitatively: mechanical macro expansion inflates
+the state space far past the published \(U_2\), which is the sharper
+compatible control (qualitative obstruction; no figures are recorded for it).
+
+**The below-side floor: \(b(P)\ge5\) (candidate proof).** Let \(P\) be an
+elementary two-counter machine weakly universal in the sense of Korec 1996,
+Definition 2.3(v) (with Kleene equality, so \(f\) total pulls a halting
+decision for \(P\) back to the halting problem). There are exactly five
+observations — `INC 0`, `INC 1`, `DECJZ 0`, `DECJZ 1`, `HALT` — and no
+bisimulation class mixes two of them, so \(b(P)\) is at least the number of
+observations \(P\) carries; and a weakly universal \(P\) carries all five,
+because omitting any one makes halting decidable: with no `HALT` the
+transition function is total; with no `DECJZ` on a counter, that counter is
+never read and \(P\) is a one-counter machine with a passenger; with no `INC`
+on a counter, that counter is non-increasing, so at most initial-value-many
+successful decrements of it occur, cutting the run into finitely many
+segments that are each one-counter computations in the other counter. One-counter halting is decided by
+two facts: two zero-branches at one state repeat a configuration and the run
+is periodic; and inside a zero-branch-free segment the control walk is
+functional, so it cycles, and one complete zero-branch-free traversal of the
+cycle with net counter delta \(\ge0\) dominates its predecessor pointwise and
+replays forever (the pumping step is stated on a whole traversal, never on
+the net delta alone — a delta-zero cycle can dip). Hence
+\(b(P)\ge5\) and \(m=6\,b(P)\ge30\).
+
+**The floor is 6 (candidate proof).** No elementary two-counter machine with
+\(b(P)=5\) is weakly universal. Such a \(P\) has a one-state-per-observation
+quotient — six targets over five classes, \(5^6=15{,}625\) shapes — that
+inherits weak universality by the general quotient argument above, so it
+suffices that every shape's halting relation is decidable. The \(4^6=4{,}096\)
+`HALT`-free shapes halt from no configuration. For the remaining \(11{,}529\),
+the monotone certificate — a revisit of a state with each counter unchanged,
+or grown with no zero branch on it in between, replays forever — is sound,
+and a case analysis on an infinite run shows it always fires: if neither zero
+branch fires infinitely often the tail control walk cycles with non-negative
+traversal deltas; if exactly one does, its zero events pin that counter at
+zero and the other counter's values at those events cannot decrease forever;
+and if both do, the zero events force both counters unbounded, so both `INC`
+states recur, `HALT` can sit on neither a zero target nor an `INC` target,
+and a `HALT` on a nonzero branch freezes its counter against the recurrence —
+so that case needs a `HALT`-free shape, already dead. Hence halting is
+decidable for every shape,
+\[
+b(P)\ge6,\qquad m=6\,b(P)\ge36 .
+\]
+The finite screen — all \(15{,}625\) shapes over a seed grid, every run
+decided except in exactly three shapes, all three `HALT`-free, worst decided
+run 186 steps at counter bound 20 — stands as independent computational
+corroboration of the certificate's termination, no longer the carrier of the
+bound.
+
+**The residual window, two-sided at candidate-proof grade.** A compatible
+universal two-counter machine strictly beating 396 through this route must
+have
+\[
+b(P)\in[6,65],\qquad m=6\,b(P)\in[36,390],
+\]
+and \(b(P)=66\) ties at exactly 396. Both ends are candidate proofs of this
+tree; \(b(U_2)=270\) sits far above the window. Open, in both directions:
+whether \(b(P)=6\) is realizable at all — the six observations being
+necessary is not sufficient, and the 6-class shape space (one observation's
+class doubled) is the next finite question, sized at roughly \(6^7\) shapes
+per choice of doubled observation but not run — and whether any compatible
+universal machine exists in the window. Nothing filed here beats 396.
 
 ## Anchors
 

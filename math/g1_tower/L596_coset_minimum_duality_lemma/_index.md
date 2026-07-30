@@ -38,8 +38,8 @@ statement: |
   CLASS with three faces never transported across them (`2^K` with
   `s = 3`, this front; `3^n` with `s = 8`, the kernel stratum; the S-unit
   rungs with `s = 2`, L568). [map: T]
-status: proved
-tier: 1
+status: refuted
+tier: 0
 depends_on: [L379, L561, L557, L568, L579]
 created: 2026-07-30T02:32:00Z
 updated: 2026-07-30T02:32:00Z
@@ -96,7 +96,30 @@ library only, under a second.
 
 ## Current standing
 
-Proved, tier 1. The whole pinned statement survived an independent
+Refuted as stated, tier 0 — the tier-1 mark came off at the second
+independent cycle. A second fresh-context adversarial pass (the root
+pool's second-cycle docket, lot 3, structurally disjoint from the first
+cycle's vehicle) refuted the PRINTED statement on three surface defects,
+each re-verified arithmetically at grading: (1) the parenthetical "its
+iff-form false" is wrong — the floor implication's converse is
+tautologically true (`m' = r + q·3^d` with `q ≥ 0`, so `m' = r ⟺
+m' < 3^d`); (2) the two-sign "exactly" sentences omit the next-modulus
+exclusions — a bare congruence means valuation AT LEAST the displayed
+level (`d = 1, m = 3` satisfies the plus congruence at `h = 1` with
+actual gap 3; `d = 1, m = 5` satisfies the printed minus congruence for
+`r = 1` with actual target depth 3); (3) `M_16(9) = 1768513` is not the
+minimum over `0 ≤ j ≤ 9` (`M_16(6) = 1497515` is smaller), so "shared
+extremal realizers" cannot cover the second exhibit as printed. The CORE
+survives: the identity, the slot renaming, the no-converse fence (the
+second pass confirmed it load-bearing), and the first exhibit's three
+readings all held both cycles. Repair is the owner's pen: state the
+exact `m' = r + q·3^d` form with its genuine iff, print both
+next-modulus exclusions, and state a segment for the large exhibit.
+The paragraph below records the FIRST cycle's result, kept for the
+record; its refutation-failed verdict attaches to attack angles the
+second cycle did not repeat, never to the three clauses above.
+
+First cycle: the pinned statement survived an independent
 fresh-context adversarial verification charged to refute it — an isolated
 verify vehicle reading only bytes extracted by `git archive` from pin
 `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, with an empty subscription
@@ -128,6 +151,11 @@ same-chain.
 - [x] Statement and runnable evidence filed; the source route points here.
 - [x] Independent fresh-context verification: refutation-failed at the
   pin above; tier 1 asserted by the commissioning front.
+- [ ] Statement repair per the second-cycle verdict (owner's pen): the
+  exact `m' = r + q·3^d` floor form with its genuine iff; both
+  next-modulus exclusions in the two-sign characterization; a stated
+  segment for the `M_16` exhibit. Tier motion restarts on the repaired
+  statement surviving a fresh independent pass.
 - [ ] The posed mint the route carries (bad-set law, proper-segment floor,
   cross-block rigidity) — gated behind the linear-forms import row, on the
   route's own ladder.

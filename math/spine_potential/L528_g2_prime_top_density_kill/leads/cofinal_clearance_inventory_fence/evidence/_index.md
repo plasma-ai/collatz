@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:00:00Z
-updated: 2026-07-30T03:00:00Z
+updated: 2026-07-30T13:34:09Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence
@@ -19,6 +19,11 @@ updated: 2026-07-30T03:00:00Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/main.py|main.py]]:
 The exact replay and structured-output driver.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify/_index|verify/]]: Preserved structurally disjoint verifier leg from the independent
+refutation cycle this lead survived (refutation-failed verdict):
+the Families P/Z inventory statements attacked with independent
+exact-integer constructions rather than the page's own drivers.
 
 ***
 

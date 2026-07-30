@@ -33,8 +33,9 @@ statement: |
   is cofinally tame with CONVERGENT reciprocal sum -- tame
   cofinality forces the divergent-sum side (one direction only: the
   converse, divergent sum forcing cofinal tameness, is not claimed);
-  the cell's emptiness is what makes the factorization exact, not
-  just sufficient. Quantified
+  the partition alone makes the displayed factorization exact;
+  clause (b) additionally identifies kill(DIV) with emptiness of the
+  whole cofinally-tame side. Quantified
   dip cost: a W-tame time p with x_p >= 2^d has banked reciprocal
   mass sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0). (c) V1 IS A
   PROVABILITY GAP and +1-EXCLUSIVE: any counterexample to the
@@ -75,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-29T17:32:48Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # g2_divergence/L393_exact_factorization
@@ -93,12 +94,15 @@ recorded composition; its cone is stated, not re-derived.
 of the factorization claim: the two-band residual clause (d) reduces kill(FD)
 to, with the O0-O4 obstruction inventory for whoever attacks it.
 
-[[g2_divergence/L393_exact_factorization/evidence/_index|evidence/]]: Machine
-evidence for L393: the ledger transfer and tame-value bound behind the fake-DIV
-emptiness (exact, on reference orbits), the dip-cost chain P_p >= 2^{d-W}/x_0 at
-every scanned tame index, and the Terras-lifting realizability fence -- the
-all-odd never-tame word realized by genuine integer orbits through nested
-residue classes to 2-adic depth 200. Exit 0 = green.
+[[g2_divergence/L393_exact_factorization/evidence/_index|evidence/]]: Machine evidence for L393: the clause-(a) cell logic (partition,
+16-mask factorization computed from definitions, the (1,0,0,0)
+clause-(b) independence witness), the ledger transfer and
+tame-value bound behind the fake-DIV emptiness (exact, on
+reference orbits), the dip-cost chain P_p >= 2^{d-W}/x_0 at every
+scanned tame index, and the Terras-lifting realizability fence --
+the all-odd never-tame word realized by genuine integer orbits
+through nested residue classes to 2-adic depth 200. verify/ holds
+the adopted independent steward harness. Exit 0 = green.
 
 [[g2_divergence/L393_exact_factorization/leads/_index|leads/]]: The factorization claim's lead folder: durable graded observations
 on its ladder — the short (b) derivation (clause (b) in two lines
@@ -177,6 +181,30 @@ anywhere: every witness object behind (c) is a profile or a
 residue-class family, and the fence itself is what blocks promoting
 them to integers.
 
+**Post-L683 reading.** [[spine_potential/L683_garcia_tal_floor/_index|L683]]
+(tier 1) gives the reciprocal-sum floor on every divergent positive
+orbit. Combining that theorem with
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+(tier 1) empties the whole cofinally-tame side. Hence both the narrow
+cell reading of kill(DIV) used in (a) and the whole-side reading
+identified by (b) hold on that tier-1 chain. This contextual
+consequence does not alter L393's own tier-0 warrant.
+
+**Repair record.** The statement's earlier consequence sentence ("the
+cell's emptiness is what makes the factorization exact") was refuted
+as stated by independent adversarial verification (the isolated verify
+steward `main.collatz.verify_l393a`, report committed in its node tree
+at a6e54796; grading confirmed by the captain's radio verdict): the
+displayed equivalence holds by the partition alone, in both
+directions, with clause (b) used in neither — exhaustive cell logic,
+the A-only occupancy (1,0,0,0) as the independence witness. The
+statement and proof now carry the repaired attribution; `evidence/`
+carries the clause-(a) truth-table leg and the adopted independent
+verify harness. The consumer sweep behind keeping the narrow kill(DIV)
+definition (repair shape 1) was a source-text dependency audit over
+the eight in-area consumers, not a whole-statement verification of any
+consumer.
+
 **What this claim does NOT assert.** It does not close either kill: both cells
 of the factorization remain open problems. It does not assert the two-band
 closure (that is [[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
@@ -195,8 +223,15 @@ door.
   [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
   obstruction inventory.
-- [ ] Tier 0: the independent fresh-context adversarial
-  verification that re-earns the scrutiny grade has not run.
+- [x] Clauses (a)+(b) received an independent fresh-context
+  adversarial verification (the `main.collatz.verify_l393a` steward):
+  refuted-as-stated on the exactness-attribution sentence alone; the
+  factorization, emptiness, one-way scope, and dip cost all survived;
+  repaired in place (shape 1, narrow kill(DIV) kept). The REPAIRED
+  statement's own independent re-verification is a named verify-docket
+  subject and has not run — the row stays tier 0.
+- [ ] Tier 0: clauses (c) and (d) have no independent fresh-context
+  adversarial verification.
 
 **Next:**
 

@@ -35,7 +35,7 @@ statement: |
   u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
   coordinates; the bijection step cites L260(T1), tier 2]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
@@ -85,12 +85,26 @@ The survey debt rides the roadmap below and is paid before any novelty
 language. What is corpus-new is only the exhaustive form replacing the
 recorded probe.
 
+**Tier 1.** The whole statement survived the independent fresh-context
+adversarial verification of the pooled verify steward (label
+`main.collatz.g2p.verify_g2p_pool2`), charged to refute the row frozen at
+pin `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
+**refutation-failed** on a structurally disjoint harness — residue-first
+parity-cylinder enumeration, baby-step/giant-step discrete logarithms, and
+a closed-form evaluation of the infinite D3 tail — covering all 2,036
+nonzero words through length 10, including the clause (iv) surface the
+author leg does not exercise. The steward's report is
+`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (Lot 5); the
+preserved runnable harness is listed as a leg on the evidence page. The
+commissioning node's review seat graded that non-author record and
+adjudicated the move; the warrant is the steward's verification, never
+self-promotion.
+
 ## Roadmap
 
-- [ ] **Verify leg (staged):** fresh-context adversarial pass — the
-  proof is four short steps + one tier-2 citation; pool with the
-  owning front's next verify docket (the in-flight steward docket is
-  pinned to a commit that predates this claim and does not include it).
+- [x] **Verify leg:** independent fresh-context adversarial pass
+  complete — the whole statement survived the pooled steward's disjoint
+  harness (refutation-failed); tier 1 is the standing this tree warrants.
 - [ ] **Survey debt:** the parity-vector completion literature
   (Terras 1976, Everett 1977 — "Iteration of the number theoretic
   function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —

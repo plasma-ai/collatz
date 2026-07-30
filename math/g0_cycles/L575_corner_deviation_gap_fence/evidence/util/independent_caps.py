@@ -164,10 +164,19 @@ for n in range(3, 200000, 2):
             m += 1
             s = i + 1
             x_true = xs[i + 1]
-            if x_true * 2 ** (s + m) >= 3 ** s * (n + 2 ** m) + 2 ** (s + m):
+            if x_true * 2 ** (s + m) >= 3 ** s * (n + 2 ** m):
                 bad.append((n, s, m))
 check("4b  the rigorous closed form x_{s+1} < 3^s (n + 2^m)/2^{s+m} never fails"
       " on the same sweep", not bad, "odd n < 2e5, first 40 letters")
+
+# A planted value which violates the displayed strict bound but passed the
+# predecessor's denominator-shifted guard.
+control_lhs = 9 * 2 ** (3 + 1)
+control_rhs = 3 ** 3 * (3 + 2 ** 1)
+check("4c  planted strict-bound violation flips the repaired predicate",
+      control_lhs >= control_rhs
+      and not (control_lhs >= control_rhs + 2 ** (3 + 1)),
+      f"lhs={control_lhs}, exact_rhs={control_rhs}, stale_rhs={control_rhs + 16}")
 
 print()
 if all(checks):

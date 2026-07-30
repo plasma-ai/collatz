@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:50:00Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-07-30T13:12:38Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence
@@ -40,6 +40,19 @@ selector_certify.py (selector_theorem), depth_reach_check.py
 (depth_reach).
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/main.py|main.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/_index|mixed_rung/]]: Exact-integer evidence for Theorem M21-X (the mixed 2+1 rung).
+census.py: CF-certified ladder, both census conventions through
+j = 13, divisibility by integer arithmetic, wrap-transport and
+witness predicates, per-level H/T envelopes, four planted controls.
+per_site_certificate.py: the per-site frame classification and exact
+integer size bound with mod-2/mod-3 witness at all 146,008
+letter-valid sites. independent_audit.py: direct perturbed-word
+rebuild at j <= 8 sharing no code with census.py; records the
+letter-invalid (3,N,3) refutation of the rejected formal
+strengthening. kill_tests.py: bar item 7's five mechanical kill
+tests against the recorded artifacts. All stdlib, deterministic,
+exit 0 iff all checks pass.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/r3_direct_j7.py|r3_direct_j7.py]]: ...
 

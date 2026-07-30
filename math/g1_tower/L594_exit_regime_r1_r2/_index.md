@@ -43,7 +43,7 @@ statement: |
   REGIME INFINITELY OFTEN. (Exit DENSITY is not claimed: L579(iv) yields
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
-status: proved
+status: refuted
 tier: 0
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
@@ -106,7 +106,24 @@ the committed probes.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; authored and verified same-chain
+Refuted as stated, tier 0 — a second independent cycle (the root pool's
+second-cycle docket, lot 2, structurally disjoint from the first
+vehicle) refuted the card AS PRINTED on two defects, graded at the root
+pen: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
+card labels the result `proved` — the composition is valid but the
+result is CONDITIONAL until L579(iv) survives an independent pass (and
+L579 is itself refuted-as-stated in the owner's adjudication wave, so
+the condition is live); (2) the exact wild-subcorpus census is not
+reproducible from the frozen artifact (its generator is absent — an
+unauditable whole-statement clause; the count was not numerically
+contradicted). R-1 SURVIVES both cycles outright (the cofactor law
+`s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
+Repair is the owner's pen: restate R-2 as an explicit conditional (or
+prove the bounded-tail exclusion in place), and commit the census
+generator with pinned counts or delete the census sentence. The
+paragraph below records the FIRST cycle's result, kept for the record.
+
+First cycle: authored and verified same-chain
 (non-author within the front). The pinned statement survived an
 independent fresh-context adversarial verification charged to refute it,
 reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`:

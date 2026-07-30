@@ -637,3 +637,110 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.8 — Theorem M21-X (door bar 6, the mixed 2+1 rung) + the corner docket's second repair wave
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Thu Jul 30 12:58:23 UTC 2026. **Iteration:** 2.8.
+
+**Central claim audited:** Theorem M21-X, the ATTACK's candidate proof
+of door bar item 6 (`tmp/attack/mixed_rung_proof.md`, staged corpus
+form `tmp/resolve/promote/bar6_mixed_rung/mixed_rung.md`): for every
+j >= 3, every rotation of s_j, and every letter-valid mixed 2+1
+configuration on the cyclic standard necklace, D_j does not divide
+rho(w'); uniform over every letter-valid site for j >= 7 via the
+binomial coalescence (M+) = +13·2^{E_r}3^{q−r−2} /
+(M−) = −2^{E_r−1}3^{q−r} and a two-frame T/H normalization on tier-1
+L372 inputs only; j = 3..6 definition-first exact tables. Audited
+beside it: the three riders (L618 self-containment, L587 wrap ν = −1
+splice, independent_caps.py:167 repair) and the four pool #3
+adjudication cruxes.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) The load-bearing steps re-derived by hand this seat:
+the seam-move increment law (a move (r,d) changes only E_r, giving
+Δρ = 3^{q−1−r}2^{E_r}(2^d−1)); both coalescence identities with the
+exact 9+4 = 13 and −3−6 = −9 arithmetic, each consuming e_r = 2 —
+letter-validity is load-bearing exactly as the attack's own retraction
+records; the no-third-family classification (a |d| = 2 move drives a
+letter of {1,2} nonpositive and only the adjacent unit seam on that
+letter's other side repairs it); A − V >= 1 including all three lifted
+endpoints; Frame T's exponent arithmetic (ℓ(θ_j+θ_{j−1}+1/10) < 4/15
+< 1; 2/27 < 3/10) and nonvanishing (3-adic at B >= 1, parity at
+B = 0); Frame H's trade/normalization split at λ = min(A, V+p), the
+191/60 constant (66+120+5)/60, the (LC) closure
+q−Q−(q'+Q+8) >= (6/5)Q+4 > 4, and 3-adic nonvanishing via
+q−B = r+δ >= 1; the (2) ⟺ (4) reversibility (U a unit mod D via (W)
+and D odd); T/H partition totality. All sound. (b) The four consumed
+L372 facts read LIVE against `L372_area1_shell/_proof.md` (tier 1):
+(S) at :44–48, (W) = eq (4) at :61, (V) balanced-path corollary with
+v_m ∈ {E_m, E_m−1}, (LC) = Cond+(j) at :171 with 3.2 = 16/5 and +12
+exact — no strengthened citation. (c) Fresh re-run in this seat's own
+hands with code sharing nothing with the four prior implementations
+(`tmp/review_rerun_28/review_audit.py` — direct-necklace method: no
+lift coordinates, no frames; rebuild the perturbed word, compute rho
+from its definition, test divisibility): **ALL PASS, printed output
+read** — census counts 2/4/14/18/104/226 at j = 3..8 (total 368)
+match the driver and CONVERGE's IND-4 exactly, zero hits, zero
+coalescence-identity mismatches at every letter-valid site,
+divisibility rotation-invariance confirmed directly (base + perturbed,
+all cuts, j = 3..6), the (3,N,3) letter-invalid control reproduced
+(word (2,1,1,0,4), rho = 325 = 13·25 IS a hit at every one of its 5
+cuts while the coalesced M− value 277 is not — the fence is real), and
+the planted coefficient-12 control mismatches everywhere. (d) The
+pool #3 adjudication cruxes re-verified in this seat's own arithmetic
+before any label motion: L575's necessity threshold (s = 138 fails
+for every window T, s = 139 clears; the report's 67-digit value
+reproduced digit-for-digit); L574's exact floor 221648310657874607 ∈
+(2^57, 2^58) so "< 2^30" is false while the needed < 2^58 bound is
+true; L573's false method sentence read live at `_proof.md:65` against
+the actual `primitive_checks` prime-cofactor code at
+`evidence/main.py:374`; L618's Imports paragraph read live at
+`_proof.md:13–19` (names L337(N1)/(N2) tier 0, omits L372) with
+`depends_on: [L337, L375]` at `_index.md:53` — the (e) failure is
+exactly as filed. (e) Record integrity: all three records current
+(`2.8` first lines); CONVERGENCE.md stamp claude-opus-5 matches the
+deployed 04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches
+05-RESOLVE; both detached seats archived the 2.7 leftovers before
+writing; ATTACK's activity row: $16.32, 54.9 min — above the sub-$15
+novelty alarm, and the L576 rename test was RUN with the answer
+verified by CONVERGE (the coalescence-before-collapse step is not a
+renamed L576 table; the honest novelty is the binomial reduction).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's four
+HELD verdicts and both label corrections (census-total phrasing;
+per-LEVEL envelope vs per-site certificate — closed by IND-5, re-run
+byte-identical by RESOLVE, 146,008 sites certified, 5 size failures
+all at j ∈ {3,4,6} exactly below the analytic threshold); RESOLVE's
+five prose-site completion of the L618 repair manifest; the
+kill_tests.py relocatability repair (tested both modes); the (W2)→(WM)
+label rename in the L587 splice (collision with Lemma 5's witness
+name, verified in the live proof text); V2's wms-steer inversion
+finding (the 2.6 steer was wrong, the child caught it — chain evidence
+FOR the child; correction 330F1427 stands binding). CONVERGE's NEW
+adjacent-cluster transport lemma files as a LEAD at tier 0 on its own
+evidence (per-site certificate at j = 7,8 only; envelope closure
+j = 7..13; j >= 14 via L328 — scope stated in the lead's own text).
+
+**Also of record:** the (3,N,3) letter-invalid witness is the walling
+brick for any future formal-site strengthening pose (theorem-grade
+exact computation). The root ACKED the candidate at tier-0 with honest
+fences (29DB0E95). Scout 26.6 delivered 4 worth-a-node leads (its
+branch, unmerged — provisional, 2.9 intake).
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 42d65f43 — the REVIEW
+filing commit, made before this token so pool #4's freeze pins
+committed bytes — leaving no uncommitted claim-bearing diff), from the
+worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

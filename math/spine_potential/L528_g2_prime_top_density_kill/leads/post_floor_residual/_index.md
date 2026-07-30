@@ -1,0 +1,208 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
+desc: |
+  Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
+  Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
+  alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
+  statement (tier-0 warrant); the instrument-shape theorem proves the
+  FLOOR-series out is the dyadic-occupancy obligation restated; the
+  mantissa-clock collapse narrows out (ii)'s datum space to the
+  Archimedean stabilization survivor, so the rank sits on forcing
+  non-divergence first, forcing NT to fail second. NT does not
+  separate the L34 ghost; the twin duty is non-transport.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T11:25:00Z
+updated: 2026-07-30T15:29:00Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/evidence/_index|evidence/]]: Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
+harness. On 15 convergent-fixture cells (five seeds, three tail
+bases, widths 0-6) it checks the door tame clock equals L325(e)'s
+W-tame set elementwise, A = R at odd points with the Syracuse
+cross-representation, and the tame-value bound; on the L34 ghost it
+verifies the exact last-tame-time law floor(W/(log2(3)-1)) at
+widths 0-8; plus the mantissa-clock leg (the two-sided bound
+2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
+orbits, exact, with a dropped-factor negative control). Alignment
+and separation only; proves nothing about divergent orbits.
+
+***
+
+**Lead, tier 0 (author-recorded page).** The equivalence below is
+elementary logic over two tier-1 rows; the statement itself is an OPEN
+obligation, not a result. This page is the DIV-face residual of record
+for the map
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
+(entry 4, post-FLOOR reading).
+
+## The statement
+
+Fix the shortcut map T(x) = (3x+1)/2 on odd x, x/2 on even, on Z_{>=1};
+x_k = T^k(n), d_k = v_2(x_k + 1); pd_n(k) is
+[[spine_potential/L527_g1_tower_kill/_index|L527]]'s predicate
+(for all t >= 0: 3 d_k >= 3 d_{k+t} - 2t); and
+
+- H2_V(n): for all K there is k >= K with pd_n(k) and d_k <= V;
+- (F): sum_p 1/x_p < infinity over the orbit's successive odd points;
+- NT(n): for every tail base r and every fixed width W, the tame set
+  T_{r,W} = {N >= 1 : 3^{O_r(N)} <= 2^{N+W}} is finite.
+
+> **PF-H2-minus.** There are no n >= 1 and V >= 0 with
+> Div(n) and H2_V(n) and NT(n) and (F).
+
+**PF-H2-minus is equivalent to L528 on tier-1 ground alone.** (⇐) L528
+says no n, V has Div(n) and H2_V(n), a superset of this configuration,
+so it implies PF-H2-minus. (⇒) Conversely
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) gives
+Div ⟹ (F), and
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+(tier 1), whose hypothesis is exactly L683's statement, gives Div ⟹ NT;
+so any counterexample to L528 already satisfies the two extra conjuncts.
+No tier-0 row is used in either direction.
+
+## The (PACKAGE) filing rule
+
+The root-filed forced package — the convergent anchor/even-bank/carry
+ledger formulas of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]
+— stays OUT of this statement: conjoining it into the excluded
+configuration weakens the negation, so the with-(PACKAGE) form implies
+L528 only through that tier-0 composition. (PACKAGE) is a hypothesis a
+prover MAY assume while attacking PF-H2-minus (it is a consequence of
+divergence at tier 0), but the residual's own statement stays at tier-1
+warrant, and a proof consuming (PACKAGE) yields L528 only modulo that
+row and must say so. The conjunct also buys nothing against the word
+enemies: the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+witnesses satisfy (PACKAGE) as well.
+
+## What any proof must do
+
+1. consume one fixed exact positive integer at unbounded precision
+   (the finite-word/finite-phase fence:
+   [[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]'s
+   brick with [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1));
+2. retain absolute positions of the bounded-depth pd cells;
+3. be nonlocal and of unbounded total budget (bounded-budget per-cell
+   currencies die on the popcount(n) exposure ceiling — the
+   diagonal-exposure wall on
+   [[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]);
+4. be plus-oriented at the carry — the exact criterion for the one
+   surviving anchored currency is the sign separation
+   Z+ = 0 ⟺ 3^{O_a} ≡ -1 (impossible at depth >= 3) vs the mirror's
+   Z- = 0 ⟺ 3^{O_a} ≡ +1 (generic):
+   [[g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation]];
+5. control L260/L261's adaptive aperiodic bulk, not finitely many
+   profiles (the separators' honesty clauses);
+6. fail on the L34 ghost for an EXACT ARITHMETIC reason — see the
+   standing fence below.
+
+## The instrument-shape theorem (out (i) is circular)
+
+The transfer from cofinally many bounded-depth pd cells of one fixed
+exact orbit has exactly three outs: force (i) divergence of one of
+FLOOR's series, (ii) failure of NT, or (iii) non-divergence. For out
+(i): any instrument C = sum over cells of c(cell) whose divergence is
+to contradict sum_p 1/x_p < infinity needs c(cell) <= K/x_cell — its
+terms dominated by the FLOOR series' own terms — so C = infinity is
+EQUIVALENT to the reciprocal mass of the cells being non-summable,
+i.e. to the dyadic-occupancy lower bound
+#{H2 cells at value scale 2^j} >~ 2^j infinitely often. Out (i) is
+therefore the occupancy obligation restated, not a mechanism — every
+per-cell currency for it is a notation for the occupancy bound (a
+log-weighted currency inherits the same trap with a log factor). The
+rank accordingly sits on:
+
+- **(iii) force non-divergence**: the direct route, unchanged — now
+  RANKED FIRST: out (ii)'s instrument space is a single named datum
+  (the collapse below), so (iii)'s center-gate value-side lane is the
+  wider opening;
+- **(ii) force NT to fail**: with NT now a theorem on divergent orbits,
+  showing H2 forces cofinal tameness on a divergent orbit closes the
+  residual by contradicting a theorem the tree holds — the old
+  pd-clock-to-tame-clock interface returns AIMED THE OTHER WAY (the
+  same hard 2-adic/Archimedean coupling); RANKED SECOND after the
+  datum collapse below: the surviving instruments must consume the
+  Archimedean stabilization datum through an orbit-level law, a single
+  named mechanism rather than a space to search.
+
+## The datum question, narrowed to one survivor
+
+The exact residue datum at a bounded-depth pd cell is word data — at
+every index, d_j = v_2(x_j+1) = d iff the parity block is 1^d 0 iff
+x_j ≡ 2^d − 1 (mod 2^{d+1})
+([[wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1, tier 0, plus
+the definition of v_2) — so residue-coupling proposals die on the
+counting fence with no further argument. Beyond the residues, exactly
+three candidate data existed for a bridge; two are circular by a
+proved two-sided bound. With d_k = v_2(x_k+1), m_k = (x_k+1)/2^{d_k}
+odd, and two times k_0 < k_1 at depths ≤ V, the clock ratio
+A = 3^O/2^{k_1−k_0} and correction P = prod(1 + 1/(3x_j)) over the
+segment satisfy exactly
+
+> 2^{−(V+1)} A ≤ m_{k_1}/m_{k_0} ≤ 2^{V+1} P A
+
+(proof: m_{k_1}/m_{k_0} = ((x_{k_1}+1)/(x_{k_0}+1))·2^{d_{k_0}−d_{k_1}};
+the depth factor lies in [2^{−V}, 2^V]; (x+1)/x ∈ [1,2]; L325's ledger
+gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
+P ≤ P_∞ < ∞
+([[spine_potential/L683_garcia_tal_floor/_index|L683]] tier 1 through
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
+tier 1), so bounded-depth mantissa ratios and the clock agree up to
+the fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
+bounded mantissa ratio" and "infinitely many fixed-width tame times"
+are the same statement up to a width shift of V + 1 + log2 P_∞ — and
+NT (a theorem here) says the second is false. The datum table:
+
+| candidate datum beyond the residues | status |
+|---|---|
+| quantitative bounds on bounded-depth mantissas m_k | dead — the mantissa is the clock up to 2^{V+1}P_∞ |
+| the absolute orbit value | dead — x_{k_1}/x_{k_0} = AP literally |
+| Archimedean stabilization of the least representatives r_N | **the sole survivor** |
+
+The survivor is the height coordinate the counting fence's
+no-free-lunch step already identifies: w is the parity word of a fixed
+nonnegative integer n iff r_N = n for all large N. The one word-level
+mechanism on this ladder for forcing it — consecutive-repetition
+arithmetic
+([[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]])
+— is itself fence-crossed at word level (the law-affordable member c
+on that page), so a bridge must consume the stabilization datum
+through an ORBIT-LEVEL law; the working model is the O(log N / N)
+density pinch on bounded-depth pd times, the one non-word-level law
+that provably cuts every fence word. Fences: the L34 ghost has no
+x+1 depth register and fails the exact odd-step relation at its first
+transition (12 ≠ 13); the twin bound transports at v_2(x−1) with
+P_− = prod(1 − 1/(3x_j)) ≤ 1, but L683 has no twin counterpart, so
+the NT consequence does not transport — no twin kill follows.
+`evidence/mantissa_clock.py` checks the two-sided bound with exact
+Fractions on real orbits, with a dropped-factor mutation tooth.
+
+## Standing fence: NT does not separate the ghost
+
+The L34 constant-stride ghost has the all-one word, so
+A(N) = (3/2)^N → infinity and for every fixed W its tame set is finite
+— last tame time exactly floor(W/(log2(3)-1)) (exact boundary algebra;
+re-witnessed in the evidence leg at widths 0-8). The ghost SATISFIES
+NT. No amount of further FLOOR-side machinery can discharge the ghost
+duty: the whole burden of ghost-separation rests on exact plus
+integrality — integer parity and the cleared 3x+1 step, which the ghost
+violates at roughly half its labels (and violates both at exactly the
+same places, since 2*ceil(3s/2) = 3s+1 iff s is odd).
+
+## Twin duty, at the level it is actually discharged
+
+The mirror statement is ill-formed verbatim (its depth is v_2(x-1), its
+carry subtractive, its bank factors below 1, and L683 has no twin
+counterpart), so the twin duty for the STATEMENT is discharged as
+non-transport. It is NOT discharged as "provably false on the twin":
+the sign-transformed divergence-only analogue is unknown, and the
+twin's cycles refute only the unrestricted mirror FLOOR analogue, which
+is not the statement. Any mechanism proposed against PF-H2-minus still
+owes the twin test at its own site.

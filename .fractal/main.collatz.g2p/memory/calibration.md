@@ -12,7 +12,35 @@ updated: 2026-07-29T17:35:00Z
 
 # calibration
 
-Current picture (through iteration 5's REVIEW):
+Current picture (through iteration 8's REVIEW):
+
+- **Iterations 6-7 (both died at detached seats, zero filed output)**:
+  their planned CONVERGE/RESOLVE lines effectively transferred to 4.7
+  and 4.8 as adopted-dossier verification; the two-iteration failure
+  cost ~$180 of detached-seat spend that produced verified-but-unfiled
+  product 4.8 then landed. Lesson priced in: incremental record
+  discipline is now in every detached-seat contract (a seat death loses
+  minutes, not the record), and REVIEW parallelizes mechanical filing
+  packages to subagents when the docket is 3+ iterations of backlog.
+- **Iteration 8 planned vs recorded**: planned ceiling ≈ $440 (ATTACK
+  35, CONVERGE ≤ 150, RESOLVE ≤ 120, REVIEW ≤ 90, MANAGE ≤ 20,
+  attached rest ≈ 25). Recorded: ATTACK ≈ $9 (codex, under cap),
+  CONVERGE + RESOLVE ≈ $65 by budget delta (WELL under their $270 of
+  lines — the heavy verification had already happened at 4.7 and was
+  adopted, not repeated; the seats sized to done-condition distance
+  exactly as priced); REVIEW ≈ $60-75 including three parallel filing
+  subagents (~$25 of subagent tokens) on the campaign's heaviest
+  filing docket (4 board-row repairs + L582 tier move + 5 new leads +
+  2 map reconciliations + door retirement + mints). Iteration total
+  ≈ $150-170 vs $440 ceiling — the overestimate came from pricing the
+  chain as if 4.7's verification had not happened. NEXT
+  confirm-and-close pricing: CONVERGE ≤ $60, RESOLVE ≤ $40 when the
+  heavy pass is adopted; keep the full lines only for fresh heavy
+  product.
+- **Steward/verify pricing unchanged**: $250 for 4-6 subjects stands
+  (pool3 armed at that number).
+
+Previous picture (through iteration 5's REVIEW):
 
 - **Iteration 5 planned vs recorded**: planned ceiling ≈ $430–450
   (ATTACK cap 35, CONVERGE ≤ 150, RESOLVE ≤ 120, REVIEW ≤ 55, MANAGE
@@ -108,3 +136,24 @@ Previous picture (through iteration 2's REVIEW):
   dependency-ordered (L571 → L302 chain inside it).
 - **Time**: no step timed out; ATTACK 76 min, RESOLVE ~80 min; detached
   records complete on first collection both iterations.
+
+## 4.9
+
+- **ATTACK served by the claude agent at ~$10.12** (the plan's codex
+  band $13–20 + overshoot priced $40/$47 — the node config pins
+  `agent = "claude"`, `model = null`, so the codex-band assumption in
+  pricing was wrong-agent; the observed claude-agent attack burn is
+  ~$10 for a heavy multi-driver pose). Next PLAN prices ATTACK ≤ $15
+  unless the codex pin is actually deployed.
+- **Detached window (ATTACK+CONVERGE+RESOLVE) burned ≈ $237 total**
+  against the $150+$120+$47 = $317 envelope — inside the lines; the
+  divergence is an OVERESTIMATE ~1.3x, not depth this time. CONVERGE
+  ran heavy (own new work N1–N4 + a post-close addendum) and stayed
+  inside $150.
+- **REVIEW at ~$42 vs $70 planned** with the heaviest filing docket
+  yet (L393 repair + five draft filings + door birth + two row
+  repairs + grading). The $70 line was right-sized; the saving came
+  from the drafts being filing-ready (CONVERGE/RESOLVE staging
+  quality pays at REVIEW — keep commissioning staged drafts).
+- **Verify steward pricing**: docket #4 armed at $275 for 5 lots
+  (~$55/lot, consistent with the $150–200/4-claim band).

@@ -1,0 +1,13 @@
+{
+  "legs": {
+    "periodic_tif.py": {
+      "checks": 5,
+      "failures": 0,
+      "missing_required": [],
+      "ok": true,
+      "returncode": 0,
+      "sha256": "6e73403aa5db7fa50eef823a91cf6d0b7c3b3de01d429d9fdd5893a1f84da5b2"
+    }
+  },
+  "result": "PASS"
+}

@@ -1,0 +1,77 @@
+{
+  "all_ok": true,
+  "arithmetic": "exact integers",
+  "failure_examples": [
+    {
+      "branch": "N",
+      "direct_hit": true,
+      "formula_zero": false,
+      "j": 3,
+      "kind": "formula_verdict",
+      "r": 3,
+      "s": 3,
+      "valid": false,
+      "word": [
+        2,
+        1,
+        1,
+        0,
+        4
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "formal": 10,
+      "j": 3,
+      "valid": 2,
+      "valid_hits": 0
+    },
+    {
+      "formal": 24,
+      "j": 4,
+      "valid": 4,
+      "valid_hits": 0
+    },
+    {
+      "formal": 82,
+      "j": 5,
+      "valid": 14,
+      "valid_hits": 0
+    },
+    {
+      "formal": 106,
+      "j": 6,
+      "valid": 18,
+      "valid_hits": 0
+    },
+    {
+      "formal": 612,
+      "j": 7,
+      "valid": 104,
+      "valid_hits": 0
+    },
+    {
+      "formal": 1330,
+      "j": 8,
+      "valid": 226,
+      "valid_hits": 0
+    }
+  ],
+  "totals": {
+    "actual_nonzero_failures": 0,
+    "actual_normalizations": 330,
+    "actual_size_failures": 0,
+    "classification_failures": 0,
+    "collapsed_congruence_failures": 0,
+    "direct_configs": 2164,
+    "formula_residue_failures": 0,
+    "formula_verdict_failures": 0,
+    "invalid_formula_mismatches": 1,
+    "normalization_congruence_failures": 0,
+    "wrap_base_transport_failures": 0,
+    "wrap_hit_transport_failures": 0,
+    "wrap_local_identity_failures": 0,
+    "wrap_normalized_congruence_failures": 0
+  }
+}

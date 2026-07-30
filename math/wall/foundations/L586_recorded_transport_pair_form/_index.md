@@ -45,14 +45,14 @@ statement: |
   aperiodic classes is information-theoretic and supplies no formula; no
   statement is made about which tail classes are realized.
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L16
   - L30
   - L146
   - L147
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-07-30T13:27:38Z
 ---
 
 # wall/foundations/L586_recorded_transport_pair_form
@@ -69,8 +69,10 @@ transported-edge, mark-law, and germ-coboundary checks on the cyclic
 locus; sign-purity, itinerary-injectivity, component/tail-class
 equivalence, and mark-law checks on the whole line.
 
-[[wall/foundations/L586_recorded_transport_pair_form/verification_record|verification_record]]: Adopted candidate verification record for the five component lemmas and the
-explicit boundary between those verdicts and the repaired assembly.
+[[wall/foundations/L586_recorded_transport_pair_form/verification_record|verification_record]]: Adopted candidate verification record for the five component lemmas, the
+explicit boundary between those verdicts and the repaired assembly, the
+charged full-statement pass, and the root's non-author countersign that
+warrants the tier-1 assertion.
 
 ***
 
@@ -106,8 +108,11 @@ the symbolic proof; they do not extrapolate their finite bounds.
 
 The independent verifier's integer-orbit leg for the five cyclic component
 claims is preserved under `evidence/verify/`, and the grading record is held
-on `verification_record.md`.  This assembly remains tier 0 pending its own
-charged pass on the whole statement.
+on `verification_record.md`.  The whole full-interface statement survived
+its own charged fresh-context pass (all five clauses and the whole statement
+refutation-failed), and the commissioning root's non-author countersign
+warrants the tier-1 standing; the countersign record and the full-card
+fidelity walk executed at the row edit are held on `verification_record.md`.
 
 ## Roadmap
 
@@ -117,7 +122,7 @@ charged pass on the whole statement.
   of \(\mathbb Z\)).
 - [x] Replace the absent scratch-only checks with committed runnable primary
   evidence.
-- [ ] Charge the whole full-interface statement to an independent verifier.
+- [x] Charge the whole full-interface statement to an independent verifier.
 - [ ] The stronger non-tautology/walling inference is not this claim's
   obligation: the commissioning door records that its bar's clause (1)(iii)
   is not adjudicable as an extensional condition, and the remaining call

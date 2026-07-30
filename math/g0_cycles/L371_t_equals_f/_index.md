@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: [L2, L328]
 created: 2026-07-23T18:00:00Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-07-30T13:26:40Z
 ---
 
 # g0_cycles/L371_t_equals_f
@@ -80,6 +80,11 @@ small cells.
 functional -- the exact reformulation B_k = sum (2/3)^{d_j} with the
 ballot floor and the (3/2)^{c-1} = 2 cancellation that puts the
 budget/window pair exactly on the boundary of deductive power.
+
+[[g0_cycles/L371_t_equals_f/routes/_index|routes/]]: Routes of L371: researched, actionable approaches built on the T = F
+strip machinery -- currently the Beatty-ballot rigidity substrate,
+the exact lattice form of the cycle-minimum schedule constraint at
+convergent cells.
 
 ***
 

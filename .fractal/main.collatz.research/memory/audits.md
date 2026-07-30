@@ -836,3 +836,219 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.10 — 2026-07-30T13:22:50Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 =
+`5.10`; `tmp/converge/CONVERGENCE.md` line 1 = `5.10`, model stamp
+claude-opus-5 matching the deployed `steps/04-CONVERGE.md` pin;
+`tmp/resolve/RESOLUTION.md` line 1 = `5.10`, model stamp claude-fable-5
+matching the `steps/05-RESOLVE.md` pin. All three are audit subjects;
+both promote/ trees in scope.
+
+**Central claim audited:** the WELD DICHOTOMY package (CONVERGE Claim 8,
+with Claim 9 as second blade and Claims 11/12 as completion) and the
+(TB)/(ZR)/(BAND) bridge it stands on — the iteration's lead finding: (i)
+the canonical bridge numerator X̂ is a bijective, equidistributed function
+of the parity prefix (Lemma 0/1 + (c)), so membership of X̂ mod D in ANY
+coset family is a coin flip carrying no word information; (ii) every
+prefix-determined lift rule is vacuous-or-false ((a)/(b) freeness and
+prefix-invisibility; (d) the seed-1 word gives X̂ = D, gcd = D > 1, at
+every rung); (iii) TIF* holds outright on eventually-periodic words, so
+L568's exact-rational vocabulary is empty on the L527 counterexample
+class; (iv) the drift is a 3-power twist on the same low window — the
+factoring-wall conclusion withdrawn, the package's gap identified with
+L568's (MISSING) windowed coset minimum, with the two-consumers caveat.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) One computation re-run fresh with
+my own implementation written from raw L600/L601 definitions
+(`tmp/review/rerun_5_10/review_audit.py` — a FIFTH implementation,
+importing nothing from attack/converge/resolve code), judged on printed
+output: 16/16 checks pass — Lemma 0 bijection WITH realization
+(exhaustive A=8, every R_A's actual T-orbit parities match its word),
+Lemma 1 bijection, (c) exhaustive count 236 = 236 at rung (8,5), (d)
+seed-1 X̂ = D at three rungs including deep (65,41), (a)/(b) free lift +
+prefix invisibility at (19,12), (TB) on 500 random words, the gcd-23
+witness re-derived (O=4, C=41140, X̂=88780, gcd 23), (ZR) recursion.
+Sentinel `REVIEW_5_10_AUDIT_ALL_CHECKS_PASS`, exit 0. (2) A hand-witness
+the chain never used, constructed at this seat: the all-ones period-5
+word is the parity word of the orbit of −1 (T(−1) = −1), and my recursion
+gives C_5 = 211 = 3^5 − 2^5 = D exactly, so ν = −C_p/D = −1 with
+truncations 2^N − 1 (all 1-bits) — Claim 9's negative-fixed-point sign
+argument confirmed on an independent witness. (3) Hand-walks of the
+load-bearing steps: (TB)'s two-line unit computation (D ≡ −ε3^K, D^{−1} ≡
+−ε3^{−K}, X·D^{−1} ≡ −C_A 3^{−O_A} ≡ R_A — L601's own definition times a
+unit); (a) 2^A a unit mod odd D; (b) v_2(m2^A/D) ≥ A; (d) 0 < D < 2^A at
+the checked rungs; Claim 10's conductor congruence 2^{A_p} ≡ 3^{K_p}
+(mod D_p) (definitional) and both fan-mode substitutions. (4)
+Statement-strength spot-check of the staged filing surfaces: all three
+new lead pages carry tier 0 throughout, (g) explicitly conditional on
+L601's positionality inventory, the band-run all-j extension explicitly
+conditional on the classical convergent estimate, the classical-contact
+embargo verbatim, no walling language, no roadmap pointer, mint block
+untouched. (5) The K1 census representative-dependence (RESOLVE's
+four-convention re-count: 327/435/388/334, failing-pair sets differing)
+verified as RECORDED on the staged route page — the census is quoted only
+as "≥ 327/704 under the recorded phase representatives"; the kill witness
+is convention-stable.
+
+Chain provenance: ATTACK (serving model NOT VERIFIED from the step row —
+field absent, not contradicted; operator note, fourth consecutive
+iteration), CONVERGE (opus-5, matches pin), RESOLVE (fable-5, matches
+pin); all three records stamped 5.10. The 66-check CONVERGE evidence leg
+re-ran byte-verified at RESOLVE with 8/8 mutants killed; my fresh
+implementation makes the fifth seat on the core arithmetic.
+
+**Known limits carried honestly (not defects):** everything files tier 0
+— the mathematical inputs of Lemma 0/1 and Claim 9(1)–(3) are classical
+prior art (Terras/Everett/Lagarias/Bernstein), stated on the pages with
+the embargo; (g) is conditional on L601 (tier 0); the band-run all-j
+extension is conditional on the classical convergent estimate; the
+drifted floors are conditional on the actual drifted minimum μ, which
+nothing controls; the NOT-VERIFIED artifacts read-back leg of
+`adversarial_audit.py` stays not verified (repair named, not applied);
+K3 kills only its stated normalization (transcription caveat kept);
+nothing here proves L527, closes L568, or moves a tier.
+
+**Audited-state fingerprint (addendum, computed after all writes —
+filings, L586 row edit, memory fold, calibration, plan post-mortem):**
+`d61d981fb489ba92565982248e980dac67741916`, from the worktree root,
+exact command as run (NODE_DIR exported inline per the 5.1 precedent so
+the re-run is environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 5.11 — 2026-07-30T15:42:41Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.11`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.11`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.11`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects; both promote/ trees in scope.
+
+**Central claim audited:** the FLOOR-branch kill composite as staged for
+filing (`tmp/resolve/promote/tail_fed_floor_instrument/`) — the iteration's
+load-bearing result: (i) the FLOOR word law is exactly Archimedean
+convergence of the Bernstein series whose 2-adic limit is −ν(w) (the
+identity itself DOWNGRADED to already-filed prior art on
+`phi_conjugacy_dictionary` — Bernstein 1994 / Bernstein–Lagarias 1996 (1.6);
+new content is only the Archimedean reading + real ⟹ DIV*); (ii) the law is
+nonvacuous inside DIV*∧H1 (the exact aperiodic critical pair w_1/w_2 with
+G_i = ⌊log₂(3^{D_i}/(2^{D_i}(i+2)^c))⌋ + c straddling the convergence
+boundary); (iii) the complete-prefix washout — {H1 ∧ B_R<∞} is nonempty and
+finite-change invariant, so with the dichotomy's Lemma 1 every finite-rung
+census stays exactly uniform (sheet counts 236 at (8,5), 249,944 at
+(19,12)); (iv) the price — (F-TIF) is equivalent to L527 in truth value,
+strictly stronger as a hypothesis, invisible at every finite rung
+(conditional on L601 t0; L683 t1 through the Abel–Dini route); (v) the
+obstruction record — the pinch is Diophantine-free at BOTH places (real:
+partial sums have exact denominator 3^{p+1} and tail·q_p ≥ 2^{p+1}/3 → ∞;
+2-adic: the proximity data is the Terras bijection, one prefix per target),
+so any surviving comparison must constrain word grammar, never magnitudes.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) every load-bearing step re-derived by
+my own hand — the (FT) regrouping from L601's S_N (O_{e_p+1} = p+1 exactly);
+the DIV* leg's interval minima P_{e_{p+1}} = 1/(3t_{p+1}); the (RB) bracket
+as the mantissa identity Q_i/2^{⌊log₂Q_i⌋} ∈ [1,2) rescaled; the run-i
+series contribution (1/R_i)Σ_{q<d_i}(2/3)^q ∈ [1/R_i, 3/R_i); the washout
+surjection (finite-change invariance × Lemma 1 — the grafted word's late
+terms scale by one fixed 3-power); both legs of (VI) including the
+terminating-tape contradiction ν(w) = n ∈ Z_{>0}; (VII)'s error-equals-tail
+step (positive-term series) and the margin identity 2^{p+1}·3^p = 6^{p+1}/3
+(RESOLVE's fix of CONVERGE's understated constant — confirmed correct);
+(VII′)'s n ≡ R_A (mod 2^A) reading. (2) One computation re-run fresh with
+my own implementation written from raw definitions
+(`tmp/review/rerun_5_11/review_audit.py` — a SIXTH implementation, importing
+nothing from any seat's code), judged on printed output: 35/35 checks —
+the Terras/L601 identity 2^40 | n·3^O + C on four real orbits; Lemma 0's
+bijection EXHAUSTIVE at both A=8 and A=19 (my own 524,288-seed walk); both
+census headline numbers by independent modular arithmetic (order of 2 mod
+7153 = 1705, sheet 3410, heavy classes 2119, count 3410·73 + 1014 =
+249,944; and 236 at (8,5)); G_0 = 0, 1 ≤ g_i ≤ d_i, (RB), and both
+sandwiches exact for i < 60 at both c; N3's exact denominators and margin
+constant; N5's uniqueness for all n ∈ [1,300); the twin control (ν closed
+form exactly 5·(1−(8/9)^200) at truncation, plus-cycle −5→−7→−10, twin
+5→7→10). Sentinel `REVIEW_5_11_AUDIT_ALL_CHECKS_PASS`, exit 0. (3) The
+prior-art downgrade confirmed against the live `phi_conjugacy_dictionary`
+page read this step (Bernstein 1994 / Bernstein–Lagarias 1996 (1.6),
+hashed primaries). (4) Statement-strength check of the staged page: tier 0
+throughout, no mint, no door edit, no roadmap pointer, L683 cited t1,
+L601/L577 t0 with conditionality carried, nothing consumes L580 (the
+clouded row), the three-clause price present verbatim, the (VIII) height-race
+clause labeled prose judgment, the beatty coordinate match explicitly
+not-claimed. (5) My strongest attacks — a hidden float in the critical-pair
+floor computation (closed: the staged drivers use integer bit-length
+comparisons; my own exact floor_log2 agrees at every i < 61), an H1 failure
+on the grafted words (closed: grafting replaces, never inserts — anchors
+past A untouched, eventual quantifier), the backward leg needing H1 on the
+counterexample word (closed: carried as L601-conditional, stated on the
+page), vacuity of the discrimination (closed: w_1 and w_2 both inhabit
+aperiodic DIV*∧H1, straddling) — all fail against the written argument.
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row 1281 exit 0, $6.87,
+empty metadata — **pin + NOT VERIFIED** per the standing attribution rule,
+fifth consecutive iteration), CONVERGE (claude-opus-5, matches pin),
+RESOLVE (claude-fable-5, matches pin); all three records stamped 5.11. The
+six drivers ran byte-verified under CONVERGE (3 attack drivers) and RESOLVE
+(all six, digest-proved copies, byte-identical result artifacts); my fresh
+implementation makes the sixth seat-independent pass on the core arithmetic.
+
+Secondary claims spot-checked, none refuted: CONVERGE's Claim-1 downgrade
+(prior art) ADOPTED and verified live; its framing disagreement on Claim 4
+("equivalent, not a reduction" → the three-clause price) ENDORSED — the
+staged page carries all three clauses; RESOLVE's five ruling-(iv) repairs
+verified as content-preserving (NOTE lines backed by real checks beside
+them; floors 38/11 match the page's Evidence section); the 11-vs-14 check
+count discrepancy resolved as stale prose (cosmetic); N2e's improvement
+correctly described (L325 itself is t1 — the old route was lawful, the new
+one shorter). The mutation-scratch hygiene fix (system temp dir) honors the
+5.10 evidence-hygiene rule structurally.
+
+**Verdict scope note:** SURVIVED covers the staged tier-0 filing and its
+labels (candidate proofs, one conditional, one labeled prose judgment; no
+tier above 0 anywhere). The plan's done-condition lands at the (dead) horn —
+a route matured to dead-with-obstruction with the obstruction quantitative —
+which counts toward the maturation measure. Nothing here proves L527,
+prices the anchor/grammar branch of (f), or moves a tier.
+
+**Wrap-up record (movement two, same seat):** the lead filed whole from
+`tmp/resolve/promote/` (one cp: page + evidence home with 7 scripts +
+courtesy output snapshot, mutant-free) at
+`math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/`;
+evidence re-run green from the tracked home (218/285/38/11/6, RESULT PASS,
+exit 0); the (f) cross-reference line added on `tape_weld_dichotomy` (this
+seat's pen, per the staging notes); the doctrine candidate STAGED in
+`wiki/canon_friction.md` (twin-transportability rejection rule, (g) cited
+as in-class exemplar — root E9673EEF item 3 discharged); two over-length
+descs shortened at this seat (content unchanged). Full gates green: `tools
+ledger --check` current, `wiki update/lint` clean on math/wiki/memory
+(math 159 notes, all pre-existing classes), `tools reflint` clean,
+`test.sh` exit 0 (known warn-only ROUND-DOWN note on L563), `lint.sh`
+exit 0. NO mint (L668–L682 intact), no door walled, no roadmap pointer,
+no tier asserted above 0 anywhere in the filed surface. Calibration row +
+process_notes fold + plan post-mortem on disk.
+
+**Audited-state fingerprint (addendum, computed after all writes —
+filing, (f) cross-reference, doctrine staging, desc repairs, memory fold,
+calibration, post-mortem):**
+token `a613de0aed1ae887083683a092e2e9d041140eab`, from the worktree root,
+exact command as run (NODE_DIR exported inline per the 5.1 precedent so
+the re-run is environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
