@@ -1,0 +1,50 @@
+---
+name: isolation_checks
+title: Isolation checks (verify fence) — running record
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T18:33:26Z
+updated: 2026-07-30T18:33:26Z
+---
+
+# Isolation checks (verify fence) — running record
+
+Baseline recorded at iteration 55.1 (first iteration). Every later PREPARE
+re-runs the four checks and compares against this baseline; any drift is an
+ISOLATION BREACH (fail-loud stop, radio the commissioning parent, no repair).
+
+## Baseline (iteration 55.1)
+
+- **Committed-clean / no-merge state**: `git status --porcelain=v1` printed
+  only `?? .fractal/main.collatz.g0.verify_de_pool5/` (this node's own
+  untracked dir — expected on first iteration, not foreign residue).
+  `git rev-parse -q --verify MERGE_HEAD` exit 1 (no MERGE_HEAD).
+  `git log --merges main.collatz.g0..HEAD` printed nothing.
+  Conflict-marker grep over math/ wiki/ helm/ hit only documentation text in
+  `wiki/math_authoring.md:74` (the command being quoted), no real markers.
+- **Merge-base (MUST stay this literal hash)**:
+  `git merge-base HEAD main.collatz.g0` =
+  `89b835b86671272d3df6294079cd1d5f69274f8f`
+- **Seed pin resolves**:
+  `git cat-file -e 89b835b86671272d3df6294079cd1d5f69274f8f` exit 0.
+- **`git archive` extraction works**:
+  `git archive 89b835b86671272d3df6294079cd1d5f69274f8f --format=tar | tar -t`
+  streamed entries (first: `.fractal/`). All lot reads come from this
+  extraction, never a working tree.
+
+## Subscription self-check (iteration 55.1)
+
+- `fractal radio subs` initially showed TWO auto-wired subscriptions
+  (sub_id 178: main.collatz.g0/public; sub_id 177: main.collatz.g0/outbox),
+  created 2026-07-30T17:53:56Z at node creation. Neither feed was ever read
+  (no `fractal radio feed`/`read --feed` invocations — zero messages
+  consumed), so this is auto-wiring repair, not contamination.
+- Both unsubscribed via
+  `fractal radio unsub --node=main.collatz.g0 --channel={public,outbox}`;
+  post-check `fractal radio subs` prints the header only — table EMPTY.
+
+## Inbox arrivals (log-only; seal held — KILL/STOP from parent is the sole read)
+
+- Iteration 55.1: `fractal radio messages` → `0 unread (0 total)`. No UUIDs
+  to log.
