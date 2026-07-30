@@ -72,6 +72,14 @@ def main(argv: list[str] | None = None) -> int:
         ),
     ]
 
+    def rel(path: object) -> str:
+        # record paths relative to the evidence dir -- committed outputs must
+        # not embed machine-local absolute paths (binding convention 8)
+        try:
+            return str(Path(str(path)).resolve().relative_to(HERE))
+        except ValueError:
+            return str(path)
+
     results: dict[str, dict[str, object]] = {}
     for name, command, sentinel in commands:
         completed = subprocess.run(command, capture_output=True, text=True)
@@ -79,16 +87,16 @@ def main(argv: list[str] | None = None) -> int:
         log_path.write_text(completed.stdout + completed.stderr)
         passed = completed.returncode == 0 and sentinel in completed.stdout
         results[name] = {
-            "command": command,
+            "command": [command[0].rsplit("/", 1)[-1]] + [rel(part) for part in command[1:]],
             "exit_code": completed.returncode,
             "sentinel": sentinel,
             "sentinel_seen": sentinel in completed.stdout,
             "passed": passed,
-            "log": str(log_path),
+            "log": rel(log_path),
         }
         print(
             f"{name}: {'PASS' if passed else 'FAIL'} "
-            f"(exit {completed.returncode}; log {log_path})"
+            f"(exit {completed.returncode}; log {rel(log_path)})"
         )
 
     all_passed = all(bool(result["passed"]) for result in results.values())
@@ -105,7 +113,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         + "\n"
     )
-    print(f"wrote {summary}")
+    print(f"wrote {rel(summary)}")
     print("L585 ALL EVIDENCE LEGS PASSED" if all_passed else "L585 EVIDENCE FAILURE")
     return 0 if all_passed else 1
 

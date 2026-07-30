@@ -5,15 +5,16 @@ desc: |
   Conway-programmable generalized family. What is the smallest
   extension of the exact Syracuse map that Conway-style
   constructions can program, and what obstruction separates the
-  extensions below it? Bar (a): the object posed, mechanism named,
-  bridge priced, first probe green, filed per anatomy. Bar (b):
-  honest closure -- the published boundary already tight, with an
-  obstruction record citing its anchors. Open.
+  extensions below it? Bar (a): the object posed with both sides
+  exact -- smallest programmed extension, obstruction below, first
+  probe green -- filed per anatomy. Bar (b): honest closure -- the
+  published boundary shown already tight against every extension
+  axis the pose names, with anchors cited. Open.
 tags: []
 sources: []
 status: open
-created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T00:00:00Z
+created: 2026-07-30T03:20:00Z
+updated: 2026-07-30T04:45:00Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension
@@ -25,26 +26,30 @@ updated: 2026-07-30T00:00:00Z
 **The question.** The generalized Collatz family is Conway-programmable
 (register-machine simulation, Conway 1972; \(\Pi^0_2\)-completeness,
 Kurtz--Simon 2007), while the exact \(3n+1\) instance sits below every known
-construction. Pose the boundary itself as the object: what is the SMALLEST
-extension of the exact \(3n+1\)/Syracuse map -- extra affine branches, moduli,
-register couplings, the extension axes enumerated and priced -- that
-Conway-style constructions CAN program, and what exact obstruction separates the
-extensions below it?
+construction -- this claim's tag costume (L17/L19) simulates the instance, but
+the instance programs nothing. Pose the boundary itself as the object: what is
+the SMALLEST extension of the exact \(3n+1\)/Syracuse map -- extra affine
+branches, moduli, register couplings, the extension axes enumerated and priced
+-- that Conway-style constructions CAN program, and what exact obstruction
+separates the extensions below it?
 
 **The bar.** Two ways to close, and only these two.
 
-- **(a)** The object posed and filed per anatomy on this ladder: the mechanism
-  named; the bridge obligation priced (what any "the instance is hard because the
-  family is" transfer would need -- the gap is exactly what blocks it); the first
-  probe run and green (an exact small-case construction -- a smallest-known
-  extension programmed, machine-checkable at toy scale -- or an impossibility for
-  the smallest candidate extensions, in exact arithmetic, evidence per the corpus
-  contract: `evidence/main.py`, exit 0 = green).
-- **(b)** Honest closure: the published boundary is already tight, filed as an
-  obstruction record with its anchors cited.
+- **(a)** The minimal-gap object posed with both sides exact, filed per anatomy
+  on this ladder: a smallest-known extension programmed (an explicit
+  construction, machine-checkable at toy scale), and an impossibility or
+  obstruction statement for the extensions below it -- the mechanism named; the
+  bridge obligation priced (what any "the instance is hard because the family
+  is" transfer would need -- the gap is exactly what blocks it); the first probe
+  run and green in exact arithmetic, evidence per the corpus contract
+  (`evidence/main.py`, exit 0 = green).
+- **(b)** Honest closure: the published boundary (Conway 1972, Kurtz--Simon
+  2007, De Mol 2008, the small-machine simulations) shown already tight against
+  every extension axis the pose names, filed as an obstruction record with its
+  anchors cited.
 
-Either is a full-strength outcome. A rigorous re-derivation of a known result is
-neither.
+Either is a full-strength outcome. A survey alone, or a re-derivation of a
+published construction, is neither.
 
 **Status: open.** The lead
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|minimal_gap_object]]

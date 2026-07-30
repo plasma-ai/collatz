@@ -10,20 +10,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-29T04:36:38Z
+updated: 2026-07-29T23:41:55Z
 ---
 
 # wall/wallb/d2_d3
 
 [[wall/wallb/_index|..]]
 
-[[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]:
-L195 (door-2 instrument): a fresh exact evaluator — shortcut map, nu2,
-arbitrary-length window increment data with exact remainder, the s1/s2/s2a
-schedules computed exactly, symbolic a + b log2(3) arithmetic — agrees
-MATCH-EXACT on (o, D, h0, h1) with the canonical evaluator (L167's, imported at
-run time, never copied) on 371 seeded-random + 192 kill-family windows; the
-endpoint identity 2^k x_k = 3^o x_0 + cp is asserted per random window. Proved;
+[[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): a fresh exact evaluator — shortcut map,
+nu2, arbitrary-length window increment data with exact remainder,
+the s1/s2/s2a schedules computed exactly, symbolic a + b log2(3)
+arithmetic — agrees MATCH-EXACT on (o, D, h0, h1) with the
+canonical evaluator (L167's, imported at run time, never copied)
+on 371 seeded-random + 192 kill-family windows; the endpoint
+identity 2^k x_k = 3^o x_0 + cp is asserted per random window.
+The calculus is exact; seeded-random corpus membership is selected
+reproducibly using one MT19937 binary-float comparison. Proved;
 map: T, q = 3.
 
 [[wall/wallb/d2_d3/L196_four_family_farkas/_index|L196_four_family_farkas/]]:
@@ -60,14 +62,13 @@ block iff k + d <= n - 1; past the boundary at most one sporadic member per
 scale. At the c = 1 horizon the budget is zero: L167's jump directions are
 class-unrealizable. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200_beyond_horizon/]]: L200
-(beyond-horizon c > 1, parked): at c = 2 the window k0 = floor(2 log2 x)
-exceeds every start's pinnable bit budget — no residue class mod 2^B pins even
-the parity word of its own window once k0 > B (via L199's bijection). Both
-directions go vacuous: no class family can be built against the schedule, and
-no symbolic response exists for it. Parked as vacuous-not-live, not killed;
-schedules with k(x) - log2 x -> +infinity inherit the verdict on the excess
-steps. Map: T, q = 3.
+[[wall/wallb/d2_d3/L200_beyond_horizon/_index|L200_beyond_horizon/]]: L200 (beyond-horizon c > 1, parked): at c = 2 the window
+k0 = floor(2 log2 x) exceeds every guaranteed-population residue
+class's pinnable bit budget. Such classes cannot force their own
+scheduled word or response; sporadic singleton classes and
+symbolic responses along sporadic families are not excluded.
+Schedules with k(x) - log2 x -> +infinity inherit only the
+excess-step budget law. Proved; map: T, q = 3.
 
 [[wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: TIER 1
 — independent fresh-context verification; refutation failed and the

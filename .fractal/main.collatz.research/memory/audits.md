@@ -416,3 +416,106 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.6 — 2026-07-30T02:31:33Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.6`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.6`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.6`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects. The PLAN-vs-ATTACK pose divergence
+(barrier unification → L568 conductor-tower rung transfer) is AUTHORIZED:
+captain steer `C7172BF5` (priority 6, 2026-07-30T00:05:31Z, landing during
+PLAN and before ATTACK started), root-reinforced `6069F7E9` — verified
+independently by CONVERGE and RESOLVE from the radio log, and read by this
+seat too. The displaced family-(1) pose is open intake, not a defect.
+
+**Central claim audited:** RESOLVE's finishing attack — the (PRUNE) lemma
+(F1) with its 38-pair census (F2), the one major result no other seat
+touched, and the piece the route-price consolidation leans on for its lane
+restriction: for every divisor m | D_{k-1} with gcd(m,6)=1, a re-entry cell
+of incidence equation (13) forces (3H_m)^b = s·H_m in (Z/m)^*/H_m — so the
+sign-swap lane (s=−1) is certified EMPTY at 21 of 38 pairs (two mechanisms:
+−H ∉ ⟨3H⟩ locally, or contradictory b₀ parity classes across divisors), the
+s=+1 lane's β-mismatch is pinned mod q at 14 pairs, and the two recorded
+ground-truth re-entries sit in permitted lanes — unconditional at each listed
+pair, at conductors to 780k bits, no factorization.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the (PRUNE) proof re-derived by my own
+algebra — reduction Z/D→Z/m descends on units (gcd(m,6)=1 keeps 2,3 units),
+the 2-power factor dies into H_m; the s=−1 branch's "−H ∈ ⟨3H⟩ ⟺ −1 ∈ ⟨2,3⟩
+mod m" walked in both directions (−3^b ∈ ⟨2⟩ for some b exactly when
+−1 ∈ ⟨2,3⟩); the solution class is one coset of q_m·Z with b₀ ∈ {0, q_m/2}
+since −H has order ≤ 2 in the cyclic quotient ⟨3H⟩. Sound and complete as
+written. (2) One computation re-run fresh with my own output path
+(`tmp/review/prune_census_review/`), judged on printed output: the full
+census at the recorded parameters (depth 46, bounds 1e5/1e6) — output JSON
+**byte-identical** to the preserved `resolve/promote/prune_census.json`;
+headline numbers extracted from the raw JSON by my own reader: 38 pairs,
+21 swap-lanes EMPTY (incl. `(149,94)→(233,147)` and the N3 turn's pair
+`(317,200)→(401,253)`), 14 plus-lanes pinned. (3) Independent spot-check
+code written from the lemma statement alone
+(`tmp/review/rerun_prune_spot.py`): the mechanism-B kill at
+`(149,94)→(233,147)` confirmed — m ∈ {7,49,343} give q=2, b₀=1 (b odd) while
+m=30809 gives q=2, b₀=0 (b even), intersection empty — and the ground-truth
+pass at `(84,53)→(149,94)` confirmed (every divisor q=1, −1 ∈ ⟨2,3⟩, b=53
+permitted). Consistency, not vacuity: the fences bite at 21 lanes and pass
+exactly where reality demands. (4) The staged bundle re-run in a third pair
+of hands: `resolve/promote/main.py` → exit 0, all 19 `ok` lines fresh under
+this seat. (5) Honest-scope checks: (PRUNE) is NOT a repulsion theorem (the
+phase coordinate r is congruence-invisible inside H_m — consistent with
+CONVERGE Addendum 3's congruence-invisibility fence); the spine continuation
+past `(149,94)` is an inference (Stern–Brocot reconstruction, 9/9 rungs +
+7/7 modes) with each pair's kill unconditional AT that pair — both caveats
+carried in the record and the staged drafts.
+
+Secondary claims spot-checked, none refuted: claim 1's canonical-carry
+argument and claim 2's fan-closure case split were each independently walked
+by BOTH detached seats (CONVERGE's line-by-line + RESOLVE's V1/V2) and the
+key algebra re-read here; CONVERGE's B1 (BETA-CL: both twist forms are
+±2^*3^*, so ⟨2,3⟩-closure is automatic and bridge item 2 dissolves as false
+AND unnecessary) is a one-line consequence of (F1)/(F2) confirmed by
+inspection; CONVERGE's self-retraction (B0: the "index not small"
+consequence withdrawn after its own 1296-cell test) and RESOLVE's
+mechanism-attribution prose repair are both the record correcting itself
+with evidence — real, not cosmetic. RESOLVE acted on the captain's
+double-pricing directive `6B1D4C5F` with a reasoned no-double-pricing
+verdict (the Zone-I window is exponent-lattice data; the genuine R-side bank
+is residue smallness = DL-POSITION) — the posing fence is in draft 03.
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row exit 0, $19.77, empty
+metadata — **pin + NOT VERIFIED** per the standing attribution rule),
+CONVERGE (claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches
+pin); all three records stamped 5.6. The four attack data drivers reproduced
+byte-identically under CONVERGE from digest-verified copies; RESOLVE re-ran
+the staged bundle from digest-verified copies plus four disjointly-coded
+verifications (V4); this pass's fresh census re-run and independent
+spot-checker make the third seat on the (PRUNE) evidence.
+
+**Wrap-up record (movement two, same seat):** filings executed from the
+staged promote/ trees — three sharpen-in-place pages
+(`transport_window_induction`, `ladder_step_closure` + new 19-check
+evidence leg + census driver/data, `dlog_avoidance_count` (PRUNE) section),
+sigma_itinerary.json installed; L585 tier 0 → 1 on the root countersign
+D603BD9C (four-clause fidelity walk executed at the edit; committed
+outputs path-scrubbed, all legs re-run green; countersign recorded on
+verification_record.md; ledger regenerated). NO mint (L668–L682 intact).
+Full gate battery: FAILED once on a wrapped-list-marker lint issue in this
+seat's own filing (fixed, plus three over-length descs shortened), then
+ALL GREEN whole (`tmp/review/battery_5_6_run2.log`, `gate battery: all
+green`, exit 0 — the full uninterrupted sweep owed from 5.5). lint.sh
+clean; memory lint clean.
+
+**Fingerprint addendum (computed after all writes, 2026-07-30T02:46:39Z):**
+token `0c54de063bbcb325e93343d1fbd28ef88b2ea146`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

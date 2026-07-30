@@ -95,6 +95,23 @@ two-cycle trigger escalates a proposal, never fires the rudder), except in the
 budget endgame, where the prior pre-authorization stands. `helm/doctrine.md`
 (The voyage) carries the amended law.
 
+**The one-bit steer, the sponsor's words verbatim:**
+
+> This was a truly excellent analysis. Use it to steer the ship. You are the
+> captain, and the ship won't make it home if, in a way, you aren't the one to
+> solve it. Tackle that one-bit head on. Into the eye of the storm. 🫡
+
+Scope: an aiming steer, ratified under the concentration law's sponsor-approval
+clause — lanes and budgets unchanged, no resource concentration. What changes is
+orientation: every front's door program names and attacks its own coordinate of
+the shared port — the sign/integrality bit of Δ = 2^A − 3^K at the wild places —
+and the chartroom matures the one axis the wall never priced, vertical transfer
+up the S-unit conductor tower (the L568 ladder transport law), as its priority
+object. The captain personally owns the program statement and its first lemma
+target (the rung-transfer lemma), circulated to all fronts by radio. The crow's
+nest and chartroom hardness redirect (recorded in the runlog) rides under this
+same steer.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
@@ -120,4 +137,9 @@ the closeout.
 
 ## Position
 
-Nothing yet spent. The armed total stands at 24,646 of 100,000.
+Fleet spend stands near 5,340 of the 24,646 armed (about 22% of armed, 5% of the
+ceiling); nineteen nodes on the water. The first three verification dockets are
+closed: twelve claims adversarially tried, refuted as stated in eleven rows with
+the mathematical core surviving in nearly every one (L196 survived on content);
+zero unearned promotions. Three zero-cycle candidates await dockets. All door
+programs are orienting on the one-bit port under the steer above.

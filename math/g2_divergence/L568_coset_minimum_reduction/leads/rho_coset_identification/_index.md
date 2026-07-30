@@ -33,7 +33,14 @@ control, the S_a single-step boundary, the N5 crosscheck, and the
 
 ***
 
-**Status: open.** The claim's nine-rung ladder and G0's necklace
+**Status: open, ADOPTED by the owning front** (4.4 adoption pass: the
+(UW)/(UT) unimodular-Wronskian-transport upgrade graded and its
+evidence re-run bare by the adopter — "ALL ASSERTED IDENTITIES HOLD",
+with the honest unfactored-modulus NOT-VERIFIED row and the (149,94)
+I >= 1920 certification both reproduced. No mint decision rides this
+adoption: candidate ids L585/L586 are not this front's block, and the
+upgrade stands as lead content until an id question is settled with
+the root.) The claim's nine-rung ladder and G0's necklace
 ladder are two different ladders sharing five rungs -- and at the
 shared rungs the hover coset is the <2>-coset of the cycle
 equation's own numerator. Reconstructed exactly from the

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-30T02:50:23Z
 ---
 
 # g2_divergence/L417_carry_four_gap_reduction/doors
@@ -20,6 +20,14 @@ Open door (gap G1): the SAT branch's saturation is Kummer-gauge Cesaro only --
 upgrading Cesaro saturation to positive density is the branch's first named
 gap, and the design law binds any route: it must consume the v_2(x+1) toll
 distributionally.
+
+[[g2_divergence/L417_carry_four_gap_reduction/doors/complexity_equivalent_fragment/_index|complexity_equivalent_fragment/]]: Open door: hunt a complexity-theoretic statement EQUIVALENT to a
+Collatz fragment -- the predecessor-tree search shape first
+(tube-tree membership promise problems, bounded-reachability
+counting, proof-complexity forms of the corpus's certificate
+classes). Implication direction stated per candidate; if no
+equivalence exists at the corpus's fragments, the obstruction is
+characterized and filed. Commissioned maturation; tier-0 door.
 
 [[g2_divergence/L417_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|coset_coherence_inequality/]]:
 Open door (the DEEP residual): one coset-coherence inequality -- the same

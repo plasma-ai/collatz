@@ -78,6 +78,29 @@ updated: 2026-07-29T13:41:03Z
   $114/iter — matches its own repriced $115; the width-5/$110–115
   rule is calibrated. Judgment: extension.
 
+## Iteration 4 observed (recorded rows)
+
+- PREPARE ~$3.9 · SYNC ~$0.6 · PLAN ~$5.3 · ATTACK **$10.28** (codex,
+  31.6 min — under the $25–55 band AGAIN, and this time the novelty
+  alarm fired per the plan's own tripwire and was DISCHARGED by the
+  run rename test: repaired-vs-original differences = 0 (same chain,
+  derived constants — said so) while the L372 one-shift transport
+  fails on all 7357 residual rows, so the swing was cheap because
+  the derivation reuses the incumbent case tree, not because the
+  ground was conquered. Rule refinement: a sub-band ATTACK on a
+  REPAIR pose is expected, not alarming — the alarm's real referent
+  is "new instrument" poses) · CONVERGE ~$15.6 (under its $25–45
+  band; the verification compressed because the product reproduced
+  cleanly, and the surplus went into NEW coverage — the a_j = 1
+  symbolic closure and the area-r lead finding, the iteration's
+  biggest object) · RESOLVE ~$16.5 (in band; splice-heavy, not
+  attack-heavy) · REVIEW ~$25–30 (audit + heavy filing: dossier
+  replacement, door, two maps, two leads, five estate repairs,
+  gates).
+- Pattern (third observation): the detached chain overdelivers when
+  the pose is sharp — price CONVERGE's new-work headroom as the
+  norm, not the exception.
+
 ## Pricing rules confirmed
 
 - The venv at `tmp/venv-m92` (Python 3.13.12, stdlib only) is reused
