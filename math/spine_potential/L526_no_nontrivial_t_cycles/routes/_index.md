@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-07-30T07:40:10Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -96,6 +96,17 @@ the bridge obligation two elementary mints (the width bound and the
 live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the moving
+quotient of the depth-r transfer integer to the single class -rho_r
+mod D_r, so at a chosen shallow conductor exceeding the realized
+cycle-minimum window the pin class either misses the window
+(realized-cycle exclusion) or forces one exact candidate. Exact demos
+on record (empty candidate set at the first level; twin-consistent).
+The hard step is stated honestly: all-j uniformity is NOT a
+finite-orbit pigeonhole -- the ladder recurrence mod D_r is
+nonautonomously CF-driven -- and needs new modular structure of the
+digit stream. Lead language throughout.
 
 ***
 

@@ -118,6 +118,13 @@ agents (~$13.6/agent stable) plus seat-holding polls. Until the config
 moves, default the next iterations to the probe shape and fan out only
 with the grading-at-COMMIT plan written down at PLAN time.
 
+RESOLVED at option (2): the parent raised max_iter_cost 110 -> 130 in
+config+registry (radio 630; recorded worktree-side by the node-config
+commit). A width-5 fan-out iteration at the recorded ~$122.9-124.5
+all-in now fits with a real REVIEW seat; the probe shape remains the
+default between fan-outs, and the REVIEW floor stays reserved first on
+any fan-out PLAN.
+
 ## Fan-out brief fence (added after the 03 stub)
 
 A survey agent that parks its computation in background monitors and
@@ -126,6 +133,18 @@ returns "waiting" leaves a stub report — monitors die with the agent
 every computation and write every numeric section BEFORE returning;
 never arm background monitors or defer sections to a notification —
 anything not in the report file at return time does not exist."
+
+## Ladder-creation side effect (wiki mechanics, verified)
+
+Creating a new `leads/` (or `routes/`) ladder under a claim directory
+and running `wiki update --path math` adds a GENERATED link row for the
+ladder to the claim's own `_index.md` (plus its `updated` timestamp) —
+mechanical index-row regeneration, statement/proof/evidence untouched.
+Verified on the L618 ladder creation: the diff shows exactly the
+`leads/` link row + timestamp. When staging near a frozen-audit
+surface, state this side effect to the parent explicitly rather than
+letting the diff surprise a reviewer; the frozen docket itself is
+commit-pinned and unaffected.
 
 ## Probe-pass operational lessons
 
