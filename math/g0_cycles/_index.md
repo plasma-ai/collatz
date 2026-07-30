@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T22:10:33Z
+updated: 2026-07-30T00:05:42Z
 ---
 
 # g0_cycles
@@ -443,9 +443,9 @@ cycle-exclusion consequence.
 convergent horizon 137528045312, word descent and integer descent agree at
 every index of every Syracuse orbit prefix that stays above 8.32e21; word
 ascent is faithful unconditionally from the positive +1 carry. A certified
-upper one-sided continued-fraction envelope keeps every proper-prefix descent
-threshold below that floor, which lies strictly below the explicit odd corner
-window.
+one-sided continued-fraction envelope keeps every proper-prefix descent
+threshold below that floor, strictly below the explicit odd corner window;
+on j <= 122 the frame is deleted outright.
 
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the
