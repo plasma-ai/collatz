@@ -41,12 +41,19 @@ author-recorded, no tier.**
    four-term S-unit frontier: the staircase cover is r-free (same constants,
    same witnesses; the moving quotient is never bounded) and closes it wherever
    `Cond_r(j): q_j - r q_{j-1} >= (r+1)(log3 q_{j+1} + log3 49)` holds; the
-   open residue is the depth-m collapse W_mS at the levels where Cond_r fails
-   — see
-   [[g0_cycles/L576_uniform_area2_exclusion/leads/area_r_staircase_cover/_index|area_r_staircase_cover]].
+   open residue is the usable depth collapse UC_mS at the levels where Cond_r
+   fails — see the
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+   door (promoted from the area_r_staircase_cover lead; the exact depth-m
+   determinant is L618, and the whole open content is Archimedean — the gcd
+   clause is exactly cross-conductor coprimality).
    (The earlier classification of `r >= 3` as "the four-term S-unit frontier
-   that L372 clause (ii) names" is corrected by that lead's derivation plus a
-   37,458,880-configuration direct exhaustion at `j = 7`.)
+   that L372 clause (ii) names" is corrected by that door's derivation plus a
+   37,458,880-configuration direct exhaustion at `j = 7`.) The mixed
+   magnitude-2 + unit partition of area 3 — whose non-vacuity this lead first
+   exhibited — now has its exact classification on that door (Lemma M21: only
+   cyclically adjacent seams at `22` sites, exactly two sign patterns, two
+   closed-form perturbation families; the door's bar item 6).
 2. **Where the letter-valid content sits, scoped exactly.** At the single seam
    (`r = 1`), every move of magnitude `>= 2` is letter-invalid — one letter of
    `s_j` (letters in `{1, 2}`) drops by `mu >= 2` — so the whole `r = 1` stratum

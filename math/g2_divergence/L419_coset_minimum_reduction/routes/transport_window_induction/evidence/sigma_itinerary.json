@@ -1,0 +1,72 @@
+[
+ {
+  "pair": "(5, 3)->(8, 5)",
+  "mode": "straight",
+  "eps": 1,
+  "eta": -1,
+  "coherent": true,
+  "beta_shift": 0,
+  "delta": -5,
+  "ok": true
+ },
+ {
+  "pair": "(8, 5)->(19, 12)",
+  "mode": "turn",
+  "eps": -1,
+  "eta": 1,
+  "coherent": false,
+  "beta_shift": 3,
+  "delta": -19,
+  "ok": true
+ },
+ {
+  "pair": "(19, 12)->(27, 17)",
+  "mode": "straight",
+  "eps": 1,
+  "eta": 1,
+  "coherent": false,
+  "beta_shift": 0,
+  "delta": -19,
+  "ok": true
+ },
+ {
+  "pair": "(27, 17)->(46, 29)",
+  "mode": "straight",
+  "eps": 1,
+  "eta": -1,
+  "coherent": true,
+  "beta_shift": 0,
+  "delta": -27,
+  "ok": true
+ },
+ {
+  "pair": "(46, 29)->(65, 41)",
+  "mode": "turn",
+  "eps": 1,
+  "eta": 1,
+  "coherent": true,
+  "beta_shift": 17,
+  "delta": -65,
+  "ok": true
+ },
+ {
+  "pair": "(65, 41)->(84, 53)",
+  "mode": "turn",
+  "eps": -1,
+  "eta": 1,
+  "coherent": false,
+  "beta_shift": 29,
+  "delta": -84,
+  "ok": true
+ },
+ {
+  "pair": "(84, 53)->(149, 94)",
+  "mode": "straight",
+  "eps": 1,
+  "eta": 1,
+  "coherent": false,
+  "beta_shift": 0,
+  "delta": -84,
+  "ok": true
+ }
+]

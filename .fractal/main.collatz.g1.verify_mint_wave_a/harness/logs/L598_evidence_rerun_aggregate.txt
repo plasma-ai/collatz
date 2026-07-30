@@ -1,0 +1,6 @@
+PASS  nonincreasing_bank_exclusion_control  exit=0
+      EXCLUSION CONTROL RESULT GREEN
+PASS  nbtq_control  exit=0
+      NBTQ CONTROL RESULT GREEN
+
+aggregate_exit=0

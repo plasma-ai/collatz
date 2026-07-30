@@ -7,8 +7,9 @@ desc: |
   mantissa is exactly the least representative of 3^(−d) mod 2^g —
   deep tame gaps ARE small-representative events at 2-power
   conductors. Fence: the fitted polylog zero-run coefficient 2 is
-  FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
-  without a theorem-level p-adic source.
+  FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
+  Theorem 3 gives a certified per-prefix cap but retains log(m),
+  hence no offset-uniform polylog law.
 tags: []
 sources: []
 status: open
@@ -60,8 +61,32 @@ a theorem-level specialization of p-adic linear-forms bounds (the
 library's two-log and n-log rows), which this probe deliberately did not
 import.
 
-**What would sharpen it.** The hypothesis-fit of those p-adic rows at
-this exact site (zero-runs of `3^(−d)` = near-vanishing of a two-term
-linear form), done as statement work with constants; or a census of the
-rigidity clause on divergence-conditioned schedules, where the pinned
-`d`-class meets the financing demands the break-ledger prices.
+**The published two-log fit (executed; Tier-0 statement work).**  For an
+internal zero run in bits `j,...,j+r-1`, bracketed by one bits, let `m` be
+the low-`j`-bit prefix.  Then exactly
+
+    2^(j-1) <= m < 2^j,       v_2(3^d m - 1) = j+r.
+
+For `m` not a power of 3, Bugeaud-Laurent Theorem 3 at
+`(p,D,f,g)=(2,1,1,1)` and
+`(alpha_1,alpha_2,b_1,b_2,A_1,A_2)=(3,1/m,d,1,3,m)` gives
+
+    j+r <= 48/(log 2)^4 *
+      max(log(d/log m + 1/log 3) + log log 2 + 0.4,
+          10 log 2, 10)^2 *
+      log 3 * log m.
+
+Power-of-3 prefixes are handled exactly by LTE.  The evidence leg uses
+rational log intervals only and reproduces both prior censuses.  At the
+64-bit maximum `(d,j,r,m)=(308414,9,26,265)`, the theorem caps total
+valuation at 152935 and the run at 152926.  At the deep `d=5` witness the
+caps are 1157122 and 1157048.  Thus the published theorem is valid but does
+NOT deliver the desired offset-uniform polylog law: the bracketing bit forces
+`log m` to scale with `j`, so the fitted cap remains offset-linear in shape.
+The missing bridge is a new theorem controlling or eliminating the moving
+prefix height, not merely another invocation of a two-log bound.
+
+**What would sharpen it now.** A PREFIX-HEIGHT theorem at this exact
+Collatz-selected residue, or a census of the rigidity clause on
+divergence-conditioned schedules, where the pinned `d`-class meets the
+financing demands the break-ledger prices.

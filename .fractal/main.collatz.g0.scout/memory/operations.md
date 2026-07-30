@@ -41,9 +41,13 @@ leaves no EXPERIMENT line — and even width 5 leaves only ~$2-3 after the
 $16 REVIEW+COMMIT reserve, so the plan's EXPERIMENT cap formula lands on
 stand-down. To actually FUND an EXPERIMENT line: either a no-launch
 (grade/probe-only) iteration, or the fan-out itself must shrink its weave
-cost — the width floor of 5 cannot go lower. The probe backlog is now
-deferred twice; the next PLAN funds it first or explicitly re-defers on the
-record.
+cost — the width floor of 5 cannot go lower. The no-launch probe iteration
+is PROVEN: a detached five-probe codex breadth pass (per-probe caps,
+strict-priority shortlist, briefs pre-written at SURVEY as a pure handoff)
+landed at ~$12 all-in against its $40 cap in ~39 min — no soft-cap
+overshoot on a capped breadth pass; the +17% overshoot pad applies to
+single long probes, not shortlisted breadth. A whole no-launch probe
+iteration prices ~$50-70 with grading and filing.
 
 ## Third fan-out telemetry (long-context seat cost — reprices SURVEY)
 
@@ -78,3 +82,28 @@ When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
 (grading and filing) — EXPERIMENT stands down first (probe backlog recorded
 in the weave for the next plan). Dying mid-grade is the one failure the
 scout canon exists to prevent.
+
+## No-launch probe iteration telemetry (second proof, current pricing)
+
+A five-probe detached codex pass (strict priority, per-probe caps,
+briefs pre-written at SURVEY as a pure handoff) landed ~$13.5 against
+its $40 cap including its own semantic-rerun audit; the whole no-launch
+iteration tracks toward ~$45-55 all-in — comfortably half the fan-out
+shape. Standing pricing conclusion: with SURVEY at $95 all-in, the
+width-5 fan-out prices ~$121 against the $110 ceiling with REVIEW's
+floor reserved — STRUCTURALLY over until the parent's MANAGE decision
+(ceiling raise / cadence ratification / seat-economics retune); the
+probe shape is the funded default meanwhile.
+
+## Probe-pass operational lessons
+
+- The detached pass RESETS tmp/experiment/: prior probe dirs are
+  removed (the PA-PE batch incl. PE_straddle artifacts died
+  pre-consumption) and briefs get relocated (tmp/probes/briefs). Any
+  artifact a standing offer still needs must be restated whole in the
+  ledger row (done for x2) or filed durable BEFORE the next
+  EXPERIMENT dispatch; never rely on scratch surviving a pass.
+- Brief-contract deviation observed: probe REPORTs may omit the literal
+  closing VERDICT:/STRONGEST: lines, carrying outcomes in SUMMARY.md
+  instead — content unaffected when the audit reruns semantically;
+  keep reading SUMMARY.md as the master record.
