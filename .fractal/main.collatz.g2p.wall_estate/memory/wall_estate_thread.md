@@ -5,94 +5,126 @@ desc: |
   wall-estate docket, the margin_events door's current shape, and the
   frontier the next PLAN poses from. Rewritten in place, newest state first.
 created: 2026-07-29T23:44:56Z
-updated: 2026-07-29T23:44:56Z
+updated: 2026-07-30T04:31:25Z
 ---
 
 # wall_estate_thread
 
-## State after iteration 21.1
+## State after iteration 21.3 (the planned last full productive iteration)
 
-**Repairs (completion requirement 1): LANDED.** L195 and L200 repaired
-in place and filed to their tracked homes; both `evidence/main.py` re-run
-green from tracked homes (12/12 and 6/6, exit 0); `tools ledger` +
-`--check` clean; `wiki update/lint --path math` clean (notes only);
-`tools reflint` clean; the refuted sentences are purged from every
-generated view (lemmas rows 201/206, the d2_d3 lane index). Grounds
-discharged: L195 — float-selected corpus disclosed (seed 20260713),
-skip inventory exact (29 = 16 + 13), s2/s2a fenced to nonnegative-integer
-parameters, mechanical-gate sentence reduced to provenance; L200 —
-consequence (i) narrowed to guaranteed-population classes (B <= scale),
-consequence (ii)'s universal vacuity cut, verdict token re-scoped,
-inheritance narrowed to the excess-step budget law. L196 untouched (its
-verify verdict was refutation-failed on content; no clarification named).
+**The pose (close the l=1 arm: P+ positive margins, P- heavy negatives):
+NOT closed — landed as an obligation-sharpening on the door, strictly
+improving the 21.2 baseline.** No status flip; no counterexample found.
 
-**margin_events door (completion requirement 2): MOVED — obstruction arm
-filed; door stays `status: open`.** The amended door page now carries:
+**What is now on the door page** (filed this iteration, all tier 0):
 
-- the exact window (M vs W with the signed boundary identity; strictness
-  witness (23, 97));
-- the unconditional envelope (Theorem R1 shape): rho_j <= R_j/(1 - R_j),
-  R_j = 4^l((3/2)^j - 1)/(4^l x_0 - ((3/2)^j - 1)) — any event forces
-  |mu(x_j) - 3/2| < 6 x_0^(-log_3 2) (< 2^(-35) at the 2^60 floor);
-- the refuted shortcut (universal gap-word cap E(i) <= D is FALSE on unit
-  heads — engineered 8->8 3-adic classes reach E = 19/22/36 vs measured
-  D <= 11; cap and constant are density facts, not theorems);
-- the exact event centers (R2): events are 3^j M-scaled near-misses of
-  (c_j + 3^(j+1) 2^(beta-2))/2^(S_j+j); both known events are M = 1;
-- the two raw-state exhibits: odd unit heads 137 (l=2, epoch 6) and 11072
-  (l=2, epoch 10) — constructor-shaped (CONVERGE's scoping correction:
-  stage heads after stage 0 are odd units, mod 4 in {1,3}), far below the
-  floor; exhaustive sweep through 14 bits finds exactly these two, both
-  l = 2 only (no l = 1 event known — points away from blocking);
-- ONE remaining obligation (BRICK 2): the archimedean avoidance statement
-  uniformly over rungs, forbidden set ~bitlen(head) intervals of total
-  width < 6 bitlen(head) head^(-0.63); any proof must consume the floor
-  >= 2^60 or the rung inventory (the exhibits kill state-space-universal
-  certificates); carriers L261 (tier 2, certified CF ladder) and L328
-  (tier 1, EIM(143/10, 360, 1)).
+- the OFFSET VARIABLE d := (j + S_j) - beta_j + 2: in-window l = 1 iff
+  d <= 2, l = 2 iff d <= 4; F1 is "d >= 4 on m = -1"; open-class
+  exhaustive minima d >= 7 (m <= -5) / d >= 8 (m > 0) through 2^28,
+  d >= 6 through 2^30 (evidence, NOT floors — m > 0 minimum moved
+  33 -> 16 -> 12 inside the tested range);
+- the LOCATION FORM: supercritical price 3^(j+1) < 2^(j+D+2) at every
+  event => in-window l = 1 needs j/bitlen(h) in [1/2, 1/log2 3), deep
+  density in [0.585, 1] — and the corridor ceiling is SHARP at the
+  (3^(t+3)+5)/16 family (its ratio -> 1/log2 3 from above; every
+  measured min-j/b minimiser IS a family member);
+- the GATE FORM (the gate theorem, RESOLVE 21.3, audited SURVIVED):
+  below the margin's own 2-adic gate the chain's deviation IS the
+  margin's signed Syracuse orbit (steering legality decided by
+  m_k mod 9 alone); every m < 0 event fires strictly post-gate, within
+  d steps (k*+1 <= j <= k*+1+d); an in-window l = 1 |m| >= 5 event is
+  confined to a <= 3-step boundary layer at Q in [t, t+2];
+- the P+ ARM half-closed by lemma P1 (CONVERGE, rung Proved, exact):
+  eta_j = zeta_j - zeta'_j 2^(-e_j) (defect identity N1), so e_k >= 1
+  throughout => eta_j >= zeta_j/2 > 0 => margin negative. P+ open
+  EXACTLY on the e-drop configurations; the named wall is the
+  base-vs-companion carry comparison at word-divergence epochs;
+- SIGN: the d >= 4 floor fails on the twin at every scale (the
+  (9^(k+2)-1)/8 family, d = 3, m = +1, verified to 83 bits); the
+  door-sufficient d >= 3 is sign-generic on present evidence — sign
+  carried upstream by the backward-window datum (L146/L147 terrain);
+- extended coverage: exhaustive heads < 2^30 (zero in-window l = 1,
+  no d <= 3 anywhere, only m = -1 below d = 6); box t <= 500,
+  |m| <= 1001 (125 in-window, all m = -1 l = 2); the algebraic locus
+  h = (3^(j+1)+r)/2^dd swept clean to 136 bits on the small-|r| slice;
+  family 3-adically rigid under perturbation; gate law asserted on all
+  466 events < 2^16 + 13,334-margin orbit box.
 
-**Mint-grade candidates staged for the parent (no mint ids on this leaf):**
+**The attack's brick was corrected before filing** (CONVERGE downgrade,
+adopted at REVIEW): the "one integer gap d=3 vs d=4" framing sits
+entirely on the m = -1 class that F1 already kills — the open classes
+sit >= 5 integers from the window. NOT filed; do not re-buy.
 
-1. R1 + R1-width + R2 + R3 (`tmp/resolve/promote/margin_window_bound.md`,
-   runnable check `tmp/resolve/resolve_checks.py`, all green; audited
-   SURVIVED at 21.1). The door-reduction theorem package.
-2. The verify pass's L200 consequence-counterexample family (one class per
-   scale, class-forced symbolic-in-(t,w) responses at c = 2) — artifact:
-   verify steward report §L200(c)3/(d) + keeper `verify_l200.py`, in-tree.
+**Audit (this session): SURVIVED** — central claim the gate theorem
+(G1-G4); hand re-derivations (carry induction, governance valuation
+split, both strictness joints, gate consumption, k = j boundary,
+t - Q_{k*} <= 0 corner, e0 adjustment) + fresh re-run of
+governance_check.py on a digest-matched copy (309 events, 303 m < 0
+all post-gate, gate law asserted, EXIT=0, numbers exactly matching the
+RESOLVE record). The CONVERGE-vs-RESOLVE disagreement adjudicated:
+RESOLVE correct — the lead route's "S_j >~ sqrt(j)" form is REFUTED
+(|m_k| grows like (3/2)^k under governance, no S_j-only cap; correct
+yield only Omega(log j)); the gate theorem supersedes the route for P-.
 
-**Verify debt (named, handed up at COMMIT):** the repaired L195/L200 rows
-and all Pose-B/R products are tier 0, chain-verified only; the campaign's
-opening-docket verification row targeted the FROZEN texts these repairs
-supersede — the parent's docket target moved.
+**Mint-grade staged for the parent (no mint ids on this leaf), all in
+`memory/mint_stage/`:** 21.3 adds `gate_theorem` (+ governance_check.py)
+and `drift_carry_identity_and_p1` (+ p1_lemma.py, independent_l1.py,
+twin_family.py, scan_ext_c.md [C source fenced, sha256 pinned],
+corridor_hunt.py, offset_is_logratio.py, val1_rigidity.py; wrapper
+carries the sqrt-route refutation note).
+21.1/21.2 packages untouched. Parent ruling of record (401FF5E3):
+candidates adopt through its PREPARE, ids from its L643+ block.
 
-**Iteration 2 frontier (the standing thread to push):**
+**Verify debt (named, handed up):** all 21.3 product tier 0,
+chain-verified only; root-radio criterion not met (no fresh-context
+pass); the gate theorem + P1 are the first verify targets. L195/L200
+repairs still queued for the parent's verify docket #3.
 
-- Primary: BRICK 2 — the avoidance statement. OWES THE SURVEY first
-  (Ostrowski/three-distance, effective inhomogeneous approximation for
-  log2 3) per the plan's literature note; then aim: per-rung exact
-  verdicts via L261's certified convergents (the certificate is decidable
-  per rung in exact arithmetic), or the effective all-rung form via L328.
-  The R2 event centers make the target exact.
-- Arm-choice datum: no l = 1 event exists through 14 bits; blocking needs
-  simultaneous margining at l in {1,2} (l=0 is the unbumped path) — the
-  three-l simultaneity question beyond 14 bits is open.
-- Inherited compute debt: the b = 21, 22 2-mod-4 sweeps (CONVERGE dropped
-  for clock; superseded in relevance by the odd-unit scoping correction —
-  an odd-unit sweep at higher b is the better spend).
-- NOT a target: extending finite certification (dead route — stage-length
-  fact, adds no all-rung coverage); the universal cap (refuted, R3).
+**Frontier for any successor (terminal — this node winds down; full
+handoff in `memory/terminal_handoff.md`):**
+
+- P- BOUNDARY LAYER: enumerate gate configurations
+  (w = t - Qm_{k*}, layer valuations) with the companion constraint —
+  which margins m <= -5 have orbits spine-legal to their gate AND <= 2
+  spare valuation units in the layer? Finite per configuration; the
+  gate theorem makes this the whole P- obligation.
+- P+ E-DROP SIDE: the base-vs-companion carry comparison at
+  word-divergence epochs (the exact wall named in CONVERGENCE.md's
+  post-verification leg). P1 closes e >= 1; the 394 T2 violations are
+  exactly the open complement (structural substitution recorded —
+  row-by-row reconciliation never done, owed only if wanted).
+- Cheapest unrun computation: extend the locus probe past |r| <= 4000 /
+  j <= 85. Falsification targets, monotone: first mismatch with
+  j/bitlen(h) < 1/log2 3, or d <= 2.
+- NOT targets: the d=3/4 "one integer gap" brick (misdirected, on the
+  F1-killed class); the sqrt(j) route form (refuted); head-elimination
+  two-log route (dead by theorem); unqualified l=1 emptiness for open
+  windows (false); universal cap R3 (refuted); L328 consumption (the
+  family proved no measure strengthening helps); mechanical-word
+  narrowing of the [0.585, 0.667] corridor (L584 prices it).
 
 ## Standing cautions
 
-- The deep/shallow predicate is measured at the STEERED value; M(x) at the
-  unsteered state — they agree by doubling-invariance (CONVERGE proved and
-  exhaustively checked the equivalence; any staged statement must carry
-  this step explicitly).
-- M(x) = 0 is impossible on legal unit states (3 | 3·2^(b-2)) — the only
-  reason the certificate is ever non-vacuous; state it in any lemma.
-- N2's three killed shortcuts (drift NOT sign-forced — 394 sign violations;
-  first events NOT always deep->shallow — 81 shallow->deep witnesses;
-  windows NOT l-independent — worst ratio 1.769). Do not re-pose them.
-- The -1/3 drift of E(i) is a uniform-lift model fact, not a per-orbit
-  theorem; the two model-free consequences (8->8 runs pin 3-adic depth;
-  a=0 runs pass only through residue 8) are safe to consume.
+- The deep/shallow predicate is measured at the STEERED value; M(x) at
+  the unsteered state — they agree by doubling-invariance (proved and
+  exhaustively checked; any staged statement must carry this step).
+- M(x) = 0 is impossible on legal unit states (3 | 3*2^(b-2)) — why the
+  certificate is non-vacuous AND why every event needs |eta| > 1; state
+  it wherever used. Same fact gives the STRICTNESS of the gate
+  theorem's event inequalities (m(y_j) != 0).
+- T2's sign consequence (eta > 0 forces deep base / shallow companion)
+  carries the hypothesis e_i >= 1 throughout — without it, it is the
+  REFUTED unconditional "drift is sign-forced" claim (394 violations).
+  P1 turns that hypothesis into a proved case boundary; the violations
+  are the open P+ side, not a defect.
+- N2's other killed shortcuts stand: first events NOT always
+  deep->shallow (81 witnesses); windows NOT l-independent (worst 1.769).
+- The -1/3 drift of E(i) is a uniform-lift model fact; only its two
+  model-free consequences are consumable.
+- Descent-legality (a(u)+1 = v2(3x+1)) selects gap-0-dominated words,
+  which are event-free by theorem — any search reaching high heads by
+  placed descent is structurally blind; search state-first via the
+  spine or word-first with gap-rich words.
+- Driver hazard (recorded by CONVERGE): the head h = 2 is degenerate
+  (base path reaches 1 at epoch 1) and is silently dropped by the
+  attack-era scanners; correct but unstated in their output.
