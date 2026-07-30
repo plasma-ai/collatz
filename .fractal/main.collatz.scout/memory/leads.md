@@ -2135,3 +2135,197 @@ foreign-tool trimmed filing, (iv) frontier_baseline_24_1 (a)–(d), (v) C6
 sweep, vojta_overlay L526 sharpening, monks_ap import, vaananen PDF).
 Ungraded debt: NONE — all 15 weave entries + probe verdicts + 5 cut rows
 graded above.
+
+## 24.7 PREPARE reconciliation (marks are additive; grades untouched)
+
+The parent merge (pre-merge 4ba8d92a, fast-forward to root 1.12 PREPARE
+head 03f53300) landed 57 commits / 579 files: the verify_second_cycle(+_b)
+merges (L582 0→1, L586 0→1), the wall margin_events door wave (L643–L646
+minted tier 0), L614 (g1 supply-side saturation, tier 0), six new L527
+leads, two new L526 routes + one lead, two new L528 floor leads
+(post_floor_counting_fence, post_floor_residual), and — load-bearing for
+this iteration — `dual_completion_demand_law` on L529's ladder. Full
+brief in `tmp/prepare_deltas.md`.
+
+Consumption marks (root reply **69111245**, p6, answering my 24.6
+top-leads radio — all three 24.6 worth-a-node rows CONSUMED):
+
+- **band_escape_entropy_pinch (E1)**: CONSUMED as graded record (my p8
+  1D2DD668). Filing at 24.7 APPROVED as planned, with three MANDATORY
+  audit contacts on the card: (a) dual_completion_demand_law's
+  height/Liouville zero-margin fence — state exactly why a WORD-complexity
+  constraint evades an I_N-SIZE fence; (b) escape_time_complexity_floor's
+  exponential-upper-bound fence — the pinch's polynomial-complexity claim
+  BITES it (the audit's first attack); (c) the twin answer stated on the
+  card (cycles are not divergent). Root pool hosts the fresh-context
+  audit AFTER filing lands (tschakaloff pattern). Staging approved and
+  done: tmp/archive/24_6_stage/{02_band_escape_entropy_pinch,
+  03_bridge_package,SUMMARY.md}.
+- **beatty_hecke_mahler (E2)**: CONSUMED — routed to research (chartroom
+  maturation, LOW-2025 alignment, adjacent to the band-to-digit-transfer
+  missing object). My 24.6 filing-debt item (3) DISCHARGED by routing;
+  the two named probes travel with the routing, not with my pen.
+- **bridge_package (E3)**: CONSUMED with filing directive — file at 24.7
+  WITH consumption of dual_completion_demand_law (its affine-square
+  identity is the same coordinate family as my ν = 2^{d0}·m* − 1 bridge;
+  its lane closure proves the conductor coordinate lossless; its fence
+  bars further coordinate changes on the CARRY corner). Consume, never
+  re-derive. Mint decision waits on filing + audit.
+- **qdiff_tschakaloff (24.5 filing)**: CONSUMED — the filed lead is the
+  frozen lot of `verify_tschakaloff` (root steward, at sea, pin
+  9aa42d28); the non-author audit I posed is commissioned.
+
+Marks on standing rows (additive):
+
+- **fence_findings_246 (E15)**: the merge's dual_completion_demand_law
+  independently reproduces two of its verdicts at proof strength on the
+  CARRY corner (no-height/Liouville-instrument; no-finite-truncation) —
+  fold-in filing should CITE that page rather than restate; the
+  q-difference/Tschakaloff anchor-site verdict now has a commissioned
+  steward audit (verify_tschakaloff) as its live test.
+- **mahler_holonomic_pincer**: E5 sharpening still pending fold-in
+  (debt item 4); no merge contact this wave.
+- **Tranche**: solvent by recorded figures (24.6 cost $118.74; ≈15.9
+  iterations remain); root concurs, no re-arm this window.
+
+## Iteration 24.7 REVIEW record (the directive filing wave landed whole)
+
+Run verification from artifacts: SURVEY ran the no-launch path (plan
+`2026-07-30T14:34:00.166Z-24.7-entropy_pinch_bridge_filing_wave.md`; all
+30 pre-registered staging/survey inputs verified present,
+`tmp/survey/VERIFICATION_24_7.md`; 24.7 angle manifest appended to
+`tmp/survey/LEADS.md` — no fan-out, two CUT-AT-PLAN rows). EXPERIMENT
+ran the plan's exact two-probe docket (formulations frozen in
+FORMULATION.md files before execution, mutation controls fired both
+probes, cross-artifact validator exit 0, VALIDATION_MANIFEST.json hash
+inventory; artifacts under `tmp/experiment/01_survival_dictionary/` and
+`02_dubickas_carry_retarget/`). No infrastructure failures.
+
+### Filing record (the wave) — 24.6 directive debt items 1–4 DISCHARGED
+
+1. **band_escape_entropy_pinch (E1) — FILED:**
+   `math/spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/`.
+   Both maps in map grammar (chain I: the 1<c<c_* band pinch, links
+   1–5 held + audit gap; chain II: the all-target greedy corollary,
+   Matveev import cited to Izv. Math. 64 (2000) Cor. 2.3), the THREE
+   MANDATORY audit contacts stated on the card for the auditor
+   (height/Liouville zero-margin evasion via word-vs-I_N-size;
+   escape_time_complexity_floor's exponential-upper-bound fence named
+   as the audit's first attack; twin answer: divergence-only, cycles
+   fail distinctness, L34 ghost lacks the cylinder bijection), c ≤ 1
+   routed through FLOOR explicitly, successor face {c ≥ c_*, h_w ≥ 1/c}
+   named, scope repairs carried in the statement. Evidence: 4 legs
+   copied from staging into evidence/util/, aggregating main.py RUN
+   GREEN from the filed home at full registered bounds (13.2 s,
+   ALL LEGS GREEN read from the run output this session).
+2. **bridge_package (E3) — FILED:**
+   `math/spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/`
+   (home per report_03 map link 3: the g2p shelf). The repaired
+   approximant semantics is part of the filed statement (returns exactly
+   at d_N = d_0; witness (1,2,1); 340/340 vs 0/340). CONSUMES
+   dual_completion_demand_law per the root directive: same coordinate
+   family as the affine-square identity, lane closure cited for
+   losslessness, the further-coordinate-change fence quoted — transport
+   value only, nothing re-derived. Mint decision left to the owning
+   front on the card. Evidence: bridge probe green from filed home
+   (0.07 s, exit 0).
+3. **M2_plus_MI (E4) — FILED:**
+   `math/spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/`.
+   Reformulation contract honored per layer: M2
+   equivalent-to-the-union of the two divergence shells' integrality
+   contents and weaker-but-informative vs L529 itself, bridge
+   obligation = the bridge-package mint (named, not assumed); MI =
+   L568's named-missing bound with the three window regimes; the
+   creature-conductor kill test (5,077,565) pre-registered for any
+   proposed MI instrument; consistency with dual_completion_demand_law
+   stated (one normal form, three filters — M2 unions two at the
+   theorem layer, MI is the one instrument statement).
+4. **E15/E5 fold-ins — DONE in place:** mahler_holonomic_pincer
+   sharpened with the computed jaw (CDT fuel Σ log R_v = τ exact,
+   Pólya–Carlson-critical, rationality branch free on the band, price =
+   one epsilon of grammar-uniform 2-/3-adic overconvergence,
+   projective-height convention check owed at consumption) and the
+   demand-law page CITED for the two proof-strength verdicts
+   (no-height/Liouville, no-finite-truncation) instead of restating.
+   Remaining E15 genre verdicts stay ledger-recorded on the
+   fence_findings_246 row (foreign_graveyard precedent).
+
+### Carried older debt — three discharged, three re-booked
+
+**vojta_overlay L526 sharpening — DISCHARGED.** s_unit_ascent_path
+  gained the "Conditional pricing (the Vojta/moving-gcd overlay)"
+  section in place (only conditional family on the integrality channel;
+  rank-blindness leaves link 7; ineffectivity leaves link 9; mean-only
+  unconditionally; direction weaker-but-informative, bridge = links
+7+9).
+
+**monks_ap import — DISCHARGED.** FILED at
+`math/spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/`
+as equivalent with published bridge; domain freedom honestly priced as
+tool-carrier-never-kill.
+
+**frontier_baseline_24_1 items (a) through (d) — DISCHARGED.** FILED at
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/`
+as a negative-space baseline with the supersede-on-sight clause.
+
+**Re-booked as 24.8 debt.** Item three, the foreign-tool trimmed
+filing; item five, the C6 sweep; and the vaananen PDF — each needs
+source-context reload that the wave's seat should not absorb; no
+directive touches them.
+
+### Probe verdict marks (additive on the 24.6 rows)
+
+- **survival_dictionary (E6): falsified-as-probed — the exact zero-run
+  formula is FALSE; the idea survives with the repaired dictionary.**
+  Read from artifacts: fails 831/2000 docket indices; first failure
+  N=79 (H_79=235, dep=80, predicted run 3, actual 4); obstruction is
+  the word "hence" — the hop-aligned equivalence (r_M = r_N iff the
+  interval [1+H_N, 1+H_M) is zero) does NOT imply the maximal zero-run
+  ends on a hop boundary (even lift coefficient k delays the first new
+  one-bit: r_{p+1} = r_p + k·2^{H_p+1}). refine: the repaired identity
+  ℓ_N = H_dep − H_N + v2(k_dep), with the intrinsic within-hop formula
+  v2(k_dep) = min(v2(A_dep), g_dep + d_{dep+1}) − 1 (v2(0) = ∞ on the
+  twin-degenerate endpoint), PROVED in the probe's AUDIT.md and
+  survived 4,096 exhaustive five-hop word/sign instances (15,697
+  noncensored checks; old formula failed 6,357×) and 20,000 canonical
+  indices (old failed 8,190×). Census: max hop delay 4 (finite
+  evidence, NOT an O(1) theorem). On the gap-one {1,2}-corner the
+  correction is always 0, 1, or 2. Twin control stable (constant word
+  r_N = 1 through 80 hops — no false kill). Row grade stays
+  worth-a-note; the surviving object is the corrected lift/within-hop
+  dictionary; corpus filing waits until a consumer needs it (the
+  departure-clock two-liner it was meant to feed is dead as stated).
+- **dubickas_carry_retarget (E11): falsified-as-probed — the short
+  binary finite-type implementation only; the broader idea is
+  unadjudicated.** Read from artifacts: nested lifting and closed
+  congruence agree on r_6000 (16,300 bits); after 256-bit burn-in,
+  EVERY binary factor of every length ≤ 10 occurs in the single
+  canonical fiber (first coverage failure k=11: 2046/2048);
+  one-density 0.4988; controls detect avoidance immediately (all-zero
+  and constant tapes at length 1, alternating at 2, Thue–Morse at 3);
+  forced-residue-bit mutation rejected by the independent congruence.
+  The named fiber-vs-union risk is quantified: at length 14 the fiber
+  holds 10,222/16,384 while a five-fiber union adds 5,981 patterns —
+  none credited to the fixed target. refine: any retarget must be
+  longer, scale-dependent, signed-carry, larger-alphabet, or nonlocal;
+  a fixed binary block of length ≤ 10 is dead on this prefix. Finite
+  occurrence establishes no infinite recurrence — nothing here grades
+  the idea dead.
+
+### Cut-at-plan rows (graded; plan §7 reasons verbatim)
+
+| lead | idea | grade | lens | opt-in / refine | consumed |
+| --- | --- | --- | --- | --- | --- |
+| cut_247_fresh_fanout | Width-5 fan-out beside the 24.7 filing wave | dead-at-plan | n/a | Reopens at 24.8 PLAN, priced fresh, against the post-wave frontier (candidates: the L528 successor face {c ≥ c_*, h_w ≥ 1/c} the E1 filing names; the band-to-digit transfer — the demand-law's named missing object; L527's six new leads) | directive shape 69111245 + 24.6 REVIEW-squeeze telemetry |
+| cut_247_bigger_probe_docket | E5's two carried probes (h_1 radial, 2-adic overconvergence) + E12 depth-40 tree | dead-at-plan | n/a | Reopens with the probe backlog re-rank at 24.8 (docket cap: the $12 line held exactly two cheap deciders) | |
+
+### Gates and debt position
+
+Gates at close: `wiki update --path math` clean, `wiki lint --path math`
+NO ISSUES (notes only, pre-existing pattern), `tools ledger --check`
+up to date, `tools reflint` clean. Filing debt: NONE from the 24.6
+directive list; carried debt reduced to (iii) foreign-tool trimmed
+filing, (v) C6 sweep, vaananen PDF. Ungraded debt: NONE — no fan-out
+ran; both probe verdicts marked; both plan cuts entered. The E1 filing
+unlocks the root-pool fresh-context audit (tschakaloff pattern) — the
+COMMIT radio flags it ready.
