@@ -1,0 +1,92 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/quadratic_genus_sign_ledger
+desc: |
+  Open route: at corner parity (K even, A odd) the conductor is
+  represented as Delta = 2x^2 - y^2 with an explicit smooth square root
+  of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
+  congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
+  odd-multiplicity sign-split prime -- the one surveyed corner instrument
+  that breaks on the twin at its first line. Consumption inequality
+  open. Lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T21:11:00Z
+updated: 2026-07-29T21:11:00Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/routes/quadratic_genus_sign_ledger
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+***
+
+**Status: open.**
+
+A researched approach to sign-consuming arithmetic at the corner cell.
+Tier-0 throughout; tiers read live from `math/lemmas.md`.
+
+## Mechanism
+
+At corner parity -- `K` even, `A` odd, the parity of the corner cell --
+the conductor factors through the real quadratic order:
+`Delta = 2^A - 3^K = 2 (2^{(A-1)/2})^2 - (3^{K/2})^2 = 2x^2 - y^2`, which
+supplies an EXPLICIT smooth square root of 2 modulo `Delta` (namely
+`y/x`, both factors smooth by construction). In `Z[sqrt 2]`, with
+`beta = x sqrt 2 - y` of norm `-Delta`, the cycle divisibility
+`Delta | rho` collapses to ONE ideal congruence modulo `(beta)` -- a
+single quadratic-ring statement in place of the rational congruence
+system. On the sign ledger: `Delta == 7 (mod 8)` at corner parity, and
+the mod-8 class forces at least one prime `p == 7 (mod 8)` dividing
+`Delta` to ODD multiplicity -- a sign-split prime the plus side cannot
+avoid.
+
+## Why sign enters at the first line
+
+The mod-8 class of the conductor flips with the sign of `2^A - 3^K`: the
+twin's conductor has `|Delta'| == 1 (mod 8)` and its sign-split primes
+occur to EVEN multiplicity (verified at the twin's `(K, A) = (4, 5)`
+cell: `|Delta'| = 49 = 7^2`). Every congruence instrument this route
+builds is therefore structurally unavailable on the twin's side -- this
+is the only surveyed corner candidate whose twin answer is a break at
+the first line rather than an argued exclusion.
+
+## Reconciliation against the sparse-comb mechanism
+
+The repaired core of
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] (read
+live: refuted as stated; its sparse-comb nonintegrality core SURVIVES --
+the conductor-prime mechanism at `p = 17218217` via primitive roots --
+while its interval clause dies) works one PRIME of the conductor at a
+time through multiplicative order. This route's congruence lives in the
+quadratic order above the WHOLE conductor at once, and its sign
+constraint (odd-multiplicity split primes) is invisible to any one-prime
+mechanism -- different modulus family, no overlap with the refuted
+clause. The recorded anticorrelation fence on the corner ground (residue
+coverage cost grows as words bought shrink) bears on the consumption
+experiment below: any per-residue certificate this route yields must be
+priced against that fence before it claims bar-clearing economics.
+
+## Posed sub-problem
+
+Two halves, in order. (1) The ledger statement: at corner parity,
+`Delta == 7 (mod 8)` and some `p == 7 (mod 8)` divides `Delta` to odd
+multiplicity, with the explicit `sqrt 2` and the one-congruence collapse
+-- statement plus evidence leg (a small-cell grid over the cells of
+corner parity, plus corner spot-checks); minting is the owning front's
+pen.
+(2) The consumption experiment -- the route's open deciding half: does
+the beta-chart's quadratic-character twist separate plus-side survivor
+counts from the twin's at matched cells? No deciding inequality is in
+hand; finding one IS the sub-problem. First cheap probe: compute the
+character-twisted survivor counts at matched small cells of both signs
+(`K <= 20`) and test for separation -- a null result at every small cell
+kills the consumption half early.
+
+## Lens
+
+Sign-site: exact and structural -- the mod-8 class of `Delta` is the +1's
+entry (it is the sign of `2^A - 3^K` read mod 8 at corner parity), and
+the odd/even multiplicity split is its ledger. Decider shape: the route
+proposes congruence exclusion on the `Delta > 0` side only; nothing it
+builds quantifies over the twin's ground.

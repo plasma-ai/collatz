@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T17:45:47Z
+updated: 2026-07-29T20:30:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -84,6 +84,15 @@ chain of reset seeds read at pd times; the face kill becomes chain
 transience under Div and CT. The linear Lyapunov family is dead by
 the response-identity kill; the missing object is a liminf-form
 excursion inequality coupling banked funding to reset seeds.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/sampled_hop_dichotomy_direct/_index|sampled_hop_dichotomy_direct/]]: Open route (sketch-map, unranked): a direct {Div ∧ H2} spine that
+never splits on CT/NT, built on one exact per-hop display — at every
+H2-sampled anchor (pd, Q_r <= 5V), log2 m' > log2 A − (5/3)(g + V),
+so with an adaptive threshold h(A) → ∞, h = o(log A), each sampled
+hop either spends g > h into the even run (superconstant value
+crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
+endpoint gcd. Two open arms close the two channels. For the owning
+front to adopt, rank, or grade dead.
 
 ***
 
