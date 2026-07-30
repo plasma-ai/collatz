@@ -76,6 +76,15 @@ diff itself; parent-pen context, no scout obligation, surfaced to the
 parent on the radio. Single occurrence — recurring misses are canon-revision
 evidence for the operator, never a license to re-pin mid-run.
 
+Two further small omissions recorded (both read at PLAN, both benign —
+minor, not load-bearing misses): `wiki/math_authoring.md` +5 (a lint rule:
+a list-item continuation line must not consist solely of a code-span path
+— binds the filing pen's ladder entries; fold paths into flowing prose)
+and `report/report.md` −933 (root report cleanup riding a parent merge,
+root-pen ground). Pattern note: the brief's wiki scan names the four
+binding-context pages; small non-binding wiki deltas can slip — the
+spot-check catches them, no canon revision warranted yet.
+
 ## Step-budget doctrine applied
 
 When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
@@ -154,6 +163,21 @@ the journal shows the run ended. Monitor/notification waiting is banned
 at SURVEY for anything the step cannot afford to lose. The failure law
 stands: an orphaned run is never resumed (resumeFromRunId impersonates a
 live fan-out) — relaunch fresh agents on the same briefs.
+
+## Seat-hold execution telemetry (the law works; form nuance)
+
+The hold-the-seat correction is PROVEN in practice: a width-5 fan-out held
+by sequential foreground until-loop polls (each ~5-8 min bound, well under
+the Bash timeout) delivered 5/5 reports through a 55.7-minute run — zero
+losses, ~989K subagent tokens, journal completed rows and full-content
+reports verified. Form nuance on this harness: a Bash command with a bare
+LEADING sleep is blocked by policy, but the until-loop form
+(until <check>; do sleep N; done) is explicitly permitted — always use the
+loop form. Fleet-load stretch is real: 55.7 min vs the 32-43 min priors;
+polling overhead grows with branch age (long-context re-bills per poll) —
+the $95 SURVEY pricing line held but with little slack; keep polls few and
+outputs tiny (report-count + journal grep only). Agent burn bills to the
+SURVEY seat as it accrues, visible in the seat budget between polls.
 
 ## Fan-out brief fence (added after the 03 stub)
 
