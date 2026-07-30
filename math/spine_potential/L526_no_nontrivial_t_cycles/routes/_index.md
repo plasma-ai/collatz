@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T07:40:10Z
+updated: 2026-07-30T10:05:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -77,9 +77,10 @@ of the s-unit ascent map's remainder legs. Lead language throughout.
 cycles are the descent-threshold equality points of the corner
 window, the window census equals the word census once descent
 word-faithfulness is proved, and the whole-window kill runs as a
-certified class-level descent/budget computation priced orders of
-magnitude under the whole-window sweep and the floor buy. Lead
-language throughout.
+certified class-level descent/budget computation -- a PURCHASE
+rigorously priced in [2^56.15, 2^64.44] class operations, never a
+finite-horizon theorem (the all-odd class walls every horizon
+h <= 72). Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-07-30T09:16:32Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -24,10 +24,11 @@ depth collapse UC_mS -- the depth-m determinant identity is exact
 and its gcd clause is EXACTLY cross-conductor coprimality (no new
 information), so the whole open content is Archimedean: a proved
 size bound on the normalized collapse. First rung r = 3. The
-depth-free frame (m >= 2, one-step lattice trades) certifies every
-configuration sampled at the whole close-or-kill horizon
-j in {8,10,11,12,13}; the exact base tables close j = 3,4,5,6 in
-both census conventions. The mixed 2+1 partition is a separate
+depth-free frame rule is proved at the whole close-or-kill horizon
+(candidate, tier 0): the exact rule at j = 8, the shared-threshold
+rule at j = 10..13, and bar item 4's conditional uniform selector
+with its proved size package; the exact base tables close
+j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
 named rung (two explicit one-parameter families); the magnitude-3
 partition is cycle-vacuous. Promoted from
 L576's area_r_staircase_cover lead; its research record is kept

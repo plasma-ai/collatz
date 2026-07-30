@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-30T10:40:00Z
+updated: 2026-07-30T10:20:00Z
 ---
 
 # state
@@ -85,8 +85,17 @@ updated: 2026-07-30T10:40:00Z
   wrap/report lap), $116.45/$180 at census, projected finish inside
   cap — 50%-mark judgment: COMPLETING, no reorganization, no
   extension. Never merge while active; 2.8 PREPARE merges on
-  completion. **The four verdicts' adjudication is 2.8's ripest pose
-  material** — a SECOND refutation wave on the repaired corner
+  completion. **2.8 PREPARE DEVIATION, recorded honestly: the branch
+  was MERGED at 2.8 PREPARE while the steward was still ACTIVE
+  ($121.67/$180, 40.5 wrap lap live)** — the four verdict commits are
+  sealed complete units and 40.4 says "docket complete", so content
+  risk is low, but the standing rule above was broken; MANAGE owes
+  the completion confirmation and the next PREPARE (or MANAGE's
+  completion merge) picks up any 40.5 wrap commits. The steward's
+  harness + report landed at REPO ROOT (`harness/L573..L618/`,
+  `report/report.md`) — relocation into the claims'
+  `evidence/verify/` is intake, pool #2 precedent. **The four
+  verdicts' adjudication is 2.8's ripest pose material** — a SECOND refutation wave on the repaired corner
   docket (frozen artifact cc80536b, post-repair), pattern-matching
   pool #2's (statement surfaces vs surviving cores) until read.
   L618 refuted-as-stated ALSO re-sequences the scout's staged L618
@@ -107,7 +116,20 @@ updated: 2026-07-30T10:40:00Z
 
 L619 consumed. **L620–L642 free** + L589/L590 returned. No scarcity.
 
-## Children (state at 2.7 REVIEW)
+## Children (state at 2.7 REVIEW; 2.8 PREPARE integration in brackets)
+
+[2.8 PREPARE: parent + three children merged clean. wms_depth_collapse
+MERGED (one modify/delete conflict: L573 `evidence/output/classes.tsv`
+deleted on mainline at 2.6 hygiene vs child 1-line edit — resolved
+keeping the deletion). scout 26.4+26.5 MERGED. verify_corner_pool3
+MERGED (deviation recorded in Verify state). Parent brought: my
+tranche RAISED 5,000 → 6,200 (35K top-up); root VERIFY POOL standing
+line (second-cycle dockets on one-cycle survivors — relevant to the
+corner docket's re-verify wake) + TRIGGER TRANCHE; g1 mints
+L599/L600/L601 + L577(F) amendment (their ground); L683 Garcia-Tal
+FLOOR at tier 1 (spine commons, divergence-side); root's verify_l393a
+returned refuted-as-stated (grading is root's). No NODE.md retune, no
+chart/orders/anatomy/vetting change, parent untouched my terrain.]
 
 - **wms_depth_collapse (cell A): COMPLETED (742B876C, p7)** —
   hardened-for-minting, bar items 1–5 filed on its branch (commit
