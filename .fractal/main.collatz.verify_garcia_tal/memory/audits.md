@@ -86,3 +86,103 @@ the tracked project diff and untracked project surface outside the
 excluded node tree and memory are both empty — the corpus surface is
 untouched, as the verify fences require). Recorded after all writes;
 `NODE_DIR` was exported to this node's path before the run.
+
+## 29.2 — GT-FLOOR verdict-bearing report (checklist sweep + report + dual reading)
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: 2026-07-30T02:40:44Z. Label: 29.2.
+
+Central product: `memory/report.md` (the verdict-bearing report, verdict
+`refutation-failed`), per the plan
+`plans/2026-07-30T02:08:54.184Z-29.2-gt_floor_iter2_checklist_report_verdict.md`,
+with EXECUTE record `tmp/execute/29.2/RECORD.md` (stamp checked: 29.2).
+
+**VERDICT: SURVIVED** — not refuted by this pass; never "verified".
+
+Reason, from this seat's own reads and fresh re-runs (scratch under
+`tmp/audit/29.2/`):
+
+- Contract, clause by clause against the PINNED `wiki/nodes/verify.md`
+  § "Report contract" (extracted myself via
+  `git show 71976067...:wiki/nodes/verify.md`; EXECUTE's extraction diffs
+  empty against mine): (a) restatement present and faithful — Theorem 1,
+  bound (6) ("for all a and k in N*"), and Corollary 1's
+  embed-orbit-in-transversal proof re-read by this seat from the frozen
+  `source_numbered.txt` lines 180–200 and match the report's restatement;
+  (b) 16/16 checklist verdicts, mapped one-to-one against the pinned
+  section's 8 canonical bullets + 8 named patterns, the two
+  pointed-elsewhere disciplines excluded exactly as the contract's (b)
+  wording instructs; (c) weakest steps re-derived (bridge summation,
+  z1=0 boundary, census chain — re-checked: 3^10<2^17, 3^5<2^8,
+  7N/100>2 at N>=29, and 2^N e^{-N/200} = 2^{(1-log2(e)/200)N}
+  <= 2^{199N/200}); (d) strongest attack exhibited (quantifier transport)
+  with the two source facts that defeat it named; (e) dual reading filed
+  on tier-0 L393 — live tier cells re-read by this seat at parent tip
+  a4704788: L34 proved/1, L325 proved/1, L393 proved/0, matching the
+  report.
+- Mechanical anchors verified from disk: exactly four mandated H2
+  headings; six non-provisional `RUNG-n VERDICT: holds` lines; verdict
+  word `refutation-failed` spelled in full; manifest block in the report
+  byte-matches `tmp/execute/29.2/manifest_check.txt`, and this seat's own
+  fresh `shasum -c` printed 13 OK.
+- Fresh re-runs by this seat: B1 and R5 byte-match their keeper
+  `output.txt`; B1 negative control `--delta2-num 200` exits 1 with the
+  declared ValueError. Report-killer hunt: no claimed-but-unexhibited
+  attack found; no tautological leg found — with one minor note: R5's
+  declared failing input (`--sign 0`) fails at the argparse layer, an
+  interface control rather than a boundary control; rung 5's twin verdict
+  does not ride on R5 alone (the signed-carrier inequality is hand-derived
+  in the report), so this is a weakness note, not a defect.
+- The report's new corpus finding verified by this seat: pinned
+  `L393_exact_factorization/_index.md:34` asserts "equivalent" where only
+  one direction is proved; the LIVE row at a4704788 now carries the
+  one-direction-only repair verbatim. The report reports it and repairs
+  nothing — fence held. No writes outside the node tree (git status:
+  node-tree paths only).
+
+Finding (label-level, corrected by this seat under the standing
+pre-adjudication term — see extension below): the merge-base MOVED between
+EXECUTE and AUDIT. Probes: `git merge-base HEAD main.collatz` now prints
+`c8093002729991a5015e760efc9041ca4ce79ee5` (this node's own 29.1 commit);
+`git merge-base --is-ancestor c8093002 main.collatz` confirms outward
+integration (root's 1.8 PREPARE merge `29cf6ae8 merge
+main.collatz.verify_garcia_tal`, tip `a4704788`); `git log
+main.collatz..HEAD` empty — nothing upstream entered this branch; no merge
+commits, no MERGE_HEAD, blind otherwise green. This is exactly the
+commissioning parent's pre-adjudicated case: record the cause, re-record
+the base, PROCEED without a hold. EXECUTE's reads were honest at their
+read times (its recheck artifact shows parent tip 9ed677a6, base
+d07c755a), but two sentences were overtaken: the RECORD's "parent advanced
+... without moving this branch's merge-base" (scratch, noted only) and the
+report's Independence sentence "the base did not move" (product — must be
+corrected before the report files).
+
+Extension (corrections executed, this seat's label pen only): (1)
+`memory/report.md` § Independence — the sentence "the base did not move"
+replaced with the full audit-time record: outward-integration cause
+(root 1.8 PREPARE merge `29cf6ae8`, tip `a4704788`), the probes, and the
+base re-recorded at `c8093002...` per the standing pre-adjudication term;
+nothing read by the verifier changed. (2) `memory/blind_checks.md` — an
+iteration-2 addendum re-records the base with the same probes, keeping the
+blind record honest for later iterations. No other text was touched; the
+mathematical content, checklist verdicts, rung verdicts, and the
+`refutation-failed` verdict stand as EXECUTE drafted them. The RECORD's
+overtaken sentence in `tmp/execute/29.2/RECORD.md` is scratch and is left
+as-is, named here. Minor weakness noted, not corrected (harness design is
+not this seat's pen): R5's declared failing input exercises the CLI layer;
+flag for the root's keeper-adoption review.
+
+Fingerprint (audited-state token), command run exactly as recorded:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_garcia_tal/.fractal/main.collatz.verify_garcia_tal/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_garcia_tal/.fractal/main.collatz.verify_garcia_tal/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-blob hash: the
+tracked project diff and untracked project surface outside the excluded
+node tree and memory are both empty — the corpus surface is untouched, as
+the verify fences require). Recorded after all writes, corrections
+included; `NODE_DIR` was exported to this node's path before the run.

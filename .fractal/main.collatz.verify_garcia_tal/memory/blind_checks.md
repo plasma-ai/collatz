@@ -46,3 +46,37 @@ d07c755a4423f180552b3d97e12c9ae3c49337fa
   output).
 - **Inbox:** `fractal radio messages` — 0 unread, 0 total. No arrivals to
   log by UUID. No KILL/STOP. Seal intact.
+
+## Iteration 2 (29.2, 2026-07-30T02:04Z)
+
+- **Committed-clean:** `git status --porcelain=v1` prints nothing (exit 0);
+  `MERGE_HEAD` absent (`ls` on the git-dir path: No such file or directory).
+- **No merge commits:** `git log --merges main.collatz..HEAD` prints
+  nothing (exit 0). Branch carries exactly one commit past base:
+  `c8093002` (iteration 29.1).
+- **Base unmoved:** `git merge-base HEAD main.collatz` =
+  `d07c755a4423f180552b3d97e12c9ae3c49337fa` — literally identical to the
+  iteration-1 recording above.
+- **Pins resolve:** `git cat-file -e 5a653c701af5d55cf8c7e46b001febf8b2d43c72`
+  OK; `git cat-file -e 71976067e392dbeda874cf4c175938d8bd125ee7` OK.
+- **Subscription table:** `fractal radio subs` prints header row only —
+  EMPTY (nothing auto-wired since the iteration-1 removal).
+- **Inbox:** `fractal radio messages` — 0 unread, 0 total. No arrivals to
+  log by UUID. No KILL/STOP. Seal intact.
+
+## Iteration 2 addendum (29.2 AUDIT, 2026-07-30T02:40Z) — base re-recorded
+
+Between EXECUTE and AUDIT the commissioning root's 1.8 PREPARE merged this
+branch outward (`29cf6ae8 merge main.collatz.verify_garcia_tal`; parent tip
+now `a4704788ed8a73ab7c6cef0aa2532ca27a86d24e`). Audit-time probes, each
+read from command output: `git merge-base HEAD main.collatz` =
+`c8093002729991a5015e760efc9041ca4ce79ee5` (this branch's own 29.1 commit);
+`git merge-base --is-ancestor c8093002 main.collatz` true;
+`git log main.collatz..HEAD` empty (nothing upstream entered);
+`git log --merges main.collatz..HEAD` empty; no `MERGE_HEAD`. This is the
+commissioning parent's pre-adjudicated outward-integration case: cause
+recorded, base RE-RECORDED as `c8093002729991a5015e760efc9041ca4ce79ee5`
+(invariant hereafter unless a further outward integration is probed and
+recorded the same way), PROCEED without a hold. The blind held throughout:
+the frozen dossier, the pinned pages, and the branch's own bytes were the
+only worlds read.
