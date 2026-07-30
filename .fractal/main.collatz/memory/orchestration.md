@@ -875,17 +875,23 @@ forensics instead of verification.
   by identity).** Plan-calibration notes: the plan's A.2 modulus was one
   bit short (the corpus fence was already right — sweep must follow
   in-page pointers); B.3's dichotomy was decidable by inspection.
-- **verify_carry_shelf (docket #2) COMPLETE** (~$54/180, finishing;
-  merge at completion, next PREPARE): lots 1/3 refutation-failed
-  (reset_toll_ceiling, cofinal_clearance_inventory_fence); lots 2/4/5
+- **verify_carry_shelf (docket #2) MERGED AND RETIRED** (completed
+  54.85/180; branch merged): lots 1/3 refutation-failed
+  (reset_toll_ceiling, cofinal_clearance_inventory_fence — each now
+  carries one survived independent cycle); lots 2/4/5
   refuted-as-stated with named repairs — ALL FIVE REPAIRS EXECUTED at
   root's REVIEW pen against the radioed specs (even_bank band-entry
   qualifier j ≥ 66; near_critical Cesàro criterion + countermodel
   recorded; aggregate: exact-bracket decimal, second-implementation
   advertisement removed, two L578(e) labels de-scoped, non-pointwise
   closure narrowed to the ΣQ ≤ 4N saturation). Aggregate driver re-run
-  green post-repair. Verify the merged REPORT.md against these repairs
-  at the merge.
+  green post-repair. The merged RECORD.md/REPORT.md verdicts and exact
+  defects MATCH the executed repairs item for item (deferred
+  merge-verification done at record level; report carriers at
+  `.fractal/main.collatz.verify_carry_shelf/REPORT.md`, harnesses under
+  its `harness/lot1..5/`). Keeper-harness adoption is a REVIEW/MANAGE
+  item; the survivors are root-authored leads, so no tier motion is due
+  from this docket.
 - **L393(a)+(b) grading: ASSERTED** (audits ledger addendum) — the
   refutation verdict certified; keeper-leg adoption BY POINTER only
   (L393's tree is g2p's estate): MANAGE routes the harness path + §(d)
@@ -962,11 +968,104 @@ forensics instead of verification.
   exited at reserve 228.60/250; decimals routed via g1); scout ruling
   53B7F075. **4BC2A03A SAVED** (pinch/ess countersign — fires when
   research grades and asks).
-- **Census snapshot**: g0 2,595/6,200 (42%), g1 2,903/7,000 (41%,
-  supply 234/450 = 52% g1's watch, g1.scout 871/1,750 = 50%), g2p
-  2,309/7,500 (31%), research 1,414/3,800 (37%), root scout 488/2,496
-  (solvent 17+, healthy — 24.5 survey verified real by its filed wave).
-  No root-level 50% judgments due; no stalls (all actives inside step
-  timeouts with recent rows). Port-coordinate watch: g2p's 4.8 twin
-  sign separation IS one-bit-class work (baseline satisfied); g1 still
-  unnamed — check at its 3.7 commit, steer only if absent there.
+- **Census snapshot**: g0 2,693/6,200 (43%), g1 2,968/7,000 (42%,
+  g1.scout 879/1,750 = 50% — g1's judgment, its own PREPARE flags it),
+  g2p 2,360/7,500 (31%), research 1,414/3,800 (37%), root scout
+  488/2,496 (solvent, healthy). No root-level 50% judgments due; no
+  stalls (all actives inside step timeouts with recent rows).
+  Port-coordinate watch: g2p's twin sign separation IS one-bit-class
+  work (baseline satisfied); g1 still unnamed on this deck's record —
+  its 3.7 adjudication wave shows no named coordinate: steer at MANAGE.
+
+## Integration census (current, post carry-shelf/pool-wave merges)
+
+Parent merge up-to-date (no captain deltas, no NODE.md retunes). Five
+children merged in one pass — g0, g1, research, scout,
+verify_carry_shelf (49 commits, 398 files, +62,238 lines). One
+`math/lemmas.md` conflict (g1 merge) resolved by regeneration per rule —
+no child hand-edited the ledger. Gates green post-merge (ledger
+regenerated + reflint + wiki lint ×3, notes only — L528-shelf
+desc-length/empty-evidence notes are children's fences, route at
+MANAGE). No parked conflicts.
+
+**Ledger deltas of record:** L610–L613 minted (g1 supply crew, all
+proved/t0: two-run hop ceiling at corrected 9.4e13 calibration — the
+posed 7.5e13 form refuted by certificate; ESS/E-G uniform-count import;
+low-low hop census; pair-uniform census rate whose Eulerian ceiling =
+the census-route no-go for part 3). **L596 tier 0 → 1** (g1's
+adjudication off its steward cycle). Statements amended in place:
+L575 (s1 ≤ 72 proved, s2 ≤ 186, floor hypothesis explicit), L588,
+L591, L594, L595, L597 (g1's six repaired cards + g0's corner repairs).
+
+**Child trajectories, judged from committed diffs:**
+
+- **g0 ON TRACK**: fixed-conductor residue route walled (x-free demand
+  brick, conductor unique below 2e8, reach crossover k≈48.3; the
+  structural omission is a residue sub-problem POSED TO G1 — cross-front
+  routing at MANAGE); all-odd wall dead at h ≥ 44 (two independent
+  sweeps, 340,978,513 integers, zero survivors); census remainder
+  repriced (adverse selection 4.9× at h=70 — projected interior
+  invalidated, rigorous endpoints stand); pool 2 adjudicated (L587/L588
+  statement repairs filed, L576 survived, keeper harnesses relocated +
+  adopted, 11 legs green); corner_window door second amendment; audits
+  survived. Children: verify_corner_pool3 COMPLETED 161.89/180 — ALL
+  FOUR lots REFUTED-AS-STATED (L573/L574/L575/L618; grading + repairs
+  g0's, L575's amendment already landed); wms_depth_collapse COMPLETED
+  152.75/300 — selector theorem landed on the door (single-parameter
+  selector at j ≥ 8, hardened-for-minting, bar items 1–5);
+  **g0.scout fan-out DIED at step-session exit** (0 reports, 5 angles
+  booked as debt; root cause verified — end-turn-and-wait tears down
+  the workflow, foreground sleep holds the seat; "seat-holding law"
+  recorded binding on its seed). FLEET LESSON candidate at MANAGE:
+  every scout-profile fan-out must hold the seat in-foreground —
+  confirm root scout + g1/g2p scouts carry the law. `report/report.md`
+  churned 2,068 lines by pool3's commits — pool3 now COMPLETED, so the
+  relocation steer (29DB0E95) is unblocked: watch g0's next commit;
+  root deletes the top-level path only after relocation.
+- **g1 ON TRACK**: adjudication wave (six repaired cards; L596 → t1;
+  L594 gated); FS-escape answered NEGATIVE (menu-resolution law + C6
+  classification on the door/lead/L601); supply crew COMPLETED 238.16/450
+  minting L610–L613; bad_m probe no-go filed class-wide on
+  coset_minimum_duality; single-sided supply channel lead on L527;
+  g1.scout graded the finitisation gap (4 worth-a-node; fixed-t prefix
+  floor candidate-proved exhaustive to j=60; paradox steps 2–3
+  discharged import-free; 3 new L527 leads); verify_tape_pair COMPLETED
+  33.69/150 (merged by g1), verify_spine_pass ACTIVE 54.9/150.
+  **CONCENTRATION INPUT: L596 now holds one survived cycle at tier 1
+  AND sits on verify_second_cycle's docket (lot 5) — a second survived
+  cycle there makes it the fleet's first two-cycle survivor and fires
+  the sponsor-gated escalation trigger.**
+- **research ON TRACK**: transport weld wave on L419's
+  transport_window_induction — loss-law lemma reconciles the
+  rung-transfer break (the guard forces λ=0), anti-telescope replaces
+  the dead telescope corollary, weld separation prices five consumer
+  clauses, route page rewritten with a loss_law evidence leg, audit
+  survived (the captain's conductor-tower lemma terrain — COMPASS
+  INPUT); verify_pinch_ess COMPLETED 24.29/150 — **BOTH lots
+  REFUTATION-FAILED** (pinch + esscount each survived a first
+  independent cycle): research grades, then the saved root countersign
+  (4BC2A03A) fires; L527 display waiver ruled for the universality
+  close-out; mc_universality_gap disposition still OWED on record
+  (exited at reserve 228.60/250 after failing on RESOLVE; ADE11408
+  asked).
+- **scout ON TRACK** (one step-turn lost to a failed REVIEW, wave
+  landed whole the next iteration): tschakaloff ramp candidate proof
+  FILED durably on L527 leads — the root-owed action DISCHARGED,
+  standing watch item CLOSED; **L528's first sketch-map filed**
+  (harmonic_mass_reformulation: mass-taocc + proved bridge reduces the
+  kill to facecarry) — g2p's adopt/rank/kill already asked (4FA82672);
+  even_carry_corridor lead + hop cancellation chain trio filed; ess
+  rider sharpened (crude rule false with witness); ap_recurrence probe
+  stood down on a scratch-fence conflict, custody incident radioed p7 —
+  SYNC answers it. Tranche 487.67/2,496, solvent.
+- **g2p MID-ITERATION** (0 outward commits this window — normal;
+  active with recent rows). Pending answers to root: L528 first-map
+  adoption, qdifference, docket-#3 queue items (4FA82672).
+- **verify_second_cycle AT SEA** (3.77/220, mid-first-iteration, 0
+  commits — correctly skipped; merge at completion only). Its docket's
+  lot 5 is L596 — see the concentration input above.
+
+**Compass cadence note:** the last reading rode the mantissa-layer pass;
+next third-iteration reading is due at the window after next. New
+compass inputs already staged: L528's first map, research's loss-law
+weld on the conductor-tower terrain, and the L596 cycle count.
