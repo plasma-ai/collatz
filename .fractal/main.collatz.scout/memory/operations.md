@@ -394,3 +394,23 @@ carries no model field — 6.3 precedent, disclosed each time.
   "L528's map shelf is EMPTY" line is stale (board_composition_path
   live since root 1.12; band_coordinate_end_to_end_map filed 24.9).
   Canon-revision evidence, not a re-pin license.
+
+## 24.10 SURVEY: pin resolution + overflow failure (recorded)
+
+- **'opus' pins are served by claude-fable-5 on the Workflow surface.**
+  All five 24.10 agent() calls pinned model:'opus' (meta.json rows show
+  the request registered); the transcripts' recorded API rows show every
+  call served by claude-fable-5 (upward swap, Mythos tier). Outputs
+  booked with the discrepancy recorded (weave manifest + radio 2E1C7EE1
+  to parent). Until the operator rules, treat recorded-row model checks
+  as: request must show 'opus', served model claude-fable-5 is the known
+  resolution — a served model BELOW opus still voids.
+- **64k-overflow death mode**: angle 01 (24.10) ran 71 min, 4 giant
+  responses, died on the per-response 64k output cap BEFORE writing its
+  report. Any future deep-attack brief must carry output discipline:
+  write the report file INCREMENTALLY in sections (multiple small
+  Write/Edit calls as work progresses), never hold results for one
+  end-of-run dump. Angle re-poses at 24.11 with this clause.
+- Pricing: fable-5 readers likely explain fan-out burn running ~$10-15
+  above the width-5 prior; recalibrate PLAN's SURVEY line from 24.10's
+  recorded step row.

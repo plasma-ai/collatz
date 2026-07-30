@@ -2880,3 +2880,137 @@ pd-density floor, exist in the literature?) — one cell in a future
 fan-out; CV1 fence binds every future survey (anchored
 effective-engine bodies are theorem-closed dead; buy only
 non-anchored/positional bodies).
+
+## 24.10 PREPARE reconciliation (marks are additive; grades untouched)
+
+Parent merge REAL this window (pre-merge e3a6b573 -> 6c3d1970): root
+1.13 REVIEW + 1.14 PREPARE child integrations landed (g2p 4.10,
+research 5.12, g0 2.9 + g0.scout 26.9, g1 3.10 wave, verify stewards;
+606 files, +425,756). My 24.9 branch merged into root at e63666bd.
+Helm: the CONCENTRATION RULING landed (port lane armed 4,000; g2p
+surge to 9,500; two-cycle survivors route to KERNEL verification —
+kernelizability is now a live grading axis). Doctrine: the
+twin-transportability pre-kill is IN THE LENS (approach_vetting.md);
+the duplicate-disposition rule (implication direction + witness)
+staged in canon_friction.md. Chart/orders otherwise unchanged. Marks:
+
+- **tschakaloff_ramp_seed_irrationality (24.6 p8 candidate) —
+  CONSUMED: ADOPTED rank 1 of the g1 3.9 intake** (owner's-grade
+  section now on the lead card; root 1.13 graded ASSERTED at ONE
+  survived cycle, concentration watch). The card names the live
+  attack: link 4's transfer gap (non-AP H1 schedules whose regrouping
+  still collapses to a one-value q-ladder) — "claim-sized spawn
+  material if it resists two poses." Audit is fleet-pool
+  commissioned; mint on survival is g1's. Nothing further is the
+  scout's until the audit lands — the transfer-gap attack is
+  legitimate survey ground.
+- **cut_248_tschakaloff_followup — opt-in NOW FULLY MET**: the root's
+  grade of the refutation-failed verdict landed (1.13: ASSERTED,
+  concentration watch). The hold releases; PLAN weighs re-entry
+  (survey-adjacent: the transfer-gap pose above is the sharpest form).
+- **band_coordinate_end_to_end_map (24.9 filing #1) — upstream landing
+  mark**: the band_to_digit_transfer card was REWRITTEN whole by g2p
+  4.10 post-filing (805 lines; digit extraction with exact tail
+  valuation; zero-run/coset weld with the pose's −C sign REFUTED,
+  g-odd scope; transfer identity + CV1 interface identity retiring
+  the separable-engine leg BY THEOREM; branch criterion mod 8; parity
+  criterion mod 2; height_complexity_collision split out as its own
+  lead). My W1/W2 weld reads were against the PRE-landing card — the
+  map's gap docket (g1<g2<g3<g4) re-reads against the landed card
+  before any consumer leans on it. Entry-4 adoption posed to g2p —
+  response not yet visible.
+- **pf_h2_minus_direct_consumption (24.9 filing #4) — same landing
+  mark**: G-W1 (the single named gap) re-reads against the landed
+  transfer card — the card's new theorem legs may supply or reshape
+  it.
+- **sub_kappa_stratum_kill (24.9 filing #3) — new fence contact**:
+  root filed tif_demand_law_reduction (TIF* = the demand law's ε=2
+  instance; the band-to-digit collision CANNOT exclude L614's
+  saturation word at ANY K — DIV*∧H1 supplies no class-uniform kill)
+  and pd_ladder_and_h1_reach (pd density ≥ 2/5 proved; W★ explicit
+  DIV*∧H1 word with p ≤ 13K² killed — the first proved TIF*
+  instance). Same class organization as my stratum kill: consumers
+  re-read the L614 fence live; my card's conclusions unaffected on
+  their own chain (no re-grade here).
+- **hecke_diagonal_path_rigidity (24.9 filing #5) — routing watch**:
+  research routing flagged per 5CC22171; not yet visible in the
+  merge. New neighbor: mahler_sparse_decoupling (L527, root-filed) —
+  the Mahler/Flatto-Lagarias-Pollington quarry is a DIFFERENT
+  instrument class (Z-number integer-part map vs Hecke-diagonal
+  rigidity), disjoint slugs, but both are foreign-tool quarry entries
+  on the integrality address — survey contact, not duplication.
+- **Oriented state, never re-propose**: L526
+  split_support_three_frame_rung (g0.scout's three-frame rung, folded
+  whole) + x0_pin_sieve cell-sign fence (refine = census at Δ>0
+  cells); L527 j_coset_clock_wall + break_ledger_rate door's
+  S-unit/radical + coset closures; L528 height_complexity_collision;
+  L529 demand-law fourth lane with the CYLINDER EQUIVALENCE theorem.
+- **Ledger rows moved (read live this seat)**: L571 -> tier 1; L302
+  supply repointed (stale held behind root docket 1); L584/L581
+  repaired to surviving cores; L599/L600 edited (g1 pool).
+  Foundations: L315 t2, L34/L146/L147 t1, targets L526-L529 open —
+  all verified live.
+- **No dead row resurfaced; no duplicate-slug debt** on the merged
+  shelves (new arrivals disjoint from my filed slugs).
+- **Carried debt unchanged**: (iii) foreign-tool trimmed filing, (v)
+  C6 sweep, vaananen PDF (ledger-inlined scope). Survey queue from
+  5CC22171 still open: the pd-ladder literature cell — now aimed at
+  the PROVED ladder (prior-art check on the 2/5 floor + (2/3)-gap
+  pinning). Ungraded debt: NONE.
+
+## Iteration 24.10 graded rows (appended at 24.10 REVIEW; evidence provenance: tmp/survey/0{2,3,4,5}_*.md this iteration — decisive evidence inlined below; scratch paths are provenance only, never load-bearing)
+
+| lead | idea | grade | lens | opt-in / refine | consumed |
+| --- | --- | --- | --- | --- | --- |
+| dub09_novelty_memo | 24.8 sub-kappa kill = RE-DERIVATION of Dubickas 2009 (Glasgow Math. J. 51, 243–252) Thm 5 — same map (his U = shortcut T), same constant (κ; his 1.70951129 truncates), same four proof steps — PLUS five-item extension: D1 tape-side transfer to ν(w) (the genuinely new step, consumable by L601), D2 effectivity, D3 envelope-uniform firing (reaches W★/greedy/θ<θ* — published floor cannot), D4 growth grading, D5 conventions clean. Attribution independently confirmed AEV26 (arXiv:2510.11723 p.15 verbatim) | worth-a-note (memo CONSUMED on the 24.8 row — see notes below) | n/a (attribution) | bookkeeping (owners' pen, radioed): Dub09 → sources of escape_time_complexity_floor / height_complexity_collision / L544 card; my sub_kappa card sharpening = 24.11 debt | 24.10: consumed at this REVIEW on sub_kappa row |
+| theta_complexity_squeeze | p_{w^(θ)}(q) = Θ(q^{1+θ}) conjecture: any proved O(q^γ), γ<3+θ, extends the filed middle-row kill past θ*=0.3028 by the already-filed firing condition (γ=2+θ→θ<0.414; γ=2→1/2; γ=1+θ+ε→0.618); AK22 = generalized polys only (x^θ excluded), KM24 subexponential only — lever verified UNCOVERED by literature; measured last-doubling exponent 1.227 vs 1+θ=1.25 (card's own table) | worth-a-node | ghost-admitting ammunition BY DESIGN; +1 downstream at L260(T1) cylinder carry + ν(w) integrality address; divergence-only conclusions (pre-kill exempt); log-ratio read at counting site not pd boundary (ostrowski opt-in licensed) | posed sub-problem: single-index TV counting lemma Σ TV(G_i)=O(q^{1+θ}) (fallback: any one-factor drop ⟹ γ=2+θ ⟹ 0.414); probe: five θ∈{1/5,1/4,1/3,2/5,9/20}, q=2^7..2^12, corpus generator, rule |slope−(1+θ)|<0.08; owner g2p (the lever is height_complexity_collision's own) — filing ledger-only pending owner; sharpen offer in digest | |
+| kboundary_rotation_join | published k-marked-point interval-coding complexity (eventual kn; Alessandri–Berthé lineage) + Theorem B growth floor kills k-boundary rotation words at every drift s∈(0,1/k); endpoints stay open (strict-open, as at s=1/2) | worth-a-note | schedule-side ghost-admitting; +1 downstream (as theta row) | upgrade: locate + quote the exact eventual-kn statement with non-degeneracy hypotheses; sub_kappa card's own named next step (ii) | |
+| afs_base32_weld | EVG25 (C.R. Math. 363): one odd shortcut step = APPEND DIGIT 1 in base-3/2 AFS numeration — published exact weld; EVG Conjecture 2.5 (even-proportion→1/2) IMPLIES L529 outright (divergent needs ones-density ≥ log₃2 > 1/2), kills parity-density≠1/2 cycles, NOT obviously L526 whole. Reformulation row: STRONGER than L529, weaker/incomparable on cycles; bridge published; no new tool opened. AEV26 normality ⟺ orbit equidistribution; Dub09 Cor 4 / A061419 words = over-fire calibration fence | worth-a-note (library + reformulation row) | the weld's +1 on the printed page: odd branch (3n+1)/2 = the appended digit's carry | partially discharges zlane_frontier_notes' owed sweep | |
+| pd_thinning_classifier | run-law-faithful block-renewal model: pd density 0.57481 (2e6 blocks) ≈ real 30k-bit orbit 0.57441 (3 decimals); naive iid 0.4594 (wrong 20% — probabilistic imports must be block-level); H1 words pinned at 2/5 floor ≈30% below typical; depth-capped greedy 0.6316 — three-way classifier on exactly the L527/L528 split axis; the 2/5 floor is NOT a record rate (deterministic amortized vs a.s.-typical 0.575; no published theorem of this type located) | worth-a-note | ghost-admitting classification ammunition BY DESIGN (model admits ghost + twin symmetrically) | probe: pd-density profiles of L614 family + deep-ray vs block-model gap law | |
+| kappa_floor_pq2_frame | Dub09: slope>1 ⟺ p<q² — κ-floor bite is a p<q² phenomenon (Z-number window), not a Collatz accident; at 5x+1 slope 0.7565<1, floor vacuous exactly where divergence believed real — a divergence-side sanity lane for every κ-floor instrument (twin-check analog) | worth-a-note (fence-style calibration) | n/a | | |
+| wstar_novelty_baseline | clause-by-clause vs print: pd=suffix-max (reformulation, trivial); Lemma 1 (published-genre + kernel-held); Lemma 2 (2/3)-pinning + 2/5 floor NEW-but-elementary NOT subsumed (deterministic, run-law-driven; fluctuation theory = a.s. typical-rate only); W★ kill = FIRST located kill of any specific aperiodic Collatz parity word (search result, not theorem — fleet sweep stays owed) | worth-a-note (grading baseline, consumed here) | n/a | KERNEL flag to parent: Theorem A + (3/2)^j cap kernelization ⟹ published Dubickas slope kernel-held with ZERO imports (kernel-next policy fit) | 24.10: consumed at this REVIEW |
+| envelope_adaptive_reach | A4: for aperiodic w with Ē_w(n)=max_{N≤n}P_N(1+S_N): liminf_K(log₂Ē_w(p_w(K))−K)=−∞ ⟹ no M∈Z≥1 realizes w ⟹ ν(w)∉Z≥0 (TIF* discharged on DIV*∧H1 members); necessity via L601 sandwich P_N(1+S_N) ≤ x_N ≤ M·P_N(1+S_N) — the collision mechanism's EXACT positional reach boundary on lane 4 as one membership predicate; sub-κ kill (universal-envelope), W★ (poly-envelope), greedy c-family + θ-brackets (corner, via dictionary) = its four filed instances; L614 word = filed complement witness (height at complexity index 2^{Θ(K²)}); residual = ONE quadrant {exp-or-worse envelope}×{at-or-above-firing complexity} shared VERBATIM with L528 G-W1 (A8) | worth-a-node | +1 at the collision pinch (product formula on x_j−x_i) + carry-built S_N; ghost-admitting BY DESIGN (consumes integer-valuedness + distinctness; L34 ghost has no integer values — recorded); twin: aperiodic-word non-realization, divergence-only — pre-kill exemption honestly consumed; kernelizability HIGH (L260(T1) t2 kernel-held, L29(i) t1, finitary pigeonhole) | posed sub-problem: six-line proof (W★ argument with letters + necessity) + exact-integer classifier on 4 named words (K≤512, 30k prefixes, mutation controls — spec in report §STRONGEST); rides: two_clock_dictionary + shared_quadrant rows; CORPUS FILING = 24.11 DEBT (REVIEW tail shortfall, named in post-mortem) | |
+| two_clock_dictionary | H_N = N_raw + d_N − d_0; C_tape(N_raw) = 2^{d_0}C_N + 3^{D_N} − 2^{N_raw}; hence ν(w) = 2^{d_0}·m_* − 1 EXACT in Z_2 ⟹ ν(w)∈Z≥0 ⟺ m_*∈Z>0 (odd-anchor opening; initial-even per L577 fence) — the anchor↔raw translator every lane-4 transport of a T-crit leg silently assumes; = ledger rows one_rational_rung_dictionary + pd_word_class_dictionary_first SHARPENED in place (not re-bought; duplicate-disposition: identical object, witness = both rows describe this translator) | worth-a-note (mint-sized; mint is a front's) | couples the two clocks at the +1's carry | rides envelope_adaptive_reach filing (24.11) | |
+| transfer_pair_split | relocation discovery (load-bearing context): "the transfer" = TWO instruments — T-fire (firing condition/collision, relocated to height_complexity_collision at 1.14 integration) + T-crit (landed g2p digit/coset card holding the name); ≥5 consumer surfaces (demand law, tif card, pd_ladder, post_floor_residual, my map Arm D) cite the firing condition under the old name; g2p's own card records the fold debt | worth-a-note (bookkeeping) | n/a | ONE disposition: the fold discharges all five citations; else five repoints owed — radioed | |
+| demand_law_refresh_note | L529 dual_completion card's desc/Aiming now stale in an instructive way: missing object SUPPLIED on the witness family (T-fire), PRICED AT THE KILL on the corner residual (CV1 interface identity — no weaker importable form, BY THEOREM), cheapest residual form = mod-2 pointwise non-avoidance of even b_N (fenced L545(d)) | worth-a-note | sites already named on the cards | owner root (L529 pen) — radioed in digest | |
+| cv1_lane4_scope | CV1's floor⟺kill equivalence consumes B = sup S_N < ∞ (corner package); on lane-4 words with Σ1/P_k = ∞, F_N→∞ for realizable and unrealizable alike — equivalence degenerates; fence stands where proved; prevents BOTH over-reads (no re-open of separable engine; no class-wide "no importable engine" claim) | worth-a-note | S_N carry site unchanged | one-paragraph statement work; owner = tif card (root) — radioed | |
+| g_odd_scope_gap | b_N exists iff 3∤C_N iff LAST GAP ODD (1,024 witnesses on card); lane-4 words could carry eventually-even gap tails silencing branch+parity criteria; missing: composite-hop extension across even gaps (THEOREM-U-shaped, telescopes) or recorded obstruction | worth-a-note | Mersenne carry site | cheap inhabitation search (can NT∧H2 / DIV*∧H1 words have eventually-all-even gaps? finite check over filed families) = EXPERIMENT candidate 24.11; owner g2p; = map gap B-g3(a′), filed once consumed twice | |
+| score_unbounded_free_kill | words with positional score A_k = 3v_k − 2k UNBOUNDED ABOVE have NO realizer in Z≥1 (immediate from pd_ladder Lemma 1's realizer bound A_k ≤ 3log₂(M+1) − 0.245k — corollary stated nowhere); doubling-ray 1^d 0 1^{2d} 0 1^{4d}… is a DIV* witness with NO pd times (no suffix max attained) — whether inside L601's DIV*∧H1 class is a formalization-boundary question the lane-4 quantifier should pin either way | worth-a-note (VERIFY-FIRST flag) | integrality consumed at depth ≤ bitlength (the product formula's other face) | upgrade: verify the corollary + pin the quantifier; closes a hole before an adversary finds it; if in-class, lane 4 decomposes: score-unbounded (free) / envelope-adaptive (A4) / remainder (L614 word) | |
+| map_regap_edit_set | weld (b) verdict: NO second L528 map licensed — edit the incumbent: B-g1 jaw split (lower jaw double-derived; audit seams shrink to upper); B-g2 Arm D → D-fire (W1/W2 survive verbatim, re-addressed) + D-crit (NEW live arm: cell C grammar = corner grammar, b_N total at gap one; parity criterion 1 bit/hop, measured 0.48–0.52, adversary floor 0.3886; gap = pointwise mod-2 non-avoidance, fences L545(d) t0 + brick (E″)); B-g3(a′) = g_odd_scope_gap; B-g3(b) PARTIAL CLOSE: sub-entropy cell-D(b) unrealizable on T-fire + L260(T1) t2 + L29(i) t1 UNCONDITIONAL on g1 — residual restates to positive-entropy poly-height non-band; B-g4 boundary record (uncovered cell = poly complexity × exp height, witness on tif card); post_floor_residual G-W1 → {G-W1, G-W2} (second closure coordinate via even-b_N; either alone closes) | worth-a-note (edit set for MY map card) | per-arm tags as recorded on the map | MAP EDIT = 24.11 DEBT (tail shortfall); B-N3 (landed card cites L596 t1 vs live REFUTED t0 — relational not proof edge on this read; owner's call) RADIOED; no on-disk g2p response to 24.9 entry-4 pose (checked — pose stands open) | |
+| mahler_dissolution | sparse-confinement transplant NO-GO: nothing published imposes confinement on a sparse/orbit-defined time set (FLP Thm 1.2 partial = width-axis; Schleischitz = co-finite); autonomy destroyed at FIRST free step (mechanically located, FLP pp.127–128). Obligation DISSOLVES corpus-internally: CONE-COVERAGE LEMMA (every gap letter under next deep anchor's cone; G < (3/2)d′; filler depth < d′ − 2k/3) + entropy ladder: e* = 0.5766 gauge-flat sustainable tails (ALREADY THINNER than published Z-number 0.585) / 0.600 depth-capped / 0.94996 spike escape; FILLER THEOREM: H1 contributes ZERO prefix-level entropy reduction — active-prefix exponent H₂(log₃2) = 0.94996 EXACT both bounds (= L537's wedge constant on the nose — cross-check owed) | worth-a-node | ghost-admitting ammunition BY DESIGN; +1 = THEOREM U carry (2^g−1) as the machine inhomogeneity (FLP's i_j slot); ceiling pre-declared: no SUST finitisation (post-tape wall), no G_V floor (sign wall), no word kills (integrality wall) | posed sub-problem: prove cone-coverage + ladder-entropy pair; probe: transfer-matrix DP, V∈{3,5,8,13}, D_max∈{16,32,64}, L≤200, mutation controls (drop Q>V → 0.95-grade; drop coverage; 5→4 in R-A identity) = EXPERIMENT candidate 24.11; owner: mahler_sparse_decoupling card (root's) — sharpening offer in digest; kernel note: finite-combinatorial DP, Lean-friendly | |
+| mahler_frontier_table | published counts: Flatto 1992 O(x^0.585) still the record (= machine entropy — structural, improvable only by resolving integrality); FLP Thm 1.1 explicit two-term exponent; count property FAILS for p>q² (γ=1 sharp); AFS 2008: rational-base carry language NOT context-free (print confirmation of pincer 3-side gap + automaticity graveyard); Pollington wide-band positive dimension; Lu–Zheng 2026: negative multiplier strictly more rigid (genre reads sign through the carry — twin-consonant). ANTI-RE-BUY: arXiv:2411.03468 (Kumar, "no Z-numbers in Z⁺") WITHDRAWN + trivial at integer boundary — never a TIF* analog | worth-a-note (grading baseline + anti-re-buy record) | n/a | | |
+| band_stratum_matching | the genuinely-Mahler residue re-aims OFF sparse entirely: induced-time decoupling/matching lemma on the positive-entropy band stratum (confinement every-ANCHOR — the stratum's own hypothesis, not sparse); prove FLP (i)–(iii) analog for (depth-word | band itinerary); yield = count of integer seeds realizing band-confined anchor stretches; instrument for the E1 corner remnant | worth-a-note | +1 = hop carry as machine inhomogeneity, per-step exactly where FLP's i_j sits | upgrade: pose the matching lemma precisely; two independent feeder sites into the R3 Hecke–Mahler genre (with tschakaloff pose-1's Fibonacci system) | |
+| hecke_entropy_ceiling | every DIV*∧H1 orbit word has upper empirical block-entropy ≤ e* ≈ 0.577 bits (lead) — a priori ceiling for the hecke card's "positive fiber entropy" G1 probe; non-vacuous (words near e* exist positionally) | worth-a-note (contact; pair stays disjoint per 24.9 mark) | n/a | rides mahler_dissolution's probe | |
+| mahler_tif_bridge_closed | Mahler Z-numbers ↔ TIF*: same address shape (admissible-word seed must be a non-negative integer; +1 at odd-branch carry both sides), confinement completions SWAPPED (archimedean window vs 2-adic depth), dynamics differ — bridge CLOSED, not merely unpriced (near-critical face machine is a ROTATION, F_{3/2}'s is expanding: no conjugacy); 57-years-open calibration both directions; W★-vs-print: NO published kill of a specific admissible carry word exists — at the integrality sign-site the corpus is AHEAD of the published frontier (export fenced by the card, honored) | worth-a-note (fence + calibration) | address = integrality both sides | prevents literal-transport re-buys | |
+| tschakaloff_resonant_comb | the COLLAPSES exhibit: link 4's named object EXISTS — resonant combs (one AP deep track d = 2aj+b at position ε* + constant-depth fillers + periodic gaps) are a genuinely non-AP infinite-parameter DIV*∧H1 family whose regrouping collapses by (N)+(COMB) to ONE Tschakaloff value with the adopted card's specialized 2-adic lemma applying VERBATIM (q = 3^{2a}/2^{2a}, v_2(z) > 0); includes the corpus's standard deep/shallow H1 witness shape: ν = −1 − (8/27 + 32/81)·T_{9/4}(2^8/3^6); verified end-to-end mod 2^2048 on 3 instances + mutation control; spawn = leg A (comb extension: ZERO new analytic input, conditional only on the already-commissioned fleet-pool audit — increment flagged to auditor) + leg B (ladder rigidity dichotomy: collapse ⟺ eventually resonant comb / finite form ⟺ quasi-linear + periodic gaps / else impossible along exactly the two pose axes) | worth-a-node | leg A ghost-immune (quantifies over integer realizations, consumes integer-valuedness at TIF*'s address), twin transports verbatim (ν⁻ = −ν linear in (N)), divergence-side conclusion — pre-kill does not fire; leg B ghost-admitting classification BY DESIGN; +1 = Mersenne weights 2^{g_ε}−1 + q-difference inhomogeneity constant 1 (the card's own named sites, consumed twice in (COMB)) | FILED THIS PASS: L527 leads/tschakaloff_resonant_comb_extension (evidence script inlined from report Appendix A; mint is g1's; kernel flag: identity legs finitary, same status as adopted card) | |
+| tschakaloff_pose_verdicts | pose 1 (natural: c-ray + Fibonacci) RESISTS at STATIONARITY (S) — ratio-of-ratios exponents 3,5,7,11,16,24,36,54 / Fibonacci self-similar (no fixed q: Zudilin display (7) has no referent); Fibonacci ray carries EXACT two-variable Mahler system H(x,y) = x^{F₄}y^{F₅} + 2H(y,xy) — the R3 reopening genre named; pose 2 (adversarial: AP depths + gaps ⌊√i⌋+1) RESISTS DEEPER at prime support — Bang/Zsygmondy primitive divisors (31, 127, 8191…) kill termwise AND every finite-AP-partition fallback (unit-part: 2^g−1 ∈ 3^{Z≥0} ⟺ g∈{1,2}); the regrouping half NEVER breaks (schedule-free Mersenne node identity (N); published footprint Rozier (11) — citation-grounded) | worth-a-note (the priced boundary; refine: crossing stratum 3 costs the R3 program, NOT more Tschakaloff algebra — sharpened obstruction per the fence law) | node identity carries the card's own +1 sites (−1 boundary + Mersenne weights) | three-stratum map: stratum 2 price = 2-adic linear independence of same-q Tschakaloff values = D2/T5 AMV retrieval — UPGRADED novelty-debt → LOAD-BEARING PURCHASE (research routing flag in digest); stratum 3 = R3 program | |
+| angle01_h1_slope_floor | NOT SURVEYED — fan-out agent ran 71 min at full effort, died on the per-response 64k output cap BEFORE writing its report (manifest: FAILED); the parent's sharpened question (∃κ_H1 > κ = 1.70951 with liminf p_w(K)/K ≥ κ_H1 for every DIV*∧H1 word? measured plateau ~1.914 on the single-zero-gap geometric shape) STANDS UNANSWERED; sub-κ freeze (928BDB31) stands | ungraded (not-surveyed — ledger debt, nothing to grade) | n/a | re-pose at 24.11 PLAN with chunked-write output discipline (memory/operations.md records the failure mode); no redo was launched (fan-out law: unaffordable through grading) | |
+| cuts_2410_plan | 24.10 PLAN cuts C1–C6: C1 sub-κ direct extensions (parent freeze 928BDB31); C2 L526/g0 ground (fresh front wave; complement rule); C3 kernelizability sweep as own angle (REVIEW grading axis); C4 hecke s-arithmetic deepening (24.9 research routing unconsumed); C5 j_coset_clock_wall / break_ledger_rate adjacency (g1 fresh ground; complement rule); C6 carried filings (iii)/(v)/vaananen (bookkeeping line items — NOT executed this pass either, tail shortfall: now 24.11 debt) | dead-at-plan (×6) | n/a | C1 reopens the moment a κ_H1 floor verdict lands; others per cited conditions | |
+
+### 24.10 grading notes
+
+- **sub_kappa_stratum_kill row MARK (additive):** Dub09 novelty verdict
+  CONSUMED — the exponential-height branch re-derives Dubickas 2009 Thm 5
+  at exact strength; the kill AS FILED is an extension (tape-side transfer
+  to ν(w) + envelope-uniform + growth-graded, deltas D1–D5); one-line form
+  in dub09_novelty_memo row. The 24.8 vacuity question was re-aimed
+  in-flight by parent 85886D3A (H1 does NOT force superlinear complexity —
+  parent's own refutation; hunt is now the κ_H1 slope floor); angle 01
+  died — question re-poses 24.11. Freeze stands.
+- **Iteration verification:** 4/5 survey reports on disk with deep
+  on-angle content (552/499/469/751 lines, read whole at this seat);
+  angle 01 FAILED (no report — infrastructure failure recorded at SURVEY,
+  radioed 2E1C7EE1, no grade booked); EXPERIMENT stood down whole with an
+  honest SUMMARY.md (all not-probed with reasons — record engaged, graded
+  on merits, no re-litigation warranted). Pin record: requested opus ×5,
+  served claude-fable-5 ×5 (upward resolution; booked with discrepancy —
+  operations.md + radio 2E1C7EE1).
+- **Filing status (final this pass):** FILED: tschakaloff_resonant_comb_
+  extension (L527 leads/). 24.11 DEBTS (REVIEW tail shortfall — PLAN
+  post-mortem prices it): envelope_adaptive_reach filing (L527),
+  sub_kappa card Dub09 sharpening, map_regap edit set (my L528 route
+  card), carried (iii)/(v)/vaananen. Ledger-only pending owners:
+  theta_complexity_squeeze (g2p lever), mahler_dissolution (root's card).
+- **Worth-a-node count: 4** (theta_complexity_squeeze,
+  envelope_adaptive_reach, mahler_dissolution, tschakaloff_resonant_comb).
+  Dead: the 6 plan cuts. Everything else worth-a-note; zero hedged states.
