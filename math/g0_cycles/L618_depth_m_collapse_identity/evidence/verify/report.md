@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report
+title: Pooled G0 fresh-context verification report
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
 # Pooled G0 fresh-context verification report
 
 **Pre-adjudication L575 verdict: refuted-as-stated.** The repaired mathematical
@@ -265,6 +275,7 @@ is expressly not claimed fence-vacuous.
   `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py:24`
   still says Theorem G “needs” (s_2\\ge150). Exact arithmetic refutes that
   necessity sentence; part (d) gives the witness.
+
 - **Sequence quantifiers carry inventory bounds: survived.** The orbit law is
   genuinely per-orbit; candidate consequences state the L229 window, and the
   depth-2 discussion retains its finite outer-box and candidate-relevance

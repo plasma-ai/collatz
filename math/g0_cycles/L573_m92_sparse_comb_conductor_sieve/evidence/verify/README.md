@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README
+title: L573 independent verifier
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
 # L573 independent verifier
 
 This harness independently audits frozen commit
@@ -7,28 +17,28 @@ code in its independent legs.
 Run the real independent legs:
 
 ```sh
-python3 harness/L573/main.py --repo-root . --out-dir /tmp/l573-independent
+python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py --repo-root . --out-dir /tmp/l573-independent
 ```
 
 Run the same legs and demonstrate every planted negative control:
 
 ```sh
-python3 harness/L573/main.py --repo-root . --out-dir /tmp/l573-controls --controls
+python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py --repo-root . --out-dir /tmp/l573-controls --controls
 ```
 
 Exhibit the frozen proof/evidence method mismatch, then demonstrate its
 corrected-text control:
 
 ```sh
-python3 harness/L573/statement_surface_attack.py --repo-root .
-python3 harness/L573/statement_surface_attack.py --repo-root . --controls
+python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py --repo-root .
+python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py --repo-root . --controls
 ```
 
 Run the independent legs, then extract and rerun the frozen author's evidence
 from committed bytes into a separate directory:
 
 ```sh
-python3 harness/L573/main.py --repo-root . \
+python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py --repo-root . \
   --out-dir /tmp/l573-independent-with-author \
   --author-evidence --author-out-dir /tmp/l573-author
 ```

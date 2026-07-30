@@ -185,7 +185,19 @@ no independent tier is asserted.
   mutation, the Theorem-G check count is corrected to 24, and the
   candidate-fence clause distinguishes the exact threshold s_2>=139
   from the sufficient staircase value P_2=150.
-- [ ] Independent adversarial audit of the restated whole.
+- [x] Pool #3 independent verification: refuted-as-stated on two
+  sentences — the predecessor _refutation.md's "below 2^30"
+  parenthetical (exact floor 221648310657874607 > 2^57; the needed
+  < 2^58 bound survived) and the falsehood control's "both signs"
+  execution claim (positive-Delta only, 953 words skipped); both
+  repaired in place. Theorem G, the exact threshold 139, the
+  infinite-tail enclosure, and the depth-two census survived all
+  attacks; part (e)'s batch reading clears with L575's repair in the
+  same wave. Keeper harness: evidence/verify/ (pool #3 steward,
+  frozen-pin instrument; NOTE its main.py requires --repo-root and
+  --out-dir explicitly).
+- [ ] Pool #4 re-verification of the repaired surfaces (verify debt,
+  priced with the pool).
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's
   anticorrelation), and the honest successor question -- indexing the

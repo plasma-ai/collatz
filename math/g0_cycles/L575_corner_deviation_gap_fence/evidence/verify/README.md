@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/README
+title: L575 independent verification harness
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:12:38Z
+---
+
 # L575 independent verification harness
 
 This harness audits the repaired L575 statement frozen at commit
@@ -6,8 +16,8 @@ This harness audits the repaired L575 statement frozen at commit
 Run from the repository root:
 
 ```sh
-python3 harness/L575/main.py
-python3 harness/L575/main.py --controls
+python3 math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py
+python3 math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py --controls
 ```
 
 Both commands use only the Python standard library. The mathematical legs use
@@ -29,8 +39,8 @@ The separate strongest-attack leg reproduces the frozen statement-strength
 failure:
 
 ```sh
-python3 harness/L575/statement_strength_attack.py
-python3 harness/L575/statement_strength_attack.py --controls
+python3 math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/statement_strength_attack.py
+python3 math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/statement_strength_attack.py --controls
 ```
 
 Here exit zero means that the refutation was reproduced: the pinned utility
@@ -38,3 +48,8 @@ documentation says Theorem G “needs” (s_2\\ge150), while exact integer
 arithmetic over the certified bracket gives the exact threshold (139). Control
 mode corrects that sentence in an in-memory fixture and confirms that the attack
 then stops firing.
+
+Post-adjudication note (owning front): the author-rerun leg expects
+exactly 27 PASS rows at ITS pin — correct forever for the pool #3
+freeze. The repaired working tree prints 28 (the planted 4c
+regression); the next pool's instrument expects 28.
