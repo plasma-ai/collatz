@@ -16,6 +16,29 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.5 — SYNC seat carried SYNC + PLAN + SURVEY fan-out + weave in one turn (2nd occurrence of the collapsed shape; deliberate, disclosed)
+
+The 20.5 first attached turn (continue-mode session, seated at 01-SYNC)
+ran the whole front half: quiet-inbox SYNC, the 19.9 plan
+(deficit_rigidity_convergence_fanout), the width-3 fan-out
+(wf_96c10de4-2b1, launched from the same turn per the turn-holding law,
+3/3 delivered in 51.2 min, 0 errors), and the weave. Same motivation as
+the 20.3 PREPARE overrun (the fan-out must live inside one held turn;
+19.1/20.2 orphan lessons) — this is now a PATTERN (2nd occurrence):
+canon-revision evidence for the operator — the scout canon should either
+bless the collapsed front-half explicitly (SYNC/PLAN/SURVEY as one
+attached turn holding the fan-out) or restructure the fan-out launch so
+the seat boundary survives it. Handled: plan carries an EXECUTION RECORD
+(§0b) directing 02-PLAN to adopt-unmodified and 03-SURVEY to its
+no-launch verification path; downstream seats (04-EXPERIMENT detached
+codex, 05-REVIEW, 06-COMMIT) unaffected. A parent P6 directive
+(1419FA7D) that arrived post-SYNC was caught by SURVEY's radio-first
+check — the queue and width it ratified matched the plan as posed; no
+re-aim. Pin deviation recurred as always (opus pinned, fable-5 served,
+3/3) — standing ACCEPT 2013429A. Session-arm pricing rule held (binding
+arm ≈ $166; fan-out + front half ≈ $70 spent, ≈ $96 remaining at turn
+end; $45 kill threshold never approached).
+
 ## 20.4 — the per-run session arm is the binding fan-out constraint (budget-surface observation; clean iteration otherwise)
 
 The 20.4 seats observed the harness session pool armed at ~$161.60 at
