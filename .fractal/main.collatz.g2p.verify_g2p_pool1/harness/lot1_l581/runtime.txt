@@ -1,0 +1,4 @@
+Executed with CPython 3.13.12.
+Third-party dependencies: none (Python standard library only).
+All mathematical decisions use int/Fraction or exact source/output matching.
+

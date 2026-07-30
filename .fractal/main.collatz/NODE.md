@@ -322,10 +322,10 @@ channel; the three hard waits are `wiki/anatomy.md`'s tier law.
   that sights a possible end-to-end path files it on the kill shell's ladder
   in `wiki/anatomy.md`'s map form — a numbered list, one link per entry
   argued in a paragraph — and the owning front adopts, ranks, or
-  grades it dead. UNPACED — no `--sleep` on any scout, and scout
-  step-timeouts ride the ~2h manager-rank ceiling (both sponsor-ruled on
-  night 1, verbatim in the operator's runlog; copy both terms into every
-  scout seed authored anywhere in this tree). Whole-iteration
+  grades it dead. PACED at `--sleep` 45m (sponsor-ruled day 1: pacing is
+  coverage-over-time — each survey lands on evolved fleet state), with
+  step-timeouts at the ~2h manager-rank ceiling; copy both terms into every
+  scout seed authored anywhere in this tree. Whole-iteration
   tranches, workflow skill staged into its seed before start.
 
 Every seed you write carries its kill at full force: a front's home is its

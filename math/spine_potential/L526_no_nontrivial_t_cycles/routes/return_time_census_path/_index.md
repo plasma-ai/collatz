@@ -12,12 +12,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-07-29T15:20:00Z
+updated: 2026-07-30T02:58:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the validated toy
+transcription of the shared-prefix class recursion (the r2 plank's
+design datum).
 
 ***
 
@@ -93,6 +97,13 @@ stack is the pinning stack — and diverge at every gap.
    (arXiv:2602.10466, 2026) is the same dynamic program run at scale and
    independently reprices both recorded g1 purchases; a first validation
    step is an interval-restricted port on a 2^30 sub-band of the window.
+   A toy descent-only transcription of that recursion
+   (`evidence/shared_prefix_miniport/`) validates exactly against direct
+   T-iteration on all 5,505,024 inputs `n == 3 (mod 4)` below
+   `2^20/2^22/2^24` with a falling DP-state rate (0.2421 -> 0.1753
+   states per input) and linear-depth memory -- a design datum for the
+   port, which still owes the production path-merging, odd-even-even,
+   mod-9, and corner-budget sieves.
 8. **CLOSE.** With r1 and r2 landed, the corner cell dies by census and
    the band frontier of link 3 leaves no cell standing below it: the G0
    kill follows through links 1–2. What remains above this map is exactly

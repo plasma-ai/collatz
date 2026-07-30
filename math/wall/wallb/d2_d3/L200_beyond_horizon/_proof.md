@@ -4,8 +4,8 @@ desc: |
   Proof of L200: word pinning stops exactly at the class's bit
   budget (two-lifts argument from the L199 bijection), the c = 2
   window exceeds every start's budget, the committed three-member
-  exhibit, the two-directional vacuity consequence, and the
-  excess-growth inheritance clause.
+  exhibit, the scoped guaranteed-population consequence, and the
+  excess-step budget inheritance clause.
 tags: []
 sources: []
 created: 2026-07-24T03:30:00Z
@@ -62,36 +62,33 @@ measured 31 is the committed value. (An earlier prose form said
 correct — a record defect, repaired, with no bearing on
 the argument.)
 
-## Vacuity, in both directions
+## Scoped vacuity for guaranteed-population classes
 
-The bar's machinery at this door — and equally L167's kill machinery
-— works through residue-class families: a class per scale whose
-members share a forced window response, symbolic in the family
-parameters. Beyond the horizon that instrument has nothing to grip:
+At dyadic scale s, a residue class modulo 2^B has population
+guaranteed in the scale interval when B <= s. The c = 2 schedule has
+k0 > s >= B, so such a class cannot pin its scheduled parity word,
+let alone the endpoint reads needed to force a response. Therefore an
+L7-style family whose one class per scale must both have guaranteed
+population and force a kill-direction response cannot be built
+against this schedule. Equivalently, the bar's response computation
+through guaranteed-population residue classes is vacuous at c = 2.
 
-- **Against the schedule:** an L7-style recession family must force
-  its window's increment data by class; at c = 2 the class cannot
-  even force the window's parity word, let alone its reads. No such
-  family exists to be built.
-- **For the schedule:** a candidate certificate's response
-  computation — the symbolic-in-(t, w) window data on which
-  delta-validity is asserted and audited — requires the family's
-  class to pin the window. It cannot: the candidate's own
-  delta-validity claims are beyond residue-class verification.
-
-So at c = 2 the bar's response computation is vacuous. This is not a
-kill: nothing is refuted, and the row asserts no non-existence. It
-is a parking verdict — vacuous-not-live — and the door's honest live
-schedule was the horizon c = 1, whose fate is the L301/L247 story.
+The qualifier is essential. L199 retains classes with B > s as
+sporadic inventory, with at most one member at the scale. The budget
+argument does not exclude those classes, and it does not exclude a
+symbolic response along a sporadic family. Accordingly this row makes
+neither assertion. The verdict is vacuous only for the stated
+verification instrument, not a kill of the schedule or of other
+possible verification access.
 
 ## Inheritance
 
-The argument used only k0(x) - log2 x -> +infinity, not c = 2 specifically: once
-the window outruns the start's bit length by an unbounded margin, the excess
-steps are unpinnable by any class. Any future registration of intermediate
-growth (k(x) = floor(log2 x) + h(x), h unbounded but sub-linear in log2 x) must
-locate itself against the budget law of L199 — its excess h(x) buys orbit
-territory no class can certify — and any schedule with k(x) - log2
-x -> +infinity inherits this row's verdict on the excess steps. The registration
-duty is recorded as this claim's door
+The argument used only that k(x) - log2 x tends to positive infinity:
+once the window outruns the start's scale, every fixed class's pinned
+budget is eventually exhausted on the excess steps. Thus any future
+registration of intermediate growth, such as
+k(x) = floor(log2 x) + h(x) with h unbounded but sub-linear in log2 x,
+must locate itself against this budget law. Nothing in this transfer
+asserts that a sporadic-family response is vacuous or nonexistent.
+The registration duty is recorded as this claim's door
 ([[wall/wallb/d2_d3/L200_beyond_horizon/doors/intermediate_growth/_index|intermediate_growth]]).

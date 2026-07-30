@@ -9,12 +9,43 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T02:23:11Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate_clearance_is_ledger_visible/]]: Lead: the aggregate clearance is ledger-visible. On a
+positive-clearance chain of consecutive pd anchors, retaining
+every Archimedean and +1 term makes the financing identities
+cancel exactly to the filed depth/position telescope: the
+aggregate carries no non-ledger content. With the joint NT/H2
+equality grammar family, its rational c=1 lift and its honest
+finite completions, this records what a non-pointwise clearance
+budget cannot be derived from -- and, per the repetition-length
+rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
+published per-class Diophantine cap self-excludes on escaping germs
+(Lagarias's Theorem E excepts exactly the class minimum, and a fixed
+germ is eventually the minimum of its own prefix classes), so a
+proof must read H2 depth certificates against the Ostrowski clock
+of tame returns. One stall operationalization is probed: the
+integer-side association is word-determined; the missing piece is
+a realizer bridge.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
+word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
+exact and constant-free. Recovers the 1.7095 slope L544(c) records
+from its source registry as the single weakest case (maximal growth
+rate), proves it in-tree free of L544(e)'s rider, and grades the
+floor by the orbit's own growth rate, so that a depth ceiling A
+multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
+form rides below: the even-step correction obeys
+1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
+word statistic to within sqrt(2j+1) and every floor statement has
+an explicit machine-checkable criterion with no asymptotics.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
@@ -54,6 +85,15 @@ implications close propositionally; the priced upgrade is the
 mint plus a bounded-length realizer census, which awaits a
 finite-word pd cylinder convention.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
+distinct odd points in one dyadic block fund strictly less than
+1/6 bit — decided by exact sixth-power integer comparisons on
+every occupied block of four orbits, including the reconstructed
+302-bit geometric-tower realizer; capacities complete through
+j = 16; the duplicate-values control breaks the cap. KILL-W itself
+(the summable shave under Div + CT + H2) remains untested: finite
+convergent realizers cannot satisfy its antecedent.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
 orbits have irrational generating functions) beside published
 rationality dichotomies of Mahler/holonomic type; the missing jaw
@@ -71,6 +111,32 @@ budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
+x' = Ax + B with B > 0 the +1 carry, so the critical
+random-difference-equation dichotomy imports as a light-payment
+forced profile. The band-narrow stratum is decided: a complete
+finite certificate gives six exact carries, uniformly bounded with
+positive per-return dispersion for every phase — the comparator
+must be band-adaptive; the CLT-scale instantiation is dead there.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
+impossible in principle — every CRT hop schedule is realized by a
+genuine positive integer on its whole finite prefix. The exhibit
+realizer (50,171 bits, 10,000 hops, every hop identity verified,
+W = 4-tame) shows LINEAR total refill on a genuine prefix, and a
+seed-dependent constant absorbs any finite trace. Reopens only as
+a refill law over one infinite divergent bounded-density
+bounded-depth orbit.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity/]]: Lead: repetition-length rigidity on the H2 face -- the finite,
+effective form of L11(3)'s mechanism: j consecutive copies of a
+parity block of length L force 2^{L(j-1)} | x_{k+L} - x_k. Refutes
+the aggregate-clearance obstruction record's aperiodic enemy
+grammar as an infinite object, kills every equality-corner member
+with unbounded early squares, and re-aims the H2 enemy design
+space into word complexity, where a measured density wall pinches
+the corner against NT.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
 max, its Archimedean form is the honest hop cubed (an identity on
@@ -78,6 +144,14 @@ the local-demand branch), and the whole instrument reduces to
 L577(C) summed plus the even-bank slack. Names the four injections
 any continuation must supply and the exact H2 bridge through
 L577(E); machine-checked exact-integer.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/rozier_terracol_import/_index|rozier_terracol_import/]]: Rozier–Terracol's paradoxical windows (arXiv:2502.00948) are
+subcritical windows carry-financed; the bracket verified and
+independently re-enumerated (593 window pairs; 559/593 shallow at
+BOTH endpoints). The asymptotic Div-only exclusion instantiation is
+dead — no L326 consumption, and its o(1) slope needs unproved
+q = o(n). Surviving object: the exact finite tail-minimum bound,
+the sharpest priced form of the reset-chain funding-cap question.
 
 ***
 

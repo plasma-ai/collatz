@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:10:00Z
+updated: 2026-07-29T21:25:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound
@@ -97,9 +97,26 @@ realized by an honest positive integer orbit) shows no cap follows from
 the word ledger plus per-prefix realizability — any proof must consume a
 fixed integer realizer at unbounded precision; L581's corollary closes the
 realizability side (that word is realizable at no fixed integer, so the
-fence is necessarily per-prefix); and the capped (100)^inf stream
+fence is necessarily per-prefix); the per-prefix realizability is now a
+theorem for ALL finite words —
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]:
+every finite nonzero parity word has a convergent positive-integer
+completion, so every finite reset/tame transcript is convergent-realized
+(the seed-only excursion-charge family is dead by this brick — the
+reset route's obstruction (iv)); and the capped (100)^inf stream
 (L581's evidence, `capped_stream.py`) shows capped H2 streams exist, so
-the clause is not word-vacuous.
+the clause is not word-vacuous. The surviving enemy space splits by the
+thin-funding dichotomy recorded on the
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+lead: band-narrow (width <= L3) countermodels are mechanical by L320(c)
+and are DEAD in the values form at every scale, intercept, and rung
+([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+superseding the earlier 2^24699 certified-rung frontier); band-wide
+countermodels buy entropy but pay the F-D graded altitude budget. The
+exact surviving obligation — the (RES) statement, with the
+saturating-schedule verdict that word-level ledgers alone do not
+self-contradict — is recorded on
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Design fences on future candidates (test before pricing; each one line
 on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
@@ -121,7 +138,27 @@ skeleton): every index contributing to S at a W-tame endpoint is itself
 W-tame, so the strict candidate reads only the tame subsequence and its
 multipliers — a polynomially thin set (O(N^{1/9}) points via L326) — and a
 clause-(iii) proof must correlate H2's resets with the tame returns, not
-with the whole orbit.
+with the whole orbit. F-D (depth corridor): on a divergent germ at base
+value x_r, the depth at every time q obeys
+2^{depth(q)} − 1 <= A(q) · x_r · (1552/1000)(3p_q − 2)^{1/9}, i.e.
+depth(q) <= log2 A(q) + log2 x_r + (1/9) log2(3p_q) + 1 (ingredients
+only: the word-class dictionary v2(x+1) = remaining-1-run length, so
+x_q >= 2^{depth(q)} − 1; the affine identity x_N = A(N) x_r P(N); and
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]'s global
+cap on P — nothing else). Consequences, both cheap to test: (a) any
+countermodel schedule whose deep runs sit at tame or near-tame
+multiplier is dead — the fast reset/tame witness of the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset
+route]]'s obstruction (iv) is killed at every base value this way, with
+admitted-base floors 4.8, 9.7, 18.0, 33.8, 63.6, 119.8, 254.4, 487.7,
+935.2, 1793.2 over its first ten stages; (b) a surviving countermodel
+must PRE-PAY every deep run at high altitude — the altitude is forced by
+the corpus, not chosen. Graded form of the same composition:
+#{odd j < N : A(j) <= theta} <= 5 theta x_r p^{1/9} for every theta > 0,
+which is F-C's recorded O(p^{1/9}) count at theta = 2^W and decays
+geometrically below it. Runnable checks for F-D live on the
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+lead's evidence.
 
 **Dead at this door (bricks cited, never re-walked).** The guessed local
 cap `Gamma_k <= (n+1) 2^{5 v2(x_k+1)}` at pd times is FALSE: 44 exact
@@ -134,7 +171,12 @@ clause (ii) with ratio < 9 bounded), and a previously drafted equivalence
 claim was a direction slip — with L581 in hand the question is off the
 door's critical path entirely; it remains a well-posed open question about
 divergent germs with a probe on record (running max grows on every tested
-seed).
+seed). Ceiling (author-recorded, exact): A(N)/min_{odd j<N} A(j) <= x_N
+on every positive integer germ — x_j = A(j) x_r P(j) >= 1 with P
+nondecreasing gives A(j) >= 1/(x_r P(N)) for j < N. With F-B this caps
+MIN-GAP's growth at W-tame times by O(x_r p^{1/9}): the ratio can
+diverge, but no faster than the value itself, so any MIN-GAP mechanism
+asserting faster growth is dead on arrival.
 
 **Ways in (the source board's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}

@@ -12,12 +12,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-29T23:11:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/purchase_band_ladder
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/purchase_band_ladder/evidence/_index|evidence/]]: Evidence for the purchase-band ladder lead: the certified band-93
+computation discharging the re-derivation bar.
 
 ***
 
@@ -61,10 +64,17 @@ artifact pre-buys.
 
 ## The band ladder, measured
 
-Band 93 closes with ONE further purchase: `X*(93) = 2.5244e22` (`~2^73.7`
+Band 93 closes with ONE further purchase:
+`X*(93) = 25,244,077,873,817,484,119,867` (`~2.5244e22`, `~2^73.7`
 odd-step sweep equivalent, `~2^63-64` census T-steps), with the wedge
 population reproducing the recorded nine-element table of
 [[g0_cycles/L227_w92_cor5_population/_index|L227]] (tier 1) exactly.
+The exact value is certified by independent clean-room computation
+(`evidence/certified_band93/`): the optimizing window is `m2 = 90` with
+coefficient `364/162`, the band-93 population is 21 cells
+(`band93_population.tsv`), and integer cross-products certify the kill
+at `X*(93)` and the stall one below (`xstar93_receipt.txt`) -- no float
+enters any verdict comparison.
 The honest divergence: cumulative purchase cost reaches `~2^78` by band
 106 and NO purchase sequence terminates -- the ladder buys bands, never
 the theorem. What survives the divergence is a re-shaping: the g3
@@ -84,12 +94,15 @@ discharged by the purchase itself.
 
 ## What would upgrade this
 
-Certified re-derivation of `X*(93)` and the band-93 population by
-independent exact computation; and a decision by the owning front on
-where the nesting law lives in the purchase docket of the maps of record.
-The measured numbers here trace to the survey's exact-arithmetic runs
-(integer cross-products, no float verdicts); their independent
-re-derivation is the upgrade bar.
+The re-derivation half of the bar is discharged: `X*(93)` and the
+band-93 population are independently certified
+(`evidence/certified_band93/`, exact integer cross-products
+throughout). The re-derivation had to reconstruct the executable
+window and coefficient definitions this entry's prose omits -- the
+reconstruction is recorded in the evidence and folding those
+definitions into the prose here is part of any further sharpening.
+What remains of the bar: a decision by the owning front on where the
+nesting law lives in the purchase docket of the maps of record.
 
 ## Lens
 

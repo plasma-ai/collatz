@@ -73,7 +73,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T18:09:26Z
+updated: 2026-07-29T23:41:42Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -84,6 +84,12 @@ updated: 2026-07-29T18:09:26Z
 the divergent-side window-ledger demand law — the named missing object, its
 candidate instruments (coset minima, the lock-pinch [d2] price, the L305 stretch
 meter), and what the door is not.
+
+[[g1_tower/L428_shared_break_ledger/evidence/_index|evidence/]]: Evidence home for the shared-break-ledger card. The card's author
+evidence lives with its leads (the record-margin separation's
+machine face rides that lead's own evidence home); this directory
+holds the keeper harness of the independent verification wave under
+verify/.
 
 [[g1_tower/L428_shared_break_ledger/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the shared
 break ledger — the two-completion pin (L561's dictionary from
