@@ -94,7 +94,7 @@ status: proved
 tier: 0
 depends_on: [L29, L379, L580, L611, L612]
 created: 2026-07-30T08:07:16Z
-updated: 2026-07-30T08:41:16Z
+updated: 2026-07-30T11:04:09Z
 ---
 
 # g1_tower/L613_pair_uniform_census_rate
@@ -234,7 +234,9 @@ imported theorem is consumed as published.
   the sharpness construction, and the price display.
 - [ ] Independent fresh-context verification, jointly with L611/L612.
 - [ ] The frequency law for single-sided low landings, which this row
-  shows the census cannot supply.
+  shows the census cannot supply; the whole display currency is closed by
+  [[g1_tower/L614_supply_side_positional_saturation/_index|L614]] — the
+  surviving address is the integrality of the word's 2-adic seed.
 
 **Next:**
 

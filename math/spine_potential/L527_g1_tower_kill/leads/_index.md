@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T06:57:20Z
+updated: 2026-07-30T11:10:49Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -40,6 +40,15 @@ rightly price such statements dead; the height-darkness opt-in
 (alpha) is the single gate now guarding the Baker, subspace, and
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
+
+[[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|integrality_sole_address/]]: The integrality ceiling is the sole surviving supply-side address:
+L614's saturation word closes the infinite-tail branch of L600's
+trichotomy for bank-level conclusions, and the finite-window exchange
+rate (every raw-length-L depth word is realized below 2^L) proves the
+mandatory integrality currency is uncashable at any finite window — so
+the surviving supply-side instrument must be a genuinely infinitary,
+tail-coherent integrality theorem. Explains the forest pincer's
+recorded stall; re-points it at the weighted transfer-operator form.
 
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
@@ -78,7 +87,9 @@ escape eliminates the two-sided face of the rank-1 door's injection (b)
 from divergence alone (bounded-bank pairs stop, after an explicit count),
 and the surviving channel — a low landing from a high source — is priced
 by the kappa = 1 share-of-bit-length floor. Not a density law; the
-frequency question is the named open object.
+frequency question is the named open object — answered negatively for
+the display currency by L614, whose surviving address is the
+integrality lead.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the

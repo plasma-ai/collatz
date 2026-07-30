@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T02:57:36Z
+updated: 2026-07-30T11:04:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
@@ -689,7 +689,19 @@ two-sided face is closed outright — bounded-bank pairs stop, after an
 explicit count (L610's bank escape) — so the surviving supply channel is
 single-sided, priced by the `kappa = 1` share-of-bit-length floor
 ([[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|the
-single-sided supply-channel lead]]).
+single-sided supply-channel lead]]). And the display-only face of that
+channel is closed too:
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]] exhibits a
+word carrying DIV\* and H1 — by L601 the complete positional content of
+the horn — whose realizations' banks rise at every hop above every floor,
+so no instrument reading only positional data plus DIV\*, H1 and the
+displayed statements forces even one low landing; consuming the infinite
+tail is necessary but NOT sufficient for bank-level conclusions (L614
+COROLLARY 2, collapsing L600's trichotomy), and the surviving supply-side
+address is seed-bitlength non-uniformity — the integrality of `ν(w)`,
+uncashable at any finite window
+([[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|the
+integrality-sole-address lead]], the exchange-rate no-go beside it).
 
 ## The price displays (tier 0, author-recorded; the exact account the
 rate law must beat)
