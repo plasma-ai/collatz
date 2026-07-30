@@ -2066,3 +2066,263 @@ recovery before any sawtooth composition. Ledger state: GRADED-WHOLE;
 filing debt PAID (two route pages + the fold, evidence green under
 ruling (iv)); probe queue CURRENT — every registered probe has an
 artifact-backed verdict mark above.
+
+### PREPARE reconciliation marks (near-unchanged-state merge: parent
+### mid-4.9 PREPARE; additive — no re-grades)
+
+- **moved_corner_residue_pincer + complexity_deficiency_band_kill**
+  [mark, batch, additive]: the probe-pass filings are CONFIRMED MERGED
+  UPSTREAM (the parent's 4.9 PREPARE index reconciliation follows its
+  merge of this scout's branch) — the recorded spawn-deck gate
+  ("subjects must be committed+merged ground") is now SATISFIED on the
+  parent's side. No adoption, steer, or A1-flag response visible in the
+  merged ground yet; the A1 correction and the audit ask stand exactly
+  as flagged. Nothing else in the merge bears on any row (net diff one
+  cosmetic g1_tower lead page).
+
+### Pincer surviving-levers grades (width-3 fan-out wf_fe66aa74-805,
+### 3/3 delivered + probes E1/E2, artifact-audited; reports under
+### tmp/survey/pincer_levers/, probe artifacts under tmp/experiment/ —
+### this-iteration provenance only; decisive evidence inlined below)
+
+Headline: TRIPLE CONVERGENCE — all three agents independently extended
+the A1 storage identity to every window offset (W1 / (A1-m)+(U) /
+(A1-t)); the route page's "A1 pins only the t = N_j endpoint" is
+refuted-as-stated; route page sharpened in place this pass.
+
+- **windowed_x2_kernel_face (route lever (a))** [DEAD — brick: W1, the
+  extended storage identity rep_{3^Dj}(c_j 2^-t)*2^t = 3^Dj*m_j(t) + c_j
+  pins EVERY offset to a tree-neighbor cylinder minimum (truncations
+  left with j-INDEPENDENT profile rep_{2^t}(z); pad words w·0^s right,
+  on realized orbits at/above 2^{N_j} — the enemy cliff, exact on all
+  140 past-threshold blocks); windowed min migrates to the window EDGE
+  (= truncated cylinder minimum, X0 one shift back); C5 sigma-algebra
+  equality makes the death total (any windowed kernel-face functional is
+  realizer-measurable). X2 <= X0 + wrap control, so X2 = X0 restated or
+  strictly harder. Machine: 323,847 prefixes x 9 offsets green; 6,286
+  wraps all at t-N = -4. Opt-in: W1 fails its audit. lens: value-side
+  identity at the kernel face; sign-site: deposit positivity via the
+  pinch display. Convergent: 01 W1 + 03 A1-t + 02 (U).]
+- **pooled_identity_audit_plus_ladder_conversion** [WORTH A NODE — the
+  posed child: audit as ONE docket the identity family A1, A1-t/W1,
+  A1-m, (U) G_j 2^{N_j+delta_j} = 3^{D_j} n_min^+(j) + (c_j + 2^{N_j}),
+  (M1) Mersenne deposit recursion, (M2) 2^{delta_0} C_j = c_j - Delta_j,
+  (M3) mantissa pinch, (CLOSURE) (n+1)P_j = n + Gamma_j + 2^{-rho_j} —
+  including the mirrored top-window boundary cases (zero hits at scope:
+  323,847 + 257,418 exhaustive prefixes, 147 transient blocks) — AND
+  write the monotone-ladder conversion lemma (i.o. c-returns at bounded
+  depth force a fixed realizer; elementary from monotone n_min + nested
+  classes), a coherence-independent second leg for the route's
+  equivalence. Why it clears the bar: every piece is a short elementary
+  argument with drafted machine legs (scratch_01/w1_check.py,
+  scratch_02/mantissa_battery.py — copy to route evidence at filing);
+  landing makes the collapse bricks and the equivalence tier-eligible
+  and re-scopes the parent's spawn-deck successor (supersedes the
+  A1/B1/coherence audit ask — SAME child, docket enlarged). What it
+  buys: the corner kill becomes a computable word law with two
+  independent conversion legs. Fences: L582 germ law, twin one-liner
+  (deposit positivity named at every leg). lens: sign-site = strictly
+  positive deposit stream (value lane) and Mersenne deposits gamma>=1
+  (mantissa lane).]
+- **mantissa_depth_factor (route lever (b))** [WORTH A NOTE, re-graded —
+  not an independent lever: by (U) the mantissa instrument IS the
+  anchored instrument at augmented carry c_j + 2^{N_j} and half-letter
+  modulus; regime A (bounded depth cofinally) is F1-DEAD including at
+  the pd cells themselves (their depth <= V by definition); regime B
+  (delta_j -> inf, CONSISTENT — extremal word delta_j = j+1 with tolls
+  at {2,4,8,...} verified to 64 blocks, NT+ledger+full-cone H2) carries
+  exactly the letter-indexed rate content (RATE): limsup [log2
+  n_min^+(j) - delta_j] = +inf on every corner word. Corridor
+  localization: gap 5 = n_min(j) <= 2^{delta_j+c} i.o. with delta_j ->
+  inf inside the cone delta_j <= rho_j + log2((n+1)P_j) (EX-2); toll
+  exchange EX-1 delta_{j+1} <= 0.39 delta_j + (2/3)(rho_j - rho_{j+1}) +
+  (5/3)V. 2-adic form: nu_2(3^{D_j} n + c_j + 2^{N_j}) >= N_j i.o. must
+  fail for every fixed n — the many-log pose with ONE extra dyadic term.
+  refine: (MG-BG) at the adaptive species is the open frontier; the
+  ladder-conversion node above is its cheap first leg. lens: sign-site =
+  Mersenne deposit positivity + plus-lane bank.]
+- **endpoint_two_sided_pincer** [DEAD — brick: (CLOSURE) (n+1)P_j = n +
+  Gamma_j + 2^{-rho_j} exactly, all j (one line from MASTER + bank
+  factorisation; machine-pinned 147/147 blocks): bank jaw and carry jaw
+  are ONE invariant — zero slack; any deciding functional at this site
+  must read a third thing (the class minimum = the face). Kin exhibit at
+  the Delta face (03 K3): c_j - Delta_j = 3^{D_j}(n+1)(P_j - 1).
+  Confirms the CUT-AT-PLAN pre-kill of anchored T=0 forms. No opt-in
+  (identity).]
+- **stratum_dichotomy_kills (many-log lever (c), live core)** [WORTH A
+  NODE — the posed child: file and verify the two stratum kills plus
+  mint the dodging-class invariant. (K-a) eventually-periodic corner
+  words die by fixed-point negativity: x_w = c_P/(2^{N_P} - 3^{D_P}) < 0
+  on the plus lane (supercritical periodic tail), monotone n_min -> inf;
+  CONVERGENT with 01's independent proof via L260(T2) sign law at
+  exponential rate 2^t/(3^u Delta), exhibit (110)^inf realizer z = -5,
+  25 blocks. Twin inverts: 139-exhibit reproduced exactly (c_w/139 = 17,
+  K14). (K-b) fixed-point-hugging words die by Bugeaud 2002 Compositio
+  Thm 2 (published two-log constants) at explicit threshold ~2.9e3 *
+  rho_j via the forced two-term reduction (ultrametric; K6, 1022
+  instances, zero failures). Enemy delimited: the DODGING CLASS —
+  bounded fixed-point deviation at almost all j, defined by the
+  deviation cocycle gamma_{j+1} - gamma*_t = q_t (gamma_j - gamma*_t),
+  pairwise fixed-point separations O_alphabet(1) (greedy adversary holds
+  deviation <= 4 over 300 blocks, K13b). Why node bar: kills have
+  machine legs + published constants, F3-uniform on their strata; what
+  it buys: the corner enemy becomes a checkable word invariant and the
+  route's gap 5 is scoped to the dodging class. First probe (named by
+  author as the lead's kill test, run BEFORE any Padé spend): hunt a
+  constructive dodging enemy with adversarial deep valuations at
+  sub-two-log cost (beating c·r + O(rho) at bounded alphabet). lens:
+  sign-site = the sign of one rational (c_P > 0 => x_w < 0); twin break
+  at cycle closure.]
+- **staircase_pade_program** [WORTH A NOTE — the wedge on the dodging
+  class: rebuild Palojärvi–Seppälä / Väänänen–Xu second-kind Padé with
+  interpolation at the deposit staircase's exponent pairs, target
+  nu_3(sum of monomials) <= c(alphabet)·r + O(rho_j), zero-lemma
+  degeneracy forced to exhibit REALIZATION (either horn closes the
+  dodging class; degeneracy horn finished at NT/ledger via L325(e)
+  tier 1). refine: run the r = 2 exact determinant test + the
+  constructive-enemy probe FIRST (both named, machine-scale). Rests on:
+  frontier grading below (the machinery, not any theorem, transfers).
+  lens: sign-site inherited from the stratum frame.]
+- **many_log_frontier_grading** [WORTH A NOTE, source-level verdicts
+  (quotations in report 03 §2.6, access caveats recorded): Yu 2013 Acta
+  Math. record constant ~(38n)^n — super-exponential in n; product form
+  is the WRONG OBJECT CLASS for staircase sums (no rearrangement found;
+  log recast fails P–S's f > 1 fence by ~2^{-3N_j}). P–S 2022/23:
+  polynomial-in-m constants EXIST in print but only for p-adic log-sums
+  with smallness beating archimedean height — wrong parameter corner.
+  NO effective valuation bound exists for >= 3-term S-unit monomial sums
+  (Subspace ineffective; S-unit-equation lines bound counts). Endpoint
+  many-log bound proved EQUIVALENT to the face (03 §2.5: the exceptional
+  family of any such theorem is exactly the orbit-word family). Route F7
+  sentence sharpened on the page this pass. Docket corrections: Yu III =
+  Forum Math. 19 (2007) 187–280 (NOT 2007 Acta Arith.); sharpest = Yu,
+  Acta Math. 211 (2013); two-log instrument = Bugeaud 2002 Compositio
+  132 (BL96 superseded for rational use, not directly read — caveat).]
+- **h2_alphabet_and_display_flags** [WORTH A NOTE + corrections filed —
+  "H2 consumed as the finite deposit alphabet at resets" is a STRATUM
+  assumption, not an H2 consequence: H2_V bounds the clearance cone
+  Q_r <= 5V (every later anchor at distance t has depth <= (2t+5V)/3),
+  NOT the deposit exponents; corner words with unbounded alphabet exist
+  (cone-cap arithmetic, 03 §2.3; convergent with 02's independent
+  depth-recurrence answer). 02's display flags: endpoint depth in m_N is
+  anchor-N depth (route's d_{N+1} — one letter of lookahead, the
+  half-letter refinement makes it exact); s_N ambiguous
+  realized-vs-class-minimum; route's one-step H2 clause = k = j+1
+  instance of L577(B)(E) full cone (safe weakening, scope note). Route
+  page corrected in place this pass.]
+- **exact_subcritical_floor_f3_diagonal** [WORTH A NOTE — floor
+  n_min(N_j) >= 2^{-rho_j} - Gamma_j at every block (one line from
+  MASTER positivity; 323,847 prefixes green), equality exactly on the
+  seed-1 saturation family (10)^k: NO pointwise rate uniform in t alone
+  exists (adaptive diagonal, verified at four horizons with
+  supercritical tails) — the only living uniformity species is
+  LEDGER-CALIBRATED (escape clock tau(C) bounded in (C, V, L,
+  NT-modulus)); "cheap cylinders are prepaid in ledger mass." The
+  BOUNDED-DEPTH SUB-FACE (d_j <= V all j, plus NT) is named OPEN — no
+  corpus row covers it; the first provable-looking instance of the
+  corrected target and of (SIGN-RIG)'s wrap pricing. refine: attack the
+  bounded-depth sub-face (theory probe, next queue).]
+- **sign_rig_adelic_naming** [WORTH A NOTE — the corrected target for
+  lever (c) in adelic coordinates: the deposit stream S_J = -Gamma_J
+  (real limit strictly negative by plus-lane deposit positivity; 2-adic
+  limit = the realizer z) must admit NO positive-integer 2-adic limit
+  under NT + ledger + H2. Explicitly PF-H2-minus restated — no discount
+  claimed; the value is the unification: A1's boundary case and the
+  many-log wrap event |Gamma_j - g| < 2^{-rho_j} (g in Z_{>0}, D_j-term
+  S-unit form) are the SAME event — levers (a) and (c) meet at their
+  boundary. Periodic case = L260(T2) sign law (proved-shape). For
+  arbitrary rational streams the statement is FALSE (CRT freedom) — all
+  content sits in the deposit arithmetic + corner conditions. refine:
+  price the wrap form at fixed g over a bounded-depth alphabet (= the
+  bounded-depth sub-face above). lens: sign-site = deposit positivity =>
+  negative real limit, stated in the display itself.]
+- **s_unit_weld_ledger_floor (M2)** [WORTH A NOTE, mintable brick —
+  2^{delta_0} C_j = c_j - Delta_j EXACTLY (mantissa carry = value carry
+  minus S-unit gap; the two ledgers are one object at L557(c)'s
+  conductor face, tier 1 read live); consequences: Gamma_j > 1 -
+  2^{-rho_j} word-level (7,380 words verified) and with NT the universal
+  ledger floor sum_j 2^{-rho_j} > 1 on every NT word. Also K2: the
+  enemy conductors solve the same affine flow, deposit letter 3^d -
+  2^{d+g} (the F6 opt-in's native transport law, exercised). Folded into
+  the route page kin/fence prose this pass; mint decision is the
+  parent's.]
+- **v2_affine_cousin_dictionary** [DEAD as lever — conductor offsets
+  rep_{3^{D-u}}(c 2^{-N}) stabilize to 3^u n (277/277 applicable
+  blocks): the u-axis is the affine family axis; V2-repulsion at offset
+  u is X0 for the cousin map 3n + 3^u — strictly harder, no new jaw.
+  Kept as structural dictionary (the covariance kill test materialized
+  inside the instrument). No opt-in (identity).]
+- **delta_family_windowed_pose** [DEAD — at the enemy-anchored family
+  the T=0 object IS the orbit datum (rep_{Delta_j}(c_j 2^{-N_j}) =
+  x_{r_j} - n eventually; 2-power offsets stay orbit data until wrap
+  ~rho_j doublings): F8 anchor-coincidence brick, reproduced at the
+  block clock by the opt-in's own exerciser. K2 transport law survives
+  as dictionary (row above). Opt-in: none at T=0; windowed forms die
+  with lever (a).]
+- **enemy_cliff_negative_space** [note only — on realized words past
+  threshold the window profile is flat floor left / cliff right; the
+  only j-local information beyond X0's profile is the cliff heights k*_s
+  (twisted anchor residue) — no repulsion mechanism found or suggested
+  by any corpus row. Recorded as negative space.]
+- **two_face_composition (CUT-AT-PLAN)** [DEAD AT PLAN TIME — recorded
+  reason: cut on price only (width 3 under the $100/iter cap), not on
+  the lens. RESOLVED IN PASSING: the fan-out answered the reopening
+  question by identity — (M2) + (CLOSURE) + K3 weld the two conductor
+  faces into one object through the bank, so the CRT-joint reading
+  offers no third functional (it restates the same invariant; the class
+  minimum remains the only non-identity reading). Reopening spec
+  consumed; no fan-out owed.]
+- **anchored_t0_endpoint_forms (CUT-AT-PLAN)** [DEAD AT PLAN TIME —
+  pre-killed by A1 (F1); independently confirmed by (CLOSURE) this pass.
+  Graded row per manifest; no work owed.]
+- **future_minima_fringe_kill — leg B re-registration (E1)**
+  [survived-probe, refine row CLEARED — the repaired finite certificate
+  stands at the registered domain m in {96, 112, 128} exactly:
+  N_8(96) = 2,801,947,900,665,153,815,092,914,245 < 2^92;
+  N_8(112) = 93,235,465,449,749,672,564,845,070,917,424 < 2^107;
+  N_8(128) = 3,027,224,694,899,503,309,119,025,305,716,078,182 < 2^122
+  (read from E1_legB/verdict.json; calibration N_8(32) = 2,276,075,138
+  reproduced; independent brute-force agreement at m = 16). Scope: the
+  three points only — the asymptotic entropy exponent and the
+  interleaving paragraph remain untouched. The mint gate for the finite
+  leg is satisfied; mint decision is the parent's.]
+- **res_schedule_recovery (E2)** [survived-probe, blocker CLEARED — the
+  saturating sawtooth is recovered (parent's archived RESOLVE package,
+  source SHA cbe2c267…) and materialized self-containedly at horizon
+  200,000 (schedule.bin SHA 72335028…; 23 completed cycles pass W1–W6;
+  all 199,966 length-35 windows checked; artifact audit PASS). REPAIR
+  FOUND: the source script's W4 loop multiplied the odd-step numerator
+  by 3 before testing altitude (counted a strict subset of the L581 set
+  at pre-step A(j)); repaired counts 82 <= 1620 (theta=4), 196 <= 6480
+  (theta=16) — the witness survives the correction. The sawtooth
+  composition probe (complexity_deficiency_band_kill refine row) is
+  UNBLOCKED. Filing where the schedule is named is DOOR terrain
+  (h2_cap_div) — radioed to the parent, not edited. Scope: word-level
+  countermodel only; no fixed realizer; (RES) not settled.]
+- **l581_escape_on_schedule (E2 deepening)** [split verdict — the
+  trough-monotonicity sharpening ("nu is a strict record at every
+  completed trough") is FALSIFIED-AS-PROBED (sequence starts 4,8,2;
+  cycle 3 kills it; preserved separately in l581_trough_sharpening_
+  failure.*, never conflated); the surviving refinement is a CANDIDATE
+  PROOF (audit owed): at every first descent time M_i with A(M_i) <= 8,
+  nu(M_i) >= i - 1, hence S(M_i) > (i-1)/3, for the abstract infinite
+  word — all 23 finite crossings pass (final nu = 108 vs structural
+  bound 22; threshold recurrence certified through 200,000 + 2,527
+  direct-power pairs). Word-level only: closes the archived schedule's
+  named S-escape check; supplies no realizer; does not close (RES).
+  refine: adversarial audit of the five-step crossing derivation
+  (L581_ESCAPE_DERIVATION.md).]
+
+Carried queue after this pass, value order: (1) the POOLED IDENTITY
+AUDIT + LADDER CONVERSION child (worth-a-node above — supersedes and
+enlarges the earlier A1/B1/coherence audit ask; same child, bigger
+docket); (2) the STRATUM-KILLS + DODGING-CLASS child (worth-a-node
+above), with its pre-Padé kill probe (constructive dodging enemy) as
+the first cheap test; (3) the bounded-depth sub-face theory probe (=
+the wrap pricing's first instance); (4) the r = 2 staircase-Padé
+determinant test; (5) the sawtooth composition probe, now UNBLOCKED by
+E2. Ledger state: GRADED-WHOLE (every fan-out lead, both probes, both
+CUT-AT-PLAN rows carry verdicts above); route page sharpened in place;
+no fan-out output dropped. Per the parent's steer (572CF18C): no new
+fan-out follows; the node holds at minimal burn pending the re-arm
+decision.
