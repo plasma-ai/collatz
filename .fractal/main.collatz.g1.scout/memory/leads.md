@@ -1175,3 +1175,90 @@ the 75%-window judgment already ruled CONTINUE with ~3.3 iterations
 priced at $135 — the observed rate says ~1.5; PLAN 20.7 must price
 against the live registry read and the fable-5 rate, not the $135
 prior.
+
+## Reconciliation (19.12 PREPARE — the parent 3.11 pincer + docket #6 + the 75% re-arm)
+
+Merge `ef3d65bb` (pre-merge `a92d4533`), four conflicts all in committed
+`evidence/output/` artifacts (elapsed-time churn), resolved to the
+parent's side; full brief in `tmp/prepare_deltas.md` (stamp 19.12).
+Radio steer B447F390 read at PREPARE (75% judgment: shape holds; re-arm
+max_cost 1750 → 2250; three steering items) — SYNC answers it. Additive
+marks:
+
+- **20.6 five worth-a-node rows (deficit_correlation_closure,
+  thmACD_dictionary_package, one_bit_past_horizon,
+  strip_zero_entropy_closure, measure_extraction_mu49)**: 19.12 mark —
+  parent radio B447F390: all five ADOPTED-pending-merge at the owner's
+  pen; intake at the parent's next PREPARE (3.11 predates it, so no
+  corpus adoption marks in this merge yet — not filing debt).
+  thmACD_dictionary_package's fresh-audit ask: queued for the parent's
+  docket wake, never this scout's spend.
+- **deficit_correlation_closure + mersenne_k2_supply (the pivot side)**:
+  19.12 mark — CONSUMED as seed ground: leaf `main.collatz.g1.pivot_weld`
+  is at sea on the pivot statement ("for every V an integer with ≥ 2
+  post-tape compliant pd anchors at V"), seeded with the V=5/7 witnesses
+  + the fusion route. STANDING CONSTRAINT (20.7+): pivot-CONSTRUCTION
+  material routes to the parent for hand-off — this scout's hunts stay on
+  the two axes the leaf does NOT own: the entropy-side integrality bar
+  and the Δ-grammar/deficit correlation. kappa_H1 slope-floor: parent
+  chain holds only the GEO datum (linear complexity, slope 2.50–4.46,
+  consistent-not-sharpening) — no dedupe conflict, hunt on.
+- **strip_zero_entropy_closure (20.6, worth-a-node)**: 19.12 mark — the
+  merge lands `L527/leads/collision_firing_boundary` (THEOREM M+: the
+  whole-family kill — uncountable proved-TIF* rigid family in DIV*∧H1 at
+  every height row θ ∈ (0,1], conditional on the filed exclusion law's
+  tier-0 rung; THEOREM N: positive-entropy filler variants defeat
+  universal exclusion at every row, tail closed). The residual is
+  ENTROPY-INDEXED and the break_ledger_rate door bar is now an
+  entropy-side integrality law — this row's zero-factor-entropy closure
+  is the rigid pole of exactly that boundary; PRIME SURVEY ADJACENCY for
+  20.7 (refine target: from zero-entropy exclusion toward
+  positive-entropy pricing). NEW STANDING DOCKET ITEM (explicit on the
+  exhibit page): the assembled family statement's novelty question rides
+  THIS scout's literature docket before any mint (named fenced contacts:
+  parity-vector bijection, Morse–Hedlund/rotation-word complexity,
+  Dubickas' slope).
+- **tschakaloff_odd_increment (20.5) + the ramp lane**: 19.12 mark —
+  owner's decision of record on the entry: the ramp's MINT IS HELD; two
+  conditions to lift, both required: (1) the family mechanism reaching a
+  second survived independent cycle — routed to kernel verification under
+  the standing concentration ruling, never a third audit; (2) the ramp's
+  height/complexity profile verified against the entropy-indexed bar
+  (currently unverified prose judgment — scout-EXPERIMENT-shaped work).
+  The canonical d_{i+1} = d_i + 1 ray IS L614's saturation word, outside
+  firing.
+- **deficit_weighted_census (20.5, worth-a-node)**: 19.12 mark — owner's
+  grade NOW ON THE ROUTE: ADOPTED (owner's pass), instrument-grade on the
+  counting face; incomparability with the collision instrument's
+  entropy-indexed residual recorded explicitly on the route (census
+  weight = the seed's bitlength at the same integrality address — the two
+  attack the address from different sides; no subsumption either way).
+  The posed missing input stands: the θ-weighted recurrent-exit law on
+  class survivors.
+- **increment_law_borrowing_dichotomy → single-branch exit pose (20.5)**:
+  19.12 mark — pin_deficit_ledger route carries a second owner's pass
+  ("the sharpened ladder"): the route's open sub-problem is now exactly
+  the single-branch exit problem in steering-capacity form, spawn-sized,
+  HELD AT THE OWNER'S PEN for commissioning — not this scout's re-survey.
+- **The Baker/linear-forms and rate-law lanes
+  (dlog_linear_forms_trichotomy, bfloor_certified_bank_law and kin)**:
+  19.12 mark — clearance_rate_path and record_financing_map now carry
+  entropy-blindness walls: the collision pair exhibits words identical in
+  every priced currency (clearance ladder, depth floor, gap, bank
+  profile, record drop) split by subword entropy alone, so any candidate
+  rate law spending nothing on entropy is pre-refuted; future refinements
+  in these lanes must name their entropy coupling. tape_path_map's
+  distance statement: the remaining demand is exactly entropy-side
+  integrality + the pivot's second link.
+- **Target-claim tier moves**: 19.12 mark — L578/L579/L580 BOOKED TIER 1
+  (pooled verify; root countersign flag), joining L577; the clearance
+  vocabulary, price board, and both exclusion fragments now ride tier-1
+  cards. L580's Evertse import stays source-carried (locator-cited);
+  evertse_licensed_as_printed remains the fidelity record beside it.
+- **Docket #6 (verify_repair_wave 62.1, merged)**: 19.12 mark — L600,
+  L601, L599, L428 refuted-as-stated: L599/L428 on (e)-standing only
+  (cited-before-citing order; L428's H1-iff-clearance equivalence,
+  roster, and ledger mathematics survive — the filing home stands),
+  L600/L601 on evidence surfaces. Consumers of L600/L601 (this ledger's
+  entropy/atlas lanes cite L601's positional gauge) read those cards LIVE
+  before citing.
