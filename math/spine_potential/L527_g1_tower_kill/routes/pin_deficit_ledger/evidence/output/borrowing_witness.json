@@ -1,0 +1,51 @@
+{
+  "prefix": [
+    1,
+    4,
+    6,
+    3,
+    5
+  ],
+  "run": [
+    3,
+    4,
+    5
+  ],
+  "O_a": 19,
+  "p_a": 424630669,
+  "p_a_mod_2pow12": 2445,
+  "pins": [
+    424630669,
+    358282127,
+    453450817
+  ],
+  "deficits": [
+    2,
+    6,
+    13
+  ],
+  "x_a": 3397045351,
+  "realized_depths": [
+    3,
+    4,
+    5
+  ],
+  "realized_gaps": [
+    1,
+    1,
+    1
+  ],
+  "beyond_inheritance_crash_deficits": {
+    "5": 1
+  },
+  "assertions": {
+    "window_admissible": true,
+    "quoted_pin": true,
+    "quoted_class": true,
+    "quoted_deficits": true,
+    "quoted_integer": true,
+    "true_orbit_depths": true,
+    "first_two_gaps_one": true,
+    "crash": true
+  }
+}

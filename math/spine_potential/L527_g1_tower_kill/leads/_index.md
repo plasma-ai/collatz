@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T15:48:08Z
+updated: 2026-07-30T17:56:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -171,9 +171,12 @@ answer.
 realizing a V-sustainable pd-interval of clock length L bounded below
 by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
 fixed-t rung is candidate-proved; the printed shelf holds no
-antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
-counting face must fund G_V — census growth signal, the exact r_V
-selection threshold, the fixed-F ordered-residue mechanism open.
+antecedent. Obstruction (a) is CLOSED by the relaxation wall;
+obstruction (b) closes as a question (the pin-floor transfer is an
+identity — per-anchor pin floor = R_ell exactly); the counting face
+must fund G_V, re-priced to the dip-survival frontier (windows inert
+at the minimum), whose rateless form is termination-strength and
+whose needed rigidity strictly contains the pin route's posed gap.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
@@ -199,7 +202,10 @@ w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
 and a self-contained candidate proof (specialized 2-adic Tschakaloff
 lemma, certificate 3^89 < 2^144) gives irrationality for the whole
 even-AP family plus eventual-tail shifts -- the first explicit
-DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+DIV*-and-H1 family carrying TIF*'s conclusion; the collapse and the
+proof's algebra are parity-free in the increment, extending the
+covered family to every integer increment including the canonical
+L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
