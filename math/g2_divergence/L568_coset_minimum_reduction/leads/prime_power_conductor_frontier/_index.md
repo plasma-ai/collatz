@@ -1,0 +1,88 @@
+---
+name: g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier
+desc: |
+  Source-level frontier at prime-power conductors, corrected at
+  inventory level: no Shparlinski 2014 prime-power paper exists; the
+  1999 Konyagin-Shparlinski book carries no pointwise short-window
+  prime-power statement; the p = 3, k growing, full-index regime is
+  Korobov's, all equidistribution (enemy direction). The one pointwise
+  repulsion species at theorem level is the p-adic two-log floor
+  (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T04:05:00Z
+updated: 2026-07-30T04:05:00Z
+---
+
+# g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
+
+***
+
+**Status: open. Tier-0 source-level record: what the prime-power-conductor
+literature actually contains, checked at inventory and theorem level, in
+the direction vocabulary of the center gate (repulsion = least
+representatives forced large over cut families; equidistribution/counting
+= enemy direction, forcing small representatives to exist).**
+
+**Corrected inventory (negative results, so the ground is not re-walked).**
+
+- A "Shparlinski 2014 paper on exponential sums over subgroups of
+  (Z/p^k)^*" does not exist: the 2013–2015 arXiv output (51 items) and
+  the author's own publication list contain no such paper. The genuine
+  Shparlinski prime-power items are the 1996 J. Number Theory paper
+  (m = 2^k, complete sums only) and material in the 1999 book.
+- The 1999 Konyagin–Shparlinski book (Character Sums with Exponential
+  Functions and their Applications) carries NO pointwise short-window
+  statement at fixed prime-power conductors: its inventory is prime
+  moduli (core chapters), almost-all composite moduli, Gauss sums, and
+  applications. For this ladder's use that is a double death:
+  modulus-averaged and enemy-direction.
+- The regime this ladder needs — p = 3 fixed, k → ∞, full-index subgroup
+  ⟨2⟩ (2 is a primitive root mod 3^k) — is Korobov's (1972; book 1992),
+  per Shparlinski's own 2016 open-problems survey (Problem 30 comment).
+  Korobov's bounds are equidistribution: at window lengths above the
+  ceiling they force small representatives to EXIST, pricing the enemy
+  side of the door's value obligation, never the kill side.
+
+**The one repulsion species at theorem level.** P-adic linear forms in
+two logarithms at anchored windows: Bugeaud–Laurent (1996), Cor. 1,
+instantiated at (p; α1, α2) = (3; 2, m), gives
+ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m, log 3} with
+B = max{log(s/h′(m)) + 0.5, 10.99}, the degenerate m = 2^j line handled
+by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349)
+sharpens B² toward log B, extending the floor's reach past the Korobov
+ceiling. Read on this ladder: uniform over adversarially cut families of
+anchored windows, it forces least representatives of the stage-end
+cylinder family — the f = 1 stratum of L557's factored normal form
+(L557 tier 1 per the ledger) verbatim — up to exp(cn/log S). Through the
+step identity carried by
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]],
+composition up the ladder pays one fresh two-term S-unit per rung
+(two-log prices per rung, never n-log per reset). The 2-power-conductor
+mirror of the same species is
+[[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law]]'s
+object; the two-log floor supplies the theorem-level rate its fence asks
+for (log2 m ≥ g/(C·log d) − O(1) at p = 2).
+
+**The boundary of the species (what it cannot see).** Baker-type
+statements repel exponentially small forms only: an order-one gap at
+conductor scale (the stage-end congruence read directly at 2^N) is
+invisible to every tool of this family — direct linear-forms attacks on
+the stage-end gap are dead at any fidelity, and value-side routes must
+enter through the S-unit rung conductors instead. The isolated
+remainder for the door's obligation: the Λ = 0 branch lands in
+[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+dead terrain (tier 0 per the ledger); the band-wide many-term branch
+restates the obligation as a p-adic many-log problem whose missing
+ingredient is a constant polynomial in the reset count — the named open
+question this lead points at.
+
+**What would sharpen this.** A theorem-level many-log constant
+polynomial in the number of terms at p = 3 (the open question above); or
+the pre-registered finite check of the two-log floor on the f = 1
+family (exhaustive window scan against the lifting-the-exponent plant
+list, with a Poisson count control), which would convert the
+instantiation from quoted to exhibited.
