@@ -7,11 +7,17 @@ growth rate decides whether that can fail:
 
     run of all 1s  -> rate phi   = 1.618... < 2   (G) eventually FAILS
     run of all 2s  -> rate 1+r2  = 2.414... > 2   (G) is free
-    threshold rate 2 needs average digit 3/2.
+    threshold rate 2: the exact object is the CONTINUANT (Perron root of
+    the run's transfer product), not the digit average — the periodic word
+    (2,2,1,2,1,2,1) averages 11/7 > 3/2 yet its Perron root 127.008 < 2^7
+    fails (G) (2.10 witness, average_threshold_obstruction). One direction
+    IS a theorem: average <= 3/2 always fails (G) (the norm bound,
+    evidence/depth_free/norm_bound_check.py).
 
-So the residue is not "no long {1,2}-run"; it is "no long run whose digits
-average below 3/2".  This script measures both on the certified digits and
-reports the (G) margin actually achieved.
+So the residue is not "no long {1,2}-run", and not an average threshold;
+it is the demand-set/geometric-gap form (demand_set.md,
+hr_geometric_gap.md). This script's MEASURED role on the certified digits
+is unchanged; it reports the (G) margin actually achieved.
 """
 from __future__ import annotations
 import json
