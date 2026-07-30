@@ -53,29 +53,37 @@ data, not findings.
 
 ## Independence
 
-- **Committed-clean/no-merge state:** the printed `git status` contained no
-  modified tracked file, `MERGE_HEAD`, or conflict marker; it listed only this
-  vehicle's pre-first-commit seed directory. The printed
-  `git log --merges main.collatz.research..HEAD` was empty.
+- **Committed-clean/no-merge state:** at PREPARE the printed `git status`
+  contained no modified tracked file, `MERGE_HEAD`, or conflict marker and
+  listed only this vehicle's pre-first-commit seed directory.  At filing,
+  after checkpointing the dossier, `git status --porcelain=v1` printed
+  nothing.  Both times
+  `git log --merges main.collatz.research..HEAD` printed nothing.
 - **Invariant merge-base:** `git merge-base HEAD main.collatz.research` printed
   `cfc37e3c8924eb6e78bffca9d633a8fa09be3c10`, identical to the first recorded
-  value in `memory/merge_base.md`.
+  value in `memory/merge_base.md`, even though the parent tip at filing was
+  `44df22cd23c45e16d30051fb45a7cb5b8b16f003`.
 - **Resolving pin:** `git cat-file -t
   cfc37e3c8924eb6e78bffca9d633a8fa09be3c10` printed `commit`.
 - **Archived artifact:** bounded `git archive <pin> <path> | tar -x` commands
   produced 41 files; the printed inventory and SHA-256 sweep included every
   retained file, including `three_twist.py`, `sigma_itinerary.json`, Lot B's
   `run.log`, Lot C's `prune_census.json`, and Lot E's complete
-  `evidence/output/` tree.
+  `evidence/output/` tree.  The filing-time fresh extraction's inventory hash
+  was
+  `0bbef4085def345057be8e8e961489ea2ebb45efa4fa5e94077e25e96a1afdc4`.
 - **Subscriptions:** `fractal radio subs --json` printed `[]`; nothing was
-  unsubscribed because no row existed, and no subscription was created.
-- **Inbox arrivals:** sealed metadata listings printed `0 unread (0 total)`.
-  There are no UUIDs to log and no message body was opened.
+  unsubscribed because no row existed, and no subscription was created.  The
+  filing-time rerun also printed `[]`.
+- **Inbox arrivals:** PREPARE and filing-time sealed metadata listings printed
+  `0 unread (0 total)` and `[]` under `--all`.  There are no UUIDs to log and
+  no message body was opened.
 - **Structural separation:** this vehicle did not author, build on, or receive
   a route summary for any package; it spawned no child and made no merge.
-
-These facts are re-run once more at filing time below; any changed value
-supersedes this provisional recording.
+- **Live dependency surface:** the filing-time parent-branch
+  `math/lemmas.md` bytes had SHA-256
+  `257e8fde4c020b0baa392eb0afa1a75e69e1b7762ed5f9c17b19b89f65d20c56`;
+  every tier cited in parts (e) below was re-read from those bytes.
 
 ## Lot A claim TRANSPORT — (a)–(e)
 
