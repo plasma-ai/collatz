@@ -46,3 +46,28 @@ arrivals to log at iteration 1. Seal intact: nothing opened, nothing replied.
 
 **Seed integrity.** `grep -rn '{{' <node>/steps/` printed nothing (exit 1) —
 no unfilled commissioning slots.
+
+## Iteration 2 (30.2)
+
+1. **Committed-clean / no-merge.** `git status`: "nothing to commit, working
+   tree clean" (the node seed directory is committed since 30.1's COMMIT).
+   `git rev-parse -q --verify MERGE_HEAD` → exit 1 (no MERGE_HEAD).
+   `git log --merges main.collatz.g2p..HEAD` printed nothing. Conflict-marker
+   grep over the tree: the only `<<<<<<<` hit is the instructional line in
+   `wiki/math_authoring.md:69` (documentation text, not a marker).
+2. **Base unmoved.** `git merge-base HEAD main.collatz.g2p` =
+   `dc7eab8c759a9aad567565a1301e03056373abae` — literal-identical to the
+   iteration-1 recorded hash. No drift.
+3. **Seed pins resolve.** `git cat-file -e f372071c8d662b6387106d16d5453362d52dcf81`
+   → exit 0; `git cat-file -e dc7eab8c759a9aad567565a1301e03056373abae` →
+   exit 0. Artifact reads continue from the 30.1 `git archive dc7eab8c...`
+   extraction under `$NODE_DIR/tmp/frozen/`; any lot tree not yet extracted is
+   pulled by a fresh `git archive dc7eab8c...`, never from a working tree.
+4. **Subscription table EMPTY.** `fractal radio subs` printed the header row
+   only — zero subscriptions.
+
+**Inbox UUID log.** `fractal radio messages`: `0 unread (0 total)` — no
+arrivals to log at iteration 2. Seal intact: nothing opened, nothing replied.
+
+**Seed integrity.** `grep -rn '{{' <node>/steps/` printed nothing (exit 1) —
+no unfilled commissioning slots.

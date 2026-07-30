@@ -3,11 +3,12 @@
 - **Verify vehicle:** `main.collatz.g2p.verify_g2p_pool2`
 - **Frozen author branch:** `main.collatz.g2p`
 - **Pinned commit:** `dc7eab8c759a9aad567565a1301e03056373abae`
-- **Batch order:** L565, L566, L567, L568, L582. Each earlier claim is
-  adjudicated before any later claim could consume it. In particular, later
-  references to L568 must be classified as target naming or as a substantive
-  batch-internal premise when their lots are reached; no such reference is
-  silently treated as passing.
+- **Verification order:** L565, L582, L568, L567, then L566. This differs
+  from lot-number order so that the coset target L568 is adjudicated before
+  the two target-map rows that name it. Every reference to another lot is
+  still classified as target naming or as a substantive batch-internal
+  premise; no such reference is silently treated as passing, and there is no
+  citation cycle.
 - **Frozen-byte read method:** `git archive` from the pin into node scratch,
   never a working tree.
 - **Repository-rooted frozen paths read for Lot 1:**
@@ -36,11 +37,31 @@
   - `math/wall/wallb/d1/L260_schedule_rigidity/` — `_index.md`, `_proof.md`,
     and both evidence code trees. L260(T1) is cited at tier 2 and is not a
     verify target.
+- **Repository-rooted frozen paths read for Lot 4:**
+  - `math/g2_divergence/L568_coset_minimum_reduction/` — `_index.md`,
+    `evidence/_index.md`, and `evidence/main.py`; its `doors/` and `leads/`
+    were read only as non-target context;
+  - `math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md`,
+    the sole declared corpus dependency;
+  - predecessor/context cards under
+    `math/g2_divergence/L419_coset_minimum_reduction/`, used only to locate
+    the provenance and finite pins that the target statement names.
+- **Repository-rooted frozen paths read for Lot 3:**
+  - `math/g2_divergence/L567_deep_funnel_identification/_index.md`;
+  - dependency cards
+    `math/g2_divergence/L543_depth_mantissa_factorization/_index.md`,
+    `math/g2_divergence/L544_deep_funnel_single_inequality/_index.md`,
+    `math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md`,
+    `math/g2_divergence/L548_pointwise_strata_floor_repair/_index.md`, and
+    `math/g2_divergence/L568_coset_minimum_reduction/_index.md`;
+  - `math/wall/wallb/connector/L402_am3_arrival_lock/` — `_index.md` and
+    its evidence card/code. This missing context root was separately
+    extracted by `git archive` from the same pin before it was read.
 - **Frozen support tree read by evidence:** `tools/`, archived separately
   from the same pin and injected through `PYTHONPATH`; no editable install
   supplied corpus code to a frozen evidence run.
-- **Other frozen lot roots, not yet adjudicated:** the L566, L567, and L568
-  roots named in the frozen-artifact block of `NODE.md`.
+- **Other frozen lot root, not yet adjudicated:** the L566 root named in the
+  frozen-artifact block of `NODE.md`.
 
 ## Lot 1 (L565) — restatement
 
@@ -268,51 +289,392 @@ PENDING.
 
 ## Lot 3 (L567) — restatement
 
-PENDING.
+In the shortcut-\(T\), plus-lane convention, L567 claims that three named
+residuals are one and the same object: the unbounded-depth CARRY residual, the
+3-adic kernel's pointwise gap, and L568's windowed coset-minimum target. It
+offers three mechanisms as witnesses: a 2-adic depth–mantissa factorization,
+3-adic arrival canonicalization, and a density/complexity inequality. It adds
+the L545 pricing claim that aggregate Fourier, moment, and completion methods
+cannot reach the pointwise target, then concludes that one increment on L568
+advances all three programs.
+
+The rider sharply limits the only in-tree tier-1 identity. L548 identifies the
+\(f=1\) kernel object with a coset-segment minimum modulo \(3^{2k_1}\), while
+L568 concerns S-unit conductors \(|2^A-3^K|\). L567 states that no transport
+or index-3 descent between those families exists and calls the alleged weld
+only “residual NAMING,” not an identity. Thus the frozen surface simultaneously
+claims a one-object identification and records its missing identity weld.
 
 ## Lot 3 (L567) — checklist
 
-PENDING.
+Canonical modes:
+
+1. **“Almost all” upgraded to “all” — not applicable as a literal
+   almost-everywhere argument.** The universal-tail defect comes from an
+   unwarranted canonicalization import, not an “almost all” premise.
+2. **Induction presupposing termination — not applicable.** No terminating
+   Collatz induction is displayed.
+3. **Probabilistic or averaging heuristic presented as proof — fails at the
+   identification step.** A density demand \(1/(a+1)\), available-mass
+   comparison \(3/(5a^3)\), and aggregate-pricing statements constrain
+   possible methods; they do not prove a bijection or equality among three
+   residual objects. L567 supplies no additional implication.
+4. **Circular use of a Collatz-equivalent statement — not applicable.** The
+   claim is a target map and does not assert the missing target bound.
+5. **Exceptional sets dropped from density arguments — does not fail on the
+   cited definition.** L543 defines “supply is dead” as *at most one*
+   realizer per pinned demand and block, not zero. L567's shorthand is
+   dangerous in isolation, but its explicit L543 citation preserves that
+   sporadic singleton; no density exception is needed for the adverse
+   identity finding.
+6. **2-adic conjugacy misuse — fails.** The exact 2-adic pair
+   factorization, a separately asserted 3-adic canonicalization, and a
+   density inequality do not entail that their global residuals are one
+   coset family. The missing conductor weld is precisely the required
+   cross-system entailment.
+7. **Finite verification beyond base-case coverage — fails through L402.**
+   L402's in-tree evidence checks only word determination on bounded starts
+   and lengths. Its canonicalization, 100%-tail, and typing clauses are
+   adopted from an external source. L567 consumes those clauses as a
+   universal witness.
+8. **Relaxed or averaged convergence standing in for an actual orbit — not
+   applicable as a convergence theorem.** The density objects are misused as
+   identification evidence, addressed in item 3, but no averaged dynamical
+   convergence is itself asserted.
+
+Named patterns:
+
+1. **Model-class transport instead of entailment — fails.** Three mechanisms
+   are said to point toward the same target type, and mechanism-level
+   distinctness is then used to earn “ONE object.” Targeting the same model
+   class is not an identity theorem; an explicit map in both directions is
+   absent.
+2. **Uniformity over an infinite family from finitely many instances —
+   fails.** The only local L402 computation covers fixed bounded start/length
+   ranges and clause (i), while L567 uses the unbounded canonical tail and
+   global typing from clauses (ii)–(iv).
+3. **Consequence sentences are claim surfaces — fails.** “One increment
+   advances” all three lanes and “do not fund the same lane twice” follow
+   only if the advertised identity is already proved. The rider says the
+   L548-to-L568 identity is not proved.
+4. **Sequence quantifiers carry inventory bounds — fails.** “Unbounded-scale
+   germ revisits” and “the infinite tail of any hypothetical deep-horn orbit”
+   are promoted into one global residual without a stated inventory map
+   joining the L543 pair schedules, L402 word classes, and L568 conductor
+   windows.
+5. **Reproducibility notes are claims — fails.** L567 has no evidence leg of
+   its own. Its “How to verify” section says mechanism-level independence is
+   checked by reading and explicitly says the page carries no independent
+   proof of the quantitative imports. Reading provenance is not a
+   reproduction of the identity.
+6. **Verdict words spelled in full — not applicable to the frozen
+   mathematical statement.** This report uses the mandated full word in the
+   verdict section.
+7. **Certified-bracket functions fail loudly — not applicable.** No capped
+   numerical enclosure is part of L567's own absent evidence.
+8. **A harness leg with no failing input is decoration — not applicable to
+   an author leg, because there is none.** The verifier leg has a real mutant:
+   changing the predicted valuation at \((1,3)\) is detected. The absence of
+   a claim leg is handled by the evidence-coverage discipline.
+
+Under the pointed-elsewhere disciplines, no orbit-ensemble significance
+calculation is used, so dedupe-before-testing is not a separate issue. The
+evidence-tests-its-own-clauses rule fails directly: L567 has no `evidence/`
+tree, yet its central identity and consequence are theorem-surface clauses.
 
 ## Lot 3 (L567) — weakest steps
 
-PENDING.
+1. **Depth–mantissa factorization re-derived.** Write
+   \(x+1=2^dm\) and \(x'+1=2^{d'}m'\), with \(m,m'\) odd. If
+   \(d<d'\), then
+   \(x-x'=2^d(m-2^{d'-d}m')\) has odd bracket, hence valuation \(d\);
+   the other unequal-depth case is symmetric. If \(d=d'\), the valuation is
+   \(d+v_2(m-m')\). The congruence-expulsion clause follows immediately.
+   The independent harness checked all 523,776 distinct positive odd pairs
+   through 2047 and every 344,405 nonvacuous expulsion scale.
+2. **The conductor rider re-derived.** Suppose
+   \(3^{2k}=|2^A-3^K|\), \(k\ge1\), with nonnegative \(A,K\). If
+   \(K\ge1\), reduction modulo \(3\) would force \(3\mid2^A\), impossible.
+   Thus \(K=0\) and \(2^A-1=3^{2k}\). The cases \(A=0,1,2\) are immediate;
+   for \(A\ge3\), the two sides are respectively \(7\) and \(1\bmod8\), a
+   contradiction. Moreover LTE gives
+   \(v_3(2^{2\cdot3^r}-1)=v_3(4^{3^r}-1)=r+1\); starting from order \(2\)
+   modulo \(3\), this yields
+   \(\operatorname{ord}_{3^{2k}}(2)=2\cdot3^{2k-1}\). Therefore the order
+   of \(8=2^3\) is one third as large, so
+   \([\langle2\rangle:\langle8\rangle]=3\). Direct enumeration confirmed the
+   index for \(k=1,\ldots,5\), and an independent finite search found no
+   S-unit collision in 104,661 \((A,K)\) cells with \(k\le60\).
+3. **The claimed identity cannot be re-derived.** L548 stops at the
+   power-of-three conductor and explicitly says no S-unit weld is asserted.
+   L567's own statement repeats that the weld is only naming and that a new
+   conductor-transport or subgroup-descent claim is required. No combination
+   of the valid factorization and rider arithmetic supplies that missing
+   map.
 
 ## Lot 3 (L567) — strongest attack
 
-PENDING.
+The strongest attack is the internal contradiction exhibited in
+`tmp/execute/l567_statement_warrant_attack.txt`. The IDENTIFICATION clause
+says the three residuals “are ONE object” (`_index.md:24-28`). In the same
+statement, the rider says the funnel weld to L568 is “only as residual NAMING
+under L548, not as an identity with L568's S-unit-conductor family” and that
+the missing transport/descent must be a new claim (`_index.md:59-70`). The
+card then lists `identity_weld` as an open door and repeats that the bridge is
+not filed (`_index.md:89-94`, `142-146`). The two readings cannot both support
+the theorem-surface consequence: naming analogous targets is not their
+identity.
+
+The provenance audit independently lands. L567 uses L402's canonicalization,
+100%-tail, and typing clauses, but L402 says only clause (i) is checked in-tree
+and clauses (ii)–(iv) are adopted at source standing. L567 uses L545's exact
+kernel pseudorandomness, counting law, and route closures, but L545 says only
+its decimal bracket is checked and those objects are not even defined in the
+corpus. L544 similarly fences its key objects as undefined source vocabulary.
+
+The structurally disjoint harness `harness/l567/verify_l567.py` attacks the
+executable core without author code. It exhausts the L543 factorization,
+searches the stated conductor obstruction in a bounded exact box, directly
+enumerates \(\langle2\rangle\) and \(\langle8\rangle\), and confirms that the
+125-byte arithmetic-rider sentence is byte-identical on L566 and L567. All
+checks and the mutant detector passed. These successes validate the rider's
+*obstruction*; they cannot turn that obstruction into the absent weld.
 
 ## Lot 3 (L567) — dependency check
 
-PENDING.
+At verdict filing I reread the live parent ledger by
+`git show main.collatz.g2p:math/lemmas.md`; the snapshot is
+`tmp/execute/live_ledger_at_l567_verdict.md`.
+
+- L402, L543, L544, and L545 are each `status: proved`, tier 0, with no stale
+  mark. L567 expressly says they are consumed, and its identification uses
+  their substantive canonicalization, factorization, density, and pricing
+  clauses.
+- L548 is `status: proved`, tier 1, with no stale mark. Its exact scope,
+  however, is the \(f=1\) power-of-three-conductor identity; it affirmatively
+  supplies no weld to L568.
+- L568 is tier 0 in the live ledger and was adjudicated first in this batch.
+  Its verdict above is adverse because its recursive offset-windowed family
+  is not established.
+
+Dual reading of L568 does not change the result. If L568 is only the
+identification target/terminology, it is exempt from contract (e), but the
+four explicitly consumed tier-0 witness rows already fail (e). If L567 needs
+L568's recursive family as a substantive premise for “ONE object,” then the
+batch-internal rule also fails because L568 did not pass. There is no citation
+cycle: L568's statement does not consume L567, and L568 was checked before
+L567.
 
 ## Lot 3 (L567) — verdict
 
-PENDING.
+**refuted-as-stated.** The claim asserts a one-object identity while its own
+rider and open door say the essential L548-to-L568 weld is naming only and
+does not exist. Its universal canonicalization and pricing witnesses also
+come from explicitly consumed tier-0 rows, so contract (e) fails independently.
+The valid depth–mantissa and conductor-obstruction arithmetic does not repair
+the missing map. This report earns and asserts no tier.
 
 ## Lot 4 (L568) — restatement
 
-PENDING.
+In the \(T\) plus \(3n-1\)-twin convention, L568 starts with an elementary
+arithmetic object. For odd \(D\), a unit \(b\bmod D\) determines the
+\(\langle2\rangle\)-coset \(C=b\langle2\rangle\), with least positive
+representative \(m(C)\). It asserts exact identities between the periodic
+2-adic digits of \(-b/D\), zero runs, \(m(C)\), the negated coset, and the
+subgroup test \(-1\in\langle2\rangle\).
+
+The claim then makes a much stronger target-map assertion: every named hover,
+corner, locked-wall, periodic-kernel, and twin geometry is *exactly and
+bidirectionally* an offset-windowed small-representative event for one
+recursively generated family at conductors
+\(D=|2^A-3^K|\). It states a hover-coset transport form, eight checked
+transitions, nine exact full-period minima, a least-chain-head consequence,
+and four finite “shape uniqueness” pins. It explicitly does **not** assert a
+lower bound for a windowed minimum; the advertised result is the reduction to
+that missing object, not the missing bound.
 
 ## Lot 4 (L568) — checklist
 
-PENDING.
+Canonical modes:
+
+1. **“Almost all” upgraded to “all” — not applicable as that literal
+   move.** No almost-everywhere theorem is quoted. The nearby defect is a
+   finite-to-family and full-period-to-windowed jump, checked separately
+   below.
+2. **Induction presupposing termination — not applicable.** Neither the
+   elementary identities nor the stated reduction uses a termination
+   induction.
+3. **Probabilistic or averaging heuristic presented as proof — fails on the
+   shape consequence.** The statement promotes the survival of a
+   chain-deduped pooled null, after a raw iid/Poisson null fails on 13 of 64
+   conductors, into part of “the unique surviving statement shape.” No
+   theorem or target evidence turns that calibration experiment into
+   uniqueness.
+4. **Circular use of a Collatz-equivalent statement — not applicable.** L568
+   does not purport to prove the missing coset bound or a Collatz kill.
+5. **Exceptional sets dropped from a density argument — not applicable.**
+   No density conclusion is used as the elementary identity proof.
+6. **2-adic conjugacy misuse — fails at the composed seam.** The periodic
+   rational-digit identities are valid, but they do not by themselves
+   identify integer-orbit locked blocks with offset windows. The card itself
+   says the transport law is full-period while the wall object is
+   offset-windowed, the scope fences do not overlap, and the connecting
+   corollary is unwritten. Thus a true rational 2-adic model is being used
+   beyond the proved integer/offset entailment.
+7. **Finite verification cited beyond base-case coverage — fails.** The
+   statement lists 299 blocks, eight rung pairs, nine rungs, 64 conductors,
+   and four demonstration conductors, then concludes that one recursively
+   generated family is the exact bidirectional target and that its displayed
+   shape is unique. The finite qualifications do not establish those
+   family-wide/composed conclusions.
+8. **Relaxed or averaged convergence standing in for an actual orbit — not
+   applicable as a convergence claim.** The pooled-null language is a
+   calibration, not a proof that an averaged process converges; its improper
+   use is the shape-uniqueness consequence in items 3 and 7.
+
+Named patterns:
+
+1. **Model-class transport instead of entailment — not applicable in its
+   axiom-extension form.** The relevant missing entailment is instead the
+   explicit full-period-to-offset transport seam.
+2. **Uniformity over an infinite family from finitely many instances —
+   fails.** Eight consecutive transitions and nine minima are evidence about
+   those rungs only. No recurrence theorem in the target evidence yields the
+   asserted recursive-domain family.
+3. **Consequence sentences are claim surfaces — fails.** “So the family is
+   attackable on least chain heads only” is stronger than the proved divisor
+   lemma, unless “attackable” and the chain reduction are defined and proved.
+   Likewise, the finite null/collapse witnesses do not entail “the unique
+   surviving statement shape.”
+4. **Sequence quantifiers carry inventory bounds — fails.** The statement
+   does not define the rung inventory or the exponent in
+   \(\pm3^b(D_{k-1})^{-1}\langle2\rangle\). Its opening \(b\) is an arbitrary
+   unit, while the contextual source uses a rung-dependent exponent \(b_k\).
+   Thus the recursive-family quantifier is not well-formed on the claim
+   surface without importing source-only vocabulary.
+5. **Reproducibility notes are claims — fails twice.** There is no target
+   evidence leg for the reduction, transport law, nine-rung minima, 299-block
+   identity, 13/64 statistic, or \((149,94)\) first-failure assertion. In
+   addition, `evidence/_index.md` says every verdict uses exact integers,
+   while `evidence/main.py:137` decides a conjunct with
+   `int(math.log2(d_mod / m_c))`. The adjacent exact bracket prevents that
+   float from creating a false positive for the tested formula, but the
+   reproducibility claim itself is false.
+6. **Verdict words spelled in full — not applicable to the frozen
+   mathematical statement.** This report uses the mandated full word in the
+   verdict section.
+7. **Certified-bracket functions fail loudly — not applicable.** The author
+   leg has no capped enclosure routine. Its exact integer bracket is
+   independently reproduced without floating point.
+8. **A harness leg with no failing input is decoration — passes for the
+   elementary layer only.** Both the author and independent legs can fail on
+   bad identities; the independent negative control flips a digit at
+   \((D,b)=(7,1)\) and is detected. The problem is absent legs for the
+   composed clauses, not tautology in the identity leg.
+
+Under the two pointed-elsewhere disciplines: no orbit-ensemble significance
+claim is accepted without the dedupe-before-testing rule; the target does say
+“chain-deduped,” but supplies no reproducible statistical leg, so no
+significance conclusion is credited. More decisively, the
+evidence-tests-its-own-clauses rule fails: the frozen evidence page expressly
+excludes the reduction, transport law, nine-rung minima, and every windowed
+constant from what `main.py` checks.
 
 ## Lot 4 (L568) — weakest steps
 
-PENDING.
+1. **Elementary run/minimum identities re-derived.** Ordinary binary long
+   division of \((D-b)/D\) gives a purely periodic word. Complementing it
+   gives the real period of \(b/D\), and reversing the period changes forward
+   powers of \(2\) to inverse powers, yielding the least-significant-first
+   2-adic digits of \(-b/D\). At offset \(t\), the state is the representative
+   of \(b2^{-t}\bmod D\); a zero digit halves an even representative, so a
+   maximal zero block has length \(v_2(b_t)\). Since the coset minimum is odd,
+   its successive doublings remain below \(D\) for exactly
+   \(\lfloor\log_2(D/m(C))\rfloor\) steps, proving the full-period maximum.
+   The independent harness verifies the actual run-closing witness sets, not
+   merely equal counts.
+2. **Sieve lemma re-derived, but its prose consequence does not follow
+   formally.** If a nonprincipal coset minimum \(m\) had a divisor
+   \(d>1\) lying in \(\langle2\rangle\), then \(d\) is a unit modulo \(D\)
+   and \(m/d\equiv m d^{-1}\pmod D\) would be a smaller positive element of
+   the same coset, contradiction. This proves the stated divisor property.
+   It does not define or prove that every remaining search may be restricted
+   “only” to least chain heads.
+3. **The load-bearing offset weld cannot be re-derived.** The statement needs
+   a bidirectional map from every named residual geometry to offset-windowed
+   events in the ladder family. The target supplies neither definitions nor
+   a proof of this map. Its standing paragraph says the relevant scopes “do
+   not yet overlap cleanly,” and its roadmap says the
+   full-period-to-windowed transport corollary is “unwritten.” That is exactly
+   the implication the REDUCTION clause requires.
 
 ## Lot 4 (L568) — strongest attack
 
-PENDING.
+The strongest attack is an exhibited statement-versus-warrant contradiction,
+preserved in `tmp/execute/l568_statement_warrant_attack.txt`.
+
+The frozen statement (`_index.md:24-35`) says every named residual geometry
+“is exactly and bidirectionally” an offset-windowed event for one recursive
+family. It also asserts the transport and nine exact minima
+(`_index.md:47-53`). The frozen evidence page, however, says its leg certifies
+*exactly* the elementary identities and that “the residual-geometry reduction,
+the transport law, [and] the nine-rung minima” remain unverified
+(`evidence/_index.md:31-37`). The target card then acknowledges that the
+full-period and offset-window scopes do not overlap
+(`_index.md:171-181`) and calls their connecting corollary unwritten
+(`_index.md:208-210`). This attack lands: an openly unwritten implication is
+load-bearing for the theorem statement.
+
+I separately tried to falsify the portion that *is* executable. The author
+quick and full runs each printed eight passing checks. The disjoint harness
+`harness/l568/verify_l568.py` uses real binary long division plus
+complement/reversal and forward doubling, rather than the author's
+inverse-halving recurrence. It exhaustively checked all 13,230 unit pairs for
+odd \(3\le D\le255\), then the two signs at \(D=5,13,7153,5077565\).
+It checked 2,002,280 digits across the largest rung's two signs, exact closer
+witness sets, the sign split, and the sieve; all printed checks passed. It
+also independently found \(m=1\) on the plus \((19,12)\) coset, confirming
+the principal-coset pin. The negative control was detected. Thus no
+counterexample was found to the elementary layer; this makes the absent
+composition, rather than a small arithmetic bug, the precise failure.
 
 ## Lot 4 (L568) — dependency check
 
-PENDING.
+At verdict filing, I read the live ledger from the parent branch's committed
+bytes with `git show main.collatz.g2p:math/lemmas.md`; the snapshot is
+`tmp/execute/live_ledger_at_l568_verdict.md`.
+
+- L545 is `status: proved`, tier 0, with no stale mark. L568's frontmatter
+  declares `depends_on: [L545]`, and the statement twice says L545 is
+  “consumed.”
+- Source-registry ids L385, L406, L408, L409, and L410 have no claim-ledger
+  rows. They are the named warrants for REDUCTION, BOTH PRIMES, RECURSIVE
+  DOMAIN, and SHAPE UNIQUENESS.
+- L568 itself is `status: proved`, tier 0; that is the audited target, not a
+  premise.
+
+Dual reading:
+
+1. **Consumed-premise reading:** contract (e) fails outright because L545 is
+   below tier 1, and the other load-bearing source rows are absent from the
+   ledger.
+2. **Provenance-only/bundled-assertion reading:** treating those names as mere
+   provenance makes L568 responsible for proving the clauses itself. Its only
+   evidence explicitly excludes them, and the card admits the crucial
+   full-period-to-offset implication is unwritten. The claim therefore still
+   fails independently of dependency classification.
+
+L567 and L566 are mentioned only in non-statement significance prose and are
+not used to prove L568, so there is no batch-internal dependency or cycle.
 
 ## Lot 4 (L568) — verdict
 
-PENDING.
+**refuted-as-stated.** The elementary coset identities survived a
+structurally disjoint exact-arithmetic attack, but the theorem's central
+bidirectional offset-windowed reduction has an explicitly unwritten transport
+corollary, multiple asserted clauses have no evidence leg, and the sole
+declared corpus dependency is tier 0. The finite shape pins do not repair any
+of those failures. This report earns and asserts no tier.
 
 ## Lot 5 (L582) — restatement
 
@@ -537,6 +899,19 @@ commissioner-adoption decision. This report earns and asserts no tier.
    There are no UUIDs to log and no message body was opened.
    At verdict filing, the subscription and inbox metadata commands again
    printed `[]` and `[]`, respectively.
+7. **Second PREPARE isolation pass.** Before this verdict pass,
+   `git status` was committed-clean; `MERGE_HEAD` did not resolve;
+   `git log --merges main.collatz.g2p..HEAD` printed nothing; and the sole
+   conflict-marker grep hit was instructional prose in
+   `wiki/math_authoring.md`. The merge base remained literal
+   `dc7eab8c759a9aad567565a1301e03056373abae`, unchanged from the first
+   pass. Both the seed pin
+   `f372071c8d662b6387106d16d5453362d52dcf81` and the artifact pin
+   `dc7eab8c759a9aad567565a1301e03056373abae` resolved. Artifact reads
+   continued from the `git archive` extraction, never a working tree.
+   `fractal radio subs` printed an empty table, and inbox metadata printed
+   zero messages; there are no second-pass UUIDs to log and no body was
+   opened.
 
 ## Harness index
 
@@ -576,3 +951,34 @@ commissioner-adoption decision. This report earns and asserts no tier.
   `(cd "$NODE_DIR/tmp/frozen/math/g2_divergence/div/L582_finite_word_convergent_completion/evidence" && "$NODE_DIR/tmp/venv/bin/python" main.py)`.
   It printed 502/502 words and the \(O=3039\) order certificate, then exited
   0. It does not test D3/pd preservation.
+- **Independent L568 identity attack:**
+  `harness/l568/verify_l568.py`. Exact full rerun:
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python .fractal/main.collatz.g2p.verify_g2p_pool2/harness/l568/verify_l568.py --max-d 255 --full`.
+  It printed an exhaustive 13,230-unit-pair small-conductor sweep plus both
+  signs at the four selected S-unit conductors, including period 1,001,140
+  at \(D=5077565\), and exited 0. It uses Python integers only:
+  long division, forward doubling, exact divisor enumeration, and
+  shift-based logarithmic floors; no floats or author code.
+- **L568 negative control:** rerun the same script with
+  `--max-d 255 --negative-control` (omit `--full`). It corrupts one
+  long-division digit at \((D,b)=(7,1)\), printed the detected
+  long-division/parity disagreement, and exited 0 because detection is the
+  expected control result.
+- **Frozen L568 author evidence:** set
+  `NODE_DIR="$(pwd)/.fractal/main.collatz.g2p.verify_g2p_pool2"` and run
+  `(cd "$NODE_DIR/tmp/frozen/math/g2_divergence/L568_coset_minimum_reduction/evidence" && PYTHONPATH="$NODE_DIR/tmp/frozen/tools" "$NODE_DIR/tmp/venv/bin/python" main.py --quick)`,
+  then rerun without `--quick`. Both modes printed eight passing checks and
+  exited 0. Its advertised exact-integer discipline is contradicted by
+  `main.py:137`'s float `math.log2` conjunct; the exact adjacent bracket
+  keeps that defect from causing a false positive on the tested identity.
+- **Independent L567 factorization/rider attack:**
+  `harness/l567/verify_l567.py`. Exact rerun:
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python .fractal/main.collatz.g2p.verify_g2p_pool2/harness/l567/verify_l567.py --root .fractal/main.collatz.g2p.verify_g2p_pool2/tmp/frozen --max-x 2047 --max-A 400 --max-K 260 --max-k 60 --subgroup-k 5`.
+  It printed 523,776 checked odd pairs, 344,405 nonvacuous expulsion
+  scales, 104,661 S-unit search cells, five direct subgroup-index rows, and
+  a 125-byte L566/L567 rider match; exit 0. It imports no author code and
+  uses Python integers only.
+- **L567 negative control:** rerun the same command with
+  `--negative-control`. It adds one to the predicted valuation at
+  \((x,x')=(1,3)\), printed the resulting \(1\ne2\) detection, and exited 0
+  because detection is the expected control result.
