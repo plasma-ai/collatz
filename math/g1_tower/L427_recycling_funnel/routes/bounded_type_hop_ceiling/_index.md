@@ -71,14 +71,29 @@ counting law with tiny constants, independent of Leg 1's import.
 
 ## Evidence and corrections (exact integers, inlined)
 
-- Pure-3-power types (`m = 3^σ, m' = 3^τ`) die from the in-corpus
-  tier-1 row alone: Rhin's certified bound
-  ([[g1_tower/L328_rhin87_effective_measure/_index|L328]]) gives
-  `D·ln3 <= ln(2^g − 1) + 13.3·ln(⌈L3·D⌉ + g + 1)`, failing for all
-  `D >= 55` at `g = 1`. Exhaustive census of `3^D + 2^g − 1 = 2^k·3^τ`
-  over `g <= 6, D <= 200`: exactly
+- Pure-3-power types (`m = 3^σ, m' = 3^τ`) die from certified
+  linear-form measures alone, by either of two displays with their
+  sources kept honest: Rhin's raw Proposition
+  `|u0 + u1·ln2 + u2·ln3| >= H^{−13.3}` — the shelf primary
+  `math/library/diophantine/linear_forms/rhin_1987_pade_effective_measures.pdf`;
+  the raw form is provenance on
+  [[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s page, not its
+  claim statement, and past `D ≈ 163` (certified between 55 and 300) the
+  raw display exceeds what the EIM statement licenses — gives
+  `D·ln3 <= ln(2^g − 1) + 13.3·ln(⌈L3·D⌉ + g + 1)`, certified to fail
+  for all `55 <= D <= 3000` at `g = 1` with the monotone tail closing
+  the rest; the EIM(14.3, 360, 1)-licensed display
+  `D·ln3 <= τ·ln3 + ln(2^g − 1) + 13.3·ln D + ln(360/ln2)` consumes
+  L328's statement as printed and kills the `g = 1` face for all
+  `D >= 54` (54 and 55 certified by brackets; the monotone gap
+  `ln3 − 13.3/D > 0` for `D >= 13` closes the tail). Exhaustive census
+  of `3^D + 2^g − 1 = 2^k·3^τ` over `g <= 6, D <= 200` **with the
+  hop-realizable gap `g = v_2(3^D − 1)`**: exactly
   `(D,g,k,τ) ∈ {(1,1,2,0), (2,3,4,0), (4,4,5,1)}` — no `g = 1` row with
-  `D >= 55`, as displayed. CORRECTION carried: the `2^N − 1` skeleton
+  `D >= 55`. The forcing qualifier is load-bearing: unforced (free
+  `g <= 6`) the same box has nine solutions, the six extras all
+  violating it (e.g. `3^4 + 2^6 − 1 = 144 = 2^4·3^2`). CORRECTION
+  carried: the `2^N − 1` skeleton
   DOES enter this family at `N = 1, 2, 4` (e.g. `3^4 + 2^4 − 1 =
   2^5·3`), so "the skeleton never enters" is false as a control and must
   not ride the mint's evidence.
@@ -106,9 +121,11 @@ carry — the `+1`'s sign-site — is precisely what forbids a third long
 run. Each long run is priced by one leg of the delivered import row
 ([[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row]]):
 
-- **ones-run (archimedean):** the telescope gives
-  `0 < d·ln3 + ln(m̃/m̃') − (d'+g)·ln2 = ln f < 2^g/(3^d·m)`, against the
-  row's (A.4) Matveev lower bound with height `H <= ln M`-scale;
+- **ones-run (archimedean):** the hop factor gives
+  `0 < (d'+g)·ln2 − d·ln3 + ln(m̃'/m̃) = ln f < (2^g − 1)/(3^d·m)` —
+  exact sign certificate `2^{d'+g}·m̃' − 3^d·m̃ > 0` identically, since
+  `f = 1 + (2^g − 1)/(3^d·m) > 1` — against the row's (A.4) Matveev
+  lower bound on `|Λ| = ln f` with height `H <= ln M`-scale;
 - **zero-run (2-adic):** `g = v_2(3^d·m − 1)` against the row's
   (C.1)–(C.3) Bugeaud–Laurent cap (`~228.5·ln H_m·max{10, ln(d/ln H_m) +
   0.034}²`; log-d-free regime `d <= 21,300·ln m`), the `m = 3^r` face
@@ -116,37 +133,65 @@ run. Each long run is priced by one leg of the delivered import row
 
 Substituting the g-cap into the archimedean display closes a two-sided
 fixpoint: **every anchor hop with both endpoint mantissas `<= M` has
-`d <= D*(M) ≈ 7.5·10^13·ln M`** — no gap hypothesis, no consecutiveness,
+`d <= D*(M) <= 2.7·10^12·H·(ln H + 36)`, `H = max(ln M, ln3)`**
+(envelope spot-certified excluded at `M ∈ {3, 31, 10^6}`; at `M = 31`
+the least certified-excluded depth is `2.8431·10^14`, and no uniform
+`const·ln M` form exists — `D*(M)/ln M` diverges slowly with `M`) — no
+gap hypothesis, no consecutiveness,
 no type fixing; with L29(i), at most `⌈M/2⌉·D*(M)` bounded-bank hops
 EVER, with an explicit value threshold `2^{D*(M)}·M`. Single-sided form
 (source bank free): the run count depends on `m'` alone, so **every hop
 landing at mantissa `<= M'` pays a source-bank floor
 `ln m >= d/(C·(ln e·d)^κ) − O(ln M')`** past an explicit threshold
-(`κ = 1` in the log-d-free regime, `<= 2` generally) — the first
-quantitative statement on the single-sided low-return corner named open
-on [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]'s
-complement. It does not bound WHEN low landings occur — the recurrence
+(`κ = 1` in the log-d-free regime — and with a larger `C` up to
+`ln d ≈ 1.1·10^10`, where Matveev's own `ln(ed)` still dominates the
+squared BL branch — `<= 2` as the uniform statement). The `−O(ln M')`
+and the threshold are load-bearing: the un-thresholded, un-subtracted
+form dies on the exact hop `3^4·1 = 81` (source bank 1, landing bank 3,
+`ln m = 0`). Three quiet steps print at mint: the WLOG `ln m < d` case
+split (controls `B <= 3.1·d + O(ln M')` when `m` may exceed `3^d`), the
+height split `H(m̃, m̃') <= ln m + ln M' + 0.16` (the source of the
+`−O(ln M')`), and the κ-crossover fact above. This is the first
+explicit-constant, exponential-strength statement on the single-sided
+low-return corner named open on
+[[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]'s
+complement — the qualitative frame (per-fixed-pair effective finiteness
+of the 4-term `|S| = 3` S-unit hop equation) is published since Vojta
+1983, and polynomial-allowance single-sided variants follow from
+Bajpai–Bennett 2023 Thm 6 with constants unprinted there; any mint
+cites both. It does not bound WHEN low landings occur — the recurrence
 question stays open — and it is not a rate law (pairwise-Diophantine;
 height-degrading, exactly as the door's no-go 1 forces). It passes the
 door's near-critical staircase harness by construction: it prices low
 landings, and the staircase's landings are high-bank.
 
-Referee items for the mint pass: (i) exact assembly of the two displays
-with the degenerate faces routed (`m̃ = m̃'` → L328; `m = 3^r` → LTE;
-`m' = 1` → run count `<= 3`); (ii) certified-interval threshold
-bookkeeping; (iii) the Bugeaud–Laurent regime split carried both ways;
-(iv) the novelty grep before any novelty language — the method class
-(shared-base exponential equations by run/digit dominance) is published
-practice (Bennett–Bugeaud–Mignotte 2013; Bugeaud–Kaneko's p-adic
-peeling), while the published digit STATEMENTS (Stewart 1980 digit sums;
-Bugeaud–Kaneko nonzero-digit counts) provably do NOT cover the hop shape
-(its nonzero-digit count is `d' + O(log M)`, unbounded) — the two-run
-reading of THEOREM U and the orbit assembly appear corpus-own, but the
-family `3^d·m = 2^{g+d'}·m' − 2^g + 1` at small `m, m'` must be grepped
-against the exponential-Diophantine literature (Szalay/Luca-style)
-first. Falsifier sweep: enumerate all hops with `m' <= 31` over the
-standing battery, check both displays and the run-count identity, carry
-the carry-sign and planted-third-run mutations. Count context: the
+Referee record (all four items discharged; exact/certified arithmetic
+throughout, no floats in verdicts): (i) the two-display assembly is
+hypothesis-clean at every (A.4)/(C.1)–(C.3)/L328/LTE application with
+the degenerate faces routed as posed (`m̃ = m̃'` → L328, inside its
+fence exactly as printed; `m = 3^r` → (C.3) LTE, exact on every
+3-power-mantissa battery column; `m' = 1` → run count `<= 3`); (ii) the
+certified thresholds: `48·ln3/(ln2)^4 ∈ (228.4, 228.5)`; the
+log-d-free boundary lies in `(21,300, 21,320)·ln H_m`, so the printed
+`21,300` is safe and tight to < 0.1%; (iii) the regime split closes on
+both sides of that boundary with no gap at the boundary itself; (iv)
+the run-structure and falsifier sweep: on 67,054 enumerated instances
+(complete for source box `m <= 31, d <= 400` by hop-map totality, plus
+the single-sided harvest and skeletons) and 152,980 in-vivo hops — the
+identity, the exact expansion `[m'−1][1^{d'}][0^{g−1}][1]`, the run
+count `<= log2 M' + 4`, and the two-long-runs law hold with zero
+violations; the planted-third-run mutation fired 70/70, carry-sign
+44/44 (dying by shape, not run count — the runs alone do not
+discriminate the sign; the size displays transport to `3x−1` and
+`3x+q` with q-adjusted heights, so a mint whose prose implies the runs
+discriminate the sign would overclaim), ghost 44/44 by parity. The
+posed next display, the self-measured box: substituting
+`H = κ2·ln d + ln κ1` in both legs closes the same fixpoint — at
+`(κ1, κ2) = (1, 1)`, certified: no hop with both endpoint mantissas
+`<= d` has `d > 3.16·10^15` — the explicit-constant moving-threshold
+form; owed referee: the H-substitution uses the full `m` in the (C.2)
+leg and the reduced pair in (A.4), plus fixpoints at `(1, 2)` and
+`(2^10, 1)` and the same mutation battery. Count context: the
 uniform-count upgrade on
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|L580's
 Evertse pass]] (ESS 2002/E–G 1988) bounds how MANY exceptional hops per
@@ -168,7 +213,7 @@ applied per THEOREM-U hop instead of per cycle. On the `m̃ = m̃'` and
 computed range. On the general face the form is INHOMOGENEOUS with
 constant `β = log(m̃'/m̃)` — de Weger's inhomogeneous lattice reduction
 applies PER MANTISSA PAIR `<= M`: finitely many reductions, each
-shrinking the Matveev-scale ceiling `D*(M) ≈ 7.5·10^13·ln M` to a
+shrinking the Matveev-scale ceiling `D*(M)` to a
 computed per-pair certificate. The ingredient is the archimedean CF —
 nonperiodic, exactly what the periodic-filter negative above demands;
 this sharpens constants of the already-posed displays, opening no new
@@ -222,26 +267,49 @@ bounded-bank returns at ANY hop distance, interior banks free. This is
 the EFFECTIVE companion to L580(b)'s per-fixed-distance ineffective
 bridge exclusion; the two compose (counts from the Evertse pass's
 uniform-count upgrade; sizes from this display). Honest constants:
-`C_A·ln3·ln2 ≈ 2.6·10^12` — asymptotic force, same Matveev order as
-`D*(M)`; priced as a shape. Not an exit-price bar from clearance size,
+`C_A·ln3·ln2 > 2.81·10^12` certified, and the force region is exact —
+every realizable window has `max(D_0, A_W) >= 2W`, so the ceiling
+excludes nothing unless `x_min > W·(2eW)^{C_M}` (at `W = 1`,
+`x_min > 10^{2.06·10^12}`): the all-distances budget clause is
+all-distances in FORM, force-empty at every reachable scale, and any
+mint prints this region or a consumer will read uniform force into it.
+The REACHABLE force lives on the `m̃_0 = m̃_W` diagonal
+(`V > 360·W^{14.3}/ln2`; `W = 1` bites at `x_min > 520`) — see
+[[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]],
+which needs no import row at all. Priced as a shape. Not an exit-price bar from clearance size,
 not adaptive congruences, not per-hop L328 deficit summing (one form
 per WINDOW, height-degrading exactly as the door's no-go 1 forces), no
 pd conditioning (the pd_pair route prices the consecutive-pd case with
 a stronger engine on a narrower class; this is the unconditional
-flank). H2 screen: H1-free, demand-side fragment, shared credit. Posed
-probe: the falsifier sweep (exact integers) over the standing battery —
-all anchor pairs with `m̃_0, m̃_W <= 31` at distances `W <= 64` in odd
-seeds < 20,000; both sides of the telescope identity, the ceiling
-display, carry-sign and ghost mutations (must fail exactly there), the
-`m̃_0 = m̃_W` face against L328 at the K-dagger witnesses
-`x_0 = 3, 23, 39, 5631` and the creature's word (periodic ⟹ the
-`m_W = m_0` face — the ceiling must HOLD there, not exclude it); plus
-the one-page referee of the (A.4) hypotheses at the reduced pair
-(parity nonvanishing = carry positivity; gcd reduction rides the
-cofactor law), the degenerate-face routing, and the `W >= x_min`
-vacuity boundary. Gated on the same unminted import row as the
-trichotomy route — no mint before the row and an independent
-re-derivation.
+flank). H2 screen: H1-free, demand-side fragment, shared credit.
+Falsifier record (exact integers, zero violations): 2,844 windows over
+26,439 anchors (odd seeds < 20,000 plus long orbits and skeleton heads;
+`W <= 62`, reduced endpoint banks `<= 31`) — the telescope identity as
+a full product on every window, strict positivity, the `W/x_min`
+bracket, both floors, and the ceiling, all exact; carry-sign mutation
+fired 2,844/2,844, and the genuine `3x−1` twin battery (5,238 windows)
+has `Λ_W < 0` throughout with the two-sided mirror bracket anchored at
+`x − 1`; ghost dead by parity on every window; the `m̃_0 = m̃_W` face
+green at the K-dagger witnesses `x_0 = 3, 23, 39, 5631` and on all 150
+equal-face windows; the creature's planted window is NOT excluded by
+the carry-honest bracket (it sits at 98.08% of it) while the naive
+`q = 1` bracket falsely excludes it — the floor is carry-BLIND,
+positivity carry-SIGN, the bracket carry-MAGNITUDE, so the q-scaled
+bracket rides any mint. The bracket side is near-sharp (worst battery
+margin 1.0056, the landing-299 fiber; 17 windows under 1.1): all
+removable conservatism lives on the floor side. (A.4)-hypotheses
+referee: the application is hypothesis-clean as printed; the one
+genuine degenerate face (`m_0 = m_W`, any bank size) routes to L328;
+three wording repairs print at mint — nonvanishing = carry
+NONvanishing, secured by parity (carry-sign-blind), with positivity
+picking the pinch's side and the identification exact only at the
+ghost boundary; the `m = 3^r → LTE` clause is inert on this window
+display (LTE is 2-adic — archimedean 3-power ratio faces stay inside
+(A.4) or route to L328 at shifted `q'`, and the full-cancellation
+sub-face `m̃_W/m̃_0 = 3^{D_0}` is self-killing); the endpoint gcd
+reduction is plain arithmetic (the per-hop cofactor law is unused
+here). The import gate is MET (L591 minted, steward fidelity audit in
+flight); the mint waits on that audit plus the wording repairs.
 
 ## The bounded-arm map (navigation for L427(b)'s bounded-bank face; map grammar)
 
@@ -259,9 +327,15 @@ re-derivation.
    [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row]];
    the same gate the trichotomy and pd_pair routes name).
 5. GAP — the endpoint-bank window ceiling above proved as a claim
-   (owner: this route's falsifier sweep, then the mint): deletes
+   (falsifier grade green per the record above; owner: the mint, on
+   steward A's L591 audit plus the three wording repairs): deletes
    "bounded bank recurring at unbounded hop distance" as a FREE face —
-   recurrence forces budget divergence at an explicit rate.
+   in FORM at all distances, in FORCE per the exact region above.
+   5a. GAP, cheaper and import-free — the diagonal fragment
+   ([[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]]):
+   equal-endpoint returns priced by L579(vi) + L328 + L29(i) alone, no
+   L591 gate, polynomial force at reachable scales; strictly below 5
+   in strength, strictly above it in warrant.
 6. HELD (route-grade) — the two-run collapse above (import-gated like
    4): per-hop `d <= D*(M)` caps the depth any single bounded-bank hop
    carries; composed with 5, a bounded-bank return's budget must spread
@@ -293,10 +367,21 @@ collapse, not the object: no digit reading of values, no depth ceiling,
 no bank pricing. The per-hop two-log + Rhin shape on non-cycle windows
 exists in print exactly once and conditionally (Rozier–Terracol §6,
 under their stopping-time Conjecture 6.2); the 2-adic leg is absent
-from the entire indexed literature. The route's unconditional,
-identity-driven displays have no published relative; the
-small-coefficient census grep (referee item (iv)) remains the one owed
-check before novelty language.
+from the entire indexed literature. The small-coefficient census grep
+is DONE: Bennett–Bugeaud–Mihăilescu (both papers) bounds POWER
+exponents with the digit exponents free and touches the hop family
+only at three-binary-digit sources (the unique 3-power case
+`3^4 = 81 = 2^6 + 2^4 + 1` — the census row `(4,4,5,1)`); Szalay's
+`2^a ± 2^b + 1 = x²` lists close the `m = m' = 1`, even-`D` slice
+(already closed in-corpus); Luca's odd-prime analogue is the `v_3`
+mirror's lane, not this route's; Tijdeman–Wang 1988 is a COUNT bound
+that composes with these size displays. Both displays stand uncovered
+as statements. The citation obligation of record: Vojta 1983 —
+per-fixed-pair effective finiteness of the 4-term `|S| = 3` S-unit hop
+equation, via Bajpai–Bennett 2023's own attribution — frames the
+family qualitatively, so novelty language is "explicit-constant,
+box-uniform, orbit-assembled, exponential-floor", never bare
+first-ness.
 
 ## Bridge price and referee items
 

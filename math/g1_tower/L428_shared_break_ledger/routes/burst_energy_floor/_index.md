@@ -165,7 +165,18 @@ block census recording per orbit the occupancy statistic
 rung-divisibility census of realized sub-Legendre blocks — if realized
 divergence-candidate schedules cannot reduce per-scale occupancy below
 `√X` without leaving the coset-admissible word set, the gap acquires
-its first wall.
+its first wall. The census ran (exact rational brackets throughout,
+exit 0): 100,554 deduplicated seeds, 7.65·10^6 T-transitions, 364,232
+raw blocks; all 191,238 realized orbit-scale floor comparisons
+certified with zero violations; realized sub-Legendre depths
+`D ∈ {2, 5, 12}` all rung-divisible with the planted `q_k + 1` divisor
+mutation firing 3/3. The convergent control thins rapidly at late
+scales (`j = 4`: 27 records, every `N_j = 1`; realized depths reach
+only `D = 20`) — the harness, floor, and rung bookkeeping hold, the
+first wall is measured, and the TENDING occupancy gap itself is
+untouched: no convergent sample reaches the divergent tail (the
+structural sampling obstruction), so the wall constrains bar designs,
+never supplies the occupancy input.
 
 ## Posed sub-problem (mint-sized; no new imports)
 

@@ -63,16 +63,38 @@ corpus's displays price endpoint MANTISSAS and anchor banks. The
 dictionary from paradoxical windows `Ω_j(n)` to consecutive-anchor
 chains (L579(vi)'s telescope coordinates) must convert the
 harmonic-mean cap into an endpoint-bank statement — or fail exactly
-there. This dictionary is the route's gate, before any funded work.
+there. **The DIRECT endpoint conversion fails exactly there (exact
+integers, machine-checked):** on the complete published census — all
+593 paradoxical windows for starts `n ≤ 10^9` (their Appendix C; the
+`3 ≤ n ≤ 4614, j ≤ 92` rectangle containing every listed start
+independently re-enumerated, 424,304 cells, the same 593 and no others;
+exhaustiveness beyond `n = 4614` imported from the paper) — the cap
+`h + 1` fails to bound even ONE endpoint bank on 10 windows under the
+wholly-contained anchor-chain convention and on 163 under the
+minimal-enclosing convention (killing artifacts: `(n,j,q) =
+(661,27,17)` with `h+1 ≈ 116.1` against endpoint mantissas
+`(331, 223)`; `(4325,65,41)` with `h+1 ≈ 179.1` against
+`(2163, 289)`). What survives, on all 593 windows in both conventions:
+the INTERNAL minimum, `min_internal m ≤ min_odd(x) + 1 ≤ h + 1`. The
+ghost control is clean — at `E ≡ 0`, zero of the 593 parity words
+remains paradoxical, so no endpoint conclusion is smuggled through the
+ghost. The gate therefore localizes to a **cropping/transfer lemma**:
+carry the guaranteed small internal bank to an endpoint-bounded
+consecutive-anchor subwindow while retaining enough of the
+paradox-window inequality to compose. Without it the published
+harmonic cap cannot feed the endpoint-bank ceiling; with it the
+composition below proceeds unchanged.
 
 ## Posed sub-problem (in order)
 
-1. **The dictionary harness (exact integers, machine-checked):** map
-   each published Rozier–Terracol `(j, q)` witness pair onto its anchor
-   chain and check the harmonic-mean-vs-mantissa seam on all
-   paradoxical windows over odd seeds to `10^9`-scale; acceptance = an
-   exact inequality in each direction (or a counterexample localizing
-   the seam's failure).
+1. **The cropping/transfer lemma** (the localized gate; the dictionary
+   harness above already ran to a decisive split verdict — direct
+   endpoint conversion falsified, internal-minimum direction exact on
+   all 593): state and prove the transfer from the window's small
+   internal bank to an endpoint-bounded consecutive-anchor subwindow
+   that retains a usable fragment of the paradox inequality; the 593
+   published windows with both conventions' chain data are the
+   falsifier battery.
 2. **The bounded-bank paradox finiteness statement,** assembled from
    the hop-ceiling route's displays through the dictionary (consumes
    the delivered linear-forms import row — the same gate as the sibling

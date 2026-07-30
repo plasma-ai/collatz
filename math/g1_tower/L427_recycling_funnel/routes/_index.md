@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T03:20:39Z
+updated: 2026-07-30T06:20:52Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes
@@ -26,6 +26,13 @@ inhomogeneous-reduction sharpening and the endpoint-bank window
 ceiling (the effective companion to L580(b) at every hop distance)
 ride the same import gate, with the bounded-arm map as navigation.
 Posed: referee the assembly, falsifier sweep, novelty grep, mint.
+
+[[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling/]]: The equal-endpoint (exact mantissa return) face of the endpoint-bank
+window ceiling is import-free: L579(vi)'s telescope against L328's
+two-sided effective measure alone gives a fence-free polynomial-force
+depth ceiling for mantissa returns at altitude, plus an integer-pinned
+return ledger transporting the cycle-side dagger pinning to open
+returns. No linear-forms import row anywhere in the chain.
 
 [[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height/]]: Open route, partial law: a W-uniform effective endpoint
 bridge-height law (the three-log import applied once, after all
