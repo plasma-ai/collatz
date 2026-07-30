@@ -104,7 +104,13 @@ by (c)) — **unless the lift rule is not prefix-determined.**
 data beyond the first `A` letters: it must be fed by the tape **tail**.
 That is precisely the non-finite-window input L600's obstruction theorem
 licenses as necessary, so the dichotomy identifies the only surviving
-shape rather than merely killing a route.
+shape rather than merely killing a route. The growth/analytic branch of
+this shape (L683's FLOOR) is dead with its obstruction recorded at
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
+the FLOOR-narrowed class still realizes every prefix (washout), the
+residual statement is equivalent to L527 itself, and the comparison is
+Diophantine-free at both places — the anchor-side branch (L580/L379's
+THEOREM U data) is the only named (f) input left standing.
 
 **(g) The kill holds inside the `DIV* ∧ H1` class** (this clause is
 conditional on [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s

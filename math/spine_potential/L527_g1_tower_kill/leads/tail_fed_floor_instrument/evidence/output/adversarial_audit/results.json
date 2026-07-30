@@ -1,0 +1,1170 @@
+{
+  "checks": [
+    {
+      "detail": "literal suffix-score scan marks anchor 0 pd",
+      "name": "audit_c1_anchor_pd_0"
+    },
+    {
+      "detail": "literal clearance=41, next-anchor formula=41",
+      "name": "audit_c1_clearance_0"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_0"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 1 pd",
+      "name": "audit_c1_anchor_pd_1"
+    },
+    {
+      "detail": "literal clearance=44, next-anchor formula=44",
+      "name": "audit_c1_clearance_1"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_1"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 2 pd",
+      "name": "audit_c1_anchor_pd_2"
+    },
+    {
+      "detail": "literal clearance=43, next-anchor formula=43",
+      "name": "audit_c1_clearance_2"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_2"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 3 pd",
+      "name": "audit_c1_anchor_pd_3"
+    },
+    {
+      "detail": "literal clearance=46, next-anchor formula=46",
+      "name": "audit_c1_clearance_3"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_3"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 4 pd",
+      "name": "audit_c1_anchor_pd_4"
+    },
+    {
+      "detail": "literal clearance=47, next-anchor formula=47",
+      "name": "audit_c1_clearance_4"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_4"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 5 pd",
+      "name": "audit_c1_anchor_pd_5"
+    },
+    {
+      "detail": "literal clearance=50, next-anchor formula=50",
+      "name": "audit_c1_clearance_5"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_5"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 6 pd",
+      "name": "audit_c1_anchor_pd_6"
+    },
+    {
+      "detail": "literal clearance=49, next-anchor formula=49",
+      "name": "audit_c1_clearance_6"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_6"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 7 pd",
+      "name": "audit_c1_anchor_pd_7"
+    },
+    {
+      "detail": "literal clearance=54, next-anchor formula=54",
+      "name": "audit_c1_clearance_7"
+    },
+    {
+      "detail": "literal minimum pd depth=11=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_7"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 8 pd",
+      "name": "audit_c1_anchor_pd_8"
+    },
+    {
+      "detail": "literal clearance=55, next-anchor formula=55",
+      "name": "audit_c1_clearance_8"
+    },
+    {
+      "detail": "literal minimum pd depth=11=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_8"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 9 pd",
+      "name": "audit_c1_anchor_pd_9"
+    },
+    {
+      "detail": "literal clearance=56, next-anchor formula=56",
+      "name": "audit_c1_clearance_9"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_9"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 10 pd",
+      "name": "audit_c1_anchor_pd_10"
+    },
+    {
+      "detail": "literal clearance=57, next-anchor formula=57",
+      "name": "audit_c1_clearance_10"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_10"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 11 pd",
+      "name": "audit_c1_anchor_pd_11"
+    },
+    {
+      "detail": "literal clearance=60, next-anchor formula=60",
+      "name": "audit_c1_clearance_11"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_11"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 12 pd",
+      "name": "audit_c1_anchor_pd_12"
+    },
+    {
+      "detail": "literal clearance=63, next-anchor formula=63",
+      "name": "audit_c1_clearance_12"
+    },
+    {
+      "detail": "literal minimum pd depth=13=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_12"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 13 pd",
+      "name": "audit_c1_anchor_pd_13"
+    },
+    {
+      "detail": "literal clearance=62, next-anchor formula=62",
+      "name": "audit_c1_clearance_13"
+    },
+    {
+      "detail": "literal minimum pd depth=13=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_13"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 14 pd",
+      "name": "audit_c1_anchor_pd_14"
+    },
+    {
+      "detail": "literal clearance=67, next-anchor formula=67",
+      "name": "audit_c1_clearance_14"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_14"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 15 pd",
+      "name": "audit_c1_anchor_pd_15"
+    },
+    {
+      "detail": "literal clearance=66, next-anchor formula=66",
+      "name": "audit_c1_clearance_15"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_15"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 16 pd",
+      "name": "audit_c1_anchor_pd_16"
+    },
+    {
+      "detail": "literal clearance=69, next-anchor formula=69",
+      "name": "audit_c1_clearance_16"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_16"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 17 pd",
+      "name": "audit_c1_anchor_pd_17"
+    },
+    {
+      "detail": "literal clearance=72, next-anchor formula=72",
+      "name": "audit_c1_clearance_17"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_17"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 18 pd",
+      "name": "audit_c1_anchor_pd_18"
+    },
+    {
+      "detail": "literal clearance=73, next-anchor formula=73",
+      "name": "audit_c1_clearance_18"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_18"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 19 pd",
+      "name": "audit_c1_anchor_pd_19"
+    },
+    {
+      "detail": "literal clearance=74, next-anchor formula=74",
+      "name": "audit_c1_clearance_19"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_19"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 20 pd",
+      "name": "audit_c1_anchor_pd_20"
+    },
+    {
+      "detail": "literal clearance=75, next-anchor formula=75",
+      "name": "audit_c1_clearance_20"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_20"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 21 pd",
+      "name": "audit_c1_anchor_pd_21"
+    },
+    {
+      "detail": "literal clearance=80, next-anchor formula=80",
+      "name": "audit_c1_clearance_21"
+    },
+    {
+      "detail": "literal minimum pd depth=16=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_21"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 22 pd",
+      "name": "audit_c1_anchor_pd_22"
+    },
+    {
+      "detail": "literal clearance=79, next-anchor formula=79",
+      "name": "audit_c1_clearance_22"
+    },
+    {
+      "detail": "literal minimum pd depth=16=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_22"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 23 pd",
+      "name": "audit_c1_anchor_pd_23"
+    },
+    {
+      "detail": "literal clearance=82, next-anchor formula=82",
+      "name": "audit_c1_clearance_23"
+    },
+    {
+      "detail": "literal minimum pd depth=17=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_23"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 24 pd",
+      "name": "audit_c1_anchor_pd_24"
+    },
+    {
+      "detail": "literal clearance=83, next-anchor formula=83",
+      "name": "audit_c1_clearance_24"
+    },
+    {
+      "detail": "literal minimum pd depth=17=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_24"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 25 pd",
+      "name": "audit_c1_anchor_pd_25"
+    },
+    {
+      "detail": "literal clearance=86, next-anchor formula=86",
+      "name": "audit_c1_clearance_25"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_25"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 26 pd",
+      "name": "audit_c1_anchor_pd_26"
+    },
+    {
+      "detail": "literal clearance=87, next-anchor formula=87",
+      "name": "audit_c1_clearance_26"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_26"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 27 pd",
+      "name": "audit_c1_anchor_pd_27"
+    },
+    {
+      "detail": "literal clearance=90, next-anchor formula=90",
+      "name": "audit_c1_clearance_27"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_27"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 28 pd",
+      "name": "audit_c1_anchor_pd_28"
+    },
+    {
+      "detail": "literal clearance=91, next-anchor formula=91",
+      "name": "audit_c1_clearance_28"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_28"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 29 pd",
+      "name": "audit_c1_anchor_pd_29"
+    },
+    {
+      "detail": "literal clearance=92, next-anchor formula=92",
+      "name": "audit_c1_clearance_29"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_29"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 30 pd",
+      "name": "audit_c1_anchor_pd_30"
+    },
+    {
+      "detail": "literal clearance=95, next-anchor formula=95",
+      "name": "audit_c1_clearance_30"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_30"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 31 pd",
+      "name": "audit_c1_anchor_pd_31"
+    },
+    {
+      "detail": "literal clearance=96, next-anchor formula=96",
+      "name": "audit_c1_clearance_31"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_31"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 32 pd",
+      "name": "audit_c1_anchor_pd_32"
+    },
+    {
+      "detail": "literal clearance=99, next-anchor formula=99",
+      "name": "audit_c1_clearance_32"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_32"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 33 pd",
+      "name": "audit_c1_anchor_pd_33"
+    },
+    {
+      "detail": "literal clearance=100, next-anchor formula=100",
+      "name": "audit_c1_clearance_33"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_33"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 34 pd",
+      "name": "audit_c1_anchor_pd_34"
+    },
+    {
+      "detail": "literal clearance=101, next-anchor formula=101",
+      "name": "audit_c1_clearance_34"
+    },
+    {
+      "detail": "literal minimum pd depth=21=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_34"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 35 pd",
+      "name": "audit_c1_anchor_pd_35"
+    },
+    {
+      "detail": "literal clearance=104, next-anchor formula=104",
+      "name": "audit_c1_clearance_35"
+    },
+    {
+      "detail": "literal minimum pd depth=21=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_35"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 36 pd",
+      "name": "audit_c1_anchor_pd_36"
+    },
+    {
+      "detail": "literal clearance=105, next-anchor formula=105",
+      "name": "audit_c1_clearance_36"
+    },
+    {
+      "detail": "literal minimum pd depth=21=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_36"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 37 pd",
+      "name": "audit_c1_anchor_pd_37"
+    },
+    {
+      "detail": "literal clearance=108, next-anchor formula=108",
+      "name": "audit_c1_clearance_37"
+    },
+    {
+      "detail": "literal minimum pd depth=22=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_37"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 38 pd",
+      "name": "audit_c1_anchor_pd_38"
+    },
+    {
+      "detail": "literal clearance=109, next-anchor formula=109",
+      "name": "audit_c1_clearance_38"
+    },
+    {
+      "detail": "literal minimum pd depth=22=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_38"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 39 pd",
+      "name": "audit_c1_anchor_pd_39"
+    },
+    {
+      "detail": "literal clearance=112, next-anchor formula=112",
+      "name": "audit_c1_clearance_39"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_39"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 40 pd",
+      "name": "audit_c1_anchor_pd_40"
+    },
+    {
+      "detail": "literal clearance=113, next-anchor formula=113",
+      "name": "audit_c1_clearance_40"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_40"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 41 pd",
+      "name": "audit_c1_anchor_pd_41"
+    },
+    {
+      "detail": "literal clearance=114, next-anchor formula=114",
+      "name": "audit_c1_clearance_41"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_41"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 42 pd",
+      "name": "audit_c1_anchor_pd_42"
+    },
+    {
+      "detail": "literal clearance=117, next-anchor formula=117",
+      "name": "audit_c1_clearance_42"
+    },
+    {
+      "detail": "literal minimum pd depth=24=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_42"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 43 pd",
+      "name": "audit_c1_anchor_pd_43"
+    },
+    {
+      "detail": "literal clearance=118, next-anchor formula=118",
+      "name": "audit_c1_clearance_43"
+    },
+    {
+      "detail": "literal minimum pd depth=24=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_43"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 44 pd",
+      "name": "audit_c1_anchor_pd_44"
+    },
+    {
+      "detail": "literal clearance=119, next-anchor formula=119",
+      "name": "audit_c1_clearance_44"
+    },
+    {
+      "detail": "literal minimum pd depth=24=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_44"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 45 pd",
+      "name": "audit_c1_anchor_pd_45"
+    },
+    {
+      "detail": "literal clearance=122, next-anchor formula=122",
+      "name": "audit_c1_clearance_45"
+    },
+    {
+      "detail": "literal minimum pd depth=25=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_45"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 46 pd",
+      "name": "audit_c1_anchor_pd_46"
+    },
+    {
+      "detail": "literal clearance=125, next-anchor formula=125",
+      "name": "audit_c1_clearance_46"
+    },
+    {
+      "detail": "literal minimum pd depth=25=ceil(Q/5)",
+      "name": "audit_c1_min_pd_depth_46"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 0 pd",
+      "name": "audit_c2_anchor_pd_0"
+    },
+    {
+      "detail": "literal clearance=43, next-anchor formula=43",
+      "name": "audit_c2_clearance_0"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_0"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 1 pd",
+      "name": "audit_c2_anchor_pd_1"
+    },
+    {
+      "detail": "literal clearance=44, next-anchor formula=44",
+      "name": "audit_c2_clearance_1"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_1"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 2 pd",
+      "name": "audit_c2_anchor_pd_2"
+    },
+    {
+      "detail": "literal clearance=43, next-anchor formula=43",
+      "name": "audit_c2_clearance_2"
+    },
+    {
+      "detail": "literal minimum pd depth=9=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_2"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 3 pd",
+      "name": "audit_c2_anchor_pd_3"
+    },
+    {
+      "detail": "literal clearance=46, next-anchor formula=46",
+      "name": "audit_c2_clearance_3"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_3"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 4 pd",
+      "name": "audit_c2_anchor_pd_4"
+    },
+    {
+      "detail": "literal clearance=49, next-anchor formula=49",
+      "name": "audit_c2_clearance_4"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_4"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 5 pd",
+      "name": "audit_c2_anchor_pd_5"
+    },
+    {
+      "detail": "literal clearance=50, next-anchor formula=50",
+      "name": "audit_c2_clearance_5"
+    },
+    {
+      "detail": "literal minimum pd depth=10=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_5"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 6 pd",
+      "name": "audit_c2_anchor_pd_6"
+    },
+    {
+      "detail": "literal clearance=51, next-anchor formula=51",
+      "name": "audit_c2_clearance_6"
+    },
+    {
+      "detail": "literal minimum pd depth=11=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_6"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 7 pd",
+      "name": "audit_c2_anchor_pd_7"
+    },
+    {
+      "detail": "literal clearance=52, next-anchor formula=52",
+      "name": "audit_c2_clearance_7"
+    },
+    {
+      "detail": "literal minimum pd depth=11=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_7"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 8 pd",
+      "name": "audit_c2_anchor_pd_8"
+    },
+    {
+      "detail": "literal clearance=55, next-anchor formula=55",
+      "name": "audit_c2_clearance_8"
+    },
+    {
+      "detail": "literal minimum pd depth=11=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_8"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 9 pd",
+      "name": "audit_c2_anchor_pd_9"
+    },
+    {
+      "detail": "literal clearance=56, next-anchor formula=56",
+      "name": "audit_c2_clearance_9"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_9"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 10 pd",
+      "name": "audit_c2_anchor_pd_10"
+    },
+    {
+      "detail": "literal clearance=59, next-anchor formula=59",
+      "name": "audit_c2_clearance_10"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_10"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 11 pd",
+      "name": "audit_c2_anchor_pd_11"
+    },
+    {
+      "detail": "literal clearance=60, next-anchor formula=60",
+      "name": "audit_c2_clearance_11"
+    },
+    {
+      "detail": "literal minimum pd depth=12=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_11"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 12 pd",
+      "name": "audit_c2_anchor_pd_12"
+    },
+    {
+      "detail": "literal clearance=63, next-anchor formula=63",
+      "name": "audit_c2_clearance_12"
+    },
+    {
+      "detail": "literal minimum pd depth=13=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_12"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 13 pd",
+      "name": "audit_c2_anchor_pd_13"
+    },
+    {
+      "detail": "literal clearance=62, next-anchor formula=62",
+      "name": "audit_c2_clearance_13"
+    },
+    {
+      "detail": "literal minimum pd depth=13=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_13"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 14 pd",
+      "name": "audit_c2_anchor_pd_14"
+    },
+    {
+      "detail": "literal clearance=67, next-anchor formula=67",
+      "name": "audit_c2_clearance_14"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_14"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 15 pd",
+      "name": "audit_c2_anchor_pd_15"
+    },
+    {
+      "detail": "literal clearance=66, next-anchor formula=66",
+      "name": "audit_c2_clearance_15"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_15"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 16 pd",
+      "name": "audit_c2_anchor_pd_16"
+    },
+    {
+      "detail": "literal clearance=71, next-anchor formula=71",
+      "name": "audit_c2_clearance_16"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_16"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 17 pd",
+      "name": "audit_c2_anchor_pd_17"
+    },
+    {
+      "detail": "literal clearance=70, next-anchor formula=70",
+      "name": "audit_c2_clearance_17"
+    },
+    {
+      "detail": "literal minimum pd depth=14=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_17"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 18 pd",
+      "name": "audit_c2_anchor_pd_18"
+    },
+    {
+      "detail": "literal clearance=73, next-anchor formula=73",
+      "name": "audit_c2_clearance_18"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_18"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 19 pd",
+      "name": "audit_c2_anchor_pd_19"
+    },
+    {
+      "detail": "literal clearance=74, next-anchor formula=74",
+      "name": "audit_c2_clearance_19"
+    },
+    {
+      "detail": "literal minimum pd depth=15=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_19"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 20 pd",
+      "name": "audit_c2_anchor_pd_20"
+    },
+    {
+      "detail": "literal clearance=77, next-anchor formula=77",
+      "name": "audit_c2_clearance_20"
+    },
+    {
+      "detail": "literal minimum pd depth=16=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_20"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 21 pd",
+      "name": "audit_c2_anchor_pd_21"
+    },
+    {
+      "detail": "literal clearance=78, next-anchor formula=78",
+      "name": "audit_c2_clearance_21"
+    },
+    {
+      "detail": "literal minimum pd depth=16=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_21"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 22 pd",
+      "name": "audit_c2_anchor_pd_22"
+    },
+    {
+      "detail": "literal clearance=81, next-anchor formula=81",
+      "name": "audit_c2_clearance_22"
+    },
+    {
+      "detail": "literal minimum pd depth=17=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_22"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 23 pd",
+      "name": "audit_c2_anchor_pd_23"
+    },
+    {
+      "detail": "literal clearance=82, next-anchor formula=82",
+      "name": "audit_c2_clearance_23"
+    },
+    {
+      "detail": "literal minimum pd depth=17=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_23"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 24 pd",
+      "name": "audit_c2_anchor_pd_24"
+    },
+    {
+      "detail": "literal clearance=83, next-anchor formula=83",
+      "name": "audit_c2_clearance_24"
+    },
+    {
+      "detail": "literal minimum pd depth=17=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_24"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 25 pd",
+      "name": "audit_c2_anchor_pd_25"
+    },
+    {
+      "detail": "literal clearance=86, next-anchor formula=86",
+      "name": "audit_c2_clearance_25"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_25"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 26 pd",
+      "name": "audit_c2_anchor_pd_26"
+    },
+    {
+      "detail": "literal clearance=87, next-anchor formula=87",
+      "name": "audit_c2_clearance_26"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_26"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 27 pd",
+      "name": "audit_c2_anchor_pd_27"
+    },
+    {
+      "detail": "literal clearance=90, next-anchor formula=90",
+      "name": "audit_c2_clearance_27"
+    },
+    {
+      "detail": "literal minimum pd depth=18=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_27"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 28 pd",
+      "name": "audit_c2_anchor_pd_28"
+    },
+    {
+      "detail": "literal clearance=91, next-anchor formula=91",
+      "name": "audit_c2_clearance_28"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_28"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 29 pd",
+      "name": "audit_c2_anchor_pd_29"
+    },
+    {
+      "detail": "literal clearance=92, next-anchor formula=92",
+      "name": "audit_c2_clearance_29"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_29"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 30 pd",
+      "name": "audit_c2_anchor_pd_30"
+    },
+    {
+      "detail": "literal clearance=95, next-anchor formula=95",
+      "name": "audit_c2_clearance_30"
+    },
+    {
+      "detail": "literal minimum pd depth=19=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_30"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 31 pd",
+      "name": "audit_c2_anchor_pd_31"
+    },
+    {
+      "detail": "literal clearance=96, next-anchor formula=96",
+      "name": "audit_c2_clearance_31"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_31"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 32 pd",
+      "name": "audit_c2_anchor_pd_32"
+    },
+    {
+      "detail": "literal clearance=99, next-anchor formula=99",
+      "name": "audit_c2_clearance_32"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_32"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 33 pd",
+      "name": "audit_c2_anchor_pd_33"
+    },
+    {
+      "detail": "literal clearance=100, next-anchor formula=100",
+      "name": "audit_c2_clearance_33"
+    },
+    {
+      "detail": "literal minimum pd depth=20=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_33"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 34 pd",
+      "name": "audit_c2_anchor_pd_34"
+    },
+    {
+      "detail": "literal clearance=101, next-anchor formula=101",
+      "name": "audit_c2_clearance_34"
+    },
+    {
+      "detail": "literal minimum pd depth=21=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_34"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 35 pd",
+      "name": "audit_c2_anchor_pd_35"
+    },
+    {
+      "detail": "literal clearance=104, next-anchor formula=104",
+      "name": "audit_c2_clearance_35"
+    },
+    {
+      "detail": "literal minimum pd depth=21=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_35"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 36 pd",
+      "name": "audit_c2_anchor_pd_36"
+    },
+    {
+      "detail": "literal clearance=107, next-anchor formula=107",
+      "name": "audit_c2_clearance_36"
+    },
+    {
+      "detail": "literal minimum pd depth=22=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_36"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 37 pd",
+      "name": "audit_c2_anchor_pd_37"
+    },
+    {
+      "detail": "literal clearance=106, next-anchor formula=106",
+      "name": "audit_c2_clearance_37"
+    },
+    {
+      "detail": "literal minimum pd depth=22=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_37"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 38 pd",
+      "name": "audit_c2_anchor_pd_38"
+    },
+    {
+      "detail": "literal clearance=109, next-anchor formula=109",
+      "name": "audit_c2_clearance_38"
+    },
+    {
+      "detail": "literal minimum pd depth=22=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_38"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 39 pd",
+      "name": "audit_c2_anchor_pd_39"
+    },
+    {
+      "detail": "literal clearance=112, next-anchor formula=112",
+      "name": "audit_c2_clearance_39"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_39"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 40 pd",
+      "name": "audit_c2_anchor_pd_40"
+    },
+    {
+      "detail": "literal clearance=113, next-anchor formula=113",
+      "name": "audit_c2_clearance_40"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_40"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 41 pd",
+      "name": "audit_c2_anchor_pd_41"
+    },
+    {
+      "detail": "literal clearance=114, next-anchor formula=114",
+      "name": "audit_c2_clearance_41"
+    },
+    {
+      "detail": "literal minimum pd depth=23=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_41"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 42 pd",
+      "name": "audit_c2_anchor_pd_42"
+    },
+    {
+      "detail": "literal clearance=117, next-anchor formula=117",
+      "name": "audit_c2_clearance_42"
+    },
+    {
+      "detail": "literal minimum pd depth=24=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_42"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 43 pd",
+      "name": "audit_c2_anchor_pd_43"
+    },
+    {
+      "detail": "literal clearance=118, next-anchor formula=118",
+      "name": "audit_c2_clearance_43"
+    },
+    {
+      "detail": "literal minimum pd depth=24=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_43"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 44 pd",
+      "name": "audit_c2_anchor_pd_44"
+    },
+    {
+      "detail": "literal clearance=121, next-anchor formula=121",
+      "name": "audit_c2_clearance_44"
+    },
+    {
+      "detail": "literal minimum pd depth=25=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_44"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 45 pd",
+      "name": "audit_c2_anchor_pd_45"
+    },
+    {
+      "detail": "literal clearance=122, next-anchor formula=122",
+      "name": "audit_c2_clearance_45"
+    },
+    {
+      "detail": "literal minimum pd depth=25=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_45"
+    },
+    {
+      "detail": "literal suffix-score scan marks anchor 46 pd",
+      "name": "audit_c2_anchor_pd_46"
+    },
+    {
+      "detail": "literal clearance=125, next-anchor formula=125",
+      "name": "audit_c2_clearance_46"
+    },
+    {
+      "detail": "literal minimum pd depth=25=ceil(Q/5)",
+      "name": "audit_c2_min_pd_depth_46"
+    },
+    {
+      "detail": "all prefixes preserve the literal depth tail and shift every late series denominator by one fixed power of 3",
+      "name": "audit_all_256_grafts"
+    },
+    {
+      "detail": "seed-to-parity enumeration independently realizes every length-19 word",
+      "name": "audit_reverse_parity_bijection"
+    },
+    {
+      "detail": "reverse-direction sheet count=249944",
+      "name": "audit_reverse_weld_count"
+    }
+  ],
+  "grafts": {
+    "A": 8,
+    "grafts": 256,
+    "tail_ones_checked_per_graft": 128
+  },
+  "literal_h1": [
+    {
+      "anchors": 48,
+      "bits": 3304,
+      "c": 1,
+      "last_audited_clearance": 125
+    },
+    {
+      "anchors": 48,
+      "bits": 3300,
+      "c": 2,
+      "last_audited_clearance": 125
+    }
+  ],
+  "reverse_weld": {
+    "A": 19,
+    "D": 7153,
+    "sheet_count": 249944,
+    "words": 524288
+  },
+  "verdict": "ADVERSARIAL AUDIT PASSED"
+}

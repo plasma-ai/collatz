@@ -1129,3 +1129,83 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.12 — the band-to-digit transfer (attack chain audit)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat's own
+session identity. Timestamp: Thu Jul 30 15:58:23 UTC 2026. Iteration
+label: 1.12.
+
+**Central claim audited:** the exact near-critical (c = 2) greedy word on
+`floor_forced_word_law` has no positive-integer realizer — sup_N r_N =
+sup_N r̄_N = ∞ (C2 in CONVERGENCE.md), via the composition: formula (11)
+exactness + the O(q^4) factor-complexity bound + the quadratic band +
+the collision/congruence contradiction (L260 T1 tier 2 as engine).
+
+**Verdict: SURVIVED** — not refuted by this pass. Basis: (1) all three
+records stamped 1.12 with model stamps matching the deployed pins
+(CONVERGE opus-5, RESOLVE fable-5); (2) this seat hand-walked the
+contradiction chain (pigeonhole on ≤ C_q + 1 starts → equal parity
+factors of length ℓ ≥ 2q → X_s ≡ X_t mod 2^ℓ by the Terras bijection →
+X_s ≠ X_t by aperiodicity via unique factorization on the per-period
+ρ-drift → 2^{2q} < 16(M+2)(t+2)^2 with t polynomial in q — exponential
+against polynomial closes it); (3) fresh re-run of the staged evidence
+`promote/band_to_digit_transfer/evidence/main.py` in this seat's own
+scratch (`tmp/review_12/`), digest-matched a9859dda…, printed output
+read: BAND_TO_DIGIT_TRANSFER PASS depth=2000 factor_starts=1800
+certificates=4 family=3 gates=6, 91 ok / 0 FAIL; (4) RESOLUTION
+spot-check re-run: MIDDLE_ROW_CHECKS PASS depth=3000 starts=2700
+checks=40 fails=0 certificates=4 and MUTATION_CONTROLS PASS controls=6
+escaped=0, both from staged copies in review scratch, printed output
+read. CONVERGE's two independent implementations and RESOLVE's third
+had already cross-confirmed with zero disagreements; this seat's pass
+found no break either.
+
+**Adopted downgrades ride the filing** (CONVERGE's, confirmed): C1
+design law = corollary of filed+published mechanism (Dubickas;
+`escape_time_complexity_floor` Theorem A) — files as N5's firing
+condition citing Theorem A, never re-deriving; C4 CARRY reduction =
+restatement of the equivalence already on the target page; C5's
+out-(ii) witness FAILED as live-gap witness (periodic, m† = −2465/139 <
+0 — killed by the periodic sign closure on the same page); q = 16
+"first equal pair" → "an equal pair among starts ≥ 75". Rungs: candidate
+proof awaiting adversarial audit (tier 0) throughout; computational
+evidence at stated ranges. No tier above 0 asserted; L684–L692 unminted.
+
+### 1.12 addendum — second-cycle docket B graded (three lots, from merged bytes)
+
+All three verdicts ASSERTED at the root grading rung, each dispositive
+finding re-verified arithmetically at this seat (not adopted from the
+report): **Lot 3, L596** — refuted-as-stated (converse of the floor
+implication tautologically true, m' = r + q·3^d; both two-sign "exactly"
+sentences missing next-modulus exclusions, witnesses d=1,m=3 / d=1,m=5
+re-computed; M_16(6) = 1497515 < M_16(9) = 1768513 re-computed) — card
+flipped refuted/tier 0 (the tier-1 mark came off; first-cycle record
+preserved on the card), ledger regenerated; core identity + renaming +
+no-converse fence survive both cycles; repair g1's. **Lot 2, L594** —
+refuted-as-stated (R-2 consumes L579(iv) tier-0 load-bearing while
+labeled proved; wild-subcorpus census unauditable) — card flipped
+refuted/tier 0; R-1 survives both cycles; repair g1's. **Lot 1,
+L576-SZ** — refuted-as-stated (Lemma SZ "j ≥ 4" covered only at j ≥ 6 +
+exhaustive j = 6,7,8; the omitted j = 5 clause is TRUE by the verifier's
+own 3,698/3,698 enumeration; 4^60·2^197 < 205^60 re-verified) — card
+status already `open`, no flip; repair g0's (restate j ≥ 6 or add the
+j = 5 leg). Consumer sweep: no depends_on consumers of L594/L596;
+text mentions are vocabulary-only (L428's coset_minimum_duality route
+flagged to g1 at MANAGE). **The two-cycle survivor set stands exactly
+{L683, L582, L581-PI}** — no lot reached two cycles.
+
+Fingerprint (computed after ALL wrap-up writes — the transfer lead
+filing + evidence legs, both pointer paragraphs, the L596/L594 card
+flips + ledger regeneration, the compass rewrite, the orchestration
+prune, and both post-mortems): `6e430fc09788b381746ab504e135f61477b2e62b`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

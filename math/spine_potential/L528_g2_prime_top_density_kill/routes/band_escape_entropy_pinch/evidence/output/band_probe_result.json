@@ -1,0 +1,157 @@
+{
+  "scope": {
+    "anchors": 60000,
+    "T_word_length": 162625,
+    "complexity_lengths": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "balance_lengths": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "balance_windows_exhaustive": true
+  },
+  "constants_diagnostic_only": {
+    "log2_3": "1.584962500721156181453738943947816508759814407692481060455752654541098",
+    "gamma": "0.7095112913514547769761902621740141406150037352361072230744539062877192",
+    "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877",
+    "binary_entropy_gamma": "0.8693517071584288267295295988046268515641783535330815382685194949179281",
+    "cap_rate": "0.3208518487940354967021333341924291643698709117708280138310142917937273",
+    "cstar": "3.116703250296463888771785737740145415183737572833044951538296217446541"
+  },
+  "exact_band_failures": [],
+  "exact_balance_failures": [],
+  "balance_rows": [
+    {
+      "ell": 32,
+      "start_j": 74,
+      "windows_exhausted": 59895,
+      "max_abs_K_minus_gamma_ell": "2.29563867675344713676191161043154750031988047244456886161747499879299",
+      "argmax_j": 75,
+      "min_K": 22,
+      "max_K": 25,
+      "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877"
+    },
+    {
+      "ell": 64,
+      "start_j": 74,
+      "windows_exhausted": 59863,
+      "max_abs_K_minus_gamma_ell": "3.59127735350689427352382322086309500063976094488913772323494999758597",
+      "argmax_j": 75,
+      "min_K": 45,
+      "max_K": 49,
+      "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877"
+    },
+    {
+      "ell": 128,
+      "start_j": 128,
+      "windows_exhausted": 59745,
+      "max_abs_K_minus_gamma_ell": "4.18255470701378854704764644172619000127952188977827544646989999517194",
+      "argmax_j": 129,
+      "min_K": 90,
+      "max_K": 95,
+      "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877"
+    },
+    {
+      "ell": 256,
+      "start_j": 256,
+      "windows_exhausted": 59489,
+      "max_abs_K_minus_gamma_ell": "3.3651094140275770940952928834523800025590437795565508929397999903439",
+      "argmax_j": 256,
+      "min_K": 181,
+      "max_K": 185,
+      "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877"
+    },
+    {
+      "ell": 512,
+      "start_j": 512,
+      "windows_exhausted": 58977,
+      "max_abs_K_minus_gamma_ell": "3.7302188280551541881905857669047600051180875591131017858795999806878",
+      "argmax_j": 512,
+      "min_K": 363,
+      "max_K": 367,
+      "B_c2": "6.838045165405819107904761048696056562460014940944428892297815625150877"
+    }
+  ],
+  "complexity_rows": [
+    {
+      "N": 8,
+      "p": 9,
+      "log2_p_over_N": "0.3962406251802890453634347359869541271899536019231202651139381636352746"
+    },
+    {
+      "N": 16,
+      "p": 26,
+      "log2_p_over_N": "0.2937774823838182600248007908910434208517772751119398355961539703651784"
+    },
+    {
+      "N": 32,
+      "p": 91,
+      "log2_p_over_N": "0.2033685825062092583699619366090164231959207196174118172879923515597868"
+    },
+    {
+      "N": 64,
+      "p": 309,
+      "log2_p_over_N": "0.1292416098110058525392908087090349154992624855369705966214195398925748"
+    },
+    {
+      "N": 128,
+      "p": 1136,
+      "log2_p_over_N": "0.07929489937113032860474020930957832539371754027729275627208906826157906"
+    }
+  ],
+  "anchor_complexity_rows": {
+    "8": 20,
+    "16": 61,
+    "32": 215,
+    "64": 688,
+    "128": 1832
+  },
+  "survey_fixture_exact_match_on_anchor_word": true,
+  "survey_fixture_stream_mislabeled_as_T_word": true,
+  "mutation_controls": {
+    "all_depth2_run_start": 10000,
+    "all_depth2_run_length": 64,
+    "balance_holds_after_mutation": false,
+    "tau_plus_one_sharpness": {
+      "seed": 55,
+      "N": 8,
+      "tau": 18,
+      "earlier_position": 4,
+      "factor": "01111010"
+    }
+  },
+  "theorem_A_bounded_census": {
+    "seed_bound": 500,
+    "step_cap": 5000,
+    "N_bound": 16,
+    "nonvacuous_cases": 1008,
+    "violations": [],
+    "tau_plus_one_sharpness_control": {
+      "seed": 55,
+      "N": 8,
+      "tau": 18,
+      "earlier_position": 4,
+      "factor": "01111010"
+    }
+  },
+  "orbit_27_control": {
+    "states_before_repeat_or_cap": 71,
+    "repeat_index": 69,
+    "first_non_gap_one_anchor": 6,
+    "registered_hypotheses_reject_control": true
+  },
+  "verdict": "SURVIVED_PROBE",
+  "limitations": [
+    "Finite complexity measurements do not prove an asymptotic rate.",
+    "The analytic balance-counting and growth-floor composition needs a proof audit.",
+    "No positive realization of the greedy infinite word was assumed or constructed."
+  ]
+}
