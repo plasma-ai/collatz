@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T23:50:07Z
+updated: 2026-07-30T01:42:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -79,6 +79,14 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
+x' = Ax + B with B > 0 the +1 carry, so the critical
+random-difference-equation dichotomy imports as a light-payment
+forced profile. The band-narrow stratum is decided: a complete
+finite certificate gives six exact carries, uniformly bounded with
+positive per-return dispersion for every phase — the comparator
+must be band-adaptive; the CLT-scale instantiation is dead there.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the

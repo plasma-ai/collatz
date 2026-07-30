@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T23:50:07Z
+updated: 2026-07-30T01:43:09Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -22,10 +22,10 @@ updated: 2026-07-29T23:50:07Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/_index|anchor_ladder_decomposition/]]: Open route (lead): SC_HIRC by exact all-points decomposition of the
 supercritical mass over the pd-anchor ladder — the Denjoy–Koksma/
 Ostrowski proof shape with per-block distinct-integer packing as the
-a.e./all crossing device; reduces the door's remaining obligation to
-the clock-coupling inequality alone. Step (i) of the pre-registered
-battery is probed and survived (exact reassembly, machine evidence);
-steps (ii)–(iii) are the open gate.
+a.e./all crossing device. All three battery steps are probed and
+survived (machine evidence); step (ii)'s domination is termwise given
+the envelope, so the route stands or falls on the clock-coupling/
+summability residual alone.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
@@ -65,11 +65,11 @@ rule survive as instruments.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
-resource for block-entry chain contraction. Carried by a mint-ready
-count-bank exchange inequality (nu bounded by the funding bank at
-base value) that closes the currency loop between the count cap and
-the reciprocal-sum floor; the gap is the H2-conditioned spray cap,
-where the SP2 pigeonhole and the floor program meet.
+resource; carried by a mint-ready count-bank exchange inequality.
+The registered residue-granularity contraction statistic is
+falsified on data (the conditioning pins the left entry residue and
+buys nothing on the right); any retry must first specify a class map
+retaining return-word/excess data plus an asymptotic normalization.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer
@@ -121,12 +121,12 @@ front to adopt, rank, or grade dead.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
 realizer of every stage-N prefix factors exactly as
-n_min(N) = D(N) + (xi_N - 1)/A(N), so subunit-carry depletion (arm A)
-and cylinder-minima growth (arm B) are one object: the least member
-xi_N of the stage-end value coset must outrun the carry. Names the
-Z_3 coset dock explicitly; the displayed arm-A configuration is dead
-by the saturation identity; the surviving word-level enemy is the
-saturated-dip schedule.
+n_min(N) = D(N) + (xi_N - 1)/A(N); the least coset member xi_N must
+outrun the carry, with the Z_3 dock at the xi-coset. Displayed arm A
+is dead by saturation. The realizer equivalence closes the
+enemy-search lane: bounded (xi - Gamma)/A is exactly a fixed
+positive integer realizing the whole word — the estimate IS
+non-realizability, never a cheaper reduction.
 
 ***
 

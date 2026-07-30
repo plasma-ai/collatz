@@ -3,11 +3,11 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray
 desc: |
   Open route (map-lead): dock the H2-cap door onto the floor program's
   spray residual, with H2's finite anchor-type alphabet as the pinning
-  resource for block-entry chain contraction. Carried by a mint-ready
-  count-bank exchange inequality (nu bounded by the funding bank at
-  base value) that closes the currency loop between the count cap and
-  the reciprocal-sum floor; the gap is the H2-conditioned spray cap,
-  where the SP2 pigeonhole and the floor program meet.
+  resource; carried by a mint-ready count-bank exchange inequality.
+  The registered residue-granularity contraction statistic is
+  falsified on data (the conditioning pins the left entry residue and
+  buys nothing on the right); any retry must first specify a class map
+  retaining return-word/excess data plus an asymptotic normalization.
 tags: []
 sources: []
 status: open
@@ -117,10 +117,29 @@ tables are realized
 ([[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]);
 only the liminf-over-blocks form is live. Twin: vacuous (above).
 
-**First probe (compute, cheap).** On long-climb seeds (27, 703, 26623,
-77031), classify pd anchors by type (sigma, rho) at V ∈ {2, 3};
-tabulate block-entry pair classes conditioned on the recurring type
-against unconditioned counts; the contraction statistic is the ratio of
-joint-class counts to single-count products. No conditioned shrinkage
-on data kills the lead cheaply; shrinkage licenses the pose. Grade any
-pose against the spray terrain's recorded obstructions before cutting.
+**First probe — RUN, fired negative (the registered residue
+instantiation is falsified on data).** As registered: on seeds 27, 703,
+26623, 77031 at V ∈ {2, 3}, pd anchors classified by type
+(sigma, rho) = (D3(x_{s+1}), x_s mod 2^{V+1}), consecutive dyadic-block
+entry pairs classed by their residues mod 2^{V+1}, conditioned on the
+most frequent recurring type against unconditioned counts (exact
+integer tabulation on each seed's distinct-value prefix). Across all
+eight seed/V rows — 298 entry pairs, 46 conditioned pairs, 7 nontrivial
+conditioned rows — the conditioned joint/product ratio was EXACTLY 1 in
+every nontrivial row, against unconditioned ratios ranging 5/14 to 1.
+The obstruction, named: at residue granularity the conditioning is
+DEGENERATE — the recurring-type window pins the LEFT entry residue to a
+single class and carries no information about the right entry, so the
+normalized conditioned statistic cannot fall below 1. What died is the
+residue-granularity contraction statistic; the held chain (entries 1–5)
+and the pigeonhole frame stand, but the gap at entry 6 no longer
+carries a live posed probe. Reopen condition: specify a class map
+retaining return-word/excess data (not residues alone) together with an
+asymptotic normalization for the joint/product comparison — any
+computation before that specification re-walks the degenerate
+statistic. The exchange inequality's deterministic evidence leg is
+carried with the identity layer at
+[[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/evidence/_index|the
+stage-end route's evidence]] (mutation-convicted: distinctness is
+load-bearing); the mint (entry 4) remains posed and is unaffected by
+the negative verdict.

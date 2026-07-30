@@ -805,3 +805,190 @@ filing debt: paying-witness evidence hardening, funding/even-bank
 composition record, phi_aff filing after P1. Door-facing items riding
 the digest (parent's pen): arm-A frontier renormalization, way-in-(b)
 V-blindness verdict, battery-1' addition, bounded-depth-core datum.
+
+### Base-value-charge probe-queue execution pass (the carried five-item
+### queue run whole on the detached exact-arithmetic seat; grades below
+### are this pass's product — no fan-out launched)
+
+Provenance: verdicts + scripts + tables under tmp/experiment/probes_bvc/
+(per-item subdirs; tmp/experiment/SUMMARY.md is the seat's closing
+report) while scratch survives. All five in-line items executed; the two
+below-line phi_aff probes (P2 genuine-anchor control, P3 H2-legal
+pressure) carried un-run as registered. Every formulation was
+pre-registered in its verdict block before output was examined; exact
+integer/Fraction arithmetic on every decision path (logs are display
+renderings of exact data). Decisive artifacts FILED in-repo (four
+evidence legs, all bare-run exit 0, cited in the marks). Seat note: the
+seat rebuilt its dispatch copy (probes_bvc/QUEUE.md) from the plan +
+route pages after its step-mandated purge — reconstruction faithful to
+the plan's five-item order, verified at grading.
+
+- **band_narrow_decidable_now_P1** [mark, additive — PROBED, decision
+  LIGHT; the registered upgrade fires]. Comparator computation at
+  lengths 1e5/1e6, V ∈ {2,3}: 630,930 structural pd anchors at 1e6,
+  three returning types, SIX exact carry tokens in the entire observed
+  alphabet, max B = 6805/2048, max return gap 11 — invariant from 1e5 to
+  1e6; both registered scores strictly negative and falling (BR −14.07,
+  CLT −5.66 at 1e6). Deepening: complete length-19 factor census
+  (20/20 = n+1 rotation-coding complexity, zero Beatty fallbacks,
+  independent 1e5-prefix audit identical at parsed level) + elementary
+  rotation-cell derivation upgrade the verdict to EVERY phase under the
+  registered local type rule: B_k uniformly ≤ 6805/2048, all four
+  discount pairs 3^O ≠ 2^L so per-return dispersion is strictly
+  positive, both registered comparators → −∞. LIGHT branch as
+  registered: the comparator is proven band-adaptive on the mechanical
+  family and the CLT-scale instantiation of the forced profile is
+  KILLED on record; the depletion obligation does NOT contract to
+  band-wide via this half. Scope honesty (the seat's own): settles the
+  mechanical band-narrow family only — neither global Phi_aff pinch
+  clause. Composes with lamperti_criticality_note (band-adaptive =
+  log-corrected comparators, as that note predicted). Evidence FILED:
+  the decisive census + certificate leg at
+  leads/phi_aff_critical_affine_charge/evidence/ (bare run exit 0);
+  the 1e6 comparator tables stay scratch (p1_band_narrow/).
+- **phi_aff_critical_affine_charge** [mark, additive — band-narrow half
+  PROBED (P1 LIGHT); filing debt CLEARED]. Filed as
+  leads/phi_aff_critical_affine_charge/ on L528's ladder per the filing
+  law (now probed). Canon sweep run before filing (four clauses: L528
+  whole ladder + g2_divergence swept for the return-carry ledger object
+  and the factor-census certificate, by object and by formula shape in
+  both clock vocabularies — no prior carrier; the affine recursion
+  itself is stage_end's identity layer, cited not re-derived). The
+  charge's comparator obligation is pinned band-adaptive; the three
+  honest gaps G1–G3 stand unchanged; composes with the reset route's
+  SP2 block (cross-cited both ways at filing).
+- **stage_end_coset_factorization** [mark, additive — probes Q2 + Q5(a)
+  run]. (a) Identity layer HARDENED: all-4096 length-12 exhaustive leg,
+  zero failures on every applicable identity (affine carry, Terras
+  residue, least-realizer factorization, xi-coset floor,
+  saturation/climb), with the (10)^inf coasting control holding least
+  realizer 1 through 32 blocks. (b) The (xi−Gamma)/A escape probe
+  SURVIVED as registered: all three saturated-dip variants (word-H2,
+  depth-2 anchors, tame visits, growing carry) escape at
+  log2(n_min) ≈ N (4992–4999 bits at N = 5,000), the certified critical
+  mechanical word escapes at 99,998.87 bits at N = 100,000 with carry
+  +10.15 bits, and the four genuine controls stay fixed-realizer-bounded
+  (n_min ≤ seed, as the fence requires). No designed word supplied the
+  bounded-ratio/unbounded-carry enemy. (c) NEW STRUCTURAL SHARPENING
+  (the seat's deepening, elementary, engaged and checked at grading):
+  (xi−Gamma)/A = n_min IDENTICALLY (checked exactly on every table
+  row), and by cylinder nesting + pigeonhole, n_min(N) bounded ⟺ one
+  fixed positive integer realizes the entire infinite word;
+  n_min(N) → ∞ ⟺ non-realizability — with unbounded Gamma the realizer's
+  orbit is unbounded (x_N = A·r + Gamma ≥ Gamma), divergent under the
+  route's Div hypothesis. CONSEQUENCE: the "sharper enemy corner" search
+  lane is CLOSED — a bounded designed enemy would itself construct the
+  fixed divergent orbit the door excludes; arm B's estimate IS
+  non-realizability in coset coordinates (exact equivalence, not a
+  grading convention). The route's open gap re-posed on the page:
+  clause-(ii)-side forcing of non-realizability; the finite-family
+  search retires to fence-sanity duty. Evidence FILED:
+  routes/stage_end_coset_factorization/evidence/ (identity-layer leg +
+  escape-profile leg, bare runs exit 0). BEARING on the parked stewart
+  dock: the map's frontier phrasing "least positive representatives of
+  nested parity cylinders → ∞" IS this n_min object — the equivalence
+  says it is not a new value-bearing invariant but the non-realizability
+  restatement itself; the parked re-pose should consume this before any
+  candidate hunt.
+- **anchor_ladder_decomposition** [mark, additive — steps (ii)+(iii)
+  PROBED; the registered battery is now EXHAUSTED]. (ii) SURVIVED: 210
+  record/depth-cut combinations, 9,393 tame endpoints, 522,222 pd-cut
+  blocks, 413,085 nonempty priced blocks, ZERO reassembly or packing
+  failures; least exact price/mass ratio 194/125 for plain AND
+  depth-stratified diagnostics at depth cuts 2, 3, 4. (iii) both word
+  controls correctly DENIED the integer packing price (mechanical
+  4,096-letter control: no fixed positive integer supplies
+  pairwise-distinct block values, per-prefix realizers excluded by the
+  registered fence; (100)^inf at x = 1/5: nonintegral repeating
+  realizer) while reassembling cleanly (3,434 and 2,891 blocks, zero
+  failures) — the composition is NOT word-level. HONESTY (the seat's
+  deepening, checked): step (ii)'s domination is TERMWISE —
+  1/A(j) = x_r·P(j)/x_j ≤ x_r·P(b)/x_j with P(b) replaced by the
+  registered L326 envelope — so it cannot fail on honest orbits once
+  factorization + envelope are accepted; 194/125 is the envelope
+  constant on a tight one-term block, not emergent contraction. Step
+  (ii) was an implementation/envelope check, not a mathematical gate;
+  the discriminating content of the battery was (iii)'s controls and
+  the exactness itself. The route now stands or falls on the
+  clock-coupling/summability residual ALONE (prices summed across the
+  pd ladder at tame endpoints using H2) — sharper honest statement of
+  the same open content, recorded on the page. Evidence FILED:
+  routes/anchor_ladder_decomposition/evidence/ (steps (ii)+(iii) leg
+  beside step (i)'s main.py, bare run exit 0).
+- **h2_conditioned_spray_dock** [mark, additive — first probe FIRED
+  NEGATIVE: FALSIFIED-AS-PROBED, the registered finite instantiation].
+  The page-registered cheap kill fired: on all 8 seed/V rows (seeds
+  27/703/26623/77031, V ∈ {2,3}; 298 entry pairs, 46 conditioned pairs,
+  7 nontrivial conditioned rows), the conditioned joint/product ratio
+  was EXACTLY 1 in every nontrivial row against unconditioned ratios
+  5/14–1: the recurring-type conditioning pins the LEFT entry residue to
+  a single class and buys nothing on the right — residue-granularity
+  class data is DEGENERATE under type conditioning; zero contraction.
+  WHAT DIED: the conditioned residue-class contraction statistic as
+  registered (the route's only posed probe). WHAT LIVES: the held chain
+  (L315 → face split → L581 → count–bank exchange mint → floor
+  reduction) and the dock frame; the route's "asymptotic class-growth"
+  object was never defined. refine: any retry FIRST specifies a class
+  map retaining return-word/excess data (not residues alone) plus an
+  asymptotic normalization — computation before that specification is
+  burn. GRADE MOVEMENT (additive, prior row stands as history): the
+  route no longer carries a live posed sub-problem — it reads at note
+  strength until the refined class map is specified; obstruction +
+  refinement recorded on the route page (killing aggregate inlined).
+  Probe artifacts scratch (q4_spray/; killing script exits 1 by design).
+- **count_bank_exchange** [mark, additive — mutation leg RUN, green;
+  mint-ready strengthened]. Zero failures at all 593 distinct-prefix
+  points of the four registered orbits (max nu 33/44/36/47); the
+  duplicate-value mutation was CONVICTED ([1,1,3] supplies three counted
+  values below target 5 against cap 2) — distinctness is load-bearing
+  exactly as the mint requires. Evidence FILED with the identity-layer
+  leg at routes/stage_end_coset_factorization/evidence/ (one canonical
+  leg; the spray-dock page's mint step cites it — compose, never
+  duplicate). Mint (one page) remains posed.
+
+Carried queue after this pass, in value order: (1) phi_aff P2
+(genuine certified pd anchors on convergent controls) then P3 (H2-legal
+finite-type pressure) — below-line as registered, specs in report 03 and
+the phi_aff lead page; (2) the re-posed stewart dock — NOW CONSUMES the
+Q2 equivalence first (see the stage_end mark's bearing note); (3) any
+refined spray-dock class map (blocked on specification, not compute).
+Filing debt after this pass: funding/even-bank composition record and
+sp2_tame_branch_price cross-note CLEARED (reset route page touched at
+the phi_aff cross-cite); paying-witness hardening still CONDITIONAL
+(battery-1' not adopted; parent's pen). Ledger state: TERMINAL-CLEAN
+AND PROBE-CURRENT — every queue item graded or explicitly carried.
+
+### Parent re-aim marks (directive 693B00B8, received after the probe
+### pass closed; recorded here so the next PREPARE reads a current
+### queue)
+
+- **band_narrow_decidable_now_P1** [mark, additive — question CONSUMED
+  upstream]. The parent's L584 mint
+  (g2_divergence/z/L584_canonical_word_values_form_all_scale, verdict
+  SURVIVED per the directive) decides the band-narrow half of clause
+  (iii) in the VALUES form — dead at every scale/intercept/rung (Lemma
+  P + Theorem C). This pass's P1 had already executed when the
+  directive landed (probe seat closed 01:25Z, directive 01:46Z): the
+  word-side carry-ledger LIGHT verdict is consonant with L584's
+  values-side kill (both sides deny the band-narrow stratum any
+  violation of the obligation), and the marginal spend was small (one
+  item of the $10.75 probe line). No further spend on the word-side
+  band-narrow question; any residual P1-shaped work re-scopes to what
+  L584 does NOT cover, per the directive.
+- **Queue re-aim (supersedes the carried-queue order recorded above).**
+  The center gate — windowed ⟨2⟩-coset minima at S-unit conductors,
+  L568 rung-transfer — now OUTRANKS word-side refinements as the
+  front's next value-side input: windowed_coset_minima_survey2 (narrowed
+  spec standing) moves to the TOP of the survey aims; phi_aff P2/P3
+  deprioritized (word-side). RE-GRADE OBLIGATION at the next weave:
+  read stage_end_coset_factorization and h2_conditioned_spray_dock
+  against L584 + the (RES) obligation on h2_cap_div (word-level ledgers
+  provably do not self-contradict — the saturating-schedule verdict) —
+  the clause-(ii) forcing gap and the SP2 pigeonhole look
+  band-wide-side (live), but the verdict must be stated against the
+  new fence, not the pre-L584 board. anchor_ladder's clock-coupling
+  residual stays valuable (the band-wide arm's object, per the
+  directive). (R-a)/(R-b) dissolved on g2z_all_scale — the (R-a)
+  CUT-AT-PLAN row's sibling-ownership reason is moot but the cut
+  stands (no fan-out there without the center-gate re-aim consuming
+  it).

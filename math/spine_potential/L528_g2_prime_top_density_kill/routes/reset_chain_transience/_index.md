@@ -169,7 +169,20 @@ corrected scales with excursion-second-moment inputs — so the sought
 liminf-form coupling should be posed at log-corrected functionals of the
 reset seed (x·log x-scale in chain coordinates), not at re-weightings of
 the dead affine family: the affine failure was forced by the window, not
-by the coordinates.
+by the coordinates. (v) *The funding/even-bank composition record (exact
+change of variables).* The base-value funding stream IS the
+anchor-coordinate even-bank ledger up to an exact convergent boundary
+residual: summed between base r and stage N, the two ledgers differ by
+exactly log2(1 + 1/x_r) − log2(1 + 1/x_{r+N}) (per-block reservoir
+formula verified exact at recording). The
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]'s
+L577(C)-summed toll is NOT this object — the toll is the (d, g)-ledger
+part, and the funding stream is exactly the slack that ceiling's
+reduction discards — so a funded pose cannot cite the toll ceiling as a
+funding cap, and conversely the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
+bank coordinates transport to base-value funding statements at the cost
+of the boundary residual only.
 
 **Sign story.** Clause (ii)'s forcing input is the funding stream η̃, whose
 increments are positive exactly because c = +1 (the sign datum read on
@@ -220,6 +233,19 @@ rational realizer, fail on the mechanical word's per-prefix tower
 and be liminf-form per the infinite-excursion brick. The named wall it
 attacks: no recorded instrument converts "pd and shallow" into value
 data — the shallow-anchor blindness this route's coupling must break.
+Two adjacent records in exactly these pigeonhole coordinates, composed
+here rather than duplicated: the affine-return-map charge
+([[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge]])
+poses the coupling's payment profile on the same-type return recursion
+x' = Ax + B, with its band-narrow stratum decided (a complete finite
+certificate forces any surviving comparator to be band-adaptive — the
+log-corrected scale instrument (iv) already prescribes); and the tame
+same-type recurrence price (recorded as the supporting instrument on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock]]):
+distinct values in one residue class mod 2^{V+1} make tame same-type
+recurrence funding demand linear in the recurrence count and, with
+L326, tame same-type anchors i^9-sparse — SP2's renewal accounting must
+survive that sparsity, which shapes the pose without adding leverage.
 
 **Adjacent quarry entry (recorded here, ledger-carried).** The S-adic
 bad-approximation form: H2 at an anchor says the forward orbit's 2-adic

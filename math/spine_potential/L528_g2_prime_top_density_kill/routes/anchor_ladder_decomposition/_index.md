@@ -4,26 +4,26 @@ desc: |
   Open route (lead): SC_HIRC by exact all-points decomposition of the
   supercritical mass over the pd-anchor ladder — the Denjoy–Koksma/
   Ostrowski proof shape with per-block distinct-integer packing as the
-  a.e./all crossing device; reduces the door's remaining obligation to
-  the clock-coupling inequality alone. Step (i) of the pre-registered
-  battery is probed and survived (exact reassembly, machine evidence);
-  steps (ii)–(iii) are the open gate.
+  a.e./all crossing device. All three battery steps are probed and
+  survived (machine evidence); step (ii)'s domination is termwise given
+  the envelope, so the route stands or falls on the clock-coupling/
+  summability residual alone.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:55:00Z
-updated: 2026-07-29T22:06:35Z
+updated: 2026-07-30T01:40:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/_index|evidence/]]: Machine evidence for the route's step (i): the exact block
-decomposition of the supercritical mass S(N) at tame endpoints over
-consecutive-pd segments reassembles byte-exactly, with the L325(c)
-telescope, the reset law, and the registered packing envelopes
-checked per block on integer orbits and the capped rational control.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/_index|evidence/]]: Machine evidence for the route's kill battery: step (i)'s exact block
+reassembly of S(N) at tame endpoints (main.py), and steps (ii)-(iii)
+(steps_ii_iii.py) — per-block packing-vs-mass domination on honest
+orbits at depth cuts 2/3/4 with both word controls correctly denied
+the fixed-integer packing price.
 
 ***
 
@@ -80,7 +80,7 @@ Sign-site: S's terms are positive exactly because c = +1 (the sign datum
 on L146's P2 leg); on the twin the carry changes sign and the CT cell is
 empty — the machinery fails vacuously at c = −1, as the lens requires.
 
-**Kill battery (pre-registered; step (i) run, steps (ii)–(iii) open).**
+**Kill battery (pre-registered; all three steps run).**
 Three steps, falsification-shaped: (i) derive the exact block
 decomposition of S(N) at a tame endpoint over consecutive-pd segments
 from the reset law + L325(c) alone (one page), with an exact-arithmetic
@@ -112,6 +112,26 @@ clocks is precisely the clock-coupling residual of paragraph (c), and
 the decomposition neither assumes nor advances it. Step (i) is
 bookkeeping made exact; the route's open content is untouched by it.
 
-**Next increment.** Step (ii) — the per-block packing-vs-mass comparison
-on honest orbits, with step (iii)'s mechanical-word control beside it;
-both file under this route's `evidence/` when run.
+**Steps (ii)–(iii) stand** (machine evidence under this route's
+`evidence/`, `steps_ii_iii.py`, exit 0 = green): across 210
+record/depth-cut combinations, 9,393 tame endpoints, and 522,222 pd-cut
+blocks (413,085 nonempty priced), the plain and depth-stratified
+L326/L259 diagnostics dominated every block's reciprocal-A mass at
+depth cuts 2, 3, and 4 with least exact ratio 194/125 and zero
+failures; the certified mechanical control (3,434 blocks) and the
+(100)^∞ rational control (2,891 blocks) reassembled cleanly while both
+were correctly DENIED the fixed-integer packing price — the composition
+is not word-level. Scope honesty, kept exact on the evidence page: the
+step-(ii) domination is TERMWISE (1/A(j) = x_r·P(j)/x_j ≤ x_r·P(b)/x_j,
+with P(b) replaced by its registered L326 envelope), so it cannot fail
+on an honest orbit once the factorization and envelope are accepted —
+step (ii) verified implementation and envelope, never emergent
+contraction, and the battery's discriminating content was step (iii)'s
+denied controls plus the exactness itself.
+
+**Next increment.** The battery is exhausted; the route's sole open
+content is the clock-coupling residual, now stated at its sharpest:
+show the per-block prices, summed across the pd ladder at tame
+endpoints, are controlled using H2 — the endpoint-dependent
+supercritical filter across the anchor and tame clocks is the entire
+remaining gap, and no per-block (termwise) comparison can close it.

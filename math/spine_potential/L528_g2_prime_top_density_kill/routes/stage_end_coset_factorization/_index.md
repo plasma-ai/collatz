@@ -3,22 +3,29 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_fact
 desc: |
   Open route (lead): the door's two frontier arms unified — the least
   realizer of every stage-N prefix factors exactly as
-  n_min(N) = D(N) + (xi_N - 1)/A(N), so subunit-carry depletion (arm A)
-  and cylinder-minima growth (arm B) are one object: the least member
-  xi_N of the stage-end value coset must outrun the carry. Names the
-  Z_3 coset dock explicitly; the displayed arm-A configuration is dead
-  by the saturation identity; the surviving word-level enemy is the
-  saturated-dip schedule.
+  n_min(N) = D(N) + (xi_N - 1)/A(N); the least coset member xi_N must
+  outrun the carry, with the Z_3 dock at the xi-coset. Displayed arm A
+  is dead by saturation. The realizer equivalence closes the
+  enemy-search lane: bounded (xi - Gamma)/A is exactly a fixed
+  positive integer realizing the whole word — the estimate IS
+  non-realizability, never a cheaper reduction.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-07-30T00:20:00Z
+updated: 2026-07-30T01:40:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/evidence/_index|evidence/]]: Machine evidence for the route's identity layer and escape profiles:
+every identity of the layer holds exhaustively at word length 12 with
+the coasting control and the count-bank exchange (mutation-convicted),
+and the (xi - Gamma)/A = n_min profiles escape on every designed
+saturated-dip and mechanical family while genuine controls stay
+fixed-realizer-bounded.
 
 ***
 
@@ -51,6 +58,51 @@ statement — the Z_3 coset dock the lens demands is the xi-coset, and
 the route welds to the S-unit
 [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
 door through the realizer ladder.
+
+**The realizer equivalence (exact; the enemy-search lane closed).**
+The factorization simplifies further: D = (1 − Gamma)/A, hence
+
+    (xi_N − Gamma(N)) / A(N) = n_min(N)
+
+IDENTICALLY on every finite prefix (machine-checked exactly on every
+profiled family, evidence below). With C_N the positive integers in the
+length-N parity cylinder and the cylinders nested, pigeonhole gives the
+sharp sequential form: n_min(N) is bounded iff one fixed positive
+integer realizes the entire infinite word, and n_min(N) → ∞ iff no
+fixed positive-integer realizer exists. When additionally Gamma is
+unbounded along the word, any realizer's orbit is unbounded
+(x_{r+N} = A(N)·r·P(N) ≥ Gamma(N) at the realizer's own base), hence
+divergent under the route's Div hypothesis. Consequence: a word-H2/CT
+family holding the ratio bounded with unbounded carry cannot be
+exhibited without constructing the very fixed divergent orbit the door
+excludes — the "sharper enemy corner" search retires to fence-sanity
+duty, and the estimate is revealed as the non-realizability statement
+in coset coordinates (the door frontier's "least positive
+representatives of the nested parity cylinders → ∞", carried on the
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|map
+of record]], is this same object — not a new value-bearing invariant).
+The fixed-realizer crossing is exact structure, not a grading
+convention.
+
+**Machine evidence (this route's `evidence/`, exit 0 = green).** Two
+deterministic legs. The identity leg: every applicable identity of the
+layer (affine carry, Terras residue, least-realizer factorization,
+xi-coset floor, saturation, climb-necessity dip cap, coasting trap)
+holds on all 4,096 binary words of length 12 with zero failures, the
+(10)^∞ coasting control holds least realizer 1 through 32 blocks, and
+the count–bank exchange inequality holds at every distinct-prefix point
+of the four registered long-climb orbits (593 points; the
+duplicate-value mutation is convicted, so distinctness is
+load-bearing). The escape-profile leg: three saturated-dip variants
+(word-H2 depth-2 anchors, tame visits, growing carry) escape at
+log2 n_min ≈ N, the certified critical mechanical word escapes with
+growing carry, and the four genuine controls stay
+fixed-realizer-bounded (n_min ≤ seed) — no designed word supplies a
+bounded-ratio/unbounded-carry family, exactly as the equivalence
+requires. A wider deterministic run (saturated steps 5,000; mechanical
+prefix 100,000, reaching log2 n_min = 99,998.87 with carry growth
++10.15 bits) is clean under the same scripts with flags named in the
+legs.
 
 **The saturation brick (why the displayed arm A is dead as a forcing
 target).** On every divergent positive germ the carry saturates
@@ -110,21 +162,24 @@ never on F-D.
 
 **First increments.** (1) Mint the identity layer — the factorization,
 the reservoir/depletion identities behind D and G, the saturation
-brick, and the two structural laws — as one or two claim pages with
-deterministic evidence legs (an exhaustive all-words check at length 12
-plus long-orbit spot checks; the derivations are elementary from the
-carry form). (2) Probe the estimate's shape: compute
-(xi_N − Gamma)/A along adversarially phase-optimized saturated-dip
-words, the door's critical mechanical word, and genuine long-climb
-orbit prefixes — a word family holding it bounded under word-H2/CT with
-unbounded carry would be a sharper enemy corner; universal escape
-strengthens the route. (3) The estimate itself at the tame subsequence,
-deterministic form only: the three-distance/Ostrowski structure of the
+brick, and the two structural laws — as one or two claim pages (the
+deterministic evidence legs now stand under this route's `evidence/`;
+the derivations are elementary from the carry form). (2) The
+estimate-shape probe is RUN (evidence above): universal escape on every
+designed family, controls fixed-realizer-bounded, and the realizer
+equivalence closes the enemy-search lane — any re-run is fence-sanity
+only. (3) The estimate itself at the tame subsequence, deterministic
+form only: the three-distance/Ostrowski structure of the
 2^{−N} mod 3^{O(N)} orbit against a window of width O(x_r) above Gamma
 at exponentially growing modulus (the F-B-compatible reading); the
 band-narrow stratum is priced by
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified terrain —
-cite, never recompute rungs (sibling-owned probe cell).
+cite, never recompute rungs (sibling-owned probe cell). The open
+content, sharpened by the equivalence: the clause-(ii)-side forcing of
+NON-REALIZABILITY — what makes divergence-with-cofinal-tameness deny
+every fixed positive integer the whole word — is the route's standing
+obligation, and any candidate must consume the fixed realizer at
+unbounded precision through the xi-coset landings.
 
 **Reformulation contract.** Direction: the estimate is equivalent to
 the door's frontier implication (both arms), hence sufficient for

@@ -1,15 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence
 desc: |
-  Machine evidence for the route's step (i): the exact block
-  decomposition of the supercritical mass S(N) at tame endpoints over
-  consecutive-pd segments reassembles byte-exactly, with the L325(c)
-  telescope, the reset law, and the registered packing envelopes
-  checked per block on integer orbits and the capped rational control.
+  Machine evidence for the route's kill battery: step (i)'s exact block
+  reassembly of S(N) at tame endpoints (main.py), and steps (ii)-(iii)
+  (steps_ii_iii.py) — per-block packing-vs-mass domination on honest
+  orbits at depth cuts 2/3/4 with both word controls correctly denied
+  the fixed-integer packing price.
 tags: []
 sources: []
 created: 2026-07-29T22:15:00Z
-updated: 2026-07-29T22:15:00Z
+updated: 2026-07-30T01:40:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence
@@ -21,6 +21,14 @@ stdlib only, exact `int`/`Fraction` arithmetic throughout, no floating
 point on any decisive path. Exits nonzero on any reassembly, telescope,
 reset-law, or packing-envelope failure, or on an empty decisive test
 class.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/mechanical_word.py|mechanical_word.py]]:
+the certified mechanical-word generator steps_ii_iii.py loads for its
+step-(iii) control (certified rational enclosures of log_3 2; zero
+ambiguous-floor fallbacks on every run recorded here).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/steps_ii_iii.py|steps_ii_iii.py]]:
+steps (ii)–(iii) of the battery (detailed below the step-(i) record).
 
 ***
 
@@ -57,6 +65,41 @@ distinct-integer packing price.
 telescopes the UNFILTERED block mass Q_i, never the endpoint-dependent
 supercritical submass Q_i^sc(N): controlling that filter across the
 anchor and tame clocks is exactly the route's clock-coupling residual,
-and nothing here assumes it. No packing-vs-mass dominance (step (ii)) and
-no mechanical-word control (step (iii)) is tested here, and no finite run
-bears on SC_HIRC itself.
+and nothing here assumes it. No finite run bears on SC_HIRC itself.
+
+***
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/steps_ii_iii.py|steps_ii_iii.py]]:
+steps (ii)–(iii) of the battery, same arithmetic law (reuses main.py's
+classified prefixes and the certified mechanical-word generator filed as
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/evidence/mechanical_word.py|mechanical_word.py]]).
+Exits nonzero on any honest-orbit price failure at any depth cut, or if
+either word control receives a fixed-integer packing price.
+
+**What it checks.** Step (ii): on a bounded census of genuine positive
+orbits, at every tested tame endpoint and pd-cut block, both the plain
+and the depth-stratified (cuts 2, 3, 4) exact
+`x_r · P_envelope · Σ 1/x_j` diagnostics dominate the block's
+reciprocal-A mass, recording exact minimum slack. Step (iii): the same
+decomposition on the certified critical mechanical word and on the
+exact 2-adic period point 1/5 under the capped (100)^∞ stream must
+reassemble cleanly while the fixed-integer packing price stays
+UNAVAILABLE (mechanical: no one fixed positive integer supplies
+pairwise-distinct block values, per-prefix realizers excluded by the
+registered fence; periodic: nonintegral repeating realizer). A wider
+deterministic run of the same script (`--small-seed-max 127
+--small-steps 128 --reference-steps 384 --large-seeds 3 --large-bits 96
+--control-steps 4096`) covered 210 record/depth-cut combinations, 9,393
+tame endpoints, 522,222 blocks, 413,085 nonempty priced blocks, zero
+failures, least exact price/mass ratio 194/125 at every depth cut, with
+controls reassembling over 3,434 and 2,891 blocks and correctly
+unpriced.
+
+**Scope honesty.** The step-(ii) domination is termwise —
+`1/A(j) = x_r·P(j)/x_j ≤ x_r·P(b)/x_j` with `P(b)` replaced by its
+registered L326 envelope — so it cannot fail on honest orbits once the
+factorization and envelope are accepted; the observed minimum 194/125
+is the envelope constant on a tight one-term block, never emergent
+contraction. The leg verifies implementations and the realizer fence;
+the route's open content is the clock-coupling/summability residual,
+untouched by any finite run here.

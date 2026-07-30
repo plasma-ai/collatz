@@ -12,6 +12,21 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- SECOND recording, five-item queue (comparator probe with deepening
+  census, escape-profile search, packing steps with word controls,
+  conditioned-ratio statistic, hardening tail): EXPERIMENT line
+  $10.75 / 36.5 min wall on the codex seat — all five items plus two
+  deepening arguments and an independent audit rerun. Front line items:
+  PREPARE 2.21 + SYNC 0.55 + PLAN 3.56 + SURVEY (no launch: verify +
+  dispatch brief) 3.88. Whole shape lands ~$35–45 all-in with a heavy
+  REVIEW (grading + four evidence-leg filings + three route-page folds
+  + gates). The $20-line/$25-cap EXPERIMENT budget was ~2x actual.
+- Seat behavior worth knowing: the codex seat PURGES the tmp/experiment
+  dispatch copy at step start and reconstructs its own QUEUE.md from
+  the plan + route pages — put the complete brief in the PLAN file
+  itself (the seat reads it); a SURVEY-assembled QUEUE.md is a
+  convenience the seat may discard and rebuild faithfully.
+
 - The probe-first shape (no fan-out; detached exact-arithmetic seat runs
   a pre-registered probe queue; REVIEW files evidence + grades): the
   three-probe EXPERIMENT line recorded ≈ $7.7 against its $20 cap
@@ -184,12 +199,15 @@ updated: 2026-07-29T15:16:23Z
   is the honest fan-out maximum at fable rates until the pin defect is
   fixed upstream. All recorded iteration shapes fit many times over —
   tranche verdict PROCEED at every shape.
-- Probe queue at this re-arm: anchor-ladder steps (ii)+(iii) (gate OPEN
-  — step (i) survived); the stewart re-posed dock parked awaiting a
-  candidate value-bearing invariant (the map's new frontier phrasing,
-  least positive representatives of nested parity cylinders → ∞, is a
-  candidate shape). Open survey aims: the fenced Ψ/family-cut fan-out
-  re-aimed at obstruction (iv)'s reopening condition, and the narrowed
+- Probe queue standing: phi_aff P2 (genuine-anchor control) then P3
+  (H2-legal finite-type pressure); the stewart re-posed dock now
+  CONSUMES the realizer equivalence first (the map's frontier phrasing
+  — least positive representatives of nested parity cylinders → ∞ —
+  is exactly n_min, equivalent to non-realizability, not a new
+  value-bearing invariant; recorded on the stage_end route page); any
+  spray-dock retry is blocked on a class-map specification, never on
+  compute. Open survey aims: the fenced Ψ/family-cut fan-out re-aimed
+  at obstruction (iv)'s reopening condition, and the narrowed
   windowed_coset_minima_survey2 (value raised by the thin-funding
   dichotomy).
 
