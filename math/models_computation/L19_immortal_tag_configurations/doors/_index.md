@@ -7,12 +7,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:52:38Z
-updated: 2026-07-23T16:52:38Z
+updated: 2026-07-30T02:50:23Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/doors
 
 [[models_computation/L19_immortal_tag_configurations/_index|..]]
+
+[[models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/_index|minimal_programmable_extension/]]: Open door: the universality gap -- pose the minimal-gap object
+between the exact 3n+1 instance and the Conway-programmable
+generalized family. What is the smallest extension of the map
+(extra affine branches, moduli, register couplings) that
+Conway-style constructions CAN program, and what does the gap's
+exact boundary say about the instance? Commissioned maturation;
+tier-0 door.
 
 [[models_computation/L19_immortal_tag_configurations/doors/novelty_against_the_literature/_index|novelty_against_the_literature/]]:
 Open door: whether the two periodic words, or the observation that De Mol's
