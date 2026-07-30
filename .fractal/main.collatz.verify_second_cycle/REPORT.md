@@ -779,3 +779,20 @@ principal implication false and do not open a load-bearing gap after the
 displayed corrections.
 
 **Verdict: refutation-failed.**
+
+## Unadjudicated remainder — 45.2 isolation stop
+
+No second-cycle verdict is filed here for **Lot 4 L594**, **Lot 5 L596**, or
+**Lot 6, the repaired Lemma-SZ bridge in the L576 dossier**. Before any of
+those verdicts landed, a search for L594's frozen `152,980`/`16,632`
+wild-subcorpus provenance was scoped across the archive's `.fractal` tree and
+printed snippets from first-cycle `verify_mint_wave_b` plan, report, memory,
+and harness-README paths. Plan 45.2 expressly forbids reading those surfaces.
+
+No first-cycle executable code was run or copied, and no 45.2 harness or
+verdict was produced. Nevertheless, a verdict claiming full first-cycle
+independence on this vehicle would be void. Binding order prevents bypassing
+Lots 4–5 to adjudicate Lot 6. The exact incident is recorded in
+`tmp/execute/RECORD.md`; priority-8 radio UUID `3A5B127E` notified
+`main.collatz`. A fresh replacement vehicle must adjudicate the three named
+lots from the pin.

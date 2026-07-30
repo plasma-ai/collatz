@@ -27,3 +27,17 @@ updated: 2026-07-30T11:38:46Z
    both unsubscribed; `fractal radio subs` now prints headers only (EMPTY).
 
 Inbox: 0 unread, 0 total at first PREPARE. No KILL/STOP. No arrivals to log.
+
+## Iteration 45.2 (2026-07-30)
+
+1. Committed-clean / no-merge: `git status` — "nothing to commit, working tree
+   clean". `git log --merges main.collatz..HEAD` — prints nothing. No
+   `MERGE_HEAD` present.
+2. Merge-base re-run: `git merge-base HEAD main.collatz` prints
+   91c1fca6f2386723ecd7151886b2c49aaa4deac2 — literal match with the recorded
+   45.1 hash. Base unmoved.
+3. Pin check: `git cat-file -e 91c1fca6...` exits 0 (resolves);
+   `git archive 91c1fca6... | tar -t` lists 8886 paths, exit 0.
+4. Subscription table: `fractal radio subs` prints headers only (EMPTY).
+
+Inbox at 45.2 PREPARE: 0 unread, 0 total. No KILL/STOP. No arrivals to log.

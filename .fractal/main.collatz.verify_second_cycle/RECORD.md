@@ -21,3 +21,9 @@
   the scoped principal implication.
 - **Open in binding order:** Lot 4 L594; Lot 5 L596; Lot 6 repaired Lemma-SZ
   bridge in L576.
+- **45.2 isolation stop:** before any new verdict landed, a broad frozen-archive
+  search printed snippets from first-cycle `verify_mint_wave_b` plan/report/
+  harness surfaces. That violates the iteration's no-first-cycle-read fence.
+  Lots 4–6 remain unadjudicated and require a replacement vehicle. Incident
+  details and the exact command are in `tmp/execute/RECORD.md`; priority-8
+  commissioner notice: radio UUID `3A5B127E`.
