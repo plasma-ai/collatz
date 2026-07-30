@@ -413,3 +413,16 @@ return_time_census_path gap r1. The corner leaf's L588:194
 display-gate offense (\ldots vs the gate's literal-... marker grammar)
 verified and repaired one-character upstream this pass.
 
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 525fb7c4 — the
+REVIEW filing commit, made before this token so the cells MANAGE
+spawns pin committed bytes — leaving no uncommitted claim-bearing
+diff), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
