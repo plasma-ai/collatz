@@ -181,7 +181,7 @@ statement: |
   import-conditionality inline. [map: T]
 status: proved
 tier: 0
-depends_on: [L591, L328, L379, L577, L578, L579, L381]
+depends_on: [L591, L328, L379, L577, L578, L579, L580, L381, L29]
 created: 2026-07-30T02:45:00Z
 updated: 2026-07-30T02:57:02Z
 ---
@@ -248,23 +248,35 @@ presence-and-green check.
 Proved, tier 0 — author-recorded, at rung candidate proof,
 IMPORT-CONDITIONAL on the `u ≠ 1` face (L591's interface C1); the `u = 1`
 face runs on [[g1_tower/L328_rhin87_effective_measure/_index|L328]]
-(tier 1) alone and carries no astronomical constant. The steward audit of
-this row is sequenced after the steward's row-1 verdict on L591 (the
-dependency order of the verify docket); no independent fresh-context pass
-yet. No novelty assertion of any kind (L580's external-novelty flag
-remains blocking).
+(tier 1) alone and carries no astronomical constant. An independent
+fresh-context adversarial pass, charged to refute and reading only bytes
+at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the endpoint
+laws, the height recurrences, and both moving thresholds on structurally
+disjoint routes (target-first reverse hop ledger; right-Riemann `log 2`
+brackets) and refuted no displayed theorem; its two findings are repaired
+here — the proof page's threshold-onset note carries the exact
+`K_3(200 C_3) = 2` certificate with the evidence's lower surrogate named,
+and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
+instead of returning the cap. Tier stays 0: the row consumes
+L577/L578/L579/L580 at tier 0 (the pooled dependency-ordered verify pass
+is staged), and the `u ≠ 1` face stays import-conditional. No novelty
+assertion of any kind (L580's external-novelty flag remains blocking).
 
 ## Roadmap
 
 - [x] Statement, proof, and two-leg runnable evidence filed; the source
   route on L427's ladder and its height-recursion engine page point here.
-- [ ] Steward verification (sequenced after the L591 fidelity verdict).
+- [x] Independent fresh-context adversarial pass (run at the pin above;
+  no displayed theorem refuted; the threshold-onset note and the `H_0^M`
+  helper's fail-loud contract repaired from its findings).
+- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
+  over the consumed rows (L577, L578, L579, L580) and the L591 interface.
 - [ ] The named open gaps live on their owners, not here: the onset rate
   is fenced (L577 fence (2); L528's territory), and the supply-side
   recurrence/density law is the rank-1 door's open height column.
 
 **Next:**
 
-1. The steward pass (after L591's row-1 verdict).
+1. The pooled dependency-ordered verify pass over the consumed spine rows.
 2. Consumers compose at the door's height column only with the
    conditionality carried inline.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T06:38:15Z
+updated: 2026-07-30T09:10:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -80,7 +80,8 @@ sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
 beyond L527 is the finitisation step, exhibited non-free by a
 dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
 with its computational record and calibration, the R-A
-pd-sparsity law, and the FS-escape steer.
+pd-sparsity law, and the FS-escape steer with its negative
+answer.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read

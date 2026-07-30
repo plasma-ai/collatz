@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T06:30:46Z
+updated: 2026-07-30T09:19:56Z
 ---
 
 # memory
@@ -39,6 +39,15 @@ and profile. Status: DEFERRED TO MANAGE 3.7 — priced at PLAN 3.6
 freeze pin is the 3.6 COMMIT (the mints are on that commit). Not
 silently droppable: if the steward never spawns, this debt files
 on each row's roadmap at the finish gate.
+
+[[verify_docket_4|verify_docket_4]]: The staged commissioning spec for this front's fourth pooled verify
+steward (verify_spine_pass): the repaired spine rows
+L577 -> L578 -> L579 -> L580 -> L428 in dependency order, the
+re-verification debt carried since the docket-#1 repairs. Gates
+hanging on it: L594's tier-1 assertion (survived verification,
+conditional on L579(iv)/L577 ground). Carries the L577(C)/(D) root
+tripwire term. Priced at PLAN 3.7 ($150); freeze pin = the 3.7
+mid-iteration freeze commit (set at commissioning).
 
 ***
 

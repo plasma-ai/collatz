@@ -12,7 +12,68 @@ updated: 2026-07-29T15:40:00Z
 
 # frontier
 
-## Where the war stands after 3.6 (read this first)
+## Where the war stands after 3.7 (read this first)
+
+**The FS-escape steer is ANSWERED (negative, by theorem) and the
+instrument space is one-dimensional.** The 3.7 chain built the rational
+germ `G_{a,b}(x) = 4bx + a`, proved its exact transfer laws (one-step
+odd/even with carries `4b − a` / `+a`; the one-hop law with carry
+`K(d,g)`; the rational-clearance block recursion — all candidate proof,
+three-seat verified), REPAIRED the pose's own value ceiling (needs
+`a ≥ 4b > 0`; exact witnesses (8,3,1)/(4,3,3) — the plan display was
+false as posed), and killed the lane wholesale: **the menu-resolution
+law** (C2–C5: read = `2 + v2(x − ξ)`, `ξ = −a/(4b)`, resolution
+`ρ = v2(a−4b) − 2`, exact trichotomy; under H1 every fixed germ reads
+the CONSTANT `v2(a−4b)` eventually; every finite menu — L331's
+realized-core menu included — reads its max constant; capped-or-trivial
+with the knife-edge `ρ = d` qualifier) and **C6**: every fixed
+polynomial 2-adic observable is `μ·depth + O(1)`, `μ = ord_{x=−1} f` —
+the one-line admission filter that replaces currency-shopping. C7
+(hypothesis economy): **H1 ⟹ DIV\* on the integer slice** — L527 ⟺ no
+positive integer T-orbit satisfies H1; DIV\* is droppable as a premise.
+C8: the corpus's `(value)^α·2^{β·v2(f)}` potentials exhaust the class.
+TG's countdown survives exactly as a phase-return law
+(`2^N G(T^N x) = 3^O G(x)` with the centre transported); it does NOT
+transfer to late H1 pd anchors (every depth-≥2 anchor reads the
+constant 3 at the (19,30) germ). Filed: the door's rational-menu
+obstruction record + the instrument record on the sustainability lead +
+the C7 note on L601 (all tier 0; outward literature pass NOT
+discharged — scout docket flag sent). Escape routes out of the dead
+class, priced exactly: (i) orbit-adaptive centres (must track
+`v2(ξ_k+1) = d_k` — a 2-adic Diophantine demand on the orbit); (ii)
+non-polynomial reads; (iii) sequence-level functionals of the depth
+stream. **Next-pose material (CONVERGE's frontier orientation, quotes
+verified live): the UNDERCUT-COST gap — L334 DL-6 forces undercut
+events infinitely often on divergent deep-anchor orbits and says "what
+one undercut event costs the Φ/headroom bookkeeping is an open gap";
+L336 UC-4: "the pre-repay recurrence question is open". Plus scout
+20.1's RDX steering (de-prioritize (S); the finitisation step IS RDX;
+kill effort on TIF* proper) — grade at 3.8 intake.**
+
+**The adjudication wave landed (3.7): all eight mint-wave verdicts
+executed.** Six refuted-as-stated cards repaired per the reports
+(L591 false infinite-family sentence excised + depends_on [L381, L328];
+L592 K_3(200C_3) = 2 corrected + H0_M fail-loud + depends_on
+reconciled + honest surrogate labels; L593 Q=0 face covered (5th
+mutation); L595 undefined-c″ rate display WITHDRAWN — qualitative
+corollary only, rate derivation on the roadmap; L597 wall narrowed to
+the saturated coset with the counterfamily on the card; L598 cap
+truncation raises + exact E⁴ gated) — all proved|0 with post-repair
+re-verify debt. **L596 ASSERTED TIER 1** (validity premises
+L379/L561(e)/L557(c) all tier 1; vehicle isolated; commissioner this
+front). **L594 held at tier 0** — survived verification, gated on
+docket #4 (L577/L579). Consumer sweeps executed (door walls-claim
+narrowed; route pages harmonized; withdrawn rate display cleaned on
+clearance_rate_path). Research's two L580 leads GRADED ADOPTED
+(two_completion_bank_pinch: effective 3-power-ratio slice, 6 hops, all
+reach 1; ess_uniform_count: ESS coefficient-uniform count). L580
+novelty contacts corrected (Kontorovich–Miller, not Krasikov–Matthews;
+Simons 2022 added). L579(vi)/FLOOR repair GATED-OPEN: L683 minted
+tier 1 at fleet level, arrives with the next upstream merge — repair
+executes at first intake finding the row live here (debt note on
+L579's roadmap says exactly this).
+
+## Where the war stood after 3.6 (superseded by the above; kept for the instrument inventory)
 
 **The war statement is now a ledger row and the instrument is priced.**
 3.6 minted **L601 (L527 ⟺ TIF\*)**, **L600 (post-tape universality)**,
@@ -256,11 +317,27 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
-- **NEW (3.6) — verify docket #3 DEFERRED TO MANAGE 3.7:** steward
+- **NEW (3.7) — the tier-gate wiring:** L594's tier-1 assertion is
+  GATED on docket #4's L577/L579 verdicts (named on L594's card).
+  Docket #4 spec = memory/verify_docket_4.md (spine pass
+  L577→L578→L579→L580→L428, $150, the L577(C)/(D) root tripwire term
+  copied into the seed).
+- **NEW (3.7) — 3.8 intake queue:** grade scout 20.1's four
+  worth-a-node leads when they merge (rdx_word_witness, rdx_splitting
+  with the de-prioritize-(S) steering verdict, sustainable_class_
+  residue_floor, paradox_box_rate) + the p8 q-difference/Tschakaloff
+  tape-lane candidate (root routing: adopt/rank/grade at my pen;
+  non-author audit commissioning mine per the verify wake); execute
+  the L579(vi)/FLOOR repair when L683's row arrives with the parent
+  merge; cross-reference the L580 ladder's four leads (research's two
+  + mine) with the ranking (root item 4); diagonal_return_ceiling mint
+  (L602 candidate, captain's fidelity pass first).
+- **(3.6, updated 3.7) — verify docket #3:** steward
   `verify_tape_pair`, rows L600 → L601 → L599 + dip coset lemmas spare,
-  $150/$75/2h, spec = memory/verify_docket_3.md; freeze pin = the 3.6
-  COMMIT. Priced at PLAN 3.6; the spawn was interrupted by the step
-  deaths. Deferral never becomes cancellation.
+  $150/$75/2h, spec = memory/verify_docket_3.md; freeze pin RE-PINNED
+  to the 3.7 mid-iteration freeze (L601's card gained the C7 note +
+  evidence at 3.7, so the 3.6 pin went stale — the plan's own
+  deviation rule). Deferral never becomes cancellation.
 - **NEW (3.6) — steward intake at 3.7 (PREPARE merges, PLAN prices the
   repairs):** docket #2A (steward A; L591, L592, L593 ALL
   refuted-as-stated — statement-level defects, cores/imports
@@ -511,6 +588,39 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   stands as charged, no re-aim. Judgment points $225/$337 far off.
 - **No steward #3 spawn this iteration** — deferred to MANAGE 3.7 with
   the docket page (see Debts). No other spawns; no kills; no stalls.
+
+## Subtree state (MANAGE 3.7 decisions of record)
+
+- **Stewards verify_mint_wave_a/b RETIRED** (merged, zero unmerged
+  commits verified; final spends $99.68 and $55.14 of $150 each).
+- **Steward #3 (verify_tape_pair)** commissioned this iteration off the
+  3.7 mid-iteration freeze (the 3.6 pin went stale when L601's card
+  gained the C7 note — re-pin per the plan's deviation rule); **steward
+  #4 (verify_spine_pass)** spec written (memory/verify_docket_4.md),
+  spawned same freeze if the seat had clean time, else 3.8's first
+  debt.
+- **Supply steered** (4224AF35, p7): five certified display repairs on
+  bounded_type_hop_ceiling post-date its seed pin ef8c6132 — read the
+  live route page before any two_run_collapse assembly. No re-aim.
+  Census: $161.98/$450 (36%), active, healthy; 50% judgment at $225.
+- **Scout steered** (9E45018F, p6): NEW docket flag — published 2-adic
+  distance-to-periodic-orbit observables vs the C2–C6 classification
+  (the outward literature pass on the menu-resolution law); p8
+  Tschakaloff filing confirmed (root's routing). Health: $726/$1,750
+  (41%), 7+ priced iterations remaining, 20.1 verified real.
+- **Root intake (07C850FC)**: L683 minted proved/tier-1 at fleet level
+  (the L579(vi) gate OPEN, executes when the row merges here); the
+  $5k→$7k cap re-arm is INTENTIONAL (captain fleet-wide act; price
+  against $7,000); the p8 tape-lane candidate routes to my grading;
+  the L580 four-lead cross-reference is mine.
+- **Interrupted-work doctrine applied (second occurrence, after 3.6)**:
+  the REVIEW process exited mid-wrap-up with its two filing agents
+  incomplete; both agents RESUMED from transcripts at MANAGE and
+  delivered whole (adjudication wave: all 8 cards + red legs + gates;
+  attack-product filing: all 4 filings + evidence + wiki gates); the
+  audit verdict had landed before the death, so the
+  verdict-before-filing guard held. Fingerprint computed at COMMIT
+  per the 3.6 precedent.
 
 ## Subtree observations (PREPARE 3.7)
 

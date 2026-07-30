@@ -191,15 +191,19 @@ def H0_M(Q: Fraction, cm: Fraction, cap: int = 400) -> int:
     """Largest H >= 1 with H <= K_M(T_floor(H, Q)); 0 if none.
 
     K_M is nondecreasing for t + 1 > (5/2)C_M/ln2 (< 3.61 C_M), far below its
-    own onset at t ~ 200 C_M, so the search is well posed.
+    own onset at t ~ 200 C_M, so the search is well posed.  Fails loudly on
+    cap exhaustion: the membership set may extend past the cap, and returning
+    the cap would silently certify a cap artifact as the maximum.
     """
     best = 0
     for H in range(1, cap + 1):
         if H <= K_M(T_floor(H, Q), cm):
             best = H
         else:
-            break
-    return best
+            return best
+    raise AssertionError(
+        f"H0_M search cap {cap} exhausted: H = {cap} is still in the "
+        f"membership set, so the maximum is uncertified at this cap")
 
 
 def K_1(t: Fraction) -> int:
@@ -311,7 +315,7 @@ def main() -> int:
     for mult in (100, 200, 500, 1000, 10 ** 4):
         t = Fraction(mult) * cm
         k = K_M(t, cm)
-        thr_rows.append({"t_over_C_M": mult, "K_M": k,
+        thr_rows.append({"t_over_C_M_lower": mult, "K_M_at_C_M_lower": k,
                          "collision_at_K": collision_u_ne_1(t, k, cm) if k else None,
                          "collision_at_half_K": (
                              collision_u_ne_1(t, max(k // 2, 1), cm) if k else None)})
@@ -364,8 +368,9 @@ def main() -> int:
         "required_saturation_skeleton_count": work["saturation_cases"] == 596,
         "threshold_collisions_certified": all(
             r["collision_at_K"] and r["collision_at_half_K"]
-            for r in thr_rows if r["K_M"]),
-        "threshold_becomes_nontrivial": any(r["K_M"] for r in thr_rows),
+            for r in thr_rows if r["K_M_at_C_M_lower"]),
+        "threshold_becomes_nontrivial": any(
+            r["K_M_at_C_M_lower"] for r in thr_rows),
         "u1_threshold_collisions_certified": all(
             r["collision_at_K"] for r in u1_rows if r["K_1"]),
         "countermodel_family_capped": all(
@@ -398,8 +403,9 @@ def main() -> int:
     for name, count in sorted(controls.items()):
         print(f"{'PASS' if count > 0 else 'FAIL'}  mutation:{name}  fires={count}")
     print("work:", " ".join(f"{k}={v}" for k, v in sorted(work.items())))
-    print("thresholds (u != 1):",
-          " ".join(f"K_M({r['t_over_C_M']}C_M)={r['K_M']}" for r in thr_rows))
+    print("thresholds (u != 1, computed at the C_M_lower surrogate):",
+          " ".join(f"K_M({r['t_over_C_M_lower']}C_M_lower)="
+                   f"{r['K_M_at_C_M_lower']}" for r in thr_rows))
     print("clearance-indexed:",
           " ".join(f"H0_M({r['Q_over_C_M']}C_M)={r['H0_M']}" for r in q_rows))
     print("thresholds (u = 1):",

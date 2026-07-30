@@ -2,7 +2,7 @@
 """Entry point for L593's evidence: the three-face probe at the two bounds
 of record.
 
-Runs `probe_cluster.py` (exact integers, fail-loud, four mutation controls
+Runs `probe_cluster.py` (exact integers, fail-loud, five mutation controls
 that must fire) at the two exhaustive bounds this claim's card cites, and
 requires, beyond the probe's own GREEN verdict, that the recorded totals
 reproduce exactly:

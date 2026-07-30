@@ -93,34 +93,34 @@
   "scope": "the imported linear-forms bound is consumed as published and is not sampled; its constant is astronomical on every finite battery",
   "threshold_rows": [
     {
-      "K_M": 0,
+      "K_M_at_C_M_lower": 0,
       "collision_at_K": null,
       "collision_at_half_K": null,
-      "t_over_C_M": 100
+      "t_over_C_M_lower": 100
     },
     {
-      "K_M": 3,
+      "K_M_at_C_M_lower": 3,
       "collision_at_K": true,
       "collision_at_half_K": true,
-      "t_over_C_M": 200
+      "t_over_C_M_lower": 200
     },
     {
-      "K_M": 16,
+      "K_M_at_C_M_lower": 16,
       "collision_at_K": true,
       "collision_at_half_K": true,
-      "t_over_C_M": 500
+      "t_over_C_M_lower": 500
     },
     {
-      "K_M": 38,
+      "K_M_at_C_M_lower": 38,
       "collision_at_K": true,
       "collision_at_half_K": true,
-      "t_over_C_M": 1000
+      "t_over_C_M_lower": 1000
     },
     {
-      "K_M": 437,
+      "K_M_at_C_M_lower": 437,
       "collision_at_K": true,
       "collision_at_half_K": true,
-      "t_over_C_M": 10000
+      "t_over_C_M_lower": 10000
     }
   ],
   "u1_threshold_rows": [

@@ -32,8 +32,17 @@ successor.
 
 ***
 
-**Status: open (probed).** Everything here is Tier 0 and the central
-statement is a **candidate proof awaiting adversarial audit**.
+**Status: open (probed). Graded by the owning front: ADOPTED, live.**
+Everything here is Tier 0 and the central statement is a **candidate
+proof awaiting adversarial audit**. Owner's grade record: the evidence
+re-run from the corpus home is green and byte-identical (16 cells
+settled, 6 hops, every source reaches 1, the ceiling-inflation
+mutation fires); the marginal-content claim holds against the standing
+rows (the only effective-and-exhaustive result on the bank square, on
+its declared slice); the twin-blind admission is the honest reading of
+the lens — the sign-site is named and its non-consumption recorded as
+a limit, lawful for a demand-side fragment with no H1 input. Verify
+debt: queues on the L580 estate behind the spine rows' pooled pass.
 
 **What it is.** L580(a)'s bounded-endpoint hop exclusion is ineffective by
 construction — the claim's own scope clause says so loud: *"Ineffective

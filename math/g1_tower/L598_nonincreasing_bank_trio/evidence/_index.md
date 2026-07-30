@@ -27,10 +27,13 @@ iff both runs exit 0 and end GREEN.
 [[g1_tower/L598_nonincreasing_bank_trio/evidence/nbtq_control.py|nbtq_control.py]]:
 the quantitative form's control — Q1 the crossover and `E(D) > D iff
 D >= 99` on `[1, 400]`; Q2 exact iterates `E(99), E², E³, E⁴ = 103, 127,
-444, 6,627,434,399`; Q3 an independent frozen-solution enumeration by a
-third method (ord-based); Q4 corpus scan (1,056,632 hops: 21,818 frozen,
-zero crash-bound violations, zero strict-law violations, deep regime
-empty); M1/M2 essential-hypothesis mutations (330 non-frozen violators;
+444, 6,627,434,399`, gated against these exact values (a wrong iterate is
+a failure, not a printout); Q3 an independent frozen-solution enumeration
+by a third method (ord-based); Q4 corpus scan (1,056,632 hops: 21,818
+frozen, zero crash-bound violations, zero strict-law violations, deep
+regime empty; the anchor-stream walk fails loudly if `--step-cap`
+truncates any stream — a truncated census is never certified); M1/M2
+essential-hypothesis mutations (330 non-frozen violators;
 constant-mutation fires on the solution table). Run:
 `python3 nbtq_control.py --m-max 2000 --g-max 64 --d-max 400
 --seed-max 100000 --json <path>.json`; expect

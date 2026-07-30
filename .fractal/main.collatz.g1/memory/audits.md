@@ -488,3 +488,76 @@ cd "$(git rev-parse --show-toplevel)" &&
   math (0 issues, 81 notes) and memory; `lint.sh` exit 0; `test.sh`
   exit 0 (display gate: my 3 door offenders repaired; 1 remaining
   offender is L343's, g2 estate, flagged upstream).
+
+## 3.7
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-30T08:40:38Z (`date -u`).
+- **Iteration:** 3.7.
+- **Record stamps:** all three records current (`3.7`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's activity row
+  carries no model column (CONVERGE §0 recorded the attribution gap
+  honestly and asserted no model). No record failures.
+- **Central claim audited:** the **menu-resolution law C2–C5 with
+  RESOLVE's R1 correction, plus C6 (the polynomial-observable
+  classification)** — the iteration's lead finding and the object the
+  filed door obstruction block leans on: for a rational germ with
+  centre `ξ = −a/(4b) ∈ Z₂` and resolution `ρ = v2(a − 4b) − 2`, the
+  read at a depth-`d` anchor is `2 + v2(x − ξ)` with the exact
+  trichotomy (`d` below, `ρ` above, `≥ ρ+1` at the knife edge
+  `d = ρ`); hence under H1 every fixed germ reads the constant
+  `v2(a − 4b)` eventually (C3), every finite menu reads its max
+  constant (C4) — killing L331's realized-core menu inside the N ≤ 45
+  fence wholesale — every fixed re-denomination is capped or trivial
+  with the R1-qualified per-anchor bound (off the knife edge nothing
+  beats `2 + d`; knife-edge germs CAN beat it — the unqualified
+  "infinite menu" sentence is false and the CORRECTED draft is the one
+  that files), and every fixed `f ∈ Z₂[x]` reads `μ·depth + O(1)` with
+  `μ = ord_{x=−1} f` (C6). Chosen because it is the least-passed
+  load-bearing cluster: CONVERGE-authored (R1 RESOLVE-authored), one
+  non-author pass before this audit.
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a
+  tier. Reason: (1) I re-derived the chain independently — C2's
+  identity needs `b` odd + `v2(a) ≥ 2` (stated in the write-up) and is
+  two lines (`v2(4b) = 2`, `ξ + 1 = (4b−a)/(4b)`); the trichotomy is
+  the ultrametric with the strict knife-edge floor from odd − odd =
+  even (normalized units); C3/C4 are H1 instantiated at `V = ρ` (resp.
+  `max ρ_j`), and the menu-finiteness step is supplied by the N ≤ 45
+  realized-cell fence; R1's witness construction is exact by my own
+  algebra (`a = 2^k·s − 4bx`, `s` odd, `k > d+2` gives `v2(a) = 2`,
+  `v2(a − 4b) = 2 + d` hence `ρ = d`, read `= k > 2 + d`); C6 is the
+  factor theorem over Z₂ (monic division), ≤ deg f roots in an
+  integral domain, `v2` additivity, C2's second branch per non-(−1)
+  root, and compactness for the bounded `u`-term; C7 (walked beside,
+  since the filed L601 note leans on it) is H1's quantifier + the
+  kernel-cited pd recurrence + `2^{V+1} | x+1 ∧ x ≥ 1 ⟹ x ≥ 2^{V+1}−1`
+  + pigeonhole/determinism for liminf — every step holds. (2) Fresh
+  re-run of RESOLVE's independent suite from a digest-verified copy
+  (sha256 2256155d…62da, byte-identical to `tmp/resolve/checks/`) in my
+  own scratch (`tmp/review_3_7/`): printed `VERDICT: PASS
+  resolve_independent_verification`, failures 0, all 11 registered
+  mutations fired (incl. `unqualified_c5_sentence = 4` — R1's
+  witnesses — `knife_edge_capped_claim = 2280`, `c6_slope_mu_plus_1 =
+  3072`, `min_rule_equality_branch = 25500`), counts matching the
+  record exactly (93,600 trichotomy pairs, 36,528 qualified-bound
+  pairs, TG arrays `[[61,31],[92,62,32],[121,91,61,31]]`, FS
+  knife-edge pattern, phase-return 6/6).
+- **Upstream chain state:** ATTACK delivered the pose's negative
+  branch honestly (transfer laws at candidate proof; the FS-escape
+  verdict NEGATIVE off-corridor with the exact breaking term
+  `v2(a−4b) = 3`; CP2 repaired to `a ≥ 4b > 0` with two
+  counterexamples — the plan's own unhypothesised display is FALSE
+  and must not file as posed). CONVERGE held every attack claim (two
+  scope downgrades: the affine-covariance leg narrowed to the
+  conjugation/c-cancellation faces; the H2-overlap fixture downgraded
+  to a bar check on synthetic sequences), found the lead C2–C6
+  generalization, added C7/C8, and retracted two would-be filings by
+  corpus grep (L334 DL-1/DL-2 had the ground first). RESOLVE verified
+  the full chain at depth (zero disagreements), disproved the one
+  overcompressed staged sentence (R1) and staged the corrected door
+  draft, and adjudicated the c*-saturation leg as a reasoned
+  completion decision. Both seats declined the breakthrough flag with
+  reasons; I concur — C6/C8 are a sharper instance of the corpus's
+  covariance-kill move, not a new kind of argument.

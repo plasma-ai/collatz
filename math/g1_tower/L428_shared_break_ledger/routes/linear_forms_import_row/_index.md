@@ -323,10 +323,10 @@ which is bounded by (C.1) for the independent pair
    independence.  The dependent rational face is not discarded:
    (C.3), or its signed LTE analogue, evaluates it exactly.
 5. **Fixed type.**  In (I.5), `c > 0` makes the form in (I.6)
-   strictly positive.  If `c = 0`, the form vanishes exactly when the
-   fixed ratio is a `2,3`-power ratio and an infinite affine family
-   can occur; that case is outside the positive Mersenne-carry type
-   used by L579(i).
+   strictly positive.  If `c = 0`, the form can vanish at the matching
+   `⟨2,3⟩`-ratio, but for fixed `(μ, μ')` there is at most one exponent
+   pair (no infinite family of vanishing exponent pairs exists); that
+   case is outside the positive Mersenne-carry type used by L579(i).
 
 The common Collatz sign-site is the `+1`: it creates the positive odd
 Mersenne carry `c'`, which makes the endpoint form nonzero.  No

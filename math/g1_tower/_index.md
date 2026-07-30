@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T06:28:00Z
+updated: 2026-07-30T09:10:44Z
 ---
 
 # g1_tower
@@ -219,9 +219,10 @@ it infinitely often. Exit density is not claimed. Map: T.
 [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595_pd_pair_three_log_exclusion/]]: L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
 route; conditional on the L591 archimedean import for the u ≠ 1
 face): past an explicit depth δ*(M) no positive-clearance pd anchor
-of a divergent orbit has both pair mantissas ≤ M, and under H1 the
-pair-max bank law max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd
-anchors. Pair-max at density 1/2; levels, never increments. Map: T.
+of a divergent orbit has both pair mantissas ≤ M, and under H1,
+qualitatively, max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors —
+no explicit rate stated. Pair-max at density 1/2; levels, never
+increments. Map: T.
 
 [[g1_tower/L596_coset_minimum_duality_lemma/_index|L596_coset_minimum_duality_lemma/]]: L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
 same integer identity under the slot renaming (e, n, M, t) ↔
@@ -235,9 +236,10 @@ Map: T.
 anchor hop of the shortcut map with gap g in {2,3,4}, cofactor law
 saturated (gcd(m, m') = 2^g - 1), score preserved (flat), local
 reset entry 5d unbounded, and m' < m — both factors of any
-cofactor-novelty-shaped payment exactly one. The wall against
-clearance-priced exit bars; a LOCAL family, chaining impossible.
-Map: T.
+cofactor-novelty-shaped payment exactly one. On the saturated coset
+no exit bar reads clearance size alone; the class-wide wall is
+refuted (the fixed-coset counterfamily forcing novelty 3 is
+recorded). A LOCAL family, chaining impossible. Map: T.
 
 [[g1_tower/L598_nonincreasing_bank_trio/_index|L598_nonincreasing_bank_trio/]]: L598 (the non-increasing-bank trio, three objects at three rungs):
 NBT — no divergent orbit's bank can stop rising (proved, effective,
@@ -271,8 +273,11 @@ DIV*), and L527 is equivalent to TIF*: every parity word with DIV*
 and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
 digits. The single non-positional input is integrality of ν(w) =
 Bernstein's Φ(w); TIF* slices the open half of the
-Bernstein–Lagarias Periodicity Conjecture. An equivalent
-formulation, never a reduction. Map: T.
+Bernstein–Lagarias Periodicity Conjecture. A card note collapses
+the hypothesis pair on the integer slice: H1 alone forces
+x_N -> infinity, so L527 is exactly "no positive integer T-orbit
+satisfies H1". An equivalent formulation, never a reduction.
+Map: T.
 
 ***
 
