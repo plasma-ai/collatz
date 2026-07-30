@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T03:32:21Z
+updated: 2026-07-30T13:26:40Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -27,6 +27,17 @@ no explicit c_eta, and the held Rhin measure dominates every
 fixed-eta abc bound asymptotically. Machine-checked radical
 identity and twin fixture; primary-source scope audit of the one
 refereed abc-to-Collatz conditional.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/_index|adverse_selection_wald_mechanism/]]: Open lead: the corner census's adverse-selection correction has a
+mechanism -- survivors of the exact descent+budget cuts are
+Cramer-tilted meanders at the corner's own density 1/log2(3), their
+kill price obeys an exact Wald first-passage identity, and five
+recorded production numbers reproduce from the two-parameter
+fluctuation model with zero fitted constants. An instrument offer to
+the return-time census route's owner: the posed one-page
+optional-stopping note plus the monotone (v,B)-grid sandwich would
+upgrade the census price curve -- the corner's purchase bar of record
+-- from sampled to theorem-grade. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in
