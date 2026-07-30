@@ -244,6 +244,7 @@ updated: 2026-07-30T03:31:28Z
      byte-identical between worktree and HEAD; `harness/L587/` and
      `harness/L576/` untouched; the independence section's item 8 matches
      `memory/isolation.md` § 31.3 fact for fact.
+
 - **Disclosed finding (non-load-bearing by the contract's own void
   test):** the report's header block was not extended with a "Frozen L588
   surfaces read" bullet or with `harness/L588` under "Verifier artifacts"
