@@ -284,3 +284,115 @@ Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again �
 the claim-bearing corpus surface is untouched; the entire lot-3 product lives
 under the excluded node tree, whose post-audit integrity is the
 commissioner's to grade).
+
+## 55.4
+
+**Model:** Claude Fable 5 (`claude-fable-5`, attached AUDIT seat)
+**Timestamp:** 2026-07-30T22:16:48Z
+**Central product:** the lot-4 (DE dossier) verdict section of
+`report/report.md` — per-page verdicts `refutation-failed` on
+`delta_adjacent_window.md` and `fixed_horizon_selector.md` (explicitly
+conditional theorems), `refuted-as-stated` on `h4_level_free.md`
+(checker-description witness), `selector_l328_obstruction.md` (unqualified
+finite-prefix quantifier + certified-cap witnesses), and `renewal_reach.md`
+(certified-cap witness), with the shared `de_b_certificate.py` carrier
+`refuted-as-stated` (central-result and certified-length gates) — plus the
+`harness/lot4/` exhibit and the RECORD.md/independence-section updates.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from fresh artifacts, never the record's self-assessment:
+
+- **Contract check (verify.md, clause by clause).** Parts (a)–(e) all
+  substantive per page: (a) restates each page with its conditionality and
+  scope fences; (b) covers every canonical mode and named pattern
+  item-by-item with not-applicable filed as verdicts, plus the
+  evidence-tests-its-own-clauses discipline checked at its homes; (c)
+  re-derives three weakest steps per page — this seat re-checked the
+  arithmetic itself: γ(1+γ)−1 = 18919/100, C_2 = 120449/50, the C5 endpoint
+  F_27−21−4C_2−72·B_2 = 699092/125, the renewal absorbed constant
+  10+4(m−2) = 4m+2 with coefficient (8/5)(1+γ)+4 = 672/25, the low-run
+  q_i <= 3q_{i−1} chain via 3^5 < 2^8, the obstruction domination
+  1/((A+2)q²) >= 1/(360q^{143/10}) at A+2 <= 360, and the residue
+  countermodel's λ < 2^7 from 128²−127·128−1 = 127 > 0 — each sound; (d)
+  exhibits every attack with stated rerun commands; (e) is filed
+  dual-reading from the sanctioned `git show main.collatz.g0:math/lemmas.md`,
+  re-read this pass: L328|1, L372|1, L375|2, L337|0, L618|0 — identical to
+  the report's claims. Verdict words spelled in full throughout.
+- **Extraction integrity.** All five frozen pages plus `de_b_certificate.py`
+  in `tmp/frozen` byte-match the pin (`diff` against
+  `git show 89b835b8…:<path>`: BYTES_MATCH ×6).
+- **Refutation witnesses verified at source with this seat's own reads.**
+  (1) H4: frozen `h4_level_free.md:83-91` attributes six valuation pairs
+  (6,8),(6,9),(8,10),(8,11),(8,12),(8,13) and a 498-tie/1200-seam census to
+  the sole cited checker; the frozen `h4_level_free_check.py:407` defines
+  `pairs = [(6, 8), (8, 11), (8, 12), (13, 16)]` and a grep finds no `498`
+  or `1200` anywhere in it (absence masks nothing: the finding requires
+  absence, so a digit-run false positive could only hide, not fabricate).
+  (2) Obstruction: the frozen page's bold Statement (lines 32–35) quantifies
+  over "a finite prefix" unqualified; the "Precisely" clause (line 37 on)
+  carries the `digits at most 358` restriction, and the domination step's
+  failure outside it is exact (at A = 359, q = 1: 1/361 < 1/360).
+  (3) de_b carrier: the frozen `de_b_certificate.py` appends to `failures`
+  only obstruction-side items (lines 228/230); the central certificate
+  result (`cert`, lines 126–127) never reaches `failures`, and
+  `JMAX = len(cf) − 2` shrinks silently with no length gate — both
+  structural reads match the behavioral findings. (4) Door map:
+  frozen `_index.md:257-259` says "the enemy is exactly the 1-heavy runs";
+  the period (1,2,1,2,1,2,2) has average 11/7 > 3/2 with transfer-matrix
+  trace 127, det −1, hence Perron root < 2^7 — the "exactly"
+  characterization is false as this seat's own arithmetic confirms.
+  (5) `residue_shape.py` carries zero gate tokens (no failures/assert/exit).
+- **Load-bearing evidence re-run fresh** (`tmp/audit/rerun_lot4.txt`,
+  printed output read this pass):
+  `tmp/venv/bin/python harness/lot4/run_all.py --frozen-root tmp/frozen`
+  ended `LOT4 HARNESS PASSED: 9/9 independent/finding legs passed and 16/16
+  planted controls/repairs flipped to nonzero`, all 25 RUNNER VERDICT rows
+  PASS, exit 0. The two carrier attacks reproduced live in this rerun:
+  all-certificates-erased mutant returned 0 with `status=pass, failures=[]`;
+  cap-truncated mutant certified 12/120 digits, tested only j = 8..9, and
+  returned 0; both planted repairs flipped to 1 with named witnesses.
+- **No decorative leg.** Controls perturb real computation/detection paths:
+  the H4 attribution repair rewrites the page text to the checker's actual
+  four-pair/40-of-51 scope and re-detects through the same comparison path;
+  the DE(b) gate repair adds the missing central `failures` entry; constant
+  perturbations (j* = 949, strengthened 21000 target, obsolete +2,
+  undercut k_3, all-tails-coprime, wrong sign, false uniformity,
+  invalid ties) flip through the legs' own exact arithmetic. No floats in
+  any verifier leg (`import math` appears once, `math.gcd` only).
+- **Fences held.** `git status` lists only node-local paths (RECORD.md,
+  memory, report.md modified; harness/lot4 and the 55.4 plan untracked); no
+  tracked corpus file touched; no merge; inbox `0 unread (0 total)`;
+  subscriptions header-only. RECORD.md is current, carries the five
+  sub-verdicts plus the carrier verdict matching the report, and names
+  lot 5 as the next binding lot.
+
+No tracked-text correction needed: no overstated label found — the report,
+RECORD.md, and the execute record state exactly what the reruns support.
+Quality observations (not defects requiring correction): (1) the frozen
+`renewal_reach.py` does carry a coarse `len(cf) < 60` gate (lines 187–188),
+which the report's renewal (b) row does not mention; the refutation stands
+regardless — the driver requests 120 digits, accepts 74, and silently
+shrinks its sweep from 110 to 64 levels — but the commissioner should grade
+the violation as requested-length fail-loud, not total gate absence (the
+report's de_b "no length gate" sentence is about de_b_certificate.py, where
+it is true). (2) The obstruction page's bold Statement could charitably be
+read as prose summarized by its "Precisely" clause; the report already
+scopes this honestly ("may be true by a different model construction, an
+unresolved proof obligation"), so the refuted-as-stated classification is
+the checklist's correct outcome either way.
+
+**Fingerprint** (command run verbatim as recorded below; the whole product
+lives under the node tree, so the token certifies the corpus surface alone):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again —
+the claim-bearing corpus surface is untouched; the entire lot-4 product lives
+under the excluded node tree, whose post-audit integrity is the
+commissioner's to grade).

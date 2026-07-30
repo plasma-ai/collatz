@@ -3,7 +3,7 @@
 Frozen artifact:
 `89b835b86671272d3df6294079cd1d5f69274f8f` on `main.collatz.g0`.
 
-Last completed execute pass: `55.3`.
+Last completed execute pass: `55.4`.
 
 ## Filed
 
@@ -48,11 +48,47 @@ Last completed execute pass: `55.3`.
    Runnable exhibit:
    `.fractal/main.collatz.g0.verify_de_pool5/harness/lot3/run_all.py`.
 
+4. The five-page DE dossier — **mixed page verdicts**:
+
+   - `delta_adjacent_window.md` — **refutation-failed** for its explicitly
+     conditional implication. Its race constants, monotonicity endpoint,
+     self-contained S2 bracket, exact \(+3\) edge, and seam widths survived
+     exact-rational reproduction.
+   - `fixed_horizon_selector.md` — **refutation-failed** for its explicitly
+     conditional implications. The C5/C6 specializations, determinant gcd
+     rows, all-\(m\) envelopes, Fibonacci leg, and 41/62 tail census survived.
+   - `h4_level_free.md` — **refuted-as-stated**. Its mathematics survived,
+     but the cited checker carries four different valuation rows and a
+     synthetic 40-tie census rather than the page's six rows and literal
+     498/1200 census.
+   - `selector_l328_obstruction.md` — **refuted-as-stated**. Its qualified
+     2-tail construction and \(j^*(10)=950\) survived, but its headline
+     every-prefix quantifier drops the proof's `digits <= 358` hypothesis;
+     its cited certified-CF driver also accepts only 12/120 requested digits
+     and returns success.
+   - `renewal_reach.md` — **refuted-as-stated**. Theorem R, all six reach
+     rows, and the exact soundness sweep survived, but the cited driver
+     accepts a cap-truncated 74/120 CF prefix and silently shortens the sweep.
+
+   The shared `de_b_certificate.py` carrier is additionally
+   **refuted-as-stated**: erasing all 110 central certificates leaves its zero
+   exit unchanged, and its CF routine has no requested-length gate. The
+   independent route nevertheless reproduced all 110 clean certificates and
+   all 68 Cond\(_3\)-failing levels. The door map's stronger NEW-4
+   “enemy exactly below average \(3/2\)” sentence also fell to the exact
+   periodic word \((1,2,1,2,1,2,2)\), whose mean is \(11/7>3/2\) but whose
+   transfer Perron root is less than \(2^7\).
+
+   Verdicts and derivations:
+   `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 4.
+   Runnable exhibit:
+   `.fractal/main.collatz.g0.verify_de_pool5/harness/lot4/run_all.py`.
+
 ## Open
 
 The next binding lot is:
 
-4. the five-page DE dossier and its certificates.
+5. `adjacent_cluster_transport`.
 
-Lots 5–6 remain unaudited in docket order. No tier or door-bar motion has been
+Lot 6 remains unaudited in docket order. No tier or door-bar motion has been
 made.
