@@ -139,7 +139,11 @@ L544's own row — the four-decimal floor of `1/(L3−1)` (the row brackets
 reciprocal of the constant here. L544 is tier 0 at recorded standing and
 carries rider (e) — no consumer may spend its margins until the source repair
 re-mints — and this page reaches the same currency without touching it, so the
-lane is enterable while L544 stays quarantined.
+lane is enterable while L544 stays quarantined. That floor now has an in-tree
+proof, free of L544(e)'s rider and in a sharper constant-free form:
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]
+gives `p_w(N) ≥ τ(N)` with `τ(N)` the escape time to height `2^N`, of which
+the `1.7095` slope is the maximal-growth-rate case.
 
 ## Reach and limits of the law (measured, not assumed)
 
