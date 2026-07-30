@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T12:08:21Z
+updated: 2026-07-30T15:31:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -145,14 +145,15 @@ three-rung pump; a rung-8/9 residue survives, evidence inlined);
 link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
 the profiles' dimension sum as the effectivity regime gate.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
-orbits have irrational generating functions) beside published
-rationality dichotomies of Mahler/holonomic type; the missing jaw
-is a second, 3-structured functional constraint forced by
-BoundedDepth + Div. Cell (a) is the right first target (regular
-support, finite depth alphabet, Mersenne-offset affine weights);
-the 3-side structure is the named gap where every automaticity
-import died.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: one rigidity jaw held (divergent orbits have
+irrational generating functions) beside published Mahler/holonomic
+rationality dichotomies; the missing jaw is a second 3-structured
+functional constraint forced by BoundedDepth + Div. Cell (a) is the
+first target; the 3-side structure is where every automaticity
+import died. Jaw location and price now computed: the corner grammar
+sits at CDT fuel Sum_v log R_v = tau exactly (Polya–Carlson-critical);
+one epsilon of grammar-uniform 2-/3-adic overconvergence fires the
+published dichotomy on the band.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
@@ -194,6 +195,15 @@ statement (tier-0 warrant); the instrument-shape theorem proves the
 FLOOR-series out is the dyadic-occupancy obligation restated, so
 the rank sits on forcing NT to fail or forcing non-divergence. NT
 does not separate the L34 ghost; the twin duty is non-transport.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
+for grading divergence-side leads. (a) Reciprocal sums along
+divergent trajectories: unposed/unproved before the Garcia–Tal
+window bound. (b) Krasikov–Lagarias systems: global x^0.84
+starter-density only, no per-orbit content. (c) Backward-tree
+ancestor exponents [1.302053, 1.358386] (1995), no per-block
+refinement since. (d) No published even-step product law along
+divergent windows.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a
