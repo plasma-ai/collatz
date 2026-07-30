@@ -134,6 +134,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   survey of this route's open content aims at the reopening condition,
   against the thin-funding dichotomy (mechanical_pad_z_exposure) and the
   door's new F-D depth-corridor fence.]
+  [mark, PREPARE reconciliation: the root scout's rozier_terracol_import
+  lead (now on L528's ladder) read Rozier–Terracol arXiv:2502.00948 at
+  theorem level — its surviving object, the exact finite tail-minimum
+  bound, is named there as "the sharpest priced form of the reset-chain
+  funding-cap question," i.e. THIS route's funding-cap clause. Sibling
+  instrument on the same question: compose, never duplicate, at the next
+  touch of this route page.]
 - **occupancy_capacity_squeeze** — grade: WORTH A NODE. Posed sub-problem:
   the j^{2+ε} capacity shave — prove H2∧CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually,
   against the forced R_j ≥ 2^j/(j² log^{1+ε} j) i.o. from the filed chain
@@ -172,6 +179,13 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   rank 7, "survey-filed, held" — not adopted, not dead; page untouched
   upstream. The descend-to-base re-aim mark above still governs the next
   survey of its sub-lead.]
+  [mark, PREPARE reconciliation: the standing FLAG (L393(b)-(c) tier-0
+  load-bearing) moved — L393(b) received a one-direction repair upstream:
+  the row now claims ONLY "tame cofinality forces divergent-sum" (converse
+  explicitly not claimed; rung_quantifier_lemma route carries the repair
+  evidence). The forced chain here consumes exactly the surviving
+  direction (Div∧CT ⟹ cofinally tame ⟹ divergent sum); a one-line
+  confirmation at the weave closes the check.]
 - **sadic_bad_approximation_form** — grade: WORTH A NOTE. The face kill
   restated as an S-adic shrinking-target/BAD_p statement (equivalent
   modulo the face split; bridge nil beyond it); worth = exact docking spec
@@ -237,6 +251,10 @@ deliberate and surfaced to the parent by radio; the parent may overrule.
   BOTH door pages (L568's windowed_minimum_bound, now carrying L582/
   thin-funding/F-D; and L581's new h2_cap_div) — the Erdős-class price
   tag is absent from both; consumed still pending, parent's pen.]
+  [mark, PREPARE reconciliation: re-checked again after the parent's 4.5
+  consolidation merge (both door pages moved to the (RES)/L584 frame) —
+  the Erdős-class price tag is still absent from both; consumed still
+  pending, parent's pen.]
 - **ek_escape_vs_entropy** — grade: DEAD (idea, in measure form). Brick:
   limit-joining blindness — empirical-measure limits forget the integer
   graph; the creature-center measure (exact T-periodic 2-adic point,
@@ -890,6 +908,15 @@ the plan's five-item order, verified at grading.
   says it is not a new value-bearing invariant but the non-realizability
   restatement itself; the parked re-pose should consume this before any
   candidate hunt.
+  [mark, PREPARE reconciliation: CONSUMED INTO THE DOOR PROGRAM (adoption
+  pending) — h2_cap_div's ways-in now name (d) "anchor-ladder /
+  least-realizer decompositions — inbound route material posing the same
+  object in Denjoy–Koksma/Ostrowski and S-unit-conductor normal forms;
+  graded on the shelf at adoption before any cell is cut from them." The
+  door's (RES) framing ("the missing contradiction is in the VALUES: one
+  fixed integer realizing every prefix at unbounded precision") is
+  exactly this route's Q2 equivalence in coset coordinates — the 693B00B8
+  re-grade at the weave states this identity explicitly.]
 - **anchor_ladder_decomposition** [mark, additive — steps (ii)+(iii)
   PROBED; the registered battery is now EXHAUSTED]. (ii) SURVIVED: 210
   record/depth-cut combinations, 9,393 tame endpoints, 522,222 pd-cut
@@ -915,6 +942,11 @@ the plan's five-item order, verified at grading.
   the same open content, recorded on the page. Evidence FILED:
   routes/anchor_ladder_decomposition/evidence/ (steps (ii)+(iii) leg
   beside step (i)'s main.py, bare run exit 0).
+  [mark, PREPARE reconciliation: CONSUMED INTO THE DOOR PROGRAM (adoption
+  pending) — same h2_cap_div way-in (d) as the stage_end mark; the
+  directive already held the clock-coupling residual valuable as the
+  band-wide arm's object, and the door page now cites the decomposition
+  family by name.]
 - **h2_conditioned_spray_dock** [mark, additive — first probe FIRED
   NEGATIVE: FALSIFIED-AS-PROBED, the registered finite instantiation].
   The page-registered cheap kill fired: on all 8 seed/V rows (seeds
@@ -992,3 +1024,189 @@ AND PROBE-CURRENT — every queue item graded or explicitly carried.
   CUT-AT-PLAN row's sibling-ownership reason is moot but the cut
   stands (no fan-out there without the center-gate re-aim consuming
   it).
+
+### Center-gate survey grading (windowed coset minima, the executed
+### survey-2; reports under tmp/survey/23.3/ + tmp/survey/LEADS.md while
+### scratch survives; EXPERIMENT stood down on the registered $66 guard —
+### both shortlisted probes not-probed, queue preserved in
+### tmp/experiment/SUMMARY.md)
+
+Provenance defect, recorded once (same standing deviation as the two
+prior fan-outs): all four agent() calls REQUESTED model 'opus'
+(meta.json rows); all four transcripts show SERVED claude-fable-5
+uniformly (50/50, 58/58, 108/108, 48/48 rows). Graded on the merits per
+the recorded deviation rule; surfaced to the parent in the digest.
+
+- **center_gate_descent_equivalence** (survey angle 04) — grade: WORTH A
+  NODE, not-probed. The exact zero-loss one-step descent: rung-k anchored
+  windowed coset minima EQUAL (both directions, additive fuzz
+  2^T/(D_k·D_{k−1})) rung-(k−1) windowed minima of the semiconvergent-error
+  coset −(e′_k)^{−1}⟨2⟩ on the EXPLICIT arc −A_{k−1}+[0,T) — the
+  semiconvergent error e′ is MULTIPLIED IN rather than inverted out, the
+  3-power converts by the receiving rung's own S-unit relation, NO discrete
+  log anywhere (the transport route's recorded 1.9e15 dlog and its closure
+  obligation dissolve; (149,94) is a SELF-WELD, e′ = e_{k−2}, x = 1 —
+  explains ladder_step_closure's recorded x = 1). Decisive evidence read
+  from the report: congruence chain (D1)/(D2)/(D2f)/(D4a)/(D4b) verified
+  exactly at every offset t ∈ [0,8) at ALL seven computable consecutive
+  spine pairs (5,3)→(8,5) through (84,53)→(149,94), both landings; four
+  mutation controls break as required; six-decimal normalized-minima
+  invariance exhibit at (27,17)→(19,12). Consequence posed: center gate ⟺
+  per-rung repulsion of the S-unit mantissa species
+  rep_{D′}(±(e′)^{−1}3^{−K′}2^u) at ONE explicit arc per rung (two-rung
+  locality). Posed sub-problem for a node: run pre-registered probe P2
+  (nine rungs, both signs, T ∈ {16,64,256}, factoring-free, minutes;
+  controls M1/M2/M5/M6; outcomes pre-committed), then mint the descent
+  equivalence as a claim-grade lemma with P2 as its evidence leg.
+  Lens: sign-site named — the ± of the anchor and the sign of e′ carry the
+  intercept; the twin mirror is the negated coset (report §7). Filed:
+  routes/center_gate_descent_transfer on L528's ladder (the composed map).
+- **lemma_f_monomial_window_floor** (survey angle 02) — grade: WORTH A
+  NODE, not-probed. Unconditional floor: every member of
+  ±3^b(D_{k−1})^{−1}⟨2⟩ mod D_k with monomial window 3^b·2^i ≤ D_k/2 is
+  ≥ D_k/(2·D_{k−1}) — from the ladder's own gcd structure (gcd(D_{k−1},6)=1
+  kills m = 0); floor bits ≥ A_{k−2} − O(log q′), unbounded, NO CF
+  hypothesis. Agent's inline exact check at rung (19,12): windowed min 361
+  vs unwindowed collapse to 1 (the recorded principal collapse) vs floor
+  26 — the floor EXPLAINS the recorded shape-uniqueness pin. Claimed
+  composition: first in-corpus lower bound in L568's (MISSING) slot;
+  signed closure = the induction's no-leak law (= the captain's first
+  lemma, per the report); closes Regime I of the emptiness input; twin
+  story exact and inhabited (17-cycle members at c_w = 139·m). Open
+  remainder named honestly: mid-range position-aware repulsion at ANY
+  unbounded rate (EMPTY-II) + the two-clock dock (D1–D3). Posed
+  sub-problem: probe Leg 1 (floor identity + mutations, three rungs) and
+  the load-bearing Leg 2 (the D2 dock death test, odd seeds < 2^22,
+  pre-registered decision rule), then mint Lemma F. Lens: sign-site
+  explicit and twin-inhabited (above). Filed: same composed route page.
+- **rung_finiteness_ess** (survey angle 03) — grade: WORTH A NODE,
+  not-probed, with a named verification caveat. Proposed lemma
+  (RUNG-FINITENESS): for every (C,w) only finitely many rungs k admit an
+  anchored smallness event (0 < y ≤ C in the transported coset with window
+  3^b·2^i ∈ [D_k/2^w, 2^w·D_k]). Skeleton read from the report at
+  quantifier level: the event unfolds EXACTLY into a five-monomial
+  vanishing S-unit combination with coefficients in {±y,±s,±t: y ≤ C,
+  |t| ≤ 2^w + C}, rank-2 group ⟨2,3⟩; ESS 2002 gives a coefficient- and
+  rung-UNIFORM nondegenerate-solution count; distinct rungs give distinct
+  solutions (unique factorization on (A_k,K_k)); vanishing proper subsums
+  die elementarily at large k (A_k − A_{k−1} ≥ A_{k−2} → ∞ effective via
+  Wu; gcd(D,6)=1 kills bounded-y absorption). Caveats named: ineffective
+  in WHICH rungs (ESS) — usable in reductio per the agent, and that
+  reductio-soundness is exactly what independent verification must check;
+  joints (α) uniform-cap forcing (captain's program interface), (β)
+  anchored-window budget, (γ) nondegeneracy of forced events are open and
+  named. Posed sub-problem: the nine-rung enumeration probe (degeneracy
+  classification, predictions P1/P2, controls C1–C3, named kill
+  condition), then the unfolding + degeneracy enumeration as a
+  verification docket. Lens: sign enters via s ∈ {±1} upstream in the
+  forcing (equation level is sign-symmetric — the report's C3 control
+  states this honestly). Filed: same composed route page.
+- **two_log_anchored_base_floor** (survey angle 01) — grade: WORTH A NOTE,
+  not-probed. Bugeaud–Laurent 1996 Cor. 1 at (3; 2, m):
+  ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m, log 3}, log B sharpening via
+  Chim 2025 (JNT 266) — per the agent the ONLY pointwise theorem-level
+  repulsion-direction statement in the surveyed literature, exactly the
+  anchored-window species, covering L557's f = 1 stratum verbatim, floor
+  exp(cn/log S) past Korobov's equidistribution ceiling; ONE fresh
+  two-term S-unit per rung through the step identity (two-log prices per
+  rung, never n-log per reset). Upgrade path: the pre-registered f = 1
+  grid probe (plant-list trichotomy + Poisson control) + composition with
+  the descent-equivalence arc statement. The isolated core: Λ = 0 branch
+  → L584 dead terrain; band-wide many-term branch = (RES) as a p-adic
+  many-log problem missing a C(f) polynomial in f (the named reformulation
+  quarry). Lens: sign at the ∓1 of m·2^s ∓ 1 — same site as the Z2
+  mirror's −1. Filed: folded into leads/prime_power_conductor_frontier on
+  L568's ladder (the one repulsion species, with the corrected inventory).
+- **prime_power_source_corrections** (survey angle 01) — grade: WORTH A
+  NOTE (source-level, complete; no probe applicable). (a) "Shparlinski
+  2014 prime-power paper" DOES NOT EXIST (51 arXiv items 2013–2015 + UNSW
+  list enumerated; genuine prime-power items: 1996 JNT m = 2^k complete
+  sums only, + the 1999 book); (b) the 1999 Konyagin–Shparlinski book's
+  prime-power attribution is FALSE as a pointwise short-window claim
+  (inventory: prime moduli core, almost-all composite Ch. 5, Gauss sums —
+  double death: modulus-averaged + enemy direction); (c) the needed regime
+  (p = 3 fixed, k → ∞, full-index ⟨2⟩) is Korobov 1972/1992's, per
+  Shparlinski's own 2016 survey (Problem 30); (d) the prime-power
+  exponential-sum literature is equidistribution/counting — ENEMY
+  direction; its sharp thresholds price the enemy side of (RES) (quoted in
+  the report §5). PERMANENTLY updates the survey-2 spec: the mission's two
+  named source checks are resolved (one nonexistent, one
+  false-as-attributed). Filed: leads/prime_power_conductor_frontier on L568's
+  ladder.
+- **induction_shape_deaths** (survey angle 02, §1) — grade: WORTH A NOTE
+  (durable deaths, ledger-only: faces of existing door bricks in residue
+  coordinates). Death A (fixed-conductor pigeonhole): at fixed D the
+  finite-configuration pigeonhole NEVER FIRES on a divergent germ —
+  divergence makes x < D happen only finitely often per D; kept corollary:
+  the configuration map at low-value times is injective per conductor.
+  Deaths B–C recorded beside it in the report. Upgrade: fold as bricks
+  into the composed route page's fence list at next touch (done in the
+  filed route's gap table).
+- **descend_to_one_fixed_base** (survey angle 04, §2) — grade: DEAD (the
+  version AND the idea, at the one-fixed-base reading — exact). Brick: the
+  loss law — per-step multiplicative loss 3^{c_{i−1}}·|e′_i| (computed
+  spine table 1.58 → 77.56 bits/step); Poisson-scale smallness events
+  survive at most ONE family-landing step past (8,5); only full-depth
+  (hover/z_max) events descend far, never to the absolute base with
+  content. The SURVIVING form is the two-rung-local descent equivalence
+  (center_gate_descent_equivalence above). No reopen condition (loss law
+  is exact arithmetic).
+- **stage_end_baker_magnitude_blindness** (survey angle 03, Chain 2) —
+  grade: WORTH A NOTE (enemy pricing, exact). The (RES) event is a bounded
+  gap ξ_N − Γ(N) ∈ (0, C·A(N)] at conductor 2^N; Baker-type theorems repel
+  only exponentially small forms — an order-one gap at scale 2^N is
+  invisible to them. Kills DIRECT Baker/linear-forms attacks on the
+  stage-end congruence (any fidelity); the S-unit path must route through
+  rung conductors (Chain 3) instead. Companion: Chain 1 supplies the
+  theorem-level rate for the gap_cost_dlog_law dock
+  (log2 m ≥ g/(C2·log d) − O(1), Chim at p = 2) — NEXT-TOUCH mark: fold
+  this rate into gap_cost_dlog_law's page (its own fence asked for exactly
+  a theorem-level p-adic source), citing the two-log library row.
+- **map_lead_convergence** (angles 01–04 jointly) — the four blind agents
+  posed ONE interface skeleton in four normal forms: per-rung
+  anchored-window repulsion transported by the ladder_step_closure step
+  identity, finite/computable base, (RES) crossing in the values. Three
+  mechanisms (descent-arc species / monomial floor / ESS rung-finiteness)
+  + one base feed (two-log floor). Consumed into the single composed route
+  filing routes/center_gate_descent_transfer (three worth-a-node rows
+  above share it — one idea under one slug, per the fold law). The three
+  per-report map sketches (report 02 §9, 03 §8, 04 §9) are its provenance
+  while scratch survives.
+- **s_unit_reformulation_quarry** (survey angle 03, §6) — grade: WORTH A
+  NOTE, not-probed, ledger-only pending next touch: the S-unit-native
+  statement equivalent/stronger than the (RES) arm with implication
+  direction and bridge obligation stated per the contract (report §6 is
+  provenance). Upgrade: read §6 whole at next filing pass and grade the
+  bridge price against anatomy's reformulation contract before any corpus
+  page.
+- CUT-AT-PLAN rows (dead at plan time, plan's recorded reasons): (1)
+  short-window equidistribution / character-sum discrepancy sweep —
+  position-blind counting, wrong direction (fence 1), subsumed into angle
+  01's direction-grading; (2) arithmetic holonomy bounds — watch-grade, no
+  named theorem-level target yet, re-enters when one exists; (3) Z2-side
+  survey — gap_cost_dlog_law carries it, re-derivation is burn; (4)
+  phi_aff P2/P3 — word-side, deprioritized by the standing re-aim
+  directive; (5) ergodic dwell-time caps — standing width-pricing cut, not
+  merits.
+- **[re-grade, weave debt A — cites the stage_end_coset_factorization and
+  h2_conditioned_spray_dock rows above]** Against L584 + the (RES)
+  obligation on h2_cap_div: stage_end's Q2 equivalence ((ξ−Γ)/A = n_min;
+  bounded ⟺ fixed realizer) IS the (RES) "missing contradiction is in the
+  VALUES" object in coset coordinates — the route is the demand side of
+  the door's surviving obligation, BAND-WIDE side, LIVE; its grade
+  (worth-a-node, consumed into the door program as way-in (d)) stands
+  under the new fence. h2_conditioned_spray_dock: the falsified-as-probed
+  verdict was pre-L584 and word-side; against L584+(RES) the dock question
+  re-poses on the band-wide half only and remains blocked on the class-map
+  spec — grade unchanged (held, not dead), now stated against the new
+  fence. The descent-equivalence lead above supersedes the transport
+  route's dlog/closure obligations wherever the two overlap (recorded
+  there; no silent rewrite here).
+- **[weave debt B — L393(b) direction check, closes the FLAG mark on the
+  occupancy_capacity_squeeze row above]** Confirmed against the live
+  ledger row: L393 now claims ONLY "tame cofinality forces divergent-sum"
+  (one occurrence, read this pass); the occupancy route's forced chain
+  consumes exactly that surviving direction (Div ∧ CT ⟹ cofinal tameness
+  ⟹ divergent sum). Check CLOSED; the row's standing FLAG on L393(b)-(c)
+  tier-0 load-bearing status is otherwise unchanged (tier 0 per
+  math/lemmas.md).

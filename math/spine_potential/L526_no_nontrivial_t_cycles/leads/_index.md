@@ -12,12 +12,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-29T22:57:21Z
+updated: 2026-07-30T03:32:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
 
 [[spine_potential/L526_no_nontrivial_t_cycles/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider/]]: Lead: the conditional lemma "abc collapses the cycle-cell strip
+[F, T] cell-uniformly" — for fixed 0 < eta < 1, abc gives Delta >=
+c_eta (2^A)^(1-eta), hence T <= c_eta^{-1} 3^(eta K) at every
+plus-oriented cell. Shrinkage-only and ineffective: abc supplies
+no explicit c_eta, and the held Rhin measure dominates every
+fixed-eta abc bound asymptotically. Machine-checked radical
+identity and twin fixture; primary-source scope audit of the one
+refereed abc-to-Collatz conditional.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in

@@ -27,19 +27,20 @@ updated: 2026-07-29T21:13:52Z
 the exact anchor factorisation, the cap in its exact rational
 form, the fence-witness stream's whole-series bound below 31,
 L379's filed two-sided f-bracket against the reset-toll floor
-term, clause (f)'s cone with the bank retained, both corner words
-(stage-doubled and adaptive-greedy), the word-decided dichotomy's
-finite skeleton with the anchor/odd-point run comparison, and the
-constant-1 tightness family. Exact int/Fraction; 8 legs, 8 firing
-mutations, exit 0 = green.
+term, clause (f)'s cone with the bank retained, the exact
+stage-doubled convergence refutation, the adaptive-greedy all-step
+band certificate, the word-decided dichotomy's finite skeleton with
+the anchor/odd-point run comparison, and the constant-1 tightness
+family. Exact int/Fraction; 8 legs, 8 firing mutations, exit 0 =
+green.
 
 ***
 
-**Status: open, ADOPTED by the owning front** (4.4 adoption pass:
-evidence re-run bare by the adopter, 8 legs OVERALL PASS with all
-eight mutations firing; graded against the door's obstruction ledger —
-the closure composes with the reset route's obstruction (iv) brick and
-does not touch it, and the kill(FD) identification cross-checks
+**Status: open, ADOPTED by the owning front** (the adopted dependency is the
+consumed fence clauses, which the witness repair below does not change; it is
+graded against the door's obstruction ledger — the closure composes with the
+reset route's obstruction (iv) brick and does not touch it, and the kill(FD)
+identification cross-checks
 against L393(a)'s cell vocabulary as filed. Rank: first consumer of
 the reset-toll ceiling's reopening item 2; its surviving corner is
 CARRY-face terrain — the root's kill(FD) docket — so this front
@@ -65,6 +66,18 @@ and composes on L577/L579 (tier 0) and L379/L325 (tier 1, cited never
 re-proved). Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.
+
+**Verification and repair record.** Independent two-lot, fresh-context
+adjudication of the superseded formulation is **refuted-as-stated**. Its
+half-open telescope, exact factorisation, cap, fence-word bound, retained
+clause (f), both directions of the bank equivalence, epsilon direction,
+initial-segment fence, and L393-cell identification survived. Its
+stage-doubled corner witness did not: in the stated order its ledger series is
+below `108`, not divergent; its evidence also cross-paired two enclosure
+endpoints and promoted a 20,000-step adaptive check to an all-step statement.
+The present formulation keeps every surviving clause, records the stage word
+as a refutation certificate, and replaces it by the proved adaptive-greedy
+witness. It remains author-recorded and awaits a fresh independent pass.
 
 ## The frame
 
@@ -151,8 +164,10 @@ with the bank on the **left**, where a lower bound is restrictive — equivalent
 `5E + cO ≥ 3log_2(A/M) − Q_r + 3log_2 P` with `c = 5 − 3log_2 3 > 0`. The corpus
 states clause (f) with `P > 1` already dropped; retaining it is strictly stronger.
 So the injection's missing consumer was never missing. By (b)–(c), however, the
-bank contributes `O(1)` on the runaway face against companions growing linearly
-in `τ`, so the retained form buys nothing either.
+bank contributes `O(1)` on the **linearly-runaway fence stream** against
+companions growing linearly in `τ`, so the retained form buys nothing there.
+No `O(1)` bank statement is made on the whole runaway face: the residual
+near-critical logarithmic corner below has an unbounded bank.
 
 ## (e) The bank dichotomy is word-decided (both directions)
 
@@ -190,16 +205,17 @@ values grow geometrically (`x_{r+s} ≥ (3/2)^s x_r`, so
 cap: the bank's divergence on any orbit is decided by the `(d,g)` word alone,
 in both directions, so the bank cannot carry non-ledger content either way.
 A "lower bound on `P` beyond `P > 1`" strong enough to matter would be a
-ledger statement about `Σ2^{−R_j}` — and the corner words below show the
+ledger statement about `Σ2^{−R_j}` — and the corner word below shows the
 ledger cannot decide the remaining question either.
 
 ## The surviving corner — and its name in the corpus
 
 By (e), the bank is unbounded iff `Σ_j 2^{−R_j} = ∞` iff `Σ_j 1/x_{r_j} = ∞`.
 Necessary form under NT (`R_j → ∞`): for every `ε > 0`, `R_j < (1+ε)log_2 j`
-for infinitely many `j` (else `Σ ≤ Σ j^{−(1+ε)} < ∞`) — **sub-logarithmic
-runaway, cofinally at every margin**. (No `O(1)`-window or positive-density
-form is forced: `R_j = log_2(j·log_2 j)` gives a divergent series with
+for infinitely many `j` (else `Σ ≤ Σ j^{−(1+ε)} < ∞`) — **below every
+supercritical logarithmic margin infinitely often**. (No `O(1)`-window or
+positive-density form is
+forced: `R_j = log_2(j·log_2 j)` gives a divergent series with
 `R_j − log_2 j → ∞`.)
 
 **This corner is a chartered object, not a new lane: it is the `kill(FD)`
@@ -216,13 +232,13 @@ cone L330 + L343 + L341 + L535). Consequences:
   orbit NT would force `Σ1/x_j < ∞`, hence a bounded bank on the whole
   CARRY face — the strongest possible closure of this lead's object.
 - **The corner is `(d,g)`-ledger-satisfiable jointly with NT and H2**, so no
-  ledger argument closes it: two explicit words over the fence's own alphabet
-  `{(2,1), (1,1)}` land inside it — a stage-doubled word (`B_n = 4^n` cheap
-  blocks per stage, `R_j = Θ(log_2 j)`, exponent `c ≤ 0.5098 < 1`) and an
-  adaptive-greedy word (`d_j = 2` iff `R_j < (1/2)log_2(j+2)`, band
-  `|R_j − τ_j| ≤ 1`, exponent `1/2`), both with NT, H2 at `V = 1` at every
-  hop, true clearance `Q_j ≤ 4`, and `Σ2^{−R_j} = ∞` unconditionally.
-  These are the anchor-coordinate, H2-joint twins of L393(c)'s
+  ledger argument closes it: the adaptive-greedy word over the fence's own
+  alphabet `{(2,1), (1,1)}`, defined by
+  `d_j = 2` iff `R_j < (1/2)log_2(j+2)`, has
+  `|R_j − (1/2)log_2(j+2)| < 1` for every `j`, hence NT,
+  `2^{−R_j} > (1/2)(j+2)^{−1/2}` and a divergent ledger series. Every anchor
+  is pd and `Q_j ∈ {1,4}`, so H2 holds at `V = 1` at every hop. This is the
+  anchor-coordinate, H2-joint twin of L393(c)'s
   Terras-lifting fence and of this route's own anchor-layer lifting fence.
 - **Not a Diophantine region**: a vanishing-per-block-`Δ` construction would
   force the convergents of `log_2 3`, but the witnesses above need none.
@@ -230,9 +246,70 @@ cone L330 + L343 + L341 + L535). Consequences:
   two-band residual (L393(d)), which consumes Archimedean content exactly as
   the fences require. It is not fresh territory for a CARRY-face pose.
 
-**Scope.** The corner words are grammar objects: no mantissa, no THEOREM U hop
-constraint. They fence; they construct no divergent orbit and must never be
-read as one.
+**Scope.** The corner word is a grammar object: no mantissa, no THEOREM U hop
+constraint. It fences; it constructs no divergent orbit and must never be read
+as one.
+
+### The repaired witness, all steps
+
+Put
+`α = log_2(9/8)`, `β = log_2(4/3)`, and
+`τ_j = (1/2)log_2(j+2)`. A `(2,1)` block adds `α` to `R`; a `(1,1)` block
+subtracts `β`. The adaptive rule is therefore
+
+```
+R_{j+1} = R_j + α   if R_j < τ_j,
+R_{j+1} = R_j − β   if R_j ≥ τ_j.
+```
+
+The first two choices are gains:
+`R_0=0<τ_0`, and `R_1=α<τ_1` follows from `(9/8)^2<3`.
+Thus `R_2=2α` and `−1<R_2−τ_2<0`. For `j≥2`, writing
+`Δ_j=τ_{j+1}−τ_j`,
+
+```
+0 < Δ_j < 1/6 < α,        β < 1/2,        Δ_j < 1/2.
+```
+
+The exact certificates are `(5/4)^3<2`, `(9/8)^6>2`, and `16<18`.
+Assume `−1<R_j−τ_j<1`. If `R_j<τ_j`, adding `α` preserves the lower
+side because `α>Δ_j`, while the new error is `<α−Δ_j<1`. If
+`R_j≥τ_j`, subtracting `β` preserves the upper side, while the new error is
+`>−β−Δ_j>−1`. This proves the band for every `j≥2`; the two earlier indices
+are immediate. Consequently `R_j>τ_j−1→∞` and
+`2^{−R_j}>2^{−(τ_j+1)}=(1/2)(j+2)^{-1/2}`, so the series diverges.
+
+For the H2 clause, let `p_j` be the anchor positions and
+`S_j=3d_j−2p_j`. Since `g_j=1` and `d_j∈{1,2}`,
+`S_j−S_{j+1}=5d_j+2−3d_{j+1}≥1`. Hence every anchor is a strict suffix
+record and the next anchor attains the clearance:
+`Q_j=max(0,3d_{j+1}−2)∈{1,4}`. This proves pd and H2 at `V=1` at every
+anchor, not merely for the first 20,000 blocks.
+
+### The removed witness, retained as an obstruction certificate
+
+The old stage-doubled word used `B_n=4^n`,
+`A_n=⌊rB_n⌋+2`, `r=217599/89089`, with all `A_n` gain blocks before all
+`B_n` loss blocks. Exact power comparison gives
+
+```
+rα − β > 346109/186833174528 > 0.
+```
+
+Thus each stage net is `>α`. If `T_n=2^{-R}` at the start of stage `n`,
+then `T_{n+1}<(8/9)T_n`, the gain run contributes `<8T_n`, and the loss
+run read backwards contributes `<4T_{n+1}`. Therefore its entire ledger
+series is `<12Σ_n(8/9)^n=108`. It is a convergence counterexample to the
+old evidence, not a corner witness. The repaired driver pairs lower endpoints
+with lower and upper with upper; reinserting this convergent word as a
+divergence witness is a required red mutation.
+
+**Sign site.** The ledger series itself is a word object, but its equivalence
+to the bank uses the plus-lane factors `1+(2^g−1)/A`. This is where `+1`
+enters. On the `3x−1` twin those factors become `1−(2^g−1)/A`; the positivity
+and both bank-divergence implications reverse or disappear. The grammar
+witness therefore fences only sign-blind ledger exclusions; it is not a twin
+proof and not an orbit construction.
 
 ## Kin, cross-references, and the literature flag
 

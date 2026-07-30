@@ -1,9 +1,13 @@
 ---
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads
 desc: |
-  Approach leads on the bounded-bank S-unit exclusions: primary-source
-  passes and graded observations serving the claim's citation honesty
-  and its strengthening docket.
+  The claim's lead folder: primary-source passes serving the claim's
+  citation honesty, and durable graded observations on the
+  bounded-bank hop and bridge exclusions -- the two-completion pinch
+  that makes the W=1 3-power-ratio cells effective, and the
+  Evertse-Schlickewei-Schmidt uniform count that replaces the
+  imported qualitative finiteness by an explicit number. Tier-0 by
+  construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
@@ -36,3 +40,5 @@ exclusion to an explicit census bound; two prose repairs owed on
 the card's side.
 
 ***
+
+Link rows below are generated -- run `wiki update --path math`; do not hand-author them.

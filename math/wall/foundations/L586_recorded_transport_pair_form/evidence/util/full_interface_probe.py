@@ -144,6 +144,53 @@ def cycle_word(cycle: list[int]) -> tuple[int, ...]:
     return tuple(v % 2 for v in cycle)
 
 
+def rotations(word: tuple[int, ...]) -> list[tuple[int, ...]]:
+    return [word[i:] + word[:i] for i in range(len(word))]
+
+
+def tail_class_key(resolution: dict) -> tuple[int, ...]:
+    """Exact eventual-parity tail key for an already resolved orbit.
+
+    Deleting a finite prefix leaves the periodic cycle word; allowing
+    independent shifts identifies precisely its cyclic rotations.
+    """
+    return min(rotations(cycle_word(resolution["cycle"])))
+
+
+def check_component_pair(
+    chk: Checker,
+    a: int,
+    b: int,
+    ra: dict,
+    rb: dict,
+    c: int,
+    *,
+    key=tail_class_key,
+) -> None:
+    same_comp = tuple(sorted(ra["cycle"])) == tuple(sorted(rb["cycle"]))
+    oa = set(ra["tail"]) | set(ra["cycle"])
+    ob = set(rb["tail"]) | set(rb["cycle"])
+    merge = bool(oa & ob)
+    tail_equiv = key(ra) == key(rb)
+    chk.require(
+        same_comp == merge == tail_equiv,
+        f"component/merge/tail equivalence at c={c}, ({a},{b})",
+    )
+    if tail_equiv:
+        # In addition to the exact eventual-periodic key, exhibit an actual
+        # equal finite suffix after the two forward orbits meet.
+        pa = ra["tail"] + ra["cycle"]
+        pb = rb["tail"] + rb["cycle"]
+        meet = next(v for v in pa if v in ob)
+        ia, ib = pa.index(meet), pb.index(meet)
+        depth_t = 2 * len(ra["cycle"]) + 2
+        chk.require(
+            parities(a, c, ia + depth_t)[ia:]
+            == parities(b, c, ib + depth_t)[ib:],
+            f"explicit shift-tail witness at c={c}, ({a},{b})",
+        )
+
+
 def rho_of(word: tuple[int, ...]) -> int:
     rho = 0
     for j, b in enumerate(word):
@@ -235,29 +282,9 @@ def run(bound: int, depth: int, max_steps: int, pair_bound: int, c: int) -> dict
     small = [n for n in keys if abs(n) <= pair_bound]
     for a in small:
         for b in small:
-            same_comp = tuple(sorted(resolved[a]["cycle"])) == tuple(
-                sorted(resolved[b]["cycle"])
+            check_component_pair(
+                chk, a, b, resolved[a], resolved[b], c
             )
-            # merge test: forward orbits intersect
-            oa = set(resolved[a]["tail"]) | set(resolved[a]["cycle"])
-            ob = set(resolved[b]["tail"]) | set(resolved[b]["cycle"])
-            merge = bool(oa & ob)
-            chk.require(
-                same_comp == merge,
-                f"same component iff orbits merge at c={c}, ({a},{b})",
-            )
-            if merge:
-                # shift-tail equivalence witnessed by an explicit offset pair
-                pa = resolved[a]["tail"] + resolved[a]["cycle"]
-                pb = resolved[b]["tail"] + resolved[b]["cycle"]
-                meet = next(v for v in pa if v in ob)
-                ia, ib = pa.index(meet), pb.index(meet)
-                depth_t = 2 * len(resolved[a]["cycle"]) + 2
-                chk.require(
-                    parities(a, c, ia + depth_t)[ia:]
-                    == parities(b, c, ib + depth_t)[ib:],
-                    f"shift-tail equivalence at c={c}, ({a},{b})",
-                )
 
     return {
         "c": c,
@@ -327,12 +354,39 @@ def mutation_battery() -> list[str]:
     except Failure as exc:
         caught.append(f"cycle equation: {exc}")
 
-    # 5. component/merge equivalence with a forced false merge
+    # 5. component/merge/tail equivalence with a genuinely coarsened
+    # eventual-tail classifier.  The witness pair is discovered from exact
+    # resolved orbits rather than hard-coded.
     chk = Checker()
     try:
-        chk.require(False is True, "mutated same-component iff merge")
+        pool = {
+            n: resolve(n, 1, 2000)
+            for n in range(-200, 201)
+        }
+        pool = {n: r for n, r in pool.items() if r is not None}
+
+        def bad_tail_key(r: dict) -> tuple[int, ...]:
+            # Plant the mutation in the implementation: forget every
+            # periodic bit except the first canonical one.
+            return (tail_class_key(r)[0],)
+
+        victim = next(
+            (
+                (a, b)
+                for a in sorted(pool)
+                for b in sorted(pool)
+                if tail_class_key(pool[a]) != tail_class_key(pool[b])
+                and bad_tail_key(pool[a]) == bad_tail_key(pool[b])
+            ),
+            None,
+        )
+        chk.require(victim is not None, "mutated tail key has a witness")
+        a, b = victim
+        check_component_pair(
+            chk, a, b, pool[a], pool[b], 1, key=bad_tail_key
+        )
     except Failure as exc:
-        caught.append(f"component equivalence: {exc}")
+        caught.append(f"component/tail equivalence: {exc}")
 
     return caught
 

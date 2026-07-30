@@ -1,6 +1,6 @@
-"""2.1  Evidence for the unit-interval (base-floor) certificate at the corner cell.
+"""Evidence for the unit-interval (base-floor) certificate at the corner cell.
 
-CONVERGE's own product, written this step.  Exact arithmetic only: certified
+Exact arithmetic only: certified
 integer sandwiches for ln 2, ln 3, T; exact rationals elsewhere; no floating
 point in any load-bearing comparison, no library transcendental, no remembered
 decimal.  Exits 0 iff every check passes.
@@ -22,6 +22,7 @@ Sections
 
 from fractions import Fraction
 from itertools import product
+from math import factorial
 
 K = 205632218873398596256
 A = 325919355854421968365
@@ -91,14 +92,32 @@ check("1b  u = A ln2 - K ln3 > 0: Delta = 2^A - 3^K > 0 at the corner", ulo > 0)
 
 
 def expm1_bounds(lo, hi, nterms=8):
-    def ser(v, rnd):
-        tot, pw, fact = 0, v, 1
-        for k in range(1, nterms + 1):
-            fact *= k
-            tot += rnd(pw, fact)
-            pw = rnd(pw * v, SCALE)
-        return tot
-    return ser(lo, lambda a, b: a // b), ser(hi, ceildiv) + 1
+    """Rigorous scaled bounds for exp(u)-1 on lo/SCALE <= u <= hi/SCALE.
+
+    The upper bound includes the infinite tail.  For 0<u<1, the terms after
+    degree N are bounded by the first omitted term times 1/(1-u).
+    """
+    if not 0 < lo <= hi < SCALE:
+        raise ArithmeticError("expm1 bound requires 0 < u < 1")
+    lower = sum(
+        lo**degree // (factorial(degree) * SCALE ** (degree - 1))
+        for degree in range(1, nterms + 1)
+    )
+    upper = sum(
+        ceildiv(
+            hi**degree,
+            factorial(degree) * SCALE ** (degree - 1),
+        )
+        for degree in range(1, nterms + 1)
+    )
+    omitted_degree = nterms + 1
+    tail_upper = ceildiv(
+        hi**omitted_degree,
+        factorial(omitted_degree)
+        * SCALE ** (omitted_degree - 2)
+        * (SCALE - hi),
+    )
+    return lower, upper + tail_upper
 
 
 elo, ehi = expm1_bounds(ulo, uhi)
@@ -109,7 +128,10 @@ check("1c  floor(T) = 11235001691093021257301 (T = 3^K/Delta = 1/(e^u - 1))",
       fT == (Thi >> PB) == 11235001691093021257301, f"{fT}")
 check("1d  T < 2^74, and floor(F) = floor(T) since frac(T) is bounded off 0/1",
       Thi < (1 << 74) * SCALE
-      and Fraction(Tlo - (fT << PB), SCALE) > Fraction(1, 1000))
+      and Fraction(Tlo - (fT << PB), SCALE) > Fraction(1, 1000)
+      # q^K < 2^(-floor(K/3)) because (2/3)^3 < 1/2, so
+      # T q^K < 2^-10 < 1/1000 under the following exact exponent check.
+      and K // 3 >= 74 + 10 + 1)
 
 # ---------------------------------------------------------------- 2  bases n_t
 TMAX = 26
@@ -128,7 +150,8 @@ for t in range(2, TMAX + 1):
 check("2a  every base b_t = T(1+q^t) lies in (n_t + 1/100, n_t + 99/100)", ok,
       f"t = 2..{TMAX}, {TMAX-1} rows")
 tight = min(range(2, TMAX + 1), key=lambda t: min(marg[t][0], 1 - marg[t][1]))
-check("2b  the tightest base margin is >= 1/100 with room to spare", True,
+check("2b  the tightest base margin is at t=20 and remains >=1/100",
+      tight == 20 and min(marg[tight][0], 1 - marg[tight][1]) > Fraction(1, 100),
       f"tightest t = {tight}, frac in "
       f"[{float(marg[tight][0]):.6f}, {float(marg[tight][1]):.6f}]")
 check("2c  n_9 matches the attack's recorded base floor 11527249867988800705746",
@@ -149,11 +172,19 @@ def threshold(i, budget_terms=9000):
 
 
 Pth = {i: threshold(i) for i in range(2, NBLOCK + 1)}
-check("3a  the threshold staircase P_i is finite and nondecreasing, P_2 = 150,"
-      " P_91 = 302",
-      all(Pth[i] <= Pth[i + 1] for i in range(2, NBLOCK))
+# Exact G2 first-term threshold: 2 q^s < 1/(100T) iff 200 T 2^s < 3^s.
+# The floor sandwich proves s=138 impossible and admits the J=2 case at 139.
+exact_g2_s2_threshold = (
+    200 * fT * 2**138 >= 3**138
+    and 200 * (fT + 1) * 2**139 < 3**139
+)
+check("3a  exact (G2) forces s_2>=139; the sufficient staircase is finite and"
+      " nondecreasing with P_2=150/P_91=302",
+      exact_g2_s2_threshold
+      and all(Pth[i] <= Pth[i + 1] for i in range(2, NBLOCK))
       and (Pth[2], Pth[NBLOCK]) == (150, 302),
-      f"P_2 = {Pth[2]}, P_46 = {Pth[46]}, P_91 = {Pth[NBLOCK]}")
+      f"exact threshold = 139; P_2 = {Pth[2]}, P_46 = {Pth[46]},"
+      f" P_91 = {Pth[NBLOCK]}")
 check("3b  each threshold certifies 9000 * 2^(i-1) q^(P_i) * T < 1 exactly",
       all(9000 * 2 ** (i - 1) * 2 ** Pth[i] * (fT + 1) < 3 ** Pth[i]
           for i in Pth))
@@ -175,14 +206,19 @@ check("4b  Theorem G's conclusion: n_t < x < n_t + 1 for every word meeting"
       " (G1)-(G3)", ok and tail_bound < Fraction(1, 100 * (fT + 1)))
 
 # --------------------------------------------------------------- 5  liveness
+live_lower_ok = fT * 2 ** 26 > (2 ** 58 + 1) * 3 ** 26
 check("5a  x - F > T q^26 - 1 > 2^58: floor(T)*2^26 > (2^58+1)*3^26",
-      fT * 2 ** 26 > (2 ** 58 + 1) * 3 ** 26,
+      live_lower_ok,
       f"ratio = {float(Fraction(fT * 2**26, (2**58+1) * 3**26)):.9f}")
+live_upper_ok = (
+    Fraction(1) + q ** 2 + Fraction(1, 100) < Fraction(3, 2)
+    and 3 * (fT + 1) < 2 * XSTAR
+)
 check("5b  x < (1 + 4/9 + 1/100) T < 3T/2 < X*: 3(floor(T)+1) < 2 X*",
-      Fraction(1) + q ** 2 + Fraction(1, 100) < Fraction(3, 2)
-      and 3 * (fT + 1) < 2 * XSTAR)
+      live_upper_ok)
 check("5c  so the whole covered family lies in (F + 2^58, X*], strictly beyond"
-      " L369's slice and L371(iv)'s strip", True, "from 5a and 5b")
+      " L369's slice and L371(iv)'s strip",
+      live_lower_ok and live_upper_ok, "from 5a and 5b")
 
 # ------------------------------------------------- 6  the saturation fixture
 # For 3n+c the closure is x*Delta = c*S(w); at c* = Delta, x = S(w) always.

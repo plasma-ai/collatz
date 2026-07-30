@@ -1,0 +1,44 @@
+---
+name: spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/market_table
+title: Conditional-routes market
+desc: |
+  The eight-row market table: deliverable shape, channel, verdict
+  (four worthless-with-proof, four live carriers), proof-or-price
+  pointer, implication direction, twin behavior, and carrying
+  claims with tiers.
+tags: []
+sources: []
+created: 2026-07-30T05:25:41Z
+updated: 2026-07-30T05:25:41Z
+---
+
+# Conditional-routes market
+
+**Outcome of this table: Partial result (Tier 0, awaiting adversarial
+audit).**  The filing target is the proposed L315 ladder lead
+`math/spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/`.
+There are seven hypotheses and eight adjudicated channels because the two
+abc consequences are deliberately separated.  `WORTHLESS-WITH-PROOF` is
+always scoped to the exact deliverable in the row, never to every possible
+future theorem in the named subject.
+
+| Hypothesis / channel | Exact deliverable supplied | Channel | Verdict | Proof or bridge price | Implication direction | Twin behavior | Carrying rows (live tiers) |
+|---|---|---|---|---|---|---|---|
+| 1. Improved irrationality measure for \(\log_2 3\) | A true, effective lower bound for \(|E\log2-k\log3|\), improving the exponent/constant/threshold of EIM\((14.3,360,1)\) | Archimedean window | **WORTHLESS-WITH-PROOF** for a uniform cycle wedge | `market_proofs.md` §1: L5 supplies infinitely many real above-floor witnesses that obey every true such bound | No implication to L315 without an independent integrality/position bridge; parameter improvement only | Twin-blind: \(E,k\) and the real window do not contain the \(+1\) | L5 t1 (barrier), L328 t1 (baseline), L146 t1 (sign-site) |
+| 2. Baker/Rhin-grade Archimedean linear forms | An explicit lower bound for the same nonzero real linear form, possibly with stronger constants than L328 | Archimedean window | **WORTHLESS-WITH-PROOF** for the uniform wedge | `market_proofs.md` §1; the actual finite purchase \(m\le75\) (the held source's figure) is preserved, not denied | Weaker-than-needed for the uniform kill; useful only after a separate finite-\(m\) or realizability reduction | Twin-blind at the delivered inequality | L5 t1, L328 t1, L146 t1 |
+| 3a. abc, size consequence | Under abc, for \(D=2^E-3^k>0\), \(D\ge (2^E/K_\epsilon)^{1/(1+\epsilon)}/6\) | Archimedean size/window | **WORTHLESS-WITH-PROOF** when only this size corollary is retained | `market_proofs.md` §2: it is another true lower bound on the multiplicative window and is satisfiable on L5's real witnesses | No uniform cycle implication; strictly weaker than the full radical consequence | Twin-blind: \(D\) is the same denominator for the two signs before divisibility by the signed \(\rho\) is imposed | L5 t1, L146 t1; L218 t0 informs only |
+| 3b. abc, radical consequence | Under abc, \(\operatorname{rad}D\ge (2^E/K_\epsilon)^{1/(1+\epsilon)}/6\), equivalently an explicit upper bound on \(D/\operatorname{rad}D\) | Divisor/radical | **LIVE CARRIER** | `bridge_obligations.md` ABC-RAD: convert a large squarefree kernel into a target-conductor order/index or PRUNE gain, then prove anchored DL-POSITION | Exact conditional consequence of abc; weaker-but-informative relative to L315 until both bridge legs are proved | Raw radical datum is twin-blind; only the anchored carry-position bridge can consume \(+1\) | L146 t1; L568 t0 and its `dlog_avoidance_count` lead are prospective, not support |
+| 4. Published Bugeaud--Laurent/Yu-grade \(2\)-adic two-log bound at the zero-run site | For every fixed prefix \(m\), an explicit cap on \(v_2(3^d m-1)\), hence on that one zero run | Additive \(2\)-adic, but height-mediated | **LIVE CARRIER** | Exact probe + `bridge_obligations.md` PADIC-PREFIX: the RHS contains \(\log m\asymp j\), so recorded run caps 152926 and 1157048 are inert until a PREFIX-HEIGHT/offset-elimination bridge is proved | Valid per-prefix theorem and sign-site contact; weaker-than-needed for the offset-uniform law | The \(-1\) is present in \(3^dm-1\); orientation enters when this is identified with the Collatz carry | L146 t1; L413 t0 and L568 t0 inform; `gap_cost_dlog_law` is the exact ladder site |
+| 5. GRH/Hooley Artin channel (ordinary RH alone supplies no such input) | Conditional positive density of primes \(p\) with \(\operatorname{ord}_p(2)=p-1\), hence an index-one prime reservoir | Order/index | **LIVE CARRIER** | `bridge_obligations.md` GRH-ARTIN: THIN-ARTIN + CRT-ORDER + DL-POSITION; first increment is one infinite wall-rung subsequence with an Artin-good prime divisor | Hooley's statement is conditional on Dedekind-zeta GRH; weaker-but-informative for L315 until all three bridges are proved | Reservoir is twin-blind; the sign is consumed only by anchored discrete-log placement | L146 t1; L568 t0 and `dlog_avoidance_count` prospective |
+| 6. Effective \(S\)-unit / Subspace advances | ESS already gives an explicit coefficient-uniform count of nondegenerate L580 exponent words; for \(W\) hops the per-endpoint count is at most \(\exp((6(2W+1))^{3(2W+1)}(2W+2))\) | Additive \(S\)-unit count | **LIVE CARRIER** | Candidate proof in `market_proofs.md` §4; bridges HEIGHT-CUTOFF + MOVING-BANK + PD-TRANSFER in `bridge_obligations.md` | Strict quantitative strengthening of L580's fixed-\((M,K)\) finiteness, but weaker than an effective scale cutoff | Sign-sensitive input: the positive Mersenne carry \(2^g-1\) creates the signed terms and nondegeneracy; no twin transfer is asserted | L580 t0 (nondegeneracy/recovery), L146 t1 (sign vocabulary), L315 t2 (destination only) |
+| 7. Published effective \(\times2,\times3\) rigidity (BLMV class) | Quantitative density/fill-in of a two-parameter orbit; prime-power machinery gives equidistribution of translates | Joint orbit fill-in | **WORTHLESS-WITH-PROOF** for L568 lower repulsion | `market_proofs.md` §5: it supplies an upper bound on a joint-orbit covering radius, the opposite inequality, and spends a second orbit coordinate | Neither equivalent nor stronger: wrong-direction and wrong-object for the prescribed one-parameter rung minimum | Fails before the sign-site: no prescribed carry window or per-rung pinch is selected | L568 t0; existing dead `modulus_averaged_repulsion` and open `effective_density_calibration` entries |
+
+## Market split
+
+- `WORTHLESS-WITH-PROOF`: rows 1, 2, 3a, and 7.
+- `LIVE CARRIER`: rows 3b, 4, 5, and 6.
+- `NOT-ADJUDICATED`: none.
+
+The market itself is **weaker-but-informative**: it prices routes and proves
+one quantitative fragment, but it is not equivalent to, stronger than, or a
+reduction of L315.

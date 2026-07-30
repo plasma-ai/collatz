@@ -12,12 +12,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-07-29T15:20:00Z
+updated: 2026-07-30T02:58:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the validated toy
+transcription of the shared-prefix class recursion (the r2 plank's
+design datum).
 
 ***
 
@@ -61,17 +65,20 @@ stack is the pinning stack — and diverge at every gap.
    cheapest stratum is already dead and its accounting discipline exists.
 6. **GAP r1 — descent word-faithfulness at the corner window (owner: the
    G0 front, priced; the natural home of its resolution is the full-window
-   program that L369's door structure names).** What
-   must exist: for every odd x in the window and every step index below
-   the horizon 137528045312 (the Cor-29 convergent denominator), integer
-   descent at j equals word descent at j, with ascent unconditionally
-   faithful from rho > 0. Support so far: a certified continued-fraction
-   envelope keeps every proper-prefix descent threshold at or below
-   8.32e21, strictly below the window floor, through the horizon; the
-   one-page proof shape (rho-positivity branch + CF envelope) is drafted
-   in the route's source survey. Delivers: window census = word census,
-   and every class-level dip-cut sound with no per-class threshold check
-   below the horizon. Pricing (the owning front's, recorded): claim-sized
+   program that L369's door structure names).** What must exist: for
+   every odd x in the explicit corner window and every
+   1 <= j < 137528045312 (the Cor-29 convergent denominator), word
+   ascent implies integer ascent unconditionally from rho_j > 0, while
+   word descent equals integer descent whenever the proper-prefix orbit
+   stays strictly above 8320000000000000000000. In particular the first
+   descent predicates agree below the horizon, and the frame holds
+   identically for a hypothesized cycle minimum — the only configuration
+   this map ever evaluates, by L2's minimum rotation. Support: a
+   certified continued-fraction envelope bounds the normalized descent
+   threshold throughout the strict horizon; on the initial sub-horizon
+   j <= 122 the frame is deleted outright. Delivers: window census =
+   word census for the minimum-orbit candidates, and every first-dip
+   class cut sound with no per-class threshold check below the horizon. Pricing (the owning front's, recorded): claim-sized
    leaf-crew material, one child, AND shape — its product composes into
    this map, no rival route races it — at a $300 tranche cap (at least
    two full leaf iterations at the front's observed burn plus wind-down
@@ -90,6 +97,13 @@ stack is the pinning stack — and diverge at every gap.
    (arXiv:2602.10466, 2026) is the same dynamic program run at scale and
    independently reprices both recorded g1 purchases; a first validation
    step is an interval-restricted port on a 2^30 sub-band of the window.
+   A toy descent-only transcription of that recursion
+   (`evidence/shared_prefix_miniport/`) validates exactly against direct
+   T-iteration on all 5,505,024 inputs `n == 3 (mod 4)` below
+   `2^20/2^22/2^24` with a falling DP-state rate (0.2421 -> 0.1753
+   states per input) and linear-depth memory -- a design datum for the
+   port, which still owes the production path-merging, odd-even-even,
+   mod-9, and corner-budget sieves.
 8. **CLOSE.** With r1 and r2 landed, the corner cell dies by census and
    the band frontier of link 3 leaves no cell standing below it: the G0
    kill follows through links 1–2. What remains above this map is exactly

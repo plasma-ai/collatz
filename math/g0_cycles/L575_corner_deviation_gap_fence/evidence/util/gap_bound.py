@@ -1,4 +1,4 @@
-"""2.1  The deviation-gap bound, and the vacuity it forces.
+"""The deviation-gap bound, and the vacuity it forces.
 
 A corner-cell candidate's word is its own orbit's letter sequence, so the
 POSITIONS of its deviations are constrained by the SIZES of its orbit elements.
@@ -19,6 +19,7 @@ vacuous on the candidate set.
 
 Checks
   1  the letter law and the run law, brute-forced
+     plus the repaired cell identity and predecessor regression witness
   2  the exact bound on s_2 given s_1 <= 26, and the general s_1 <= 74 bound
   3  vacuity: Theorem G needs s_2 >= 150 > 114 -- no candidate can satisfy it
   4  what survives: the candidate-relevant part of M92+-SC is r <= 114, killed
@@ -45,6 +46,13 @@ def syr(x):
     y = 3 * x + 1
     a = (y & -y).bit_length() - 1
     return y >> a, a
+
+
+def v2(x):
+    if x == 0:
+        raise ValueError("v_2(0) is undefined")
+    x = abs(x)
+    return (x & -x).bit_length() - 1
 
 
 # ------------------------------------------------------------------ 1  the laws
@@ -79,7 +87,50 @@ for x in range(1, 60001, 2):
     if lvl != k:
         bad.append((x, k, lvl))
 check("1c  the first deviation level equals v_2(n+1) exactly", not bad,
-      f"{len(bad)} exceptions; this is the identity v_2(n*Delta - 3^K) = v_2(n+1)")
+      f"{len(bad)} exceptions")
+
+# The predecessor statement confused this orbit identity with an
+# unconditional cell translation.  The translation is valid exactly on the
+# stated valuation side t=v_2(n+1)<A.  Sweep ordinary and boundary inputs,
+# including n+1>2^A with t<A, so the evidence checks the valuation fence rather
+# than silently replacing it by the stronger size fence.
+K0, A0, N0 = 1, 3, 7
+delta0 = 2**A0 - 3**K0
+witness_lhs = v2(N0 * delta0 - 3**K0)
+witness_rhs = v2(N0 + 1)
+witness_ok = (
+    v2(N0 + 1) == A0
+    and witness_lhs == 5
+    and witness_rhs == 3
+    and witness_lhs != witness_rhs
+)
+cell_bad = []
+large_boundary_probes = 0
+for Kc in range(1, 9):
+    for Ac in range(2, 18):
+        Deltac = 2**Ac - 3**Kc
+        if Deltac <= 0:
+            continue
+        probes = list(range(1, 2000, 2))
+        if Ac >= 2:
+            # v_2(n+1)=A-1 on both; the second has n+1>2^A.
+            probes.extend((2 ** (Ac - 1) - 1, 3 * 2 ** (Ac - 1) - 1))
+        for nc in probes:
+            tc = v2(nc + 1)
+            if tc >= Ac:
+                continue
+            if nc + 1 > 2**Ac:
+                large_boundary_probes += 1
+            lhs = v2(nc * Deltac - 3**Kc)
+            if lhs != tc:
+                cell_bad.append((Kc, Ac, nc, tc, lhs))
+check(
+    "1d  repaired cell identity under v_2(n+1)<A; predecessor witness "
+    "(K,A,n)=(1,3,7) is fenced out",
+    witness_ok and not cell_bad and large_boundary_probes > 0,
+    f"witness lhs={witness_lhs}, rhs={witness_rhs}, v_2(n+1)=A; "
+    f"fenced failures={len(cell_bad)}, size-non-equivalent probes={large_boundary_probes}",
+)
 
 
 # ------------------------------------------------------- 2  the size-gap bound
@@ -109,17 +160,29 @@ check("2c  s_1 = v_2(n+1) <= 74 because n <= X* < 2^74",
       XSTAR < 2 ** 74 and (XSTAR + 1).bit_length() <= 74)
 
 # ------------------------------------------------------------------ 3  vacuity
-check("3a  Theorem G needs s_2 >= 150 but a candidate with s_1 <= 26 has"
-      " s_2 <= 114: VACUOUS on the candidate set", P2 > 114,
-      f"margin = {P2 - 114} levels ~ 2^{P2-114} in element size")
-check("3b  the vacuity is structural, not a threshold artifact: Theorem G's"
-      " liveness cap s_1 <= 26 and its staircase P_2 = 150 cannot both move",
-      caps[TG_TMAX] < P2 and Fraction(2, 3) ** 27 * (FLOOR_T + 1) < 2 ** 58,
+# Exact G2 first-term threshold: 2 q^s < 1/(100T) iff 200 T 2^s < 3^s.
+# The certified floor brackets show that the threshold is exactly 139; P2=150
+# is the stronger uniform 90-term staircase threshold, not a necessity.
+EXACT_G2_S2_MIN = 139
+exact_g2_threshold = (
+    200 * FLOOR_T * 2**138 >= 3**138
+    and 200 * (FLOOR_T + 1) * 2**139 < 3**139
+)
+check("3a  exact Theorem-G (G2) forces s_2 >= 139 but a candidate with"
+      " s_1 <= 26 has s_2 <= 114: VACUOUS on the candidate set",
+      exact_g2_threshold and EXACT_G2_S2_MIN > 114,
+      f"exact margin = {EXACT_G2_S2_MIN - 114} levels;"
+      f" uniform staircase P_2 = {P2}")
+check("3b  the vacuity persists at the tested edge: caps[26] < 139, and"
+      " t = 27 already sinks the single-level base below F + 2^58",
+      caps[TG_TMAX] < EXACT_G2_S2_MIN
+      and Fraction(2, 3) ** 27 * (FLOOR_T + 1) < 2 ** 58,
       "raising t past 26 puts the single-level base below F + 2^58")
-check("3c  to reach the band s_2 in [150,190] a candidate needs s_1 >= 49,"
-      " which Theorem G's liveness cap forbids",
-      min(t for t in caps if caps[t] >= P2) == 49,
-      f"least t with s_2 cap >= 150 is {min(t for t in caps if caps[t] >= P2)}")
+check("3c  even the exact band s_2 >= 139 needs s_1 >= 42 under the general"
+      " cap, which Theorem G's t <= 26 liveness hypothesis forbids",
+      min(t for t in caps if caps[t] >= EXACT_G2_S2_MIN) == 42,
+      f"least t with s_2 cap >= 139 is "
+      f"{min(t for t in caps if caps[t] >= EXACT_G2_S2_MIN)}")
 
 # --------------------------------------------------- 4  what actually survives
 rel = 0
@@ -174,7 +237,8 @@ check("5c  the candidate-relevant part of the whole SC family is 328389 words",
       f"{sc_rel} of 69431718702602833040578557 = "
       f"{float(sc_rel / 69431718702602833040578557):.3e}")
 print("      DESIGN FENCE for any future corner word family:")
-print("        s_1 <= 74,   s_{m+1} - s_m <= log2(X*) + s_m log2(3/2) - m.")
+print("        s_1 <= 74 and, exactly,")
+print("        2^(s_{m+1}+m) < 3^s_m (X*+2^m) + 2^(s_m+m).")
 print("      A family violating it is provably vacuous on the candidate set,")
 print("      however many words it contains.")
 
