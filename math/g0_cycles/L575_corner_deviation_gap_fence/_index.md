@@ -166,6 +166,15 @@ restated whole is the open act; no independent tier is asserted.
   beyond follow from the same element bound (the m = 2 instance
   already gives the h <= 138 comb cap); file as a sharpening of the
   repaired row, never a new claim.
+- [ ] Precision debt on the depth-2 sentence: an exact measured
+  footprint for Corollary G2's fence interaction exists (at most
+  1402 of its 10395 outer-box pairs candidate-relevant — 8204 fail
+  the m = 1 cap outright, 616 more admit no fence-compatible s_3 —
+  and the fence provably excludes no window integer, needing
+  v_2(x_{t+1}+1) >= 118 against ~2^71.3 window minima), derived on
+  the corner-repairs verification chain but with no in-tree runnable
+  evidence yet; the sentence upgrades only when the footprint
+  computation lands under this row's evidence and re-runs green.
 
 **Next:** independently audit the restated whole; then apply, do not
 extend -- every future corner family design starts by checking (iii).

@@ -93,7 +93,27 @@ toward a global moving-target gcd bound.
    [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|the
    lead]]. Both halves of this link now hold candidate uniform
    proofs at tier 0. The link flips to held when the repaired L576
-   and L587 both hold verified tiers.
+   and L587 both hold verified tiers. Verification state: the pooled
+   channel's report is in — L576's repaired dossier survived its
+   refutation pass whole; L587 returned refuted-as-stated on three
+   statement-surface witnesses with the exclusion conclusion itself
+   surviving the counterexample search — adjudication and the
+   statement repairs ride the rows, and the link stays a gap until
+   both rows hold verified tiers. Instrument note (amended): the
+   endpoint-uniformity mechanism "margins grow with j" is FALSE —
+   exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
+   factor-4 certificate passing at floor ratio 14 < the 24.99 of
+   j = 13) — so uniformity must ride the fixed coefficient
+   inequality itself: the binding comparison is (K1) with decision
+   number 1.3119622768538688 (the 197/60 display carries factor-5.26
+   slack), L328 enters exactly twice ((S) tail + Cond tail), and a
+   direct audit of that inequality is the theorem route. Audit
+   fence: the top-pair 32|D''| branch (e_2 = 3) first attains at ODD
+   a_j = 1 levels, which the j = 6 machine layer never exercised —
+   any audit range must contain an odd a_j = 1 level; and
+   q_{j+1} < 360 q_j at every known level, so instance sampling can
+   never audit the tail exponent — sampling-shaped tail audits are
+   rejected at design time.
 6. **Gap — area-3 ascent with the sign boundary explicit (owner:
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
    new_arithmetic door]]).** What must exist: a faithful collapse and
