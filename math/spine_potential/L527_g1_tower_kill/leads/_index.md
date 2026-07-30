@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T16:07:06Z
+updated: 2026-07-30T19:38:47Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -139,6 +139,15 @@ by the kappa = 1 share-of-bit-length floor. Not a density law; the
 frequency question is the named open object — answered negatively for
 the display currency by L614, whose surviving address is the
 integrality lead.
+
+[[spine_potential/L527_g1_tower_kill/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill/]]: Lead: for every binary word satisfying DIV*,
+liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed
+nu(w) to have infinitely many nonzero binary digits -- TIF*'s
+obligation discharged on the sub-kappa stratum, H1 removed
+(carriers: L260(T1) tier 2, L29(i) tier 1). Grammar-side per
+tail_fed_floor_instrument's steer. The rotation join extends the
+kill to two-boundary rotation words at every drift s in (0, 1/2),
+conditional on the escape-floor's audit debt. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the

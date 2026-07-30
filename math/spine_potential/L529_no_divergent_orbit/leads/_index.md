@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-30T15:24:20Z
+updated: 2026-07-30T19:38:47Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -102,6 +102,15 @@ composed record pairs -- the disjunctive transition-invariant
 form, one piece held free (depth descent), plus the tag-system
 sharpening: the divergence fragment is space-boundedness where
 the full conjecture is termination.
+
+[[spine_potential/L529_no_divergent_orbit/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence/]]: Lead: one routing law proved independently on three shells --
+informative welds are tape-tail-fed (L527), no coordinate change
+is progress on the CARRY corner (L529), the surviving supply-side
+instrument is infinitary and tail-coherent (L527) -- composed with
+the filed band-to-digit transfer, whose firing condition is a tail
+complexity functional. The filter: a candidate reading only
+prefixes, finite windows, or re-coordinatizations is rejectable
+at posing time on any front. Tier 0.
 
 ***
 
