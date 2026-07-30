@@ -63,10 +63,13 @@ bounded distance of the answer, and the final assertion of both
 inequalities makes the result unconditionally correct. The evidence
 additionally confirms agreement with brute-force search at four
 rates over a deterministic sweep. s2 (k = c nu2(x+1)) and s2a
-(k = a + c nu2(x+1)) are single nu2 reads; their degeneracy behavior
-(k = 0 on every even x for s2; window pinned to a on nu2(x+1) = 0
-members for s2a) is spot-asserted because the door's bar verdicts
-consume exactly those facts.
+(k = a + c nu2(x+1)) are schedules here only when a and c are
+nonnegative integers, which makes every window length a nonnegative
+integer. They are single nu2 reads; their degeneracy behavior (k = 0
+on every even x for s2; window pinned to a on nu2(x+1) = 0 members
+for s2a) is spot-asserted because the door's bar verdicts consume
+exactly those facts. The committed checks use c in {1, 7} for s2 and
+(a,c) in {(3,1),(6,2)} for s2a.
 
 ## 3. Symbolic L3 arithmetic
 
@@ -76,7 +79,11 @@ rational -a/b, and L3 > p/q <=> 3^q > 2^p — an integer comparison,
 guarded by a fail-loud size cap so no comparison silently
 overflows. The enclosure 84/53 < L3 < 485/306 is re-proved from
 2^84 < 3^53 and 3^306 < 2^485 at every run; in particular L3 > 1.
-No float participates in any sign decision.
+No float participates in any sign decision. Likewise, no float
+participates in a window-data or schedule calculation. This
+exact-calculus assertion does not cover corpus selection: the random
+leg below reproducibly uses one MT19937 binary-float comparison to
+choose each start's parity.
 
 ## 4. The cross-check
 
@@ -86,16 +93,20 @@ at run time from its evidence home — never copied, so the two code
 paths remain independent artifacts whose agreement is informative.
 The battery:
 
-- **Random leg.** 400 seeded window draws (members across scales 8
-  to 200 bits with the top bit and low bit forced, then optionally
-  bumped even; lengths 1..64; m drawn from {0, 2, 4}); draws whose
-  orbit hits 1 are SKIPPED, because at x = 1 the read u = x - 1
-  vanishes and nu2(0) is undefined — a skipped window is excluded
-  from the comparison, never asserted, so skipping cannot mask a
-  mismatch (371 windows remain and are all compared). On every
-  compared window the four fields (o, D per U_PRIMARY, h0, h1)
-  agree exactly, and the endpoint identity of section 1 holds with
-  the canonical o.
+- **Random leg.** 400 window draws from MT19937 with seed 20260713
+  (members across scales 8 to 200 bits with the top bit and low bit
+  forced, then optionally bumped even by the binary-float comparison
+  `rng.random() < 0.5`; lengths 1..64; m drawn from {0, 2, 4}). Thus
+  corpus membership, including the asserted count, is float-selected
+  but seed-pinned and reproducible. The guard `1 in orbit(x0,k)`
+  skips 29 draws whose orbit touches 1: 16 end at 1, where the
+  endpoint read u = x - 1 vanishes and nu2(0) is undefined, while 13
+  end at 2 with every endpoint read defined but are conservatively
+  excluded by the same guard. A skipped window is excluded from the
+  comparison, never asserted (371 windows remain and are all
+  compared). On every compared window the four fields (o, D per
+  U_PRIMARY, h0, h1) agree exactly, and the endpoint identity of
+  section 1 holds with the canonical o.
 - **Family leg.** The four kill families of L167's certificate at
   t in {40, 90, 185}, w in {0, 1, 5, 2^40 + 3}, window lengths
   {1, 7, t/2, t - 3} — 192 windows, lengths to 182, members to
@@ -107,5 +118,7 @@ battery cannot silently shrink. Since both evaluators are
 deterministic total functions of (x_0, k, m), the agreement is a
 reproducible fact of the two code artifacts, re-established on every
 run — which is the mechanical-gate duty discharged: the door's
-verdict rows read this instrument's window data, and the instrument
-is pinned to the kill's own evaluator on the operative windows. QED
+verdict rows consume this instrument's compared data as provenance,
+and the instrument is pinned to the kill's own evaluator on the
+operative finite battery. This proves no universal correctness claim
+for untested windows. QED

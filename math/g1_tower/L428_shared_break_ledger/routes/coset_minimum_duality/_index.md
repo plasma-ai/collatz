@@ -91,9 +91,11 @@ above, with `Bad_M(H) = {j : ρ(j) <= 2^H}`:
    orbit's own depth word priced through L579(vi)'s telescope (this
    face). Per-block this is decidable congruence arithmetic; the
    cross-block content is that dlogs of distinct S-unit constants do
-   not resonate with the walk's period lattice. The published record
-   contains no statement in the effective + cross-constant +
-   adaptive-scale intersection (fetched-sweep fact); below the ladder
+   not resonate with the walk's period lattice. No statement in the
+   effective + cross-constant + adaptive-scale intersection surfaced in
+   the scout's fetched sweep — a sweep fact only, NOT a novelty claim:
+   S-unit-scope novelty language rides the standing embargo until the
+   BLOCKING primary-source pass lands (L580/R2 scope); below the ladder
    exponents' own scale the rigidity is exact congruence arithmetic
    already (address(2^a − 3^c) = (−, c) at every scale `<= a`,
    correction exactly at scale a), so the clause's genuine content is
@@ -137,3 +139,21 @@ the L34 ghost carries none of it; the inhabited-pole discipline binds
 (the bounded-storage creature is the inhabited pole of its own rung, so
 per-block solvability alone can never carry the law — the discriminator
 is the `+1` leaving every conductor unabsorbed beyond the unit rungs).
+
+## Grade (the owning front)
+
+**ADOPTED onto L428's ladder as a reformulation entry** (the page's own
+contract language), after a challenge pass of record: the duality
+identity (THEOREM U at `g = 1` against L561(e), the same integer
+identity under the stated slot renaming), both shared-realizer exhibits
+(`2^13·59 = 3^6·663 + 1`; `2^28·1768513 = 3^16·11028287 + 1`), and
+two-sign completeness were each machine-walked and hold. The
+novelty-language embargo repair in clause 3 above landed at adoption
+(the standing S-unit embargo, not a new rule). The mint gate stands:
+the duality lemma is claim-sized and mint-queued behind the linear-forms
+import row, whose named pre-mint seams carry a no-defect pre-audit of
+record. Bridge-pricing honesty on this page (the mint shrinks g1 to
+burst-gap + composition and closes nothing) is load-bearing — keep it
+loud. The go/no-go probe (`Bad_M(H)` at `M = 3^6..3^16`) is script-sized
+and rides the financing crew's seed, not a solo dip on this front's own
+seats.

@@ -69,9 +69,12 @@ statement: |
   > ceil(B/2)^2·G with mantissas <= B forces its first depth
   <= max(D_0(G,B), G, d*(G,B)) (the exact, effective threshold; its
   inventory-scoped asymptotic is (iii)'s). Inverting on inventories
-  where the d* term dominates gives first depth d sustainable only
-  with bank B on the order of sqrt(d/(α·G)); the explicit-constant
-  form of that inversion is NOT carried by this claim (the
+  where the d* term dominates (per (iii)'s asymptotic — e.g. M >= 5
+  fixed, G → ∞): from d*(G, B) = α·⌈B/2⌉²·G + o(P), a stretch of
+  length > ⌈B/2⌉²·G with first depth d and bank <= B forces
+  ⌈B/2⌉ >= sqrt(d/(α·G))·(1 + o(1)), i.e.
+  B >= 2·sqrt(d/(α·G))·(1 + o(1)) — the constant is 2, and the o(1)
+  is (iii)'s inventory-scoped o(P) error, carried, never dropped (the
   first-depth reading; nothing here bounds the depth a shorter
   stretch can REACH, which grows geometrically by (ii)).
   (vi) THE BANK TELESCOPE, EXACT (one line from THEOREM U per hop).

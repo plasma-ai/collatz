@@ -1,0 +1,26 @@
+{"j": 8, "q": 665, "letter_valid_tested": 600, "certified": 600, "residual": 0, "first_residuals": [], "self_checks": {"full": 600, "full_fail": 0, "cross": 0, "cross_fail": 0}}
+{
+  "identity_3_precheck": "PASS",
+  "iter_ref": "depth_free",
+  "rows": [
+    {
+      "certified": 600,
+      "first_residuals": [],
+      "j": 8,
+      "letter_valid_tested": 600,
+      "q": 665,
+      "residual": 0,
+      "self_checks": {
+        "cross": 0,
+        "cross_fail": 0,
+        "full": 600,
+        "full_fail": 0
+      }
+    }
+  ],
+  "sample_per_level": 600,
+  "shifts": [
+    0,
+    1
+  ]
+}

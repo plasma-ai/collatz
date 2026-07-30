@@ -1,0 +1,18 @@
+---
+name: g2_divergence/L585_regular_variation_capacity_package/evidence/verify/assets
+desc: |
+  Pinned third-party dependency versions for the preserved verifier
+  leg (requirements.txt).
+tags: []
+sources: []
+created: 2026-07-29T23:28:42Z
+updated: 2026-07-29T23:28:42Z
+---
+
+# g2_divergence/L585_regular_variation_capacity_package/evidence/verify/assets
+
+[[g2_divergence/L585_regular_variation_capacity_package/evidence/verify/_index|..]]
+
+[[g2_divergence/L585_regular_variation_capacity_package/evidence/verify/assets/requirements.txt|requirements.txt]]: ...
+
+***

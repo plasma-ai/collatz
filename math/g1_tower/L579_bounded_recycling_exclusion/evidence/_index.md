@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T23:41:42Z
 ---
 
 # g1_tower/L579_bounded_recycling_exclusion/evidence
@@ -18,6 +18,14 @@ updated: 2026-07-29T14:30:41Z
 [[g1_tower/L579_bounded_recycling_exclusion/_index|..]]
 
 [[g1_tower/L579_bounded_recycling_exclusion/evidence/main.py|main.py]]: ...
+
+[[g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+adversarial pass adjudicated the pre-repair statement
+refuted-as-stated -- the literal ~0.42 asymptotics fail by integer
+certificates and the counterinventory B = 1, G -> infinity -- while
+sparsity, depth pinch, window exclusion, bounded-tail exclusion, and
+the exact telescope survived; the repaired card consumed those
+findings.
 
 ***
 
