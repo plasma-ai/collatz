@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T12:08:21Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -80,6 +80,14 @@ The registered residue-granularity contraction statistic is
 falsified on data (the conditioning pins the left entry residue and
 buys nothing on the right); any retry must first specify a class map
 retaining return-word/excess data plus an asymptotic normalization.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/harmonic_mass_reformulation/_index|harmonic_mass_reformulation/]]: Map to the FaceDIV half of the kill through a counting statement:
+every divergent tail eventually lives in S_B for every B with
+divergent reciprocal sum (bridge proved in-entry, no H2 input), so
+MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
+for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
+the exceptional-set shape counting methods natively produce; priced
+one named exponent beyond Tao 2019's log-density zero.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer

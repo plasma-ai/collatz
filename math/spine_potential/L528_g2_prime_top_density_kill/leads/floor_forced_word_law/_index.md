@@ -20,7 +20,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T07:00:00Z
-updated: 2026-07-30T08:17:04Z
+updated: 2026-07-30T12:08:21Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
@@ -34,7 +34,10 @@ orbit prefixes, L325's finite odd-clock identities, an algebraic
 model separating finite factor mass from unbounded mantissas, the
 L325(e) tame-ledger identities and W-tame/R_p dictionary, the
 telescope's exact product bound, and the band family on a ladder
-of targets straddling c = 1. Every family carries a firing
+of targets straddling c = 1, plus the mantissa layer: the hop
+law and lifting cylinder by orbit walk, the twin lane, the
+periodic-word sign dichotomy, the seed floor to N = 6000, and
+the coset-floor identity. Every family carries a firing
 mutation.
 
 ***
