@@ -29,8 +29,6 @@ zero failures, the 19-check floor, and every required named check.
 [[spine_potential/L527_g1_tower_kill/leads/tape_continuant_bridge/evidence/mutation_audit.py|mutation_audit.py]]: Scratch-copy mutation audit (ruling iv): a bridge-sign flip and a
 broken zero-run carry must each exit nonzero at the named check.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_continuant_bridge/evidence/mutation_output/_index|mutation_output/]]: ...
-
 ***
 
 `main.py` (`python3 main.py`, about one minute, stdlib only) runs

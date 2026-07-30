@@ -35,8 +35,6 @@ named check.
 inflated principal minimum, and a flipped coherence sign must each
 exit nonzero at the named check.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/mutation_output/_index|mutation_output/]]: ...
-
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/weld_dichotomy.py|weld_dichotomy.py]]: Clauses (a)-(d) and (g): the seed-1 universal kill at all eight
 rungs, unit lifts with identical prefixes, the coset index and
 sheet split at (19,12), the exact 249,944-of-524,288 prefix count

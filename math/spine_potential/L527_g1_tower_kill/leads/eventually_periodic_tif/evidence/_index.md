@@ -23,8 +23,6 @@ zero failures, the 5-check floor, and every required named check.
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/mutation_audit.py|mutation_audit.py]]: Scratch-copy mutation audit (ruling iv): a wrong-sign conductor
 must exit nonzero at the named check.
 
-[[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/mutation_output/_index|mutation_output/]]: ...
-
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/periodic_tif.py|periodic_tif.py]]: The independent checker: nu(w) = -C_p/D as an exact 2-adic
 identity, the DIV* dichotomy, negativity with high-band ones, the
 prefixed formula in 24 cases, and the out-of-class witness — 5

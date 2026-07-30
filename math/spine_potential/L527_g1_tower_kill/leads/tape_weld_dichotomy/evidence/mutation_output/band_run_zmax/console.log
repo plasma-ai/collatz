@@ -1,9 +1,0 @@
-FAIL N3(i) the principal coset's full-period run bound EXCEEDS every ladder band length :: band [8,19) len=11: z_max(principal)=-27; band [19,65) len=46: z_max(principal)=19; band [65,84) len=19: z_max(principal)=36; band [84,485) len=401: z_max(principal)=436; band [485,1054) len=569: z_max(principal)=1000; band [1054,24727) len=23673: z_max(principal)=24672; band [24727,50508) len=25781: z_max(principal)=50451
-PASS N3(ii) the coset-minimum threshold a band-forcing bound must beat :: [8,19): need m(C) > 3 (D has 13 bits); [19,65): need m(C) > 5975 (D has 59 bits); [65,84): need m(C) > 2^56~ (D has 76 bits); [84,485): need m(C) > 2^74~ (D has 476 bits); [485,1054): need m(C) > 2^470~ (D has 1040 bits); [1054,24727): need m(C) > 2^1038~ (D has 24712 bits); [24727,50508): need m(C) > 2^24709~ (D has 50491 bits)
-PASS N3(iii) rung j=3: prefixes landing in the PRINCIPAL coset, exhaustive :: 236 of 256 prefixes (predicted 236); |<2>| = 12 mod 13, m(<2>) = 1
-PASS N3(iii) rung j=4: the principal coset is hit and its minimum is 1 :: |<2>| = 1705 mod 7153, m(<2>) = 1, 124982 of 2^19 prefixes land in it
-PASS N3(iv) rung j=4 true full-period minima of L568's two sheets :: m(+sheet) = 1, m(-sheet) = 11, m(principal) = 1; threshold D/2^11 = 3; z_max(+) = 12, z_max(-) = 9, z_max(principal) = 12, band = 11
-PASS N3(v) VERDICT: no family-uniform coset-minimum bound forces a band event; a surviving argument must be word-specific :: [8,19): 12 >= 11; [19,65): 58 >= 46; [65,84): 75 >= 19; [84,485): 475 >= 401; [485,1054): 1039 >= 569; [1054,24727): 24711 >= 23673; [24727,50508): 50490 >= 25781
-
-CHECKS=6 FAILURES=1
-FAILED: N3(i) the principal coset's full-period run bound EXCEEDS every ladder band length
