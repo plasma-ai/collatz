@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T00:33:35Z
+updated: 2026-07-30T01:54:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -25,6 +25,15 @@ equality grammar family, its rational c=1 lift and its honest
 finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
+published per-class Diophantine cap self-excludes on escaping germs
+(Lagarias's Theorem E excepts exactly the class minimum, and a fixed
+germ is eventually the minimum of its own prefix classes), so a
+proof must read H2 depth certificates against the Ostrowski clock
+of tame returns. One stall operationalization is probed: the
+integer-side association is word-determined; the missing piece is
+a realizer bridge.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
@@ -89,6 +98,14 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
+x' = Ax + B with B > 0 the +1 carry, so the critical
+random-difference-equation dichotomy imports as a light-payment
+forced profile. The band-narrow stratum is decided: a complete
+finite certificate gives six exact carries, uniformly bounded with
+positive per-return dispersion for every phase — the comparator
+must be band-adaptive; the CLT-scale instantiation is dead there.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a
