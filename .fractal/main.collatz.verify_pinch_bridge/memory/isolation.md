@@ -33,4 +33,18 @@ Per-iteration PREPARE isolation results, each read from command output.
 - **Budget read-back from config.json**: max_cost 220.0, max_iter_cost
   80.0, step_timeout 90m, reserve 22.0 — matches the seed.
 
+## Iteration 58.2
+
+- **Committed-clean / no-merge**: `git status --porcelain` printed nothing;
+  no `MERGE_HEAD`; `git log --merges main.collatz..HEAD` printed nothing.
+- **Merge-base**: `git merge-base HEAD main.collatz` =
+  `363fde285d4b853069cfe1c820ea5d7b50278498` — literal match with the
+  iteration-58.1 recording; base unmoved.
+- **Seed pin resolves**: `git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498`
+  exit 0.
+- **Subscription table**: `fractal radio subs` prints the empty header only.
+- **Inbox**: `fractal radio messages` -> 0 unread, 0 total. No KILL/STOP.
+  No arrivals to log.
+- **Seed integrity**: `grep -rn '{{' steps/` printed nothing.
+
 ***

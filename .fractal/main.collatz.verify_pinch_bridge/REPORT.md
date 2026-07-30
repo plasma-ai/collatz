@@ -12,8 +12,8 @@
 **Verdict-filing live-ledger commit:** `main.collatz` at
 `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`
 
-This iteration adjudicates only the first lot. The
-`tape_anchor_bridge_package` lot is not read or adjudicated here.
+This report adjudicates both docket lots in dependency order: lot 1 in
+iteration 58.1 and lot 2 in iteration 58.2.
 
 The frozen artifact was read only by `git archive`/`git show` from the pinned
 commit. Its rooted surfaces were:
@@ -32,7 +32,22 @@ commit. Its rooted surfaces were:
 - the pinned `math/lemmas.md`; and
 - the path-scoped frozen shelf
   `math/library/diophantine/linear_forms/`, which contains no copy or catalog
-  card for the Matveev source consumed by the route.
+  card for the Matveev source consumed by the route;
+- `math/spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/_index.md`
+  and its complete `evidence/` code/output tree; and
+- the lot-2 cited statement pages at
+  `math/g1_tower/L601_tape_infinitude_form/_index.md`,
+  `math/g1_tower/L577_anchor_clearance_reduction/_index.md`,
+  `math/g2_divergence/b1/L10_parity_words_above_floor/_index.md`,
+  `math/models_computation/L115_bounded_excess_fragments/_index.md`,
+  `math/spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index.md`,
+  `math/g2_divergence/zeta/L268_chi_completeness_rotation/_index.md`,
+  `math/g2_divergence/c2/L16_negation_transfer_isomorphism/_index.md`,
+  `math/spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index.md`,
+  `math/g2_divergence/L568_coset_minimum_reduction/_index.md`,
+  `math/wall/wallb/d1/L260_schedule_rigidity/_index.md`,
+  `math/wall/wallb/d1/L261_cf_ladder/_index.md`, and
+  `math/spine_potential/L528_g2_prime_top_density_kill/_index.md`.
 
 The external primary source used for the literature-fidelity check was E. M.
 Matveev, *An explicit lower bound for a homogeneous rational linear form in
@@ -734,5 +749,495 @@ The repaired **per-word** entropy pinch and greedy all-target exclusion
 survived the attacks in this pass, subject to the loud CV1 flag and the
 dependency dual reading. That fragment survival does not rescue the frozen
 whole statement and does not close or adjudicate L528.
+
+**Verdict: refuted-as-stated.**
+
+## Lot 2 — tape_anchor_bridge_package
+
+### (a) Restatement
+
+The frozen route is a tier-0, author-recorded package about three exact
+surfaces. Let
+\[
+W=((d_0,g_0),(d_1,g_1),\ldots)
+\]
+be an infinite anchor word. In the cited anchor convention, all \(d_j,g_j\)
+are positive integers: \(d_j\) is an odd-run depth and \(g_j\) is the
+following positive even gap. Its shortcut-parity word is
+\[
+w=1^{d_0}0^{g_0}1^{d_1}0^{g_1}\cdots .
+\]
+For \(N\geq1\), put
+\[
+\begin{aligned}
+H_N&=\sum_{j<N}(g_j+d_{j+1}),&
+D_N&=\sum_{j<N}d_j,\\
+C_0&=0,&
+C_{j+1}&=3^{d_j}C_j+2^{H_j}(2^{g_j}-1).
+\end{aligned}
+\]
+The anchor recurrence is
+\[
+2^{H_N}m_N=3^{D_N}m_0+C_N.
+\]
+The nested exact prefix cylinders determine one \(m_*(W)\in\mathbb Z_2\);
+membership in \(\mathbb Z_{>0}\) is a separate realization demand, not part of
+the symbolic construction. The tape functional \(\nu(w)\in\mathbb Z_2\) is
+L601's unique 2-adic shortcut seed for \(w\).
+
+The first claimed identity is, for every such infinite \(W\),
+\[
+\nu(w)=2^{d_0}m_*(W)-1. \tag{B}
+\]
+For every \(N\geq1\), define the finite-prefix closure rational
+\[
+m_N^\dagger=\frac{C_N}{2^{H_N}-3^{D_N}}
+\]
+and
+\[
+b_N\equiv C_N2^{-H_N}\pmod {3^{D_N}},\qquad
+0\leq b_N<3^{D_N}.
+\]
+The second claimed package is
+\[
+\begin{aligned}
+m_N^\dagger&\equiv m_*(W)\pmod {2^{H_N}},\\
+m_N^\dagger&\equiv b_N\pmod {3^{D_N}},
+\end{aligned} \tag{L}
+\]
+followed, without a prime qualifier, by “the rungs nest.” At its strongest
+two-prime reading this says that the increasing dyadic and ternary reductions
+are both coherent.
+
+The repaired semantics is itself part of the statement. \(m_N^\dagger\) is a
+closure of the finite anchor recurrence, not automatically the fixed point of
+the literal repetition of the first \(N\) pairs. Literal repetition restarts
+at \(d_0\), whereas the finite recurrence terminates at \(d_N\). It returns
+exactly when \(d_N=d_0\), and never when \(d_N\ne d_0\). Thus downstream use is
+restricted either to closure rationals at arbitrary \(N\), or to literal
+periodic approximants only at return indices. In particular, the periodic sign
+criterion may not be invoked at a non-return index.
+
+The smallest displayed mismatch has
+\((d_0,d_1,g_0)=(1,2,1)\): \(m^\dagger=1/5\),
+\(x=2m^\dagger-1=-3/5\), and the literal block \(10\) sends \(x\) to
+\(-1/5\); the genuinely periodic pair \((d,g)=(1,1)\) instead has \(m=1\).
+The frozen finite evidence exhausts \(d_j,g_j\in\{1,2\}\) at pair periods
+\(1\leq n\leq4\): \(\sum_{n=1}^4 4^n=340\) boundary-matched periodic words
+and \(680\) terminal-boundary cases, split as \(340\) matched and \(340\)
+mismatched. Its “64 structured prefixes” are the first 64 prefixes of one
+greedy sequence; because the generator fixes \(d_j=2\) for \(j<74\), all 64
+are prefixes of the constant word \(d=2,g=1\).
+
+The route's fences are load-bearing. It claims coordinate transport, never
+standing or an exclusion instrument; it consumes the tier-0 demand-law
+assertion that the conductor coordinate is lossless and that another
+coordinate change is not progress. It neither closes nor adjudicates L528,
+and it supplies no new bound on L528's open exclusion demand. The card also
+prints consequence sentences: transport to L568's coset vocabulary, exact
+twin negation \(C\mapsto-C\), \(\nu^-= -\nu\), and the twin realization
+\(5\to7\to10\to5\). Those consequence sentences are independently auditable.
+
+### (b) Checklist verdicts
+
+The following applies every bullet of the live
+`wiki/nodes/verify.md` checklist.
+
+- **“Almost all” upgraded to “all” — no separate instance.** The card does
+  not use an almost-all premise. The return biconditional is universal but has
+  a direct algebraic proof below. The false universal nesting gloss is charged
+  under finite-overreach and uniformity, not hidden exceptional-set language.
+- **Induction presupposing termination — not applicable.** The finite
+  recurrences are indexed identities; no orbit-termination induction occurs.
+- **Probabilistic or averaging heuristic as proof — not applicable.** Counts
+  are exhaustive finite counts, and no probability statement supports a
+  theorem.
+- **Circular use of a Collatz-equivalent statement — no such use in the
+  surviving algebra.** The bridge and per-rung congruences are coordinate
+  identities. The route explicitly does not infer L528. The separate
+  tier-0 dependency failure is filed in (e).
+- **Exceptional sets dropped from density arguments — not applicable.** No
+  density conclusion is made in this package.
+- **2-adic conjugacy misuse — passed for the stated bridge.** The card keeps
+  \(m_*(W)\in\mathbb Z_2\) distinct from positive-integer realization and does
+  not infer an integer orbit from a symbolic word. The repaired non-return
+  fence also blocks use of a periodic sign theorem where there is no literal
+  periodic orbit.
+- **Finite verification presented as more than finite coverage — failed.**
+  Frozen card lines 32–34 call all three universal surfaces
+  “machine-verified,” but the machine scope is 340 period-\(\leq4\) words and
+  64 prefixes of a single constant word. More decisively, the advertised
+  nesting coverage omits the ternary comparison, and the strongest
+  two-prime nesting statement is false on a two-hop prefix. The finite return
+  count is valid evidence, not a proof of “never otherwise”; the proof below
+  is what establishes that clause.
+- **Relaxed/averaged convergence in place of an actual orbit — not
+  applicable.** No convergence experiment is used to infer realization.
+
+Named patterns:
+
+- **Model-class transport instead of entailment — not applicable as an
+  axiom-extension claim.** No model class or formal extension is classified.
+  The analogous overreach from coordinate transport to L568 entailment is
+  nevertheless a failed consequence sentence below.
+- **Finite instances asserted uniformly over an infinite family — failed.**
+  The unqualified nesting clause follows two prime-power congruences but the
+  only nesting loop compares dyadic residues, on 64 constant-word prefixes.
+  The valid prefix \(d=(1,2,1),g=(1,1)\) refutes ternary coherence.
+- **Consequence sentences — failed.** Frozen card lines 98–104 say that every
+  statement moves “verbatim,” that L568 gains “direct purchase,” and that the
+  integrality question “reduces” to L568's missing windowed bound. Frozen
+  L568 lines 31–45 and 95–112 make that transfer conditional on an unproved
+  exhaustive bidirectional inventory carrying the integer lift, window
+  anchor, and both-prime identification. The package does not supply that
+  inventory. Repair “reduces” to “would reduce, conditional on that inventory
+  and the windowed bound.” The twin-cycle consequence, by contrast, checks
+  exactly.
+- **Sequence quantifiers and inventory bounds — passed under the cited anchor
+  convention.** \(W\) ranges over positive run/gap letters, every \(N\geq1\)
+  is explicit, and the finite evidence is fenced to
+  \(d,g\in\{1,2\}\), period at most 4. No claim is made that a symbolic
+  infinite word has a positive-integer realizer.
+- **Reproducibility notes — failed in one clause, passed numerically in the
+  rest.** The frozen command reran in \(0.11\) seconds, reproduced
+  \(340,64,680,340,340,0\), and matched both committed output files byte for
+  byte. Both mutations were detected. But “both two-prime ladder congruences
+  and nesting” overstates what the code does: it checks both congruences
+  pointwise and only the dyadic nesting.
+- **Verdict words spelled in full — not applicable to the frozen route's
+  author probe.** Its `FALSIFIED_AS_PROBED` field describes the superseded
+  periodization gloss, not a verify-charter adjudication. This report uses
+  only `refuted-as-stated` for its adjudicative verdict.
+- **Certified-bracket failure — not applicable.** No iterative enclosure or
+  capped certification routine occurs.
+- **Harness leg with no failing input — passed for the legs that exist.** The
+  two author mutations and every verifier leg below name exact inputs that
+  would make them red. The defect is a missing ternary-nesting leg, not a
+  tautological existing leg.
+
+The neighboring ensemble-deduplication discipline is not applicable: there is
+no orbit statistic. The evidence-tests-its-own-clauses discipline fails where
+the frozen evidence text claims nesting without a ternary coherence leg, and
+where the L568 consequence has no inventory leg.
+
+### (c) Weakest steps re-derived
+
+**Contact 1 — affine bridge, including both constants.** At anchor \(j\),
+\[
+x_j+1=2^{d_j}m_j.
+\]
+During an odd shortcut step, \(T(x)+1=3(x+1)/2\). After \(d_j\) odd
+steps the value is \(3^{d_j}m_j-1\). Its exact even gap \(g_j\), followed
+by the next anchor decomposition, gives
+\[
+2^{g_j+d_{j+1}}m_{j+1}
+ =3^{d_j}m_j+(2^{g_j}-1). \tag{1}
+\]
+Consequently \(x=2^{d_0}m-1\) maps every anchor prefix cylinder to the
+corresponding tape prefix cylinder. Passing to their nested intersection,
+\(2^{d_0}m_*(W)-1\) realizes every prefix of \(w\). L601's tape cylinder
+has a unique 2-adic point, so it is \(\nu(w)\), proving (B). For the constant
+word \(d=2,g=1\), (1) is \(8m'=9m+1\), whose closure is
+\[
+m=\frac1{8-9}=-1,\qquad \nu=4m-1=-5.
+\]
+On the minus-sign twin the recurrence is \(8m'=9m-1\), so \(m=1\) and
+\(\nu^-=5=-\nu\). Directly,
+\[
+5\mapsto(15-1)/2=7\mapsto(21-1)/2=10\mapsto10/2=5.
+\]
+
+**Contact 2 — both congruences, units, and the exact nesting boundary.**
+Iterating (1) gives
+\[
+Q_Nm_N=P_Nm_0+C_N,\qquad
+Q_N=2^{H_N},\quad P_N=3^{D_N}.
+\]
+Closing with \(m_N=m_0\) gives
+\(m_N^\dagger=C_N/(Q_N-P_N)\). The denominator is odd, hence a unit
+modulo \(Q_N\); modulo \(P_N\) it is \(Q_N\), also a unit. Therefore
+\[
+m_N^\dagger\equiv-C_NP_N^{-1}\pmod {Q_N},
+\qquad
+m_N^\dagger\equiv C_NQ_N^{-1}=b_N\pmod {P_N}.
+\]
+The first residue is exactly the anchor cylinder truncation of \(m_*(W)\).
+Moreover,
+\[
+C_{N+1}=3^{d_N}C_N+2^{H_N}(2^{g_N}-1)
+\]
+implies
+\[
+-C_{N+1}3^{-D_{N+1}}
+\equiv-C_N3^{-D_N}\pmod {2^{H_N}},
+\]
+so the dyadic rungs nest as \(H_N\) strictly increases. There is no analogous
+identity for \(b_N\), because \(b_N\) is an endpoint coordinate whose index
+changes with \(N\).
+
+The smallest counterexample found is already two hops:
+\[
+\begin{array}{c|rrrrrr}
+N&H_N&D_N&C_N&m_N^\dagger&r_N\bmod 2^{H_N}&b_N\bmod3^{D_N}\\
+\hline
+1&3&1&1&1/5&5&2\\
+2&5&3&17&17/5&29&25.
+\end{array}
+\]
+Here \(29\bmod8=5\), but \(25\bmod3=1\ne2\). Thus only the dyadic
+cylinders nest. The prefix is in the quantified infinite-word domain: extend
+it by \(d_j=g_j=1\) for every \(j\geq2\). This refutes the unqualified
+strongest form of the frozen nesting sentence.
+
+**Contact 3 — repaired semantics, both directions.** For an \(N\)-pair
+prefix, the closure equation makes \(m_N=m_0=m_N^\dagger\). Applying the
+literal parity block starts at
+\[
+x_{\rm in}=2^{d_0}m_N^\dagger-1
+\]
+and ends at
+\[
+x_{\rm out}=2^{d_N}m_N^\dagger-1.
+\]
+If \(d_N=d_0\), the two are equal, proving return. Conversely,
+\[
+x_{\rm out}=x_{\rm in}
+\quad\Longrightarrow\quad
+(2^{d_N}-2^{d_0})m_N^\dagger=0.
+\]
+For \(N\geq1\), positive \(g_j\) makes \(C_N>0\), while
+\(2^{H_N}\ne3^{D_N}\); hence \(m_N^\dagger\ne0\). Return therefore forces
+\(d_N=d_0\). This proves “never otherwise” for the whole positive-letter
+inventory rather than extrapolating the 0/340 experiment.
+
+For \((d_0,d_1,g_0)=(1,2,1)\),
+\[
+H_1=3,\quad D_1=1,\quad C_1=1,\quad m^\dagger=\frac1{8-3}=\frac15,
+\quad x=-\frac35.
+\]
+Exact shortcut iteration gives
+\[
+-\frac35\stackrel1\longmapsto-\frac25
+\stackrel0\longmapsto-\frac15.
+\]
+The true repeated pair has \(d_1=d_0=1\), hence \(H=2\) and
+\(m=1/(4-3)=1\). All four frozen numbers are correct.
+
+### (d) Strongest attack
+
+The attack list was fixed in
+`.fractal/main.collatz.verify_pinch_bridge/tmp/lot2_draft.md` before the
+evidence utility or any dependency audit surface was opened. The frozen lot
+has no `audit.md`.
+
+**Author evidence rerun.** From frozen committed bytes, the exact command was:
+
+```sh
+cd .fractal/main.collatz.verify_pinch_bridge/tmp/frozen/lot2_58_2/math/spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/evidence
+/usr/bin/time -p python3 main.py
+```
+
+It printed:
+
+```text
+BRIDGE_PACKAGE_PROBE PASS
+periodic_bridge_cases=340; prefix_congruences=64; periodization_cases=680
+boundary matched failures=0; mismatched total=340; accidental returns=0
+hand witness: d=(1,2),g=(1), closure m=1/5, literal 10 sends x=-3/5 to -1/5
+verdict=FALSIFIED_AS_PROBED
+
+ALL LEGS GREEN
+real 0.11
+user 0.05
+sys 0.01
+```
+
+Fresh `bridge_probe.log` and `bridge_result.json` were byte-identical to the
+committed snapshots. The result recorded zero escaped matches for both bad
+formulas and set
+`bridge_minus_one_to_plus_one_fired=true` and
+`closure_denominator_minus_to_plus_fired=true`. AST inspection of the two
+frozen source files found no float literals and no `float` or `Decimal` names;
+the exact-arithmetic descriptor is true.
+
+The strongest mathematical attack is the exact two-hop ternary-nonnesting
+counterexample in (c). Every one of its inputs is a positive anchor letter,
+so it is within the universal domain, not a boundary relaxation. It also
+exposes the author coverage gap: frozen utility lines 146–175 compare only
+`cylinder_residue` modulo the preceding power of two. Furthermore, the
+supposed 64-prefix diversity is one constant-word chain:
+`structured_prefixes=64; distinct_closure_rationals=1`.
+
+**Structurally disjoint reproduction.** The keeper is
+`.fractal/main.collatz.verify_pinch_bridge/harness/lot2/verify_lot2.py`,
+documented by the adjacent `README.md`. The author recurs on \((H,D,C)\),
+enumerates with `itertools.product`, substitutes the displayed bridge, and
+then simulates. The verifier instead radix-decodes populations in reverse
+order, composes literal bit maps and anchor-pair maps as separate homogeneous
+matrices, solves both fixed points directly, and iterates exact rational maps.
+Thus carry-recurrence, terminal-index, tuple-generator, and bridge-substitution
+bugs are not shared.
+
+The exact rerun command
+
+```sh
+cd .fractal/main.collatz.verify_pinch_bridge
+python3 harness/lot2/verify_lot2.py
+```
+
+printed:
+
+```text
+LOT2_DISJOINT_REPRO PASS
+periodic_bridge_cases=340; constant_word_m=-1; constant_word_nu=-5
+structured_prefixes=64; distinct_closure_rationals=1
+three_adic_nesting_counterexample: rung1=(H=3,D=1,C=1,m=1/5,r2=5,b3=2); rung2=(H=5,D=3,C=17,m=17/5,r2=29,b3=25); dyadic_reduction=29 mod 8=5; ternary_reduction=25 mod 3=1
+semantics_cases=199287; matched_returns=66429; mismatched_nonreturns=132858
+hand_witness: m=1/5; x=-3/5; bits=10; after=-1/5; true_pair_period_m=1
+twin_cycle=5->7->10->5
+would_fail[bridge]: period=1 ds=(1) gs=(1) under -1->+1 has true x=1 but mutant x=3
+would_fail[ladder]: ds=(1,2),gs=(1) under Q-P->Q+P has correct dyadic residue 5 but mutant residue 3 mod 8
+would_fail[nesting]: ds=(1,2,1),gs=(1,1) makes the claimed 3-adic nesting fail: 25 mod 3=1, preceding residue=2
+would_fail[semantics]: (d0,d1,g0)=(1,2,1) would contradict the biconditional if its literal block returned; it sends -3/5 to -1/5
+would_fail[counts]: omitting periodic code=255 at period=4 ds=(2,2,2,2),gs=(2,2,2,2) makes 339; omitting semantics N=5 depth_code=728 gap_code=242 makes 199286
+would_fail[twin]: any of T_-(5),T_-(7),T_-(10) differing from 7,10,5 respectively
+real 5.16
+user 5.08
+sys 0.03
+exit_status=0
+```
+
+The broad semantics hunt exhausts \(d_j,g_j\in\{1,2,3\}\) through
+\(N=5\), beyond both the author's alphabet and period cap. It cannot prove the
+universal statement, but it would have printed the first exact falsifier; the
+algebraic biconditional proof above supplies universality.
+
+Both verifier mutations fired on named inputs:
+
+```text
+$ python3 harness/lot2/verify_lot2.py --mutation bridge-plus
+MUTATION bridge-plus DETECTED: period=1 ds=(1) gs=(1) anchor_m=1 true_tape_x=1 mutant_x=3
+exit_status=3 (expected 3: mutation detected)
+
+$ python3 harness/lot2/verify_lot2.py --mutation denominator-plus
+MUTATION denominator-plus DETECTED: ds=(1,2) gs=(1) P=3 Q=8 C=1 correct=1/5 mutant=1/11 dyadic_expected=5 dyadic_mutant=3
+exit_status=3 (expected 3: mutation detected)
+```
+
+The remaining strongest attack was the no-standing fence. The frozen card
+does not claim to close L528, and the identities themselves do not advance an
+exclusion bound. But “What the transport buys” upgrades the honest conditional
+to “direct purchase” and “reduces” without L568's missing inventory
+hypothesis. This is a consequence-sentence defect. Its repair is local:
+retain coordinate identification, say that a reduction *would* follow from
+the named inventory plus windowed-minimum bound, and continue to state that
+neither exists here.
+
+### (e) Dependency check
+
+The dependency order is external rows/leads first, then this route; there is no
+lot-1-to-lot-2 citation and no batch cycle. At verdict filing the parent branch
+resolved to `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`. The live
+`math/lemmas.md` rows were:
+
+| Input | Live status/tier | Use and clause-(e) verdict |
+|---|---:|---|
+| L10(a′) | proved, tier 1 | Finite-prefix realization/lifting; passes. |
+| L115(i) | proved, tier 1 | Local parity-residue encoding; passes. |
+| L268(a) | proved, tier 1 | Periodic sign/cycle criterion; passes within its fence. |
+| L16 | proved, tier 1 | Sign-twin transport; passes, though the simple carry negation was also re-derived. |
+| L260, L261 | proved, tier 2 | Shortcut/periodic and band conventions; pass. |
+| L601 | proved, tier 0 | Tape functional and uniqueness are consumed as a premise; fails clause (e). |
+| L577 | proved, tier 0 | Anchor/run setting cited on the tape side; fails clause (e) as consumed. |
+| L568 | proved, tier 0 | Conditional coset reduction used by a consequence sentence; cannot carry that consequence at tier 1. |
+| `floor_forced_word_law` | open lead, tier 0 | Supplies the anchor point/cylinder and corner setting; load-bearing author-recorded lead, so fails. |
+| `dual_completion_demand_law` | open lead, tier 0 | The card expressly calls this consumption **load-bearing**; this alone fails clause (e) outright. |
+| L528 | open target | The shell being attacked, never a premise; not charged under (e). |
+
+No cited ledger row has `standing: stale`; the Lean identifiers on L260/L261
+and L528 are not stale marks. Status `proved` does not upgrade a tier-0 row:
+the charter requires every load-bearing premise to stand at tier at least 1.
+The lead pages are not promoted ledger claims and explicitly label themselves
+tier 0. Thus clause (e) fails independently of the ternary counterexample.
+A repair requires either (i) removing the tier-0 consequences and presenting
+only the independently proved elementary identities, or (ii) minting and
+independently verifying the tier-0 dependency chain before consuming it.
+
+### Standing-order flag (CV1)
+
+**No anchored effective-engine import is consumed by lot 2.** The bounded scan
+covered the frozen card, both evidence sources, and every consumed statement
+page. L568's lead index mentions a Stewart two-base route among possible
+published-engine approaches to its still-missing windowed bound. That is a
+non-consumed lead, not a premise of the affine bridge, congruences, return
+biconditional, or twin cycle. No Stewart/Yu/Bugeaud/Matveev-type hypothesis or
+bound enters a step of this package, so CV1 is reported but not triggered.
+
+### Independence
+
+The iteration-58.2 PREPARE results, copied from command output in
+`.fractal/main.collatz.verify_pinch_bridge/memory/isolation.md`, were:
+
+```text
+$ git status --porcelain
+(no output)
+$ git rev-parse -q --verify MERGE_HEAD
+MERGE_HEAD absent
+$ git log --merges main.collatz..HEAD --oneline
+(no output)
+$ git merge-base HEAD main.collatz
+363fde285d4b853069cfe1c820ea5d7b50278498
+$ git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498^{commit}
+PIN_RESOLVES yes
+```
+
+Thus PREPARE was committed-clean, no merge was active or present on this
+branch, the merge-base literally matched the first-iteration pin, and the pin
+resolved. The frozen lot was then extracted only by:
+
+```sh
+git archive 363fde285d4b853069cfe1c820ea5d7b50278498 \
+  math/spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package |
+  tar -x -C .fractal/main.collatz.verify_pinch_bridge/tmp/frozen/lot2_58_2
+```
+
+The printed manifest contained exactly seven files: the card, evidence index,
+driver, utility, two committed outputs, and no `audit.md`. No lot byte was read
+from a working tree.
+
+`fractal radio subs` printed only its empty header. The required inbox check
+printed:
+
+```text
+$ fractal radio messages --channel=inbox --json
+0 unread (0 total; --all shows everything)
+[]
+```
+
+There were no arrivals or UUIDs, and no KILL/STOP. No subscription was added,
+no feed was read, no merge occurred, and no `.fractal` directory other than
+this verifier's own was read. The attack list was fixed before the author
+evidence utility and dependency surfaces were opened.
+
+### Verdict
+
+The affine bridge, both pointwise congruences, **dyadic** cylinder nesting,
+the full return-index biconditional, the hand witness, the exact finite counts,
+and the twin cycle survived independent re-derivation and a disjoint exact
+reproduction.
+
+The frozen whole nevertheless falls in three independent ways:
+
+1. the unqualified two-prime nesting sentence is false on
+   \(d=(1,2,1),g=(1,1)\);
+2. the L568 consequence drops that row's missing inventory hypothesis and
+   breaches the route's own transport-never-standing fence; and
+3. the explicitly load-bearing tier-0 demand-law consumption fails contract
+   (e), with further tier-0 premises.
+
+None of these findings closes or adjudicates L528. The surviving elementary
+fragment can be repaired by restricting “nest” to the dyadic cylinders,
+restoring L568's conditional inventory fence, and removing or promoting the
+tier-0 dependency chain.
 
 **Verdict: refuted-as-stated.**
