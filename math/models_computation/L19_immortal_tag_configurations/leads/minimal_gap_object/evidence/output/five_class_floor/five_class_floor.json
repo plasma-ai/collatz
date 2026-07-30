@@ -1,0 +1,50 @@
+{
+ "b_lower_bound": 5,
+ "b_max_for_strict_beat": 65,
+ "five_class_shapes": 15625,
+ "kascak": 396,
+ "modulus_lower_bound": 30,
+ "open_window_b": [
+  5,
+  65
+ ],
+ "open_window_modulus": [
+  30,
+  390
+ ],
+ "part_i": {
+  "2": {
+   "mixed_blocks": 0,
+   "programs": 169,
+   "tight": 169
+  },
+  "3": {
+   "mixed_blocks": 0,
+   "programs": 15625,
+   "tight": 9721
+  }
+ },
+ "part_ii": {
+  "2": {
+   "certified_never": 4752,
+   "halts": 656,
+   "programs": 169,
+   "runs": 5408,
+   "undecided": 0
+  },
+  "3": {
+   "certified_never": 128972,
+   "halts": 11653,
+   "programs": 15625,
+   "runs": 140625,
+   "undecided": 0
+  }
+ },
+ "u2_observation_census": {
+  "DECJZ 0": 80,
+  "DECJZ 1": 32,
+  "HALT": 1,
+  "INC 0": 92,
+  "INC 1": 73
+ }
+}
