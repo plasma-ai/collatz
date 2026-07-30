@@ -3,12 +3,13 @@ name: spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/evidence
 desc: |
   Evidence for the x0-pin sieve route: the exact first-level demo
   (empty candidate set at j = 5 through D_4 = -7153) and the
-  twin-consistency control, with the executable witness record for the
-  nonautonomy obstruction to any finite-orbit uniformity shortcut.
+  twin-consistency control, the executable witness record for the
+  nonautonomy obstruction to any finite-orbit uniformity shortcut, and
+  the cell-sign preflight fixing the Delta > 0 cell fence.
 tags: []
 sources: []
 created: 2026-07-30T06:39:32Z
-updated: 2026-07-30T07:41:42Z
+updated: 2026-07-30T18:01:03Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/evidence
@@ -20,6 +21,13 @@ empty-candidate demo through D_4 = -7153, the twin-consistency
 control (realized x_0 = 17 inhabits its window), and the bounded
 executable witnesses for the nonautonomy obstruction.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/evidence/sign_preflight/_index|sign_preflight/]]: The cell-sign preflight for the pin sieve's census cells: exact
+power comparisons 2^1054 < 3^665 and 2^50508 < 3^31867 (so D_8 < 0
+and D_10 < 0 -- the route's Delta > 0 cell fence), the j = 5
+Delta > 0 contrast cell, and the twin-inhabitation re-check at both
+shallow conductors. Deterministic stdlib Python; every comparison
+exact.
+
 ***
 
 `pin_sieve_probe/` -- exact integer re-derivation, stdlib Python
@@ -30,3 +38,9 @@ x_0 = 17 inhabits its window), and the bounded executable witnesses
 (periods 1..64) accompanying the nonautonomy obstruction's all-period
 proof in the route entry. Deterministic; every verdict comparison is
 exact integer arithmetic.
+
+`sign_preflight/` -- the cell-sign preflight (`sign_preflight.py`;
+receipts `sign_preflight.json`, stdout): exact power comparisons
+showing 2^1054 < 3^665 and 2^50508 < 3^31867, hence D_8 < 0 and
+D_10 < 0 (the entry's cell-sign fence), the j = 5 Delta > 0 contrast
+cell, and the twin-inhabitation re-check at both shallow conductors.
