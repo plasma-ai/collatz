@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T04:09:57Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -156,6 +156,16 @@ read; windowed minima and L561's kernel leg the g2 read. L85's ray primes are
 the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
 itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
 both. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/succinct_witness_form/_index|succinct_witness_form/]]: Dead lead (dead by shape): once an exact polynomial-time L568
+window/floor family is pinned, a violating offset is
+NP-verifiable without walking and its count is #P, while the
+bound is exactly emptiness of that counterexample language. The
+primary brick is the shape barrier on the L566 compass lead: the
+typing is shape-determined and transfers nothing. Secondary
+bricks: the live MISSING object pins no family/floor predicate,
+and the proposed maximal-run counting collapse is false on the
+toy docket.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
 fixed-window divergence of the minima, a two-line mint whose

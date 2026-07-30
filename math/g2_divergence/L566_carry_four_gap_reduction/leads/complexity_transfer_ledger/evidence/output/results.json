@@ -1,0 +1,420 @@
+{
+  "checks": [
+    {
+      "detail": "D=|2^5-3^3|=5, D_prev=1",
+      "name": "conductor rung (A,K)=(5,3)",
+      "ok": true
+    },
+    {
+      "detail": "walked == <b*2^-t>_D at all 4 offsets, period=4",
+      "name": "orbit identity D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "pred(y) = 2y if 2y<D else 2y-D, verified cyclically",
+      "name": "predecessor lemma D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "closers=1, odd-below-half=1, maximal runs=1",
+      "name": "census: closers == odd states with 2y<D  D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "#even=2 == #below-half=2",
+      "name": "parity bijection e -> e/2  D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "small representatives=2 vs maximal zero-runs=1 (difference = even states below D/2 = 1)",
+      "name": "N3 separation D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "D=|2^8-3^5|=13, D_prev=5",
+      "name": "conductor rung (A,K)=(8,5)",
+      "ok": true
+    },
+    {
+      "detail": "walked == <b*2^-t>_D at all 12 offsets, period=12",
+      "name": "orbit identity D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "pred(y) = 2y if 2y<D else 2y-D, verified cyclically",
+      "name": "predecessor lemma D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "closers=3, odd-below-half=3, maximal runs=3",
+      "name": "census: closers == odd states with 2y<D  D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "#even=6 == #below-half=6",
+      "name": "parity bijection e -> e/2  D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "small representatives=6 vs maximal zero-runs=3 (difference = even states below D/2 = 3)",
+      "name": "N3 separation D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "D=|2^19-3^12|=7153, D_prev=13",
+      "name": "conductor rung (A,K)=(19,12)",
+      "ok": true
+    },
+    {
+      "detail": "walked == <b*2^-t>_D at all 1705 offsets, period=1705",
+      "name": "orbit identity D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "pred(y) = 2y if 2y<D else 2y-D, verified cyclically",
+      "name": "predecessor lemma D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "closers=421, odd-below-half=421, maximal runs=421",
+      "name": "census: closers == odd states with 2y<D  D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "#even=862 == #below-half=862",
+      "name": "parity bijection e -> e/2  D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "small representatives=862 vs maximal zero-runs=421 (difference = even states below D/2 = 441)",
+      "name": "N3 separation D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "walked == <b*2^-t>_D at all 1705 offsets, period=1705",
+      "name": "orbit identity D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "pred(y) = 2y if 2y<D else 2y-D, verified cyclically",
+      "name": "predecessor lemma D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "closers=421, odd-below-half=421, maximal runs=421",
+      "name": "census: closers == odd states with 2y<D  D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "#even=843 == #below-half=843",
+      "name": "parity bijection e -> e/2  D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "small representatives=843 vs maximal zero-runs=421 (difference = even states below D/2 = 422)",
+      "name": "N3 separation D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "|V|=0 accepted offsets out of 4",
+      "name": "verifier agrees with walk at F=1 (below_minimum) D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "|V|=1 accepted offsets out of 4",
+      "name": "verifier agrees with walk at F=2 (minimum_plus_one) D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "j=0, |j|=0 bits <= |D|=3 bits, section value=1 < F=2",
+      "name": "witness re-checked without a walk, F=2 D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "|V|=2 accepted offsets out of 4",
+      "name": "verifier agrees with walk at F=3 (half) D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "j=0, |j|=0 bits <= |D|=3 bits, section value=1 < F=3",
+      "name": "witness re-checked without a walk, F=3 D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "F=m(C)=1: V empty; F=m(C)+1: |V|=1 -- identical verifier both times",
+      "name": "emptiness flips with the floor while the typing does not  D=5 anchor=1",
+      "ok": true
+    },
+    {
+      "detail": "|V|=0 accepted offsets out of 12",
+      "name": "verifier agrees with walk at F=1 (below_minimum) D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "|V|=1 accepted offsets out of 12",
+      "name": "verifier agrees with walk at F=2 (minimum_plus_one) D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "j=3, |j|=2 bits <= |D|=4 bits, section value=1 < F=2",
+      "name": "witness re-checked without a walk, F=2 D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "|V|=6 accepted offsets out of 12",
+      "name": "verifier agrees with walk at F=7 (half) D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "j=1, |j|=1 bits <= |D|=4 bits, section value=4 < F=7",
+      "name": "witness re-checked without a walk, F=7 D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "F=m(C)=1: V empty; F=m(C)+1: |V|=1 -- identical verifier both times",
+      "name": "emptiness flips with the floor while the typing does not  D=13 anchor=8",
+      "ok": true
+    },
+    {
+      "detail": "|V|=0 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=1 (below_minimum) D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "|V|=1 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=2 (minimum_plus_one) D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "j=1335, |j|=11 bits <= |D|=13 bits, section value=1 < F=2",
+      "name": "witness re-checked without a walk, F=2 D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "|V|=862 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=3577 (half) D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "j=0, |j|=0 bits <= |D|=13 bits, section value=2201 < F=3577",
+      "name": "witness re-checked without a walk, F=3577 D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "F=m(C)=1: V empty; F=m(C)+1: |V|=1 -- identical verifier both times",
+      "name": "emptiness flips with the floor while the typing does not  D=7153 anchor=2201",
+      "ok": true
+    },
+    {
+      "detail": "|V|=0 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=11 (below_minimum) D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "|V|=1 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=12 (minimum_plus_one) D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "j=885, |j|=10 bits <= |D|=13 bits, section value=11 < F=12",
+      "name": "witness re-checked without a walk, F=12 D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "|V|=843 accepted offsets out of 1705",
+      "name": "verifier agrees with walk at F=3577 (half) D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "j=1, |j|=1 bits <= |D|=13 bits, section value=2476 < F=3577",
+      "name": "witness re-checked without a walk, F=3577 D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "F=m(C)=11: V empty; F=m(C)+1: |V|=1 -- identical verifier both times",
+      "name": "emptiness flips with the floor while the typing does not  D=7153 anchor=4952",
+      "ok": true
+    },
+    {
+      "detail": "L = {x : not matrix(x)}; sentence <=> L empty; |L n [0,40)| = 32, least witness x=2",
+      "name": "normal form applies verbatim: FALSE control: 2^n - 1 prime for all n >= 2",
+      "ok": true
+    },
+    {
+      "detail": "L = {x : not matrix(x)}; sentence <=> L empty; |L n [0,6912)| = 0",
+      "name": "normal form applies verbatim: TRUE control: no Fermat triple with a,b,c <= 12, 3 <= n <= 6",
+      "ok": true
+    },
+    {
+      "detail": "L = {x : not matrix(x)}; sentence <=> L empty; |L n [0,12)| = 0",
+      "name": "normal form applies verbatim: CORPUS: L568 window fragment at D=13, F = m(C)",
+      "ok": true
+    },
+    {
+      "detail": "L = {x : not matrix(x)}; sentence <=> L empty; |L n [0,12)| = 1, least witness x=3",
+      "name": "normal form applies verbatim: CORPUS: L568 window fragment at D=13, F = m(C)+1",
+      "ok": true
+    },
+    {
+      "detail": "one construction, four Pi-1 sentences from three unrelated subject matters, both truth values -- the typing distinguishes none of them",
+      "name": "the NP-emptiness typing is subject-matter blind and truth-value blind",
+      "ok": true
+    }
+  ],
+  "docket": [
+    {
+      "A": 5,
+      "D": 5,
+      "K": 3,
+      "anchor": 1,
+      "coset_minimum": 1,
+      "even_states": 2,
+      "maximal_zero_runs": 1,
+      "odd_states": 2,
+      "period": 4,
+      "sigma": 1,
+      "small_representatives_below_half": 2
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "K": 5,
+      "anchor": 8,
+      "coset_minimum": 1,
+      "even_states": 6,
+      "maximal_zero_runs": 3,
+      "odd_states": 6,
+      "period": 12,
+      "sigma": 1,
+      "small_representatives_below_half": 6
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor": 2201,
+      "coset_minimum": 1,
+      "even_states": 862,
+      "maximal_zero_runs": 421,
+      "odd_states": 843,
+      "period": 1705,
+      "sigma": 1,
+      "small_representatives_below_half": 862
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor": 4952,
+      "coset_minimum": 11,
+      "even_states": 843,
+      "maximal_zero_runs": 421,
+      "odd_states": 862,
+      "period": 1705,
+      "sigma": -1,
+      "small_representatives_below_half": 843
+    }
+  ],
+  "floor_covariance": [
+    {
+      "D": 5,
+      "anchor": 1,
+      "below_minimum": {
+        "floor": 1,
+        "violations": 0
+      },
+      "coset_minimum": 1,
+      "half": {
+        "floor": 3,
+        "violations": 2
+      },
+      "minimum_plus_one": {
+        "floor": 2,
+        "violations": 1
+      }
+    },
+    {
+      "D": 13,
+      "anchor": 8,
+      "below_minimum": {
+        "floor": 1,
+        "violations": 0
+      },
+      "coset_minimum": 1,
+      "half": {
+        "floor": 7,
+        "violations": 6
+      },
+      "minimum_plus_one": {
+        "floor": 2,
+        "violations": 1
+      }
+    },
+    {
+      "D": 7153,
+      "anchor": 2201,
+      "below_minimum": {
+        "floor": 1,
+        "violations": 0
+      },
+      "coset_minimum": 1,
+      "half": {
+        "floor": 3577,
+        "violations": 862
+      },
+      "minimum_plus_one": {
+        "floor": 2,
+        "violations": 1
+      }
+    },
+    {
+      "D": 7153,
+      "anchor": 4952,
+      "below_minimum": {
+        "floor": 11,
+        "violations": 0
+      },
+      "coset_minimum": 11,
+      "half": {
+        "floor": 3577,
+        "violations": 843
+      },
+      "minimum_plus_one": {
+        "floor": 12,
+        "violations": 1
+      }
+    }
+  ],
+  "limitations": [
+    "No windowed lower bound is proved or tested.",
+    "No hardness, completeness, or absence certificate is obtained.",
+    "The kills are covariance demonstrations, not impossibility theorems."
+  ],
+  "pi1_normal_forms": [
+    {
+      "least_witness": 2,
+      "name": "FALSE control: 2^n - 1 prime for all n >= 2",
+      "sentence_true": false,
+      "witness_count": 32
+    },
+    {
+      "least_witness": null,
+      "name": "TRUE control: no Fermat triple with a,b,c <= 12, 3 <= n <= 6",
+      "sentence_true": true,
+      "witness_count": 0
+    },
+    {
+      "least_witness": null,
+      "name": "CORPUS: L568 window fragment at D=13, F = m(C)",
+      "sentence_true": true,
+      "witness_count": 0
+    },
+    {
+      "least_witness": 3,
+      "name": "CORPUS: L568 window fragment at D=13, F = m(C)+1",
+      "sentence_true": false,
+      "witness_count": 1
+    }
+  ],
+  "success": true
+}
