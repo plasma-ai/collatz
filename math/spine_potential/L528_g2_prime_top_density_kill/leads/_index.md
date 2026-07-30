@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T02:23:11Z
+updated: 2026-07-30T05:50:57Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -34,6 +34,15 @@ proof must read H2 depth certificates against the Ostrowski clock
 of tame returns. One stall operationalization is probed: the
 integer-side association is word-determined; the missing piece is
 a realizer bridge.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/_index|cofinal_clearance_inventory_fence/]]: Lead: exact max-plus countermodel families fence the
+subsequence-to-density seam. Cofinal pd anchors with clearance at
+most four, or exactly zero, may have zero density while skipped
+clearance mass is quadratic, and selected-boundary slope excess
+can cross arbitrary finite thresholds. Thus H2 forces no density,
+skipped-mass, run-length, or one-sided slope law at the depth/gap
+ledger level. Escape needs the cofactor, S-unit, or
+word-arithmetic lane; any bank consumer must spend the plus sign.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
@@ -85,6 +94,14 @@ implications close propositionally; the priced upgrade is the
 mint plus a bounded-length realizer census, which awaits a
 finite-word pd cylinder convention.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR — every divergent positive
+shortcut orbit has convergent odd-point reciprocal sum, via
+collision-free transversal embedding, the window-uniform bound GT(6),
+and exact dyadic summation. Survived a sealed independent six-rung
+verification (refutation-failed) and the commissioning grading. With
+L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
+consequence is dependency-held until then.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
 1/6 bit — decided by exact sixth-power integer comparisons on
@@ -110,6 +127,13 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence/]]: Lead: the near-critical corner admits zero-density H2 selection. An
+exact max-plus word has slope runaway at every anchor, divergent
+ledger series, and a pd-anchor set of density zero. So the cofinal
+bounded-clearance inventory forces no density law even on the
+kill(FD) face -- the one face L528 must cross. Escape needs the
+mantissa: all gaps are one, so L579(iv) forces an unbounded bank.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
 x' = Ax + B with B > 0 the +1 carry, so the critical
@@ -141,9 +165,9 @@ the corner against NT.
 stream and its ceiling -- the local toll is L577(C) read off the
 max, its Archimedean form is the honest hop cubed (an identity on
 the local-demand branch), and the whole instrument reduces to
-L577(C) summed plus the even-bank slack. Names the four injections
-any continuation must supply and the exact H2 bridge through
-L577(E); machine-checked exact-integer.
+L577(C) summed plus the even-bank slack. Disposes of the former
+bank injection, names the three live injections, and states the
+exact H2 bridge through L577(E); machine-checked exact-integer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/rozier_terracol_import/_index|rozier_terracol_import/]]: Rozier–Terracol's paradoxical windows (arXiv:2502.00948) are
 subcritical windows carry-financed; the bracket verified and

@@ -1,0 +1,15 @@
+B1 GT(6) DYADIC SUMMATION CERTIFICATE (exact Fraction arithmetic)
+instantiation: delta1=1/20, delta2=199/200, g(k)<=3*k^(199/200)
+power-bound domain: k>=2^29, hence dyadic j>=29
+boundary j=0: block [1,2) has at most 1 distinct value; contribution <=1
+early blocks j=0..28: each contributes <=1 by distinctness; combined contribution <=29
+certificate 2*39^20 >= 40^20: True
+certificate 2*399^200 >= 400^200: True
+tail formula: 2*sum_{j>=29}(j+1)[(39/40)^j+3(399/400)^j]
+tail majorant exact numerator: 3459332740691278364878124795363621548037358905009999148805837468626341883407913
+tail majorant exact denominator: 3602879701896396800000000000000000000000000000000000000000000000000000000
+tail majorant ceiling: 960158
+partial segment j=29..400 plus exact remaining tail reconstructs full tail: True
+full reciprocal-set-sum majorant ceiling: 960187
+failure input: --delta2-num 200 (delta2=1) is rejected; --start-j 28 is rejected because the explicit power bound is not licensed there
+B1 VERDICT: convergent, with all pre-threshold blocks paid finitely
