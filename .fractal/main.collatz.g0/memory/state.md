@@ -84,9 +84,9 @@ updated: 2026-07-30T06:15:00Z
 
 ## Verify state
 
-- **Pool #2 COMPLETE** (steward `verify_area2_shell`, ~$90/$150,
-  report at its branch commits bc32122+8182488; merge at 2.7 PREPARE —
-  NEVER merged while active, rule held): **L587 refuted-as-stated**
+- **Pool #2 COMPLETE, MERGED at 2.7 PREPARE** (steward
+  `verify_area2_shell`; merged 15d50b74 after completion — rule held):
+  **L587 refuted-as-stated**
   (3 statement-surface witnesses; exclusion conclusion survived
   counterexample search); **L576 refutation-failed** (repaired dossier
   survived); **L588 refuted-as-stated** (unqualified descent-index
@@ -96,8 +96,15 @@ updated: 2026-07-30T06:15:00Z
   front's 2.7 pose material. Adoption of keeper harness legs to
   evidence/verify/ owed at merge. Commissioner-owned corrections
   noted in its report (row-2 brief premise; header-block placement).
-- **Pool #3 (L575 → L573 → L574 → L618, $180, priced in the 2.6
-  plan): spawn owed at MANAGE 2.6** — not yet at sea.
+  **FILING DEFECT (2.7 PREPARE):** the steward committed its report
+  and harness at REPO ROOT (`report/report.md`, `harness/L576|L587|
+  L588/`) — verify canon §6/§7 put both under the verifier's own
+  scope, never the repo root. Content intact and verdicts real;
+  relocation/graduation of keeper legs is the adjudication seat's
+  act, priced with the pool #2 adjudication pose.
+- **Pool #3 AT SEA** (steward `verify_corner_pool3`, active,
+  $5.01/$180 at 2.7 PREPARE, docket L575 → L573 → L574 → L618, frozen
+  artifact cc80536b). Never merge while active.
 - **L619**: new debt, next docket (with the L588 repair re-verify when
   adjudicated).
 
@@ -106,27 +113,56 @@ updated: 2026-07-30T06:15:00Z
 L619 consumed (this REVIEW). **L620–L642 free** + L589/L590 returned.
 No scarcity.
 
-## Children (state at REVIEW 2.6; MANAGE 2.6 runs next)
+## Children (state at 2.7 PREPARE; merges landed this step)
 
-- **verify_area2_shell**: COMPLETE (docket whole, ~$90 of $150).
-  Merge + keeper-leg adoption + grading at 2.7 PREPARE/REVIEW.
-- **corner_statement_repairs**: COMPLETE, finishing (completion radio
-  69515EB9; L573/L574/L575 re-confirmed post-merge, test.sh green,
-  final commit c727255). Merge + intake grade at 2.7. Also delivered
-  the resurrected-outputs warning (5C38D717) — acted on this REVIEW.
-- **uck_one_defect_probe** (cell B): COMPLETE at p7 (a
-  hardened-for-minting skeleton; primary-source novelty check
-  flagged). Merge + intake grade at 2.7. Its completion means cell B's ground needs a
-  door decision at hardening (the 2.5 door-reading precedent).
-- **wms_depth_collapse** (cell A): mid-flight, productive — 32.1:
-  j = 8 rule HELD candidate + horizon proved (two p8s read by
-  RESOLVE); (S1) size lemma PROVED at candidate with explicit
-  constants; bar-4 residue = selector assembly only (32.2 frontier:
-  H1–H4 skeleton). MANDATORY pre-mint statement repair on the j = 8
-  dossier (C-R5: the universal selector quantifier is q_{j+1}-loaded;
-  framed-mu convention required) — bind it into any minting license.
-  Judgment marks $150/$225.
-- **scout**: 26.2 + 26.3 delivered richly. 7 worth-a-node leads —
+- **verify_area2_shell**: COMPLETE, MERGED (15d50b74, $76.43/$150,
+  completed). Keeper-leg adoption + grading owed at 2.7 REVIEW; the
+  root-level report/harness filing defect rides the adjudication pose
+  (see Verify state). Trajectory: on-task, docket whole, three
+  verdicts real from the committed diff.
+- **corner_statement_repairs**: COMPLETE at 25.4, MERGED (5d2bb518,
+  $207.68/$250, completed; confirm-and-close audit survived,
+  empty-surface token e69de29b; stale L573 classes.tsv hygiene
+  deletion 8eb6457d matches my own 2.6 deletion, merged clean).
+  Intake grade at 2.7. Trajectory: on-task, finished clean.
+- **uck_one_defect_probe** (cell B): COMPLETE at 33.1, MERGED
+  (73b3d395 — evidence/_index.md add/add union-resolved by hand,
+  main.py + parameter_bounded_scan/ both described; $50.52/$250).
+  k ≤ 60 census 349.9M configs zero hits; k ≤ 60 exclusion FENCED
+  off-minting as published ground (Hercher m ≤ 91 via m ≤ k forcing,
+  verified from source); m-free size-step skeleton (s1/s2/s3) staged.
+  Intake door decision owed (the 2.5 door-reading precedent).
+  Trajectory: on-task, fast-and-real, honest no-mint fence.
+- **wms_depth_collapse** (cell A): ACTIVE, mid-flight ($74.21/$300 at
+  list-time); its committed 32.1 iteration MERGED (238865f5): j = 8
+  frame rule candidate proof survived four-seat audit; horizon 10–13
+  proved at candidate rung; bar4 reduced; (S1) size lemma proved;
+  statement repair applied; not finishing. Below judgment marks
+  ($150/$225). Trajectory: on-track, productive.
+- **scout**: ACTIVE ($230.86/$750; raised iteration ceiling 130
+  recorded in its config per M4's retune — landed). **26.2+26.3 work
+  UNMERGED — PARKED substantive conflict (2.7 PREPARE):** path
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/
+  return_time_census_path/_index.md`, GAP r2 hunk. OURS = 2.6
+  re-grade (L619 instrument, rigorous bracket [2^56.15, 2^64.44],
+  pathmerge/mod-9 UNSOUNDNESS fence, no-finite-horizon CLOSE).
+  THEIRS = pre-2.6 r2 text (scout's base cc80536b predates 4e9acb4f
+  — staleness, not defiance) + NEW pathmerge_miniport paragraph
+  (classwise-exact affine propagation, zero mismatches on 5,505,024
+  inputs, nodes down 16.8–18.8%, "still owed: odd-even-even, mod-9,
+  corner-budget layers" — language the fence forbids for THIS map).
+  Merge aborted; tree committed-clean. PLAN's first order of
+  business: redo `git merge main.collatz.g0.scout`, resolve r2 by
+  keeping the 2.6 re-grade and folding the miniport datum in
+  fence-consistent language (convergence-census design datum, never
+  an owed production sieve for this kill), then take the rest of the
+  scout's 26.3 delivery (width-5 archimedean-collapse fan-out: size
+  law for the normalized cofactor, pincer selector theorem c,
+  covering-bound unprovability, red reduction with f-cap, unit-depth
+  excess ledger, x0-pin sieve, theorem xe pose + parity-gap audit
+  hole + tameness datum). Scout needs the fence radioed so its next
+  filings pose against the re-graded map.
+- **scout (26.3 content, pre-park record from 2.6):** 7 worth-a-node leads —
   headline: wms_size_law_lemma (FOUR-way convergence on exact size
   laws for K_{r,j}; THE area-r door obituary's stated REOPEN condition
   at candidate level; normalization ruling owed by the front before
