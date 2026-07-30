@@ -5,16 +5,16 @@
 - **Verify vehicle:** `main.collatz.g2p.verify_g2p_pool5`
 - **Author branch under audit:** `main.collatz.g2p`
 - **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
-- **Filing state:** lots 1–2 filed; lots 3–6 not yet filed.
-- **Frozen lead page read for lots 1–2:**
+- **Filing state:** lots 1–4 filed; lots 5–6 not yet filed.
+- **Frozen lead page read for lots 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`
-- **Frozen code/specification tree read for lots 1–2:**
+- **Frozen code/specification tree read for lots 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/`
 - **Frozen pages reserved for later lots, not yet adjudicated:**
   `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` and
   `math/wall/wallb/d4_d5/L302_tao_mechanism/`.
 - **Live dependency ledger:** `math/lemmas.md` as committed on
-  `main.collatz.g2p`; for the lot-1/lot-2 filing it was read at parent commit
+  `main.collatz.g2p`; both filings read it at parent commit
   `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`.
 
 ## Independence
@@ -24,7 +24,8 @@
   no merge commit in `main.collatz.g2p..HEAD`.  At filing, `git log --merges
   main.collatz.g2p..HEAD` still printed no commit; `git status --short` listed
   only this node's report/harness/memory/plan artifacts and no `math/`, `wiki/`,
-  or `helm/` path.
+  or `helm/` path.  The second filing recheck printed the same no-merge state
+  and again listed only node-seed artifacts.
 - **Merge-base:** PREPARE printed
   `8ee55f1541b24c237907c71b685b8a01ad9d845a`, equal to the pin.  The filing
   recheck printed `1ae4838ccfa078a325330a765e663cd1e7a69eb1`.  Cause probes
@@ -33,21 +34,28 @@
   `main.collatz`.  No other verifier-branch commit entered the merge-base.
   The pin/hash, subscription, and inbox checks below remained green, so the
   standing pre-adjudication rule permits proceeding through this movement.
+  PREPARE and filing for lots 3–4 both printed the same re-based hash, with no
+  further movement.
 - **Pin resolution:** `git cat-file -e
-  8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`.
+  8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`; the second
+  filing's `git cat-file -t` printed `commit`.
 - **Archive-only artifact:** PREPARE extracted `git archive
   8ee55f1541b24c237907c71b685b8a01ad9d845a` under the node's
   `tmp/pin_8ee55f15/`.  The extracted lead page and
   `git show 8ee55f1541b24c237907c71b685b8a01ad9d845a:<lead-page>` independently
   hashed to the same SHA-256,
   `3b03d6598cb2878d006f2c4ffecf5dc92fa1c9e43e5c9686c6fc3c912371ce1d`.
-  No target working tree was read.
+  The second filing repeated the two-hash comparison with the same result.  No
+  target working tree was read.
 - **Subscriptions:** two auto-wired parent subscriptions were removed in
   PREPARE before any feed read.  Both first PLAN and filing-time
-  `fractal radio subs --json` printed `[]`.  No subscription was added.
+  `fractal radio subs --json` printed `[]`; PREPARE, EXECUTE, and filing for
+  lots 3–4 again printed `[]`.  No subscription was added.
 - **Inbox UUID log:** PREPARE, first EXECUTE check, and filing-time
-  `fractal radio messages --all --json` each printed `[]`.  There are no UUIDs
-  to log.  No inbox body, reply, reaction, or feed was opened.
+  `fractal radio messages --all --json` for the first filing each printed
+  `[]`; PREPARE, EXECUTE, and filing for the second filing again printed `[]`
+  (0 unread/0 total).  There are no UUIDs to log.  No inbox body, reply,
+  reaction, or feed was opened.
 - **Excluded material:** no author plan, memory, detached record, post-pin
   demand-law flank, or upstream working-tree artifact was read.
 
@@ -72,9 +80,25 @@ and `fractions.Fraction`, with no floats and no third-party package.
     --max-modulus 63 --digits 6
   ```
 
+- `harness/lot3_interface_identity.py`
+
+  ```sh
+  timeout 120s python3 \
+    .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot3_interface_identity.py \
+    --hops 9
+  ```
+
+- `harness/lot4_parity_certificate.py`
+
+  ```sh
+  timeout 120s python3 \
+    .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot4_parity_certificate.py \
+    --hops 10 --endpoint-lifts 4
+  ```
+
 `harness/README.md` states the route disjointness and a falsifying input for
 every verifier leg.  Author-evidence reruns and their bounded commands are
-listed in the two strongest-attack sections below.
+listed in the corresponding strongest-attack sections below.
 
 ## Lot 1 (bdt§A) — restatement
 
@@ -427,51 +451,466 @@ counterexample above.
 
 ## Lot 3 (bdt§D) — restatement
 
-Not yet filed.
+The map convention is again the positive \(3x+1\) shortcut map in anchor
+coordinates.  On the gap-one depth-\(\{1,2\}\), NT-and-H2 hypothesis class,
+put
+
+\[
+P_N=3^{D_N},\quad Q_N=2^{H_N},\quad S_N=C_N/P_N,
+\]
+
+let
+
+\[
+\bar r_N=[-C_NP_N^{-1}]_{Q_N},\qquad
+a_N=(P_N\bar r_N+C_N)/Q_N,
+\]
+
+and assume the class supplies a finite bound \(0\le S_N\le B\).
+Section (C) introduces an exponent \(L_N\) only through the anchored lower
+bound
+
+\[
+a_N\ge P_N2^{-L_N},\qquad F_N=H_N-L_N.
+\]
+
+Section (D), labeled “proved statement,” asserts that the exact identity
+
+\[
+\frac{Q_Na_N}{P_N}=\bar r_N+S_N
+\]
+
+makes \(F_N\), to within one bit, the binary logarithm of
+\(\bar r_N+S_N\), and hence
+
+\[
+F_N\longrightarrow\infty
+\quad\Longleftrightarrow\quad
+\bar r_N\longrightarrow\infty
+\quad\Longleftrightarrow\quad
+\text{the word has no positive-integer realization}.
+\]
+
+For a realization by \(m_0\), the logarithm's argument is eventually
+\(m_0+S_N\) and is bounded.  The section concludes that an anchored-floor
+engine of this strength is an equivalent reformulation of the kill, not a
+strictly weaker imported arithmetic lemma.  Its L582 sentence about the
+unanchored full coset is an ancillary comparison, not part of this equivalence.
 
 ## Lot 3 (bdt§D) — checklist
 
-Not yet filed.
+**Canonical modes**
+
+1. **“Almost all” upgraded to “all”: finding.**  No density argument occurs,
+   but the displayed identity silently drops all admissible nonminimal choices
+   of \(L_N\).  The proof and code handle only the best exponent while the page
+   quantifies or defines no such choice.
+2. **Induction presupposing termination: not applicable.**  The repaired
+   statement uses finite congruences and nested residues.
+3. **Probabilistic/averaging heuristic: passes.**  The adaptive paragraph is
+   explicitly computational evidence and is not used in the theorem.
+4. **Circular use of a Collatz-equivalent statement: passes after the missing
+   definition is repaired.**  The equivalence with realization follows from
+   nested cylinder residues; it need not assume an orbit kill.  The fact that
+   the result is only a re-expression of the kill is the theorem's point.
+5. **Exceptional set dropped: finding.**  Every
+   \(L_N>L_N^{\min}\) still satisfies the displayed anchored lower bound.
+   Those choices are omitted without a minimality or existential quantifier.
+6. **2-adic conjugacy misuse: passes.**  The relevant fact is about exact
+   finite residue classes modulo increasing powers of two, not a transfer from
+   the shift to positive integers.
+7. **Finite verification overreach: finding in the evidence prose, not in the
+   repaired algebra.**  The direct CV1 driver tests 594 indices and then prints
+   that the engine hypothesis is equivalent.  Generality actually requires the
+   missing minimal-\(L_N\) argument; the finite run cannot supply it.
+8. **Relaxed/averaged convergence substituted for an orbit: passes.**  The
+   proof uses the pointwise bound \(0\le S_N\le B(w)\), not convergence of an
+   averaged system.
+
+**Named patterns**
+
+1. **Model-class transport instead of entailment: not applicable.**
+2. **Infinite-family uniformity inferred from finite instances: finding.**
+   The page's pointwise bounded-\(S\) transfer is uniform by algebra, but the
+   author run only establishes the best-exponent formula on selected words and
+   silently generalizes that formula to the undefined \(L_N\) of the text.
+3. **Consequence sentences: finding.**  With
+   \(L_N=L_N^{\min}\), the conclusion is
+   \(F_N=\lfloor\log_2(\bar r_N+S_N)\rfloor\), not the literal equality printed
+   by `converge_attack.py`.  The page itself says “up to one bit,” but neither
+   it nor section (C) defines the minimal exponent that makes even that version
+   true.
+4. **Sequence inventory bounds: finding.**  The word inventory is named, but
+   the sequence \((L_N)\) has no quantifier, selection rule, or minimality
+   condition.
+5. **Reproducibility notes: mixed.**  The frozen green gate printed eight
+   `ok` rows and `EVIDENCE PASS`; direct `converge_attack.py` and
+   `r3_criterion_stress.py` runs printed their advertised terminal sentinels.
+   Those runs reproducibly verify the *repaired*, minimally selected exponent,
+   not the frozen text.  The CV1 driver also prints “exact” for a generally
+   nonintegral logarithm.
+6. **Verdict spelling: satisfied in the verdict section.**
+7. **Certified-bracket loud failure: not applicable.**
+8. **Decoration leg: finding in author coverage; verifier leg passes.**  The
+   CV1 routine has no firing mutation for the hidden minimality choice, and
+   `main.py` does not run `converge_attack.py` or the adaptive CV1 stress.
+   The verifier leg gives both a wrong-sign failure and an off-by-one floor
+   failure, then separately exhibits the unmutated \(L_N\)-ambiguity.
+
+**Pointed-elsewhere disciplines**
+
+- **Dedupe before testing:** not applicable; no orbit-ensemble significance
+  statistic is used.
+- **Evidence tests its own clauses:** finding.  Every author CV1 implementation
+  selects \(L_N^{\min}\), so no author leg tests the section's actual,
+  nonminimality-fenced surface.  The verifier's exact ambiguity witness makes
+  that coverage failure concrete.
 
 ## Lot 3 (bdt§D) — weakest steps
 
-Not yet filed.
+1. **What the correct exponent is.**  Define
+
+   \[
+   L_N^{\min}=\min\{L\in\mathbb Z_{\ge0}:2^La_N\ge P_N\},\qquad
+   F_N^{\mathrm{best}}=H_N-L_N^{\min}.
+   \]
+
+   On the low-lift branch \(a_N<P_N\), minimality gives
+
+   \[
+   2^{L_N^{\min}-1}a_N<P_N\le2^{L_N^{\min}}a_N.
+   \]
+
+   Multiplication by \(Q_N/P_N\), followed by the exact interface identity,
+   yields
+
+   \[
+   2^{F_N^{\mathrm{best}}}
+   \le \bar r_N+S_N
+   <2^{F_N^{\mathrm{best}}+1}.
+   \]
+
+   Thus the corrected integer statement is exactly
+   \(F_N^{\mathrm{best}}=\lfloor\log_2(\bar r_N+S_N)\rfloor\).
+   On the high-lift branch \(L_N^{\min}=0\); bounded \(S_N\) and
+   \(0\le\bar r_N<Q_N\) give the same one-bit localization eventually.
+
+2. **Divergence transfer.**  Since \(0\le S_N\le B\),
+
+   \[
+   \bar r_N\le \bar r_N+S_N\le\bar r_N+B.
+   \]
+
+   Hence \(\bar r_N+S_N\to\infty\) if and only if
+   \(\bar r_N\to\infty\).  Taking the exact binary floor above preserves this
+   equivalence.
+
+3. **Realization versus residue escape.**  The carry congruences make the
+   least residues \(\bar r_N\) nested:
+   \(\bar r_{N+1}\equiv\bar r_N\pmod{Q_N}\), with
+   \(0\le\bar r_N<Q_N\).  They are therefore nondecreasing.  If bounded, they
+   eventually equal one positive integer \(m_0\), which lies in every finite
+   cylinder and realizes the word.  Conversely, a positive realizer \(m_0\)
+   lies in every cylinder, so \(\bar r_N=m_0\) once \(Q_N>m_0\).  Thus
+   non-realization is equivalent to \(\bar r_N\to\infty\).  This part of the
+   proposed theorem is sound and does not repair the undefined \(F_N\).
 
 ## Lot 3 (bdt§D) — strongest attack
 
-Not yet filed.
+The first hop of the frozen page's live \(P/Q\) macro words already refutes the
+written interface.  Take \(d_0=1,g_0=1,d_1=2\).  Then
+
+\[
+D_1=1,\quad H_1=3,\quad C_1=1,\quad P_1=3,\quad Q_1=8,
+\quad \bar r_1=5,\quad a_1=2,
+\]
+
+and
+
+\[
+\bar r_1+S_1=5+\frac13=\frac{16}{3}.
+\]
+
+Both \(L_1=1\) and \(L_1=4\) satisfy every lower-bound condition written in
+section (C):
+
+\[
+2=a_1\ge3\cdot2^{-1},\qquad
+2=a_1\ge3\cdot2^{-4}.
+\]
+
+But they produce respectively \(F_1=2\) and \(F_1=-1\).  The first is the
+binary floor of \(16/3\); the second is more than one bit away.  Thus the frozen
+data do not define \(F_N\), and the claimed pointwise identity is false for an
+admissible \(L_N\).  At sequence level the defect persists: for any word, if
+\(L_N^{\min}\) is the best choice, then
+\(L'_N=L_N^{\min}+H_N\) also satisfies the same anchored lower bound at every
+index, but
+
+\[
+H_N-L'_N=F_N^{\mathrm{best}}-H_N\le0.
+\]
+
+Consequently \(\bar r_N\to\infty\) cannot imply
+\(H_N-L'_N\to\infty\).  The theorem becomes correct by defining \(L_N\) to be
+minimal, or by explicitly stating the existential proposition “there exists an
+admissible \(L_N\) with \(H_N-L_N\to\infty\).”
+
+The independent harness uses a route disjoint from all forward-carry author
+implementations: it enumerates 1,024 gap-one depth words terminal-first, forms
+\(C_N\) by the closed telescope, and solves
+\(P_N\bar r_N+C_N\equiv0\pmod{2^{H_N}}\) one binary digit at a time, without a
+built-in modular inverse.  It printed 9,216 exact states, 8,192 nested-residue
+checks, 9,216 floor-shift failures, 9,216 wrong-sign failures, and the concrete
+tuple
+
+```text
+(n,D,H,C,P,Q,rbar,a,Lbest,Fbest,Lloose,Floose)
+=(1,1,3,1,3,8,5,2,1,2,4,-1).
+```
+
+It also verified the repaired minimal-exponent identity at every state.  The
+exact rerun command is in the Harness index.  Frozen author runs were:
+
+```sh
+timeout 600s python3 main.py
+timeout 600s python3 converge_attack.py
+timeout 600s python3 r3_criterion_stress.py
+```
+
+They printed `EVIDENCE PASS`, `ALL PASS`, and `RESULT ALL PASS`,
+respectively, but source inspection shows that they all choose the minimal
+exponent absent from the page.  Agreement therefore validates the repair, not
+the frozen statement.
 
 ## Lot 3 (bdt§D) — dependency check
 
-Not yet filed.
+The displayed interface and the residue/realization equivalence are
+self-contained consequences of the section's recurrences, bounded-\(S\)
+hypothesis, and nested-cylinder definitions.  The link to
+`floor_forced_word_law` identifies the hypothesis class and an earlier wording;
+no assertion of that tier-0 lead is needed after boundedness is taken as the
+stated hypothesis.  Under the commission's primary reading, (e) therefore has
+no consumed claim row and passes.
+
+The ancillary unanchored-coset sentence cites L582(ii).  The live parent ledger
+at filing carries L582 as proved, tier 1, with no stale mark, so even treating
+that comparison as consumed would pass (e).  No result from section (E), no
+post-pin demand-law flank, and no batch-internal lot is used.  The
+\(L_N\)-ambiguity is independent of every citation and survives any alternative
+dependency classification.
 
 ## Lot 3 (bdt§D) — verdict
 
-Not yet filed.
+**refuted-as-stated.**
+
+The best-exponent repair proves the intended equivalent formulation, but the
+frozen section never defines or quantifies that best exponent.  Its own written
+anchored lower bound admits exact choices for which the asserted one-bit
+identity and reverse implication fail.
 
 ## Lot 4 (bdt§E′) — restatement
 
-Not yet filed.
+On the same positive anchor map, now restricted to the gap-one corner so the
+last gap is odd, define the conductor-canonical endpoint
+
+\[
+b_N=[C_N2^{-H_N}]_{3^{D_N}}\in[0,3^{D_N}).
+\]
+
+Section (E′), labeled “proved statement,” asserts the one-way parity criterion:
+if \(b_N\) is even for infinitely many \(N\), then the word has no
+positive-integer realization.  More sharply, for every positive realizer
+\(m_0\), each even index supplies the exact certificate
+
+\[
+m_0+S_N\ge2^{H_N}.
+\]
+
+The reason given is that after the onset
+\(m_0+S_N<2^{H_N}\), the endpoint lies in the canonical conductor strip and
+\(b_N=m_N\); an anchor mantissa \(m_N\) is odd.  The section presents the test
+as sufficient only, reports finite even densities and adaptive finite stress,
+and gives the constant depth-two negative-seed control
+\(b_N=3^{D_N}-1\).
 
 ## Lot 4 (bdt§E′) — checklist
 
-Not yet filed.
+**Canonical modes**
+
+1. **“Almost all” upgraded to “all”: passes.**  The theorem is a pointwise
+   implication at each even index, followed by an infinite-subsequence
+   contradiction.  The measured densities are not used.
+2. **Induction presupposing termination: not applicable.**
+3. **Probabilistic/averaging heuristic: passes.**  Coin-flip language and
+   adaptive densities are explicitly computational evidence; the proof is
+   exact.
+4. **Circular use of a Collatz-equivalent statement: passes.**  Only the finite
+   lifted identity and parity of an anchor mantissa are used.
+5. **Exceptional set dropped: passes.**  The unit condition is
+   \(g_{N-1}\) odd and is automatic at gap one.  The degenerate \(N=0\)
+   residue contributes at most one index and its certificate is harmless.
+6. **2-adic conjugacy misuse: passes.**  The proof is an ordinary integer
+   congruence modulo \(3^{D_N}\), not a shift-to-integer transfer.
+7. **Finite verification overreach: passes for the commissioned one-way
+   result.**  The finite evidence illustrates the exact implication; the
+   general proof is the two-line order argument below.
+8. **Relaxed/averaged convergence substituted for an orbit: passes.**  A
+   hypothetical exact realizer is used, and \(S_N\le B\) is pointwise.
+
+**Named patterns**
+
+1. **Model-class transport instead of entailment: not applicable.**
+2. **Infinite-family uniformity inferred from finite instances: passes.**  No
+   empirical density or family-uniform constant enters the sufficient
+   criterion.
+3. **Consequence sentences: main consequences pass; one scope phrase is
+   under-supported if read strongly.**  The exact threshold \(2^{H_N}\), the
+   onset \(b_N=m_N\), the four reported 0.48–0.52 densities, the constant-word
+   formula, and adaptive densities \(0.3886,0.5891,0.4333\) all reproduced.
+   The words “not necessary,” if read as asserting an infinite word that is
+   non-realizable yet has only finitely many even \(b_N\), are not proved by
+   145 *finite* odd indices.  The commissioned theorem is explicitly the
+   sufficient direction, so this report reads the phrase as “necessity is not
+   claimed”; that stronger converse-negation is not used in the verdict.
+4. **Sequence inventory bounds: passes.**  The inventory is the indices of a
+   gap-one corner word; \(H_{N+1}-H_N=1+d_{N+1}\ge2\) guarantees
+   \(H_N\to\infty\).
+5. **Reproducibility notes: passes for all quantitative statements used.**
+   `main.py` printed eight `ok` rows and `EVIDENCE PASS`;
+   `cv4_parity_criterion.py` printed 59 constant-word indices, six realizable
+   controls, densities \(0.5063,0.4837,0.5188,0.4912\), 145 odd finite
+   controls, and `ALL PASS`; `r3_criterion_stress.py` printed the adaptive
+   densities and `RESULT ALL PASS`.  JSON read-back confirmed that the NT guard
+   forced 215 of 300 letter choices.
+6. **Verdict spelling: satisfied in the verdict section.**
+7. **Certified-bracket loud failure: not applicable.**
+8. **Decoration leg: verifier legs pass; author converse mutation is
+   narrowly scoped.**  The author “145 odd indices” mutation refutes the false
+   *pointwise* converse “odd \(b_N\) implies realization,” but it does not
+   refute necessity of the infinite condition.  The verifier supplies genuine
+   failing inputs for both the parity trigger and the exact certificate
+   threshold.
+
+**Pointed-elsewhere disciplines**
+
+- **Dedupe before testing:** not applicable; the density tables are descriptive
+  exact counts, not a significance claim over merged orbits.
+- **Evidence tests its own clauses:** the one-way theorem has realizable
+  controls and two-sided verifier mutations.  No evidence leg is treated as a
+  proof of the infinite quantifier.
 
 ## Lot 4 (bdt§E′) — weakest steps
 
-Not yet filed.
+1. **Onset equality.**  For a positive realization, the exact lift gives
+
+   \[
+   Q_Nm_N=P_Nm_0+C_N,\qquad
+   m_N=\frac{P_N}{Q_N}(m_0+S_N).
+   \]
+
+   Also \(Q_Nb_N\equiv C_N\pmod{P_N}\), hence
+   \(b_N\equiv m_N\pmod{P_N}\).  If
+   \(m_0+S_N<Q_N\), then \(0<m_N<P_N\); both \(b_N\) and \(m_N\) are the same
+   canonical representative, so \(b_N=m_N\), which is odd.
+
+2. **Per-index certificate.**  Taking the contrapositive of the preceding
+   implication, an even \(b_N\) rules out
+   \(m_0+S_N<Q_N\).  Therefore
+
+   \[
+   b_N\ \text{even}\quad\Longrightarrow\quad
+   m_0+S_N\ge Q_N=2^{H_N}.
+   \]
+
+   The weak inequality is sharp; equality is not accidentally discarded.
+
+3. **Infinite sufficiency.**  On the hypothesis class,
+   \(S_N\le B<\infty\) and \(H_N\to\infty\).  A fixed positive integer
+   \(m_0\) would therefore satisfy \(m_0+B\ge2^{H_N}\) at every even index.
+   This is impossible along infinitely many such indices.  Hence no positive
+   realizer exists.
 
 ## Lot 4 (bdt§E′) — strongest attack
 
-Not yet filed.
+The attack targeted the parity sign, the onset index, and the exact power of
+two in the certificate.  The smallest strengthened-bound witness is
+
+\[
+d_0=1,\quad g_0=1,\quad d_1=2,\qquad
+(D_1,H_1,C_1,P_1,Q_1)=(1,3,1,3,8).
+\]
+
+Repeated modular halving gives \(b_1=2\), even.  The positive seed \(m_0=13\)
+realizes this hop and has endpoint \(m_1=5\), since
+
+\[
+8\cdot5=3\cdot13+1.
+\]
+
+Its certificate is
+
+\[
+m_0+S_1=13+\frac13=\frac{40}{3}\ge8,
+\]
+
+but \(40/3<16\).  Thus \(2^{H_N}\) is the correct threshold and replacing it
+by \(2^{H_N+1}\) fails.  On the opposite side,
+\((D,H,C,P,Q,b,m_0,m_1)=(1,2,1,3,4,1,1,1)\) is the realized \(d=g=1\)
+control, with
+
+\[
+m_0+S_1=\frac43<4.
+\]
+
+Flipping the trigger from even to odd would therefore produce a false
+certificate immediately.
+
+The independent harness is structurally disjoint from the author code.  It
+enumerates 2,048 depth words terminal-first, constructs each carry from the
+closed sum rather than the recurrence, obtains \(b_N\) by repeated modular
+halving rather than `pow(...,-1,...)`, and generates possible realizers
+backwards from endpoint lifts \(m_N=b_N+kP_N\).  It then reconstructs every
+intermediate endpoint from closed prefix states and requires it to be a
+positive odd integer.  The printed result was 20,480 states, 40,960 positive
+odd endpoint lifts, and 19,770 even-\(b_N\) certificates; the odd-trigger and
+\(2^{H+1}\)-threshold mutations fired 10,595 and 9,885 times, respectively.
+The exact rerun command is in the Harness index.
+
+Frozen author reruns:
+
+```sh
+timeout 600s python3 main.py
+timeout 600s python3 cv4_parity_criterion.py
+timeout 600s python3 r3_criterion_stress.py
+```
+
+printed their complete tables and pass sentinels.  As a separate attempt to
+falsify the section's loose “not necessary” phrase, an exact bounded search
+enumerated every periodic gap-one depth word of period at most 12 and tested
+400 indices; it found no supercritical word whose \(b_N\) tail was all odd
+after index 200.  This is finite negative evidence only and is not used to
+upgrade the one-way theorem.
 
 ## Lot 4 (bdt§E′) — dependency check
 
-Not yet filed.
+The proof consumes only the recurrences and definitions in Conventions, the
+least-residue definition of \(b_N\), and the hypothesis that the positive carry
+series is bounded on the stated class.  Section (E)'s mod-\(\le8\) branch
+criterion is not used.  The links to L596 and L557 occur in section (E), outside
+this lot; L568 merely supplies corpus vocabulary elsewhere on the page.  Thus
+there is no consumed claim row, no batch-internal dependency, and (e) passes.
+The parent-ledger changes involving L583/L584 do not touch this proof.
 
 ## Lot 4 (bdt§E′) — verdict
 
-Not yet filed.
+**refutation-failed.**
+
+The sufficient parity criterion, onset, and exact per-index certificate
+survived the strongest algebraic, boundary, mutation, and disjoint-reproduction
+attacks.  The phrase “not necessary” should be rewritten as “not claimed
+necessary” unless an infinite counterexample to the converse is supplied; that
+scope-language issue does not weaken the commissioned one-way result.
 
 ## Lot 5 (L571-record) — restatement
 

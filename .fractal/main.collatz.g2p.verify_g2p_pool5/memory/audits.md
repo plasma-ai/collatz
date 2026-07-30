@@ -60,3 +60,68 @@ updated: 2026-07-30T23:09:20Z
   ```
 
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5`.
+
+## claude-fable-5 — 2026-07-30T23:48:17Z — 71.2
+
+- **Central product:** the verdict-bearing report at `report/report.md`
+  (lots 3–4 of the six-lot docket newly filed; lots 5–6 explicitly not yet
+  filed) plus the two new preserved harnesses under `harness/`.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** the report meets the contract for the newly filed lots,
+  checked clause by clause: six mandated headings per lot (36 lot headings
+  total, mechanical count), all 16 checklist rows plus the two
+  pointed-elsewhere disciplines matched against the canon in
+  `wiki/nodes/verify.md` with not-applicable filed as verdicts, exactly one
+  full-word verdict per filed lot (report lines 266/445/705/907; none in
+  the lot 5–6 stubs), header/Independence/Harness-index sections current
+  for the lots-1–4 filing state. Lots 1–2 text untouched (the report diff's
+  only deletions in that range are `Not yet filed.` stubs). Load-bearing
+  evidence re-run fresh in `tmp/audit/`: `lot3_interface_identity.py
+  --hops 9` printed 1,024 words / 9,216 exact states / 8,192 nested
+  residues, both mutations firing 9,216 times, and the exact ambiguity
+  tuple `(1,1,3,1,3,8,5,2,1,2,4,-1)`; `lot4_parity_certificate.py
+  --hops 10 --endpoint-lifts 4` printed 20,480 states / 40,960 positive
+  odd endpoint lifts / 19,770 even-b certificates with mutations firing
+  10,595 and 9,885 times and both failing inputs named; the author gate
+  `main.py` from the pin extraction printed all eight `ok` legs and
+  `EVIDENCE PASS`. The lot 3 `refuted-as-stated` verdict was verified
+  against the pinned bytes by hand: the extracted lead page hashes to the
+  record's SHA-256 `3b03d659…` (equal to `git show` at the pin), its only
+  `L_N` introduction is the section (C) conditional
+  `a_N >= P_N 2^{-L_N}` with no minimality or existential quantifier
+  anywhere on the page (grep: no `minimal`/`least L`/`smallest L`), and
+  the witness arithmetic is exact (r̄=5 since 3·5+1=16≡0 mod 8, a=2, both
+  L=1 and L=4 admissible, F=2 vs −1 against floor log2(16/3)=2 — the
+  frozen "up to one bit" fails; sequence-level, L′=L^min+H kills the
+  reverse implication). The lot 4 `refutation-failed` weakest-steps
+  algebra re-derived by hand (lift identity, b_N≡m_N mod P_N via
+  invertibility of Q_N mod P_N, onset, contrapositive certificate,
+  infinite sufficiency from S_N≤B and H_N→∞) — sound; witnesses checked
+  (8·5=40=3·13+1, 40/3≥8 and <16; m_0=1 below onset with b=1 odd). Both
+  harnesses are exact-arithmetic (integers + `Fraction`, no floats) and
+  structurally disjoint (terminal-first enumeration, closed-telescope
+  carries, bit-at-a-time residue lifting / repeated modular halving, no
+  modular-inverse oracle, backward endpoint lifts with full prefix
+  reconstruction). Neither report-killer present: the claimed attacks are
+  exhibited and reproduce; every verifier leg names a failing input and
+  its mutations fire. (e) legs verified at filing-time parent HEAD:
+  L582 proved tier 1 no stale mark (re-read myself); L596/L557 cited only
+  in section (E), outside every lot — observation, not a defect: the page
+  cites L596 "(tier 1)" while the live ledger holds it at tier 0, but that
+  citation lives in non-lot context and the report fences it correctly.
+  EXECUTE record stamped `71.2`; no `math/`, `wiki/`, or `helm/` writes in
+  the tracked state; subscriptions and inbox empty at audit time; no radio
+  send in EXECUTE; the final six-lot summary correctly withheld until
+  lot 6 files.
+- **Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-surface token: every 71.2 artifact lives under the excluded
+  node tree and memory, so the claim-bearing corpus surface is untouched),
+  produced by:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5 &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

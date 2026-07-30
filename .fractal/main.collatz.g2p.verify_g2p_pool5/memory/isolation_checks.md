@@ -33,3 +33,12 @@ standing outward-merge exception is an isolation breach.
   body or feed has been read; only a parent KILL/STOP directive may break the
   seal.
 - **Seed.** `grep -rn '{{' steps/` prints no unresolved template token.
+
+## Current re-check
+
+All four checks remain green: before the current seed artifacts were authored,
+the worktree was committed-clean; there is no `MERGE_HEAD` or merge commit on
+the branch; the merge-base is
+`1ae4838ccfa078a325330a765e663cd1e7a69eb1`, identical to the sanctioned
+re-based record; the pin resolves and the `tmp/pin_8ee55f15/` extraction is on
+disk; subscriptions are empty; the inbox has no messages or UUIDs.

@@ -23,17 +23,23 @@ The report of record is `report/report.md`; preserved independent code is under
   lifted endpoint \(-1\) is not the least residue \(2\).  Adding \(C>0\), or
   spelling the strip \(0<s_i<P\), repairs this boundary; all intended corner
   identities survived backward-generated checking.
+- Lot 3, lead section (D): the displayed interface is false as written because
+  \(L_N\) is constrained only by \(a_N\ge P_N2^{-L_N}\) and is never defined
+  to be minimal.  At the live macro prefix
+  \((P,Q,C,\bar r,a)=(3,8,1,5,2)\), both \(L=1\) and \(L=4\) are admissible
+  but their \(F=H-L\) values differ by three bits.
+  Defining \(L_N=L_N^{\min}\), or stating an existential admissible-\(L\)
+  theorem, repairs the result; the repaired floor-log and nested-residue
+  equivalences survived terminal-first bit lifting.
+- Lot 4, lead section (E′): the one-way sufficient parity criterion survives.
+  For any positive realizer, even \(b_N\) forces
+  \(m_0+S_N\ge2^{H_N}\); bounded \(S_N\) makes infinitely many such indices
+  impossible.  Backward endpoint generation checked the exact onset and
+  threshold.  The section's words “not necessary” have no supplied infinite
+  converse counterexample and should be read as “not claimed necessary.”
 
 ## Open docket
 
-- Lot 3, section (D): adjudicate whether the selected anchored exponent
-  \(F_N=H_N-L_N\) is genuinely defined at the claimed strength and whether
-  “up to one bit” supports all three convergence equivalences.  Attack
-  \(r_N=0\), bounded/nonconvergent \(S_N\), choice of \(L_N\), and the imported
-  realization equivalence.
-- Lot 4, section (E′): adjudicate the sufficient parity criterion only.
-  Re-derive the onset \(b_N=m_N\) and the per-even-index certificate
-  \(m_0+S_N\ge2^{H_N}\); do not consume section (E)'s mod-8 branch result.
 - Lot 5, L571 grading record: audit adoption completeness, exact fence,
   preserved harness rerun, grader attribution, and claimed structural
   disjointness; do not re-audit L571 mathematics.
@@ -44,4 +50,3 @@ The report of record is `report/report.md`; preserved independent code is under
 The inbox and subscription tables are empty.  The current parent-side live
 ledger carries L568 proved tier 0, L571 proved tier 1, and L302 proved/stale
 tier 0.
-
