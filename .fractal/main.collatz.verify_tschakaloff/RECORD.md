@@ -10,9 +10,14 @@
   `REPORT.md`, “Structurally disjoint reproduction leg”.
 - Frozen-evidence reruns and per-leg failing inputs: `REPORT.md`, “Named
   check 6 — frozen evidence, printed outputs, and failing inputs”.
-- Attached report audit: `memory/audits.md`, entry
+- Execute-side self-check (detached seat, recorded before the attached
+  audit ran): `memory/audits.md`, entry
   “claude-fable-5 — 2026-07-30T14:22:28Z — 52.1”. Its fresh artifacts are
   under `tmp/audit/`.
+- Attached report audit: `memory/audits.md`, entry
+  “claude-fable-5 — 2026-07-30T14:34:07Z — 52.1 (attached AUDIT seat)”,
+  verdict SURVIVED; its fresh reruns are under `tmp/audit/` (including
+  `keeper_fresh.stdout`).
 
 The report is contract-complete through parts (a)–(e) and Independence. The
 attached audit did not refute it. The final math-wiki, reference, ledger,
