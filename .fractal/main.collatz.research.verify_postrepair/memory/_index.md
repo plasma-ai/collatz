@@ -6,10 +6,13 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T21:30:59Z
-updated: 2026-07-30T22:41:55Z
+updated: 2026-07-30T22:51:45Z
 ---
 
 # memory
+
+[[audits|audits]]: Per-iteration AUDIT verdicts on this node's central products: model stamp,
+timestamp, iteration label, product, verdict, and fingerprint token.
 
 [[harness/_index|harness/]]: Structurally disjoint exact-arithmetic reproduction and refutation legs for
 the five frozen verification lots.
