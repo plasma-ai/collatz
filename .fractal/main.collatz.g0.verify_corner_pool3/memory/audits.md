@@ -4,7 +4,7 @@ desc: Attached-audit verdict ledger for the verifier's report and harness.
 tags: []
 sources: []
 created: 2026-07-30T06:50:24Z
-updated: 2026-07-30T09:36:35Z
+updated: 2026-07-30T10:58:21Z
 ---
 
 # audits
@@ -329,3 +329,68 @@ updated: 2026-07-30T09:36:35Z
   extension — plus the untracked `harness/` files and the 40.4 plan's
   absence from the hash via the node-tree exclusion; memory and the node
   tree excluded).
+
+- **Claude Fable 5 (claude-fable-5), attached AUDIT.** 2026-07-30T10:58:21Z.
+  Iteration `40.7`. Central product: the completion-of-record pass over
+  the settled 4/4 docket — `tmp/execute/RECORD.md` (first line `40.7`),
+  the fresh read-only readouts under
+  `tmp/execute/artifacts/completion_40_7/`, the adopted 40.6 smoke, and
+  the committed-but-previously-unaudited 40.6 independence extension in
+  `report/report.md`. Verdict: **SURVIVED** (not refuted by this pass;
+  no tier asserted). Grounds, each from THIS seat's own fresh command
+  output under `tmp/audit/40_7/`:
+  (1) The two plan-authorized read-only dispatchers re-ran fresh here:
+  `structural_sweep.py --root .` printed all six checks PASS over 12
+  tracked report/harness files with zero machine-local-path hits and the
+  terminal line `STRUCTURAL SWEEP PASS`;
+  `read_harness_smoke.py --artifact-dir …/completion` printed 13
+  summaries, every `exit_statuses=['0']`, `zero=13`, `nonzero=0`,
+  all three master predicates True, terminal
+  `HARNESS SMOKE READOUT PASS`; the preserved master summary carries
+  `ALL STATED HARNESS COMMANDS PASS` (grep count 1).
+  (2) Byte-identity, read fresh at this seat:
+  `git diff --stat a5d9c478..HEAD -- report harness` printed EMPTY, and
+  `git diff --stat f205b0d6..HEAD -- report harness` printed only
+  `report/report.md | 55 +` — so the smoke adopted from 40.6 executed
+  against bytes identical to HEAD, and no verdict text moved.
+  (3) Provenance honesty: the record states plainly that the 13-command
+  smoke was last EXECUTED at 40.6 and is adopted at 40.7 solely on the
+  byte-identity above — adoption with provenance, no fresh-run claim; no
+  `harness/**` or `run_harness_smoke.py` command ran this iteration
+  (fence held; the 40.5/40.6 seat deaths were both mid-smoke-rerun, and
+  the 40.7 plan bounds this seat to disk-grounded checks).
+  (4) Fidelity spot-read of the 40.6 extension
+  (`git diff f205b0d6..a5d9c478 -- report/report.md`) against
+  `memory/isolation.md` §40.5–40.6: both literal hashes
+  (`cc80536b…`, `f205b0d6…`), the one-way direction check (parent tip
+  `2ee77c2b` contains `f205b0d6`; empty report/harness name-status),
+  the priority-8 radio id `82E0ED65`, and the
+  verdicts-predate-the-move statement are all present and match the
+  ledger; no machine-local paths; no tier motion language.
+  (5) The archived predecessor record's first line reads `40.6`
+  (`tmp/execute/prev/20260730T105145Z/RECORD.md`); the record's
+  delivered-versus-open close names all four rows refuted-as-stated at
+  pre-adjudication standing with nothing open.
+  Scope: this entry CLOSES the 40.4-declared settled-text audit gate
+  (same report bytes; the only later change is the independence extension
+  spot-read above) and covers that extension. The per-claim report
+  audits stand at their own 40.1–40.4 SURVIVED entries with their fresh
+  load-bearing re-runs; no claim row changed this iteration, so none was
+  re-litigated. COMMIT may proceed to the completion sequence.
+
+- **Fingerprint for the 40.7 entry (audited-state token), recorded after
+  all its writes:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the
+  empty-input hash, correct here because the whole claim-bearing surface
+  (report and harness) is already committed and no untracked project file
+  exists outside the excluded node tree. Produced by exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR` set to this node's tree (repo-relative:
+  `.fractal/main.collatz.g0.verify_corner_pool3`), so the hashed surface
+  excludes node memory and the node tree per the AUDIT profile.
