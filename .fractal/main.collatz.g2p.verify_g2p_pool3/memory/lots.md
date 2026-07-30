@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:28:21Z
-updated: 2026-07-30T13:19:29Z
+updated: 2026-07-30T14:10:45Z
 ---
 
 # lots
@@ -62,6 +62,38 @@ occurrence **start bound**: adding the target length twice can leave the
 central theorem true while making its measured consequence and evidence
 coverage false.
 
+## L581
+
+The pinned L581 row carries a **refuted-as-stated** verifier outcome, although
+its main cofinally-tame escape theorem survived. With
+\(J=\{j:w_j=1,\ A(j)\le2^W\}\), the cases “nonconvergent,” “positive limit,”
+and “zero limit” are exhaustive. The first two cases and the infinite
+new-band case force growing counts directly. In the remaining case,
+L326(iii) and L325(c) make \(A\) cofinally high; factor-two crossings back to
+the cofinal tame set contradict a finite new band. Correct
+\(S\ge\nu/3\), strict when \(\nu>0\), is enough to finish.
+
+The row whole fails on three surfaces:
+
+1. Its batch-internal effective corollary consumes L584. Lot 2 did not pass
+   as a row whole, so the verify contract's row-as-unit dependency reading
+   fails (e), although L584 Theorem C's narrower fixed-phase core survived.
+2. For the stated unshifted mechanical word,
+   \(A(N)=3^{-\{N/\log_2 3\}}<A(0)=1\) for every \(N>0\). Thus an all-time
+   record inventory has no positive record. A positive-time inventory does
+   have infinitely many records, but the card does not name it; the author
+   executable silently shifts to the first `11` instead.
+3. The proof's unqualified \(S>\nu/3\) fails when \(\nu=S=0\), and the
+   evidence's “exact” B3 leg converts masses to floats and infers
+   “unbounded” from 14 records below a hard cap of 4096.
+
+The preserved independent legs are under `harness/lot3_l581/`. Leg A solves
+whole parity cylinders by one modular inverse and sweeps 32,768 Gray-code
+words; Leg B audits the L325/L326 clock interface on genuine orbit prefixes
+with a rational exponential certificate; Leg C uses an incremental exact
+power race and compares the unshifted, positive-time, and shifted record
+inventories.
+
 ## Reusable attacks
 
 - Whenever a price is stated for a scaled member, distinguish the parameter
@@ -76,3 +108,10 @@ coverage false.
 - When a universal phase-minimum statement cites an initial-power theorem,
   require the explicit translation from exact periodicity to the claimed
   Hamming endpoint; finite exhaustive phase sweeps do not supply it.
+- For any “record-high” argument, inventory the base index explicitly.
+  Excluding \(A(0)\), shifting the word, and changing the intercept are three
+  different statements even if all produce finite records.
+- A finite growth threshold cannot verify unboundedness. Require either a
+  quantified recurrence/Diophantine argument or a machine-checkable finite
+  reduction; also inspect whether claimed exact arithmetic is converted to
+  float at the verdict predicate.

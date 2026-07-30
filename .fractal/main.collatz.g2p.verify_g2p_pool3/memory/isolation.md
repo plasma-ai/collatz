@@ -48,3 +48,25 @@ across-iteration record backing the report's Independence section.
 **Inbox seal**: `fractal radio messages` shows 0 unread, 0 total — no
 message UUIDs to log at iteration 1. Seal holds; sole exception remains a
 KILL/STOP from `main.collatz.g2p`.
+
+## Iteration 3 (PREPARE, 2026-07-30T13:38Z)
+
+1. **Committed-clean / no-merge**: `git status --porcelain` prints nothing
+   (fully clean — the node seed is now committed per iterations 46.1/46.2).
+   No `.git/MERGE_HEAD`. `git log --merges main.collatz.g2p..HEAD` prints
+   nothing.
+2. **Merge-base**: `git merge-base HEAD main.collatz.g2p` =
+   `bfee10d38d829b5326df0e757213070aea9bde8d` — literal-hash identical to
+   the iteration-1 record. Base unmoved.
+3. **Seed pins**: `git cat-file -e` resolves both
+   `bfee10d38d829b5326df0e757213070aea9bde8d` (mission pin, artifact of
+   record) and `f372071c8d662b6387106d16d5453362d52dcf81` (stale template
+   fill, ancestor — resolution recorded at iteration 1 stands). All lot
+   reads continue via `git show bfee10d38d82:<path>` — committed bytes only.
+4. **Subscription table EMPTY**: `fractal radio subs` prints the header row
+   only.
+
+**Inbox seal**: `fractal radio messages` shows 0 unread, 0 total — no
+message UUIDs to log at iteration 3. Seal holds.
+
+**Seed integrity**: `grep -rn '{{' steps/` prints nothing (exit 1).

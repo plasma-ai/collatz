@@ -117,3 +117,84 @@ updated: 2026-07-30T12:35:40Z
   belt-and-braces (EXECUTE's own fresh run printed all four author legs
   PASS); the verdict rides the independent legs and documentary findings
   above, all reproduced.
+
+## Claude (Fable 5) — 2026-07-30T14:21:11Z — 46.3
+
+- **Central product:** `REPORT.md` Lot 3 (L581) verdict-bearing sections —
+  verdict `refuted-as-stated` on an (e) batch-dependency failure plus three
+  independent statement/evidence defects, with the narrower main escape
+  theorem explicitly preserved as surviving — plus the baseline wrapper and
+  three independent legs under `harness/lot3_l581/`.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified".
+- **Reason:** Contract-complete against `wiki/nodes/verify.md`, checked
+  clause by clause: (a) faithful own-words restatement carrying every fence
+  (W→W+1 load-bearing in case 1b and not claimed optimal; divergence
+  consumed only through L326(iii); no H2 cap, no width optimality, no twin,
+  no L528 advance); (b) all 16 checklist rows verdicted (8 canonical modes +
+  8 named patterns) with the two adjacent disciplines' findings filed
+  outside the rows where they bite; (c) weakest steps genuinely re-derived —
+  this seat independently re-derived and confirmed the crossing lemma's
+  lastness argument, the case-1b algebra ((3/2)(L−ε) > L+ε iff ε < L/5 at
+  ε=L/10; (3/2)a_i ≤ (3/2)2^W < 2^{W+1}), the record-inventory identity
+  (O(N)=⌊Nβ⌋ so A(N)=3^{−{Nβ}}<1=A(0) for all N≥1), and the S≥ν/3 repair;
+  (d) strongest attack exhibited, not asserted — every claimed defect has a
+  printed exhibit; (e) fresh sanctioned read reproduced at this seat (parent
+  tip 409cdd53 unchanged; L325/L326/L362 tier 1, L584 tier 0, zero
+  `standing: stale`), the batch-internal rule quoted matching verify.md
+  verbatim ("satisfies (e) if and only if the cited claim itself passes in
+  that report" — Lot 2 filed refuted-as-stated, so the corollary's L584
+  citation fails (e) on the row-as-unit reading), and the dual clause-local
+  reading filed precisely (Theorem C's fixed-phase core survived Lot 2; the
+  main escape theorem consumes no L584 at all).
+  All four verdict-bearing defects re-verified from primary artifacts here:
+  (1) the (e) failure follows mechanically from Lot 2's filed verdict plus
+  the contract's batch rule, both re-read at this seat; (2) the
+  record-inventory witness re-derived BY HAND (above) and reproduced by a
+  fresh leg-C run; the silent shift confirmed in frozen `main.py` bytes
+  (`start = next(... w_full[i]==1 and w_full[i+1]==1)`, "shift {start}"
+  printed, `best = Fraction(0)`); (3) the evidence-contract defect confirmed
+  in frozen bytes: `S_at_records.append((N, float(S)))` feeding the
+  finite-threshold `growth` predicate (≥10 records, last > 10× fifth,
+  last > 30) labeled "S grows unboundedly", against the evidence index's
+  "Exact int/Fraction arithmetic" promise; (4) the proof's unqualified
+  `S(N) > nu(N)/3` confirmed in frozen `_proof.md` with the empty-sum
+  counterexample (ν=S=0) — correctly filed as real but repairable, not the
+  verdict carrier.
+  Fresh reruns at this seat from the README's exact commands, judged on
+  printed output: author baseline (`OVERALL PASS` both legs, all 15 + 4
+  labels), leg A (`ALL CORE CHECKS PASS`: 32768 Gray-code words, 491520
+  endpoints, 169380 crossings W=0..2, 641450 tame exits, 512 epsilon checks;
+  the ν=S=0 refutation witness and the erase-W+1 mutation FAIL printed
+  live), leg B (`ALL INTERFACE CHECKS PASS`: 331 exact L325(c) equalities,
+  326 certified L326(iii) argmax instances via the rational
+  e^{1/3} > 55824497/40000000 certificate; off-by-one clock mutation FAIL
+  printed), leg C (`ALL MECHANICAL CHECKS PASS`: 257 power-race
+  cross-checks, both inventories through 16384 letters, the unshifted
+  record-inventory refutation witness printed, B_safe = 8/68/491/24738 at
+  four rungs; no finite horizon labeled an unboundedness proof). Every
+  printed count matches the report.
+  Report-killer hunt: no claimed attack lacks its exhibit; no leg passes
+  independently of what it checks (each prints a named failing witness or
+  mutation inside its own fresh output); leg A verified structurally
+  disjoint from author code by mechanism inspection (global affine
+  congruence solve `pow(3**ones, -1, modulus)` + Gray-code enumeration vs
+  the author's incremental bit lift). Lots 1–2 verdict-bearing sections
+  byte-untouched (diff hunks confined to the header's lot-3 additions, the
+  Independence repair, and the Harness index); the 46.2-parked stale
+  Independence sentence is repaired as planned; PENDING confined to lot 4
+  stubs; exactly one verdict word per filed lot, spelled in full (lines
+  433/709/961). Memory (`lots.md`, `state.md`) updated and consistent with
+  the filing. No `math/`/`wiki/`/`helm/` path changed. Inbox 0 total at
+  this seat (seal holds, no UUIDs to log); subscriptions empty.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  hash — the entire claim-bearing surface lives under the node tree, which
+  the token excludes by design; the corpus surface is untouched). Exact
+  command run, from the worktree root with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
