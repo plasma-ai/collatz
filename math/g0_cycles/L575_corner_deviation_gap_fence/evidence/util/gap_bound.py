@@ -1,4 +1,4 @@
-"""2.1  The deviation-gap bound, and the vacuity it forces.
+"""The deviation-gap bound, and the vacuity it forces.
 
 A corner-cell candidate's word is its own orbit's letter sequence, so the
 POSITIONS of its deviations are constrained by the SIZES of its orbit elements.
@@ -160,17 +160,29 @@ check("2c  s_1 = v_2(n+1) <= 74 because n <= X* < 2^74",
       XSTAR < 2 ** 74 and (XSTAR + 1).bit_length() <= 74)
 
 # ------------------------------------------------------------------ 3  vacuity
-check("3a  Theorem G needs s_2 >= 150 but a candidate with s_1 <= 26 has"
-      " s_2 <= 114: VACUOUS on the candidate set", P2 > 114,
-      f"margin = {P2 - 114} levels ~ 2^{P2-114} in element size")
-check("3b  the vacuity persists at the tested edge: caps[26] < 150, and"
+# Exact G2 first-term threshold: 2 q^s < 1/(100T) iff 200 T 2^s < 3^s.
+# The certified floor brackets show that the threshold is exactly 139; P2=150
+# is the stronger uniform 90-term staircase threshold, not a necessity.
+EXACT_G2_S2_MIN = 139
+exact_g2_threshold = (
+    200 * FLOOR_T * 2**138 >= 3**138
+    and 200 * (FLOOR_T + 1) * 2**139 < 3**139
+)
+check("3a  exact Theorem-G (G2) forces s_2 >= 139 but a candidate with"
+      " s_1 <= 26 has s_2 <= 114: VACUOUS on the candidate set",
+      exact_g2_threshold and EXACT_G2_S2_MIN > 114,
+      f"exact margin = {EXACT_G2_S2_MIN - 114} levels;"
+      f" uniform staircase P_2 = {P2}")
+check("3b  the vacuity persists at the tested edge: caps[26] < 139, and"
       " t = 27 already sinks the single-level base below F + 2^58",
-      caps[TG_TMAX] < P2 and Fraction(2, 3) ** 27 * (FLOOR_T + 1) < 2 ** 58,
+      caps[TG_TMAX] < EXACT_G2_S2_MIN
+      and Fraction(2, 3) ** 27 * (FLOOR_T + 1) < 2 ** 58,
       "raising t past 26 puts the single-level base below F + 2^58")
-check("3c  to reach the band s_2 in [150,190] a candidate needs s_1 >= 49,"
-      " which Theorem G's liveness cap forbids",
-      min(t for t in caps if caps[t] >= P2) == 49,
-      f"least t with s_2 cap >= 150 is {min(t for t in caps if caps[t] >= P2)}")
+check("3c  even the exact band s_2 >= 139 needs s_1 >= 42 under the general"
+      " cap, which Theorem G's t <= 26 liveness hypothesis forbids",
+      min(t for t in caps if caps[t] >= EXACT_G2_S2_MIN) == 42,
+      f"least t with s_2 cap >= 139 is "
+      f"{min(t for t in caps if caps[t] >= EXACT_G2_S2_MIN)}")
 
 # --------------------------------------------------- 4  what actually survives
 rel = 0

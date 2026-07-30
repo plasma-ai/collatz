@@ -66,8 +66,9 @@ statement: |
   the corner window's live population. CANDIDATE-FENCE CONTEXT:
   under L575's repaired cell hypothesis v_2(n+1)<A, satisfied by
   every corner application because n+1<2^74<2^A, Theorem G's depth-1
-  family is candidate-vacuous (s_2>=150 versus the repaired cap
-  s_2<=114); Corollary G2 includes fence-allowed patterns.
+  family is candidate-vacuous (exact (G2) forces s_2>=139 versus
+  the repaired cap s_2<=114; the uniform sufficient staircase starts
+  at P_2=150); Corollary G2 includes fence-allowed patterns.
   COMPOSITION:
   reading the exclusion against a hypothetical 92-cycle pinned to
   this cell imports L229's hypotheses verbatim -- conditional on,
@@ -81,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T00:28:36Z
+updated: 2026-07-30T01:15:47Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate
@@ -129,8 +130,9 @@ its clauses:
 2. **Theorem G is provably vacuous on the candidate set
    ([[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired L575]]);
    Corollary G2 is not fence-vacuous.** A corner candidate with
-   s_1 <= 26 has s_2 <= 114, while Theorem G requires
-   s_2 >= P_2 = 150 -- a 36-level gap (~2^36 in element size), and
+   s_1 <= 26 has s_2 <= 114, while Theorem G's exact (G2) forces
+   s_2 >= 139 -- a 25-level gap; the uniform sufficient staircase
+   starts at P_2 = 150, a 36-level margin. The obstruction is
    structural: raising t past 26 drops the single-level base below
    F + 2^58, so the liveness cap and the staircase cannot both move;
    reaching s_2 in [150, 190] needs s_1 >= 49. Corollary G2's
@@ -162,7 +164,9 @@ tested: 9654 live-tested pairs and 741 nonlive-tested pairs, with no
 undecided pair. The predecessor witness (28,400) is an executed
 nonlive regression. The census leg now exits nonzero on any mismatch;
 an expected-count mutation is an executed failure probe. The
-candidate-vacuity discussion consumes only the repaired L575.
+candidate-vacuity sentence uses the exact (G2) threshold s_2>=139 and
+distinguishes it from the sufficient staircase value P_2=150; it
+consumes only the repaired L575.
 Independent adversarial audit of this restated whole is the open act;
 no independent tier is asserted.
 
@@ -178,7 +182,9 @@ no independent tier is asserted.
 - [x] REPAIR: Corollary G2 is scoped to the necessary outer box with
   liveness as an exact tested predicate; the 9654/741 census and
   (28,400) regression are exit-determining, the census leg fails on
-  mutation, and the Theorem-G check count is corrected to 24.
+  mutation, the Theorem-G check count is corrected to 24, and the
+  candidate-fence clause distinguishes the exact threshold s_2>=139
+  from the sufficient staircase value P_2=150.
 - [ ] Independent adversarial audit of the restated whole.
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's

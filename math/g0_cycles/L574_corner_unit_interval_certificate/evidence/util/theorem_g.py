@@ -1,4 +1,4 @@
-"""2.1  Evidence for the unit-interval (base-floor) certificate at the corner cell.
+"""Evidence for the unit-interval (base-floor) certificate at the corner cell.
 
 Exact arithmetic only: certified
 integer sandwiches for ln 2, ln 3, T; exact rationals elsewhere; no floating
@@ -172,11 +172,19 @@ def threshold(i, budget_terms=9000):
 
 
 Pth = {i: threshold(i) for i in range(2, NBLOCK + 1)}
-check("3a  the threshold staircase P_i is finite and nondecreasing, P_2 = 150,"
-      " P_91 = 302",
-      all(Pth[i] <= Pth[i + 1] for i in range(2, NBLOCK))
+# Exact G2 first-term threshold: 2 q^s < 1/(100T) iff 200 T 2^s < 3^s.
+# The floor sandwich proves s=138 impossible and admits the J=2 case at 139.
+exact_g2_s2_threshold = (
+    200 * fT * 2**138 >= 3**138
+    and 200 * (fT + 1) * 2**139 < 3**139
+)
+check("3a  exact (G2) forces s_2>=139; the sufficient staircase is finite and"
+      " nondecreasing with P_2=150/P_91=302",
+      exact_g2_s2_threshold
+      and all(Pth[i] <= Pth[i + 1] for i in range(2, NBLOCK))
       and (Pth[2], Pth[NBLOCK]) == (150, 302),
-      f"P_2 = {Pth[2]}, P_46 = {Pth[46]}, P_91 = {Pth[NBLOCK]}")
+      f"exact threshold = 139; P_2 = {Pth[2]}, P_46 = {Pth[46]},"
+      f" P_91 = {Pth[NBLOCK]}")
 check("3b  each threshold certifies 9000 * 2^(i-1) q^(P_i) * T < 1 exactly",
       all(9000 * 2 ** (i - 1) * 2 ** Pth[i] * (fT + 1) < 3 ** Pth[i]
           for i in Pth))

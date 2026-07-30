@@ -33,7 +33,12 @@ REPAIR boxes checked, the independent audit the open act on each Roadmap:
   over the outer box t <= 28, t' <= 400 with liveness a tested predicate:
   9654 live-tested / 741 nonlive-tested / 0 undecided; (28,400)
   nonlive-tested regressed; census leg FAILS on mismatch (mutation-proven
-  exit 1); staircase rule displayed in the statement; evidence ~4 s.
+  exit 1); staircase rule displayed in the statement; evidence ~4 s. The
+  candidate-fence clause distinguishes the exact (G2) necessity s_2 >= 139
+  from the sufficient staircase value P_2 = 150 (the original "needs
+  s_2 >= 150" was a false necessity — a J=2, s_2=139 word satisfies every
+  Theorem-G hypothesis at the cell; vacuity survives via L575's cap
+  s_2 <= 114 < 139); checks 3a/3c carry the exact threshold, counts 24+20.
 
 Gates green after filing: `tools ledger` + `--check`, `tools reflint`,
 `wiki update`/`wiki lint --path math`, node test.sh/lint.sh. Ledger rows
@@ -48,42 +53,68 @@ ids-immutable/status-mobile law, the proof/refutation coexistence clause,
 the stale-standing machinery, the cards' own in-place language, orders §10.
 **Earmarks L589/L590 returned unspent.**
 
-## Finish blocked: inherited display-gate offenders (verified, escalated)
+## Finish blocked: ONE inherited display-gate offender (verified)
 
 The mission product is filed and committed, but the finish gate
-(`scripts/test.sh` passes) is blocked: `tools display-gate` exits 1 on two
-offending displays INHERITED at the spawn base commit `cca1dc2a`, both on
-another front's ground, neither touched by this node:
+(`scripts/test.sh` passes) is blocked: `tools display-gate` exits 1 on
+exactly one offending display, inherited by parent merge, on a sibling's
+ground, never touched by this node:
 
-- `math/g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/evidence/sharpness_check.py:143`
-  — `4/3 = 1.333333` (ROUND-DOWN presented as equality).
-- `math/g2_divergence/div/L547_logarithmic_corset/leads/location_threshold_1_over_log3/_index.md:26`
-  — `2/3 = 0.66667` (ROUND-UP presented as equality).
+- `math/g0_cycles/L588_corner_window_word_faithfulness/_index.md:194`
+  — `1106233681/5077565=217.86` (ROUND-DOWN presented as equality, no
+  ellipsis/truncation marker, not a registered fixture). L588 is the
+  r1_word_faithfulness sibling's mint; its directory is outside this
+  node's licensed write set (the three claim directories only), so the
+  one-line ellipsis repair is the parent's (or that sibling's) — unless
+  the parent grants an explicit one-line license.
 
-Verified against code and pristine bytes: the CLI exits via
-`report.clean` (`tools/tools/cli/cmd/tools.py`, display-gate command;
-`audit_display_extinction` in `tools/tools/core/display_extinction.py`),
-and the audit on a clean `git archive cca1dc2a math` extraction returns the
-SAME two offenders — pre-existing, not this node's. Writing into
-`g2_divergence/` is outside this node's licensed set (the three claim
-directories only), so the repair is the parent's (or that front's).
-Escalated to the parent by radio with this evidence. Once the offenders are
-repaired upstream and merged in at PREPARE (or a commission arrives), the
-finish is a confirm-and-close: re-run test.sh, then the finish drain.
+Verified by calling `audit_display_extinction('.')` directly
+(`tools/tools/core/display_extinction.py`; the CLI exits via
+`report.clean`): this is the ONLY offending hit, zero other issues. The
+two g2_divergence offenders escalated previously were repaired upstream
+(one-line ellipsis fixes) and confirmed non-offending after the merge —
+the escalation channel works. Nuance: the L588 line reads `217.86\ldots` —
+semantically honest; the gate's marker grammar accepts literal `...` but
+not `\ldots`. Standing escalation `9618D99A` (p6) offers the parent three
+options (page normalization / gate grammar / fixture registration) or an
+explicit one-line license for this node. Once L588:194 is repaired
+upstream and merged in at PREPARE (or the license arrives), the finish is
+a confirm-and-close: re-run test.sh unpiped, then the finish drain.
 
-Also recorded: the earlier gate readings piped test.sh/display-gate through
-`tail`, so `$?` read the pipe's last command — the green readings were a
-measurement error; unpiped runs are the truth (test.sh exit 1 at
-display-gate; everything before it — ledger, reflint, wiki lint x3 — green,
-and the three filed evidence legs run green standalone).
+Gate-reading discipline: never pipe test.sh/display-gate through `tail`
+($? reads the pipe's last command — that green was a measurement error);
+unpiped runs are the truth. Standing readings: everything before
+display-gate — ledger --check, reflint, wiki lint x3 — green, the three
+filed evidence legs green standalone. Finish costing: test.sh's
+evidence-leg loop runs every `evidence/main.py` differing from merge-base
+with main, and parent merges keep adding sibling evidence trees — the
+first green test.sh run may be long.
+
+## Timelessness: three claim dirs clean; digest recoupled
+
+All five in-license iteration-stamp sites are repaired (docstring stamps in
+`L575/evidence/util/{independent_caps,gap_bound}.py`,
+`L574/evidence/util/theorem_g.py`, `L573/evidence/main.py`, and the stamp row
+`"2.1",` that `L573/evidence/main.py` emitted into the generated
+`classes.tsv`). The L573 frozen fingerprint moved with the emitted-row fix:
+`classes.tsv` sha256 `ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef`,
+337651 rows (header + 337650 classes) — reproduced independently four times.
+The old flag about a "`.fractal`-reference line" in `independent_caps.py` was
+imprecise (the violation was its line-1 docstring stamp) and is CLOSED —
+repaired in place, withdrawal announced on the escalation radio. Four
+OUT-of-license stamp sites remain (L526 window_minimum_sweep lead + three
+L576 area_r_staircase_cover lead files) — parent's ground, escalation
+`3F4C2F80` (p5) pending.
 
 ## Open acts (recorded as standing facts; none this node's to perform)
 
 - The independent audit of each restated whole — the verify channel via the
-  parent's pool; named as the open act on each Roadmap.
-- The `.fractal`-reference line in tracked
-  `L575/evidence/util/independent_caps.py` (a file this filing did NOT
-  write) — flagged to the parent in the completion radio, its routing call.
+  parent's pool; named as the open act on each Roadmap. Sharpest remaining
+  statement question handed to that audit: L575 clause (iii) concludes over
+  "candidate word" without an inline definition (the proof defines it
+  parenthetically; the COMPOSITION clause scopes to L229's window, so the
+  reading is determinate — not a defect, but the audit's first question).
+- The four out-of-license stamp sites above (parent's; `3F4C2F80`).
 
 ## Regression fixtures (standing inventory)
 

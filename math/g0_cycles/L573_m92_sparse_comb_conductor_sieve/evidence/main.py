@@ -1,4 +1,4 @@
-"""2.1  Exact probe for the M92+ sparse-comb conductor sieve.
+"""Exact probe for the M92+ sparse-comb conductor sieve.
 
 The driver uses only the Python standard library.  It writes its artifacts to
 ``--out-dir`` (default: ``output`` beside this file) so that an auditor can
@@ -392,7 +392,6 @@ def main() -> int:
     min_exception = ORDER
     min_admissible_exception = ORDER
     class_rows = [
-        "2.1",
         "h\tt\tlo_r\thi_r\texception_mod_17218216"
         "\ttotal\texceptional\texcluded",
     ]

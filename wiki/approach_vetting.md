@@ -6,7 +6,7 @@ desc: |
   kill test, the two-pass novelty audit, the creature test, the sign
   classification, dedupe-before-testing, composition-over-search,
   kill-first pre-spawn economics, the instrument-record template,
-  and the two minting process laws.
+  and the minting process laws.
 tags: []
 sources: []
 created: 2026-07-24T15:00:00Z
@@ -230,12 +230,27 @@ no front owns the ground — never the record's.
 
 ## Process law (minting)
 
-Two rulings, binding on any minting workflow: (i) no claim mints while a
+Three rulings, binding on any minting workflow: (i) no claim mints while a
 verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
 follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
 carries its fences, caps, and conditionals verbatim, never a strengthened
-paraphrase. Both rulings price one defect class: a mint carrying text a verifier
-had already flagged.
+paraphrase. The first two rulings price one defect class: a mint carrying text a
+verifier had already flagged.
+
+(iii) The statement-strength audit, at minting and at every repair: a statement
+sentence claims exactly what its argument forces — a fence the proof assumes
+appears in the statement block (the fleet minting rule), and a sentence of the
+form "X requires Y" carries the weakest Y the argument forces, never a
+sufficient value read as a necessary one. The second shape is the corpus's
+recurring statement defect: a uniform sufficient threshold (a staircase or
+budget value) masquerades as an exact necessity and survives coverage-style
+review because the sentence stays true enough for its conclusion — the corner
+rows' candidate-vacuity reads carried the sufficient staircase value P_2 = 150
+where exact necessity forces s_2 >= 139 (L574's candidate-fence clause now
+distinguishes the two; its evidence carries the exact-threshold check). The
+mechanical check is cheap and runs before the sentence files: for each "requires
+Y", derive the exact threshold from the cited argument; when Y descends from a
+uniform bound, expect the true threshold strictly smaller.
 
 Fleet design, run startup sequencing, and node conventions are the node canon's
 (wiki/nodes/); pre-registration needs no separate mechanics — anatomy.md's

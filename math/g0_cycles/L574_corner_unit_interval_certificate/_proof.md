@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-07-30T01:15:47Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate/_proof
@@ -67,6 +67,16 @@ x - F = T(q^t + sum_{m>=2} 2^{m-1} q^{s_m} - (2^J - 1) q^K)
 floor(T) 2^26 > (2^58 + 1) 3^26 (margin ratio 1.0291 -- the single
 tight inequality on which "beyond L369's slice" rests); and
 x < T(1 + 4/9 + 1/100) < (3/2) T < X* by 3(floor(T)+1) < 2 X*. ∎
+
+The exact (G2), before uniform tail budgeting, already forces s_2>=139:
+its first term gives 200 T 2^{s_2}<3^{s_2}; the certified floor bounds
+satisfy 200 floor(T) 2^138 >= 3^138 and
+200 (floor(T)+1) 2^139 < 3^139. Thus s_2<=138 is impossible. The
+threshold is attained within Theorem G: take simple levels s_1=2 and
+s_2=139, no other prefinal excess, and a_K=L-1. Then J=2, (G1) and
+(G3) hold, and (G2) is exactly the certified s_2=139 inequality.
+In particular P_2=150 below is a sufficient 90-term budget, not a
+necessary threshold.
 
 **The staircase form of (G2).** With
 P_i = min{ P : 9000 * 2^{i-1} * 2^P * (floor(T)+1) < 3^P }, each
@@ -180,9 +190,10 @@ architecture inverts
 ([[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired L575]]):** a
 corner candidate in L229's window satisfies
 n+1<2^74<2^A, hence L575's stated fence v_2(n+1)<A; it has
-s_2 <= 114 < 145 <= the tail argument's reach and
-< 150 <= the staircase's first step, so on the candidate set the prime
-carries 100% of the content and Theorem G carries none. Both facts are
+s_2 <= 114 < 139, the exact (G2) threshold, as well as
+< 145 <= the tail argument's reach and < 150 <= the uniform
+staircase's first step. Thus on the candidate set the prime carries
+100% of the content and Theorem G carries none. Both facts are
 exact; a reader who keeps only one should keep the second.
 
 ## The exact fence on the route

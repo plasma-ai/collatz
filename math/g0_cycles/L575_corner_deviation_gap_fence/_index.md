@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T00:28:36Z
+updated: 2026-07-30T01:15:47Z
 ---
 
 # g0_cycles/L575_corner_deviation_gap_fence
@@ -110,8 +110,9 @@ deviation levels inside [1, 74] x [2, 190] (and inside
 [1, 26] x [2, 114] when the base must be live). Its two standing
 verdicts:
 [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]'s
-Theorem G is provably vacuous on the candidate set (needs
-s_2 >= 150 > 114; the depth-2 corollary's covered patterns include
+Theorem G is provably vacuous on the candidate set (exact (G2)
+forces s_2 >= 139 > 114; its uniform sufficient staircase starts at
+P_2 = 150; the depth-2 corollary's covered patterns include
 fence-allowed ones -- at s_2 = 114, s_3 in [163, 252] clears both
 the m = 2 gap cap and the staircase's first rung P_3 = 163 -- and
 those sit off the candidate set only by the corollary's own
