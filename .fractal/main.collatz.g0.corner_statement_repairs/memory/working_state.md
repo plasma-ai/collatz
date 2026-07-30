@@ -13,6 +13,25 @@ updated: 2026-07-30T00:29:18Z
 
 # working_state
 
+## Finish-gate holdover: one confirm-and-close swing remains
+
+The finish was HELD at COMMIT by the hook-rewrite staleness rule, nothing
+else: `fractal commit` (landed, `d9ecd50`) reflowed ONE line-break in
+`wiki/approach_vetting.md`'s ruling-(iv) paragraph ("enumerate the check /
+sites" -> "enumerate the check sites / from"; file mtime == commit
+timestamp, so the rewrite was commit-time, after the audited-state
+fingerprint), which by the finish gate's letter stales the review — no
+finish over a stale review. Verified byte-identical otherwise: the
+committed evidence code files match the staged patches exactly, L588's
+committed blob matches the reviewed hash, and the reflow is word-identical
+(whitespace only). The next swing is pure confirm-and-close: REVIEW
+re-audits/fingerprints the settled committed text (expect NO-OP or
+SURVIVED with token over an empty diff), COMMIT re-runs `test.sh`
+(delete the regenerated `classes.tsv` before fingerprinting), radios,
+and runs `fractal node finish`. All Completion Requirements are otherwise
+met and committed; the completion radio (content) was sent at the held
+COMMIT. No new build work is needed or licensed.
+
 ## Terminal state: mission complete, finish gate green
 
 All three rows stand repaired in place under `math/g0_cycles/` — statements
