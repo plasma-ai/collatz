@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T19:44:12Z
+updated: 2026-07-30T22:37:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -36,6 +36,24 @@ is load-bearing: the witnesses' own preludes are depth-1 pd anchors
 of clearance ≤ 4, violating the threshold clause. The surviving
 non-finitary input is ONE tail — H1's (L601's card note). Fills the
 hole L600's COROLLARY names.
+
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary/]]: The collision instrument measured exactly on the G1 class, both sides,
+every height row (candidate proofs; tier 0). KILL SIDE (THEOREM M+): for
+EVERY nondecreasing depth schedule with D_0 >= 22, D_i -> infinity,
+increments <= D_i/2, the rigid greedy word prod_i 1^{D_i} 0 (100)^{m_i}
+lies in DIV* and H1's TENDING horn and satisfies p_w(K) <= r_{i_K} + 2K+3
+(i_K = first block of depth >= K), so the envelope at the complexity
+address never exceeds ~ (3/2)*lambda*K < K bits: the filed collision
+fires at all large K and NO POSITIVE INTEGER realizes the word -- at
+every height row theta in (0, 1], exponential included, with no
+complexity-constant condition. W-star's singleton extends to an
+uncountable all-rows family. WALL SIDE (THEOREM N, tail closed): free
+{100,010}-filler variants with positive entropy defeat universal
+exclusion at every row (sup_K Theta_w <= 2^64 + 1 on the sqrt witness,
+no argued remainder). The residual is ENTROPY-INDEXED: height decides
+nothing in either direction; the door bar for break_ledger_rate is an
+entropy-side integrality law. L614's saturation word and the post-tape
+pivot are untouched; L527 stays exactly as open.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -272,8 +290,8 @@ demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
 one-sided interval [0,L], eventually quantified) -- an equivalent
 formulation, never a reduction, and the fourth lane of one coordinate
 system. The band-to-digit collision cannot exclude L614's saturation
-word at ANY K (complexity x height for K >= 261, the exact cylinder
-R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
+word at ANY K (complexity x height for K >= 193, the exact cylinder
+R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
