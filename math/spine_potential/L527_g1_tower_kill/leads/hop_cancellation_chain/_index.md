@@ -130,3 +130,21 @@ Mersenne-weighted form of the seed series that
 collapses on AP ramps, and the tape-injected hop law reached the same
 congruence from the S-unit side — two independent lanes onto one exact
 object.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 3 of the 3.9 intake.** An exact re-coordinatization of
+TIF\* (zero bridge, honestly declared): tape termination as an infinite
+chain of exact binary block matches whose demanded lengths H1 drives to
+infinity — the sharpest exact localization of the sign-site this
+coordinate system offers, and the same object
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+collapses on AP ramps (two independent lanes onto one congruence).
+Ranked below the ramp family because it navigates where the ramp
+candidate proves: an equivalent formulation earns consumption only
+through an instrument that prices the match chain. Consumption
+condition: the named first probe (the template-defect census against
+the `2^{-(g+d')}` match-cost heuristic) before any mint; the F2/F3/F4
+mint follows a non-author walk of the three short proofs and a
+contract-grade evidence leg; the `g = 1` bare-`+1` rail is engaged
+first or the pose is rejected (the entry's own corner rule, adopted).

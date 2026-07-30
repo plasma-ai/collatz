@@ -23,9 +23,12 @@ stands on:
      e(n) = max{j : 3^j <= 2^n}, started at its first '11'), to N = 4096:
      B1  A(N) in (1/3, 3) for every N (exact 3^k vs 2^n comparisons)
      B2  ratio(N) < 9 for every N
-     B3  A-record-high times: every earlier odd j is supercritical there;
-         S grows unboundedly along them (word-level witness that
-         bounded ratio does NOT bound S)
+     B3  A-record-high times (records over N >= 1 on the shifted
+         schedule): every earlier odd j is supercritical there; S grows
+         along the finite schedule, decided in exact Fractions (10x from
+         the 5th record and > 30 at the last -- a finite witness that
+         bounded ratio does NOT bound S; the infinite escape is the
+         proof page's rotation argument, never this computation)
      MB1 mutation control: some non-record N has nu(N) < #odd j < N
 
 Exact int/Fraction arithmetic, stdlib only; exit 0 = green. Run:
@@ -268,15 +271,17 @@ for N in records:
     S, R, nu, ratio = SRG(word_b, A, N)
     if nu != sum(1 for j in odd_times if j < N):
         ok_b3 = False
-    S_at_records.append((N, float(S)))
+    S_at_records.append((N, S))  # exact Fraction; floats only for display
 growth = (len(records) >= 10 and S_at_records[-1][1] > 10 * S_at_records[4][1]
           and S_at_records[-1][1] > 30)
-check("B3 record highs: all earlier odds supercritical; S grows unboundedly",
+s5, slast = float(S_at_records[4][1]), float(S_at_records[-1][1])
+check("B3 record highs: all earlier odds supercritical; S grows along the "
+      "finite schedule (exact: 10x from 5th record, > 30 at last)",
       ok_b3 and growth,
-      f"{len(records)} records; S at 5th/last: {S_at_records[4][1]:.1f} / "
-      f"{S_at_records[-1][1]:.1f}")
+      f"{len(records)} records; S at 5th/last: {s5:.1f} / {slast:.1f}")
 print("    S along record highs (N, S):",
-      [(n, round(s, 1)) for n, s in S_at_records[::max(1, len(records)//8)]])
+      [(n, round(float(s), 1))
+       for n, s in S_at_records[::max(1, len(records)//8)]])
 
 # MB1: some non-record N has nu < #odd
 mb1 = None

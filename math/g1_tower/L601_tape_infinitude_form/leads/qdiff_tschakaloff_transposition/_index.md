@@ -156,3 +156,20 @@ and the ultrametric nonvanishing argument, against T1's algebra as
 printed); D2/D3 retrieval; and any bridge object carrying a +1 site
 into the construction-owned-heights criterion shape — the one use this
 candidate is held for.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 4 of the 3.9 intake, instrument-shelf.** The engine
+under the intake's rank-1 entry: the ramp family's derivation
+specializes exactly this transposed criterion, and the ramp lead's
+placement note shows the family supplies the two gaps the
+cut_criterion_wall fence names (ladder-exactness by the collapse
+identity; the +1 site as the Mersenne weight and the inhomogeneity
+constant). Graded as an instrument candidate, never a route: the fence
+stands for general words, and the entry's own scoping (held for the
+construction-owned-heights criterion shape) is adopted unchanged.
+Consumption condition: the R2 fresh-context verification of the
+transposition rides the same fleet-pool audit as the ramp derivation —
+one commissioning, two documents, since refuting either refutes the
+shared mechanism; D2/D3 retrieval stays on the scout docket. No G1
+chain consumes the criterion before that pass survives.

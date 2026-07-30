@@ -252,6 +252,16 @@ is free but whose COSET cost is unpriced; the pd-block chain telescope
 cost of forced over-depth — through the C2–C6 admission filter — or
 wall it.
 
+**The successor pose is answered — walled.** The `J > 0` coset cost is
+priced on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door by two obstruction records: the coset re-read is dead (forced
+over-depth has zero additional coset codimension — `J > 0` cuts no
+residue class beyond the word cylinder), and the one clean surviving
+currency, first-occurrence prime support, is rate-class slack, with
+exact reopening conditions. The surviving successor is the density-form
+fresh-event rate law those records name.
+
 ## Runnable check
 
 [evidence/main.py](evidence/main.py) runs the three checks with the

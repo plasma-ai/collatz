@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T06:38:15Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -48,6 +48,17 @@ paper. The printed successors (E–G 1988, ESS 2002, Amoroso–Viada)
 supply coefficient-uniform counts upgrading the bounded-endpoint
 exclusion to an explicit census bound; two prose repairs owed on
 the card's side.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/_index|smooth_support_exclusion/]]: Open lead: the smooth-support hop exclusion -- for every finite prime
+set P, a divergent positive T-orbit has only finitely many
+consecutive-anchor hops with both endpoint mantissas P-smooth
+(THEOREM U is a four-term S-unit equation; the injection seam makes
+the count price hops, not tuples). Strictly implies L580(a); its
+marginal content is the unbounded-but-smooth regime. Corollary S:
+no smooth anchor tail, limsup Pplus = infinity, and the fresh-hop
+clause (v). The ESS census leg is conditional on L611's row and
+vacuous for every conceivable N. Ineffective; H1-free. Tier-0,
+author-recorded.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/_index|two_completion_bank_pinch/]]: Open lead, probed: the bounded-bank hop equation is pinched between
 the two completions -- L328's Archimedean measure bounds the hop's

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T16:21:33Z
+updated: 2026-07-30T19:16:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -26,15 +26,20 @@ finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
-height/complexity collision on a distinct-value positive T-orbit,
-subsuming the escape-time floor, its 1.7095 slope corollary, and
-repetition rigidity. Its exclusion law kills floor_forced_word_law's
-near-critical greedy witness (unbounded seed residues, seed not a
-positive integer) and the theta-bracket middle row below
-theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
-exponential-height word, so the post-FLOOR fence is out of reach.
-Tier 0.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: the band-to-digit transfer — the named missing object of the
+dual-completion demand law and the stabilization_bridge door —
+constructed at the exact layer. Digit extraction with exact tail
+valuation makes the corner seed's 2-adic digits computable from the
+finite carry rationals; the lift-correct zero-run/coset weld runs
+the long-division state on the +C coset with the integer lift
+load-bearing; the transfer identity's lift dichotomy and the
+interface identity prove the anchored-floor engine hypothesis is
+EQUIVALENT to the kill on the class (no importable engine exists
+below the kill's strength); the branch criterion restates the
+door's datum at modulus <= 8 on the corner and the parity
+criterion at modulus 2 (sufficient); an effective diagonal
+subclass with explicit escape rate is the first theorem on the
+datum. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
@@ -135,6 +140,16 @@ and exact dyadic summation. Survived a sealed independent six-rung
 verification (refutation-failed) and the commissioning grading. With
 L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
 consequence is dependency-held until then.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
+height/complexity collision on a distinct-value positive T-orbit,
+subsuming the escape-time floor, its 1.7095 slope corollary, and
+repetition rigidity. Its exclusion law kills floor_forced_word_law's
+near-critical greedy witness (unbounded seed residues, seed not a
+positive integer) and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
+exponential-height word, so the post-FLOOR fence is out of reach.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than

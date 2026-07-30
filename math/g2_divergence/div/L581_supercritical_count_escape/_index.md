@@ -33,12 +33,21 @@ statement: |
   word/orbit arithmetic. COROLLARY (realizability of the critical
   mechanical word): the mechanical word w from
   e(n) = max{j : 3^j <= 2^n} (multipliers in (1/3,3)) fires the
-  same conclusion through its record highs with BOUNDED ratio on
-  the computed schedule -- and it is not realizable as an infinite
-  positive integer orbit: every fixed entering value is excluded
-  at some prefix length by L584's Theorem C (all-scale values-form
-  exclusion; B_safe >= h'-2 unbounded along the rung ladder), the
-  tail sentence being L362's. [map: T, shortcut clock; tail-window
+  same conclusion with BOUNDED ratio through its record highs over
+  the POSITIVE-TIME inventory N >= 1. The inventory bound is
+  load-bearing: with beta = 1/log2 3 and {.} the fractional part,
+  A(N) = 3^{-{N beta}} lies in (1/3,1) for every N >= 1 while
+  A(0) = 1, so the all-time inventory has no positive record;
+  irrational rotation supplies infinitely many positive-time
+  records, at each of which every earlier odd j is supercritical
+  with nu(N) = floor(N beta) -> infinity and ratio < 3. (The
+  computed schedule is the shift of w to its first '11', shift 3 --
+  a finite computation warranting no infinite assertion by itself.)
+  And w is not realizable as an infinite positive integer orbit:
+  every fixed entering value is excluded at some prefix length by
+  L584's Theorem C (tier 0, cited; all-scale values-form exclusion;
+  B_safe >= h'-2 unbounded along the rung ladder), the tail
+  sentence being L362's. [map: T, shortcut clock; tail-window
   coordinates; the width increment W -> W+1 is load-bearing in
   case 1b and not claimed optimal]
 status: proved
@@ -49,7 +58,7 @@ depends_on:
   - L362
   - L584
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T11:49:09Z
+updated: 2026-07-30T18:43:38Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape
@@ -63,14 +72,15 @@ and the realizability corollary for the critical mechanical word.
 
 [[g2_divergence/div/L581_supercritical_count_escape/doors/_index|doors/]]: ...
 
-[[g2_divergence/div/L581_supercritical_count_escape/evidence/_index|evidence/]]:
-Machine evidence for L581: the S/R/Gamma skeleton and count/ratio bracket
-exhaustively on all 4096 length-12 parity words with least positive
-realizers, the crossing lemma with a narrow-band mutation control, the
-even-run and odd-step lemmas, the L325(c) factorization bridge, the
-mechanical schedule regenerated independently (multiplier band, bounded
-ratio, unbounded S along record highs), and the capped (100)^inf stream
-exhibit. Exact int/Fraction arithmetic; exit 0 = green.
+[[g2_divergence/div/L581_supercritical_count_escape/evidence/_index|evidence/]]: Machine evidence for L581: the S/R/Gamma skeleton and count/ratio
+bracket exhaustively on all 4096 length-12 parity words with least
+positive realizers, the crossing lemma with a narrow-band mutation
+control, the even-run and odd-step lemmas, the L325(c)
+factorization bridge, the mechanical schedule regenerated
+independently (multiplier band, bounded ratio, S growing along the
+shifted schedule's positive-time record highs, decided in exact
+Fractions), and the capped (100)^inf stream exhibit. Exact
+int/Fraction arithmetic; exit 0 = green.
 
 [[g2_divergence/div/L581_supercritical_count_escape/leads/_index|leads/]]: L581's leads shelf: the post-FLOOR wall and sign records — the
 diagonal-exposure wall (Statement A the brick; the pinch scoped to
@@ -113,10 +123,28 @@ constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
 
 ## Roadmap
 
-- **Verify leg (staged this iteration):** fresh-context adversarial
-  verification of the whole statement -- the proof is two lemmas + three
-  cases + one tier-1 citation, sized for a single verify pass; pooled with
-  the standing docket (L563, L564, L571) at the owning front's next PLAN.
+- [x] Independent fresh-context adversarial verification ran (verify
+  steward main.collatz.g2p.verify_g2p_pool3, commit 50226448, lot 3):
+  refuted-as-stated — the corollary's record-high sentence omitted its
+  load-bearing inventory (for the unshifted word A(0) = 1 while
+  A(N) = 3^{-{N beta}} < 1 for every N >= 1, so the all-time inventory
+  has no positive record) while the evidence computed a shifted phase
+  not named on the card; the evidence advertised exact arithmetic but
+  decided its B3 growth predicate on floats and labelled a finite
+  4096-letter computation unbounded; the proof's S(N) > nu(N)/3 failed
+  on the empty sum; and the corollary consumes batch-mate L584, whose
+  lot-2 verdict was refuted-as-stated. Repaired in place — the
+  corollary names the positive-time inventory N >= 1 and the shift-3
+  schedule, the proof carries the rotation argument for infinitely
+  many positive-time records and states S(N) >= nu(N)/3 (strict when
+  nu(N) > 0), B3 decides on exact Fractions and claims only finite
+  growth, and L584 is cited at its repaired statement (tier 0 — its
+  Theorem C core with B_safe >= h' - 2 survived lot 2's independent
+  attacks). The main cofinally-tame escape theorem — the even-run and
+  crossing lemmas, the three-case analysis, the L325(c) bridge and the
+  L326(iii) interface — survived; the verdict is not a counterexample
+  to it. The REPAIRED statement's independent re-verification has not
+  run; the row stays tier 0.
 - **The consumer chain:** the door's clause-(ii) row cites this claim; the
   next pose at the door is clause (iii) (SC_HIRC at width W+1), fenced by
   the critical-word countermodel (any proof must consume a fixed integer
