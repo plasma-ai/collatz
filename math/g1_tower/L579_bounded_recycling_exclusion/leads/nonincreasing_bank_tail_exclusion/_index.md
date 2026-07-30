@@ -12,26 +12,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:41:42Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L579_bounded_recycling_exclusion/leads/nonincreasing_bank_tail_exclusion
 
 [[g1_tower/L579_bounded_recycling_exclusion/leads/_index|..]]
 
-[[g1_tower/L579_bounded_recycling_exclusion/leads/nonincreasing_bank_tail_exclusion/evidence/_index|evidence/]]: Machine controls for the non-increasing-bank lead: the tail
-exclusion's control (frozen-solution enumeration, the D0 = 99
-crossover with persistence certificate, corpus scan with zero
-crash-bound violations, longest-run census) and the quantitative
-form's control (exact E-iterates, the strict-hop law, the deep-regime
-emptiness check, both essential-hypothesis mutations) — exact
-integers throughout, no floats in any verdict.
-
 ***
 
-**Status: open (three objects at three rungs; unminted — the id block is
-spent, mint queued behind the linear-forms import row and the
-threshold/financing rows).**
+Minted as L598 — see math/g1_tower/L598_nonincreasing_bank_trio/.
+
+**Status: open (three objects at three rungs; minted as L598).**
 
 Setting: L577's anchor vocabulary verbatim — positive shortcut-T orbit,
 anchors are maximal-odd-run starts, `x_r + 1 = 2^d·m` with `m` odd,

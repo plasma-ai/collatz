@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T03:23:38Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -66,15 +66,14 @@ source statements, constants, degeneracies, and three consumption
 interfaces are pinned; the row awaits a captain-allocated claim id
 and independent source-fidelity audit.
 
-[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Open route (candidate proof, conditional on the unminted linear-forms
-import row): the bounded-bank consecutive-pd-pair exclusion — the
-archimedean three-log bound collides with the exponentially small
-telescope error on every low-low pd pair past an explicit depth
-δ*(M), giving under H1 the pair-max bank law
+[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Route realized as claim L595 (candidate proof, conditional on the
+L591 import row): the bounded-bank consecutive-pd-pair exclusion —
+the archimedean three-log bound collides with the exponentially
+small telescope error on every low-low pd pair past an explicit
+depth δ*(M), giving under H1 the pair-max bank law
 max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
 of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-no gap hypothesis). Mint gated on the import row plus an independent
-re-derivation.
+no gap hypothesis). Statement and evidence live on L595's card.
 
 [[g1_tower/L428_shared_break_ledger/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
 stream. At positive clearance, L577(C)'s RESET branch attains
@@ -83,6 +82,15 @@ induced pd skeleton are one renewal process, three meters are one
 account at three index sets, and the spacing law collapses the H2
 enemy's schedule freedom to one axis. Posed sub-problem: mint the
 biconditional, join, and spacing law with a fresh-context pass.
+
+[[g1_tower/L428_shared_break_ledger/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
+stretch composes through the bounded-bank bridge identity into a
+fixed-place relation with all interior carries 1 — the exit hop is
+the block's unique arithmetic-injection site, forcing any exit
+price into the injection currencies. First exact quanta: the
+ord-divisibility persistence law and the 3-adic write/erase
+dictionary at exit gaps. Posed: the block-level census pricing
+the record-increment law's currencies before imports.
 
 ***
 

@@ -711,6 +711,171 @@ def relaxed_frame_anchors(
     )
 
 
+
+def frame_free_subhorizon(report: Report, quick: bool) -> None:
+    """Certify statement item 4 / proof section 8: the frame-free sub-horizon.
+
+    The realisable-word envelope
+
+      RHO(j, c) = 3^{j-1} + SUM_{i=1}^{j-1} 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*)
+
+    dominates rho_j over every length-j word of total weight c realised by an
+    odd x <= X_STAR (chain cap c_i <= c-(j-i); realisability cap
+    2^{c_i} <= 4^i x).  When RHO(j, c) < EXPECTED_WINDOW_MIN * (2^c - 3^j) at
+    every admissible c (3^j < 2^c <= 4^j X_STAR), every corner-window input
+    integer-descends at every word-descent index j, with no hypothesis on the
+    prefix.  All deciding comparisons are exact integers or Fractions.
+    """
+
+    def rho_envelope(j: int, c: int) -> int:
+        total = 3 ** (j - 1)
+        pow3 = 3 ** (j - 2) if j >= 2 else 0
+        for i in range(1, j):
+            front = 1 << (c - (j - i))
+            cap = (1 << (2 * i)) * X_STAR
+            total += pow3 * (front if front < cap else cap)
+            pow3 //= 3
+        return total
+
+    def index_worst(j: int) -> tuple[bool, int, F]:
+        """Whether every admissible c passes at index j, plus the worst case."""
+        pow3_j = 3 ** j
+        c = pow3_j.bit_length()  # smallest c with 2^c > 3^j (3^j is no 2-power)
+        worst_c, worst = c, F(0)
+        all_pass = True
+        cap_val = (1 << (2 * j)) * X_STAR
+        while (1 << c) <= cap_val:
+            bound = F(rho_envelope(j, c), (1 << c) - pow3_j)
+            if bound > worst:
+                worst_c, worst = c, bound
+            if bound >= EXPECTED_WINDOW_MIN:
+                all_pass = False
+            c += 1
+        return all_pass, worst_c, worst
+
+    sub_horizon = 122
+    worst_by_index: dict[int, tuple[int, F]] = {}
+    for j in range(1, sub_horizon + 1):
+        all_pass, worst_c, worst = index_worst(j)
+        if not all_pass:
+            raise AssertionError(f"frame-free envelope failed at j={j}")
+        worst_by_index[j] = (worst_c, worst)
+    report.check(
+        "frame-free sub-horizon: RHO(j,c) < T'_odd (2^c - 3^j) at every "
+        f"1 <= j <= {sub_horizon} and every admissible c",
+        len(worst_by_index) == sub_horizon,
+    )
+    ratio_121 = EXPECTED_WINDOW_MIN / worst_by_index[121][1]
+    report.check(
+        "sub-horizon worst cases land as recorded: j=41 at c=65, j=121 at "
+        "c=192 clearing the floor by under 20 percent, j=122 at c=194",
+        worst_by_index[41][0] == 65
+        and worst_by_index[121][0] == 192
+        and 1 < ratio_121 < F(12, 10)
+        and worst_by_index[122][0] == 194,
+    )
+
+    fail_pass, fail_c, fail_worst = index_worst(123)
+    report.check(
+        "first failure is exactly (j,c) = (123,195): the smallest admissible "
+        "c at j=123, with the envelope above 8e22 there",
+        not fail_pass
+        and fail_c == 195
+        and (3 ** 123).bit_length() == 195
+        and fail_worst > 8 * 10**22,
+    )
+
+    # The ceiling is the method's: the extremal cap-feasible assignment
+    # (c-j+1, 1, ..., 1) at (123, 195) has exact carry
+    # 3^122 + 2^195 ((3/2)^122 - 1) = 3^122 (1 + 2^73) - 2^195, and it already
+    # meets the floor, so every envelope dominating the caps fails at j=123.
+    chain_carry = 3**122 * (1 + 2**73) - 2**195
+    report.check(
+        "cap ceiling at (123,195): the extremal chain assignment is "
+        "cap-feasible (2^73 <= 4 X*) and its exact carry meets the floor, so "
+        "every cap-derived envelope fails at j=123",
+        2**73 <= 4 * X_STAR
+        and chain_carry >= EXPECTED_WINDOW_MIN * (2**195 - 3**123)
+        and chain_carry <= rho_envelope(123, 195),
+    )
+    report.check(
+        "(3/2)^125 < T'_odd <= (3/2)^126, the chain-carry scale bracket",
+        F(3, 2) ** 125 < EXPECTED_WINDOW_MIN <= F(3, 2) ** 126,
+    )
+
+    width = X_STAR - EXPECTED_WINDOW_MIN
+    report.check(
+        "word descent at j >= 123 forces c_j >= 195 (2^194 < 3^123), so the "
+        "realising class modulus 2^{c_j+1} >= 2^196 exceeds the window width "
+        "by a factor of at least 2^123",
+        2**194 < 3**123 and width < 2**73 and 2**196 >= width * 2**123,
+    )
+
+    def prefix_word(x: int, j: int) -> tuple[int, ...]:
+        letters = []
+        for _ in range(j):
+            y = 3 * x + 1
+            a = v2(y)
+            letters.append(a)
+            x = y >> a
+        return tuple(letters)
+
+    w165 = prefix_word(165, 17)
+    w7 = prefix_word(7, 6)
+    report.check(
+        "residue-class modulus is 2^{c_j+1}: the length-17 word of x=165 "
+        "(c_17=27) is invariant under +k 2^28 and broken under some +k 2^27, "
+        "and the length-6 word of x=7 (c_6=13) likewise under 2^14 versus "
+        "2^13",
+        sum(w165) == 27
+        and all(prefix_word(165 + k * 2**28, 17) == w165 for k in range(1, 40))
+        and any(prefix_word(165 + k * 2**27, 17) != w165 for k in range(1, 40))
+        and sum(w7) == 13
+        and all(prefix_word(7 + k * 2**14, 6) == w7 for k in range(1, 40))
+        and any(prefix_word(7 + k * 2**13, 6) != w7 for k in range(1, 40)),
+    )
+
+    band = 300 if quick else 1_500
+    j_cap = 40 if quick else sub_horizon
+    inputs = [EXPECTED_WINDOW_MIN + 2 * t for t in range(band)]
+    inputs += [X_STAR - 2 * t for t in range(band)]
+    agreements = 0
+    for x0 in inputs:
+        y, c, pow3 = x0, 0, 1
+        for j in range(1, j_cap + 1):
+            z = 3 * y + 1
+            a = v2(z)
+            c += a
+            y = z >> a
+            pow3 *= 3
+            if (y < x0) != ((1 << c) > pow3):
+                raise AssertionError(f"clause (iv) brute force failed at x={x0}, j={j}")
+            agreements += 1
+    control = None
+    y, c, pow3 = 165, 0, 1
+    for j in range(1, 21):
+        z = 3 * y + 1
+        a = v2(z)
+        c += a
+        y = z >> a
+        pow3 *= 3
+        if (y < 165) != ((1 << c) > pow3):
+            control = (j, y, c)
+            break
+    report.check(
+        f"clause (iv) brute force: {2 * band} window inputs agree frame-free "
+        f"at every index through {j_cap} ({agreements} comparisons), and the "
+        "off-window control x=165 first disagrees exactly at j=17",
+        agreements == 2 * band * j_cap and control == (17, 167, 27),
+    )
+
+    report.line(
+        "frame-free sub-horizon: worst envelope "
+        f"{sci(worst_by_index[121][1])} at (121,192); first failure at "
+        f"(123,195) with envelope {sci(fail_worst)}"
+    )
+
+
 # ---------------------------------------------------------------------------
 # Main certificate
 
@@ -952,6 +1117,8 @@ def run(quick: bool, deep_anchor_limit: int, anchor_workers: int) -> Report:
         odd_limit=1_000 if quick else 4_000,
         j_cap=20 if quick else 40,
     )
+
+    frame_free_subhorizon(report, quick)
 
     report.line()
     report.line(f"ALL {report.checks} CHECKS PASSED")

@@ -3,6 +3,8 @@
 Runs the two independently written legs and exits 0 iff both do:
 
   util/gap_bound.py        -- the fence: letter/run laws brute-forced, the
+                              repaired conditional cell identity and its
+                              predecessor regression witness,
                               exact closed-form caps (s_2 <= 114 for t <= 26,
                               s_2 <= 190 always, band [150,190] needs
                               s_1 >= 49, comb spacing h <= 138), and the

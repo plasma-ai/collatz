@@ -2,26 +2,40 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
 desc: |
   Open route: the area-3 stratum's partition dossier plan -- the
-  magnitude-3-times-unit partition closes by the area-1 argument with
-  constants bumped by log3 7, the unit-plus-magnitude-2 partition carries
-  the letter-valid content with two new one-line branches, and the
-  three-units partition's residual is an explicit three-scale straddle
-  box; with the staircase-span law and the semiconvergent extension as
-  the stratum's sharpenings. Lead language throughout.
+  single-seam magnitude-3 partition is RETIRED as a cycle obligation
+  (letter-invalid whole, L587's row; its formal-shell dossier stays
+  available but buys no cycle ground), the unit-plus-magnitude-2
+  partition carries the letter-valid content (exact two-family
+  classification now on the area_r_usable_depth_collapse door), and
+  the three-units partition reduces exactly on that door
+  (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
+  the semiconvergent extension as the stratum's sharpenings. Lead
+  language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-30T02:58:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/evidence/_index|evidence/]]: Evidence for the area-3 dossier route: the j=6 residual-box
+partition attribution.
+
 ***
 
 **Status: open.**
+
+The exact composed statement of the metric area-3 shell — all three
+partitions with their statuses, the reduction of record
+`U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j)`, and the fixed bar —
+lives on the
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+door; this route keeps the stratum's dossier plans and sharpenings.
+The route's live boxes are that door's UC_mS ground.
 
 The area-3 dossier plan on the two-defect ground -- scoped to exactly what
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
@@ -36,7 +50,14 @@ from `math/lemmas.md`.
 Area 3 splits into three partitions by defect composition; each has a
 measured tractability shape:
 
-- **Magnitude-3-times-unit (the fastest publishable rung).** The collapse
+- **Magnitude-3-times-unit — RETIRED as a cycle obligation.** Walling
+  brick: [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]'s
+  claim row — the letters of `s_j` lie in `{1, 2}`, so every single-seam
+  move of magnitude `>= 2` drives a letter to `<= 0`: the whole partition
+  is letter-invalid, hence cycle-vacuous. The "fastest publishable rung"
+  below buys FORMAL-shell ground only, never cycle ground; it stays
+  recorded for its formal content and is not a remaining obligation of
+  the area-3 cycle statement. The collapse
   is the area-1 two-monomial object of
   [[g0_cycles/L372_area1_shell/_index|L372]] (tier 1) times the unit 7:
   the H/T/W regimes, rotation/wrap closure, and the
@@ -57,9 +78,23 @@ measured tractability shape:
   (falls to base coprimality) and a mod-8 tie family. The underlying
   reason it is cheap is a general law worth carrying: even-magnitude
   defects contribute pure monomials (a magnitude-2 defect sits at 3-depth
-  `b + 1`), so `g = 2` defects never leave the 2-3-monomial world. The
-  open item here is the regime-W 3-adic pin on the measured residual
-  boxes at `j = 5, 6` (2,560 and 2,490 configurations respectively).
+  `b + 1`), so `g = 2` defects never leave the 2-3-monomial world.
+  Independent exact enumeration at `j = 6`
+  (`evidence/j6_box_partition/`) closes this leg's box outright there:
+  the unit-plus-magnitude-2 partition holds 11,024 configurations at
+  `j = 6` and ZERO survive the D'/D'' union -- the 2,490-configuration
+  residual box formerly attributed to this leg belongs to the
+  three-units partition (187,408 total, 3,724 after the D'/D'' union,
+  2,490 after the three-step system). The `j = 5` check
+  (`evidence/j5_box_partition/`) lands the same way: the 2,560-row
+  residual box belongs to the three-units partition (85,280 total,
+  2,560 residual after the D'/D'' union with size factor 8), while this
+  leg holds 6,560 configurations at `j = 5` and closes EMPTY under the
+  union (848 D'-only, 1 D''-only, 5,711 both, zero residual, zero
+  direct hits). At every computed level the mixed leg's residual is
+  empty; the live residual boxes are three-units ground -- the
+  seam-count `r = 3` face, whose open identity is the depth-m collapse
+  named on the staircase cover lead.
 - **Three-units (the honest residual).** The four-shift staircase closes
   everything at levels with partial quotient `a_j >= 3` (100% in a
   374,553-configuration sample at `j = 7`); the extended certificate
@@ -99,12 +134,16 @@ statement takes on this ground.
 
 ## Posed sub-problem
 
-(1) The regime-W 3-adic pin on the `j = 5, 6` residual boxes
-(2,560 + 2,490 configurations); (2) the magnitude-3-times-unit dossier --
-the area-1 case tree with bumped constants, written against the existing
-scans. First cheap probe: the pin on the `j = 6` box (2,490
-configurations, exact arithmetic) -- it is the smaller box and its
-failure would re-shape the partition plan before the dossier is priced.
+(1) The regime-W 3-adic pin on the residual boxes, now correctly
+attributed: the `j = 6` box (2,490 configurations) sits in the
+THREE-UNITS partition (`evidence/j6_box_partition/`), so the pin
+question there is the `r = 3` face's, not this leg's; the `j = 5` box
+(2,560) must be partition-checked first. (2) The
+magnitude-3-times-unit dossier -- the area-1 case tree with bumped
+constants, written against the existing scans. First cheap probe: the
+`j = 5` partition re-attribution (the `j = 6` mislabel was caught by
+exactly this check), then the pin on whichever partition the boxes
+actually inhabit.
 
 ## Lens
 

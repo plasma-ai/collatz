@@ -1,0 +1,1211 @@
+[
+ {
+  "pair": "(5, 3)->(8, 5)",
+  "mode": "straight",
+  "Dp_bits": 3,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(8, 5)->(19, 12)",
+  "mode": "turn",
+  "Dp_bits": 4,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 13,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 12
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(19, 12)->(27, 17)",
+  "mode": "straight",
+  "Dp_bits": 13,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 23,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 11
+   },
+   {
+    "m": 311,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 155
+   },
+   {
+    "m": 7153,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 1705
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(27, 17)->(46, 29)",
+  "mode": "straight",
+  "Dp_bits": 23,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 71,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 35
+   },
+   {
+    "m": 355,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 140
+   },
+   {
+    "m": 14303,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 7151
+   },
+   {
+    "m": 71515,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 28604
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(46, 29)->(65, 41)",
+  "mode": "turn",
+  "Dp_bits": 41,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 39409,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 9852
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(65, 41)->(84, 53)",
+  "mode": "turn",
+  "Dp_bits": 59,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 19,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 18
+   },
+   {
+    "m": 29,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 28
+   },
+   {
+    "m": 551,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 252
+   },
+   {
+    "m": 17021,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 17020
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(84, 53)->(149, 94)",
+  "mode": "straight",
+  "Dp_bits": 76,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 11,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 10
+   },
+   {
+    "m": 467,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 466
+   },
+   {
+    "m": 5137,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 2330
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(149, 94)->(233, 147)",
+  "mode": "straight",
+  "Dp_bits": 143,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 7,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 3
+   },
+   {
+    "m": 49,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 21
+   },
+   {
+    "m": 343,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 147
+   },
+   {
+    "m": 30809,
+    "q": 2,
+    "b0_minus": 0,
+    "coset_size": 15404
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(233, 147)->(317, 200)",
+  "mode": "turn",
+  "Dp_bits": 226,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(317, 200)->(401, 253)",
+  "mode": "turn",
+  "Dp_bits": 310,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 2593,
+    "q": 8,
+    "b0_minus": 4,
+    "coset_size": 81
+   },
+   {
+    "m": 6791,
+    "q": 5,
+    "b0_minus": null,
+    "coset_size": 679
+   }
+  ],
+  "lane_plus": [
+   0,
+   40
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(401, 253)->(485, 306)",
+  "mode": "turn",
+  "Dp_bits": 393,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 53,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 52
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(485, 306)->(569, 359)",
+  "mode": "turn",
+  "Dp_bits": 476,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 929,
+    "q": 2,
+    "b0_minus": 0,
+    "coset_size": 464
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": [
+   0,
+   2
+  ]
+ },
+ {
+  "pair": "(569, 359)->(1054, 665)",
+  "mode": "straight",
+  "Dp_bits": 560,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(1054, 665)->(1539, 971)",
+  "mode": "turn",
+  "Dp_bits": 1040,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 37,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 36
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(1539, 971)->(2593, 1636)",
+  "mode": "straight",
+  "Dp_bits": 1530,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 167,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 83
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(2593, 1636)->(3647, 2301)",
+  "mode": "turn",
+  "Dp_bits": 2583,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 79,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 39
+   },
+   {
+    "m": 503,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 251
+   },
+   {
+    "m": 39737,
+    "q": 2,
+    "b0_minus": null,
+    "coset_size": 9789
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(3647, 2301)->(4701, 2966)",
+  "mode": "turn",
+  "Dp_bits": 3637,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 25,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 20
+   },
+   {
+    "m": 173,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 172
+   },
+   {
+    "m": 601,
+    "q": 3,
+    "b0_minus": null,
+    "coset_size": 25
+   },
+   {
+    "m": 865,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 172
+   },
+   {
+    "m": 3005,
+    "q": 3,
+    "b0_minus": null,
+    "coset_size": 100
+   },
+   {
+    "m": 4325,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 860
+   },
+   {
+    "m": 15025,
+    "q": 3,
+    "b0_minus": null,
+    "coset_size": 100
+   },
+   {
+    "m": 19391,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 9695
+   },
+   {
+    "m": 67723,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 22574
+   },
+   {
+    "m": 96955,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 38780
+   }
+  ],
+  "lane_plus": [
+   0,
+   3
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(4701, 2966)->(5755, 3631)",
+  "mode": "turn",
+  "Dp_bits": 4691,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 17,
+    "q": 2,
+    "b0_minus": 0,
+    "coset_size": 8
+   },
+   {
+    "m": 1847,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 923
+   },
+   {
+    "m": 31399,
+    "q": 2,
+    "b0_minus": null,
+    "coset_size": 7384
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(5755, 3631)->(6809, 4296)",
+  "mode": "turn",
+  "Dp_bits": 5745,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 509,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 508
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(6809, 4296)->(7863, 4961)",
+  "mode": "turn",
+  "Dp_bits": 6799,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 31,
+    "q": 6,
+    "b0_minus": 3,
+    "coset_size": 5
+   },
+   {
+    "m": 191,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 95
+   },
+   {
+    "m": 961,
+    "q": 6,
+    "b0_minus": 3,
+    "coset_size": 155
+   },
+   {
+    "m": 5921,
+    "q": 6,
+    "b0_minus": null,
+    "coset_size": 95
+   }
+  ],
+  "lane_plus": [
+   0,
+   6
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(7863, 4961)->(8917, 5626)",
+  "mode": "turn",
+  "Dp_bits": 7853,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 239,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 119
+   },
+   {
+    "m": 1195,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 476
+   },
+   {
+    "m": 64081,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 32040
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(8917, 5626)->(9971, 6291)",
+  "mode": "turn",
+  "Dp_bits": 8907,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 23,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 11
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(9971, 6291)->(11025, 6956)",
+  "mode": "turn",
+  "Dp_bits": 9961,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 71,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 35
+   },
+   {
+    "m": 2999,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 1499
+   },
+   {
+    "m": 86011,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 28670
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(12079, 7621)->(13133, 8286)",
+  "mode": "turn",
+  "Dp_bits": 12069,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 19,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 18
+   },
+   {
+    "m": 95,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 36
+   },
+   {
+    "m": 97,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 48
+   },
+   {
+    "m": 485,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 48
+   },
+   {
+    "m": 1843,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 144
+   },
+   {
+    "m": 9215,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 144
+   },
+   {
+    "m": 9409,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4656
+   },
+   {
+    "m": 47045,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 4656
+   },
+   {
+    "m": 67033,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 931
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(13133, 8286)->(14187, 8951)",
+  "mode": "turn",
+  "Dp_bits": 13123,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 8719,
+    "q": 6,
+    "b0_minus": 3,
+    "coset_size": 1453
+   }
+  ],
+  "lane_plus": [
+   0,
+   6
+  ],
+  "lane_minus": [
+   3,
+   6
+  ]
+ },
+ {
+  "pair": "(15241, 9616)->(16295, 10281)",
+  "mode": "turn",
+  "Dp_bits": 15230,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 47,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 23
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(16295, 10281)->(17349, 10946)",
+  "mode": "turn",
+  "Dp_bits": 16284,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 2039,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 1019
+   },
+   {
+    "m": 10195,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 4076
+   },
+   {
+    "m": 90907,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 30302
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(18403, 11611)->(19457, 12276)",
+  "mode": "turn",
+  "Dp_bits": 18392,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 53,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 52
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(20511, 12941)->(21565, 13606)",
+  "mode": "turn",
+  "Dp_bits": 20499,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 23,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 11
+   },
+   {
+    "m": 115,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 44
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(21565, 13606)->(22619, 14271)",
+  "mode": "turn",
+  "Dp_bits": 21553,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 17,
+    "q": 2,
+    "b0_minus": 0,
+    "coset_size": 8
+   },
+   {
+    "m": 41,
+    "q": 2,
+    "b0_minus": 0,
+    "coset_size": 20
+   },
+   {
+    "m": 697,
+    "q": 2,
+    "b0_minus": null,
+    "coset_size": 40
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(22619, 14271)->(23673, 14936)",
+  "mode": "turn",
+  "Dp_bits": 22606,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 43,
+    "q": 3,
+    "b0_minus": 0,
+    "coset_size": 14
+   },
+   {
+    "m": 5953,
+    "q": 3,
+    "b0_minus": 0,
+    "coset_size": 992
+   }
+  ],
+  "lane_plus": [
+   0,
+   3
+  ],
+  "lane_minus": [
+   0,
+   3
+  ]
+ },
+ {
+  "pair": "(23673, 14936)->(24727, 15601)",
+  "mode": "turn",
+  "Dp_bits": 23660,
+  "eps": 1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 367,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 183
+   },
+   {
+    "m": 431,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 43
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(24727, 15601)->(25781, 16266)",
+  "mode": "turn",
+  "Dp_bits": 24712,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 25,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 20
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(25781, 16266)->(50508, 31867)",
+  "mode": "straight",
+  "Dp_bits": 25766,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5167,
+    "q": 6,
+    "b0_minus": 3,
+    "coset_size": 861
+   }
+  ],
+  "lane_plus": [
+   0,
+   6
+  ],
+  "lane_minus": [
+   3,
+   6
+  ]
+ },
+ {
+  "pair": "(75235, 47468)->(125743, 79335)",
+  "mode": "straight",
+  "Dp_bits": 75219,
+  "eps": 1,
+  "eta": -1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 7,
+    "q": 2,
+    "b0_minus": 1,
+    "coset_size": 3
+   },
+   {
+    "m": 27239,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 13619
+   }
+  ],
+  "lane_plus": [
+   0,
+   2
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(125743, 79335)->(176251, 111202)",
+  "mode": "turn",
+  "Dp_bits": 125725,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 23,
+    "q": 1,
+    "b0_minus": null,
+    "coset_size": 11
+   },
+   {
+    "m": 42937,
+    "q": 3,
+    "b0_minus": 0,
+    "coset_size": 3578
+   }
+  ],
+  "lane_plus": [
+   0,
+   3
+  ],
+  "lane_minus": null
+ },
+ {
+  "pair": "(301994, 190537)->(478245, 301739)",
+  "mode": "straight",
+  "Dp_bits": 301971,
+  "eps": -1,
+  "eta": -1,
+  "sigma_prime_of_plus": -1,
+  "divisors": [
+   {
+    "m": 15661,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 15660
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ },
+ {
+  "pair": "(478245, 301739)->(780239, 492276)",
+  "mode": "straight",
+  "Dp_bits": 478227,
+  "eps": -1,
+  "eta": 1,
+  "sigma_prime_of_plus": 1,
+  "divisors": [
+   {
+    "m": 5,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 4
+   },
+   {
+    "m": 20789,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 20788
+   },
+   {
+    "m": 58411,
+    "q": 1,
+    "b0_minus": 0,
+    "coset_size": 58410
+   }
+  ],
+  "lane_plus": [
+   0,
+   1
+  ],
+  "lane_minus": [
+   0,
+   1
+  ]
+ }
+]

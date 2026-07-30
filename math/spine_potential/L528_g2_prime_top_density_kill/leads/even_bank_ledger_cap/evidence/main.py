@@ -65,6 +65,25 @@ def log2_3_window(q: int = 1 << 20) -> tuple[F, F]:
     return F(lo, q), F(lo + 1, q)
 
 
+def stage_net_positive(A: int, B: int) -> bool:
+    """Decide A*log2(9/8)-B*log2(4/3)>0 by integer powers."""
+    require(A >= 0 and B >= 1, "stage-net-domain")
+    return 3 ** (2 * A + B) > 2 ** (3 * A + 2 * B)
+
+
+def least_positive_A(B: int) -> int:
+    lo, hi = 0, 4 * B + 4
+    require(not stage_net_positive(lo, B), "stage-search-lower")
+    require(stage_net_positive(hi, B), "stage-search-upper")
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if stage_net_positive(mid, B):
+            hi = mid
+        else:
+            lo = mid
+    return hi
+
+
 def blocks_of(seed: int, nsteps: int) -> list[dict]:
     """Every COMPLETE anchor block of the orbit prefix, from L577(D)'s
     definitions: anchor r has x_r+1 = 2^d m with d >= 1 and (r == 0 or
@@ -271,55 +290,70 @@ def leg_e(drop_cone: bool = False) -> dict:
 
 # ---------------------------------------------------------------------- leg F
 
-def leg_f(witness_density: bool = False) -> dict:
-    """The residual corner is (d,g)-ledger-satisfiable (stage-doubled word).
+def leg_f(claim_divergence: bool = False) -> dict:
+    """Certify that the removed stage-doubled word has a convergent series.
 
-    Two block types only -- (2,1) with Delta = 2 log_2 3 - 3 > 0 and (1,1) with
-    Delta = log_2 3 - 2 < 0, the fence-witness stream's own alphabet -- at a
-    tuned density.  Stage n uses B = 4**n cheap (1,1) blocks and just enough
-    (2,1) blocks to net a bounded positive gain in R, so R grows linearly in the
-    stage index while the block count grows like 4**n: R_j = Theta(log_2 j),
-    which puts the word inside the corner.  With ``witness_density`` the (1,1)
-    blocks are placed only at j = 2**t instead -- the fence-witness density --
-    and the slope excess becomes linear, taking the word out of the corner.
+    Stage n contains A_n gain blocks followed by B_n loss blocks.  The exact
+    rule has one surplus gain beyond the least positive net, so stage endpoints
+    contract ``2^{-R}`` by more than 8/9.  Ordered geometric sums then give the
+    whole series bound 108.  ``claim_divergence`` is the live red mutation:
+    putting this word back as a witness must fail after the certificate is
+    established.
     """
-    L3_lo, L3_hi = log2_3_window()
-    up_lo, up_hi = 2 * L3_lo - 3, 2 * L3_hi - 3          # Delta of (2,1)
-    dn_lo, dn_hi = L3_lo - 2, L3_hi - 2                  # Delta of (1,1)
+    L20, H20 = log2_3_window(1 << 20)
+    up_lo, up_hi = 2 * L20 - 3, 2 * H20 - 3
+    dn_lo, dn_hi = L20 - 2, H20 - 2
     require(up_lo > 0 > dn_hi, "two-type-signs")
 
-    word: list[tuple[int, int]] = []
-    R_lo = R_hi = F(0)
+    r = (2 - H20) / (2 * L20 - 3)
+    require(r == F(217599, 89089), "stage-rule-r", f"r={r}")
+    expected_A = [4, 11, 41, 158, 627, 2503, 10006, 40019, 160073]
     stages = []
-    for n in range(9):
-        if witness_density:
-            # the fence-witness density: one cheap block per power of two
-            A, B = 4**n, 1
-        else:
-            B = 4**n
-            # A from the PESSIMISTIC ends of both enclosures, so the stage's
-            # net gain is positive by construction.
-            A = int(B * (-dn_hi) / up_lo) + 2
-        net_lo = A * up_lo + B * dn_hi
-        net_hi = A * up_hi + B * dn_lo
-        require(net_lo > 0, "stage-net-positive", f"n={n} {net_lo}")
-        require(net_hi <= 6 * up_hi, "stage-net-bounded", f"n={n} {net_hi}")
-        word += [(2, 1)] * A + [(1, 1)] * B
-        R_lo += net_lo
-        R_hi += net_hi
-        stages.append((n, A, B, len(word), R_lo, R_hi))
+    for n, expected in enumerate(expected_A):
+        B = 4**n
+        A = int(r * B) + 2
+        require(A == expected, "stage-A", f"n={n} A={A}")
+        require(stage_net_positive(A - 1, B), "stage-surplus-gain",
+                f"n={n} A={A} B={B} least={least_positive_A(B)}")
+        # Correct enclosure pairing: lower with lower, upper with upper.
+        net_lo = A * up_lo + B * dn_lo
+        net_hi = A * up_hi + B * dn_hi
+        require(0 < net_lo < net_hi, "stage-correct-enclosure", f"n={n}")
+        stages.append((n, A, B, net_lo, net_hi))
 
-    require(all(stages[i + 1][4] > stages[i][4] for i in range(len(stages) - 1)),
-            "NT-R-increasing")
-    # R linear in the stage index against block growth 4**n gives the exponent
-    c_hi = 6 * up_hi / F(2)
-    require(c_hi < 1, "corner-exponent-below-one", f"c={c_hi}")
-    hits = [j for j in range(len(word) - 1)
-            if 3 * word[j + 1][0] <= 2 * word[j][1] + 5]
-    require(len(hits) == len(word) - 1, "H2-at-every-hop",
-            f"{len(hits)}/{len(word) - 1}")
-    return {"stages": stages, "blocks": len(word), "exponent": c_hi,
-            "R": (R_lo, R_hi), "h2_hops": len(hits)}
+    L21, _ = log2_3_window(1 << 21)
+    gamma_lower = (2 * r + 1) * L21 - (3 * r + 2)
+    require(gamma_lower == F(346109, 186833174528),
+            "fixed-stage-margin", f"margin={gamma_lower}")
+
+    U, V = F(8, 9), F(4, 3)
+    gain_bound = U / (1 - U)
+    reverse_loss_bound = 1 / (1 - 1 / V)
+    total_bound = (gain_bound + reverse_loss_bound) / (1 - U)
+    require(gain_bound == 8 and reverse_loss_bound == 4
+            and total_bound == 108, "stage-series-bound")
+
+    # Record, and thereby fix, the old endpoint cross-pairing defect.
+    _, A8, B8, correct_lo, correct_hi = stages[-1]
+    wrong_lo = A8 * up_lo + B8 * dn_hi
+    wrong_hi = A8 * up_hi + B8 * dn_lo
+    require(correct_lo < wrong_lo and wrong_hi < correct_hi,
+            "stage-cross-pairing-detected")
+
+    if claim_divergence:
+        # The mutation restores the word as a divergence witness.  Divergence
+        # of the ordered series needs the stage contraction to fail, i.e. the
+        # exact per-B margin r*alpha - beta to be non-positive.  The computed
+        # margin decides; the leg fires because it is positive.
+        require(gamma_lower <= 0, "stage-witness-series-converges",
+                f"exact margin {gamma_lower} > 0 forces sum < {total_bound}")
+    return {
+        "stages": stages,
+        "blocks_checked": sum(A + B for _, A, B, _, _ in stages),
+        "margin": gamma_lower,
+        "total_bound": total_bound,
+        "cross_gaps": (wrong_lo - correct_lo, correct_hi - wrong_hi),
+    }
 
 
 # ---------------------------------------------------------------------- leg G
@@ -399,9 +433,22 @@ def leg_h(super_log: bool = False) -> dict:
 
     All decisions and checks are integer comparisons:
       R_j < tau_j        <=>  3^{2D} < 2^{2(D+E)} (j+2)^{2 theta}
-      band |R-tau| <= 1  <=>  3^{2D} within factor 4 of 2^{2(D+E)} (j+2)
-      minorant 2^{-R_j} >= (1/2)(j+2)^{-1/2}  <=>  3^{2D} <= 4*2^{2(D+E)}(j+2)
+      band |R-tau| < 1   <=>  3^{2D} strictly within factor 4 of 2^{2(D+E)}(j+2)
+      minorant 2^{-R_j} > (1/2)(j+2)^{-1/2}  <=>  3^{2D} < 4*2^{2(D+E)}(j+2)
     """
+    # All-step induction certificate.  For j>=2 the target increment is
+    # bounded by the j=2 value: ((j+3)/(j+2))^3 <= (5/4)^3 < 2, hence
+    # Delta_j<1/6.  Meanwhile alpha>1/6 and beta<1/2.
+    require(5**3 < 2 * 4**3, "greedy-target-increment-below-sixth")
+    require(9**6 > 2 * 8**6, "greedy-alpha-above-sixth")
+    require(16 < 18, "greedy-beta-below-half")
+    # First two choices are gains and R_2 lies strictly inside the unit band:
+    # alpha < (1/2)log2(3), and 0 < 2alpha < 1.
+    require(9**2 < 3 * 8**2, "greedy-first-two-gains")
+    require(8**2 < 9**2 < 2 * 8**2, "greedy-base-band")
+    # The two symbolic case bounds use only the four strict inequalities above.
+    all_step_certificate = True
+
     J = 20_000
     n3 = n2 = 1
     D = E = 0
@@ -425,14 +472,17 @@ def leg_h(super_log: bool = False) -> dict:
         # V = 1 (and Q <= 4: later anchors contribute 6 - 2(1 + 2k) < 0)
         jj = j + 1
         if not super_log:
-            if not (n3 * 4 >= n2 * (jj + 2) and n3 <= n2 * (jj + 2) * 4):
+            if not (n3 * 4 > n2 * (jj + 2) and n3 < n2 * (jj + 2) * 4):
                 band_ok = False
-        if not (n3 <= 4 * n2 * (jj + 2)):
+        if not (n3 < 4 * n2 * (jj + 2)):
             minorant_ok = False
     require(band_ok, "greedy-band")
     require(minorant_ok, "greedy-minorant",
             "2^(-R_j) >= (1/2)(j+2)^(-1/2) failed")
-    return {"blocks": J, "D": D, "E": E}
+    require(min(5 * d + 2 - 3 * dp for d in (1, 2) for dp in (1, 2)) == 1,
+            "greedy-strict-suffix-record")
+    return {"blocks": J, "D": D, "E": E,
+            "all_step_certificate": all_step_certificate}
 
 
 # ------------------------------------------------------------------------ main
@@ -475,15 +525,15 @@ def main() -> int:
           f"A^3 3^(3O) P^3 <= 2^(5tau+Q) M^3 on {e['pairs']} pairs")
 
     f_ = leg_f()
-    print(f"PASS (F) residual corner is ledger-satisfiable: a word of "
-          f"{f_['blocks']} blocks over (2,1) and (1,1) alone satisfies NT, "
-          f"H2 at V=1 at all {f_['h2_hops']} hops, and "
-          f"sum_j 2^(-R_j) = infinity (exponent c <= "
-          f"{float(f_['exponent']):.6f} < 1)")
-    print("         stage   (2,1)x A   (1,1)x B     blocks    R_j enclosure")
-    for n, A, B, nb, rl, rh in f_["stages"]:
-        print(f"         {n:5d}  {A:9d}  {B:9d}  {nb:9d}    "
+    print(f"PASS (F) stage-doubled word removed as a witness: exact rule "
+          f"r=217599/89089 has r*alpha-beta > {f_['margin']}; ordered "
+          f"series is < {f_['total_bound']}, not divergent")
+    print("         stage   (2,1)x A   (1,1)x B     corrected net enclosure")
+    for n, A, B, rl, rh in f_["stages"]:
+        print(f"         {n:5d}  {A:9d}  {B:9d}    "
               f"[{float(rl):8.5f}, {float(rh):8.5f}]")
+    print(f"         corrected endpoint pairing detects old cross-gaps "
+          f"{f_['cross_gaps'][0]}, {f_['cross_gaps'][1]}")
 
     g = leg_g()
     print(f"PASS (G) word-decided dichotomy skeleton on {g['orbits']} "
@@ -493,18 +543,21 @@ def main() -> int:
           f"ratio = 1 - 2^(-(2k-1)) exact on (4^k-1)/3, k=7..12")
 
     h = leg_h()
-    print(f"PASS (H) adaptive-greedy corner word ({h['blocks']} blocks): "
-          f"band |R_j - (1/2)log2(j+2)| <= 1 at every j, so NT holds and "
-          f"2^(-R_j) >= (1/2)(j+2)^(-1/2) at every j: sum diverges "
-          f"(p-series 1/2); H2 at V=1 and Q <= 4 at every hop over this "
-          f"alphabet")
+    print(f"PASS (H) adaptive-greedy all-step certificate: "
+          f"(5/4)^3<2, (9/8)^6>2, beta<1/2 and the first-two-step base "
+          f"prove |R_j-(1/2)log2(j+2)|<1 for every j; "
+          f"{h['blocks']} blocks replayed exactly")
+    print("         Therefore NT and 2^(-R_j)>(1/2)(j+2)^(-1/2) hold "
+          "for all j; strict suffix-score drop proves every anchor pd with "
+          "Q in {1,4}, hence H2 at V=1")
 
     fires(lambda: leg_ab(mutate_factorisation=True), "(A) drop (1+u)")
     fires(lambda: leg_ab(invert_cap=True), "(B) invert 2^(-R) -> 2^(+R)")
     fires(lambda: leg_c(mutate_coefficient=True), "(C) coefficient log_2(3)-2")
     fires(lambda: leg_d(widen_lower=True), "(D) widen 1/(2x'+1) -> 1/(2x'-1)")
     fires(lambda: leg_e(drop_cone=True), "(E) drop the cone charge Q_r")
-    fires(lambda: leg_f(witness_density=True), "(F) fence-witness density")
+    fires(lambda: leg_f(claim_divergence=True),
+          "(F) reinsert convergent stage word as witness")
     fires(lambda: leg_g(tighten_upper=True), "(G) tighten upper to 1/(x'+1)")
     fires(lambda: leg_h(super_log=True), "(H) super-log target theta=3/2")
     print("PASS all eight mutations fired")

@@ -2,31 +2,32 @@
 name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 desc: |
   Open route: the transport-recursion induction in its
-  general form -- an exact descent identity moves offset-windowed
-  coset minima between consecutive rungs with explicit affine
-  loss, and elementary anchored-window floors supply the
-  unconditional base, so fixed-window-all-rungs collapses to one
-  finite certified computation plus the generic-offset residue.
+  general form -- the strengthened (beta-general, canonical-range)
+  descent lemma moves offset-windowed coset minima between
+  consecutive rungs with exact drift and asymmetric loss; the
+  scalar (beta-erased) forms are dead by exact bricks; sign, beta,
+  and phase transport in closed form; the residual price maps onto
+  DL-POSITION + DL-ANCHOR plus one anchor-side bit.
   Tier-0 lead material; nothing here is a claim of record.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-28T08:14:54Z
+updated: 2026-07-30T02:44:30Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/_index|evidence/]]:
-Bounded route evidence for transport_window_induction: exact conductor-step,
-descent-carry, Bezout-walk, anchored-floor, anchor-zone, collapse-rung, 18-row
-prediction, and finite telescoped-loss checks on the prescribed ladder through
-(149,94), on both signs. Discrepancy of record: the ladder omits spine rung
-(5,3) (steps (3,2)-(5,3), (5,3)-(8,5) untested); canonical list unadjudicated
-(g2p front, at adoption). Route evidence only: no claim, tier, adoption,
-ranking, or missing minimum bound.
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/_index|evidence/]]: Bounded route evidence for transport_window_induction: exact
+conductor-step, descent-carry, Bezout-walk, anchored-floor,
+anchor-zone, collapse-rung, prediction, and telescoped-loss
+checks through (149,94), both signs; sigma_itinerary.json
+carries the per-pair orientation crossings. The formerly
+untested spine steps are covered by the sibling
+ladder_step_closure evidence leg. Route evidence only: no
+claim, tier, adoption, ranking, or missing minimum bound.
 
 ***
 
@@ -110,12 +111,66 @@ oddness excludes S=0.  The upper bound is only the triangle inequality (an
 equality for sigma=-1); it supplies no repulsion.  Thus the lemma is exact
 finite-step transport, not the missing quantitative minimum bound.
 
+**Strengthened transport lemma (beta-general, canonical range; rung:
+candidate proof).** Four verified strengthenings of the displayed descent,
+under the explicit hypotheses A > A_p >= 0, K > K_p >= 0; D, D_p > 1;
+gcd(D_p, 6) = 1; gcd(D, D_p) = gcd(e', D_p) = 1; and gcd(D, 6) = 1 (which
+the canonical section genuinely needs, automatic from A, K >= 1):
+
+1. **The 3^beta generalization** — formerly this card's named open item.
+   With y_t = [sigma 3^beta D_p^{-1} 2^t]_D under the one-sided lift
+   3^beta 2^t < D, and s_t = (y_t D_p - sigma 3^beta 2^t)/D, the
+   congruence becomes s_t ≡ -sigma eps 3^{beta-K_p} (e')^{-1} 2^t
+   (mod D_p), eps = sgn(2^A - 3^K).
+2. **Canonical range** (the load-bearing improvement):
+   1 <= s_t <= D_p - 1, replacing the triangle-inequality bound — s_t is
+   literally the canonical representative at D_p, so s_t = [g 2^t]_{D_p}
+   and the coset reading is available (a prime factor >= 5 of D_p cannot
+   divide 3^beta 2^t).
+3. **Exact drift identity**, replacing "slack ~ 2^T":
+   y_t/D = s_t/D_p + sigma 3^beta 2^t/(D D_p).
+4. **Asymmetric bounds** — the plus side loses nothing:
+   M(+1) >= ceil((D B + 3^beta 2^{t_-})/D_p) and
+   M(-1) >= max(1, ceil((D B - 3^beta 2^{t_+})/D_p)), so the minus side's
+   normalized loss is at most 3^beta 2^{t_+}/(D D_p).
+
+Runnable check (all four clauses plus the 228 + 228 spine cell census):
+`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/main.py`
+(exit 0 = green). The previously recorded evidence discrepancy — the
+ladder omitting spine rung (5,3) — is closed by that census, which covers
+the (3,2)-(5,3) and (5,3)-(8,5) steps. The reported beta = 0 phases
+(3, 11, 1686, 1001113, 9365962583, 1507584097278761,
+1146192361748037144726) are minimal because all seven periods are the
+exact multiplicative orders of 2 (established by the order-minimality
+check — prime-by-prime cofactor tests from the factored orders — not by
+the probe driver, which only verifies 2^period ≡ 1).
+
+**Permanent bricks (both exact; walling-grade obstructions).**
+
+- **The beta = 0 same-window scalar recurrence is FALSE.** At
+  (19,12)->(27,17), sigma = -1, window [0,12]:
+  33363*7153 + 2^4 = 47*5077565, so the transported minimum is 47 while
+  the ordinary predecessor minimum over both signs is 549; substituting
+  549 asserts max(1, ceil((5077565*549 - 2^12)/7153)) = 389708 > 33363 =
+  M_k. Four same-sign and two twin-paired exact failures across the bed.
+  The counterexample kills the scalar-substitution interface, not the
+  lemma: the lemma's own bound with B = 47 holds on all 14 sign rows.
+- **An anchored beta = 0 Zone-I lemma cannot telescope.** 0/7 nonseed
+  pairs admit any one-sided predecessor representation, exhausting both
+  signs, every predecessor beta, and every phase with
+  3^{beta'} 2^{r+T} < D_p. Beta-indexed re-entry exists (36 cells at 2 of
+  7 pairs) but at none of the five middle pairs — so **beta is a state
+  variable**, neither a universal repair nor a universal obstruction.
+
 **Collapse-rung check.** At (149,94)<-(84,53), the displayed Bezout reading
 survives: the residue of s_(t,beta) modulo D_(k-1) is beta-independent, and at
 beta=K the quotient lies in (0,D_(k-1)) and follows the borrow recurrence for
-both signs throughout the anchored interval.  The term "beta-shift" has no
-definition on this card; no stronger survival statement is inferred until one
-is supplied.
+both signs throughout the anchored interval.  The beta-shift is now defined
+and proved in closed form (the sibling lead's transport-shift law:
+beta' = beta + S at a turn, beta' = beta on a straight step, with
+sigma' = +/- sigma eps eta by mode — see
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]);
+no survival statement stronger than that closed form is inferred.
 
 **The 3-exponent budget re-opens at (149,94).** At this conductor the order of
 3 in (Z/D)^*/<2> is exactly 2: 343 divides D, ord_343(2)=147, and
@@ -129,15 +184,58 @@ bit rather than absorb it into an anchor translation.
 and nonzero size statement are proved above, and the displayed Bezout walk
 survives the (149,94) collapse rung for both signs.  The same computation
 finds the first genuine 3-index, so index-free closure is capped rather
-than smoothed over.  Still open: define any stronger beta-shift; identify
-the wall-relevant offset anchors rather than generic windows; and prove a
-quantitative lower bound strong enough to telescope.  No 18-cell prediction
-table is claimed until those anchors and the amplification loss are fixed.
+than smoothed over.  The beta-shift is now defined and proved (the
+closed-form transport shift on
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]),
+and the scalar (beta-erased) forms of the induction are dead by the
+permanent bricks above.  Still open: identify the wall-relevant offset
+anchors rather than generic windows; and prove a quantitative lower bound
+strong enough to telescope.  No 18-cell prediction table is claimed until
+those anchors and the amplification loss are fixed.
+
+**Consolidated route price.** The route's residual obligations map entirely
+onto already-filed objects: (1) the generic-offset phase repulsion — the
+whole remaining quantitative load — is DL-POSITION on
+[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
+(now lane-restricted by the (PRUNE) sieve recorded there, and carrying its
+Fourier fence); (2) the turn-quotient closure condition is dissolved
+(false at the <2> level, unnecessary at the <2,3> level — the
+ladder_step_closure sharpening); (3) beta-index transport is discharged in
+closed form; (4) orientation attachment reduces to a parity count plus one
+anchor-side bit (below); (5) the consumer-window weld is the same species
+as DL-ANCHOR (one window-identification theorem discharges both).
+Implication direction: weaker-but-informative relative to the missing
+generic-offset lower bound — exact transport, exact sieve, exact kills; no
+coset-minimum lower bound is proved or implied.
 
 **Sign-site.** The +1 enters twice: D_k is the realizer denominator
 |2^A - 3^K| (the +1's shadow), and the descent integer / Bezout ledger
 is the carry of the digit-ledger identity -- the mechanism sits at the
 digit recurrence and conductor arithmetic.
+
+**Orientation (one anchor bit).** The walk's orientation after any run of
+steps is sigma_k = sigma_anchor * prod_j f_j with f_j = +eps_j eta_j at a
+turn and -eps_j eta_j on a straight step — closed-form bookkeeping, all
+B-atoms in L146(IV)'s classification. The sigma-itinerary on the recorded
+spine (`evidence/sigma_itinerary.json`): the transport crosses sides at 4
+of 7 pairs — sign is a state variable of the walk, like beta and phase.
+The oriented content of the attachment obligation is exactly one bit at
+the anchor rung — which side the c = +1 consumer's geometry occupies —
+and that bit is L568's BOTH SIGNS clause (tier 0); everything else is
+proved bookkeeping. At the 21 (PRUNE)-dead pairs no re-entry can swap
+sides, so re-entry events cannot silently re-anchor the orientation along
+those stretches.
+
+**Double-pricing fence (posing language).** Per L146(IV): this
+instrument's genuine Archimedean bank is the residue-size floor B and the
+canonical sections — magnitude data on residues, not recoverable from
+exponents; sign is consumed against that bank at the ordered equality
+y_t D_p - sigma 3^beta 2^t = D s_t. The Zone-I window 3^beta 2^t < D is,
+after taking logs, a linear inequality in the exponent lattice (beta, t) —
+tape-side data in Archimedean costume. A pose that counts the Zone-I
+inequality as the Archimedean consumption double-prices the exponent
+data; the genuine R side of this instrument is residue smallness in
+anchored windows — DL-POSITION — never the window inequality.
 
 **Fences.** Offset-windowed, per-prime, index-carrying,
 chain-compatible by construction; no Fourier object, no

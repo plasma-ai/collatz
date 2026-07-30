@@ -139,14 +139,29 @@ front's kill as its first gap in chain order is accepted as accurate.
    ([[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]:
    bounded-bank CONSECUTIVE pd pairs die past an explicit `δ*(M)`, giving
    under H1 the pair-max bank law `≥ φ(Q_n) → ∞` at density 1/2,
-   import-gated, unverified) and the 2-adic per-hop route (this ladder's
-   `dlog_linear_forms_trichotomy`, burst-gap residual) — both gated on ONE
-   source-carried import row (linear forms in two/three logs, archimedean
-   and 2-adic legs). What remains between the strongest staged fragment
-   and the bar is exactly: (i) the import row's mint; (ii) single-sided
-   low returns; (iii) the localization from pair-max/density-1/2 (or
-   per-block ratchet) to per-window eventually-always — the burst gap;
-   (iv) levels → increments in the bar's currency. This is still a
+   minted as [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]],
+   unverified) and the 2-adic per-hop route (this ladder's
+   `dlog_linear_forms_trichotomy`, burst-gap residual) — the ONE
+   source-carried import row both were gated on is MINTED
+   ([[g1_tower/L591_linear_forms_import_row/_index|L591]], fidelity audit
+   with the pooled steward). What remains between the strongest staged
+   fragment and the bar is exactly: (i) the import row's mint — DONE
+   (L591); (ii) single-sided low returns; (iii) the localization
+   from pair-max/density-1/2 (or per-block ratchet) to per-window
+   eventually-always — the burst gap; (iv) levels → increments in the
+   bar's currency — SHARPENED BY THEOREM: the door's design-outcome
+   obstruction record proves NO finite-window additive local-currency
+   law exists at all (three walls: the corrected 3-adic dictionary, the
+   cheap-window disproof, extended post-tape universality), so (iv)'s
+   surviving forms are the per-orbit ineffective quantifier or an
+   instrument consuming the infinite tail — and the pinch re-aims at
+   integrality itself: the bank comparison is positional (LEMMA A of
+   [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality]]),
+   divergence is exactly positional, and L527 ⟺ TIF\* (every DIV\*∧H1
+   word has non-terminating 2-adic seed —
+   [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]],
+   the second-map seed of record: it removes the block/window/ledger
+   machinery and names the one non-positional input). This is still a
    cross-hop, pd-history-conditional covariance object (what the L34
    ghost lacks and any candidate must consume: carry sign, LOCK
    divisibility, coset representatives, bound ACROSS hops conditional on

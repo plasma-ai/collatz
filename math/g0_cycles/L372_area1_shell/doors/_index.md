@@ -10,12 +10,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-29T22:33:42Z
+updated: 2026-07-30T02:24:28Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
 
 [[g0_cycles/L372_area1_shell/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse/]]: Open door (bar fixed before pricing): extend the convergent-cell
+shell mechanism to r distinct signed unit seams through the r-free
+staircase cover (Cond_r) plus, at Cond_r-failing levels, a usable
+depth collapse UC_mS -- the depth-m determinant identity is exact
+and its gcd clause is EXACTLY cross-conductor coprimality (no new
+information), so the whole open content is Archimedean: a proved
+size bound on the normalized collapse. First rung r = 3. The
+depth-free frame (m >= 2, one-step lattice trades) certifies every
+configuration sampled at the whole close-or-kill horizon
+j in {8,10,11,12,13}; the exact base tables close j = 3,4,5,6 in
+both census conventions. The mixed 2+1 partition is a separate
+named rung (two explicit one-parameter families); the magnitude-3
+partition is cycle-vacuous. Promoted from
+L576's area_r_staircase_cover lead; its research record is kept
+whole below.
 
 [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound/]]:
 Open door: G0 as a gcd UPPER bound. A fibration lemma sends every word at cell
@@ -41,9 +57,10 @@ commissioned audit refuted the old 3.47/2.47 margins (exact
 every magnitude as L587 (candidate proof, tier-1 inputs only,
 letter-invalid hence cycle-vacuous above magnitude 1). The live
 frontier is the independent audit of the repaired dossier; the
-r >= 3 family is re-classified by the area_r_staircase_cover
-lead. The recorded 4-term S-unit premise and the 92.8/76.0
-percent split are repaired as unsupported.
+r >= 3 family is re-classified by the area_r_usable_depth_collapse
+door (promoted from the area_r_staircase_cover lead). The recorded
+4-term S-unit premise and the 92.8/76.0 percent split are repaired
+as unsupported.
 
 ***
 

@@ -17,7 +17,7 @@ updated: 2026-07-29T13:37:02Z
 
 ***
 
-Proof, in the statement's notation. Throughout, x_1 = n is the cycle
+Candidate proof, in the statement's notation. Throughout, x_1 = n is the cycle
 minimum, x_{i+1} = (3 x_i + 1)/2^{a_i} the odd orbit, and the word is
 the orbit's own letter sequence -- the observation the whole fence
 rests on.
@@ -35,11 +35,18 @@ drop identity (t(n) = v_2(n+1); t >= 2 steps are the v = 1 spine
 steps) read in word-position form. Consequently s_1 = v_2(n+1), and
 s_{m+1} - s_m = v_2(x_{s_m + 1} + 1) for every m >= 1.
 
-The cell form of the first law: at any cell (K, A) with
-Delta = 2^A - 3^K, for odd n,
-n Delta - 3^K = n 2^A - (n+1) 3^K, and v_2(n+1) <= log_2(n+1) < A,
-so v_2(n Delta - 3^K) = v_2(n+1). (This is the bridge between the
-fence and the floor-adic mechanism of
+The conditional cell form is separate from the unconditional orbit
+law. At a cell (K,A), let t=v_2(n+1) and suppose explicitly that
+t<A. Since n is odd, the two terms in
+
+    n Delta - 3^K = n 2^A - (n+1)3^K
+
+have distinct 2-adic valuations A and t. Their difference therefore
+has valuation t, proving
+v_2(n Delta - 3^K)=v_2(n+1). Equivalently, the required valuation
+condition is 2^A not dividing n+1. The size inequality n+1<2^A is a
+convenient sufficient condition, not a logically equivalent one.
+(This is the bridge between the fence and the floor-adic mechanism of
 [[g0_cycles/L369_corner_slice_2e58/_index|L369]]: the "2-adic decoder"
 of a window integer is the Syracuse orbit itself.)
 
@@ -69,9 +76,10 @@ so
 
 ## 4. The corner caps, by integer comparison
 
-A gap of size k demands 2^k | (x+1), hence 2^k <= x + 1. With
-n <= X* < 2^74 (X* + 1 < 2^74, so also s_1 = v_2(n+1) <= 73; the
-stated s_1 <= 74 is the sound round cap):
+A gap of size k demands 2^k | (x+1), hence 2^k <= x + 1. At the
+corner, n <= X* and X* + 1 < 2^74 < 2^A. Thus the conditional cell
+translation applies, and s_1=v_2(n+1)<=73 (the stated s_1<=74 is the
+sound round cap):
 
 - **s_2 given s_1 = t:** from step 2,
   2^{s_2 - t} <= x_{t+1} + 1 <= (3^t (X*+1) + 2^t)/2^{t+1}, i.e.
@@ -90,10 +98,15 @@ stated s_1 <= 74 is the sound round cap):
   an over-count by construction (the per-(t, r) caps are below the
   uniform ones), which is the safe direction for a vacuity claim.
 
-The readable form in the statement's (iii) --
-s_{m+1} - s_m <= log_2(X*) + s_m log_2(3/2) - m -- is the base-2
-logarithm of step 3's bound; the evidence certifies every displayed
-cap by the exact integer comparison, never by a float.
+Combining step 3 with 2^k<=x+1 gives the exact necessary comparison
+
+    2^{s_{m+1}+m}
+      < 3^{s_m}(X*+2^m)+2^{s_m+m}.
+
+This is the design fence stated in (iii). The tempting shorter
+expression with log_2(X*) alone drops the positive 2^m and +1 terms
+and is not used. The evidence certifies every displayed numerical cap
+by the exact integer comparison, never by a float.
 
 ## 5. The design fence
 
