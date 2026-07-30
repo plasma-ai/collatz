@@ -31,9 +31,14 @@ updated: 2026-07-30T03:12:41Z
 
 ***
 
-Second design datum for the r2 plank's production port, extending
-`evidence/shared_prefix_miniport/` by the first of its four named
-production sieves. Path-merging here is the paper's named sieve, not
+Port engineering datum beside `evidence/shared_prefix_miniport/`,
+validating the classwise-exact propagation of the path-merging sieve.
+FENCE CONTEXT (the route index's r2 fence, binding): path-merging and
+mod-9 smaller-predecessor cuts are UNSOUND as cycle-minimum exclusions
+in this map's census — their licence is strong induction on starts, a
+convergence census's — so this datum is consumable for
+convergence-census work only, never as a sieve owed to this map's
+kill. Path-merging here is the paper's named sieve, not
 DP-state memoization: a residue class at state `(n_0, m, k, f)` with
 `m = T^k(n_0)` is pruned when `m == 2 (mod 3)` and `(2m - 1)/3 < n_0`.
 The port grounds the prune's classwise exactness in the affine identity
@@ -45,7 +50,7 @@ T-iteration applying the same path-joining predicate at every prefix
 produced ZERO survivor-bitvector mismatches at N = 20, 22, 24
 (5,505,024 total inputs). Against the descent-only recursion the merge
 cuts visited nodes by 18.755% / 16.787% / 17.948% and the state rate at
-N = 24 from 0.175332 to 0.143862 states per input. Remaining named
-production sieves, in leverage order for the same class tree:
-odd-even-even next (same-tree prune), then mod-9 and the corner budget,
-which act at different or more expensive layers.
+N = 24 from 0.175332 to 0.143862 states per input. The adjacent named
+sieves of the same paper (odd-even-even, mod-9) sit under the same
+fence for this map; the corner-budget layer is this route's own sound
+instrument (L619) and needs no port.

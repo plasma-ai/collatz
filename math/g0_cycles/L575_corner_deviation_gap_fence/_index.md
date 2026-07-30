@@ -44,7 +44,9 @@ statement: |
   s_1 <= 74 (indeed <= 73); if s_1 <= 26 then s_2 <= 114 (the cap
   t + max{k : 2^{k+t+1} <= 3^t (X*+1) + 2^t}, maximised at t = 26);
   unconditionally s_2 <= 190; and s_2 >= 150 forces s_1 >= 49. A
-  sparse-comb word (L573's family) can be a candidate word only
+  sparse-comb word (L573's family) can be a candidate word (that is,
+  the min-rotation word of a hypothetical corner cycle whose minimum
+  lies in the window just stated) only
   with r <= 114 and comb spacing h <= 138 (the m = 2 gap cap at
   r = 114), i.e. for at most 2397 * 137 = 328389 of its parameter
   triples. (iii) THE DESIGN FENCE: a corner word family whose
@@ -69,7 +71,7 @@ status: proved
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T01:15:47Z
+updated: 2026-07-30T06:29:45Z
 ---
 
 # g0_cycles/L575_corner_deviation_gap_fence
@@ -92,7 +94,9 @@ fence (letter/run laws brute-forced, the repaired cell translation
 swept under v_2(n+1) < A, the predecessor witness checked outside
 that fence, and the closed-form caps
 s_2 <= 114 / 190, the s_1 >= 49 band condition, the h <= 138 comb
-cap, and the vacuity verdicts on L573/L574; 15 checks), and a
+cap, and the vacuity verdicts on L573/L574 -- L573's r >= 145
+tail threshold verified against its exact guard inequality rather
+than asserted as a literal comparison; 15 checks), and a
 no-shared-code re-derivation of every cap in pure integer
 arithmetic including the witness that the superseded iterated
 bound is not an element upper bound (12 checks).
@@ -160,12 +164,24 @@ restated whole is the open act; no independent tier is asserted.
 - [x] REPAIR: the cell identity is restated under
   v_2(n+1) < A; the stronger corner size fence is explicit, and the
   missing regression makes the documented 15-check leg contain
-  exactly 15 exit-determining checks.
+  exactly 15 exit-determining checks -- each falsifiable by
+  perturbing the content it asserts, the tail-threshold comparison
+  bound to L573's exact guard inequality rather than to two
+  literals.
 - [ ] Independent adversarial audit of the restated whole.
 - [ ] Depth extension if a successor family needs it: caps on s_3 and
   beyond follow from the same element bound (the m = 2 instance
   already gives the h <= 138 comb cap); file as a sharpening of the
   repaired row, never a new claim.
+- [ ] Precision debt on the depth-2 sentence: an exact measured
+  footprint for Corollary G2's fence interaction exists (at most
+  1402 of its 10395 outer-box pairs candidate-relevant — 8204 fail
+  the m = 1 cap outright, 616 more admit no fence-compatible s_3 —
+  and the fence provably excludes no window integer, needing
+  v_2(x_{t+1}+1) >= 118 against ~2^71.3 window minima), derived on
+  the corner-repairs verification chain but with no in-tree runnable
+  evidence yet; the sentence upgrades only when the footprint
+  computation lands under this row's evidence and re-runs green.
 
 **Next:** independently audit the restated whole; then apply, do not
 extend -- every future corner family design starts by checking (iii).

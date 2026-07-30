@@ -163,7 +163,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"N9 NORM: ||w||_1 = ||mu||_1 lambda/(lambda-1) = {infinite_norm}")
     print("N9 IDENTITY: Pw = lambda(w-mu) (finite-tail form asserted exactly)")
     print("N9 MUTATIONS: false denominator and duplicated image rejected")
-    print(f"wrote {args.output}")
+    print(f"wrote output/{args.output.name}")
     print("RESOLVENT EXACT ASSERTIONS PASSED")
     return 0
 

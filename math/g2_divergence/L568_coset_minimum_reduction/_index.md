@@ -70,7 +70,7 @@ tier: 0
 depends_on:
   - L545
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-29T12:32:01Z
+updated: 2026-07-30T04:42:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction
@@ -200,14 +200,22 @@ here asserts the windowed table's constants.
 
 ## Roadmap
 
-- [ ]
+- [x]
   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
-  -- the 18/18 windowed table is author-recorded only; owed before any consumer
-  leans on the windowed constants.
+  -- MET at recorded standing: the independent adversarial recomputation is
+  the evidence leg at `evidence/windowed_table_independent/` (two disjoint
+  exact-integer generators, byte-identical; convention reading ruled on the
+  door). Consumers lean on the leg's constants at recorded standing.
 - [ ]
   [[g2_divergence/L568_coset_minimum_reduction/doors/scope_fence_overlap/_index|scope_fence_overlap]]
   -- locked-block conductors beyond the ladder family; the
-  full-period-to-windowed transport corollary unwritten.
+  full-period-to-windowed transport corollary unwritten -- and now
+  MEASURED as a genuine seam, not a formality: the full-period law loses
+  exactly the integer lift of the transported carry, and the pinned-window
+  membership interface is 0-hit dead at two rungs (the
+  [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break
+  lead]]). Any corollary written here must carry the lift or change
+  interface.
 - [ ]
   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
   -- THE object: no repulsion mechanism lower-bounds any windowed coset minimum.
@@ -217,15 +225,14 @@ here asserts the windowed table's constants.
 
 **Next:**
 
-1. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
-   -- the cheapest promotion on the whole road and prerequisite for any serious
-   bound attempt.
+1. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+   -- the transport-recursion induction's probe family is EXHAUSTED (the
+   rung_transfer_break lead: lift loss by witness, repairs circular by
+   identity, membership 0-hit at two rungs); the door's next pose buys
+   position/anchor content (the dominance interface) or a different
+   repulsion species. L337's N1/N5/N5-general closed forms remain the
+   proved arithmetic under any successor.
 2. [[g2_divergence/L568_coset_minimum_reduction/doors/scope_fence_overlap/_index|scope_fence_overlap]]
-   -- statement work, not new mathematics: extend or fence the family's
-   generation rule; write the windowed transport corollary.
-3. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
-   -- open with the transport-recursion induction (the general transport form,
-   not the observed 13-recurrence); its proved arithmetic is
-   [[g0_cycles/L337_necklace_gcd_package/_index|L337's N1/N5/N5-general closed
-   forms -- the bilinear step law and the +-(D_{j-1})^{-1}<2> residue coset on
-   the convergent ladder]].
+   -- statement work with measured content: the windowed transport
+   corollary must now be written against the lead's exact loss law, or the
+   fence redrawn.

@@ -57,10 +57,10 @@ statement: |
     46-node antichain of mass 5344744/4782969); the caterpillar separation
     (indicator-dead from j = 11, content-feasible at theta = log_2(15/8)).
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-07-30T02:42:46Z
 ---
 
 # g2_divergence/L585_regular_variation_capacity_package
@@ -74,7 +74,8 @@ corollary, and finite-antichain feasibility theorem.
 resolvent checks for L585.
 
 [[g2_divergence/L585_regular_variation_capacity_package/verification_record|verification_record]]: Adopted candidate verification record for the four Theorem R clauses,
-including the N9 evidence defect and its filing-time repair.
+including the N9 evidence defect and its filing-time repair, and the
+root's non-author countersign that warrants the tier-1 assertion.
 
 ***
 

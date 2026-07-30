@@ -7,11 +7,13 @@ desc: |-
   reversible computing), Wang 1963 (the tag/lag-system frame) --
   the three lineages the novelty door names, pinned as the
   attribution baseline and candidate census techniques for its
-  charged, still-unexecuted search.
+  charged, still-unexecuted search; and the minimal-gap object --
+  the first pass at the minimal_programmable_extension door's bar,
+  with the compiler probe, three fences, and the priced bridge.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-28T09:00:00Z
+updated: 2026-07-30T04:35:41Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads
@@ -27,11 +29,28 @@ cellular automata; Wang 1963 is the tag/lag-system frame the door names.
 Attribution baseline plus candidate census techniques past start length 14;
 extends the shelf's held De Mol 2009 input to the tradition.
 
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|minimal_gap_object/]]: Open lead: the minimal-gap object for the commissioning door. The
+mechanism is residue-decoded prime-exponent simulation; the axis
+card prices six extension axes with the +1's placement on each;
+the bridge obligation states exactly what a family-to-instance
+hardness transfer would need. Three fences: no prime-power branch
+modulus admits a step-exact separable two-counter simulation
+(single-completion fence, with its exact arithmetic criterion);
+the modulus axis has no decidable floor above m = 1, so the band
+from the instance to Kascak's 396 is open on both sides; and
+state sharing never beats bisimulation reduction, decrement-routed
+chains excepted. Tier 0.
+
 ***
 
-One lead stands on this claim: the immortality-tradition citation
+Two leads stand on this claim. The immortality-tradition citation
 pin -- the three verified citations (Hooper 1966, Kari-Ollinger 2008,
 Wang 1963) pinning the lineages the novelty_against_the_literature
 door names, carried as the attribution baseline and candidate census
 techniques for the door's charged search, with the shelf's held
-De Mol 2009 survey as the stack they extend.
+De Mol 2009 survey as the stack they extend. And the minimal-gap
+object -- the first pass at the minimal_programmable_extension
+door's bar (a): the mechanism, the six-axis card with the +1's
+placement on each axis, the priced bridge obligation, the compiler
+probe green at modulus 6Q, and the three fences, single-completion
+first among them.

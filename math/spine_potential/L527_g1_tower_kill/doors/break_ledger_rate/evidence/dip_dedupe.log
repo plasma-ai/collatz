@@ -1,0 +1,6 @@
+unique (1,5) length-3 entry states: 4
+by exit: {'B': 1, 'A': 3}
+words: {'1:2->2:3->3:4': 2, '1:3->3:4->4:8': 1, '1:2->2:3->3:6': 1}
+distinct m0 mod 4096 classes: 2; top: [(61, 3), (2117, 1)]
+entry depths: {1: 4}
+smallest B-exit entry mantissas: [61]

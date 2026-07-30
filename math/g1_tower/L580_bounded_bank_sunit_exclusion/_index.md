@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the BLOCKING primary-source verification rides the scout's standing docket)"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page arrives with the next scout merge); the NOVELTY half of the docket item remains open)"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-07-29T17:43:27Z
+updated: 2026-07-30T06:13:04Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion
@@ -100,6 +100,14 @@ every harvested hop, the bridge identity with the two-odd-terms
 census, the strict valuation ladder, and the exponent-word recovery
 on every window W <= 5, with four mutation controls, over a battery
 including the saturation skeletons to N = 200.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|leads/]]: The claim's lead folder: primary-source passes serving the claim's
+citation honesty, and durable graded observations on the
+bounded-bank hop and bridge exclusions -- the two-completion pinch
+that makes the W=1 3-power-ratio cells effective, and the
+Evertse-Schlickewei-Schmidt uniform count that replaces the
+imported qualitative finiteness by an explicit number. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -152,8 +160,10 @@ L29(i) step) and its checkable legs re-run from digest-verified copies
 with byte-identical outputs; no independent fresh-context pass yet (staged
 for the pooled verify docket as its fifth row).
 
-**Novelty flag (live until the scout's primary-source pass; BLOCKING any
-novelty language).** S-unit and Baker-type finiteness applied to 3x+1
+**Novelty flag (LIVE — the fidelity half of the scout's pass landed:
+licensed as printed on all five seams; the novelty half — the Steiner /
+Simons–de Weger reverse-citation sweep on the divergent side — is still
+owed and BLOCKS any novelty language).** S-unit and Baker-type finiteness applied to 3x+1
 structures is classical on the cycle side (Steiner; Simons–de Weger — the
 corpus cites Simons–de Weger on L328's page); the divergent-side
 application to anchor hops and endpoint-only bridge sums is unchecked

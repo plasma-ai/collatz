@@ -104,3 +104,40 @@ pricing can come down: next verify steward priced at ~$100–150).
 Spawn ledger: steward #2 priced $150 cap at PLAN §3, spawn executes at
 MANAGE this iteration (pin = the 5.5 REVIEW commit). Both 5.5 mints ran
 green from their filed corpus locations under this seat.
+
+## 5.6 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.7 | ~$0.6 | on target |
+| PLAN | ~$8 | ~$5.5 | heavy recon, still under; fine |
+| ATTACK | $20 ± 8 | $19.77 (step row) | on target — but served the captain's steer (L568 conductor tower), not the plan's pose |
+| CONVERGE + RESOLVE | $35 ± 15 | ~$60 by budget delta | over the band CARRYING the problem: CONVERGE produced (PROJ)/N2/N3 + BETA-CL + the closed-form shift + two addenda incl. a self-retraction; RESOLVE produced (PRUNE) + the 38-pair census + the orientation/pricing consolidation. Attack-grade spend per the charge; price $45 ± 15 when a steer hands the chain a maturation object with five bridge items |
+| REVIEW | $20 ± 8 | ~$25 (in flight) | audit + three-page filing + L585 tier edit incl. fidelity walk + path scrub + battery re-run after a lint catch |
+| MANAGE | $14 ± 5 | pending | two spawns + steward-2 census |
+| COMMIT | $2.5 | pending | outbox + 2 drafted radios (g2p, root) |
+| **Envelope** | **~$103 (82–130)** | **~$115–125 projected** | inside the wide band; the CONVERGE+RESOLVE line runs hot when the chain inherits a fresh steer — keep the wider band for steer-elevated iterations |
+
+Spawn ledger: 2 × $250 leaves (families 3/4) priced at PLAN §5, spawns
+execute at MANAGE this iteration. Steward-2 completed at $37.42 of $150
+(4× under cap, in line with steward #1's $39.98/$250 — verify-steward
+pricing at $100–150 is calibrated; keep it).
+
+## 5.7 (recorded at MANAGE, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.6 | ~$0.45 | on target |
+| PLAN | ~$7 | ~$5.8 | recon + sweep + survey; fine |
+| ATTACK | $20 ± 8 | $24.66 (step row) | upper band incl. soft-cap overshoot, as priced; delivered beyond the pose (the L580 ESS fragment) |
+| CONVERGE + RESOLVE | $45 ± 15 | ~$149 by budget delta | 3.3x the midpoint CARRYING the problem: CONVERGE walked all eight inherited verdicts AND authored the iteration's lead result (the two-completion pinch, two drivers, 11.5M-pair crosscheck); RESOLVE verified it at full depth and staged three filing trees with every repair applied. Depth, not padding — but the band was mispriced for an adjudication docket with live attack license: price $90 ± 40 for that shape |
+| REVIEW | $22 ± 8 | ~$36.8 | audit + filing + five staged-surface lint repairs + all evidence legs re-run from tracked homes + full battery |
+| MANAGE | $6 ± 3 | ~$11 projected | census + door-provenance forensics + steering radio |
+| COMMIT | $2.5 | pending | outbox + 2 drafted radios |
+| **Envelope** | **~$105 (85–135)** | **~$230 projected** | 1.7x the band top, all depth (two new candidate proofs + full verification + heavy filing). Planning number for a maturation pose that hands the chain an adjudication market: ~$180 (140–230) |
+
+Spawn ledger: none fired (as planned). complexity_equivalents closed at
+$55.68/$250 (4.5x under cap — leaf pricing at $250 remains comfortable);
+mc_universality_gap at $87.38/$250 mid-flight.

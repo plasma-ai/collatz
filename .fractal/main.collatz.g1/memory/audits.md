@@ -312,3 +312,89 @@ cd "$(git rev-parse --show-toplevel)" &&
   0; display-gate red on exactly the 3 pre-existing other-estate
   offenders of record (routed to root at 3.3; zero offenders in this
   iteration's diff).
+
+## 3.5
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-30T02:24:11Z (`date -u`).
+- **Iteration:** 3.5.
+- **Record stamps:** all three records current (`3.5`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's preflight names the
+  prescribed Codex seat. No record failures.
+- **Central claim audited:** NEW-4 + NEW-3 (CONVERGE's late composition,
+  the iteration's relocated war statement): divergence is exactly
+  positional — `x_N = P_N·(n + S_N)` exactly with `P_N, S_N` word
+  functions, so `x_N → ∞ ⟺ DIV*(w) := P_N(1+S_N) → ∞` — and therefore
+  **L527 ⟺ TIF\*** (every parity word with DIV\* ∧ H1 has non-terminating
+  2-adic seed ν(w)), unconditionally, the naive `3^{O_N}/2^N → ∞` form
+  NOT necessary. Chosen because it is the least-passed load-bearing
+  object (CONVERGE-authored late in its pass; one non-author walk by
+  RESOLVE) and the object the door re-aim, the tape_infinitude_form
+  lead, and the next pose all lean on.
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: I re-derived the whole chain independently — the cylinder
+  recursion `2x_{k+1} = 3^{ω_k}x_k + ω_k` unrolled to
+  `C_N = Σ_{k<N} 3^{O_N−O_{k+1}}ω_k 2^k = 3^{O_N}S_N`; the two-sided
+  sandwich `P_N(1+S_N) ≤ x_N ≤ n·P_N(1+S_N)` (n ≥ 1 fixed, S_N ≥ 0);
+  depth positionality from `v₂(T(x)+1) = v₂(x+1) − 1` on odd x (run
+  lengths are word data; D3/pd/clearance built from them); both
+  equivalence directions including the `ν(w) = 0` corner (all-even word,
+  `P_N(1+S_N) = 2^{−N} → 0` breaks DIV\*) and the pathological-word check
+  the record does not spell out (a word with an infinite odd run can
+  never have terminating ν: `ν(w) = n ≥ 1` forces `w = word(n)`, whose
+  runs are finite — so TIF\*'s quantifier over all words is safe). Kernel
+  reading confirmed against the live Lean sources:
+  `Collatz.L529.DivergentOrbit = Tendsto atTop` (Statement.lean:22) and
+  `L527.statement` consumes it at `1 ≤ n` (Statement.lean:190–191).
+  Fresh re-run from a digest-verified copy (sha256 3a130676…398f, equal
+  bytes converge/checks → my `tmp/review_3_5/audit_div_positional.py`):
+  printed identity mismatches 0 on 9 seeds × 120 prefixes; DIV\* log₂
+  magnitudes [51,110,234,487] / [285,622,1346,2829] on the two
+  divergent-shaped templates; all four real orbits bounded with final
+  values 0.196760/0.174693/0.128789/0.005823 — every number matching the
+  record. Rung honesty confirmed: Equivalent formulation, tier 0,
+  explicitly NOT a reduction — the staged lead text must keep that
+  fence (checked at filing below).
+- **Upstream chain state:** CONVERGE held CLAIM 1 (post-tape
+  universality, candidate proof, breakthrough-flagged; machine content
+  verified past the author's run), CLAIM 2 (task-4 lemma FALSE —
+  disproof held; the plan's task-4 died honestly), CLAIM 3 (census held
+  with two falsifications: the advertised v₃ law fails 13,488× with the
+  exact ultrametric repair; the scout's pilot pair was misquoted),
+  CLAIM 4 DOWNGRADED (identities Proved; the posed bar FAILED — its
+  currencies are dead by CLAIM 1/2/3; RIL-INF downgraded to equivalent
+  formulation), and carved three NOT-VERIFIEDs (ord-memory per-prime
+  counts, the 184,470 zero-access count, the flat-family d ≤ 40 table —
+  none load-bearing). RESOLVE spot-checked CONVERGE (byte-identical
+  staircase re-run from digest-verified copy), verified NEW-1/NEW-4 +
+  CLAIM 1 + the corrected dictionary at full depth (six digest-verified
+  re-runs, zero failures), sharpened LEMMA A's hypothesis to
+  `m ≥ 2^g − 1` with the rising direction unconditional, and closed
+  CONVERGE §9 item 7 with its own dip analysis (the length-3 type-A dip
+  is one funnel-popular block's biography — (d,m) = (1,61), x = 121 —
+  not a structural law; three coset lemmas D1/D2/D3 + escalator law
+  proved and enumeration-verified). No disagreement anywhere in the
+  chain; RESOLVE's dip result carries zero non-author passes and is
+  spot-checked at movement two below before its correction files.
+- **Fingerprint addendum (computed after ALL 3.5 writes — the eight
+  mints via delegated agents, both leads, the four door blocks +
+  evidence, the L580 soften, both map reconciliations, source-page
+  pointers, memory fold, post-mortem):** audited-state token
+  `93bc0fd4cba55d9857f9bb1ecb7e44d306335578`. Exact command run (from
+  the worktree root; COMMIT re-runs this byte-for-byte):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Gates at token time: `tools ledger` + `--check` green (8 new rows
+  L591–L598); `tools reflint` green; `wiki update`/`lint` green on math
+  (notes only) and memory; `lint.sh` exit 0; `test.sh` exit 0 with the
+  display gate red on exactly the 3 pre-existing other-estate offenders
+  of record (routed to root at 3.3; my two new door displays are honest
+  correct roundings, direction-labeled by the sweep, not offenders).
