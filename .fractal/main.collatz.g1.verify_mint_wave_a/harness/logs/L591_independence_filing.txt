@@ -1,0 +1,45 @@
+=== git status --short ===
+?? .fractal/main.collatz.g1.verify_mint_wave_a/
+=== MERGE_HEAD ===
+absent
+=== merge commits parent..HEAD ===
+none
+=== merge-base ===
+70354aa19b6aa4987e52373e1a79f5f6dce4df49
+=== HEAD ===
+70354aa19b6aa4987e52373e1a79f5f6dce4df49
+=== pin type ===
+commit
+=== archive subject entries ===
+math/
+math/g1_tower/
+math/g1_tower/L591_linear_forms_import_row/
+math/g1_tower/L591_linear_forms_import_row/_index.md
+math/g1_tower/L591_linear_forms_import_row/evidence/
+math/g1_tower/L591_linear_forms_import_row/evidence/_index.md
+math/g1_tower/L591_linear_forms_import_row/evidence/assets/
+math/g1_tower/L591_linear_forms_import_row/evidence/assets/SHA256SUMS
+math/g1_tower/L591_linear_forms_import_row/evidence/main.py
+math/g1_tower/L591_linear_forms_import_row/evidence/results.json
+=== subscriptions JSON ===
+[]
+=== sealed inbox metadata JSON ===
+[
+  {
+    "message_id": 496,
+    "node": "main.collatz.g1.verify_mint_wave_a",
+    "message_uuid": "89CBF5E6",
+    "parent_message_id": null,
+    "parent_message_uuid": null,
+    "channel": "inbox",
+    "sender": "main.collatz.g1",
+    "session": "be0639ce-b437-44ce-a707-6f2d12f35d1e",
+    "priority": 6,
+    "subject": "Commissioning: docket #2A (L591,L592,L593,L598,L597) @ pin 70354aa1",
+    "metadata": "",
+    "created_at": "2026-07-30T03:19:09.052Z",
+    "replies": 0,
+    "pos_reacts": 0,
+    "neg_reacts": 0
+  }
+]

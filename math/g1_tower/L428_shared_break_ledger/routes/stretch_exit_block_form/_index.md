@@ -68,13 +68,19 @@ autonomy.
   the ord-lattice `{g : ord_p(2) | g}`; total shared log-content across
   an exit is < g bits; every wild gcd > 1 hop sits at an exit (the
   door's census: 16,632 of 152,980 hops, all at g ≥ 2; toy re-check
-  3,411/3,411 shared primes obey the ord law). Composed with published
-  order-of-2 sieve bounds (Erdős–Murty; Kurlberg–Pomerance — statements
-  to be transcribed at import), content above height P survives an exit
-  only at gap `g ≥ P^{1/2+o(1)}`: content-carrying low-bank returns are
-  gap-expensive in a published-sieve-priced sense — the first exact,
-  accumulable exit quantum aimed at the door's missing input (the
-  memory channel of nonconsecutive low-bank returns).
+  3,411/3,411 shared primes obey the ord law). The published-sieve
+  composition carries a mandatory typical-vs-adversarial split:
+  Erdős–Murty's `ord_p(2) ≥ p^{1/2+ε}` is a DENSITY statement over
+  primes (all but `o(π(x))`), and the enemy picks its primes — for any
+  gap `g`, Mersenne factors supply primes with `ord_p(2) | g` and `p`
+  up to `2^g − 1`, where the per-instance floor `ord_p(2) ≥ log2(p+1)`
+  is TIGHT. So the PER-INSTANCE content of the sieve composition is
+  only `g ≥ log2 P` (already carried by the < g-bits arithmetic above);
+  content above height P surviving an exit only at `g ≥ P^{1/2+o(1)}`
+  is a TYPICAL-PRIME statement, usable for density/generic pricing
+  only. Both halves remain aimed at the door's missing input (the
+  memory channel of nonconsecutive low-bank returns), with the split
+  carried wherever the import is consumed.
 - **The 3-adic dictionary.** `v_3(2^g − 1) = 0` for g odd and
   `1 + v_3(g/2)` for g even (lifting the exponent), so the bank's
   3-adic content is a pure function of the current gap: gap-1 regimes
@@ -105,9 +111,15 @@ mantissas and through which gap words (the ord-lattice memory table),
 stratified by stretch length against the entry-coset tree (the
 parity-cylinder enumeration makes the exit distribution an exact
 finite-table object, self-selection-free; pilot signal to reproduce:
-type-A exit gaps oscillate with stretch length — g = 3 share 0.768 at
-length 2 vs 0.150 at length 1 — a screening table every foreign import
-must reproduce). This census prices the currencies of the designed
+type-A exit gaps oscillate with stretch length — at exact length 2 the
+`g = 3` share is 0.7676 and the `g = 2` share 0.1499, while at exact
+length 1 the shares invert to `g = 2` at 0.4859 and `g = 3` at 0.2728
+(exact census fractions 24785/32287, 4840/32287, 26371/54272,
+14804/54272; the unconditioned entry-coset tree instead gives the
+prefix-independent geometric law `P(g = t) = 2^{1−t}` — shares 1/2 and
+1/4 always — so the oscillation is a property of the orbit-generated
+entry multiset, not of Haar cylinders) — a screening table every
+foreign import must reproduce). This census prices the currencies of the designed
 record-increment law (the door's next pose: a lower bound on
 Σ_exits [(g_exit − 1) + v_3-writes + access-deficit] ≥ φ(Q_n) under
 suffix-record × first-failure × moving-threshold conditioning — a

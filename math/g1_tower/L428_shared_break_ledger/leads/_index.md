@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T00:33:35Z
+updated: 2026-07-30T06:38:15Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -50,9 +50,10 @@ windowed coset-minimum bound L568 names as missing. Serves g1.
 each: odd bank P = (x_k/x_e)·2^(k−e)/3^O, even bank
 Q = ((x_k+1)/(x_e+1))·2^(k−e)/3^O, and W-tameness holds iff the
 even bank clears Q_k ≥ (x_k+1)/(2^W (x_0+1)) — tameness IS a bank
-floor. The claimed common injection behind the H1 upper law and H2
-excursion law remains an unstated proof obligation; this entry
-holds the two verified dresses and names the missing theorem.
+floor. The common-injection obligation is DISCHARGED as a normal
+form (INJ(W,Ψ,C), both dresses literal projections, one-bit
+transfer exact on 59,624 windows) and REFUTED as a supplier: H2
+tameness is the even dress verbatim, H1 supplies no bank floor.
 
 [[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns/]]:
 Open lead: the chain — five links make one windowed repulsion
@@ -71,6 +72,16 @@ v2(f(m) − m*) = v2(m − m*) − A. The (2,1) flagship is an exact
 sign-mortality exhibit (center −1 uninhabitable; twin center +1
 inhabited). No word-uniform O(1) prepayment: the constant grows
 40 → 58 from four- to eight-hop windows.
+
+[[g1_tower/L428_shared_break_ledger/leads/quantized_record_improvement/_index|quantized_record_improvement/]]: The Khintchine-transplant design for the demand rate law's missing
+frequency theorem: quantized supply per CF rung (QRI-1) plus a
+cluster-vs-spacing pigeonhole consuming TENDING (QRI-2). The literal
+QRI-1 census object is falsified by exact enumeration — the
+unconditioned entry-coset tree has a prefix-independent geometric
+exit law and an unbounded literal completion count — so the design's
+open obligations are the depth-only quotient's 2-adic rigidity
+bridge and QRI-2's consumption of the orbit-conditioned entry
+multiset.
 
 [[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
 Open lead: the named missing object — the divergent-side

@@ -1,0 +1,27 @@
+tools:
+/opt/homebrew/bin/pdfinfo
+/opt/homebrew/bin/pdftotext
+=== arxiv_1707.07229v1.pdf ===
+Title:           
+Author:          
+Creator:         LaTeX with hyperref package
+Producer:        dvips + GPL Ghostscript GIT PRERELEASE 9.22
+Pages:           9
+Page size:       612 x 792 pts (letter)
+File size:       145455 bytes
+PDF version:     1.4
+=== bugeaud_laurent_1996_padic_distance_powers.pdf ===
+Title:           logpadicdef.dvi
+Creator:         dvipsk 5.58f Copyright 1986, 1994 Radical Eye Software
+Producer:        GPL Ghostscript 10.07.1
+Pages:           29
+Page size:       612 x 792 pts (letter)
+File size:       255948 bytes
+PDF version:     1.4
+=== de_weger_1989_cwi_tract_65.pdf ===
+Creator:         www.davince.com
+Producer:        Adobe Acrobat Pro DC (32-bit) 21 Paper Capture Plug-in
+Pages:           216
+Page size:       3501.33 x 4672 pts
+File size:       14251605 bytes
+PDF version:     1.3
