@@ -1,0 +1,55 @@
+{
+  "arithmetic_model": "exact Python integers and Fraction thresholds",
+  "budgets": [
+    1620,
+    6480
+  ],
+  "checks": {
+    "W1 and 23 completed cycles": true,
+    "W2 strict escape across 23 peaks": true,
+    "W3 all length-35 windows": true,
+    "W4 exact budgets": true,
+    "W4 mutation/legacy negative control": true,
+    "W4 repaired pre-step counts": true,
+    "W5 trough reset depth": true,
+    "W6 rung (1,1)": true,
+    "W6 rung (19,12)": true,
+    "W6 rung (3,2)": true,
+    "W6 rung (84,53)": true,
+    "independent regeneration byte equality": true,
+    "schedule hash": true,
+    "schedule length": true,
+    "source hash": true
+  },
+  "completed_cycles": 23,
+  "legacy_counts_negative_control": [
+    1,
+    96
+  ],
+  "repaired_counts": [
+    82,
+    196
+  ],
+  "schedule_sha256": "72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e",
+  "scope": "word-level countermodel only; no fixed realizer; (RES) not settled",
+  "source_sha256": "cbe2c2670eb4d20404b5f3f3107e2e3e32fdcdf9912089fcfa0365c7a54381c5",
+  "w6": {
+    "1,1": {
+      "fires": [],
+      "maximal_runs": 291
+    },
+    "19,12": {
+      "fires": [],
+      "maximal_runs": 1397395
+    },
+    "3,2": {
+      "fires": [],
+      "maximal_runs": 199711
+    },
+    "84,53": {
+      "fires": [],
+      "maximal_runs": 6188422
+    }
+  },
+  "windows_checked": 199966
+}

@@ -289,7 +289,21 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   MACHINERY, not any theorem: the staircase-Padé program (interpolation
   at the deposit staircase's exponent pairs, degeneracy horn forced to
   exhibit realization) is the posed wedge on the dodging class, its
-  first increment the exact `r = 2` determinant test.
+  first increment the exact `r = 2` determinant test. That test is run
+  (exact rational arithmetic, exit-determining): the literal
+  Palojärvi–Seppälä `m = 2, k = 1, t = 1` determinant is nonzero on all
+  4,032 ordered distinct regime pairs `1 ≤ d_i, g_i ≤ 8`, with ratio to
+  the powered alternant exactly `−1/24` throughout — nonvanishing is
+  free at `r = 2`. The probe isolates the real obstruction: every
+  `α = q − 1` with `q = 3^d/2^{d+g}` has `v_3(α) = 0` (identically —
+  `v_3(q) > 0` forces it), and 266,240 bounded scalar-rescaling checks
+  `α_s = 3^s(q−1), t_s = 3^{−s}` admit no exception, so the source's
+  Taylor-log system is out of its p-adic convergence domain on this
+  family at every parameter. The literal Taylor-log transplant is dead
+  as an all-parameter algebraic obstruction; the surviving program owes
+  a genuinely different analytic function system or an interpolation
+  scheme not expanding `log(1 + αt)` at `q − 1` — that design
+  obligation, not the determinant, is the wedge's open first step.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate
