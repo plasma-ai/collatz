@@ -252,3 +252,33 @@ carries no model field — 6.3 precedent, disclosed each time.
 - **Garcia–Tal contingency touches five graded rows** (kill_w lane, corner
   weld, crash train, two-lane wedge, map deltas): the next PLAN reads the
   verdict radio FIRST — most 24.1 filing debt is verdict-gated by design.
+
+## 24.4 operational findings
+
+- **SURVEY hot-run pricing**: width-5 fable fan-out wf_81cff973-f2a,
+  29.7 min, 5/5, 0 retries, ~1.03M subagent tokens — but billed ~$67 vs
+  the $55 nominal: two web-fetch-heavy angles ran ~$2.7/min early. Rule:
+  price width-5 at $60 nominal / $70 worst when >= 2 angles are
+  literature-fetch angles.
+- **REVIEW thin seat, grade-first exercised**: seat opened ~$17 (< the
+  $25 threshold, ops 6.5). Grades completed whole (22 entries + 5 cuts),
+  digest sent, ALL corpus filings deferred to 24.5 with content
+  ledger-inlined. The rule worked; keep REVIEW's protected line at $20
+  when a filing wave is owed.
+- **EXPERIMENT self-escalation worked as designed**: the detached seat
+  radioed the root at p8 with the ramp candidate proof in-iteration (no
+  hops); root triaged to g1 and named the owed durable filing. The
+  escalation term in the seed earned its place.
+- **SCRATCH-MORTALITY WARNING for 24.5 (critical)**: the p8 evidence
+  lives ONLY in git-excluded `tmp/experiment/05_tschakaloff_ramp/`
+  (DERIVATION.md, AUDIT.md, probe artifacts) and EXPERIMENT purges
+  scratch at dispatch. 24.5 PREPARE/PLAN must STAGE that directory (copy
+  into the L527 lead filing's evidence/ tree, or archive) BEFORE any
+  scratch reset. Same for `tmp/pdftext/rozier2019.txt` (angle-01 full
+  text). Custody carve-out `06_e5_garcia_tal/` still in force.
+- **Workflow transcript layout note**: run dir now holds
+  `agent-<id>.jsonl` + `agent-<id>.meta.json` at top level (no per-agent
+  subdirs); meta.json carries the requested model (no effort field) —
+  the served-model pin check greps `"model":"..."` from the agent
+  jsonl's assistant rows. Poll pattern that held the seat: `for` loop
+  with `sleep 30` inside one Bash call, explicit timeout 600000.
