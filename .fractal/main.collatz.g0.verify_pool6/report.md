@@ -10,6 +10,14 @@
   `math/g0_cycles/L587_single_seam_shell_all_magnitudes/`, including
   `_index.md`, `_proof.md`, and every file beneath `evidence/` (`cover/`,
   `mag2_census/`, and the adopted `verify/` keeper tree).
+- **Frozen lot-2 surfaces read:** all 13 committed files beneath
+  `math/g0_cycles/L588_corner_window_word_faithfulness/`: the claim card,
+  candidate proof, evidence card/driver/committed summary, and the complete
+  adopted `evidence/verify/` keeper tree.
+- **Frozen lot-2 consumer surfaces read:** every external `L588` hit under
+  `math/` at the pin: the L576 and L587 verifier reports, L619's card and
+  proof, the generated area index and ledger, and the return-time-census route
+  card and engine.
 - **Frozen dependency and contract surfaces read:**
   `math/g0_cycles/L372_area1_shell/_index.md`,
   `math/g0_cycles/L372_area1_shell/_proof.md`,
@@ -361,7 +369,404 @@ a tree-preserving honestly labelled regenerator. Fresh runs produced exits
 
 ## Lot 2 — L588 second cycle
 
-Pending. No lot-2 artifact was read or verdict filed in this pass.
+### (a) Claim restated
+
+For an odd positive \(x=x_0\), let
+
+\[
+a_{i+1}=v_2(3x_i+1),\qquad
+x_{i+1}=\frac{3x_i+1}{2^{a_{i+1}}},\qquad
+c_j=\sum_{h=1}^{j}a_h,
+\]
+
+and
+
+\[
+\rho_j=\sum_{i<j}3^{j-1-i}2^{c_i}.
+\]
+
+Then \(2^{c_j}x_j=3^jx+\rho_j\). A word descent at \(j\) means
+\(2^{c_j}>3^j\), a word ascent means \(2^{c_j}<3^j\), and an integer
+descent means \(x_j<x\). Put
+
+\[
+X_w=8320000000000000000000,\qquad J=137528045312.
+\]
+
+The repaired candidate asserts four things.
+
+1. Word ascent implies \(x_j>x\), without a size or prefix hypothesis.
+2. If \(1\le j<J\) and every proper-prefix value \(x_i\), \(0\le i<j\),
+   is strictly above \(X_w\), then word descent is equivalent to integer
+   descent. Quantitatively, with
+   \(\mu=\min_{i<j}x_i\), the descent threshold is at most
+   \((x/\mu)\Theta^*\), where
+   \(\Theta^*<8.3185621513\cdot10^{21}<X_w\). Consequently, **for
+   \(x>X_w\)** the first word- and integer-descent indices agree below \(J\).
+   This boldface qualifier is the second-cycle repair: the old witness
+   \(x=1\) word-descends at \(j=1\) but never strictly integer-descends, and
+   is now explicitly outside the consequence.
+3. At the corner pair
+   \((K,A)=(205632218873398596256,325919355854421968365)\),
+
+   \[
+   T'=\frac{3^K-2^K}{2^A-3^K},\qquad
+   \lfloor T'\rfloor=11235001691093021257301.
+   \]
+
+   Thus the odd corner window starts at
+   \(11235001691093021257303\), ends at
+   \(17233559145553948757361\), and lies strictly above \(1.35X_w\).
+4. On that corner window and for \(1\le j\le122\), the frame can be
+   deleted: word descent and integer descent agree for every prefix. The
+   stated realisable-word envelope passes through \(122\) and first fails
+   at \((j,c)=(123,195)\). No frame-free conclusion is asserted for
+   \(123\le j<J\), and nothing is asserted at \(j\ge J\).
+
+### (b) Audit-checklist verdicts
+
+#### Canonical modes
+
+1. **“Almost all” upgraded to “all”: survived.** The uniform range below
+   \(J\) follows from a lattice lemma on every denominator stretch, not a
+   density calculation. Clause (iv) is a finite exact rectangle.
+2. **Induction presupposing termination: not applicable.** The only
+   inductions prove finite prefix identities and carry bounds.
+3. **Probabilistic or averaging heuristic as proof: survived.** The only
+   heuristic is explicitly labelled in proof section 7 and is not used.
+4. **Circular use of a Collatz-equivalent statement: not found.** The proof
+   derives the orbit identity, sign implication, threshold, lattice lemma,
+   and cap envelope in the dossier itself.
+5. **Exceptional sets dropped: survived.** The strict horizon, strict frame,
+   \(j\le122\) frame-free range, \(x=1\) boundary, and \(x=165\) below-floor
+   witness are all explicit. In particular, `_index.md:40-48` both states
+   \(x>X_w\) and explains why the old \(x=1\) witness is excluded.
+6. **2-adic conjugacy misuse: not found.** The word-class check uses ordinary
+   integer congruences modulo \(2^{c+1}\), and every theorem sentence concerns
+   literal positive odd Syracuse prefixes.
+7. **Finite verification presented as a uniform proof: survived on the
+   mathematical claim.** The 44 half-open stretches cover every
+   \(1\le j<J\) by the proved unimodular lemma; the million-denominator scan
+   is expressly redundant. The false keeper-inventory count below is a
+   reproducibility-note defect, not the source of uniformity.
+8. **Relaxed or averaged dynamics substituted for the orbit: survived.**
+   Clause (iv)'s \(\mathrm{RHO}\) is explicitly an upper envelope. Its strict
+   inequality implies the literal threshold inequality for every realisable
+   word; it is not asserted to characterise realisable words.
+
+#### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No model
+   classification is invoked.
+2. **Uniformity inferred from finitely many instances: survived.** The
+   continued-fraction partition and lattice lemma are symbolic; the constants
+   are selected by 44 certified rational comparisons. The optional deep
+   finite anchor is corroborative, not a premise.
+3. **Consequence sentences are claim surfaces: mixed.** The repaired
+   first-descent consequence survived: all earlier word ascents are integer
+   ascents, so for \(x>X_w\) all values before the first word descent exceed
+   \(x>X_w\), exactly furnishing clause (ii)'s frame. The committed adopted
+   keeper is stale, however: `frame_scope.py:97-99` still says that “the
+   frozen statement” lacks an above-floor qualifier, although the same frozen
+   card carries it at `_index.md:40-48`. Also, the card's phrase that frame
+   deletion beyond \(122\) “needs residue-class information” must be read in
+   the narrower sense actually proved: every envelope using only the displayed
+   chain and realisability caps fails at \((123,195)\). Necessity for every
+   conceivable proof was not established.
+4. **Sequence quantifiers carry inventory bounds: survived.** The card
+   distinguishes \(j<J\), \(j\le122\), and \(j\ge123\), and names every
+   frame and endpoint explicitly.
+5. **Reproducibility notes are claims: refuted-as-stated.** Frozen
+   `evidence/verify/_index.md:33` calls `run_all.sh` “all four legs plus the
+   three flipping controls.” The literal runner has four `run_fail` calls
+   (`run_all.sh:34-37`), the README lists four controls
+   (`README.md:31-44`), and the just-run aggregate printed four
+   `EXPECTED_CONTROL_EXIT=1` rows. This is an exact committed-content
+   contradiction.
+6. **Verdict words spelled in full: satisfied here.** The report below uses
+   `refuted-as-stated` in full.
+7. **Certified-bracket functions fail loudly: survived in the default
+   path.** Continued-fraction extraction proceeds only when interval endpoints
+   have the same floor, exponential bounds are outward rational bounds, and
+   close scaled-anchor comparisons abort instead of guessing.
+8. **Harness leg with no failing input: survived.** All four adopted
+   ordinary legs printed `VERDICT=PASS` and exited 0; all four adopted
+   controls printed `VERDICT=FAIL` and exited 1. Each of the three new
+   controls also flipped exactly its named leg.
+
+The neighbouring-ensemble deduplication discipline is not applicable. The
+evidence-tests-its-own-clauses discipline exposes a secondary coverage gap:
+the adopted `frame_scope.py` remains a regression harness for the *old*
+unqualified sentence, not a leg that turns red if the repaired \(x>X_w\)
+qualifier or its first-descent derivation regresses. The new harness supplies
+that missing current-statement leg.
+
+#### Consumer sweep
+
+Frozen `git grep` found 32 external hits in exactly eight files. Each file was
+read at every hit:
+
+1. `math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/report.md` —
+   **survived; not a consumer.** Its hits only describe the old verifier's
+   isolation and archive inventory.
+2. `math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report.md`
+   — **survived; not a consumer.** Its hits are the same historical
+   bookkeeping plus an explicit statement that no L588 assertion is
+   load-bearing.
+3. `math/g0_cycles/L619_corner_prefix_budget_exclusion/_index.md` —
+   **survived.** L619's minted conclusion excludes the word-descent branch;
+   the L588 extension is expressly open, conditional, and restricted to the
+   corner window and \(k\le122\).
+4. `math/g0_cycles/L619_corner_prefix_budget_exclusion/_proof.md` —
+   **survived.** Part II is fenced out of L619's minted claim and explicitly
+   cites the repaired \(x>X_w\) sentence, the corner window above
+   \(1.35X_w\), and the frame-free \(j\le122\) clause.
+5. `math/g0_cycles/_index.md` — **survived; generated navigation only.**
+6. `math/lemmas.md` — **survived; generated views only.** Its L588 row
+   reproduces the repaired qualifier, while the L619 row fences candidate
+   L588 use out of its theorem.
+7. `math/spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index.md`
+   — **survived.** The route requires the proper-prefix-above-\(X_w\) frame
+   for a cycle minimum, records \(j\le122\) as frame-free, and labels L588
+   open with re-verification pending.
+8. `math/spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/corner_block_tiling/census_port.py`
+   — **survived at its stated candidate use.** The coefficient cut is
+   explicitly corner-window and \(k\le122\); in the implemented horizon
+   \(k\le25\), its odd landing has \(j=f\le k\), and the surrounding dossier
+   says the universal implication is supplied by L588 only at candidate
+   standing.
+
+No consumer uses the pre-repair, unqualified first-descent sentence.
+
+### (c) Weakest steps re-derived
+
+#### 1. Sign, frame, and the repaired first-descent consequence
+
+Induction on the exact Syracuse recurrence gives
+
+\[
+2^{c_j}x_j=3^jx+\rho_j,\qquad
+\rho_{j+1}=3\rho_j+2^{c_j},\qquad \rho_j>0\ (j\ge1).
+\]
+
+If \(2^{c_j}<3^j\), then
+
+\[
+x_j-x=\frac{(3^j-2^{c_j})x+\rho_j}{2^{c_j}}>0.
+\]
+
+If \(2^{c_j}>3^j\), then
+
+\[
+x_j<x\quad\Longleftrightarrow\quad
+x>\frac{\rho_j}{2^{c_j}-3^j}.
+\]
+
+Writing \(r_i=\rho_i/3^i\) and
+\(\varepsilon_i=c_i-i\log_2 3\) gives
+
+\[
+2^{\varepsilon_i}x_i=x+r_i,\qquad
+r_{i+1}=r_i+\frac13\,2^{\varepsilon_i}.
+\]
+
+For \(\mu=\min_{i<j}x_i\), this yields the geometric-recursion bound
+
+\[
+r_j\le \frac{x\,j}{3\mu}
+\exp\!\left(\frac{j-1}{3\mu}\right).
+\]
+
+At \(\mu>X_w\) and \(j<J\), the certified envelope makes the threshold
+strictly less than \(x\). Before the first word descent, every index is a word
+ascent, hence every \(x_i>x\). Therefore \(x>X_w\) supplies the full
+proper-prefix frame at the first word descent. At \(x=1\), the premise fails;
+the old witness is explicitly excluded rather than hidden.
+
+#### 2. Complete one-sided ladder and threshold envelope
+
+For \(\alpha=\log_2 3\), put
+\(\delta(n)=\lceil n\alpha\rceil-n\alpha\). Let upper and lower lattice
+points \(U=(q,p)\), \(L=(s,r)\) be unimodular, with errors
+\(d=p-q\alpha>0\) and \(\lambda=s\alpha-r>0\). Writing
+\((n,\lceil n\alpha\rceil)=uU+vL\), any hypothetical
+\(0<\delta(n)<d\) forces \(u,v\ge1\), hence \(n\ge q+s\). Thus
+
+\[
+1\le n<q+s\quad\Longrightarrow\quad\delta(n)\ge d.
+\]
+
+The same sign walk gives
+\(\delta(n)\ge\lceil n/q\rceil d\). Consecutive upper
+semiconvergents differ by the lower partner and retain determinant one, so
+their half-open stretches meet without a gap from \(1\) to \(J-1\).
+Combining the refined inequality with
+\(2^z-1\ge z\log 2\) reduces the theorem to 44 outward rational
+comparisons. Fresh output printed
+
+\[
+\Theta^*<8.318562151294\cdot10^{21}<X_w,\qquad
+\Theta^{**}<4.3585\cdot10^{21}.
+\]
+
+The complete default driver printed all 40 checks and
+`ALL 40 CHECKS PASSED`; its regenerated summary was byte-for-byte equal to
+the committed summary.
+
+#### 3. Corner endpoint and the frame-free \(j\le122\) envelope
+
+With \(\Lambda=A\log2-K\log3\), certified series bounds give
+\(0<\Lambda<1\) and bound
+
+\[
+T'=\frac{1-(2/3)^K}{e^\Lambda-1}
+\]
+
+between rationals having the same floor,
+\(11235001691093021257301\). Thus the least odd window element is
+\(11235001691093021257303>1.35X_w\); the repaired display remains intact at
+`_index.md:196`.
+
+For a realised word of length \(j\), total weight \(c\), and
+\(x\le X^*\), both
+
+\[
+c_i\le c-(j-i),\qquad 2^{c_i}\le4^ix
+\]
+
+hold. Termwise monotonicity therefore gives the stated \(\mathrm{RHO}(j,c)\)
+upper bound. Exact integer comparison passes for every admissible \(c\) and
+\(1\le j\le122\), then first fails at \((123,195)\). The cap-feasible letter
+assignment \((73,1,\ldots,1)\) has carry
+
+\[
+3^{122}(1+2^{73})-2^{195}
+\ge
+11235001691093021257303(2^{195}-3^{123}),
+\]
+
+so every envelope using only those two caps must fail there. This proves the
+advertised method ceiling, not a counterexample to frame-free faithfulness at
+\(j=123\).
+
+### (d) Strongest attack and why it failed
+
+The strongest attack **did not fail on the full pinned dossier**. It found the
+literal reproducibility contradiction:
+
+- `evidence/verify/_index.md:33` says **three** flipping controls;
+- `evidence/verify/run_all.sh:34-37` contains **four** `run_fail` calls;
+- `evidence/verify/README.md:31-44` documents **four** controls; and
+- the fresh aggregate run printed four expected-control exits and
+  `SUITE=PASS`.
+
+The new harness generalised the catch across every frozen keeper index,
+README, and aggregate runner. The offending phrase occurs only here, and its
+only associated runner has four controls. A planted “coverage repaired”
+version changing three to four makes the refutation leg go red.
+
+The stale `frame_scope.py:2,97-99` description provides a second statement-
+surface inconsistency: it calls the pinned claim unqualified, while the pinned
+claim is explicitly qualified. The script still usefully reproduces the old
+\(x=1\) boundary attack, but its prose does not describe the current artifact.
+
+All reruns used a dependency-free scratch venv whose interpreter printed
+Python 3.13.12, Clang 21.0.0, and macOS-26.5.2-arm64. Bounded by
+`ulimit -t 600`, the author command from the frozen claim root printed all 40
+checks, ended `ALL 40 CHECKS PASSED`, and exited 0 in 2.36 seconds. The
+evidence-card command, run verbatim from frozen `evidence/`, did the same and
+exited 0 in 2.31 seconds. In both cases the regenerated
+`evidence/output/summary.txt` was byte-for-byte equal to the committed
+snapshot. Each of the four adopted ordinary commands printed
+`VERDICT=PASS`/exit 0; each of the four controls printed
+`VERDICT=FAIL`/exit 1. The aggregate printed all eight runs,
+four `EXPECTED_CONTROL_EXIT=1` rows, and `SUITE=PASS`, exiting 0 in
+0.86 seconds.
+
+The strongest attacks on the **repaired mathematics** failed. The author
+driver, every adopted ordinary leg and control, the exact \(x=1\) scope
+check, all eight consumer files, and the disjoint word-first reproduction
+found no counterexample. The disjoint leg enumerated all 24,309 positive
+compositions of lengths \(1\) through \(8\) and excess height at most \(8\),
+solved the realising odd class modulo \(2^{c+1}\), and reported zero residue,
+identity, or predicate failures across 953 ascent, 922 framed, and 609
+first-descent checks.
+
+**Named repair shapes (not applied here):**
+
+- Change “three flipping controls” to “four flipping controls” in the keeper
+  index.
+- Relabel `frame_scope.py` as a historical regression for the old sentence,
+  and add a current-statement leg that checks the repaired \(x>X_w\)
+  qualifier and its first-descent derivation.
+- Keep the \(j=123\) limitation expressly caps-only: what is proved is that
+  the displayed chain/realisability-cap envelope cannot cross \(123\), not
+  that every possible frame-deletion proof must use residue classes.
+
+### (e) Dependency check
+
+The frozen card declares `depends_on: []`. Its proof derives every
+load-bearing identity and inequality, so contract part (e) passes vacuously.
+
+At verdict filing, the sole sanctioned live-parent content read was
+
+```sh
+git show main.collatz.g0:math/lemmas.md
+```
+
+at parent commit `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`.
+The live L1/L2 and L369/L370/L371 rows remain in the states required by the
+charter and have no stale marker. They are orientation and exact-constant
+cross-checks only; the proof does not consume them. L619 is a downstream
+consumer, not a premise, and its live row expressly fences L588 out of its
+minted theorem. No unlisted load-bearing dependency or citation cycle was
+found.
+
+### Verdict
+
+**refuted-as-stated.**
+
+The exact witness is the pinned keeper index's count of three controls against
+the runner, README, and fresh execution's count of four. The stale adopted
+script description independently misstates the repaired frozen scope. No
+counterexample to L588's repaired mathematical statement was found.
+
+### Harness
+
+Preserved at
+`.fractal/main.collatz.g0.verify_pool6/harness/lot2_l588/`.
+
+Normal rerun from the repository root:
+
+```sh
+ulimit -t 300
+python3 .fractal/main.collatz.g0.verify_pool6/harness/lot2_l588/exact_audit.py --root .
+```
+
+It extracts the frozen pin itself, imports no candidate code, and prints three
+`PASS LEG` rows, `AUDIT_OUTCOME=REFUTED_AS_STATED`, and `VERDICT=PASS`.
+The routes are disjoint:
+
+- author route — start-integer-first orbit iteration plus continued fractions
+  and logarithm enclosures;
+- verifier route — enumerate positive exponent compositions first, solve each
+  unique odd residue class by modular inversion modulo \(2^{c+1}\), then use
+  the literal odd map only as a cross-check.
+
+Planted controls, each expected to print one named `FAIL LEG`, end
+`VERDICT=FAIL`, and exit nonzero:
+
+```sh
+python3 .fractal/main.collatz.g0.verify_pool6/harness/lot2_l588/controls/drop_frame.py --root .
+python3 .fractal/main.collatz.g0.verify_pool6/harness/lot2_l588/controls/word_modulus.py --root .
+python3 .fractal/main.collatz.g0.verify_pool6/harness/lot2_l588/controls/coverage_repaired.py --root .
+```
+
+They respectively expose the exact \(x=1\) witness by dropping the repaired
+frame, replace the exact \(2^{c+1}\) word modulus by \(2^c\) (12,286 residue
+failures), and repair the keeper count so the dossier-refutation detector
+must disappear. Fresh runs exited `1,1,1` and each flipped exactly its named
+leg.
 
 ## Lot 3 — wrap-transport batch
 
@@ -374,25 +779,25 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
 ## Independence
 
 1. **Subscription self-check:** at the first PLAN the subscription table was
-   empty. EXECUTE independently reran `fractal radio subs --json` twice; each
-   printed `[]`. Nothing was auto-wired or unsubscribed, and no subscription
-   was created.
+   empty. The lot-2 EXECUTE initial and verdict-filing checks of
+   `fractal radio subs --json` each printed `[]`. Nothing was auto-wired or
+   unsubscribed, and no subscription was created.
 2. **Inbox seal:** the initial and verdict-filing passive listings each printed
    `0 unread (0 total)` and `[]`. There are no arrival UUIDs, no KILL/STOP
    directive, and no message was opened or acted on.
 3. **Committed-clean/no merge:** the tracked project surface began clean and
-   remained untouched. `git status` showed only this node's own untracked seed
-   and then the permitted report/harness/records within it. `MERGE_HEAD` was
-   absent, and `git log --merges main.collatz.g0..HEAD` printed no row.
+   remained untouched. The final status named only permitted files beneath
+   `.fractal/main.collatz.g0.verify_pool6/`. `MERGE_HEAD` was absent, and
+   `git log --merges main.collatz.g0..HEAD` printed no row.
 4. **Merge base fixed:** `git merge-base HEAD main.collatz.g0` remained
    `f599dd371ed6ffdf1770f38837add4c962064b94`, the first-PREPARE baseline.
    The commissioning parent advanced independently to the live-ledger commit
    named in part (e), but no parent byte entered this worktree.
 5. **Pin resolves:** `git cat-file -t
    f5846e4a723a0204af3de740b1ea7deb75f726ec` printed `commit`.
-6. **Archive, not worktree:** the complete lot was extracted from that pin
-   beneath node scratch and hashed before reruns. The preserved harness also
-   extracts the pin directly.
+6. **Archive, not worktree:** the complete 13-file L588 tree was extracted
+   from that pin beneath node scratch and hashed before reruns. The preserved
+   harness also extracts the pin directly.
 7. **No-merge attestation:** no merge, fetch, pull, or upstream working-tree
    read occurred. The only live parent content read was the contract-authorized
    `git show main.collatz.g0:math/lemmas.md` for part (e). No radio send occurred
@@ -400,10 +805,17 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
 
 ## Debts
 
-No staged-but-unrun lot-1 check remains. The aggregate author evidence, all six
-adopted keeper commands, all three adopted controls, the fresh disjoint harness,
-all three fresh controls, exact repaired-witness comparisons, frozen
-dependency-surface checks, and the live-ledger dependency check were run and
-their printed outputs read. Lots 2--4 are pending docket rows, not silently
-dropped lot-1 checks.
+No staged-but-unrun lot-2 check remains. The author default driver was run from
+both advertised working directories; all four adopted ordinary legs, all four
+adopted controls, the aggregate runner, the fresh disjoint harness, all three
+fresh controls, the full frozen consumer/dependency sweep, and the sanctioned
+live-ledger check were run and their printed outputs read.
 
+The optional corroborative deep anchors
+`evidence/main.py --deep-anchor 6586818670` and
+`evidence/main.py --deep-anchor 137528045311` were deliberately not run: the
+frozen proof advertises costs of about ten core-minutes and a few core-hours,
+respectively, and expressly makes the proved lattice lemma—not either
+optional scan—the load-bearing uniform argument. They are unrun optional
+corroboration, not a staged or required check. Lots 3 and 4 remain pending
+docket rows and are outside this pass.

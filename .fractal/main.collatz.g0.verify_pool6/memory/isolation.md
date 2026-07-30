@@ -4,7 +4,7 @@ desc: Isolation-blind check records per iteration (merge-base baseline, pin, cle
 tags: []
 sources: []
 created: 2026-07-30T21:43:38Z
-updated: 2026-07-30T21:43:38Z
+updated: 2026-07-30T22:24:58Z
 ---
 
 # isolation
@@ -26,5 +26,11 @@ mismatch is an ISOLATION BREACH (fail-loud, radio parent, no repair).
   only, nothing auto-wired, nothing to unsubscribe).
 - **Inbox at 67.1**: 0 unread, 0 total — no arrivals to log by UUID yet; seal
   held.
+
+Iteration 67.2 re-check: all four checks match the baseline literally —
+worktree committed-clean (one own commit `7832666c` since base, no merges),
+merge-base `f599dd371ed6ffdf1770f38837add4c962064b94` unchanged, pin resolves
+with `git archive` extraction working, subscriptions EMPTY, inbox 0 unread /
+0 total (no UUIDs to log). No breach.
 
 ***
