@@ -28,3 +28,14 @@ enumeration is complete), bracket check on all 593 pairs, endpoint
 v2(x+1) distributions, and the bracket-constant mutation control.
 
 ***
+
+What this folder establishes: the imported bracket holds exactly at every
+tail minimum in the complete enumerated range — all 593 paradoxical window
+pairs from 550 starts reproduce the source's seven (j, q) counts, the
+endpoint v2(x+1) distributions are recorded in full, and the bracket
+constant is load-bearing (the 1/(3h) ↦ 1/(4h) weakening fails on all 593
+pairs, so the check is not vacuous). The derivation note carries the boxed
+exact finite tail-minimum bound together with the two-part obstruction to
+instantiating it asymptotically; the formulation note freezes the checked
+statement as it stood before execution. Rerunning probe.py regenerates
+output.json; committed outputs carry no evidentiary weight on their own.

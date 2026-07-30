@@ -133,6 +133,54 @@ carries no model field — 6.3 precedent, disclosed each time.
   staged in the corpus library — check `math/library/` BEFORE fetching,
   and treat page-count mismatches as version questions, not record errors.
 
+## 24.2 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, well under price**: wf_c09c9b2c-43a,
+  launched 02:23:02Z, complete 02:46:39Z (23.6 min), 5/5 agents, 0 errors,
+  0 retries, ~771K subagent tokens. Billed to the SURVEY session: ~$41 for
+  the fan-out (launch → completion), ~$5 report verification, ~$4 weave —
+  step total ~$50 vs the plan's $72 nominal / $80 trigger. Next PLAN prices
+  width-5 SURVEY at ~$55 nominal with the retry contingency on top (~$65
+  worst case) — the 24.1 $86.81 row carried a retry double-bill and width 6;
+  it is not the clean-run baseline.
+- **Pin pattern confirmed again**: request meta.json `fable` x5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts. Request and service agree under ruling 6AEE2E31.
+- **Poll mechanics**: `while` loop with `sleep 30` inside one Bash call with
+  explicit `timeout: 600000` held the seat cleanly (~3 polls covered the
+  run); zsh emits "no matches found" noise on unmatched globs — use
+  `ls | grep -c` instead of bare globs in poll loops.
+- **Skill-tool name gap**: `Skill(workflow)` fails to resolve ("Unknown
+  skill: workflow. Did you mean workflows?") even though the seed directory
+  exists and the listing names it — followed the on-disk SKILL.md (read at
+  PLAN) instead; the fan-out complied with its call form. Not a defective
+  seed (directory + canonical bytes present); record for the operator.
+
+## 24.2 operational findings (REVIEW)
+
+- **Sharpen-before-probe earned its keep**: EXPERIMENT separated the A1
+  package's three advertised deductions before probing, so P3's kill (the
+  M_{3,47} cycle counterexample) did not falsely grade P1/P2 dead — book
+  this as a standing EXPERIMENT brief pattern: "separate the advertised
+  deductions so a bridge failure cannot kill a mechanism."
+- **Corpus-overlap dedupe in the probe caught a duplicate before filing**
+  (A2 vs L372/L568): a runnable grep-the-corpus check inside the probe is
+  cheap and prevented a duplicate carrier directory. Keep it in EXPERIMENT
+  briefs for any lead whose value claim is "missing warrant/new carrier".
+- **REVIEW funded and completed at ~$17** (grading + 2 corpus filings +
+  digest + lint loops) after SURVEY came in under plan — the protected-$15
+  REVIEW line is calibrated about right; the lint-fix loop on new corpus
+  entries (adopted pages need desc fills; .md link rows become duplicates
+  after wiki update adopts artifacts) costs ~$3 — price filings at ~$4
+  each including their lint loop.
+- **Iteration-cap discipline**: at REVIEW close the iteration stood at
+  ~$105 of the $120 cap; the 24.1 carry-debt items (iii)/(iv)/(v) were
+  deliberately CARRIED rather than spent into COMMIT's protected line.
+  Debt note: (iii)'s source report died with the 24.1 scratch reset —
+  future PLAN rule: filing debt that depends on tmp/ scratch must be
+  executed before the next SURVEY reset or re-scoped to ledger-inlined
+  content (this one is re-scoped; the ledger row carries the content).
+
 ## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
 
 - **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`

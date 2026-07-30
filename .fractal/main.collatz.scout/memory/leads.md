@@ -1030,3 +1030,252 @@ aim — 24.2 runs its FIRST survey; injection-2 seam SECONDARY; kill-shell
 sketch-map duty unchanged; the one-bit steer (helm/ledger.md, ratified)
 makes wild-place hardness lanes double-value; canon friction clause 5
 (object-synonym sweeps) binds every novelty sweep this iteration.
+
+## Iteration 24.2 grading notes (decisive evidence per row; the first hardness-frontier survey graded whole)
+
+Verification of the run, from artifacts: fan-out wf_c09c9b2c-43a delivered
+5/5 deep reports (32–48KB each, all on-angle; weave `tmp/survey/LEADS.md`
+with the angle manifest; 23.6 min, 0 errors, 0 retries). Pin evidence: all
+five transcripts served claude-fable-5 under requested `fable` (ruling
+6AEE2E31; request and service agree). EXPERIMENT ran the plan's exact
+shortlist (A1/A2/A3, the first three machine-checkable weave entries),
+`tmp/experiment/SUMMARY.md` with three verdict blocks, formulations frozen
+and SHARPENED before execution (advertised deductions separated so a bridge
+failure cannot falsely kill a mechanism), exact int/rational arithmetic,
+all five bounded runs independently rerun byte-identical; custody freeze on
+`06_e5_garcia_tal/` honored byte-for-byte. Lens tags below are scoped to
+the 24.2 plan's lens statement (R × Z_2/Z_3 on Δ = 2^A − 3^K; carriers
+L371/L369/L568; sign exhibit L146/L147; the survey scope note: hardness
+FENCES are sign-blind legitimately, twin/ghost duty attaches to claimed
+positive purchases).
+
+### Worth-a-node (1)
+
+| lead | posed sub-problem | evidence + lens tag | shape for the parent |
+|---|---|---|---|
+| two_adic_island_probe (survey 03 U3+U1) | (rung 1) check U1's kernel-lattice sketch — multiplier support {2,3} plus a coprime dispatch channel m already suffices for universality (state = n mod m rides ⟨2,3⟩ ⊆ (Z/m)^*; counters (v_2,v_3); kernel-lattice index decouples state/register moves) — one session; (rung 2) attempt the explicit Minsky compilation at dispatch modulus 2^k, multipliers ±2^a3^b, state-in-low-bits — the natural attempt dies (or does not) on odd-multiplier carry propagation overwriting control; (rung 3) write the outcome as a claim EITHER WAY: a universal 2-adically-continuous GCF (island dead; ISLAND-23 redirects wholly to shift-conjugacy; publishable note) or the obstruction theorem "no power-of-2-modulus GCF stores register-machine control" — the first island brick: a machine-natural decidability-candidate class provably containing T and excluding every known universality mechanism | Survey 03's per-construction resource analysis (read from its report §1b/§4, primary sources listed): every known universal GCF — Conway 1972, FRACTRAN/POLYGAME, Kaščák modulus-396 (= 4·9·11: the 11 is the state channel), Kurtz–Simon — stores finite control in a dispatch channel COPRIME to its multipliers; power-of-2 dispatch abolishes that channel. Both outcomes move a corpus object: ISLAND-23 (models_computation, never-built stub, economics ~$200–300 recorded there) names this cartography its mandatory first node; this survey re-aims it from two intersected restrictions to one question (where does control live when dispatch is 2-adically open?) and contributes U1 as the reason the places-restriction cannot hold. Fence lane per the scope note (no orbit conclusion either way); twin discharge named: an island decision procedure must COMPUTE the cycle inventory per sign — sign-consuming by construction or wrong (the stub's own rider, mechanism now named). What landing buys: the first theorem-grade separation of the actual map from its smallest undecidable neighbor — the hardness-as-structure product the redirect (A9C81A6E lane b/c) explicitly ordered | Cost 1–2 sessions + one literature re-location (pin the dispatch-modulus support of the three primary constructions; re-locate the ISLAND-23 rider's verified source). Done-condition: a claim filed either way + the ISLAND-23 re-aim recorded. FILING HOME IS models_computation — outside the scout's pen (shell ladders only): routed to the parent via this digest, not filed by me. Fences: U1 unverified is rung 1, not an assumption; the mod-2 Conway-linear decidability micro-mint (survey 03 §1a) is the degenerate base case |
+
+### Worth-a-note, probed (2)
+
+| lead | grade evidence (from EXPERIMENT artifacts, read this session) | refine / upgrade |
+|---|---|---|
+| l527_quantifier_collapse (survey 04 P1+P2+P3) | **worth-a-note.** P1 survived exact checks (500 seeds, 20,028 orbit states, 64 extra offsets; certificate 3^39 < 2^62 gives safe β < 13) BUT its attainment/recurrence content is ALREADY KERNEL-HELD — `L527_G1TowerKill/Statement.lean` has `d3Term_le_bound` + `d3_isGreatest`, `Proof.lean` has `exists_isPd_iterate_ge` (EXPERIMENT deepening dedupe; the explicit 13·bitlength search cap is a computability corollary, not a new warrant). P2 survives audit: nondivergent ⟹ eventually periodic ⟹ bounded pd depths — the div hypothesis in L527 is removable; unconditional Π04 liminf form is honest statement hygiene (the live hard routes already work the divergent branch, so it buys form, not the difficult step). P3 FALSIFIED AS ADVERTISED: L529 ⟹ L527′(1) omits a cycle premise — executable periodic depth-2 fixture + the genuine plus-oriented M_{3,47} cycle 65→121→205→331→520→260→130→65 (x+47 depth word 4,3,2,1,0,0,0; pd depths exactly 4,3,2) prove generic clock law + sign + eventual periodicity do NOT supply it. Safe repair: L526 ∧ L529 ⟹ L527′(1). Lens: sign-site = the depth coordinate v2(x+1) itself (twin coordinate v2(x−1)); the missing lemma's obligation is EXACTLY special-c=+1 integrality consumption (the affine family kills weaker readings) — a named, checkable site. Artifacts: a1_pd_quantifier/{probe.py,output.txt,proof_audit.md,deepen.py,deep_output.txt,deepening_note.md}, reruns byte-identical | What died: the advertised P3 deduction, not the idea. `refine:` the special-c=1 depth-1 cycle lemma — "every positive T-cycle has a pd phase of depth ≤ 1" (equivalently contains x ≡ 1 mod 4 at a pd time) — is now a posed, sign-consuming-by-construction open question; with it, L529 ⟹ L527′(1) is restored; without it, retain L526 in the implication. Upgrade path for the package: file P2's reformulation + the two uniformizations (B(n), g(n,V)) as reformulation rungs once a consumer names itself; the depth-1 lemma is g0-adjacent ground (cycle structure) — flagged in digest for the parent's routing |
+| abc_strip_collapse_rider (survey 05 map-lead) | **worth-a-note, probed survived — FILED to L526's ladder this iteration** (leads/abc_strip_collapse_rider; the corpus had ZERO abc rows, swept). Survived content: the all-cell INEFFECTIVE conditional strip lemma — for fixed 0<η<1, abc at δ=η/(1−η) gives c_η>0 with Δ ≥ c_η(2^A)^{1−η}, so T = 3^K/Δ ≤ c_η^{-1}3^{ηK} at every plus-oriented cell (exact radical identity rad(2^A3^K|Δ|) = 6·rad(|Δ|) verified on all 360 signed triples A≤24, K≤15). Fences booked with it: ordinary abc supplies NO explicit c_η — the advertised numeric floor range is unavailable (at illustrative η=1/10, c=1/100 the 2^71 floor excludes K ≤ 406; at c=10^-100 the range is EMPTY); held L328 (t1, read live) dominates asymptotically (T < 540·K^13.3 unconditional beats every fixed-η abc bound; smaller from K = 829 at the illustrative constants); twin fixture INHABITED not violated ((K,A,Δ−,T−) = (2,3,1,9), min 5) — exclusion must consume L147(c)'s plus orientation. Primary-source audit (542-line TeX of arXiv:2306.15284v2, hashed, data-only): Rozier's theorem is restricted to the all-but-one-odd stratum with a non-effective cutoff — a GENRE anchor, NOT a published warrant for the all-cell lemma (novelty of the all-cell form: single-paper check only, flagged). Lens: sign consumed via L147(c); shrinkage-only. Artifacts: a3_abc_strip/{probe.py,output.txt,proof_audit.md,literature_*}, reruns byte-identical | `refine:`/upgrade: an EXPLICIT abc constant at one fixed η that beats L328 on a nonempty unexcluded range — until then the rider is an ineffective conditional + calibration null (abc-hit statistics along the conductor ladder D = \|2^A−3^K\|) for L568's windowed-minimum gate; the L328-dominance comparison must ride any consumption verbatim |
+
+### Dead (2, obstructions stated; + 2 dead-at-plan below)
+
+- **convergent_conductor_collision_law (survey 01 E4)** — dead AS A
+  NEW-CARRIER/MISSING-WARRANT claim. The subgroup-order law itself is TRUE
+  and was adversarially extended (probe: all 45 consecutive determinant
+  identities unimodular; gcd table through level 16 exact — sole pair
+  gcd(D_4,D_11) = 23 with order 11 | 1551; three further shared-prime
+  events among all 185 determinant-≤64 pairs through level 45, every
+  subgroup order dividing its determinant; nonconvergent mutation guard:
+  the law bounds subgroup ORDER, not prime magnitude). Obstruction, from
+  the probe's runnable corpus-overlap check: L372 `_proof.md`:63 ALREADY
+  states gcd(D_{j−1},D_j) = 1; L372 `_proof.md`:298 + `_index.md`:49
+  already treat shared primes of D_i,D_j and record the cross-level gcd
+  table; L568 `_index.md`:49 already records the inverse transport as
+  verified — the "missing warrant" is not missing; the claimed consumers
+  hold stronger arithmetic. The two-line lattice proof is valid alternate
+  exposition, nothing more. Opt-in: a consumer needing the general
+  FAR-PAIR order bound as a law (beyond L372's recorded table) reopens it;
+  the proof and extended verification live in survey report 01 §6.4 +
+  a2_collision_law artifacts. What died: the novelty/consumer claim; the
+  math stands.
+- **rh_grh_conditional_channel (survey 01 V4 + survey 05 row 13,
+  convergent)** — dead as an attack channel, doubly and independently:
+  zero attachment points in any shell folder (grep trail in report 01);
+  zero "Riemann" hits in a consequence role across both Lagarias
+  bibliographies + survey + web probe (report 05); and where GRH-grade
+  analytics could formally attach (coset equidistribution mod D) the
+  direction is OPPOSITE to need (equidistribution = upper bounds on least
+  coset elements; L568's missing clause needs windowed LOWER bounds).
+  Booked as a standing REJECTION RULE: any GRH-import claim into the L568
+  gate dies on direction alone. Opt-in: a genuinely windowed
+  lower-bound-shaped analytic input (none known in print).
+
+### Worth-a-note, not-probed (EXPERIMENT cap; ledger-only until probed unless marked filed)
+
+| lead | where it points / what it rests on | named probe / upgrade |
+|---|---|---|
+| ladder_slicing_two_base_repulsion (survey 02 C4 + §6 map) | **FILED to L528's ladder this iteration** (leads/ladder_slicing_two_base_repulsion — the shell's EMPTY map shelf takes its first sketch-map). L568 (t0, read live) already converts the L528 residual into simultaneous base-2/base-3 digit structure of one rational family at S-unit conductors — verbatim the object grammar of Shmerkin–Wu–Yu slicing, the ONLY two-base repulsion engines escaping the Baker immunity (additive-combinatorial / CP-chain / counting proofs — no LFL); the theorems' (u,v)-affine uniformity absorbs the +1's descendants (transport units, window offsets) THEOREM-SIDE, so the equivariance break relocates into construction, which L568 has done. Six links: L315 (t2) held / L568 reduction (t0; owed adversarial pass caps warrant) held / slicing sources held-as-source (unminted import) / GAP positive-dimension pump / GAP quantifier matching / GAP finite-scale import mint. Absence verified: no literature connects slicing to any Collatz object (sweep trail in report). Lens: sign-site = window offsets + transport units; the unwindowed form is FALSE (principal hover coset at rung (19,12)) — built-in sign discipline. S-unit sharpening folded in: 3^K ∈ ⟨2⟩ mod D makes the ⟨2⟩-orbit automatically ×3^K-structured — exponential sums over ⟨2⟩ mod (2^A−3^K) consuming the built-in relation could beat the generic sum-product threshold (nothing S-unit-specific in print, swept) | Named first probe (link 4, decisive): at L568's nine certified rungs, build the discretized offset-window digit sets and compute two-prime covering profiles along the ladder — in-tree data; dimension-degenerate profiles kill the pump (fallback = C3 tower renormalization). Then: Yu's finite-scale counting constants checked at ~140 bits (link 6); the link-5 quantifier audit against forced_window_reduction's fences |
+| tower_renormalization_c3 (survey 02 C3) | L527 sibling program: renormalize at pd times (unit part δ_i = (x+1)/2^{V_i}, mantissa, inter-anchor word); EXACT linear germ inside towers (B7), hop unit 2^v−1 across switches; pose the Rudolph–Johnson/Host dichotomy on the limit — positive entropy ⟹ pointwise equidistribution contradicts coset self-tuning; zero-entropy corner fenced arithmetically by L428's cofactor law + L579 fragment (the abstract circle lacks this lever). Obligations named: O-a limit invariance (the second-generator gap, time-hierarchy form); O-b entropy-from-freshness (cofactor law as entropy estimate — the one place L428's arithmetic could pay Host's hypothesis); O-c zero-entropy corner (honest terminal risk). Creature-honest iff O-b consumes drift; ineffective currency accepted by L527's ineffectivity note (read live) | Probe: none cheap; the O-b coupling (freshness → entropy) is the first thing a child would formalize. Held for a future survey/probe cycle; L528's C4 filing carries the cross-reference |
+| vojta_overlay_s_unit_ascent (survey 01 §6.1 + §8) | Pricing overlay on L526's existing s_unit_ascent_path route: the subspace-school moving-gcd family (BCZ/CZ/Levin; conditional completion = Vojta-for-blowups, Silverman 2005) is the ONLY conditional family aimed at the integrality channel gcd(ρ, Δ) — the channel V1 proves size cannot fake. Even Vojta IN FULL leaves link 7 (unbounded-rank decomposition — the conditional inventory is RANK-BLIND, the lane's hardest mapped fact) and link 9 (no explicit Vojta; BCZ Remark 5 ineffectivity inherited; BCZ Remark 2 — fixed-shape gcd i.o. superpolynomial, slack tight). Direction: weaker-but-informative; bridge = links 7+9 exactly | Filing action: sharpen the route's conditional-pricing prose in place when next touched (text ready in report 01 §8); no separate directory — deferred on budget, carried as named debt |
+| ghost_model_strength_ladder (survey 04 R3) | Semantic independence pricing by L34's own method run UP the carrier ladder: locate the FIRST carrier (Ax1–Ax3 → L32 stats → pd-depth laws → L568 dictionary → L371 T=F) whose statement-shadow admits NO divergent abstract model — below it a carrier provably cannot kill L529 alone; above it is where genuine wild-place input enters (the sign-site duty made model-theoretic). P1/P2 show pd-depth laws are inexpressible in class-A grammar, so the frontier is strictly between Ax1–Ax3 and the wild-place identities | First task: axiomatize the zero-run dictionary as an abstract depth-sequence law and attempt the ghost construction — either outcome is a purchase. Prices every L529 carrier before spend |
+| certificate_uniformity_meter (survey 04 R4) | The observable shadow of Gödelian risk on L526 (Π01: independence ⟹ truth; undetectable from below EXCEPT through certificate-schema fragmentation): instrument the cycle-side certificate corpus (L369 census, L371 determinant primes, Hercher m ≤ 91 frontier) for schema uniformity across cells. L19 (t1) is the in-corpus prototype of a provable-nonuniformity theorem. Dual-use: uniformity progress IS proof progress; provable fragmentation is the only honest independence evidence this problem can exhibit | Probe: define the meter (schema, cell coverage, uniformity metric) on the existing L369/L371 certificates — a bookkeeping pass, fundable cheap |
+| named_uniformizations (survey 04 R2) | B(n) bounding liminf pd-depth drops L527 to Π02; a modulus g(n,V) ("depth ≤ V recurs ⟹ size-drop/repeat within g(n,V) steps") drops L528 to Π02; consistency fact: L568's MISSING clause IS L528's uniformization in placement terms — the two ledgers agree. Effectivity budgeting rule for the fleet: V-ineffective imports are exactly sufficient for the shells AS STATED; effective proofs silently prove the stronger Π02 rungs — declare which is bought. CONSTRAINT from A1's probe: the L527′ rung needs the depth-1 cycle lemma or an L526 premise (M_{3,47} fixture) | Files as reformulation rungs when a consumer names itself; the P3 repair rides with it |
+| fixed_point_chart_hop_unit (survey 02 §2.2–2.3) | Lemma pair, verified in-survey, elementary: (I) eps = x+1 linearizes the odd branch EXACTLY (T(x)+1 = (3/2)(x+1); depth drops by exactly 1; −1 is a T-fixed point in Z_2; L527's checkpoint depth = 2-adic distance to −1; towers = the exactly-linearizable germ; equivariance breaks AT branch switches only); (II) the hop unit 2^v − 1 (L379/L428 identity, read live) is the +1's ENTIRE residue in the rigidity frame — order-one 2-adically at every renormalization scale; twin flips its sign. The lane's sign-site answer: instruments reading only tower interiors are structurally sign-blind | Mintable bookkeeping; consumed by C3/C4 entries; no separate filing until a consumer asks |
+| dhiman_pandey_mirror (survey 03 U4 + survey 04 §3, convergent) | arXiv:2602.06066 (Feb 2026): reachability NOT FO-definable in Büchi arithmetic base q for T_{q,d} (q+d = 2^k, includes T_{3,1}) — the first unconditional logical-hardness fact about the actual map either agent found; the BASE-2 mirror is uncovered (their gadget lives base-q). Lead: prove the mirror (extraction of a 3-power-indexed sparse set, or the conjugate-map transducer route); if the mirror FAILS to a definability proof, reachability is 2-automatic and per-instance decidable — "an earthquake nobody expects", which is why the probe is cheap. Twin hygiene: the D-P family has d > 0; check the proof survives d < 0. Librarian duty: shelve with fresh-context novelty read vs L274/L275/L69/L114 | 1–2 sessions; home models_computation (outside scout pen) — digest-flagged for parent routing |
+| yah_variant_w_boundary (survey 03 U6 + survey 05 F4, convergent) | The corpus is AHEAD of print on automated-termination hardness (L41/L43/L51/L90/L137–L141/L347 prove certificate-class emptiness where Yolcu–Aaronson–Heule report search futility) but only on the De Mol encoding. Cheapest decisive experiment: run the corpus's cone/UNSAT machinery on YAH's provable variant W and the full map SIDE BY SIDE — the feature re-admitting arctic certificates on W and excluding them on T is a machine-checkable structural definition of where the hardness sits; either transport outcome pays (first proved emptiness theorem on mixed-base, or a new live door + L42-style rig). Prices the L526-door depth-budget SAT spend before purchase | Owner: L41's yah_encoding_boundary lead (models_computation — outside pen); digest-flagged |
+| beatty_blindness_meta_fence (survey 03 U5) | One meta-theorem candidate: every T-step-closed automatic (base-2) over-approximation is invariant under a Beatty-perturbation family flipping the Δ-sign bit at infinitely many addresses — the sign bit 2^A ⋚ 3^K is a Sturmian predicate automatic in NO base (Cobham), while each wild place alone is automatic/decidable. Unifies L69/L114/L347 as instances; names WHY per-r definability (L274) is the exact ceiling (fixing r freezes the Beatty comparison). Consumes L47 Sturmian cocycle + L21 Beatty levels | Medium mint; home models_computation — digest-flagged |
+| monks_ap_sufficiency (survey 05 row 21) | Kenneth Monks 2006 (Proc. AMS 134): the conjecture — and SEPARATELY the divergent-orbit and nontrivial-cycle conjectures — restatable on ANY single arithmetic progression {A + Bn}. No corpus consumer (swept). Twin-transports verbatim (consumes nothing); pure domain freedom: any future positive argument needs one AP of its choosing | Cheap literature-import lead at L526/L529 claim level when next filing pass runs; carried as named debt |
+| abc_powerful_part_cap (survey 01 §3/§6.3) | Under abc the squarefull part of every 2^A − 3^K is subexponential — an AGGREGATE wild-place depth cap no LFL statement reaches (per-prime Yu/Chim caps diverge on summation; this caps high powers of large primes, exactly LFL's blind regime). Sign: fence-shaped; consumerless today (L221 wants residues; L568 wants coset minima) | Minting-gated per anatomy's law: name a consumer first. Escape-set record only |
+| mantissa_brick_window_functional (survey 02 C1/C2) | (C1) unconditional divergent-orbit mantissa equidistribution is unpublished — small mintable brick; HONEST: ghost-passing alone (L34's ghost mantissa also equidistributes, checked — ceil errors O(1/d)); strictly the R-side input. (C2) the exact Z_3 window functional (x_n mod 3^m = finite-window functional of the last m exponent letters); the SECOND-GENERATOR GAP named as the lane's central obligation — the candidate second generator is the renormalization return map (time-hierarchy), i.e. C3 | Brick mintable when a consumer (C3/C4 build-out) asks; the gap statement rides with the C4 filing |
+| l19_period_typology (survey 03 U2) | Classify L19's two immortal cycles (periods 4, 40) in De Mol's period typology (regular 1/3 vs irregular 2/4); De Mol 2009 (all 11 pp read on disk) does NOT mention D-immortality — a concrete novelty datum FOR L19's open novelty door. Irregular type would upgrade the D-gap from size to mechanism | Mechanical, one short session; the novelty door is NOT my pen — datum digest-flagged to parent for the door owner |
+
+### Fence-findings record (durable worthlessness verdicts and mapped absences — the redirect's ordered product; all sign-blind legitimately per the scope note)
+
+- **V1 (survey 01)**: NO size-of-Δ statement, conditional or not, decides
+  L526 — twin transport: |Δ| = 1 co-occurs with cycles on BOTH signs
+  (plus (1,2); twin's L371(iii) inhabited exceptions at (2,3), x = 5,7);
+  covariance transport attached.
+- **V2 (survey 01)**: the classical conditional inventory buys ZERO on
+  L527/L528/L529 — ghost transport (all inputs hold verbatim in L34's S*)
+  + the L568 missing-clause analysis (abc needs factored 3-term sums;
+  S-unit needs bounded terms; LFL cannot log a free quotient; Zsygmondy
+  says nothing mod D; GRH runs the wrong direction). The correct foreign
+  field is short-window exponential sums / ×2×3 rigidity — WHICH IS
+  survey 02's C4 ground (blind cross-angle handoff, recorded).
+- **V3 (survey 01)**: ESS/quantitative-subspace counting cannot decide
+  L526 at unbounded K (term count n = K+2 vacates the bound; no
+  uniform-in-n version exists); live scope = fixed-defect strata already
+  deployed (L372, L238).
+- **V5 (survey 01)**: Zsygmondy is positionally EMPTY at the hard cells
+  (L75(iv) t1: principal convergents have g = 1; the corner (q43,p43) is
+  a convergent pair); off-corner it is supply, never exclusion.
+- **Findings 1–2 (survey 01)**: every printed abc variant is
+  asymptotically dominated by held L328 at (2,3); NO conditional strength
+  on |2^A − 3^K| crosses a shell threshold L371/L369 does not already
+  deliver — convergent cells make T > q_{k+1}/2 unbounded under ANY
+  measure ≥ 2; measure-strength is the wrong axis (the one numeric
+  improvement lives inside L328's held G1 u=1 consumption: 2^295 → ~2^45
+  under optimal measures — not a new crossing). Agrees with survey 05's
+  independent channel-stop pricing (L116/L119/L328/adelic).
+- **No complexity-class bridge exists in print (survey 05 F3)** — absence
+  WITH map: 490+ Lagarias-bibliography items all computability-grade;
+  structural reason recorded (no scaling parameter; every family
+  parameterization jumps straight to Π01/Π02-completeness). Lehtonen
+  ATTRIBUTION (unpublished observation): the published undecidability
+  boundary runs exactly through the ADDITIVE CHANNEL's residue schedule —
+  the family-level shadow of the wall's one port.
+- **Kurtz–Simon non-implications + zero-spend fences (survey 04 §3, §6)**:
+  family Π02-completeness licenses NO instance pessimism — it kills only
+  GENERALITY-preserving strategies (the logic twin of the sign fence);
+  "prove 3n+1 is Turing-hard" is refutation-or-stronger (an undecidable
+  orbit problem REQUIRES infinite computably-inseparable divergent
+  structure) — ZERO SPEND; Feinstein-style unprovability disposed
+  (mechanism fallacious).
+- **Growth-rate independence fence (survey 04 F1/F2)**: fast-growth
+  independence machinery attaches only through witness functions
+  dominating <ε0-recursion; Collatz's believed witness is Θ(log n)
+  (Lagarias–Weiss; constants flagged for page-pinning before consumption)
+  — the channel is aimed at a function the truth-picture says does not
+  exist; closing the fence unconditionally = an L529-eff(f) instance
+  (strictly stronger than L529), so the honest form is an equivalence of
+  risks with the sparse-tail world the statistics no-go already prices.
+  ZERO SPEND on proving independence. In-corpus sharpening: L19 (t1)
+  already shows global termination-order technology is provably the wrong
+  tool (immortal cycles force relativization) — independent of growth.
+- **Gödelian residual per shell (survey 04 F3)**: L526 (Π01) independence
+  ⟹ truth (unfalsifiable-if-true); only Con-shaped content could carry
+  it; observable shadow = certificate fragmentation (hence the R4 meter).
+  Verification asymmetry: computation can refute L526, NEVER L529 — all
+  empirical confidence is cycle-side; never price sweeps as divergence
+  evidence.
+- **Rigidity-circle fences (survey 02)**: pair-uniform rigidity schemata
+  dead (undecidability = the abstract ghost fence); the 5n+1 creature is
+  the lane's executable discipline (M_{5,+1} shares +1 and independence —
+  a bridge must ALSO consume archimedean drift); the measure-algebra
+  quarantine (dead dissipative_skew_product row honored) forces
+  renormalized/value-reading constructions; effective BLMV/sum-product
+  priced to ZERO at germ scale (doubly-exponential shortfall + wrong
+  direction) with exactly two escapes (the S-unit relation sub-lead;
+  ineffective compactness — which L527's note accepts, and rigidity
+  imports need no height exponent: their one structural advantage at this
+  wall); full-Furstenberg claims without a specific-point genericity
+  bridge are vapor; Rudolph–Johnson buys only the positive-entropy horn
+  while the corpus's enemy phenomenology (zero-runs, depth records,
+  low-complexity words) lives in the ZERO-ENTROPY horn.
+- **Universality fence table (survey 03 §3)**: the actual map sits inside
+  every band the theorems leave unexamined and outside every class they
+  decide; sharpest theorem-grade line: 1D integer PAM mortality flips
+  decidable→universal exactly when order dispatch is exchanged for
+  congruence (Ben-Amram); modulus band 2..395 unexamined BOTH directions;
+  mod-2 completeness unexamined with the encoding priced as blocked; D at
+  TS(3,2) exactly on the Wang frontier, μ-gap 3..479, μ frontier UNKNOWN;
+  Hooper answered for D by L19 — the conjecture is exactly RELATIVIZED
+  mortality, with no published decidable fragment. Micro-mints on offer:
+  mod-2 Conway-linear decidability; WKL0-conservativity (compactness buys
+  nothing on Π02 shells — the first proof-theory brick); the
+  ghost-ray-as-counter-abstraction sentence. Calibration data: BB(5)
+  closed 2024, BB(6) = Antihydra (a single-orbit Collatz-like Π01 fact);
+  the reference class SPLITS across shells (L529 shares the "probvious"
+  drift character; L526 is Diophantine) — one more warrant for the
+  two-track spine. Carelli ICALP 2026: 1-variable linear-constraint loop
+  termination decidable ⟺ Matthews-conjecture-class input — the sharpest
+  published "Collatz family = residual hardness of the simplest loops".
+- **Consolidated absences (surveys 01/02/04/05)**: no mixed-exponent
+  Zsygmondy off-ray; no effective BCZ/CZ/Levin gcd bounds (Remark 5
+  printed; 2024 Vojta-gcd still ineffective); Ellison 1970/71 constant
+  unpinned (dominated anyway); no rigidity⟹Collatz theorem; affine ×2×3
+  rigidity at the wild places (semigroup 2x, 3x+1 on Z_2×Z_3/solenoid) is
+  VIRGIN TERRAIN — "precisely the +1-true home"; Abram–Lagarias = nearest
+  bridgehead, no dynamical consequence extracted; no slicing-to-Collatz
+  application; no reverse-math placement of the conjecture in print
+  (cheap external publication, not campaign spend).
+- **Novelty deltas (surveys 04/05)**: L371(ii)'s exact two-word bottom
+  spectrum appears unpublished, adjacent to Tao-2011's Littlewood–Offord
+  reduction (same channel, two ends; record on L371's page when next
+  touched — owner-flagged in digest); Kurtz–Simon exact branch-form
+  hypotheses held at secondary grade (author-PDF fetch failed both
+  agents) — pin before any corpus row consumes them; Applegate–Lagarias
+  constant ≈ 6.14 and excursion exponent 2 are memory-grade — page-pin
+  before consumption.
+
+### Garcia–Tal docket supplements (graded worth-a-note; routing duty = p7 to ROOT at COMMIT, never the verifier)
+
+Survey 01 §7, custody freeze honored (frozen folder read-only): (a)
+citation census (Semantic Scholar, DOI, 2026-07-29): 10 citing works,
+fully enumerated — NO erratum/correction/refutation/strengthening of the
+interval-count theorem in the citing record (independently re-confirms the
+frozen LITERATURE_AUDIT by a disjoint channel: citation graph vs
+title/keyword); (b) Lagarias bibliography I entry 69 states the theorem
+QUALITATIVELY (Banach density zero) — the e5 composition consumes the
+QUANTITATIVE window bound from the PROOF (their Lemma 3): the verification
+target is the proof text, not the theorem statement (consistent with
+frozen AUDIT.md GT6); (c) Heppner 1978 has NO independent published check
+— the e5 re-derivation with explicit (δ1,δ2) = (1/20,199/200) is
+LOAD-BEARING, not redundant; (d) MR review MR2000i:11019 exists, unread
+here (paywalled) — the verifier should pull it; (e) the GT paper is NOT in
+math/library/collatz/ (only the frozen folder holds the PDFs); (f) the
+reciprocal-sum corollary is not in print (matches the frozen audit); (g)
+drift boundary control: Barina's 7x±1 citation shows the mechanism
+degrades exactly where drift flips — twin/ghost-safe as the frozen audit
+records.
+
+### Dead at plan time (CUT-AT-PLAN; graded rows, plan's recorded reasons)
+
+- **injection2_seam_residue**: dead-at-plan under the Garcia–Tal
+  supersession contingency (verified ⟹ lane moot; an agent spent before
+  the verdict risks a pre-mooted survey). OPT-IN: the verdict radio —
+  refuted reopens the kill_w three-way join with reset_chain_transience
+  as live ground (24.1's row carries the statement-level residue).
+- **standalone_rh_grh_angle**: dead-at-plan (folded into angle 01's
+  inventory; width discipline). Outcome vindicated: the folded sweep
+  answered it twice over (V4 + row 13, now the rh_grh dead row above).
+
+### Filing record + debt position (24.2)
+
+Filed this iteration (pen: shell ladders only, tier-0 register):
+1. `spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/`
+   — the C4 sketch-map (L528's first map-shelf entry).
+2. `spine_potential/L526_no_nontrivial_t_cycles/leads/abc_strip_collapse_rider/`
+   — the probed abc rider with EXPERIMENT evidence copied into the entry's
+   `evidence/`.
+Parent fence CLEARED in-tree already: `rozier_terracol_import/evidence/_index.md`
+carries full content (rebuilt during 24.1; the root's copy predates it —
+lands at next merge; digest notes it).
+24.1 debt position: (iii) foreign-tool notes — the source report died with
+the 24.1 scratch reset (tmp/survey/24_1/ removed at this SURVEY's launch);
+the ledger row alpha_star_crash_train inlines the surviving content; a
+trimmed filing from ledger text remains possible — CARRIED, deprioritized
+honestly. (iv) frontier baseline onto L528's ladder — CARRIED (ledger row
+frontier_baseline_24_1 inlines items (a)–(d); filable from ledger text; the
+root's VERIFIED mark on item (d) rides the digest). (v) C6 repaired-text
+sweep — CARRIED (corpus-file grep pass; no scratch dependency). (i)/(ii) +
+corner-weld mint stay VERDICT-GATED (no Garcia–Tal verdict this iteration).
+New debt this iteration: vojta_overlay sharpening of s_unit_ascent_path
+(text ready in survey report 01 §8 — NOTE: scratch dies at next launch;
+the ledger row above inlines the operative pricing), monks_ap_sufficiency
+import.
