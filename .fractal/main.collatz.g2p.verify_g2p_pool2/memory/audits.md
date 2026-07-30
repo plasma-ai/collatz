@@ -224,9 +224,9 @@ updated: 2026-07-30T02:35:48Z
     card's own "short of emptiness" line concerns face emptiness, a
     different object. I re-derived the four steps myself: the p^{8/9}
     ratio growth, next-odd-from-tame giving J infinite, the last-crossing
-    evenness argument landing in the band past any M, and the strict
-    >1/3 summand bound. Gate readings recorded ($179.4473 > $40; 6262s >
-    45 min). No verdict/tier word in the section.
+    evenness argument landing in the band past any M, and the strict >1/3
+    summand bound. Gate readings recorded ($179.4473 > $40; 6262s > 45
+    min). No verdict/tier word in the section.
   - Report-killer hunt: no claimed-but-unexhibited attack (the artifact
     exists; the harness runs); no decoration leg (both negative controls
     detect; each leg's failing input is named). Structural gates: 30 lot
