@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-07-29T17:43:27Z
+updated: 2026-07-30T03:23:38Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion
@@ -100,6 +100,10 @@ every harvested hop, the bridge identity with the two-odd-terms
 census, the strict valuation ladder, and the exponent-word recovery
 on every window W <= 5, with four mutation controls, over a battery
 including the saturation skeletons to N = 200.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|leads/]]: Approach leads on the bounded-bank S-unit exclusions: primary-source
+passes and graded observations serving the claim's citation honesty
+and its strengthening docket.
 
 ***
 

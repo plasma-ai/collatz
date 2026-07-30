@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T03:23:38Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -82,6 +82,15 @@ induced pd skeleton are one renewal process, three meters are one
 account at three index sets, and the spacing law collapses the H2
 enemy's schedule freedom to one axis. Posed sub-problem: mint the
 biconditional, join, and spacing law with a fresh-context pass.
+
+[[g1_tower/L428_shared_break_ledger/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
+stretch composes through the bounded-bank bridge identity into a
+fixed-place relation with all interior carries 1 — the exit hop is
+the block's unique arithmetic-injection site, forcing any exit
+price into the injection currencies. First exact quanta: the
+ord-divisibility persistence law and the 3-adic write/erase
+dictionary at exit gaps. Posed: the block-level census pricing
+the record-increment law's currencies before imports.
 
 ***
 
