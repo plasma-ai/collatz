@@ -1,10 +1,12 @@
 ---
 name: memory
-desc: ...
+desc: |
+  The G2' scout's private brain: the graded-lead ledger (leads) and the
+  recorded burn/tranche calibration (calibration).
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-29T21:18:40Z
+updated: 2026-07-30T06:07:31Z
 ---
 
 # memory

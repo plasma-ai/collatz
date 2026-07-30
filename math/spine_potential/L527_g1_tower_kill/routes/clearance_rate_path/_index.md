@@ -141,7 +141,9 @@ front's kill as its first gap in chain order is accepted as accurate.
    three-log route
    ([[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]:
    bounded-bank CONSECUTIVE pd pairs die past an explicit `δ*(M)`, giving
-   under H1 the pair-max bank law `≥ φ(Q_n) → ∞` at density 1/2,
+   under H1 the qualitative pair-max bank law
+   `max(log2 m_n, log2 m_{n+1}) → ∞` at density 1/2 (no explicit rate —
+   the rate display was withdrawn at L595's statement repair),
    minted as [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]],
    unverified) and the 2-adic per-hop route (this ladder's
    `dlog_linear_forms_trichotomy`, burst-gap residual) — the ONE

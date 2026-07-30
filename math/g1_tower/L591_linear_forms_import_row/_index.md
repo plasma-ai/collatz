@@ -314,9 +314,13 @@ statement: |
      (C.3), or its signed LTE analogue, evaluates it exactly.
   5. **Fixed type.**  In (I.5), `c > 0` makes the form in (I.6)
      strictly positive.  If `c = 0`, the form vanishes exactly when the
-     fixed ratio is a `2,3`-power ratio and an infinite affine family
-     can occur; that case is outside the positive Mersenne-carry type
-     used by L579(i).
+     fixed ratio is the matching `2,3`-power ratio; but a fixed
+     `(mu, mu')` admits AT MOST ONE exponent pair — two positive
+     solutions of `2^a mu = 3^b mu'` cancel to `2^{a-a'} = 3^{b-b'}`,
+     forcing `a = a'` and `b = b'` by unique factorization — so no
+     fixed `c = 0` type carries an infinite affine family.  Either
+     way the case is outside the positive Mersenne-carry type used by
+     L579(i).
 
   The common Collatz sign-site is the `+1`: it creates the positive odd
   Mersenne carry `c'`, which makes the endpoint form nonzero.  No
@@ -354,7 +358,7 @@ statement: |
   [map: none consumed -- pure diophantine import row]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
 updated: 2026-07-30T02:40:00Z
 ---
@@ -414,24 +418,33 @@ Proved, tier 0 — author-recorded as an import row: the row's warrant is the
 cited sources, consumed as published; the evidence checks transcription
 pins, specialization algebra, exact finite witnesses, and negative controls
 only. The independent quantifier-by-quantifier fidelity audit against the
-frozen shelf is commissioned as steward A's first row — the 3.4 seam
-pre-audit (NO DEFECT) is input to that audit, not a substitute for it. A
-non-author staging pass re-checked the integer-`A_j` discipline (every
-corollary uses integer `A_j`), the `A_1 A_2 A_3 < 4H(a,b)` step, and the
-`C_A log 3 log 2 > 16 K_3` step by hand (`24·1·(2/3) = 16` exact;
-`log 3 · log 2 > 2/3`), finding no defect; the full fidelity audit remains
-steward A's. No novelty assertion is made.
+frozen shelf has run — a fresh-context adversarial pass charged to refute,
+reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`: every
+displayed hypothesis, factor, and branch condition of (A.1)/(B.2)/(C.1) was
+checked against rendered source pages, and the three imports, their
+specializations, all three consumer interfaces, and both annotations of
+record survived. The one refuted surface was the former degenerate-ledger
+item-5 consequence (an infinite affine family at a fixed `c = 0` type —
+false: cancellation forces `2^{a-a'} = 3^{b-b'}`, so a fixed `(mu, mu')`
+admits at most one exponent pair, exactly as the repaired item now
+states). A non-author staging pass re-checked the integer-`A_j` discipline
+(every corollary uses integer `A_j`), the `A_1 A_2 A_3 < 4H(a,b)` step, and
+the `C_A log 3 log 2 > 16 K_3` step by hand (`24·1·(2/3) = 16` exact;
+`log 3 · log 2 > 2/3`), finding no defect. The frontmatter carries the
+statement's real consumption: L381's pair ledger, consumed in
+degenerate-ledger item 3. No novelty assertion is made.
 
 ## Roadmap
 
 - [x] Statement, pins, interfaces, degenerate-case ledger, and runnable
   evidence filed; the source route on L428's ladder points here.
-- [ ] Independent quantifier-by-quantifier source-fidelity audit against
-  the frozen shelf (steward A's first row; commissioned).
+- [x] Independent quantifier-by-quantifier source-fidelity audit against
+  the frozen shelf (run at the pin above; sources, specializations,
+  interfaces, and annotations survived; the degenerate-ledger item-5
+  consequence refuted and repaired in place).
 - [ ] Frozen source PDFs placed on the library shelf by the parent (the
   pins on this card gate the placement).
 
 **Next:**
 
-1. Steward A's source-fidelity audit (row 1 of the verify docket).
-2. Shelf placement of the three frozen sources.
+1. Shelf placement of the three frozen sources.

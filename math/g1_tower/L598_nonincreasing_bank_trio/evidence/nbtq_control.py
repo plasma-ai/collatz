@@ -8,12 +8,16 @@ Verifies the finishing attack's claims:
     satisfies 2^(10 d') < 1080^10 * d^133.
   NBT-Q(i): in any non-increasing-bank run, 2 * #strict <= m_0 - m_N.
   NBT-Q(iii) machinery: D0 = 99 is the exact E-crossover; E(99), E^2(99),
-    E^3(99), E^4(99) computed exactly; E(D) > D iff D >= 99 on [1, 400].
+    E^3(99), E^4(99) computed exactly and GATED against the statement's
+    values 103, 127, 444, 6,627,434,399 (a wrong iterate is a failure,
+    not a printout); E(D) > D iff D >= 99 on [1, 400].
   Corpus reality: every frozen hop on the census corpus satisfies NBT-F;
     the run inventory (longest run, its depth profile) — independent
     re-derivation of the S5 facts; no run of length >= 2 is all-deep
     (>= 99), so NBT-Q(iii)'s regime is empty on the corpus (consistent
-    with frozen rarity).
+    with frozen rarity).  The anchor-stream walk fails loudly if
+    --step-cap truncates any stream before it reaches 1; a truncated
+    census is never certified.
   Mutations (essential-hypothesis controls):
     M1: NBT-F applied to ALL hops (frozen hypothesis dropped) must FAIL.
     M2: NBT-F with the constant 1080^10 replaced by 1 must FAIL on some
@@ -100,7 +104,9 @@ def nbt_f_holds(d: int, dp: int) -> bool:
 
 def anchor_stream(seed: int, step_cap: int):
     """Yield (index, d, m) over the anchor stream of the shortcut-T orbit
-    of odd seed, stopping at 1 (its tail hop included once) or step_cap."""
+    of odd seed, stopping at 1 (its tail hop included once).  Fails loudly
+    if step_cap truncates the stream before it reaches 1: a truncated
+    census silently changes every downstream count."""
     x = seed
     steps = 0
     idx = 0
@@ -120,6 +126,8 @@ def anchor_stream(seed: int, step_cap: int):
         y >>= g
         steps += g
         x = y
+    raise RuntimeError(
+        f"step cap {step_cap} truncates the anchor stream of seed {seed}")
 
 
 def main():
@@ -163,6 +171,13 @@ def main():
     out["Q2_E2_99"] = e2
     out["Q2_E3_99"] = e3
     out["Q2_E4_99"] = e4
+    # the statement's exact iterate values are gated, not just printed
+    expected_iterates = (103, 127, 444, 6_627_434_399)
+    out["Q2_iterates_match_statement"] = (e1, e2, e3, e4) == expected_iterates
+    if (e1, e2, e3, e4) != expected_iterates:
+        failures.append(
+            f"Q2 E-iterates {(e1, e2, e3, e4)} differ from the statement's "
+            f"exact values {expected_iterates}")
     # sanity: strictly escalating
     if not (99 < e1 < e2 < e3 < e4):
         failures.append("Q2 E-iterates not escalating")

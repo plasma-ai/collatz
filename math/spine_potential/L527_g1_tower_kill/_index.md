@@ -72,7 +72,11 @@ facts are kernel-proved inside the statement module itself
 statement never needs a proof file to rely on the definitions. pd times
 recur beyond every index on every orbit (`exists_isPd_iterate_ge`, in
 this claim's auxiliary proof file), which is what makes the horn a
-non-vacuous quantification.
+non-vacuous quantification. On the integer slice the statement's
+"divergent" qualifier is free — H1 alone forces `x_N → ∞`, so L527 is
+equivalently "no positive integer T-orbit satisfies H1"
+([[g1_tower/L601_tape_infinitude_form/_index|L601]]'s card note carries
+the proof).
 
 **The repaired horn (do not weaken).** The statement is pinned on depths
 TENDING to infinity along pd times, not merely UNBOUNDED: the weak form

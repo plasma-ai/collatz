@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T08:21:36Z
+updated: 2026-07-30T09:36:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -94,6 +94,13 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
+[[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
+escape eliminates the two-sided face of the rank-1 door's injection (b)
+from divergence alone (bounded-bank pairs stop, after an explicit count),
+and the surviving channel — a low landing from a high source — is priced
+by the kappa = 1 share-of-bit-length floor. Not a density law; the
+frequency question is the named open object.
+
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
 zero-threshold obstruction SUST(B,0) = ∞, and the strength
@@ -101,7 +108,8 @@ sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
 beyond L527 is the finitisation step, exhibited non-free by a
 dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
 with its computational record and calibration, the R-A
-pd-sparsity law, and the FS-escape steer.
+pd-sparsity law, and the FS-escape steer with its negative
+answer.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
 realizing a V-sustainable pd-interval of clock length L bounded below
