@@ -1,3 +1,13 @@
+---
+name: g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/README
+title: L587 independent verification harness
+desc: ...
+tags: []
+sources: []
+created: 2026-07-30T09:47:37Z
+updated: 2026-07-30T09:47:37Z
+---
+
 # L587 independent verification harness
 
 These programs are verifier-written, standard-library-only, exact-arithmetic
@@ -6,9 +16,9 @@ legs. They do not import or execute the candidate's evidence code.
 Run from the repository root:
 
 ```sh
-python3 harness/L587/transport.py
-python3 harness/L587/mag2_direct.py
-python3 harness/L587/uniform_and_surface.py
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/transport.py
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/mag2_direct.py
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/uniform_and_surface.py
 ```
 
 Each leg has a planted negative control. The normal command must print
@@ -16,9 +26,9 @@ Each leg has a planted negative control. The normal command must print
 `VERDICT=FAIL` and exit nonzero:
 
 ```sh
-python3 harness/L587/transport.py --control
-python3 harness/L587/mag2_direct.py --control
-python3 harness/L587/uniform_and_surface.py --control
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/transport.py --control
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/mag2_direct.py --control
+python3 math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/uniform_and_surface.py --control
 ```
 
 The legs use three deliberately different primitives:

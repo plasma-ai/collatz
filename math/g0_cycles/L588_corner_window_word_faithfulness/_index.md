@@ -37,9 +37,16 @@ statement: |
   Theta** < 4.3585e21 (certified improvement factor 1.9085893...); the
   statement is recorded at X_w, the constant the census map names, and
   X_s < X_w gives it a fortiori.
-  Consequently the first integer-descent index equals the first
-  word-descent index whenever either is below J, and the two predicates
-  agree at every index through that first descent. (iii) For the corner
+  Consequently, for every odd x > X_w, the first integer-descent index
+  equals the first word-descent index whenever either is below J, and
+  the two predicates agree at every index through that first descent:
+  by (i) every index before the first word-descent is word-ascent,
+  hence x_i > x > X_w there, so the frame of (ii) holds at that first
+  index. The qualifier is not removable: x = 1 has word descent at
+  j = 1 (c_1 = 2) but x_j = 1 = x for every j, so no integer-descent
+  index exists. For odd x <= X_w, (i) alone still gives the one-way
+  fact: no integer-descent index precedes the first word-descent index.
+  (iii) For the corner
   exponents (K, A) = (205632218873398596256, 325919355854421968365) --
   the index-43 convergent pair (q_43, p_43) of log_2 3, 0-indexed -- and
   T' = (3^K - 2^K)/(2^A - 3^K), one has
@@ -167,9 +174,14 @@ word weights is impossible.)
    iteration and no per-index threshold check: it is an exact integer
    comparison between \(x\) and the prefix weights \(c_0,\dots,c_{j-1}\).
 
-   **First descent.** Consequently the first integer-descent index equals the
-   first word-descent index whenever either is \(<J\), and the two predicates
-   agree at every index through that first descent.
+   **First descent.** Consequently, for every odd \(x>X_w\), the first
+   integer-descent index equals the first word-descent index whenever either
+   is \(<J\), and the two predicates agree at every index through that first
+   descent (by item 1 every earlier index is word-ascent, so \(x_i>x>X_w\)
+   and item 2's frame holds there). The frame is not removable: \(x=1\) has
+   word descent at \(j=1\) yet no integer-descent index at all; for odd
+   \(x\le X_w\), item 1 alone still gives the one-way fact — no
+   integer-descent index precedes the first word-descent index.
 3. **Explicit corner window.** For
 
    \[
@@ -291,7 +303,12 @@ The statement therefore carries `depends_on: []`.
 
 ## Standing
 
-Open; candidate proof awaiting adversarial audit, author-recorded, no tier.
+Open; candidate proof, author-recorded, no tier. Independent verification
+(pool #2) refuted one statement surface — the unqualified first-descent
+sentence, witness \(x=1\) — now repaired in place with the explicit
+\(x>X_w\) frame its own proof derives; the framed theorem and its
+certificates survived every other attack, and pool #4 re-verification of
+the repaired statement is the open verify debt (roadmap).
 Proof: `_proof.md`. Exact evidence: `evidence/main.py`; its default run
 certifies the log enclosures, the continued fraction through the corner
 convergent, the complete 44-stretch ladder with its partition property, the
@@ -327,7 +344,18 @@ lemma. It is off by default.
   \((j,c)=(123,195)\): every envelope built from the chain and realisability
   caps alone fails there, so extension past \(122\) needs residue-class
   information.
-- [ ] Independent adversarial audit of the dossier (the open act; any tier move
+- [x] Independent adversarial audit of the dossier (pool #2, steward
+  `verify_area2_shell`): **refuted-as-stated on one statement surface** —
+  the unqualified first-descent sentence, exact witness \(x=1\) (word
+  descent at \(j=1\), no integer-descent index) — with the principal framed
+  theorem and its numerical certificates surviving every other attack. The
+  sentence is repaired in place with the explicit \(x>X_w\) frame the proof
+  derives (the corner window sits entirely above \(X_w\), so every in-tree
+  consumer is unaffected), and the one-way \(x\le X_w\) fact is recorded
+  from clause (i) alone. Keeper harness: `evidence/verify/`.
+- [ ] Pool #4 re-verification of the repaired statement (verify debt,
+  priced with the pool).
+- [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),
   so every ingredient of \(\Theta^{*}\) must be right to four significant figures
