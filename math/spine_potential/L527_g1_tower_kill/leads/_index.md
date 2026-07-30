@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T19:18:30Z
+updated: 2026-07-30T21:30:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -118,7 +118,14 @@ complexity (p(K) <= 13K^2, proved via an exact rotation coding of its
 boundary band), so the transfer's exclusion law fires: W-star has no
 nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
 binary digits -- a proved TIF* instance on L527's own supply class,
-at candidate-proof rung. Tier 0.
+at candidate-proof rung. The construction is not special to one
+schedule: the same greedy rule on any nondecreasing, unbounded,
+eventually unit-step, logarithmically bounded depth schedule yields a
+DIV*+H1 word of polynomial height with the uniform bound
+p(K) <= 256(K+1)^2 and no nonnegative-integer realizer, so W-star is
+one member of a continuum-sized family; the residual (bounded depths,
+L614's linear schedule, the positive-entropy CAP LAW region) is stated
+exactly. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
@@ -126,6 +133,22 @@ form in published coordinates is a slice of the open half of the
 Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
 hashed primaries, the exact dictionary, and the nearest-miss record.
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence/]]: Lead: the L528 exclusion mechanism's firing test, stated with no
+reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
+the positional height H_w(N) = P_N(1+S_N) makes the firing class the
+purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
+is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+DIV* word of polynomial positional height and SUBEXPONENTIAL subword
+complexity has no nonnegative-integer realizer (the G = 0 branch the
+filed growth-grading skips -- there the complexity floor is 2^{N/D},
+not linear); and any DIV* word with liminf p_w(K)/K < kappa = 1.7095
+has none either (the published slope, recovered positionally). Kills
+the whole polynomial-height zero-entropy stratum of L527's supply
+class, which contains W-star and the entire schedule family as
+slivers. States the residual exactly and records the open question
+whether H1 forces superlinear complexity -- if it does, the sub-kappa
+branch is vacuous on L527. Candidate proof, tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
 finite word of positional anchor-stream data is realized on a
