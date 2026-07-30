@@ -378,6 +378,47 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   docket #2's steward at first post-mint MANAGE. Reserve discipline: an
   integration iteration stays in hand before any spawn wave.
 
+## Subtree state (MANAGE 3.5 decisions of record)
+
+- **Freeze commit 70354aa19b6aa4987e52373e1a79f5f6dce4df49** (mid-iteration,
+  authorized): the mint wave + leads + door blocks pinned for the stewards.
+- **Steward `verify_mint_wave_a` SPAWNED + STARTED** (docket #2A:
+  L591 → L592 → L593, L598, L597; $150/$75/2h, blind, shape 0/0/0,
+  scope math; frozen sources staged in its tmp and authenticated against
+  the pinned manifest — three OK; commissioning radio 89CBF5E6). Seed
+  verified: five steps fills-only vs canonical fences, brace grep clean,
+  codex wiring byte-identical to the canonical fence, NODE.md greps
+  green, spawn gate CLEAN (after populating the steward test battery —
+  the gate caught the package stub).
+- **Steward `verify_mint_wave_b` SPAWNED + STARTED** (docket #2B:
+  L594 → L595 → L596; same profile; commissioning radio 8CCBCD98; the
+  L591 cross-docket citation adjudicated as live-ledger read). Same
+  verification battery, CLEAN.
+- **Crew `supply` SPAWNED + STARTED** (leaf, $450 cap, $150/iter, 2h
+  steps, lockdown 0/0/0 — the spawn gate caught the missing
+  max_depth/max_children zeros, fixed pre-start; sub-block L610–L617
+  in its NODE.md; charge radio AF788044; attack-chain pins verified
+  codex/gpt-5.6-sol + claude-opus-5 + claude-fable-5; 07-MANAGE.md
+  dropped; scout inputs pinned at ef8c6132 in tmp/seed_inputs with the
+  pilot-correction note). Judgment points: $225 / $337.
+- **Scout: 75%-point judgment made — CONTINUE WITHOUT EXTENSION**
+  (steering radio 07F2A24D). Registry semantics clarified: runs are
+  isolated, cap arms per run — run-19 spend $404.56/$1,150; cumulative
+  across restarts ≈ $868 ≈ the 75% cumulative point. Evidence for
+  continue: 19.1 consumed whole (Evertse discharge filed; two
+  worth-a-node seeded to the supply crew; block form consumed by the
+  3.5 attack). No new tranche; next re-arm only against
+  graded-and-consumed leads. 19.3 steer stands (novelty half first).
+  Pilot-pair refutation flowed back for its route-page correction.
+- **NODE.md template deviation, recorded:** both steward NODE.md files
+  point at the pinned `statement:` fields instead of duplicating
+  statement texts (docket-1 duplicated them; L591's statement alone
+  spans 300+ lines — the pin is the single authority).
+- **Id bookkeeping after MANAGE:** consumed L591–L598 (mints) + L599
+  reserved + L610–L617 (crew sub-block) = 17 of 27 committed (63%) —
+  under the 80% captain tripwire. COMMIT outbox owes root the
+  receipt/consumption confirmation (68393CDE).
+
 ## Subtree observations (PREPARE 3.5)
 
 - **Id escalation E9489F00 ANSWERED (root radio B0B4C049): L591–L592
