@@ -39,7 +39,7 @@ statement: |
   `s = 3`, this front; `3^n` with `s = 8`, the kernel stratum; the S-unit
   rungs with `s = 2`, L568). [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L379, L561, L557, L568, L579]
 created: 2026-07-30T02:32:00Z
 updated: 2026-07-30T02:32:00Z
@@ -96,21 +96,43 @@ library only, under a second.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; adopted onto L428's ladder after a
-challenge pass of record (the identity machine-walked, both exhibits
-verified, two-sign completeness held) — same-chain throughout; an outside
-verification pass is commissioned; no independent fresh-context pass yet.
+Proved, tier 1. The whole pinned statement survived an independent
+fresh-context adversarial verification charged to refute it — an isolated
+verify vehicle reading only bytes extracted by `git archive` from pin
+`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, with an empty subscription
+table and a sealed inbox from orientation to filing, sharing no code with
+the author leg. Its verdict is refutation-failed: the face condition
+matches the evidence once the unmodulated `g ≡ 1` is read as identity
+notation (constantly one, exactly the evidence's branch — the parity
+reading was attacked and rejected), all three transport prohibitions are
+respected by the claim's own uses, and the strongest domain and exactness
+attacks failed — forcing the slot renaming into a bijection of quantifier
+domains dies on 28,232 gap-1 tuples outside L561(e)'s `n ≥ 2, e = 3k+1`
+face, including the actual hop `(d, m, g, d′, m′) = (3, 1, 1, 1, 7)`,
+`7 → 13`, and deleting the raw-converse fence turns the verifier leg red,
+so the fence is load-bearing. Both shared realizers reproduced on a
+structurally disjoint route (a quotient recurrence, not modular
+inversion, giving `M_6(4) = 59` as the unique minimum of
+`[365, 319, 131, 472, 59]` and `M_16(9) = 1768513`; a forward scan giving
+`R2(6,1,12) = 663`), with 65,536 anchors checked exactly and zero
+two-sign errors. The tier is asserted by the commissioning front, never
+the author; the validity premises read live at tier 1 (L379 THEOREM U,
+L561(e), L557(c)); L568 and L579 are terminology/identification-target
+citations only, not validity premises. Adoption history: adopted onto
+L428's ladder after a challenge pass of record (the identity
+machine-walked, both exhibits verified, two-sign completeness held),
+same-chain.
 
 ## Roadmap
 
 - [x] Statement and runnable evidence filed; the source route points here.
-- [ ] Independent fresh-context verification (commissioned).
+- [x] Independent fresh-context verification: refutation-failed at the
+  pin above; tier 1 asserted by the commissioning front.
 - [ ] The posed mint the route carries (bad-set law, proper-segment floor,
   cross-block rigidity) — gated behind the linear-forms import row, on the
   route's own ladder.
 
 **Next:**
 
-1. The commissioned outside verification pass.
-2. The route's go/no-go probe (`Bad_M(H)` at `M = 3^6..3^16`) ahead of any
+1. The route's go/no-go probe (`Bad_M(H)` at `M = 3^6..3^16`) ahead of any
    funded work on the posed mint.

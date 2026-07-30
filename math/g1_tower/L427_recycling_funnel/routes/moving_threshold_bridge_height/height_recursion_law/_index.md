@@ -139,7 +139,14 @@ to check `H = K_M(t_-)`. ∎
 `K_M(t) → ∞` effectively — linearly, slope `1/(22.5 C_M)` — and it is
 non-trivial from `t ≈ 200 C_M`; the evidence prints
 `K_M(200 C_M) = 3`, `K_M(1000 C_M) = 38` and `K_M(10^4 C_M) = 437` with the collision certified at
-`H = K_M` and at `H = floor(K_M/2)`.
+`H = K_M` and at `H = floor(K_M/2)`. HONESTY NOTE on those prints: the
+evidence computes on its frozen rational lower bound `C_M_lower`, so
+the printed arguments are `200·C_M_lower` etc., NOT the transcendental
+`200·C_M`; at the actual constant the exact value differs — at `M = 3`,
+elementary bounds (`5/3 < sqrt(3) < 2`, `1 < ln 3 < 2`,
+`2/3 < ln 2 < 1`) certify `2^48 < 200·C_3 + 1 < 2^57`, hence
+`K_3(200·C_3) = 2`, not `3`. The growth law is unaffected; only the
+labeling of the printed arguments is corrected here.
 
 ## 3b. The threshold indexed by the CURRENT clearance
 

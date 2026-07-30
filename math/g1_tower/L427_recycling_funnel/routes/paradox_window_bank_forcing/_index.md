@@ -3,16 +3,20 @@ name: g1_tower/L427_recycling_funnel/routes/paradox_window_bank_forcing
 desc: |
   Compose Rozier–Terracol's unconditional published pieces (divergence
   forces infinitely many paradoxical windows; every paradoxical window
-  caps its harmonic-mean bank) with the corpus's bounded-bank hop
-  technology to force bank divergence along paradoxical windows on
-  every divergent orbit — L427(b)'s bounded face in peer-reviewed
-  external coordinates. Gated on the paradox-window/anchor-chain
-  dictionary (the harmonic-mean seam) and the linear-forms import row.
+  caps its harmonic-mean bank) with bank technology to force bank
+  divergence along paradoxical windows on every divergent orbit —
+  L427(b)'s bounded face in peer-reviewed external coordinates. The
+  composed sentence now holds at the HARMONIC reading, elementarily and
+  import-free (the distinctness-majorization box and the divergent-orbit
+  rate h ≥ j/(2+ln j), candidate proofs); the endpoint-bank
+  cropping/transfer gate is dead as posed (value-sourced certificate;
+  force-region emptiness); the open content is the mantissa face, owned
+  by the hop-ceiling route's churn conversion.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T04:00:00Z
-updated: 2026-07-30T04:00:00Z
+updated: 2026-07-30T09:20:00Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes/paradox_window_bank_forcing
@@ -78,29 +82,100 @@ minimal-enclosing convention (killing artifacts: `(n,j,q) =
 the INTERNAL minimum, `min_internal m ≤ min_odd(x) + 1 ≤ h + 1`. The
 ghost control is clean — at `E ≡ 0`, zero of the 593 parity words
 remains paradoxical, so no endpoint conclusion is smuggled through the
-ghost. The gate therefore localizes to a **cropping/transfer lemma**:
-carry the guaranteed small internal bank to an endpoint-bounded
-consecutive-anchor subwindow while retaining enough of the
-paradox-window inequality to compose. Without it the published
-harmonic cap cannot feed the endpoint-bank ceiling; with it the
-composition below proceeds unchanged.
+ghost. The gate was posed as a **cropping/transfer lemma**: carry the
+guaranteed small internal bank to an endpoint-bounded consecutive-anchor
+subwindow while retaining enough of the paradox-window inequality to
+compose.
 
-## Posed sub-problem (in order)
+**The gate is dead as posed — structurally, not merely unproved** (exact
+integers throughout; both killing artifacts hand-traced and independently
+reconstructed). Three-clause obstruction: (i) the certificate is
+value-sourced — the small internal bank inherits its smallness from the
+window's minimal VALUE `x* ≤ h`, so any subwindow containing the
+certified anchor has `x_min ≤ h`; (ii) every altitude-priced ceiling is
+force-empty at `x_min ≤ h` as an identity — the endpoint-bank window
+ceiling's force region needs `x_min` beyond `(h+1)^{C·ln(2eW)}` with
+`C > 2.81·10^{12}`, and even the import-free diagonal face needs
+`x_min > 520` where the census's maximal dip value is 103 (one window
+has `h > 520`); (iii) depth-blindness — the paradox predicate and `h`
+constrain only values and parity totals, and the sole bank/value
+crossing `m ≤ (x+1)/2` transfers value smallness, which is exactly what
+empties the ceilings. Census-universal kill: cropping at the
+argmin-value anchor leaves BOTH halves non-paradoxical on 593/593
+windows (every left half fails growth; 578 right halves fail the
+coefficient, 15 fail growth); the running-min-prefix, two-sided, and
+pigeonhole fallbacks die the same way (every h-sourced bound is
+value-sourced). What DOES transfer: the per-hop law `2m' ≤ 3^d·m`
+(THEOREM U's Mersenne carry, strictly positive) roots a one-hop
+subwindow at the dip with BOTH endpoint banks `≤ (h+1)^{log₂3}/2` — and
+composes with nothing, its `x_min` being the dip itself. Reopening
+condition: a mechanism forcing a second small bank AT DEPTH (the
+second-smallest chain bank is `≤ h+1` on 593/593 empirically, with no
+forcing mechanism and counterexample realizability open), or any
+non-value-sourced bank certificate.
 
-1. **The cropping/transfer lemma** (the localized gate; the dictionary
-   harness above already ran to a decisive split verdict — direct
-   endpoint conversion falsified, internal-minimum direction exact on
-   all 593): state and prove the transfer from the window's small
-   internal bank to an endpoint-bounded consecutive-anchor subwindow
-   that retains a usable fragment of the paradox inequality; the 593
-   published windows with both conventions' chain data are the
-   falsifier battery.
-2. **The bounded-bank paradox finiteness statement,** assembled from
-   the hop-ceiling route's displays through the dictionary (consumes
-   the delivered linear-forms import row — the same gate as the sibling
-   routes; no new imports).
-3. **The composition display** with their Theorem 3.2, stated in their
-   coordinates with the corpus's constants.
+## The elementary discharge (the box and the rate; candidate proofs)
+
+The composition no longer waits on the gate — it holds at the harmonic
+reading, import-free:
+
+> **The box.** Every paradoxical window with harmonic mean `h ≤ M` whose
+> values are pairwise distinct (automatic unless the window meets a
+> nontrivial cycle — a paradoxical window with `n > 2` never touches
+> `{1, 2}`) lies in the explicit box
+> `q ≤ M(1 + ln 2M)`, `j ≤ 2q`, `n ≤ 2^j·M`.
+
+The new ingredient is a distinctness majorization of the harmonic sum:
+the `q` odd terms are distinct odd positive integers, so
+`q/h = Σ 1/x_i ≤ Σ_{t=1}^{q} 1/(2t−1) ≤ 1 + (1/2)·ln(2q−1)`, and at
+`q₀ = M(1 + ln 2M)` the contradiction margin is bounded below by
+`(1/2)(ln(2M) − ln(1 + ln 2M)) > 0` and increases. `j ≤ 2q` is
+Rozier–Terracol's own Corollary 4.3 line `2^j ≤ (3 + 1/h)^q` with
+`h ≥ 1`; the seed bound is backward doubling `x_i ≤ 2x_{i+1}` from the
+dip. No linear-forms import, no excursion table, no Conjecture 6.2.
+
+> **The rate.** On a divergent orbit all values are distinct, and
+> `2^j ≤ 4^q` gives `q ≥ j/2`, so every paradoxical window of length `j`
+> has `h ≥ q/(1 + (1/2)ln(2q−1)) ≥ j/(2 + ln j)`. With their Theorem 3.2
+> (divergence supplies infinitely many paradoxical windows, of unbounded
+> lengths since fixed-length windows are finitely many): **on every
+> divergent orbit the paradoxical windows' harmonic banks tend to
+> infinity**, at the displayed rate — the composed sentence of this
+> route, Conjecture-6.2-free.
+
+Machine face: the dip law, the majorization, backward doubling, and the
+per-hop bank halving each 0 failures on the 593-window census (the
+majorization's census slack is large — minimum 1.2178 — so its control
+with teeth is abstract: `q` copies of `x = 1` must fire the checker for
+every `q ≥ 2`, and does); box slack minimal at `(7, 8, 5)`. The
+"infinitely many / unbounded-length windows" input remains an external
+Rozier–Terracol dependency, named. Citation obligations at any mint: the
+fetched v5 primary contains neither the majorization nor the rate
+display, but its §5 owns the bounded-`M` mechanism below `M < 113,383`
+on excursion-table input, and the `h → min` weakening is its own remark
+— novelty language is "elementary, data-free, all-`M`", never bare
+first-ness.
+
+**And the weakness, said loudly:** both displays live in the harmonic
+(value) currency and are mantissa-blind — the `2^N − 1` skeleton (banks
+1 at depth `N`, values huge) satisfies them trivially; the paradox
+certifies the enemy's shape only at low altitude, where it prices
+nothing, and is silent at high altitude, where the enemy lives (on an
+all-values-`> V` segment the paradox pinches to `2^{j/q} < 3 + 1/V` and
+the h-sourced bank bound degrades to `> V`). The L427(b) service in
+corpus currency reduces to exactly the hop-ceiling route's churn
+conversion (its link 7); this supplier adds nothing to it.
+
+## Posed sub-problem (what remains open here)
+
+State the composed sentence's residue in mantissa currency — or park
+the route: the open content is owned by
+[[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/_index|the
+hop-ceiling route]]'s churn conversion, and this page's remaining jobs
+are the fresh-context adversarial walk of the four elementary steps
+(majorization, the Cor-4.3 line, backward doubling,
+distinctness-on-divergent-orbits) and the statement-vs-statement
+recheck against the primary's §5–6 before any mint.
 
 ## Lens
 

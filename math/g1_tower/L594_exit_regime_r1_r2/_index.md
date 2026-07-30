@@ -22,10 +22,11 @@ statement: |
   gcd(m, m′) | 2^g − 1 forces gcd(m, m′) = 1: CONSECUTIVE MANTISSAS ACROSS
   A GAP-1 HOP ARE COPRIME. Consequently every consequence of the cofactor
   law is satisfied VACUOUSLY on gap-1 hops, and no cofactor-conditioned
-  local law can price the near-critical regime: adjoining
-  gcd(m, m′) | 2^g − 1 as a per-window or per-stretch hypothesis repairs
-  nothing there (the door's refuting witness families have g = 1 on every
-  window and satisfy it verbatim). Census fact beside the statement
+  local law can price the near-critical regime — read exactly as the
+  colon clause that follows, which is all this sentence quantifies:
+  adjoining gcd(m, m′) | 2^g − 1 as a per-window or per-stretch
+  hypothesis repairs nothing there (the door's refuting witness families
+  have g = 1 on every window and satisfy it verbatim). Census fact beside the statement
   (computational evidence, exact integers): the cofactor identity holds
   with zero violations on 1,888,645 anchor hops; 16,632 hops of the
   152,980-hop wild sub-corpus have gcd(m, m′) > 1 and EVERY one has
@@ -105,21 +106,35 @@ the committed probes.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; authored on this front's 3.3 chain and
-verified same-chain (non-author within the front), so the tier stays 0;
-steward B's outside pass is the commissioned audit. Row citations read
-live tiers: L379 tier 1 (fenced to hop identities), L577 and L579 tier 0,
-L428 open (machinery citation).
+Proved, tier 0 — author-recorded; authored and verified same-chain
+(non-author within the front). The pinned statement survived an
+independent fresh-context adversarial verification charged to refute it,
+reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`:
+R-1 is proved outright under that pass (the substitution
+`s(b·2^{d′+g} − a·3^d) = 2^g − 1` re-derived, coprimality at `g = 1`
+immediate); R-2 is a valid composition conditional on L579(iv) — the
+pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
+the infinitely-often quantifier) failed — and the census totals
+reproduced on a disjoint direct-anchor route. The tier assertion stays
+gated on the verification of the consumed rows L577/L579 (a pooled
+dependency-ordered verify pass is staged); the consequence sentence is
+pinned to its colon clause's narrow reading in the statement. Row
+citations read live tiers: L379 tier 1 (fenced to hop identities), L577
+and L579 tier 0, L428 open (machinery citation).
 
 ## Roadmap
 
 - [x] Statement (both parts, with the census fact's rung named inside),
   proof, and runnable evidence with pinned census counts filed; the
   rank-1 door's clause-1 repair and refuting-mechanism blocks point here.
-- [ ] Steward B's outside verification pass (commissioned on this mint).
+- [x] Independent fresh-context adversarial verification (run at the pin
+  above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
+  consequence sentence pinned to its colon clause's narrow reading).
+- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
+  over the consumed spine rows (L577, L579).
 
 **Next:**
 
-1. Steward B's outside pass.
+1. The pooled dependency-ordered verify pass over the consumed spine rows.
 2. Consumers: the door's exit-price pose (what does the exit hop pay, in
    which currency) composes against this card's regime facts.

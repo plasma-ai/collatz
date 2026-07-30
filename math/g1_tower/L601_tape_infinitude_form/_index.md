@@ -8,8 +8,11 @@ desc: |
   and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
   digits. The single non-positional input is integrality of ν(w) =
   Bernstein's Φ(w); TIF* slices the open half of the
-  Bernstein–Lagarias Periodicity Conjecture. An equivalent
-  formulation, never a reduction. Map: T.
+  Bernstein–Lagarias Periodicity Conjecture. A card note collapses
+  the hypothesis pair on the integer slice: H1 alone forces
+  x_N -> infinity, so L527 is exactly "no positive integer T-orbit
+  satisfies H1". An equivalent formulation, never a reduction.
+  Map: T.
 tags: []
 sources: []
 id: L601
@@ -57,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L600]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T09:04:59Z
 ---
 
 # g1_tower/L601_tape_infinitude_form
@@ -66,9 +69,10 @@ updated: 2026-07-30T05:50:00Z
 
 [[g1_tower/L601_tape_infinitude_form/evidence/_index|evidence/]]: Exact checks for the tape-infinitude form: the affine cylinder
 lifts realize their words under T with residue bit-tallies as
-tabled, and the identity x_N = P_N(n + S_N) holds exactly at 120
+tabled, the identity x_N = P_N(n + S_N) holds exactly at 120
 prefixes for nine seeds with DIV* separating divergent-shaped
-templates from real convergent orbits.
+templates from real convergent orbits, and the card note's
+H1-forces-divergence sanity face.
 
 ***
 
@@ -171,6 +175,41 @@ No class restriction: the hypothesis of L527's horn — divergence *and*
 H1 — is positional in full, and the single non-positional input in the
 problem is integrality of `ν(w)`.
 
+## The hypothesis pair collapses on the integer slice (H1 implies DIV*)
+
+Card note — tier 0, author-recorded; rung `Proved` on the math-layer
+ladder; the proof walked by a non-author within-chain pass, not tier 1.
+
+**NOTE. H1 IMPLIES DIV\* ON POSITIVE INTEGERS — the hypothesis pair
+collapses.** Let `n ≥ 1` have a `T`-orbit satisfying H1. Then
+`x_N → ∞`, i.e. `DIV*(w)` holds.
+
+*Proof.* (i) Fix `V`. H1 gives `K` past which every pd time `k ≥ K` has
+`v_2(x_k+1) > V`; pd times recur beyond every index
+([[spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel row
+`exists_isPd_iterate_ge`), so such a `k` exists, and `2^{V+1} | x_k + 1`
+with `x_k + 1 ≥ 1` forces `x_k ≥ 2^{V+1} − 1`. Hence the orbit is
+unbounded. (ii) If `liminf x_N = L < ∞`, infinitely many iterates lie in
+`{1, …, L}`, so a value repeats and the orbit is eventually periodic,
+hence bounded — contradicting (i). So `x_N → ∞`. ∎
+
+**Consequences.** `L527 ⟺ no positive integer T-orbit satisfies H1` —
+the "divergent" qualifier is redundant (divergence here is the kernel's
+own predicate: `Collatz.L529.DivergentOrbit` is `x_N → ∞`). TIF\*'s
+hypothesis pair `DIV* ∧ H1` reduces to `H1` on the integer slice (the
+2-adic slice is untouched: the argument uses positivity and integrality
+in both steps). For the two-completion lens: on this horn the
+**archimedean side of the pinch is implied by the 2-adic side**, so a
+candidate gains nothing from a separate divergence premise, and any
+bookkeeping carrying `DIV*` as an extra hypothesis may drop it without
+loss.
+
+**Scope, loud.** Positive integer seeds only — step (i) uses
+`x_k + 1 ≥ 1` and step (ii) uses finiteness of `{1, …, L}` in `Z`;
+NOTHING is claimed for abstract parity words, where both steps consume
+exactly the integrality and positivity a word does not supply. Nothing
+here bears on L527's truth; it is hypothesis economy on the statement.
+
 ## Why this is the right minimal form
 
 The record-increment design (the rank-1 door's obstruction record)
@@ -214,15 +253,19 @@ linear-growth corner.
 
 ## How to verify
 
-The proof rides this card — the proposition's paragraph proof above; no
-separate proof page. `evidence/main.py` runs both checks and exits 0 —
-the exact affine cylinder lifts (each lift verified to realize its word
-by iterating `T`), and the identity `x_N = P_N(n + S_N)` with `P_N`,
-`S_N` exact rationals from the word, checked at 120 prefixes for each
-of nine seeds (0 mismatches), with DIV\* separating the
-divergent-shaped templates (log_2 magnitude 51→110→234→487 and
-285→622→1346→2829) from real convergent orbits (bounded, final value
-below 1).
+The proofs ride this card — the proposition's paragraph proof and the
+card note's, above; no separate proof page. `evidence/main.py` runs
+three checks and exits 0 — the exact affine cylinder lifts (each lift
+verified to realize its word by iterating `T`); the identity
+`x_N = P_N(n + S_N)` with `P_N`, `S_N` exact rationals from the word,
+checked at 120 prefixes for each of nine seeds (0 mismatches), with
+DIV\* separating the divergent-shaped templates (log_2 magnitude
+51→110→234→487 and 285→622→1346→2829) from real convergent orbits
+(bounded, final value below 1); and the card note's sanity face
+(`h1_implies_div_check.py`: the depth-size bound
+`2^d | x+1 ⟹ x ≥ 2^d − 1`, pd recurrence exhibited on real orbits, and
+the contrapositive shape — bounded orbits' pd depths ending at the
+cycle's, never tending to infinity).
 
 ## Consumed rows
 

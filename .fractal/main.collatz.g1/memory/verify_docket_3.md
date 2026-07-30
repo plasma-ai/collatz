@@ -4,11 +4,12 @@ desc: |
   The staged commissioning spec for this front's third pooled verify
   steward (verify_tape_pair): rows L600 -> L601 -> L599 in dependency
   order, dip coset lemmas as spare capacity, freeze procedure, cap,
-  and profile. Status: DEFERRED TO MANAGE 3.7 — priced at PLAN 3.6
-  ($150), commissioning interrupted by the 3.6 step deaths; the
-  freeze pin is the 3.6 COMMIT (the mints are on that commit). Not
-  silently droppable: if the steward never spawns, this debt files
-  on each row's roadmap at the finish gate.
+  and profile. Status: SPAWNED + STARTED at MANAGE 3.7 (steward
+  verify_tape_pair; commissioning radio 5CC529CC). Freeze pin
+  RE-PINNED to the 3.7 mid-iteration freeze
+  3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 — L601's card gained the
+  C7 note + evidence at 3.7, so the 3.6 pin went stale (the plan's
+  deviation rule). Debt discharged by the spawn.
 tags: []
 sources: []
 created: 2026-07-30T06:30:46Z
@@ -17,10 +18,12 @@ updated: 2026-07-30T06:30:46Z
 
 # verify_docket_3
 
-**Status: DEFERRED TO MANAGE 3.7 — priced at PLAN 3.6 ($150 cap from
-this front's remaining tranche); the freeze pin is the 3.6 COMMIT
-commit (L599/L600/L601 + the edited leads + door blocks all land on
-it).** Template: the
+**Status: SPAWNED + STARTED at MANAGE 3.7 — steward `verify_tape_pair`,
+commissioning radio 5CC529CC, freeze pin
+`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (the 3.7 mid-iteration
+freeze; re-pinned from the 3.6 COMMIT because L601's card gained the
+C7 hypothesis-economy note + evidence at 3.7 — the plan's deviation
+rule executed as written).** Template: the
 `verify_docket_2` memory page (docket #1 economics: five rows at
 $87.73/$150). Commissioning routes through `wiki/nodes/verify.md`; the
 steward deploys from `wiki/nodes/steward/` with fills only — bounded

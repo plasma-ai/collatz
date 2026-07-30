@@ -47,5 +47,10 @@ updated: 2026-07-30T02:32:00Z
     statement's remark). ∎
 
 The H1 corollary: Q_n → ∞ along pd anchors (L577(E)) makes every late pd
-anchor positive-clearance and δ_n ≥ Q_n/5 → ∞ (L578(a)); apply the engine
-at every late n and invert the monotone δ*(M).
+anchor positive-clearance and δ_n ≥ Q_n/5 → ∞ (L578(a)); for each fixed M,
+eventually δ_n ≥ δ*(M), so the engine bars both pair mantissas ≤ M at
+every late pd anchor — the sub-stream {n : m_n > M} has gaps ≤ 2, and the
+pair-max max(log2 m_n, log2 m_{n+1}) → ∞ qualitatively. (An explicit lower
+RATE would need the inverse of the monotone δ*(M) with a named positive
+constant and an explicit onset; none is stated, and deriving it is the owed
+work recorded on the card.)

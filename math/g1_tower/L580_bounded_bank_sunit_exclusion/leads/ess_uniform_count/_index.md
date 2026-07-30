@@ -22,8 +22,22 @@ updated: 2026-07-30T04:52:24Z
 
 ***
 
-**Status: open (probed).** Tier 0; **candidate proof awaiting adversarial
-audit**.
+The posed count is minted as
+[[g1_tower/L612_low_low_hop_census/_index|L612]] (the five-step assembly
+refereed, both nondegeneracy pullback directions proved, window-density
+and return-gap displays included), on the import row
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611]].
+
+**Status: open (probed). Graded by the owning front: ADOPTED, live.**
+Tier 0; **candidate proof awaiting adversarial audit**. Owner's grade
+record: the normalization (steps 1–2), the nondegeneracy transfer
+(step 3, riding L580's parity/valuation exclusion), and the word
+recovery (step 4) were walked at grading and hold at the stated rung;
+the counts-not-locates fence and the astronomical-constant honesty are
+exactly right; steps 3–4 discharging L528 ess_rider's two standing
+obligations for this object shape is a cross-estate fact the rider's
+owner prices, not this card. Verify debt: queues on the L580 estate
+behind the spine rows' pooled pass.
 
 **The statement.** With `B_W = exp((6(2W+1))^(3(2W+1))·(2W+2))`, for all
 integers `M, K >= 1` every divergent positive `T`-orbit carries at most
