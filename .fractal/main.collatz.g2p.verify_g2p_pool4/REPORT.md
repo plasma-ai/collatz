@@ -38,6 +38,18 @@
   `out/*.json` artifacts.
 - **Lot 4 frozen context read solely to resolve definitions and dependency
   attribution:** the L581 host card and proof and the `h2_cap_div` door card.
+- **Lot 5 frozen claim/proof/evidence tree read:**
+  `math/g2_divergence/div/L582_finite_word_convergent_completion/` —
+  `_index.md`, `_proof.md`, `evidence/_index.md`, and `evidence/main.py`.
+- **Lot 5 frozen verification record read:**
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/` — `REPORT.md` (Lot 5),
+  `NODE.md`, `memory/isolation.md`, and
+  `harness/l582/{README.md,verify_l582.py,completion_table.jsonl}`.
+- **Lot 5 frozen grading-law and dependency context read:**
+  `wiki/nodes/verify.md`, `wiki/anatomy.md`, and the L260 card. The original
+  pooled-verifier freeze `dc7eab8c759a9aad567565a1301e03056373abae` was
+  separately reconstructed by `git archive` solely to rerun its harness
+  against the bytes it was written to judge.
 - **Frozen verification contract read:** `wiki/nodes/verify.md`.
 - **Frozen provenance source read only for the adopted harness's exact command:**
   `.fractal/main.collatz.verify_l393a/REPORT.md`, via `git show` at the pin.
@@ -46,6 +58,10 @@
 
 Clauses L393(c) and L393(d) were face-read only. They are not adjudicated or
 consumed below.
+
+All five lots now carry filed verdicts. Lot 5 adjudicates only the L582
+verification **record** and its adoption; no conclusion below re-adjudicates
+L582's mathematics or moves its ledger tier.
 
 ## Independence
 
@@ -62,7 +78,9 @@ consumed below.
    PLAN/memory edits made inside this node. Lot 4 PREPARE again printed an
    empty porcelain status, no `MERGE_HEAD`, and no merge commits; EXECUTE
    began with only its PLAN and isolation-memory edits inside the verifier
-   seed.
+   seed. Lot 5 PREPARE again found a committed-clean tree before its own
+   PLAN/memory writes, no `MERGE_HEAD`, and no merge commit. EXECUTE's fresh
+   recheck printed only those two node-local writes.
 2. **Merge-base check.** `git merge-base HEAD main.collatz.g2p` printed
    `97dee8c3ceefca73a2079e4a4250a6d240d02449`, unchanged from PREPARE and
    exactly equal to the pin. The parent ref had advanced outward to
@@ -70,11 +88,16 @@ consumed below.
    move. Lot 3 PREPARE and verdict-time EXECUTE both reproduced the same
    merge-base; the parent tip remained
    `0745ba5658eb08bd22e338986502a5f69ae29144`. Lot 4 PREPARE and EXECUTE
-   reproduced the same literal merge-base and parent tip.
+   reproduced the same literal merge-base and parent tip. Lot 5 PREPARE and
+   EXECUTE again printed the literal merge-base
+   `97dee8c3ceefca73a2079e4a4250a6d240d02449`; HEAD
+   `5b11a5a980b8061b22e448fb6d5cde2bfe0007e8` contains only this verifier's
+   prior commits.
 3. **Pin-resolution check.** `git cat-file -t
    97dee8c3ceefca73a2079e4a4250a6d240d02449` printed `commit`.
    Lot 3 and Lot 4 PREPARE repeated the check successfully; Lot 4 EXECUTE's
-   `git cat-file -e` check also succeeded.
+   `git cat-file -e` check also succeeded. Lot 5 EXECUTE printed `commit` for
+   the pin.
 4. **Committed-byte extraction check.** A PREPARE extraction was archived, then
    `git archive 97dee8c3ceefca73a2079e4a4250a6d240d02449 | tar -xf - -C
    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/frozen` was run afresh.
@@ -93,20 +116,26 @@ consumed below.
    and
    `9295b010a9516601dc1614eef291c2ea644608c45fda1652af49072840723c2e`;
    both author-source hashes were independently bound in the preserved
-   harness.
+   harness. Lot 5 EXECUTE made a third fresh full extraction under
+   `tmp/execute/frozen/`; the L582 card's archive SHA-256 and independent
+   `git show` SHA-256 both printed
+   `94d29652b284f62d4ceb8c1d691c3f295e499f950c92791dddb5295da4f15864`.
 5. **Subscription independence.** PREPARE found and removed the two auto-wired
    parent subscriptions before consuming any message. PLAN and two EXECUTE
    checks printed the empty table `[]`; no subscription was added. Lot 2
    PREPARE, PLAN, and EXECUTE rechecks also printed `[]`. Lot 3 PREPARE, PLAN,
    and EXECUTE again printed `[]`; no subscription was added. Lot 4 PREPARE
-   and EXECUTE repeated `[]`; no subscription was added.
+   and EXECUTE repeated `[]`; no subscription was added. Lot 5 PREPARE and
+   EXECUTE again printed `[]`; the table stayed empty through the final
+   verdict.
 6. **Inbox UUID log.** PREPARE, PLAN, and both EXECUTE metadata-only listings
    printed zero messages (`[]`). There are no UUIDs to log. No body was opened.
    Lot 2's PREPARE, PLAN, and EXECUTE metadata-only listings were likewise
    empty. Lot 3 PREPARE, PLAN, and EXECUTE also listed zero messages, so the
    UUID log remains empty and no body has been opened. Lot 4 PREPARE and
    EXECUTE again listed `0 unread (0 total)` with JSON `[]`; there are still
-   no UUIDs, and no body has been opened.
+   no UUIDs, and no body has been opened. Lot 5's metadata-only final listing
+   also printed `[]`. The complete docket UUID log is therefore empty.
 
 ## Harness index
 
@@ -376,6 +405,66 @@ outputs are under
     exited nonzero at their named sites. Captures:
     `tmp/execute/independent_leads_normal.txt`,
     `independent_leads_teeth_summary.txt`, and `tooth_*.txt`.
+
+13. **Frozen L582 author evidence.** Exact rerun against the pooled verifier's
+    original committed freeze:
+
+    ```sh
+    (
+      cd .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/pooled_frozen/math/g2_divergence/div/L582_finite_word_convergent_completion/evidence &&
+      "$(git rev-parse --show-toplevel)/.fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv53_5/bin/python" main.py
+    )
+    ```
+
+    It printed 502/502 finite-word completions, the \(O=3039\)
+    primitive-root certificate, and `all L582 checks passed`. Capture:
+    `tmp/execute/author_l582_main.txt`.
+
+14. **Cited pooled L582 harness**
+    (`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l582/verify_l582.py`).
+    After reconstructing its original freeze from committed bytes, the
+    successful bounded rerun was:
+
+    ```sh
+    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv53_5/bin/python \
+      .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/frozen/.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l582/verify_l582.py \
+      --root .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/pooled_frozen \
+      --max-length 10 \
+      --jsonl .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/completion_table_regenerated.jsonl
+    ```
+
+    It printed 9/9 grouped checks over 2,036 words. The regenerated table
+    byte-matched the committed table at SHA-256
+    `aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`.
+    The `--max-length 6 --negative-control` run exited 1 at the carry
+    mismatch. Separately, the README's literal command was run verbatim from a
+    clean archive and exited 127 because its named `tmp/venv/bin/python` and
+    `tmp/frozen` inputs are not committed; captures:
+    `tmp/execute/readme_exact_rerun.*`,
+    `pooled_harness_reconstructed.txt`, and
+    `pooled_harness_negative_control.txt`.
+
+15. **This verifier's structurally disjoint Lot 5 record audit**
+    (`.fractal/main.collatz.g2p.verify_g2p_pool4/harness/l582_record/audit_record.py`).
+    Exact run:
+
+    ```sh
+    .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/venv53_5/bin/python \
+      .fractal/main.collatz.g2p.verify_g2p_pool4/harness/l582_record/audit_record.py \
+      --repo-root . \
+      --root .fractal/main.collatz.g2p.verify_g2p_pool4/tmp/execute/frozen \
+      --commit 97dee8c3ceefca73a2079e4a4250a6d240d02449
+    ```
+
+    The fully self-contained archive/venv bootstrap is in the adjacent
+    `README.md`. This route resolves references as Git objects, reconstructs
+    every completion last-letter-first from its endpoint, and then directly
+    replays the integer orbit; it does not build residue cylinders or BSGS
+    tables. It printed 14 resolved references, 2,036/2,036 certificates, the
+    three record findings, `EXPECTED_FINDINGS=3`, and
+    `L582_RECORD_AUDIT_PASS`. Its four mutation teeth all exited 1 at their
+    named gates. Captures: `tmp/execute/l582_record_audit_normal.txt`,
+    `l582_record_teeth_summary.txt`, and `tooth_*.txt`.
 
 ## Lot 1 (L393(a)+(b) repaired) — restatement
 
@@ -1733,24 +1822,248 @@ This is a finding on two tier-0 leads, not a ledger move.
 
 ## Lot 5 (L582 verification record) — restatement
 
-PENDING — not yet adjudicated.
+This lot does not put L582's four mathematical clauses back on trial. It puts
+the **adoption** on trial: the claim card's tier paragraph and checked roadmap
+box, the evidence card's independent-leg entry, and the pooled report/harness
+those surfaces cite.
+
+In my own words, the frozen record asserts all of the following.
+
+1. The isolated vehicle `main.collatz.g2p.verify_g2p_pool2` adjudicated the
+   entire L582 statement frozen at
+   `dc7eab8c759a9aad567565a1301e03056373abae`, returned
+   **refutation-failed**, and thereby supplied the non-author pass on which the
+   adopter moved the row to tier 1.
+2. Its computation is structurally disjoint from the author evidence: the
+   author enumerates words first, brute-forces each discrete logarithm, and
+   descends each completion; the verifier enumerates residues first to build
+   parity cylinders, uses baby-step/giant-step discrete logarithms, and evaluates
+   the terminal D3 tail in closed form.
+3. That verifier route checked all 2,036 nonzero words through length 10 and,
+   unlike the author leg, exercised clause (iv)'s D3/pd preservation surface.
+   The pooled report and `completion_table.jsonl` are the cited record.
+4. The pooled verifier is one grader, and “the commissioning node's review
+   seat” is said to have graded the non-author record and adjudicated the tier
+   move.
+5. The cited harness is “preserved runnable,” with its exact rerun recipe in
+   the adjacent README. The evidence page treats it as the independent verify
+   leg.
+6. The card's tier-1 standing paragraph and checked Verify-leg roadmap box say
+   that the adoption is complete and that tier 1 is the standing warranted by
+   the tree.
+
+The live ledger does indeed show L582 proved at tier 1, and those three standing
+surfaces agree. The question here is whether the **record supporting that
+adoption** satisfies the frozen grading law.
 
 ## Lot 5 (L582 verification record) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical failure modes
+
+1. **“Almost all” quietly upgraded to “all” — survives at the record
+   level.** The pooled report distinguishes its finite 2,036-word
+   corroboration from the symbolic all-word argument; the card does not say the
+   finite table alone proves universality.
+2. **Induction presupposing termination — not applicable.** The subject is a
+   grading/adoption record. It does not infer the verifier's termination or the
+   row's truth from an induction.
+3. **Probabilistic or averaging heuristic presented as proof — not
+   applicable.** The adoption cites exact congruence/orbit evidence, not a
+   heuristic pass rate.
+4. **Circular use of a Collatz-equivalent statement — survives.** The only
+   mathematical premise disclosed by the verifier is L260's finite
+   word/residue bijection. The adoption does not invoke FLOOR or Collatz to
+   certify its own grade.
+5. **Exceptional sets dropped from density arguments — not applicable.** No
+   density argument occurs in the adoption.
+6. **2-adic conjugacy misuse — survives at the record level.** The cited report
+   explicitly separates the finite cylinder check from positivity and direct
+   integer simulation. I found no record sentence transporting a 2-adic
+   conclusion to integers without that check.
+7. **Finite verification cited as more than base-case coverage — survives.**
+   The card says the harness covers 2,036 words through length 10 and attributes
+   whole-statement survival to the adversarial report, not to extrapolation from
+   those 2,036 rows. My independent replay confirmed the table's exact stated
+   finite scope.
+8. **Relaxed or averaged convergence standing in for the actual orbit —
+   survives.** The record accurately says both programs use the shortcut map on
+   actual integer prefixes and power-of-two endpoints.
+
+### Named patterns
+
+9. **Model-class transport instead of entailment — not applicable.** No
+   axiom-extension or certificate-class comparison is part of this adoption.
+10. **Uniformity over an infinite family from finitely many instances —
+    survives.** The finite harness fence is stated as length at most 10. The
+    universal statement is attributed to the proof audit, with no uniform
+    constant inferred from the table.
+11. **Consequence sentences are claim surfaces — hit.** Two record
+    consequences fail separate attack. First, “the preserved runnable harness
+    is listed as a leg” does not amount to the required corpus-local adoption:
+    there is no L582 `evidence/verify/` tree. Second, “the commissioning node's
+    review seat graded” supplies no name or durable pass/void grading record for
+    that second grader.
+12. **Sequence quantifiers carry inventory bounds — survives.** The record's
+    computational inventory is explicitly all nonzero words through length 10.
+    The adoption record itself asserts no unfenced infinite-position census.
+13. **Reproducibility notes are claims — hit.** From a fresh archive, the
+    README's exact command exited 127 before starting Python because it names
+    uncommitted `tmp/venv/bin/python` and `tmp/frozen` paths and supplies no
+    bootstrap. Reconstructing those two inputs manually makes the committed
+    program run green, but does not make the advertised literal recipe true.
+14. **Verdict words spelled in full — survives.** The pooled report and card
+    both use the unambiguous required word.
+15. **Certified-bracket functions fail loudly — not applicable.** Neither the
+    record audit nor its cited harness returns a capped enclosure.
+16. **A harness leg with no failing input is decoration — survives.** The
+    pooled `--negative-control` exited 1 at its injected carry error. This
+    verifier's independent record leg exited 1 when the first table exponent
+    was corrupted and when any of its three record findings was suppressed.
+17. **Generalize every catch — applied across this lot's entire record.** The
+    missing-adoption pattern was queried against the card, evidence page,
+    complete L582 tree, pooled README, pooled report, and the adopting node's
+    frozen audit/plan surfaces. It appears in three connected forms: absent
+    `evidence/verify/` bundle, unnamed second grader/no durable grading record,
+    and a literal recipe depending on uncommitted runtime paths.
+
+The two pointed-elsewhere disciplines were also checked. Merged-orbit
+deduplication is inapplicable: no statistical orbit ensemble is used. The
+evidence-tests-every-clause discipline **bites the record**: the pooled report
+correctly identifies the author's missing clause-(iv) leg and offers its own
+red-capable replacement, but the adopter did not graduate that keeper leg into
+L582's `evidence/verify/` home. Thus the current claim-local evidence tree still
+lacks the adopted whole-statement leg the grading record says closes the gap.
 
 ## Lot 5 (L582 verification record) — weakest steps
 
-PENDING — not yet adjudicated.
+### 1. The report-to-tier grading step
+
+The frozen grading law requires the commissioning manager to grade the verifier
+report **pass or void before** any tier assertion and to be named alongside the
+verifier. Where the manager is the author, its parent must independently
+re-check the seed exclusions and report contract, countersign the move, and the
+card must name both graders.
+
+The card names `main.collatz.g2p.verify_g2p_pool2`, but its entire second-grader
+attribution is:
+
+> the commissioning node's review seat graded that non-author record and
+> adjudicated the move
+
+No second vehicle/person/node label, countersigning parent, or durable pass/void
+grading record follows. Git history shows the same `main.collatz.g2p` identity
+minted L582 and made the tier move. The generic review-seat sentence therefore
+does not exhibit the required independent countersign or even let a grader
+identify who supposedly supplied it.
+
+### 2. The durability/adoption step
+
+The contract's chain is explicit:
+
+\[
+\text{verifier seed keeper}
+\longrightarrow
+\text{claim-local evidence/verify bundle}
+\longrightarrow
+\text{card's durable grading record}.
+\]
+
+At adoption, the bundle must contain the keeper leg, graded report (or its
+verdict-bearing adopted form), and commissioning record. The complete frozen
+L582 tree contains exactly four files:
+`_index.md`, `_proof.md`, `evidence/_index.md`, and `evidence/main.py`.
+There is no `evidence/verify/` directory at all. The evidence card instead
+points outside the claim to the pooled node seed. That path happens to exist at
+the docket pin, but it is precisely the teardown-sensitive node reference that
+the grading law says may be a label and may not carry the warrant.
+
+### 3. The reproducibility step
+
+The pooled program itself is healthy when its environment is rebuilt:
+reconstructing `dc7eab8c...`, supplying Python 3.13.12, and redirecting the
+JSONL output reproduced 9/9 grouped checks and the committed digest exactly.
+Its source also substantiates the record's disjointness description.
+
+But the stated README recipe is not self-contained. In a clean archive it first
+invokes `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python` and
+passes `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/frozen`; neither object
+is committed, and the README contains neither a venv bootstrap nor a
+`git archive` reconstruction. The exact command therefore fails before testing
+anything. A verifier may repair a missing environment locally, but an adoption
+record may not call that literal command reproducible.
 
 ## Lot 5 (L582 verification record) — strongest attack
 
-PENDING — not yet adjudicated.
+I attacked the record from a clean committed extraction, not from the still-live
+pooled node's runtime directory.
+
+First I ran the cited README command verbatim. It exited 127 with:
+
+```text
+no such file or directory:
+.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python
+```
+
+Both that interpreter and the README's `tmp/frozen` root are absent from the
+pinned commit. This directly refutes the record's “preserved runnable” claim in
+the form actually advertised.
+
+I then separated that record failure from the mathematics and from code rot. I
+reconstructed the original `dc7eab8c...` freeze with `git archive`, ran the
+committed pooled script under a fresh standard-library venv, and regenerated
+`completion_table.jsonl`. It printed all 9 grouped passes over 2,036 words; the
+regenerated file byte-matched the committed table at
+`aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`.
+Its negative control exited 1. The author leg also printed its advertised
+502/502 and \(O=3039\) passes. Thus the finding is exactly a **record/adoption
+defect**, not a backdoor adjudication of L582.
+
+Finally, the preserved independent harness
+`harness/l582_record/audit_record.py` used a third route:
+
+- resolved 14 cited paths as Git objects at the pin;
+- compared the author and pooled algorithms from source, confirming their
+  stated structural disjointness;
+- reconstructed every table seed backwards, last branch first, from its
+  power-of-two endpoint;
+- directly replayed all 2,036 integer prefixes and recomputed every stored
+  carry, congruence, endpoint, prefix-D3, pd-position, and tail-score field; and
+- queried the claim tree and card against the grading contract.
+
+It printed all 2,036 certificate passes and exactly three findings:
+`missing_corpus_local_adoption_bundle`, `unnamed_second_grader`, and
+`unreproducible_literal_recipe`, then `L582_RECORD_AUDIT_PASS`. Four mutation
+teeth exited nonzero. The strongest attack therefore survives every
+reproduction: the cited computation is sound at its finite fence, while the
+adoption record required to carry it is not contract-complete.
 
 ## Lot 5 (L582 verification record) — dependency check
 
-PENDING — not yet adjudicated.
+At verdict filing,
+`git show main.collatz.g2p:math/lemmas.md` resolved parent tip
+`0745ba5658eb08bd22e338986502a5f69ae29144`; the saved snapshot has SHA-256
+`69e03e80336107745d7d661cf0a5f34f353a45f36abfafdc9d78a5392a48c170`.
+
+L260, the only declared and substantive mathematical premise in the L582
+proof/report, stands `proved`, tier 2, with no stale mark. L582 stands `proved`,
+tier 1, but is this lot's **record subject**, not a premise used to prove the
+record complete. L528 and L568 occur only in significance/consumer context;
+they are not premises of the verifier's L582 verdict. No L581 citation occurs,
+so the in-flight dual reading is inapplicable.
+
+Contract (e) therefore passes. The lot nevertheless fails on the independent
+grading/adoption requirements above: a clean dependency cone cannot substitute
+for a missing keeper/grading bundle.
 
 ## Lot 5 (L582 verification record) — verdict
 
-PENDING — not yet adjudicated.
+**refuted-as-stated**
+
+The adoption record is not contract-complete. It lacks the required
+claim-local `evidence/verify/` bundle (keeper leg, durable graded report, and
+commissioning record), does not name the second grader/countersigner, and its
+advertised exact rerun command depends on uncommitted runtime paths and fails
+from committed bytes. The tier paragraph and roadmap agree with the live row,
+and the underlying pooled harness can be reconstructed green, but neither fact
+repairs the record. This is a record-defect verdict only; L582's mathematics and
+the commissioner's authority over its tier remain outside this lot.

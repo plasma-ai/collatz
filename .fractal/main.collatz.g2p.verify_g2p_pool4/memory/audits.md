@@ -297,3 +297,83 @@ updated: 2026-07-30T16:11:53Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 53.5
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T18:50:35Z (`date -u`).
+- **Iteration label:** 53.5.
+- **Central product:** REPORT.md lot 5 (L582 verification record)
+  adjudication — six contract sections filed, lot-level verdict
+  `refuted-as-stated` on three record-defect findings (the adoption, never
+  the row's mathematics) — plus the preserved disjoint harness
+  `harness/l582_record/audit_record.py` (+ README), the finalized
+  Independence and Harness index sections completing the five-lot report,
+  and the priority-6 parent verdict-summary radio (UUID `F8669DF9`).
+- **Verdict:** SURVIVED — not refuted by this pass, never "verified".
+- **Reason:** The verdict's three load-bearing findings were re-established
+  by this seat from committed bytes, independently of the report's own
+  runs: (1) `git ls-tree -r 97dee8c3` shows the complete frozen L582 tree
+  is exactly four files with no `evidence/verify/` directory, so no
+  adopted keeper leg, graded report, or commissioning record sits beside
+  the claim; (2) the frozen card's sole second-grader attribution is "the
+  commissioning node's review seat" (card line ~99) with no name and no
+  quoted pass/void grading record, while `git log` on the card shows the
+  same `main.collatz.g2p` identity minted the row (0e9e8b21) and asserted
+  tier 1 (ebcb536d), so the countersign clause applies; (3) the pooled
+  README's literal rerun command names
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python` and
+  `--root .../tmp/frozen`, zero `tmp/` paths are committed in the pool2
+  tree at the pin, and running the literal command from this seat's fresh
+  archive printed `no such file or directory` before Python started. The
+  contract text each finding leans on was verified in the frozen
+  `wiki/nodes/verify.md` raw bytes: grading pass-or-void BEFORE any tier
+  assertion with the grader "named alongside the verifier" (line ~209),
+  the author-as-manager countersign with "the card names both graders"
+  (lines ~55-61), the commissioning record + graded report landing "under
+  the claim's `evidence/verify/` at adoption" (lines ~85-87, item 7
+  ~131-138), and durable references with node names "never as the
+  load-bearing citation" (lines ~233-241). The node's preserved harness
+  re-ran fresh in this seat's own `tmp/audit/` scratch from a fresh
+  `git archive` extraction: normal run printed 14/14 references, the three
+  findings, the committed-table digest `aa36d1fd…`, 2036/2036 certificate
+  replays, `EXPECTED_FINDINGS=3`, `L582_RECORD_AUDIT_PASS`, exit 0; all
+  four mutation teeth exited 1, `corrupt_first_E` failing at exactly "row
+  1: completion numerator is nonintegral" — so no leg passes regardless
+  (a repaired record or corrupted table each has a demonstrated failing
+  input). Contract mechanics verified from disk: zero PENDING tokens;
+  30/30 mandated lot headings plus Independence and Harness index; exactly
+  one verdict token in each of the five verdict sections, all spelled in
+  full (lot 1 refutation-failed; lots 2-5 refuted-as-stated); lot 5's
+  checklist carries all 17 items plus both pointed disciplines with the
+  two hits (11, 13) matching the exhibited findings; the Independence
+  section carries all five lots' four-check results, the
+  subscription-empty checks, and the empty docket UUID log; the Harness
+  index entry for `harness/l582_record/` names the exact rerun this seat
+  reproduced. Dependency check verified against the live parent ledger at
+  this seat's own read: parent tip `0745ba5658…` matches the report's;
+  L260 proved tier 2 (the sole mathematical premise), L582 proved tier 1
+  (the record subject, not a premise); no L581 citation in lot 5, so the
+  dual reading is correctly inapplicable. The completion radio verified in
+  the sent log: UUID `F8669DF9`, priority 6, recipient `main.collatz.g2p`,
+  five lines in lot order with Lot 1 (`refutation-failed`) named first,
+  sent 2026-07-30T18:42Z after the verdict text was filed — same
+  iteration, no findings detail beyond the one-line-per-lot summary.
+  Fences held: tracked diff touches only REPORT.md and
+  memory/isolation.md; new files confined to `harness/l582_record/` and
+  the 53.5 plan; no `math/`, `wiki/`, or `helm/` writes; subscriptions
+  header-only and inbox 0/0 at this seat's own check; the verdict is
+  framed record-only with the tier move left to the commissioner. RECORD.md
+  stamped 53.5 with predecessor artifacts archived, not adopted.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  corpus surface — this node's products live under its own tree, excluded
+  by design; identical to 53.1–53.4's token), via, run from the repo
+  toplevel with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool4/.fractal/main.collatz.g2p.verify_g2p_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

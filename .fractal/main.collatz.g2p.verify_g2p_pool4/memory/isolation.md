@@ -76,3 +76,16 @@ updated: 2026-07-30T16:07:40Z
 - **Subscriptions EMPTY**: `fractal radio subs` header only. Inbox: 0 unread,
   0 total — no UUIDs to log. Seal holds.
 - **Seed integrity**: `grep -rn '{{' <node>/steps/` printed nothing (exit 1).
+
+## Iteration 5 re-check (PREPARE, 2026-07-30T18:15Z)
+
+- **Merge-base**: re-ran → `97dee8c3ceefca73a2079e4a4250a6d240d02449` —
+  literal match to the baseline above. Base unmoved. HEAD `5b11a5a9` (53.4's
+  COMMIT), all commits this node's own.
+- **Committed-clean / no-merge**: `git status --porcelain` empty; no
+  MERGE_HEAD; `git log --merges main.collatz.g2p..HEAD` prints nothing.
+- **Pin resolves**: `git cat-file -e 97dee8c3…` exit 0. Frozen extraction
+  `<node>/tmp/frozen/` intact.
+- **Subscriptions EMPTY**: `fractal radio subs` header only. Inbox: 0 unread,
+  0 total — no UUIDs to log. Seal holds; no KILL/STOP present.
+- **Seed integrity**: `grep -rn '{{' <node>/steps/` printed nothing (exit 1).
