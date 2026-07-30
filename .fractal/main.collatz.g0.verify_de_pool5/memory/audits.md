@@ -396,3 +396,84 @@ Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again �
 the claim-bearing corpus surface is untouched; the entire lot-4 product lives
 under the excluded node tree, whose post-audit integrity is the
 commissioner's to grade).
+
+## 55.5
+
+**Model:** Claude Fable 5 (`claude-fable-5`, attached AUDIT seat)
+**Timestamp:** 2026-07-30T23:01:56Z
+**Central product:** the lot-5 (`adjacent_cluster_transport`) verdict section
+of `report/report.md` — verdict `refuted-as-stated` on the arbitrary-width
+candidate proof (the `delta <= 3` step and the width-independent H envelope)
+and on two evidence surfaces (missing exit gate; docstring/loop scope), with
+the exact three-move instantiation surviving disjoint reproduction — plus the
+`harness/lot5/` exhibit and the updated durable `RECORD.md`.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from fresh artifacts, never the record's self-assessment:
+
+- **Contract check (verify.md, clause by clause).** Lot-5 section carries
+  parts (a)–(e): the restatement matches the frozen page's Statement and
+  instantiation bullets; part (b) carries all 16 canonical checklist rows
+  with per-row verdicts; part (c) re-derives the coalescence identity, the
+  budget step, and the three-move-only H constants; part (d) exhibits the
+  attack rather than asserting it; part (e) reads the parent branch's
+  committed `math/lemmas.md` via `git show` (I re-ran it: L328 tier 1,
+  L372 tier 1, L375 tier 2, L337/L618 tier 0 — matches the report). Verdict
+  words spelled in full. No lot-6 content touched (its section still reads
+  `NOT YET AUDITED`).
+- **Frozen-surface fidelity.** I re-read the pinned page and both evidence
+  sources at `89b835b8…`: the Statement quantifies over seams `r..r+k` with
+  no bound on `k` while the proof paragraph asserts `q - B = r + delta with
+  delta <= 3` (with `B = q_j - r - k - 1`, `delta = k + 1`, a width-3 fact);
+  the certificate bullet says "closes **every** site at j = 7 (558 sites)";
+  `new_cluster_envelope.py` accumulates `allok`, prints `FAILURE` on failure,
+  and has no exit gate (always returns 0); `new_adjacent_cluster.py`'s
+  docstring claims the coalesced route at every level 3..13 while its loop
+  breaks at `j >= 9`; `mixed_rung.md` self-identifies as author-recorded
+  tier 0. Every quoted refutation surface is really in the frozen bytes.
+- **Load-bearing evidence re-run fresh.** The preserved harness at its stated
+  command (`run_all.py --frozen-root tmp/frozen/lot5`) re-ran clean in my own
+  scratch: twelve `RUNNER VERDICT: PASS` rows, `5/5` independent/finding legs,
+  `7/7` planted controls flipped to nonzero, exit 0 (transcript:
+  `tmp/audit/55_5/harness_rerun.txt`). Both wider-cluster witnesses are
+  exhibited in the output with full exact data, and the planted three-move
+  scope repair makes the finding leg return nonzero — the finding legs are
+  not decorative; each leg's flipping input is demonstrated.
+- **Independent recomputation of the verdict's core.** My own
+  definition-level script (`tmp/audit/55_5/audit_witness_check.py`, no
+  harness or author code) reproduced both witnesses exactly: (j=7, r=52,
+  four +1 seams) is letter-valid with c'=85, V=83, B=250, q-B=56=r+4,
+  budget and (5/4)q_j satisfied, non-hit — delta=4 violates the page's
+  `delta <= 3`; (j=8, r=317, nine seams) is letter-valid with c'=401,
+  V=502, B=339, q-B=326, all stated hypotheses satisfied, non-hit, and
+  3^326 > 2·3^316·15601 — the first H term exceeds the widened H envelope.
+  The report's arithmetic is confirmed digit-for-digit.
+- **Report-killer hunt.** No claimed-but-unexhibited attack: the two
+  witnesses, the cyclic counts (566/1,230 vs 558/1,224 with the first
+  omitted row named), the CMAX mutation, and the docstring/loop finding are
+  all present in the harness output or the frozen sources. No decorative
+  leg: 7/7 controls flip. The reproduction route imports no author code
+  (only the harness's own `cluster_exact`); the evidence-gate leg touches
+  the author sources only to mutate/attack them, which is its purpose.
+- **Durable record.** `RECORD.md` now lists lot 5 filed with a faithful
+  summary (survival of the three-move package separated from the refuted
+  general proof and evidence surfaces) and Open pointing at lot 6 alone.
+  The execute record `tmp/execute/RECORD.md` is stamped `55.5`.
+
+No label correction needed: the tracked text claims exactly what the
+evidence supports (refutation of the pinned candidate proof and
+reproducibility surfaces, explicitly not of the unproved conclusion), and
+no tier or door-bar motion was made anywhere.
+
+**Audited-state fingerprint (recorded last, after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash, as
+expected: every 55.5 change lives under the node's own tree, which the token
+excludes; the corpus surface is untouched. Exact command run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

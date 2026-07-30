@@ -3,7 +3,7 @@
 Frozen artifact:
 `89b835b86671272d3df6294079cd1d5f69274f8f` on `main.collatz.g0`.
 
-Last completed execute pass: `55.4`.
+Last completed execute pass: `55.5`.
 
 ## Filed
 
@@ -84,11 +84,28 @@ Last completed execute pass: `55.4`.
    Runnable exhibit:
    `.fractal/main.collatz.g0.verify_de_pool5/harness/lot4/run_all.py`.
 
+5. `adjacent_cluster_transport` — **refuted-as-stated**. The exact
+   three-consecutive-unit subpackage survived an independent route: all 32
+   coefficient cells, the 1,960 fixed-cut interior identities, both finite
+   T/H populations, and all seven finite envelopes reproduced. The
+   arbitrary-width candidate proof does not survive. Exact letter-valid
+   four- and nine-seam witnesses satisfying its stated coefficient budget,
+   \(A-V\), and Cond+ hypotheses violate respectively the claimed
+   \(\delta\le3\) step and the final width-independent H envelope. Both
+   witnesses are non-hits, so the conclusion remains unproved rather than
+   counterexampled. Two evidence surfaces also fall: the envelope program
+   exits zero after a planted central failure, and the per-site program
+   stops before levels its own docstring claims to check. The page's
+   558/1,224 “every site” figures are fixed-cut interior counts; cyclic totals
+   are 566/1,230. Verdict and derivations:
+   `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 5.
+   Runnable exhibit:
+   `.fractal/main.collatz.g0.verify_de_pool5/harness/lot5/run_all.py`.
+
 ## Open
 
-The next binding lot is:
+The next and sole remaining binding lot is:
 
-5. `adjacent_cluster_transport`.
+6. `L618` size-law addendum.
 
-Lot 6 remains unaudited in docket order. No tier or door-bar motion has been
-made.
+No tier or door-bar motion has been made.

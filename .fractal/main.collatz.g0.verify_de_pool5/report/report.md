@@ -3,7 +3,7 @@
 **Vehicle:** `main.collatz.g0.verify_de_pool5` (isolated verify steward)  
 **Commissioning branch:** `main.collatz.g0`  
 **Frozen commit:** `89b835b86671272d3df6294079cd1d5f69274f8f`  
-**Batch state:** pre-adjudication; four of six lots audited. No tier or door-bar
+**Batch state:** pre-adjudication; five of six lots audited. No tier or door-bar
 motion is asserted here.
 
 The frozen artifact was extracted with:
@@ -14,7 +14,7 @@ git archive 89b835b86671272d3df6294079cd1d5f69274f8f |
   tar -x -C .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
 ```
 
-The frozen read set through lot 4, always under that extracted root, was:
+The frozen read set through lot 5, always under that extracted root, was:
 
 - `wiki/nodes/verify.md`;
 - `math/lemmas.md`;
@@ -49,7 +49,14 @@ The frozen read set through lot 4, always under that extracted root, was:
   `two_step_selector_check.py`; and
 - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/`
   as the frozen code tree used by the named drivers, including their imported
-  `util/` modules.
+  `util/` modules;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index.md`;
+- that lead's complete `evidence/` directory, including
+  `new_adjacent_cluster.py`, `new_cluster_envelope.py`, and both frozen logs;
+- `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung.md`,
+  read because the lead expressly delegates its proof to sections 2--3; and
+- `math/g0_cycles/L372_area1_shell/_proof.md`, at the named (S), (V), and
+  Cond+ carrier sites consumed by lot 5.
 
 The sole live-parent read was
 `git show main.collatz.g0:math/lemmas.md`, for part (e). No live working tree
@@ -73,10 +80,13 @@ or other branch content was read.
   merge commit had appeared. The lot-4 final gate listed only the node-local
   record, report, memory, plan, and `harness/lot4/` paths; its path assertion
   printed `ALL_CHANGED_PATHS_NODE_LOCAL`, `NO_MERGE_HEAD`, and
-  `NO_NEW_MERGE_COMMITS`.
+  `NO_NEW_MERGE_COMMITS`. At iteration 55.5 PREPARE the worktree was clean.
+  Lot-5 extraction then listed only the expected node-local PREPARE memory edit
+  and 55.5 plan; `MERGE_HEAD` was absent and
+  `git log --merges main.collatz.g0..HEAD` again printed nothing.
 - **Invariant base.** `git merge-base HEAD main.collatz.g0` printed
   `89b835b86671272d3df6294079cd1d5f69274f8f` both before the audit and at
-  each verdict filing, including lot 4.
+  each verdict filing, including lot 5.
 - **Pin.** `git cat-file -t
   89b835b86671272d3df6294079cd1d5f69274f8f` printed `commit`.
 - **Committed-byte intake.** `git archive` extracted the pin. The check
@@ -88,7 +98,9 @@ or other branch content was read.
   and recorded the line count and SHA-256 digest of each of its five pages and
   `de_b_certificate.py` in that same transcript. The final gate independently
   compared each extraction digest with `git show <pin>:<path>` and printed six
-  `BYTES_MATCH` rows.
+  `BYTES_MATCH` rows. Lot 5 made a fresh whole-commit extraction under
+  `tmp/frozen/lot5/`; its transcript records the complete six-file lead
+  inventory, exact line counts, and SHA-256 digests.
 - **Subscriptions.** The first-plan check found two automatic subscriptions,
   `main.collatz.g0/public` and `main.collatz.g0/outbox`. Neither feed had been
   read. Both were removed; `fractal radio subs --json` then printed `[]` and
@@ -97,15 +109,19 @@ or other branch content was read.
   caught-and-fixed auto-wiring in iteration 55.1, not consumed-message
   contamination. At iteration 55.3 PREPARE, extraction, and lot-3 filing it
   again printed `[]`. At the first 55.4 PLAN and lot-4 extraction it again
-  printed `[]`; the final lot-4 gate did too. No subscription was added.
+  printed `[]`; the final lot-4 gate did too. It printed `[]` again at 55.5
+  PREPARE and lot-5 extraction. No subscription was added.
 - **Inbox.** Passive listings printed `0 unread (0 total)` and `[]`. There
-  were no arrival UUIDs, including at the final 55.4 gate. The inbox remained
-  sealed.
+  were no arrival UUIDs, including at the final 55.4 gate and at lot-5
+  extraction. The inbox remained sealed.
 - **Single-mind fence.** Lots 1--3 neither read nor consumed NEW-1/NEW-3/NEW-4.
   Lot 4 necessarily read those commissioned target surfaces and attacked them
   first, but no leg consumed any of them as support. The NEW-4 consequence was
   instead refuted by an exact periodic matrix witness, and NEW-3's unqualified
-  generalization was rejected at its first unsupported quantifier.
+  generalization was rejected at its first unsupported quantifier. Lot 5's
+  target, evidence, and independent legs contain no reference to NEW-1,
+  NEW-3, NEW-4, `renewal_reach`, the obstruction generalization, or the
+  residue-shape/1-heavy-run material.
 - **Disjoint reproduction.** The frozen S1 checker starts from a pinned CF
   prefix certified by power comparisons, uses cumulative products, and uses
   floating logarithms. The frozen S2 intake checker derives digits by an
@@ -137,7 +153,15 @@ or other branch content was read.
   path-matching enumeration, closed geometric-series forms, and tridiagonal
   determinants expanded by permutations. The mathematical legs import no
   target checker. Two separate behavioral legs intentionally invoke or inspect
-  the frozen sources to test their claimed evidence surfaces.
+  the frozen sources to test their claimed evidence surfaces. For lot 5, the
+  author programs use scalar CF recurrence, recursive word concatenation, a
+  hard-coded coefficient expression, and Horner `rho`. The verifier instead
+  formed convergents by \(2\times2\) matrix products, generated phased upper
+  mechanical words, obtained the table from direct full-carry differences,
+  and evaluated finite sites by changed-monomial modular sums and exact power
+  comparisons. The mathematical leg imports no target source. Separate
+  behavioral legs intentionally mutate or inspect the frozen programs to test
+  exit and coverage claims.
 - **L618 consumption.** Lot 1 used only the recurrence restated on its page.
   Lot 2's target proof does consume L618(i)'s transfer determinant and the
   recurrence/valuation consequences of L618(ii); those clauses remain tier-0
@@ -153,7 +177,8 @@ or other branch content was read.
   standing, and `delta_adjacent_window.md` names L618 only in its explanatory
   sign-site paragraph. The independent H4 leg directly enumerates finite
   matchings but does not re-audit L618's universal identity; every such
-  consumption is flagged in the corresponding part (e).
+  consumption is flagged in the corresponding part (e). Lot 5 does not cite
+  or consume L618.
 
 ## Lot 1 — `s1_size_lemma`
 
@@ -1826,27 +1851,247 @@ HARNESS_COMMAND_RETURN=0
 
 ## Lot 5 — adjacent-cluster transport
 
-**NOT YET AUDITED — no verdict.**
+**Verdict: refuted-as-stated.**
+
+The exact three-consecutive-unit instantiation survived an independent
+reconstruction: all 32 coefficient cells, all 1,960 fixed-cut interior
+coalescence identities, both \(j=7,8\) certificate populations, and all seven
+finite envelopes agree. The page nevertheless falls on a load-bearing
+mathematical step and on its evidence surface. Its arbitrary-width candidate
+proof silently retains the three-move identities \(q-B=r+3\) and
+\(V\le E_r+2\). Exact wider, letter-valid clusters satisfying every hypothesis
+violate both the stated \(\delta\le3\) step and the final H envelope. In
+addition, the cited envelope program exits zero after a planted central
+failure, and the per-site program's own coverage note claims levels its loop
+never enters. The exhibited wider clusters happen not to be divisibility hits:
+this verdict refutes the pinned candidate proof and reproducibility surfaces,
+not the still-unproved general conclusion.
 
 ### (a) Restatement
 
-NOT YET AUDITED.
+For a standard word \(s_j\), make unit seam moves at consecutive seams
+\(r,\ldots,r+k\). A seam move changes only the carry monomial at its own height,
+so the \(k+1\) carry increments have a common 2-power and 3-power. After
+extracting them, their sum is
+\[
+ \rho(w')-\rho(s_j)=\eta c'2^V3^B,
+\]
+where \(c'\) is odd and prime to \(3\).
+
+The page's general candidate statement says that, whenever
+\[
+ |c'|\,|D_{j-1}|<3^{q_{j-1}},\qquad A-V\ge1,
+\]
+and L372's Cond+\((j)\) holds, the mixed-rung T/H normalization proves
+\(D_j\nmid\rho(w')\). It derives the budget from
+\[
+ |D_{j-1}|<\frac45\frac{3^{q_{j-1}}}{q_j},
+ \qquad |c'|<\frac54q_j.
+\]
+
+Its concrete application is exactly three consecutive unit moves. The page
+claims that the resulting 32 sign/letter cells are all nonzero, have
+\(\max|c|=74\) and \(\max|c'|=47\); that the direct fixed-cut interior
+coalescence test has 1,960 rows through \(j=8\); that the exact T/H certificate
+closes 558 rows at \(j=7\) and 1,224 at \(j=8\); and that the four envelope
+predicates hold at every \(j=7,\ldots,13\). It then invokes L372/L328 for
+Cond+ from \(j=14\) onward.
+
+The scope fence excludes non-adjacent support, where three independent
+monomials remain. The page labels itself a tier-0 candidate lead and expressly
+disclaims any tier or L526 consequence.
 
 ### (b) Audit-checklist verdicts
 
-NOT YET AUDITED.
+| Failure mode | Verdict |
+| --- | --- |
+| “Almost all” upgraded to “all” | The finite identity bullet correctly says “interior,” but the next bullet calls the same 558/1,224 rows “every site.” Exact cyclic totals are 566 and 1,230. This is a source-scope finding, not an almost-all density argument. |
+| Induction presupposes termination | Absent. The standard-word recursion and finite seam loops have explicit index bounds; no orbit-termination induction occurs. |
+| Probabilistic/averaging heuristic as proof | Absent. All target and verifier computations are deterministic exact-integer checks. |
+| Circular use of a Collatz-equivalent statement | Absent. The intended mechanism is a conductor-size and valuation exclusion, not global Collatz termination. |
+| Exceptional sets dropped from density reasoning | Not applicable; no density argument occurs. Letter-invalid rows are explicitly excluded. |
+| 2-adic conjugacy misuse | Absent. Powers of two are ordinary integer factors or units modulo the odd conductor. |
+| Finite verification cited beyond its scope | **Finding.** The exact \(j=7,\ldots,13\) envelopes verify only the three-move cap 47. L328 supplies Cond+ at later levels; it does not repair the arbitrary-width H inequalities. The per-site script's docstring also says its coalesced route runs through \(j=13\), while the executable loop breaks before \(j=9\). |
+| Relaxed/averaged convergence substituted for an orbit | Not applicable. |
+| Model-class transport instead of entailment | Absent. The argument uses the exact carry identity; the non-adjacent and L526 scopes are fenced out. |
+| Infinite-family uniformity inferred from finite instances | **Finding.** The proof takes the width-three relations \(q-B=r+3\) and \(V\le E_r+2\) as width-independent. A nine-move \(j=8\) witness below satisfies the stated coefficient budget and Cond+ but violates the claimed common H envelope. |
+| Consequence sentences | **Refuted.** The sentence \(q-B=r+\delta,\ \delta\le3\) and the resulting \(3^{r+3}\) first-term bound are false for wider consecutive clusters. The “every site” count is also false on the natural cyclic inventory. The non-adjacent fence itself is honest and survived. |
+| Sequence quantifiers lack an inventory bound | **Finding.** The statement quantifies over \(r,\ldots,r+k\) without bounding \(k\), but its proof carries only constants for \(k=2\). A width-dependent hypothesis or a new lemma controlling \(k\) from \(c'\) is missing from the claim text. |
+| Reproducibility notes | **Refuted.** `new_cluster_envelope.py` prints a central failure yet exits zero under the coefficient mutation below. `new_adjacent_cluster.py:22-26` says the coalesced formula is checked at all \(j=3,\ldots,13\), while lines 89--94 stop before \(j=9\). |
+| Verdict words abbreviated | Absent. This verdict is spelled `refuted-as-stated`. |
+| Certified bracket silently returned at a cap | Not applicable. These two target scripts use exact integers and no capped enclosure routine. |
+| Decorative harness leg | **Present in the frozen envelope leg.** Changing `CMAX` from 47 to 1,000,000 makes every printed budget false and the final line say `FAILURE`, but the process still returns zero. The verifier harness is nondecorative: all seven planted controls return nonzero. |
+
+The neighbouring disciplines were checked at their homes.
+Deduplication-before-testing is not applicable. Evidence-tests-its-own-clauses
+fails twice: the envelope's central boolean is not exit-determining, and the
+per-site source does not execute its own advertised \(j=9,\ldots,13\) scope.
 
 ### (c) Weakest steps re-derived
 
-NOT YET AUDITED.
+1. **Coalescence and the role of letter validity.** If
+   \(\sigma_i\in\{\pm1\}\) is the move at seam \(r+i\), then only height
+   \(E_{r+i}\) changes, so
+   \[
+   \rho(w')-\rho(s_j)
+    =\sum_{i=0}^k3^{q-1-r-i}2^{E_{r+i}}
+      (2^{\sigma_i}-1).
+   \]
+   Put \(a_i=2\) for \(\sigma_i=+1\) and \(a_i=-1\) for
+   \(\sigma_i=-1\). Factoring the minimum monomial gives
+   \[
+   \rho(w')-\rho(s_j)
+    =2^{E_r-1}3^{q-r-k-1}
+      \sum_{i=0}^ka_i2^{E_{r+i}-E_r}3^{k-i}.                 \tag{12}
+   \]
+   The final summand is nonzero modulo \(3\), so the displayed coefficient is
+   automatically prime to \(3\); stripping its 2-adic valuation only raises
+   \(V\). Letter validity is not needed for (12). It is needed to keep \(w'\)
+   a positive-letter word and, with base letters in \(\{1,2\}\), to obtain
+   the local height bounds used later.
+
+2. **The budget and the three-move table.** Let \(U=D_{j-1}\) and
+   \(q'=q_{j-1}\). L372(S) gives
+   \[
+   |c'U|<|c'|\frac45\frac{3^{q'}}{q_j}<3^{q'}
+   \]
+   exactly when \(|c'|<5q_j/4\); both inequalities are strict. Direct
+   full-carry differences, rather than the frozen coefficient formula,
+   reproduced all 32 cells. Every coefficient is nonzero,
+   \(\max|c|=74\), and \(\max|c'|=47\). At the first analytic level,
+   \(47(4/5)/306=94/765<1\), so the coefficient budget is valid for every
+   \(j\ge7\).
+
+3. **Why the H constants work only for three moves.** For exactly three
+   seams, \(k=2\), (12) has \(B=q-r-3\), and the table gives
+   \(v_2(c)\le3\), hence \(V\le E_r+2\). In frame T, increasing \(V\)
+   decreases \(2^{A-V}\), so the old lower-bound argument is unchanged.
+   In frame H, the two normalized cases have first terms bounded by
+   \(3^{q'+4}\) and \(3^{r+3}\), respectively; the second case's other
+   term is \(<3^{r+6}\). Since H means \(r<q'+Q+4\), all terms are
+   \(<3^{q'+Q+10}\). Cond+ then gives
+   \[
+   q-Q-(q'+Q+10)
+      \ge \frac65Q+2>2,
+   \]
+   enough to absorb the factor \(2\) against L372(S)'s \(3/10\) lower
+   bound for \(|D_j|\).
+
+   For \(k>2\), however, (12) gives \(q-B=r+k+1\), and no width-independent
+   \(v_2(c)\le3\) follows. Thus the two constants the page says are the only
+   ones that move are precisely the constants that acquire width dependence.
 
 ### (d) Strongest attack
 
-NOT YET AUDITED.
+The frozen programs were run from the archive under 300-second command-line
+bounds:
+
+```sh
+/opt/homebrew/bin/timeout 300 \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot5/math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/new_adjacent_cluster.py
+/opt/homebrew/bin/timeout 300 \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot5/math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/new_cluster_envelope.py
+```
+
+Both clean runs returned zero and reproduced their frozen logs. The first
+printed the 32 cells, 1,960 interior rows, the \(444/114\) and \(636/588\)
+T/H splits, and `ALL CLOSED IN CLAIMED SCOPE`. The second printed all four
+predicates true at all seven levels and `ALL OK`.
+
+The disjoint reproduction and attacks are:
+
+```sh
+/opt/homebrew/bin/timeout 900 \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/harness/lot5/run_all.py \
+  --frozen-root \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot5
+```
+
+The preserved transcript is
+`harness/lot5/transcripts/independent_run.txt`; it ends:
+
+```text
+LOT5 HARNESS PASSED: 5/5 independent/finding legs passed and 7/7 planted controls/repairs flipped to nonzero.
+HARNESS_COMMAND_RETURN=0
+```
+
+The strongest mathematical attacks are exact:
+
+- At \(j=7,r=52\), take four consecutive \(+1\) seam moves. The local
+  letters change
+  \([2,1,2,1,2]\mapsto[3,1,2,1,1]\), so the perturbation is
+  letter-valid. Direct carry summation gives
+  \[
+  c=170,\quad c'=85,\quad V=83,\quad B=250,\quad q-B=56.
+  \]
+  It satisfies \(85|D_6|<3^{53}\), \(85<5(306)/4\),
+  \(A-V=484\), and Cond+. It lies in case (10), but
+  \(3^{q-B}=3^{56}>3^{55}=3^{r+3}\), contradicting the page's
+  \(\delta\le3\) step.
+- At \(j=8,r=317\), take signs
+  \((-,-,-,-,-,-,+,+,+)\). The local change is
+  \[
+  [2,1,2,1,2,1,2,2,1,2]\mapsto
+  [1,1,2,1,2,1,4,2,1,1].
+  \]
+  Here
+  \[
+  c'=401,\quad V=502,\quad B=339,\quad q-B=326,\quad A-V=1035.
+  \]
+  Again letter-validity, the exact coefficient budget,
+  \(401<5(665)/4\), and Cond+ all hold. Yet the first H term violates the
+  claimed final envelope:
+  \[
+  3^{326}>3^{306+10}\,15601
+       =3^{q'+Q+10},
+  \]
+  because \(3^{10}=59049>15601=q^+\).
+
+Direct modular evaluation shows both wider witnesses are non-hits, and their
+actual normalized sums are still smaller than \(|D_j|\). They therefore locate
+the earliest unsupported implication without pretending to disprove the
+candidate conclusion.
+
+The source attacks are independently decisive:
+
+- `new_cluster_envelope.py:31-48` accumulates `allok` and prints it but never
+  uses it as an exit condition. Changing only `CMAX` to 1,000,000 makes all
+  seven budget rows false and prints `ENVELOPE CLOSURE ... FAILURE`; the
+  process still returns zero. Appending the one-line exit gate makes that same
+  input return nonzero.
+- `new_adjacent_cluster.py:22-26` says its coalesced route checks every level
+  \(3\le j\le13\); lines 89--94 break before \(j=9\).
+- Cyclic enumeration gives 566/1,230 valid rows. The first omitted
+  \(j=7\) witness is \(r=0\), signs \((+,+,+)\), with local change
+  \([2,2,1,2]\mapsto[3,2,1,1]\). Thus 558/1,224 are the fixed-cut
+  interior counts already named in the preceding bullet, not cyclic “every
+  site” totals.
 
 ### (e) Dependency check
 
-NOT YET AUDITED.
+The sanctioned live-parent read shows L372 and L328 at tier 1, with no stale
+mark. L372 supplies (W), (S), (V), and Cond+ at exactly the strengths used.
+The only L328 use is the declared CF-denominator interface already consumed
+inside L372's all-\(j\) Cond+ closure; no stronger irrationality statement is
+used.
+
+Strict part (e) nevertheless **fails**. The lead says its proof is
+“the mixed rung's sections 2--3,” and `mixed_rung.md:22-23` identifies that
+carrier as an author-recorded tier-0 candidate whose non-author audit is still
+open. It is not a separately passing lot in this batch, so it cannot satisfy
+the batch-internal rule. The lead labels this standing honestly—there is no
+silent tier promotion—but an honest tier-0 premise remains non-load-bearing.
+The independent route above replaces it for the exact three-move
+instantiation; it does not repair the arbitrary-width theorem, which is where
+the proof broke.
+
+L526 is only a disclaimed target, not a premise. L618, L337, and the
+single-mind lot-4 material are neither cited nor consumed. Lots 1--4 inform
+the docket order only; this verdict uses none of their candidate content as
+support.
 
 ## Lot 6 — L618 size-law addendum
 
