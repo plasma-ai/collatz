@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T13:22:11Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -46,6 +46,14 @@ listed) and the monomial-window floor (exhaustive twelve-rung leg
 plus the elementary two-sign argument). The census-level
 sign-sensitive dock appendages are dead as probed; the open joints
 are the forcing side.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/_index|complexity_deficiency_band_kill/]]: The complexity-deficiency kill of the band family: FLOOR's value pin
+makes the escape clock exponential in word length on log-bounded-rho
+corner words, and Theorem A forces factor complexity at least the
+escape clock -- so every subexponential-complexity corner word (the
+whole greedy band family) dies as an orbit word, fencing the corner's
+enemies to entropy-rich words. One owed leg: the subexponential
+ceiling for band words (measured saturated-linear; target O(N^3)).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -81,6 +89,14 @@ falsified on data (the conditioning pins the left entry residue and
 buys nothing on the right); any retry must first specify a class map
 retaining return-word/excess data plus an asymptotic normalization.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/harmonic_mass_reformulation/_index|harmonic_mass_reformulation/]]: Map to the FaceDIV half of the kill through a counting statement:
+every divergent tail eventually lives in S_B for every B with
+divergent reciprocal sum (bridge proved in-entry, no H2 input), so
+MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
+for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
+the exceptional-set shape counting methods natively produce; priced
+one named exponent beyond Tao 2019's log-density zero.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer
 realizing an enemy prefix with given supercritical count. The
@@ -89,6 +105,15 @@ collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
 tautology, and the normalized floor is empirically false; the
 normal form stands, and the open content is a re-posed
 value-bearing dock.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer/]]: The bi-adic pincer on the moved corner: the word-computable carry
+residue at power-of-three conductors is pinned two-sidedly -- hop
+integrality below, FLOOR's finite bank at the 2^rho scale above --
+making the corner kill EQUIVALENT to a computable word law. The
+anchored T=0 repulsion form collapses to the face statement by an
+exact storage identity; the surviving levers are the windowed T>=1
+forms, the mantissa depth factor, and the many-log pose on the
+deposit recursion.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
