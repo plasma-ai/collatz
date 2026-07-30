@@ -1,10 +1,10 @@
 ---
 name: memory
-desc: ...
+desc: Persistent state for the supply-package verification vehicle.
 tags: []
 sources: []
 created: 2026-07-30T13:16:39Z
-updated: 2026-07-30T14:20:29Z
+updated: 2026-07-30T15:37:05Z
 ---
 
 # memory
@@ -18,3 +18,6 @@ updated: 2026-07-30T14:20:29Z
 [[state|state]]: Current adjudication state and the next docket row.
 
 ***
+
+This wiki records the vehicle's current audit state, isolation facts, and
+verdict-bearing report.

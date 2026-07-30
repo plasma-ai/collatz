@@ -33,6 +33,19 @@ sources: []
   manifest rows are reference pins, not shelved corpus files. Digest-matching
   copies retrieved for this audit remained under this vehicle's `tmp/`.
 
+- **L612 claim and proof pages:**
+  `math/g1_tower/L612_low_low_hop_census/_index.md` and
+  `math/g1_tower/L612_low_low_hop_census/_proof.md` at the frozen commit.
+- **L612 code tree:**
+  `math/g1_tower/L612_low_low_hop_census/evidence/` at the frozen commit,
+  including `_index.md`, `main.py`, and `results.json`.
+- **L612 dependency pages read at the pin:**
+  `math/wall/foundations/L29_divergence_dichotomy/`,
+  `math/g1_tower/L379_break_rewrite_dissolved/`,
+  `math/g1_tower/L580_bounded_bank_sunit_exclusion/`, and
+  `math/g1_tower/L611_ess_uniform_count_import_row/`, including the claim and
+  proof pages present in those trees.
+
 - **Imported-card read:** `math/g1_tower/L591_linear_forms_import_row/_index.md`
   and its `evidence/_index.md` at the frozen commit, specifically repaired
   clauses (A.4), (C.2), and (C.3).
@@ -46,6 +59,10 @@ sources: []
   `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py`,
   with exact reruns, named failing inputs, and disjointness in the same
   `harness/README.md`.
+- **L612 independent harness:**
+  `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py`,
+  with exact reruns, four named failing inputs, exact-arithmetic discipline,
+  and structural disjointness in the same `harness/README.md`.
 - **Preserved logs:** `.fractal/main.collatz.g1.verify_supply_package/harness/logs/`.
   The 11-file frozen listing is `frozen_listing.txt`; the three author runs
   are `author_main.txt`, `author_two_run_sweep.txt`, and
@@ -55,22 +72,28 @@ sources: []
   `author_l611_main_all_frozen.txt`, with the pinned-output comparison in
   `author_l611_json_cmp.txt`; its independent outputs are
   `independent_l611_green.txt` and the three `independent_l611_*_red.txt`
-  files.
+  files. L612's archive listings are `frozen_listing_l612.txt` and
+  `frozen_l612_dependency_listing.txt`; its author output is
+  `author_l612_main.txt`; its independent outputs are
+  `independent_l612_green.txt` and the four
+  `independent_l612_<mutation>.txt` files; its exact density-scale
+  refutation is `l612_density_scale_finding.txt`.
 
-The filed subjects are the complete pinned L610 and L611 `statement:` fields,
-all notes on both pinned cards, their evidence notes, and any `_proof.md`
-present (none for either row). L612--L613 remain pending in the binding order
-below.
+The filed subjects are the complete pinned L610, L611, and L612 `statement:`
+fields, all notes on the pinned cards, their evidence notes, and every
+`_proof.md` present (L612 has one; L610 and L611 do not). L613 remains pending
+in the binding order below.
 
 ## Independence
 
-The L610 and L611 filing-time command outputs are preserved respectively in
-`harness/logs/filing_isolation.txt` and
-`harness/logs/filing_isolation_l611.txt`.
+The L610, L611, and L612 filing-time command outputs are preserved respectively
+in `harness/logs/filing_isolation.txt`,
+`harness/logs/filing_isolation_l611.txt`, and
+`harness/logs/filing_isolation_l612.txt`.
 
-1. **Committed-clean isolation.** L611's final
-   `git status --short --branch` printed only this authorized seed's
-   report/memory, harness/log, README, and plan changes; no path outside
+1. **Committed-clean isolation.** L612's final
+   `git status --short --branch` printed only this authorized seed's report,
+   harness/log, README, and plan changes; no path outside
    `.fractal/main.collatz.g1.verify_supply_package/` was modified.
    `git log --merges main.collatz.g1..HEAD --oneline` printed no commit. Thus
    the committed project baseline is clean, the in-progress writes are
@@ -80,17 +103,22 @@ The L610 and L611 filing-time command outputs are preserved respectively in
    `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9`. At L611 filing, `HEAD` was the
    prior L610 report commit
    `6745f4ee6abf07d8bb302e314256cf758957002a`; the parent tip read for the
-   dependency filing was
+   dependency filing was `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.
+   At L612 filing, `HEAD` was the prior L611 report commit
+   `14d23049655569aaf41e91195e9f6fd0b4c3aa7e`, and the parent tip was still
    `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.
 3. **Resolving pin.** `git cat-file -e
    837cce4d04f7ea8f7e5a7578a0c5de1de2d27382^{commit}` succeeded.
 4. **Archived artifact.** L610 used a fresh `git archive` of its claim tree,
    repaired L591 tree, and ledger. L611 used a separate fresh `git archive` of
    its five-file claim/evidence tree, the pinned ESS PDF, the library index,
-   and the ledger. The sorted listings are preserved in
-   `frozen_listing.txt` and `filing_isolation_l611.txt`. Every judged corpus
-   byte was read from an archive of the frozen pin, never from a claim working
-   tree.
+   and the ledger. L612 used a fresh archive of its claim/proof/evidence tree
+   and ledger, plus a separate pinned archive of L29, L379, L580, and L611 for
+   the premise audit. The sorted listings are preserved in
+   `frozen_listing.txt`, `filing_isolation_l611.txt`,
+   `frozen_listing_l612.txt`, and
+   `frozen_l612_dependency_listing.txt`. Every judged corpus byte was read
+   from an archive of the frozen pin, never from a claim working tree.
 
 `fractal radio subs --json` printed `[]`. No subscription was created.
 Passive inbox listings showed UUIDs `9D82A4D4` and `2CA15BF1`, both from the
@@ -545,27 +573,260 @@ stated attacks.
 
 ## L612 (a) Restatement
 
-Pending after L611.
+Fix a divergent positive shortcut-\(T\) orbit and enumerate its L379 anchors
+in all-anchor order.  At anchor \(k\), write
+\(x_k+1=2^{d_k}m_k\), with \(m_k\) positive and odd.  For integers
+\(M,K\ge1\), L612 sets
+\[
+ q_M=\left\lceil\frac M2\right\rceil,\qquad
+ B_W=\exp\!\left((6(2W+1))^{3(2W+1)}(2W+2)\right),
+\]
+\[
+ C_M(K)=q_M^2\sum_{W=1}^{K}B_W.
+\]
+
+For every fixed span \(W\ge1\), the claim bounds the total number, over the
+whole orbit, of ordered pairs \((k,k+W)\) with both mantissas at most \(M\)
+by \(q_M^2B_W\).  Summing in \(W\) bounds all low-low pairs of anchor
+distance at most \(K\) by \(C_M(K)\); in particular, adjacent low-low hops
+number at most \(q_M^2\exp(4\cdot18^9)\).
+
+The global pair budget is then asserted uniformly in every window of \(N\)
+consecutive anchor indices, regardless of its starting index.  Partitioning
+the window into blocks of length at most \(K+1\) is claimed to give
+\[
+ \#\{k\text{ in the window}:m_k\le M\}
+ \le \left\lceil\frac{N}{K+1}\right\rceil+C_M(K).
+\]
+Thus, with the quantifiers in the order
+\[
+ \forall \epsilon\in(0,1]\ \exists K_\epsilon,N_\epsilon\
+ \forall s\ \forall N\ge N_\epsilon,
+\]
+where
+\[
+ K_\epsilon=\lceil2/\epsilon\rceil,\qquad
+ N_\epsilon=
+ \left\lceil\frac{2(C_M(K_\epsilon)+1)}{\epsilon}\right\rceil,
+\]
+every length-\(N\) window starting at \(s\) has low-bank fraction strictly
+below \(\epsilon\).  This is uniform upper Banach density zero for each
+fixed \(M\), not merely zero density along initial prefixes.
+
+If \(\ell_1<\ell_2<\cdots\) are the low-bank anchor ordinals, the claim
+also bounds the number of the first \(R\) consecutive return gaps at most
+\(K\) by \(C_M(K)\).  Hence at least a \(1-\delta\) fraction exceed the
+largest \(K\) satisfying \(C_M(K)\le\delta R\), and that quantile threshold
+tends to infinity when infinitely many low-bank anchors exist.  The row
+expressly refuses a last-exception index, a moving-bank statement, a
+height or location bound, and any transfer to the pd substream.
+
+The accompanying card notes additionally claim that
+\(\log B_1=4\cdot18^9=793437161472\) makes
+\(C_M(1)\) approximately \(\exp(7.9\cdot10^{11})\) and that the displayed
+density modulus “first bites” at that same anchor scale.  Those quantitative
+consequence sentences are part of the pinned subject.
 
 ## L612 (b) Checklist
 
-Pending after L611.
+- **"almost all" quietly upgraded to "all": cleared.**  The count is a
+  whole-orbit injection into all nondegenerate ESS solutions for each fixed
+  endpoint pair.  The window conclusion retains the entire global exception
+  budget; it is not inferred from an almost-everywhere orbit statement.
+- **induction that presupposes termination: not applicable.**  The only
+  induction is the finite algebraic iteration of THEOREM U through a prescribed
+  \(W\)-hop chain.  No Collatz orbit is assumed to terminate.
+- **probabilistic or averaging heuristics presented as proofs: not applicable.**
+  The ESS input is a deterministic count theorem, and the remaining arguments
+  are exact injections and finite block packing.
+- **circular use of a statement equivalent to Collatz: not applicable.**
+  Divergence is a stated conditional hypothesis.  L612 neither proves nor
+  assumes that every positive orbit terminates.
+- **exceptional sets dropped from density arguments: cleared.**  Every
+  exceptional close pair remains in \(C_M(K)\), which is carried unchanged
+  into both the window inequality and the return-gap bound.  No onset is
+  inferred from the finite exception count.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers: not applicable.**
+  No shift conjugacy is used; the algebra is performed on positive integer
+  shortcut-\(T\) anchors.
+- **finite verification (~2^71) cited as more than base-case coverage: cleared.**
+  The card says explicitly that its finite evidence checks only algebraic and
+  combinatorial seams and proves neither ESS nor the divergent-orbit
+  quantifier.
+- **convergence of a relaxed or averaged system standing in for the actual orbit: not applicable.**
+  No relaxed dynamics is introduced.  The density limit follows from an exact
+  global pair budget on the stated anchor stream.
+- **Model-class transport instead of entailment: not applicable.**  No
+  axiom-system or certificate-class extension is classified by analogy.
+- **Uniformity over an infinite family asserted from finitely many instances: cleared.**
+  The proof treats symbolic \(W\), with \(B_W\) depending explicitly on \(W\),
+  and treats each fixed \(M\) separately.  The author evidence checks only
+  \(W\le4\), but the claim rests on the all-\(W\) exponent formulas and ESS,
+  not extrapolation from those samples.
+- **Consequence sentences are claim surfaces: refuted.**  At the largest
+  allowed \(\epsilon=1\), the card's own formula gives
+  \(K_\epsilon=2\), not \(1\).  Therefore
+  \[
+    N_1=\left\lceil2\bigl(q_M^2(B_1+B_2)+1\bigr)\right\rceil
+        >2\exp(6\cdot30^{15}),
+  \]
+  where
+  \(6\cdot30^{15}=86093442000000000000000\).
+  It cannot first bite near
+  \(\exp(4\cdot18^9)\), whose logarithmic exponent is only
+  \(793437161472\).  Moreover
+  \(C_M(1)=q_M^2B_1\), so the unqualified approximation by \(B_1\)
+  suppresses arbitrary \(M\)-dependence.
+- **Sequence quantifiers carry inventory bounds in the claim text: cleared.**
+  \(M\) is fixed before the density limit, every window start is quantified
+  after \(N_\epsilon\), and the return-gap limit is expressly conditional on
+  an infinite low-bank inventory.  The sparse-growing-block attack confirms
+  why swapping initial-prefix density for the stated uniform-window order
+  would be invalid.
+- **Reproducibility notes are claims: cleared.**  The frozen author driver
+  freshly printed all 12 named checks as passes, with 8,000 windows at each
+  \(W=1,\ldots,4\), full-subsum counts
+  \(5000,5000,1000,500\), and late-exception index 1000.  Its generated JSON
+  is byte-for-byte equal to the pinned `results.json`.
+- **Verdict words spelled in full: cleared.**  This report uses
+  `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: not applicable.**  The evidence
+  uses exact integers and `Fraction`; it has no capped bracket routine.
+- **A harness leg with no failing input is decoration: cleared.**  The
+  independent leg turns red on four named inputs: reversed carry, replacing
+  \(\lceil M/2\rceil\) by the floor, swapping uniform-window and prefix
+  quantifiers, and shrinking the \(\epsilon=1\) budget from \(B_2\) to
+  \(B_1\).  Every run still exercises
+  \(2^N-1,2^N-3,2^N-5\) for
+  \(N\in\{64,257,1024,2000\}\).
 
 ## L612 (c) Weakest steps
 
-Pending after L611.
+1. **Fixed-group ESS normalization and occurrence injection.**  After dividing
+   L580(b)'s \(2W+2\)-term bridge by
+   \(m_03^{D_0}\), the \(2W+1\) left variables are
+   \(x_*,x_i^+,x_i^-\).  Their exponent tuple is the image of
+   \(z=(d_0,\ldots,d_W,g_0,\ldots,g_{W-1})\in\mathbb Z^{2W+1}\).
+   The identities
+   \[
+   x_0^+=3^{-d_0},\quad
+   x_i^-/x_i^+=2^{g_i},\quad
+   x_{i+1}^+/x_i^-=(2/3)^{d_{i+1}},\quad
+   x_*/x_{W-1}^-=2^{d_W}
+   \]
+   give a left inverse, so the group has rank \(2W+1\) and distinct words
+   give distinct ESS tuples.  L580's proper-subsum nondegeneracy is equivalent
+   to ESS nondegeneracy by taking complements when the normalized-away term is
+   selected.  ESS therefore gives at most \(B_W\) words for each ordered
+   endpoint pair.  There are exactly \(q_M^2\) such pairs, and
+   word plus \(m_0\) fixes the source anchor; L29(i)'s distinctness allows one
+   occurrence.  The algebraic part survived direct re-derivation.
+2. **From the global budget to the uniform window modulus.**  In a partition
+   into \(\lceil N/(K+1)\rceil\) blocks, a block containing \(r_b\) low
+   anchors contributes all \(\binom{r_b}{2}\) of its pairs to the global
+   distance-\(\le K\) budget, and
+   \(r_b\le{\bf1}_{r_b>0}+\binom{r_b}{2}\).  Summing proves the displayed
+   window inequality.  For
+   \(K_\epsilon=\lceil2/\epsilon\rceil\),
+   \(1/(K_\epsilon+1)<\epsilon/2\); for
+   \(N\ge N_\epsilon\),
+   \((C_M(K_\epsilon)+1)/N\le\epsilon/2\).
+   Their sum is strictly below \(\epsilon\), uniformly in the start.
+   The proof and quantifier order are correct.  The card's subsequent claim
+   about the numerical scale is not: even \(\epsilon=1\) invokes \(B_2\).
+3. **Return gaps versus onset.**  Every consecutive low-bank return gap at
+   most \(K\) is one distinct globally counted low-low pair, so at most
+   \(C_M(K)\) occur.  Since \(C_M(K)\) is finite for each fixed \(K\), the
+   maximum \(K\) with \(C_M(K)\le\delta R\) tends to infinity.  This controls
+   a quantile but not the ordinal position of the last short gap: gaps of
+   length \(3\) repeated arbitrarily often and followed by one gap of length
+   \(1\) retain a one-exception budget.  Thus the negative onset cut is honest.
 
 ## L612 (d) Strongest attack
 
-Pending after L611.
+The strongest mathematical attacks on the theorem display failed.  The
+normalization has the right \(2W+1\) variables and rank, complement-side
+nondegeneracy is valid, \(q_M=\lceil M/2\rceil\) has no parity off-by-one,
+the block inequality is prefix-free, and the density quantifiers have the
+uniform order.  The return-gap argument controls a distribution and does not
+smuggle in an onset.
+
+The strongest card-surface attack succeeded.  The significance note derives
+the density-modulus scale from \(B_1\), but its own prescribed
+\(K_\epsilon=\lceil2/\epsilon\rceil\) never equals \(1\) on
+\(0<\epsilon\le1\).  At the first endpoint \(\epsilon=1\), it equals \(2\),
+so \(N_1\) contains \(B_2\) and has logarithmic scale exceeding
+\[
+ \log B_2=6\cdot30^{15}=86093442000000000000000,
+\]
+not
+\(\log B_1=4\cdot18^9=793437161472\).
+`harness/logs/l612_density_scale_finding.txt` reproduces this contradiction
+using exact integers.  This falsifies a consequence sentence in the pinned
+subject while leaving the displayed modulus formula intact.
+
+A second attack succeeds under the report contract: L580(b) is an
+out-of-batch, load-bearing premise whose live row does not meet part (e), and
+L611 is a batch-internal premise that does not pass this report as pinned.
+The survival of the particular bridge and \(B_W\) fragments does not turn
+either failed citation into a passing dependency.
+
+The structurally disjoint reproduction is `harness/verify_l612.py`, with exact
+commands in `harness/README.md`.  The author walks raw shortcut-\(T\) states,
+uses rational Gaussian rank elimination, and enumerates binary window masks.
+The verifier instead jumps by the closed anchor endpoint formula, certifies
+rank through a valuation left inverse, and enumerates low-position subsets by
+cardinality.  It printed 12/12 and `RESULT PASS` using only exact integers and
+`Fraction`: 48 boundary-family hops, 48 bridge prefixes, 24 rank-basis
+certificates, 131,064 packing cases, and 24 exact modulus checks.  Carry-sign,
+drop-ceiling, quantifier-swap, and shrink-modulus each printed 11/12,
+`RESULT FAIL`, and exited nonzero.
 
 ## L612 (e) Dependencies
 
-Pending after L611.
+The filing-time parent-ledger read and pin-to-live card comparisons are
+preserved in `harness/logs/live_dependency_check_l612.txt`.  The parent tip was
+`cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`; none of the L29, L379, L580,
+L611, or L612 cards differed from the frozen pin.
+
+L612 declares exactly `[L29, L379, L580, L611]`.
+
+- **L29(i): satisfied.**  Its pairwise-distinctness clause is consumed at the
+  one-visit occurrence injection, and its live ledger row meets the external
+  dependency threshold with no stale mark.
+- **L379: satisfied.**  Its positive shortcut-\(T\) anchor convention and
+  THEOREM U are consumed, and its live ledger row meets the threshold with no
+  stale mark.
+- **L580(b): failed.**  The bridge identity, nondegeneracy, ratio recovery, and
+  visit-once assembly are explicitly cited rather than reproved.  L580 is
+  outside this four-row batch and its live row is tier 0.  The contract says an
+  out-of-batch tier-0 load-bearing citation fails part (e) outright.  L580's
+  earlier refuted-as-stated adjudication left this particular mathematics
+  standing, but fragment survival is not the external dependency rule.
+- **L611: failed under the batch rule.**  Its coefficient-uniform ESS theorem
+  and \(B_W\) specialization are load-bearing.  A batch-internal citation
+  satisfies part (e) if and only if the cited row passes earlier in this
+  report.  L611 was verified before L612 but was filed
+  `refuted-as-stated`; therefore the edge is not satisfied.  The ESS theorem
+  and \(B_W\) fragment survived that source-fidelity refutation, but the pinned
+  L611 row did not pass.  A future repaired and independently passing L611
+  would change this reading; no such state existed at filing.
+
+L610 supplies positioning context only; L591 is explicitly disclaimed; L600
+is an obstruction-class comparison.  None is a hidden premise.  The published
+ESS source is literature carried through L611, not an additional ledger row.
+Thus part (e) fails independently at both L580 and L611.
 
 ## L612 Verdict
 
-Pending after L611.
+**refuted-as-stated**
+
+The full pinned subject falls independently on its false density-scale
+consequence and on two load-bearing dependency failures.  The fixed-span
+count, cumulative census, uniform upper-Banach-density-zero theorem with its
+actual \(B_{K_\epsilon}\) modulus, return-gap quantile, and no-onset cut
+survived the stated mathematical attacks conditional on repaired, passing
+L580(b) and L611 carriers.
 
 ## L613 (a) Restatement
 
@@ -594,11 +855,10 @@ Pending after L612.
 ## Batch ordering
 
 The binding order is L610, L611, L612, L613. L610 and L611 are filed in that
-order; both are `refuted-as-stated`. L612 is next, followed by L613. L612's
-L611 citation is batch-internal and satisfies part (e) if and only if L611
-passes this report. At the present filing it does not, so the cited pinned row
-cannot satisfy L612's dependency check unless a repaired L611 card is
-adjudicated through the commissioning chain before L612's verdict. L591 is
-outside this batch, so L610 cannot use the batch-internal rule for it.
+order, followed by L612; all three are `refuted-as-stated`. L613 remains last.
+L612's L611 citation is batch-internal and would satisfy part (e) only if L611
+passed earlier in this report; it did not. L580 is outside this batch, so
+L612 cannot use the batch-internal rule for it, just as L591 is outside the
+batch for L610. There are no citation cycles.
 
 ***

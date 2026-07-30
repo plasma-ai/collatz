@@ -4,12 +4,12 @@ desc: Current adjudication state and the next docket row.
 tags: []
 sources: []
 created: 2026-07-30T14:10:33Z
-updated: 2026-07-30T14:48:51Z
+updated: 2026-07-30T15:31:56Z
 ---
 
 # state
 
-L610 and L611 are filed `refuted-as-stated` in `REPORT.md` and
+L610, L611, and L612 are filed `refuted-as-stated` in `REPORT.md` and
 `memory/report.md`.
 
 L610's independent mathematics survives conditional on repaired
@@ -27,14 +27,26 @@ claims that the carrier gives the same nondegeneracy convention and that no
 hypothesis discrepancy remains. The source-page audit is
 `harness/logs/l611_source_fidelity.txt`.
 
-The preserved runnable harnesses are `harness/verify_l610.py` and
-`harness/verify_l611.py`; exact commands and named failing inputs are in
-`harness/README.md`, and all outputs are in `harness/logs/`.
+L612's fixed-span and cumulative census, correct uniform-density quantifier
+order, return-gap quantile, and no-onset cut survived mathematical attack
+conditional on repaired carriers. Its pinned card nevertheless falls on three
+independent audit surfaces:
 
-The remaining docket is L612, then L613. L612 is next. Its citation of L611
-cannot satisfy the batch-internal dependency rule against the currently filed
-pinned verdict unless a repaired L611 card is adjudicated through the
-commissioning chain; the L612 audit itself still proceeds in the mandated
-order.
+- the density-scale note uses \(B_1\), although the card's smallest allowed
+  \(\epsilon=1\) has \(K_\epsilon=2\) and its explicit modulus therefore
+  contains \(B_2\);
+- the load-bearing out-of-batch L580(b) citation fails the live external
+  dependency rule;
+- the load-bearing batch-internal L611 citation cannot pass because L611 was
+  filed `refuted-as-stated`.
+
+The preserved runnable harnesses are `harness/verify_l610.py`,
+`harness/verify_l611.py`, and `harness/verify_l612.py`; exact commands and
+named failing inputs are in `harness/README.md`, and all outputs are in
+`harness/logs/`.
+
+The remaining docket is L613 only. It is next and last. Its eulerian ceiling
+must be audited as a proved ceiling with the exact mechanism-class scope; a
+finding against it is fleet-critical and is radioed loudly the moment it lands.
 
 ***

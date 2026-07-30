@@ -4,7 +4,7 @@ desc: Current frozen-artifact isolation record, subscription state, and sealed-i
 tags: []
 sources: []
 created: 2026-07-30T13:26:24Z
-updated: 2026-07-30T14:48:51Z
+updated: 2026-07-30T15:31:56Z
 ---
 
 # isolation
@@ -39,20 +39,25 @@ updated: 2026-07-30T14:48:51Z
 
 ## Current checks
 
-- L611's final filing-time `git status` prints only this node's authorized
+- L612's final filing-time `git status` prints only this node's authorized
   `.fractal/main.collatz.g1.verify_supply_package/` report/memory,
   harness/log, README, and plan changes; no project path outside the seed is
   changed, and there is no `MERGE_HEAD` or conflict marker.
 - `git log --merges main.collatz.g1..HEAD` prints nothing.
 - `git merge-base HEAD main.collatz.g1` prints `4baa7f02…` (recorded
   above); `git rev-parse HEAD` prints
-  `6745f4ee6abf07d8bb302e314256cf758957002a`, the prior L610 report commit;
+  `14d23049655569aaf41e91195e9f6fd0b4c3aa7e`, the prior L611 report commit;
   the filing dependency read saw parent tip `cb89e6c3…`. The base is unmoved
   and nothing upstream entered the vehicle.
 - `git cat-file -e 837cce4d…` succeeds. L610's fresh archive is recorded in
   `harness/logs/frozen_listing.txt`. L611's separate archive contains its five
   claim/evidence files, the pinned ESS PDF, the library index, and the ledger;
-  its filing output is `harness/logs/filing_isolation_l611.txt`.
+  its filing output is `harness/logs/filing_isolation_l611.txt`. L612's fresh
+  claim/proof/evidence archive is listed in
+  `harness/logs/frozen_listing_l612.txt`, and its separately archived
+  L29/L379/L580/L611 premise trees are listed in
+  `harness/logs/frozen_l612_dependency_listing.txt`; the filing output is
+  `harness/logs/filing_isolation_l612.txt`.
 - `fractal radio subs --json` prints `[]`; no subscription exists.
 - The inbox remains sealed. Observed arrivals are UUIDs `9D82A4D4` and
   `2CA15BF1`, both from `main.collatz.g1` at priority 7. Neither subject is

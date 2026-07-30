@@ -1,6 +1,6 @@
-# L610--L611 independent verification harness
+# L610--L612 independent verification harness
 
-This harness audits the frozen L610 and L611 cards at commit
+This harness audits the frozen L610, L611, and L612 cards at commit
 `837cce4d04f7ea8f7e5a7578a0c5de1de2d27382`. It is
 standard-library-only.
 
@@ -157,3 +157,108 @@ python3 "$L611_EVID/main.py" \
 Both author computations use the pinned standard-library-only driver. Their
 finite output checks source identity and specialization seams, not the
 published theorems.
+
+## L612 low-low census and density-modulus audit
+
+The executed audit used a scratch-only virtual environment.  There are no
+third-party verdict-bearing dependencies; the environment inventory prints
+only the bundled `pip==25.3`:
+
+```sh
+L612_NODE=.fractal/main.collatz.g1.verify_supply_package
+python3 -m venv "$L612_NODE/tmp/venv_l612"
+"$L612_NODE/tmp/venv_l612/bin/python" --version
+"$L612_NODE/tmp/venv_l612/bin/python" -m pip freeze --all
+```
+
+The printed bootstrap and in-venv reproduction are preserved in
+`harness/logs/venv_bootstrap_l612.txt` and
+`harness/logs/venv_reproduction_l612.txt`.  The portable commands below use
+`python3` because the harness is standard-library-only; substituting the
+scratch venv's interpreter reproduces the filed logs exactly.
+
+The independent L612 leg is:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py \
+  --saturation-max-n 2000 --max-width 4 \
+  --max-window-n 14 --max-window-k 4 \
+  --max-block 10 --late-index 10000
+```
+
+Its named failing inputs are:
+
+```sh
+# Reverse every Mersenne-carry pair in the endpoint-only bridge.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py \
+  --saturation-max-n 2000 --max-width 4 \
+  --max-window-n 14 --max-window-k 4 \
+  --max-block 10 --late-index 10000 --mutation carry-sign
+
+# Replace ceil(M/2) by floor(M/2); M=1,3,17 are explicit witnesses.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py \
+  --saturation-max-n 2000 --max-width 4 \
+  --max-window-n 14 --max-window-k 4 \
+  --max-block 10 --late-index 10000 --mutation drop-ceiling
+
+# Swap uniform-window density for initial-prefix density.  The growing sparse
+# block family has prefix density zero and upper Banach density one.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py \
+  --saturation-max-n 2000 --max-width 4 \
+  --max-window-n 14 --max-window-k 4 \
+  --max-block 10 --late-index 10000 --mutation quantifier-swap
+
+# At epsilon=1, budget B_1 rather than the required C_M(2), which includes B_2.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py \
+  --saturation-max-n 2000 --max-width 4 \
+  --max-window-n 14 --max-window-k 4 \
+  --max-block 10 --late-index 10000 --mutation shrink-modulus
+```
+
+Every mutation still runs the standing saturation inventory
+`2^N-1, 2^N-3, 2^N-5` for
+`N in {64,257,1024,2000}`. Each must print `RESULT FAIL` and exit
+nonzero; a green result on any named mutation invalidates the leg.
+
+All decisions use exact Python `int` or `fractions.Fraction` arithmetic.
+The author discovers anchors by walking raw shortcut-`T` states, computes
+matrix rank by rational Gaussian elimination, and enumerates window words as
+bit masks. The disjoint verifier instead generates each anchor hop from the
+closed endpoint formula, certifies the rank-\(2W+1\) group through an explicit
+valuation left inverse, and enumerates low positions by cardinality with
+`itertools.combinations`. Thus the two routes do not share orbit-traversal,
+rank-elimination, or window-generation bug classes.
+
+Green in this audit means that the verifier's conclusions reproduce, including
+the card-note refutation: the pinned note puts the first density-modulus scale
+at \(\exp(4\cdot18^9)\), but the smallest allowed
+\(\epsilon=1\) has \(K_\epsilon=2\) and therefore uses \(B_2\), whose exact
+logarithmic exponent is \(6\cdot30^{15}=86093442000000000000000\).
+The theorem display itself survives this attack.
+
+## L612 author reproduction
+
+The frozen subject was extracted from the repository root by:
+
+```sh
+L612_FROZEN=.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612
+mkdir -p "$L612_FROZEN"
+git archive 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382 \
+  math/g1_tower/L612_low_low_hop_census math/lemmas.md \
+  | tar -x -C "$L612_FROZEN"
+```
+
+The author's full deterministic leg and byte comparison are:
+
+```sh
+L612_NODE=.fractal/main.collatz.g1.verify_supply_package
+L612_FROZEN="$L612_NODE/tmp/frozen_837cce4d_l612"
+L612_EVID="$L612_FROZEN/math/g1_tower/L612_low_low_hop_census/evidence"
+python3 "$L612_EVID/main.py" \
+  --root "$L612_FROZEN" \
+  --output "$L612_NODE/tmp/author_l612_results.json"
+cmp "$L612_NODE/tmp/author_l612_results.json" "$L612_EVID/results.json"
+```
+
+The finite author run checks algebraic and combinatorial seams; it does not
+prove ESS or the divergent-orbit quantifier.

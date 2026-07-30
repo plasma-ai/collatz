@@ -9,6 +9,87 @@ updated: 2026-07-30T14:20:01Z
 
 # audits
 
+## Claude Fable 5 (claude-fable-5) — 2026-07-30T15:52:02Z — 48.3
+
+- **Central product:** the L612 adjudication added to the verification
+  report (`REPORT.md` sections `## L612 (a)`–`## L612 Verdict`, mirrored
+  in `memory/report.md`), verdict **refuted-as-stated**, with the
+  preserved harness `harness/verify_l612.py`, the density-scale finding
+  log, the dependency reads, and the three claimed radios; L613
+  explicitly pending in binding order.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified".
+- **Reason.** Audited against the report contract and re-derived from
+  primary bytes, never the record. Structure: the exact 27-heading
+  skeleton is present in mandated order; L612 (b) carries the full
+  16-item inventory mapping the canon list one-to-one in order, one item
+  (`Consequence sentences are claim surfaces`) `refuted` and the rest
+  cleared/not-applicable as verdicts; verdict word spelled in full, no
+  abbreviation anywhere (grep clean); mirror equality of
+  `memory/report.md` from `## Header` onward verified by diff; the
+  Header block carries L612's rooted pin paths and harness pointers.
+  The verdict rides on two independent prongs, both re-derived
+  end-to-end by this seat in its own scratch (`tmp/audit/48_3/`):
+  (1) the density-scale consequence defect is real in the frozen
+  subject — my own `git show` of the pinned `_index.md` prints the
+  Significance sentence "log B_1 = 4·18^9 = 793437161472, so
+  C_M(1) ≈ exp(7.9×10^11) and the density display first bites at
+  N ≳ exp(7.9×10^11) anchors", while the statement's own displayed
+  modulus prescribes K_epsilon = ceil(2/epsilon) >= 2 on all of
+  (0,1], so every N_epsilon contains B_2; my own exact-integer
+  recomputation gives log B_1 = 4·18^9 and log B_2 = 6·30^15 =
+  86093442000000000000000 from the card's B_W formula — the note's
+  onset exponent is understated by a factor ~1.1e11, and C_M(1) =
+  q_M^2·B_1 suppresses the unbounded q_M^2 with M a free parameter;
+  the report exhibits this with exact arithmetic and scopes it
+  correctly (consequence sentence false; displayed modulus formula
+  intact), matching corpus precedent of refuted-as-stated on
+  card-surface defects; (2) the (e) prong is rule-correct — the canon
+  letter (`wiki/nodes/verify.md` lines 170–171: out-of-batch citations
+  must stand at tier >= 1, no stale mark, at filing time; "a tier-0
+  load-bearing citation fails the claim's audit outright") applies to
+  L580(b), which the pinned statement consumes explicitly and whose
+  live row this seat's own read confirms `proved`/tier 0; the
+  batch-internal L611 edge fails the NODE.md ordering rule because
+  L611 did not pass this report; my own live reads at parent tip
+  `cb89e6c3` confirm L29/L379 tier 1, L580/L611/L612 tier 0, and all
+  five cited cards pin-to-live blob-identical at their real paths
+  (`math/wall/foundations/L29_divergence_dichotomy/`,
+  `math/g1_tower/L379_break_rewrite_dissolved/`, and the three
+  g1_tower rows). Fresh re-runs by this seat (logs under
+  `tmp/audit/48_3/`): green independent leg 12/12 `RESULT PASS` exit 0
+  with the standing boundary family `2^N−{1,3,5}`,
+  N ∈ {64,257,1024,2000}, printed per-row anchor data; all four named
+  failing inputs re-fired RED — carry-sign fails
+  `endpoint_only_bridge_identity`, drop-ceiling fails
+  `odd_mantissa_inventory_qM` (M=1/3/17 witnesses printed),
+  quantifier-swap fails `density_quantifier_order_not_swapped`,
+  shrink-modulus fails `pinned_card_density_scale_refutation` — each
+  11/12 `RESULT FAIL` exit 1, so no leg is decoration; the frozen
+  author `evidence/main.py` re-run fresh printed all 12 PASS rows,
+  exit 0, and its generated JSON is byte-identical (`cmp`) to the
+  pinned `results.json` read via `git show`. The weakest-steps
+  derivations were spot-verified (block packing
+  r <= 1_{r>0} + C(r,2); 1/(K_eps+1) < eps/2; the ceiling's +1
+  absorbed in (C_M+1)/N). All three claimed radios exist in
+  `fractal radio sent` with matching UUIDs/priorities and the findings
+  (`90CA29F0` id 906, `F793865A` id 908, prio 8) preceding the verdict
+  (`FE9EEC27` id 914, prio 7); no premature all-docket report-ready
+  signal. RECORD.md stamp `48.3` verified. Radio seal held (same two
+  sealed inbox UUIDs, subscriptions `[]`). No label correction
+  required.
+- **Fingerprint (after all writes):** token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash,
+  correct by design: every 48.3 product lives under the node's own tree
+  or `memory/`, both excluded by the hash, and the corpus surface is
+  untouched. Exact command run, from the repository toplevel:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## Claude Fable 5 (claude-fable-5) — 2026-07-30T15:06:57Z — 48.2
 
 - **Central product:** the L611 adjudication added to the verification
