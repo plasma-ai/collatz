@@ -744,3 +744,231 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.9 — the L328 wall (C2 + NEW-3) and the verified selector arc
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Thu Jul 30 17:22:21 UTC 2026. **Iteration:** 2.9.
+
+**Central claim audited:** the iteration's lead finding — C2 + NEW-3,
+the L328 wall: no argument whose Diophantine input is L328's effective
+measure (or anything it dominates) together with ANY finite certified
+prefix of log_2 3's continued fraction can prove DE(b), witnessed by
+beta_n = [certified prefix; 2,2,2,...] — beta_n satisfies L328's own
+inequality STRICTLY more strongly than log_2 3 does (all digits <= 55
+for n <= 120, so |beta − p/q| > 1/(57 q^2) > 1/(360 q^{143/10})),
+agrees with log_2 3 on every certified digit, confines its
+W1-admissible depths to the prefix (the 2-tail forces
+N_r = p_{r−1} − p_r − 21 < 0), and has an explicit finite killing
+level (j*(10) = 950) beyond which every depth fails (W) while (G)
+holds and Cond_3 fails — exactly the levels the selector exists for.
+Audited beside it: the surviving selector arc the wall reframes (C1
+adjacent-depth window, C4 H4-deletion, C5–C7 renewal ladder, NEW-1/2/4,
+RESOLVE's (S2) leg) and rider R1's j = 8 closure (C3).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_29/audit_c2_wall.py` — SIXTH methodologically
+distinct implementation: own convergent recursion, own W/G transcribed
+live from `selector_theorem.md:82–95` this step, 9^{m−2} materialised
+exactly, no floats): ALL CHECKS PASSED, printed output read — the
+ten-digit cylinder proved by two exact big-int power comparisons
+(2^24727 > 3^15601, 2^25781 < 3^16266); admissible depths in 3..948
+exactly {6, 8} with N_6 = 212, N_8 = 21544 (matching all five prior
+implementations); W2's exact flip at r = 8 between j = 949 (pass) and
+j = 950 (fail) and NO depth passing at 950; (G) holding at 950 for
+both depths (the death is W, never G); Cond_3's first disjunct failing
+identically on the tail (q_j − 3q_{j−1} = q_{j−2} − q_{j−1} < 0); the
+L328 interface dominated with margin (q_{k+1} <= 25 q_k, exact
+10th-power rows). Planted control (window widened one 9-step) exits 1.
+(b) Hand re-derivations this seat: the (W)-to-W1 algebra
+2(p'−p) − (p'+p−2) − 23 = p' − 3p − 21 (transcription verbatim-faithful
+— no straw man); the 2-tail kill; the Cond_3 tail identity; the
+badly-approximable domination; NEW-3's finite-prefix generalization
+(finitely many admissible depths, each with fixed (W)-LHS, against a
+strictly increasing unbounded RHS — a monotonicity argument, sound).
+(c) Record integrity: all three records current (`2.9` first lines);
+CONVERGENCE.md stamp claude-opus-5 matches the deployed 04-CONVERGE
+pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE; RESOLVE
+archived the 2.8 leftover before writing; ATTACK's activity row
+carries no model column (recorded operator gap — CONVERGE flagged it;
+$28.40, 110 min, inside the plan's band, novelty alarm not fired).
+
+**Adjudication of the one recorded disagreement (C1's seam-range
+step):** RESOLVE's reading ADOPTED. The printed chain needs
+p_j < alpha*q_j + (2 − alpha) with 2 − alpha ≈ 0.415; the classical
+bracket |q_j alpha − p_j| < 1/q_{j+1} <= 1/5 (j >= 2) supplies it
+amply, and "the standard convergent error" reads as that bracket —
+the chain is sound as written; CONVERGE priced the error at the loose
+|theta| < 1 form. Repair executed at filing: one display line naming
+the 1/5 bracket (no (S2) dependency added). No verdict changes.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's 7/7
+HELD (its C4 walk includes exhaustive shape-uniqueness enumeration and
+the (13,15) exception recomputed from the corpus A-rule; its C3
+verification includes a fully independent reimplementation with the
+floor-rule word construction); RESOLVE's spot-check of C4 (PASS), its
+(S2) exact leg (11/11 rows, both controls flip, constants confirming
+s1_size_lemma's Step 7 — honestly labelled NOT novel), and its
+EDIT_MANIFEST. The four breakthrough flags stand as ranked: (1) the
+wall, method-independent; (2) H4 deleted from a tracked hypothesis
+set; (3) the binding constraint moved to (G) with the ceiling shown
+intrinsic (~0.83 exponent slack read on the live page); (4) DE(b)
+DECIDED on j = 8..117 (all 68 Cond_3-failing levels certified) with
+the residue sharpened to 1-heavy runs vs the log_2 q ceiling.
+
+**Also of record:** DE as posed is NOT proved — the done-condition
+lands on its OR branch (exact obstruction filed with witness; partials
+graded honestly); NEW-1/3/4 are single-mind material fenced
+not-to-be-composed-on until pool #5's lot returns; the (S2)
+self-containment gap is closed by RESOLVE's displayed leg; DE(c)
+beyond m = 2 stays open (41/62 short tails coprime — failure of the
+sufficient test is not a shared factor). RESOLVE's p8 root radio
+(28197948) carried the win-shaped signal with tier honesty — correct
+per the fleet term.
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 89b835b8 — the REVIEW
+filing commit, made before this token so pool #5's freeze pins
+committed bytes — leaving no uncommitted claim-bearing diff), from the
+worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 2.10 — the demand-set theorem (HR ∧ WR ∧ CP) and the ladder-growth reframing
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** 2026-07-30T21:01:56Z (`date -u`). **Iteration:** 2.10.
+
+**Central claim audited:** the corrected demand-set package for door
+bar 4 — the pose's OR branch fired: (claim 1) the 2.9 arithmetic-average
+residue characterization is REFUTED by the exact periodic word
+(2,2,1,2,1,2,1) (average 11/7 > 3/2, transfer trace 127, det −1,
+f(2^7) = 127 > 0 so the Perron root is strictly below 2^7 — fails (G));
+(claim 2) the corrected exact three-clause demand HR ∧ WR ∧ CP with
+exact constants (the heavy-run recurrence, the all-1 Fibonacci ceiling
+F_{t+1}q_h + F_t q_{h−1} > 2^{t+2}, coefficient 1/log_2(2/φ) exact);
+(claim 3) the finite full-availability certificate — every level
+8 ≤ j ≤ 117 has a common (W)/(G)/conductor-coprime depth (the new CP
+leg via H_d = gcd(2^d−1,3^d−1) and the cross-powering identity (9));
+(claim 4) the clause reconciliation — the 2-bar self-repairs (G)
+forever and dies through (W) expiration (beta_10 at j = 950), while
+1-heavy runs die through (G); (claim 5) the consecutive-semiconvergent
+demand-shrink is DEAD (no new W1-active depth on digits 1–2; the
+sign-uniform outer extension refuted by the (11,7) twin cell,
+Δ = −139, carrying the realized 3n−1 seven-cycle of 17). On top:
+CONVERGE's lead finding — the residue is a ladder-GROWTH demand
+((A″): HR(j) ⟺ q_j·2^{r_j−1} > 2^j; one horn of a disjunction; the
+target object is liminf(log₂q_j − j), Lévy growth, not run length) —
+and RESOLVE's norm-bound theorem (λ(M(w)) ≤ (1+√2)^a φ^{t−a};
+φ(1+√2) < 4; density ≤ 1/2 fails (G) at every word length; crossover
+density certified in (σ*, 7/13], σ* ∈ (0.5296, 0.5297)).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_210/review_audit.py` — SEVENTH methodologically
+distinct implementation: CF of log₂3 certified by directed-rounding
+repeated squaring at scale 2^4200, 1300 certified binary digits, no
+series and no library log — distinct from the attack's Fraction-atanh,
+its independent 1000-term audit, CONVERGE's decimal.ln, RESOLVE's
+scaled-integer atanh, and both 2.9 engines; predicates transcribed
+live this seat from `selector_theorem.md:50-100`): **33/33 checks
+PASS, printed output read, exit 0; planted control (tampered payload
+digit) exits 1 with 2 named FAILs.** Highlights: 120 CF digits ==
+attack payload; 68 Cond_3-failing levels; (A″) ⟺ raw (G) at all 110
+levels; W&G&coprime witness at every level with max chosen determinant
+667 (the attack's number, reproduced by my own smallest-determinant
+search); the identity-(9) method == direct big-int gcd on all 45 pairs
+3 ≤ r < j ≤ 12 including the (4,11) → 23 fixture; beta_10 first dead
+level 950 with G(8) alive and W(8) dead there and Cond_3's first
+disjunct firing on the whole tail; the r = 6 object-dependence
+(W(6,14) alive by one bit, W(6,15) dead — RESOLVE's correction 4);
+T_1(8) = 37 exactly with the t = 38 witness value (RESOLVE's
+correction 3); zero survivors at 2-density ≤ 1/2 through t = 18;
+(13,7) survivors exactly the 13 rotations of 2^7 1^6 (RESOLVE's
+correction 2); (18,11) zero failures — band at 18 is {10} (RESOLVE's
+correction 1); σ* certified in (0.5296, 0.5297) by my own
+joint-squaring log brackets; the norm bound word-by-word at t ≤ 12;
+the twin 17-orbit rebuilt (valuations (1,1,1,2,1,1,4), ρ = 2363 =
+17·139, (3^7−2^11)·17 = ρ); (11,7) = (p_3+p_2, q_3+q_2) at a_4 = 2.
+(b) Hand re-derivations this seat: the norm-bound proof whole
+(symmetric transfer matrices so spectral norm = spectral radius —
+eigenvalues (1±√5)/2 and 1±√2; submultiplicativity; the integer
+certificate √2+√5+√10 < 7 ⟺ φ(1+√2) < 4; a ≤ t/2 ⟹ λ < 2^t);
+the (A″) algebra (q_j > 2^{m+1} at the largest active depth, (G)
+monotone in r); the cross-powering identity (9) (prime power ℓ^k
+dividing D_r and D_j forces 2^d ≡ 1 and 3^d ≡ 1 mod ℓ^k at the
+determinant d, so gcd | H_d — my derivation, then machine-validated);
+claim 1's trace/det arithmetic (97·30 − 41·71 = −1; f(128) = 127).
+(c) Record integrity: all three records current (`2.10` first lines);
+CONVERGENCE.md stamp claude-opus-5 matches the deployed 04-CONVERGE
+pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE; both
+detached seats archived the 2.9 leftovers before writing; ATTACK's
+activity row $13.10/44 min — the plan's sub-$15 novelty alarm FIRED
+and was DISCHARGED by CONVERGE's rename/anchor test with the right
+answer (heavy 2.9-architecture reuse, genuinely new: the CP leg, the
+exact HR constants, the average refutation, the semiconvergent
+verdict; 950 inherited from 2.9 — the one thing SUMMARY.md omitted).
+RESOLVE's engine-2 digest addendum (57b26076… final bytes) is
+consistent as it sits.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's five
+HELD verdicts (its own engine + exact power-comparison CF
+certification through i = 13) and its dossier_check NOT-VERIFIED
+(path assumption; RESOLVE closed it with a digest-proven staged copy,
+14/14 + control); RESOLVE's four exact-witness corrections to
+CONVERGE's new-work numbers — ALL FOUR independently confirmed by my
+engine ([R4e], [R4f], [R5b/c], [R3e]) — plus its two display notes;
+the digest adjudication (66e943b5… is the staged engine; MANIFEST
+item 6's 97b08d7c… matches nothing — dropped at filing). The one
+chain disagreement of record ((D)'s weight framing) was settled
+between the seats and the manifest carries the agreed form.
+
+**Also of record:** pool #4 COMPLETED mid-iteration (radio 1BCF2415):
+L575/L573/L574/L618 refuted-as-stated, L619 refutation-failed, M21-X
+refuted-as-stated on exit contract with the math surviving — verdicts
+on the steward branch, UNMERGED (completion-only rule; the captain's
+merge-up hold 071D1582 binds the standings); intake = 2.11 after the
+completion merge at MANAGE. Nothing in this iteration's chain leans
+on those four rows (fence receipt verified). The frontier collision
+CONVERGE named (CP's asymptotic form needs effective
+gcd(2^d−1,3^d−1) — exactly the ineffective BCZ frontier) files as a
+door fence line. The scout survey re-aim (Lévy growth, not run
+length) is MANAGE's steer note.
+
+**Fingerprint addendum (computed after all writes; recorded at the
+2.10 MANAGE seat — the REVIEW session ended at its step boundary after
+the filings, before the token landed; the claim-bearing surface was
+then committed unchanged at f5846e4a, the REVIEW filing commit, so
+pool #6's freeze pins committed bytes):**
+`9f9065e0f866fdd04914afc2f5b2e77abccc6e72` — the non-empty residue is
+exactly the pre-existing runtime-regenerated evidence-output diffs in
+the L527/L528 commons (present since this iteration's start, outside
+this node's filing surface), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate-battery note of record: the final battery run reached the
+evidence-leg tail with every gate green (ledger, wiki update+lint ×3,
+ledger --check, reflint, display-gate — `set -e` ordering proves it);
+the run was cut by the session boundary mid-way through OTHER areas'
+merged evidence legs. The two regenerate-on-demand output trees it
+re-created were removed before the filing commit per the standing
+rule.

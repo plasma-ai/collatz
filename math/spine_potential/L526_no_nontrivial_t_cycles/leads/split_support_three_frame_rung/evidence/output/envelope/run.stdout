@@ -1,0 +1,1 @@
+{"CondPlus_all": true, "base_total": 979308, "base_valid_counts": [168555, 810753], "cf_prefix_verified": true, "constant_checks": {"H1": {"148*412": 60976, "3^15": 14348907, "holds": true}, "H2": {"3^16": 43046721, "596*116*412": 28484032, "holds": true}}, "corridor_failure_levels": [12, 13, 15, 18, 19], "levels": [7, 20]}

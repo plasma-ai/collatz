@@ -6,8 +6,11 @@ desc: |
   for every ordered mantissa pair, at most B_W depths land on it after W
   hops, with no divergence hypothesis at all — which upgrades to an
   explicit square-root bank-record law uniform in window position, and
-  which is SHARP: no multiplicity bound can force a faster rate. Prices
-  the census currency for the rank-1 door's supply lane. Map: T.
+  which is SHARP: the finite Eulerian word saturates the pigeonhole, so
+  no multiplicity bound can force a faster window rate (onset/rarity
+  scoped to the finite extremal object). Stated conditional on the
+  L580(b)/L611/L612 carriers as repaired. Prices the census currency
+  for the rank-1 door's supply lane. Map: T.
 tags: []
 sources: []
 id: L613
@@ -17,6 +20,15 @@ statement: |
   `d = v_2(x+1) >= 1`, odd mantissa `m`; consecutive anchors hop by
   THEOREM U) and L580(b)'s `W`-hop endpoint-only bridge identity. Put
   `B_W = exp((6(2W+1))^(3(2W+1)) * (2W+2))` as on L612; `B_1 = exp(4*18^9)`.
+
+  Every count below is stated as an explicit conditional on three cited
+  carriers, read live at their rows (each tier 0), never a silent
+  citation: L580(b)'s endpoint-only bridge identity (cited, never
+  re-proved here), L611's coefficient-uniform ESS count with its `B_W`
+  specialization (as repaired on that row), and L612's fixed-group
+  normalization, rank, nondegeneracy transfer, and visit-once assembly
+  (as repaired on that row). Conditional on those carriers and nothing
+  stronger:
 
   (a) THE ORBIT-FREE WORD COUNT (no divergence, no orbit hypothesis, no
   bank bound). For every `W >= 1` and EVERY ordered pair `(a,b)` of odd
@@ -76,13 +88,27 @@ statement: |
   `B`: every vertex has in-degree = out-degree = `D B` and the graph is
   connected). Hence NO argument whose only input is "each ordered mantissa
   pair recurs at most `B_1` times" can force a bank record growing faster
-  than `2*sqrt(N/B_1)`; and since the extremal word may be rotated freely,
-  none can produce an onset index or force any mantissa to be rare.
+  than `2*sqrt(N/B_1)`. The onset/rarity half of the ceiling is scoped to
+  the FINITE EXTREMAL OBJECT: the finite word may be rotated freely, so
+  within it the pair-multiplicity hypothesis pins no ordinal position, and
+  its symbol multiplicities may be taken equal, so within it the
+  hypothesis forces no symbol to be rare. No infinite-sequence onset or
+  rarity no-go is asserted: no infinite word over `D` symbols obeys a
+  finite global cap on every ordered pair (some pair type recurs
+  infinitely often), so the rotated finite word is not a model of an
+  infinite-sequence premise, and the infinite-sequence versions are not
+  claimed here.
 
   (f) THE PRICE, STATED LOUD. `log B_1 = 4*18^9 = 793437161472`, so
   `log_2 B_1 = 1.144688e12`. Display (d) forces a mantissa exceeding `M`
-  only once `log_2 N >= log_2 B_1 + 2*log_2((M+1)/2)`. Across the whole
-  inventory `M in {3, 31, 10^3, 10^6, 10^12}` all five thresholds agree to
+  exactly when `ceil(sqrt(N/B_1)) >= floor((M+1)/2) + 1`, equivalently
+  `N/B_1 > floor((M+1)/2)^2`, i.e.
+  `log_2 N > log_2 B_1 + 2*log_2 floor((M+1)/2)`: for odd `M` this is
+  the threshold `N/B_1 > ((M+1)/2)^2` (the equality point is
+  unattainable, `B_1` being irrational), while for even `M = 2h` the
+  exact condition is `N/B_1 > h^2` — strictly below `((M+1)/2)^2`, which
+  is sufficient but not necessary there. Across the whole inventory
+  `M in {3, 31, 10^3, 10^6, 10^12}` all five thresholds agree to
   six significant figures. This currency charges one astronomical entry fee
   and then scales in the bank almost for free.
 
@@ -198,10 +224,13 @@ coset cost, a cylinder-equidistribution claim, or a corridor allowance.
 
 L611 supplies the ESS theorem and its coefficient-uniformity; L612 supplies
 the normalization, the fixed rank-`2W+1` group, the nondegeneracy transfer
-and the visit-once assembly. Both are tier 0 and both await independent
-fresh-context audit; nothing here stands higher. L580's import scope stays
+and the visit-once assembly. Both edges, with L580(b)'s bridge identity,
+are explicit conditionals of the statement, never silent citations: all
+three carriers are tier 0, read live at their rows and consumed as
+repaired there; nothing here stands higher. L580's import scope stays
 as its card states it — qualitative, ineffective finiteness — and no count
-clause is taken from it. Where L591's card is used as a discipline model
+clause is taken from it; the bridge identity alone is the cited
+mathematics. Where L591's card is used as a discipline model
 upstream, its refuted-as-stated adjudication rides that citation.
 
 ## Novelty embargo
@@ -223,16 +252,63 @@ python3 math/g1_tower/L613_pair_uniform_census_rate/evidence/main.py \
 
 ## Current standing
 
-Proved, tier 0 — author-recorded, standing on two tier-0 rows that are
-themselves at candidate-proof rung. The finite seams are checked; the
-imported theorem is consumed as published.
+Proved as repaired, tier 0 — the statement above is the repaired
+statement; the refuted verdict attaches to the pre-repair statement only.
+The pooled dependency-ordered docket pass of record (freeze pin
+837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+accepted by the commissioning front, on four surfaces, each repaired per
+the quoted shape. (1) Clause (f)'s even-`M` threshold, quoted: "The
+record display in (d) exceeds M exactly when 2⌈√(N/B_1)⌉−1 > 2h,
+equivalently √(N/B_1) > h", so the printed threshold "is exact for odd M
+(up to the immaterial unattainable equality) but only sufficient for
+even M; 'only once' and 'i.e. as soon as' are false" — clause (f) and
+the proof now state the exact `N/B_1 > floor((M+1)/2)^2` condition.
+(2) The Eulerian scope, quoted: "rotation of the finite word is not
+itself a model of the infinite-sequence premise and does not prove the
+stated onset and rarity conclusions" — (e)'s onset/rarity half is now
+scoped to the finite extremal object, at exactly the strength the pass
+left standing; the proof's `W = 1` specialization also carries the
+pass's named missing move, quoted: "apply the W=1 bound to the first
+N+1 anchors inside the stated N+W window". (3) The evidence notes,
+quoted: "Fresh output contains fourteen, not thirteen, PASS rows, and
+the driver is not wholly exact: its price leg uses binary floating
+math.log(2) and math.log2" — the note now says fourteen and names the
+float-priced display, the decimal statement carried by the
+rational-enclosure keeper leg; and the decorative
+`Cp_vertical_family_low_landings_are_few` check, which "still passes
+when every sampled depth is declared a low landing", now gates the
+realized count itself, so an all-depths-low input fails. (4) The
+L580(b)/L611/L612 edges are restated as explicit conditionals of the
+statement. The pass's surviving list, quoted: "Conditional on repaired,
+passing L580(b), L611, and L612 carriers, the orbit-free pair count,
+vertical-family bound, orbit census, diversity inequality,
+window-record law, finite Eulerian sharpness construction, and
+square-root ceiling survived the strongest attacks. The no-go's stated
+restriction to pair-multiplicity currency also survived; no ceiling on
+richer mechanisms was claimed." The pass's keeper harness is adopted
+under `evidence/verify/` (structurally disjoint: FKM Lyndon
+concatenation, valuation left-inverse rank, algebraic anchor
+generation, rational log-2 enclosure, fresh-symbol infinite extensions;
+six named failing inputs). The row stays proved, tier 0, as repaired;
+the pooled post-repair re-verification (docket #7: L610–L613 with
+L591's repaired clauses) is the named next gate. Statement-fidelity
+pass run: every quantifier, hypothesis, and constant in the repaired
+statement traced to its proof or evidence line; no orphan claims.
 
 ## Roadmap
 
 - [x] Orbit-freeness and bank-freeness of the count, the place where
   divergence actually enters, the diversity pigeonhole, the record law,
   the sharpness construction, and the price display.
-- [ ] Independent fresh-context verification, jointly with L611/L612.
+- [x] Statement repair per the pooled docket verdict (owner's pen): the
+  exact even-`M` threshold in (f); (e)'s onset/rarity half scoped to
+  the finite extremal object; the evidence notes corrected (fourteen
+  checks, float-priced display named) and the vertical-family check
+  given a genuine gate; the three carrier edges restated as explicit
+  conditionals; the pass's keeper harness adopted under
+  evidence/verify/.
+- [ ] The pooled post-repair re-verification of the repaired row,
+  jointly with L611/L612.
 - [ ] The frequency law for single-sided low landings, which this row
   shows the census cannot supply; the whole display currency is closed by
   [[g1_tower/L614_supply_side_positional_saturation/_index|L614]] — the
@@ -240,6 +316,8 @@ imported theorem is consumed as published.
 
 **Next:**
 
-1. Audit jointly with L611/L612 — this row is worthless if either fails.
+1. The re-verification pass on the repaired row (pooled with the
+   docket's repaired rows: L610, L611, L612, and L591's repaired
+   clauses) — this row is worthless if L611 or L612 fails.
 2. Take (e) to the door as a currency price, and look for the frequency law
    in a currency that is not a multiplicity bound.

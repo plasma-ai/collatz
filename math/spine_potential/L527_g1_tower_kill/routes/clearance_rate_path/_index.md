@@ -92,7 +92,15 @@ front's kill as its first gap in chain order is accepted as accurate.
    live; conditional on the cited Evertse import, ineffective): no
    bounded-mantissa anchor tail WITH NO GAP HYPOTHESIS, and bounded-bank
    returns within any fixed hop count die out — F-1's surviving complement
-   narrows to the unbounded bank, one branch. The composed price display
+   narrows to the unbounded bank, one branch; and the staged fragment
+   candidate beyond it: the smooth-support exclusion
+   ([[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/_index|L580's
+   ladder]], tier 0, conditional on the same Evertse import) — only
+   finitely many consecutive `P`-smooth hops for every finite prime set
+   `P`, so the unbounded bank must carry unbounded prime support
+   (smooth anchors at density ≤ 1/2 for every bar; infinitely many
+   fresh-prime hops), narrowing F-2's surviving complement in the same
+   direction. The composed price display
    over any pd stretch is now exact (the rank-1 door's price displays):
    `S_a − S_b − 3(M_b − M_a) = c·A + 5E − 3ε` with `0 < ε < log2(H+1)`
    (`H` the all-anchor hop count — never the pd-interval count),
@@ -129,10 +137,32 @@ front's kill as its first gap in chain order is accepted as accurate.
    `J`/over-depth currency is likewise closed, by the auto-funding wall
    extension (the door's wall-extension block: the pd-block chain
    identity makes `ΣJ` the record-drop account ÷ 5, which the
-   Archimedean cap supplies free), and the surviving injection site
-   sharpens to the `J > 0` event's 2-adic coset cost
-   ([[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|the
-   dictionary lead]]'s successor re-aim). After link
+   Archimedean cap supplies free), and the `J > 0` event's 2-adic coset
+   cost — the dictionary lead's successor re-aim — is PRICED CLOSED
+   (both records on the rank-1 door): the event is positional
+   (`pd(r+t) ⟺ t ≤ J`; zero coset codimension beyond the word cylinder,
+   with near-critical staircase witnesses at `maxJ = 77` and
+   near-neutral cost in every local currency), and the one C6-clean
+   sequence-level currency it yields — first-occurrence prime support
+   of the forced stream — is a true demand-side theorem (the
+   smooth-support exclusion on
+   [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/_index|L580's
+   ladder]], strictly strengthening L580(a); H2-overlap, opens nothing
+   per bar clause 2) whose rate is class-slack against its own
+   accounting envelope (demand `Θ(log N)` at constant `1/(2·18^9)` vs
+   an envelope floored at `Ω(N)`; no `ΣJ` multiplication — within-block
+   mantissas `3^t m_r` are one tuple's splittings). The S-unit
+   injection's kill-side reopening is exactly: a density-form
+   primitive-divisor law on the forced stream (`s_N = Ω(N^δ)`; the
+   strict per-event form is dead in vivo — recharge runs to 13 on the
+   forced substream), which solution counting cannot supply (ESS is
+   exponential in rank), or a distinct-prime cap `s_N ≤ c·ln N`,
+   `c < 1/(2·18^9)`, opposite in direction to the exclusion itself. The
+   tight face (`g = 1`) collapses to a three-term form with
+   `Λ = log(1 + 1/(3^d m))`, so linear-forms effectivity prices depth
+   in mantissa height — the bank currency again (route-class judgment:
+   THEOREM U's arithmetic content measures one quantity; two proved
+   instances on the door's obstruction record). After link
    4 and its fragments the surviving face is pinned tighter: the unbounded
    mantissa bank — concretely, low-bank pd anchors recurring only as
    SINGLE-SIDED returns (one endpoint low) or at hop distances tending to
@@ -173,7 +203,20 @@ front's kill as its first gap in chain order is accepted as accurate.
    word has non-terminating 2-adic seed —
    [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]],
    the second-map seed of record: it removes the block/window/ledger
-   machinery and names the one non-positional input). This is still a
+   machinery and names the one non-positional input). NEWEST CLOSURE,
+   the grammar column: the CG threshold collapse (the rank-1 door's
+   collapse block) proves the clearance grammar carries ZERO demand
+   beyond its threshold quantifier — `CG(V) ⟺ Q_n > V`
+   eventually-always; every other grammar clause is an unconditional
+   theorem of every positive orbit — so g1's demand law cannot be
+   sourced from grammar SHAPE at all, only from the quantifier; and
+   the quantifier's finite slices are walled or realizable except at
+   exactly one localized link
+   ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
+   [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]],
+   [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]])
+   — the demand load this map shares with the tape map now sits on
+   that pivot. This is still a
    cross-hop, pd-history-conditional covariance object (what the L34
    ghost lacks and any candidate must consume: carry sign, LOCK
    divisibility, coset representatives, bound ACROSS hops conditional on
@@ -185,8 +228,13 @@ front's kill as its first gap in chain order is accepted as accurate.
    `gcd(m, m') | 2^g − 1` in its GLOBAL form (local conditioning is
    vacuous where it matters: every `g = 1` hop is coprime, and both
    closure witness families sit entirely at `g = 1` — the door's
-   repaired clause 1); (4) the S-unit bridge (L580, source-repair noted
-   on its card) — and the burst localization on the `g ≡ 1` face. The
+   repaired clause 1); (4) the S-unit bridge (L580) — whose
+   globally-additive-currency face is now dead for the kill (the
+   rate-class slack record above); what survives of (4) is its
+   equidistribution-gap use (L595's pair-max lane, unchanged) and the
+   effective tight-face spin-off (claim-sized spawn material, gated on
+   L591's docket standing) — and the burst localization on the
+   `g ≡ 1` face. The
    sparse-recurrence extension of L579 is CLOSED as a construction step:
    every reachable form of the reset-toll instrument reduces to L577(C)
    summed, identity up to the even-bank slack (the

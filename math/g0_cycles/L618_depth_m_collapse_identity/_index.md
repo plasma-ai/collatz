@@ -11,7 +11,9 @@ desc: |
   gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
   EXACTLY cross-conductor coprimality, never new information); the
   depth-3 closed form, odd and prime to 3. No Archimedean bound on
-  K is claimed. Proved; map: exact (3x+1)/2^e steps.
+  K is claimed BY THIS CLAIM; the candidate size-law addendum
+  (size_law_addendum, tier 0, audit pending) carries the two-sided
+  growth law separately. Proved; map: exact (3x+1)/2^e steps.
 tags: []
 sources: []
 id: L618
@@ -56,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-07-30T06:40:58Z
+updated: 2026-07-30T17:46:02Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity
@@ -74,12 +76,19 @@ by explicit matching enumeration at m <= 6, the gcd law with the
 (11, 4) = 23 instance and depth-3 coprimality, the closed forms and
 the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/_index|leads/]]: Leads of L618: the size-law addendum package -- the staged promote
-package carrying the four-way convergent size law for the normalized
-depth-m cofactor K_{r,j} (T-form statement of record, F-cap/two-column
-ledger dual with conversion, exact valuation law, fixtures), awaiting
-the owning front's filing onto the dossier after the standing verify
-docket returns.
+[[g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to the L618 dossier (tier 0, non-author audit
+pending): a one-page Dirichlet-only derivation of the two-sided
+growth law for the normalized depth-m cofactor K_{r,j} -- T-form
+statement of record (3^(q_j - q_{r+1}) 2^(-c) <= K_{r,j} <=
+N_{r,j} 2^c 3^(q_j - q_{r+1}), c <= 4), the F-cap/two-column ledger
+form as the equivalent dual with the conversion stated, the exact
+valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier fixtures
+(the m = 8 j = 11 four-bit margin, the (14,11) wall). Independent
+135-pair exact re-derivation GREEN: 135/135 factor-two bracket by
+integer cross-multiplication, zero valuation or sandwich exceptions,
+fixtures exact; receipts under evidence/size_law_135/. A separate
+candidate surface: the identity itself claims no Archimedean bound
+on K -- this addendum carries the growth law separately.
 
 ***
 
@@ -95,8 +104,9 @@ L337 demoted to prior-occurrence lineage throughout. Keeper harness:
 evidence/verify/ (pool #3 steward, frozen-pin instrument — it grades
 the frozen pin and correctly keeps firing there). Open acts: pool #4
 re-verification of the repaired dossier (verify debt, priced with the
-pool); then the scout's staged size-law addendum
-([[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/_index|leads/size_law_addendum_package]])
-files against the repaired statement. Consumers: the
+pool); the size-law addendum is FILED against the repaired statement
+(size_law_addendum.md beside the proof, candidate tier 0, its own
+non-author audit pending on the pooled channel — evidence at
+evidence/size_law_135/). Consumers: the
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
 door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.

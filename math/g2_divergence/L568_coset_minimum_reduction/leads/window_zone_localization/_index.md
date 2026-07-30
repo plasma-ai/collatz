@@ -47,6 +47,18 @@ author-recorded offset data; the wall-relevant window anchors are
 still unidentified (the scope-fence seam) -- which zone the consumers
 actually read is the load-bearing unknown.
 
+**Dlog-boundary resolution.**  The executable
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|zone_ii_statement]]
+lead replaces the offset-zero neighborhood by the full ladder-constant dlog
+lattice.  In that coordinate the old principal witness is anchor-local:
+1@370 satisfies 2^370 == 13 (mod 7153), hence has distance 0 from the pole;
+35@963 is also Zone I at distance 12.  The base-rung Zone-II witnesses
+below D/64 are instead 25@261, 47@1690, 73@779, and 75@973, each beyond
+rho=17.  Thus the earlier prediction that every pinned witness is far from
+every 3-adic anchor is false; the generic zone survives only in the
+corrected dlog coordinate, with the bare floor, the spacing form, and the
+counting form each refuted there.
+
 **Sign-site.** Offsets are positions in the digit stream of -b/D at
 the conductor -- the +1's carry ledger; the lead prices where in that
 ledger the repulsion question genuinely sits.

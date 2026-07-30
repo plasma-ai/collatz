@@ -1,0 +1,73 @@
+{
+  "R_512": {
+    "L614_sat_d0_4": {
+      "R_512": "13012970463722525148510805724113827353337139162319888612110053661030987895241167790467331871476289741235599352278483454245555338235532573811999147089348847",
+      "bits": 512,
+      "ones": 250
+    },
+    "ramp_a1_b2_g1": {
+      "R_512": "4554657736758116048363991939960850628244104038037294240252542849392479302466933938571218907793353417005007108247430531031361546420327559351874440604340891",
+      "bits": 511,
+      "ones": 245
+    },
+    "near_critical_greedy": {
+      "R_512": "10616006878397927376105525543907294869952016135179313511385444521412742980203929872427440520530144644796548536299841500044183553722971715205695583473893371",
+      "bits": 512,
+      "ones": 357
+    }
+  },
+  "factor_counts": {
+    "261": 17152,
+    "300": 22641,
+    "512": 65783
+  },
+  "lines": [
+    "PASS L614_sat_d0_4: run-T cylinder == closed carry residue at N=512",
+    "PASS L614_sat_d0_4: R_512 realizes all 512 letters under T",
+    "PASS L614_sat_d0_4: twin R^-_512 == (-R^+_512) mod 2^512",
+    "PASS L614_sat_d0_4: twin residue realizes w under 3x-1",
+    "PASS L614_sat_d0_4: every jump R_(N+1)-R_N in {0, 2^N}",
+    "PASS L614_sat_d0_4: agrees with filed report row R_512",
+    "PASS ramp_a1_b2_g1: run-T cylinder == closed carry residue at N=512",
+    "PASS ramp_a1_b2_g1: R_512 realizes all 512 letters under T",
+    "PASS ramp_a1_b2_g1: twin R^-_512 == (-R^+_512) mod 2^512",
+    "PASS ramp_a1_b2_g1: twin residue realizes w under 3x-1",
+    "PASS ramp_a1_b2_g1: every jump R_(N+1)-R_N in {0, 2^N}",
+    "PASS ramp_a1_b2_g1: agrees with filed report row R_512",
+    "PASS near_critical_greedy: run-T cylinder == closed carry residue at N=512",
+    "PASS near_critical_greedy: R_512 realizes all 512 letters under T",
+    "PASS near_critical_greedy: twin R^-_512 == (-R^+_512) mod 2^512",
+    "PASS near_critical_greedy: twin residue realizes w under 3x-1",
+    "PASS near_critical_greedy: every jump R_(N+1)-R_N in {0, 2^N}",
+    "PASS near_critical_greedy: agrees with filed report row R_512",
+    "PASS P2 finite leg: R_512 > 2^511 -- bits=512",
+    "PASS P2 quoted R_512 decimal matches",
+    "PASS P2 \u00a73: p_w(261) >= K^2/100 -- p_w=17152 vs 681",
+    "PASS P2 \u00a73 (audit's stronger K^2/72) -- vs 946",
+    "PASS P2 \u00a74: P_(p_w(261)) > 2^261 -- n=17152 O_n=16972 log2P~9748.0",
+    "PASS P2 \u00a74 margin K(K-260)/200 > 0 at K=261",
+    "PASS P2 \u00a73: p_w(300) >= K^2/100 -- p_w=22641 vs 900",
+    "PASS P2 \u00a73 (audit's stronger K^2/72) -- vs 1250",
+    "PASS P2 \u00a74: P_(p_w(300)) > 2^300 -- n=22641 O_n=22433 log2P~12914.5",
+    "PASS P2 \u00a74 margin K(K-260)/200 > 0 at K=300",
+    "PASS P2 \u00a73: p_w(512) >= K^2/100 -- p_w=65783 vs 2621",
+    "PASS P2 \u00a73 (audit's stronger K^2/72) -- vs 3640",
+    "PASS P2 \u00a74: P_(p_w(512)) > 2^512 -- n=65783 O_n=65425 log2P~37913.2",
+    "PASS P2 \u00a74 margin K(K-260)/200 > 0 at K=512",
+    "PASS P2 \u00a73 count arithmetic at K=261: #s >= K/12 and #a >= K/6 -- #s=26 min#a=53",
+    "PASS P2 \u00a73 count arithmetic at K=300: #s >= K/12 and #a >= K/6 -- #s=31 min#a=59",
+    "PASS P2 \u00a73 count arithmetic at K=512: #s >= K/12 and #a >= K/6 -- #s=52 min#a=102",
+    "PASS P2 \u00a73 count arithmetic at K=5000: #s >= K/12 and #a >= K/6 -- #s=501 min#a=999",
+    "PASS P2 \u00a72: every anchor is pd -- 168 blocks",
+    "PASS P2 \u00a72: min pd depth in block i == ceil((3d_i+1)/5) -- matches L614(b)'s ceil(Q_i/5)",
+    "PASS P2 \u00a72: the even gap point is never pd",
+    "PASS P2 \u00a72 (6): P_N >= 1 for every N <= 20000",
+    "PASS P2 \u00a72 (5): block-boundary P strictly increases",
+    "PASS P1 \u00a75: affine-square identity + lift invariance, both signs",
+    "PASS P1 zero boundary: all-even word has R_N = 0 and fails DIV*",
+    "PASS P1: all-odd word has R_N = 2^N - 1 (truncations of -1)",
+    "PASS P1: the 1<->2 cycle word (10)^inf has R_N = 1 (bounded, fails DIV*)"
+  ],
+  "failures": [],
+  "result": "PASS"
+}

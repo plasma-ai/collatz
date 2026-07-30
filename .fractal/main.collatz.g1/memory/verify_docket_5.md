@@ -5,8 +5,14 @@ desc: |
   steward (verify_supply_package): the supply crew's mint package
   L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
   staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-  joint package). Priced at PLAN 3.8 ($150). Status: SPAWNED +
-  STARTED at COMMIT 3.8, freeze pin 837cce4d.
+  joint package). Priced at PLAN 3.8 ($150). Status: CLOSED at MANAGE
+  3.10 — 48.4 merged (report complete, all four rows), all four
+  child-authored verdicts GRADED ACCEPTED (refuted-as-stated ×4,
+  surviving cores as the verdicts name them), the four statement
+  repairs landed per the quoted shapes (freeze LIFTED), keeper
+  harnesses adopted under the cards' evidence/verify/, and the steward
+  RETIRED at $111.20/$150 (zero unmerged commits). Post-repair
+  re-verify = docket #7 (staged). Freeze pin was 837cce4d.
 tags: []
 sources: []
 created: 2026-07-30T09:58:00Z
@@ -14,6 +20,48 @@ updated: 2026-07-30T09:58:00Z
 ---
 
 # verify_docket_5
+
+**L613 verdict (in by radio late 3.9, completing the docket):
+refuted-as-stated** — five findings: the FLEET-CRITICAL Eulerian
+finite/infinite scope gap (proof lines 133–137 infer global
+no-onset/no-rarity claims from rotation on a finite word; the missing
+extendability step is load-bearing; REPAIRABLE — fresh-symbol
+prefix/tail construction gives a density-1/2 fixed symbol with pair
+multiplicity 1, so the core square-root rate ceiling survives), the
+evidence note miscounting 14 checks as 13, a tautological
+vertical-family author check, a floats-in-"exact"-driver defect, and
+the clause (f) even-M threshold not exact. Steered-by consumers named
+by the steward: the supply-lane successor pose and the
+single_sided_supply_channel lead — both re-read at 3.10 intake.
+Artifact: the steward's harness/logs/l613_eulerian_scope_finding.txt.
+
+**Verdicts in by radio at 3.9 (child-authored provisional; grading =
+MANAGE; reports/harnesses on the steward's branch, merge at 3.10
+PREPARE):** L610 refuted-as-stated (live L591 dependency fails
+verify.md(e) + a false fixpoint-certificate direction note; the
+independent mathematics survived). L611 refuted-as-stated
+(card-surface: the Evertse 2004 carrier prints `{1,…,r}` at (1.3), an
+undisclosed source typo; **the ESS Theorem 1.1 import itself audited
+source-correct** — consumers stay conditional on the row, not dead).
+L612 refuted-as-stated (false density-modulus scale note — the explicit
+epsilon=1 modulus uses B_2, not B_1, exact exponents
+793437161472 vs 8.6e19 — plus failed load-bearing dependency edges to
+out-of-batch tier-0 L580 and non-passing batch-internal L611; the
+fixed-span census, uniform density formula/order, return-gap quantile,
+and no-onset cut survived conditional on repaired passing carriers).
+L613 in progress. Repairs queue for the 3.10 adjudication wave after
+the report merges; freeze discipline on L610–L613 statements binds
+until the docket closes.
+
+**3.10 PREPARE census: the steward's 48.1–48.3 commits MERGED** —
+written adjudications for L610, L611, L612 (all refuted-as-stated,
+matching the radioed verdicts) now on this branch at
+`.fractal/main.collatz.g1.verify_supply_package/memory/report.md`
+with harnesses/logs/audits. The report's L613 sections are stubs
+("Pending after L612"): the L613 write-up rides the steward's
+in-flight iteration 48.4 (node active, $85.87/$150). MANAGE 3.10:
+merge 48.4 when it lands, grade all four verdicts, retire the
+steward, execute repairs, then the docket #6 spawn decision.
 
 **Status: SPAWNED + STARTED at COMMIT 3.8 (the MANAGE session died
 mid-battery with the seed staged-and-verified; the spawn completed at
@@ -105,3 +153,17 @@ breakthrough candidate … radios the root directly at priority ≥ 8 …").
 Run the captain's spawn gate (`scripts/spawn_check.sh <child-branch>
 <profile>`) before `node start`; read `local: true` and the armed cap
 back from the child's config.json between init and start.
+
+**CLOSED at MANAGE 3.10 (the grading of record).** The 48.4 merge
+completed the report (batch ordering + L613's six sections + label
+correction). Grading: all four verdicts ACCEPTED as this front's
+grading — the minting-rule/fidelity gate ran at intake (each repair
+quotes the report's shape on the card; per-card mechanical
+statement-fidelity pass recorded). Repairs landed at the MANAGE seat
+per tmp/review_3_10/docket5_repair_staging.md with the REPORT as
+authority; rows stay proved|0 as repaired; re-verification is docket
+#7's charge (memory/verify_docket_7.md). Steward retired:
+completed status, $111.20/$150 final spend, zero unmerged commits
+after the 48.4 merge. Its harness/ estate stays on its node directory
+of record; the per-row disjoint harnesses were adopted as keepers
+under each card's evidence/verify/.

@@ -5,8 +5,9 @@ desc: |
   to L580's endpoint-only bridge identity give an explicit whole-orbit
   bound on every fixed-span low-bank pair, a prefix-free close-pair
   budget, uniform upper-Banach-density zero for every fixed bank, and
-  an explicit return-gap exception distribution. Counts but does not
-  locate; no effective last exception or pd transfer. Map: T.
+  an explicit return-gap exception distribution — stated as an explicit
+  conditional on the L580(b) and repaired-L611 carriers. Counts but does
+  not locate; no effective last exception or pd transfer. Map: T.
 tags: []
 sources: []
 id: L612
@@ -20,6 +21,14 @@ statement: |
       q_M = ceil(M/2),
       B_W = exp((6(2W+1))^(3(2W+1)) * (2W+2)),
       C_M(K) = q_M^2 * sum_{W=1}^K B_W.
+
+  The census is stated as an explicit conditional on its two cited
+  carriers, read live at their rows (both tier 0), never a silent
+  citation: L580(b)'s bridge identity, nondegeneracy, ratio recovery,
+  and visit-once assembly (cited, never re-proved here), and L611's
+  coefficient-uniform ESS count with its `B_W` specialization (as
+  repaired on that row). Conditional on those carriers and nothing
+  stronger:
 
   (a) FIXED-SPAN AND CUMULATIVE CENSUS. For each `W >= 1`, at most
   `q_M^2 B_W` forward-ordered anchor pairs `(k,k+W)` have both endpoint
@@ -109,9 +118,16 @@ already yields uniform upper Banach density zero for each fixed bank,
 with no ESS input.  What L611 buys is the **explicit modulus**: the
 ineffective constant is replaced by \(C_M(K)\), so the density statement
 acquires a computable \((K_\epsilon, N_\epsilon)\).  The modulus is
-explicit but astronomical: \(\log B_1 = 4\cdot18^9 = 793437161472\), so
-\(C_M(1)\approx\exp(7.9\times10^{11})\) and the density display first
-bites at \(N\gtrsim\exp(7.9\times10^{11})\) anchors.  "Explicit" here
+explicit but astronomical, and its scale is \(B_{K_\epsilon}\), not
+\(B_1\): the display's own \(K_\epsilon=\lceil2/\epsilon\rceil\) is at
+least \(2\) on all of \(0<\epsilon\le1\), so every \(N_\epsilon\)
+contains \(B_2=\exp(6\cdot30^{15})\).  At the largest allowed
+\(\epsilon=1\),
+\(N_1=\lceil2(q_M^2(B_1+B_2)+1)\rceil>2\exp(6\cdot30^{15})\), with
+\(6\cdot30^{15}=86093442000000000000000\) against
+\(\log B_1=4\cdot18^9=793437161472\) — the density display first bites
+at that \(B_2\) anchor scale; and \(C_M(1)=q_M^2B_1\) exactly, carrying
+its \(q_M^2\) \(M\)-dependence.  "Explicit" here
 means computable, not usable; no consumer should read a finite window
 size out of it.  This remains a demand-side census.  There is no
 transfer to the pd-anchor substream and no recurrence forcing.
@@ -120,7 +136,10 @@ transfer to the pd-anchor substream and no recurrence forcing.
 
 L611 supplies the ESS theorem and constants only.  L580 supplies exactly
 its bridge identity, nondegeneracy proof, ratio recovery, and visit-once
-assembly.  The Evertse primary-pass lead's explicitly defective old
+assembly.  Both edges are explicit conditionals of the statement, never
+silent citations: L580(b) is an out-of-batch tier-0 carrier — the census
+conditions on its cited bridge mathematics as filed on that row — and
+L611 is consumed as repaired on its row, tier 0, read live.  The Evertse primary-pass lead's explicitly defective old
 phrase — “no bound on the solutions is available, only on their number”
 — conflated two absent outputs.  The two repairs are: Evertse 1984 gives
 neither a numerical cardinality bound nor a coordinate-height/location
@@ -177,22 +196,55 @@ not prove ESS or exhaust a divergent orbit.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded.  The argument and finite seams await
-fresh-context adversarial verification.
+Proved as repaired, tier 0 — the statement above is the repaired
+statement; the refuted verdict attaches to the pre-repair statement only.
+The pooled dependency-ordered docket pass of record (freeze pin
+837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+accepted by the commissioning front, on a false consequence note and two
+dependency edges, quoted: "At the largest allowed ε=1, the card's own
+formula gives K_ε=2, not 1", so
+"N_1 = ⌈2(q_M²(B_1+B_2)+1)⌉ > 2 exp(6·30^15)" and the density modulus
+"cannot first bite near exp(4·18^9), whose logarithmic exponent is only
+793437161472. Moreover C_M(1)=q_M²B_1, so the unqualified approximation
+by B_1 suppresses arbitrary M-dependence"; and the L580(b) and L611
+citations fail the report contract's dependency rule (an out-of-batch
+tier-0 load-bearing citation, and a batch-internal citation whose row
+did not pass as pinned). The repair executes exactly that shape: the
+B_1-derived onset sentence is replaced by the B_{K_ε} modulus the pass
+computes (above), and both dependency edges are restated as explicit
+conditionals of the statement. The pass's surviving list, quoted: "The
+fixed-span count, cumulative census, uniform
+upper-Banach-density-zero theorem with its actual B_{K_ε} modulus,
+return-gap quantile, and no-onset cut survived the stated mathematical
+attacks conditional on repaired, passing L580(b) and L611 carriers."
+The pass's keeper harness is adopted under `evidence/verify/`
+(structurally disjoint: closed-endpoint anchor jumps, valuation
+left-inverse rank certificates, subset-by-cardinality window
+enumeration; four named failing inputs). The row stays proved, tier 0,
+as repaired; the pooled post-repair re-verification (docket #7:
+L610–L613 with L591's repaired clauses) is the named next gate.
+Statement-fidelity pass run: every quantifier, hypothesis, and constant
+in the repaired statement traced to its proof or evidence line; no
+orphan claims.
 
 ## Roadmap
 
 - [x] Fixed-group normalization, rank, nondegeneracy equivalence, word
   injection, whole-orbit count, window laws, and negative onset cut
   assembled with runnable evidence.
-- [ ] Independent fresh-context verification, hardest seams first:
-  complement-side nondegeneracy, fixed-group rank, and visit-once
-  injection.
+- [x] Statement repair per the pooled docket verdict (owner's pen): the
+  density-onset note restated at the B_{K_ε} modulus; the L580(b) and
+  L611 edges restated as explicit conditionals; the pass's keeper
+  harness adopted under evidence/verify/.
+- [ ] The pooled post-repair re-verification of the repaired row
+  (hardest seams first: complement-side nondegeneracy, fixed-group
+  rank, and visit-once injection).
 - [ ] HEIGHT-CUTOFF / MOVING-BANK / PD-TRANSFER; none is supplied here.
 
 **Next:**
 
-1. Fresh-context whole-statement audit against L580 and the frozen ESS
-   source.
+1. The re-verification pass on the repaired row (pooled with the
+   docket's repaired rows: L610, L611, L613, and L591's repaired
+   clauses).
 2. Compose the count currency with L610 and the standing bank-length
    pricing without smuggling in a location or pd-transfer claim.

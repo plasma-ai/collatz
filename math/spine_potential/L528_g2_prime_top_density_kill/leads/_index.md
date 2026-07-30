@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T22:04:10Z
+updated: 2026-07-30T22:56:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -154,6 +154,15 @@ verification (refutation-failed) and the commissioning grading. With
 L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
 consequence is dependency-held until then.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
+enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
+space PGL2(Z[1/6])\PGL2(R x Q2 x Q3); the unipotent coordinate
+b_k = rho_k/3^{a_k} survives as the +1's own coordinate, and
+integrality is finite-place smallness. The face's three defining
+properties transport to the hypotheses of positive-entropy measure
+classification; the priced bridge is two gap theorems (G1 entropy
+transport; G2 classification). Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer (4.11); this stub preserves the
 link target.
 
@@ -244,7 +253,9 @@ bounded-depth mantissa ratios to the tame clock, with Archimedean
 stabilization a distinguished — not proved sole — surviving datum.
 NT does not separate the L34 ghost (positive-width last-tame-time
 law; the width-0 tame set is empty); the twin duty is
-non-transport. Repaired at 4.11 (see the verification record).
+non-transport. The transfer consumption restates the residual as
+one firing statement with a single named gap (G-W1). Repaired at
+4.11 (see the verification record).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
 for grading divergence-side leads. (a) Reciprocal sums along
@@ -301,6 +312,15 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 (-1 in <8> mod 3^v kills the digit window). The capital ledger
 toward (H) is refuted as stated; the periodic-pattern bridge to
 conductors 3^D - 2^E is the staged successor pose.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
+whose entropy is capped by exact count -- A_300^10000 < 2^2358300
+with 3^3419 < 2^5419 gives parity entropy < 7861/27095, extending
+the entropy pinch's floor/cap contradiction from c < 3.1167 to
+every 1 < c <= 27095/7861 = 3.4467..., conditional on the route's
+other candidate links. Files beside band_escape_entropy_pinch.
+Posed: a fresh-context audit of the covering/code-transfer
+argument's three quantifiers. Tier 0.
 
 ***
 

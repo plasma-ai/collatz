@@ -163,8 +163,14 @@ the G-bridge periodic-pattern kills at composite conductors.
   (BREAKTHROUGH candidate — my gate read came back FIRES with the
   guarded-fragment correction), korobov_repetend_reformulation,
   stage_end sharpening; E2 RECOVERED + filed in-repo (scout
-  branch); Shparlinski-2014 retrieval ask queued. Next lap:
-  transfer-flank (a)–(c) + the retrieval; forward the gate verdict.
+  branch); Shparlinski-2014 retrieval ask queued. 23.12 LANDED at
+  4.12 PREPARE: transfer-flank fan-out graded whole (2
+  worth-a-node: U' parity-quota extinction with positivity-fence
+  correction, theta-bracket half-row kill theta<1/2 after two
+  audit repairs; 9 worth-a-note incl. bugeaud multi-place pinch at
+  source; sawtooth composition dead-as-probed; ESS corrections
+  owed at L611 rank A(4,6); filing debt self-declared for next
+  lap). Forward the gate verdict.
 - **routes crew (leaf): ACTIVE, GATE COMPLETE** (21B4B1D2, its
   branch): 9 proved / coherence lemma REFUTED-as-written (primitive
   -root depth-freedom enemy; repairs filed beside it); TWO MINT
@@ -191,6 +197,23 @@ the G-bridge periodic-pattern kills at composite conductors.
 
 ## Pending and gated
 
+- **PARKED (4.12 PREPARE, PLAN's first order of business): parent
+  merge aborted on one substantive conflict** —
+  `math/spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index.md`.
+  OURS = the 4.11 pool4-adjudicated repair (instrument-shape
+  equivalences refuted; sole-survivor datum demoted to
+  distinguished-not-sole; width-0 ghost law re-scoped). THEIRS =
+  root scout 24.9's transfer-consumption section (some-K form,
+  gap G-W1 named), authored against the pre-repair page (base
+  8ee55f15); its forward direction consumes "the datum table's
+  sole survivor", which the repair refutes. Iteration proceeds on
+  stale upstream (98 parent commits unmerged, incl. root docket-#1
+  verify results and 1.14/1.15 root work). Reconcile attached:
+  redo `git merge --no-edit main.collatz`, keep the adjudicated
+  repair in the overlap, adopt the G-W1 section with its
+  sole-survivor citation re-scoped onto the repaired
+  distinguished-datum clause, then re-run `tools ledger` +
+  `wiki update --path math`. Radioed to parent (BDA7EA51).
 - ~~Docket #5 spawn~~ EXECUTED at 4.11 MANAGE (pool5, above). Pin
   deviation from the plan's freeze note, recorded: pinned the
   4.11-PREPARE commit (8ee55f15) rather than the future post-REVIEW
@@ -204,10 +227,19 @@ the G-bridge periodic-pattern kills at composite conductors.
   C3 (post-fold); the folded flank's candidate proofs (incl. the
   cap-law small-K flag); PT/(M1)/(M2)/R3 (the 4.11 promotion
   candidates); entropy-pinch route's three audit contacts.
-- **4.12 PREPARE arrivals**: scout 23.11 merge (ess route page →
-  wire the item-4 verdict + grade korobov/stage_end siblings; E2 →
-  h2_cap_div filing); routes crew GATE merge (reconcile pincer
-  page verdicts, weigh mint candidates A/B).
+- ~~4.12 PREPARE arrivals~~ LANDED at 4.12 PREPARE: scout
+  23.11+23.12 merged (ess route page in-repo → wire the item-4
+  verdict + grade korobov/stage_end siblings; E2 res-schedule
+  evidence in-repo → h2_cap_div filing; 23.12 adds: U'
+  parity-quota extinction pose + theta-bracket half-row kill
+  worth-a-node, ESS route corrections owed at L611 rank A(4,6),
+  scout names its own filing debt for next lap); routes crew GATE
+  merged (pincer page reconciled by the crew itself, evidence at
+  eleven mutation-audited checks; weigh mint candidates A/B at
+  PLAN). Child trajectories: routes ON TRACK (gate complete, work
+  matches its brief); scout ON TRACK (two graded laps, filings
+  match; its 23.12 filing debt is self-declared, check next
+  merge); pool5 mid-flight (init only, nothing to judge yet).
 - **L584→L583 consumer repoint sweep** (~10 pages) — 4.12 REVIEW
   first hygiene item.
 - ~~L583 evidence main.py re-run~~ CONFIRMED green at REVIEW: all

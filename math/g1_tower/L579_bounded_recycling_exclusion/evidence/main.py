@@ -290,6 +290,7 @@ results["notes"]["S6_scan"] = scan
 a1_ok = a2_ok = n1i_ok = n1iii_ok = n1iv_ok = n3_ok = wit_ok = True
 n_pd = n_wind = n_tail6 = n_n3 = 0
 mut_a1 = mut_n1iv = mut_n3 = False
+n3_mut_witness = None
 skel = set(skeleton_seeds)
 for s, (xs, a, anc) in orbits.items():
     B, suff = d3_scores(a)
@@ -313,8 +314,14 @@ for s, (xs, a, anc) in orbits.items():
         sgcd = math.gcd(m, mp)
         if (2 ** g - 1) % sgcd != 0:
             n3_ok = False
-        if (2 ** g + 1) % sgcd == 0 and sgcd > 1:
+        # mutation control: the carry mutated to 2^g + 1 must FAIL on some hop
+        # (a firing control records the mutated divisibility failing, proving
+        # the real check gcd | 2^g - 1 is not vacuous on this domain)
+        if (2 ** g + 1) % sgcd != 0:
             mut_n3 = True
+            if n3_mut_witness is None:
+                n3_mut_witness = {"seed": s, "m": m, "m_next": mp, "g": g,
+                                  "gcd": sgcd, "carry_plus_one": 2 ** g + 1}
         n_n3 += 1
         # ---- A1 at pd anchors
         if pd[r]:
@@ -374,6 +381,7 @@ check("S7_N1_i_certificate_EO_form", n1i_ok)
 check("S7_N1_iii_tail6_certificate", n1iii_ok)
 check("S7_N1_iv_even_step_budget", n1iv_ok)
 check("S7_N3_cofactor_divides_carry", n3_ok)
+check("S7_N3_mutation_carry_plus_one_fires", mut_n3)
 check("S7_canonical_witness_is_next_pd_anchor", wit_ok)
 results["counts"]["S7_pd_anchors"] = n_pd
 results["counts"]["S7_witness_windows"] = n_wind
@@ -382,6 +390,7 @@ results["counts"]["S7_hops_n3"] = n_n3
 results["mutations_fire"]["A1_five_to_four"] = mut_a1
 results["mutations_fire"]["N1_iv_cube_to_square"] = mut_n1iv
 results["mutations_fire"]["N3_carry_plus_one"] = mut_n3
+results["notes"]["N3_mutation_witness"] = n3_mut_witness
 
 # ------------------------------------------------------------------- S8
 # Bank telescope (corollary (vi) engine), exact integers, per-orbit prefix:

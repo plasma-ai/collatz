@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-30T02:42:46Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure
@@ -21,9 +21,11 @@ updated: 2026-07-30T02:42:46Z
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/_index|evidence/]]: Aggregate exact check for the ladder_step_closure sharpening: the
 fan closed form on the recorded spine, the (PROJ) projection lemma,
-the turn-quotient refutation witnesses, (BETA-CL), the closed-form
-transport shift, and the (PRUNE) incidence spot checks. Exit 0 =
-green. The census driver and its data are preserved beside it.
+the explicit C2 turn-quotient witnesses at 2593/6791, (BETA-CL),
+the closed-form transport shift, and the (PRUNE) incidence spot
+checks. The census driver carries the remaining six C1 witnesses;
+phase_orders.py carries the seven complete conductor/order/phase
+certificates.
 
 ***
 
@@ -40,6 +42,21 @@ observed 13-recurrence) is STEP DATA, not law -- and the step changes
 to (a, c) = (65,41) exactly at rung (149,94), the first structural
 break, precisely where the source program records the observed
 recurrence and collapse lemma dying.
+
+**Verification status (candidate; frozen pin `d6730a83`, verifier report
+commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**.
+The step identity, fan closed form, PROJ, seven deep quotient witnesses,
+explicit signed-closure failure, BETA-CL, transport laws, exact periods, and
+phase representatives all survived attack. The frozen page's claims that
+`main.py` covered all C1 witnesses and that either frozen script checked
+phase-order minimality fell. The present page assigns each finite statement to
+the script that actually checks it, and `phase_orders.py` supplies the missing
+complete certificates. This is author repair and asserts no verification tier.
+
+**Dependency fence.** L568 is the home setting and L337 names the general
+identity; the exact step and fan formulas are re-derived on this page. No L580
+statement is consumed. Reading L337 as a load-bearing premise rather than a
+named setting inherits its live tier and does not strengthen this tier-0 lead.
 
 **In-tree law.** The identity is an instance of the word-general
 bilinear concatenation law
@@ -200,19 +217,24 @@ law: weaker-but-informative relative to L568's missing generic-offset
 lower bound — exact transport, exact sieve, exact kills; no coset-minimum
 lower bound is proved or implied.
 
-Check: `evidence/main.py` (deterministic, stdlib-only exact arithmetic;
-19 named checks covering the fan closed form on the recorded spine, the
-(PROJ) divisor sweep, the C1/C2 refutation witnesses, (BETA-CL), the
-closed-form shift, and the (PRUNE) incidence spot checks; exit 0 = green).
-The census driver and its data are preserved beside it
-(`evidence/prune_census.py`, `evidence/prune_census.json`) with the re-run
-command in the evidence page.
+Checks, with scopes separated:
 
-**Evidence scope.** All factorizations multiply back and their factors are
-prime; orders are checked for minimality from factorizations of the relevant
-group orders, and the displayed membership witnesses are verified by modular
-exponentiation.  These are finite tier-0 checks, not a proof at uncomputed
-rungs.
+- `evidence/main.py` is deterministic, stdlib-only exact arithmetic: 19 named
+  checks covering the fan closed form on the recorded spine, the bounded
+  (PROJ) divisor sweep, the explicit C2 turn at 2593 and 6791, BETA-CL, the
+  closed-form shift, and the (PRUNE) incidence spot checks.
+- `evidence/prune_census.py` with `evidence/prune_census.json` carries the full
+  census, including the other six displayed C1 conductor/divisor quotient
+  witnesses; its re-run command is on the evidence page.
+- `evidence/phase_orders.py` factors all seven predecessor conductors, proves
+  every factor prime by complete trial division, derives and combines the
+  local orders of 2, performs nontrivial prime-cofactor tests, and verifies
+  every displayed phase lies in `[0,ord_D(2))` and realizes the transported
+  base up to sign.
+
+**Evidence scope.** These are finite tier-0 checks, not a proof at uncomputed
+rungs. `main.py` does not claim the census driver's six additional C1
+witnesses or the phase-order leg's factorization/minimality coverage.
 
 **Stride-increment collapse (merged offer, premise-scoped).** At
 conductor D = |2^A - 3^K|, one has 2^A == 3^K (mod D); if additionally

@@ -1,0 +1,97 @@
+=== hashes ===
+HEAD ce179cf4a9ca5cfa2fa29e4cc0d0b08c16d73db2
+old_parent cb89e6c3f02b6c8ac7b224321f5bde607701fdcc
+current_parent 0cf09ed5a783f1c286abeb5065dd58ad2fa94b2d
+current_merge_base ce179cf4a9ca5cfa2fa29e4cc0d0b08c16d73db2
+initial_merge_base 4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9
+=== ancestry ===
+HEAD_is_parent_ancestor=0
+old_parent_is_current_parent_ancestor=0
+=== parent advance ===
+* 0cf09ed5 (main.collatz.g1) reconcile math index link rows after parent+child merges (3.10 PREPARE)
+*   acebacb8 merge main.collatz.g1.verify_supply_package
+|\  
+| * ce179cf4 (HEAD -> main.collatz.g1.verify_supply_package) main.collatz.g1.verify_supply_package: iteration 48.3 (l612 adjudicated refuted-as-stated; density-scale finding, dependency finding, report, harness, logs, audit landed)
+| * 14d23049 main.collatz.g1.verify_supply_package: iteration 48.2 (l611 adjudicated refuted-as-stated; carrier seam finding, report, harness, logs, audit landed)
+| * 6745f4ee main.collatz.g1.verify_supply_package: iteration 48.1 (l610 adjudicated refuted-as-stated; seed, report, harness, logs landed)
+*   63674fa5 merge main.collatz.g1.scout
+|\  
+| * 857e0338 (main.collatz.g1.scout) main.collatz.g1.scout: iteration 19.8 (20.4 j>0 coset-cost survey graded and filed (3 worth-a-node: pin-deficit ledger route posing deficit rigidity + sqrt(l3) shell, s-unit lattice bank exclusion; clock-duality closure + conductor exhaustion as door-docket walls; sag least-odd family excluded to d=512; 11 notes, 5 width-cuts, 0 ungraded))
+| * b4be6de6 main.collatz.g1.scout: 19.8 PREPARE (parent 3.8/3.9 wave merged whole, residue-floor conflict resolved additive; 20.1 intake consumption marked: rdx rank-1 conditional, floor rank-2, sag rank-3, SUST verdict, paradox route adopted; absorption-lemma L579-card mark; tranche re-arm read: $722.30/$1,750 — 20.4 fan-out licensed)
+| * 2ad0b3f4 Merge branch 'main.collatz.g1' into main.collatz.g1.scout
+| * d64bc8a0 main.collatz.g1.scout: iteration 19.7 (20.3 graded and filed (1 worth-a-node: absorption lemma with certified margins -> composition-lemma mint pose; endpoint ceiling folds to L592 with map reconciled + corrected constants; congruence wall + carry-prime handoff leads on L428; r_V selection threshold closes counting-face price; experiment 3/3 survived-probe; tranche exhausted))
+*   79bdce73 Merge branch 'main.collatz' into main.collatz.g1
+|\  
+| * 363fde28 (main.collatz) reconcile math index link rows after child merges (1.13 PREPARE)
+| *   c8c6b8a8 merge main.collatz.verify_tschakaloff
+| |\  
+| | * b5edc62b (main.collatz.verify_tschakaloff) main.collatz.verify_tschakaloff: iteration 52.1 (attached audit verdict and record correction)
+| | * 7c8e38b6 main.collatz.verify_tschakaloff: iteration 52.1 (file tschakaloff audit report)
+| | * b0b38b50 main.collatz.verify_tschakaloff: iteration 52.1 (freeze independent attack list)
+| *   c639b6d1 merge main.collatz.scout
+| |\  
+| | * e345345c (main.collatz.scout) main.collatz.scout: iteration 24.7 (filing wave landed whole: entropy-pinch two-map route and tape-anchor bridge package filed on l528 routes with the three mandatory audit contacts (root audit unlockable), m2+mi reformulation lead on l529, mahler pincer sharpened with the computed cdt jaw, vojta pricing + monks ap + frontier baseline carried debt discharged, two probe verdicts graded with surviving refinements marked)
+| * |   e1813160 merge main.collatz.research
+| |\ \  
+| | * | 84404add (main.collatz.research) reconcile math index link rows after parent+child merges (5.12 PREPARE)
+| | * |   c6f769be merge main.collatz.research.verify_transport_bundles
+| | |\ \  
+| | | * | ef68d776 (main.collatz.research.verify_transport_bundles) main.collatz.research.verify_transport_bundles: iteration 51.1 (three-lot verify report, disjoint harness, audit verdict survived)
+| | |  /  
+| | * | b1d83928 Merge branch 'main.collatz' into main.collatz.research
+| | |\| 
+| | * | c729cd08 main.collatz.research: iteration 5.11 (tail-fed floor instrument killed with obstruction: floor = real convergence of the nu(w) bernstein series (identity prior art, credited; archimedean reading new), exact aperiodic critical pair proves proper narrowing, complete-prefix washout census at (8,5)/(19,12), residual (f-tif) equivalent to l527, approximation-quality route closed at both places (zero diophantine quality at the real place; terras bijection at 2); filed on l527 ladder with five-checker evidence green; audit survived incl. sixth independent implementation; doctrine candidate (twin-transportability rejection rule) staged in canon_friction; transport steward delivered 3x refuted-as-stated (lots a/c frozen-surface only, lot b substantive — repairs booked 5.12) and retired at $44.60/150; verify_weld_wave spawned at $150 on three clean-surface lots pin 89da162e (drifted lot held for post-repair wave); scout hold recorded)
+| | * | 89da162e (main.collatz.research.verify_weld_wave) reconcile math index link rows after parent+child merges (5.11 PREPARE)
+| * | |   310edb30 merge main.collatz.g2p
+| |\ \ \  
+| | * \ \   0745ba56 (main.collatz.g2p) merge main.collatz.g2p.verify_g2p_pool3
+| | |\ \ \  
+| | | * | | 50226448 (main.collatz.g2p.verify_g2p_pool3) main.collatz.g2p.verify_g2p_pool3: iteration 46.4 (lot 4 verification filed with baseline and two independent legs; all four lots complete)
+| | | * | | f8d867c2 main.collatz.g2p.verify_g2p_pool3: iteration 46.3 (lot 3 verification filed with baseline and three-leg harness; lot 4 pending)
+| | | * | | 7f29c9ec main.collatz.g2p.verify_g2p_pool3: iteration 46.2 (lot 2 verification filed with baseline and three-leg harness; lots 3-4 pending)
+=== this vehicle commits now on parent ===
+6745f4ee main.collatz.g1.verify_supply_package: iteration 48.1 (l610 adjudicated refuted-as-stated; seed, report, harness, logs landed)
+14d23049 main.collatz.g1.verify_supply_package: iteration 48.2 (l611 adjudicated refuted-as-stated; carrier seam finding, report, harness, logs, audit landed)
+ce179cf4 (HEAD -> main.collatz.g1.verify_supply_package) main.collatz.g1.verify_supply_package: iteration 48.3 (l612 adjudicated refuted-as-stated; density-scale finding, dependency finding, report, harness, logs, audit landed)
+=== vehicle unchanged/no upstream entered ===
+## main.collatz.g1.verify_supply_package
+ M .fractal/main.collatz.g1.verify_supply_package/REPORT.md
+ M .fractal/main.collatz.g1.verify_supply_package/harness/README.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/_index.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/isolation.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/report.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/state.md
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l613_exit.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l613_json_cmp.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l613_main.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/filing_isolation_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/final_compute_rerun_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/final_execute_gates_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/frozen_l613_dependency_listing.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/frozen_listing_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_drop-distinctness.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_drop-loops.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_drop-odd-step.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_exit_summary.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_force-faster.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_green.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_swap-d2.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l613_word-length.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_check_count_finding.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_eulerian_scope_finding.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_even_threshold_finding.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_exactness_note_finding.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_radio_filing.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l613_vertical_check_decoration.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/live_dependency_check_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/memory_wiki_gate_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/post_filing_parent_integration_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/report_contract_precheck_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/report_contract_precheck_l613_failed.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/report_contract_precheck_l613_failed2.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/venv_bootstrap_l613.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py
+?? .fractal/main.collatz.g1.verify_supply_package/plans/2026-07-30T16:00:53.251Z-48.4-l613_pair_uniform_census_rate_audit.md
+NO_MERGE_HEAD
+=== frozen pin still resolves ===
+PIN_RESOLVES

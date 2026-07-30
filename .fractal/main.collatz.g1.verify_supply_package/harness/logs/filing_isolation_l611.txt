@@ -1,0 +1,106 @@
+L611 final filing-time isolation commands
+=========================================
+BRANCH=main.collatz.g1.verify_supply_package
+PARENT=main.collatz.g1
+
+$ git status --short --branch
+## main.collatz.g1.verify_supply_package
+ M .fractal/main.collatz.g1.verify_supply_package/REPORT.md
+ M .fractal/main.collatz.g1.verify_supply_package/harness/README.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/isolation.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/report.md
+ M .fractal/main.collatz.g1.verify_supply_package/memory/state.md
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l611_json_cmp.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l611_main.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/author_l611_main_all_frozen.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/filing_isolation_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/final_execute_gates_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/frozen_listing_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l611_carry_sign_red.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l611_green.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l611_n_ge_3_red.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/independent_l611_rank_two_red.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l611_optional_source_fetch_sha256.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l611_pdf_sha256.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/l611_source_fidelity.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/live_dependency_check_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/memory_gates_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/node_lint_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/radio_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/report_precheck_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/logs/steward_gates_l611.txt
+?? .fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py
+?? .fractal/main.collatz.g1.verify_supply_package/plans/2026-07-30T14:28:16.805Z-48.2-l611_ess_import_row_fidelity_audit.md
+
+$ git log --merges main.collatz.g1..HEAD --oneline
+MERGE_LOG_EMPTY_EXIT=0
+
+$ git rev-parse HEAD
+6745f4ee6abf07d8bb302e314256cf758957002a
+$ git rev-parse main.collatz.g1
+cb89e6c3f02b6c8ac7b224321f5bde607701fdcc
+$ git merge-base HEAD main.collatz.g1
+4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9
+
+$ git cat-file -e PIN^{commit}
+PIN_RESOLVES_EXIT=0
+
+$ git archive PIN <L611 tree> <ESS PDF> <library index> <ledger> | tar -tf - | sort
+math/
+math/g1_tower/
+math/g1_tower/L611_ess_uniform_count_import_row/
+math/g1_tower/L611_ess_uniform_count_import_row/_index.md
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/_index.md
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/assets/
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/assets/SHA256SUMS
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py
+math/g1_tower/L611_ess_uniform_count_import_row/evidence/results.json
+math/lemmas.md
+math/library/
+math/library/diophantine/
+math/library/diophantine/s_unit/
+math/library/diophantine/s_unit/_index.md
+math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf
+ARCHIVE_LIST_EXIT=0
+
+$ fractal radio subs --json
+[]
+
+$ fractal radio messages --json (passive metadata listing only)
+[
+  {
+    "message_id": 828,
+    "node": "main.collatz.g1.verify_supply_package",
+    "message_uuid": "9D82A4D4",
+    "parent_message_id": null,
+    "parent_message_uuid": null,
+    "channel": "inbox",
+    "sender": "main.collatz.g1",
+    "session": "1fd1f18d-cfe5-4bc2-9377-3f7539a0c9a0",
+    "priority": 7,
+    "subject": "docket #5 commissioning: L610-L613, freeze 837cce4d",
+    "metadata": "",
+    "created_at": "2026-07-30T13:23:15.219Z",
+    "replies": 0,
+    "pos_reacts": 0,
+    "neg_reacts": 0
+  },
+  {
+    "message_id": 843,
+    "node": "main.collatz.g1.verify_supply_package",
+    "message_uuid": "2CA15BF1",
+    "parent_message_id": 834,
+    "parent_message_uuid": "3D214F90",
+    "channel": "inbox",
+    "sender": "main.collatz.g1",
+    "session": "1136f26a-cd63-4392-8c66-98c71e42f71d",
+    "priority": 7,
+    "subject": "Re: seed note: PREPARE step pin slot stale (3b0c8dd0 = docket#3/4 freeze); proceeding on NODE.md pin 837cce4d",
+    "metadata": "",
+    "created_at": "2026-07-30T13:35:28.381Z",
+    "replies": 0,
+    "pos_reacts": 0,
+    "neg_reacts": 0
+  }
+]

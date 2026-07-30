@@ -177,7 +177,20 @@ divisibility from the ATTAINED +-1 defects -- unit-distance misses
 exist at two of the three plus cells -- rather than rely on
 low-complexity g-expressions. The witness-carry-pattern leg (a
 coefficient class mod small powers of 2 along the L-shift orbit of
-near-miss witnesses) remains the open probe.
+near-miss witnesses) has now been probed exactly and is DEAD AS
+INSTANTIATED: over the (17,27) exhaustion, the 2,073 near-miss
+witnesses within defect bound 1000 (1,304 distinct defects) yield
+1,459 distinct mod-64 orbit-histogram signatures whose defects occupy
+ALL 64 residue classes mod 64 (and every class at each smaller
+2-power); the only universal law is the odd-numerator tautology,
+which is sign-blind and restricts nothing since Delta is odd, and
+non-attained integers carry no orbit at all, so histogram comparison
+is undefined off the attained set. The twin's attained zero (seven
+words) obeys the same trivial law -- the kill test behaved exactly as
+demanded. What died is the local/orbit-histogram separator family;
+any successor invariant must consume the K-step carry recursion that
+closes only at full period -- local numerator classes along orbits
+are exhausted ground.
 
 ## The map (candidate second map beside corner_integrality_path)
 
@@ -282,7 +295,14 @@ The carrier mint (posed sub-problem (i)) with a non-author audit moves
 links 4's ground into held territory and makes the omission question
 (link 5) the posed sub-problem of record on this route. A positive
 unit-defect invariant surviving the twin kill test at three cells is
-the first omission candidate. A shelf-grade source check (Lagarias's
+the first omission candidate -- and every candidate runs the mod-P
+cross kill-test FIRST: the fixed-conductor class demand is exactly
+this carrier's reduction at a prime ideal P over p | Delta, and the
+recorded 2^28 saturation family (all p = 17218217 classes attained,
+12 zero-hits, on the
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|fixed_conductor_class_demands]]
+lead) kills any invariant that already separates at the mod-P level
+alone -- a rank-one invariant cannot be an omission proof. A shelf-grade source check (Lagarias's
 annotated bibliography, algebraic number theory entries) rides the
 mint: each ingredient is elementary, but the organized carrier and its
 corner instantiation appear unpublished after the recorded library

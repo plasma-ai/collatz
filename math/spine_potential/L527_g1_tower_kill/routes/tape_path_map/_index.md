@@ -44,18 +44,27 @@ the two meet only at the war statement itself.
    tier rides the open shells.
 
 2. **HELD — [[g1_tower/L601_tape_infinitude_form/_index|L601]], the
-   tape-infinitude form (tier 0, read live; the standing verify docket
-   carries its fresh-context pass).** **L527 ⟺ TIF\***: every parity
+   tape-infinitude form (tier 0, read live; its pooled docket pass
+   returned refuted-as-stated on card-surface defects with the core
+   ν/TIF\* content and the H1⇒DIV\* note independently re-derived
+   SOUND — the card carries the repairs).** **L527 ⟺ TIF\***: every parity
    word with DIV\*(w) ∧ H1(w) has 2-adic seed `ν(w)` with infinitely
    many nonzero binary digits — the war statement in tape currency,
    with the single non-positional input named (integrality of `ν(w)`;
    `ν` is Bernstein's Φ by the machine-checked identification cited on
    the card, so TIF\* is a slice of the open half of the
    Bernstein–Lagarias Periodicity Conjecture). An equivalence, never a
-   reduction — the link buys the vocabulary, not distance.
+   reduction — the link buys the vocabulary, not distance. The DIV\*
+   conjunct is redundant on the integer slice (the card's own note:
+   H1 implies DIV\* on positive integers), so the demand this map must
+   ultimately consume is ONE tail — H1's eventually-always quantifier —
+   never a pair.
 
 3. **HELD — [[g1_tower/L600_post_tape_universality/_index|L600]],
-   post-tape universality (tier 0, read live; same docket).** No
+   post-tape universality (tier 0, read live; its docket pass refuted
+   the THEOREM 2(3) clearance-stability clause — excised on the card —
+   while T1, LEMMA A, and the zero-access components survived; this
+   link rides only the survivors).** No
    finite window of positional anchor-stream data forces a new
    inverse-cylinder bit: any proof of TIF\* consumes (i) the infinite
    tail, (ii) the seed's own bitlength, or (iii) pre-killed archimedean
@@ -119,7 +128,25 @@ the two meet only at the war statement itself.
    all — any t2 proof must consume `ν(w)`-integrality on the
    `DIV* ∧ ¬H1(episode-unbounded)` word class; the wall above is
    thereby strengthened from "must consume pd-anchor structure" to
-   "must consume the one non-positional input".
+   "must consume the one non-positional input". Further walls on the
+   integrality currency, each theorem-grade on its carrier: the FLOOR
+   branch is dead with obstruction
+   ([[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
+   zero Diophantine quality at the real place; the 2-adic proximity
+   bijection — no size/approximation-quality comparison closes the
+   pinch at either place); finite clearance-conditioned demands
+   supported on one late consecutive pd-anchor block force no bit
+   ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]);
+   and the clearance grammar carries zero demand beyond its threshold
+   quantifier (the CG threshold collapse on the door). The surviving
+   finite conditioning class — whole-history/positive-density demands —
+   is REAL and priced
+   ([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]),
+   and its provability pivot is localized to exactly ONE
+   consecutive-pd link past the seed horizon
+   ([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]:
+   the entry link is theorem-fed at every threshold; the second link
+   is where provability currently dies).
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
@@ -128,11 +155,41 @@ The composed warrant of the contiguous held prefix is tier 0 (links
 2–5 are tier-0 rows and leads; link 1 alone is tier 2) — the map
 asserts navigation, never standing.
 
+**First inhabitant asset on the gap docket (navigational, tier 0):**
+the AP-ramp family
+([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
+candidate proof, non-author audit pooled at the fleet level, graded
+rank 1 on this shell's ladder) is the first explicit infinite
+DIV\*∧H1 family with `ν(w)` proved-candidate irrational — the first
+object of the exact kind t2's strengthened wall demands (consuming
+`ν(w)`-integrality). It kills a slice, never L527: the transfer gap
+from eventual-AP schedules to arbitrary DIV\*∧H1 words is the whole
+remaining distance and is named on the lead.
+
+**Second inhabitant asset (navigational, tier 0):** the post-tape
+entry theorem
+([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]],
+candidate proof) manufactures, for every threshold `V`, a
+terminating-tape seed whose whole-history compliance chain is entered
+at a theorem-fed first link (steered exit depth via the 2-adic
+discrete logarithm of −7 base 9), with a constructed two-link witness
+at `V = 1`. It is the offense-side dual of the wall inventory: the
+weld demand's finite slices are realizable link-by-link except at
+exactly one localized place, so any instrument proving t1/t2 must
+consume precisely what the localization names — one consecutive-pd
+link past the seed horizon — and nothing weaker.
+
 ## The shorten answer of record
 
-This map was charted at the same reconciliation that walled the tape
-lane and priced the SUST instrument: the gap did NOT shorten — the
-instrument space narrowed (branch (i)-via-tape dead; fixed-shift
-blindness named; the common-supplier hope refuted) and the walls are
-now theorem-grade on their carriers. Navigation improved; distance did
-not.
+This map was charted at the reconciliation that walled the tape lane
+and priced the SUST instrument, and re-reconciled after the
+clearance-side coset closure: the gap has NOT shortened — the
+instrument space narrowed again (branch (i)-via-tape dead; fixed-shift
+blindness named; the common-supplier hope refuted; and the clearance
+map's coset/S-unit injection faces priced closed, so the surviving
+demand load concentrates on exactly this map's currency — integrality
+of `ν(w)`), and the first candidate inhabitant family stands on the
+docket. The weld pass narrowed it once more: the demand is one tail
+(H1's), its finite slices are walled or realizable except at exactly
+one localized link, and two inhabitant assets now stand on the gap
+docket. Navigation improved; distance did not.

@@ -1,0 +1,6 @@
+$ bash <node>/scripts/lint.sh
+_index.md: Needs desc
+_index.md: Empty content
+No issues found (2 notes).
+No issues found.
+NODE_LINT_EXIT=0

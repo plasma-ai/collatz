@@ -9,10 +9,14 @@ non-positional input left in the problem is INTEGRALITY of the 2-adic seed
     nu(w) = lim_N (-C_N 3^{-O_N})  in Z_2,     nu(w) in Z_{>=0}  <=>  finitely
                                                many nonzero binary digits.
 
-This script exhibits, for the two structural templates that matter, the 2-adic
-seed's binary expansion refusing to terminate: R_N's bitlength grows linearly,
-its 1-bit count grows linearly, and the DIV exponent O_N*log2(3) - N grows.
-Everything is exact; the lift is my own (nothing read from the attack driver).
+This script tabulates, for the two structural templates that matter and AT THE
+CHECKED PREFIX LENGTHS ONLY, R_N's bitlength tracking N, its 1-bit count
+tracking N/2, and the DIV exponent margin 3^{O_N} vs 2^N growing.  A finite
+table proves nothing about the infinite expansion: whether nu(w) ever
+terminates on the DIV* and H1 class is exactly TIF*, the open target — no
+infinite behavior is claimed by this check.  Everything is exact (the ratio
+column is integer-rounded, never float); the lift is independent of any
+census driver.
 """
 from __future__ import annotations
 
@@ -55,6 +59,13 @@ def schedule_word(depths: list[int], gaps: list[int]) -> list[int]:
 L3 = Fraction(0)  # placeholder; exact comparisons below use integer powers
 
 
+def ratio_display(ones: int, n: int) -> str:
+    """Exact 3-decimal display of ones/n (integer rounding, no float)."""
+    thousandths = (1000 * ones + n // 2) // n
+    assert 0 <= thousandths < 1000
+    return f"0.{thousandths:03d}"
+
+
 def div_exponent(O: int, N: int) -> str:
     """Sign and rough size of O*log2(3) - N, via exact integer comparison
     3^O vs 2^N."""
@@ -95,10 +106,10 @@ for name, build in TEMPLATES.items():
         assert sum(etas) == bin(R).count("1")
         print(f"  {K:>4} {N:>6} {O:>6} {div_exponent(O, N):>11} "
               f"{R.bit_length():>11} {bin(R).count('1'):>10} "
-              f"{bin(R).count('1')/N:>7.3f}")
+              f"{ratio_display(bin(R).count('1'), N):>7}")
 
-print("\nReading: bitlength(R_N) ~ N and ones(R_N) ~ N/2 in both templates, so the")
-print("2-adic seed nu(w) has NO terminating binary expansion -- exactly the")
-print("access payment the record-increment law wanted, and it is there in the")
-print("2-adic seed, not in any integer.  L527 restricted to the DIV class says")
-print("precisely: no such word's nu(w) terminates.")
+print("\nReading (finite): at every tabulated K, bitlength(R_N) tracks N and")
+print("ones(R_N) tracks N/2 in both templates.  A finite table cannot prove")
+print("that the 2-adic seed nu(w)'s expansion never terminates -- that")
+print("assertion, on the DIV* and H1 word class, is exactly TIF*, the open")
+print("target this row poses, not a finding of this check.")

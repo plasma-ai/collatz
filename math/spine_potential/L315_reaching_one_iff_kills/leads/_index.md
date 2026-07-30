@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T07:51:57Z
+updated: 2026-07-30T18:18:29Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -18,11 +18,12 @@ certificate class whose validity is a universal obligation dies once a
 transported test is admitted that the class must pass and cannot. The
 factoring is TYPED: the nine rows have different targets and are not
 identified. The lead's own content is the DIRECTION LAW that measures each
-row's reach -- a row bars proofs of the conjecture exactly when its barred
-target is a CONSEQUENCE of the conjecture in the interface's language, which
-holds for exactly two of the nine; for five the bridge a common-target
-theorem would need has EMPTY CODOMAIN, so it is unachievable rather than
-merely unproved. The route the direction law opens then CLOSES: enriching the
+row's reach: consequencehood is equivalent to EVERY target-falsifying
+companion falsifying the conjecture, but is only sufficient for any one
+recorded companion. Exactly two rows get the free upgrade; exactly five
+Type-C entries have unavailable method shapes, while the L5/L118 candidate
+domains are inhabited and remain component-relative. The route the direction
+law opens then CLOSES: enriching the
 ghost interface with the 2-adic affine integrality L34's own residual names
 yields a Collatz-species divergence problem, dropping the nondegeneracy clause
 leaves class A by an order-N Ax3 violation, and no FINITE-modulus approximation

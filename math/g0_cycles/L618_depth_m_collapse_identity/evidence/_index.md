@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:15:00Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T17:46:02Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity/evidence
@@ -20,6 +20,11 @@ updated: 2026-07-30T13:12:38Z
 [[g0_cycles/L618_depth_m_collapse_identity/_index|..]]
 
 [[g0_cycles/L618_depth_m_collapse_identity/evidence/main.py|main.py]]: ...
+
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/_index|size_law_135/]]: The independent exact 135-pair re-derivation: factor-two rescaled
+bracket by integer cross-multiplication on every pair, zero
+sandwich/splitting/valuation exceptions, the (14,11) wall and T-form
+j = 11 slack fixtures, CF ladder certified through index 17.
 
 [[g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index|verify/]]: Pool #3 steward's independent verification instruments for L618:
 main.py (the adversarial harness; frozen-pin author re-run + planted

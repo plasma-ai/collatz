@@ -111,10 +111,15 @@ navigation, never standing.
    fixed-conductor certificate is dominated at every depth
    ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
    fixed_conductor_class_demands lead]]; conductor uniqueness,
-   reach bound, crossover k ~ 48.3) -- the surviving shape on this
-   half is a STRUCTURAL OMISSION PROOF (a proof, never an
-   enumeration, that the candidate-realizable reach misses the
-   demanded residue), which is therefore g1's posed residue
+   reach bound, crossover k ~ 48.3) -- and the STRUCTURAL OMISSION
+   shape is DEAD AS POSED (closed in both frames: the word frame
+   refuted by an explicit 2^28-word candidate-legal family surjecting
+   Z/p, the point frame proven equivalent to the corner kill itself
+   via defect congruence + L240(3) -- no shortcut; the
+   structural_omission_reduction lead under L573). The residue
+   half's surviving shapes are exactly: one more prime of Delta
+   (threshold 3.33e8; sieve clean to 1e11) and mod-Delta
+   integrality, which is therefore g1's posed residue
    sub-problem. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies
@@ -166,16 +171,38 @@ navigation, never standing.
    UC_mS is the entire cost of raising the seam count, so the
    r >= 3 door question is where this gap's "every m > 92 at
    once" pressure goes next. The area-3 side's engine (the depth-m
-   collapse identity L618 + the UC_mS pose) has returned its first
-   products on that door: the frame rule at the whole close-or-kill
-   horizon and the mixed 2+1 rung (Theorem M21-X, the door's bar
-   item 6) both stand at candidate, bar-7 audits outstanding, and the
-   adjacent-support generalization is a filed lead; the
-   Delta-consumption side's first
-   uniform-in-m probe (one_defect_uck_rung) is at sea as a second
-   probe cell. The surviving frontier re-aims at the
-   area-3 NON-adjacent three-unit stratum, the depth-existence
-   residue, and the
+   collapse identity L618 + the UC_mS pose) now holds, all candidate
+   tier 0 with bar-7 audits pending on the pooled channel: the frame
+   rule at the whole close-or-kill horizon, the mixed 2+1 rung
+   (Theorem M21-X, the door's bar item 6), the size-law addendum on
+   L618's cofactor, and -- the 2.9 wave -- the selector package at
+   reduced hypotheses (W)/(G)/coprimality (H4 deleted), the
+   adjacent-depth analytic window (Delta > 20000, j >= 28,
+   conditional on the S1/S2 package), depth existence DECIDED at
+   8 <= j <= 117 (all 68 uncovered levels), and renewal theorems at
+   every fixed horizon and along low-digit runs to the intrinsic (G)
+   ceiling. The adjacent-support stratum falls to the coalescence
+   mechanism (adjacent_cluster_transport, candidate); the j = 8
+   area-3 branch of the sibling quotient pipeline is closed by exact
+   census (zero survivors in 390,339,040). What remains open on this
+   engine is exactly: the asymptotic depth-existence residue,
+   restated 2.10 at its sharpest -- the exact three-clause demand set
+   HR ∧ WR ∧ CP (the demand_set page), with HR a ladder-GROWTH
+   demand (Lévy-type: more than one bit of q-growth per index, or a
+   geometric gap with sharp ratio c_phi = 3.2706 between large-digit
+   positions, scoped to the a_j <= 2 levels; the run-length sentence
+   was one horn of a disjunction, and the arithmetic-average form is
+   REFUTED by exact witness), WR an exponential renewal allowance,
+   and CP an effective gcd(2^d-1,3^d-1) demand that collides with
+   the ineffective BCZ frontier -- with the
+   L328-plus-finite-prefix avenue WALLED (the door's obituary;
+   the walling brick is L328 used against itself) -- and the
+   non-adjacent three-unit stratum; the Delta-consumption side's
+   first uniform-in-m probe (one_defect_uck_rung) is at sea as a
+   second probe cell. The surviving frontier re-aims at the
+   area-3 NON-adjacent three-unit stratum, the ladder-growth
+   residue,
+   and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
    s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is

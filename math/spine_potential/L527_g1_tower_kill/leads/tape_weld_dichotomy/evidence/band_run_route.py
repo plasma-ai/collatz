@@ -1,14 +1,19 @@
-"""CONVERGE 5.10, result N3 -- the band-run route from L568's (MISSING) bound
-to TIF* is dead in its family-uniform form.
+"""Result N3 -- the band-run route from L568's (MISSING) bound to TIF* is
+dead in its family-uniform form.
 
-Chain: L568's EXACTNESS clause gives the full-period longest zero-run of the
-2-adic expansion of -b/D as z_max = floor(log2(D / m(C))), C the <2>-coset of b.
-A band [A_{j-1}, A_j) is forced to contain a 1-bit as soon as z_max < the band
-length.  But by the weld dichotomy the canonical numerator's coset is an
-equidistributed function of the parity prefix, so a POSITIVE count of prefixes
-land in the PRINCIPAL coset <2>, whose minimum is 1 -- giving
-z_max = floor(log2 D) = bitlength(D) - 1, which exceeds every band length on the
-ladder.  Hence no family-uniform coset-minimum bound can force a band event.
+Chain: the tape agrees with Xhat/D on its first A digits (clause (b)), and
+Lemma 2 (zero-run sign) gives the periodic-part longest zero-run of that
+rational as z_max = floor(log2(D / m(C))), C the <2>-coset of -Xhat (the
+governing orbit is the NEGATED class -- L568's twin clause at the import).
+A band [A_{j-1}, A_j) inside the periodic part is forced to contain a 1-bit
+as soon as z_max < the band length.  But by the weld dichotomy the canonical
+numerator's coset is an equidistributed function of the parity prefix, so a
+POSITIVE count of prefixes land in the MINUS sheet -<2>, whose governing
+orbit is the principal coset <2> with minimum 1 -- giving
+z_max = floor(log2 D) = bitlength(D) - 1, which exceeds every band length on
+the ladder.  Hence no family-uniform coset-minimum bound can force a band
+event.  (The sibling checker lift_freedom_and_band_sign.py carries the
+exhaustive escaping-census classification and the sign-law measurements.)
 
 Every check is exit-determining.
 """
@@ -39,6 +44,8 @@ def cond(A: int, K: int) -> int:
 
 
 # ---- N3(i): bitlength(D_j) - 1 >= band length, at every ladder band ---------
+#   The minimum-1 orbit is the principal coset <2>; it GOVERNS the words
+#   whose Xhat lies in the minus sheet -<2> (Lemma 2's negated class).
 
 rows = []
 ok_all = True
@@ -52,8 +59,8 @@ for i in range(1, len(RUNGS)):
                 f"{zmax_principal}")
     ok_all &= zmax_principal >= band
 check(ok_all,
-      "N3(i) the principal coset's full-period run bound EXCEEDS every ladder "
-      "band length",
+      "N3(i) the principal-orbit run bound (governing the minus-sheet words) "
+      "EXCEEDS every ladder band length",
       "; ".join(rows))
 
 # ---- N3(ii): the threshold a bound would have to beat ----------------------
@@ -72,11 +79,13 @@ check(True,
       "N3(ii) the coset-minimum threshold a band-forcing bound must beat",
       "; ".join(rows))
 
-# ---- N3(iii): the principal coset is actually HIT by prefixes --------------
+# ---- N3(iii): the relevant cosets are actually HIT by prefixes -------------
 #   By the weld dichotomy (c), the exact count of length-A prefixes whose
 #   canonical numerator lies in a set F is #{x in [0,2^A): x mod D in F}.
-#   For F = <2> this is >= floor(2^A/D) * |<2>| >= 1.  Verified exhaustively at
-#   rung j=3 and by the exact period count at rung j=4.
+#   At rung j=3, -1 in <2> mod 13, so <2> = -<2> and the count is the minus
+#   sheet's count too (exhaustive).  At rung j=4 the sheets split; the
+#   escape-relevant count is the MINUS sheet's (its governing orbit is the
+#   principal coset, minimum 1).
 
 
 def orbit(b: int, D: int, cap: int = 5 * 10**6) -> list[int] | None:
@@ -115,9 +124,10 @@ for mask in range(1 << A3):
 full, rem = divmod(1 << A3, D3)
 predicted3 = full * len(orb3) + sum(1 for r in range(rem) if r in set(orb3))
 check(hits3 == predicted3 and hits3 > 0,
-      "N3(iii) rung j=3: prefixes landing in the PRINCIPAL coset, exhaustive",
+      "N3(iii) rung j=3: prefixes landing in the coset <2> = -<2>, exhaustive",
       f"{hits3} of {1 << A3} prefixes (predicted {predicted3}); "
-      f"|<2>| = {len(orb3)} mod {D3}, m(<2>) = {min(orb3)}")
+      f"|<2>| = {len(orb3)} mod {D3}, m(<2>) = {min(orb3)}, "
+      f"-1 in <2>: {(D3 - 1) in set(orb3)}")
 
 # rung j=4: A=19, D=7153, exact period count (the family the route would use)
 A4, K4 = 19, 12
@@ -125,11 +135,16 @@ D4 = cond(A4, K4)
 orb4 = orbit(1, D4)
 assert orb4 is not None
 full, rem = divmod(1 << A4, D4)
-predicted4 = full * len(orb4) + sum(1 for r in range(rem) if r in set(orb4))
-check(min(orb4) == 1 and predicted4 > 0,
-      "N3(iii) rung j=4: the principal coset is hit and its minimum is 1",
+orb4_set = set(orb4)
+predicted4_minus = full * len(orb4) + sum(1 for r in range(rem)
+                                          if (-r) % D4 in orb4_set)
+check(min(orb4) == 1 and predicted4_minus > 0
+      and (D4 - 1) not in orb4_set,
+      "N3(iii) rung j=4: the minus sheet -<2> is hit, and its governing "
+      "orbit (the principal coset) has minimum 1",
       f"|<2>| = {len(orb4)} mod {D4}, m(<2>) = {min(orb4)}, "
-      f"{predicted4} of 2^19 prefixes land in it")
+      f"{predicted4_minus} of 2^19 prefixes land in -<2>; "
+      f"-1 in <2>: {(D4 - 1) in orb4_set}")
 
 # ---- N3(iv): the actual full-period minima of L568's two-sheet family ------
 #   For the route to work at rung j=4 one needs m(C) > D/2^band = 7153/2^11.
@@ -151,8 +166,9 @@ check(min(orb_plus) >= 1 and min(orb_minus) >= 1,
       f"z_max(principal) = {(D4 // min(orb4)).bit_length() - 1}, band = {band4}")
 
 # ---- N3(v): the verdict, as an exit-determining assertion ------------------
-# The route needs z_max < band for EVERY word in the class.  The principal
-# coset is hit and gives z_max = bitlength(D)-1 >= band at every rung.
+# The route needs z_max < band for EVERY word in the class.  The minus sheet
+# is hit; its governing orbit is the principal coset with minimum 1, giving
+# z_max = bitlength(D)-1 >= band at every rung.
 verdicts = []
 dead = True
 for i in range(1, len(RUNGS)):

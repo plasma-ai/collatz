@@ -1,0 +1,64 @@
+{
+  "arithmetic": "exact modular integers; direct full-rho cross-checks",
+  "family": "all cyclic adjacent-pair plus separated-singleton seam configurations",
+  "rows": [
+    {
+      "j": 7,
+      "p": 485,
+      "q": 306,
+      "D_sign": 1,
+      "counts": {
+        "valid": 171274,
+        "wrap": 1660,
+        "cyclic_edge_extension": 2719,
+        "nonwrap": 169614,
+        "original_fixedcut": 168555,
+        "hits": 0
+      },
+      "direct_update_checks": 1200,
+      "direct_update_checks_by_case": {
+        "pair01": 353,
+        "absent": 647,
+        "singleton0": 100,
+        "pair_last0": 100
+      },
+      "valid_rows_by_case": {
+        "pair01": 353,
+        "absent": 169614,
+        "singleton0": 954,
+        "pair_last0": 353
+      },
+      "hits": []
+    },
+    {
+      "j": 8,
+      "p": 1054,
+      "q": 665,
+      "D_sign": -1,
+      "counts": {
+        "valid": 814892,
+        "nonwrap": 811526,
+        "original_fixedcut": 810753,
+        "wrap": 3366,
+        "cyclic_edge_extension": 4139,
+        "hits": 0
+      },
+      "direct_update_checks": 1200,
+      "direct_update_checks_by_case": {
+        "absent": 1000,
+        "singleton0": 100,
+        "pair_last0": 100
+      },
+      "valid_rows_by_case": {
+        "absent": 811526,
+        "singleton0": 1047,
+        "pair_last0": 2319
+      },
+      "hits": []
+    }
+  ],
+  "total_valid": 986166,
+  "total_wrap": 5026,
+  "total_nonwrap": 981140,
+  "total_hits": 0
+}

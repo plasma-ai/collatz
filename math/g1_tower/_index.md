@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-07-30T19:35:45Z
 ---
 
 # g1_tower
@@ -211,10 +211,11 @@ preserved termwise. Map: T.
 parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
 across a gap-1 hop are coprime, so every cofactor-conditioned local
 law is satisfied vacuously on the near-critical regime and repairs
-nothing there; R-2, divergent-side self-termination — the
+nothing there; R-2, divergent-side self-termination, stated as an
+explicit conditional on L579(iv) — conditional on that row, the
 near-critical gap-1 non-increasing-bank regime cannot persist as a
-tail on a divergent orbit (L579(iv)), so a divergent orbit leaves
-it infinitely often. Exit density is not claimed. Map: T.
+tail on a divergent orbit, so a divergent orbit leaves it
+infinitely often. Exit density is not claimed. Map: T.
 
 [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595_pd_pair_three_log_exclusion/]]: L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
 route; conditional on the L591 archimedean import for the u ≠ 1
@@ -255,16 +256,19 @@ rate, financing horizon, clearance caps, carry tax,
 last-argmax-is-pd, tie-safe pd-reset propagation, terminal-reset
 deferral inflation, and the (★) score/bank identity by citation.
 Bookkeeping consolidation; bounds nothing; not a discriminator;
-twin-symmetric throughout. Map: T.
+plus-lane (3x+1) only — the twin carry has the opposite sign (the
+5→7→10→5 fence on the card). Map: T.
 
 [[g1_tower/L600_post_tape_universality/_index|L600_post_tape_universality/]]: L600 (post-tape universality, the finite-window obstruction
-theorem): every finite word of positional anchor-stream data —
-parities, depths, gaps, bank comparisons, regime/exit types,
-stretch lengths, 3-adic writes, pd flags, clearance thresholds —
+theorem): every finite odd-start parity word — with the window
+data it determines: depths and gaps of in-window runs, bank
+comparisons, regime/exit types, stretch lengths, 3-adic writes —
 is realized on a positive integer orbit strictly after tape
 exhaustion, with access payment exactly 0. No finite-window
-positional conditioning forces a new inverse-cylinder bit; deletes
-a class of proofs, kills nothing. Map: T.
+positional conditioning forces a new inverse-cylinder bit; pd
+flags and clearances are NOT window data — they read the unbounded
+future (the clearance fence on the card). Deletes a class of
+proofs, kills nothing. Map: T.
 
 [[g1_tower/L601_tape_infinitude_form/_index|L601_tape_infinitude_form/]]: L601 (the tape-infinitude form): L527 with the block machinery
 removed — divergence and H1 are exactly positional
@@ -283,9 +287,10 @@ Map: T.
 hop with both endpoint mantissas <= M has bank length
 d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
 range restriction — a displayed effective form of L580(a)'s
-bounded-endpoint face, gap hypothesis deleted; plus the single-sided
-low-landing source-bank floor at kappa = 1 and the C→T value-transfer
-lemma behind T-side uses of L29(i). Map: T.
+bounded-endpoint face, gap hypothesis deleted, every L591-consuming
+display an explicit conditional on repaired L591(A.4)/(C.2)/(C.3);
+plus the single-sided low-landing source-bank floor at kappa = 1 and
+the C→T value-transfer lemma behind T-side uses of L29(i). Map: T.
 
 [[g1_tower/L611_ess_uniform_count_import_row/_index|L611_ess_uniform_count_import_row/]]: L611 (the ESS/Evertse-Győry uniform-count import row): the
 coefficient-uniform bound for nondegenerate solutions of a linear
@@ -298,16 +303,20 @@ Imported as published; no height or location bound. Map: none.
 to L580's endpoint-only bridge identity give an explicit whole-orbit
 bound on every fixed-span low-bank pair, a prefix-free close-pair
 budget, uniform upper-Banach-density zero for every fixed bank, and
-an explicit return-gap exception distribution. Counts but does not
-locate; no effective last exception or pd transfer. Map: T.
+an explicit return-gap exception distribution — stated as an explicit
+conditional on the L580(b) and repaired-L611 carriers. Counts but does
+not locate; no effective last exception or pd transfer. Map: T.
 
 [[g1_tower/L613_pair_uniform_census_rate/_index|L613_pair_uniform_census_rate/]]: L613 (the pair-uniform census and its rate ceiling): ESS
 coefficient-uniformity makes the L612 count orbit-free and bank-free —
 for every ordered mantissa pair, at most B_W depths land on it after W
 hops, with no divergence hypothesis at all — which upgrades to an
 explicit square-root bank-record law uniform in window position, and
-which is SHARP: no multiplicity bound can force a faster rate. Prices
-the census currency for the rank-1 door's supply lane. Map: T.
+which is SHARP: the finite Eulerian word saturates the pigeonhole, so
+no multiplicity bound can force a faster window rate (onset/rarity
+scoped to the finite extremal object). Stated conditional on the
+L580(b)/L611/L612 carriers as repaired. Prices the census currency
+for the rank-1 door's supply lane. Map: T.
 
 [[g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): an explicit anchor word with
 DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, so no

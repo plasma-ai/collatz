@@ -1,22 +1,16 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence
 desc: |
-  The lead's machine faces: residue_floor.py enumerates min I_0(j, j-t)
-  exactly by cylinder residues (validated against a direct carry
-  recurrence through j = 12); check_proved_floor.py checks every
-  enumerated minimum against the candidate proof's rational certificate;
-  relaxation_probe.py verifies the flat size-relaxed witness rows in
-  exact Fraction arithmetic with the d-1 boundary mutation firing;
-  candidate_b_probe.py verifies the defined-c e.p. prefix floor and
-  refutes the order-only column; census_audit.py and census_source.py
-  verify the ACCEPT census (bijection, three semantics, direct-vs-tree
-  agreement, gauge and ledger mutations); floor_scan.py is the ordered
-  minima scanner behind the growth signal. main.py runs the bounded legs
-  and exits 0 iff every decisive check is green.
+  The lead's machine faces: exact enumerators and certificates for the
+  fixed-t rung, the relaxation-wall witnesses, the defined-c prefix
+  floor, the ACCEPT census (bijection, semantics agreement, gauge and
+  ledger mutations), the ordered-minima scanner, and the
+  selection-price table with the r_V threshold checker. main.py runs
+  the bounded legs and exits 0 iff every decisive check is green.
 tags: []
 sources: []
 created: 2026-07-30T08:21:36Z
-updated: 2026-07-30T11:55:00Z
+updated: 2026-07-30T13:40:30Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence
@@ -31,6 +25,8 @@ updated: 2026-07-30T11:55:00Z
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/check_proved_floor.py|check_proved_floor.py]]: ...
 
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/check_threshold_formula.py|check_threshold_formula.py]]: adversarial exhaustive check of the r_V threshold formula (N = 2..13, V <= 64, all F).
+
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/floor_scan.py|floor_scan.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/main.py|main.py]]: ...
@@ -38,6 +34,18 @@ updated: 2026-07-30T11:55:00Z
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/relaxation_probe.py|relaxation_probe.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/residue_floor.py|residue_floor.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/selection_price.cpp|selection_price.cpp]]: the exact-integer exhaustive driver behind the table.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/selection_price.csv|selection_price.csv]]: the exact count-vs-F selection-price table (N = 16..28, V in {1,2,4,8}, all F).
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/threshold_formula_check.json|threshold_formula_check.json]]: its result record (6,264,870 evaluations, zero failures; strict-inequality mutation fires).
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/threshold_lemma|threshold_lemma]]: Self-contained candidate argument for the exact all-N nonemptiness
+threshold r_V of the outer ACCEPT surrogate: necessity from the
+all-ones-prefix gauge ceiling before the last V-dip, sufficiency by
+the constructive word 1^(r_V-1) 0 1^(N-r_V); checked adversarially at
+N = 2..13, V <= 64 (6,264,870 evaluations, zero failures).
 
 ***
 

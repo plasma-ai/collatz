@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower/L599_record_skeleton_package/evidence
@@ -20,6 +20,14 @@ updated: 2026-07-30T05:50:00Z
 the whole harness — the orbit sweep, parts (a)-(g), the exact-rational
 telescope, and the four mutation controls; prints a JSON verdict and
 exits 0 iff zero failures with all four controls firing.
+
+[[g1_tower/L599_record_skeleton_package/evidence/verify/_index|verify/]]: The keeper harness of the independent adversarial pass that
+adjudicated the pre-repair statement refuted-as-stated -- the
+unqualified twin-symmetry clause fell to the exact 5 -> 7 -> 10 -> 5
+certificate this leg carries -- while the plus-lane package (a)-(h)
+survived: direct all-pairs comparisons at every relevant
+time/anchor, no suffix-array primitive shared with the author. The
+repaired statement's PLUS-LANE ONLY fence consumed those findings.
 
 ***
 
