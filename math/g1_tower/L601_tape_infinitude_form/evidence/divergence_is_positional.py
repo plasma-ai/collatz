@@ -55,6 +55,7 @@ for n in [3, 7, 27, 41, 97, 703, 26623, 12345, 99999]:
     worst = max(worst, bad)
     print(f"    n={n:6d}: 120 prefixes, mismatches = {bad}")
 print(f"    worst mismatch count across seeds: {worst}")
+assert worst == 0, "exact identity x_N = P_N (n + S_N) failed"
 
 print()
 print("B. DIV* on the divergent-shaped templates (must grow) vs real orbits")
@@ -100,5 +101,8 @@ for n in [27, 703, 26623, 99999]:
         v = P * (1 + S)
         mags.append(v.numerator.bit_length() - v.denominator.bit_length())
     P, S = ps[-1]
+    final = P * (1 + S)
+    assert final < 1, "real convergent orbit's DIV* value must end below 1"
     print(f"    real orbit n={n:6d} (len {len(word)}): DIV* log2 magnitude "
-          f"{mags} -> final {float(P*(1+S)):.6f}  (bounded: converges)")
+          f"{mags} -> final < 1 (exact Fraction comparison; bounded: "
+          f"converges)")

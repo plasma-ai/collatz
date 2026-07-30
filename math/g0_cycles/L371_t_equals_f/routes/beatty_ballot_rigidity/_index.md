@@ -105,7 +105,7 @@ teeth at word level.
 - **Variance floor (anti-concentration)**: for any admissible word,
   Var_j(d_j) >= 1/12 - O(D_E) (D_E the discrepancy of {cj}) -- the
   integer parts cannot cancel the forced fractional-part spread
-  (numerically min_m avg dist^2 = 0.083331 vs 1/12 = 0.083333), so
+  (numerically min_m avg dist^2 = 0.083331 vs 1/12 = 0.083333...), so
   Jensen is never tight: the first-order pinch provably loses a
   positive amount. REFINE NOTE (open, named obstruction): the +0.0168
   quantification of the Jensen defect is NOT a theorem -- the third

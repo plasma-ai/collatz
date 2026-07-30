@@ -1,14 +1,16 @@
 ---
 name: spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law
 desc: |
-  Lead: the three fronts' integrality demands are one normal form
+  Lead: four lanes' integrality demands are one normal form
   (one-sided small-representative avoidance on a 3^D-vs-2^H affine
-  lattice) bridged by the affine-square identity. Reductions exact,
-  but the shared object is a coordinate system, not an instrument
-  (three refuting witnesses). On the CARRY corner (C-Delta) is
-  proved exactly equivalent to non-realization: no further
-  coordinate change is progress; height/Liouville pinches have zero
-  margin. Missing object: a band-to-digit transfer. Tier 0.
+  lattice) bridged by the affine-square identity -- G0 corner, CARRY
+  seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
+  the epsilon=2 instance, an equivalent formulation). Reductions
+  exact, but the shared object is a coordinate system, not an
+  instrument (three refuting witnesses). On the CARRY corner
+  (C-Delta) is proved exactly equivalent to non-realization: no
+  further coordinate change is progress; height/Liouville pinches
+  have zero margin. Missing object: a band-to-digit transfer. Tier 0.
 tags: []
 sources: []
 status: open
@@ -95,6 +97,83 @@ its named witness.
   `B = σ 3^b D_prev^{-1}`: the schema at `ε = Δ`, `I = [1,L]`. The window and
   the chain-head/per-prime/dedup filters are load-bearing — L568's own row
   records that the unwindowed form is FALSE.
+
+## The fourth lane: the G1 tape demand is the same normal form
+
+For a parity word `w = (ω_0, ω_1, …)` put `O_N = Σ_{k<N}ω_k`, `C_0 = 0`,
+`C_{N+1} = 3^{ω_N}C_N + ω_N 2^N`, `P_N = 3^{O_N}/2^N`,
+`S_N = C_N/3^{O_N} = Σ_{k<N}ω_k 2^k 3^{−O_{k+1}}`, and the least cylinder
+representative `R_N = [−C_N 3^{−O_N}]_{2^N}` (`R_0 = 0`). Write
+`DIV*(w)` for `P_N(1+S_N) → ∞`.
+
+> **CYLINDER EQUIVALENCE (tier 0, own chain).**
+> 1. For every infinite binary word `w` the following are equivalent: `(R_N)` is
+>    bounded; `(R_N)` is eventually constant; the lift-bit expansion
+>    `R_N = Σ_{k<N}η_k2^k`, `η_k = (R_{N+1}−R_N)/2^N ∈ {0,1}`, has finitely many
+>    ones; the 2-adic seed `ν(w) = lim R_N` is a nonnegative rational integer;
+>    a nonnegative rational integer realizes every letter of `w`.
+> 2. Under `DIV*(w)` that integer is positive and its `T`-orbit tends to
+>    infinity. The qualifier is necessary: the all-even word has `R_N = 0` for
+>    every `N` and no positive realizer, and `DIV*` removes exactly that case.
+
+*Proof.* `2^N x_N = 3^{O_N}r + C_N` by induction on the two branches. Modulo
+`2^N`, `−C_{N+1}3^{−O_{N+1}} ≡ −C_N3^{−O_N}` (on `ω_N = 1` the discrepancy is
+`−2^N3^{−O_N−1}`), so `R_{N+1} ∈ {R_N, R_N+2^N}`: `(R_N)` is **nondecreasing**
+and bounded ⟺ eventually constant (a jump `2^N > B` is impossible) ⟺ the
+`η`-expansion terminates ⟺ `ν(w) ∈ Z_{≥0}`. The realizing set of the
+length-`N` prefix is one residue class mod `2^N` — the two lifts `r`, `r+2^N` have
+endpoints differing by the odd `3^{O_N}`, hence opposite parities, so exactly
+one continues (this is
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2, and its
+one-step specialization is re-proved here) — and that class is `R_N`. If
+`R_N = r` eventually then `r ≡ R_N (mod 2^N)` for all `N`, so `r` realizes `w`;
+conversely a realizer `r ≥ 0` has `R_N = r` once `2^N > r`. For 2: `r = 0`
+forces the all-even word, whose `P_N(1+S_N) = 2^{−N} → 0`; and with `r ≥ 1`,
+`T^N(r) = P_N(r+S_N)` is sandwiched, `P_N(1+S_N) ≤ T^N(r) ≤ rP_N(1+S_N)`. ∎
+
+**The schema instance.** With `W = {w : DIV*(w) ∧ H1(w)}`, `ε = 2`,
+`M_2 = 2^N` (schema arm `Q = 2^{N−1}`; equivalently index the query by one
+prefix — the affine bridge's own denominator at prefix `N` is `2^N`, and the two
+`Q`s must not be identified), `B_N = −C_N3^{−O_N}`, `W_off = {0}`, and the
+one-sided initial interval `I_L = [0,L]`, monotonicity of `(R_N)` gives
+
+```
+(R_N) unbounded  <=>  for every L there is N_0 with [B_N]_{M_2} not in I_L for all N >= N_0.
+```
+
+By the cylinder equivalence and
+[[g1_tower/L601_tape_infinitude_form/_index|L601]]'s (TIF\*) corollary, **L527's
+demand on the `DIV* ∧ H1` class is exactly this instance** — the same coordinate
+shape as the CARRY seed lane above, differing in the word class and in `I`'s
+left endpoint (`0` is admitted because the general-word realizer may be `0`;
+the CARRY lane's odd-endpoint requirement never meets that case).
+
+**The bridge and the sign-site, on this lane.** With `P = 3^{O_N}`, `Q = 2^N`,
+`δ = Q − P` odd, `r^σ = [−σC_NP^{-1}]_Q`, `s^σ = (Pr^σ + σC_N)/Q ∈ Z`:
+`σC_N = Q(s^σ − r^σ) + δr^σ`, `s^σ − r^σ ≡ σC_NQ^{-1} (mod |δ|)`, and the
+conductor residue is lift-invariant (`r ↦ r+qQ` sends `s ↦ s+qP`). The `+1`
+enters only through `C_N = Σ_{k<N}ω_k2^k3^{O_N−O_{k+1}}`; for `3x−1` this
+becomes `−C_N`, so `r^- = [−r^+]_Q`. **The identity transports to the twin, the
+conclusion does not:** if `R^+_N = r > 0` eventually then `R^-_N = 2^N − r → ∞`,
+so the twin's point is the negative 2-adic integer `−r`, never a positive
+rational integer.
+
+**Standing, stated exactly (do not overstate this section).** The ingredients
+are not new: part 1 is L601's own PROPOSITION (which already carries
+`ν(w) ∈ Z_{≥0}` ⟺ terminating expansion, the realization statement, and the
+`n = 0` exclusion by the same `2^{−N}` computation) and the boundedness route is
+this page's own lane-closure lemma, both re-proved here in own chain because
+those rows are tier 0 and cannot be proof edges; the classical contact is the
+Bernstein–Lagarias 2-adic conjugacy plus the characterization of `Z_{≥0} ⊂ Z_2`
+as the terminating expansions. What is new is the **identification**: the G1
+tape lane is the fourth inhabitant of this coordinate system. By the math
+layer's own labelling law this is an **equivalent formulation, not a
+reduction** — the target is not more tractable than TIF\*, it is TIF\* in these
+coordinates — and the page's standing reading is unchanged: the normal form is a
+coordinate system, not an instrument. Runnable check for this section (three
+independent legs, per-hop unique lift, both bridge signs, mutation classes):
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/_index|the
+tif_demand_law_reduction lead's evidence]] — the claim files once, there.
 
 ## The bridge: the affine-square identity
 

@@ -1,0 +1,128 @@
+{
+ "status": "pass",
+ "mutation": "none",
+ "digit_head_derived": [
+  1,
+  1,
+  1,
+  2,
+  2,
+  3,
+  1,
+  5,
+  2,
+  23,
+  2,
+  2,
+  1,
+  1
+ ],
+ "j_range": [
+  2,
+  12
+ ],
+ "rows": [
+  {
+   "j": 2,
+   "p_j": 3,
+   "q_j": 2,
+   "q_j1": 5,
+   "bits_Dj": 1,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 3,
+   "p_j": 8,
+   "q_j": 5,
+   "q_j1": 12,
+   "bits_Dj": 4,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 4,
+   "p_j": 19,
+   "q_j": 12,
+   "q_j1": 41,
+   "bits_Dj": 13,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 5,
+   "p_j": 65,
+   "q_j": 41,
+   "q_j1": 53,
+   "bits_Dj": 59,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 6,
+   "p_j": 84,
+   "q_j": 53,
+   "q_j1": 306,
+   "bits_Dj": 76,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 7,
+   "p_j": 485,
+   "q_j": 306,
+   "q_j1": 665,
+   "bits_Dj": 476,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 8,
+   "p_j": 1054,
+   "q_j": 665,
+   "q_j1": 15601,
+   "bits_Dj": 1040,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 9,
+   "p_j": 24727,
+   "q_j": 15601,
+   "q_j1": 31867,
+   "bits_Dj": 24712,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 10,
+   "p_j": 50508,
+   "q_j": 31867,
+   "q_j1": 79335,
+   "bits_Dj": 50491,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 11,
+   "p_j": 125743,
+   "q_j": 79335,
+   "q_j1": 111202,
+   "bits_Dj": 125725,
+   "upper": "lt",
+   "lower": "gt"
+  },
+  {
+   "j": 12,
+   "p_j": 176251,
+   "q_j": 111202,
+   "q_j1": 190537,
+   "bits_Dj": 176233,
+   "upper": "lt",
+   "lower": "gt"
+  }
+ ],
+ "failing_levels": [],
+ "undecided_levels": [],
+ "arithmetic_model": "Python unbounded integers; no floats; digits by exact power comparison; edges by directed 1200-bit mantissa bracket"
+}

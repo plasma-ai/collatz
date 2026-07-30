@@ -27,15 +27,25 @@ statement, proofs and evidence live on the row.
 
 ## The obstruction class (as the door consumes it)
 
-L600's COROLLARY: no theorem of the form
+L600's COROLLARY (as repaired on the row — its docket pass refuted the
+pd-flag/clearance constancy clause of THEOREM 2(3), and the card
+carries the clearance fence with the exact witness family): no theorem
+of the form
 
-    [any finite window of positional anchor-stream data — parity word,
-     depths, gaps, bank comparisons, regime/exit types, stretch
-     lengths, 3-adic writes, pd flags, clearance thresholds]
+    [any finite window of parity-letter anchor-stream data — parity
+     word, depths, gaps, stretch lengths, and the window quantities
+     LEMMAS A–C realize: bank comparisons, regime/exit types, 3-adic
+     writes]
         ⟹  I_J ≥ 1
 
-is true. Any proof of the surviving target must consume at least one
-input that is **not** positional on a finite window:
+is true. **pd flags and clearance thresholds are NOT in the free
+conditioning class**: pd is a suffix property of the whole future
+stream, its realized value at a window is not eventually constant in
+the completion representative (the row's clearance fence, witnessed),
+and conditioning on it is tail-consuming — class (i) below, never a
+finite-window freebie. Any proof of the surviving target must consume
+at least one input that is **not** parity-letter data on a finite
+window:
 
 - (i) the infinite tail itself — divergence, or H1's eventually-always
   quantifier on the infinite pd suffix;

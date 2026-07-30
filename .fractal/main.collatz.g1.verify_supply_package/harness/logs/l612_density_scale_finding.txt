@@ -1,0 +1,9 @@
+exact log(B_1) exponent E1 = 793437161472
+exact log(B_2) exponent E2 = 86093442000000000000000
+K_epsilon at epsilon=1 = 2
+E2 > E1: True
+For every M>=1, q_M>=1 and C_M(2)=q_M^2*(exp(E1)+exp(E2)) > exp(E2).
+Thus N_1=ceil(2*(C_M(2)+1)) > 2*exp(E2), hence log N_1 > E2.
+The pinned card's claim that its displayed density modulus first bites at N roughly exp(E1) is therefore false; the smallest allowed epsilon already invokes B_2.
+Secondary scope defect: C_M(1)=q_M^2*exp(E1), so the unqualified approximation C_M(1) roughly exp(E1) also suppresses arbitrary M-dependence.
+RESULT PASS: exact contradiction reproduced

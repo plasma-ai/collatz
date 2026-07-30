@@ -2,13 +2,15 @@
 name: g1_tower/L600_post_tape_universality
 desc: |
   L600 (post-tape universality, the finite-window obstruction
-  theorem): every finite word of positional anchor-stream data —
-  parities, depths, gaps, bank comparisons, regime/exit types,
-  stretch lengths, 3-adic writes, pd flags, clearance thresholds —
+  theorem): every finite odd-start parity word — with the window
+  data it determines: depths and gaps of in-window runs, bank
+  comparisons, regime/exit types, stretch lengths, 3-adic writes —
   is realized on a positive integer orbit strictly after tape
   exhaustion, with access payment exactly 0. No finite-window
-  positional conditioning forces a new inverse-cylinder bit; deletes
-  a class of proofs, kills nothing. Map: T.
+  positional conditioning forces a new inverse-cylinder bit; pd
+  flags and clearances are NOT window data — they read the unbounded
+  future (the clearance fence on the card). Deletes a class of
+  proofs, kills nothing. Map: T.
 tags: []
 sources: []
 id: L600
@@ -80,9 +82,11 @@ statement: |
   `v_3(m_i) = v_3(3^{O_{r_i}} y + C_{r_i} + 2^{r_i})`. On the family
   of THEOREM 1, `8y = 9^q − 1 ≡ −1 (mod 3^k)` as soon as `2q ≥ k`, so
   `y ≡ −8^{−1} (mod 3^k)` is the same residue for all large `q`.
+  Each `v_3(m_i)` is eventually constant in `q` (the numerator's
+  3-adic limit is nonzero — the stability step on the proof page).
   Hence `v_3(m_i)`, and therefore the corrected write
-  `W_3 = max(0, v_3(m') − v_3(m))`, is determined by the window word
-  together with that fixed residue.
+  `W_3 = max(0, v_3(m') − v_3(m))`, is determined for all large `q`
+  by the window word together with that fixed residue.
 
   THEOREM 2 (extended post-tape universality / access zeroing). Let
   `H ≥ 1`, `w ∈ {0,1}^H` with `w_0 = 1`, and let `q_0` be the odd
@@ -96,26 +100,52 @@ statement: |
      generalized-exit block `J` inside the window;
   3. every mantissa in the window is `≥` a quantity tending to
      infinity with `t`, so for all large `t` the hypothesis of
-     LEMMA A holds at every hop, and by LEMMAS A–C every bank
+     LEMMA A holds at every hop, and by LEMMAS A and C every bank
      comparison, regime/exit classification, exit type, stretch
-     length, 3-adic write, depth profile, pd flag and clearance in
-     the window takes its positional value — the same values for all
-     large `t`. (The stability is asymptotic in the representative —
+     length and 3-adic write in the window takes its positional
+     value — the same values for all large `t`; depths and gaps of
+     runs completing inside the window are fixed by `w` itself
+     (LEMMA B). (The stability is asymptotic in the representative —
      "for all large `t`" — not immediate.)
+
+  CLEARANCE FENCE (what part 3 does NOT say). No stability —
+  eventual or otherwise — is asserted for pd flags or clearances
+  read at window anchors: they read the unbounded future (LEMMA B's
+  attaining-index qualifier), and eventual constancy in `t` is
+  FALSE. Witness family: for `H = 2`, `w = (1,0)` (so
+  `q_0 ≡ 1 mod 4`) and any `r ≥ 1`, the longer parity prefix
+  `W_r = (1,0,0,1^r,0)` of length `K = r + 4` has a unique residue
+  class `q_r mod 2^K` with `q_r ≡ 1 (mod 4)`, so every
+  `q = q_r + s·2^K` stays in the original family, realizes `W_r`,
+  and — the first window anchor having depth 1 and even exit
+  `e = 1`, the anchor at window time 3 having depth `r` — gives
+  `Q_0 = D3(x_e) ≥ 3r − 2·2 = 3r − 4` directly from the definition:
+  the clearance is unbounded on arbitrarily late representatives of
+  this one fixed `(H, w)` family.
 
   COROLLARY (the exact obstruction class). No theorem of the form
 
-      [any finite window of positional anchor-stream data — parity
-       word, depths, gaps, bank comparisons, regime/exit types,
-       stretch lengths, 3-adic writes, pd flags, clearance
-       thresholds]
+      [any satisfiable condition on a finite window's positional
+       anchor-stream data — the parity word, or what it determines:
+       depths and gaps of in-window runs, bank comparisons,
+       regime/exit types, stretch lengths, 3-adic writes]
           ⟹  I_J ≥ 1
 
-  is true. Any proof of the surviving target must consume at least
-  one input that is NOT positional on a finite window:
+  is true. The antecedent must be a function of the window's parity
+  letters — satisfied by some word `w`, which THEOREM 2 realizes
+  with `I_J = 0`; THEOREM 2 realizes every parity word, not
+  arbitrary conjunctions of derived values. pd flags and clearance
+  thresholds are NOT in the conditioning class (the CLEARANCE FENCE
+  above): conditioning on them is outside this corollary's reach,
+  neither excluded nor licensed by it. Any proof of the surviving
+  target must consume at least one input that is NOT positional on
+  a finite window:
 
-  - (i) the infinite tail itself — divergence, or H1's
-    eventually-always quantifier on the infinite pd suffix;
+  - (i) the infinite tail itself — divergence, H1's
+    eventually-always quantifier on the infinite pd suffix, or any
+    future-reading window functional (pd flags and clearances are
+    of this kind — the fence family shows they genuinely read the
+    tail);
   - (ii) the seed's own bitlength — i.e. a statement non-uniform in
     the orbit, which is exactly the per-orbit ineffective variant
     [[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note]]
@@ -126,15 +156,18 @@ statement: |
 
   SHARPER FORM OF THE SAME FACT. `I_J` is not a function of the block
   at all: the same finite block word has a realization with
-  `I_J ≈ |word|/2` (the minimal lift `R_H`) and one with `I_J = 0`
-  (THEOREM 2). It is a property of *where in the seed's binary
-  expansion the block sits*, so an additive per-exit ledger cannot
-  carry it as a summand over positional conditioning. [map: T]
+  `I_J ≥ 1` (the minimal lift `R_H` — odd since `w_0 = 1`, so its
+  bottom bit alone pays; no `≈ |word|/2` estimate is claimed — for
+  `w = 1^H` the minimal lift `2^H − 1` pays `H`) and one with
+  `I_J = 0` (THEOREM 2). It is a property of *where in the seed's
+  binary expansion the block sits*, so an additive per-exit ledger
+  cannot carry it as a summand over positional conditioning.
+  [map: T]
 status: proved
 tier: 0
-depends_on: [L527, L577, L379]
+depends_on: [L527, L577, L379, L326]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower/L600_post_tape_universality
@@ -145,7 +178,9 @@ updated: 2026-07-30T05:50:00Z
 isometry of q -> (9^q-1)/8 composed with parity-cylinder lifting
 and the explicit Mersenne prefix), LEMMAS A-C (bank direction,
 depth profile, 3-adic writes positional), and THEOREM 2 (access
-zeroing with asymptotic window stability).
+zeroing with asymptotic stability of the window's bank and
+3-adic data; pd and clearance excluded per the statement's
+CLEARANCE FENCE).
 
 [[g1_tower/L600_post_tape_universality/evidence/_index|evidence/]]: Exact checks for post-tape universality: THEOREM 1 verified
 end-to-end on all 1,023 odd-start words at H <= 10; THEOREM 2 on
@@ -166,9 +201,14 @@ The COROLLARY is the exact obstruction class the rank-1 door consumes
 no finite-window positional conditioning forces a new inverse-cylinder
 bit, so any proof of the surviving target must consume (i) the
 infinite tail, (ii) the seed's own bitlength, or (iii) archimedean
-orbit-vs-seed data — and (iii) is pre-killed through L326 by the
-cross-horn entry-6 fence. An obstruction theorem: it deletes a class
-of proofs and proves nothing else (the fence below). The door-facing
+orbit-vs-seed data — and (iii) is pre-killed through
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] by the
+cross-horn entry-6 fence. The conditioning class excludes pd flags and
+clearances — the statement's CLEARANCE FENCE: they read the unbounded
+future and are unbounded over the representatives of a fixed word, so
+a theorem consuming them is neither excluded nor licensed here. An
+obstruction theorem: it deletes a class of proofs and proves nothing
+else (the fence below). The door-facing
 lead this row was minted from
 ([[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality]])
 keeps the obstruction class as the door consumes it.
@@ -182,9 +222,13 @@ A–C; THEOREM 2; the COROLLARY's contradiction shape. Consumed rows:
 [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, fenced
 — THEOREM U hop identity only, consumed by LEMMA A), L527's own
 definitions (`D3`, pd —
-[[spine_potential/L527_g1_tower_kill/_index|L527]]), and
+[[spine_potential/L527_g1_tower_kill/_index|L527]]),
 [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
-setting. Classical, statement-level, untranscribed: the parity-vector
+setting, and
+[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]
+(tier 1 — consumed by the COROLLARY's item (iii): the archimedean
+input class is pre-killed through it). Classical, statement-level,
+untranscribed: the parity-vector
 bijection (Terras/Everett; Lagarias's 2-adic conjugacy); lifting the
 exponent at 2. Nothing here consumes L305, L328, L378, L381 or L521.
 `evidence/main.py` composes the four checks and exits 0 — THEOREM 1
@@ -196,6 +240,13 @@ the class-invariance and identical-window legs; LEMMA C's residue
 constancy and the non-vacuity witness (a post-tape window carrying a
 nonempty stretch-1 type-B — bank-rise — block with access payment 0,
 at both a 3,171-bit and a 3,327,078-bit representative).
+`evidence/verify/` preserves the adversarial pass's two independent
+legs runnable, with exact bounded rerun commands on its README: a
+structurally disjoint reproduction of THEOREM 1 and the cylinder
+boundary data (backward closed-formula residues, bitwise Hensel
+lifting of `q`), and the CLEARANCE FENCE's witness construction
+(compatible `W_r` classes with certified lower bounds `Q_0 ≥ 3r − 4`
+on arbitrarily late representatives).
 
 ## What this does NOT establish
 
@@ -207,22 +258,34 @@ kill.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. Warrant honesty: THEOREM 1 carries
-one non-author within-chain pass; THEOREM 2 and LEMMAS A–C are
-author-recorded with within-chain machine verification; not tier 1;
-the independent fresh-context adversarial pass is commissioned (the
-standing verify docket). No novelty is claimed (standing embargo; the
-components are classical and named as such — the parity-vector
-bijection Terras/Everett with Lagarias's 2-adic conjugacy, lifting the
-exponent at 2 — and the inverse-cylinder construction is published in
-substance).
+Proved, tier 0 — author-recorded. An independent fresh-context
+adversarial pass adjudicated the pre-repair statement
+refuted-as-stated: THEOREM 2's part 3 falsely asserted eventual
+constancy of pd flags and clearances on a fixed finite word (the
+CLEARANCE FENCE's witness family is that pass's counterexample), and
+the pre-repair COROLLARY consequently misclassified clearance as
+finite-window positional data. THEOREM 1, LEMMA A, LEMMA B's
+qualified depth-run statement, LEMMA C (whose nonzero-3-adic-limit
+stability step, now on the proof page, that pass supplied), and the
+zero post-tape access components survived the pass at full strength;
+the statement on this card is the repaired one and claims exactly
+what the surviving proof forces. The repaired statement is
+author-recorded — not tier 1; its own fresh-context re-verification
+is owed. The pass's two independent harness legs are preserved
+runnable under `evidence/verify/`. No novelty is claimed (standing
+embargo; the components are classical and named as such — the
+parity-vector bijection Terras/Everett with Lagarias's 2-adic
+conjugacy, lifting the exponent at 2 — and the inverse-cylinder
+construction is published in substance).
 
 ## Known consumers
 
 - [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
   — the door's obstruction class is this claim's COROLLARY.
 - [[g1_tower/L601_tape_infinitude_form/_index|L601]] — its
-  positionality inventory cites LEMMA A for the bank direction.
+  positionality inventory derives the bank criterion inline from
+  THEOREM U and reads LEMMA A's measured census as corroboration (a
+  bare-id read, not a declared edge).
 - [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map]]
   — its entry-7 fence ("not a finite-window positional law at all")
   reads this row.
@@ -233,9 +296,17 @@ substance).
 
 - [x] Statement, proofs, and runnable evidence minted from the
   door-facing lead (which now points here).
-- [ ] Independent fresh-context adversarial verification
-  (commissioned).
+- [x] Independent fresh-context adversarial pass — pre-repair
+  statement adjudicated refuted-as-stated (THEOREM 2 part 3's
+  pd/clearance eventual constancy; the COROLLARY's clearance
+  misclassification); repaired: false clause excised, the CLEARANCE
+  FENCE added with the pass's witness family, the COROLLARY and
+  sharper form rescoped to what the surviving proof forces, the
+  L326 edge declared, and the pass's harness legs adopted under
+  `evidence/verify/`.
+- [ ] Fresh-context re-verification of the repaired statement.
 
 **Next:**
 
-1. The commissioned fresh-context verification pass.
+1. Re-verification of the repaired statement (the next pooled
+   docket).

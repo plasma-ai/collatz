@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T17:20:00Z
+updated: 2026-07-30T18:43:38Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/_proof
@@ -20,8 +20,11 @@ updated: 2026-07-29T17:20:00Z
 Setting as on the claim card. Throughout, `A(N) = 3^{O(N)}/2^N` is the tail
 multiplier, an even step multiplies `A` by exactly `1/2`, and an odd step by
 exactly `3/2` (evidence A9). Every supercritical term of `S(N)` is
-`(1/3)A(N)/A(j)` with `A(j) < A(N)`, hence exceeds `1/3`; so `S(N) > nu(N)/3`
-and the `nu`-statement implies the `S`-statement (evidence A2–A3).
+`(1/3)A(N)/A(j)` with `A(j) < A(N)`, hence exceeds `1/3`; so
+`S(N) >= nu(N)/3` — equality exactly through the empty sum (`nu(N) = 0`
+makes both sides zero; the inequality is strict whenever `nu(N) > 0`) —
+and the `nu`-statement implies the `S`-statement: unbounded `nu` forces
+unbounded `S` (evidence A2–A3).
 
 **Lemma 0 (even-run; the odd tame times are infinite).** Let
 `J = {j : w_j = 1, A(j) <= 2^W}`. Any positive orbit has infinitely many odd
@@ -98,7 +101,18 @@ pure word arguments. Case 2b is the unique step consuming the orbit
 (distinct values, L326(iii)), and some such consumption is required: the
 critical mechanical word has bounded multipliers in `(1/3,3)` and satisfies
 every word-level hypothesis at width `W` while sitting in no case — yet it
-fires the conclusion anyway through its record highs (evidence B1–B3). The
+fires the conclusion anyway through its positive-time record highs. The
+inventory `N >= 1` is load-bearing and the escape along it is proved, not
+computed: with `beta = 1/log2 3`, for `N >= 1`
+`A(N) = 3^{floor(N beta)}/2^N = 3^{-{N beta}}` lies in `(1/3, 1)` while
+`A(0) = 1`, so the all-time inventory has no positive record; irrational
+rotation gives infinitely many new minima of `{N beta}` among `N >= 1`,
+hence infinitely many positive-time record highs of `A`, and at each such
+record every earlier odd `j` is supercritical with count
+`nu(N) = floor(N beta) -> inf` and ratio below `3` (all values in
+`(1/3, 1)`). Evidence B1–B3 computes the finite schedule data on the shift
+of the word to its first `11` (shift 3); the infinite assertion is carried
+by the rotation argument alone. The
 door bar's demand that clause (ii) consume value growth, never word
 statistics, is met at exactly one named point.
 
@@ -108,10 +122,10 @@ Carried by the values-form exclusion, not by a carry-growth argument: a
 fixed realizer `x_0` realizes every prefix of the canonical slope-1/L3
 mechanical word, but
 [[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
-Theorem C excludes every positive integral orbit window with entering
-value `<= 2^B` from realizing the canonical prefix at each supercritical
-rung with `h' >= 8` and `B <= B_safe`, and `B_safe >= h' - 2` grows
-without bound along the rung ladder — so every fixed entering value is
+Theorem C (tier 0, cited) excludes every positive integral orbit window
+with entering value `<= 2^B` from realizing the canonical prefix at each
+supercritical rung with `h' >= 8` and `B <= B_safe`, and `B_safe >= h' - 2`
+grows without bound along the rung ladder — so every fixed entering value is
 excluded at some prefix length; the tail-level sentence is
 [[g2_divergence/z/L362_zk_fence_sentence/_index|L362]]'s. (A prior
 draft of this corollary argued through `Gamma -> inf` citing evidence

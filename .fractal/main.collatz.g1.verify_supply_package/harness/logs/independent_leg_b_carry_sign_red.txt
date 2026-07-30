@@ -1,0 +1,10 @@
+COMMAND: python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l610.py --leg B --mutation carry-sign --small-seed-max 750 --saturation-max-n 2000 --max-raw-steps 50000 --max-anchor-hops 300
+PYTHON: Python 3.13.12
+FAIL  B:raw_T_hop_checks
+PASS  B:direct_C_to_T_indexing
+PASS  B:distinct_anchor_pairs
+PASS  B:nonempty_realized_domain
+PASS  B:saturation_inputs_present
+SUMMARY B checks=5 mutation=carry-sign seeds=762 unique_anchors=2711 raw_steps=17615 generation=elementary-T-state-walk
+RESULT FAIL
+EXIT_CODE=1

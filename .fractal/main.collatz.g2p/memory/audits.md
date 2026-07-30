@@ -673,3 +673,114 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.10
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-30T18:27:54Z
+
+Central claim audited: **the band-to-digit transfer, constructed and
+re-coordinatized at candidate proof — (C1) exact digit extraction: the
+carry rational C_N/3^{D_N} telescopes, converges in Q_2 with
+v_2(S_2 − S_N) = H_N EXACTLY, so the plus seed m_* = −S_2 satisfies
+m_* ≡ −C_N 3^{−D_N} (mod 2^{H_N}) and the odd-cylinder form at H_N+1,
+general (d,g); (C2) the lift-correct zero-run/coset weld: the lifted
+long-division state s_i ≡ +C 2^{−i} (mod P) (the POSE's −C sign refuted —
+it computes the twin), zero runs ⟺ literal halvings ⟺ run-end hugging,
+with the exact unit condition g_{N−1} odd (CONVERGE's sharpening); (C3)
+the conditional quantitative criterion with its engine hypothesis named
+and undischarged; (CV1, CONVERGE's, proved statement) the engine
+interface is an IDENTITY — Q_N a_N/P_N = r̄_N + S_N, so F_N → ∞ ⟺
+r̄_N → ∞ ⟺ non-realization: an anchored-floor engine on a class IS the
+kill on that class, retiring the import-an-engine leg by theorem; (CV2)
+the branch criterion restating the datum at modulus ≤ 8 on the corner;
+(CV4) the parity criterion at modulus 2 (b_N even i.o. ⟹ no positive
+realization; sufficient, never necessary); (C4) the effective diagonal
+escape subclass (continuum aperiodic corner words with strict cylinder
+escape at rate ρ_{n+1} − ρ_n ≥ 2^{50n−1} and the shortcut↔mantissa
+coordinate weld r_N = (R_x(W)+1)/2), with its classical-cardinality-core
+caveat mandatory — plus RESOLVE's adaptive stress: the mod-2 target
+survived its first adversarial hunt (lookahead dodger floor 0.3886), the
+minimizer fails at scale, and the unguarded minimizer collapses onto the
+trivial cycle (CV1 made concrete).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I hand-walked CV1's derivation from the
+definition of a_N alone: Q_N a_N = P_N r̄_N + C_N is a rearrangement;
+dividing by P_N and taking the best anchored exponent
+L_N = ⌈log_2(P_N/a_N)⌉ = H_N − ⌊log_2(r̄_N + S_N)⌋ (never an exact
+power: a·2^k = 3^D is impossible), so the anchored-floor hypothesis
+with f(N) → ∞ and the conclusion it was posed to buy are one statement —
+airtight and elementary. I also hand-walked CV4's one-line proof (past
+onset b_N = m_N, a mantissa, odd) and C2's scope sharpening
+(C_{N+1} ≡ 2^{H_N}(2^{g_N}−1) mod 3; 3 | 2^g−1 ⟺ g even). (ii) Fresh
+computation, this session, my own FOURTH implementation written from the
+dossier statements alone (`tmp/review_scratch_4_10/review_audit.py`, no
+code shared with any upstream driver): 4,824 true-orbit states (hop law
+2^{H_N} m_N = 3^{D_N} m_0 + C_N and the CV1 identity exact; 3,944
+past-onset b_N = m_N-odd checks), 43,740 exhaustive tail-valuation
+checks at general (d,g) ∈ {1,2,3} (v_2(S_2 − S_N) = H_N exactly, via
+independent term summation), the constant word's closed forms at 60 hops
+(b_N = 3^{D_N}−1 even — CV4 fires; r̄_N = 2^{H_N}−1 — seed −1), and the
+PQ-alternating corner word at 40 hops (all low lift; CV1's F_best
+identity exact at every hop in integer bit arithmetic; b_N even at
+18/40 = 0.450, the coin-flip band; the +C and −C streams differ at every
+hop — the dictionary is sign-separating). Printed REVIEW-AUDIT PASS,
+exit 0, judged from my own output. (iii) RESOLVE spot-check: its
+own-implementation battery (r1–r4) re-ran at close with logs; I verified
+its quoted CV1/CV4 density numbers (0.489–0.521) are consistent with my
+independent 0.450 at a shorter horizon and a different implementation.
+
+Chain integrity: all three records carry the current `4.10` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (the standing harness gap — the build's activity schema
+carries no model column; CONVERGE recorded it as an attribution gap and
+did not book a model). No record failures this iteration — third
+consecutive clean chain; zero mathematical disagreements between the
+three seats (a first).
+
+Scope notes: the pose's MINIMUM and TARGET are met at candidate-proof
+rung; STRETCH landed as the deliberately diagonal C4 (does NOT pass the
+stabilization_bridge bar — consumes the datum but not through an
+orbit-level law, class self-selected not adaptive; files as a theorem ON
+the datum, never the door's first instrument). CV1 has a sequencing
+consequence with a theorem behind it: the chart's out-(iii)-over-(ii)
+re-rank now rests on proof, and the "find a Stewart/Yu/Bugeaud engine"
+leg must not be funded separately (CONVERGE radioed the root at p7,
+1B9B4BB2; RESOLVE upgraded its standing). C3 files WITH the mandatory
+overlap sentence (its core is the filed coset-floor identity in
+normalized form) and the low-lift scope note (the high-lift branch fired
+zero times on live corner words — it is the exhaustiveness leg, not an
+operative mechanism). The five failed approaches file with their bricks
+(1–4 theorems, 5 prose-judgment obstruction); CONVERGE's CV3 files as a
+failed construction with its named obstruction. No breakthrough flag is
+claimed by any seat and none is warranted — the honest headline is the
+transfer constructed + the kill restated at its cheapest known modulus
+(2), with the first adversarial evidence that the mod-2 target resists
+adaptive evasion. All product is tier 0 except the cited tier-1/2 rows;
+no mint is proposed by any seat (the lead is a lead); L583 and
+L647–L667 stay unspent by this chain.
+
+**Fingerprint addendum.** Audited-state token:
+`23d8c861c2c4596f90dcac2cb40e8437f721183a`, computed after all REVIEW
+writes (the band_to_digit_transfer lead with its 22-file
+four-implementation evidence tree, the stabilization_bridge frontier
+re-price with bricks and candidate death, the map entry-4 note, the
+floor_forced_word_law cross-cite, the family_n_band_unrealizable lead
+(the fifth-ride discharge), the pool3 adjudication executions (L571
+tier 1, L302 repoint, L584/L581/rung_transfer_break repairs), the
+keeper-leg grading notes, the L563 and beatty display-gate repairs,
+the generated-view regenerations, the memory fold, and both
+post-mortems; full gate battery green — exit 0) with the exact
+command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

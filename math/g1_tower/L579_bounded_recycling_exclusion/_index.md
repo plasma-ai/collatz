@@ -73,8 +73,12 @@ statement: |
   fixed, G → ∞): from d*(G, B) = α·⌈B/2⌉²·G + o(P), a stretch of
   length > ⌈B/2⌉²·G with first depth d and bank <= B forces
   ⌈B/2⌉ >= sqrt(d/(α·G))·(1 + o(1)), i.e.
-  B >= 2·sqrt(d/(α·G))·(1 + o(1)) — the constant is 2, and the o(1)
-  is (iii)'s inventory-scoped o(P) error, carried, never dropped (the
+  B >= 2·sqrt(d/(α·G))·(1 + o(1)) − 1 — exactly B >= 2·⌈B/2⌉ − 1,
+  never B >= 2·⌈B/2⌉: at fixed odd B the lost unit is NOT an o(1)
+  relative error, and no uniform variable-B asymptotic is proved
+  here, so no constant-2 lower bound on B itself is carried; the
+  ⌈B/2⌉ display is the claim, and the o(1) is (iii)'s
+  inventory-scoped o(P) error, carried, never dropped (the
   first-depth reading; nothing here bounds the depth a shorter
   stretch can REACH, which grows geometrically by (ii)).
   (vi) THE BANK TELESCOPE, EXACT (one line from THEOREM U per hop).
@@ -90,25 +94,38 @@ statement: |
   READING: the mantissa bank is funded, up to a log-in-count error,
   exactly by the accumulated depth-growth deficit against the
   critical ratio L3 — a bank spike of size S at hop N certifies
-  accumulated deficit >= S − log2(N+1) − log2 m_0. NOT claimed
-  (loud): no divergence of the deficit is asserted on general
-  gap-bounded tails — a bank spike at an enormous index can be
-  dwarfed by the log2(N+1) term; the exact display above is the
-  claim, nothing more. SCOPE, STATED LOUD. (iii) is windowed and
+  accumulated deficit >= S − log2(N+1) − log2 m_0. ON DIVERGENT
+  ORBITS the error is an orbit CONSTANT and the certificate is
+  N-FREE: FLOOR (consumed: L683 — on a divergent positive T-orbit
+  the reciprocal sum over its odd points converges, Σ 1/x_p < ∞;
+  anchor values are odd orbit points) gives
+  Σ_n eps_n <= (Σ_n u_n)/ln 2 < ∞ with
+  u_n = (2^{g_n} − 1)/(3^{d_n}·m_n), via
+  eps_n = log2(1 + u_n) <= u_n/ln 2 and u_n < 1/x_{r_{n+1}} (L379's
+  f-bracket) — so a bank spike of size S at ANY hop certifies
+  accumulated deficit >= S − C − log2 m_0, with C = Σ_n eps_n the
+  orbit's telescope constant (orbit-dependent; no effective bound
+  claimed). NOT claimed (loud): no divergence of the deficit is
+  asserted anywhere — on general tails the log2(N+1) display is the
+  claim; on divergent orbits the N-free constant-C certificate is
+  the claim; nothing more. SCOPE, STATED LOUD. (iii) is windowed and
   hypothesis-free; (iv)/(v)/(vi) consume divergence exactly where
-  named (L29(i)) and nothing else. The exclusion is on
+  named (L29(i); (vi)'s divergent-orbit constant additionally
+  consumes L683's FLOOR) and nothing else. The exclusion is on
   CONSECUTIVE-anchor stretches: sparse recurrences of bounded hop
   data separated by unbounded excursions are NOT excluded here —
   that is L427(b)'s open territory. Nothing here touches H1's
   surviving face (unbounded bank or unbounded gaps): this claim
   prices exactly the bounded-(g, m) corner and is a demand-law
   FRAGMENT, not the rate law, and not a kill of anything L527 needs
-  on its own. Everything is effective; no height fence anywhere (the
+  on its own. Everything is effective — sole exception: (vi)'s
+  divergent-orbit telescope constant C, orbit-dependent, no
+  effective bound claimed — and no height fence anywhere (the
   contrast with L426/L427's kappa = 57 horizon and q_217 is part of
   the point). [map: T]
 status: proved
 tier: 0
-depends_on: [L379, L29]
+depends_on: [L379, L29, L683]
 created: 2026-07-29T14:55:00Z
 updated: 2026-07-29T18:09:26Z
 ---
@@ -178,14 +195,25 @@ bounded-(g, m) stretch found: 3/3/9 hops at (G, M) = (1,9)/(2,9)/(3,27), all
 at start depth 1, against pigeonhole lengths 26/51/589 and d* <= 17/28/261);
 and the bank-telescope identity in exact integers. Mutation controls fire:
 reversed THEOREM-U carry, LTE without the +1, the sparsity bound one power of
-3 stronger.
+3 stronger, and the cofactor law's carry mutated to 2^g + 1 — exit-determining,
+with the named firing witness seed 23's first hop, (m, m', g) = (3, 3, 4),
+gcd 3 not dividing 2^4 + 1 = 17.
 
 ## Current standing
 
 Proved, tier 0 — author-recorded this front; the assembly was independently
 re-derived and its evidence freshly re-run under this front's adversarial
-audit; no independent fresh-context pass yet (the pooled verify docket with
-L577, L578, L580, and the repaired L428 is staged at the commission's trigger).
+audit. The pooled independent docket pass adjudicated the pre-repair package
+refuted-as-stated on evidence and consequence surfaces — an inverted
+(decorative) N3 plus-carry mutation control, a committed keeper snapshot
+whose embedded output path broke the promised byte-match, and (v)'s
+constant-2 inversion (B >= 2·⌈B/2⌉ − 1 exactly, never B >= 2·⌈B/2⌉) — while
+clauses (i)–(vi) survived that pass's structurally disjoint attack route.
+All three surfaces are repaired on this card: the control fires with a
+named witness and is exit-determining, the snapshot reproduces
+byte-identically under the documented command, and the (v) display carries
+the exact additive unit. Tier stays 0 until the repaired package survives a
+fresh pass.
 
 **Novelty flag (live until the scout's primary-source pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),
@@ -200,7 +228,16 @@ literature check alongside the standing flags on
 
 - [x] (i)–(vi) proved and machine-checked fence-free; the fragment is cited
   on L428's repaired card and on the rank-1 door's fragment ledger.
-- [ ] Independent fresh-context verification (the pooled docket; staged).
+- [x] (vi)'s FLOOR sharpening filed: with L683 (read live, tier 1) the
+  telescope error on divergent orbits is an orbit constant
+  (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so deficit certificates are N-free there;
+  the log-in-count display remains the general-tail claim.
+- [x] The docket pass's evidence/consequence repairs: N3 control polarity
+  (fires, exit-determining, witness named), keeper snapshot byte-match
+  restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.
+- [ ] Independent fresh-context verification of the repaired package (the
+  pre-repair package's pooled pass returned refuted-as-stated on the
+  surfaces above; clauses (i)–(vi) survived its disjoint route).
 - [ ] The sparse-recurrence extension toward L427(b): between
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence
@@ -210,33 +247,11 @@ literature check alongside the standing flags on
   read live; ineffective) gives return-hop distance → ∞ per fixed
   (M, K); the open extension is the effective moving-threshold version.
 - [ ] Pillai-literature novelty check (scout docket).
-- [ ] GATED repair to (vi)'s NOT-claimed paragraph: under the fleet's
-  Garcia–Tal FLOOR import (`Σ 1/x_{r_n} < ∞` on divergent orbits) the
-  telescope error is an orbit CONSTANT (`Σ ε_n ≤ (Σ u_n)/ln 2 < ∞` via
-  `ε_n = log2(1+u_n) ≤ u_n/ln 2` and `u_n < 1/x_{r_{n+1}}`, both legs
-  re-verified on this front, the bracket tight at ratio 0.99997), so
-  the "dwarfed at an enormous index" caveat is void on divergent
-  orbits and deficit certificates become N-free. The repair FILES ONLY
-  when FLOOR's own ledger row lands ON THIS LEDGER (an unminted or
-  unmerged import must not sit under a filed claim, and a citation to a
-  row not yet in `math/lemmas.md` dangles); the gate condition is now
-  MET — L683 is live on this ledger (proved, tier 1, read live). The
-  repair is QUEUED, not filed: this card's pooled independent docket
-  pass returned refuted-as-stated on evidence-surface defects (a
-  decorative inverted plus-carry mutation control in `evidence/main.py`
-  — the real cofactor law is checked, but the mutation flag tests the
-  wrong predicate and no failing input is named — and a committed
-  `evidence/verify/results.json` whose embedded output path breaks the
-  card's promised byte-match reproduction), with clauses (i)–(vi)
-  surviving the pass's structurally disjoint route. One repair pass
-  executes all of it together — the evidence-surface repairs quoting
-  the verifier's exact repair shapes from the docket report, plus this
-  (vi) repair — so the card is touched once, under the front's
-  statement-fidelity gate, not piecemeal under a fresh refutation.
 
 **Next:**
 
-1. The pooled verify pass (with L577, L578, L580, and the repaired L428).
+1. The re-verification pass on the repaired package (pooled with the
+   docket's repaired rows: L577, L578, L580, and L428).
 2. Extend the exclusion from consecutive stretches toward sparse
    recurrences (the named growth-control obstruction), against
    [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory —

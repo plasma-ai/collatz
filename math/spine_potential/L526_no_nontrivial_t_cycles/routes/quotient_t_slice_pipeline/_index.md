@@ -121,9 +121,20 @@ candidate dies inside the bounded ladder `{2^e, 3^e}`, `e <= 4` --
 1,067 by mod 2, 142 by mod 4, 118 by mod 8, 1,471 by mod 3, 410 by
 mod 9, 290 by mod 27, 36 by mod 81, ZERO survivors, no factoring of
 `D_5` consumed. Both bounded exceptional t-slices of the trichotomy
-are therefore closed; first cheap probe now: the `j = 8` area-3 branch
-by exceptional-subtorus classification first, with the raw 3.9e8-test
-scan only on whatever residue the classification leaves.
+are therefore closed, and the `j = 8` area-3 branch is now CLOSED the
+same way (`evidence/j8_area3_kill/`): the exceptional-subtorus
+classification is definition-first (each non-wrap move touches one
+prefix height -- contributions add exactly; the wrap move is one
+global rescaling; the earlier fixed-unit wrap identity is FALSE and
+its falsification is preserved in the evidence), and the exact census
+scans all 8*C(665,3) = 390,339,040 signed configurations --
+388,578,112 non-wrap via an exact 2+1 lookup in 877,812 queries
+(legitimate because all 1,328 signed increments are distinct mod
+|D_8|), 1,760,928 wrap directly -- with ZERO divisibility survivors,
+coverage counters summing to the full census, and 2,003 word-rebuild
+comparisons mismatch-free. All three trichotomy branches are now
+closed in surveyed range; the route's remaining open leg is the
+four-rung Cond3/SZ3 cover lemma against the measured tables.
 
 ## Lens
 

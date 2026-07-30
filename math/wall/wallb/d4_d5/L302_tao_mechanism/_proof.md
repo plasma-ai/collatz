@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:21:11Z
-updated: 2026-07-24T03:21:11Z
+updated: 2026-07-30T18:38:14Z
 ---
 
 # L302 -- proof
@@ -101,7 +101,8 @@ reconstruction.** Each ingredient is twin-identical:
 - M4's interface: nu2 statistics (twin-identical by M2/M5), value
   magnitudes (|x| is negation-blind), and 3-adic offsets -- under
   the twin conjugation every window constant negates (C_k -> -C_k,
-  the general affine collapse, L249), and equidistribution targets
+  linear in c: the finite-depth affine collapse, L571 (i)), and
+  equidistribution targets
   among units are negation-symmetric, so the offset statistics the
   box declares are twin-identical as well.
 
@@ -123,4 +124,4 @@ instrument's budget arithmetic
 margin arithmetic (L174/L180). A sigma-variant refinement of the
 theorem, if one exists, must therefore read order-coupled value data
 absent from this reconstruction; residue-alphabet refinements
-collapse by the general affine collapse (L249).
+collapse by the finite-depth affine collapse (L571 (i)).

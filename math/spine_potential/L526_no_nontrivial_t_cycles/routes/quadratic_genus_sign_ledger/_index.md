@@ -6,8 +6,9 @@ desc: |
   of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
   congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
   odd-multiplicity sign-split prime -- the one surveyed corner instrument
-  that breaks on the twin at its first line. Consumption inequality
-  open. Lead language throughout.
+  that breaks on the twin at its first line. Consumption inequality: the
+  statistical half is dead by its own null-census criterion; the
+  ledger-statement half stays open. Lead language throughout.
 tags: []
 sources: []
 status: open
@@ -75,13 +76,20 @@ multiplicity, with the explicit `sqrt 2` and the one-congruence collapse
 -- statement plus evidence leg (a small-cell grid over the cells of
 corner parity, plus corner spot-checks); minting is the owning front's
 pen.
-(2) The consumption experiment -- the route's open deciding half: does
-the beta-chart's quadratic-character twist separate plus-side survivor
-counts from the twin's at matched cells? No deciding inequality is in
-hand; finding one IS the sub-problem. First cheap probe: compute the
-character-twisted survivor counts at matched small cells of both signs
-(`K <= 20`) and test for separation -- a null result at every small cell
-kills the consumption half early.
+(2) The consumption experiment -- the route's former deciding half.
+**This half is dead by its own criterion.** The criterion was "a null
+result at every small cell kills the consumption half early", and the
+null is now on record at scale: the exhaustive necklace-level censuses
+(ten cells through (29,46), 1,103,068,603,890 words, zero hits,
+Poisson-clean -- recorded on
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path/_index|order_carrier_omission_path]])
+leave no survivor counts to separate -- every accessible plus-side count
+is zero, exactly as
+[[g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 1) predicts
+for any counting statistic. No character twist changes a zero census.
+Reopen condition: an exact (non-statistical) consumption inequality in
+the quadratic order -- which is half (1)'s ledger statement, still open
+and unaffected.
 
 ## Lens
 

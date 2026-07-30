@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "required_spec_clauses": 13,
+  "missing": [],
+  "sign_control": {
+    "plus_fixed_seed": -1,
+    "twin_fixed_seed": 1,
+    "twin_cycle": [
+      5,
+      7,
+      10,
+      5
+    ]
+  },
+  "ghost_control": {
+    "claimed_marked_transition": [
+      4,
+      6
+    ],
+    "2*x_next": 12,
+    "3*x+1": 13,
+    "fails_exact_carry_input": true
+  },
+  "mutation": {
+    "claim": "the plus seed -1 also satisfies the twin recurrence",
+    "status": "FIRED"
+  }
+}

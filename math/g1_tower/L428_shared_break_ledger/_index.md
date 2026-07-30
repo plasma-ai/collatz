@@ -159,10 +159,21 @@ clearance currency along pd anchors, matching the repaired horn of
 kernel-backed do-not-weaken warning governs this row: the
 merely-unbounded form overlaps H2, and a G1 kill formalized against
 it would register false progress (the defect exhibit is preserved in
-L527's proof file). The repaired equivalence is assembled from
-proved legs but has had no independent adversarial pass as one
-statement; it rides the pooled verify docket (L577, L578, L579, L580, this
-row) staged at the commission's trigger. The gap is quantitative on
+L527's proof file). The repaired equivalence, assembled from proved
+legs, SURVIVED the pooled independent docket pass as one statement
+(L577, L578, L579, L580, this row): equivalence means clearance
+tending along pd anchors, the abstract schedules claim only
+schedule-law non-entailment, the cofactor/LOCK fences are correct,
+the cycle/divergence split is honest. That pass nevertheless
+adjudicated this row's full package refuted-as-stated on two
+grounds, both repaired: the consumed batch-internal L579 package was
+itself refuted-as-stated (the consumed L579(iv) bounded-tail
+fragment survived the pass's independent rederivation; L579's
+evidence and consequence surfaces are repaired on L579's card, and
+this row's L579 read stays provisional at tier 0 until L579's
+repaired package survives a verification pass), and the card's two
+pooled-docket rosters disagreed about L580 (they now agree: L577,
+L578, L579, L580, this row). The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
 on the surviving face (unbounded bank or gaps; concretely the g ≡ 1
 regime's coset demand v_2(3^{d_k}·m_k + 1) = d_{k+1} + 1 → ∞ with a
@@ -186,17 +197,22 @@ rank-1 door]].
   is a shared G0/G1 object.
 - [x] First divergent-side fragment:
   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]] closes the
-  bounded-(g, m) corner fence-free.
+  bounded-(g, m) corner fence-free (read provisional: L579 is tier 0
+  and its repaired card awaits a fresh verification pass).
 - [ ]
   [[g1_tower/L428_shared_break_ledger/doors/demand_rate_law/_index|demand_rate_law]]
   — the named missing object on the surviving face: unbounded bank or
   gaps, sparse recurrences (L427(b)), the g ≡ 1 coset demand.
-- [ ] Independent adversarial pass on the repaired equivalence as one
-  statement (the pooled verify docket; staged).
+- [ ] An adversarial pass returning clean on this row's full package —
+  gated on L579's repaired card surviving a verification pass (the
+  pooled pass's grounds here, the L579 batch dependency and a
+  docket-roster contradiction, are repaired; the equivalence as one
+  statement survived that pass).
 
 **Next:**
 
-1. The pooled verify pass (L577, L578, L579, this row).
+1. The re-verification pass on the repaired pooled docket (L577, L578,
+   L579, L580, this row).
 2. Mint the demand law on the surviving face — the rank-1 door's bar
    names the currency (even steps and bank churn, never window
    length) and the sanity harness.
