@@ -9,12 +9,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T06:38:45Z
+updated: 2026-07-30T08:21:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
+exclusion in print (the dimension-one singularity exclusion): its
+mechanism decomposes into record duality (held in-corpus by the R-A
+record ledger), bounded deferral (held by the carry-chain bound), and
+a COMPACT gauge ceiling — missing, and provably not free. Carries the
+two-clause compactified sag conjecture on θ_r = Q_r/(3·log2(x_e+1)+3),
+the probe-design correction of record (the realized eight-level
+staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
+shelf verdict: no per-orbit variant exists in print, and the a.e.
+statements are un-upgradeable by theorem.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -65,6 +76,16 @@ optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
 ladder-exactness and the absent +1 site; the AMV primary remains
 an unretired debt.
 
+[[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The finitisation step of the SUST instrument named exactly and its
+positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and
+word-level RDX is FALSE by the burst–cooldown witness w* — an explicit
+parity word with DIV*, every anchor pd, dips Q ≤ 2 infinitely often,
+unbounded high-clearance episodes, and every positional corpus law
+satisfied, its finite prefixes realized by genuine integer orbits.
+Consequence: a finitisation proof must consume ν(w)-integrality on the
+DIV* ∧ ¬H1(episode-unbounded) word class; RDX-TIF is a second
+Bernstein–Lagarias slice, disjoint from TIF*'s.
+
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
 linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
@@ -81,6 +102,16 @@ beyond L527 is the finitisation step, exhibited non-free by a
 dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
 with its computational record and calibration, the R-A
 pd-sparsity law, and the FS-escape steer.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
+realizing a V-sustainable pd-interval of clock length L bounded below
+by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
+fixed-t rung is candidate-proved: a prefix with exactly t zero letters
+forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
+j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
+6.1 is the solved supercritical base case; the two named obstructions
+(t growing linearly on sustainable intervals; the factor-vs-prefix
+bridge) are the lead's open content.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
