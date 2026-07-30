@@ -160,3 +160,58 @@ updated: 2026-07-30T00:29:18Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 25.4
+
+- **Model stamp:** claude-fable-5 (Fable 5) — this session's stated identity.
+- **Timestamp:** 2026-07-30T04:38:14Z.
+- **Label:** 25.4.
+- **Central claim:** the 25.3-audited state stands through the 25.3 commit
+  reflow and the 25.4 parent merge; the settled text is finish-ready. Scope
+  note (RESOLVE's, adopted): what this iteration proves is byte-identity of
+  the claim-bearing surface since the held commit `d9ecd504` — the
+  pre-reflow word-identity of ruling (iv) is the 25.3 record's finding,
+  unrecoverable from the tree.
+- **Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+  Reasons, from this seat's OWN probes: (1) L573's evidence leg re-run
+  FRESH from tracked bytes (`git archive HEAD` into `tmp/review25_4/`,
+  source `8eb6457d`): exit **0**, 31 PASS rows, killing-witness line read
+  (`(h,t,r)=(2,2,16): nonexceptional, rear tail > 1 … S mod p != 0 so
+  Delta does not divide S`), read-back digest gate PASS, and the
+  regenerated table measured directly at this seat: sha256
+  `ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef`,
+  337651 lines, exact header — the pinned fingerprint reproduced,
+  proving the classes.tsv settlement (`8eb6457d`, stale blob `dce08c37…`
+  removed) leaves the leg whole; (2) ruling identity re-executed at this
+  seat: sha256 of `wiki/approach_vetting.md` identical across
+  `d9ecd504`, HEAD, and the worktree (`72390e30…`); (3) claim-tree drift
+  check: `git diff d9ecd504..HEAD` over the three claim directories is
+  EMPTY — byte-identical through the merge and the settlement; (4) record
+  chain intact: all three records stamped 25.4; CONVERGE model stamp
+  claude-opus-5 matches the 04-CONVERGE pin, RESOLVE stamp claude-fable-5
+  matches the 05-RESOLVE pin, ATTACK preflight pin (codex / gpt-5.6-sol)
+  matches the deployed 03-ATTACK frontmatter; five attack claims HELD at
+  Computational evidence at both detached verification seats (CONVERGE
+  independently, RESOLVE at full depth on claim 1 + own-hands statics +
+  byte-equal driver replays), empty promote manifests verified on disk
+  (README only, reason recorded); the docket clauses (refutation cards
+  single-commit untouched, REPAIR boxes checked, audit-the-open-act lines,
+  earmarks unspent) verified by RESOLVE at its own hands. Sole divergence
+  anywhere: CONVERGENCE.md prose says "25 checks" where its own passing
+  re-derivation program prints 27 — artifact-favorable miscount, settled
+  by RESOLVE, no verdict impact. Nothing files: the manifest is empty and
+  the corpus already carries the audited state.
+- **Fingerprint addendum:** audited-state token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-stream hash: the
+  claim-bearing surface is EXACTLY the committed state at `8eb6457d`
+  (tracked diff empty, no untracked project files; the battery-regenerated
+  `classes.tsv` deleted per standing practice before this token), computed
+  after all filings (none — empty manifest), the memory fold, the
+  working_state prune, and the post-mortem, with the exact command:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

@@ -3,8 +3,8 @@ name: working_state
 desc: |
   Terminal state of the corner-row statement repairs (L575, L573, L574):
   all filed in place and hardened, evidence gating proven check-by-check,
-  finish gate green after the licensed L588 display repair, mission
-  graded PASS by the parent.
+  the settled state re-audited whole after the staleness holdover and the
+  parent merge, mission graded PASS by the parent.
 tags: []
 sources: []
 created: 2026-07-30T00:29:18Z
@@ -13,24 +13,21 @@ updated: 2026-07-30T00:29:18Z
 
 # working_state
 
-## Finish-gate holdover: one confirm-and-close swing remains
+## Close-out standing: settled state re-audited whole
 
-The finish was HELD at COMMIT by the hook-rewrite staleness rule, nothing
-else: `fractal commit` (landed, `d9ecd50`) reflowed ONE line-break in
-`wiki/approach_vetting.md`'s ruling-(iv) paragraph ("enumerate the check /
-sites" -> "enumerate the check sites / from"; file mtime == commit
-timestamp, so the rewrite was commit-time, after the audited-state
-fingerprint), which by the finish gate's letter stales the review — no
-finish over a stale review. Verified byte-identical otherwise: the
-committed evidence code files match the staged patches exactly, L588's
-committed blob matches the reviewed hash, and the reflow is word-identical
-(whitespace only). The next swing is pure confirm-and-close: REVIEW
-re-audits/fingerprints the settled committed text (expect NO-OP or
-SURVIVED with token over an empty diff), COMMIT re-runs `test.sh`
-(delete the regenerated `classes.tsv` before fingerprinting), radios,
-and runs `fractal node finish`. All Completion Requirements are otherwise
-met and committed; the completion radio (content) was sent at the held
-COMMIT. No new build work is needed or licensed.
+The staleness holdover (a commit-time hook reflow of one line-break in
+`wiki/approach_vetting.md` ruling (iv) staled the prior review by the
+finish gate's letter) is RESOLVED: the settled committed text was
+re-audited whole — verdict SURVIVED on the audits ledger, from this
+node's own probes (L573's leg re-run fresh from tracked bytes with the
+pinned digest reproduced at first hand; ruling text byte-identical across
+the held commit, HEAD, and the worktree; the three claim directories
+byte-identical through the parent merge). Five confirm checks HELD at
+three independent seats; the promote manifest was empty — the corpus
+already carries the audited state. The parent's merge resurrected the
+stale pre-repair `classes.tsv` (blob `dce08c37…`, contradicting the
+pinned `ef716079…`); settled by removal (`8eb6457d`), restoring the
+deliberate hygiene state.
 
 ## Terminal state: mission complete, finish gate green
 
@@ -86,9 +83,9 @@ parent's explicit one-line license (radio `DD246AC5`): pure insertion of
 marker; math bytes untouched; no other L588 byte touched. Verified against
 the gate's own `scan_text` and by `tools display-gate` (offending: 0,
 exit 0, fleet-wide). The parent also fixed the site upstream (commit
-525fb7c4, `\ldots` -> `...`); reconciliation of the two forms at merge is
-the parent's ground per its license grant (both are single-line,
-same-site; the licensed form is on this branch).
+525fb7c4, `\ldots` -> `...`); at the merge the parent's own fix won
+(L588 is parent-owned; our licensed repair superseded, no substance
+differed) and the display gate stays at offending: 0 fleet-wide.
 
 Gate battery (`scripts/test.sh`): green whole — ledger regenerated +
 `--check`, reflint, all three wiki roots update+lint, display-gate
