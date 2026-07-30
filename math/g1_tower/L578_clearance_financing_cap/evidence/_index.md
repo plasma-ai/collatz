@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T23:41:42Z
 ---
 
 # g1_tower/L578_clearance_financing_cap/evidence
@@ -18,6 +18,13 @@ updated: 2026-07-29T14:30:41Z
 [[g1_tower/L578_clearance_financing_cap/_index|..]]
 
 [[g1_tower/L578_clearance_financing_cap/evidence/main.py|main.py]]: ...
+
+[[g1_tower/L578_clearance_financing_cap/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+adversarial pass adjudicated the pre-repair statement
+refuted-as-stated -- positive-clearance windows admit the O = 0
+boundary that the packing display's log_2 O never fenced -- while
+the exact financing identity, caps, canonical witness, and telescope
+survived; the repaired statement on the card consumed those findings.
 
 ***
 

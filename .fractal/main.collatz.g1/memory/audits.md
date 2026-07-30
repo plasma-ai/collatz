@@ -221,3 +221,94 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 3.4
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-29T23:15:05Z (`date -u`: Wed Jul 29 23:15:05 UTC 2026).
+- **Iteration:** 3.4.
+- **Record stamps:** all three records current (`3.4`); CONVERGENCE.md stamp
+  claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match the deployed
+  step pins (read from `steps/04-CONVERGE.md` / `05-RESOLVE.md` this session).
+  ATTACK's serving model is NOT READABLE from the activity record in this
+  build (CONVERGE's finding, confirmed as recorded); the artifact-window and
+  cost evidence accept the summary as this run's product. No record failures.
+- **Central claim audited:** NBT-Q, the deep-run length bound (RESOLVE's new
+  work, `tmp/resolve/nbtq/NBTQ.md`) — in any non-increasing-bank anchor run
+  with all depths >= 99, N <= (m_0−1)/2 + ((m_0+1)/2)·T with
+  T = max{k : E^k(99) <= D_max}, physically (D_max < E^4(99) = 6,627,434,399)
+  N <= 2·m_0 + 1 — plus its foundation NBT-F (frozen hops land
+  logarithmically shallow: 2^{10d'} < 1080^10·d^133). Chosen because it is
+  the iteration's least-passed load-bearing object: authored by RESOLVE
+  itself, zero non-author passes before this audit (NBT proper already had
+  RESOLVE's non-author walk of CONVERGE's proof).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) I re-derived the full proof independently — NBT-F's chain
+  (frozen THEOREM U hop ⇒ m·(2^A − 3^d) = 2^g − 1 ⇒ k = (2^g−1)/m ∈ [1, 2^g)
+  ⇒ u = k/2^A < 2^{−d'} <= 1/2 ⇒ 0 < A − d·L3 = −log2(1−u) < 3·2^{−d'} via
+  −ln(1−u) <= 2u on (0,1/2] and 2/ln2 < 3 ⇒ L328 at (p,q) = (A,d), all-p
+  all-q hypothesis met ⇒ 2^{d'} < 1080·d^{13.3}, tenth-power exact form) and
+  NBT-Q's four parts (strict hops <= (m_0−m_N)/2 by odd-drop-2; frozen hop ⇒
+  d_n >= E(d_{n+1}) by minimality of E; backward induction along a maximal
+  frozen block giving block start >= E^k(99), E nondecreasing, blocks <=
+  strict+1; T <= 3 instantiation) — every step holds. (2) Fresh re-run of
+  the control from a digest-verified copy (sha256 2cbb16b2de1a…bda93c260
+  matches RESOLVE's record; copy at tmp/review/) printed `NBTQ CONTROL
+  RESULT GREEN`, `failure_count: 0`; results JSON byte-identical to
+  RESOLVE's stored run; E-iterates exact (103/127/444/6,627,434,399), Q3's
+  three frozen solutions match S1 (third independent enumeration), Q4 zero
+  NBT-F violations on 21,818 corpus frozen hops, M1 fires (330 non-frozen
+  violators — the frozen hypothesis is essential), M2 fires. (3) The
+  L580(a) subsumption correction verified against the live row text
+  ("bounded-mantissa anchor tail — WITH NO GAP HYPOTHESIS", isolation
+  consequence): RESOLVE's repositioning is right and CONVERGE's novelty
+  note (which omitted L580) was wrong at the statement level — the 09_
+  superseding draft is the correct filing, and 05_ must not file as drafted.
+- **Fence ruling (N1/N2), made at this seat as the plan assigned — both
+  prior seats conflicted:** N1 and N2 DO NOT BAR NBT/NBT-F/NBT-Q, and both
+  fences stay in force as stated. Grounds: (a) both killing mechanisms
+  require mantissa freedom — N1's height-nonuniformity killer constructs
+  m' := round(m·3^d/2^h), N2's escape finances a deep landing through the
+  mantissa/source channel of the per-hop identity — and the frozen
+  constraint m' = m provably removes that freedom: NBT-F's linear form
+  A − d·L3 contains no mantissa at all (m cancels into k). (b) Neither
+  claim asserts what the fences forbid: NBT-F is a structural exclusion
+  (no payment claimed — not a "bank price of a landing depth"), NBT-Q is a
+  cross-hop run-length bound, and neither claims rate-law standing. (c) The
+  M1 mutation empirically re-confirms N2's content off the frozen stratum:
+  non-frozen hops violate the crash bound 330 times on the corpus — deep
+  landings are financeable exactly where N2 says. Ruling recorded on the
+  filed lead page.
+- **Upstream chain state:** CONVERGE held all four attack claims (census
+  triple-reproduced with three new controls; saturated flat family raised
+  to proved statement after a line-by-line walk; CGN kill reproduced
+  exactly from independent code; threshold composition held with the
+  four-way rung split), discharged the verify-report fine-pass (R1 exact
+  fix staged, R2 noted), and carved out the NOT VERIFIEDs (attack model
+  attribution; the seed-908577341 "16 violations" sub-figure — must not
+  travel; the unminted import row). RESOLVE spot-checked CONVERGE
+  (byte-identical census control re-run), walked NBT non-author (correct),
+  ran the leg-4 import-row seam pre-audit against the frozen sources (all
+  three seams VERIFIED, no defect; two marginal annotations for the mint
+  packet), and found the L580(a) subsumption. My movement-two spot-check of
+  RESOLUTION.md: the frozen-source SHA256 integrity claim re-verified
+  below at filing time (manifest match), and its Q3/S1 solution-list claim
+  re-confirmed by my own fresh control run above. No disagreement with any
+  inherited verdict.
+- **Fingerprint addendum (computed after ALL 3.4 writes — filings, lint
+  repairs, memory fold, post-mortem):** audited-state token
+  `7cbc02e7a5bb83b94354ae25a7d4e548cf1556f1`. Exact command run (from
+  the worktree root; COMMIT re-runs this byte-for-byte):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Gates at token time: tools ledger + --check green; reflint green;
+  wiki update/lint green on math (notes only) and memory; lint.sh exit
+  0; display-gate red on exactly the 3 pre-existing other-estate
+  offenders of record (routed to root at 3.3; zero offenders in this
+  iteration's diff).

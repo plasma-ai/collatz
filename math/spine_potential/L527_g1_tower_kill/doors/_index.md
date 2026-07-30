@@ -8,25 +8,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T20:51:48Z
+updated: 2026-07-29T23:46:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]: Open door (rank 1): the divergent-side demand rate law, the g1
-area's named missing object, now with its fixed bar stated on the
-clearance currency — cost denominated in even steps and mantissa
-bank along the canonical next-pd witness windows, never in window
-length — clause 1 now REPAIRED: the stated cost vocabulary is
-provably empty (per-window, stretch-rate, and per-hop forms all
-closed by executed witnesses), so a candidate must inject
-arithmetic content and may target the exit price of the
-near-critical regime alone. A fragment ledger carries the
-bounded-recycling, bounded-bank, and flat-face exclusions
-(surviving complement: the unbounded bank on the drop rail), with
-the exact price displays and the B-a obstruction record.
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]: Open door (rank 1): the divergent-side demand rate law, with its
+fixed bar on the clearance currency. Clause 1 REPAIRED: the stated
+cost vocabulary is provably empty — candidates must inject
+arithmetic content. The exit question is measured (the census);
+its first candidate class is dead by theorem (the saturated flat
+family); the height column carries the threshold law's
+spacing-not-payment verdict. A fragment ledger, price displays,
+and obstruction records carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the
