@@ -121,6 +121,16 @@ fix the rule's needed scope, clause by clause:
    dichotomy swept only in anchor/`(x+1)`-clock vocabulary was carried at tier 1
    on the odd-point/Syracuse clock. Sweep the object's other-clock presentations
    — the corpus's standing clock pairs — before claiming corpus novelty.
+5. **Object synonyms, not technique terms.** The same dynamical object wears
+   different vocabularies in different areas, and a sweep phrased in the pose's
+   own technique terms misses the other dialect entirely: a technique-term
+   ladder sweep (Fredholm/index/pairing) missed a lead holding the same object
+   under amenability vocabulary, and an attack-chain sweep for "repetition of a
+   ledger block" missed the corpus's tier-1 carrier filed as "eventually
+   periodic parity word" (the mechanism sat one area over, found only by the
+   next seat's own walk). Sweep duties phrase in object synonyms — what the
+   thing IS under each area's naming habits — never in the technique names the
+   pose happens to use.
 
 The control also exists: the same sweep, run BEFORE deriving at a finishing
 seat, found the tier-1 carrier of a bare-divergence density fact and turned a

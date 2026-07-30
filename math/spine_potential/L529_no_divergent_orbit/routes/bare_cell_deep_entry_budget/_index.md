@@ -27,8 +27,19 @@ is sharp with the +1 mutation refuted.
 
 ***
 
-**Status: open.** Tier 0 throughout; every tier named below is a live
-ledger read at writing time.
+**Status: open, ADOPTED on this shelf** (the ladder owner's read: the
+NT-free discharge is real, the evidence green, and the route serves the
+three-cell partition's one residual sub-problem directly — ranked as that
+reformulation's live continuation). Tier 0 throughout; every tier named
+below is a live ledger read at writing time. Custody note: the posed mint
+(the repaired F2 restatement) is first-claim offered to the front owning
+L396; until that claim or its lapse, the mint waits and the route stands.
+Composition note: the mean entry-depth floor's constant `1/(log2 3 − 1)`
+is also the reciprocal lane of the repetition-fraction bound on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
+(no single block repeats across more than a `log2 3 − 1` fraction of the
+timeline) and of L544(c)'s complexity floor — three independent readings
+of one constant at the entry/repetition/complexity seam.
 
 **What this route serves.** The
 [[spine_potential/L529_no_divergent_orbit/routes/three_cell_partition/_index|three-cell partition]]

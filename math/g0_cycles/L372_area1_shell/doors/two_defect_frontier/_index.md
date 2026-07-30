@@ -3,14 +3,16 @@ name: g0_cycles/L372_area1_shell/doors/two_defect_frontier
 desc: |
   Open door (bar stated): extend the shell exclusion to the metric
   area-2 shell. The two-distinct-unit-defect leg's dossier (L576)
-  returned REFUTED-AS-STATED from its commissioned audit (Lemma SZ
-  underived; exact 0.003433 margin deficit) — open-in-repair with
-  an exact spec; the magnitude-2 single-defect leg is LANDED at
+  is CANDIDATE-REPAIRED, audit pending: Lemma SZ re-derived at the
+  exact integer predicates 49 q_{j+1} / 16 q_{j+1} after the
+  commissioned audit refuted the old 3.47/2.47 margins (exact
+  0.003433 deficit). The magnitude-2 single-defect leg is LANDED at
   every magnitude as L587 (candidate proof, tier-1 inputs only,
   letter-invalid hence cycle-vacuous above magnitude 1). The live
-  frontier is the r = 2 straddle class. The recorded 4-term S-unit
-  premise and the 92.8/76.0 percent split are repaired as
-  unsupported.
+  frontier is the independent audit of the repaired dossier; the
+  r >= 3 family is re-classified by the area_r_staircase_cover
+  lead. The recorded 4-term S-unit premise and the 92.8/76.0
+  percent split are repaired as unsupported.
 tags: []
 sources: []
 statement: |
@@ -35,18 +37,29 @@ updated: 2026-07-29T16:45:00Z
 ***
 
 **Status: open — bar stated below. The two-unit-defect leg's dossier
-(L576) is refuted as stated by its commissioned independent audit:
-Lemma SZ, the all-level bridge, carries no derivation, and its
-3.47/2.47 margins do not follow from the declared imports (exact
-witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the underlying
-proposition remains open, exhaustively hit-free through j = 6) — the
-leg is open-in-repair with the exact spec below. The magnitude-2
-single-defect leg is landed at every magnitude as
+(L576) is CANDIDATE-REPAIRED, audit pending: the repair spec of bar
+item 3 is executed — Lemma SZ re-derived from the same declared
+imports at the exact integer predicates 49 q_{j+1} / 16 q_{j+1}
+(the >= 3.474/2.474 margins met with derivation, every constant
+carrying its integer witness); the L587 transplants were weighed and
+not consumed (no inherited audit exposure); the repaired whole
+stands at candidate proof awaiting adversarial audit, tier 0,
+staged into the verify channel. The commissioned audit's refutation
+of the OLD bridge stands as the correction record on the dossier
+(exact witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the old
+machine alpha threshold 15 q_{j+1} was additionally unsound,
+log3 15 = 2.46497 < 2.474). Margin note for any audit: the binding
+margin of the repaired chain is (K1), the two-theta T2/X2
+first-monomial line 40^15 · 2^4 < 49^15 (ratio 1.311962, 0.0165 in
+log3) — not the audited H2a line (0.069); an audit of the margins
+must check (K1). The magnitude-2 single-defect leg is landed at
+every magnitude as
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
 (candidate proof awaiting audit, tier-1 inputs only, cycle-vacuous
 above magnitude 1). The recorded reopen condition — "only if the
-audit of L576's dossier refutes a load-bearing leg" — is MET; the
-superseded poses lawfully reopen where the repair needs them.**
+audit of L576's dossier refutes a load-bearing leg" — was MET by the
+old dossier's refutation; the superseded poses reopened where the
+repair needed them, and the repair consumed none of them.**
 
 **The object, exactly.** The area-1 proof kills each defect's reduced
 integer by size or by a single valuation pin. With two distinct unit
@@ -111,20 +124,20 @@ passes when all four hold mechanically:
    state both conventions wherever counts are compared.
 3. **Uniform proof, audited.** A proof excluding the family for
    every j >= 4 (letter-valid at j = 3), importing nothing
-   non-elementary beyond L328 at its ledger statement — the
-   commissioned audit of L576's dossier returned REFUTED-AS-STATED
-   (Lemma SZ underived; margins under-derived by an exact 0.003433;
-   the flagged SZ/CV constants were indeed where it broke), so this
-   leg is OPEN-IN-REPAIR, exact spec: re-derive the H2a/T2-beta/X2''
-   margins at >= 3.474 (and the alpha margin at >= 2.474) from
-   sharper imports, or replace the SZ bridge; transplant candidates
-   recorded — the Cond+-only condition analysis and the three-line
-   W2S-from-L372 derivation standing in
-   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]],
-   each of which also cuts L576's own condition chain if it survives
-   the r = 2 geometry. On the single-seam component the uniform
-   proof exists as L587's dossier (candidate, awaiting its own
-   audit). Tier movement is the auditor's act.
+   non-elementary beyond L328 at its ledger statement — the repair
+   spec this bar carried after the commissioned audit (re-derive the
+   H2a/T2-beta/X2'' margins at >= 3.474 and the alpha margin at
+   >= 2.474 from sharper imports, or replace the SZ bridge) is
+   EXECUTED: Lemma SZ re-derived at the exact integer predicates
+   49 q_{j+1} / 16 q_{j+1}, every constant with its integer witness,
+   the whole dossier spliced and its evidence green — candidate
+   proof awaiting adversarial audit, tier 0. The
+   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+   transplant candidates were weighed and not consumed (the repair
+   re-derives from L372's own facts; no inherited audit exposure).
+   On the single-seam component the uniform proof exists as L587's
+   dossier (candidate, awaiting its own audit). The bar passes only
+   at the audit: tier movement is the auditor's act.
 4. **No silent scope creep.** Area 3 and the sign wall stay outside
    this door; Theorem M's m-band fence and Theorem S's area-4 sign
    wall stand unchanged — with the twin-area convention flagged: the
@@ -133,26 +146,29 @@ passes when all four hold mechanically:
    "area 4 exactly" is not used as a sharp fence until the
    convention is pinned.
 
-**Surviving program docket (two poses; both predecessors returned).**
+**Program docket (both poses discharged; the audit is the open act).**
 
-1. **The SZ repair** (attack-shaped; successor of the audit pose,
-   which returned refuted-as-stated): close the uniform bridge per
-   the exact spec in bar item 3 — margins at >= 3.474/2.474 or a
-   replacement bridge, weighing the L587 transplants — and re-enter
-   the verify channel as the repaired whole. This is the door's pass
-   condition.
-2. **The straddle class** (attack-shaped; successor of the
-   magnitude-2 pose, which landed as
-   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]):
-   close every r = 2 straddle configuration — the two seams on
-   opposite sides of the T/H window, where no single unit shift
-   serves both defect monomials — at every level with a non-empty
-   window; empty-window levels (the j = 6 shape, a_j = 1 with small
-   q_{j-2}) stated separately. The enumerated residual and its
-   census live on
+1. **The SZ repair — DISCHARGED, candidate-repaired.** The uniform
+   bridge is closed per the exact spec in bar item 3 (the exact
+   integer predicates, derived; the L587 transplants weighed and not
+   consumed) and the repaired whole is staged into the verify
+   channel. The door's pass condition now rests on the independent
+   audit alone.
+2. **The straddle class — DISCHARGED by the repaired bridge, the
+   same audit pending.** The instrument the pose priced turned out
+   to be the mixed X2 = (1,0) shift already in the three-shift
+   cover: the one-common-shift transport fails on all 7357 residual
+   configurations at j = 7 while the repaired three-shift predicate
+   fires on all of them (kill test (iii), run
+   predicate-vs-predicate). Per-configuration verdicts: 4628/4628
+   at j = 6, 7357/7357 at j = 7 including all 2514 resisting
+   straddles; j = 5 is a finite-scan level (Cond2 false there;
+   0/3280 direct exhaustive hits). Counts here use the absolute
+   seam-pair convention 4·binom(q,2) (bar item 2; the canonical
+   single-seam convention is 2q). The enumerated census and the T/H
+   window law live on
    [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|the
-   straddle_class_frontier lead]]: 7357 residual configurations at
-   j = 7 (3.9% of the family), 2514 of 2772 straddles resisting.
+   straddle_class_frontier lead]].
 
 **Protocol rulings on this door's bar (from recorded failures on this
 ground; they bind every future pose here).**
@@ -198,10 +214,14 @@ ground; they bind every future pose here).**
   uniformity; its verified census stands as the coverage law's
   evidence.
 - **Bajpai–Bennett's effective 4-term theorem does not reach this
-  object**: the hypotheses want a nondegenerate fixed-coefficient
-  S-unit equality with bounded places; C = tD is a congruence with
-  an unrestricted moving t and more than three places once the unit
-  conductor is expanded. Hypothesis mismatch, not a size problem.
+  object**: the true wall is term count plus coefficient height —
+  2024 work reaches five-term S-unit equations over |S| <= 3 places
+  including infinity, so the place count alone is not the
+  obstruction — but the collapsed object is a congruence C = tD
+  with an unrestricted moving t, and its expanded form carries
+  coefficients (|D'|, |D''|) that grow with j, outside any
+  fixed-coefficient effective family. Hypothesis mismatch on term
+  count and coefficient height, not a size problem.
 
 **Reopen condition for the superseded poses** (the complementary
 valuation pin, the finite-partition tail, the quotient-control

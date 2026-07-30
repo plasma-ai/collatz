@@ -195,24 +195,33 @@ The remaining gap is not applicability of the algebraic duality; it is the
 concrete corner/pair reception — exactly the transport-of-the-pair question
 this entry records.
 
-**What survives, and it is conditional ground.** Over A the demand for "a
-pinned external pairing not reducible to the global translation bit" is
-unsatisfiable; over any compact-commutator B the pairing contributes exactly
-one integer per class. All component resolution must therefore be produced
-by the class-construction map w -> x_w, none by the pairing — for the
-P_+-index reading, the external computation cannot be the sign-consuming
-step. Whether some class construction avoids being
-component-word-determined is not an index-theoretic question: it is the
-transport-interface obstruction recorded as a candidate (pending independent
-verification) at the
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|D1-D3
-door]]. If that candidate survives, the interface carries only realized
-words and the single global bit sign(c), any interface-fed construction
-yields pairing values that are functions of (k, E, rho_w) and the sign, and
-the external-index survivor shape closes into the already-recorded
-obstruction rather than into a new question. If it is refuted, the
-five-clause condition below is the live wake condition and the K_1
-computation named after it is the first gate.
+**What survives, and the interface condition is now named.** Over A
+the demand for "a pinned external pairing not reducible to the global
+translation bit" is unsatisfiable; over any compact-commutator B the
+pairing contributes exactly one integer per class. All component
+resolution must therefore be produced by the class-construction map
+w -> x_w, none by the pairing — for the P_+-index reading, the
+external computation cannot be the sign-consuming step.
+
+The condition on interface-fed class constructions is the pair-form
+theorem
+[[wall/foundations/L586_recorded_transport_pair_form/_index|L586]] (tier
+0). On cycle-bearing components the recorded interface carries precisely
+the primitive component-word partition and the single global bit c;
+moreover (E, k, rho_w) reconstructs the full parity word. Conditional
+on L586, every **component-local** interface-fed class construction, and
+hence every value obtained by applying the one fixed index homomorphism to
+it, is a function of (E, k, rho_w, c). If a class at w is permitted
+to inspect the entire disconnected interface, the exact factorization is
+instead through (w, the realized-word inventory, c); it is still
+component-partition-determined. The index contributes no new component
+coordinate and cannot be the sign-consuming step. This names the formerly
+unnamed interface condition with its locality quantifier made explicit; it
+does not cover a class genuinely computed outside, and not determined by,
+the recorded interface. Such a non-factoring construction remains the live
+wake shape, with the five-clause condition below unchanged. If L586 is
+refuted, the five-clause condition below becomes the live wake condition
+again and the K_1 computation named after it is the first gate.
 
 **The bare-translation escape is not Fredholm either** (candidate proof).
 Pairing bare order adjacency against a component projection Q_C is
