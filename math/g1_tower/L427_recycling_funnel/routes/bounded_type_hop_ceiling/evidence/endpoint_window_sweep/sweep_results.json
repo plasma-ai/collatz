@@ -1,0 +1,95 @@
+{
+  "box": {
+    "M": 31,
+    "d0_max": 400,
+    "W_max": 64,
+    "completeness": "all pairs with source (m_0<=31 odd, d_0<=400), every hop distance W<=64, by hop-map totality"
+  },
+  "windows": {
+    "n_lowlow": 18651,
+    "n_equal_face": 1261,
+    "n_unequal_face": 17390,
+    "census_by_W_first8": {
+      "1": 44,
+      "2": 54,
+      "3": 63,
+      "4": 70,
+      "5": 94,
+      "6": 83,
+      "7": 100,
+      "8": 99
+    },
+    "census_W_ge_2": 18607,
+    "max_D0": 195,
+    "max_xmin_bits": 12,
+    "max_interior_bank_bits": 76,
+    "n_interior_bank_gt31_W_ge2": 16645,
+    "n_W1_landing_is_min": 32,
+    "max_d0_lowlow_W1": 6,
+    "subsample_power_checked": 371,
+    "worst_bracket_margin_display": 1.001953
+  },
+  "checks_failed": [],
+  "n_checks_failed": 0,
+  "mutations": {
+    "M1_carry_sign_fired": "18651/18651",
+    "M1_twin_battery": {
+      "windows": 13911,
+      "lambda_negative": 13911,
+      "mirror_bracket_ok": 13911
+    },
+    "M2_ghost": {
+      "vacuous_pass": true,
+      "excluded": false
+    },
+    "M3_equal_face_routed_to_L328": 1261,
+    "M3_kdagger": {
+      "3": {
+        "W": 1,
+        "D0": 2,
+        "AW": 4,
+        "ok": true
+      },
+      "23": {
+        "W": 1,
+        "D0": 3,
+        "AW": 5,
+        "ok": true
+      },
+      "39": {
+        "W": 2,
+        "D0": 5,
+        "AW": 8,
+        "ok": true
+      },
+      "5631": {
+        "W": 8,
+        "D0": 29,
+        "AW": 46,
+        "ok": true
+      }
+    },
+    "M4_creature": {
+      "coords": true,
+      "hop_identity": true,
+      "positivity": true,
+      "l328_floor": true,
+      "naive_q1_bracket_fails": true,
+      "q_scaled_identity": true,
+      "q_honest_bracket": true,
+      "ratio_display": 0.9808,
+      "not_excluded": true
+    }
+  },
+  "constants": {
+    "K=CA_ln3_ln2_certified_bracket": "(2.616871e+12, 2.616871e+12)  [display of exact Fractions]",
+    "route_page_2.81e12_lower_claim_holds": false,
+    "corrected_certified_lower_bound": true,
+    "K_HI_below_2.62e12": true,
+    "force_region_log10_display": "1.924e+12 (was printed 2.06e12)",
+    "Psi0_31_display": "1.191e+17",
+    "L610_linear_at_31_display": "3.228e+14"
+  },
+  "runtime_s_display": 6.1,
+  "VERDICT": "ALL CHECKS PASS; ALL MUTATIONS FIRE"
+}
