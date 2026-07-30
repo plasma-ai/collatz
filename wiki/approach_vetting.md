@@ -230,7 +230,7 @@ no front owns the ground — never the record's.
 
 ## Process law (minting)
 
-Three rulings, binding on any minting workflow: (i) no claim mints while a
+Four rulings, binding on any minting workflow: (i) no claim mints while a
 verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
 follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
 carries its fences, caps, and conditionals verbatim, never a strengthened
@@ -251,6 +251,25 @@ distinguishes the two; its evidence carries the exact-threshold check). The
 mechanical check is cheap and runs before the sentence files: for each "requires
 Y", derive the exact threshold from the cited argument; when Y descends from a
 uniform bound, expect the true threshold strictly smaller.
+
+(iv) The evidence-gating audit, at minting and at every repair: every check in
+an evidence leg is exit-determining in the content sense — falsifying what the
+check asserts must flip the leg to a nonzero exit at that check. The defect
+class this prices is the check whose condition is detached from its asserted
+content: a condition reduced to a literal-constant comparison passes even when
+the sentence it guards is made false (the corner rows' tail-threshold check
+carried the bare literal `145 > 114`, so asserting the false "needs r >= 146"
+still exited 0 — the condition now binds the exact guard inequality), and a
+generated artifact without a read-back gate accepts silent corruption (the
+sparse-comb class table lacked a digest check — one corrupted byte after
+generation exited 0; the leg now gates the pinned SHA-256, row count, and
+header). The mechanical check is a mutation audit in a scratch copy, never on
+the tracked leg: for each check, perturb the content it asserts — the expected
+constant, the bound by one, the fixture datum — run the leg, and read a nonzero
+exit whose first failure names that check; a check that cannot be made to fail
+by falsifying its content is repaired before the leg grounds any acceptance.
+Printed PASS-row counts are not the check inventory — enumerate the check sites
+from the code (one site can print twice).
 
 Fleet design, run startup sequencing, and node conventions are the node canon's
 (wiki/nodes/); pre-registration needs no separate mechanics — anatomy.md's

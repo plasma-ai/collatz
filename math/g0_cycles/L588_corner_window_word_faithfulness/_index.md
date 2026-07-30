@@ -191,7 +191,7 @@ The frame is part of the claim, not hidden context. What is **not** asserted:
   with no frame at all is false over all odd \(x\ge1\): \(x=165\) has
   \(x_1=31<165\) yet \(x_{17}=167>165\) with \(c_{17}=27\) and
   \(2^{27}>3^{17}\). That witness lives strictly below the floor — its exact
-  threshold is \(\rho_{17}/(2^{27}-3^{17})=1106233681/5077565=217.86\ldots\), so
+  threshold is \(\rho_{17}/(2^{27}-3^{17})=1106233681/5077565=217.86\ldots\) (truncated), so
   every \(x\equiv165\pmod{2^{28}}\) above \(218\) descends at \(j=17\) — and no
   witness below the floor bears on item 2. Whether item 2 survives deleting its
   frame outright is **open**. What is proved is only that the carry bound of the

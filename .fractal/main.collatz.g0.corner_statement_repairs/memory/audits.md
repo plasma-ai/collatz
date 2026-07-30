@@ -99,3 +99,64 @@ updated: 2026-07-30T00:29:18Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 25.3
+
+- **Model stamp:** claude-fable-5 (Fable 5) — this session's stated identity.
+- **Timestamp:** 2026-07-30T03:29:24Z.
+- **Label:** 25.3.
+- **Central claim:** the gating audit's verdict — on the tracked bytes the
+  three evidence legs are 90/91 content-sense exit-determining (all 91 check
+  sites gate their exit plumbing, but L575's `4b` carries the literal
+  constant condition `145 > 114`, a tautology that passes even when its
+  asserted content is falsified, and L573's driver never gates the generated
+  classes.tsv against its pinned digest — a one-byte post-write corruption
+  exits 0); the two staged repairs (computed-threshold condition for `4b`
+  with the corrected band print `[115,144]/10129500`; a read-back digest gate
+  pinned to `ef716079…af3cef` + 337,651 lines + exact header) restore a
+  92/92 content-falsifiable inventory with both touched legs green whole;
+  and L573's conductor mechanism is re-derived fresh (run-concatenation
+  stack: p prime, p-1 = 2^3*53*40609 with z = 2/3 of exact order p-1, the
+  affine form S == C_t + D_h z^r (mod p) anchored letter-by-letter at a
+  small cell, all 13,506 D_h nonzero, 15 solved hit classes matching the
+  pinned table with first representative >= 154).
+- **Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+  Reasons: (1) Probe A re-run FRESH in this seat's own scratch
+  (`tmp/review25_3/L575_current/`) from the tracked bytes: `4b`'s content
+  falsified to the FALSE "needs r >= 146" (label + condition), exit **0**,
+  `GAP BOUND: ALL CHECKS PASS` printed — the non-failing check is real,
+  reproduced independently of ATTACK's and RESOLVE's probes; (2) Probe B on
+  this seat's own patched copy (`tmp/review25_3/L575_repaired/`, staged
+  repair applied, `TAIL_MIN_R` falsified to 146): exit **1**, first FAIL at
+  `4b` with the computed detail driving the verdict — the repair makes the
+  content gate; (3) the clean repaired leg green whole on this seat's run:
+  exit 0, 27 PASS, repaired `4b` detail (`exact tail threshold r >= 145
+  (the guard fails at 144)`), killing-witness line `(K,A,n)=(1,3,7) …
+  fenced failures=0, size-non-equivalent probes=23304` printed and read;
+  (4) the threshold arithmetic re-run from the definition in this seat:
+  `1800*2^(74+r) < 3^r` False at 143/144, True at 145/146, least r = 145 —
+  the patch's constant exact; (5) record chain intact: all three records
+  stamped 25.3, CONVERGENCE model stamp claude-opus-5 matches the
+  04-CONVERGE pin, RESOLUTION stamp claude-fable-5 matches the 05-RESOLVE
+  pin; RESOLVE verified every inherited verdict at its own hands (no
+  disagreements), including a full digest-probe re-run and an
+  algebra-by-hand walk of the conductor's two load-bearing identities.
+  Filing follows this entry per RESOLVE's manifest (5 corpus patches +
+  the licensed L588 one-line repair per parent license `DD246AC5`).
+- **Fingerprint addendum:** audited-state token
+  `c265d3a85cc045a075f5b6488aee071807357b25`, computed after all filings
+  (the five corpus patches, the licensed L588 one-line repair, the
+  lemmas.md regeneration, the approach_vetting ruling-(iv) addition), the
+  memory fold, the post-mortem, and the removal of the regenerated
+  `classes.tsv` (generated artifact, deliberately untracked — a `test.sh`
+  re-run regenerates it under
+  `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/`;
+  delete it again before re-running this command or the token moves), with
+  the exact command:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.corner_statement_repairs/.fractal/main.collatz.g0.corner_statement_repairs/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
