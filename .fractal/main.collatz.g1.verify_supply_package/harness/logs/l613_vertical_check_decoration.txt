@@ -1,0 +1,27 @@
+L613 AUTHOR EVIDENCE DECORATION FINDING
+
+Frozen source sites:
+# the vertical-family corollary (a'): for fixed odd a and fixed M, the
+# depths whose W-th successor lands at mantissa <= M are finitely many,
+# bounded by ceil(M/2) * B_W -- summing (a) over the odd b <= M.
+vertical: dict[str, int] = {}
+for W in (1, 2, 3):
+    for a in ODDS:
+        for M in (1, 15, 4097):
+            n = 0
+            for d0 in range(1, DMAX + 1):
+                d, m = d0, a
+                for _ in range(W):
+                    g, dp, mp = hop(d, m)
+                    d, m = dp, mp
+                if m <= M:
+                    n += 1
+            vertical[f"W{W}:a={a},M={M}"] = n
+max_vertical = max(vertical.values())
+check("Cp_vertical_family_low_landings_are_few", max_vertical <= DMAX,
+      f"max {max_vertical} over d <= {DMAX}")
+results["vertical_max"] = max_vertical
+results["vertical_sample"] = dict(list(vertical.items())[:6])
+
+mutation all_depths_low: count=260, guard=True
+DECORATION CONFIRMED: the guard remains true at the maximum possible sampled count

@@ -60,8 +60,17 @@ absorption silently required a consecutive anchor tail, and its bank-slack
 sentence had the wrong implication direction. The present formulation narrows
 the obstruction to that consecutive-tail scope, records the cofinal
 countermodels, repairs the sign sentence and the depth-zero wording, and
-changes none of the surviving formulas. It remains author-recorded and awaits
-a fresh independent pass.
+changes none of the surviving formulas — and it survived an independent
+fresh-context refutation cycle run by the root's verify steward node
+`main.collatz.verify_carry_shelf` (root commit 026d9233): the refutation
+failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
+at `evidence/verify/` — autonomous anchor hops generated backwards from
+`(d', g, m')`, the inclusive max-plus recursion exhausted over bounded integer
+boxes, block-level anchor chains, the H2 suffix equivalence, and the
+prosecution identities by suffix-score dynamic programming, exact integers and
+`Fraction`s with no shortcut-T orbit enumeration. That is an independent
+survival record and strengthens this page's standing; the page remains a lead,
+author-recorded, and asserts no verification tier.
 
 ## The frame
 

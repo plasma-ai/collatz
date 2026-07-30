@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T17:56:36Z
+updated: 2026-07-30T19:44:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,18 @@ Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
 deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
+for every clearance threshold V, DIV-gauge threshold W, block length
+L and lateness bound A, a terminating positive seed carries L+3
+consecutive pd anchors past A satisfying every finite CG(V) clause
+and gauge > W with every tape digit zero across the block — so no
+finite sub-demand of DIV* ∧ CG supported on ONE late consecutive
+pd-anchor block forces an unread bit. The block-support restriction
+is load-bearing: the witnesses' own preludes are depth-1 pd anchors
+of clearance ≤ 4, violating the threshold clause. The surviving
+non-finitary input is ONE tail — H1's (L601's card note). Fills the
+hole L600's COROLLARY names.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -47,6 +59,12 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
+parity-word class, with no H1 hypothesis -- the divergent regime
+forces the 2-adic seed to be a NEGATIVE rational, which never
+terminates. Hence every TIF* counterexample word is aperiodic, and
+L568's exact-rational currency is empty on the class.
 
 [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
 clearance face Q = 5d) pays from the mantissa bank — per hop
@@ -101,12 +119,35 @@ an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
 
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
+and along consecutive pd times the depth increment is pinned to within
+5/3 of (2/3)(pd gap); under a polynomial height envelope the pd times
+have density >= 2/5, measured tight on the live H1 words. The
+near-critical greedy word FAILS H1, so the band-to-digit transfer's
+previous kill lay outside the G1 class -- but W-star, an explicit greedy
+word, is in DIV*+H1 with polynomial height AND quadratic subword
+complexity (p(K) <= 13K^2, proved via an exact rotation coding of its
+boundary band), so the transfer's exclusion law fires: W-star has no
+nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
+binary digits -- a proved TIF* instance on L527's own supply class,
+at candidate-proof rung. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
 form in published coordinates is a slice of the open half of the
 Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
 hashed primaries, the exact dictionary, and the nearest-miss record.
+
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem/]]: The post-tape entry theorem (candidate proof; tier 0): 2-adic
+steering of the Mersenne exit depth (Lemma S) makes the FIRST link
+of the whole-history chain compliant at every threshold V on the
+zero-prelude family n = 2^{2q}−1 — a depth-D entry anchor, every
+later pd anchor post-tape, at log cost. Corollary C's conditional
+m-block chain constructs a k=2 witness at V=1 (q = 1183,
+n = 2^{2366}−1); the localization pins the open pivot to exactly
+one consecutive-pd link past the seed horizon. Nothing controls
+Q_{p_1}; no divergence statement; no H1 progress.
 
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
 finite word of positional anchor-stream data is realized on a
@@ -178,6 +219,15 @@ must fund G_V, re-priced to the dip-survival frontier (windows inert
 at the minimum), whose rateless form is termination-strength and
 whose needed rigidity strictly contains the pin route's posed gap.
 
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
+dichotomy's surviving shape (f). FLOOR's word law is exactly
+Archimedean convergence of the Bernstein series whose 2-adic limit
+IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
+critical pair), yet the narrowed class realizes every prefix --
+every finite-rung census stays uniform: washout, not vacuity. The
+residual target is equivalent to L527; the comparison is
+Diophantine-free at both places. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
 prefix's own orbit parity — η_N = ω_N ⊕ (y_N mod 2) — with the
@@ -188,6 +238,16 @@ posed. Carries the exact G/DIV decomposition, the schedule
 ones-density record, and the coupling refutation. No novelty
 claim: (D) is the classical parity-vector solution in substance.
 
+[[spine_potential/L527_g1_tower_kill/leads/tape_continuant_bridge/_index|tape_continuant_bridge/]]: Tier-0 lead: the inverse-cylinder tape has an exact continuant-rung
+presentation — a re-encoding by a unit of L601's own seed residue —
+and its disjoint rung bands are exactly divisibility/odd-state
+events for a generic odd-denominator rational recurrence.
+Equivalent dictionary, unconditional, proved; no reduction in
+difficulty, no infinitude or minimum bound. The structured-numerator
+weld it once owed is CLOSED in the negative by the
+tape_weld_dichotomy lead: no prefix-determined lift rule can be
+informative.
+
 [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: Door-facing lead for the tape-infinitude form, minted as L601
 (L527 ⟺ TIF*: every parity word with DIV* and H1 has a 2-adic seed
 with infinitely many nonzero binary digits; the single
@@ -196,6 +256,25 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy/]]: Tier-0 obstruction record: the TAPE bridge's canonical numerator is
+an equidistributed bijective image of the parity prefix, so its
+residue modulo the S-unit conductor carries no word structure. Any
+weld of the tape into L568's coset family is vacuous (free lift) or
+false (canonical lift) unless its lift rule reads the tape TAIL; the
+family-uniform band-forcing route from L568's missing bound is dead
+the same way; and the bridge's rung-numerator family is a bijective
+re-encoding of nu(w), so no bridge-internal coordinate can help.
+Closes the structured-numerator obligation as posed.
+
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
+demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
+one-sided interval [0,L], eventually quantified) -- an equivalent
+formulation, never a reduction, and the fourth lane of one coordinate
+system. The band-to-digit collision cannot exclude L614's saturation
+word at ANY K (complexity x height for K >= 261, the exact cylinder
+R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
+firing data. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
@@ -226,6 +305,18 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
+and positive-density grammar conditioning evade the block-support
+restriction, and the escape is REAL on integers — seed 1853211
+carries 13 post-tape compliant pd anchors at V=1, seed 655961 k=2 at
+V=10, seed 7429887 k=2 at V=12, found where the measured ≈1.5–1.6
+bits/V cost law predicted. The staircase route to it is dead
+(deficit Δ = 0–3 on all 28+9 staircase words vs requirements 6–540);
+PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
+w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
+correlation stays open; the claim-sized repair target is named
+spawn material.
 
 ***
 

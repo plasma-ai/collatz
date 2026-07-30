@@ -1,0 +1,27 @@
+evidence note:
+[[g1_tower/L613_pair_uniform_census_rate/_index|..]]
+
+[[g1_tower/L613_pair_uniform_census_rate/evidence/main.py|main.py]]: Deterministic standard-library driver: thirteen checks in three parts
+plus the price display.
+
+[[g1_tower/L613_pair_uniform_census_rate/evidence/results.json|results.json]]: Recorded run output; carries zero evidentiary weight — re-run the
+driver.
+
+check call sites (excluding definition):
+181:check("Cp_vertical_family_low_landings_are_few", max_vertical <= DMAX,
+186:check("D_every_dynamical_chain_satisfies_the_bridge_identity", identity_ok,
+189:check("C_dynamical_counts_are_tiny_vs_B_W", max_count < 40,
+218:check("A_no_vanishing_proper_subsum_on_identity_satisfying_words", nondeg_ok,
+220:check("B_two_odd_terms_and_strict_ladder_on_those_words", odd_ok and ladder_ok)
+245:check("E_control_non_solutions_DO_have_vanishing_proper_subsums",
+287:check("S_tuple_is_a_function_of_the_word_alone", tuple_ignores_mantissa)
+288:check("S_mantissas_live_only_in_the_coefficients", coeff_sees_mantissa)
+289:check(
+331:check("S1_pigeonhole_N_le_D2B_on_real_orbits", pigeon_ok, f"{len(samples)} windows")
+332:check("S1_D_ge_sqrt_N_over_B_on_real_orbits", record_ok)
+343:check("S2_largest_odd_value_ge_2D_minus_1", odd_ok)
+384:check(
+396:check("S3_extremal_word_saturates_the_pigeonhole", saturates)
+
+check_call_count=14
+printed_PASS_count=14

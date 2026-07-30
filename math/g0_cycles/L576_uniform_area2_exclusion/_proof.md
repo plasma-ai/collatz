@@ -280,7 +280,13 @@ is implemented verbatim in exact integer arithmetic, and at every
 level passing the integer-form conditions of section 7 the tree
 covers every configuration and its predicted case fires with its
 witness — exhaustive at j = 6, 7, 8, zero misses, zero
-mispredictions).** For j >= 4:
+mispredictions).** The scope below is j >= 6 — what the uniform
+derivation proves and all that Theorem A2 consumes (its Cond2/Cond2''
+cover starts at j = 6; j = 3, 4, 5 close by the finite scans, and the
+j = 5 case-tree clauses were separately proved by the second-cycle
+verifier's own exhaustive enumeration — the original "j >= 4" header
+overstated the derivation's scope and was graded refuted-as-stated,
+narrow, by the root's docket-B verdict; see the roadmap). For j >= 6:
 
 D'-collapse (used when a_j >= 2):
 

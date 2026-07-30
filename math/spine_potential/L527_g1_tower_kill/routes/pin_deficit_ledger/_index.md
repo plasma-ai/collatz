@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:35:00Z
-updated: 2026-07-30T17:56:36Z
+updated: 2026-07-30T19:44:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
@@ -296,3 +296,23 @@ drift instead of the prefix's sizes, which is what turns a provably
 vacuous floor into par-sized certificates on the H1-cheap class; whether
 the printed literature contains the late-window aggregation is not yet
 checked and rides any mint pass as an obligation.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — route rank 3 on this shell's ladder,** behind the
+tape-currency lanes: the coset/S-unit closure relocated the surviving
+demand load to the integrality address, and this route's currency is
+clearance-side. The graded assets are the seed-free 3-adic mantissa pin
+(link 3), the corridor word bound (`m_0 ≥ 2^3438` at 13 hops, link 7's
+corridor), and the deficit dictionary `δ_3 = δ_2 + O(1)` (link 4). The
+two posed sub-problems (deficit rigidity, link 5; the √(log2 3)-shell
+occupation law, link 6) and the single-branch exit problem beside them
+are spawn material, never this front's own pose. Consumption condition:
+compositions with the door's demand law price in clearance currency
+only — no positional or finite-window instrument may consume this route
+(L600's obstruction corollary).
+
+**ADOPTED-note — the single-hop √L3 pin.** The single-hop floor
+`m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)` with its `ρ = √(log2 3)`
+shell boundary (link 6) is adopted as an instrument-shelf entry;
+consumption is gated on this route's rank.

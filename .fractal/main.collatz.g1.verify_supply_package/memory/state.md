@@ -1,16 +1,16 @@
 ---
 name: state
-desc: Current adjudication state and the next docket row.
+desc: Current adjudication state of the discharged four-row supply package.
 tags: []
 sources: []
 created: 2026-07-30T14:10:33Z
-updated: 2026-07-30T15:31:56Z
+updated: 2026-07-30T16:25:47Z
 ---
 
 # state
 
-L610, L611, and L612 are filed `refuted-as-stated` in `REPORT.md` and
-`memory/report.md`.
+L610, L611, L612, and L613 are filed `refuted-as-stated` in binding order
+in `REPORT.md` and `memory/report.md`. No docket row remains open.
 
 L610's independent mathematics survives conditional on repaired
 L591(A.4)/(C.2)/(C.3), but its pinned card has two audit defects:
@@ -41,12 +41,34 @@ independent audit surfaces:
   filed `refuted-as-stated`.
 
 The preserved runnable harnesses are `harness/verify_l610.py`,
-`harness/verify_l611.py`, and `harness/verify_l612.py`; exact commands and
-named failing inputs are in `harness/README.md`, and all outputs are in
-`harness/logs/`.
+`harness/verify_l611.py`, `harness/verify_l612.py`, and
+`harness/verify_l613.py`; exact bounded commands and named failing inputs are
+in `harness/README.md`, and all outputs are in `harness/logs/`.
 
-The remaining docket is L613 only. It is next and last. Its eulerian ceiling
-must be audited as a proved ceiling with the exact mechanism-class scope; a
-finding against it is fleet-critical and is radioed loudly the moment it lands.
+L613's orbit-free word count, vertical-family bound, pair census, diversity
+inequality, window record law, finite Eulerian saturation, and narrow
+pair-currency square-root ceiling survive mathematical attack conditional on
+repaired dependency carriers. The full pinned subject nevertheless falls on
+independent surfaces:
+
+- clause (f)'s threshold is exact only for odd \(M\); for even \(M=2h\), the
+  record display exceeds \(M\) once \(N/B_1>h^2\), strictly before the
+  claimed \((h+\tfrac12)^2B_1\) threshold;
+- rotating a finite Eulerian word does not establish the appended global
+  infinite-sequence onset/rarity conclusions; explicit fresh-symbol
+  extensions repair limited versions, not the frozen proof;
+- the evidence index advertises thirteen checks although source and fresh
+  output have fourteen, calls the driver exact although its price leg uses
+  binary floating arithmetic, and carries a tautological vertical-family
+  check;
+- out-of-batch L580 and earlier batch rows L611/L612 all fail the
+  load-bearing dependency rule.
+
+The structurally disjoint L613 leg uses FKM Lyndon concatenation rather than
+the author's Hierholzer stack walk, exact rational logarithm enclosures, real
+anchor windows, and explicit infinite extensions. Its green run prints 24/24;
+all six named mutations fail loudly. The fleet-critical Eulerian-scope
+finding and every other L613 finding have been radioed to the commissioning
+parent.
 
 ***

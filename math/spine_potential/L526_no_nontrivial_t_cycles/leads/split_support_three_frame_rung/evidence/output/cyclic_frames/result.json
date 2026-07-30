@@ -1,0 +1,1010 @@
+{
+  "arithmetic": "exact integers/Fraction; no float",
+  "corridor": "q-2q' >= 3 log_3(qnext)+20",
+  "region_multipliers": {
+    "N": 228,
+    "H1": 596,
+    "H2": 8568,
+    "X": 1412
+  },
+  "cover_checks": {
+    "H1": {
+      "3^13": 1594323,
+      "596*1412": 841552
+    },
+    "H2": {
+      "3^20": 3486784401,
+      "8568*228*1412": 2758347648
+    }
+  },
+  "corridor_table": [
+    {
+      "j": 7,
+      "a_j": 5,
+      "margin": 200,
+      "lhs_exponent": 180,
+      "rhs_ceil_log3": 18,
+      "corridor20": true
+    },
+    {
+      "j": 8,
+      "a_j": 2,
+      "margin": 53,
+      "lhs_exponent": 33,
+      "rhs_ceil_log3": 27,
+      "corridor20": true
+    },
+    {
+      "j": 9,
+      "a_j": 23,
+      "margin": 14271,
+      "lhs_exponent": 14251,
+      "rhs_ceil_log3": 29,
+      "corridor20": true
+    },
+    {
+      "j": 10,
+      "a_j": 2,
+      "margin": 665,
+      "lhs_exponent": 645,
+      "rhs_ceil_log3": 31,
+      "corridor20": true
+    },
+    {
+      "j": 11,
+      "a_j": 2,
+      "margin": 15601,
+      "lhs_exponent": 15581,
+      "rhs_ceil_log3": 32,
+      "corridor20": true
+    },
+    {
+      "j": 12,
+      "a_j": 1,
+      "margin": -47468,
+      "lhs_exponent": -47488,
+      "rhs_ceil_log3": 34,
+      "corridor20": false
+    },
+    {
+      "j": 13,
+      "a_j": 1,
+      "margin": -31867,
+      "lhs_exponent": -31887,
+      "rhs_ceil_log3": 45,
+      "corridor20": false
+    },
+    {
+      "j": 14,
+      "a_j": 55,
+      "margin": 10209663,
+      "lhs_exponent": 10209643,
+      "rhs_ceil_log3": 45,
+      "corridor20": true
+    },
+    {
+      "j": 15,
+      "a_j": 1,
+      "margin": -10400200,
+      "lhs_exponent": -10400220,
+      "rhs_ceil_log3": 49,
+      "corridor20": false
+    },
+    {
+      "j": 16,
+      "a_j": 4,
+      "margin": 32153285,
+      "lhs_exponent": 32153265,
+      "rhs_ceil_log3": 52,
+      "corridor20": true
+    },
+    {
+      "j": 17,
+      "a_j": 3,
+      "margin": 64497107,
+      "lhs_exponent": 64497087,
+      "rhs_ceil_log3": 53,
+      "corridor20": true
+    },
+    {
+      "j": 18,
+      "a_j": 1,
+      "margin": -118212940,
+      "lhs_exponent": -118212960,
+      "rhs_ceil_log3": 55,
+      "corridor20": false
+    },
+    {
+      "j": 19,
+      "a_j": 1,
+      "margin": -53715833,
+      "lhs_exponent": -53715853,
+      "rhs_ceil_log3": 62,
+      "corridor20": false
+    },
+    {
+      "j": 20,
+      "a_j": 15,
+      "margin": 5394098533,
+      "lhs_exponent": 5394098513,
+      "rhs_ceil_log3": 62,
+      "corridor20": true
+    }
+  ],
+  "corridor_failure_levels": [
+    12,
+    13,
+    15,
+    18,
+    19
+  ],
+  "rows": [
+    {
+      "j": 7,
+      "p": 485,
+      "q": 306,
+      "counts": {
+        "valid": 171274,
+        "normal_multiplier_1": 170444,
+        "head_2": 830,
+        "selected_H1": 47429,
+        "region_H1": 47429,
+        "region_X": 107271,
+        "selected_X": 8054,
+        "head_1": 170091,
+        "normal_multiplier_2": 477,
+        "selected_H2": 9351,
+        "region_H2": 103635,
+        "selected_N": 106440,
+        "region_N": 106440,
+        "normal_multiplier_6": 353,
+        "head_3": 353
+      },
+      "direct_checks": 1200,
+      "direct_checks_by_case": {
+        "pair01": 353,
+        "absent": 647,
+        "singleton0": 100,
+        "pair_last0": 100
+      },
+      "valid_rows_by_case": {
+        "pair01": 353,
+        "absent": 169614,
+        "singleton0": 954,
+        "pair_last0": 353
+      },
+      "examples": [
+        {
+          "pair_start": 0,
+          "singleton": 3,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            3,
+            "single",
+            [
+              -1,
+              5,
+              302
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 4,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            4,
+            "single",
+            [
+              1,
+              7,
+              301
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 5,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            5,
+            "single",
+            [
+              1,
+              9,
+              300
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 5,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            5,
+            "single",
+            [
+              -1,
+              8,
+              300
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 6,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            6,
+            "single",
+            [
+              -1,
+              10,
+              299
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 7,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            7,
+            "single",
+            [
+              1,
+              12,
+              298
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 8,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            8,
+            "single",
+            [
+              -1,
+              13,
+              297
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 9,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            9,
+            "single",
+            [
+              1,
+              15,
+              296
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 10,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            10,
+            "single",
+            [
+              1,
+              17,
+              295
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 10,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            10,
+            "single",
+            [
+              -1,
+              16,
+              295
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 11,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            11,
+            "single",
+            [
+              -1,
+              18,
+              294
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 0,
+          "singleton": 12,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 1,
+          "head": 2,
+          "early": [
+            0,
+            "pair01",
+            [
+              -7,
+              0,
+              304
+            ]
+          ],
+          "late": [
+            12,
+            "single",
+            [
+              1,
+              20,
+              293
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        }
+      ]
+    },
+    {
+      "j": 8,
+      "p": 1054,
+      "q": 665,
+      "counts": {
+        "valid": 814892,
+        "normal_multiplier_1": 811526,
+        "head_1": 812573,
+        "selected_H1": 387651,
+        "region_H1": 387651,
+        "region_X": 218791,
+        "selected_X": 190954,
+        "normal_multiplier_2": 1047,
+        "selected_H2": 17952,
+        "region_H2": 215111,
+        "selected_N": 218335,
+        "region_N": 218335,
+        "normal_multiplier_6": 773,
+        "head_3": 773,
+        "normal_multiplier_12": 773,
+        "head_6": 1546,
+        "normal_multiplier_3": 773
+      },
+      "direct_checks": 1200,
+      "direct_checks_by_case": {
+        "absent": 1000,
+        "singleton0": 100,
+        "pair_last0": 100
+      },
+      "valid_rows_by_case": {
+        "absent": 811526,
+        "singleton0": 1047,
+        "pair_last0": 2319
+      },
+      "examples": [
+        {
+          "pair_start": 3,
+          "singleton": 0,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            3,
+            "pair",
+            [
+              5,
+              5,
+              660
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 3,
+          "singleton": 0,
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            3,
+            "pair",
+            [
+              1,
+              4,
+              660
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 3,
+          "singleton": 0,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            3,
+            "pair",
+            [
+              -5,
+              4,
+              660
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 4,
+          "singleton": 0,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            4,
+            "pair",
+            [
+              7,
+              6,
+              659
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 5,
+          "singleton": 0,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            5,
+            "pair",
+            [
+              -7,
+              7,
+              658
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 6,
+          "singleton": 0,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            6,
+            "pair",
+            [
+              5,
+              10,
+              657
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 6,
+          "singleton": 0,
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            6,
+            "pair",
+            [
+              1,
+              9,
+              657
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 6,
+          "singleton": 0,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            6,
+            "pair",
+            [
+              -5,
+              9,
+              657
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 8,
+          "singleton": 0,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            8,
+            "pair",
+            [
+              5,
+              13,
+              655
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 8,
+          "singleton": 0,
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            8,
+            "pair",
+            [
+              1,
+              12,
+              655
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 8,
+          "singleton": 0,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            8,
+            "pair",
+            [
+              -5,
+              12,
+              655
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        },
+        {
+          "pair_start": 9,
+          "singleton": 0,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "multiplier": 2,
+          "head": 1,
+          "early": [
+            0,
+            "single0",
+            [
+              1,
+              0,
+              664
+            ]
+          ],
+          "late": [
+            9,
+            "pair",
+            [
+              7,
+              14,
+              654
+            ]
+          ],
+          "regions": [
+            "H1"
+          ],
+          "selected": "H1"
+        }
+      ]
+    }
+  ],
+  "total_valid": 986166
+}

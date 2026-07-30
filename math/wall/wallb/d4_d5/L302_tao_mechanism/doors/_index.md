@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:21:11Z
-updated: 2026-07-24T03:21:11Z
+updated: 2026-07-30T18:38:14Z
 ---
 
 # wall/wallb/d4_d5/L302_tao_mechanism/doors
@@ -29,4 +29,4 @@ One door: the honest residue the statement itself names.
 `sigma_variant_refinement/` (open) asks whether the full argument's
 exceptional-set structure admits a sigma-variant refinement -- the
 question routed onward by the mechanism-level verdict and bounded by
-the affine-collapse constraint (L249).
+the affine-collapse constraint (L571).
