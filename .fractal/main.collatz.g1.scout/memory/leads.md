@@ -1034,3 +1034,65 @@ Merge `73f74e8f` (pre-merge `0f49e273`); full brief in
 - **PLAN-binding doctrine staged** (wiki/canon_friction.md): the
   twin-transportability hard PRE-KILL (twin certificate computed at the plan
   seat, before spend) — 20.6 posing must run it.
+
+## Reconciliation (19.11 PREPARE — parent 3.10 weld pose + 3.11, root 1.13, adoption of this scout's 20.4/20.5 ground)
+
+Merge `508d3b60` (pre-merge `9b354190`), zero conflicts; full brief in
+`tmp/prepare_deltas.md` (stamp 19.11). 19.10 died at its PREPARE step
+timeout after orientation + plan drafting — no fan-out, no new grades, no
+filing debt; work-unit 20.6 still unlaunched. Additive marks:
+
+- **clock_duality_closure + j_coset_named_wall + clock_duality_upgrade
+  (20.4)**: 19.11 mark — CONSUMED IN FULL at the owner's pen: the parent
+  filed `L527/leads/j_coset_clock_wall` carrying the exact coset
+  dictionary (FORM 1/FORM 2/window), the clock-duality closure row
+  (forced-digit count / coset thinness / pinned-prefix length = closed
+  cost column), and the conductor-room exhaustion display, with owner's
+  grade ADOPTED — wall-records on the break_ledger_rate door's
+  obstruction inventory ("two lanes, one verdict"). The named missing
+  resource stands on the page: (α) pd-history-conditional
+  anti-concentration for the THEOREM U recursion; (β) low-height
+  occupation law arming L683; (γ) L568 windowed minimum via L596
+  (single-sided face only).
+- **increment_law_borrowing_dichotomy → single-branch exit pose (20.5,
+  worth-a-node)**: 19.11 mark — CONSUMED: pin_deficit_ledger route
+  ADOPTED at rank 3 on L527's ladder (owner's grade names the
+  single-branch exit problem beside links 5/6 as spawn material, never
+  the front's own pose; consumption condition recorded: clearance
+  currency only, L600's obstruction corollary; the single-hop √L3 pin
+  adopted as an instrument-shelf entry).
+- **deficit_weighted_census (20.5, worth-a-node)**: 19.11 mark —
+  CONSUMED/CITED: j_coset_clock_wall names it the posed home of the
+  strictly weaker AGGREGATE sufficient form of resource (α) (the
+  θ-weighted recurrent-exit law). Route folder unchanged this merge —
+  no owner's grade on the route itself yet.
+- **tschakaloff_odd_increment (20.5) + the ramp lane**: 19.11 mark —
+  root 1.13 graded the tschakaloff entry ASSERTED (concentration watch);
+  the concentration ruling sets kernel-next policy (two-cycle survivors
+  become kernel targets, never a third audit). Link 4's transfer gap
+  remains the owner-named live attack; the drafted 19.10 plan is pose #2,
+  still unlaunched. NEW in-class facts the pose must absorb:
+  pd_ladder_and_h1_reach (W-star = proved TIF* instance in DIV*+H1 via
+  band-to-digit exclusion — a second mechanism) and
+  tif_demand_law_reduction (band-to-digit CANNOT exclude L614's
+  saturation word at any K — no class-uniform firing; TIF* = demand law
+  ε=2 instance, fourth lane).
+- **theta_to_1_sag (20.4, dead-with-opt-in)**: 19.11 mark — the recorded
+  fence-ride condition (re-entry only via post-tape/reset-cycle families)
+  is now MET upstream: post_tape_entry_theorem supplies the theorem-fed
+  zero-prelude family n = 2^{2q}−1 with steered exit depth. LICENSED
+  RE-ENTRY available to 20.6+ (this is the recorded opt-in firing, not a
+  resurrection).
+- **coset_dictionary_forms + alpha_steering_capacity (20.2/20.4) and
+  envelope_extension + ellison_burst_ledger_floor (11.1/11.2)**: 19.11
+  mark — the 19.10 "re-read repaired cards" condition is now
+  DISCHARGEABLE: L594/L596 repaired in place (3.10, keeper harnesses),
+  L610–L613 repaired per quoted shapes, L579 card carries the
+  orbit-dependent (iv) telescope. Cite surviving fragments from the live
+  cards only. L577 BOOKED TIER 1 (target-claim promotion; clearance
+  currency now rides a tier-1 card).
+- **dip_survival_frontier (20.5)**: 19.11 mark — post-tape opt-in
+  families are now concrete upstream (post_tape_entry_theorem), and the
+  weld pose localizes the whole demand load to ONE consecutive-pd link
+  past the seed horizon; any future re-pricing reads
+  whole_history_weld_escape's cost law first.
