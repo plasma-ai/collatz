@@ -110,3 +110,75 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+***
+
+**Model: Claude Fable 5 (claude-fable-5).** 2026-07-30T15:44:20Z — 49.3 —
+Central product: the lot-3 (L574) section of `report/report.md`
+(pre-adjudication verdict `refuted-as-stated` on three whole-row surfaces:
+the unfenced depth-two "uniform sufficient staircase" at frozen
+`_index.md:59–62` / `_proof.md:134–137` with the exact J = 1,335,003
+witness; the two false reproducibility notes at frozen
+`evidence/util/theorem_g.py:17` ("both signs" vs the 953 skipped
+nonpositive-Delta words) and `evidence/verify/report.md:881` ("34 pass
+rows" vs 44 actually printed); and part (e) at the tier-0, batch-failed
+L575 import — with the exact-tail Theorem G, Corollary G2 under its exact
+hypothesis, and the full census separately recorded as survived) plus the
+preserved five-file harness `harness/lot3_l574/`. Verdict: **SURVIVED** —
+not refuted by this pass. Reasons, each re-derived fresh in `tmp/audit/`:
+(1) contract completeness checked clause-by-clause against frozen
+`wiki/nodes/verify.md` — header block extended with all 13 L574 paths,
+independence item 8 carrying the 49.3 continuation checks, exactly one
+(a)–(e), all sixteen checklist items filed as verdicts with the two
+pointed-elsewhere disciplines under their home rules, verdict words
+spelled in full, lots 4–6 explicitly pending; (2) all four verdict legs
+re-run fresh at their stated bounded commands — `verify.py` real printed
+`ALL REAL LEGS PASS` (author run 24+20 = 44 PASS rows, census table
+SHA-256 3af2b455… byte-identical) and all twelve planted controls printed
+`CONTROL FLIPPED` (including the 2^57 census edge (10030,365,0), both
+exact 138/139 boundary crossings, and the starved-precision abort);
+`staircase_attack.py` printed `REFUTATION EXHIBITED` and its J=91-fence
+control flipped; `surface_attack.py` printed `REFUTATION EXHIBITED` with
+the exact skipped witness (K,w,A,Delta) = (1,(1),1,−1) and its two-phrase
+repair control flipped; `dependency_attack.py` printed
+`DEPENDENCY REFUTATION EXHIBITED` (live parse, nothing hardcoded) and its
+hypothetical tier-1/refutation-failed control flipped; (3) all six pinned
+frozen surfaces confirmed verbatim in the pin's bytes via my own
+`git show` reads — the staircase sentence carries no J fence while the
+depth-one analog says "(J = 91)" explicitly, and the proof says
+"budgeting each of the 89 remaining terms"; (4) hand re-derivations in an
+independent python stanza matched the report to the last digit —
+floor(V) = 221648310657874607 strictly between 2^57 and 2^58, the
+(28,400) envelope floor 131831103859811964 < 2^58, both 138/139 endpoint
+integers exactly, the cube counts 2,015,538 = 2,014,585 + 953 (also
+confirmed combinatorially: sum 6^K = (6^9−6)/5 and per-K composition
+counts 1+3+4+15+21+84+330+495), the witness arithmetic
+a_K = 120287136981022037107 >= 91 with J <= L−90, the minimality chain
+constants (2/267 with T/(T0+1) > 1/2; 1,335,001/2,670,000 > 1/2), and
+P_m <= 2(m+95) < K verified exactly at m = J; (5) the (e) read re-derived
+— parent tip 88a7966938475d1a5adb3c57bcbbafb88436a75a, ledger SHA-256
+94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165, both
+matching the report; (6) the report's scope honesty verified: the
+staircase finding explicitly does not refute Corollary G2 under its exact
+tail hypothesis and does not claim the witness integral, and the
+decorative-leg finding on the author's small-cell safety subcheck names
+the verifier's own false-kill control witness (2,2); (7) the diff surface
+is the node dir alone — lots 1–2's filed verdicts untouched, the only
+out-of-lot-3 report edits are the summary paragraph, the header
+inventory, and independence item 8. One AUDIT-step slip corrected in this
+same step: a misplaced Edit briefly inserted a placeholder line into the
+49.2 entry of this file; it was reverted in the immediately following
+edit and the 49.2 entry is byte-identical to its committed state. No
+tracked-file label correction needed: the lot-3 verdict text states
+exactly what the evidence supports.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+empty-input hash — every 49.3 write lives under the node tree or memory,
+so the corpus surface outside them is untouched), produced by:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

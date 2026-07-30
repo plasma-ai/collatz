@@ -19,6 +19,17 @@ candidate-relevance clause consumes L575, which is tier 0 in the live ledger
 and did not pass lot 1 as a whole. The survived L575 fence informs this finding
 but cannot support L573 under the strict batch rule. No tier motion is asserted.
 
+**Pre-adjudication lot-3 verdict: refuted-as-stated.** The repaired rational
+floor, exact Theorem-G threshold 139, depth-one core, 10,395-pair depth-two
+census, and Corollary G2 conditional on its exact tail inequality survived
+fresh independent derivations.  Three whole-row surfaces do not: the advertised
+depth-two “uniform sufficient staircase” cannot imply the exact tail hypothesis
+when it budgets 89 terms without imposing \(J=91\); two reproducibility notes
+misstate the executed sign domain and printed PASS-row count; and part (e)
+consumes the tier-0, batch-failed L575.
+The exact staircase witness has \(J=1,335,003\), \(s_1=5\),
+\(s_2=119\), and \(s_m=P_m\) thereafter.  No tier motion is asserted.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
@@ -54,6 +65,20 @@ but cannot support L573 under the strict batch rule. No tier motion is asserted.
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_index.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_proof.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_refutation.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/theorem_g.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/depth2.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2.tsv`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2_summary.txt`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/_index.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/README.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/statement_surface_attack.py`
   - `math/lemmas.md`
   - `wiki/nodes/verify.md`
 - Preserved verifier code:
@@ -65,7 +90,13 @@ but cannot support L573 under the strict batch rule. No tier motion is asserted.
   `harness/lot2_l573/proof_surface_attack.py`,
   `harness/lot2_l573/author_reproduction.py`, and
   `harness/lot2_l573/dependency_attack.py`; rerun instructions are in
-  `harness/lot2_l573/README.md`.
+  `harness/lot2_l573/README.md`; and
+  `harness/lot3_l574/common.py`,
+  `harness/lot3_l574/verify.py`,
+  `harness/lot3_l574/surface_attack.py`,
+  `harness/lot3_l574/staircase_attack.py`, and
+  `harness/lot3_l574/dependency_attack.py`; rerun instructions are in
+  `harness/lot3_l574/README.md`.
 
 ## Independence
 
@@ -122,6 +153,20 @@ All facts below were read from command output.
    its marker records `49.2` and the literal pin. The stale prior extraction
    was preserved, never adopted. The subscription and inbox re-checks both
    printed `[]`; no inbox UUID arrived.
+8. **Lot-3 continuation checks.** At EXECUTE opening, HEAD was
+   `36c1c6ad1daaa51922f41e92e01fbbae93210f37`, the parent tip was
+   `88a7966938475d1a5adb3c57bcbbafb88436a75a`, `MERGE_HEAD` was absent,
+   `git rev-list --count --merges main.collatz.g0..HEAD` printed `0`, and the
+   merge base remained
+   `75ea091a412e9ef7a95d7db48bf0936c161fa989`.  The only status row was
+   the current untracked 49.3 plan.  A fresh 25-entry selective archive of the
+   complete L574 claim tree, frozen ledger, and frozen verify charter had
+   SHA-256
+   `7728d141f41f36710ff743718f78b33a204ffa889b8dddd49c0809053c4f46b3`;
+   its marker contains `49.3` and the literal pin.  The subscription table and
+   inbox metadata both printed `[]`; no message body was opened and no inbox
+   arrival UUID exists.  The predecessor scratch surface was archived and
+   never adopted.
 
 ## Lot 1 — L575
 
@@ -726,27 +771,345 @@ whole-row verdict is `refuted-as-stated`.
 
 ## Lot 3 — L574
 
-**NOT YET VERIFIED — pending.**
-
 ### (a) Restatement
 
-Pending.
+Fix the corner cell
+\[
+K=205632218873398596256,\quad
+A=325919355854421968365,\quad L=A-K,
+\]
+\[
+\Delta=2^A-3^K>0,\quad T=\frac{3^K}{\Delta},\quad
+F=T\bigl(1-(2/3)^K\bigr),\quad q=\frac23.
+\]
+For a positive-letter word \(w=(a_1,\ldots,a_K)\) of weight \(A\), list
+each position \(i<K\) with multiplicity \(a_i-1\) as
+\(s_1\le\cdots\le s_J\); then \(a_K-1=L-J\).  Theorem G says that if
+the first deviation is simple at \(s_1=t\in[2,26]\), \(J\ge2\),
+\[
+\sum_{m=2}^J2^{m-1}q^{s_m}<\frac1{100T},
+\qquad J\le L-90,
+\]
+then \(S(w)/\Delta\) lies strictly in one of 25 certified unit intervals
+\((n_t,n_t+1)\), is nonintegral, and lies in
+\((F+2^{58},X^*)\).  Its exact first-tail threshold is 139:
+\(s_2=138\) cannot satisfy the inequality, whereas the \(J=2\) word with
+\(s_2=139\) does.  On the separately stated \(J=91\) minimal-excess
+stratum, the 90-term sufficient staircase has endpoints
+\((P_2,P_{91})=(150,302)\).
+
+Corollary G2 instead fixes two simple lowest levels
+\[
+2\le t<t'\le400,\qquad t\le28,
+\]
+retains \(J\le L-90\), and assumes the exact tail inequality
+\[
+\sum_{m=3}^J2^{m-1}q^{s_m}
+   <\frac{\operatorname{dist}(b_{t,t'},\mathbb Z)}{T},
+\qquad
+b_{t,t'}=T(1+q^t+2q^{t'}).
+\]
+Every one of the 10,395 bases is off the integers.  Exact envelope tests
+partition them into 9,654 LIVE-TESTED pairs and 741 NONLIVE-TESTED pairs,
+with none undecided; \((28,400)\) is NONLIVE-TESTED.  Conditional on the
+exact tail inequality, the fixed point remains in the base’s open unit
+interval and is nonintegral.  At a LIVE-TESTED pair it is above
+\(F+2^{58}\); at a NONLIVE-TESTED pair it is at or below that slice.
+
+The row additionally calls
+\[
+P_m=\min\{P:89\,2^{m-1}2^P(\lfloor T\rfloor+1)
+              <d_{\min}3^P\}
+\]
+a uniform sufficient depth-two staircase and lists
+\((P_3,P_{91})=(163,313)\).  It does not restrict this corollary to
+\(J=91\), despite the proof budgeting exactly 89 post-base terms.
+
+**Verdict: refuted-as-stated.**  Theorem G and Corollary G2 conditional on
+their exact tail hypotheses survived.  The claimed depth-two staircase
+sufficiency for that tail hypothesis is false without a \(J=91\) inventory
+fence; two frozen reproducibility notes are also false; and the whole row
+fails part (e) through L575.  The precise witnesses and scope are in parts
+(c)–(e).
 
 ### (b) Audit-checklist verdicts
 
-Pending.
+- **“Almost all” quietly upgraded to “all”: survived for the exact
+  hypotheses.**  The unit-interval arguments are algebraic and universal over
+  words satisfying the exact tail inequalities.  The separate staircase
+  shortcut does not survive its advertised uniform quantifier.
+- **Induction presupposing termination: not applicable.**  The proof uses
+  finite carry identities, finite interval enclosures, and finite
+  enumerations.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing comparison is integral or rational.
+- **Circular use of a Collatz-equivalent statement: not applicable.**  The
+  closure equation is used as a necessary condition; no no-cycle assertion is
+  assumed.
+- **Exceptional sets dropped from a density argument: not applicable.**  No
+  density argument occurs, and all 10,395 depth-two bases are retained.
+- **2-adic conjugacy misuse: survived.**  The sign site is the ordinary
+  \(+1\) closure divisibility condition.  The exact \(c=\Delta\) saturation
+  identity makes the bases integral and disables the certificate, so the
+  proof does not transport a \(c=1\) conclusion to an affine model class.
+- **Finite verification cited beyond base-case coverage: survived for the
+  theorem and exact corollary.**  The outer-box enumeration is exhaustive over
+  its stated finite cut, while the interval implications are symbolic.  The
+  \(K\le8\), letters-\(\le6\) sweep is only a falsehood control and was not
+  accepted as a universal proof.
+- **Relaxed or averaged convergence substituted for the orbit: not
+  applicable.**  No convergence argument occurs.
+- **Model-class transport instead of entailment: survived.**  The saturation
+  fixture checks the adverse affine model directly and records where the
+  certificate ceases to apply.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  refuted on the advertised depth-two staircase.**  The proof checks only 89
+  tail indices, \(m=3,\ldots,91\), but the corollary permits every
+  \(J\le L-90\).  A word with \(J=1,335,003\) defeats the inferred uniform
+  tail bound.
+- **Consequence sentences are claim surfaces: refuted.**  Frozen
+  `_index.md:59–62` calls the 89-term formula a “uniform sufficient
+  staircase,” and `_proof.md:134–137` derives the exclusion sentence by
+  “budgeting each of the 89 remaining terms.”  The exact witness in part (c)
+  meets the displayed thresholds but violates the exact tail hypothesis, so
+  that asserted budget implication is false.  The witness is not claimed to
+  have an integral fixed point, and this finding does not refute the corollary
+  when its exact hypothesis is imposed.
+- **Sequence quantifiers carry inventory bounds: refuted.**  The depth-one
+  staircase explicitly says \(J=91\); the analogous depth-two sentence omits
+  that load-bearing inventory fence.  Adding \(J=91\), or replacing 89 by a
+  budget depending on \(J-2\), repairs this defect.
+- **Reproducibility notes are claims: refuted.**  Frozen
+  `evidence/util/theorem_g.py:17` advertises the small-cell sweep as covering
+  “both signs,” but its loop skips all 953 nonpositive-\(\Delta\) words before
+  counting the 2,014,585 executed words.  The exact skipped witness is
+  \(K=1,w=(1),A=1,\Delta=-1\).  Frozen
+  `evidence/verify/report.md:879–881` says the author run printed 34 PASS rows;
+  it actually prints 44: 24 theorem rows and ten depth-two rows twice.
+- **Verdict words spelled in full: survived.**  This report uses only
+  `refuted-as-stated` and `refutation-failed`.
+- **Certified-bracket functions fail loudly: survived.**  The author’s
+  directed integer enclosure checks its logarithm and exponential premises.
+  Independently, a correctly rounded Decimal enclosure widened by explicit
+  ulps, cross-checked by a finite Fraction log series, reproduced every base
+  decision and aborts under the precision-starvation control.
+- **A harness leg with no failing input is decoration: finding.**  The
+  small-cell certificate fires 1,003 times, but the only eight positive-cell
+  integral words are the all-2 repetitions, none satisfying its first-letter
+  applicability hypothesis.  Thus the “zero false kills” safety subcheck has
+  no adverse in-domain integral input at that finite range.  This does not
+  invalidate the algebraic theorem.  The verifier’s broadened-guard,
+  dropped-correction control supplies the exact false-kill witness
+  \(w=(2,2)\), \(S=\Delta=7\), \(x=1\), and flips the leg.
+
+The merged-orbit deduplication discipline is inapplicable.  Under the
+neighboring evidence-clause discipline, the author’s depth-two evidence tests
+only the 89-term \(J=91\) staircase, while the row’s corollary is not
+inventory-fenced; the evidence therefore does not test the uniform sentence
+it is cited to support.
 
 ### (c) Weakest steps re-derived
 
-Pending.
+1. **Carry decomposition, exact threshold, and the depth-one interval.**
+   Increasing an all-ones word at deviation level \(s_m\), in increasing
+   multiplicity order, contributes
+   \(2^{m-1}(2^s3^{K-s}-2^K)\).  Hence
+   \[
+   \frac{S(w)}{\Delta}
+    =T\left(1+\sum_{m=1}^J2^{m-1}q^{s_m}-2^Jq^K\right).
+   \]
+   Under Theorem G this is
+   \(b_t+\text{tail}-\text{corr}\), where
+   \(b_t=T(1+q^t)\), \(0<\text{tail}<1/100\), and
+   \[
+   0<\text{corr}=T2^Jq^K
+      \le 2^{-90}(1+T)<2^{-15}<1/100.
+   \]
+   The certified base margin
+   \(n_t+1/100<b_t<n_t+99/100\) then gives
+   \(n_t<S/\Delta<n_t+1\).  For the first tail alone, exact integer
+   comparisons give
+   \[
+   3^{138}-200\lfloor T\rfloor2^{138}
+   =-86766734675758543140970492632954058928464630185289246245817978711,
+   \]
+   \[
+   3^{139}-200(\lfloor T\rfloor+1)2^{139}
+   =522665139779368511413055656670148880438068857702513596900018115067.
+   \]
+   Thus 138 fails even at the lower \(T\)-endpoint and 139 succeeds even
+   at the upper endpoint.  The 150 threshold is only a 90-term sufficient
+   budget.  Independent arithmetic also reproduced the candidate cap
+   \(114<139\).
+
+2. **Depth-two interval and census.**  With two simple lowest levels,
+   the same identity is
+   \[
+   \frac{S(w)}{\Delta}
+     =b_{t,t'}+
+       T\sum_{m=3}^J2^{m-1}q^{s_m}
+       -T2^Jq^K.
+   \]
+   The correction is \(<2^{-15}\), while every certified distance from
+   \(b_{t,t'}\) to an integer exceeds \(10^{-4}>2^{-15}\).  The exact
+   tail hypothesis therefore keeps the fixed point in the same open unit
+   interval.  Direct integer-cleared reverse enumeration over
+   \[
+   \sum_{t=2}^{28}(400-t)=10395
+   \]
+   pairs gave 9,654 LIVE-TESTED, 741 NONLIVE-TESTED, and zero undecided.
+   For \((28,400)\), the exact upper-envelope floor is
+   \(131831103859811964<2^{58}\).  Independently,
+   \[
+   V=2^{74}\!\left((2/3)^{28}+2(2/3)^{400}\right)+\frac12
+   \]
+   has exact floor \(221648310657874607\), strictly between \(2^{57}\)
+   and \(2^{58}\), so the repaired predecessor parenthetical supplies the
+   needed upper bound.  A separately implemented directed analytic enclosure
+   found all 10,395 bases off \(\mathbb Z\), none within \(10^{-6}\), with
+   unique least-distance pair \((5,119)\) and certified lower distance
+   approximately \(0.000104709899645\).
+
+3. **The missing inventory fence.**  Write \(T_0=\lfloor T\rfloor\) and
+   \(d=d_{\min}>10^{-4}\).  The displayed \(P_m\) is minimal with
+   \[
+   89\,2^{m-1}2^{P_m}(T_0+1)<d\,3^{P_m}.
+   \]
+   Failure at \(P_m-1\), together with \(q=2/3\), gives
+   \[
+   T\,2^{m-1}q^{P_m}
+      \ge \frac{2T}{267(T_0+1)}d>\frac d{267}
+      >\frac1{2,670,000}.                                      \tag{2}
+   \]
+   Choose
+   \[
+   J=1,335,003,\qquad s_1=5,\qquad s_2=119,\qquad
+   s_m=P_m\quad(3\le m\le J).
+   \]
+   This multiset is realized by a positive-letter word: \(P_3=163>119\),
+   the thresholds are nondecreasing, and the final letter is
+   \[
+   a_K=L-J+1=120287136981022037107\ge91.
+   \]
+   All levels fit below \(K\).  Indeed, using
+   \(89<2^7\), \(T_0+1<2^{74}\), \(d>2^{-14}\), and
+   \((3/2)^2>2\), \(P=2(m+95)\) satisfies the defining inequality, so
+   \[
+   P_m\le2(m+95)\le2,670,196<K.
+   \]
+   Also \(J\le L-90\), so (G3) holds.  Summing (2) over the
+   \(J-2=1,335,001\) post-base terms yields
+   \[
+   T\sum_{m=3}^J2^{m-1}q^{s_m}
+      >\frac{1,335,001}{2,670,000}>\frac12
+      \ge\operatorname{dist}(b_{5,119},\mathbb Z).
+   \]
+   Thus the word meets every displayed staircase threshold but the
+   staircase does not imply the exact Corollary-G2 tail condition.  With
+   \(J=91\), there are exactly 89 post-base terms and the original budget is
+   valid.
 
 ### (d) Strongest attack and outcome
 
-Pending.
+The strongest attack on the repaired exact-tail theorem failed.  The direct
+carry identity, strict interval margins, 139 endpoint, repaired word counts,
+and complete depth-two partition survived independent implementations.
+The author entry point was rerun from frozen archived bytes under a
+five-minute bound.  It exited 0, printed its terminal marker and 44 PASS
+lines, and regenerated the 10,396-line census table byte-for-byte with
+SHA-256
+`3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5`.
+
+The strongest mathematical proof-surface attack **succeeded** at the missing
+sequence inventory.  It is the exact \(J=1,335,003\) construction in part
+(c), not a numerical extrapolation.  Its runnable exhibit and repair control
+are:
+
+```sh
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot3_l574/staircase_attack.py \
+  --repo-root .
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot3_l574/staircase_attack.py \
+  --repo-root . --controls
+```
+
+The first printed `REFUTATION EXHIBITED` with the exact word inventory,
+threshold cap, and tail lower bound.  The second inserted the missing
+\(J=91\) fence in memory, excluded the witness, and printed
+`CONTROL FLIPPED`.  This refutes the claimed staircase-to-tail implication;
+it does not assert that the constructed rational fixed point is integral and
+does not refute Corollary G2 under its exact tail hypothesis.
+
+A separate frozen-surface attack exhibited both false reproducibility notes:
+
+```sh
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot3_l574/surface_attack.py \
+  --repo-root .
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot3_l574/surface_attack.py \
+  --repo-root . --controls
+```
+
+The real command printed the skipped word
+\((K,w,A,\Delta)=(1,(1),1,-1)\), the exact
+\(2,015,538/2,014,585/953\) domain split, and the actual
+\(24+10+10=44\) PASS-row count.  The control corrected only the two phrases
+in memory and printed `CONTROL FLIPPED`.
+
+The independent mathematical battery and its twelve planted mutations are
+the first two commands in `harness/lot3_l574/README.md`.  Every control
+flipped, including exact threshold-boundary crossings, the \(2^{57}\) census
+edge \((10030,365,0)\), starved analytic precision, and the false-kill word
+\((2,2)\).  Disjointness is structural: the independent census clears
+denominators and compares integers rather than using the author’s 1,200-bit
+log sandwich; the analytic cross-route uses a separate correctly rounded
+Decimal/Fraction enclosure; the small-cell scan uses a recursive carry
+evaluation rather than importing the author module.
+
+Finally, the strict dependency attack in that README printed
+`DEPENDENCY REFUTATION EXHIBITED` in the real mode and `CONTROL FLIPPED`
+after replacing L575 by an unstaled tier-1, batch-passed input.
 
 ### (e) Dependency check
 
-Pending.
+The sole sanctioned live read was
+`git show main.collatz.g0:math/lemmas.md`.  The parent branch resolved to
+`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
+`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+Every listed status was plain `proved`, not `proved (stale)`.
+
+| Row | Actual use | Live tier | `standing: stale` |
+| --- | --- | ---: | --- |
+| L2 | cycle closure \(x\Delta=S(w)\); declared | 2 | absent |
+| L229 | corner cell/window and conditional W92 composition; declared | 1 | absent |
+| L119 | named C8 hypothesis forwarded through conditional L229 | 1 | absent |
+| L183 | named Theorem \(21'\) hypothesis forwarded through conditional L229 | 1 | absent |
+| L370 | corner-window population and candidate-location context; declared | 1 | absent |
+| L575 | exact candidate-vacuity fence \(s_2\le114\); declared | 0 | absent |
+
+The frontmatter’s `depends_on: [L2, L229, L370, L575]` includes every direct
+load-bearing row.  L119 and L183 are stated conditions already carried through
+L229, listed conservatively rather than treated as omitted direct edges.
+L369 and L371 identify neighboring cleared ranges; they are context for the
+word “live,” not premises of the fixed-cell nonintegrality conclusion.
+
+Part (e) fails under both allowed readings:
+
+1. **Current ledger.**  The candidate-fence consequence directly consumes
+   L575, which stands at tier 0.
+2. **Batch internal.**  L575 was audited first, but lot 1’s whole-row verdict
+   is `refuted-as-stated`; a same-batch row supports a successor only if that
+   cited row itself passes.
+
+Lot 1’s exact 139 threshold and \(s_2\le114\) cap fragments survived and
+correctly inform the candidate-vacuity arithmetic here.  They cannot support
+the whole L574 row under the row-level batch rule.  The fixed-cell Theorem G
+and exact-tail Corollary G2 do not require L575; the candidate-fence
+consequence does.  Therefore part (e), independently of the staircase and
+reproducibility findings, forces the whole-row verdict
+`refuted-as-stated`.
 
 ## Lot 4 — L618
 
