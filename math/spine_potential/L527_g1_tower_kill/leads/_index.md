@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T19:44:12Z
+updated: 2026-07-30T22:49:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -275,6 +275,16 @@ system. The band-to-digit collision cannot exclude L614's saturation
 word at ANY K (complexity x height for K >= 261, the exact cylinder
 R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
+(shell / strip / deep) crossed with increment periodicity and
+factor entropy covers every DIV*-and-H1 word except two inhabited
+cells (the strip entropy cell and the deep void) plus two priced
+walls; the L614 saturation word is placed (Tschakaloff-reached,
+band-to-digit-invisible, no third mechanism needed); two enemy
+words with exact failure coordinates calibrate every instrument;
+ring-1 elimination is closed to bookkeeping. Lead language
+throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
