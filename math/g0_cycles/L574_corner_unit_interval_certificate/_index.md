@@ -1,15 +1,12 @@
 ---
 name: g0_cycles/L574_corner_unit_interval_certificate
 desc: |
-  L574 -- REFUTED AS STATED: Corollary G2's census clause "exactly
-  10395 pairs (t, t') are live" (with its complete/10395-interval
-  consequences) is false — the inventory t <= 28, t' <= 400 is a
-  necessary outer box whose liveness was never tested; (28, 400) is
-  provably non-live (its x sits below F + 2^58, the L369-cleared
-  slice), and exact reverse enumeration rules out 741 of the 10395
-  pairs. Theorem G (depth 1), its staircase, and its ~10^1691-word
-  coverage count survive. Repair = restate the depth-2 clause as
-  the outer box with a real liveness test. Map: shortcut T.
+  L574 -- repaired corner unit-interval certificate. Theorem G
+  (depth 1) stands. Corollary G2 is stated over the necessary outer
+  box 2 <= t < t' <= 400, t <= 28, with an exact liveness
+  predicate: 9654 pairs certify covered words live and 741 certify
+  them non-live; (28,400) is the regression witness. All 10395 bases
+  are certified off the integers. Map: shortcut T.
 tags: []
 sources: []
 id: L574
@@ -20,12 +17,15 @@ statement: |
   A = 325919355854421968365, L = A - K, Delta = 2^A - 3^K > 0,
   T = 3^K/Delta, F = T(1 - (2/3)^K), q = 2/3,
   X* = 17233559145553948757361. For a positive-letter word
-  w = (a_1..a_K) of weight A, list its deviation levels below K --
+  w = (a_1..a_K) of weight A, put c_0=0,
+  c_j=a_1+...+a_j and
+  S(w)=sum_{j=0}^{K-1}3^{K-1-j}2^{c_j}; list its deviation levels
+  below K --
   the multiset {i < K : counted a_i - 1 times} -- increasingly as
   s_1 <= ... <= s_J (so J = sum_{i<K} (a_i - 1) and
   a_K - 1 = L - J). Let n_t (t = 2..26) be the certified integers
   with n_t + 1/100 < T(1 + q^t) < n_t + 99/100. THEOREM G
-  (unconditional at the cell): if (G1) a_1 = 1, J >= 1, s_1 = t for
+  (unconditional at the cell): if (G1) a_1 = 1, J >= 2, s_1 = t for
   some 2 <= t <= 26, and s_2 > s_1 (the first level is simple);
   (G2) sum_{m=2}^{J} 2^{m-1} q^{s_m} < 1/(100 T); and (G3)
   J <= L - 90 (equivalently a_K >= 91) -- then
@@ -38,18 +38,38 @@ statement: |
   P_2 = 150, ..., P_91 = 302, all <= 400), it suffices that
   s_m >= P_m for every m >= 2; hence at least 25 * C(K-489, 90)
   words are covered on that stratum (t in [2,26], s_2 >= 400, gaps
-  >= 2). COROLLARY G2 (depth 2, complete): Theorem G holds verbatim
-  with (G1) replaced by "the two lowest deviation levels are
-  s_1 = t and s_2 = t', both simple, with t < t' <= 400", (G2)
-  replaced by sum_{m>=3} 2^{m-1} q^{s_m} < dist(b_{t,t'}, Z)/T
-  where b_{t,t'} = T(1 + q^t + 2 q^{t'}): liveness forces t <= 28,
-  exactly 10395 pairs (t, t') are live, every one of their bases is
-  certified off the integers (worst distance to Z is 1.047e-4, at
-  (t,t') = (5,119); none within 1e-6), and the sufficient staircase
-  is P_3 = 163, ..., P_91 = 313. Every covered x (either depth)
-  lies in one of finitely many certified unit intervals -- 25 at
-  depth 1, 10395 at depth 2 -- so the exclusion subtracts ZERO
-  integers from the corner window's live population. COMPOSITION:
+  >= 2). COROLLARY G2 (depth 2, outer-box certificate): retain (G3)
+  and replace (G1) by "the two lowest deviation levels are
+  s_1 = t and s_2 = t', both simple, with
+  2 <= t < t' <= 400 and t <= 28"; replace (G2) by
+  sum_{m>=3} 2^{m-1} q^{s_m} < dist(b_{t,t'}, Z)/T, where
+  b_{t,t'} = T(1 + q^t + 2q^{t'}). Liveness requires t <= 28; the
+  t' <= 400 restriction is the stated finite cut. Every one of the
+  10395 outer-box bases is certified off Z (the least certified
+  distance is > 10^{-4}, at (t,t')=(5,119); none is within 10^{-6}).
+  Define a pair to be LIVE-TESTED when
+  floor(T)(q^t+2q^{t'}) - 2^{-15} > 2^{58}, and NONLIVE-TESTED when
+  (floor(T)+1)(q^t+2q^{t'}) + 1/2 <= 2^{58}. Exact enumeration
+  partitions the outer box into 9654 LIVE-TESTED and 741
+  NONLIVE-TESTED pairs, with no undecided pair; (28,400) is
+  NONLIVE-TESTED. For any word meeting the corollary's hypotheses,
+  its rational fixed point remains in the unit interval containing
+  b_{t,t'} and is nonintegral; at a LIVE-TESTED pair it also lies
+  above F+2^58, while at a NONLIVE-TESTED pair it lies at or below
+  that cleared slice. The uniform sufficient staircase, with
+  P_m = min{ P : 89 * 2^{m-1} * 2^P * (floor(T)+1) < d_min * 3^P }
+  and d_min the least certified distance above, is
+  P_3=163,...,P_91=313. Every covered x lies in one of finitely many
+  certified unit intervals -- 25 at depth 1 and at most 10395 over
+  the stated depth-2 outer box. Nonintegrality, not a purported live
+  interval census, is why the exclusion subtracts ZERO integers from
+  the corner window's live population. CANDIDATE-FENCE CONTEXT:
+  under L575's repaired cell hypothesis v_2(n+1)<A, satisfied by
+  every corner application because n+1<2^74<2^A, Theorem G's depth-1
+  family is candidate-vacuous (exact (G2) forces s_2>=139 versus
+  the repaired cap s_2<=114; the uniform sufficient staircase starts
+  at P_2=150); Corollary G2 includes fence-allowed patterns.
+  COMPOSITION:
   reading the exclusion against a hypothetical 92-cycle pinned to
   this cell imports L229's hypotheses verbatim -- conditional on,
   consumed as stated hypotheses: C2 (the verified floor
@@ -58,11 +78,11 @@ statement: |
   L119), and Theorem 21' (L183); no input from SdW Lemma 7. The
   fixed-cell theorem itself consumes none of them.
   [map: shortcut T]
-status: refuted
+status: proved
 tier: 0
-depends_on: [L2, L229, L370]
+depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-07-30T01:15:47Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate
@@ -86,8 +106,9 @@ T sandwich validated by exponentiating back, the 25 base floors,
 the P_2 = 150..P_91 = 302 staircase, saturation by exact identity,
 the exhaustive 2014585-word small-cell control with zero false
 kills, SC-tail subsumption, the coverage lower bound) and
-Corollary G2 (the complete depth-2 census: 10395 live pairs, all
-decided off Z, worst distance 1.047e-4).
+Corollary G2 (the 10395-pair outer-box census: every base decided
+off Z, 9654 live-tested pairs, 741 nonlive-tested pairs, and the
+(28,400) predecessor witness).
 
 ***
 
@@ -102,14 +123,16 @@ prime. The row's real value is structural and it must be read with
 its clauses:
 
 1. **Zero integer measure.** All covered x land in 25 (depth 1) or
-   10395 (depth 2) unit intervals; the live population of
+   at most 10395 (depth-2 outer box) unit intervals; the live
+   population of
    [[g0_cycles/L370_duty_atlas_descent/_index|L370]]'s corner interval
    is untouched.
 2. **Theorem G is provably vacuous on the candidate set
-   ([[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]);
+   ([[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired L575]]);
    Corollary G2 is not fence-vacuous.** A corner candidate with
-   s_1 <= 26 has s_2 <= 114, while Theorem G requires
-   s_2 >= P_2 = 150 -- a 36-level gap (~2^36 in element size), and
+   s_1 <= 26 has s_2 <= 114, while Theorem G's exact (G2) forces
+   s_2 >= 139 -- a 25-level gap; the uniform sufficient staircase
+   starts at P_2 = 150, a 36-level margin. The obstruction is
    structural: raising t past 26 drops the single-level base below
    F + 2^58, so the liveness cap and the staircase cannot both move;
    reaching s_2 in [150, 190] needs s_1 >= 49. Corollary G2's
@@ -131,22 +154,21 @@ its clauses:
    recorded_ideation_kills_corner door]].
 
 **How to verify.** Walk [_proof.md](_proof.md). Then run
-`python3 evidence/main.py` (~1 min, standard library only): it runs
-both legs (`util/theorem_g.py`, 25 checks; `util/depth2.py`, the
-complete depth-2 census) and exits 0 iff both pass.
+`python3 evidence/main.py` (~5 s, standard library only): it runs
+both legs (`util/theorem_g.py`, 24 checks; `util/depth2.py`, the
+failing outer-box census) and exits 0 iff both pass.
 
-**Standing.** Refuted as stated: the independent verify pass (docket
-#1, pinned commit 92e35f0) refuted Corollary G2's exact-live-census
-clause, re-verified by the commissioning front before this label
-moved ([_refutation.md](_refutation.md)). Theorem G at depth 1 — the
-interval decomposition, the staircase endpoints (150, 302), and the
-1692-digit coverage count — survived the independent pass; a
-surviving fragment, recorded not promoted. The census evidence leg is
-additionally recorded as non-failing decoration (it exits 0
-unconditionally); the repair replaces it with a leg that fails on any
-census mismatch. The statement's candidate-vacuity clause cites L575,
-itself refuted as stated. The steward report's formal grading and the
-root countersign are pending; no tier is asserted.
+**Standing.** Author-recorded repaired whole. Corollary G2 now names
+the necessary outer box and defines the exact predicates actually
+tested: 9654 live-tested pairs and 741 nonlive-tested pairs, with no
+undecided pair. The predecessor witness (28,400) is an executed
+nonlive regression. The census leg now exits nonzero on any mismatch;
+an expected-count mutation is an executed failure probe. The
+candidate-vacuity sentence uses the exact (G2) threshold s_2>=139 and
+distinguishes it from the sufficient staircase value P_2=150; it
+consumes only the repaired L575.
+Independent adversarial audit of this restated whole is the open act;
+no independent tier is asserted.
 
 ## Roadmap
 
@@ -157,13 +179,13 @@ root countersign are pending; no tier is asserted.
 - [x] Independent adversarial audit returned: refuted-as-stated on
   the depth-2 exact-live-census clause
   ([_refutation.md](_refutation.md)).
-- [ ] REPAIR (the successor statement): restate Corollary G2 over
-  the necessary outer box t <= 28, t' <= 400 with liveness as a
-  tested predicate (exact reverse enumeration already rules out 741
-  pairs; (28, 400) is the recorded witness), replace the
-  non-failing census leg with a failing one, repair the 25-vs-24
-  check-count note, and re-enter the verify channel as the restated
-  whole.
+- [x] REPAIR: Corollary G2 is scoped to the necessary outer box with
+  liveness as an exact tested predicate; the 9654/741 census and
+  (28,400) regression are exit-determining, the census leg fails on
+  mutation, the Theorem-G check count is corrected to 24, and the
+  candidate-fence clause distinguishes the exact threshold s_2>=139
+  from the sufficient staircase value P_2=150.
+- [ ] Independent adversarial audit of the restated whole.
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's
   anticorrelation), and the honest successor question -- indexing the
@@ -173,7 +195,8 @@ root countersign are pending; no tier is asserted.
   window_minimum_sweep lead]] (the decoder IS L369's census; the
   rename self-kill is recorded there).
 
-**Next:** treat this row as a fence exhibit, not a base to extend: any
-future corner word family is checked against
-[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]'s design
-fence before a single certificate is computed.
+**Next:** independently audit the restated whole. Then treat this row
+as a fence exhibit, not a base to extend: any future corner word
+family is checked against
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired
+L575]]'s design fence before a single certificate is computed.
