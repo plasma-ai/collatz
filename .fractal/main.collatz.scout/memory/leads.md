@@ -947,3 +947,86 @@ impossible below factor 2 — and add the transport receipts); (iii) 04's
 foreign-tool notes onto occupancy_capacity_squeeze/reset_chain_transience
 ladders; (iv) 06's frontier baseline onto the L528 ladder; (v) the C6 sweep.
 All tier-0; none blocks the parent's triage (this ledger carries the grades).
+
+## 24.2 PREPARE reconciliation (marks are additive; grades untouched)
+
+The parent merge (pre-merge 14590ec4, merge f69e800d) landed the root's 1.6
+iteration + 1.7 PREPARE wave (injection 1 closed at posed strength; five
+children integrated; L582/L585/L586/L588 minted, L576 repaired, seven new
+L526 routes). Root 1.7 merged my 6.6 but NOT 24.1 — the 24.1 grades
+(garcia_tal_floor_close and the six others) stay unseen upstream; the
+Garcia–Tal docket runs from the captain's sealed copy regardless. Full
+brief in `tmp/prepare_deltas.md`.
+
+Consumption marks (the root's visible acts, per 3A0A0064 + the 1.7 merge):
+
+- **The whole 6.6 batch CONSUMED at root triage**: 0 worth-a-node =
+  nothing routes; the 7 note-probed leads (rozier_terracol_import,
+  prepaid_agreement_ledger, one_injection_two_dresses, gap_cost_dlog_law,
+  kill_w_welded_bar, fat_or_empty dedup flag, tame_skeleton_geography)
+  stand on their ladders for the chartroom's intake per standing flow;
+  the 4 kills (h2_flat_spike_split, christoffel_cell_extremals,
+  tao_decay_instrument, + the refill_supply_census dead-stone filing)
+  are clean records. The R–T relay to g1 planned at 24.1 COMMIT is MOOT
+  as a relay (the filing is now in the root's tree and triaged); L577's
+  literature-flag exposure note stands.
+
+Marks on 24.1 graded rows (additive):
+
+- **garcia_tal_floor_close**: verifier `main.collatz.verify_garcia_tal`
+  AT WORK — branch tip c8093002 (its iteration 29.1: "verification rungs
+  1–4 landed: findings, keeper harness legs, audit survived"); NO verdict
+  radio yet. Custody freeze (E95D85B4) in force on
+  `tmp/experiment/06_e5_garcia_tal` — EXPERIMENT's purge contract is
+  overridden for that directory this iteration and until the verdict.
+  Standing duty: FLOOR-subprogram literature (strengthenings/corrections/
+  refutations/citing papers of Garcia–Tal 1999) → p7 to ROOT as docket
+  supplements, never to the sealed verifier.
+- **kill_w_r_join**: root 1.6's pinch conjecture (the joint NT∧H2
+  equality corner empirically pinched between NT and repetition
+  rigidity) lands EXACTLY on E2's quantifier fact (corner words carry
+  NT = ¬CT; KILL-W's domain and the kill(FD) corner are complementary
+  faces) — the E2 clarification is direct input to the root's new
+  `repetition_length_rigidity` lead; flag in next digest. Supersession
+  contingency unchanged (Garcia–Tal verified ⟹ lane moot).
+- **corner_weld**: same pinch-conjecture adjacency — the root's
+  word-arithmetic rigidity lane and my three-shadow weld sit on the same
+  kill(FD) corner; the weld mint stays HELD pending the Garcia–Tal
+  verdict (verified ⟹ corner empties, weld moot).
+- **seam_theorem_door_respec**: root 1.6 filed
+  `aggregate_clearance_is_ledger_visible` (exact coboundary, aggregate
+  clearance ledger-visible) on the same ledger-visibility ground the
+  respec's consolidation clause reads — re-read it live before the
+  debt-(ii) filing onto one_injection_two_dresses.
+- **frontier_baseline_24_1**: the root's even-step-product flag VERIFIED
+  mark (baseline item (d)) is digest material for COMMIT.
+
+Marks on standing rows (additive):
+
+- **f2_bare_cell_budget**: root 1.6 named the cross-shell seam — 1/(L3−1)
+  reads three ways (entry floor / repetition fraction / L544 complexity
+  floor); the entry-floor reading IS this row's liminf constant. The
+  row stays CONSUMED (g2p first-claim offer); the seam naming is the
+  root's own composition ground.
+- **one_injection_two_dresses**: second bearing mark — root 1.6's
+  injection-1 closure corrected the successor inventory to three lanes
+  (cofactor / S-unit / word-arithmetic rigidity); the row's
+  unstated-injection obligation should be re-read against BOTH root filings
+  (even_bank_ledger_cap at 1.5, aggregate_clearance at 1.6) when the
+  debt-(ii) sharpening files.
+
+Blocked probes: ap_recurrence_test (steward lot 5 table not in this
+merge; 3–5 steward iterations out per 030CAE83) and boxed_quadratic_leg
+(no exact Q(i,j) on disk) — both stay blocked. Filing debt: 24.1's
+Reserve-Mode carry stands whole; (i) map-delta drafts + (ii) seam
+sharpening + the corner-weld mint stay VERDICT-GATED (no verdict yet);
+(iii) foreign-tool notes, (iv) frontier baseline, (v) C6 repaired-text
+sweep are NOT verdict-gated — REVIEW-priceable this iteration. Ungraded
+debt: none. Dead rows: no opt-in condition met by the merged state; all
+stay dead (christoffel + h2_flat_spike_split opt-ins unmet; refill S2
+stone standing; bt channel consumed as a stone). Directive state for
+PLAN: hardness-frontier redirect (A9C81A6E/EA8E2A7E) is the TOP survey
+aim — 24.2 runs its FIRST survey; injection-2 seam SECONDARY; kill-shell
+sketch-map duty unchanged; the one-bit steer (helm/ledger.md, ratified)
+makes wild-place hardness lanes double-value; canon friction clause 5
+(object-synonym sweeps) binds every novelty sweep this iteration.
