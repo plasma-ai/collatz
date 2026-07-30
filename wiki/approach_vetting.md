@@ -99,6 +99,25 @@ Three executable forms:
 Calibration: the single most lethal instrument on the record — a quarter of
 audited clusters die to it.
 
+**The twin-transportability pre-kill (rejection form).** An instrument whose
+candidate argument spends nothing at its named sign-sites is twin-transportable:
+it runs verbatim at c = −1. Where the transported conclusion meets the twin's
+standing countermodel — cycle-kills and all-orbits-home conclusions, falsified
+by the twin's small cycles — the instrument is rejected BEFORE any work is
+priced, and the twin witness (the verbatim c = −1 run landing on {1}, {5, 7,
+10}, or the 17-cycle) is the certificate, recorded on the ladder entry. This
+extends the sign axiom: naming the sign-site is necessary, and the argument must
+also SPEND there. The wall scoping above is part of the rule: divergence-only
+conclusions are not covered (the twin lane holds no divergence countermodel —
+they die on the ghost or the almost-all/all gap instead), and a lawful
+divergence-class kill may transfer to the twin lane intact — the in-class
+exemplar is the weld dichotomy's clause-(g) pattern (the tape_weld_dichotomy
+lead on L527's ladder): hypotheses that are limit conditions, sign consumption
+localized in a named imported carrier. Calibration: instruments maturing on the
+reformulation ladders repeatedly reached the same death by the covariance test
+after spend, when the twin certificate was computable at the plan seat for free
+— this rule moves that kill to before the first priced hour.
+
 ## The rename-of-live-lane novelty test
 
 Before pricing any "new approach": strip the proposal's vocabulary
