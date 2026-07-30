@@ -1,0 +1,230 @@
+{
+  "bounds": {
+    "O": [
+      1,
+      8
+    ],
+    "dprev": [
+      2,
+      10
+    ]
+  },
+  "arithmetic": "exact integers",
+  "eligible_chain_pairs": 41309,
+  "shallow_pruning_checks": 41309,
+  "next_window_non_super_ceiling_checks": 287634,
+  "desuspension_checks": 82618,
+  "carry_sign_output_changes": 41309,
+  "dropped_plus_one_output_changes": 41309,
+  "strict_h_le_k_mutation_counterexample": {
+    "O": 2,
+    "q": 1,
+    "d1": 6,
+    "d2": 7,
+    "k": 1,
+    "p1": 1,
+    "p2": 5
+  },
+  "samples": [
+    {
+      "O": 2,
+      "q": 1,
+      "depths": [
+        5,
+        6
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        1337,
+        365
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 1,
+      "depths": [
+        11,
+        12
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        974309,
+        265721
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 1,
+      "depths": [
+        11,
+        12
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        974309,
+        265721
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 1,
+      "depths": [
+        11,
+        12
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        974309,
+        265721
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 1,
+      "depths": [
+        11,
+        12
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        974309,
+        265721
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 2,
+      "depths": [
+        6,
+        7
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        4010,
+        1094
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 2,
+      "depths": [
+        6,
+        7
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        4010,
+        1094
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    },
+    {
+      "O": 2,
+      "q": 2,
+      "depths": [
+        12,
+        13
+      ],
+      "pins": [
+        2,
+        1
+      ],
+      "input_deficits": [
+        2,
+        3
+      ],
+      "lifted_addresses": [
+        2922926,
+        797162
+      ],
+      "lifted_address_deficits": [
+        1,
+        4
+      ]
+    }
+  ],
+  "assertions": {
+    "nonvacuous": true,
+    "all_shallow_members_pruned": true,
+    "desuspension_exact": true,
+    "carry_sign_mutation_fires": true,
+    "drop_plus_one_mutation_fires": true,
+    "strict_separation_is_load_bearing": true
+  }
+}

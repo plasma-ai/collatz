@@ -29,7 +29,11 @@ Part 3 -- the rate and its ceiling (statements (c)-(f)):
 Not finite checks: the imported ESS theorem, the divergent-orbit
 quantifier, and L612's own five-step assembly (checked on its own card).
 
-Standard library only; exact integers and fractions.Fraction.
+Standard library only; every check decision uses exact integers,
+fractions.Fraction, or math.isqrt. The price DISPLAY alone is float-priced
+(math.log / math.log2); the decimal price statement is carried by the
+independent rational-enclosure leg under evidence/verify/, which encloses
+log 2 between exact rational partial sums.
 """
 
 from __future__ import annotations
@@ -178,8 +182,10 @@ for W in (1, 2, 3):
                     n += 1
             vertical[f"W{W}:a={a},M={M}"] = n
 max_vertical = max(vertical.values())
-check("Cp_vertical_family_low_landings_are_few", max_vertical <= DMAX,
-      f"max {max_vertical} over d <= {DMAX}")
+# genuine gate on the realized count itself (mirrors the < 40 gate below):
+# an all-depths-low family (count DMAX = 260) fails this check.
+check("Cp_vertical_family_low_landings_are_few", max_vertical < 40,
+      f"max {max_vertical} of {DMAX} sampled depths")
 results["vertical_max"] = max_vertical
 results["vertical_sample"] = dict(list(vertical.items())[:6])
 
@@ -402,11 +408,12 @@ check("S3_extremal_word_saturates_the_pigeonhole", saturates)
 log2_B1 = 4 * 18**9 / math.log(2)  # log_2 of B_1 = exp(4*18^9)
 print()
 print(f"log_2 B_1 = {log2_B1:.6e}   (B_1 = exp(4*18^9), log B_1 = {4*18**9})")
-# bank record forced in a window of N anchors: 2*sqrt(N/B_1) - 1 >= M
-# needs N >= B_1 * ((M+1)/2)^2, i.e. log2 N >= log2 B_1 + 2 log2((M+1)/2)
+# bank record forced in a window of N anchors: 2*ceil(sqrt(N/B_1)) - 1 > M
+# exactly when N/B_1 > floor((M+1)/2)^2 (statement (f)), i.e.
+# log2 N > log2 B_1 + 2 log2 floor((M+1)/2)
 for M in (3, 31, 10**3, 10**6, 10**12):
-    log2_N = log2_B1 + 2 * math.log2((M + 1) / 2)
-    print(f"  forcing a mantissa > {M:>13}: needs a window of log_2 N >= {log2_N:.6e}")
+    log2_N = log2_B1 + 2 * math.log2((M + 1) // 2)
+    print(f"  forcing a mantissa > {M:>13}: exact threshold log_2 N > {log2_N:.6e}")
 results["log2_B1"] = log2_B1
 
 

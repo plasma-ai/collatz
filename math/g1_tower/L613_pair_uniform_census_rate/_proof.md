@@ -109,8 +109,11 @@ Fix \(W,N,t\) and let \(S\) be the set of mantissa values among the \(N+W\)
 anchors \(m_t,\dots,m_{t+N+W-1}\), \(D=|S|\). For \(k\in[t,t+N)\) the pair
 \((m_k,m_{k+W})\) lies in \(S\times S\), so takes at most \(D^2\) values; by
 (b) each value is taken by at most \(B_W\) indices \(k\) globally, a
-fortiori inside the window. Hence \(N\le D^2B_W\); \(B_W\) increases in
-\(W\), so \(W=1\) is best and \(D\ge\sqrt{N/B_1}\). ∎
+fortiori inside the window. Hence \(N\le D^2B_W\). To specialize at
+\(W=1\) (\(B_W\) increases in \(W\), so \(W=1\) is best), apply the
+\(W=1\) bound to the first \(N+1\) anchors inside the stated \(N+W\)
+window: their distinct-mantissa count \(D_1\) satisfies
+\(N\le D_1^2B_1\), and \(D_1\le D\), so \(D\ge\sqrt{N/B_1}\). ∎
 
 ## (d) Record law
 
@@ -130,18 +133,29 @@ exactly \(B\) times. So \(N\le D^2B\) is attained, and no consequence of the
 hypothesis "every ordered pair recurs at most \(B\) times" can force
 \(D>\sqrt{N/B}\) or \(\max S>2\lceil\sqrt{N/B}\rceil-1\).
 
-Two further ceilings follow from the same construction. The extremal word
-may be rotated arbitrarily, so the hypothesis constrains no ordinal
-position and yields no onset index — L612's last-exception cut, in the form
-that applies to the rate. And its symbol multiplicities may be taken equal,
-so the hypothesis cannot force any mantissa to be rare either. ∎
+Two further observations follow from the same construction, both scoped
+to the finite extremal word. The finite word may be rotated arbitrarily,
+so within it the hypothesis constrains no ordinal position; and its
+symbol multiplicities may be taken equal, so within it the hypothesis
+forces no symbol to be rare. These are facts about the finite object
+only: no infinite word over \(D\) symbols obeys a finite global cap on
+every ordered pair — among its infinitely many adjacent pairs some one
+of the \(D^2\) pair types recurs infinitely often — so rotation of the
+finite word is not a model of an infinite-sequence premise, and no
+infinite-sequence onset or rarity no-go is asserted here. ∎
 
 ## (f) The price
 
 \(\log B_1=(6\cdot3)^{9}\cdot4=4\cdot18^9=793\,437\,161\,472\), so
 \(\log_2B_1=1.144688\times10^{12}\). Display (d) forces a mantissa
-exceeding \(M\) as soon as \(2\lceil\sqrt{N/B_1}\rceil-1>M\), i.e. as soon
-as \(\log_2N\ge\log_2B_1+2\log_2\frac{M+1}{2}\). Over
+exceeding \(M\) exactly when \(2\lceil\sqrt{N/B_1}\rceil-1>M\). Writing
+\(j=\lfloor(M+1)/2\rfloor\), that ceiling condition is
+\(\lceil\sqrt{N/B_1}\rceil\ge j+1\), i.e. exactly when \(N/B_1>j^2\),
+i.e. \(\log_2N>\log_2B_1+2\log_2 j\); the equality point \(N/B_1=j^2\)
+is unattainable because \(B_1=\exp(4\cdot18^9)\) is irrational. For odd
+\(M\), \(j=(M+1)/2\); for even \(M=2h\), \(j=h\), so the exact condition
+is \(N/B_1>h^2\) — strictly below \(((M+1)/2)^2\), which is sufficient
+but not necessary there. Over
 \(M\in\{3,31,10^3,10^6,10^{12}\}\) the second term contributes at most
 \(\approx80\) bits against \(1.14\times10^{12}\), so all five thresholds
 agree to six significant figures. One astronomical entry fee, then almost

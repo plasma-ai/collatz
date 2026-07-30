@@ -102,10 +102,17 @@ non-positional content is the zero-tail of the seed (integrality, the
 Posture: an identity-level statement — ghost-shared and family-covariant
 BY DESIGN (it is a wall on instrument classes, not a sign-consuming
 mechanism); the finite battery (evidence) is adversarial support, and
-the symbolic one-letter-per-step argument is the row's content. What
-would sharpen it: a fresh-context adversarial pass on the two exact
-displays (pinned-prefix length = elapsed steps; the conductor-room
-identity below).
+the symbolic one-letter-per-step argument is the row's content. Both
+displays carry short symbolic arguments needing no battery, recorded
+in full: (i) for `x = 2^d·m − 1` with `m` odd, induction gives
+`T^k(x) = 3^k·2^{d−k}·m − 1` for `k ≤ d`, so the parity word emits
+exactly `d` ones then a zero, and the cylinder bijection pins one
+2-adic digit per letter — pinned-prefix length is identically elapsed
+step count; (ii) taking `log2` of THEOREM U's
+`m'·2^{d'+g} = 3^d·m + (2^g − 1)` with `0 < 2^g − 1 < 3^d·m` gives the
+conductor-room display below with `0 < κ < 1` strictly. The pass
+confirms only the intended wall on forced-digit/prefix-length cost; it
+prices no digit values and no seed integrality.
 
 ## The injection walls (the even-bank lower side and the clearance budget)
 
@@ -213,7 +220,11 @@ L683 (a full kill on composition); (γ) L568's windowed minimum via L596
 (a single-sided-face fragment only). The constructive attack on (α) in
 the deficit vocabulary is
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
-— the same object in two vocabularies.
+— the same object in two vocabularies; on that route (α) is reduced to
+the single-branch exit problem in finite steering-capacity form, and
+its strictly weaker AGGREGATE sufficient form (a θ-weighted
+recurrent-exit law) is posed on
+[[spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census/_index|deficit_weighted_census]].
 
 ## Sign-site
 
@@ -222,3 +233,18 @@ in the strictly positive Mersenne carry `2^g − 1` of THEOREM U's
 identity (the flipped-carry mutation fails at every battery hop). The
 walls above are lawfully sign- and ghost-shared: they close instrument
 classes; nothing here claims a mechanism.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — wall-records on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door's obstruction inventory,** three records graded together: this
+entry, as the exact coset dictionary and injection-wall inventory for
+the `J > 0` event; the clock-duality closure row (forced-digit count /
+coset thinness / pinned-prefix length is a closed cost column — the
+coset price IS the clock); and the conductor-room exhaustion record
+(the L596→L568 transport is conductor-exhausted on the near-critical
+`g = 1` face — room below one bit). They independently confirm the
+door's coset-cost closure — two lanes, one verdict. Tier 0 throughout:
+wall-records fence instrument classes on the door; they support no
+proof step.

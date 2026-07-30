@@ -248,3 +248,26 @@ exhaustive `A = 19` injectivity sweep; 4 checks).
 `evidence/mutation_audit.py` plants three mutations on scratch copies
 (seed-1 unit claim, inflated principal minimum, flipped coherence sign)
 and requires each to exit nonzero at its named check.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 1 of this intake.** The dichotomy names this front's
+anchor-data branch as the sole surviving weld-(f) input: prefix-determined
+lift rules are vacuous-or-false by the theorem, and the surviving input
+class is tail-fed and non-positional — mutually confirming with
+[[g1_tower/L600_post_tape_universality/_index|L600]]'s obstruction
+corollary, each verdict reached independently. The front's
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
+and
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
+leads beside this page give the (f) input its finest-grain specification:
+the surviving demand is H1's ONE tail. Adopter's note, recorded here on
+the grade block because the entry's prose is its author's pen: DIV\* is
+redundant on the integer slice
+([[g1_tower/L601_tape_infinitude_form/_index|L601]]'s card — H1 alone
+forces DIV\* there), so the dichotomy's pair-form input specification
+`DIV* ∧ H1` inherits that redundancy wherever the (f) input is consumed
+against integer realizations. Consumption condition: an outside-subtree
+tier-0 record — it informs this front's aim and fences, never supports a
+proof step here.

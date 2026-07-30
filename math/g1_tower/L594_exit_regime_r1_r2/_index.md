@@ -5,10 +5,11 @@ desc: |
   parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
   across a gap-1 hop are coprime, so every cofactor-conditioned local
   law is satisfied vacuously on the near-critical regime and repairs
-  nothing there; R-2, divergent-side self-termination — the
+  nothing there; R-2, divergent-side self-termination, stated as an
+  explicit conditional on L579(iv) — conditional on that row, the
   near-critical gap-1 non-increasing-bank regime cannot persist as a
-  tail on a divergent orbit (L579(iv)), so a divergent orbit leaves
-  it infinitely often. Exit density is not claimed. Map: T.
+  tail on a divergent orbit, so a divergent orbit leaves it
+  infinitely often. Exit density is not claimed. Map: T.
 tags: []
 sources: []
 id: L594
@@ -26,24 +27,27 @@ statement: |
   colon clause that follows, which is all this sentence quantifies:
   adjoining gcd(m, m′) | 2^g − 1 as a per-window or per-stretch
   hypothesis repairs nothing there (the door's refuting witness families
-  have g = 1 on every window and satisfy it verbatim). Census fact beside the statement
-  (computational evidence, exact integers): the cofactor identity holds
-  with zero violations on 1,888,645 anchor hops; 16,632 hops of the
-  152,980-hop wild sub-corpus have gcd(m, m′) > 1 and EVERY one has
-  g ≥ 2; mutation control gcd | 2^g + 1 fires 16,632 times.
-  (R-2) DIVERGENT-SIDE SELF-TERMINATION (proved statement; composition of
-  surviving fragments). Along the door's refuting witness families (the
+  have g = 1 on every window and satisfy it verbatim). Census fact beside
+  the statement (computational evidence, exact integers, regenerated in
+  full by the committed evidence at its default census bounds — no census
+  fact beyond what that run reproduces is asserted): the cofactor
+  identity holds with zero violations on 1,888,645 anchor hops, and the
+  mutation control gcd | 2^g + 1 fires.
+  (R-2) DIVERGENT-SIDE SELF-TERMINATION (explicitly conditional
+  statement; composition of surviving fragments). Conditional on L579(iv)
+  (read live at its row): along the door's refuting witness families (the
   per-window family and the iterated near-critical staircase) the bank
   strictly decreases (m_{i+1} < m_i, exact bracket m_1 < m_0 < 4·m_1 per
   hop), so an infinite tail of such hops on any orbit would have g_n ≤ 1
   and m_n ≤ m_N — a bounded-(g, m) anchor tail, which L579(iv) excludes
-  on every divergent orbit. THE CONFIGURATION THAT KILLS EVERY
-  UNCONDITIONAL COST LAW CANNOT PERSIST ON THE DIVERGENT SIDE: A
-  DIVERGENT ORBIT LEAVES THE NEAR-CRITICAL GAP-1 NON-INCREASING-BANK
-  REGIME INFINITELY OFTEN. (Exit DENSITY is not claimed: L579(iv) yields
+  on every divergent orbit — hence, under that conditional and nothing
+  stronger, THE CONFIGURATION THAT KILLS EVERY UNCONDITIONAL COST LAW
+  CANNOT PERSIST ON THE DIVERGENT SIDE: A DIVERGENT ORBIT LEAVES THE
+  NEAR-CRITICAL GAP-1 NON-INCREASING-BANK REGIME INFINITELY OFTEN.
+  (Exit DENSITY is not claimed: L579(iv) yields
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
-status: refuted
+status: proved
 tier: 0
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
@@ -100,28 +104,38 @@ flags, exact-integer certificates printed per row) and
 `exit_price_probe.py` at its default census bounds — and requires R-1's
 full-corpus census counts to reproduce exactly (1,888,645 anchor hops,
 zero violations, the exit classification, a firing wrong-divisor
-mutation). The 152,980-hop wild sub-corpus stratification is a recorded
-census fact of the 3.4 exit census; its corpus generation is not part of
-the committed probes.
+mutation). The statement's census clause asserts exactly what this run
+regenerates and nothing beyond it.
 
 ## Current standing
 
-Refuted as stated, tier 0 — a second independent cycle (the root pool's
-second-cycle docket, lot 2, structurally disjoint from the first
-vehicle) refuted the card AS PRINTED on two defects, graded at the root
-pen: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
-card labels the result `proved` — the composition is valid but the
-result is CONDITIONAL until L579(iv) survives an independent pass (and
-L579 is itself refuted-as-stated in the owner's adjudication wave, so
-the condition is live); (2) the exact wild-subcorpus census is not
-reproducible from the frozen artifact (its generator is absent — an
+Proved as repaired, tier 0 — the statement above is the repaired
+statement; the refuted verdict attaches to the pre-repair statement
+only. A second independent cycle (the root pool's second-cycle docket,
+lot 2, structurally disjoint from the first vehicle) refuted the
+pre-repair card AS PRINTED on two defects, graded at the root pen: (1)
+R-2's proof consumes L579(iv) load-bearing at tier 0 while the
+pre-repair card labeled the result `proved` — the composition is valid
+but the result is CONDITIONAL until L579(iv) survives an independent
+pass (and L579 is itself refuted-as-stated in the owner's adjudication
+wave, so the condition is live); (2) the exact wild-subcorpus census is
+not reproducible from the frozen artifact (its generator is absent — an
 unauditable whole-statement clause; the count was not numerically
 contradicted). R-1 SURVIVES both cycles outright (the cofactor law
 `s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
 Repair is the owner's pen: restate R-2 as an explicit conditional (or
 prove the bounded-tail exclusion in place), and commit the census
-generator with pinned counts or delete the census sentence. The
-paragraph below records the FIRST cycle's result, kept for the record.
+generator with pinned counts or delete the census sentence. The repair
+executes exactly that shape, on the conservative branch of both
+disjunctions: R-2 is restated in the statement as an explicit
+conditional on L579(iv) (read live at its row) and asserts nothing
+outright; the unreproducible wild-subcorpus census sentence is deleted,
+the statement keeping exactly the counts the committed evidence
+regenerates (the full-corpus identity census and the firing mutation
+control), labeled as such. The tier gate stays exactly as before: gated
+on L579's repaired card surviving a verification pass; this row stays
+tier 0. The paragraph below records the FIRST cycle's result, kept for
+the record.
 
 First cycle: authored and verified same-chain
 (non-author within the front). The pinned statement survived an
@@ -149,6 +163,9 @@ and L579 tier 0, L428 open (machinery citation).
 - [x] Statement (both parts, with the census fact's rung named inside),
   proof, and runnable evidence with pinned census counts filed; the
   rank-1 door's clause-1 repair and refuting-mechanism blocks point here.
+- [x] Statement repair per the second-cycle verdict (owner's pen): R-2
+  explicitly conditional on L579(iv); the unreproducible wild-subcorpus
+  census sentence deleted, the reproducible counts kept and labeled.
 - [x] Independent fresh-context adversarial verification (run at the pin
   above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
   consequence sentence pinned to its colon clause's narrow reading).
