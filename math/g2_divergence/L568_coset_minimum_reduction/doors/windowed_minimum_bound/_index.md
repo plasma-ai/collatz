@@ -118,6 +118,18 @@ free for FULL cosets only — the fixed anchored windows see disjoint
 stretches (minima 10214057 ≠ 19344295 at D = 1738366812781), so windowed
 twin data require transporting the anchor.
 
+**Post-FLOOR clause statuses (recorded at the h2_cap_div
+retirement).** With L683 + L325(e) (tier 1 both) every divergent
+orbit has finite tame sets at every base and width, so the program
+record's clause (ii) is VACUOUS on divergent orbits and clause (iii)
+closes ONLY in its instantiated SC_HIRC scope (the escaping-germ
+family is empty); the detached all-pd-times reading of the bar text
+stays OPEN and lives on the successor obligation
+([[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]).
+The walled transfer family, the CIRC identities, and the dominance
+species records below are unchanged — they price the successor's
+value-side instruments.
+
 **The program record at the bar (tier 0 throughout; the ledger row is the
 only tier authority).** One exact candidate family is constructed and
 battle-tested. The full transported-carry functional Psi = Psi^+ (the

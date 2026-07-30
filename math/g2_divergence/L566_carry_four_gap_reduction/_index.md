@@ -1,14 +1,14 @@
 ---
 name: g2_divergence/L566_carry_four_gap_reduction
 desc: |
-  L566 (the CARRY reduction -- kill(CARRY) in four named gaps): for
-  a hypothetical divergent T-orbit realizing the CARRY face, the
-  depth dichotomy on the carrier L396 forces saturation/occupancy
-  structure on the bounded branch and funnels the unbounded branch
-  into the deep-funnel object, with every other known instrument
-  class fenced at the live rows' own tier 0 -- kill(CARRY)
-  reduces to exactly four named gaps, carried as this claim's
-  doors. A target map, not a kill. Map: T.
+  L566 (conditional CARRY branch template -- refuted as stated by
+  the pool2 pooled verification, re-scoped in place): for a
+  CARRY-face orbit with carrier depth d_i = v_2(x_i + 1), IF a
+  proved SAT package kills every bounded-depth alternative and a
+  proved DEEP inventory/weld plus a consumer-strength windowed
+  bound kills every unbounded-depth orbit, THEN the face is
+  empty. Sufficiency only; no four-gap exhaustiveness, no branch
+  theorems, no universal design laws. Map: T.
 tags: []
 sources: []
 id: L566
@@ -16,84 +16,26 @@ statement: |
   Setting as in L325: distinct-values positive T-orbits; the CARRY
   face is the never-cofinally-tame branch of the G2' working
   decomposition (value escape riding supercritical carries).
-  Inputs below retain their source-registry ids as provenance and
-  are consumed from their live tier-0 filings: L395 ->
-  [[g2_divergence/L540_carry_window_trilemma/_index|L540]], L397 ->
-  [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], L398 ->
-  [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], L399 ->
-  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]], L400 ->
-  [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and
-  L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].
-  Each live row is consumed at its own tier; no source grade
-  transfers. (DICHOTOMY, on the carrier L396): a hypothetical
-  divergent T-orbit realizing the CARRY face has orbit depths
-  either bounded by some D (SAT branch) or unbounded (DEEP branch)
-  -- exhaustive by logic, with the carrier's forced structure
-  ((F1) ramp density, (F2) the deep-entry floor) riding L396 at
-  its recorded standing. (SAT): bounded depth forces Kummer-gauge
-  Cesaro saturation (source registry row L397, filed as [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]] at tier 0), the occupancy split --
-  (B+1)-bonacci-thin occupation vs the deep-run spray stratum DRS
-  (source registry row L398, filed as [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at tier 0) -- and the death of positionally saturated
-  stretches at four triplings (L541's source-provenance DFA theorem); and no
-  ledger-only, mean-drift, count-level, pd-anchored, or window
-  instrument closes the branch (L541's source-provenance no-gos plus source registry row L395's trilemma, filed as [[g2_divergence/L540_carry_window_trilemma/_index|L540]] at tier 0:
-  CARRY window trilemma: the zero-entropy collapse is refuted
-  constructively at h_inf = 1.5056439 bits/step; the pin-ceiling
-  lemma prices every union of odd classes mod 2^l at crossover
-  deficit exactly log2 3 - 3/2 = 0.0849625... bits/step; and the +1's
-  pole puts the trivial cycle inside every depth window -- the
-  suffix composition of L343 does NOT transfer to this face).
-  Residual exactly: G1 (Cesaro-to-positive-density), the G2/SEAM
-  gap, and price(DRS). (DEEP): the residual is the deep-funnel
-  object (L567), reached from three independent directions (source registry row L399's depth-mantissa result, filed as
-  [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]] at tier 0: expulsion into equal-depth
-  mantissa-agreement schedules; row L402's coset-typed canonical
-  coherence; source registry row L400's single inequality, filed as [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] at tier 0, depth-a hit density
-  1/(a+1) against 3/(5a^3)), with the aperiodic design space below
-  complexity slope 1.7095 killed, every Baker/EIM ride-termination
-  route fenced (lambda >= 1), and every Fourier/moment/completion
-  route priced closed (source registry row L404, filed as [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] at tier 0, exact at every 3-adic scale) --
-  residual exactly ONE coset-coherence inequality: the windowed
-  coset-minimum bound (L568's missing object). (REDUCTION):
-  kill(CARRY) therefore reduces to exactly four named gaps -- G1,
-  G2/SEAM, price(DRS), and the coset-coherence inequality -- every
-  other known instrument class closed at the live rows' own tier 0. A target map, NOT a kill. (DESIGN LAW): a SAT-side kill
-  must consume the v_2(x+1) toll distributionally; a DEEP-side
-  kill must read the x2-x3 coset datum. (RIDER): registry id L401
-  remains BLOCKED in the source registry, so the DEEP residual is
-  quoted as the v3 object plus repair-named bookkeeping and no
-  consumer may spend the certified margin.  Registry id L403's
-  repaired wording stands in this corpus as
-  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
-  but only at the narrowed scope of L548's F1 leg: on f=1 it
-  identifies the kernel-pointwise object with a coset-segment
-  minimum at the power-of-three conductor 3^{2k_1}, and it
-  supplies no lower bound for that minimum and no weld to an
-  S-unit coset family.
-  For \(k_1\ge1\), \(3^{2k_1}\) is never of the form
-  \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
-  \(\langle2\rangle\).  Thus the funnel weld to L568 remains
-  citable only as residual NAMING under L548, and L401's margin
-  quarantine remains in force.  Discharge requires a
-  conductor-transport step from \(3^{2k_1}\) or an index-3 descent
-  from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
-  own claim — neither exists in this corpus.
+  (CONDITIONAL CARRY BRANCH TEMPLATE): let O be a distinct-values
+  positive T-orbit on the CARRY face, and let d_i = v_2(x_i + 1)
+  be the carrier depth. If (d_i) is bounded, assume a proved SAT
+  package which maps every such orbit into a stated Cesaro
+  saturation/occupancy alternative and proves that closure of
+  (SAT-G1), (SAT-G2/SEAM), and (SAT-DRS) rules out all
+  alternatives. If (d_i) is unbounded, assume a proved inventory
+  map from every relevant deep event to an admissible signed,
+  anchored <2>-coset window at an S-unit conductor; assume the
+  missing L548-to-L568 conductor/subgroup weld; and assume a
+  consumer-strength windowed-minimum inequality which, together
+  with a separately proved local funnel-consumption implication,
+  contradicts that event inventory. Then O cannot exist. This
+  states sufficiency only: it deliberately deletes "exactly
+  four", every method-exhaustiveness claim, and both universal
+  "must consume" design laws.
 status: proved
 tier: 0
 depends_on:
   - L325
-  - L343
-  - L396
-  - L402
-  - L540
-  - L541
-  - L542
-  - L543
-  - L544
-  - L545
-  - L548
-  - L567
-  - L568
 created: 2026-07-27T12:52:50Z
 updated: 2026-07-28T10:28:17Z
 ---
@@ -131,122 +73,85 @@ one directory per idea.
 
 ***
 
-**Significance.** This is the CARRY face's first named reduction:
-it converts "kill(CARRY)" from an unstructured target into a map
-with exactly four named gaps, every other known instrument class
-fenced by theorem or priced closure at the source registry's
-recorded tier. The dichotomy rides the carrier
-[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]]; the
-DEEP branch's residual is the funnel object
-[[g2_divergence/L567_deep_funnel_identification/_index|L567]],
-whose gate is the windowed coset-minimum bound
-([[g2_divergence/L568_coset_minimum_reduction/_index|L568]]).
-Together with the DIV face's closing composite
-([[g2_divergence/L565_ks_mass_closing_composite/_index|L565]])
-this puts a named object under BOTH faces of the G2' working
-decomposition.
+**Significance.** This is the CARRY face's branch template, carried at its
+warranted strength: a conditional two-branch sufficiency statement. The depth
+dichotomy on d_i = v_2(x_i + 1) is exhaustive by classical logic -- bounded or
+unbounded -- and the template records what killing each branch requires: a
+proved SAT package on the bounded branch, and a proved DEEP inventory, the
+L548-to-L568 weld, and a consumer-strength windowed-minimum inequality on the
+unbounded branch. The unconditional reduction this id once asserted --
+kill(CARRY) in EXACTLY four named gaps, every other instrument class fenced or
+priced closed, plus two universal design laws -- is refuted as stated; the
+defect record below carries the exact witnesses. The four doors remain the
+named obligations inside the hypotheses, not an exhaustive residual.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L566 as the target map of its CARRY program: kill(CARRY) reduced to
 exactly four named gaps, every other instrument class fenced or
 priced]].
 
-**Standing (a composition, recorded honestly).** Recorded by its
-author; tier 0. The reduction composes the tier-0 carrier
-[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]], live L402, and
-the following live tier-0 filings with source provenance retained:
-L395 -> [[g2_divergence/L540_carry_window_trilemma/_index|L540]],
-L397 -> [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]],
-L398 -> [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]],
-L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]],
-L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]],
-and L404 ->
-[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].
-Each is consumed at its own tier; no source-registry grade transfers. The
-registry-location defect is repaired, but the composition's branch bookkeeping
-has had no independent adversarial pass. Two of the composed rows were refuted as worded in the
-source program. Registry id L401 remains BLOCKED there, so its
-certified margin remains quarantined and the DEEP residual stays
-v3 plus repair-named bookkeeping. Registry id L403's repaired
-wording stands as
-[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
-but L548's own-conductor F1 leg supplies no lower bound and the
-funnel weld to L568 remains citable only as residual NAMING: for
-\(k_1\ge1\), \(3^{2k_1}\) is never of the form
-\(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
-\(\langle2\rangle\). The four residuals are open mathematics; the DRS
-stratum and the G2/SEAM gap had no owner row even in the source
-registry.
+**Standing (refuted as stated; re-scoped in place).** Recorded by its author;
+tier 0. The row's original statement was **refuted as stated** by independent
+pooled fresh-context verification charged to refute it -- the pool2 steward,
+whose report is committed at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 2), with its
+runnable harness beside it at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l566/`. The statement now
+carried is the re-scoped warranted clause set: the conditional two-branch
+sufficiency template. The original statement is superseded -- retained in git
+and quoted whole in the report's lot-2 restatement -- and, per the L416--L419
+precedent, a superseded statement stays citable, never relied on. What
+survives, warranted: the depth dichotomy (every integer-valued depth sequence
+is bounded or unbounded -- classical logic, supplying only the SAT/DEEP case
+split, not L396's F1/F2 structure); the scalar displays (for every a >= 2,
+3/(5a^3) < 1/(a + 1), the inequality reversing at a = 1; 0 < log2 3 - 3/2
+because 3^2 > 2^3; and the exact rational enclosure 1.5849625 <= log2 3 <
+1.5849626 reproducing the displayed seven-place truncation 0.0849625...); the
+rider obstruction, independently re-derived by pool2 (for k >= 1, 3^{2k} is
+never of the form |2^A - 3^K| for nonnegative A, K -- mod 3 kills every case
+with K >= 1 or A = 0, and for K = 0 < A the residue 2^A - 1 == 7 mod 8 at
+A >= 3 against 3^{2k} == 1 mod 8, with A = 1, 2 giving 1, 3 < 9 -- and <8> has
+index 3 in <2> mod 3^{2k}, by the LTE computation ord_{3^m}(2) = 2*3^{m-1});
+and the propositional composition itself ("if both branches are impossible,
+the face is empty" is the whole warranted composition). The rider obstruction
+proves a bridge is NEEDED; it does not supply one. No branch theorem, four-gap
+exhaustiveness, "all other methods closed", or necessity/design-law sentence
+survives.
 
-**The four gaps are this claim's doors.**
-[[g2_divergence/L566_carry_four_gap_reduction/doors/cesaro_positive_density/_index|cesaro_positive_density]]
-(G1),
-[[g2_divergence/L566_carry_four_gap_reduction/doors/seam_gap/_index|seam_gap]]
-(G2/SEAM),
-[[g2_divergence/L566_carry_four_gap_reduction/doors/drs_pricing/_index|drs_pricing]]
-(price(DRS) -- if it lands, the reduction is three-gap), and
-[[g2_divergence/L566_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|coset_coherence_inequality]]
-(the DEEP residual; the same object as
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing bound).
+**Defect record (pool2, lot 2).** The exact defects of the superseded
+statement, each with the audit's finding:
 
-**How to verify.** The claim's warrant is compositional: the
-dichotomy rides L396, and every SAT/DEEP clause retains named
-source-registry provenance while live filings L540--L545 are consumed at
-their own tier 0 — a machine leg cannot add content to those quotations. What the page CAN check it
-does: `evidence/main.py` certifies the statement's own arithmetic
-displays in exact integer arithmetic (the crossover-deficit
-truncation log2 3 - 3/2 = 0.0849625..., and its sign 9 > 8), with
-the quoted registry constants (h_inf = 1.5056439, the complexity
-slope 1.7095) disclosed as named hypotheses it does not re-derive.
-The reader's checklist for the composition itself: (1) every
-source-provenance clause names both its old id and live tier-0
-filing, never fresh proof; (2) the residual list — G1, G2/SEAM,
-price(DRS), the coset-coherence inequality — matches the four
-doors one-for-one; (3) the RIDER separates registry id L401's
-BLOCKED repair and certified-margin quarantine from registry id
-L403's narrowed re-mint
-([[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]):
-the latter proves only L548's own-conductor F1 leg, so the
-funnel weld to L568 remains residual NAMING unless a
-conductor-transport claim or index-3 descent claim is filed; (4) the
-in-tree inputs
-([[g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], whose
-suffix composition the statement fences as NOT transferring to this
-face; L396, L567, L568, linked above) are cited at their own
-recorded tiers, and the ambient face vocabulary is
-[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]'s
-setting, consumed as definitions.
+| Defect | Audit finding |
+|---|---|
+| Carrier F1/F2 | L396 itself says both forced-structure arguments lack a fresh pass and remain owed. |
+| SAT imported structure | L540--L542 do not warrant the entropy/pin-ceiling theorem, Cesaro theorem, universal occupancy split, DRS dichotomy, or DFA use consumed by the superseded statement. |
+| DEEP imported structure | L402's canonical tail/typing, L544's quantitative objects, and L545's aggregate pricing are expressly source-only or undefined on their cards. |
+| Branch exhaustiveness | The logical bounded/unbounded split does not imply that the listed consequences exhaust either branch. |
+| Universal design law | Prices/no-gos for named instruments do not entail that EVERY SAT kill must use the toll or EVERY DEEP kill must use one chosen coset datum. |
+| DEEP one-object bridge | L567 and L568 fail in the same batch; L548 stops at 3^{2k_1} and <8>, with no S-unit conductor transport or index-3 descent. |
+| Four gaps called "exact" | Each of G1, G2/SEAM, price(DRS), and the coset inequality remains open; G2/SEAM has no owner statement. |
+| Evidence coverage | The author leg checks only relocation metadata and the scalar deficit. |
+| Contract (e) | L396, L402, L540--L545, L567, L568 are all tier 0; the first eight are substantively consumed by the superseded statement. |
 
-**What this claim does NOT assert.** No branch is killed: the
-reduction is a target map. Nothing here touches kill(DIV) or the
-G2' sufficiency rider (G2' <=> kill(DIV) AND kill(CARRY) remains
-working advice, not a theorem). No claim is made that the source
-rows' certificates transfer to this corpus without
-re-verification; L548's own-conductor identity is not spent as a
-funnel weld to L568 and remains residual NAMING here
-([[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]);
-the carrier's forced-structure legs (F1)/(F2)
-remain owed a fresh pass (the carrier's own door).
+**What this claim does NOT assert.** No branch is killed and no branch is
+claimed killable by exactly these hypotheses: the template states sufficiency
+only. No claim that the four doors exhaust the obligations of either branch,
+no method-exhaustiveness claim, no design law. Nothing here touches kill(DIV)
+or the G2' sufficiency rider (G2' <=> kill(DIV) AND kill(CARRY) remains
+working advice, not a theorem). The source rows L396, L402, L540--L545, L548,
+L567, L568 are cited above as bare ids in the defect record and hypothesis
+naming only -- read context, not consumption; none of their results is relied
+on by the re-scoped statement.
 
 ## Roadmap
 
-- [x] The composed source rows now have live tier-0 filings:
-  L395 -> [[g2_divergence/L540_carry_window_trilemma/_index|L540]],
-  L397 -> [[g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]],
-  L398 -> [[g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]],
-  L399 -> [[g2_divergence/L543_depth_mantissa_factorization/_index|L543]],
-  L400 -> [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]],
-  and L404 -> [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].
-  Each is consumed only at its own tier; the composition's branch
-  bookkeeping has had no independent adversarial pass.
-- [ ] The RIDER stands: registry id L401 remains BLOCKED in the source
-  registry, so the DEEP residual stays v3 plus repair-named
-  bookkeeping and no consumer may spend the certified margin.
-  Registry id L403's repaired wording is filed as
-  [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
-  but its N3 obstruction leaves the funnel weld to L568 citable only
-  as residual NAMING until a conductor-transport or index-3 descent
-  claim is filed.
+- [x] Refuted as stated by the pool2 pooled verification (lot 2) and
+  re-scoped in place onto the warranted conditional clause set; the defect
+  record above carries the exact findings.
+- [x] The surviving arithmetic stands with proof on this page (depth
+  dichotomy, scalar displays, the rider obstruction with its mod-3/mod-8
+  plus LTE derivation); `evidence/main.py` certifies the scalar displays in
+  exact integer arithmetic.
 - [ ]
   [[g2_divergence/L566_carry_four_gap_reduction/doors/cesaro_positive_density/_index|cesaro_positive_density]]
   (G1),
@@ -255,17 +160,20 @@ remain owed a fresh pass (the carrier's own door).
   [[g2_divergence/L566_carry_four_gap_reduction/doors/drs_pricing/_index|drs_pricing]]
   (price(DRS)),
   [[g2_divergence/L566_carry_four_gap_reduction/doors/coset_coherence_inequality/_index|coset_coherence_inequality]]
-  (the DEEP residual) -- the four gaps.
+  (the DEEP windowed-minimum obligation) -- the named obligations inside the
+  template's hypotheses; closing all of them instantiates the SAT hypothesis
+  and part of the DEEP hypothesis, but exhausts neither branch by any theorem
+  on this page.
 
 **Next:**
 
 1. coset_coherence_inequality -- the board's center gate; work
-   belongs on L568's door, and one increment there advances all
-   three funnel programs (L567).
-2. drs_pricing -- the named pincer against the deep-horn ledgers;
-   if it lands, the reduction is three-gap.
-3. cesaro_positive_density -- upgrade Cesaro saturation to
-   positive density under the design law (consume the v_2(x+1)
-   toll distributionally).
-4. seam_gap -- the least-structured gap; it first needs an owner
-   statement, having had no owner row even in the source registry.
+   belongs on L568's door, and one increment there advances the
+   DEEP hypothesis here and the funnel programs (L567).
+2. The L548-to-L568 weld -- a conductor-transport claim from 3^{2k_1}
+   or an index-3 descent from <8> to <2>, landed as its own claim;
+   the rider obstruction on this page proves the bridge is needed.
+3. drs_pricing -- a named obligation of the SAT hypothesis.
+4. cesaro_positive_density (G1) and seam_gap (G2/SEAM) -- the
+   remaining SAT obligations; the seam still needs an owner
+   statement, having had none even in the source registry.

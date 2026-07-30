@@ -42,7 +42,7 @@ statement: |
   criterion FIRES with D_j = 2 L*(j) - 1:
   K1 = sum_{j>=2} L*(j)(2 L*(j) - 1) 2^{-j} = 1385/98 ≈ 14.1327
   < 15, and the direct hover mass
-  K2 = sum_{j>=2} L*(j)^2 2^{-j} = 787/98 = 8.0306 (truncated) < 9
+  K2 = sum_{j>=2} L*(j)^2 2^{-j} = 787/98 = 8.0306... (truncated) < 9
   (the exact rational values by L*'s period-3 pattern, _proof.md; the
   caps independently certified by exact partial sums plus a
   geometric-tail certificate) -- THE (H) RESIDUAL OF

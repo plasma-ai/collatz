@@ -29,6 +29,13 @@ the driver writes structured JSON to a caller-selected directory.
 
 ***
 
+**Adopted by the owning front as a standing design fence**: candidate
+suppliers reading density/mass/run/slope laws aggregated from H2's
+cofinal inventory at ledger level are pre-killed at PLAN; the fence is
+cited by the front's pose vetting and now composes with the
+post_floor_counting_fence (the counting route is closed against the full
+post-FLOOR hypothesis set by explicit witness).
+
 **Lead, tier 0 (author-recorded).** The family theorem and its corollaries are
 **candidate proofs awaiting adversarial audit**; the finite replay is
 **computational evidence**; the lane disposition is a **failed approach and
