@@ -61,3 +61,21 @@ outputs, never recollection.
 
 Inbox arrivals log (UUIDs, unread, for the Independence section): none —
 `fractal radio messages` → `0 unread (0 total)`.
+
+## Iteration 68.2
+
+1. Committed-clean / no-merge: `git status` → "nothing to commit, working
+   tree clean" (68.1's commit landed the node scaffold). No `MERGE_HEAD`.
+   `git log --merges main.collatz..HEAD` → prints nothing. PASS.
+2. Merge-base: `git merge-base HEAD main.collatz` →
+   `77fe4b8304f45bb94eb23b21da2a21d18b096cc3` — literal match with the
+   68.1 reference hash. Base UNMOVED. PASS.
+3. Seed pins resolve: `git cat-file -e 363fde28...` → exit 0;
+   `git rev-parse 77fe4b83` → `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`.
+   Artifact read from committed bytes confirmed:
+   `git archive 77fe4b83... -- math/.../leads/pd_ladder_and_h1_reach | tar -t`
+   → lists the lot-3 lead's `_index.md`, `evidence/main.py`, outputs. PASS.
+4. Subscription table: `fractal radio subs` → header only, EMPTY. PASS.
+
+Inbox arrivals log 68.2: none — `fractal radio messages` → `0 unread
+(0 total)`. No KILL/STOP; seal holds.

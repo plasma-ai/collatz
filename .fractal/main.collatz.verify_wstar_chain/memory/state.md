@@ -14,7 +14,7 @@ The frozen source is
 the merge-base equals the pin, the subscription table is empty, the inbox has
 not been opened, and all corpus artifacts are read from `git archive`.
 
-`REPORT.md` carries complete contract sections for the first two
+`REPORT.md` carries complete contract sections for all three
 dependency-ordered lots:
 
 - the fourth-lane cylinder equivalence is `refutation-failed`; its
@@ -25,10 +25,20 @@ dependency-ordered lots:
   mathematical obstruction survived;
 - the sanctioned live carrier's cap law has a separate small-\(K\) quantifier
   defect: arbitrary positive \(\gamma,h\) give only eventual domination.
+- the pd ladder / W★ lot is `refuted-as-stated`: its mathematical core
+  survives after replacing a false Lemma-E parenthetical by Lemma C and
+  completing the all-\(M\) tail argument, but its candidate/proved language
+  conflicts and its exactness/asymptotic evidence claims are false.
 
 The disjoint exact legs live at
 `harness/lot1/cylinder_equivalence_reproduction.py` and
-`harness/lot2/backward_inverse_and_factor_proof.py`.
+`harness/lot2/backward_inverse_and_factor_proof.py`, and
+`harness/lot3/wstar_rotation_affine_reproduction.py`.
 
-The remaining work is lot 3 (`pd_ladder_and_h1_reach`) followed by the exact
-cross-lot composition and final gate/announcement cycle.
+The repaired W★ one-word theorem composes through lot 1, the tier-0 firing
+carrier, and L601's tier-0 TIF* inheritance; lot 2's L614 obstruction is a
+scope fence, not a load-bearing premise. The frozen three-lot artifact is not
+accepted wholesale because lots 2–3 are refuted as stated.
+
+The remaining canonical work is the attached report audit/fingerprint followed
+by the final gate, commit, announcement, and finish cycle.
