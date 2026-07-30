@@ -56,6 +56,21 @@ This is a **schema**, not a theorem: multiplication by a unit permutes every
 residue ring, so the lattice pair alone omits no initial interval. The word or
 coset class is the content.
 
+**The corner's near-critical witness is now excluded, and the CARRY
+demand's exact obligation with it.** The plus-lane corner demand
+`m_* ∈ Z_{>0}` on `floor_forced_word_law`'s near-critical greedy word is
+false: the induced least cylinder representatives are unbounded, so the
+word's unique 2-adic point is not a positive integer
+([[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
+tier 0, candidate proof). This is a demand refuted *on one witness class*,
+not a class-uniform bound — the demand law's three refuting witnesses (the
+`2^28` saturation family, the trivial-cycle word, L568's unwindowed falsity)
+stand untouched, and the transfer's own cap law shows why the instrument
+cannot be made class-uniform: it dies against positive entropy at positive
+exponential growth. The normal form's reading is unchanged; what changed is
+that the coordinate system's near-critical corner is no longer inhabited by
+its named witness.
+
 ## The three reductions are exact
 
 - **G0 corner.** For a corner word, `F_w(x) = (3^K x + S(w))/2^A` has fixed

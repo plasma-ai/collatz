@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T15:31:37Z
+updated: 2026-07-30T16:21:33Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -25,6 +25,16 @@ equality grammar family, its rational c=1 lift and its honest
 finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
+height/complexity collision on a distinct-value positive T-orbit,
+subsuming the escape-time floor, its 1.7095 slope corollary, and
+repetition rigidity. Its exclusion law kills floor_forced_word_law's
+near-critical greedy witness (unbounded seed residues, seed not a
+positive integer) and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
+exponential-height word, so the post-FLOOR fence is out of reach.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
@@ -186,15 +196,21 @@ reading of H2 with FLOOR-side laws proves the residual; the
 positive-density upgrade is dead in advance. The fence is a
 positive-entropy family; the barrier behind it is the Terras
 bijection — the post-FLOOR laws are word properties, PF-H2-minus
-a property of the bijection.
+a property of the bijection. Local residues are word data (L265
+RL1), the depth-1 mantissa cocycle's accumulated correction is
+subsumed by the FLOOR ledger, and the witness set is restricted
+by the repetition law (survivors keep full entropy rate at a
+~0.55% fraction; an explicit infinite survivor exists).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual/]]: Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
 Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
 alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
 statement (tier-0 warrant); the instrument-shape theorem proves the
-FLOOR-series out is the dyadic-occupancy obligation restated, so
-the rank sits on forcing NT to fail or forcing non-divergence. NT
-does not separate the L34 ghost; the twin duty is non-transport.
+FLOOR-series out is the dyadic-occupancy obligation restated; the
+mantissa-clock collapse narrows out (ii)'s datum space to the
+Archimedean stabilization survivor, so the rank sits on forcing
+non-divergence first, forcing NT to fail second. NT does not
+separate the L34 ghost; the twin duty is non-transport.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
 for grading divergence-side leads. (a) Reciprocal sums along
@@ -221,7 +237,11 @@ the aggregate-clearance obstruction record's aperiodic enemy
 grammar as an infinite object, kills every equality-corner member
 with unbounded early squares, and re-aims the H2 enemy design
 space into word complexity, where a measured density wall pinches
-the corner against NT.
+the corner against NT. The law's reach has an explicit ceiling:
+the law-affordable member c (density 2/9, sieve-clean, entire
+repetition inventory affordable past seed 906 bits) — the pinch
+conjecture's kill-consequence reading is false as posed and must
+be demand-minus-supply-relative to carry a kill.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
