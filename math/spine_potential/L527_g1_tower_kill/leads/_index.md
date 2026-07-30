@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T18:45:59Z
+updated: 2026-07-30T19:18:30Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -34,7 +34,10 @@ two-clause compactified sag conjecture on θ_r = Q_r/(3·log2(x_e+1)+3),
 the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
-statements are un-upgradeable by theorem.
+statements are un-upgradeable by theorem. The least-odd gap-1
+candidate family is excluded exhaustively through depth 512: any
+theta-to-1 family must be a correlated post-tape or reset-cycle
+construction.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -83,6 +86,26 @@ mandatory integrality currency is uncashable at any finite window — so
 the surviving supply-side instrument must be a genuinely infinitary,
 tail-coherent integrality theorem. Explains the forest pincer's
 recorded stall; re-points it at the weighted transfer-operator form.
+
+[[spine_potential/L527_g1_tower_kill/leads/j_coset_clock_wall/_index|j_coset_clock_wall/]]: The J>0 coset event's 2-adic price is exactly the clock: the exact
+coset dictionary for over-depth (FORM 1/FORM 2/window form), the
+clock duality (forced-digit count / coset thinness / pinned-prefix
+length is a closed cost column — the 2-adic dual of the J
+auto-funding wall), the injection walls on the even-bank lower side
+and the clearance budget, the conductor-room display exhausting the
+L596-to-L568 transport on the near-critical face, and the missing
+resource named once. Negative knowledge on gap g1; door-docket
+candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
+recursion is exactly Mahler's decoupled Z-number integer-part map
+F_{3/2}, so carry-decoupling seed counting is the published
+instrument class with ghost-killing capacity; the transplant
+obligation is a sparse-confinement decoupling (H1 confines only pd
+times, published decoupling needs every step), whose yield would be
+an explicit O(x^gamma) count of H1-prefix realizers — finitisation
+currency, an instrument ceiling, never the kill. Reformulation entry
+with the bridge priced.
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
 and along consecutive pd times the depth increment is pinned to within
@@ -165,17 +188,11 @@ answer.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
 realizing a V-sustainable pd-interval of clock length L bounded below
-by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
-fixed-t rung is candidate-proved: a prefix with exactly t zero letters
-forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
-j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
-by the relaxation wall (every size-aggregation floor from the relaxed
-currency caps at d_V bits; the gap is the congruence phase), so the
-counting face must fund G_V: the ACCEPT census with its ordered-minima
-growth signal, the exact conversion candidates A/B (corrected
-constants), and the factor-vs-prefix bridge as the remaining open
-obstruction.
+by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
+fixed-t rung is candidate-proved; the printed shelf holds no
+antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
+counting face must fund G_V — census growth signal, the exact r_V
+selection threshold, the fixed-F ordered-residue mechanism open.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
 dichotomy's surviving shape (f). FLOOR's word law is exactly
@@ -250,6 +267,16 @@ replacing the per-event allowance; the internal δ_13 toll and
 its exact zero (saturated) branch; and the pd-block chain dictionary
 S(r) − S(r') = 5J + s with exact bank identity and telescope, fenced
 to positive-demand terrain.
+
+[[spine_potential/L527_g1_tower_kill/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling/]]: The abc ceiling of the valuation axis: the full abc conjecture
+applied to THEOREM U's triple yields only a per-hop source-bank-level
+floor at constant one — the conjectural endpoint of the whole
+Baker/Yu/linear-forms/S-unit/subspace/gcd axis, landing in the rank-1
+door's one open column where level floors are H1-compatible. Import
+policy: the axis lawfully yields fragments and calibrations, never
+the kill; the missing foreign object is a single-orbit recurrence
+statement, which no published field prices. Carries the graded
+foreign-sweep record and the designed import targets.
 
 ***
 
