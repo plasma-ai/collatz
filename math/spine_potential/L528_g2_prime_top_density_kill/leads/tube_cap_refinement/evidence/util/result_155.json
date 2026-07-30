@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "comparison_model": "exact integer powers via bit_length(3^a) vs 2^b",
+  "width": [
+    101,
+    50
+  ],
+  "brute_verified_through": 18,
+  "certificate": {
+    "length": 155,
+    "legal_words": 20124560854871099915942051379054768249,
+    "dp_states": 293117,
+    "log2_count_over_length": 0.7994857858893331,
+    "brute_count": null,
+    "four_fifths_certificate": true
+  },
+  "checked_length": null,
+  "checked_count": null,
+  "max_length": 500,
+  "max_seconds": 240.0,
+  "elapsed_seconds": 22.31523374999233,
+  "mutation": "none"
+}
