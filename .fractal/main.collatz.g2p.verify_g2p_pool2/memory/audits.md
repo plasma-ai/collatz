@@ -227,6 +227,7 @@ updated: 2026-07-30T02:35:48Z
     evenness argument landing in the band past any M, and the strict >1/3
     summand bound. Gate readings recorded ($179.4473 > $40; 6262s > 45
     min). No verdict/tier word in the section.
+
   - Report-killer hunt: no claimed-but-unexhibited attack (the artifact
     exists; the harness runs); no decoration leg (both negative controls
     detect; each leg's failing input is named). Structural gates: 30 lot
