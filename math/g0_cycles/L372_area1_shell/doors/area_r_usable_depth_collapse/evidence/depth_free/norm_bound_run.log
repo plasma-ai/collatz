@@ -1,0 +1,7 @@
+[T1] PASS sqrt2+sqrt5+sqrt10 <= 6.812560 < 7.0
+[T2] PASS lambda <= (1+sqrt2)^a phi^(t-a) on all 32766 words, t <= 14
+[T3] PASS no survivor at 2-density <= 1/2, t <= 18
+[T4] PASS 0.5296 < sigma* < 0.5297
+[T5a] PASS (13,7): exactly 13 survivors = rotations of 2^7 1^6 (found 13)
+[T5b] PASS (18,11): 0 failing words of 31824
+{"status": "pass"}
