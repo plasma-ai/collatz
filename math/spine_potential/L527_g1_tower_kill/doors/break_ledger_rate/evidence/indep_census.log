@@ -1,0 +1,62 @@
+{
+ "anchor_hops": 1888645,
+ "generalized_exits": 1354874,
+ "zero_prelude_exits": 990642,
+ "nonempty_blocks_raw": 364232,
+ "stretch_lengths": {
+  "1": 232594,
+  "2": 97105,
+  "3": 31808,
+  "4": 2134,
+  "5": 550,
+  "6": 30,
+  "7": 11
+ },
+ "typeA": {
+  "1": 169475,
+  "2": 76462,
+  "3": 9044,
+  "4": 1130,
+  "5": 450,
+  "6": 26,
+  "7": 5
+ },
+ "typeB": {
+  "1": 63119,
+  "2": 20643,
+  "3": 22764,
+  "4": 1004,
+  "5": 100,
+  "6": 4,
+  "7": 6
+ },
+ "even_gap_exits": 600325,
+ "v3_advertised_failures": 36354,
+ "v3_advertised_matches": 1318520,
+ "faces": {
+  "b<a|FAIL": 7711,
+  "b=a|FAIL": 28643,
+  "b=a|ok": 220884,
+  "b>a|ok": 343087
+ },
+ "first_small_witness": [
+  241,
+  1,
+  91,
+  4,
+  1,
+  9,
+  1,
+  1,
+  2,
+  1
+ ],
+ "seeds": 100554
+}
+  length 1: A=169475 B=63119 A-share=0.728630
+  length 2: A=76462 B=20643 A-share=0.787416
+  length 3: A=9044 B=22764 A-share=0.284331
+  length 4: A=1130 B=1004 A-share=0.529522
+  length 5: A=450 B=100 A-share=0.818182
+  length 6: A=26 B=4 A-share=0.866667
+  length 7: A=5 B=6 A-share=0.454545
