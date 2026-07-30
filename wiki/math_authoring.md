@@ -49,6 +49,11 @@ page is how the `wiki` CLI behaves while you write one.
   separator (add the separator if the stub lacks one). This bites hardest on
   theme/organizing directories under thematic nesting, whose stubs generate with
   only link rows.
+- **A list-item continuation line must not consist solely of a code-span path.**
+  The linter reads a bare `` `path/to/page/` `` continuation line as a link row,
+  which ends the list -- the NEXT `- ` item then lints as a wrapped list marker
+  (reported at the next item's line, which hides the cause). Fold the path into
+  flowing prose ("Filed at `path` (4 files, ...)") so words share its line.
 - **Moving claims into theme subtrees.** `git mv` alone leaves every full-path
   wikilink stale (double-bracket `<area>/L..` forms with and without an
   `/_index` suffix, in prose, link rows, and `_proof.md` pages, from your own

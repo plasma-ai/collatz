@@ -10,13 +10,14 @@ desc: |
   (single-completion fence, with its exact arithmetic criterion);
   the modulus axis has no decidable floor above m = 1, so the band
   from the instance to Kascak's 396 is open on both sides; and
-  state sharing never beats bisimulation reduction, decrement-routed
-  chains excepted. Tier 0.
+  state sharing is exactly bisimulation reduction -- the DEC case
+  closed, the least modulus exactly 6 b(P), and the closure
+  grade-sharp (false at orbit-only correctness). Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T04:34:05Z
+updated: 2026-07-30T06:50:56Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object
@@ -30,8 +31,14 @@ integrality and positivity on whole residue classes and 6Q
 confirmed as the least semantic period; mutation falsifiability;
 the sign-site counts plus the machine that produces a +1
 intercept; the purely multiplicative compiler with all intercepts
-zero; the single-completion fence on 1458 prime-power tuples; and
-the modulus-axis facts.
+zero; the single-completion fence on 1458 prime-power tuples; the
+modulus-axis facts; the completed state-sharing fence's exact
+six-phase slope table, 22400-row DEC-target grid, bisimilar
+division-cascade control, solved re-derivation with nothing
+hard-coded, and 75005-compiler non-vacuous sweep; the least
+modulus attained at exactly 6 b(P); and the grade boundary --
+the certified orbit-only witness at m = 6 against 6 b(P) = 12,
+the 27000-case profile grid, and the 3897-witness census.
 
 ***
 
@@ -161,33 +168,104 @@ the band whose class avoids the instance is \(m=3\), which makes
 does not have to settle a Collatz-type problem first. Stated as a target, not a
 claim about its difficulty.
 
-**Fence 3 (state sharing cannot cut the modulus).** If \(\ell_s\equiv\ell_{s'}
-\pmod m\) then \(E(s,x,y)\equiv E(s',x,y)\) for every \((x,y)\), so one affine rule
-serves both states and they must carry the same instruction type. Each type pins
-that rule's intercept — \(\ell_t=A_i\ell_s+\beta_i\) for `INC(i,t)`,
-\(A_i\ell_{\rm nz}-\ell_s=\gamma_i\) for `DEC(i)`, \(\ell_z-\ell_s=\delta_i\) for
-`ZERO(i)` — so differencing the relation at \(s\) against the one at \(s'\) sends
-the congruence to the targets: exactly, along `INC` and `ZERO` edges; weakened by a
-factor \(A_i\) along `DEC` edges. Hence sharing demands type-matched forward
-orbits, and distinct states with identical forward behaviour are bisimilar,
-mergeable without changing the machine. Sharing therefore never drops the class
-count below the number of bisimulation-inequivalent states, and
-\(m\ge6\cdot(\text{bisimulation classes})\).
+**Fence 3 (state sharing cannot cut the modulus; the DEC case is
+closed).** Work at the probe's fixed parameters
+\(E(s,x,y)=Q(C+2^x3^y)+\ell_s\), branch modulus \(6Q\), and step-exactness on
+every configuration. Define \(s\sim_Qt\) iff
+\(\ell_s\equiv\ell_t\pmod Q\). Then \(\sim_Q\) is a machine bisimulation.
 
-Instantiated: the six-state doubling toy's only same-type pair is its two `INC(1)`
-states, whose targets are a `DECJZ(0)` and an `INC(1)`. Sharing them forces
-\(\ell_0\equiv\ell_2\pmod m\), which would demand slope \(1/2\) and slope \(3\) of
-one rule — checked for every \(m<400\) and every congruent label pattern, with no
-exception. So \(m=36\) is optimal for that toy inside this discipline. *Named gap:*
-a sharing chain routed through decrements loses a factor \(A_i\) of congruence per
-step and is not excluded here; that case is the one open route to a modulus below
-396 that this lead leaves standing.
+The missed constraint is cross-status residue overlap. The possible product
+residues \(2^x3^y\bmod6\) are \(0,1,2,3,4\). The four residues
+\(0,2,3,4\) each contain two configurations with distinct products and fixed
+zero/nonzero status, so they force the branch slopes:
+\[
+\begin{array}{c|cccc}
+\text{instruction}&0&2&3&4\\ \hline
+\operatorname{HALT}&1&1&1&1\\
+\operatorname{INC}(0)&2&2&2&2\\
+\operatorname{INC}(1)&3&3&3&3\\
+\operatorname{DECJZ}(0)&1/2&1/2&1&1/2\\
+\operatorname{DECJZ}(1)&1/3&1&1/3&1.
+\end{array}
+\]
+If \(\ell_t-\ell_s=Qh\), comparing the common residue rules at phase
+\(h\bmod6\) gives exactly: `HALT`, `INC(0)`, and `INC(1)` can pair only with
+themselves at every phase; `DECJZ(0)` can pair only with itself and only at
+phases \(0,2,4\); `DECJZ(1)` can pair only with itself and only at phases
+\(0,3\). Thus related states have the same instruction type.
+
+Equality of the common affine intercepts now propagates \(\sim_Q\) to every
+corresponding target. For related sources \(s,s'\) with `INC(i)` targets
+\(u,u'\),
+\[
+\ell_{u'}-\ell_u=A_i(\ell_{s'}-\ell_s).
+\]
+For `DECJZ(i)` sources \(s,s'\), the zero-target difference is unchanged,
+while their nonzero targets \(u,u'\) satisfy
+\[
+A_i(\ell_{u'}-\ell_u)=\ell_{s'}-\ell_s.
+\]
+The phase table makes \(2\mid h\) for `DECJZ(0)` and \(3\mid h\) for
+`DECJZ(1)`, so the divided difference is still a multiple of \(Q\).
+A rich zero family paired with the unique both-zero configuration supplies
+the zero-intercept equality in the nonzero phases. These are exactly the
+deterministic bisimulation clauses.
+
+Consequently a pair shared modulo \(6Q\) is bisimilar, every
+modulo-\(Q\) label class lies inside one behavioral class, and
+\[
+Q\ge\#(\text{bisimulation classes}),\qquad
+6Q\ge6\#(\text{bisimulation classes}).
+\]
+In the prior DEC notation \(\ell_s-\ell_{s'}=6kQ\), a nonzero target with
+\(A_i\nmid k\) ceases to share modulo \(6Q\) but remains congruent modulo
+\(Q\), so it remains bisimulation-matched. The apparent loss of a factor
+weakens literal residue equality, not behavioral equivalence. There is no
+DEC-routed exception.
+
+The evidence reconstructs the complete phase table in exact arithmetic,
+re-derives it independently by exact linear elimination with nothing
+hard-coded, checks 22,400 alleged target-type escapes with zero mismatch
+survivors, sweeps 75,005 genuinely table-compatible whole compilers with
+zero congruent non-bisimilar pairs, and realizes a bisimilar six-state
+division cascade as a non-vacuity control. The proof is stronger than the
+encoding-injectivity cascade: injectivity is not assumed.
+
+The hypothesis "step-exact on **every** configuration" is sharp, not a
+convenience. Confine a state to a reachable-orbit profile and its unused
+branches never enter the encoding's image, so the slopes that force the
+instruction type are no longer forced: a `DECJZ(i)` state whose counter
+\(i\) is never positive is an unconditional jump on that orbit and can share
+a residue class modulo \(6Q\) with a `HALT`, an `INC`, or the other
+`DECJZ` — the forced relation being only \(\ell_{z}=\ell_s\) on its zero
+target. Over the fifteen counter-status profiles per state, all six phases
+and all twenty ordered cross-type pairs, 6,126 of the 27,000 cases admit
+genuine cross-type sharing (a common class modulo \(6Q\) served by one
+rule), against none at all when both states are unrestricted.
+
+**The closure is exactly as wide as its grade.** With step-exactness demanded
+on every configuration the sharing axis is shut, and with the compiler probe
+the least modulus is exactly \(6b(P)\). One grade down — correctness only on
+the reachable set, the grade most published universality constructions
+actually use — the bound is **false**. Take state 0 = `DECJZ(0)` with
+nonzero target 0 and zero target 1, state 1 = `HALT`, so \(b(P)=2\); run it
+from \((0,x_0,0)\) for \(x_0\le4\); its six reachable configurations are
+compiled by \(E(s,x,y)=20+2^x3^y+\ell_s\), \(\ell=(0,-4)\), with the
+modulus-\(6\) table \(n\mapsto n/2+10\) on classes \(0,4\),
+\(n\mapsto n/3+10\) on class \(3\), and the identity on classes \(1,2,5\) —
+every rule integral and positive on its whole class. So \(m=6<12=6b(P)\).
+The same table breaks at \((0,0,1)\), off the reachable set: the compression
+exists precisely because the configurations that force the instruction-type
+distinction are absent. Exhaustively, over all two- and three-state programs
+at \(Q\in\{1,2\}\) — orbit-truncated programs and programs with an
+unreachable state both excluded — 3,897 such witnesses exist, 3,889 of them
+needing no degenerate zero-slope rule.
 
 All three fences name the same resource as the boundary's content: **branch
 selection that reads a single prime, and one residue per behaviourally distinct
 state.** The instance reads one prime and has one state; the family's known
-universality mechanisms need at least two primes and, so far as this discipline
-goes, one residue per state.
+universality mechanisms need at least two primes and, exactly in this discipline,
+one modulo-\(Q\) label per behavioral bisimulation class.
 
 ## Extension-axis card
 
@@ -198,7 +276,7 @@ class that placement opens, and the price.
 |---|---|---|---|---|
 | **M — branch modulus and completion** | Conway 1972 (rational-game denominators fix the period); Kaščák 1992 (modulus-396 universal one-state benchmark); the [[g2_divergence/L417_carry_four_gap_reduction/leads/complexity_transfer_ledger/_index\|L417/L566 complexity_transfer_ledger]] for placement discipline. Sub-axis **M2**: prime-power moduli = single-completion branch selection. | At the exact point, the odd-residue affine term. Conway's multiplicative compiler has no \(+1\) at all. In the offset compiler it dissolves into a table of target-label corrections plus baselines \((1-p)Q\) — an incidental coefficient \(+1\) there is not a distinguished Collatz carry. | Mixed-modulus residue arithmetic, CRT, rational games; on M2, \(p\)-adic dynamics and automata. | The toys compile at \(m=24,36\); at power-of-two state stride, \(m=24=3\cdot8\) and \(48=3\cdot16\), isolating 3 as the sole odd factor — spent exactly on the second counter's zero test. Fence 1′ prices the axis exactly inside the discipline: the modulus must carry one prime from each base beyond its valuation in \(Q\), so no prime-power modulus works and \(m\ge6\) with \(6\) forcing bases split across \(\{2,3\}\). Fence 2 shows the whole band \(2\le m<396\) is open, with the even part blocked from below by the instance. |
 | **B — additive constants** | Conway 1972 obtains unpredictability with every \(b_r=0\); the exact map has one \(b_{\rm odd}=+1\); the L417 costume table requires the defect's placement to stay visible. | Conway: nowhere — sign-site idle, and this is structural (every \(b_r=0\) by construction). Offset compiler: arbitrary signed label and baseline corrections on many branches. Exact map: one fixed \(+1\), consumed on every odd step. | Affine conjugacies, Diophantine congruences, finite-control compression. | On the four-state toy the multiplicative compiler costs modulus 770 where arbitrary offsets cost 24 — a toy axis price, not a universal-modulus comparison. Restricting the whole correction table to the exact singleton \(+1\) destroys the state-update invariant; no repair is known. **The offset tables' zero count of intercept-exactly-\(+1\) branches is a labelling artifact, not evidence of \(+1\)-idleness**: a machine whose `DECJZ` zero target is its source label plus one produces such branches immediately (checked). The structural \(+1\)-idleness claim rests on the multiplicative compiler alone. |
-| **S — state and register coupling** | Conway encodes control as an exponent coordinate; Kaščák shows one state already suffices at the benchmark. | An external finite state merely relocates the \(+1\) to a selected transition; the offset compiler folds the state into \(n\bmod Q\), but its corrections still carry control. | Minsky machines, FRACTRAN, finite-control transducers. | Extra named states are not where the power lives — they arithmetize. The price is paid instead in residue labels, state primes, or additive corrections, so a multi-state simulation alone supplies no family-to-instance bridge. Inside the offset discipline the labels must be distinct, so \(Q\ge q\) and \(m=6Q\ge6q\). Lifting that confinement — letting distinct states share a residue class through congruent labels — is the only way \(6q\) could fall, and Fence 3 mostly closes it: the intercept relations propagate the congruence forward along `INC` and `ZERO` edges without loss, so sharing needs type-matched forward orbits and therefore never beats bisimulation reduction. `DEC` edges weaken the propagation by a factor \(A_i\) per decrement; that case is the one open sub-396 lead on this route. |
+| **S — state and register coupling** | Conway encodes control as an exponent coordinate; Kaščák shows one state already suffices at the benchmark. | An external finite state merely relocates the \(+1\) to a selected transition; the offset compiler folds the state into \(n\bmod Q\), but its corrections still carry control. | Minsky machines, FRACTRAN, finite-control transducers. | Extra named states are not where the power lives — they arithmetize. The price is paid instead in residue labels, state primes, or additive corrections, so a multi-state simulation alone supplies no family-to-instance bridge. Inside the offset discipline the labels must be distinct, so \(Q\ge q\) and \(m=6Q\ge6q\). Allowing labels outside \([0,Q)\) does not lower the behavioral price: cross-status residue overlap makes congruence modulo \(Q\) itself a bisimulation. Hence \(Q\) is at least the number of behavioral bisimulation classes and \(m=6Q\) is at least six times that number, with no DEC-edge exception. The six-state division-cascade control shows that literal residue sharing can occur, but only between bisimilar copies. |
 | **D — branching geometry** | GCFs branch on congruences; Koiran--Cosnard--Garzon 1994 make 2-D piecewise-affine reachability undecidable while the general 1-D interval problem stays open; De Mol 2008/2009 locate tag simulation and the small-system frontier; [[models_computation/L17_tag_system_equivalence/_index\|L17]]--[[models_computation/L19_immortal_tag_configurations/_index\|L19]] carry the in-tree tag costume; Stérin--Woods give string presentations of the instance. | Congruence costume: an affine branch constant. Interval costume: an interval-selected translation. Word costume: the carry, output, or extra production symbols. A construction that forgets the marked translation is sign-blind. | CRT and rational games; polyhedral reachability; rewriting, automata, transducers. | Changing geometry is not a reduction. It earns ground only with an effective simulation back to the exact parity branches where the marked \(+1\) is actually read. |
 | **E — encoding discipline** | Conway gives a computation embedding through rational games; the probe here gives a direct step identity for a program-specific affine GCF; L17 distinguishes native from bridged clocks. | At step-exact grade the branch formula names every use of an additive correction. At orbit or reachability grade the \(+1\) may hide inside a synchronization section, which must then be named and checked. | Bisimulation and invariant proofs, compiler correctness, reachability reductions. | Boundary statements must carry their grade. The probe is step-exact but only for the enlarged affine class; family-level undecidability may use the weaker grade and cannot be silently upgraded. |
 | **F — definability fence** | [[models_computation/L274_per_r_buchi_definability/_index\|L274]]: fixed-length realized-word registers are existentially definable in base-2 Büchi arithmetic; [[models_computation/L275_per_r_decider_artifact/_index\|L275]] is the tier-0 finite decider. Dhiman--Pandey (arXiv:2602.06066v2) prove unparameterized reachability for \(T_{q,d}\) (\(q,d\) odd, \(q+d\) a power of two, so \(T_{3,1}\) included) is not definable in \(\langle\mathbb N,+,V_q\rangle\) — base \(q\), not base 2 — by Cobham's theorem, with no universality embedding. | In L274 the sign sits in the suffix congruence tower; in Dhiman--Pandey the fixed \(+d\) helps isolate the halving cycle that extracts powers of two. Neither turns the \(+1\) into a program register. | Büchi arithmetic, automatic structures, Cobham-type nonrecognizability. | Per-length automaticity does not give uniform reachability, and nondefinability is not universality. This fence keeps either side from being mislabelled as the programmable boundary. |
@@ -218,6 +296,12 @@ Concretely it must supply:
 4. a **sign-consuming clause** — the transition at which the odd-branch \(+1\) is
    indispensable. A construction whose proof still works with every \(b_r=0\), or
    after replacing \(+1\) by the \(-1\) twin, has not crossed the bridge.
+   The previously priced DEC-sharing collision equation
+   \(Q(2^x3^y-2^{x'}3^{y'})=km\) would read the integrality coordinate of the
+   same \(2\)-versus-\(3\) datum as \(\Delta=2^A-3^K\), but Fence 3's complete
+   phase table closes state sharing before that global equation is reached; the
+   closure therefore consumes no sign of \(\Delta\) and supplies no
+   family-to-instance transfer.
 
 Conway spends freely chosen denominator primes and residue branches; the offset
 compiler spends an odd counter prime, \(Q\) state labels, and an arbitrary table
@@ -264,6 +348,37 @@ exactly when a compatible universal two-counter machine has at most 65 states
 compile richer instructions without expanding them into elementary states. That
 is a sharp obligation inside this compiler, not a lower bound for all GCF
 constructions.
+
+**The bound is attained: the least modulus is exactly \(6b(P)\).** Fence 3
+gives \(Q\ge b(P)\) for every step-exact separable offset compiler of \(P\),
+where \(b(P)\) counts the classes of \(P\)'s coarsest bisimulation. The probe
+above supplies the other direction. Apply it to \(P\)'s bisimulation quotient
+\(\bar P\), which has \(b(P)\) states, at the minimal stride \(Q=b(P)\), and
+label each state of \(P\) by its class, \(\ell_s:=\operatorname{class}(s)\).
+Bisimilar states have class-equal targets, so the generated table satisfies
+\(g(E(s,x,y))=E(\operatorname{step}_P(s,x,y))\) for \(P\) itself, not merely
+for \(\bar P\). Hence, over the discipline's coupled parameters (stride
+\(Q\), branch modulus \(6Q\)),
+\[
+\min\{\,6Q : \text{a step-exact separable offset GCF at stride } Q
+\text{ simulates } P\,\}=6\,b(P).
+\]
+The attaining compiler *uses* label sharing — the states of one bisimulation
+class occupy one residue — so the two halves of the sharing axis close
+against each other: sharing is possible, and possible exactly up to
+bisimulation, never past it. Inside this discipline the modulus question for
+universality therefore reduces to a state-minimisation question: the least
+modulus of a step-exact offset compiler for a universal two-counter machine
+is \(6\min\{b(P):P\text{ universal}\}\), and the 65-state threshold above
+sharpens to a 65-**class** threshold — this route beats 396 exactly when a
+compatible universal two-counter machine with at most 65 bisimulation
+classes exists (66 ties). No value for that minimum is claimed here, and no
+comparison to Kaščák's 396 follows — that record is for an unrestricted GCF
+construction and this discipline's floor is not known to be comparable to
+it. The exhaustive check (all 169 two-state and all 15,625 three-state
+programs compile at \(Q=b(P)\), labels equal to the bisimulation class) is
+computational evidence for \(q\le3\); the argument above is the general
+statement and is a candidate proof.
 
 ## Anchors
 
