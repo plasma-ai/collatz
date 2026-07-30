@@ -57,11 +57,36 @@
   - `math/wall/wallb/connector/L402_am3_arrival_lock/` — `_index.md` and
     its evidence card/code. This missing context root was separately
     extracted by `git archive` from the same pin before it was read.
+- **Repository-rooted frozen paths read for Lot 2:**
+  - `math/g2_divergence/L566_carry_four_gap_reduction/` — `_index.md`,
+    `evidence/_index.md`, `evidence/main.py`, all four `doors/*/_index.md`,
+    all three `leads/*/_index.md`, and
+    `routes/rung_quantifier_lemma/` with its evidence tree;
+  - carrier and consumed cards
+    `math/g2_divergence/L396_carry_deep_sat_reduction/_index.md`,
+    `math/g2_divergence/L540_carry_window_trilemma/_index.md` through
+    `L545_kernel_exact_aggregate_and_pricing/_index.md`, and
+    `math/g2_divergence/L548_pointwise_strata_floor_repair/_index.md`;
+  - batch targets `math/g2_divergence/L567_deep_funnel_identification/` and
+    `math/g2_divergence/L568_coset_minimum_reduction/`;
+  - `math/g2_divergence/div/L325_divclose_equivalence_package/`,
+    `math/g2_divergence/div/L343_dwell_cap_theorem/`, and
+    `math/wall/wallb/connector/L402_am3_arrival_lock/`.
+- **Repository-rooted frozen paths read for the conditional sixth item:**
+  - `math/g2_divergence/div/L581_supercritical_count_escape/` — `_index.md`,
+    `_proof.md`, and the complete
+    `routes/band_form_escape/` card/evidence tree;
+  - dependency cards
+    `math/g2_divergence/div/L325_divclose_equivalence_package/_index.md`
+    and
+    `math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md`.
 - **Frozen support tree read by evidence:** `tools/`, archived separately
   from the same pin and injected through `PYTHONPATH`; no editable install
   supplied corpus code to a frozen evidence run.
-- **Other frozen lot root, not yet adjudicated:** the L566 root named in the
-  frozen-artifact block of `NODE.md`.
+- **Batch status:** all five frozen lots now carry filed verdicts. L568 and
+  L567 were checked before L566, so L566's substantive batch-internal uses
+  can be graded cited-before-citing without a cycle. The budget-gated
+  conditional L581 route pass was also executed and is filed below.
 
 ## Lot 1 (L565) — restatement
 
@@ -265,27 +290,212 @@ different, weaker text. That is not the frozen claim.
 
 ## Lot 2 (L566) — restatement
 
-PENDING.
+In the shortcut-\(T\) convention on positive pairwise-distinct orbits, L566
+claims a complete target-map reduction for the CARRY face. The tautological
+first split is whether the orbit-depth sequence is bounded by some \(D\) or
+unbounded. On the bounded SAT branch, the claim imports forced ramp/deep-entry
+structure, Kummer-gauge Cesàro saturation, a thin-versus-DRS occupancy split,
+a four-triplings DFA obstruction, and several method no-gos; it says the
+remaining SAT work is *exactly* the Cesàro-to-positive-density gap, the
+G2/SEAM gap, and price(DRS). On the unbounded DEEP branch, it imports
+depth–mantissa expulsion, canonical 3-adic arrivals, a density/complexity
+inequality, and aggregate-method pricing; it says the remaining work is
+*exactly one* windowed coset-coherence inequality, named through L567 and L568.
+
+It therefore asserts that kill(CARRY) reduces to exactly four gaps and that
+every other known instrument class is closed. Its design-law consequence says
+that any SAT-side kill must consume the \(v_2(x+1)\) toll distributionally and
+any DEEP-side kill must read the \(x2\)-\(x3\) coset datum. The rider then
+limits the only tier-1 coset identity: L548 reaches a power-of-three conductor
+on \(f=1\), not L568's S-unit family, and no transport or index-3 descent is
+filed.
+
+The same frozen card marks this exact composition `status: proved`, while
+stating that its branch bookkeeping has had no adversarial pass, L396's
+forced-structure legs remain owed, and source certificates do not transfer
+without re-verification.
 
 ## Lot 2 (L566) — checklist
 
-PENDING.
+Canonical modes:
+
+1. **“Almost all” quietly upgraded to “all” — not applicable literally.**
+   No almost-everywhere theorem is quoted as universal. The nearby
+   finite-to-universal canonical-tail problem is handled under finite
+   verification and uniformity below.
+2. **Induction presupposing termination — not applicable.** The bounded versus
+   unbounded depth split uses excluded middle on an integer sequence, not
+   Collatz termination.
+3. **Probabilistic or averaging heuristic presented as proof — fails at the
+   exhaustiveness step.** A Cesàro constraint, an entropy price, and aggregate
+   Fourier/moment barriers can fence named methods. They do not prove that the
+   listed gaps exhaust all mathematical routes. The frozen claim supplies no
+   entailment from those prices to “Residual exactly” or the universal
+   design-law “must.”
+4. **Circular use of a Collatz-equivalent statement — not applicable.** L566
+   is explicitly a target map and does not claim to kill any of its four open
+   gaps.
+5. **Exceptional sets dropped from density arguments — no separate failure
+   found.** L543's pinned-demand statement retains an at-most-one sporadic
+   realizer, and L566 does not convert that ceiling to zero. The adverse
+   verdict does not rely on discarding this exception.
+6. **2-adic conjugacy misuse — fails on the DEEP identification.** The
+   2-adic depth–mantissa schedule, 3-adic canonical-arrival class, and
+   offset-windowed S-unit coset family are not joined by a proved map. L566's
+   own rider says the L548-to-L568 weld is naming only.
+7. **Finite verification cited beyond base-case coverage — fails.** L402's
+   in-tree leg checks only word determination on bounded starts/lengths, while
+   its canonicalization, 100%-tail, and typing clauses are adopted at source
+   standing. L566 consumes the universal canonical coherence. L568's finite
+   rungs likewise cannot warrant the recursive-family clause that L566 needs.
+8. **Relaxed or averaged convergence standing in for an actual orbit — not
+   applicable as a convergence conclusion.** The claim leaves the SAT gaps
+   open rather than concluding convergence from the Cesàro bound. Its misuse
+   is exhaustiveness and warrant, not an averaged convergence theorem.
+
+Named patterns:
+
+1. **Model-class transport instead of entailment — fails.** The DEEP witnesses
+   are mechanisms aimed at analogous pointwise objects. L567 and L568 do not
+   supply the bidirectional identity needed to replace the DEEP branch by one
+   coset inequality; the rider explicitly records the missing bridge.
+2. **Uniformity over an infinite family from finitely many instances —
+   fails.** The source-estate window counts and finite ladder rungs do not give
+   a conductor-uniform canonicalization or recursive transport theorem.
+3. **Consequence sentences are claim surfaces — fails.** “Residual exactly,”
+   “every other known instrument class closed,” and both design-law “must”
+   clauses are stronger than the imported theorem fragments. Calling the page
+   a target map does not remove those sentences from the claim surface.
+4. **Sequence quantifiers carry inventory bounds — fails.** The unbounded-depth
+   branch is not equipped with an inventory map taking every orbit-depth event
+   to an admissible offset, rung, sign, and S-unit conductor. Without that map,
+   a per-schedule or per-rung fact cannot classify the whole DEEP tail.
+5. **Reproducibility notes are claims — fails.** The frozen author leg checks
+   four facts: six relocation cards exist at tier 0, the deficit is positive,
+   and its seven-place decimal is correct. Its own docstring calls
+   \(h_\infty\) and the complexity slope named hypotheses. It does not
+   reproduce the forced structure, Cesàro theorem, occupancy dichotomy,
+   canonical tail, kernel theorem, pricing closure, or four-gap composition.
+6. **Verdict words spelled in full — not applicable to the frozen theorem.**
+   This lot's outcome is written in full in its verdict section.
+7. **Certified-bracket functions fail loudly — not applicable.** No
+   cap-limited numerical enclosure is used to support the adverse finding.
+   The independent log enclosure is a fixed exact rational series with an
+   explicit remainder.
+8. **A harness leg with no failing input is decoration — does not fail for the
+   arithmetic leg itself.** The author leg would fail if either power
+   comparison were reversed. It is nevertheless radically incomplete for the
+   theorem surface. The independent leg detects removal of L396's owed-pass
+   admissions in its negative control.
+
+Under the pointed-elsewhere disciplines, no orbit-ensemble significance test
+is used, so dedupe-before-testing is not implicated. The
+evidence-tests-its-own-clauses rule fails: almost all of the exact-reduction
+surface has no leg that would go red if it were false.
 
 ## Lot 2 (L566) — weakest steps
 
-PENDING.
+1. **The depth split is valid but carries no forced structure.** For the
+   positive-integer depth sequence \((d_i)\), exactly one of
+   \(\sup_i d_i<\infty\) and \(\sup_i d_i=\infty\) holds. This proves only the
+   SAT/DEEP case distinction. Ramp density, a deep-entry floor, or a discounted
+   telescope require separate arguments. L396 says those F1/F2 arguments never
+   received a fresh pass and remain an open door; the logical dichotomy cannot
+   supply them.
+2. **The elementary quantitative displays survive, but not their dynamical
+   imports.** For \(a\ge2\),
+   \(5a^3\ge20a>3a+3\), hence
+   \(3/(5a^3)<1/(a+1)\), with the comparison reversed at \(a=1\).
+   Independently, an exact-rational atanh-series enclosure gives
+   \(1.5849625\le\log_2 3<1.5849626\), so the displayed deficit truncation is
+   correct. Neither scalar inequality defines or proves L544's absent
+   \(p_w,y^*,\lambda,(R1)\)–\((R5)\), and neither entails a DEEP
+   classification.
+3. **The rider obstruction is valid and blocks, rather than supplies, the
+   weld.** If \(3^{2k}=|2^A-3^K|\) with \(k\ge1\), reduction modulo \(3\)
+   forces \(K=0\); then \(2^A-1=3^{2k}\), contradicted modulo \(8\) for
+   \(A\ge3\), with smaller \(A\) immediate. Also
+   \(\operatorname{ord}_{3^{2k}}(2)=2\cdot3^{2k-1}\), so cubing gives
+   \([\langle2\rangle:\langle8\rangle]=3\). The fresh shared-rider rerun
+   confirmed the index at five moduli and the exact 125-byte L566/L567
+   sentence. These facts prove that an additional transport/descent is needed;
+   they do not identify L548's conductor family with L568's.
 
 ## Lot 2 (L566) — strongest attack
 
-PENDING.
+The strongest attack is the frozen-line warrant comparison preserved in
+`tmp/execute/l566_statement_warrant_attack.txt` and made executable by
+`harness/l566/verify_l566.py`.
+
+L566 asserts forced F1/F2 structure, exact SAT and DEEP residual lists, closure
+of every other known instrument class, and a universal design law. Its declared
+inputs say, in their own standing prose:
+
+- L396's F1/F2 arguments “were never given a fresh independent pass”;
+- L402's canonicalization/typing clauses are adopted from the source and “not
+  warranted here”;
+- L540's entropy construction and pin-ceiling proof live outside the tree;
+- L541's Cesàro and saturation-language warrants live outside the tree;
+- L542's universal occupancy theorem and DRS dichotomy live outside the tree;
+- L544 does not define \(p_w,y^*,\lambda,(R1)\)–\((R5)\) and does not transfer
+  their proof;
+- L545 does not define its kernel/counting objects and says its warrant lives
+  outside the tree;
+- L567 says the identity weld to L568 does not exist; and
+- L568 says the windowed minimum bound itself is missing.
+
+Thus the issue is not merely that the inputs have low grades: the target
+composition consumes exactly the clauses their cards identify as unwarranted.
+The author evidence confirms only four metadata/arithmetic checks and expressly
+declines the mathematical clauses.
+
+The independent harness imports no author code. It parses the full frozen
+dependency/door inventory, requires the missing-warrant admissions, checks all
+four doors open, re-encloses \(\log_2 3\) with exact rational series rather
+than giant powers, and gives an integer monotonicity certificate for the
+density inequality. It printed five PASS groups and `FINDING CONFIRMED`; its
+negative control removed L396's two admissions and was detected. The valid
+arithmetic therefore sharpens the attack: the numerical displays are not the
+failure; the absent load-bearing theorems are.
 
 ## Lot 2 (L566) — dependency check
 
-PENDING.
+At verdict filing I read the live parent ledger by
+`git show main.collatz.g2p:math/lemmas.md`; the saved snapshot is
+`tmp/execute/live_ledger_at_l566_verdict.md`. The parent resolved to
+`c194372133602612a412d3101d74840c0a661b7d`, and the ledger SHA-256 was
+`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+
+- L325 and L343 are proved, tier 1, with no stale mark. L325 supplies the map
+  and face vocabulary. L343 is the tier-1 read-first root and appears here as
+  the object of a non-transfer fence, not as a disputed theorem import.
+- L548 is proved, tier 1, with no stale mark. Its actual scope is the
+  \(f=1\), power-of-three-conductor identity, and it supplies no S-unit weld.
+- L396, L402, and L540–L545 are all proved, tier 0, with no stale mark. L566
+  substantively consumes their F1/F2 structure, canonical tail, entropy and
+  pin-ceiling no-gos, Cesàro theorem, occupancy/DRS split, depth–mantissa
+  expulsion, complexity/Baker fences, and aggregate pricing. Contract (e)
+  therefore fails several times independently.
+- L567 and L568 are tier 0 in the live ledger and were checked before L566 in
+  this batch. Both received adverse verdicts above. If they are read only as
+  names for open targets, they are exempt from (e), but the earlier tier-0
+  substantive dependencies still fail it. If their identity and recursive
+  family are premises of “residual exactly ONE,” the batch-internal rule fails
+  too. The dual reading has the same outcome and no citation cycle.
+- L416–L419 are refuted tier-0 predecessor terrain. The frozen L566 card does
+  not declare them as premises, so no extra failure is charged merely from
+  lineage; its near-identical predecessor L417 cannot provide missing warrant.
+  No corpus ledger row L401 exists, consistent with L566's quarantine rider.
 
 ## Lot 2 (L566) — verdict
 
-PENDING.
+**refuted-as-stated.** The exact four-gap reduction consumes multiple
+load-bearing clauses that their own cards label external-warrant, undefined,
+or still awaiting a fresh pass. The DEEP one-object bridge additionally fails
+inside this batch, while the rider arithmetic proves why the available tier-1
+identity does not repair it. The valid depth dichotomy and scalar inequalities
+cannot entail the branch exhaustiveness or universal design law. This report
+earns and asserts no tier.
 
 ## Lot 3 (L567) — restatement
 
@@ -869,6 +1079,117 @@ D3/pd leg, so it is not by itself whole-statement evidence; the disjoint
 verifier harness supplies that missing attack surface but remains a
 commissioner-adoption decision. This report earns and asserts no tier.
 
+## Conditional sixth item (L581 route band_form_escape)
+
+**Gate and pose.** After the five lot outcomes were filed,
+`fractal node cost remaining` printed `$179.4473` and
+`fractal node time remaining` printed `6262s`, so both the commission's
+\(\$40\) gate and the plan's 45-minute prudence gate passed. The frozen route
+is executable as posed: it asks for an independent fresh-context attack on
+the four-step band-form derivation. The audited route-card SHA-256 is
+`32b61510016973669e337c63da8f71978f1f1fdef41afeab1f97834632ac3818`.
+
+The candidate fixes a shortcut-orbit tail and \(W\), writes
+
+\[
+A(N)=3^{O(N)}/2^N,\qquad
+T_W=\{N\ge1:A(N)\le2^W\},
+\]
+
+and puts
+
+\[
+B_W=T_{W+1}\setminus T_W
+ =\{N:2^W<A(N)\le2^{W+1}\},\qquad
+J=\{j\ge0:w_j=1,\ A(j)\le2^W\}.
+\]
+
+It claims that a non-eventually-periodic positive orbit with \(T_W\)
+infinite has \(B_W\) infinite and, in the full limit through \(B_W\),
+
+\[
+\nu(N)\ge |J\cap[0,N)|\longrightarrow\infty,\qquad
+S(N)>\nu(N)/3\longrightarrow\infty.
+\]
+
+**Fresh derivation.** The route's proof survives re-derivation.
+
+1. L325(a) makes the orbit values pairwise distinct, so L326(iii) applies
+   to the odd points. For every \(p\ge2\), it gives some \(q_p<p\) with
+   \[
+   R_{q_p}\ge
+   \frac{3p-5}{x_0(10/9)e^{1/3}(3p-2)^{1/9}}.
+   \]
+   Since \(3p-5\ge p/2\) and \(3p-2\le3p\), the lower bound is a fixed
+   positive constant times at least \(p^{8/9}\); hence the odd-point
+   ratios are unbounded. If \(t_0\) is the first odd point after the tail
+   origin and \(d=t_0-r\), the exact clock identity is
+   \[
+   A_r(d+e_p)=A_r(d)\frac{3^p}{2^{e_p}}=A_r(d)R_p.
+   \]
+   The fixed factor is positive, so \(\limsup_N A_r(N)=\infty\).
+2. A positive orbit cannot have an all-even tail. From every \(N\in T_W\),
+   the next odd-step index \(j\ge N\) is reached only through even halvings,
+   so \(A(j)\le A(N)\le2^W\). Because the infinite set \(T_W\) is
+   unbounded, this proves \(J\) infinite.
+3. Given any \(M\), choose \(N_1>M\) with
+   \(A(N_1)>2^{W+1}\), then a later \(N_2\in T_W\). At the last
+   \(t<N_2\) above \(2^{W+1}\), the next step cannot be odd, since that
+   multiplies \(A\) by \(3/2\). It is even and therefore lands at
+   \[
+   2^W<A(t+1)=A(t)/2\le2^{W+1}.
+   \]
+   Thus \(B_W\) has an element later than every \(M\). This arbitrary-\(M\)
+   form rules out a hidden assumption that separately chosen passages are
+   disjoint.
+4. At \(N\in B_W\), each \(j\in J\cap[0,N)\) obeys
+   \(A(j)\le2^W<A(N)\), hence is counted by \(\nu(N)\). The monotone prefix
+   count of the infinite set \(J\) tends to infinity along every unbounded
+   band sequence. Every one of the \(\nu(N)\) defining summands of \(S(N)\)
+   is \(A(N)/(3A(j))>1/3\), giving the asserted full-limit escape.
+
+**Strongest attacks.** The tail-shift/off-by-one, arbitrary-\(M\) quantifier,
+band-endpoint, and hypothesis-deletion attacks all failed to break the
+argument. Two controls show its hypotheses have teeth: deleting
+non-eventual-periodicity admits \((10)^\infty\), whose \(T_0\) is cofinite
+but whose factor-two increment band is only \(\{1,3\}\); narrowing the band
+to half a bit admits the exact jump \(3/2\mapsto3/4\), which skips
+\((1,\sqrt2]\).
+
+The empty-count boundary is the only wording pin found. If an early band
+time has \(\nu(N)=0\), then \(S(N)=0\), so strict \(S(N)>\nu(N)/3\) is false
+there. Since \(|J\cap[0,N)|\to\infty\), \(\nu(N)>0\) at every sufficiently
+late band time. Thus this is not a counterexample to the card's explicitly
+full-limit assertion, but any minted statement should say “for all
+sufficiently late \(N\in B_W\)” (or “whenever \(\nu(N)>0\)”).
+
+**Recomputation.** The frozen author probe, rerun with explicit bounds and
+the node's pinned Python, printed all five checks and both mutation controls
+PASS over 16,384 words, 688,128 endpoints, 57,729 band endpoints, and
+15,945 crossings; its failures list is empty. That finite result is not
+used as a global proof.
+
+The structurally disjoint verifier is
+`harness/l581_route/verify_band_form.py`, with the complete audit in
+`harness/l581_route/README.md`. It iterates actual integer shortcut orbits
+rather than abstract bit-mask words and regenerates odd returns using
+Syracuse valuations. Over seeds \(1\) through \(1023\), tail offsets
+\(0\) through \(8\), 112 audited steps, 128 lookahead steps, and
+\(W\in[-4,4]\), it printed 519,912 bridge checks, 8,183,092
+tame-to-next-odd checks, 112,813 downward exits, 65,050 completed
+high-to-tame passages, 259,387 band endpoints, and 2,289,971
+supercritical terms, then PASS. The half-bit negative control printed the
+expected detection. All comparisons use integers or `Fraction`; no float
+or random decision enters.
+
+A filing-time read of the parent ledger at commit
+`c194372133602612a412d3101d74840c0a661b7d` records L325 and L326 proved
+without stale marks; the saved ledger SHA-256 is
+`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+No refuting mathematical defect was found. The product is the independent
+pass plus the explicit empty-count wording pin; minting remains outside this
+node's write surface.
+
 ## Independence
 
 1. **Committed-clean/no-merge PREPARE result.** `git status` showed no tracked
@@ -912,6 +1233,26 @@ commissioner-adoption decision. This report earns and asserts no tier.
    `fractal radio subs` printed an empty table, and inbox metadata printed
    zero messages; there are no second-pass UUIDs to log and no body was
    opened.
+8. **Third PREPARE and L566-filing isolation pass.** PREPARE read a
+   committed-clean worktree before its own plan/memory writes, no `MERGE_HEAD`,
+   and no merge commits in `main.collatz.g2p..HEAD`. The merge base again
+   printed
+   `dc7eab8c759a9aad567565a1301e03056373abae`, byte-identical to the first
+   record; both the seed pin and artifact pin resolved. EXECUTE freshly ran
+   `git archive` on 13 named L566/dependency/tool paths, then three named batch
+   support paths, into `tmp/execute/frozen`; the frozen L566 `_index.md`
+   SHA-256 is
+   `c61d10bc06e14163456923eb82a779b34033137fdee1e68cc70fe7a1f32f7ed6`.
+   At L566 verdict filing, inbox metadata again printed `[]` (zero UUIDs,
+   no body opened), subscriptions printed `[]`, the merge base and pin
+   reprinted the frozen hash, merge-commit count printed 0, and `MERGE_HEAD`
+   printed `NONE`.
+9. **Conditional-item filing isolation pass.** Subscriptions and inbox
+   metadata again printed `[]` and `[]`; there are no additional UUIDs and
+   no body was opened. The merge base and artifact pin both printed
+   `dc7eab8c759a9aad567565a1301e03056373abae`, the merge-commit count was
+   zero, and `MERGE_HEAD` was absent. The parent-ledger read was read-only
+   and byte-identical to the L566-filing snapshot.
 
 ## Harness index
 
@@ -982,3 +1323,41 @@ commissioner-adoption decision. This report earns and asserts no tier.
   `--negative-control`. It adds one to the predicted valuation at
   \((x,x')=(1,3)\), printed the resulting \(1\ne2\) detection, and exited 0
   because detection is the expected control result.
+- **Independent L566 warrant/arithmetic attack:**
+  `harness/l566/verify_l566.py`. Exact rerun:
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python .fractal/main.collatz.g2p.verify_g2p_pool2/harness/l566/verify_l566.py --root .fractal/main.collatz.g2p.verify_g2p_pool2/tmp/execute/frozen`.
+  It printed the four-door match, ten declared tier-0 dependencies, the
+  missing-warrant inventory, an exact-rational series enclosure of
+  \(\log_2 3\), the all-\(a\) density certificate, and
+  `FINDING CONFIRMED`; exit 0. It imports no author code and uses only text
+  parsing, integers, and `Fraction`.
+- **L566 negative control:** rerun that command with `--negative-control`.
+  It removes L396's two owed-pass admissions in memory, prints both missing
+  carriers, and exits 0 because detection is the expected control result.
+- **Frozen L566 author evidence:** set
+  `NODE_DIR="$(pwd)/.fractal/main.collatz.g2p.verify_g2p_pool2"`,
+  `FROZEN="$NODE_DIR/tmp/execute/frozen"`, and run
+  `PYTHONPATH="$FROZEN/tools" "$NODE_DIR/tmp/venv/bin/python" "$FROZEN/math/g2_divergence/L566_carry_four_gap_reduction/evidence/main.py"`.
+  It printed four passing relocation/arithmetic checks and exited 0; its
+  docstring explicitly excludes the quoted mathematical clauses.
+- **Frozen L566 route-context evidence:** with the same variables, run
+  `PYTHONPATH="$FROZEN/tools" "$NODE_DIR/tmp/venv/bin/python" "$FROZEN/math/g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence/main.py" --quick --output "$NODE_DIR/tmp/execute/l566_route_quick.json"`.
+  It printed 44 passing checks and exited 0. This is route context, not
+  evidence for the frozen claim's four-gap exhaustiveness.
+- **Independent L581 band-route pass:**
+  `harness/l581_route/verify_band_form.py`, with its proof and audit in
+  `harness/l581_route/README.md`. Exact rerun:
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python .fractal/main.collatz.g2p.verify_g2p_pool2/harness/l581_route/verify_band_form.py --root .fractal/main.collatz.g2p.verify_g2p_pool2/tmp/execute/frozen --max-seed 1023 --steps 112 --max-tail 8 --lookahead 128 --W-min -4 --W-max 4`.
+  It printed five PASS groups and the exact counts stated in the conditional
+  section; exit 0. It imports no author code and uses only direct integer
+  orbit iteration, Syracuse valuations, text hashes, and `Fraction`.
+- **L581 band-route negative control:** rerun the same script with
+  `--max-seed 1 --steps 8 --max-tail 0 --lookahead 16 --W-min 0 --W-max 0
+  --negative-control`. It printed the detected half-bit jump
+  \(3/2\mapsto3/4\) and exited 0 because detection is the expected result.
+- **Frozen L581 band-route author probe:** set
+  `NODE_DIR="$(pwd)/.fractal/main.collatz.g2p.verify_g2p_pool2"`,
+  `ROUTE="$NODE_DIR/tmp/execute/frozen/math/g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape"`,
+  and run
+  `"$NODE_DIR/tmp/venv/bin/python" "$ROUTE/evidence/probe.py" --word-length 14 --W-max 2 --periodic-length 256 --output "$NODE_DIR/tmp/execute/l581_band_author_results.json"`.
+  It printed all five checks and both mutation controls PASS and exited 0.

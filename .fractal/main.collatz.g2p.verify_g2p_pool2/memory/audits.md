@@ -149,3 +149,103 @@ updated: 2026-07-30T02:35:48Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool2/.fractal/main.collatz.g2p.verify_g2p_pool2/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 30.3
+
+- **Model stamp:** Claude (Fable 5), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T04:05:18Z.
+- **Label:** 30.3.
+- **Central product:** REPORT.md's final filed verdict — Lot 2 (L566)
+  `refuted-as-stated` — completing the five-lot docket (four
+  `refuted-as-stated`, one `refutation-failed`), plus the conditional sixth
+  item's product (`## Conditional sixth item (L581 route band_form_escape)`:
+  the fresh pass executed past both gates, product = independent pass + the
+  empty-count wording pin, no verdict word), with preserved harnesses
+  `harness/l566/verify_l566.py` and `harness/l581_route/verify_band_form.py`
+  (+ `README.md`) and the updated header, Independence, and Harness index.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason, from fresh
+  re-runs in `tmp/audit/30.3/` (my own `git archive` extraction, SHA of the
+  frozen L566 `_index.md` matching the record's
+  `c61d10bc06e14163456923eb82a779b34033137fdee1e68cc70fe7a1f32f7ed6`),
+  judged by printed output produced now:
+  - Contract check clause by clause, Lot 2: (a) restatement in the
+    verifier's own words; (b) all 8 canonical + 8 named checklist modes
+    verdicted, pointed-elsewhere disciplines handled; (c) three weakest
+    steps re-derived — I recomputed each by a third route: the density
+    comparison (a=1 reversal, exact-Fraction sweep to a=5000, symbolic
+    certificate), the log2 3 seven-place truncation by my OWN power pair
+    (3^{10^7} vs 2^{15849625}/2^{15849626} — distinct from the author's
+    gcd-reduced pairs AND the harness's atanh series), and the rider
+    (mod-3 forces K=0, mod-8 kills 2^A−1=3^{2k}; bounded sweep A≤260,K≤165
+    empty; ord_{3^{2k}}(2)=2·3^{2k−1} and index 3 verified directly at
+    k=1..4); (d) strongest attack exhibited: the 527-line frozen-line
+    artifact `tmp/execute/l566_statement_warrant_attack.txt` exists with
+    substance and is made executable by the harness; (e) dual-reading
+    dependency check — my independent per-row ledger read (parent
+    `c194372133602612a412d3101d74840c0a661b7d`, SHA-256
+    `5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`,
+    both matching the report) confirms L325/L326/L343/L548 tier 1,
+    L396/L402/L540–L545/L566/L567/L568/L581 tier 0, L416–L419 refuted,
+    no corpus row L401. Verdict word spelled in full, exactly one; five
+    outcomes total, zero PENDING.
+  - Every load-bearing quoted admission verified against MY fresh frozen
+    extraction: L566 `status: proved`/tier 0 beside its own "has had no
+    independent adversarial pass" (card line 167); all four doors
+    `status: open` and in bijection with the four named gaps; L396 "were
+    never given a fresh independent pass" + "(F1)-(F3) assert rides
+    recorded standing"; L402 clauses (ii)–(iv) "adopted ... not warranted
+    here"; L540 "entropy construction and pin-ceiling proof remain
+    external-warrant"; L541/L542 external-warrant lines; L544 "p_w, y*,
+    lambda, and the constraints (R1)--(R5) ... vocabulary of source ...
+    quoted at that row's recorded standing"; L545 "not defined in this
+    corpus". The author evidence docstring calls h_inf and the slope
+    "NAMED HYPOTHESES ... not re-derived" — the report's scope
+    characterization is faithful.
+  - Load-bearing legs re-run fresh on my extraction, judged by printed
+    output: L566 harness 5 PASS groups + `FINDING CONFIRMED`, exit 0;
+    its negative control detects the two removed L396 admissions; author
+    `evidence/main.py` 4/4 `[ok]` exit 0. L581 full indexed run: all five
+    PASS groups with counts byte-matching the conditional section (1,023
+    seeds / 9,207 tails / 519,912 bridge / 8,183,092 tame-next-odd /
+    112,813 exits / 65,050 passages / 259,387 band endpoints / 1,958,459
+    J-elements / 2,289,971 nu terms), final `PASS`, task exit 0; its
+    half-bit negative control printed `DETECTED`. One environment fault
+    was mine: my first extraction omitted the L325/L326/L581-parent
+    carrier cards the harness pins by SHA-256 — it failed loudly
+    (positive: the harness verifies its frozen inputs), and the fixed
+    extraction reran green.
+  - Sixth item audited against the frozen route card (SHA
+    `32b61510016973669e337c63da8f71978f1f1fdef41afeab1f97834632ac3818`
+    matching): the pose ("Independent fresh-context refutation pass on the
+    four-step derivation") was executable as posed and executed; the card's
+    claim is explicitly FULL LIMIT, so the empty-count pin (ν(N)=0 ⇒
+    S(N)=0 breaks the strict inequality at early band times) is correctly
+    framed as a wording pin, not a counterexample; the pin is FRESH — the
+    card's own "short of emptiness" line concerns face emptiness, a
+    different object. I re-derived the four steps myself: the p^{8/9}
+    ratio growth, next-odd-from-tame giving J infinite, the last-crossing
+    evenness argument landing in the band past any M, and the strict
+    >1/3 summand bound. Gate readings recorded ($179.4473 > $40; 6262s >
+    45 min). No verdict/tier word in the section.
+  - Report-killer hunt: no claimed-but-unexhibited attack (the artifact
+    exists; the harness runs); no decoration leg (both negative controls
+    detect; each leg's failing input is named). Structural gates: 30 lot
+    headings + Independence + Harness index + one conditional section;
+    report SHA-256
+    `cb1cbd52042af615e25ae797c3f10e33500aa731721ef2969262896389774293`
+    matching the record. Fences held: tracked changes only under the node
+    tree; `math/`, `wiki/`, `helm/` untouched; no merge; inbox re-listed
+    this step — 0 messages, no UUIDs to log, seal intact; subscriptions
+    empty.
+
+- **Fingerprint (audited-state token, recorded after all writes):**
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-surface hash: the
+  tracked project diff (memory and node tree excluded) is empty and no
+  untracked project files exist outside the node tree. Exact command run:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool2/.fractal/main.collatz.g2p.verify_g2p_pool2/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool2/.fractal/main.collatz.g2p.verify_g2p_pool2/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
