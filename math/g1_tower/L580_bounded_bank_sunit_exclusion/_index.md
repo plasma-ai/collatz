@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the BLOCKING primary-source verification rides the scout's standing docket)"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page arrives with the next scout merge); the NOVELTY half of the docket item remains open)"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -152,8 +152,10 @@ L29(i) step) and its checkable legs re-run from digest-verified copies
 with byte-identical outputs; no independent fresh-context pass yet (staged
 for the pooled verify docket as its fifth row).
 
-**Novelty flag (live until the scout's primary-source pass; BLOCKING any
-novelty language).** S-unit and Baker-type finiteness applied to 3x+1
+**Novelty flag (LIVE — the fidelity half of the scout's pass landed:
+licensed as printed on all five seams; the novelty half — the Steiner /
+Simons–de Weger reverse-citation sweep on the divergent side — is still
+owed and BLOCKS any novelty language).** S-unit and Baker-type finiteness applied to 3x+1
 structures is classical on the cycle side (Steiner; Simons–de Weger — the
 corpus cites Simons–de Weger on L328's page); the divergent-side
 application to anchor hops and endpoint-only bridge sums is unchecked

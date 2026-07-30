@@ -14,19 +14,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:00:00Z
-updated: 2026-07-29T20:17:48Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law
 
 [[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|..]]
 
-[[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law/evidence/_index|evidence/]]: Exact-integer evidence for the cross-window height recursion
-(H-REC)/(H-DROP), the derived caps (2.5)/(2.6), the certified
-threshold collisions in both currencies, and five planted mutation
-controls, over the full battery including the saturation skeletons.
-
 ***
+
+Minted as L592 (this page's laws and proofs are carried as L592's
+statement §3 and _proof.md) — see
+math/g1_tower/L592_moving_threshold_bridge_height/.
 
 **Standing: author-recorded (tier 0), candidate proof; the `u ≠ 1` face is
 conditional on the id-free linear-forms import draft exactly as the route's
@@ -266,8 +265,12 @@ an artifact of the astronomical `C_M`.)
 
 ## 6. Verification
 
+The evidence moved whole to L592 (the height_recursion_law leg —
+math/g1_tower/L592_moving_threshold_bridge_height/evidence/); from that
+directory:
+
 ```sh
-python3 evidence/main.py
+python3 height_recursion_law/main.py
 ```
 
 Exact integers and `Fraction` only. (H-REC), (H-DROP), (2.5), (2.6), the

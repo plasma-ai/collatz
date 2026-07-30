@@ -12,6 +12,52 @@ updated: 2026-07-29T15:40:00Z
 
 # frontier
 
+## Where the war stands after 3.5 (read this first)
+
+**The war relocated.** The 3.5 chain proved (tier 0, own-chain):
+divergence is EXACTLY positional (`x_N = P_N(n + S_N)` exactly; DIV\* =
+`P_N(1+S_N) → ∞` is a word condition equivalent to divergence for every
+seed — the naive `3^{O_N}/2^N → ∞` form is NOT necessary, and
+instruments stated against it silently drop the linear-growth corner
+`O_N/N → 1/log₂3`), H1 is positional, the bank direction is positional
+(LEMMA A: `m' ≤ m ⟺ 2^{d'+g} > 3^d` at `m ≥ 2^g − 1`; rising direction
+unconditional) — so **L527 ⟺ TIF\***: every parity word with DIV\* ∧ H1
+has a 2-adic seed `ν(w)` with infinitely many nonzero binary digits.
+The ONE non-positional input in the problem is integrality
+(tape-finiteness) of `ν(w)`. Filed:
+`leads/tape_infinitude_form` (L527 ladder) — an equivalence, never a
+reduction. Root consumed both p8 radios (6B2B0D0E ATTACK, 03BB56E2
+CONVERGE upgrade; ack 68393CDE notes the resonance with root's
+escape_time_complexity_floor: G = limsup(O_j·log₂3 − j)/j is EXACT on
+distinct-value prefixes — a possible finite handle on DIV\*'s growth
+data, unexplored).
+
+**The rank-1 door's bar is DEAD BY THEOREM as a finite-window additive
+local-currency inequality** (design-outcome obstruction record on the
+door): (1) the advertised v₃ write law is false (exact dictionary:
+min(a,b) faces + a = b cancellation face; witness orbit 241); (2) the
+cheap-window run-cap lemma is FALSE (Gelfond–Schneider + Kronecker–Weyl;
+executed witnesses beat every toy bound — killed lane on the door);
+(3) Mersenne post-tape universality (candidate proof, three same-chain
+passes; `leads/post_tape_universality`) kills every finite
+parity-cylinder access route — THEOREM 2 realizes ANY finite window of
+positional data post-tape with access payment 0. The obstruction class,
+exactly: no [finite window of positional data] ⟹ `I_J ≥ 1` theorem is
+true; surviving instruments must consume (i) the infinite tail
+(divergence / H1's eventually-always), or (ii) the seed's own bitlength
+(per-orbit ineffective — the quantifier note's admission), or (iii)
+orbit-vs-seed archimedean data (pre-killed by cross-horn entry-6/L326).
+The surviving named injections: the supply-side recurrence/density law
+(the supply crew's charge) and a global anti-saturation theorem derived
+from H1 — both now theorem-fenced to consume the tail or go per-orbit
+ineffective. RIL-INF (the surviving infinite target, on the door): every
+divergent H1 orbit has, beyond every K, a canonical pd witness window
+containing a generalized-exit block with ≥ 1 new inverse-cylinder bit —
+would contradict eventual bit stabilization; not proved, not a
+reduction. The pinch re-aim: the access payment is real but paid in Z₂ —
+the R side of the door's pinch is INTEGRALITY, not the bank (pricing the
+bank on the R side prices a Z₂ quantity twice).
+
 ## Where the difficulty is located
 
 The whole remaining obstruction to L527 sits on the **unbounded mantissa
@@ -99,12 +145,49 @@ ladder-exactness + the absent +1 site). Routes/leads standing:
 pd_pair_three_log_exclusion (L428 ladder — import-gated, mint held);
 fiber_condition_is_the_telescope_error + witness_stream_eventually_on_fiber
 (L381 ladder); record_drop_is_free (L527 ladder, walled route).
-UNMINTED (id block exhausted): R-1 (cofactor vacuity at g = 1) and R-2
-(divergent-side self-termination) live as door-page text; the
-first-attainer financing law lives on the adopted map page (custody
-this front's since 3.4); PROP 1–6/(★) live in door/lead text; the NBT
-trio lives on its L579-ladder lead; the saturated flat family lives on
-the door — all mint-queue material behind the import row.
+**THE MINT WAVE LANDED (3.5) — the mint map of record:** L591
+linear_forms_import_row (annotations ride: 21/10 bracket at B = 1,
+(B.3) = n ≤ 7 instantiation); L592 moving_threshold_bridge_height
+(u ≠ 1 face import-conditional via L591 C1); L593
+first_attainer_financing_law (map entry 3, custody held); L594
+exit_regime_r1_r2 (R-1 cofactor vacuity + R-2 divergent-side
+self-termination; wild-subcorpus stratification disclosed
+non-reproducible from committed code); L595 pd_pair_three_log_exclusion
+(Conditional on L591; novelty embargo pinned); L596
+coset_minimum_duality_lemma; L597 saturated_flat_family (the wall
+brick); L598 nonincreasing_bank_trio (NBT/NBT-F proved, NBT-Q candidate
+proof named inside). All eight `proved | 0`, evidence exit 0 at three
+seats (agent filing + my spot re-runs), ledger regenerated, reflint/wiki
+gates green. **L599 RESERVED for PROP 1–6/(★)** — loud deferral: the
+card text exists only on the 3.3 archived chain; executable queue item
+(~1 seat-hour: extract from tmp/resolve/prev/3.3/RESOLUTION.md, re-walk
+six elementary proofs, compose existing green probes) rides
+tmp/resolve/promote/mint_L599_prop_block_DEFERRAL.md and map entry 6;
+interim citation discipline: cite map entry 6 or flat_face_bank_price's
+(★), never "L599".
+
+## Filed at 3.5 (REVIEW)
+
+The eight mints above; the two L527-ladder leads
+(post_tape_universality with _proof + 4-check evidence;
+tape_infinitude_form with 2-check evidence — both green, main.py
+runners fixed for sys.exit(0) short-circuit and a scratch-path write);
+the door's four new blocks (design-outcome obstruction record with the
+three walls + obstruction class + globality triage + pinch re-aim;
+the block-level census block with the corrected 3-adic dictionary,
+ord-lattice law, pilot correction, AND the dip correction-of-record —
+the length-3 dip is one funnel-popular block's biography, (d,m)=(1,61),
+NOT a lead; the killed cheap-window lane; door desc updated) + 21
+evidence files (4 indep checks, census generator + artifacts, 4 dip
+scripts, staircase witnesses); the L580 Evertse soften (proof clause
+now matches the paper: no count bound printed) + debt-note update
+(fidelity half DISCHARGED, novelty half LIVE); the full map
+reconciliation on both maps (clearance_rate_path link 5: import row
+DONE, gap (iv) sharpened by theorem, TIF\* second-map seed of record;
+record_financing_map entry 3 → L593, entry 6 → L599 reserved, entry 7
+theorem-narrowed); pointer edits on all mint source pages; the stale
+pd_pair route desc repaired. The arXiv:2603.24823 citation was DROPPED
+at filing (unverified, not load-bearing).
 
 ## Filed at 3.4 (REVIEW, all from the detached chain's staged drafts)
 
@@ -125,46 +208,73 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
-- **Verify-wave residue (3.3 docket):** harness adoption DISCHARGED at
-  3.4 (evidence/verify/ under all five claims; L580's README preserves
-  the --frozen-root recipe via git archive a5e5451d). Fine-pass residual
-  R1 DISCHARGED (L579(v) explicit corollary + door F-1 mirror). R2
-  (whole-row depends_on cannot express fragment scope) DEFERRED to the
-  next verify-docket wave — a roadmap note, not an edit. Steward retire
-  is MANAGE 3.4's. NEXT docket (pool FULL, priced $150 at PLAN 3.4,
-  commissioning staged, fires at first post-mint MANAGE): C1/R0/R1/R2,
-  the first-attainer financing law (adopted at 3.4, still zero
-  outside-chain passes), R-1/R-2, PROP 1–6/(★), NBT/NBT-F/NBT-Q (NBT-Q
-  has one non-author same-chain pass + the 3.4 REVIEW audit), the
-  saturated flat family (proved tier-0, zero outside passes).
-- **Adoption DISCHARGED (3.4):** record_financing_map entry-3 ADOPTED
-  on the page, custody transferred to this front; the root's watch
-  (E1F12209) gets the outcome in the 3.4 outbox.
-- **Id block EXHAUSTED:** L580 was the block's last id. Escalations
-  C17DC389 (P7) and C5B2515E (P8) unanswered — MANAGE 3.4 re-escalates
-  at P8 requesting 12 ids. Mint queue (order of record): the
-  linear-forms import row FIRST (card-ready; seam pre-audit NO DEFECT —
-  Matveev integer-A_j, de Weger Kummer rider, BL squared-log — with two
-  card annotations to carry: the tight 21/10 bracket at B = 1, and
-  (B.3)'s displayed constant being the n <= 7 instantiation), then R2
-  (pd-pair route), the financing law, R-1/R-2, the moving-threshold
-  law, the duality lemma (coset_minimum_duality), PROP block.
-- **The import row (highest-leverage next mint):** gates THREE objects
-  (pd_pair_three_log's u≠1 face, dlog_linear_forms_trichotomy, the
-  bounded-type hop ceiling) plus the threshold law's u≠1 face. Frozen
-  PDFs: shelving at MANAGE 3.4 from the sparse worktree — CORRECTED
-  path: .worktrees/main.collatz.g1.sparse/.fractal/main.collatz.g1.sparse/
-  tmp/attack/frozen_sources/ (the plan's path omitted the node segment);
-  SHA256SUMS verified against the committed manifest at 3.4 REVIEW.
-- **Literature (scout docket, BLOCKING novelty language):** Steiner 1977 /
-  Simons–de Weger 2005 / "S-unit equations applied to 3x+1" vs L580 and
-  R2; the two preprints (arXiv 2603.25753, 2605.13886) vs L577; Pillai/
-  Herschfeld/Stroeker–Tijdeman vs L579; AMV/Zudilin transcription behind
-  the q-difference fence.
-- **Open sub-items:** single-sided low pd returns (untouched by every
-  standing instrument); the burst localization; levels → increments.
+- **Verify docket #2 UNBLOCKED — fires at MANAGE 3.5 (this iteration),
+  ids substituted:** steward A rows = L591 (full fidelity audit vs the
+  frozen shelf; the 3.4 seam pre-audit is input, not substitute; two
+  card annotations must ride) → L592 (after L591's verdict) → L593,
+  L598, L597. Steward B rows = L594, L595, L596 (all minted; the
+  C1/R0/R1/R2 pool remains door-text, unminted — queue behind L599).
+  Both $150 per memory/verify_docket_2.md; freeze commit at MANAGE.
+  R2-residual (whole-row depends_on cannot express fragment scope)
+  still DEFERRED — roadmap note.
+- **Id bookkeeping:** granted L591–L592 + L593–L617 (27 total).
+  Consumed: L591–L598 (8 mints). Reserved: L599 (PROP block, loud).
+  Planned at MANAGE 3.5: sub-block L610–L617 to the supply crew
+  (recorded in its NODE.md). After that: 17 of 27 committed (63%) —
+  under the 80% captain tripwire; next block ask at p≥7 when crossed.
+  Root asked for explicit receipt/consumption confirmation (68393CDE) —
+  the COMMIT outbox owes it.
+- **L599 queue item (next iteration):** the executable spec in
+  tmp/resolve/promote/mint_L599_prop_block_DEFERRAL.md; interim
+  citations go to map entry 6 / flat_face_bank_price (★), never "L599".
+- **Literature (scout docket):** the Steiner/Simóns–de Weger novelty
+  half (3FC27D7C) STILL OWED — angle-03 died twice (terminal API), redo
+  is scout 19.3's FIRST item; it gates L580's novelty flag and L595's
+  novelty language (embargo pinned on both cards). NEW flags for the
+  scout's docket (from CONVERGE §7/RESOLVE §5): the CLAIM-1-assembly
+  check ("post-tape/parity-cylinder universality on Mersenne seeds" —
+  components classical: Terras/Everett bijection, LTE, 2-adic isometry;
+  the ASSEMBLY is the question) and LEMMA A's bank-positionality vs the
+  published parity-vector literature. Standing: the two preprints
+  (arXiv 2603.25753, 2605.13886) vs L577; Pillai/Herschfeld/
+  Stroeker–Tijdeman vs L579; AMV/Zudilin behind the q-fence.
+- **Census NOT-VERIFIEDs (recorded on the door's honesty ledger, none
+  load-bearing):** ord-memory per-prime retouch counts on the dedup
+  corpus; the 184,470 zero-access proxy count; the flat family's d ≤ 40
+  table.
+- **Duality clause-3 hardening (my pen, future iteration):** scout 19.2
+  found the divergent-side sweep NOT-FOUND ×4 — L596's clause 3 wants
+  hardening once the novelty half lands.
+- **Root triage flags on my L428 estate (next PLAN):** fleet-scout 6.6
+  filings prepaid_agreement_ledger (supercritical centers all negative;
+  fence: no word-uniform O(1)) and one_injection_two_dresses (the
+  common injection is an UNSTATED obligation — my mint as the
+  demand-rate-law door owner).
+- **Open sub-items:** single-sided low pd returns; the burst
+  localization; the tape-infinitude target's first instrument (what
+  consumes the infinite tail — next pose material); root's
+  escape_time_complexity_floor resonance (G exact on distinct-value
+  prefixes — unexplored finite handle on DIV\*).
 
 ## Spawn material (MANAGE reads before seeding — re-aims from 3.3)
+
+**MANAGE 3.5 executes (plan of record, ids now live):** (0) freeze
+commit; (1) steward A on L591→L592→L593, L598, L597 and steward B on
+L594, L595, L596 — both $150 per memory/verify_docket_2.md, spawn
+commands in the 3.5 plan; (2) the supply crew
+(main.collatz.g1.supply, $450, leaf, sub-block L610–L617, charge =
+two_run_collapse referee assembly → ESS/E-G count import → supply-side
+density law, seeded from the scout's 19.1 filings via git show pins +
+the door census + L597 + NBT-Q + the Bad_M(H) go/no-go probe; both
+fleet terms; DO-NOT-SEED list in the plan); (3) scout 50% judgment on
+live registry numbers (19.1 delivered Evertse discharge + 3
+worth-a-node → evidence says continue) + steering reply (19.1 grade
+consumed: Evertse→my pen DONE, two_run_collapse + ess_upgrade→the
+supply crew, block form→this iteration's attack, which KILLED the
+posed record-increment bar by theorem and REFUTED the pilot pair as
+quoted — correct census correction flows back on the route's next
+merge; 19.3 novelty redo FIRST; stale-cap arithmetic corrected:
+live cap $1,150).
 
 1. **Financing leaf crew (the named continuation; 3.5 writes the spawn
    command, ~$400 cap):** adoption filed, custody held, recon DONE (the
@@ -190,19 +300,20 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Calibration
 
-Iteration 3.3 (exact): PREPARE $5.45, SYNC $1.48, PLAN $5.19, ATTACK
-$14.76 (codex, 49 min), CONVERGE $16.69, RESOLVE $16.71 — detached
-$48.2 against a $115–145 line (3× under). Iteration 3.4 (exact, from
-the activity log): PREPARE $5.94, SYNC $0.79, PLAN $6.01, ATTACK $11.26
-(33 min), CONVERGE $9.67 (29 min), RESOLVE $23.92 (31 min) — detached
-total $44.85 against $65–120 lines; the under-run is now the PATTERN
-(two consecutive iterations at ~$45–48 detached): price detached lines
-$45–70 total next plan, not $115+. REVIEW 3.4 ≈ $45–60 (the heaviest
-filing wave yet: adoption + door surgery ×4 blocks + new lead + two
-route grades + harness adoption + style pass, two delegated agents).
-Steward economics confirmed: 5-row docket at $87.73/$150. Scout
-observed full iterations $150.77/$171.17 — price scout tranches at
-observed burn, min 4 whole iterations (sponsor directive 301335FA).
+Iteration 3.4 (exact, from the activity log): PREPARE $5.94, SYNC
+$0.79, PLAN $6.01, ATTACK $11.26 (33 min), CONVERGE $9.67 (29 min),
+RESOLVE $23.92 (31 min) — detached total $44.85; the under-run is the
+PATTERN (3.3/3.4 at ~$45–48 detached): price detached lines $45–70
+total. Iteration 3.5: PLAN ≈ $5; detached chain within pattern (heavy
+products: 4-driver attack + 993-line CONVERGE + full RESOLVE staging);
+REVIEW ≈ $75–85 — the largest filing wave yet (8 mints via two
+delegated agents ≈ $12 subagent cost total, 2 leads, 4 door blocks, 2
+map reconciliations, L580 edits, full gate battery); the mint-packet
+staging (RESOLVE) + packet-executing agents pattern WORKS — packets
+precise enough that both agents ran near-mechanically with loud
+deviations only. Steward economics: 5-row docket $87.73/$150. Scout
+observed full iterations $150.77/$171.17 — price tranches at observed
+burn, min 4 whole iterations (sponsor directive 301335FA).
 
 ## Standing directives from the root (held for PLAN and MANAGE)
 
