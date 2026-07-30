@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-07-30T06:41:58Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence
@@ -30,6 +30,15 @@ survivors per 2^25 corner block (subsumption of the fenced pathmerge
 and mod-9 cuts), the tiling certificate, and the exact tiled ledger
 (178,770,943,118,956 blocks, 25,243,534 fragments, sound remaining
 19,954,948,983,792,469,122, excluded fraction f >= 0.02746).
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/pathmerge_miniport/_index|pathmerge_miniport/]]: Exact classwise port of the path-merging sieve (Angeltveit
+arXiv:2602.10466, Lemmas 2.7-2.8) onto the validated shared-prefix
+mini-port: the merge predicate propagates over whole low-bit classes
+by the affine identity T^k(n_0 + 2^k a) = m + 3^f a with
+2*3^(f-1) <= 2^k, validated against direct T-iteration with the same
+path-joining predicate on all 5,505,024 inputs n == 3 (mod 4) below
+2^20/2^22/2^24 -- zero bitvector mismatches; visited DP nodes fall
+16.8-18.8% versus descent-only recursion.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/shared_prefix_miniport/_index|shared_prefix_miniport/]]: Toy descent-only transcription of the published shared-prefix class
 recursion, validated exactly against direct T-iteration on all

@@ -121,7 +121,15 @@ stack is the pinning stack — and diverge at every gap.
    recursion is run once, never per block). Machine evidence:
    `evidence/corner_block_tiling/` and `evidence/census_price_bracket/`.
    A toy descent-only transcription
-   (`evidence/shared_prefix_miniport/`) remains the port's design datum.
+   (`evidence/shared_prefix_miniport/`) remains the port's design datum,
+   and the path-merging prune is ported and validated the same way
+   (`evidence/pathmerge_miniport/`): classwise-exact affine propagation
+   by the identity T^k(n_0 + 2^k a) = m + 3^f a with 2*3^{f-1} <= 2^k,
+   zero survivor-bitvector mismatches on the same 5,505,024 inputs,
+   visited nodes down 16.8-18.8% and the N = 24 state rate down to
+   0.1439 states per input — validated port engineering for
+   convergence-census contexts under the fence below, never a sieve
+   owed to this map's kill.
 
    FENCE (binding on every filing from this map): the path-merging and
    mod-9 smaller-predecessor cuts are UNSOUND in this census. Their
