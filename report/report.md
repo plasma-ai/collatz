@@ -7,6 +7,16 @@ the sufficient staircase value (150) as a necessary threshold. Exact arithmetic
 gives the necessary lower threshold (139), and the (J=2) case attains the G2
 inequality there. No tier motion is asserted here.
 
+**Pre-adjudication L573 verdict: refuted-as-stated.** The repaired fixed-cell
+nonintegrality theorem, the exceptional-only interval enclosure, the exact
+threshold 145, and the candidate-scope arithmetic survived. The frozen proof
+nevertheless falsely says its author evidence certifies primitivity by an
+exhaustive log orbit; the committed program instead uses prime-cofactor exponent
+tests and per-target BSGS. This is an audited reproducibility claim.
+Independently, part (e) fails under the current and filed batch readings because
+the candidate-relevance clause consumes L575, which is tier 0 live and did not
+pass row 1 as a whole. No tier motion is asserted here.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool3`.
@@ -21,12 +31,22 @@ inequality there. No tier motion is asserted here.
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/independent_caps.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/base_floors.tsv`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv.summary`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/probe.txt`
   - `math/lemmas.md`
   - `wiki/anatomy.md`
   - `wiki/approach_vetting.md`
   - `wiki/nodes/verify.md`
 - Preserved verifier code: `harness/L575/main.py` and
-  `harness/L575/statement_strength_attack.py`.
+  `harness/L575/statement_strength_attack.py`; `harness/L573/main.py` and
+  `harness/L573/statement_surface_attack.py`.
 
 ## Independence
 
@@ -80,6 +100,27 @@ The following are command outputs read, not inferred.
    `fractal radio messages --json` printed
    `0 unread (0 total; --all shows everything)` followed by `[]`. No inbox UUID
    arrived and no inbox body was opened.
+
+### L573-pass continuation isolation
+
+Before the L573 PLAN wrote its own seed files, `git status` printed “nothing to
+commit, working tree clean” at commit `1171b539`; there was no `MERGE_HEAD`, and
+`git log --merges main.collatz.g0..HEAD` again printed no rows. During EXECUTE,
+`git status --short --branch` named only the expected PLAN/PREPARE seed writes.
+The merge-base command again printed `cc80536bce517002b68f5ef7319a0ccdbaa940da`,
+literally matching the first-pass record. `git cat-file -t` on that pin printed
+`commit`.
+
+A fresh `git archive` extraction printed the nine L573 paths listed above. Their
+SHA-256 digests were `41c35eaf…dc6` (`_index.md`), `bcd6dc58…821` (`_proof.md`),
+`f8da8c49…f29` (`_refutation.md`), `41a74673…997` (`evidence/_index.md`),
+`4ba4d0d6…88d` (`main.py`), `3b3377e6…2a1` (`base_floors.tsv`), `dce08c37…e06`
+(the known stale `classes.tsv`), `197b3665…61b` (`classes.tsv.summary`), and
+`28f71200…79f` (`probe.txt`). Thus every L573 byte was read from the pin, not an
+author working tree. `fractal radio subs --json` printed `[]`;
+`fractal radio messages --json` printed
+`0 unread (0 total; --all shows everything)` and `[]`. No inbox UUID arrived and
+no body was opened.
 
 ## L575 (a) Restatement
 
@@ -276,3 +317,262 @@ not support the proof. Conversely, those later docket rows propose to consume
 L575. This report's `refuted-as-stated` finding therefore informs their later
 audits but cannot support them; the commissioner decides the repair and batch
 grading order.
+
+## L573 (a) Restatement
+
+Fix \[ K=205632218873398596256,\\qquad A=325919355854421968365,\\qquad
+\\Delta=2^A-3^K>0 \] and the associated (T=3^K/\\Delta), (F=(3^K-2^K)/\\Delta),
+and (X^\*=17233559145553948757361). For each \[ 2\\le h\\le13507,\\quad 2\\le
+t\\le26,\\quad \\max(16,t+2)\\le r\\le K-89h-2, \] the claim defines a
+positive-letter word whose nonfinal 2-letters occur at (t,r,r+h,\\ldots,r+89h),
+whose final letter is (L-90), and whose other letters are 1. There are exactly
+(69431718702602833040578557) such distinct words, each of weight (A) and with 92
+cyclic nonunit blocks.
+
+The unconditional fixed-cell conclusion is that every one of these words has
+rational fixed point \[ x=\\frac{S(w)}{\\Delta} \\quad\\text{in}\\quad
+(F+2^{58},,3T/2)\\subset(F+2^{58},X^\*) \] and none has integral (x). The
+modular mechanism uses [ p=17218217,\\qquad z=2\\cdot3^{-1}\\pmod p ] and \[
+S(w\_{h,t,r})\\equiv C_t+D_hz^r\\pmod p. \] The element (z) generates every
+nonzero residue modulo (p), each (D_h) is nonzero, and hence exactly one residue
+class (e\_{h,t}\\pmod{p-1}) can evade the conductor for each ((h,t)). The
+337,650 first admissible exception representatives all start at or above 154,
+with the minimum ((h,t,r)=(5846,11,154)).
+
+Nonexceptional words die because (p\\mid\\Delta) but (p\\nmid S). Exceptional
+words are handled Archimedeanly: their (r)-free base (b_t) lies strictly between
+(n_t+1/100) and (n_t+99/100), while their positive rear tail is below (1/100)
+for (r\\ge145). Therefore only exceptional words—not all family members—are
+asserted to lie in the 25 unit intervals; all-member nonintegrality is the
+conclusion that gives zero integer measure.
+
+The candidate-relevance clause is separate and conditional. Under L575's
+displayed valuation fence, satisfied at the corner by (n+1\\le
+X^\*+1\<2^{74}\<2^A), a hypothetical corner-cycle word in this family must have
+(r\\le114) and (h\\le138). Thus at most (2397\\cdot137=328389) parameter triples
+are candidate-relevant, and all are nonexceptional. Finally, reading the
+fixed-cell result as an exclusion inside a hypothetical 92-cycle is expressly
+conditional on L229's C2, C7, C8, and Theorem (21') hypotheses; those hypotheses
+are not smuggled into the unconditional fixed-cell theorem.
+
+## L573 (b) Audit checklist
+
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  theorem.** The ((h,t)) inventory was exhausted, every resulting congruence
+  class was certified, and the symbolic congruence/interval split covers every
+  admissible (r), not a sample.
+- **Induction that presupposes termination: not applicable.** No Collatz orbit
+  is advanced until termination. All recurrences and word expansions are finite
+  identities.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Counts, residues, enclosures, and inequalities are exact.
+- **Circular use of a Collatz-equivalent statement: not applicable.** The proof
+  uses the cycle equation as a necessary condition and does not assume the
+  absence of nontrivial cycles.
+- **Exceptional sets dropped from a density argument: survived.** The (337650)
+  exceptional progressions are retained and separately emptied by the
+  base-plus-tail enclosure. The repaired statement restricts the 25-interval
+  consequence to precisely those progressions.
+- **2-adic conjugacy misuse: survived.** The conductor calculation is on integer
+  residues. The sign site is (\\Delta\\mid S) for (c=+1); the saturation control
+  (c=\\Delta) explicitly shows why the sieve does not transport to the whole
+  affine family.
+- **Finite verification cited beyond base-case coverage: survived.** The
+  forward-log sweep is exhaustive over all (p-1) nonzero residues and the class
+  loop is exhaustive over the finite ((h,t)) inventory. Infinite arithmetic
+  progressions in (r) are handled by congruence and monotone inequalities, not
+  extrapolation from probes.
+- **Relaxed or averaged convergence substituted for the orbit: not applicable.**
+  No relaxed dynamical system appears.
+- **Model-class transport instead of entailment: survived.** No syntactic
+  analogy is used as entailment. The (c=\\Delta) saturation fixture is a direct
+  adverse transport test.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** The (r)-uniform tail estimate follows from (18T(2/3)^r) and
+  monotonicity. The constants and the finite (h,t) inventory are stated
+  explicitly.
+- **Consequence sentences are claim surfaces: survived after the stated
+  repair.** The old witness ((h,t,r)=(2,2,16)) lies outside the exceptional-only
+  interval clause, has nonzero residue (6995964), and has rear-tail lower bound
+  (1472594141654944482236956672/43046721>1). It therefore refutes the old
+  all-member interval sentence but not the repaired nonintegrality conclusion.
+  The composition sentence retains all of L229's hypotheses.
+- **Sequence quantifiers carry inventory bounds: survived.** The statement gives
+  the full (h,t,r) ranges, distinguishes the exceptional inventory from the
+  candidate-relevant inventory, and states the L575 window/fence under which the
+  latter is read.
+- **Reproducibility notes are claims: refuted.** Frozen `_proof.md` §3 says that
+  “the evidence certifies primitivity by the exhaustive log table” with (p-1)
+  distinct classes. Frozen `evidence/main.py` instead constructs
+  `primitive_checks` from prime-cofactor exponent tests and calls `bsgs_solve`
+  for each target. Its complete AST loop inventory contains no exhaustive
+  `range(ORDER)` orbit. The mathematical primitive-root fact is true, but this
+  method description is false.
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: survived.** The author driver
+  raises if its (\\lambda) sandwich fails; its degree-six term is a conservative
+  bound on the omitted exponential tail. Independently, correctly-rounded
+  Decimal logarithms/exponentials at 170 and 210 digits were widened by explicit
+  ulps and produced nested rational brackets.
+- **A harness leg with no failing input is decoration: survived.** The
+  `--controls` run flipped the forward-orbit/class leg, inverse-free residue
+  leg, exact small-cell leg, transcendental enclosure leg, exact count/threshold
+  leg, and regenerated-author digest leg. Exact witnesses are listed in part
+  (d).
+
+The neighbouring deduplication discipline is inapplicable because no orbit
+ensemble statistic is used. The evidence-tests-its-own-clauses discipline bites
+exactly at the false method sentence above; the verifier's exhaustive orbit
+supplies the missing certificate but does not make the frozen description true.
+The stale committed `classes.tsv` is the seed-declared artifact fact, recorded
+as context rather than rediscovered as a finding.
+
+## L573 (c) Weakest steps re-derived
+
+1. **Word expansion, shape, and count.** Start from the all-ones carry sum
+   (3^K-2^K). Increasing the letter at position (s) by one doubles every
+   subsequent carry term, adding [ G(s)=2^s3^{K-s}-2^K. ] Applying the 91
+   nonfinal increments in increasing order gives \[
+   S=(3^K-2^K)+G(t)+\\sum\_{j=0}^{89}2^{j+1}G(r+hj), \] hence \[ \\frac S{3^K}
+   =1+q^t+2q^r\\sum\_{j=0}^{89}(2q^h)^j-2^{91}q^K, \\qquad q=\\frac23. \] The
+   constraints (r\\ge t+2), (h\\ge2), and (r+89h\\le K-2) separate all 91
+   nonfinal 2-letters from each other and from the final block; (t\\ge2)
+   separates the final block cyclically from the first. Thus there are 92
+   blocks. Parameters are recovered as the first nonunit position, second
+   nonunit position, and their subsequent spacing, so the parametrization is
+   injective. Finally, (\\sum\_{t=2}^{26}\\max(16,t+2)=478), there are 13,506
+   spacings with sum 91,226,277, and \[ \\sum\_{h=2}^{13507}\\sum\_{t=2}^{26}
+   \\bigl(K-89h-1-\\max(16,t+2)\\bigr) =69431718702602833040578557. \]
+
+2. **One class per ((h,t)), independently.** Reducing the expansion modulo
+   (p\\mid\\Delta) gives (S\\equiv C_t+D_hz^r). The verifier generated
+   (1,z,\\ldots,z^{p-2}) and saw (p-1) distinct nonzero residues followed by
+   return to 1. This simultaneously proves that every nonzero residue is a unit
+   (hence (p) is prime) and that (z) has order (p-1). A closed geometric
+   formula—not the author's 90-step accumulation—gave nonzero (D_h) for all
+   13,506 spacings, with no ratio-one degeneracy. Therefore (-C_t/D_h) has
+   exactly one logged exponent. Direct substitution passed for all 337,650
+   pairs. The regenerated table had 337,651 rows and SHA-256
+   `ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef`. Its eight
+   smallest first-admissible triples ((r,h,t)) were \[ \\begin{aligned}
+   &(154,5846,11),(306,10685,3),(318,13502,17),(322,12124,26),\\
+   &(327,4283,8),(343,5,24),(379,6826,24),(382,746,11). \\end{aligned} \]
+
+3. **The Archimedean finish and its exact threshold.** The independent rational
+   brackets reproduce (\\lfloor T\\rfloor=11235001691093021257301) and all 25
+   (n_t). The smallest certified surplus over either prescribed cent edge is
+   about (0.01951053994750264681023940898), at the right edge for (t=20); no
+   base is razor-thin. Since (h\\ge2), \[
+   0\<2Tq^r\\sum\_{j=0}^{89}(2q^h)^j\<18Tq^r. \] With (T\<2^{74}), the integer
+   margin (3^{145}-1800\\cdot2^{219}) is positive, while
+   (3^{144}-1800\\cdot2^{218}) is negative. Multiplication of the left/right
+   ratio by (2/3) thereafter proves persistence, so 145 is the exact threshold
+   of this uniform tail guard. Since every exceptional class first appears at
+   (r\\ge154), each exceptional (x) lies strictly inside its unit interval. For
+   the location bounds, \[ \\frac49+18(2/3)^{16}
+   =\\frac{2256836}{4782969}\<\\frac12, \] (3(\\lfloor T\\rfloor+1)\<2X^\*), and
+   (\\lfloor T\\rfloor2^{26}>(2^{58}+1)3^{26}); the stated one-bit window
+   follows.
+
+## L573 (d) Strongest attack attempted
+
+The strongest mathematical counterexample from the predecessor does not enter
+the repaired exceptional-only clause. At ((h,t,r)=(2,2,16)), the exception class
+is (13018640\\pmod{17218216}), the independent defining-sum residue is
+(6995964\\ne0), and the rear tail exceeds one. Thus this word lies outside all
+25 intervals exactly as the refutation says, yet it remains nonintegral by the
+conductor. Raising the global exception-free (r)-guard from 153 to 154 does
+produce the exact adverse witness ((5846,11,154)); the real candidate cap 114 is
+safely below it. The method frontier also reproduced: ((h,t,r)=(13508,9,97)) has
+tail above (1/100) but fixed-point floor (11527249867988800892277) with
+certified nonzero fractional part.
+
+The claim-surface attack **succeeded**. Run
+`python3 harness/L573/statement_surface_attack.py --repo-root .`. It extracts
+the pin, finds the proof's exhaustive-log assertion, parses the author program,
+and prints:
+
+```text
+REFUTATION EXHIBITED: frozen reproducibility sentence is false
+proof_claim=exhaustive log orbit with p-1 distinct classes; author_code=prime-cofactor exponent tests plus per-target BSGS
+```
+
+The control
+`python3 harness/L573/statement_surface_attack.py --repo-root . --controls`
+replaces only that method sentence with the accurate one and prints
+`CONTROL FLIPPED`. This is an exact textual/code witness, not an allegation from
+silence. It warrants `refuted-as-stated` under the verifier charter's explicit
+rule that reproducibility notes are claim surfaces. Its scope is only the method
+description: the verifier's own exhaustive orbit, all 337,650 substitutions, and
+the author program's valid cofactor certificate agree that the primitive-root
+and exception-class mathematics is correct.
+
+The main independent command is
+`python3 harness/L573/main.py --repo-root . --out-dir /tmp/l573-independent`.
+The control command adds `--controls`; it printed flips for:
+
+- (2^{K+91}\\mapsto2^{K+90}) and (e\\mapsto e+1) in a substitution;
+- (z\\mapsto1) in the exhaustive orbit;
+- adding one to each inverse-free run-collapse value, changing the witness
+  residue (6995964\\mapsto15190989);
+- the genuinely integral word ((2,2)), with (S=\\Delta=7);
+- feeding (\\lfloor T\\rfloor+1) to the base-floor check;
+- falsely asserting the tail guard at 144;
+- admitting the exception ((5846,11,154));
+- changing the family lower (r)-floor from 16 to 15;
+- replacing (A) by 73, which destroys the displayed (2^{74}\<2^A) scope fence;
+- replacing the table fingerprint by an invalid digest.
+
+The frozen author evidence was separately extracted and rerun with
+`--author-evidence`; it printed 30 `PASS` rows and `ALL CHECKS PASS`, then
+regenerated the pinned digest and 337,651-row count. The verifier wrapper, not
+the frozen author program, performs the digest comparison against
+`classes.tsv.summary`.
+
+Disjointness is structural. The author obtains each discrete log with BSGS and
+accumulates each (D_h) over 90 terms. The verifier makes one complete
+forward-log permutation and uses closed-form (D_h). The author cross-checks
+residues through crossing-level sums and an inverse-based (z)-geometric
+segmentation; the verifier partitions the defining integer sum into runs using
+(\\sum\_{i=0}^{\\ell-1}3^{\\ell-1-i}2^i=3^\\ell-2^\\ell), with no modular
+inverse. The author brackets (T) by integer atanh series and a polynomial
+exponential enclosure; the verifier uses correctly-rounded Decimal
+transcendentals widened to exact rational intervals. No author function or
+output is imported into these independent legs.
+
+## L573 (e) Dependency check
+
+The sanctioned live read was `git show main.collatz.g0:math/lemmas.md` at parent
+commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
+`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. Direct reads
+of the corresponding parent claim cards found no `standing: stale` marker.
+
+| Row  | Use in L573                                                             | Live tier | `standing: stale` |
+| ---- | ----------------------------------------------------------------------- | --------: | ----------------- |
+| L2   | Cycle equation turning integral fixed points into candidate cycles      |         2 | absent            |
+| L229 | Corner cell/window and the explicitly conditional W92 composition       |         1 | absent            |
+| L119 | L229's forwarded C8 hypothesis, conservatively read directly            |         1 | absent            |
+| L183 | L229's forwarded Theorem (21') hypothesis, conservatively read directly |         1 | absent            |
+| L370 | Word-rung definition and live-population arithmetic                     |         1 | absent            |
+| L575 | Valuation fence and (r\\le114,\\ h\\le138) candidate caps               |         0 | absent            |
+
+Part (e) has two required readings, and neither presently passes.
+
+1. **Current-ledger reading:** L575 is a load-bearing premise for the
+   candidate-relevance clause and stands at tier 0, below the required tier 1.
+2. **Batch-internal reading:** row 1 was verified first but filed
+   `refuted-as-stated`. The batch rule says a cited batch claim satisfies (e) if
+   and only if that cited claim itself passes. The fact that L575's
+   fence/caps/threshold survived as a fragment informs this audit and was
+   independently exercised here, but it cannot support L573 under the strict
+   rule.
+
+If the commissioner adjudicates L575 as passed after classifying its false
+utility sentence outside the promoted row, the conditional batch reading would
+clear: all remaining external premises are tier at least 1 and unstaled. If the
+filed L575 verdict is upheld, L573's unconditional fixed-cell nonintegrality
+fragment remains independently supported, but the whole claim's
+candidate-relevance clause fails (e). This dependency failure is separate from
+the successful reproducibility-sentence refutation and independently prevents a
+refutation-failed whole-row filing.

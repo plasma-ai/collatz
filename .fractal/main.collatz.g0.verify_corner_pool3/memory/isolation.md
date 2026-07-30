@@ -4,7 +4,7 @@ desc: PREPARE isolation-check ledger — the blind's record across iterations.
 tags: []
 sources: []
 created: 2026-07-30T06:21:55Z
-updated: 2026-07-30T06:21:55Z
+updated: 2026-07-30T07:04:52Z
 ---
 
 # isolation
@@ -42,5 +42,29 @@ results feed the report's independence section verbatim.
    empty. Check: not contamination — subs never consumed a message.
 
 Inbox arrivals to log for the independence section: none (0 total).
+
+## Iteration 40.2 (2026-07-30T07:04:52Z)
+
+1. **Committed-clean / no merge.** `git status`: "nothing to commit, working
+   tree clean" (the 40.1 scaffold, report, and harness are now committed at
+   `1171b539`); no `MERGE_HEAD` (git-dir listing → nothing); no conflict
+   markers. `git log --merges main.collatz.g0..HEAD` → printed nothing.
+2. **Base unmoved.** `git merge-base HEAD main.collatz.g0` →
+   `cc80536bce517002b68f5ef7319a0ccdbaa940da` — literal match against the
+   iteration-40.1 record above. No upstream integration.
+3. **Seed pins.** `git cat-file -e 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`
+   → resolves; `git cat-file -e cc80536bce517002b68f5ef7319a0ccdbaa940da`
+   → resolves. Extraction live:
+   `git archive cc80536b… math/g0_cycles/L573_m92_sparse_comb_conductor_sieve | tar -t`
+   lists the claim dir (including the committed
+   `evidence/output/classes.tsv` — the KNOWN stale blob, per the seed, cited
+   as context only). Pin-discrepancy resolution from 40.1 stands: judge
+   `cc80536b` (radioed to the parent at priority 7 in 40.1; no reply read —
+   seal intact).
+4. **Subscriptions.** `fractal radio subs` → header row only, table EMPTY
+   (both auto-wired rows removed in 40.1; nothing re-wired).
+
+Inbox at check time: `fractal radio messages` → "0 unread (0 total)" — no
+arrivals to log for the independence section.
 
 ***
