@@ -34,12 +34,21 @@ reformulation's live continuation). Tier 0 throughout; every tier named
 below is a live ledger read at writing time. Custody note: the posed mint
 (the repaired F2 restatement) is first-claim offered to the front owning
 L396; until that claim or its lapse, the mint waits and the route stands.
-Composition note: the mean entry-depth floor's constant `1/(log2 3 − 1)`
-is also the reciprocal lane of the repetition-fraction bound on
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
-(no single block repeats across more than a `log2 3 − 1` fraction of the
-timeline) and of L544(c)'s complexity floor — three independent readings
-of one constant at the entry/repetition/complexity seam.
+Composition note: the three readings that share `1/(log2 3 − 1)` are not
+independent — they are one budget read three ways. The archimedean growth
+budget is exact and already held (L31(i)–(ii) log accounting, tier 1;
+L521's IDENTITY, tier 1; L11's affine-block mechanism, tier 1), and each
+reading spends it against a different 2-adic demand: entry depth here,
+block divisibility on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],
+factor coincidence on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]].
+The constant is each reading's value at the MAXIMAL growth rate, i.e. its
+weakest instance; every reading grades by the orbit's own growth — the
+floor `1/(log2 3 − 1 − g′)` on this route, the un-relaxed
+`L(j−1) ≤ log2 max(x_k, x_{k+L})` on the repetition lead, and
+`p_w(N) ≥ τ(N)` (the escape time to height `2^N`) on the complexity lead.
+A consumer that spends the bare constant is spending the weakest case.
 
 **What this route serves.** The
 [[spine_potential/L529_no_divergent_orbit/routes/three_cell_partition/_index|three-cell partition]]

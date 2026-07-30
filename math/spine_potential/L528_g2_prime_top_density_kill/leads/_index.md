@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T01:54:47Z
+updated: 2026-07-30T02:23:11Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -34,6 +34,18 @@ proof must read H2 depth certificates against the Ostrowski clock
 of tame returns. One stall operationalization is probed: the
 integer-side association is word-determined; the missing piece is
 a realizer bridge.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
+word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
+exact and constant-free. Recovers the 1.7095 slope L544(c) records
+from its source registry as the single weakest case (maximal growth
+rate), proves it in-tree free of L544(e)'s rider, and grades the
+floor by the orbit's own growth rate, so that a depth ceiling A
+multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
+form rides below: the even-step correction obeys
+1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
+word statistic to within sqrt(2j+1) and every floor statement has
+an explicit machine-checkable criterion with no asymptotics.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
