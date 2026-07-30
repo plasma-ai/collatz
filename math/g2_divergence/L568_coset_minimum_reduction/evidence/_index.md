@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:22:14Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-30T04:42:27Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/evidence
@@ -25,6 +25,8 @@ identity with the split criterion, and the sieve property -- over 300
 (quick) / 1500 (full) randomized conductors and the S-unit ladder rungs D = 5,
 13, 7153 (+ 5077565 full). Exact integer arithmetic in every verdict;
 deterministic (seeded).
+
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|windowed_table_independent/]]: ...
 
 ***
 

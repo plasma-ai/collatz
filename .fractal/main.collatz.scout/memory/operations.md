@@ -133,6 +133,101 @@ carries no model field — 6.3 precedent, disclosed each time.
   staged in the corpus library — check `math/library/` BEFORE fetching,
   and treat page-count mismatches as version questions, not record errors.
 
+## 24.2 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, well under price**: wf_c09c9b2c-43a,
+  launched 02:23:02Z, complete 02:46:39Z (23.6 min), 5/5 agents, 0 errors,
+  0 retries, ~771K subagent tokens. Billed to the SURVEY session: ~$41 for
+  the fan-out (launch → completion), ~$5 report verification, ~$4 weave —
+  step total ~$50 vs the plan's $72 nominal / $80 trigger. Next PLAN prices
+  width-5 SURVEY at ~$55 nominal with the retry contingency on top (~$65
+  worst case) — the 24.1 $86.81 row carried a retry double-bill and width 6;
+  it is not the clean-run baseline.
+- **Pin pattern confirmed again**: request meta.json `fable` x5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts. Request and service agree under ruling 6AEE2E31.
+- **Poll mechanics**: `while` loop with `sleep 30` inside one Bash call with
+  explicit `timeout: 600000` held the seat cleanly (~3 polls covered the
+  run); zsh emits "no matches found" noise on unmatched globs — use
+  `ls | grep -c` instead of bare globs in poll loops.
+- **Skill-tool name gap**: `Skill(workflow)` fails to resolve ("Unknown
+  skill: workflow. Did you mean workflows?") even though the seed directory
+  exists and the listing names it — followed the on-disk SKILL.md (read at
+  PLAN) instead; the fan-out complied with its call form. Not a defective
+  seed (directory + canonical bytes present); record for the operator.
+
+## 24.2 operational findings (REVIEW)
+
+- **Sharpen-before-probe earned its keep**: EXPERIMENT separated the A1
+  package's three advertised deductions before probing, so P3's kill (the
+  M_{3,47} cycle counterexample) did not falsely grade P1/P2 dead — book
+  this as a standing EXPERIMENT brief pattern: "separate the advertised
+  deductions so a bridge failure cannot kill a mechanism."
+- **Corpus-overlap dedupe in the probe caught a duplicate before filing**
+  (A2 vs L372/L568): a runnable grep-the-corpus check inside the probe is
+  cheap and prevented a duplicate carrier directory. Keep it in EXPERIMENT
+  briefs for any lead whose value claim is "missing warrant/new carrier".
+- **REVIEW funded and completed at ~$17** (grading + 2 corpus filings +
+  digest + lint loops) after SURVEY came in under plan — the protected-$15
+  REVIEW line is calibrated about right; the lint-fix loop on new corpus
+  entries (adopted pages need desc fills; .md link rows become duplicates
+  after wiki update adopts artifacts) costs ~$3 — price filings at ~$4
+  each including their lint loop.
+- **Iteration-cap discipline**: at REVIEW close the iteration stood at
+  ~$105 of the $120 cap; the 24.1 carry-debt items (iii)/(iv)/(v) were
+  deliberately CARRIED rather than spent into COMMIT's protected line.
+  Debt note: (iii)'s source report died with the 24.1 scratch reset —
+  future PLAN rule: filing debt that depends on tmp/ scratch must be
+  executed before the next SURVEY reset or re-scoped to ledger-inlined
+  content (this one is re-scoped; the ledger row carries the content).
+
+## 24.3 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, on price**: wf_6e41d297-2a3, launched
+  04:44Z, complete 05:06Z (21.7 min), 5/5 agents, 0 errors, 0 retries,
+  778K subagent tokens, 187 tool uses. Billed to the SURVEY session:
+  ~$47 launch→completion (~$2.2/min at width 5 — hotter per-minute than
+  24.2's ~$1.7 but shorter; web-fetch-heavy angles bill hotter), step
+  total ~$54 including verification reads + weave. The $55 nominal /
+  $65 worst-case pricing from operations §24.2 held.
+- **Pin pattern held again**: request meta.json `fable` ×5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts (ruling 6AEE2E31).
+- **Agent-side scratch leak**: agent 04 wrote its probe to `/tmp/qprobe.py`
+  (outside the node tmp) — harmless (additional working dir), but future
+  briefs should name a scratch directory under the node tmp explicitly if
+  probe artifacts are expected; noted on the weave entry so EXPERIMENT
+  re-runs in-tree.
+- **24.2 survey scratch archived** to `tmp/archive/survey_24_2/` before
+  this launch (graded whole at 24.2 REVIEW; nothing ungraded moved).
+
+## 24.3 operational findings (REVIEW)
+
+- **Window-regime trap, now a standing probe-brief rule**: two independent
+  24.3 probes died on the SAME regime error baked into their source
+  material — the lot-5 windowed table's W = 200000 vastly exceeds
+  log2 D (≤ 143 bits) at every nontrivial rung, so any statement of the
+  form "min over v ≤ 2^W" or "2^W < D" is vacuous or false there. RULE:
+  every future windowed-table probe pre-registers the regime check
+  W < log2 D as its first assertion, and any Euclid/lattice floor keeps
+  the SPARSE fiber (powers of 2 in window), never the all-multiplier
+  relaxation (v = D lands in range and zeros the floor).
+- **EXPERIMENT's sharpen-before-probe discipline paid again**: the
+  FORMULATION_AUDIT on the phase-residual lead (six missing conventions
+  named) let the crude kill land without touching the mechanism sketch —
+  and the AP probe separated the exact step-basis AP (survived) from the
+  advertised table-level inference (died). Keep the pattern.
+- **Corpus-overlap dedupe inside the probe prevented a duplicate mint
+  a second time** (collapse half already verbatim in L568
+  leads/ladder_step_closure) — the 24.2 pattern confirmed as standing.
+- **REVIEW budget shape**: seat opened at ~$42 after a ~$69 upstream
+  iteration spend; grading + 1 in-place map sharpening + digest + gates
+  fit in ~$15. The protected-$15 line remains calibrated.
+- **Ledger convention note**: iteration sections in leads.md are
+  chronological (PREPARE before grading notes per iteration); a grading
+  section appended mid-file was moved to the tail with a python block —
+  cheap and safe; keep appends at EOF.
+
 ## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
 
 - **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`

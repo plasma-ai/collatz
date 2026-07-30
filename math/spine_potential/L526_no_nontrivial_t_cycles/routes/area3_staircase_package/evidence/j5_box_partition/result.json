@@ -1,0 +1,71 @@
+{
+  "j": 5,
+  "q": 41,
+  "gcd_D_Ddoubleprime": 1,
+  "rows": [
+    {
+      "partition": "P1_three_units",
+      "total": 85280,
+      "Dp_only": 20392,
+      "Dpp_only": 8300,
+      "both": 54028,
+      "residual": 2560,
+      "direct_divisibility_hits": 0,
+      "witness_failures": 0,
+      "shift_histogram": {
+        "Dp:3": 35552,
+        "Dpp:3": 32,
+        "Dpp:2": 1256,
+        "Dp:2": 15260,
+        "Dpp:1": 11256,
+        "Dp:1": 15276,
+        "Dpp:0": 49784,
+        "Dp:0": 17116
+      },
+      "witness_histogram": {
+        "mod2": 142000,
+        "mod3": 3432,
+        "mod4": 28,
+        "mod9": 35,
+        "mod5": 20,
+        "mod8": 2,
+        "mod32": 2,
+        "mod16": 1,
+        "mod13": 1,
+        "mod7": 5,
+        "mod81": 2,
+        "mod27": 4
+      }
+    },
+    {
+      "partition": "P2_unit_plus_mag2",
+      "total": 6560,
+      "Dp_only": 848,
+      "Dpp_only": 1,
+      "both": 5711,
+      "residual": 0,
+      "direct_divisibility_hits": 0,
+      "witness_failures": 0,
+      "shift_histogram": {
+        "Dp:2": 4016,
+        "Dpp:2": 48,
+        "Dpp:1": 868,
+        "Dp:1": 2138,
+        "Dpp:0": 4796,
+        "Dp:0": 2298
+      },
+      "witness_histogram": {
+        "mod2": 13839,
+        "mod4": 10,
+        "mod3": 242,
+        "mod5": 5,
+        "mod16": 1,
+        "mod8": 2,
+        "mod9": 64,
+        "mod27": 1
+      }
+    }
+  ],
+  "recorded_2560_box_owner": "P1_three_units",
+  "elapsed_seconds": 1.7310740419998183
+}

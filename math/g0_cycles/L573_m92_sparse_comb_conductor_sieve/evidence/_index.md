@@ -8,6 +8,10 @@ desc: |
   threshold, the exact family counts, the saturation control at
   (K,A) = (5,8), the twin-cell controls, and the docket coverage
   arithmetic reconciled against L370's corner count.
+  The predecessor witness (h,t,r)=(2,2,16) is checked as
+  nonexceptional, is shown by exact arithmetic to escape the
+  exceptional-only interval enclosure, and remains nonintegral
+  because its carry residue is nonzero modulo the conductor prime.
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z

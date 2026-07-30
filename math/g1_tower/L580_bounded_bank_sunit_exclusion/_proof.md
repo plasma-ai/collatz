@@ -43,9 +43,13 @@ has only finitely many projective `S`-unit solutions for which no proper
 nonempty subsum vanishes. Fixed coefficients are absorbed into the finite
 place set (equivalently, the weighted unit-equation formulation applies
 directly). The theorem's lineage is the p-adic Thue–Siegel–Roth–Schmidt
-method (Subspace lineage): the finiteness is INEFFECTIVE — no bound on the
-solutions is available, only on their number, and this proof consumes
-existence-finiteness only. This import is the claim's named
+method (Subspace lineage): the finiteness is INEFFECTIVE, and — as
+printed — QUALITATIVE: Evertse 1984 (Compositio 53, Theorem 1 /
+Corollary 1) bounds neither the solutions nor their number; explicit
+solution-count bounds for these equations are later, separate results
+and are not consumed here. This proof consumes existence-finiteness
+only. (Clause verified against the paper by the scout's five-seam
+primary-source pass of record.) This import is the claim's named
 conditionality; it is cited, hypothesis-audited below, and never
 re-proved.
 

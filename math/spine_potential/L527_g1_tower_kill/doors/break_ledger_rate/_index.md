@@ -2,33 +2,40 @@
 name: spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 desc: |
   Open door (rank 1): the divergent-side demand rate law, with its
-  fixed bar on the clearance currency. Clause 1 REPAIRED: the stated
-  cost vocabulary is provably empty — candidates must inject
-  arithmetic content. The exit question is measured (the census);
-  its first candidate class is dead by theorem (the saturated flat
-  family); the height column carries the threshold law's
+  fixed bar on the clearance currency. Clause 1 REPAIRED, and its
+  bar as a finite-window additive local-currency inequality is DEAD
+  by three theorem walls (the corrected 3-adic dictionary, the
+  cheap-window disproof, extended post-tape universality): surviving
+  shapes are the per-orbit ineffective quantifier or an instrument
+  consuming the infinite tail; the pinch re-aims at integrality
+  itself (the tape_infinitude_form lead). The exit question is
+  measured (two census blocks); the saturated flat family walls the
+  CGN class; the height column carries the threshold law's
   spacing-not-payment verdict. A fragment ledger, price displays,
   and obstruction records carry the rest.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-07-30T02:57:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1 (the
-per-window family, the iterated staircase, the stretch ledger),
-the exit census driver with its independent re-implementation
-(the sharpened question measured; CGN's globality kill), and the
-saturated flat family driver with its orbit-replaying control
-(the wall against clearance-priced exit bars) — exact integers,
-mutation-controlled.
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1, the exit
+census driver with its independent re-implementation, the
+saturated flat family driver with its orbit-replaying control,
+the block-level census (generator of record, four independent
+checks, the dip analysis), and the cheap-window run-cap disproof
+witnesses — exact integers, mutation-controlled.
 
 ***
+
+Minted as L594 (R-1, cofactor vacuity at g = 1, from the clause-1 repair
+block; R-2, divergent-side self-termination, from the refuting-mechanism
+block) — see math/g1_tower/L594_exit_regime_r1_r2/.
 
 **Status: open.**
 
@@ -231,6 +238,121 @@ prints `CONTROL RESULT GREEN` with exact agreement on every count above —
 three passes on record: author, one fresh-context re-implementation, one
 digest-verified re-run with byte-identical output).
 
+## The block-level census: the corrected 3-adic dictionary, the ord-lattice law, and the pilot correction (tier 0, computational evidence)
+
+**The corrected exit dictionary (replaces a false shorthand).** At an
+anchor hop, THEOREM U gives `m' 2^{d'+g} = 3^d m + (2^g − 1)` and
+`2^{d'+g}` is a 3-adic unit, so with
+
+    a = v_3(2^g − 1),   b = d + v_3(m),   w = v_3(m'):
+
+    w = v_3(3^d m + 2^g − 1) = a          if a < b,
+                             = b          if b < a,
+      and a = b is a CANCELLATION FACE where w may exceed both.
+
+For **odd** `g`: `2^g − 1 ≡ 1 (mod 3)`, so `a = 0 < b` (as `d ≥ 1`) and
+`w = 0` exactly. For **even** `g`: `a = 1 + v_3(g/2)` by lifting the
+exponent on `4^{g/2} − 1`. **Therefore the shorthand
+`v_3(m') = 1 + v_3(g/2)` at every even exit gap is false.** It holds only
+on the separated face `b > a`, and on some but not all collisions. The
+exact local currency is the state-conditioned
+`W_3 = max(0, v_3(m') − v_3(m))`, and the `a = b` face must be retained.
+
+Measured (block exits after a nonempty regime stretch; census corpus as
+above, 364,232 nonempty blocks):
+
+| valuation face | shorthand holds | shorthand fails |
+|---|---:|---:|
+| `b > a` | 95,554 | 0 |
+| `b = a` | 41,671 | 9,475 |
+| `b < a` | 0 | 4,013 |
+
+13,488 failures of 150,713 even-gap block exits (8.95%). Extended to
+**all** 1,354,874 generalized exits: 36,354 failures of 600,325 even-gap
+exits (6.06%), with the same signature — zero failures on the separated
+face, every failure on `b = a` or `b < a`. Smallest small-seed witness:
+the orbit of **241**, regime hop `(d,m) = (1,121) ↦ (1,91)` with
+`g = 1`, then the exit `(d,m) = (1,91) ↦ (d',m') = (1,9)` with `g = 4`:
+`3·91 + 2^4 − 1 = 288 = 2^5·3^2`, so `a = b = 1` while `v_3(m') = 2 ≠ 1`.
+
+**The ord-lattice law (derived; the memory channel's actual content).**
+LEMMA: let `p ≠ 3` be prime; if `p | m` and `p | m'` at an anchor hop,
+then `p | 2^g − 1`, i.e. **`ord_p(2) | g`**. *Proof:* reduce THEOREM U
+mod `p`: `0 ≡ 0 + (2^g − 1)`. ∎ So *continuous* `p`-memory across a hop
+forces the multiplicative order of 2 mod `p` to divide that hop's gap —
+what the census records as observation (continuous `p = 3` memory only
+at even gaps, since `ord_3(2) = 2`) is a theorem. Measured: 58,476
+instances of `p | m ∧ p | m'`, **0 violations**. Consequence for the
+door: the channel is a *gap-divisibility constraint*, not an independent
+injection — it re-expresses the `(g − 1)` gap-excess currency in another
+coordinate, and since the gap term is H1-free bookkeeping, the
+ord-lattice memory channel cannot be the globality source the rank-1 bar
+needs. An informativeness probe supports this empirically: at `p = 3`
+(140,571 block exits), the later-retouch rate of true carry primes
+(0.9719) and of a matched control prime set (0.9642) differ by 0.8
+percentage points — no memory signal over the base rate. (The control
+changes the gap conditioning along with the prime set, so this removes
+the presumption of informativeness rather than proving its absence.)
+
+**Census facts of record, and the pilot correction.**
+
+- Conservation: 100,554 seeds, 7,751,665 `T`-states to the first hit of
+  1, 1,888,645 anchor hops, 1,354,874 generalized exits, 990,642 with
+  empty stretch, 364,232 nonempty blocks (18,140 after merged-orbit
+  deduplication).
+- Stretch-length distribution 1..7: 232,594 / 97,105 / 31,808 / 2,134 /
+  550 / 30 / 11.
+- Door-regime type-A (`g_exit ≥ 2`) share by stretch length: 0.728630 /
+  0.787416 / 0.284331 / 0.529522 / 0.818182 / 0.866667 / 0.454545 —
+  non-monotone, with a pronounced dip at stretch length 3 (9,044 type-A
+  against 22,764 bank-rise).
+- **Correction of record (the dip explained; do not file it as
+  structure):** the length-3 dip (0.284331) is not a structural signal.
+  Deduplicating by entry state collapses the dip cell — (d odd,
+  m ≡ 5 mod 8), which carries 63% of the length-3 stratum at in-cell
+  type-A share 0.0029 — to a handful of states whose B-exit mass is the
+  single block at `(d, m) = (1, 61)` (orbit value 121, on the dominant
+  convergence funnel; ~20% of odd seeds < 20000 traverse it). Raw
+  length-stratified shares at length ≥ 3 are individual-block
+  biographies; structural claims read the deduplicated tree, where no
+  anomaly persists. Structure that IS proved here (elementary,
+  enumeration-verified): `g = 1 ⟺ (d odd ∧ m ≡ 1 mod 4) ∨ (d even ∧
+  m ≡ 3 mod 4)`; at `d` odd the mod-8 split (`m ≡ 1 mod 8` stays at
+  depth 1, `m ≡ 5 mod 8` climbs to depth ≥ 2); no bank rise from depth
+  1; and the escalator law (a regime hop from depth `d` lands
+  `≥ ⌈d·log_2 3⌉ − 1`, so every (odd, 5 mod 8) block is a near-critical
+  staircase prefix — the door's staircase family met in vivo).
+- **Pilot correction.** On the strict regime (`g = 1`, `m' ≤ m`,
+  `d' ∈ {⌊d log_2 3⌋, ⌈d log_2 3⌉}`), odd seeds `3 ≤ n < 100000`, ≤ 400
+  anchor hops, among type-A exits: length-2 `g = 3` share
+  `24785/32287 = 0.767646`; length-1 `g = 3` share
+  `14804/54272 = 0.272774`; length-2 `g = 2` share
+  `4840/32287 = 0.149906`. The quoted pilot pair "0.768 at length 2
+  versus 0.150 at length 1" conflates two different gap statistics: both
+  quoted decimals are length-2 figures, at `g = 3` and `g = 2`. The
+  stated comparison's actual second member is 0.272774.
+
+**Scope fence (load-bearing).** Every orbit enumerated here reaches 1.
+The census establishes **nothing** about a divergent orbit, about H1, or
+about L527. It can falsify unconditional identities and price candidate
+state variables — which is exactly and only how it is used above.
+
+Runnable checks (beside the 3.4 scripts in `evidence/`): the
+independent re-implementations `evidence/indep_census.py` (structural
+counts, the face table over all exits),
+`evidence/indep_census_blockexits.py` (the face table restricted to
+block exits — reproduces 150,713 / 13,488 / 95,554 / 41,671 / 9,475 /
+4,013 exactly), `evidence/indep_pilot_and_pd.py` (the strict pilot
+table to six decimals), `evidence/indep_controls.py` (the ord-lattice
+lemma, the twin-lane sign mutation, the informativeness probe); the
+generator of record `evidence/block_census.py` with its data artifacts
+(`block_census_results.json`, the three TSV tables — byte-identical
+across three runs on record); and the dip analysis
+`evidence/dip_aggregate.py`, `evidence/dip_mechanism.py` (the three
+coset lemmas + escalator law, enumeration-verified),
+`evidence/dip_realized.py`, `evidence/dip_dedupe.py` (the dedup
+collapse; logs beside each).
+
 **Obstruction record (dead candidate, do not retry).** The LOCK-ratchet
 linear law `E + (Δlog₂m)_+ ≥ ((5 − 3·L3)/5)·Q` is refuted on the flat
 family (`3d' = 5d + 2g`) at `(d, g, d') = (13, 2, 23)`, `Q = 65`, by the
@@ -255,7 +377,8 @@ corollary).
 **THE SATURATED FLAT FAMILY — the wall against clearance-priced exit bars
 (proved statement, tier 0, own-chain; the proof walked line by line by a
 non-author fresh-context pass within this front's chain — not tier 1, the
-pass is same-chain).** For every `d >= 1` choose `g in {2,3,4}` with
+pass is same-chain).** Minted as L597 — see
+math/g1_tower/L597_saturated_flat_family/. For every `d >= 1` choose `g in {2,3,4}` with
 `d + g = 0 (mod 3)`, and put
 
     d' = (5d + 2g)/3,  A = d' + g = 5(d+g)/3,  s = 2^g - 1,
@@ -333,6 +456,82 @@ the entire "multiply conditional coset costs" class should not be retried.
 cofactor conditioning; nonempty-stretch exits without zero-prelude
 coverage; the H-REC/H-DROP comparison as an increment sign (both signs
 occur — the height column below).
+
+**Obstruction record — the record-increment law (the sharpened exit
+question's first full design), and its death by theorem (tier 0).** The
+posed bar — per-exit payments
+`Σ_exits [(g_exit − 1) + v_3-writes + access-deficit] ≥ φ(Q)` under
+suffix-record × first-failure × moving-threshold conditioning — is DEAD,
+on three independent walls, each theorem-backed:
+
+1. its `v_3` currency is false as stated — the advertised
+   `v_3(m') = 1 + v_3(g/2)` at even exit gaps fails 13,488 times on
+   150,713 even-gap block exits; the exact law is the state-conditioned
+   dictionary of the block-level census above (walling brick: THEOREM U
+   reduced mod 3, with the `a = b` cancellation face);
+2. its cheap-window support lemma is false (the killed lane below;
+   walling brick: Gelfond–Schneider + Kronecker–Weyl);
+3. its access currency `I_J` (newly exposed inverse-cylinder bits) is
+   NOT a function of the data the bar conditions on: the same finite
+   block word has a realization with `I_J ≈ |word|/2` (minimal lift) and
+   one with `I_J = 0` (the Mersenne post-tape lift) — walling brick:
+   **extended post-tape universality**
+   ([[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|the lead]]),
+   whose THEOREM 2 realizes any finite window of positional data —
+   parity word, depths, gaps, bank comparisons, regime/exit types,
+   stretch lengths, 3-adic writes, pd flags, clearance thresholds — on a
+   positive integer orbit strictly after tape exhaustion, with access
+   payment exactly 0 (bank-rise exit classes included).
+
+**The obstruction class, exactly (the CGN lesson completed by
+theorem):** no true statement of the form [finite window of positional
+anchor-stream data] ⟹ `I_J ≥ 1` exists. Any surviving instrument must
+consume (i) the infinite tail itself (divergence or H1's
+eventually-always quantifier), or (ii) the seed's own bitlength — the
+per-orbit INEFFECTIVE variant the
+[[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note]]
+admits — or (iii) archimedean orbit-vs-own-seed data, which the
+cross-horn entry-6 fence pre-kills through L326.
+
+**Globality-candidate triage (all three named candidates dead):** the
+ord-lattice memory channel is a gap-divisibility constraint (the census
+block's LEMMA: `p | m ∧ p | m', p ≠ 3 ⟹ ord_p(2) | g`) — the `(g−1)`
+currency in another coordinate, H1-free bookkeeping; the 3-adic write
+budget is positional on the post-tape family (LEMMA C of the post-tape
+lead) and the flat family bounds it while its reset is unbounded; the
+cheap-window Ostrowski skeleton is dead with its lemma. **Consequently
+the bar of clause 1, as a finite-window additive local-currency
+inequality, is DEAD — not unproved.** The surviving bar shape is the
+per-orbit ineffective quantifier (conclusion non-uniform in
+`bitlength(n)`), or an instrument consuming the infinite tail directly.
+
+**The pinch, re-aimed (design finding, tier 0).** LEMMA A of the
+post-tape lead makes the bank comparison positional —
+`m' ≤ m ⟺ 2^{d'+g} > 3^d` whenever `m ≥ 2^g − 1`, and
+`2^{d'+g} < 3^d ⟹ m' > m` unconditionally in `m` (the positive-sign
+direction needs only `m ≥ 2^g − 1`: the integer `(2^{d'+g} − 3^d)m ≥ m`;
+the negative side is `< 0 < 2^g − 1`; measured 1,781,129 hops, 0
+exceptions). So the bank is NOT archimedean data — the door's
+two-completion pinch must put **integrality itself** (tape-finiteness of
+the 2-adic seed `ν(w)`) on the R side; the
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]
+lead carries the exact statement (L527 ⟺ TIF\*) and the sign-site
+(`C_{N+1} = 3^{ω_N}C_N + ω_N·2^N`). Instruments pricing the bank on the
+R side are pricing a Z_2 quantity twice. Stability caveat carried
+honestly: THEOREM 2's window stability is asymptotic in the
+representative ("for all large t"), not immediate.
+
+**Killed lane — the cheap-window run cap.** For every `0 < δ < 1` and
+every `L ≥ 1` some orbit of `d ↦ ⌈d·log_2 3⌉` has `L` consecutive
+iterates with `{d·log_2 3} > 1 − δ`: no finite `N(δ)` run cap exists —
+the obstruction is simultaneous density of `(α, α², …, α^L)` on the
+torus (Gelfond–Schneider transcendence of `α = log_2 3` +
+Kronecker–Weyl), NOT an exceptional orbit, so no three-distance/CF
+estimate can restore a cap. Executed witnesses kill the advertised toys:
+`N(1/2) ≤ 12` fails at `d_0 = 15,252` (run 14); `N(1/4) ≤ 6` at `12,835`
+(run 7); `N(1/10) ≤ 3` at `12,999` (run 4). Witnesses:
+`evidence/staircase_counterexample.py` (exact integers; output JSON and
+log beside it).
 
 2. **Quantifier discipline (mechanical).** Hypothesis exactly H1's reduced
    form — for every `V`, eventually every pd anchor has `Q_r > V` (TENDING;

@@ -2,7 +2,9 @@
 name: g0_cycles/L575_corner_deviation_gap_fence/evidence
 desc: |
   Machine evidence for L575, two independently written legs: the
-  fence (letter/run laws brute-forced, the closed-form caps
+  fence (letter/run laws brute-forced, the repaired cell translation
+  swept under v_2(n+1) < A, the predecessor witness checked outside
+  that fence, and the closed-form caps
   s_2 <= 114 / 190, the s_1 >= 49 band condition, the h <= 138 comb
   cap, and the vacuity verdicts on L573/L574; 15 checks), and a
   no-shared-code re-derivation of every cap in pure integer
@@ -19,7 +21,7 @@ updated: 2026-07-29T13:37:02Z
 [[g0_cycles/L575_corner_deviation_gap_fence/_index|..]]
 
 [[g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py|main.py]]:
-entry point; exit 0 = green. Runtime ~1 min; runs util/gap_bound.py
+entry point; exit 0 = green. Runtime ~5 s; runs util/gap_bound.py
 then util/independent_caps.py.
 
 ***

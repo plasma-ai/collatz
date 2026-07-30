@@ -601,3 +601,153 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.8 — the seam-page repairs, the two-family fence, and THEOREM N
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-30T05:41:20Z. Iteration label: 1.8.
+
+**Records:** all three current and correctly pinned — ATTACK `1.8` (codex
+seat; the activity row carries no model column, standing canon-friction
+entry covers attribution), CONVERGE `1.8`/opus-5 (matches
+`steps/04-CONVERGE.md` pin), RESOLVE `1.8`/fable-5 (matches
+`steps/05-RESOLVE.md` pin). No record failure this iteration. Staged-package
+digests spot-verified against RESOLVE's table (band.py `9ec77780…`,
+main.py `93b04e32…`, `_index.md` `c48586b9…` — all equal).
+
+**Central claim audited:** the composite the staged package files — (a) both
+seam pages repaired faithfully against the two-lot refuted-as-stated report
+with every surviving core preserved (reset_toll_ceiling: consecutive-tail
+scoping + bank-sign fix + narrowed reopening item 1 + Q=V=0 wording + the
+cofinal red-leg; even_bank_ledger_cap: stage-doubled witness removed with
+its convergence certificate, endpoint pairing fixed, the adaptive word
+promoted to corner witness); (b) the adaptive-band induction
+`|R_j − τ_j| < 1` on four exact certificates; (c) the cofinal-inventory
+fence (Families P/Z — no density/mass/run/slope law follows from H2's
+cofinal bounded-clearance inventory at the L577 ledger level); and (d)
+THEOREM N (near-critical sparse selection: slope runaway + divergent ledger
+series + pd-density zero + quadratic skipped mass, with the all-`n` band
+lemma as R1-repaired at hypothesis `Δ_0 ≥ 7`) — the record's flagged lead
+finding.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, mine this session:
+
+1. Hand re-derivations of the newest least-audited paragraphs — RESOLVE's
+   R1 repair: the reachability reduction (`aΔ − 1 − β ≥ Δτ_0 + δ` ⟺
+   `aΔ ≥ 41/20`, the log₂3 terms cancelling exactly; Δ ≥ 4 via
+   `3^80 > 2^121`, checked 80·log₂3 ≈ 126.8), the growth invariant
+   (`Δ_n(7log₂3 − 10) ≥ 5log₂3 − 9/5`; at Δ = 7 reduces to
+   `220·log₂3 ≥ 341` ⟺ `3^220 > 2^341`, checked 348.7 > 341; integrality
+   upgrade to `Δ_{n+1} ≥ Δ_n + 1`), the steady/climb clause partition
+   (`β + δ < 1/2` ⟺ `4^20 < 2^9·3^20`, both window cases walked), and the
+   R1 breakage itself (Δ_0 = 3: top ≈ 0.340 < W ≈ 0.635 — the gap was
+   real, the repair is sound). Claim B's induction re-walked: base j=0..2,
+   all four certificates ((5/4)³ < 2 worst-case j=2; (9/8)^6 > 2 i.e.
+   531441 > 524288; 16 < 18; α < 1), both cases resetting one side from
+   the case hypothesis. Claim A's counterinput re-computed:
+   `2^{ΣQ−S1}P³ = 32/27 > 1` at (1,0,4/3) with ΣQ ≥ S1 false. Family-N
+   structure walked: shallow scores 3−4j rel. exit, first shallow
+   Q = 9−σ ≥ 7 > 5 (not pd), deep Q = 5−σ ≤ 5 (pd), far-future
+   majorization by strictly decreasing deep scores.
+2. Computational: ONE fresh re-run, my own digest-verified copy
+   (`tmp/review18/band_copy.py` = `9ec77780…`), exit 0, printed output
+   read this session: all eight certificate legs OK, 120 blocks with
+   every window reachable and `Δ_{n+1} ≥ Δ_n + 1` at every block, band
+   held at every one of 120 blocks (max e_n = +0.418 inside the 0.465
+   envelope), pd = one per block (density 1/7344 on the checked prefix,
+   decaying to 6.07e-33), harmonic minorant 2.189/120 blocks, and BOTH
+   hypothesis mutations fire with exact certificates (Δ_0 = 3 via
+   `3^60 < 2^101`; Δ_0 = 4 via `3^100 < 2^161` — both re-checked by hand).
+
+The break I hunted and did not find: a later-block window unreachable
+despite Δ_n ≥ 7 (the growth invariant closes it); a sign slip in the two
+certificate reductions (both re-derived exactly); a climb-phase envelope
+violation (the clauses partition on the sign of e_n); a shallow anchor
+walking back into the pd set (cone-tightness pins it out, and mutation (a)
+fires when slack is given); a non-strict band passed off as strict (leg H
+now checks strict — RESOLVE's hardening).
+
+**Chain findings adopted:** RESOLVE's R1 (SUSTAINED as a real defect in
+CONVERGE's staged addendum, repaired before filing — the Δ_0 ∈ {3,4}
+breakage is exact); RESOLVE's convention-8 scrub (session labels caught in
+CONVERGE's staged drivers, scrubbed); CONVERGE's three evidence notes
+(reset-toll certificates explained on the page; leg (F) mutation now
+computation-driven; leg (H) strict) — all discharged in the final package.
+CONVERGE's breakthrough flag on THEOREM N SUSTAINED at its honest rung:
+the band-transplant from the anchor index to the selected boundary is a
+genuinely new move on this ground; candidate proof awaiting adversarial
+audit, tier 0, no tier asserted.
+
+**Not verified, held at stated standings:** THEOREM N's two-letter family
+band (finitely verified only — the proved all-`n` band is the one-letter
+sub-family, and the page says so); the sub-geometric-growth question (open,
+not needed); L577/L578/L579 remain tier 0 (g1's channel; docket #2 re-keys
+both repaired pages plus the new leads); the three staged pool leads
+unchanged. The GT-FLOOR grading (captain p8 4767BB69) is recorded as a
+separate addendum below once executed at this seat.
+
+Fingerprint: appended after wrap-up writes land.
+
+### Addendum — the GT-FLOOR grading (captain docket 4767BB69, same session)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+Timestamp: 2026-07-30T05:41:20Z (session continuing past it). Label: 1.8.
+
+**Grading verdict on the sealed verifier's two-iteration docket: ASSERTED.**
+The report (787 lines, read whole from the steward's committed branch bytes —
+the branch is unmerged; merge is PREPARE's) holds. Legs, each judged at this
+seat: (1) keeper D1 (the structurally disjoint reverse-lift reproduction)
+re-run fresh from branch-extracted bytes — exit 0, tail byte-matches the
+preserved output, verdict line printed; (2) keeper B1 (exact dyadic
+summation, every pre-threshold block paid) re-run fresh — exit 0, tail
+byte-matches, integer majorant ceiling 960187; (3) independence re-checked
+from the committed blind-checks record: two auto-wired subscriptions removed
+before any read, inbox `[]` throughout, no inbound merge, base move
+cause-probed exactly per the pre-adjudication term (this branch's commits
+ancestors of the parent, nothing upstream entered); (4) the composition's
+two load-bearing steps re-derived by hand this session — the
+collision-freedom embedding (a synchronized collision on one orbit forces a
+periodic tail, so an infinite orbit's values lie in distinct classes and
+embed whole in a transversal) and the dyadic summation
+(Σ_j 2(j+1)(2^{−jδ1} + C·2^{−j(1−δ2)}) < ∞ for δ1 > 0, δ2 < 1); (5) the
+L393(b) one-direction repair confirmed on the live row text (captain item 4).
+
+**What it licenses, exactly:** the tree can warrant TIER 1 on the FLOOR
+statement — every divergent positive shortcut orbit has convergent
+(odd-point) reciprocal sum — the sealed pass is the independent
+fresh-context adversarial verification and this non-author grading closes
+the chain. The row edit awaits the mint (captain item 5, MANAGE routes; no
+row exists, so no tier is asserted anywhere yet). The downstream sentence
+"hence kill(DIV) and kill(FD)" stays DEPENDENCY-HELD at L393(a) tier 0 —
+the dual reading is on the filed page.
+
+**Adoption executed (captain item 2):** the four flagged keeper legs
+(B1/B2/D1/R5) adopted whole into
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/evidence/verify/`
+with an aggregator `evidence/main.py` (run fresh this session: exit 0,
+`OVERALL PASS -- all four verify legs green`); the import lead's page
+carries the statement, composition, verification record, dual reading, and
+scope. Gates: wiki lint zero notes on the new pages (71 inherited baseline),
+ledger current, reflint clean.
+
+**Routed onward (not this seat's):** captain item 3 — commission L393(a)'s
+independent verification with the stated independence discipline (root-level
+or cross-front; NOT g2p-affiliated, NOT the scout) — and item 5 (minting)
+go to MANAGE this iteration; the scout's verdict-gated filing debt needs the
+coordination note (root filed under the captain's adoption directive — no
+double-filing); the steward's retirement (finished, 907C4616) is MANAGE's
+record.
+
+Fingerprint (computed after all wrap-up writes, covering both the 1.8 entry
+and this addendum): `b3161a4d8f946ae4e7b5529beb678cb273489de0`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

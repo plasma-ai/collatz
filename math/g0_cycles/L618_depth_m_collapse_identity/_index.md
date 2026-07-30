@@ -1,0 +1,78 @@
+---
+name: g0_cycles/L618_depth_m_collapse_identity
+desc: |
+  L618 (depth-m collapse identity package): the exact transfer
+  determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
+  K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
+  with initial data (0,1) on L337(N1)'s shared recurrence — the
+  depth-m generalization of L337(N2)'s adjacent Wronskian, with W2S
+  the m = 2 instance; the matching-sum S-unit form of K; the gcd law
+  gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
+  EXACTLY cross-conductor coprimality, never new information); the
+  depth-3 closed form, odd and prime to 3. No Archimedean bound on
+  K is claimed. Proved; map: exact (3x+1)/2^e steps.
+tags: []
+sources: []
+id: L618
+statement: |
+  Words, rho(w), and D(w) = 2^{E(w)} - 3^{|w|} as on L375; standard
+  ladder s_j and convergents p_j/q_j of log2 3 as on L337, with
+  rho_j = rho(s_j), D_j = D(s_j), and L337(N1)'s continuant
+  coefficients A_n = c_n = 3^{q_{n-2}} H_n (H_n = sum_{t<a_n}
+  3^{(a_n-1-t) q_{n-1}} 2^{t p_{n-1}}), B_n = d_n = 2^{a_n p_{n-1}}.
+  For 0 <= r < j define the depth continuant K_{r,r} = 0,
+  K_{r,r+1} = 1, K_{r,n} = A_n K_{r,n-1} + B_n K_{r,n-2}. Then:
+  (i, transfer determinant) rho_j D_r - rho_r D_j =
+  (-1)^{r+1} 2^{p_{r+1}+p_r-2} K_{r,j} for all 0 <= r < j — at depth
+  m = j - r = 1 this is L337(N2)'s adjacent Wronskian (K = 1), at
+  m = 2 it is the W2S identity of L576's dossier (K_{j-2,j} = A_j),
+  and the proof is inverse-free (no division, no modular inverse).
+  (ii, S-unit form) K_{r,j} is the matching sum of the path with
+  vertex set {r+2, ..., j}: over all matchings by adjacent pairs,
+  a matched edge (n-1, n) carries weight B_n and an unmatched vertex
+  n carries weight A_n; expanding each H_n writes K_{r,j} as an
+  explicit 2-3-monomial sum with all coefficients 1.
+  (iii, gcd law) gcd(K_{r,j}, D_j) = gcd(D_r, D_j) for all
+  0 <= r < j: the transfer cofactor's gcd with the deep conductor is
+  exactly the cross-level conductor gcd — governed by L337(N6)'s
+  divisor law and L372(iii) Theorem CG's uniqueness (the sole
+  nontrivial instance through j = 16 is gcd(D_4, D_11) = 23, hence
+  gcd(K_{4,11}, D_11) = 23 at depth m = 7, and any universal
+  coprimality reading of a depth-transfer cofactor is false).
+  (iv, depth-3 closed form) K_{j-3,j} = 3^{q_{j-2}+q_{j-3}} H_j
+  H_{j-1} + 2^{a_j p_{j-1}}, odd and prime to 3 (the first summand
+  is odd and divisible by 3, the second an even positive power of
+  2). NOT claimed: any Archimedean bound on K_{r,j} — at j = 14,
+  r = 11 the cofactor carries 16,609,676 bits against |D_14|'s
+  16,785,897, so identity plus coprimality supplies no size
+  certificate (the usable-collapse obligation UC_mS on the
+  area_r_usable_depth_collapse door is a pose, not part of this
+  claim). [map: exact (3x+1)/2^e steps]
+status: proved
+tier: 0
+depends_on: [L337, L375]
+created: 2026-07-30T02:15:00Z
+updated: 2026-07-30T02:24:28Z
+---
+
+# g0_cycles/L618_depth_m_collapse_identity
+
+[[g0_cycles/_index|..]]
+
+[[g0_cycles/L618_depth_m_collapse_identity/_proof|_proof]]: ...
+
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/_index|evidence/]]: Exact-integer checks for the L618 depth-m collapse identity package.
+main.py certifies the CF digits of log2 3 (alternation + mediant
+crossing), builds the ladder, and checks all four clauses: the
+determinant at all 91 pairs r < j <= 13 with K recovered
+independently by exact rational elimination, the matching-sum form
+by explicit matching enumeration at m <= 6, the gcd law with the
+(11, 4) = 23 instance and depth-3 coprimality, the closed forms and
+the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
+
+***
+
+**Roadmap.** Independent adversarial audit (the open act; enters the
+verify pool's next docket). Consumers: the
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.

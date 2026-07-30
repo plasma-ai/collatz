@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T05:48:47Z
+updated: 2026-07-30T06:13:04Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -128,6 +128,14 @@ substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
+inventory level: no Shparlinski 2014 prime-power paper exists; the
+1999 Konyagin-Shparlinski book carries no pointwise short-window
+prime-power statement; the p = 3, k growing, full-index regime is
+Korobov's, all equidistribution (enemy direction). The one pointwise
+repulsion species at theorem level is the p-adic two-log floor
+(Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,
 shares with L337's convergent ladder the rungs (3,2), (8,5),
@@ -140,6 +148,15 @@ named Upgrade is DELIVERED on this entry: (UW)/(UT), proved
 mechanical-word pair is +2^x 3^b exactly, and rho at every mediant
 lies in the parent hover coset with the sign resolved by parent
 side; runnable evidence attached. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break/]]: Open lead (a walling result with structure): what a fixed-window
+rung-to-rung transfer of the windowed coset minima can and cannot
+be -- the exact quantity that fails to transfer (the integer lift
+of the transported carry), a proof that the natural repairs are
+circular as exact identities, and the measured binding structure
+(membership dead at two pairs, lift alone binding at the
+anchor-perfect pairs). Kills the cocycle-repulsion opener; the
+windowed-minimum door itself stays open. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum

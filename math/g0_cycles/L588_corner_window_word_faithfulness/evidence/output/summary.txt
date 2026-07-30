@@ -84,6 +84,15 @@ at-horizon error in [1.296484925663E-12, 1.296484925663E-12], envelope 5.1012555
 [ok] word-level frame: x 3^i > floor 2^{c_i} over the proper prefix implies min_{i<j} x_i > floor, confirmed on 51984 cases across five floors (no orbit value used in the hypothesis)
 [ok] relaxed multiplier at mu > X_WORD is still below 1+6e-12, so the above-floor frame carries the same certified envelope
 [ok] the x=165 frame-deletion witness has threshold 1106233681/5077565 and does not lift: x = 165 + 2^28 t above X_WORD keeps the same 17 letters but descends at j=17, so the frame is essential only below the floor
+[ok] frame-free sub-horizon: RHO(j,c) < T'_odd (2^c - 3^j) at every 1 <= j <= 122 and every admissible c
+[ok] sub-horizon worst cases land as recorded: j=41 at c=65, j=121 at c=192 clearing the floor by under 20 percent, j=122 at c=194
+[ok] first failure is exactly (j,c) = (123,195): the smallest admissible c at j=123, with the envelope above 8e22 there
+[ok] cap ceiling at (123,195): the extremal chain assignment is cap-feasible (2^73 <= 4 X*) and its exact carry meets the floor, so every cap-derived envelope fails at j=123
+[ok] (3/2)^125 < T'_odd <= (3/2)^126, the chain-carry scale bracket
+[ok] word descent at j >= 123 forces c_j >= 195 (2^194 < 3^123), so the realising class modulus 2^{c_j+1} >= 2^196 exceeds the window width by a factor of at least 2^123
+[ok] residue-class modulus is 2^{c_j+1}: the length-17 word of x=165 (c_17=27) is invariant under +k 2^28 and broken under some +k 2^27, and the length-6 word of x=7 (c_6=13) likewise under 2^14 versus 2^13
+[ok] clause (iv) brute force: 3000 window inputs agree frame-free at every index through 122 (366000 comparisons), and the off-window control x=165 first disagrees exactly at j=17
+frame-free sub-horizon: worst envelope 9.577271780450E+21 at (121,192); first failure at (123,195) with envelope 8.998369465186E+22
 
-ALL 32 CHECKS PASSED
+ALL 40 CHECKS PASSED
 Claim-bearing arithmetic: exact int/Fraction only; decimal displays are non-deciding.
