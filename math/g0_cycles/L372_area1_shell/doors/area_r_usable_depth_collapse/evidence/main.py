@@ -1,4 +1,4 @@
-"""2.4 CONVERGE — new work: does the staircase cover generalize from area 2 to area r?
+"""Does the staircase cover generalize from area 2 to area r?
 
 The repaired L576 bridge is the r = 2 instance of a pattern whose r = 1 instance
 is L372's area-1 shell.  The three shifts T2=(0,0), X2=(1,0), H2=(1,1) are the
@@ -62,7 +62,7 @@ def heights_of(letters: list[int]) -> list[int]:
     return h
 
 
-print("2.4")
+print("area_r evidence")
 print("# Area-r staircase cover: derivation checks")
 print()
 

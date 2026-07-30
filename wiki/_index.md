@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-07-28T13:04:11Z
+updated: 2026-07-30T02:08:28Z
 ---
 
 # collatz
@@ -19,7 +19,7 @@ naming. Binding for every node that writes into math/.
 approaches: the two-completion lens with executable wall scoping, the covariance
 kill test, the two-pass novelty audit, the creature test, the sign
 classification, dedupe-before-testing, composition-over-search, kill-first
-pre-spawn economics, the instrument-record template, and the two minting process
+pre-spawn economics, the instrument-record template, and the minting process
 laws.
 
 [[canon_friction|canon_friction]]: The standing register of where the canon

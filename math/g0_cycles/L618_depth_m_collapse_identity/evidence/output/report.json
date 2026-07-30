@@ -1,0 +1,86 @@
+{
+  "checks": [
+    {
+      "name": "cf_sign_alternation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cf_mediant_maximality",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "word_lengths_match_q",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "word_sums_match_p",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shared_recurrence_rho_D",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_i_determinant_all_pairs",
+      "pass": true,
+      "detail": "91 pairs"
+    },
+    {
+      "name": "clause_i_K_by_rational_elimination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_ii_matching_sum_m_le_6",
+      "pass": true,
+      "detail": "63 pairs"
+    },
+    {
+      "name": "clause_iii_gcd_law_all_pairs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_iii_rho_coprime_D",
+      "pass": true,
+      "detail": "(control for the L375(i) import)"
+    },
+    {
+      "name": "clause_iii_counterexample_11_4",
+      "pass": true,
+      "detail": "m = 7"
+    },
+    {
+      "name": "clause_iii_depth3_gcds_all_one",
+      "pass": true,
+      "detail": "j=3..13"
+    },
+    {
+      "name": "clause_iv_depth2_closed_form",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_iv_depth3_closed_form",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_iv_depth3_K_coprime_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clause_iv_w2s_anchor_at_aj1",
+      "pass": true,
+      "detail": "a_j=1 levels: [2, 6, 12, 13]"
+    }
+  ],
+  "total": 16,
+  "failed": 0
+}

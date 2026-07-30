@@ -95,16 +95,23 @@ return_time_census_path map]]; its funded work passes this door in
 two planks, credited separately and only as follows:
 
 1. **Word-faithfulness (gap r1; the soundness plank).** A minted
-   claim proving: for every odd x in the corner window and every
-   step index below the horizon 137528045312, integer descent at j
-   equals word descent at j, with ascent unconditionally faithful
-   from rho > 0 — with runnable exact-arithmetic evidence for its
-   certified continued-fraction envelope (every proper-prefix
-   descent threshold at or below 8.32e21, strictly below the window
-   floor, through the horizon). Partial credit only as an exactly
-   scoped sub-horizon or sub-window statement with the obstruction
-   to the rest named. No tier is asserted by the author; the
-   claim enters the verify pool like any survivor.
+   claim proving the following. Put X_w = 8320000000000000000000 and
+   J = 137528045312. For every odd x in the explicit corner window
+   11235001691093021257303 <= x <= 17233559145553948757361 and every
+   1 <= j < J, word ascent implies x_j > x unconditionally from
+   rho_j > 0; if x_i > X_w for every 0 <= i < j, then integer
+   descent at j equals word descent at j. Consequently the first
+   integer-descent index equals the first word-descent index
+   whenever either is below J, and for a hypothesized cycle minimum
+   the above-floor frame holds at every proper prefix. At every such
+   word-descent index, the claim carries runnable exact-arithmetic
+   evidence for the certified NORMALIZED threshold envelope
+   (mu_j/x) rho_j/(2^{c_j}-3^j) <= Theta* < 8.3185621513e21 < X_w,
+   mu_j = min_{0<=i<j} x_i, through the strict horizon. Partial
+   credit only as an exactly scoped sub-horizon or sub-window
+   version of this framed statement, or of the unframed statement,
+   with the obstruction to the rest named. No tier is asserted by
+   the author; the claim enters the verify pool like any survivor.
 2. **The class-level computation (gap r2; the scale plank).**
    Credited only against a validated port: first an
    interval-restricted run on a 2^30 sub-band of the window with
