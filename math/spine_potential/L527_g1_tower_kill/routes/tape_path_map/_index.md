@@ -44,8 +44,10 @@ the two meet only at the war statement itself.
    tier rides the open shells.
 
 2. **HELD — [[g1_tower/L601_tape_infinitude_form/_index|L601]], the
-   tape-infinitude form (tier 0, read live; the standing verify docket
-   carries its fresh-context pass).** **L527 ⟺ TIF\***: every parity
+   tape-infinitude form (tier 0, read live; its pooled docket pass
+   returned refuted-as-stated on card-surface defects with the core
+   ν/TIF\* content and the H1⇒DIV\* note independently re-derived
+   SOUND — the card carries the repairs).** **L527 ⟺ TIF\***: every parity
    word with DIV\*(w) ∧ H1(w) has 2-adic seed `ν(w)` with infinitely
    many nonzero binary digits — the war statement in tape currency,
    with the single non-positional input named (integrality of `ν(w)`;
@@ -55,7 +57,10 @@ the two meet only at the war statement itself.
    reduction — the link buys the vocabulary, not distance.
 
 3. **HELD — [[g1_tower/L600_post_tape_universality/_index|L600]],
-   post-tape universality (tier 0, read live; same docket).** No
+   post-tape universality (tier 0, read live; its docket pass refuted
+   the THEOREM 2(3) clearance-stability clause — excised on the card —
+   while T1, LEMMA A, and the zero-access components survived; this
+   link rides only the survivors).** No
    finite window of positional anchor-stream data forces a new
    inverse-cylinder bit: any proof of TIF\* consumes (i) the infinite
    tail, (ii) the seed's own bitlength, or (iii) pre-killed archimedean
@@ -128,11 +133,25 @@ The composed warrant of the contiguous held prefix is tier 0 (links
 2–5 are tier-0 rows and leads; link 1 alone is tier 2) — the map
 asserts navigation, never standing.
 
+**First inhabitant asset on the gap docket (navigational, tier 0):**
+the AP-ramp family
+([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
+candidate proof, non-author audit pooled at the fleet level, graded
+rank 1 on this shell's ladder) is the first explicit infinite
+DIV\*∧H1 family with `ν(w)` proved-candidate irrational — the first
+object of the exact kind t2's strengthened wall demands (consuming
+`ν(w)`-integrality). It kills a slice, never L527: the transfer gap
+from eventual-AP schedules to arbitrary DIV\*∧H1 words is the whole
+remaining distance and is named on the lead.
+
 ## The shorten answer of record
 
-This map was charted at the same reconciliation that walled the tape
-lane and priced the SUST instrument: the gap did NOT shorten — the
-instrument space narrowed (branch (i)-via-tape dead; fixed-shift
-blindness named; the common-supplier hope refuted) and the walls are
-now theorem-grade on their carriers. Navigation improved; distance did
-not.
+This map was charted at the reconciliation that walled the tape lane
+and priced the SUST instrument, and re-reconciled after the
+clearance-side coset closure: the gap has NOT shortened — the
+instrument space narrowed again (branch (i)-via-tape dead; fixed-shift
+blindness named; the common-supplier hope refuted; and the clearance
+map's coset/S-unit injection faces priced closed, so the surviving
+demand load concentrates on exactly this map's currency — integrality
+of `ν(w)`), and the first candidate inhabitant family stands on the
+docket. Navigation improved; distance did not.

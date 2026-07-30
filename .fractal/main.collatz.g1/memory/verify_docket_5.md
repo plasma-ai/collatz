@@ -5,8 +5,12 @@ desc: |
   steward (verify_supply_package): the supply crew's mint package
   L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
   staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-  joint package). Priced at PLAN 3.8 ($150). Status: SPAWNED +
-  STARTED at COMMIT 3.8, freeze pin 837cce4d.
+  joint package). Priced at PLAN 3.8 ($150). Status: DISCHARGED at 3.9
+  — all four rows refuted-as-stated by radio (child-authored
+  provisional; grading = MANAGE 3.10 after the report merges); REPORT
+  READY on the steward's branch. L613 carries a FLEET-CRITICAL but
+  repairable scope gap. Freeze pin 837cce4d; freeze discipline stands
+  until the report merges and repairs execute.
 tags: []
 sources: []
 created: 2026-07-30T09:58:00Z
@@ -14,6 +18,38 @@ updated: 2026-07-30T09:58:00Z
 ---
 
 # verify_docket_5
+
+**L613 verdict (in by radio late 3.9, completing the docket):
+refuted-as-stated** — five findings: the FLEET-CRITICAL Eulerian
+finite/infinite scope gap (proof lines 133–137 infer global
+no-onset/no-rarity claims from rotation on a finite word; the missing
+extendability step is load-bearing; REPAIRABLE — fresh-symbol
+prefix/tail construction gives a density-1/2 fixed symbol with pair
+multiplicity 1, so the core square-root rate ceiling survives), the
+evidence note miscounting 14 checks as 13, a tautological
+vertical-family author check, a floats-in-"exact"-driver defect, and
+the clause (f) even-M threshold not exact. Steered-by consumers named
+by the steward: the supply-lane successor pose and the
+single_sided_supply_channel lead — both re-read at 3.10 intake.
+Artifact: the steward's harness/logs/l613_eulerian_scope_finding.txt.
+
+**Verdicts in by radio at 3.9 (child-authored provisional; grading =
+MANAGE; reports/harnesses on the steward's branch, merge at 3.10
+PREPARE):** L610 refuted-as-stated (live L591 dependency fails
+verify.md(e) + a false fixpoint-certificate direction note; the
+independent mathematics survived). L611 refuted-as-stated
+(card-surface: the Evertse 2004 carrier prints `{1,…,r}` at (1.3), an
+undisclosed source typo; **the ESS Theorem 1.1 import itself audited
+source-correct** — consumers stay conditional on the row, not dead).
+L612 refuted-as-stated (false density-modulus scale note — the explicit
+epsilon=1 modulus uses B_2, not B_1, exact exponents
+793437161472 vs 8.6e19 — plus failed load-bearing dependency edges to
+out-of-batch tier-0 L580 and non-passing batch-internal L611; the
+fixed-span census, uniform density formula/order, return-gap quantile,
+and no-onset cut survived conditional on repaired passing carriers).
+L613 in progress. Repairs queue for the 3.10 adjudication wave after
+the report merges; freeze discipline on L610–L613 statements binds
+until the docket closes.
 
 **Status: SPAWNED + STARTED at COMMIT 3.8 (the MANAGE session died
 mid-battery with the seed staged-and-verified; the spawn completed at

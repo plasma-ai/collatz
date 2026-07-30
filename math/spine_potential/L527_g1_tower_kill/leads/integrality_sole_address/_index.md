@@ -155,3 +155,22 @@ numerical bound, or any L591 face. **No novelty is claimed:** L600/L601
 already own the obstruction class and its integrality address, the ray is
 L34's, the backward kit is Krasikov–Lagarias via L96, and the fleet-wide
 Steiner / Simons–de Weger prior-art sweep remains owed.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 2 of the 3.9 intake, steering-grade.** Not an
+instrument: a routing theorem-pair (L614's corollaries plus the exact
+finite-window exchange rate) that names the sole surviving supply-side
+address and rejects consume-the-tail-only postings at posing time —
+adopted as binding on this front's poses on the supply lane. The
+S-unit/radical and coset closures on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door independently corroborate the routing: every priced currency has
+either died as an accounting shadow or been proved slack, and what
+survives at the door is exactly this entry's address (the integrality
+of `nu(w)`, TIF\*'s content). Consumption condition: the successor
+problem this entry re-points at — a genuinely infinitary, tail-coherent
+integrality theorem at the weighted/depth-marked transfer-operator
+form — is spawn-decision material for the front's next planning pass;
+its per-orbit ineffectivity hazard is priced by the entry itself and
+stands.
