@@ -13,12 +13,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:16:56Z
-updated: 2026-07-30T21:29:11Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/_index|..]]
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/_index|aggregate_output/]]: ...
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/candidate_legal_word_probe.py|candidate_legal_word_probe.py]]: Section 3's family driver: constructs the 2^28-word family, certifies
 every word-grade predicate in the scaled exact forms (proved strip and

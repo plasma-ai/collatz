@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif
@@ -22,8 +22,9 @@ updated: 2026-07-30T13:27:09Z
 several depths, DIV* iff 3^k > 2^p measured on six periodic words,
 nu < 0 with nonzero high-band bits, the eventually-periodic formula
 matched against the raw residue in 24 cases, and the bridge lead's
-gcd-23 witness confirmed outside the DIV* class, with a
-one-mutation scratch-copy audit.
+gcd-23 witness confirmed outside the DIV* class, the one-way
+implication isolated, and the exact 1110 overlap witness checked,
+with a three-mutation scratch-copy audit.
 
 ***
 
