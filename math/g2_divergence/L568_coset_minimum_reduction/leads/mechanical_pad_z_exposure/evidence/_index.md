@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:25:00Z
-updated: 2026-07-29T21:24:28Z
+updated: 2026-07-30T04:42:27Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence
@@ -24,6 +24,8 @@ updated: 2026-07-29T21:24:28Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/main.py|main.py]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/mingap_ceiling_check.py|mingap_ceiling_check.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/ra_next_rung/_index|ra_next_rung/]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/wall_squeeze_probe.py|wall_squeeze_probe.py]]: ...
 

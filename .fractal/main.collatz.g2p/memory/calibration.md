@@ -12,7 +12,28 @@ updated: 2026-07-29T17:35:00Z
 
 # calibration
 
-Current picture (through iteration 4's REVIEW):
+Current picture (through iteration 5's REVIEW):
+
+- **Iteration 5 planned vs recorded**: planned ceiling ≈ $430–450
+  (ATTACK cap 35, CONVERGE ≤ 150, RESOLVE ≤ 120, REVIEW ≤ 55, MANAGE
+  ≤ 15, attached rest ≈ 20). Recorded: ATTACK $13.56 (44 min, codex —
+  UNDER its cap, no overshoot this time); CONVERGE ≈ $248 by budget
+  delta (vs ≤ 150 — the depth overrun a FOURTH time: 12-claim verdict
+  index, an independent no-sympy instrument, the two CIRC identities,
+  the full-window quantification pass, the subsumption table; spent
+  per the attack charge, and it also produced this iteration's decisive
+  novelty fact); RESOLVE ≈ $18 (77-check stand-on verification + the
+  membership census — max-effort seat, tiny spend: the observed band
+  for RESOLVE is now $18–180, judge by product); REVIEW ≈ $30–35 with
+  the full filing docket. Iteration ≈ $320–340 — inside ceiling despite
+  the CONVERGE line. NEXT heavy-chain pricing: CONVERGE ≤ $250 (the
+  observed number, stop pretending $150), RESOLVE ≤ $120 kept, ATTACK
+  codex cap $35 kept (observed under).
+- **Steward observed**: pool2 completed a six-lot docket (five frozen
+  rows + conditional sixth with $179 of readings) — verify pricing at
+  $220–250 for 5–6 rows CONFIRMED twice now.
+
+Previous picture (through iteration 4's REVIEW):
 
 - **Iteration 4 planned vs recorded**: planned ceiling ≈ $330
   (ATTACK ≤ 30, CONVERGE ≤ 120, RESOLVE ≤ 100, REVIEW ≤ 45, attached

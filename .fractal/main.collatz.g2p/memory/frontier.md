@@ -8,257 +8,230 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-07-30T02:05:00Z
+updated: 2026-07-30T05:20:00Z
 ---
 
 # frontier
 
-## The live target and its state (after iteration 4)
+## The live target and its state (after iteration 5)
 
-**The band-narrow half of clause (iii)'s enemy space is DEAD in the
-values form — L584 minted** (audits.md 4.4, verdict SURVIVED; the
-whole chain 6/6 HELD through two independent passes + the review's
-own from-scratch battery):
+**The center gate's first probe is EXECUTED and filed — the
+rung_transfer_break lead** (audits.md 4.5, verdict SURVIVED; probe
+done-condition met in full, chain 12/12 HELD through two independent
+passes + this seat's own re-runs):
 
-- **L584** (`g2_divergence/z/`, tier 0 candidate proof, evidence green
-  from its committed home): Lemma P (all-rung plateau, exact
-  endpoints, min over ALL phases), Lemma D+ (conductor sandwich, no
-  Baker), Theorem C (cell fire at every rung h' ≥ 8, B_safe ≥ h'−2 —
-  **(R-a) DISSOLVED**), Theorem U/Corollary U′ (intercept absorbed at
-  one bit via the in-corpus occurrence input — **(R-b) DISSOLVED**;
-  defect tolerance d at length (d+1)Λ). Exact form
-  Λ = (2+a_{k+2})h' + 2h − 3. Four exact ceiling points through
-  (176251,111202).
-- **The deviation-rate fence is the word-combinatorial lane's EXIT
-  product**: a divergent orbit must break the slope-1/L3 Sturmian
-  language once every Λ(k) steps at every scale — and the lane is
-  FINISHED: three downstream compositions self-bricked (excursion
-  count: leaving the band is free; F-D pricing: deviations force
-  nothing about depth; entropy rate standalone: degrades where the
-  enemy lives), and the contiguity dichotomy is settled DO-NOT-FUND
-  (RESOLVE's saturating-schedule witness: one language violation per
-  35 letters saturates the fence and satisfies every word-level
-  ledger). All bricks recorded on h2_cap_div's dead list.
-- **The surviving obligation, exact**: **(RES)** on h2_cap_div —
-  derive a contradiction from {F-D graded count + tame values
-  O(p^{1/9}) + near-Sturmian stretches < Λ(k(b))} or name the exact
-  additional ledger row. The missing contradiction is in the VALUES
-  (one fixed integer realizing every prefix at unbounded precision)
-  — word-level ledgers provably do not self-contradict.
-- **The next input is value-side**: (a) the sponsor steer (0F096D05):
-  door program orients on the CENTER GATE — windowed <2>-coset minima
-  at S-unit conductors, L568 rung-transfer induction — BY NEXT
-  MANAGE; first probe = state the k→k+1 implication at the eight
-  verified rung pairs, locate the break. (b) The root's correction
-  (79DEAAAA): the contiguous-dwell dichotomy went to ROOT's manage as
-  its funding candidate — superseded on my side by RESOLVE's closed
-  verdict (radioed at P8 BCAC4B1F); Corollary U′ logged by root as
-  the surviving fence. (c) F2/entropic_bulk holds the
-  entropy-purchase-rate input (≥ 1 deviation per Λ steps) — its
-  door asks for exactly such a profile-free statistic.
+- **The break, named and BINDING, two components**: (1) the integer
+  lift λ of the transported carry — the full-period transport law
+  provably loses it (λ_{t+1} = 2λ_t + p_t − q_t; minimal witness
+  "5 ≥ 11" at (5,3)→(8,5)); (2) the head/window re-anchoring failure —
+  membership of transported carries in the previous pinned window is
+  0/200000 at (46,29)→(65,41) and (65,41)→(84,53), both signs. At
+  anchor-perfect pairs (δ = −27/−84) the lift ALONE kills the transfer
+  (λ bit lengths 6.3e4–1.6e5 at pinned minimizers).
+- **The natural repairs are circular BY EXACT IDENTITY** (CIRC-1/2):
+  λ_t·D·D_p = D_p·y_t − D·r_t − σ2^t and Ω(t) = D_p·y_t − D·r_t − σ2^u
+  identically — wrap-bit-run control and any winding-repulsion
+  hypothesis ARE the windowed-minimum target restated. The
+  cocycle-repulsion opener is WALLED by theorem.
+- **The probe family is EXHAUSTED**: every transfer shape dead by
+  witness (RT-P, CC), identity (CIRC), brick, or 0-hit measurement.
+  The surviving interface is the DOMINANCE form ("guarded minimizing
+  carries ≥ previous pinned-window head minimum") — position species
+  at O(log D) offsets; even granted it reaches only the guarded
+  fragment. Next pose at the door: NOT another transfer shape — buy
+  position/anchor content or a different repulsion species.
+- **The twin seam (new)**: sign-blind conductors give twin data free
+  for FULL cosets only — fixed anchored windows see disjoint stretches
+  (10214057 ≠ 19344295 at D = 1738366812781). Windowed twin data
+  require transporting the anchor.
+- **(RES) on h2_cap_div is UNCHANGED** — the value-side input it
+  demands now has three candidate suppliers for 4.6's PLAN: (a) the
+  scout's center_gate_descent_equivalence (radio C28AE3C4/CD8C6E66:
+  exact zero-loss one-step descent, NO discrete log, machine-checked
+  at all 7 spine pairs — route center_gate_descent_transfer filed on
+  L528's ladder, MERGEABLE at 25c0b9b), (b) the research front's
+  consolidation f0b84ffb (transport_window_induction sharpened with
+  the 0/7 anchored-telescope brick + β=0 phase list; ladder_step_closure
+  fan closed form, no dlogs — INDEPENDENTLY CORROBORATED by this
+  iteration's chain: phases δ=−27/−84, σ′ rules, 0-hit walls), (c) the
+  dominance/DL-POSITION lane. STANDING FIX adopted: merge children's/
+  siblings' ladder filings BEFORE PLAN prices an attack on those
+  ladders (this iteration attacked ground f0b84ffb had superseded —
+  coordination cost, found by CONVERGE).
 
-## Filed (iteration 4; all tier 0 unless cited)
+## Filed (iteration 5; all tier 0)
 
-- **L584 minted claim-complete** (page + 4-leg evidence battery, bare
-  run exit 0 in committed home; RESOLVE's three statement repairs
-  applied at filing: entering-value exact side condition, pigeonhole
-  integrality, exact Λ identity).
-- **g2z_all_scale door re-scoped**: sentence-level headline was stale
-  (L362 tier 1 proves the tail sentence) — values form is the live
-  content, both residuals dissolved; irrationality-measure fence
-  re-scoped (upper-bound role only); the same stale fence sits in
-  L261's Theorem Z text and L441's (R-b) gloss — tier-protected, the
-  door carries the cross-reference until their re-verification cycles
-  absorb it.
-- **mechanical_pad_z_exposure lead**: item 4 = theorem with exact
-  side condition (advertised form fails exactly at D = 1: (1,1),
-  (3,2)); four exact points; item 5 = slow family dead at EVERY base
-  (2^24699 → all scales; intermediate exact frontier 2^125717);
-  increment (a) consumed.
-- **h2_cap_div**: enemy map updated (band-narrow DEAD, (RES) stated,
-  way-in (c) consumed, way-in (e) center gate added); dead list +4
-  bricked poses with the saturating-schedule reopening check (L581
-  S-escape along the schedule — bounded, unverified leg).
-- **windowed_minimum_bound**: clause-(iii) surviving-space paragraph
-  updated to L584 + (RES).
-- **Map of record entry 3**: band-narrow arm closed, frontier scoped
-  to the band-wide case, value-side successor named. Gap stays open.
-- **reset route SP2 binding clause** (adjudication: SP2 STANDS,
-  confined to obstruction (iv)'s reopening condition; class
-  restriction = constancy razor, never an escape).
-- **L393(b) one-direction repair** (tier 0; equivalence overstatement
-  fixed). **L416 display debt: already discharged upstream** (line
-  carries ellipsis). **L547/L563 display flags from radio: MOOT** on
-  this branch (canonical gate green, verified twice this iteration).
-- **Adopted intakes (both evidence re-run bare by me, green)**:
-  root's even_bank_ledger_cap (ranked: fence, not pose; surviving
-  corner is CARRY-face kill(FD) — root's docket) and research's
-  rho_coset_identification upgrade (no mint — L585/L586 not my
-  block).
-- **(BOTH SIGNS) sweep: CLEAN** — every reference on my surfaces
-  already carries the iff form. **L577 map-entry-2 citation: STANDS**
-  (repaired row keeps clauses (A)–(E) + the H1 restatement).
+- **rung_transfer_break lead** (L568 shelf) + 3 evidence legs
+  (main/adversarial/window_census), all re-run green from the
+  committed home; scoped to on-branch citations only (the f0b84ffb
+  corroboration one-liners QUEUED for after the 4.6 PREPARE merge).
+- **windowed_table_pass door: ASK MET** — lot 5 consumed as the
+  independent evidence leg at L568 `evidence/windowed_table_independent/`
+  (LOT5_AGGREGATE PASS from the tracked home, table sha256 0a54b76d…;
+  the five convention choices RULED as the pinned reading on the door).
+- **windowed_minimum_bound door**: port coordinate (filed at PLAN,
+  before pricing, per the one-bit steer) + the first-probe outcome
+  section (break, walls, dominance residue, twin seam).
+- **L568 roadmap** rewritten (table pass met; scope_fence_overlap now
+  carries measured content; next = successor species at the bound door).
+- **L581 repair** (pool1 lot 1): the corollary's Γ→∞/B1-miscite
+  argument WITHDRAWN, sentence carried by L584 Theorem C + L362;
+  depends_on extended; evidence re-run green.
+- **L571 repair** (pool1 lot 2): clause (v) re-scoped to the witnessed
+  closure inventory; the window-tuned/arbitrary-finite-U branch fenced
+  UNPROVED and load-free; evidence re-run green. The L571 → L302 chain
+  proceeds against the repaired clause set only.
+- **ra_rung_cell intake** (graded vs L584): 4 runnable legs adopted at
+  mechanical_pad_z_exposure `evidence/ra_next_rung/`, ALL re-run green
+  (indep_cf, indep_z --stage new, ceiling_law_derived, plateau_zero_row);
+  adoption note with the D = 1 Lemma-A-gloss correction and the
+  conditional-frontier rider verbatim.
+- **board_composition_path map**: entry 16 refreshed (table leg), entry
+  17 (g8) carries the re-price record — the third deferral's reason is
+  FILED (sequenced behind the successor pose; no margin spent).
+- **audits.md 4.5**: SURVIVED, with one record failure booked —
+  CONVERGE's undisclosed instrument crash at its section 14 (bounded:
+  no verdict moved; never cite CONVERGE's own lot-5 cross-read).
 
-## Dead, with bricks (adds to iterations 1–3)
+## Dead, with bricks (adds to iterations 1–4)
 
-- **The advertised simple ceiling identity ⌊L*′ − log2 D⌋** — exact
-  integer counterexample at (3,2); survives as theorem with exact
-  side condition (only failures: the two D = 1 rungs).
-- **Funding (R-a)/(R-b) as recorded** — burn; both dissolved (window
-  artefacts).
-- **Excursion-count / F-D-pricing / standalone entropy-rate
-  compositions + the contiguity dichotomy as posed** — bricks on
-  h2_cap_div's dead list (each with a computed witness).
-- (Prior bricks stand: seed/gap-only charges (L582+L260(T1)); fast
-  witness; nu-for-S switch; MIN-GAP over-growth; affine family.)
+- **RT-P** (period-reduced rung transfer) — exact witness 5 ≥ 11.
+- **CC** (all-head chain compatibility) — exact witness (even carry 2).
+- **Cocycle-repulsion + WINDING-REPULSION** — circular by exact
+  identity (CIRC-1/CIRC-2); walled by theorem, runnable check.
+- **Membership form of HEAD-WINDOW at the pinned window** — 0/200000
+  at two pairs, both signs.
+- **RT-W (direct pinned-window formula)** — vacuous at every pair.
+- (Prior bricks stand: band-narrow half via L584; excursion-count /
+  F-D-pricing / entropy-rate / contiguity; seed/gap-only charges;
+  fast witness; nu-for-S switch; MIN-GAP over-growth; affine family.)
 
-## Subtree (after PREPARE 4.5 merges; MANAGE reads these)
+## Subtree (state after MANAGE 4.5)
 
-All five ready children MERGED at PREPARE 4.5 (l566_rung 13.3,
-ra_rung_cell 22.1, scout 23.1–23.2, verify_g2p_pool1 whole,
-wall_estate 21.1); pool2 mid-iteration, untouched per the fleet rule.
+MANAGE 4.5 executed: **l566_rung, ra_rung_cell, verify_g2p_pool1
+RETIRED** (parked, branches kept — all merged at PREPARE 4.5, products
+filed at REVIEW 4.5). **pool2 and wall_estate merges DEFERRED to
+PREPARE 4.6** with reason: this node's 4.5 filings are uncommitted
+until COMMIT and PREPARE owns the merge choreography (same rule as
+4.4's pool1 deferral); retire both at MANAGE 4.6 after integration.
+Scout steered (A78A1367: captain's program relayed on its ask +
+first-probe outcome + P-descent stays top + route grading at 4.6);
+root escalation sent (3925D9CC: L588:194 fix relay + the recurring
+opus→fable serving deviation on scout surveys). No spawns (docket #3
+gate unmet — recorded); no re-arms.
 
-- **Scout: ON TRACK, merged through 23.2.** Probe queue executed
-  whole on the detached seat, all five items graded: P1 band-narrow
-  LIGHT via complete factor census (consumed upstream by L584,
-  consonant verdicts); stage_end realizer equivalence CLOSES the
-  enemy-search lane (bounded ratio iff fixed realizer,
-  machine-checked; route filed with 3 evidence scripts) and re-poses
-  the open gap as non-realizability forcing; anchor-ladder battery
-  exhausted (residual = clock coupling alone); spray-dock registered
-  statistic FALSIFIED on data (conditioned ratios exactly 1);
-  phi_aff filed with evidence. It recorded my re-aim (center gate
-  outranks word-side; route re-grade vs L584+(RES) at next weave).
-  Spend read owed at MANAGE (was $665.85/$700 at 18.1 — tranche
-  near exhaustion; re-arm decision is MANAGE's).
-- **l566_rung: COMPLETED, merged at 13.3** ($167.83/$250 at last
-  read, finish authorized per waiver rulings B8306A47/84ED618B).
-  13.3 product: reduction-stability determination (both w-transport
-  arms priced, no-avatar premise refuted and corrected,
-  repetition-invariance lead), evidence leg at 64 checks / 14
-  mutation controls, review audit survived. Its two named-intake
-  display offenses (L547 ROUND-UP, L526 unmarked ROUND-DOWN) are
-  RESOLVED on the merged tree — parser-verified fixes landed.
-  Retire at MANAGE.
-- **ra_rung_cell: COMPLETED, merged at 22.1** ($47.97/$250 honest
-  early close). Verdict lives in ITS NODE MEMORY ONLY
-  (memory/verdict_ra_next_rung.md, ceiling_law_derived.md + 4
-  scripts) — NO corpus filing: next rung (50508,31867) cells fire,
-  ceilings 37633/125758 law-exact third point, frontier to 2^125718
-  conditional, ceiling law derived + zero-row theorem, audit
-  survived. Corpus intake owed at MY altitude, graded against L584
-  (its third exact point corroborates L584's corrected ceiling law;
-  its Lemma A gloss overstates by one exactly at D = 1 — correct at
-  adoption). Retire at MANAGE.
-- **verify_g2p_pool1: COMPLETED, merged whole** ($159.83/$220).
-  Full five-lot REPORT.md (1528 lines) + RECORD.md now on disk at
-  its node dir. Verdicts: L581/L571/L564/L563 all refuted-as-stated
-  WITH surviving parts scoped (L581 principal implication SURVIVED —
-  defect = the corollary's miscited evidence leg, repair via
-  L362/L584 cites; L571 (i)-(iv) survived; L564 (1)-(4) reproduced;
-  L563 plus-side reproduced); lot-5 windowed table delivered
-  (18-row CSV, two disjoint legs byte-identical, consistency riders
-  with the 39/3=13@202742 scope counterexample). Next PLAN grades
-  the report and files the four row repairs (L563/L564 via
-  wall_estate; L571/L581 mine). Retire at MANAGE.
-- **wall_estate: ON TRACK, merged at 21.1.** L195/L200 statement
-  repairs filed and gated, rows stand tier 0 (tier-honest,
-  consistent with root docket #1: L195/L200 refuted-as-stated,
-  L196 survived on content). margin_events door reduced to ONE
-  obligation with envelope, event centers, exhibits. Mint package
-  STAGED awaiting ids (mine to issue from L643+ at filing).
-- **verify_g2p_pool2 (docket #2): AT SEA, NOT merged** (fleet rule:
-  stewards merge at completion only) — docket L343-dep → L565 →
-  L566 → L567 → L568 → L582 frozen at dc7eab8c; conditional sixth =
-  band_form_escape fresh pass. **L584 QUEUED FOR DOCKET #3**, with
-  wall_estate's repaired L195/L200 texts + its two staged mint
-  candidates (Theorem R1 margin-window; L200 counterexample family).
-  Docket #3 prices at next PLAN.
+- **wall_estate: FINISHED at 21.3 ($228.37/$300, budget policy;
+  radio 3733E975).** Product: the margin_events GATE THEOREM staged at
+  candidate proof (chain-below-margin exact decomposition; every
+  negative-margin event fires within d_j steps after its gate; the
+  in-window l=1 |m|≥5 obligation is now a ≤3-step boundary layer at
+  Q ∈ [t, t+2]) + P1 proved-rung (e_k ≥ 1 forces m < 0 — P+ lives only
+  on e-drop configurations) + defect identity N1 + valuation-1
+  rigidity; coverage exhaustive < 2^30, twin family exhibited at every
+  scale. **STAGED in its memory/mint_stage/ for MY L643+ adoption**:
+  gate_theorem (+driver), drift_carry_identity_and_p1 (+7 drivers, C
+  scanner sha256-fenced). Terminal handoff at its
+  memory/terminal_handoff.md (P− boundary-layer enumeration and P+
+  carry comparison pinned as successor frontiers). **Debts reassigned
+  to me**: the L563/L564 row repairs (pool1 lots 3–4 — the paths never
+  reached it; wall custody is mine: file at 4.6 or seed a successor
+  estate leaf with them verbatim); the id sub-block earmark L643–L647
+  is HELD, not delivered — the staged mints adopt at my pen (or a
+  successor's seed) from L643+ at 4.6 grading. Verify debt it names:
+  gate theorem + P1 are fresh-context targets; L195/L200 await
+  docket #3.
+- **verify_g2p_pool2: COMPLETE (radio A1715EB3/173099A5, $95.90/$250),
+  NOT merged — merge at PREPARE 4.6** (steward complete, isolation
+  rule satisfied). Decisions it hands up: grading the five verdicts;
+  the L581 route wording pin (sufficiently-late qualifier) at mint
+  time; downstream handling of the four adverse verdicts.
+  Verdicts: **L565/L566/L567/L568 all REFUTED-AS-STATED** (composition
+  clauses whose only warrant is source-only/owed rows; L568's
+  elementary identity layer itself SURVIVED); **L582
+  refutation-failed** (universal completion theorem survives whole);
+  sixth item: **L581 band_form_escape route pass survives** with one
+  product-pin (strict S > ν/3 needs "for all sufficiently late N in
+  B_W"). **The 4.6 PLAN's first docket: grade the four board-row
+  refutations and file the repairs** (my rows, my pen) — the repairs
+  re-scope composition claims onto their actually-warranted clauses.
+- **scout: ON TRACK, 23.3 committed (25c0b9b), tranche ~$450/$700.**
+  Three worth-a-node leads: center_gate_descent_equivalence (P2 probe
+  posed; mints wanted), lemma_f_monomial_window_floor (unconditional
+  D_k/(2D_{k-1}) floor; twin-inhabited exactly), rung_finiteness_ess
+  (ESS-2002 → finitely many event rungs; ineffective). One composed
+  route filed on L528's ladder (center_gate_descent_transfer). SOURCE
+  CORRECTIONS: Shparlinski-2014 NONEXISTENT, KS-1999 attribution
+  FALSE, Korobov owns the regime (prime_power_conductor_frontier lead
+  on L568). Next: probe pass (P-descent, P-floor). Pin deviation
+  recurred (opus requested, fable served) — graded on merits per
+  standing rule; surface to root if it recurs again.
+- **wall_estate context that still binds its intake grading**: 21.2's
+  reframe stands (window law + explicit family (3^(t+3)+5)/16;
+  floor-guarded avoidance dead; obligation sharpened to "no in-window
+  l=1 event with |m|≥5", now boundary-layer-shaped by 21.3's gate
+  theorem); 21.3 CONVERGE's own caution rode radio 302CD7FF — "do NOT
+  adopt the CF brick framing" (the sqrt(j) lead-route form was refuted
+  at its RESOLVE; the refutation note rides the staged wrapper).
 
 ## Pending and gated
 
-- **THE ONE-BIT STEER (ledger-ratified, helm/ledger.md; binds my
-  door program)**: sponsor's verbatim go on the captain's analysis —
-  every front's door program names and attacks its own coordinate of
-  the shared port, the sign/integrality bit of Δ = 2^A − 3^K at the
-  wild places; the chartroom matures vertical transfer up the S-unit
-  conductor tower — **the L568 ladder transport law, MY ground** —
-  as its priority object. The captain owns the program statement and
-  its first lemma target (the rung-transfer lemma), CIRCULATED BY
-  RADIO — read at SYNC 4.5 and reconcile with docket 1 below (the
-  center-gate program IS my coordinate; name it in the door's
-  `_index.md` before pricing). Root position note: first three
-  verify dockets closed fleet-wide, eleven of twelve rows
-  refuted-as-stated with cores surviving, zero unearned promotions.
-- **Display gate, known-baseline (84ED618B applies)**: test.sh is
-  RED post-merge on exactly ONE out-of-area offense —
-  `math/g0_cycles/L588_corner_window_word_faithfulness/_index.md:194`
-  (g0's fresh mint, unmarked round-down `1106233681/5077565=217.86`,
-  true value 217.8677…). Everything before display-gate in the
-  battery is green (ledger, 3× wiki lint, reflint). Not my surface:
-  relay to root at SYNC with the parser-verified fix (mark the
-  display or print `217.86…`), record as known baseline, never hold
-  a gate on it. The L547/L526 offenses l566_rung named are RESOLVED.
-- **Root re-aim (BD5527E1, p7) — RANK AT NEXT PLAN** (artifacts now
-  merged): injection 1 prosecuted (no budget from the ledger /
-  ordered-field / finite-cylinder input); the equality-model enemy is
-  a FAMILY ({1,2} d-word, g ≡ 1, 1-density < 0.29047); the corner
-  pinch conjecture (repetition_length_rigidity lead) — proving it
-  kills the g≡1 d∈{1,2} corner elementarily.
-- **New upstream mints on disk**: L585/L586 (research front, tier 0
-  with adopted verify records — the L585 Theorem R package staged
-  for g2 adoption, grade at PLAN), L588 (g0 word-faithfulness
-  dossier), L576 repaired, seven new L526 routes (g0 ground). New
-  leads now linked on my shelves: gap_cost_dlog_law (L568, root
-  scout — exact dlog law, fitted-polylog fence), plus my scout's
-  class_minimum_inversion and phi_aff_critical_affine_charge (L528)
-  and stage_end_coset_factorization route.
-- **Research L585 Theorem R package** staged for g2 adoption
-  (E5F396C3, p6) — artifacts + id ownership check at next PLAN.
-- **Garcia-Tal custody (2172DD6A)**: build NOTHING on the FLOOR
-  import until root's verifier lands. My lanes unaffected.
-- **FLEET RULE (root)**: never merge an ACTIVE steward's branch —
-  stewards merge at completion only. Binds my PREPARE and propagates
-  into every steering seed I author.
-- **Id blocks**: L581–L584 all SPENT (L584 this iteration; L583 was
-  never earmark-consumed — the earmark for f2_bare_cell_budget
-  LAPSED when 4.2's grading moved on; verify before any L583 use).
-  **New block L643–L667 granted (D37EFF2F), mint from L643.**
-- **Verify pool (the wake)**: L565/L566/L567/L568 + L582 + L584 = 6
-  unverified mints ≥ governor. Docket #2 spawn is MANAGE's tonight.
-- **L571 → L302 chain**: unchanged, sequenced behind pool1.
-- **Stale-fence debt (tier-protected rows)**: L261 Theorem Z fence
-  text + L441 (R-b) gloss carry the sentence-level staleness vs L362
-  — recorded on g2z_all_scale; absorb at their next re-verification
-  cycle (do not edit statement spans).
-- **BHZ Prop 3.3 derivation** — novelty-check debt only (Lemma P is
-  self-contained). **Lemma P exhaustive sweep beyond (176251,111202)**
-  and **the side condition beyond it** — per-rung checkable when
-  needed.
-- **g8 door 3-sided re-price** — DEFERRED again, named (not on the
-  critical path; two consecutive deferrals — next PLAN either
-  schedules it or files the reason on the door).
-- **L587 cover evidence (g0's debt)**: `test.sh` is GREEN on this
-  branch (exit 0, REVIEW 4.4 run) — SYNC's red was the deleted
-  generated index `mag2_census/output/_index.md`, regenerated by this
-  iteration's wiki update. The cover/main.py sub-probe still fails
-  INSIDE L587's evidence leg (files exist nowhere; g0 owes them;
-  non-gating). The waiver issued to l566_rung (A2F6B483) stands
-  harmless — its no-reach branch applies.
+- **PREPARE 4.6 merge queue**: pool2 (complete steward), scout 25c0b9b;
+  parent merge brings f0b84ffb (research consolidation) when root
+  integrates it. MERGE BEFORE POSING on transport_window_induction /
+  ladder_step_closure ground.
+- **Docket #3 (verify)**: NOT spawned at 4.5 (subjects not frozen:
+  wall_estate mints awaited ids; pool2 verdicts now re-price the whole
+  docket). 4.6 PLAN re-prices: L584 + repaired L581/L571 spans + the
+  L565–L568 repairs once filed + wall_estate's mints when committed.
+  ~$250 cap stands as the pricing baseline.
+- **Display gate, known baseline (84ED618B)**: test.sh RED on exactly
+  ONE out-of-area line — L588:194 (g0's mint, bare `217.86`). Relay to
+  root rides MANAGE/COMMIT 4.5. **L563:181 is MOOT** — the line
+  carries `...` and the sweep lists it non-offending (verified by
+  direct battery run this iteration).
+- **L585 adoption**: ranked FENCE + prosecution target (finite-antichain
+  packing on the pinned beyond-Theta tube family), KS-mass lane
+  (L565's ground), outranked by the center gate; corpus wiring rides
+  the 4.6 L565-repair pass (pool2 refuted L565 as stated — rank and
+  repair together). Countersign is root's.
+- **Garcia–Tal custody (2172DD6A)**: unchanged — GT-FLOOR docket
+  returned refutation-failed (D2E78430: PRICING allowed, CONSUMPTION
+  still gated on the root's grade + an independent L393(a) docket).
+  Nothing filed here cites it.
+- **Ids**: L581–L584 spent; block L643–L667 mine; **L643–L647
+  earmarked for wall_estate** (deliver + record in its NODE.md at
+  MANAGE 4.5); my next mint from L648.
+- **Maps: FULL RECONCILIATION DUE AT 4.6** (third-iteration cadence
+  from 4.3) — both maps (div_face_direct_kill, board_composition_path)
+  + the scout's center_gate_descent_transfer route adoption + the
+  shorten-question in the outbox.
+- **Stale-fence debt** (tier-protected): L261 Theorem Z fence text +
+  L441 (R-b) gloss vs L362 — recorded on g2z_all_scale; absorb at
+  their re-verification cycles.
+- **BHZ Prop 3.3** novelty-check debt (Lemma P self-contained) stands.
+- **Deferred consciously at REVIEW 4.5**: L584-roadmap cross-note for
+  the ra intake (the lead's adoption note suffices); l566_rung's three
+  promotion candidates (grade at 4.6 — on-disk, no loss risk).
 
-## Iteration-5 dockets (sequenced at next PLAN)
+## Iteration-6 dockets (sequenced at 4.6 PLAN)
 
-1. **The center-gate door program** (sponsor steer, binds by next
-   MANAGE): windowed <2>-coset minima at S-unit conductors + L568
-   rung-transfer induction; first probe = the k→k+1 implication at
-   the eight verified rung pairs. This is the value-side input (RES)
-   demands.
-2. **Rank the root's re-aim findings** (injection 1, equality-model
-   family, corner pinch) once merged; grade scout 23.1's two
-   worth-a-node routes + wall_estate's R-package candidates (guard:
-   max ~2 ungraded intakes — queue accordingly).
-3. **Steward docket #2 verdicts** integration when they land; L584
-   into the pool.
-4. Maps: full reconciliation due at 4.6 (next iteration = 5th... the
-   third-iteration cadence counts 4.3 → full recon at 4.6) or at any
-   re-arm/tranche judgment.
+1. **Board-row repair docket** (pool2's four refutations — my rows):
+   re-scope L565/L566/L567/L568 onto warranted clauses; L582 survives
+   whole (candidate for promotion staging); L581's route pass product-pin
+   applied. This is also where L585 ranks in (L565's lane).
+2. **The center gate's successor pose**: grade the scout's descent
+   equivalence + the research consolidation (post-merge), then pose the
+   value-side input for (RES) — descent-transfer or dominance species.
+3. **Wall-estate estate grading**: adopt-or-decline the staged
+   mint_stage artifacts (gate_theorem, drift_carry_identity_and_p1)
+   from L643+ at my pen; file the L563/L564 row repairs (paths in the
+   4.5 steering plan §1) or seed a successor estate leaf carrying them
+   verbatim; l566_rung's three promotion candidates join this grading
+   queue (guard: sequence the intakes, max ~2 substantive per
+   iteration — the rest ride named).
+4. **Maps full reconciliation** + route adoptions (the scout's
+   center_gate_descent_transfer recommendation accepted for grading) +
+   shorten-question in the outbox.
+5. **Docket #3 re-price** with the enlarged subject pool (L584,
+   repaired L581/L571 spans, gate theorem + P1, L195/L200, the
+   L565–L568 repairs once filed).
