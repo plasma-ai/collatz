@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T09:36:38Z
+updated: 2026-07-30T11:28:16Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -43,6 +43,14 @@ the source bank is exponential in the landing depth. Elementary +
 effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
+binary block matches: nu is a series of Mersenne deposits (2^g-1)
+at strictly increasing odd scales (F2); termination demands every
+deposit land on a pending 1-bit and zero its window forever (F3);
+equivalently each post-tape hop satisfies an exact congruence of
+length g+d' with defect exactly the next pending one (F4), and H1
+drives demanded match lengths to infinity.
 
 [[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
@@ -139,6 +147,14 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
+w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
+and a self-contained candidate proof (specialized 2-adic Tschakaloff
+lemma, certificate 3^89 < 2^144) gives irrationality for the whole
+even-AP family plus eventual-tail shifts -- the first explicit
+DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+posed sub-problem is the non-author audit; novelty unresolved.
 
 ***
 
