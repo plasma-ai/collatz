@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T02:44:30Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -76,11 +76,13 @@ subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
 fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
-Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'
-explains the ladder's observed recurrences as step data and gives family
-closure across step changes, including the first irregular step -- deprecating
-the 13-recurrence in favor of the law. Tier-0 lead material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
+recurrences as step data. The fan closed form determines the
+transported twist from the determinant mode alone (no discrete
+log); signed closure (q <= 2) is refuted at seven deep conductors,
+and (BETA-CL) shows <2,3>-level closure is automatic, so the beta
+index absorbs the failure. Closed-form sign/beta/phase transport
+at every rung. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]:
 Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is the published

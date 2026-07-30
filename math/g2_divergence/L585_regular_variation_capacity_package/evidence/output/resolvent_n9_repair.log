@@ -1,5 +1,5 @@
 N9 NORM: ||w||_1 = ||mu||_1 lambda/(lambda-1) = 12285/4096
 N9 IDENTITY: Pw = lambda(w-mu) (finite-tail form asserted exactly)
 N9 MUTATIONS: false denominator and duplicated image rejected
-wrote /Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/resolvent_results.json
+wrote output/resolvent_results.json
 RESOLVENT EXACT ASSERTIONS PASSED

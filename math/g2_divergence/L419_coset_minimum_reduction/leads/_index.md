@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-27T16:38:33Z
+updated: 2026-07-30T02:44:30Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/leads
@@ -33,13 +33,14 @@ it; mod D the carry vanishes, so the object is a section statement, not a
 quotient statement. Tier-0 lead material; identifications (i)-(iii)
 machine-checked at the (19,12) conductor.
 
-[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]:
-Open lead: published subgroup-interval counts bound the NUMBER of small coset
-elements, so the windowed bound restates equivalently as discrete-log avoidance
--- the dlogs of the few small elements avoid the wall-relevant windows. Bridge
-priced: the consumable count theorem is prime-modulus and no listed nontrivial
-rung is prime -- named obligations DL-DOMAIN, DL-POSITION, DL-ANCHOR. Relocates
-the mystery from minimum size to dlog position. Tier-0 lead material.
+[[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: the windowed bound restates as discrete-log avoidance
+of a short list -- named obligations DL-DOMAIN, DL-POSITION,
+DL-ANCHOR, priced against the prime-modulus count theorem. The
+(PRUNE) incidence sieve confines the transport route's re-entry
+lanes by any known divisor at any depth (sign-swap lane empty at
+21 of 38 pairs), so DL-POSITION is needed only in the surviving
+lanes; the phase coordinate stays congruence-invisible. Tier-0
+lead material.
 
 [[g2_divergence/L419_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
 Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'

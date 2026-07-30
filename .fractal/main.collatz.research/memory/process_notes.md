@@ -102,10 +102,45 @@ updated: 2026-07-29T21:04:55Z
   does not imply) belong in the body; conditions on the claim's truth
   belong in the statement. Applied to both 5.5 mints.
 
+## Standing rules (adopted from 5.6's verdicts)
+
+- **Label sweep before naming a filed lemma.** CONVERGE named its
+  projection lemma "(LOC)" and caught, one pass late, that the corpus
+  already uses (LOC) on `dlog_avoidance_count` for a different theorem —
+  renamed (PROJ) before filing. Any new named lemma gets a corpus grep of
+  its label before the name ships.
+- **A period table is not an order table.** The 5.6 attack's phase driver
+  checked only `2^period ≡ 1 (mod D)`, not minimality, while its size
+  argument leaned on the phases being minimal; CONVERGE established order
+  minimality independently (prime-by-prime cofactor tests). Any argument
+  leaning on a discrete-log phase being minimal cites an order-minimality
+  check, never the bare period table.
+- **A live steer displaces a stale plan pose — and the record must show
+  the precedence.** The captain's p6 steer (C7172BF5) landed during PLAN
+  and before ATTACK; the attack seat correctly took the higher-priority
+  live directive over the plan's pose. The displaced pose is open intake,
+  never silently dropped (this iteration: family-(1) barrier unification,
+  whole docket intact in plan 5.6 §3).
+
 ## Mint map
 
-L585–L586: **both SPENT at 5.5** (block exhausted; fresh block requested
-from root in the countersign radio, sent at 5.5 COMMIT).
+L585–L586: **both SPENT at 5.5**. Live grant: **L668–L682** (root grant
+0D4B3088), zero minted through 5.6 — 5.6 settled NO MINT (route-local
+sharpen-in-place filings); first intended use of L668 remains the
+displaced barrier-unification pose (or the fan-closure criterion if g2p
+asks for a claim of record at adoption).
+
+- **L585 is TIER 1 as of 5.6 REVIEW** — root countersign ASSERTED (radio
+  D603BD9C) cured the author==commissioner defect; the four-clause
+  card↔report fidelity walk executed at the row edit; committed evidence
+  outputs path-scrubbed per the countersign's repair flag (all legs re-run
+  green). The countersign record lives on the claim's
+  `verification_record.md`.
+- **L586 stays tier 0** — steward-2's verdicts (per root D603BD9C: the
+  L586 whole statement refutation-failed; A4/A6 refuted-as-stated) are
+  radio summaries; grading from report bytes + the merge are owed (MANAGE
+  5.6 / PREPARE 5.7). The walling-hold gate (steward-2 SURVIVED + root
+  countersign + g0 sharpness call) is root's booked docket item.
 
 - **L585 `g2_divergence/L585_regular_variation_capacity_package`**
   (tier 0, status proved): the Theorem R block — 2a RV floor / 2b fenced
@@ -127,6 +162,49 @@ from root in the countersign radio, sent at 5.5 COMMIT).
   its own block on adoption.
 
 ## Open threads and intake items
+
+- **5.6 settled: the conductor-tower rung transfer MATURED and FILED**
+  (audit 5.6 SURVIVED). The captain's p6 steer (C7172BF5) displaced the
+  plan's barrier-unification pose; the chain delivered: the strengthened
+  transport lemma (beta-general, canonical range, exact drift, asymmetric
+  bounds), the fan closed form + (PROJ) + the turn-quotient refutation,
+  (BETA-CL), the closed-form sign/beta/phase shift, and (PRUNE) + the
+  38-pair census. Filed sharpen-in-place on three pages:
+  `transport_window_induction` (route), `ladder_step_closure` (lead, new
+  evidence leg `evidence/main.py`, 19 checks), `dlog_avoidance_count`
+  (the (PRUNE) section; DL-POSITION lane-restricted). **Route price
+  consolidated: DL-POSITION (Fourier-fenced) + DL-ANCHOR + one tier-0
+  anchor bit (L568 BOTH SIGNS)** — items 2/3 dissolved/discharged. NO
+  MINT (route-local sharpening; L668 held). g2p adoption radio + root
+  radio drafted (`tmp/resolve/promote/RADIO_DRAFTS.md`) — COMMIT sends.
+- **Family (1) barrier unification: NOT EXECUTED, open intake** —
+  displaced by the captain's steer before ATTACK; the whole docket
+  (instantiation table, schema theorem, chart-consistency audit, Π⁰₂
+  preamble, L668 mint call) rides plan 5.6 §3 intact. Next in queue
+  behind any standing steer.
+- **Family (2) conditional routes: trigger stands** — 5.7 PLAN poses it
+  in-thread (adelic immunity head start; live carriers per the
+  distillate). If displaced again, record the displacement against the
+  trigger.
+- **Captain's TIF fold-in (6B1D4C5F, second half):** fold g1's
+  tape-infinitude coordinate into the one-bit program statement WHEN
+  g1's staged drafts land — posing-coherence intake for the next pose
+  touching the one-bit program.
+- **NOT VERIFIED riders from 5.6 (must not ride into tracked content
+  unchecked):** the arXiv:2607.24844 citation (postdates knowledge
+  cutoffs; no claim depends on it; NOT cited in any filing); `I = 1920`
+  at rung (149,94) (corpus records it, nothing load-bearing rides it);
+  novelty of the conductor-tower results vs external literature (no
+  bounded search run — the steer recorded no frontier; flag to the front
+  at adoption).
+- **Promotion candidates staged for a future verify gate (flag, never
+  fire):** (i) the ladder_step_closure sharpening bundle (fan closed
+  form + refutation + BETA-CL + closed-form shift) — mature: proof
+  walked by two seats + this audit, evidence leg green ×3 seats; the
+  natural gate is g2p adoption + a verify child (L668 ready if the
+  front asks). (ii) (PRUNE) + census — same bundle, same gate. (iii)
+  The strengthened transport lemma — rides (i)'s gate via the shared
+  evidence leg.
 
 - **External-index column: CLOSED at 5.3 on every reachable reading,
   conditional on Theorem O′ (filed).** All four instantiations (ASS pair /
@@ -223,6 +301,67 @@ from root in the countersign radio, sent at 5.5 COMMIT).
   staging (no action owed from this node).
 
 ## Child lanes
+
+- `mc_universality_gap` (family-3 leaf, $250 cap): **commissioning record
+  (5.6 MANAGE).** Charge: the minimal-gap object — smallest extension of
+  the exact 3n+1 map Conway-style constructions CAN program, exact
+  boundary, per anatomy; survey-first anchors named in the seed.
+  Commissioning door filed BEFORE start:
+  `math/models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/`
+  (open, bar (a) posed-object-with-both-sides-exact / bar (b)
+  published-boundary-already-tight closure). Pricing: leaf solve >= 2 ×
+  own observed burn (~$100) + wind-down + reserve → $250 cap, $90 iter
+  cap, 60m step timeout (fresh leaf; lengthen on demonstrated
+  discretion), leaf 0/0/0, --no-sync --local, --inherit=all with
+  07-MANAGE.md dropped (the one legal seed surgery). Verification ALL
+  GREEN pre-start: config read-back (250/90/60m/local=true); pins
+  codex/gpt-5.6-sol + claude-opus-5 + claude-fable-5 on the attack
+  triple, claude-fable-5 attached; seed block byte-equal to parent's;
+  three fidelity greps = 1 each; commit-auth sentence present; codex
+  math_prompt.md byte-identical, config key above first [section];
+  spawn_check.sh SEED CLEAN (crew). Started at 5.6 MANAGE; active,
+  outbox/public auto-subscribed. 50%/75% marks: $125/$187.50.
+
+- `complexity_equivalents` (family-4 leaf, $250 cap): **commissioning
+  record (5.6 MANAGE).** Charge: a complexity-theoretic statement
+  equivalent to a named Collatz fragment (predecessor-tree search shape
+  first), implication direction + priced bridge + first probe per
+  anatomy; honest no-equivalence closure is full-strength. Its half-built
+  ground is the `complexity_transfer_ledger` lead (L417 ladder) —
+  sharpen, never duplicate. Commissioning door filed BEFORE start:
+  `math/g2_divergence/L417_carry_four_gap_reduction/doors/complexity_equivalent_fragment/`
+  (open, bars (a)/(b) on its face). Same pricing, flags, seed surgery,
+  and verification battery as the sibling — ALL GREEN pre-start;
+  spawn_check SEED CLEAN (crew). Started at 5.6 MANAGE; active. 50%/75%
+  marks: $125/$187.50.
+
+- **Mid-iteration door commit + fingerprint reconciliation (5.6 MANAGE):**
+  the two door filings (+ their two regenerated doors/_index link rows)
+  were committed mid-iteration (door-before-pricing's same-motion
+  provision; also makes the doors visible to the children's first parent
+  merge). After that commit the residual uncommitted claim surface was
+  re-hashed with the exact recorded command and MATCHES REVIEW's 5.6
+  token `0c54de063bbcb325e93343d1fbd28ef88b2ea146` — COMMIT's fingerprint
+  re-run should verify green; the doors ride the earlier commit by
+  design.
+- **Scout: deliberately unarmed again (5.6 MANAGE, recorded reason).**
+  Docket oversupply continues — the sponsor's hardness redirect fills the
+  queue (family 1 open intake, family 2 triggered for 5.7, two leaves in
+  flight, steward-2 grading+merge owed, conductor-tower adoption radio
+  pending). Re-arm is revisited when the wave lands (target: 5.8 MANAGE
+  judges it against the then-standing docket). A scout found dead at its
+  cap would be a MANAGE miss — this is a deliberate hold, not neglect.
+- `verify_capacity_l586` (steward-2): **COMPLETED at $37.42/$150 —
+  retire-on-delivery honored; census verified from its branch** (commit
+  bbedda21: 792-line two-lot report + 466-line plan; verdicts: L586
+  whole-statement refutation-failed; A4/A6 refuted-as-stated; independent
+  harness green). **Merge deferred to 5.7 PREPARE** (PREPARE owns the
+  merge choreography; nothing blocks on it) — reason recorded here per
+  the census law. **Grading from report bytes at 5.7 PLAN** (never the
+  radio summary), with the root's countersign D603BD9C noting the
+  verdicts are already root-acknowledged. LANE CLOSING; the walling-hold
+  gate (steward-2 verdict + root countersign + g0 sharpness call) is
+  root's booked docket item.
 
 - `verify_capacity_l586` (verify steward #2, pooled two-lot docket):
   **commissioning record (5.5).** Vehicle = verify-profile steward; seed =
