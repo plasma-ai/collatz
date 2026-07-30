@@ -124,14 +124,51 @@ DATUM (audits.md 4.9, SURVIVED; second consecutive clean chain):**
 
 ## Subtree
 
-- **scout: ACTIVE**, 23.8 in flight ($475.84/$700 = 68% at REVIEW
-  4.9; filing-debt iteration, no-launch shape — the reorganization
-  the 50% judgment demands is its own current lap). MANAGE 4.9:
-  HOLD, no re-arm; re-arm decision at 23.8 return conditioned on the
-  two route pages (residue-pincer, band-kill) filed + graded. If
-  23.8 returns without the filings, the tranche ends at its cap.
-- **pool3 (verify): AT SEA** ($6.67/$250 at PLAN; lots L571 → L584 →
-  L581 → rung_transfer_break; freeze bfee10d3). Watch only.
+- **scout: ACTIVE**, 23.8 in flight ($581.11/$700 = 83% at MANAGE
+  4.9 — past the 75% point). STEERED (572CF18C, p7): complete 23.8's
+  filing debt, NO new fan-out after its COMMIT (remaining ~$119 does
+  not cover a full priced iteration), hold at minimal burn; the
+  re-arm decision fires on my read of the filed route pages — re-arm
+  is the default if the filings land graded; retirement only as the
+  judged exception.
+- **pool3 (verify): COMPLETED at MANAGE 4.9** ($119.36/$250; clean
+  sign-off F3E54A98, acked). VERDICTS (intake for 4.10 REVIEW, my pen):
+  L571 refutation-failed (the L302 repoint unblocks); L584
+  refuted-as-stated (Lambda vs Lambda+N window-price identity, unproved
+  all-phase endpoint clause, L320(c) tier-0 dependency; fixed-phase
+  Theorem-C core survived); L581 refuted-as-stated ((e) batch
+  dependency via L584 + three statement/evidence defects; main
+  cofinally-tame escape theorem survived); rung_transfer_break lead
+  refuted-as-stated at lot level (12/14 asserted results survived;
+  onset-within-one counterexampled at two spine cells; one consequence
+  sentence overreaches; two evidence legs toothless). Report at
+  `.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md` commit
+  50226448. BRANCH MERGE DEFERRED to PREPARE 4.10 (reason: the
+  adjudication + repairs are filing-pen work; post-REVIEW row edits
+  would stale the 4.9 audit fingerprint). 4.10 REVIEW first order:
+  grade the report against the contract, adjudicate the four lots,
+  repair L584/L581/the lead per the named defects, execute the L571
+  grading + L302 repoint.
+- **pool4 (verify, docket #4): AT SEA — spawned this MANAGE.**
+  Commissioning record: cap $275 vs author attributable spend ~$870
+  (4.8 relocation ~$430 + 4.9 filings share ~$330 + L582 adoption
+  share ~$110) → 25% ≈ $218, floor $50 — cap ≥ both. Freeze 97dee8c3
+  (the 4.9 REVIEW-filings commit, includes the L393 repair). Five
+  lots: (1) L393(a)+(b) REPAIRED — THE SURGE SUBJECT, verdict named
+  first in its summary; (2) post_floor_residual lead; (3)
+  post_floor_counting_fence lead (incl. the 4.9 sections — folds the
+  staged docket-#5 candidates cocycle-subsumption + datum-collapse
+  coverage in); (4) diagonal_exposure_wall + anchored_cost_sign_
+  separation (L581-row in-flight honesty note in seed: dual-reading);
+  (5) the L582 tier-1 verification record (the adoption, not the row).
+  Seed verified: five steward fences + verify fills, pins exact
+  (codex/gpt-5.6-sol/max EXECUTE; claude/fable-5/xhigh others),
+  brace grep clean, PREPARE pin correct, math_prompt.md byte-identical
+  to the canonical fence, config.toml key above first section, NODE.md
+  seed block byte-equal to mine, commit-auth + completion requirements
+  + pointer block present, config: local true / $275 / 2h / 0/0/0.
+  Post-start subscription backstop run: table ZERO ROWS, nothing
+  consumed. First iteration active at 15:42Z.
 - l566_rung, ra_rung_cell, pool1, pool2, wall_estate: retired.
 
 ## Pending and gated
@@ -173,6 +210,19 @@ DATUM (audits.md 4.9, SURVIVED; second consecutive clean chain):**
 - **Ids**: L581/L582/L584 spent; L583 unminted; block L643–L667 mine —
   L643–L646 spent; next mint L647. NO MINT at 4.9 (all product filed
   as sections of live leads — the anti-double-count adjudications).
+
+## Retro seed-defect lesson (booked at MANAGE 4.9)
+
+Pool3's deployed 00-PREPARE.md carried POOL1's stale pin hash
+(f372071c) in its isolation-check lines — the `<commit>` substitution
+was not refreshed at its deploy. Harmless in effect (NODE.md's pin
+governed the verifier's reads; its report quoted the correct
+merge-base bfee10d3) but a real deploy defect the 4.8 spawn-check
+missed: the check read frontmatter pins and NODE.md, never the fill
+bodies. Pool4's deploy substituted the pin programmatically and
+byte-diffed every step against its canonical fence — fills-only
+divergence confirmed. Standing rule for every future steward deploy:
+byte-diff the PREPARE fill's hash lines against the NODE.md pin.
 
 ## Hygiene flags (COMMIT outbox carries)
 
