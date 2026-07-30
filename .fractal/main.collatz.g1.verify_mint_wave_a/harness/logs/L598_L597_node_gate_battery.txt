@@ -1,0 +1,61 @@
+COMMAND: .fractal/main.collatz.g1.verify_mint_wave_a/scripts/test.sh
+Nothing to update.
+g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index.md: Desc is 579 chars; keep descs under 500
+g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md: Desc is 624 chars; keep descs under 500
+g0_cycles/L574_corner_unit_interval_certificate/_index.md: Desc is 571 chars; keep descs under 500
+g0_cycles/L575_corner_deviation_gap_fence/_index.md: Desc is 575 chars; keep descs under 500
+g0_cycles/L576_uniform_area2_exclusion/_index.md: Desc is 734 chars; keep descs under 500
+g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md: Desc is 591 chars; keep descs under 500
+g0_cycles/L587_single_seam_shell_all_magnitudes/_proof.md: Needs desc
+g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/_index.md: Needs desc
+g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/_index.md: Empty content
+g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/output/_index.md: Needs desc
+g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/output/_index.md: Empty content
+g1_tower/L381_u2_collar/leads/_index.md: Needs desc
+g1_tower/L381_u2_collar/leads/_index.md: Empty content
+g1_tower/L381_u2_collar/leads/fiber_condition_is_the_telescope_error/evidence/_index.md: Empty content
+g1_tower/L427_recycling_funnel/routes/_index.md: Empty content
+g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index.md: Desc is 784 chars; keep descs under 500
+g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law/_index.md: Desc is 608 chars; keep descs under 500
+g1_tower/L428_shared_break_ledger/_index.md: Desc is 511 chars; keep descs under 500
+g1_tower/L428_shared_break_ledger/evidence/_index.md: Empty content
+g1_tower/L428_shared_break_ledger/evidence/verify/README.md: Needs desc
+g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index.md: Desc is 510 chars; keep descs under 500
+g1_tower/L577_anchor_clearance_reduction/evidence/verify/README.md: Needs desc
+g1_tower/L577_anchor_clearance_reduction/leads/_index.md: Empty content
+g1_tower/L578_clearance_financing_cap/evidence/verify/README.md: Needs desc
+g1_tower/L579_bounded_recycling_exclusion/evidence/verify/README.md: Needs desc
+g1_tower/L579_bounded_recycling_exclusion/leads/_index.md: Empty content
+g1_tower/L580_bounded_bank_sunit_exclusion/evidence/_index.md: Empty content
+g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/README.md: Needs desc
+g1_tower/L591_linear_forms_import_row/_index.md: Desc is 582 chars; keep descs under 500
+g1_tower/L592_moving_threshold_bridge_height/_index.md: Desc is 633 chars; keep descs under 500
+g1_tower/L593_first_attainer_financing_law/_index.md: Desc is 544 chars; keep descs under 500
+g1_tower/L594_exit_regime_r1_r2/_index.md: Desc is 507 chars; keep descs under 500
+g1_tower/L595_pd_pair_three_log_exclusion/evidence/_index.md: Empty content
+g1_tower/L598_nonincreasing_bank_trio/evidence/_index.md: Empty content
+g2_divergence/L393_exact_factorization/leads/_index.md: Empty content
+g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance/_index.md: Desc is 602 chars; keep descs under 500
+g2_divergence/L568_coset_minimum_reduction/leads/defect_word_supply_classification/_index.md: Desc is 646 chars; keep descs under 500
+g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index.md: Desc is 735 chars; keep descs under 500
+g2_divergence/div/L547_logarithmic_corset/leads/_index.md: Empty content
+g2_divergence/div/L581_supercritical_count_escape/evidence/_index.md: Empty content
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index.md: Desc is 701 chars; keep descs under 500
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/_index.md: Needs desc
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/_index.md: Empty content
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/census/_index.md: Needs desc
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/census/_index.md: Empty content
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/seam_count/_index.md: Needs desc
+spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/seam_count/_index.md: Empty content
+spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index.md: Desc is 737 chars; keep descs under 500
+spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index.md: Empty content
+spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/evidence/_index.md: Empty content
+spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index.md: Desc is 672 chars; keep descs under 500
+spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/_index.md: Desc is 543 chars; keep descs under 500
+spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/evidence/_index.md: Empty content
+spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/evidence/_index.md: Empty content
+No issues found (54 notes).
+No reference issues found.
+lemmas.md is up to date.
+steward gate battery: all green
+EXIT: 0

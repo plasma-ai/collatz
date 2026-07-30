@@ -1,0 +1,12 @@
+COMMAND: saturated_flat_family.py --d-max 300
+PASS  all_identities
+PASS  bounded_gap
+PASS  unbounded_reset_entry_on_domain
+PASS  strictly_growing_reset_entry
+PASS  mutations_fire
+PASS  mutation:wrong_carry_sign fires=300
+PASS  mutation:cofactor_plus_two fires=300
+DOMAIN d=1..300 g in {2,3,4} last_reset_entry=1500
+WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/pin_36_3/math/g1_tower/L597_saturated_flat_family/evidence/output/saturated_flat_family.json
+RESULT GREEN
+EXIT: 0

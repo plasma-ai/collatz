@@ -163,3 +163,159 @@ python3 harness/l593_author_blindspot.py \
 It exits 1 when the frozen analyzer reports no failure although its
 `Q > 0` guard leaves the first-attainer identity unchecked at a zero-clearance
 role. This is a direct reproducibility-note audit, not the disjoint leg.
+
+## L598 non-increasing-bank trio
+
+The L598 verifier uses exact integers only:
+
+```sh
+tmp/venv_36_2/bin/python harness/l598_bank_trio.py
+tmp/venv_36_2/bin/python harness/l598_bank_trio.py --mutate drop_carry
+tmp/venv_36_2/bin/python harness/l598_bank_trio.py --mutate drop_frozen_constant
+tmp/venv_36_2/bin/python harness/l598_bank_trio.py --mutate wrong_e4
+tmp/venv_36_2/bin/python harness/l598_bank_trio.py --mutate weaken_ceiling
+```
+
+The first command must exit 0 and all four mutation commands must exit
+nonzero. Every loop has a printed finite bound. In particular, landing-first
+inversion proves the exhaustive bound `d' <= 632` for the author's stated
+box, and the block-ledger run covers odd `m_0 <= 199`. No binary
+floating-point value participates in a comparison.
+
+### L598 structural disjointness
+
+The author's two frozen-solution controls respectively scan `(m,d,g)` triples
+and use multiplicative orders of 2 modulo `m`; its run controls enumerate
+shortcut-\(T\) orbits forward; and its `E` routine uses doubling plus binary
+search. The verifier instead generates `(d',g)` first, bisects the short
+power-of-three interval forced by the frozen equation, and reconstructs `m`;
+computes `E` by exact 133rd-root Newton descent; and verifies the run bound on
+the abstract strict/frozen block ledger. These generation directions and
+algorithmic primitives do not share the author's enumeration, orbit-census,
+or binary-search bug classes.
+
+The boundary subleg advances one complete anchor block at a time from
+`2^N-1`, `2^N-3`, and `2^N-5` for `N in {50,100,500}`. It checks 72 hops.
+It is non-decorative: `--mutate drop_carry` fails at
+`N=50, offset=1, hop=0`, where the actual carry is 7.
+
+Named failing inputs for the other mutations are:
+
+- `drop_frozen_constant`: the genuine frozen hop `(m,d,g,d')=(1,1,1,1)`;
+- `wrong_e4`: source `D=444`, where the exact Newton route gives
+  `E(D)=6,627,434,399`, not `6,627,434,400`;
+- `weaken_ceiling`: the sharp abstract source-constraint ledger
+  `m_0=1`, depths
+  `[6,627,434,399, 444, 127, 103, 99]`, four frozen hops. It shows that the
+  physical hypothesis must remain strict: weakening
+  `D_max < E^4(99)` to `D_max <= E^4(99)` would yield `N=4 > 3`.
+  This is a boundary-sharpness input, not a claim that the abstract ledger is
+  itself a realized orbit.
+
+### L598 frozen-code cap attack
+
+The author NBT-Q control exposes `--step-cap` but silently returns a partial
+anchor stream at exhaustion. The preserved probe runs that code and counts the
+truncated streams independently:
+
+```sh
+tmp/venv_36_2/bin/python harness/l598_author_cap_probe.py \
+  --author-file tmp/pin_36_3/math/g1_tower/L598_nonincreasing_bank_trio/evidence/nbtq_control.py \
+  --step-cap 100 --seed-max 100000
+tmp/venv_36_2/bin/python harness/l598_author_cap_probe.py \
+  --author-file tmp/pin_36_3/math/g1_tower/L598_nonincreasing_bank_trio/evidence/nbtq_control.py \
+  --step-cap 500000 --seed-max 100000
+```
+
+The first command exits 1: 12,750 streams exhaust, the census totals change,
+but the pinned control still prints `GREEN`. The second exits 0: no stream
+exhausts at the documented default cap, and the printed headline totals are
+reproduced. Thus the failing input is cap 100; the attack diagnoses a
+fail-loud/coverage defect without contradicting the default-run counts.
+
+The exact fourth E-iterate is a second unwatched author surface. This
+temporary-copy probe changes only `E(444)` by one:
+
+```sh
+tmp/venv_36_2/bin/python harness/l598_author_coverage_probe.py \
+  --author-file tmp/pin_36_3/math/g1_tower/L598_nonincreasing_bank_trio/evidence/nbtq_control.py \
+  --seed-max 100000
+```
+
+It exits 1 because the author control reports the false value
+`6,627,434,400` with `failure_count: 0` and `GREEN`; its Q2 failure predicate
+checks only strict escalation. The failing input is source `D=444`. The
+disjoint Newton-root leg above independently confirms that the statement's
+actual value is `6,627,434,399`; this probe refutes evidence coverage, not the
+number.
+
+## L597 saturated flat family
+
+The L597 verifier uses exact integers only and bounds every family on the
+command line:
+
+```sh
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 \
+  --mutate wrong_residue
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 \
+  --mutate skip_parity
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 \
+  --mutate cofactor_plus_two
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 \
+  --mutate drop_carry
+tmp/venv_36_2/bin/python harness/l597_flat_family.py \
+  --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 \
+  --mutate deny_coset_force
+```
+
+The first command must exit 0 and all five mutations must exit 1. The green
+run checks the displayed saturated construction for every `1 <= d <= 500`,
+the separately parameterized fixed-coset family for every
+`2 <= D <= 500`, and one whole anchor hop from each standing boundary seed
+`2^N-1`, `2^N-3`, `2^N-5` for `N in {50,100,500}`.
+
+### L597 structural disjointness
+
+Both author drivers form `b` with Python's modular-inverse primitive and
+replay shortcut `T` forward. This verifier obtains `b` from explicit
+extended-Euclidean Bézout coefficients and starts at the claimed landing,
+undoing every odd move by `(2y-1)/3`. Thus its inverse primitive and
+enumeration direction are structurally disjoint. The separate wall attack
+does not reuse the saturated construction at all.
+
+That attack gives a literal counterfamily to the universal sentence in
+`WHAT IT WALLS`. For each target depth `D`, solve the one congruence
+
+```text
+9t + 3 = 2^(D-1) (mod 2^D)
+```
+
+and put `d=1`, `m=24t+7`. Then the gap is exactly `g=2`, the next anchor has
+depth exactly `D`, and `m = 1 (mod 3)`. The hop identity therefore gives
+`gcd(m,m') | 3` while `3` does not divide `m`, so its novelty factor is
+exactly `3`. It also has `m'<m`, hence full displayed payment 3. This is one
+fixed source coset (`m=7 mod 24`) plus one finite adaptive landing-depth
+coset at each `D`, with reset entry `3D-4` unbounded. It shows that the
+existence of a disjoint saturated hop for each `d` cannot entail that *no*
+finite adaptive-coset argument can force novelty above one. If a narrower
+argument class was intended, neither that class nor a
+transport/compatibility theorem is in L597's statement or proof.
+
+Named failing inputs are:
+
+- `wrong_residue`: `d=1,g=3`, where `5d+2g=11` is not divisible by 3;
+- `skip_parity`: `d=1,g=2`, whose least inverse is the even value `b=2`;
+- `cofactor_plus_two`: `d=1`, where using cofactor 5 destroys the hop
+  identity and backward replay;
+- `drop_carry`: standing seed `2^50-1`, whose first hop has actual carry 7;
+- `deny_coset_force`: target depth `D=2`, where
+  `(t,m,m')=(3,79,15)` has novelty 3, not 1.
+
+The printed green and expected-red outputs are preserved as
+`logs/L597_disjoint_green.txt` and `logs/L597_disjoint_red_*.txt`.
