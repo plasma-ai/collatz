@@ -267,7 +267,11 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   enemy's conductors `3^{D_j}` (kernel face) and
   `Delta_j = 3^{D_j} - 2^{N_j}` (near-critical S-units at calibrated
   distance `rho_j`) are outside the CF-ladder rung family, and
-  L557(c)/L596 (tier 1 read live) forbid transport. Opt-in: re-cut the
+  L557(c) (tier 1 read live) forbids transport — the two-prime coset
+  minimum operates within ONE conductor, never across families. (L596,
+  which carried the same fence beside a duality lemma, is refuted on
+  the live ledger (tier-1 mark off); the fence here stands on L557(c)
+  alone and consumes nothing from L596.) Opt-in: re-cut the
   family specification to the enemy-anchored family with the deposit
   recursion as its native transport law.
 - **Baker/two-log is an order short** (`B^2 log y` against the needed

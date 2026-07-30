@@ -176,3 +176,15 @@ manager.
 1. Prove the re-basing lemma the door names: j >= 2 restores a
    constant D_{x+2} read and any finite U spoils only finitely many
    j — the route from the scoped kill to the unrestricted-U form.
+
+## Verification record (root docket #1, grade of record)
+
+The root's verify steward pass on this row returned
+**refutation-failed on the mathematical statement**: the
+arbitrary-rational realization and the Farkas closure survived the
+pass's strongest attacks. Promotion is blocked ONLY by the L195
+dependency leg (this row's data provenance consumes L195's compared
+window data; L195's own grade was refuted-as-stated against its
+pinned pre-repair statement, with the repair now in place on that
+page). Tier stays 0 until the dependency leg regrades; the regrade
+docket is the root's.

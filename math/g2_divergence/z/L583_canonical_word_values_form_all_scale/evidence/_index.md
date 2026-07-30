@@ -1,7 +1,7 @@
 ---
-name: g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence
+name: g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence
 desc: |
-  Machine evidence for L584, four exact legs: the CF ladder as a
+  Machine evidence for L583 (the remint of L584's surviving core), four exact legs: the CF ladder as a
   certificate chain with Lemma P and both min-over-phase endpoints
   at all seven supercritical rungs, the exact ceiling points with
   the (3,2) brick and its scope condition, the intercept-uniform
@@ -11,33 +11,33 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T01:25:00Z
-updated: 2026-07-30T01:33:05Z
+updated: 2026-07-30T22:06:04Z
 ---
 
-# g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence
+# g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|..]]
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|..]]
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/ceiling_exact_points.py|ceiling_exact_points.py]]: ...
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/ceiling_exact_points.py|ceiling_exact_points.py]]: ...
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/defect_tolerant.py|defect_tolerant.py]]: ...
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/defect_tolerant.py|defect_tolerant.py]]: ...
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/intercept_uniform.py|intercept_uniform.py]]: ...
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/intercept_uniform.py|intercept_uniform.py]]: ...
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/main.py|main.py]]: ...
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/main.py|main.py]]: ...
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/out/_index|out/]]: Machine-written battery output (results.json), regenerated on
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/out/_index|out/]]: Machine-written battery output (results.json), regenerated on
 every run of evidence/main.py. Committed for inspection only;
 carries zero evidentiary weight -- verify by re-running.
 
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/plateau_all_rungs.py|plateau_all_rungs.py]]: ...
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/plateau_all_rungs.py|plateau_all_rungs.py]]: ...
 
 ***
 
 Run from the repo root:
 
 ```sh
-python3 math/g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/main.py
+python3 math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/main.py
 ```
 
 Four legs, run in order by `main.py`; any failure exits nonzero;

@@ -6,8 +6,10 @@ desc: |
   bases, widths 0-6) it checks the door tame clock equals L325(e)'s
   W-tame set elementwise, A = R at odd points with the Syracuse
   cross-representation, and the tame-value bound; on the L34 ghost it
-  verifies the exact last-tame-time law floor(W/(log2(3)-1)) at
-  widths 0-8; plus the mantissa-clock leg (the two-sided bound
+  checks the last-tame-time boundary floor(W/(log2(3)-1)) at widths
+  0-8, where the width-0 row is a sentinel 0, not a member (T_0 is
+  empty; the law holds for W >= 1 — see the lead's verification
+  record); plus the mantissa-clock leg (the two-sided bound
   2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
   orbits, exact, with a dropped-factor negative control). Alignment
   and separation only; proves nothing about divergent orbits.

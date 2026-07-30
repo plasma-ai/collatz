@@ -30,31 +30,25 @@ statement: |
   c_w = sum_i 3^{q-1-i} 2^{j_i}, and c_max(h,q) is its maximum over
   the h rotations. D = 3^q - 2^h; N = h + h' - 2;
   Lambda = N + h'' + h' - 1. Every clause below is stated for EVERY
-  supercritical convergent rung, certified or not (sole exception:
-  Lemma P's all-phase endpoint exactness, scoped to the
-  machine-swept rungs below).
+  supercritical convergent rung, certified or not.
   (LEMMA P, the long plateau -- the CF agreement length, exactly.)
   W(0) = 0 while C(0) = 1, and W(n) = C(n) for every n in
   [1, h + h' - 2]; the letter n = h + h' - 1 disagrees. Hence the
   canonical prefix W[0, L) has at most one defect against the fixed
-  phase for every L <= L* = h + h' - 1, and the shifted window
-  W[1 : 1 + L) is defect-free for every L <= h + h' - 2. ALL-PHASE
-  ENDPOINT EXACTNESS, scoped: at the seven machine-swept rungs
-  through (176251,111202) both endpoints are exact after minimising
-  over ALL h phases -- the minimum phase defect is exactly 1 at
-  length L*, exactly 2 at length L* + 1, and the shifted window's
-  minimum is 0 at length N, 1 at N + 1 -- asserted at those swept
-  rungs ONLY: no universal phase/defect translation is carried, and
-  the cited initial-powers theorem supplies the characteristic
-  numerator, not these all-phase Hamming minima. (The fixed-phase
-  plateau is the corpus form of the published initial-power
+  phase for every L <= L* = h + h' - 1, the shifted window
+  W[1 : 1 + L) is defect-free for every L <= h + h' - 2, and both
+  endpoints are exact after minimising over ALL h phases: the
+  minimum phase defect is exactly 1 at length L*, exactly 2 at
+  length L* + 1, and the shifted window's minimum is 0 at length N,
+  1 at N + 1. (This is the corpus form of the published initial-power
   theorem for Sturmian characteristic sequences -- Berthe-Holton-
   Zamboni, Initial powers of Sturmian sequences, Acta Arith. 122
   (2006), Prop. 3.3 and section 4.2, numerator q_k + q_{k+1} - 2 --
-  imported for the word side; NO novelty is claimed for the
-  word-side repetition. It strictly extends L441 LEMMA S's
-  agreement interval [1, h' - 2] to [1, h + h' - 2] and from
-  certified pairs to every rung.)
+  imported for the word side, with the exact phase and defect
+  translation proved here; NO novelty is claimed for the word-side
+  repetition. It strictly extends L441 LEMMA S's agreement interval
+  [1, h' - 2] to [1, h + h' - 2] and from certified pairs to every
+  rung.)
   (LEMMA D+, the conductor sandwich, all rungs.) (ln2/2) 2^h/q' < D
   < 2^h/q', i.e. h - log2 q' + log2(ln2/2) < log2 D < h - log2 q'.
   Elementary from the two-sided consecutive-convergent estimate
@@ -109,8 +103,8 @@ statement: |
   sub-window is available a bounded distance in. Measured price of
   the intercept quantifier: one bit of ceiling and a window longer
   by the factor Lambda/N (67 vs 68 at (19,12), 490 vs 491 at
-  (84,53), 24737 vs 24738 at (1054,665); windows 230 / 2105 /
-  101013 letters against 83 / 568 / 25780).
+  (84,53), 24737 vs 24738 at (1054,665); windows 312 / 2672 /
+  126792 letters against 83 / 568 / 25780).
   (COROLLARY U', defect-tolerant form.) Let a positive integral
   T-orbit window of length L have a parity word within Hamming
   distance d of a factor of W_gamma for some gamma in [0,1), with
@@ -122,9 +116,7 @@ statement: |
   L >= (d+1) Lambda; a clean run agrees with a window of W_gamma of
   that length, which contains an occurrence of the plateau factor;
   apply THEOREM U there.) CONSEQUENCE, the fence form: at value
-  scale 2^b the least serving rung has h' ~ b (measured at the
-  computed rungs, not derived: no overshoot bound across
-  partial-quotient jumps is carried), and
+  scale 2^b the least serving rung has h' ~ b, and
   Lambda = (2 + a_{k+2}) h' + 2h - 3 EXACTLY (a_{k+2} the next
   partial quotient), so Lambda/B_safe carries a persistent 2h/h'
   term (measured 4.38 / 3.38 / 4.29 / 4.08 / 3.80 at (3,2) /
@@ -149,8 +141,7 @@ statement: |
   between mechanical pads is not a mechanical tail. This closes the
   band-narrow half of the windowed_minimum_bound door's clause-(iii)
   countermodel space in the values form (band-narrow = mechanical by
-  L320(c), tier 0, cited -- this consequence inherits L320(c)'s
-  author-recorded standing): any band-narrow stretch of
+  L320(c), cited as a plain-text pin): any band-narrow stretch of
   length >= Lambda at values <= 2^{B_safe} is impossible, at every
   intercept. It does NOT touch the band-wide half (the F-D graded
   altitude budget), does not prove L528, and delivers no cap on the
@@ -172,10 +163,7 @@ statement: |
   176251 phases at the last two); anchors 208 / 11849 / 24739
   reproduced, third and fourth exact points 37633 / 125758 at
   (50508,31867) and 62888 / 302010 at (176251,111202); occurrence
-  checked at six intercepts x three rungs (that leg certifies
-  occurrence START by position Lambda, i.e. containment within
-  Lambda + N letters; the length-Lambda containment itself is the
-  displayed recurrence function, not that leg); the value bound checked
+  checked at six intercepts x three rungs; the value bound checked
   on 2-adically constructed orbits of 259-274 bits over 260 letters.
   The CF ladder itself is re-derived as a certificate chain
   (alternation by exact power comparison, determinant, positive
@@ -183,29 +171,20 @@ statement: |
   5, 2, 23, 2, 2, 1, 1, ...]. [map: T; q = 3 committed domain;
   word-level clauses are exact integer combinatorics of the CF
   ladder of log2 3]
-status: proved
+status: refuted
 tier: 0
 depends_on:
   - L261
   - L363
   - L441
   - L362
-  - L320
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T18:43:38Z
+updated: 2026-07-30T01:32:13Z
 ---
 
 # g2_divergence/z/L584_canonical_word_values_form_all_scale
 
 [[g2_divergence/z/_index|..]]
-
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/_index|evidence/]]: Machine evidence for L584, four exact legs: the CF ladder as a
-certificate chain with Lemma P and both min-over-phase endpoints
-at all seven supercritical rungs, the exact ceiling points with
-the (3,2) brick and its scope condition, the intercept-uniform
-occurrence/value-bound checks at guarded precision, and Corollary
-U's defect-tolerant pigeonhole by complete enumeration. Standard
-library only; exit 0 = green.
 
 ***
 
@@ -213,13 +192,11 @@ Author-recorded (tier 0); every clause is a candidate proof that
 survived this iteration's two independent fresh-context verification
 passes plus the review audit, with the machine caps re-run three
 independent ways — no external verification tier is asserted. The
-statement block is self-contained: Lemma P's fixed-phase plateau is
-proved from the floor identity outright (no import consumed as a
-premise; the published initial-powers theorem is cited as prior art
-for the word side; the all-phase endpoint exactness is scoped to the
-machine-swept rungs, and novelty is claimed ONLY for the swept-rung
-phase/defect endpoints and the +1-sensitive composition with
-L261/L363/L346's occurrence input).
+statement block is self-contained: Lemma P is proved from the floor
+identity outright (no import consumed as a premise; the published
+initial-powers theorem is cited as prior art for the word side, and
+novelty is claimed ONLY for the exact phase/defect translation and the
++1-sensitive composition with L261/L363/L346's occurrence input).
 
 Consumers and consequences of record:
 
@@ -244,38 +221,19 @@ leg 2's largest check takes an integer square root of a 478243-bit
 integer):
 
 ```sh
-python3 math/g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/main.py
+python3 math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/main.py
 ```
 
-## Roadmap
+## Refutation and remint (of record)
 
-- [x] Independent fresh-context adversarial verification ran (verify
-  steward main.collatz.g2p.verify_g2p_pool3, commit 50226448, lot 2):
-  refuted-as-stated on three named defects — the window-price display
-  listed Lambda + N (312/2672/126792) where Theorem U's windows have
-  length Lambda (230/2105/101013; the committed occurrence leg checks
-  occurrence start <= Lambda, hence certifies containment only within
-  Lambda + N letters), the exact all-phase endpoint minima were
-  asserted universally on seven swept rungs (the cited initial-powers
-  theorem supplies the characteristic numerator q_k + q_{k+1} - 2, not
-  the all-phase Hamming translation, and no translation proof was
-  carried), and the band-narrow door consequence consumes L320(c) at
-  tier 0 without carrying the dependency; repaired in place — the
-  display corrected to Lambda, the all-phase exactness scoped to the
-  seven machine-swept rungs, L320(c) cited at its tier-0 ledger
-  standing and added to depends_on, and the least-serving-rung
-  asymptotic h' ~ b (also failed by the steward for lack of an
-  overshoot bound) marked measured, not derived. The fixed-phase
-  plateau, the D+ sandwich, Theorem C's cell inequality with
-  B_safe >= h' - 2, Theorem U's recurrence-based core, the carry bound
-  x_t <= 3 x_0 + t + 1, and the U-prime pigeonhole survived the
-  independent attacks (no counterexample to that core is claimed by
-  the verdict). The REPAIRED statement's independent re-verification
-  has not run; the row stays tier 0.
-- [ ] Prove or refute the all-phase endpoint exactness at every rung
-  (a universal phase/defect translation from the initial-powers
-  numerator), which would restore Lemma P's endpoint clause to
-  every-rung scope.
-- [ ] Derive the least-serving-rung law (an overshoot bound across
-  partial-quotient jumps) or record it unprovable at this window
-  length; the per-rung fence sentence is unaffected.
+The pool3 verify pass returned **refuted-as-stated** on the minted
+statement above, with three named defects — the window-price display,
+the all-phase endpoint clause, and the L320(c) citation — and the
+core surviving whole (the plateau, D+, Theorem C, U, the carry and
+pigeonhole legs). The 4.10 in-place statement repair is SUPERSEDED by
+the captain-ordered remint: the surviving core now stands as
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(tier 0, pinned fresh for the root's regrade docket). This row keeps
+the minted statement as the refuted historical record; its evidence
+tree moved with the core to L583. Cite L583, never this row, for the
+values-form kill.
