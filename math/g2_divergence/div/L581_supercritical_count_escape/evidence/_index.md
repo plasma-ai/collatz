@@ -6,13 +6,14 @@ desc: |
   positive realizers, the crossing lemma with a narrow-band mutation
   control, the even-run and odd-step lemmas, the L325(c)
   factorization bridge, the mechanical schedule regenerated
-  independently (multiplier band, bounded ratio, unbounded S along
-  record highs), and the capped (100)^inf stream exhibit. Exact
+  independently (multiplier band, bounded ratio, S growing along the
+  shifted schedule's positive-time record highs, decided in exact
+  Fractions), and the capped (100)^inf stream exhibit. Exact
   int/Fraction arithmetic; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T17:27:51Z
+updated: 2026-07-30T18:43:38Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/evidence
@@ -33,8 +34,10 @@ length-12 words with least positive realizers (85,890 supercritical terms);
 the harvest recursion; the crossing lemma exhaustively at W in {0,1} with
 the narrow-band mutation control firing; the even-run and odd-step lemmas;
 the L325(c) factorization bridge; and the critical mechanical schedule
-regenerated independently from e(n) = max{j : 3^j <= 2^n} — multiplier band
-(1/3,3), ratio < 9, 14 record highs with S growing 0.5 -> 1658.2, plus the
+regenerated independently from e(n) = max{j : 3^j <= 2^n}, shifted to its
+first '11' (shift 3) — multiplier band (1/3,3), ratio < 9, 14 record highs
+with S growing 0.5 -> 1658.2 in exact Fractions (finite data only; the
+infinite escape is the proof page's rotation argument), plus the
 non-record deficient-count control. 15/15 checks; ~5 s.
 
 ***

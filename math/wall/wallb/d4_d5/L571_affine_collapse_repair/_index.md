@@ -109,11 +109,11 @@ statement: |
   (iii) keeps above every threshold
   [map: shortcut T_{q,c}; committed instance (3, +1)]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-07-30T04:50:00Z
+updated: 2026-07-30T18:38:14Z
 ---
 
 # wall/wallb/d4_d5/L571_affine_collapse_repair
@@ -194,7 +194,8 @@ the reduced ranges). The evidence carries a standing regression that asserts the
 parameter price and the member price *separately* for the compound family, so a
 future edit that conflates them turns the suite red rather than passing quietly.
 
-**Standing.** Author-recorded at tier 0. The proposition is stated whole and its
+**Standing.** Tier 1 — the verification paragraph below carries the warrant.
+The proposition is stated whole and its
 proof is self-contained relative to one cited row: tier-1 L167, for the
 certificate system and the Farkas closure. It imports nothing from the tier-0
 exclusion ledger L204 — deliberately, since L204's compound `K = 1` row is false
@@ -209,6 +210,25 @@ the adopted refutation harness beside L560's evidence re-runs against this row's
 subject matter unchanged. The surviving fragments of both are restated here with
 proof rather than cited.
 
+**Tier 1.** The whole statement survived the independent fresh-context
+adversarial verification of the pooled verify steward (node
+`main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed on its node branch at
+commit `50226448`), charged to refute the row frozen at pin
+`bfee10d38d829b5326df0e757213070aea9bde8d`; its verdict is
+**refutation-failed** on a structurally disjoint three-leg harness — a direct
+ascending census of the defining valuation predicates over complete periods
+(every count and disjointness exact, including `13/512`), word-first backward
+solution of the branch equations with large signed affine tests and invariant
+odd-label slices, and a formal-in-`L = log2 3` certificate-cancellation and
+positive-CRT-slice leg on exactly the Farkas seam the author evidence leaves
+to L167. The affine, AP-price, survival, sign-transport, family-bijection,
+and fenced Farkas conclusions all survived the attacks; the verdict is
+limited to the pinned statement's witnessed inventory and does not enlarge
+its explicit reader, multiplier, density, or finite-window fences. The
+commissioning node's review seat graded that non-author record and
+adjudicated the move; the warrant is the steward's verification, never
+self-promotion.
+
 ## Roadmap
 
 - [x] Affine identity, label transport, and the finite-depth exceptional-set
@@ -222,19 +242,18 @@ proof rather than cited.
       natural-density-zero corollary.
 - [x] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
       quantifier, at `q = 3` and its twin.
-- [ ] Independent whole-statement verification (this row is author-recorded).
+- [x] Independent whole-statement verification: the pooled steward's
+      fresh-context adversarial pass returned refutation-failed on the whole
+      displayed statement, fenced to the witnessed inventory (the tier
+      paragraph above).
 - [ ] A `q = 5, 9` decrease kill, if one is wanted: the price sheet here is
       family-uniform, but the kill is the committed instance's.
 
-**Next.** Send the whole displayed statement through fresh-context adversarial
-verification; the load-bearing steps to attack first are the narrowed clause
-(iv) (per-family bijectivity carrying the family-uniform sheet — the exact site
-where the predecessor overreached), Lemma 4's converse direction (that
-`x == 2^k a mod 2^(k+s)` forces `2^k | x`), the `K = 1` CLIMB/JUMP_X/compound
-disjointness case, and the exact place where L167's Farkas closure is invoked
-on the realizations that survive off `E`. The predecessor's verification
-already attacked every clause this row keeps (its harness is adopted at
-L560's `evidence/verify/`) — a verifier should still read this row whole. The
-narrowed clause (iv) can additionally be checked against its tier-1 in-corpus
-corroboration (L491, L48, L70 — the corroboration paragraph above), which
-records the same distinct-maps-equal-counts boundary theory independently.
+**Next.** The verification leg is paid; the remaining open item is optional —
+a `q = 5, 9` decrease kill, if one is wanted (the price sheet here is
+family-uniform, but the kill is the committed instance's). Consumer-side, the
+terminal-stale row [[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302]]
+repoints its residue-closure supply onto this row's clause (i) and re-verifies
+whole behind its own recorded gates. Any citation of this row stays inside its
+fences: the verdict does not enlarge the explicit reader, multiplier, density,
+or finite-window fences.

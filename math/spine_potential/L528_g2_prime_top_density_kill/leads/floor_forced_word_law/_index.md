@@ -605,3 +605,12 @@ on the corner is progress; the exact target is that the normalized seed
 residues are unbounded, and the named missing object is a band-to-digit
 transfer — an instrument may be built at either completion, the two being
 theorem-equal.
+
+That instrument is built on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
+exact digit extraction and a lift-correct L568 interface at tier 0, with
+the branch criterion restating this page's `(r_N)`-boundedness content as
+a bounded-modulus congruence demand on the endpoint coset points `b_N`
+(mod 8 on the corner; a mod-2 sufficient form). The adaptive floor remains
+open, and its anchored form is proved equivalent to this page's own
+obligation — no importable engine sits below the kill's strength.

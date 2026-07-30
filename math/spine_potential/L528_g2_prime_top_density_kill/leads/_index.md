@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T15:29:00Z
+updated: 2026-07-30T18:38:25Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -25,6 +25,21 @@ equality grammar family, its rational c=1 lift and its honest
 finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: the band-to-digit transfer — the named missing object of the
+dual-completion demand law and the stabilization_bridge door —
+constructed at the exact layer. Digit extraction with exact tail
+valuation makes the corner seed's 2-adic digits computable from the
+finite carry rationals; the lift-correct zero-run/coset weld runs
+the long-division state on the +C coset with the integer lift
+load-bearing; the transfer identity's lift dichotomy and the
+interface identity prove the anchored-floor engine hypothesis is
+EQUIVALENT to the kill on the class (no importable engine exists
+below the kill's strength); the branch criterion restates the
+door's datum at modulus <= 8 on the corner and the parity
+criterion at modulus 2 (sufficient); an effective diagonal
+subclass with explicit escape rate is the first theorem on the
+datum. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
