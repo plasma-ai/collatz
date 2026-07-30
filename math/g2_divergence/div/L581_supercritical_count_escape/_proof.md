@@ -103,9 +103,20 @@ door bar's demand that clause (ii) consume value growth, never word
 statistics, is met at exactly one named point.
 
 **Corollary (realizability of the mechanical word).** The critical
-mechanical word is not realizable as an infinite positive integer orbit: a
-fixed realizer would have carry `Gamma -> inf` with `A` bounded in
-`(1/3,3)` (evidence B1), hence `x_{r+N} = A(N)x_r + Gamma(N) -> inf` — a
-divergent orbit with bounded multiplier, contradicting L326(iii) as above.
-Its role as a countermodel is therefore necessarily about per-prefix
-realizability, and it fences proofs, not orbits.
+mechanical word is not realizable as an infinite positive integer orbit.
+Carried by the values-form exclusion, not by a carry-growth argument: a
+fixed realizer `x_0` realizes every prefix of the canonical slope-1/L3
+mechanical word, but
+[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+Theorem C excludes every positive integral orbit window with entering
+value `<= 2^B` from realizing the canonical prefix at each supercritical
+rung with `h' >= 8` and `B <= B_safe`, and `B_safe >= h' - 2` grows
+without bound along the rung ladder — so every fixed entering value is
+excluded at some prefix length; the tail-level sentence is
+[[g2_divergence/z/L362_zk_fence_sentence/_index|L362]]'s. (A prior
+draft of this corollary argued through `Gamma -> inf` citing evidence
+B1; B1 computes the schedule's `S`/ratio data, no `Gamma`, and the
+finite schedule computations B1–B3 warrant no infinite assertion — that
+argument is withdrawn, not repaired.) Its role as a countermodel is
+therefore necessarily about per-prefix realizability, and it fences
+proofs, not orbits.

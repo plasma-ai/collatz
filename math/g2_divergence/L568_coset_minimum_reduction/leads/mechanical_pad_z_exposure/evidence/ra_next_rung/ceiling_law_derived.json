@@ -1,0 +1,89 @@
+{
+ "measured_rungs": [
+  {
+   "D_bits": 76,
+   "L_star": 568,
+   "k": 6,
+   "p": 84,
+   "p_next": 485,
+   "prefix_cf_only": 208,
+   "prefix_gap_bits": 566,
+   "prefix_lemma_b_sharp": true,
+   "prefix_measured": 208,
+   "prefix_pert_bits": 372,
+   "q": 53
+  },
+  {
+   "D_bits": 1040,
+   "L_star": 25780,
+   "k": 8,
+   "p": 1054,
+   "p_next": 24727,
+   "prefix_cf_only": 11849,
+   "prefix_gap_bits": 25779,
+   "prefix_lemma_b_sharp": true,
+   "prefix_measured": 11849,
+   "prefix_pert_bits": 13951,
+   "q": 665,
+   "shifted_cf_only": 24739,
+   "shifted_lemma_a": true,
+   "shifted_lemma_a_apriori": true,
+   "shifted_measured": 24739
+  },
+  {
+   "D_bits": 50491,
+   "L_star": 176250,
+   "k": 10,
+   "p": 50508,
+   "p_next": 125743,
+   "prefix_cf_only": 37633,
+   "prefix_gap_bits": 176249,
+   "prefix_lemma_b_sharp": true,
+   "prefix_measured": 37633,
+   "prefix_pert_bits": 138646,
+   "q": 31867,
+   "shifted_cf_only": 125758,
+   "shifted_lemma_a": true,
+   "shifted_lemma_a_apriori": true,
+   "shifted_measured": 125758
+  }
+ ],
+ "projection_conditional": [
+  {
+   "frontier_exponent": 451,
+   "k": 6,
+   "p": 84,
+   "p_next": 485,
+   "prefix": 208,
+   "q": 53,
+   "shifted": 491
+  },
+  {
+   "frontier_exponent": 24699,
+   "k": 8,
+   "p": 1054,
+   "p_next": 24727,
+   "prefix": 11849,
+   "q": 665,
+   "shifted": 24739
+  },
+  {
+   "frontier_exponent": 125718,
+   "k": 10,
+   "p": 50508,
+   "p_next": 125743,
+   "prefix": 37633,
+   "q": 31867,
+   "shifted": 125758
+  },
+  {
+   "frontier_exponent": 301970,
+   "k": 12,
+   "p": 176251,
+   "p_next": 301994,
+   "prefix": 62888,
+   "q": 111202,
+   "shifted": 302010
+  }
+ ]
+}

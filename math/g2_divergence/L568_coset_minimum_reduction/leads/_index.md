@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T03:48:12Z
+updated: 2026-07-30T04:57:29Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -145,6 +145,15 @@ named Upgrade is DELIVERED on this entry: (UW)/(UT), proved
 mechanical-word pair is +2^x 3^b exactly, and rho at every mediant
 lies in the parent hover coset with the sign resolved by parent
 side; runnable evidence attached. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break/]]: Open lead (a walling result with structure): what a fixed-window
+rung-to-rung transfer of the windowed coset minima can and cannot
+be -- the exact quantity that fails to transfer (the integer lift
+of the transported carry), a proof that the natural repairs are
+circular as exact identities, and the measured binding structure
+(membership dead at two pairs, lift alone binding at the
+anchor-perfect pairs). Kills the cocycle-repulsion opener; the
+windowed-minimum door itself stays open. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum
