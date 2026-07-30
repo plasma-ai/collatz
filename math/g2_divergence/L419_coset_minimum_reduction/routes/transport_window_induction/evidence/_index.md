@@ -7,8 +7,11 @@ desc: |
   checks through (149,94), both signs; sigma_itinerary.json
   carries the per-pair orientation crossings. The formerly
   untested spine steps are covered by the sibling
-  ladder_step_closure evidence leg. Route evidence only: no
-  claim, tier, adoption, ranking, or missing minimum bound.
+  ladder_step_closure evidence leg. loss_law.py carries the
+  loss-law reconciliation, guarded census, anti-telescope,
+  redundancy, rigidity, and exponent checks. Route evidence
+  only: no claim, tier, adoption, ranking, or missing minimum
+  bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
@@ -18,6 +21,15 @@ updated: 2026-07-30T02:42:46Z
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/loss_law.py|loss_law.py]]:
+is a self-contained stdlib exact-integer check of the loss-law blocks on
+the route page: the rung-transfer dossier witness reconciliation
+s = r + lambda D_p, the beta-general guarded census (canonical range,
+zero lift, exact drift), fixed-window vacuity, the anti-telescope
+depths, the gcd(e', D_p) redundancy scan, the minimal-hypothesis floor,
+denominator rigidity, and the exponent census. Prints every check and
+exits 0 ending ROUTE_EVIDENCE_ALL_CHECKS_PASS.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/main.py|main.py]]:
 is a deterministic exact-integer/Fraction probe of the route mechanism. An
@@ -252,3 +264,21 @@ L419's missing windowed coset-minimum bound. In particular, the loss sum does
 not prove that successively transported, shifted minima form one compatible
 all-rung chain. This page is route evidence only: it changes no claim tier,
 route status, adoption, or ranking.
+
+## The loss-law leg (loss_law.py)
+
+Fourteen printed checks, exact integers throughout, stdlib only, no
+inputs read: the four rung-transfer dossier witnesses at (5,3)->(8,5)
+print s = r + lambda D_p with guard status ((LIFT) and (COLL) t = 9
+unguarded with lambda = -8; (COLL) t = 1 and (CHAIN) guarded with
+lambda = 0); the 20544-offset-cell guarded census across 456
+(pair, beta, sign) cells; the 200000-offset vacuity at all seven
+non-seed pairs; the anti-telescope guarded descent depths (0 at every
+pair at the natural windows); the T <= 2 telescope bound at the
+smallest non-unit conductor; the 158686-pair gcd(e', D_p) redundancy
+scan (zero counterexamples); the 0/14 denominator-rigidity census; and
+the exponent census (floor exponent 1 - log D_{k-1}/log D_k, maximum
+recorded deficit 0.763). Independently implemented from the stated
+rules rather than derived from any other driver, so agreement with the
+sibling ladder_step_closure leg and the rung_transfer_break legs is a
+cross-check, not a re-run.
