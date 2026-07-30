@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T05:50:57Z
+updated: 2026-07-30T06:13:43Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -110,6 +110,16 @@ every occupied block of four orbits, including the reconstructed
 j = 16; the duplicate-values control breaks the cap. KILL-W itself
 (the summable shave under Div + CT + H2) remains untested: finite
 convergent realizers cannot satisfy its antecedent.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction casts the bounded-depth
+residual as two-base digit structure of one rational family at
+S-unit conductors — the object grammar of Shmerkin–Wu–Yu slicing,
+the two-base repulsion engine free of linear-forms input. Six
+links: two held, one held-as-source, three gaps with owners. The
+link-4 opening instantiation is executed and refuted (no
+three-rung pump; a rung-8/9 residue survives, evidence inlined);
+link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
+the profiles' dimension sum as the effectivity regime gate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
 orbits have irrational generating functions) beside published
