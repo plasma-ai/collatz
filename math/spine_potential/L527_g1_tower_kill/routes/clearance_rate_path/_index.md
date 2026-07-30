@@ -54,7 +54,10 @@ front's kill as its first gap in chain order is accepted as accurate.
    stream is THEOREM U's
    ([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, behind
    it). Every later link speaks this vocabulary. Initial-segment fence
-   carried.
+   carried. Consumers selecting "the next pd anchor" cite L577's clause
+   (F) — pd-anchor recurrence, unconditional — never the kernel fact
+   `exists_isPd_iterate_ge` (pd TIMES, not pd anchors; the citation
+   repair of record).
 
 3. **HELD — the price board:
    [[g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 0, read
@@ -189,6 +192,25 @@ front's kill as its first gap in chain order is accepted as accurate.
    and the divergent side must EXIT the near-critical gap-1
    non-increasing-bank regime infinitely often (L579(iv) applied to the
    witness mechanism), so the law may target the exit price alone.
+   Instrument ledger (the gap's priced candidates, updated at each
+   reconciliation): (i) the SUST instrument
+   ([[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]])
+   — sufficient, sandwiched `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`, open
+   content exactly the finitisation step; its six kill-test outcomes on
+   the lead. (ii) The tape lane for branch (i) is WALLED: the dictionary
+   is content-free past bitlength
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]];
+   walling brick
+   [[g1_tower/L600_post_tape_universality/_index|L600]]). (iii) The
+   named missing object has an open corpus row — L331's prepayment
+   ledger (CP2 value ceiling; THEOREM FS fixed-shift blindness fences
+   SUST's own currency; COROLLARY TG names the rational-shift escape;
+   fences on the door's routing block — open/untiered, consumption
+   prices its own verification). (iv) The one-injection normal form:
+   any candidate in either bank currency transfers to the other at cost
+   one bit, and H1 supplies NO bank floor — candidates are
+   dress-independent and the common supplier is refuted (the discharge
+   on [[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|one_injection_two_dresses]]).
 
 6. **GAP g2 — the recycling composition at full strength (owner: the
    rank-2 door

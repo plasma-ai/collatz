@@ -1,0 +1,59 @@
+{
+  "cells": {
+    "q2_Q1": {
+      "nondegenerate": 29,
+      "witnesses": 29
+    },
+    "q2_Q2": {
+      "nondegenerate": 0,
+      "witnesses": 0
+    },
+    "q3_Q1": {
+      "nondegenerate": 1384,
+      "witnesses": 1392
+    },
+    "q3_Q2": {
+      "nondegenerate": 2476,
+      "witnesses": 2476
+    }
+  },
+  "smallest_nondegenerate": {
+    "Q": 1,
+    "b_of_P": 2,
+    "labels": [
+      0,
+      -4
+    ],
+    "program": [
+      [
+        "D",
+        0,
+        0,
+        1
+      ],
+      [
+        "H"
+      ]
+    ],
+    "q": 2,
+    "reachable_size": 6,
+    "rules": {
+      "0": [
+        "1/2",
+        "10"
+      ],
+      "3": [
+        "1",
+        "-4"
+      ],
+      "4": [
+        "1/2",
+        "10"
+      ],
+      "5": [
+        "1",
+        "0"
+      ]
+    }
+  }
+}

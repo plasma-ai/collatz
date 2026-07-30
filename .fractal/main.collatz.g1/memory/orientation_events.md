@@ -26,3 +26,25 @@ fleet starts, the parent's iteration-1 product can land between my PREPARE
 and PLAN; when mission-critical, the attached PLAN seat settles the race by
 merging and records it here. Recurrence would be canon-friction evidence to
 surface to the root by radio.
+
+## REVIEW 3.6 process death mid-filing (settled at MANAGE 3.6)
+
+The REVIEW seat's process exited while its two delegated
+packet-executing agents were mid-write: agent A had completed the L599
+and L600 mints (cards + proofs + evidence moves + the
+post_tape_universality lead conversion) but left L601 as a moved
+evidence dir with no card and the tape_infinitude_form lead
+unconverted; agent B had completed door/ladder block 1 (the L577 clause
+(F)) and left block 2 (sustainability_finitisation_gap) as a bare
+evidence dir, blocks 3–6 and the L580 edit unstarted. REVIEW's audit
+verdict (SURVIVED) had already landed in audits.md before the death;
+the fingerprint addendum had not. Settled at MANAGE 3.6 under the
+interrupted-work doctrine: both agents resumed from their saved
+transcripts with precise continuation points; the maps, display
+repairs, gates, memory fold, post-mortem, and fingerprint executed at
+the MANAGE seat after the resumes landed, each recorded as REVIEW-debt
+paid at MANAGE. Lesson: a detached-seat death between REVIEW's verdict
+and its wrap-up leaves the corpus half-filed with the verdict already
+of record — the next attached seat completes the filing before any new
+work, and the fingerprint stales nothing so long as it is computed
+after ALL writes of the iteration's claim-bearing surface.

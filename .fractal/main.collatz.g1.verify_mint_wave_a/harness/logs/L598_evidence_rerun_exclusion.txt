@@ -1,0 +1,50 @@
+{
+  "S1_all_landing_depths_are_one": true,
+  "S1_domain": {
+    "d_max": 400,
+    "g_max": 64,
+    "m_max": 2000
+  },
+  "S1_solution_count": 3,
+  "S1_solutions": [
+    {
+      "d": 1,
+      "dp": 1,
+      "g": 1,
+      "k": 1,
+      "m": 1
+    },
+    {
+      "d": 2,
+      "dp": 1,
+      "g": 3,
+      "k": 7,
+      "m": 1
+    },
+    {
+      "d": 3,
+      "dp": 1,
+      "g": 4,
+      "k": 5,
+      "m": 3
+    }
+  ],
+  "S3_least_forbidden_landing_depth": {
+    "d": 800,
+    "least_forbidden_dp": 139
+  },
+  "S4_D0": 99,
+  "S4_below_D0_fails": true,
+  "S4_persistence_certificate": true,
+  "S5_corpus_seed_max": 100000,
+  "S5_longest_nonincreasing_bank_run": 19,
+  "S5_longest_run_at": [
+    162259276829213363391578010288127,
+    501
+  ],
+  "failure_count": 0,
+  "failures": []
+}
+EXCLUSION CONTROL RESULT GREEN
+
+exit=0

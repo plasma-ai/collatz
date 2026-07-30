@@ -1481,3 +1481,78 @@ fact (kill_w_r_join mark): consumed on the root's deck. (5)
 ladder_slicing_two_base_repulsion ACKED — g2p adopts/ranks/kills at its
 triage (the 24.3 in-place sharpening rides into that read). Tranche ruled
 healthy (~19 iterations), no re-arm, hardness cadence stands.
+
+## 24.4 PREPARE reconciliation (marks are additive; grades untouched)
+
+Merged state: fast-forward onto root 1.9 PREPARE HEAD (15954589) — the
+six-child integration wave (g0, g1, g2p, research, scout 24.3,
+verify_garcia_tal). Parent replies B9915128 + 0DC120F0 read this
+PREPARE. Marks:
+
+- **garcia_tal_floor_close + gt_docket_24_3 — CONSUMED (major)**: root
+  1.8 filed `L528 leads/garcia_tal_floor_import` in-tree (now merged)
+  with the dossier's four keeper legs adopted under `evidence/verify/`
+  (b1_bound_summation, b2_chernoff, d1_reverse_lift, r5_twin); gt-floor
+  graded asserted upstream; L683 earmarked for the mint but NOT minted
+  (ledger read live this PREPARE: no L683 row) — tier language stays
+  "lead, mint pending". Parent B9915128 (p7): 24.3 docket supplements
+  consumed whole; Verger-Gaugry 2026 venue check is a GATE before any
+  consumption; the wave-minima S-unit map-lead rides root 1.9 MANAGE
+  triage citing gt_docket_24_3. A verify steward for L393(a) is at sea
+  (root-commissioned, captain critical docket).
+- **collapse_stride_increment — ACK, pen decision in flight**: parent
+  0DC120F0 registered the merge-offer for root 1.9 MANAGE (targets L568
+  ladder_step_closure / dlog_avoidance_count / stabilization_index_import;
+  the pen is the root's, outside mine). Not yet executed — L568 leads/
+  shows no stride entry post-merge. Watch next merge.
+- **band_wide_residual_read — CONSUMED**: root census records the
+  three-lane convergence finding as compass input ("points every
+  band-wide path at the center gate's object"); parent will relay it
+  into g2p's re-grade sweep (0DC120F0 item 3).
+- **center_gate_frontier / center_gate_regime_fence /
+  center_gate_pricing_24_3 — merged results bear**: g2p.scout 23.3
+  filed `L528 routes/center_gate_descent_transfer` (zero-loss descent
+  equivalence kills the transport dlog; three per-rung mechanism
+  candidates: monomial-window floor, ESS rung-finiteness, two-log
+  anchored base floor; probes pre-registered, not run) and
+  `L568 leads/prime_power_conductor_frontier`. The center gate now has
+  an owning route on L528's shelf and is g2p.scout's active beat —
+  dedupe before any new center-gate work; these pricing rows are their
+  oriented state.
+- **yu_band_count_import — bears**: g2p.scout corrected the regime's
+  sources (shparlinski-2014 nonexistent, ks-1999 attribution false,
+  Korobov owns the regime) — consistent with the recorded fence, no
+  conflict; the ladder_slicing link-6 Yu Thm 1.5 spec rides g2p's
+  adoption read (likely delayed to g2p 4.7 — their 4.6 failed on
+  CONVERGE).
+- **ap_recurrence_test + boxed_quadratic_leg — still blocked-probe
+  debt**: the 4AD5B77A radio to g2p remains unanswered (g2p 4.6 failed
+  on CONVERGE; node presumably in 4.7). ap_recurrence_test stays the
+  prime standing E3 probe target (lot-5 windowed table in-tree; the
+  window-regime rule W < log2 D binds any probe).
+- **record_financing_cluster — bears**: g1's mint wave L591–L598 landed
+  (financing law L593, threshold bridge L592, r1/r2 L594, pd-pair
+  three-log L595, coset-minimum duality L596, flat family L597, nbt
+  trio L598) — the financing/record vocabulary is now minted tier-0
+  claim ground under the cluster's route.
+- **demand_door_instrument_audit — bears**: L527 doors/break_ledger_rate
+  touched in the wave (g1: record-increment bar dead by theorem, three
+  walls; L595's scope line records "no bar clause of break_ledger_rate
+  cleared" — the door stands). Read the door live before any new
+  instrument note.
+- **Reformulation-quarry oriented state**: g1 filed two L527
+  reformulation leads (`tape_infinitude_form` — L527 iff TIF*,
+  equivalence; `post_tape_universality` — obstruction theorem). The
+  quarry never re-proposes these; adjacent import ground (2-adic digit
+  statistics of seeds) is the open direction.
+- **New minted machinery for the ladder maps**: g0's L618 (depth
+  continuant transfer determinant + matching-sum S-unit form + gcd law
+  = cross-conductor coprimality) is directly adjacent to
+  ladder_slicing's links — survey input, read live at PLAN.
+
+Filing debt carried into 24.4 (unchanged from the 24.3 record):
+harmonic_mass entry-4 mint, Fragment A ess_rider-obligation mint,
+even_carry_corridor mint; older (iii)/(iv)/(v) + vojta_overlay
+L526-side text, monks_ap import. Ungraded debt NONE. Tranche: $2174.10
+remaining; 24.3 recorded floor ~$84/iteration → ≥ 19 full iterations —
+SOLVENT, normal fan-out pricing at PLAN.

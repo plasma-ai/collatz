@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:20:00Z
-updated: 2026-07-29T12:53:44Z
+updated: 2026-07-30T08:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form
@@ -268,28 +268,48 @@ clause (f) with the bank retained,
 produce *growth* against that display, not merely a bound, because a bounded
 contribution is `O(1)` against companions linear in `τ`.
 
-**The residual corner is a chartered cell of the DIV-face program.**
-Injection 2's entire residue is the corner `Σ_j 1/x_{r_j} = ∞` under NT —
-necessary form: for every `ε > 0`, `R_j < (1+ε)log_2 j` infinitely often
-(sub-logarithmic runaway) — and via this route's own §(2)
-(`CT ⟺ liminf R_p < ∞`) plus the anchor/odd-point run comparison
-(`Σ_odd 1/x ≤ 3Σ_anchors 1/x_r`), that corner is **verbatim the `kill(FD)`
-cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)** — the
-second factor of FLOOR, with a filed reduction (L393(d)) to the two-band
-residual at the `2^j/j^{2+ε}` count shape (cone L330 + L343 + L341 + L535).
-The corner is **`(d,g)`-ledger-satisfiable jointly with NT and H2 at
-`V = 1`**: two explicit words over *this fence's own two block types* land
-inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and an
-adaptive-greedy word, exponent `1/2` — both machine-checked), the
-anchor-coordinate, H2-joint twins of L393(c)'s Terras-lifting fence. So the
-fence this route already carries against ledger-only arguments covers
-injection 2's residue too; **not claimed empty**, and **not a Diophantine
-region** (a vanishing-per-block-`Δ` construction would force the convergents
-of `log_2 3`, but the witnesses need none). Consequence for aiming: the
-corner belongs to the DIV-face program's two-band residual, which consumes
-Archimedean content exactly as this route's design law requires — it is not
-fresh territory for a CARRY-face pose, and if `kill(FD)` lands, the bank is
-bounded on the whole CARRY face and injection 2 is dead permanently.
+**FLOOR is the landed external injection, and the residual corner moves.**
+The imported theorem on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
+gives `sum_odd 1/x < infinity` on every divergent positive orbit. Composed
+with the anchor/odd-run comparison, L379's factor bracket, and the exact
+anchor factorisation, it forces
+
+```
+P_inf < infinity,
+sum_j 2^{-R_j} < infinity,
+sum_j 2^{g_j}/A_j < infinity.
+```
+
+The proof, sign-site audit and twin answer are filed at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+Thus the former `NT AND H2 AND sum_j 2^{-R_j} = infinity` corner — L393(a)'s
+`kill(FD)` cell at the ledger vocabulary — is orbit-dead under FLOOR. The
+old adaptive grammar and Family N's band sub-family remain valid ledger
+fences but are not divergent-orbit candidates.
+
+The pre-FLOOR ledger record is preserved: the former corner is verbatim the
+`kill(FD)` cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)
+— the second factor of FLOOR, with a filed reduction (L393(d)) to the
+two-band residual at the `2^j/j^{2+ε}` count shape (cone
+L330 + L343 + L341 + L535); two explicit words over this fence's own two
+block types land inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and
+an adaptive-greedy word, exponent `1/2` — both machine-checked, both now
+orbit-dead as divergent-orbit candidates while remaining valid ledger
+fences); and the region is **not Diophantine** — a construction with
+vanishing per-block `Δ` would force the convergents of `log_2 3`, but the
+witnesses need none.
+
+The FLOOR-compatible corner is
+`NT AND H2 AND sum_j 2^{-R_j} < infinity`. It is still satisfiable in the
+`(d,g)` projection: on `g_j = 1`, choose `d_j in {1,2}` greedily so that
+`R_j` tracks `2 log_2(j+2)` within one after a finite prefix. Then NT holds,
+the ledger series is bounded by a multiple of `sum_j(j+2)^{-2}`, and every
+anchor is pd with clearance in `{1,4}`. This is a grammar object, not an
+orbit. Consequently the route still owes its posed mantissa and global
+integrality kill; FLOOR removes the divergent-series cell but supplies no
+contradiction on the moved convergent-series corner. L393(d)'s two-band
+residual prices the former cell and has no direct purchase on the latter.
 
 ## The posed sub-problem
 

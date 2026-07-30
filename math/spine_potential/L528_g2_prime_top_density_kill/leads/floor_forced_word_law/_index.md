@@ -1,0 +1,408 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
+desc: |
+  Lead: the imported reciprocal-sum FLOOR forces a finite even
+  bank, convergent anchor-ledger and carry-mass series, and L325's
+  odd-clock word laws on every divergent positive orbit, and
+  discharges L325(e): no divergent positive orbit is cofinally
+  tame, so NT is a theorem there, consuming no L393 clause. The
+  old divergent-ledger CARRY corner is orbit-dead; a greedy band
+  family with threshold at exactly c = 1 shows the surviving
+  convergent-ledger corner abuts the sieve with no margin, its
+  near-critical member witnessed at c = 2. The finite bank makes
+  L579(vi)'s telescope error an orbit constant. Tier 0.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T07:00:00Z
+updated: 2026-07-30T08:17:04Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/_index|evidence/]]: Exact-integer evidence for the FLOOR-forced word-law lead: the
+target-2 greedy band's certificates and 10,000-block replay, the
+H2 score law, anchor factorisation and carry comparisons on honest
+orbit prefixes, L325's finite odd-clock identities, an algebraic
+model separating finite factor mass from unbounded mantissas, the
+L325(e) tame-ledger identities and W-tame/R_p dictionary, the
+telescope's exact product bound, and the band family on a ladder
+of targets straddling c = 1. Every family carries a firing
+mutation.
+
+***
+
+**Lead, tier 0 (author-recorded).** The forced package, the cofinal-tameness
+discharge, the band family, and the telescope consequence are compositions at
+the mathematical rungs stated in place, awaiting adversarial audit. The
+imported FLOOR statement and L325/L379 are cited at their live standing; no
+verification tier is asserted for any composition here.
+
+## Conventions
+
+Let \(T(x)=(3x+1)/2\) at odd \(x\) and \(T(x)=x/2\) at even \(x\).
+On a divergent positive orbit, write consecutive anchors as \(x_{r_j}\), with
+
+```
+x_{r_j} + 1 = 2^{d_j} m_j,
+A_j = 3^{d_j} m_j,
+g_j = v_2(A_j - 1),
+u_j = (2^{g_j} - 1)/A_j.
+```
+
+Put `D_j = sum_{i<j}d_i`, `E_j = sum_{i<j}g_i`,
+
+```
+rho_j = (log_2 3 - 1)D_j - E_j,
+P^ev_N = product_{j<N}(1 + u_j).
+```
+
+The letter `rho` prevents collision with L325's Syracuse ratio
+`R_p = 3^p/2^{e_p}`.
+
+## The forced package
+
+The imported theorem
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
+gives
+
+```
+sum_p 1/z_p < infinity
+```
+
+over all odd points `z_p` of every divergent positive orbit. The anchors are
+a subseries, and the odd run from an anchor grows by more than `3/2` at each
+step, so
+
+```
+sum_j 1/x_{r_j} <= sum_p 1/z_p <= 3 sum_j 1/x_{r_j}.
+```
+
+L379's upper factor bracket gives `0 < u_j < 1/x_{r_{j+1}}`. Therefore
+`sum_j u_j < infinity` and
+
+```
+P^ev_infinity < infinity.
+```
+
+The exact factorisation already filed on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]
+is
+
+```
+x_{r_j} + 1 = (x_{r_0} + 1) 2^{rho_j} P^ev_j.
+```
+
+Consequently
+
+```
+2^{-rho_j}
+  = (x_{r_0}+1)P^ev_j/(x_{r_j}+1)
+  <= (x_{r_0}+1)P^ev_infinity/(x_{r_j}+1),
+```
+
+and hence
+
+```
+sum_j 2^{-rho_j} < infinity.
+```
+
+Since `g_j >= 1`,
+
+```
+u_j <= 2^{g_j}/A_j <= 2u_j,
+```
+
+so the per-block carry mass also converges:
+
+```
+sum_j 2^{g_j}/A_j < infinity.
+```
+
+Finally apply
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
+directly to FLOOR. Its odd-step product `P^odd`, renormalised value `y`, and
+Syracuse ratio `R_p = 3^p/2^{e_p}` satisfy
+
+```
+P^odd_infinity < infinity,
+y_infinity < infinity,
+sum_p 2^{e_p}/3^p = sum_p 1/R_p < infinity,
+```
+
+and the dyadic occupancy sum converges. The two products `P^ev` and `P^odd`
+are different objects; no notation identifies them.
+
+**Ledger contrast.** None of these convergence laws follows from the
+depth/gap ledger alone. FLOOR is global non-ledger arithmetic, exactly the
+escape class the face-freeze fences name.
+
+## The cofinal-tameness discharge
+
+L325(c) is not the only clause the import switches on. L325(e) is filed as a
+**conditional whose hypothesis is the imported statement verbatim**:
+
+> if `sum_j 1/x_j < infinity` on every divergent positive `T`-orbit, then
+> every divergent orbit has, for every fixed `W`, only finitely many `W`-tame
+> times `k` — where `k` is `W`-tame iff `3^{O_k} <= 2^{N+W}` for the elapsed
+> count `N` and the odd-step count `O_k` from a fixed base.
+
+The import discharges that hypothesis. Therefore, at the import's standing:
+
+> **No divergent positive shortcut-`T` orbit is cofinally tame.** For every
+> fixed `W` it has only finitely many `W`-tame times; equivalently
+> `R_p -> infinity`, so `NT` holds on every divergent positive orbit.
+
+*The identification with the cofinal-tameness clock is one line.* Between the
+base and odd point `p` the elapsed time is `N = e_p` and the odd-step count is
+`O = p`, so `W`-tameness there is `3^p <= 2^{e_p + W}`, i.e.
+`R_p = 3^p/2^{e_p} <= 2^W`. Hence "some `W` has infinitely many `W`-tame times"
+is exactly `liminf_p R_p < infinity`. Nothing on
+[[g2_divergence/L393_exact_factorization/_index|L393]]'s ladder is consumed:
+the dictionary is derived here and machine-checked in the evidence.
+
+**Ledger reading.** In L393(a)'s two-by-two classification of divergent
+orbits, the import empties the divergent-reciprocal-sum column and this clause
+empties the **cofinally-tame row**, both cells of it. The single surviving
+cell is `NT` together with a convergent reciprocal sum — which is exactly the
+corner the rest of this page prices.
+
+**A second, independent route to `NT`.** The forced package above already
+gives `sum_j 2^{-rho_j} < infinity`, hence `rho_j -> infinity` along anchors;
+and the slope excess is minimised over a block at its two endpoints (it rises
+by `log_2 3 - 1` per odd step and falls by one per even step), so
+anchor-`rho` runaway is `R_k -> infinity` on the whole clock. The two routes
+agree.
+
+**Standing.** Tier 0 as composed here. The conclusion inherits the import's
+standing and L325's in-row tier; no clause of L393 is used, so the conclusion
+is independent of that row's repair state.
+
+## The old corner is orbit-dead
+
+For any anchor grammar word, divergence of `sum_j 2^{-rho_j}` contradicts the
+forced package if the word is realized by a divergent positive orbit.
+Conversely, convergence of the series is only the absence of this
+FLOOR-derived contradiction in the single `rho` coordinate; it does not
+imply realizability or say that FLOOR has no further consequences once
+mantissas are supplied. Thus FLOOR's exact sieve locus *in this
+one-coordinate test* is the ledger-divergent side.
+
+In particular, the target-`1/2` adaptive word on `even_bank_ledger_cap` is
+orbit-unrealizable by a divergent positive orbit. Conditional on the tier-0
+candidate proof of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence]],
+every Family-N word of its band sub-family (`G_n ≡ 0`, `Δ_0 ≥ 7`) — the
+members for which that page proves a divergent ledger series for every `n` —
+is likewise orbit-unrealizable. On the two-letter family the page asserts no
+all-`n` statement, so no exclusion is claimed there. Both grammars remain
+valid ledger countermodels.
+
+## The moved corner has an all-step grammar witness
+
+The band technique is `even_bank_ledger_cap`'s adaptive-greedy word, whose
+induction and whose alphabet-level pd/`Q in {1,4}` argument are carried
+verbatim; only the target changes. Satisfiability of
+`NT AND H2 AND sum_j 2^{-rho_j} < infinity` is already witnessed by that
+page's clause (c) fence-witness stream and by the constant word
+`d_j ≡ 2, g_j ≡ 1` (ledger series `sum_{j>=1} (8/9)^j = 8` exactly). What the
+construction below adds is **near-criticality**: the witness tracks
+`2 log_2(j+2)`, so its anchor values grow polynomially, adjacent to the FLOOR
+boundary rather than deep inside the convergent regime — one member of the
+`c > 1` family of the next section.
+
+Set
+
+```
+alpha = log_2(9/8),
+beta  = log_2(4/3),
+tau_j = 2log_2(j+2).
+```
+
+Take `g_j = 1` and `d_j in {1,2}`. A depth-two block adds `alpha` to `rho`;
+a depth-one block subtracts `beta`. Choose `d_j = 2` for `j < 74`, and for
+`j >= 74` choose
+
+```
+d_j = 2  if rho_j < tau_j,
+d_j = 1  if rho_j >= tau_j.
+```
+
+Then
+
+```
+|rho_j - tau_j| < 1  for every j >= 74.
+```
+
+The base crossing is certified exactly by
+
+```
+9^73 < 8^73 75^2,       9^74 > 8^74 76^2.
+```
+
+For `Delta_j = tau_{j+1}-tau_j`, monotonicity and
+
+```
+8*77^2 < 9*76^2,        2*77^2 < 3*76^2
+```
+
+give `Delta_j < alpha` and `beta+Delta_j < 1` for `j >= 74` (the second
+inequality also follows from the first via
+`alpha + beta = log_2(3/2) < 1`; it is kept as a direct integer check, not an
+independent requirement). If the current
+error lies in `(-1,0)`, adding `alpha` and subtracting `Delta_j` keeps it in
+`(-1,1)`; if it lies in `[0,1)`, subtracting `beta+Delta_j` does the same.
+This proves the band by induction.
+
+The lower side gives `rho_j > 2log_2(j+2)-1 -> infinity`, hence NT, and
+
+```
+2^{-rho_j} < 2/(j+2)^2,
+```
+
+so the ledger series converges. If `p_j` are anchor positions and
+`S_j = 3d_j-2p_j`, then
+
+```
+S_j-S_{j+1} = 5d_j+2-3d_{j+1} >= 1.
+```
+
+Every anchor is a strict suffix record, the next anchor attains the clearance,
+and `Q_j = 3d_{j+1}-2 in {1,4}`. Thus H2 holds at `V=1` at every anchor.
+
+**Scope.** This is a depth/gap grammar object. It assigns no mantissa, asserts
+no THEOREM-U realization, and constructs no divergent orbit. It proves that
+the FLOOR-compatible corner
+
+```
+NT AND H2 AND sum_j 2^{-rho_j} < infinity
+```
+
+is satisfiable at the ledger level.
+
+## The band is a family, and the threshold is exactly one
+
+Write `alpha = log_2(9/8)`, `beta = log_2(4/3)`, and note
+`alpha + beta = log_2(3/2) < 1` exactly, since `(4/3)(9/8) = 3/2`. The greedy
+construction is therefore governed by a single certificate, not two.
+
+> **Band lemma.** Let `tau` be nondecreasing with increments
+> `Delta_j = tau_{j+1} - tau_j` in `(0, alpha)` for `j >= J_0`, and with
+> `sum_{j >= J_0} (alpha - Delta_j) = infinity` (automatic whenever
+> `Delta_j -> 0`). On the alphabet `{(2,1),(1,1)}` take `d_j = 2` until the
+> first index `J >= J_0` with `rho_J >= tau_J`, and thereafter `d_j = 2` if
+> `rho_j < tau_j`, else `d_j = 1`. Then `J` exists and
+> `|rho_j - tau_j| < 1` for every `j >= J`.
+
+*Proof.* Under the all-two prefix the error `rho_j - tau_j` gains
+`alpha - Delta_j > 0` per step, and the gains sum to infinity, so the first
+crossing index `J` exists; the base error
+`e_J = e_{J-1} + alpha - Delta_{J-1}` lies in `[0, alpha)`. If the error is
+negative the step adds `alpha - Delta_j`, which lies in `(0, alpha)`, so the
+error stays above `-1` and below `alpha < 1`. If the error is in `[0,1)` the
+step subtracts `beta + Delta_j < beta + alpha < 1`, so the error stays above
+`-1`. ∎
+
+(The divergent-gains hypothesis is load-bearing for `J`'s existence: strict
+per-step gain alone does not force the crossing — a target with
+`sum (alpha - Delta_j) < infinity`, e.g. `tau_j = alpha*j + 2^{-j}`, satisfies
+the increment hypothesis yet stays ahead of an all-two prefix started far
+enough below it forever.)
+
+For `tau_j = c log_2(j+2)` the increments tend to zero, so the lemma applies
+for **every** `c > 0`, and `2^{-rho_j}` is within a factor two of
+`(j+2)^{-c}`. Hence, on this alphabet:
+
+- `c <= 1`: the ledger series diverges and the word is orbit-unrealizable by a
+  divergent positive orbit;
+- `c > 1`: the ledger series converges, `NT` holds, and every anchor is pd
+  with clearance in `{1,4}`, so `H2` holds at `V = 1`.
+
+Slowly varying targets sit in the same lemma —
+`tau_j = log_2((j+2)(log_2(j+3))^{1+eps})` still converges — so the
+FLOOR-compatible corner reaches **arbitrarily close to the convergence
+boundary**. The sieve is sharp and buys no margin: there is no ledger-level
+distance between the surviving corner and the excluded region for a successor
+argument to spend.
+
+**Scope.** Every word here is a depth/gap grammar object: no mantissa, no
+THEOREM-U hop constraint, no orbit.
+
+## The L579 bank distinction
+
+The word “bank” names two different objects on the live pages. FLOOR makes
+the even-factor bank `P^ev` finite. L579(iv)–(v) says a divergent gap-one
+tail must have unbounded mantissa inventory `m_j`. These statements are
+compatible: when `g_j=1`,
+
+```
+u_j = 1/(3^{d_j}m_j),
+```
+
+so summability of `u_j` does not bound `m_j` (the evidence's two-bank
+separation exhibits this on an abstract sequence model with unbounded odd
+mantissas and factor mass below `1/3` — an algebraic compatibility model, not
+a THEOREM-U orbit). The weakest valid corollary is
+that any divergent gap-one realization must have a finite even-factor bank
+and unbounded mantissas simultaneously. A bounded-mantissa gap-one tail is
+excluded by L579 already, without FLOOR. The naked gap-one separator
+structure is not excluded by finiteness of `P^ev`.
+
+## What the finite bank does to the mantissa telescope
+
+L579(vi) writes the mantissa telescope with an error term
+`sum_{n<N} eps_n`, `eps_n = log_2 f_n`, and bounds it by `log_2(N+1)` on
+distinct-value orbits — recording, loud, that a bank spike at an enormous
+index can be dwarfed by that term. On a divergent orbit the forced package
+removes the loss: `eps_n = log_2(1 + u_n) <= u_n / ln 2` and
+`sum_n u_n < infinity`, so
+
+```
+sum_{n<N} eps_n = log_2 P^ev_N <= (sum_n u_n)/ln 2 < infinity   for every N.
+```
+
+The telescope therefore reads exactly, up to one additive orbit constant: a
+mantissa-bank spike of size `S` at hop `N` on a divergent orbit certifies
+accumulated depth-deficit at least `S - log_2 m_0 - (sum_n u_n)/ln 2`, with no
+dependence on `N`. The same identity read the other way is this page's
+factorisation: `sum_{n<N}(L3 d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`, so the
+two displays are one identity in two coordinates.
+
+This is a statement about L579's row and belongs to the front that owns it;
+it is recorded here as a consequence of the forced package, not filed there.
+
+## Sign site and twin answer
+
+The `+1` enters through the positive factors
+`1+(2^g-1)/A`; positivity carries the plus-lane product/sum comparisons. On
+the `3x-1` twin the factor is `1-(2^g-1)/A`, and the same one-line comparison
+that gives L379's plus-lane bracket gives, on the twin,
+`(2^g-1)/A < 1/(x'-1)`: with twin anchors `x' - 1 = (A+1-2^g)/2^g` it reduces
+to `A > 2^{g+1} - 2^{2g} - 1`, whose right side is `<= 0` for `g >= 1`.
+L379's row states its dagger promotions on the plus lane only; no twin
+bracket is filed, and this one is derived here. A twin FLOOR is likewise
+**not filed**: the import page boxes and warrants the plus-lane statement
+only, and its verify leg R5 is a finite computational control whose verdict
+is that the arithmetic sparsity theorem is sign-twin safe. Conditional on a
+twin FLOOR obtainable by the same import route, the decrements are summable
+after a finite prefix (a divergent integer orbit eventually exceeds every
+fixed bound, else a bounded value repeats and the orbit is eventually
+periodic), the signed tail product converges absolutely to a nonzero limit,
+and the twin factorisation supplies the convergent-ledger direction; nothing
+here asserts that twin import. The plus-lane bank-divergence equivalence does
+not transport. L325's odd-clock package is cited only on the plus lane. The
+moved-corner grammar is sign-blind and survives verbatim as a grammar, not as
+an orbit.
+
+## Aiming
+
+FLOOR removes the divergent-ledger CARRY cell but does not empty the CARRY
+face. The new enemy is the convergent-ledger corner above — and by the band
+family, that corner reaches arbitrarily close to the convergence boundary:
+the sieve buys no ledger-level margin for a successor to spend. Any further
+kill must consume unbounded-precision mantissa/global-integrality content,
+clearance structure beyond the L577 max-plus projection, or word-arithmetic
+rigidity. L393(d)'s two-band residual targets the divergent-series cell and
+has no direct purchase on this moved corner.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T06:13:04Z
+updated: 2026-07-30T06:38:15Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -24,9 +24,12 @@ applications to 3x+1 are cycle-closed at every load-bearing step;
 no per-hop or open-window statement, no digit/run-structure
 anticipation of the two-run collapse, no anchor-block/stretch-exit
 vocabulary. The lineage's reduction technology (champion tables,
-inhomogeneous lattice reduction) is the transportable half; the
-divergent-side sweep of the Evertse/ESS citation graph remains a
-separately owed pass.
+inhomogeneous lattice reduction) is the transportable half. The
+divergent-side sweep is complete: the Evertse/ESS reverse citation
+graph touches 3x+1 at exactly one non-load-bearing point, and the
+three published non-cycle linear-forms contacts (conditional,
+measure-side, permutation-cycle-side) touch none of this claim's
+exclusions.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count/_index|ess_uniform_count/]]: Open lead: L580(b)'s endpoint-only bridge identity normalizes to an
 Evertse-Schlickewei-Schmidt equation of rank at most 2W+1 whose
