@@ -80,7 +80,15 @@ licenses re-entry when only a version died. consumed = parent action seen.
   in framed-theorem form and the r1 leaf is retired completed. The
   repaired L573/L574/L575 are now PROVED rows (statement repairs landed)
   — citation caution on this row is discharged: cite the repaired rows
-  directly.
+  directly. MARK (merged state, 2.6): the parent RE-GRADED the route
+  whole — a PURCHASE rigorously priced [2^56.15, 2^64.44] class-ops,
+  never a finite-horizon theorem (the all-odd class walls every
+  horizon h <= 72); L619 (corner-prefix budget exclusion, proved|0) is
+  the sound class instrument; h=25 tiling leaves 19,954,948,983,792,469,122
+  live minima (factor 150.295); and a BINDING FENCE now rides every
+  filing from that map: path-merging and mod-9 predecessor cuts are
+  UNSOUND in this census (convergence-census licence only; the budget
+  cut subsumes them at every measured horizon).
 - **quadratic_genus_sign_ledger** (02 §6, §3a-b). Idea: at corner parity
   (K even, A odd) Delta = 2x^2 - y^2 with explicit smooth sqrt(2) mod
   Delta; Z[sqrt2]/(beta) makes Delta | rho one ideal congruence; Delta == 7
@@ -178,7 +186,14 @@ licenses re-entry when only a version died. consumed = parent action seen.
   (merged state): consistent with the merged corpus — the
   corner_integrality_path g1 leg now prices exactly three purchases
   (bar-clearing residue, floor raise, window sweep), and the corner_window
-  door records L573/L574 scoring zero on the bar.
+  door records L573/L574 scoring zero on the bar. MARK (merged state,
+  2.6): the parent's schedule_deviation_form lead on L371 now files
+  the exact MECHANISM behind this row's inventory claim (the
+  (3/2)^(c-1) = 2 identical cancellation), and the corner_window bar
+  is RESTATED as total-cost-to-finish — this row's "fixed bar"
+  framing reads through the restatement now (its g1 re-rank —
+  census / floor / integrality arithmetic, nothing else in the
+  residue lane — is corpus-consistent with both).
 - **mod3_image_bit** (04 §C1). Classical f = 1/3 at zero cost; open
   question: compose with the class census (does the tree already consume
   it?).
@@ -1138,6 +1153,9 @@ wms/x2 precedent):
   merge; the door's pose docket item 2 still carries the pre-falsifier
   "cheap and general" language. Watch the parent's next close; re-radio
   only if its REVIEW visibly prices cell A work on the stale pose.
+  MARK (merged state, 2.6): parent's 2.6 + 2.7 PREPARE merged — the
+  area_r door is UNTOUCHED (docket item 2 still the stale pose), no
+  cell-A pricing visible; the offer stands unconsumed, keep watching.
 - **simultaneous_selector_pinch** (probe of record on the wms row's
   size legs; independent convergence with the parent's own "the pose
   died on size, not gcd" — 8EDCA34E). SURVIVED-PROBE. Decisive rows
@@ -1162,7 +1180,9 @@ wms/x2 precedent):
   divisibility jointly with the size window (L118-compliant by
   construction). Consumption: radio this iteration (COMMIT). MARK
   (merged state): same timing as the falsifier row — by-radio only,
-  UNCONSUMED at this merge; watch the parent's next close.
+  UNCONSUMED at this merge; watch the parent's next close. MARK
+  (merged state, 2.6): still unconsumed — door untouched by the 2.6
+  merge; offer stands.
 - **x2_endpoint_margin_correction** (deepens AND CORRECTS the standing
   x2_endpoint_uniformity / x2_endpoint_dpp_extension rows — additive,
   those rows stand; the offer is BOOKED parent-side for 2.6+ per
@@ -1190,7 +1210,9 @@ wms/x2 precedent):
   it. MARK (merged state): same timing as the falsifier row — by-radio
   only, UNCONSUMED at this merge; the x2 offer remains BOOKED
   parent-side with no verify-pool pricing visible yet. Watch the
-  parent's next close.
+  parent's next close. MARK (merged state, 2.6): no verify-pool
+  pricing trace in the 2.6 merge either; booked offer + correction
+  stand.
 
 Route-strengthening verdicts (rows cite the standing worth-a-node rows;
 routes stay worth-a-node):
@@ -1231,7 +1253,17 @@ routes stay worth-a-node):
   expensive layers. FILED: evidence + prose in the route entry
   (evidence/pathmerge_miniport/). Sign-site note unchanged from the
   census_r2_miniport row (the +1 enters through the (3x+1)/2 carry in
-  the descent transfer).
+  the descent transfer). MARK (consumed with a fence, 2.6 merge): the
+  parent's route re-grade folded this evidence FENCE-CONSISTENT — the
+  path-merging and mod-9 cuts are declared UNSOUND for the cycle
+  census (licence = convergence-census strong induction; the one
+  valid branch provably never fires — 0 odd-step first-fires measured;
+  deleting both cuts costs zero, the budget cut subsumes them at every
+  measured horizon 25 <= h <= 34). The miniport survives as validated
+  port engineering for convergence-census contexts only. The posed
+  "next same-tree port: odd-even-even" is SUPERSEDED unless its
+  licence is re-derived census-side — check before any G2 backlog
+  spend.
 
 Dead at plan (recorded reasons; entered per the manifest):
 
@@ -1789,6 +1821,10 @@ Marks on standing rows (additive; the prior rows stand):
   addendum after pool #3's verdict. Side effect stated: L618's
   _index.md gained only the GENERATED leads/ link row + timestamp
   (statement/proof/evidence untouched; frozen docket is commit-pinned).
+  MARK (merged state, 2.6): the staged package survived the merge
+  intact at its path; pool #3 still at sea per the parent's 2.6
+  record — the parent files the addendum after the pool's verdict.
+  No scout action.
 - **red_reduction_corridor_covering**: MARK (the <<NUMERIC>> caveat
   LIFTED on the single-seam ground — the row's refine field
   discharged there). Exact recompute: deficit_j = p_j - bits|D_j|
@@ -1873,7 +1909,11 @@ New rows:
   (L619, the amended corner_window bar, the reconciled maps) was NOT
   merged into this worktree — a fan-out aimed through an outbox
   summary launches half-blind. This is the presumptive NEXT survey
-  question once the merge lands.
+  question once the merge lands. MARK (merged state, 2.6): RESOLVED —
+  4e9acb4f is merged (L619, the amended total-cost bar, the
+  reconciled maps, the schedule-deviation lead all on disk); the
+  blocking condition is gone and the one-open-ingredient fan-out is
+  the presumptive prime survey charge at this iteration's PLAN.
 
 Carried probe backlog (for the next PLAN, ranked): (1) x0-pin area-3
 avoidance census at j in {8, 10} (the filed route's posed first probe;
@@ -1891,3 +1931,82 @@ probe into fresh temp dirs and ended AUDIT: PASS. No fan-out launched;
 nothing ungraded; both deliverables landed (package staged+finalized,
 route filed). The one scout error this batch: the P5 brief (marked on
 its row above).
+
+## Rows — one-open-ingredient fan-out batch (provenance: workflow
+## wf_0547b8a0-463 journal + agent transcripts, read at REVIEW; ZERO
+## reports on disk — tmp/survey/ empty, no LEADS.md woven; EXPERIMENT
+## stood down clean on SURVEY OUTPUT ABSENT per tmp/experiment/SUMMARY.md.
+## Nothing below is a survey verdict on the mathematics; the five angles
+## are ledger DEBT, never surveyed ground.)
+
+- **INFRASTRUCTURE FAILURE — fan-out orphaned at step exit.** Evidence
+  read from artifacts, not memory: the workflow journal carries five
+  "started" rows and NO completion rows; all five agent transcripts end
+  with a "[Request interrupted by user]" teardown row at 09:09:51Z;
+  launch was 08:55:36Z (five agents verified started, meta rows all
+  requested model opus); the SURVEY step row closed at 09:09:52Z at
+  $15.17 total (a real width-5 fan-out records ~$68+ of agent burn and
+  ~$92 all-in); tmp/survey/ holds zero files (deep agents write reports
+  at the END of their runs, so a 14-minute kill delivers nothing). Root
+  cause: the SURVEY seat ended its assistant turn to wait on
+  Monitor/task-notification re-invocation; on this harness the step
+  process closes when the turn ends, tearing down the workflow and every
+  agent — the workflow skill's "holding the seat" law (hold the turn
+  open, poll from inside it; end-turn-and-wait is a killed fan-out, not
+  a launch) is now CONFIRMED by a recorded kill on this node. The
+  correction is verified in-seat: foreground `sleep` IS permitted on
+  this harness (tested at REVIEW: `sleep 5 && echo` ran fine, despite
+  harness guidance suggesting otherwise), so the hold is sequential
+  foreground until-loop polls, each bounded under the Bash timeout,
+  reports checked between polls. Binding on every future SURVEY launch;
+  full operational rule on the operations page. Parent radioed with this
+  evidence. Sunk cost: ~$12-13 of killed agent burn inside the $29.2
+  iteration front (PREPARE 8.26 + SYNC 0.89 + PLAN 4.25 + SURVEY 15.17 +
+  EXPERIMENT 0.66).
+- **Angle debt (NOT-EXECUTED x 5 — carried, never impersonating
+  surveyed ground):** the one-open-ingredient fan-out's five angles,
+  briefs fully composed and unspent in the plan of record
+  (plans/2026-07-30T08:48:38.219Z-26.5-corner_integrality_one_open_ingredient_fanout.md
+  — lens statement, fences, literature baseline, pinned call form, and
+  per-angle briefs all stand ready for a fresh relaunch; the failure law
+  forbids resume — fresh agents, same briefs):
+  (1) 01_whole_word_integrality — whole-word invariants past L619's
+  prefix ceiling (necklace/norm-form/character-sum/cyclotomic);
+  (2) 02_resonance_second_order — three-distance/Sturmian + convexity
+  defect past the exact (3/2)^(c-1) = 2 cancellation;
+  (3) 03_genus_deciding_inequality — the quadratic_genus_sign_ledger
+  route's open consumption half against the amended bar;
+  (4) 04_return_time_fluctuation — integer-level Kac/ballot/Wiener-Hopf
+  theorem shapes at the corner (census closed ground, r2 hunk held);
+  (5) 05_coset_minimum_transport — L568 zero-run dictionary + two-prime
+  coset minimum periodized to the corner cell (wild-card lane).
+- **CUT-AT-PLAN H2 W_mS depth-collapse construction theory** — dead at
+  plan: the parent's own probe cell owns it (wms_depth_collapse merged;
+  j8 frame rule survived a four-seat audit, S1 size lemma proved); twice
+  previously cut on go/no-go (F1 precedent). Opt-in: the parent re-opens
+  the ground to the scout.
+- **CUT-AT-PLAN H3 S-unit/abc/linear-forms closers** — dead at plan:
+  dead rows sunit_finiteness_closer and abc_strip_collapse_rider
+  (shrinkage-only, ineffective, Rhin-dominated). Opt-ins unmet.
+- **CUT-AT-PLAN H4 straddle-instrument angles** — dead at plan: DEAD
+  ground (SZ bridge closed the class 7357/7357; F3/F5/G4 precedent).
+- **CUT-AT-PLAN H5 standalone residue-program re-survey at the bar** —
+  dead at plan: residue_wall_mint and residue_design_flip already
+  graded; the amended bar rides angle 3 as a fence instead; L573/L574
+  zero-score exemplars recorded.
+- **CUT-AT-PLAN H6 census r2 odd-even-even port as survey ground** —
+  dead at plan: funded-program ground (parent plank 2) plus the r2 hunk
+  hold (parent 2.7 resolution pending; SYNC ack 5190EFD8). Stays on the
+  EXPERIMENT backlog only, licence re-read required.
+- **CUT-AT-PLAN H7 fourth-map hunting** — dead at plan: the fold
+  decision stands (no fourth map; three reconciled maps stand on L526).
+
+Batch bookkeeping: no LEADS.md exists for this batch (SURVEY died before
+the weave); the angle manifest above is the accounting of record. Zero
+leads graded on the mathematics; zero corpus filings owed (nothing
+survived to file). Carried probe backlog unchanged (x0-pin census; RED
+casework; census r2 port under its fences; j = 8 subtorus classification
+— FOUR times carried, re-flagged; G1 mixed rung re-spec). The next PLAN
+adopts the standing plan and relaunches at SURVEY under the
+hold-the-seat rule; the pricing table remains valid (the sunk $29.2 this
+pass leaves the tranche able to carry the relaunch whole).

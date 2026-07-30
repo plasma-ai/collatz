@@ -125,6 +125,36 @@ all-in now fits with a real REVIEW seat; the probe shape remains the
 default between fan-outs, and the REVIEW floor stays reserved first on
 any fan-out PLAN.
 
+## The seat-holding law (CONFIRMED BY A RECORDED KILL — binding on every
+## SURVEY launch)
+
+End-turn-and-wait KILLS the fan-out on this harness: a SURVEY seat that
+launches the workflow and then ends its assistant turn (relying on
+Monitor events or task-completion notifications to re-invoke it) closes
+the step process, and the teardown interrupts every agent in flight.
+Recorded evidence: a width-5 launch verified started (five journal
+"started" rows, requested-opus pins on every meta row) was torn down 14
+minutes in ("[Request interrupted by user]" rows in all five agent
+transcripts, no completion rows, zero reports on disk, SURVEY step row
+$15.17 vs the ~$92 a real fan-out records). Deep agents write reports at
+the END of their runs, so an orphaned fan-out burns its full elapsed
+depth and delivers nothing — exactly the workflow skill's stated law;
+treat that skill text as literal harness behavior, not caution.
+
+The working hold, verified in-seat: foreground `sleep` IS permitted
+(tested), despite harness tool guidance suggesting it is blocked. So the
+SURVEY seat holds the turn open for the fan-out's whole life with
+SEQUENTIAL FOREGROUND Bash polls — e.g. repeated
+`until [ report-count -ge N ]; do sleep 30; done` calls each bounded
+well under the 10-minute Bash timeout (use ~8-minute bounds and reissue;
+each call re-bills context, the recorded ~$18 polling overhead — priced,
+not avoidable), reading the report directory and the run journal between
+polls, and only proceeding to the weave when the reports are on disk or
+the journal shows the run ended. Monitor/notification waiting is banned
+at SURVEY for anything the step cannot afford to lose. The failure law
+stands: an orphaned run is never resumed (resumeFromRunId impersonates a
+live fan-out) — relaunch fresh agents on the same briefs.
+
 ## Fan-out brief fence (added after the 03 stub)
 
 A survey agent that parks its computation in background monitors and
