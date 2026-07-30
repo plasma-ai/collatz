@@ -44,7 +44,19 @@ ISOLATION BREACH (fail-loud stop, radio the commissioning parent, no repair).
   `fractal radio unsub --node=main.collatz.g0 --channel={public,outbox}`;
   post-check `fractal radio subs` prints the header only — table EMPTY.
 
+## Re-checks (every later PREPARE, compared against baseline)
+
+- Iteration 55.2: `git status --porcelain=v1` printed nothing (node dir now
+  committed); no MERGE_HEAD (exit 1); `git log --merges main.collatz.g0..HEAD`
+  printed nothing. Merge-base re-ran to the identical literal hash
+  `89b835b86671272d3df6294079cd1d5f69274f8f` — base unmoved. Pin resolves
+  (`git cat-file -e` exit 0); `git archive 89b835b8… math/lemmas.md | tar -tf -`
+  listed the file. `fractal radio subs` printed the header only — table still
+  EMPTY. All checks read from command output. No drift.
+
 ## Inbox arrivals (log-only; seal held — KILL/STOP from parent is the sole read)
 
 - Iteration 55.1: `fractal radio messages` → `0 unread (0 total)`. No UUIDs
+  to log.
+- Iteration 55.2: `fractal radio messages` → `0 unread (0 total)`. No UUIDs
   to log.

@@ -13,4 +13,4 @@ executes each clean leg and each mutation, requires clean exit `0`, requires
 mutated exit nonzero, and prints both outputs. Thus a control that ceases to
 flip makes the aggregate run fail.
 
-See `lot1/README.md` for the current lot.
+See `lot1/README.md` and `lot2/README.md` for the filed lot commands.

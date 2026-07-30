@@ -87,3 +87,101 @@ cd "$(git rev-parse --show-toplevel)" &&
 Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
 claim-bearing corpus surface is untouched, as the verify fence requires; the
 entire product lives under the excluded node tree).
+
+## 55.2
+
+**Model:** Claude Fable 5 (`claude-fable-5`, attached AUDIT seat)
+**Timestamp:** 2026-07-30T19:54:35Z
+**Central product:** the lot-2 (`selector_theorem` post-surgery +
+`selector_reduction`) verdict section of `report/report.md` — verdict
+`refuted-as-stated` on both pages (checker-description surfaces; the
+conditional selector mathematics, H4 surgery, exact +3 repair, and the 8–117
+decision surviving the independent exact legs) — plus the `harness/lot2/`
+exhibit and the RECORD.md/independence-section updates.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from fresh artifacts, never the record's self-assessment:
+
+- **Contract check (verify.md, clause by clause).** Parts (a)–(e) all
+  substantive: (a) restates both pages in the verifier's own words; (b)
+  covers every canonical mode and named pattern item-by-item with
+  not-applicable filed as verdicts and the two pointed-elsewhere disciplines
+  checked at their homes; (c) re-derives three weakest steps (this seat
+  re-checked each: the v_3(K) dichotomy and letter-invalid tie route, the
+  (A)-rule log form whose exact family `K·2^{b−E_A+1} < |D_j|/4` is
+  equivalent to `E_A > log2 K + b + 3 − log2|D_j|` — the +3, not +2 — and
+  the eleven-family/inverse-free chain); (d) exhibits both successful
+  evidence attacks with a stated rerun command; (e) is filed dual-reading
+  from the sanctioned `git show main.collatz.g0:math/lemmas.md`, re-read
+  this pass: L328|1, L372|1, L375|2, L337|0, L618|0, no stale mark on those
+  five rows (the ledger's stale marks sit on unrelated L302/L303). Verdict
+  words spelled in full throughout.
+- **Extraction integrity.** All four lot-2 inputs in `tmp/frozen` byte-match
+  the pin (`diff` against `git show 89b835b8…:<path>`: BYTES_MATCH_FROZEN ×4).
+- **Both refutation witnesses verified at source.** (1) The frozen page's
+  zero-hit clause (`selector_theorem.md:244-245`) sits inside the
+  `## Precise result` block (lines 44–285), and the page's verification
+  contract (line ~654) advertises "the mandatory five-test battery against
+  this page's precise-statement block"; the frozen checker's census section
+  (`selector_certify.py:715-732`) gates only formal counts (8·C(q,3),
+  8·C(q−1,3)) and phrase presence — no phrase covers the zero-hit clause.
+  (2) The reduction page claims "**every** `0 <= r < j <= 13`" twice
+  (`selector_reduction.md:109-110,158-159`); the frozen driver loops
+  `range(4,14)` × `range(1,j−1)` — 65 pairs against 91 literal / 78
+  charitable, `(0,2)` an exact omitted witness — and retains the obsolete
+  `+2` in its docstring (lines 8–10) and `A_pred` (line 213).
+- **Load-bearing evidence re-run fresh** (`tmp/audit/rerun_lot2.txt`,
+  printed output read this pass):
+  `tmp/venv/bin/python harness/lot2/run_all.py --frozen-root tmp/frozen`
+  ended `LOT2 HARNESS PASSED: 3/3 clean/finding legs passed and 5/5 planted
+  controls/repairs flipped to nonzero`, 8/8 runner verdicts PASS, exit 0.
+  The mutation leg reproduced live: opposite zero/seven clause accepted by
+  the frozen checker (rc 0, `failures=[]`); the genuinely gated census count
+  80→81 rejected (rc 1).
+- **No decorative leg.** The clean leg computes genuinely (exact integer
+  search for A, eleven-family rational scans, direct j=8 rebuilds; any
+  failure exits 1). The mutation leg is fully behavioral with a real
+  gated-clause control. The coverage leg parses the actual frozen loops by
+  regex; its planted "repaired" control models the repair by flag-override,
+  so this seat additionally demonstrated the natural flip: a genuinely
+  patched copy of all three defect surfaces (widened loops, +3 docstring and
+  predictor, a gate phrase in the checker) run through the leg's real
+  detection path returned exit 1 (`tmp/audit/repaired_root`). The report's
+  sentence "removing the three source findings makes the finding leg
+  nonzero" is therefore true behaviorally, not just by the override. No
+  floats in any harness leg (grep clean); the mathematical leg imports no
+  author code; the two finding legs invoke (never copy) the frozen checker,
+  which is their purpose.
+- **H4 binding note held.** The three surgery sites read clean at source
+  (deleted-with-notation-retained at :101-120, the carried inequalities now
+  conclusions of the level-free lemma at :152-173, the §5 branch at
+  :560-577 consuming the lemma at candidate standing with the m=2, a_j=1
+  pattern closed by `u_3 <= E_tau < b`); 12 literal H4 hits match the
+  report's seven-site classification; no site asserts H4 holds.
+- **Fences held.** `git status` lists only node-local files; no tracked
+  corpus file touched; no merge; merge-base still the pin; inbox
+  `0 unread (0 total)`; subscriptions header-only. RECORD.md is current and
+  names lot 3 next; its 65/91/78 counts match the verified witnesses.
+
+No tracked-text correction needed: no overstated label found — the report,
+RECORD.md, and the execute record state exactly what the reruns support.
+Quality observation (not a defect requiring correction): the clean leg's
+three planted controls are short-circuit falsifiers on clean-leg witnesses
+(disclosed in the execute record and report); the coverage control's
+flag-override shape is compensated by this pass's behavioral demonstration.
+
+**Fingerprint** (command run verbatim as recorded below; the whole product
+lives under the node tree, so the token certifies the corpus surface alone):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash again —
+the claim-bearing corpus surface is untouched; the entire lot-2 product lives
+under the excluded node tree, whose post-audit integrity is the
+commissioner's to grade).
