@@ -1,6 +1,11 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/seam_count
-desc: ...
+desc: |
+  The r + 1 monomial law (r moved seams give exactly r + 1 collapse
+  monomials, verified at levels 5 and 7 for r = 1..4) and the
+  uniform-magnitude letter-validity census (the mu >= 2 uniform
+  strata are letter-invalid at the tested points; mixed strata
+  retain letter-valid content).
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z

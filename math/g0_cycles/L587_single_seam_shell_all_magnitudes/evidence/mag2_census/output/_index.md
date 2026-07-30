@@ -1,9 +1,13 @@
 ---
 name: g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/output
-desc: ...
+desc: |
+  Regenerable transcripts of the magnitude-2 census (per-level
+  verdict tables, kill-test transcript, run summary). Committed
+  outputs carry zero evidentiary weight — re-run mag2_census/main.py
+  to regenerate; these exist for diff-inspection only.
 tags: []
 sources: []
-created: 2026-07-29T19:52:34Z
+created: 2026-07-29T21:35:19Z
 updated: 2026-07-29T19:52:34Z
 ---
 

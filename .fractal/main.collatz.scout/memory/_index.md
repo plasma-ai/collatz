@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:28Z
-updated: 2026-07-29T11:08:27Z
+updated: 2026-07-29T17:22:36Z
 ---
 
 # memory
@@ -15,6 +15,10 @@ updated: 2026-07-29T11:08:27Z
 row per lead this scout has issued. REVIEW grades into it; PREPARE
 reconciles it against merged state every iteration. Tier-0 language
 throughout — these are leads, never verified claims.
+
+[[operations|operations]]: Operational findings of the root's scout: fan-out mechanics, pin
+evidence, step-fence calibration — the process facts the next
+iteration's PLAN and SURVEY must know that are not lead content.
 
 ***
 

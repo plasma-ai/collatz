@@ -237,7 +237,7 @@ def analytic_case(L, s1, s2, V1, V2):
         return "T2"                          # T2'' beta
     if geK(g - q2):
         return "X2"                          # X2''
-    if s2 <= qp - 1 and s1 >= 1 and 3 ** s1 >= 15 * qn:
+    if s2 <= qp - 1 and s1 >= 1 and 3 ** s1 >= 16 * qn:
         return "T2"                          # T2'' alpha
     return None
 
@@ -275,10 +275,15 @@ def cond_check(depth=13):
                      <=>   3^(q_j - 2 q_{j-1} - 11) >= q_{j+1}^3
     Cond2''(j) (a_j = 1):  q_{j-1} - q_{j-2} >= 3 log3 q_{j+1} + 12
                      <=>   3^(q_{j-1} - q_{j-2} - 12) >= q_{j+1}^3
+
+    Returns True iff every level matches the proof's expected pattern:
+    False at j = 4, 5 (those levels stand on the exhaustive scans),
+    True at every 6 <= j <= depth.
     """
     cf, conv = cf_and_convergents(depth + 1)
     say("Cond2 / Cond2'' exact check per level (j = 4 .. depth):")
     say(f"  cf to depth {depth + 1}: {cf}")
+    all_match = True
     for j in range(4, depth + 1):
         qj, qp, q2, qn = conv[j][1], conv[j - 1][1], conv[j - 2][1], \
             conv[j + 1][1]
@@ -287,11 +292,48 @@ def cond_check(depth=13):
             ok = m >= 0 and 3 ** m >= qn ** 3
             say(f"  j={j:2d} a_j={cf[j]:2d}  Cond2:  q-2q'={qj - 2 * qp}"
                 f"  >= 3log3(q_{{j+1}})+11 ~ {m >= 0 and ok}")
+            all_match = all_match and (ok == (j >= 6))
         else:
             m = qp - q2 - 12
             ok = m >= 0 and 3 ** m >= qn ** 3
             say(f"  j={j:2d} a_j= 1  Cond2'': q'-q''={qp - q2}"
                 f"  >= 3log3(q_{{j+1}})+12 ~ {ok}")
+            all_match = all_match and (ok == (j >= 6))
+    return all_match
+
+
+def finite_scan(js=(3, 4, 5)):
+    """Direct definition-first scan of the theorem's finite base.
+
+    Every absolute seam pair x sign pair on the standard word (4 C(q,2)
+    configurations; the rotation transport of Lemma C1(B) makes the fixed
+    representative exhaustive over rotations): rebuild the perturbed
+    letters, compute rho raw, test D | rho. Expected: j = 3 -> exactly the
+    four recorded hits, none letter-valid; j = 4, 5 -> zero hits. Returns
+    True iff every level matches.
+    """
+    say("finite base scan (definition-first, exhaustive):")
+    all_ok = True
+    for j in js:
+        L = Lv(j)
+        total = hits = valid_hits = 0
+        for s1, s2 in combinations(range(1, L.q + 1), 2):
+            for d1, d2 in product((1, -1), repeat=2):
+                total += 1
+                w = list(L.w)
+                for s, d in ((s1, d1), (s2, d2)):
+                    w[(s - 1) % L.q] += d
+                    w[s % L.q] -= d
+                if rho(w) % L.aD == 0:
+                    hits += 1
+                    if min(w) >= 1:
+                        valid_hits += 1
+        ok = (total == 4 * L.q * (L.q - 1) // 2
+              and hits == (4 if j == 3 else 0) and valid_hits == 0)
+        all_ok = all_ok and ok
+        say(f"  j={j} configs={total} hits={hits}"
+            f" letter_valid_hits={valid_hits} ok={ok}")
+    return all_ok
 
 
 def census(j, sample=997, stride=1):

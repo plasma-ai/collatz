@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T17:48:28Z
+updated: 2026-07-29T20:30:49Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -32,6 +32,14 @@ and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
+the pd-time trace to −1, so the kill is per-orbit infinitely-often
+escape from ONE fixed residue class per depth bound — factoring
+along the map's own docket (Fork B, the pd-anchor fixed-target
+face, sufficient with zero bridge; Fork C, the sparse-excursion
+complement, gap g2's territory). Serves g1. Posed: the
+word-functional truncated system with integer realizability.
 
 [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
 assembly; the anchor-clearance equivalence; THEOREM U's telescope;

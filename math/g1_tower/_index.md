@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-29T14:32:35Z
+updated: 2026-07-29T20:42:31Z
 ---
 
 # g1_tower
@@ -132,7 +132,8 @@ fiber-threading + (t1). Open composition claim. Map: T.
 break ledger): via THEOREM U (L379) and the reduction (L577), H1
 is equivalent to the CLEARANCE tending to infinity along PD
 ANCHORS — never the depths (the record-margin separation
-witnesses both failures). Freshness is priced by the cofactor
+witnesses both non-entailments over the structural laws;
+actual-orbit realizability open). Freshness is priced by the cofactor
 law. Closed on cycles by the ledger identity, open on divergent
 orbits; the first demand fragment is L579. Open composition
 claim. Map: T.
@@ -165,6 +166,14 @@ T-orbit has an infinite anchor tail with gaps <= G and mantissas
 lifting-the-exponent at 3 + pigeonhole on hop types), with a
 hypothesis-free windowed form at an explicit depth d*(G, M). The
 first unconditional fragment of L428's named missing object. Map: T.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580_bounded_bank_sunit_exclusion/]]: L580 (the bounded-bank S-unit exclusions): on a divergent positive
+T-orbit, for fixed M only finitely many consecutive-anchor hops have
+both endpoint mantissas <= M (no gap hypothesis), and for fixed
+(M, K) only finitely many anchor pairs with both mantissas <= M lie
+within K hops — bounded-bank returns have hop distance tending to
+infinity. Conditional on the cited Evertse theorem (ineffective); the
+door's F-ledger complement narrows to the unbounded bank. Map: T.
 
 ***
 

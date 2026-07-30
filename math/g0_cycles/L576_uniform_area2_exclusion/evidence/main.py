@@ -19,11 +19,15 @@
 # at j = 14, 15, 16 by branch analysis (q_13, q_14 exact; L328 iterated
 # with the honest application count), and the corrected four-application
 # EIM tail boundary instance at q_14 for j >= 17.
+#
+# Leg 4 (util/uniform_check.finite_scan): the direct definition-first
+# scan of the finite base at j = 3, 4, 5 (exhaustive; the theorem's
+# non-Cond2 levels), expected 4/0/0 hits, none letter-valid.
 import sys
 import os
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "util"))
-from uniform_check import census, cond_check, say  # noqa: E402
+from uniform_check import census, cond_check, finite_scan, say  # noqa: E402
 import tail_closure  # noqa: E402
 
 if __name__ == "__main__":
@@ -37,12 +41,16 @@ if __name__ == "__main__":
 
     say("")
     say("== leg 2: Cond2/Cond2'' exact table, j = 4..13 ==")
-    cond_check(13)
+    ok = cond_check(13) and ok
 
     say("")
     say("== leg 3: level closure at j = 14, 15, 16 and the j >= 17 tail ==")
     tail_fails = tail_closure.check(say=say)
     ok = (tail_fails == 0) and ok
+
+    say("")
+    say("== leg 4: finite base scan, j = 3, 4, 5 (definition-first) ==")
+    ok = finite_scan() and ok
 
     say("")
     say("ALL GREEN: " + str(ok))
