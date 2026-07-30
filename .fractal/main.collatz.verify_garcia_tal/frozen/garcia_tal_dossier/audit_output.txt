@@ -1,0 +1,27 @@
+GARCIA--TAL -> FLOOR AUDIT HARNESS (exact integers)
+Lemma 1 affine-shift checks: 136500
+parity bijection: depths 1..12, final 4096 words
+floor-translation cover checks: 4227072
+ceiling mutation fires: k,beta,x,y,residuals = (3, 4, 2, 4, 4, 0)
+internal delta1=1/20 census rows (N,k,g):
+  (4, 16, 7)
+  (5, 32, 16)
+  (6, 64, 24)
+  (7, 128, 30)
+  (8, 256, 95)
+  (9, 512, 131)
+  (10, 1024, 388)
+  (11, 2048, 563)
+  (12, 4096, 797)
+  (13, 8192, 2381)
+  (14, 16384, 3476)
+  (15, 32768, 9950)
+  (16, 65536, 14896)
+  (17, 131072, 21779)
+  (18, 262144, 63007)
+periodic-orbit mutation (u,v,k,common) = (27, 62, 69, 2)
+exponent certificates: 3^5<2^8 and 3^10<2^17
+OVERALL PASS
+real 0.79
+user 0.74
+sys 0.01

@@ -109,3 +109,22 @@ updated: 2026-07-29T13:41:03Z
 - Detached seats honor the scratch-only fence; REVIEW's filing pen +
   RESOLVE's exact-edit manifest is an efficient handoff shape — keep
   it.
+
+## Iteration 5 observed (recorded rows)
+
+- ATTACK **$15.57** (codex, 59.0 min — low edge of the $18–40 band;
+  the sub-$15 novelty tripwire cleared by $0.57 and the anchor/rename
+  test was genuinely RUN, so no alarm; a RE-POSED composition pose
+  prices like a design pose, not a repair pose).
+- CONVERGE and RESOLVE both ran HEAVY with new-work surplus — CONVERGE
+  produced the iteration's lead finding (the depth coordinate + the
+  horizon inversion, §4/§10 of its record, with two of its own claims
+  retracted in-record), RESOLVE produced a 12-check independent
+  verifier + seven staged drafts. Third confirmation of the rule:
+  price CONVERGE/RESOLVE new-work headroom as the norm on
+  design/composition poses.
+- REVIEW heavy (audit + mint + door promotion + 10-file filing wave +
+  bar repairs + stamp scrubs): the manifest-driven handoff
+  (RESOLVE's 06_filing_manifest.md) is the efficient shape — keep it.
+- Steward docket #1 calibration point stands ($75.82/$150, 4 rows);
+  pool #2's 3-row docket priced $150.

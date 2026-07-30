@@ -5,9 +5,9 @@ desc: |
   convergent horizon 137528045312, word descent and integer descent agree at
   every index of every Syracuse orbit prefix that stays above 8.32e21; word
   ascent is faithful unconditionally from the positive +1 carry. A certified
-  upper one-sided continued-fraction envelope keeps every proper-prefix descent
-  threshold below that floor, which lies strictly below the explicit odd corner
-  window.
+  one-sided continued-fraction envelope keeps every proper-prefix descent
+  threshold below that floor, strictly below the explicit odd corner window;
+  on j <= 122 the frame is deleted outright.
 tags: []
 sources: []
 id: L588
@@ -48,14 +48,32 @@ statement: |
   11235001691093021257303 <= x <= 17233559145553948757361, every one of
   which exceeds 1.35 X_w, so (ii) covers every such x and permits its
   orbit prefix to dip by a factor up to 1.35 without losing
-  faithfulness. Not claimed: any index j >= J (at j = J the envelope
+  faithfulness. (iv) On the initial sub-horizon 1 <= j <= 122 the frame
+  of (ii) may be deleted outright: for every odd x of the corner window
+  in (iii) and every 1 <= j <= 122, x_j < x if and only if
+  2^{c_j} > 3^j, with no condition on the prefix. The certificate is
+  the realisable-word envelope RHO(j, c) = 3^{j-1} +
+  SUM_{i=1}^{j-1} 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*), with
+  X* = 17233559145553948757361 the window ceiling:
+  RHO(j, c) < 11235001691093021257303 (2^c - 3^j) holds at every
+  1 <= j <= 122 and every c with 3^j < 2^c <= 4^j X*, and first fails
+  at (j, c) = (123, 195) -- the method's ceiling, not the relaxation's:
+  the extremal cap-feasible weight assignment (c-j+1, 1, ..., 1) there
+  already carries
+  3^122 (1 + 2^73) - 2^195 >= 11235001691093021257303 (2^195 - 3^123),
+  so every envelope derived from the chain and realisability caps fails
+  at j = 123, and frame deletion past 122 needs residue-class
+  information ((3/2)^125 < 11235001691093021257303 <= (3/2)^126
+  exactly). Not claimed: any index j >= J (at j = J the envelope
   jumps to about 5.1013e22, above T', and every larger horizon inherits
-  that rung), and no statement about prefixes that fall to or below X_w.
+  that rung), and, at indices j >= 123, no statement about prefixes
+  that fall to or below X_w (clause (iv) covers 1 <= j <= 122 with no
+  frame).
   [map: Syr]
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-07-29T22:10:33Z
+updated: 2026-07-30T02:44:18Z
 ---
 
 # g0_cycles/L588_corner_window_word_faithfulness
@@ -63,16 +81,16 @@ updated: 2026-07-29T22:10:33Z
 [[g0_cycles/_index|..]]
 
 [[g0_cycles/L588_corner_window_word_faithfulness/_proof|_proof]]: Expansion, the positive-carry sign branch, the above-floor carry bound, the
-complete upper one-sided continued-fraction envelope, and the exact
-corner-window floor.
+complete upper one-sided continued-fraction envelope, the exact
+corner-window floor, and the frame-free sub-horizon envelope.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/_index|evidence/]]: Machine evidence for L588, single-driver shape: one standard-library
 main.py in exact integer/Fraction arithmetic certifying the log and
 continued-fraction enclosures, the complete 44-stretch upper one-sided
 ladder with its partition property, the threshold envelope maximum and
-margin, a million-denominator running-minimum anchor, the exact corner
-floor and window endpoints, the above-floor frame bounds, and the orbit
-anchors. Exit 0 = every printed assertion passed.
+margin, the exact corner floor and window endpoints, the above-floor
+frame bounds, the frame-free sub-horizon envelope through j = 122, and
+the orbit anchors. Exit 0 = every printed assertion passed.
 
 ***
 
@@ -177,6 +195,34 @@ word weights is impossible.)
    and \(T'>1.35\,X_w\), so item 2 covers every such \(x\) and, for it,
    tolerates a prefix dip by a factor up to \(1.35\) (a prefix minimum
    \(\mu_j\ge x/1.35\) still exceeds \(X_w\)).
+4. **Frame-free descent faithfulness on the initial sub-horizon.** For every
+   odd \(x\) of item 3's corner window and every \(1\le j\le122\),
+
+   \[
+   x_j<x\quad\Longleftrightarrow\quad 2^{c_j}>3^j ,
+   \]
+
+   with no condition on the prefix at all. The certificate is the
+   realisable-word envelope: every length-\(j\) word of total weight \(c\)
+   realised by an odd \(x\le X^{*}=17233559145553948757361\) has
+
+   \[
+   \rho_j\ \le\ \mathrm{RHO}(j,c)\ :=\ 3^{\,j-1}
+   +\sum_{i=1}^{j-1}3^{\,j-1-i}\min\!\left(2^{\,c-(j-i)},\,4^iX^{*}\right),
+   \]
+
+   and \(\mathrm{RHO}(j,c)<11235001691093021257303\,(2^c-3^j)\) holds at
+   every \(1\le j\le122\) and every \(c\) with \(3^j<2^c\le4^jX^{*}\),
+   first failing at \((j,c)=(123,195)\). The failure at \(123\) is the
+   method's ceiling, not the relaxation's: the extremal cap-feasible weight
+   assignment \((c-j+1,1,\dots,1)\) at \((123,195)\) already carries
+   \(3^{122}(1+2^{73})-2^{195}\ge11235001691093021257303\,(2^{195}-3^{123})\),
+   so every envelope derived from the chain and realisability caps alone fails
+   there; deleting the frame past \(j=122\) needs residue-class information,
+   not sharper constants. (For scale, the chain carry runs as
+   \((3/2)^{\,j-1}\), and exactly
+   \((3/2)^{125}<11235001691093021257303\le(3/2)^{126}\).) Proof:
+   `_proof.md` §8.
 
 ## Scope
 
@@ -187,15 +233,18 @@ The frame is part of the claim, not hidden context. What is **not** asserted:
   \(5.1013\cdot10^{22}\), above the corner floor, and \(J\) is the largest
   horizon the envelope can carry — every larger horizon inherits that rung.
   Extension needs a different carry or Diophantine mechanism.
-- Anything about a prefix that reaches down to or below \(X_w\). Agreement
-  with no frame at all is false over all odd \(x\ge1\): \(x=165\) has
+- At indices \(j\ge123\), anything about a prefix that reaches down to or
+  below \(X_w\) — item 4 deletes the frame outright for \(1\le j\le122\).
+  Agreement with no frame at all is false over all odd \(x\ge1\): \(x=165\) has
   \(x_1=31<165\) yet \(x_{17}=167>165\) with \(c_{17}=27\) and
   \(2^{27}>3^{17}\). That witness lives strictly below the floor — its exact
-  threshold is \(\rho_{17}/(2^{27}-3^{17})=1106233681/5077565=217.86\ldots\) (truncated), so
+  threshold is \(\rho_{17}/(2^{27}-3^{17})=1106233681/5077565=217.86...\), so
   every \(x\equiv165\pmod{2^{28}}\) above \(218\) descends at \(j=17\) — and no
   witness below the floor bears on item 2. Whether item 2 survives deleting its
-  frame outright is **open**. What is proved is only that the carry bound of the
-  proof's section 2 has no frame-free analogue; a heuristic estimate (recorded
+  frame at the remaining indices \(123\le j<J\) is **open**. What is proved
+  is that the carry bound of the proof's section 2 has no frame-free analogue
+  and that no envelope built from item 4's caps alone passes \(j=123\); a
+  heuristic estimate (recorded
   in `_proof.md` §7, not claimed) puts any witness at an orbit that dips to
   order \(10^{10}\) and climbs back above \(10^{22}\).
 - Sharpness of \(X_w\) or of \(\Theta^{*}\). At \(x=1,j=1\) the threshold is
@@ -249,7 +298,8 @@ convergent, the complete 44-stretch ladder with its partition property, the
 envelope maximum and margin, the sharpened envelope and its floor, the refined
 lemma on every index below \(10^6\), a 10^6-denominator running-minimum anchor, the
 exact corner floor, the above-floor frame bounds, the word-level frame
-criterion, and the orbit anchors (transfer identity, first-descent threshold
+criterion, the frame-free sub-horizon envelope through \(j=122\) with its
+exact cap-ceiling at \((123,195)\), and the orbit anchors (transfer identity, first-descent threshold
 semantics for every odd \(x\le20000\), the \(x=1\) boundary, the \(3x-1\) sign
 control, and the non-lifting frame witness). Its `--deep-anchor` option pushes
 the running-minimum anchor further under a strict abort-on-ambiguity margin
@@ -272,6 +322,11 @@ lemma. It is off by default.
   self-consistent floor \(X_s\), with the refined lemma exhausted on every index
   below \(10^6\).
 - [x] Explicit corner-window floor and integer endpoints certified.
+- [x] The frame deleted outright on the initial sub-horizon \(1\le j\le122\)
+  by the realisable-word envelope, with the exact method ceiling certified at
+  \((j,c)=(123,195)\): every envelope built from the chain and realisability
+  caps alone fails there, so extension past \(122\) needs residue-class
+  information.
 - [ ] Independent adversarial audit of the dossier (the open act; any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

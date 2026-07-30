@@ -1,14 +1,99 @@
 ---
 name: calibration
 desc: |
-  Recorded burn calibration for pricing fan-outs, and the standing
-  salvage state the next PLAN must adopt: ungraded weave backlog and
-  mineable killed-agent transcripts.
+  Recorded burn calibration for pricing fan-outs, and the current
+  tranche state: re-armed at continue with a fresh $700 cap; the
+  graded-lead ledger carried forward terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
 
 # calibration
+
+## Probe-first (no-launch) iteration shape — recorded
+
+- SECOND recording, five-item queue (comparator probe with deepening
+  census, escape-profile search, packing steps with word controls,
+  conditioned-ratio statistic, hardening tail): EXPERIMENT line
+  $10.75 / 36.5 min wall on the codex seat — all five items plus two
+  deepening arguments and an independent audit rerun. Front line items:
+  PREPARE 2.21 + SYNC 0.55 + PLAN 3.56 + SURVEY (no launch: verify +
+  dispatch brief) 3.88. Whole shape lands ~$35–45 all-in with a heavy
+  REVIEW (grading + four evidence-leg filings + three route-page folds
+  + gates). The $20-line/$25-cap EXPERIMENT budget was ~2x actual.
+- Seat behavior worth knowing: the codex seat PURGES the tmp/experiment
+  dispatch copy at step start and reconstructs its own QUEUE.md from
+  the plan + route pages — put the complete brief in the PLAN file
+  itself (the seat reads it); a SURVEY-assembled QUEUE.md is a
+  convenience the seat may discard and rebuild faithfully.
+
+- The probe-first shape (no fan-out; detached exact-arithmetic seat runs
+  a pre-registered probe queue; REVIEW files evidence + grades): the
+  three-probe EXPERIMENT line recorded ≈ $7.7 against its $20 cap
+  (probe scripts 18–20KB each, multi-MB tables, ~22 min wall for all
+  three) — the codex seat runs exact-arithmetic probe batteries FAR
+  under fable-rate fan-out costs. PREPARE+SYNC+PLAN+SURVEY ≈ $15 on a
+  continue-mode orientation; whole shape lands well under the grade-only
+  $37 anchor plus the EXPERIMENT delta. Highest value-per-dollar shape
+  on record when a probe queue exists.
+- Evidence-filing pattern that worked: copy the probe script to the
+  route's evidence/main.py with table output made optional
+  (default None) and defaults trimmed to a fast bare-run profile
+  (6.5s and 0.6s recorded), re-run at filing, exit 0 before commit;
+  the wider probe-bounds run is quoted in page prose as the wider
+  deterministic run with its flags named.
+
+## Fan-out burn — width-4 theory-heavy recording (newest; price from this)
+
+- Width 4, opus-pinned/fable-served (pin defect FOURTH reproduction —
+  meta.json 'opus' x5 incl. one runtime auto-retry, served rows
+  claude-fable-5 uniform), theory-construction briefs with scratch
+  compute: agents alone ≈ $63; with orchestrator polls + verification +
+  weave ≈ $74 SURVEY-step total. Wall 33–53 min; three agents home by
+  ~45 min, one straggler. Per-agent ≈ $15–16 — theory briefs price like
+  literature briefs, NOT lighter; the deep-attack budget goes to
+  thinking + scratch scripts instead of web payloads.
+- Straggler/retry behavior observed once: an agent can be interrupted by
+  the runtime mid-final-compose (transcript row "[Request interrupted by
+  user]" without any operator action) and the workflow auto-retries the
+  same agent() key as a FRESH agent; the retry restarts the whole angle
+  (another ~$10-15 and 20+ min). Salvage law worked as written: TaskStop
+  at the budget threshold, weave from delivered reports, angle booked
+  FAILED with mineable transcripts. Consequence for pricing: a width-4
+  fan-out + EXPERIMENT + REVIEW + COMMIT does NOT fit the $100/iter cap
+  when one angle retries — the ladder must assume ~$70 SURVEY worst
+  case, i.e. EXPERIMENT stand-down is the LIKELY branch, not the edge
+  branch. Width 3, or a raised iter cap, restores probe headroom.
+- Poll shape that metered this run: timeout-bounded 'tail -n 0 -f
+  journal.jsonl | grep -m 1 <agentId>' windows of 150–580s; window cost
+  $0.25–0.5 when agents are inside one long API turn, $3–25 when
+  completed rounds land. Near-zero window cost with 15+ min transcript
+  silence = one long in-flight final turn, not a hang; burn spikes land
+  with the turn.
+
+## Fan-out burn — width-4 recording (superseded by the row above for
+## forward pricing; kept for the literature-brief per-agent figure)
+
+- Width 4, opus-pinned/fable-served, literature-heavy briefs (WebFetch):
+  fan-out ≈ $57–60 including orchestrator polls; 33 min wall; 800K
+  subagent tokens; transcripts 0.6–5.4MB/agent (web payloads are the
+  context driver). Per-agent ≈ $14–15 — the fable-rate figure holds; web
+  usage pushes to the TOP of the $13–15 band, price $15/agent for
+  literature briefs.
+- Burn is NOT flat: ~$28 per 10-min window mid-run at width 4. The $56
+  contingency-ladder threshold fired; EXPERIMENT stand-down kept
+  REVIEW+COMMIT alive. Keep the ladder in every fan-out plan.
+- The $100/iter cap binds BEFORE the tranche: width 5 at fable rates +
+  full tail does NOT fit one iteration (priced NO-GO; width 4 fit with
+  $0 slack at the high end). Until the pin defect is fixed or the iter
+  cap is raised (~$120 restores width 5), width 4 is the honest maximum;
+  the deviation below the canon floor of 5 is recorded and was surfaced
+  to the parent.
+- Seat-holding poll shape on this box: foreground `sleep` is blocked by
+  the harness; `timeout 240-580 tail -n +K -f journal.jsonl | grep
+  --line-buffered -v -m N '"started"'` holds the turn and exits on
+  result events; poll windows also meter live fan-out burn (the pool
+  drop per window IS the agents' spend).
 
 ## Fan-out burn (recorded, replaces the PRIOR)
 
@@ -65,23 +150,87 @@ updated: 2026-07-29T15:16:23Z
   higher tier), but pin evidence per the workflow skill cannot currently
   be satisfied as written.
 
-## Tranche state: EXHAUSTED FOR FAN-OUT (the next PLAN's budget recheck reads this)
+## Tranche state: RE-ARMED (parent MANAGE event, radio message 782EB5AF)
 
-- Standing tranche arithmetic (recorded figures): remaining ≈ $57 gross
-  after the grade-only iteration lands, reserve ≈ $20 inside it ⇒ ≈ $37
-  net for build. A fully priced fan-out iteration does NOT fit: recorded
-  full-width figure $105.93; even the defect-mitigated width-5 estimate
-  (~$46 fan-out + ~$18 tail ≈ $64) exceeds net headroom. The grade-only
-  shape (~$37) would fit once, but the ledger is terminal-clean — there
-  is NOTHING left to grade.
-- BINDING for the next PLAN: hold every fan-out, plan no new build work,
-  idle at minimal cost (SYNC the inbox, keep the outbox liveness line),
-  and wait on the parent's MANAGE event — re-arm with a fresh tranche,
-  authorize a narrower shape explicitly, or retire the scout. Radioed to
-  the parent at priority 9 at the iteration close.
-- If re-armed: the survey queue stands in plan
-  2026-07-29T16:13:08.908Z-10.2-grade_only_transcript_salvage.md (Ψ
-  angles 01 + 05 top, narrowed survey 2, untouched surveys 3/4, plus the
-  NEW backward-word complexity-ceiling target now on the occupancy route
-  page); price fan-outs at fable rates (~$13–15/agent) unless the
+- Cap raised 200 → 310, reserve auto-scaled to 31 — two fully priced
+  width-5 iterations net, verified by the parent on this node's config.
+  Terms: UNPACED, 2h step-timeout (already set). Survey width 5
+  (defect-mitigated ~$64/iter per the burn figures above); widen back
+  toward 8 only if a survey comes home under $50.
+- RE-AIMED QUEUE (the parent's, top first — supersedes every earlier
+  queue pointer in plans and on this page):
+  1. SC_HIRC-shaped literature: published bounds on renewal/partial sums
+     along polynomially thin return-time subsequences under
+     p-adic/valuation reset constraints; anything capping sums of
+     multiplier ratios over tame returns (ergodic dwell-time caps,
+     subsequence summability under valuation constraints).
+  2. The L581-ingredient prior-art check, source-level: Terras 1976,
+     Everett 1977, Crandall 1978, Lagarias's survey (P_inf, stopping
+     times), Applegate–Lagarias, Krasikov–Lagarias — L581 claims no
+     ingredient novelty; confirm nothing publishes the composition
+     itself (protects the verify pass).
+  3. The queued 01+05 core questions (Ψ commitment-profile ground and
+     the non-finitary family cut), this scout's ranking.
+  DE-PRIORITIZED: MIN-GAP is OFF the critical path (its drafted
+  equivalence to clause (ii) was refuted in-chain; it is
+  sufficient-not-necessary) — no fan-out there.
+- NEW GROUND to orient on before the next fan-out: L581 (supercritical
+  count escape, `math/g2_divergence/div/L581_supercritical_count_escape/`)
+  — clause (ii) of the windowed_minimum_bound door bar is now a theorem
+  at width W+1 on every Div∧CT germ (divergence consumed once via
+  L326(iii)); the door's ONLY remaining obligation is clause (iii) =
+  SC_HIRC(V, W+1): H2's cofinal depth ≤ V pd resets must cap the
+  supercritical mass S along (W+1)-tame times of an escaping germ.
+  Fences: the mechanical-word countermodel (cap proofs must consume a
+  fixed integer realizer at unbounded precision) and the tame-skeleton
+  shape (S reads only the O(N^{1/9})-thin tame subsequence). The L568
+  door page moved (bar fixed, program record, design fences F-A/F-B/F-C,
+  L581 row) — re-read it before the next fan-out.
+- Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
+
+## Tranche state: RE-ARMED at continue, SECOND time (fresh counter)
+
+- The operator continued the node again with a FRESH spend counter:
+  $700.00 remaining of $700.00 at the continue boundary, reserve $70,
+  $100/iter cap and 2h step timeout unchanged, iteration counter reset
+  (loop stamp 23.1 at the first post-continue PREPARE). No radio
+  directive accompanied it. The 782EB5AF terms stand: unpaced; width 4
+  is the honest fan-out maximum at fable rates until the pin defect is
+  fixed upstream. All recorded iteration shapes fit many times over —
+  tranche verdict PROCEED at every shape.
+- Probe queue standing: phi_aff P2 (genuine-anchor control) then P3
+  (H2-legal finite-type pressure); the stewart re-posed dock now
+  CONSUMES the realizer equivalence first (the map's frontier phrasing
+  — least positive representatives of nested parity cylinders → ∞ —
+  is exactly n_min, equivalent to non-realizability, not a new
+  value-bearing invariant; recorded on the stage_end route page); any
+  spray-dock retry is blocked on a class-map specification, never on
+  compute. Open survey aims: the fenced Ψ/family-cut fan-out re-aimed
+  at obstruction (iv)'s reopening condition, and the narrowed
+  windowed_coset_minima_survey2 (value raised by the thin-funding
+  dichotomy).
+
+## Tranche state: RE-ARMED at continue (operator config edit, no radio)
+
+- The prior $310 tranche exhausted terminal-clean; the operator continued
+  the node with `max_cost` 310 → 700 and reserve 31 → 70 (config.json
+  edit committed at continue). Fresh usable budget ≈ $629 above the
+  reserve line; the $100/iter cap and 2h step timeout are unchanged. No
+  radio directive accompanied the re-arm (inbox 0 unread, saved queue
+  empty) — the 782EB5AF terms stand: unpaced; width 4 is the honest
+  fan-out maximum under the iter cap at fable rates until the pin defect
+  is fixed upstream.
+- Of the 782EB5AF re-aimed queue, items 1–2 (SC_HIRC-shaped literature;
+  the L581 prior-art docket) are CONSUMED by the sc_hirc width-4 fan-out
+  (grades in leads.md; reports under tmp/survey/sc_hirc/). Item 3 (the
+  fenced Ψ commitment-profile ground and non-finitary family cut) and
+  the narrowed windowed_coset_minima_survey2 remain open aims.
+- Unexecuted probe queue: anchor-ladder step (i), Stewart-floor
+  tabulation, then the Ostrowski-stall probe. The specifications live in
+  `memory/leads.md` and the filed route pages.
+- CLI cost-scope caveat: `fractal node cost spent`
+  accepts at most ONE of --run/--iter/--step, and bare --iter rows sum
+  past the current run's spend (they aggregate beyond the run) — read
+  the remaining/spent totals for the verdict; per-step decomposition of
+  a past iteration is not retrievable in one flag.

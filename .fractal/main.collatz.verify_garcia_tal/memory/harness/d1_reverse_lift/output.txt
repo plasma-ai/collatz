@@ -1,0 +1,22 @@
+D1 WORD-FIRST / SYMBOLIC REPRODUCTION (exact integers)
+route: recursively lift each parity prefix to residues; no affine(q,c) carrier and no residue-first full sweep
+depth 0 boundary: one empty word and the sole residue modulo 1
+parity row depth=0: words=residues=1
+parity row depth=1: words=residues=2
+parity row depth=2: words=residues=4
+parity row depth=3: words=residues=8
+parity row depth=4: words=residues=16
+parity row depth=5: words=residues=32
+parity row depth=6: words=residues=64
+parity row depth=7: words=residues=128
+parity row depth=8: words=residues=256
+parity row depth=9: words=residues=512
+parity row depth=10: words=residues=1024
+parity row depth=11: words=residues=2048
+parity row depth=12: words=residues=4096
+final parity bijection: depth 12, 4096 words and 4096 residues
+translation route: algebraic residual bounds plus closed-form family cardinality; no (k,x,y) enumeration
+floor-translation cover checks represented: 4227072
+ceiling mutation witness independently verified: k=3,beta=4,x=2,y=4,residuals=(4,0)
+failure input: --branch-shift-multiplier 2 makes the two lifts fail to split the next parity
+D1 VERDICT: author parity and translation counts reproduced disjointly
