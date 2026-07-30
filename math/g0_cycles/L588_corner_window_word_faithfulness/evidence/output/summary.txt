@@ -1,0 +1,98 @@
+L588 exact word-faithfulness certificate
+==============================================
+[ok] certified log-series widths are below 1e-200
+alpha = log_2(3) in [1.584962500721E+0, 1.584962500721E+0]
+[ok] continued-fraction recurrences are unimodular through index 49
+[ok] horizon is the upper convergent denominator q_23=137528045312
+[ok] corner exponents are the upper convergent (q_43,p_43)
+[ok] uniform frame carry multiplier is < 1+6e-12
+[ok] upper ladder terminates exactly at the excluded horizon
+[ok] ladder stretches partition [1, J_STAR): first rung is q=1 and each stretch ends where the next begins
+[ok] every upper rung/lower partner is unimodular and sign-separated
+[ok] complete proper-prefix envelope is < X_WORD=8320000000000000000000
+worst envelope: 8.318562151294E+21 on [72057431991, 137528045312); certified margin X_WORD-max = 1.437848706244E+18
+[ok] refined envelope is self-consistently below the sharpened floor X_SHARP=4400000000000000000000
+[ok] the refined envelope improves on the original by a factor above 1.9, and still meets the recorded bar of 8.32e21
+[ok] at the recorded floor the original envelope clears X_WORD by a factor of only 1.00017, while the refined envelope clears it by more than 1.9
+headroom at X_WORD: original 1.0001728E+0x, refined 1.9089192E+0x
+refined envelope: 4.358487209841E+21 (improvement factor 1.9085893E+0); sharpened dip factor for the corner window = 2.5534095E+0
+upper ladder (q -> next_q, upper-error interval, envelope):
+             1 -> 3            d in [4.15037499E-1, 4.15037499E-1], B <= 2.317372998E+0
+             3 -> 5            d in [2.45112498E-1, 2.45112498E-1], B <= 7.847798072E+0
+             5 -> 17           d in [7.51874964E-2, 7.51874964E-2], B <= 1.023358127E+2
+            17 -> 29           d in [5.56374877E-2, 5.56374877E-2], B <= 2.420158469E+2
+            29 -> 41           d in [3.60874791E-2, 3.60874791E-2], B <= 5.330362321E+2
+            41 -> 94           d in [1.65374704E-2, 1.65374704E-2], B <= 2.704376492E+3
+            94 -> 147          d in [1.35249322E-2, 1.35249322E-2], B <= 5.191239228E+3
+           147 -> 200          d in [1.05123940E-2, 1.05123940E-2], B <= 9.103423172E+3
+           200 -> 253          d in [7.49985577E-3, 7.49985577E-3], B <= 1.615849520E+4
+           253 -> 306          d in [4.48731755E-3, 4.48731755E-3], B <= 3.268634196E+4
+           306 -> 971          d in [1.47477933E-3, 1.47477933E-3], B <= 3.162991156E+5
+           971 -> 1636         d in [1.41179976E-3, 1.41179976E-3], B <= 5.569265706E+5
+          1636 -> 2301         d in [1.34882019E-3, 1.34882019E-3], B <= 8.200249429E+5
+          2301 -> 2966         d in [1.28584062E-3, 1.28584062E-3], B <= 1.108896061E+6
+          2966 -> 3631         d in [1.22286105E-3, 1.22286105E-3], B <= 1.427521956E+6
+          3631 -> 4296         d in [1.15988148E-3, 1.15988148E-3], B <= 1.780749527E+6
+          4296 -> 4961         d in [1.09690191E-3, 1.09690191E-3], B <= 2.174538828E+6
+          4961 -> 5626         d in [1.03392234E-3, 1.03392234E-3], B <= 2.616302101E+6
+          5626 -> 6291         d in [9.70942775E-4, 9.70942775E-4], B <= 3.115374746E+6
+          6291 -> 6956         d in [9.07963206E-4, 9.07963206E-4], B <= 3.683682312E+6
+          6956 -> 7621         d in [8.44983638E-4, 8.44983638E-4], B <= 4.336705755E+6
+          7621 -> 8286         d in [7.82004069E-4, 7.82004069E-4], B <= 5.094913139E+6
+          8286 -> 8951         d in [7.19024500E-4, 7.19024500E-4], B <= 5.985943742E+6
+          8951 -> 9616         d in [6.56044931E-4, 6.56044931E-4], B <= 7.048050198E+6
+          9616 -> 10281        d in [5.93065362E-4, 5.93065362E-4], B <= 8.335733837E+6
+         10281 -> 10946        d in [5.30085793E-4, 5.30085793E-4], B <= 9.929397230E+6
+         10946 -> 11611        d in [4.67106224E-4, 4.67106224E-4], B <= 1.195280541E+7
+         11611 -> 12276        d in [4.04126656E-4, 4.04126656E-4], B <= 1.460687418E+7
+         12276 -> 12941        d in [3.41147087E-4, 3.41147087E-4], B <= 1.824088451E+7
+         12941 -> 13606        d in [2.78167518E-4, 2.78167518E-4], B <= 2.352043855E+7
+         13606 -> 14271        d in [2.15187949E-4, 2.15187949E-4], B <= 3.189035187E+7
+         14271 -> 14936        d in [1.52208380E-4, 1.52208380E-4], B <= 4.718673706E+7
+         14936 -> 15601        d in [8.92288113E-5, 8.92288113E-5], B <= 8.407614206E+7
+         15601 -> 47468        d in [2.62492424E-5, 2.62492424E-5], B <= 8.696175484E+8
+         47468 -> 79335        d in [1.57681584E-5, 1.57681584E-5], B <= 2.419533629E+9
+         79335 -> 190537       d in [5.28707434E-6, 5.28707434E-6], B <= 1.733065236E+10
+        190537 -> 10781274     d in [9.30646543E-8, 9.30646543E-8], B <= 5.571069275E+13
+      10781274 -> 64497107     d in [1.76109535E-8, 1.76109535E-8], B <= 1.761207968E+15
+      64497107 -> 118212940    d in [1.26010668E-8, 1.26010668E-8], B <= 4.511396371E+15
+     118212940 -> 171928773    d in [7.59118005E-9, 7.59118005E-9], B <= 1.089162182E+16
+     171928773 -> 397573379    d in [2.58129331E-9, 2.58129331E-9], B <= 7.406844459E+16
+     397573379 -> 6586818670   d in [1.52699876E-10, 1.52699876E-10], B <= 2.074389512E+19
+    6586818670 -> 72057431991  d in [1.46045827E-11, 1.46045827E-11], B <= 2.372700449E+21
+   72057431991 -> 137528045312 d in [7.95053381E-12, 7.95053381E-12], B <= 8.318562151E+21
+[ok] exhaustive upper-error running minima through 1000000 equal the predicted ladder
+brute-anchor record denominators: [1, 3, 5, 17, 29, 41, 94, 147, 200, 253, 306, 971, 1636, 2301, 2966, 3631, 4296, 4961, 5626, 6291, 6956, 7621, 8286, 8951, 9616, 10281, 10946, 11611, 12276, 12941, 13606, 14271, 14936, 15601, 47468, 79335, 190537]
+[ok] refined lemma delta(j) >= ceil(j/q_t) d_t holds for all 190536 indices below 1000000 (45 at j = k q_t decided by integer comparison, where the two sides are equal; 61 tight, so the step is not slack)
+[ok] corner linear form Lambda is certified positive
+[ok] (2/3)^K corner-tail bound is certified by (2/3)^3<1/2
+[ok] floor(T') is exactly 11235001691093021257301
+[ok] T' is strictly above the word-envelope cutoff 8320000000000000000000
+[ok] T' > 1.35 * X_WORD, so a corner-window prefix may dip by a factor 1.35 and stay inside the above-floor frame
+[ok] explicit odd corner window is [11235001691093021257303, 17233559145553948757361]
+[ok] corner ceiling X_STAR is below 2^74
+Lambda in [8.900755224566E-23, 8.900755224566E-23]; T' in [1.123500169109E+22, 1.123500169109E+22]
+[ok] odd corner-window population is 2999278727230463750030, the figure L370's record carries, and the floor agrees to the last digit
+[ok] strict-horizon obstruction: the j=J envelope exceeds the corner floor
+at-horizon error in [1.296484925663E-12, 1.296484925663E-12], envelope 5.101255582911E+22
+[ok] crossing identity holds on 7 deterministic orbits through 200 steps
+[ok] first-word-descent threshold semantics for all 10000 odd x <= 20000 (9999 strict-threshold successes)
+[ok] sharp boundary x=1,j=1: word descent but integer equality at threshold 1
+[ok] 3x-1 twin control: x=1 has word ascent 2<3 but x_1=x (negative carry)
+[ok] frame-deletion counterexample: x=165 descends at 1, but at j=17 has x_17=167>x with word descent 2^27>3^17
+[ok] above-floor frame: relaxed carry bound holds on 80120 (orbit, j) pairs and the relaxed threshold envelope on 68702 word-descent indices, using only mu = min_{i<j} x_i
+[ok] word-level frame: x 3^i > floor 2^{c_i} over the proper prefix implies min_{i<j} x_i > floor, confirmed on 51984 cases across five floors (no orbit value used in the hypothesis)
+[ok] relaxed multiplier at mu > X_WORD is still below 1+6e-12, so the above-floor frame carries the same certified envelope
+[ok] the x=165 frame-deletion witness has threshold 1106233681/5077565 and does not lift: x = 165 + 2^28 t above X_WORD keeps the same 17 letters but descends at j=17, so the frame is essential only below the floor
+[ok] frame-free sub-horizon: RHO(j,c) < T'_odd (2^c - 3^j) at every 1 <= j <= 122 and every admissible c
+[ok] sub-horizon worst cases land as recorded: j=41 at c=65, j=121 at c=192 clearing the floor by under 20 percent, j=122 at c=194
+[ok] first failure is exactly (j,c) = (123,195): the smallest admissible c at j=123, with the envelope above 8e22 there
+[ok] cap ceiling at (123,195): the extremal chain assignment is cap-feasible (2^73 <= 4 X*) and its exact carry meets the floor, so every cap-derived envelope fails at j=123
+[ok] (3/2)^125 < T'_odd <= (3/2)^126, the chain-carry scale bracket
+[ok] word descent at j >= 123 forces c_j >= 195 (2^194 < 3^123), so the realising class modulus 2^{c_j+1} >= 2^196 exceeds the window width by a factor of at least 2^123
+[ok] residue-class modulus is 2^{c_j+1}: the length-17 word of x=165 (c_17=27) is invariant under +k 2^28 and broken under some +k 2^27, and the length-6 word of x=7 (c_6=13) likewise under 2^14 versus 2^13
+[ok] clause (iv) brute force: 3000 window inputs agree frame-free at every index through 122 (366000 comparisons), and the off-window control x=165 first disagrees exactly at j=17
+frame-free sub-horizon: worst envelope 9.577271780450E+21 at (121,192); first failure at (123,195) with envelope 8.998369465186E+22
+
+ALL 40 CHECKS PASSED
+Claim-bearing arithmetic: exact int/Fraction only; decimal displays are non-deciding.

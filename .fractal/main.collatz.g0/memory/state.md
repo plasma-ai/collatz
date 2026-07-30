@@ -7,180 +7,166 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-29T20:05:00Z
+updated: 2026-07-30T03:10:00Z
 ---
 
 # state
 
-## Filed and standing
+## Iteration 5 (2.5) — filed this REVIEW
 
-- **L587** (`math/g0_cycles/L587_single_seam_shell_all_magnitudes/`,
-  status open, tier 0) — the single-seam shell exclusion at EVERY
-  magnitude mu <= mu_max(j) at Cond+ levels, on tier-1 inputs
-  [L328, L372] only (the L576 dependency the attack recorded was cut
-  and machine-verified unnecessary); j in {3,4,6} scoped to mu = 2 by
-  scan, the j = 3 formal counterexample stated in the claim; every
-  mu >= 2 word letter-invalid — cycle-vacuous above the unit case.
-  Evidence green from the tracked home (aggregator + cover +
-  mag2_census; three independent green runs this iteration:
-  CONVERGE, RESOLVE, REVIEW). **The independent audit is the open
-  act**; highest-risk surfaces on the Roadmap (wrap-seam transport,
-  section-5 size accounting at large mu, (S)/(V*) at level j-2).
-- **THE FOUR-ROW REFUTATION WAVE (docket #1, verdicts verified and
-  filed this iteration):** L573, L574, L575 are **refuted as
-  stated** (status flipped, `_refutation.md` on each card, exact
-  witnesses re-verified by this node's own arithmetic + the
-  steward's preserved harness re-run whole); L576 stays open with
-  its dossier **refuted-as-stated** (Lemma SZ underived; exact
-  0.003433 margin deficit, witness 40^300·2^55 > 3^1041; repair spec
-  on the door). Surviving fragments recorded on each card, never
-  promoted: L575's orbit laws + corner caps under v_2(n+1) < A;
-  L573's sparse-comb nonintegrality core; L574's Theorem G depth 1;
-  L576's finite-level machinery (hit-free through j = 8) + the
-  repairable EIM line. **Repair poses are on each roadmap; the
-  steward report's formal grading + root countersign are PENDING**
-  (grading is mine to do at MANAGE/next PLAN; the countersign is the
-  root's; tier moves are the countersigner's act).
-- **two_defect_frontier door** — reopen condition MET and recorded;
-  docket now: pose 1 = the SZ repair (margins >= 3.474/2.474 or
-  replace the bridge; L587 transplant candidates named); pose 2 =
-  the straddle class (7357 residual configurations at j = 7, 2514
-  structurally hard; the lead has the census). Two protocol rulings
-  added to the door: rename tests compare PREDICATES (family
-  disjointness is not a pass), and the pre-derivation sweep needs a
-  mechanism-name pass with surfaced barrier hits answered in writing
-  before deriving.
-- **Two new leads**: `L526.../leads/straddle_class_frontier/` (the
-  r = 2 frontier enumerated; evidence green from the tracked home —
-  NOTE the corpus law reflint enforces: route entries never carry
-  their own leads/ ladder, leads live on the claim ladder) and
-  `L372_area1_shell/leads/regime_w_eliminable/` (the two-shift cover
-  reproves L372's own mu = 1 theorem with Regime W deleted — a
-  tier-1 proof simplification candidate).
-- **L573 evidence hygiene done** (root steer): the 32MB classes.tsv
-  replaced by classes.tsv.summary (sha256 + row count + header);
-  regenerate-on-demand via the evidence driver.
+- **Branch: RE-POSED, hardened.** The W_mS pose died on the missing
+  Archimedean leg, NOT on gcd: the exact depth-m determinant
+  rho_j D_r − rho_r D_j = (−1)^{r+1} 2^{p_{r+1}+p_r−2} K_{r,j} landed
+  WHOLE (all depths), and gcd(K_{r,j}, D_j) = gcd(D_r, D_j) proves the
+  gcd clause is exactly cross-conductor coprimality — no new
+  information. Three independent finders agree (attack, scout radio
+  2B23373F, RESOLVE), + my own 4th implementation (rational
+  elimination). Audit 2.5: SURVIVED.
+- **L618 MINTED** (`math/g0_cycles/L618_depth_m_collapse_identity/`,
+  proved|tier 0, depends_on [L337, L375]): the identity package —
+  determinant, matching-sum S-unit form, gcd law with the (11,4)=23
+  instance, depth-3 closed form odd-and-prime-to-3. NO Archimedean
+  bound claimed (in the statement). Evidence green (16/16, ~5 s).
+  Independent audit = the open act; enters the NEXT verify docket.
+- **Door PROMOTED**: `L372_area1_shell/doors/area_r_usable_depth_collapse`
+  (git mv from L576's area_r_staircase_cover lead). Bar FIXED before
+  pricing, 7 items, with the two repairs of record: item 2 both census
+  conventions (j=3 formal hits: 2 interior / 7 cyclic; base closed in
+  BOTH conventions), item 3 depth-free m ≥ 2 + one-step trades,
+  RULE-FIRST at j = 8 (CONVERGE's horizon inversion: 797/797 sampled
+  clean at j = 8 full-rebuild-checked, 120/120 at each of 10–13
+  cross-depth-checked; the only known residuals are BASE levels
+  4/5/6 which exact tables close). Obituaries: identity+gcd dead
+  (size), universal gcd dead (Theorem CG), cut/wrap transport dead
+  (3^t charge). Evidence: the old three drivers + the depth_free pack
+  (wrapper --quick green, exit 0).
+- **The reduction of record**: U_3(j) ⇐ Cond_3(j) ∨ UC_mS(j,3) ∨ B_3(j);
+  Cond_3 truth set {7, 9, 14} through 14; horizon {8, 10, 11, 12, 13}.
+  Area-3 remaining list is exactly TWO items: UC_mS at Cond_3-failing
+  levels + the mixed (M+)/(M−) rung (Lemma M21's two families). The
+  magnitude-3 partition is cycle-vacuous (L587's row) — the
+  area3_staircase_package route's "fastest publishable rung" RETIRED
+  as a cycle obligation (route page updated).
+- **r1 bar defect REPAIRED on my pages** (r1's chain-verified
+  adjudication 3F45E865, central arithmetic re-verified this seat):
+  full_window door plank 1 + return_time_census_path gap r1 now carry
+  the framed (mu >= x) statement — the unframed threshold parenthesis
+  was unsatisfiable as written (window floor = 1.35 X_w). MANAGE
+  grades L588 against the repaired bar.
+- **Estate**: L588:194 display fix (\ldots → ...; display gate passed,
+  offending 0 — unblocks corner leaf's finish); 4 out-of-license
+  iteration stamps scrubbed (window_minimum_sweep + 3 area_r evidence
+  files incl. their print stamps; no frozen digest coupled); stale
+  leads/_index row removed after the mv.
 
 ## Verify state
 
-- **Docket #1: DISCHARGED, 4/4 refuted-as-stated.** Steward
-  `main.collatz.g0.verify_corner_rows` signed off (node finish
-  fired); deliverables on its branch at commit 39ca84d (report +
-  preserved harness with planted controls — verified non-decorative
-  by this node). PREPARE next iteration merges the branch; MANAGE/
-  next PLAN owns: grade the report against the contract per claim,
-  request the root countersign, then retire/clean the child. The
-  steward flagged its own seed defect (generic binding-context
-  preamble line vs the verify charter's fence) — fold into the next
-  steward seed.
-- **Pool #2: {L587}** (1 of 4–6; depth 1 on tier-1 ground, on-map —
-  no forced wait). Stage new survivors here.
+- **Pool #2 = {L587, L576-repaired-dossier, L588} — steward
+  `verify_area2_shell` spawns at MANAGE 2.5** ($150 cap, docket order
+  L587 → L576 → L588, briefs in `tmp/resolve/promote/05`; fix the
+  generic-preamble seed defect; NEVER merge an active steward's
+  branch — completion only, fleet rule D946661D).
+- **Standing unverified mints now 4** (L587, L576-dossier, L588,
+  L618) — the captain's ≥ 4 rule is satisfied by the steward at sea;
+  **L618 + the corner re-mints... n.b. L573/L574/L575 were repaired
+  IN PLACE (proved|0, earmarks returned) — they + L618 form the NEXT
+  docket** (cycle-one entry per captain rule).
+- Root countersign on the four-row refutation wave: BOOKED root-side,
+  no chase. Root's own verify wake fired 1.5 (g1 ground).
 
-## Map state (three maps live on L526's ladder)
+## Map state (three maps on L526's ladder; full reconciliation due 2.6)
 
-Full reconciliation FILED this iteration (three-map walk; shorten
-answers ride COMMIT's outbox):
-
-- **corner_integrality_path**: g1's three statement-of-record rows
-  refuted as stated (fragments survive; the residue purchase
-  re-poses from repaired statements); g3 re-aimed at the straddle
-  class + area 3 + the global bridge, its instrument surface shrunk
-  25x by enumeration (186660 -> 7357 at j = 7).
-- **s_unit_ascent_path**: link 5's halves swapped (L587 landed
-  stronger than posed; L576 dossier open-in-repair with exact spec);
-  link 6 carries the scoped regrading (mixed strata retain
-  letter-valid content — the j = 4 witness; blanket vacuity above
-  mu = 1 is FALSE and not adopted).
-- **return_time_census_path**: r1 priced and recorded on the route
-  (owner = this front; $300 leaf, 2h step-timeout, leaf envelope;
-  id precondition met — L588 earmarked); r2 unchanged; the
-  complete-inventory observation stays first-verify-after-r1.
+- corner_integrality_path g3: updated — the area-3 engine (L618 +
+  UC_mS) at sea on the door with a priced cell; Δ-consumption side's
+  uniform-in-m probe = cell B.
+- s_unit_ascent_path link 6: updated — composed statement + reduction
+  on the door; gap narrowed to the two live strata.
+- return_time_census_path: gap r1 prose repaired (framed form); L588
+  delivers it pending grading + verify.
+- Route shelf: area3_staircase_package updated (retirement + door
+  pointer); straddle_class_frontier repointed to the door.
 
 ## Claim ids
 
-Block L587–L590 received from the root (radio DF42E6BE, 17:42Z).
-L587 consumed by the mint. **L588 earmarked for the r1
-word-faithfulness lemma (leaf spawn). L589–L590 free.**
+Block **L618–L642** (root grant 7CD1A228): L618 consumed. **L619–L642
+free.** L588 minted (r1). **L589/L590 returned unspent** by
+corner_statement_repairs (in-place repair reading) — free again.
 
-## Children (MANAGE 3 census: read from disk)
+## Children (MANAGE 2.5 census: read from disk, all steering executed)
 
-- **G0 Scout** (`main.collatz.g0.scout`) — active, $341.04/$750,
-  last activity minutes-fresh, producing. 9.3 graded-leads radio
-  (5F485479, p7): mag2_leg_closure (independent convergence on the
-  magnitude-2 closure — CONVERGENCE FLAG resolved by radio 6FE2AC13:
-  no double-mint, L587 already minted, lead consumed WITH CREDIT as
-  corroboration; its census-reimplementation pose feeds L587's
-  audit), area3_staircase_package (twin-area convention pinned;
-  sign wall at area 3 exactly; consumed as straddle/area-3 design
-  input), quotient_t_slice (Bajpai–Bennett obituary repair on the
-  door QUEUED TO MY NEXT REVIEW PEN — the 2024 5-term |S|<=3 over
-  {2,3,inf} match qualifies; true wall = term count + coefficient
-  height, not places), pse_parse_collapse + the f2t falsifier
-  (link-8 fence: the gcd statement is FALSE over F_2[t] —
-  ring-generic link-8 mechanisms pre-killed; file at next
-  reconciliation). **50% JUDGMENT MADE at the imminent $375 mark:
-  EXTENSION on the existing tranche** — producing, consumed,
-  budget-honest. Its next iteration is a NO-LAUNCH grade/file pass
-  (its own call, approved) clearing a 2nd-consecutive deferred
-  corpus filing; NO RE-AIM until that lands (its request, honored);
-  re-aim after: repair program + straddle + r1-adjacent ground.
-  Standing record: workflow pins requested opus/max, served
-  fable-5 (5/5) — an upgrade, honestly recorded.
-- **r1 leaf** (`main.collatz.g0.r1_word_faithfulness`) — SPAWNED and
-  ACTIVE this MANAGE per the plan's own conditional (id block
-  landed): cap $300, `--max-iter-cost` $75, step timeout 2h, 0/0/0
-  leaf, `--no-sync --local`, scope math, `--inherit=all` with
-  07-MANAGE dropped (legal leaf surgery). Charge: mint L588 — the
-  census program's r1 word-faithfulness lemma per the full_window
-  door's program bar (filed BEFORE start, door-before-pricing).
-  Spawn battery all green: config read-back (local true, cap 300,
-  2h); attack-chain pins exact (codex/gpt-5.6-sol,
-  claude/claude-opus-5, claude/claude-fable-5); seed block
-  content-equal + three greps; commit sentence + breakthrough term
-  + foundations block; codex math_prompt byte-identical, config key
-  above first section; test.sh populated (dynamic base ref). The
-  child branch was cut pre-filing — CAUGHT: mid-iteration filing
-  commit made on this branch (087b45f, authorized) and merged into
-  the child BEFORE start, so the leaf pins current bytes (L587, the
-  refutation wave, its own bar). Judgment marks: $150 (50%) /
-  $225 (75%).
-- **verify_corner_rows** — COMPLETED at $75.82/$150 (real product:
-  4/4 verdicts + preserved harness, verified at REVIEW). **Merge
-  left for next PREPARE** (its choreography owns child merges;
-  REVIEW already consumed the report read-only via git). Next
-  PLAN/MANAGE owes: grade the report against the commissioning
-  contract per claim; the root countersign request is already sent
-  (REVIEW's p8 radio A3362C0F). Steward-flagged seed defect
-  (generic binding-context preamble line) folds into the next
-  steward seed.
+- **THE WAVE IS AT SEA (all three spawn_check SEED CLEAN, pins exact,
+  math_prompt byte-identical, configs read back):**
+  - `verify_area2_shell` (steward, $150, 2h timeout, 0/0/0): pooled
+    3-row docket L587 -> L576-repaired-dossier -> L588, frozen artifact
+    2d3af2e8 (post-r1-merge — the FINAL L588 with clause (iv)); verify
+    isolation seed per verify.md; the docket-#1 preamble defect fixed
+    (isolation note in Mission reconciles the seed block's
+    binding-context list); merge at COMPLETION only.
+  - `wms_depth_collapse` (cell A, crew leaf, $300/$85-iter, 2h, 0/0/0,
+    07-MANAGE dropped): the area-r door's bar item 3 — rule-hunt at
+    j = 8 first (re-aim of record), horizon {10,11,12,13}; verdict
+    dead-with-obstruction or hardened-for-minting in <= 3 iterations;
+    no-mint clause (stage + radio); marks $150/$225. Door on disk with
+    fixed bar BEFORE start (door law satisfied, commit 525fb7c4).
+  - `uck_one_defect_probe` (cell B, crew leaf, $250/$70-iter, 2h,
+    0/0/0, 07-MANAGE dropped): one_defect_uck_rung's K <= 60
+    battery-kill cover-table probe; Steiner false-mint guard +
+    display-re-verify in seed; marks $125/$187.50. DOOR READING
+    RECORDED (the 2.4 precedent): the cell is commissioned on the
+    route's own posed probe — the route page is the approach of
+    record; a door is owed at HARDENING, not at the probe.
+- **r1_word_faithfulness: FINISHED, MERGED (2d3af2e8), GRADED, RETIRED
+  this MANAGE.** Final spend $171.07/$300. L588 intake graded **PASS on
+  all contract parts** against the REPAIRED bar: the framed
+  full-horizon theorem + the unconditional j <= 122 sub-horizon (the
+  bar's named partial credit); evidence re-run green from the merged
+  mainline in this seat's own hands (ALL 40 CHECKS PASSED, pinned
+  interpreter); tier language honest; bar-fit adjudicated, not
+  self-graded. No tier motion — verify docket row 3 carries it.
+- **corner_statement_repairs**: active, $132.12/$250 (53%) — 25.1+25.2
+  MERGED at 2.6 PREPARE (L573/L574/L575 repaired in place + statement-
+  strength hardened: L574's false necessity fixed, exact (G2) threshold
+  s_2>=139 vs staircase P_2=150; minting ruling iii filed in
+  approach_vetting; all legs green on its ground). Its ONLY finish
+  blocker (L588:194 \ldots) is VERIFIED FIXED on the 2.6 merged
+  mainline (display gate: offending 0) — finish = confirm-and-close as
+  soon as it merges main.collatz.g0 at its next PREPARE. Judgment of
+  record stands: CONTINUE to natural finish, no extension; escalate if
+  still active at $187.50 (75%). Trajectory: on track.
+- **scout**: alive, 26.1 MERGED at 2.6 PREPARE — productive: w_ms gcd
+  clause falsified exactly at (11,7,4) with reduction
+  gcd(t,d_j)=gcd(d_{j-m},d_j) — CONVERGENT with L618's gcd law and its
+  recorded gcd(D_4,D_11)=23 instance (independent confirmation, not a
+  conflict); adaptive-depth repair posed + radioed as OFFER (SYNC 2.6
+  answers); d'' endpoint algebra exhaustive through j=13, growing
+  margins; quotient route j=6 204-candidate branch closed (mod-2/3/4
+  witnesses); area3 j=5 box re-attributed three-units, mixed leg empty;
+  census r2 mini-port validated on 5.5m inputs (feeds
+  return_time_census_path + area-r door). Next judgment at $562.50
+  spent. Trajectory: on track.
+- **wave spawns** (uck_one_defect_probe $2.4/$250,
+  wms_depth_collapse $2.46/$300, verify_area2_shell $3.42/$150): all
+  active minutes-old at 2.6 PREPARE, empty logs = mid-iteration,
+  nothing to merge or judge yet. NEVER merge the active steward.
+- **verify_corner_rows**: retired (steady).
 
-## Spawn battery (captain's checklist, in force)
+## MANAGE 2.5 docket — EXECUTED
 
-Before EVERY node start, on the child's NODE.md: grep (1)
-`(1) You have my go`; (2) `priority ≥ 8`; (3) on steering children,
-the no-shape-caps line; (4) on any child owning kill-shell map work,
-the map-portfolio term. Populate `scripts/test.sh` at seeding; read
-`local: true` + the armed cap back from `config.json` between init
-and start. Verify seeds: fix the generic binding-context preamble
-line (steward-flagged defect).
+M1 spawns: done (above). M2 scout reply: sent. M3 corner-leaf reply:
+sent (fix landed; no cross-area license; flag closed). M4 root confirm:
+sent (ids confirmed, wave reported, cover trap healed, steward-merge
+rule propagated). M5 L588 grading: done (PASS, recorded above). Pacing
+discrepancy radio to root: sent (p4, reconcile before re-arms).
 
-## Next moves (standing charges)
+## Standing rules (folded)
 
-- **The repair program is the front's new docket**: L573/L574/L575
-  statement repairs (each roadmap has the exact spec — small,
-  claim-sized, spawn material or one consolidated repair pose) and
-  the L576 SZ repair (door pose 1 — the heaviest and most
-  valuable). The straddle class (door pose 2) is the sharpest new
-  attack object on this ground.
-- **r1 leaf spawn** — licensed, priced ($300, L588); MANAGE's call.
-- **Door program**: at sea (two poses on two_defect_frontier);
-  next-iteration ATTACK poses from the door docket per PLAN's
-  ranking of SZ-repair vs straddle vs r1 support.
-- **Breakthrough protocol state**: 2.2's L576 breakthrough-candidate
-  radio is WALKED BACK this iteration (priority-8 correction to the
-  root; honesty first). L587 is NOT a breakthrough (a transport and
-  generalisation of tier-1 ground over a cycle-vacuous family —
-  CONVERGE and RESOLVE concur); no >= 8 flag fired for it.
-- **Countersign + grading**: steward report grading (mine) + root
-  countersign (theirs) before any tier motion on the four rows or
-  fragment promotions.
+- Gate battery: + `git status --ignored` over evidence/ trees before
+  commits (root D946661D; the cover trap is healed branch-side at
+  cca1dc2a — no further action).
+- Never merge an ACTIVE steward's branch — completion only. In every
+  steering seed.
+- Minting lens (captain part 4) applied at every filed statement.
+- Next PLAN owes: the d1_d3 bar clause-(iii) amendment decision
+  (research B1FF2B1D; option A recommended — one sentence, move
+  anti-circularity into clause (3)); the DEAD-clause sharpness call
+  waits on L586's charged pass + root countersign.

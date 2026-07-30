@@ -90,3 +90,165 @@ carries no model field — 6.3 precedent, disclosed each time.
   audits that materially changed grades (fixed-κ prose refuted, cofactor
   saturation family, band-form adversarial audit). Adversarial deepening
   audits are worth their line item — keep them in future EXPERIMENT briefs.
+
+## 6.6 operational findings
+
+- **EXPERIMENT scratch contract vs plan wording**: the detached seat purged
+  tmp/experiment/ at step start per its live contract, overriding the 6.6
+  plan's "6.5 tree stays in place" line (disclosed in SUMMARY.md). Nothing
+  evidentiary lost — 6.5 evidence was already durable in the ledger and
+  corpus filings. Rule for future PLANs: never write plan lines that assume
+  prior-iteration tmp/experiment/ artifacts survive EXPERIMENT; archive
+  expectations belong to the step that owns the scratch.
+- **Probe-heavy no-fan-out iteration worked**: 11-item docket (8 core + 3
+  stretch) all reached terminal verdicts in one detached 2h step; RERUN +
+  AUDIT clean. Adversarial deepening again changed grades (P5's fitted
+  constant killed only at the 256-bit horizon; P2's constant growth
+  40→58) — keep the deepening line item.
+- **Pre-staging sources at PLAN de-risks source-gated probes**: fetching
+  the two PDFs at PLAN time (arXiv direct; AMS was Cloudflare-walled —
+  fall back to arXiv successors) let the detached seat run source reads
+  offline. Keep the pattern.
+
+## 24.1 operational findings (SURVEY)
+
+- **Width-6 fable fan-out costs ~$70–75 billed to the SURVEY session, not
+  the priced $56**: one platform-side interruption (`[Request interrupted
+  by user]` injected into agent 01's transcript ~34 min in — not an agent
+  error) triggered the workflow runtime's auto-retry, and the retry ran 63
+  min before the salvage kill — double-billing that angle. Next PLAN prices
+  the fan-out line with a one-retry contingency (~+$10) or holds width 5.
+- **Salvage law exercised**: at the session-budget salvage point the
+  straggler was TaskStop'd and the weave landed with 5/6 reports; the
+  failed angle is marked FAILED in the manifest, its computational core
+  routed to EXPERIMENT (E1/E2), its statement-level ground left open for
+  the next PLAN. A complete LEADS.md beat the sixth report.
+- **Poll mechanics on this surface**: a plain Bash poll gets backgrounded
+  at 120s — pass the explicit `timeout` parameter (up to 600000 ms) to hold
+  the seat with foreground polls. `sleep` inside `sh -c` under `timeout`
+  works; the 6.5 `tail -f` pattern also fine. Mid-flight session drawdown
+  is the agents billing live (expected; ~$0.6–0.7/min at width 6).
+- **Pre-staged fetch was a trap once**: my PLAN-time arXiv fetch of
+  2603.11066 returned a 20-pp object; the TRUE 233-pp v6 was already
+  staged in the corpus library — check `math/library/` BEFORE fetching,
+  and treat page-count mismatches as version questions, not record errors.
+
+## 24.2 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, well under price**: wf_c09c9b2c-43a,
+  launched 02:23:02Z, complete 02:46:39Z (23.6 min), 5/5 agents, 0 errors,
+  0 retries, ~771K subagent tokens. Billed to the SURVEY session: ~$41 for
+  the fan-out (launch → completion), ~$5 report verification, ~$4 weave —
+  step total ~$50 vs the plan's $72 nominal / $80 trigger. Next PLAN prices
+  width-5 SURVEY at ~$55 nominal with the retry contingency on top (~$65
+  worst case) — the 24.1 $86.81 row carried a retry double-bill and width 6;
+  it is not the clean-run baseline.
+- **Pin pattern confirmed again**: request meta.json `fable` x5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts. Request and service agree under ruling 6AEE2E31.
+- **Poll mechanics**: `while` loop with `sleep 30` inside one Bash call with
+  explicit `timeout: 600000` held the seat cleanly (~3 polls covered the
+  run); zsh emits "no matches found" noise on unmatched globs — use
+  `ls | grep -c` instead of bare globs in poll loops.
+- **Skill-tool name gap**: `Skill(workflow)` fails to resolve ("Unknown
+  skill: workflow. Did you mean workflows?") even though the seed directory
+  exists and the listing names it — followed the on-disk SKILL.md (read at
+  PLAN) instead; the fan-out complied with its call form. Not a defective
+  seed (directory + canonical bytes present); record for the operator.
+
+## 24.2 operational findings (REVIEW)
+
+- **Sharpen-before-probe earned its keep**: EXPERIMENT separated the A1
+  package's three advertised deductions before probing, so P3's kill (the
+  M_{3,47} cycle counterexample) did not falsely grade P1/P2 dead — book
+  this as a standing EXPERIMENT brief pattern: "separate the advertised
+  deductions so a bridge failure cannot kill a mechanism."
+- **Corpus-overlap dedupe in the probe caught a duplicate before filing**
+  (A2 vs L372/L568): a runnable grep-the-corpus check inside the probe is
+  cheap and prevented a duplicate carrier directory. Keep it in EXPERIMENT
+  briefs for any lead whose value claim is "missing warrant/new carrier".
+- **REVIEW funded and completed at ~$17** (grading + 2 corpus filings +
+  digest + lint loops) after SURVEY came in under plan — the protected-$15
+  REVIEW line is calibrated about right; the lint-fix loop on new corpus
+  entries (adopted pages need desc fills; .md link rows become duplicates
+  after wiki update adopts artifacts) costs ~$3 — price filings at ~$4
+  each including their lint loop.
+- **Iteration-cap discipline**: at REVIEW close the iteration stood at
+  ~$105 of the $120 cap; the 24.1 carry-debt items (iii)/(iv)/(v) were
+  deliberately CARRIED rather than spent into COMMIT's protected line.
+  Debt note: (iii)'s source report died with the 24.1 scratch reset —
+  future PLAN rule: filing debt that depends on tmp/ scratch must be
+  executed before the next SURVEY reset or re-scoped to ledger-inlined
+  content (this one is re-scoped; the ledger row carries the content).
+
+## 24.3 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, on price**: wf_6e41d297-2a3, launched
+  04:44Z, complete 05:06Z (21.7 min), 5/5 agents, 0 errors, 0 retries,
+  778K subagent tokens, 187 tool uses. Billed to the SURVEY session:
+  ~$47 launch→completion (~$2.2/min at width 5 — hotter per-minute than
+  24.2's ~$1.7 but shorter; web-fetch-heavy angles bill hotter), step
+  total ~$54 including verification reads + weave. The $55 nominal /
+  $65 worst-case pricing from operations §24.2 held.
+- **Pin pattern held again**: request meta.json `fable` ×5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts (ruling 6AEE2E31).
+- **Agent-side scratch leak**: agent 04 wrote its probe to `/tmp/qprobe.py`
+  (outside the node tmp) — harmless (additional working dir), but future
+  briefs should name a scratch directory under the node tmp explicitly if
+  probe artifacts are expected; noted on the weave entry so EXPERIMENT
+  re-runs in-tree.
+- **24.2 survey scratch archived** to `tmp/archive/survey_24_2/` before
+  this launch (graded whole at 24.2 REVIEW; nothing ungraded moved).
+
+## 24.3 operational findings (REVIEW)
+
+- **Window-regime trap, now a standing probe-brief rule**: two independent
+  24.3 probes died on the SAME regime error baked into their source
+  material — the lot-5 windowed table's W = 200000 vastly exceeds
+  log2 D (≤ 143 bits) at every nontrivial rung, so any statement of the
+  form "min over v ≤ 2^W" or "2^W < D" is vacuous or false there. RULE:
+  every future windowed-table probe pre-registers the regime check
+  W < log2 D as its first assertion, and any Euclid/lattice floor keeps
+  the SPARSE fiber (powers of 2 in window), never the all-multiplier
+  relaxation (v = D lands in range and zeros the floor).
+- **EXPERIMENT's sharpen-before-probe discipline paid again**: the
+  FORMULATION_AUDIT on the phase-residual lead (six missing conventions
+  named) let the crude kill land without touching the mechanism sketch —
+  and the AP probe separated the exact step-basis AP (survived) from the
+  advertised table-level inference (died). Keep the pattern.
+- **Corpus-overlap dedupe inside the probe prevented a duplicate mint
+  a second time** (collapse half already verbatim in L568
+  leads/ladder_step_closure) — the 24.2 pattern confirmed as standing.
+- **REVIEW budget shape**: seat opened at ~$42 after a ~$69 upstream
+  iteration spend; grading + 1 in-place map sharpening + digest + gates
+  fit in ~$15. The protected-$15 line remains calibrated.
+- **Ledger convention note**: iteration sections in leads.md are
+  chronological (PREPARE before grading notes per iteration); a grading
+  section appended mid-file was moved to the tail with a python block —
+  cheap and safe; keep appends at EOF.
+
+## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
+
+- **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`
+  must not be modified, moved, or appended to until the
+  main.collatz.verify_garcia_tal verdict radio — the sha256 manifest is the
+  docket's ground truth. THIS CONFLICTS with EXPERIMENT's scratch contract
+  (purges tmp/experiment/ at step start): the next EXPERIMENT dispatch brief
+  MUST carve out that directory explicitly, and if the seat cannot honor the
+  carve-out, EXPERIMENT stands down on scratch reset and works beside it.
+- **Hardness-frontier redirect is in force** (captain direct order, root
+  3A0A0064 reinforces; it arrived after the paid 24.1 survey): it governs
+  the next survey's aim; hardness-frontier leads route through root triage;
+  kill-shell sketch-map duty unchanged. Docket-relevant Garcia–Tal
+  supplements (strengthenings, corrections, refutations, citing papers)
+  radio p7 to ROOT, never to the sealed verifier.
+- **REVIEW was defunded at 24.1** ($3.41 allowance after a $116.6 upstream
+  burn; produced nothing durable — grading moved to COMMIT). Root causes:
+  the fan-out retry double-bill (+$15) and EXPERIMENT's full five-probe line.
+  Next PLAN: price the fan-out with the one-retry contingency, cap EXPERIMENT
+  nominal at $15 when width ≥ 6, and treat REVIEW's $15 as a PROTECTED line —
+  trim SURVEY width before touching it.
+- **Garcia–Tal contingency touches five graded rows** (kill_w lane, corner
+  weld, crash train, two-lane wedge, map deltas): the next PLAN reads the
+  verdict radio FIRST — most 24.1 filing debt is verdict-gated by design.

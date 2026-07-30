@@ -125,6 +125,76 @@ the S-unit side. Honesty: the mint shrinks g1 to burst-gap plus
 composition — it does not close it; and no finite census of shared
 realizers evidences clause 3 (falsification value only).
 
+## Published perimeter (the divergent-side sweep record)
+
+A four-clause sweep (whole-ladder scope; object-not-id; the standing
+coordinate substitutions; both clocks) of the sampled object and the
+duality against the published literature, sources fetched and hashed,
+both parts of Lagarias's annotated bibliography (arXiv math/0309224,
+math/0608208) grepped in full text:
+
+- The sampled coset-minimum stream itself (least representatives of
+  `±3^{-j}` cosets mod `2^K`, `j` varying; windowed minima): not found
+  as theorem, conjecture, or computation. Its full-period, diagonal,
+  and per-point shadows are published in five separate literatures —
+  the full-period digit structure (López–Stoll 2012, Integers 12 #A28;
+  Rowland 2010; the Stoneham/Korobov normality line), the diagonal
+  samples (OEIS A002380 with the Pillai 1936 lineage; the kernel-face
+  mirror A283754), the per-point floor (Bugeaud–Laurent 1996 / Yu via
+  de Weger's Lemma 2.6 — clause 2's own import, degenerate at sampler
+  torsion exactly as priced above), full-period equidistribution
+  pressure (the Korobov/Konyagin–Shparlinski class; the tract's
+  machinery covers `2^K` with `g = 3` of maximal order `2^{K-2}` —
+  transport note), and two-base digit repulsion (Senge–Straus; Stewart
+  1980). OEIS value searches for the three natural `2^K`-face streams
+  return no matches; Coons–Winning 2015 print, of the bare
+  bi-periodicity observation, that it is "one of the few existing
+  structural results concerning the modular distribution of the powers
+  of a primitive root."
+- The two-sign form is partially published in digit coordinates only:
+  López–Stoll Theorem 3(4) prints the complementary-halves law
+  `x_{i+ℓ_k/2} + x_i = 1` for the binary period of `1/3^k` (the ± pair
+  as digit negation, forced by `2^{ℓ_k/2} ≡ −1 mod 3^k`). As coset
+  events of one orbit stream: not found.
+- The proper-segment coset-minimum floor: not found in windowed form
+  anywhere swept; the only published floors are the per-point cap and
+  Stewart's doubly-logarithmic repulsion.
+- The duality identification itself (the G1 demand stream as the
+  sampled coset-minimum stream with shared extremal realizers): not
+  found. Closest relatives: Colussi 2011 (with Hew 2016, Stérin 2020)
+  identify trajectory words with concatenations of contiguous extracts
+  of the binary repetends of `1/3^h` — the identification half, with no
+  minima, no signs, no slots; Tao 2019's Syracuse random variables give
+  the moving-coset distribution mod `3^n`, measure-only.
+- Adaptive/self-tuning/moving-target phrasing is absent from both
+  bibliography parts (zero occurrences of the phrase family).
+- The S-unit reverse citation graph closes the perimeter's remaining
+  flank: across 1,684 citing-work records of the Evertse 1984 /
+  Evertse–Schlickewei–Schmidt 2002 finiteness constellation (three
+  independent indexes — OpenAlex, Semantic Scholar, zbMATH Open; Google
+  Scholar and MathSciNet unreachable, recorded), the only
+  dlog/coset-adjacent citers are full-period or short-interval
+  multiplicative-congruence items of the Shparlinski class — none
+  samples along an orbit, none prices least representatives, none is
+  3x+1-adjacent. No divergent-side S-unit statement exists that could
+  transport onto the duality's orbit-conditional windows.
+
+Boundary condition this perimeter supplies to clause 1: López–Stoll's
+full-period window census (every length-m factor of the period of
+`±1/3^k` occurs, absolute frequency deviation `≤ 2`, plus the parity
+dictionary `x_i = (2^i mod 3^k) mod 2`) is the full-period half of the
+bad-set law — so the mint's unpublished residue is exactly the
+j-sampled, conductor-moving window and nothing else. The first probe
+below therefore gains a rider: compute the López–Stoll offset census at
+matched scales beside `Bad_M(H)` and compare the j-sampled bad set
+against the full-period near-uniform density restricted to the sampled
+offsets — agreement calibrates clause 3's no-resonance statement
+against a published constant-2 census; deviation localizes the one
+remaining piece of new mathematics. Nearest secondary spur: Nathanson
+heights (a published minimum-over-a-multiplicative-orbit functional;
+Nathanson, Huicochea) merit one spot-check for segment-minimum
+techniques at prime-power conductors before funded clause-1 work.
+
 ## First probe (go/no-go, script-sized)
 
 Compute `Bad_M(H)` exactly at `M = 3^6..3^16` and at the S-unit rung of

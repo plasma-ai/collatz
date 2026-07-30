@@ -1,28 +1,29 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier
 desc: |
-  The multi-seam shell frontier is not "the two-defect family" -- it is the
-  STRADDLE class. The one-shift generalisation of the two-shift cover closes
-  96.1% of the r=2 unit-defect family at level 7, including 100% of the 107184
-  configurations whose two seams both lie inside the common T/H window. The
-  residual is 7357 configurations, 2514 of them straddles (seams on opposite
-  sides of the window, so no single unit shift (2^p/3^q)^t brings both defect
-  monomials under the conductor). Level 6's window is empty, which is why
-  a_j = 1 levels with small q_{j-2} are the awkward ones. The shell's
-  difficulty index is the SEAM COUNT r (r moved seams give exactly r+1
-  collapse monomials), not the metric area.
+  The multi-seam shell frontier is the STRADDLE class: seams on
+  opposite sides of the T/H window, where no single unit shift
+  serves both defect monomials. The one-shift cover closes 96.1% of
+  the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
+  is closed per-configuration by the repaired L576 bridge's mixed
+  X2 shift, audit pending. The shell's difficulty index is the seam
+  count r (r + 1 collapse monomials), not the metric area.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:48:53Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-07-29T22:35:39Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/_index|evidence/]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/_index|evidence/]]: Aggregator evidence for the straddle lead: census/ (the exhaustive
+r = 2 one-shift-cover census with the T/H window classes) and
+seam_count/ (the r+1 monomial law and the uniform-magnitude
+letter-validity census). main.py runs both; exit 0 = green. Exact
+integer arithmetic, deterministic.
 
 ***
 
@@ -36,9 +37,23 @@ author-recorded, no tier.**
    `(V_i, q-1-s_i)`; the Wronskian contributes one. Verified at levels 5 and 7 for
    `r = 1, 2, 3, 4` (`evidence/seam_count/`). So the ladder to price is `r`, not
    the metric area `mu`: `r = 1` (2 monomials) is L372's mechanism at every
-   magnitude; `r = 2` (3) is L576's family; `r >= 3` (>= 4) is the four-term
-   S-unit frontier that **L372 clause (ii) already names** ("the mechanism's true
-   boundary is the two-defect corner/straddle 4-term S-unit family").
+   magnitude; `r = 2` (3) is L576's family; `r >= 3` (>= 4 monomials) is NOT a
+   four-term S-unit frontier: the staircase cover is r-free (same constants,
+   same witnesses; the moving quotient is never bounded) and closes it wherever
+   `Cond_r(j): q_j - r q_{j-1} >= (r+1)(log3 q_{j+1} + log3 49)` holds; the
+   open residue is the usable depth collapse UC_mS at the levels where Cond_r
+   fails — see the
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+   door (promoted from the area_r_staircase_cover lead; the exact depth-m
+   determinant is L618, and the whole open content is Archimedean — the gcd
+   clause is exactly cross-conductor coprimality).
+   (The earlier classification of `r >= 3` as "the four-term S-unit frontier
+   that L372 clause (ii) names" is corrected by that door's derivation plus a
+   37,458,880-configuration direct exhaustion at `j = 7`.) The mixed
+   magnitude-2 + unit partition of area 3 — whose non-vacuity this lead first
+   exhibited — now has its exact classification on that door (Lemma M21: only
+   cyclically adjacent seams at `22` sites, exactly two sign patterns, two
+   closed-form perturbation families; the door's bar item 6).
 2. **Where the letter-valid content sits, scoped exactly.** At the single seam
    (`r = 1`), every move of magnitude `>= 2` is letter-invalid — one letter of
    `s_j` (letters in `{1, 2}`) drops by `mu >= 2` — so the whole `r = 1` stratum
@@ -90,20 +105,24 @@ The class is explicitly enumerable at every level, it shrinks as a fraction as
 ("close every straddle configuration at every level with a non-empty window; state
 the empty-window levels separately").
 
-The natural first instrument to try, and the reason the class is the right unit:
-straddles need **two independent shifts**, one per defect monomial — i.e. a shift
-of the form `2^{t_1 p} 3^{-t_1 q}` on one monomial and `t_2 != t_1` on the other.
-That is precisely what L576's three-shift `T2/X2/H2` tree attempts, so the census
-also predicts where L576's own cover must be doing its real work.
+The instrument turned out to be exactly that: straddles need **two independent
+shifts**, one per defect monomial, and the mixed `X2 = (1,0)` shift already in
+L576's three-shift `T2/X2/H2` tree supplies them. The repaired uniform bridge
+(the door's pose 1 product) closes the whole `r = 2` residual per-configuration
+— `4628/4628` at `j = 6`, `7357/7357` at `j = 7` including all `2514` resisting
+straddles; `j = 5` is a finite-scan level (`Cond2` false; `0/3280` direct
+exhaustive hits) — candidate proof, audit pending, status on the
+[[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier
+door]]. The durable content here (the T/H window law, the class census, the
+`r`-ladder) stands unchanged as the frontier's shape record.
 
 ## Caveats, stated
 
 - This census tests the natural **one-shift** generalisation, not L576's own
-  three-shift predicate; L576's dossier may close part of the residual by other
-  means (its audit returned refuted-as-stated on the uniform bridge; the
-  finite-level machinery is untouched by that finding). What the census
+  three-shift predicate; the repaired three-shift bridge does close the whole
+  residual (candidate, audit pending, per the door). What the census
   establishes is the residual's **shape and size**, independent of the cover
-  used.
+  used — the record of where any cover must do its real work.
 - `j = 6`'s window is empty because `q_6 - q_5 = 12` is too small relative to
   `Q = 5.21`; the same collapse is why L372 fences `j in {3,4,6}` to finite scan.
   Any straddle instrument must treat empty-window levels separately.

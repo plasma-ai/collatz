@@ -121,6 +121,16 @@ fix the rule's needed scope, clause by clause:
    dichotomy swept only in anchor/`(x+1)`-clock vocabulary was carried at tier 1
    on the odd-point/Syracuse clock. Sweep the object's other-clock presentations
    — the corpus's standing clock pairs — before claiming corpus novelty.
+5. **Object synonyms, not technique terms.** The same dynamical object wears
+   different vocabularies in different areas, and a sweep phrased in the pose's
+   own technique terms misses the other dialect entirely: a technique-term
+   ladder sweep (Fredholm/index/pairing) missed a lead holding the same object
+   under amenability vocabulary, and an attack-chain sweep for "repetition of a
+   ledger block" missed the corpus's tier-1 carrier filed as "eventually
+   periodic parity word" (the mechanism sat one area over, found only by the
+   next seat's own walk). Sweep duties phrase in object synonyms — what the
+   thing IS under each area's naming habits — never in the technique names the
+   pose happens to use.
 
 The control also exists: the same sweep, run BEFORE deriving at a finishing
 seat, found the tier-1 carrier of a bare-divergence density fact and turned a
@@ -131,15 +141,17 @@ derive on a hit.
 
 ## Canon cadence overtaken by a sponsor ruling
 
-**The scout canon still paces scouts the ruling has unpaced.** The scout pages
-under `nodes/` carry a ~30-minute sleep cadence and hour-scale step sizing,
-while the ruling in force runs every scout unpaced — no sleep, step-timeouts at
-the ~2h manager-rank ceiling — with the terms carried by seed text and live
-config edits instead of canon. Two costs: every future scout seed must override
-its own canon by copied clause, and scout tranche economics read differently per
-page and per ruling (an unpaced scout burns wall-clock faster, so per-iteration
-pricing understates per-day burn). Resolution: the scout canon absorbs the
-unpaced terms; staged for the between-campaigns pass.
+**The scout canon's cadence has been overtaken twice; the ruling in force is
+45-minute pacing.** The scout pages under `nodes/` carry a ~30-minute sleep
+cadence and hour-scale step sizing. An early ruling ran scouts unpaced — no
+sleep, step-timeouts at the ~2h manager-rank ceiling — and a later sponsor
+ruling (A5E5D2B8, of record in the fleet's seeds and live scout configs)
+superseded it: every scout is PACED at 45-minute sleep, step-timeouts at the ~2h
+manager-rank ceiling — pacing is coverage-over-time, each survey landing on
+evolved fleet state. The 45m/2h terms are carried by seed text and live config
+edits instead of canon, so every future scout seed must copy the clause, and
+scout tranche economics read per the paced cadence. Resolution: the scout canon
+absorbs the 45m-paced terms; staged for the between-campaigns pass.
 
 ## Attribution the harness cannot attest
 

@@ -2,23 +2,30 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes
 desc: |
   The G2' shell's map shelf, ranked by the owning front. 1:
-  div_face_direct_kill, the map of record (freeze held; entry 3
-  reduced to SC_HIRC by L581). 2: face_freeze_anchor_form, ADOPTED
-  at the global reading. 3: board_composition_path, ADOPTED with
-  the scope repair. 4: omega_core_reformulation and 5:
-  pd_word_class_dictionary, graded live, unadopted. 6:
-  forced_window_reduction, dead with certificates. Survey-filed,
-  awaiting adoption: reset_chain_transience and
-  occupancy_capacity_squeeze.
+  div_face_direct_kill, the map of record (entry 3 = SC_HIRC,
+  mechanism space priced). 2: face_freeze_anchor_form, ADOPTED.
+  3: board_composition_path, ADOPTED. 4: reset_chain_transience,
+  ADOPTED (entry 3's canonical coordinates). 5:
+  omega_core_reformulation and 6: pd_word_class_dictionary, live,
+  unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
+  8: forced_window_reduction, dead with certificates.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-29T20:30:01Z
+updated: 2026-07-30T03:47:46Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/anchor_ladder_decomposition/_index|anchor_ladder_decomposition/]]: Open route (lead): SC_HIRC by exact all-points decomposition of the
+supercritical mass over the pd-anchor ladder — the Denjoy–Koksma/
+Ostrowski proof shape with per-block distinct-integer packing as the
+a.e./all crossing device. All three battery steps are probed and
+survived (machine evidence); step (ii)'s domination is termwise given
+the envelope, so the route stands or falls on the clock-coupling/
+summability residual alone.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
@@ -29,6 +36,15 @@ scope through the face-freeze route (SAT ⊆ H2 kernel-checked);
 the pd runway lemma weakens the widest gap to its H2-scoped
 form. g1 is the posed sub-problem of record. Lead language
 throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer/]]: Open route (tier-0 lead material): the center gate reduced to
+per-rung arc repulsion by an exact zero-loss descent equivalence —
+rung-k anchored windowed coset minima equal rung-(k-1) minima of the
+semiconvergent-error coset on an explicit arc, no discrete log — with
+three per-rung mechanism candidates (monomial-window floor, ESS
+rung-finiteness, two-log anchored base floor) feeding the
+rung-transfer induction toward (RES) on h2_cap_div. Probes
+pre-registered, not yet run.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock, the DIV face killed directly as
@@ -56,6 +72,23 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
+spray residual, with H2's finite anchor-type alphabet as the pinning
+resource; carried by a mint-ready count-bank exchange inequality.
+The registered residue-granularity contraction statistic is
+falsified on data (the conditioning pins the left entry residue and
+buys nothing on the right); any retry must first specify a class map
+retaining return-word/excess data plus an asymptotic normalization.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
+is equivalent to divergence (any rate) of the least integer
+realizing an enemy prefix with given supercritical count. The
+displayed anchor-pair elimination form is FALSIFIED as probed: it
+collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
+tautology, and the normalized floor is empirically false; the
+normal form stands, and the open content is a re-posed
+value-bearing dock.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
 nearly fill dyadic blocks infinitely often; the missing object is a
@@ -81,9 +114,10 @@ immediately above the mechanical threshold, so comparator-shaped
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
 chain of reset seeds read at pd times; the face kill becomes chain
-transience under Div and CT. The linear Lyapunov family is dead by
-the response-identity kill; the missing object is a liminf-form
-excursion inequality coupling banked funding to reset seeds.
+transience under Div and CT. ADOPTED by the owning front (its
+standing pose runs here). Linear Lyapunov family dead (response-identity
+kill); seed-only excursion charges dead (L582 brick, obstruction iv);
+the missing object is a funding-stream-at-base-value liminf coupling.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/sampled_hop_dichotomy_direct/_index|sampled_hop_dichotomy_direct/]]: Open route (sketch-map, unranked): a direct {Div ∧ H2} spine that
 never splits on CT/NT, built on one exact per-hop display — at every
@@ -93,6 +127,15 @@ hop either spends g > h into the even run (superconstant value
 crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
 endpoint gcd. Two open arms close the two channels. For the owning
 front to adopt, rank, or grade dead.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
+realizer of every stage-N prefix factors exactly as
+n_min(N) = D(N) + (xi_N - 1)/A(N); the least coset member xi_N must
+outrun the carry, with the Z_3 dock at the xi-coset. Displayed arm A
+is dead by saturation. The realizer equivalence closes the
+enemy-search lane: bounded (xi - Gamma)/A is exactly a fixed
+positive integer realizing the whole word — the estimate IS
+non-realizability, never a cheaper reduction.
 
 ***
 

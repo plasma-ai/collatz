@@ -1,0 +1,24 @@
+=== probe_cluster.py --seed-max 20000 ===
+BOUND seed_max(exclusive)=20000 step_cap=10000 tail_steps=16 mode=all
+COMPLETED seeds=20004 (plus fixed extras, deduplicated)
+COUNTS {"anchors": 423390, "hop_congruences": 423390, "l305_pairs": 735272, "ledger_stretches": 80820, "nonanchor_pd_times": 460701, "pd_anchor_pairs": 394595, "pd_times": 755276, "terminal_resets": 294285}
+MUTATION_HITS {"first_anchor_not_first_pd": 23016, "l305_adjacent_convention": 360422, "ledger_5_to_4": 80820, "wrong_carry_sign": 133710}
+FAILURES []
+RESULT GREEN
+PASS  pinned:anchors = 423390 (expected 423390)
+PASS  pinned:pd_anchor_pairs = 394595 (expected 394595)
+PASS  pinned:ledger_stretches = 80820 (expected 80820)
+PASS  pinned:terminal_resets = 294285 (expected 294285)
+=== probe_cluster.py --seed-max 100000 ===
+BOUND seed_max(exclusive)=100000 step_cap=10000 tail_steps=16 mode=all
+COMPLETED seeds=100003 (plus fixed extras, deduplicated)
+COUNTS {"anchors": 2381300, "hop_congruences": 2381300, "l305_pairs": 4287291, "ledger_stretches": 453676, "nonanchor_pd_times": 2683951, "pd_anchor_pairs": 2203358, "pd_times": 4387294, "terminal_resets": 1624692}
+MUTATION_HITS {"first_anchor_not_first_pd": 143865, "l305_adjacent_convention": 2072196, "ledger_5_to_4": 453676, "wrong_carry_sign": 799935}
+FAILURES []
+RESULT GREEN
+PASS  pinned:anchors = 2381300 (expected 2381300)
+PASS  pinned:hop_congruences = 2381300 (expected 2381300)
+PASS  pinned:l305_pairs = 4287291 (expected 4287291)
+PASS  pinned:ledger_stretches = 453676 (expected 453676)
+PASS  pinned:terminal_resets = 1624692 (expected 1624692)
+RESULT GREEN

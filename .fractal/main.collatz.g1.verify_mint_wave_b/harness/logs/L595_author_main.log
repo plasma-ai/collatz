@@ -1,0 +1,27 @@
+claim=L595
+pin=70354aa19b6aa4987e52373e1a79f5f6dce4df49
+python=$NODE_DIR/tmp/venv37_1/bin/python
+Python 3.13.12
+command=(cd $NODE_DIR/tmp/artifact_37_2/math/g1_tower/L595_pd_pair_three_log_exclusion/evidence && $NODE_DIR/tmp/venv37_1/bin/python main.py)
+--- output ---
+PASS  B_cap  failures=0
+PASS  E_budget  failures=0
+PASS  H_le_E  failures=0
+PASS  L578a_pd_cap  failures=0
+PASS  R0_canonical_witness  failures=0
+PASS  R1_criterion  failures=0
+PASS  X_tail  failures=0
+PASS  depth_step  failures=0
+PASS  eps_bracket  failures=0
+PASS  escape_schedule  failures=0
+PASS  pair_ledger  failures=0
+PASS  tau_budget  failures=0
+PASS  mut_carry_reversed_fires
+PASS  mut_nonpd_cap_necessity_fires
+PASS  mut_plus_one_dropped_fires
+PASS  mut_witness_next_anchor_fires
+work: anchors=551420 cases=2104 floor_windows=76196 max_t=316 pd_anchors=114935 pd_pairs_posQ=76196 t100_windows=29662
+escape: {"blocks": 72, "ledger_failures": 0, "bank_bits_first": 2765, "bank_bits_last": 4119, "growth_visible": true}
+wrote $NODE_DIR/tmp/artifact_37_2/math/g1_tower/L595_pd_pair_three_log_exclusion/evidence/results.json
+--- end output ---
+exit_code=0

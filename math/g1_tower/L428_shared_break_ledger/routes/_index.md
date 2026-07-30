@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T04:28:55Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -23,6 +23,15 @@ identities with an effective, growing seed floor per mismatch —
 H1 realizability as a pure word problem. Serves gap g1. Posed
 sub-problem: mint the reduction (pin, collapse, oracle, floor)
 and attack the word-block pigeonhole it opens at unbounded bank.
+
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor/]]: The cumulative burst-energy floor: for any N distinct block depths
+below the certified-CF horizon of log2(3), the summed per-block
+demand is at least quadratic in N over the range — the only
+instrument shape that survives adversarial, history-conditional
+depth ramps. Carrier is a published count pigeonhole; the companion
+Legendre rigidity forces every sub-Legendre-cheap depth onto a
+convergent-denominator progression. Closes the burst gap's
+cumulative face onto one named object: the sqrt-occupancy law.
 
 [[g1_tower/L428_shared_break_ledger/routes/collar_inertness/_index|collar_inertness/]]: Open route: split the mantissa m = 3^a m~; on the thin collar
 h(m~) <= d/(C1 (log d)^2), the effective two-log bound caps the
@@ -82,6 +91,15 @@ induced pd skeleton are one renewal process, three meters are one
 account at three index sets, and the spacing law collapses the H2
 enemy's schedule freedom to one axis. Posed sub-problem: mint the
 biconditional, join, and spacing law with a fresh-context pass.
+
+[[g1_tower/L428_shared_break_ledger/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
+stretch composes through the bounded-bank bridge identity into a
+fixed-place relation with all interior carries 1 — the exit hop is
+the block's unique arithmetic-injection site, forcing any exit
+price into the injection currencies. First exact quanta: the
+ord-divisibility persistence law and the 3-adic write/erase
+dictionary at exit gaps. Posed: the block-level census pricing
+the record-increment law's currencies before imports.
 
 ***
 

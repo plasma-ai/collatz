@@ -325,9 +325,9 @@ the presumption of informativeness rather than proving its absence.)
 - **Pilot correction.** On the strict regime (`g = 1`, `m' ≤ m`,
   `d' ∈ {⌊d log_2 3⌋, ⌈d log_2 3⌉}`), odd seeds `3 ≤ n < 100000`, ≤ 400
   anchor hops, among type-A exits: length-2 `g = 3` share
-  `24785/32287 = 0.767646`; length-1 `g = 3` share
-  `14804/54272 = 0.272774`; length-2 `g = 2` share
-  `4840/32287 = 0.149906`. The quoted pilot pair "0.768 at length 2
+  `24785/32287 = 0.767646...`; length-1 `g = 3` share
+  `14804/54272 = 0.272774...`; length-2 `g = 2` share
+  `4840/32287 = 0.149905...`. The quoted pilot pair "0.768 at length 2
   versus 0.150 at length 1" conflates two different gap statistics: both
   quoted decimals are length-2 figures, at `g = 3` and `g = 2`. The
   stated comparison's actual second member is 0.272774.
@@ -849,3 +849,140 @@ row or lead)
 **Discipline.** The shell's do-not-weaken warning is load-bearing: a rate
 law quantified against merely-unbounded depths would overlap H2 and register
 false progress — bar clause 2 makes the check mechanical.
+
+## The tail-consuming instrument verdict, the L331 routing, and the named targets
+
+**(a) Instrument verdict (tier 0).** The pose — consume the tail through
+the tape, or consume the seed's bitlength — produced the exact tape-bit
+dictionary
+([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+on the shell's ladder) — and the PROOF that the dictionary cannot serve
+branch (i): for an integer seed of bitlength `B`, `η_N = 0` for `N ≥ B`
+and the dictionary degenerates to the tautology `ω_N = parity(x_N)` — the
+tape is content-free exactly where the tail lives. **Branch (i)-via-the-tape
+is WALLED** (walling brick: the tape-exhaustion statement on the dictionary
+lead, composed with post-tape universality's THEOREM 2). Branch (ii) yields
+the SUST instrument
+([[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]):
+SUFFICIENT, NOT equivalent — the strength sandwich prices it strictly
+between L529 and L527, and the finitisation step is its entire open
+content. The named missing object therefore stands unchanged: a
+sign-bearing global anti-saturation/prepayment theorem, not finite seed
+cardinality.
+
+**(b) The routing fact: the named missing object has an open corpus row.**
+The door's named missing object — an explicit monotone prepayment quantity
+with strict consumption at each sustainable pd-anchor event — has an OPEN
+corpus row, [[wall/wallb/connector/L331_prepayment_ledger/_index|L331]],
+previously unconsumed and uncited on this front (this block is the first
+reference to it under L527's shell or the g1 chapter). Three of its parts
+bear directly on this door:
+
+- **LEMMA CP2 (the value ceiling).** For every positive integer `x` and
+  every shift `s ≥ 1`: `D3_s(x) ≤ 3·log2(x + s)`, exact integer form
+  `2^{D3_s(x)} ≤ (x + s)^3`, with equality at the class floors. At `s = 1`
+  this is a global cap on the door's own currency:
+  `Q_r = D3(x_{e(r)}) ≤ 3·log2(x_{e(r)} + 1)`. (Independently re-derived
+  and machine-confirmed on this front before the row was found — recorded
+  as a duplicate; cite the row, never re-prove.)
+- **THEOREM FS (fixed-shift constancy).** At the (19,30) residency ladder,
+  for *every* fixed integer shift `s ≥ 1`,
+  `v_2(core_m + s) = v_2(4sb − a) − 2`, an `m`-independent constant: the
+  residency index `m` is INVISIBLE to every fixed-integer-shift germ. This
+  is a blindness theorem aimed at the instrument class this door keeps
+  proposing — SUST's currency is fixed-shift (`Q` is the `s = 1` germ
+  `D3`, `Δ` the positional gauge) — and it converts the abstract worry
+  "deterministic dynamics can generate an arbitrarily long low-complexity
+  word" into a named, machine-witnessed family: a residency ladder whose
+  value floor grows by more than `2^N` per rung, on which the entire class
+  reads a constant.
+- **COROLLARY TG (the third germ).** The named escape: rational-shift
+  germs `v_2(4bx + a)` read *remaining residency* as a countdown; L331's
+  own consequence — what closes the corridor lane must read the
+  realized-core rational-shift menu `{a_cell/(4·b_cell)}`, and that menu
+  is minus-side (sign-consuming) at the rational level.
+
+Fences, carried verbatim: L331 is **open** and carries **no tier** —
+nothing in it may be cited as established, and consuming it prices its own
+verification; it sits in the wall chapter under a **`q = 3` committed
+domain** fence and an **`N ≤ 45` census** fence; FS and TG are proved and
+machine-run **at the (19,30) ladder only** (the row itself says other
+cells carry the same congruence argument via their own `(a, b)` but only
+(19,30) is machine-run); the ladder is a **corridor/cycle-core** object,
+so transfer to divergent orbits is not given and needs its own argument.
+L331's own honesty remark rides wherever CP2 is used: "from below the
+funnel adds nothing beyond raw growth … so the funnel's content is
+instrument-side, not an orbit wall." This is a **routing finding** — it
+advances the proof of L527 by nothing; it says the front has been hunting
+an object that has an open row with substantial machinery, and that the
+row contains a blindness theorem aimed at the instrument class this front
+keeps generating.
+
+**(c) The prepaid-agreement fence and the one-injection outcome.** The
+one-injection obligation (named on
+[[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|L428's
+one_injection_two_dresses lead]], which now carries the full statement) is
+DISCHARGED as a normal form and REFUTED as a supplier:
+`INJ(W, Ψ, C) := min(log2 P_I, log2 Q_I) ≥ Ψ(I) − C` is the common
+statement; both dresses are literal projections; either dress at constant
+`C` implies INJ at `C + 1`, because `|log2 P_I − log2 Q_I| < 1` exactly
+(verified on 59,624 exact windows; the endpoint-swap mutation control
+fires on all 59,624); H2 `W`-tameness IS the even dress verbatim
+(`Ψ_H2(I) = log2((x_k+1)/(x_0+1)) − W`); and **H1 supplies no bank floor**
+— the hoped-for common supplier is an unstated assumption, now exhibited
+as such. The prepaid fence rides: no word-uniform `O(1)` prepayment exists
+(the measured constant grows 40 → 58 between four- and eight-hop windows,
+and the supercritical window centers are all negative), so a lawful H1
+candidate must put that growth into `Ψ`/`C`, charge paid digits, or
+consume the infinite tail.
+
+**(d) Two named composition targets (door-resident; source:
+`scout 19.4 verdict of record — filing pinned at the 3.7 merge`, cited
+inline until the merge lands).**
+
+1. **The sqrt-occupancy law.** H1-TENDING must force `N(X) ≫ √X` late
+   depth-occupancy — the burst gap's one named cumulative object.
+2. **The reload law in η coordinates.** DIV\* + H1 ⟹ `η_M = 1` infinitely
+   often. Note, binding: in the tape vocabulary of the
+   [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]
+   lead, the reload law IS TIF\* verbatim — the `η_N` are the binary
+   digits of `ν(w)` — so this "target" is the war statement itself
+   translated to the tape. It is recorded here as the door's TARGET-FORM
+   of TIF\*, never as an independent lemma to chase.
+
+## Obstruction record — the tail-consuming pose's dead list (anti-re-buy)
+
+- **Finite bit-counting ("there are only B input bits") is not a
+  decreasing budget — dead.** Once the tape ends, the integer map
+  continues to generate arbitrarily many state bits by multiplication,
+  addition, and division; determinism bounds description length, not the
+  number of future low-bit agreements, and no injection from sustainable
+  pd anchors to distinct initial bit positions was found. Walling brick:
+  the post-tape tautology (`η_N = 0` for `N ≥ B`, whereafter the
+  dictionary reads `ω_N = parity(x_N)`) plus post-tape universality's
+  THEOREM 2. Reopening condition: exhibit an explicit monotone prepayment
+  quantity and prove strict consumption at each sustainable pd-anchor
+  event, with the saturated-flat and post-tape families checked.
+- **`G > 0` cannot replace DIV\* — dead.** Walling brick: the exact
+  decomposition (G1) on the
+  [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+  lead — `G = 0` contains the subexponential and possible linear-growth
+  corner, and a limsup supplies no eventually-always floor. Every
+  composition retains the exact gauge `P_N(1 + S_N)`.
+- **The common-bank algebra is not a common supplier — dead.** Walling
+  brick: the identity (CI) on L428's one_injection_two_dresses lead — the
+  odd and even log banks differ by less than one bit, so every
+  quantitative inequality transfers; but H2 tameness is already an
+  even-bank floor while H1 TENDING is only a clearance statement, and
+  asserting INJ on H1 windows would be circular. The missing map from
+  clearance to either bank IS the demand-rate law, not a corollary of the
+  algebra.
+- **(S) priced as a reduction — dead unless the finitisation is
+  supplied.** Walling brick: the strength sandwich
+  `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527` plus the dual H2-overlap witness (an
+  abstract sequence; its realizability as an orbit is a prose judgment and
+  is marked so on the sustainability lead). Any filing that prices (S) as
+  a reduction over-credits it. Reopening condition: prove the explicit
+  C-SUST bound by a genuinely new global invariant, or weaken SUST to an
+  equivalent tail property while retaining a non-tautological finite
+  handle.

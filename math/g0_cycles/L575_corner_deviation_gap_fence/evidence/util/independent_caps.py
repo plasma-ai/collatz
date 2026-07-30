@@ -1,7 +1,7 @@
-"""2.1  RESOLVE's independent verifier of the deviation-gap fence constants.
+"""Independent verifier of the deviation-gap fence constants.
 
-Written from this seat's own derivation, sharing no code with either
-gap_bound.py version.  Pure integer arithmetic: no Fraction, no float, no log.
+Uses a derivation and implementation independent of gap_bound.py.  Pure integer
+arithmetic: no Fraction, no float, no log.
 
 Derivation being checked (walked by hand first):
   - Syracuse odd-to-odd: x -> (3x+1)/2^a, a = v_2(3x+1).  Letters a_i.

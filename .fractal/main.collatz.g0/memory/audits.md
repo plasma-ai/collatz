@@ -260,3 +260,169 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.4 — the SZ bridge repair (pose 1 of two_defect_frontier)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's identity. **Timestamp:** 2026-07-29T22:23:16Z (`date -u`).
+**Iteration:** 2.4.
+
+**Central claim audited:** the repaired Lemma SZ — L576's uniform
+bridge re-derived at the exact integer predicates 3^x >= 49·q_{j+1}
+and 3^x >= 16·q_{j+1} — closes the whole two-distinct-unit-defect
+family at every level (Cond2/Cond2'' cover for 6 <= j <= 13, L328
+tail for j >= 14, finite scans at j = 3, 4, 5), restoring the L576
+dossier to candidate proof awaiting adversarial audit (tier 0).
+
+**Verdict: SURVIVED** — not refuted by this pass; not "verified", no
+tier asserted. The hunt, in this seat's own hands (all fresh, logs in
+`tmp/review/`): (i) `audit_constants.py` — 12/12 exact-integer checks
+of the load-bearing constants from witnesses I derived myself,
+including the killing-witness pair (3.47 fails by 40^300·2^55 >
+3^1041; 3.474 clears by 40^1500·2^275 < 3^5211), the binding two-θ
+line (K1) 40^15·2^4 < 49^15 with margin < 26/1500 in log3, the alpha
+soundness flip (15^500 < 3^1237 < 16^500 — the old machine predicate
+was genuinely unsound, so the repair is a real mathematical change),
+the three interlocks, and both EIM ceilings as exact rationals;
+(ii) the staged evidence (tracked evidence + RESOLVE's three edits,
+diff-confirmed to be exactly three) re-run whole in my scratch
+(`evidence_check_run.log`): census closed 186660/186660 and
+883120/883120 by predicate, zero witness failures, cover tree
+uncovered=0 at j = 6, 7, 8, cond table matches the expected pattern,
+tail 7/7, finite scans 4/0/0 hits none letter-valid, ALL GREEN, exit
+0 — judged on printed output; (iii) the binding derivation step
+walked fresh from the stated rule: |θ| <= 1/12 twice + 0.1 = 4/15
+exactly, closed by (K1); (iv) the captain's minting-rule lens
+(F0A5A162 part 4): every proof-prose fence appears in the statement
+(convergent levels j >= 4; j = 3 scoped letter-valid with the four
+formal hits named; magnitude-2 component excluded by name; imports
+declared) — statement block byte-identical to the tracked page, id
+and status unmoved. Chain concurrence: CONVERGE (Opus 5) re-derived
+all ten monomial rows + both λ-tie exception tables from Lemma N and
+exhausted the theorem definition-first to j = 8; RESOLVE (Fable 5)
+25/25 constants + spliced-page fidelity (R3). Three independent
+hands, zero discrepancies.
+
+**Also of record:** the lead finding (CONVERGE §6.2, the r-free
+staircase cover; r = 3 closed at Cond3 levels, candidate; W_mS the
+named gap) is NOT the audited central claim — it files as a tier-0
+lead on its own evidence (re-run green by RESOLVE; 37.5M-config
+direct exhaustion at j = 7 recorded in its logs). The `cond_check`
+decoration leg the commissioned audit flagged is closed by the staged
+evidence edits (verified in my re-run: leg 2's verdict now threads
+into the driver verdict).
+
+**Fingerprint addendum (computed after all writes):**
+`1f230961a6cede6848e44242a4bf5e7359581215`, from the worktree root
+via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 2.5 — the depth-m collapse identity package (the area-3/W_mS re-pose)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** 2026-07-30T02:10:44Z (`date -u`). **Iteration:** 2.5.
+
+**Central claim audited:** the depth-m collapse identity package — the
+load-bearing result of the RE-POSED branch, staged as mint L618: for
+the standard ladder with L337(N1)'s continuant coefficients
+A_n = 3^{q_{n-2}} H_n, B_n = 2^{a_n p_{n-1}}, and the depth continuant
+K_{r,r} = 0, K_{r,r+1} = 1, K_{r,n} = A_n K_{r,n-1} + B_n K_{r,n-2}:
+(i) rho_j D_r − rho_r D_j = (−1)^{r+1} 2^{p_{r+1}+p_r−2} K_{r,j} at
+every 0 <= r < j (W2S = the m = 2 instance); (iii) gcd(K_{r,j}, D_j)
+= gcd(D_r, D_j) — the transfer cofactor's gcd is EXACTLY
+cross-conductor coprimality; (iv) the depth-3 closed form
+3^{q_{j-2}+q_{j-3}} H_j H_{j-1} + 2^{a_j p_{j-1}}, odd and prime to 3.
+The door bar, the cell A re-aim, and the UC_mS re-pose all lean on it.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) The whole derivation chain re-derived by hand this
+seat: the concatenation law rho(uv) = 3^{q_v} rho(u) + 2^{p_u} rho(v)
+from the literal Böhm–Sontacchi sum split at i = q_u; the same law for
+D as a one-line identity; the power law by induction; the shared
+recurrence for both G in {rho, D}; the determinant by the
+two-dimensional solution-space argument (W_{r,·} and K_{r,·} satisfy
+the same two-term recurrence, W_{r,r} = 0 forces W_{r,j} =
+W_{r,r+1} K_{r,j}); the adjacent Wronskian by sign-alternating
+induction from the base W_{0,1} = −2 with the ratio
+−2^{p_{r+2}−p_r} = −B_{r+2} confirming the exponent law; the gcd law
+by three standard steps (D_j odd makes 2^b a unit; gcd(rho_j, D_j) = 1
+by L375(i), read live at tier 2). Every step sound; no division, no
+modular inverse anywhere in the identity's derivation. (b) Fresh
+re-run in this seat's own hands with code sharing nothing with the
+three prior implementations
+(`tmp/review_rerun_25/audit_identity.py`, Horner rho, K recovered
+independently by exact rational elimination Fraction(W_{r,j}, W_{r,r+1})
+— a fourth methodologically distinct implementation): 18/18 checks
+PASS, exit 0, ~4.7 s, printed output read — CF certification
+(alternation + mediant crossing), identity at all 91 pairs
+0 <= r < j <= 13, elimination recovery of K at all pairs, gcd
+equivalence at all pairs, the (j,r) = (11,4) counterexample = 23,
+depth-3 gcds all 1 at j = 3..13, both closed forms, coprimality to 6,
+the W2S anchor at every a_j = 1 level {2, 6, 12, 13}, the Cond_3
+truth set {7, 9} and the horizon {8, 10, 11, 12} (+13). (c) The
+minting lens (captain F0A5A162 part 4) applied to the staged L618
+statement: every fence in the proof prose is in the statement block —
+the no-Archimedean-bound disclaimer with the exact j = 14 bit counts,
+the universal-coprimality falsity with its exact instance, the
+m = 1/m = 2 anchors, the j <= 13 evidence scope with j = 14 routed to
+the door's evidence. (d) Record integrity: all three records current
+(`2.5` first lines); CONVERGENCE.md stamp claude-opus-5 matches the
+deployed 04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches
+05-RESOLVE; both seats archived the 2.4 leftovers before writing
+(verified paths `tmp/converge/prev/2.4_run/`, `tmp/resolve/prev/2.4/`);
+ATTACK's activity row carries no model column (recorded operator
+fact; pinned codex/gpt-5.6-sol; $15.57, 59.0 min — clears the
+sub-$15 novelty tripwire narrowly, and the anchor/rename test was
+genuinely RUN inside the wms probe, verified by CONVERGE and
+reproduced by my leg (b)).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's five
+claim verdicts (C1 HELD; C2 HELD three-way with the gcd-headline
+nuance — the pose died on size, not gcd; C3 HELD with the
+census-convention defect + novelty downgrade; C4 HELD at candidate on
+the unverified generalized size/witness lemma; C5 HELD 9/10 with the
+kill-test bullet downgraded to 3-RUN/1-elsewhere/1-prose) and its §10
+horizon inversion (797/797 at j = 8 full-rebuild-checked, 120/120 at
+each of j = 10..13 cross-depth-checked — sample rung, honestly
+labeled); RESOLVE's exact byte-equal reproductions of all of it and
+its 12-check independent verifier. The census-convention defect is
+REPAIRED in the filed bar item 2 (both conventions, both counts, the
+wrap-cut relabeling of two of L576's four j = 3 hits); the m = 3
+fixation is REPAIRED in bar item 3 + the cell A charge (depth-free
+m >= 2, rule-first at j = 8). Also absorbed: the scout's independent
+falsification of the universal gcd clause (radio 2B23373F, same
+resonance (11,7) = 23) — three independent finders agree exactly.
+
+**Also of record:** r1's bar-defect adjudication (radio 3F45E865)
+verified at its central arithmetic in this seat's own hands (the odd
+window floor 11235001691093021257303 exceeds X_w = 8.32e21 by factor
+~1.3504, so the unframed threshold parenthesis implies the bar's own
+main sentence — unsatisfiable as written; the framed form mu >= x is
+what L2's tier-2 minimum rotation delivers to the census route) — the
+replacement prose files this pass on the full_window door and the
+return_time_census_path gap r1. The corner leaf's L588:194
+display-gate offense (\ldots vs the gate's literal-... marker grammar)
+verified and repaired one-character upstream this pass.
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 525fb7c4 — the
+REVIEW filing commit, made before this token so the cells MANAGE
+spawns pin committed bytes — leaving no uncommitted claim-bearing
+diff), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

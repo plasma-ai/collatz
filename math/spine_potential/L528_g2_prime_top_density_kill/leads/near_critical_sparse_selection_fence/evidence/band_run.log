@@ -1,0 +1,57 @@
+FAMILY N -- the all-n band, and the two-letter alphabet dropped
+python=3.13.12 arithmetic=exact int/Fraction
+
+[0] the induction's certificates
+  OK  beta < 1/2   [(4/3)^2 < 2]
+  OK  beta < 9/20  [4^20 < 2^9 * 3^20]
+  OK  a > 0        [3 > 2]
+  OK  a*3 > 1 + beta [3^4 > 2^4 * ... ]
+  OK  a*4 >= 41/20 [3^80 > 2^121]
+  OK  growth at Delta >= 7 [3^220 > 2^341]
+  OK  Delta=3 top below block-0 window [3^60 < 2^101]
+  OK  Delta=3 top below the n>=1 climb window [3^100 < 2^161]
+
+[1] the proved greedy, replayed (delta0 = 20 >= 7)
+  blocks = 120, materialized anchors = 337192
+  every window reachable; Delta_(n+1) >= Delta_n + 1 at every block
+    n=   0 Delta=        20 L=        24 sigma=1 e_n= -1.000000
+    n=   1 Delta=        34 L=        44 sigma=0 e_n= -0.846612
+    n=   2 Delta=        61 L=        82 sigma=2 e_n= -0.634575
+    n=   3 Delta=       111 L=       153 sigma=1 e_n= -0.306865
+    n=   4 Delta=       206 L=       287 sigma=0 e_n= -0.139800
+    n=   5 Delta=       385 L=       540 sigma=1 e_n= +0.024321
+    n=  20 Delta=   4930031 L=   6948486 sigma=1 e_n= +0.029086
+    n=  60 Delta=448772807385670581 L=632509746999039664 sigma=2 e_n= +0.269008
+    n= 119 Delta=6558622360649698727846646333400033 L=9243859034515210149730741504479390 sigma=1 e_n= -0.276338
+
+[2] the band, by the lemma's own bounds
+  max e_n = +0.418311, min e_n = -1.000000
+  lemma's predicted envelope for n >= 1: |e_n| < beta + delta = 0.465037
+  band held at every one of 120 blocks (n >= 1)
+  climb phase: n = 1..2, each block gaining at least delta = 0.05; steady state from n = 3
+
+[3] the band by EXACT integer power comparison
+  exact power comparison verified on the first 18 blocks
+
+[4] structure: the pd set is exactly the deep anchors
+  blocks asserted = 13, anchors asserted = 95472
+  pd anchors = 13 (one per block); largest skipped clearance = 178699
+  pd density = 1/7344 = 1.362e-04
+
+[5] pointwise runaway: R_i >= min(rho_n, rho_{n+1}) > tau_n - 1
+  every anchor of every checked block sits at or above min(rho_n, rho_{n+1})
+
+[6] divergence and density, the two conclusions
+  sum_i 2^(-R_i) > sum_n (1/2)(n+2)^(-1) = 2.188566 over 120 blocks (harmonic: infinite)
+    through block    0: anchors~25                         pd=1    density=4.000e-02
+    through block    9: anchors~14373                      pd=10   density=6.957e-04
+    through block   29: anchors~4340932767                 pd=30   density=6.911e-09
+    through block   59: anchors~719392354203968668         pd=60   density=8.340e-17
+    through block   90: anchors~224041257444715320112679094 pd=91   density=4.062e-25
+    through block  119: anchors~19757470159593442860418872586741690 pd=120  density=6.074e-33
+
+[7] mutations that must fire (the Delta_0 >= 7 hypothesis is real)
+  OK  delta0 = 3: the block-0 climb window is unreachable (top < W_lo; certificate 3^60 < 2^101)
+  OK  delta0 = 4: L_0 = 1 is forced, cone-tightness gives Delta_1 = 3, and block 1 is unreachable (certificate 3^100 < 2^161)
+
+OVERALL PASS -- the all-n band closes and the alphabet reduces to one shallow letter

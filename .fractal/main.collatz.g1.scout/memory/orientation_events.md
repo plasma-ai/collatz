@@ -16,6 +16,58 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.2 — SURVEY fan-out burn ran ~2× the width-6 calibration datum; budget-killed at threshold (1st occurrence; pricing gap)
+
+The 19.2 fan-out (run wf_6c0a7e4d-5ca, width 6, pins correct, seat held
+correctly per the tested protocol — the protocol WORKED) burned ≈ $120 in
+34 minutes against the plan's $111 line priced from 11.2's width-6 datum
+($17.5/agent over ~65 min). Observed: ~$3–4.3/min across 6 agents
+(≈ $20+/agent at only half a deep run's duration) — roughly 2× the prior
+per-minute rate; plausibly the fable-5-served substitution bills above the
+opus assumption baked into every calibration datum. The plan's thin $5.3
+headroom made this fatal to full delivery: TaskStop fired at the
+pre-declared kill threshold (remaining ≈ $34 to protect the weave, a lean
+REVIEW, and COMMIT), 4/6 reports delivered (06 salvaged complete off disk after the
+kill — agents CAN leave complete reports without returning receipts: always
+check disk after a kill), angles 03 (divergent-side verdict, 2nd
+consecutive loss) and 04 (Ellison) died reportless. Gaps to carry: (1)
+price fan-outs from the LATEST observed per-minute burn, not a
+prior-generation per-agent datum — at current rates a width-6 deep fan-out
+is ~$140–170, not ~$105; (2) an iteration with < $15 planned headroom
+cannot absorb a rate shift — either width 5, or staged launches (2–3 agents
+per wave with a budget check between waves), or a raised iteration arm;
+(3) EXPERIMENT stood down whole and REVIEW ran lean by the weave's guard
+orders — the guard mechanism worked as designed. Canon-revision evidence
+for the operator: the per-agent cost assumption in the scout pricing rows
+is stale on this surface.
+
+## 19.1 — SURVEY fan-out ORPHANED at turn end (1st occurrence; mechanism now understood and protocolized)
+
+The 19.1 fan-out (run wf_3f5ab1d6-fd1, 5 agents, pins correct, launched
+21:44:51Z) was launched from the SYNC step's session, and that session's
+assistant turn was ended with a Monitor tool armed as the seat-holder.
+On this surface the step runs as a CLI process that exits when the
+assistant turn ends — the exit killed the workflow mid-flight exactly as
+the workflow skill's holding-the-seat law warns ("end-turn-and-wait on a
+completion notification is a killed fan-out"). Evidence: run journal = 5
+`started` rows, zero completions/cost/served-model rows; zero reports;
+burn ≈ $1 inside SYNC's recorded $13.58. Two gaps to carry: (1) the
+skill's law is LITERAL — the seat is held only by staying inside the
+assistant turn; Monitor events and task notifications arrive after turn
+end and are not seat-holders; (2) the working wait mechanism, tested: a
+self-terminating foreground until-loop (`end=$((SECONDS+540)); until
+<cond> || [ $SECONDS -ge $end ]; do sleep 20; done`) blocks up to the
+Bash timeout and is repeated call-by-call until delivery (at timeout
+without its own deadline the call converts to a background task — give
+every loop a deadline under the timeout). Secondary lesson: running
+ahead of the step prompts (SYNC's turn doing PLAN+SURVEY work) put the
+launch in a turn that had to end for the loop to advance — steps' work
+stays in the steps' own turns. Salvage: agent 01's fetched
+evertse1984_numdam.pdf + .txt survived in tmp/survey/19_1/ and are
+plan-named keeps. Disposition: failure-law fresh relaunch of all five
+angles in the SURVEY step (resume banned); handled in the 19.1 plan's
+adopted-interrupted-work section.
+
 ## 11.3 — SYNC read-flag miss (minor): read-but-important inbox rows skipped
 
 The 11.3 PREPARE brief directed SYNC to read the P7 ruling thread for
@@ -75,3 +127,19 @@ cofactor law `gcd(m, m') | 2^g − 1` instead. The brief carried the cofactor
 re-pricing bullet but not this file or its "anchor stream is not covered"
 correction. Read at PLAN; the fence rides this iteration's survey briefs.
 First occurrence — not yet a pattern.
+
+## 19.4 second seating — single-seat first work-unit; SYNC-side parent merge
+
+Harness iter 19.4's first work-unit (the burst-gap/TIF* survey, committed
+331f1d34, all graded and filed) ran entirely inside the detached PREPARE
+seat — so `tmp/prepare_deltas.md` carries a 19.4 stamp that is formally
+current but substantively consumed, and no fresh PREPARE brief exists for
+the attached seats' work-unit (ledger label 19.5). The 19.4 ledger tail's
+tranche block was written as the next PLAN's brief and was adopted as such;
+foundations re-reconciled live at PLAN (no drift). The SYNC seat performed
+the parent merge (50899090, frontier.md only, conflict-free) before its
+seat identity was established — PREPARE's job, done at SYNC, disclosed
+in-thread and here. Canon note for the operator: a single-seat iteration
+inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
+consumed); the seating note in this iteration's second plan is the
+workaround of record. First occurrence of this shape — not yet a pattern.

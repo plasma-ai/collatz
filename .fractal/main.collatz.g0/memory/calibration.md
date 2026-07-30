@@ -78,6 +78,29 @@ updated: 2026-07-29T13:41:03Z
   $114/iter — matches its own repriced $115; the width-5/$110–115
   rule is calibrated. Judgment: extension.
 
+## Iteration 4 observed (recorded rows)
+
+- PREPARE ~$3.9 · SYNC ~$0.6 · PLAN ~$5.3 · ATTACK **$10.28** (codex,
+  31.6 min — under the $25–55 band AGAIN, and this time the novelty
+  alarm fired per the plan's own tripwire and was DISCHARGED by the
+  run rename test: repaired-vs-original differences = 0 (same chain,
+  derived constants — said so) while the L372 one-shift transport
+  fails on all 7357 residual rows, so the swing was cheap because
+  the derivation reuses the incumbent case tree, not because the
+  ground was conquered. Rule refinement: a sub-band ATTACK on a
+  REPAIR pose is expected, not alarming — the alarm's real referent
+  is "new instrument" poses) · CONVERGE ~$15.6 (under its $25–45
+  band; the verification compressed because the product reproduced
+  cleanly, and the surplus went into NEW coverage — the a_j = 1
+  symbolic closure and the area-r lead finding, the iteration's
+  biggest object) · RESOLVE ~$16.5 (in band; splice-heavy, not
+  attack-heavy) · REVIEW ~$25–30 (audit + heavy filing: dossier
+  replacement, door, two maps, two leads, five estate repairs,
+  gates).
+- Pattern (third observation): the detached chain overdelivers when
+  the pose is sharp — price CONVERGE's new-work headroom as the
+  norm, not the exception.
+
 ## Pricing rules confirmed
 
 - The venv at `tmp/venv-m92` (Python 3.13.12, stdlib only) is reused
@@ -86,3 +109,22 @@ updated: 2026-07-29T13:41:03Z
 - Detached seats honor the scratch-only fence; REVIEW's filing pen +
   RESOLVE's exact-edit manifest is an efficient handoff shape — keep
   it.
+
+## Iteration 5 observed (recorded rows)
+
+- ATTACK **$15.57** (codex, 59.0 min — low edge of the $18–40 band;
+  the sub-$15 novelty tripwire cleared by $0.57 and the anchor/rename
+  test was genuinely RUN, so no alarm; a RE-POSED composition pose
+  prices like a design pose, not a repair pose).
+- CONVERGE and RESOLVE both ran HEAVY with new-work surplus — CONVERGE
+  produced the iteration's lead finding (the depth coordinate + the
+  horizon inversion, §4/§10 of its record, with two of its own claims
+  retracted in-record), RESOLVE produced a 12-check independent
+  verifier + seven staged drafts. Third confirmation of the rule:
+  price CONVERGE/RESOLVE new-work headroom as the norm on
+  design/composition poses.
+- REVIEW heavy (audit + mint + door promotion + 10-file filing wave +
+  bar repairs + stamp scrubs): the manifest-driven handoff
+  (RESOLVE's 06_filing_manifest.md) is the efficient shape — keep it.
+- Steward docket #1 calibration point stands ($75.82/$150, 4 rows);
+  pool #2's 3-row docket priced $150.

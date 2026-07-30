@@ -12,7 +12,55 @@ updated: 2026-07-29T15:40:00Z
 
 # frontier
 
-## Where the war stands after 3.5 (read this first)
+## Where the war stands after 3.6 (read this first)
+
+**The war statement is now a ledger row and the instrument is priced.**
+3.6 minted **L601 (L527 ⟺ TIF\*)**, **L600 (post-tape universality)**,
+and **L599 (the record-skeleton package)** — all `proved | 0`, evidence
+green from corpus homes. The 3.6 attack built the branch-(ii)
+instrument: the **SUST conditional** `(S) ⟹ L527` (candidate proof;
+step 4 rides L577's NEW clause (F), pd-anchor recurrence,
+unconditional — the kernel fact covers pd TIMES only, the citation
+repair of record) with the **strength sandwich
+L529 ⟹ (S) ⟹ (S_tail) ⟺ L527**: the instrument is strictly between
+the no-divergence horn and the kill unless the FINITISATION step
+lands; `SUST(B,0) = ∞` fixes the quantifier order; the explicit
+`SUST_pd(B,1) ≤ B` is CONJECTURE-only (every enumerated seed reaches 1,
+so finiteness on the search domain is trivial — only finiteness is
+load-bearing). The **tape lane for branch (i) is WALLED**: the exact
+tape-bit dictionary `η_N = ω_N ⊕ parity(T^N(R_N))` (candidate proof,
+three independent verifications) is content-free past bitlength — the
+tape has nothing to say where the tail lives. **The rank-1 door's named
+missing object has an open corpus row**: L331 (prepayment ledger,
+unconsumed on this front until 3.6's routing block) — CP2 is the exact
+clearance value-ceiling; THEOREM FS makes every fixed-integer-shift
+germ (SUST's currency included) residency-blind; COROLLARY TG names the
+rational-shift escape — the **FS-escape question is 3.7's named pose
+candidate**. New elementary laws on the sustainability lead: **R-A
+pd-sparsity** (H1 thins the pd-anchor stream linearly in the threshold;
+dual face = the supply price the supply crew's density law meets) and
+the **carry-chain bound** (repaired display; M ≤ (3u−Q)/(8−3L3);
+reset-recurrence corollary: deep anchors recur with O(log x) gaps on
+sustainable stretches). The **one-injection obligation is discharged as
+a normal form and REFUTED as a supplier** (H1 supplies no bank floor).
+Maps: both reconciled; the **tape_path_map charted** (third map; GAP
+t1 = prove (S), GAP t2 = finitisation, both owned by the rank-1 door).
+The shorten answer: NO — navigation improved, distance did not.
+Novelty: L580's flag DISCHARGED with the R-T/K-M contacts named (the
+contact-naming discipline binds all divergent-side novelty prose);
+ν(w) IS Bernstein's Φ verbatim (scout 19.4, machine-checked) — TIF\*
+is a slice of the open half of the Periodicity Conjecture, novelty
+seam clean.
+
+**3.6 operational note:** the iteration survived two process deaths
+(REVIEW mid-filing, MANAGE mid-agent) — filings completed via resumed
+agents and the MANAGE/COMMIT seats; see orientation_events. The audit
+verdict (SURVIVED — the carry-chain repair + R-A cluster) landed
+before the first death; the fingerprint was computed at COMMIT over
+the final surface.
+
+## Where the war stood after 3.5 (superseded by the above; kept for the
+obstruction inventory)
 
 **The war relocated.** The 3.5 chain proved (tier 0, own-chain):
 divergence is EXACTLY positional (`x_N = P_N(n + S_N)` exactly; DIV\* =
@@ -208,6 +256,31 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
+- **NEW (3.6) — verify docket #3 DEFERRED TO MANAGE 3.7:** steward
+  `verify_tape_pair`, rows L600 → L601 → L599 + dip coset lemmas spare,
+  $150/$75/2h, spec = memory/verify_docket_3.md; freeze pin = the 3.6
+  COMMIT. Priced at PLAN 3.6; the spawn was interrupted by the step
+  deaths. Deferral never becomes cancellation.
+- **NEW (3.6) — steward intake at 3.7 (PREPARE merges, PLAN prices the
+  repairs):** docket #2A (steward A; L591, L592, L593 ALL
+  refuted-as-stated — statement-level defects, cores/imports
+  surviving per its radios; L598, L597 pending at last report) and
+  docket #2B (steward B, DISCHARGED + node finished: L594
+  refutation-failed, L595 refuted-as-stated, L596 refutation-failed).
+  Queued card work: L592/L593 statement repairs, L595 repair + novelty
+  language, L596 clause-3 hardening (both un-held now that the docket
+  landed), L591's L381 depends_on addition.
+- **NEW (3.6) — supply 38.1 intake at 3.7:** part-3 NO-GO is
+  CLASS-WIDE (coset_minimum_duality clause 1's polynomial bad-set law
+  false in kind — the counting mechanism must be replaced; its REVIEW
+  appends the verdict on my route page, merging 3.7); part 1 held +
+  displayed ceiling + kappa = 1 proved; bank-escape lead (single-sided
+  only survival). L610 minted from its sub-block.
+- **NEW (3.6):** the phi_conjugacy_dictionary inline-code citations
+  (L601 card, L580 card, cycle_lineage lead) convert to link rows at
+  the 3.7 scout merge; the L343 display offender (g2 estate) rides the
+  COMMIT outbox flag; id bookkeeping after L599–L601: 20 of 27
+  committed (74%) — captain tripwire at 80%, pre-warn rides the outbox.
 - **Verify docket #2 UNBLOCKED — fires at MANAGE 3.5 (this iteration),
   ids substituted:** steward A rows = L591 (full fidelity audit vs the
   frozen shelf; the 3.4 seam pre-audit is input, not substitute; two
@@ -378,29 +451,107 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   docket #2's steward at first post-mint MANAGE. Reserve discipline: an
   integration iteration stays in hand before any spawn wave.
 
-## Subtree observations (PREPARE 3.5)
+## Subtree state (MANAGE 3.5 decisions of record)
 
-- **Id escalation E9489F00 ANSWERED (root radio B0B4C049): L591–L592
-  granted** against the 8-item queue's head (items 1–2: the
-  linear_forms_import_row mint, the moving-threshold law); the next 6 of
-  my 8 are promised first-in-line when the captain grants the root's
-  fresh block L593–L612 (root ask E8FF75A4, P8). The mint wave is
-  therefore FUNDED for two claims — verify_docket_2's trigger (first
-  post-mint MANAGE) is now reachable this iteration. Radio-me tripwire
-  in the grant's terms: any repair touching L577(C)'s max entries or
-  (D)'s hop form re-opens the root's chain base — radio the root in the
-  same iteration. Root's next PLAN reads my repair specs before pricing
-  its own pooled pass (reset_toll_ceiling + even_bank_ledger_cap).
-- **Scout: ACTIVE, on-track, mid-iteration (run 19)** — only internal
-  node state committed (prepare-orientation config/leads marks); NOT
-  merged at 3.5 (no product; skip per the mid-iteration rule). Registry
-  live: cap $1,150, last activity minutes old. Its committed tranche
-  arithmetic reads the stale pre-3.4 cap ($850 — it planned "two full
-  iterations + fan-out" on $424.7 plannable, understating by the $300
-  bump); correct at SYNC steering, no defect. Orientation otherwise
-  exact: steered survey B66DEA42 first (blocking S-unit novelty pass,
-  sharpened by L580's source repair), burst gap next; marked
-  sparse_recurrence_repose MOOT (map-of-record closure); knows the
-  import-row mint was id-blocked — the B0B4C049 grant unblocks it.
+- **Freeze commit 70354aa19b6aa4987e52373e1a79f5f6dce4df49** (mid-iteration,
+  authorized): the mint wave + leads + door blocks pinned for the stewards.
+- **Steward `verify_mint_wave_a` SPAWNED + STARTED** (docket #2A:
+  L591 → L592 → L593, L598, L597; $150/$75/2h, blind, shape 0/0/0,
+  scope math; frozen sources staged in its tmp and authenticated against
+  the pinned manifest — three OK; commissioning radio 89CBF5E6). Seed
+  verified: five steps fills-only vs canonical fences, brace grep clean,
+  codex wiring byte-identical to the canonical fence, NODE.md greps
+  green, spawn gate CLEAN (after populating the steward test battery —
+  the gate caught the package stub).
+- **Steward `verify_mint_wave_b` SPAWNED + STARTED** (docket #2B:
+  L594 → L595 → L596; same profile; commissioning radio 8CCBCD98; the
+  L591 cross-docket citation adjudicated as live-ledger read). Same
+  verification battery, CLEAN.
+- **Crew `supply` SPAWNED + STARTED** (leaf, $450 cap, $150/iter, 2h
+  steps, lockdown 0/0/0 — the spawn gate caught the missing
+  max_depth/max_children zeros, fixed pre-start; sub-block L610–L617
+  in its NODE.md; charge radio AF788044; attack-chain pins verified
+  codex/gpt-5.6-sol + claude-opus-5 + claude-fable-5; 07-MANAGE.md
+  dropped; scout inputs pinned at ef8c6132 in tmp/seed_inputs with the
+  pilot-correction note). Judgment points: $225 / $337.
+- **Scout: 75%-point judgment made — CONTINUE WITHOUT EXTENSION**
+  (steering radio 07F2A24D). Registry semantics clarified: runs are
+  isolated, cap arms per run — run-19 spend $404.56/$1,150; cumulative
+  across restarts ≈ $868 ≈ the 75% cumulative point. Evidence for
+  continue: 19.1 consumed whole (Evertse discharge filed; two
+  worth-a-node seeded to the supply crew; block form consumed by the
+  3.5 attack). No new tranche; next re-arm only against
+  graded-and-consumed leads. 19.3 steer stands (novelty half first).
+  Pilot-pair refutation flowed back for its route-page correction.
+- **NODE.md template deviation, recorded:** both steward NODE.md files
+  point at the pinned `statement:` fields instead of duplicating
+  statement texts (docket-1 duplicated them; L591's statement alone
+  spans 300+ lines — the pin is the single authority).
+- **Id bookkeeping after MANAGE:** consumed L591–L598 (mints) + L599
+  reserved + L610–L617 (crew sub-block) = 17 of 27 committed (63%) —
+  under the 80% captain tripwire. COMMIT outbox owes root the
+  receipt/consumption confirmation (68393CDE).
+
+## Subtree state (MANAGE 3.6 decisions of record)
+
+- **Scout RE-ARMED $1,150 → $1,750** (+$600 = 4+ lean width-2
+  iterations at its observed $75–110 all-in; verified on config.json
+  AND the registry row; steering radio 2013429A). Judged against
+  graded-and-consumed 19.1–19.4. 20.x steer: (1) finitisation-gap
+  prior art (printed i.o.→eventually-always upgrades; any printed
+  F(B)-bound shape), (2) burst-gap continuation, (3) R-T Conj 6.2
+  standing. Cumulative judgment points: 50% ≈ $1,355, 75% ≈ $1,550.
+  The 3.5 assembly-novelty flag DISCHARGED (Φ-seam verdict).
+- **Steward B (docket #2B): COMPLETED + self-finished** at $55.14/$150;
+  merge deferred to 3.7 PREPARE (reason: 3.6's filing surface was hot
+  with resumed agents). **Steward A (docket #2A): ACTIVE**, $83.68/$150
+  at census, 3/5 rows adjudicated, healthy — no steering needed.
+- **Supply: ACTIVE and strong**, $47.31/$450 at census, mid-first
+  iteration, 38.1 CONVERGE consumed + acked (F1907DAE); sequencing
+  stands as charged, no re-aim. Judgment points $225/$337 far off.
+- **No steward #3 spawn this iteration** — deferred to MANAGE 3.7 with
+  the docket page (see Debts). No other spawns; no kills; no stalls.
+
+## Subtree observations (PREPARE 3.7)
+
+- **Scout: MERGED (19.3–19.5), ON TRACK, $592.60/$1,750 (34%).**
+  Committed diff matches feed claims. Delivered: the divergent-side
+  Evertse/ESS sweep verdict of record onto L580's
+  cycle_lineage_prior_pass (one non-load-bearing 3x+1 contact in 1,684
+  records; three named non-cycle linear-forms contacts — the S-unit
+  novelty embargo's factual basis is discharged once the card names
+  Rozier–Terracol + Kontorovich–Miller; card flag = our pen); new L527
+  route sparse_bank_stratification (green probe) + lead
+  phi_conjugacy_dictionary; L427 diagonal_return_ceiling +
+  paradox_window_bank_forcing routes and five certified display repairs
+  on bounded_type_hop_ceiling; L428 burst_energy_floor /
+  coset_minimum_duality / dlog_linear_forms_trichotomy routes +
+  quantized_record_improvement lead; L579 pillai_source_pass. 19.5
+  worth-a-node pair: import-free diagonal return ceiling + self-measured
+  box law. p2 paradox endpoint dictionary falsified-as-probed; p1
+  occupancy census survived-probe.
+- **Steward A (verify_mint_wave_a): COMPLETED + MERGED, $99.68/$150.**
+  Docket #2A fully discharged — L591, L592, L593, L598, L597 ALL
+  refuted-as-stated, each with named localized repairs and surviving
+  cores; L597's is the one substantive mathematical kill (d=1, g=2,
+  m≡7 mod 24 adaptive-coset family forces novelty 3 at unbounded
+  landing depth — the universal wall consequence is false). Report:
+  `.fractal/main.collatz.g1.verify_mint_wave_a/memory/report.md`.
+  Retire at MANAGE 3.7.
+- **Steward B (verify_mint_wave_b): COMPLETED + MERGED, $55.14/$150.**
+  Docket #2B discharged — L594 refutation-failed (dual reading filed:
+  clause (e) hinges on L579 at tier 0; commissioner classifies), L595
+  refuted-as-stated (undefined c'' + omitted inversion; conditional
+  pairwise exclusion survived as fragment), L596 refutation-failed.
+  Report: `.fractal/main.collatz.g1.verify_mint_wave_b/memory/report.md`.
+  Retire at MANAGE 3.7.
+- **L577 tripwire: NOT FIRED by any of the eight adjudicated rows**
+  (both reports state it explicitly).
+- **Supply: ACTIVE, mid-FIRST iteration, $72.21/$450 (16%), no
+  committed product yet** — no judgment basis; first trajectory read
+  next PREPARE. Judgment points $225/$337 far off.
 - **Sparse + verify_clearance_chain: retired-quiet confirmed** (zero
-  new commits on both branches at 3.5 — steady state).
+  new commits — steady state).
+- **Standing tripwire (carried from the B0B4C049 grant):** any repair
+  touching L577(C)'s max entries or (D)'s hop form re-opens the root's
+  chain base — radio the root in the same iteration.

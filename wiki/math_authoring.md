@@ -128,6 +128,32 @@ page is how the `wiki` CLI behaves while you write one.
   Pre-commit excludes `math/` (the wiki gates own it), so mdformat never reflows
   claim pages at commit — and never run bare mdformat over `math/` yourself: it
   backslash-escapes wikilinks; `wiki update` owns the formatting.
+- **A list line that is wholly one code span reads as blank.** Lint's
+  wrap-mangle pass masks code spans before scanning, so a wrapped continuation
+  line consisting entirely of one code span masks to whitespace -- which resets
+  the scanner's open-list state, and the NEXT `- ` item is flagged as a "Wrapped
+  list marker" (the reported line is the item after the culprit, not the
+  culprit). Wrap so every line inside a list item keeps some prose: split a long
+  inline tuple list into per-element spans joined by prose commas rather than
+  one span broken across lines.
+- **Decimal displays: fix the direction AND the marker.** `tools display-gate`
+  classifies every parsed rational display by exact arithmetic; ROUND-UP always
+  offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
+  truncation marker (`0.403...`). So "fixing" a rounded-up display by rounding
+  it down without adding the marker keeps the gate red, and counting ROUND-UP
+  lines undercounts offenses. Check a proposed fix against the parser directly
+  (`tools.core.display_extinction.scan_text('x.md', text)` -- read
+  `hit.offending`) before filing or radioing it.
+- **Evidence gates pin exact counts, never invented thresholds.** A check like
+  `pairs > 100_000` encodes a guess, not a fact, and fails for reasons unrelated
+  to its subject (a probe once went red purely on its author's count-threshold
+  guesses while the mathematics passed). Compute the exact count the declared
+  grid forces, pin it per mode (`888` full / `152` quick), and let a mismatch
+  mean what it says.
+- **Runtime prose states measured, robust figures.** An evidence index that says
+  "under 1 s" about a run measured at 0.988 s is true by 12 ms and reads false
+  on any slower machine. Round runtime prose to figures that survive machine
+  variance ("about fifteen seconds", "under two").
 - **A heading is one line.** Never wrap a long heading by starting its
   continuation line with another `##` (at any level) -- a wrapped pair parses as
   TWO headings to every markdown reader and breaks anchors, tables of contents,
@@ -138,6 +164,13 @@ page is how the `wiki` CLI behaves while you write one.
   body is only generated link rows lints as `Empty content` -- write a short
   timeless family narrative after the `***` separator (what the family is, what
   its live door is), in addition to the `desc:` frontmatter.
+- **No prose between link rows.** The index parser folds every non-blank line
+  between two link rows into the PRECEDING row's description -- a rerun command
+  or code fence placed mid-section silently becomes part of a row's desc, and
+  lint surfaces it only indirectly (a `Missing period` naming a row whose
+  visible desc plainly ends in one -- the folded prose is the real tail). Keep
+  the link-row section pure rows; every rerun block, sentinel, and narrative
+  goes after the `***` separator.
 - **Cycle.** After adding or renaming pages: `tools ledger` when claim
   frontmatter changed, then `wiki update --path math`, fix what
   `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle

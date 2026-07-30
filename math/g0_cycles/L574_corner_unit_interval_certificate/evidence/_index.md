@@ -6,8 +6,9 @@ desc: |
   the P_2 = 150..P_91 = 302 staircase, saturation by exact identity,
   the exhaustive 2014585-word small-cell control with zero false
   kills, SC-tail subsumption, the coverage lower bound) and
-  Corollary G2 (the complete depth-2 census: 10395 live pairs, all
-  decided off Z, worst distance 1.047e-4).
+  Corollary G2 (the 10395-pair outer-box census: every base decided
+  off Z, 9654 live-tested pairs, 741 nonlive-tested pairs, and the
+  (28,400) predecessor witness).
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
@@ -19,9 +20,14 @@ updated: 2026-07-29T13:37:02Z
 [[g0_cycles/L574_corner_unit_interval_certificate/_index|..]]
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py|main.py]]:
-entry point; exit 0 = green. Runtime ~1 min; runs util/theorem_g.py
-(25 checks) then util/depth2.py (the depth-2 census).
+entry point; exit 0 = green. Runtime ~5 s; runs util/theorem_g.py
+(24 checks) then util/depth2.py (the failing depth-2 census).
 
 ***
 
-Run `python3 main.py`; exit 0 = green (both legs must pass).
+Run `python3 main.py` (optionally `--out-dir <dir>`); exit 0 = green
+(both legs must pass). The depth-2 leg exits nonzero on any expected
+census mismatch; its output table records the exact tested predicate
+for every outer-box pair. `output/depth2_summary.txt` is the compact
+recorded snapshot; the 10396-line `depth2.tsv` is
+regenerate-on-demand and need not be committed.

@@ -1,0 +1,13 @@
+Executed with CPython 3.13.12.
+
+Independent verifier legs: standard library only.
+
+Frozen author-driver runtime pins:
+annotated-doc==0.0.5
+markdown-it-py==4.2.0
+mdurl==0.1.2
+plasma-wiki==1.2.0
+Pygments==2.20.0
+rich==15.0.0
+shellingham==1.5.4
+typer==0.27.0
