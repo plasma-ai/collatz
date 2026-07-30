@@ -1,37 +1,30 @@
 ---
-name: g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package
+name: g0_cycles/L618_depth_m_collapse_identity/size_law_addendum
+title: 'The size-law addendum: the two-sided growth law for the depth-m cofactor'
 desc: |
-  Open lead: the staged promote package for the L618 size-law addendum
-  -- a one-page Dirichlet-only derivation of the two-sided growth law
-  for the normalized depth-m cofactor K_{r,j} (T-form statement of
-  record; F-cap/two-column ledger form as the equivalent dual with the
-  conversion stated; exact valuation law; falsifier fixtures), with the
-  independent 135-pair exact re-derivation GREEN as its evidence leg
-  (135/135 factor-two bracket by integer cross-multiplication, zero
-  valuation or sandwich exceptions, fixtures exact; receipts under
-  evidence/). Staged for the owning front's REVIEW to file onto the
-  dossier after the standing verify docket's L618 verdict; the
-  dossier's own statement, proof, and evidence are untouched by this
-  entry. Lead language throughout.
+  Candidate addendum to the L618 dossier (tier 0, non-author audit
+  pending): a one-page Dirichlet-only derivation of the two-sided
+  growth law for the normalized depth-m cofactor K_{r,j} -- T-form
+  statement of record (3^(q_j - q_{r+1}) 2^(-c) <= K_{r,j} <=
+  N_{r,j} 2^c 3^(q_j - q_{r+1}), c <= 4), the F-cap/two-column ledger
+  form as the equivalent dual with the conversion stated, the exact
+  valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier fixtures
+  (the m = 8 j = 11 four-bit margin, the (14,11) wall). Independent
+  135-pair exact re-derivation GREEN: 135/135 factor-two bracket by
+  integer cross-multiplication, zero valuation or sandwich exceptions,
+  fixtures exact; receipts under evidence/size_law_135/. A separate
+  candidate surface: the identity itself claims no Archimedean bound
+  on K -- this addendum carries the growth law separately.
 tags: []
 sources: []
-status: open
-created: 2026-07-30T06:39:32Z
-updated: 2026-07-30T07:40:10Z
+created: 2026-07-30T17:33:52Z
+updated: 2026-07-30T17:33:52Z
 ---
 
-# g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package
+# The size-law addendum: the two-sided growth law for the depth-m cofactor
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/_index|..]]
-
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/_index|evidence/]]: Evidence for the size-law addendum package: the independent exact
-135-pair re-derivation of the growth, sandwich, splitting, and
-valuation laws with the (14,11) and j = 11 fixtures, all verdicts by
-integer cross-multiplication.
-
-***
-
-**Status: open (staged promote package; the owning front's filing pen).**
+**Standing: candidate, author-recorded (tier 0); the non-author audit is
+the open act before any tier motion.**
 
 The size law for the normalized depth-m cofactor `K_{r,j}` of
 [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] (proved, tier 0
@@ -41,14 +34,14 @@ where the derivations overlap. The normalization of record is the
 F-cap/two-column ledger form recorded beside it as the equivalent
 ledger-optimum dual and the conversion stated -- both on this one page,
 per the owning front's normalization ruling. Tier-0 throughout: this
-entry informs the dossier, never supports it; nothing here carries a
+addendum informs the dossier, never supports it; nothing here carries a
 tier the tree cannot warrant.
 
-Sequencing fence: L618 sits in a frozen-artifact verify docket. This
-package stages on the ladder only; the addendum lands on the dossier by
-the owning front's REVIEW after that docket's verdict returns. The
-dossier surface (`_index.md`, `_proof.md`, `evidence/`) is not modified
-by this entry.
+This addendum is a separate candidate surface beside the proved
+identity: L618's statement block is untouched by it, and that claim's
+honesty line stays true -- no Archimedean bound on `K_{r,j}` is claimed
+by the identity itself; the addendum carries the two-sided growth law
+separately, at candidate standing.
 
 ## Setting (all Dirichlet-side; no effective irrationality measure)
 

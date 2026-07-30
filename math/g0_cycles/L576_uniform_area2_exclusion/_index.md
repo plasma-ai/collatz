@@ -160,6 +160,13 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
 
 - [x] Statement of record posed and filed with the candidate-proof
   dossier and exact-arithmetic evidence at every enumerable level.
+- [x] Root docket-B verdict on the repaired Lemma SZ:
+  REFUTED-AS-STATED, narrow — the "j >= 4" header overstated the
+  uniform derivation's scope (proved uniform at j >= 6; j = 6, 7, 8
+  machine-exhaustive; the j = 5 clauses proved by the verifier's own
+  enumeration). Repair executed 2.9: the SZ header restated to
+  j >= 6 (all Theorem A2 consumes), with the j = 4, 5 coverage
+  routed through the finite scans as the dossier already proves.
 - [x] Independent adversarial audit of the dossier returned:
   refuted-as-stated on the uniform bridge (Lemma SZ underived; the
   3.47/2.47 margins under-derived by an exact 0.003433) — the

@@ -1,5 +1,5 @@
 ---
-name: g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135
+name: g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135
 desc: |
   The independent exact 135-pair re-derivation: factor-two rescaled
   bracket by integer cross-multiplication on every pair, zero
@@ -8,20 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:40:10Z
-updated: 2026-07-30T07:40:10Z
+updated: 2026-07-30T17:33:52Z
 ---
 
-# g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135
+# g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/_index|..]]
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/_index|..]]
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/SHA256SUMS.txt|SHA256SUMS.txt]]: ...
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/SHA256SUMS.txt|SHA256SUMS.txt]]: ...
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/pairs.tsv|pairs.tsv]]: ...
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/pairs.tsv|pairs.tsv]]: ...
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/probe.py|probe.py]]: ...
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/probe.py|probe.py]]: ...
 
-[[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/result.json|result.json]]: ...
+[[g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/result.json|result.json]]: ...
 
 ***
 

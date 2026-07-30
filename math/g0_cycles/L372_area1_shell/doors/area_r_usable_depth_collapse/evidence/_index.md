@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:50:00Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T17:46:02Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence
@@ -37,7 +37,17 @@ check): rule_certify_j8.py (j8_frame_rule), horizon_rule_prove.py
 (horizon_frame_rule), s1_size_lemma_check.py (s1_size_lemma),
 selector_reduction.py (selector_reduction, validated measurement),
 selector_certify.py (selector_theorem), depth_reach_check.py
-(depth_reach).
+(depth_reach). The DE dossier adds nine more: de_b_certificate.py
+(the decided DE(b) certificate on 8 <= j <= 117 plus the generalised
+L328 obstruction data; prints JSON to stdout and ignores --output —
+capture stdout as the artifact), s2_exact_check.py
+(delta_adjacent_window's self-contained (S2) leg),
+delta_bound_check.py (delta_adjacent_window),
+h4_level_free_check.py (h4_level_free), adjacent_selector_check.py,
+two_step_selector_check.py and fixed_horizon_selector_check.py
+(fixed_horizon_selector), renewal_reach.py (renewal_reach; stdout),
+residue_shape.py (the residue-shape measurement; stdout). Every
+planted control must exit nonzero (list in the footer).
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/main.py|main.py]]: ...
 
