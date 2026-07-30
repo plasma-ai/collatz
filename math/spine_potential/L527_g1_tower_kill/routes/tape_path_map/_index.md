@@ -113,7 +113,13 @@ the two meet only at the war statement itself.
    structure — any t2 proof must consume pd-anchor structure (the
    Q-recursion and financing laws), never sequence combinatorics
    alone; this is the door's clause-2 discipline applied to the
-   finitisation itself.
+   finitisation itself. REPRICED by the burst-cooldown witness `w*`
+   ([[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]]):
+   word-level RDX is FALSE, so t2 cannot be closed positionally at
+   all — any t2 proof must consume `ν(w)`-integrality on the
+   `DIV* ∧ ¬H1(episode-unbounded)` word class; the wall above is
+   thereby strengthened from "must consume pd-anchor structure" to
+   "must consume the one non-positional input".
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's

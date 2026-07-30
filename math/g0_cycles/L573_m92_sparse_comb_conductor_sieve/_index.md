@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T03:31:52Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -101,6 +101,12 @@ The predecessor witness (h,t,r)=(2,2,16) is checked as
 nonexceptional, is shown by exact arithmetic to escape the
 exceptional-only interval enclosure, and remains nonintegral
 because its carry residue is nonzero modulo the conductor prime.
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/_index|leads/]]: Leads of L573: the fixed-conductor class-demand fence -- the x-free
+identity b_A - S = Delta makes every fixed-divisor closure demand a
+pure counting question against the admissible completion set, and
+the counting fails at every depth at the corner; structural
+omission is the surviving shape.
 
 ***
 

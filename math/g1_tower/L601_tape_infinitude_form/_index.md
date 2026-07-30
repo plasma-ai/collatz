@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L600]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T11:39:48Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # g1_tower/L601_tape_infinitude_form
@@ -291,8 +291,11 @@ TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
 dictionary page recording the identification is cited as inline code —
 `math/spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/`
 — pending its landing in-tree; the novelty seam is clean per its
-primary-source pass, and no novelty is claimed for any component
-(standing embargo).
+primary-source pass, and no novelty is claimed for any component. The
+prior-art pass is discharged with attribution: the ν series is verbatim
+in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019; the
+fleet-new content is the DIV*/H1 positional cut and the access-zero
+composition.
 
 ## What this does NOT establish
 

@@ -1,19 +1,22 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 desc: |
-  Open route: the transport-recursion induction in its
-  general form -- the strengthened (beta-general, canonical-range)
-  descent lemma moves offset-windowed coset minima between
-  consecutive rungs with exact drift and asymmetric loss; the
-  scalar (beta-erased) forms are dead by exact bricks; sign, beta,
-  and phase transport in closed form; the residual price maps onto
-  DL-POSITION + DL-ANCHOR plus one anchor-side bit.
+  Open route: the strengthened (beta-general, canonical-range)
+  transport lemma moves offset-windowed coset data between
+  consecutive rungs with exact drift and asymmetric loss -- a
+  strictly one-step mechanism (anti-telescope: the guarded
+  same-offset recursion has depth one) whose floor has ceiling
+  D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
+  forms are dead by exact bricks; sign, beta, and phase transport
+  in closed form; the consumer attachment owes five separate
+  clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
+  POSITION/COHERENCE).
   Tier-0 lead material; nothing here is a claim of record.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-30T02:44:30Z
+updated: 2026-07-30T10:01:27Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
@@ -26,8 +29,11 @@ anchor-zone, collapse-rung, prediction, and telescoped-loss
 checks through (149,94), both signs; sigma_itinerary.json
 carries the per-pair orientation crossings. The formerly
 untested spine steps are covered by the sibling
-ladder_step_closure evidence leg. Route evidence only: no
-claim, tier, adoption, ranking, or missing minimum bound.
+ladder_step_closure evidence leg. loss_law.py carries the
+loss-law reconciliation, guarded census, anti-telescope,
+redundancy, rigidity, and exponent checks. Route evidence
+only: no claim, tier, adoption, ranking, or missing minimum
+bound.
 
 ***
 
@@ -57,18 +63,49 @@ computable rung pair, both signs:
   (observed: the s-walk at rung (27,17) passes through
   13^{-1} and -13^{-1} mod 7153, the transported cosets of (19,12)).
 
-**The induction inequality.** For any window [0, T] with 2^T < D_k,
-M_k(±, [0,T]) >= (M'_{k-1}([0,T]) D_k - 2^T)/D_{k-1}, where M' is the
-transported member's windowed minimum one rung down. Author-recorded
-sharpening: on the minus sign the transport is an equality up to
-window fuzz (slack ≈ 2^T at every tested rung pair), so the normalized
-minimum mu_k(T) := M_k(T)/D_k is a slowly varying invariant with
-per-step additive loss 2^T/(D_k D_{k-1}) -- summable along the ladder.
-Consequence if the lemma holds: for windows with 2^T <= theta D_k, the
-offset-windowed family minimum at every rung collapses, with total
-loss < 2^{T+1}/(D_j D_{j-1}), to ONE finite certified computation at
-the first rung j whose scale exceeds the window -- computable by
-modular powers past the factoring wall.
+**The induction inequality — local, and exactly one step.** For any
+window [0, T] with 2^T < D_k,
+M_k(±, [0,T]) >= (M'_{k-1}([0,T]) D_k - 2^T)/D_{k-1}, where M'_{k-1} is
+the minimum of the **exact transported carries** on the same offsets
+with sign, beta, phase, and index retained (the strengthened lemma's B
+below). It does not licence substitution of the previous rung's
+pinned-window head minimum — killed by the first permanent brick below.
+On the minus sign the one-step transport is exact up to the drift term:
+the normalized per-step loss is at most 3^beta 2^{t_+}/(D_k D_{k-1})
+(clause 4 below), and the observed slack is ≈ 2^T at every tested rung
+pair — a one-step statement; no cross-rung invariant is asserted. And
+the inequality does not iterate:
+
+**Anti-telescope (guard monotonicity; author-recorded, candidate
+proof).** The transport preserves the offset index — the carry at
+offset t is [g 2^t]_{D_{k-1}} at the same t — so a second,
+index-preserving application at rung k-1 carries its own guard
+3^{beta'} 2^t < D_{k-1} over the same offsets, hence requires
+2^T < D_{k-1}. Increasing beta' or the transported phase only enlarges
+the witness, so no bookkeeping choice relaxes this. Consequently:
+
+- the recursion admits a j-th step only when 2^T < D_{k-j+1};
+- at the natural window T = floor(log2 D_k) the second step is already
+  unguarded whenever the conductor sequence at least doubles, since
+  2^floor(log2 D_k) > D_k/2 >= D_{k-1};
+- iterated to the anchor the recursion reaches only offsets
+  t < log2 D_anchor.
+
+On the recorded spine the guarded descent depth at the natural window
+is zero at all seven non-seed pairs (conductor bit lengths
+1, 3, 4, 13, 23, 41, 59, 76, 143; natural windows
+0, 2, 3, 12, 22, 40, 58, 75, 142), and a window telescopes to the
+smallest non-unit spine conductor 5 only for T <= 2. The guarded
+same-offset transport is therefore a strictly one-step mechanism, by
+conductor growth alone — independently of representability, phase,
+membership, orientation, and beta. Scope: the kill binds the
+index-preserving recursion, whose hypotheses the argument names; an
+iteration that re-indexes the transported carry to a shifted offset is
+a different object outside these hypotheses, and owes its own family
+identification (the POSITION/COHERENCE clause of the consolidated
+price below) together with whatever drift the re-indexing accumulates.
+This brick is the general form of the anchored-Zone-I brick below,
+which records the same conclusion as a seven-pair census.
 
 **Unconditional base (anchored-window floors).** With D = |2^A - 3^K|,
 D' the previous conductor, states b_t of the digit recurrence: outside
@@ -145,6 +182,45 @@ exact multiplicative orders of 2 (established by the order-minimality
 check — prime-by-prime cofactor tests from the factored orders — not by
 the probe driver, which only verifies 2^period ≡ 1).
 
+**Minimal hypotheses of the range and bound clauses (author-recorded,
+candidate proof).** Clauses 2 and 4 do not use the conductor step
+identity. Let D > 1, z > 1 with gcd(z, D) = 1, 0 < u < D with u not a
+multiple of z, and let y in (0, D) satisfy y z ≡ sigma u (mod D). Then
+s := (y z - sigma u)/D is an integer with 1 <= s <= z - 1, so
+y >= (D + u)/z at sigma = +1 and y >= (D - u)/z at sigma = -1. Proof:
+integrality is the congruence; for sigma = +1, -D < yz - u < Dz gives
+-1 < s < z, and s = 0 forces z | u; for sigma = -1, s > 0 and
+yz + u <= (D-1)(z+1) < D(z+1) give s <= z, and s = z forces z | u.
+Clauses 2 and 4 are the case z = D_p, u = 3^beta 2^t, where z | u is
+impossible by gcd(D_p, 6) = 1 and D_p > 1. The step identity, e', and
+gcd(e', D_p) = 1 enter only in clause 1's closed form for the residue.
+
+**One listed hypothesis is redundant (author-recorded, candidate
+proof).** gcd(e', D_p) = 1 follows from gcd(D, D_p) = 1: if a prime
+p | D_p divided e', then p | 2^a e_p and p | 3^{K_p} e', so the step
+identity gives p | e, i.e. p | gcd(D, D_p). It is retained in the
+hypothesis list only as a reader's convenience and must not be priced
+as an assumption.
+
+**Reconciliation with the rung-transfer dossier (author-recorded,
+candidate proof).** In the coordinates of
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break]],
+the raw carry here is exactly the dossier's s_t = r_t + lambda_t D_p
+(Euclidean decomposition at D_p), and clause 2 reads: the guard
+3^beta 2^t < D forces lambda_t = 0. The dossier's (LIFT) witness and
+the unguarded half of its (COLL) pair sit at t = 9 with 2^9 = 512 > 13,
+outside the guard — they kill only the period-reduced (lift-discarding)
+form, which the strengthened lemma never uses. The guarded half of
+(COLL) has (y, s, r, lambda) = (3, 1, 1, 0), as clause 2 requires. The
+(CHAIN) witness is guarded with (y, s, r, lambda) = (5, 2, 2, 0) and s
+even: inside the guard the surviving kill is head-membership — a
+canonical transported carry need not be an odd least-chain head — and
+the dossier's exact 200000-offset census (zero transported-carry
+membership in either previous-sign pinned window at (46,29)->(65,41)
+and (65,41)->(84,53), recorded there) shows the membership interface is
+dead as data, not merely unproved. Witness instantiations:
+`evidence/loss_law.py`.
+
 **Permanent bricks (both exact; walling-grade obstructions).**
 
 - **The beta = 0 same-window scalar recurrence is FALSE.** At
@@ -190,23 +266,89 @@ closed-form transport shift on
 and the scalar (beta-erased) forms of the induction are dead by the
 permanent bricks above.  Still open: identify the wall-relevant offset
 anchors rather than generic windows; and prove a quantitative lower bound
-strong enough to telescope.  No 18-cell prediction table is claimed until
+at those anchors — one the guarded recursion cannot supply by iteration
+(the anti-telescope above).  No 18-cell prediction table is claimed until
 those anchors and the amplification loss are fixed.
 
-**Consolidated route price.** The route's residual obligations map entirely
-onto already-filed objects: (1) the generic-offset phase repulsion — the
-whole remaining quantitative load — is DL-POSITION on
+**Denominator rigidity — the mechanism's ceiling (author-recorded;
+exact census at the recorded spine).** By the minimal-hypothesis floor
+above, the bound is available for every denominator z representing the
+same coset, i.e. for every z_{i,j} = [±3^i 2^j D_p]_D, with witness
+3^{beta+i} 2^{t+j} — shrinking z costs guard room. Computed offset by
+offset, so the comparison is between legitimate lower bounds on the
+same windowed minimum, the best floor over the whole family equals the
+z = D_p floor in all fourteen recorded (pair, sign) cells, with the
+binding offset always a window endpoint (t = 0 at sigma = +1, t = T at
+sigma = -1). Two distinct obstructions produce this: at the four deep
+pairs no smaller representative exists in the searched box i <= 40,
+j <= 4000 (the minimum found is D_p itself), while at the three
+shallow pairs smaller representatives exist — 2, 2, 283 at
+(5,3)->(8,5), (8,5)->(19,12), (19,12)->(27,17) — but demand witnesses
+of bit length 5, 1337, 649 against conductor bit lengths 4, 13, 23 and
+are forbidden by the guard. Hence D_k/D_{k-1} is the ceiling of this
+mechanism, not merely its current output; "shrink the transport
+denominator" is a dead improvement direction with its obstruction
+recorded.
+
+**Distance to the target, in exponents (author-recorded; exact
+census).** With theta_k = log D_{k-1}/log D_k the guarded floor sits
+at exponent 1 - theta_k, confirmed against the exactly computed true
+guarded-window minima. Reading bit-length ratios against log2 D_k:
+floor 0.615 / 0.435 / 0.463 / 0.305 / 0.224 / 0.171 / 0.455 against
+truth 0.769 / 0.826 / 0.878 / 0.915 / 0.934 / 0.934 / 0.951 at
+(8,5)->(19,12) sigma=-1, (19,12)->(27,17) sigma=+1,
+(27,17)->(46,29) sigma=+1, (46,29)->(65,41) sigma=+1,
+(65,41)->(84,53) sigma=+1 and sigma=-1, (84,53)->(149,94) sigma=-1.
+The deficit widens with depth — 0.154, 0.391, 0.415, 0.610, 0.711,
+0.763 — before the (149,94) structural break returns it to 0.497. The
+residual on this route is half an exponent and growing, not a constant
+factor. Runnable check for the witness reconciliation, guarded census,
+vacuity, anti-telescope depths, redundancy scan, rigidity, and
+exponent censuses: `evidence/loss_law.py` (exit 0 = green, sentinel
+ROUTE_EVIDENCE_ALL_CHECKS_PASS).
+
+**Consolidated route price.** The route's residual obligations map onto
+already-filed objects, no longer one-for-one: (1) the generic-offset phase
+repulsion — the whole remaining quantitative load — is DL-POSITION on
 [[g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
 (now lane-restricted by the (PRUNE) sieve recorded there, and carrying its
 Fourier fence); (2) the turn-quotient closure condition is dissolved
 (false at the <2> level, unnecessary at the <2,3> level — the
 ladder_step_closure sharpening); (3) beta-index transport is discharged in
 closed form; (4) orientation attachment reduces to a parity count plus one
-anchor-side bit (below); (5) the consumer-window weld is the same species
-as DL-ANCHOR (one window-identification theorem discharges both).
-Implication direction: weaker-but-informative relative to the missing
-generic-offset lower bound — exact transport, exact sieve, exact kills; no
-coset-minimum lower bound is proved or implied.
+anchor-side bit (below); (5) the consumer-window weld is NOT one theorem:
+the earlier reading here — that a single window-identification theorem
+discharges both the consumer weld and DL-ANCHOR — does not survive the
+rung-transfer break
+([[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break]]).
+The consumer attachment owes five separate clauses, none deletable:
+
+- **ANCHOR-ID** — identify the consumer exponent window with the
+  transported window, per prime ledger and per sign (this is DL-ANCHOR,
+  unchanged).
+- **SIDE** — one anchor-side bit selecting which transported orientation
+  is the c = +1 consumer side (L568's BOTH SIGNS clause, tier 0).
+- **GUARD-COVER** — prove 3^beta 2^t < D_k at every minimizer the
+  recursion touches, or prove an unguarded theorem controlling the
+  integer lift lambda_t. Not implied by ANCHOR-ID.
+- **DOMINANCE** — the numerical comparison at those selected guarded
+  minimizers; exact at all fourteen recorded cells, no theorem.
+- **POSITION/COHERENCE** — DL-POSITION, plus identification of the
+  step-specific transported beta/index/phase family with the next rung's
+  consumable family. Summable numerical loss supplies no such
+  identification.
+
+Implication direction: relative to L568's missing windowed lower bound
+the guarded transport and the dominance fragment are
+**weaker-but-informative**, conditional on all five clauses — exact
+transport, exact sieve, exact kills; no coset-minimum lower bound is
+proved or implied. Relative to DL-ANCHOR + SIDE the dominance form is a
+**separate obligation with no recorded implication in either direction**
+— an inequality, an offset-set identification, and an orientation datum
+are statements of three different types, and no filed theorem discharges
+more than its own clause. The dominance form is twin-symmetric at every
+recorded cell and so cannot supply the side bit. Read against the
+previous wording, this route's residual price is larger, not smaller.
 
 **Sign-site.** The +1 enters twice: D_k is the realizer denominator
 |2^A - 3^K| (the +1's shadow), and the descent integer / Bezout ledger
@@ -236,6 +378,20 @@ tape-side data in Archimedean costume. A pose that counts the Zone-I
 inequality as the Archimedean consumption double-prices the exponent
 data; the genuine R side of this instrument is residue smallness in
 anchored windows — DL-POSITION — never the window inequality.
+
+**The guard is a theorem hypothesis, not a normalization.** Outside
+3^beta 2^t < D_k the raw carry leaves the canonical range and the
+integer lift lambda_t is nonzero — the minimal recorded witness is
+(sigma, beta, t) = (+1, 0, 9) at (5,3)->(8,5), where 2^9 > 13 and
+(y, s, r, lambda) = (1, -39, 1, -8). The guard is sufficient and not
+necessary: unguarded cells with lambda = 0 exist (24 of 398 sampled
+cells at (19,12)->(27,17), t in (22, 222)), so the correct reading is
+"the guard forces lambda = 0", never "lambda = 0 exactly on the guarded
+zone". A consumer proxy window must therefore buy guard coverage
+explicitly or an unguarded lift theorem; the fixed 200000-offset window
+of the rung-transfer dossier is outside the guard at every recorded
+spine conductor — every recorded conductor is below 2^{149} while that
+window reaches t = 199999.
 
 **Fences.** Offset-windowed, per-prime, index-carrying,
 chain-compatible by construction; no Fourier object, no

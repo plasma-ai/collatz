@@ -243,8 +243,10 @@ new — the constant word `d_j ≡ 2, g_j ≡ 1` (series `sum_{j≥1}(8/9)^j = 8
 exactly) and this page's own clause (c) fence-witness stream already witness
 the conjunction on this alphabet.  What is new is a **near-critical** member:
 the greedy word on the same alphabet `{(2,1),(1,1)}` — this page's
-adaptive-band technique with the target changed — tracking `2 log_2(j+2)`
-within one has NT, a series bounded by a constant multiple of
+adaptive-band technique with the target changed — eventually tracking
+`2 log_2(j+2)` within one (the unit band holds for all `j ≥ 66`, not from
+`j = 0`; the docket countermodel at `j = 0` is on the verify record) has
+NT, a series bounded by a constant multiple of
 `sum_j (j+2)^{-2}`, every anchor pd with `Q_j in {1,4}`, and polynomially
 growing anchors adjacent to the FLOOR boundary; it is one member of a
 `c > 1` family whose threshold sits at exactly `c = 1`, filed with its band
@@ -258,6 +260,29 @@ on any divergent gap-one tail.  These are compatible: at `g_j = 1`,
 Thus FLOOR does not exclude naked gap-one separator structure; it forces any
 such divergent realization to pay with unbounded mantissas while retaining a
 finite even-factor bank.
+
+Two facts sharpen the corner's word class, both resting on filed rows. First,
+the corner holds **no eventually periodic word**: a period block with depth
+sum `D`, gap sum `G`, hop sum `H = G + D` and odd carry `C` forces any
+integer realization onto the rational fixed point `C/(2^H − 3^D)` (2-adically
+attracting at rate `2^{−kH}`), and
+[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
+criterion decides: positive `ρ`-drift — `(log₂3 − 1)D > G`, the constant word
+`d ≡ 2, g ≡ 1` among them — is unrealizable outright, and every period below
+that drift closes into a bounded cycle;
+[[g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c) is the
+same forcing in parity-word coordinates. The corner's live enemy set is
+aperiodic words only. Second, the corner's seed layer carries a margin its
+ledger layer does not: on the gap-one depth-`{1, 2}` class the cylinder
+masses sum to `2(3/8)^N` (mantissa coordinates) and `(3/4)(3/8)^N` (seed
+coordinates) exactly, a per-hop margin of `log₂(4/3) ≈ 0.415` bits against
+the `2^{N+1}` words, where the ledger threshold sits at exactly `c = 1` with
+zero margin — the quantitative form of the design law that the kill content
+must be spent at the mantissa/seed layer. The witness word's full mantissa
+layer — the exact quadratic growth law, the computable seed floor, the
+coset-floor identity closing the endpoint-coset route at every finite index —
+is filed on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
 
 The pre-injection characterization below is preserved verbatim because it is
 the exact ledger-level fence and the filed identification with L393's cell.

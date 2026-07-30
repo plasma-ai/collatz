@@ -1,0 +1,35 @@
+"""Thin exit-0 driver: the undercut/clearance dictionary's two checks.
+
+Runs the independent dictionary re-derivation (blocks (A)-(D), the wash,
+the toll, three mutation controls) and the pd-block chain check (clauses
+(i)-(v), the staircase probe, four mutation controls), each in a fresh
+interpreter, and exits 0 only if both print their PASS first lines.
+"""
+
+import pathlib
+import subprocess
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+
+CHECKS = [
+    ("independent_converge_check.py", "INDEPENDENT CONVERGE CHECK PASS"),
+    ("pd_block_chain.py", "PD-BLOCK CHAIN CHECK PASS"),
+]
+
+
+def main() -> int:
+    for script, pass_line in CHECKS:
+        proc = subprocess.run(
+            [sys.executable, str(HERE / script)],
+            capture_output=True, text=True, cwd=HERE)
+        sys.stdout.write(proc.stdout)
+        sys.stderr.write(proc.stderr)
+        assert proc.returncode == 0, (script, proc.returncode)
+        first = proc.stdout.splitlines()[0] if proc.stdout else ""
+        assert first == pass_line, (script, first)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -393,7 +393,9 @@ condition \(3^ix+\rho_i>X_w2^{c_i}\) with the positive carry dropped, so it is
 conservative in the safe direction. For \(x\) above the corner floor it holds
 whenever \(E_j<\log_2 1.35=0.4330\ldots\).
 
-For the first-descent corollary, suppose either first descent occurs before
+For the first-descent corollary, suppose \(x>X_w\) — the hypothesis is
+load-bearing, not decorative: \(x=1\) has word descent at \(j=1\) and no
+integer-descent index at all — and suppose either first descent occurs before
 \(J\). Before the first integer descent every \(x_i\ge x\), and the frame's
 hypothesis \(x_i>X_w\) then follows from \(x>X_w\); at a word-ascent index no
 integer descent is possible by (3). The equivalence just proved therefore

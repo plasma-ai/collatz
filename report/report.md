@@ -1,933 +1,1177 @@
-# Independent verification report: area-2 shell docket
+# Pooled G0 fresh-context verification report
 
-This is a pre-adjudication verifier report. It makes no tier change.
+**Pre-adjudication L575 verdict: refuted-as-stated.** The repaired mathematical
+fence in the canonical statement survived the attacks below, but the pinned
+claim artifact still contains an audited statement-strength sentence asserting
+the sufficient staircase value (150) as a necessary threshold. Exact arithmetic
+gives the necessary lower threshold (139), and the (J=2) case attains the G2
+inequality there. No tier motion is asserted here.
 
-## Header — vehicle and freeze
+**Pre-adjudication L573 verdict: refuted-as-stated.** The repaired fixed-cell
+nonintegrality theorem, the exceptional-only interval enclosure, the exact
+threshold 145, and the candidate-scope arithmetic survived. The frozen proof
+nevertheless falsely says its author evidence certifies primitivity by an
+exhaustive log orbit; the committed program instead uses prime-cofactor exponent
+tests and per-target BSGS. This is an audited reproducibility claim.
+Independently, part (e) fails under the current and filed batch readings because
+the candidate-relevance clause consumes L575, which is tier 0 live and did not
+pass row 1 as a whole. No tier motion is asserted here.
 
-- **Verify vehicle:** `main.collatz.g0.verify_area2_shell`, a leaf verify
-  steward distinct from the authoring chain.
-- **Source branch:** `main.collatz.g0`.
-- **Pinned commit:** `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`.
-- **Frozen L587 surfaces read:**
-  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md`;
-  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/_proof.md`;
-  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/` (aggregate
-  driver, `cover/`, `mag2_census/`, and their committed outputs).
-- **Frozen L576 surfaces read:**
-  `math/g0_cycles/L576_uniform_area2_exclusion/_index.md`;
-  `math/g0_cycles/L576_uniform_area2_exclusion/_proof.md`;
-  `math/g0_cycles/L576_uniform_area2_exclusion/evidence/_index.md`,
-  `evidence/main.py`, `evidence/util/uniform_check.py`, and
-  `evidence/util/tail_closure.py`; and
-  `math/g0_cycles/L576_uniform_area2_exclusion/leads/_index.md`.
-- **Frozen W2S implementation-sweep surfaces read:** the L576 evidence path
-  above,
-  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/main.py`,
-  and `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`. The last
-  two were inspected only to test the docket's implementation-count assertion,
-  never consumed as mathematical premises.
-- **Frozen dependency surfaces consulted:** `math/lemmas.md`;
-  `math/g0_cycles/L372_area1_shell/_proof.md` and the relevant checks in
-  `evidence/main.py`; and the L328 ledger statement. The governing report
-  contract was read from `wiki/nodes/verify.md` at the same pin.
-- **Read method:** the files above were extracted beneath node scratch only by
-  `git archive 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa ... | tar -xf ...`. No
-  claim or proof was read from an author's working tree.
-- **Verifier artifacts:** `harness/L587/README.md` and its three independent
-  legs; `harness/L576/README.md` and its four independent legs. Scratch
-  transcripts are not evidence of record; every result cited below is
-  reproducible with the commands printed in the harness READMEs.
+**Pre-adjudication L574 verdict: refuted-as-stated.** The repaired Theorem G,
+the exact threshold 139, the infinite-tail enclosure, and the complete depth-two
+census survived independent attack. The frozen predecessor-refutation page
+nevertheless says that its displayed full (q)-power rational has value below
+(2^{30}); its exact floor is (221648310657874607>2^{57}). The needed (\<2^{58})
+bound remains true. The frozen proof also labels a positive-side-only
+2,014,585-word control as covering “both signs”; the full word cube has
+2,015,538 members and the program skips the 953 nonpositive-(\\Delta) words.
+Independently, part (e) fails under both the current and filed batch readings
+because L574 consumes L575. No tier motion is asserted here.
+
+**Pre-adjudication L618 verdict: refuted-as-stated.** The determinant,
+matching-sum, coefficient-one expansion, gcd law, depth-three formula, W2S
+anchor, and exact (j=14) bit counts all survived a fourth, structurally disjoint
+exact-integer route. The frozen proof nevertheless imports L337(N2) as its
+load-bearing adjacent Wronskian while the sanctioned live ledger places L337 at
+tier 0, so report-contract part (e) fails outright. The frozen statement also
+consumes L372(iii)'s through-(j=16) uniqueness assertion while its
+`depends_on: [L337, L375]` metadata omits L372. This verdict identifies an
+unproved load-bearing step and metadata defect, not a counterexample to the
+mathematical identities. No tier motion is asserted here.
+
+## Vehicle and frozen artifact
+
+- Verify vehicle: `main.collatz.g0.verify_corner_pool3`.
+- Verifier branch: `main.collatz.g0.verify_corner_pool3`.
+- Author branch at freeze: `main.collatz.g0`.
+- Pinned commit: `cc80536bce517002b68f5ef7319a0ccdbaa940da`.
+- Frozen paths read, all from `git archive` at that pin:
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/_proof.md`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/_refutation.md`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index.md`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py`
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/independent_caps.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/base_floors.tsv`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv.summary`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/probe.txt`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_index.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_proof.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_refutation.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/theorem_g.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/depth2.py`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2.tsv`
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2_summary.txt`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_proof.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/report.json`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/python_version.txt`
+  - `math/lemmas.md`
+  - `wiki/anatomy.md`
+  - `wiki/approach_vetting.md`
+  - `wiki/nodes/verify.md`
+- Preserved verifier code: `harness/L575/main.py` and
+  `harness/L575/statement_strength_attack.py`; `harness/L573/main.py` and
+  `harness/L573/statement_surface_attack.py`; `harness/L574/main.py` and
+  `harness/L574/statement_surface_attack.py`; `harness/L618/main.py`.
 
 ## Independence
 
-The PREPARE and EXECUTE checks were read from command output, not inferred.
+The following are command outputs read, not inferred.
 
-1. **Committed-clean/no merge at each freeze check.** The first PREPARE printed
-   `## main.collatz.g0.verify_area2_shell` followed only by the node's own
-   untracked `.fractal/main.collatz.g0.verify_area2_shell/`; the tracked project
-   surface was clean. The L576 PREPARE began from the committed L587 result
-   `05ce69ce` and printed `nothing to commit, working tree clean`. In both
-   iterations `git log --merges main.collatz.g0..HEAD --oneline` printed nothing
-   and the MERGE_HEAD check printed `no_MERGE_HEAD`. Subsequent changes are
-   confined to this report, verifier harnesses, and this node's own records.
-2. **Merge base fixed.** `git merge-base HEAD main.collatz.g0` printed
-   `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`, identical to the first PREPARE
-   value and to the artifact pin.
-3. **Pin resolves.** In both iterations
-   `git cat-file -t 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa` printed `commit`;
-   `git archive ... --list` printed the pinned tree inventory.
-4. **Archive, not worktree.** The extraction command and its complete file
-   inventory are recorded in the execution record. All author reruns invoked
-   code beneath that extraction.
-5. **Subscriptions.** PREPARE found two automatic subscriptions to the parent's
-   `outbox` and `public`, before any feed was listed or read, and removed both.
-   The current `fractal radio subs` output is the header
-   `sub_id,node,target,channel,created_at` with no rows. Thus the late-found
-   auto-wiring was caught before message consumption.
-6. **Inbox seal.** Every PREPARE and EXECUTE listing through the L576 filing
-   printed `0 unread (0 total)` and `[]`. There are no arrival UUIDs and no
-   KILL/STOP directive. The inbox was listed passively but never opened.
-7. **Only sanctioned live read.** The sole parent-branch content read was
-   `git show main.collatz.g0:math/lemmas.md` for contract part (e). No merge,
-   fetch, subscription, author plan, author memory, or sibling material was
-   used.
-8. **Final-row isolation check.** The L588 PREPARE began from committed row 2 at
-   `7a0a77e1` and printed `nothing to commit, working tree clean`,
-   `no_MERGE_HEAD`, and no rows between the markers around
-   `git log --merges main.collatz.g0..HEAD`. The merge base again printed
-   `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`; the pin type printed `commit`;
-   and the archive inventory printed the L588 card, proof, evidence index,
-   driver, and supplied output from that pin. The subscription command printed
-   only its header, while the passive inbox listing printed `0 unread (0 total)`
-   and `[]`; there are still no arrival UUIDs. The later dirty status consists
-   only of this verifier's permitted report, L588 harness, and own node records.
-
-## L587 — verdict
-
-**refuted-as-stated.**
-
-This verdict is pre-adjudication and concerns the complete pinned claim
-artifact, including the auditable mechanism and proof surfaces. I did not find a
-counterexample to the canonical exclusion conclusion itself. I did find three
-exact errors, two in load-bearing proof lines, so the frozen dossier does not
-warrant that conclusion:
-
-1. The claim card says (V\\ge -1)
-   (`math/g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md:144`). At
-   (j=5), (s=1), (\\delta=-4), one has (E_1=2), hence (V=E_1-4=-2). The
-   magnitude is inside the exact claim bound because \[
-   2^{8}53^2=719104\<3^{22}=31381059609. \] This is an exact counterexample to
-   an auditable sentence on the claim page.
-2. Proof section 5 says (\\nu=0) in normalization T and purports to include the
-   wrap merely because (c\\ge0) (`_proof.md:164-167`). At (j=5), (s=q_5=41), and
-   (\\mu=1), (c=v_3(2^\\mu-1)=0), so the second 3-exponent is (q-1-s+c=-1) and
-   (\\nu=-1), not (0). The displayed normalized terms therefore are not the
-   integer (C_0) at this claimed row.
-3. The size derivation uses (0.631\\mu\\le K+0.631), (K=\\log_3(2^\\mu-1))
-   (`_proof.md:175-176`). At the allowed row ((j,\\mu)=(9,10000)), exact integer
-   comparison gives [ 3^{631(10000-1)}>(2^{10000}-1)^{1000}, ] so that decimal
-   inequality is false. Membership in the claim range is itself exact:
-   (2^{20000}31867^2\\le3^{15601-665-7}).
-
-The exact replacement (\\mu\\log_3 2\\le K+\\log_3 2) is true, and a separate
-corrected wrap estimate also appears viable; the independent finite scan closes
-all tested rows. Those observations identify repairs, not a proof contained in
-the frozen dossier. They do not reverse the **refuted-as-stated** verdict.
-
-## L587 (a) claim restated
-
-At a convergent cell ((q_j,p_j)), start with the standard cyclic word (s_j). At
-one cyclic seam transfer an integer magnitude (\\mu) from one adjacent letter to
-the other, preserving total height: \[
-(e\_{s-1},e_s)\\longmapsto(e\_{s-1}+\\delta,e_s-\\delta), \\qquad |\\delta|=\\mu
-. \] For every level satisfying (q_j-q\_{j-1}\\ge3.2\\log_3q\_{j+1}+12), and
-every integer \[ 1\\le\\mu\\le \\frac{q_j-q\_{j-1}-2\\log_3q\_{j+1}-7}{2\\log_3
-2}, \] the claim says that no rotation, seam (including wrap), or sign makes the
-Laurent numerator (\\rho) divisible by (D_j=2^{p_j}-3^{q_j}). At the three
-levels failing the displayed condition, only (\\mu=2) is additionally discussed:
-(j=4,6) have no formal hit; (j=3) has one canonical formal hit, but it contains
-a nonpositive letter, so the letter-valid subfamily is empty. For (\\mu\\ge2)
-every such moved word is letter-invalid, making the integer-cycle consequence
-vacuous; (\\mu=1) is the previously excluded L372 area-1 shell.
-
-## L587 (b) audit-checklist verdicts
-
-### Canonical modes
-
-1. **“Almost all” upgraded to “all”: not applicable.** The proof attempts a
-   deterministic all-row cover. Its failure is in the stated normalization and
-   size inequalities, not a density quantifier.
-2. **Induction presupposing termination: not applicable.** No orbit induction or
-   termination premise occurs.
-3. **Probabilistic/averaging heuristic as proof: not applicable.** All
-   mathematical steps are intended as deterministic identities or inequalities.
-4. **Circular use of a Collatz-equivalent statement: not found.** The proof
-   consumes the L372 Wronskian/size package and L328 denominator control, not a
-   cycle-exclusion equivalent to L587.
-5. **Exceptional sets dropped: survived.** The (j=3) formal hit is stated, the
-   failing levels are individually scoped, and (\\mu\\ge3) at those levels is
-   explicitly not claimed.
-6. **2-adic conjugacy misuse: not applicable.** Divisibility is handled in
-   (\\mathbb Z[1/2]) modulo an odd conductor. The verifier's exact-rational
-   transport leg found zero failures in 45,852 rotation identities.
-7. **Finite verification overreach: failed.** Finite evidence is not enough to
-   repair the false infinite-(\\mu) decimal step. Separately, the claim card's
-   “exhaustive runs” sentence says every magnitude through 16, 192, and 256 was
-   run (`_index.md:120-122`), while the frozen driver enumerates only the sparse
-   lists at `evidence/cover/main.py:183-186`. The fresh author rerun printed
-   exactly those sparse lists. The verifier later exhausted the omitted
-   magnitudes independently, but that does not make the frozen reproducibility
-   assertion accurate. The card also says the overlap requirement was checked
-   exactly through (j=22) (`_index.md:115-116`); the only cover driver
-   constructs 14 continued-fraction terms, checks import rows only for (3\\le
-   j\\le10), and runs certificates only at (j=5,7,8)
-   (`cover/main.py:61,183-186,205`).
-8. **Relaxed or averaged dynamics substituted for the orbit: not applicable.**
-   The formal-word calculation is exact, and the page candidly says the
-   (\\mu\\ge2) cycle corollary is vacuous.
-
-### Named patterns
-
-1. **Model-class transport instead of entailment: not applicable.** No
-   axiom-system classification is made.
-2. **Uniformity inferred from finitely many instances: failed.** The advertised
-   uniform proof uses a false inequality at an allowed large magnitude. The
-   finite (j=5,7,8) scans cannot supply the infinite family.
-3. **Consequence sentences are claim surfaces: failed.** The card's
-   parenthetical (V\\ge-1) is false at the exact (j=5,s=1,\\delta=-4) witness
-   above.
-4. **Sequence quantifiers require inventory bounds: survived.** Levels,
-   rotations, seams, signs, and the magnitude inventory are explicitly bounded.
-   The (j=3,4,6) exceptions are not silently extrapolated.
-5. **Reproducibility notes are claims: failed.** The author reruns did reproduce
-   their committed outputs byte-for-byte, and the verbatim aggregate
-   `python3 main.py` ended `ALL PROBES GREEN`; however, the cover's domain is a
-   sparse magnitude ladder rather than all magnitudes beneath the three
-   advertised ceilings and contains no (j=22) check. Also, `cover/main.py:46-67`
-   derives the continued fraction, (\\alpha), and `log3` from fixed-precision
-   `Decimal` values, contrary to that file's “exact integer arithmetic
-   throughout” description. The independent verifier legs use exact comparisons.
-6. **Verdict words spelled in full: satisfied by this report.** The docket
-   artifact had no prior verifier verdict.
-7. **Certified-bracket functions fail loudly: not directly applicable.** The
-   cover routines do not expose a capped bracket API. Their uncertified
-   `Decimal` approximants are instead recorded under the reproducibility finding
-   above.
-8. **Harness leg with no failing input: survived.** Each verifier leg has a
-   mathematical negative control. Deleting the wrap multiplier causes 2,148
-   wrap-identity failures; replacing (D_4) by (1) causes 24/24 canonical
-   magnitude-2 hits; replacing one (D_5) test modulus by (1) injects a
-   claimed-range hit. Every control prints `VERDICT=FAIL` and exits nonzero.
-
-The neighbouring evidence-clause discipline bites here: neither the false
-(V\\ge-1) sentence nor the omitted intermediate magnitudes had a frozen leg that
-would turn red. Ensemble deduplication is not applicable.
-
-## L587 (c) weakest steps re-derived
-
-### 1. Wrap and rotation transport
-
-At the wrap, (e\_{q-1}\\mapsto e\_{q-1}+\\delta) and (e_0\\mapsto e_0-\\delta),
-so every proper nonzero prefix drops by (\\delta). Directly, \[
-2^\\delta\\rho(w') =\\rho(w)+(2^\\delta-1)3^{q-1}. \] For the standard word,
-(2^p\\equiv3^q\\pmod D). Thus the dossier's Laurent perturbation \[
-F=\\rho(w)+\\varepsilon(2^\\mu-1)2^V3^{-1} \] satisfies
-(F\\equiv2^\\delta\\rho(w')\\pmod D) for either sign. Since (2^\\delta) is a
-unit, the divisibility transport is correct. What is not correct is treating the
-(t=0) wrap's 3-minimum as zero when (c=0).
-
-The verifier re-derived the rotation identity \[ 2^{E_i}\\rho(r_iw)=3^i\\rho(w)+
-\\left(\\sum\_{m\<i}3^{i-1-m}2^{E_m}\\right)D(w) \] as an exact rational
-identity. `python3 harness/L587/transport.py` tested 7,656 interior, 2,148 wrap,
-2,148 wrap-congruence, and 45,852 rotation cases with zero failures.
-
-### 2. The size currency
-
-Put (a=\\log_3 2) and (K=\\log_3(2^\\mu-1)). The safe inequality is \[
-2^\\mu\\le2(2^\\mu-1)\\quad\\Longrightarrow\\quad \\mu a\\le K+a, \] not the
-rounded inequality printed in the proof. The claimed magnitude bound does imply
-the overlap condition: \[ \\mu\\le\\frac{q-q'-2Q-7}{2a} \\Longrightarrow
-q-q'\\ge2Q+2\\mu a+7\\ge2Q+2K+7. \] At a wrap with (c=0), normalization T must
-instead take (\\nu=-1); the terms are \[ 3,2^{p+p'-2-V} \\quad\\text{and}\\quad
-(2^\\mu-1)|D'|, \] up to signs. They still fit the available overlap budget
-after a separate estimate, but that estimate is absent from the pinned proof.
-The exact finite stress leg found no hit and a valid two-shift certificate in
-every claimed row at (j=5,7,8), including all 922 wrap rows.
-
-### 3. Imported height bounds and the base levels
-
-L372's (V) applies to both unit signs: \[ s\\alpha-2.1\\le E_s\\le
-s\\alpha+1.1,\\qquad s\\alpha-2.1\\le E_s-1\\le s\\alpha+1.1. \] Using the upper
-half of the first and lower half of the second gives exactly (s\\alpha-1.1\\le
-E_s\\le s\\alpha+1.1). At (s=q), the convergent error gives the tighter endpoint
-bound. The one-step L587 collapse consumes (D\_{j-1}), not (D\_{j-2}). A
-(D\_{j-2}) collapse appears only as the frozen author's alternate (j=6) evidence
-route; the verifier's direct base census does not use it. L328 enters through
-L372's already-stated all-tail Cond+ result.
-
-For (j=3), (s_3=(2,1,2,1,2)), (D_3=2^8-3^5=13). The seam (s=2,\\delta=+2) gives
-((2,3,0,1,2)) and [ \\rho=81+108+288+96+64=637=49\\cdot13. ] The zero letter
-makes it invalid. Its four non-wrap cut presentations explain the “four
-redundant” count. The disjoint census independently found its rotation
-((3,0,1,2,2)), with (\\rho=481=37\\cdot13), and found zero hits at (j=4) (24
-canonical, 264 redundant) and (j=6) (106 canonical, 5512 redundant).
-
-## L587 (d) strongest attack
-
-The strongest statement-level counterexample search used a different enumeration
-and arithmetic primitive from the author:
-
-- author route: recursively generated standard words, a Wronskian collapse,
-  modular Laurent evaluation, and certificate shifts;
-- verifier route: lower mechanical words from floor differences, sparse cyclic
-  seam vectors, exact denominator clearing, and ordinary integer divisibility.
-
-That attack failed to refute the canonical exclusions at the finite surfaces:
-the mandatory (j=3,4,6,\\mu=2) counts agreed exactly, and
-`uniform_and_surface.py` found zero hits across 466,572 claimed configurations
-at (j=5,7,8). It also found zero hits through all intermediate magnitudes under
-the card's advertised ceilings.
-
-The attack on the proof and claim-page surfaces did not fail. It produced the
-exact (V=-2), wrap (\\nu=-1), and allowed-(\\mu=10000) witnesses stated in the
-verdict. These are why the complete pinned artifact is **refuted-as-stated**
-despite the finite corroboration.
-
-Re-run and control commands:
-
-```sh
-python3 harness/L587/transport.py
-python3 harness/L587/transport.py --control
-python3 harness/L587/mag2_direct.py
-python3 harness/L587/mag2_direct.py --control
-python3 harness/L587/uniform_and_surface.py
-python3 harness/L587/uniform_and_surface.py --control
-```
-
-Normal runs print `VERDICT=PASS`; every `--control` run prints `VERDICT=FAIL`
-and exits nonzero.
-
-## L587 (e) dependency check
-
-At verdict filing, the sanctioned command
-
-```sh
-git show main.collatz.g0:math/lemmas.md |
-  rg -n '^\| L(328|372|587) '
-```
-
-printed L328 and L372 as `proved`, tier `1`, with no stale mark. L587 lists
-exactly those two dependencies. L328 supplies the effective continued-fraction
-denominator bound consumed by L372's Cond+ tail; L372 supplies the one-step
-Wronskian, consecutive-conductor coprimality, size and balanced-path facts, the
-finite failing-level context, and Cond+. No L576, L588, L337, or L375 assertion
-is load-bearing here. There is no batch-internal premise and no dependency
-cycle; L587 is audited before it may merely inform the later L576 row. Contract
-part (e) therefore passes, but it cannot cure the **refuted-as-stated** proof
-surfaces.
-
-## L576 — verdict
-
-**refutation-failed.**
-
-This is a pre-adjudication verdict and moves no tier. The repaired proof's
-uniform two-defect exclusion survived the attacks below. Three exact
-reproducibility or exposition discrepancies were found and are recorded rather
-than silently normalized:
-
-1. `math/g0_cycles/L576_uniform_area2_exclusion/_proof.md:456` prints the
-   two-application L328 additive constant as `76.79`, while
-   `5.37 * (1 + 13.3) = 76.791`. This is an underestimate by `1/1000`. It is not
-   load-bearing: with the exact value, the displayed right side is
-   `25174869/3125 = 8055.95808 < 8057`, so the asserted integer ceiling remains
-   valid.
-2. `math/g0_cycles/L576_uniform_area2_exclusion/evidence/util/uniform_check.py:210`
-   comments that `49 >= 3^3.543`. The direction is false, witnessed without
-   floating point by `49^1000 < 3^3543`. The program's branch decision does not
-   use that comment or a decimal approximation; it tests the exact integer
-   predicate `3^x >= 49 q_(j+1)`.
-3. The docket expected no third W2S implementation. The pinned tree contains at
-   least three semantic implementation carriers:
-   `math/g0_cycles/L576_uniform_area2_exclusion/evidence/util/uniform_check.py`,
-   `math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/main.py`,
-   and `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`. Their
-   existence does not refute L576's weaker claim-page assertion that W2S was
-   checked by two independent implementations.
-
-## L576 (a) claim restated
-
-Let `p_j/q_j` be the convergents to `log_2(3)`, `D_j = 2^(p_j) - 3^(q_j)`, and
-`s_j` the standard word of length `q_j` and letter sum `p_j`. Starting from any
-rotation of `s_j`, choose two distinct cyclic seams and independently move one
-unit of height across each seam in either direction. For every `j >= 4`, whether
-or not the resulting letters remain positive, the resulting word `w'` satisfies
-`D_j` does not divide `rho(w')`. At `j = 3`, the same conclusion is asserted
-only for letter-valid words; the four formal divisibility configurations in the
-fixed standard representative are all letter-invalid.
-
-Consequently, using the rotation-invariance and Bohm–Sontacchi cycle step
-already supplied by L372, no integer cycle of `x -> (3x+c)/2^e`, `c in {-1,+1}`,
-on either sign of the integers has a parity word in this
-two-distinct-unit-defect shell at any `j >= 4`. The claim does not cover the
-magnitude-two single-defect part of the metric area-two shell, area at least
-three, or nonconvergent cells.
-
-## L576 (b) audit-checklist verdicts
-
-### Canonical modes
-
-1. **“Almost all” upgraded to “all” — survived.** The conclusion is all-`j`, but
-   its coverage is genuinely partitioned into exhaustive base levels
-   `3 <= j <= 5`, exact Cond2/Cond2'' levels `6 <= j <= 13`, branch closures
-   `14 <= j <= 16`, and a proved tail `j >= 17`. No density or genericity
-   assertion is promoted.
-2. **Induction presupposing termination — not applicable.** The only iteration
-   is four explicit applications of L328's denominator inequality. The final
-   all-`x` comparison is a base-and-increment inequality, not an orbit induction
-   and not a termination assumption.
-3. **Probabilistic or averaging heuristic — not applicable.** Every finite
-   count, size comparison, and cover inequality is exact; no probability or
-   average is used.
-4. **Circular Collatz-equivalent premise — survived.** The proof consumes the
-   proved ledger rows L328 and L372 only. Its collapse, normalization, finite
-   census, and size cover do not assume termination or a cycle exclusion of
-   comparable strength.
-5. **Exceptional set dropped — survived.** Letter-invalid words are included for
-   every `j >= 4`; the `j = 3` exception is stated expressly and checked.
-   Terminal seams, the wrap seam, the diagonal, `a_j = 1`, the top pair, and the
-   Cond-failing levels are all assigned separate proof cases.
-6. **2-adic conjugacy misuse — not applicable.** The cycle consequence uses the
-   exact integer Bohm–Sontacchi numerator and L372's rotation argument, not a
-   shift-space conjugacy.
-7. **Finite verification overreach — survived.** Exhaustive computation closes
-   only the declared finite region (and independently probes later certificate
-   rows); the infinite range is supplied by the exact cover and L328 tail, not
-   extrapolation.
-8. **Relaxed or averaged dynamics substituted — not applicable.** The
-   divisibility predicate is evaluated for the exact signed seam perturbations
-   and the corollary concerns the exact integer map.
-
-### Named patterns
-
-1. **Model-class transport instead of entailment — not applicable.** No
-   axiom-system or model-class extension is classified.
-2. **Finite instances asserted uniformly — survived.** Constants `49` and `16`
-   are independent of `j`, and their uniform use is derived symbolically from
-   (S), (V), the theta bound, and (R); it is not inferred from levels `j <= 8`.
-3. **Consequence sentence — survived.** The no-cycle corollary needs only `D_j`
-   not dividing `rho(w')`, rotation invariance modulo `D_j`, and the
-   Bohm–Sontacchi cycle divisibility implication from L372. It does not enlarge
-   the shell or include `j = 3`.
-4. **Sequence inventory bounds — survived.** The inventory is explicit:
-   convergent levels `j`, rotations of `s_j`, unordered pairs of distinct cyclic
-   seams, and four sign pairs. No unstated realizability quantifier is added.
-5. **Reproducibility notes — survived with findings.** The frozen aggregate
-   driver reran to `ALL GREEN: True` with the advertised `3280/3280`,
-   `5512/5512`, `186660/186660`, and `883120/883120` closures and `4,0,0`
-   finite-hit counts. The false source comment and the at-least-three W2S
-   carriers are the exact surface discrepancies listed above; neither changes an
-   executed decision.
-6. **Verdict words — survived.** This row uses **refutation-failed** in full.
-7. **Certified-bracket functions — survived.** The proof decisions use integer
-   power comparisons and rational arithmetic. No capped enclosure is returned as
-   certified; the one decimal-comment error is nonexecuted and disclosed.
-8. **Decorative harness — survived.** All four verifier legs have
-   mathematics-changing controls, and every control printed `VERDICT=FAIL` and
-   exited 1.
-
-The neighbouring deduplication discipline is not applicable because no orbit
-ensemble or statistical significance claim occurs. The evidence-per-clause
-discipline survives: direct numerator census tests the finite and `j = 3`
-clauses, exact margin and interlock legs test the uniform bridge, and the cycle
-sentence rests on the separately checked L372 consequence interface.
-
-### Docket-specific attack surfaces
-
-1. **K1 first — survived.** Exact integer comparison gives
-   `40^15 * 2^4 < 49^15`. Putting all four multiplicative slacks over a common
-   sixtieth power gives the strict order `K1 < K3 < K2 < K4`, so K1 is uniquely
-   binding; the H2a/K2 line is not.
-2. **SZ splice fidelity — survived.** The four D'-cases use only
-   `3^x >= 49 q_(j+1)`; the D'' alpha case uses `3^x >= 16 q_(j+1)`, and the
-   other D'' cases use `49 q_(j+1)`. Exact first-true exponents for both
-   predicates were checked at every table level `4 <= j <= 13`, including the
-   preceding false exponent. The constant witnesses K1–K4, R, `49^2 < 3^11`,
-   `49^3 < 3^11`, and `49^2 * 16 < 3^12` all hold.
-3. **X2'' and top-pair interlocks — survived.** The beta-to-X2'' and
-   alpha-to-X2'' boundary inequalities hold at every known finite `a_j = 1`
-   level `j = 6,12,13`. The top-pair bounds were checked directly at those
-   levels, while the symbolic proof uses Cond2'', `q'' >= 1`, and the universal
-   integer witnesses `3^13 > 80` and `3^14 > 256`. Thus the uniform delegation
-   is not a `j = 6` extrapolation.
-4. **L328 strength and tail — survived with one display correction.** The proof
-   uses only the ledger's strict denominator consequence
-   `q_(k+1) < 360 q_k^(133/10)`, safely weakened by the exact witness
-   `360^100 < 3^537`. Four applications, not three, take `j+1` to `j-3`. Exact
-   rational iteration gives `13.3^4 = 31290.0721` and additive term
-   `13660.35099`; the tail ceilings `93871,40994`, base `q_14 = 10590737`, and
-   increment `2 q_14` close `j >= 17`. The `76.79` typo does not cross its
-   integer ceiling, as quantified above.
-5. **`j = 3` fidelity — survived.** A definition-first scan of the fixed
-   standard representative found exactly four divisibility configurations,
-   printed with their seams, signs, and words; every word has a zero letter.
-   Across all five base rotations these give 20 configuration occurrences,
-   uniformly four per rotation, and three word necklaces. Thus “four” is the
-   fixed-representative configuration count under the cyclic convention, not a
-   claim of four distinct rotated words. The claim itself is letter-valid-only
-   at `j = 3`.
-6. **No third W2S implementation — failed as an audit expectation, not as an
-   L576 assertion.** The exact third carrier is
-   `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`; the pinned
-   tree therefore has at least three. An independent definition-first verifier
-   calculation also checked W2S at every `2 <= j <= 13`. The sweep establishes
-   source-carrier count; it does not treat the other carriers' committed outputs
-   as evidence.
-7. **Wrap-seam accounting — survived.** In absolute coordinates the proof uses
-   `B_tilde(s) = q-s` and a Wronskian 3-exponent shifted by one relative to the
-   interior perturbation convention. Re-derivation shows that this is a common
-   factor `3`, hence a unit modulo `D_j`, not the row-1 false valuation claim.
-   The direct-rho harness treats the wrap by rescaling every noninitial summand
-   and agrees with the dossier at all enumerated levels.
-8. **Decimal posing as exact — survived with two non-load-bearing findings.**
-   All branch decisions use integers or exact rationals. Exact re-derivation
-   found only the `76.79` display underestimate and the false `3^3.543` source
-   comment already stated; neither feeds a predicate or invalidates a terminal
-   ceiling.
-
-## L576 (c) weakest steps re-derived
-
-1. **The repaired size currency.** From L372's lower size estimate, a normalized
-   monomial `X` is below `|D_j|/4` whenever
-   `log_3(X) <= q_j - log_3(q_(j+1)) - log_3(40/3)`. For the T2/X2 first
-   monomial, the excess above its common base is at most `1 + (4/15) log_3(2)`.
-   The `49 q_(j+1)` predicate supplies `log_3(49)`, and the remaining gap is
-   positive exactly because `40^15 * 2^4 < 49^15`. The analogous H2a, D'' alpha,
-   and H2b gaps are witnessed respectively by
-   `40^1500 * 2^275 < 3^5211 < 49^1500`, `3^1237 < 16^500`, and `40 < 49`. Every
-   other coefficient excess is at most (R), whose worst level is `q' = 41` and
-   whose integer form is `4^60 * 2^197 < 205^60`. Thus each fired case places
-   all three normalized monomials below `|D_j|/4`, so their signed sum has
-   magnitude below `3|D_j|/4`; W2, W3, or W4 separately proves that sum nonzero.
-
-2. **The D'' corner cover and terminal family.** If the H2'' predicate fails,
-   the strict integer complement locates `s_2` above its `49 q_(j+1)` threshold.
-   Splitting at `s_2 = q'`, failure of the applicable T2'' predicate forces `g`
-   into X2''. Cond2'' supplies the required gap because `49^2 * 16 < 3^12`; the
-   beta branch needs only the weaker `49^2` interlock. Terminal X2'' uses its
-   actual nonnegative high-lambda magnitudes, not the generic expression with a
-   negative exponent. The sole remaining top pair `(q-1,q)` normalizes to
-   `f = (q''+1,1,0)`, so W3 proves nonvanishing, while Cond2'' and (S) put
-   `24 * 3^(q'')`, `24 |D''|`, and `32 |D''|` strictly below `|D_j|`.
-
-3. **The level splice and tail.** Exact continued-fraction arithmetic makes
-   Cond2/Cond2'' false at `j = 4,5` and true for `6 <= j <= 13`; branch
-   inequalities close `14,15,16`. Four applications of
-   `log_3(q_(k+1)) < 13.3 log_3(q_k) + 5.37` yield
-   `log_3(q_(j+1)) < 31290.0721 log_3(q_(j-3)) + 13660.35099`. Hence it suffices
-   that `x >= 93871 log_3(x) + 40994`. Writing `x = q_14 * 3^t * s`,
-   `1 <= s < 3`, reduces this to a checked base at `t = 0` and increments
-   `2 q_14 > 93871`. The direct census supplies the omitted base levels: no hits
-   at `j = 4,5`, while all four formal hits at `j = 3` are letter-invalid. These
-   regions are adjacent and leave no unproved level.
-
-## L576 (d) strongest attack attempted and why it failed
-
-The strongest attack was to bypass the certificate machinery and enumerate the
-defining numerator itself. `harness/L576/finite_ground_truth.py` derives an
-`O(1)` update of `rho(w) = SUM_m 3^(q-1-m) 2^(E_m)`, including a separate wrap
-formula, and exhausts all `4 * binom(q,2)` fixed-representative seam/sign
-configurations for `3 <= j <= 8`. It found `4,0,0,0,0,0` hits among respectively
-`40,264,3280,5512,186660,883120` configurations, with no letter-valid hit. It
-also checked the rotation-unit identity at every base-word cut and compared the
-optimized update to a literally rebuilt word for every configuration through
-`j = 6`. A global rotation translates the two cyclic seam labels, so the
-fixed-representative census covers all rotation orbits. This route never forms
-C1, W2S, a staircase normalization, or a certificate, so it does not share the
-author's principal bug class.
-
-The remaining legs then attacked the uniform bridge rather than merely repeating
-the census:
-
-- `harness/L576/margin_splice.py` compares every size margin and splice boundary
-  using integers and `Fraction`;
-- `harness/L576/tail_interlocks.py` independently reconstructs the L328
-  iteration, finite/branch/tail cover, `a_j = 1` interlocks, and top-pair
-  bounds;
-- `harness/L576/w2s_surface.py` calculates W2S from the literal word recurrence
-  and audits the pinned implementation surface.
-
-Run from the repository root:
-
-```sh
-python3 harness/L576/finite_ground_truth.py
-python3 harness/L576/margin_splice.py
-python3 harness/L576/tail_interlocks.py
-python3 harness/L576/w2s_surface.py
-```
-
-Each printed `FAILURES=0`, `VERDICT=PASS`, and exited 0. The frozen author's
-aggregate driver was also rerun from its archived evidence directory; it printed
-`ALL GREEN: True` after all advertised rows. That rerun is agreement, not the
-independent reproduction leg.
-
-The planted mathematical controls were:
-
-```sh
-python3 harness/L576/finite_ground_truth.py --control bad-conductor
-python3 harness/L576/margin_splice.py --control weaken-49
-python3 harness/L576/tail_interlocks.py --control exponent-133
-python3 harness/L576/w2s_surface.py --control wrong-sign
-```
-
-They respectively replace `D_4` by `1`, replace `49` by `40`, replace the
-exponent `13.3` by `133`, and reverse the W2S determinant sign. The observed
-outputs were `FAILURES=1,4,4,12`, each with `VERDICT=FAIL` and exit 1. The first
-attack therefore failed because direct ground truth found no counterexample; the
-analytic attack failed because all exact margins and interlocks remain strict
-even after correcting the `1/1000` display error.
-
-## L576 (e) dependency check
-
-At verdict-filing time the sole sanctioned live command
-
-```sh
-git show main.collatz.g0:math/lemmas.md |
-  rg '^\| L(328|372|576) \|'
-```
-
-printed L328 as `proved`, tier `1`, with no stale mark; L372 as `proved`, tier
-`1`, with no stale mark; and L576 as `open`, with no tier or stale mark. L328
-supplies exactly the strict two-sided effective measure and its stated
-continued-fraction consequence `q_(k+1) < 360 q_k^(133/10)`. L372 supplies the
-Wronskian, coprimality, (S), (V), theta, rotation, and cycle interfaces used on
-the page. No other claim is a mathematical premise. In particular L587's earlier
-row only informed the wrap and decimal attack genres; its refuted proof surfaces
-are not consumed. The W2S implementation paths in L587 and L618 were inspected
-only as code-existence witnesses, not cited for truth. There is no
-batch-internal dependency and no citation cycle. Contract part (e) passes,
-supporting the pre-adjudication **refutation-failed** verdict.
-
-## L588 — verdict
-
-**refuted-as-stated.**
-
-This pre-adjudication verdict moves no tier. The counterexample is exact and
-attacks a sentence in the canonical ledger statement, not merely an expository
-aside:
-
-- Take `x = 1`. Then the odd Syracuse orbit is fixed: `3 * 1 + 1 = 4`, so
-  `a_j = 2`, `c_j = 2j`, and `x_j = 1` for every `j >= 1`.
-- At `j = 1`, `2^c_1 = 4 > 3`, so the first word-descent index is `1 < J`.
-- There is no strict integer-descent index because `x_j = x = 1` always.
-
-The frozen statement nevertheless says, without an `x > X_w`, frame, or `x > 1`
-qualifier, that “the first integer-descent index equals the first word-descent
-index whenever either is below `J`.” The premise “either is below `J`” holds,
-while the asserted equality does not. The proof derives that consequence only
-after silently using `x > X_w`
-(`math/g0_cycles/L588_corner_window_word_faithfulness/_proof.md:396-400`). The
-author's own evidence recognizes the boundary—its rerun prints
-`x=1,j=1: word descent but integer equality at threshold 1`—but excludes it from
-the code path that asserts equality of first indices.
-
-The principal framed theorem and its numerical certificates survived the
-remaining attacks. An apparent repair is to qualify the first-descent
-consequence by `x > X_w` (or by the relevant above-floor prefix frame), but a
-repair is not part of the frozen proposition and cannot change this
-**refuted-as-stated** verdict.
-
-The L588 bytes audited were
-`math/g0_cycles/L588_corner_window_word_faithfulness/_index.md`, `_proof.md`,
-`evidence/_index.md`, `evidence/main.py`, and `evidence/output/summary.txt`, all
-extracted from the pinned commit. The verifier artifacts are
-`harness/L588/README.md` and its four exact-arithmetic legs.
-
-## L588 (a) claim restated
-
-For an odd positive starting integer `x`, let `x_j` be its odd Syracuse orbit,
-let `a_j` be the successive exact 2-adic valuations, let
-`c_j = a_1 + ... + a_j`, and let
-
-```text
-rho_j = SUM_(i<j) 3^(j-1-i) 2^(c_i).
-```
-
-The claimed transfer is `2^(c_j) x_j = 3^j x + rho_j`. Word ascent/descent
-compares `2^(c_j)` with `3^j`, while integer descent means the strict inequality
-`x_j < x`.
-
-The statement has four main clauses and one consequence sentence:
-
-1. Word ascent implies `x_j > x` for every positive odd `x` and every `j >= 1`.
-2. For `1 <= j < J = 137528045312`, word descent and strict integer descent are
-   equivalent if every proper-prefix orbit value is above
-   `X_w = 8320000000000000000000`. Quantitatively, with `mu = min_(i<j) x_i`,
-   the descent threshold is at most `(x/mu) Theta*`, where
-   `Theta* < 8.3185621513e21 < X_w`. The minimum-orbit frame is the special case
-   `mu >= x`. The word-only inequalities `x 3^i > X_w 2^(c_i)` imply the frame.
-   A refined lattice inequality gives `Theta** < 4.3585e21` and the
-   self-consistent lower floor `X_s = 4.4e21`.
-3. The statement then asserts, without repeating any frame, that the first
-   strict integer-descent index and first word-descent index coincide whenever
-   either is below `J`, and that the predicates agree through that index.
-4. At the index-43 convergent
-   `(K,A) = (205632218873398596256,325919355854421968365)`, the threshold
-   `T' = (3^K - 2^K)/(2^A - 3^K)` has floor `11235001691093021257301`. Thus the
-   odd corner window is exactly
-   `[11235001691093021257303,17233559145553948757361]`, and every member exceeds
-   `1.35 X_w`.
-5. On `1 <= j <= 122`, the frame is deleted for that corner window by the stated
-   realisable-word envelope `RHO(j,c)`. The envelope inequality holds for every
-   admissible `c` through `j = 122` and first fails at `(j,c) = (123,195)`. The
-   extremal cap-feasible vector already fails there, establishing the ceiling
-   for bounds that use only those two caps.
-
-The card expressly claims nothing at `j >= J`, and expressly leaves open frame
-deletion for `123 <= j < J` when a prefix reaches `X_w` or below. Those scope
-fences are faithful. The unqualified first-descent consequence is the one
-sentence that exceeds them.
-
-## L588 (b) audit-checklist verdicts
-
-### Canonical modes
-
-1. **“Almost all” upgraded to “all” — survived except for the separately refuted
-   consequence.** The framed theorem covers every `j < J` by a proved
-   semiconvergent partition, not a density assertion. Clause (iv) exhausts every
-   admissible integer `c` in its finite range. The fatal issue is a dropped
-   hypothesis, recorded under the consequence and inventory checks below, not an
-   almost-all argument.
-2. **Induction presupposing termination — not applicable.** The induction is
-   over the finite transfer/carry recurrences and the elementary realisability
-   bound. No orbit-termination claim is assumed.
-3. **Probabilistic or averaging heuristic — survived.** The only heuristic,
-   concerning the likely scale of a frame-free witness for `123 <= j < J`, is
-   labelled heuristic and explicitly not claimed. No theorem clause depends on
-   it.
-4. **Circular Collatz-equivalent premise — survived.** The proof is
-   self-contained apart from its exact finite certificate. It does not assume
-   cycle exclusion, orbit termination, or an equivalent of Collatz.
-5. **Exceptional set dropped — failed on the consequence sentence.** The dossier
-   explicitly computes the exceptional boundary `x = 1`, but the canonical
-   first-descent sentence does not exclude it. That exact omitted case refutes
-   the statement.
-6. **2-adic conjugacy misuse — not applicable.** The argument uses the exact
-   positive-integer transfer identity. The `3x-1` twin is used only as a
-   correctly separated sign control.
-7. **Finite verification overreach — survived on the numerical clauses.** The
-   one-million scan is advertised only as a redundant anchor. Uniform coverage
-   of all `j < J` comes from the unimodular lattice lemma and the complete
-   semiconvergent partition. Clause (iv)'s range is genuinely finite and
-   exhaustively enumerated.
-8. **Relaxed or averaged dynamics substituted — survived.** The `RHO` envelope
-   dominates every realisable word by two proved coordinatewise caps, and its
-   strict threshold inequality is then transferred back to the exact odd orbit.
-   The relaxed vector at `(123,195)` is used only to prove a limitation of that
-   cap-only method.
-
-### Named patterns
-
-1. **Model-class transport instead of entailment — not applicable.** No
-   axiom-system or certificate class is classified by syntactic analogy.
-2. **Finite instances asserted uniformly — survived.** The 44 stretches tile the
-   full integer interval `[1,J)`, and the lattice lemma applies symbolically on
-   each. The constants do not arise by extrapolating the million-denominator
-   anchor.
-3. **Consequence sentence — failed.** The exact witness is `x = 1`, `j = 1`:
-   word descent holds (`4 > 3`) while strict integer descent never occurs. This
-   is precisely a stronger unqualified reading than the framed theorem proves.
-4. **Sequence inventory bounds — failed at the same sentence.** The main clauses
-   fence their inventories—framed prefixes below `J`, or corner-window prefixes
-   through 122—but the first-descent quantifier omits the required floor/frame
-   inventory. The omission admits `x = 1`.
-5. **Reproducibility notes — survived with a coverage finding.** The frozen
-   default driver reran in 2.31 seconds and printed all 40 advertised checks
-   through `ALL 40 CHECKS PASSED`. Its printed values agree with the independent
-   legs. Its “9999 strict-threshold successes” out of 10000 odd inputs
-   deliberately excludes `x = 1`, so the run does not test the unqualified
-   first-descent sentence.
-6. **Verdict words — survived.** This section uses **refuted-as-stated** in
-   full.
-7. **Certified-bracket functions — survived.** Both interval continued fractions
-   abort on a straddled floor. The optional deep anchor aborts on comparisons
-   inside its certified margin rather than returning a capped artifact. The
-   verifier's independent atanh enclosures reproduce the certificate.
-8. **Decorative harness — survived.** All four ordinary legs print
-   `VERDICT=PASS`; all four mathematics-changing controls print `VERDICT=FAIL`
-   and exit 1.
-
-The neighbouring merged-orbit deduplication discipline is not applicable: there
-is no statistical orbit-ensemble claim. The evidence-per-clause discipline fails
-exactly at the first-descent consequence: the driver tests threshold semantics
-but never asserts equality when the threshold is attained, which is the omitted
-`x = 1` case.
-
-### Docket-specific attack surfaces
-
-1. **Frame scope — refuted at the consequence surface; otherwise survived.**
-   From positive carry, `x_i >= x 3^i/2^(c_i)`, so the word-only condition
-   implies every proper prefix is above `X_w`; the framed equivalence then
-   applies. For a cycle minimum, `mu >= x` is indeed automatic. But the proof of
-   equality of first descent indices uses `x > X_w`, while the statement's
-   consequence sentence does not say so. The exact `x = 1` witness breaks it.
-2. **`Theta*` and its margin — survived.** Using the different exact series
-   `log 2 = 2 atanh(1/3)` and `log(3/2) = 2 atanh(1/5)`, the verifier
-   reconstructed all 44 upper semiconvergent stretches and found the final one
-   uniquely maximal: `Theta* <= 8.318562151294e21`, leaving more than
-   `1.4378e18` below `X_w`. The refined maximum is `4.358487209841e21`, with
-   improvement factor greater than `1.9085893`.
-3. **Clause (iv) ceiling — survived.** Exact enumeration of every admissible
-   `(j,c)` passes through 122 and first fails at `(123,195)`. The worst
-   threshold at `(121,192)` is `9.577271780450e21`; the `(123,195)` value is
-   `8.998369465186e22`. The literal vector `c_i = 72+i` satisfies both
-   coordinatewise caps, and its carry equals `3^122(1+2^73)-2^195`, which
-   already violates the floor test.
-4. **Strict horizon and `j = J` obstruction — survived.** The independent
-   interval calculation gives upper error `1.296484925663...e-12` and envelope
-   `5.101255582911e22 > T'`. The card labels this only as failure of the method
-   and makes no faithfulness claim at or beyond `J`.
-5. **Scope honesty — failed only at first descent.** The flat region
-   `123 <= j < J` is explicitly called open, and `j >= J` is explicitly
-   excluded. Clause (iv) says no more than frame-free agreement through 122. The
-   first-descent consequence nevertheless deletes the floor globally,
-   contradicting that otherwise careful scope.
-6. **Corner-window arithmetic — survived.** The independent index-43 continued
-   fraction is exactly `(K,A)`; the outward exponential enclosure gives both
-   endpoint floors as `11235001691093021257301`; the odd endpoints, population,
-   `1.35 X_w` headroom, and `(3/2)^125 < T'_odd <= (3/2)^126` all hold exactly.
-7. **Prior-row W2S surface finding — not a premise here.** The third frozen
-   carrier found in row 2 is the L618 evidence function named
-   `clause_iv_w2s_anchor_at_aj1`. Its name places it in the surrounding
-   clause-(iv) audit orbit, but L588's actual clause (iv) proof is the `RHO` cap
-   envelope and invokes no W2S identity or implementation. The false “no third
-   implementation” docket expectation therefore remains a
-   reproducibility-surface correction, not support for or against L588.
-
-## L588 (c) weakest steps re-derived
-
-1. **Frame logic and the missing qualifier.** Iterating
-   `2^(a_(i+1)) x_(i+1) = 3x_i+1` gives `2^(c_j)x_j = 3^j x+rho_j`, with
-   positive `rho_j`. Hence word ascent makes `x_j-x` strictly positive. At word
-   descent,
+1. **Committed-clean/no-merge state before mission writes.**
+   `git status --short --branch` printed
 
    ```text
-   x_j < x  iff  x > rho_j/(2^(c_j)-3^j).
+   ## main.collatz.g0.verify_corner_pool3
+   ?? .fractal/main.collatz.g0.verify_corner_pool3/
    ```
 
-   Writing `r_i=rho_i/3^i` gives `r_(i+1)=r_i+(1/3)2^(c_i-i alpha)`. If
-   `mu=min_(i<j)x_i`, the transfer gives `2^(c_i-i alpha) <= (x+r_i)/mu`, and
-   geometric iteration yields the stated carry bound. The word-only inequalities
-   imply `x_i >= x3^i/2^(c_i) > X_w`, so they safely imply the frame. For
-   equality of first indices, however, one must also infer before the first
-   descent that `x_i >= x > X_w`; the final inequality is unavailable at
-   `x = 1`. This is the exact missing hypothesis.
+   Thus there was no tracked residue; the sole untracked path was this vehicle's
+   own seed scaffold. There was no `MERGE_HEAD`.
+   `git log --merges main.collatz.g0..HEAD` printed no rows. After mission
+   writes, `git status` named only the permitted seed/report and `harness/`
+   surfaces.
 
-2. **Diophantine envelope, corner floor, and horizon.** If an upper lattice
-   point `(q,p)` and lower point `(s,r)` are unimodular, writing
-   `(n,ceil(n alpha))=u(q,p)+v(s,r)` proves `delta(n) >= ceil(n/q)(p-q alpha)`
-   for `q <= n < q+s`. Continued-fraction semiconvergents therefore partition
-   `[1,J)` into 44 stretches. Independent atanh-series intervals reproduce the
-   index-23 and index-43 convergents. Pairing each stretch with its exact
-   directed error gives the two maxima quoted above. At index 23 itself the next
-   error is much smaller and gives the displayed `5.101255582911e22`
-   obstruction. For the corner pair, the same independent log intervals enclose
-   `Lambda=A log 2-K log 3` positively; an outward six-term exponential series
-   encloses `(e^Lambda-1)`, while `(2/3)^K < 2^-1000`. Both resulting bounds on
-   `T'` have floor `11235001691093021257301`.
+2. **Invariant base.** Both `git rev-parse HEAD` and
+   `git merge-base HEAD main.collatz.g0` printed
+   `cc80536bce517002b68f5ef7319a0ccdbaa940da`. This equals the first-iteration
+   base recorded in the vehicle's isolation ledger.
 
-3. **Frame-free cap envelope and its ceiling.** Chain positivity gives
-   `c_i <= c-(j-i)`. From the transfer and induction, `rho_i <= x(4^i-3^i)`,
-   hence `2^(c_i) <= 4^i x <= 4^i X*`. Taking the minimum of these two
-   coordinatewise bounds yields `RHO(j,c)`. Exact enumeration verifies
-   `RHO(j,c) < T'_odd(2^c-3^j)` for every admissible `c` through `j=122`. At
-   `(123,195)`, the vector `c_i=72+i` meets the chain bound with equality and
-   meets every realisability cap; summing it gives exactly
-   `3^122(1+2^73)-2^195`, already at least the right side. Thus no envelope
-   required to dominate every vector satisfying only these caps can pass that
-   cell.
+3. **Resolving pin.** `git cat-file -t cc80536bce517002b68f5ef7319a0ccdbaa940da`
+   printed `commit`. The deployed PREPARE profile also contained an older
+   literal pin `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`; it resolves but
+   predates the repaired L573/L574/L575 bytes. The discrepancy was disclosed
+   outward before verification. The mission's pin above equals `HEAD` and the
+   invariant merge-base, and it alone was judged.
 
-## L588 (d) strongest attack
+4. **Committed-byte extraction.** The command
 
-The strongest attack succeeded. `harness/L588/frame_scope.py` iterates the
-literal odd map and independently rebuilds `rho_j`; it prints:
+   ```sh
+   git archive cc80536bce517002b68f5ef7319a0ccdbaa940da \
+     math/g0_cycles/L575_corner_deviation_gap_fence \
+     wiki/approach_vetting.md wiki/anatomy.md wiki/nodes/verify.md \
+     math/lemmas.md | tar -x -C tmp/verify_pool3/frozen
+   ```
+
+   printed an inventory containing exactly the seven L575 files listed above
+   plus the four named rule/ledger files. The extracted L575 SHA-256 digests
+   began `5011c8c0` (`_index.md`), `b4dc318c` (`_proof.md`), `3d3bb92b`
+   (`_refutation.md`), `12454025` (`evidence/_index.md`), `b09bf5f0`
+   (`main.py`), `65605d91` (`gap_bound.py`), and `9c41af25`
+   (`independent_caps.py`). No author working tree was read.
+
+5. **Subscriptions and inbox.** `fractal radio subs` printed only its header, so
+   the subscription table was empty. PREPARE had found two automatically wired
+   parent subscriptions and removed them before any feed message was consumed.
+   `fractal radio messages --json` printed
+   `0 unread (0 total; --all shows everything)` followed by `[]`. No inbox UUID
+   arrived and no inbox body was opened.
+
+### L573-pass continuation isolation
+
+Before the L573 PLAN wrote its own seed files, `git status` printed “nothing to
+commit, working tree clean” at commit `1171b539`; there was no `MERGE_HEAD`, and
+`git log --merges main.collatz.g0..HEAD` again printed no rows. During EXECUTE,
+`git status --short --branch` named only the expected PLAN/PREPARE seed writes.
+The merge-base command again printed `cc80536bce517002b68f5ef7319a0ccdbaa940da`,
+literally matching the first-pass record. `git cat-file -t` on that pin printed
+`commit`.
+
+A fresh `git archive` extraction printed the nine L573 paths listed above. Their
+SHA-256 digests were `41c35eaf…dc6` (`_index.md`), `bcd6dc58…821` (`_proof.md`),
+`f8da8c49…f29` (`_refutation.md`), `41a74673…997` (`evidence/_index.md`),
+`4ba4d0d6…88d` (`main.py`), `3b3377e6…2a1` (`base_floors.tsv`), `dce08c37…e06`
+(the known stale `classes.tsv`), `197b3665…61b` (`classes.tsv.summary`), and
+`28f71200…79f` (`probe.txt`). Thus every L573 byte was read from the pin, not an
+author working tree. `fractal radio subs --json` printed `[]`;
+`fractal radio messages --json` printed
+`0 unread (0 total; --all shows everything)` and `[]`. No inbox UUID arrived and
+no body was opened.
+
+### L574-pass continuation isolation
+
+Before the L574 PLAN wrote its seed files, `git status` printed “nothing to
+commit, working tree clean” at commit `3ca12525`; there was no `MERGE_HEAD`, and
+`git log --merges main.collatz.g0..HEAD` printed no rows. The merge-base command
+again printed `cc80536bce517002b68f5ef7319a0ccdbaa940da`, literally matching the
+first-pass record. Both that pin and the older, disclosed PREPARE-profile pin
+resolved.
+
+A fresh `git archive` extraction printed the nine L574 paths listed above. Their
+SHA-256 digests were `38b1ec77…aeda` (`_index.md`), `adb64150…8d6`
+(`_proof.md`), `4a359ba8…0445` (`_refutation.md`), `f762bbf9…12c`
+(`evidence/_index.md`), `93e39edc…e1a7` (`main.py`), `42c76bbc…c18f`
+(`theorem_g.py`), `8be83c8e…d09` (`depth2.py`), `3af2b455…fae5` (`depth2.tsv`),
+and `a0fb0a25…2fcb` (`depth2_summary.txt`). Thus every L574 byte was read from
+the pin, not an author working tree. `fractal radio subs` printed only its
+header, so the table was empty. `fractal radio messages --json` printed
+`0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID arrived, no
+body was opened, and the KILL/STOP exception was unexercised.
+
+### L618-pass continuation isolation
+
+Before the L618 PLAN wrote its seed files, `git status` printed “nothing to
+commit, working tree clean” at commit `5e651c46`; there was no `MERGE_HEAD`, and
+`git log --merges main.collatz.g0..HEAD` again printed no rows. The merge-base
+command printed `cc80536bce517002b68f5ef7319a0ccdbaa940da`, literally matching
+the first-pass record. Both that mission pin and the older, disclosed
+PREPARE-profile pin resolved.
+
+A fresh `git archive` extraction printed the seven L618 paths listed above.
+Their SHA-256 digests were `c08a1514…7a3d` (`_index.md`), `919d12d4…8cab`
+(`_proof.md`), `231df63c…3970` (`evidence/_index.md`), `2e874239…8b44`
+(`main.py`), `c01859ee…4518` (output `_index.md`), `d921fb8a…d029`
+(`report.json`), and `40411dc2…7d94` (`python_version.txt`). Thus every L618
+byte was read from the pin, not an author working tree. `fractal radio subs`
+printed only its header, so the table was empty. `fractal radio messages --json`
+printed `0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID
+arrived, no body was opened, and the KILL/STOP exception was unexercised.
+
+## L575 (a) Restatement
+
+For a positive odd Syracuse orbit \[ x\_{i+1}=\\frac{3x_i+1}{2^{a_i}}, \\qquad
+a_i=v_2(3x_i+1), \] let (s_1\<s_2\<\\cdots) be the positions with (a_i\\ge2).
+The claim has three parts.
+
+First, for every such odd orbit, (a_i=1) exactly at (x_i\\equiv3\\pmod4). If
+(v_2(x+1)=k), then (k-1) one-letters occur before the next deviation.
+Consequently [ s_1=v_2(n+1),\\qquad s\_{m+1}-s_m=v_2(x\_{s_m+1}+1). ] The carry
+before the first deviation is (3^t-2^t), and after (m) deviations the orbit
+element satisfies \[ x\_{s_m+1} < \\frac{3^{s_m}(n+2^m)}{2^{s_m+m}}, \\qquad
+2^{s\_{m+1}-s_m}\\le x\_{s_m+1}+1. \]
+
+Second, the distinct cell identity is conditional. For (\\Delta=2^A-3^K) and
+positive odd (n), it asserts [ v_2(n\\Delta-3^K)=v_2(n+1) ] only under
+(v_2(n+1)\<A). The size condition (n+1\<2^A) is advertised only as sufficient
+for that fence, not equivalent to it.
+
+Third, at the stated corner cell and under the L229 window (n\\le
+X^*=17233559145553948757361) with (n+1\<2^{74}\<2^A), the claim obtains \[
+s_1\\le74\\quad(\\text{in fact }73),\\qquad s_1\\le26\\Longrightarrow
+s_2\\le114,\\qquad s_2\\le190, \] and (s_2\\ge150\\Longrightarrow s_1\\ge49).
+The sparse-comb specialization then has (r\\le114), (h\\le138), and at most
+(2397\\cdot137=328389) candidate-relevant parameter triples. More generally, a
+proposed corner family is candidate-vacuous whenever it violates \[
+2^{s\_{m+1}+m} \<3^{s_m}(X^*+2^m)+2^{s_m+m}. \] This is a candidate-word fence,
+not a cycle exclusion by itself. The L574 depth-1 family is described as
+candidate-vacuous using the exact (s_2\\ge139) threshold; the depth-2 corollary
+is expressly not claimed fence-vacuous.
+
+## L575 (b) Audit checklist
+
+- **“Almost all” upgraded to “all”: survived.** The universal orbit and cell
+  quantifiers have algebraic proofs. The finite sweeps are reported only at
+  their executed scopes and are not used to promote sampled coverage to all.
+- **Induction presupposing termination: not applicable.** The (v_2(x+1))
+  induction decreases the finite integer (k) by one; it makes no assumption
+  about eventual orbit termination.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  The proof and harness use exact identities and integer comparisons.
+- **Circular use of a Collatz-equivalent statement: not applicable.** No
+  all-orbits-home or no-cycle conclusion is assumed.
+- **Exceptional sets dropped from a density argument: survived.** There is no
+  density argument. The cell sweep classifies both sides of the valuation fence;
+  downstream L573 exception classes are not premises of the L575 fence.
+- **2-adic conjugacy misuse: survived.** The only 2-adic step is a direct
+  valuation calculation on integers. Twin-map prose is explicitly sign-blind
+  context and is not used to exclude an integer orbit.
+- **Finite verification cited beyond base-case coverage: survived for the
+  mathematical theorem.** The universal statements are derived symbolically. The
+  independent finite scopes are stated exactly below.
+- **Relaxed or averaged convergence substituted for the orbit: not applicable.**
+  Every simulated transition is the exact odd Syracuse map.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system or certificate-class extension is classified.
+- **Infinite-family uniformity inferred from finitely many instances:
+  survived.** Uniformity comes from the displayed valuation and carry
+  inequalities; constants depend explicitly on (m,s_m,n), and the corner caps
+  substitute the stated fixed ceiling (X^\*).
+- **Consequence sentences are claim surfaces: refuted.** The canonical Markdown
+  correctly distinguishes the exact threshold (139) from the uniform sufficient
+  staircase (150), but the pinned reproducibility documentation at
+  `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py:24`
+  still says Theorem G “needs” (s_2\\ge150). Exact arithmetic refutes that
+  necessity sentence; part (d) gives the witness.
+- **Sequence quantifiers carry inventory bounds: survived.** The orbit law is
+  genuinely per-orbit; candidate consequences state the L229 window, and the
+  depth-2 discussion retains its finite outer-box and candidate-relevance
+  qualifications.
+- **Reproducibility notes are claims: refuted.** The stale threshold sentence
+  above is false. Separately, `evidence/util/independent_caps.py:167` checks the
+  displayed strict element bound only after adding a whole denominator to its
+  right side, so its printed “never fails” predicate is weaker than the sentence
+  it purports to test. The frozen entry point nevertheless reproduced exactly 27
+  `PASS` rows (15 in the first author leg and 12 in the second).
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`, not an abbreviation.
+- **Certified-bracket functions fail loudly: not applicable to a capped bracket
+  routine.** No iterative bracket finder is used here. The relevant (139)
+  boundary was checked directly at both certified endpoints with exact integers.
+- **A harness leg with no failing input: survived for the verifier harness.**
+  `python3 harness/L575/main.py --controls --repo-root .` printed five
+  `CONTROL FLIPPED` lines: the false element bound at ((n,m,s,x)=(3,8,9,1)), the
+  relaxed cell fence at ((1,3,7)), a corrupted window ceiling changing all cap
+  outputs, the false tail threshold (144), and an invalid frozen pin. The
+  originally proposed (X^\*+1) mutation changed no cap and was rejected as
+  decorative rather than counted. `statement_strength_attack.py --controls`
+  additionally shows that correcting (150) to (139) removes the successful
+  attack.
+
+## L575 (c) Weakest steps re-derived
+
+1. **The repaired cell fence is exact.** Put (t=v_2(n+1)). In \[
+   n\\Delta-3^K=n2^A-(n+1)3^K \] the two terms have valuations (A) and (t). If
+   (t\<A), unequal valuations force the difference to have valuation (t). If
+   (t>A), the difference instead has valuation (A); if (t=A), the two odd
+   residuals cancel modulo (2), raising the valuation above (A). Thus the
+   displayed identity holds exactly when (t\<A). The predecessor witness
+   ((K,A,n)=(1,3,7)) has (\\Delta=5), (v_2(7\\Delta-3)=v_2(32)=5), and
+   (v_2(8)=3=A), so the repaired strict fence excludes it.
+
+2. **The run, carry, and element laws do not assume a cycle.** If (x=2^ku-1)
+   with (u) odd and (k\\ge2), then ((3x+1)/2=3\\cdot2^{k-1}u-1), so the next
+   letter is (1) and the valuation of successor-plus-one is (k-1). At (k=1), the
+   current letter is at least (2). Summing the first (t) affine carries gives
+   (3^t-2^t). At a cut (s=s_m), write the accumulated excess as (d\\ge m) and
+   its prefixes as (d_j\\le d). Then \[ \\rho_s=\\sum\_{j\<s}3^{s-1-j}2^{j+d_j}
+   \\le2^d(3^s-2^s), \] which yields \[ x\_{s+1}
+   \\le\\frac{3^sn}{2^{s+d}}+\\frac{3^s-2^s}{2^s} \<\\frac{3^s(n+2^m)}{2^{s+m}}.
+   \] Direct simulation checked 4,180 deterministic starts, 92,576 transitions,
+   and the first eight deviation cuts without replacing this derivation.
+
+3. **The numerical caps are integer floors.** The largest possible (s_2) for a
+   fixed (t) is the largest integer satisfying \[ 2^{s_2+1}\\le3^t(X^\*+1)+2^t.
+   \] Bit-length evaluation gives (114) at (t=26), (190) at (t=74), cap (148) at
+   (t=48), and cap (150) at (t=49). For the (m=2) comb cut, the strict
+   comparison is maximized at (r=114), changing from (h=137) at (r=113) to
+   (h=138) at (r=114). The admissible ((t,r)) count is (2397), and
+   (h=2,\\ldots,138) gives 137 choices. The tail inequality (1800,2^{74+r}\<3^r)
+   has negative margin at (r=144) and positive margin at (r=145); after that its
+   right/left ratio grows by (3/2).
+
+## L575 (d) Strongest attack attempted
+
+The attack on the repaired mathematical identity failed: its old witness lies
+exactly on the excluded boundary (v_2(n+1)=A), and the proof above covers the
+entire strict side. The independent implementation then exhaustively tested
+491,520 triples with (1\\le K\\le12), (1\\le A\\le20), and odd (n\<4096):
+442,380 were inside the fence and all satisfied the identity; 49,140 were
+outside and all failed it. This sweep included negative (\\Delta) and zero
+translated values, unlike the positive-cell-only author sweep.
+
+The strongest statement-strength attack **succeeded**. The pinned source
+sentence at `evidence/util/gap_bound.py:24` says that Theorem G needs
+(s_2\\ge150). Let [ T_0=11235001691093021257301=\\lfloor T\\rfloor. ] The exact
+first-term condition is (200T,2^s\<3^s). At (s=138), even the lower endpoint
+fails: \[ 3^{138}-200T_0,2^{138}
+=-86766734675758543140970492632954058928464630185289246245817978711. \] At
+(s=139), even the upper endpoint succeeds: \[ 3^{139}-200(T_0+1),2^{139}
+=522665139779368511413055656670148880438068857702513596900018115067. \] For
+(J=2), this is the entire G2 sum, so (s_2=139) satisfies G2 while (s_2=138)
+cannot. Therefore the exact necessary lower threshold is (139); (150) is only
+the first value in the stronger uniform staircase. The attack is runnable as
+`python3 harness/L575/statement_strength_attack.py --repo-root .`, and its
+corrected-text control is
+`python3 harness/L575/statement_strength_attack.py --controls --repo-root .`.
+Because this mission expressly audits every “requires/needs” sentence under the
+statement-strength rule, this false frozen sentence gives the
+`refuted-as-stated` verdict even though the canonical frontmatter proposition
+survived.
+
+There is a second, non-counterexample evidence defect. The author predicate in
+`independent_caps.py:167` rejects only [ x2^{s+m}\\ge3^s(n+2^m)+2^{s+m}, ]
+whereas violation of the displayed strict bound begins already at
+(x2^{s+m}\\ge3^s(n+2^m)). For the synthetic injected values
+((n,s,m,x)=(3,3,1,9)), the exact sides are (144) and (135), but the author guard
+compares (144) with (151) and does not fire. This does not refute the bound—the
+analytic proof and the verifier's sharper predicate support it—but it refutes
+the claimed coverage of that printed author check. The node-authoring
+clause-evidence discipline therefore bites at this exact line. The
+approach-vetting deduplication discipline is not triggered because no ensemble
+statistic is used.
+
+Disjointness is structural. The first author leg brute-forces small positive
+cells and uses `Fraction`; the second uses fixed-length forward sweeps and
+incremental loops for floors. The verifier instead uses local valuation
+recursion on deterministic 80-bit orbit samples, classifies both sides of the
+cell fence (including nonpositive (\\Delta)), computes caps by integer
+bit-length, and proves tail persistence from its ratio. No author function,
+module, or output is imported into the independent legs. The author entry point
+is run only in the separately labeled reproducibility leg.
+
+## L575 (e) Dependency check
+
+The sanctioned live read was `git show main.collatz.g0:math/lemmas.md`, at
+parent commit `60088d0498436095d52b8cc1d1f74a6635444441`. The bytes read had
+SHA-256 `54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`.
+
+| Row  | Use in L575                                                             | Live tier | `standing: stale` |
+| ---- | ----------------------------------------------------------------------- | --------: | ----------------- |
+| L2   | Cycle/minimum-word framework; declared dependency                       |         2 | absent            |
+| L45  | Drop identity underlying the run law                                    |         1 | absent            |
+| L229 | Corner cell and window ceiling (X^\*), with its hypotheses retained     |         1 | absent            |
+| L119 | Conservative direct reading of L229's forwarded C8 condition            |         1 | absent            |
+| L183 | Conservative direct reading of L229's forwarded Theorem (21') condition |         1 | absent            |
+
+Thus every external premise on which the repaired mathematical proposition rides
+passes part (e). L369 is explanatory bridge context only and was live at tier 1.
+L5 and the open L526 door are motivation/target context, not premises. L573 and
+L574 were live at tier 0 and occur only as identification targets for the
+fence's downstream consequences; they were used at candidate standing and did
+not support the proof. Conversely, those later docket rows propose to consume
+L575. This report's `refuted-as-stated` finding therefore informs their later
+audits but cannot support them; the commissioner decides the repair and batch
+grading order.
+
+## L573 (a) Restatement
+
+Fix \[ K=205632218873398596256,\\qquad A=325919355854421968365,\\qquad
+\\Delta=2^A-3^K>0 \] and the associated (T=3^K/\\Delta), (F=(3^K-2^K)/\\Delta),
+and (X^\*=17233559145553948757361). For each \[ 2\\le h\\le13507,\\quad 2\\le
+t\\le26,\\quad \\max(16,t+2)\\le r\\le K-89h-2, \] the claim defines a
+positive-letter word whose nonfinal 2-letters occur at (t,r,r+h,\\ldots,r+89h),
+whose final letter is (L-90), and whose other letters are 1. There are exactly
+(69431718702602833040578557) such distinct words, each of weight (A) and with 92
+cyclic nonunit blocks.
+
+The unconditional fixed-cell conclusion is that every one of these words has
+rational fixed point \[ x=\\frac{S(w)}{\\Delta} \\quad\\text{in}\\quad
+(F+2^{58},,3T/2)\\subset(F+2^{58},X^\*) \] and none has integral (x). The
+modular mechanism uses [ p=17218217,\\qquad z=2\\cdot3^{-1}\\pmod p ] and \[
+S(w\_{h,t,r})\\equiv C_t+D_hz^r\\pmod p. \] The element (z) generates every
+nonzero residue modulo (p), each (D_h) is nonzero, and hence exactly one residue
+class (e\_{h,t}\\pmod{p-1}) can evade the conductor for each ((h,t)). The
+337,650 first admissible exception representatives all start at or above 154,
+with the minimum ((h,t,r)=(5846,11,154)).
+
+Nonexceptional words die because (p\\mid\\Delta) but (p\\nmid S). Exceptional
+words are handled Archimedeanly: their (r)-free base (b_t) lies strictly between
+(n_t+1/100) and (n_t+99/100), while their positive rear tail is below (1/100)
+for (r\\ge145). Therefore only exceptional words—not all family members—are
+asserted to lie in the 25 unit intervals; all-member nonintegrality is the
+conclusion that gives zero integer measure.
+
+The candidate-relevance clause is separate and conditional. Under L575's
+displayed valuation fence, satisfied at the corner by (n+1\\le
+X^\*+1\<2^{74}\<2^A), a hypothetical corner-cycle word in this family must have
+(r\\le114) and (h\\le138). Thus at most (2397\\cdot137=328389) parameter triples
+are candidate-relevant, and all are nonexceptional. Finally, reading the
+fixed-cell result as an exclusion inside a hypothetical 92-cycle is expressly
+conditional on L229's C2, C7, C8, and Theorem (21') hypotheses; those hypotheses
+are not smuggled into the unconditional fixed-cell theorem.
+
+## L573 (b) Audit checklist
+
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  theorem.** The ((h,t)) inventory was exhausted, every resulting congruence
+  class was certified, and the symbolic congruence/interval split covers every
+  admissible (r), not a sample.
+- **Induction that presupposes termination: not applicable.** No Collatz orbit
+  is advanced until termination. All recurrences and word expansions are finite
+  identities.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Counts, residues, enclosures, and inequalities are exact.
+- **Circular use of a Collatz-equivalent statement: not applicable.** The proof
+  uses the cycle equation as a necessary condition and does not assume the
+  absence of nontrivial cycles.
+- **Exceptional sets dropped from a density argument: survived.** The (337650)
+  exceptional progressions are retained and separately emptied by the
+  base-plus-tail enclosure. The repaired statement restricts the 25-interval
+  consequence to precisely those progressions.
+- **2-adic conjugacy misuse: survived.** The conductor calculation is on integer
+  residues. The sign site is (\\Delta\\mid S) for (c=+1); the saturation control
+  (c=\\Delta) explicitly shows why the sieve does not transport to the whole
+  affine family.
+- **Finite verification cited beyond base-case coverage: survived.** The
+  forward-log sweep is exhaustive over all (p-1) nonzero residues and the class
+  loop is exhaustive over the finite ((h,t)) inventory. Infinite arithmetic
+  progressions in (r) are handled by congruence and monotone inequalities, not
+  extrapolation from probes.
+- **Relaxed or averaged convergence substituted for the orbit: not applicable.**
+  No relaxed dynamical system appears.
+- **Model-class transport instead of entailment: survived.** No syntactic
+  analogy is used as entailment. The (c=\\Delta) saturation fixture is a direct
+  adverse transport test.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** The (r)-uniform tail estimate follows from (18T(2/3)^r) and
+  monotonicity. The constants and the finite (h,t) inventory are stated
+  explicitly.
+- **Consequence sentences are claim surfaces: survived after the stated
+  repair.** The old witness ((h,t,r)=(2,2,16)) lies outside the exceptional-only
+  interval clause, has nonzero residue (6995964), and has rear-tail lower bound
+  (1472594141654944482236956672/43046721>1). It therefore refutes the old
+  all-member interval sentence but not the repaired nonintegrality conclusion.
+  The composition sentence retains all of L229's hypotheses.
+- **Sequence quantifiers carry inventory bounds: survived.** The statement gives
+  the full (h,t,r) ranges, distinguishes the exceptional inventory from the
+  candidate-relevant inventory, and states the L575 window/fence under which the
+  latter is read.
+- **Reproducibility notes are claims: refuted.** Frozen `_proof.md` §3 says that
+  “the evidence certifies primitivity by the exhaustive log table” with (p-1)
+  distinct classes. Frozen `evidence/main.py` instead constructs
+  `primitive_checks` from prime-cofactor exponent tests and calls `bsgs_solve`
+  for each target. Its complete AST loop inventory contains no exhaustive
+  `range(ORDER)` orbit. The mathematical primitive-root fact is true, but this
+  method description is false.
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: survived.** The author driver
+  raises if its (\\lambda) sandwich fails; its degree-six term is a conservative
+  bound on the omitted exponential tail. Independently, correctly-rounded
+  Decimal logarithms/exponentials at 170 and 210 digits were widened by explicit
+  ulps and produced nested rational brackets.
+- **A harness leg with no failing input is decoration: survived.** The
+  `--controls` run flipped the forward-orbit/class leg, inverse-free residue
+  leg, exact small-cell leg, transcendental enclosure leg, exact count/threshold
+  leg, and regenerated-author digest leg. Exact witnesses are listed in part
+  (d).
+
+The neighbouring deduplication discipline is inapplicable because no orbit
+ensemble statistic is used. The evidence-tests-its-own-clauses discipline bites
+exactly at the false method sentence above; the verifier's exhaustive orbit
+supplies the missing certificate but does not make the frozen description true.
+The stale committed `classes.tsv` is the seed-declared artifact fact, recorded
+as context rather than rediscovered as a finding.
+
+## L573 (c) Weakest steps re-derived
+
+1. **Word expansion, shape, and count.** Start from the all-ones carry sum
+   (3^K-2^K). Increasing the letter at position (s) by one doubles every
+   subsequent carry term, adding [ G(s)=2^s3^{K-s}-2^K. ] Applying the 91
+   nonfinal increments in increasing order gives \[
+   S=(3^K-2^K)+G(t)+\\sum\_{j=0}^{89}2^{j+1}G(r+hj), \] hence \[ \\frac S{3^K}
+   =1+q^t+2q^r\\sum\_{j=0}^{89}(2q^h)^j-2^{91}q^K, \\qquad q=\\frac23. \] The
+   constraints (r\\ge t+2), (h\\ge2), and (r+89h\\le K-2) separate all 91
+   nonfinal 2-letters from each other and from the final block; (t\\ge2)
+   separates the final block cyclically from the first. Thus there are 92
+   blocks. Parameters are recovered as the first nonunit position, second
+   nonunit position, and their subsequent spacing, so the parametrization is
+   injective. Finally, (\\sum\_{t=2}^{26}\\max(16,t+2)=478), there are 13,506
+   spacings with sum 91,226,277, and \[ \\sum\_{h=2}^{13507}\\sum\_{t=2}^{26}
+   \\bigl(K-89h-1-\\max(16,t+2)\\bigr) =69431718702602833040578557. \]
+
+2. **One class per ((h,t)), independently.** Reducing the expansion modulo
+   (p\\mid\\Delta) gives (S\\equiv C_t+D_hz^r). The verifier generated
+   (1,z,\\ldots,z^{p-2}) and saw (p-1) distinct nonzero residues followed by
+   return to 1. This simultaneously proves that every nonzero residue is a unit
+   (hence (p) is prime) and that (z) has order (p-1). A closed geometric
+   formula—not the author's 90-step accumulation—gave nonzero (D_h) for all
+   13,506 spacings, with no ratio-one degeneracy. Therefore (-C_t/D_h) has
+   exactly one logged exponent. Direct substitution passed for all 337,650
+   pairs. The regenerated table had 337,651 rows and SHA-256
+   `ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef`. Its eight
+   smallest first-admissible triples ((r,h,t)) were \[ \\begin{aligned}
+   &(154,5846,11),(306,10685,3),(318,13502,17),(322,12124,26),\\
+   &(327,4283,8),(343,5,24),(379,6826,24),(382,746,11). \\end{aligned} \]
+
+3. **The Archimedean finish and its exact threshold.** The independent rational
+   brackets reproduce (\\lfloor T\\rfloor=11235001691093021257301) and all 25
+   (n_t). The smallest certified surplus over either prescribed cent edge is
+   about (0.01951053994750264681023940898), at the right edge for (t=20); no
+   base is razor-thin. Since (h\\ge2), \[
+   0\<2Tq^r\\sum\_{j=0}^{89}(2q^h)^j\<18Tq^r. \] With (T\<2^{74}), the integer
+   margin (3^{145}-1800\\cdot2^{219}) is positive, while
+   (3^{144}-1800\\cdot2^{218}) is negative. Multiplication of the left/right
+   ratio by (2/3) thereafter proves persistence, so 145 is the exact threshold
+   of this uniform tail guard. Since every exceptional class first appears at
+   (r\\ge154), each exceptional (x) lies strictly inside its unit interval. For
+   the location bounds, \[ \\frac49+18(2/3)^{16}
+   =\\frac{2256836}{4782969}\<\\frac12, \] (3(\\lfloor T\\rfloor+1)\<2X^\*), and
+   (\\lfloor T\\rfloor2^{26}>(2^{58}+1)3^{26}); the stated one-bit window
+   follows.
+
+## L573 (d) Strongest attack attempted
+
+The strongest mathematical counterexample from the predecessor does not enter
+the repaired exceptional-only clause. At ((h,t,r)=(2,2,16)), the exception class
+is (13018640\\pmod{17218216}), the independent defining-sum residue is
+(6995964\\ne0), and the rear tail exceeds one. Thus this word lies outside all
+25 intervals exactly as the refutation says, yet it remains nonintegral by the
+conductor. Raising the global exception-free (r)-guard from 153 to 154 does
+produce the exact adverse witness ((5846,11,154)); the real candidate cap 114 is
+safely below it. The method frontier also reproduced: ((h,t,r)=(13508,9,97)) has
+tail above (1/100) but fixed-point floor (11527249867988800892277) with
+certified nonzero fractional part.
+
+The claim-surface attack **succeeded**. Run
+`python3 harness/L573/statement_surface_attack.py --repo-root .`. It extracts
+the pin, finds the proof's exhaustive-log assertion, parses the author program,
+and prints:
 
 ```text
-CONTROL=none
-X1_WITNESS=x=1 first_word=1 first_strict_integer=None fixed_orbit=True
-SCOPE_COUNTS=identity=16320 ascent=1953 framed=9 word_frame=248
-X165_SCOPE=x17=167 c17=27 below_floor=True
-FAILURES=0
-VERDICT=PASS
+REFUTATION EXHIBITED: frozen reproducibility sentence is false
+proof_claim=exhaustive log orbit with p-1 distinct classes; author_code=prime-cofactor exponent tests plus per-target BSGS
 ```
 
-Its mathematical control changes strict descent to non-strict descent, which
-repairs this particular counterexample:
+The control
+`python3 harness/L573/statement_surface_attack.py --repo-root . --controls`
+replaces only that method sentence with the accurate one and prints
+`CONTROL FLIPPED`. This is an exact textual/code witness, not an allegation from
+silence. It warrants `refuted-as-stated` under the verifier charter's explicit
+rule that reproducibility notes are claim surfaces. Its scope is only the method
+description: the verifier's own exhaustive orbit, all 337,650 substitutions, and
+the author program's valid cofactor certificate agree that the primitive-root
+and exception-class mathematics is correct.
+
+The main independent command is
+`python3 harness/L573/main.py --repo-root . --out-dir /tmp/l573-independent`.
+The control command adds `--controls`; it printed flips for:
+
+- (2^{K+91}\\mapsto2^{K+90}) and (e\\mapsto e+1) in a substitution;
+- (z\\mapsto1) in the exhaustive orbit;
+- adding one to each inverse-free run-collapse value, changing the witness
+  residue (6995964\\mapsto15190989);
+- the genuinely integral word ((2,2)), with (S=\\Delta=7);
+- feeding (\\lfloor T\\rfloor+1) to the base-floor check;
+- falsely asserting the tail guard at 144;
+- admitting the exception ((5846,11,154));
+- changing the family lower (r)-floor from 16 to 15;
+- replacing (A) by 73, which destroys the displayed (2^{74}\<2^A) scope fence;
+- replacing the table fingerprint by an invalid digest.
+
+The frozen author evidence was separately extracted and rerun with
+`--author-evidence`; it printed 30 `PASS` rows and `ALL CHECKS PASS`, then
+regenerated the pinned digest and 337,651-row count. The verifier wrapper, not
+the frozen author program, performs the digest comparison against
+`classes.tsv.summary`.
+
+Disjointness is structural. The author obtains each discrete log with BSGS and
+accumulates each (D_h) over 90 terms. The verifier makes one complete
+forward-log permutation and uses closed-form (D_h). The author cross-checks
+residues through crossing-level sums and an inverse-based (z)-geometric
+segmentation; the verifier partitions the defining integer sum into runs using
+(\\sum\_{i=0}^{\\ell-1}3^{\\ell-1-i}2^i=3^\\ell-2^\\ell), with no modular
+inverse. The author brackets (T) by integer atanh series and a polynomial
+exponential enclosure; the verifier uses correctly-rounded Decimal
+transcendentals widened to exact rational intervals. No author function or
+output is imported into these independent legs.
+
+## L573 (e) Dependency check
+
+The sanctioned live read was `git show main.collatz.g0:math/lemmas.md` at parent
+commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
+`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. Direct reads
+of the corresponding parent claim cards found no `standing: stale` marker.
+
+| Row  | Use in L573                                                             | Live tier | `standing: stale` |
+| ---- | ----------------------------------------------------------------------- | --------: | ----------------- |
+| L2   | Cycle equation turning integral fixed points into candidate cycles      |         2 | absent            |
+| L229 | Corner cell/window and the explicitly conditional W92 composition       |         1 | absent            |
+| L119 | L229's forwarded C8 hypothesis, conservatively read directly            |         1 | absent            |
+| L183 | L229's forwarded Theorem (21') hypothesis, conservatively read directly |         1 | absent            |
+| L370 | Word-rung definition and live-population arithmetic                     |         1 | absent            |
+| L575 | Valuation fence and (r\\le114,\\ h\\le138) candidate caps               |         0 | absent            |
+
+Part (e) has two required readings, and neither presently passes.
+
+1. **Current-ledger reading:** L575 is a load-bearing premise for the
+   candidate-relevance clause and stands at tier 0, below the required tier 1.
+2. **Batch-internal reading:** row 1 was verified first but filed
+   `refuted-as-stated`. The batch rule says a cited batch claim satisfies (e) if
+   and only if that cited claim itself passes. The fact that L575's
+   fence/caps/threshold survived as a fragment informs this audit and was
+   independently exercised here, but it cannot support L573 under the strict
+   rule.
+
+If the commissioner adjudicates L575 as passed after classifying its false
+utility sentence outside the promoted row, the conditional batch reading would
+clear: all remaining external premises are tier at least 1 and unstaled. If the
+filed L575 verdict is upheld, L573's unconditional fixed-cell nonintegrality
+fragment remains independently supported, but the whole claim's
+candidate-relevance clause fails (e). This dependency failure is separate from
+the successful reproducibility-sentence refutation and independently prevents a
+refutation-failed whole-row filing.
+
+## L574 (a) Restatement
+
+Fix \[ K=205632218873398596256,\\qquad A=325919355854421968365,\\qquad
+\\Delta=2^A-3^K>0, \] put (L=A-K), (q=2/3), (T=3^K/\\Delta), and (F=T(1-q^K)).
+For a positive-letter word (w=(a_1,\\ldots,a_K)) of weight (A), list each
+nonfinal position (i\<K) with multiplicity (a_i-1) as \[ s_1\\le\\cdots\\le
+s_J,\\qquad J=\\sum\_{i\<K}(a_i-1),\\qquad a_K-1=L-J. \] The rational fixed
+point forced by the cycle equation is [ x=\\frac{S(w)}{\\Delta}. ]
+
+Theorem G assumes that (a_1=1), (J\\ge2), the first level is simple with
+(s_1=t\\in[2,26]), that [ \\sum\_{m=2}^J2^{m-1}q^{s_m}\<\\frac1{100T}, ] and
+that (J\\le L-90). It then places (x) strictly in the certified unit interval
+((n_t,n_t+1)), where [ n_t+\\frac1{100}\<T(1+q^t)\<n_t+\\frac{99}{100}. ]
+Consequently (x) is nonintegral and cannot close a (3x+1) cycle at this cell. It
+also lies in ((F+2^{58},3T/2)\\subset(F+2^{58},X^\*)). The exact first-term
+threshold is (s_2\\ge139). The separate uniform 90-term staircase is only
+sufficient: (P_2=150,\\ldots,P\_{91}=302). It covers at least
+(25\\binom{K-489}{90}) minimal-excess 92-block words.
+
+Corollary G2 instead fixes two simple low levels (2\\le t\<t'\\le400), with
+(t\\le28), and uses the base [ b\_{t,t'}=T(1+q^t+2q^{t'}). ] If the remaining
+tail is smaller than (\\operatorname{dist}(b\_{t,t'},\\mathbb Z)) and the same
+(J\\le L-90) condition holds, the fixed point remains in the base's open unit
+interval and is nonintegral. The box has 10,395 pairs. Exact predicates
+partition it into 9,654 LIVE-TESTED pairs, 741 NONLIVE-TESTED pairs, and no
+undecided pair; ((28,400)) is NONLIVE-TESTED. The least certified base distance
+exceeds (10^{-4}), at ((5,119)), and the sufficient depth-two staircase has
+(P_3=163,\\ldots,P\_{91}=313).
+
+The statement does not call the finite outer box a live inventory. The
+(t'\\le400) ceiling is a declared cut. It says the depth-one family is
+candidate-vacuous only after importing L575's (s_2\\le114) cap, because
+(114\<139); it expressly does not claim that the depth-two family is
+fence-vacuous. Finally, the fixed-cell interval theorem is unconditional, while
+its reading inside a hypothetical 92-cycle is conditional on L229's C2, C7, C8,
+and Theorem (21') hypotheses.
+
+## L574 (b) Audit checklist
+
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  theorem.** The word identity and interval argument are symbolic. The finite
+  claims quantify exactly over 25 bases, 10,395 pairs, or the stated (K\\le8),
+  letters-(\\le6) control domain.
+- **Induction that presupposes termination: not applicable.** No orbit is
+  iterated under an assumption that it eventually reaches 1. The bounded
+  threshold scans terminate at explicit caps and raise if no threshold is found.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing comparison is an integer or exact-rational inequality.
+- **Circular use of a Collatz-equivalent statement: survived.** L2 supplies a
+  necessary cycle equation. Neither Theorem G nor Corollary G2 assumes the
+  absence of nontrivial cycles.
+- **Exceptional sets dropped from a density argument: not applicable.** There is
+  no density inference. The depth-two enumeration retains all 741 NONLIVE-TESTED
+  pairs and all 9,654 LIVE-TESTED pairs.
+- **2-adic conjugacy misuse: survived.** The proof does not transport a
+  shift-space fact to integer orbits. Its sign site is integrality of
+  (S(w)/\\Delta), and the (c=\\Delta) saturation identities make both bases
+  exact integers, so the certificate visibly does not transport across the
+  affine family.
+- **Finite verification cited beyond base-case coverage: survived for the main
+  result.** The 10,395-pair census proves only the declared finite cut, and the
+  small-cell run is labeled a falsehood control rather than a universal proof.
+  Its zero-false-kill subcheck has a coverage defect described below.
+- **Relaxed or averaged convergence substituted for the actual orbit: not
+  applicable.** No relaxed dynamics or convergence assertion appears.
+- **Model-class transport instead of entailment: survived.** The saturation
+  calculation is a direct adverse substitution, not a syntactic analogy between
+  axiom systems.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** Theorem G's uniformity comes from its exact decomposition and
+  inequalities. The staircase coefficients and their dependence on the level
+  index are explicit.
+- **Consequence sentences are claim surfaces: refuted.** Frozen `_refutation.md`
+  places the parenthetical “the exact rational value is below (2^{30})”
+  immediately after the displayed full (q)-power bound. For that displayed
+  rational the exact floor is (221648310657874607>2^{57}). The weaker bound
+  actually needed there, (\<2^{58}), is true.
+- **Sequence quantifiers carry inventory bounds: survived.** The statement
+  carries (K,A,J), (t\\in[2,26]), the depth-two outer box, its (t'\\le400) cut,
+  and the candidate-window hypotheses. It does not promote the outer box to an
+  unbounded family.
+- **Reproducibility notes are claims: refuted in part and reproduced in part.**
+  The frozen author command printed 24 Theorem-G passes, 10 depth-two passes,
+  both `ALL CHECKS PASS` lines, and the aggregate success line. Its two
+  generated files were byte-identical to the committed files. The (2^{30})
+  numerical note is false. The proof's “both signs” description is also false as
+  an execution claim: there are 2,015,538 words in the full cube, while the code
+  skips 953 nonpositive-(\\Delta) words and reports only 2,014,585 as tested. In
+  addition, the small-cell “zero false kills” subcheck has zero
+  certificate-eligible integral inputs: all eight positive-cell integral words
+  in the stated range are all-2 words, while the certificate requires first
+  letter 1.
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: survived.** The author expm1
+  routine raises outside (0\<u\<1), and its repaired geometric tail is a true
+  enclosure. The independent Decimal route uses fixed correctly-rounded
+  operations widened by explicit ulps; every threshold scan has a hard cap and
+  raises on exhaustion.
+- **A harness leg with no failing input is decoration: survived for the verifier
+  harness; finding on one author subcheck.** All ten verifier mutations printed
+  `CONTROL FLIPPED`. The author depth-two leg also has expected-count mutation
+  switches. But the author small-cell no-false-kill predicate cannot go red on
+  its stated domain because there are no eligible integral inputs; dropping its
+  tail or correction changes the fire count but leaves false kills at zero.
+
+The neighbouring orbit-ensemble deduplication rule is inapplicable. The
+evidence-tests-its-own-clauses rule bites at the false (2^{30}) sentence and at
+the integral-input vacancy in the small-cell subcheck.
+
+## L574 (c) Weakest steps re-derived
+
+1. **Crossing-level identity, exact threshold, and the unit interval.** Starting
+   from the all-ones carry (3^K-2^K), moving the (m)-th unit of excess from the
+   final letter to level (s_m\<K) adds (2^{m-1}(2^{s_m}3^{K-s_m}-2^K)).
+   Therefore [ S=(3^K-2^K)+\\sum\_{m=1}^J2^{m-1} (2^{s_m}3^{K-s_m}-2^K), ] and,
+   because (1+\\sum\_{m=1}^J2^{m-1}=2^J), \[
+   x=T\\left(1+\\sum\_{m=1}^J2^{m-1}q^{s_m}-2^Jq^K\\right)
+   =b_t+\\mathrm{tail}-\\mathrm{corr}. \] Here (0\<\\mathrm{tail}\<1/100) by G2.
+   G3 gives \[ \\mathrm{corr}=\\frac{2^{J+K}}{\\Delta}
+   =2^{J-L}(1+T)\\le2^{-90}(1+T)\<2^{-15}. \] Hence (b_t-\\mathrm{corr}>n_t) and
+   (b_t+\\mathrm{tail}\<n_t+1). The first G2 term is equivalent to
+   (200T2^{s_2}\<3^{s_2}). Exact floor sandwiches give \[ \\begin{aligned}
+   3^{138}-200\\lfloor T\\rfloor2^{138}
+   &=-86766734675758543140970492632954058928464630185289246245817978711,\\
+   3^{139}-200(\\lfloor T\\rfloor+1)2^{139}
+   &=522665139779368511413055656670148880438068857702513596900018115067.
+   \\end{aligned} \] Thus 138 is impossible and 139 is certified. The word with
+   simple levels (s_1=2,s_2=139), (J=2), and (a_K=L-1) has weight (A) and
+   satisfies G1/G3, so 139 is attained inside the theorem; 150 is only the
+   uniform staircase value.
+
+2. **The repaired expm1 tail really is infinite-tail safe.** For (0\<u\<1),
+   after degree (N=8), every successive exponential-series term has ratio
+   (u/(d+1)\\le u\<1). Consequently \[ \\sum\_{d=9}^{\\infty}\\frac{u^d}{d!}
+   \\le \\frac{u^9}{9!(1-u)}. \] With scale (M=2^{1200}) and an integer upper
+   endpoint (h) for (Mu), the scaled right side is \[ \\frac{h^9}{9! M^7(M-h)},
+   \] exactly the repaired code's denominator. A fresh 1000-decimal-digit
+   directed bracket certified that the old eight-terms-plus-one-ulp bound misses
+   by between \[ \\begin{aligned}
+   &16636941318299137722446662437318201676914382041529640145644539351716693376075425579030702953051908581739862201256700238646847777265357325922683139675827732206,\\
+   &16636941318299137722448143250741798106936134818382624767718500775735105378146170900932085870686428843584729039653607087011994910359299529265169580620965550508
+   \\end{aligned} \] ulps of (2^{-1200}). Both endpoints lie strictly between
+   (2^{522}) and (2^{523}). The docket's approximate (2^{552}) is therefore off
+   by about 30 bits; that is brief context, not a defect in the frozen repaired
+   bound.
+
+3. **Depth-two liveness implications and census.** Subtracting (F=T(1-q^K)) from
+   the depth-two identity gives \[ x-F=T\\left(q^t+2q^{t'}+
+   \\sum\_{m\\ge3}2^{m-1}q^{s_m}-(2^J-1)q^K\\right). \] The positive tail is
+   below the certified base distance and hence below (1/2); the negative
+   correction is smaller than (2^{-15}). Therefore \[ x-F>\\lfloor
+   T\\rfloor(q^t+2q^{t'})-2^{-15}, \] and \[ x-F\<(\\lfloor
+   T\\rfloor+1)(q^t+2q^{t'})+\\frac12. \] These are exactly the LIVE-TESTED and
+   NONLIVE-TESTED implications, not approximations to them. Independent exact
+   enumeration gave 9,654/741/0, with the sharp ((28,400)) upper floor
+   (131831103859811964\<2^{58}). The coarser statement-faithful bound has floor
+   (221648310657874607\<2^{58}). The envelope holds at (t=28) and fails at
+   (t=29); the box size is independently (27\\cdot400-\\sum\_{t=2}^{28}t=10395).
+
+## L574 (d) Strongest attack attempted
+
+The strongest attack on the frozen artifact **succeeded**. Run
+`python3 harness/L574/statement_surface_attack.py --repo-root .`. It extracts
+the predecessor-refutation page from the pin and evaluates the rational named by
+its display: [ V=2^{74}\\left((2/3)^{28}+2(2/3)^{400}\\right)+\\frac12. ] Exact
+arithmetic gives \[ \\lfloor V\\rfloor=221648310657874607,\\qquad
+2^{57}\<V\<2^{58}. \] Thus the attached sentence saying “the exact rational
+value is below (2^{30})” is false. The control command adds `--controls`,
+changes only (2^{30}) to (2^{58}), and prints `CONTROL FLIPPED`. The mission
+brief's loose expression with (3^{-28}) in place of ((2/3)^{28}) has floor
+825,704,301 and is below (2^{30}); it is not the artifact's governing (q)-power
+expression. The mathematical counterexample to the predecessor still works
+because only (V\<2^{58}) is needed.
+
+The independent main command is
+`python3 harness/L574/main.py --repo-root . --out-dir /tmp/l574-independent`. It
+reproduced:
+
+- (\\lfloor T\\rfloor=11235001691093021257301), all 25 base floors, and the
+  smallest prescribed-edge margin (0.019510539947502646810239408977333) at
+  (t=20);
+- the exact 138/139 boundary, depth-one staircase 150/302, and depth-two
+  staircase 163/313;
+- all 10,395 pairs, census 9,654/741/0, least-distance pair ((5,119)), and
+  witness ((28,400));
+- 2,015,538 recursively generated small words, of which 2,014,585 have positive
+  (\\Delta), with 1,003 certificate fires and zero false kills;
+- both saturation identities.
+
+The small-cell result exposed two further audit findings rather than a
+counterexample to Theorem G. The full word cube has 2,015,538 members, but the
+author skips 953 nonpositive-(\\Delta) words before incrementing `tested`; hence
+the frozen proof's description of the reported 2,014,585 as covering “both
+signs” is false. Exactly eight positive-cell integral words occur, namely the
+all-2 repetitions closing at (x=1); none satisfies the certificate's
+first-letter hypothesis. Thus the zero-false-kill subcheck has no adverse
+in-domain input. Natural drop-tail and drop-correction mutations change the
+firing counts from 1,003 to 1,373 and 51,773, respectively, but both still
+report zero false kills. The verifier control broadens the applicability guard
+and drops the correction, whereupon ((2,2)) is the exact false-kill witness
+(S=\\Delta=7,\\ x=1,\\ b=15/7).
+
+The controls command appends `--controls` to the independent main command. It
+printed ten flips: (\\lfloor T\\rfloor+1); (s=138); falsely declaring 140 least;
+the (t=27) liveness probe; expected live count 9,653; relabeling ((28,400))
+LIVE; the pre-repair expm1 bound; expected fire count 1,002; identifying the
+positive-side count with the all-sign count; and the broadened/drop-correction
+((2,2)) witness.
+
+The frozen author command was separately rerun from archived bytes with a
+five-minute bound. It printed all 34 pass rows and
+`L574 EVIDENCE: ALL LEGS PASS`. The regenerated `depth2.tsv` was byte-identical
+to the committed 10,396-line file, SHA-256
+`3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5`; the summary
+was byte-identical at
+`a0fb0a25f1f6f16bf8e07049d5d0a4c9be3d829aff4346b613196e0bec4a2fcb`.
+
+Disjointness is structural. The author obtains (T) from fixed-point integer
+atanh series and a degree-eight exponential enclosure; the verifier uses
+correctly-rounded Decimal logarithms/exponentials widened to exact rational
+intervals at two precisions. The author uses scaled-integer base arithmetic and
+`itertools.product`; the verifier uses direct Fraction intervals and a recursive
+carry-sum enumeration. No author function or module is imported by the
+independent legs. Comparing every independently decided census row with the
+regenerated frozen table is a final cross-route check, not an input to the
+decisions. A separate sanctioned cross-check executed the frozen author's
+interval code and found its width (1.2196212207461444932\\times10^{-160}) wholly
+inside the independent 220-digit interval (width
+6.0139813098497904446\\times10^{-155}); all four endpoints have the stated
+floor.
+
+Because the exact numerical sentence is a claim surface under the canonical
+checklist, the pre-adjudication verdict is `refuted-as-stated`, even though the
+repaired mathematical theorem and the predecessor's needed (\<2^{58}) bound
+survived.
+
+## L574 (e) Dependency check
+
+The sanctioned live read was `git show main.collatz.g0:math/lemmas.md`, at
+parent commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
+`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. None of the
+selected generated rows carried a stale marker.
+
+| Row  | Use in L574                                                  | Live tier | `standing: stale` |
+| ---- | ------------------------------------------------------------ | --------: | ----------------- |
+| L2   | Cycle equation and fixed-point closure identity              |         2 | absent            |
+| L229 | Corner cell/window and conditional 92-cycle composition      |         1 | absent            |
+| L119 | L229's forwarded C8 hypothesis, conservatively read directly |         1 | absent            |
+| L183 | L229's forwarded Theorem (21'), conservatively read directly |         1 | absent            |
+| L370 | Word/rung conventions and corner live-population context     |         1 | absent            |
+| L369 | The interpretation of the bottom (2^{58}) slice as cleared   |         1 | absent            |
+| L575 | Exact candidate fence and the (s_2\\le114) cap               |         0 | absent            |
+
+Part (e) fails under both required readings.
+
+1. **Current-ledger reading:** L575 is load-bearing for the depth-one
+   candidate-vacuity clause and stands at tier 0.
+2. **Batch-internal reading:** L575 was verified before L574, but row 1 of this
+   report filed `refuted-as-stated`. The batch rule accepts an internal citation
+   only if the cited row passes. L575's exact valuation fence and (s_2\\le114)
+   cap survived row 1's attack and inform this audit, but they cannot support
+   L574 under the strict rule.
+
+If the commissioner classifies L575's false utility sentence outside the row
+being graded, the conditional batch reading would clear: every other premise is
+tier at least 1 and unstaled. If the filed L575 verdict stands, L574's
+fixed-cell interval and census fragments remain independently supported, but the
+whole statement's candidate-fence clause fails (e). This dependency failure is
+separate from the successful (2^{30}) claim-surface refutation.
+
+## L618 (a) Restatement
+
+Let (p_j/q_j) be the convergents of (\\log_2 3), and let the standard ladder
+words be [ s_0=(1),\\qquad s_1=(2),\\qquad s_j=s\_{j-1}^{a_j}s\_{j-2}. ] Write
+(\\rho_j=\\rho(s_j)), (D_j=2^{p_j}-3^{q_j}), and \[ H_n=\\sum\_{t=0}^{a_n-1}
+3^{(a_n-1-t)q\_{n-1}}2^{tp\_{n-1}},\\quad A_n=3^{q\_{n-2}}H_n,\\quad
+B_n=2^{a_np\_{n-1}}. \] For (0\\le r\<j), define \[ K\_{r,r}=0,\\qquad
+K\_{r,r+1}=1,\\qquad K\_{r,n}=A_nK\_{r,n-1}+B_nK\_{r,n-2}. \]
+
+The four asserted clauses are:
+
+1. At every depth (j-r), \[ \\rho_jD_r-\\rho_rD_j
+   =(-1)^{r+1}2^{p\_{r+1}+p_r-2}K\_{r,j}. \] The cases (j-r=1) and (2) are
+   respectively the adjacent Wronskian and the W2S formula (K\_{j-2,j}=A_j). The
+   proof uses no division or modular inverse.
+2. (K\_{r,j}) is the weighted matching sum of the path on ({r+2,\\ldots,j}): an
+   edge ((n-1,n)) has weight (B_n), and an unmatched vertex (n) has weight
+   (A_n). Expanding every (H_n) yields a (2,3)-monomial sum whose coefficients
+   are all one.
+3. The exact gcd is [ \\gcd(K\_{r,j},D_j)=\\gcd(D_r,D_j). ] Universal
+   coprimality is explicitly disclaimed: the stated nontrivial instance is
+   (\\gcd(K\_{4,11},D\_{11})=\\gcd(D_4,D\_{11})=23).
+4. At depth three, \[ K\_{j-3,j} =3^{q\_{j-2}+q\_{j-3}}H_jH\_{j-1}
+   +2^{a_jp\_{j-1}}, \] and this integer is odd and prime to (3).
+
+No Archimedean smallness bound is asserted. The statement instead records the
+exact scale at (j=14,r=11): (K\_{11,14}) has (16{,}609{,}676) bits and (\\lvert
+D\_{14}\\rvert) has (16{,}785{,}897) bits. The map convention is the exact odd
+step (x\\mapsto(3x+1)/2^e).
+
+## L618 (b) Audit checklist
+
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  identities.** The proof is an algebraic induction for every pair (0\\le r\<j),
+  not a density or genericity argument. The independent finite sweep is reported
+  only as corroboration through (j=13).
+- **Induction that presupposes termination: not applicable.** Both inductions
+  are on the finite ladder index or a finite path. No Collatz orbit is assumed
+  to reach (1).
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing equality is in the integers or in an exact formal
+  (2,3)-monomial expansion.
+- **Circular use of a Collatz-equivalent statement: survived.** The argument
+  uses word concatenation, a continuant recurrence, and L375's coprimality
+  theorem. It never assumes the absence of cycles or convergence of all orbits.
+- **Exceptional sets dropped from a density argument: survived.** There is no
+  density inference, and the nontrivial gcd exception is retained explicitly as
+  ((r,j,g)=(4,11,23)).
+- **2-adic conjugacy misuse: survived.** The proof is an exact integer identity
+  for the defining (\\rho) and (D). It transports no shift-space statement to
+  positive integers. The sign site is the (+1)-carry numerator (\\rho); the
+  conductor (D) itself is sign-blind.
+- **Finite verification cited beyond base-case coverage: survived
+  mathematically, with author-evidence coverage gaps disclosed.** The frozen
+  proof supplies the all-depth induction; the author program tests only
+  (j\\le13), and its explicit matching enumeration only the 63 pairs of depth at
+  most six. It also says that the (j=14) count is checked elsewhere rather than
+  in this package. The verifier leg independently expands all 91 pairs through
+  (j=13) and computes (j=14), but neither finite run is presented as the
+  universal proof.
+- **Relaxed or averaged convergence substituted for the actual orbit: not
+  applicable.** No limiting dynamics occurs.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system or certificate-class analogy is used.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** The constants (A_n,B_n) depend explicitly on (n), and the
+  recurrence proof is uniform in (r,j). The finite evidence is not its source.
+- **Consequence sentences are claim surfaces: survived mathematically; metadata
+  finding.** The universal-coprimality disclaimer is correct, the depth-three
+  parity claim follows structurally, the W2S level set is ({2,6,12,13}) in the
+  tested range, and both bit counts reproduce. The statement's through-(j=16)
+  uniqueness sentence substantively reads L372(iii), but the frontmatter omits
+  L372 from `depends_on`; that violates the corpus dependency law even though
+  L372 itself stands at tier 1.
+- **Sequence quantifiers carry inventory bounds: survived.** The quantified
+  inventory is exactly the standard continued-fraction ladder and all finite
+  pairs (0\\le r\<j). No realizability claim about arbitrary parity words is
+  smuggled into the statement.
+- **Reproducibility notes are claims: reproduced in part; unsupported provenance
+  sentence found.** Fresh execution of frozen `evidence/main.py` printed all 16
+  PASS rows and `ALL 16 CHECKS PASSED`; regenerated `report.json` was
+  byte-identical. The evidence index accurately says that explicit matchings
+  stop at depth six. The proof dossier's broader sentence “Clauses verified by
+  three independent implementations; a fourth ... rides the evidence” is not
+  reproducible from this frozen package: it contains one executable with several
+  internal calculations, not four preserved implementations. This is an
+  unsupported provenance claim, not the basis of the verdict below.
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`, not an abbreviation.
+- **Certified-bracket functions fail loudly: not applicable.** The claim uses
+  exact integers and no capped numerical enclosure. The verifier's Stein loop
+  has an explicit bit-length-derived cap and raises on exhaustion.
+- **A harness leg with no failing input is decoration: survived.** Ten planted
+  mutations printed `CONTROL FLIPPED`: a corrupted CF digit; wrong determinant
+  sign; wrong two-power; wrong matching-edge weight; dropped and duplicated
+  monomials; universal coprimality; wrong bit count; truncated W2S set; and a
+  false author-report digest.
+
+The neighbouring merged-orbit deduplication rule is inapplicable. The
+evidence-tests-its-own-clauses rule identifies two frozen-package coverage
+omissions—the full coefficient-one inventory and the (j=14) bit counts—which the
+preserved verifier leg tests directly.
+
+## L618 (c) Weakest steps re-derived
+
+1. **The adjacent Wronskian and the depth transfer.** For either (G=\\rho) or
+   (G=D), block separation gives [ G(uv)=3^{|v|}G(u)+2^{E(u)}G(v). ] Applying
+   this to (s_n=s\_{n-1}^{a_n}s\_{n-2}) yields (G_n=A_nG\_{n-1}+B_nG\_{n-2}).
+   Put (v_n=(\\rho_n,D_n)) and (W_r=\\det(v\_{r+1},v_r)). Since
+   (v\_{r+1}=A\_{r+1}v_r+B\_{r+1}v\_{r-1}), [ W_r=-B\_{r+1}W\_{r-1}. ] Directly
+   (v_0=(1,-1)), (v_1=(1,1)), hence (W_0=-2). Using (B\_{r+1}=2^{a\_{r+1}p_r})
+   and (p\_{r+1}=a\_{r+1}p_r+p\_{r-1}), induction gives \[
+   W_r=(-1)^{r+1}2^{p\_{r+1}+p_r-2}. \] Iterating the vector recurrence from the
+   basis ((v\_{r+1},v_r)), the coefficient of (v\_{r+1}) is exactly (K\_{r,j}).
+   Taking the determinant with (v_r) kills the other coefficient and proves
+   clause (i). This independently re-derives the load-bearing L337(N2) plank,
+   but it does not change that plank's live tier or the frozen proof's declared
+   dependency.
+
+2. **The matching sum and why collected coefficients remain one.** The two
+   possibilities at the last vertex (n)—leave it unmatched with weight (A_n), or
+   match ((n-1,n)) with weight (B_n)—give precisely
+   (P_n=A_nP\_{n-1}+B_nP\_{n-2}), with initial values (0,1). Thus the matching
+   sum is (K\_{r,n}). To rule out hidden monomial collisions, track only the
+   exponent (y) of (3). Inductively the support of (P\_{n-2}) has distinct
+   (y)-values in ([0,q\_{n-2}-1]), which is also the entire range available to
+   the (B_nP\_{n-2}) branch. The (t)-th term of (A_n) shifts the distinct
+   support of (P\_{n-1}) by [ q\_{n-2}+(a_n-1-t)q\_{n-1}. ] As (t) varies, these
+   disjoint intervals of length (q\_{n-1}) partition ([q\_{n-2},q_n-1]), because
+   (q_n=a_nq\_{n-1}+q\_{n-2}). They are disjoint from the (B_n) branch.
+   Therefore no two expanded terms share a (3)-exponent, so every collected
+   (2,3)-monomial coefficient is exactly one. This supplies the injectivity
+   argument absent from the one-sentence frozen derivation.
+
+3. **The gcd and depth-three clauses.** Each (D_j=2^{p_j}-3^{q_j}) is odd, so
+   the two-power in clause (i) is a unit modulo (D_j). Therefore \[
+   \\begin{aligned} \\gcd(K\_{r,j},D_j) &=\\gcd(\\rho_jD_r-\\rho_rD_j,D_j)\\
+   &=\\gcd(\\rho_jD_r,D_j) =\\gcd(D_r,D_j), \\end{aligned} \] where the last
+   cancellation is exactly the use of L375(i): the standard ladder word is a
+   rotation of the lower Christoffel word at the reduced slope (p_j/q_j), and
+   L375 covers every rotation. At depth three the recurrence gives
+   (K\_{j-3,j}=A_jA\_{j-1}+B_j), which is the displayed formula. Each (H_n) is
+   odd (its (t=0) summand is odd and all later summands are even); hence the
+   first displayed summand is odd and divisible by (3), while (B_j) is even and
+   nonzero modulo (3). Their sum is odd and prime to (3).
+
+## L618 (d) Strongest attack attempted
+
+The strongest attack on the frozen proof package **succeeded at the required
+dependency check**. The command
+
+```sh
+python3 harness/L618/main.py --repo-root . \
+  --out-dir /tmp/l618-independent
+```
+
+read the parent ledger from the sole sanctioned upstream surface and printed:
 
 ```text
-CONTROL=nonstrict-descent
-X1_WITNESS=x=1 first_word=1 first_strict_integer=1 fixed_orbit=True
-FAILURES=1
-FAIL=the exact x=1 strict-descent counterexample disappeared
-VERDICT=FAIL
+PASS  Surface attack exhibits tier-0 load-bearing L337(N2): L337=proved|0
+PASS  Surface attack exhibits depends_on omission for statement-used L372:
+      L372=proved|1
+PASS  Surface attack confirms L375 is tier 2 and unstaled ledger has no marker:
+      L375=proved|2
+SURFACE ATTACK EXHIBITED: L337(N2) is load-bearing at live tier 0; the
+statement also consumes L372(iii) while depends_on omits L372.
 ```
 
-The other independent attacks failed to refute the framed and numerical
-subclaims. Run from the repository root:
+The exact witness is the conjunction of two frozen/live byte facts: `_proof.md`
+expressly imports “L337(N2) (tier 0 claim)” as the adjacent Wronskian used in
+equation (3), and the verdict-time parent ledger row is
+`L337 | ... | proved | 0`. The claim's own frontmatter declares
+`depends_on: [L337, L375]`. Under `wiki/nodes/verify.md` part (e), a
+load-bearing tier-0 premise fails the audit outright. Separately, the statement
+asserts L372(iii)'s uniqueness through (j=16), but the same frontmatter omits
+L372, contrary to `wiki/anatomy.md`'s dependency rule.
 
-```sh
-python3 harness/L588/frame_scope.py
-python3 harness/L588/theta_star.py
-python3 harness/L588/corner_window.py
-python3 harness/L588/envelope_iv.py
-```
+The mathematical refutation attempts did not find a counterexample:
 
-The last three ordinary outputs respectively printed:
+- exact multiplicative Euclidean descent certified
+  ([1,1,1,2,2,3,1,5,2,23,2,2,1,1,55]) through (a\_{14}), with
+  ((p\_{14},q\_{14})=(16{,}785{,}921,10{,}590{,}737));
+- balanced evaluation of the defining Böhm–Sontacchi sum, recursive
+  path-matchings, and exact rational elimination agreed at all 91 pairs (0\\le
+  r\<j\\le13);
+- all 91 complete monomial expansions had coefficient one and exact total
+  (K\_{r,j}), with the largest containing 111,457 terms at ((0,13));
+- a local Stein-gcd sweep found exactly ((r,j,g)=(4,11,23)), including
+  (D_4=-7153=-23\\cdot311);
+- the W2S levels were exactly ({2,6,12,13});
+- direct (j=14) construction reproduced (16{,}609{,}676) and (16{,}785{,}897)
+  bits.
 
-```text
-LADDER_ROWS=44
-THETA_STAR_UPPER=8.318562151294E+21 ROW=[72057431991,137528045312)
-THETA_REFINED_UPPER=4.358487209841E+21
-HORIZON_ENVELOPE=5.101255582911E+22
-CHECKS=15 FAILURES=0
-VERDICT=PASS
+The controls command appends `--controls`. It printed ten `CONTROL FLIPPED` rows
+and ended `ALL PLANTED CONTROLS FLIPPED`. In particular, the wrong sign and
+off-by-one two-power failed all 91 pairs, the universal-coprimality mutant
+failed exactly at ((4,11,23)), and the dropped/duplicated monomial controls
+failed at ((0,13)).
 
-CF43=205632218873398596256,325919355854421968365
-T_PRIME_FLOORS=11235001691093021257301,11235001691093021257301
-ODD_WINDOW=[11235001691093021257303,17233559145553948757361]
-FAILURES=0
-VERDICT=PASS
+The frozen author evidence was separately extracted and executed within the same
+bounded command. It printed all 16 PASS rows and `ALL 16 CHECKS PASSED`;
+regenerated `report.json` was byte-identical to the committed blob, SHA-256
+`d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029`.
 
-FIRST_FAILURE=(123, 195)
-WORST_ROWS=j41=65 j121=192:9.577271780450E+21
-  j122=194:5.698383501387E+21
-FAILURE_123_195=8.998369465186E+22
-CHECKED_INDICES=123 FAILURES=0
-VERDICT=PASS
-```
+Disjointness is structural. The author certifies CF digits by sign alternation
+and mediant crossing, evaluates (\\rho) left-to-right by Horner, computes
+general (K) by its recurrence, enumerates matchings by bitmasks only through
+depth six, and calls `math.gcd`. The verifier uses exact multiplicative
+Euclidean descent, a balanced divide-and-conquer evaluation of the literal power
+sum, recursively generated matchings and full monomial expansions at every pair,
+and a local capped Stein gcd. The elimination ratio is retained only as a
+secondary agreement check. No author function or module is imported by the
+independent legs.
 
-The planted controls were:
+Thus the algebraic package survived its strongest mathematical attacks, but the
+frozen proof cannot satisfy the mandatory dependency contract. The seed
+expressly counts an unproved load-bearing step as a successful refutation
+finding, so the pre-adjudication whole-row verdict is `refuted-as-stated`. This
+is not a tier assertion and moves no tier.
 
-```sh
-python3 harness/L588/frame_scope.py --control nonstrict-descent
-python3 harness/L588/theta_star.py --control include-horizon
-python3 harness/L588/corner_window.py --control decrement-A
-python3 harness/L588/envelope_iv.py --control lower-floor
-```
+## L618 (e) Dependency check
 
-They printed, respectively, one failure after the `x=1` witness disappeared; one
-`proper_prefix_below_floor` failure with the `j=J` rung included; two failures
-after `A-1` made `Lambda` negative; and two failures after the lower floor moved
-the first envelope failure to `(121,192)`. Every control printed `VERDICT=FAIL`
-and exited 1. The aggregate command `bash harness/L588/run_all.sh` printed all
-eight runs and ended `SUITE=PASS`.
+The verdict-time sanctioned read was `git show main.collatz.g0:math/lemmas.md`,
+at parent commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
+`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. The
+generated ledger contained zero `standing: stale` markers.
 
-The frozen author's default driver was separately rerun from the archived bytes.
-It printed `ALL 40 CHECKS PASSED` after reproducing the same constants,
-including the explicit `x=1` boundary. This is agreement on the checks it
-implements, not the independent reproduction leg.
+| Row  | Use in L618                                                | Live standing  | Stale  |
+| ---- | ---------------------------------------------------------- | -------------- | ------ |
+| L337 | N1 recurrence, N2 adjacent Wronskian, N6 gcd context       | proved, tier 0 | absent |
+| L375 | Definitions and the coprimality used to cancel (\\rho_j)   | proved, tier 2 | absent |
+| L372 | Through-(j=16) uniqueness of the ((4,11,23)) exception     | proved, tier 1 | absent |
+| L576 | Identification target for the depth-two W2S specialization | open, no tier  | absent |
 
-The disjointness is structural: the candidate encloses logarithms by
-`sum 1/(k b^k)` at bases 2 and 3, whereas the verifier uses odd-power atanh
-series at `1/3` and `1/5`; clause (iv) is re-enumerated from its literal integer
-formula; and the counterexample leg uses direct dynamics rather than the
-candidate's threshold-success loop.
+Part (e) fails because L337 is a declared, explicitly imported, load-bearing
+premise at tier 0. The independent re-derivation in part (c) confirms the
+Wronskian mathematically, but it neither changes L337's live tier nor rewrites
+the frozen proof's dependency surface. L372 would clear part (e) at tier 1, but
+its substantive statement use is missing from `depends_on`; this is a separate
+metadata defect. L576 is only the open claim whose dossier names the W2S
+specialization: (K\_{j-2,j}=A_j) follows directly from L618's own recurrence, so
+L576 is not consumed as a premise and its open standing does not itself fail
+part (e).
 
-## L588 (e) dependency check
-
-The card declares `depends_on: []`, faithfully. L1, L2, L369, L370, and L371
-appear only as convention or constant cross-checks, and the proof explicitly
-re-derives every fact used. The sole sanctioned live command
-
-```sh
-git show main.collatz.g0:math/lemmas.md |
-  rg '^\| L(1|2|328|337|369|370|371|372|375|588) \|'
-```
-
-printed L1 and L2 as proved at tier 2 and L369, L370, and L371 as proved at tier
-1, all without stale marks. The other docket-foundation rows are not consumed by
-this proof: L328, L372, and L375 supply neighbouring chains, while L337 is tier
-0 and is not cited here. L227–L230 and L573–L575 are expressly disclaimed; L526
-is only the roadmap target. There is no batch-internal dependency and no
-citation cycle. Contract part (e) therefore passes vacuously, but it cannot
-rescue the false canonical consequence. The row verdict remains
-**refuted-as-stated**.
+L618 consumes none of L575, L573, or L574, so there is no batch-internal
+dependency and no citation cycle. The row is evaluated solely under the
+current-ledger reading above. The exact failed dependency is L337; the exact
+undeclared dependency is L372. The commissioner, not this verifier, adjudicates
+the finding and any later tier motion.

@@ -123,3 +123,15 @@ The θ → 1 asymptotic family (the staircase's own asymptotics, or a
 post-tape construction); then the pre-registered joint measurement; and
 the record-gauge definition that would turn the non-singularity frame
 from analogy into a posed instrument.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 3 of the finitisation-gap intake (a transport frame,
+not yet an instrument).** The decomposition of the one per-orbit
+eventually-always exclusion in print into record duality (held
+in-corpus) + bounded deferral (held) + a COMPACT gauge ceiling
+(missing, provably not free) is a correct map of what the
+foreign-field mechanism needs, and the shelf verdict — no per-orbit
+EAH variant exists in print; the a.e. statements are un-upgradeable by
+theorem — is standing negative terrain that fences future foreign-field
+poses. The posed sag probe is worth one bounded swing before any spawn.

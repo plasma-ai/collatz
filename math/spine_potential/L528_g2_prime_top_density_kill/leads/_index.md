@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T08:30:46Z
+updated: 2026-07-30T11:28:16Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -56,14 +56,14 @@ form rides below: the even-step correction obeys
 word statistic to within sqrt(2j+1) and every floor statement has
 an explicit machine-checkable criterion with no asymptotics.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
-(Evertse-Schlickewei-Schmidt) closes the recursive family
-qualitatively IF the consumer seam resolves anchored (bounded
-(m,s)); the five-term rank-two S-unit expansion is exact, and
-bounded m alone leaves s uncontrolled, so the seam cannot start
-in the generic zone. Standing obligations: the seam itself, the
-injectivity lemma, and the vanishing-subsum classification. Dies
-permanently if the seam resolves to the unbounded zone.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness (ESS)
+closes the recursive family qualitatively IF the consumer seam
+resolves anchored (bounded (m,s)); the five-term rank-two expansion
+is exact. Obligations: the seam, injectivity, and the vanishing
+subsum classification -- now probed: plus/pure-plant split and twin
+emptiness survive exhaustively; the crude rule "degeneracy implies
+planted" is false with witness; open refinement = monomial-equality
+stratification.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
 (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
@@ -77,6 +77,14 @@ level, and identifies the surviving corner as L393's kill(FD)
 cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
 Machine-checked exact-integer.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_carry_corridor/_index|even_carry_corridor/]]: On every Div-and-CT germ the U-clock identity U_N 2^N = U_0 3^{O_N} Q_N
+forces the even-carry residual Q to infinity, while the unconditional
+cap Q_N^2 <= 2E_N+1 pins its rate below (1/2) log2(2N+1):
+divergence-with-CT lives in that corridor, log Q growth localizes at
+dips, and band values read Q as quasi-monotone integers -- the center
+gate's object from a third lane. The band-landing surrogate is false
+(recorded); the dip-localized form is what the evidence sustains.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law/]]: Lead: the imported reciprocal-sum FLOOR forces a finite even
 bank, convergent anchor-ledger and carry-mass series, and L325's
 odd-clock word laws on every divergent positive orbit, and
@@ -86,7 +94,12 @@ old divergent-ledger CARRY corner is orbit-dead; a greedy band
 family with threshold at exactly c = 1 shows the surviving
 convergent-ledger corner abuts the sieve with no margin, its
 near-critical member witnessed at c = 2. The finite bank makes
-L579(vi)'s telescope error an orbit constant. Tier 0.
+L579(vi)'s telescope error an orbit constant. At the mantissa
+layer the witness word's forced growth is exactly quadratic and
+consistent, its computable seed floor puts any realization above
+2^16297, the endpoint-coset route closes at every finite index by
+an exact identity, and no eventually periodic word survives.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),
