@@ -5,7 +5,7 @@ desc: |
   all-(n0, r) chain-existence clause (open) and the F-b finite-U
   extension remark (dormant, unclaimed).
 created: 2026-07-24T02:38:12Z
-updated: 2026-07-29T23:41:16Z
+updated: 2026-07-30T02:02:37Z
 ---
 
 # wall/wallb/d2_d3/L247_shallow_chain_kill/doors
@@ -19,15 +19,13 @@ odd-leading-coefficient linear forms the same ledger is expected to run
 read). Unclaimed; formalize only if something downstream needs it.
 
 [[wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index|margin_events/]]: The F-a fence: the all-(n0, r) chain-existence clause rests on
-the landing analysis except within an exact window of a
-deep/shallow dichotomy boundary ("margin events"). The window
-obeys the unconditional envelope rho <= R_j/(1 - R_j) with
-R_j = 4^l((3/2)^j - 1)/(4^l head - ((3/2)^j - 1)), so any event
-forces an orbit point within 6*head^(-log_3 2) of the cut 3/2;
-no gap-word cap is needed (the conjectured universal cap is
-refuted). Closing the gap means either proving margin events
-cannot block all of l in {0, 1, 2} on every z-ladder rung, or
-exhibiting one.
+the landing analysis except at margin events. Every event needs
+drift |eta| > 1 and in-window-ness is the word condition
+j + S_j <= beta_j + 2l - 2; the family (3^(t+3)+5)/16 gives
+in-window l = 2 events at every scale, so floor-guarded
+avoidance is dead; no m = -1 event is ever l=1-in-window. Bar:
+prove blocking impossible on every z-ladder rung or exhibit it;
+the remaining sub-obligation is in-window l = 1, |m| >= 5.
 
 ***
 
