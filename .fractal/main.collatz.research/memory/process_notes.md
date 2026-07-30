@@ -261,7 +261,11 @@ from root in the countersign radio, sent at 5.5 COMMIT).
   read `[]` (the `--blind` init held; nothing to unsubscribe). Verdicts
   expected by radio at prio 6 to this node AND the root. 5.6 owes: the
   50%/75% cap judgments as they come due, and the retire sign-off at
-  delivery.
+  delivery. **5.6 PREPARE observation:** active at $2.36/$150, seed
+  commit `0aef139e` alone on its branch (scaffolding only — not merged;
+  mid-iteration, nothing to judge yet), pin holds; on track.
+- `bt_d1_d3_cell` and `verify_d1d3_thmr`: completed, fully merged, no
+  new commits at 5.6 PREPARE — steady state, no action owed.
 
 ## Session-death ledger (5.5, two events — operator-visible)
 
