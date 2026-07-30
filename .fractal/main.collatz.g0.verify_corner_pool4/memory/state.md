@@ -4,26 +4,24 @@ desc: Current docket verdict and the next dependency-ordered verification lot.
 tags: [verification, state]
 sources: []
 created: 2026-07-30T13:52:13Z
-updated: 2026-07-30T15:32:39Z
+updated: 2026-07-30T16:45:30Z
 ---
 
 # state
 
-Lot L574 is filed pre-adjudication as **refuted-as-stated**.  The repaired
-displayed-rational floor, exact Theorem-G threshold 139, depth-one
-unit-interval theorem, 10,395-pair depth-two census, and Corollary G2
-conditional on its exact tail inequality survived independent derivations.
-The census is 9,654 LIVE-TESTED, 741 NONLIVE-TESTED, and zero undecided; the
-unique least-distance base is `(5,119)`.
+Lot L618 is filed pre-adjudication as **refuted-as-stated** on one exact
+reproducibility surface.  Its self-containment repair survives: every L337
+mention is lineage or repair history rather than warrant, `depends_on` is
+exactly `[L372, L375]`, the adjacent Wronskian and cross-conductor divisor law
+are proved locally, and the verdict-time dependency read is clean.  A fifth
+exact route also reproduces all four mathematical clauses, the sole cross-level exception
+`(r,j,g)=(4,11,23)`, and bit counts `16,609,676` versus `16,785,897`.
 
-Three whole-row surfaces fail.  First, the depth-two “uniform sufficient
-staircase” budgets 89 post-base terms but omits the required `J=91` fence.  An
-exact positive-letter witness with `J=1,335,003`, `s_1=5`, `s_2=119`, and
-`s_m=P_m` thereafter meets every displayed threshold while its scaled tail is
-greater than `1/2`, so the staircase does not imply the corollary's exact tail
-hypothesis.  Second, frozen reproducibility notes advertise “both signs” for a
-positive-Delta-only 2,014,585-word sweep and 34 printed PASS rows where the
-fresh run prints 44.  Third, part (e) consumes L575, which remains tier 0 and
-did not pass lot 1 under the batch-internal reading.
+Frozen `_proof.md:24–28` nevertheless claims three independent
+implementations.  The complete claim tree preserves only two programs that
+audit all four clauses; its third Python program explicitly belongs to the
+open size-law lead and lacks the rho, transfer-determinant, and matching
+carriers.  The frozen pool-3 report independently calls the same sentence
+unsupported.  Author evidence itself reproduces exactly with 16 PASS rows.
 
-The next dependency-ordered lot is L618.
+The next dependency-ordered lot is L619.

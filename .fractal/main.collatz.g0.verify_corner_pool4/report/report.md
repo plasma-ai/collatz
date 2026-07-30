@@ -30,6 +30,18 @@ consumes the tier-0, batch-failed L575.
 The exact staircase witness has \(J=1,335,003\), \(s_1=5\),
 \(s_2=119\), and \(s_m=P_m\) thereafter.  No tier motion is asserted.
 
+**Pre-adjudication lot-4 verdict: refuted-as-stated.** The self-containment
+repair is exact: all eleven L337 mentions are lineage or repair history, never
+warrant; the adjacent Wronskian and cross-conductor divisor law are proved
+locally; and part (e) now consumes only clean L372 and L375.  All four
+mathematical clauses and both advertised bit counts survived a fifth exact
+route.  The frozen proof dossier nevertheless
+claims three independent implementations where the complete claim tree
+preserves only two programs that audit all four clauses; its third Python
+program is explicitly an unrelated open size-law lead.  This unsupported
+reproducibility sentence at `_proof.md:24–28` is the sole verdict-bearing
+finding.  No tier motion is asserted.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
@@ -79,6 +91,29 @@ The exact staircase witness has \(J=1,335,003\), \(s_1=5\),
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/statement_surface_attack.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_proof.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/report.json`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/python_version.txt`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/README.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/main.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/SHA256SUMS.txt`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/pairs.tsv`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/probe.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/result.json`
+  - `math/g0_cycles/L372_area1_shell/_index.md`
+  - `math/g0_cycles/L372_area1_shell/_proof.md`
+  - `math/g0_cycles/L375_c1_kernel/_index.md`
+  - `math/g0_cycles/L375_c1_kernel/_proof.md`
   - `math/lemmas.md`
   - `wiki/nodes/verify.md`
 - Preserved verifier code:
@@ -96,7 +131,13 @@ The exact staircase witness has \(J=1,335,003\), \(s_1=5\),
   `harness/lot3_l574/surface_attack.py`,
   `harness/lot3_l574/staircase_attack.py`, and
   `harness/lot3_l574/dependency_attack.py`; rerun instructions are in
-  `harness/lot3_l574/README.md`.
+  `harness/lot3_l574/README.md`; and
+  `harness/lot4_l618/common.py`,
+  `harness/lot4_l618/mathematical_attack.py`,
+  `harness/lot4_l618/surface_attack.py`,
+  `harness/lot4_l618/author_reproduce.py`, and
+  `harness/lot4_l618/dependency_check.py`; rerun instructions are in
+  `harness/lot4_l618/README.md`.
 
 ## Independence
 
@@ -167,6 +208,21 @@ All facts below were read from command output.
    inbox metadata both printed `[]`; no message body was opened and no inbox
    arrival UUID exists.  The predecessor scratch surface was archived and
    never adopted.
+9. **Lot-4 continuation checks.** At EXECUTE opening, HEAD was
+   `0f25dc1f5da03f5131b296e7eb83a70cb3764dc1`, `MERGE_HEAD` was absent,
+   `git rev-list --count --merges main.collatz.g0..HEAD` printed `0`, and the
+   merge base again printed
+   `75ea091a412e9ef7a95d7db48bf0936c161fa989`.  The only status row was the
+   current untracked 49.4 plan.  A fresh 117-file selective archive of the
+   complete L618, L337, L372, and L375 trees plus the frozen ledger and verify
+   charter had SHA-256
+   `b2f264daceff5dc3ff74396f0b402f3e263c39301390fdaa44289282e1483143`;
+   every extracted file hash was printed and read from the isolation artifact.
+   The subscription table printed `[]` at the mandatory first-PLAN self-check
+   and again at EXECUTE; no subscription was created.  Inbox metadata printed
+   `0 unread (0 total; --all shows everything)` and `[]`; no body was opened,
+   no KILL/STOP directive arrived, and there is no arrival UUID to record.
+   The predecessor scratch surface was archived and never adopted.
 
 ## Lot 1 — L575
 
@@ -1113,27 +1169,344 @@ reproducibility findings, forces the whole-row verdict
 
 ## Lot 4 — L618
 
-**NOT YET VERIFIED — pending.**
-
 ### (a) Restatement
 
-Pending.
+For a word \(w=(e_0,\ldots,e_{k-1})\), let
+\[
+ E_i=\sum_{h<i}e_h,\qquad
+ \rho(w)=\sum_{i<k}3^{k-1-i}2^{E_i},\qquad
+ D(w)=2^{E_k}-3^k.
+\]
+Let \(p_j/q_j\) be the convergents of \(\log_2 3\), and let
+\[
+ s_0=(1),\qquad s_1=(2),\qquad
+ s_j=s_{j-1}^{a_j}s_{j-2}.
+\]
+Write \(\rho_j=\rho(s_j)\), \(D_j=2^{p_j}-3^{q_j}\), and
+\[
+ H_n=\sum_{t=0}^{a_n-1}
+ 3^{(a_n-1-t)q_{n-1}}2^{tp_{n-1}},\qquad
+ A_n=3^{q_{n-2}}H_n,\qquad B_n=2^{a_np_{n-1}}.
+\]
+For \(0\le r<j\), define
+\[
+ K_{r,r}=0,\qquad K_{r,r+1}=1,\qquad
+ K_{r,n}=A_nK_{r,n-1}+B_nK_{r,n-2}.
+\]
+
+L618 asserts four clauses:
+
+1. the all-depth transfer determinant
+   \[
+   \rho_jD_r-\rho_rD_j
+   =(-1)^{r+1}2^{p_{r+1}+p_r-2}K_{r,j};
+   \]
+2. \(K_{r,j}\) is the weighted matching sum of the path
+   \(\{r+2,\ldots,j\}\), with edge weight \(B_n\) and unmatched-vertex
+   weight \(A_n\), and expanding all \(H_n\) gives distinct
+   \(2,3\)-monomials, each with coefficient one;
+3. the exact gcd identity
+   \[
+   \gcd(K_{r,j},D_j)=\gcd(D_r,D_j),
+   \]
+   whose only nontrivial cross-level instance through \(j=16\) is
+   \((r,j,g)=(4,11,23)\); and
+4. at depth three,
+   \[
+   K_{j-3,j}
+   =3^{q_{j-2}+q_{j-3}}H_jH_{j-1}
+     +2^{a_jp_{j-1}},
+   \]
+   an odd integer prime to \(3\).
+
+It expressly does **not** assert an Archimedean smallness bound: at
+\((r,j)=(11,14)\), the two stated bit lengths are \(16,609,676\) for
+\(K_{11,14}\) and \(16,785,897\) for \(\lvert D_{14}\rvert\).
+
+**Verdict: refuted-as-stated.** The four mathematical clauses, the
+not-claimed fence, the self-containment repair, and part (e) survived.  Frozen
+`math/g0_cycles/L618_depth_m_collapse_identity/_proof.md:24–28` nevertheless
+claims three independent implementations.  The complete frozen claim tree
+preserves only two programs that audit all four clauses.  Under the report
+contract’s rule that harness-coverage statements are claim surfaces, this
+unsupported reproducibility sentence refutes the dossier as stated.
 
 ### (b) Audit-checklist verdicts
 
-Pending.
+- **“Almost all” quietly upgraded to “all”: survived.** Clauses (i)–(iv)
+  follow from finite recurrences and algebraic induction for each quantified
+  pair \(0\le r<j\); no density statement supplies the universal quantifier.
+- **Induction presupposing termination: not applicable.** The inductions are
+  on the finite ladder index or finite path length.  No Collatz trajectory is
+  assumed to terminate.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing identity is in exact integers or a formal monomial sum.
+- **Circular use of a Collatz-equivalent statement: survived.** The proof uses
+  concatenation identities, continued-fraction words, and the declared C1
+  coprimality theorem.  It assumes neither Collatz convergence nor the absence
+  of nontrivial cycles.
+- **Exceptional sets dropped from a density argument: survived.** There is no
+  density argument, and the exceptional cross-level gcd
+  \((4,11,23)\) is displayed rather than discarded.
+- **2-adic conjugacy misuse: not applicable.** The determinant is computed
+  directly for the exact integer numerator \(\rho\) and odd conductor \(D\);
+  no shift-space orbit is transported to the positive integers.
+- **Finite verification cited beyond base-case coverage: survived
+  mathematically.** The author checks 91 determinant pairs through \(j=13\)
+  and explicit matchings only at depth at most six; the universal warrant is
+  the in-dossier recurrence proof.  The fifth route extends finite stress
+  tests but is not used to infer the all-\(j\) theorem.
+- **Relaxed or averaged convergence substituted for the orbit: not
+  applicable.** No limit or dynamical convergence statement occurs.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system extension or model-class analogy is used.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** \(A_n,B_n\) retain their \(n\)-dependence, and the determinant,
+  matching, and support-disjointness inductions are uniform in \(r,j\).
+- **Consequence sentences are claim surfaces: survived mathematically.** The
+  universal-coprimality reading is explicitly rejected at
+  \((4,11,23)\); the depth-three parity statement follows termwise; and both
+  not-claimed bit lengths reproduce exactly.  The separate implementation-count
+  sentence fails under the reproducibility item below.
+- **Sequence quantifiers carry inventory bounds: survived.** The inventory is
+  exactly the standard continued-fraction ladder and all finite pairs
+  \(0\le r<j\).  No assertion about arbitrary parity words is introduced.
+- **Reproducibility notes are claims: refuted.** A complete frozen
+  `git ls-tree` inventory has three Python programs under the L618 tree:
+  the author evidence, the pool-3 verifier, and the open size-law lead’s
+  `probe.py`.  Only the first two implement all four L618 clauses.  The lead
+  identifies its target as the size-law addendum and has no \(\rho\),
+  transfer-determinant, or matching implementation.  Thus the proof’s
+  “three independent implementations” sentence at `_proof.md:24–28` has no
+  third preserved carrier.  This is not inferred merely from silence:
+  frozen `evidence/verify/report.md:1018–1026` independently records the same
+  sentence as unsupported.
+- **Verdict words spelled in full: survived.** This report says
+  `refuted-as-stated`; it does not use an ambiguous abbreviation.
+- **Certified-bracket functions fail loudly: survived.** The independent
+  continued-fraction leg encloses \(\log 2\) and \(\log 3\) with 260 exact
+  rational atanh terms and an explicit geometric tail.  It raises if an
+  extracted digit straddles an integer; no iteration-cap artifact is returned
+  as a certificate.
+- **A harness leg with no failing input is decoration: survived.** Fifteen
+  planted controls flipped: seven mathematical mutations, three
+  statement/dependency-surface mutations, two author-reproduction mutations,
+  and three live-dependency mutations.
+
+The neighboring merged-orbit deduplication discipline is inapplicable.  The
+evidence-tests-its-own-clauses discipline exposed the unsupported
+implementation count; independently, each of the four mathematical clauses
+has a verdict-flipping preserved leg.
 
 ### (c) Weakest steps re-derived
 
-Pending.
+1. **Local adjacent Wronskian and transfer.**  Block separation gives, for
+   either \(G=\rho\) or \(G=D\),
+   \[
+   G(uv)=3^{|v|}G(u)+2^{E(u)}G(v).
+   \]
+   Applying this repeatedly to
+   \(s_n=s_{n-1}^{a_n}s_{n-2}\) yields
+   \(G_n=A_nG_{n-1}+B_nG_{n-2}\).  Put
+   \(v_n=(\rho_n,D_n)\) and
+   \(W_n=\det(v_n,v_{n-1})\).  Bilinearity, without division, gives
+   \[
+   W_n
+   =\det(A_nv_{n-1}+B_nv_{n-2},v_{n-1})
+   =-B_nW_{n-1}.
+   \]
+   Since \(v_0=(1,-1)\), \(v_1=(1,1)\), one has \(W_1=-2\).
+   Moreover
+   \[
+   \sum_{h=2}^n a_hp_{h-1}
+   =\sum_{h=2}^n(p_h-p_{h-2})
+   =p_n+p_{n-1}-p_1-p_0.
+   \]
+   Thus
+   \(W_n=(-1)^n2^{p_n+p_{n-1}-2}\).
+   Iterating the same vector recurrence from
+   \((v_{r+1},v_r)\), the coefficient of \(v_{r+1}\) is precisely
+   \(K_{r,j}\); taking the determinant with \(v_r\) proves clause (i).
+   This verifies that frozen proof section 1 contains an actual proof of the
+   formerly imported L337(N2) formula.
+
+2. **Matching sum and coefficient-one injection.**  At the last path vertex
+   \(n\), either leave it unmatched, contributing \(A_nP_{n-1}\), or use the
+   edge \((n-1,n)\), contributing \(B_nP_{n-2}\).  With initial values
+   \(0,1\), the matching sum therefore obeys exactly the \(K\)-recurrence.
+   For coefficient uniqueness, induct on \(n\) and track only the exponent of
+   \(3\).  The \(B_nP_{n-2}\) branch stays in
+   \([0,q_{n-2}-1]\).  The \(a_n\) monomials of \(A_n\) translate the
+   distinct support of \(P_{n-1}\) into the disjoint blocks
+   \[
+   [q_{n-2}+kq_{n-1},\,
+     q_{n-2}+(k+1)q_{n-1}-1],
+   \qquad 0\le k<a_n.
+   \]
+   Their union ends at \(q_n-1\), because
+   \(q_n=a_nq_{n-1}+q_{n-2}\), and starts strictly above the \(B_n\)
+   branch.  Hence no two expanded terms have the same \(3\)-exponent, so no
+   monomials collide and every collected coefficient is one.  This closes the
+   injectivity step compressed into one sentence in the frozen proof.
+
+3. **Gcd law, cross-conductor divisor law, and depth three.**  The conductor
+   \(D_j\) is odd, so the power of two in clause (i) is a unit modulo \(D_j\).
+   L375(i), at its own frozen proof site, gives
+   \(\gcd(\rho_j,D_j)=1\) for the relevant Christoffel rotation.  Therefore
+   \[
+   \gcd(K_{r,j},D_j)
+   =\gcd(\rho_jD_r-\rho_rD_j,D_j)
+   =\gcd(\rho_jD_r,D_j)
+   =\gcd(D_r,D_j).
+   \]
+   Independently, if \(g\mid D_i,D_j\) and
+   \(d=|p_iq_j-p_jq_i|\), then \(g\) is odd and \(3\nmid g\).
+   Raising
+   \(2^{p_i}\equiv3^{q_i}\) and
+   \(2^{p_j}\equiv3^{q_j}\pmod g\) to the two cross-powers and cancelling
+   the units \(2\) and \(3\) gives
+   \(2^d\equiv3^d\equiv1\pmod g\).  Hence
+   \[
+   \gcd(D_i,D_j)\mid\gcd(2^d-1,3^d-1),
+   \]
+   exactly as frozen section 4 states.  Only the finite uniqueness sentence
+   through \(j=16\) is then read from L372(iii).  Finally,
+   \(K_{j-3,j}=A_jA_{j-1}+B_j\).  Each \(H_n\) is odd, so the first
+   summand is odd and divisible by \(3\), while \(B_j\) is even and a unit
+   modulo \(3\); their sum is odd and prime to \(3\).
 
 ### (d) Strongest attack and outcome
 
-Pending.
+The fifth mathematical route is structurally disjoint from both frozen
+programs.  It derives the 17 continued-fraction digits from an exact rational
+log enclosure, evaluates \(\rho\) right-to-left, builds \(K\) by products of
+\(2\times2\) transfer matrices, enumerates matchings by combinations of
+nonadjacent edges, and computes cross-conductor gcds by modular powers plus the
+separately re-derived divisor bound.  It imports no author or pool-3 verifier
+module.  The bounded real run printed:
+
+```text
+PASS  Leg B transfer-matrix determinant identity at all 91 pairs
+PASS  Leg C expanded 2-3 monomials have collected coefficient one
+PASS  Leg D cross-conductor census covers all 136 pairs through j=16
+PASS  Leg D sole nontrivial conductor gcd is (4,11)=23
+PASS  Leg E j=14 NOT-claimed fence has the exact two bit counts
+L618 MATHEMATICAL ATTACK: ALL REAL LEGS PASS
+```
+
+The largest full expansion, \((r,j)=(0,10)\), contained 18,641 distinct
+coefficient-one monomials.  The output summary records 91 determinant pairs,
+55 matching pairs through \(j=10\), and 136 conductor pairs through \(j=16\).
+All depth-three cases through \(j=13\) passed.
+
+The strongest whole-dossier attack **succeeded** on a nonmathematical claim
+surface.  The complete frozen program inventory is
+
+```text
+evidence/main.py
+evidence/verify/main.py
+leads/size_law_addendum_package/evidence/size_law_135/probe.py
+```
+
+The first two audit clauses (i)–(iv).  The third explicitly audits an open
+size law and lacks the carriers needed for clauses (i) and (ii).  Consequently
+the count “three independent implementations” at frozen `_proof.md:24–28`
+cannot be reproduced.  The surface run printed
+`L618 SURFACE ATTACK: EXACT PROVENANCE WITNESS EXHIBITED`.
+
+The exact self-containment attack failed to find a second refutation.  It
+inventoried all eleven L337 mentions, found every one in an explicit
+lineage or repair-history context, confirmed `depends_on: [L372, L375]`, and found the
+Wronskian, divisor law, and W2S specialization proved locally.  A planted
+load-bearing L337 import and a planted L337 dependency both flipped this
+predicate.
+
+The frozen author evidence was extracted afresh and rerun.  It returned zero,
+printed exactly 16 PASS rows and `ALL 16 CHECKS PASSED`, and regenerated
+byte-identical outputs:
+
+```text
+report.json        d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029
+python_version.txt 40411dc2c2726b4c7024d38318dd8df45c528b49491efb45939dd4a829847d94
+```
+
+The executed commands, with all outputs under the node’s scratch tree, were:
+
+```sh
+L618_PY="$PWD/.fractal/main.collatz.g0.verify_corner_pool4/tmp/venv/bin/python3"
+
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/mathematical_attack.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/math_real_05
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/mathematical_attack.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/math_controls \
+  --controls
+
+timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/surface_attack.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/surface_real_04
+timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/surface_attack.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/surface_controls_04 \
+  --controls
+
+timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/author_reproduce.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/author_real_01
+timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/author_reproduce.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/author_controls_01 \
+  --controls
+
+timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/dependency_check.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/dependency_real_01
+timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/dependency_check.py \
+  --repo-root . --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot4/dependency_controls_01 \
+  --controls
+```
+
+The control runs printed seven, three, two, and three `CONTROL FLIPPED` rows,
+respectively.  Full rerun notes are preserved in
+`.fractal/main.collatz.g0.verify_corner_pool4/harness/lot4_l618/README.md`.
 
 ### (e) Dependency check
 
-Pending.
+The sole sanctioned live-parent content read was
+`git show main.collatz.g0:math/lemmas.md`.  At the read, parent branch
+`main.collatz.g0` resolved to
+`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
+`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+
+| Row | Actual use in L618 | Live standing | Stale |
+| --- | --- | ---: | --- |
+| L372 | standard-ladder definitions and clause (iii)’s unique nontrivial cross-level gcd through \(j=16\) | proved, tier 1 | absent |
+| L375 | word/\(\rho\)/\(D\) definitions and \(\gcd(\rho_j,D_j)=1\) for every Christoffel rotation | proved, tier 2 | absent |
+| L337 | prior-occurrence lineage only; recurrence, Wronskian, and divisor law are proved inside L618 | proved, tier 0 | absent |
+| L576 | identification of the locally derived depth-two specialization as W2S | open | absent |
+
+Frozen L372’s own statement at `_index.md:47–49` and proof at
+`_proof.md:294–304` state exactly the through-\(j=16\) Theorem-CG sentence;
+no stronger L372 conclusion is consumed.  Frozen L375’s own statement at
+`_index.md:20–24` and proof at `_proof.md:169–196` supply precisely C1 and
+rotation transport.  The declared list is exactly
+`depends_on: [L372, L375]`.  L337 and L576 are not premises, and L618
+consumes none of same-batch lots 1–3.
+
+The real dependency harness printed
+`L618 DEPENDENCY CHECK: PART (e) CLEAN`.  Controls lowering L372 to tier 0,
+opening L375, and marking L372 stale each flipped.  Thus part (e) passes; it
+does not cure the independent reproducibility-surface refutation in part (d).
 
 ## Lot 5 — L619
 

@@ -182,3 +182,70 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+***
+
+**Model: Claude Fable 5 (claude-fable-5).** 2026-07-30T17:06:02Z — 49.4 —
+Central product: the lot-4 (L618) section of `report/report.md`
+(pre-adjudication verdict `refuted-as-stated` on exactly one surface: the
+frozen `_proof.md:24–28` provenance sentence claiming three independent
+implementations and a fourth distinct check, where the complete frozen
+claim tree preserves only two programs auditing all four clauses — with
+the four mathematical clauses, the NOT-claimed j = 14 fence, the
+self-containment repair, and part (e) all separately recorded as
+survived) plus the preserved four-program harness `harness/lot4_l618/`.
+Verdict: **SURVIVED** — not refuted by this pass. Reasons, each
+re-derived fresh in `tmp/audit/lot4/`: (1) contract completeness checked
+clause-by-clause against frozen `wiki/nodes/verify.md` — header inventory
+extended with all 24 lot-4 paths, independence item 9 carrying the 49.4
+continuation checks, exactly one (a)–(e), all sixteen checklist items
+filed as verdicts with names matching the frozen canon, verdict words
+spelled in full, lots 5–6 explicitly pending; (2) all four verdict legs
+re-run fresh at their stated bounded commands — `mathematical_attack.py`
+printed `ALL REAL LEGS PASS` (91 determinant pairs, 55 matching pairs,
+136 conductor pairs, sole exception (4,11,23), 18,641 coefficient-one
+monomials at (0,10), both j = 14 bit counts), `surface_attack.py`
+printed `EXACT PROVENANCE WITNESS EXHIBITED` at `_proof.md:24-28`,
+`author_reproduce.py` printed exactly 16 PASS rows with byte-identical
+digests d921fb8a…/40411dc2…, `dependency_check.py` printed
+`PART (e) CLEAN` at parent tip 88a79669… and ledger SHA-256
+94858031974c82a4cafe…; all fifteen planted controls (7+3+2+3) printed
+`CONTROL FLIPPED` — no decorative leg; (3) the verdict witness read
+verbatim in the pin's bytes by my own `git show` — the
+three-independent-implementations sentence at `_proof.md:24–28`, the pool-3 corroboration
+at `evidence/verify/report.md:1018–1026` ("unsupported provenance
+claim"), and my own `git ls-tree` inventory of exactly three Python
+programs with `probe.py` a size-law lead lacking the rho/transfer
+carriers; the refutation is contract-compelled by frozen
+`verify.md:292–295` (reproducibility/harness-coverage notes are
+auditable claims); (4) hand re-derivations in an independent python
+stanza (`tmp/audit/lot4/hand_rederive2.py`, `hand_rederive3.py`) matched
+the report to the last digit — the CF digits certified by my own
+convergent-sandwich test through j = 16, W_1 = −2 from raw words,
+clause (i) exact at all 91 pairs with sign and 2-power, brute-force
+matchings through j = 9, the 31-monomial coefficient-one expansion at
+(0,6), the gcd law through j = 13 with sole nontrivial instance
+(4,11,23), the divisor law at d = 1551 with 2^d ≡ 3^d ≡ 1 (mod 23),
+clause (iv) at j = 3..13, and the exact fence bit counts
+16,609,676 / 16,785,897; (5) the self-containment surface confirmed by
+my own frozen-byte greps and reads — all 11 L337 mentions
+lineage/repair-history, `depends_on: [L372, L375]` in the frozen
+frontmatter, section 1 proving the recurrence and Wronskian locally,
+section 4 proving the divisor law with only the through-j=16 uniqueness
+read from tier-1 L372(iii); (6) the diff surface is the node dir +
+memory alone — lots 1–3 verdict bodies untouched, the only out-of-lot-4
+report edits are the summary paragraph, the header/preserved-code
+inventories, and independence item 9; `memory/state.md` names the lot-4
+verdict and L619 next. No tracked-file label correction needed: the
+refuted sentence lives in the FROZEN artifact (judged, not repaired),
+and the report's verdict text states exactly what the evidence supports.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+empty-input hash — every 49.4 write lives under the node tree or memory,
+so the corpus surface outside them is untouched), produced by:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
