@@ -4,7 +4,7 @@ desc: Current frozen-artifact isolation record, subscription state, and sealed-i
 tags: []
 sources: []
 created: 2026-07-30T03:20:07Z
-updated: 2026-07-30T03:48:09Z
+updated: 2026-07-30T04:32:00Z
 ---
 
 # isolation
@@ -25,10 +25,13 @@ updated: 2026-07-30T03:48:09Z
   authorized commit; there are no changes outside the node scope.
 - `.git/MERGE_HEAD` is absent.
 - `git log --merges main.collatz.g1..HEAD` prints no merge commit.
-- `git merge-base HEAD main.collatz.g1` and `git rev-parse HEAD` both print
-  the frozen pin.
-- The pin resolves as a commit. Its archive lists the exact L591 `_index.md`
-  and evidence tree.
+- `git merge-base HEAD main.collatz.g1` prints the frozen pin.
+  `git rev-parse HEAD` prints
+  `2b11cc20e585c084cf812c1844a163b406e7e256`, the vehicle's prior committed
+  L591 filing; no parent integration entered it.
+- The pin resolves as a commit. Its archive lists the exact L592
+  `_index.md`, `_proof.md`, and two evidence legs, plus the exact L593
+  `_index.md` and evidence tree.
 - `fractal radio subs --json` prints `[]`. No subscription has been created.
 - The inbox remains sealed. Its only observed unread arrival is UUID
   `89CBF5E6`, from `main.collatz.g1`, priority 6, subject
@@ -37,7 +40,8 @@ updated: 2026-07-30T03:48:09Z
   reading. Their 3/3 `OK` output is preserved at
   `../harness/logs/L591_source_authentication.txt`.
 
-The complete filing-time command output is preserved at
-`../harness/logs/L591_independence_filing.txt`.
+The complete current filing-time output is preserved at
+`../harness/logs/L592_L593_independence_filing.txt`; the preceding L591
+filing output remains beside it.
 
 ***
