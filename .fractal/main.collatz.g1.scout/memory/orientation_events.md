@@ -16,6 +16,25 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.5 — gate battery emits untracked evidence outputs on foreign ground; fractal commit sweeps them (1st occurrence; pre-commit check adopted)
+
+The 20.5 COMMIT's gate run (`scripts/test.sh` verify legs) generated
+seven NEW untracked `evidence/output/` files on other fronts' ground
+(g0/L573: base_floors.tsv + a 337k-line classes.tsv + probe.txt;
+g2/L528: four results/summary JSONs), and `fractal commit` staged and
+committed them with the iteration (9c5057b2) — its scope check did not
+distinguish pen from scope. Handled: follow-up commit a40dfbf9 removed
+the seven (regenerable byproducts; committed outputs carry zero
+evidentiary weight; the owners never committed them); the three
+2-line timestamp refreshes on already-TRACKED outputs (L610, L528
+ess_rider/even_carry) were left as normal battery churn. Rule adopted
+for every future COMMIT: after the gate run and BEFORE `fractal
+commit`, diff `git status --short` for new untracked files outside
+this node's pen (L527/L428 leads+routes and `.fractal/` node files)
+and delete them; radioed to the parent as canon-revision evidence
+(either the battery should clean up after its verify legs, or the
+owners should commit/ignore their canonical outputs).
+
 ## 20.5 — SYNC seat carried SYNC + PLAN + SURVEY fan-out + weave in one turn (2nd occurrence of the collapsed shape; deliberate, disclosed)
 
 The 20.5 first attached turn (continue-mode session, seated at 01-SYNC)
