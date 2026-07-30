@@ -123,3 +123,21 @@ Spawn ledger: 2 × $250 leaves (families 3/4) priced at PLAN §5, spawns
 execute at MANAGE this iteration. Steward-2 completed at $37.42 of $150
 (4× under cap, in line with steward #1's $39.98/$250 — verify-steward
 pricing at $100–150 is calibrated; keep it).
+
+## 5.7 (recorded at MANAGE, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.6 | ~$0.45 | on target |
+| PLAN | ~$7 | ~$5.8 | recon + sweep + survey; fine |
+| ATTACK | $20 ± 8 | $24.66 (step row) | upper band incl. soft-cap overshoot, as priced; delivered beyond the pose (the L580 ESS fragment) |
+| CONVERGE + RESOLVE | $45 ± 15 | ~$149 by budget delta | 3.3x the midpoint CARRYING the problem: CONVERGE walked all eight inherited verdicts AND authored the iteration's lead result (the two-completion pinch, two drivers, 11.5M-pair crosscheck); RESOLVE verified it at full depth and staged three filing trees with every repair applied. Depth, not padding — but the band was mispriced for an adjudication docket with live attack license: price $90 ± 40 for that shape |
+| REVIEW | $22 ± 8 | ~$36.8 | audit + filing + five staged-surface lint repairs + all evidence legs re-run from tracked homes + full battery |
+| MANAGE | $6 ± 3 | ~$11 projected | census + door-provenance forensics + steering radio |
+| COMMIT | $2.5 | pending | outbox + 2 drafted radios |
+| **Envelope** | **~$105 (85–135)** | **~$230 projected** | 1.7x the band top, all depth (two new candidate proofs + full verification + heavy filing). Planning number for a maturation pose that hands the chain an adjudication market: ~$180 (140–230) |
+
+Spawn ledger: none fired (as planned). complexity_equivalents closed at
+$55.68/$250 (4.5x under cap — leaf pricing at $250 remains comfortable);
+mc_universality_gap at $87.38/$250 mid-flight.

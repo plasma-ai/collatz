@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T03:04:53Z
+updated: 2026-07-30T05:25:41Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -82,8 +82,9 @@ class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
 mantissa is exactly the least representative of 3^(−d) mod 2^g —
 deep tame gaps ARE small-representative events at 2-power
 conductors. Fence: the fitted polylog zero-run coefficient 2 is
-FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
-without a theorem-level p-adic source.
+FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
+Theorem 3 gives a certified per-prefix cap but retains log(m),
+hence no offset-uniform polylog law.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the

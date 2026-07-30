@@ -48,3 +48,47 @@ the full-interface clauses (sign purity, itinerary injectivity, tail-class
 completeness) at all.  L586 remains tier 0 until the whole full-line
 statement, including sharpness and scope, survives its own charged pass and
 the commissioning parent countersigns.
+
+## Full-statement steward-2 disposition
+
+The charged fresh-context vehicle `verify_capacity_l586` audited the frozen
+L586 bytes at commit `a5b4ddfd544f175e325795dcfcf16897d5141646`.
+Its report is
+`.fractal/main.collatz.research.verify_capacity_l586/memory/report.md`.
+The isolation record names all four required facts: no merge and no project
+modification in the verifier worktree; invariant merge-base
+`c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42`; resolving frozen pin; and
+fresh `git archive` extraction with SHA-256 inventory.  The vehicle had no
+radio subscription and spawned no descendants.
+
+Candidate verdicts adopted from those bytes:
+
+| L586 surface | Candidate verdict |
+|---|---|
+| clause (i), realized tail classes and periodic reconstruction | refutation-failed |
+| clause (ii), signs and marks | refutation-failed |
+| clause (iii), edge/germ reconstruction and scope | refutation-failed |
+| clause (iv), negation and sharp global orientation | refutation-failed |
+| clause (v), fixed-sign constancy | refutation-failed |
+| whole L586 statement | refutation-failed |
+
+The symbolic proof survived.  The report did find two evidence-contract
+defects: the finite component leg checked an equal suffix only after a merge
+and therefore overstated its negative tail-equivalence coverage, and its
+fifth mutation was a hard-coded false assertion.  The cyclic leg's
+endpoint-plus-one mutation was algebraically automatic.  These do not
+refute the statement, but they block treating the old harness language as
+promotion evidence.
+
+The filing-time evidence repair makes tail equivalence an exact
+eventual-periodic cycle-word key and checks both directions on every bounded
+resolved pair; its mutation coarsens that implemented key and discovers a
+failing pair.  The cyclic repair checks each affine germ at a second point
+of the same residue class and rejects a reciprocal-slope mutation that was
+forced to interpolate the original endpoint.  Both normal and optimized
+drivers pass from the staged bytes.
+
+The walling-hold gate “steward-2 survived on the full L586 statement” is
+satisfied by this candidate disposition.  This record makes no tier move:
+root countersign and the booked g0 sharpness call remain outstanding, and
+L586 stays tier 0 until the authorized chain acts.
