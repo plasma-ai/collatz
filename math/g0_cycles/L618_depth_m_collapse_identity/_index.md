@@ -4,9 +4,10 @@ desc: |
   L618 (depth-m collapse identity package): the exact transfer
   determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
   K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
-  with initial data (0,1) on L337(N1)'s shared recurrence — the
-  depth-m generalization of L337(N2)'s adjacent Wronskian, with W2S
-  the m = 2 instance; the matching-sum S-unit form of K; the gcd law
+  with initial data (0,1) on the shared recurrence proved in the
+  dossier — the depth-m generalization of the adjacent Wronskian
+  proved there (prior occurrences: L337(N1)/(N2)), with W2S the
+  m = 2 instance; the matching-sum S-unit form of K; the gcd law
   gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
   EXACTLY cross-conductor coprimality, never new information); the
   depth-3 closed form, odd and prime to 3. No Archimedean bound on
@@ -16,15 +17,17 @@ sources: []
 id: L618
 statement: |
   Words, rho(w), and D(w) = 2^{E(w)} - 3^{|w|} as on L375; standard
-  ladder s_j and convergents p_j/q_j of log2 3 as on L337, with
-  rho_j = rho(s_j), D_j = D(s_j), and L337(N1)'s continuant
-  coefficients A_n = c_n = 3^{q_{n-2}} H_n (H_n = sum_{t<a_n}
-  3^{(a_n-1-t) q_{n-1}} 2^{t p_{n-1}}), B_n = d_n = 2^{a_n p_{n-1}}.
+  ladder s_j and convergents p_j/q_j of log2 3 as on L372, with
+  rho_j = rho(s_j), D_j = D(s_j), and the continuant
+  coefficients A_n = 3^{q_{n-2}} H_n (H_n = sum_{t<a_n}
+  3^{(a_n-1-t) q_{n-1}} 2^{t p_{n-1}}), B_n = 2^{a_n p_{n-1}}
+  (recorded at L337(N1) as c_n, d_n).
   For 0 <= r < j define the depth continuant K_{r,r} = 0,
   K_{r,r+1} = 1, K_{r,n} = A_n K_{r,n-1} + B_n K_{r,n-2}. Then:
   (i, transfer determinant) rho_j D_r - rho_r D_j =
   (-1)^{r+1} 2^{p_{r+1}+p_r-2} K_{r,j} for all 0 <= r < j — at depth
-  m = j - r = 1 this is L337(N2)'s adjacent Wronskian (K = 1), at
+  m = j - r = 1 this is the adjacent Wronskian (K = 1; also recorded
+  at L337(N2)), at
   m = 2 it is the W2S identity of L576's dossier (K_{j-2,j} = A_j),
   and the proof is inverse-free (no division, no modular inverse).
   (ii, S-unit form) K_{r,j} is the matching sum of the path with
@@ -34,8 +37,9 @@ statement: |
   explicit 2-3-monomial sum with all coefficients 1.
   (iii, gcd law) gcd(K_{r,j}, D_j) = gcd(D_r, D_j) for all
   0 <= r < j: the transfer cofactor's gcd with the deep conductor is
-  exactly the cross-level conductor gcd — governed by L337(N6)'s
-  divisor law and L372(iii) Theorem CG's uniqueness (the sole
+  exactly the cross-level conductor gcd — governed by the divisor
+  law proved in the dossier and L372(iii) Theorem CG's uniqueness
+  (the sole
   nontrivial instance through j = 16 is gcd(D_4, D_11) = 23, hence
   gcd(K_{4,11}, D_11) = 23 at depth m = 7, and any universal
   coprimality reading of a depth-transfer cofactor is false).
@@ -50,7 +54,7 @@ statement: |
   claim). [map: exact (3x+1)/2^e steps]
 status: proved
 tier: 0
-depends_on: [L337, L375]
+depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
 updated: 2026-07-30T06:40:58Z
 ---
@@ -79,7 +83,20 @@ docket returns.
 
 ***
 
-**Roadmap.** Independent adversarial audit (the open act; enters the
-verify pool's next docket). Consumers: the
+**Roadmap.** Pool #3 independent verification returned
+refuted-as-stated on part (e) alone — L337 (tier 0) was a declared
+load-bearing premise (N1/N2/N6) and depends_on omitted L372 while the
+statement consumes L372(iii)'s uniqueness sentence; all four
+mathematical clauses survived a fourth disjoint derivation route.
+Repaired by self-containment: the adjacent Wronskian and the
+cross-conductor divisor law are now proved inside the dossier (proof
+sections 1 and 4; N1 was already local), depends_on = [L372, L375],
+L337 demoted to prior-occurrence lineage throughout. Keeper harness:
+evidence/verify/ (pool #3 steward, frozen-pin instrument — it grades
+the frozen pin and correctly keeps firing there). Open acts: pool #4
+re-verification of the repaired dossier (verify debt, priced with the
+pool); then the scout's staged size-law addendum
+([[g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/_index|leads/size_law_addendum_package]])
+files against the repaired statement. Consumers: the
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
 door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.

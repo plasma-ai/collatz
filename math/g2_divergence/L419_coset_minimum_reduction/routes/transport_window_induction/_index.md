@@ -10,13 +10,18 @@ desc: |
   forms are dead by exact bricks; sign, beta, and phase transport
   in closed form; the consumer attachment owes five separate
   clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
-  POSITION/COHERENCE).
+  POSITION/COHERENCE). The drifted-family identification is exact
+  (fan modes, ladder-exponent drifts, no certificate input); its
+  missing quantitative input IS L568's (MISSING) windowed coset
+  minimum at the predecessor conductor (the 3-power twist removes
+  the discrete log); four workshop scalar interfaces are dead by
+  exact witnesses.
   Tier-0 lead material; nothing here is a claim of record.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-30T10:01:27Z
+updated: 2026-07-30T13:27:09Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
@@ -31,9 +36,12 @@ carries the per-pair orientation crossings. The formerly
 untested spine steps are covered by the sibling
 ladder_step_closure evidence leg. loss_law.py carries the
 loss-law reconciliation, guarded census, anti-telescope,
-redundancy, rigidity, and exponent checks. Route evidence
-only: no claim, tier, adoption, ranking, or missing minimum
-bound.
+redundancy, rigidity, and exponent checks.
+drifted_transport.py carries the drifted-family identification,
+sign-split floors, and the four workshop kills; three_twist.py
+carries the conductor congruence and the 3-twist form. Route
+evidence only: no claim, tier, adoption, ranking, or missing
+minimum bound.
 
 ***
 
@@ -221,6 +229,66 @@ and (65,41)->(84,53), recorded there) shows the membership interface is
 dead as data, not merely unproved. Witness instantiations:
 `evidence/loss_law.py`.
 
+**The drifted-family identification (the workshop package;
+author-recorded, candidate proof; floors conditional on the drifted
+minimum).** The strengthened lemma's transported carry is the
+predecessor's OWN hover element at a computable drifted offset — the
+exact drifted-family identification whose absence the scalar bricks
+below price. In fan notation r, v = (A_p, K_p), u = current − v, under
+|det(v,r)| = |det(v,u)| = 1, D_p > 1, current = v + u: on a straight
+step (u = r + n·v) the guarded carry equals the predecessor family
+member [σ' 3^{β'} D_pp^{−1} 2^{t−Δ}]_{D_p} with σ' = −σεη, β' = β,
+Δ = (n+1)A_p; at a turn (u + r = m·v), σ' = σεη, β' = β + S,
+Δ = A_p + a — the transport-shift law of
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]
+with the offset drift made explicit. The drift needs no step-closure
+certificate: at a turn Δ = A_p + a = A_current identically, and on a
+straight step Δ = (n+1)A_p with n = 0 at every recorded straight pair,
+so Δ = A_p. Modes and drifts on the seven recorded pairs:
+straight/turn/straight/straight/turn/turn/straight and
+Δ = 5, 19, 19, 27, 65, 84, 84. Verified at all 718 guarded
+(pair, sign, offset) cells, both signs, at β = 0 — the β-shift law is
+the sibling lead's, already filed in closed form
+(`evidence/drifted_transport.py`, exit 0 = green, RESULT PASS; its
+scratch-copy mutation audit kills a planted drift-off-by-one at the
+named check).
+
+For the actual drifted minimum μ = min_{t<N} s_t the sign-split floors
+are exact bookkeeping: M_+ ≥ ⌈(Dμ+1)/D_p⌉ and
+M_− ≥ max(1, ⌈(Dμ−2^{N−1})/D_p⌉), verified on all 704 nontrivial
+windows (N = 2..bitlength D, both signs, seven pairs); the minus sheet
+realizes y = 1 TIGHTLY at (5,3)→(8,5), t = 3 (y = s = μ = 1) — the
+twin's cycle shadow. The package is twin-stable as an unordered pair
+and cannot purchase the consumer's +1 orientation per step; everything
+is proved GIVEN μ, and μ is exactly what the package does not control.
+
+**The 3-power twist: the drifted window is the SAME low window, and the
+missing input is L568's (MISSING) bound.** The conductor congruence
+2^{A_p} ≡ 3^{K_p} (mod D_p) — definitional — removes the discrete
+logarithm from the drift outright: on a straight step
+2^{−Δ} ≡ 3^{−(n+1)K_p}, so s_t = [σ'·3^{−(n+1)K_p}·D_pp^{−1}·2^t]_{D_p}
+with the 2-offset unshifted; at a turn 2^{−Δ} ≡ 3^{S−(m+1)K_p}·2^R, a
+short positive shift by R = A_pp (5, 27, 46 on this ladder), never
+period-deep. Verified at all 718 guarded cells; at the telescope cell
+below the 3-twist and the 2^1686-phase presentation name the same
+element, 450 (`evidence/three_twist.py`, exit 0 = green, RESULT PASS;
+its scratch-copy mutation audit kills a planted twist erasure at the
+named check). A pure-2-phase normal form does import a discrete log
+(the erased-phase presentation's 1686), but that normal form is
+optional — so no factoring wall stands in any drift-corrected window
+statement. With the window in the low range, the package's missing
+quantitative input is exactly a lower bound for
+min_{t<N} [σ'·3^β·D_pp^{−1}·2^{t+shift}]_{D_p} — a windowed ⟨2⟩-coset
+minimum at the predecessor conductor, shift bounded by a ladder
+exponent: [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
+(MISSING) clause verbatim (*"the bound itself — no row here or in the
+source registry lower-bounds any windowed coset minimum"*). The
+identification prices that bound's consumers honestly: closing
+(MISSING) closes this package's Zone-II gap, and does NOT yield TIF*
+through the tape bands — the family-uniform band-forcing route is dead
+([[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]'s
+band-run kill): the same bound, two consumers, opposite verdicts.
+
 **Permanent bricks (both exact; walling-grade obstructions).**
 
 - **The beta = 0 same-window scalar recurrence is FALSE.** At
@@ -237,6 +305,64 @@ dead as data, not merely unproved. Witness instantiations:
   3^{beta'} 2^{r+T} < D_p. Beta-indexed re-entry exists (36 cells at 2 of
   7 pairs) but at none of the five middle pairs — so **beta is a state
   variable**, neither a universal repair nor a universal obstruction.
+
+**Workshop kills — four more exact obstruction records
+(author-recorded; witnesses re-verified in
+`evidence/drifted_transport.py`).**
+
+- **Naive anchored recursion (pinned-for-drifted substitution) is
+  FALSE.** Replacing the actual drifted carry minimum μ in the
+  sign-split one-step floor by the pinned same-offset predecessor
+  minimum is false at six of seven pairs — ≥ 327 of 704 guarded cells
+  under the recorded phase representatives. The count is
+  representative-dependent (the retained sheet orientation is read off
+  declared erased-phase exponents — discrete logs at conductors up to
+  |2^84 − 3^53| — and the un-phased τ = +1 convention returns 435/704
+  with a six-pair failing set of which five coincide), so both the count
+  and the failing-pair set are convention-dependent and the census is
+  quoted only as ≥ 327/704, never bare. The kill is intrinsic: witness (19,12)→(27,17), σ = −1, N = 2 —
+  true minimum 319,433, pinned predecessor minimum 2,201, conservative
+  floor 1,562,382 > 319,433 (asserted sign-split bound 1,562,383) —
+  reproduced field-for-field under either orientation convention, and
+  under the other convention the floor only rises (μ_pinned = 2,751).
+  Reopen only with the exact drifted-family identification above;
+  scalar substitution is permanently dead.
+- **Same-offset return is FALSE.** At (8,5)→(19,12), σ = +1, t = 0 the
+  carry is 4 (mod 13) while the two pinned same-offset sheet values are
+  {5, 8}. The return is at a drifted coordinate, never the same
+  coordinate. Reopen only by retaining the drift.
+- **The canonical two-step telescope is dead — on range admissibility,
+  not on the discrete log.** At (19,12)→(27,17), σ = −1, t = 0 the
+  first carry is 450; the pure-2-phase reading of its predecessor
+  coordinate is the canonical exponent 1686 in the 2-orbit mod 7153
+  (order 1705), and the next raw carry q = (450·13 − 2^1686)/7153 is
+  integral, negative, of absolute bitlength 1674 — not a canonical
+  state in 1..12. The precise cause: the second step's range hypothesis
+  2^{t'} < D_p is violated by the offset 1686; in the 3-twist reading
+  the offset is low and the erased-phase witnesses show the discrete
+  log is solvable at these conductors, so the obstruction is
+  admissibility, not factoring. This folds into the
+  anti-telescope/canonical-range brick above. The workshop's own
+  differently normalized composite was not supplied; this entry claims
+  identity only with the canonical-carry composite displayed here, and
+  transcription is required before asserting identity with any other
+  normalization.
+- **Class-uniform finite-width repulsion is dead, prefix-surgery
+  immune.** After any finite parity prefix and for any width W,
+  demanding the read-prefix endpoint's own orbit parity for W steps and
+  then its opposite preserves the prefix and writes exactly 0^W 1 on
+  the inverse-cylinder tape (the
+  [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+  mechanism applied W times; its classical-contact embargo carries
+  over). So no class-uniform fixed-width rule forces a nonzero aligned
+  event. This is the transport-side form of
+  [[g1_tower/L600_post_tape_universality/_index|L600]]'s finite-window
+  obstruction, not a new escape from it — and it kills forcing uniform
+  over all finite cylinders, NOT forcing restricted to the unresolved
+  DIV* ∧ H1 tail class: the constructed words need not satisfy
+  DIV* ∧ H1, and no executed check tests that they do. Reopen only with
+  a non-finite-window input: the infinite tail, seed
+  bitlength/non-uniformity, or a permitted archimedean comparison.
 
 **Collapse-rung check.** At (149,94)<-(84,53), the displayed Bezout reading
 survives: the residue of s_(t,beta) modulo D_(k-1) is beta-independent, and at

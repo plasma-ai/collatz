@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T17:32:48Z
+updated: 2026-07-30T13:34:09Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence
@@ -22,6 +22,13 @@ updated: 2026-07-29T17:32:48Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/_index|verify/]]: Preserved structurally disjoint verifier leg from the independent
+refutation cycle this lead survived (refutation-failed verdict):
+autonomous anchor hops generated backwards, the inclusive max-plus
+recursion over bounded integer boxes, block-level anchor chains,
+and suffix-score dynamic programming -- exact integers and
+Fractions throughout, no shortcut-T orbit enumeration.
 
 ***
 

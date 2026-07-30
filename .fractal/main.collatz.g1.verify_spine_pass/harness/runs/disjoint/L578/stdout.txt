@@ -1,0 +1,37 @@
+route: closed anchor jumps; direct all-later maxima; endpoint-telescope/LOCK certificate reduction
+bounds: seed_limit=3000 hop_cap=20000
+work: seeds=3013 anchors=49898 positive_windows=34004 o_zero_windows=31360 tail_floor_windows=34004 packing_windows=2644
+saturation skeletons:
+  {"anchors": 63, "mutated_factor_four_failures": 3, "o_zero_windows": 35, "packing_windows": 9, "positive_windows": 44, "seed": 4294967295, "tail_floor_windows": 44}
+  {"anchors": 64, "mutated_factor_four_failures": 3, "o_zero_windows": 37, "packing_windows": 9, "positive_windows": 46, "seed": 4294967293, "tail_floor_windows": 46}
+  {"anchors": 68, "mutated_factor_four_failures": 3, "o_zero_windows": 49, "packing_windows": 5, "positive_windows": 54, "seed": 4294967291, "tail_floor_windows": 54}
+  {"anchors": 133, "mutated_factor_four_failures": 3, "o_zero_windows": 83, "packing_windows": 14, "positive_windows": 97, "seed": 18446744073709551615, "tail_floor_windows": 97}
+  {"anchors": 134, "mutated_factor_four_failures": 3, "o_zero_windows": 83, "packing_windows": 12, "positive_windows": 95, "seed": 18446744073709551613, "tail_floor_windows": 95}
+  {"anchors": 102, "mutated_factor_four_failures": 3, "o_zero_windows": 74, "packing_windows": 0, "positive_windows": 74, "seed": 18446744073709551611, "tail_floor_windows": 74}
+  {"anchors": 229, "mutated_factor_four_failures": 3, "o_zero_windows": 128, "packing_windows": 30, "positive_windows": 158, "seed": 340282366920938463463374607431768211455, "tail_floor_windows": 158}
+  {"anchors": 233, "mutated_factor_four_failures": 3, "o_zero_windows": 133, "packing_windows": 30, "positive_windows": 163, "seed": 340282366920938463463374607431768211453, "tail_floor_windows": 163}
+  {"anchors": 263, "mutated_factor_four_failures": 3, "o_zero_windows": 187, "packing_windows": 23, "positive_windows": 210, "seed": 340282366920938463463374607431768211451, "tail_floor_windows": 210}
+  {"anchors": 411, "mutated_factor_four_failures": 3, "o_zero_windows": 244, "packing_windows": 38, "positive_windows": 282, "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639935, "tail_floor_windows": 282}
+  {"anchors": 420, "mutated_factor_four_failures": 3, "o_zero_windows": 253, "packing_windows": 41, "positive_windows": 294, "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639933, "tail_floor_windows": 294}
+  {"anchors": 375, "mutated_factor_four_failures": 3, "o_zero_windows": 244, "packing_windows": 33, "positive_windows": 277, "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639931, "tail_floor_windows": 277}
+constant certificates:
+  c6_positive: True
+  c_positive_3cubed_lt_2pow5: True
+  even_improvement_above_409: True
+  kappa_above_1_over_30: True
+  log_bound_base_N_1_to_4: True
+  log_bound_induction_step_at_4: True
+  odd_charge_ratio_above_20: True
+mutation/boundary failing inputs:
+  a_seed_9_pd_hypothesis_necessary: {"Q": 7, "d": 1, "pd": false, "r": 0, "seed": 9}
+  author_eq21_pinch_counterexample: {"Q": 3, "coded_left": 833018802383289932262728, "coded_right": 8417477703957894660096, "d": 1, "e": 1, "i": 0, "jstar": 3, "r": 0, "seed": 145, "tau": 6, "window_values": [218, 109, 164, 82, 41, 62], "x_e": 218}
+  boundary_d_O_zero: {"E": 1, "O": 0, "Q": 1, "e": 1, "r": 0, "seed": 1, "source_i": 0, "tau": 1, "witness_i": 1, "witness_r": 2}
+  mutation_a_charge_5_to_4: {"Q": 5, "d": 1, "i": 6, "seed": 27}
+  mutation_b_endpoint_factor_8_to_4: {"i": 0, "left": 64, "mutated_right": 32, "seed": 1}
+  mutation_b_exponent_5tau_to_6tau: {"Q": 1, "i": 0, "left": 128, "right": 64, "seed": 1, "tau": 1}
+  mutation_b_swap_O_E: {"E": 4, "O": 5, "i": 0, "left": 9759362080153725404735429688707691665086694015411231627120555851776000000000, "mutated_right": 2887429072269690728122067640697768919163116249990367025652538802176000000000, "seed": 1915}
+  mutation_c_even_base_32_to_64: {"E": 1, "i": 0, "seed": 1, "x_e": 2}
+  mutation_c_ratio_above_451: {"certificate_that_mutation_fails": "6912^451 >= 32*6859^451", "mutated_threshold": 451}
+  mutation_d_funding_bound_to_one: {"O": 2, "funding": "2552/2547", "i": 7, "seed": 27}
+  mutation_e_next_anchor_instead_of_next_pd: {"i": 7, "next_anchor": 8, "next_pd": 9, "seed": 27}
+PASS mathematical L578 finite identities/caps/canonical windows; FINDING author eq21_pinch is decorative and its raw predicate fails

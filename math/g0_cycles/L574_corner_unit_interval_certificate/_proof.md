@@ -174,7 +174,9 @@ generalisation and the architectural finding, not a second mechanism.
 
 **Falsehood control (non-vacuous).** The certificate, stated exactly
 with no thresholds, run over every word of every cell with K <= 8 and
-letters <= 6 -- 2014585 words, both signs of 2^A - 3^K -- fires on
+letters <= 6 -- the 2,014,585 words with 2^A - 3^K > 0 (the full cube
+has 2,015,538; the 953 nonpositive-Delta words are skipped, where the
+certificate's hypotheses are not posed) -- fires on
 1003 words and never on a word with integral x. The inhabited twin
 cells are untouched: no rotation of the 3x-1 17-cycle at (7,11), nor
 (1,2)/(2,1) at x = 5, 7, nor (2) at x = 1, is certified.

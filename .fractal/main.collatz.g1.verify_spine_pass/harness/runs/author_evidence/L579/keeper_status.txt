@@ -1,0 +1,1 @@
+PIPESTATUS timeout=0 tee=0

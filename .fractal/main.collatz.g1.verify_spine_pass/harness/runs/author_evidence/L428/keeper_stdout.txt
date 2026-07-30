@@ -1,0 +1,20 @@
+backward: blocks=160 failures=0 Q_i=max(0,3-i)
+forward: blocks=160 failures=0 Q_deep=3i Q_shallow=3i+1
+saturation N=32 delta=1 first_depth=32 anchors_checked=8
+saturation N=32 delta=3 first_depth=1 anchors_checked=8
+saturation N=32 delta=5 first_depth=2 anchors_checked=8
+saturation N=64 delta=1 first_depth=64 anchors_checked=8
+saturation N=64 delta=3 first_depth=1 anchors_checked=8
+saturation N=64 delta=5 first_depth=2 anchors_checked=8
+saturation N=128 delta=1 first_depth=128 anchors_checked=8
+saturation N=128 delta=3 first_depth=1 anchors_checked=8
+saturation N=128 delta=5 first_depth=2 anchors_checked=8
+saturation N=256 delta=1 first_depth=256 anchors_checked=8
+saturation N=256 delta=3 first_depth=1 anchors_checked=8
+saturation N=256 delta=5 first_depth=2 anchors_checked=8
+mutation_failing_input backward: {'backward_gap_2i_to_2i_minus_1': {'block': 3, 'actual_mutated_clearance': 2, 'claimed_vanishing_clearance': 0}}
+mutation_failing_input forward: {'threshold_5a_to_4a': {'block': 3, 'depth_a': 2, 'clearance': 9, 'true_left': 10, 'mutated_left': 8}, 'pd_anchors_to_all_anchors': {'block': 2, 'depth': 1, 'clearance': 7, 'five_d': 5}, 'shallow_depth_1_to_2': {'block': 2, 'true_depth': 1, 'mutated_depth': 2}}
+mutation_failing_input saturation: {'v2_x_plus_1_to_v2_x_minus_1': {'seed': 4294967295, 'true_depth': 32, 'mutated_depth': 1}}
+mutation_failing_input scope: {'mutation': 'declare_schedule_an_actual_positive_T_orbit', 'first_backward_block': {'i': 1, 'r': 0, 'd': 1, 'g': 2}, 'missing_required_fields': ['m', 'seed', 'x']}
+scope: abstract schedules confirm both structural separations; no integer seed or THEOREM-U mantissa stream is supplied
+PASS L428 repaired equivalence algebra; FAIL old-depth witness scope

@@ -1,0 +1,17 @@
+PASS check parameter_parities
+PASS check displayed_anchor_depths
+PASS check displayed_next_anchor
+PASS check hop_identity
+PASS check carry_equals_three
+PASS check endpoint_gcd_equals_carry
+PASS check coprimality_derivation
+PASS check height_strictly_increases
+PASS check all_pd_scan_orbits_closed
+PASS check pd_pair_has_positive_clearance_two
+PASS check pd_scan_nonempty
+PASS mutation deleting_carry_breaks_every_hop
+PASS mutation changing_g_to_one_breaks_family
+COUNTS {"capped": 0, "local_family": 100001, "pd_pairs": 18650, "pd_tested": 20001}
+PD_FIRST_20 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20]
+PD_LAST_20 [19980, 19981, 19982, 19983, 19984, 19985, 19987, 19988, 19989, 19990, 19991, 19992, 19993, 19994, 19995, 19996, 19997, 19998, 19999, 20000]
+PASS

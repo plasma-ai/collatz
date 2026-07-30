@@ -11,11 +11,16 @@ updated: 2026-07-30T02:24:28Z
 # L618 — proof dossier: the depth-\(m\) collapse identity package
 
 **Standing: candidate proof, author-recorded (tier 0); the independent
-adversarial audit is the Roadmap's open act.** Imports: L337(N1) (tier 0) —
-the shared \((2,3)\)-deformed continuant recurrence; L337(N2) (tier 0 claim;
-the identical closed form is also identity (4) inside L372's tier-1 proof
-dossier, checked exactly at \(j=2..13\) by its evidence) — the adjacent
-Wronskian; L375(i) (tier 2) — \(\gcd(\rho_j,D_j)=1\). No novelty is claimed
+adversarial audit is the Roadmap's open act.** Imports: L372(iii)
+Theorem CG (tier 1) — the uniqueness of the nontrivial cross-level gcd
+through \(j=16\), consumed by clause (iii)'s exact-instance sentence;
+L375(i) (tier 2) — \(\gcd(\rho_j,D_j)=1\). Everything else is proved
+inside this dossier: the shared \((2,3)\)-deformed continuant recurrence
+(section 1), the adjacent Wronskian (section 1), and the cross-conductor
+divisor law (section 4). L337(N1)/(N2)/(N6) record those results' prior
+corpus occurrences and are cited as lineage only, never as warrant (the
+N2 closed form is also identity (4) inside L372's tier-1 proof dossier,
+checked exactly at \(j=2..13\) by its evidence). No novelty is claimed
 for those inputs. Clauses verified by three independent implementations
 (different continued-fraction derivations, different \(\rho\) evaluations,
 same integers); a fourth, methodologically distinct check (exact rational
@@ -25,7 +30,8 @@ evidence.
 **Sign-site.** The affine \(+1\) enters this transfer through \(\rho\), the
 Böhm--Sontacchi numerator that accumulates the branch carries;
 \(D=2^p-3^q\) contains no such datum. In the adjacent determinant its
-fingerprint is the Wronskian monomial \(\pm2^{p_{r+1}+p_r-2}\) (L337(N2));
+fingerprint is the Wronskian monomial \(\pm2^{p_{r+1}+p_r-2}\) (proved in
+section 1; prior occurrence L337(N2));
 after a depth-\(m\) transfer it is that same fingerprint multiplied by the
 continuant \(K_{r,j}\). The transported \(+1\) fingerprint's residue class
 modulo \(D_j\) is settled below (clause (iii)); its Archimedean size is NOT
@@ -84,6 +90,28 @@ prevents a false novelty claim.
 This is exactly L337(N1)'s filed \((2,3)\)-deformed continuant recurrence,
 with \(A_n=c_n\), \(B_n=d_n\).
 
+The adjacent Wronskian is likewise proved here. Put \(v_n=(\rho_n,D_n)\)
+and \(W_n=\det(v_n,v_{n-1})\). The recurrence just proved gives
+
+\[
+W_n=\det(A_nv_{n-1}+B_nv_{n-2},v_{n-1})
+    =-B_nW_{n-1}.
+\]
+
+From \(s_0=(1)\), \(s_1=(2)\) one has
+\(\rho_0=\rho_1=1,\ D_0=-1,\ D_1=1\), hence
+\(W_1=-2=(-1)^1 2^{p_1+p_0-2}\).  Since
+\(B_n=2^{a_np_{n-1}}\) and
+\(p_n=a_np_{n-1}+p_{n-2}\), induction yields
+
+\[
+\boxed{\rho_nD_{n-1}-\rho_{n-1}D_n
+=(-1)^n2^{p_n+p_{n-1}-2}.}
+\]
+
+Thus the adjacent Wronskian used in clause (i) is proved inside L618.
+L337(N2) and L372(4) are prior occurrences, not load-bearing premises.
+
 ## 2. The exact determinant continuant
 
 Fix \(0\le r<j\).  Define
@@ -111,8 +139,7 @@ v_j=K_{r,j}v_{r+1}+L_{r,j}v_r
 
 for some integer \(L_{r,j}\): (2) is precisely the recurrence of the first
 coefficient.  Taking the determinant with \(v_r\) kills the second term.
-The adjacent Wronskian at level \(r+1\) — L337(N2)'s claim statement (the
-identical closed form is identity (4) inside L372's tier-1 proof dossier) —
+The adjacent Wronskian at level \(r+1\) — proved at the end of section 1 —
 is
 
 \[
@@ -197,9 +224,26 @@ Christoffel necklace and every rotation.  Cancelling \(\rho_j\) in the gcd
 gives (7). \(\square\)
 
 Thus a depth-transfer gcd request is not an independent property of the
-S-unit sum.  It is exactly the old cross-level conductor problem.  In
-particular the universal reading "\(\gcd(K_{r,j},D_j)=1\) for all depths"
-is false:
+S-unit sum.  It is exactly the old cross-level conductor problem.  The
+governing divisor law is likewise proved here.  Let \(g=\gcd(D_i,D_j)\)
+and \(d=|p_iq_j-p_jq_i|\).  Modulo \(g\),
+\(2^{p_i}\equiv3^{q_i}\) and
+\(2^{p_j}\equiv3^{q_j}\).  Raising these congruences to \(q_j,q_i\)
+respectively and cancelling the unit power of \(2\) gives
+\(2^d\equiv1\pmod g\) (\(g\) is odd, every \(D\) being odd).  Raising them
+to \(p_j,p_i\) and cancelling the unit power of \(3\) gives
+\(3^d\equiv1\pmod g\) (\(3\nmid g\), since \(3\mid g\) would force
+\(3\mid2^{p_j}\)).  Therefore
+
+\[
+\boxed{\gcd(D_i,D_j)\mid\gcd(2^d-1,3^d-1).}
+\]
+
+For consecutive levels \(d=1\) (the continued-fraction determinant), so
+their conductors are coprime.
+
+In particular the universal reading "\(\gcd(K_{r,j},D_j)=1\) for all
+depths" is false:
 
 \[
 \gcd(D_4,D_{11})=23
@@ -208,7 +252,10 @@ is false:
 \qquad(m=7). \tag{8}
 \]
 
-L337(N6), tier 0, already records the left equality, and L372(iii)
+The left equality is an exact finite computation, re-derived by the
+evidence; the divisor law proved above ties it to
+\(d=|p_4q_{11}-p_{11}q_4|\), and L372(iii)
 Theorem CG (tier 1) states this is the unique nontrivial cross-level gcd
 through \(j=16\); the exhaustive pair sweep in the evidence is a control
-against that row, not a finding.
+against that row, not a finding.  (L337(N6) records the divisor law's
+prior occurrence.)

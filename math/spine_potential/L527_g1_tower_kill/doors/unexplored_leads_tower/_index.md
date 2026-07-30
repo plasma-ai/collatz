@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-07-24T14:00:00Z
+updated: 2026-07-30T11:04:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower
@@ -90,6 +90,15 @@ graduates to its own claim.
   tower analog is degenerate). First test: write the reduction
   lemma with exact constants (~free) + a 1-hour measurement
   against the trivial ceiling. Cost: ~free + the shared ceiling.
+  Stall explained, not accidental: realized-deep-word counting
+  provably equals positional counting -- every raw-length-L
+  depth word is realized below 2^L
+  ([[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|the
+  integrality-sole-address lead]], with
+  [[g1_tower/L614_supply_side_positional_saturation/_index|L614]]
+  behind it) -- so the integrality-reading ceiling must come from
+  the weighted / depth-marked transfer-operator form, never from
+  realized-word counts.
 - **Bridge-difference S-unit finiteness on bounded-complexity
   strata.** Mech: eliminating x_0 between tower resonances
   yields x_0-free congruences whose terms are {2,3}-S-unit sums

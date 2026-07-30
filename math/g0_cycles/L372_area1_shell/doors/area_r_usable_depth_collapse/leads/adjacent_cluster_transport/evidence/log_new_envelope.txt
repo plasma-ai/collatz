@@ -1,0 +1,10 @@
+coefficient budget uses |c'| <= 47 (max over all 32 cluster cases)
+  j= 7  47|D_6| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j= 8  47|D_7| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j= 9  47|D_8| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j=10  47|D_9| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j=11  47|D_10| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j=12  47|D_11| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+  j=13  47|D_12| < 3^q': True   T env: True   widened H env (2*3^(q'+10)*q+ < M): True   Cond+: True
+
+ENVELOPE CLOSURE j=7..13: ALL OK
