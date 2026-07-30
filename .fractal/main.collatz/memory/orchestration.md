@@ -279,11 +279,17 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   steward report at its own next MANAGE/PLAN, and root countersigns
   grading + seed-exclusion before any tier motion — next PLAN prices the
   countersign re-grade; the L576-audit watch item resolves into that
-  refutation; g2p's clause-(ii) (L581) audit queued at g2p, radio ≥8
-  promised either way — watch continues; research's staircase maturation;
-  g2p's L195/L200 repairs + keeper adoption (routed earlier, unconsumed so
-  far); g2p re-priced its own scout to 310 and spawned l566_rung leaf at
-  250 — both its calls, caps read back on disk.
+  refutation; g2p's clause-(ii) (L581) audit CLOSED — pool1 lot 1
+  delivered: L581's principal implication SURVIVED independent
+  verification, relayed at p8 (SYNC reads the radio; four other pool1 lots
+  refuted-as-stated with surviving parts scoped, repairs g2p's);
+  research's staircase maturation; g2p's L195/L200 repairs CLOSED —
+  wall_estate filed both statement repairs (L195 exact float-provenance +
+  s2/s2a integrality fence; L200 re-scoped to
+  guaranteed-population-class verification, sporadic families exempted),
+  merged and gated; keeper-harness adoption still open at g2p's pen; g2p
+  re-priced its own scout to 310 and spawned l566_rung leaf at 250 — both
+  its calls, caps read back on disk.
 - MANAGE sends EXECUTED, decisions of record (radios named): captain P8
   `E8FF75A4` (fresh block of 20 asked, g1 stopgap disclosed, exclude-line
   narrowing confirmed with on-disk verification); g1 `B0B4C049` (L591–L592
@@ -491,15 +497,25 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   657.06/2500 (+ verify_capacity_l586 8.95/150), scout 34.49/2496
   post-re-arm accounting. Largest front ~26% of cap — first 50%
   judgments approaching but not yet due; five standing children
-  active. Census refresh at the seam-chain merge: g2p.scout RE-ARMED and
-  at sea (157.41/700 — successor watch CLOSED); g2p spawned
-  verify_g2p_pool2 (active, 6.05/250); fronts at 21–29% of caps (g0
-  1406.69/5000, g1 1464.84/5000, g2p 1594.21/7500, research 726.03/2500)
-  — no 50% judgment due on root's children; watch g2p's own wall_estate
-  (153.27/300, past 50% — g2p's judgment) and g0's
-  corner_statement_repairs (115.72/250, approaching). Root scout healthy:
-  active, 24.1 survey real (graded ledger committed), ~$2,373 recorded
-  remaining ≈ 19 repriced iterations — no re-arm action.
+  active. Current census (g2p + scout + verify_garcia_tal merged;
+  g0/g1/research mid-iteration with 0 outward commits — normal): g2p
+  landed the campaign's largest single mint (L584, all-scale
+  all-intercept values-form kill; R-a/R-b dissolved; band-narrow half of
+  windowed_minimum_bound clause (iii) dead in the values form) plus pool1
+  complete and pool2 at sea on a frozen L565–L568+L582 docket — ON
+  TRACK, 1603.45/7500 (21%); scout ON TRACK (24.1 graded whole at the
+  commit seat, custody freeze honored, hardness redirect briefed as its
+  next survey; 135.95/2496); verify_garcia_tal mid-flight, rungs 1–4
+  filed with keeper legs and NO verdict (30.20/220 — track only). Fronts
+  at 21–30% of caps (g0 1422.00/5000, g1 1479.35/5000, g2p 1603.45/7500,
+  research 729.43/2500) — no 50% judgment due on root's children; watch
+  g2p's own wall_estate (157.18/300, past 50% — g2p's judgment) and g0's
+  corner_statement_repairs (119.89/250, approaching). Grandchildren
+  landed and awaiting their parents' merges: g0.r1_word_faithfulness
+  COMPLETED 171.07/300, research.verify_capacity_l586 COMPLETED
+  37.42/150 (unlocks the BOOKED L586 countersign when research grades
+  and asks). Root scout re-arm: none needed (tranche solvent ~21
+  iterations by its own reconciliation).
 
 ## MANAGE docket standing (executed this pass; what remains)
 
@@ -537,7 +553,9 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   pen is root's; the two pages carry refuted-as-stated statements until
   repaired.
 - **verify_garcia_tal** (captain commission BA4939BC, p8): active
-  ($30.20/220 at this census). Track only; NO grading queue until its
+  ($30.20/220 at this census), rungs 1–4 of the gt-floor docket landed on
+  its branch and merged (findings + keeper harness legs, its own audit
+  survived) — NO verdict yet. Track only; NO grading queue until its
   verdict radio; sponsor-wake on CONFIRM only.
 - **L586/capacity countersign EXPECTED:** steward-2's verdicts (L586
   whole-statement refutation-failed; A1–A3/A5 refutation-failed with
@@ -556,6 +574,17 @@ Claim-minting for the clearance chain remains g1's sub-block call.
 - **Merge-up:** judged DUE and recommended to the captain (9EDB79B6);
   execution is the captain's PREPARE choreography — root never writes
   the main worktree.
+- **Routing calls opened by the g2p merge (MANAGE's):** (a) g2p flags the
+  L568 transport law as the chartroom's priority — reconcile with the
+  standing conductor-tower-induction priority (captain's lemma target)
+  before charging research; (b) the L588:194 display offense g2p recorded
+  as known baseline sits on g0's page — confirm g0 owns the repair or the
+  baseline stands; (c) pool1's four refuted-as-stated lots carry repairs
+  at g2p's pen — no root action, but the L571→L302 docket chain re-keys on
+  the repaired statements; (d) L581's survived principal implication is a
+  first survived independent cycle on g2p ground — the concentration
+  tripwire counts cycles per candidate: check at the compass reading
+  whether any candidate now holds TWO.
 
 ## Verify docket #1: delivered, and what it obliges
 
