@@ -419,29 +419,28 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   under the 80% captain tripwire. COMMIT outbox owes root the
   receipt/consumption confirmation (68393CDE).
 
-## Subtree observations (PREPARE 3.5)
+## Subtree observations (PREPARE 3.6)
 
-- **Id escalation E9489F00 ANSWERED (root radio B0B4C049): L591–L592
-  granted** against the 8-item queue's head (items 1–2: the
-  linear_forms_import_row mint, the moving-threshold law); the next 6 of
-  my 8 are promised first-in-line when the captain grants the root's
-  fresh block L593–L612 (root ask E8FF75A4, P8). The mint wave is
-  therefore FUNDED for two claims — verify_docket_2's trigger (first
-  post-mint MANAGE) is now reachable this iteration. Radio-me tripwire
-  in the grant's terms: any repair touching L577(C)'s max entries or
-  (D)'s hop form re-opens the root's chain base — radio the root in the
-  same iteration. Root's next PLAN reads my repair specs before pricing
-  its own pooled pass (reset_toll_ceiling + even_bank_ledger_cap).
-- **Scout: ACTIVE, on-track, mid-iteration (run 19)** — only internal
-  node state committed (prepare-orientation config/leads marks); NOT
-  merged at 3.5 (no product; skip per the mid-iteration rule). Registry
-  live: cap $1,150, last activity minutes old. Its committed tranche
-  arithmetic reads the stale pre-3.4 cap ($850 — it planned "two full
-  iterations + fan-out" on $424.7 plannable, understating by the $300
-  bump); correct at SYNC steering, no defect. Orientation otherwise
-  exact: steered survey B66DEA42 first (blocking S-unit novelty pass,
-  sharpened by L580's source repair), burst gap next; marked
-  sparse_recurrence_repose MOOT (map-of-record closure); knows the
-  import-row mint was id-blocked — the B0B4C049 grant unblocks it.
-- **Sparse + verify_clearance_chain: retired-quiet confirmed** (zero
-  new commits on both branches at 3.5 — steady state).
+- **Scout: MERGED (19.1+19.2), ON TRACK, $418/$1,150 (36%).** Delivered
+  the sunit prior-art pass graded whole despite a budget-killed fan-out
+  (4/6 agents): coset-minimum duality divergent-side novelty sweep
+  complete (clause-3 consumer unblocked), evertse_primary_pass +
+  cycle_lineage_prior_pass filed on L580 (two prose repairs owed on the
+  L580 card — ours), coset_minimum_duality + stretch_exit_block_form
+  routes on L428, bounded_type_hop_ceiling sharpened on L427. Three
+  worth-a-node leads in its memory/leads.md: qri frequency mechanism,
+  endpoint_bank_window_ceiling, per_hop reduction. Standing defect
+  trail for MANAGE: Workflow agent() serves the session model regardless
+  of the model pin (PIN-DEVIATION flags on its weave manifests; ruling
+  requested upstream, msgs 6028A734/B1D5F22B); fan-out pricing basis
+  corrected (~$17.5/agent at width 6). The Steiner/Simons-de Weger
+  novelty redo remains its 19.3 FIRST item (still owed).
+- **Supply crew + verify stewards #2A/#2B: ACTIVE, mid FIRST iteration**
+  (spawned at freeze pin 70354aa1; spends $4.01/$450, $2.65/$150,
+  $3.01/$150). No committed product yet — no judgment basis; first
+  trajectory read next PREPARE.
+- **Sparse + verify_clearance_chain: retired-quiet confirmed** (zero new
+  commits on both branches — steady state).
+- **Standing tripwire (carried from the B0B4C049 grant):** any repair
+  touching L577(C)'s max entries or (D)'s hop form re-opens the root's
+  chain base — radio the root in the same iteration.
