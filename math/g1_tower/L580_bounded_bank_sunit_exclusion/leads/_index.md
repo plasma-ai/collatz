@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T06:28:00Z
+updated: 2026-07-30T06:38:15Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -24,11 +24,21 @@ applications to 3x+1 are cycle-closed at every load-bearing step;
 no per-hop or open-window statement, no digit/run-structure
 anticipation of the two-run collapse, no anchor-block/stretch-exit
 vocabulary. The lineage's reduction technology (champion tables,
-inhomogeneous lattice reduction) is the transportable half; the
-divergent-side sweep of the Evertse/ESS citation graph is
-DELIVERED (scout 19.3 verdict of record; contacts:
-Rozier–Terracol conditional, Krasikov–Matthews measure-side);
-its report page merges at 3.7.
+inhomogeneous lattice reduction) is the transportable half. The
+divergent-side sweep is complete: the Evertse/ESS reverse citation
+graph touches 3x+1 at exactly one non-load-bearing point, and the
+three published non-cycle linear-forms contacts (conditional,
+measure-side, permutation-cycle-side) touch none of this claim's
+exclusions.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count/_index|ess_uniform_count/]]: Open lead: L580(b)'s endpoint-only bridge identity normalizes to an
+Evertse-Schlickewei-Schmidt equation of rank at most 2W+1 whose
+exponent word is recoverable from the normalized tuple, so the
+imported QUALITATIVE finiteness is replaceable by ESS Theorem 1.1's
+coefficient-uniform COUNT -- an explicit closed form for the number
+of bounded-bank anchor pairs on any divergent orbit. Counts, does
+not locate: heights, moving banks, and pd transfer stay open.
+Tier-0 lead material; candidate proof awaiting adversarial audit.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,
@@ -38,6 +48,17 @@ paper. The printed successors (E–G 1988, ESS 2002, Amoroso–Viada)
 supply coefficient-uniform counts upgrading the bounded-endpoint
 exclusion to an explicit census bound; two prose repairs owed on
 the card's side.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/_index|two_completion_bank_pinch/]]: Open lead, probed: the bounded-bank hop equation is pinched between
+the two completions -- L328's Archimedean measure bounds the hop's
+two-log form from BELOW, and the 2-adic valuation cap (LTE, or
+Bugeaud-Laurent Theorem 3) bounds the Mersenne gap from ABOVE.
+Where the target bank is a 3-power multiple of the source bank the
+form collapses to two logs and the pinch is EFFECTIVE: explicit
+depth cutoffs, exhaustive solution sets, and -- for all sixteen
+such cells with both banks <= 15 -- the count zero on any divergent
+orbit. Tier-0 lead material; candidate proof awaiting adversarial
+audit.
 
 ***
 
