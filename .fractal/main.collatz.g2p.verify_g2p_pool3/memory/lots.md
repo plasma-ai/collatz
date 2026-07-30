@@ -94,6 +94,32 @@ with a rational exponential certificate; Leg C uses an incremental exact
 power race and compares the unshifted, positive-time, and shifted record
 inventories.
 
+## rung_transfer_break
+
+The pinned lead carries a **refuted-as-stated** lot-level outcome, although
+most of its modular break survives. LIFT, COLL, CHAIN, CIRC-1/CIRC-2, the
+zero-hit and single-shift membership structure, guarded canonicality, scalar
+data, four anchor lifts, alternate-ladder census, and the full-coset/anchored
+twin seam all reproduce by exact independent routes.
+
+Three surfaces fail. First, “first nonzero lift within 1 of
+\(\log_2(DD_p)\)” is false: onset \(t=98\) occurs with \(DD_p>2^{99}\), and
+onset \(t=216\) with \(DD_p>2^{217}\), both signs. Second, CIRC-2 proves that
+the winding quantity is an equivalent lower-bound obligation; it does not
+prove the stronger modal statement that such a lemma cannot be a hypothesis.
+Third, the frozen census program has no expected-value failure predicate, and
+the adversarial program merely prints most claimed data.
+
+The reusable membership reduction is
+\[
+  r_t=y'_\tau
+  \iff
+  2^{\tau-t}\equiv-\sigma\sigma'D_{pp}D^{-1}\pmod {D_p}.
+\]
+Once the order of \(2\) is certified, a unique modular shift and elementary
+interval overlap replace two 200000-entry dictionary sweeps. The preserved
+exact legs are under `harness/lot4_rung_transfer_break/`.
+
 ## Reusable attacks
 
 - Whenever a price is stated for a scaled member, distinguish the parameter
@@ -115,3 +141,9 @@ inventories.
   quantified recurrence/Diophantine argument or a machine-checkable finite
   reduction; also inspect whether claimed exact arithmetic is converted to
   float at the verdict predicate.
+- A phrase “within 1 of \(\log_2 N\)” is a real-logarithm inequality, not a
+  bit-length comparison. Check it without floating point by comparing \(N\)
+  with \(2^{t-1}\) and \(2^{t+1}\).
+- A reporting census is not an evidence checker unless claimed values enter a
+  predicate that can fail. Mutate a count, shift, or bound and require a
+  nonzero result.

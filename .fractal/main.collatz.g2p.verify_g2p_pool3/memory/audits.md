@@ -198,3 +198,99 @@ updated: 2026-07-30T12:35:40Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Claude (Fable 5) — 2026-07-30T15:01:43Z — 46.4
+
+- **Central product:** `REPORT.md` Lot 4 (rung_transfer_break) verdict-bearing
+  sections — lot-level verdict `refuted-as-stated` with 14 per-asserted-result
+  outcomes (12 survived whole; AR-6's consequence sentence and AR-13's
+  onset-within-one clause refuted-as-stated; the frozen-evidence coverage
+  claim refuted-as-stated) — plus the blob-bound author baseline and two
+  independent legs under `harness/lot4_rung_transfer_break/`.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified".
+- **Reason:** Contract-complete against `wiki/nodes/verify.md`, checked
+  clause by clause: (a) faithful own-words restatement of all 14 asserted
+  results carrying every fence (lead not claim; walls the cocycle-repulsion
+  opener, never the windowed_minimum_bound door; b=0, ⟨2⟩-side, nine rungs,
+  both signs, t ∈ [0,200000) only; no bound/repulsion/divergence claimed);
+  (b) all 16 checklist rows verdicted, mapped one-to-one onto the canon's 8
+  canonical modes + 8 named patterns, with the two adjacent disciplines
+  filed outside the rows; (c) four weakest steps genuinely re-derived — this
+  seat independently re-checked the CIRC-2 derivation (the r_t side identity
+  from s_t D ≡ −σ2^t mod D_p), the guarded-canonicality argument (s ≥ D_p+1
+  forces 2^t ≥ D + D_p(D−y) > D, and both equality cases force odd D_p > 1
+  to divide a power of two), and the single-shift forcing (membership is a
+  geometric-sequence coincidence, unique mod ord once certified); (d) the
+  strongest attack is exhibited, not asserted — the AR-13 onset
+  counterexample was reproduced at this seat TWICE: a fresh leg-B rerun
+  (printed `REFUTATION ONSET-WITHIN-ONE FALSE` at exactly the two cells) and
+  this seat's OWN independent direct-modular computation (per-t modpow +
+  exact division, not leg B's coupled recurrence): first λ ≠ 0 at t=98
+  (λ = ∓1) at (46,29)→(65,41) and t=216 at (84,53)→(149,94), both signs,
+  with D·D_p > 2^99 and > 2^217 exactly — so the real-log distance strictly
+  exceeds 1 at those two cells while all six other non-base pairs satisfy
+  within-1 (onsets 6/16/35/63/98/134/216 confirmed independently); the
+  report honestly names the author's floored surrogate prints
+  (`t=98 … ~99`, `t=216 … ~217`, reproduced in the fresh baseline output at
+  this seat) and takes the literal reading of the frozen words "within 1 of
+  log2(D_k D_{k-1})"; (e) the sanctioned read reproduced fresh at this seat
+  (parent tip 409cdd536f2e unchanged since filing; L146/L147 tier 1,
+  L260/L261 tier 2, L343 tier 1, L568 tier 0, zero stale marks) and the
+  dual reading is filed precisely (clause-local arithmetic passes and
+  consumes none of L568's composite clauses; any transport-semantics
+  reading leans on tier-0 lead material and fails (e)).
+  The coverage finding verified in frozen bytes at this seat:
+  `window_census.py`'s only terminal line is an unconditional
+  `print("RZ_WINDOW_MEMBERSHIP DONE")` (line 96, no predicate anywhere);
+  `adversarial.py` wires only the four R2 mu-fragment cells into `FAILURES`
+  (line 246) while membership/scalar/anchor/onset quantities merely print —
+  though it does carry live asserts on integrality/canonicality/transport-
+  unit (lines 141–238). Nuance, not verdict-bearing: adversarial.py's own
+  docstring discloses "route verdicts are reports, not assertions" — the
+  report could have quoted that disclosure; the finding stands regardless
+  since the page presents window_census.py as the exhaustive-membership
+  evidence and no mutation of its advertised counts can make it fail.
+  Fresh reruns at this seat from the README's exact commands, judged on
+  printed output: author baseline (five blobs MATCH, three programs ran,
+  census rows and `first lambda` lines reproduced), leg A
+  (`ALL ALGEBRAIC MEMBERSHIP CHECKS PASS`: five orders certified, six shift
+  classes with hits 200000/199973/199916/0/0/0, shifts
+  1686/1001113/1146192361748037144726 and the two out-of-window solutions,
+  four divisor-projection nonmembership certificates; per-shift `MUTATION
+  delta+1 FAILS` printed live), leg B (`ALL RECURRENCE CHECKS PASS; ONE
+  ASSERTED QUANTITATIVE CLAUSE REFUTED`: 16 window rows, μ = 1/1, 1/1,
+  11/1, 13/73, four anchor lifts −63843/+71674/−108069/+159673 at
+  t=63905/71736/108286/159890, twin seam half-order 18107527734 with
+  anchored minima 10214057/19344295, 118/117 alternate minimizers over 12
+  u-classes; live mutations `replacing 5>=11 is live FALSE` and `drop
+  sigma*2^t FAILS` printed). Every count and value in the report matches
+  the fresh output.
+  Report-killer hunt: no claimed attack lacks its exhibit; no leg passes
+  independently of what it checks (both independent legs print named live
+  failing mutations in their own fresh output; the author legs' inability
+  to fail is itself the filed coverage finding, not a verifier leg);
+  legs A/B verified structurally disjoint from the author code by
+  mechanism inspection (algebraic elimination + order certificates +
+  interval overlap vs dictionary census; coupled doubling recurrence with
+  post-hoc reduction vs per-t transport units). Lots 1–3 verdict-bearing
+  sections byte-untouched (the final REPORT.md hunk's only deletions are
+  the seven lot-4 PENDING stubs; earlier hunks confine to header,
+  Independence, Harness index). Exactly one lot-level verdict word per lot,
+  spelled in full (lines 495/771/1023/1287). PENDING count 0. Memory
+  (`lots.md`, `state.md`) updated and consistent with the filing. No
+  `math/`/`wiki/`/`helm/` path changed. Inbox 0 total at this seat (seal
+  holds, no UUIDs to log); subscriptions empty. The mandated priority-6
+  four-line verdict summary is COMMIT's to send, post-audit, this
+  iteration — flagged for COMMIT, not sent from this seat.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+  hash — the entire claim-bearing surface lives under the node tree, which
+  the token excludes by design; the corpus surface is untouched). Exact
+  command run, from the worktree root with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool3/.fractal/main.collatz.g2p.verify_g2p_pool3/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
