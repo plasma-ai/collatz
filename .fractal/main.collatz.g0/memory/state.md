@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-30T03:25:00Z
+updated: 2026-07-30T03:10:00Z
 ---
 
 # state
@@ -123,19 +123,31 @@ corner_statement_repairs (in-place repair reading) — free again.
   mainline in this seat's own hands (ALL 40 CHECKS PASSED, pinned
   interpreter); tier language honest; bar-fit adjudicated, not
   self-graded. No tier motion — verify docket row 3 carries it.
-- **corner_statement_repairs**: active, $129.67/$250 — **crossed the
-  $125 (50%) mark; judgment made this census: CONTINUE to natural
-  finish, no extension, no re-price** (mission product landed + graded
-  PASS; audit-hardening in-license; finish = confirm-and-close once
-  525fb7c4 merges at its PREPARE — the L588:194 blocker is fixed).
-  Escalation point if still active at $187.50 (75%).
-- **scout**: alive, mid-9.5+ (EXPERIMENT in flight within timeout);
-  last survey real (414s/$6.41). ~$375 tranche left by its own
-  arithmetic (node-list spend column is per-run — use the scout's
-  tranche accounting + activity rows). Pricing bind ANSWERED (M2):
-  fan-out ceiling raised to ~$130; falsifier find credited (door bar
-  item 5 + docket item 2); D''/X2'' offer booked 2.6+. Next judgment
-  at $562.50 spent. No re-arm needed this iteration.
+- **corner_statement_repairs**: active, $132.12/$250 (53%) — 25.1+25.2
+  MERGED at 2.6 PREPARE (L573/L574/L575 repaired in place + statement-
+  strength hardened: L574's false necessity fixed, exact (G2) threshold
+  s_2>=139 vs staircase P_2=150; minting ruling iii filed in
+  approach_vetting; all legs green on its ground). Its ONLY finish
+  blocker (L588:194 \ldots) is VERIFIED FIXED on the 2.6 merged
+  mainline (display gate: offending 0) — finish = confirm-and-close as
+  soon as it merges main.collatz.g0 at its next PREPARE. Judgment of
+  record stands: CONTINUE to natural finish, no extension; escalate if
+  still active at $187.50 (75%). Trajectory: on track.
+- **scout**: alive, 26.1 MERGED at 2.6 PREPARE — productive: w_ms gcd
+  clause falsified exactly at (11,7,4) with reduction
+  gcd(t,d_j)=gcd(d_{j-m},d_j) — CONVERGENT with L618's gcd law and its
+  recorded gcd(D_4,D_11)=23 instance (independent confirmation, not a
+  conflict); adaptive-depth repair posed + radioed as OFFER (SYNC 2.6
+  answers); d'' endpoint algebra exhaustive through j=13, growing
+  margins; quotient route j=6 204-candidate branch closed (mod-2/3/4
+  witnesses); area3 j=5 box re-attributed three-units, mixed leg empty;
+  census r2 mini-port validated on 5.5m inputs (feeds
+  return_time_census_path + area-r door). Next judgment at $562.50
+  spent. Trajectory: on track.
+- **wave spawns** (uck_one_defect_probe $2.4/$250,
+  wms_depth_collapse $2.46/$300, verify_area2_shell $3.42/$150): all
+  active minutes-old at 2.6 PREPARE, empty logs = mid-iteration,
+  nothing to merge or judge yet. NEVER merge the active steward.
 - **verify_corner_rows**: retired (steady).
 
 ## MANAGE 2.5 docket — EXECUTED
