@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:35:00Z
-updated: 2026-07-30T15:48:08Z
+updated: 2026-07-30T19:44:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
@@ -28,8 +28,10 @@ updated: 2026-07-30T15:48:08Z
 cone-certificate dynamic program (52,407 transitions, uniform floors
 14 to 300 bits, 30 par-deflation checks in [-8,0], both mutations
 firing), the two bounded adaptive deficit hunts (901,632 transitions,
-max deficit 19 bits, no 32-bit event) with their JSON records, and
-the exact cocycle form of the open obstruction.
+max deficit 19 bits, no 32-bit event) with their JSON records, the
+exact cocycle form of the open obstruction, the increment-law and
+chain-lift probes with their records, the exact borrowing witness,
+and the 31.4M-state window-tree starvation exhaust.
 
 ***
 

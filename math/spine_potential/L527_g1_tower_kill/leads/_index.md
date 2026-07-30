@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T16:31:05Z
+updated: 2026-07-30T19:44:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -119,6 +119,19 @@ an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
 
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
+and along consecutive pd times the depth increment is pinned to within
+5/3 of (2/3)(pd gap); under a polynomial height envelope the pd times
+have density >= 2/5, measured tight on the live H1 words. The
+near-critical greedy word FAILS H1, so the band-to-digit transfer's
+previous kill lay outside the G1 class -- but W-star, an explicit greedy
+word, is in DIV*+H1 with polynomial height AND quadratic subword
+complexity (p(K) <= 13K^2, proved via an exact rotation coding of its
+boundary band), so the transfer's exclusion law fires: W-star has no
+nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
+binary digits -- a proved TIF* instance on L527's own supply class,
+at candidate-proof rung. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
 form in published coordinates is a slice of the open half of the
@@ -199,9 +212,12 @@ answer.
 realizing a V-sustainable pd-interval of clock length L bounded below
 by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
 fixed-t rung is candidate-proved; the printed shelf holds no
-antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
-counting face must fund G_V — census growth signal, the exact r_V
-selection threshold, the fixed-F ordered-residue mechanism open.
+antecedent. Obstruction (a) is CLOSED by the relaxation wall;
+obstruction (b) closes as a question (the pin-floor transfer is an
+identity — per-anchor pin floor = R_ell exactly); the counting face
+must fund G_V, re-priced to the dip-survival frontier (windows inert
+at the minimum), whose rateless form is termination-strength and
+whose needed rigidity strictly contains the pin route's posed gap.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
 dichotomy's surviving shape (f). FLOOR's word law is exactly
@@ -251,12 +267,24 @@ the same way; and the bridge's rung-numerator family is a bijective
 re-encoding of nu(w), so no bridge-internal coordinate can help.
 Closes the structured-numerator obligation as posed.
 
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
+demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
+one-sided interval [0,L], eventually quantified) -- an equivalent
+formulation, never a reduction, and the fourth lane of one coordinate
+system. The band-to-digit collision cannot exclude L614's saturation
+word at ANY K (complexity x height for K >= 261, the exact cylinder
+R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
+firing data. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
 and a self-contained candidate proof (specialized 2-adic Tschakaloff
 lemma, certificate 3^89 < 2^144) gives irrationality for the whole
 even-AP family plus eventual-tail shifts -- the first explicit
-DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+DIV*-and-H1 family carrying TIF*'s conclusion; the collapse and the
+proof's algebra are parity-free in the increment, extending the
+covered family to every integer increment including the canonical
+L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
