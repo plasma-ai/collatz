@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T20:51:48Z
+updated: 2026-07-29T21:32:16Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -32,6 +32,14 @@ the source bank is exponential in the landing depth. Elementary +
 effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
+infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
+suffices for this shell even where effective rate-law programs
+rightly price such statements dead; the height-darkness opt-in
+(alpha) is the single gate now guarding the Baker, subspace, and
+zero-multiplicity corners, and its discharge would buy this shell
+more than a rate law.
 
 [[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász

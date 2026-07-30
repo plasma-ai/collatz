@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-29T14:34:33Z
+updated: 2026-07-29T23:52:19Z
 ---
 
 # memory
@@ -23,6 +23,13 @@ the pricing calibration — pruned in place each iteration.
 [[orientation_events|orientation_events]]: Orientation anomalies and their resolutions — races, brief misses,
 and merge events settled outside PREPARE's normal pass. Pruned in
 place; an entry drops when its lesson is absorbed or moot.
+
+[[verify_docket_2|verify_docket_2]]: The staged commissioning spec for this front's second pooled verify
+steward — rows, dependency order, freeze procedure, cap, and
+profile. Status: STAGED, fires at the FIRST MANAGE after the mint
+wave lands (blocked on the root's id grant). Not silently droppable:
+if ids never land, this debt files on each surviving claim's roadmap
+at the finish gate.
 
 ***
 

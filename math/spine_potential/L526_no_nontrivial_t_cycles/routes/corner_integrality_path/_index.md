@@ -82,15 +82,21 @@ navigation, never standing.
    corner_window door]]).** The posed sub-problem of record, with two
    priced purchases: the named one-bit-slack integrality residue M92+
    at the corner cell (arithmetic, in-tree -- the statement of record
-   is [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]],
-   the sparse-comb family excluded whole at tier 0, with
-   [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
+   was [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]]
+   with [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalisation and
    [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence any successor family must clear first; the standing
-   rows exclude 55.53% of L229's printed window exactly, leaving
-   2999134612042387894158 live odd minima, and every filed exclusion
-   so far subtracts zero of them), or the floor buy to
+   design fence; all three are REFUTED AS STATED by the commissioned
+   verify docket, each on a consequence or quantifier clause, with
+   the core exclusions surviving as fragments -- the sparse-comb
+   nonintegrality theorem whole, Theorem G at depth 1, the orbit
+   laws and corner caps under v_2(n+1) < A -- and each row's repair
+   spec on its card; the in-tree purchase re-poses from the repaired
+   statements, and until they re-enter the verify channel the
+   residue purchase prices from fragments only. The rows' honesty
+   clauses were never the exposure: every filed exclusion subtracts
+   zero of the 2999134612042387894158 live odd minima either way.
+   The second purchase is the floor buy to
    X* = 17233559145553948757361 (a computation owned by the
    operator, not this tree; L230 certifies the price both ways). A
    third purchase is priced by measurement: the window-restricted
@@ -118,13 +124,22 @@ navigation, never standing.
    extend the ladder per-m and never terminate on their own; the kill
    needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
    m. The named next stratum -- the two-defect corner/straddle word
-   family past L372's shell -- is landed:
-   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]] closes it
-   at every convergent level (tier 0, candidate proof pending
-   independent audit), by staircase normalizations of the exact
-   collapse rather than by new S-unit machinery, and the surviving
-   frontier re-aims at the area-3 stratum and the
-   bounded-area-to-global bridge -- both charted with owners on
+   family past L372's shell -- split under audit:
+   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s dossier
+   is refuted as stated on its uniform bridge (Lemma SZ; exact
+   0.003433 margin deficit; repair spec on the
+   [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier
+   door]]), while the single-seam ray is closed at EVERY magnitude by
+   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+   (candidate proof, tier-1 inputs only) and shown cycle-vacuous
+   above magnitude 1. The quantitative frontier is now enumerated:
+   at j = 7 the one-shift cover closes 96.1% of the r = 2 family
+   (100% of the 107184 in-window configurations), leaving a 7357-row
+   residual concentrated on the straddle class (2514 of 2772 resist)
+   -- the instrument surface this gap prices shrank 25-fold by
+   enumeration, and the surviving frontier re-aims at the straddle
+   class, the area-3 stratum, and the
+   bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
    s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is
    the Delta-consuming shape this gap names. Theorem M's m-band fence

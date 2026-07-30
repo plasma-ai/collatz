@@ -140,7 +140,7 @@ def check_level_growth(jmax: int) -> None:
         rate = (counts[hi] / counts[lo]) ** (1.0 / (hi - lo))
         assert 1.32 < rate < 1.35, (root, rate)
         print(f"     root {root}: N_{jmax} = {counts[hi]}, rate over "
-              f"j={lo}..{hi} = {rate:.6f}   (4/3 = 1.333333)")
+              f"j={lo}..{hi} = {rate:.6f}   (4/3 = 1.333333...)")
     # target exceeds ambient.  Every counting exponent on this ladder is >= 9/10
     # (0.9502, 0.96, 1), and 2^(9/10) > 4/3 by the cheap exact comparison
     # 2^9 = 512 > (4/3)^10.

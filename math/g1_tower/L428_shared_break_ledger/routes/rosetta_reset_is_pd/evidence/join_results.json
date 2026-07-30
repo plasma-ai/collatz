@@ -1,0 +1,81 @@
+{
+  "all_pass": true,
+  "bounds": {
+    "seed_max": 5000,
+    "selected_large_seeds": [
+      27,
+      703,
+      26623,
+      1048575,
+      908577341
+    ],
+    "step_cap": 100000
+  },
+  "checks": {
+    "clearance_transport": true,
+    "consecutive_pd_times": true,
+    "domain_nonempty": true,
+    "l241_budget": true,
+    "l241_slack_is_ceiling_residue": true,
+    "l305_strict_interior_identity": true,
+    "last_pd_index_conversion": true,
+    "reset_identity": true
+  },
+  "counts": {
+    "eligible_pd_reset_pairs": 33096,
+    "l241_saturated": 6380,
+    "seeds": 5003,
+    "slack_1": 3980,
+    "slack_2": 3498,
+    "slack_3": 4568,
+    "slack_4": 14670
+  },
+  "failures": [],
+  "formulation": "For a positive-clearance reset between pd anchors, s=e-ceil(Q/5) is the last pd time; L305 and L241 become the reset identity after this exact index conversion.",
+  "mutation_controls": {
+    "adjacent_instead_of_strict_gap_fails": true,
+    "anchor_gap_without_index_conversion_fails": true
+  },
+  "mutation_witnesses": [
+    {
+      "adjacent_N": 2,
+      "kind": "adjacent_gap",
+      "rp": 4,
+      "s": 2,
+      "seed": 7,
+      "strict_h": 1
+    },
+    {
+      "adjacent_N": 2,
+      "kind": "adjacent_gap",
+      "rp": 6,
+      "s": 4,
+      "seed": 9,
+      "strict_h": 1
+    },
+    {
+      "adjacent_N": 2,
+      "kind": "adjacent_gap",
+      "rp": 3,
+      "s": 1,
+      "seed": 11,
+      "strict_h": 1
+    },
+    {
+      "adjacent_N": 2,
+      "kind": "adjacent_gap",
+      "rp": 5,
+      "s": 3,
+      "seed": 14,
+      "strict_h": 1
+    },
+    {
+      "adjacent_N": 2,
+      "kind": "adjacent_gap",
+      "rp": 2,
+      "s": 0,
+      "seed": 17,
+      "strict_h": 1
+    }
+  ]
+}

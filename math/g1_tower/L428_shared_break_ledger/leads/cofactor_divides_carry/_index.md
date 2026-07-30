@@ -76,3 +76,60 @@ it: spending the coprimality constraint inside an adaptive-coset argument on
 the `g ≡ 1` face — the mantissa sequence there is pairwise coprime at
 consecutive steps while depths grow, a constraint the covariance lane can
 condition on.
+
+**The window form's size reading — the churn price.** Chaining THEOREM U
+across a window of `r` hops gives `m_{k+r}·2^A = 3^D·m_k + C_r` with the
+compounded carry
+`C_r = Σ_{i<r} 3^{(depths after i)}·2^{(exponents before i)}·(2^{g_{k+i}} − 1)`,
+and the same one-liner yields `gcd(m_k, m_{k+r}) | C_r`. Two facts the
+divisibility alone does not spend:
+
+- **`C_r` is mantissa-free and schedule-local in size**: every term is a
+  product of window depths, gaps, and Mersenne carries, so
+  `log2 C_r = O(Σ window depths and gaps)` — it does not carry `log m`.
+  (The presentation `c' = 2^ν m_B − 3^O m_A` looks height-heavy; the sum
+  form shows the heights cancel.)
+- **`C_r > 0` always on the plus lane** — every term positive, the +1's
+  one-sided carry ([[wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s
+  datum) — so the divisor is never the zero integer and the law has no
+  degenerate fiber.
+
+**Consequence (large-prime non-recurrence).** Any prime of `m_k` exceeding
+the window's schedule budget divides no `m_{k+r}` within that window:
+financed spikes on schedule-cheap windows are built from mantissa material
+that is fresh or small. This extends the anchor-hop freshness above to all
+`r` with an explicit, mantissa-free price, and it reads exactly the churn
+face of [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]] — the
+stream must churn its mantissas or pay gaps. Exact spot evidence: the
+telescope identity, the divisibility, `C_r > 0`, and
+`bitlength(C_r) <= D·log2 3 + A + 8` hold with zero failures over 8,683
+windows (`r <= 8`, 65 seeds including 908577341), with the
+drop-one-carry-term mutation refuted.
+
+**The consumer obligation, stated exactly.** To convert this price into a
+tower-horn kill one must prove the spike-window budget lemma: under the
+tower demand, financed spikes recur within windows whose schedule budget is
+`o(the prime mass their mantissas must carry)`. That lemma is genuinely
+open and informative in either direction — its failure would itself be the
+sharp stone "the demand can be financed forever on schedule-cheap prime
+mass." It is demand-rate ground; adoption and prosecution are the owning
+front's.
+
+**The saturation fence (sharpening; exact, with a written proof).** The
+law's bound is exactly attained on an unbounded family: for every `t ≥ 0`,
+the hop `(d, g, d') = (1, 2, 2)` with `m = 3(5 + 32t)`, `m' = 3(1 + 6t)`
+has `gcd(m, m') = 2^g − 1 = 3` — the full carry, at every height
+(Euclidean argument in `evidence/saturation_proof.md`, checked on all
+100,001 members through `t = 100000`; in the classified suffix, 18,650 of
+20,001 pairs are consecutive pd anchors with positive clearance `Q = 2`).
+And on financed windows generally there is no generic daylight between the
+carry and the recurring prime mass: over 5,272,477 exact windows
+(831,829 hops, 50,002 seeds; telescope, positivity, divisibility,
+size-bound, and first-attainer checks all green, three mutation controls
+fired), the bit-length margin `bits(C_r) − bits(p_max)` on the 25,073
+recurring-prime financed windows has minimum, median, and 75th percentile
+all 0 (maximum 11). Consequence for every consumer: unbounded height and
+pd financing alone cannot force actual-carry daylight — the spike-window
+budget lemma above must obtain its separation from the tower demand's
+large-spike/schedule-cheap condition, never from the divisibility law or
+ordinary financed-event statistics.
