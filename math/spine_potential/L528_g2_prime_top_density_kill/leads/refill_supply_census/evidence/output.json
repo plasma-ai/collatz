@@ -1,0 +1,61 @@
+{
+  "bounds": {
+    "anchor_hops": 10000,
+    "schedule_seed": 119802315326834,
+    "word_step_cap": 100000,
+    "word_steps": 50171
+  },
+  "census": {
+    "checkpoints": {
+      "10": {
+        "max_phi": 3,
+        "record_only_refill": 2,
+        "refill_events": 2,
+        "total_over_log2_h_plus_1": 1.1562593052715515,
+        "total_per_hop": 0.4,
+        "total_positive_refill": 4
+      },
+      "100": {
+        "max_phi": 3,
+        "record_only_refill": 2,
+        "refill_events": 21,
+        "total_over_log2_h_plus_1": 6.308000295394895,
+        "total_per_hop": 0.42,
+        "total_positive_refill": 42
+      },
+      "1000": {
+        "max_phi": 3,
+        "record_only_refill": 2,
+        "refill_events": 213,
+        "total_over_log2_h_plus_1": 42.740075216246744,
+        "total_per_hop": 0.426,
+        "total_positive_refill": 426
+      },
+      "10000": {
+        "max_phi": 3,
+        "record_only_refill": 2,
+        "refill_events": 2212,
+        "total_over_log2_h_plus_1": 332.9355605831715,
+        "total_per_hop": 0.4424,
+        "total_positive_refill": 4424
+      }
+    },
+    "final_phi": 3,
+    "initial_phi": 1,
+    "max_phi": 3,
+    "record_only_refill": 2,
+    "refill_events": 2212,
+    "total_positive_refill": 4424
+  },
+  "controls": {
+    "ratio_total_to_record": 2212.0,
+    "total_vs_record_refill_distinguished": true
+  },
+  "logical_scope": "finite CRT-realized prefix; not a single infinite divergent orbit",
+  "realizer": {
+    "all_hop_identities_verified": true,
+    "all_parities_verified": true,
+    "bits": 50171,
+    "tame_prefixes_W4": 50171
+  }
+}

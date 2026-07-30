@@ -1,0 +1,57 @@
+{
+  "mode": "full",
+  "optimized_mode_safe": true,
+  "suites": {
+    "rv": {
+      "command": [
+        "/Users/aturner/.pyenv/versions/plasma/bin/python",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/util/rv_check.py",
+        "--output",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/rv_results.json"
+      ],
+      "exit_code": 0,
+      "sentinel": "all exact/interval assertions passed",
+      "sentinel_seen": true,
+      "passed": true,
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/rv.log"
+    },
+    "sharpness": {
+      "command": [
+        "/Users/aturner/.pyenv/versions/plasma/bin/python",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/util/sharpness_check.py"
+      ],
+      "exit_code": 0,
+      "sentinel": "ALL EXACT ASSERTIONS PASSED",
+      "sentinel_seen": true,
+      "passed": true,
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/sharpness.log"
+    },
+    "feasibility": {
+      "command": [
+        "/Users/aturner/.pyenv/versions/plasma/bin/python",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/util/feasibility_check.py"
+      ],
+      "exit_code": 0,
+      "sentinel": "ALL EXACT ASSERTIONS PASSED",
+      "sentinel_seen": true,
+      "passed": true,
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/feasibility.log"
+    },
+    "resolvent_n9_repair": {
+      "command": [
+        "/Users/aturner/.pyenv/versions/plasma/bin/python",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/util/resolvent_assertion.py",
+        "--terms",
+        "40",
+        "--output",
+        "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/resolvent_results.json"
+      ],
+      "exit_code": 0,
+      "sentinel": "RESOLVENT EXACT ASSERTIONS PASSED",
+      "sentinel_seen": true,
+      "passed": true,
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/g2_divergence/L585_regular_variation_capacity_package/evidence/output/resolvent_n9_repair.log"
+    }
+  },
+  "all_passed": true
+}

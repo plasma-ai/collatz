@@ -124,21 +124,28 @@ navigation, never standing.
    extend the ladder per-m and never terminate on their own; the kill
    needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
    m. The named next stratum -- the two-defect corner/straddle word
-   family past L372's shell -- split under audit:
+   family past L372's shell -- now holds candidate uniform proofs on
+   BOTH halves:
    [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s dossier
-   is refuted as stated on its uniform bridge (Lemma SZ; exact
-   0.003433 margin deficit; repair spec on the
+   is candidate-repaired, audit pending (Lemma SZ re-derived at
+   exact integer predicates after its commissioned audit's exact
+   refutation; status on the
    [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier
-   door]]), while the single-seam ray is closed at EVERY magnitude by
+   door]]), and the single-seam ray is closed at EVERY magnitude by
    [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    (candidate proof, tier-1 inputs only) and shown cycle-vacuous
-   above magnitude 1. The quantitative frontier is now enumerated:
-   at j = 7 the one-shift cover closes 96.1% of the r = 2 family
-   (100% of the 107184 in-window configurations), leaving a 7357-row
-   residual concentrated on the straddle class (2514 of 2772 resist)
-   -- the instrument surface this gap prices shrank 25-fold by
-   enumeration, and the surviving frontier re-aims at the straddle
-   class, the area-3 stratum, and the
+   above magnitude 1. The straddle residual this gap priced is
+   closed per-configuration by the repaired bridge (7357/7357 at
+   j = 7, all 2514 resisting straddles included; the instrument is
+   the mixed X2 shift already in the cover), pending the same audit.
+   The instrument note gains the Cond_r pointer: the staircase cover
+   is r-free (the
+   [[g0_cycles/L576_uniform_area2_exclusion/leads/area_r_staircase_cover/_index|area_r_staircase_cover
+   lead]]) -- one linear level condition Cond_r plus the depth-m
+   collapse W_mS is the entire cost of raising the seam count, so
+   the r >= 3 door question is where this gap's "every m > 92 at
+   once" pressure goes next. The surviving frontier re-aims at the
+   area-3 mixed strata and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
    s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is

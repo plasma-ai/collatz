@@ -31,9 +31,10 @@ statement: |
   R_p -> infinity with divergent reciprocal sum, a disjoint-scope
   second factor. (b) THE FAKE-DIV CELL IS EMPTY: no divergent orbit
   is cofinally tame with CONVERGENT reciprocal sum -- tame
-  cofinality forces the divergent-sum side; so on divergent orbits
-  cofinal tameness and divergent reciprocal sum are equivalent,
-  and the factorization is exact, not just sufficient. Quantified
+  cofinality forces the divergent-sum side (one direction only: the
+  converse, divergent sum forcing cofinal tameness, is not claimed);
+  the cell's emptiness is what makes the factorization exact, not
+  just sufficient. Quantified
   dip cost: a W-tame time p with x_p >= 2^d has banked reciprocal
   mass sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0). (c) V1 IS A
   PROVABILITY GAP and +1-EXCLUSIVE: any counterexample to the

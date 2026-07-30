@@ -1,0 +1,183 @@
+{
+  "bounds": {
+    "deep_rung_min": 5,
+    "max_modulus": 6000000,
+    "max_steps": 6000000
+  },
+  "deep_scale_ratios": [
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 1015513,
+        "numerator": 1560000
+      },
+      "rung": 5,
+      "sign": "+1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 1015513,
+        "numerator": 4040000
+      },
+      "rung": 5,
+      "sign": "-1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 1738366812781,
+        "numerator": 2042811400000
+      },
+      "rung": 6,
+      "sign": "+1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 1738366812781,
+        "numerator": 3868859000000
+      },
+      "rung": 6,
+      "sign": "-1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 420491770248316829,
+        "numerator": 711018613183400000
+      },
+      "rung": 7,
+      "sign": "+1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 420491770248316829,
+        "numerator": 491144956386200000
+      },
+      "rung": 7,
+      "sign": "-1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 40432553845953101497907,
+        "numerator": 39819419521698545000000
+      },
+      "rung": 8,
+      "sign": "+1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 40432553845953101497907,
+        "numerator": 100410310742824235400000
+      },
+      "rung": 8,
+      "sign": "-1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 6658797337875234031939788887132653648015943,
+        "numerator": 1026022316241296664388822090587702383400000
+      },
+      "rung": 9,
+      "sign": "+1"
+    },
+    {
+      "minimum_times_W_over_D": {
+        "denominator": 6658797337875234031939788887132653648015943,
+        "numerator": 3112792385102206243316031162791291764200000
+      },
+      "rung": 9,
+      "sign": "-1"
+    }
+  ],
+  "interpretation": "The full-period divisor sieve does not transport verbatim to a fixed offset window: division shifts the target offset outside the window. The scale ratios are exact fractions, not a probabilistic assertion.",
+  "result": "PASS",
+  "subgroup_checks": [
+    {
+      "D": 5,
+      "minimum": 1,
+      "period": 4,
+      "principal_coset": true,
+      "principal_divisors_of_minimum": [],
+      "rung": 2,
+      "sign": "+1"
+    },
+    {
+      "D": 5,
+      "minimum": 1,
+      "period": 4,
+      "principal_coset": true,
+      "principal_divisors_of_minimum": [],
+      "rung": 2,
+      "sign": "-1"
+    },
+    {
+      "D": 13,
+      "minimum": 1,
+      "period": 12,
+      "principal_coset": true,
+      "principal_divisors_of_minimum": [],
+      "rung": 3,
+      "sign": "+1"
+    },
+    {
+      "D": 13,
+      "minimum": 1,
+      "period": 12,
+      "principal_coset": true,
+      "principal_divisors_of_minimum": [],
+      "rung": 3,
+      "sign": "-1"
+    },
+    {
+      "D": 7153,
+      "minimum": 1,
+      "period": 1705,
+      "principal_coset": true,
+      "principal_divisors_of_minimum": [],
+      "rung": 4,
+      "sign": "+1"
+    },
+    {
+      "D": 7153,
+      "minimum": 11,
+      "period": 1705,
+      "principal_coset": false,
+      "principal_divisors_of_minimum": [],
+      "rung": 4,
+      "sign": "-1"
+    },
+    {
+      "D": 5077565,
+      "minimum": 39,
+      "period": 1001140,
+      "principal_coset": false,
+      "principal_divisors_of_minimum": [
+        {
+          "divisor": 3,
+          "divisor_dlog": 942251,
+          "quotient": 13,
+          "quotient_target_offset": 202742
+        }
+      ],
+      "rung": 5,
+      "sign": "+1"
+    },
+    {
+      "D": 5077565,
+      "minimum": 101,
+      "period": 1001140,
+      "principal_coset": false,
+      "principal_divisors_of_minimum": [],
+      "rung": 5,
+      "sign": "-1"
+    }
+  ],
+  "window_sieve_scope_counterexample": {
+    "D": 5077565,
+    "divisor": 3,
+    "divisor_dlog": 942251,
+    "minimum": 39,
+    "minimum_offset": 143853,
+    "quotient": 13,
+    "quotient_target_offset": 202742,
+    "rung": 5,
+    "sign": "+1"
+  }
+}

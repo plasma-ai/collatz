@@ -90,3 +90,70 @@ carries no model field — 6.3 precedent, disclosed each time.
   audits that materially changed grades (fixed-κ prose refuted, cofactor
   saturation family, band-form adversarial audit). Adversarial deepening
   audits are worth their line item — keep them in future EXPERIMENT briefs.
+
+## 6.6 operational findings
+
+- **EXPERIMENT scratch contract vs plan wording**: the detached seat purged
+  tmp/experiment/ at step start per its live contract, overriding the 6.6
+  plan's "6.5 tree stays in place" line (disclosed in SUMMARY.md). Nothing
+  evidentiary lost — 6.5 evidence was already durable in the ledger and
+  corpus filings. Rule for future PLANs: never write plan lines that assume
+  prior-iteration tmp/experiment/ artifacts survive EXPERIMENT; archive
+  expectations belong to the step that owns the scratch.
+- **Probe-heavy no-fan-out iteration worked**: 11-item docket (8 core + 3
+  stretch) all reached terminal verdicts in one detached 2h step; RERUN +
+  AUDIT clean. Adversarial deepening again changed grades (P5's fitted
+  constant killed only at the 256-bit horizon; P2's constant growth
+  40→58) — keep the deepening line item.
+- **Pre-staging sources at PLAN de-risks source-gated probes**: fetching
+  the two PDFs at PLAN time (arXiv direct; AMS was Cloudflare-walled —
+  fall back to arXiv successors) let the detached seat run source reads
+  offline. Keep the pattern.
+
+## 24.1 operational findings (SURVEY)
+
+- **Width-6 fable fan-out costs ~$70–75 billed to the SURVEY session, not
+  the priced $56**: one platform-side interruption (`[Request interrupted
+  by user]` injected into agent 01's transcript ~34 min in — not an agent
+  error) triggered the workflow runtime's auto-retry, and the retry ran 63
+  min before the salvage kill — double-billing that angle. Next PLAN prices
+  the fan-out line with a one-retry contingency (~+$10) or holds width 5.
+- **Salvage law exercised**: at the session-budget salvage point the
+  straggler was TaskStop'd and the weave landed with 5/6 reports; the
+  failed angle is marked FAILED in the manifest, its computational core
+  routed to EXPERIMENT (E1/E2), its statement-level ground left open for
+  the next PLAN. A complete LEADS.md beat the sixth report.
+- **Poll mechanics on this surface**: a plain Bash poll gets backgrounded
+  at 120s — pass the explicit `timeout` parameter (up to 600000 ms) to hold
+  the seat with foreground polls. `sleep` inside `sh -c` under `timeout`
+  works; the 6.5 `tail -f` pattern also fine. Mid-flight session drawdown
+  is the agents billing live (expected; ~$0.6–0.7/min at width 6).
+- **Pre-staged fetch was a trap once**: my PLAN-time arXiv fetch of
+  2603.11066 returned a 20-pp object; the TRUE 233-pp v6 was already
+  staged in the corpus library — check `math/library/` BEFORE fetching,
+  and treat page-count mismatches as version questions, not record errors.
+
+## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
+
+- **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`
+  must not be modified, moved, or appended to until the
+  main.collatz.verify_garcia_tal verdict radio — the sha256 manifest is the
+  docket's ground truth. THIS CONFLICTS with EXPERIMENT's scratch contract
+  (purges tmp/experiment/ at step start): the next EXPERIMENT dispatch brief
+  MUST carve out that directory explicitly, and if the seat cannot honor the
+  carve-out, EXPERIMENT stands down on scratch reset and works beside it.
+- **Hardness-frontier redirect is in force** (captain direct order, root
+  3A0A0064 reinforces; it arrived after the paid 24.1 survey): it governs
+  the next survey's aim; hardness-frontier leads route through root triage;
+  kill-shell sketch-map duty unchanged. Docket-relevant Garcia–Tal
+  supplements (strengthenings, corrections, refutations, citing papers)
+  radio p7 to ROOT, never to the sealed verifier.
+- **REVIEW was defunded at 24.1** ($3.41 allowance after a $116.6 upstream
+  burn; produced nothing durable — grading moved to COMMIT). Root causes:
+  the fan-out retry double-bill (+$15) and EXPERIMENT's full five-probe line.
+  Next PLAN: price the fan-out with the one-retry contingency, cap EXPERIMENT
+  nominal at $15 when width ≥ 6, and treat REVIEW's $15 as a PROTECTED line —
+  trim SURVEY width before touching it.
+- **Garcia–Tal contingency touches five graded rows** (kill_w lane, corner
+  weld, crash train, two-lane wedge, map deltas): the next PLAN reads the
+  verdict radio FIRST — most 24.1 filing debt is verdict-gated by design.
