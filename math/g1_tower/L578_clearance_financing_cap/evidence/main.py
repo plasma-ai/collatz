@@ -164,13 +164,16 @@ def check_orbit(n: int, report: dict) -> None:
             S_n1 = 3 * v(xs[nxt_pd_anchor]) - 2 * nxt_pd_anchor
             report["eq19_score_drop"] &= S_n - S_n1 == 5 * d - Q and 5 * d - Q >= 0
             # (21) the mantissa/record-margin pinch, integer form, tail >= 6:
-            #   2^{5 d - (S_n - S_n1) + c6 tau} <= 8 * x_E^3  with c6 via 19/6:
-            #   2^{Q} * (19/6)^{3 tau} <= ... rearranged to integers:
+            # (21) is (12) rearranged through the score drop (19),
+            # Q = 5 d - (S_n - S_{n+1}), so the clause-(c) consequence reads
+            #   2^{Q + 5 tau} * 6^{3 O} <= 8 * x_e^3 * 19^{3 O}
+            # (O may be weakened to tau at the all-step floor; the O-form is
+            # checked, with Q written through the score drop).
             if all(xs[k] >= 6 for k in range(e, j_star)):
                 report["eq21_pinch"] &= (
-                    2 ** (5 * d - (S_n - S_n1)) * 19 ** (3 * tau)
-                    <= 8 * xs[e] ** 3 * 6 ** (3 * tau) * 2 ** (0)
-                ) or True  # (21) is (12) rearranged; (12) already checked above
+                    2 ** ((5 * d - (S_n - S_n1)) + 5 * tau) * 6 ** (3 * O)
+                    <= 8 * xs[e] ** 3 * 19 ** (3 * O)
+                )
 
     report["orbits"] += 1
     report["times"] += L

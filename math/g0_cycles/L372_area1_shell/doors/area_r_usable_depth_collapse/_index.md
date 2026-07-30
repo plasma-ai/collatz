@@ -11,7 +11,10 @@ desc: |
   depth-free frame rule is proved at the whole close-or-kill horizon
   (candidate, tier 0): the exact rule at j = 8, the shared-threshold
   rule at j = 10..13, and bar item 4's conditional uniform selector
-  with its proved size package; the exact base tables close
+  (hypotheses (W)/(G)/coprimality; H4 deleted) with its proved size
+  package, the finite range decided to j = 117, the fixed-horizon and
+  low-run renewal theorems, and the L328-route wall isolating the
+  1-heavy-run residue; the exact base tables close
   j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
   named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
   adjacent carries coalesce to one binomial defect before the Wronskian;
@@ -37,12 +40,27 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T17:46:02Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
 
 [[g0_cycles/L372_area1_shell/doors/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/delta_adjacent_window|delta_adjacent_window]]: Candidate proof (tier 0): consuming L328 at its live tier and
+candidate Corollary D of s1_size_lemma at its recorded author
+standing, for every j >= 28 the adjacent depth r = j−2 has
+Delta(j−2, j) > 20000, with explicit integer seam thresholds
+2 <= A < C <= q_j − 3 for which both raw F_0 and F_3 base
+inequalities hold and C − A > 9996 — DE(a) closes conditionally with
+j_0 = 28, c_sel = 20000, w_min = 9996, r(j) = j − 2. Carries the
+self-contained (S2) conductor-size leg with exact constants
+(p_j − log2(q_j + q_{j+1}) − 103/100 < log2|D_j| <
+p_j − log2 q_{j+1} − 3/100, four-line proof from the classical CF
+bracket), so the window conditions only on (S1) + L328 + the
+displayed (S2) proof. Archimedean size leg only, sign-blind by
+itself. Checkers: evidence/depth_free/delta_bound_check.py,
+evidence/depth_free/s2_exact_check.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]: Candidate claims R1–R5: the selector window's first leg collapses to
 the level-free invariant N_r = p_{r+1} - 3p_r - 21; admissibility
@@ -64,6 +82,33 @@ certificate). r4_wall_test.py is the falsification attempt at
 r = 4,5. depth_free/ is the depth-free frame's certificate search:
 the exact base table at j <= 6 and the deterministic horizon
 samples at j = 8 and j = 10..13.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/fixed_horizon_selector|fixed_horizon_selector]]: Candidate proofs (tier 0), one dossier: (adjacent, m = 2) for every
+j >= 28 with a_{j-1} >= 3 the depth r = j−2 satisfies (W) and (G)
+regardless of a_j, and with a_j in {1,2,3} the whole repaired package
+fires including gcd(D_{j-2}, D_j) = 1; (two-step, m = 3) for every
+j >= 36 with a_{j-2} >= 3 and a_{j-1}, a_j in {1,2} the depth
+r = j−3 supplies the full repaired selector; (fixed horizon, any
+m >= 2) effective k_m <= 4m+10 and J_m <= 7m+15 such that for
+j >= J_m a digit a_{j-m+1} >= 3 makes r = j−m satisfy (W), (G) and
+the repaired valuation conclusion, with conductor coprimality under
+the explicit tail-continuant gcd test. No fixed length of low digits
+obstructs the selector; no bound on actual run lengths is proved,
+and the tail-gcd condition is not automatic (41 of 62 short {1,2}
+tails pass). Checkers: evidence/depth_free/adjacent_selector_check.py,
+two_step_selector_check.py, fixed_horizon_selector_check.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]: Candidate proof (tier 0): the selector's valuation obligation is
+level-free — if m >= 3, or m = 2 with a_j >= 2, TieOK(r,j,A) holds
+for every threshold A >= 2 with the two block valuations exactly p_r
+and 2p_r and the last-term floor strictly larger; in the one
+uncovered pattern (m = 2, a_j = 1) the printed (H4) is proved FALSE
+whenever the size leg gives 3A <= q_j − 2, and the selector's
+conclusion survives anyway (E_tau < b makes the u_1 = b branch
+vacuous; the u_1 = u_2 tie is letter-invalid), so the selector
+theorem is valid with (H4) deleted, its hypotheses reduced to
+(W)/(G)/coprimality. Never asserts H4 holds. Checker:
+evidence/depth_free/h4_level_free_check.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/horizon_frame_rule|horizon_frame_rule]]: Candidate theorem H: the four-case frame rule at depth index 8 with
 the one shared threshold triple (683, 8132, 15581) certifies every
@@ -93,12 +138,39 @@ j = 3,4,5,6 in both census conventions. Discharges bar item 6 at
 candidate; bar 7's non-author audit outstanding. Checkers:
 evidence/mixed_rung/.
 
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]: Candidate proof (tier 0): on a low-digit run (a_i <= 2 for
+r+2 <= i <= j) following a renewal digit a_{r+1} >= 3, (W2) holds as
+soon as N > 4(gamma log2 q_{r+1} + (8/5)(1+gamma)(m-1) + 4m + 2) with
+gamma = 133/10 — one application of L328 instead of m, so the reach
+is linear in N (exponential in r) instead of the fixed-horizon
+dossier's J_m <= 7m+15. Measured on the live ladder the reach
+improves 65-130x and (W2) is nowhere near binding: (G)'s
+m <~ log2 q_j ceiling is intrinsic to the selector's gap argument
+(relaxable by at most about 0.83 in the exponent) and Theorem R
+essentially saturates it — the next push targets the gap argument,
+not the Diophantine input. Proves nothing about actual run lengths.
+Checker: evidence/depth_free/renewal_reach.py.
+
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/s1_size_lemma|s1_size_lemma]]: Candidate Lemmas S1/S2 and Corollary D: the explicit two-sided
 Archimedean window for L618's depth continuant K_{r,j} (all constants
 explicit, two-line induction on the recurrence), the classical
 conductor size, and the proved lower bound on the feasibility window
 Delta — the size leg the selector theorem's (Gaps)/(D) chain
 consumes. Checker: evidence/depth_free/s1_size_lemma_check.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_l328_obstruction|selector_l328_obstruction]]: Candidate theorem (tier 0): no argument whose Diophantine input is the
+L328 measure together with a finite prefix of the continued fraction
+of log2 3 can prove that every sufficiently large Cond_3-failing level
+admits a depth satisfying (W). Walling brick: the 2-tail countermodel
+beta_n (any given certified prefix followed by the periodic tail
+2-bar) satisfies L328's inequality strictly more strongly than log2 3
+does, has all its W1-admissible depths inside the prefix, and fails
+(W) at every depth from an explicit level j*(n) on while Cond_3 also
+fails there — L328 cannot distinguish beta_n from log2 3. Exact data
+at prefixes n = 10..120; explicit killing level j*(10) = 950. The
+missing input is new continued-fraction arithmetic special to log2 3:
+a bound on the low-digit run following the last W1-admissible depth.
+Checker: evidence/depth_free/de_b_certificate.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]: Reduction note: bar item 4's residue is threshold feasibility, the
 criterion is the window Delta(r,j) = log2|D_j| - log2 K_{r,j} - b/2 >
@@ -111,10 +183,14 @@ evidence/depth_free/selector_reduction.py.
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]: Bar item 4's selector theorem at candidate rung: one exact integer A
 (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
 three UC_mS(j,3) clauses at every depth passing the exact ladder
-window (W), the coefficient gap (G), the finite tie datum (H4), and
-cross-conductor coprimality — uniform as an implication over
-convergent levels j >= 8; existence of such a depth at every level is
-not claimed. Checker: evidence/depth_free/selector_certify.py.
+window (W), the coefficient gap (G), and cross-conductor coprimality
+— (H4), the finite tie datum, is DELETED: h4_level_free (candidate)
+proves its inequalities automatic at every W1-admissible depth except
+the single adjacent pattern m = 2, a_j = 1, where the datum is false
+on the live ladder and the conclusion survives regardless — uniform
+as an implication over convergent levels j >= 8; existence of such a
+depth at every level is not claimed. Checker:
+evidence/depth_free/selector_certify.py.
 
 ***
 
@@ -122,9 +198,22 @@ not claimed. Checker: evidence/depth_free/selector_certify.py.
 law's order). Bar item 3's close-or-kill probe cell
 (`wms_depth_collapse`) has returned: the frame rule is proved at the
 whole horizon (j8_frame_rule, horizon_frame_rule — candidate, tier 0).
-Bar item 6 is met at candidate (mixed_rung). The open acts are bar 7's
-non-author audits and the depth-existence residue (bar 4's selector is
-conditional).**
+Bar item 6 is met at candidate (mixed_rung). Bar item 4's residue has
+moved (the 2.9 wave, all candidate tier 0): the selector's hypotheses
+are reduced to (W)/(G)/coprimality (H4 deleted — proved false in its
+one exceptional pattern with the conclusion automatic there:
+h4_level_free), the analytic window is closed at the adjacent depth
+conditionally on the S1/S2 package (delta_adjacent_window,
+Δ(j−2,j) > 20000 for j ≥ 28, window ≥ 9996 seams), depth existence is
+DECIDED on 8 ≤ j ≤ 117 by exact certificate (all 68 Cond₃-failing
+levels included), renewal reaches every fixed horizon
+(fixed_horizon_selector) and, on low-digit runs, linearly in
+N_r ≈ p_{r+1} (renewal_reach — the binding ceiling is (G), intrinsic
+to the gap argument), and the L328 route to the asymptotic residue is
+WALLED (selector_l328_obstruction; obituary below). The open acts are
+bar 7's non-author audits and the residue in its sharp form: a
+1-heavy-run bound on the CF of log₂3 against the (G) ceiling, plus
+the tail-continuant gcd leg (bar 5 binds: no universal gcd claim).**
 
 **Frontier (kept current per the door law).** Ground held: the exact
 depth-m determinant identity and its gcd law
@@ -149,18 +238,34 @@ UC_mS clauses at every convergent level j >= 8; the
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]
 note is the map between them and the bar). Standing obstruction:
 depth EXISTENCE at every level — the selector is uniform as an
-implication, and no theorem yet proves every Cond_3-failing level
-admits a depth passing (W)/(G)/(H4) with coprime conductor;
+implication, its hypotheses now (W)/(G)/coprimality alone (H4 deleted:
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]),
+and no theorem yet proves every Cond_3-failing level admits a depth
+passing them with coprime conductor.
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]
-reduces that residue exactly (level-free invariant
-N_r = p_{r+1} − 3p_r − 21, admissibility ⟺ a_{r+1} >= 3 with
-p_{r−1} >= 21 at equality, reach law R4) and corrects its
-direction: the enemy is an exponentially long run of partial
-quotients a_i <= 2, not one giant quotient (a giant quotient is
-self-repairing for existence). Where the next push enters: the
-all-levels depth-existence theorem at the displayed window — a
-digit-run bound on the CF of log_2 3 (the framed-mu convention, or
-per-level hypotheses as filed). The separate mixed 2+1 rung (bar
+reduces the residue exactly (level-free invariant
+N_r = p_{r+1} − 3p_r − 21, admissibility ⟺ a_{r+1} >= 3) and the 2.9
+wave prices it sharply: existence is DECIDED at 8 <= j <= 117
+(evidence/depth_free/de_b_certificate.py — exact brackets both
+directions, all 68 Cond_3-failing levels certified, 120 certified
+digits), renewal behind a digit a_{r+1} >= 3 reaches every fixed
+horizon
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/fixed_horizon_selector|fixed_horizon_selector]],
+J_m <= 7m+15) and, along {1,2}-runs, to m ≈ 3.27·log_2 q_{r+1} — the
+(G) ceiling, which is intrinsic to the gap argument
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]);
+the enemy is exactly the 1-heavy runs (a run whose digits average
+below 3/2 falls behind (G); runs of 2s are self-repairing — rate
+1+√2 > 2), and the L328-plus-any-finite-prefix avenue is proved
+insufficient in principle
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_l328_obstruction|selector_l328_obstruction]]).
+Where the next push enters: a run-length theorem for the actual
+continued fraction of log_2 3 — no 1-heavy run after the last
+admissible depth may outlive the explicit (G) ceiling — an input
+strictly beyond effective-measure-plus-finite-prefix, with the
+tail-continuant gcd condition (bar 5's honesty fences) as the second
+leg; the measured margin on 120 certified digits is a factor ≈ 4 and
+growing. The separate mixed 2+1 rung (bar
 item 6) is met at candidate
 ([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]:
 Theorem M21-X — the adjacent carries coalesce to one binomial defect
@@ -209,6 +314,19 @@ letter-valid subset is counted per level under bar item 2's convention
 law), and the
 single-seam magnitude-3 component is letter-invalid whole, hence
 cycle-vacuous (the letters of s_j are 1 and 2).
+
+The door's collapse template has a bottom-band sibling outside the
+convergent lattice:
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung]]
+reads as this door's one-defect instance in cell coordinates — the same
+template (multiply by an auxiliary conductor, regime-split the defect
+position, close large parameters by L328), instantiated against the
+circuit conductor D(C) on periodic-comb words (six-monomial collapse,
+m-free at fixed cell) where this door instantiates it against D_{j−1}
+on Christoffel words. Neither statement subsumes the other (the route's
+own distinctness argument); the cross-reading is navigation, not a
+claim, and any uck-side mint waits on the door's audit debt (pool #6
+horizon).
 
 ## The bar (fixed; stated before any pricing)
 
@@ -266,7 +384,8 @@ mechanically.
    symbolic selector whose hypotheses imply the same three UC_mS
    clauses for every Cond_3-failing convergent level above the exact
    base. A selector that assumes the desired coefficient bound is a
-   failed bar.
+   failed bar; the 2.9 wave's packages derive from ladder data only
+   (checked at CONVERGE against this tripwire, explicitly).
 5. **Cross-conductor honesty.** Gcd is tested only after a depth
    survives the size rule, using gcd(K_{j-m,j}, D_j) = gcd(D_{j-m},
    D_j) — the clause is conductor coprimality and carries no other
@@ -326,6 +445,19 @@ mechanically.
   configuration was certified at any cut. Reopen condition: a
   normalization in which the base and defect 3-exponents can be
   aligned independently of t.
+- **Any DE(b)/depth-existence proof whose Diophantine input is L328's
+  measure plus a finite certified CF prefix is dead** — walling brick:
+  a theorem (the 2-tail countermodel beta_n of
+  [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_l328_obstruction|selector_l328_obstruction]]:
+  beta_n shares any given certified prefix, satisfies L328's
+  inequality strictly more strongly — every partial quotient <= 57
+  against the 358 the measure tolerates — and has all its
+  W1-admissible depths inside the prefix, so (W) fails at every depth
+  from an explicit level on, while Cond_3 also fails there). L328
+  cannot distinguish beta_n from log_2 3. Reopen condition: a proved
+  digit-recurrence/run-length statement for log_2 3 itself, or any
+  Diophantine input strictly stronger than
+  measure-plus-finite-prefix.
 - The moving-quotient form C = tD_j supplies no bound on t.
 - The literal 2-adic mirror and the joint-3-adic one-frame shortcut
   remain dead for the reasons filed on

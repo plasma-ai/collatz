@@ -1,0 +1,5 @@
+$ wiki update --path .fractal/main.collatz.g1.verify_supply_package/memory
+Overwrote 1 link desc (page frontmatter descs win)
+Updated 1 file.
+$ wiki lint --path .fractal/main.collatz.g1.verify_supply_package/memory
+No issues found.

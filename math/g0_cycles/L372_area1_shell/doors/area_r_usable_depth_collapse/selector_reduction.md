@@ -40,7 +40,12 @@ Therefore the entire residue of bar item 4 is **threshold feasibility**.
 
 ## The criterion
 
-The `F_0` base inequality needs `E_A > log2 K_{r,j} + b + 2 - log2|D_j|`; the
+The `F_0` base inequality needs `E_A > log2 K_{r,j} + b + 3 - log2|D_j|` —
+the exact normalized family is `K·2^{b-E_A+1} < |D_j|/4`, which costs three
+bits, not the two an earlier draft of this line printed (witness to the
+one-bit gap: `K = 1, b = 10, D = 17, E_A = 8` passes the `+2` form and fails
+the exact form; the 2.9 wave's staged proofs use the exact `+3` form
+throughout); the
 `F_3` base inequality needs `alpha(C+1) < log2|D_j| - log2 K_{r,j} - 2`, with
 `alpha = log_2 3` and `b = p_{r+1} + p_r - 2`. Since `E_s = alpha·s + O(1)`, a
 feasible `A < C` exists if and only if
@@ -109,10 +114,24 @@ truncated to the precision-stable prefix, with its head pinned to the
 exact-integer computation:
 `[1,1,1,2,2,3,1,5,2,23,2,2,1,1,55,1,4,3,1,1,15,1,9,2,5,7,1,1,4,8,…]`.
 
+**The existence measurement below is superseded by a decided
+certificate.** The former row "levels 8..30 admitting some depth with
+`Delta > 0` — all" was a floating-point measurement; it is replaced by an
+exact decision (`evidence/depth_free/de_b_certificate.py`, the 2.9 wave):
+for **every** level `8 <= j <= 117` there exists a depth `3 <= r <= j-2`
+satisfying the corpus's exact (W) and (G) — every admissible depth scanned,
+exact integer brackets in **both** directions (a YES and a NO are each
+proofs), zero undecided rows, all **68** Cond_3-failing levels in the range
+certified, on **120 certified partial quotients** (rational-bracket
+certified — `ln 2 = 2·atanh(1/3)`, `ln 3` likewise, explicit tail bounds,
+Euclidean common-prefix of the interval endpoints — not precision-stable
+floating truncation). Certifying-depth multiplicity runs 1–42 per level;
+the tightest levels are `j = 8, 9` (exactly one depth, `r = 6`).
+
 | measurement | result |
 |---|---|
 | (S1) residual, 45 `(r,j)` pairs, `j <= 30` | max **0.5 bits** (against `p_30 ≈ 7.7·10^14`) |
-| levels 8..30 admitting some depth with `Delta > 0` | **all** |
+| depth existence, `8 <= j <= 117` | **DECIDED — all levels certified** (exact; see above) |
 | minimal admissible depth, `j = 9..30` | **r = 6**, constant across the range |
 | `Delta(8,j)` decay | **3.49 bits per level**, `j = 10..30` |
 | `Delta(8,30)` | **11,749.7** — positive; window still ~14,830 seams |

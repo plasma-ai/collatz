@@ -1,0 +1,41 @@
+COMMAND: python3 resolve_recheck.py /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/tmp/author_resolve_recheck_results.json
+PYTHON: Python 3.14.6
+PASS  bracket_sanity_131ln2_lt_83ln3
+PASS  log2_3_below_8_over_5
+PASS  theta_at_least_21301
+PASS  regime_coefficient_at_least_21300
+PASS  d_free_cap_100A2_below_22845
+PASS  eps_at_1e100_below_1_4e-8
+PASS  eps_at_d1_below_1_4e-8
+PASS  N2_log_branch_L_ge_P
+PASS  N2_log_branch_dPdu_ge_half
+PASS  N2_tail_monotone_3ln2_le_1_plus_ln6
+PASS  tail_at_1e100_below_1e-12
+PASS  linear_9_4e13_point_step_cap_1e100
+PASS  linear_dec_piece_monotone_c_ge_20
+PASS  N1_slope_step_U_below_ln3
+PASS  mutation_7_5e13_line_refuted_at_M3
+PASS  mutation_gamma_5e11_fails_point_step
+PASS  psi0_3_consistent_with_printed_3_427e16
+PASS  bank_escape_cap_M3_consistent_6_85e16
+PASS  fixpoint_v_at_least_21
+PASS  fixpoint_v_ge_log4_plus_2logv_at_21
+PASS  fixpoint_A_at_least_10
+PASS  env_step_8ln2_gt_5
+PASS  env_step_inv_ln2_plus_inv_ln3_lt_e
+PASS  env_step_ln2_times_3_minus_inv_ln3_ge_1
+PASS  env_step_ln_360_over_ln2_le_200
+PASS  N3_share_floor_universal_threshold
+PASS  floor_5_3_coefficient_2_4e12
+PASS  probe_ord_8_mod_3n_2x3nm2
+PASS  probe_coset_8_pm1_mod9_and_2inv_coset_45_mod9
+PASS  probe_badset_walk_eq_direct_eq_formula_and_min4_at_period_minus_1
+PASS  probe_polynomial_break_first_at_H87
+PASS  probe_H87_hosted_in_range_2_87_lt_3_55
+PASS  probe_sunit_7153_facts
+PASS  probe_sunit_ord2_is_1705
+PASS  probe_sunit_pole_2_370_is_13
+PASS  seam_T_orbit_is_C_subsequence_with_the_lemma_indexing
+36/36 certificates hold
+RESULT PASS
+EXIT_CODE=0

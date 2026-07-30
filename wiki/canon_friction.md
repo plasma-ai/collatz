@@ -184,3 +184,23 @@ twin certificate was computable at the plan seat for free. Resolution:
 `wiki/approach_vetting.md`'s kill tests absorb the rule in rejection form — an
 instrument whose candidate argument is twin-transportable at its named
 sign-sites is pre-killed, recorded with the twin witness, and spared any spend.
+
+## A disposition claim the verification chain asserts but no seat is required to check
+
+**"A stronger live fence already covers this" is a checkable implication, and
+chains assert it unchecked.** Triage and grading seats routinely disposition a
+result as a duplicate by pointing at a live fence, but the disposition sentence
+carries a logical claim — the fence implies the result — that no step canon
+obliges any seat to verify in either direction. The failure mode is discarding a
+true theorem: a 5.12 research-crew triage called its own orbit-grade four-point
+obstruction "dead — the live all-configuration fence is stronger," while the two
+statements are incomparable (the fence's hypothesis is step-exactness on every
+configuration; the result demands correctness only on the designated forward
+orbit — exactly the fence's own recorded reopening condition), and only a
+downstream verification seat's live-page read caught it before the discard
+filed. Where it bites: every duplicate disposition on a maturation or grading
+docket — the cheaper the disposition looks, the less likely any seat re-derives
+it. Resolution: a duplicate disposition names the implication's direction and
+its witness (which hypothesis of the covering statement subsumes the discarded
+one), or records incomparability; a disposition that cannot say which is a claim
+surface and grades as one.

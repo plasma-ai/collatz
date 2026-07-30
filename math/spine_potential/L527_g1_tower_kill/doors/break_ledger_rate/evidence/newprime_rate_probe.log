@@ -1,0 +1,11 @@
+orbits=10003 hops=173151 fresh=97130 recharge=76021 fresh_rate=0.5610
+posJ hops=99384 fresh=57053 recharge=42331 rate=0.5741
+max_recharge_run=13 (seed 10087)
+smooth B=  3: hops= 23980 max_chain=3
+smooth B=  7: hops= 37541 max_chain=5
+smooth B= 13: hops= 44484 max_chain=6
+smooth B= 31: hops= 77385 max_chain=11
+smooth B=127: hops=109087 max_chain=15
+min s/N over streams >=20 hops: 0.6000 (seed 1563)
+longest stream: seed 837799 hops=82 distinct_primes=91 fresh=62
+RESULT GREEN

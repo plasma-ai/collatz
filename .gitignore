@@ -245,3 +245,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Regenerate-on-demand evidence artifacts (declared on their evidence pages)
+math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv
+math/g1_tower/L610_two_run_hop_ceiling/evidence/output/

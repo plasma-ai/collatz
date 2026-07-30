@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T08:21:36Z
+updated: 2026-07-30T13:40:30Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes
@@ -17,15 +17,11 @@ updated: 2026-07-30T08:21:36Z
 
 [[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling/]]: The bounded-type hop ceiling: effective depth ceilings for
 bounded-data hops — finitely many EVER on a divergent orbit, in any
-pattern. Sharpened by the two-run collapse: THEOREM U makes every
-bounded-landing-bank source a two-long-run binary number, the
-delivered import row prices both runs, and the gap hypothesis
-deletes — d <= D*(M) explicit for ALL bounded-bank hops, plus a
-single-sided source-bank floor at every low landing; the per-hop
-inhomogeneous-reduction sharpening and the endpoint-bank window
-ceiling (the effective companion to L580(b) at every hop distance)
-ride the same import gate, with the bounded-arm map as navigation.
-Posed: referee the assembly, falsifier sweep, novelty grep, mint.
+pattern. The two-run collapse is minted as L610; the endpoint-bank
+window ceiling is minted as L592 §1 — this route carries the pointer,
+the four-cell boundary ownership, the corrected certified constants,
+and the counts × sizes no-go naming the per-word budget cap as the
+missing object. Posed: the churn conversion (map link 7).
 
 [[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling/]]: The equal-endpoint (exact mantissa return) face of the endpoint-bank
 window ceiling is import-free: L579(vi)'s telescope against L328's

@@ -133,6 +133,24 @@ margin at wind-down). The port-program lane is TABLED at $0, pre-chartered
 would front-run the concentration amendment's two-cycle escalation bar. g2p and
 the crow's nest hold their caps on headroom, not on merit.
 
+**The concentration ruling, the sponsor's words verbatim:**
+
+> (1) Yes, definitely, and give it $4000 instead of $2500 — but as you said, do
+> not divert resources away from anything running (2) Yes, and give it $2000 (3)
+> I think if they've survived two adversarial audits, if we need more
+> confirmation, they should be kernel-verified as the next step instead of just
+> repeating audits
+
+Scope: the escalation fired by three two-cycle survivors is APPROVED. (1) The
+port-program lane arms at 4,000 (margin-funded; nothing diverted from running
+lanes) — the dedicated cross-front crew on the keyhole, commissioned by the root
+under its pre-recorded charter. (2) The trigger tranche converts to the
+divergence surge at 2,000: g2p's cap rises 7,500 → 9,500; the tranche line
+retires. (3) VERIFICATION POLICY: two survived independent adversarial cycles is
+the audit ceiling — further confirmation routes to KERNEL verification (Lean),
+never a third audit; the verify pool re-aims at repair regrades, new mints, and
+kernelization support; two-cycle survivors become kernel targets.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
@@ -143,16 +161,16 @@ record; caps re-set via `node config set`, confirmed old → new):
 | ----------------------------------- | ---------- |
 | g0 front                            | 6,200      |
 | g1 front                            | 7,000      |
-| g2p front                           | 7,500      |
+| g2p front (incl. converted tranche) | 9,500      |
 | research (chartroom)                | 3,800      |
 | scout (crow's nest)                 | 2,496      |
 | steward opening docket #1           | 150        |
 | root own-deck allowance             | 3,500      |
 | root verify pool (standing)         | 2,900      |
-| root trigger tranche (lane-less)    | 1,450      |
-| **armed total (root `--max-cost`)** | **34,996** |
+| port-program lane (the keyhole)     | 4,000      |
+| **armed total (root `--max-cost`)** | **39,546** |
 
-Tabled, never armed: the re-arm margin (14,650 — armed + margin held under the
+Tabled, never armed: the re-arm margin (10,100 — armed + margin held under the
 50K goal) and the captain's reserve (50,354 — the remainder, up to the ceiling).
 Re-arms price the remainder above the last exit spend, never at or below it;
 scout re-arms in whole priced iterations; manager closeouts priced backward from

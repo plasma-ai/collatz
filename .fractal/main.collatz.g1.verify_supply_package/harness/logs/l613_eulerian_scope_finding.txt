@@ -1,0 +1,15 @@
+L613 EULERIAN SCOPE AUDIT — FROZEN PIN 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382
+
+Frozen proof sites:
+- _proof.md:124-131 constructs one finite Eulerian word of length D^2 B + 1 and correctly proves finite-window saturation.
+- _proof.md:133-137 infers from free rotation of that finite word that the pair-multiplicity hypothesis yields no onset index and cannot force any mantissa rare.
+
+Gap:
+The premise used in L613(b) is a global bound on every ordered pair in an infinite mantissa sequence. A finite Eulerian word is not itself a model of that infinite-sequence premise. Indeed, an infinite word on the same finite D-symbol alphabet has infinitely many adjacent positions but only D^2 ordered pairs, so one pair occurs infinitely often; it violates every finite B. Rotation of the finite word therefore does not by itself prove the two infinite-sequence no-go corollaries. The proof omits an extendability/countermodel argument across this finite/infinite seam.
+
+Repair (not present in the pinned proof):
+- Arbitrarily delayed finite extremal blocks extend to infinite bounded-pair words by using a prefix and tail of fresh symbols disjoint from the block alphabet; boundary pairs are fresh and each tail pair occurs once.
+- A fixed mantissa can have density 1/2 under pair multiplicity one in the explicit sequence a,b_1,a,b_2,... with pairwise distinct fresh b_i. Thus rarity is genuinely not entailed.
+
+Verdict on this subclaim:
+The Eulerian finite-window square-root rate ceiling is valid and its mechanism scope is narrow, but the pinned proof's onset/rarity inference has an unproved load-bearing finite-to-infinite step. The conclusions appear repairable by the explicit countermodels above; the frozen proof does not carry them.

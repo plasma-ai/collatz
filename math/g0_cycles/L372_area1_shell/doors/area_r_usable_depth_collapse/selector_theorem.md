@@ -5,10 +5,14 @@ desc: |
   Bar item 4's selector theorem at candidate rung: one exact integer A
   (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
   three UC_mS(j,3) clauses at every depth passing the exact ladder
-  window (W), the coefficient gap (G), the finite tie datum (H4), and
-  cross-conductor coprimality — uniform as an implication over
-  convergent levels j >= 8; existence of such a depth at every level is
-  not claimed. Checker: evidence/depth_free/selector_certify.py.
+  window (W), the coefficient gap (G), and cross-conductor coprimality
+  — (H4), the finite tie datum, is DELETED: h4_level_free (candidate)
+  proves its inequalities automatic at every W1-admissible depth except
+  the single adjacent pattern m = 2, a_j = 1, where the datum is false
+  on the live ladder and the conclusion survives regardless — uniform
+  as an implication over convergent levels j >= 8; existence of such a
+  depth at every level is not claimed. Checker:
+  evidence/depth_free/selector_certify.py.
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z
@@ -71,12 +75,12 @@ the selector hypotheses.
    \]
    This hypothesis scopes the theorem to the levels the staircase cover
    leaves open — the levels bar item 4 names. No step of the proof
-   consumes (C3): the conclusion holds from (H2)–(H4) and \(j\ge8\)
+   consumes (C3): the conclusion holds from (H2)–(H3) and \(j\ge8\)
    alone, so the implication is true, a fortiori, without (H1).
 
 2. **(H2: conductor selection, after size.)**
    \(\gcd(D_r,D_j)=1\). Operationally, the depth is first retained by
-   (H3) and (H4), and this gcd is tested only afterward. No universal
+   (H3), and this gcd is tested only afterward. No universal
    cross-conductor claim is made.
 
 3. **(H3-W: exact ladder window.)** With
@@ -94,16 +98,26 @@ the selector hypotheses.
       q_j>2^{m+1}. \tag{G}
    \]
 
-5. **(H4: finite tie datum.)** Put
+5. **((H4) — deleted; notation retained.)** Put
    \[
       \nu=\begin{cases}0,&m\ \text{odd},\\ q_r,&m\ \text{even},\end{cases}
       \qquad \tau=q_j-1-\nu,
       \qquad u(s,d)=E_s-[d=-1].
    \]
-   The datum \(\operatorname{TieOK}(r,j,A)\), defined below after \(A\),
-   holds. It consists of at most two \(u=b\) shapes and, for each, at
-   most two exact block valuations. This is an explicit finite hypothesis,
-   not a silent universal valuation claim.
+   These are notation for the parity argument below, no longer a
+   hypothesis. The original (H4) — the finite tie datum
+   \(\operatorname{TieOK}(r,j,A)\), explicit valuation inequalities at
+   the at most two \(u=b\) shapes — is DELETED:
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]
+   (candidate, tier 0) proves the needed inequalities automatic at
+   every W1-admissible depth whenever \(j-r\ge3\), or \(j-r=2\) with
+   \(a_j\ge2\) (block valuations exactly \(p_r\) and \(2p_r\), floor
+   strictly above \(2p_r\)); in the single remaining pattern
+   \(j-r=2,\ a_j=1\) the printed datum is FALSE on the live ladder
+   (\((r,j)=(13,15)\): \(A=190555\), height floor \(-p_{13}<0\), tie
+   active) and the theorem's conclusion survives anyway: there
+   \(u_3\le E_\tau<b\), so the \(u_1=b\) branch is vacuous. The proof
+   below consumes the lemma, never a level-indexed datum.
 
 Define \(A\) by the exact finite rule
 \[
@@ -117,10 +131,9 @@ and set
 The hypotheses prove \(2\le A<B<C\le q_j-2\) and
 \(E_{C+1}\le b+1\), so these are valid seam thresholds.
 
-To define \(\operatorname{TieOK}\), first note that L618's recurrence
-gives \(v_3(K)=\nu\). If
-\(\tau\notin[A+2,q_j-1]\), the datum is vacuous. Otherwise require
-\(E_\tau-1>b\), and form
+For the tie notation the parity argument uses, first note that L618's
+recurrence gives \(v_3(K)=\nu\). If
+\(\tau\notin[A+2,q_j-1]\), no tie can arise. Otherwise form
 \[
  \mathcal U=
  \{(s,d):A\le s\le\tau-2,\ d\in\{\pm1\},\ u(s,d)=b\}.
@@ -136,8 +149,8 @@ The height monotonicity gives \(|\mathcal U|\le2\). For
               u(t,\epsilon)-b=w_{s,d}\}.
 \end{aligned}
 \]
-Here require \(X_{s,d}\ne0\). Again
-\(|\mathcal V_{s,d}|\le2\). The required finite inequalities are
+Again \(|\mathcal V_{s,d}|\le2\). The finite inequalities the deleted
+(H4) carried here —
 \[
  \max\!\left(
  w_{s,d},
@@ -146,11 +159,18 @@ Here require \(X_{s,d}\ne0\). Again
  X_{s,d}+\epsilon D_r2^{w_{s,d}}3^{q_j-1-t}
  \right):(t,\epsilon)\in\mathcal V_{s,d}
  \right\}\right)
- <E_\tau-1-b                                      \tag{H4}
+ <E_\tau-1-b
 \]
-for every \((s,d)\in\mathcal U\); every displayed three-term block is
-also required to be nonzero, and the maximum over an empty displayed set
-is \(w_{s,d}\).
+for every \((s,d)\in\mathcal U\), with every displayed block nonzero —
+are now conclusions of
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]
+exactly where the proof needs them: under (W1), \(X_{s,d}\ne0\) with
+\(w_{s,d}=p_r\) exactly, every equality-case block valuation is exactly
+\(2p_r\), and the floor \(E_\tau-1-b\) exceeds \(2p_r\) whenever
+\(j-r\ge3\), or \(j-r=2\) with \(a_j\ge2\); in the remaining pattern
+\(j-r=2,\ a_j=1\) the floor inequality is false and unneeded — there
+\(u_3\le E_\tau<b\), so \(\mathcal U=\emptyset\) and no tie case
+arises.
 
 Now take three distinct interior seams
 \[
@@ -254,7 +274,7 @@ after the size hypotheses. There is no universal gcd claim:
 
 **Quantifier and strength fence.**
 The theorem is uniform as an implication: for every Cond\(_3\)-failing
-convergent \(j\ge8\), any depth satisfying (H2)–(H4) is usable. It does
+convergent \(j\ge8\), any depth satisfying (H2)–(H3) is usable. It does
 not claim unconditionally that such a depth exists at every level.
 Conditions (W), (G), and the choice \((A,2A,3A)\) are proved sufficient
 windows, not exact necessities. In particular, the threshold \(A\) is
@@ -542,10 +562,18 @@ If \(u_2-b<w_{s,d}\), the first-three-term block has valuation
 would be the same letter-invalid adjacent \((+1,-1)\) pattern.  If
 \(u_2-b>w_{s,d}\), its valuation remains \(w_{s,d}\).  Only equality
 can raise the minimum by cancellation, and these are precisely the
-finite cases in \(\mathcal V_{s,d}\). Hypothesis (H4) bounds both
-\(w_{s,d}\) and every equality-case block valuation strictly below the
-worst possible last-term valuation \(E_\tau-1-b\). Therefore the two
-blocks have unequal 2-valuations, so \(C'\ne0\).
+finite cases in \(\mathcal V_{s,d}\). By the level-free valuation lemma
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]],
+candidate, consumed at its recorded standing): under (W1),
+\(w_{s,d}=p_r\) exactly and every equality-case block valuation is
+exactly \(2p_r\), both strictly below the last-term floor
+\(E_\tau-1-b\) whenever \(j-r\ge3\), or \(j-r=2\) with \(a_j\ge2\) —
+therefore the two blocks have unequal 2-valuations, so \(C'\ne0\). In
+the one remaining pattern \(j-r=2,\ a_j=1\) this case never arises:
+there \(u_3\le E_\tau<b\), so \(u_1=b\) cannot occur and the
+\(u_1<b\) branch above already closes the argument — the original
+finite datum (H4) is FALSE in that pattern on the live ladder
+(\((r,j)=(13,15)\)) and is consumed nowhere.
 
 ### 6. The inverse-free conclusion and the sign-site
 
@@ -579,8 +607,10 @@ transporting a false exclusion.
 
 ## Exact horizon corollary
 
-The checker verifies the hypotheses, the full eleven-family table, (H4),
-the determinant, and the unit-chain controls at the following pairs:
+The checker verifies the hypotheses, the full eleven-family table, the
+former (H4) data (now checked instances of h4_level_free's exact
+\(p_r\)/\(2p_r\) law), the determinant, and the unit-chain controls at
+the following pairs:
 
 | \(j\) | \(r\) | \(m\) | selector \((A,B,C)\) |
 |---:|---:|---:|---:|
@@ -592,7 +622,9 @@ the determinant, and the unit-chain controls at the following pairs:
 
 These are sufficient selector triples, not claimed to be exact extrema.
 They independently re-close the exact horizon already covered by the
-\(j=8\) and shared-threshold dossiers. The finite \((H4)\) data are:
+\(j=8\) and shared-threshold dossiers. The finite tie data — formerly
+\((H4)\) hypotheses, now checked instances of h4_level_free's exact
+law (\(w=p_r\), blocks \(2p_r\)) — are:
 
 - \(j=8\): \(u=b\) shape \((358,-1)\), block valuations \(84,168\),
   last-term floor \(400\);
@@ -602,7 +634,11 @@ They independently re-close the exact horizon already covered by the
 The height-shape list may be reused at a later level only after its largest
 index is known to lie in a common standard-word prefix. The block valuations
 remain explicit data; prefix agreement alone is not asserted to prove their
-stability. This is the exact scope of (H4), avoiding a silent all-level claim.
+stability. This was the exact scope of the deleted (H4);
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]
+now carries these valuations uniformly under (W1), and the listed data
+stand as its checked instances (\(84 = p_6\), \(1054 = p_8\), blocks
+doubled exactly).
 
 ## Verification contract
 
@@ -625,7 +661,7 @@ the pass condition.
 ## Limitations
 
 This is the bar-item-4 conditional skeleton promised by the plan. It does not
-prove that (W), (G), and (H4) admit a coprime depth at every future
+prove that (W) and (G) admit a coprime depth at every future
 Cond\(_3\)-failing level. The \(q_{j+1}\) dependence is displayed in (W), not
 hidden: a giant next partial quotient can destroy a fixed depth. L328's
 effective irrationality measure is relevant to any future all-level
