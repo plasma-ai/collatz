@@ -1,11 +1,11 @@
 ---
-name: g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report
+name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report
 title: Pooled G0 fresh-context verification report
 desc: ...
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T13:28:21Z
 ---
 
 # Pooled G0 fresh-context verification report
