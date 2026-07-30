@@ -10,17 +10,25 @@ desc: |
   the probe-design correction of record (the realized eight-level
   staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
   shelf verdict: no per-orbit variant exists in print, and the a.e.
-  statements are un-upgradeable by theorem.
+  statements are un-upgradeable by theorem. The least-odd gap-1
+  candidate family is excluded exhaustively through depth 512: any
+  theta-to-1 family must be a correlated post-tape or reset-cycle
+  construction.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T09:20:00Z
-updated: 2026-07-30T09:20:00Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/evidence/_index|evidence/]]: The exhaustive least-odd family scan: all 87,722 admissible gap-1
+pairs through depth 512, exact integer thresholds (9,719 at
+theta >= 1/2, zero at 3/4 or beyond), with the top candidates
+verified as genuine pd anchors on their complete positive orbits.
 
 ***
 
@@ -88,7 +96,26 @@ in 3,003 shortcut steps, all eight hops pd resets) has measured
 `θ ∈ [0.0117, 0.2763]` with a rigorous bit-length bound `θ < 0.277` at
 its largest row — NOT `θ ~ 1`: the realized staircase does not stress
 anti-saturation, and an asymptotic family with `θ → 1` must be exhibited
-before clause (ii) is even tested. The measurement of record then runs
+before clause (ii) is even tested.
+
+**The least-odd candidate family is excluded (exact, exhaustive).** The
+naive route to that asymptotic family — gap-1 hops on least-odd local
+realizers, maximizing the local gauge
+`θ_loc = (3d' − 2)/(3·log₂(3^d·m) + 3)` — is not a `θ → 1` family: over
+all 87,722 admissible pairs `2 ≤ d ≤ 512`,
+`d + 1 ≤ d' ≤ ⌊(5d + 2)/3⌋` (the evidence scan, exact integer
+thresholds), 9,719 pairs reach `θ_loc ≥ 1/2` and ZERO reach `3/4` (or
+`7/8`, or `15/16`); the largest sampled gauge is ≈ 0.57 at
+`(d, d') = (7, 12)`, with dyadic-bin leaders ≈ 0.51–0.53 from `d = 16`
+on. The top candidates are genuine on their orbits — each initial anchor
+is pd with actual suffix clearance equal to the scheduled `3d' − 2` —
+and their banks already cost hundreds of bits at depth
+(`d = 269, d' = 447`: source/landing banks 432 and 410 bits), consistent
+with payment rather than compact saturation. The obstruction hits only
+this crude family: it does not rule out a correlated post-tape or
+reset-cycle construction, and it does not touch either clause of the
+conjecture. Any renewed `θ → 1` hunt starts from a post-tape or
+reset-cycle family, never from least-odd local realizers. The measurement of record then runs
 the joint distribution of (sag depth per reset cycle, per-anchor
 payment) on maximal `Q > V` stretches over the exit census, the
 asymptotic staircase family, the saturated flat family, and the
@@ -119,10 +146,11 @@ convergent evidence for the pair currency, never a new lane.
 
 ## What would sharpen this
 
-The θ → 1 asymptotic family (the staircase's own asymptotics, or a
-post-tape construction); then the pre-registered joint measurement; and
-the record-gauge definition that would turn the non-singularity frame
-from analogy into a posed instrument.
+The θ → 1 asymptotic family — now necessarily a post-tape or
+reset-cycle correlated construction, the least-odd lane being closed
+(above); then the pre-registered joint measurement; and the
+record-gauge definition that would turn the non-singularity frame from
+analogy into a posed instrument.
 
 ## Owner's grade (the front that owns this ladder)
 

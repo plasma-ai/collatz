@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T13:32:34Z
+updated: 2026-07-30T16:29:00Z
 ---
 
 # memory
@@ -53,8 +53,20 @@ repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 steward (verify_supply_package): the supply crew's mint package
 L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
 staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-joint package). Priced at PLAN 3.8 ($150). Status: SPAWNED +
-STARTED at COMMIT 3.8, freeze pin 837cce4d.
+joint package). Priced at PLAN 3.8 ($150). Status: DISCHARGED at 3.9
+— all four rows refuted-as-stated by radio (child-authored
+provisional; grading = MANAGE 3.10 after the report merges); REPORT
+READY on the steward's branch. L613 carries a FLEET-CRITICAL but
+repairable scope gap. Freeze pin 837cce4d; freeze discipline stands
+until the report merges and repairs execute.
+
+[[verify_docket_6|verify_docket_6]]: The staged commissioning spec for this front's sixth pooled verify
+steward: post-repair re-verification of the 3.9 adjudication wave
+(L600 -> L601 -> L599 -> L428 statement-level repairs, spares
+L578/L579/L580 surface re-checks) + the undercut-clearance
+dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
+Status: STAGED, spawn DEFERRED to MANAGE 3.10 by judged decision —
+deferral never becomes cancellation.
 
 ***
 

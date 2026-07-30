@@ -5,7 +5,7 @@
     "carry_max": 15,
     "hop_cap": 20000,
     "odd_max": 15,
-    "output": ".fractal/main.collatz.g1.verify_clearance_chain/harness/L579/results.json",
+    "output": "/tmp/L579_verify_results.json",
     "seed_limit": 1500,
     "threshold_search_cap": 1000
   },

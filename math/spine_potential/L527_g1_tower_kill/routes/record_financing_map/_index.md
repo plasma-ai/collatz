@@ -101,11 +101,14 @@ their cited rows' tiers, and every unproved entry is a gap.
    caps, the carry tax, last-argmax-is-pd, pd-reset propagation
    (positive face, tie-safe), and the terminal-reset deferral-inflation
    identity — all elementary, evidence-green from the card's own
-   harness (including every `Q = 0` anchor in the first-attainer scan),
-   all twin-symmetric (bookkeeping, never a discriminator; the card's
-   own fence). The (★) score/bank identity rides by citation to the
-   flat-face lead. Consumers cite L599 from here on; interim citations
-   ("entry 6", the (★) section) flip at each consumer's next touch.
+   harness (including every `Q = 0` anchor in the first-attainer scan).
+   The blanket "twin-symmetric throughout" reading is FALSE — the
+   card carries the exact `3x−1` counterexample (5→7→10→5, telescope
+   factor 8/9) from its pooled docket pass; the plus-lane components
+   (a)–(h) survived, and this map consumes only those. The (★)
+   score/bank identity rides by citation to the flat-face lead.
+   Consumers cite L599 from here on; interim citations ("entry 6", the
+   (★) section) flip at each consumer's next touch.
 
 7. **GAP (the war) — the upper law.** Cap the gate-admissible record-depth
    mass below entry 5's forced-payment rate per induced hop. Two

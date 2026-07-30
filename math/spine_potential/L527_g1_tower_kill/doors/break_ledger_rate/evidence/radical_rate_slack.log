@@ -1,0 +1,32 @@
+18^9 = 198359290368
+onset: census gives s_N >= 1 only for ln N > 3*18^9 = 595077871104
+       i.e. N > exp(595077871104) ~ 10^2.584e+11
+
+            ln N    demand (bits)          envelope (bits)    demand/envelope
+         13.8155          1.58496               10^6.20002              10^-6
+         230.259          1.58496                 10^100.2            10^-100
+     5.95078e+11          1.58496           10^2.58439e+11    10^-2.58439e+11
+     1.19016e+12          2.37744           10^5.16878e+11    10^-5.16878e+11
+           1e+13          37.5744           10^4.34294e+12    10^-4.34294e+12
+           1e+20      3.99518e+08           10^4.34294e+19    10^-4.34294e+19
+
+no crossover: demand grows like ln N / (2*18^9), envelope like N.
+solve demand > envelope:  (ln N/18^9 - 3)/2 > N  has no solution N >= 1
+  (LHS < ln N / 4e11, RHS = N; LHS < RHS for every N >= 1).
+
+inversion of a generic count bound f(s) >= N:
+  ESS exponential  exp(18^9(2s+3)): N = 10^12 events permitted with s ~ 1 distinct primes
+  hypothetical poly  s^10: N = 10^12 events permitted with s ~ 16 distinct primes
+  => only a POLYNOMIAL count bound yields s = Omega(N^delta); the
+     S-unit solution-count literature gives exponential-in-rank bounds
+     and superpolynomial-in-s lower-bound constructions exist for the
+     two-term case (Erdos-Stewart-Tijdeman lineage; PRIMARY-SOURCE
+     CHECK OWED, flagged, not asserted).
+
+PASS  demand_below_envelope_on_grid
+PASS  no_crossover_dense_sweep
+PASS  no_crossover_log_sweep
+PASS  ln_below_identity_on_sweep
+PASS  ess_permits_ten_pow_12_at_s_1
+PASS  poly_bound_forces_s_growth
+RESULT GREEN
