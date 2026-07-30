@@ -90,3 +90,22 @@ carries no model field — 6.3 precedent, disclosed each time.
   audits that materially changed grades (fixed-κ prose refuted, cofactor
   saturation family, band-form adversarial audit). Adversarial deepening
   audits are worth their line item — keep them in future EXPERIMENT briefs.
+
+## 6.6 operational findings
+
+- **EXPERIMENT scratch contract vs plan wording**: the detached seat purged
+  tmp/experiment/ at step start per its live contract, overriding the 6.6
+  plan's "6.5 tree stays in place" line (disclosed in SUMMARY.md). Nothing
+  evidentiary lost — 6.5 evidence was already durable in the ledger and
+  corpus filings. Rule for future PLANs: never write plan lines that assume
+  prior-iteration tmp/experiment/ artifacts survive EXPERIMENT; archive
+  expectations belong to the step that owns the scratch.
+- **Probe-heavy no-fan-out iteration worked**: 11-item docket (8 core + 3
+  stretch) all reached terminal verdicts in one detached 2h step; RERUN +
+  AUDIT clean. Adversarial deepening again changed grades (P5's fitted
+  constant killed only at the 256-bit horizon; P2's constant growth
+  40→58) — keep the deepening line item.
+- **Pre-staging sources at PLAN de-risks source-gated probes**: fetching
+  the two PDFs at PLAN time (arXiv direct; AMS was Cloudflare-walled —
+  fall back to arXiv successors) let the detached seat run source reads
+  offline. Keep the pattern.
