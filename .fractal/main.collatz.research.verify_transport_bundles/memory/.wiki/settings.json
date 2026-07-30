@@ -1,0 +1,7 @@
+{
+  "naming": {
+    "validate": [
+      "ascii"
+    ]
+  }
+}

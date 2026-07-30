@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T13:26:40Z
+updated: 2026-07-30T15:27:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -90,6 +90,14 @@ exactly that. Piecewise translations of a Cantor set are the habitat of
 Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/_index|monks_ap_sufficiency/]]: Reformulation lead (literature import): the conjecture — and
+separately the nontrivial-cycle and divergent-orbit conjectures —
+is restatable on ANY single arithmetic progression {A + Bn}
+(Kenneth Monks 2006, Proc. AMS 134). Direction: equivalent; the
+bridge is published, so the entry is pure domain freedom: any
+future positive argument may choose one AP to its liking. No
+corpus consumer yet; twin-transports verbatim (consumes nothing).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]:
 Open literature lead: Juschenko-Monod (Theorem A) makes topological full groups

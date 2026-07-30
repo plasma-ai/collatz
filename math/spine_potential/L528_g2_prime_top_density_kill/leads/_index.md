@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T18:38:25Z
+updated: 2026-07-30T19:16:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -141,6 +141,16 @@ verification (refutation-failed) and the commissioning grading. With
 L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
 consequence is dependency-held until then.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
+height/complexity collision on a distinct-value positive T-orbit,
+subsuming the escape-time floor, its 1.7095 slope corollary, and
+repetition rigidity. Its exclusion law kills floor_forced_word_law's
+near-critical greedy witness (unbounded seed residues, seed not a
+positive integer) and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
+exponential-height word, so the post-FLOOR fence is out of reach.
+Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
 1/6 bit — decided by exact sixth-power integer comparisons on
@@ -160,14 +170,15 @@ three-rung pump; a rung-8/9 residue survives, evidence inlined);
 link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
 the profiles' dimension sum as the effectivity regime gate.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
-orbits have irrational generating functions) beside published
-rationality dichotomies of Mahler/holonomic type; the missing jaw
-is a second, 3-structured functional constraint forced by
-BoundedDepth + Div. Cell (a) is the right first target (regular
-support, finite depth alphabet, Mersenne-offset affine weights);
-the 3-side structure is the named gap where every automaticity
-import died.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: one rigidity jaw held (divergent orbits have
+irrational generating functions) beside published Mahler/holonomic
+rationality dichotomies; the missing jaw is a second 3-structured
+functional constraint forced by BoundedDepth + Div. Cell (a) is the
+first target; the 3-side structure is where every automaticity
+import died. Jaw location and price now computed: the corner grammar
+sits at CDT fuel Sum_v log R_v = tau exactly (Polya–Carlson-critical);
+one epsilon of grammar-uniform 2-/3-adic overconvergence fires the
+published dichotomy on the band.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
@@ -215,6 +226,15 @@ mantissa-clock collapse narrows out (ii)'s datum space to the
 Archimedean stabilization survivor, so the rank sits on forcing
 non-divergence first, forcing NT to fail second. NT does not
 separate the L34 ghost; the twin duty is non-transport.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
+for grading divergence-side leads. (a) Reciprocal sums along
+divergent trajectories: unposed/unproved before the Garcia–Tal
+window bound. (b) Krasikov–Lagarias systems: global x^0.84
+starter-density only, no per-orbit content. (c) Backward-tree
+ancestor exponents [1.302053, 1.358386] (1995), no per-block
+refinement since. (d) No published even-step product law along
+divergent windows.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a

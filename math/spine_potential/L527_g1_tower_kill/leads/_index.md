@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T13:53:07Z
+updated: 2026-07-30T16:07:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -163,6 +163,15 @@ counting face must fund G_V: the ACCEPT census with its ordered-minima
 growth signal, the exact conversion candidates A/B (corrected
 constants), and the factor-vs-prefix bridge as the remaining open
 obstruction.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
+dichotomy's surviving shape (f). FLOOR's word law is exactly
+Archimedean convergence of the Bernstein series whose 2-adic limit
+IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
+critical pair), yet the narrowed class realizes every prefix --
+every finite-rung census stays uniform: washout, not vacuity. The
+residual target is equivalent to L527; the comparison is
+Diophantine-free at both places. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read

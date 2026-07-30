@@ -1,0 +1,84 @@
+{
+  "verdict": "PASS",
+  "scope": {
+    "exact_greedy_anchors": 60000,
+    "floor_formula_checks": 59925,
+    "registered_factor_lengths": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "decimal_precision": 100
+  },
+  "floor_difference_normal_form": {
+    "failures": 0,
+    "minimum_distance_to_integer": "0.000003712441015700615251487729943672471079599248601046793721410305339611797854487389397365551728"
+  },
+  "boundary_order_rows": [
+    {
+      "ell": 4,
+      "min_rotation_boundary_separation": "0.1285338740543643309285707865220424218450112057083216692233617188631557336986632799020784366599238047",
+      "registered_stability_threshold": 538,
+      "perturbation_at_threshold": "0.03208210935596137062585315240671970112759011033827621086954023337930754964653635868905617327002027477",
+      "rotation_language_size": 5,
+      "observed_late_factor_count": 5,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 2
+    },
+    {
+      "ell": 8,
+      "min_rotation_boundary_separation": "0.033420960539816561166668164781901015694973853347249438478822655985969954703119013561816981126844456",
+      "registered_stability_threshold": 4644,
+      "perturbation_at_threshold": "0.008355042310555544432315830588053524385380035873958994482283736229760978861900779958416621841080468233",
+      "rotation_language_size": 9,
+      "observed_late_factor_count": 9,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 6
+    },
+    {
+      "ell": 12,
+      "min_rotation_boundary_separation": "0.033420960539816561166668164781901015694973853347249438478822655985969954703119013561816981126844456",
+      "registered_stability_threshold": 7004,
+      "perturbation_at_threshold": "0.008354452681317339608614222013916001894557386592479880801895795791106396500774803490733472268302293890",
+      "rotation_language_size": 13,
+      "observed_late_factor_count": 13,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 13
+    },
+    {
+      "ell": 16,
+      "min_rotation_boundary_separation": "0.033420960539816561166668164781901015694973853347249438478822655985969954703119013561816981126844456",
+      "registered_stability_threshold": 9363,
+      "perturbation_at_threshold": "0.008355042310555544432315830588053524385380035873958994482283736229760978861900779958416621841080468233",
+      "rotation_language_size": 17,
+      "observed_late_factor_count": 17,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 17
+    },
+    {
+      "ell": 20,
+      "min_rotation_boundary_separation": "0.033420960539816561166668164781901015694973853347249438478822655985969954703119013561816981126844456",
+      "registered_stability_threshold": 11723,
+      "perturbation_at_threshold": "0.008354688523025669283757939059882112160521814000430221431293497592233181289515280286664943132627666392",
+      "rotation_language_size": 21,
+      "observed_late_factor_count": 21,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 21
+    },
+    {
+      "ell": 24,
+      "min_rotation_boundary_separation": "0.028270992434914647428566292176339374760089645666573353786893750905245869589306239216627493279390438",
+      "registered_stability_threshold": 16663,
+      "perturbation_at_threshold": "0.007067617101345754945848279255019681174117575940556654933098082025236519856465084969444070093595255378",
+      "rotation_language_size": 25,
+      "observed_late_factor_count": 25,
+      "observed_factors_outside_rotation_language": 0,
+      "wrong_slope_plus_0.05_mutation_misses": 25
+    }
+  ],
+  "mutation_wrong_slope_total_misses": 84,
+  "limitation": "Finite high-precision diagnostic only.  The infinite polynomial complexity conclusion uses Matveev's linear-form lower bound and the analytic boundary-order proof in AUDIT.md."
+}

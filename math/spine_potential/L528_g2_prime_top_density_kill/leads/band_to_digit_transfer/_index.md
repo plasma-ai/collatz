@@ -59,9 +59,11 @@ exponential-height residual beyond every refinement of this
 mechanism). Where the two constructions overlap they agree: the CAP
 LAW and the interface identity (D) below say the same thing from two
 sides — this mechanism's hypothesis is its conclusion, so no
-refinement of it reaches the residual. The fold of the root's page
-into this one is owed at the next integration pass; until then the
-root findings inform and are not built on here.
+refinement of it reaches the residual. That filing now lives whole at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+(relocated at integration; its evidence tree is intact there). The
+fold of that page into this one is owed; until then its findings
+inform and are not built on here.
 
 ## Conventions
 
