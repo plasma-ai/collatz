@@ -303,8 +303,25 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   family specification to the enemy-anchored family with the deposit
   recursion as its native transport law.
 - **Baker/two-log is an order short** (`B^2 log y` against the needed
-  `nu_3 >= D_j`); the surviving species is the p-adic many-log with
-  constant polynomial in the reset count.
+  `nu_3 >= D_j`), with the mechanism now exact: two-log reaches only
+  the fixed-point-hugging stratum (threshold `~2.9e3 · rho_j`), and the
+  deviation cocycle shows the dodge is constructive and generic. The
+  species "p-adic many-log with constant polynomial in the reset count"
+  is graded against the published frontier at theorem level: the record
+  product-form constant is super-exponential in the number of logs (Yu,
+  Acta Math. 211 (2013), `~(38n)^n`; the series is Yu I: J. reine
+  angew. Math. 502 (1998), II: Acta Arith. 89 (1999), III: Forum Math.
+  19 (2007)); polynomial-in-m constants exist in print only for p-adic
+  log-sums of rationals whose p-adic smallness beats the archimedean
+  height (Palojärvi–Seppälä, second-kind Padé) — the opposite parameter
+  corner from the deposit staircase — and no effective valuation bound
+  exists for sums of three or more S-unit monomials. The endpoint
+  many-log bound is moreover equivalent to the face (its exceptional
+  family is exactly the orbit-word family). What transfers is the Padé
+  MACHINERY, not any theorem: the staircase-Padé program (interpolation
+  at the deposit staircase's exponent pairs, degeneracy horn forced to
+  exhibit realization) is the posed wedge on the dodging class, its
+  first increment the exact `r = 2` determinant test.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate
@@ -353,7 +370,20 @@ coincidence now has an exact exhibit on BOTH conductor faces. Compose,
 never duplicate: a repulsion statement proved for either face's residue
 transfers its content through (MASTER), and the (RES)-family object of
 the retired door program is this object with the CT hypothesis swapped
-for NT.
+for NT. The two faces are moreover WELDED through the bank (candidate
+identities, audit owed, exact at every checked block):
+`2^{delta_0} C_j = c_j - Delta_j` (the mantissa carry is the value
+carry minus the S-unit gap — the two ledgers are one object at
+L557(c)'s conductor family) and, on realized orbits,
+`c_j - Delta_j = 3^{D_j} (n+1)(P_j - 1)`; consequences
+`Gamma_j > 1 - 2^{-rho_j}` word-level and, with NT, the universal
+ledger floor `sum_j 2^{-rho_j} > 1`. The enemy conductors carry their
+own native transport law `Delta_{j+1} = 3^{d_{j+1}} Delta_j +
+2^{N_j}(3^{d_{j+1}} - 2^{d_{j+1}+g_{j+1}})` — the same affine flow as
+the carry with deposit letter `3^d - 2^{d+g}` — so a joint two-face
+(CRT) reading offers no third functional: both faces are one
+invariant, and the class minimum remains the only non-identity
+reading.
 
 ## Evidence
 

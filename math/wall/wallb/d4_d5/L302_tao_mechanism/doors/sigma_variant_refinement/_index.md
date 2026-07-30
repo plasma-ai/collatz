@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:20:00Z
-updated: 2026-07-24T03:20:00Z
+updated: 2026-07-30T18:38:14Z
 ---
 
 # wall/wallb/d4_d5/L302_tao_mechanism/doors/sigma_variant_refinement
@@ -43,10 +43,12 @@ is exactly the kind of reader that is sigma-variant on its face
 blindness cannot rule on readers that live inside the black box's
 proof rather than at its interface.
 
-**What any candidate must survive.** The general affine collapse
-([[wall/wallb/d4_d5/L249_affine_collapse/_index|L249]]) shows every
-residue label along an orbit is a word-affine
-function of the initial label, with censuses independent of c: a
+**What any candidate must survive.** The finite-depth affine collapse
+([[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] (i),
+tier 1) shows every residue label along an orbit is a word-affine
+function of the initial label at every finite depth, with every
+modulus, density, and total unchanged under the twin relabeling
+(its (iv)): a
 refinement whose sign content is residue-alphabet data collapses to
 word data plus an initial label and carries no consumable sign
 content. Size refinements transport by magnitude arguments. What

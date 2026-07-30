@@ -1,0 +1,47 @@
+{
+  "verdict": "PASS",
+  "arithmetic": "exact finite strings and integers; stdlib only",
+  "scope": {
+    "anchor_words": 4096,
+    "anchor_length": 12,
+    "factor_lengths": [
+      5,
+      24
+    ],
+    "factor_occurrences_checked": 1351680
+  },
+  "max_boundary_letters": 4,
+  "boundary_four_sharpness_witness": {
+    "depths": "111111111212",
+    "N": 6,
+    "start": 19,
+    "factor": "101011",
+    "left": "10",
+    "internal_depths": "1",
+    "right": "11"
+  },
+  "mutation_boundary_allowance_three_fired": true,
+  "unique_factor_counts_over_exhaustive_finite_words": {
+    "5": 7,
+    "6": 9,
+    "7": 12,
+    "8": 16,
+    "9": 21,
+    "10": 28,
+    "11": 37,
+    "12": 49,
+    "13": 65,
+    "14": 86,
+    "15": 114,
+    "16": 151,
+    "17": 200,
+    "18": 265,
+    "19": 351,
+    "20": 465,
+    "21": 616,
+    "22": 816,
+    "23": 1081,
+    "24": 1431
+  },
+  "limitation": "This checks the parser and sharp boundary constant only; the entropy estimate is the analytic argument in AUDIT.md."
+}

@@ -1,19 +1,20 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer
 desc: |
-  Statement-work lead: the corpus holds one rigidity jaw (divergent
-  orbits have irrational generating functions) beside published
-  rationality dichotomies of Mahler/holonomic type; the missing jaw
-  is a second, 3-structured functional constraint forced by
-  BoundedDepth + Div. Cell (a) is the right first target (regular
-  support, finite depth alphabet, Mersenne-offset affine weights);
-  the 3-side structure is the named gap where every automaticity
-  import died.
+  Statement-work lead: one rigidity jaw held (divergent orbits have
+  irrational generating functions) beside published Mahler/holonomic
+  rationality dichotomies; the missing jaw is a second 3-structured
+  functional constraint forced by BoundedDepth + Div. Cell (a) is the
+  first target; the 3-side structure is where every automaticity
+  import died. Jaw location and price now computed: the corner grammar
+  sits at CDT fuel Sum_v log R_v = tau exactly (Polya–Carlson-critical);
+  one epsilon of grammar-uniform 2-/3-adic overconvergence fires the
+  published dichotomy on the band.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T20:16:00Z
-updated: 2026-07-29T20:16:00Z
+updated: 2026-07-30T15:40:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer
@@ -47,6 +48,33 @@ model of what a filed instance looks like).
 inhomogeneous carry term of any candidate functional equation — a
 sign-blind equation is ghost-food and pre-killed.
 
+**The jaw's location and price (computed).** The corner grammar sits at
+the Calegari–Dimitrov–Tang arithmetic-holonomicity boundary EXACTLY: for
+every gap-one word and every monomial presentation, the fuel functional
+`Σ_v log R_v` equals `τ` on the nose (product formula) — the
+Pólya–Carlson-critical configuration under realization, zero margin in
+either direction. Two consequences sharpen the aim. (1) The rationality
+branch of the dichotomy dies FREE on the band: a rational orbit series
+there would force quasi-polynomial mantissas, violating `2^a ≠ 3^b` — so
+on the band the pincer's published jaw needs only the holonomicity side.
+(2) The price of firing it is exactly **one epsilon of grammar-uniform
+2- or 3-adic overconvergence** beyond the critical radius: any uniform
+`ε > 0` of overconvergence in either completion fires the published CDT
+dichotomy and kills the band. A hypothesis-check is owed at consumption:
+the fuel computation reads `τ` in the projective-height convention, and
+the convention match against the published normalization must be checked
+before any instance is claimed. Where the corner's integrality demands
+sit relative to height/Liouville and finite-truncation instruments is
+already settled at proof strength on
+[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
+(zero-margin fence; no finite-truncation instrument) — any pincer
+instance must enter through structure, exactly as this lead's 3-side gap
+states, never through size.
+
 **What would sharpen it.** The statement of one candidate second
 constraint (no proof needed yet) precise enough to hypothesis-check
-against a published dichotomy's premises.
+against a published dichotomy's premises — with the two named first
+increments: the Archimedean boundary probe of the corner series
+(radius/boundary behavior at the critical circle), and a 2-adic
+overconvergence attempt on the hop-law structure (the epsilon above is
+the entire price).
