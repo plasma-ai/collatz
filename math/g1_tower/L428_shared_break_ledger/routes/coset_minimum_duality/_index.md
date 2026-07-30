@@ -162,6 +162,16 @@ math/0608208) grepped in full text:
   the moving-coset distribution mod `3^n`, measure-only.
 - Adaptive/self-tuning/moving-target phrasing is absent from both
   bibliography parts (zero occurrences of the phrase family).
+- The S-unit reverse citation graph closes the perimeter's remaining
+  flank: across 1,684 citing-work records of the Evertse 1984 /
+  Evertse–Schlickewei–Schmidt 2002 finiteness constellation (three
+  independent indexes — OpenAlex, Semantic Scholar, zbMATH Open; Google
+  Scholar and MathSciNet unreachable, recorded), the only
+  dlog/coset-adjacent citers are full-period or short-interval
+  multiplicative-congruence items of the Shparlinski class — none
+  samples along an orbit, none prices least representatives, none is
+  3x+1-adjacent. No divergent-side S-unit statement exists that could
+  transport onto the duality's orbit-conditional windows.
 
 Boundary condition this perimeter supplies to clause 1: López–Stoll's
 full-period window census (every length-m factor of the period of

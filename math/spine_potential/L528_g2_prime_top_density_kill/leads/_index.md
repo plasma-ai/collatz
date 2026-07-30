@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T06:13:43Z
+updated: 2026-07-30T08:30:46Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -76,6 +76,17 @@ Closes the ceiling's injection 2 in both directions at the ledger
 level, and identifies the surviving corner as L393's kill(FD)
 cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
 Machine-checked exact-integer.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law/]]: Lead: the imported reciprocal-sum FLOOR forces a finite even
+bank, convergent anchor-ledger and carry-mass series, and L325's
+odd-clock word laws on every divergent positive orbit, and
+discharges L325(e): no divergent positive orbit is cofinally
+tame, so NT is a theorem there, consuming no L393 clause. The
+old divergent-ledger CARRY corner is orbit-dead; a greedy band
+family with threshold at exactly c = 1 shows the surviving
+convergent-ledger corner abuts the sieve with no margin, its
+near-critical member witnessed at c = 2. The finite bank makes
+L579(vi)'s telescope error an orbit constant. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-07-29T22:10:33Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L588_corner_window_word_faithfulness/evidence
@@ -20,6 +20,12 @@ updated: 2026-07-29T22:10:33Z
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/main.py|main.py]]:
 The single exact certificate driver.
+
+[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/_index|verify/]]: The keeper harness and graded report of the pool #2 independent
+verification (refuted-as-stated on the unqualified first-descent
+sentence, exact witness x = 1; the framed theorem and its numerical
+certificates survived); four disjoint legs plus a driver, each with
+a planted flipping control.
 
 ***
 

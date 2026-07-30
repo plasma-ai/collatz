@@ -5,8 +5,9 @@ desc: |
   Proof of L577: the run law as the sign-site, pd as an anchor-only
   record, the closed anchor form and one-block carry/reset recursion
   of the clearance, THEOREM U in anchor coordinates with hop
-  autonomy, and the exact H1 iff on the clearance along pd anchors
-  with the initial-segment fence and quantifier discipline.
+  autonomy, the exact H1 iff on the clearance along pd anchors
+  with the initial-segment fence and quantifier discipline, and the
+  unconditional pd-anchor recurrence clause.
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
@@ -121,3 +122,29 @@ shell pins — the shell's do-not-weaken warning is load-bearing here, and a
 rate law stated against merely-unbounded depths would overlap
 [[spine_potential/L528_g2_prime_top_density_kill/_index|H2]] and register
 false progress. ∎
+
+**(F) pd anchors recur beyond every index.** For every index `k` there is a
+pd anchor `rho >= k`; no hypothesis on the orbit beyond positivity is
+consumed — neither H1 nor divergence. *Argument.* Anchors are infinite (the
+run-law paragraph above), so `{B_rho : rho >= k, rho an anchor}` is a
+nonempty set of integers; every element satisfies
+`B_rho <= max_{j>=k} B_j = D3(x_k) − 2k`, finite because the defining max is
+ATTAINED (`d3_isGreatest`, cited). A nonempty integer set bounded above
+attains its supremum `M`; let `rho*` be the least anchor `>= k` with
+`B_{rho*} = M`. Every anchor `rho > rho*` has `B_rho <= M = B_{rho*}`, and
+(A) — stated for arbitrary times `k`, so applicable at the anchor `rho*` —
+gives `pd(rho*)`. ∎
+
+*Remark (a strictly weaker second route, recorded for completeness).*
+Inside a run starting at anchor `r` with depth `d`, the run law gives
+`B_{r+i} = B_r − 5i` for `0 <= i < d`, so a pd time of positive depth forces
+its own anchor to be pd (`max_{j>=r} B_j = max(B_r, B_k) = B_r`). Under H1
+all sufficiently late pd times have positive depth, so pd-TIME recurrence
+(`exists_isPd_iterate_ge`) transfers to pd anchors — but only under H1; the
+unconditional argument above is the one the clause asserts.
+
+*Why the clause is stated.* Every consumer of (E) that selects "the next pd
+anchor" needs recurrence of pd ANCHORS, and the kernel fact
+`exists_isPd_iterate_ge` covers pd TIMES only — a pd time need not be an
+anchor. The clause closes that gap in the reduction's consumer interface;
+it bounds nothing and leaves L527 exactly as open as it found it.

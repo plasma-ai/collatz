@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-24T11:52:03Z
+updated: 2026-07-30T08:34:02Z
 ---
 
 # spine_potential
@@ -126,6 +126,13 @@ residue partition of any moduli, and over the admitted memoryless/uniform-family
 scopes. Mechanism: in-class expanding words plus a case dichotomy (never fires:
 L39's two-pronged kill, density prong L31-conditional; fires: outright (O2)
 violation on a realized window). Residual gaps stated on-page. Proved; map: Syr.
+
+[[spine_potential/L683_garcia_tal_floor/_index|L683_garcia_tal_floor/]]: L683 (the Garcia-Tal FLOOR): every divergent positive shortcut-T
+orbit has convergent reciprocal sum over its odd points, and in
+fact the full actual-orbit reciprocal sum converges. Imported
+composition on Garcia-Tal (1999); survived a sealed independent
+six-rung verification and non-author grading (tier 1). No
+downstream kill sentence is part of the claim. Proved; map: T.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

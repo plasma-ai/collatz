@@ -1,0 +1,51 @@
+COMMAND: python harness/l597_flat_family.py --d-max 500 --coset-D-max 500 --boundary-N 50 100 500 --mutate deny_coset_force
+{
+  "arithmetic": "exact integers only",
+  "boundary_samples": [],
+  "bounds": {
+    "boundary_N": [
+      50,
+      100,
+      500
+    ],
+    "coset_D_max": 500,
+    "d_max": 500
+  },
+  "disjointness": "extended-Euclid inverse certificates plus backward odd-run inversion; author uses pow inverse plus forward shortcut replay",
+  "failures": [
+    [
+      "fixed_coset",
+      2,
+      [
+        "novelty_forced"
+      ],
+      {
+        "m": 79,
+        "mp": 15,
+        "novelty": 3,
+        "t": 3
+      }
+    ]
+  ],
+  "fixed_coset_counterexample": {
+    "all_novelty_three": false,
+    "description": "d=1, g=2, m=7 mod 24; one adaptive landing-depth coset for each D; gcd(m,m')=1 and novelty=3 at reset 3D-4",
+    "first": null,
+    "last": null,
+    "rows_checked": 0
+  },
+  "mutation": "deny_coset_force",
+  "saturated_gap_counts": {
+    "2": 167,
+    "3": 166,
+    "4": 167
+  },
+  "saturated_reset_range": [
+    5,
+    2500
+  ],
+  "saturated_rows_checked": 500,
+  "standing_boundary_hops_checked": 0
+}
+VERIFIER RESULT RED
+EXIT: 1

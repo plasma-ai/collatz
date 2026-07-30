@@ -161,8 +161,12 @@ Throughout, by (S), `M/2 > 0.15 B_0 > B_0/9`, so it suffices to put each
 normalized term below `B_0/9`. Write `K := log_3(2^mu - 1) <= mu log_3 2`; note
 `c <= K`.
 
-**T (`t = 0`).** Here `nu = 0` (as `q-1-s+c >= 0` whenever `s <= q-1+c`, and the
-`s = q` case has `c >= 0`), and `lambda = V` since `V <= p < p+p'-2` for
+**T (`t = 0`).** Here `nu = 0` when `q-1-s+c >= 0`, which holds at every
+interior seam (`s <= q-1`); at the wrap (`s = q`) with `c = v_3(2^mu - 1) = 0`
+(every odd `mu`), the second 3-exponent is `-1` and normalization T takes
+`nu = -1`: the terms become `3·2^{p+p'-2-V}` and `(2^mu - 1)|D'|` (up to
+sign), and the wrap case needs its own size estimate. On interior seams
+`lambda = V` since `V <= p < p+p'-2` for
 `p' >= 3`. The terms are `X_0 = 2^{p+p'-2-V}` and
 `X_1 = N'|D'| 3^{q-1-s+c}`. By (V*) and `|theta| < 1/12`,
 
@@ -173,7 +177,7 @@ log_3 X_1 <= q' + (q-1-s) + K + log_3(0.8/q) < q+q'-s + K - 1 ,
 ```
 
 using `V >= s alpha - 1.1 - mu[delta<0]` from (V*) and
-`0.631 mu <= K + 0.631` from `K = log_3(2^mu - 1) >= (mu - 1) log_3 2`.
+`mu log_3 2 <= K + log_3 2` from `2^mu <= 2(2^mu - 1)`.
 
 Both are `< B_0/9 = 3^{q - Q - 2}` as soon as
 
@@ -200,7 +204,7 @@ fired witness at every such row.) Two subcases by which term attains
   `X_0 = 2^{p'-2-V} 3^{s+1-c}`, `X_1 = N'|D'|`. By (V*),
   `log_3 X_0 = (p'-2-V)/alpha + (s+1-c)
   <= q' + 1 - c + (mu[delta<0] - 0.83)/alpha <= q' + K + 1.2` (the same
-  `0.631 mu <= K + 0.631` accounting as in T), and
+  `mu log_3 2 <= K + log_3 2` accounting as in T), and
   `log_3 X_1 <= q' + K + log_3(0.8/q) < q' + K`. Both below `B_0/9` when
   `q - q' >= Q + K + 4`.
 

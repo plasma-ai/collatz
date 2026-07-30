@@ -1,0 +1,52 @@
+{
+  "M1_fires": true,
+  "M1_nonfrozen_hops_violating_NBTF": 293,
+  "M2_fires_on_solution_table": true,
+  "Q1_D0_98_fails": true,
+  "Q1_D0_99_holds": true,
+  "Q1_E_gt_D_iff_D_ge_99_on_1_400": true,
+  "Q1_persistence_100_vs_99": true,
+  "Q2_E1_99": 103,
+  "Q2_E2_99": 127,
+  "Q2_E3_99": 444,
+  "Q2_E4_99": 6627434399,
+  "Q3_NBTF_on_all_solutions": true,
+  "Q3_matches_S1": true,
+  "Q3_solution_count": 3,
+  "Q3_solutions": [
+    {
+      "d": 1,
+      "dp": 1,
+      "g": 1,
+      "m": 1
+    },
+    {
+      "d": 2,
+      "dp": 1,
+      "g": 3,
+      "m": 1
+    },
+    {
+      "d": 3,
+      "dp": 1,
+      "g": 4,
+      "m": 3
+    }
+  ],
+  "Q4_all_hops": 890745,
+  "Q4_deep_run_regime_nonempty": false,
+  "Q4_frozen_NBTF_violations": 0,
+  "Q4_frozen_hops": 12958,
+  "Q4_longest_nonincreasing_run": 14,
+  "Q4_longest_run_at": [
+    20895,
+    9
+  ],
+  "Q4_runs_len_ge2_max_min_depth": 4,
+  "Q4_strict_law_violations": 0,
+  "failure_count": 0,
+  "failures": []
+}
+NBTQ CONTROL RESULT GREEN
+
+exit=0

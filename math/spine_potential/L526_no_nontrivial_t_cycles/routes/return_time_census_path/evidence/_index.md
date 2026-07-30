@@ -9,12 +9,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-07-30T06:41:58Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/allodd_deep_sweep/_index|allodd_deep_sweep/]]: The deep all-odd sweep: every corner-window integer with
+v_2(n+1) >= 44 descends below itself, so no all-odd bar class of
+depth h >= 44 holds a corner-cell cycle minimum (340,978,513
+integers, zero survivors, per-stratum counts equal to the exact
+floor formula at every v). Two independent implementations --
+Python big-int with the jump identity, C odd-Syracuse with no jump
+identity, reversed iteration order, overflow-guarded -- agree
+exhaustively; the reduction is a candidate proof, the exhaustion
+computational evidence.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/census_price_bracket/_index|census_price_bracket/]]: The two-sided rigorous price bracket for the census purchase: the
 ceiling 2^64.44 (s = 3.5, optimum h = 70; 2^65.14 at the measured

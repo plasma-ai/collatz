@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T03:23:38Z
+updated: 2026-07-30T04:28:55Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -23,6 +23,15 @@ identities with an effective, growing seed floor per mismatch —
 H1 realizability as a pure word problem. Serves gap g1. Posed
 sub-problem: mint the reduction (pin, collapse, oracle, floor)
 and attack the word-block pigeonhole it opens at unbounded bank.
+
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor/]]: The cumulative burst-energy floor: for any N distinct block depths
+below the certified-CF horizon of log2(3), the summed per-block
+demand is at least quadratic in N over the range — the only
+instrument shape that survives adversarial, history-conditional
+depth ramps. Carrier is a published count pigeonhole; the companion
+Legendre rigidity forces every sub-Legendre-cheap depth onto a
+convergent-denominator progression. Closes the burst gap's
+cumulative face onto one named object: the sqrt-occupancy law.
 
 [[g1_tower/L428_shared_break_ledger/routes/collar_inertness/_index|collar_inertness/]]: Open route: split the mantissa m = 3^a m~; on the thin collar
 h(m~) <= d/(C1 (log d)^2), the effective two-log bound caps the

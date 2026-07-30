@@ -638,3 +638,127 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.8 — 2026-07-30T07:50:30Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.8`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.8`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.8`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the iteration's load-bearing composite as staged
+for filing (`tmp/resolve/promote/barrier_unification/`) — the direction law
+with the M/R/C reach theorem (CONVERGE §4.2/§4.7, RESOLVE-verified at full
+depth): a barrier row constrains proofs of the conjecture exactly when its
+barred target is a consequence of COL in the interface's own language (free
+bridge; holds for L34 and L16, upgraded to `Ax1–Ax3 ⊬ COL_S` and
+level-`k` counting `⊬ COL`), while for seven rows the common-target bridge
+has EMPTY CODOMAIN (the rows' own live emptiness/falsity statements), so
+the portfolio is two full-reach barriers + two component-relative (via
+L315's named-component route) + five shape-only — plus the Type-M closure
+(§2b ceiling at 2-adic affine integrality with the balanced-branching
+lemma; §2c explicit ghost ray surviving Ax5_k at every finite modulus,
+collapse discontinuous at `2^k ≈ C1`). This is what the do-not-mint ruling
+and the lead's route-ranking consequence lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the load-bearing algebra re-derived
+by my own hand — the free-bridge proposition (M ⊨ COL would force M ⊨ Q);
+the REPAIRED L34-upgrade clause (COL_S applied to every orbit point returns
+sizes to 1 at arbitrarily late indices, so sizes do not tend to infinity —
+I confirmed RESOLVE's finding that the original "an orbit attaining size 1
+is bounded" is NOT a theorem of the abstract class, and that the repair is
+sound and the operative ghost argument never needed it); the
+balanced-branching lemma (injection between equinumerous finite sets is a
+bijection; Z/2^j has 2^{j-1} odd elements); §2c's parity-control step
+(perturbation 2^k becomes 3^j·2^{k−j} after j odd steps — even below j = k,
+odd at j = k) with the k = 2 control sequence [7, 15, 23, 39, 63, 95]
+reproduced from my own arithmetic BEFORE comparing to the printed output.
+(2) One computation re-run fresh by me with my own output path
+(`tmp/review/rerun_5_8/evidence_review_run.log`), judged on printed output:
+the staged `evidence/main.py` → all four legs pass (leg1 25/25 cited rows,
+15 tier pins hold; leg2a ghost strict divergence, 1 never attained; leg2b
+exact partition 327679+323351+348970 = 10^6, cousin counts ≥ N^{1093/2500};
+leg3a 416/416 balanced; leg3b order-N Ax3 violation; leg4 k = 2/3/4/6 at
+500 all-odd steps each), final `PASS`, exit 0 — matching RESOLVE's R7 and
+the PROMOTION_MAP's recorded lines. (3) The empty-codomain fact checked at
+its sharpest cells against live ledger text read this step: L27(ii), L62,
+L167, L175 state emptiness outright; L5's exemption clause read live
+("uniform exclusion must consume integrality/divisibility ((2^n − 3^k) |
+rho), orbit-realizability, or the positional structure of rho") and matches
+the lead's boundary cell verbatim. (4) The mint-kill verified at my own
+grep: `L668_MINT_DRAFT.md` carries ZERO standalone-L31 references while the
+live L62 row carries "the density prong conditionally on L31" and the
+staged lead carries the fence in §1, §2a, and kill condition 3 — CONVERGE's
+verdict 6b and RESOLVE's NO-MINT ruling both confirmed; the plan's
+deliverable-(e) XOR is satisfied on the obstruction side and L668–L682
+stays untouched. (5) RESOLVE's rescope (its own lead finding) verified:
+all nine backward-package cluster rows (L33, L35, L49, L96–L101) read live
+at tier 1, the load-bearing phrase "fails BX1 at every ghost point" present
+verbatim in L96's row, and the staged lead's §2a census sentence correctly
+scoped to the portfolio with the cluster cited — ATTACK's and CONVERGE's
+technique-term greps missed a cluster the object-term grep found, exactly
+the 5.3 standing rule firing as designed.
+
+Secondary claims spot-checked, none refuted: CONVERGE's claim-3 downgrade
+(exemption boundary = classification against prose fences, not a theorem)
+concurred — the lead's §3 "Scope, honestly" paragraph carries it; claim 4's
+scope correction (the chart probe is a chart/card text-fidelity audit;
+escape columns are hand-authored prose) confirmed from the probe's own
+structure as recorded; the market row-7 correction (L568-carried, not an L5
+instance — the plan §3 item 3 was wrong and the attack caught it against
+the live market table) adopted; the evidence card's honest weight notes
+(legs 2b/3 are finite censuses corroborating cited statements, never
+density theorems) present as staged.
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row 873 exit 0, $8.97,
+empty metadata — **pin + NOT VERIFIED** per the standing attribution rule;
+CONVERGE's read of the whole activity ledger confirms this build never
+writes model attribution), CONVERGE (claude-opus-5, matches pin), RESOLVE
+(claude-fable-5, matches pin); all three records stamped 5.8. The seven
+inherited computations re-ran under RESOLVE from digest-verified copies
+(7/7 byte-identical); this pass's fresh staged-evidence run makes the third
+seat on the filing's evidence leg.
+
+**Verdict scope note:** SURVIVED covers the staged tier-0 filing and its
+labels (candidate proof on the portfolio/direction-law/reach/§2c ray;
+proved on the two elementary lemmas; classification on the boundary;
+computational evidence on the legs; no mint, no walling, no tier above 0).
+The one prose imprecision found upstream (CONVERGE §4.3's "attaining size 1
+is bounded") is already repaired in the staged copy and quarantined to the
+scratch record.
+
+**Wrap-up record (movement two, same seat):** the barrier_unification lead
+filed whole from `tmp/resolve/promote/` (4 files) at
+`math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/`;
+evidence re-run green from the tracked home under system python3 (exit 0,
+final PASS line read); leads-shelf index link row regenerated via
+`wiki update --path math`; one hyphen-dangle rewrap in the filed page (this
+seat's own lint repair, content unchanged). L668 mint NOT filed per the
+three-seat ruling. Canon addition (`wiki/math_authoring.md`): the
+path-only-continuation-line variant of the link-row hazard (a bare
+code-span path line ends the list; the next item lints as a wrapped
+marker at the WRONG line). Full gate battery green foreground: wiki
+update/lint clean ×3 roots + memory (two 5.5-era `+`-leading continuation
+lines and one path-only line repaired in process_notes during the fold),
+`tools ledger --check` current, `tools reflint` clean, `test.sh` exit 0
+(known warn-only ROUND-DOWN note on L563), `lint.sh` exit 0. Calibration
+row + process_notes fold + plan post-mortem on disk. NO mint (L668–L682
+intact), no door walled, no route/chart edit, no tier asserted above 0
+anywhere in the filed surface. Mid-iteration cap re-arm observed in
+config.json ($2500 → $3800) — flagged to MANAGE for the census/ledger
+trail, not a REVIEW act.
+
+**Fingerprint addendum (computed after all writes, 2026-07-30T08:04Z):**
+token `b489c1298aa10752281a488372b33aaa6ee36aab`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

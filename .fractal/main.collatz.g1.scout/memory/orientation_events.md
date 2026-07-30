@@ -127,3 +127,19 @@ cofactor law `gcd(m, m') | 2^g − 1` instead. The brief carried the cofactor
 re-pricing bullet but not this file or its "anchor stream is not covered"
 correction. Read at PLAN; the fence rides this iteration's survey briefs.
 First occurrence — not yet a pattern.
+
+## 19.4 second seating — single-seat first work-unit; SYNC-side parent merge
+
+Harness iter 19.4's first work-unit (the burst-gap/TIF* survey, committed
+331f1d34, all graded and filed) ran entirely inside the detached PREPARE
+seat — so `tmp/prepare_deltas.md` carries a 19.4 stamp that is formally
+current but substantively consumed, and no fresh PREPARE brief exists for
+the attached seats' work-unit (ledger label 19.5). The 19.4 ledger tail's
+tranche block was written as the next PLAN's brief and was adopted as such;
+foundations re-reconciled live at PLAN (no drift). The SYNC seat performed
+the parent merge (50899090, frontier.md only, conflict-free) before its
+seat identity was established — PREPARE's job, done at SYNC, disclosed
+in-thread and here. Canon note for the operator: a single-seat iteration
+inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
+consumed); the seating note in this iteration's second plan is the
+workaround of record. First occurrence of this shape — not yet a pattern.
