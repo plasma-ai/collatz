@@ -6,6 +6,7 @@ rerun it without touching the recorded output.
 """
 
 import argparse
+import hashlib
 from fractions import Fraction
 from itertools import combinations
 from math import gcd, isqrt
@@ -66,6 +67,10 @@ EXPECTED_EXCEPTIONAL_TOTAL = 4_032_457_178_060_887_624
 EXPECTED_EXCLUDED_TOTAL = 69_431_714_670_145_654_979_690_933
 INTEGRAL_SURVIVOR_CAP = 0
 GUARANTEED_NONINTEGRAL = EXPECTED_FAMILY_TOTAL
+EXPECTED_CLASSES_SHA256 = (
+    "ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef"
+)
+EXPECTED_CLASSES_ROWS = 337_651  # header plus 337,650 class rows
 
 LOG_BITS = 520
 T_BITS = 400
@@ -731,6 +736,26 @@ def main() -> int:
         (X_STAR - FLOOR_T) // 2 - 2**57 == standing_remaining,
     )
 
+    # Materialize the large table before rendering the check report, then
+    # read its bytes back.  This makes the frozen digest an exit gate rather
+    # than documentation beside an unchecked artifact.
+    classes_text = "\n".join(class_rows) + "\n"
+    base_floors_text = "\n".join(base_rows) + "\n"
+    classes_path = args.out_dir / "classes.tsv"
+    base_floors_path = args.out_dir / "base_floors.tsv"
+    classes_path.write_text(classes_text)
+    base_floors_path.write_text(base_floors_text)
+    classes_bytes = classes_path.read_bytes()
+    classes_lines = classes_bytes.splitlines()
+    checks.check(
+        "generated classes.tsv has the pinned SHA-256, row count, and header",
+        hashlib.sha256(classes_bytes).hexdigest() == EXPECTED_CLASSES_SHA256
+        and len(classes_lines) == EXPECTED_CLASSES_ROWS
+        and classes_lines[0]
+        == b"h\tt\tlo_r\thi_r\texception_mod_17218216"
+        b"\ttotal\texceptional\texcluded",
+    )
+
     # Render recorded artifacts.
     lines.extend(
         [
@@ -768,8 +793,6 @@ def main() -> int:
     lines.append("ALL CHECKS PASS" if checks.ok else "CHECK FAILURE")
 
     (args.out_dir / "probe.txt").write_text("\n".join(lines) + "\n")
-    (args.out_dir / "classes.tsv").write_text("\n".join(class_rows) + "\n")
-    (args.out_dir / "base_floors.tsv").write_text("\n".join(base_rows) + "\n")
 
     print("\n".join(lines))
     return 0 if checks.ok else 1

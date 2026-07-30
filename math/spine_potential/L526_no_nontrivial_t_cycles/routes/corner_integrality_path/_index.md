@@ -79,35 +79,43 @@ navigation, never standing.
    the target while the gaps below stand open.
 5. **Gap g1 -- kill the corner cell (owner:
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
-   corner_window door]]).** The posed sub-problem of record, with two
-   priced purchases: the named one-bit-slack integrality residue M92+
-   at the corner cell (arithmetic, in-tree -- the statement of record
-   was [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]]
-   with [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
+   corner_window door]]).** The posed sub-problem of record -- the G0
+   coordinate of the fleet's shared one-bit port: the sign/integrality
+   bit of Delta = 2^A - 3^K at the band frontier's one-bit slack. The
+   priced purchases: the named integrality residue M92+ at the corner
+   cell (arithmetic, in-tree -- the statements of record,
+   [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] with
+   [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalisation and
    [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence; all three are REFUTED AS STATED by the commissioned
-   verify docket, each on a consequence or quantifier clause, with
-   the core exclusions surviving as fragments -- the sparse-comb
-   nonintegrality theorem whole, Theorem G at depth 1, the orbit
-   laws and corner caps under v_2(n+1) < A -- and each row's repair
-   spec on its card; the in-tree purchase re-poses from the repaired
-   statements, and until they re-enter the verify channel the
-   residue purchase prices from fragments only. The rows' honesty
-   clauses were never the exposure: every filed exclusion subtracts
-   zero of the 2999134612042387894158 live odd minima either way.
-   The second purchase is the floor buy to
-   X* = 17233559145553948757361 (a computation owned by the
-   operator, not this tree; L230 certifies the price both ways). A
-   third purchase is priced by measurement: the window-restricted
-   minimum sweep
+   design fence, stand REPAIRED IN PLACE at proved|0 after their
+   commissioned refutations, statement-strength hardened, with their
+   pooled independent verification at sea alongside
+   [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]]; the
+   residue purchase prices from the repaired rows, pending that
+   channel). Those rows' honesty clauses were never the exposure:
+   every pattern-family exclusion subtracts zero of the
+   2999134612042387894158 live odd minima. The first instrument that
+   DOES bite window integers is filed:
+   [[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]]'s
+   class-level budget exclusion (proved|0), whose census consumption
+   and rigorous purchase bracket [2^56.15, 2^64.44] live on the
+   sibling
+   [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|return_time_census_path]]
+   (no finite horizon closes it -- the census kill is a purchase, so
+   the residue remains this map's in-tree theorem swing). The second
+   purchase is the floor buy to X* = 17233559145553948757361 (a
+   computation owned by the operator, not this tree; L230 certifies
+   the price both ways). A third purchase is priced by measurement:
+   the window-restricted minimum sweep
    ([[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the
    window_minimum_sweep lead]]) -- the live population at a measured
    mean 3.4956 odd steps each, ~2^73.2 odd steps total, ~2.5x under
    the floor raise, same hypotheses, though the raise buys a
-   strictly stronger artifact.
-   Either purchase closes m = 92 outright; the residue is the in-tree
-   swing.
+   strictly stronger artifact; the census bracket undercuts both
+   (its accounting on the sibling map and the door's amended bar).
+   Any purchase closes m = 92 outright; the residue is the in-tree
+   theorem swing.
 6. **Gap g2 -- the program-reliance leg at full strength (owner:
    [[g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor/_index|L4's
    kernel_verified_floor door]]).** C2's floor provenance is the one
