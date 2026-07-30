@@ -127,3 +127,85 @@ test.sh (TWO pre-existing out-of-surface display-gate offenses -- L547
 ROUND-UP, L526 unmarked ROUND-DOWN -- follow-up EF40B7AB sent with
 parser-verified fixes); finish gate NOT fired this iteration
 (next-iteration-earliest by merge topology).
+
+## 13.3
+
+Model: claude-fable-5 (REVIEW seat; session identity states Fable 5).
+Timestamp: 2026-07-29T22:19:01Z. Label: 13.3.
+
+**Central claim audited**: the reduction-stability determination staged for
+the route card — the plan's item-1 framing refuted-as-framed and corrected
+(raw unit-coset avatars always exist by unit-group surjectivity; the true
+obstruction is noncanonical lift plus missing L568-ladder compatibility);
+systematic ladder-coprimality FALSE on the declared grid (stratified
+overlap, exact histograms); sign-splitting merge-only under reduction; the
+exchange page's Euler obstruction reproduced; PLUS the chain's new lead
+finding N1/N2 — the exchange-weld reduced datum (d_P, c'_P) and label orbit
+are invariants of the word's primitive root (candidate proof), so the grid's
+exact-equality witnesses are precisely the repetition orbit (24 = 19@5 +
+5@13, all proper repetitions, 16 sign merges), the 7153-coprimality is a
+grid artifact (off-grid square witness), and the sign obligation bites on
+the candidate stratum.
+
+**Verdict: SURVIVED** (not refuted by this pass — hygiene, not a tier).
+Reasons: (1) all three records current (`13.3`) and pin-true (CONVERGE =
+claude-opus-5, RESOLVE = claude-fable-5; ATTACK model attribution absent
+from the activity ledger — recorded as unknown by CONVERGE, not a stamp
+break); (2) independent recomputation with fresh code sharing no chain
+machinery (`tmp/review/audit_13_3.py`, exact ints, printed `ALL AUDIT
+CHECKS PASS (24 checks)`, true exit 0): full-grid census re-enumerated
+(2,579,129 / 2,579,096; all four gcd histograms digit-for-digit), pivot
+constants (81725, 13085, 5, 2617, 16345) re-derived from the sum convention
+AND semantically anchored (2^A y_p = 3^p y + c on real Syracuse followers of
+six words incl. the pivot), label 2016 with unit lifts {2016, 4633, 9867,
+12484} in four distinct <2>-cosets with minima (7,11,31,73), repetition
+invariance + multiplier law on ALL 888 nonprimitive grid words, the 24
+equality witnesses all proper repetitions with roots {(3),(4)} + the six
+length-3 budget-5 words and 16 sign merges, the specimen ord/membership
+table row-for-row, the (1,5) tower, the off-grid (19,12) witness
+(h = 2^19 + 3^12 = 1055729, d = 7153), and the hand-checkable short
+witnesses (3,3) -> (11,55,11,5,1), (4,4) -> (19,247,19,13,1); (3) N1's
+algebra re-derived at its most load-bearing step (the concatenation law
+c_{wQ} = 3^q c_w + 2^{A_w} c_Q by splitting the defining sum at the join;
+invariance from gcd(aM,bM) = M gcd(a,b), M_r > 0 — no Diophantine input, so
+L544(d) untouched); (4) two refutation angles NONE of the three records
+weighed, both checked here and both holding: (a) the computed label 2016 and
+the exchange page's recorded target 2109 lie in ONE <2>-coset mod 2617
+(2016·2109^{-1} is a power of 2), so the recomputed Euler certificate
+genuinely obstructs the label's own family-membership — the card's
+juxtaposition is sound, not decorative; (b) every nonprimitive grid word has
+a UNIQUE primitive root, so the card's "invariant of the word's primitive
+root" well-definedness framing has no ambiguous case on the grid; (5) the
+staged card text walked against the cited rows: L568 (BOTH SIGNS) used as
+the verbatim iff-clause, (RECURSIVE DOMAIN) quoted as unreduced-ladder-only
+without extension, the L548 repetition remark cited-not-derived, the
+exchange-weld facts consumed at that page's recorded standing, the L337-N5
+selector explicitly not consumed, no mint, RIDER untouched, no kill-shaped
+statement (twin/ghost/wall pricing not engaged — correctly, as nothing here
+is kill-shaped).
+
+**Fingerprint addendum** (computed after all writes):
+token `262c76dd7f67d541cdfd2f7adbdc34afe0a51c8e`, produced by exactly this
+command from the worktree root:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.l566_rung/.fractal/main.collatz.g2p.l566_rung; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.l566_rung/.fractal/main.collatz.g2p.l566_rung/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.l566_rung/.fractal/main.collatz.g2p.l566_rung/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Filing state at token time: the reduction-stability determination
+subsection (both transport arms priced, repetition-invariance lead N1/N2,
+sign-split table, Euler recompute) filed on the route card by copy +
+digest check (card e7b4080f…, main.py b57adbd9…, index 2a7758ec… — all
+three byte-identical to RESOLVE's FINAL_DIGESTS); evidence leg at 64
+checks / 14 mutation controls, re-run green in place with every mutant
+exit 1; two authoring bullets promoted to wiki/math_authoring.md; gates
+green except test.sh at offending: 2 — exactly the known out-of-surface
+L547:26 and L526:93, both parent-owned with repairs queued parent-side.
+Parent ruling 84ED618B (received this step): NO waiver needed, finish
+gate not held on parent-surface offenses — completion requirements met
+this iteration; COMMIT directed (plan post-mortem, Finish paragraph) to
+post the final outbox note with the known-baseline finding and fire
+`fractal node finish` after the iteration commit.

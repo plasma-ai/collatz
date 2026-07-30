@@ -1,23 +1,18 @@
 ---
 name: g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence
 desc: |
-  Machine evidence for the rung-quantifier determination: the
-  pointwise deficit comparison, the telescoping supply bound
-  against divergent dyadic demand, the Q3 margin ratio and its
-  exact witness depths, finite exceptional-set accounting, and
-  all-exponent certificates for the two RIDER fence facts --
-  3^{2k_1} is never |2^A - 3^K| (sharp: 3 = |2^2 - 3^0| is), and
-  <8> has index 3 in <2>. The depth-to-rung interface extension
-  computes typed transported-class specimens, sample orbit depth
-  events, L543(e)'s exact supply ceiling, the rung/sign dependence
-  of the computed classes under L568 (BOTH SIGNS)'s split
-  condition, and the reduced-conductor separation of the
-  exchange-weld family. Exact integers and Fractions only; nine
-  mutation controls; exit 0 = green.
+  Machine evidence for the rung-quantifier determination: exact
+  arithmetic pricing the three quantifier readings, all-exponent
+  certificates for the two RIDER fence facts, typed weld-interface
+  specimens, a complete finite pivot-word census probing
+  conductor-reduction stability (label lifts, ladder-gcd overlap,
+  sign splitting, the Euler obstruction), and repetition invariance
+  of the reduced exchange datum. Exact integers and Fractions;
+  fourteen mutation controls; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-29T18:00:00Z
-updated: 2026-07-29T18:45:47Z
+updated: 2026-07-29T21:08:43Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence
@@ -28,9 +23,11 @@ updated: 2026-07-29T18:45:47Z
 
 ***
 
-`main.py` runs 44 checks in ten lettered groups in exact integer and
-`Fraction` arithmetic; exit 0 is green, and it takes under 2 s. Any failure
-is a defect in this route's prose, never in the cited rows.
+`main.py` runs 64 checks in twelve lettered groups in exact integer and
+`Fraction` arithmetic; exit 0 is green. The default exhaustive grid takes
+about fifteen seconds on the reference machine, and `--quick` takes under
+two. Any failure is a defect in this route's prose, never in the cited
+rows.
 
 - **A. Pointwise deficit.** `3/(5a^3) < 1/(a+1)` for every scanned
   `a` in `[2, 100000]`, together with the elementary domination
@@ -100,9 +97,45 @@ is a defect in this route's prose, never in the cited rows.
   coprime to the rung conductor `7153` and not itself of the form
   `|2^A - 3^K|` on the declared grid `A <= 200, K <= 130` -- a
   bounded-grid specimen; no all-exponent claim is made.
-- **J. Nine mutation controls, rejected inside the green run and
+- **J. Exchange-conductor reduction stability, finite and exhaustive
+  on the declared grid.** The default leg enumerates all 2,579,129
+  positive words with length at most 9 and budget at most 24;
+  `--quick` enumerates all 63,003 words with length at most 7 and
+  budget at most 18. The recorded pivot
+  `(2,2,1,2,1,2,2,1,2)` is evaluated explicitly in both modes and
+  verifies `c_P=81725`, raw conductor `13085`, reduction factor `5`,
+  and `d_P=2617`. Every normalized label is a unit modulo `d_P`,
+  but the proposed “no unreduced avatar” calibration is false:
+  `P=(1,5)` has raw/reduced `55 -> 11` and the same `m=1` label `6`
+  is a unit at both moduli; the pivot label `2016 mod 2617` has four
+  unit lifts modulo `13085`, lying in four distinct `<2>`-cosets
+  with minima `7,11,31,73`. The full gcd histograms against ladder
+  conductors `5,13,7153,5077565` are recorded, including exact
+  equality witnesses at `5` and `13`; systematic coprimality is
+  false. The L568 (BOTH SIGNS) condition is not stable under
+  reduction: among 296,173 non-degenerate genuine reductions,
+  28,258 merge a raw split at `D_P` at the reduced `d_P`. Projection
+  never creates a split, and `P=(1,5)` is the first exact witness.
+  Finally the recorded Euler certificate is recomputed:
+  `(-1)^1308`, `2^1308`, and `3^1308` are `1 mod 2617`, while
+  `2109^1308` is `2616 mod 2617`, so the target remains outside
+  `<-1,2,3>`.
+- **K. Repetition invariance of the reduced datum.** The carry
+  concatenation law `c_(wQ) = 3^|Q| c_w + 2^(A_w) c_Q` holds on all
+  26,244 pairs of the fixed `(4,8)` sub-grid; on every nonprimitive
+  grid word `c_P`, `h_P`, `D_P` scale by the exact geometric
+  multiplier while `d_P` and `c'_P` equal the primitive root's and
+  the label obeys `l_(Q^r,1) = l_(Q,r)`; every genuinely reduced
+  ladder-equality word on the grid is a proper repetition (24 words,
+  none primitive, 16 sign merges), the named off-grid square of the
+  `(19,12)` word realizes equality at `7153`, the `(1,5)^r` orbit
+  keeps reduced conductor `11` while every raw level splits, and
+  primitive words realize all 412 reduced conductors. Finite only;
+  no all-exponent claim and no Diophantine input.
+- **L. Fourteen mutation controls, rejected inside the green run and
   independently activatable** via `--activate-mutant`, each of which
-  must exit 1: cubic supply weakened to quadratic (its partial sum
+  must exit 1: the original nine controls -- cubic supply weakened
+  to quadratic (its partial sum
   `13/60` already exceeds `3/20`); `4<8>` replaced by the genuinely
   distinct `2<8>`; the false claim that `5` is not an S-unit
   conductor (`5 = |2^3 - 3^1|`); the false claim that no power
@@ -115,7 +148,12 @@ is a defect in this route's prose, never in the cited rows.
   sign separation (refuted at `D=5` and `D=13`, where `-1` lies in
   `<2>`); and asserting the exchange-weld route's reduced conductor
   `2617` to be itself an S-unit conductor (refuted on the declared
-  grid).
+  grid) -- plus four reduction-stability controls: denying every
+  unreduced unit avatar, asserting systematic conductor-family
+  coprimality, asserting sign-split preservation under every
+  reduction, and placing `2109` inside `<-1,2,3>` -- and one
+  repetition control: asserting that repetition moves the reduced
+  datum `(d_P, c'_P)`, refuted on every nonprimitive grid word.
   Recorded beside them: `5<8>` is NOT a control -- it aliases `4<8>`
   at every modulus `3^n`, `n >= 2`, because `5/4 = -1 mod 9`, so
   `4<8> = 5<8> = 2^{-1}<8>` are three names for one class.
@@ -127,4 +165,10 @@ cofinite orbit incidence, supplies no aggregation lemma or
 conductor weld, and grants no permission to spend L544's
 quarantined margin. It checks the determination's displayed
 arithmetic, finite shadows of the weld interface, and the two
-arithmetic facts L566 (RIDER) and L567 (RIDER) already state.
+arithmetic facts L566 (RIDER) and L567 (RIDER) already state. The
+reduction-stability census types candidate bridge strata but proves
+no conductor bridge, recursive predecessor law, or admissibility
+theorem outside its declared finite grid. The repetition-invariance
+group checks an algebraic identity in the exchange-weld page's own
+notation together with its grid shadow; it states no transport law
+on L568's behalf.

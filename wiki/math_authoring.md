@@ -144,6 +144,16 @@ page is how the `wiki` CLI behaves while you write one.
   lines undercounts offenses. Check a proposed fix against the parser directly
   (`tools.core.display_extinction.scan_text('x.md', text)` -- read
   `hit.offending`) before filing or radioing it.
+- **Evidence gates pin exact counts, never invented thresholds.** A check like
+  `pairs > 100_000` encodes a guess, not a fact, and fails for reasons unrelated
+  to its subject (a probe once went red purely on its author's count-threshold
+  guesses while the mathematics passed). Compute the exact count the declared
+  grid forces, pin it per mode (`888` full / `152` quick), and let a mismatch
+  mean what it says.
+- **Runtime prose states measured, robust figures.** An evidence index that says
+  "under 1 s" about a run measured at 0.988 s is true by 12 ms and reads false
+  on any slower machine. Round runtime prose to figures that survive machine
+  variance ("about fifteen seconds", "under two").
 - **A heading is one line.** Never wrap a long heading by starting its
   continuation line with another `##` (at any level) -- a wrapped pair parses as
   TWO headings to every markdown reader and breaks anchors, tables of contents,
