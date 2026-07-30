@@ -18,47 +18,79 @@ sources: []
 - **L610 code tree:** `math/g1_tower/L610_two_run_hop_ceiling/evidence/`
   at the frozen commit, including `_index.md`, `main.py`,
   `two_run_sweep.py`, and `resolve_recheck.py`.
+- **L611 claim page:**
+  `math/g1_tower/L611_ess_uniform_count_import_row/_index.md` at the
+  frozen commit. There is no L611 `_proof.md`; the statement and all proof,
+  source-audit, scope, and provenance notes are carried by the claim page.
+- **L611 code tree:**
+  `math/g1_tower/L611_ess_uniform_count_import_row/evidence/` at the frozen
+  commit, including `_index.md`, `main.py`, `results.json`, and
+  `assets/SHA256SUMS`.
+- **L611 primary-source tree:**
+  `math/library/diophantine/s_unit/_index.md` and
+  `math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`
+  at the frozen commit. The Evertse 2004 carrier and Evertse--Győry 1988
+  manifest rows are reference pins, not shelved corpus files. Digest-matching
+  copies retrieved for this audit remained under this vehicle's `tmp/`.
+
 - **Imported-card read:** `math/g1_tower/L591_linear_forms_import_row/_index.md`
   and its `evidence/_index.md` at the frozen commit, specifically repaired
   clauses (A.4), (C.2), and (C.3).
 - **Ledger reads:** `math/lemmas.md` at the frozen commit and the committed
   `main.collatz.g1:math/lemmas.md` at verdict filing.
-- **Independent harness:**
+- **L610 independent harness:**
   `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l610.py`,
   with commands and arithmetic discipline in
   `.fractal/main.collatz.g1.verify_supply_package/harness/README.md`.
+- **L611 independent harness:**
+  `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py`,
+  with exact reruns, named failing inputs, and disjointness in the same
+  `harness/README.md`.
 - **Preserved logs:** `.fractal/main.collatz.g1.verify_supply_package/harness/logs/`.
   The 11-file frozen listing is `frozen_listing.txt`; the three author runs
   are `author_main.txt`, `author_two_run_sweep.txt`, and
   `author_resolve_recheck.txt`; the independent green and mutation-red logs
-  are named `independent_leg_*`.
+  are named `independent_leg_*`. L611's source audit is
+  `l611_source_fidelity.txt`; its author reruns are `author_l611_main.txt` and
+  `author_l611_main_all_frozen.txt`, with the pinned-output comparison in
+  `author_l611_json_cmp.txt`; its independent outputs are
+  `independent_l611_green.txt` and the three `independent_l611_*_red.txt`
+  files.
 
-The verification subject is the complete pinned L610 `statement:` field and
-all pinned card/evidence notes. L611--L613 are pending in the binding order
+The filed subjects are the complete pinned L610 and L611 `statement:` fields,
+all notes on both pinned cards, their evidence notes, and any `_proof.md`
+present (none for either row). L612--L613 remain pending in the binding order
 below.
 
 ## Independence
 
-The filing-time command output is preserved in
-`harness/logs/filing_isolation.txt`.
+The L610 and L611 filing-time command outputs are preserved respectively in
+`harness/logs/filing_isolation.txt` and
+`harness/logs/filing_isolation_l611.txt`.
 
-1. **Committed-clean isolation.** `git status --short --branch` printed only
-   the authorized first-commit seed directory
-   `.fractal/main.collatz.g1.verify_supply_package/`; no project path outside
-   that seed was modified. `git log --merges main.collatz.g1..HEAD` printed
-   nothing. Thus the committed project baseline is clean and the branch has
-   no merge commit.
+1. **Committed-clean isolation.** L611's final
+   `git status --short --branch` printed only this authorized seed's
+   report/memory, harness/log, README, and plan changes; no path outside
+   `.fractal/main.collatz.g1.verify_supply_package/` was modified.
+   `git log --merges main.collatz.g1..HEAD --oneline` printed no commit. Thus
+   the committed project baseline is clean, the in-progress writes are
+   seed-confined, and the branch contains no merge commit.
 2. **Unmoved merge-base.** Both the initial and filing-time
    `git merge-base HEAD main.collatz.g1` are
-   `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9`; `HEAD` is that same commit.
-   The parent tip read for the dependency filing was
+   `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9`. At L611 filing, `HEAD` was the
+   prior L610 report commit
+   `6745f4ee6abf07d8bb302e314256cf758957002a`; the parent tip read for the
+   dependency filing was
    `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.
 3. **Resolving pin.** `git cat-file -e
    837cce4d04f7ea8f7e5a7578a0c5de1de2d27382^{commit}` succeeded.
-4. **Archived artifact.** A fresh `git archive` of the L610 tree, repaired
-   L591 tree, and pinned ledger produced 11 files; its sorted listing matched
-   `harness/logs/frozen_listing.txt` exactly. Every judged byte was read from
-   this archive, never from a claim working tree.
+4. **Archived artifact.** L610 used a fresh `git archive` of its claim tree,
+   repaired L591 tree, and ledger. L611 used a separate fresh `git archive` of
+   its five-file claim/evidence tree, the pinned ESS PDF, the library index,
+   and the ledger. The sorted listings are preserved in
+   `frozen_listing.txt` and `filing_isolation_l611.txt`. Every judged corpus
+   byte was read from an archive of the frozen pin, never from a claim working
+   tree.
 
 `fractal radio subs --json` printed `[]`. No subscription was created.
 Passive inbox listings showed UUIDs `9D82A4D4` and `2CA15BF1`, both from the
@@ -307,27 +339,209 @@ attacks conditional on repaired L591(A.4)/(C.2)/(C.3).
 
 ## L611 (a) Restatement
 
-Pending in docket order.
+For an algebraically closed characteristic-zero field \(K\), an integer
+\(n\ge1\), a subgroup \(\Gamma\le(K^\times)^n\) of finite rank \(r\), and
+nonzero coefficients \(a_i\), L611 imports the Evertse--Schlickewei--Schmidt
+bound
+\[
+ \#\left\{x\in\Gamma:
+   \sum_{i=1}^{n}a_ix_i=1,\quad
+   \sum_{i\in I}a_ix_i\ne0\ \text{for every }\varnothing\ne I\subseteq
+   \{1,\ldots,n\}\right\}
+ \le \exp\!\left((6n)^{3n}(r+1)\right).
+\]
+The bound is uniform in the coefficient tuple, but depends on \(n\) and the
+rank bound \(r\).
+
+Separately, for \(F/\mathbb Q\) finitely generated and
+\(G\le F^\times\) finitely generated, the card imports the
+Evertse--Győry coefficient-uniform bound \(C_1(n,G)\) for nondegenerate
+solutions in \(G^n\). It records that the general \(n>2\) result is not
+explicit. It does not conflate this product-group precursor with the general
+ESS subgroup.
+
+For a downstream \(W\)-hop bridge, L611 makes only the numerical
+specialization
+\[
+ n=r=2W+1,\qquad
+ B_W=\exp\!\left((6(2W+1))^{3(2W+1)}(2W+2)\right),
+\]
+and hence \(B_1=\exp(4\cdot18^9)\). The consumer, not L611, must separately
+prove that its tuple lies in a fixed group of rank at most \(2W+1\), is
+nondegenerate in the displayed sense, and is injected by its word. No imported
+bound controls coordinate heights, a last solution, an onset index, or the
+location of an exceptional solution.
+
+The card's accompanying notes make additional auditable assertions:
+
+- the shelved ESS PDF and all three manifest rows have the stated digests;
+  without `--frozen`, the author driver checks the ESS bytes and honestly
+  reports the two unshelved reference pins as skipped, while `--frozen`
+  authenticates all three;
+- the ESS theorem, its algebraic-closure normalization, the \(n=1\) and
+  \(n=2\) faces, and coefficient-uniformity have been transcribed without
+  changing a hypothesis;
+- the Evertse 2004 carrier gives the same ESS formula and the same
+  nondegeneracy convention, so that no formula or hypothesis discrepancy
+  remains;
+- the finite evidence checks source identity, exact specialization constants,
+  normalized bridge-shaped examples, and negative controls, but does not prove
+  either imported theorem;
+- L591 supplies provenance discipline only and contributes no mathematical
+  premise;
+- coefficient-uniformity is only at fixed \((n,r)\): the cited lower-bound
+  examples prevent removing rank dependence, and the named Rémond improvement
+  is not imported because its primary source is not pinned; and
+- neither novelty nor a cycle-side S-unit emptiness conclusion is claimed, so
+  the cited L5 wall is not reopened.
 
 ## L611 (b) Checklist
 
-Pending in docket order.
+- **"almost all" quietly upgraded to "all": cleared.** ESS Theorem 1.1 is
+  itself universal over all nonzero coefficient tuples at fixed \(n\) and
+  rank \(r\). The card does not infer that theorem from the sampled bridge
+  tuples. The carrier's separate “outside finitely many equivalence classes”
+  discussion is not imported as an all-coefficients statement.
+- **induction that presupposes termination: not applicable.** No Collatz
+  termination induction occurs. ESS's published proof uses induction on
+  \(n\), explicitly treating \(n=1\); L611 imports rather than reproves it.
+- **probabilistic or averaging heuristics presented as proofs: not applicable.**
+  All asserted bounds are imported deterministic theorems or exact integer
+  substitutions.
+- **circular use of a statement equivalent to Collatz: not applicable.**
+  L611 is a Diophantine count interface and derives no orbit-termination
+  statement.
+- **exceptional sets dropped from density arguments: not applicable.** The
+  row contains no density argument. It expressly refuses to locate the
+  finitely many counted solutions.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers: not applicable.**
+  No 2-adic conjugacy or shift-model transport is used.
+- **finite verification (~2^71) cited as more than base-case coverage: cleared.**
+  The card expressly says its finite evidence does not prove the imported
+  theorems. The theorem authority is the authenticated primary source, not the
+  3,106 sampled hops.
+- **convergence of a relaxed or averaged system standing in for the actual orbit: not applicable.**
+  No relaxed system, limit, or convergence claim occurs.
+- **Model-class transport instead of entailment: not applicable.** The row
+  neither classifies an axiom extension nor transfers a result by syntactic
+  analogy.
+- **Uniformity over an infinite family asserted from finitely many instances: cleared.**
+  Coefficient-uniformity is source-literal in ESS and Evertse--Győry, and the
+  dependence on \(n,r\), or \(G\) remains explicit. The \(W\)-formula is a
+  symbolic substitution, not an extrapolation from checked values of \(W\).
+- **Consequence sentences are claim surfaces: refuted.** The card says that
+  the authenticated Evertse 2004 carrier gives “the same ... nondegeneracy
+  convention” and concludes that no hypothesis discrepancy remains. On PDF
+  page 2, equation (1.3) literally quantifies nonempty
+  \(I\subseteq\{1,\ldots,r\}\), whereas ESS and L611 require
+  \(I\subseteq\{1,\ldots,n\}\). This is an evident source typo, not a
+  counterexample to ESS, but silently repairing it makes the card's
+  source-fidelity consequence false as written.
+- **Sequence quantifiers carry inventory bounds in the claim text: cleared.**
+  The imported variables \(n,r,W\) and every dependence are explicit. The
+  infinite family of consumer words is not claimed admissible here; fixed
+  group, rank, nondegeneracy, and injection are explicitly left as consumer
+  obligations.
+- **Reproducibility notes are claims: cleared.** The default frozen author run
+  printed nine passes and the two optional-source checks as skipped, produced
+  JSON byte-for-byte equal to the pinned `results.json`, and reported 3,106
+  hops and \(\log B_1=793437161472\). Supplying the three independently
+  digest-authenticated files printed ten passes including the all-source
+  digest check.
+- **Verdict words spelled in full: cleared.** This report uses
+  `refuted-as-stated`.
+- **Certified-bracket functions fail loudly: not applicable.** L611's
+  evidence uses exact integer and rational arithmetic and contains no
+  capped enclosure or bracket routine.
+- **A harness leg with no failing input is decoration: cleared.** The
+  independent leg turns red on each named mutation: advertising rank two at
+  \(W=1\), imposing \(n\ge3\), or reversing the normalized carry sign. Every
+  mutation still traverses the standing \(2^N-1,2^N-3,2^N-5\) family.
 
 ## L611 (c) Weakest steps
 
-Pending in docket order.
+1. **Primary-source quantifiers.** The shelved 33-page ESS PDF was read
+   page-by-page. Its pages 1--2 give the exact field, group, coefficient,
+   nondegeneracy, formula, and coefficient-uniformity clauses. Page 3 treats
+   \(n=2\) and rank zero as covered cases; page 4's \(n\ge3,r\ge1\) sentence
+   describes what was new; and page 12 explicitly begins the proof with the
+   \(n=1\) case. Thus no hidden \(n\ge3\) theorem restriction exists.
+   The digest-matching Evertse--Győry PDF separately gives \(C_1(n,G)\) in
+   precisely the stated \(F,G\) setting. The weakest source sentence instead
+   fails at the Evertse 2004 carrier's printed \(r/n\) index seam.
+2. **Specialization and rank bookkeeping.** Substituting
+   \(n=r=2W+1\) into \((6n)^{3n}(r+1)\) gives exactly
+   \[
+   \log B_W=(6(2W+1))^{3(2W+1)}(2W+2).
+   \]
+   At \(W=1\), this is
+   \(4\cdot18^9=793437161472=2^{11}3^{18}\). The disjoint harness reconstructs
+   the values through prime factorization and balanced products. Its exact
+   valuation matrix for the displayed \(W=1\) tuple family has rank three,
+   and the rank-two mutation is rejected. This does not prove L612's
+   all-\(W\) normalization obligations; L611 correctly leaves those to the
+   consumer.
+3. **Uniformity and scope.** ESS bounds the number for fixed \(n\) and rank
+   \(r\), uniformly in coefficients; Evertse--Győry fixes \(n,G\). Neither
+   theorem bounds heights or positions. The rank-dependent lower bounds cited
+   on ESS page 3 and carrier pages 2--3 are consistent with, and fence, that
+   scope. The card names but does not consume the sharper Rémond result. Thus
+   no count-to-onset inference is hidden in this row.
 
 ## L611 (d) Strongest attack
 
-Pending in docket order.
+The strongest attack succeeded. I authenticated the two unshelved manifest
+pins independently, then read the Evertse 2004 carrier rather than accepting
+the card's reconciliation. Its page 2, equation (1.3), prints
+\(\{1,\ldots,r\}\) as the index set for subsums of an \(n\)-term equation.
+The intended \(\{1,\ldots,n\}\) is forced by the sum itself and is printed
+correctly in ESS, so the defect is almost certainly typographical. It
+nevertheless refutes the pinned consequence that the carrier gives the same
+convention and that no formula or hypothesis discrepancy remains.
+`harness/logs/l611_source_fidelity.txt` preserves the page-by-page audit.
+
+The attacks on the mathematical import did not produce a counterexample. The
+alleged \(n\ge3\) restriction is contradicted by ESS's theorem statement,
+covered-case discussion, and explicit \(n=1\) base case. The coefficient
+uniformity sentence is source-literal. Evertse--Győry's repaired \(F/G\)
+formulation matches its authenticated primary. Both author runs reproduce
+their claimed outputs.
+
+The structurally disjoint reproduction is
+`harness/verify_l611.py`, rerun as documented in `harness/README.md`. It uses
+prime-factor synthesis and a balanced product tree rather than the author's
+direct power, fraction-free rank elimination rather than a planted rank
+constant, and closed-form algebraic anchor generation rather than shortcut
+orbit traversal. With exact integers and `Fraction`, it passed all nine green
+checks on the standing boundary family for
+\(N\in\{64,257,1024,2000\}\). Its rank-two, \(n\ge3\), and carry-sign inputs
+each printed `RESULT FAIL` and exited nonzero.
 
 ## L611 (e) Dependencies
 
-Pending in docket order.
+The filing-time live-ledger read is preserved in
+`harness/logs/live_dependency_check_l611.txt`. L611's `depends_on` list is
+empty, and its pinned card has no mathematical premise from another corpus
+claim. ESS, Evertse--Győry, and the carrier are published cited sources rather
+than ledger rows. L591 is explicitly a provenance-discipline model only; L580
+is a source-lead mention; L5 supplies standing-wall context. None contributes
+an assertion on which the imported count depends.
+
+The pinned and live L611 cards were identical under the checked pin-to-live
+diff. Therefore part (e) is satisfied vacuously: there is no external corpus
+premise to grade and no moved-card dual reading. L612's later citation of L611
+is an outgoing edge and cannot rescue L612 through the batch-internal rule
+because L611 does not pass this report as stated.
 
 ## L611 Verdict
 
-Pending in docket order.
+**refuted-as-stated**
+
+The full pinned subject falls on the false source-fidelity consequence about
+the Evertse 2004 carrier's nondegeneracy convention. This verdict does not
+refute ESS Theorem 1.1, the Evertse--Győry precursor, the displayed
+\(B_W\) specialization, or the row's count-only scope; those survived the
+stated attacks.
 
 ## L612 (a) Restatement
 
@@ -379,10 +593,12 @@ Pending after L612.
 
 ## Batch ordering
 
-The binding order is L610, L611, L612, L613. L610 is filed first. L611 is
-next; L612 is audited only after L611 because its L611 citation is
-batch-internal and satisfies part (e) if and only if L611 itself passes this
-report. L613 is last. L591 is outside this batch, so L610 cannot use the
-batch-internal rule for it.
+The binding order is L610, L611, L612, L613. L610 and L611 are filed in that
+order; both are `refuted-as-stated`. L612 is next, followed by L613. L612's
+L611 citation is batch-internal and satisfies part (e) if and only if L611
+passes this report. At the present filing it does not, so the cited pinned row
+cannot satisfy L612's dependency check unless a repaired L611 card is
+adjudicated through the commissioning chain before L612's verdict. L591 is
+outside this batch, so L610 cannot use the batch-internal rule for it.
 
 ***

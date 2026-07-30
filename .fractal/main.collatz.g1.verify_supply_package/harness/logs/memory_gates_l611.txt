@@ -1,0 +1,8 @@
+$ wiki update --path <node>/memory
+Nothing to update.
+WIKI_UPDATE_EXIT=0
+$ wiki lint --path <node>/memory
+_index.md: Needs desc
+_index.md: Empty content
+No issues found (2 notes).
+WIKI_LINT_EXIT=0

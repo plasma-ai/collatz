@@ -1,7 +1,8 @@
-# L610 independent verification harness
+# L610--L611 independent verification harness
 
-This harness audits the frozen L610 card at commit
-`837cce4d04f7ea8f7e5a7578a0c5de1de2d27382`. It is standard-library-only.
+This harness audits the frozen L610 and L611 cards at commit
+`837cce4d04f7ea8f7e5a7578a0c5de1de2d27382`. It is
+standard-library-only.
 
 ## Exact reruns
 
@@ -66,3 +67,93 @@ one of those inputs would invalidate that harness leg.
 
 No floating-point value enters a decision. All loops are bounded on the
 command line by the displayed seed, exponent, raw-step, and anchor-hop caps.
+
+## L611 exact specialization and boundary leg
+
+`verify_l611.py` audits the frozen L611 import/specialization seam. It does not
+prove the imported ESS or Evertse--Győry theorems. The green rerun is:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py \
+  --saturation-max-n 2000 --max-factor-w 4
+```
+
+Its named failing inputs are:
+
+```sh
+# Falsify the advertised W=1 rank by replacing r=3 with r=2.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py \
+  --saturation-max-n 2000 --max-factor-w 4 --mutation rank-two
+
+# Add the forbidden n >= 3 restriction; the n=1 and n=2 probes must reject it.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py \
+  --saturation-max-n 2000 --max-factor-w 4 --mutation n-ge-3
+
+# Reverse the negative normalized Mersenne-carry term.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l611.py \
+  --saturation-max-n 2000 --max-factor-w 4 --mutation carry-sign
+```
+
+Every mutation run still executes the standing boundary family and must print
+`RESULT FAIL` with a nonzero exit. A green result on any named mutation would
+invalidate the leg.
+
+All decisions use exact Python `int` or `fractions.Fraction` arithmetic. The
+author driver computes `(6*n)**(3*n)*(r+1)` directly and discovers hops by
+walking shortcut-T orbits. This structurally disjoint leg instead factors
+`6n` and `r+1`, synthesizes the exponent through a balanced product tree,
+computes the S-unit generator rank by fraction-free matrix elimination, and
+generates each hop from the algebraic run endpoint `3^d*m-1`. The routes
+therefore do not share direct-power, orbit-traversal, or anchor-discovery bug
+classes.
+
+The saturation inventory is `2^N-1`, `2^N-3`, `2^N-5` for
+`N in {64,257,1024,2000}`. On each input the leg verifies the exact hop
+identity, every nonempty weighted subsum, and membership in the rank-three
+W=1 group. The command-line `--saturation-max-n` and `--max-factor-w` bounds
+are mandatory.
+
+## L611 author reproduction and source authentication
+
+Extract the frozen subject from the repository root:
+
+```sh
+L611_FROZEN=.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d
+mkdir -p "$L611_FROZEN"
+git archive 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382 \
+  math/g1_tower/L611_ess_uniform_count_import_row \
+  math/library/diophantine/s_unit/_index.md \
+  math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf \
+  math/lemmas.md | tar -x -C "$L611_FROZEN"
+```
+
+Then rerun the author's default leg and compare its JSON to the frozen result:
+
+```sh
+L611_NODE=.fractal/main.collatz.g1.verify_supply_package
+L611_FROZEN="$L611_NODE/tmp/frozen_837cce4d"
+L611_EVID="$L611_FROZEN/math/g1_tower/L611_ess_uniform_count_import_row/evidence"
+python3 "$L611_EVID/main.py" \
+  --root "$L611_FROZEN" \
+  --output "$L611_NODE/tmp/author_l611_results.json"
+cmp "$L611_NODE/tmp/author_l611_results.json" "$L611_EVID/results.json"
+```
+
+The two bounded download commands, primary-repository URLs, and all three
+digest comparisons are printed verbatim in
+`harness/logs/l611_optional_source_fetch_sha256.txt`. After those commands
+populate `tmp/l611_external_sources`, the all-source author leg is:
+
+```sh
+L611_NODE=.fractal/main.collatz.g1.verify_supply_package
+L611_FROZEN="$L611_NODE/tmp/frozen_837cce4d"
+L611_EVID="$L611_FROZEN/math/g1_tower/L611_ess_uniform_count_import_row/evidence"
+python3 "$L611_EVID/main.py" \
+  --root "$L611_FROZEN" \
+  --frozen "$L611_NODE/tmp/l611_external_sources" \
+  --output "$L611_NODE/tmp/author_l611_all_frozen_results.json"
+```
+
+Both author computations use the pinned standard-library-only driver. Their
+finite output checks source identity and specialization seams, not the
+published theorems.

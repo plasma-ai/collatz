@@ -4,7 +4,7 @@ desc: Current frozen-artifact isolation record, subscription state, and sealed-i
 tags: []
 sources: []
 created: 2026-07-30T13:26:24Z
-updated: 2026-07-30T13:26:24Z
+updated: 2026-07-30T14:48:51Z
 ---
 
 # isolation
@@ -20,7 +20,7 @@ updated: 2026-07-30T13:26:24Z
   by construction. The pin is an ancestor of the parent tip
   (`git merge-base --is-ancestor` confirms), and judged claim
   bytes are read only from a `git archive` extraction at the pin, never
-  from this working tree (which predates the docket cards).
+  from this working tree.
 - The live parent ledger is read only with
   `git show main.collatz.g1:math/lemmas.md`, at verdict-filing time.
 - No merge, pull, rebase, or checkout is permitted.
@@ -39,18 +39,20 @@ updated: 2026-07-30T13:26:24Z
 
 ## Current checks
 
-- `git status` prints only this node's own untracked seed directory
-  `.fractal/main.collatz.g1.verify_supply_package/`, pending its authorized
-  commit; no project path outside the seed is changed, and there is no
-  `MERGE_HEAD` or conflict marker.
+- L611's final filing-time `git status` prints only this node's authorized
+  `.fractal/main.collatz.g1.verify_supply_package/` report/memory,
+  harness/log, README, and plan changes; no project path outside the seed is
+  changed, and there is no `MERGE_HEAD` or conflict marker.
 - `git log --merges main.collatz.g1..HEAD` prints nothing.
 - `git merge-base HEAD main.collatz.g1` prints `4baa7f02…` (recorded
-  above); `git rev-parse HEAD` prints the same `4baa7f02…` (no own commits
-  yet); the filing dependency read saw parent tip `cb89e6c3…`. The base is
-  unmoved and nothing upstream entered the vehicle.
-- `git cat-file -e 837cce4d…` succeeds. A fresh 11-file `git archive`
-  extraction of L610, repaired L591, and the pinned ledger exactly matches
-  `harness/logs/frozen_listing.txt`.
+  above); `git rev-parse HEAD` prints
+  `6745f4ee6abf07d8bb302e314256cf758957002a`, the prior L610 report commit;
+  the filing dependency read saw parent tip `cb89e6c3…`. The base is unmoved
+  and nothing upstream entered the vehicle.
+- `git cat-file -e 837cce4d…` succeeds. L610's fresh archive is recorded in
+  `harness/logs/frozen_listing.txt`. L611's separate archive contains its five
+  claim/evidence files, the pinned ESS PDF, the library index, and the ledger;
+  its filing output is `harness/logs/filing_isolation_l611.txt`.
 - `fractal radio subs --json` prints `[]`; no subscription exists.
 - The inbox remains sealed. Observed arrivals are UUIDs `9D82A4D4` and
   `2CA15BF1`, both from `main.collatz.g1` at priority 7. Neither subject is

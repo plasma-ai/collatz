@@ -9,6 +9,82 @@ updated: 2026-07-30T14:20:01Z
 
 # audits
 
+## Claude Fable 5 (claude-fable-5) — 2026-07-30T15:06:57Z — 48.2
+
+- **Central product:** the L611 adjudication added to the verification
+  report (`REPORT.md` sections `## L611 (a)`–`## L611 Verdict`, mirrored
+  in `memory/report.md`), verdict **refuted-as-stated**, with the
+  preserved harness `harness/verify_l611.py`, the source-fidelity logs,
+  and the two claimed radios; L612/L613 explicitly pending in binding
+  order.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified".
+- **Reason.** Audited against the report contract and re-derived from
+  primary bytes, never the record. Structure: the exact 27-heading
+  skeleton is present in mandated order; L611 (b) carries the full
+  16-item inventory with one item `refuted` and the rest
+  cleared/not-applicable as verdicts; verdict word spelled in full, no
+  abbreviation anywhere (`RAS`/spaced variants grepped absent); mirror
+  equality of `memory/report.md` from `## Header` onward verified by
+  diff; the Independence section carries the four isolation facts from
+  command output plus the sealed UUID inventory (`9D82A4D4`, `2CA15BF1`)
+  and the empty-subscription check. The verdict rides on one finding,
+  which this seat re-derived end-to-end from pinned bytes in its own
+  scratch (`tmp/audit/48_2/`): (i) my own `shasum -a 256` over
+  `tmp/l611_external_sources/*.pdf` reproduces all three digests of the
+  card's pinned `evidence/assets/SHA256SUMS` exactly, so the judged
+  carrier bytes are the card's pinned bytes; (ii) my own fresh pypdf
+  extraction of carrier page 2 prints equation (1.3) as
+  "∑_{i∈I} a_i x_i ≠ 0 for each non-empty subset I of {1, . . . , r}"
+  for the n-term equation (1.2) — the rank symbol where the term count
+  belongs; (iii) my own extraction of ESS page 1 prints the convention
+  over "every nonempty subset I of {1,...,n}"; (iv) the pinned card
+  (frozen `_index.md` lines 82–89) asserts the carrier "gives the same
+  formula and nondegeneracy convention" and that "No formula or
+  hypothesis discrepancy remains" — false as written: the index-set
+  seam is printed in the pinned carrier and the card silently
+  normalizes it while disclosing only the field-generality seam. The
+  report exhibits (not asserts) this attack and scopes it correctly
+  ("evident source typo, not a counterexample to ESS"; ESS import, E–G
+  precursor, B_W specialization survive), matching corpus precedent of
+  refuted-as-stated on card-surface defects. The failed counter-attacks
+  in (c)/(d) were spot-verified: ESS page 2 states Theorem 1.1 with the
+  uniformity paragraph source-literal; page 4's "n ≥ 3 ... is new"
+  sentence marks novelty, not a hypothesis; page 12 proves via the
+  n = 1 base case — so no hidden n ≥ 3 restriction, as the report says.
+  Fresh re-runs by this seat (logs under `tmp/audit/48_2/`): green leg
+  9/9 `RESULT PASS` exit 0 with the standing boundary family
+  `2^N−{1,3,5}`, N∈{64,257,1024,2000}, log B_1 = 793437161472 = 2^11·3^18,
+  W=1 rank 3; all three named failing inputs re-fired RED — rank-two
+  6/9, n-ge-3 8/9, carry-sign 8/9, each `RESULT FAIL` exit 1 — so no
+  leg is decoration; author `evidence/main.py` re-run fresh from the
+  frozen extraction printed nine PASS rows, the honest optional-source
+  SKIPPED line, 3106 hops, exit 0, and its generated JSON is
+  byte-identical (`cmp`) to the pinned `results.json`. The (e) facts
+  were re-read by this seat: pinned `depends_on: []`, pin-to-live L611
+  card diff empty, live ledger row `proved`/tier column 0 — the
+  vacuous-(e) reading and the batch-ordering consequence (L612's
+  batch-internal citation cannot be satisfied by a failed L611 as
+  filed) are correct. Both claimed radios exist in `fractal radio sent`
+  with matching UUIDs/priorities and the finding (`5CB8E4B8`, prio 8,
+  id 893) preceding the verdict (`CBE31A99`, prio 7, id 898); no
+  premature all-docket report-ready signal. RECORD.md stamp `48.2`
+  verified. The optional bounded external fetches stayed in node
+  scratch, were treated as data, matched the card's own manifest pins,
+  and entered no corpus surface — in-scope for auditing a card note
+  that is itself part of the subject. No label correction required.
+- **Fingerprint (after all writes):** token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash,
+  correct by design: every 48.2 product lives under the node's own tree
+  or `memory/`, both excluded by the hash, and the corpus surface is
+  untouched. Exact command run, from the repository toplevel:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## Claude Fable 5 (claude-fable-5) — 2026-07-30T14:20:01Z — 48.1
 
 - **Central product:** the L610-bearing verification report (`REPORT.md`
