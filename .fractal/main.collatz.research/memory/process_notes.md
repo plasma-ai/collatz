@@ -1064,3 +1064,182 @@ BX open cells close).
   $2,028 remaining mid-MANAGE); child caps outstanding: $150
   (verify_transport_bundles). Reserve discipline intact — integration
   iteration held before any further wave.
+
+## 5.11 PREPARE census (2026-07-30)
+
+- **Pre-merge hash `d5d0bcc6128a73c75d15de043dbf0ec7a6802cbe`.** Parent
+  merge (`main.collatz`, big 1.10/1.11 wave) landed at `c28ae52f`; two
+  conflicts, both status blocks on L580 lead pages
+  (`ess_uniform_count`, `two_completion_bank_pinch`): ours = the
+  verify_pinch_ess docket outcomes (refutation-failed, conditional),
+  theirs = the owning front's grade records (ADOPTED, live) + the
+  L611/L612 mint rows. Resolved as the UNION — complementary records
+  from two roles, no substantive contradiction; theirs' "awaiting
+  adversarial audit" phrase superseded by the docket-outcome phrasing
+  with the "candidate verdict, not a tier move" fence kept verbatim.
+  Nothing parked.
+- **mc_universality_gap merged** (`38d6170b`, --no-ff, per the 5.10
+  disposition ABSORB-WITH-JUSTIFICATION → integrate at 5.11 PREPARE):
+  minimal_gap_object lead rewritten on L19's ladder, five evidence
+  checks, u2_machine.json, thread CLOSED on its own audit. Branch now
+  fully integrated; promotion bundle queues for the 5.11 verify wave.
+- **Child census:** verify_transport_bundles ACTIVE and healthy
+  ($5.08/$150, last 12m, early docket — no commits yet, nothing to
+  merge). All five other children completed/exited and fully merged;
+  branches quiet.
+- **Upstream deltas that bear on the docket:** L611 (ESS/E-G
+  uniform-count import row) + L612 (low-low hop census) MINTED tier 0
+  directly on our ess_uniform_count lead — the front adopted and
+  prosecuted the route (product measure credit); L610 (two-run hop
+  ceiling) + L613 (pair-uniform census rate) minted tier 0 beside
+  them; L596 tier 1; L683 tier 1; L575 rewritten with s1<=72 proved at
+  the corner; L618 minted but verify_corner_pool3 filed
+  refuted-as-stated (row reads proved tier 0 — g0's estate, not ours);
+  scout 24.5 filed the tschakaloff_ramp candidate on L527 leads + the
+  L528 first map (harmonic_mass_reformulation route); verify_carry_shelf
+  adjudicated five lots (cofinal fence + reset toll ceiling
+  refutation-failed; near-critical fence, aggregate visibility, even
+  bank ledger cap refuted-as-stated — three of these sit on L527/L528
+  leads we watch). No NODE.md / helm / canon retunes.
+- **Hygiene:** tools ledger --check clean; wiki update --path math
+  re-added 6 link rows (tschakaloff lead row among them); all three
+  roots lint clean (math 158 pre-existing notes).
+
+## 5.11 fold (REVIEW, 2026-07-30)
+
+- **The 5.11 pose came home at the (dead) horn — the strong outcome
+  (audit SURVIVED, audits.md 5.11).** The tail-fed FLOOR instrument is
+  DEAD WITH OBSTRUCTION, filed as `tail_fed_floor_instrument` on L527's
+  ladder (page + 7-script evidence home, aggregator 218/285/38/11/6
+  green from the tracked home): the FLOOR word law is exactly real
+  convergence of the Bernstein series whose 2-adic limit is ν(w) (the
+  identity is prior art — Bernstein–Lagarias (1.6), already on
+  `phi_conjugacy_dictionary`; only the Archimedean reading is new);
+  nonvacuous inside DIV*∧H1 (exact aperiodic critical pair w_1/w_2);
+  but the narrowed class realizes every prefix — complete-census
+  washout at (8,5) and (19,12) — the residual (F-TIF) is EQUIVALENT to
+  L527 (conditional L601 t0; L683 t1 via the Abel–Dini route), and the
+  pinch is Diophantine-free at BOTH places (real: partial sums have
+  exact denominator 3^{p+1}, tail·q_p → ∞; 2-adic: the proximity data
+  is the Terras bijection). Consequence steer on the dichotomy's (f):
+  the anchor/grammar branch (L580/L379 THEOREM U data) is the only
+  named tail-fed input left standing, and any surviving comparison
+  must constrain word grammar, never magnitudes.
+- **Boundary miss graded against ATTACK (novelty):** the attack's own
+  ladder sweep surfaced `phi_conjugacy_dictionary` and its SUMMARY's
+  boundary section dropped it; CONVERGE caught the already-published
+  identity. The ledger-grep-first rule fired at the CONVERGE seat, one
+  seat late — keep demanding the sweep's OUTPUT be reconciled in the
+  boundary prose, not merely run.
+- **N4 re-prices the tschakaloff lane (for g1/scout when adopted):**
+  FLOOR and the AP-ramp slice work disjoint ends of one band (deficit
+  rate log₂3−1 vs → 0); FLOOR does not shrink the link-4 transfer gap,
+  and the lead's named next attack (constant-gap collapse shapes)
+  cannot reach the critical band by construction. Radio draft staged.
+- **beatty_hecke_mahler intake steer (5.12):** in the deficit
+  coordinate δ_p = p·log₂3 − e_p, the surviving class is a Diophantine
+  condition on (e_p) against the Beatty sequence ⌊p·log₂3⌋ and ν(w) is
+  a Hecke–Mahler-shaped series in that deficit — read the incoming
+  filing against this normalization FIRST (recorded on the filed
+  page's "What would sharpen this"; no transcendence claim made).
+- **Promotion candidates staged (flag, never fire):** (vii) NEW: the
+  tail_fed_floor_instrument package — (I)–(V),(VII),(VII′),(VIII)
+  candidate proofs + (VI) conditional, walked at CONVERGE + RESOLVE
+  full-depth + this audit's sixth implementation (35/35, incl. both
+  censuses by independent arithmetic and Lemma 0 exhaustive at A=19);
+  natural gate the NEXT verify wave (the 5.11 verify_weld_wave docket
+  pins pre-5.11 bytes; do not overload an in-flight docket). (i)–(vi)
+  from 5.10 unchanged — lots A–D of the verify_weld_wave spawn owed at
+  THIS iteration's MANAGE (all four committed at HEAD 89da162e).
+- **Mint map update:** L668–L682 CONFIRMED held (grant 0D4B3088
+  verified in the inbox archive at 5.11 SYNC — inbox 368; the fresh
+  block request was my miss). Five 5.10 candidates mint from L668+
+  VERIFY-GATED on the weld-wave verdicts. NOTHING minted at 5.11.
+- **Doctrine candidate STAGED (root E9673EEF item 3 discharged):** the
+  twin-transportability rejection rule filed in `wiki/canon_friction.md`
+  ("A rejection rule the lens runs but does not yet state as
+  doctrine"), (g) kill pattern cited as in-class exemplar; adoption is
+  the captain's at his next canon pass.
+- **Seed checklist rule (captain F1485D6C, made structural):** populate
+  the child's `scripts/test.sh` battery BEFORE `node start` and verify
+  non-stub in the spawn battery — executed as a hard step in the 5.11
+  spawn sequence (plan §4); the transport_bundles stub was
+  operator-repaired in-window (nothing voided) and the miss must not
+  repeat. Also structural now: mutation scratch routes to system temp
+  dirs (RESOLVE's staging repair), never inside committable trees.
+- **L580 grading sequencing stands:** pinch/ess grading waits for g1's
+  repair merge (root's countersign 4BC2A03A re-keys on the repaired
+  statement); nothing in the 5.11 filing consumes L580.
+- **For MANAGE (this iteration, owed):** verify_weld_wave spawn (plan
+  §4, $150, four lots, pin at HEAD, battery-before-start), transport
+  steward census (early), scout re-arm decision on the record
+  (recommendation: hold, reasons in plan §5), census records.
+- **For COMMIT:** outbox one-liner; radio drafts at
+  `tmp/resolve/radio_drafts.md` (g1 informational kill note + root
+  copy — send after the filing commit).
+
+## 5.11 MANAGE census (2026-07-30)
+
+- **Subtree:** 7 children. Five (bt_d1_d3_cell, complexity_equivalents,
+  verify_capacity_l586, verify_d1d3_thmr, verify_pinch_ess) completed and
+  merged, quiet. mc_universality_gap exited-and-absorbed (merged 5.11
+  PREPARE). No stalls, no OR-routes, no unpriced rows.
+- **verify_transport_bundles: DELIVERED and RETIRED at $44.60/$150**
+  (retire-on-delivery honored; completed ~1h before this census). Product
+  verified REAL from its branch: the 520-line report at commit
+  ef68d776 under its node memory (`memory/report.md` — header block,
+  pin d6730a83 echoed), four-program harness with
+  inject-fault controls. **Verdicts consumed (radio 0474F3DD, candidate
+  only): LOSSLAW, BARRIER, STEPCL all REFUTED-AS-STATED.** Shape: lots A
+  (loss-law) and C (step-closure) fall on FROZEN-SURFACE defects only —
+  coverage/consequence sentences naming checks absent from the tree — with
+  every targeted mathematical statement SURVIVING independent attack;
+  lot B (barrier_unification) falls SUBSTANTIVELY: the "seven of nine"
+  empty-codomain reading is false on the page's own meaning (five is
+  the defensible count), and the direction law's "exactly when" necessity
+  direction is unproved (countermodel schema in the report) — the typed
+  factoring, both free upgrades, and the whole Type-M closure survived.
+  **Consequences booked:** (i) the three packages' statement/page repairs
+  are OURS at 5.12 (grading from report bytes at 5.12 PLAN, never the
+  radio summary); (ii) the three transport-lot verify-gated mints DO NOT
+  fire — repairs first, re-verification after; (iii) known reconciliation
+  items for grading: the seed's rung_transfer_break context path pointed
+  at L419 while the dossier lives under L568 (no bytes missing), and the
+  parent tip moved post-freeze (blind held). **Merge deferred to 5.12
+  PREPARE** (standard choreography; reason recorded here per the census
+  law).
+- **verify_weld_wave: SPAWNED, VERIFIED, STARTED** (steward, $150 cap /
+  $90 iter / 90m step-timeout / 0/0/0 lockdown / --no-sync --local
+  --blind; pin `89da162e`). THREE-lot docket: A = tape_weld_dichotomy
+  package, B = eventually_periodic_tif, C = mc minimal_gap_object bundle.
+  **Docket change from plan §4, census-steered with the finding cited:**
+  the drifted-transport-package lot was DROPPED from this docket — its
+  home page carries two frozen-surface sentences the transport steward
+  just refuted as stated (lot A defects), so verifying it pre-repair
+  wastes the pass and the repair moves the page bytes (new pin needed);
+  it queues for the post-repair wave with the 5.11 tail_fed package.
+  Seed verification executed and recorded: seed block byte-equal to ours
+  (cmp), three fidelity greps = 1 each, sponsor's-go grep = 1,
+  commit-auth ×2, both fleet terms, pre-adjudication term; steps 01/03/04
+  byte-identical to the pinch steward's battery-green fences (canon
+  unchanged since — git log on wiki/nodes/steward/ + verify.md), 00 diff
+  = exactly the two pin lines, 02 diff = exactly the three charge fills;
+  pins codex/gpt-5.6-sol on EXECUTE, claude/claude-fable-5 elsewhere,
+  requires_approval false ×5; zero stale-lot residue (L580/pinch greps
+  empty); math_prompt.md BYTE-IDENTICAL to the canon fence via the
+  page's own awk recipe (26,808B — canon current), config.toml key above
+  first [section] (line 3 vs [features] line 9); **scripts/test.sh
+  populated with the 912B scoped read-only battery BEFORE start (captain
+  F1485D6C honored), node-agnostic (no pinch residue)**; config read
+  back: 150/90/90m/local=True/sync=False/0/0/0, blind=True;
+  spawn_check.sh SEED CLEAN (steward); started, idle at $0/$150.
+  Verdicts expected at prio 6 to this node AND the root (three-lot
+  author/commissioner overlap through the chain). 50%/75% marks:
+  $75/$112.50.
+- **Scout: deliberately unarmed again (recorded reason, revisit 5.12
+  MANAGE):** the transport verdicts ADD a three-package repair wave to a
+  5.12 docket already owing the report grading, beatty_hecke_mahler,
+  two_adic_island_probe, the L580 grading, and two steward integrations —
+  width the queue cannot consume; not a budget reflex.
+- **Budget:** this census read ~$1,878 remaining mid-MANAGE; child caps
+  outstanding: $150 (verify_weld_wave). Reserve discipline intact.
