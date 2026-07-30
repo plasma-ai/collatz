@@ -7,8 +7,11 @@ desc: |
   bounded-landing-bank source a two-long-run binary number, the
   delivered import row prices both runs, and the gap hypothesis
   deletes — d <= D*(M) explicit for ALL bounded-bank hops, plus a
-  single-sided source-bank floor at every low landing. Posed:
-  referee the assembly, falsifier sweep, novelty grep, mint.
+  single-sided source-bank floor at every low landing; the per-hop
+  inhomogeneous-reduction sharpening and the endpoint-bank window
+  ceiling (the effective companion to L580(b) at every hop distance)
+  ride the same import gate, with the bounded-arm map as navigation.
+  Posed: referee the assembly, falsifier sweep, novelty grep, mint.
 tags: []
 sources: []
 status: open
@@ -149,6 +152,151 @@ uniform-count upgrade on
 Evertse pass]] (ESS 2002/E–G 1988) bounds how MANY exceptional hops per
 pair; this route's displays bound their SIZE — the two compose, neither
 implies the other.
+
+## The per-hop reduction (the constants sharpening; the lineage's transportable half)
+
+The published cycle lineage's reduction technology transports per hop:
+Steiner's convergent + partial-quotient floor and Simons–de Weger's
+champion table with de Weger's two-dimensional lattice reduction (CWI
+Tract 65 machinery, in corpus hands per the L579 source-pass lead) —
+applied per THEOREM-U hop instead of per cycle. On the `m̃ = m̃'` and
+`m = 3^r` faces the hop form is homogeneous
+(`Λ = (d'+g)·log 2 − d·log 3 ∈ (0, 2^g/(3^d·m))`): the computed CF of
+`log2 3` replaces the generic 14.3-measure and caps `d` with constant
+`a_max + 2 ≈ 10^5`-scale (the champion table's computation reached
+`q > 10^{103139}`) instead of `360·d^{13.3}`, for all `d` below the
+computed range. On the general face the form is INHOMOGENEOUS with
+constant `β = log(m̃'/m̃)` — de Weger's inhomogeneous lattice reduction
+applies PER MANTISSA PAIR `<= M`: finitely many reductions, each
+shrinking the Matveev-scale ceiling `D*(M) ≈ 7.5·10^13·ln M` to a
+computed per-pair certificate. The ingredient is the archimedean CF —
+nonperiodic, exactly what the periodic-filter negative above demands;
+this sharpens constants of the already-posed displays, opening no new
+pricing lane. Posed probe: for all odd pairs `(m̃, m̃') <= 31`, run the
+inhomogeneous reduction against the standing battery; acceptance =
+every battery hop obeys its reduced ceiling AND reduced ceilings beat
+`D*(31)` by `>= 8` orders; mutation harness = the planted `3x+q` family
+(`q = 2^r − 3^s`, including `q = 5077565` with its planted word
+`(1023, 17, 10)`) must NOT be excluded (carry-sign and `q`-scaling
+mutations flip the verdict).
+
+**The periodic-stream harness (witnesses for every falsifier sweep on
+this route).** m-cycles are exactly the period-m orbits of THEOREM U's
+hop map, so every per-hop display here must be satisfiable on the
+trivial cycle AND on the published inhabited words — the twin-lane
+circuit cycles (`(k, ℓ, h) = (2, 1, −1) ↔ {−5, −7, −10}`), the `3x−1`
+circuits `(1)` and `(5, 7)` with the `3x−1` 2-cycle at 17, and the
+planted `3x+q` 1-cycles — and must NOT exclude them under the q-axis
+mutation. These are the lineage's own inhabited poles; they ride the
+mutation battery beside the creature.
+
+## The endpoint-bank window ceiling (the companion display at hop distance)
+
+The same three moves survive deleting the cycle closure, with the bank
+drift as a third log. Over ANY `W` consecutive anchor hops of a
+positive T-orbit with pairwise-distinct values, L579(vi)'s exact
+telescope gives
+
+```
+Λ_W := A_W·ln2 − D_0·ln3 + ln(m_W/m_0) = Σ_{n<W} ln f_n ∈ (0, W/x_min],
+```
+
+with `x_min` the window's least anchor value, `A_W = Σ(d_{i+1}+g_i)`,
+`D_0 = Σ d_i` — interior mantissas CANCEL; only the endpoint banks
+enter (the archimedean mirror of L580(b)'s place-set observation).
+Strict positivity is carry positivity (the sign-site; the ghost has
+`f_n ≡ 1`, `Λ_W ≡ 0`, and the instrument correctly dies there).
+Against the import row's (A.4) Matveev leg (the `m̃_0 = m̃_W` face
+routes to L328 at polynomial grade — the K-dagger mantissa-return
+witnesses' face; `m = 3^r` to LTE):
+
+```
+x_min < W·(e·max(D_0, A_W))^{C_A·ln3·ln2·H},  H = max(ln max(m̃_0, m̃_W), 0.16),
+```
+
+so on a divergent tail (running floor `V → ∞`), any two anchors with
+mantissas `<= M` at hop distance `W <= V/2` ride a window of exponent
+budget `max(D_0, A_W) > (V/W)^{1/(C_A·ln3·ln2·max(ln M, 0.16))}/e` —
+an effective, fence-free, explicit-constant budget cost for
+bounded-bank returns at ANY hop distance, interior banks free. This is
+the EFFECTIVE companion to L580(b)'s per-fixed-distance ineffective
+bridge exclusion; the two compose (counts from the Evertse pass's
+uniform-count upgrade; sizes from this display). Honest constants:
+`C_A·ln3·ln2 ≈ 2.6·10^12` — asymptotic force, same Matveev order as
+`D*(M)`; priced as a shape. Not an exit-price bar from clearance size,
+not adaptive congruences, not per-hop L328 deficit summing (one form
+per WINDOW, height-degrading exactly as the door's no-go 1 forces), no
+pd conditioning (the pd_pair route prices the consecutive-pd case with
+a stronger engine on a narrower class; this is the unconditional
+flank). H2 screen: H1-free, demand-side fragment, shared credit. Posed
+probe: the falsifier sweep (exact integers) over the standing battery —
+all anchor pairs with `m̃_0, m̃_W <= 31` at distances `W <= 64` in odd
+seeds < 20,000; both sides of the telescope identity, the ceiling
+display, carry-sign and ghost mutations (must fail exactly there), the
+`m̃_0 = m̃_W` face against L328 at the K-dagger witnesses
+`x_0 = 3, 23, 39, 5631` and the creature's word (periodic ⟹ the
+`m_W = m_0` face — the ceiling must HOLD there, not exclude it); plus
+the one-page referee of the (A.4) hypotheses at the reduced pair
+(parity nonvanishing = carry positivity; gcd reduction rides the
+cofactor law), the degenerate-face routing, and the `W >= x_min`
+vacuity boundary. Gated on the same unminted import row as the
+trichotomy route — no mint before the row and an independent
+re-derivation.
+
+## The bounded-arm map (navigation for L427(b)'s bounded-bank face; map grammar)
+
+1. HELD — L379 THEOREM U + L577(D) (tiers read live): the hop identity
+   and the anchor clock; everything below is stated in its coordinates.
+2. HELD — L579(i),(vi) (tier 0): type rigidity (LTE ladder) and the
+   exact bank telescope; buys the window form `Λ_W` and type-recurrence
+   sparsity on any distinct-value orbit.
+3. HELD — L580(a),(b) + the Evertse pass (tier 0; ineffective,
+   divergence consumed at L29(i) only): finitely many low–low hops and
+   low–low pairs per fixed distance; with the ESS/E–G count upgrade
+   (import owed on that pass), at most `⌈M/2⌉²·A_0` low–low hops ever —
+   finiteness where link 5 buys sizes.
+4. GAP — the linear-forms import row minted as a claim (owner:
+   [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row]];
+   the same gate the trichotomy and pd_pair routes name).
+5. GAP — the endpoint-bank window ceiling above proved as a claim
+   (owner: this route's falsifier sweep, then the mint): deletes
+   "bounded bank recurring at unbounded hop distance" as a FREE face —
+   recurrence forces budget divergence at an explicit rate.
+6. HELD (route-grade) — the two-run collapse above (import-gated like
+   4): per-hop `d <= D*(M)` caps the depth any single bounded-bank hop
+   carries; composed with 5, a bounded-bank return's budget must spread
+   over `>= B/D*(M)` hops — the return cannot be depth-concentrated.
+7. GAP — the churn conversion (owner: the demand_rate_law door's
+   executor): the composition lemma turning "budget → ∞ along every
+   `<= M`-bank return subsequence" plus per-hop depth caps into the
+   door's currency without re-entering its two dead classes (this chain
+   prices RETURNS, not exits; the flat family's `m' < m` decreasing
+   bank is a return-side event the ceiling here does price). First
+   check: state the composed statement for the wall's own family and
+   find which link it stresses — if it slips through 1–6, the slippage
+   IS the gap statement.
+
+Sign-site of the path: carry positivity at every link (`Λ_W > 0`; the
+S-unit nondegeneracy; the LTE site). Ghost: dies at links 2, 3, 5. The
+composed warrant today is the held prefix 1–3; links 4–7 are the
+ordered gap docket, link 4 the posed sub-problem of record.
+
+## Divergent-side novelty (the completed sweep's verdicts for this route)
+
+No published text prices binary-digit runs of orbit VALUES on
+non-periodic 3x+1 trajectories, by any method; the run objects in print
+are parity-word runs, and Rozier–Terracol's Appendix A (Lemma A.1 —
+no paradoxical window with parity vector `1^q 0^{j−q}`, proved by
+elementary manipulation, their own text noting the cyclic analogue
+needed transcendence) is the PARITY-WORD shadow of the two-run
+collapse, not the object: no digit reading of values, no depth ceiling,
+no bank pricing. The per-hop two-log + Rhin shape on non-cycle windows
+exists in print exactly once and conditionally (Rozier–Terracol §6,
+under their stopping-time Conjecture 6.2); the 2-adic leg is absent
+from the entire indexed literature. The route's unconditional,
+identity-driven displays have no published relative; the
+small-coefficient census grep (referee item (iv)) remains the one owed
+check before novelty language.
 
 ## Bridge price and referee items
 

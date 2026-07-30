@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T01:20:48Z
+updated: 2026-07-30T03:20:39Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -20,9 +20,12 @@ applications to 3x+1 are cycle-closed at every load-bearing step;
 no per-hop or open-window statement, no digit/run-structure
 anticipation of the two-run collapse, no anchor-block/stretch-exit
 vocabulary. The lineage's reduction technology (champion tables,
-inhomogeneous lattice reduction) is the transportable half; the
-divergent-side sweep of the Evertse/ESS citation graph remains a
-separately owed pass.
+inhomogeneous lattice reduction) is the transportable half. The
+divergent-side sweep is complete: the Evertse/ESS reverse citation
+graph touches 3x+1 at exactly one non-load-bearing point, and the
+three published non-cycle linear-forms contacts (conditional,
+measure-side, permutation-cycle-side) touch none of this claim's
+exclusions.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,

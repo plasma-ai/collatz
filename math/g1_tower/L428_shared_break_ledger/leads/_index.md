@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-29T18:09:26Z
+updated: 2026-07-30T03:20:39Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -55,6 +55,16 @@ by 3^{n-1}; stride-3 AP = the index-3 descent L567 names missing);
 L564's census generates certified windowed floors; the sibling
 leads convert them and mint the rate law; L351's twin-flow
 recursion welds the ledger across breaks.
+
+[[g1_tower/L428_shared_break_ledger/leads/quantized_record_improvement/_index|quantized_record_improvement/]]: The Khintchine-transplant design for the demand rate law's missing
+frequency theorem: quantized supply per CF rung (QRI-1) plus a
+cluster-vs-spacing pigeonhole consuming TENDING (QRI-2). The literal
+QRI-1 census object is falsified by exact enumeration — the
+unconditioned entry-coset tree has a prefix-independent geometric
+exit law and an unbounded literal completion count — so the design's
+open obligations are the depth-only quotient's 2-adic rigidity
+bridge and QRI-2's consumption of the orbit-conditioned entry
+multiset.
 
 [[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
 Open lead: the named missing object — the divergent-side
