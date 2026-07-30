@@ -13,20 +13,17 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:30:00Z
-updated: 2026-07-29T15:30:00Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/record_financing_map
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/record_financing_map/evidence/_index|evidence/]]: Machine evidence for the financing identity and its localization
-corollary: the exact cross-check of the three faces (first-attainer
-form, record-ledger form, terminal-spike form) on common seeds with
-mutation controls, and the one-line derivation of the spike
-localization from the first-attainer identity.
-
 ***
+
+Minted as L593 (entry 3, the first-attainer financing law) — see
+math/g1_tower/L593_first_attainer_financing_law/.
 
 **Status: open.**
 
@@ -51,8 +48,9 @@ their cited rows' tiers, and every unproved entry is a gap.
    ([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
    hop identities — its dagger set and E1 are cycle statements).
 
-3. **HELD at tier 0 (adopted by the owning front; unminted — mint queued
-   behind the linear-forms import row) — the first-attainer financing law.**
+3. **HELD at tier 0 (adopted by the owning front; minted as
+   [[g1_tower/L593_first_attainer_financing_law/_index|L593]], tier read
+   live; steward-staged) — the first-attainer financing law.**
    For every anchor, the clearance is financed exactly by the FIRST pd
    anchor after it, so the entry-2 demand is equivalent to
    `2δ_k + 3δ_{k+1} − 2(ρ_{k+1} − ρ_k) → ∞` over CONSECUTIVE pd anchors — a
@@ -65,11 +63,13 @@ their cited rows' tiers, and every unproved entry is a gap.
    positive-clearance stretch; saturated exactly by the trivial cycle), and
    the terminal single-hop spike form — the localization to spikes is ONE
    algebraic line from the first-attainer identity,
-   `3d_j − 2g_h = Q_i + 2(e_h − e_i)` (evidence/localization_note.md).
-   Machine evidence: zero failures over 423,390 anchor roles, 394,595
-   consecutive-pd-anchor pairs, 80,820 positive ledger stretches, and
-   294,285 terminal resets, four independent mutation controls firing
-   (evidence/probe_cluster.py); the record-ledger face separately green on
+   `3d_j − 2g_h = Q_i + 2(e_h − e_i)` (localization_note.md, moved to
+   L593's evidence). Machine evidence: zero failures over 423,390 anchor
+   roles, 394,595 consecutive-pd-anchor pairs, 80,820 positive ledger
+   stretches, and 294,285 terminal resets, four independent mutation
+   controls firing (probe_cluster.py, moved to L593's evidence —
+   math/g1_tower/L593_first_attainer_financing_law/evidence/); the
+   record-ledger face separately green on
    453,676 maximal stretches over all seeds below 10^5 with the 5↦4
    mutation failing everywhere. OWNER: this front (custody transferred at
    adoption — the verdict block below). The formerly outstanding work is
@@ -101,6 +101,9 @@ their cited rows' tiers, and every unproved entry is a gap.
    three-line proofs each, all probe-green, all twin-symmetric (bookkeeping,
    never a discriminator). OWNER: the adopting front's first construction;
    the probes port into this entry's evidence shape with mutation controls.
+   Claim id L599 is RESERVED for this card (nothing else may mint it);
+   until minted, compositions cite this entry or the flat-face lead's (★)
+   section — never "L599".
 
 7. **GAP (the war) — the upper law.** Cap the gate-admissible record-depth
    mass below entry 5's forced-payment rate per induced hop. Two
@@ -215,10 +218,20 @@ further by the exit-price obstruction record filed on
 (the saturated-flat-family wall: no bar from clearance size alone, no
 counting over finitely many adaptive cosets).
 
-**What would sharpen this map.** The entry-6 package filing (mechanical);
-an entry-7 candidate that names its non-schedule input, survives the
-executable witness test recorded on
+**What would sharpen this map.** The entry-6 package filing (mechanical;
+L599 reserved); an entry-7 candidate that names its non-schedule input,
+survives the executable witness test recorded on
 [[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]],
-and clears the saturated-flat-family wall (injections surviving after this
-iteration: a global anti-saturation theorem derived from H1, or the
-supply-side recurrence/density law the height column names).
+and clears the saturated-flat-family wall
+([[g1_tower/L597_saturated_flat_family/_index|L597]]) — AND, per the
+design-outcome obstruction record now on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]],
+is not a finite-window positional law at all: every entry-7 candidate
+must consume the infinite tail (divergence or H1's eventually-always
+quantifier), or be per-orbit ineffective (non-uniform in the seed's
+bitlength), or fall to extended post-tape universality. The surviving
+named injections: a global anti-saturation theorem derived from H1, or
+the supply-side recurrence/density law the height column names. The
+pinch's R side is integrality itself —
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]
+(L527 ⟺ TIF\*) carries the exact statement.

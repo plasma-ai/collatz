@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-30T04:42:27Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/doors
@@ -28,10 +28,13 @@ center gate; one increment advances the deep horn, the kernel-pointwise
 program, and the funnel at once. Extreme-value terrain with no precedent of a
 win; fund repulsion, not more structure.
 
-[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass/]]:
-Open door (cheapest promotion): the 18/18 windowed rung/sign table is
-author-recorded only -- one independent adversarial session, owed before any
-consumer leans on the windowed constants; it is the form the flagship needs.
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass/]]: Door met at recorded standing: the 18/18 windowed rung/sign
+table now carries an independent adversarial recomputation as an
+evidence leg on the claim (two structurally disjoint exact-integer
+generators, byte-identical, convention pins audited, mutation
+controls firing). Residual: the anchored-window reading's five
+disclosed convention choices are the ruled ones; consumers cite
+the leg, not the recorded lane.
 
 ***
 

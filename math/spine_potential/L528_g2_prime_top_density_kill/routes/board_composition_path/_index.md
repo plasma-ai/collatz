@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-07-29T12:30:53Z
+updated: 2026-07-30T05:05:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path
@@ -152,10 +152,21 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
     SAT — by the SAT ⊆ H2 clause held at entry 4, at either scoping.
 16. **HELD — L567 + L568 (tier 0), the funnel identification and the
     coset-minimum reduction.** Scope carried: identification is naming, no
-    bound anywhere; windowed table author-recorded; the 13-recurrence is
-    data, dying at the (149,94) rung.
+    bound anywhere; the windowed table now carries an independent
+    recomputation leg (`windowed_table_pass`, ruled reading on the door);
+    the 13-recurrence is data, dying at the (149,94) rung.
 17. **GAP g8 — the windowed coset-minimum bound (owner: L568's
-    `windowed_minimum_bound` door).** The widest gap. The H2-scoped
+    `windowed_minimum_bound` door).** The widest gap. Re-price record:
+    the quantified object is now RULED (the windowed_table_pass door's
+    pinned reading) and the rung-to-rung transfer structure is MEASURED
+    (the `rung_transfer_break` lead on L568: the probe family is
+    exhausted — the full-period law loses exactly the integer lift of
+    the transported carry, the natural repairs are circular by exact
+    identity, and the pinned-window membership interface is 0-hit dead
+    at two rungs; the surviving interface is the dominance form, a
+    position species at O(log D) offsets). The three-sided re-price of
+    this gap is sequenced behind the successor pose that structure
+    forces; no margin is spent on g8 until then. The H2-scoped
     weakening is legitimate for this target by entry 4's held seam: a pd
     time of depth
     ≤ V forces v2(T^{k+j}(n)+1) ≤ V + (2/3)j for all j ≥ 0 (from D3's max

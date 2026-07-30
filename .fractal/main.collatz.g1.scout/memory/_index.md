@@ -1,6 +1,8 @@
 ---
 name: memory
-desc: ...
+desc: |
+  The G1 scout's persistent memory: the graded-lead ledger and the
+  orientation QA log.
 tags: []
 sources: []
 created: 2026-07-29T14:38:46Z

@@ -18,8 +18,8 @@ Legs, in the order the lead page states its clauses:
                  2^(tau+a)M = A*3^O*P with P > 1, and GRT
   I  clause (f): the record-return shadow on exact slope-record pairs
   J  clause (g): the single-charge cone at every later anchor
-  K  the ceiling: the toll's P-free lower bound is L577(C) summed
-  L  the telescope, and the absorption that makes it vacuous
+  K  the ceiling: exact bank slack, with L577(C) summed independently
+  L  the telescope and the consecutive-tail/cofinal-subsequence seam
   M  sharpness: the odd-Mersenne family (identity branch) and the
      bounded-bank seam family
   N  four mutations that must fire, and the two wall-blindness controls
@@ -99,6 +99,72 @@ def rows_of(seed: int):
                         e=e, g=rp - e, rp=rp, dp=a[rp],
                         mp=(xs[rp] + 1) >> a[rp], Q=Q, Qp=Qp, tail=tail))
     return out
+
+
+def periodic_clearances(ds: tuple[int, ...],
+                        gs: tuple[int, ...]) -> tuple[int, ...]:
+    """Exact infinite clearances of a periodic anchor grammar.
+
+    The absolute anchor score drops by ``2*sum(d+g)`` on each full turn, so
+    the future maximum from one exit occurs among the next ``len(ds)``
+    anchors.  No orbit realization is asserted.
+    """
+    check("L-period-domain", len(ds) == len(gs) and len(ds) > 0
+          and min(ds) >= 1 and min(gs) >= 1)
+    m = len(ds)
+    out = []
+    for i in range(m):
+        dist = gs[i]  # from exit i to anchor i+1
+        candidates = [0]
+        for t in range(1, m + 1):
+            k = (i + t) % m
+            candidates.append(3 * ds[k] - 2 * dist)
+            if t < m:
+                dist += ds[k] + gs[k]
+        out.append(max(candidates))
+    return tuple(out)
+
+
+def enforce_obstruction_scope(scope: str) -> None:
+    """The repaired obstruction is legal only on a consecutive tail.
+
+    Replacing ``consecutive`` by ``cofinal`` activates each exact
+    countermodel and must raise.  This is the red leg for the repaired
+    quantifier clause.
+    """
+    if scope not in ("consecutive", "cofinal"):
+        raise AssertionError(f"unknown obstruction scope: {scope}")
+
+    v1_d = (9, 2, 2, 2, 2)
+    v1_g = (1, 1, 1, 1, 1)
+    v1_q = periodic_clearances(v1_d, v1_g)
+    check("L-V1-Q", v1_q == (4, 7, 13, 19, 25), f"got={v1_q}")
+    check("L-V1-pd", 5 * v1_d[0] >= v1_q[0])
+    check("L-V1-slope", 3 ** sum(v1_d) > 2 ** (sum(v1_d) + sum(v1_g)))
+    # 9 > 5/(5-2 log_2 3) iff 2^40 > 3^18.
+    v1_conclusion = 2**40 <= 3**18
+    v1_premise = (all(q <= 5 for q in v1_q) if scope == "consecutive"
+                  else v1_q[0] <= 5)
+    if v1_premise and not v1_conclusion:
+        raise AssertionError(
+            "V=1 cofinal-selected word refutes the mutated absorption"
+        )
+
+    v0_d = (9, 1, 2, 2, 2, 2)
+    v0_g = (2, 1, 1, 1, 1, 1)
+    v0_q = periodic_clearances(v0_d, v0_g)
+    check("L-V0-Q", v0_q == (0, 4, 7, 13, 19, 25), f"got={v0_q}")
+    check("L-V0-pd", 5 * v0_d[0] >= v0_q[0])
+    O, E = sum(v0_d), sum(v0_g)
+    check("L-V0-slope", 3**O > 2 ** (O + E))
+    # The invalid cofinal reading would demand 2E >= 3(O-d_selected).
+    v0_conclusion = 2 * E >= 3 * (O - v0_d[0])
+    v0_premise = (all(q == 0 for q in v0_q) if scope == "consecutive"
+                  else v0_q[0] == 0)
+    if v0_premise and not v0_conclusion:
+        raise AssertionError(
+            "V=0 cofinal-selected word refutes the mutated absorption"
+        )
 
 
 def main() -> int:
@@ -202,10 +268,14 @@ def main() -> int:
                 check("H-transfer", Fraction(2**(tau + av) * M)
                       == Fraction(A * 3**O) * P, f"seed={row['seed']} k={k}")
                 check("H-P", P > 1, f"seed={row['seed']} k={k}")
+                check("H-GRT-bank", Fraction(A**3 * 3**(3 * O)) * P**3
+                      <= Fraction(2**(5 * tau + Q) * M**3),
+                      f"seed={row['seed']} k={k}")
                 paths += 1
     print(f"PASS H clause (f) cone 3a<=2tau+Q, GRT A^3*3^(3O)<2^(5tau+Q)M^3, "
           f"and the TIME form, on targets={tgt}")
-    print(f"PASS H exact Fraction transfer 2^(tau+a)M = A*3^O*P with P>1, on "
+    print(f"PASS H exact Fraction transfer 2^(tau+a)M = A*3^O*P with P>1, "
+          f"and retained-bank GRT A^3*3^(3O)*P^3<=2^(5tau+Q)M^3, on "
           f"paths={paths}")
 
     # I: the record-return shadow. F(r') >= F(r) is 3^dO >= 2^dt exactly.
@@ -281,7 +351,8 @@ def main() -> int:
                 tel += 1
                 if stride == 1:
                     # K: the window form, and its P-free lower bound is
-                    # IDENTICALLY L577(C) summed
+                    # L577(C) summed INDEPENDENTLY.  The toll itself retains
+                    # the positive bank slack.
                     check("K-window", Fraction(27)**O * m1**3
                           < Fraction(2)**(5 * E + qs) * mn**3,
                           f"seed={s} n={n}")
@@ -289,19 +360,48 @@ def main() -> int:
                     check("K-sum", qs >= S1, f"seed={s} n={n}")
                     check("K-ident", 3 * O - 2 * E + 3 * ds[-1] - 3 * ds[0] == S1,
                           f"seed={s} n={n}")
+                    P = Fraction(1)
+                    for t in range(lo, hi):
+                        if not (xs[t] & 1):
+                            P *= 1 + Fraction(1, xs[t] + 1)
+                    slack = (Fraction(2)**(5 * E + qs) * mn**3
+                             / (Fraction(27)**O * m1**3))
+                    check("K-slack", slack == Fraction(2)**(qs - S1) * P**3,
+                          f"seed={s} n={n}")
                     ident += 1
                     win += 1
+    sign_ratio = Fraction(2)**(-1) * Fraction(4, 3)**3
+    check("K-sign-counterinput", sign_ratio == Fraction(32, 27)
+          and sign_ratio > 1 and not (0 >= 1))
     print(f"PASS K the ceiling: on consecutive-anchor windows={win}, the "
-          f"window form holds, sum Q >= L577(C)-summed bound S1, and the "
-          f"toll's P-free lower bound is IDENTICALLY S1 on {ident}/{ident}")
+          f"window form holds, sum Q >= S1 follows independently from "
+          f"L577(C), and slack = 2^(sumQ-S1) P^3 exactly on {ident}/{ident}")
+    print("PASS K bank-sign counterinput (S1,sumQ,P)=(1,0,4/3): "
+          "slack=32/27>1 while sumQ>=S1 is false")
     print(f"PASS L the telescope holds on subsequences={tel} (strides 1,2,3)")
-    print("     ABSORPTION (arithmetic, not a check): a kill through the "
-          "telescope needs average sampled depth > 5V/(5 - 2 log2 3); the "
-          "depth toll (a) summed plus slope runaway force average depth <= "
-          "the SAME constant, so the bite is exactly spent by L577(C) summed "
-          "-- vacuous for every V >= 1.")
-    print("     At V = 0: Q_r = 0 forces 3d' <= 2g, hence E_n >= (3/2)(O_n - "
-          "d_1), contradicting slope runaway E_n < (log2 3 - 1) O_n outright.")
+    enforce_obstruction_scope("consecutive")
+    mutation_fired = False
+    try:
+        enforce_obstruction_scope("cofinal")
+    except AssertionError:
+        mutation_fired = True
+    check("L-scope-mutation", mutation_fired,
+          "cofinal-selected mutation did not expose a countermodel")
+
+    xs63, a63, anc63 = frame(63)
+    check("L-seed63-anchors", 0 in anc63 and 16 in anc63)
+    Q63, _ = clearance(a63, a63[0])
+    O63 = sum(xs63[t] & 1 for t in range(16))
+    E63 = 16 - O63
+    check("L-seed63", a63[0] == 6 and Q63 == 0 and O63 == 11 and E63 == 5
+          and 3**O63 > 2**16 and 2 * E63 < 3 * (O63 - a63[0]))
+    print("PASS L repaired scope: the obstruction is valid only on a "
+          "consecutive bounded-clearance tail; the mutation back to cofinal "
+          "selected anchors fires on both exact periodic max-plus words")
+    print("     V=1 Q=(4,7,13,19,25), 3^17>2^22, 2^40>3^18; "
+          "V=0 Q=(0,4,7,13,19,25), 2*7<3*(18-9)")
+    print("PASS L genuine finite shadow: seed=63 selected anchors=(0,16), "
+          "source d=6 Q=0 O=11 E=5, 3^11>2^16 and 2E<3(O-d)")
 
     # M: sharpness families, from their stated rules
     for N in range(1, 100, 2):
@@ -424,7 +524,8 @@ def main() -> int:
                     check("O-min", min(depths) == -(-Q // 5),
                           f"seed={s} r={r} Q={Q}")
                 else:
-                    check("O-all", len(depths) == d, f"seed={s} r={r}")
+                    check("O-all", len(depths) == d and pd(e) and a[e] == 0,
+                          f"seed={s} r={r}")
                 pda += 1
         # a depth-0 pd time lands on the previous anchor, pd with Q = 0
         for t in range(anc[0], n - 2):
@@ -437,7 +538,8 @@ def main() -> int:
     print(f"PASS O the H2 bridge through L577(E): the iff at every run "
           f"point; every positive-depth pd time sits in a block whose anchor "
           f"is PD with Q <= 5a (pd times={pdt}, pd anchors={pda}); depth-0 "
-          f"pd times land on the previous anchor with Q = 0 (edges={zed}). "
+          f"pd times land on the previous anchor with Q = 0 (edges={zed}), "
+          f"and the Q=V=0 converse uses that block's pd even exit. "
           f"So H2 <=> some V has cofinally many pd anchors with Q <= 5V.")
 
     print()

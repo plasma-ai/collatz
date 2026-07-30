@@ -338,3 +338,115 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.5
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-30T04:18:23Z
+
+Central claim audited: **the rung-transfer break dossier at candidate
+proof / exhaustive-finite-computation rungs — (LIFT) the period-reduced
+k→k+1 transfer RT-P is false with exact minimal witness at
+(5,3)→(8,5), σ=+1, t=9 (y=1, s=−39, r=1, λ=−8, u=1: "5 ≥ 11" false),
+the lost quantity being the integer lift λ of the transported carry;
+(COLL) the reduced coordinate (u,r) provably cannot reconstruct the
+representative (two-element fiber at (u,r)=(1,1)); (CHAIN) the all-head
+transport interface fails independently (head y=5 with even carry 2);
+(VAC) the direct pinned-window formula is vacuous at every pair;
+(CIRC-1/CIRC-2, CONVERGE's) the natural repairs are circular BY EXACT
+IDENTITY — λ_t·D·D_p = D_p·y_t − D·r_t − σ2^t and Ω(t) = D_p·y_t −
+D·r_t − σ2^u identically, so wrap-bit-run control and any
+WINDING-REPULSION hypothesis are the windowed-minimum target restated;
+and (RESOLVE's binding decomposition) the break is BINDING — the
+membership form of the head/window interface is dead at the pinned
+object (0/200000 hits at (46,29)→(65,41) and (65,41)→(84,53), both
+signs, both prev-sign windows; single exact shift where hits exist:
+1686 / 1001113 / 1146192361748037144726), and at anchor-perfect pairs
+(δ = −27, −84) the lift alone kills the transfer (λ bit lengths
+6.3e4–1.6e5 at pinned minimizers).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I re-derived (CIRC-1) and (CIRC-2) myself from
+the two defining equations — s_t = (y_t·D_{k−1} − σ2^t)/D_k and
+s_t = r_t + λ_t·D_{k−1} give λ_t·D_k·D_{k−1} = D_{k−1}y_t − D_k·r_t −
+σ2^t in one substitution; |D_{k−1}y_t − D_k r_t| < D_k·D_{k−1} from
+y < D_k, r < D_{k−1}; Ω's form and the tautology of "reconstruction
+(12)" follow by adding σ(2^t − 2^u); since r_t and u are functions of t
+alone, Ω(t) ≥ −E is literally y_t ≥ (D_k r_t + σ2^u − E)/D_{k−1}.
+Airtight and elementary — the route's named continuation is the target
+restated, exactly as CONVERGE concluded. (ii) I hand-checked the LIFT
+witness arithmetic (5^{-1} ≡ 8 mod 13; 512·8 ≡ 1; s = −507/13 = −39;
+r = 1; λ = −8; u = 9 mod 4 = 1; RT-P asserts 5 ≥ 13−2). (iii) Fresh
+re-run, this session, my own copy in `tmp/review_scratch_4_5/`:
+`evidence_main.py` printed all ten [OK] lines and `EVIDENCE PASS`,
+exit 0, judged from my own printed output — LIFT/COLL/CHAIN/VAC, both
+CIRC identities at 14 cells × 300 offsets with empty violation lists,
+and the XCHK guarded-minimum reproduction (33363·7153 + 2^4 =
+47·5077565). (iv) The convention-artifact crack was probed and closed
+upstream of me: the break survives the alternate ten-rung ladder that
+deletes its witness pair (FAIL-LIFT at both signs of (8,5)→(19,12))
+and full-window quantification (118/117 minimizing offsets, 12
+distinct u; no verdict moves) — CONVERGE's runs, spot-checked against
+its logs by RESOLVE's digest-verified re-run.
+
+Chain integrity: all three records carry the current `4.5` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (the schema carries no model field — the standing
+harness gap; the artifacts are in the codex house style, consistent
+with the pin). ONE RECORD DEFECT, found by RESOLVE and verified by its
+deterministic reproduction: CONVERGE's own instrument run crashed at
+its final section 14 (lot-5 cross-read, TypeError on the two D=1 rows)
+and `cv_results.json` was never written — UNDISCLOSED in
+CONVERGENCE.md. Bounded: every C1–C12 verdict cites printed sections
+1–13, which executed and reproduce (RESOLVE's re-run line-identical,
+108 [OK] each); C9's "five-way agreement" overcounts by one leg — the
+lot-5 agreement stands on the attack's byte-identical `lot5_crosscheck`
+re-run and the lot-5 harness itself, never on CONVERGE's own cross-read.
+Recorded as a record failure (CONVERGE's) on this iteration's ledger;
+no verdict moves.
+
+Scope notes: the probe's done-condition is met in full (RT statements
+fixed pre-test; exact-integer regeneration; the break named with
+minimal witnesses; twin fixture at every rung — including the genuinely
+new seam that a sign-blind conductor's twin data are NOT free at fixed
+anchored windows: minima 10214057 ≠ 19344295 at D = 1738366812781).
+CONVERGE's subsumption finding binds the filing: several attack
+components (Lemma G0, RT-G's shape, the reconstruction identity, the
+step identity, e′ self-similarity, the coset/sign identification) are
+already in the tree — partly on this branch (`ladder_step_closure`),
+partly ONLY on the research front's unmerged consolidation (commit
+f0b84ffb, not an ancestor of HEAD; verified by CONVERGE) — so the lead
+files ONLY the five refutations/seams plus the two CIRC identities and
+the binding decomposition, cites on-branch pages only, and the
+"file-after-merge" rider in the staged notes is executed as: file
+self-contained now on this branch's own evidence, queue the
+transport_window_induction corroboration one-liners for after the 4.6
+PREPARE merge. No tier above 0 anywhere; no mint (L643–L667 untouched
+by this thread; L643–L647 sub-allocated to wall_estate at MANAGE);
+the door bar's kill battery does not attach (no repulsion mechanism is
+claimed by any filed object — RESOLVE's explicit door-bar grading).
+Breakthrough flags: none claimed by any seat; the honest label is a
+walling result with structure. L528 is not advanced; the docket stays
+open.
+
+**Fingerprint addendum.** Audited-state token:
+`b228815e3a53bac994f2c060076a7ba99da94ab6`, computed after all REVIEW
+writes (the rung_transfer_break lead with its three evidence legs, the
+windowed_table_pass consumption + ruled reading with the
+`windowed_table_independent` leg, the windowed_minimum_bound first-probe
+outcome section, the L568 roadmap rewrite, the L581 and L571 statement
+repairs, the ra_next_rung evidence adoption + grading note, the
+board_composition_path entry 16/17 updates, the generated-view
+regenerations, memory fold, and both post-mortems) with the exact
+command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

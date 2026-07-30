@@ -12,13 +12,15 @@ PASS E clause (c) 2^(3(d'+g))(m')^3 = B^3 EXACTLY; theta>=0; theta=0 iff 3d'>=2g
 PASS F clause (d) two-sided window 2^(5g) <= B^3 <= 2^(5g+5V)M^3 on all 36059 identity-branch rows -- width V + (3/5)log2 M
 PASS G clause (e) 2^g | A-1 hence 2^g <= A-1 and m' < A/2, UNCONDITIONALLY, on rows=48028
 PASS H clause (f) cone 3a<=2tau+Q, GRT A^3*3^(3O)<2^(5tau+Q)M^3, and the TIME form, on targets=207319
-PASS H exact Fraction transfer 2^(tau+a)M = A*3^O*P with P>1, on paths=122864
+PASS H exact Fraction transfer 2^(tau+a)M = A*3^O*P with P>1, and retained-bank GRT A^3*3^(3O)*P^3<=2^(5tau+Q)M^3, on paths=122864
 PASS I clause (f) record-return toll on exact slope-record pairs (3^dO >= 2^dt), antecedent hits=10894
 PASS J clause (g) single-charge cone 3d_i <= 2(G_i+D_(i-1)) + Q_r at EVERY later anchor: instances=147807, deepest index=220
-PASS K the ceiling: on consecutive-anchor windows=11493, the window form holds, sum Q >= L577(C)-summed bound S1, and the toll's P-free lower bound is IDENTICALLY S1 on 11493/11493
+PASS K the ceiling: on consecutive-anchor windows=11493, the window form holds, sum Q >= S1 follows independently from L577(C), and slack = 2^(sumQ-S1) P^3 exactly on 11493/11493
+PASS K bank-sign counterinput (S1,sumQ,P)=(1,0,4/3): slack=32/27>1 while sumQ>=S1 is false
 PASS L the telescope holds on subsequences=25496 (strides 1,2,3)
-     ABSORPTION (arithmetic, not a check): a kill through the telescope needs average sampled depth > 5V/(5 - 2 log2 3); the depth toll (a) summed plus slope runaway force average depth <= the SAME constant, so the bite is exactly spent by L577(C) summed -- vacuous for every V >= 1.
-     At V = 0: Q_r = 0 forces 3d' <= 2g, hence E_n >= (3/2)(O_n - d_1), contradicting slope runaway E_n < (log2 3 - 1) O_n outright.
+PASS L repaired scope: the obstruction is valid only on a consecutive bounded-clearance tail; the mutation back to cofinal selected anchors fires on both exact periodic max-plus words
+     V=1 Q=(4,7,13,19,25), 3^17>2^22, 2^40>3^18; V=0 Q=(0,4,7,13,19,25), 2*7<3*(18-9)
+PASS L genuine finite shadow: seed=63 selected anchors=(0,16), source d=6 Q=0 O=11 E=5, 3^11>2^16 and 2E<3(O-d)
 PASS M1 odd-Mersenne family N=1..99 odd: (g,d',m',q)=(1,1,(3^N+1)/4,1) and 2^(5g+q)(m')^3 = (A+1)^3 EXACTLY -- the identity branch
 PASS M2 bounded-bank seam family D=1..99 odd: honest hop (1,m)->(g,D,1), q=0, log2 A in (g+D-1, g+D) -- the 3/5 seam
 PASS N1 mutation coefficient 5g -> 4g is refuted; witness={'seed': 7, 'r': 0, 'A': 27, 'g': 1, 'q': 1, 'mp': 7, 'Q': 1}
@@ -27,7 +29,7 @@ PASS N3 mutation tightening the depth toll by one is refuted; witness={'seed': 1
 PASS N4 mutation shaving one bit off the toll exponent is refuted; witness={'seed': 7, 'r': 0, 'A': 27, 'g': 1, 'q': 1, 'mp': 7, 'Q': 1}
 PASS N5 grammar-stream control: the (d,g)-visible depth toll 3d'<=2g+5V at V=1 is SATISFIED by the stream (True) -- the toll layer excludes nothing there; clause (b) is inapplicable for want of A and m'. FENCE READING RECORDED.
 PASS N6 wall-blindness control: the affine creature is the exact 27-cycle (17 odd steps) and its odd-step law is 2y'=3y+(c-1) with c-1=5077564 != 0, so the transfer identity in clause (f) fails at EVERY odd step. The instrument consumes c=1 arithmetic.
-PASS O the H2 bridge through L577(E): the iff at every run point; every positive-depth pd time sits in a block whose anchor is PD with Q <= 5a (pd times=13117, pd anchors=7936); depth-0 pd times land on the previous anchor with Q = 0 (edges=4131). So H2 <=> some V has cofinally many pd anchors with Q <= 5V.
+PASS O the H2 bridge through L577(E): the iff at every run point; every positive-depth pd time sits in a block whose anchor is PD with Q <= 5a (pd times=13117, pd anchors=7936); depth-0 pd times land on the previous anchor with Q = 0 (edges=4131), and the Q=V=0 converse uses that block's pd even exit. So H2 <=> some V has cofinally many pd anchors with Q <= 5V.
 
 OVERALL PASS -- every leg green
 SCOPE: finite exact computation. It supports the displayed identities, the window, the ceiling identity, and the falsifiers. It cannot verify divergence, slope runaway, the true infinite clearance, or any asymptotic quantifier.

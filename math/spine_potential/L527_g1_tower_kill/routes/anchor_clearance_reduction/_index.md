@@ -28,7 +28,10 @@ positional; the clearance `Q_r = D3` at the block's even exit obeys an exact
 one-block carry/reset recursion in THEOREM U's hop data; and `H1` holds iff
 `Q_r → ∞` along pd anchors — is filed whole, with proof and runnable
 evidence, as [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-(tier read live; the literature flag rides that card). The rank-1 door
+(tier read live; the literature flag rides that card). Read one step
+further, the same reduction closes over divergence itself: divergence is
+exactly positional and L527 is equivalent to the tape-infinitude form —
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]. The rank-1 door
 ([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]])
 states its bar in that claim's currency, and the front's map of record
 ([[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]])
