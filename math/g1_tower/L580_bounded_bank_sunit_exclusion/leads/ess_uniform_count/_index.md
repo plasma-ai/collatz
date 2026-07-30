@@ -30,16 +30,30 @@ two-mutation scratch-copy audit.
 
 ***
 
-**Status: open; tier 0. Candidate proof refutation-failed in the
-commissioned fresh-context docket, conditional on L580(b)'s
-endpoint-only bridge identity, nondegeneracy, and recovery.** A disjoint
-checker generated real parity-run chains, checked
+The posed count is minted as
+[[g1_tower/L612_low_low_hop_census/_index|L612]] (the five-step assembly
+refereed, both nondegeneracy pullback directions proved, window-density
+and return-gap displays included), on the import row
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611]].
+
+**Status: open (probed). Graded by the owning front: ADOPTED, live.**
+Tier 0; **candidate proof refutation-failed in the commissioned
+fresh-context docket, conditional on L580(b)'s endpoint-only bridge
+identity, nondegeneracy, and recovery** — a candidate verdict, not a
+tier move; L580 remains the named tier-0 condition. A disjoint checker
+generated real parity-run chains, checked
 bridge/nondegeneracy/recovery, compiled the exponent lattice
-independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. This is
-a candidate verdict, not a tier move; L580 remains the named tier-0
-condition. The reproduction leg is preserved byte-exact at
-`evidence/` (the wrapper adds fixed bounds, output read-back, and
-exit-determining aggregate checks).
+independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. The
+reproduction leg is preserved byte-exact at `evidence/` (the wrapper
+adds fixed bounds, output read-back, and exit-determining aggregate
+checks). Owner's grade record: the normalization (steps 1–2), the
+nondegeneracy transfer (step 3, riding L580's parity/valuation
+exclusion), and the word recovery (step 4) were walked at grading and
+hold at the stated rung; the counts-not-locates fence and the
+astronomical-constant honesty are exactly right; steps 3–4 discharging
+L528 ess_rider's two standing obligations for this object shape is a
+cross-estate fact the rider's owner prices, not this card. Verify
+debt: queues on the L580 estate behind the spine rows' pooled pass.
 
 **The statement.** With `B_W = exp((6(2W+1))^(3(2W+1))·(2W+2))`, for all
 integers `M, K >= 1` every divergent positive `T`-orbit carries at most

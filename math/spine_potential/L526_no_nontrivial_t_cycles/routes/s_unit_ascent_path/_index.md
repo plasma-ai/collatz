@@ -94,12 +94,15 @@ toward a global moving-target gcd bound.
    lead]]. Both halves of this link now hold candidate uniform
    proofs at tier 0. The link flips to held when the repaired L576
    and L587 both hold verified tiers. Verification state: the pooled
-   channel's report is in — L576's repaired dossier survived its
-   refutation pass whole; L587 returned refuted-as-stated on three
-   statement-surface witnesses with the exclusion conclusion itself
-   surviving the counterexample search — adjudication and the
-   statement repairs ride the rows, and the link stays a gap until
-   both rows hold verified tiers. Instrument note (amended): the
+   channel's report is ADJUDICATED — L576's repaired dossier survived
+   its refutation pass whole (keeper harness adopted at its
+   `evidence/verify/`); L587's three statement-surface refutations
+   are repaired in place with the wrap nu = -1 size estimate the
+   named open proof obligation (its analytic warrant at wrap seams is
+   the verifier's exhaustive 922-row scan until that estimate is
+   written) — pool #4 re-verification of the repaired L587 statement
+   is the remaining verify debt, and the link stays a gap until both
+   rows hold verified tiers. Instrument note (amended): the
    endpoint-uniformity mechanism "margins grow with j" is FALSE —
    exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
    factor-4 certificate passing at floor ratio 14 < the 24.99 of

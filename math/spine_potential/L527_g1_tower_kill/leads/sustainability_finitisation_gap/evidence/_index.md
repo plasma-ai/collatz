@@ -3,13 +3,15 @@ name: spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/e
 desc: |
   The R-A pd-sparsity check (record ledger exact on 14,727 maximal
   stretches, depth-supply cap, assembled sparsity law at V in
-  {1,2,4,8}, coefficient control firing everywhere) and the
-  independent SUST recomputation (exact Δ identity, exhaustive
-  pd/clock-horizon table B = 1..16), run by a thin exit-0 driver.
+  {1,2,4,8}, coefficient control firing everywhere), the independent
+  SUST recomputation (exact Δ identity, exhaustive pd/clock-horizon
+  table B = 1..16), and the FS-escape instrument battery (the
+  transfer-law probe of record, an independent audit, and two
+  re-derivations on disjoint bands), run by a thin exit-0 driver.
 tags: []
 sources: []
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T09:04:59Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence
@@ -20,17 +22,37 @@ updated: 2026-07-30T05:50:00Z
 definitions with the periodic tail handled analytically; the exact
 Δ identity and the exhaustive B = 1..16 horizon table.
 
-[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/main.py|main.py]]: Thin driver: runs pd_sparsity_check.py and indep_sust.py at their
-defaults and exits non-zero if either fails.
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/independent_check.py|independent_check.py]]: Fresh re-derivation of the transfer-law claims from their recorded
+statements, on deliberately disjoint bands (`10⁶`-scale plus a
+Mersenne-scale band); every table recomputed from its stated rule.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/main.py|main.py]]: Thin driver: runs every check in this directory (probe JSONs into a
+temporary directory) and exits non-zero if any fails.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/pd_sparsity_check.py|pd_sparsity_check.py]]: R-A's machine face: the record-ledger identity, the depth-supply
 cap, and the assembled sparsity law on every maximal Q>V stretch,
 with the coefficient-(5→4) mutation control.
 
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/rational_germ_probe.py|rational_germ_probe.py]]: The transfer-law probe of record: one-step/one-hop laws with the
+three-branch valuation law, the repaired value ceiling and its two
+exact counterexamples, the (19,30) collapse and ladder reads, the
+Mersenne post-tape words, and the kill-test fixtures.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/resolve_independent_verification.py|resolve_independent_verification.py]]: The independent verification battery on its own bands
+(`7·10⁶`-scale): the trichotomy, the qualified capped-or-trivial
+bound with the constructed knife-edge witnesses, the collapse laws,
+and the corridor ladder rebuilt from `(a, b)` alone with the
+FS-vs-TG sharpening; eleven registered mutations.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/transfer_law_audit.py|transfer_law_audit.py]]: Independent audit of the one-step/one-hop transfer laws and the
+phase-transport law on its own coefficient grid.
+
 ***
 
-`main.py` runs both checks at their defaults (`python3 main.py`, exact
-arithmetic throughout, about five seconds) and exits 0 iff both pass.
+`main.py` runs every check in this directory (`python3 main.py`, exact
+arithmetic throughout, under ten seconds) and exits 0 iff all pass.
+The probe and audit JSONs are written to a temporary directory — no
+committed output is read back, per the evidence contract.
 The executed counts, pinned:
 
 - `pd_sparsity_check.py` (default: odd seeds `≤ 20,000`) — 14,727
@@ -47,6 +69,16 @@ The executed counts, pinned:
   seeds below `2^16`, whose pd sequence is
   `0, 0, 0, 0, 3, 3, 3, 3, 3, 4, 4, 7, 7, 7, 10, 10` — the record's
   first sixteen entries exactly.
+- the FS-escape instrument battery — `rational_germ_probe.py` (run at
+  `--seed-max 100000 --flat-max 1000`; prints
+  `PASS rational_germ_probe` with `hops=50000`, all mutation controls
+  firing), `transfer_law_audit.py` (prints
+  `PASS transfer_law_audit`), `independent_check.py` (prints
+  `VERDICT: ALL INDEPENDENT CHECKS PASS`; the driver additionally
+  verifies its failure list is empty, since the check reports rather
+  than exits), and `resolve_independent_verification.py` (prints
+  `VERDICT: PASS resolve_independent_verification`; eleven registered
+  mutations, every one firing).
 
 Scope, stated honestly: every enumerated orbit reaches 1, so these
 runs establish nothing about a divergent orbit and cannot bear on (S)

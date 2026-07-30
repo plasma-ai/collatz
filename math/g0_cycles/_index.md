@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles
@@ -403,8 +403,8 @@ are certified off the integers. Map: shortcut T.
 are unconditional. At a cell (K,A), the valuation translation
 v_2(n Delta - 3^K) = v_2(n+1) is asserted only when
 v_2(n+1) < A; the corner window satisfies the stronger size fence
-n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 74,
-s_2 <= 114 when s_1 <= 26, s_2 <= 190 in general, and h <= 138
+n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 72,
+s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
 [[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a

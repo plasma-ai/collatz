@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T19:50:13Z
-updated: 2026-07-29T22:35:39Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes/evidence
@@ -26,6 +26,12 @@ control, loophole cells, covariance); regenerates output/ when
 run. Exact integer arithmetic, deterministic.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/main.py|main.py]]: ...
+
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/_index|verify/]]: The keeper harness and graded report of the pool #2 independent
+verification (refuted-as-stated on three statement-surface
+witnesses; the exclusion conclusion survived counterexample search
+over 466,572 configurations and all 922 wrap rows); three disjoint
+legs, each with a planted flipping control.
 
 ***
 

@@ -204,6 +204,32 @@ ledger layer, where it is provably inert — and it must be spent there at
 **unbounded precision** (value growth, mass, size: Archimedean content), never
 residue-locally, by the lifting fence above.
 
+The design law has been tested against a full residue-local injection, and it
+held. Pricing the moved corner `NT ∧ H2 ∧ Σ2^{−R_j} < ∞` at the mantissa
+layer in this route's own coordinates reproduces this section exactly — the
+cylinder modulus at `2^{1+Σ(γ_i+δ_{i+1})}`, the per-hop congruence above, the
+infinite-word limit at the unique-seed statement credited to L10(a′) and
+L115(i) — and then stalls at exactly the obligation this section names:
+whether one explicit 2-adic point is a positive rational integer. Three facts
+from that pricing are worth carrying. The *periodic* sub-case is not open at
+all:
+[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
+criterion excludes every positive-drift period and turns the rest into
+bounded cycles, so the corner's live enemy set is aperiodic words only. The
+*endpoint-coset* comparison cannot fire at any finite depth: by the
+coset-floor identity, at most one cylinder seed has endpoint mantissa below
+`3^{D_N}` — the least representative, exactly when its endpoint is below the
+modulus — and that endpoint IS the coset representative, so the route's
+refutable content is the boundedness of the computable seed floor `(r_N)`,
+itself effective (the witness word's floor passes `2^16297` by `N = 6000`).
+And the remaining obligation has a reference class: a multiplicatively
+defined least representative staying `O(N²)` is a
+small-least-representative demand of the same shape as Mahler's Z-number and
+`⌊(3/2)^n⌋` problems, where the individual-orbit direction is open — the
+direction a kill needs is the hard one. That reading is prose judgment, not a
+theorem; the mantissa-layer filing lives on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+
 **Fence 3 (the reset-toll ceiling).** The one-hop toll `3d' ≤ 2g + Q_r` and
 every rearrangement of it are closed to this sub-problem. Its Archimedean
 form `A^3 < 2^{5g+q_r}(m')^3` (with `A = x_e+1`, `q_r = max(0, 3d'−2g)`) is

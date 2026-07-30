@@ -1,0 +1,255 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 8.595921667001676,
+  "digits": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    1,
+    5,
+    2,
+    23,
+    2,
+    2,
+    1,
+    1,
+    55,
+    1,
+    4,
+    3
+  ],
+  "p": [
+    1,
+    2,
+    3,
+    8,
+    19,
+    65,
+    84,
+    485,
+    1054,
+    24727,
+    50508,
+    125743,
+    176251,
+    301994,
+    16785921,
+    17087915,
+    85137581,
+    272500658
+  ],
+  "q": [
+    1,
+    1,
+    2,
+    5,
+    12,
+    41,
+    53,
+    306,
+    665,
+    15601,
+    31867,
+    79335,
+    111202,
+    190537,
+    10590737,
+    10781274,
+    53715833,
+    171928773
+  ],
+  "unimodular_determinants": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "conductor_signs": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "pair_count": 135,
+  "pair_count_reconciliation": {
+    "r": 0,
+    "j": 1,
+    "K": 1,
+    "literal_total_if_included": 136
+  },
+  "split_exceptions": [],
+  "sandwich_exceptions": [],
+  "valuation_exceptions": [],
+  "per_j_worst_display": [
+    {
+      "j": 2,
+      "r": 0,
+      "deviation_bits_display": 0.4150374992788438
+    },
+    {
+      "j": 3,
+      "r": 1,
+      "deviation_bits_display": 0.6495027529158668
+    },
+    {
+      "j": 4,
+      "r": 0,
+      "deviation_bits_display": 0.42546190514537985
+    },
+    {
+      "j": 5,
+      "r": 1,
+      "deviation_bits_display": 0.49271479117518235
+    },
+    {
+      "j": 6,
+      "r": 0,
+      "deviation_bits_display": 0.4604932188593157
+    },
+    {
+      "j": 7,
+      "r": 1,
+      "deviation_bits_display": 0.4736182817989514
+    },
+    {
+      "j": 8,
+      "r": 0,
+      "deviation_bits_display": 0.4704506227871279
+    },
+    {
+      "j": 9,
+      "r": 1,
+      "deviation_bits_display": 0.4712788075755966
+    },
+    {
+      "j": 10,
+      "r": 0,
+      "deviation_bits_display": 0.47121269696997536
+    },
+    {
+      "j": 11,
+      "r": 1,
+      "deviation_bits_display": 0.4712425732463806
+    },
+    {
+      "j": 12,
+      "r": 10,
+      "deviation_bits_display": 0.48714287328353506
+    },
+    {
+      "j": 13,
+      "r": 11,
+      "deviation_bits_display": 0.776893730489635
+    },
+    {
+      "j": 14,
+      "r": 11,
+      "deviation_bits_display": 0.7661240801064214
+    },
+    {
+      "j": 15,
+      "r": 11,
+      "deviation_bits_display": 0.7663138069337763
+    },
+    {
+      "j": 16,
+      "r": 11,
+      "deviation_bits_display": 0.7662763586140443
+    }
+  ],
+  "global_worst_display": {
+    "j": 13,
+    "r": 11,
+    "deviation_bits_display": 0.776893730489635
+  },
+  "fixture": {
+    "bits_K_11_14": 16609676,
+    "b11": 301992,
+    "bits_shifted_K_11_14": 16911668,
+    "bits_abs_D14": 16785897,
+    "excess_11_14": 125771,
+    "unit_depth_excess_2_14": 46,
+    "gcd_K2_14_D14": 1,
+    "j11_slack_ladder": [
+      {
+        "m": 3,
+        "r": 8,
+        "raw_bits_D_minus_bits_K": 24706,
+        "normalized_bits_D_minus_bits_T": 24706,
+        "literal_4K_slack_bits": 24704,
+        "v3_stripped": 0
+      },
+      {
+        "m": 4,
+        "r": 7,
+        "raw_bits_D_minus_bits_K": 1029,
+        "normalized_bits_D_minus_bits_T": 1514,
+        "literal_4K_slack_bits": 1027,
+        "v3_stripped": 306
+      },
+      {
+        "m": 5,
+        "r": 6,
+        "raw_bits_D_minus_bits_K": 459,
+        "normalized_bits_D_minus_bits_T": 459,
+        "literal_4K_slack_bits": 457,
+        "v3_stripped": 0
+      },
+      {
+        "m": 6,
+        "r": 5,
+        "raw_bits_D_minus_bits_K": 55,
+        "normalized_bits_D_minus_bits_T": 120,
+        "literal_4K_slack_bits": 53,
+        "v3_stripped": 41
+      },
+      {
+        "m": 7,
+        "r": 4,
+        "raw_bits_D_minus_bits_K": 36,
+        "normalized_bits_D_minus_bits_T": 36,
+        "literal_4K_slack_bits": 34,
+        "v3_stripped": 0
+      },
+      {
+        "m": 8,
+        "r": 3,
+        "raw_bits_D_minus_bits_K": -12,
+        "normalized_bits_D_minus_bits_T": -4,
+        "literal_4K_slack_bits": -14,
+        "v3_stripped": 5
+      }
+    ]
+  },
+  "exact_verdict_basis": "All 135 rescaled ratios satisfy 1/2 <= R <= 2 by integer cross multiplication; hence deviation <= 1 < stated bound. Sandwiches and valuations are exact integer checks."
+}

@@ -161,3 +161,30 @@ updated: 2026-07-29T13:41:03Z
   battery) BEFORE `node start`, and add scripts/ to the spawn-check
   list alongside steps, NODE.md, and .codex — the check list that
   caught everything else must include the battery.
+
+## Iteration 7 (2.7) observed
+
+- ATTACK **$10.23** (codex, 46 min) — under the plan's $15 novelty
+  alarm; the alarm FIRED correctly and the mandatory rename test was
+  decisive: the mechanism IS L573's conductor test re-coordinatized
+  (the attack said so itself). Rule confirmed a third time: sub-band
+  ATTACK on a "new instrument" pose = transported mechanism.
+- CONVERGE ran VERY heavy and overdelivered its biggest surplus yet
+  (six staged drafts incl. the corrected obstruction, the s_1 cap,
+  the 340M-integer sweep, the adverse-selection repricing, plus an
+  in-pass self-correction withdrawing its own lens over-claim);
+  RESOLVE heavy (independent C re-implementation of the whole sweep,
+  250M-sample resample, docket staging). Fourth-plus confirmation:
+  price the detached chain's new-work headroom as the NORM on
+  design/obstruction poses.
+- REVIEW ~$55–65 (vs the $30–50 band): the heaviest filing pass yet —
+  pool #2 adjudication + 2-claim statement repairs + report/harness
+  relocation with 11 harness re-runs + a 10-item manifest + 2 new
+  evidence homes + door/census/map edits. Per the attack charge the
+  overrun is depth (verify verdicts + a six-draft wave landing in one
+  lap); price REVIEW at $40–65 whenever BOTH a verify docket's
+  verdicts and a multi-draft CONVERGE wave land together.
+- Divergence to carry: the plan priced "ATTACK $25–45"; actual $10.23.
+  Design poses that transport an existing mechanism price like repair
+  poses — the pre-derivation mechanism-name pass should gate the
+  pricing band choice at PLAN, not just the novelty test at CONVERGE.

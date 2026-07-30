@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -22,8 +22,12 @@ integrality residue (the G0 coordinate of the fleet's shared
 one-bit port), the class-level budget exclusion (L619, the
 first integer-biting instrument), the floor raise
 (operator-owned), and the band-scale verification gaps above
-m = 92; the bar block carries both the historical bar and the
-discriminating total-cost-to-finish restatement.
+m = 92; the bar block carries the historical bar, the
+total-cost-to-finish restatement, and the second amendment --
+the shallow-depth bar form, conditional remainder pricing
+(the flat mean is 3.6-4.9x optimistic on remainders), and the
+fixed-conductor route priced out (x-free demand, counting the
+only lever, structural omission the surviving shape).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L337, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-07-30T06:40:58Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity
@@ -69,6 +69,13 @@ independently by exact rational elimination, the matching-sum form
 by explicit matching enumeration at m <= 6, the gcd law with the
 (11, 4) = 23 instance and depth-3 coprimality, the closed forms and
 the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
+
+[[g0_cycles/L618_depth_m_collapse_identity/leads/_index|leads/]]: Leads of L618: the size-law addendum package -- the staged promote
+package carrying the four-way convergent size law for the normalized
+depth-m cofactor K_{r,j} (T-form statement of record, F-cap/two-column
+ledger dual with conversion, exact valuation law, fixtures), awaiting
+the owning front's filing onto the dossier after the standing verify
+docket returns.
 
 ***
 

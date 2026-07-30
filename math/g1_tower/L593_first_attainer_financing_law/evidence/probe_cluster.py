@@ -82,9 +82,11 @@ def analyze(seed: int, step_cap: int, tail_steps: int, mode: str):
         "anchors": 0, "pd_anchor_pairs": 0, "ledger_stretches": 0,
         "terminal_resets": 0, "hop_congruences": 0,
         "pd_times": 0, "nonanchor_pd_times": 0, "l305_pairs": 0,
+        "zero_clearance_roles": 0,
     }
     muts = {"first_anchor_not_first_pd": 0, "ledger_5_to_4": 0,
-            "wrong_carry_sign": 0, "l305_adjacent_convention": 0}
+            "wrong_carry_sign": 0, "l305_adjacent_convention": 0,
+            "zero_q_immediate_anchor_not_attainer": 0}
 
     # 05-A first-attainer and 02-B2 terminal-reset localization.
     for i in range(role_stop):
@@ -97,6 +99,17 @@ def analyze(seed: int, step_cap: int, tail_steps: int, mode: str):
         pred = max(0, 3 * a[rp] - 2 * (rp - e))
         if pred != Q[i] or (Q[i] > 0 and first_arg[i] != j):
             fails.append(("A1", seed, r, Q[i], pred, first_arg[i], j))
+        # The raw first attainer of the future maximum, checked on EVERY
+        # role including the Q = 0 face (where both clipped formulas hide
+        # the identification; witness seed 259, anchor time 0).
+        raw_max = max(U[h] for h in range(i + 1, len(anc)))
+        raw_first = next(h for h in range(i + 1, len(anc)) if U[h] == raw_max)
+        if raw_first != j:
+            fails.append(("A1-raw-attainer", seed, r, Q[i], raw_first, j))
+        if Q[i] == 0:
+            counts["zero_clearance_roles"] += 1
+            if raw_first != i + 1:
+                muts["zero_q_immediate_anchor_not_attainer"] += 1
         if i + 1 < len(anc):
             wrong_rp = anc[i + 1]
             wrong = max(0, 3 * a[wrong_rp] - 2 * (wrong_rp - e))
@@ -207,7 +220,7 @@ def main():
             total_counts[k] = total_counts.get(k, 0) + v
         for k, v in ms.items():
             total_muts[k] = total_muts.get(k, 0) + v
-    required_mutations = ("ledger_5_to_4",)
+    required_mutations = ("ledger_5_to_4", "zero_q_immediate_anchor_not_attainer")
     if args.mode == "all":
         required_mutations += ("first_anchor_not_first_pd", "wrong_carry_sign",
                                "l305_adjacent_convention")

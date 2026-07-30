@@ -5,8 +5,9 @@ desc: |
   census driver with its independent re-implementation, the
   saturated flat family driver with its orbit-replaying control,
   the block-level census (generator of record, four independent
-  checks, the dip analysis), and the cheap-window run-cap disproof
-  witnesses — exact integers, mutation-controlled.
+  checks, the dip analysis), the cheap-window run-cap disproof
+  witnesses, and the menu-resolution and polynomial-classification
+  machine faces — exact integers, mutation-controlled.
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
@@ -125,6 +126,20 @@ seed reaching 1 in 3,003 shortcut steps): all 8 windows `E = 1`,
 `|Δlog₂m| < 2`, all endpoints pd, accumulated cost < 19.09 against
 `ΣQ = 1058`. Run: `python3 iterated_staircase_witness.py 3 8`; expect
 `RESULT GREEN`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/menu_resolution_check.py|menu_resolution_check.py]]:
+the menu-resolution law's machine face (the trichotomy, the constant
+read past the resolution, the finite-menu kill, the `a = 4b` trivial
+case; germ grid × anchor grid in exact integers; three registered
+mutations). Run: `python3 menu_resolution_check.py`; expect
+`VERDICT: PASS menu_resolution_check`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/polynomial_classification_check.py|polynomial_classification_check.py]]:
+the polynomial-observable classification's machine face
+(`v2(f(x)) = μ·d + O(1)` with slope the multiplicity of `x + 1` in `f`,
+prescribed-root construction, `μ = 0` boundedness). Run:
+`python3 polynomial_classification_check.py`; expect
+`VERDICT: PASS polynomial_classification_check`.
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/saturated_flat_family.py|saturated_flat_family.py]]:
 the saturated flat family driver (`d = 1..300`: identities, bounded gap,

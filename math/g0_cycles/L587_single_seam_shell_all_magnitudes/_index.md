@@ -141,7 +141,7 @@ Exactly one summand of `rho` moves under a single-seam move, so
 ```
 Delta rho = 3^{q-1-s} 2^{E_s} (2^delta - 1)
           = eps (2^mu - 1) 2^{V} 3^{q-1-s},
-    eps = sign(delta),   V = E_s - mu[delta < 0]   (so V >= -1).
+    eps = sign(delta),   V = E_s - mu[delta < 0]
 ```
 
 Multiplying by the unit `D_{j-1}` and applying L372's Wronskian identity (4)
@@ -152,9 +152,14 @@ the odd multiple `(2^mu - 1) D_{j-1}`. Two normalizations `t in {0, 1}`
 the common `2`- and `3`-content leave an integer `C_t` with
 `D_j | rho <=> D_j | C_t`; a parity (W2) or mod-3 (W3) witness gives `C_t != 0`
 and the size bounds give `|C_t| < |D_j|`.
+`V` may be negative (at `j = 5`, `s = 1`, `delta = -4`: `E_1 = 2`, so
+`V = -2`); the normalization's removal of common 2-content consumes the
+exact `V`, and the size legs consume L372's height fence
+`V >= s alpha - 1.1 - mu[delta < 0]` (V*), never a fixed lower bound.
 
-The magnitude enters only through `log_3(2^mu - 1) <= mu log_3 2 <= 0.631 mu` in
-the size budget, which is where `mu_max(j)` comes from.
+The magnitude enters only through `mu log_3 2 <= K + log_3 2` for
+`K = log_3(2^mu - 1)` (from `2^mu <= 2(2^mu - 1)`) in the size budget,
+which is where `mu_max(j)` comes from.
 
 ## Dependencies
 
@@ -187,12 +192,25 @@ letter-valid clause holds there, vacuously.
 
 ## Standing
 
-Open; candidate proof awaiting adversarial audit, author-recorded, no tier.
-Proof: `_proof.md`. Exact evidence: `evidence/main.py` (aggregator over two
-probes: `evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8
-— and `evidence/mag2_census/` — the exhaustive magnitude-2 census at j = 3..8
-with direct raw controls, the j = 3 formal counterexample, and the
-twin/loophole fixtures).
+Open; candidate proof, author-recorded, no tier. Independent verification
+(pool #2, steward `verify_area2_shell`) returned **refuted-as-stated on
+three statement-surface witnesses** — the `V >= -1` parenthetical (false at
+j = 5, s = 1, delta = -4, where V = -2), the proof's wrap `nu = 0` sentence
+(false for every odd mu, where c = 0 forces nu = -1), and the
+`0.631 mu <= K + 0.631` decimal line (false at (j, mu) = (9, 10000) by
+exact integer comparison) — while the exclusion conclusion itself survived
+the verifier's independent counterexample search (466,572 configurations at
+j = 5, 7, 8; exact agreement at the mandatory j = 3, 4, 6 mu = 2 counts;
+all 922 wrap rows). All three surfaces are repaired in place. **Open proof
+obligation (not discharged by the repairs): the wrap `nu = -1` branch's
+size estimate is absent from the analytic proof** — until it is written and
+verified, the claim's warrant at wrap seams is the verifier's exhaustive
+finite scan, not the section-5 estimate. Proof: `_proof.md`. Exact
+evidence: `evidence/main.py` (aggregator over two probes:
+`evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8 —
+and `evidence/mag2_census/` — the exhaustive magnitude-2 census at
+j = 3..8 with direct raw controls, the j = 3 formal counterexample, and
+the twin/loophole fixtures).
 
 ## Roadmap
 
@@ -201,10 +219,17 @@ twin/loophole fixtures).
   magnitude budget (section 5), the Cond+-failing levels scoped (section 6).
 - [x] Machine leg green: cover exhaustive at j = 5, 7, 8 over the magnitude
   ladder; magnitude-2 census exhaustive at j = 3..8 with controls.
-- [ ] Independent adversarial audit of the dossier (the open act; the tier
-  move is the auditor's). Highest-risk surfaces, named by the author chain:
-  the wrap-seam transport clause of Lemma 1, the section-5 size accounting at
-  large mu, and the (S)/(V*) imports' use at level j-2.
+- [x] Independent adversarial audit of the dossier (pool #2): three
+  statement-surface refutations, repaired in place; the exclusion mechanism
+  survived counterexample search. Keeper harness:
+  `evidence/verify/` (the steward's three-leg harness with flipping
+  controls).
+- [ ] The wrap `nu = -1` branch's size estimate — the one repair that is a
+  proof task, not a transcription: the section-5 accounting needs the
+  wrap-case terms `3·2^{p+p'-2-V}` and `(2^mu - 1)|D'|` bounded below
+  `B_0/9`. Until then the wrap warrant is the verifier's 922-row exact scan.
+- [ ] Pool #4 re-verification of the repaired statement (verify debt,
+  priced with the pool).
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

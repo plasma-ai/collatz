@@ -1,0 +1,336 @@
+{
+ "10": {
+  "derived_thresholds": {
+   "A": 678,
+   "C": 15587,
+   "B_min": 1354,
+   "B_max": 14909
+  },
+  "gcd_D8_Dj": 1,
+  "q": 31867,
+  "p": 50508,
+  "m": 2,
+  "b": 25779,
+  "log2_abs_Dj": 50490,
+  "log2_K": 25782,
+  "endpoint_proof": {
+   "families": 11,
+   "tightest_family": "F0.base",
+   "tightest_slack_D_over_4M": 975.0527617246375,
+   "log2_of_each_max": {
+    "F0.base": 50479,
+    "F0.defect": 50464,
+    "F3.base": 50478,
+    "F3.defect": 50464,
+    "F2.base": 39755,
+    "F2.defect12": 39741,
+    "F2.defect3": 39739,
+    "F1.base": 39753,
+    "F1.defect1": 39738,
+    "F1.defect2": 39737,
+    "F1.defect3": 39739
+   }
+  },
+  "valuation_proof": {
+   "Dr_is_3_unit": true,
+   "letters": [
+    1,
+    2
+   ],
+   "traded_defect_exponent_exceeds_b": true,
+   "v3_K": 665,
+   "v3_K_matches_parity_rule": true,
+   "tie_slice_S3": 31201,
+   "u3_exceeds_b": true,
+   "u1_equals_b_shapes": [
+    [
+     16265,
+     -1
+    ]
+   ],
+   "v2_last_term_floor": 23672,
+   "even_case_blocks": [
+    {
+     "S1": 16265,
+     "d1": -1,
+     "v2_X0_plus_X1": 1054,
+     "h_equals_w_solutions": [
+      {
+       "S2": 16930,
+       "d2": -1,
+       "v2_block3": 2108
+      }
+     ],
+     "worst_block_v2": 2108,
+     "strictly_below_last_term": true
+    }
+   ],
+   "even_case_closed": true
+  },
+  "end_to_end": {
+   "determinant_L618_holds": true,
+   "certified": 154,
+   "letter_invalid_skipped": 454,
+   "case_mix": {
+    "F0": 117,
+    "F1": 8,
+    "F2": 17,
+    "F3": 12
+   },
+   "validity_rule_cross_checks": 64
+  }
+ },
+ "11": {
+  "derived_thresholds": {
+   "A": 679,
+   "C": 15585,
+   "B_min": 1357,
+   "B_max": 14906
+  },
+  "gcd_D8_Dj": 1,
+  "q": 79335,
+  "p": 125743,
+  "m": 3,
+  "b": 25779,
+  "log2_abs_Dj": 125724,
+  "log2_K": 101018,
+  "endpoint_proof": {
+   "families": 11,
+   "tightest_family": "F0.base",
+   "tightest_slack_D_over_4M": 196.74468548034804,
+   "log2_of_each_max": {
+    "F0.base": 125715,
+    "F0.defect": 125699,
+    "F3.base": 125715,
+    "F3.defect": 125699,
+    "F2.base": 114991,
+    "F2.defect12": 114976,
+    "F2.defect3": 114974,
+    "F1.base": 114989,
+    "F1.defect1": 114973,
+    "F1.defect2": 114972,
+    "F1.defect3": 114974
+   }
+  },
+  "valuation_proof": {
+   "Dr_is_3_unit": true,
+   "letters": [
+    1,
+    2
+   ],
+   "traded_defect_exponent_exceeds_b": true,
+   "v3_K": 0,
+   "v3_K_matches_parity_rule": true,
+   "tie_slice_S3": 79334,
+   "u3_exceeds_b": true,
+   "u1_equals_b_shapes": [
+    [
+     16265,
+     -1
+    ]
+   ],
+   "v2_last_term_floor": 99961,
+   "even_case_blocks": [
+    {
+     "S1": 16265,
+     "d1": -1,
+     "v2_X0_plus_X1": 1054,
+     "h_equals_w_solutions": [
+      {
+       "S2": 16930,
+       "d2": -1,
+       "v2_block3": 2108
+      }
+     ],
+     "worst_block_v2": 2108,
+     "strictly_below_last_term": true
+    }
+   ],
+   "even_case_closed": true
+  },
+  "end_to_end": {
+   "determinant_L618_holds": true,
+   "certified": 146,
+   "letter_invalid_skipped": 462,
+   "case_mix": {
+    "F0": 97,
+    "F1": 13,
+    "F2": 24,
+    "F3": 12
+   },
+   "validity_rule_cross_checks": 64
+  }
+ },
+ "12": {
+  "derived_thresholds": {
+   "A": 679,
+   "C": 15585,
+   "B_min": 1358,
+   "B_max": 14906
+  },
+  "gcd_D8_Dj": 1,
+  "q": 111202,
+  "p": 176251,
+  "m": 4,
+  "b": 25779,
+  "log2_abs_Dj": 176232,
+  "log2_K": 151526,
+  "endpoint_proof": {
+   "families": 11,
+   "tightest_family": "F0.base",
+   "tightest_slack_D_over_4M": 138.05728653135768,
+   "log2_of_each_max": {
+    "F0.base": 176223,
+    "F0.defect": 176207,
+    "F3.base": 176223,
+    "F3.defect": 176207,
+    "F2.base": 165500,
+    "F2.defect12": 165484,
+    "F2.defect3": 165482,
+    "F1.base": 165498,
+    "F1.defect1": 165481,
+    "F1.defect2": 165480,
+    "F1.defect3": 165482
+   }
+  },
+  "valuation_proof": {
+   "Dr_is_3_unit": true,
+   "letters": [
+    1,
+    2
+   ],
+   "traded_defect_exponent_exceeds_b": true,
+   "v3_K": 665,
+   "v3_K_matches_parity_rule": true,
+   "tie_slice_S3": 110536,
+   "u3_exceeds_b": true,
+   "u1_equals_b_shapes": [
+    [
+     16265,
+     -1
+    ]
+   ],
+   "v2_last_term_floor": 149415,
+   "even_case_blocks": [
+    {
+     "S1": 16265,
+     "d1": -1,
+     "v2_X0_plus_X1": 1054,
+     "h_equals_w_solutions": [
+      {
+       "S2": 16930,
+       "d2": -1,
+       "v2_block3": 2108
+      }
+     ],
+     "worst_block_v2": 2108,
+     "strictly_below_last_term": true
+    }
+   ],
+   "even_case_closed": true
+  },
+  "end_to_end": {
+   "determinant_L618_holds": true,
+   "certified": 155,
+   "letter_invalid_skipped": 453,
+   "case_mix": {
+    "F0": 113,
+    "F1": 14,
+    "F2": 16,
+    "F3": 12
+   },
+   "validity_rule_cross_checks": 64
+  }
+ },
+ "13": {
+  "derived_thresholds": {
+   "A": 683,
+   "C": 15581,
+   "B_min": 1366,
+   "B_max": 14898
+  },
+  "gcd_D8_Dj": 1,
+  "q": 190537,
+  "p": 301994,
+  "m": 5,
+  "b": 25779,
+  "log2_abs_Dj": 301970,
+  "log2_K": 277270,
+  "endpoint_proof": {
+   "families": 11,
+   "tightest_family": "F0.base",
+   "tightest_slack_D_over_4M": 1.442979534554137,
+   "log2_of_each_max": {
+    "F0.base": 301967,
+    "F0.defect": 301950,
+    "F3.base": 301967,
+    "F3.defect": 301950,
+    "F2.base": 291244,
+    "F2.defect12": 291227,
+    "F2.defect3": 291225,
+    "F1.base": 291242,
+    "F1.defect1": 291224,
+    "F1.defect2": 291223,
+    "F1.defect3": 291225
+   }
+  },
+  "valuation_proof": {
+   "Dr_is_3_unit": true,
+   "letters": [
+    1,
+    2
+   ],
+   "traded_defect_exponent_exceeds_b": true,
+   "v3_K": 0,
+   "v3_K_matches_parity_rule": true,
+   "tie_slice_S3": 190536,
+   "u3_exceeds_b": true,
+   "u1_equals_b_shapes": [
+    [
+     16265,
+     -1
+    ]
+   ],
+   "v2_last_term_floor": 276212,
+   "even_case_blocks": [
+    {
+     "S1": 16265,
+     "d1": -1,
+     "v2_X0_plus_X1": 1054,
+     "h_equals_w_solutions": [
+      {
+       "S2": 16930,
+       "d2": -1,
+       "v2_block3": 2108
+      }
+     ],
+     "worst_block_v2": 2108,
+     "strictly_below_last_term": true
+    }
+   ],
+   "even_case_closed": true
+  },
+  "end_to_end": {
+   "determinant_L618_holds": true,
+   "certified": 157,
+   "letter_invalid_skipped": 451,
+   "case_mix": {
+    "F0": 118,
+    "F1": 11,
+    "F2": 16,
+    "F3": 12
+   },
+   "validity_rule_cross_checks": 64
+  }
+ },
+ "shared": {
+  "A": 683,
+  "B": 8132,
+  "C": 15581,
+  "B_interval": [
+   1366,
+   14898
+  ],
+  "depth_index": 8
+ }
+}
