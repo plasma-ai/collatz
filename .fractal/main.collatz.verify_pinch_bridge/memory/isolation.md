@@ -1,6 +1,6 @@
 ---
 name: isolation
-desc: PREPARE isolation-check results per iteration (the blind's audit trail)
+desc: PREPARE isolation-check results per iteration (the blind's audit trail).
 tags: []
 sources: []
 created: 2026-07-30T19:02:49Z
