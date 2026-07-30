@@ -25,6 +25,18 @@ deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
 
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
+for every clearance threshold V, DIV-gauge threshold W, block length
+L and lateness bound A, a terminating positive seed carries L+3
+consecutive pd anchors past A satisfying every finite CG(V) clause
+and gauge > W with every tape digit zero across the block — so no
+finite sub-demand of DIV* ∧ CG supported on ONE late consecutive
+pd-anchor block forces an unread bit. The block-support restriction
+is load-bearing: the witnesses' own preludes are depth-1 pd anchors
+of clearance ≤ 4, violating the threshold clause. The surviving
+non-finitary input is ONE tail — H1's (L601's card note). Fills the
+hole L600's COROLLARY names.
+
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
 mechanism decomposes into record duality (held in-corpus by the R-A
@@ -113,6 +125,16 @@ form in published coordinates is a slice of the open half of the
 Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
 hashed primaries, the exact dictionary, and the nearest-miss record.
+
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem/]]: The post-tape entry theorem (candidate proof; tier 0): 2-adic
+steering of the Mersenne exit depth (Lemma S) makes the FIRST link
+of the whole-history chain compliant at every threshold V on the
+zero-prelude family n = 2^{2q}−1 — a depth-D entry anchor, every
+later pd anchor post-tape, at log cost. Corollary C's conditional
+m-block chain constructs a k=2 witness at V=1 (q = 1183,
+n = 2^{2366}−1); the localization pins the open pivot to exactly
+one consecutive-pd link past the seed horizon. Nothing controls
+Q_{p_1}; no divergence statement; no H1 progress.
 
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
 finite word of positional anchor-stream data is realized on a
@@ -255,6 +277,18 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
+and positive-density grammar conditioning evade the block-support
+restriction, and the escape is REAL on integers — seed 1853211
+carries 13 post-tape compliant pd anchors at V=1, seed 655961 k=2 at
+V=10, seed 7429887 k=2 at V=12, found where the measured ≈1.5–1.6
+bits/V cost law predicted. The staircase route to it is dead
+(deficit Δ = 0–3 on all 28+9 staircase words vs requirements 6–540);
+PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
+w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
+correlation stays open; the claim-sized repair target is named
+spawn material.
 
 ***
 

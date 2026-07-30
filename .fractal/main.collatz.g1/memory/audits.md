@@ -832,3 +832,140 @@ cd "$(git rev-parse --show-toplevel)" &&
   pre-existing other-estate desc-length note) and memory (3 advisory
   desc notes); `lint.sh` exit 0; `test.sh` exit 0 — printed
   `gate battery: all green`.
+
+## 3.10
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-30T18:42:20Z (`date -u`).
+- **Iteration:** 3.10.
+- **Record stamps:** all three records current (`3.10`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's activity row
+  carries no model column (standing schema gap); codex seat corroborated
+  by CONVERGE via codex.err timestamps inside the ATTACK window. No
+  record failures.
+- **Central claim audited:** RESOLVE's finishing-leg cluster — the
+  least-passed load-bearing object (RESOLVE-authored, zero non-author
+  passes; the two staged packets and the next steer lean on it):
+  **LEMMA S** (2-adic steering: v2(9^q + 7) = 3 + v2(q − u*) on the
+  steered classes), **THEOREM W** (the post-tape entry theorem: for
+  every V ≥ 1, on the zero-prelude Mersenne family n = 2^{2q} − 1 with
+  q ≡ u* + 2^D (mod 2^{D+1}), D = ceil((V+7)/3): first pd anchor at
+  clock 0 (W1), zero-anchor prelude (W2), exit-anchor depth exactly D
+  (W3), first-link compliance Q ≥ 3D − 6 > V (W4), all later pd anchors
+  post-tape (W5), second-pd depth ≥ D (W6)), **COROLLARY C**'s
+  constructed k = 2 witness at V = 1 (n = 2^{2366} − 1), and
+  **PROPOSITION Δ** (the exact deficit law P(Δ ≥ K) = 2^{−K} via L600's
+  dictionary bijection).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) I re-derived the full chain independently by hand — the
+  uniform LTE identity v2(9^t − 1) = 3 + v2(t) for ALL t ≥ 1 (odd t: the
+  t-term factor is odd; even t: LTE at p = 2 gives 3 + 1 + v2(t) − 1);
+  ord(9 mod 2^m) = 2^{m−3} with ⟨9⟩ = {1 mod 8} by order count; j odd
+  via 9^j mod 16 = 9 = −7 mod 16; the splitting 9^q + 7 =
+  9^j(9^{q−j} − 1) + (9^j + 7) with the precision hypothesis
+  v2(q − j) ≤ m − 4 exactly where the driver honors it; W1's ceiling
+  from the exact odd-step law T(x)+1 = (3/2)(x+1) and the even-step
+  bound (x+2)/2 ≤ (2/3)(x+1) at x ≥ 2, both step coefficients strictly
+  negative (3L3 − 5 ≈ −0.245, 1 − 3L3 ≈ −3.755), so B_ρ < 6q = B_0 for
+  every ρ ≥ 1; W2 from T^{2q}(2^{2q}−1) = 9^q − 1 and v2 = 3 at odd q;
+  W3 = Lemma S shifted by 3; W4's arithmetic 3D − 6 ≥ V + 1 > V from
+  D = ceil((V+7)/3); W6 from the next-pd identity 3δ_1 = Q_0 + 2τ_0
+  with τ_0 ≥ 3; Proposition Δ's counting {Δ ≥ K} = {odd R < 2^{N−K}} of
+  size exactly 2^{N−K−1} given the word↔odd-residue bijection (L600's
+  dictionary, cited not re-proved). (2) Fresh re-run of the finishing
+  driver from a digest-verified copy (sha256 9989666… matching
+  RESOLUTION §8 AND the promote-tree copy byte-identical) in my own
+  scratch (`tmp/review_3_10/`): printed `THEOREM W DRIVER PASS` with
+  every figure matching the record — u* mod 2^16 = 599; nine family
+  members V = 1..1000 (V=1000: 103-digit q, depth exactly 336 by
+  modular arithmetic); full-orbit (W1)–(W6) at V = 1, 2, 5, 10, 20;
+  link-2 watch exactly as fenced (complies at V = 1, 2; fails at
+  V = 5, 10, 20 — both behaviors real); all three mutation controls
+  fire (wrong class shifts depth; even q gives v2 = 6 ≠ 3; D − 1 never
+  clears); the constructed witness q = 1183 with designed depths
+  [3,3,3], pd status True/True/True at Q = 7, 7, 0, post-tape compliant
+  k = 2 at V = 1. (3) The fences are honest: the driver's own link-2
+  output shows the theorem does NOT control the second link — the open
+  pivot is stated on the draft in exactly the strength the evidence
+  supports.
+- **Upstream chain state:** ATTACK delivered the pose whole at candidate
+  proof (CG normal form; post-tape suffix transplantation — the
+  load-bearing reusable instrument; Theorem 4.2, the B2 finite-weld
+  wall). CONVERGE held all three from independent re-derivation at
+  fresh parameters (d0=12, V=30, W=1000 — 25×/250× the attack's), found
+  the two honest DOWNGRADES on the obstruction statement (one tail not
+  two, by L601's own card note, re-derived; cofinality restricted to
+  block-supported demands — 87/89 prelude anchors of the wall's own
+  witness violate the threshold clause), executed the unexecuted
+  Mersenne-embedding claim, named six evidence defects in the attack's
+  drivers, honestly booked two re-derivations as prior art, and
+  delivered the lead finding: the whole-history escape is REAL on
+  integers (13-anchor witness at V=1 seed 1853211; k=2 at V=10 seed
+  655961; the ≈1.5–1.6 bits/V cost law PREDICTED the V=12 witness at
+  2^22.8 — found at seed 7429887). RESOLVE spot-checked CONVERGE
+  (byte-identical attack rerun via the documented command), verified at
+  full depth everything its leg stands on (four hand walks + a fourth
+  implementation re-verifying every witness), reconciled CONVERGE's
+  measured deficit deviations exactly (the w_{N−1} = 1 conditioning),
+  and upgraded the deficit law to the exact Proposition Δ. Zero
+  unresolved disagreements anywhere in the chain; both downgrades stand
+  and are what the filings carry.
+
+### Fingerprint addendum (3.10 — computed at REVIEW after ALL writes)
+
+- **Operational record:** the full wrap-up executed at this seat in
+  one pass — the three delegated filing agents all returned complete
+  (attack-product wave: three new leads + door block + cross-notes +
+  link rows; L594/L596 repairs per quoted shapes; adoption/grading
+  wave: seven pages), the map reconciliation, port-coordinate block,
+  docket #5 repair staging, L577 booking prerequisite, 3.9
+  stale-review sample, memory fold, and post-mortem all landed before
+  this token. No mid-filing death this iteration — first time since
+  3.5. Gates at token time: `tools ledger` + `--check` green (L594 and
+  L596 rows repaired → proved|0; regenerated), `tools reflint` clean,
+  `wiki update`/`lint` green on math (advisory notes only; the one
+  issue found — a hyphen dangle on the new lead — repaired in-pass),
+  wiki and memory roots clean, `lint.sh` exit 0, `test.sh` exit 0
+  (display sweep: exactly the 1 pre-existing other-estate offender of
+  record, L563 `_proof.md:184`, g2p's repair in flight upstream).
+  L610–L613 statements untouched (freeze discipline held; repairs
+  STAGED at tmp/review_3_10/docket5_repair_staging.md for MANAGE).
+- **Audited-state token:** `2cc0e718dda5d0b8fc15c60b84da84c716fdf295`
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+### Second fingerprint addendum (3.10 — recomputed at COMMIT after the MANAGE-seat writes; honesty note)
+
+- **Operational record:** the MANAGE session executed the docket-#5
+  adjudication after REVIEW's token landed — per the plan's own design
+  (REVIEW staged, MANAGE landed) and the 3.6–3.9 precedent: the 48.4
+  merge (steward estate, token-excluded), the grading (4/4 ACCEPTED),
+  the four L610–L613 statement repairs per the quoted shapes with
+  keeper harnesses adopted under evidence/verify/ (the repair agent was
+  stopped at session end mid-adaptation; the COMMIT seat completed the
+  last step — argparse defaults set to the steward's recorded green
+  reruns — and re-ran all four drivers + all four harnesses: every one
+  exit 0), the L577 tier booking (proved|0 → proved|1 on the pooled
+  pass, statement byte-stable vs pin 3b0c8dd0), and the
+  clearance_rate_path reconciliation (the threshold-collapse closure).
+  These moved the claim-bearing surface after the first token, so the
+  REVIEW is STALE by the letter of the gate: this iteration does NOT
+  finish, no finish gate reads this entry, and the full filed surface
+  gets its fresh pass at 3.11 per the stale-review rule. Gates at this
+  token: ledger + --check green (L577 proved|1; L594/L596 proved|0
+  repaired; L610–L613 repaired statements), reflint clean, wiki
+  update/lint green on math and memory, test.sh exit 0 (display sweep:
+  the 1 pre-existing other-estate offender), lint.sh exit 0.
+- **Audited-state token (recomputed):**
+  `90d179405cbe775ada3afb6cca305ffe95401760`
+- **Command as run:** identical to the first addendum's, byte for byte,
+  from the worktree root.

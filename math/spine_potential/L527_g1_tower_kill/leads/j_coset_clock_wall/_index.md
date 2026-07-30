@@ -222,3 +222,18 @@ in the strictly positive Mersenne carry `2^g − 1` of THEOREM U's
 identity (the flipped-carry mutation fails at every battery hop). The
 walls above are lawfully sign- and ghost-shared: they close instrument
 classes; nothing here claims a mechanism.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — wall-records on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door's obstruction inventory,** three records graded together: this
+entry, as the exact coset dictionary and injection-wall inventory for
+the `J > 0` event; the clock-duality closure row (forced-digit count /
+coset thinness / pinned-prefix length is a closed cost column — the
+coset price IS the clock); and the conductor-room exhaustion record
+(the L596→L568 transport is conductor-exhausted on the near-critical
+`g = 1` face — room below one bit). They independently confirm the
+door's coset-cost closure — two lanes, one verdict. Tier 0 throughout:
+wall-records fence instrument classes on the door; they support no
+proof step.

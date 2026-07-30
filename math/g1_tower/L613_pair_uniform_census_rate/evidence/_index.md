@@ -17,15 +17,36 @@ updated: 2026-07-30T08:30:00Z
 
 [[g1_tower/L613_pair_uniform_census_rate/_index|..]]
 
-[[g1_tower/L613_pair_uniform_census_rate/evidence/main.py|main.py]]: Deterministic standard-library driver: thirteen checks in three parts
+[[g1_tower/L613_pair_uniform_census_rate/evidence/main.py|main.py]]: Deterministic standard-library driver: fourteen checks in three parts
 plus the price display.
 
 [[g1_tower/L613_pair_uniform_census_rate/evidence/results.json|results.json]]: Recorded run output; carries zero evidentiary weight — re-run the
 driver.
 
+[[g1_tower/L613_pair_uniform_census_rate/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
+adversarial audit adjudicated the pre-repair card refuted-as-stated
+-- clause (f)'s even-M threshold was only sufficient, not exact, and
+the finite Eulerian word does not by rotation prove an
+infinite-sequence onset/rarity no-go -- while the orbit-free pair
+count, vertical-family bound, orbit census, diversity inequality,
+window-record law, finite Eulerian sharpness construction, and
+square-root ceiling survived; the repaired card consumed those
+findings.
+
 ***
 
-The driver is deterministic, standard-library-only, and exact.
+The driver is deterministic and standard-library-only; every check
+decision is exact (`int`, `fractions.Fraction`, `math.isqrt`). The price
+DISPLAY alone is float-priced (`math.log`/`math.log2`) — the decimal
+price statement is carried by the independent rational-enclosure leg
+under `verify/`, which encloses `log 2` between exact rational partial
+sums. The driver performs fourteen exit-determining checks.
+
+**The vertical-family check gates the realized count itself.** The
+`Cp_vertical_family_low_landings_are_few` gate is `max < 40` over the
+260-depth scan (the realized maximum is 11), so it has a genuine failing
+input: a family in which every sampled depth lands low (count 260) fails
+the check.
 
 **Bank-freeness is checked structurally, not statistically.** The tuple
 constructor `phi(ds, gs)` takes no mantissa argument at all, so the group
