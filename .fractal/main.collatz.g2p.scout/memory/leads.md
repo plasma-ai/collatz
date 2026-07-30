@@ -1689,10 +1689,10 @@ center-gate dock); transfer identities = anchor factorisation
   ENTIRE greedy band family as orbit words (every c); forces slow-NT
   enemies to exponential word entropy; bounded-depth-core margin
   c ≥ 1/log2 λ_A (1.1375 at A=2). Posed sub-problem: the one owed proof
-  leg — the subexponential ceiling for greedy band words (piecewise-
-  translation itinerary count, target O(N³)) — plus audit + the
-  re-registered probe. What landing buys: every constructible low-
-  complexity witness dead as an orbit; the corner's enemy space fenced to
+  leg — the subexponential ceiling for greedy band words
+  (piecewise-translation itinerary count, target O(N³)) — plus audit +
+  the re-registered probe. What landing buys: every constructible
+  low-complexity witness dead as an orbit; the corner's enemy space fenced to
   entropy-rich words (new fence, composes with (RES)'s saturating-sawtooth
   countermodel — composition probe registered: if the sawtooth is
   subexponential it dies too). lens: value-side (Theorem A's collision
@@ -1721,9 +1721,9 @@ center-gate dock); transfer identities = anchor factorisation
   is what divergence forces up — so every (log-)value-comparable Ψ has
   clause (iii′) UNSATISFIABLE (the F-A post-FLOOR re-read: H2 cannot cap
   what Div alone forces). The re-posed Ψ program is blocked on exactly one
-  missing object: an NT-forced accumulator stored in a bounded-clearance-
-  visible register. Killed in-report by this fence: Ψ_prepay, Ψ^sc-at-
-  anchors, bank-remainder Ψ. upgrade: fold into the map's entry-3 prose at
+  missing object: an NT-forced accumulator stored in a
+  bounded-clearance-visible register. Killed in-report by this fence:
+  Ψ_prepay, Ψ^sc-at-anchors, bank-remainder Ψ. upgrade: fold into the map's entry-3 prose at
   the parent's next touch (map = parent's pen; rides the digest) + any
   future Ψ pose must present its storage identity first.
 - **occupancy_ceiling_fence** (agent 02 §1 A4) — grade: WORTH A NOTE
@@ -1848,8 +1848,8 @@ as route pages — the REVIEW seat's step budget exhausted at the ledger
 (through-SURVEY ran $89.48 against the plan's $82 projection; the grading
 pass was protected per the step law, the filing pass was not). FILING DEBT,
 next iteration's first order of business per the anatomy ladder: (1)
-routes/moved_corner_residue_pincer (compose 01+04 under one slug; cross-
-cite stage_end_coset_factorization; inline the pinch/coherence statements
+routes/moved_corner_residue_pincer (compose 01+04 under one slug;
+cross-cite stage_end_coset_factorization; inline the pinch/coherence statements
 and the 147/147 + honest-orbit numbers; first probe = the two registered
 searches); (2) routes/complexity_deficiency_band_kill (or compose into an
 existing complexity-adjacent page; cross-cite escape_time_complexity_floor);
@@ -1865,3 +1865,204 @@ registered ordering, top: the bounded-width survival search, P1 offset
 re-entry, the complexity re-registration + sawtooth composition probe,
 fringe legs A/B/C, P2). Filing debt as stated above. E3 docket ask: STILL
 unconfirmed by radio — re-surfaced in this iteration's digest.
+
+### PREPARE reconciliation marks (the relocation wave: parent 4.8 merged
+### fast-forward + steer 8BC17855; additive beside the grades above — no
+### re-grades)
+
+Context absorbed at the merge (details in tmp/prepare_deltas.md while
+scratch survives): the map of record's entry 3 (DIV face) is EMPTY BY
+CITATION (L683 + L325(e), both tier 1); the whole remaining obligation is
+entry 4 — PF-H2-minus, the unsplit {Div ∧ H2} = empty, on the new
+post_floor_residual lead; the counting/word-level route is CLOSED
+post-FLOOR by the post_floor_counting_fence witness family (positive
+entropy, positive-density depth-1 pd); h2_cap_div RETIRED TO INSURANCE;
+L582 now TIER 1; new fences diagonal_exposure_wall +
+anchored_cost_sign_separation on L581's ladder; lens page gained process
+ruling (iv) (evidence-gating mutation audit — binds this iteration's
+filing pass).
+
+- **moved_corner_residue_pincer** [mark: CONSUMED-AS-GRADED-UPSTREAM,
+  adoption in motion — steer 8BC17855: "the exact successor shape of this
+  iteration's relocation," 4.9 spawn-deck candidate; X1's own-conductor
+  windowed-min repulsion with the CT→NT swap is aimed at precisely the
+  surviving obligation, and the counting fence's height-calibration
+  section poses X1's shape verbatim (uniformity over an ADAPTIVELY CHOSEN
+  word from the NT-and-H2 class, not a sharper bound at fixed data) with
+  the no-free-lunch step recorded so no seat re-walks it. FILING DEBT NOW
+  GATES THE PARENT'S 4.9 SPAWN DECK (subjects must be committed+merged
+  ground) — this iteration files the route page, cross-citing the fence's
+  height calibration and the instrument-shape theorem's surviving
+  families (the pincer's exact sign-sensitive per-cell residues are in
+  them).]
+- **complexity_deficiency_band_kill** [mark: CONSUMED-AS-GRADED-UPSTREAM —
+  same steer, 4.9 spawn-deck candidate; filing debt stands. Consonance
+  check at reconciliation: the parent's counting-fence witnesses are
+  positive-entropy BY CONSTRUCTION — exactly the complement this kill
+  fences (subexponential-complexity words dead as orbit words via the
+  value-side Theorem A chain); no collision, clean composition; the
+  entropy_rich_fence rider becomes the bridge sentence between the two
+  pages at filing.]
+- **rung_finiteness_ess** [mark: E3 CONFIRMED GRANTED — steer 8BC17855
+  item (1): verify docket #4, spawning at 4.9 after this iteration's
+  filings merge. The standing "unconfirmed by radio" state is CLOSED;
+  nothing further rides the digest for this beyond the filing gate.]
+- **Mint specs (descent + Lemma-F floor)** [mark on the two center-gate
+  rows: steer item (3) — both specs HOLD their 4.9 intake slot; parent's
+  pen mints; no action this lap beyond answering questions.]
+- **occupancy_ceiling_fence** [mark: SUPERSEDED-BY-STRONGER upstream —
+  the parent's post_floor_counting_fence IS the fence page this note's
+  upgrade asked for, established against the stronger post-FLOOR
+  hypothesis set (NT + occupancy + PACKAGE + positive-density pd) with
+  an explicit witness family and negative control. The freeze-ladder
+  fence-page filing debt is CANCELED (do not duplicate); residual worth
+  is the geometric-member witness as a one-line compose mark if ever
+  needed.]
+- **register_fence** [mark: upgrade path MOOT as recorded — entry 3's
+  prose was REPLACED by the relocation (empty by citation), so "fold
+  into the map's entry-3 prose" no longer names a slot. The fence's
+  content survives and is partially covered upstream by the
+  diagonal-exposure wall (popcount ceiling = the bounded-budget kill at
+  the residual's obligation 3); overlap check owed at any next touch —
+  what the parent's wall does NOT carry is the accumulator→register
+  storage-identity demand, which remains this row's residual worth
+  against any future Ψ pose on PF-H2-minus.]
+- **SC_HIRC cluster** [mark: the moot condition FIRED AT TIER 1 — the
+  map's entry 3 now cites L683 + L325(e) (both tier 1) directly;
+  h2_cap_div is retired to insurance. The cluster's DIV-face purpose is
+  insurance-grade, per the map. Surviving residual worths unchanged from
+  the prior marks: stage_end's (RES)/n_min equivalence is
+  center-gate-internal (value-side, PF-H2-minus-relevant via the surviving
+  instrument families); anchor_ladder's clock-coupling residual stays
+  named by the door program (insurance).]
+- **door_hardness_floor** [mark: consequence DROPPED — the door the
+  Erdős-class price tag was destined for (h2_cap_div/windowed_minimum_
+  bound program) is retired to insurance; the ask no longer rides every
+  digest. Carried silently; re-surfaces only if the door program
+  re-activates.]
+- **Ψ-ground queue rows** [orientation mark — angle_01/angle_05
+  re-entry, psi_commitment_profile_ground, nonfinitary_family_cut]: the
+  forcing ground moved again — any Ψ re-entry now poses against
+  PF-H2-minus (entry 4), under the residual lead's six proof obligations
+  plus the counting fence; the old F-A/F-B/F-C fences remain via the
+  insurance door. The register_fence storage-identity demand is the
+  first gate any such pose must pass.]
+- **lbh_residue_naming, fd_paying_witness_battery1prime,
+  arm_a_falsified_as_normalized, way_in_b_dead_v_blindness,
+  bounded_depth_core, published_ghost_shelf, floor_uniformity_answer,
+  garcia_tal_import_battery_note** [mark, batch: all door-/parent-facing
+  digest items from 23.7 are RECEIVED upstream (steer: "23.7 received
+  and graded here"); specific adoptions beyond the two spawn-deck rows
+  and the mint-spec intake slots are not itemized in the steer — no
+  further per-row surfacing owed unless the parent asks.]
+
+Carried queue after this reconciliation, value order: (1) PAY THE FILING
+DEBT (pincer route page; complexity-kill route page; elementary_novelty
+kin fold into face_freeze) — it gates the parent's 4.9 spawn deck; the
+occupancy-ceiling fence page is struck from the debt list (superseded);
+evidence legs under the new lens ruling (iv) mutation-audit law. (2) The
+probe queue, re-aimed against PF-H2-minus + the counting fence before
+any run (bounded-width survival search, P1 offset re-entry, complexity
+re-registration + sawtooth composition, fringe legs A/B/C, P2). (3) No
+new fan-out this lap (steer: probe-first cadence; filing gates). Ledger
+state: GRADED-WHOLE, filing debt as restated, probe queue not current.
+
+### Probe-pass grades and the filing record (the debt paid; re-aimed
+### queue run against PF-H2-minus + the counting fence)
+
+The five-probe pass ran whole (P-A..P-E, exact arithmetic, artifacts
+manifest-hashed); every verdict below was read from its artifact. The
+three filing-debt items are FILED and gate-clearing: the parent's 4.9
+spawn deck subjects exist as committed ground once this merges.
+
+- **anchor_offset_storage_identity (A1)** — grade: WORTH A NOTE
+  (route-correcting finding; the audit IS the named upgrade). The exact
+  identity `rep_{3^{D_j}}(c_j 2^{-N_j}) · 2^{N_j} = 3^{D_j} n_min(j) +
+  c_j` on (d,g) words — equivalently Phi_j = n_min(j) + Gamma_j with
+  Gamma_j = c_j/3^{D_j} bounded by the ledger (increments exactly
+  2^{-rho_j}(1-(2/3)^{d_{j+1}})). Consequence: the pincer's anchored
+  T=0 form X1 COLLAPSES to X0 (n_min unbounded = the face restated) —
+  the anchor coincidence (forced_window_reduction obstruction (ii))
+  returns at the T=0 offset, and the counting fence's no-free-lunch
+  step is the same fact one level up. Surviving levers, filed on the
+  route page: windowed X2 (T>=1, orbit residue strictly interior — A1
+  pins only the endpoint), the mantissa-G normalization's endpoint
+  depth factor 2^{d_0-d_N} (A1-blind), the many-log pose on the deposit
+  recursion. Evidence: route evidence leg C4 (exhaustive 323,847
+  prefixes, d,g<=3, len<=5, exact) + probe deepening record (597,870
+  words to len 6); boundary case (seed class touching 2^{N_j}-Gamma_j)
+  named in the audit docket. lens: value-side identity at the kernel
+  face; sign-site: the strictly positive deposit stream. refine: n/a.
+  consumed: pending — flagged to the parent at digest priority: this
+  CORRECTS the announced "exact successor shape" (X1 is not a
+  coordinate gain as stated; the child spec must pose X2/mantissa-G/
+  many-log, not T=0 X1).
+- **moved_corner_residue_pincer** [mark: FILED as
+  `routes/moved_corner_residue_pincer/` (map-grammar chain, 6 links, 2
+  gaps; A1 correction folded into gap 5; kin cite to stage_end's
+  2-power-face identity; counting-fence height-calibration shape cited
+  as the demanded uniformity species; evidence leg green and
+  mutation-audited: 147 blocks C1/C2 — the survey's 147/147 — of which exactly
+  140 sit past the pinch threshold, all pass). P-A survived-probe: beam
+  width to 1024 over 60-cell H2-class words recovered six bits vs the
+  periodic fence member (648 vs 654 top bit), no bounded-offset
+  exhibit. P-B survived-probe: honest transients re-enter at every
+  index (max gap 1); all 135 non-orbit ensemble words show one initial
+  hit interval then no return (last B=128 hits at 42–47); no
+  constructive unbounded-gap enemy. Re-read under A1: the anchored
+  bounded-gap brick is NOT the crux (anchor-coordinate returns force
+  n_min stabilization directly); the gap question stays meaningful only
+  for mantissa-G.]
+- **complexity_deficiency_band_kill** [mark: FILED as
+  `routes/complexity_deficiency_band_kill/` (mechanism + owed
+  subexponential-ceiling leg named; complement bridge sentence to the
+  counting fence; evidence leg green + mutation-audited: crossing
+  certificates exact, band p(8..32)=9/26/56/91 saturated at three
+  horizons on 65,078 letters, de Bruijn complement p(36)=991 with all
+  4096 aligned six-cell factors vs periodic p=11). P-C(a,b)
+  survived-probe at finite scale. P-C(c) sawtooth composition
+  FALSIFIED-AS-PROBED — the crude clause only: the one-per-35 cadence
+  description does not determine complexity (two identical-metadata
+  payloads: p(14)=16 vs 15,842); the actual (RES) schedule is nowhere
+  on disk. refine: recover the actual sawtooth schedule; the
+  composition probe is blocked until it exists as an object.]
+- **future_minima_fringe_kill** [mark: P-D probed, split verdict. Leg A
+  survived-probe: c=33/32 enters the exact ±1 band at j=22, no failure
+  through 10,000 blocks; symbolic dyadic-block certificate puts the
+  first 2001 blocks' contribution > 1000 without terminal enumeration.
+  Leg B FALSIFIED-AS-STATED at its registered points: N_B(m) exceeds
+  2^{ceil(0.9525m)} at m=32/48/64 (2,276,075,138 vs 2^31; etc.), first
+  passes at m=96 — the finite transfer-matrix certificate as registered
+  is dead; the asymptotic entropy exponent is untouched, and the K=1
+  occupancy shadow already exceeds exact capacity at m=48/64/96.
+  refine: re-register the finite certificate at m>=96 (or repair the
+  exponent constant) before any mint. Leg C source check done: Lagarias
+  1985 Theorems D/F confirmed at theorem level from the author-hosted
+  1996 rendering; publisher-scan byte fidelity unchecked (access
+  blocked) — caveat rides the row.]
+- **rotation_locking_flagship_kill** [mark: P-E survived-probe. All
+  8,150 parity periods exhausted through half the 6,000-block prefix;
+  best excess grows 20,625 → 135,854 across the five horizons; final
+  record period 103, start 12,034, agreement run 2,367, repetition
+  demand 2,266 bits, closing by block 5,338. The finite signature
+  stands with growing margin; the three-distance reduction and the
+  unbounded family remain the named obligations (P2's registered
+  status unchanged).]
+- **elementary_novelty_verdict** [mark: FILED — folded into
+  face_freeze_anchor_form's literature section (kin list verbatim:
+  Crandall 1978, Eliahou 1993–Rozier Lem 2.5, Kuttler 1994, Pan 2000;
+  Rozier Thm 2.6 recorded as L579(vi)'s published sibling for that
+  row's next touch; unpublished-as-stated verdict in lead language).
+  The filing-debt row is closed.]
+
+Carried queue after this pass, value order: (1) the A1/B1/coherence
+AUDIT is the top open verification task (child-shaped; flagged in the
+digest — it re-scopes the parent's spawn-deck successor); (2) the
+windowed X2 pose and the mantissa-G depth-factor question are the live
+survey ground the next fan-out should hit (with the many-log pose on
+the deposit recursion behind them); (3) Leg B's certificate
+re-registration at m>=96 before any fringe mint; (4) the RES schedule
+recovery before any sawtooth composition. Ledger state: GRADED-WHOLE;
+filing debt PAID (two route pages + the fold, evidence green under
+ruling (iv)); probe queue CURRENT — every registered probe has an
+artifact-backed verdict mark above.

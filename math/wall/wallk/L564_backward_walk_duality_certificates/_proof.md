@@ -113,7 +113,7 @@ depth `d >= 55` is exactly the two stems. The candidates at depth `d+1` are the
 four left extensions of those two words. Two are the stems `2^(d+1)` and
 `2^d 1`, with representatives 1 and 2 by (3). The other two are
 `1.2^d` and `1.2^(d-1)1`, with representatives `1 + 3^d` and `2 + 2*3^d` by (3);
-since `3^19 = 1162261467 > Y` and `d >= 55`, both exceed `Y`. So the retained
+since `3^21 = 10460353203 > Y` and `d >= 55 >= 21`, both exceed `Y`. So the retained
 set at depth `d+1` is again exactly the two stems. By induction the retained set
 is exactly the two stems at **every** depth `>= 55`, which is clause (4).
 

@@ -6,12 +6,16 @@ desc: |
   case; the enemy grammar's prefixes obeying the law with the exact
   crossover table; the 8^j | x+5 form with saturation; the
   member-family checks on four words; the early-square demo; the
-  scans of the four dead constructions; the density-wall windows.
-  Exact int/Fraction, stdlib only; every driver exits 0 = green.
+  scans of the four dead constructions; the density-wall windows;
+  and the law-affordable member census (survivor_word.py: T-A no
+  early squares on the 100k prefix, the S0 = 906 affordability
+  certificate on every near-binding stretch, family membership, the
+  (F) gamma/rho closure). Exact int/Fraction, stdlib only; every
+  driver exits 0 = green.
 tags: []
 sources: []
 created: 2026-07-30T00:07:18Z
-updated: 2026-07-30T00:07:18Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence
@@ -33,6 +37,18 @@ updated: 2026-07-30T00:07:18Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/run.log|run.log]]: Printed output of main.py, fresh run.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/sharpened.py|sharpened.py]]: The inequality-free form, the saturation measurement, the crossover computed twice as a mutual control.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/survivor_word.py|survivor_word.py]]: The law-affordable member census (run `python3 survivor_word.py`
+from anywhere, ~3 min, exit 0 = green): machine-picks the survivor
+start from the q = 12 early-square tree, builds the 100,275-letter
+prefix of c, checks T-A (no square of period > 25 at t <= L
+anywhere), runs the full T-B repetition census (78k+ maximal
+stretches) with the exact-integer affordability certificate
+2^(demand+t) <= 2^906 3^(O_t) on every near-binding stretch, and
+verifies T-C family membership (d-word {1,2}, g == 1, density
+exactly 2/9, NT margin certificate) and T-D's member-independent
+(F) gamma/rho closure. Prints the per-dyadic-bucket deficit table
+(rise, turn at t ~ 60.5k) as the record.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/swing_run.log|swing_run.log]]: Printed output of family_and_evasion.py, fresh run.
 
