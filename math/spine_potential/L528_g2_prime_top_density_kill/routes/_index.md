@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T16:21:33Z
+updated: 2026-07-30T19:17:53Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -120,9 +120,12 @@ residue at power-of-three conductors is pinned two-sidedly -- hop
 integrality below, FLOOR's finite bank at the 2^rho scale above --
 making the corner kill EQUIVALENT to a computable word law. The
 anchored T=0 repulsion form collapses to the face statement by an
-exact storage identity; the surviving levers are the windowed T>=1
-forms, the mantissa depth factor, and the many-log pose on the
-deposit recursion.
+exact storage identity, and the collapse extends to every window
+offset (candidate lemma W1: the windowed forms read tree-neighbor
+cylinder minima). The surviving leverage: the mantissa rate statement
+(RATE) at unbounded anchor depth, the stratum-dichotomy kills with
+the dodging class as the delimited enemy, and the adelic
+sign-rigidity target (SIGN-RIG) for the deposit stream.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
