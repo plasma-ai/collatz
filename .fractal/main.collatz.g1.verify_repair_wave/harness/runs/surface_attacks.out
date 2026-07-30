@@ -1,0 +1,4 @@
+L600 SURFACE REFUTATION: stale clearance clause remains; six false values accepted under ALL CHECKS PASS
+L601 SURFACE REFUTATION: two decreasing sample lists accepted under rising-without-bound prose and ALL CHECKS PASS
+L599/L428 repaired surface guards present
+json=.fractal/main.collatz.g1.verify_repair_wave/harness/runs/surface_attacks.json
