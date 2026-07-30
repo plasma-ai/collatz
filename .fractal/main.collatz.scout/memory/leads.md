@@ -880,3 +880,70 @@ fleet-level scout width is the only scout coverage on g1-/g2p-adjacent
 ground; the root's verify-wake fired on the pooled
 L577/L578/L579/L580/L428 docket, so warrant on my citing filings moves
 with that pass.
+
+## Iteration 24.1 grading notes (graded at COMMIT; REVIEW's seat opened at $3.41 and produced nothing durable — the grading pen moved here per the COMMIT fence)
+
+Verification of the run, from artifacts: fan-out wf_a15f1513-2e8 delivered
+5/6 deep reports (`tmp/survey/24_1/`, weave `tmp/survey/LEADS.md` with the
+angle manifest); angle 01 FAILED (platform interruption + salvage kill of
+the auto-retry — manifest row, never surveyed ground). EXPERIMENT ran the
+full shortlist (E1–E4 + standing E5 deepening; `tmp/experiment/SUMMARY.md`,
+5 verdict blocks + rerun tree), each probe's formulation frozen before
+execution, exact int/Fraction verdicts, failed harness runs preserved. Pin
+evidence: all 7 survey transcripts served claude-fable-5 under requested
+`fable` (ruling 6AEE2E31 — request and service agree; the canon's literal
+opus pin is superseded for this node's fan-outs); EXPERIMENT model
+best-effort per the 6.3 precedent (recorded-row signature; dispatch log
+carries no model field) — disclosed, not verified. Mid-iteration events on
+the record: the E5 find was escalated p9 (6D8D3BCD), the captain
+commissioned `main.collatz.verify_garcia_tal` (root-level, $220, sealed,
+frozen sha256-manifested copy of `tmp/experiment/06_e5_garcia_tal`, 13
+files) and ACKed with a CUSTODY FREEZE on that directory (E95D85B4); a
+hardness-frontier redirect directive is in force and governs the NEXT
+survey (root 3A0A0064 reinforces; kill-shell sketch-map duty unchanged).
+
+### Graded rows (one per lead; lens tags scoped to the 24.1 plan's lens statement)
+
+| lead | grade | evidence + lens tag | refine/upgrade | marks |
+|---|---|---|---|---|
+| garcia_tal_floor_close | **worth-a-node** (escalated; verifier commissioned — the posed sub-problem, the independent fresh-context adoption audit, is already funded at root as main.collatz.verify_garcia_tal) | E5 survived-probe: complete candidate tier-0 proof that every infinite shortcut-T orbit has #(O∩[a,a+k−1]) ≤ C(1+log k)k^α uniformly, hence Σ1/y < ∞ — FLOOR in L393/L325's convention; accepting L393(a) t0 factorization it closes cells kill(DIV) AND kill(FD), emptying injection 2's surviving corner; does NOT close L526–L529 or Collatz. Line-by-line reconstruction of Garcia–Tal 1999 (Acta Arith. 90(3) 245–250; staged PDF byte-identical to publisher copy, common sha256); the one external input (Heppner census) independently re-proved with explicit (δ1,δ2)=(1/20,199/200); 136,500 affine-shift checks, 4,227,072 cover checks, firing mutations, ghost/twin/wall battery (uniform per-orbit sparsity, not bad-starter density; consumes the Archimedean seed-size census named by L393(c); ghost and twin statements remain true — no divergence or cycle excluded). Lens: R×Z_2 priced through L393(a)'s factorization; sign-site = orbit injectivity + synchronous-collision embedding (Corollary 1) — input grammar words and the ghost lack. Novelty honesty: NOT claimed — elementary consequence of a published 1999 power-saving bound; the corpus's miss was the survey's find. Evidence: tmp/experiment/06_e5_garcia_tal/AUDIT.md, audit_output.txt, source_compare.txt (FROZEN under custody; the root's sealed copy is ground truth) | upgrade = the sealed verifier's verdict (t1-equivalent adoption path is the root's, not mine) | NOT filed to corpus pending verdict per the captain's ACK — the canon path; supplements route p7 to root |
+| kill_w_r_join (composite of probes E1/E2/E3 on the FAILED angle's core) | **worth-a-note** | E1 falsified-as-probed: the (d,g) word does NOT determine finite dyadic funding profiles — same GR word at m_0=1 vs m_0=262145 flips bank 18.28→1.000066, reciprocal total 9.12→0.000199; block totals exceed distinct-value capacity on 5/12/4/12 blocks across four streams (formal words are not integer-orbit traces). Kills the word-only ledger→per-block instantiation at any fidelity ON WORDS; the exact anchor identities and the genuine-orbit dichotomy stand untouched. E2 falsified-as-probed: the planned "corner words fence KILL-W" move is a quantifier error — KILL-W's antecedent contains CT (∃W liminf-form), corner words carry NT = ¬CT exactly; kills that antecedent witness and any NT-retaining repair at idea level. Clarification booked: KILL-W's domain (Div+CT+H2) and the kill(FD) corner (NT) are COMPLEMENTARY faces — the 24.1 plan's A1 premise conflated them. E3 survived-probe: occupancy bar ⟹ summable funding (U_b ≤ 1/(3b²) at the p=2 shape, exact through block 64; harmonic p=1 mutation diverges U_b ≥ 1/(9b); duplicate mutation fires — distinctness load-bearing). Lens: the join prices R×Z_2 through the anchor factorization; the +1 sits in the funding term log2(1+1/(3x)) (L146 one-sided carry, t1) | refine: any KILL-W supplier must carry seed/mantissa input (E1's obstruction names it); the anchor-series→occupancy bridge is not word-only. SUPERSESSION CONTINGENCY: if the Garcia–Tal docket verifies, FLOOR makes funding summable unconditionally and this whole lane is retired moot | evidence tmp/experiment/01_e1_join/, 01_e2_antecedent/, 01_e3_occupancy/ (output.txt each; failed_output.txt preserved at E3) |
+| corner_weld (05's three-shadow weld + capacity census) | **worth-a-note** | E4 survived-probe: exhaustive census L=10..18 (2^(L+1) words each; 524,288 at L=18) — exactly ONE word (the trivial all-(1,1) cycle word, W_N=1) stays low (W_L < 2^L); full genuine-state scan (every odd m_0 < 2^20, both depths) — only the trivial state stays in-alphabet 18 hops; weakened-valuation mutation fires (positive control). Finite capacity evidence, NOT asymptotic, no corner exclusion (large finite-prefix realizers not ruled out — probe's own scope line). The weld display W_N = m_N = (x_{r_0}+1)·2^{R_N}·P_N/2^{d_N} exact (survey §2 identities on genuine orbits). Lens: sign-site = the weld's 3-adic clothes (mantissa vs 3^{D_N} modulus); ghost/words refuse the functional at 74.5%/92.3% of hops (survey exact toy check) | upgrade: the corner-weld composition-page mint (one page, zero new math — L379 t1 + L579(vi) t0 + even_bank_ledger_cap t0 + L29(i) t1) — HOLD pending the Garcia–Tal verdict: verified ⟹ corner empties, weld moot; refuted ⟹ the mint is the immediate next purchase | evidence tmp/experiment/05_e4_corner_weld/output.txt + tmp/survey/24_1/05_mantissa_pin_inventory.md §2 |
+| seam_theorem_door_respec (02) | **worth-a-note** | Survey-agent machine check (in-agent, not EXPERIMENT): transport_check.py, 582 windows / 4,116 grouped exact checks green, controls firing — the two bank dresses cannot separate at the bank layer below factor 2; tameness transports to anchor coordinates as R_j ≤ W (the floor IS the factorisation); consolidation holds but NOT over the R_j ledger alone — one coupling, two quantifier orientations; the mint spec (full candidate statements) and the boxed strictly-smaller remainder are written in the report §4–5; non-word content isolated to orbit realizability of the mantissa recursion (I_seed). Lens: sign-site = the x↔x+1 dress seam (L146 t1, orbit-affine) | consumer = the g1 break_ledger_rate door owner (my pen stops at the ladder; flagged in digest). refine: the I_seed co-occurrence probe (bounded-Q pd anchors + slowly-growing R_j on genuine orbits) | report tmp/survey/24_1/02_door_mint_respec.md; g1's wave not merged since — no adopt visible |
+| alpha_star_crash_train (04) | **worth-a-note, not-probed** | Survey-only: integer-certified α* ∈ (1.64179,1.64180] composition-entropy threshold; near-capacity blocks exogenously funded by R-crash trains (≈0.0358j bits, ≥2^j/j^{3+ε} time-disjoint dives); cascade stalls at H(log_3 2) ≈ 0.95 — structure theorem, not a kill; reduces the DIV-face kill to the 1/S-weak liminf coupling reset_chain_transience names as its missing object. Lens tag carried in-report per tool | named probe: the band-skipping clause (exact path enumeration m≈30–40, predicted ≤ poly·2^{−w}) + the designed adversary schedule; Garcia–Tal contingency: verified ⟹ near-capacity recurrence impossible, coupling moot for the corner | report tmp/survey/24_1/04_backward_complexity_bar.md (foreign-tool inventory (a)–(e) + wild cards priced within) |
+| two_lane_wedge (03 map audit) | **worth-a-note, not-probed** | Link-by-link deltas drafted for board_composition_path + div_face_direct_kill (additive filing drafts in-report; no new map warranted); WAIST VERDICT: the two live L528 maps name DIFFERENT last open DIV objects (H2-free two-band count closure vs H2-spending SC_HIRC) and only the first retires the kill(FD) corner; predicted wedge: band cap ⟹ SC_HIRC should FAIL (L393(b) t0 + L325(c) t1 decouple the clocks on FaceDIV) | named probe: lifted CT families via anchor-layer lifting (one script, fundable now, owner g2p); Garcia–Tal contingency: verified ⟹ both maps' DIV endgames reroute wholesale — the deltas should file AFTER the verdict | report tmp/survey/24_1/03_map_delta_audit.md |
+| frontier_baseline_24_1 (06 secondary) | **worth-a-note** | Durable outward-pass record: (a) reciprocal sums along divergent trajectories — unposed/unproved in the published record BEFORE Garcia–Tal's window bound is applied (the corollary is unpublished as a statement; E5 confirms elementary derivability); (b) Krasikov–Lagarias systems — global x^0.84 starter-density only, no per-orbit content; (c) backward-tree per-depth ancestor exponents [1.302053,1.358386] (1995), no per-block refinement since; (d) even-step product laws along divergent windows — none published, the root's filed flag VERIFIED; Chang 2603.11066 resolved (true object = staged 233-pp v6; my PLAN-time 20-pp fetch was a wrong copy), read ORTHOGONAL, three cite-only kinship notes | — | report tmp/survey/24_1/06_literature_exposure.md |
+
+### Not-surveyed / dead-at-plan rows (manifest accounting)
+
+- **01_kill_w_r_join (angle)**: FAILED at SURVEY (two attempts, no report).
+  Its computational core WAS probed (E1/E2/E3 above); the statement-level
+  residue that stays open ground: task 4's three-way join with
+  reset_chain_transience (the liminf inequality's funding side) — now also
+  under the Garcia–Tal contingency. Next PLAN reads this row, not the
+  manifest alone.
+- **C1 Diophantine convergent-forcing**: dead at plan — even_bank_ledger_cap's
+  filed "Not a Diophantine region" fence (witnesses need no convergents).
+- **C2 word-only ledger exclusion of the corner**: dead at plan — the two
+  corner words are (d,g)-satisfiable jointly with NT and H2.
+- **C3 fresh occupancy reformulation pose**: dead at plan — duplicate of
+  filed occupancy_capacity_squeeze; residue is 04's ground.
+- **C4 L587/straddle (g0 ground)**: deferred (complement rule), not dead.
+- **C5 g2p band-form follow-through**: deferred (g2p mid-iteration), not dead.
+- **C6 repaired-text sweep**: was demoted to REVIEW checklist; REVIEW's seat
+  died unfunded — the sweep is CARRIED AS DEBT to next iteration
+  (record_financing_map, prepaid_agreement_ledger, tame_skeleton_geography
+  citations vs repaired L577/578/579/580/L428 texts; rosetta checked clean
+  at PREPARE).
+
+### Filing debt (Reserve-Mode carry; next REVIEW's first order after the docket verdict)
+
+No corpus filings this iteration: the top row is custody-frozen out of the
+corpus by the captain's ACK, and the map-delta/weld/seam filings are all
+verdict-contingent (filing before the verdict risks immediate rewrites).
+Debt list: (i) 03's two map-delta drafts; (ii) the seam-theorem sharpening
+onto one_injection_two_dresses (retire the dress-separation sharpen item —
+impossible below factor 2 — and add the transport receipts); (iii) 04's
+foreign-tool notes onto occupancy_capacity_squeeze/reset_chain_transience
+ladders; (iv) 06's frontier baseline onto the L528 ladder; (v) the C6 sweep.
+All tier-0; none blocks the parent's triage (this ledger carries the grades).
