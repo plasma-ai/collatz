@@ -4,7 +4,7 @@ desc: PREPARE isolation-check ledger — the blind's record across iterations.
 tags: []
 sources: []
 created: 2026-07-30T06:21:55Z
-updated: 2026-07-30T08:46:33Z
+updated: 2026-07-30T10:14:59Z
 ---
 
 # isolation
@@ -140,5 +140,42 @@ unexercised.
 Inbox at check time: `fractal radio messages` → "0 unread (0 total)" — no
 arrivals to log for the independence section; KILL/STOP-only exception
 unexercised.
+
+## Iteration 40.6 (2026-07-30T10:14:59Z)
+
+1. **Committed-clean / no merge.** `git status`: "nothing to commit, working
+   tree clean" (the 40.5 settled-text sweep and smoke committed at
+   `32e44b75`); no `MERGE_HEAD`; no conflict markers. Merge commits on our
+   own branch since the freeze: `git log --merges cc80536b..HEAD` → printed
+   nothing (the profile's `main.collatz.g0..HEAD` range is no longer
+   meaningful — see check 2).
+2. **Base MOVED — check FAILED by literal comparison, parked fail-loud.**
+   `git merge-base HEAD main.collatz.g0` →
+   `f205b0d6c2943c135cd885d8225728af542a36cf` (this node's own 40.4
+   docket-complete commit) vs the 40.1 record
+   `cc80536bce517002b68f5ef7319a0ccdbaa940da`. Direction from command
+   output: parent tip `2ee77c2b` ("2.8 PREPARE census update (children
+   merged + trajectories recorded)") contains `f205b0d6`
+   (`git merge-base --is-ancestor` → yes) — the PARENT merged OUR branch
+   through 40.4 into itself; nothing entered this worktree (check 1; subs
+   empty; inbox 0 total). All four verdicts were filed and committed at
+   `f205b0d6` before the base moved. Radioed to the commissioning parent:
+   message `82E0ED65`, priority 8. Parked at the top of the 40.6 prepare
+   notes as PLAN's first order of business; reset versus replacement is the
+   commissioner's call.
+3. **Seed pins.** `git cat-file -e 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`
+   → resolves; `git cat-file -e cc80536bce517002b68f5ef7319a0ccdbaa940da`
+   → resolves. Extraction live:
+   `git archive cc80536b… math/g0_cycles/L575_corner_deviation_gap_fence | tar -t`
+   lists the claim dir from committed bytes. Pin-discrepancy resolution from
+   40.1 stands: judge `cc80536b`.
+4. **Subscriptions.** `fractal radio subs` → header row only, table EMPTY
+   (nothing re-wired since the 40.1 removal).
+
+Inbox at check time: `fractal radio messages` → "0 unread (0 total)" — no
+arrivals to log for the independence section. The verdict-filed condition
+(docket 4/4 committed at `f205b0d6`) has lifted the seal by its own terms;
+nothing existed to read. Outbound this iteration: the check-2 breach radio
+`82E0ED65`.
 
 ***
