@@ -1262,3 +1262,53 @@ marks:
   L600/L601 on evidence surfaces. Consumers of L600/L601 (this ledger's
   entropy/atlas lanes cite L601's positional gauge) read those cards LIVE
   before citing.
+
+## Reconciliation supplement (19.12 PREPARE, second merge — the root 1.15 state via parent 3.12)
+
+Merge `1d5ba2cf` (pre-merge `f2f58f4e`) pulled parent 3.12 PREPARE state:
+the root 1.15 merge-up (root iteration 1.14's L527-ladder filings) plus
+two child inits (`pivot_weld` 10d551ac, `verify_regrade_wave` feb09986 —
+both at sea, no results; docket #7 rides the regrade wave). No conflicts;
+`wiki update --path math` restored 2 dropped link rows (L527 leads
+index). Additive marks:
+
+- **strip_zero_entropy_closure (20.6, worth-a-node)**: 19.12 supplement
+  mark — root filed `L527/leads/positional_height_complexity_fence`
+  (candidate proof, tier 0): Corollary 3 kills the WHOLE
+  polynomial-height subexponential-complexity stratum of L527's supply
+  class, subsuming the KILL steps of W-star and the entire schedule
+  family (their construction/class-membership content stands). This
+  row's closure is NOT subsumed: it lives at exponential height (strip
+  margin), where Corollary 3 does not reach and the cap-law fence does
+  not apply (zero entropy). But the route's residual language must now
+  be read against the fence's EXACT residual — TIF* open exactly on
+  {DIV*∧H1 : liminf H*_w(p_w(K))/2^K > 0}, and on its
+  exponential-height POSITIVE-entropy part NO refinement of the
+  collision mechanism can ever fire (the cap law). The 20.7 entropy-axis
+  survey aims at that fenced residual with NON-collision mathematics.
+- **deficit_correlation_closure / kappa_H1 slope-floor hunt (20.6)**:
+  19.12 supplement mark — the fence PROVES the H1 slope floor exactly
+  19/10 on the single-zero eventually-strictly-increasing shape class
+  (slope_floor_probe.py, 22 checks, 5 mutations fired), measured plateau
+  1.9141 at the H1 ceiling c < 5/3; on that shape the sub-κ stratum of
+  DIV*∧H1 is EMPTY (κ = 1.7095 < 19/10) — κ-floor instruments do no
+  work there. The GEO datum (slope 2.50–4.46) now has a PROVED 19/10
+  companion floor: the open gap is general-shape floors and the
+  19/10-vs-measured-2.5+ discrepancy. WARNING carried on the fence page:
+  the window-distinctness premise (p(K) ≥ L(K)) was conjectured and
+  REFUTED by measurement — do not retry.
+- **sub_kappa_stratum_kill (root's, oriented state)**: TIF* discharged
+  on the sub-κ stratum WITHOUT H1 (carriers L260(T1) tier 2, L29(i)
+  tier 1; rotation join conditional on the escape-floor audit debt) —
+  never to re-propose; composes with the fence's floor into: the sub-κ
+  lane is closed both from below (kill) and from within H1 (emptiness on
+  the swept shape).
+- **tape_weld_dichotomy + pd_ladder_and_h1_reach (parent/root pens)**:
+  sharpened upstream (lift_freedom_and_band_sign, repair_checks;
+  family_certificate for the w-star schedule family) — oriented state.
+- **Gate note**: `tools reflint` RED inherited at merge — 11 dangling
+  `SHA256SUMS` wikilinks under
+  `math/g0_cycles/L573_.../aggregate_output/` (root-committed a35e4bdc,
+  byte-identical on the parent tip; extensionless targets the wiki
+  tooling cannot register). Root's estate, not this node's — flagged on
+  the radio, never hand-pruned here (generated link blocks).
