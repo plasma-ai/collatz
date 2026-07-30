@@ -1,0 +1,130 @@
+{
+  "anchor_hops": 68881,
+  "bounds": {
+    "largest_steps_to_one_seen": 150,
+    "max_steps_per_seed": 100000,
+    "orbit_seeds": "1..5000",
+    "order_k": "3..64",
+    "tame_W": 2,
+    "zero_run_bits": 64,
+    "zero_run_d": "1..1000000"
+  },
+  "controls": {
+    "first_unit_log_failure": {
+      "L": 2,
+      "d": 2,
+      "run": 3
+    },
+    "half_dlog_modulus_mutation_fired": true,
+    "half_dlog_modulus_witness": {
+      "d": 2,
+      "false_exponent": 3,
+      "g": 3,
+      "seed": 3,
+      "true_period": 2
+    },
+    "half_order_mutation_fired": true,
+    "half_order_witness": {
+      "claimed_mutant_order": 1,
+      "k": 3,
+      "residue": 3
+    },
+    "unit_log_failure_count": 111,
+    "unit_log_fit_mutation_fired": true
+  },
+  "distinct_observed_dlog_classes": 37,
+  "g_ge_3_hops": 18435,
+  "polylog_fit_diagnostic": {
+    "analytic_claim": false,
+    "benchmark": "run <= 2*ceil(log2(d+1))",
+    "failures": 0
+  },
+  "tame_small_representative_events": 14323,
+  "tame_source_hops": 67573,
+  "zero_run_dyadic_bin_maxima": {
+    "0": {
+      "d": 1,
+      "run": 1
+    },
+    "1": {
+      "d": 3,
+      "run": 4
+    },
+    "10": {
+      "d": 1875,
+      "run": 16
+    },
+    "11": {
+      "d": 3524,
+      "run": 16
+    },
+    "12": {
+      "d": 4147,
+      "run": 16
+    },
+    "13": {
+      "d": 10197,
+      "run": 17
+    },
+    "14": {
+      "d": 21852,
+      "run": 18
+    },
+    "15": {
+      "d": 43821,
+      "run": 18
+    },
+    "16": {
+      "d": 82947,
+      "run": 22
+    },
+    "17": {
+      "d": 220179,
+      "run": 21
+    },
+    "18": {
+      "d": 308414,
+      "run": 26
+    },
+    "19": {
+      "d": 572427,
+      "run": 22
+    },
+    "2": {
+      "d": 4,
+      "run": 6
+    },
+    "3": {
+      "d": 11,
+      "run": 7
+    },
+    "4": {
+      "d": 23,
+      "run": 9
+    },
+    "5": {
+      "d": 32,
+      "run": 9
+    },
+    "6": {
+      "d": 70,
+      "run": 9
+    },
+    "7": {
+      "d": 224,
+      "run": 11
+    },
+    "8": {
+      "d": 446,
+      "run": 13
+    },
+    "9": {
+      "d": 1017,
+      "run": 13
+    }
+  },
+  "zero_run_global_max": {
+    "d": 308414,
+    "run": 26
+  }
+}

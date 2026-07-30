@@ -35,7 +35,15 @@ mutations, exit 0 = green.
 
 ***
 
-**Status: open.** Where it points: the even-bank term of the
+**Status: open, ADOPTED by the owning front** (4.4 adoption pass:
+evidence re-run bare by the adopter, 8 legs OVERALL PASS with all
+eight mutations firing; graded against the door's obstruction ledger —
+the closure composes with the reset route's obstruction (iv) brick and
+does not touch it, and the kill(FD) identification cross-checks
+against L393(a)'s cell vocabulary as filed. Rank: first consumer of
+the reset-toll ceiling's reopening item 2; its surviving corner is
+CARRY-face terrain — the root's kill(FD) docket — so this front
+consumes it as a fence, not a pose). Where it points: the even-bank term of the
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
 ceiling]] — its **Reopening condition** item 2, the "lower bound on the even-bank
 product `P` beyond `P > 1`" that the ceiling names as the only Archimedean

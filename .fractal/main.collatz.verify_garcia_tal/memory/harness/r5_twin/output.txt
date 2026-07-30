@@ -1,0 +1,24 @@
+R5 TWIN CARRIER CHECK (exact integers)
+sign=-1; odd branch is (3n-1)/2
+boundary n=1: 1 (minus sign is the fixed point 1; plus sign maps 1 to 2)
+signed affine identity checks: 3900
+census rows (N,k,g):
+  (4, 16, 4)
+  (5, 32, 5)
+  (6, 64, 19)
+  (7, 128, 26)
+  (8, 256, 85)
+  (9, 512, 125)
+  (10, 1024, 270)
+  (11, 2048, 554)
+  (12, 4096, 786)
+  (13, 8192, 2361)
+  (14, 16384, 3461)
+  (15, 32768, 9819)
+  (16, 65536, 14868)
+  (17, 131072, 21760)
+  (18, 262144, 62970)
+symbolic minus-sign advantage: if T_-^N(n)>=n*k^(-1/20), then 3^q*n/2^N>=n*k^(-1/20) because the carry is subtracted
+therefore q>=11N/20 for N>=29 without the plus-case n<=k^(4/5) split; the same binomial tail gives g_-(k)<=2*k^(199/200)
+failure input: --sign 0 is rejected by argparse
+R5 TWIN VERDICT: the arithmetic sparsity theorem is sign-twin safe

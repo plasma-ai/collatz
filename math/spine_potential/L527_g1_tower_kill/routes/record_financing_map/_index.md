@@ -51,7 +51,8 @@ their cited rows' tiers, and every unproved entry is a gap.
    ([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
    hop identities — its dagger set and E1 are cycle statements).
 
-3. **GAP (narrowed to one induced hop) — the first-attainer financing law.**
+3. **HELD at tier 0 (adopted by the owning front; unminted — mint queued
+   behind the linear-forms import row) — the first-attainer financing law.**
    For every anchor, the clearance is financed exactly by the FIRST pd
    anchor after it, so the entry-2 demand is equivalent to
    `2δ_k + 3δ_{k+1} − 2(ρ_{k+1} − ρ_k) → ∞` over CONSECUTIVE pd anchors — a
@@ -70,13 +71,12 @@ their cited rows' tiers, and every unproved entry is a gap.
    294,285 terminal resets, four independent mutation controls firing
    (evidence/probe_cluster.py); the record-ledger face separately green on
    453,676 maximal stretches over all seeds below 10^5 with the 5↦4
-   mutation failing everywhere. OWNER: the adopting front — the outstanding
-   work is one fresh-context adversarial pass over the first-attainer
-   argument and its horizon convention, and the reconciliation against
-   [[g1_tower/L305_arrival_depth_atlas_ii/_index|L305]]'s consecutive-pd-TIME
-   ledger (a join, never a rename: the pd-time index set is strictly finer —
-   in the cross-check, 755,276 pd times against their anchor subset, 460,701
-   pd times not anchors).
+   mutation failing everywhere. OWNER: this front (custody transferred at
+   adoption — the verdict block below). The formerly outstanding work is
+   done: the fresh-context adversarial pass over the first-attainer
+   argument and its horizon convention, and the
+   [[g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] join (a join, never
+   a rename), both landed with the adoption verdict below.
 
 4. **HELD — the exact hop telescope** (
    [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U and LEMMA
@@ -143,8 +143,82 @@ computation, exact-tower S-unit stratum) is the one measure-class lane not
 killed by the almost-all/all gravestones; it organizes but does not gate
 entries 3–7.
 
-**What would sharpen this map.** The entry-3 adversarial pass and L305 join
-(cheapest, unlocks adoption); the entry-6 package filing (mechanical); an
-entry-7 candidate that names its non-schedule input and survives the
+## Entry-3 adoption verdict (the owning front's grade; custody transferred)
+
+**ADOPTED, with two stated repairs and one scope correction.** Entry 3's
+first-attainer financing law survived an independent fresh-context
+adversarial pass on this front's deck (a full re-derivation in this front's
+coordinates, then a second, detached pass that re-walked every step and
+re-ran every check from a clean destination; both non-author with respect to
+the map). Row citations read the repaired rows of the verify wave now on the
+ledger. Custody: entry 3 and this map page transfer to this front's pen at
+this filing.
+
+What holds, exactly: for every anchor `i`, with `M = max_{h>i} B_{ρ_h}`
+(attained — L527's kernel-held `d3_isGreatest` plus L577(A)'s anchor-only
+record), the first attainer `j` of `M` is precisely the first pd anchor
+after `i`, and
+
+    Q_i = max(0, 3d_j − 2(ρ_j − e_i))                    (first-attainer)
+    Q_i = max(0, Θ_i),  Θ_i = 2d_i + 3d_j − 2(ρ_j − ρ_i) (nearest-neighbour)
+    Σ_{h<s} Q_{i_h} = 5Σ_{h≤s} d_{i_h} − 3d_{i_0} − 2d_{i_s} − 2(ρ_{i_s} − ρ_{i_0})
+                                                          (record ledger)
+    3d_j − 2g_h = Q_i + 2(e_h − e_i)   (Q_i > 0)          (terminal spike)
+
+with the record-ledger identity holding on every positive sub-stretch (the
+"maximal stretch" phrasing is bookkeeping, not a hypothesis). Composed with
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](E),
+`Q_i → ∞ ⟺ Θ_i → ∞` along consecutive pd anchors, termwise — the TENDING
+form is preserved with no infinitely-often weakening.
+
+**Repair 1 (tie priority).** L577(C)'s carry/reset alternatives are NOT
+exclusive: at seed 27, anchor `r = 18`, both the reset term `3d' − 2g` and
+the carried term `Q_{r+1} − 2(d'+g)` equal `Q_r = 1`. The exact max
+recursion survives (it is the repaired L577(C) now on the ledger); any
+case-split gives reset tie priority.
+
+**Repair 2 (`Q > 0` on the unclipped forms).** The terminal-spike identity
+and the "reset attains iff the next anchor is pd" reading both require
+`Q_i > 0` (seed 3, anchor `r = 0`: next anchor pd while `Q_r = 0`, raw
+margin `−3`).
+
+**Scope correction (novelty honesty).** The record-ledger face is
+algebraically identical to L578(e)'s telescope
+`Σ(5δ_n − Q_n) = S_a − S_b`, and L578(e) already carries the
+canonical-next-pd-anchor witness clause. Entry 3's marginal content over
+the standing row: the unconditional all-anchor form with the max-clip, the
+both-directions identification "first attainer = first pd anchor after i",
+and the two repairs. Entry 3 reads as a SHARPENING of
+[[g1_tower/L578_clearance_financing_cap/_index|L578]](e), not as a new object.
+
+**The L305 join (a join, not a rename).** On the positive-clearance tail
+the last pd time before `ρ_j` is `ℓ_i = e_i − p_i` with `p_i = ⌈Q_i/5⌉`
+(L577(E)), and L305(b) at `(ℓ_i, ρ_j)` — strict-interior convention, part
+of L305's claim — reduces exactly to `3d_j = 2(ρ_j − e_i) + Q_i`; the
+compression is reversible there. At `Q_i = 0` clipping destroys the
+negative raw margin and L305 does not recover it without the source exit;
+consecutive pd times inside a cluster degenerate L305(b) to the definition
+of pd. L305 carries NO second bound; the join smuggles none.
+
+Machine face, re-run from clean state at the adopting pass (byte-identical
+outputs): 100,003 seeds — 2,381,300 anchor/hop checks, 4,287,291 L305
+pairs, 453,676 ledger stretches, 1,624,692 terminal localizations, zero
+failures, four mutation controls firing; an independent implementation
+over 10,003 seeds with five mutation controls firing, zero failures.
+
+**Entry 5 and entry 7 after this adoption.** Entry 5's forced-payment
+lower laws hold at their stated restricted scopes and are rewrites of
+standing accounts — partial credit, no door movement. Entry 7's upper-law
+slot is narrowed by the proved no-gos on the door's repaired clause 1, and
+further by the exit-price obstruction record filed on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+(the saturated-flat-family wall: no bar from clearance size alone, no
+counting over finitely many adaptive cosets).
+
+**What would sharpen this map.** The entry-6 package filing (mechanical);
+an entry-7 candidate that names its non-schedule input, survives the
 executable witness test recorded on
-[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]].
+[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]],
+and clears the saturated-flat-family wall (injections surviving after this
+iteration: a global anti-saturation theorem derived from H1, or the
+supply-side recurrence/density law the height column names).

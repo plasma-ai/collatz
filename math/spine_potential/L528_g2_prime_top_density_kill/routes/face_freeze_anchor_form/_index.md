@@ -219,11 +219,15 @@ is vacuous: a kill through the telescoped form needs average sampled depth
 above `5V/(5 − 2log_2 3)`, and the depth toll summed plus the slope runaway
 of (3) cap the average depth at that same constant; at `V = 0` the
 hypothesis `3d' ≤ 2g` contradicts slope runaway directly. Any attempt on
-this sub-problem must therefore inject a **non-pointwise** clearance budget,
+this sub-problem must therefore inject a **non-pointwise** clearance budget
+(prosecuted — the aggregate is ledger-visible; reopens only through the other
+lanes: see `aggregate_clearance_is_ledger_visible`),
 ~~a **lower** bound on the even-step bank beyond `P > 1`~~ (CLOSED — the
 docket movement below), a mantissa
-constraint from the cofactor lane, or a Diophantine finiteness on the
-unrolled hop equation (the g1 front's live S-unit candidate). This fence is
+constraint from the cofactor lane, a Diophantine finiteness on the
+unrolled hop equation (the g1 front's live S-unit candidate), or
+**word-arithmetic rigidity** (`repetition_length_rigidity` — the only lane
+that is currently elementary, effective, and unquarantined). This fence is
 machine-checked on the
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]
 lead's evidence.
@@ -243,13 +247,26 @@ carries no non-ledger content in either direction. The fence therefore
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]],
 tier 0, exact-integer evidence green.
 
-**The three that remain, with their obligation sharpened.** Injections 1
-(non-pointwise clearance budget), 3 (mantissa/cofactor — L428's lane) and 4
-(S-unit finiteness) stay live. Each now inherits a **named restrictive-sign
-consumer**: `reset_toll_ceiling` clause (f) with the bank retained,
-`A^3·3^{3O}·P^3 ≤ 2^{5τ+Q_r}·M^3`. What that changes is the bar — an
-injection must produce *growth* against that display, not merely a bound,
-because a bounded contribution is `O(1)` against companions linear in `τ`.
+**What remains, with the obligation sharpened.** Injection 1 (the
+non-pointwise clearance budget) was prosecuted: the exact aggregate on
+positive-clearance consecutive-pd chains is the filed depth/position
+telescope with the Archimedean and `+1` terms an exact coboundary
+(`aggregate_clearance_is_ledger_visible` on the leads ladder), so that lane
+reopens only through the others. Live lanes: injection 3 (mantissa/cofactor —
+L428's lane), injection 4 (S-unit finiteness), and **word-arithmetic
+rigidity** (`repetition_length_rigidity`) — the last elementary, effective
+and unquarantined; it already kills the low-complexity/high-repetition
+enemies (including the equality grammar this route's fence witness names)
+and its measured density wall empirically pinches the whole `g ≡ 1,
+d ∈ {1,2}` equality corner against the NT horn (conjecture posed, not
+proved; its constant `1/(L3−1)` is the reciprocal lane of L544(c)'s floor —
+per L544's own row, `1.7095` is that constant's four-decimal floor — reached
+without spending L544's rider-(e)-quarantined margins). Injections 3 and 4
+each keep their **named restrictive-sign consumer**: `reset_toll_ceiling`
+clause (f) with the bank retained,
+`A^3·3^{3O}·P^3 ≤ 2^{5τ+Q_r}·M^3`. The bar is unchanged — an injection must
+produce *growth* against that display, not merely a bound, because a bounded
+contribution is `O(1)` against companions linear in `τ`.
 
 **The residual corner is a chartered cell of the DIV-face program.**
 Injection 2's entire residue is the corner `Σ_j 1/x_{r_j} = ∞` under NT —

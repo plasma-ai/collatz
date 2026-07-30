@@ -1,0 +1,2 @@
+AssertionError: depth 0: the two proposed lifts do not split parity; prefix=(), residue=0, bits=[0, 0]
+negative-control exit status: 1

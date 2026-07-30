@@ -1,0 +1,42 @@
+{
+  "controls": [
+    {
+      "canonical": {
+        "minimum": 5130111581206483321944110452938511917,
+        "offset": 108286
+      },
+      "failing_input": "rung 9, sign +1, anchor a0 replaced by a0+1",
+      "mutated": {
+        "canonical_witness_congruence": false,
+        "minimum": 38670678345764250768615151470437896385,
+        "offset": 13929
+      },
+      "name": "anchor_plus_one"
+    },
+    {
+      "failing_input": "rung (27,17), sign -1, length 5 shortened to 4",
+      "length_4": {
+        "minimum": 319433,
+        "offset": 0
+      },
+      "length_5": {
+        "minimum": 33363,
+        "offset": 4
+      },
+      "name": "short_window_last_offset"
+    },
+    {
+      "failing_input": "rung (19,12), plus anchor replaced by minus anchor",
+      "minus": {
+        "minimum": 11,
+        "offset": 820
+      },
+      "name": "sign_flip",
+      "plus": {
+        "minimum": 1,
+        "offset": 370
+      }
+    }
+  ],
+  "result": "PASS"
+}
