@@ -227,3 +227,91 @@ updated: 2026-07-29T23:05:30Z
       { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
         git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
           | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+
+## 20.4
+
+- **Model stamp:** claude-fable-5 (Fable 5), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T00:38:16Z
+- **Central product:** the Lot 4 (L563) verdict-bearing sections of
+  `REPORT.md` on this node's seed, verdict `refuted-as-stated`, plus the
+  preserved harness `harness/lot4_l563/` (five verifier legs + frozen
+  author baseline rerun).
+- **Verdict:** SURVIVED — not refuted by this pass.
+- **Reason:** Contract check (a)–(e) passes clause by clause: the six
+  mandated Lot 4 sections; a 16-item checklist covering all canonical
+  modes and named patterns with not-applicable filed as verdicts (fails
+  filed on items 7, 10, 11, 12, 13, 16); three weakest steps re-derived;
+  the strongest attack exhibited with counts; (e) evaluated at filing
+  time against parent committed ledger bytes and re-verified at audit
+  time (parent still `dc7eab8c`, L563 row proved, tier 0,
+  `depends_on: []`, live row text matching the frozen card; the
+  card/NODE normalized SHA-256 `9b8c8d4e...` reproduced by my fresh
+  scope-leg rerun); exactly one Lot 4 verdict word, spelled in full
+  (four verdict lines total in the report, one per lot). All
+  verdict-bearing findings reproduced in this audit from a FRESH
+  `git archive` extraction of the pin into `tmp/audit/artifact/` (all
+  nine SHA-256 hashes identical to the execute record) with a FRESH
+  audit venv (CPython 3.13.12): transfer_attack → 65,532 signed binary /
+  671,844 signed wide / 512 large cases, 19,589,385 exact assertions,
+  the c=-1, w=(1) counterexample printed (A=1, c_w=-1, r_w=x_end=1,
+  Q_w=-2 against clause (b)'s `>= 0` telescope of value 0; clause (c)'s
+  signless peel returns letter 2 where the word ends in 1), all four
+  mutation controls fired; departure_attack → exact cylinder law k=1..7,
+  mod-2^26 whole counts (16777216, 4194304, 4194304, 4194304) with the
+  odd-part refinement (h mod 8 in {1,3}) halving every cell, 205 exact
+  assertions, mutations fired; tail_attack → 2,097,150 binary + 335,922
+  wide words, 1950+711 tail inequalities, 32,152,781 assertions;
+  gibbs_attack → Z <= 95813618942951394824975/95814755007508361773056
+  < 1 by four integer-power enclosures plus the sharpness witness
+  H/A > 0.35919 at denominator 2^18, 33 assertions; scope_attack → 46
+  assertions, all three textual findings printed; author evidence
+  main.py → exit 0, 1,443,765 exact assertions, sign coverage confirmed
+  as follower-only ("240 signed cases"; SI/EP plus-side), and the
+  author output itself prints the overreach "the stratum cannot be
+  refined even one bit further". Both verdict-bearing findings ALSO
+  re-derived by hand at this seat, independent of any harness: (1) the
+  telescope identity c_w + 2^A - 3^tau = sum_i 3^(tau-i)(2^(a_i)-2)
+  2^(A_{i-1}) verified algebraically to hold exactly at c=+1 via
+  3 c_w = 3^tau + S1 - 2^A and to fail at c=-1 on w=(1) (Q_w = -2,
+  telescope 0); the frozen `_proof.md` asserts it "visibly >= 0" with
+  no sign restriction one section after explicitly handling the mirror
+  in (a), and the frozen card's own prose says "map: M_{3,c}, both
+  signs" (desc), "No clause is sign-blind", and "Every clause of the
+  statement carries a complete proof"; (2) for fixed k the valuation
+  weights 4:2:1 over v = 3k-2, 3k-1, 3k split to the 4:1:1:1 class law
+  by h mod 4, and retaining h mod 8 in {1,3} halves each of L/X/x/S
+  cells while leaving k independent — a proper measure-1/2 2-adic
+  refinement preserving the whole law, falsifying the statement's
+  universal sentence "the law survives no refinement of the stratum",
+  which the frozen card supports only by two mod-32 instances. The
+  j-range defect confirmed from the card: `P(k >= j) = 4 * 2^(-3j)`
+  carries no j inventory and is false at j = 0 (reads 4 where the left
+  side is 1). No report-killer found: no claimed-but-unexhibited attack
+  (every count reproduced); no pass-regardless leg (each leg names its
+  failing inputs in `harness/lot4_l563/README.md` and its mutation
+  controls fired in MY reruns; the two central findings hold by hand
+  arithmetic with no harness in between). Verdict-word adjudication:
+  `refuted-as-stated` is warranted — the pinned statement scopes (b)
+  and (c) over the signed setting where both are false as printed, and
+  independently of any sign-scope reading, clause (e)'s universal
+  no-refinement consequence is a false claim surface inside the pinned
+  statement (named checklist modes: finite verification beyond
+  base-case coverage; infinite-family uniformity from finitely many
+  instances) with the j-inventory unstated; the report honestly scopes
+  the survivors (clause (a) both signs, (d), (f), the plus-side content
+  of (b), (c), (g), and (e)'s corrected core at j >= 1) and names the
+  short repairs for the commissioner's grading. No out-of-fence writes:
+  `git status` shows only this node's seed tree.
+- **Label corrections:** none needed — the report's labels match its
+  evidence; `memory/state.md` records lot 4 filed / lot 5 next; the
+  independence section carries the Lot 4 continuation with the four
+  isolation results and the empty inbox log (0 total, no UUIDs).
+- **Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-input hash: no tracked corpus diff, and every untracked file
+  sits under the excluded node tree — the corpus surface is untouched).
+  Exact command run:
+
+      export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1" && cd "$(git rev-parse --show-toplevel)" &&
+      { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}";
+        git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool1/.fractal/main.collatz.g2p.verify_g2p_pool1/memory" ":(exclude)${NODE_DIR%/*}" \
+          | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin

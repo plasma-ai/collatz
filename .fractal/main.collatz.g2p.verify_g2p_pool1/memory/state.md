@@ -32,9 +32,15 @@ updated: 2026-07-29T22:26:59Z
   reproduced by residue-first and class-side legs at `harness/lot3_l564/`.
   The proof's separate false \(3^{19}>5\cdot10^9\) line and its \(3^{21}\)
   repair are also filed.
-- **Lot 4 (L563): next.** Audit the seven-clause mirror-calculus package before
-  the final windowed-table pass.
-- **Lot 5 (windowed table):** independent 18-point recomputation per the
+- **Lot 4 (L563): filed.** The signed-mirror scope is false as written:
+  \(c=-1,w=(1)\) gives \(Q=-2\), contradicting clause (b)'s nonnegative
+  plus-side telescope, and clause (c)'s signless peel returns the wrong
+  letter.  Separately, the proper odd-part refinement
+  \(h\bmod8\in\{1,3\}\) halves every departure cylinder and preserves the
+  kernel, refuting the no-refinement consequence.  Exact forward, tail,
+  cylinder, algebraic-Gibbs, and scope legs are preserved at
+  `harness/lot4_l563/`.
+- **Lot 5 (windowed table): next.** Independent 18-point recomputation per the
   L568 window conventions + `doors/windowed_table_pass` spec;
   machine-readable table + generator + disjoint reproduction leg; final iteration
   also assembles the report, radios the per-lot verdict summary to the

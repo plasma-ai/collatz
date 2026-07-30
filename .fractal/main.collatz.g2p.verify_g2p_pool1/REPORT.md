@@ -35,6 +35,15 @@
   (`_index.md`, `main.py`, `util/census.py`, `util/spotcheck.py`, and both
   generated census tables).  The organizing `leads/_index.md` was read only to
   confirm that the three leads are outside the frozen claim.
+- **Frozen L563 paths read:**
+  `math/wall/wallk/L563_mirror_calculus_package/_index.md`,
+  `math/wall/wallk/L563_mirror_calculus_package/_proof.md`, and the complete
+  claim-level code tree
+  `math/wall/wallk/L563_mirror_calculus_package/evidence/`
+  (`_index.md`, `main.py`, `util/mirror_core.py`,
+  `util/gibbs_certificate.py`).  The organizing `leads/_index.md` and its two
+  lead cards were read only to confirm that SBC and the departure-chain naming
+  remain outside the frozen claim.
 
 All claim and dependency bytes were obtained by `git archive` from the pin.
 No `math/` working-tree copy was used.
@@ -90,6 +99,18 @@ tree.  The normalized card and seeded Lot 3 statement had identical SHA-256
 Execution-opening and filing-time subscription listings were both `[]`;
 inbox metadata was likewise `[]` (zero total), so there are no UUIDs to log and
 the inbox seal remains intact.
+
+The Lot 4 continuation repeated the same four checks from printed output.
+At PREPARE the worktree was committed-clean with no `MERGE_HEAD` and no merge
+commit; the merge-base again printed
+`f372071c8d662b6387106d16d5453362d52dcf81`.  The pin resolved, and the
+five-lot archive inventory remained 114 entries.  EXECUTE then made a fresh
+nine-file L563-only extraction from that pin and recorded every SHA-256; the
+normalized frozen card and seeded Lot 4 statement had identical SHA-256
+`9b8c8d4eb529ec42f4bc6f94f3be2ddac04f023b4a50a3bba35ccb5e12378c8d`.
+PREPARE and EXECUTE subscription listings were both `[]`; inbox metadata was
+also `[]` (zero total), so the inbox UUID log remains empty and no message body
+was opened.
 
 ## Lot 1 (L581) — restatement
 
@@ -707,6 +728,233 @@ exhibit the same boundary failure.  A separate false inequality
 minimal statement repair is to start clause (5) at \(\tau=2\) and to qualify
 the stem-threshold consequence by the intended \(Y>2\) range.
 
+## Lot 4 (L563) — restatement
+
+For a Syracuse exponent word \(w=(a_1,\ldots,a_\tau)\), the signed carry is
+\[
+ c_w=c\sum_{i=1}^{\tau}3^{\tau-i}2^{A_{i-1}},
+ \qquad
+ \Phi_w(x)=\frac{3^\tau x+c_w}{2^A},
+ \qquad c\in\{+1,-1\}.
+\]
+Clause (a) gives the unique least positive follower class modulo
+\(2^{A+1}\), for both signs.  Clause (b) shifts the transfer by one and defines
+\(Q_w=c_w+2^A-3^\tau\), asserting a nonnegative carry telescope, an exact
+two-logarithm slack identity, and a prefix-subcritical slack window.  Clause
+(c) reads the same transfer modulo \(3^\tau\): the endpoint class
+\(\gamma_w=c_w2^{-A}\) should recover a binary word by peeling its last
+letter, with an excess-pattern repair on wider alphabets.  Clauses (d) and (g)
+turn that injection and the slack window into binary and fixed-excess tail
+bounds.
+
+Clause (e) parameterizes entries \(x\equiv3\pmod8\) by
+\(e=v_2(x+5)\) and \(k=\lfloor(e-1)/3\rfloor\).  Under exact 2-adic
+uniformity it asserts the tail \(P(k\ge j)=4\,2^{-3j}\), the fixed-\(k\)
+class law \((4/7,1/7,1/7,1/7)\), and the stronger consequence that this law
+survives no refinement of the entry stratum.  Clause (f) is an infinite-block
+Gibbs bound: on the stated \(G,D_1(a),D_2(a)\) alphabet, nonnegative mean drift
+implies \(H/\bar A\le449/1250\), with multiplier
+\(\lambda=1997017/500000\).  SBC is explicitly absent and remains a lead.
+
+The map convention is \(M_{3,c}\), odd Syracuse block form, with words in
+orbit order.  The card describes \(c=+1\) as the filed side and \(c=-1\) as
+its signed mirror; it does not locally restrict clauses (b) or (c) to the plus
+side.
+
+## Lot 4 (L563) — checklist
+
+1. **“Almost all” upgraded to “all”: not applicable.**  Clause (e) is an
+   exact conditional Haar-law assertion, not an almost-everywhere orbit claim.
+2. **Induction presupposing termination: passes.**  Clause (a)'s induction is
+   over a fixed finite word, and no Collatz stopping time is assumed.
+3. **Probabilistic or averaging heuristic as proof: passes for the core
+   laws.**  The departure probabilities are exact cylinder measures, and the
+   entropy bound follows from a Gibbs variational inequality with an exact
+   certificate.  The no-refinement consequence fails logically, not because a
+   heuristic was substituted.
+4. **Circular use of a Collatz-equivalent assertion: passes.**  No convergence,
+   cycle, or divergence kill is imported.
+5. **Exceptional sets dropped from density arguments: not applicable.**  The
+   only probability law states its uniform-stratum conditioning.  Its false
+   irreducibility consequence is treated separately.
+6. **2-adic conjugacy misuse: not applicable as that named mode.**  No
+   shift-to-integers conjugacy is invoked.  There is nevertheless a fatal
+   signed-mirror transport error: plus-side formulae are copied to \(c=-1\)
+   without their required sign-sensitive relabeling.
+7. **Finite verification used beyond base-case coverage: fails.**  Four
+   modulo-32 rows show that four particular refinements fail; they cannot prove
+   the universal sentence that *no* refinement preserves the law.  The
+   verifier's proper measurable refinement preserves every cylinder law.
+8. **Relaxed/averaged convergence substituted for the orbit: not
+   applicable.**  No relaxed dynamical convergence occurs.
+9. **Model-class transport instead of entailment: not applicable.**  No
+   axiom-system extension or model class is classified.
+10. **Infinite-family uniformity from finitely many instances: fails.**  The
+    claim and evidence prose infer a statement about all refinements from the
+    four residue classes modulo 32.  The inference is false, not merely
+    unproved.
+11. **Consequence sentences are claim surfaces: fails.**  “No clause is
+    sign-blind” is contradicted by the plus-only \(Q\)-telescope and peel.
+    “The law survives no refinement” is contradicted by the odd-part-tail-bit
+    refinement below.  Both are claim-bearing consequences.
+12. **Sequence quantifiers carry inventory bounds: fails.**  The displayed
+    \(P(k\ge j)\) formula does not state \(j\in\mathbb Z_{\ge1}\).  At
+    \(j=0\) it reads \(P(k\ge0)=4\), impossible for a probability.  The proof
+    calculation is valid for integer \(j\ge1\).
+13. **Reproducibility notes are claims: fails.**  The evidence documentation
+    says the kernel fails on every refinement and that all clauses are
+    covered, while `section_nk` tests only the four modulo-32 rows and the SI/EP
+    routines use the default \(c=+1\).  The full rerun faithfully reproduces
+    1,443,765 assertions but never enters the false signed branches or the
+    preserving refinement.
+14. **Verdict words spelled in full: passes for this report.**  Exactly one
+    required full verdict word appears in the Lot 4 verdict section.
+15. **Certified-bracket functions fail loudly: passes.**  The rational Gibbs
+    routine returns no certificate when its enclosure exceeds one, and the
+    exact target is independently certified by an algebraic route.  No
+    cap-exhaustion artifact or period window occurs.
+16. **Harness leg with no failing input: fails for the frozen legs, passes for
+    the verifier legs.**  Frozen SI/EP cannot fail on a minus-side input they
+    never generate, and frozen NK cannot detect a preserving refinement it
+    never constructs.  The five verifier legs name and execute their failing
+    inputs and mutations.
+
+## Lot 4 (L563) — weakest steps
+
+1. **Signed SI/EP transport (refuted).**  The shifted identity
+   \[
+   2^A(x_{\rm end}+1)=3^\tau(r_w+1)+Q_w,\qquad
+   Q_w=c_w+2^A-3^\tau
+   \]
+   is sign-valid as an identity.  The next step is not: the nonnegative
+   telescope
+   \[
+   Q_w=\sum_i3^{\tau-i}(2^{a_i}-2)2^{A_{i-1}}
+   \]
+   is the \(c=+1\) expansion only.  Likewise, splitting the signed carry at
+   the last letter gives
+   \[
+   2^{a_\tau}\gamma_w\equiv c\pmod3,\qquad
+   \gamma_{w''}\equiv\frac{2^{a_\tau}\gamma_w-c}{3}
+      \pmod {3^{\tau-1}},
+   \]
+   not the displayed plus-only numerator.  The independent forward leg
+   verified these corrected relations on 737,376 signed finite cases plus 512
+   deterministic large cases.
+
+2. **Departure irreducibility (core survived; consequence refuted).**  Put
+   \(n=(x+5)/8=2^v h\), \(h\) odd.  For fixed \(k\), the valuations
+   \(v=3k-2,3k-1,3k\) have weights \(4:2:1\); the middle cell splits by
+   \(h\bmod4\), giving class weights \(4:1:1:1\).  This proves the core
+   kernel for \(j\ge1\).  Now retain exactly
+   \(h\bmod8\in\{1,3\}\).  In L and S this selects half the odd parts; in X
+   it selects residue 1 rather than 1/5, and in x residue 3 rather than 3/7.
+   Thus it halves every \((k,\text{class})\) cylinder.  It is a proper
+   2-adic measurable refinement of measure \(1/2\) and preserves every tail
+   and class law, disproving the universal consequence.
+
+3. **Infinite Gibbs alphabet (survived).**  With
+   \(s=\theta+\lambda\) and \(t=2^{-s}\), the partition sum reduces exactly to
+   \[
+   Z=3^{2\lambda}2^{-3s}
+     +\frac{3^\lambda2^{-2s}+3^{2\lambda}2^{-4s}}{1-t}.
+   \]
+   Four dyadic upper enclosures, each checked by a single integer-power
+   comparison, give
+   \[
+   Z\le
+   \frac{95813618942951394824975}
+        {95814755007508361773056}<1.
+   \]
+   An explicit rational distribution with denominator \(2^{18}\) has
+   \(3^{471190}\ge2^{746818}\) and certified
+   \(H/\bar A\ge134125016759/373409000000>0.35919\), so the filed
+   \(0.3592\) bound is both independently supported and genuinely tight at the
+   fourth decimal place.
+
+## Lot 4 (L563) — strongest attack
+
+The smallest mirror word already refutes two statement clauses.  Take
+\[
+c=-1,\qquad w=(1),\qquad \tau=A=1.
+\]
+Then \(c_w=-1\), the follower congruence modulo \(4\) gives \(r_w=1\), and
+the endpoint is \(x_{\rm end}=(3-1)/2=1\).  Therefore
+\[
+Q_w=-1+2-3=-2.
+\]
+Clause (b) nevertheless asserts both \(Q_w\ge0\) and equality with its
+displayed telescope, whose value here is
+\((2^1-2)=0\).  These are exact contradictory integers.
+
+The same input refutes clause (c)'s displayed peel.  It has
+\[
+\gamma_w=c_w2^{-A}\equiv(-1)\cdot2^{-1}\equiv1\pmod3.
+\]
+The frozen rule therefore selects \(a_\tau=2\), while the actual word has
+\(a_\tau=1\).  It also states the smallest wider collision as the residue 2;
+on the mirror the two values are both residue 1.  Replacing \(1\) by \(c\) in
+the congruence and numerator repairs the reconstruction.
+
+This is not a convention dispute.  The statement opens on \(M_{3,c}\), says
+that \(c=-1\) changes the carry's sign, and closes by naming the signed mirror;
+only clause (a) says “Both signs” locally, but no intervening text restricts
+(b) or (c) to \(c=+1\).  The card's standing prose goes further: “No clause is
+sign-blind” and “Every clause ... [has] a complete proof.”  The frozen author
+driver checks both signs only in `section_follower`; `section_si` and
+`section_ep` call their helpers with the default sign \(+1\).  The independent
+leg instead solved the follower and simulated forward for 65,532 signed binary
+cases, 671,844 signed wide cases, and 512 large signed cases, reproducing the
+counterexample and the sign-corrected formulas.
+
+An independent second attack refuted clause (e)'s no-refinement consequence:
+the odd-part refinement above preserved the full law exactly.  The
+mod-\(2^{26}\) cylinder counts at \(k=1\) were
+\((16777216,4194304,4194304,4194304)\), and the refinement halved each entry.
+Thus the verdict does not depend on how narrowly one reads the mirror footer.
+
+The remaining mathematics was still attacked.  The plus-side tail leg checked
+2,097,150 binary and 335,922 wide words, including 2,661 tail inequalities;
+the algebraic Gibbs leg survived; clause (a) survived both signs; and the
+departure core survived after adding \(j\ge1\).  The break is localized to the
+as-stated signed formulae, the universal refinement consequence, and the
+unstated \(j\)-inventory.
+
+## Lot 4 (L563) — dependency check
+
+At filing time,
+`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` read the parent branch at
+commit `dc7eab8c759a9aad567565a1301e03056373abae`.  The live L563 row exists
+with status `proved`, tier 0, and no stale mark.  Its statement is
+whitespace-normalized equal to the frozen card and the seeded statement; the
+card/NODE normalized SHA-256 is
+`9b8c8d4eb529ec42f4bc6f94f3be2ddac04f023b4a50a3bba35ccb5e12378c8d`.
+
+L563 has `depends_on: []`, and the proof consumes no other claim as a premise.
+The mentions of L545/L564 in standing prose are comparisons to neighbours, not
+steps used in the proof; the source-registry label is provenance.  Contract
+part (e) therefore passes without batch ordering or dual reading.  L563's own
+tier-0 row is the object under audit, not an imported premise.
+
+## Lot 4 (L563) — verdict
+
+**refuted-as-stated.**  On the signed mirror \(c=-1\), the one-letter word
+\((1)\) gives \(Q_w=-2\), while clause (b) asserts that the same integer is a
+nonnegative telescope equal to zero; clause (c)'s displayed peel returns the
+wrong letter on the same input.  Independently, a proper 2-adic measurable
+refinement that keeps normalized odd part \(1\) or \(3\bmod8\) halves every
+\((k,\mathrm{class})\) cylinder and preserves the departure kernel, refuting
+the sentence that no refinement does so.  The departure formula also needs the
+unstated range \(j\ge1\).
+
+The surviving repair is substantive but short: restrict the SI/tail
+development to \(c=+1\) or replace every sign-sensitive telescope/peel by its
+correct signed form; weaken the irreducibility sentence to the displayed
+modulo-32 refinements (or state a precisely delimited refinement class); and
+quantify \(j\in\mathbb Z_{\ge1}\).  Clauses (a), (d), (f), the plus-side
+content of (b),(c),(g), and the corrected core of (e) survived the independent
+attacks.
+
 ## Harness index
 
 Bootstrap (from the worktree root):
@@ -910,3 +1158,72 @@ structurally disjoint from the author's word-side carry DFS, every mutation
 control, the exact-arithmetic discipline, and the same bounded commands.
 `harness/lot3_l564/runtime.txt` records the executed CPython version, empty
 third-party dependency set, and measured bounds.
+
+Lot 4 bootstrap and filing-time ledger input (from the worktree root):
+
+```sh
+NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+PIN=f372071c8d662b6387106d16d5453362d52dcf81
+ART="$NODE/tmp/artifact_l563_20.4_fresh"
+rm -rf "$ART"
+mkdir -p "$ART"
+git archive "$PIN" math/wall/wallk/L563_mirror_calculus_package \
+  | tar -x -C "$ART"
+python3 -m venv "$NODE/tmp/venv_l563_20.4"
+PY="$NODE/tmp/venv_l563_20.4/bin/python"
+CLAIM="$ART/math/wall/wallk/L563_mirror_calculus_package"
+git show main.collatz.g2p:math/lemmas.md \
+  > "$NODE/tmp/execute/live_lemmas_parent_l563.md"
+```
+
+- `harness/lot4_l563/transfer_attack.py` — the structurally disjoint
+  follower/sign leg:
+
+  ```sh
+  "$PY" "$NODE/harness/lot4_l563/transfer_attack.py" \
+    --binary-depth 14 --wide-depth 7 --max-letter 6 --large-cases 256
+  ```
+
+- `harness/lot4_l563/tail_attack.py`:
+
+  ```sh
+  nice -n 5 "$PY" "$NODE/harness/lot4_l563/tail_attack.py" \
+    --binary-depth 20 --wide-depth 7 --max-letter 6
+  ```
+
+- `harness/lot4_l563/departure_attack.py` — the disjoint exact-cylinder
+  reproduction:
+
+  ```sh
+  "$PY" "$NODE/harness/lot4_l563/departure_attack.py" \
+    --bits 26 --max-run 7 --measure-cutoff 64
+  ```
+
+- `harness/lot4_l563/gibbs_attack.py` — the disjoint algebraic-enclosure
+  certificate:
+
+  ```sh
+  nice -n 5 "$PY" "$NODE/harness/lot4_l563/gibbs_attack.py"
+  ```
+
+- Frozen author baseline and `harness/lot4_l563/scope_attack.py`:
+
+  ```sh
+  ( cd "$CLAIM/evidence" && "$OLDPWD/$PY" main.py ) \
+    > "$NODE/tmp/execute/author_l563_full_rerun.out"
+  "$PY" "$NODE/harness/lot4_l563/scope_attack.py" \
+    --card "$CLAIM/_index.md" --proof "$CLAIM/_proof.md" \
+    --evidence-card "$CLAIM/evidence/_index.md" \
+    --main "$CLAIM/evidence/main.py" \
+    --core "$CLAIM/evidence/util/mirror_core.py" \
+    --gibbs "$CLAIM/evidence/util/gibbs_certificate.py" \
+    --sbc-lead "$CLAIM/leads/sbc_criterion_reconstruction/_index.md" \
+    --node "$NODE/NODE.md" \
+    --author-output "$NODE/tmp/execute/author_l563_full_rerun.out" \
+    --ledger "$NODE/tmp/execute/live_lemmas_parent_l563.md"
+  ```
+
+`harness/lot4_l563/README.md` records the three disjoint primitive pairs,
+exact-arithmetic discipline, every failing input, and the same commands.
+`harness/lot4_l563/runtime.txt` records CPython 3.13.12, the empty
+third-party set, exact bounds, assertion counts, and measured runtimes.
