@@ -6,7 +6,7 @@ desc: |
   targets ranked for the next pose, staged promotion candidates,
   and the unread-at-primary citations.
 created: 2026-07-30T04:38:37Z
-updated: 2026-07-30T04:38:37Z
+updated: 2026-07-30T06:55:00Z
 ---
 
 # steer
@@ -14,77 +14,95 @@ updated: 2026-07-30T04:38:37Z
 ## Where the thread's product lives
 
 The door is
-`math/models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/`,
-authored 34.1 and flagged to the parent (the seed named it but the corpus
-lacked it), status open with bar (a)/(b) verbatim from NODE.md. The lead —
-the first pass at bar (a), tier 0, evidence green (27 checks, ~2.3 s, runs
-inside the node gate battery) — is
-`math/models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/`.
-Its slug is `minimal_gap_object`, NOT `minimal_programmable_extension`,
-because `tools reflint` refuses duplicate ladder slugs across one claim's
-ladder, so the lead could not share the door's name. L19's roadmap carries
-the pointer item; the leads/ and doors/ index descs are updated to name both
-entries.
+`math/models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/`
+(status open — never walled by this node); the lead carrying the whole
+product is
+`math/models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/`
+(slug differs from the door's because reflint refuses duplicate ladder slugs).
+As of 34.2 the lead carries: the axis card, the priced bridge (clause 4 now
+names this lane's coordinate of the one-bit steer), the compiler probe with
+the exact-floor paragraph (min modulus = 6·b(P), coupled-form quantifier),
+Fence 1/1' (single completion), Fence 2 (open band), and Fence 3 CLOSED (the
+mod-Q invariant: sharing is exactly bisimulation reduction, no DEC exception)
+with the grade-boundary paragraph (bound false at orbit-only correctness,
+6-configuration witness at m = 6 vs 6b(P) = 12). Evidence: 45 checks full
+(~2 min) / 39 quick, `main.py` + `util/` five modules, all exit 0.
 
-## Iteration verdicts (34.1)
+## Iteration verdicts
 
-- Iteration 1 grade: WON — plan done-conditions (a)-(d) all met; survey +
-  posed object + first probe landed in one iteration as commissioned.
-- REVIEW audit verdict: SURVIVED (central claim Fence 1', independent
-  13,104-tuple re-implementation, 0 disagreements; two-family lemma and
-  M_x stabilization re-derived by hand). See `audits.md`.
-- Chain integrity: all three records stamped 34.1, CONVERGE (opus-5) and
-  RESOLVE (fable-5) stamps match pins. ATTACK has no recorded model column
-  (attribution gap, noted — canon_friction already carries this ask).
-- CONVERGE materially strengthened the attack: the 2-power fence generalized
-  to every prime power with an exact criterion (N1/N1'), the modulus axis
-  open-band structure (N2), the state-sharing bisimulation bound (N3);
-  C5's +1-intercept interpretation refuted and repaired (labelling artifact —
-  structural claim rides the multiplicative compiler's b_r = 0).
+- 34.1: WON (survey + posed object + first probe). Audit SURVIVED
+  (13,104-tuple independent re-implementation of Fence 1').
+- 34.2: WON — plan outcome (B): Fence 3's DEC-edge gap CLOSED at candidate
+  proof (the mod-Q invariant), plus the exact floor 6·b(P) (bounds meet,
+  candidate proof; exhaustive for q ≤ 3) and the grade-boundary disproof
+  (N4: the bound is FALSE at orbit-only grade — hypothesis sharp). Audit
+  SURVIVED (this node's own 2.5M-system refutation sweep, zero
+  counterexamples; hand walk of every proof step; N4 witness hand-verified).
+  RESOLVE's F1 routing correction adjudicated correct: N4 settles the
+  orbit-grade SHARING bound, NOT the orbit-grade single-completion question.
+- The restored bar (a) reading after 34.2: inside the fixed step-exact
+  offset discipline the below side is now exact at tier 0 (Fence 1' + Fence
+  2 + Fence 3 closed + exact floor). The door stays open because the
+  boundary OUTSIDE the discipline (other encodings, orbit grade, other
+  geometries) is not settled and nothing beats Kaščák's 396.
 
 ## Open targets, ranked for the next pose
 
-1. **The DEC-edge sharing case** (Fence 3's named gap; the one open sub-396
-   route inside the offset discipline). RESOLVE sharpened it, recorded in
-   `tmp/resolve/RESOLUTION.md` ("Opened, not closed"): the label-arithmetic
-   escape shape EXISTS (shared DECJZ pair, delta_0 = km with A_i not dividing
-   k, zero-chains ending in shared HALT), but must survive the encoding
-   injectivity cascade Q(A^xB^y − A^{x'}B^{y'}) = km (Pillai-type). Entry
-   point: exhibit a machine + labels realizing the escape with exact
-   injectivity (kills 6q-optimality) OR prove the cascade forces A_i | k
-   (closes Fence 3 clean).
-2. **The reachability-restricted gap** (Fence 1's fifth reopening condition):
-   whether a simulation correct only on the forward orbit of a designated
-   start can enter a single completion. What ISLAND-23 should attack next.
-3. **GCF(3) reachability** — the least small-modulus decidability target that
-   avoids the instance (every even modulus is blocked by the instance).
-4. **The 65-state threshold**: 6q < 396 iff q <= 65; needs the compatibility
-   audit of a small universal deterministic 2-counter machine (the cited
-   278-state construction is unread at primary — see below).
+1. **min{b(P) : P universal}** — the number the exact floor asks for; a
+   survey against the small-universal-counter-machine literature (Korec,
+   Neary–Woods, Kaščák's own counts) with the compatibility qualifier
+   checked (instruction set + halting convention vs INC/DECJZ/HALT). The
+   65-CLASS threshold: this route beats 396 iff that minimum ≤ 65.
+2. **The orbit-grade single-completion question** (Fence 1's named gap, the
+   surviving half of old target (2) after F1's split): can a simulation
+   required correct only on the forward orbit enter a single completion /
+   prime-power modulus? The N4 witness uses modulus 6 = 2·3 — two primes —
+   so this is genuinely open, and it is the sharpest remaining fence gap.
+3. **GCF(3) reachability** — unchanged from 34.1.
+4. **Nonseparable / phase-varying / microcoded encodings** — the axes the
+   discipline fixes; untouched.
+5. **Universal-machine compression at orbit grade** — whether a UNIVERSAL
+   machine admits the N4-style compression and by how much (the witness is
+   a two-state toy).
 
 ## Staged promotion candidates (flag, never fire — leaf never spawns)
 
-- Fence 1/1' (single-completion fence + exact criterion) — candidate theorem,
-  the thread's lead finding; mature for a fresh-context verify pass if the
-  chartroom prices one. Totality gap on its face is part of the statement.
-- The compiler theorem (modulus 6Q) — candidate proof, evidence green,
-  adversarially exercised on five untuned machines.
-- Held back: Fence 3 (named DEC gap still open — not mature until the gap is
-  settled either way); N2(iii) is a survey fact, not promotable.
+- **C4, the mod-Q invariant** (Fence 3 closure) — candidate proof, the 34.2
+  lead finding; survived CONVERGE adversarial pass, RESOLVE full-depth walk
+  + re-runs, and REVIEW's independent 2.5M-system refutation sweep. Mature
+  for a fresh-context verify pass; with Fence 1' it is the below-side
+  package a mint would be cut from.
+- **The exact floor 6·b(P)** (N2) — candidate proof conditional on the
+  lead's compiler-probe candidate theorem; exhaustive at q ≤ 3. Mature.
+- **Fence 1/1'** (34.1) — unchanged, still mature.
+- **N4 grade-boundary disproof** — self-contained witness, hand-verifiable
+  in minutes; promotable as the scope-sharpness companion to C4.
+- Held back: nothing from 34.2; N2's general-q argument rides the compiler
+  theorem's candidate status and says so on its face.
 
-## Citations unread at primary (caveats already on the lead's face)
+## Citations unread at primary (caveats on the lead's face)
 
-- Alhazov–Ivanov–Pelz–Verlan (JALC 21, 2016) 278-state weakly universal
-  2-register machine — TLS/HAL blocked twice; the COMPATIBILITY qualifier
-  (instruction set + halting convention vs INC/DECJZ/HALT deterministic
-  model) is the load-bearing unread part.
+- Alhazov–Ivanov–Pelz–Verlan (JALC 21, 2016) 278-state machine — TLS/HAL
+  blocked twice; the COMPATIBILITY qualifier is the load-bearing unread
+  part. Now feeds ranked target 1.
 - Kurtz–Simon 2007 (auth wall), Koiran–Cosnard–Garzon 1994,
-  Michel–Margenstern (Ultimate Challenge chapter). Anchors only.
-- Verified at source 34.1: Dhiman–Pandey arXiv:2602.06066v2 (base-q Büchi,
-  Cobham route), Stérin–Woods arXiv:2007.06979, Kaščák-396 currency via the
-  benchmark tracker (secondary).
+  Michel–Margenstern. Anchors only.
+- Verified at source 34.1: Dhiman–Pandey arXiv:2602.06066v2, Stérin–Woods
+  arXiv:2007.06979, Kaščák-396 currency via secondary.
+
+## Standing blocker (upstream-owned, radioed)
+
+The node battery (test.sh) is red at ONE display-gate offender:
+`math/g0_cycles/L588_corner_window_word_faithfulness/_index.md:194`
+(ROUND-DOWN, no truncation marker) — the known baseline recorded at g2p
+PREPARE 4.4, g0-owned, arrived in the 34.2 parent wave. Every gate this
+leaf owns is green. Blocks the finish gate only; radioed to the chartroom
+at 34.2 REVIEW (message 5B814B8D) asking for upstream repair or a waiver
+ruling before 34.3 close-out. Never edit the L588 card from this node.
 
 ## Budget
 
-~$57 of $250 spent through 34.1 REVIEW. Two productive iterations remain at
-this burn plus close-out; plan the last against cap minus a finish reserve.
+~$120 of $250 spent through 34.2 REVIEW. One more productive iteration is
+affordable; 34.3 PLAN decides between the ranked-target push (target 1 is
+survey-shaped and cheap; target 2 is a real pose) and close-out + `node
+finish` against the ~$40 finish reserve. Do not drain the reserve.

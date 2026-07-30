@@ -10,6 +10,64 @@ updated: 2026-07-30T04:32:47Z
 
 # audits
 
+## 34.2
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own identity
+states. Timestamp: Thu Jul 30 06:45:31 UTC 2026. Label: 34.2.
+
+**Central claim audited:** C4 (ATTACK's `dec_edge_proof.md`, the iteration's
+lead finding): in the step-exact offset discipline with encoding
+E(s,x,y) = Q(C + 2^x 3^y) + ℓ_s, branch modulus 6Q, and step-exactness on
+EVERY configuration, the relation
+ℓ_s ≡ ℓ_t (mod Q) is a machine bisimulation (same instruction type; INC
+targets related; both DECJZ targets related); hence any pair shared mod 6Q is
+bisimilar, Q ≥ b(P), m = 6Q ≥ 6·b(P), and Fence 3's DEC-edge exception is
+empty — the plan's outcome (B).
+
+**Verdict: SURVIVED** — not refuted by this pass, never "verified".
+
+**Reason:** (i) Independent re-implementation written from the theorem's
+statement alone (`tmp/review/34.2/refute_c4.py`, this seat, fresh — machine
+model, bisimulation partition refinement, demand builder, and affine fitter
+all my own; integrality/positivity deliberately dropped, a SUPERSET of
+genuine GCFs): q=2 exhaustive (128 non-bisimilar machines × Q ∈ {1,2,3} ×
+C ∈ {1,7} × ℓ_0 ∈ [0,6Q) × h ∈ [−12,12]: 230,400 systems) and q=3 stress
+grid (14,112 machines with ≥2 classes, all-states-congruent labels,
+2,286,144 systems) — **0 counterexamples**; three fitter controls fire
+(bisimilar sharing consistent; N4 witness consistent on its 6 reachable
+configurations, INCONSISTENT at full grade). Printed output read; exit 0;
+~41 s. (ii) Load-bearing symbolic steps re-derived at this seat by hand
+before reading any record's walk: the five-bucket residue census (p = 5
+unreachable), the forced slope table (1) including DECJZ zero-branch splits,
+the phase-overlap condition p' = p − δ, the δ=4 H/D1 near-miss killed only
+by slope_{D1}(0) = 1/3 ≠ 1 (the "every overlap" quantifier is load-bearing),
+the DEC nonzero-target division ℓ_diff = Qh/P_i with P_i | h forced by the
+phase table, the zero-target singleton trick (rich family forces the slope-1
+rule; the other state's unique (0,0) configuration inherits it), and the
+quotient bound ∼_Q ⊆ ≈ ⟹ b(P) ≤ #∼_Q-classes ≤ Q. (iii) N4's orbit-grade
+witness verified whole by my own arithmetic (21↦17, 22↦21, 24↦22, 28↦24,
+36↦28; classes 3/4/0/4/0/5; m = 6 < 12 = 6·b(P); off-orbit break 23 ≠ 19) —
+the grade-boundary disproof is real, so the closure's "step-exact on every
+configuration" hypothesis is sharp, exactly as the staged prose states.
+RESOLVE's F1 routing correction adjudicated CORRECT: the witness's modulus
+6 = 2·3 has two primes, so N4 settles the orbit-grade SHARING bound, not the
+orbit-grade single-completion question — the filed door text must carry F1's
+split (it does; FILING.md §7). Record integrity: all three records stamped
+34.2; CONVERGE/RESOLVE model stamps match the deployed pins (claude-opus-5 /
+claude-fable-5).
+
+**Fingerprint addendum.** Audited-state token: `3760b1af76a2c21ee46a8ce50824f12263d33279`.
+Exact command run, from the worktree root, after all claim-bearing writes
+(filings, memory fold, post-mortem, blocker notes):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.mc_universality_gap/.fractal/main.collatz.research.mc_universality_gap &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.mc_universality_gap/.fractal/main.collatz.research.mc_universality_gap/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.mc_universality_gap/.fractal/main.collatz.research.mc_universality_gap/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## 34.1
 
 Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own identity

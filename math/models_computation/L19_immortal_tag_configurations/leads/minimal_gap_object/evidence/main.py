@@ -30,13 +30,53 @@ What is checked, in order:
 8. The modulus axis (N2): the exact map in both presentations is a modulus-2
    GCF; the modulus-1 coefficient pairs surviving positivity are exactly those
    the decidability case split assumes; and GCF(2) is not contained in GCF(3).
+9. The completed state-sharing fence (N3): the exact six-phase forced-slope
+   table; 22,400 DEC-target type pairs with zero type-mismatch survivors; and a
+   non-vacuous six-state division cascade whose shared pairs are bisimilar and
+   whose fitted affine table is checked on a larger configuration box.
+10. The sharing fence re-derived independently (util/relations.py): slopes,
+    the six-phase table, and the forced target relations are SOLVED from the
+    encoding by exact Gaussian elimination -- nothing hard-coded -- and every
+    verdict is invariant in Q and C.
+11. The non-vacuous whole-compiler sweep (util/compiler_sweep.py): 75,005
+    genuinely table-compatible compilers across five declared cells, zero
+    congruent non-bisimilar pairs, the block histograms realizing b(P) <= Q,
+    and four detection-power controls.
+12. The bound is attained: every two- and three-state program compiles at
+    Q = b(P) with labels equal to the bisimulation class, so the least modulus
+    in the discipline is exactly 6 b(P).
+13. The grade boundary: unrestricted cross-type sharing is impossible (the
+    360 full-profile joint systems are all inconsistent), reachability
+    profiles open 6,126 of 27,000 genuine cross-type escapes
+    (util/profile_escapes.py), a certified six-configuration witness at m = 6
+    beats 6 b(P) = 12 at the orbit-only grade, and the exhaustive census
+    (util/grade_census.py, util/grade_quality.py) counts 3,897 such witnesses,
+    3,889 needing no constant rule.
+
+``--quick`` runs the seconds-scale subset (sections 1-10, 12 at q = 2, and
+13's witness and unrestricted self-check) and skips the minute-scale sweeps
+of sections 11 and 13; the default full run is the check. Expected runtime:
+a few minutes for the full run, a few seconds for ``--quick``.
 """
 
 from __future__ import annotations
 
+import itertools
 import math
 import sys
 from fractions import Fraction
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "util"))
+
+import compiler_sweep
+import grade_census
+import grade_quality
+import profile_escapes
+import relations
+
+QUICK = "--quick" in sys.argv[1:]
+OUTPUT = Path(__file__).resolve().parent / "output"
 
 FAILURES: list[str] = []
 
@@ -422,7 +462,7 @@ def section_fence() -> int:
         "every instantiation puts all four demands in ONE residue class mod p^e "
         "and forces slope 1 from the zero outcome against slope 1/base from the "
         "nonzero outcome",
-        rows > 0,
+        rows == 1458,
         f"{rows} tuples; case counts {dict(sorted(cases.items()))}",
     )
     return rows
@@ -563,6 +603,449 @@ def section_axis() -> None:
     )
 
 
+SHARING_TYPES = ("H", "I0", "I1", "D0", "D1")
+SHARING_RICH = (0, 2, 3, 4)
+SHARING_EXPECTED = {
+    0: (("H", "H"), ("I0", "I0"), ("I1", "I1"),
+        ("D0", "D0"), ("D1", "D1")),
+    1: (("H", "H"), ("I0", "I0"), ("I1", "I1")),
+    2: (("H", "H"), ("I0", "I0"), ("I1", "I1"), ("D0", "D0")),
+    3: (("H", "H"), ("I0", "I0"), ("I1", "I1"), ("D1", "D1")),
+    4: (("H", "H"), ("I0", "I0"), ("I1", "I1"), ("D0", "D0")),
+    5: (("H", "H"), ("I0", "I0"), ("I1", "I1")),
+}
+
+
+def sharing_slope(kind: str, product_residue: int) -> Fraction:
+    if kind == "H":
+        return Fraction(1)
+    if kind == "I0":
+        return Fraction(2)
+    if kind == "I1":
+        return Fraction(3)
+    if kind == "D0":
+        return Fraction(1) if product_residue == 3 else Fraction(1, 2)
+    if kind == "D1":
+        return (
+            Fraction(1)
+            if product_residue in (2, 4)
+            else Fraction(1, 3)
+        )
+    raise AssertionError(kind)
+
+
+def sharing_compatible(delta: int) -> tuple[tuple[str, str], ...]:
+    pairs = tuple(
+        (p, (p - delta) % 6)
+        for p in SHARING_RICH
+        if (p - delta) % 6 in SHARING_RICH
+    )
+    return tuple(
+        (left, right)
+        for left in SHARING_TYPES
+        for right in SHARING_TYPES
+        if all(
+            sharing_slope(left, p) == sharing_slope(right, pp)
+            for p, pp in pairs
+        )
+    )
+
+
+def sharing_witness_table() -> tuple[bool, int]:
+    """Fit the bisimilar q=6, Q=3 division cascade and test a larger box."""
+    prog = (
+        decjz(0, 2, 0),
+        decjz(0, 3, 1),
+        decjz(1, 4, 2),
+        decjz(1, 5, 3),
+        HALT,
+        HALT,
+    )
+    labels = (0, 18, 1, 10, 2, 5)
+    Q, C, m = 3, 20, 18
+    representatives = (
+        (0, 0),
+        (1, 0), (3, 0),
+        (2, 0), (4, 0),
+        (0, 1), (0, 2),
+        (1, 1), (2, 1),
+    )
+
+    def enc(cfg: tuple[int, int, int]) -> int:
+        s, x, y = cfg
+        return Q * (C + 2**x * 3**y) + labels[s]
+
+    buckets: list[dict[int, int]] = [dict() for _ in range(m)]
+    for s in range(len(prog)):
+        for x, y in representatives:
+            cfg = (s, x, y)
+            n, out = enc(cfg), enc(step(prog, cfg))
+            if n in buckets[n % m] and buckets[n % m][n] != out:
+                return False, 0
+            buckets[n % m][n] = out
+
+    rows: list[tuple[Fraction, Fraction]] = []
+    for residue, points in enumerate(buckets):
+        ordered = sorted(points.items())
+        if not ordered:  # unused residue: choose the positive identity rule
+            slope, intercept = Fraction(1), Fraction(0)
+        elif len(ordered) == 1:  # one demand: choose a positive constant rule
+            slope, intercept = Fraction(0), Fraction(ordered[0][1])
+        else:
+            (n0, o0), (n1, o1) = ordered[:2]
+            slope = Fraction(o1 - o0, n1 - n0)
+            intercept = Fraction(o0) - slope * n0
+        if any(Fraction(out) != slope * n + intercept for n, out in ordered):
+            return False, 0
+        if m % slope.denominator:
+            return False, 0
+        least = residue if residue else m
+        if slope < 0 or slope * least + intercept <= 0:
+            return False, 0
+        rows.append((slope, intercept))
+
+    checked = 0
+    for s in range(len(prog)):
+        for x in range(9):
+            for y in range(9):
+                cfg = (s, x, y)
+                n, want = enc(cfg), enc(step(prog, cfg))
+                slope, intercept = rows[n % m]
+                got = slope * n + intercept
+                if got.denominator != 1 or got.numerator != want:
+                    return False, checked
+                checked += 1
+    return True, checked
+
+
+def section_sharing() -> None:
+    print("9. The DEC-edge state-sharing gap is empty (result N3)")
+    phase_table = {delta: sharing_compatible(delta) for delta in range(6)}
+    check(
+        "the four rich product buckets reconstruct the exact six-phase slope "
+        "compatibility table; every compatible pair has the same instruction "
+        "type",
+        phase_table == SHARING_EXPECTED
+        and all(left == right for pairs in phase_table.values() for left, right in pairs),
+        "; ".join(
+            f"{delta}:{','.join(left for left, _ in pairs)}"
+            for delta, pairs in phase_table.items()
+        ),
+    )
+
+    rows = mismatched = 0
+    for Q in range(1, 33):
+        for counter, base in ((0, 2), (1, 3)):
+            for k in range(-12, 13):
+                if k == 0 or k % base == 0:
+                    continue
+                delta = (6 * k // base) % 6
+                allowed = set(phase_table[delta])
+                for left in SHARING_TYPES:
+                    for right in SHARING_TYPES:
+                        rows += 1
+                        if (left, right) in allowed and left != right:
+                            mismatched += 1
+    check(
+        "every DEC-target phase in the alleged escape regime is type-matched: "
+        "Q=1..32, |k|<=12, both counters, all 25 ordered target-type pairs",
+        rows == 22_400 and mismatched == 0,
+        f"{rows} exact rows, {mismatched} type-mismatch survivors",
+    )
+
+    # Mutation control for the precise gap in the former argument.  The shared
+    # D0 sources have labels 0,18 and nonzero targets 1,10 at Q=3, so the old
+    # same-status equations pass: 2*(10-1)=18, with self zero targets.  Making
+    # the targets H and I0 would make the sources non-bisimilar.  Their phases
+    # differ by 3, however, and the full table rejects H/I0 on cross-status
+    # overlaps (forced slopes 1 and 2).
+    check(
+        "mutation: the old same-status DEC equations admit the false escape "
+        "(source gap 18, target gap 9), but the cross-status phase table rejects "
+        "its HALT/INC(0) target mismatch",
+        2 * (10 - 1) == 18
+        and ("H", "I0") not in set(phase_table[3]),
+        "old source equations pass; phase-3 H/I0 compatibility fails",
+    )
+
+    witness_ok, witness_checks = sharing_witness_table()
+    check(
+        "non-vacuity control: the q=6, Q=3 division cascade (D0 pair separated "
+        "by m, D1 pair by m/2, HALT pair by m/6) fits one integral positive "
+        "affine rule per residue mod 18 and remains step-exact on [0,8]^2",
+        witness_ok and witness_checks == 486,
+        f"{witness_checks} configuration checks",
+    )
+
+
+def section_relations() -> None:
+    print("10. The sharing fence re-derived independently by exact elimination")
+    rc = relations.main()
+    check(
+        "the solved slope table, six-phase compatibility table, and forced "
+        "target relations reproduce the fence exactly, with nothing hard-coded "
+        "and every verdict invariant in Q and C",
+        rc == 0,
+    )
+
+
+def section_compiler_sweep() -> None:
+    print("11. Non-vacuous whole-compiler sweep of the sharing fence")
+    if QUICK:
+        print("      [SKIPPED under --quick] the full sweep exhausts 12,419,692 "
+              "raw candidates (about a minute)")
+        return
+    OUTPUT.mkdir(exist_ok=True)
+    rc, report = compiler_sweep.run(OUTPUT / "compiler_sweep.json")
+    cells = report["cells"]
+    got = {
+        key: (
+            cell["raw_candidates"],
+            cell["rep_filter_compatible"],
+            cell["full_grid_compatible"],
+            cell["congruent_nonbisimilar_violations"],
+        )
+        for key, cell in cells.items()
+    }
+    want = {
+        "q2_Q1": (2_197, 53, 53, 0),
+        "q2_Q2": (4_225, 2_081, 2_081, 0),
+        "q2_Q3": (6_253, 4_109, 4_109, 0),
+        "q3_Q1": (2_640_625, 1_681, 1_681, 0),
+        "q3_Q2": (9_765_625, 67_081, 67_081, 0),
+    }
+    total = sum(cell["full_grid_compatible"] for cell in cells.values())
+    check(
+        "the five declared cells carry exactly their forced raw counts, the "
+        "nine-representative filter agrees with the full grid on every "
+        "instance, 75,005 table-compatible compilers carry zero congruent "
+        "non-bisimilar pairs, and every detection-power control fires",
+        rc == 0 and got == want and total == 75_005,
+        f"total compatible {total}",
+    )
+    hist_q1 = {
+        key: cells[key]["block_count_histogram"] for key in ("q2_Q1", "q3_Q1")
+    }
+    check(
+        "at Q = 1 (m = 6) every compatible compiler's machine has exactly one "
+        "bisimulation class -- the bound b(P) <= Q read off the data",
+        hist_q1 == {"q2_Q1": {"1": 53}, "q3_Q1": {"1": 1681}},
+        f"{hist_q1}",
+    )
+
+
+def bisim_blocks(prog: tuple) -> tuple[int, ...]:
+    """Coarsest bisimulation of a program, by partition refinement."""
+    code: dict = {}
+    blocks = tuple(
+        code.setdefault(ins[0] if ins[0] == "halt" else (ins[0], ins[1]), len(code))
+        for ins in prog
+    )
+    while True:
+        sigs = []
+        for ins in prog:
+            if ins[0] == "halt":
+                sigs.append(("halt",))
+            elif ins[0] == "inc":
+                sigs.append(("inc", ins[1], blocks[ins[2]]))
+            else:
+                sigs.append(("decjz", ins[1], blocks[ins[2]], blocks[ins[3]]))
+        code = {}
+        new = tuple(code.setdefault(sig, len(code)) for sig in sigs)
+        if new == blocks:
+            return blocks
+        blocks = new
+
+
+def quotient_program(prog: tuple, blocks: tuple[int, ...]) -> tuple:
+    """The bisimulation quotient; well-definedness is asserted, not assumed."""
+    rows: list = [None] * (max(blocks) + 1)
+    for s, ins in enumerate(prog):
+        if ins[0] == "halt":
+            row = HALT
+        elif ins[0] == "inc":
+            row = inc(ins[1], blocks[ins[2]])
+        else:
+            row = decjz(ins[1], blocks[ins[2]], blocks[ins[3]])
+        assert rows[blocks[s]] in (None, row), (prog, blocks, s)
+        rows[blocks[s]] = row
+    return tuple(rows)
+
+
+def section_exact_modulus() -> None:
+    print("12. The bound is attained: least modulus exactly 6*b(P), labels = class")
+    expected = {
+        2: (169, {1: 41, 2: 128}),
+        3: (15_625, {1: 1_513, 2: 3_132, 3: 10_980}),
+    }
+    for q in (2,) if QUICK else (2, 3):
+        descs = [HALT]
+        for c in (0, 1):
+            descs.extend(inc(c, t) for t in range(q))
+        for c in (0, 1):
+            descs.extend(decjz(c, nz, z) for nz in range(q) for z in range(q))
+        total = achieved = 0
+        hist: dict[int, int] = {}
+        for prog in itertools.product(descs, repeat=q):
+            total += 1
+            blocks = bisim_blocks(prog)
+            b = max(blocks) + 1
+            hist[b] = hist.get(b, 0) + 1
+            table = offset_table(quotient_program(prog, blocks), b)
+            m = 6 * b
+            for r in range(m):
+                assert m % table[r][2] == 0, (prog, r)
+                assert apply_row(table[r], r if r else m) > 0, (prog, r)
+            for s in range(q):
+                for x in range(7):
+                    for y in range(7):
+                        n = b * (1 + 2**x * 3**y) + blocks[s]
+                        ts, tx, ty = step(prog, (s, x, y))
+                        assert apply_row(table[n % m], n) == b * (
+                            1 + 2**tx * 3**ty
+                        ) + blocks[ts], (prog, s, x, y)
+            achieved += 1
+        want_total, want_hist = expected[q]
+        check(
+            f"q={q}: all {want_total} programs admit the probe compiler at "
+            f"Q = b(P) with labels equal to the bisimulation class -- "
+            "step-exact on [0,6]^2, integral and positive on whole classes",
+            total == want_total and achieved == total and hist == want_hist,
+            f"b(P) histogram {dict(sorted(hist.items()))}",
+        )
+    if QUICK:
+        print("      [q=3 SKIPPED under --quick] the full run also exhausts "
+              "all 15,625 three-state programs")
+
+
+def section_grade_boundary() -> None:
+    print("13. The grade boundary: the closure is exactly as wide as its grade")
+
+    full = frozenset(profile_escapes.STATUS_BLOCKS)
+    cases = inconsistent = 0
+    for delta in range(6):
+        h = delta if delta else 6
+        for kind_s in profile_escapes.KINDS:
+            for kind_t in profile_escapes.KINDS:
+                if kind_s == kind_t:
+                    continue
+                for Q, C in ((2, 1), (3, 20), (1, 1)):
+                    cases += 1
+                    shared, consistent, _ = profile_escapes.analyse(
+                        kind_s, kind_t, full, full, Q, C, h
+                    )
+                    assert shared, (delta, kind_s, kind_t)
+                    inconsistent += not consistent
+    check(
+        "with BOTH states unrestricted, every cross-type joint system is "
+        "inconsistent -- the sharing fence observed through the profile "
+        "machinery",
+        cases == 360 and inconsistent == 360,
+        f"{inconsistent}/{cases} inconsistent",
+    )
+
+    # The certified witness: at the orbit-only grade the bound is FALSE.
+    prog = (decjz(0, 0, 1), HALT)
+    reach: set[tuple[int, int, int]] = set()
+    for x0 in range(5):
+        cfg = (0, x0, 0)
+        while cfg not in reach:
+            reach.add(cfg)
+            cfg = step(prog, cfg)
+    labels, Qw, Cw = (0, -4), 1, 20
+
+    def enc(cfg: tuple[int, int, int]) -> int:
+        s, x, y = cfg
+        return Qw * (Cw + 2**x * 3**y) + labels[s]
+
+    witness = {0: (1, 20, 2), 3: (1, 30, 3), 4: (1, 20, 2),
+               1: (1, 0, 1), 2: (1, 0, 1), 5: (1, 0, 1)}
+    closed = all(step(prog, cfg) in reach for cfg in reach)
+    exact = all(
+        apply_row(witness[enc(cfg) % 6], enc(cfg)) == enc(step(prog, cfg))
+        for cfg in reach
+    )
+    whole_class = all(
+        (a * r + b) % d == 0 and (6 * a) % d == 0
+        and apply_row((a, b, d), r if r else 6) > 0 and a > 0
+        for r, (a, b, d) in witness.items()
+    )
+    off = (0, 0, 1)
+    breaks = apply_row(witness[enc(off) % 6], enc(off)) != enc(step(prog, off))
+    check(
+        "orbit-only grade witness: DECJZ(0)->HALT with b(P) = 2 runs on its "
+        "6-configuration reachable set under a modulus-6 table, every rule "
+        "integral and positive on its whole class, so m = 6 < 12 = 6*b(P) -- "
+        "and the same table breaks off the reachable set",
+        len(reach) == 6 and closed and exact and whole_class and breaks,
+        f"|R| = {len(reach)}, off-orbit {off}: table gives "
+        f"{apply_row(witness[enc(off) % 6], enc(off))}, step needs "
+        f"{enc(step(prog, off))}",
+    )
+
+    if QUICK:
+        print("      [profile sweep and census SKIPPED under --quick] the full "
+              "run exhausts 27,000 profile cases and the 3,897-witness census")
+        return
+
+    OUTPUT.mkdir(exist_ok=True)
+    rc, report = profile_escapes.run(OUTPUT / "profile_escapes.json")
+    check(
+        "reachability profiles genuinely reopen cross-type sharing: of the "
+        "27,000 (profile, profile, phase, type, type) cases, 6,126 admit a "
+        "shared class mod 6Q served by one rule and 6,960 are consistent "
+        "without interaction",
+        rc == 0
+        and report["tested"] == 27_000
+        and report["genuine_cross_type_sharing"] == 6_126
+        and report["non_interacting"] == 6_960,
+        f"tested {report['tested']}, genuine {report['genuine_cross_type_sharing']}",
+    )
+
+    rc, census = grade_census.run(OUTPUT / "grade_census.json")
+    got = {
+        key: (
+            cell["programs"],
+            cell["programs_with_b_over_Q"],
+            cell["orbit_truncated_skipped"],
+            cell["unreachable_state_skipped"],
+            cell["witnesses"],
+        )
+        for key, cell in census["cells"].items()
+    }
+    want = {
+        "q2_Q1": (169, 128, 44, 39, 29),
+        "q2_Q2": (169, 0, 0, 0, 0),
+        "q3_Q1": (15_625, 14_112, 3_876, 6_774, 1_392),
+        "q3_Q2": (15_625, 10_980, 3_116, 4_948, 2_476),
+    }
+    check(
+        "the exhaustive witness census: 3,897 programs with b(P) > Q compile "
+        "on their reachable sets (orbit-truncated programs and unreachable "
+        "states excluded), so the failure is generic, not a corner case",
+        rc == 0 and got == want and census["total_witnesses"] == 3_897,
+        f"witnesses per cell { {k: v[4] for k, v in sorted(got.items())} }",
+    )
+
+    rc, quality = grade_quality.run(OUTPUT / "grade_quality.json")
+    cells = {
+        key: (cell["witnesses"], cell["nondegenerate"])
+        for key, cell in quality["cells"].items()
+    }
+    smallest = quality["smallest_nondegenerate"]
+    check(
+        "an independent re-fit agrees on every witness count and 3,889 of the "
+        "3,897 need no constant (zero-slope) rule; the smallest non-degenerate "
+        "witness is the certified machine above",
+        rc == 0
+        and cells == {"q2_Q1": (29, 29), "q2_Q2": (0, 0),
+                      "q3_Q1": (1_392, 1_384), "q3_Q2": (2_476, 2_476)}
+        and (smallest["q"], smallest["Q"], smallest["b_of_P"],
+             smallest["reachable_size"]) == (2, 1, 2, 6),
+        f"{cells}",
+    )
+
+
 def main() -> int:
     section_compiler()
     section_mutation()
@@ -571,6 +1054,11 @@ def main() -> int:
     fence_rows = section_fence()
     section_criterion()
     section_axis()
+    section_sharing()
+    section_relations()
+    section_compiler_sweep()
+    section_exact_modulus()
+    section_grade_boundary()
     print()
     if FAILURES:
         print(f"FAILED ({len(FAILURES)}):")
@@ -581,7 +1069,12 @@ def main() -> int:
         "GREEN: offset compiler step-exact on every machine tested, modulus 6Q "
         f"confirmed as the least semantic period, fence instantiated on "
         f"{fence_rows} prime-power tuples, the arithmetic criterion matched "
-        "against brute force with no disagreement, modulus-axis facts checked."
+        "against brute force with no disagreement, modulus-axis facts checked, "
+        "the DEC-edge state-sharing gap closed by the six-phase table and "
+        "re-derived by exact elimination, the least modulus attained at "
+        "exactly 6*b(P), and the closure's grade boundary certified"
+        + (" (--quick: minute-scale sweeps skipped)." if QUICK else
+           " with the whole-compiler sweep and the witness census green.")
     )
     return 0
 
