@@ -511,3 +511,46 @@ asks for a claim of record at adoption).
   SURVIVED verdict. The child-assigned external-index shape was 5.3's
   attack: column closed conditional on O′ (see open threads).
   No further child obligations; lane closed.
+
+## 5.7 MANAGE census and decisions
+
+- **`complexity_equivalents` (leaf, family 4): COMPLETED on-contract at
+  $55.68/$250, one full iteration, verified from branch bytes + activity
+  rows** (full nine-step loop; finish handoff at COMMIT: "commission
+  complete at bar (b) ... review fingerprint matched"; commit `4f47c445`,
+  3,558 insertions: `complexity_transfer_ledger` matured on the
+  L566_carry_four_gap_reduction ladder — shape_barrier +
+  certificate_class_strictness + green evidence leg — and a new
+  `succinct_witness_form` lead on L568's ladder, dead with green probe).
+  **Merge DEFERRED to 5.8 PREPARE, reason recorded:** REVIEW 5.7's
+  fingerprint was already computed on this iteration's claim-bearing
+  surface, and PREPARE owns the merge choreography. Merge note for
+  PREPARE: `L568 .../leads/_index.md` link rows will collide with this
+  iteration's gap_cost filing — regenerate, standard resolution. The
+  planned `escape_time_complexity_floor` pointer radio is MOOT as
+  steering (leaf completed before first steer contact); the pointer is
+  5.8 consumption material instead — composition candidate for the next
+  PLAN: the leaf's costume/strictness product + L528's
+  `escape_time_complexity_floor` lead + the 5.7 market = the
+  hardness-program object taking shape (families 2+4 home, 3 in flight,
+  1 docketed).
+- **`mc_universality_gap` (leaf, family 3): ACTIVE, on-charge, healthy**
+  ($87.38/$250 = 35%; 34.1 filed the minimal-gap object on L19's ladder
+  with green evidence and a survived audit; DEC-edge sharing case closed
+  at candidate-proof rung per its p6). **Door adjudication: BLESSED, no
+  repair (radio EA2398A4).** Provenance settled from git: the
+  commissioning door WAS filed pricer-side (`494774d7`, 5.6 MANAGE) but
+  the child's init pinned its base BEFORE that commit — a race, not a
+  stale seed pointer; the child's authored door is ratified and its
+  evolved copy (bar (b) added) supersedes mine at the next merge. The
+  50% cap judgment ($125) is next MANAGE's read.
+- **Scout: hold stands** per the 5.6 recorded decision (revisit target
+  5.8 MANAGE unchanged); 5.8's docket is already oversupplied (family-1
+  pose, pooled verify-steward pricing, two-child integration).
+- **Spawns: none — per plan §5, executed as planned.** No over-spend
+  calls due, no stalls, no OR-routes running.
+- **Process scar (door timing):** commissioning doors must be COMMITTED
+  BEFORE `fractal init`, not merely in the same MANAGE motion — the
+  child pins its base at init, so a post-init door commit is invisible
+  to the child's first iterations (the 5.6 race above). Order: door
+  commit -> init -> seed -> verify -> start.
