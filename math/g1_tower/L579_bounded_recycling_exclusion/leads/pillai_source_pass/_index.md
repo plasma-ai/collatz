@@ -70,7 +70,13 @@ ladder]].**
 
 - Leg (i) (the LTE sparsity display): the mechanism — subtract two
   instances, read a multiplicative order with the ±1 correction — is in
-  print with coefficients (Scott–Styer Lemma 1; Bennett's gcd display).
+  print with coefficients (Scott–Styer Lemma 1; Bennett's gcd display),
+  and in coefficient-free form with the exact constant `2·3^{y−1}`
+  already in Herschfeld 1936 (Bull. AMS 42, 231–234, primary fetched:
+  the separation displays `X − x ≥ 2·3^{y−1}`, `Y − y ≥ 2^{x−2}` via
+  `2^{X−x} ≡ 1 (mod 3^y)`, `3^{Y−y} ≡ 1 (mod 2^x)`, beside the census
+  `|d| ≤ 10` and the at-most-nine-solutions bound via Siegel 1929) —
+  the earliest printed carrier of the technique.
   The display is a transcription of known technique; what two targeted
   searches found absent from the published record is the ORBIT ASSEMBLY
   (no published work pigeonholes THEOREM U hop types along an anchor

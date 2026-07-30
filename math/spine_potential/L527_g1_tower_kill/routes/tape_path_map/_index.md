@@ -1,0 +1,132 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/tape_path_map
+desc: |
+  End-to-end map for L527 through the tape currency: the spine iff,
+  the tape-infinitude equivalence (L601), the finite-window
+  obstruction theorem (L600), the tape-bit dictionary, and the SUST
+  instrument as held links; proving (S) — any sustainable-horizon
+  bound F(B) — and the finitisation step as the ordered gap docket.
+  The second map of the kill's portfolio, genuinely distinct from
+  the clearance path: it removes the block/window/ledger machinery
+  and fights on integrality of the 2-adic seed. Lead language
+  throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T06:28:00Z
+updated: 2026-07-30T06:28:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/tape_path_map
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+***
+
+**Status: open. An end-to-end map in the sense of `wiki/anatomy.md`: it
+asserts navigation, never standing.** Sign-site of every path on this
+map: the `+1` entering the cylinder carry `C_{N+1} = 3^{ω_N} C_N +
+ω_N 2^N`, compounding through odd runs into the Mersenne carry
+`2^g − 1`; on the demand side the same `+1` is the depth shift
+`d = v₂(x+1)`. Distinctness from
+[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]]:
+that map's currency is the clearance stream and its financing prices;
+this map's currency is the 2-adic seed `ν(w)` and its binary digits —
+the two meet only at the war statement itself.
+
+## The chain
+
+1. **HELD — [[spine_potential/L315_reaching_one_iff_kills/_index|L315]],
+   the spine iff (tier 2, read live).** The charter conjecture is
+   equivalent, in the kernel, to the three kills, and the kernel-held
+   partition (`Collatz.L527.h1_iff_not_h2`) makes this front's horn
+   exactly not-H2. The tier-2 row certifies L315's own statement; no
+   tier rides the open shells.
+
+2. **HELD — [[g1_tower/L601_tape_infinitude_form/_index|L601]], the
+   tape-infinitude form (tier 0, read live; the standing verify docket
+   carries its fresh-context pass).** **L527 ⟺ TIF\***: every parity
+   word with DIV\*(w) ∧ H1(w) has 2-adic seed `ν(w)` with infinitely
+   many nonzero binary digits — the war statement in tape currency,
+   with the single non-positional input named (integrality of `ν(w)`;
+   `ν` is Bernstein's Φ by the machine-checked identification cited on
+   the card, so TIF\* is a slice of the open half of the
+   Bernstein–Lagarias Periodicity Conjecture). An equivalence, never a
+   reduction — the link buys the vocabulary, not distance.
+
+3. **HELD — [[g1_tower/L600_post_tape_universality/_index|L600]],
+   post-tape universality (tier 0, read live; same docket).** No
+   finite window of positional anchor-stream data forces a new
+   inverse-cylinder bit: any proof of TIF\* consumes (i) the infinite
+   tail, (ii) the seed's own bitlength, or (iii) pre-killed archimedean
+   orbit-vs-seed data. This is the map's wall inventory in one row —
+   every gap entry below must clear it.
+
+4. **HELD — the tape-bit dictionary
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]],
+   tier 0 lead, candidate proof).** `η_N = ω_N ⊕ parity(T^N(R_N))` with
+   the anchor-block closed form — bit production is an exact function
+   of word and read-prefix state — and the tape-exhaustion statement:
+   `η_N = 0` for `N ≥ bitlength(n)`, so the dictionary is content-free
+   exactly where the tail lives. The link buys the honest wall (branch
+   (i)-via-the-tape is dead as posed) and the exact bookkeeping any
+   branch-(ii) instrument consumes.
+
+5. **HELD — the SUST instrument
+   ([[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]],
+   tier 0 lead, candidate proof for the conditional).** `(S) ⟹ L527`
+   (with L577's clause (F) supplying pd-anchor recurrence), and the
+   strength sandwich `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`: the instrument is
+   sufficient, strictly between the no-divergence horn and the kill
+   unless the finitisation step is supplied; the zero-threshold
+   obstruction `SUST(B,0) = ∞` fixes the quantifier order. The link
+   buys the exact pricing of what remains.
+
+6. **GAP t1 — prove (S) (owner: the rank-1 door
+   [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]];
+   this map's form of the demand rate law).** What must exist: for
+   every `B` some `V ≥ 1` with `SUST_pd(B,V) < ∞` — equivalently any
+   bound `F(B)` on the sustainable horizon. What it delivers: with
+   link 5 it closes H1's horn outright. Walls any candidate must
+   clear, each theorem-grade on its carrier: post-tape universality
+   (link 3); the fixed-shift blindness of L331's THEOREM FS (SUST's
+   currency is a fixed-shift germ; the named escape is the
+   rational-shift menu — fences on the door's routing block; the L331
+   row is open/untiered and consuming it prices its own verification);
+   the no-word-uniform-prepayment fence (constants 40 → 58); the
+   H2-overlap weakening must break any proof as written (door clause
+   2); and finite seed cardinality alone is NOT a proof — one seed
+   could own the infinite tail. First construction step: the
+   FS-escape question (re-denominate the horizon invariant in the
+   rational-shift germ menu) or a supply-side density law meeting the
+   pd-sparsity law's dual face (the lead's R-A: pd blocks supply > 2/5
+   of a sustainable window's clock plus V/5 per anchor).
+
+7. **GAP t2 — the finitisation step as its own object (owner: the
+   rank-1 door; spawn material if a leaf-sized statement carves
+   out).** What must exist: `(S_tail) ⟹ (S)` — no infinite
+   V-sustainable tail implies uniformly bounded finite sustainable
+   horizons. What it delivers: t2 plus the trivial implication turns
+   the sandwich into `(S) ⟺ L527`, making the instrument a genuine
+   reduction. Wall: the dual H2-overlap witness shows the
+   sequence-level version is FALSE without H1's eventually-always
+   structure — any t2 proof must consume pd-anchor structure (the
+   Q-recursion and financing laws), never sequence combinatorics
+   alone; this is the door's clause-2 discipline applied to the
+   finitisation itself.
+
+**Assembly.** t1 (or t2 composed with the trivial implication), joined
+with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
+G1 conjunct.
+The composed warrant of the contiguous held prefix is tier 0 (links
+2–5 are tier-0 rows and leads; link 1 alone is tier 2) — the map
+asserts navigation, never standing.
+
+## The shorten answer of record
+
+This map was charted at the same reconciliation that walled the tape
+lane and priced the SUST instrument: the gap did NOT shorten — the
+instrument space narrowed (branch (i)-via-tape dead; fixed-shift
+blindness named; the common-supplier hope refuted) and the walls are
+now theorem-grade on their carriers. Navigation improved; distance did
+not.

@@ -1,0 +1,55 @@
+=== leg: endpoint_law ===
+PASS  H2_overlap_harness
+PASS  all_four_mutations_fire
+PASS  bridge_identity
+PASS  carry_positive_odd
+PASS  coefficient_elementary
+PASS  g1_escape_harness
+PASS  height_nonuniformity_countermodels
+PASS  multi_pd_floor
+PASS  multi_pd_height_cap
+PASS  multi_pd_stretches_exercised
+PASS  pd_window_budgets
+PASS  phase_A_import_evidence_present_and_passed
+PASS  real_C_sample_display
+PASS  real_u_eq_1_pairs_exercised
+PASS  real_u_ne_1_pairs_exercised
+PASS  record_margin_harness
+PASS  required_saturation_skeleton_count
+PASS  telescope_bracket
+PASS  u1_L328_consequence
+PASS  valuation_ladder
+PASS  mutation:dropped_plus_one  fires=27744
+PASS  mutation:fake_import_constant  fires=5367
+PASS  mutation:reversed_carry  fires=27744
+PASS  mutation:shuffled_valuation_ladder  fires=27744
+work: anchors=115428 bounded_endpoint_multi_pd=8154 cases=1104 low_endpoint_pairs=27744 max_X_bits=12 max_pair_hops=10 multi_pd_stretches=173283 pd_windows=68061 saturation_cases=596 u_eq_1_pairs=1212 u_ne_1_pairs=26532
+escape: {"bank_bits_first": 2765, "bank_bits_last": 4119, "blocks": 72, "budget_failures": 0, "growth_visible": true, "ledger_failures": 0}
+wrote results.json
+=== leg: endpoint_law exit 0 ===
+=== leg: height_recursion_law ===
+PASS  H_DROP_holds_on_real_windows
+PASS  H_REC_holds_on_real_windows
+PASS  all_four_mutations_fire
+PASS  bridge_identity_holds
+PASS  clearance_indexed_threshold_certified
+PASS  clearance_indexed_threshold_grows
+PASS  countermodel_family_capped
+PASS  derived_B_w_cap_holds
+PASS  derived_t_plus_cap_holds
+PASS  required_saturation_skeleton_count
+PASS  standing_window_budgets_hold
+PASS  threshold_becomes_nontrivial
+PASS  threshold_collisions_certified
+PASS  u1_threshold_collisions_certified
+PASS  mutation:dropped_plus_one  fires=182087
+PASS  mutation:fake_hdrop_4_over_5  fires=44
+PASS  mutation:fake_hrec_no_growth  fires=24221
+PASS  mutation:fake_threshold_denominator  fires=3
+PASS  mutation:reversed_carry  fires=182087
+work: cases=1603 consecutive_pairs=49649 low_endpoint_stretches=12592 max_t_bits=313 saturation_cases=596 stretches=182087 windows=71811 worst_growth_ratio=5/4
+thresholds (u != 1): K_M(100C_M)=0 K_M(200C_M)=3 K_M(500C_M)=16 K_M(1000C_M)=38 K_M(10000C_M)=437
+clearance-indexed: H0_M(1000C_M)=1 H0_M(1000000C_M)=8 H0_M(1000000000000C_M)=22 H0_M(1000000000000000000000000C_M)=52 H0_M(1000000000000000000000000000000000000000000000000C_M)=111
+thresholds (u = 1): K_1(1000)=2 K_1(10000)=37 K_1(1000000)=3997 K_1(1000000000)=3999995
+=== leg: height_recursion_law exit 0 ===
+RESULT GREEN  both legs passed

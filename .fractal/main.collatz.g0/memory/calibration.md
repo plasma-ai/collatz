@@ -128,3 +128,36 @@ updated: 2026-07-29T13:41:03Z
   (RESOLVE's 06_filing_manifest.md) is the efficient shape — keep it.
 - Steward docket #1 calibration point stands ($75.82/$150, 4 rows);
   pool #2's 3-row docket priced $150.
+
+## Iteration 6 (2.6) observed
+
+- RESOLVE recorded its own seat spend ≈ $17 (inside the $15–30 line).
+- The node-ledger drop across the detached chain window (PLAN end
+  $3,440 → REVIEW start $3,021 ≈ $419) is DOMINATED by concurrent
+  child burn (five children active: the steward finished its $90
+  docket, corner + uck ran to completion, wms ran a full iteration,
+  scout ran 26.2–26.3) — own-chain seat costs are not separable from
+  this ledger; treat the plan's $58–105 detached-chain band as
+  unfalsified and keep reading child spend out of the node ledger
+  before grading own-thread lines.
+- REVIEW 2.6 ≈ $31 at the fold (top of the $20–35 band): a mint +
+  two new evidence homes (re-run fresh, ~6 min compute) + three-map
+  reconciliation + door amendments — the heaviest filing pass yet;
+  the band held.
+- Pattern (third occurrence): the detached chain OVERDELIVERS on
+  design-shaped poses — CONVERGE produced N1–N7 (two rigorous price
+  DPs, a no-finite-horizon theorem, a bar-repair finding) beyond the
+  posed verification, and RESOLVE added the mint package + two exact
+  corrections (D1/D2). Keep pricing CONVERGE/RESOLVE with new-work
+  headroom on instrument poses; the overrun is depth, not padding.
+
+## Seeding lesson (2.6 MANAGE, captain 4ECB5AA3)
+
+- Pool #3's spawn missed ONE seeding-tail surface: `scripts/test.sh`
+  was left as the package stub (steps/NODE.md/codex wiring all
+  verified clean). Operator-repaired 47s into the run (pool #2's
+  proven battery copied in; nothing voided — no product predated it).
+  BINDING for every future commission: populate scripts/ (the gate
+  battery) BEFORE `node start`, and add scripts/ to the spawn-check
+  list alongside steps, NODE.md, and .codex — the check list that
+  caught everything else must include the battery.
