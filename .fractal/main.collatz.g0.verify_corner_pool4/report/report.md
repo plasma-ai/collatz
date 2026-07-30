@@ -10,6 +10,15 @@ verbatim” on the positive \(3x-1\) twin: the exact twin cycle
 freshly prints 13 checks, for exactly 28 PASS rows overall. These are report
 findings only; no tier motion is asserted.
 
+**Pre-adjudication lot-2 verdict: refuted-as-stated.** The repaired
+proof-method sentence matches the frozen code, and the sparse-comb fixed-cell
+nonintegrality theorem, 337,650 exception classes, 25 base floors, exact tail
+threshold, and candidate-cap arithmetic survived a new quotient-log/CRT route.
+The whole row nevertheless fails report-contract part (e): its
+candidate-relevance clause consumes L575, which is tier 0 in the live ledger
+and did not pass lot 1 as a whole. The survived L575 fence informs this finding
+but cannot support L573 under the strict batch rule. No tier motion is asserted.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
@@ -32,12 +41,31 @@ findings only; no tier motion is asserted.
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/report.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/statement_strength_attack.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/base_floors.tsv`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv.summary`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/probe.txt`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/_index.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report.md`
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py`
   - `math/lemmas.md`
   - `wiki/nodes/verify.md`
 - Preserved verifier code:
   `harness/lot1_l575/verify.py` and
   `harness/lot1_l575/reproducibility_attack.py` and
-  `harness/lot1_l575/twin_consequence_attack.py`.
+  `harness/lot1_l575/twin_consequence_attack.py`; and
+  `harness/lot2_l573/verify.py`,
+  `harness/lot2_l573/common.py`,
+  `harness/lot2_l573/proof_surface_attack.py`,
+  `harness/lot2_l573/author_reproduction.py`, and
+  `harness/lot2_l573/dependency_attack.py`; rerun instructions are in
+  `harness/lot2_l573/README.md`.
 
 ## Independence
 
@@ -79,6 +107,21 @@ All facts below were read from command output.
    `0 unread (0 total; --all shows everything)` and `[]`. No message body was
    opened, and there is no arrival UUID to log. The KILL/STOP exception was
    unexercised.
+7. **Lot-2 continuation checks.** PREPARE at committed
+   `e774a1b07d553246c07e0ac69c6f3b3f4c08c994` read an empty
+   `git status --porcelain`; after PLAN, EXECUTE’s first status named only the
+   current untracked plan. `git diff --check` printed nothing,
+   `MERGE_HEAD absent`, and
+   `git rev-list --count --merges main.collatz.g0..HEAD` printed `0`.
+   The merge base again printed
+   `75ea091a412e9ef7a95d7db48bf0936c161fa989`, literally matching the
+   baseline. `git cat-file -t` on the pin printed `commit`.
+   A fresh selective `git archive --format=tar` extraction contained 56
+   entries and had SHA-256
+   `ea3fa36fd3406b8c6905b676184dce6fd4454bbc0e2fce1f5c723ba63a800193`;
+   its marker records `49.2` and the literal pin. The stale prior extraction
+   was preserved, never adopted. The subscription and inbox re-checks both
+   printed `[]`; no inbox UUID arrived.
 
 ## Lot 1 — L575
 
@@ -354,27 +397,332 @@ batch-internal tier-0 row supports this proof, and this lot’s
 
 ## Lot 2 — L573
 
-**NOT YET VERIFIED — pending.**
-
 ### (a) Restatement
 
-Pending.
+Fix
+\[
+K=205632218873398596256,\qquad
+A=325919355854421968365,\qquad
+\Delta=2^A-3^K>0,
+\]
+and put \(T=3^K/\Delta\), \(F=(3^K-2^K)/\Delta\), \(q=2/3\), and
+\(X^*=17233559145553948757361\).  For
+\[
+2\le h\le13507,\quad 2\le t\le26,\quad
+\max(16,t+2)\le r\le K-89h-2,
+\]
+the claim’s word has nonfinal 2-letters exactly at
+\(t,r,r+h,\ldots,r+89h\), final letter \(L-90\), \(L=A-K\), and all
+other letters 1.  The parametrization is injective and contains exactly
+\[
+69431718702602833040578557
+\]
+words, each of weight \(A\), beginning with 1, ending with a letter at
+least 2, and having exactly 92 cyclic nonunit blocks.
+
+For the carry sum \(S\), the asserted identity is
+\[
+\frac{S(w_{h,t,r})}{3^K}
+ =1+q^t+2q^r\sum_{j=0}^{89}(2q^h)^j-2^{91}q^K. \tag{1}
+\]
+Unconditionally at this fixed cell, every family member is claimed to
+satisfy
+\[
+F+2^{58}<\frac{S}{\Delta}<\frac{3T}{2}<X^*
+\]
+and to have \(S/\Delta\notin\mathbb Z\).
+
+The nonintegrality mechanism uses \(p=17218217\mid\Delta\) and
+\(z=2\cdot3^{-1}\pmod p\).  With
+\[
+C_t=3^K(1+z^t)-2^{K+91},\qquad
+D_h=2\cdot3^K\sum_{j=0}^{89}(2z^h)^j,
+\]
+one has \(S\equiv C_t+D_hz^r\pmod p\).  The element \(z\) has order
+\(p-1\), every \(D_h\ne0\), and therefore each of the 337,650
+\((h,t)\)-pairs has one exceptional class modulo \(p-1\).  Every first
+admissible representative is at least 154.  Nonexceptional words have
+\(p\nmid S\) and hence \(\Delta\nmid S\).  For exceptional words, the
+\(r\)-free base
+\[
+b_t=T(1+q^t-2^{91}q^K)
+\]
+lies in \((n_t+1/100,n_t+99/100)\), while the positive rear tail is
+less than \(1/100\) for \(r\ge145\).  Thus only the exceptional
+progressions are placed in the 25 unit intervals; the all-member
+conclusion is nonintegrality, not an all-member interval enclosure.
+
+The candidate-relevance clause is additional and conditional.  It imports
+L575’s repaired corner fence and caps to obtain \(r\le114\), \(h\le138\),
+and at most \(2397\cdot137=328389\) candidate-relevant triples, all
+nonexceptional.  Reading this fixed-cell result as an exclusion in a
+hypothetical 92-cycle also retains L229’s C2/C7/C8/Theorem-\(21'\)
+hypotheses; the fixed-cell nonintegrality theorem itself does not use them.
+
+**Verdict: refuted-as-stated.** The repaired mathematical and
+reproducibility surfaces above survived.  The whole row fails part (e) at
+the exact L575 import in
+`math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md:55–59` and
+`math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md:127–137`:
+L575 is tier 0 in the live ledger and lot 1 is `refuted-as-stated`, so it
+cannot support this batch successor.  This is a report-contract refutation
+of the whole row, not a counterexample to the fixed-cell conductor theorem.
 
 ### (b) Audit-checklist verdicts
 
-Pending.
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  core.** The \((h,t)\) inventory is finite and exhaustive; the residue-class
+  argument covers every admissible \(r\), including all exceptional
+  progressions.
+- **Induction presupposing termination: not applicable.** The proof uses only
+  finite word identities, finite enumerations, and monotone inequalities.
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing quantity is an integer or rational enclosure.
+- **Circular use of a Collatz-equivalent statement: not applicable.** L2’s
+  cycle equation is used only as a necessary condition; no no-cycle theorem is
+  assumed.
+- **Exceptional sets dropped from a density argument: survived.** All 337,650
+  exceptional classes are retained and emptied by a separate Archimedean
+  argument.  There is no density inference.
+- **2-adic conjugacy misuse: survived.** The sign site is the \(+1\) closure
+  demand \(\Delta\mid S\).  At affine saturation \(c=\Delta\), divisibility is
+  automatic, so the proof does not transport its conclusion to the whole
+  affine family.
+- **Finite verification cited beyond base-case coverage: survived.** The finite
+  class sweep is exhaustive over the stated inventory.  Each infinite
+  arithmetic progression in \(r\) is handled by its exact congruence class and
+  a monotone tail estimate.
+- **Relaxed or averaged convergence substituted for the orbit: not
+  applicable.** No relaxed dynamics or convergence argument appears.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system extension is classified; the saturation fixture directly tests
+  adverse transport.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** Uniformity in \(r\) follows from the explicit bound
+  \(18T(2/3)^r\) and monotonicity.  Dependence on \(h,t,r\) and every finite
+  inventory bound is stated.
+- **Consequence sentences are claim surfaces: survived after the repair.**
+  The predecessor witness \((h,t,r)=(2,2,16)\) has conductor residue
+  \(6995964\ne0\) and rear tail greater than 1.  It still escapes the old
+  all-member interval enclosure, but the repaired text applies that enclosure
+  only to exceptional words.  The repaired proof-method sentence also matches
+  the frozen AST exactly.
+- **Sequence quantifiers carry inventory bounds: survived.** The statement
+  gives all three parameter ranges, separates the exceptional and
+  candidate-relevant inventories, and names the L575 fence under which the
+  candidate clause is read.
+- **Reproducibility notes are claims: survived.** A fresh frozen-author run
+  printed 31 PASS rows from 31 static `checks.check` sites, ended
+  `ALL CHECKS PASS`, and regenerated the pinned class-table SHA-256,
+  337,651-row count, and header.  Neither `_index.md` nor
+  `evidence/_index.md` advertises a conflicting check count.  The pool-3
+  instruments’ older pin is disclosed and was not run as this verifier’s
+  tool.
+- **Verdict words spelled in full: survived.** This report uses
+  `refuted-as-stated` and `refutation-failed` only in their full meanings.
+- **Certified-bracket functions fail loudly: survived.** The author routine
+  raises if its positive \(\lambda\)-sandwich fails.  Independently, the
+  verifier used finite rational series with explicit positive tail bounds; no
+  iteration-cap artifact was accepted as a certificate.
+- **A harness leg with no failing input is decoration: survived.** The
+  preserved controls reject a nonprimitive \(z^2\), a moved 2-letter, a fake
+  low exception and false 155 threshold, an incorrect \(T\)-floor and shrunk
+  base window, a doubled tail majorant and off-by-one family floor, stale
+  exhaustive-log wording, corrupt author-output metadata, and a hypothetical
+  dependency state on the opposite side of the verdict.
+
+The merged-orbit deduplication discipline is inapplicable.  Under the
+neighboring evidence-clause discipline, the frozen local author entry point
+contains no check of the displayed \(2397\cdot137=328389\) candidate cap; that
+clause is imported from L575 rather than watched locally.  The verifier’s leg 5
+re-derived it, but this does not repair the frozen part-(e) dependency failure.
 
 ### (c) Weakest steps re-derived
 
-Pending.
+1. **Word identity, shape, count, and location.**  Increasing an all-ones
+   letter at position \(s\) by one adds
+   \(G(s)=2^s3^{K-s}-2^K\) to the carry.  Applying the 91 nonfinal
+   increments in order gives
+   \[
+   S=(3^K-2^K)+G(t)+\sum_{j=0}^{89}2^{j+1}G(r+hj),
+   \]
+   which is (1).  The inequalities \(r\ge t+2\), \(h\ge2\), and
+   \(r+89h\le K-2\) separate the 91 nonfinal 2-letters from one another and
+   the final block; \(t\ge2\) separates the final block cyclically from the
+   first.  Thus there are 92 blocks, and the first two nonunit positions and
+   their subsequent spacing recover \((t,r,h)\).  Direct summation gives
+   \[
+   \sum_{h=2}^{13507}\sum_{t=2}^{26}
+   \bigl(K-89h-1-\max(16,t+2)\bigr)
+   =69431718702602833040578557.
+   \]
+   Moreover
+   \[
+   \frac49+18(2/3)^{16}
+   =\frac{2256836}{4782969}<\frac12,
+   \]
+   so \(S/3^K<3/2\).  On the lower side,
+   \(2^{91}q^K<q^{26}\le q^t\), and
+   \(T2^{91}q^K<1\); hence
+   \(x-F>\lfloor T\rfloor q^{26}-1>2^{58}\).  Finally
+   \(3(\lfloor T\rfloor+1)<2X^*\), giving the complete displayed interval.
+
+2. **One exceptional class per pair by a new arithmetic route.**  Since
+   \[
+   p-1=8\cdot53\cdot40609
+   \]
+   and \(2,53,40609\) are prime, the verifier checked
+   \(z^{p-1}=1\) and
+   \(\gcd(z^{(p-1)/q}-1,p)=1\) for each prime \(q\mid p-1\).
+   Full-factor Pocklington proves \(p\) prime, and the same tests prove
+   \(\operatorname{ord}_p(z)=p-1\).  Reducing (1) gives
+   \(S\equiv C_t+D_hz^r\pmod p\).  The verifier evaluated \(D_h\) by the
+   closed geometric quotient, handling ratio 1 separately, and found every
+   \(D_h\ne0\).  Instead of the author’s per-target BSGS, it built log tables
+   only in quotient orders \(8,53,40609\), projected
+   \(-C_t/D_h\) to each, and reconstructed \(e_{h,t}\pmod{p-1}\) by CRT.
+   All 337,650 substitutions vanished.  The least first admissible triple was
+   \[
+   (r,h,t)=(154,5846,11),
+   \]
+   and the independent totals were
+   \[
+   69431718702602833040578557,\quad
+   4032457178060887624,\quad
+   69431714670145654979690933
+   \]
+   for all, exceptional, and nonexceptional words respectively.
+
+3. **Archimedean finish and candidate caps.**  Directed rational series for
+   \(\log2=2\operatorname{atanh}(1/3)\) and
+   \(\log3=2\operatorname{atanh}(1/2)\), followed by an eighth-degree
+   exponential sum with a proved geometric remainder, enclosed
+   \[
+   T=\frac1{\exp(A\log2-K\log3)-1}
+   \]
+   strictly between
+   \(11235001691093021257301\) and the next integer.  Multiplying this
+   interval by \(1+(2/3)^t\), and subtracting the certified
+   \(2^{-100}\) upper bound for \(2^{91}q^K\) inside that multiplier,
+   reproduced all 25 frozen \(n_t\) and their strict cent margins.  The
+   integer comparison
+   \[
+   1800\,2^{74+145}<3^{145}
+   \]
+   holds, while its \(r=144\) predecessor fails; monotonicity then controls
+   every \(r\ge145\).  Since the first exceptional representative is 154,
+   every exceptional fixed point lies strictly in \((n_t,n_t+1)\).
+
+   For the candidate clause, the orbit gap inequality gives
+   \[
+   2^{s_{m+1}+m}
+   <3^{s_m}(X^*+2^m)+2^{s_m+m}.
+   \]
+   Exact endpoint checks show that for \(t\le26\), \(r=114\) is attained
+   at the upper endpoint but \(r=115\) fails for every \(t\); with
+   \(r\le114\), \(h=138\) is attained at \(r=114\) but \(h=139\) always
+   fails.  Thus there are
+   \[
+   \sum_{t=2}^{26}(114-\max(16,t+2)+1)=2397
+   \]
+   admissible \((t,r)\)-pairs and at most \(2397\cdot137=328389\)
+   candidate triples.
 
 ### (d) Strongest attack and outcome
 
-Pending.
+The strongest attacks on the repaired mathematical core failed.  The old
+\((2,2,16)\) word still lies outside every listed unit interval, but it is
+nonexceptional and has residue \(6995964\ne0\), exactly outside the repaired
+interval sentence’s scope.  Strengthening the first-exception threshold from
+154 to 155 fails at the exact witness \((h,t,r)=(5846,11,154)\).  Moving the
+tail threshold down to 144 reverses its exact integer inequality.  The repaired
+proof-method sentence at `_proof.md:65–67` says precisely what the frozen AST
+does:
+
+```text
+ORDER_FACTORS=(2, 53, 40609)
+primitive_checks=[z^(p-1)==1, z^((p-1)/q)!=1 for q in ORDER_FACTORS]
+```
+
+The runnable commands were:
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/verify.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/independent
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/verify.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/controls \
+  --controls
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/proof_surface_attack.py \
+  --repo-root . --controls
+```
+
+They printed all real legs passing and five mathematical plus one
+proof-surface `CONTROL FLIPPED` lines.  Disjointness is structural: the author
+uses one BSGS solve per target and an \(1/3,1/5\) logarithm decomposition; this
+pass uses three quotient log tables plus CRT and the independent
+\(\log3=2\operatorname{atanh}(1/2)\) enclosure.  No author function or output
+was imported.
+
+The frozen-author reproduction, including its two planted metadata controls,
+is runnable as documented in `harness/lot2_l573/README.md`; it runs the author
+program only as the subject under test and never imports it into an independent
+leg.
+
+The strongest whole-row attack **succeeded** at the dependency boundary:
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/dependency_attack.py \
+  --repo-root . --parent-branch main.collatz.g0
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/dependency_attack.py \
+  --repo-root . --parent-branch main.collatz.g0 --controls
+```
+
+The first printed `REFUTATION EXHIBITED`: L575 is tier 0 live and lot 1 is
+`refuted-as-stated`, so both current-ledger and batch-internal readings fail.
+The control substitutes a tier-1, `refutation-failed` L575 and prints
+`CONTROL FLIPPED`, proving that the leg does not fail regardless of input.
 
 ### (e) Dependency check
 
-Pending.
+The sole sanctioned live read was
+`git show main.collatz.g0:math/lemmas.md`.  The parent branch resolved to
+`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
+`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+Every relevant status was plain `proved`, not `proved (stale)`.
+
+| Row | Actual use | Live tier | `standing: stale` |
+| --- | --- | ---: | --- |
+| L2 | fixed-point/cycle equation; declared | 2 | absent |
+| L229 | corner cell/window and conditional W92 composition; declared | 1 | absent |
+| L119 | named C8 hypothesis restated through conditional row L229 | 1 | absent |
+| L183 | named Theorem \(21'\) hypothesis restated through conditional row L229 | 1 | absent |
+| L370 | word-rung definition and window-population context; declared | 1 | absent |
+| L575 | valuation fence and \(r\le114,\ h\le138\) candidate caps; declared | 0 | absent |
+
+The frontmatter’s `depends_on: [L2, L229, L370, L575]` includes every direct
+load-bearing row.  L119 and L183 are the conditions already carried through
+L229’s conditional theorem, listed conservatively rather than treated as an
+omitted direct edge.  L369, L371, and L531 occur only in significance or
+lineage prose.
+
+Part (e) fails in both required readings:
+
+1. **Current ledger.** L575 is a load-bearing premise of the
+   candidate-relevance clause and stands at tier 0.
+2. **Batch internal.** L575 was verified first, but lot 1’s filed verdict is
+   `refuted-as-stated`.  The batch rule allows a same-report citation only if
+   the cited claim itself passes.
+
+The lot-1 refutations—the twin-duty sentence and stale check-count prose—do not
+mathematically falsify the exact L575 fence/caps used here; this verifier
+reproduced those caps independently.  They therefore inform the surviving
+fixed-cell fragment.  They cannot support the whole L573 row, because the
+batch rule is row-level rather than fragment-level.  The unconditional
+fixed-cell nonintegrality theorem consumes no L575 and survived, but the stated
+candidate-relevance clause does consume it.  Hence the only contract-compliant
+whole-row verdict is `refuted-as-stated`.
 
 ## Lot 3 — L574
 

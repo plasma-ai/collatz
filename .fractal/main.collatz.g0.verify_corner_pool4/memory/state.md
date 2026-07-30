@@ -9,17 +9,18 @@ updated: 2026-07-30T13:52:13Z
 
 # state
 
-Lot L575 is filed pre-adjudication as **refuted-as-stated**. Its repaired
-canonical proposition survived, but the claim page falsely says its plus-map
-laws hold verbatim on the positive `3x-1` twin: the exact cycle
-`5 --a=1--> 7 --a=2--> 5` instead obeys the transported `x-1` / residue-1
-dictionary. Independently, the frozen primary entry point advertises 15+12
-checks while a fresh run prints 15+13 = 28; the corrected-text control removes
-that mismatch. Further structural findings are that the top-level evidence
-entry point does not aggregate the sharpened first-deviation subleg and that
-load-bearing floor source L370 is absent from `depends_on`, although its live
-standing is tier 1 and non-stale.
+Lot L573 is filed pre-adjudication as **refuted-as-stated** on report-contract
+part (e). Its repaired proof-method sentence now matches the frozen
+prime-cofactor code, and its fixed-cell sparse-comb theorem survived an
+independent quotient-log/CRT class census plus a rational Archimedean
+reproduction. The census exhausted 337,650 pairs, found first exceptional
+triple `(r,h,t) = (154,5846,11)`, reproduced all 25 base floors, and confirmed
+the exact tail threshold 145 and candidate cap 328,389.
 
-The next dependency-ordered lot is L573. It may use L575 only as this batch’s
-candidate-standing predecessor and must be graded under L575’s filed
-refuted-as-stated outcome, never as support.
+The whole row nevertheless consumes L575 for its candidate-relevance clause.
+L575 remains tier 0 in the live ledger and lot 1 is `refuted-as-stated`, so
+both current-ledger and batch-internal readings fail. The exact L575 fence/caps
+survived and inform the fixed-cell fragment, but the batch rule forbids them
+from supporting the whole row.
+
+The next dependency-ordered lot is L574.
