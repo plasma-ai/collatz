@@ -55,6 +55,60 @@ certificate primitives are therefore structurally disjoint. Formula-direct
 full-window reconstruction separately attacks the author's disabled
 `eq21_pinch` predicate.
 
+### L579
+
+```sh
+/opt/homebrew/bin/timeout 600s \
+  .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/l579_disjoint.py \
+  --seed-limit 3000 --hop-cap 20000 --a-max 64 --b-max 40 \
+  --odd-max 33 --gap-max 6 --threshold-search-cap 1000 \
+  --output \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L579/results.json
+```
+
+The author advances \(T\) one step at a time, fixes the power-of-three
+exponent and recognizes powers of two, and cross-multiplies the telescope.
+This route jumps anchor blocks, fixes the power-of-two exponent and recognizes
+powers of three, and evaluates the telescope with exact `Fraction`s. It also
+checks the threshold by integer comparisons rather than the author's search
+predicate.
+
+### L580
+
+```sh
+/opt/homebrew/bin/timeout 600s \
+  .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/l580_disjoint.py \
+  --source-m-max 127 --d-max 3 --g-max 3 --bridge-w-max 3 \
+  --saturation-hops 8 --output \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L580/results.json
+```
+
+The author harvests raw forward shortcut-\(T\) orbits, while the delivered
+keeper chooses endpoints and solves backward. This third route exhausts
+bounded exponent words first and then solves THEOREM U algebraically forward.
+It checks every proper coordinate subsum directly and recovers the word from
+exact projective `Fraction` ratios.
+
+### L428
+
+```sh
+/opt/homebrew/bin/timeout 600s \
+  .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/l428_disjoint.py \
+  --blocks 500 --d-max 8 --g-max 8 --next-d-max 8 --m-max 511 \
+  --saturation-hops 8 --output \
+  .fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L428/results.json
+```
+
+The claim author expands abstract schedules point by point and uses reverse
+suffix maxima; the delivered keeper scans every later block triple. This
+third route proves the infinite schedule envelopes from closed anchor-time
+polynomials and exact first differences, without constructing a schedule or
+scanning its tail. It separately solves THEOREM U over a bounded
+exponent/mantissa box rather than harvesting orbits.
+
 Every leg's seed battery includes all twelve standing saturation skeletons
 \(2^N-1,2^N-3,2^N-5\) for \(N=32,64,128,256\).
 
@@ -78,6 +132,22 @@ Every leg's seed battery includes all twelve standing saturation skeletons
 | L578 next pd anchor replaced by next anchor | seed 27, anchor index 7 |
 | L578 \(O=0\) omitted | seed 1, anchor index 0 |
 | Author `eq21_pinch` before `or True` | seed 145, window `[218,109,164,82,41,62]` |
+| L579 LTE omits the \(+1\) | \(t=2\) |
+| L579 positive carry changed to negative | seed 1 |
+| L579 separation strengthened across carry signs | signed type `(1,1,-1)` |
+| L579 \(2^g-1\) changed to \(2^g+1\) in the cofactor control | seed 23, first hop |
+| L580 positive carry changed to negative | word `(1,1,1)`, mantissas `(1,1)` |
+| L580 endpoint primes omitted from the place set | the first retained endpoint with an odd prime |
+| L580 a ladder depth is dropped | the first retained width-2 bridge |
+| L580 projective labels are permuted | the first retained nonconstant word |
+| L580 \(v_2(x+1)\) changed to \(v_2(x-1)\) | seed \(2^{32}-1\) |
+| L428 backward gap \(2i\to2i-1\) | abstract block 3 |
+| L428 threshold \(5a\to4a\) | abstract block 3, run depth 2 |
+| L428 pd anchors replaced by all anchors | abstract block 2 |
+| L428 carry sign reversed | \((d,g,d',m,m')=(1,1,1,1,1)\) |
+| L428 cofactor carry \(2^g-1\to2^g+1\) | the \(23\to5\) hop \((3,4,1,3,3)\) |
+| L428 gap-one coprimality extended to \(g\le2\) | \((1,2,2,15,3)\) |
+| L428 schedule declared to be a positive orbit | backward block 1, which has no seed/value/mantissa fields |
 
 The saturation rows and exact witnesses are printed in
 `harness/runs/disjoint/*/{stdout.txt,results.json}`. A proposed
@@ -88,8 +158,11 @@ upper-bound left side; the L578 script uses the falsifiable
 ## Frozen author reruns
 
 Commands and output are preserved under
-`harness/runs/author_evidence/L577/` and
-`harness/runs/author_evidence/L578/`. In particular:
+`harness/runs/author_evidence/L577/` through
+`harness/runs/author_evidence/L580/` and
+`harness/runs/author_evidence/L428/`. Each directory contains the exact
+command, stdout, stderr, status, and any fresh/committed comparison. In
+particular:
 
 ```sh
 /opt/homebrew/bin/timeout 600s \
@@ -108,3 +181,11 @@ The fresh keeper JSON is byte-identical to the committed snapshot. The author
 main's matching “ALL INDEPENDENT CHECKS PASS” output does not rescue its
 `eq21_pinch` leg: the source makes that Boolean tautological with `or True`,
 and the local disjoint leg prints the exact unmasked counterexample.
+
+L579's primary output prints its advertised finite counts but also prints
+`N3_carry_plus_one: false`; its delivered keeper differs from the committed
+JSON in the embedded output path. L580's root and pre-repair keeper reruns
+byte-match their respective committed records. L428's root keeper,
+record-margin, and saturation reruns byte-match; its cofactor and large-census
+outputs reproduce the advertised counts. See the verdict report for the exact
+mathematical scope of each finding.

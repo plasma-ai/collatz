@@ -35,4 +35,17 @@ read from command output:
   3b0c8dd0", arrived 2026-07-30T09:28:25Z. Not KILL/STOP — seal held,
   not opened. Subject matches NODE.md's mission (same docket, same pin).
 
+## Iteration 44.2 re-check (all read from command output)
+
+- Merge-base re-run = `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` — literal
+  match to baseline; base unmoved.
+- Committed-clean: `git status` = "nothing to commit, working tree clean"
+  (44.1's seed dir now committed at `581b496d`); no MERGE_HEAD; merges
+  query printed nothing.
+- Pin resolves (`git cat-file -e` exit 0); frozen extraction intact at
+  `tmp/frozen-3b0c8dd0/`.
+- Subscriptions still EMPTY (`fractal radio subs` header row only).
+- Inbox unchanged: sole arrival remains `B2ADA3C7`; no new UUIDs; seal held.
+- Seed integrity grep printed nothing (exit 1).
+
 ***

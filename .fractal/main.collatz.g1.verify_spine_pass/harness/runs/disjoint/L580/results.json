@@ -1,0 +1,190 @@
+{
+  "bounds": {
+    "source_m_max": 127,
+    "d_max": 3,
+    "g_max": 3,
+    "bridge_w_max": 3,
+    "saturation_hops": 8,
+    "output": ".fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L580/results.json"
+  },
+  "arithmetic": "Python integers and Fraction only",
+  "generation": "exhaust bounded exponent words, then solve mantissas forward",
+  "widths": {
+    "W1": {
+      "candidate_source_word_pairs": 1728,
+      "integral_odd_chains": 147
+    },
+    "W2": {
+      "candidate_source_word_pairs": 15552,
+      "integral_odd_chains": 110
+    },
+    "W3": {
+      "candidate_source_word_pairs": 139968,
+      "integral_odd_chains": 94
+    }
+  },
+  "candidate_source_word_pairs": 157248,
+  "integral_odd_chains": 351,
+  "hop_checks": 649,
+  "proper_subsum_scans": 1000,
+  "place_support_checks": 1000,
+  "distinct_labeled_projective_tuples": 351,
+  "saturation": [
+    {
+      "N": 32,
+      "delta": 1,
+      "seed": 4294967295,
+      "first_depth": 32,
+      "hops_checked": 8
+    },
+    {
+      "N": 32,
+      "delta": 3,
+      "seed": 4294967293,
+      "first_depth": 1,
+      "hops_checked": 8
+    },
+    {
+      "N": 32,
+      "delta": 5,
+      "seed": 4294967291,
+      "first_depth": 2,
+      "hops_checked": 8
+    },
+    {
+      "N": 64,
+      "delta": 1,
+      "seed": 18446744073709551615,
+      "first_depth": 64,
+      "hops_checked": 8
+    },
+    {
+      "N": 64,
+      "delta": 3,
+      "seed": 18446744073709551613,
+      "first_depth": 1,
+      "hops_checked": 8
+    },
+    {
+      "N": 64,
+      "delta": 5,
+      "seed": 18446744073709551611,
+      "first_depth": 2,
+      "hops_checked": 8
+    },
+    {
+      "N": 128,
+      "delta": 1,
+      "seed": 340282366920938463463374607431768211455,
+      "first_depth": 128,
+      "hops_checked": 8
+    },
+    {
+      "N": 128,
+      "delta": 3,
+      "seed": 340282366920938463463374607431768211453,
+      "first_depth": 1,
+      "hops_checked": 8
+    },
+    {
+      "N": 128,
+      "delta": 5,
+      "seed": 340282366920938463463374607431768211451,
+      "first_depth": 2,
+      "hops_checked": 8
+    },
+    {
+      "N": 256,
+      "delta": 1,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639935,
+      "first_depth": 256,
+      "hops_checked": 8
+    },
+    {
+      "N": 256,
+      "delta": 3,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639933,
+      "first_depth": 1,
+      "hops_checked": 8
+    },
+    {
+      "N": 256,
+      "delta": 5,
+      "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639931,
+      "first_depth": 2,
+      "hops_checked": 8
+    }
+  ],
+  "mutation_failing_inputs": {
+    "reverse_mersenne_carry": {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "mantissas": [
+        1,
+        1
+      ],
+      "index": 0,
+      "left": 4,
+      "mutated_right": 2
+    },
+    "omit_endpoint_primes": {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "mantissas": [
+        9,
+        7
+      ],
+      "omitted_primes": [
+        7
+      ],
+      "offending_term": 28
+    },
+    "drop_depth_from_ladder": {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "true_A1": 2,
+      "mutated_A1": 1
+    },
+    "permute_labeled_coordinates": {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mutated_recovery": null
+    },
+    "drop_positive_depth": {
+      "terms": [
+        1,
+        2,
+        -2,
+        -1
+      ],
+      "zero_subset": [
+        1,
+        2
+      ],
+      "interpretation": "d=d'=0,m=m'=1,g=1"
+    },
+    "anchor_minus_one": {
+      "seed": 4294967295,
+      "true_v2_x_plus_1": 32,
+      "mutated_v2_x_minus_1": 1
+    }
+  },
+  "failures": [],
+  "all_pass": true
+}

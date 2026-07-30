@@ -1,0 +1,13 @@
+PASS  bridge_identity  failures=0
+PASS  nondegenerate_hop  failures=0
+PASS  ratio_recovery  failures=0
+PASS  sunit_four_term  failures=0
+PASS  theorem_u  failures=0
+PASS  two_odd_census  failures=0
+PASS  valuation_ladder  failures=0
+PASS  mut_carry_reversed_fires
+PASS  mut_degenerate_sum_fires
+PASS  mut_ladder_shuffled_fires
+PASS  mut_plus_one_dropped_fires
+work: {"bridge_windows": 1650930, "cases": 2069, "hops": 334324, "saturation_members": 513}
+wrote .fractal/main.collatz.g1.verify_spine_pass/harness/runs/author_evidence/L580/results.json

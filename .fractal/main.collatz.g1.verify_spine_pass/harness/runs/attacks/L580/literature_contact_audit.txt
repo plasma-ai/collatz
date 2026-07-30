@@ -1,0 +1,264 @@
+PRIMARY CONTACT DOWNLOADS
+An attempted publisher fetch from www.impan.pl failed to connect; no output from it was used. The arXiv author preprint is used below.
+tmp/references/L580/rozier_terracol_2502.00948.pdf bytes=411893 sha256=cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883
+tmp/references/L580/simons_2205.10582.pdf bytes=229170 sha256=5cd6b0cb0f0ff2a0609c2cca13f1bbde8789034fded8fd9562dc410385ae82b4
+tmp/references/L580/kontorovich_miller_math0412003.pdf bytes=362268 sha256=d1f905b7e34c454ac4f615d809518160429335801b771a1e5c0919e525ced1e7
+--- Rozier--Terracol: conjectural dependency and Rhin consequence ---
+840-called total stopping time) and the maximum excursion of a positive integer (see
+841-Definition 5.2). We propose starting with the weak formulation below regarding the
+842-delay as it is sufficient for our purposes.
+843:Conjecture 6.2. There is a positive constant α such that, for all n ≥ 2,
+844-                                  dT (n) ≤ α log n.                              (15)
+845:   It is straightforward to derive from Conjecture 6.2 that there is another positive
+846-constant β such that, for all n ≥ 2,
+847-                                    MT (n) ≤ nβ .                                (16)
+848-    According to the heuristic approaches presented in [10, 19] (see also [12, p11]),
+849-these upper bounds are expected to hold with α = 41.677 . . . + ε and β = 2 + ε for
+850-every ε > 0 and for every n sufficiently large (i.e., for n ≥ Nε where Nε depends only
+851-on ε). Empirically, they are satisfied with α = 37 and β = 2.6 for every n ≥ 2 tested
+852-so far, as reported in [10, Tables 1 and 3] (see also “Gamma” and “Path” records in
+853-[18] for the latest update on numerical data).
+854:    Assuming Conjecture 6.2 is true, one can study its implications regarding the
+855-number of paradoxical sequences. Hence, let us consider a paradoxical sequence
+856-Ωj (n) with n > 2. Let h denote the harmonic mean of the q odd terms of Ωj−1 (n)
+857-and let m be the smallest of these terms. Since m is odd and greater than 1, we have
+858-                        3 ≤ m ≤ n ≤ T j (n) ≤ MT (m) ≤ mβ
+859-
+860-                                         18
+861-by applying (16) to the integer m, so
+--
+892-                                                         3
+893-   Clearly, the inequalities in (20) and (21) have finitely many solutions (j, q). This
+894-can be shown using either Baker’s theorem on linear forms in logarithms [2, p22] or
+895:the effective result of Rhin [17], which was obtained from a computer-aided proof
+896-and appears in several papers [20, 21] dealing with Collatz cycles.
+897-
+898:Proposition 6.3. (Rhin) If u0 , u1 , u2 are rational integers such that
+899-
+900-                                 H = max (|u1 |, |u2 |) ≥ 2,
+901-
+902-then the form Λ = u0 + u1 log 2 + u2 log 3 verifies
+903-
+904-                                       |Λ| ≥ H −13.3 .                            (22)
+905-
+--
+918-leftmost expression could otherwise be made arbitrarily close to zero, contradicting
+919-the above condition. For instance, when we set α = 42 and β = 3, the bound
+920-j < 17 397 holds.
+921:    In summary, heuristic arguments and numerical evidence support Conjecture 6.2
+922:which, if true, implies that the number of paradoxical sequences is finite.
+923-
+924-
+925-Acknowledgements
+926-The authors are grateful to Christian Boyer who played a decisive role by connecting
+927-them. They also would like to thank the referees for their suggestions that helped
+928-improve the presentation.
+929-
+--
+973-bound appears in a less general form in the recently published paper of Knight [9,
+974-Lemma 3.3]. It was directly derived from a seemingly forgotten result of Ellison [6,
+975-Theorem 3]. In the present context, the main interest of (24) is that it is stronger
+976:than Rhin’s Proposition 6.3 for small j and q. This leads to an easy proof of Lemma
+977-B.2.
+978-
+979-Lemma B.1. For every positive integers j and q with q > 12, there holds
+980-                                                 2.56q
+981-                                   2j − 3q >           .                          (24)
+982-                                                   2
+983-Proof. Let ∆ = 2j − 3q and let ρ = log2 3. First, we assume q > 18 and distinguish
+--
+1161-[16] T. Oliveira e Silva, Empirical verification of the 3x + 1 and related conjectures,
+1162-     published in [12], 189–207.
+1163-
+1164:[17] G. Rhin, Approximants de Padé et mesures effectives d’irrationalité, in
+1165-     Séminaire de Théorie des Nombres, Paris 1985–86, Progr. Math. 71 Birkhäuser
+1166-     Verlag, 1987, 155–164.
+1167-
+1168-[18] E. Roosendaal, On the 3x+1 problem, web site available at http://www.ericr.
+1169-     nl/wondrous/ (accessed 21 March 2025).
+1170-
+1171-[19] O. Rozier, The 3x + 1 problem: a lower bound hypothesis, Funct. Approx.
+--- Simons: Baker section vs divergent section ---
+417-             9            6475             113
+418-            10          13226             2651
+419-
+420:2.4     Application of transcendence theory
+421-Transcendence theory shows that linear forms in logarithms of integers cannot be too small in
+422-terms of their coefficients. The original paper of Baker [Ba] gives a lower bound for a linear form
+423-in n logarithms. Laurent a.o. [LMN] give a bound for two logarithms and Rhin [Rh] derived a
+424:sharper lower bound for the specific case x log 2 + y log 3. The result of Baker supplies a lower
+425-bound for Λ of P (a, b, c, d). Corollary 6 supplies an upper bound for Λ as a function of L and m.
+426-For fixed m the upper bound is a negative exponential function of L which for large L is smaller
+427-than the lower bound of Baker and this latter bound is polynomial in L. So for each m the upper
+428-bound for L can be computed. This proves the computability part of theorem 2(1).
+429-
+430-
+--
+698-length from 2 to 118, maximal element from 14 to 214 649.
+699-
+700-
+701:5     Divergent trajectories
+702-5.1    Introduction
+703-The conjecture for the Collatz sequence is that all trajectories end in the cycle (1, 2). For the Collatz
+704-permutation sequences the analogous conjecture is that all trajectories are either one of the 4 known
+705-cycles or divergent. Numerical evidence and transcendence theory lead to the common conjecture
+706-of a finite number of cycles. For the Collatz sequence this implies that divergent trajectories can
+707-exist, for the Collatz permutation sequences this implies that divergent trajectories must exist.
+--
+742-
+743-
+744-                                                    13
+745:5.3      Theoretical conditions for divergent trajectories
+746-Let d > 2. Let xi , r0 , . . . , rd−1 ∈ Z, m0 , . . . , md−1 ∈ N with ri ≡ imi (mod d). Matthews [Ma]
+747-introduced the generalized Collatz function T : Z → Z.
+748-                      mi xi − ri
+749-       xi+1 = T (xi ) =            if xi ≡ i (mod d)
+750-                          d
+751-                                                                                                Qd−1
+--
+882-For permutations of lemma 16 our method to find cycles and divergent trajectories must be adapted
+883-                                                                             cd
+884-in a nontrivial way, since increasing subsequences do not have a fixed ratio ab anymore. In general
+885:a linear form in three or more logarithms appears. Then Baker’s result to find an upper bound for
+886-the cycle length is still applicable, however reducing the upper bound becomes nontrivial.
+887-
+888-    Let ai , bi , ci , di |i = 1, · · · N ∈ N0 . Consider the function f : N0 → N0 defined by
+889-                               
+890-        a1 n + b1             
+891-                                      c1 n + d 1
+--- Kontorovich--Miller: measure-side/finite-type role ---
+48-                                                Date: October 22, 2018.
+49-                                                2000 Mathematics Subject Classification. 11K06, 60A10, 11B83, 11M06 (primary), 60F05,
+50-                                             11J86, 60J65, 46F12 (secondary).
+51:                                                Key words and phrases. Benford’s Law, Poisson Summation, L-Function, 3x + 1, Equidistri-
+52-                                             bution, Irrationality Type.
+53-                                                                                             1
+54-2                  ALEX V. KONTOROVICH AND STEVEN J. MILLER
+55-
+56-
+57-prove the theorems in sufficient generality to include other systems. Roughly, the
+58-distribution of digits of values of L-functions near the critical line and the ratio of
+--
+83-Recall g(T ) = o(1) means g(T ) → 0 as T → ∞, and g(T ) ≪ h(T ) or g(T ) =
+84-O(h(T )) means there is some constant C such that for all T sufficiently large,
+85-|g(T )| ≤ Ch(T ). Our proof of the Benford behavior of the 3x + 1 problem uses the
+86:(irrationality) type of logB 2 to control the errors; a number α is of type κ if κ is
+87-the supremum of all γ with
+88-                                                  p
+89-                            limq→∞ q γ+1 min α −      = 0.                        (1.1)
+90-                                          p       q
+91-By Roth’s theorem, every algebraic irrational is of type 1. See for example [HS, Ro]
+92-for more details.
+93-
+--
+199-is log10 2, and this can easily be generalized to Benford behavior for any first digit.
+200-
+201-
+202:           3. Poisson Summation and Equidistribution modulo 1
+203-                            −→                             →
+204-                                                           −
+205-   We investigate systems XT converging to a system X with associated loga-
+206-                   −−→
+207-rithmic processes YT,B . For example, take some function g : R → C and let
+208-→
+209-−                       −→                                       →
+--
+243-Definition 3.1 (Benford-good). Systems YT,B with cumulative distribution func-
+244-tions FT are Benford-good if the FT satisfy (3.1), the probability density f satisfies
+245-                                                 P           P
+246:sufficient conditions for Poisson Summation ( n f (n) = n fb(n)), and there is
+247-a monotone increasing function h(T ) with limT →∞ h(T ) = ∞ such that f and ET
+248-satisfy
+249-Condition 1. Small tails:
+250-    FT (∞) − FT (T h(T )) = o(1),        FT (−T h(T )) − FT (−∞) = o(1).         (3.2)
+251-        BENFORD’S LAW, VALUES OF L-FUNCTIONS AND THE 3x + 1 PROBLEM                   5
+252-
+253-
+--
+263-                             |k|≤T h(T )
+264-
+265-for all 0 ≤ a < b ≤ 1.
+266:    In all our applications f will be a Gaussian, in which case the Poisson Summation
+267-Formula holds. See for example [Da] (pages 14 and 63).
+268-    Condition 1 asserts that essentially all of the mass lies in [−T h(T ), T h(T )]. In
+269-applications T will be the standard deviation, and this will follow from Central
+270-Limit type convergence.
+271-    Condition 2 is quite weak, and is satisfied in most cases of interest. For example,
+272-if f is differentiable and f ′ is integrable
+273-                                        (as is the case if f is the Gaussian density),
+--
+317-6                  ALEX V. KONTOROVICH AND STEVEN J. MILLER
+318-
+319-
+320:any fixed x. Our assumptions on f allow us to apply Poisson Summation to g, and
+321-we find
+322-       X x + k        X             X               X
+323-          f           =     gx (k) =      gbx (k) = T    e2πixk fb(T k).   (3.6)
+324-               T
+325-      k∈Z                     k∈Z               k∈Z                   k∈Z
+326-
+327-Let [a, b] ⊂ [0, 1]. By Condition 1 and (3.1),
+--
+613-L-function are Benford-good. As η is a Gaussian it satisfies the conditions for the
+614-                                                       −
+615-                                                       →
+616:Poisson Summation Formula, and the log-process YT = log |L(σT + it, f )| satisfies
+617-(3.1). Thus to apply Theorem 3.3 it suffices to show η, FT and ET satisfy Conditions
+618-1 through 3 for some
+619-                   √ monotone increasing function h(ψT ) with limT →∞ h(ψT ) = ∞.
+620-We take h(ψT ) = log ψT .                                                √
+621-   Condition 1 is immediately verified. To show F√ψT (∞) − F√ψT ( ψT h(ψT )) =
+622-o(1) we use (4.12) to conclude the contribution from the error √ is o(1), √
+623-                                                                          and then note
+--
+968-                         m                                2m
+969-       In practice this implies that for the ℓ we must study, there is negligible
+970-       variation in the Gaussian for k ∈ Iℓ .
+971:     • By Poisson Summation (see page 63 of [Da]),
+972-                      ∞            ∞
+973-                  1 X −n2 π/σ2    X      2  2
+974-                         e     =      e−n πσ ,             σ > 0.             (5.14)
+975-                  σ n=−∞         n=−∞
+976-
+977-                               2m
+978-       We often take σ 2 = πM    2 , and use this to calculate the main term (as
+--
+1059-                       + o(1).
+1060-  The sums over |ℓ| ≤ mh(m)
+1061-                         M     of the first and fourth pieces of (5.20) are handled
+1062:by Poisson Summation. We have for the first piece that
+1063-        X                       
+1064-               (b − a)M      ℓM
+1065-                  √      η √
+1066-        √
+1067-         mh(m)
+1068-                    m          m
+1069-     |ℓ|≤       M
+--
+1242-support the claim that the iterates of both maps obey Benford’s law.
+1243-
+1244-                         6. Conclusion and Future Work
+1245:    The idea of using Poisson Summation to show certain systems are Benford is
+1246-not new (see for example [Pin] or page 63 of [Fe]); the difficulty is in bounding the
+1247-error terms. Our purpose here is to codify a certain natural set of conditions where
+1248:the Poisson Summation can be executed, and show that interesting systems do
+1249-satisfy these conditions; a natural future project is to determine additional systems
+1250-that can be so analyzed. One of the original goals of the project was to prove
+1251-that the first digits of the terms xm in the 3x + 1 Problem are Benford. While
+1252-the techniques of this paper are close to handling this, the structure theorem at
+1253-our disposal makes 3 xm         the natural quantity to investigate (although numerical
+1254-                     ( 4 ) m x0
+1255-investigations strongly support the claim that for any generic seed, the iterates of
+--
+1434-
+1435-   We expect paths to decay for negative drift and escape to infinity for positive
+1436-drift. All results on Benford’s Law for the (3x + 1)-Problem, in particular Theorem
+1437:5.3, generalize trivially to all (d, g, h)-Maps, with the (irrationality) type of logB d
+1438:the generalization of the (irrationality) type of logB 2; note Theorem B.1 is easily
+1439-modified to analyze logB d.
+1440-24                     ALEX V. KONTOROVICH AND STEVEN J. MILLER
+1441-
+1442-
+1443-                                           References
+1444-[BPY]   P. Baine, J. Pitman and M. Yor, Probability Laws Related to the Jacobi Theta and Rie-
+1445-        mann Zeta Functions, and Brownian Excursions, Bulletin of the AMS, Vol 38, Number
