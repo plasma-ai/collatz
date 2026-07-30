@@ -118,6 +118,30 @@ nothing on the other three.
   positive end and the range shift to tau_{1(4),2(6)}. But the output
   is exactly the component-partition invariant D3's exclusion clause
   forbids, and it carries no G_5 calibration.
+- *D1 -> D3 frontier after the interface audit.* A deletion-form
+  assembly of the recorded-transport obstruction — encode the marked
+  interface as (unmarked words, global bit), then delete the bit — is
+  refuted: the twins' unmarked component-word partitions agree while
+  the interface's admitted global bit \(I=c\) separates the marked
+  twins. The pair-form classification, filed as
+  [[wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
+  at tier 0, retains that bit and proves on all of \(\mathbb Z\) that
+  every interface-factoring invariant is a function of (realized
+  tail-class partition, \(c\)) — on cycle-bearing components, of the
+  primitive component-word partition and \(c\). At interpreted fixed
+  sign the bit is constant across components, so it supplies no
+  component-separating coordinate beyond the itinerary data; across
+  the twin swap it is sharp and cannot be deleted. The classification
+  leaves the cell open: L586 has not survived an independent pass; two
+  shortcut derivations of the walling are dead on the record (the
+  [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/routes/finite_resolution_blindness_walling/_index|finite-resolution
+  blindness route]] on the door's own shelf, and "classify harder,"
+  exhausted by the classification itself being maximal); the
+  [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable/_index|clause-(iii)
+  lead]] records that the door bar's word "non-tautologically" is not
+  adjudicable as an extensional condition, so the residual call there
+  is the owning front's; and genuinely external non-factoring class
+  constructions lie outside L586's scope.
 - *Schreier to boundary (D3 -> D2).* Each of Kohl's three class
   transpositions acts on its interchanged classes by a partial affine
   map, and the three forward germs are exactly the affine alphabet
