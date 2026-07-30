@@ -168,16 +168,17 @@ cycle side (Steiner; Simons–de Weger — cited on L328's page; Hercher's
 current champion tables per the cycle-lineage lead). On the divergent
 side the sweep of record found no printed statement of (i) the
 anchor-hop four-term S-unit application, (ii) the endpoint-only bridge
-sums, or (iii) the bounded-endpoint exclusion — with two NAMED CONTACTS
-any novelty language must carry: the **Rozier–Terracol conditional**
-(Discrete Mathematics 349 (2026) 115167 — divergent-side consequences
-CONDITIONAL on their Conjecture 6.2, not unconditional results in our
-currency) and **Krasikov–Matthews (2005)** (measure-side density
-statements, not per-orbit hop statements). This card claims
-corpus-internal novelty of the ASSEMBLY only, stated against those two
-contacts; the sweep's report of record is the scout's divergent-side
-verdict page (`math/.../scout 19.3 filing — path pinned at the 3.7
-merge`; until the merge, cite as: scout 19.3 verdict, radio of record).
+sums, or (iii) the bounded-endpoint exclusion — with three NAMED
+CONTACTS any novelty language must carry: the **Rozier–Terracol
+conditional** (Discrete Mathematics 349 (2026) 115167 — divergent-side
+consequences CONDITIONAL on their Conjecture 6.2, not unconditional
+results in our currency), **Kontorovich–Miller 2005** (Acta Arith. 120
+— Baker certifies the irrationality type of the fixed base constant
+`log_B 2` for a measure-side Benford limit; no orbit quantity priced),
+and **Simons 2022** (arXiv 2205.10582, preprint — Baker applied to
+cycles only). This card claims corpus-internal novelty of the ASSEMBLY
+only, stated against those contacts; the sweep's report of record is
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/cycle_lineage_prior_pass/_index|cycle_lineage_prior_pass]].
 
 ## Roadmap
 

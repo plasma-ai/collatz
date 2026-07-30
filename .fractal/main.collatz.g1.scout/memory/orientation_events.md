@@ -16,6 +16,25 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.1 — PREPARE/parent-commit timing race; parent merge performed at PLAN (disclosed)
+
+PREPARE (harness 19.5, step 901, exit 0) truthfully recorded a no-op
+parent merge and wrote its delta 2 contingency ("the steer-named SUST
+lead has NOT arrived"); the parent committed 3.6 (`a43c9c6a`) at
+06:32:42Z — 89 seconds after PREPARE ended — so the brief was accurate
+at write and stale at PLAN. The PLAN seat performed the merge
+(`e5a6c0dc`; precedent: the 19.4 SYNC-side merge), resolved the one
+conflict (`L580/leads/cycle_lineage_prior_pass/_index.md` — ours, the
+full 19.3 sweep record, plus the parent's novelty-flag sentence
+grafted), re-ran regen + gates (clean), and re-aimed the plan WITH the
+merged SUST lead's text, mooting the brief's contingency. Not a PREPARE
+miss — a race inherent to reading the parent branch at a point in time;
+the workaround of record is PLAN spot-checking the parent tip against
+the brief's pre-merge hash (which caught it here). Discrepancy carried
+to COMMIT: the parent's compressed conflict text says "Krasikov–Matthews
+measure-side"; the sweep verdict of record says Kontorovich–Miller 2005.
+First occurrence — not yet a pattern.
+
 ## 19.2 — SURVEY fan-out burn ran ~2× the width-6 calibration datum; budget-killed at threshold (1st occurrence; pricing gap)
 
 The 19.2 fan-out (run wf_6c0a7e4d-5ca, width 6, pins correct, seat held

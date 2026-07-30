@@ -4,9 +4,10 @@ desc: |
   L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
   route; conditional on the L591 archimedean import for the u ≠ 1
   face): past an explicit depth δ*(M) no positive-clearance pd anchor
-  of a divergent orbit has both pair mantissas ≤ M, and under H1 the
-  pair-max bank law max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd
-  anchors. Pair-max at density 1/2; levels, never increments. Map: T.
+  of a divergent orbit has both pair mantissas ≤ M, and under H1,
+  qualitatively, max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors —
+  no explicit rate stated. Pair-max at density 1/2; levels, never
+  increments. Map: T.
 tags: []
 sources: []
 id: L595
@@ -46,12 +47,15 @@ statement: |
   positive-clearance pd anchor past the value-floor index with
   δ_n ≥ δ*(M) has both m_n ≤ M and m_{n+1} ≤ M. (For u_n = 1 the import is
   not consumed: L328's measure gives ε_n > 1/(360·(O^w_n)^{13.3}) — tier
-  read live.) (5) THE H1 COROLLARY (TENDING consumed at L577(E) exactly):
-  under H1, eventually always along pd anchors,
-  max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ with explicit
-  φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — equivalently, for every M the low-bank
-  pd anchors eventually have no two consecutive members; the sub-stream
-  {n : m_n > M} has gaps ≤ 2. (6) SCOPE, LOUD: pair-max at density 1/2,
+  read live.) (5) THE H1 COROLLARY (Conditional, like the engine it
+  applies; TENDING consumed at L577(E) exactly — QUALITATIVE, no rate):
+  under H1, for every M the low-bank pd anchors eventually have no two
+  consecutive members — eventually always along pd anchors,
+  max(log2 m_n, log2 m_{n+1}) → ∞, and the sub-stream {n : m_n > M} has
+  gaps ≤ 2. NO explicit lower rate is stated: a displayed φ(Q) would need
+  the inverse of the monotone δ*(M) with a named positive constant and an
+  explicit onset — deriving that inverse is owed work on the roadmap, not
+  a statement here. (6) SCOPE, LOUD: pair-max at density 1/2,
   never per-anchor; bank LEVEL, never increments; no bar clause of
   break_ledger_rate cleared; the pairwise engine survives deleting H1
   (shared/L528-side credit, like every fragment); the corollary breaks at
@@ -93,11 +97,12 @@ program whose bounded-bank pd-pair corner this claim closes conditionally]].
 
 ## Significance
 
-The bounded-bank consecutive-pd-pair kill on the anchor stream: past the
+The bounded-bank consecutive-pd-pair kill on the anchor stream, Conditional
+on the archimedean import (L591, interface C1) on its `u ≠ 1` face: past the
 explicit depth δ*(M), a divergent orbit's positive-clearance pd anchors never
-carry two consecutive mantissas ≤ M, and under H1 the pair-max bank law
-max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ holds eventually always along pd
-anchors. This is exactly the corner
+carry two consecutive mantissas ≤ M, and under H1 the pair-max bank level
+max(log2 m_n, log2 m_{n+1}) → ∞ eventually always along pd anchors —
+qualitative, no explicit rate. This is exactly the corner
 [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](a) leaves open on
 the pd substream (consecutive low pairs), addressed archimedean-ly on the
 fiber-condition identity with no gap hypothesis. The residue between this
@@ -128,30 +133,48 @@ discipline, and nothing on convergent orbits reaches δ*(M).
 Proved, tier 0 — author-recorded, at rung Conditional: the `u ≠ 1` face is
 conditional on the archimedean three-log import (L591, interface C1/(I.1));
 the `u = 1` face runs on L328 (tier 1) and is import-free. An independent
-re-derivation of the budget chain is commissioned; no independent
-fresh-context pass yet. The statement records its rung honestly; nothing
-here promotes.
+fresh-context adversarial pass, charged to refute and reading only bytes
+at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, verified every
+C1/Matveev hypothesis under the actual instantiation, certified the δ*(M)
+crossing on a disjoint exact-rational route
+(δ*(1) = 35,951,313,184,772, δ*(3) = 259,805,692,301,158,
+δ*(9) = 528,922,733,917,028, the all-later quantifier certified at each),
+and failed to refute the pairwise engine or the qualitative corollary; the
+refuted surface was a former explicit rate display
+φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — its c'' was never defined and the
+load-bearing inversion of δ*(M) was never derived — so the statement now
+carries the surviving qualitative corollary only, with the inversion
+recorded as owed work below. Tier stays 0: the row consumes
+L577/L578/L579 at tier 0 (the pooled dependency-ordered verify pass is
+staged). The statement records its rung honestly; nothing here promotes.
 
-## External novelty: UNCHECKED, and blocking
+## Priority: UNCHECKED, and blocking
 
 Linear forms in logarithms applied to 3x+1 structures are classical on
-the cycle side (Steiner; Simons–de Weger). No published application to
-the divergent-side pd/witness structure is known to this corpus, but the
-primary-source pass has not run — it rides the scout's docket beside the
-import row's transcription task. No novelty language until it lands.
+the cycle side (Steiner; Simons–de Weger). Whether the divergent-side
+pd/witness application appears in print is UNCHECKED — the primary-source
+pass has not run; it rides the scout's docket beside the import row's
+transcription task. Until it lands, this card asserts nothing about
+priority, in any wording.
 
 ## Roadmap
 
 - [x] Statement, proof, and runnable evidence filed; the source route on
   L428's ladder points here.
-- [ ] Independent re-derivation of the budget chain (commissioned).
-- [ ] Primary-source novelty pass (scout docket; blocking for any novelty
-  language).
+- [x] Independent fresh-context adversarial pass (run at the pin above;
+  the engine and the qualitative corollary survived; the undefined-rate
+  display excised from the statement).
+- [ ] The owed quantitative form: derive an explicit φ by inverting the
+  monotone δ*(M) — a named positive constant, an explicit onset, and the
+  inequality δ*(2^{φ(Q)}) ≤ Q/5 past it. Owed work; no rate display
+  returns to this card before it lands, with its own evidence leg.
+- [ ] Primary-source priority pass (scout docket; blocking — the card
+  asserts nothing about priority until it lands).
 - [ ] The named residue toward the rank-1 door's bar: single-sided low
   returns, pair-max localization, levels → increments (the source route's
   docket).
 
 **Next:**
 
-1. The commissioned outside re-derivation of the budget chain.
+1. The pooled dependency-ordered verify pass over the consumed spine rows.
 2. The scout's primary-source pass on the divergent-side application.

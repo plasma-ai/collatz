@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T06:38:15Z
+updated: 2026-07-30T06:38:45Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads

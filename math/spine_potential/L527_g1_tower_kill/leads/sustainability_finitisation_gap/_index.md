@@ -8,12 +8,13 @@ desc: |
   beyond L527 is the finitisation step, exhibited non-free by a
   dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
   with its computational record and calibration, the R-A
-  pd-sparsity law, and the FS-escape steer.
+  pd-sparsity law, and the FS-escape steer with its negative
+  answer.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T09:04:59Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap
@@ -22,9 +23,11 @@ updated: 2026-07-30T05:50:00Z
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/evidence/_index|evidence/]]: The R-A pd-sparsity check (record ledger exact on 14,727 maximal
 stretches, depth-supply cap, assembled sparsity law at V in
-{1,2,4,8}, coefficient control firing everywhere) and the
-independent SUST recomputation (exact Δ identity, exhaustive
-pd/clock-horizon table B = 1..16), run by a thin exit-0 driver.
+{1,2,4,8}, coefficient control firing everywhere), the independent
+SUST recomputation (exact Δ identity, exhaustive pd/clock-horizon
+table B = 1..16), and the FS-escape instrument battery (the
+transfer-law probe of record, an independent audit, and two
+re-derivations on disjoint bands), run by a thin exit-0 driver.
 
 ***
 
@@ -336,14 +339,14 @@ proof of it must consume pd-anchor structure — the `Q`-recursion and
 financing laws — not sequence combinatorics. This pins WHERE the
 finitisation proof must live.
 
-## The FS-escape steer (design guidance, no result)
+## The FS-escape steer, and its answer
 
 [[wall/wallb/connector/L331_prepayment_ledger/_index|L331]]'s THEOREM
 FS makes every fixed-integer-shift instrument — SUST's currency
 included, since `Q` is the `s = 1` germ `D3` — residency-blind at the
 (19,30) ladder; its COROLLARY TG names the escape: rational-shift
 germs `v_2(4bx + a)` read remaining residency as a countdown,
-minus-side. The next instrument question, stated exactly:
+minus-side. The instrument question the steer posed, stated exactly:
 **re-denominate the sustainable-horizon invariant in the realized-core
 rational-shift menu `{a_cell/(4·b_cell)}`** — does a rational-shift
 SUST variant see what the fixed-shift one is blind to, and do L331's
@@ -354,9 +357,126 @@ TG are machine-run at the (19,30) ladder only; the ladder is a
 corridor/cycle-core object and transfer to divergent orbits needs its
 own argument; consuming L331 prices its own verification.
 
+**The steer is answered — negatively, and the answer is general.** The
+countdown is a phase-return law (a full-period matched-phase law, never
+a same-fixed-germ law at intermediate anchors), and the fixed menu is
+dead by the resolution law — the rational-shift menu obstruction record
+on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|the
+rank-1 door]] carries the law; the instrument record below carries the
+full account.
+
+## The FS-escape instrument record (the steer's answer; five-field form)
+
+**The verdict (tier 0, author-recorded). The steer is answered
+NEGATIVELY, and the answer is general.** The transfer laws and the
+battery carry two independent same-chain machine passes (independent
+implementations, disjoint bands) — not tier 1, the passes are
+same-chain; rungs are marked per item.
+
+*The instrument.* Re-denominate the sustainable-horizon read from the
+integer germ `x + s` to the rational-shift germ `G_{a,b}(x) = 4bx + a`
+carrying the realized-core menu `{a_cell/(4·b_cell)}` — the object
+[[wall/wallb/connector/L331_prepayment_ledger/_index|L331]]'s THEOREM CC
+names as the only reader of residency. (L331's fences, listed verbatim
+in the steer above, ride here unchanged.)
+
+*Five-field record.*
+
+- **Would-deliver.** A finite rational-core menu plus (i) an H1-to-menu
+  coverage theorem forcing sustained deep reads and (ii) a
+  per-seed-class finite-horizon theorem would supply the door's missing
+  global anti-saturation input. Neither is proved.
+- **Reduction.** None. Conditional only, through the recorded SUST
+  implication; the germ construction does not establish its hypotheses.
+- **First increment (rung `Candidate proof`; independently re-derived)
+  — the transfer laws, and the repaired value ceiling.**
+  The exact sign-site `2G(Tx) = 3G(x) + (4b − a)` (odd) and
+  `2G(Tx) = G(x) + a` (even) — the map's `+1` enters as the odd carry
+  `4b − a`, which vanishes exactly at the integer shift `s = 1`, so
+  THEOREM FS's blindness and the clean `v2(T(x)+1) = v2(x+1) − 1`
+  recursion are the same fact. The composed one-hop law on THEOREM U
+  hops: `2^{d+g}·G(x′) = 3^d·G(x) + K` with the carry
+  `K = 4b(3^d − 2^d) + a(2^{d+g} − 3^d)`, i.e.
+  `K = 4b·2^d(2^g − 1) + (a − 4b)(2^{d+g} − 3^d)`, and a three-branch
+  valuation law whose **equality branch is indispensable** — it is the
+  generic branch here (43,750 of 50,000 hops; the minimum rule is wrong
+  on every one of them). The phase-transport law: with
+  `a→ = (3^d·a + 4b(2^d − 3^d))/2^{d+g}` the carry vanishes and
+  `2^{d+g}·G_{a→,b}(x′) = 3^d·G_{a,b}(x)`; over a returning period of
+  length `N` with `O` odd letters this is `2^N·G(T^N x) = 3^O·G(x)`.
+  The exact inclusive block recursion `Q_r = max(R_r, Q_{r′} − 2(d′+g))`
+  where `R_r` is the maximum over the whole gap-plus-run — **it does not
+  reduce to L577(C)'s `max(0, 3d′ − 2g)`**, because the rational read is
+  nonzero on even points; the missing local phase term is exactly this
+  difference.
+  The value ceiling, repaired (rung `Candidate proof`):
+  `D₃^{(a,b)}(x) ≤ 3·log₂(4bx + a)`, exact integer form
+  `2^{D₃^{(a,b)}(x)} ≤ (4bx + a)³` — **valid exactly under
+  `a ≥ 4b > 0`, FALSE without it** (witnesses `(a,b,x) = (8,3,1)`:
+  `G = 20`, `k = 1` score 13, `2¹³ = 8192 > 8000`; and `(4,3,3)`:
+  score 16, `65536 > 64000`). The attainment of the defining max needs
+  only `a, b > 0`, via `T^k(x) + 1 ≤ (3/2)^k(x+1)` and the certificate
+  `3³ < 2⁵`. The committed `(19,30)` germ satisfies the repaired
+  hypothesis. **The unhypothesised form must never be displayed** — it
+  was the pose's own statement and it is wrong.
+- **Kill tests (executed).** The six standing SUST fixtures, the affine
+  covariance battery, and the constant-stride ghost. Outcomes: the
+  near-critical staircase, `g = 1` escape, and record-margin fixtures
+  are **silent** — every deep pd anchor reads the constant 3 while
+  ordinary clearance reaches 409 / 217 / 241; the Mersenne post-tape
+  windows realize the corridor word `10110110` twice strictly after
+  tape exhaustion with access payment 0 and reads 10 and 12; the germ
+  family is exactly affine-covariant (`T_c(cx) = c·T_1(x)`,
+  `G_{ca,b}(cx) = c·G_{a,b}(x)` for odd `c`, so every 2-adic read is
+  unchanged); the constant-stride ghost is passed, because the
+  observable consumes an exact affine integer relation the ghost's fiat
+  sizes lack (25 of 40 ghost transitions disagree with arithmetic `T`).
+- **Sign story.** The `+1` enters at the odd carry `4b − a` and, on a
+  hop, through `4b·2^d(2^g − 1)` — THEOREM U's own carry. In the
+  phase-matched version it is absorbed into transport of the centre.
+  This does **not** make the observable sign-consuming: under `3x + c`
+  both centre and carries scale by `c` and the reads are untouched.
+
+*The verdict.* The fixed `(19,30)` germ is a valid, value-funded
+**periodic-phase residency diagnostic** and is **not admitted** as the
+rank-1 door's global sign-bearing prepayment instrument. The exact
+breaking term is `q = a − 4b` with `v2(q) = 3`: at any anchor
+`x = 2^d·m − 1`, `G(x) = 2^{d+2}·b·m + q`, so every anchor of depth
+`≥ 2` reads exactly 3 and every even exit reads exactly 2 — and H1,
+instantiated at depth bound `V = 1`, forces every sufficiently late pd
+anchor into the depth-`≥ 2` class. TG's countdown survives only as the
+full-period matched-phase law; it is not a same-fixed-germ law at
+intermediate anchors.
+
+*The general form (tier 0).* This is the `ρ = 1` case of the resolution
+law: every fixed germ is **capped or trivial**, and the whole finite
+realized-core menu is eventually constant along an H1 pd stream. See
+the rational-shift menu obstruction record on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|the
+rank-1 door]] for the statement and its consequence for the bar.
+
+*Corridor record kept (tier 0, computational).* The `(19,30)` ladder's
+rungs, rebuilt from `(a, b)` alone, reproduce TG's recorded reads
+61/31, 92/62/32, 121/91/61/31 exactly, and
+`2³⁰·G(T³⁰x) = 3¹⁹·G(x)` holds across all six computed periods.
+**Sharpened here:** the fixed `+7` read is the constant
+`v2(28b − a) − 2 = 29` at **every** core of every rung once the
+representative's 2-adic agreement exceeds 29 — FS's own precision
+hypothesis — so the FS-vs-TG contrast is "constant 29 against a
+30-per-period countdown", with no exceptions to hedge.
+
+*Reopening condition.* A theorem that selects centres along the actual
+positive pd-anchor stream with resolution tracking the anchors' own
+depths, converts ordinary H1 clearance in its TENDING form (never
+merely-unbounded) into sustained reads, and is not a finite-window
+periodic-word condition (the post-tape witnesses kill that shape).
+Breaking odd-affine covariance is **not** the binding constraint —
+resolution is.
+
 ## Evidence
 
-`evidence/main.py` runs both checks at their defaults and exits 0 —
+`evidence/main.py` runs every check below and exits 0 —
 `pd_sparsity_check.py` (R-A's machine face; counts pinned above) and
 `indep_sust.py`, the independent SUST recomputation written from
 L577's card definitions with the periodic tail handled analytically:
@@ -371,6 +491,23 @@ the `1 ↔ 2` tail (a seeding-index slip in the preserved check); it
 does not affect the horizon table — `0` and `1` both fail `Q > 1` —
 and `SUST(B,0) = ∞` is carried by the elementary proof above, never by
 that figure.
+
+The FS-escape instrument battery rides the same driver:
+`rational_germ_probe.py`, the probe of record (the one-step/one-hop
+transfer laws with the three-branch valuation law — equality branch
+generic on 43,750 of 50,000 hops — the repaired ceiling with its two
+exact counterexamples, the (19,30) collapse and ladder reads, the
+Mersenne post-tape words, and the kill-test fixtures; its JSON is
+written to a temporary directory); `transfer_law_audit.py`, an
+independent audit of the same laws on its own coefficient grid;
+`independent_check.py`, a fresh re-derivation on deliberately disjoint
+bands (`10⁶`-scale plus a Mersenne-scale band); and
+`resolve_independent_verification.py`, the independent verification
+battery on its own bands (`7·10⁶`-scale) — the trichotomy, the
+qualified capped-or-trivial bound with the constructed knife-edge
+witnesses, the collapse laws, and the corridor ladder rebuilt from
+`(a, b)` alone with the FS-vs-TG sharpening; eleven registered
+mutations, every one firing.
 
 ## Consumed rows and fences
 

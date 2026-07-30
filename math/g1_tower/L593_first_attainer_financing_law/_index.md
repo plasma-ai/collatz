@@ -110,8 +110,9 @@ roles, 394,595 consecutive-pd-anchor pairs, 80,820 positive ledger
 stretches, and 294,285 terminal resets (seed-max 20000), and the adopting
 pass's clean-state re-run — 100,003 seeds, 2,381,300 anchor/hop checks,
 4,287,291 L305 pairs, 453,676 ledger stretches, 1,624,692 terminal
-localizations (seed-max 100000) — with four independent mutation controls
-firing in each run.
+localizations (seed-max 100000) — with five independent mutation controls
+firing in each run; the first-attainer identification is checked raw on
+every role, including the `Q = 0` face the clipped formulas hide.
 
 ## Current standing
 
@@ -119,8 +120,19 @@ Proved, tier 0 — author-recorded. Adoption history: the law survived one
 independent fresh-context adversarial pass (a full re-derivation in this
 front's coordinates) and one detached re-walk that re-ran every check from
 a clean destination with byte-identical outputs — both non-author with
-respect to the map but SAME-CHAIN (this front), so the tier stays 0;
-steward A's outside pass is the commissioned next audit. Custody: this
+respect to the map but SAME-CHAIN (this front). An outside fresh-context
+adversarial pass, charged to refute and reading only bytes at pin
+`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived all four faces on a
+structurally disjoint route (exhaustive finite depth/gap words plus
+whole-anchor-hop advancement) and attacked exactly the repaired faces —
+zero clearance, reset/carry ties, non-maximal sub-stretches, the L305
+convention — refuting no identity; its one finding was the evidence's
+coverage sentence (the first-attainer cross-check skipped the `Q = 0`
+face; witness seed 259, anchor time 0: true first attainer at time 7 with
+score −5 against the immediate anchor's −7), and the harness now checks
+the raw first attainer on every role including that face, with its own
+firing mutation control. Tier stays 0: the row consumes L577 at tier 0
+(the pooled dependency-ordered verify pass is staged). Custody: this
 front (transferred at adoption). Row citations read live tiers: L577 and
 L578 tier 0, L305 tier 1, L428 open (machinery citation).
 
@@ -129,10 +141,15 @@ L578 tier 0, L305 tier 1, L428 open (machinery citation).
 - [x] Statement (with the two repairs and the scope correction inside),
   runnable evidence with pinned totals, and the L305 join filed; the
   map's entry 3 points here.
-- [ ] Steward A's outside verification pass (commissioned).
+- [x] Outside fresh-context adversarial pass (run at the pin above; the
+  four identities, both repairs, and the scope correction survived; the
+  evidence's `Q = 0` coverage blind spot repaired with its own firing
+  control).
+- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
+  over the consumed spine rows (L577).
 
 **Next:**
 
-1. Steward A's outside pass.
+1. The pooled dependency-ordered verify pass over the consumed spine rows.
 2. Consumers: the map's entry-5 forced-payment statement work and entry-7
    upper-law slot read this row's currency.

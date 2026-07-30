@@ -116,9 +116,15 @@ right side to `0.53 + C_M [2.45 + 8.18 H + log2(t_- + 1)]`; substituting
 to check `H = K_M(t_-)`. ∎
 
 `K_M(t) → ∞` effectively — linearly, slope `1/(22.5 C_M)` — and it is
-non-trivial from `t ≈ 200 C_M`; the evidence prints
-`K_M(200 C_M) = 3`, `K_M(1000 C_M) = 38` and `K_M(10^4 C_M) = 437` with the
-collision certified at `H = K_M` and at `H = floor(K_M/2)`.
+non-trivial from `t ≈ 200 C_M`. The exact onset value is small: at `M = 3`
+the strict brackets `5/3 < 3^{1/2} < 2`, `1 < log 3 < 2`, `2/3 < log 2 < 1`
+give `2^{48} < 200 C_3 + 1 < 2^{57}`, hence
+`K_3(200 C_3) = floor((75 − log2(200 C_3 + 1))/9) = 2` exactly (the bracket
+lies strictly between 2 and 3). The evidence evaluates the thresholds at
+its certified strict lower surrogate `C_M_lower`, never at an actual
+`C_M`: its printed values `3`, `38`, `437` at `200`, `1000`, `10^4` times
+the surrogate are values at the surrogate, with the collision certified at
+`H = K` and at `H = floor(K/2)`.
 
 ## 3b. The threshold indexed by the CURRENT clearance
 
@@ -156,11 +162,14 @@ below `K_M`'s own onset at `t ≈ 200 C_M` — so
 `K_M(t_-) >= K_M(T(H_0^M(Q), Q)) >= H_0^M(Q) >= H`, contradicting (3.3). ∎
 
 This is a threshold that moves with the **current** clearance. Its growth
-is logarithmic, `H_0^M(Q) ~ log_{5/2}(Q/C_M)` — the evidence prints
-`H_0^M(10^3 C_M) = 1`, `H_0^M(10^6 C_M) = 8`, `H_0^M(10^{12} C_M) = 22`,
-`H_0^M(10^{24} C_M) = 52`, `H_0^M(10^{48} C_M) = 111`, each with its
-collision certified at `H = H_0^M` and its monotonicity margin checked. It
-is trivial below `Q ≈ 632 C_M ≈ 8*10^{14}`.
+is logarithmic, `H_0^M(Q) ~ log_{5/2}(Q/C_M)` — the evidence prints, at
+the same certified lower surrogate `C = C_M_lower`,
+`H_0(10^3 C) = 1`, `H_0(10^6 C) = 8`, `H_0(10^{12} C) = 22`,
+`H_0(10^{24} C) = 52`, `H_0(10^{48} C) = 111`, each with its
+collision certified at `H = H_0` and its monotonicity margin checked; the
+evidence's search helper fails loudly on cap exhaustion rather than
+returning the cap as a value. It is trivial below
+`Q ≈ 632 C_M ≈ 8*10^{14}`.
 
 **Reading (the form L580(b) lacked).** Under H1, at a pd anchor
 `t_i >= L3 delta_i >= (L3/5) Q_i > (19/60) Q_i`, so for every `V`
