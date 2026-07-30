@@ -22,6 +22,10 @@ updated: 2026-07-29T16:16:57Z
 
 ***
 
+The two-run sharpening of this route is minted as
+[[g1_tower/L610_two_run_hop_ceiling/_index|L610]] (displayed ceiling,
+corrected calibration `9.4e13·λ_M` in place of the posed `7.5e13·ln M`).
+
 **Status: open route (tier-0 throughout). Serves gap g2's bounded face
 (L427(b)'s sparse-recurrence territory) and hardens link 4 of
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|the

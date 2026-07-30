@@ -1,0 +1,146 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel
+desc: |
+  The supply side's only surviving channel is single-sided: L610's bank
+  escape eliminates the two-sided face of the rank-1 door's injection (b)
+  from divergence alone (bounded-bank pairs stop, after an explicit count),
+  and the surviving channel — a low landing from a high source — is priced
+  by the kappa = 1 share-of-bit-length floor. Not a density law; the
+  frequency question is the named open object.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T06:40:00Z
+updated: 2026-07-30T06:40:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+***
+
+**Status: open (structural narrowing of the rank-1 door's injection (b);
+tier 0, author-recorded). It consumes
+[[g1_tower/L610_two_run_hop_ceiling/_index|L610]] and nothing else new.**
+
+**What it is.** Not a density law. It is the structural narrowing of
+injection (b) that L610 forces, plus the honest measurement of how far the
+surviving channel is from carrying the injection. Filed so the next pose on
+this lane starts in the right place instead of re-deriving the elimination.
+
+## 1. Bank escape (corollary of L610 §4; divergence only, no H1)
+
+On a divergent positive shortcut-T orbit, for every `M >= 1` the number of
+anchor hops with BOTH endpoint mantissas `<= M` is at most
+`ceil(M/2) * Psi_0(M)` — finite and explicit:
+
+| `M` | cap on bounded-bank hops, ever |
+|---|---|
+| 3 | `6.85e16` |
+| 31 | `1.91e18` |
+| `10^3` | `1.28e20` |
+| `10^6` | `2.73e23` |
+| `10^12` | `5.80e29` |
+
+Hence `max(m_i, m_{i+1}) -> infinity` along the hop sequence: beyond some
+index every hop has an endpoint mantissa above `M`. Two things are worth
+stating precisely about this.
+
+- **It strengthens the corpus's nearest statement on both axes.**
+  [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]](5) reaches
+  "eventually always, `max(log2 m_n, log2 m_{n+1})` grows" only along **pd
+  anchors** and only **under H1**; L595(4) is divergence-only but is still
+  restricted to pd anchors carrying `delta_n >= delta*(M)`. The statement above
+  is about **every** consecutive-anchor hop, needs **only** L29(i), and carries
+  an explicit count.
+- **The count is effective; the onset index is not.** L610 caps how many
+  bounded-bank hops there can be; it says nothing about where they sit. That
+  asymmetry is the whole reason this is not yet a supply law.
+- *Seam, closed:* L29(i) is stated for the charter map `C`; anchors live on
+  the shortcut map `T` (L376/L379). The C→T value-transfer lemma (on
+  [[g1_tower/L610_two_run_hop_ceiling/_index|L610]]'s card) writes the
+  bridge down — subsequence at strictly increasing indices, two-way
+  divergence transfer, pairwise distinctness — so the consumption is a
+  proved step, not a convention.
+
+## 2. What this eliminates from injection (b)
+
+The door's injection (b)
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]])
+asks for a recurrence/density law forcing low-bank recurrence inside
+`H_0^M(Q)` on divergent H1 orbits. §1 closes the two-sided face of that
+supply completely: bounded-bank **pairs** do not recur — they stop, after an
+explicitly bounded number of occurrences. So the supply cannot come from
+hops whose source and landing are both low.
+
+**The only surviving channel is single-sided: a low landing (`m' <= M`) from
+a high source (`m` large).** That is exactly the corner L580(d) and L595(6)
+both record as fully open, and it is where the next pose on this lane must
+sit.
+
+## 3. What the surviving channel already costs (L610 §5)
+
+Every single-sided low landing is expensive in source bank size. Past the
+explicit threshold `d >= 10^15 (lambda' + 1) log(6ed)`, L610 (5.3) gives, in
+bits,
+
+    log2 m >= d / (1.66e12 * log(6ed)),
+
+and since `log2 x < d + log2 m` for the source anchor `x = 2^d m - 1`,
+
+    log2 m / log2 x  >=  1 / (1.66e12 * log(6ed) + 1).            (3.1)
+
+So a low landing forces a **non-vanishing mantissa share** of the source
+anchor's bit length: the source cannot be almost-all bank. Certified exactly
+at `(lambda', d)` over `M' in {1, 10^3, 10^12}` and
+`d in {10^20, 10^40, 10^100}`. The threshold form itself — every
+`lambda' >= log 2` and every `d >= 10^15 (lambda' + 1) log(6ed)`, not only
+the grid — reduces to the single true-real inequality
+`1/kappa_b - 1/(1.66*10^12) >= 1/(10^15 log 2)`,
+`kappa_b = (1 + eps) K log2/log3`, certified by bracket
+(`3.26*10^{-15} >= 1.45*10^{-15}`, with `d/log(6ed)` increasing carrying it
+past the threshold).
+
+## 4. Honest assessment — this is a fragment, not the law
+
+(3.1) is a bank/mantissa **split** law, not a frequency law, and its constant
+is astronomical: the share floor is about `1/(1.7e12 log log x)`. Composing
+it with the door's exit accounting will not pay an additive global exit price
+at that size — the door's no-go 1 (pairwise-Diophantine, height-degrading)
+applies to (3.1) exactly as it applies to every linear-forms floor. What
+(3.1) does buy is a **shape**: the surviving channel is priced, and the price
+is a share of bit length rather than a magnitude, which is the first
+supply-side quantity on this lane that is not immediately killed by the
+height-degradation no-go.
+
+Two honest negatives to carry with it:
+
+- (3.1) says nothing about how OFTEN low landings occur, so it is not yet
+  injection (b). The recurrence question is untouched.
+- The obstruction class on this ladder still binds
+  ([[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality]]):
+  any candidate must consume the infinite tail (divergence, or H1's
+  eventually-always quantifier) or be per-orbit ineffective. §1 consumes it
+  through L29(i); (3.1) is a per-hop size law and consumes nothing, so (3.1)
+  alone can never clear the class.
+
+## 5. Where the next pose on this lane should sit
+
+1. **The frequency question for single-sided low landings**, priced by (3.1):
+   does the share floor, summed over the low landings inside one `H_0^M(Q)`
+   window, exceed what L578's height budgets allow? This is the one
+   composition that (3.1) makes newly askable, and it is a counting question,
+   not a Diophantine one.
+2. **Not** a bad-set/coset-density mechanism on the conductor class — the
+   First-probe verdict on
+   [[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/_index|the
+   coset_minimum_duality route]] kills the counting clause there class-wide.
+   Any density mechanism must come from the hop stream itself, not from the
+   sampler's low representatives.
+3. **Not** anything in the CGN/coset-cost class
+   ([[g1_tower/L597_saturated_flat_family/_index|L597]]'s wall), and not a
+   finite-window positional bar (post-tape universality).
+
+No novelty is claimed (standing embargo pending the scout's prior-art
+verdict); the components are classical and named as such.

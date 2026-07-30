@@ -684,7 +684,12 @@ of a special case of F-2's tail consequence), frozen hops land
 logarithmically shallow (per-hop, elementary + L328), and deep
 non-increasing runs are bank-length-priced (`N <= 2·m_0 + 1` at depths
 `>= 99` below the physical ceiling) — supply-side LENGTH pricing; the
-FREQUENCY (density) law is still the named missing object.
+FREQUENCY (density) law is still the named missing object. The injection's
+two-sided face is closed outright — bounded-bank pairs stop, after an
+explicit count (L610's bank escape) — so the surviving supply channel is
+single-sided, priced by the `kappa = 1` share-of-bit-length floor
+([[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|the
+single-sided supply-channel lead]]).
 
 ## The price displays (tier 0, author-recorded; the exact account the
 rate law must beat)

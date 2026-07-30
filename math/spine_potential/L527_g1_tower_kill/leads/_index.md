@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T06:43:40Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -66,6 +66,13 @@ Archimedean growth cap and the LOCK alone, no H1 input. DROP is
 universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
+
+[[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
+escape eliminates the two-sided face of the rank-1 door's injection (b)
+from divergence alone (bounded-bank pairs stop, after an explicit count),
+and the surviving channel — a low landing from a high source — is priced
+by the kappa = 1 share-of-bit-length floor. Not a density law; the
+frequency question is the named open object.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: The tape-infinitude form: L527 with the block machinery removed.
 Divergence is exactly positional (x_N = P_N(n + S_N) exactly, so

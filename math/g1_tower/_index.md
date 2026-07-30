@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T06:44:20Z
 ---
 
 # g1_tower
@@ -245,6 +245,14 @@ shallow, 2^(10 d') < 1080^10 * d^133 per hop (proved); NBT-Q — deep
 non-increasing runs are bank-length-priced, N <= 2*m_0 + 1 at
 depths >= 99 below the physical ceiling (candidate proof awaiting
 adversarial audit — the rung is part of the statement). Map: T.
+
+[[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
+hop with both endpoint mantissas <= M has bank length
+d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
+range restriction — a displayed effective form of L580(a)'s
+bounded-endpoint face, gap hypothesis deleted; plus the single-sided
+low-landing source-bank floor at kappa = 1 and the C→T value-transfer
+lemma behind T-side uses of L29(i). Map: T.
 
 ***
 

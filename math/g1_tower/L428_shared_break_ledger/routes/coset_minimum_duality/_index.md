@@ -12,12 +12,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:35:00Z
-updated: 2026-07-29T20:35:00Z
+updated: 2026-07-30T06:43:40Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
+
+[[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/evidence/_index|evidence/]]: The First-probe driver: exact canonical bad-set profiles at
+M = 3^6..3^16 and at the period-1705 S-unit rung, the head checks
+(torsion realizer 4 at j = period-1; pole 1 at offset 370), the exact
+3^n-face counting law, the polynomial break, and the honest UNDEFINED
+on the incidence subtest (four contract slots missing on the route).
 
 ***
 
@@ -127,6 +133,58 @@ sanity schedules and the eight certified rung pairs against the
 computed sets: any incidence kills the fixed-V form where it stands and
 localizes the failure; clean sheets fix clause 3's exact avoidance
 statement before any funded work.
+
+**Probe verdict: NO-GO on clause 1, class-wide.** The probe ran
+([[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/evidence/_index|evidence]]).
+`Bad_M(H)` was computed exactly at `M = 3^6 … 3^16` and at the S-unit rung
+of period 1705, one byte per offset recording `ceil(log_2 rho(j))`, which
+determines every `Bad_M(H)` at integer `H`. The two expected heads
+reproduce: the torsion realizer with constant value 4 sits uniquely at
+`j = P_n − 1` on every 3-power face, and the pole with value 1 sits
+uniquely at offset 370 modulo 7153 (certified directly by
+`2^370 ≡ 13 mod 7153`). Clause 1's bad-set law is nevertheless **false,
+and false in kind rather than in calibration.**
+
+On the `3^n` face the sampled set is exactly computable. LTE gives
+`ord_{3^n}(8) = 2·3^{n−2}`, so `⟨8⟩` is the index-3 subgroup of
+`(Z/3^n)^*`, which is exactly `{r : r ≡ ±1 mod 9}`; hence `2^{−1}⟨8⟩` is
+exactly `{r : r ≡ 4, 5 mod 9}`, independent of `n`. Therefore, for every
+`n >= 2` and every `H` with `2^H < 3^n`,
+
+    |Bad_{3^n}(H)| = floor((2^H+5)/9) + floor((2^H+4)/9),
+
+exactly — verified against the computed profiles at all 198 in-range rows,
+and independently by direct residue counting. The cardinality is `Θ(2^H)`,
+so no slots `c_0, p` make `|Bad_M(H)| <= c_0 H^p` true uniformly over the
+conductor class: at `c_0 = 10^6, p = 10` it already fails at `H = 87`, and
+any slots fail the same way.
+
+The same failure holds on the S-unit face the route singles out, for the
+same structural reason. `rho_{M,s,u}(j) = rep_M(u s^{−j})` is a bijection
+from `[0, ord_M(s))` onto the coset `u⟨s⟩ ⊆ (Z/M)^*`, so `|Bad_M(H)|`
+counts integers up to `2^H` lying in a union of residue classes; it can be
+polynomial in `H` only if that coset is vanishingly sparse in the initial
+segment. On this class the index is small — 3 on the `3^n` face, and 4 at
+the 7153 rung (`7153 = 23·311`, `phi = 6820 = 4·1705`) — and the computed
+S-unit table shows `|Bad(H)|/2^H` settling on `0.241` by `H = 12`, the
+index-4 density. Clause 1 conflates "the least representatives are
+arithmetically structured heads" (true: the minimum is a genuine pole with
+S-unit meaning) with "few addresses have small representatives" (false:
+`Θ(2^H)` of them do, at every conductor of the class). **Re-slotting
+`c_0, p` cannot repair clause 1; the counting mechanism has to be
+replaced, or the height normalization changed.**
+
+**Clause 3's incidence subtest did not run, and could not.** The
+First-probe contract as written omits four slots the predicate needs: the
+threshold `H` (or the fixed `V`), a coset-address sequence for each of the
+three named schedules, the queried offset/window and conductor face for
+each of the eight certified rung pairs, and the quantifier saying whether
+avoidance is pointwise, windowed, or eventual. The eight rung pairs were
+reconstructed and are all unimodular, and the three schedules were
+located, but with those slots empty there is no incidence predicate to
+test. This is an interface defect on the route, **not** a counterexample
+to a later fully quantified fixed-`V` avoidance statement — that statement
+remains untested, and testing it needs the contract completed first.
 
 ## Lens
 
