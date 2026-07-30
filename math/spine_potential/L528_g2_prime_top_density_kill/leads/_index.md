@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T08:30:46Z
+updated: 2026-07-30T11:00:43Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -86,7 +86,12 @@ old divergent-ledger CARRY corner is orbit-dead; a greedy band
 family with threshold at exactly c = 1 shows the surviving
 convergent-ledger corner abuts the sieve with no margin, its
 near-critical member witnessed at c = 2. The finite bank makes
-L579(vi)'s telescope error an orbit constant. Tier 0.
+L579(vi)'s telescope error an orbit constant. At the mantissa
+layer the witness word's forced growth is exactly quadratic and
+consistent, its computable seed floor puts any realization above
+2^16297, the endpoint-coset route closes at every finite index by
+an exact identity, and no eventually periodic word survives.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),

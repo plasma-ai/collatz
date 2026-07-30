@@ -905,3 +905,132 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.10 — the anchor-mantissa transport package (the coset–floor identity audited)
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-30T11:06:41Z. Iteration label: 1.10.
+
+**Central claim audited:** the coset–floor identity and its no-go
+consequence (RESOLVE's own new result — the least independently verified
+claim in the package, and load-bearing: Part C's clause (iv) and the
+closure of both computational routes to the witness's refutation stand on
+it). Statement: for any anchor-word prefix (length N, data H_N, D_N, C_N),
+every seed in the cylinder (one odd class mod 2^{H_N+1}) has endpoint
+mantissa m_N = (3^{D_N} m_0 + C_N)/2^{H_N} ≡ b_N (mod 3^{D_N}), strictly
+increasing in m_0 with successive-member step exactly 2·3^{D_N}; hence at
+most ONE cylinder member has m_N < 3^{D_N} — the least representative
+r_N — and in the bite regime m_N(r_N) = b_N EXACTLY, so a single-index
+coset refutation is an identity on the one admissible candidate and the
+coset route's entire refutable content is the boundedness of (r_N).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, both fresh to this seat:
+
+1. Analytical: the identity re-derived by my own hand this session —
+   endpoint linearity from the unrolled lifting recursion
+   (F_N = 3^{D_N}m_0 + C_N = 2^{H_N}m_N), the member step
+   3^{D_N}·2^{H_N+1}/2^{H_N} = 2·3^{D_N} > 3^{D_N} (at most one member in
+   [1, 3^{D_N})), the congruence m_N ≡ C_N·2^{−H_N} (mod 3^{D_N}) from
+   2 ⊥ 3, and the pinning m_N(r_N) = b_N from 0 ≤ b_N < 3^{D_N} with the
+   b_N = 0 edge vacuously safe (a positive mantissa cannot be 0, so that
+   case simply has no bite). The no-go consequence follows: only r_N can
+   sit in the regime the coset test needs, and its endpoint IS b_N.
+2. Computational: fresh re-run of `check_coset_floor_identity.py` at this
+   seat, printed output read — bite indices N ∈ {74, 200, 500, 1000, 2000}
+   on the greedy witness all print IDENTITY HOLDS (m_end ≡ b exactly);
+   N = 100 correctly out of regime; the constant word never bites (floor
+   is the full modulus) — all consistent with the claim's own scoping.
+   `COSET-FLOOR IDENTITY: ALL CHECKS PASSED`.
+
+The break I hunted and did not find: a modulus slip in the cylinder
+parameterization (the +1 bit — RESOLVE and CONVERGE independently
+confirmed the filed fence's modulus 2^{1+Σ(γ+δ)} verbatim against
+`face_freeze_anchor_form` 173–205; the m₀ = 5 counterexample to the PLAN's
+one-bit-short modulus was re-walked here: v₂(3·5+1) = 4 ≠ 1+... — the
+plan's A.2 was wrong, the corpus row right); a hidden observational
+hypothesis in the no-go (there is none — the identity binds at every
+finite index for ANY word); an off-by-one in the bite threshold.
+
+**Record integrity:** all three stamps current (`1.10`); CONVERGENCE
+model stamp claude-opus-5 matches the 04-CONVERGE pin; RESOLUTION stamp
+claude-fable-5 matches the 05-RESOLVE pin. No record failures.
+
+**Chain findings adopted (verified against live bytes or my own walk):**
+CONVERGE's lead finding — the attack's Props 1–3 re-derive the FILED
+anchor-layer lifting fence (novelty disclaimed there to L10(a′)/L115(i));
+the plan's requested A.2 modulus was one bit short (PLAN defect, mine —
+the sweep failed to follow even_bank_ledger_cap line 296's pointer);
+RESOLVE's filing-shape adjudication (fold into floor_forced_word_law, no
+new lead — publishing Props 1–3 as new work would re-derive filed
+content); the repaired sign-site evidence leg (270/270 firing + twin lane);
+the 12/12 mutation kill; B.3 settled on horn (b) BY INSPECTION (ι a
+bijection — horn (a) was false as posed, a plan-calibration note); N7
+upgraded to identity-backed no-go by the audited claim above.
+
+**Spot-check of RESOLUTION (movement two's boundary check):** claim 4's
+constant-corner kill walked by my own hand — 8m′ = 9m+1 ⟺
+8(m′+1) = 9(m+1) ⟹ m_N+1 = (9/8)^N(m_0+1), so 2^{3N} | m_0+1 for all N,
+m_* = −1 ∈ Z₂ \ Z_{>0}: the constant corner word is integer-dead. Artifact
+says what the record says. PASSED.
+
+**Breakthrough flag: NONE at all four seats, concurring** — the package is
+pricing and closure, not an argument of a new kind; its value is aiming
+(the kill content must be depth-uniform, at the seed/mantissa layer).
+
+### Addendum — the L393(a)+(b) report grading (the captain's critical docket)
+
+**Grading verdict: ASSERTED** (root grades the steward report from merged
+bytes; the docket verdict stands: REFUTED-AS-STATED on L393(a)+(b)'s
+advertised clause-(b) dependency, every display surviving). Legs, each
+fresh at this seat, 2026-07-30T11:06:41Z+session:
+
+1. Report read whole (`.fractal/main.collatz.verify_l393a/REPORT.md`):
+   verdict carrier = the dependency sentence ("the cell's emptiness is
+   what makes the factorization exact, not just sufficient",
+   `_index.md:36-37`, `_proof.md:71-74` frozen) is false under the page's
+   own definitions — the partition alone yields FLOOR ⟺ kill(DIV) ∧
+   kill(FD); clause (b)'s actual role is the DIFFERENT identification
+   (kill(DIV) ⟺ no cofinal tameness at all). Partition, both directions,
+   fake-DIV emptiness, one-way scope, dip cost (3ln2 coefficient), and
+   L325(c) readings all survive. Two coherent repair shapes filed in §(d).
+2. Own-hand walk on LIVE bytes this session: the proof's §(a) derives the
+   iff from the exhaustive 2×2 classification BEFORE (b) is invoked —
+   kill(DIV) ∧ kill(FD) = both divergent-sum cells empty = FLOOR by
+   definition. Confirmed; the live text matches the frozen text (no
+   drift; the repair is still owed).
+3. Harness re-run fresh from merged bytes (48 seeds, 1,568 dip rows, 16/16
+   truth-table masks): printed output BYTE-MATCHES the report's recorded
+   run (claim/proof/seed SHA-256s identical), exit 0; the
+   `assert_b_required` mutation goes red with EXIT 1 — exit-determining
+   per the evidence-gating law. The clause-(b) independence witness
+   (A-only mask) printed as recorded.
+4. Isolation record: invariant merge-base = pin a4704788 at both
+   checkpoints, committed-clean, pinned `git archive` reads, sealed inbox.
+   Clean.
+
+**What the grading licenses and what it does not:** the refutation verdict
+is certified at root's grading rung; NO tier motion (L393 stays proved/
+tier 0 pending the owner's statement repair — the row's statement is
+defective as stated, repair custody g2p's, acked 72F6120C). Keeper-leg
+adoption STAGED-BY-POINTER, not executed: the harness
+(`.fractal/main.collatz.verify_l393a/scripts/verify_l393_ab.py`) is the
+natural truth-table evidence leg for repair shape 1, but L393's tree is
+g2p's estate — root writes no g2_divergence bytes; the pointer + repair
+shapes route to g2p at MANAGE. TRIGGER-TRANCHE NOTE: grading the
+refutation is NOT the L393(a) certification surge — the surge fires when
+the REPAIRED statement is re-verified; the tranche stays unconverted.
+
+Fingerprint (computed after all wrap-up writes — the package filing, the
+five docket-#2 repairs, the memory fold, and both post-mortems):
+`d875854d7e6d2f17d5866babc16160d2c56eef1a`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

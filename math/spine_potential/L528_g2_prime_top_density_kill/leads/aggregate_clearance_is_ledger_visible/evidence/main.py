@@ -14,7 +14,8 @@ The probe has four independent legs.
          = x_exit^3 3^(3O) P_odd^3 (1+1/x_next)^3.
 
    Multiplying those equalities and applying the full transfer verifies that
-   all Archimedean factors cancel to L578(e)'s ledger identity.
+   all Archimedean factors cancel to the ledger identity (the shape L578(e)
+   states under H1; derived here word-locally, no H1 scope consumed).
 2. Check the aperiodic grammar d_i=2 except d_i=1 at powers of two, g_i=1:
    every anchor is pd, Q_i<=4, the NT inequalities stabilize, and sum Q is
    asymptotic to 4/3 of the block clock while it equals the reset toll exactly.
@@ -294,7 +295,7 @@ def honest_aggregate_battery() -> dict[str, Any]:
             require(
                 sum(5 * row["d"] - row["q"] for row in rows)
                 == score0 - scoreN,
-                "L578e-telescope",
+                "ledger-telescope",
                 f"seed={seed}, p0={p0}, pN={pN}",
             )
             chains += 1

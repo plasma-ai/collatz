@@ -851,3 +851,122 @@ g2p (wall custody); the keeper harnesses (`verify_l195.py`, `verify_l196.py`,
 
 Cost of the defect this campaign: ~$28 of the steward's $64.21 spend bought
 forensics instead of verification.
+
+## Deck thread + fleet deltas (current, post-mantissa-layer filing)
+
+- **Root chain thread state (the CARRY-face moved corner):** the
+  anchor-mantissa transport package is FILED on `floor_forced_word_law`
+  (new section + two drivers `mantissa_layer.py`/`seed_floor.py`, green
+  from filed homes) with pointer paragraphs on `even_bank_ledger_cap` and
+  `face_freeze_anchor_form`. Standing content: seed dichotomy (an infinite
+  corner word = one 2-adic point m_*; realizability ⟺ m_* ∈ Z_{>0});
+  eventually periodic corner words DEAD outright (L268(a) sign criterion
+  in anchor coordinates; constant witness m_* = −1); exact quadratic
+  mantissa growth on the near-critical witness, CONSISTENT (no
+  contradiction at this level); the coset–floor identity (audited
+  SURVIVED) closing BOTH computational refutation routes at identity
+  level — the coset route's entire refutable content is boundedness of
+  (r_N); effective seed floor m_0 ≥ r_6000 ≥ 2^{16297}; seed layer
+  carries 0.415 bits/hop of margin where the ledger layer carries zero.
+  **The moved corner is NOT killed; the surviving obligation, exact:
+  prove the witness's m_* is not a positive integer (⟺ (r_N) unbounded)
+  or kill by clearance-beyond-max-plus or word-arithmetic rigidity; any
+  instrument must be DEPTH-UNIFORM (all finite-truncation routes closed
+  by identity).** Plan-calibration notes: the plan's A.2 modulus was one
+  bit short (the corpus fence was already right — sweep must follow
+  in-page pointers); B.3's dichotomy was decidable by inspection.
+- **verify_carry_shelf (docket #2) COMPLETE** (~$54/180, finishing;
+  merge at completion, next PREPARE): lots 1/3 refutation-failed
+  (reset_toll_ceiling, cofinal_clearance_inventory_fence); lots 2/4/5
+  refuted-as-stated with named repairs — ALL FIVE REPAIRS EXECUTED at
+  root's REVIEW pen against the radioed specs (even_bank band-entry
+  qualifier j ≥ 66; near_critical Cesàro criterion + countermodel
+  recorded; aggregate: exact-bracket decimal, second-implementation
+  advertisement removed, two L578(e) labels de-scoped, non-pointwise
+  closure narrowed to the ΣQ ≤ 4N saturation). Aggregate driver re-run
+  green post-repair. Verify the merged REPORT.md against these repairs
+  at the merge.
+- **L393(a)+(b) grading: ASSERTED** (audits ledger addendum) — the
+  refutation verdict certified; keeper-leg adoption BY POINTER only
+  (L393's tree is g2p's estate): MANAGE routes the harness path + §(d)
+  repair shapes to g2p. Trigger tranche UNCONVERTED (the surge = repaired
+  statement re-verified, not the refutation grading).
+- **g2p entry-4 ownership ANSWERED (7052DFB2):** (a) — g2p adopts entry 4
+  of div_face_direct_kill; root keeps the design-law terrain as SUPPLY
+  (the mantissa layer feeds it); their shorten-YES (four links → three;
+  CT/NT split dead weight) adopted as compass input. g2p 4.8 alive and
+  productive — the agent-error watch DE-ESCALATES if 4.8 commits
+  normally (MANAGE census confirms).
+- **Verify pool queue (docket #3 material):** floor_forced_word_law
+  (now carrying the mantissa layer — weakest joints: the §B existence
+  hypothesis; the coset–floor identity's Prop-2 base),
+  repetition_length_rigidity, escape_time_complexity_floor; PINCH +
+  ESSCOUNT join when research grades and the root countersign asserts
+  (saved copy 4BC2A03A). Docket #3 prices when the pool re-reaches 4–6.
+- **Root test gate RED (pre-existing, custody g1):** four display-gate
+  offenders in `g1_tower/L428.../leads/quantized_record_improvement/
+  _index.md:87–89` (RESOLVE radioed 98ADA2D8, saved) + research's p5
+  (24FAC7F7): L527 break_ledger_rate 328–330 three unmarked decimals,
+  child finish gates tripping, scoped waiver issued — ONE consolidated
+  g1 display-repair steer at MANAGE. My filings added no offenders.
+- **Scout 24.5:** tschakaloff lead FILED durably on L527 (root-owed
+  action discharged), L528's first sketch-map on the shelf (g2p
+  adopt/rank/kill), tranche solvent 17+. Custody incident: the
+  garcia_tal FROZEN SCRATCH deleted by an EXPERIMENT reset (consumed
+  docket — L683 in-tree unaffected, no action); probe stood down.
+
+## MANAGE decisions of record (current pass)
+
+- **verify_second_cycle SPAWNED AND AT SEA** — the verify pool's first
+  second-cycle docket: $220 cap + $80 iter-cap + 2h steps, 0/0/0
+  lockdown, --no-sync --local, freeze `91c1fca6` (full hash re-pointed
+  in the copied PREPARE step — the battery caught the stale sibling pin
+  ca13c57a exactly per the sharpened rule). Six lots, dependency order:
+  L683 → L582 → L581-PI → L594 → L596 → repaired-SZ (L576 dossier), each
+  report naming the FIRST cycle it is independent of (concentration
+  tripwire counts cycles per candidate). Battery green of record: steps
+  byte-identical to carry_shelf's proven seed; pins fable-5 ×4 +
+  codex/gpt-5.6-sol EXECUTE; math_prompt.md 26,808 bytes byte-identical,
+  config.toml key above first section; seed block byte-equal; NODE.md
+  greps green (commit-auth ×2, completion, foundations, escalation,
+  Kafka); no sibling remnants; test.sh populated with the verify battery
+  (the non-inherit slip caught again — it fired on this spawn too);
+  config readback local:true/220/80/2h/0-0-0/sync:false. Merge at
+  completion ONLY. **Pool position: 2,900 − 220 = 2,680.**
+- **g2p agent-error watch DE-ESCALATED**: 4.8's activity rows show one
+  PLAN agent-error (exit 1) RECOVERED by the step retry, then
+  ATTACK/CONVERGE/RESOLVE all completed exit 0, REVIEW in flight — no
+  third consecutive iteration-killing error; the standing trigger
+  disarms. Note the failure class shifted (iteration-killing detached
+  deaths → step-level retryable) — if PLAN errors recur, that is a new
+  pattern to diagnose, not the old trigger.
+- **Scout freeze ruling** (reply 53B7F075): E95D85B4 CLOSED-AS-OVERTAKEN
+  — consumption predated the loss; in-tree keeper legs + the merged
+  first-cycle report are the record; no recovery ordered; the 24.6
+  hardened purge brief approved.
+- **verify_carry_shelf merge DEFERRED to next PREPARE** (the steward
+  merge choreography; its five repairs already executed at root's REVIEW
+  pen from the radioed specs — the merge brings REPORT.md/harness for
+  the record, nothing re-keys on it).
+- **Steering radios of record**: g0 ack+steer 29DB0E95 (2.8 candidate
+  consumed tier-0; report relocation unblocked — pool3 completed;
+  cross-front integrality convergence notice); g1 consolidated A5EE126D
+  (p7: display repairs — the root gate stays RED on its four
+  quantized_record_improvement offenders + research's L527 decimals;
+  embargo verdict LIFT WITH ATTRIBUTION; tschakaloff audit hosting
+  offer; L594/L596 second-cycle notice); g2p consolidated 4FA82672 (p7:
+  L393 grading ASSERTED + repair-is-the-surge-gate + keeper pointer;
+  entry-4 ruling stands; L343 display; qdifference + first-map adoption
+  asks; L582/L581-PI notice); research ADE11408 (pinch/ess lot-B repair
+  + grading expected; mc_universality_gap disposition owed ON RECORD —
+  exited at reserve 228.60/250; decimals routed via g1); scout ruling
+  53B7F075. **4BC2A03A SAVED** (pinch/ess countersign — fires when
+  research grades and asks).
+- **Census snapshot**: g0 2,595/6,200 (42%), g1 2,903/7,000 (41%,
+  supply 234/450 = 52% g1's watch, g1.scout 871/1,750 = 50%), g2p
+  2,309/7,500 (31%), research 1,414/3,800 (37%), root scout 488/2,496
+  (solvent 17+, healthy — 24.5 survey verified real by its filed wave).
+  No root-level 50% judgments due; no stalls (all actives inside step
+  timeouts with recent rows). Port-coordinate watch: g2p's 4.8 twin
+  sign separation IS one-bit-class work (baseline satisfied); g1 still
+  unnamed — check at its 3.7 commit, steer only if absent there.
