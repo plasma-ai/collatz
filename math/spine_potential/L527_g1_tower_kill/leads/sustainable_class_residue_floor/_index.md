@@ -18,19 +18,25 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T09:20:00Z
-updated: 2026-07-30T08:21:36Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The fixed-t floor's machine face: residue_floor.py enumerates
-min I_0(j, j-t) exactly by cylinder residues (validated against a
-direct carry recurrence through j = 12); check_proved_floor.py checks
-every enumerated minimum against the candidate proof's rational
-certificate floor(log2(n+1))*(8^(t+1)-5^(t+1)) >= 3*5^t*(j-t). main.py
-runs both bounded (j <= 20, t = 2..6) and exits 0 iff all checks pass.
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The lead's machine faces: residue_floor.py enumerates min I_0(j, j-t)
+exactly by cylinder residues (validated against a direct carry
+recurrence through j = 12); check_proved_floor.py checks every
+enumerated minimum against the candidate proof's rational certificate;
+relaxation_probe.py verifies the flat size-relaxed witness rows in
+exact Fraction arithmetic with the d-1 boundary mutation firing;
+candidate_b_probe.py verifies the defined-c e.p. prefix floor and
+refutes the order-only column; census_audit.py and census_source.py
+verify the ACCEPT census (bijection, three semantics, direct-vs-tree
+agreement, gauge and ledger mutations); floor_scan.py is the ordered
+minima scanner behind the growth signal. main.py runs the bounded legs
+and exits 0 iff every decisive check is green.
 
 ***
 

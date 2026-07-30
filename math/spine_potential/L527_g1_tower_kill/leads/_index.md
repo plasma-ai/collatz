@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T13:05:44Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -53,6 +53,14 @@ effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
 
+[[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
+binary block matches: nu is a series of Mersenne deposits (2^g-1)
+at strictly increasing odd scales (F2); termination demands every
+deposit land on a pending 1-bit and zero its window forever (F3);
+equivalently each post-tape hop satisfies an exact congruence of
+length g+d' with defect exactly the next pending one (F4), and H1
+drives demanded match lengths to infinity.
+
 [[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
 suffices for this shell even where effective rate-law programs
@@ -60,6 +68,15 @@ rightly price such statements dead; the height-darkness opt-in
 (alpha) is the single gate now guarding the Baker, subspace, and
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
+
+[[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|integrality_sole_address/]]: The integrality ceiling is the sole surviving supply-side address:
+L614's saturation word closes the infinite-tail branch of L600's
+trichotomy for bank-level conclusions, and the finite-window exchange
+rate (every raw-length-L depth word is realized below 2^L) proves the
+mandatory integrality currency is uncashable at any finite window — so
+the surviving supply-side instrument must be a genuinely infinitary,
+tail-coherent integrality theorem. Explains the forest pincer's
+recorded stall; re-points it at the weighted transfer-operator form.
 
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
@@ -93,7 +110,12 @@ unbounded high-clearance episodes, and every positional corpus law
 satisfied, its finite prefixes realized by genuine integer orbits.
 Consequence: a finitisation proof must consume ν(w)-integrality on the
 DIV* ∧ ¬H1(episode-unbounded) word class; RDX-TIF is a second
-Bernstein–Lagarias slice, disjoint from TIF*'s.
+Bernstein–Lagarias slice, disjoint from TIF*'s. The steering lemma
+(frontier-digit identity + two-gap freedom) prescribes one realizer
+digit per cycle inside the class: explicit enemy words with
+non-integer, even 2-adically irrational, realizers at candidate level,
+and the S3 decision-robustness bar — any RDX proof must consume the
+rigid stretches uniformly.
 
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
@@ -108,7 +130,9 @@ escape eliminates the two-sided face of the rank-1 door's injection (b)
 from divergence alone (bounded-bank pairs stop, after an explicit count),
 and the surviving channel — a low landing from a high source — is priced
 by the kappa = 1 share-of-bit-length floor. Not a density law; the
-frequency question is the named open object.
+frequency question is the named open object — answered negatively for
+the display currency by L614, whose surviving address is the
+integrality lead.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
@@ -126,9 +150,13 @@ by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
 fixed-t rung is candidate-proved: a prefix with exactly t zero letters
 forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
 j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-6.1 is the solved supercritical base case; the two named obstructions
-(t growing linearly on sustainable intervals; the factor-vs-prefix
-bridge) are the lead's open content.
+6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
+by the relaxation wall (every size-aggregation floor from the relaxed
+currency caps at d_V bits; the gap is the congruence phase), so the
+counting face must fund G_V: the ACCEPT census with its ordered-minima
+growth signal, the exact conversion candidates A/B (corrected
+constants), and the factor-vs-prefix bridge as the remaining open
+obstruction.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
@@ -148,6 +176,14 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
+w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
+and a self-contained candidate proof (specialized 2-adic Tschakaloff
+lemma, certificate 3^89 < 2^144) gives irrationality for the whole
+even-AP family plus eventual-tail shifts -- the first explicit
+DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+posed sub-problem is the non-author audit; novelty unresolved.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
 point, depth, and repay are exact clearance arithmetic (p = e_s − h,

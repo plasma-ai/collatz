@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L600]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T09:04:59Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # g1_tower/L601_tape_infinitude_form
@@ -73,6 +73,10 @@ tabled, the identity x_N = P_N(n + S_N) holds exactly at 120
 prefixes for nine seeds with DIV* separating divergent-shaped
 templates from real convergent orbits, and the card note's
 H1-forces-divergence sanity face.
+
+[[g1_tower/L601_tape_infinitude_form/leads/_index|leads/]]: The tape-infinitude form's lead folder: durable graded observations
+on realizer non-integrality machinery. Tier-0 by construction; one
+directory per idea.
 
 ***
 
