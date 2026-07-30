@@ -9,12 +9,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T22:23:12Z
+updated: 2026-07-30T00:33:35Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate_clearance_is_ledger_visible/]]: Lead: the aggregate clearance is ledger-visible. On a
+positive-clearance chain of consecutive pd anchors, retaining
+every Archimedean and +1 term makes the financing identities
+cancel exactly to the filed depth/position telescope: the
+aggregate carries no non-ledger content. With the joint NT/H2
+equality grammar family, its rational c=1 lift and its honest
+finite completions, this records what a non-pointwise clearance
+budget cannot be derived from -- and, per the repetition-length
+rigidity lead, what its successor still may use.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
@@ -24,6 +34,18 @@ bounded m alone leaves s uncontrolled, so the seam cannot start
 in the generic zone. Standing obligations: the seam itself, the
 injectivity lemma, and the vanishing-subsum classification. Dies
 permanently if the seam resolves to the unbounded zone.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
+(2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
+instrument's clause (f) -- a pure (d,g) quantity -- and its
+divergence is EQUIVALENT to sum 2^{-R_j} = infinity: the word
+decides the bank, both directions. On any stream with linear slope
+excess the series converges geometrically, so the bank is bounded;
+this holds on the face-freeze route's own fence-witness stream.
+Closes the ceiling's injection 2 in both directions at the ledger
+level, and identifies the surviving corner as L393's kill(FD)
+cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
+Machine-checked exact-integer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),
@@ -76,6 +98,15 @@ W = 4-tame) shows LINEAR total refill on a genuine prefix, and a
 seed-dependent constant absorbs any finite trace. Reopens only as
 a refill law over one infinite divergent bounded-density
 bounded-depth orbit.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity/]]: Lead: repetition-length rigidity on the H2 face -- the finite,
+effective form of L11(3)'s mechanism: j consecutive copies of a
+parity block of length L force 2^{L(j-1)} | x_{k+L} - x_k. Refutes
+the aggregate-clearance obstruction record's aperiodic enemy
+grammar as an infinite object, kills every equality-corner member
+with unbounded early squares, and re-aims the H2 enemy design
+space into word complexity, where a measured density wall pinches
+the corner against NT.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the

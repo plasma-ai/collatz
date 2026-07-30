@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-07-27T16:53:27Z
+updated: 2026-07-29T23:28:42Z
 ---
 
 # g2_divergence
@@ -168,6 +168,10 @@ twins -- is exactly and bidirectionally an offset-windowed small-representative
 event for one recursive family of <2>-cosets at S-unit conductors; the bound
 itself is the single missing object (the board's center gate). Map: T + 3n-1
 twin.
+
+[[g2_divergence/L585_regular_variation_capacity_package/_index|L585_regular_variation_capacity_package/]]: The regular-variation obstruction, its sharp index-one fence and resolvent
+corollary, and the exact finite-antichain criterion for a
+level-uniform sub-duplication content.
 
 [[g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the
 predecessor-pressure ladder: B's skeleton and floor, the parity-word calculus

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:50:00Z
-updated: 2026-07-29T13:53:10Z
+updated: 2026-07-29T21:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill
@@ -51,10 +51,11 @@ that datum or it is wall-blind.
    (5) gives L528 iff kill(FaceDIV) and kill(FaceCARRY) as quantifier
    logic; the route's evidence re-runs green (fresh runs of record on this
    front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
-   reading) ride L527's `anchor_clearance_reduction` clauses (A)-(E),
-   author-recorded with no independent pass -- a cross-front verify
-   dependency (G1/root's ladder), flagged by radio; the CT leg ((1)-(3))
-   is self-contained at route level. The composed warrant of this map
+   reading) ride the anchor-clearance reduction, now minted as
+   [[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, the
+   G1 front's ladder), clauses (A)-(E) -- a cross-front verify dependency
+   with an independent verify cycle in flight on the G1 side; the CT leg
+   ((1)-(3)) is self-contained at route level. The composed warrant of this map
    remains its contiguous held prefix at the LOWEST tier on the chain --
    entry 1 is tier 2, this entry is tier 0.
 
@@ -96,8 +97,22 @@ that datum or it is wall-blind.
    fenced by the critical mechanical countermodel (a fixed integer realizer
    at unbounded precision is required; per-prefix realizability provably
    cannot close it) and shaped by the tame-skeleton fence (S reads only the
-   polynomially thin tame subsequence). The gap stays open; the face is not
-   killed.
+   polynomially thin tame subsequence). The clause's mechanism space is now
+   PRICED from both sides: seed/gap-only excursion charges are dead as a
+   family ([[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]'s
+   brick -- every finite reset/tame transcript is convergent-realized, so
+   no finite or local bound closes the cap; the
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset
+   route]]'s obstruction (iv)), and the countermodel space splits by the
+   thin-funding dichotomy
+   ([[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]):
+   band-narrow enemies are mechanical by L320(c) and dead below base
+   2^24699 at L261's certified rungs; band-wide enemies pay the F-D graded
+   altitude budget. The route frontier is the missing implication: from H2
+   plus CT on ONE fixed escaping integer, force cofinal subunit-carry
+   depletion or a quantitative lower bound sending the least positive
+   representatives of the nested parity cylinders to infinity. The gap
+   stays open; the face is not killed.
 
 4. GAP -- the CARRY face (owner: the root's design-law terrain on the freeze
    route, out of this front's DIV docket). What must exist: a kill of

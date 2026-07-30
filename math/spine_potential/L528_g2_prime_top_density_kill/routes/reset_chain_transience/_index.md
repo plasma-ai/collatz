@@ -4,14 +4,15 @@ desc: |
   Open route (lead): the DIV-face kill in reset-chain coordinates.
   An exact pd reset law recasts H2 as non-escape of a one-dimensional
   chain of reset seeds read at pd times; the face kill becomes chain
-  transience under Div and CT. The linear Lyapunov family is dead by
-  the response-identity kill; the missing object is a liminf-form
-  excursion inequality coupling banked funding to reset seeds.
+  transience under Div and CT. ADOPTED by the owning front (its
+  standing pose runs here). Linear Lyapunov family dead (response-identity
+  kill); seed-only excursion charges dead (L582 brick, obstruction iv);
+  the missing object is a funding-stream-at-base-value liminf coupling.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-29T16:48:23Z
+updated: 2026-07-29T21:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience
@@ -25,7 +26,8 @@ prefix and a certified D3 horizon.
 
 ***
 
-**Status: open.** Lead language throughout — this route records navigation
+**Status: open, ADOPTED by the owning front** (its standing pose runs in
+these coordinates). Lead language throughout — this route records navigation
 and author-recorded derivations, never standing. It serves the live map
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 at its entry 3 (the Psi bar object): it proposes the CANONICAL COORDINATES
@@ -101,6 +103,73 @@ pigeonhole fence in new coordinates). (iii) *One-center-thinness*: H2
 constrains commitment to the single center −1 at anchor times; mechanisms
 converting growth into generic supercritical commitment, word entropy,
 occupancy, or equidistribution do not dock onto clause (iii).
+(iv) *Transport depletion is dead as a seed-only mechanism*
+(author-recorded; the brick is
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]] with
+L260(T1), a theorem, not prose judgment). The first-increment test
+below — whether following a period at bounded reset seed depletes
+commitment faster than shallow funding rebuilds it — has a NEGATIVE
+verdict with an exact witness: a staged binary schedule with cofinal pd
+anchors of depth 0 and post-anchor reset seed 0, unbounded ordinary
+depths and multiplier peaks, width-1 tame endpoints with L581's strict
+mass S(N_m) > m/3, tail-relative escape from every fixed anchor
+(S_{s_m}(N_n − s_m) > (n−m)/3 at relative multiplier < 1), and — by
+L582 — a *convergent* positive-integer completion of every finite
+prefix. Hence no charge assigning a summable total from the
+bounded-seed transcript alone can exist: the same transcript occurs on
+convergent orbits with arbitrarily large prior S, and a shape-dependent
+charge growing on the deep spikes is not summable. The clock-coupling
+gap (obstruction (ii)) is *realised* by the witness, not assumed away:
+N_m is tame BEFORE the 1^{d_m} spike and s_m is shallow-pd AFTER it, at
+multiplier > (3/2)^{d_m}. **Reopening condition:** a charge that reads
+the funding stream at the germ's own base value (not the seed
+transcript) AND is non-finitary in the sense of obstruction (i).
+**Scope, loud:** the witness itself is excluded as a divergent-germ
+tail at every base value, twice over — by the subunit-carry inequality
+x_0 >= (1 − Γ(q_m))/A(q_m) >= 2^{d_m+2}, and independently by the door's
+F-D depth-corridor screen. It fences proof mechanisms, not orbits.
+
+**Recorded funding-side instruments (author-recorded; each mintable as a
+one-page lemma with an evidence leg).** (i) *The sparse-clock law.* Along
+Div ∧ CT the funding ledger prices every banked bit: an odd point at scale
+e contributes rent at most 2^{−e}/3, and a divergent orbit's values are
+pairwise distinct, so accumulated funding by orbit time t is O(log t) and
+the mantissa at tame times obeys log2 x ≤ log2(time) + O(1) (via
+Δlog2 x = Δη̃ ± 2W along tame returns) — the enemy's tame returns are
+exponentially sparse: a tame return at mantissa m cannot occur before
+orbit time 2^{m − O(1)}. Explicitly NOT a clause-(iii) candidate — H2
+reads the anchor clock, never the tame clock (the clock-coupling gap
+above, read in the other direction) — the law shapes coupling candidates
+(any renewal accounting must survive exponentially sparse renewal times)
+rather than deciding anything. Sign-site: the rent's side of zero
+(funding increments positive exactly at c = +1; at c = −1 the CT cell is
+empty and the law's forcing side is vacuous). (ii) *The depth-stratified
+packing cap.* Pairwise-distinct odd values in B_j = [2^j, 2^{j+1}) with
+depth ≥ D number at most 2^{j−D} + 1, so for any depth schedule D(j) with
+Σ 2^{−D(j)} < ∞ the deep-stratum reciprocal mass along any orbit is
+finite — funding is log-log-shallow on EVERY orbit, and clause-(ii)
+growth can never be sourced from deep visits. Sign-blind by construction:
+an instrument that shapes any funded pose — the coupling here and the
+squeeze on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze]]
+— never a decider. (iii) *The dwell-density corollary (CD).* From the
+reset law plus the seam identity's prepayment: inside any dwell at value
+≤ X, consecutive-pd gaps are ≤ 1 + (3/2)·log2(X+1) and anchor depths are
+≤ log2(X+1) — log-shallow pd anchors are automatic in low-value terrain,
+so no coupling candidate may source its forcing from the mere existence
+of shallow anchors at bounded value. Mintable as a one-page lemma with a
+~30-line deterministic evidence leg (re-run owed at minting). Sign-site:
+the −1 pole of the seam identity (the prepayment is the +1 map's).
+(iv) *The criticality guidance (design note, sign-blind — never a
+decider).* The response-identity kill's forced-density constant 0.6257
+sits strictly inside the critical window below 1/log2 3 ≈ 0.6309; in the
+Lamperti classification of near-critical chains, no affine functional
+decides in that window and the deciding objects are logarithmically
+corrected scales with excursion-second-moment inputs — so the sought
+liminf-form coupling should be posed at log-corrected functionals of the
+reset seed (x·log x-scale in chain coordinates), not at re-weightings of
+the dead affine family: the affine failure was forced by the window, not
+by the coordinates.
 
 **Sign story.** Clause (ii)'s forcing input is the funding stream η̃, whose
 increments are positive exactly because c = +1 (the sign datum read on
@@ -126,13 +195,31 @@ Bridge obligation: the liminf-form excursion inequality coupling banked
 funding η̃ to reset seeds — nothing else.
 
 **First increments.** (1) The reset-law lemma as its own claim page with an
-exact evidence script (one page; the check is ~30 lines, deterministic).
-(2) The coupling derivation attempt, sized 90-minutes-plus, tested first
-against the transport-depletion clause of the
-[[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa
-center dictionary]]: whether following any period at bounded reset seed
-depletes commitment faster than shallow funding rebuilds it — with the
-clock-coupling gap stated as the first thing any candidate must survive.
+exact evidence script (one page; the check is ~30 lines, deterministic) —
+still open; it mints when a filing consumes it load-bearing.
+(2) ANSWERED NEGATIVE (obstruction (iv) above): the transport-depletion
+coupling was attacked, and the seed-only form is dead with
+an exact witness — the surviving derivation target is the reopening
+condition of (iv), a funding-stream-at-base-value charge, against the
+thin-funding dichotomy recorded on the
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+lead (band-narrow enemies are mechanical and Theorem-Z-priced;
+band-wide enemies pay the graded altitude budget).
+(3) *The same-type anchor recurrence pose (SP2 — the strictly smaller
+question inside the coupling).* H2 at depth V confines anchor data to the
+finite alphabet (σ, ρ) ∈ {0..3V+2} × Z/2^{V+1}, so some anchor type recurs
+cofinally (the constancy razor: any coupling proof must consume V's
+constancy through exactly this pigeonhole, since the dwell-density
+corollary (iii) makes shallow anchors automatic in low-value terrain and
+strips them of forcing power). The pose: does same-type anchor recurrence
+force growth of the recurring seed — the coupling restricted to one
+pigeonhole class? Pre-registered battery: must fail on the creature's
+rational realizer, fail on the mechanical word's per-prefix tower
+(consuming the fixed integer realizer at unbounded precision), name its
++1 site at the negative supercritical integer centers {−1, −5, −7, −10},
+and be liminf-form per the infinite-excursion brick. The named wall it
+attacks: no recorded instrument converts "pd and shallow" into value
+data — the shallow-anchor blindness this route's coupling must break.
 
 **Adjacent quarry entry (recorded here, ledger-carried).** The S-adic
 bad-approximation form: H2 at an anchor says the forward orbit's 2-adic
@@ -146,4 +233,10 @@ from closing an emptiness claim; the bridge that matters is an all-point
 statement — clause (ii) again. Its worth is the docking spec and the
 cleanest statement of why the +1 sign is load-bearing (the target −1 is
 the +1-map's sign-repelled climb core; on the twin the core is inhabited
-and the statement does not transport).
+and the statement does not transport). Docking re-check, negative: the
+cofinal-digit (H2-shaped) weakening of the bounded-digit reciprocal-sum
+cap is FALSE already in its home field (the Kruse/BHV line caps require
+ALL digits bounded; the almost-every-α failure of the cofinal version is
+recorded in that literature), so no shrinking-target import upgrades this
+entry — its residual worth is the docking spec and the sign statement
+above, nothing more.
