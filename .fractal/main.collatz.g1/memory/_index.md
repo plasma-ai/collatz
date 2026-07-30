@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T09:29:04Z
+updated: 2026-07-30T12:55:37Z
 ---
 
 # memory
@@ -31,25 +31,26 @@ wave lands (blocked on the root's id grant). Not silently droppable:
 if ids never land, this debt files on each surviving claim's roadmap
 at the finish gate.
 
-[[verify_docket_3|verify_docket_3]]: The staged commissioning spec for this front's third pooled verify
-steward (verify_tape_pair): rows L600 -> L601 -> L599 in dependency
-order, dip coset lemmas as spare capacity, freeze procedure, cap,
-and profile. Status: SPAWNED + STARTED at MANAGE 3.7 (steward
-verify_tape_pair; commissioning radio 5CC529CC). Freeze pin
-RE-PINNED to the 3.7 mid-iteration freeze
-3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 — L601's card gained the
-C7 note + evidence at 3.7, so the 3.6 pin went stale (the plan's
-deviation rule). Debt discharged by the spawn.
+[[verify_docket_3|verify_docket_3]]: The commissioning spec for this front's third pooled verify steward
+(verify_tape_pair): rows L600 -> L601 -> L599 in dependency order.
+Status: RETURNED at 3.8 — all three refuted-as-stated (L600 clearance
+stability; L601 batch edge + template overclaim; L599 twin-symmetry
+counterexample), surviving fragments named; steward self-finished.
+Report merges at 3.9 PREPARE; repairs ride the 3.9 adjudication wave.
 
-[[verify_docket_4|verify_docket_4]]: The staged commissioning spec for this front's fourth pooled verify
-steward (verify_spine_pass): the repaired spine rows
-L577 -> L578 -> L579 -> L580 -> L428 in dependency order, the
-re-verification debt carried since the docket-#1 repairs. Gates
-hanging on it: L594's tier-1 assertion (survived verification,
-conditional on L579(iv)/L577 ground). Carries the L577(C)/(D) root
-tripwire term. Priced at PLAN 3.7 ($150); freeze pin =
-3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 (set at commissioning);
-steward verify_spine_pass SPAWNED + STARTED, radio B2ADA3C7.
+[[verify_docket_4|verify_docket_4]]: The commissioning spec for this front's fourth pooled verify steward
+(verify_spine_pass): the repaired spine rows L577 -> L578 -> L579 ->
+L580 -> L428. Status: RETURNED at 3.8 — L577 PASSED; the other four
+refuted-as-stated on evidence/card-surface defects, mathematics
+surviving; L594's tier gate does NOT clear. Report merges at 3.9
+PREPARE; repairs ride the 3.9 adjudication wave.
+
+[[verify_docket_5|verify_docket_5]]: The staged commissioning spec for this front's fifth pooled verify
+steward (verify_supply_package): the supply crew's mint package
+L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
+staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
+joint package). Priced at PLAN 3.8 ($150); freeze pin set at
+MANAGE 3.8 commissioning. Status: STAGED — spawns at MANAGE 3.8.
 
 ***
 

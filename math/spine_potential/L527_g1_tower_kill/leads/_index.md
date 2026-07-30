@@ -9,12 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T09:36:38Z
+updated: 2026-07-30T13:05:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/anchor_chain_drop_forcing/_index|anchor_chain_drop_forcing/]]: The anchor-chain non-dropping run bound (candidate proof): DL-6's
+mechanism run on the Φ-anchor chain through the dictionary's empty
+EARLY branch and FLOOR-refined wash — (3/2)((5/3)^m − 1)(h_a − 1) ≤
+24H_a + 30m + C_FLOOR — so depth-DROPPING undercuts are forced.
+Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
+deeper, seed 308443 audited). N5's drop demand self-audited down
+to an accounting display; two dead routes
+certified; the pose re-aimed at the J > 0 coset event.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -139,6 +148,15 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
+point, depth, and repay are exact clearance arithmetic (p = e_s − h,
+h = ⌈Q_s/5⌉, k* = r_t, EARLY branch empty); exact pre/post-repay
+hop ledgers; the FLOOR-refined global wash — one finite L683 total
+replacing the per-event allowance; the internal δ_13 toll and
+its exact zero (saturated) branch; and the pd-block chain dictionary
+S(r) − S(r') = 5J + s with exact bank identity and telescope, fenced
+to positive-demand terrain.
 
 ***
 

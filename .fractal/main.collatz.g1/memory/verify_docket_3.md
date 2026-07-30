@@ -1,15 +1,12 @@
 ---
 name: verify_docket_3
 desc: |
-  The staged commissioning spec for this front's third pooled verify
-  steward (verify_tape_pair): rows L600 -> L601 -> L599 in dependency
-  order, dip coset lemmas as spare capacity, freeze procedure, cap,
-  and profile. Status: SPAWNED + STARTED at MANAGE 3.7 (steward
-  verify_tape_pair; commissioning radio 5CC529CC). Freeze pin
-  RE-PINNED to the 3.7 mid-iteration freeze
-  3b0c8dd015a468cb76a32bcfa4713e108c2b27e6 — L601's card gained the
-  C7 note + evidence at 3.7, so the 3.6 pin went stale (the plan's
-  deviation rule). Debt discharged by the spawn.
+  The commissioning spec for this front's third pooled verify steward
+  (verify_tape_pair): rows L600 -> L601 -> L599 in dependency order.
+  Status: RETURNED at 3.8 — all three refuted-as-stated (L600 clearance
+  stability; L601 batch edge + template overclaim; L599 twin-symmetry
+  counterexample), surviving fragments named; steward self-finished.
+  Report merges at 3.9 PREPARE; repairs ride the 3.9 adjudication wave.
 tags: []
 sources: []
 created: 2026-07-30T06:30:46Z
@@ -18,7 +15,7 @@ updated: 2026-07-30T06:30:46Z
 
 # verify_docket_3
 
-**Status: SPAWNED + STARTED at MANAGE 3.7 — steward `verify_tape_pair`,
+**Status: RETURNED + steward self-finished at 3.8 (all three verdicts refuted-as-stated: L600 clearance-stability defect; L601 batch edge + template overclaim; L599 twin-symmetry counterexample; surviving fragments named in the report). Report merges at 3.9 PREPARE; grading MANAGE 3.8; repairs ride the 3.9 adjudication wave. Originally: steward `verify_tape_pair`,
 commissioning radio 5CC529CC, freeze pin
 `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (the 3.7 mid-iteration
 freeze; re-pinned from the 3.6 COMMIT because L601's card gained the

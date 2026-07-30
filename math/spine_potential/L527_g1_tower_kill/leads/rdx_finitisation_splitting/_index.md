@@ -220,3 +220,19 @@ the TENDING form; every per-window statement here is H2-flagged. This
 lead BOUNDS NOTHING about integer orbits: it walls a mechanism class and
 names the surviving carrier; the witness is a word whose integral
 realizability is not asserted.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 1 of the finitisation-gap intake.** The burst–cooldown
+witness `w*` is a genuine refutation product: word-level RDX is FALSE,
+so the finitisation step cannot be closed positionally — any proof must
+consume `ν(w)`-integrality on the `DIV* ∧ ¬H1(episode-unbounded)` word
+class. This repriced the tape-path map's GAP t2 (the repricing note
+rides the map). Dependency exposure, named: this lead consumes L599,
+L600, and L601 fragments whose cards' pooled docket pass returned
+refuted-as-stated on card-surface/dependency defects with exactly the
+consumed fragments (L599's plus-lane, L600's LEMMA A, L601's core
+ν/TIF* proposition) reported SURVIVING the pass's independent routes —
+the fragment-level survival must be confirmed against the docket
+reports when the cards repair, and the lead's grade is conditional on
+that confirmation in precisely this sense.

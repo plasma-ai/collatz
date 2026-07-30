@@ -144,3 +144,15 @@ elementary); the `t = 2` closed-form parametrization through the Lemma
 6.1 mechanism (two applications of the inverse-power structure) as a
 sharper base; and either obstruction 1 or 2 turned into a posed
 inequality — obstruction 1 first, since R-A already prices the class.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 2 of the finitisation-gap intake.** A growing `G_V`
+would finitise (S) with an explicit `F(B)` — this is a real instrument
+design on the counting face, with the fixed-t rung candidate-proved and
+an exhaustive machine face. The two named obstructions (t growing
+linearly on sustainable intervals; the factor-vs-prefix bridge) are the
+lead's honest open content and are claim-sized: spawn material for a
+leaf if either resists two poses. Composes with the relaxation-wall
+verdict (every size-aggregation floor caps at `d_V` bits — the counting
+face must fund `G_V`, not a size floor).

@@ -287,8 +287,11 @@ TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
 dictionary page recording the identification is cited as inline code —
 `math/spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/`
 — pending its landing in-tree; the novelty seam is clean per its
-primary-source pass, and no novelty is claimed for any component
-(standing embargo).
+primary-source pass, and no novelty is claimed for any component. The
+prior-art pass is discharged with attribution: the ν series is verbatim
+in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019; the
+fleet-new content is the DIV*/H1 positional cut and the access-zero
+composition.
 
 ## What this does NOT establish
 

@@ -16,7 +16,8 @@ desc: |
   threshold law's
   spacing-not-payment verdict; the menu-resolution law walls the
   rational-shift menu class and classifies every fixed polynomial
-  2-adic observable as mu*depth + O(1). A fragment ledger, price
+  2-adic observable as mu*depth + O(1); the J/over-depth column is
+  closed by the auto-funding wall extension. A fragment ledger, price
   displays, and obstruction records carry the rest.
 tags: []
 sources: []
@@ -136,6 +137,7 @@ the pointwise `d ≥ Q/5` of L578(e).
 | bank increment, per window | closed (`\|Δlog₂m\| < 2` at unbounded `Q`) |
 | bank increment, accumulated / stretch rate | closed (`< 3L` at demand exponential in `L`) |
 | any per-hop functional of `(d, g, d', m, m')` | closed (≡ the reset entry, by the per-hop closure below) |
+| over-depth / pd-run length / saturation slack `5D − Q` | closed (auto-funded — the record-drop account ÷ 5, by the J wall-extension block below) |
 | height `log₂ x_e` / bank LEVEL | **the only column left open** — but L578(b)–(d) already give the exact unconditional cap there, compatible with H1 on every divergent orbit (L578(f)) |
 
 **The refuting mechanism is divergent-side self-terminating (exact;
@@ -334,9 +336,10 @@ the presumption of informativeness rather than proving its absence.)
   `24785/32287 = 0.767646...`; length-1 `g = 3` share
   `14804/54272 = 0.272774...`; length-2 `g = 2` share
   `4840/32287 = 0.149905...`. The quoted pilot pair "0.768 at length 2
-  versus 0.150 at length 1" conflates two different gap statistics: both
-  quoted decimals are length-2 figures, at `g = 3` and `g = 2`. The
-  stated comparison's actual second member is 0.272774.
+  versus 0.150 at length 1" (both decimals roundings as quoted)
+  conflates two different gap statistics: both quoted decimals are
+  length-2 figures, at `g = 3` and `g = 2`. The stated comparison's
+  actual second member is `14804/54272 = 0.272774...`.
 
 **Scope fence (load-bearing).** Every orbit enumerated here reaches 1.
 The census establishes **nothing** about a divergent orbit, about H1, or
@@ -1171,3 +1174,177 @@ capped-or-trivial bound, and the constructed knife-edge witnesses, all
 on its own bands — rides the sustainability lead's evidence
 (`resolve_independent_verification.py`, run by that lead's
 `evidence/main.py`).
+
+## Fragment — the FLOOR-refined global wash (globally additive; tier 0, author-recorded)
+
+The door's bar demands a cost law in a globally additive currency. This
+is the first fragment in that shape, on the divergent side. On a
+divergent positive `T`-orbit, at every undercut event `p < k* < p'`
+between consecutive Φ-anchors,
+
+    Λ(p') − Λ(k*)  <  b(x_{p'}) − b(x_{k*})  ≤  b(x_{p'}),
+    Λ := log2 Φ_y = 39 a + 24 log2 m,   b(x) := 24 log2(1+1/x),
+
+and therefore, summing over ALL infinitely many events at once,
+
+    Σ_i [Λ(p_i') − Λ(k_i*)]_+  ≤  C_FLOOR := (24/ln 2) Σ_k 1/x_k  <  ∞ .
+
+**Mechanism.** `Λ = log2 Φ + b` at pd points; consecutive Φ-anchors make
+`Φ(x_{p'}) < Φ(x_{k*})` STRICTLY (suffix-minimum argument, from the
+definition); the targets of distinct windows are distinct indices;
+`b(x) ≤ (24/ln 2)/x`;
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) gives
+convergence of the full actual-orbit reciprocal sum on a divergent
+orbit.
+
+**What it buys the door.**
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]](UC-4)
+charges every event an INDEPENDENT allowance of under three bits of `Λ`.
+This replaces the whole infinite family of allowances by ONE orbit
+constant. Equivalently: along the infinite undercut set, either
+`Σ(−W_i)_+ = ∞` (post-repay stretches consume unbounded total `Λ`) or
+`Σ|W_i| < ∞` (the undercuts become asymptotically `Λ`-neutral).
+Post-repay stretches CANNOT supply an unbounded total positive `Λ`
+budget.
+
+**What it does NOT buy.** It is an upper bound on adverse gain, not a
+positive toll. It assigns no lower cost to any event, so it does not on
+its own contradict infinitely many undercuts, and clause 1's currency
+requirement (a `φ(Q) → ∞` lower bound) is untouched by it.
+
+**Evidence.**
+`../../leads/undercut_clearance_dictionary/evidence/main.py` (runs the
+wash-bound check `independent_converge_check.py`): the wash bound as an
+exact rational strict inequality at all 1,145 battery undercuts, plus a
+global sweep — every odd seed below 60,000: 5,925 undercuts, zero with
+positive `Λ` wash — corroborated by an independent sweep below `10^6`
+(74,595 undercuts, zero).
+
+## Obstruction record — no uniform local toll in the actual-Φ currency (the clause-1 wall doubled in a second currency; tier 0)
+
+**The clause this kills.** Any repair of the door's cost law that levies
+a positive per-event toll bounded below by a function of the SOURCE
+CLEARANCE alone, measured on a finite analysis window in the actual-Φ
+currency, is unsatisfiable — under
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]]'s
+own first-global-Φ-peak window convention.
+
+**Witness family 1 (`J = 0` at unbounded clearance).** For every
+`d ≥ 2`, the parity schedule
+
+    d →(g=1) D = ⌊5d/3⌋ →(g=2D) E = 3D →(g=1) F = 5D,
+    word 1^d 0 1^D 0^{2D} 1^E 0 1^F
+
+has convergent parity-cylinder completions with exact clearances
+`Q_0 = 3D−2`, `Q_1 = 5D`, `Q_2 = 5E−2`; each of the first three blocks
+has its FULL depth as its minimum pd depth, so `r_0, r_1, r_2` are the
+only pd points of their blocks; the leading Φ order is
+`Φ(r_0) < Φ(r_2) < Φ(r_1) < Φ(r_3)` (certificates `3^12 > 2^19` and
+`3^8 < 2^13`), so the first global Φ peak is `r_3` and the
+analysis-anchor list is exactly `[r_0, r_2, r_3]`. The first hop is
+therefore an UNDERCUT from `r_0` past repay `r_1` to target `r_2`, with
+source clearance `Q_0 = 3D − 2 → ∞` and internal toll `J_1 = 0`.
+
+**Witness family 2 (the near-neutral refinement — the sharp form).** For
+every `ε > 0` and `V > 0` there is a positive orbit REACHING 1 whose
+L336 analysis window contains an undercut `p < k* < p'` with
+
+    Q_source > V,   J_repay = 0,   0 < log2 Φ(k*) − log2 Φ(p') < ε .
+
+Construction: `d = 3q`, `D = 5q`, `γ = 1 − (4/7)log2 3` (irrational),
+`k = −⌊γD⌋`, `G = 2D + 3k`, `E = (5D+2G)/3`, word `1^d 0 1^D 0^G 1^E`,
+plus a gap-one fourth block of depth `F = ⌊5E/3⌋` to move the global
+peak. The score tie `3E − 5D − 2G = 0` makes `Q_1 = 3E − 2G = 5D`
+identically, so `J_1 = 0`; the limiting repay-to-target Φ loss is
+
+    C_q = β D − 15 E + 24 G = (β+3)D + 42k = 42·{γD} ,
+
+which is `> 0` (γ irrational) and, by density of `{5qγ}` in `[0,1)`,
+arbitrarily small at arbitrarily large `q`; while
+`Q_source = 3D − 2 = 15q − 2 → ∞`. Endpoint values are affine in the
+cylinder lift, so the ACTUAL loss converges to `C_q`, and a large
+enough power-of-two completion (available because `3 ∤ A` and `2` is a
+primitive root mod `3^q`) realizes the loss inside `(0, ε)`.
+
+**Executed certificates.** `q = 3601`: `d = 10803, D = 18005,
+G = 30916, E = 50619, F = 84365`, `Q_source = 54013`, `J = 0`,
+`0 < C_q < 1/200` bit, certified against a rational `log2 3` bracket
+with no floats. Realized control `q = 17`: `Q_source = 253`, `J = 0`,
+analysis-anchor list `[0, 283, 523]`, reaches 1 in 6,788 shortcut
+steps, ACTUAL repay-to-target cost strictly inside one bit (integer
+check `Φ(p') < Φ(k*) < 2Φ(p')`). Family 1 realized independently for
+`d = 2…12, 16, 20, 25, 30, 40`, source clearance `7 → 196`, `J_1 = 0`
+in every member.
+
+**Scope fence, load-bearing.** Every member is a CONVERGENT completion,
+not an H1 orbit. The families do NOT refute an
+H1/divergence-tail-conditioned law and no divergent-orbit statement may
+be drawn from them. What they refute is the local,
+uniform-in-clearance face.
+
+**Position against the clause-1 repair above (stated so this block
+cannot read as a rediscovery).** The door already records that the
+per-window form is unsatisfiable in the `E + |Δ log2 m|` currency on
+canonical next-pd witness windows. This block is the SAME SHAPE of wall
+in a DIFFERENT currency (actual-Φ repay-to-target loss) on a DIFFERENT
+index set (L336 analysis windows), parameterized by source clearance.
+The filing value is the doubling: after two independent currencies fail
+identically, **"make the local toll uniform in `Q`" is rejected at
+posing time**, and only globally additive or supply-side forms are
+admitted.
+
+**Evidence.**
+`../../leads/undercut_clearance_dictionary/evidence/main.py` (checks C6
+and C7: both witness families realized in exact integers, two
+independent implementations).
+
+## Over-depth is a closed cost column (the J auto-funding wall extension)
+
+**Tier 0. The dictionary is a candidate proof awaiting adversarial
+audit; the extension is a proved consequence — a NEGATIVE result — of
+the dictionary composed with the record_drop_is_free wall.** The
+pd-block chain dictionary
+([[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|the
+undercut_clearance_dictionary lead]] carries the statement, proof, and
+machine face) works on positive-demand terrain — consecutive pd anchors
+`r < r'` with `Q > 0` and no even-time pd between, eventually-always
+terrain on divergent H1-TENDING orbits — with over-depth
+`J = D − ⌈Q_r/5⌉` and ceiling slack `s = 5⌈Q_r/5⌉ − Q_r ∈ [0, 4]` at an
+anchor of entry depth `D`. Its score-drop dictionary and telescoped
+identity read
+
+    S(r) − S(r') = 5J + s,
+    5ΣJ + Σs = c·Σ(D+O) + 5·ΣE + 3(H_N − H_0) − 3Σκ,   c = 5 − 3·log2 3,
+
+with `Σκ < ∞` on divergent orbits by
+[[spine_potential/L683_garcia_tal_floor/_index|L683]]. The telescoped
+display is an IDENTITY every positive orbit satisfies on
+positive-demand terrain, and by the first line the `J`-account is
+exactly the record-drop account divided by 5 — which
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]'s
+wall already certifies the Archimedean cap supplies for free on every
+divergent orbit. Hence: **over-depth / pd-run length beyond the anchor
+/ saturation slack `5D − Q` is a CLOSED cost column for this door** —
+the same status as accumulated even steps and accumulated bank
+increments in clause 1's cost-vocabulary table above, which carries its
+row. Any candidate cost law denominated in `J`, or in a positive
+combination of `J`, `E`, `Δlog2 m` through this identity, is dead on
+arrival; grade without pricing.
+
+**The demand side stays real.** Under H1-TENDING the pd chain is
+infinite with `ΣJ = ∞` at rate
+`≥ (c/5)·Σ(D+O) + ΣE − (4/5)N − O(1)` and per-block average over-depth
+`→ ∞`, so "all late pd blocks saturated (`J = 0`)" is impossible —
+independently corroborated by a disjoint Φ/bank mechanism on
+[[spine_potential/L527_g1_tower_kill/leads/anchor_chain_drop_forcing/_index|the
+anchor-chain lead]] (an all-saturated late chain forces an infinite
+non-dropping anchor run). But the supply is automatic, so no
+contradiction can come from `J`-forcing alone.
+
+**What the identity explains (corroboration, not new claims).** The
+iterated near-critical staircase above pays `J/d → c/5` exactly
+(machine: `J/d = 1/20 = 0.05` at `d = 20, 40, 80`; at `d = 6, 10` the
+whole drop sits in `s ≤ 4`); F-3's flat runs are the `J = s = 0` corner
+where the bank pays `c·(D+O) + 5E` directly (F-3's coefficients are the
+identity's `J = 0` slice); and the zero-toll families' seed banks grow
+per the identity's `3H_0 ≥ c·Σ(D+O) + 5·ΣE − 4N` at `ΣJ = 0`.

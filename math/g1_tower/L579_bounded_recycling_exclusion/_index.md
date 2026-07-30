@@ -219,10 +219,20 @@ literature check alongside the standing flags on
   orbits and deficit certificates become N-free. The repair FILES ONLY
   when FLOOR's own ledger row lands ON THIS LEDGER (an unminted or
   unmerged import must not sit under a filed claim, and a citation to a
-  row not yet in `math/lemmas.md` dangles); the row is minted at the
-  fleet level (L683, proved, tier 1 there) and arrives with the next
-  upstream merge — the repair executes at the first intake that finds
-  the L683 row live here.
+  row not yet in `math/lemmas.md` dangles); the gate condition is now
+  MET — L683 is live on this ledger (proved, tier 1, read live). The
+  repair is QUEUED, not filed: this card's pooled independent docket
+  pass returned refuted-as-stated on evidence-surface defects (a
+  decorative inverted plus-carry mutation control in `evidence/main.py`
+  — the real cofactor law is checked, but the mutation flag tests the
+  wrong predicate and no failing input is named — and a committed
+  `evidence/verify/results.json` whose embedded output path breaks the
+  card's promised byte-match reproduction), with clauses (i)–(vi)
+  surviving the pass's structurally disjoint route. One repair pass
+  executes all of it together — the evidence-surface repairs quoting
+  the verifier's exact repair shapes from the docket report, plus this
+  (vi) repair — so the card is touched once, under the front's
+  statement-fidelity gate, not piecemeal under a fresh refutation.
 
 **Next:**
 

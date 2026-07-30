@@ -1,0 +1,105 @@
+---
+name: verify_docket_5
+desc: |
+  The staged commissioning spec for this front's fifth pooled verify
+  steward (verify_supply_package): the supply crew's mint package
+  L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
+  staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
+  joint package). Priced at PLAN 3.8 ($150); freeze pin set at
+  MANAGE 3.8 commissioning. Status: STAGED — spawns at MANAGE 3.8.
+tags: []
+sources: []
+created: 2026-07-30T09:58:00Z
+updated: 2026-07-30T09:58:00Z
+---
+
+# verify_docket_5
+
+**Status: STAGED at PLAN 3.8 — spawns at MANAGE 3.8. Steward name:
+`verify_supply_package`; $150 from this front's remaining tranche;
+freeze pin = MANAGE 3.8's mid-iteration freeze commit (set at
+commissioning and recorded here).** Template: the `verify_docket_4`
+memory page, verbatim in kind (docket #1 economics: five rows at
+$87.73/$150; docket #2A/#2B: $99.68/$55.14). Commissioning routes
+through `wiki/nodes/verify.md`; the steward deploys from
+`wiki/nodes/steward/` with fills only — bounded service, never
+solve-work. Debt discipline: not silently droppable — if the steward
+never spawns, this debt files on each row's roadmap at the finish gate.
+
+## Why this docket, and what hangs on it
+
+The four rows are the supply crew's whole delivered estate (its
+L610–L617 sub-block, minted 38.1–38.2) and the crew itself staged them
+as promotion candidates. The crew's OPEN part-3 pose (38.3: the
+single-sided low-landing frequency direction, NBT-Q × L610 × L578 on
+H_0^M(Q) windows, with L613(a)'s vertical form as fresh leverage)
+composes directly on L610/L613 — verification in flight shortens the
+tier path under everything the crew builds next. All four rows are
+child-authored tier 0 with zero non-author passes outside the crew's
+own chain.
+
+## Docket rows (dependency order)
+
+1. **L610 — two_run_hop_ceiling** (first; self-contained): the
+   displayed effective form of L580(a) — every anchor hop with both
+   endpoint mantissas ≤ M has bank length d ≤ 9.4e13·ln max(M,2) for
+   M ≤ 10^100; the orbit count; the kappa = 1 source-bank floor; the
+   C→T transfer lemma. NOTE for the steward: the card records the
+   originally posed 7.5e13 form as REFUTED by certificate (sign defect
+   + calibration) — verify the correction stands and the refutation
+   record is honest. L610 consumes L591 clauses (A.4)/(C.2)/(C.3):
+   verify the citations read the REPAIRED L591 card (3.7 repair), all
+   three clauses survived docket #2A.
+2. **L611 — ess_uniform_count_import_row** (the import row; before its
+   consumers): ESS Annals 2002 Thm 1.1, primary-source pass discharged
+   by the crew on the byte-pinned Annals PDF (the crew's 38.2 record;
+   sources pinned on disk in the crew's estate — the seed points at the
+   pinned copies and the manifest); the d1/d2 source-fidelity repairs;
+   the E-G 1988 + Evertse 2004 pins ride the page with only ESS on the
+   shelf. The steward's charge is the import-row discipline: statement
+   fidelity against the pinned primary, no claim beyond the source.
+3. **L612 — low_low_hop_census** (consumes L611): the five-step
+   assembly (ceil(M/2)^2·B_W per span; prefix-free window displays;
+   uniform upper-Banach-density zero with explicit modulus
+   log B_1 = 4·18^9; return-gap quantile; no-effective-onset cut).
+   Already held under two independent same-chain passes + a fresh
+   12/12 falsifier re-run — the steward's pass is the first
+   OUT-OF-CHAIN look.
+4. **L613 — pair_uniform_census_rate** (last; beside L612): the
+   orbit-free B_W count per ordered mantissa pair; the vertical-family
+   form uniform in source mantissa; the sqrt(N/B_1) window bank-record
+   law; and the EULERIAN CEILING — the census-route no-go (no
+   multiplicity-bound mechanism beats 2·sqrt(N/B_1)). The no-go is
+   load-bearing NEGATIVE content: verify it as stated (a proved
+   ceiling, not a heuristic), since the crew's 38.3 pose and the
+   single_sided_supply_channel lead both steer by it.
+
+**Spare capacity (if the four rows finish under cap):** none — the
+package is the docket; no spare work may be invented.
+
+## Freeze procedure (docket #4's pattern, verbatim in kind)
+
+At commissioning: MANAGE 3.8's mid-iteration freeze commit pins the
+claim-bearing surface (the four cards + their evidence + the pinned
+sources manifest); the freeze pin rides the steward's NODE.md and the
+commissioning radio; the steward's verdicts bind to the pin. Do NOT
+edit L610–L613 statements while the docket runs — this binds the
+SUPPLY CREW too (steering note at MANAGE 3.8: repairs found mid-docket
+queue for the steward's intake; the crew's 38.3 pose composes on the
+rows but does not edit them).
+
+## Profile (docket #4's, re-used; this plan's pricing)
+
+Blind + `--no-sync --local`, shape 0/0/0 (`--max-descendants=0`), scope
+math, `--step-timeout 2h` on EXECUTE (never under 30m),
+`--max-cost 150`, `--max-iter-cost 75`. Seed from the steward template
+with fills only; byte-diff every deployed step file against its
+canonical fence; codex wiring checked (`.codex/math_prompt.md`
+byte-identical to the fence; `model_instructions_file` above the first
+`[section]` in config.toml); NODE.md carries the commit-authorization
+sentence, completion requirements, and the foundations pointer block;
+BOTH fleet terms copied in ("No --max-depth or --max-children …"; "A
+breakthrough candidate … radios the root directly at priority ≥ 8 …").
+Run the captain's spawn gate (`scripts/spawn_check.sh <child-branch>
+<profile>`) before `node start`; read `local: true` and the armed cap
+back from the child's config.json between init and start.
