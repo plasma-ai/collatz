@@ -1279,3 +1279,68 @@ New debt this iteration: vojta_overlay sharpening of s_unit_ascent_path
 (text ready in survey report 01 §8 — NOTE: scratch dies at next launch;
 the ledger row above inlines the operative pricing), monks_ap_sufficiency
 import.
+
+## 24.3 PREPARE reconciliation (marks are additive; grades untouched)
+
+The parent merge (pre-merge 159e5f4d, merge b38c88bb) landed the root's
+1.7 iteration + 1.8 PREPARE wave (L584 minted; g2p route wave onto L528's
+ladder; pool1 complete with L581 principal implication survived;
+verify_seam_chain complete; L195/L200/L393(b) repairs). Full brief in
+`tmp/prepare_deltas.md`. helm/ and NODE.md unchanged.
+
+**THE VERDICT (radio FA721674, captain, 02:47Z — post-dates this merge's
+root tip): the Garcia–Tal find SURVIVED the independent docket** —
+refutation-failed across all six rungs, census re-proof at full strength,
+fence-duty site naming included. Custody freeze holds until the root
+adopts the keeper legs (imminent), then lifts. Marks, per each row's OWN
+recorded contingency (tier honesty: adoption/minting is the root's; L393
+FLOOR is not yet a ledger row — these marks aim surveys, they assert no
+tier):
+
+- **garcia_tal_floor_close**: verdict SURVIVED — the posed sub-problem
+  (independent fresh-context adoption audit) is answered; upgrade path now
+  runs through root adoption of the keeper legs. Standing duty EXPANDED by
+  FA721674: GT strengthenings/citing papers AND anything bearing on
+  L393(a)'s factorization have a live docket path, p7 to ROOT.
+- **kill_w_r_join**: supersession contingency TRIGGERED as recorded
+  ("verified ⟹ lane retired moot") — moot upon root adoption; the
+  statement-level three-way-join residue closes with it. No survey, no
+  funding.
+- **corner_weld**: contingency TRIGGERED ("verified ⟹ corner empties,
+  weld moot") — the HELD composition-page mint is released unmade.
+- **alpha_star_crash_train**: corner contingency TRIGGERED — the 1/S-weak
+  liminf coupling moot for the corner; the α* structure theorem and
+  band-skipping probe stand as note-grade content only.
+- **two_lane_wedge**: verdict-gate OPEN — but the row's own reroute clause
+  fires (both L528 maps' DIV endgames reroute wholesale on adoption);
+  filing decisions wait for the post-adoption board; 24.1 source reports
+  are scratch-dead, ledger-inlined content only.
+- **injection2_seam_residue (dead-at-plan)**: opt-in (REFUTED reopens)
+  NOT met — stays dead, direction confirmed.
+- **ap_recurrence_test**: UNBLOCKED — the recorded blocked condition is
+  met: pool1 lot 5 recomputed the windowed table with a disjoint harness,
+  on disk at `.fractal/main.collatz.g2p.verify_g2p_pool1/harness/
+  lot5_windowed_table/windowed_table.csv` (+ alternative streams +
+  convention ledger + mutation controls). The licensed probe (e'-stable
+  AP prediction vs the 18-point table) is a prime EXPERIMENT candidate.
+- **boxed_quadratic_leg**: still blocked (no exact Q(i,j) on disk).
+- **ladder_slicing_two_base_repulsion**: bearing mark — L584 + the g2p
+  route wave + h2_cap_div's (RES) land beside the filed map. The map's
+  ground (L568's two-base digit structure at S-unit conductors) is
+  COMPLEMENTARY to L584's band-narrow values-form kill (the band-wide /
+  center-gate side lives on); g2p's announced re-grade-vs-L584 sweep will
+  touch the shelf — read it live before any L528 filing.
+- **two_adic_island_probe**: routed (28213A04/B4B74DA2), NO root reply
+  yet, no on-disk consumption (models_computation untouched) — awaiting
+  root MANAGE; do not re-propose.
+- **rozier_terracol_import**: the 3972472C evidence fence stands FILLED
+  in-tree (done at 24.2); root's copy heals at its next merge.
+
+Dead rows: no opt-in condition met by the merged state (L584 meets none
+of the recorded opt-ins); all stay dead. Ungraded debt: none. Filing debt
+carried: (iii) foreign-tool notes, (iv) frontier baseline, (v) C6 sweep,
+vojta_overlay sharpening, monks_ap import — all ledger-inlined or
+scratch-independent; (i)/(ii) ungated by the verdict but reroute-caveated
+(see two_lane_wedge mark). Tranche: $2,272.64 remaining; 24.2 recorded
+$102.35 through COMMIT open (~$107 whole) — solvent, ~20 full-price
+iterations; PLAN's gate licenses fan-out.
