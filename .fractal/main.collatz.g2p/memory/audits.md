@@ -450,3 +450,109 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.8
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-30T11:13:41Z
+
+Central claim audited: **the post-FLOOR dock resolution at candidate proof —
+(Q1/C1) the two-row citation L683 + L325(e) (both tier 1, read live from
+`math/lemmas.md` this session) empties entry 3's face
+FaceDIV = {Div ∧ CT_W ∧ H2_V} at every tail base and width: L683's statement
+("every divergent positive T-orbit has convergent reciprocal sum over its odd
+points") is verbatim L325(e)'s universal antecedent, whose conclusion makes
+every fixed-width tame clock finite on every divergent orbit (tame values
+bounded by x_{s_0}·2^W·P_inf via (c), pairwise distinct via (a)); the door's
+T_W is the same cleared-integer inequality (3^{O(N)} ≤ 2^{N+W} ⟺ A(N) ≤ 2^W
+at s_0 = r) — so CT_W is false everywhere and H2 is never read; (C1′) hence
+the face split of the map of record is DEGENERATE (Div ⟹ NT gives
+FaceCARRY = {Div ∧ H2}), the shorten-question's standing answer is YES, and
+(Q3/N2) the exact residual is PF-H2⁻ — no (n, V) with
+Div ∧ H2_V ∧ NT ∧ (F) — equivalent to L528 on tier-1 ground alone (the
+added conjuncts are free given Div), with (PACKAGE) correctly moved out of
+the statement onto the roadmap (the with-(PACKAGE) form is a WEAKER target
+riding a tier-0 composition); plus (Q2) the per-clause vacuity adjudication
+on h2_cap_div and windowed_minimum_bound, (C5) the PINCH Statement-C scope
+refutation with the wall undamaged on Statement A alone, and (N7-corrected/
+N8) the weight-blind per-cell currency species supplies no leverage — out (i)
+of the residual's three outs is the occupancy obligation restated.**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I re-derived the citation chain myself from the live
+ledger rows, quantifier by quantifier — L683 ⟹ L325(e)'s antecedent (universal
+over divergent orbits, exactly as the antecedent demands); per-base/per-width
+finiteness from bounded + distinct tame values; the clock identity by direct
+algebra; the circularity check (L683's row disclaims deciding L526–L529;
+L325(e) self-contained; both tier 1 — consumption lawful); and the PF-H2⁻ ⟺
+L528 equivalence (enriching an empty-set claim by Div-implied conjuncts is
+free both ways). No break found. (ii) I hunted the two subtle cracks
+specifically: the with-FLOOR vs WITHOUT-FLOOR scope split (the closure is
+correctly confined to the with-FLOOR reading; the live entry's stronger
+insurance program is priced by Q4, not claimed closed) and the (PACKAGE)
+conjunct defect (C3/N2's correction is right and the filed residual must be
+the ⁻ form — checked against Q3 §3's wording, which is the defect CONVERGE
+says it is). (iii) Fresh re-run, this session, my own copy in
+`tmp/review_scratch_4_8/`: `resolve_q2_branch.py` (sha256 byte-equal to
+RESOLVE's driver) printed I1/I2/I3/I4 pass on all 15 cells (seeds
+27/703/6171/77031/9663 × bases 0/3/10, widths 0–6, horizon 600), A=R at
+every odd point, ghost tame set finite at every width, and
+`Q2_BRANCH_CLOCK_IDENTITY_PASS` — judged from my own printed output.
+(iv) RESOLUTION.md spot-check: the ghost last-tame-time law walked by hand
+(3^N ≤ 2^{N+W} ⟺ N(log₂3−1) ≤ W, so last tame N = ⌊W/(log₂3−1)⌋; W=4→6,
+W=5→8, W=8→13) — my run's printed ghost table matches at every width.
+
+Chain integrity: all three records carry the current `4.8` stamp; CONVERGE's
+(claude-opus-5) and RESOLVE's (claude-fable-5) model stamps match the
+deployed step pins. ATTACK's serving model is not recorded in the activity
+row (the standing harness gap); the artifacts are in the codex house style,
+consistent with the pin, and CONVERGE's intake accepted them. No record
+failures this iteration — the first fully clean chain since 4.5 (4.6 died at
+CONVERGE, 4.7 at RESOLVE; both adopted-share legs completed this iteration:
+R2/R3 PASSED, so the 4.6 dossier's D2/D3 grading now stands on a complete
+two-seat verification).
+
+Scope notes: eight for eight attack claims HELD at their stated rungs
+(CONVERGE), zero disagreements anywhere (RESOLVE R2/R3/R4 + C5 spot-check
+all PASSED/AGREES). Binding corrections for the filing pen, applied there:
+N2's PF-H2⁻ form (never the (PACKAGE)-conjoined statement), C5's
+brick-is-Statement-A re-attribution with Statement C scoped to d_a ≥ 3, and
+the N7 SELF-CORRECTION (no-leverage demotion at Partial result, never a
+"species kill" dead-list brick). The relayed with-FLOOR closure of entry 3
+is the root's composition relayed and audited, never this front's discovery
+(CONVERGE's novelty facts). Everything is tier 0 except the two cited tier-1
+rows and the tier-2/1 separators; no tier is asserted by any filing beyond
+what the live ledger holds; L583 remains the front's only unminted id from
+L581–L584, and the L643–L667 block is unspent pending the companion's mint
+docket. The headline is a RELOCATION, not a breakthrough — no breakthrough
+flag is claimed by any seat, and none is warranted.
+
+**Fingerprint addendum.** Audited-state token:
+`698dee145f5fa835d45b63db874db4d2800a7fa4`, computed after all 4.8
+claim-bearing writes — the REVIEW filings (map reconciliation, the four
+new leads with evidence, board-row repairs, L582 tier move, L581 pin,
+door retirement, merge-offer, adoption notes), the completed wall mints
+L643–L646 with regenerated views, and the L343:45 display fix — with
+the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Circumstance, recorded honestly: the REVIEW seat's process died
+mid-wrap-up (after the verdict, the core filings, and the attack plan's
+post-mortem; before the mint completion, the companion post-mortem, and
+this addendum). The wall-mint filing pass's files had completed on disk
+before the exit; MANAGE 4.8 audited them cold (no completion report
+existed), accepted all four on evidence re-runs green + the riders
+checked, regenerated the views, and computed this token after the final
+claim-bearing write (the L343:45 display fix, a root-directed repair).
+The token therefore certifies the state COMMIT 4.8 commits; late writes
+between REVIEW's verdict and this addendum are enumerated above and in
+the two post-mortems.

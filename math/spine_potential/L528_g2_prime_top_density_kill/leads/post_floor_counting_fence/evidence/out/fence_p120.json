@@ -1,0 +1,117 @@
+{
+  "countermodel_exists": false,
+  "iter": "4.8",
+  "rows": [
+    {
+      "A_final_gt_1": false,
+      "A_final_log2_numer_minus_denom": -10,
+      "A_monotone_growing_over_periods": false,
+      "V": 1,
+      "average_run_length": 1.6666666666666667,
+      "average_run_length_needed": 1.7095112913514547,
+      "first_shallow_pd_times": [
+        0,
+        3,
+        6,
+        8,
+        11,
+        14,
+        16,
+        19,
+        22,
+        24
+      ],
+      "horizon": 960,
+      "last_tame_time_by_width": {
+        "0": 960,
+        "1": 960,
+        "2": 960,
+        "3": 960,
+        "4": 960,
+        "5": 960,
+        "6": 960,
+        "7": 960,
+        "8": 960
+      },
+      "m": 2,
+      "max_visits_per_dyadic_block": 67,
+      "periods": 120,
+      "shallow_pd_density": 0.359375,
+      "shallow_pd_times": 345
+    },
+    {
+      "A_final_gt_1": true,
+      "A_final_log2_numer_minus_denom": 11,
+      "A_monotone_growing_over_periods": true,
+      "V": 1,
+      "average_run_length": 1.75,
+      "average_run_length_needed": 1.7095112913514547,
+      "first_shallow_pd_times": [
+        0,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        20,
+        22,
+        25
+      ],
+      "horizon": 1320,
+      "last_tame_time_by_width": {
+        "0": 46,
+        "1": 156,
+        "2": 277,
+        "3": 398,
+        "4": 508,
+        "5": 629,
+        "6": 739,
+        "7": 860,
+        "8": 970
+      },
+      "m": 3,
+      "max_visits_per_dyadic_block": 75,
+      "periods": 120,
+      "shallow_pd_density": 0.353030303030303,
+      "shallow_pd_times": 466
+    },
+    {
+      "A_final_gt_1": true,
+      "A_final_log2_numer_minus_denom": 52,
+      "A_monotone_growing_over_periods": true,
+      "V": 1,
+      "average_run_length": 1.8333333333333333,
+      "average_run_length_needed": 1.7095112913514547,
+      "first_shallow_pd_times": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        17,
+        20,
+        23,
+        26
+      ],
+      "horizon": 2040,
+      "last_tame_time_by_width": {
+        "0": 8,
+        "1": 53,
+        "2": 90,
+        "3": 127,
+        "4": 172,
+        "5": 209,
+        "6": 243,
+        "7": 291,
+        "8": 325
+      },
+      "m": 5,
+      "max_visits_per_dyadic_block": 27,
+      "periods": 120,
+      "shallow_pd_density": 0.346078431372549,
+      "shallow_pd_times": 706
+    }
+  ]
+}

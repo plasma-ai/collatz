@@ -1531,3 +1531,337 @@ Q2 first; spray-dock blocked on class-map spec; phi_aff P2/P3
 deprioritized word-side). Ledger state: TERMINAL-CLEAN AND
 PROBE-CURRENT — every probe output this pass is graded above; no
 ungraded remainder.
+
+### PREPARE reconciliation marks (FLOOR wave: root 1.8/1.9 + parent 4.7
+### merged; additive beside the grades above — no re-grades)
+
+Context absorbed at the merge (details in tmp/prepare_deltas.md while
+scratch survives): **L683 (Garcia–Tal FLOOR) minted PROVED, TIER 1** —
+every divergent positive T-orbit has convergent reciprocal sum over its
+odd points; the root filed `garcia_tal_floor_import` +
+`floor_forced_word_law` (tier 0, awaiting adversarial audit) on L528's
+shell and updated `face_freeze_anchor_form` (the kill(FD) corner is
+orbit-dead under FLOOR; the residual corner moves).
+floor_forced_word_law claims the L325(e) discharge: NO divergent
+positive orbit is cofinally tame, consuming no L393 clause. L393(a)
+(FLOOR ⟺ kill(DIV) ∧ kill(FD)) is tier 0 with the root's verify steward
+at sea. Parent 4.7 (failed on RESOLVE; plans on disk unexecuted past
+RESOLVE) records the watch item "with L393(a) at tier ≥ 1, the DIV face
+dies from FLOOR," and the intent: both mint specs into its intake queue
+at 4.8 (scout does NOT self-mint), E3 ask GRANTED into docket #4 with
+spawn timing 4.8.
+
+- **reset_chain_transience** [mark, additive]: the route's headline worth
+  ("DIV-face kill = reset-chain transience") now has a competing supplier
+  — the FLOOR lane kills the DIV face directly if floor_forced_word_law's
+  composition survives audit. MOOT-ON-AUDIT-SURVIVAL for the DIV-face
+  purpose; the reset law itself (probed, filed) and the funding-side
+  instruments remain valid coordinates for the post-FLOOR residual. No
+  re-grade today (the composition is tier 0).
+- **occupancy_capacity_squeeze** [mark, additive]: same competing-supplier
+  mark — its forced chain consumes Div ∧ CT ⟹ divergent sum (L393(b)),
+  and FLOOR contradicts the divergent sum outright, which is exactly the
+  route's target reached by import instead of capacity shave.
+  MOOT-ON-AUDIT-SURVIVAL; the capacity/packing instruments survive as
+  residual-corner vocabulary.
+- **h2_conditioned_spray_dock** [mark, additive]: the GAP this route
+  aimed at (the H2-conditioned spray cap, closing floor-on-H2-germs) is
+  BYPASSED — FLOOR is proved for ALL divergent orbits at tier 1, not
+  just H2 germs. MOOT-ON-AUDIT-SURVIVAL (and mostly moot already: the
+  chain's floor input is supplied at a tier above every link it was
+  missing). The spray-dock below-line item inherits this mark.
+- **count_bank_exchange** [mark, additive]: the currency loop's floor
+  input (floor-on-H2-germs via L325(e)) is now supplied outright by
+  L683. The exchange identity itself (nu ≤ 2^W·x_r·P(N)) remains a valid
+  mintable instrument; its worth re-prices from "closes the loop" to
+  "residual-corner accounting."
+- **SC_HIRC cluster** [mark, additive — anchor_ladder_decomposition,
+  least_realizer_stewart_floor, sp2_same_type_anchor_recurrence,
+  stage_end_coset_factorization, and the SC_HIRC-facing notes]: SC_HIRC's
+  recorded worth was DIV-face emptiness through L581. With the FLOOR lane
+  supplying that emptiness (conditional on audit + L393(a)'s steward),
+  the cluster re-prices to MOOT-ON-AUDIT-SURVIVAL for that purpose.
+  Grades unchanged today; PLAN reads the map of record + face_freeze
+  whole and decides whether the H2-side residual corner keeps any of
+  these routes live in their own terms (stage_end's (RES) object is
+  center-gate-internal and may survive independently).
+- **rung_finiteness_ess** [mark, additive]: E3 ask GRANTED per the
+  parent's 4.7 plan intent (docket #4, spawn 4.8) — unconfirmed by radio
+  (RESOLVE died); confirm at SYNC, re-surface in the digest if silent.
+  New sibling ESS use merged: L580's `ess_uniform_count` lead (rank
+  2W+1, bank family, g1 cycles side) — different family, same tool;
+  cross-cite at next touch of the composed route page.
+- **center-gate rows generally** [orientation mark]: the center-gate
+  ground (L568's (MISSING) bound, EMPTY-II, the descent/floor mint
+  specs) is UNAFFECTED by FLOOR in its own terms — FLOOR supplies no
+  windowed-minimum bound — but the downstream consumer chain changed;
+  grade successor poses against the post-FLOOR residual. New on the
+  ground: L596 (coset-minimum duality, tier 0) — Theorem U ↔ L561(e)
+  same identity, mantissa addresses ↔ windowed least representatives,
+  L557(c) no-family-crossing fence carried — compose, never duplicate,
+  in any coset-minima survey. succinct_witness_form is DEAD on L568
+  with green probe (research front) — new brick, never re-walk.
+  gap_cost_dlog_law now carries the p-adic two-log fit + Chim rate —
+  the stage_end_baker next-touch fold LANDED upstream (check closed).
+- **div_h2_nosplit_angle** [mark, additive — dead row, opt-in FIRED]:
+  the recorded opt-in was "a reconciliation that moves the map"; the
+  FLOOR import IS a CT/NT-split-free kill instrument arriving from
+  outside, and the map moved. Resolution: SUPERSEDED, not revived — the
+  no-split object exists (imported), so the angle's hunt target is
+  filled; what remains is the residual after FLOOR, which is new ground,
+  not this row's.
+- **Ψ-ground queue rows** [orientation mark — angle_01/angle_05
+  re-entry, psi_commitment_profile_ground, nonfinitary_family_cut]: the
+  Ψ frame's forcing hypothesis ("divergence-along-cofinal-tame-returns")
+  is EMPTY if floor_forced_word_law survives audit — any Ψ re-entry
+  re-poses on the non-tame residual (R_p → ∞ with bounded-depth pd
+  subsequences), on top of the standing F-A/F-B/F-C fences.
+
+Carried queue after this reconciliation, value order: (1) FLOOR-residual
+triage + residual-corner survey (NEW — outranks everything; the map
+moved); (2) mint specs — delivered, parent intake 4.8, answer questions
+only; (3) E3 docket — granted per plan intent, confirm at SYNC;
+(4) EMPTY-II — unaffected, standing; (5) dock question — forcing-side
+only. Ledger state: TERMINAL-CLEAN (all rows graded; marks above are
+reconciliation, not grades; no filing debt found in the merged corpus
+against ledger rows).
+
+### Moved-corner fan-out grades (width 4, 4/4 delivered, run wf_5f40fa5d-8f5;
+### EXPERIMENT stood down on the plan's own $72 gate — through-SURVEY $89.48,
+### telemetry under tmp/experiment/budget_gate/ — so ALL rows not-probed;
+### reports under tmp/survey/moved_corner/ while scratch survives; pin defect
+### 5th reproduction (opus ×4 requested, fable-5 served 220 rows), graded on
+### merits per 782EB5AF)
+
+Lens frame of record for these grades: completion pair R×Z_2 at anchor
+coordinates (NT slope runaway archimedean, H2 clearance 2-adic, Z_3 at the
+center-gate dock); transfer identities = anchor factorisation
+(even_bank_ledger_cap/floor_forced_word_law) + autonomous hop
+(face_freeze (1)/(4)) + orbit-constant telescope; sign-site = bank term
+2^g−1 and factors 1+u_j (plus lane; no twin FLOOR).
+
+- **moved_corner_residue_pincer** (COMPOSED: agents 01+04 converged blind
+  on ONE object — 01's G_N = rep(C_N·2^{−A_N} mod 3^{D_N}) ≡ 04's
+  rep_{3^{D_j}}(c_j·2^{−N_j}); one idea, one slug) — grade: WORTH A NODE
+  (not-probed; the strongest product this scout has filed). The object: the
+  word-computable carry residue at power-of-three conductors, pinned by
+  FLOOR's finite bank to the 2^ρ scale. Three candidate lemmas, audit owed:
+  (i) the 3-adic jaw m_N ≥ G_N (hop integrality, seed-free, elementary);
+  (ii) the pinch lemma B1 — on a realized corner word
+  rep_{3^{D_j}}(c_j·2^{−N_j}) = x_{r_j} = (n+1)2^{ρ_j}P_j − 1 exactly for
+  all large j (probe A: 147/147 blocks, seeds 27/703/871/626331, read from
+  report 04 §6); (iii) the coherence lemma — bounded offset log2 G_N − ρ_N
+  forces K_N = 0 (size exponentially under conductor), i.e. exact integer
+  hops, i.e. the word is an orbit word (report 01 §1). Consequence at the
+  stated rungs: the moved-corner kill is EQUIVALENT to the computable word
+  law "no NT∧H2∧convergent-ledger word keeps log2 G_N − ρ_N bounded"; the
+  kill direction alone needs only X1 (04's weakest center-gate-shaped
+  statement: rep > C·2^{ρ_j} i.o. for every C, own conductors, single
+  offset, any rate). Posed sub-problem (child-shaped): audit lemmas
+  (i)-(iii) + run the two registered probes (04's bounded-width survival
+  search; 01's P1 offset re-entry ensemble) + prosecute the offset
+  re-entry brick (consecutive bounded-offset indices force exact hops —
+  proved inside the coherence argument; OPEN: unbounded re-entry gaps).
+  What landing buys: the entire CARRY-face residue in exact, two-sided,
+  word-computable coordinates; X1 handed to the door program as the (RES)
+  successor with CT→NT swap and calibrated threshold. Fences run in-report:
+  L582 consumed at m_0 = lim s_N; ghost lacks residues+FLOOR; band c=2
+  tested (offset ≈ full modulus — maximally compliant, as it must be);
+  EMPTY-II as stated INSUFFICIENT (family mismatch under L557(c)/L596 —
+  opt-in: re-cut to the enemy-anchored family with the deposit recursion
+  c_{j+1} = 3^d c_j + 2^{N_j}(3^d−2^d) as transport law); Baker/two-log an
+  order short (B²·log y — graveyard-consistent; surviving species = p-adic
+  many-log polynomial in reset count). lens: R×Z_2 with Z_3 at the kernel
+  face 3^{D_j} and S-unit face Δ_j = 3^{D_j}−2^{N_j}; sign-site: deposits
+  strictly positive on the plus lane (c ← 3c + 2^k), twin deposits
+  alternate and the class dies at cycle closure (the 139-exhibit) + FLOOR
+  calibration plus-lane-only. Twin one-liner PASS (two named break sites).
+  Kin: stage_end_coset_factorization's (ξ−Γ)/A = n_min is the same
+  (RES)-family object in stage-end coordinates — compose, never duplicate,
+  at filing. consumed: pending.
+- **complexity_deficiency_band_kill** (agent 03 §1(a4)) — grade: WORTH A
+  NODE (not-probed by this seat; agent-run exact measurement read from
+  report: c=2 band word to 60,000 blocks, factor counts SATURATED at
+  p(32)=91 vs floor demand 2^16). Chain: FLOOR value pin ⟹ escape clock
+  τ(N) ≥ 2^{(N−K′)/c}; Theorem A (escape_time_complexity_floor, root
+  scout, on L260(T1) tier 2 + L29(i) tier 1) ⟹ p_w(N) ≥ τ(N);
+  contradiction on every subexponential-complexity corner word. Kills the
+  ENTIRE greedy band family as orbit words (every c); forces slow-NT
+  enemies to exponential word entropy; bounded-depth-core margin
+  c ≥ 1/log2 λ_A (1.1375 at A=2). Posed sub-problem: the one owed proof
+  leg — the subexponential ceiling for greedy band words (piecewise-
+  translation itinerary count, target O(N³)) — plus audit + the
+  re-registered probe. What landing buys: every constructible low-
+  complexity witness dead as an orbit; the corner's enemy space fenced to
+  entropy-rich words (new fence, composes with (RES)'s saturating-sawtooth
+  countermodel — composition probe registered: if the sawtooth is
+  subexponential it dies too). lens: value-side (Theorem A's collision
+  step consumes the fixed integer at 2^N precision, unbounded); sign-site:
+  plus-lane bank bracket in the value pin (twin breaks there — no twin
+  FLOOR). Battery run in-report (realizer/creature/twin/L582). refine:
+  n/a. consumed: pending.
+- **future_minima_fringe_kill** (agent 02 §2b) — grade: WORTH A NOTE
+  (mint-ready candidate proof, audit owed; self-declared WALL-BLIND
+  boundary mover — the occupancy family saturates before the corner, so
+  this is not a kill route). Divergent ⟹ future minima in Lagarias-1985's
+  L_inf; published count x^{1−η} (η = 1−H(1/log2 3) ≈ 0.05004) ⟹
+  μ_i ≥ (i/c1)^{1.05268}; band-c anchors interleave minima ⟹ every
+  1 < c < 1/H(θ) = 1.052680 band member orbit-dead. Independent second
+  route: GT re-summed at s < 1 (s0 = 199/200 current certs; 0.96538
+  rebalanced ⟹ c < 1.035857). The counting family's exact ceiling is
+  c* = 1/H(θ) (geometric member saturates every occupancy law — see the
+  fence row below). upgrade: run registered legs A/B/C (band-death
+  certificate at c = 33/32; transfer-matrix capacity counts; Lagarias-1985
+  source check — the chain's single second-hand quantifier) and file with
+  the audit. sign-site: none (declared); instrument, never a decider.
+- **register_fence** (agent 03 §2) — grade: WORTH A NOTE (fence,
+  argument-shaped). H2 caps only LOCAL REGISTERS (single-anchor clearance
+  data); NT yields only accumulators or size; the corpus owns ONE
+  accumulator→register conversion (prepayment→size), and post-FLOOR size
+  is what divergence forces up — so every (log-)value-comparable Ψ has
+  clause (iii′) UNSATISFIABLE (the F-A post-FLOOR re-read: H2 cannot cap
+  what Div alone forces). The re-posed Ψ program is blocked on exactly one
+  missing object: an NT-forced accumulator stored in a bounded-clearance-
+  visible register. Killed in-report by this fence: Ψ_prepay, Ψ^sc-at-
+  anchors, bank-remainder Ψ. upgrade: fold into the map's entry-3 prose at
+  the parent's next touch (map = parent's pen; rides the digest) + any
+  future Ψ pose must present its storage identity first.
+- **occupancy_ceiling_fence** (agent 02 §1 A4) — grade: WORTH A NOTE
+  (design law, formalizable as a fence page). NO occupancy/counting law
+  kills the corner: the geometric member (d≡2, g≡1) satisfies every window
+  law (Σz^{−s} < ∞ ∀s > 0); GT's method reads SET structure only — H2-blind
+  and sign-shallow intrinsically. Executable witness named. upgrade: fence
+  page on the freeze ladder at next filing pass.
+- **entropy_rich_fence** (03, corollary) — grade: WORTH A NOTE (rides the
+  complexity-kill filing; new pose-fence: any corner witness or Ψ
+  countermodel must carry exponential factor complexity).
+- **published_ghost_shelf** (agent 02 §4b) — grade: WORTH A NOTE (durable
+  fence-hardening; approach_vetting/wall estate is NOT this node's pen —
+  rides the digest). Levy 2004 (injective RCWA, provable divergent
+  trajectory); Matthews–Leigh 1987 (F_q[x] Syracuse, regular divergent —
+  kills non-archimedean-blind arguments); te Riele floor maps; Chamberland/
+  LSW (Cantor set of divergent reals; divergence ⟺ integer in a wandering
+  domain). Design law: a corner kill must consume integrality at unbounded
+  precision AND the exact +1 carry hop AND the R×Z_2 pairing,
+  simultaneously.
+- **sign_site_model_law** (agent 02 §3 C1) — grade: WORTH A NOTE (exact
+  design law): value is a +1/4-defect submartingale (twin −1/4); Cramér
+  root of the log2-walk exactly 1 — the ledger series Σ2^{−ρ_j} is the
+  size-bias partition function; its convergence = finite mass of the
+  orbit's value-conditioning. Model mirror of plus-lane bank positivity.
+- **floor_uniformity_answer** (agent 02 §1 A2) — grade: WORTH A NOTE
+  (answers garcia_tal_floor_import's posed open question YES at survey
+  level: every GT(6)/census factor map-level, majorant orbit-free ⟹ ONE
+  absolute constant for all divergent orbits, uniform bank cap and
+  telescope constant). Import page is the root's pen — rides the digest as
+  a cheap verify-leg (b1) re-read ask.
+- **gt_s_abscissa_instrument** (agent 02 §1 A1/A3) — grade: WORTH A NOTE
+  (instrument): Σz^{−s} < ∞ for s > s0 (199/200 current; 0.96538
+  rebalanced); effective value-keyed tails.
+- **lbh_residue_naming** (agent 02 §§2a/8) — grade: WORTH A NOTE
+  (door-facing; parent's pen — rides the digest): the counting residue
+  past c* is exactly Rozier's Lower Bound Hypothesis at the near-critical
+  stratum (published name; γ_H = γ_RW = 41.6776; unconditional boundary
+  r_H = 0.6091 < θ = 0.6309; his Lemma 3.1: LBH kills all divergence).
+- **elementary_novelty_verdict** (agent 02 §6) — grade: WORTH A NOTE
+  (answers face_freeze's owed literature flag: the (x+1)-clock even-step
+  bank identity is elementary and UNPUBLISHED as stated; kin list for the
+  filing: Crandall 1978 / Eliahou 1993–Rozier Lem 2.5 (odd-clock duals),
+  Kuttler 1994 (run law), Pan 2000 (monotone bank); Rozier Thm 2.6's
+  distinct-values cap = published sibling of L579(vi)'s telescope error).
+  Filing home: face_freeze route page (this pen) — FILING DEBT, next touch.
+- **h2_letter_budget_refinement** (agent 01 §2) — grade: WORTH A NOTE
+  (unpursued refinement, owner this front: at H2 resets the cone caps
+  d_{N+1} ≤ (2g_N+5V)/3, shrinking the coherence lemma's letter budget on
+  the H2 subsequence).
+- **rotation_locking_flagship_kill** (agent 01 §3) — grade: WORTH A NOTE
+  (probe P2 registered): independent repetition-law kill of the c=2
+  flagship — measured linear excess (0.42 vs 0.17 bits/block; kills seeds
+  < ~2^1356 already); mechanism: greedy rule = drifting-rotation itinerary,
+  limit slope = the NT density threshold; obligation = three-distance
+  lemma. Limit brick named honestly: Bernoulli-typed corner words are out
+  of the repetition law's reach (demand O(log n) vs supply 0.17n); opt-in:
+  none (the lane sweeps the structured shore only).
+- **corner_avoidance_reformulation** (agent 03 §1 a3) — grade: WORTH A
+  NOTE (reformulation-entry, contract satisfied: equivalent both
+  directions, one line each; bridge obligation = a digit characterization
+  of S-membership, the named missing object; p-adic Littlewood graded
+  shape-precedent-only, no import).
+- **tpath_packing_successor** (agent 03 §3 c4) — grade: WORTH A NOTE
+  (named successor instrument: bound how many integers below 2^N one
+  T-path can visit under profile pinning — factor counting is saturated).
+- **monks_ap_reduction_pointer** (agent 02 §4a) — grade: WORTH A NOTE
+  (pointer: K. Monks 2006 — divergent-orbits conjecture ⟺ its restriction
+  to any AP; the corner may be attacked inside any residue class).
+- **maxplus_martin_direction** (agent 03 §3 c3) — grade: WORTH A NOTE
+  (direction-record to prevent re-walk-as-new: one-lane tropical limit
+  trivial; content = coupled size/valuation kernel; missing object = a
+  positivity law consuming digit-determinism; NO pre-registerable probe
+  exists — that absence is the recorded reason it is not a candidate).
+- **garcia_tal_import_battery_note** (this seat's weave item) — grade:
+  WORTH A NOTE (battery verdict: NO holes. Ghost: the ghost ray SATISFIES
+  FLOOR — structure-not-kill confirmed; sealed verification ran the ghost
+  transport check. Twin: plus-lane only, R5 sign-twin-safe, no downstream
+  consumer assumes a twin FLOOR. All-quantifier: the a.e./all crossing is
+  step 2's embed-whole-in-transversal move — genuinely ALL). Composes with
+  floor_uniformity_answer; digest carries both.
+- DEAD rows (bricks read from reports; opt-ins carried): 
+  **reset_resource_starvation** — dead as posed (brick: fence 1 + L582 —
+  every FLOOR-controlled quantity realized summable with cofinal resets;
+  opt-in: residue-typed per-reset cost = the pincer row above);
+  **telescope_standalone_kill** — dead (brick: band-lemma saturation of
+  every size display; opt-in: pairing with a residue jaw — done in the
+  pincer row); **bounded_clearance_pigeonhole** — dead (brick:
+  cardinality, 2^{ρ_N} states vs N visits; surviving content funnels into
+  the pincer); **normality_tail_conditions** — dead (brick: L34
+  Ax3-compatibility; opt-in: graph-constraint retention);
+  **x2x3_joint_rigidity_import** — dead (brick: hypothesis unsatisfiable —
+  anchor stream is additively carried; graveyard L66 kin);
+  **padic_littlewood_import** — dead (brick: no rotation/S-unit structure
+  in the anchor stream; opt-in: a proved rotation normal form);
+  **cf_ostrowski_singular** — dead (brick: scale mismatch log q/q vs
+  q^{−2}; opt-in: effective irrationality measure < 2+o(1) at orbit
+  denominators); **value_comparable_psi_family** (Ψ_prepay, Ψ^sc,
+  bank-remainder) — dead (brick: register fence; opt-in: a second
+  accumulator→register identity); **hop_type_recurrence** — dead-vacuous
+  (brick: L579(i) never engages on growing mantissas; opt-in: recurring
+  quotient types, itself fenced); **l596_per_hop_duality_dock** — dead for
+  the corner (brick: the corner's own H2 caps the per-hop conductor while
+  mantissas grow; survives as vocabulary — accumulated-conductor family is
+  the correct object); **counting_entropy_standalone_closer** — dead
+  (brick: Koenig returns exactly the realizer branch; recorded so nobody
+  re-walks it as a kill); **density_window_entropy_squeeze** — dead
+  (brick: deviation budget ~N vacuous). Equidistribution/a.e./stochastic
+  imports confirmed ENEMY-direction and not imported (Tao 2019 verified
+  no all-orbit corollary — paper + follow-up sweep, report 02 §10).
+- CUT-AT-PLAN rows (plan's recorded reasons, entered per the manifest):
+  SC_HIRC/DIV-through-CT angles (moot-on-audit-survival; re-enters if the
+  floor_forced_word_law audit or L393(a) steward fails); EMPTY-II
+  standalone (folded into angle 04 — outcome: found insufficient AS
+  STATED, family mismatch, opt-in = re-cut to the enemy-anchored family);
+  L565 Lemma-ST scope audit (recomposition pending); walk-survival
+  prior-art docket (width pricing, below-line); windowed_coset_minima_
+  survey2 (consumed at bridge level; source checks resolved).
+
+CORPUS FILING STATE, honest: the two worth-a-node rows are NOT yet filed
+as route pages — the REVIEW seat's step budget exhausted at the ledger
+(through-SURVEY ran $89.48 against the plan's $82 projection; the grading
+pass was protected per the step law, the filing pass was not). FILING DEBT,
+next iteration's first order of business per the anatomy ladder: (1)
+routes/moved_corner_residue_pincer (compose 01+04 under one slug; cross-
+cite stage_end_coset_factorization; inline the pinch/coherence statements
+and the 147/147 + honest-orbit numbers; first probe = the two registered
+searches); (2) routes/complexity_deficiency_band_kill (or compose into an
+existing complexity-adjacent page; cross-cite escape_time_complexity_floor);
+(3) the elementary_novelty kin-list fold into face_freeze (this pen);
+(4) the fence pages (occupancy ceiling; entropy-rich). Reports persist
+under tmp/survey/moved_corner/ until the next launch reset — the next
+PREPARE must treat this debt as binding before any new fan-out.
+
+Ledger state: GRADED-WHOLE (every fan-out lead, weave item, death, and
+cut-at-plan row above carries its grade); NOT probe-current (EXPERIMENT
+stood down on the gate — all rows not-probed; probe queue = the weave's
+registered ordering, top: the bounded-width survival search, P1 offset
+re-entry, the complexity re-registration + sawtooth composition probe,
+fringe legs A/B/C, P2). Filing debt as stated above. E3 docket ask: STILL
+unconfirmed by radio — re-surfaced in this iteration's digest.

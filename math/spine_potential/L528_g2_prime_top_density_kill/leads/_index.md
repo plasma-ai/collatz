@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T11:28:16Z
+updated: 2026-07-30T12:08:21Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -176,6 +176,24 @@ forced profile. The band-narrow stratum is decided: a complete
 finite certificate gives six exact carries, uniformly bounded with
 positive per-return dispersion for every phase — the comparator
 must be band-adaptive; the CLT-scale instantiation is dead there.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence/]]: Lead (fence, negative): an explicit periodic parity word satisfies
+the WHOLE post-FLOOR word conjunction — tame ratio diverging, NT,
+bounded dyadic occupancy, the forced package — while carrying
+depth-1 pd times at positive density ~0.35. No counting/density
+reading of H2 with FLOOR-side laws proves the residual; the
+positive-density upgrade is dead in advance. The fence is a
+positive-entropy family; the barrier behind it is the Terras
+bijection — the post-FLOOR laws are word properties, PF-H2-minus
+a property of the bijection.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual/]]: Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
+Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
+alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
+statement (tier-0 warrant); the instrument-shape theorem proves the
+FLOOR-series out is the dyadic-occupancy obligation restated, so
+the rank sits on forcing NT to fail or forcing non-divergence. NT
+does not separate the L34 ghost; the twin duty is non-transport.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a

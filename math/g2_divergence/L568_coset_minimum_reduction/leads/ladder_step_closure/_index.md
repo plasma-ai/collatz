@@ -214,6 +214,26 @@ group orders, and the displayed membership witnesses are verified by modular
 exponentiation.  These are finite tier-0 checks, not a proof at uncomputed
 rungs.
 
+**Stride-increment collapse (merged offer, premise-scoped).** At
+conductor D = |2^A - 3^K|, one has 2^A == 3^K (mod D); if additionally
+3 == 2^s (mod D) for some s (i.e. 3 in <2>), then Ks == A modulo
+ord_D(2). Under the premise **gcd(K, phi(D)) = 1** the K-power map is a
+bijection of (Z/D)^* carrying <2> onto <2>, so from 3^K == 2^A in <2>
+it follows that 3 itself lies in <2>, and the stride is FORCED:
+s == A * K^{-1} (mod ord_D(2)) -- an effective index collapse (no
+discrete-log search; the stride is determined by the exponent data).
+The premise is load-bearing: the unpremised reading is FALSE at
+(A, K, D) = (1, 2, 7), where gcd(2, phi(7)) = 2, <2> = {1, 2, 4}
+excludes 3, yet 3^2 == 2 (mod 7) -- 3^K enters <2> without 3 doing so.
+Both directions re-derived by hand at adoption (the bijection argument
+and the (1,2,7) witness); origin: a scout-probed proof draft offered to
+this ladder, adopted here at tier 0 with the premise stated on the
+entry. Consumers: this lead's transported-twist criteria and the
+[[g2_divergence/L568_coset_minimum_reduction/leads/stabilization_index_import/_index|stabilization_index_import]]
+interface -- any rung where gcd(K, phi(D)) = 1 holds gets its
+stabilization index by formula, not by search; rungs failing the
+premise get nothing (the fence above).
+
 **Sign-site.** The identity is conductor arithmetic among realizer
 denominators |2^A - 3^K| -- the +1's shadow -- and is the algebraic
 carrier of the transport law's recursion.

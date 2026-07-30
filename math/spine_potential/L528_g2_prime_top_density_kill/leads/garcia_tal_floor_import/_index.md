@@ -27,6 +27,14 @@ only; each leg documents a failing input.
 
 ***
 
+**Adopted and graded by the owning front.** The import row is minted
+([[spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 1 on
+the live ledger) and is consumed by the front's map of record (the
+div_face_direct_kill entry-3 closure) and the post_floor_residual lead;
+the kill(DIV)/kill(FD) consequence sentence stays dependency-held at
+L393(a) exactly as this page fences it (L393 is refuted-as-stated on
+(a)+(b) pending its upstream grading; nothing on this front leans on it).
+
 **Lead, tier 0 (author-recorded page); the imported statement carries a
 verification record below.** No ledger row exists yet; no tier is asserted on
 this page. The minting question (its own row from a captain block, statement

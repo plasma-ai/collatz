@@ -42,6 +42,16 @@ mutation.
 
 ***
 
+**Adopted and graded by the owning front, with a fence.** The forced
+package (PACKAGE) is a tier-0 composition: the front's residual of record
+([[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]])
+keeps it OUT of the residual's statement (conjoining it weakens the
+negation onto tier-0 warrant) and admits it only as an optional prover
+hypothesis; and the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+witnesses satisfy (PACKAGE) too, so the conjunct buys no word-level
+separation.
+
 **Lead, tier 0 (author-recorded).** The forced package, the cofinal-tameness
 discharge, the band family, and the telescope consequence are compositions at
 the mathematical rungs stated in place, awaiting adversarial audit. The
