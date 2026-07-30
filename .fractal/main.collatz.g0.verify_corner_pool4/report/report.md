@@ -42,6 +42,17 @@ program is explicitly an unrelated open size-law lead.  This unsupported
 reproducibility sentence at `_proof.md:24–28` is the sole verdict-bearing
 finding.  No tier motion is asserted.
 
+**Pre-adjudication lot-5 verdict: refutation-failed.** The first independent
+audit of L619 found no counterexample, missing hypothesis, scope leak, or
+dependency failure.  The prefix invariant and integer-pair recurrence, the
+adjacent-swap exact tail minimum, the strict real-to-rational cap, the
+element-level strengthening, and the mod-4 minimum residue were independently
+re-derived.  A disjoint exact-rational power-comparison certified the enormous
+corner floor without materializing \(2^A\) or \(3^K\); cell-first tail
+enumeration and formal closure replay found no failure.  Frozen author evidence
+reproduced with exactly 16 PASS rows and every advertised count.  This is a
+pre-adjudication report finding only; no tier motion is asserted.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
@@ -110,6 +121,11 @@ finding.  No tier motion is asserted.
   - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/pairs.tsv`
   - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/probe.py`
   - `math/g0_cycles/L618_depth_m_collapse_identity/leads/size_law_addendum_package/evidence/size_law_135/result.json`
+  - `math/g0_cycles/L619_corner_prefix_budget_exclusion/_index.md`
+  - `math/g0_cycles/L619_corner_prefix_budget_exclusion/_proof.md`
+  - `math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/_index.md`
+  - `math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/main.py`
+  - `math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/output/result.json`
   - `math/g0_cycles/L372_area1_shell/_index.md`
   - `math/g0_cycles/L372_area1_shell/_proof.md`
   - `math/g0_cycles/L375_c1_kernel/_index.md`
@@ -137,7 +153,14 @@ finding.  No tier motion is asserted.
   `harness/lot4_l618/surface_attack.py`,
   `harness/lot4_l618/author_reproduce.py`, and
   `harness/lot4_l618/dependency_check.py`; rerun instructions are in
-  `harness/lot4_l618/README.md`.
+  `harness/lot4_l618/README.md`; and
+  `harness/lot5_l619/leg1_mechanism.py`,
+  `harness/lot5_l619/leg2_swap_rmin.py`,
+  `harness/lot5_l619/leg3_caps_chain.py`,
+  `harness/lot5_l619/leg4_closure_exclusion.py`,
+  `harness/lot5_l619/leg5_author_run.py`, and
+  `harness/lot5_l619/run_all.py`; rerun instructions are in
+  `harness/lot5_l619/README.md`.
 
 ## Independence
 
@@ -223,6 +246,20 @@ All facts below were read from command output.
    `0 unread (0 total; --all shows everything)` and `[]`; no body was opened,
    no KILL/STOP directive arrived, and there is no arrival UUID to record.
    The predecessor scratch surface was archived and never adopted.
+10. **Lot-5 continuation checks.** At EXECUTE opening, HEAD was
+    `bcea075260490f90128ca46df8a844631bf32425`, `MERGE_HEAD` was absent,
+    `git log --merges --oneline main.collatz.g0..HEAD` printed no row, and the
+    merge base remained
+    `75ea091a412e9ef7a95d7db48bf0936c161fa989`.  The sole status row was the
+    current untracked 49.5 plan.  A fresh seven-file archive of the complete
+    L619 claim tree, frozen ledger, and frozen verify charter had SHA-256
+    `5735d329815616971c06146c570ceec07884d481475ab6ba23563e2339d3f692`;
+    every extracted file hash was printed.  The subscription table printed
+    `[]`; inbox metadata printed
+    `0 unread (0 total; --all shows everything)` and `[]`.  No body was opened,
+    no KILL/STOP directive arrived, and there is no arrival UUID.  The 49.4
+    predecessor scratch was archived under `tmp/execute/prev/` and never
+    adopted.
 
 ## Lot 1 — L575
 
@@ -1510,27 +1547,353 @@ does not cure the independent reproducibility-surface refutation in part (d).
 
 ## Lot 5 — L619
 
-**NOT YET VERIFIED — pending.**
+**Verdict: refutation-failed.**  The mathematical statement, its
+consequence sentences, its advertised reproducibility, and report-contract
+part (e) survived this pass.  This is a pre-adjudication finding at the row’s
+candidate standing.  It neither promotes L619 nor changes any other tier.
 
 ### (a) Restatement
 
-Pending.
+Use the shortcut Collatz map
+\[
+T(x)=
+\begin{cases}
+x/2,&x\ \text{even},\\
+(3x+1)/2,&x\ \text{odd}.
+\end{cases}
+\]
+At the fixed corner cell
+\[
+(K,A)=(205632218873398596256,\ 325919355854421968365),
+\quad
+\Delta=2^A-3^K>0,
+\]
+put
+\[
+\mathcal T=\frac{3^K}{\Delta},\qquad
+t_0=\lfloor\mathcal T\rfloor=11235001691093021257301,
+\]
+\[
+X^*=17233559145553948757361,\qquad
+D=X^*-t_0=5998557454460927500060.
+\]
+I write \(\mathcal T\) here to distinguish the scalar threshold from the map
+\(T\); the frozen statement overloads the letter \(T\).
+
+For a parity prefix of length \(k\), let \(f_i\) count its odd steps before
+time \(i\), \(f=f_k\), and
+\[
+B_k=\sum_{\substack{0\le i<k\\T^i(x)\ {\rm even}}}
+       \frac{2^i}{3^{f_i}}=\frac b{3^f}.
+\]
+The integer state is updated by
+\((f,b)\mapsto(f+1,3b)\) after an odd step and
+\((f,b)\mapsto(f,b+2^k)\) after an even step at time \(k\).
+
+L619 says that if an odd integer \(x\in(\mathcal T,X^*]\) is an element of a
+cell-\((K,A)\) closure, then for every \(2\le k\le122\),
+\[
+B_k\le
+\frac{x}{\mathcal T}-1+
+2^{k-f}\left(\frac23\right)^K
+<\frac{D+1}{t_0}.
+\]
+Equivalently, every such cycle element satisfies
+\(b\,t_0<(D+1)3^f\).  Thus a shared parity-prefix class satisfying the
+conservative exclusion predicate
+\[
+b\,t_0>(D+1)3^f
+\]
+contains no cell-\((K,A)\) cycle element in the window, not merely no cycle
+minimum.  Equality is intentionally left undecided by this predicate.
+
+The transfer mechanism is the normalized quantity
+\[
+Y_i=\frac{2^i(T^i(x)+1)}{3^{f_i}}.
+\]
+It is unchanged at odd steps and gains \(2^i/3^{f_i}\) at even steps.
+Closure therefore fixes \(B_A=(x+1)/\mathcal T\).  Among all tails having the
+prescribed remaining numbers of odd and even steps, adjacent swaps put all
+odd steps first and give the exact minimum
+\[
+R_{\min}=\frac{2^A-2^{k+K-f}}{3^K}.
+\]
+Subtracting this from \(B_A\) gives the first displayed bound.  Finally, the
+separate minimum-only clause says every nontrivial positive cycle minimum is
+\(3\bmod4\).  The row expressly claims nothing beyond this cell or window,
+nothing for \(k>122\), and nothing from the open L588 word-descent branch.
 
 ### (b) Audit-checklist verdicts
 
-Pending.
+#### Commission-specific surfaces
+
+1. **Normalized mechanism and integer pair — survived.**  Direct substitution
+   at each map branch reproduces the \(Y_i\) increment law.  Independent leg 1
+   maintained orbit values, an affine carry, the rational budget, and the
+   integer pair as four separate states through every \(k\le122\) on 520
+   deterministic odd starts.  It printed 255,840 exact identity checks.  Its
+   planted change \(b\leftarrow b+2^2\) in place of \(b+2^1\) first failed at
+   \(x=1,k=2\).
+2. **Adjacent-swap minimum — survived.**  For an `even,odd` pair, the moved
+   even term changes from \(2^i/3^r\) to
+   \(2^{i+1}/3^{r+1}=(2/3)2^i/3^r\); later terms see the same elapsed time and
+   odd count.  Leg 2 enumerated tails by the tuple \((A,K,k,f)\), not by the
+   author’s completed-word loop: 601 feasible cells, 20,432 tails, and 43,602
+   adjacent swaps.  Every minimum was the displayed \(R_{\min}\).  Shifting its
+   exponent by one produced the exact first failure
+   \((A,K,k,f)=(2,1,0,0)\).
+3. **Strict cap chain — survived.**  The parity residues of \(\Delta\), the
+   \(2^{-75}<2^{-74}<1/t_0\) chain, and the enormous exponent inequality all
+   reproduced.  Leg 3 additionally certified the imported floor by exact
+   rational enclosures of logarithms:
+   \[
+   \log\frac{t_0+2}{t_0+1}
+   <A\log2-K\log3<
+   \log\frac{t_0+1}{t_0}.
+   \]
+   Its enclosure for the middle expression had width below \(2^{-180}\).
+   Replacing \(t_0\) by \(t_0+1\) destroyed the upper comparison.  This
+   power-comparison is rigorous and avoids the infeasible construction of
+   integers with about \(10^{20}\) bits.
+4. **Mod-4 minimum residue — survived.**  An even cycle member cannot be
+   minimal.  If odd \(x>1\) is \(1\bmod4\), then
+   \(T^2(x)=(3x+1)/4<x\).  The restriction occurs only in the minimum
+   enumeration clause, never in the element-level budget proof.
+5. **Element, not merely minimum — survived.**  Equations (4)–(11) of the
+   frozen proof use only \(T^A(x)=x\), the count \(f_A=K\), the window bound,
+   and prefix data.  They make no comparison with another orbit element.
+   Leg 4 independently formed affine closures from 26,419
+   \(\Delta\)-positive formal words through length 14 and replayed all 14
+   positive integral candidates as parity-valid closures, without selecting a
+   minimum.
+6. **Scope and equality fences — survived.**  The claim text retains the
+   fixed cell, \((\mathcal T,X^*]\), and \(k\le122\) on the theorem.  It calls
+   L588 open and confines it to a non-minted Part II.  The equality
+   \(b\,t_0=(D+1)3^f\) is explicitly not excluded.  Leg 4’s planted equality
+   \(2=2\) survived the correct `>` predicate and was falsely killed after the
+   control changed it to `>=`.
+7. **Author reproducibility — survived.**  A fresh frozen-byte extraction ran
+   the author’s `evidence/main.py`.  It printed exactly 16 PASS rows, zero FAIL
+   rows, and `16/16 checks passed`; its generated JSON contained 16 true rows.
+   The printed 32,764 words, 458,748 prefixes, and 130,913 equality cases match
+   both frozen evidence descriptions.  A control grading against 17 advertised
+   rows failed.
+8. **Whole-statement fidelity — survived.**  Leg 5 extracted the card and
+   generated ledger independently and printed `statement_match=True` after
+   whitespace normalization.  The proof covers the quantified cell closures,
+   every \(2\le k\le122\), the class consequence, and the minimum residue.  Its
+   explicitly conditional Part II and finite-evidence Part III are not silently
+   imported into the minted theorem.
+
+#### Canonical failure modes
+
+- **“Almost all” upgraded to “all” — not found.**  The universal completion
+  statement is proved by the adjacent-swap argument; finite runs are reported
+  only at their stated domains.
+- **Induction presupposing termination — not applicable.**  The only iterative
+  ordering argument strictly reduces the finite inversion number of a fixed
+  tail.
+- **Probabilistic or averaging heuristic as proof — not found.**  Every
+  decision is an exact identity or inequality.  Leg 1’s deterministic sample is
+  corroboration, not the source of the universal theorem.
+- **Circular use of a Collatz-equivalent statement — not found.**  Closure at
+  the named cell is a hypothesis; the argument derives a necessary prefix
+  condition and never assumes the absence of cycles.
+- **Exceptional set dropped from density reasoning — not applicable.**  No
+  density or exceptional-set inference occurs.
+- **2-adic conjugacy misuse — not found.**  Shared-prefix classes enter only
+  after an exact integer parity identity; there is no transport from the full
+  \(2\)-adic shift to the positive integers.
+- **Finite verification sold as more than base cases — not found.**  The proof
+  labels the \(k\le25\) enumeration “computational evidence,” and the statement
+  explicitly fences the open word-descent extension.
+- **Relaxed/averaged convergence substituted for an orbit — not applicable.**
+  The proof follows the actual shortcut recurrence.
+
+#### Named patterns
+
+- **Model-class transport instead of entailment — not applicable.**  No
+  axiom-system or certificate-class comparison is made.
+- **Infinite-family uniformity inferred from finite instances — not found.**
+  The all-tail result follows from a symbolic adjacent swap and a closed
+  geometric sum, not from the length-14 run.
+- **Consequence sentences — survived.**  The whole-class exclusion,
+  element-level strengthening, strictness, and equality fence were attacked
+  separately above.
+- **Sequence inventory bounds — survived.**  The cell supplies exactly \(A\)
+  time positions and \(K\) odd steps; the prefix inventory is explicitly
+  \(2\le k\le122\), making both remaining counts nonnegative for an actual
+  completion.
+- **Reproducibility notes — survived.**  The frozen command, PASS count, word
+  count, prefix count, equality count, and statement/ledger match all
+  reproduced from committed bytes.
+- **Verdict words spelled in full — survived.**  This section uses
+  `refutation-failed`, not an ambiguous abbreviation.
+- **Certified-bracket functions fail loudly — survived/not otherwise
+  applicable.**  The author evidence uses no capped numeric enclosure.
+  Verifier leg 3 carries an explicit positive series remainder, and its shifted
+  floor control exits nonzero.
+- **Decorative harness leg — not found.**  Each of the five preserved verifier
+  legs has a named failing input and printed `CONTROL FLIPPED`.  The author’s
+  supplemental landing-time check is definitional and is not used to warrant
+  the minted budget theorem; the author entry point as a whole has numerous
+  verdict-sensitive inputs and is not a pass-regardless leg.
+
+The two neighboring disciplines were also checked at their own scope.  No
+orbit-ensemble statistic is used, so merged-orbit deduplication is inapplicable.
+Every minted clause is covered by a preserved verifier leg that can fail:
+mechanism/pair (leg 1), tail minimum (leg 2), real constants and cap (leg 3),
+closure/element/equality/minimum boundary (leg 4), and frozen statement plus
+author reproducibility (leg 5).
 
 ### (c) Weakest steps re-derived
 
-Pending.
+1. **The sign-site and closure.**  If \(x_i\) is odd, then
+   \(x_{i+1}+1=3(x_i+1)/2\), while \(i\) and \(f_i\) both increase by one.
+   Hence \(Y_{i+1}=Y_i\).  If \(x_i\) is even, then
+   \(x_{i+1}+1=(x_i+2)/2\), so
+   \[
+   Y_{i+1}-Y_i=\frac{2^i}{3^{f_i}}.
+   \]
+   Summing gives
+   \[
+   \frac{2^k(x_k+1)}{3^f}=x+1+B_k.
+   \]
+   At \(k=A\), \(x_A=x\) and \(f_A=K\); therefore
+   \[
+   B_A=(x+1)\left(\frac{2^A}{3^K}-1\right)
+       =\frac{(x+1)\Delta}{3^K}
+       =\frac{x+1}{\mathcal T}.
+   \]
+   Writing \(B_k=b/3^f\), an odd step leaves \(B\) fixed while increasing
+   \(f\), hence \(b\mapsto3b\); an even step adds \(2^k/3^f\), hence
+   \(b\mapsto b+2^k\).
+
+2. **The exact tail minimum.**  Suppose a tail has an even step at time \(i\)
+   followed by an odd step, after \(r\) odd steps have occurred.  Its local
+   budget contribution is \(2^i/3^r\).  Swapping the pair makes the odd step
+   first and the even step second, so the contribution becomes
+   \(2^{i+1}/3^{r+1}\), exactly \(2/3\) of its former value.  The state after
+   the two positions has the same time and odd count, so every later term is
+   unchanged.  Removing all such inversions puts the \(K-f\) remaining odd
+   steps first.  All remaining even steps then have denominator \(3^K\), and
+   their geometric sum is
+   \[
+   R_{\min}
+   =\sum_{i=k+K-f}^{A-1}\frac{2^i}{3^K}
+   =\frac{2^A-2^{k+K-f}}{3^K}.
+   \]
+   Thus
+   \[
+   B_k\le B_A-R_{\min}
+   =\frac{x}{\mathcal T}-1+
+     2^{k-f}\left(\frac23\right)^K.
+   \]
+
+3. **Every strict inequality in the cap.**  Since \(A\) is odd,
+   \(\Delta\equiv2\bmod3\).  Since \(K\) is even and \(A\ge3\),
+   \(\Delta\equiv-1\equiv7\bmod8\).  Positivity gives
+   \(\Delta>1\), while \(\gcd(\Delta,3)=1\), so
+   \(\Delta\nmid3^K\); the certified floor is therefore strict:
+   \(\mathcal T>t_0\).  With \(x\le X^*\),
+   \[
+   \frac{x}{\mathcal T}-1
+   \le\frac{X^*}{\mathcal T}-1
+   <\frac{X^*}{t_0}-1=\frac D{t_0}.
+   \]
+   Also \(f\ge0,\ k\le122\), and
+   \[
+   \left(\frac23\right)^K
+   <2^{-\lfloor K/3\rfloor}
+   \]
+   because \((2/3)^3<1/2\).  Since \(K>591\),
+   \[
+   2^{k-f}(2/3)^K
+   <2^{122-\lfloor K/3\rfloor}
+   \le2^{-75}<2^{-74}<1/t_0.
+   \]
+   Adding the last two bounds yields
+   \(B_k<(D+1)/t_0\).  No minimality premise appeared.
 
 ### (d) Strongest attack and outcome
 
-Pending.
+The strongest attack was to break the tail transfer or one of its strict
+endpoints, because either failure would invalidate the whole class predicate.
+The verifier did not reuse the author’s completed-word enumeration:
+
+- the author iterates every binary word through length 14 and checks all its
+  prefixes;
+- verifier leg 2 starts from each feasible cell/prefix inventory
+  \((A,K,k,f)\), generates only the remaining tails by combinations, and checks
+  every local swap before taking a minimum;
+- the author imports \(t_0\) and checks only derived residues, whereas verifier
+  leg 3 independently certifies the exact floor bracket using rational
+  logarithm intervals with explicit remainder;
+- verifier leg 4 starts from the affine carry of a formal word, solves the
+  closure equation, and then replays every positive integral solution against
+  the parity word.  It is neither the author’s orbit-start loop nor its
+  completed-tail loop.
+
+These routes do not share the author’s principal bug classes: an indexing error
+in the word-prefix loop does not survive cell-first combination enumeration;
+an incorrect imported floor does not survive the independent power comparison;
+and a formal-but-unrealizable closure does not survive parity replay.  No
+counterexample was found.  The finite computations alone do not prove the
+unbounded statement; the symbolic derivations in part (c) do.
+
+From the repository root, the complete real/control battery was:
+
+```sh
+timeout 300s env PYTHONDONTWRITEBYTECODE=1 \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/venv/bin/python3 -u \
+  .fractal/main.collatz.g0.verify_corner_pool4/harness/lot5_l619/run_all.py \
+  --repo-root . \
+  --out-dir \
+  .fractal/main.collatz.g0.verify_corner_pool4/tmp/lot5/harness_run_01
+```
+
+It printed:
+
+```text
+leg 1: 520 starts, 63960 prefixes, 255840 exact identities
+leg 2: 601 feasible cells, 20432 tails, 43602 adjacent swaps
+leg 3: exact floor bracket; E-width < 2^-180
+leg 4: 26419 Delta-positive words, 14 parity-valid integral closures,
+       65535 mod-4 descent cases
+leg 5: advertised=16, PASS=16, FAIL=0, json_rows=16,
+       metadata_ok=True, card_counts_ok=True, statement_match=True
+L619 COMPLETE HARNESS: 5 REAL LEGS PASS; 5 CONTROLS FLIPPED
+```
+
+The five controls respectively altered the even-step pair update, shifted the
+\(R_{\min}\) exponent, shifted the certified floor, changed `>` to `>=` at an
+equality witness, and changed the advertised PASS count.  All exited nonzero
+at the named surface.  Individual commands and control syntax are preserved in
+`.fractal/main.collatz.g0.verify_corner_pool4/harness/lot5_l619/README.md`.
 
 ### (e) Dependency check
 
-Pending.
+The sole sanctioned live-parent content read was
+`git show main.collatz.g0:math/lemmas.md`.  At verdict filing,
+`main.collatz.g0` resolved to
+`88a7966938475d1a5adb3c57bcbbafb88436a75a`; those ledger bytes had SHA-256
+`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+
+| Row | Actual use in the minted L619 theorem | Live standing | Stale |
+| --- | --- | ---: | --- |
+| L2 | cycle traversal/cycle-minimum framework; the budget proof also re-derives the needed affine identity | proved, tier 2 | absent |
+| L230 | the exact closing price \(X^*\) | proved, tier 1 | absent |
+| L370 | the certified corner floor \(t_0\) and cell data | proved, tier 1 | absent |
+| L371(i) | \(\mathcal T=3^K/\Delta\), and the equivalent \(F\)-form used only as an algebraic restatement | proved, tier 1 | absent |
+| L588 | used only in `_proof.md` Part II, expressly fenced out of the minted theorem | open, no tier | absent |
+
+The frozen card declares exactly
+`depends_on: [L2, L230, L370, L371]`.  The open L588 branch is named in the
+statement’s NOT-claimed fence and in a separately labelled conditional part;
+none of its assertions is needed for clauses (i) or (ii), so its omission from
+`depends_on` is correct.  L619 consumes no claim from lots 1–4 and therefore has
+no same-batch premise to grade.  Every load-bearing external row is at tier at
+least 1 with no stale mark.  Part (e) passes.
 
 ## Lot 6 — M21-X mixed-rung dossier
 

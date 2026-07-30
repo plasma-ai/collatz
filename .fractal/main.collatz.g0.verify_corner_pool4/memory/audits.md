@@ -249,3 +249,57 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+**Model: Claude Fable 5 (claude-fable-5).** 2026-07-30T17:38:32Z — 49.5 —
+Central product: the lot-5 (L619) section of `report/report.md`
+(pre-adjudication verdict `refutation-failed` — the corner prefix-budget
+exclusion survived the pass whole: mechanism, adjacent-swap tail minimum,
+strict cap chain, mod-4 residue, element-level strengthening, scope/equality
+fences, author reproducibility, whole-statement fidelity, and part (e)) plus
+the preserved five-leg harness `harness/lot5_l619/`. Verdict: **SURVIVED** —
+not refuted by this pass. Reasons, each re-derived or re-run fresh in
+`tmp/audit/lot5/`: (1) contract completeness checked against frozen
+`wiki/nodes/verify.md` — parts (a)–(e) filed, item-by-item (b) verdicts over
+the eight commission surfaces plus canonical failure modes and named
+patterns, three weakest steps re-derived in (c), the attack exhibited
+runnable in (d), verdict word spelled in full, lot 6 explicitly pending;
+(2) the full battery re-run twice fresh at its stated command
+(`run_all.py --repo-root . --out-dir tmp/audit/lot5/battery{,2}`) — both
+printed `L619 COMPLETE HARNESS: 5 REAL LEGS PASS; 5 CONTROLS FLIPPED`,
+exit 0, and every exhibited count reproduced to the digit (leg 1: 520
+starts / 63,960 prefixes / 255,840 identities; leg 2: 601 cells / 20,432
+tails / 43,602 swaps; leg 3: E-width < 2^-180; leg 4: 26,419 words / 14
+parity-valid closures / 65,535 mod-4 cases; leg 5: advertised=16, PASS=16,
+statement_match=True); (3) each of legs 1–4 run individually — real exit 0,
+`--control` exit 1 with the named first failure (pair increment at (1,2);
+R_min shift at (2,1,0,0); floor t_0+1 destroying the upper bracket; `>`→`>=`
+falsely killing the planted equality 2=2) — no decorative leg; (4) the
+load-bearing algebra re-derived by hand in this seat: (x+1)Δ − 2^A =
+xΔ − 3^K gives B_A − R_min = x/T − 1 + 2^{k−f}(2/3)^K exactly; Δ ≡ 2 mod 3
+from A odd and Δ ≡ 7 mod 8 from K even, A ≥ 3, so Δ∤3^K and the certified
+floor is strict; t_0 < 2^74 gives 2^{−74} < 1/t_0; the mod-4 descent
+(3x+1)/4 < x for x > 1 — all matching the report's (c); (5) the (e) read
+re-run independently — parent tip `88a7966938475d1a5adb3c57bcbbafb88436a75a`,
+ledger SHA-256 `94858031974c82a4cafe...`, both matching the report; frozen
+card `depends_on: [L2, L230, L370, L371]` confirmed from frozen bytes; live
+standings L2 proved/2, L230/L370/L371 proved/1, zero `standing: stale` marks
+in the ledger; L588 open and correctly absent from depends_on with its
+branch fenced to the non-minted part; (6) RECORD.md stamped 49.5; the
+tracked writes are exactly the plan's surfaces (report lot-5 section,
+harness/lot5_l619/, memory/state.md now naming lot 6); independence item 10
+carries the printed 49.5 isolation facts and the empty arrival-UUID log.
+No tracked-file label correction needed: the report claims only
+pre-adjudication standing and moves no tier.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+empty-input hash — every 49.5 write lives under the node tree or memory,
+exactly as a verify steward's must), produced by:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool4/.fractal/main.collatz.g0.verify_corner_pool4/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+***
