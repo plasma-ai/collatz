@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T02:44:30Z
+updated: 2026-07-30T03:04:53Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -76,6 +76,15 @@ subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
 fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
+2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
+class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
+mantissa is exactly the least representative of 3^(−d) mod 2^g —
+deep tame gaps ARE small-representative events at 2-power
+conductors. Fence: the fitted polylog zero-run coefficient 2 is
+FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
+without a theorem-level p-adic source.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the
 transported twist from the determinant mode alone (no discrete
@@ -92,6 +101,14 @@ shallow 3-adic neighborhoods of small integers -- framed 3-adically like the
 coset families, where the Stewart entry is framed by digit sums. No shelf card,
 absent from the lead sheet; L9's Erdos-ternary lead records a different
 connection. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
+windowed_minimum_bound door's clause (iii) is wall-visible --
+thin funding forces the mechanical band (L320(c) rigidity), which
+is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+theorem (exact side condition; four exact data points), the slow
+padded witness is dead at every base value, and the thin-funding
+dichotomy's surviving enemy space is the band-wide half alone.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]:
 Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms --
