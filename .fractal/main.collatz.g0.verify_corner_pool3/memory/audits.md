@@ -4,7 +4,7 @@ desc: Attached-audit verdict ledger for the verifier's report and harness.
 tags: []
 sources: []
 created: 2026-07-30T06:50:24Z
-updated: 2026-07-30T08:40:39Z
+updated: 2026-07-30T09:36:35Z
 ---
 
 # audits
@@ -246,5 +246,86 @@ updated: 2026-07-30T08:40:39Z
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3`
   (so the hashed surface is the tracked project diff — the report's L574
   extension — plus the untracked `harness/` files and the 40.3 plan's
+  absence from the hash via the node-tree exclusion; memory and the node
+  tree excluded).
+
+- **Claude Fable 5 (claude-fable-5), attached AUDIT.** 2026-07-30T09:36:35Z.
+  Label `40.4`. Central product: the L618 section of `report/report.md`
+  (opening verdict paragraph + parts (a)–(e), pre-adjudication verdict
+  `refuted-as-stated`) with `harness/L618/` (main.py + README) and the
+  report header's L618 path/isolation extensions. Verdict: **SURVIVED** —
+  not refuted by this pass, never "verified". Reasons, each from output
+  produced fresh in this seat under `tmp/audit/40_4/`:
+  (1) Contract clause-by-clause against `wiki/nodes/verify.md`: all five
+  L618 (a)–(e) headings present (grep count 5); exactly 16 checklist
+  bullets covering the 8 canonical modes + 8 named patterns, with the two
+  pointed-elsewhere disciplines filed as a trailing note, not (b) items;
+  verdict words spelled in full; the header block carries the seven L618
+  frozen paths and the harness in the preserved-code list; the
+  independence section's "L618-pass continuation isolation" subsection
+  carries the four isolation facts with per-file extraction digests;
+  rows 1–3 untouched (the diff's single deleted line is the
+  preserved-code list rewritten to append `harness/L618/main.py`). No
+  machine-local paths in the report or harness; no corpus-surface edits
+  (`git status`: only `report/report.md` tracked-modified plus node
+  memory; `harness/L618/` untracked).
+  (2) The verdict's load-bearing exhibits re-verified independently of
+  the harness, each by this seat's own commands: the live parent ledger
+  (`git show main.collatz.g0:math/lemmas.md`, commit `60088d04…`,
+  SHA-256 `54497dcb…`, zero `standing: stale`) reads L337 proved|0,
+  L372 proved|1, L375 proved|2, L576 open, L618 proved|0 — every cell of
+  the report's (e) table matches; the frozen bytes carry
+  `_proof.md`'s "Imports: L337(N1) (tier 0) — … L337(N2) (tier 0
+  claim…)" and `_index.md`'s `depends_on: [L337, L375]` with L372
+  absent while statement clause (iii) consumes L372(iii)'s
+  through-j=16 uniqueness; `wiki/anatomy.md` (frozen) binds
+  `depends_on` to "substantive consumption, neither more nor less", so
+  the metadata finding is law-backed. The verdict classification is
+  contract-conformant: the seed's refutation charge names "an unproved
+  load-bearing step" as refutation success, and part (e)'s text reads
+  "a tier-0 load-bearing citation fails the claim's audit outright";
+  L337(N2) is unambiguously consumed (the determinant's base case), is
+  outside the pooled batch, and carried no seed-named in-flight
+  mitigation, so outright (e) failure — not a dual reading — is the
+  contract's own instruction, and of the two verdict words only
+  refuted-as-stated fits a succeeded refutation. The report states the
+  scope honestly (no counterexample; every mathematical clause
+  survived; no tier motion asserted).
+  (3) The harness re-ran fresh from this seat at the stated commands:
+  the real run exits 0 with ALL INDEPENDENT L618 LEGS PASS (CF digits
+  through a_14 = 55 by multiplicative Euclidean descent;
+  (p14, q14) = (16785921, 10590737); 91-pair determinant, matching,
+  elimination, and gcd sweeps; 91 full coefficient-one expansions with
+  max 111457 terms at (0,13); sole nontrivial gcd (4,11,23); W2S levels
+  [2,6,12,13]; j=14 bit counts 16609676/16785897; author evidence
+  ALL 16 CHECKS PASSED with regenerated `report.json` byte-identical at
+  `d921fb8a…`); the controls run prints exactly ten CONTROL FLIPPED
+  rows and ALL PLANTED CONTROLS FLIPPED with witnesses matching the
+  report's (d) text (sign and 2-power mutants fail all 91 pairs,
+  universal-coprimality fails exactly at (4,11,23), monomial mutants at
+  (0,13)) — no decorative leg; the surface-attack legs' failing input
+  is a live ledger with L337 at tier >= 1, a genuinely reachable state.
+  (4) Work-record integrity: `tmp/execute/RECORD.md` first line stamps
+  `40.4`; the record's first-run harness defect (a TeX-token ledger
+  parser split) is disclosed as repaired before any adopted verdict,
+  and this seat's fresh runs confirm the repaired parser reads the
+  generated table correctly. No tracked-file label correction was
+  needed (verdict not REFUTED; the only tracked change is the report
+  itself plus node memory).
+
+- **Fingerprint for the 40.4 entry (audited-state token), recorded after
+  all its writes:** `7a82db533b9fa39a6c7d8aabb71d99f5fd32d175`, produced
+  by exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3`
+  (so the hashed surface is the tracked project diff — the report's L618
+  extension — plus the untracked `harness/` files and the 40.4 plan's
   absence from the hash via the node-tree exclusion; memory and the node
   tree excluded).

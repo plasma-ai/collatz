@@ -28,6 +28,17 @@ bound remains true. The frozen proof also labels a positive-side-only
 Independently, part (e) fails under both the current and filed batch readings
 because L574 consumes L575. No tier motion is asserted here.
 
+**Pre-adjudication L618 verdict: refuted-as-stated.** The determinant,
+matching-sum, coefficient-one expansion, gcd law, depth-three formula, W2S
+anchor, and exact (j=14) bit counts all survived a fourth, structurally disjoint
+exact-integer route. The frozen proof nevertheless imports L337(N2) as its
+load-bearing adjacent Wronskian while the sanctioned live ledger places L337 at
+tier 0, so report-contract part (e) fails outright. The frozen statement also
+consumes L372(iii)'s through-(j=16) uniqueness assertion while its
+`depends_on: [L337, L375]` metadata omits L372. This verdict identifies an
+unproved load-bearing step and metadata defect, not a counterexample to the
+mathematical identities. No tier motion is asserted here.
+
 ## Vehicle and frozen artifact
 
 - Verify vehicle: `main.collatz.g0.verify_corner_pool3`.
@@ -60,6 +71,13 @@ because L574 consumes L575. No tier motion is asserted here.
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/depth2.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2.tsv`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2_summary.txt`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_proof.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/_index.md`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/report.json`
+  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/python_version.txt`
   - `math/lemmas.md`
   - `wiki/anatomy.md`
   - `wiki/approach_vetting.md`
@@ -67,7 +85,7 @@ because L574 consumes L575. No tier motion is asserted here.
 - Preserved verifier code: `harness/L575/main.py` and
   `harness/L575/statement_strength_attack.py`; `harness/L573/main.py` and
   `harness/L573/statement_surface_attack.py`; `harness/L574/main.py` and
-  `harness/L574/statement_surface_attack.py`.
+  `harness/L574/statement_surface_attack.py`; `harness/L618/main.py`.
 
 ## Independence
 
@@ -162,6 +180,25 @@ the pin, not an author working tree. `fractal radio subs` printed only its
 header, so the table was empty. `fractal radio messages --json` printed
 `0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID arrived, no
 body was opened, and the KILL/STOP exception was unexercised.
+
+### L618-pass continuation isolation
+
+Before the L618 PLAN wrote its seed files, `git status` printed “nothing to
+commit, working tree clean” at commit `5e651c46`; there was no `MERGE_HEAD`, and
+`git log --merges main.collatz.g0..HEAD` again printed no rows. The merge-base
+command printed `cc80536bce517002b68f5ef7319a0ccdbaa940da`, literally matching
+the first-pass record. Both that mission pin and the older, disclosed
+PREPARE-profile pin resolved.
+
+A fresh `git archive` extraction printed the seven L618 paths listed above.
+Their SHA-256 digests were `c08a1514…7a3d` (`_index.md`), `919d12d4…8cab`
+(`_proof.md`), `231df63c…3970` (`evidence/_index.md`), `2e874239…8b44`
+(`main.py`), `c01859ee…4518` (output `_index.md`), `d921fb8a…d029`
+(`report.json`), and `40411dc2…7d94` (`python_version.txt`). Thus every L618
+byte was read from the pin, not an author working tree. `fractal radio subs`
+printed only its header, so the table was empty. `fractal radio messages --json`
+printed `0 unread (0 total; --all shows everything)` and `[]`; no inbox UUID
+arrived, no body was opened, and the KILL/STOP exception was unexercised.
 
 ## L575 (a) Restatement
 
@@ -888,3 +925,253 @@ tier at least 1 and unstaled. If the filed L575 verdict stands, L574's
 fixed-cell interval and census fragments remain independently supported, but the
 whole statement's candidate-fence clause fails (e). This dependency failure is
 separate from the successful (2^{30}) claim-surface refutation.
+
+## L618 (a) Restatement
+
+Let (p_j/q_j) be the convergents of (\\log_2 3), and let the standard ladder
+words be [ s_0=(1),\\qquad s_1=(2),\\qquad s_j=s\_{j-1}^{a_j}s\_{j-2}. ] Write
+(\\rho_j=\\rho(s_j)), (D_j=2^{p_j}-3^{q_j}), and \[ H_n=\\sum\_{t=0}^{a_n-1}
+3^{(a_n-1-t)q\_{n-1}}2^{tp\_{n-1}},\\quad A_n=3^{q\_{n-2}}H_n,\\quad
+B_n=2^{a_np\_{n-1}}. \] For (0\\le r\<j), define \[ K\_{r,r}=0,\\qquad
+K\_{r,r+1}=1,\\qquad K\_{r,n}=A_nK\_{r,n-1}+B_nK\_{r,n-2}. \]
+
+The four asserted clauses are:
+
+1. At every depth (j-r), \[ \\rho_jD_r-\\rho_rD_j
+   =(-1)^{r+1}2^{p\_{r+1}+p_r-2}K\_{r,j}. \] The cases (j-r=1) and (2) are
+   respectively the adjacent Wronskian and the W2S formula (K\_{j-2,j}=A_j). The
+   proof uses no division or modular inverse.
+2. (K\_{r,j}) is the weighted matching sum of the path on ({r+2,\\ldots,j}): an
+   edge ((n-1,n)) has weight (B_n), and an unmatched vertex (n) has weight
+   (A_n). Expanding every (H_n) yields a (2,3)-monomial sum whose coefficients
+   are all one.
+3. The exact gcd is [ \\gcd(K\_{r,j},D_j)=\\gcd(D_r,D_j). ] Universal
+   coprimality is explicitly disclaimed: the stated nontrivial instance is
+   (\\gcd(K\_{4,11},D\_{11})=\\gcd(D_4,D\_{11})=23).
+4. At depth three, \[ K\_{j-3,j} =3^{q\_{j-2}+q\_{j-3}}H_jH\_{j-1}
+   +2^{a_jp\_{j-1}}, \] and this integer is odd and prime to (3).
+
+No Archimedean smallness bound is asserted. The statement instead records the
+exact scale at (j=14,r=11): (K\_{11,14}) has (16{,}609{,}676) bits and (\\lvert
+D\_{14}\\rvert) has (16{,}785{,}897) bits. The map convention is the exact odd
+step (x\\mapsto(3x+1)/2^e).
+
+## L618 (b) Audit checklist
+
+- **“Almost all” quietly upgraded to “all”: survived for the mathematical
+  identities.** The proof is an algebraic induction for every pair (0\\le r\<j),
+  not a density or genericity argument. The independent finite sweep is reported
+  only as corroboration through (j=13).
+- **Induction that presupposes termination: not applicable.** Both inductions
+  are on the finite ladder index or a finite path. No Collatz orbit is assumed
+  to reach (1).
+- **Probabilistic or averaging heuristic presented as proof: not applicable.**
+  Every load-bearing equality is in the integers or in an exact formal
+  (2,3)-monomial expansion.
+- **Circular use of a Collatz-equivalent statement: survived.** The argument
+  uses word concatenation, a continuant recurrence, and L375's coprimality
+  theorem. It never assumes the absence of cycles or convergence of all orbits.
+- **Exceptional sets dropped from a density argument: survived.** There is no
+  density inference, and the nontrivial gcd exception is retained explicitly as
+  ((r,j,g)=(4,11,23)).
+- **2-adic conjugacy misuse: survived.** The proof is an exact integer identity
+  for the defining (\\rho) and (D). It transports no shift-space statement to
+  positive integers. The sign site is the (+1)-carry numerator (\\rho); the
+  conductor (D) itself is sign-blind.
+- **Finite verification cited beyond base-case coverage: survived
+  mathematically, with author-evidence coverage gaps disclosed.** The frozen
+  proof supplies the all-depth induction; the author program tests only
+  (j\\le13), and its explicit matching enumeration only the 63 pairs of depth at
+  most six. It also says that the (j=14) count is checked elsewhere rather than
+  in this package. The verifier leg independently expands all 91 pairs through
+  (j=13) and computes (j=14), but neither finite run is presented as the
+  universal proof.
+- **Relaxed or averaged convergence substituted for the actual orbit: not
+  applicable.** No limiting dynamics occurs.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system or certificate-class analogy is used.
+- **Uniformity over an infinite family inferred from finitely many instances:
+  survived.** The constants (A_n,B_n) depend explicitly on (n), and the
+  recurrence proof is uniform in (r,j). The finite evidence is not its source.
+- **Consequence sentences are claim surfaces: survived mathematically; metadata
+  finding.** The universal-coprimality disclaimer is correct, the depth-three
+  parity claim follows structurally, the W2S level set is ({2,6,12,13}) in the
+  tested range, and both bit counts reproduce. The statement's through-(j=16)
+  uniqueness sentence substantively reads L372(iii), but the frontmatter omits
+  L372 from `depends_on`; that violates the corpus dependency law even though
+  L372 itself stands at tier 1.
+- **Sequence quantifiers carry inventory bounds: survived.** The quantified
+  inventory is exactly the standard continued-fraction ladder and all finite
+  pairs (0\\le r\<j). No realizability claim about arbitrary parity words is
+  smuggled into the statement.
+- **Reproducibility notes are claims: reproduced in part; unsupported provenance
+  sentence found.** Fresh execution of frozen `evidence/main.py` printed all 16
+  PASS rows and `ALL 16 CHECKS PASSED`; regenerated `report.json` was
+  byte-identical. The evidence index accurately says that explicit matchings
+  stop at depth six. The proof dossier's broader sentence “Clauses verified by
+  three independent implementations; a fourth ... rides the evidence” is not
+  reproducible from this frozen package: it contains one executable with several
+  internal calculations, not four preserved implementations. This is an
+  unsupported provenance claim, not the basis of the verdict below.
+- **Verdict words spelled in full: survived in this report.** The verdict is
+  `refuted-as-stated`, not an abbreviation.
+- **Certified-bracket functions fail loudly: not applicable.** The claim uses
+  exact integers and no capped numerical enclosure. The verifier's Stein loop
+  has an explicit bit-length-derived cap and raises on exhaustion.
+- **A harness leg with no failing input is decoration: survived.** Ten planted
+  mutations printed `CONTROL FLIPPED`: a corrupted CF digit; wrong determinant
+  sign; wrong two-power; wrong matching-edge weight; dropped and duplicated
+  monomials; universal coprimality; wrong bit count; truncated W2S set; and a
+  false author-report digest.
+
+The neighbouring merged-orbit deduplication rule is inapplicable. The
+evidence-tests-its-own-clauses rule identifies two frozen-package coverage
+omissions—the full coefficient-one inventory and the (j=14) bit counts—which the
+preserved verifier leg tests directly.
+
+## L618 (c) Weakest steps re-derived
+
+1. **The adjacent Wronskian and the depth transfer.** For either (G=\\rho) or
+   (G=D), block separation gives [ G(uv)=3^{|v|}G(u)+2^{E(u)}G(v). ] Applying
+   this to (s_n=s\_{n-1}^{a_n}s\_{n-2}) yields (G_n=A_nG\_{n-1}+B_nG\_{n-2}).
+   Put (v_n=(\\rho_n,D_n)) and (W_r=\\det(v\_{r+1},v_r)). Since
+   (v\_{r+1}=A\_{r+1}v_r+B\_{r+1}v\_{r-1}), [ W_r=-B\_{r+1}W\_{r-1}. ] Directly
+   (v_0=(1,-1)), (v_1=(1,1)), hence (W_0=-2). Using (B\_{r+1}=2^{a\_{r+1}p_r})
+   and (p\_{r+1}=a\_{r+1}p_r+p\_{r-1}), induction gives \[
+   W_r=(-1)^{r+1}2^{p\_{r+1}+p_r-2}. \] Iterating the vector recurrence from the
+   basis ((v\_{r+1},v_r)), the coefficient of (v\_{r+1}) is exactly (K\_{r,j}).
+   Taking the determinant with (v_r) kills the other coefficient and proves
+   clause (i). This independently re-derives the load-bearing L337(N2) plank,
+   but it does not change that plank's live tier or the frozen proof's declared
+   dependency.
+
+2. **The matching sum and why collected coefficients remain one.** The two
+   possibilities at the last vertex (n)—leave it unmatched with weight (A_n), or
+   match ((n-1,n)) with weight (B_n)—give precisely
+   (P_n=A_nP\_{n-1}+B_nP\_{n-2}), with initial values (0,1). Thus the matching
+   sum is (K\_{r,n}). To rule out hidden monomial collisions, track only the
+   exponent (y) of (3). Inductively the support of (P\_{n-2}) has distinct
+   (y)-values in ([0,q\_{n-2}-1]), which is also the entire range available to
+   the (B_nP\_{n-2}) branch. The (t)-th term of (A_n) shifts the distinct
+   support of (P\_{n-1}) by [ q\_{n-2}+(a_n-1-t)q\_{n-1}. ] As (t) varies, these
+   disjoint intervals of length (q\_{n-1}) partition ([q\_{n-2},q_n-1]), because
+   (q_n=a_nq\_{n-1}+q\_{n-2}). They are disjoint from the (B_n) branch.
+   Therefore no two expanded terms share a (3)-exponent, so every collected
+   (2,3)-monomial coefficient is exactly one. This supplies the injectivity
+   argument absent from the one-sentence frozen derivation.
+
+3. **The gcd and depth-three clauses.** Each (D_j=2^{p_j}-3^{q_j}) is odd, so
+   the two-power in clause (i) is a unit modulo (D_j). Therefore \[
+   \\begin{aligned} \\gcd(K\_{r,j},D_j) &=\\gcd(\\rho_jD_r-\\rho_rD_j,D_j)\\
+   &=\\gcd(\\rho_jD_r,D_j) =\\gcd(D_r,D_j), \\end{aligned} \] where the last
+   cancellation is exactly the use of L375(i): the standard ladder word is a
+   rotation of the lower Christoffel word at the reduced slope (p_j/q_j), and
+   L375 covers every rotation. At depth three the recurrence gives
+   (K\_{j-3,j}=A_jA\_{j-1}+B_j), which is the displayed formula. Each (H_n) is
+   odd (its (t=0) summand is odd and all later summands are even); hence the
+   first displayed summand is odd and divisible by (3), while (B_j) is even and
+   nonzero modulo (3). Their sum is odd and prime to (3).
+
+## L618 (d) Strongest attack attempted
+
+The strongest attack on the frozen proof package **succeeded at the required
+dependency check**. The command
+
+```sh
+python3 harness/L618/main.py --repo-root . \
+  --out-dir /tmp/l618-independent
+```
+
+read the parent ledger from the sole sanctioned upstream surface and printed:
+
+```text
+PASS  Surface attack exhibits tier-0 load-bearing L337(N2): L337=proved|0
+PASS  Surface attack exhibits depends_on omission for statement-used L372:
+      L372=proved|1
+PASS  Surface attack confirms L375 is tier 2 and unstaled ledger has no marker:
+      L375=proved|2
+SURFACE ATTACK EXHIBITED: L337(N2) is load-bearing at live tier 0; the
+statement also consumes L372(iii) while depends_on omits L372.
+```
+
+The exact witness is the conjunction of two frozen/live byte facts: `_proof.md`
+expressly imports “L337(N2) (tier 0 claim)” as the adjacent Wronskian used in
+equation (3), and the verdict-time parent ledger row is
+`L337 | ... | proved | 0`. The claim's own frontmatter declares
+`depends_on: [L337, L375]`. Under `wiki/nodes/verify.md` part (e), a
+load-bearing tier-0 premise fails the audit outright. Separately, the statement
+asserts L372(iii)'s uniqueness through (j=16), but the same frontmatter omits
+L372, contrary to `wiki/anatomy.md`'s dependency rule.
+
+The mathematical refutation attempts did not find a counterexample:
+
+- exact multiplicative Euclidean descent certified
+  ([1,1,1,2,2,3,1,5,2,23,2,2,1,1,55]) through (a\_{14}), with
+  ((p\_{14},q\_{14})=(16{,}785{,}921,10{,}590{,}737));
+- balanced evaluation of the defining Böhm–Sontacchi sum, recursive
+  path-matchings, and exact rational elimination agreed at all 91 pairs (0\\le
+  r\<j\\le13);
+- all 91 complete monomial expansions had coefficient one and exact total
+  (K\_{r,j}), with the largest containing 111,457 terms at ((0,13));
+- a local Stein-gcd sweep found exactly ((r,j,g)=(4,11,23)), including
+  (D_4=-7153=-23\\cdot311);
+- the W2S levels were exactly ({2,6,12,13});
+- direct (j=14) construction reproduced (16{,}609{,}676) and (16{,}785{,}897)
+  bits.
+
+The controls command appends `--controls`. It printed ten `CONTROL FLIPPED` rows
+and ended `ALL PLANTED CONTROLS FLIPPED`. In particular, the wrong sign and
+off-by-one two-power failed all 91 pairs, the universal-coprimality mutant
+failed exactly at ((4,11,23)), and the dropped/duplicated monomial controls
+failed at ((0,13)).
+
+The frozen author evidence was separately extracted and executed within the same
+bounded command. It printed all 16 PASS rows and `ALL 16 CHECKS PASSED`;
+regenerated `report.json` was byte-identical to the committed blob, SHA-256
+`d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029`.
+
+Disjointness is structural. The author certifies CF digits by sign alternation
+and mediant crossing, evaluates (\\rho) left-to-right by Horner, computes
+general (K) by its recurrence, enumerates matchings by bitmasks only through
+depth six, and calls `math.gcd`. The verifier uses exact multiplicative
+Euclidean descent, a balanced divide-and-conquer evaluation of the literal power
+sum, recursively generated matchings and full monomial expansions at every pair,
+and a local capped Stein gcd. The elimination ratio is retained only as a
+secondary agreement check. No author function or module is imported by the
+independent legs.
+
+Thus the algebraic package survived its strongest mathematical attacks, but the
+frozen proof cannot satisfy the mandatory dependency contract. The seed
+expressly counts an unproved load-bearing step as a successful refutation
+finding, so the pre-adjudication whole-row verdict is `refuted-as-stated`. This
+is not a tier assertion and moves no tier.
+
+## L618 (e) Dependency check
+
+The verdict-time sanctioned read was `git show main.collatz.g0:math/lemmas.md`,
+at parent commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
+`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. The
+generated ledger contained zero `standing: stale` markers.
+
+| Row  | Use in L618                                                | Live standing  | Stale  |
+| ---- | ---------------------------------------------------------- | -------------- | ------ |
+| L337 | N1 recurrence, N2 adjacent Wronskian, N6 gcd context       | proved, tier 0 | absent |
+| L375 | Definitions and the coprimality used to cancel (\\rho_j)   | proved, tier 2 | absent |
+| L372 | Through-(j=16) uniqueness of the ((4,11,23)) exception     | proved, tier 1 | absent |
+| L576 | Identification target for the depth-two W2S specialization | open, no tier  | absent |
+
+Part (e) fails because L337 is a declared, explicitly imported, load-bearing
+premise at tier 0. The independent re-derivation in part (c) confirms the
+Wronskian mathematically, but it neither changes L337's live tier nor rewrites
+the frozen proof's dependency surface. L372 would clear part (e) at tier 1, but
+its substantive statement use is missing from `depends_on`; this is a separate
+metadata defect. L576 is only the open claim whose dossier names the W2S
+specialization: (K\_{j-2,j}=A_j) follows directly from L618's own recurrence, so
+L576 is not consumed as a premise and its open standing does not itself fail
+part (e).
+
+L618 consumes none of L575, L573, or L574, so there is no batch-internal
+dependency and no citation cycle. The row is evaluated solely under the
+current-ledger reading above. The exact failed dependency is L337; the exact
+undeclared dependency is L372. The commissioner, not this verifier, adjudicates
+the finding and any later tier motion.

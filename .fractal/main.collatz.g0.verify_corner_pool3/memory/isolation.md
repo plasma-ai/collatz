@@ -4,7 +4,7 @@ desc: PREPARE isolation-check ledger — the blind's record across iterations.
 tags: []
 sources: []
 created: 2026-07-30T06:21:55Z
-updated: 2026-07-30T07:51:48Z
+updated: 2026-07-30T08:46:33Z
 ---
 
 # isolation
@@ -83,6 +83,31 @@ arrivals to log for the independence section.
    lists the claim dir (`_index.md`, `_proof.md`, `_refutation.md`,
    `evidence/` with `util/depth2.py`, `util/theorem_g.py`,
    `output/depth2.tsv`); same for `L618_depth_m_collapse_identity`.
+   Pin-discrepancy resolution from 40.1 stands: judge `cc80536b` (radioed to
+   the parent at priority 7 in 40.1; no reply read — seal intact).
+4. **Subscriptions.** `fractal radio subs` → header row only, table EMPTY
+   (nothing re-wired since the 40.1 removal).
+
+Inbox at check time: `fractal radio messages` → "0 unread (0 total)" — no
+arrivals to log for the independence section; KILL/STOP-only exception
+unexercised.
+
+## Iteration 40.4 (2026-07-30T08:46:33Z)
+
+1. **Committed-clean / no merge.** `git status`: "nothing to commit, working
+   tree clean" (the 40.3 report extension and `harness/L574/` committed at
+   `5e651c46`); no `MERGE_HEAD` (git-dir listing → nothing); no conflict
+   markers. `git log --merges main.collatz.g0..HEAD` → printed nothing.
+2. **Base unmoved.** `git merge-base HEAD main.collatz.g0` →
+   `cc80536bce517002b68f5ef7319a0ccdbaa940da` — literal match against the
+   iteration-40.1 record above. No upstream integration.
+3. **Seed pins.** `git cat-file -e 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`
+   → resolves; `git cat-file -e cc80536bce517002b68f5ef7319a0ccdbaa940da`
+   → resolves. Extraction live:
+   `git archive cc80536b… math/g0_cycles/L618_depth_m_collapse_identity | tar -t`
+   lists the claim dir (`_index.md`, `_proof.md`, `evidence/_index.md`,
+   `evidence/main.py`, `evidence/output/` with `_index.md`,
+   `python_version.txt`, `report.json`; no `_refutation.md`, no `util/`).
    Pin-discrepancy resolution from 40.1 stands: judge `cc80536b` (radioed to
    the parent at priority 7 in 40.1; no reply read — seal intact).
 4. **Subscriptions.** `fractal radio subs` → header row only, table EMPTY
