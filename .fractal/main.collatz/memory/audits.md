@@ -430,3 +430,64 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Audit — injection 1 obstruction closure (the clearance-budget pose)
+
+Model stamp: this audit is written by Claude Fable 5 (`claude-fable-5`),
+REVIEW seat, attached. Timestamp: 2026-07-30T00:00:46Z. Label: 1.6.
+
+**Central claim audited:** injection 1 (the non-pointwise clearance budget)
+is CLOSED at the strength posed — the exact aggregate `ΣQ_i + 5Στ_i =
+3((p_N−p_0)+d_N−d_0)` is ledger-visible (the Archimedean/+1 terms an exact
+coboundary), and the coexistence FAMILY (any `{1,2}`-depth word with `g≡1`
+and 1-density below `2 − 1/(L3−1)`: joint NT∧H2 equality models satisfying
+L577(C), plus the rational c=1 lift and the power-of-two honest completions)
+shows no budget law derivable from ledger, ordered-field, or finite-cylinder
+input alone — with the successor inventory CORRECTED to three lanes
+(injection 3, injection 4, or word arithmetic beyond consecutive
+repetitions), the original 3/4-dichotomy having been REFUTED by CONVERGE's
+repetition-length law N1 (mechanism = L11(3) tier 1 / L35) and N2 (the
+exhibited enemy grammar admits no infinite honest realization).
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, mine this
+session, not the records': (1) I re-derived the load-bearing citation
+repair myself — earliest attainer of the positive closed max is pd by
+L577(B)'s positional criterion, and an earlier pd anchor would attain the
+max, contradicting earliestness; hence witness = next pd anchor and
+`Q = 3d' − 2τ` unconditionally on positive-clearance windows from L578(b) +
+L577(A)/(B), never H1-scoped L578(e) — both directions walked, sound.
+(2) I re-derived R1's score algebra (`S_i − S_{i+1} = 5d_i + 2 − 3d_{i+1}
+≥ 1` on `{1,2}`, minimum attained at `(1,2)`) and the positional clearance
+`Q = 3d_{i+1} − 2 ∈ {1,4}`. (3) Fresh re-run, my own scratch
+(`tmp/review16/battery.py`, digest-identical copy `e4c02523…`, exit 0,
+printed OVERALL PASS read in session): 433,757 windows on RESOLVE's own
+seeds — next-pd witness positional, financing equality exact, aggregate
+(4)/(5r)/(6)/(7) exact, both mutations fail everywhere; grammar n=5000
+with L577(C) inclusive-max; lift 0/4096 integral rows; completions with
+actual clearances (1,1,4,1) and the φ-shift; N1 on 132,516 repetitions
+with 100% sharpness control; N2 crossovers k=5/9/19 pure-integer. All
+printed numbers match the records. Chain quality: ATTACK's product HELD
+under two independent passes with two repairs (display (5) `+`; the
+citation scope) — both repairs verified live against the ledger rows this
+session; the DOWNGRADE of the disposition rung (failed-approach/prose,
+never candidate-proof) is CONFIRMED and binds the filing below.
+
+**Not verified, held at stated standings:** the pinch conjecture (R2c,
+heuristic — its proof/refutation is spawn material); the complexity-currency
+judgment (labelled heuristic); non-consecutive recurrence (untouched,
+L579/L580's face); the two p8 child breakthrough candidates (g0 8CD47C58,
+g2p CD94C3FE — unaudited child results, compass inputs only, countersign/
+audit rides their own channels); L544 stays tier 0 quarantined (rider (e)
+respected — nothing here spends its margins).
+
+Fingerprint (computed after all wrap-up writes): `5ba6aed4e0d62812dd43d4acd96397230c870f92`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

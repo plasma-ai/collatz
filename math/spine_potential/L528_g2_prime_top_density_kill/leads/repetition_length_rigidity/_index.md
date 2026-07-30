@@ -1,0 +1,232 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
+desc: |
+  Lead: repetition-length rigidity on the H2 face -- the finite,
+  effective form of L11(3)'s mechanism: j consecutive copies of a
+  parity block of length L force 2^{L(j-1)} | x_{k+L} - x_k. Refutes
+  the aggregate-clearance obstruction record's aperiodic enemy
+  grammar as an infinite object, kills every equality-corner member
+  with unbounded early squares, and re-aims the H2 enemy design
+  space into word complexity, where a measured density wall pinches
+  the corner against NT.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T00:07:18Z
+updated: 2026-07-30T00:08:29Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/_index|evidence/]]: Machine evidence for the repetition-length rigidity lead: the law
+on 97k real repetitions with a sharpness control firing on every
+case; the enemy grammar's prefixes obeying the law with the exact
+crossover table; the 8^j | x+5 form with saturation; the
+member-family checks on four words; the early-square demo; the
+scans of the four dead constructions; the density-wall windows.
+Exact int/Fraction, stdlib only; every driver exits 0 = green.
+
+***
+
+**Lead, tier 0 (author-recorded).** Rungs, per clause: the law, its corollary
+and the early-square kill lemma are **proved statements** (the lemma at
+candidate-proof strength) with exact-integer certificates; the reach
+measurements (four dead constructions, the density wall) are **computational
+evidence**; the currency judgment and the pinch conjecture are **heuristic**,
+labelled where they appear. No tier is asserted: nothing here has been through
+an independent pass.
+
+## The law
+
+Let `x` be a positive integer whose shortcut-`T` orbit (`T(x) = (3x+1)/2` at odd
+`x`, `x/2` at even) has, from time `k`, parity word `w^j` — `j` consecutive
+copies of a block `w` of length `L` with `O` odd letters. Then
+
+> **`2^{L(j−1)}` divides `x_{k+L} − x_k`.**
+
+Hence either `x_{k+L} = x_k` (the orbit is a period-`L` cycle) or
+`L(j−1) ≤ log₂|x_{k+L} − x_k| ≤ log₂ max(x_k, x_{k+L})`. On a divergent orbit
+values are pairwise distinct (consumed: L29(i); L29 is stated for the charter
+map `C`, and the transfer is the orbit inclusion — every shortcut-`T` iterate
+is a `C`-iterate, so a divergent `T`-orbit makes the `C`-orbit unbounded,
+hence divergent, hence pairwise distinct, hence the `T`-subsequence pairwise
+distinct), so the second alternative always applies.
+
+**Proof.** On the repetition every `L`-step passage is the *same* affine map
+`φ(y) = (3^O y + c_w)/2^L`, so the consecutive differences
+`D_m = x_{k+mL} − x_{k+(m−1)L}` satisfy `D_{m+1} = (3^O/2^L)·D_m` and therefore
+`D_m = (3^O/2^L)^{m−1}·D_1`. Each `D_m` is a difference of integers, and `3` is
+odd, so `2^{L(m−1)} | D_1` for every `m ≤ j`; take `m = j`. ∎
+
+**Sharp form when `|3^O − 2^L| = 1`.** Then the affine fixed point is an integer
+and the shifted value is multiplied exactly: for `w = 110` (`O=2, L=3, c=5`,
+fixed point `−5`), `x + 5 → (9/8)(x+5)` exactly, so
+
+> word from `t` is `(110)^j` ⟺ (given the parities) `8^j | x_t + 5`,
+
+i.e. `log₂(x_t + 5) ≥ 3j`. For `w = 10` (`O=1, L=2, c=1`, fixed point `+1`),
+`x − 1 → (3/4)(x−1)` exactly.
+
+**Standing against the corpus (cite, do not re-mint).** The mechanism is filed
+and proved: [[g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]](3) —
+an eventually periodic parity word with an expanding block is realized by no
+positive orbit whatsoever, tier 1, its proof carrying the explicit iterate bound
+`m = v₂(s₀)+1` — and [[g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]],
+which records the 2-adic valuation drop along a repeated affine block as *the
+template for every itinerary-forces-orbit argument in the area*. This page adds
+only the finite, coordinate-free, effective statement and its consequences; it
+mints nothing.
+
+**Map-convention honesty.** L11 is stated for the charter map `C`
+(`n → 3n+1` at odd `n`, `n/2` at even); the law above is the shortcut-`T` form,
+which is the convention of L577/L578 and of this shell. The affine-composition
+argument is convention-blind — it uses only that each pass through a fixed parity
+block is one fixed affine map with denominator a power of two, which is L35's
+"template" language — but the citation is therefore to L11's **mechanism**, not
+to its literal statement. The `T`-form proof is given in full above precisely so
+that nothing rides on a cross-convention transfer.
+
+## What it kills
+
+**The aperiodic enemy grammar of the aggregate-clearance obstruction record (`aggregate_clearance_is_ledger_visible`, this ladder) has no
+infinite honest realization.** That grammar (`g_i = 1`; `d_i = 2` except
+`d_i = 1` at positive powers of two) contains, between the exceptional indices
+`2^k` and `2^{k+1}`, a run of `j_k = 2^k − 1` consecutive copies of the single
+block `110`. The law demands `log₂(x_{t_k}+5) ≥ 3(2^k − 1)` at the run's start,
+while both grammar blocks satisfy `x' + 7 ≤ (9/8)(x + 7)`, so
+`log₂(x_{t_k}+5) ≤ log₂(x_0+7) + 2^k·log₂(9/8) < log₂(x_0+7) + 0.17·2^k`
+(certificate `9^100 < 8^100·2^17`). Three bits demanded per block against
+`< 0.17` supplied: `2.83·2^k < log₂(x_0+7) + 3` fails for every fixed seed at
+large `k`.
+
+Effective form: a seed of `S` bits abandons the grammar by an explicitly
+computed block index — `S = 64 → 2^5 = 32`; `S = 1024 → 2^9 = 512`;
+`S = 10^6 → 2^19 = 524288` (both the decimal-constant and the pure-integer
+crossover computations agree).
+
+**No conflict with finite-prefix realizability.** Every finite prefix *is*
+honestly realizable (the parity-cylinder completion mechanism, already recorded
+on L428's ladder at `uniform_flat_run_law` and `schedule_level_insufficiency`),
+because the cylinder pays ~3 seed bits per block while the longest run inside
+`n` blocks is only ~`n/2`. Measured on minimal cylinder seeds, the rigidity is
+**saturated, not slack**: at `n = 8…512` blocks, `v₂(x_t+5)` is
+`9, 21, 45, 96, 190, 383, 768` against demands `9, 21, 45, 93, 189, 381, 765` —
+a margin of at most 3 bits at 1,562-bit values. The enemy's cylinder spends
+essentially its whole 2-adic budget on this one repetition.
+
+## The corollary that re-aims the face
+
+On a bounded-depth divergent orbit, `log₂ x_t ≤ log₂(x_0+4) + (L3−1)·O_t`, so a
+repeated segment occupying `[t, t+M)` satisfies
+
+> `M ≤ log₂(x_0+4) + (L3−1)·t + O(L)`, with `L3−1 < 0.585`
+> (certificate `3^1000 < 2^1585`):
+
+**no single block may repeat consecutively across more than a `0.585` fraction
+of the elapsed timeline.** The low-complexity H2 enemies — those whose word
+spends a positive-density stretch inside one repeated block above that fraction
+— are therefore dead by elementary means, and the surviving family is the
+high-word-complexity one.
+
+**Heuristic (labelled, not proved).** The live currency on this face is word
+complexity rather than clearance. The same constant appears on the other side of
+that lane: [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)'s
+complexity floor `p_w(N) > 1.7095(N − log₂ y*)`, whose `1.7095` is — per
+L544's own row — the four-decimal floor of `1/(L3−1)` (the row brackets
+`1.7095 < 1/(L3−1) < 1.7096` and declines the literal decimal equality), the
+reciprocal of the constant here. L544 is tier 0 at recorded standing and
+carries rider (e) — no consumer may spend its margins until the source repair
+re-mints — and this page reaches the same currency without touching it, so the
+lane is enterable while L544 stays quarantined.
+
+## Reach and limits of the law (measured, not assumed)
+
+The law's reach over the H2 equality corner — the member family of the
+`aggregate_clearance_is_ledger_visible` lead on this ladder: any d-word over
+`{1,2}` with `g ≡ 1` and 1-density below `2 − 1/(L3−1)` (= 0.29047…) is a
+joint NT∧H2 equality model — was measured with an exact occurrence scanner
+(every maximal periodic stretch `(t, L, j)` of the parity word; demand
+`L(j−1)` bits against the certified supply rate; brackets
+`0.5849 < L3−1 < 0.585` by integer certificate, upper bound for kills, lower
+for evasions).
+
+- **Early-square kill lemma (candidate proof).** Any member's parity
+  odd-density is ≤ 2/3 termwise, so the supply rate is ≤ 0.39 bits/step; a
+  square `w²` at parity position `t ≤ |w| = L` has excess ≥ `0.22·L − c`.
+  **A member word with unbounded early squares — in particular unbounded
+  prefix squares — is realized by no positive orbit.** This kills every
+  characteristic-type arrangement: the characteristic Sturmian member (slope
+  `√5−2`) has prefix squares at parity `L = 47, 94, 843, 1686, 15127` with
+  excess growing to 3,831 bits.
+- **Four constructions dead, one instructively.** The dossier's enemy (N2's
+  kill, excess 3,750 bits and growing); the characteristic Sturmian (above);
+  a naive morphic candidate (`0↦0100, 1↦0000` — its own inflation
+  manufactures 4-powers, `σ²(1) = (σ(0))⁴`, excess 17,552 bits); and a
+  square-free-coded word (Thue source through the suffix-nested code
+  `221/2221/22221`) — the source is square-free by exact check, yet source
+  NEAR-squares `uXu` right-align through the suffix-nested images into
+  genuine parity squares of period 11,264 (excess 2,881 bits). The last is
+  recorded as a machine refutation of the naive synchronization argument:
+  source square-freeness does NOT bound image demand under suffix-nested
+  block codes — and the family's own block code `110/10` is suffix-nested.
+- **The density wall (computational evidence).** A parity-level backtracking
+  search for bounded-demand members (no square of period > 12, exponent < 5
+  at small periods, density window enforced): with the density window OPEN
+  it finds bounded-demand words immediately (a found word at 1-density
+  0.3317 carries max demand 22 bits over its whole 3,202-step parity
+  prefix); under the NT window it WALLS — every window up through
+  `[0.295, 0.310]` walls at 60k backtracks, `[0.310, 0.340]` finds
+  instantly. **Empirically, bounded-demand members start near density ~1/3
+  while NT requires < 0.29047: the two constraints did not overlap at any
+  tested parameter.**
+- **The pinch conjecture (heuristic, precisely posed).** Every `{1,2}/g≡1`
+  word with 1-density < `2 − 1/(L3−1)` has unbounded parity repetition
+  demand. If proved, this law alone kills the ENTIRE equality corner as
+  infinite honest realizations, and the surviving H2 design space needs
+  richer data (depths ≥ 3 or gaps ≥ 2). The constraint tree is finitely
+  branching, so the infinite-member question is equivalent to all finite
+  lengths being legal (König) — a finite combinatorial question per length.
+- **Test-relative honesty.** A bounded-demand member evades the law AS
+  STATED (consecutive repetitions); it is not thereby realizable —
+  non-consecutive recurrence arithmetic (L579/L580's face) is untouched by
+  this page, and a WALL from a greedy 60k-backtrack search is evidence,
+  never proof.
+
+## How to verify
+
+`evidence/main.py` (stdlib only, exact `int`/`Fraction`, exit 0) runs three
+legs, each printing its own numbers:
+
+1. `repetition_law.py` — every odd seed `< 4000`, all block lengths `L ≤ 6`:
+   **97,337 consecutive repetitions, zero law violations**, the affine
+   composition independently checked on each, and a sharpness control that must
+   fire on every case (`2^{Lj}` fails to divide in 97,337/97,337 — the exponent
+   `L(j−1)` cannot be raised).
+2. `enemy_refutation.py` — the enemy's finite prefixes obey the law at
+   `n = 8…256` blocks; the exact `(x+1)`-clock recursions; the demand/supply
+   crossover table.
+3. `sharpened.py` — the inequality-free `8^j | x_t + 5` form, the saturation
+   measurement to `n = 512`, and the crossover computed twice (decimal constant
+   and pure integer comparison) as a mutual control.
+
+The reach-and-limits section is carried by two further standalone drivers
+(each exits 0, printed output is the record): `family_and_evasion.py` — the
+member-family checks on four words (schedule, L577(C), NT margins, the lift,
+a completion each), the early-square demo, the occurrence scans of the four
+dead constructions, and the search with its density-free control — and
+`pinning.py` — the density-wall windows. An independent second
+implementation (different seeds, different corpus: all seeds < 3000, L ≤ 7,
+132,516 repetitions, sharpness 132,516/132,516) reproduced the law, the
+`8^j | x_t + 5` biconditional both directions, and all three N2 crossovers
+by pure-integer comparison.
+
+## Scope, stated loud
+
+This is a statement about **parity words with long consecutive block
+repetitions**. It says nothing about non-consecutive recurrences — L579/L580's
+territory, whose surviving face is explicitly *sparse non-consecutive
+recurrence* — and it does not bound clearances, does not constrain the mantissa
+stream, and is not a G2′ kill. It removes one enemy family from the H2 design
+space and names the currency the survivors must be priced in.

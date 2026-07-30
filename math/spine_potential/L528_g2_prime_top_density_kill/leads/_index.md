@@ -9,12 +9,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T00:08:29Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
 
 [[spine_potential/L528_g2_prime_top_density_kill/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate_clearance_is_ledger_visible/]]: Lead: the aggregate clearance is ledger-visible. On a
+positive-clearance chain of consecutive pd anchors, retaining
+every Archimedean and +1 term makes the financing identities
+cancel exactly to the filed depth/position telescope: the
+aggregate carries no non-ledger content. With the joint NT/H2
+equality grammar family, its rational c=1 lift and its honest
+finite completions, this records what a non-pointwise clearance
+budget cannot be derived from -- and, per the repetition-length
+rigidity lead, what its successor still may use.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
@@ -70,6 +80,15 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity/]]: Lead: repetition-length rigidity on the H2 face -- the finite,
+effective form of L11(3)'s mechanism: j consecutive copies of a
+parity block of length L force 2^{L(j-1)} | x_{k+L} - x_k. Refutes
+the aggregate-clearance obstruction record's aperiodic enemy
+grammar as an infinite object, kills every equality-corner member
+with unbounded early squares, and re-aims the H2 enemy design
+space into word complexity, where a measured density wall pinches
+the corner against NT.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
