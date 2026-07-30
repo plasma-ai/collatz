@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence
+name: g1_tower/L600_post_tape_universality/evidence
 desc: |
   Exact checks for post-tape universality: THEOREM 1 verified
   end-to-end on all 1,023 odd-start words at H <= 10; THEOREM 2 on
@@ -9,22 +9,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:42:00Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T05:50:00Z
 ---
 
-# spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence
+# g1_tower/L600_post_tape_universality/evidence
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|..]]
+[[g1_tower/L600_post_tape_universality/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence/extended_post_tape.py|extended_post_tape.py]]: ...
+[[g1_tower/L600_post_tape_universality/evidence/extended_post_tape.py|extended_post_tape.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence/extended_post_tape2.py|extended_post_tape2.py]]: ...
+[[g1_tower/L600_post_tape_universality/evidence/extended_post_tape2.py|extended_post_tape2.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence/extended_post_tape3.py|extended_post_tape3.py]]: ...
+[[g1_tower/L600_post_tape_universality/evidence/extended_post_tape3.py|extended_post_tape3.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence/indep_post_tape.py|indep_post_tape.py]]: ...
+[[g1_tower/L600_post_tape_universality/evidence/indep_post_tape.py|indep_post_tape.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/evidence/main.py|main.py]]: ...
+[[g1_tower/L600_post_tape_universality/evidence/main.py|main.py]]: ...
 
 ***
 

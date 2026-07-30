@@ -1,7 +1,7 @@
 ---
-name: spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_proof
+name: g1_tower/L600_post_tape_universality/_proof
 desc: |
-  Proofs for the post-tape universality lead: THEOREM 1 (the 2-adic
+  Proofs for post-tape universality: THEOREM 1 (the 2-adic
   isometry of q -> (9^q-1)/8 composed with parity-cylinder lifting
   and the explicit Mersenne prefix), LEMMAS A-C (bank direction,
   depth profile, 3-adic writes positional), and THEOREM 2 (access
@@ -9,12 +9,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:42:00Z
-updated: 2026-07-30T02:42:00Z
+updated: 2026-07-30T05:50:00Z
 ---
 
-# spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_proof
+# g1_tower/L600_post_tape_universality/_proof
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|..]]
+[[g1_tower/L600_post_tape_universality/_index|..]]
 
 ***
 

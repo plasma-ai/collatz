@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-29T23:52:19Z
+updated: 2026-07-30T06:30:46Z
 ---
 
 # memory
@@ -30,6 +30,15 @@ profile. Status: STAGED, fires at the FIRST MANAGE after the mint
 wave lands (blocked on the root's id grant). Not silently droppable:
 if ids never land, this debt files on each surviving claim's roadmap
 at the finish gate.
+
+[[verify_docket_3|verify_docket_3]]: The staged commissioning spec for this front's third pooled verify
+steward (verify_tape_pair): rows L600 -> L601 -> L599 in dependency
+order, dip coset lemmas as spare capacity, freeze procedure, cap,
+and profile. Status: DEFERRED TO MANAGE 3.7 — priced at PLAN 3.6
+($150), commissioning interrupted by the 3.6 step deaths; the
+freeze pin is the 3.6 COMMIT (the mints are on that commit). Not
+silently droppable: if the steward never spawns, this debt files
+on each row's roadmap at the finish gate.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T04:28:55Z
+updated: 2026-07-30T06:38:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -59,6 +59,16 @@ theorem-shaped motion of digit mass (the tape-infinitude currency)
 along the demand stream. A fragment route; its composition target is
 the reload law (digit-mass non-autarky), the door's frequency law in
 tape coordinates.
+
+[[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
+the tape-infinitude equivalence (L601), the finite-window
+obstruction theorem (L600), the tape-bit dictionary, and the SUST
+instrument as held links; proving (S) — any sustainable-horizon
+bound F(B) — and the finitisation step as the ordered gap docket.
+The second map of the kill's portfolio, genuinely distinct from
+the clearance path: it removes the block/window/ledger machinery
+and fights on integrality of the 2-adic seed. Lead language
+throughout.
 
 ***
 

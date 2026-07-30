@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T04:28:55Z
+updated: 2026-07-30T06:38:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -48,14 +48,13 @@ Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
 hashed primaries, the exact dictionary, and the nearest-miss record.
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Post-tape universality, extended to the bank-conditioned window:
-every finite word of positional anchor-stream data — parities,
-depths, gaps, bank comparisons, regime/exit types, stretch
-lengths, 3-adic writes, pd flags, clearance thresholds — is
-realized on a positive integer orbit strictly after tape
-exhaustion, with access payment exactly 0. An obstruction theorem:
-no finite-window positional conditioning forces a new
-inverse-cylinder bit. Tier 0; candidate proof + proved lemmas.
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
+finite word of positional anchor-stream data is realized on a
+positive integer orbit strictly after tape exhaustion with access
+payment exactly 0 — no finite-window positional conditioning
+forces a new inverse-cylinder bit. Statement, proofs and evidence
+live on the row; the obstruction class stays here as the door
+consumes it.
 
 [[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
@@ -74,13 +73,33 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: The tape-infinitude form: L527 with the block machinery removed.
-Divergence is exactly positional (x_N = P_N(n + S_N) exactly, so
-x_N tending to infinity is the word condition DIV*), H1 is
-positional, and L527 is equivalent to TIF*: every parity word with
-DIV* and H1 has a 2-adic seed with infinitely many nonzero binary
-digits. The single non-positional input is integrality of nu(w).
-An equivalent formulation, never a reduction.
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
+definitions, the conditional (S) ⟹ L527 at candidate proof, the
+zero-threshold obstruction SUST(B,0) = ∞, and the strength
+sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
+beyond L527 is the finitisation step, exhibited non-free by a
+dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
+with its computational record and calibration, the R-A
+pd-sparsity law, and the FS-escape steer.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
+written exactly when the demanded parity disagrees with the read
+prefix's own orbit parity — η_N = ω_N ⊕ (y_N mod 2) — with the
+orbit decomposition T^N(n) = y_N + 3^{O_N}(n − R_N)/2^N and the
+closed anchor-block form of the written word. Tape exhaustion
+(η_N = 0 past the bitlength) kills branch (i)-via-the-tape as
+posed. Carries the exact G/DIV decomposition, the schedule
+ones-density record, and the coupling refutation. No novelty
+claim: (D) is the classical parity-vector solution in substance.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: Door-facing lead for the tape-infinitude form, minted as L601
+(L527 ⟺ TIF*: every parity word with DIV* and H1 has a 2-adic seed
+with infinitely many nonzero binary digits; the single
+non-positional input is integrality of ν(w); an equivalent
+formulation, never a reduction). Statement, proof and evidence
+live on the row; this lead keeps the lens consequence for the
+rank-1 door — the bank is not archimedean data, the genuine R side
+is integrality itself.
 
 ***
 
