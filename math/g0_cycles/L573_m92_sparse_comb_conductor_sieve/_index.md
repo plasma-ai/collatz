@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T00:28:36Z
+updated: 2026-07-30T03:31:52Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -90,7 +90,9 @@ nonintegrality theorem is untouched.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality and primitivity certificates
 at p = 17218217, all 337650 exception-class certificates with
-substitution checks, the 25 base floors from a directed-series
+substitution checks, the generated class table's pinned SHA-256,
+row count, and header as an exit gate, the 25 base floors from a
+directed-series
 400-bit sandwich for T, the r >= 145 tail guard at its exact
 threshold, the exact family counts, the saturation control at
 (K,A) = (5,8), the twin-cell controls, and the docket coverage
@@ -155,7 +157,8 @@ shape, exact location, conductor reduction, exceptional emptying).
 Then run the machine leg: `python3 evidence/main.py` (~30 s, standard
 library only; writes its recorded tables to `evidence/output/`). Exit
 0 = every certificate, count, control, and exact inequality passes,
-including the saturation fixture (all 35 words at (K,A) = (5,8) fail
+including the generated class table's pinned digest, row count, and
+header, the saturation fixture (all 35 words at (K,A) = (5,8) fail
 c = 1 closure and realize at c* = Delta = 13) and the twin controls
 (the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (2)).
 
@@ -167,7 +170,9 @@ only L575's repaired, explicitly fenced corner caps. The predecessor
 counterexample remains in [_refutation.md](_refutation.md) and is an
 executed regression fixture: it escapes the interval enclosure because
 it is nonexceptional, but the conductor residue still proves it
-nonintegral. Independent adversarial audit of this restated whole is
+nonintegral. The generated 337650-row class table is read back and
+checked against its pinned digest, row count, and header before a
+zero exit. Independent adversarial audit of this restated whole is
 the open act; no independent tier is asserted.
 
 ## Roadmap
@@ -182,8 +187,8 @@ the open act; no independent tier is asserted.
   ([_refutation.md](_refutation.md)).
 - [x] REPAIR: the interval sentence is scoped to the exceptional
   progressions (r >= 154), candidate relevance consumes L575's
-  repaired fence, and the predecessor witness is an executed
-  regression.
+  repaired fence, the predecessor witness is an executed regression,
+  and the generated class-table digest is exit-determining.
 - [ ] Independent adversarial audit of the restated whole.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family

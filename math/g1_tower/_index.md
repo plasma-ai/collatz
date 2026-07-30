@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T06:28:00Z
 ---
 
 # g1_tower
@@ -150,7 +150,8 @@ killed; moving windows fenced, not killed. Proved arithmetic, verified in vivo.
 anchor stream THEOREM U governs — pd is an anchor-only positional
 record, the clearance Q_r = D3 at the block's even exit has a
 closed anchor form and an exact one-block carry/reset recursion,
-and H1 holds iff Q_r tends to infinity along pd anchors. An exact
+H1 holds iff Q_r tends to infinity along pd anchors, and pd anchors
+recur beyond every index (positivity alone). An exact
 reformulation, equivalent direction; bounds nothing. Map: T.
 
 [[g1_tower/L578_clearance_financing_cap/_index|L578_clearance_financing_cap/]]: L578 (the clearance financing cap): at pd anchors Q <= 5d; on every
@@ -245,6 +246,33 @@ shallow, 2^(10 d') < 1080^10 * d^133 per hop (proved); NBT-Q — deep
 non-increasing runs are bank-length-priced, N <= 2*m_0 + 1 at
 depths >= 99 below the physical ceiling (candidate proof awaiting
 adversarial audit — the rung is part of the statement). Map: T.
+
+[[g1_tower/L599_record_skeleton_package/_index|L599_record_skeleton_package/]]: L599 (the record-skeleton package): the exact bookkeeping the
+record-financing currency uses, on one row — mandatory decrement
+rate, financing horizon, clearance caps, carry tax,
+last-argmax-is-pd, tie-safe pd-reset propagation, terminal-reset
+deferral inflation, and the (★) score/bank identity by citation.
+Bookkeeping consolidation; bounds nothing; not a discriminator;
+twin-symmetric throughout. Map: T.
+
+[[g1_tower/L600_post_tape_universality/_index|L600_post_tape_universality/]]: L600 (post-tape universality, the finite-window obstruction
+theorem): every finite word of positional anchor-stream data —
+parities, depths, gaps, bank comparisons, regime/exit types,
+stretch lengths, 3-adic writes, pd flags, clearance thresholds —
+is realized on a positive integer orbit strictly after tape
+exhaustion, with access payment exactly 0. No finite-window
+positional conditioning forces a new inverse-cylinder bit; deletes
+a class of proofs, kills nothing. Map: T.
+
+[[g1_tower/L601_tape_infinitude_form/_index|L601_tape_infinitude_form/]]: L601 (the tape-infinitude form): L527 with the block machinery
+removed — divergence and H1 are exactly positional
+(x_N = P_N(n + S_N) exactly, so divergence is the word condition
+DIV*), and L527 is equivalent to TIF*: every parity word with DIV*
+and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
+digits. The single non-positional input is integrality of ν(w) =
+Bernstein's Φ(w); TIF* slices the open half of the
+Bernstein–Lagarias Periodicity Conjecture. An equivalent
+formulation, never a reduction. Map: T.
 
 ***
 

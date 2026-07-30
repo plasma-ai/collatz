@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: [L2, L328]
 created: 2026-07-23T18:00:00Z
-updated: 2026-07-23T17:55:25Z
+updated: 2026-07-30T06:06:10Z
 ---
 
 # g0_cycles/L371_t_equals_f
@@ -75,6 +75,11 @@ classification (enumeration, A-audit, reduced sweep, exact L328 crossover), the
 corner/spine/q45 ledger certificates from scratch, window parameters and corner
 constants by exact rational log enclosures, and the closed-slice mechanism at
 small cells.
+
+[[g0_cycles/L371_t_equals_f/leads/_index|leads/]]: Leads of L371: the schedule-deviation form of the corner budget
+functional -- the exact reformulation B_k = sum (2/3)^{d_j} with the
+ballot floor and the (3/2)^{c-1} = 2 cancellation that puts the
+budget/window pair exactly on the boundary of deductive power.
 
 ***
 

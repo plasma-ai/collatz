@@ -12,15 +12,22 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T23:11:00Z
+updated: 2026-07-30T06:29:45Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence/_index|evidence/]]: Evidence for the one-defect rung route: the census reproduction and
-the K-bounded-domain infiniteness witness.
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence/_index|evidence/]]: Machine evidence for the one-defect rung: the identities the route's
+material consumes, re-verified on freshly generated data (block
+identity, six-monomial collapse display of record, the (7,11) twin
+that makes the Delta > 0 fence load-bearing), the infinite-tail and
+cyclic-invariance lemmas that make a bounded enumeration exhaustive,
+the five-step exclusion battery run exhaustively at small cells, the
+soundness of the size step's m-free regime inequality, and the exact
+scan reproducing the one-defect census with the K-bounded-domain
+infiniteness witness.
 
 ***
 

@@ -7,9 +7,12 @@ desc: |
   no per-hop or open-window statement, no digit/run-structure
   anticipation of the two-run collapse, no anchor-block/stretch-exit
   vocabulary. The lineage's reduction technology (champion tables,
-  inhomogeneous lattice reduction) is the transportable half; the
-  divergent-side sweep of the Evertse/ESS citation graph remains a
-  separately owed pass.
+  inhomogeneous lattice reduction) is the transportable half. The
+  divergent-side sweep is complete: the Evertse/ESS reverse citation
+  graph touches 3x+1 at exactly one non-load-bearing point, and the
+  three published non-cycle linear-forms contacts (conditional,
+  measure-side, permutation-cycle-side) touch none of this claim's
+  exclusions.
 tags: []
 sources: []
 status: open
@@ -62,21 +65,60 @@ primary.
    reduction sharpening and the endpoint-bank window ceiling), both
    gated on the linear-forms import row.
 
-## Scope honesty
+## The divergent-side sweep (complete; the four-clause record)
 
-This pass covers the CYCLE lineage only. The divergent-side sweep —
-the reverse citation graph of Evertse 1984 and
-Evertse–Schlickewei–Schmidt 2002 into the 3x+1 literature, and any
-published divergent-side S-unit/Baker exclusion on a conjugate map —
-is a separately owed pass and is NOT covered here; until it lands,
-this claim's novelty flag rests on the lineage half plus the
-[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|Evertse
-fidelity pass]], and S-unit-scope novelty language keeps its embargo.
+The reverse citation graph of Evertse 1984 (Compositio 53; also
+Invent. 75), Evertse–Schlickewei–Schmidt 2002 (Annals 155), and ten
+companion nodes of the S-unit finiteness constellation (Laurent 1984,
+Evertse–Győry 1988, ESS 1999, Schlickewei 1990, Schlickewei–Schmidt
+2000, van der Poorten–Schlickewei 1991, Amoroso–Viada 2009, Evertse
+2004, the Evertse–Győry 2015 book), swept over three independent
+citation indexes (OpenAlex, 1,151 records; Semantic Scholar, 501;
+zbMATH Open, 32 — Google Scholar CAPTCHA-blocked and MathSciNet
+paywalled, both recorded with the triple-index mitigation), touches
+the 3x+1/Syracuse/qx+1 literature at exactly ONE published point:
+Bell–Lagarias 2015 (Acta Arith. 170, backward-orbit generating
+functions), where the ESS 2002 citation is a non-load-bearing
+effectivity remark on Skolem–Mahler–Lech — no orbit-side S-unit
+equation, no divergent-side exclusion. A Semantic Scholar edge
+claiming a 2026 preprint cites Evertse 1984 is a verified
+citation-extraction error (the preprint's full reference list carries
+no Evertse entry). No paper anywhere applies Evertse-type S-unit
+finiteness to forward-orbit data of 3x+1 or any conjugate map, and no
+published statement of the shape "divergent orbit ⟹ finitely many
+bounded-data events" via S-unit finiteness exists in any index swept.
+
+The published non-cycle linear-forms contacts number exactly three,
+none touching this claim's exclusions: Kontorovich–Miller 2005 (Acta
+Arith. 120 — Baker certifies the irrationality type of the fixed base
+constant `log_B 2` for a measure-side Benford limit; no orbit quantity
+priced), Rozier–Terracol (Discrete Mathematics 349 (2026) 115167 —
+Rhin's two-log bound kills large paradoxical windows ONLY conditionally
+on their Conjecture 6.2, a global stopping-time bound; their
+unconditional pieces are elementary and their divergence theorem is
+convergent-existence, not a floor), and Simons 2022 (arXiv 2205.10582,
+preprint — Baker applied to cycles only, even on the original Collatz
+permutation where divergent trajectories are forced modulo cycle
+finiteness). A 2026 human–LLM preprint (arXiv 2603.11066, unrefereed)
+DECLARES the S-unit/Subspace route blocked for divergence on the naive
+whole-segment identity — its perturbation sum acquires primes outside
+{2,3} — and never makes the bounded-bank place-set-enlargement move
+this claim's exclusions rest on: an adverse-vocabulary attestation of
+the mechanism's absence from the literature, at exactly the Mersenne
+sign-site this claim reads as a resource. Any novelty language on this
+claim's card must name the conditional (Rozier–Terracol) and
+measure-side (Kontorovich–Miller) contacts; with that naming, the
+S-unit-scope novelty embargo's factual basis is discharged — the card
+flag itself is the owning front's pen.
 
 ## What would sharpen this
 
-The owed divergent-side sweep (above); line-by-line cycle-freeness
-verification of Hercher's averaged reciprocal-sum lemmas before any
-transport of his growth control to consecutive-anchor stretches; and
-the instrument-constants comparison (the lineage's printed two/three-log
-floors against the import row's chosen instrument) at mint time.
+Line-by-line cycle-freeness verification of Hercher's averaged
+reciprocal-sum lemmas before any transport of his growth control to
+consecutive-anchor stretches; the instrument-constants comparison (the
+lineage's printed two/three-log floors against the import row's chosen
+instrument) at mint time; and the small-coefficient
+exponential-Diophantine census grep (Szalay/Luca-style) of the hop
+family
+`3^d·m = 2^{g+d'}·m' − 2^g + 1`, still owed on the hop-ceiling route's
+referee list.

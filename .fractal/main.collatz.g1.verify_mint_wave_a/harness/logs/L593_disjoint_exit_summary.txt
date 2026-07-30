@@ -1,0 +1,7 @@
+L593_disjoint_green exit=0
+L593_disjoint_red_drop_clip exit=1
+L593_disjoint_red_latest_attainer exit=1
+L593_disjoint_red_ledger_5_to_4 exit=1
+L593_disjoint_red_drop_q_guard exit=1
+L593_disjoint_red_exclusive_tie exit=1
+L593_disjoint_red_drop_boundary_carry exit=1

@@ -112,34 +112,62 @@ target (the rung-transfer lemma), circulated to all fronts by radio. The crow's
 nest and chartroom hardness redirect (recorded in the runlog) rides under this
 same steer.
 
+**The 35K top-up, the sponsor's words verbatim:**
+
+> Let's increase the budgets a bit more (more like 35K than 30K), and let's be
+> strategic about where we add on. Can you run an ultracode workflow to get more
+> opinions?
+
+Scope: armed total raised 24,646 → 34,996 (+10,350 from the tabled re-arm
+margin), allocated per the eight-seat advisory panel's synthesis under the
+captain's judgment — strategic, not proportional. Two new root lines: the VERIFY
+POOL (standing line for independent refutation dockets: second-cycle dockets on
+the one-cycle survivors first, then the L393(a) regrade, mint verifications, the
+cross-front port-consistency battery, and remint wakes; the pool commissions and
+reports, never authors, grades, or promotes) and the TRIGGER TRANCHE (armed but
+lane-less; converts only on a named trigger with a recorded ledger charter —
+L393(a) certification surge, a two-cycle concentration escalation, or
+second-cycle refutation of a core object; unreleased balance retires to the
+margin at wind-down). The port-program lane is TABLED at $0, pre-chartered
+(~2,500 from the margin), arming only on its named triggers — arming it tonight
+would front-run the concentration amendment's two-cycle escalation bar. g2p and
+the crow's nest hold their caps on headroom, not on merit.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
 The armed decomposition (the operator checklist's P6 table is the itemized
-record):
+record; caps re-set via `node config set`, confirmed old → new):
 
 | lane                                | cap (USD)  |
 | ----------------------------------- | ---------- |
-| g0 front                            | 5,000      |
-| g1 front                            | 5,000      |
+| g0 front                            | 6,200      |
+| g1 front                            | 7,000      |
 | g2p front                           | 7,500      |
-| research (chartroom)                | 2,500      |
+| research (chartroom)                | 3,800      |
 | scout (crow's nest)                 | 2,496      |
 | steward opening docket #1           | 150        |
-| root own-deck allowance             | 2,000      |
-| **armed total (root `--max-cost`)** | **24,646** |
+| root own-deck allowance             | 3,500      |
+| root verify pool (standing)         | 2,900      |
+| root trigger tranche (lane-less)    | 1,450      |
+| **armed total (root `--max-cost`)** | **34,996** |
 
-Tabled, never armed: the re-arm margin (25,000 — armed + margin held under the
+Tabled, never armed: the re-arm margin (14,650 — armed + margin held under the
 50K goal) and the captain's reserve (50,354 — the remainder, up to the ceiling).
 Re-arms price the remainder above the last exit spend, never at or below it;
 scout re-arms in whole priced iterations; manager closeouts priced backward from
-the closeout.
+the closeout. The port-program lane's pre-charter (~2,500) is payable from the
+margin only on its arming triggers.
 
 ## Position
 
-Fleet spend stands near 5,340 of the 24,646 armed (about 22% of armed, 5% of the
-ceiling); nineteen nodes on the water. The first three verification dockets are
-closed: twelve claims adversarially tried, refuted as stated in eleven rows with
-the mathematical core surviving in nearly every one (L196 survived on content);
-zero unearned promotions. Three zero-cycle candidates await dockets. All door
-programs are orienting on the one-bit port under the steer above.
+Fleet spend stands near 9,450 of the 34,996 armed (about 27% of armed, 9.5% of
+the ceiling); twenty-eight nodes on the water. Twelve independent verification
+dockets have run with zero false survivals; six objects stand at one survived
+cycle each (the FLOOR at a graded tier-1 warrant, L582, L581's principal
+implication, the repaired SZ bridge, L594, L596), and the L393(a) equivalence is
+certified both directions pending a one-sentence repair — the kill(DIV)+kill(FD)
+landing waits on that regrade. Remint waves queue at all three fronts; the
+second-cycle docket program is the verify pool's first charge. All door programs
+orient on the one-bit port; the rung-transfer lemma is in posing at the
+chartroom.
