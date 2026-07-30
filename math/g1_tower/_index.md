@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T06:57:20Z
+updated: 2026-07-30T08:51:47Z
 ---
 
 # g1_tower
@@ -281,6 +281,28 @@ range restriction — a displayed effective form of L580(a)'s
 bounded-endpoint face, gap hypothesis deleted; plus the single-sided
 low-landing source-bank floor at kappa = 1 and the C→T value-transfer
 lemma behind T-side uses of L29(i). Map: T.
+
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611_ess_uniform_count_import_row/]]: L611 (the ESS/Evertse-Győry uniform-count import row): the
+coefficient-uniform bound for nondegenerate solutions of a linear
+equation in a finite-rank multiplicative group, with the exact
+exp((6n)^(3n)(r+1)) constant, source pins, a primary-source
+transcription, and the bridge-count specialization constants.
+Imported as published; no height or location bound. Map: none.
+
+[[g1_tower/L612_low_low_hop_census/_index|L612_low_low_hop_census/]]: L612 (the low-low hop census): ESS coefficient-uniform counts applied
+to L580's endpoint-only bridge identity give an explicit whole-orbit
+bound on every fixed-span low-bank pair, a prefix-free close-pair
+budget, uniform upper-Banach-density zero for every fixed bank, and
+an explicit return-gap exception distribution. Counts but does not
+locate; no effective last exception or pd transfer. Map: T.
+
+[[g1_tower/L613_pair_uniform_census_rate/_index|L613_pair_uniform_census_rate/]]: L613 (the pair-uniform census and its rate ceiling): ESS
+coefficient-uniformity makes the L612 count orbit-free and bank-free —
+for every ordered mantissa pair, at most B_W depths land on it after W
+hops, with no divergence hypothesis at all — which upgrades to an
+explicit square-root bank-record law uniform in window position, and
+which is SHARP: no multiplicity bound can force a faster rate. Prices
+the census currency for the rank-1 door's supply lane. Map: T.
 
 ***
 

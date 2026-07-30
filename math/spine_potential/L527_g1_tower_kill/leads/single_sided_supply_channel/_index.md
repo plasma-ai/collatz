@@ -142,5 +142,11 @@ Two honest negatives to carry with it:
    ([[g1_tower/L597_saturated_flat_family/_index|L597]]'s wall), and not a
    finite-window positional bar (post-tape universality).
 
+The census currency's answer to item 1 is priced on
+[[g1_tower/L613_pair_uniform_census_rate/_index|L613]]: a square-root
+window bank-record rate, provably nothing faster and no onset index from
+any multiplicity bound — the frequency law needs a currency that is not
+a multiplicity bound.
+
 No novelty is claimed (standing embargo pending the scout's prior-art
 verdict); the components are classical and named as such.

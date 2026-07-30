@@ -54,3 +54,61 @@ cd "$(git rev-parse --show-toplevel)" &&
 
 (`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply`
 in the recording session's environment.)
+
+## 38.2
+
+model: claude-fable-5 (REVIEW seat, this session's identity)
+timestamp: 2026-07-30T08:50:35Z
+label: 38.2
+
+**Central claim audited:** the L612 five-step assembly — the fixed-group
+ESS normalization of L580(b)'s endpoint-only bridge identity (rank-(2W+1)
+group via the exponent table, two-direction nondegeneracy pullback,
+term-ratio word injection, L29(i) visit-once) delivering the whole-orbit
+census `⌈M/2⌉²·B_W` per span and the window-density/return-gap displays —
+the row L613's rate law and part 3's composition will lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Reason: (i) independent walk in this session, from the staged final bytes
+against the L580/L379/L29 rows read live: every entry of exponent table
+(3) re-derived from `A_i = Σ_{j<i}(d_{j+1}+g_j)`, `D_i = Σ_{j≥i} d_j`; all
+four recovery ratios recomputed (incl. `A_{i+1}−A_i−g_i = d_{i+1}` and the
+`D_W = 0` cancellation in `x_*/x_{W−1}^-`); both pullback directions of
+the nondegeneracy transfer walked, including the complement-side case;
+the block inequality `ℓ ≤ 1_{ℓ>0} + C(ℓ,2)` ⟺ `(ℓ−1)(ℓ−2) ≥ 0`, the
+density modulus arithmetic (`K_ε = ⌈2/ε⌉` → `1/(K_ε+1) < ε/2`), the
+return-gap quantile step, and the ESS parameter substitution `n = r =
+2W+1` all checked by hand — no break found; the L611 transcription block
+and the L613 clauses (a)–(f) walked the same way (Eulerian degrees `DB`,
+`2D−1` odd-record step, `log₂B₁` arithmetic). (ii) Fresh re-run of the
+central claim's falsifier sweep from a review-owned copy of the staged
+bytes (`tmp/review/own/L612_evidence/`): printed `12/12 PASS`, exit 0,
+ranks {W=1..4} full column rank, 8000-window real batteries, all four
+negative controls fired, and the emitted `results.json` is identical as
+parsed JSON to the staged canonical output. Records: ATTACK/CONVERGE/
+RESOLVE all stamped 38.2; CONVERGE/RESOLVE model stamps match the
+deployed step pins (opus-5, fable-5); ATTACK's exact served model is not
+recoverable from the activity surface (CONVERGE's finding, adopted) —
+operator-flagged, not a stamp failure under the step pin (`agent: codex`).
+
+**Filing judgment recorded here:** the L613 mint (plan fence said "L611,
+L612 only; L613–L617 reserved") is CONFIRMED by this seat — new
+CONVERGE-pass work that did not exist at PLAN time, claim-complete,
+verified independently by RESOLVE (own verifier, 6/6 PASS) and walked
+here; id lawful inside the node's block; it records the census-route
+no-go loudly, which the seed's Completion Requirements name a
+deliverable. Deviation declared in FILING.md and carried to the outbox.
+
+**Fingerprint addendum (computed after all 38.2 writes):**
+`0639375ee0ef8e0ae825b1beda80d1615b2b3fc3`, from the worktree root via
+exactly:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.supply/.fractal/main.collatz.g1.supply`
+in the recording session's environment.)
