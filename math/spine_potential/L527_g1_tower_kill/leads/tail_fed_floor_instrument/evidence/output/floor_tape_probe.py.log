@@ -216,6 +216,6 @@ PASS weld_twin_permutation_A19: negation permutes [0,2^A), so the complete twin 
 PASS subgroup_closes_mod_7153: <2> closes at identity with order 1705
 PASS weld_sheet_twin_A19: the +/- sheet is negation-stable and has count 249944
 PASS weld_known_249944: full exact sheet count is 249944
-WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/output/floor_tape_probe/results.json
-WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/output/floor_tape_probe/toy_table.md
+WROTE math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/output/floor_tape_probe/results.json
+WROTE math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/output/floor_tape_probe/toy_table.md
 VERDICT NONVACUOUS BUT FINITE-RUNG WASHOUT: c=1 is excluded, c=2 survives; every finite prefix/rung remains exactly uniform.

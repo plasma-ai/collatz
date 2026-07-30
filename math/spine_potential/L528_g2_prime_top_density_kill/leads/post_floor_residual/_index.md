@@ -9,12 +9,14 @@ desc: |
   mantissa-clock collapse narrows out (ii)'s datum space to the
   Archimedean stabilization survivor, so the rank sits on forcing
   non-divergence first, forcing NT to fail second. NT does not
-  separate the L34 ghost; the twin duty is non-transport.
+  separate the L34 ghost; the twin duty is non-transport. The
+  transfer consumption restates the residual as one firing
+  statement with a single named gap (G-W1).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:25:00Z
-updated: 2026-07-30T15:29:00Z
+updated: 2026-07-30T19:29:52Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
@@ -206,3 +208,64 @@ the sign-transformed divergence-only analogue is unknown, and the
 twin's cycles refute only the unrestricted mirror FLOOR analogue, which
 is not the statement. Any mechanism proposed against PF-H2-minus still
 owes the twin test at its own site.
+
+## The transfer consumption: the residual as one firing statement
+
+The firing condition of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+is fully general — a positive integer whose T-orbit has pairwise
+distinct values and any nondecreasing envelope Phi with
+x_n + 1 <= Phi(n) satisfies 2^K + 2 <= Phi(p_w(K)) for every K >= 1;
+its contrapositive (that card's exclusion law) fires from SOME K.
+Applied directly to the residual's fixed enemy orbit (distinctness from
+[[wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 1;
+the enemy's own running height maximum as Phi), it gives, with no
+intermediary and losslessly:
+
+> **Direct-consumption closure (tier-0 restatement).** PF-H2-minus
+> holds if and only if for every parity word w carrying the residual
+> conjunction (Div-compatible, H2, NT, (F) at word level) and every
+> admissible envelope Phi of a hypothetical realizer, there is SOME K
+> with 2^K + 2 > Phi(p_w(K)). Forward: a realizer would satisfy the
+> firing condition at every K, so exclusion at one K refutes
+> realization; realization is equivalent to the least cylinder
+> representatives (r_N) stabilizing at the realizer, so the exclusion
+> conclusion lands exactly on the datum table's sole survivor above —
+> Archimedean stabilization of (r_N) — as its negation. Backward: a
+> counterexample to PF-H2-minus is an actual orbit whose envelope
+> satisfies the firing condition at every K.
+
+The quantifier is deliberately the card's own: exclusion needs only
+SOME K. Any strengthening to "infinitely many K" (e.g. from
+unboundedness of (r_bar_N) across scales) is a separate one-line
+obligation, not carried here.
+
+**What the closure does NOT buy, on its face.** The transfer's cap law
+fences the kill direction: on positive-entropy words realized at
+positive exponential growth
+(the [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+witness family inhabits exactly that class), Phi(p_w(K)) >= 2^{gamma
+2^{hK}} and the exclusion NEVER fires — so no sharpening of the
+transfer mechanism itself closes the residual. The closure is a
+reformulation lens: it converts PF-H2-minus into one named gap.
+
+> **G-W1 (the single named gap).** A per-orbit entropy floor for
+> exponential-growth H2 enemies: on the R side alone, force every
+> residual enemy's envelope/complexity pair (Phi, p_w) into the firing
+> region at some K. The Z_2 side carries no obligation (the cylinder
+> bijection is exact — the demand-law lane closure); the R side is
+> where the whole residual now sits.
+
+**Positionality contact (pre-registered for this card's grading).**
+The requirement list above ("What any proof must do", item 2) demands
+retention of absolute positions of the bounded-depth pd cells; the
+transfer's p_w(K) forgets absolute positions, while the closure's
+concluded object — stabilization of (r_bar_N) — is positional. Any
+argument attacking G-W1 through the transfer must therefore consume
+positions elsewhere in its mechanism, and an audit of such an argument
+checks that consumption first.
+
+**Scope parameter, read off the card.** The firing condition carries no
+band-locking and no schedule hypothesis — the band conventions on the
+transfer card bind only its applications — so the closure covers
+general valuation-forced schedules, not just band-locked ones.

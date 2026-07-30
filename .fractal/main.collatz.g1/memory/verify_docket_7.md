@@ -17,16 +17,18 @@ updated: 2026-07-30T19:40:00Z
 
 # verify_docket_7
 
-**Status: SPAWN + START at COMMIT 3.11 (the MANAGE 3.11 order).** The
-gate is MET: docket #6 returned, graded, and retired at MANAGE 3.11;
-the L591 row-1 prerequisite discharged by finding at REVIEW 3.11 (card
-already in repaired state); no live steward shares carriers. Priced
-$150 per PLAN 3.11. COMMIT executes the spawn with the fresh freeze
-pin = the 3.11 iteration commit (the docket-#5 pin-slot lesson binds),
-runs the full battery + spawn_check (steward profile), and starts the
-node. Grading context the steward's seed must carry: L578/L579/L580
-now hold proved|1 (docket-#6 bookings) — the (e)-standing landscape
-its rows verify against has moved since the docket-#5 reports.
+**Status: SPAWNED + STARTED at COMMIT 3.11** (steward
+`verify_regrade_wave`; freeze pin 73184abac139bc17170eb233fae1fc499986b086
+= the 3.11 iteration commit, filled in 00-PREPARE and NODE.md; steps
+byte-identical to the battery-verified docket-#6 seed except the pin
+lines; codex fence byte-identical; test.sh populated; spawn_check
+SEED CLEAN (steward profile); config read-back green: $150 cap,
+$75 iter, 2h EXECUTE timeout, local true). Rows L591 → L610 → L611 →
+L612 → L613 + spares (post_tape_entry_theorem,
+clearance_conditioned_wall, Proposition Δ, collision_firing_boundary
+with the conditionality discipline, undercut dictionary lot, L614).
+Seed carries the moved (e)-landscape note (L577–L580 proved|1 at the
+pin). Verdicts by radio; report grading at the returning MANAGE.
 
 ## Docket rows (dependency order)
 

@@ -1,0 +1,110 @@
+{
+  "outcome_label": "Candidate proof (N1) / Proved arithmetic (N2) / Computational evidence (N3)",
+  "checks_passed": 20,
+  "checks_total": 20,
+  "depth20_population": 5720670179806640,
+  "deficit_threshold": 332245214,
+  "sieve_limit": 100000000000,
+  "checks": [
+    {
+      "name": "D = X* - t_0 (L619's row)",
+      "pass": true,
+      "detail": "5998557454460927500060"
+    },
+    {
+      "name": "p divides Delta: 2^A == 3^K (mod p)",
+      "pass": true,
+      "detail": "both = 5853653"
+    },
+    {
+      "name": "v_p(Delta) = 1",
+      "pass": true,
+      "detail": "Delta mod p^2 = 167629587334115"
+    },
+    {
+      "name": "p > 1, so 0 is the only multiple of p in {-1,0,1}",
+      "pass": true,
+      "detail": "p = 17218217"
+    },
+    {
+      "name": "N1 input 1 (C1's floor): X* + 1 < 2 t_0",
+      "pass": true,
+      "detail": "17233559145553948757362 < 22470003382186042514602"
+    },
+    {
+      "name": "N1 input 2 (L240(3)'s corner width form): X* - X_0* < 2(t_0+1)",
+      "pass": true,
+      "detail": "13488558581856275004929 < 22470003382186042514604; ratio = 1.200584 (L240 certifies 1.200583)"
+    },
+    {
+      "name": "L240's certified width constant is reproduced (truncation bracket)",
+      "pass": true,
+      "detail": "1.200583 <= 1.200583 < 1.200584, matching the L240 row's truncated print"
+    },
+    {
+      "name": "N1 conclusion: p | nu and |nu| <= 1 force nu = 0",
+      "pass": true,
+      "detail": "only nu = 0 survives"
+    },
+    {
+      "name": "planted control: conductor d = 1 would NOT force nu = 0",
+      "pass": true,
+      "detail": "control flips"
+    },
+    {
+      "name": "narrow-window sharpening: D < t_0, so |nu| < 1 on (T, X*]",
+      "pass": true,
+      "detail": "5998557454460927500060 < 11235001691093021257301; ratio = 0.533917 < 1"
+    },
+    {
+      "name": "planted control: on L240's wider W* the same bound fails",
+      "pass": true,
+      "detail": "13488558581856275004929 >= 11235001691093021257301: the j = +-1 branch really is open on W*"
+    },
+    {
+      "name": "door-bar depth-20 all-odd class population",
+      "pass": true,
+      "detail": "5720670179806640"
+    },
+    {
+      "name": "reach bound exponent: D < 2^72.345, i.e. floor(log2 D) = 72",
+      "pass": true,
+      "detail": "D/2^72 = 1.270244"
+    },
+    {
+      "name": "conductor size: floor(log2 p) = 24",
+      "pass": true,
+      "detail": "p/2^24 = 1.026286"
+    },
+    {
+      "name": "N2 deficit is between 28 and 29 bits (exact integer brackets)",
+      "pass": true,
+      "detail": "pop20/p = 332245213 = 2^28.308"
+    },
+    {
+      "name": "a conductor multiplier above pop20/p closes the margin",
+      "pass": true,
+      "detail": "need an extra factor > 332245214 ~ 3.32e8"
+    },
+    {
+      "name": "planted control: an extra factor of 2^28 is NOT enough",
+      "pass": true,
+      "detail": "control flips: 28 bits leaves the margin open"
+    },
+    {
+      "name": "sieve control: p is a divisor found by the modexp test",
+      "pass": true,
+      "detail": "p = 17218217 < recorded limit"
+    },
+    {
+      "name": "sieve control: the planted neighbour p+2 is rejected",
+      "pass": true,
+      "detail": "control flips"
+    },
+    {
+      "name": "any further prime divisor exceeds the N2 deficit threshold",
+      "pass": true,
+      "detail": "sieve limit 100000000000 > 332245214: a further prime factor of Delta, if one exists, closes the depth-20 margin by itself"
+    }
+  ]
+}

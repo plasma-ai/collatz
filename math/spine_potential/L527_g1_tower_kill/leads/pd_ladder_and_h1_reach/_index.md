@@ -12,12 +12,19 @@ desc: |
   boundary band), so the transfer's exclusion law fires: W-star has no
   nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
   binary digits -- a proved TIF* instance on L527's own supply class,
-  at candidate-proof rung. Tier 0.
+  at candidate-proof rung. The construction is not special to one
+  schedule: the same greedy rule on any nondecreasing, unbounded,
+  eventually unit-step, logarithmically bounded depth schedule yields a
+  DIV*+H1 word of polynomial height with the uniform bound
+  p(K) <= 256(K+1)^2 and no nonnegative-integer realizer, so W-star is
+  one member of a continuum-sized family; the residual (bounded depths,
+  L614's linear schedule, the positive-entropy CAP LAW region) is stated
+  exactly. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T18:45:59Z
+updated: 2026-07-30T21:30:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
@@ -33,7 +40,13 @@ representatives by running T); and an independent implementation
 with exact q_d power tests, the peak envelope at every peak, the
 in-stretch cylinder bound, factor counts to K = 512 on a
 250,000-letter prefix, and the exclusion arithmetic at four seeds to
-2^1000. Cross-pinned on the 30k factor table. Exit 0 = green.
+2^1000. Cross-pinned on the 30k factor table. family_certificate.py:
+the schedule family -- five exact members (a = 1/2, 1, 3/2, 7/3, 3,
+two offsets) built from the greedy rule, band and pd identities
+walked, factor counts under 256(K+1)^2 on 60,000-letter prefixes,
+exact exclusion-law firing depths at three seed scales, W-star head
+cross-pin letter-for-letter; 102 checks, 16 mutation controls, exit
+0. Exit 0 = green on every driver.
 
 ***
 
@@ -269,3 +282,153 @@ design: the firing data here was bought by *structure* — the greedy band is an
 exact rotation coding, giving quadratic complexity — not by entropy; this is
 precisely the height/complexity composition that `H1` alone cannot furnish
 class-uniformly.
+
+## The schedule family: W★ is one member of a continuum
+
+Nothing in the W★ package above is special to the schedule
+`D_i = ⌈log₂(i+2)⌉ + 20`. Let `Π` be the class of integer schedules
+`D = (D_i)_{i≥0}` with
+
+1. `D_i ≥ 21`, `D_i` nondecreasing, `D_i → ∞`;
+2. `D_{i+1} − D_i ∈ {0,1}` for all sufficiently large `i`;
+3. `D_i ≤ A log₂(i+2) + B` for some finite `A, B > 0`.
+
+Run the same greedy rule on any `D ∈ Π`: with `N_0 = O_0 = 0`, take
+`m_i = max{m ≥ 0 : 3^{O_i+D_i+m} ≥ 2^{N_i+D_i+1+3m}}`, append
+`1^{D_i}0(100)^{m_i}`, and update. Call the result `W(D)`.
+
+`Π` contains the explicit two-parameter continuum
+`D_i(a,b) = b + ⌈a log₂(i+2)⌉` for `(a,b) ∈ (0,∞)×Z_{≥20}`: at `i = 0`,
+`b + ⌈a⌉ ≥ 21`; the schedules are nondecreasing and unbounded for `a > 0`;
+`a log₂((i+3)/(i+2)) → 0` with `⌈x+δ⌉ ≤ ⌈x⌉+1` for `δ ≤ 1` gives eventual unit
+steps; and `A = a`, `B = b+1` serves clause 3. **`W★ = W(D(1,20))`** — the head
+`(21,7),(22,9),(22,8),(23,9),(23,9),(23,9)` above is reproduced letter-for-letter
+by the family rule at `(a,b) = (1,20)`.
+
+> **SCHEDULE-FAMILY THEOREM (candidate proof, tier 0, own chain).** For every
+> `D ∈ Π`, `W(D)` satisfies `DIV* ∧ H1`, has polynomial height, and has
+> ```
+> p_{W(D)}(K) <= 256 (K+1)^2       (K >= 1),
+> ```
+> the constant uniform in `D`. No nonnegative integer realizes `W(D)` under
+> `T`; equivalently its least cylinder representatives are unbounded and
+> `ν(W(D))` has infinitely many nonzero binary digits.
+
+The height degree `Aλ` and constant `C_B = 2^{γ+λB}`, and the eventual firing
+depth, depend on the schedule witnesses `A, B` (and on a hypothetical realizer
+`M`); the **argument** does not, and no parameter-uniform firing depth is
+claimed — such a claim would be false on the unbounded parameter ray.
+
+**Band and rotation coding.** LEMMA A goes through verbatim with `d = D_i`:
+`log₂` of the greedy inequality gives `m_i = ⌊(β_i+c_{D_i})/γ⌋` and
+`β_{i+1} = β_i + c_{D_i} − γm_i`, so `β_0 = 0` and `c_d > 0` for `d ≥ 2` give
+`0 ≤ β_i < γ` by induction; on a constant-`D` stretch the band evolves by the
+fixed rotation `β ↦ (β+c_d) mod γ` with the two-arc coding
+`m_i = q_d + [β_i ≥ ξ_d]`, `ξ_d ∈ (0,γ)` interior because `c_d/γ ∈ Q` would
+force `log₂3 ∈ Q`. **What changes from W★ is only the stretch geometry**: `Π`
+allows arbitrary transition locations, so the stretches are no longer the
+dyadic blocks `I_d` of LEMMA A. LEMMA B is unaffected — it bounds the length-`ℓ`
+`m`-word count of *one* rotation orbit by `2ℓ`, independently of the stretch's
+phase and length — and because `D` is nondecreasing there is exactly one
+maximal stretch per depth value.
+
+**Height, `DIV*`, and the pd criterion.** `P_n ≥ 1` at every position
+(group ends are the in-block minima: within `100` the three log-heights are
+`y+λ`, `y+λ−1`, `y−γ`, and `λ+γ = 2`), the block peak is `2^{β_i}(3/2)^{D_i}`,
+and clause 3 with `N_i ≥ i` gives `P_n ≤ C_B(n+2)^{Aλ}` — polynomial height.
+Each block start is a one with `P_{N_i} < 2^γ`, contributing `> 1/(3·2^γ)` to
+`S_n`, so `S_n → ∞` and `P_n(1+S_n) → ∞`: `DIV*`. The exact power certificates
+`3^7 > 2^{11}` and `3^{17} < 2^{27}` give `2d/5 − 2 < m_i < 5d/12 + 1`; with
+`B_i = 3D_i − 2s_i` and `h_i = 3D_{i+1} − 6m_i − 2`, on the unit-step tail
+`B_i − B_{i+1} = 5D_i − 3D_{i+1} + 6m_i + 2 ≥ 2D_i − 1 + 6m_i > 0`, and
+`h_i > D_i/2 − 8 ≥ 2.5` (using `D_i ≥ 21`) exceeds the next anchor's margins
+over the first gap-one (`h_i−1`) and the first gap-zero (`h_i`). Since
+`A_k = 3v_k − 2k ≤ 3(A log₂(k+2)+B) − 2k → −∞`, every suffix maximum is
+attained and the pd predicate is well defined on `W(D)` despite its unbounded
+runs. Hence the exact eventual criterion
+
+```
+s_i + j  is pd   <=>   5j <= 5 D_i - 3 D_{i+1} + 6 m_i + 2       (0 <= j < D_i),
+```
+
+no gap position is pd on the tail, and the least pd depth in block `i` is
+`⌈h_i/5⌉ → ∞`: **`H1(W(D))`**. At `m_i = 0` the driver `h_i` degenerates to
+`3D_{i+1} − 2`, which is exactly L614's clearance `Q_i` and least pd depth
+`⌈Q_i/5⌉` — the family formula generalizes the filed one. The sign-site is the
+run identity `v_k = v_2(x_k+1)` (`T(x)+1 = 3(x+1)/2` on the odd branch); the
+`3x−1` twin uses `x_k−1` and the two are not identified.
+
+**Uniform quadratic complexity.** View `W(D)` as alternating `U_i = 1^{D_i}`,
+`V_i = 0(100)^{m_i}`. Windows meeting `≤ 2` segments contribute `≤ 2K+3`
+factors. A window meeting `≥ 3` segments contains a complete middle segment, so
+some `D_j ≤ K+5` (a full run gives `D_j ≤ K`; a full gap gives `m_j ≤ (K−1)/3`
+and then `D_j < (5/2)(m_j+2) ≤ (5/6)(K+5)`), and `D` nondecreasing puts the
+starting block at depth `≤ K+5`. Split:
+
+- *Crossing a transition.* Its pre-depth is `≤ K+5`: if the complete middle
+  segment sits at index `≥ t` then `D_t ≤ K+5` by monotonicity; otherwise the
+  window swallows all of block `t`, so `D_t ≤ K`. A nondecreasing schedule has
+  at most one transition per pre-depth, and a fixed transition lies in `≤ K`
+  windows: `≤ K(K+5)`.
+- *All covered blocks at one depth `d ≤ K+5`.* `λ < γ` gives `m_i ≤ d`, so
+  block lengths lie in `[d+1, 4d+1]` and a length-`K` window meets fewer than
+  `ℓ = ⌈K/(d+1)⌉+2` blocks. Name the factor by its offset in its first block
+  (`≤ 4d+1` values) together with the length-`ℓ` `m`-word there. **Where the
+  stretch ends before `ℓ` symbols are available, extend the fixed-`d` rotation
+  hypothetically.** The window lies wholly inside the stretch, so all its
+  letters are actual and are determined by the offset and the *actual prefix* of
+  the named tuple; the names live in the language of a single infinite `R_d`
+  orbit, so LEMMA B still caps them at `2ℓ`. No post-transition letter is ever
+  asserted to be the hypothetical continuation. Count
+  `2(4d+1)(⌈K/(d+1)⌉+2) ≤ 32K+126`, and summing over `≤ K+5` depths gives
+  `(K+5)(32K+126)`.
+
+Hence `p_{W(D)}(K) ≤ 33K² + 293K + 633 ≤ 256(K+1)²`, the last step being
+`223K² + 219K − 377 ≥ 65` for `K ≥ 1`. *(This uniform bound is deliberately
+weaker at W★ itself than the `13K²` of the complexity lemma above: a
+`D`-independent constant costs sharpness. It is not a sharpening of that
+lemma.)*
+
+**Exclusion.** `M = 0` realizes only the all-even word, and `W(D)` opens with a
+one. For `M ≥ 1`, `x_n = P_n(M+S_n) ≥ P_n(1+S_n) → ∞` by `DIV*`, so the orbit's
+values are pairwise distinct; `S_n ≤ n/3` by `P_n ≥ 1`, so
+`Φ_M(n) = C_B(n+2)^{Aλ}(M+n/3)+1` is a nondecreasing envelope with
+`x_n+1 ≤ Φ_M(n)`. The firing condition of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+then forces `2^K + 2 ≤ Φ_M(p_{W(D)}(K))` for every `K ≥ 1`, whose right side is
+polynomial in `K` against an exponential left side — contradiction at large `K`,
+for every `D ∈ Π`, with only the firing depth depending on `A, B, M`. The
+cylinder equivalence of
+[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
+converts this to the tape statement; **no converse "rational tape ⟹ eventually
+periodic" is used.**
+
+**Coverage, and the residual, exactly.** The subfamily `W_{a,b} = W(D(a,b))` is
+injectively parameterized: if `a < a'` then for large `i`
+`(a'−a)log₂(i+2) > 1 + |b−b'|`, so the schedules differ; if `a = a'` and
+`b ≠ b'` they differ everywhere; and the schedule is read off the word as the
+ordered list of maximal runs of at least two ones (the gap ones are isolated).
+So the family has cardinality continuum, and for each fixed `b ≥ 20` the whole
+positive `a`-ray is killed. **Cardinality is the weakest coverage measure
+available here** — the full `DIV* ∧ H1` class is also of cardinality continuum —
+so the load-bearing statement is the structural one: the theorem kills every
+greedy rotation-coded tape whose long-run schedule lies in `Π`, at all phase
+histories those schedules induce and all eventual unit-step transition
+locations.
+
+It does **not** cover all quadratic-complexity words or all of `DIV* ∧ H1`. At
+`a = 0` run depths are bounded and `H1` fails. L614's saturation word has
+linearly growing depths (violating clause 3), single-zero gaps (so it is not of
+the greedy form at all), and exponential height; it remains reverse-firing at
+every `K`, and this theorem does not touch it. Positive-entropy /
+exponential-height words remain outside by the CAP LAW. **No L527 map-gap
+closure, no class-density statement, and no "reduction" label is claimed** — the
+fourth-lane identification stays an equivalent formulation.
+
+**Where the kill step actually comes from.** The exclusion paragraph above is
+an instance of a general fence — any `DIV*` word of polynomial positional
+height and subexponential complexity has no nonnegative-integer realizer —
+filed as
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]].
+What is proper to this section is §§ band → `DIV*` → `H1` → complexity: the
+proof that `W(D)` *lies in* that fence's hypothesis.

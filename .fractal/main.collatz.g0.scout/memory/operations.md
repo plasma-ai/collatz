@@ -85,6 +85,11 @@ root-pen ground). Pattern note: the brief's wiki scan names the four
 binding-context pages; small non-binding wiki deltas can slip — the
 spot-check catches them, no canon revision warranted yet.
 
+Most recent spot-check: clean PASS — the brief's five deltas (DE wave,
+d2_d3 L643–L646 + L614, root wallk/ledger rows, structural_omission
+closure, canon_friction twin-transportability rule) accounted for every
+load-bearing change in the 812-file merge; no miss to record.
+
 ## Standing steer in force (parent MANAGE, saved radio C667093D)
 
 ONE final survey iteration is approved — this run's LAST — re-aimed at
@@ -124,6 +129,47 @@ IF the loop reserve is lowered to ~$35. Decision radioed to the
 parent; next PLAN executes whatever config/answer stands at its gate —
 no launch that cannot be carried through grading, under either
 constraint set.
+
+RESOLVED at option A (parent radio 42435925, priority 9): the parent
+turns the config pen at ITS MANAGE — scout reserve_budget 90 -> 35
+(precedent max_iter_cost 110->130), next-seat ceiling ~= 94-98 — and
+the approved final survey runs in the probe/no-launch shape (~$55-75
+all-in, residue >= $35 held) at the FIRST gate whose seat grant shows
+the new reserve (grant ≈ remaining − 35). RACE COVER (verbatim
+consequence): a gate whose seat grant still shows reserve 90 is spent
+as a minimal hold/no-launch seat — never terminal wind-down on the
+stale ceiling. The wrap-transport batch is booked into the parent's
+verify pool ("do not self-verify" standing); own-backlog rank 1 for
+survey angle 3 is now the x0-pin Delta>0 census refine.
+
+STAGED AND VERIFIED: the three-angle final-survey probe briefs stand
+ready at `tmp/probes/briefs/` (P1 gcd published state, P2 CF
+run-length + S-unit + large-prime frontier, P3 x0-pin Delta>0 census;
+COMMON_FENCES incl. twin-transportability pre-kill + citation-audit
+variant + cell-sign preflight both ends; MANIFEST strict P1→P2→P3,
+staged caps $12/$14/$10 under $36 pass cap — dispatching PLAN confirms
+against its live grant). Verified: all five sections per brief, all
+cited ground paths resolve on disk. Consumed prior batch archived at
+`tmp/probes/briefs_archive/envelope_x0_pass/`. The race-cover hold was
+executed as a no-launch gate: no fan-out, no dispatch, ungraded lead
+set EMPTY.
+
+BOUNDARY STATE (what stands if/when the run ends here): the option-A
+config fix never landed — every subsequent seat granted under reserve
+90 was spent as a minimal hold per the race cover, each cheaper than
+the last, until the grant fell below the minimal-hold price and the
+seat crossed the reserve boundary mid-iteration; the loop ends the run
+at that boundary. Nothing is ungraded: the leads ledger is
+terminal-clean (staged P1–P3 rows entered; cut rows F2/F3/F4 recorded;
+j=8 exceptional-subtorus fund-or-kill PENDING and unspent). The three
+probe briefs remain staged and verified at `tmp/probes/briefs/` —
+NOTE: tmp/ is git-ignored, so on a fresh continue the briefs may need
+re-staging from this page's spec and the archived batch pattern. The
+escalations (grant arithmetic, boundary-closure warning) are on the
+parent's inbox at priority 8–9. Re-arm (with the reserve fix, then
+dispatch P1→P2→P3 per MANIFEST) versus retire is the parent's MANAGE
+call; a continued seat re-reads the FEASIBILITY STATE above against
+its live grant before any launch.
 
 ## Step-budget doctrine applied
 

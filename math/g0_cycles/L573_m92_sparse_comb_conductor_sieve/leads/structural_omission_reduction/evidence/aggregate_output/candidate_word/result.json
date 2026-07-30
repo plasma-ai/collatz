@@ -1,0 +1,120 @@
+{
+  "outcome_label": "Computational evidence",
+  "result": "graded obstruction: the currently certified word-grade filters admit a shallow candidate-legal family surjecting onto Z/p",
+  "scope": "not a counterexample to structural omission for actual integer corner-window orbit candidates",
+  "control": "none",
+  "checks_passed": 22,
+  "checks_total": 22,
+  "checks": [
+    {
+      "name": "p is prime",
+      "pass": true,
+      "detail": "17218217"
+    },
+    {
+      "name": "p-1 factorization",
+      "pass": true,
+      "detail": "17218216=2^3*53*40609"
+    },
+    {
+      "name": "corner conductor divisibility",
+      "pass": true,
+      "detail": "tested modulus 17218217"
+    },
+    {
+      "name": "v_p(Delta)=1",
+      "pass": true,
+      "detail": "Delta mod p^2=167629587334115"
+    },
+    {
+      "name": "2/3 has order p-1",
+      "pass": true,
+      "detail": "11478812"
+    },
+    {
+      "name": "exact rational anchors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "crossing formula vs defining carry",
+      "pass": true,
+      "detail": "288 repeated-level fixtures"
+    },
+    {
+      "name": "corner weight, boundary shape, and word-rung 92",
+      "pass": true,
+      "detail": "a_1=1, a_K=120287136981023372016, 91 nonfinal blocks, minimum separation=86"
+    },
+    {
+      "name": "proved L575 strip",
+      "pass": true,
+      "detail": "(s1,s2)=(30,116)"
+    },
+    {
+      "name": "deep-sweep strip (computational-evidence provenance only)",
+      "pass": true,
+      "detail": "caps=(43,141)"
+    },
+    {
+      "name": "L574 filed patterns do not cover this family",
+      "pass": true,
+      "detail": "t=30 and the lowest deviation level has multiplicity four"
+    },
+    {
+      "name": "shallow all-odd bar ancestry",
+      "pass": true,
+      "detail": "every word extends the all-odd shortcut prefix of depth 20"
+    },
+    {
+      "name": "door-bar class population at depth 20",
+      "pass": true,
+      "detail": "5720670179806640"
+    },
+    {
+      "name": "every L575 gap inequality",
+      "pass": true,
+      "detail": "least scaled power margin=106"
+    },
+    {
+      "name": "strict min-rotation before closure",
+      "pass": true,
+      "detail": "least 31*s-53*d margin=718"
+    },
+    {
+      "name": "rational fixed points lie in (T+2^58,X*)",
+      "pass": true,
+      "detail": "negative exponent=-68544072957799531917, least tail margin=34"
+    },
+    {
+      "name": "all L619 prefix budgets for 2<=k<=122",
+      "pass": true,
+      "detail": "least integer slack at k=2: 53987017090148347500549"
+    },
+    {
+      "name": "28 seam-shift differences are nonzero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate-legal family surjects onto Z/p",
+      "pass": true,
+      "detail": "17218217/17218217"
+    },
+    {
+      "name": "demanded residue occurs",
+      "pass": true,
+      "detail": "16 hits among 2^28 words"
+    },
+    {
+      "name": "published demanded-residue witness",
+      "pass": true,
+      "detail": "mask=0x5280d7, residue=0"
+    },
+    {
+      "name": "scope guard: no full-Delta realizability claim",
+      "pass": true,
+      "detail": "the artifact labels the witness word-grade, not an integer cycle"
+    }
+  ]
+}
