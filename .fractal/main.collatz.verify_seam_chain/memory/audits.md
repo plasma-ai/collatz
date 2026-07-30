@@ -9,7 +9,82 @@ updated: 2026-07-30T01:14:46Z
 
 # audits
 
-## 28.1
+## 28.2
+
+**Model stamp:** claude-fable-5 (Fable 5), attached AUDIT seat.
+**Timestamp:** Thu Jul 30 02:05:46 UTC 2026.
+**Central product:** `REPORT.md` (node directory) — the Lot 2 verdict-bearing
+section `# Lot 2 — even-bank ledger cap`, closing verdict `refuted-as-stated`,
+carried by the disjoint harness `harness/lot2/verify_lot2.py`.
+
+**Verdict: SURVIVED** — not refuted by this pass. Reason, concretely:
+
+- Contract check, clause by clause, passed: header block (vehicle, branch,
+  pin, six rooted frozen paths with byte-verification) present; (a)
+  whole-statement restatement carries the quantifiers and fences I
+  cross-read on the frozen bytes (half-open cut, constant-2 cap, fence word
+  with κ_j and the <31 / <45 chain, clause (f) with the bank on the
+  restrictive left, the four-way dichotomy BOTH directions, the epsilon
+  clause as infinitely-often necessary only, grammar words fenced from orbit
+  realization); (b) files a verdict on all 8 canonical modes and all 8 named
+  patterns in verify.md's order plus the four docket-specific named hunts,
+  not-applicable filed as a verdict; (c) re-derives the three weakest steps;
+  (d) exhibits the attack with printed output, exact rerun command, and
+  three live negative controls each naming its failing input; (e) reads the
+  live parent ledger at `d07c755a` — my fresh read agrees row for row
+  (L577/L578/L579/L393/L341/L535 tier 0; L29/L259/L325/L326/L330/L343/
+  L378/L379/L521 tier 1; L527/L528 open); Independence carries the four
+  isolation results as command output; the verdict word is spelled in full.
+  The REPORT.md diff is a single pure-insertion hunk after Lot 1's close —
+  Lot 1's closed section is untouched.
+- Load-bearing re-runs, fresh in `tmp/audit/`: the harness at its exact
+  stated command printed byte-identical output to `harness/lot2/output.txt`
+  (`diff` empty, exit 0); negative controls `--cut-mode include-next`
+  (FAIL telescope-window-cut A=3 g=1, exit 1) and `--stage-extra-gains 0`
+  (FAIL stage-extra-gain n=0, exit 1) fired live with the advertised lines;
+  the frozen author driver reran to `OVERALL PASS`, all eight mutations
+  fired, output BYTE_MATCH against frozen `run.log`, SHA-256
+  `a4cc554cf1c34e8f50cae8263b67ea753faa720c6bfccaaa1ca77b6d42c5e309` equal
+  to the report's citation.
+- Report-killer hunt, negative: no claimed-but-unexhibited attack — I
+  re-derived the fatal series bound by hand (gain blocks multiply 2^{-R} by
+  8/9, loss blocks by 4/3; A_n = floor(rB_n)+2 with the harness-certified
+  exact margin rα−β > 346109/186833174528 > 0 gives T_{n+1} < (8/9)T_n;
+  gain run < 8T_n, reversed loss run < 4T_{n+1}, total < 108) and confirmed
+  both defects on the frozen bytes: evidence builds the word as
+  `[(2,1)]*A + [(1,1)]*B` per stage (batched), never sums the series, yet
+  page lines 211–219 assert `R_j = Θ(log_2 j)` and `Σ2^{−R_j} = ∞`
+  unconditionally — interior peaks are Θ(j), the series converges; and
+  evidence lines 303–304 cross-pair the enclosure endpoints
+  (`net_lo = A*up_lo + B*dn_hi`, `net_hi = A*up_hi + B*dn_lo`), neither a
+  valid bound, exact missing widths 1/16 at stage 8. No tautological leg:
+  the certifying leg's requires (stage-extra-gain, frozen-stage-A,
+  fixed-stage-rule margin, cross-pair inequalities, exact 8/4/108 geometric
+  identities) each fail under a named input, two demonstrated live this
+  step.
+- The surviving-clause scoping is honest: telescope cut, factorization, cap,
+  fence-witness <31/<45, both equivalence legs, epsilon direction, and the
+  L393 cell identification survived on my re-derivation; the refutation
+  rides only the stage-doubled witness sentence, exactly as located, with
+  repair shape filed and not applied.
+
+**Fingerprint** (recorded after all writes; exact command text below):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_seam_chain/.fractal/main.collatz.verify_seam_chain/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_seam_chain/.fractal/main.collatz.verify_seam_chain/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (run with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_seam_chain/.fractal/main.collatz.verify_seam_chain`;
+the claim-bearing corpus surface is again empty — the tracked project diff
+has no lines outside the excluded node tree and memory, and every untracked
+path lives under the excluded node tree, so the token hashes empty input, as
+expected for a verify node whose product lives under its own tree).
+
+
 
 **Model stamp:** claude-fable-5 (Fable 5), attached AUDIT seat.
 **Timestamp:** Thu Jul 30 01:14:46 UTC 2026.

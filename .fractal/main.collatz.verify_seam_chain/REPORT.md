@@ -534,3 +534,714 @@ reading, H2 bridge, and initial-segment fence survived. The advertised vacuity
 obstruction and reopening item 1 did not: they silently strengthen a cofinal
 bounded-clearance inventory to a consecutive bounded-clearance tail. Frozen
 lines 126–127 also state the bank-slack inference in the wrong direction.
+
+# Lot 2 — even-bank ledger cap
+
+**Vehicle:** `main.collatz.verify_seam_chain` (fresh-context verify steward)
+
+**Branch:** `main.collatz.verify_seam_chain`
+
+**Frozen branch:** `main.collatz`
+
+**Pinned commit:** `ca13c57aa1c3b65100c36ed2eceef9ca7cc44181`
+
+The frozen mathematical artifacts read for Lot 2 were:
+
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index.md`
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/_index.md`
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/main.py`
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/run.log`
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index.md`
+- `math/g2_divergence/L393_exact_factorization/_index.md`
+
+Every item was extracted from the pinned commit with `git archive` and
+byte-compared against a fresh `git show` of the same pin. No mathematical
+artifact was read from a working-tree copy. The dependency ledger was
+separately read at verdict time from the parent branch's committed bytes with
+`git show main.collatz:math/lemmas.md`.
+
+## (a) Restatement
+
+Fix a positive shortcut-\(T\) orbit and discard the finite segment before its
+first anchor. At consecutive anchors \(r_j\), write
+
+\[
+x_{r_j}+1=2^{d_j}m_j,\qquad d_j\ge1,\quad m_j\ {\rm odd}.
+\]
+
+The \(d_j\) odd steps end at \(e_j=r_j+d_j\), where
+\[
+A_j=x_{e_j}+1=3^{d_j}m_j.
+\]
+The following even gap has length
+\(g_j=v_2(A_j-1)\ge1\), and the next anchor satisfies
+\[
+2^{d_{j+1}+g_j}m_{j+1}
+=A_j+(2^{g_j}-1).
+\]
+Define
+\[
+u_j=\frac{2^{g_j}-1}{A_j},\qquad
+P_j=\prod_{i<j}(1+u_i),
+\]
+\[
+D_j=\sum_{i<j}d_i,\qquad E_j=\sum_{i<j}g_i,\qquad
+R_j=(\log_2 3-1)D_j-E_j.
+\]
+Thus \(2^{-R_j}=2^{D_j+E_j}/3^{D_j}\) is an exact rational.
+
+The page's first claim is the half-open block telescope
+
+\[
+\prod_{h=0}^{g_j-1}
+\left(1+\frac1{x_{e_j+h}+1}\right)
+=1+u_j,
+\]
+
+with the cut ending immediately before the next anchor. Multiplying the
+resulting one-block recurrences gives the exact factorization
+
+\[
+x_{r_j}+1
+=(x_{r_0}+1)\frac{3^{D_j}}{2^{D_j+E_j}}P_j
+=(x_{r_0}+1)2^{R_j}P_j
+\]
+
+for every \(j\ge0\).
+
+Using the filed two-sided \(f\)-bracket, the page then claims
+
+\[
+\sum_{j\ge0}u_j
+\le\frac{2}{x_{r_0}+1}\sum_{j\ge1}2^{-R_j},
+\qquad
+\log_2P_\infty
+\le\frac{2}{\ln2\,(x_{r_0}+1)}
+\sum_{j\ge1}2^{-R_j}.
+\]
+
+The constant \(2\), not the sharper empirical constant \(1\), is the stated
+theorem.
+
+For the face-freeze fence word \(g_i=1\), \(d_i=2\) except
+\(d_i=1\) at block indices \(i=2^t\), let
+\(\kappa_j=\#\{t:2^t<j\}\). The page asserts
+\[
+D_j=2j-\kappa_j,\qquad E_j=j,
+\]
+\[
+R_j=(2\log_2 3-3)j-(\log_2 3-1)\kappa_j,
+\]
+and, by an exact head-and-tail computation,
+\[
+\sum_{j\ge1}2^{-R_j}<31.
+\]
+Consequently every positive orbit realizing this grammar word has a bounded
+bank, with \(\log_2P_\infty<31/\ln2<45\). The statement is explicitly
+conditional on realization; the word is not asserted to be an orbit.
+
+The page also retains the reset-toll clause-(f) transfer. For a later time
+\(k=e+\tau\), with \(x_k+1=2^aM\), odd-step count \(O\), and even-bank
+product \(P_{e,k}\),
+\[
+2^{\tau+a}M=A3^OP_{e,k}.
+\]
+Together with \(3a\le2\tau+Q_r\), it yields
+\[
+A^3\,3^{3O}P_{e,k}^3\le2^{5\tau+Q_r}M^3.
+\]
+Here the bank is on the restrictive left side. The page says that on the
+linearly runaway fence stream the bank is only \(O(1)\), so it cannot match
+companions linear in the window length.
+
+The central dichotomy claim is, on every positive orbit after the first
+anchor,
+\[
+P_\infty=\infty
+\quad\Longleftrightarrow\quad
+\sum_j2^{-R_j}=\infty
+\quad\Longleftrightarrow\quad
+\sum_j\frac1{x_{r_j}}=\infty
+\quad\Longleftrightarrow\quad
+\sum_j\frac{2^{g_j}}{A_j}=\infty.
+\]
+Both implications between the bank and the ledger series are claimed. The
+anchor reciprocal sum is further claimed equivalent, up to a factor \(3\),
+to the reciprocal sum over every odd point.
+
+On the non-tame side \(R_j\to\infty\), divergence of the ledger series
+necessarily has the epsilon form
+\[
+\forall\varepsilon>0,\quad
+R_j<(1+\varepsilon)\log_2j
+\quad\text{for infinitely many }j.
+\]
+This is an infinitely-often necessary condition, not an eventual upper bound
+and not a sufficient condition. The page explicitly denies that an
+\(O(1)\)-window or positive-density form follows.
+
+For actual orbits, the page identifies “non-tame and bank-divergent” with
+L393(a)'s `kill(FD)` cell: a divergent orbit with the odd-clock multiplier
+\(R_p\to\infty\) and divergent odd reciprocal sum. It also claims that this
+corner is satisfiable at the \((d,g)\)-grammar level, jointly with NT and H2,
+by two words over \(\{(2,1),(1,1)\}\):
+
+1. a stage-doubled word whose stage \(n\) has \(B_n=4^n\) copies of
+   \((1,1)\) and a computed number \(A_n\) of \((2,1)\) blocks, ordered in
+   the frozen evidence as all \(A_n\) gain blocks followed by all \(B_n\)
+   loss blocks; the page claims \(R_j=\Theta(\log_2j)\), exponent below
+   \(1\), and \(\sum_j2^{-R_j}=\infty\);
+2. an adaptive word with \(g_j=1\) and
+   \(d_j=2\) iff \(R_j<\tfrac12\log_2(j+2)\), claimed to remain within an
+   additive \(1\) of that target and hence to have a divergent
+   \(j^{-1/2}\) minorant.
+
+Both grammar words are expressly fenced from orbit realization. The page
+claims no proof of L527, L528, L529, either frozen-face emptiness, Collatz, or
+freshness. Every eventual statement is read after the first anchor. All page
+clauses are labeled author-recorded tier 0; explicit external tier labels are
+given only where stated.
+
+## (b) Checklist verdicts
+
+### Canonical failure modes
+
+1. **“Almost all” quietly upgraded to “all” — not applicable.** No
+   almost-everywhere or density-one premise is promoted to a universal orbit
+   statement.
+2. **Induction presupposing termination — not applicable.** The surviving
+   factorization, cap, and equivalence are direct positive-term arguments. The
+   fatal stage claim fails by finite-to-infinite extrapolation, not by an
+   induction whose step assumes orbit termination.
+3. **Probabilistic or averaging heuristics as proof — not applicable.** No
+   probability model carries a conclusion. The stage defect is deterministic
+   and exact.
+4. **Circular use of a Collatz-equivalent statement — survived.** Neither
+   implication of the bank/series equivalence assumes `kill(FD)`, FLOOR, L528,
+   or Collatz. L393 is used to name the residual cell, not to empty it.
+5. **Exceptional sets dropped from a density argument — not applicable.** No
+   density exceptional set appears.
+6. **2-adic conjugacy misuse — survived.** The two words are explicitly
+   grammar objects and are not promoted to positive-integer orbits. The
+   `kill(FD)` identification is made only for an actual orbit.
+7. **Finite verification overreach — refuted.** Frozen evidence leg (F)
+   constructs only nine finite stages, checks endpoint enclosures, never sums
+   its series, and nevertheless prints the infinite conclusion
+   `sum_j 2^(-R_j) = infinity`. Under the exact fixed rule and ordering
+   instantiated by that driver, the series is instead \(<108\); see (c) and
+   (d). Leg (H) similarly checks 20,000 steps and prints an all-\(j\)
+   conclusion; its recurrence can be repaired by a separate induction, but
+   that induction is absent from the artifact.
+8. **Relaxed or averaged dynamics substituted for the actual orbit —
+   survived as scoped.** The grammar words are only ledger-satisfiability
+   fences. The page does not use them to assert a divergent integer orbit.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment — not applicable.** No
+   axiom-system or certificate class is classified syntactically.
+2. **Uniformity over an infinite family from finitely many instances —
+   refuted.** The page and driver infer an infinite stage word, NT, a
+   logarithmic all-prefix bound, and divergence from nine stages. The driver
+   also turns a 20,000-step adaptive check into an all-step statement. The
+   former inference is not just unproved: its asserted conclusion is false for
+   the frozen stage order.
+3. **Consequence sentences are claim surfaces — refuted.** Frozen page lines
+   210–218 claim that the stage-doubled word lies in the divergent-series
+   corner. It does not. Frozen lines 145–147 also say broadly that the bank is
+   \(O(1)\) “on the runaway face”; (b)–(c) prove this only on streams with
+   linear slope excess, while the page's own surviving corner allows
+   sublogarithmic runaway with an unbounded bank. Repair that sentence to the
+   linearly-runaway fence stream.
+4. **Sequence quantifiers carry inventory bounds — refuted for the stage
+   witness, survived elsewhere.** The bank equivalence quantifies over the
+   consecutive anchor tail and finite initial shifts are harmless. The
+   epsilon clause correctly says “infinitely many,” not “eventually.” But the
+   stage word has no proved all-stage/all-prefix inventory: nine endpoints are
+   silently made uniform.
+5. **Reproducibility notes are claims — mechanically reproduced, substantively
+   refuted.** The frozen driver reran and its fresh output matched
+   `evidence/run.log` byte for byte, SHA-256
+   `a4cc554cf1c34e8f50cae8263b67ea753faa720c6bfccaaa1ca77b6d42c5e309`.
+   The repeated output is not a warrant for its false leg-(F) sentence.
+6. **Verdict words spelled in full — satisfied here.** The Lot 2 verdict is
+   written in full below.
+7. **Certified-bracket functions fail loudly — survived.** The driver's
+   binary search proves both strict power inequalities enclosing
+   \(\log_2 3\); it does not return an iteration-cap artifact as certified.
+   The defect in leg (F) is instead that the two valid one-sided brackets are
+   cross-paired when forming a stage enclosure.
+8. **A harness leg with no failing input is decoration — refuted in the
+   author leg, satisfied in the verifier leg.** Leg (F)'s mutation fires for a
+   changed density, but no check goes red when its actual batched word has a
+   convergent rather than divergent series; the divergence sentence is
+   decoration. The independent harness below names and executes failing
+   inputs for its telescope cut, fence bound, and stage premise.
+
+### Docket-specific named hunts
+
+**Telescope endpoint bookkeeping — survived.** The bank is over the half-open
+cut \(h=0,\ldots,g-1\). At \(A=9,g=3\), it is
+\[
+\frac{10}{9}\frac65\frac43=\frac{16}{9}
+=1+\frac79.
+\]
+Including \(h=g\) multiplies by the next odd anchor's factor and gives the
+wrong value; omitting \(h=0\) also fails. The independent harness checks 683
+legal \(A\)'s directly and the live `--cut-mode include-next` mutation fails
+at \(A=3,g=1\).
+
+**Both directions of the word-decided equivalence — survived.** The
+series-to-bank implication argues by contradiction from bounded \(P_j\); the
+bank-to-series implication starts from divergent \(P_j\) and uses
+\(\log(1+u)\le u\). Neither assumes the desired reciprocal or ledger
+divergence. The shifts \(u_{j-1}\leftrightarrow r_j\) are correct.
+
+**Epsilon-form direction — survived.** It is stated only as a necessary
+infinitely-often condition. Negating it for one fixed \(\varepsilon>0\)
+eventually majorizes the tail by
+\(\sum j^{-(1+\varepsilon)}\), so divergence forces the displayed condition.
+The page does not reverse this implication.
+
+**Verbatim `kill(FD)` cell — survived semantically, with the words checked.**
+The frozen L393 statement says: “no divergent orbit has `R_p -> infinity`
+with divergent reciprocal sum.” The Lot 2 page names the pair
+`(R_p -> infinity, sum 1/x_j = infinity)`. The three components agree:
+divergent orbit, multiplier tending to infinity, and divergent odd reciprocal
+sum. In Lot 2's coordinates \(2^{R_j}=3^{D_j}/2^{D_j+E_j}\) is L393's
+multiplicative multiplier at anchor odd-index \(D_j\); that multiplier rises
+inside each odd run, so anchors are its run minima. Hence anchor
+\(R_j\to\infty\) is equivalent to L393's all-odd \(R_p\to\infty\). The
+factorization then forces actual values to infinity, supplying L393's
+“divergent orbit” qualifier. This is the same cell, although “verbatim”
+describes the symbolic cell rather than a literal prose quotation.
+
+**Other named hunts.** The fence-witness computation survived an independent
+exact rational head/tail bound below \(31\), and an alternating-series lower
+bound proves \(31/\ln2<45\). The first-anchor fence and every other finite
+index shift are adequate. No eventually-always statement is inferred from the
+epsilon clause's cofinal hits. All arithmetic decisions in the independent
+carrier are integers or `Fraction`; the frozen driver's decimal strings are
+formatting only. The page's explicit tier-1 labels for L379, L325, and L326
+match the live ledger.
+
+## (c) Weakest steps re-derived
+
+### 1. The half-open cut, factorization, and cap
+
+For \(0\le h<g\),
+\[
+x_{e+h}=\frac{A-1}{2^h}.
+\]
+Therefore
+\[
+\prod_{h=0}^{g-1}\frac{x_{e+h}+2}{x_{e+h}+1}
+=\prod_{h=0}^{g-1}
+\frac{A-1+2^{h+1}}{A-1+2^h}
+=\frac{A+2^g-1}{A}=1+u.
+\]
+The numerator at \(h\) is the denominator at \(h+1\). The endpoint \(h=g\)
+is excluded because it is the next odd anchor, not an even-bank point.
+
+The honest hop then gives
+\[
+x_{r_{i+1}}+1
+=(x_{r_i}+1)\frac{3^{d_i}}{2^{d_i+g_i}}(1+u_i),
+\]
+and multiplication over \(i<j\) proves (a), with exactly \(P_j\), \(D_j\),
+and \(E_j\).
+
+Now shift the upper \(f\)-bracket by one block:
+\[
+u_{j-1}<\frac1{x_{r_j}}.
+\]
+Inverting (a) gives
+\[
+\frac1{x_{r_j}}
+=\frac{2^{-R_j}}{(x_{r_0}+1)P_j}
+\frac{x_{r_j}+1}{x_{r_j}}
+\le\frac{2\,2^{-R_j}}{x_{r_0}+1}.
+\]
+Summation proves the cap. Finally
+\(\ln P_N=\sum_{j<N}\ln(1+u_j)\le\sum_{j<N}u_j\), which proves its
+logarithmic form. No endpoint or strictness is lost.
+
+### 2. Both equivalence legs, the epsilon form, and the L393 clock
+
+Assume first that \(\sum_j2^{-R_j}=\infty\) but \(P_j\le C\). Exact
+factorization gives
+\[
+\frac1{x_{r_j}+1}
+=\frac{2^{-R_j}}{(x_{r_0}+1)P_j}
+\ge\frac{2^{-R_j}}{(x_{r_0}+1)C}.
+\]
+Thus the anchor reciprocal sum diverges. The lower bracket, shifted one block,
+is
+\[
+u_{j-1}\ge\frac1{2x_{r_j}+1}
+>\frac1{3(x_{r_j}+1)}.
+\]
+Hence \(\sum u_j=\infty\), and
+\(P_N=\prod_{j<N}(1+u_j)\ge1+\sum_{j<N}u_j\to\infty\), contradicting
+boundedness.
+
+Conversely, \(P_\infty=\infty\) and
+\(\ln(1+u)\le u\) imply \(\sum u_j=\infty\). The upper bracket gives
+divergence of the anchor reciprocal sum, while (a) and \(P_j\ge1\) give
+\[
+2^{-R_j}
+=\frac{(x_{r_0}+1)P_j}{x_{r_j}+1}
+\ge\frac{x_{r_0}+1}{x_{r_j}+1}.
+\]
+Thus the ledger series diverges. Also
+\[
+u_j\le\frac{2^{g_j}}{A_j}\le2u_j,
+\]
+so the carry-mass equivalence follows without another assumption.
+
+Within a maximal odd run, each shortcut odd step multiplies L393's
+multiplicative \(R_p\) by \(3/2\). The anchor values are therefore the run
+minima, and
+\[
+R_p\to\infty
+\quad\Longleftrightarrow\quad
+\log_2R_p\big|_{\rm anchors}=R_j\to\infty.
+\]
+The odd values in a run grow by more than \(3/2\), so
+\[
+\sum_{\rm anchors}\frac1x
+\le\sum_{\rm odd}\frac1x
+\le3\sum_{\rm anchors}\frac1x.
+\]
+This verifies the cell conversion.
+
+Finally, if some \(\varepsilon>0\) had
+\(R_j\ge(1+\varepsilon)\log_2j\) eventually, then
+\(2^{-R_j}\le j^{-(1+\varepsilon)}\) eventually, contradicting divergence.
+This proves the epsilon clause in its stated direction only.
+
+### 3. The stage-doubled word has the opposite series behavior
+
+Put
+\[
+\alpha=\log_2(9/8)=2\log_2 3-3>0,\qquad
+\beta=\log_2(4/3)=2-\log_2 3>0.
+\]
+A \((2,1)\) block raises \(R\) by \(\alpha\), whereas a \((1,1)\) block
+lowers it by \(\beta\).
+
+Frozen leg (F) fixes a \(2^{20}\)-denominator bracket and uses
+\[
+B_n=4^n,\qquad A_n=\lfloor rB_n\rfloor+2,\qquad
+r=\frac{217599}{89089}.
+\]
+The independent harness reproduces all nine printed \(A_n\)'s. A finer exact
+power comparison gives
+\[
+r\alpha-\beta>
+\frac{346109}{186833174528}>0.
+\]
+Consequently every stage's net change
+\[
+\delta_n=A_n\alpha-B_n\beta
+>\alpha+B_n\frac{346109}{186833174528}
+>\alpha.
+\]
+
+Let \(T_n=2^{-R}\) immediately before stage \(n\). In the frozen ordering, the
+\(A_n\) gain blocks occur first and multiply \(2^{-R}\) by \(8/9\) each; the
+\(B_n\) loss blocks occur second and multiply it by \(4/3\) each. Since
+\(\delta_n>\alpha\),
+\[
+T_{n+1}<\frac89T_n,\qquad T_n<\left(\frac89\right)^n.
+\]
+The contribution of the gain run is bounded by
+\[
+T_n\sum_{k\ge1}(8/9)^k=8T_n.
+\]
+Reading the loss run backward from its endpoint bounds its contribution by
+\[
+T_{n+1}\sum_{k\ge0}(3/4)^k=4T_{n+1}.
+\]
+Thus
+\[
+\sum_{\text{stage }n}2^{-R_j}<12T_n
+<12(8/9)^n,
+\]
+and the post-block series satisfies
+\[
+\sum_j2^{-R_j}<\frac{12}{1-8/9}=108.
+\]
+Adding or deleting finitely many initial terms does not change convergence.
+This directly contradicts the claimed divergence.
+
+There is also an independent enclosure error in frozen evidence lines
+303–304. If
+\[
+\mathrm{up}_{lo}\le\alpha\le\mathrm{up}_{hi},\qquad
+\mathrm{dn}_{lo}\le-\beta\le\mathrm{dn}_{hi},
+\]
+then a lower stage bound must be
+\(A\,\mathrm{up}_{lo}+B\,\mathrm{dn}_{lo}\), and an upper bound must be
+\(A\,\mathrm{up}_{hi}+B\,\mathrm{dn}_{hi}\). The driver instead cross-pairs
+`dn_hi` with the lower endpoint and `dn_lo` with the upper. At its last
+printed stage, each missing width is exactly \(1/16\).
+
+The adaptive-greedy word is not killed by this attack. Its all-step band can
+be proved separately: after the first two steps, the target increment is
+below \(1/6<\alpha\); when \(R\) is below target, the gain preserves the
+lower side of the unit band, and when \(R\) is above target,
+\(\beta<1/2\) and the target increment \(<1/2\) preserve the upper side.
+The frozen page and evidence should either supply that induction or narrow
+their machine-coverage sentence to 20,000 blocks.
+
+## (d) Strongest attack
+
+### Structurally disjoint reproduction leg
+
+The frozen author's route detects anchors by forward shortcut-orbit
+enumeration, checks the fence head at one common denominator
+\(3^{2J}\), and promotes nine stage endpoints to an infinite-series
+conclusion. The verifier's route imports none of that code. It:
+
+1. enumerates legal exit parameters \(A\) directly and telescopes their
+   half-open even cuts without simulating an orbit;
+2. bounds the fence word by a short exact-rational head and a closed geometric
+   tail;
+3. reconstructs the stage counts from exact comparisons of
+   \(3^{2A+B}\) and \(2^{3A+2B}\), then sums the ordered stage by geometric
+   series.
+
+It therefore cannot share the author's anchor-detection or
+finite-endpoint-to-infinite-series bug class.
+
+Exact rerun command, from the repository root:
+
+```sh
+.fractal/main.collatz.verify_seam_chain/tmp/venv-lot1/bin/python \
+  .fractal/main.collatz.verify_seam_chain/harness/lot2/verify_lot2.py \
+  --telescope-max-a 4095 --cut-mode exact --fence-head 128 \
+  --max-stage 8 --stage-extra-gains 1
+```
+
+Printed output:
+
+```text
+PASS telescope-cut cases=683 sample_A=9 sample_g=3 sample_product=16/9 cut=[0,g)
+PASS fence-whole-series head=128 exact_margin=1017517480971905317399381128301278117067411853151308303158421337826859702023410009633622243066888714895184148326220213885/46336150792381577588313262263220434371406283602843045997201608143345357543255478647000589718036536507270555180182966478507 proves_sum_lt_31
+PASS bank-log-bound alternating_ln2_margin=220717554253686516128846381002818344670581850132461895/13353756090997411579403749204440236542538872688049072000 proves_31_over_ln2_lt_45
+PASS frozen-stage-match n:A:B=0:4:1,1:11:4,2:41:16,3:158:64,4:627:256,5:2503:1024,6:10006:4096,7:40019:16384,8:160073:65536
+PASS fixed-stage-rule r=217599/89089 true_net_per_B_gt=346109/186833174528
+PASS interval-endpoint-attack lower_cross_gap=1/16 upper_cross_gap=1/16
+REFUTATION CERTIFIED stage-doubled frozen ordering: sum_j 2^(-R_j) < 108, not infinity
+OVERALL PASS -- page is refuted-as-stated
+```
+
+The harness and convenience output live at
+`.fractal/main.collatz.verify_seam_chain/harness/lot2/`. The following three
+failing inputs were also executed live:
+
+```text
+NEGATIVE CONTROL include_next
+COMMAND: ulimit -t 600; .fractal/main.collatz.verify_seam_chain/tmp/venv-lot1/bin/python .fractal/main.collatz.verify_seam_chain/harness/lot2/verify_lot2.py --telescope-max-a 4095 --cut-mode include-next --fence-head 128 --max-stage 8 --stage-extra-gains 1
+FAIL telescope-window-cut: A=3 g=1 mode=include-next got=2 target=4/3
+EXIT_STATUS 1
+
+NEGATIVE CONTROL coarse_fence
+COMMAND: ulimit -t 600; .fractal/main.collatz.verify_seam_chain/tmp/venv-lot1/bin/python .fractal/main.collatz.verify_seam_chain/harness/lot2/verify_lot2.py --telescope-max-a 4095 --cut-mode exact --fence-head 64 --max-stage 8 --stage-extra-gains 1
+PASS telescope-cut cases=683 sample_A=9 sample_g=3 sample_product=16/9 cut=[0,g)
+FAIL fence-whole-series-below-31: head_n=64 enclosure=123290839367379271322394750379368274002667159966004371396874296/3930061525912861057173624287137506221892737197425280369698987
+EXIT_STATUS 1
+
+NEGATIVE CONTROL remove_stage_safety
+COMMAND: ulimit -t 600; .fractal/main.collatz.verify_seam_chain/tmp/venv-lot1/bin/python .fractal/main.collatz.verify_seam_chain/harness/lot2/verify_lot2.py --telescope-max-a 4095 --cut-mode exact --fence-head 128 --max-stage 8 --stage-extra-gains 0
+PASS telescope-cut cases=683 sample_A=9 sample_g=3 sample_product=16/9 cut=[0,g)
+PASS fence-whole-series head=128 exact_margin=1017517480971905317399381128301278117067411853151308303158421337826859702023410009633622243066888714895184148326220213885/46336150792381577588313262263220434371406283602843045997201608143345357543255478647000589718036536507270555180182966478507 proves_sum_lt_31
+PASS bank-log-bound alternating_ln2_margin=220717554253686516128846381002818344670581850132461895/13353756090997411579403749204440236542538872688049072000 proves_31_over_ln2_lt_45
+FAIL stage-extra-gain: n=0 A=3 amin=3 B=1 extra_gains=0
+EXIT_STATUS 1
+```
+
+These inputs make the endpoint cut, fence certificate, and stage-decay premise
+fail respectively. No verifier leg passes independently of the boundary it
+claims to test.
+
+### Frozen author-evidence rerun and exact defect location
+
+The frozen driver was separately rerun as a check, never as the verdict's
+carrier:
+
+```sh
+ulimit -t 600
+.fractal/main.collatz.verify_seam_chain/tmp/venv-lot1/bin/python \
+  .fractal/main.collatz.verify_seam_chain/tmp/execute/frozen_28_2/math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/main.py
+```
+
+It printed all advertised counts, all eight mutation firings, and
+`OVERALL PASS`; after removing the recorded command line, the fresh output
+matched frozen `evidence/run.log` byte for byte. That reproduction does not
+survive the mathematical attack:
+
+- page lines 210–218 assert the false stage-doubled divergent-series witness;
+- evidence lines 274–322 create only nine stages, in the fatal batched order;
+- evidence lines 303–304 cross-pair the interval endpoints;
+- evidence lines 477–482 print NT and divergence without a series check.
+
+Repair shape: remove the stage-doubled witness, or define a different,
+genuinely interleaved word and prove a uniform all-prefix logarithmic upper
+bound and series divergence. Correct the enclosure endpoints in either case.
+The adaptive-greedy witness may remain only after its all-step induction is
+filed or its finite scope is stated.
+
+Under `wiki/nodes/node_authoring.md`'s evidence-tests-its-own-clauses rule,
+leg (F) is independently defective because no assertion turns red when its
+series is convergent. The approach-vetting dedupe-before-testing rule is not
+applicable: no statistical significance or orbit-ensemble claim carries this
+verdict.
+
+## (e) Dependency check
+
+The live rows were re-read immediately before filing from
+`git show main.collatz:math/lemmas.md` at parent commit
+`d07c755a4423f180552b3d97e12c9ae3c49337fa`. No named row carried a
+`standing: stale` mark. The commission expressly requires the repaired g1 rows
+to be reported at their live tier and forbids treating tier 0 alone as a page
+defect.
+
+| Row / artifact | Live standing | Lot 2 use |
+|---|---:|---|
+| L577 | proved, tier 0 | Anchor frame and honest hop. Load-bearing and explicitly labeled tier 0. |
+| L579 | proved, tier 0 | Exact bank telescope/factorization coordinate. Load-bearing and explicitly labeled tier 0. |
+| L578 | proved, tier 0 | Batch/ceiling financing context inherited through Lot 1; not needed to carry the cap or equivalence proof. |
+| L379 | proved, tier 1 | Two-sided \(f\)-bracket and hop identity. Load-bearing; the page's tier-1 label is current. |
+| L325 | proved, tier 1 | Filed odd-clock mechanism kin. The Lot 2 proof re-derives its anchor transport, so L325 is comparative rather than circular; its tier label is current. |
+| L393 | proved, tier 0 | Quoted definition and identification target for the `kill(FD)` cell. Its cell is well-defined independently of L393's unverified emptiness/reduction assertions; no stronger tier is claimed. |
+| L326 / L259 | proved, tier 1 / tier 1 | Packing/linear-corridor fence context only, not a premise of the cap, equivalence, or refutation. |
+| L330 / L343 | proved, tier 1 / tier 1 | Named inside L393(d)'s quoted reduction cone, not used to establish the cell identity. |
+| L341 / L535 | proved, tier 0 / tier 0 | Conditional parts of that quoted reduction cone. The page states the reduction's location, not a stronger tier. |
+| L378 | proved, tier 1 | Freshness disclaimer only. |
+| L29 / L521 | proved, tier 1 / tier 1 | Foundation/context rows; neither carries the stage refutation. |
+| L527 / L528 | open, no tier | Kill targets and scope fences, never assumed conclusions. |
+
+**Batch-internal dependency.** Lot 1's page is adjudicated first in this
+report, with verdict `refuted-as-stated`. Lot 2 reads only the anchor frame,
+retained clause (f), and the named even-bank reopening context. Those portions
+survived Lot 1's pass; Lot 1's fatal cofinal-to-consecutive vacuity claim is
+not used by Lot 2. Conversely, Lot 1's reopening prose quoted Lot 2 only at
+face and did not use it to carry Lot 1's fatal finding. Thus the cross-link is
+not a proof cycle, and the Lot 1 refutation narrows but does not void this
+adjudication.
+
+Every explicit tier assertion on the Lot 2 page agrees with the live ledger.
+Under the ordinary verify charter, tier-0 load-bearing premises would block a
+tier-1 promotion. This commission's special dependency discipline directs a
+mathematical page verdict while reporting those rows at tier 0; this report
+does so and asserts no tier.
+
+## Independence
+
+The 28.2 PREPARE check ran before any Lot 2 work. EXECUTE independently reran
+the blind battery and preserved its exact commands and output at
+`.fractal/main.collatz.verify_seam_chain/tmp/execute/isolation_output.txt`.
+
+**Committed-clean / no merge.**
+
+PREPARE printed a clean tree before writing its own isolation note and plan:
+
+```text
+$ git status
+nothing to commit, working tree clean
+$ git log --merges main.collatz..HEAD
+[no lines]
+```
+
+The later EXECUTE recheck printed only those two in-iteration node files:
+
+```text
+$ git status --short --branch
+## main.collatz.verify_seam_chain
+ M .fractal/main.collatz.verify_seam_chain/memory/isolation.md
+?? .fractal/main.collatz.verify_seam_chain/plans/2026-07-30T01:22:31.548Z-28.2-lot2_even_bank_ledger_cap_adjudication.md
+$ git rev-parse --git-path MERGE_HEAD
+MERGE_HEAD_PRESENT no
+$ git log --merges --oneline main.collatz..HEAD
+NO_BRANCH_MERGE_COMMITS
+```
+
+No corpus artifact is modified.
+
+**Invariant merge-base.**
+
+```text
+$ git merge-base HEAD main.collatz
+ca13c57aa1c3b65100c36ed2eceef9ca7cc44181
+$ git log --oneline main.collatz..HEAD
+98ea4622 main.collatz.verify_seam_chain: iteration 28.1 (lot 1 adjudicated refuted-as-stated: report, disjoint harness, audit trail)
+```
+
+The hash is identical to the first-iteration baseline. Parent movement after
+the freeze did not enter this branch; the only branch-only commit is this
+verifier's Lot 1 filing.
+
+**Resolving pin.**
+
+```text
+$ git cat-file -e ca13c57aa1c3b65100c36ed2eceef9ca7cc44181^{commit}
+PIN_RESOLVES yes
+```
+
+**Pinned-byte extraction.**
+
+The operative extraction command was:
+
+```sh
+git archive ca13c57aa1c3b65100c36ed2eceef9ca7cc44181 \
+  math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap \
+  math/spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index.md \
+  math/g2_divergence/L393_exact_factorization/_index.md \
+  | tar -x -C .fractal/main.collatz.verify_seam_chain/tmp/execute/frozen_28_2
+```
+
+The byte check printed:
+
+```text
+MATCH math/g2_divergence/L393_exact_factorization/_index.md
+MATCH math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index.md
+MATCH math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/_index.md
+MATCH math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/main.py
+MATCH math/spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/run.log
+MATCH math/spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index.md
+```
+
+The Lot 2 page SHA-256 is
+`c9eda170331407b85f66e568e87672ee57fa5f12c3aea1de4b828a9f4b56cb70`;
+the evidence driver SHA-256 is
+`a0918e7c4b87bfadb8ef05c4dd1eda371ae47d70f895170153cf04cfad7c51be`.
+
+**Subscriptions and inbox seal.**
+
+```text
+$ fractal radio subs
+sub_id,node,target,channel,created_at
+$ fractal radio messages --json
+0 unread (0 total; --all shows everything)
+[]
+```
+
+The two auto-wired subscriptions found at the first PREPARE were removed
+before any message body was read. They remained absent for Lot 2. No inbox
+message, KILL/STOP, or docket expectation arrived, and no subscription was
+added before either verdict.
+
+**Lot 2 verdict: refuted-as-stated.**
+
+The half-open telescope, exact factorization, cap, fence-witness bound,
+retained clause (f), both directions of the bank equivalence, epsilon
+direction, initial-segment fence, and L393 cell identification survived. The
+page nevertheless falls as stated: its stage-doubled word has a convergent
+ledger series under the exact rule and ordering instantiated by its frozen
+evidence, contrary to page lines 210–218 and evidence leg (F). The driver also
+cross-pairs its interval endpoints and promotes finite checks to infinite
+claims. The precise repair is to remove that witness or replace it with a
+defined interleaving plus an all-prefix proof, and to correct the endpoint
+pairing.
