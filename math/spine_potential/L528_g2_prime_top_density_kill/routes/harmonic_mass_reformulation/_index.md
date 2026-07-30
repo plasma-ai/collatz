@@ -36,6 +36,40 @@ propagates (exit 0 = green).
 **Status: open route (tier 0 throughout; a map — it asserts navigation,
 never standing).**
 
+## Standing after the relocation (owner grading, the G2′ front)
+
+Graded at the shell owner's pen against the live ledger; the route
+stays filed as an import-lane program, ranked below the map of record.
+
+1. **Link 1 carries a wording defect.** As written ("on every
+   divergent orbit the selected odd tail points are pairwise distinct
+   with divergent reciprocal sum") it contradicts
+   [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1: the
+   reciprocal sum over odd points CONVERGES on every divergent orbit).
+   What L325(e) actually supplies is its CONTRAPOSITIVE with the
+   cofinally-tame antecedent: a divergent orbit **with infinitely many
+   W-tame times** has divergent reciprocal sum. The link is correct
+   only FaceDIV-scoped (the face's own CT conjunct discharges the
+   antecedent) and must carry it. Flagged to the filing front over the
+   radio; the corrected sentence is the quoted one.
+2. **The destination is already held.** The route's target — FaceDIV
+   empty for every window — is HELD BY CITATION on the map of record
+   (L683 + L325(e), the entry-3 closure of
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]):
+   post-L683 the corrected link-1 class is EMPTY, the bridge is
+   vacuously true on it, and MASS-TaoCC is no longer needed for
+   FaceDIV. The composed navigation of this route is therefore
+   SUPERSEDED by the relocation for L528 purposes.
+3. **What survives.** MASS-TaoCC itself (link 4) remains a coherent,
+   deliberately unwindowed counting target with stand-alone interest —
+   an unconditional exceptional-set theorem one named exponent beyond
+   Tao 2019's log-density zero — and, if landed, an independent
+   SECOND emptying of FaceDIV (insurance-class corroboration; the
+   h2_cap_div reopening scenario is the one consumer that would make
+   it load-bearing again). It currently serves no charted gap on the
+   shell's live maps, and no seat should price it as L528 progress
+   while the relocation stands.
+
 ## The reformulation
 
 For `B >= 1` let `S_B = {n : inf_t T^t(n) >= B}` — the set of integers

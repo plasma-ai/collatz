@@ -160,12 +160,22 @@ that datum or it is wall-blind.
    failure of NT, or (iii) non-divergence -- and the instrument-shape
    theorem on the residual lead proves out (i) is the dyadic-occupancy
    obligation restated (any instrument dominated by the FLOOR series is a
-   notation for the occupancy bound), so the rank sits on (ii) and (iii).
-   No finite-precision/residue-local instrument closes this face (the
-   finite-word fence, L582's brick); H2 is spent at the mantissa layer at
+   notation for the occupancy bound), so the rank sits on (iii) FIRST and
+   (ii) second: out (ii)'s instrument space is narrowed by theorem to one
+   datum (the residual lead's mantissa-clock collapse — bounded-depth
+   mantissa bounds and absolute-value bounds are the clock in disguise;
+   the sole survivor is the Archimedean stabilization of the least
+   cylinder representatives, consumed through an orbit-level law), and
+   its program rides the
+   [[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge]]
+   door with the bar fixed. No finite-precision/residue-local instrument
+   closes this face (the finite-word fence, L582's brick; local residues
+   are word data by L265 RL1); H2 is spent at the mantissa layer at
    unbounded precision (value growth, mass, size); the counting/word-level
    route is closed against the full post-FLOOR hypothesis set by explicit
-   witness (the post_floor_counting_fence lead on this ladder).
+   witness (the post_floor_counting_fence lead on this ladder), and
+   word-level consecutive-repetition arithmetic is fence-crossed (the
+   law-affordable member on repetition_length_rigidity).
 
 **Shorten-question.** Standing answer, post-FLOOR: **YES -- the chain
 shortens from four links to three.** The corpus now supplies exactly the

@@ -9,12 +9,16 @@ desc: |
   positive-density upgrade is dead in advance. The fence is a
   positive-entropy family; the barrier behind it is the Terras
   bijection — the post-FLOOR laws are word properties, PF-H2-minus
-  a property of the bijection.
+  a property of the bijection. Local residues are word data (L265
+  RL1), the depth-1 mantissa cocycle's accumulated correction is
+  subsumed by the FLOOR ledger, and the witness set is restricted
+  by the repetition law (survivors keep full entropy rate at a
+  ~0.55% fraction; an explicit infinite survivor exists).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:30:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T15:29:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence
@@ -25,8 +29,11 @@ updated: 2026-07-30T11:48:33Z
 (1,1)+m*(2,1) schedule) with the m = 2 negative control: tame-ratio
 growth per period, shallow-pd density > 0.3, per-width tame-set
 closure strictly inside the largest horizon (widths 0-8), and the
-flat dyadic-visit maximum across a quadrupling horizon. Exact
-integers throughout; standard library only.
+flat dyadic-visit maximum across a quadrupling horizon; plus the
+cocycle-collapse leg (the depth-1 mantissa cocycle, its twin sign
+reversal on genuine twin orbits, the exact telescoping identity,
+the 1/(2P) floor, two negative controls). Exact integers
+throughout; standard library only.
 
 ***
 
@@ -52,6 +59,24 @@ conjunction is realised by a word. In particular the
 witness already has positive density. Any proof of the residual must
 consume the individual cells' exact arithmetic (one fixed integer at
 unbounded precision), which is the value side.
+
+**Scope extension: local residues are word data.** At every index,
+d_j = v_2(x_j + 1) = d iff the parity block from j is 1^d 0 iff
+x_j ≡ 2^d − 1 (mod 2^{d+1}). The first equivalence is
+[[wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1 (tier 0: a
+maximal 1-run of length r is entered at depth exactly r — the word's
+1-run profile IS the arrival-depth profile); the second is the
+definition of v_2(x+1). Cite L265; do not re-prove. Consequence: the
+fence's reach is not limited to counting and density readings of H2 —
+it extends verbatim to the conjunction "bounded-depth pd word + every
+local x+1 residue at every displayed cell + compatible exact
+finite-cylinder realizers", because the residues are functions of the
+word (the realizer arithmetic is
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](iii)–(iv),
+tier 1, already one of the barrier's three sides below). Executable
+bar: any candidate bridge to the residual using only words and the
+residues x ≡ 2^d − 1 (mod 2^{d+1}) is rejected by this page without
+further argument.
 
 ## The witness
 
@@ -101,7 +126,104 @@ The surviving instrument families: uniform bounds on cylinder least
 representatives / coset minima over ADAPTIVELY CHOSEN word data, and
 exact +1-carry sign-sensitive per-cell quantities under the weight duty
 (the currency-duties record on
-[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]).
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]])
+— MINUS the depth-1 mantissa cocycle's accumulated correction product,
+removed from the survivors by the subsumption below.
+
+## The cocycle instrument is not a new instrument
+
+The most natural member of the sign-sensitive per-cell family is
+killed by an exact identity. At a depth-1 cell write x_k + 1 = 2 m_k
+(m_k odd); enumerate consecutive depth-1 cells k_i < k_{i+1} with g_i
+zeros then a run of length s_i between them. Then, exactly:
+
+- **(a)** 2^{g_i+s_i} m_{i+1} = 3^{s_i} m_i + 3^{s_i−1}(2^{g_i} − 1);
+  the twin lane (depth v_2(x−1), x_k − 1 = 2m_k) carries the OPPOSITE
+  sign: 2^{g+s} m' = 3^s m − 3^{s−1}(2^g − 1).
+- **(b)** With A_i = 3^{s_i}/2^{g_i+s_i} and
+  b_i = 3^{s_i−1}(2^{g_i}−1)/2^{g_i+s_i} > 0 this is
+  m_{i+1} = A_i m_i + b_i, so
+  prod_{i<q} A_i = (m_q/m_0) · prod_{i<q}(1 − b_i/m_{i+1}).
+- **(c)** L325's ledger (x_{k_i} = 2m_i − 1) gives
+  A_{0,q} = (2m_q − 1)/((2m_0 − 1) P_{0,q}), so
+  prod_{i<q}(1 − b_i/m_{i+1}) = m_0(2m_q − 1)/(m_q(2m_0 − 1) P_{0,q}) —
+  the accumulated per-cell plus-carry correction is EXACTLY determined
+  by {m_0, m_q, P_{0,q}}.
+- **(d)** On a divergent positive orbit P_{0,q} ≤ P_∞ < ∞ by
+  [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1)
+  through
+  [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
+  (tier 1: sum 1/x_j < ∞ iff P_∞ < ∞, exact two-sided constants), so
+  with (2m_q−1)/m_q ≥ 1 and m_0/(2m_0−1) > 1/2:
+  prod(1 − b_i/m_{i+1}) ≥ 1/(2P_∞) for every q.
+
+**Consequence, scoped.** Any bridge whose only Archimedean input is
+the accumulated correction product cannot force tame times: by (d) the
+product cannot go to zero on the PF-H2⁻ hypothesis set, while m_q/m_0
+is unbounded there. This does NOT kill every sign-sensitive per-cell
+quantity — it kills the multiplicative accumulation of THIS one, the
+family's most natural member. Fences: the L34 ghost has no v_2(x+1)
+register and fails the exact odd-step relation at its first transition
+(2·6 = 12 ≠ 13); the twin transport is stated with the sign reversal
+proved, and L683 has no twin counterpart, so the subsumption does not
+transport to a twin kill. `evidence/cocycle_collapse.py` checks (a),
+the twin sign, (c), and the floor with exact Fractions, with a
+sign-flip mutation tooth.
+
+## The witness set under the repetition law
+
+The advertised witness set is not the surviving witness set.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
+proves 2^{L(j−1)} | x_{k+L} − x_k on a j-fold repetition of an
+L-block, hence L(j−1) ≤ log2 max(x_k, x_{k+L}) on a divergent orbit.
+Applied to this page's own positive-entropy witness sets, that law:
+
+- **kills every witness code with unbounded repetitions.** For a
+  macro-block of length 25 with per-block clock supply 3^16/2^25, the
+  exact integer condition 2^S · 3^{16j} ≥ 2^{25j} · 2^{25(j−1)}
+  (certificate 2^50 > 3^16) gives the abandonment index by seed size:
+  S = 64 → j = 4; S = 256 → j = 12; S = 1024 → j = 43;
+  S = 10^6 → j = 40585. Repetitive witnesses are provably
+  orbit-unrealizable (both horns: divergent by the crossover;
+  bounded by cycle subcriticality against supercritical rotations,
+  3^16 > 2^25).
+- **is saturated on the witnesses' own least cylinder
+  representatives** — at 40 repetitions the actual valuation
+  v_2(x_25 − x_0) = 976 against a demand of 975, a one-bit margin at
+  999-bit values, independently reproducing the saturation that page
+  records for its own enemy (≤ 3 bits at 1,562-bit values).
+- **imposes a code-dependent height floor a minimum-over-codes
+  measurement hides**: repetitive codes are forced to ≥ 25(q−1) bits
+  (0.999 bits/step, matching this page's 0.9995 calibration); the
+  minimum over codes runs at ~0.96 — a minimum-over-codes height
+  number must never be read as the family's height law.
+- **leaves survivors at essentially full entropy rate, a ~0.55%
+  sub-family** — and the surviving set is INFINITE by explicit
+  construction: the word c on
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
+  is an explicit infinite early-square survivor whose entire
+  repetition inventory the law affords at any seed ≥ 906 bits. The
+  early-square SIEVE is the reach of the early-square kill lemma, not
+  of the law: the survivor tree also contains law-dead branches
+  (every P-padded tail), so sieve-survivorship must never be read as
+  law-affordability.
+
+**The fixed-length {P,Q} sub-family, placed.** The 4.9 witness family
+(P = B_3B_4, Q = B_4B_3, B_m = 10(110)^m: fixed length 25q, fixed
+one-count 16q, depth-1 pd cells at density 9/25, exact local
+residues, clock multiplier 3^16/2^25 per macroletter) is a SUB-FAMILY
+of the recorded
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate_clearance_is_ledger_visible]]
+family (every member is a {1,2} d-word with g ≡ 1 at 1-density
+2/9 < 0.29048) — it is a cleaner witness, not a new family, and no
+separate id or page is warranted. Its (F) word-visible clauses are
+closed family-wide: the occupancy clause by measurement matching the
+clock-rate prediction (V_j ≤ 47 uniform at N = 600 across
+structurally different codes), and the forced package's ledger
+clauses by the member-independent certificate γ ≡ g ≡ 1 identically
+with ρ gaining exactly 16(L3−1) − 9 ≥ 19/53 per macroletter
+(certificate 2^84 < 3^53), so Σ2^{−ρ_j} converges geometrically —
+the same standard the (1,1)+m(2,1) witness meets above.
 
 ## Height calibration (roadmap companion, not part of the fence)
 
