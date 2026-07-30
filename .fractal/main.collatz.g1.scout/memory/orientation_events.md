@@ -16,6 +16,29 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.3 — PREPARE seat overran the step boundary: SYNC + PLAN + debt tranche + SURVEY fan-out executed inside the PREPARE session
+
+The 20.3 PREPARE session (harness 19.7) carried the whole front half of
+the iteration to completion in one turn: SYNC (inbox cleared — row
+F106BA67 and two broadcasts), PLAN (the 19.7 plan file), the 20.2 filing-debt
+tranche (four items, committed mid-iteration b840dd2d — sequenced
+before fan-out deliberately, per the 20.2 orphan lesson), and the
+SURVEY fan-out itself (run wf_d1512aaa-ca8, width 3, 3/3 delivered,
+zero errors, weave written). Motivation: the workflow skill's
+turn-holding law makes the fan-out safest inside a session already
+holding a long turn, and the debt-before-width sequencing wanted the
+same session. Consequences handled: (1) the registry's per-step cost
+rows for 19.7 mis-attribute nearly the whole iteration to PREPARE —
+tranche arithmetic must read the ITERATION total, not step shapes; (2)
+the plan file now opens with an EXECUTION RECORD directing 01-SYNC /
+02-PLAN / 03-SURVEY to their no-op/no-launch paths (03-SURVEY: DO NOT
+RELAUNCH). Canon-revision evidence for the operator: either the scout
+canon should permit this collapsed shape explicitly when a fan-out
+rides PREPARE's turn, or the seed should forbid it and the PREPARE
+step should end before the plan is posed. The 3/3 pin deviation
+(opus pinned, fable-5 served) recurred as always — standing ACCEPT
+2013429A; served models recorded in the run's agent transcripts.
+
 ## 20.2 — SURVEY fan-out killed by EXTERNAL process exit while the seat was correctly held (2nd orphan occurrence, NEW mechanism)
 
 The 20.2 width-5 fan-out (run wf_04a70c7e-923, launched 08:51:36Z, pins
