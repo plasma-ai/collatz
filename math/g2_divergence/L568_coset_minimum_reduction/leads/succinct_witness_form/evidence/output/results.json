@@ -1,0 +1,1030 @@
+{
+  "checks": [
+    {
+      "detail": "D=(5, 13, 7153)",
+      "name": "toy conductors have the declared S-unit shape",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "D=5 is an odd conductor and D_prev is invertible",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=+1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=+1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=+1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=+1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=-1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=-1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=-1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=5, sigma=-1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "all 4 offsets",
+      "name": "N2 pointwise no-walk verifier D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "period=4<D=5",
+      "name": "period bound D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "16 windows; equality implies every floor",
+      "name": "N2 exhaustive cyclic windows D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "16 offset/floor cases",
+      "name": "N2 threshold witness relation D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "t=6, bits=3, modular multiplications=5, walk steps=6",
+      "name": "square-and-multiply implementation D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "witness bits=2, conductor bits=3",
+      "name": "witness balance D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "runs=1, odd closers=1",
+      "name": "L568 run-closer census D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "accepted=2, small section states=2",
+      "name": "corrected #witness count D=5, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "D=13 is an odd conductor and D_prev is invertible",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=+1, beta=5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=13, sigma=-1, beta=5",
+      "ok": true
+    },
+    {
+      "detail": "all 12 offsets",
+      "name": "N2 pointwise no-walk verifier D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "period=12<D=13",
+      "name": "period bound D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "144 windows; equality implies every floor",
+      "name": "N2 exhaustive cyclic windows D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "60 offset/floor cases",
+      "name": "N2 threshold witness relation D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "t=22, bits=5, modular multiplications=8, walk steps=22",
+      "name": "square-and-multiply implementation D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "witness bits=4, conductor bits=4",
+      "name": "witness balance D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "runs=3, odd closers=3",
+      "name": "L568 run-closer census D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "accepted=6, small section states=6",
+      "name": "corrected #witness count D=13, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "D=7153 is an odd conductor and D_prev is invertible",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=+1, beta=12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "anchor congruence D=7153, sigma=-1, beta=12",
+      "ok": true
+    },
+    {
+      "detail": "all 1705 offsets",
+      "name": "N2 pointwise no-walk verifier D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "period=1705<D=7153",
+      "name": "period bound D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "2907025 windows; equality implies every floor",
+      "name": "N2 exhaustive cyclic windows D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "11935 offset/floor cases",
+      "name": "N2 threshold witness relation D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "t=3408, bits=12, modular multiplications=17, walk steps=3408",
+      "name": "square-and-multiply implementation D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "witness bits=11, conductor bits=13",
+      "name": "witness balance D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "runs=421, odd closers=421",
+      "name": "L568 run-closer census D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "accepted=862, small section states=862",
+      "name": "corrected #witness count D=7153, coset-min=1",
+      "ok": true
+    },
+    {
+      "detail": "all 1705 offsets",
+      "name": "N2 pointwise no-walk verifier D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "period=1705<D=7153",
+      "name": "period bound D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "2907025 windows; equality implies every floor",
+      "name": "N2 exhaustive cyclic windows D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "11935 offset/floor cases",
+      "name": "N2 threshold witness relation D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "t=3408, bits=12, modular multiplications=17, walk steps=3408",
+      "name": "square-and-multiply implementation D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "witness bits=11, conductor bits=13",
+      "name": "witness balance D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "runs=421, odd closers=421",
+      "name": "L568 run-closer census D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "accepted=843, small section states=843",
+      "name": "corrected #witness count D=7153, coset-min=11",
+      "ok": true
+    },
+    {
+      "detail": "4 toy counterexamples; first={'D': 5, 'anchor': 1, 'coset_minimum': 1, 'floor': 3, 'small_representative_count': 2, 'maximal_zero_run_count': 1}",
+      "name": "planned N3 equality is refuted rather than silently assumed",
+      "ok": true
+    },
+    {
+      "detail": "plus half-count=862, negated-coset half-count=843",
+      "name": "section predicate reads the sign split at D=7153",
+      "ok": true
+    }
+  ],
+  "family_members": [
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 1,
+      "beta": 0,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 3,
+      "beta": 1,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 4,
+      "beta": 2,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 2,
+      "beta": 3,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 4,
+      "beta": 0,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 2,
+      "beta": 1,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 1,
+      "beta": 2,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "anchor": 3,
+      "beta": 3,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 8,
+      "beta": 0,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 11,
+      "beta": 1,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 7,
+      "beta": 2,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 8,
+      "beta": 3,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 11,
+      "beta": 4,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 7,
+      "beta": 5,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 5,
+      "beta": 0,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 2,
+      "beta": 1,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 6,
+      "beta": 2,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 5,
+      "beta": 3,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 2,
+      "beta": 4,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "anchor": 6,
+      "beta": 5,
+      "coset_minimum": 1,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 2201,
+      "beta": 0,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 6603,
+      "beta": 1,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 5503,
+      "beta": 2,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 2203,
+      "beta": 3,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 6609,
+      "beta": 4,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 5521,
+      "beta": 5,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 2257,
+      "beta": 6,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 6771,
+      "beta": 7,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 6007,
+      "beta": 8,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 3715,
+      "beta": 9,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 3992,
+      "beta": 10,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 4823,
+      "beta": 11,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 163,
+      "beta": 12,
+      "coset_minimum": 1,
+      "sigma": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 4952,
+      "beta": 0,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 550,
+      "beta": 1,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 1650,
+      "beta": 2,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 4950,
+      "beta": 3,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 544,
+      "beta": 4,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 1632,
+      "beta": 5,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 4896,
+      "beta": 6,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 382,
+      "beta": 7,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 1146,
+      "beta": 8,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 3438,
+      "beta": 9,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 3161,
+      "beta": 10,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 2330,
+      "beta": 11,
+      "coset_minimum": 11,
+      "sigma": -1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "anchor": 6990,
+      "beta": 12,
+      "coset_minimum": 11,
+      "sigma": -1
+    }
+  ],
+  "limitations": [
+    "No asymptotic windowed lower bound is tested or implied.",
+    "Polynomial-time recognition of L568's exact wall-relevant family is not tested.",
+    "The full all-instance emptiness fragment is not decided."
+  ],
+  "mode": "full",
+  "n3_counterexamples": [
+    {
+      "D": 5,
+      "anchor": 1,
+      "coset_minimum": 1,
+      "floor": 3,
+      "maximal_zero_run_count": 1,
+      "small_representative_count": 2
+    },
+    {
+      "D": 13,
+      "anchor": 8,
+      "coset_minimum": 1,
+      "floor": 7,
+      "maximal_zero_run_count": 3,
+      "small_representative_count": 6
+    },
+    {
+      "D": 7153,
+      "anchor": 2201,
+      "coset_minimum": 1,
+      "floor": 3577,
+      "maximal_zero_run_count": 421,
+      "small_representative_count": 862
+    },
+    {
+      "D": 7153,
+      "anchor": 4952,
+      "coset_minimum": 11,
+      "floor": 3577,
+      "maximal_zero_run_count": 421,
+      "small_representative_count": 843
+    }
+  ],
+  "scope": {
+    "arithmetic": "Python exact integers",
+    "full_window_semantics": "all cyclic starts and lengths 1..period",
+    "rungs": [
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        8,
+        5,
+        5
+      ],
+      [
+        19,
+        12,
+        13
+      ]
+    ]
+  },
+  "success": true,
+  "unique_orbit_reports": [
+    {
+      "A": 5,
+      "D": 5,
+      "D_prev": 1,
+      "K": 3,
+      "all_offsets_checked": 4,
+      "all_windows_checked": 16,
+      "anchor": 1,
+      "beta": 0,
+      "coset_minimum": 1,
+      "half_floor": 3,
+      "half_section_violations": 2,
+      "linear_walk_steps_at_largest_tested_offset": 6,
+      "max_witness_bits": 2,
+      "maximal_zero_runs": 1,
+      "period": 4,
+      "run_closing_odd_census": 1,
+      "sigma": 1,
+      "square_multiply_count_at_largest_tested_offset": 5
+    },
+    {
+      "A": 8,
+      "D": 13,
+      "D_prev": 5,
+      "K": 5,
+      "all_offsets_checked": 12,
+      "all_windows_checked": 144,
+      "anchor": 8,
+      "beta": 0,
+      "coset_minimum": 1,
+      "half_floor": 7,
+      "half_section_violations": 6,
+      "linear_walk_steps_at_largest_tested_offset": 22,
+      "max_witness_bits": 4,
+      "maximal_zero_runs": 3,
+      "period": 12,
+      "run_closing_odd_census": 3,
+      "sigma": 1,
+      "square_multiply_count_at_largest_tested_offset": 8
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "all_offsets_checked": 1705,
+      "all_windows_checked": 2907025,
+      "anchor": 2201,
+      "beta": 0,
+      "coset_minimum": 1,
+      "half_floor": 3577,
+      "half_section_violations": 862,
+      "linear_walk_steps_at_largest_tested_offset": 3408,
+      "max_witness_bits": 11,
+      "maximal_zero_runs": 421,
+      "period": 1705,
+      "run_closing_odd_census": 421,
+      "sigma": 1,
+      "square_multiply_count_at_largest_tested_offset": 17
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "D_prev": 13,
+      "K": 12,
+      "all_offsets_checked": 1705,
+      "all_windows_checked": 2907025,
+      "anchor": 4952,
+      "beta": 0,
+      "coset_minimum": 11,
+      "half_floor": 3577,
+      "half_section_violations": 843,
+      "linear_walk_steps_at_largest_tested_offset": 3408,
+      "max_witness_bits": 11,
+      "maximal_zero_runs": 421,
+      "period": 1705,
+      "run_closing_odd_census": 421,
+      "sigma": -1,
+      "square_multiply_count_at_largest_tested_offset": 17
+    }
+  ]
+}

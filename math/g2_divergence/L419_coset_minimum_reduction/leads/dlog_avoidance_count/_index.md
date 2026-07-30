@@ -1,14 +1,14 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/leads/dlog_avoidance_count
 desc: |
-  Open lead: published subgroup-interval counts bound the
-  NUMBER of small coset elements, so the windowed bound restates
-  equivalently as discrete-log avoidance -- the dlogs of the few
-  small elements avoid the wall-relevant windows. Bridge priced:
-  the consumable count theorem is prime-modulus and no listed
-  nontrivial rung is prime -- named obligations DL-DOMAIN,
-  DL-POSITION, DL-ANCHOR. Relocates the mystery from minimum size
-  to dlog position. Tier-0 lead material.
+  Open lead: the windowed bound restates as discrete-log avoidance
+  of a short list -- named obligations DL-DOMAIN, DL-POSITION,
+  DL-ANCHOR, priced against the prime-modulus count theorem. The
+  (PRUNE) incidence sieve confines the transport route's re-entry
+  lanes by any known divisor at any depth (sign-swap lane empty at
+  21 of 38 pairs), so DL-POSITION is needed only in the surviving
+  lanes; the phase coordinate stays congruence-invisible. Tier-0
+  lead material.
 tags: []
 sources: []
 status: open
@@ -98,9 +98,10 @@ the avoidance clause stays the honest residual.
   E_k exceptional dlogs to sit inside one prescribed window; no
   published count constrains their positions. This is a genuinely
   new zero-density statement for dlogs in short anchored windows --
-  the honest residual, unchanged. Character-sum equidistribution of
-  the dlogs would re-enter the Fourier fence and needs its own
-  escape statement.
+  the honest residual, now lane-restricted by the (PRUNE) sieve
+  below: repulsion is only needed in the surviving sign/beta lanes.
+  Character-sum equidistribution of the dlogs would re-enter the
+  Fourier fence and needs its own escape statement.
 - **DL-ANCHOR (window identification).** Identify the wall-relevant
   offset windows Omega_k and prove their offsets agree with the
   exponents the avoidance list counts, for both signs and both prime
@@ -134,6 +135,75 @@ the computable ladder rungs, not refuted** -- the binding obstruction
 is sample size (three testable prime ladder rungs; the index needs
 ord_D(2) and hence the factorization, behind the recorded factoring
 wall).
+
+**(PRUNE) — the incidence sieve: any divisor confines the re-entry lanes,
+at any depth (rung: candidate proof; census: proved finite checks).** The
+concrete DL-POSITION-shaped object on the transport route is the re-entry
+incidence for a consecutive spine pair with predecessor conductor
+D_p = D_{k-1} and transported orientation/index/phase (sigma', beta',
+delta_k) from the closed-form shift (the
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure]]
+sharpening): a cell (tau, beta'', r, beta) with
+
+    3^{beta-beta''} ≡ tau sigma' 2^{r-delta_k}  (mod D_{k-1}),
+    3^{beta''} 2^{r+t_+} < D_{k-1}.
+
+**Lemma (PRUNE).** For every divisor m | D_{k-1} with m > 1,
+gcd(m,6) = 1, write H_m = <2> in (Z/m)^*, q_m = ord(3 H_m) in the
+quotient, b = beta - beta'', s = tau sigma'. If the incidence holds then
+(3 H_m)^b = s H_m in (Z/m)^*/H_m. Consequently: if s = +1 then q_m | b;
+if s = -1 then either -H_m lies in <3 H_m> — equivalently
+-1 in <2,3> (mod m) — and b ≡ b_0 (mod q_m) for the single class
+b_0 in {0, q_m/2} (b_0 = 0 iff -1 in <2> (mod m)), or -1 is outside
+<2,3> (mod m) and NO s = -1 cell exists at this pair at all — no beta, no
+phase, no window. Intersecting over known divisors confines b to at most
+one class mod lcm(q_m) per sign product, or empties the lane by
+contradiction. No factorization of D_{k-1} is required — any known
+divisor bites, at arbitrary depth. Proof: reduction Z/D_{k-1} -> Z/m is a
+ring homomorphism keeping 2 and 3 units, so the congruence descends and
+2^{r-delta_k} lands in H_m; for s = -1, -H in <3H> iff some -3^b in H iff
+-1 in <2,3>; the solution class is unique mod q_m (the kernel of
+b -> (3H)^b is q_m Z), and -H has order <= 2 in a cyclic group, so it is
+(3H)^0 or (3H)^{q_m/2}. (The same projection move as the sibling lead's
+(PROJ), aimed at the incidence instead of the closure criterion;
+elementary, no novelty claimed for the group theory.)
+
+**The census (exact at every listed pair).** Driver and data:
+`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/prune_census.py`
+(JSON beside it; re-run command on that evidence page; spot checks
+battery-run in that leg's `main.py`). Headlines: 38 pairs of the
+continued spine (Stern-Brocot reconstruction — an inference past
+(149,94); each pair's report unconditional at that pair) have an
+admissible divisor below the stated bounds. The sign-swap lane (s = -1)
+is certified EMPTY at 21 of 38, by two mechanisms, both realized: (A) one
+divisor with -1 outside <2,3> (mod m) (e.g. (19,12)->(27,17) via m = 23:
+q = 1, -1 outside <2>); (B) contradictory b_0 across divisors (e.g.
+(149,94)->(233,147): 7, 49, 343 force b odd, 30809 forces b even).
+Includes the failing turn's pair (317,200)->(401,253) and the 125,725-bit
+(125743,79335)->(176251,111202). At those pairs no re-entry of any beta,
+phase, or window can swap sides — unconditional. The s = +1 lane's
+beta-mismatch is pinned wherever a q_m > 1 divisor exists (14 of 38
+pairs): b ≡ 0 (mod 40) at (317,200)->(401,253); mod 6, mod 3, mod 2
+elsewhere. Ground truth passes: both recorded re-entry events (both
+sign-swap: (5,3)->(8,5) at b = 1; (84,53)->(149,94) at b = 53) sit at
+pairs whose tested divisors all have q = 1 with -1 in <2,3> — permitted
+lanes; the fences bite elsewhere, so this is consistency, not vacuity.
+
+**Scope, stated plainly.** (PRUNE) is the first unconditional
+arbitrary-depth sieve on the incidence: two of its four coordinates (the
+sign product s, the beta-mismatch b) are confined by local data. It is
+NOT a repulsion theorem: the phase coordinate r is invisible to
+projection (2^{r-delta} lies in H_m), so DL-POSITION stands as the
+load-bearing residual — needed only in the surviving lanes. The
+congruence-invisibility is structural: at every modulus m | D_p both the
+transported base and the entire low-window family lie in the same coset
+set +/-D_pp^{-1}<2,3>_m (the base by the sibling lead's (BETA-CL), the
+family by construction), so any congruence projection is always satisfied
+and refutes nothing about the phase; what separates re-entry from
+avoidance there is the size condition 3^{beta''} 2^{r+t_+} < D_p, and
+reduction destroys size. The two cheap instruments are thus each fenced:
+the modular one by this argument, the analytic one by the Fourier fence
+above.
 
 **Bridge data (per-rung).** Certified order/index data at the
 computable rungs: ord ~ D^0.84 at (19,12) and D^0.90 at (27,17),

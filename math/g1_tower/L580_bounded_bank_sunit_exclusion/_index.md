@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-07-30T03:23:38Z
+updated: 2026-07-30T06:13:04Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion
@@ -101,9 +101,13 @@ census, the strict valuation ladder, and the exponent-word recovery
 on every window W <= 5, with four mutation controls, over a battery
 including the saturation skeletons to N = 200.
 
-[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|leads/]]: Approach leads on the bounded-bank S-unit exclusions: primary-source
-passes and graded observations serving the claim's citation honesty
-and its strengthening docket.
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|leads/]]: The claim's lead folder: primary-source passes serving the claim's
+citation honesty, and durable graded observations on the
+bounded-bank hop and bridge exclusions -- the two-completion pinch
+that makes the W=1 3-power-ratio cells effective, and the
+Evertse-Schlickewei-Schmidt uniform count that replaces the
+imported qualitative finiteness by an explicit number. Tier-0 by
+construction; one directory per idea.
 
 ***
 

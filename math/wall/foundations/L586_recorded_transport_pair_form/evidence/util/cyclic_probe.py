@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import random
 import sys
 from fractions import Fraction
@@ -328,6 +329,28 @@ def check_germ_telescoping(
         for _ in range(path_length):
             generator = rng.choice(generators)
             slope, intercept = affine_for_tau(endpoint, generator)
+            # A germ formula must hold on the whole active residue class,
+            # not merely interpolate the named endpoint.  Adding the lcm of
+            # the two moduli preserves whichever branch is active.
+            period = math.lcm(generator[1], generator[3])
+            lifted = endpoint + period
+            checker.require(
+                Fraction(tau(lifted, *generator))
+                == slope * lifted + intercept,
+                f"germ sample {sample}: local affine formula on a lift",
+            )
+            if slope != 1:
+                # Plant a genuine implementation mutation.  The reciprocal
+                # slope is given an intercept that still fits the original
+                # endpoint, so only the off-endpoint lift can reject it.
+                bad_slope = 1 / slope
+                bad_intercept = Fraction(tau(endpoint, *generator)) - (
+                    bad_slope * endpoint
+                )
+                mutation_rejected |= (
+                    Fraction(tau(lifted, *generator))
+                    != bad_slope * lifted + bad_intercept
+                )
             offset = slope * offset + intercept
             multiplier = slope * multiplier
             endpoint = tau(endpoint, *generator)
@@ -339,10 +362,10 @@ def check_germ_telescoping(
             offset == Fraction(endpoint) - multiplier * start,
             f"germ sample {sample}: endpoint coboundary",
         )
-        mutation_rejected |= (
-            offset != Fraction(endpoint + 1) - multiplier * start
-        )
-    checker.require(mutation_rejected, "endpoint+1 germ mutation rejected")
+    checker.require(
+        mutation_rejected,
+        "reciprocal-slope germ implementation mutation rejected on a lift",
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -467,7 +490,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(
         f"GERM CHECK: {args.germ_samples} paths of length "
-        f"{args.path_length}; endpoint+1 mutation rejected"
+        f"{args.path_length}; reciprocal-slope lift mutation rejected"
     )
     print(f"wrote {output}")
     print("L586 EXACT FINITE PROBE PASSED")
