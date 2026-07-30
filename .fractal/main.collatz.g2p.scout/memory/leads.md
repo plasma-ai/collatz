@@ -2326,3 +2326,103 @@ CUT-AT-PLAN rows carry verdicts above); route page sharpened in place;
 no fan-out output dropped. Per the parent's steer (572CF18C): no new
 fan-out follows; the node holds at minimal burn pending the re-arm
 decision.
+
+### PREPARE reconciliation marks (parent 4.9 wave: REVIEW filings +
+### manage close + pool3 lots + root 1.11/research 5.10 upstream;
+### additive beside the grades above — no re-grades)
+
+- **Consumption census** — the parent's 4.9 spawned only the docket #4
+  verify steward (five lots led by the repaired L393); NEITHER posed
+  worth-a-node child (pooled_identity_audit_plus_ladder_conversion;
+  stratum_dichotomy_kills) was consumed. Both stand pending; the
+  moved_corner_residue_pincer route page is untouched upstream, so the
+  23.9 in-place corrections stand as filed. E1 leg-B mint gate
+  (future_minima_fringe_kill), the E2 h2_cap_div door filing ask, and
+  the door_hardness_floor Erdős price tag: all three target pages
+  unchanged upstream — still pending, still the parent's pen.
+- **New ground, PF-H2-minus side** — the residual's outs were
+  re-ranked ((iii) force-non-divergence FIRST, (ii) second) and out
+  (ii) was narrowed BY THEOREM to one datum: the Archimedean
+  stabilization of the least cylinder representatives, consumed
+  through an orbit-level law, riding the new stabilization_bridge
+  door (bar fixed before pricing, five conditions; fence-crossed
+  bricks: word counting, local residues via L265 RL1, bounded-depth
+  mantissa/absolute-value bounds, the depth-1 carry-correction
+  cocycle, word-level repetition arithmetic). Bears on
+  sign_rig_adelic_naming (its PF-H2-minus restatement now has a named
+  door home; the wrap event |Gamma_j - g| < 2^{-rho_j} reads against
+  the door's datum) and on mantissa_depth_factor's (MG-BG) refine (the
+  door bar's condition 1 pre-prices any bounded-depth mantissa pose —
+  the surviving aim is the adaptive species only). Door frontier item
+  (iii) — a uniform least-representative lower bound over the adaptive
+  NT∧H2 cylinder class — is windowed_coset_minima_survey2's question
+  verbatim: that deferred row gains a second named consumer (with
+  research 5.10's 3-twist reduction naming L568's windowed coset
+  minimum as the transport package's gap, a third).
+- **repetition_length_rigidity upstream fold** — the parent filed the
+  law-affordable member c (every repetition affordable past seed 906
+  bits) and adjudicated the pinch kill-consequence FALSE as posed; the
+  surviving open form is the demand-minus-supply-relative re-pose,
+  named on the stabilization_bridge frontier with c its first
+  mandatory test case. This is the parent's lead, not a ledger row
+  here; recorded because the door bar now cites it as a brick.
+- **occupancy_capacity_squeeze FLAG movement** — L393(a)+(b) repaired
+  in place upstream with a 581-line independent verify leg
+  (evidence/verify/verify_l393_ab.py) and the docket #4 steward at sea
+  on it; the row's standing FLAG (L393(b) tier-0 load-bearing,
+  one-direction repair) now has an active verification chain. The
+  one-line confirmation that the forced chain consumes exactly the
+  surviving direction remains owed at the route's next touch.
+- **WATCH: pool3 verdicts booked, not yet reconciled** — the parent
+  booked four pool3 verdicts for its 4.10 intake (l571
+  refutation-failed; l584/l581/rung-lead refuted-as-stated with
+  surviving cores); verify trees landed under reset_toll_ceiling
+  (lot 1) and cofinal_clearance_inventory_fence (lot 3) — both the
+  parent's leads, not rows here. L581's ledger row did NOT move in
+  this merge. If it moves at the parent's intake, the rows consuming
+  L581 need re-pricing marks: nu_cap_reduction (consumed via the
+  h2_cap_div count-level bar), anchor_ladder_decomposition,
+  h2_conditioned_spray_dock (held chain cites L581 tier 0),
+  l581_escape_on_schedule (E2 deepening).
+- **Filing defect observed (parent's pen, rides the digest)** — pool3's
+  committed HARNESS_NOTES reference
+  `.fractal/main.collatz.verify_carry_shelf/harness/...` run paths:
+  other-world references in committed corpus content (anatomy rule 8);
+  flagged for the parent's 4.10 intake, not edited here.
+- **Ledger rows moved this merge**: L393 (repair), L563/L564 (pool1
+  row repairs), L586 (tier 1), L618 (edit); L614 minted (supply-side
+  positional saturation). None is a tier a row here leans on at a tier
+  it lost.
+
+### Re-arm handoff: the held queue re-priced against the new door
+### frontier (marks audited against the merged diff — door exists on
+### L528's ladder; pincer route diff empty; ledger rows confirmed)
+
+The 5-item carried queue stands in value order, with two items gaining
+NAMED DOOR HOMES from the stabilization_bridge frontier — the re-arm
+decision should price them as door-frontier work, not free-floating
+probes:
+
+1. POOLED IDENTITY AUDIT + LADDER CONVERSION child — unchanged.
+2. STRATUM-KILLS + DODGING-CLASS child (pre-Padé constructive-dodging
+   -enemy probe first) — unchanged.
+3. Bounded-depth sub-face theory probe — NOW HOMED: the
+   stabilization_bridge door bar's condition 1 pre-prices any
+   bounded-depth mantissa pose (bounded-depth mantissas/absolute
+   values are the clock in disguise, fence-crossed brick); the
+   surviving aim is the ADAPTIVE species only. The probe's first
+   question is now the door's frontier item (i) (density pinch reading
+   the stabilization datum) restricted to the sub-face.
+4. r = 2 staircase-Padé determinant test — unchanged.
+5. Sawtooth composition probe (unblocked by the RES sawtooth
+   recovery) — unchanged.
+
+Deferred row windowed_coset_minima_survey2 — NOW THREE NAMED
+CONSUMERS: (a) L568's doors/windowed_minimum_bound (original); (b)
+stabilization_bridge frontier item (iii), whose uniform
+least-representative lower bound over the adaptive NT∧H2 cylinder
+class is that survey's question verbatim; (c) the L419 transport
+route's drifted package (research-side), whose gap is identified with
+L568's missing windowed coset minimum. A re-armed iteration ranking
+this survey now buys three fronts with one fan-out — it outranks its
+old queue position on consumer count alone.
