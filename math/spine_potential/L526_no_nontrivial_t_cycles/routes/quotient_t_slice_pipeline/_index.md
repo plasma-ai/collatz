@@ -105,9 +105,15 @@ the exact divisibility census has ZERO hits, so no nonzero quotient
 `t'` actually occurs anywhere in surveyed range; the `j = 5, 6` slices
 are CANDIDATE slices (bounds `|t'| <= 17` resp. `<= 3` with their
 `v_2/v_3` inventories in `candidate_slices.tsv`), not occurring
-quotients. First cheap probe now: witness-kill the `j = 6` candidate
-slices (204 configurations, `|t'| <= 3`) -- the smallest live branch of
-the trichotomy.
+quotients. The `j = 6` candidate branch is now CLOSED
+(`evidence/j6_witness_kill/`): exhaustive re-enumeration reproduces all
+187,408 signed three-unit configurations and exactly 204 candidate rows
+(quotient-band histogram 169/20/15 at `|t| = 1, 2, 3`), zero
+divisibility hits, and every candidate dies at the smallest rungs of
+the 2/3-residue witness ladder -- 68 by mod 3, 20 by mod 2, 116 by
+mod 4, ZERO survivors, no factoring of `D_6` consumed. First cheap
+probe now: the same witness ladder on the `j = 5` candidate slices
+(3,534 configurations, `|t'| <= 17`), then the `j = 8` area-3 scan.
 
 ## Lens
 

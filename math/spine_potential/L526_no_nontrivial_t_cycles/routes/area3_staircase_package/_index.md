@@ -67,9 +67,16 @@ measured tractability shape:
   `j = 6` and ZERO survive the D'/D'' union -- the 2,490-configuration
   residual box formerly attributed to this leg belongs to the
   three-units partition (187,408 total, 3,724 after the D'/D'' union,
-  2,490 after the three-step system). The `j = 5` box (2,560) carries
-  the same attribution risk and needs the same partition check before
-  any pin is priced on it.
+  2,490 after the three-step system). The `j = 5` check
+  (`evidence/j5_box_partition/`) lands the same way: the 2,560-row
+  residual box belongs to the three-units partition (85,280 total,
+  2,560 residual after the D'/D'' union with size factor 8), while this
+  leg holds 6,560 configurations at `j = 5` and closes EMPTY under the
+  union (848 D'-only, 1 D''-only, 5,711 both, zero residual, zero
+  direct hits). At every computed level the mixed leg's residual is
+  empty; the live residual boxes are three-units ground -- the
+  seam-count `r = 3` face, whose open identity is the depth-m collapse
+  named on the staircase cover lead.
 - **Three-units (the honest residual).** The four-shift staircase closes
   everything at levels with partial quotient `a_j >= 3` (100% in a
   374,553-configuration sample at `j = 7`); the extended certificate

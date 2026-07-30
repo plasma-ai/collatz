@@ -82,3 +82,28 @@ When the fan-out overruns its line, the protected tail is REVIEW + COMMIT
 (grading and filing) — EXPERIMENT stands down first (probe backlog recorded
 in the weave for the next plan). Dying mid-grade is the one failure the
 scout canon exists to prevent.
+
+## No-launch probe iteration telemetry (second proof, current pricing)
+
+A five-probe detached codex pass (strict priority, per-probe caps,
+briefs pre-written at SURVEY as a pure handoff) landed ~$13.5 against
+its $40 cap including its own semantic-rerun audit; the whole no-launch
+iteration tracks toward ~$45-55 all-in — comfortably half the fan-out
+shape. Standing pricing conclusion: with SURVEY at $95 all-in, the
+width-5 fan-out prices ~$121 against the $110 ceiling with REVIEW's
+floor reserved — STRUCTURALLY over until the parent's MANAGE decision
+(ceiling raise / cadence ratification / seat-economics retune); the
+probe shape is the funded default meanwhile.
+
+## Probe-pass operational lessons
+
+- The detached pass RESETS tmp/experiment/: prior probe dirs are
+  removed (the PA-PE batch incl. PE_straddle artifacts died
+  pre-consumption) and briefs get relocated (tmp/probes/briefs). Any
+  artifact a standing offer still needs must be restated whole in the
+  ledger row (done for x2) or filed durable BEFORE the next
+  EXPERIMENT dispatch; never rely on scratch surviving a pass.
+- Brief-contract deviation observed: probe REPORTs may omit the literal
+  closing VERDICT:/STRONGEST: lines, carrying outcomes in SUMMARY.md
+  instead — content unaffected when the audit reruns semantically;
+  keep reading SUMMARY.md as the master record.
