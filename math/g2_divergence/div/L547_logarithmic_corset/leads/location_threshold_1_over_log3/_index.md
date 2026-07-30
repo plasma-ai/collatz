@@ -21,10 +21,10 @@ updated: 2026-07-29T13:53:10Z
 
 **Status: open.** Where it points: on every positive T-orbit with pairwise
 distinct values, the run mass carried by runs of dwell >= c log2 j is finite
-for every c > 1/log2 3 = 0.63093 -- sharpening the location constant of
+for every c > 1/log2 3 = 0.63092... -- sharpening the location constant of
 [[g2_divergence/div/L547_logarithmic_corset/_index|L547]](d)'s enemy form
-(c > 2/3 = 0.66666...): an infinite-run-mass enemy's mass rides runs of dwell
-below c log2 j for every c above the smaller threshold.
+(c > 2/3, i.e. 0.66666...): an infinite-run-mass enemy's mass rides runs of
+dwell below c log2 j for every c above the smaller threshold.
 
 **What it rests on.** A composition of two held rows, with no new
 ingredient: the layer cake sum_{d >= N} d = N R_j(N) + sum_{L > N} R_j(L)

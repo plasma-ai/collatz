@@ -162,3 +162,95 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.3
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-29T21:13:22Z
+
+Central claim audited: **the 4.3 fence product at candidate-proof rung —
+(F1) the staged reset/tame schedule realises cofinal depth-0, seed-0 pd
+resets with L581's strict mass S(N_m) > m/3 escaping at width-1 tame
+times, clocks explicitly disjoint; (F2 with Lemma 2, the L582 object)
+every finite nonzero parity word has a convergent positive-integer
+completion to a power of two, hence no finite/local reset-transcript
+bound can prove SC_HIRC and any proof must consume one fixed integer
+realizer at unbounded precision (the transport-depletion verdict:
+seed/gap-only excursion charges are dead at every finite precision);
+(F3) the infinite fast schedule has no fixed positive-integer realizer
+(subunit-carry depletion, x_0 >= 2^{d_m+2} -> inf); (F4) the slow
+Thue–Morse-padded variant survives the easy depletion kill with strict
+count and funding O(p^{1/12}) — together with the chain's companion
+pricing results: CONVERGE's Z-exposure (the slow pad is the canonical
+slope-1/L3 mechanical word, L320(c) band rigidity making the exposure
+structural — the thin-funding dichotomy) and RESOLVE's exact Z-ceilings
+at rung (1054,665) (prefix b0 = 11849, shifted-window b0 = 24739,
+slow-witness exclusion below 2^24699, per-rung ceiling law exact at both
+straddling rungs).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I walked Lemma 2's proof independently at every
+step — the carry-unit congruence c_u ≡ 2^{j*} (mod 3), the LTE order
+induction v_3(4^{3^{k-1}} − 1) = k including the evenness step
+(2^odd ≡ 2 mod 3), the bijection step (the u-realizer class and the
+solution class of 3^O x + c_u ≡ 0 mod 2^N are both single classes mod
+2^N, one containing the other, via L260(T1) tier 2), and the tail-score
+preservation in Corollary 3 (tail ones at distance ≥ 2, scores 3 − 2k
+< 0). One boundary nit found and fixed at filing: the STAGED DRAFT's
+paraphrase "E >= max(N+2, log2 c_u)" admits n_E = 0 when c_u is a power
+of two; the artifact's own form ("add multiples of the order until
+E >= N+2 and 2^E > c_u") is airtight, and the filed statement uses it.
+(ii) Fresh computation, this session, my own THIRD implementation
+written from the statement alone (brute-force discrete log over the
+3-smooth order, not the attack's Pohlig–Hellman; `tmp/review_scratch/
+l582_main.py`): 502/502 nonzero words of length 1..8 materialised —
+parity word, power-of-two endpoint, and convergence all verified on true
+T-orbits — plus the primitive-root certificate at O = 3039; printed
+PASS, exit 0, judged from my own output. (iii) RESOLUTION.md spot-check:
+hand-walked the ceiling-law arithmetic (floor(12889.5 − 1039.5165) =
+11849; floor(283.5 − 75.0979) = 208; floor(25779 − 1039.5165) = 24739;
+L* = 1054 + 24727 − 1 = 25780; 24739 − 40 = 24699) and read
+`tmp/resolve/scratch/z_bisections.log` — "ALL BISECTIONS REPRODUCED —
+5/5 asserted values", saying exactly what RESOLUTION §5 says.
+
+Chain integrity: all three records carried the current `4.3` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins; ATTACK's served model VERIFIED this
+iteration by both downstream seats from the codex rollout
+(gpt-5.6-sol, no drop) — 4.2's recorded chain gap is closed. No record
+failures this iteration.
+
+Scope notes: the posed coupling itself (SC_HIRC(V, W+1)) is NOT proved
+and NOT disproved — the plan's MINIMUM (b) and TARGET-alternate (the
+fence theorem) are met; TARGET-primary and STRETCH remain open. F2's
+headline conclusion is a recorded corpus fence (the door's
+critical-mechanical-word fence; forced_window_reduction fence (iii)) —
+the genuine increments are Lemma 2 (the 19/19 probe upgraded to an
+all-words theorem) and the strictly stronger witness; CONVERGE caught
+this novelty-presentation defect in SUMMARY.md, RESOLVE confirmed it,
+and the filing positions it correctly. CONVERGE's withdrawn "weaker-ask"
+claim (§5) was settled both ways by RESOLVE's computation; the corrected
+figures (2^960 baseline; 2^24699 frontier) are the ones filed. All
+product is tier 0; the L582 mint is this REVIEW's filing act; L583/L584
+remain unspent. The L581/L563/L564/L571 claim pages and the
+windowed_table_pass door (the verify steward's frozen set) were not
+touched by this iteration's filings.
+
+**Fingerprint addendum.** Audited-state token:
+`76ce0a171da5009522ee384a1e09882362145e46`, computed after all REVIEW
+writes (the L582 mint, the reset-route obstruction + adoption, the
+door F-D/MIN-GAP/clause-(iii) updates, the mechanical_pad_z_exposure
+lead + evidence, the g2z_all_scale refinement, the map and shelf
+edits, the L396/F1 discharge, the L547 and L526 display repairs, the
+forced_window cross-cite, memory fold, both post-mortems) with the
+exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

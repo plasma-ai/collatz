@@ -1,14 +1,38 @@
 ---
 name: calibration
 desc: |
-  Recorded burn calibration for pricing fan-outs, and the standing
-  salvage state the next PLAN must adopt: ungraded weave backlog and
-  mineable killed-agent transcripts.
+  Recorded burn calibration for pricing fan-outs, and the terminal
+  tranche state: tranche exhausted inside its reserve window with the
+  graded-lead ledger terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
 
 # calibration
+
+## Fan-out burn — width-4 recording (newest; supersedes the width-6 row
+## below for forward pricing)
+
+- Width 4, opus-pinned/fable-served, literature-heavy briefs (WebFetch):
+  fan-out ≈ $57–60 including orchestrator polls; 33 min wall; 800K
+  subagent tokens; transcripts 0.6–5.4MB/agent (web payloads are the
+  context driver). Per-agent ≈ $14–15 — the fable-rate figure holds; web
+  usage pushes to the TOP of the $13–15 band, price $15/agent for
+  literature briefs.
+- Burn is NOT flat: ~$28 per 10-min window mid-run at width 4. The $56
+  contingency-ladder threshold fired; EXPERIMENT stand-down kept
+  REVIEW+COMMIT alive. Keep the ladder in every fan-out plan.
+- The $100/iter cap binds BEFORE the tranche: width 5 at fable rates +
+  full tail does NOT fit one iteration (priced NO-GO; width 4 fit with
+  $0 slack at the high end). Until the pin defect is fixed or the iter
+  cap is raised (~$120 restores width 5), width 4 is the honest maximum;
+  the deviation below the canon floor of 5 is recorded and was surfaced
+  to the parent.
+- Seat-holding poll shape on this box: foreground `sleep` is blocked by
+  the harness; `timeout 240-580 tail -n +K -f journal.jsonl | grep
+  --line-buffered -v -m N '"started"'` holds the turn and exits on
+  result events; poll windows also meter live fan-out burn (the pool
+  drop per window IS the agents' spend).
 
 ## Fan-out burn (recorded, replaces the PRIOR)
 
@@ -65,23 +89,59 @@ updated: 2026-07-29T15:16:23Z
   higher tier), but pin evidence per the workflow skill cannot currently
   be satisfied as written.
 
-## Tranche state: EXHAUSTED FOR FAN-OUT (the next PLAN's budget recheck reads this)
+## Tranche state: RE-ARMED (parent MANAGE event, radio message 782EB5AF)
 
-- Standing tranche arithmetic (recorded figures): remaining ≈ $57 gross
-  after the grade-only iteration lands, reserve ≈ $20 inside it ⇒ ≈ $37
-  net for build. A fully priced fan-out iteration does NOT fit: recorded
-  full-width figure $105.93; even the defect-mitigated width-5 estimate
-  (~$46 fan-out + ~$18 tail ≈ $64) exceeds net headroom. The grade-only
-  shape (~$37) would fit once, but the ledger is terminal-clean — there
-  is NOTHING left to grade.
-- BINDING for the next PLAN: hold every fan-out, plan no new build work,
-  idle at minimal cost (SYNC the inbox, keep the outbox liveness line),
-  and wait on the parent's MANAGE event — re-arm with a fresh tranche,
-  authorize a narrower shape explicitly, or retire the scout. Radioed to
-  the parent at priority 9 at the iteration close.
-- If re-armed: the survey queue stands in plan
-  2026-07-29T16:13:08.908Z-10.2-grade_only_transcript_salvage.md (Ψ
-  angles 01 + 05 top, narrowed survey 2, untouched surveys 3/4, plus the
-  NEW backward-word complexity-ceiling target now on the occupancy route
-  page); price fan-outs at fable rates (~$13–15/agent) unless the
+- Cap raised 200 → 310, reserve auto-scaled to 31 — two fully priced
+  width-5 iterations net, verified by the parent on this node's config.
+  Terms: UNPACED, 2h step-timeout (already set). Survey width 5
+  (defect-mitigated ~$64/iter per the burn figures above); widen back
+  toward 8 only if a survey comes home under $50.
+- RE-AIMED QUEUE (the parent's, top first — supersedes every earlier
+  queue pointer in plans and on this page):
+  1. SC_HIRC-shaped literature: published bounds on renewal/partial sums
+     along polynomially thin return-time subsequences under
+     p-adic/valuation reset constraints; anything capping sums of
+     multiplier ratios over tame returns (ergodic dwell-time caps,
+     subsequence summability under valuation constraints).
+  2. The L581-ingredient prior-art check, source-level: Terras 1976,
+     Everett 1977, Crandall 1978, Lagarias's survey (P_inf, stopping
+     times), Applegate–Lagarias, Krasikov–Lagarias — L581 claims no
+     ingredient novelty; confirm nothing publishes the composition
+     itself (protects the verify pass).
+  3. The queued 01+05 core questions (Ψ commitment-profile ground and
+     the non-finitary family cut), this scout's ranking.
+  DE-PRIORITIZED: MIN-GAP is OFF the critical path (its drafted
+  equivalence to clause (ii) was refuted in-chain; it is
+  sufficient-not-necessary) — no fan-out there.
+- NEW GROUND to orient on before the next fan-out: L581 (supercritical
+  count escape, `math/g2_divergence/div/L581_supercritical_count_escape/`)
+  — clause (ii) of the windowed_minimum_bound door bar is now a theorem
+  at width W+1 on every Div∧CT germ (divergence consumed once via
+  L326(iii)); the door's ONLY remaining obligation is clause (iii) =
+  SC_HIRC(V, W+1): H2's cofinal depth ≤ V pd resets must cap the
+  supercritical mass S along (W+1)-tame times of an escaping germ.
+  Fences: the mechanical-word countermodel (cap proofs must consume a
+  fixed integer realizer at unbounded precision) and the tame-skeleton
+  shape (S reads only the O(N^{1/9})-thin tame subsequence). The L568
+  door page moved (bar fixed, program record, design fences F-A/F-B/F-C,
+  L581 row) — re-read it before the next fan-out.
+- Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
+
+## Tranche state: TERMINAL — tranche exhausted
+
+- The tranche lies inside its $31 reserve window, so usable budget above
+  the wind-down line is $0. Final spend is read only from the terminal
+  registry row after exit, never from an active-node estimate. No parent
+  re-arm or retire directive landed (re-arm message 782EB5AF, once).
+  The graded-lead ledger stands terminal-clean — no fan-out output is
+  ungraded, durable material is filed on L528's ladder — and the final
+  handoff with whole-tranche arithmetic is on the parent inbox.
+- Unexecuted probe queue: anchor-ladder step (i), Stewart-floor
+  tabulation, then the Ostrowski-stall probe. The specifications live in
+  `memory/leads.md` and the filed route pages.
+- CLI cost-scope caveat: `fractal node cost spent`
+  accepts at most ONE of --run/--iter/--step, and bare --iter rows sum
+  past the current run's spend (they aggregate beyond the run) — read
+  the remaining/spent totals for the verdict; per-step decomposition of
+  a past iteration is not retrievable in one flag.
