@@ -12,18 +12,38 @@ desc: |
   redundancy, rigidity, and exponent checks.
   drifted_transport.py carries the drifted-family identification,
   sign-split floors, and the four workshop kills; three_twist.py
-  carries the conductor congruence and the 3-twist form. Route
+  carries the conductor congruence and the 3-twist form;
+  beta_reentry.py defines and exhausts the one-sided predecessor
+  inventory, quoted cap-relative (36 cells at the declared cap
+  32, sweep 8..40 checked; only the beta=0 emptiness is
+  cap-robust). Exact phase orders are certified in the
+  sibling ladder_step_closure phase_orders.py leg. Route
   evidence only: no claim, tier, adoption, ranking, or missing
   minimum bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/beta_reentry.py|beta_reentry.py]]:
+is a self-contained stdlib exact-integer exhaustion of the one-sided
+predecessor representation cells at the seven nonseed spine pairs. It
+defines the current and predecessor strict-window guards and the exact
+transported-base congruence, checks zero current-beta-zero cells, and
+checks the all-beta pair counts `(2,0,0,0,0,0,34)`, total 36, at the
+declared cap 32. It then sweeps the cap over {8,12,16,20,24,28,31,32,
+33,36,40}, checking the totals (74 down to 26), the middle-pair
+inhabitation at caps 8 and 12 only (8 and 4 cells at
+(27,17)->(46,29)), zero current-beta-zero cells at every cap, and the
+two structural-degeneracy identities behind the inhabited pairs
+(D_pp = 1 with e' = -1 at the first; e' = +D_pp at the last). It takes
+`--output-dir`, writes `beta_reentry.json`, prints every pair count and
+the sweep line, and exits nonzero on any inventory mismatch.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/drifted_transport.py|drifted_transport.py]]:
 is a self-contained stdlib exact-integer checker for the drifted-family
@@ -321,3 +341,27 @@ field-for-field under both conventions). Scratch-copy mutation audits (planted
 drift-off-by-one and twist-erasure mutants, killed at their named
 checks) ran at the staging pass; the committed checkers are never
 modified by any audit.
+
+## The beta-reentry leg
+
+`beta_reentry.py` reconstructs every inventory bound from the rung
+conductors and enumerates exponents from zero until the strict guard fails;
+there is no phase certificate, factoring input, or discrete-log search. From
+this evidence directory:
+
+```sh
+python3 beta_reentry.py --output-dir <scratch>
+```
+
+The exact finite scope is the seven cap-selected windows
+`T = min(32, bit_length(D)-1, bit_length(D_p)-1)`, both current signs, every
+current beta satisfying `3^beta 2^T < D`, and every predecessor
+sign/beta/phase satisfying `3^beta' 2^(phase+T) < D_p`. Because the census
+totals are artifacts of the declared cap, the same run sweeps the cap over
+{8,12,16,20,24,28,31,32,33,36,40} and checks every number the route page
+quotes cap-relative: totals 74/66/56/52/46/42/38/36/34/32/26, middle-pair
+cells 8 and 4 at caps 8 and 12, zero current-beta-zero cells at every cap,
+and the two degeneracy identities (first pair `D_pp = 1`, `e' = -1`; last
+pair `e' = +D_pp`, whose cells the base run checks to be exactly
+`sigma' = -sigma`, `q = 0`, `beta' = beta - 53`). Nothing asymptotic or
+all-rung follows.
