@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T06:20:52Z
+updated: 2026-07-30T08:21:36Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes
@@ -49,10 +49,14 @@ kill (door bar clause 3) -- a fragment upgrade of F-2, not a door.
 
 [[g1_tower/L427_recycling_funnel/routes/paradox_window_bank_forcing/_index|paradox_window_bank_forcing/]]: Compose Rozier–Terracol's unconditional published pieces (divergence
 forces infinitely many paradoxical windows; every paradoxical window
-caps its harmonic-mean bank) with the corpus's bounded-bank hop
-technology to force bank divergence along paradoxical windows on
-every divergent orbit — L427(b)'s bounded face in peer-reviewed
-external coordinates. Gated on the paradox-window/anchor-chain
-dictionary (the harmonic-mean seam) and the linear-forms import row.
+caps its harmonic-mean bank) with bank technology to force bank
+divergence along paradoxical windows on every divergent orbit —
+L427(b)'s bounded face in peer-reviewed external coordinates. The
+composed sentence now holds at the HARMONIC reading, elementarily and
+import-free (the distinctness-majorization box and the divergent-orbit
+rate h ≥ j/(2+ln j), candidate proofs); the endpoint-bank
+cropping/transfer gate is dead as posed (value-sourced certificate;
+force-region emptiness); the open content is the mantissa face, owned
+by the hop-ceiling route's churn conversion.
 
 ***
