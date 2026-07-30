@@ -22,6 +22,12 @@ updated: 2026-07-30T04:52:24Z
 
 ***
 
+The posed count is minted as
+[[g1_tower/L612_low_low_hop_census/_index|L612]] (the five-step assembly
+refereed, both nondegeneracy pullback directions proved, window-density
+and return-gap displays included), on the import row
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611]].
+
 **Status: open (probed). Graded by the owning front: ADOPTED, live.**
 Tier 0; **candidate proof awaiting adversarial audit**. Owner's grade
 record: the normalization (steps 1–2), the nondegeneracy transfer

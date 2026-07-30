@@ -22,6 +22,13 @@ updated: 2026-07-30T00:10:00Z
 
 ***
 
+The ESS 2002 primary pass owed here at import time is discharged on
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (the Annals
+primary is now byte-pinned on the library shelf and transcribed with page
+provenance; the carrier reconciles exactly; the GSTE coefficient-class
+and EST rank lower bounds are recorded there with their distinct
+attributions, and Rémond's sharper published constant is named).
+
 **Report of facts (tier-0; verbatim transcriptions with byte provenance,
 never verification-by-authority). Serves the claim's source-honest
 citation: the imported theorem is consumed exactly as printed.**
