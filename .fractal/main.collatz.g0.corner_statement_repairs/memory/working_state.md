@@ -48,6 +48,35 @@ ids-immutable/status-mobile law, the proof/refutation coexistence clause,
 the stale-standing machinery, the cards' own in-place language, orders §10.
 **Earmarks L589/L590 returned unspent.**
 
+## Finish blocked: inherited display-gate offenders (verified, escalated)
+
+The mission product is filed and committed, but the finish gate
+(`scripts/test.sh` passes) is blocked: `tools display-gate` exits 1 on two
+offending displays INHERITED at the spawn base commit `cca1dc2a`, both on
+another front's ground, neither touched by this node:
+
+- `math/g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/evidence/sharpness_check.py:143`
+  — `4/3 = 1.333333` (ROUND-DOWN presented as equality).
+- `math/g2_divergence/div/L547_logarithmic_corset/leads/location_threshold_1_over_log3/_index.md:26`
+  — `2/3 = 0.66667` (ROUND-UP presented as equality).
+
+Verified against code and pristine bytes: the CLI exits via
+`report.clean` (`tools/tools/cli/cmd/tools.py`, display-gate command;
+`audit_display_extinction` in `tools/tools/core/display_extinction.py`),
+and the audit on a clean `git archive cca1dc2a math` extraction returns the
+SAME two offenders — pre-existing, not this node's. Writing into
+`g2_divergence/` is outside this node's licensed set (the three claim
+directories only), so the repair is the parent's (or that front's).
+Escalated to the parent by radio with this evidence. Once the offenders are
+repaired upstream and merged in at PREPARE (or a commission arrives), the
+finish is a confirm-and-close: re-run test.sh, then the finish drain.
+
+Also recorded: the earlier gate readings piped test.sh/display-gate through
+`tail`, so `$?` read the pipe's last command — the green readings were a
+measurement error; unpiped runs are the truth (test.sh exit 1 at
+display-gate; everything before it — ledger, reflint, wiki lint x3 — green,
+and the three filed evidence legs run green standalone).
+
 ## Open acts (recorded as standing facts; none this node's to perform)
 
 - The independent audit of each restated whole — the verify channel via the
