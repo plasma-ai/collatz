@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T13:53:09Z
+updated: 2026-07-30T15:47:18Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -134,6 +134,15 @@ j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
 6.1 is the solved supercritical base case; the two named obstructions
 (t growing linearly on sustainable intervals; the factor-vs-prefix
 bridge) are the lead's open content.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
+dichotomy's surviving shape (f). FLOOR's word law is exactly
+Archimedean convergence of the Bernstein series whose 2-adic limit
+IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
+critical pair), yet the narrowed class realizes every prefix --
+every finite-rung census stays uniform: washout, not vacuity. The
+residual target is equivalent to L527; the comparison is
+Diophantine-free at both places. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
