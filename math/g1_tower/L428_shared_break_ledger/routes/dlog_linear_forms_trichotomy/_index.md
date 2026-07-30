@@ -74,6 +74,20 @@ the escape schedule the paid cost `≈ 0.195·Q` sits below the naive
 `(3/5)·Q` budget line, so the kill composition must consume the
 burst/overshoot structure, not raw magnitude.
 
+The burst gap's CUMULATIVE face is surveyed and closed onto one named
+object at
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor]]:
+a published count pigeonhole yields a quadratic-in-N min-mass floor
+`Σ F(D_n) ≥ ln2·N(N−1)/(8(a_max+2)X)` on any N distinct depths ≤ X —
+the only instrument shape surviving adversarial ramps — with two walls
+recorded there (the convergent-rung ramp carries under half a nat of
+TOTAL cumulative F-mass, so no floor on arbitrary infinite ramps can
+exist; sub-Legendre-cheap depths are exact rung multiples). The two
+cumulative fragments have complementary failure modes: Fragment A
+(2-adic cap, polylog loss, g-bounded tails) vs the energy floor (no gap
+hypothesis, dies on sparse ramps); the uncovered face is the
+sqrt-occupancy law named on that route.
+
 ## Evidence and its honest limit
 
 Exact-integer scan over 163,540 + 34,650 anchor hops (odd seeds to

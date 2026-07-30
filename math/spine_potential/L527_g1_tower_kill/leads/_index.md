@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T04:28:55Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -40,6 +40,13 @@ rightly price such statements dead; the height-darkness opt-in
 (alpha) is the single gate now guarding the Baker, subspace, and
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
+
+[[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
+shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
+form in published coordinates is a slice of the open half of the
+Periodicity Conjecture, and no published statement reads the binary
+digits of the conjugacy against word structure. Frontier map with
+hashed primaries, the exact dictionary, and the nearest-miss record.
 
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Post-tape universality, extended to the bank-conditioned window:
 every finite word of positional anchor-stream data — parities,

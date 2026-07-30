@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T20:30:49Z
+updated: 2026-07-30T04:28:55Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -49,6 +49,16 @@ nearest-neighbor demand on consecutive pd anchors, split into a
 lower law (forced payment) and an upper law (the kill), with two
 machine-derived constraints any upper law must clear. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/sparse_bank_stratification/_index|sparse_bank_stratification/]]: Digit-sparsity strata restore fixed term count to the hop equation:
+a deep hop onto a bank with at most k nonzero binary digits is a
+(k+2)-term two-power S-unit form whose 3-part is linearly above the
+S-unit ceiling — per stratum globally finite. Along H1 this forces
+the bank's binary and ternary digit masses to infinity: the first
+theorem-shaped motion of digit mass (the tape-infinitude currency)
+along the demand stream. A fragment route; its composition target is
+the reload law (digit-mass non-autarky), the door's frequency law in
+tape coordinates.
 
 ***
 

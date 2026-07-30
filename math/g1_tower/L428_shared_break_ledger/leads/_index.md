@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T03:20:39Z
+updated: 2026-07-30T04:28:55Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -46,6 +46,14 @@ representatives (R2/R3), with m' = R3 whenever m' < 3^d. The
 demand rate law is a growth law for least representatives — the
 windowed coset-minimum bound L568 names as missing. Serves g1.
 
+[[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|one_injection_two_dresses/]]: Two exact window-bank identities, verified on 3,004,416 windows
+each: odd bank P = (x_k/x_e)·2^(k−e)/3^O, even bank
+Q = ((x_k+1)/(x_e+1))·2^(k−e)/3^O, and W-tameness holds iff the
+even bank clears Q_k ≥ (x_k+1)/(2^W (x_0+1)) — tameness IS a bank
+floor. The claimed common injection behind the H1 upper law and H2
+excursion law remains an unstated proof obligation; this entry
+holds the two verified dresses and names the missing theorem.
+
 [[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns/]]:
 Open lead: the chain — five links make one windowed repulsion
 increment at power-of-three conductors pay both horns of L529 plus
@@ -55,6 +63,14 @@ by 3^{n-1}; stride-3 AP = the index-3 descent L567 names missing);
 L564's census generates certified windowed floors; the sibling
 leads convert them and mint the rate law; L351's twin-flow
 recursion welds the ledger across breaks.
+
+[[g1_tower/L428_shared_break_ledger/leads/prepaid_agreement_ledger/_index|prepaid_agreement_ledger/]]: Hop-window center law, exact through eight-hop windows: a word acts
+as m ↦ (3^D m + C)/2^A with center m* = C/(2^A − 3^D); every
+supercritical window has C > 0, hence m* < 0; contraction
+v2(f(m) − m*) = v2(m − m*) − A. The (2,1) flagship is an exact
+sign-mortality exhibit (center −1 uninhabitable; twin center +1
+inhabited). No word-uniform O(1) prepayment: the constant grows
+40 → 58 from four- to eight-hop windows.
 
 [[g1_tower/L428_shared_break_ledger/leads/quantized_record_improvement/_index|quantized_record_improvement/]]: The Khintchine-transplant design for the demand rate law's missing
 frequency theorem: quantized supply per CF rung (QRI-1) plus a
