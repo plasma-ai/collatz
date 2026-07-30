@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-07-30T07:40:10Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -77,10 +77,9 @@ of the s-unit ascent map's remainder legs. Lead language throughout.
 cycles are the descent-threshold equality points of the corner
 window, the window census equals the word census once descent
 word-faithfulness is proved, and the whole-window kill runs as a
-certified class-level descent/budget computation -- a PURCHASE
-rigorously priced in [2^56.15, 2^64.44] class operations, never a
-finite-horizon theorem (the all-odd class walls every horizon
-h <= 72). Lead language throughout.
+certified class-level descent/budget computation priced orders of
+magnitude under the whole-window sweep and the floor buy. Lead
+language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the
@@ -97,6 +96,17 @@ the bridge obligation two elementary mints (the width bound and the
 live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the moving
+quotient of the depth-r transfer integer to the single class -rho_r
+mod D_r, so at a chosen shallow conductor exceeding the realized
+cycle-minimum window the pin class either misses the window
+(realized-cycle exclusion) or forces one exact candidate. Exact demos
+on record (empty candidate set at the first level; twin-consistent).
+The hard step is stated honestly: all-j uniformity is NOT a
+finite-orbit pigeonhole -- the ladder recurrence mod D_r is
+nonautonomously CF-driven -- and needs new modular structure of the
+digit stream. Lead language throughout.
 
 ***
 
