@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T12:08:21Z
+updated: 2026-07-30T16:02:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -25,6 +25,16 @@ equality grammar family, its rational c=1 lift and its honest
 finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
+height/complexity collision on a distinct-value positive T-orbit,
+subsuming the escape-time floor, its 1.7095 slope corollary, and
+repetition rigidity. Its exclusion law kills floor_forced_word_law's
+near-critical greedy witness (unbounded seed residues, seed not a
+positive integer) and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
+exponential-height word, so the post-FLOOR fence is out of reach.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
