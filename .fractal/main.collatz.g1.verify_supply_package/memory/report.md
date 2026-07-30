@@ -4,7 +4,7 @@ desc: Adversarial verification report for the frozen L610--L613 supply package.
 tags: []
 sources: []
 created: 2026-07-30T14:10:33Z
-updated: 2026-07-30T15:39:44Z
+updated: 2026-07-30T16:33:02Z
 ---
 
 # report
@@ -51,6 +51,20 @@ mandated root report remain independently readable.
   `math/g1_tower/L580_bounded_bank_sunit_exclusion/`, and
   `math/g1_tower/L611_ess_uniform_count_import_row/`, including the claim and
   proof pages present in those trees.
+- **L613 claim and proof pages:**
+  `math/g1_tower/L613_pair_uniform_census_rate/_index.md` and
+  `math/g1_tower/L613_pair_uniform_census_rate/_proof.md` at the frozen
+  commit.
+- **L613 code tree:**
+  `math/g1_tower/L613_pair_uniform_census_rate/evidence/` at the frozen
+  commit, including `_index.md`, `main.py`, and `results.json`.
+- **L613 dependency pages read at the pin:**
+  `math/wall/foundations/L29_divergence_dichotomy/`,
+  `math/g1_tower/L379_break_rewrite_dissolved/`,
+  `math/g1_tower/L580_bounded_bank_sunit_exclusion/`,
+  `math/g1_tower/L611_ess_uniform_count_import_row/`, and
+  `math/g1_tower/L612_low_low_hop_census/`, including every claim and proof
+  page present in those trees.
 
 - **Imported-card read:** `math/g1_tower/L591_linear_forms_import_row/_index.md`
   and its `evidence/_index.md` at the frozen commit, specifically repaired
@@ -69,6 +83,11 @@ mandated root report remain independently readable.
   `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l612.py`,
   with exact reruns, four named failing inputs, exact-arithmetic discipline,
   and structural disjointness in the same `harness/README.md`.
+- **L613 independent harness:**
+  `.fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py`,
+  with exact reruns, six named failing inputs, exact-arithmetic discipline,
+  explicit infinite fresh-symbol extensions, and structural disjointness in
+  the same `harness/README.md`.
 - **Preserved logs:** `.fractal/main.collatz.g1.verify_supply_package/harness/logs/`.
   The 11-file frozen listing is `frozen_listing.txt`; the three author runs
   are `author_main.txt`, `author_two_run_sweep.txt`, and
@@ -83,21 +102,31 @@ mandated root report remain independently readable.
   `author_l612_main.txt`; its independent outputs are
   `independent_l612_green.txt` and the four
   `independent_l612_<mutation>.txt` files; its exact density-scale
-  refutation is `l612_density_scale_finding.txt`.
+  refutation is `l612_density_scale_finding.txt`. L613's archive listings
+  are `frozen_listing_l613.txt` and
+  `frozen_l613_dependency_listing.txt`; its author output and byte comparison
+  are `author_l613_main.txt` and `author_l613_json_cmp.txt`; its independent
+  outputs are `independent_l613_green.txt` and the six
+  `independent_l613_<break>.txt` files. Its finding records are
+  `l613_check_count_finding.txt`, `l613_eulerian_scope_finding.txt`,
+  `l613_vertical_check_decoration.txt`,
+  `l613_exactness_note_finding.txt`, and
+  `l613_even_threshold_finding.txt`.
 
-The filed subjects are the complete pinned L610, L611, and L612 `statement:`
-fields, all notes on the pinned cards, their evidence notes, and every
-`_proof.md` present (L612 has one; L610 and L611 do not). L613 remains pending
-in the binding order below.
+The filed subjects are the complete pinned L610, L611, L612, and L613
+`statement:` fields, all notes on the pinned cards, their evidence notes, and
+every `_proof.md` present (L612 and L613 have one; L610 and L611 do not).
 
 ## Independence
 
-The L610, L611, and L612 filing-time command outputs are preserved respectively
+The L610, L611, L612, and L613 filing-time command outputs are preserved
+respectively
 in `harness/logs/filing_isolation.txt`,
 `harness/logs/filing_isolation_l611.txt`, and
-`harness/logs/filing_isolation_l612.txt`.
+`harness/logs/filing_isolation_l612.txt`, and
+`harness/logs/filing_isolation_l613.txt`.
 
-1. **Committed-clean isolation.** L612's final
+1. **Committed-clean isolation.** L613's final
    `git status --short --branch` printed only this authorized seed's report,
    harness/log, README, and plan changes; no path outside
    `.fractal/main.collatz.g1.verify_supply_package/` was modified.
@@ -112,7 +141,10 @@ in `harness/logs/filing_isolation.txt`,
    dependency filing was `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.
    At L612 filing, `HEAD` was the prior L611 report commit
    `14d23049655569aaf41e91195e9f6fd0b4c3aa7e`, and the parent tip was still
-   `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.
+   `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`. At L613 filing, `HEAD` was
+   the prior L612 report commit
+   `ce179cf4a9ca5cfa2fa29e4cc0d0b08c16d73db2`; the merge base and parent
+   tip were unchanged.
 3. **Resolving pin.** `git cat-file -e
    837cce4d04f7ea8f7e5a7578a0c5de1de2d27382^{commit}` succeeded.
 4. **Archived artifact.** L610 used a fresh `git archive` of its claim tree,
@@ -120,17 +152,34 @@ in `harness/logs/filing_isolation.txt`,
    its five-file claim/evidence tree, the pinned ESS PDF, the library index,
    and the ledger. L612 used a fresh archive of its claim/proof/evidence tree
    and ledger, plus a separate pinned archive of L29, L379, L580, and L611 for
-   the premise audit. The sorted listings are preserved in
+   the premise audit. L613 used a fresh archive of its claim/proof/evidence
+   tree and ledger, plus a separate pinned archive of L29, L379, L580, L611,
+   and L612 for the premise audit. The sorted listings are preserved in
    `frozen_listing.txt`, `filing_isolation_l611.txt`,
    `frozen_listing_l612.txt`, and
-   `frozen_l612_dependency_listing.txt`. Every judged corpus byte was read
+   `frozen_l612_dependency_listing.txt`, `frozen_listing_l613.txt`, and
+   `frozen_l613_dependency_listing.txt`. Every judged corpus byte was read
    from an archive of the frozen pin, never from a claim working tree.
 
+After the L613 verdict was filed, the final gate detected a parent advance
+from `cb89e6c3f02b6c8ac7b224321f5bde607701fdcc` to
+`0cf09ed5a783f1c286abeb5065dd58ad2fa94b2d`.  The corresponding merge-base
+advanced from `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9` to this vehicle's unchanged
+HEAD `ce179cf4a9ca5cfa2fa29e4cc0d0b08c16d73db2`.  Direct ancestry and graph
+checks show that parent merge `acebacb8` integrated this vehicle's already
+committed L610--L612 iterations outward; `HEAD` is now an ancestor of the
+parent, no parent commit entered this worktree, there is no `MERGE_HEAD`, and
+the frozen pin still resolves.  This is exactly the standing pre-adjudicated
+outward-integration case, so it creates no hold and does not retroactively
+change the filing-time dependency read.  The printed proof is
+`harness/logs/post_filing_parent_integration_l613.txt`.
+
 `fractal radio subs --json` printed `[]`. No subscription was created.
-Passive inbox listings showed UUIDs `9D82A4D4` and `2CA15BF1`, both from the
-commissioning parent at priority 7. Neither subject was KILL/STOP, so neither
-body was opened. No agent was spawned and no upstream branch was merged,
-pulled, rebased, or checked out.
+Passive inbox listings showed UUIDs `9D82A4D4`, `2CA15BF1`, and
+`B47D6761`, all from the commissioning parent (`9D82A4D4` and `2CA15BF1`
+at priority 7, `B47D6761` at priority 5). None had a
+KILL/STOP subject, so no body was opened. No agent was spawned and no upstream
+branch was merged, pulled, rebased, or checked out.
 
 ## L610 (a) Restatement
 
@@ -836,35 +885,312 @@ L580(b) and L611 carriers.
 
 ## L613 (a) Restatement
 
-Pending after L612.
+In L379's positive shortcut-\(T\) anchor coordinates, write an anchor as
+\(2^d m-1\), where \(d\ge1\) and \(m\) is odd, and put
+\[
+B_W=\exp\!\left((6(2W+1))^{3(2W+1)}(2W+2)\right),\qquad
+B_1=\exp(4\cdot18^9).
+\]
+The full pinned statement and its proof assert:
+
+- **Orbit-free word count.**  For every \(W\ge1\) and every ordered pair of
+  odd positive endpoint mantissas \((a,b)\), at most \(B_W\) positive
+  exponent words
+  \[
+  (d_0,\ldots,d_W,g_0,\ldots,g_{W-1})
+  \]
+  satisfy L580(b)'s endpoint-only bridge identity.  Consequently, for fixed
+  \(a,b,W\), at most \(B_W\) source depths \(d\) have \(W\)-th anchor
+  successor mantissa \(b\), without an orbit, divergence, or bank
+  hypothesis.  Summing over odd \(b\le M\) gives at most
+  \(\lceil M/2\rceil B_W\) such depths, uniformly in \(a\).
+- **Orbit census.**  On a divergent positive \(T\)-orbit, every ordered
+  mantissa pair \((a,b)\) at span \(W\) occurs at most \(B_W\) times.
+  Divergence is said to enter only through L29(i)'s pairwise distinctness,
+  which injects orbit occurrences into exponent words.
+- **Diversity and record laws.**  If \(D\) is the number of distinct
+  mantissas among
+  \(m_t,\ldots,m_{t+N+W-1}\), then
+  \(N\le D^2B_W\), and the \(W=1\) specialization gives
+  \(D\ge\sqrt{N/B_1}\).  Every \(N+1\)-anchor window therefore has record
+  at least
+  \[
+  2\left\lceil\sqrt{N/B_1}\right\rceil-1,
+  \]
+  uniformly in \(t\).
+- **Eulerian rate ceiling.**  For every \(D,B\ge1\), a word of length
+  \(D^2B+1\) over \(D\) symbols realizes every ordered pair exactly \(B\)
+  times.  This is obtained from an Eulerian circuit in the complete directed
+  multigraph with loops and \(B\) copies of every edge.  The card concludes
+  that pair multiplicity alone cannot force diversity, and hence an
+  odd-mantissa record, to grow faster than the square-root rate; it further
+  says rotation prevents this currency from producing an onset index or
+  forcing a mantissa to be rare.
+- **Price and scope.**  The exact logarithmic price is
+  \(\log B_1=4\cdot18^9=793437161472\), with the displayed decimal
+  \(\log_2B_1=1.144688\cdot10^{12}\).  The card says display (d) forces a
+  mantissa exceeding \(M\) “only once,” and the proof says “i.e. as soon
+  as,”
+  \[
+  \log_2N\ge\log_2B_1+
+     2\log_2\!\left(\frac{M+1}{2}\right).
+  \]
+  It explicitly confines the no-go to counts and rates purchased solely
+  with the ordered-pair multiplicity bound: no claim is made about height,
+  location, moving banks, the pd substream, recurrence, or a mechanism
+  carrying extra orbit structure.
+
+The card notes additionally compare the square-root law with L579 and other
+standing rows, disclaim novelty, and claim that its deterministic
+standard-library evidence driver is exact and performs thirteen checks in
+three parts plus the price display.  The proof's finite scan and histogram
+are expressly descriptive rather than a proof of any infinite-orbit
+quantifier.
 
 ## L613 (b) Checklist
 
-Pending after L612.
+- **"almost all" quietly upgraded to "all": cleared.**  The universal
+  endpoint-pair count is derived from coefficient-uniform ESS, not from the
+  finite scan.  No almost-all premise is promoted.
+- **induction that presupposes termination: not-applicable.**  No
+  termination induction occurs.
+- **probabilistic or averaging heuristics presented as proofs:
+  not-applicable.**  The count and pigeonhole are deterministic.  The
+  histogram is explicitly barred from supporting an inference.
+- **circular use of a statement equivalent to Collatz: cleared.**  The only
+  orbit input is conditional divergence plus L29(i)'s distinctness; the
+  claim does not assume that every orbit terminates.
+- **exceptional sets dropped from density arguments: not-applicable.**  No
+  density theorem or exceptional set is used.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:
+  cleared.**  The valuation ladder is applied to the
+  explicit integer bridge terms, and the dynamic implication is by L379's
+  integer anchor map.
+- **finite verification (~2^71) cited as more than base-case coverage:
+  cleared.**  The mathematical uniformity rests on the imported theorem and
+  an exact proof.  The finite author battery is identified as a seam check
+  only.
+- **convergence of a relaxed or averaged system standing in for the actual orbit:
+  not-applicable.**  No relaxed dynamics or convergence claim occurs.
+- **Model-class transport instead of entailment: not-applicable.**  No
+  certificate or axiom model is transported to a stronger class.  The
+  finite-to-infinite problem in (e) is instead a missing model construction,
+  recorded under consequence surfaces below.
+- **Uniformity over an infinite family asserted from finitely many instances:
+  cleared for the mathematical clause.**  Uniformity in
+  \(a,b,d,t\) comes from the coefficient-uniform ESS statement and whole-orbit
+  pair bound, not from the finite depth scan.  This clearance is conditional
+  on the cited import carriers; part (e) separately fails those dependency
+  edges.
+- **Consequence sentences are claim surfaces: refuted.**  Clause (f)'s
+  “only once” and the proof's “i.e. as soon as” identify a false threshold
+  for every even \(M\).  Also, rotating a finite Eulerian word does not by
+  itself prove the global infinite-sequence onset/rarity conclusions drawn
+  in (e).
+- **Sequence quantifiers carry inventory bounds in the claim text:
+  cleared.**  The relevant quantifiers \(W,N,t,D,B\), the \(N+W\) inventory,
+  and the finite Eulerian word length are stated.  The scope paragraph
+  explicitly restricts the no-go to pair-multiplicity currency.
+- **Reproducibility notes are claims: refuted.**  Fresh output contains
+  fourteen, not thirteen, PASS rows, and the driver is not wholly exact:
+  its price leg uses binary floating `math.log(2)` and `math.log2`.
+- **Verdict words spelled in full: cleared.**  The verdict below uses the
+  required full word.
+- **Certified-bracket functions fail loudly: not-applicable.**  The author
+  driver supplies no certified bracket function.  The independent
+  verifier's rational logarithm enclosure checks its ordering explicitly.
+- **A harness leg with no failing input is decoration: refuted.**  The author
+  check `Cp_vertical_family_low_landings_are_few` counts at most 260 sampled
+  depths and then tests only that this count is at most 260.  It still
+  passes when every sampled depth is declared a low landing, so it has no
+  failing input for the advertised vertical-family behavior.
+
+The neighboring orbit-statistics/deduplication discipline is
+not-applicable: the finite orbit scan is not used as a probability law.
+The neighboring evidence-must-test-its-own-clauses discipline fails for the
+decorative vertical-family check and for the inaccurate check-count and
+exactness notes.
 
 ## L613 (c) Weakest steps
 
-Pending after L612.
+1. **Uniform word count.**  After fixing \(a,b,W\), the bridge has two odd
+   terms and \(2W\) even terms whose positive 2-adic valuations are strictly
+   increasing.  A vanishing proper subsum cannot contain zero or one odd
+   term; if it contains both, its nonempty all-even complement would vanish,
+   again impossible by the unique least valuation.  This last case correctly
+   uses the full bridge identity.  Normalization gives \(2W+1\) nonconstant
+   coordinates in a group independent of \(a,b\); ratio recovery supplies a
+   valuation left inverse and hence injectivity and rank \(2W+1\).  L611's
+   coefficient-uniform ESS bound then gives \(B_W\).  Distinct initial
+   depths give distinct words.  These steps survived direct symbolic and
+   exact-arithmetic attack, conditional on L580(b), L611, and L612.
+2. **Occurrence injection and window pigeonhole.**  L29(i) makes distinct
+   orbit positions distinct anchors, so two occurrences with the same
+   source mantissa and exponent word cannot coincide.  Among \(N\) span-\(W\)
+   pairs there are at most \(D^2\) ordered values, each occurring at most
+   \(B_W\) times, giving \(N\le D^2B_W\).  The pinned proof's sentence
+   “\(B_W\) increases in \(W\), so \(W=1\) is best” omits one necessary
+   move: apply the \(W=1\) bound to the first \(N+1\) anchors inside the
+   stated \(N+W\) window.  That subset argument repairs the line and yields
+   \(D\ge\sqrt{N/B_1}\).  Since \(D\) distinct positive odds have maximum at
+   least \(2D-1\), the record display follows.
+3. **Sharpness and its scope.**  The finite rate ceiling is exact.  A
+   structurally disjoint construction concatenates, in FKM order, the
+   length-one and length-two Lyndon words over \(D\) symbols to form an
+   order-two de Bruijn cycle; repeating it \(B\) times and closing it gives
+   the required \(D^2B+1\)-letter word.  Direct pair counting confirms each
+   ordered pair exactly \(B\) times.  This proves that the finite
+   pair-inventory pigeonhole cannot improve on square-root diversity.  It
+   does not, without an additional extension argument and a definition of
+   the proposed onset, justify every infinite-sequence consequence appended
+   in the pinned proof.
 
 ## L613 (d) Strongest attack
 
-Pending after L612.
+The strongest attack succeeds directly against clause (f).  Let \(M=2h\)
+be even.  The record display in (d) exceeds \(M\) exactly when
+\[
+2\left\lceil\sqrt{N/B_1}\right\rceil-1>2h,
+\]
+equivalently \(\sqrt{N/B_1}>h\), not only when
+\(\sqrt{N/B_1}\ge h+\tfrac12\).  For the card's inventory value
+\(M=1000\), choose an integer \(N\) with
+\[
+250000\,B_1<N<\left(\frac{1001}{2}\right)^2B_1.
+\]
+Such an integer exists because the interval has length
+\(\frac{2001}{4}B_1>1\).  Then (d) already forces a record at least 1001,
+while \(N\) remains below clause (f)'s asserted threshold.  Thus the
+threshold is exact for odd \(M\) (up to the immaterial unattainable equality)
+but only sufficient for even \(M\); “only once” and “i.e. as soon as” are
+false.  The exact derivation is preserved in
+`harness/logs/l613_even_threshold_finding.txt`.
+
+A second attack finds a load-bearing gap in the negative content of (e).
+The Eulerian construction produces a finite word.  No infinite word over
+the same \(D\)-symbol alphabet can obey a finite global cap on every ordered
+pair: among infinitely many adjacent pairs, one of the \(D^2\) pair types
+must occur infinitely often.  Therefore rotation of the finite word is not
+itself a model of the infinite-sequence premise and does not prove the
+stated onset and rarity conclusions.  Limited versions are repairable:
+surrounding any finite admissible block by never-reused fresh symbols embeds
+it arbitrarily far into an infinite pair-cap word, and
+\[
+a,b_1,a,b_2,a,b_3,\ldots
+\]
+with all \(b_i\) fresh has pair multiplicity one while \(a\) has density
+\(1/2\).  These constructions support specific no-position and no-rarity
+statements, but the pinned proof neither gives them nor defines which onset
+property its universal no-go excludes.  The finite square-root rate ceiling
+itself survives, and the card correctly does **not** extend that ceiling to
+mechanisms carrying more than pair multiplicity.  The audit record is
+`harness/logs/l613_eulerian_scope_finding.txt`.
+
+Fresh execution of the frozen author driver printed fourteen PASS rows,
+`FAILURES: none`, exited zero, and produced a byte-identical `results.json`
+(SHA-256
+`50308b7c398870c46603162639ba480e406402f248896986dcc4b6f5f51b9b9e`).
+That run also exposes three evidence-surface failures: the evidence index
+says thirteen checks; its “exact” price calculation uses binary floats; and
+`Cp_vertical_family_low_landings_are_few` is the tautology
+`max_vertical <= DMAX`.  The corresponding logs are
+`author_l613_main.txt`, `author_l613_json_cmp.txt`,
+`l613_check_count_finding.txt`, `l613_exactness_note_finding.txt`, and
+`l613_vertical_check_decoration.txt`.
+
+The independent exact rerun was:
+
+```sh
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128
+```
+
+It printed 24/24 checks and `RESULT PASS` in
+`harness/logs/independent_l613_green.txt`.  Every decision used `int` or
+`Fraction`; the \(\log2\) price was enclosed by exact rational partial sums.
+The structurally disjoint reproduction leg used FKM Lyndon concatenation,
+not the author's Hierholzer adjacency-stack walk.  It also directly
+enumerated exponent words, recovered rank by a valuation left inverse,
+generated real anchors algebraically rather than by the author's
+enumeration route, checked bounded windows, and constructed the fresh-symbol
+infinite extensions.
+
+Six bounded mutations—`drop-loops`, `word-length`, `force-faster`,
+`swap-d2`, `drop-distinctness`, and `drop-odd-step`—each printed a named
+failure and `RESULT FAIL` and exited nonzero.  The real `swap-d2` witness is
+the \(2^{64}-1\), \(W=1\), \(N=50\), \(t=80\) window with
+\(D=47,B=1\); the real `drop-distinctness` witness repeats source anchor 1
+at indices 129 and 130.  Every run included
+\(2^n-1,2^n-3,2^n-5\) for \(n=64,257,1024,2000\).  Commands, failing
+inputs, disjointness, and exactness are preserved in `harness/README.md`;
+all seven outputs are under `harness/logs/independent_l613_*`.
 
 ## L613 (e) Dependencies
 
-Pending after L612.
+The filing-time parent-ledger read and pin-to-live comparisons are preserved
+in `harness/logs/live_dependency_check_l613.txt`.  The parent tip was
+`cb89e6c3f02b6c8ac7b224321f5bde607701fdcc`.  L29, L379, L580, L611, and
+L612 were byte-identical between the frozen pin and live parent.  L613's
+live card differed only in its `updated` metadata and a roadmap link to
+L614; its statement, proof, evidence, and declared dependencies were
+unchanged.  Accordingly the frozen and live dependency readings below are
+the same; the roadmap-only move creates no hold.
+
+L613 declares exactly `[L29, L379, L580, L611, L612]`.
+
+- **L29(i): satisfied.**  Its pairwise-distinctness clause is used exactly
+  at the orbit-occurrence injection, and its live ledger row meets the
+  external dependency threshold with no stale mark.
+- **L379: satisfied.**  Its positive shortcut-\(T\) anchor coordinates and
+  THEOREM U carry the dynamical form, and its live ledger row meets the
+  threshold with no stale mark.
+- **L580(b): failed.**  The endpoint-only bridge identity is load-bearing
+  and is cited rather than reproved.  L580 is outside this four-row batch and
+  its live row is tier 0, so the contract makes this edge fail outright.
+  L580's earlier refuted-as-stated adjudication left the particular bridge
+  algebra standing, but fragment survival does not satisfy the external
+  dependency rule.
+- **L611: failed under the batch rule.**  Coefficient-uniform ESS and the
+  \(B_W\) specialization are load-bearing.  L611 was audited earlier in this
+  report and filed `refuted-as-stated`; hence the cited row did not pass.
+  Its ESS theorem and \(B_W\) specialization survived that refutation, but
+  the frozen row as a whole did not.
+- **L612: failed under the batch rule.**  Its normalization, fixed
+  rank-\(2W+1\) group, nondegeneracy transfer, and visit-once assembly are
+  explicitly imported.  L612 was audited immediately before L613 and filed
+  `refuted-as-stated`; hence this batch-internal edge also does not pass.
+  The cited algebraic fragments survived, but that does not change the
+  row-level rule.
+
+The published ESS theorem is literature carried through L611, not a separate
+ledger row.  There is no citation cycle.  Part (e) therefore fails
+independently at L580, L611, and L612 under both the frozen and live-card
+readings.
 
 ## L613 Verdict
 
-Pending after L612.
+**refuted-as-stated**
+
+The full pinned subject is false because clause (f) states an incorrect exact
+threshold for every even \(M\).  Independently, the pinned proof does not
+entail the infinite-sequence onset/rarity no-go from its finite Eulerian word,
+three evidence notes/checks fail their own claims, and three load-bearing
+dependency edges fail part (e).  Conditional on repaired, passing L580(b),
+L611, and L612 carriers, the orbit-free pair count, vertical-family bound,
+orbit census, diversity inequality, window-record law, finite Eulerian
+sharpness construction, and square-root ceiling survived the strongest
+attacks.  The no-go's stated restriction to pair-multiplicity currency also
+survived; no ceiling on richer mechanisms was claimed.
 
 ## Batch ordering
 
-The binding order is L610, L611, L612, L613. L610 and L611 are filed in that
-order, followed by L612; all three are `refuted-as-stated`. L613 remains last.
-L612's L611 citation is batch-internal and would satisfy part (e) only if L611
-passed earlier in this report; it did not. L580 is outside this batch, so
-L612 cannot use the batch-internal rule for it, just as L591 is outside the
-batch for L610. There are no citation cycles.
+The binding order was L610, L611, L612, L613, and all four rows are now filed
+in that order as `refuted-as-stated`.  L612's L611 citation and L613's
+L611/L612 citations are batch-internal and would satisfy part (e) only when
+the earlier cited row passed; none did.  L591 and L580 are outside this
+batch, so the batch-internal rule cannot repair those external edges.  There
+are no citation cycles and no docket row remains undischarged.
 
 ***

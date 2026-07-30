@@ -1,6 +1,6 @@
-# L610--L612 independent verification harness
+# L610--L613 independent verification harness
 
-This harness audits the frozen L610, L611, and L612 cards at commit
+This harness audits the frozen L610, L611, L612, and L613 cards at commit
 `837cce4d04f7ea8f7e5a7578a0c5de1de2d27382`. It is
 standard-library-only.
 
@@ -262,3 +262,98 @@ cmp "$L612_NODE/tmp/author_l612_results.json" "$L612_EVID/results.json"
 
 The finite author run checks algebraic and combinatorial seams; it does not
 prove ESS or the divergent-orbit quantifier.
+
+## L613 pair-uniform census and Eulerian ceiling
+
+The independent L613 leg is standard-library-only. The filed run used the
+scratch venv recorded in `logs/venv_bootstrap_l613.txt`; `python3` below may be
+replaced by that venv's interpreter.
+
+```sh
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128
+```
+
+Its named failing inputs use the same finite bounds:
+
+```sh
+# Delete loops from the complete directed multigraph.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break drop-loops
+
+# Claim D^2 B rather than D^2 B + 1 vertices in the linear word.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break word-length
+
+# Demand a record 2D+1, strictly above the extremal word's 2D-1.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break force-faster
+
+# Replace the ordered-pair inventory D^2 by D.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break swap-d2
+
+# Assert occurrence injection after deleting L29(i)'s distinctness input.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break drop-distinctness
+
+# Replace the least possible record of D distinct positive odds, 2D-1, by D.
+python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l613.py \
+  --saturation-max-n 2000 --max-anchor-hops 160 --max-span 3 \
+  --max-window-n 50 --max-word-parameter 5 --max-word-depth 40 \
+  --fresh-symbol-count 500 --log-terms 128 --break drop-odd-step
+```
+
+Every mutation run must print `RESULT FAIL` and exit nonzero. The green run
+prints 24/24 and `RESULT PASS`. All seven runs include
+`2^N-1, 2^N-3, 2^N-5` for
+`N in {64,257,1024,2000}`. The `swap-d2` failure is the real-anchor window
+`2^64-1`, `W=1`, `N=50`, `t=80`, `D=47`, `B=1`; the
+`drop-distinctness` failure is the repeated source anchor 1 at indices 129 and
+130.
+
+All verdict-bearing calculations use exact Python `int` or
+`fractions.Fraction`. In particular, the price check encloses
+\(\log 2=\sum_{k\ge1}(k2^k)^{-1}\) between exact rational bounds; no
+floating-point value enters a decision.
+
+The author's sharpness leg builds the complete directed multigraph and walks it
+with Hierholzer's mutable adjacency stacks. This verifier constructs the
+order-two de Bruijn cycle by the closed FKM concatenation of the Lyndon words
+whose lengths divide two, then verifies its pair multiset with `Counter`.
+These routes share neither edge-walk state nor adjacency mutation and are
+structurally disjoint. The same leg directly enumerates all exponent words in
+its stated finite box, certifies rank by a valuation left inverse, checks real
+anchor windows at realized multiplicity, and supplies explicit fresh-symbol
+infinite extensions for the finite/infinite scope seam.
+
+## L613 author reproduction
+
+The frozen author driver and byte comparison are:
+
+```sh
+L613_NODE=.fractal/main.collatz.g1.verify_supply_package
+L613_FROZEN="$L613_NODE/tmp/frozen_837cce4d_l613"
+L613_EVID="$L613_FROZEN/math/g1_tower/L613_pair_uniform_census_rate/evidence"
+"$L613_NODE/tmp/venv_l613_48_4/bin/python" "$L613_EVID/main.py" \
+  --root "$L613_FROZEN" \
+  --output "$L613_NODE/tmp/author_l613_results.json"
+cmp "$L613_NODE/tmp/author_l613_results.json" "$L613_EVID/results.json"
+```
+
+The run prints fourteen `PASS` rows and byte-matches `results.json`. That
+reproduces the separate card-note finding: the pinned evidence index advertises
+“thirteen checks,” while both source enumeration and fresh output give
+fourteen.

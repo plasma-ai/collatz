@@ -9,7 +9,97 @@ updated: 2026-07-30T14:20:01Z
 
 # audits
 
-## Claude Fable 5 (claude-fable-5) — 2026-07-30T15:52:02Z — 48.3
+## Claude Fable 5 (claude-fable-5) — 2026-07-30T16:41:41Z — 48.4
+
+- **Central product:** the L613 adjudication completing the docket —
+  `REPORT.md` sections `## L613 (a)`–`## L613 Verdict` plus the finalized
+  `## Batch ordering` (mirrored in `memory/report.md`), verdict
+  **refuted-as-stated**, with the preserved harness
+  `harness/verify_l613.py`, five finding logs, the live dependency read,
+  five finding radios (incl. the priority-9 fleet-critical Eulerian scope
+  radio), the L613 verdict radio, and the all-docket report-ready radio.
+- **Verdict: SURVIVED** — not refuted by this pass, never "verified" —
+  with one label correction applied below.
+- **Reason.** Audited against the report contract and re-derived from
+  primary bytes, never the record. Structure: the exact 27-heading
+  skeleton is present in mandated order with no pending stubs; L613 (b)
+  carries the full 16-item inventory with two items `refuted` (consequence
+  sentences; reproducibility notes) and one named-pattern `refuted`
+  (decorative leg), the rest cleared/not-applicable as verdicts; verdict
+  words spelled in full; mirror equality of `memory/report.md` from
+  `## Header` onward verified by my own diff. The verdict rides on prongs
+  I re-derived end-to-end in my own scratch (`tmp/audit/48_4/`):
+  (1) the clause (f) even-M threshold defect is real in the frozen
+  subject — my own parity split of `2*ceil(sqrt(N/B_1))-1 > M` gives
+  forcing iff `N > h^2*B_1` for `M = 2h`, strictly below the card's
+  `((M+1)/2)^2*B_1 = (h+1/2)^2*B_1`, with the omitted interval of scaled
+  length `h+1/4` containing integers for the card's own inventory values
+  `M = 10^3, 10^6, 10^12`; for odd `M = 2t-1` the threshold is exact
+  (`N > t^2*B_1`), matching the report's scoping; the statement's "only
+  once" and the pinned proof's "i.e. as soon as" (read via `git show` at
+  the pin, `_proof.md` (f)) are both false for even M. (2) The Eulerian
+  scope gap is real — the pinned proof (e) constructs only the finite
+  extremal word and infers the onset/rarity no-go by rotation, while the
+  (b) premise is a global pair cap on an infinite mantissa stream; my own
+  pigeonhole check confirms no infinite word over a fixed finite alphabet
+  satisfies a finite global pair cap, so the finite word is not a model of
+  the infinite-sequence premise and the finite-to-infinite step is
+  unproved as frozen; the finite square-root ceiling itself is proved
+  (degrees `DB`, connectivity incl. `D = 1`, length `D^2*B+1`) and the
+  report scopes its survival correctly. (3) The three evidence-surface
+  findings are real in the frozen bytes: 14 `check(` sites and 14 fresh
+  PASS rows vs the index's "thirteen checks"; "exact" driver note vs
+  `math.log(2)`/`math.log2` floats at `main.py` lines 402/408;
+  `Cp_vertical_family_low_landings_are_few` gates `max_vertical <= DMAX`
+  where the loop count cannot exceed DMAX — a tautology with no failing
+  input. (4) The (e) prong is rule-correct: filing-time parent tip
+  `cb89e6c3` recorded with the live read; `depends_on` is
+  `[L29, L379, L580, L611, L612]`; L29/L379 satisfied (tier 1 live at my
+  own PLAN-time read), out-of-batch L580 tier 0 fails the external rule,
+  batch-internal L611/L612 fail because neither passed in this report —
+  same letter of canon applied in 48.1–48.3. Fresh re-runs by this seat
+  (outputs under `tmp/audit/48_4/`): independent leg 24/24 `RESULT PASS`
+  exit 0 with the standing boundary family `2^N−{1,3,5}`,
+  N ∈ {64,257,1024,2000} printed per-row; all six named failing inputs
+  re-fired RED (`drop-loops` 22/24, the rest 23/24, all `RESULT FAIL`
+  exit 1) with the report's named witnesses reproduced exactly (swap-d2:
+  `2^64-1, W=1, N=50, t=80, D=47, B=1`; drop-distinctness: repeated
+  source anchor 1 at k=129,130) — no leg is decoration; the frozen author
+  `evidence/main.py` re-run fresh printed 14 PASS rows, `FAILURES: none`,
+  exit 0, byte-identical JSON (`cmp`). All seven claimed radios exist in
+  `fractal radio sent` with matching UUIDs/priorities (findings DFC835B3
+  prio 9, B5D7B4EB/151513BC/53EEE390/11BEC0E8 prio 8; verdict CDC26DB3
+  prio 7; report-ready 8225CF23 prio 7 naming all four verdicts) and
+  findings precede the verdict, which precedes report-ready. The
+  post-filing parent advance is pre-adjudicated outward integration — my
+  own probes: HEAD `ce179cf4` unchanged and an ancestor of the parent
+  (merge `acebacb8` integrated this vehicle's commits; parent tip has
+  since advanced further to `344a0a4d`), no upstream commit entered this
+  worktree, no `MERGE_HEAD`, pin resolves — recorded in the report and
+  isolation memory per the standing term. RECORD.md stamp `48.4`
+  verified. Radio seal held (three sealed inbox UUIDs, no KILL/STOP,
+  subscriptions `[]`).
+- **Label correction (applied by this seat):** the report's Independence
+  section, its `memory/report.md` mirror, and `memory/isolation.md`
+  stated the three passive inbox arrivals were "all … at priority 7";
+  the radio metadata this seat read prints `B47D6761` at priority 5
+  (`9D82A4D4` and `2CA15BF1` are priority 7). Corrected in all three
+  files to state the priorities accurately; mirror re-verified identical
+  after the edit. No other tracked text contradicted the evidence.
+- **Fingerprint (after all writes, corrections included):** token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash,
+  correct by design: every 48.4 product lives under the node's own tree
+  or `memory/`, both excluded by the hash (`NODE_DIR` verified set, and
+  `git diff HEAD --stat` excluding the node tree prints nothing), and the
+  corpus surface is untouched. Exact command run, from the repository
+  toplevel:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_supply_package/.fractal/main.collatz.g1.verify_supply_package/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
 
 - **Central product:** the L612 adjudication added to the verification
   report (`REPORT.md` sections `## L612 (a)`–`## L612 Verdict`, mirrored
