@@ -1,0 +1,49 @@
+{
+  "actual_prefix_anchor": {
+    "G": true,
+    "N": 4992586554988,
+    "W2": true,
+    "W2_lhs_bits": 4992586555158,
+    "W2_rhs_bits": 370,
+    "determinant": 2,
+    "determinant_power_gcd": 1,
+    "digits": [
+      7,
+      1,
+      1
+    ],
+    "j": 27,
+    "r": 24
+  },
+  "arithmetic_model": "Python unbounded integers + Fraction; no floats",
+  "constants": {
+    "constant": "16098367/500",
+    "endpoint": "1382635079/1250",
+    "log_coefficient": "336294091/10000",
+    "q_coefficient": "2528527/1000"
+  },
+  "d0": 4194304,
+  "failures": [],
+  "fibonacci_index": 34,
+  "fibonacci_value": 5702887,
+  "gcd_rows": [
+    {
+      "determinant": 2,
+      "gcd": 1
+    },
+    {
+      "determinant": 3,
+      "gcd": 1
+    },
+    {
+      "determinant": 5,
+      "gcd": 1
+    }
+  ],
+  "j0": 36,
+  "monotonicity_certificate": true,
+  "mutation": "none",
+  "precondition": true,
+  "python": "3.13.12",
+  "status": "pass"
+}

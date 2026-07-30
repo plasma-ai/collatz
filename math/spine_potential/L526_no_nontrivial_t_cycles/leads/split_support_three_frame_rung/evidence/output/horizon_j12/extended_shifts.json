@@ -1,0 +1,1927 @@
+{
+  "arithmetic": "exact integers",
+  "tested_failures": 80,
+  "newly_closed": 0,
+  "rows": [
+    {
+      "input": {
+        "r": 1,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          2,
+          111199
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 1,
+        "t": 55599,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          1,
+          111199
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 1,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          1,
+          111199
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 111,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          175,
+          111089
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 1111,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          1760,
+          110089
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 3864,
+        "t": 46139,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          6124,
+          107336
+        ],
+        "single": [
+          -1,
+          73128,
+          65062
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          8811,
+          105641
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 55599,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          8810,
+          105641
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          8810,
+          105641
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 83399,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          8811,
+          105641
+        ],
+        "single": [
+          1,
+          132184,
+          27802
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 83399,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          8810,
+          105641
+        ],
+        "single": [
+          1,
+          132184,
+          27802
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 5559,
+        "t": 83399,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          8810,
+          105641
+        ],
+        "single": [
+          1,
+          132184,
+          27802
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 13816,
+        "t": 51223,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -7,
+          21897,
+          97384
+        ],
+        "single": [
+          -1,
+          81186,
+          59978
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          22805,
+          96812
+        ],
+        "single": [
+          1,
+          126526,
+          31372
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          5,
+          22805,
+          96812
+        ],
+        "single": [
+          -1,
+          126525,
+          31372
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          22804,
+          96812
+        ],
+        "single": [
+          1,
+          126526,
+          31372
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "pair": [
+          1,
+          22804,
+          96812
+        ],
+        "single": [
+          -1,
+          126525,
+          31372
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          22804,
+          96812
+        ],
+        "single": [
+          1,
+          126526,
+          31372
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 14388,
+        "t": 79829,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -5,
+          22804,
+          96812
+        ],
+        "single": [
+          -1,
+          126525,
+          31372
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 20938,
+        "t": 97281,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -7,
+          33185,
+          90262
+        ],
+        "single": [
+          -1,
+          154186,
+          13920
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 27799,
+        "t": 83399,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          44060,
+          83401
+        ],
+        "single": [
+          1,
+          132184,
+          27802
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 27799,
+        "t": 100079,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          44060,
+          83401
+        ],
+        "single": [
+          -1,
+          158621,
+          11122
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 27799,
+        "t": 105639,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          44060,
+          83401
+        ],
+        "single": [
+          1,
+          167434,
+          5562
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 27799,
+        "t": 105639,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          44060,
+          83401
+        ],
+        "single": [
+          -1,
+          167433,
+          5562
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 38819,
+        "t": 93068,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          61527,
+          72381
+        ],
+        "single": [
+          1,
+          147509,
+          18133
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 38819,
+        "t": 93068,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          61526,
+          72381
+        ],
+        "single": [
+          1,
+          147509,
+          18133
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 38819,
+        "t": 93068,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          61526,
+          72381
+        ],
+        "single": [
+          1,
+          147509,
+          18133
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 1,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          1,
+          111200
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 111,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          1,
+          176,
+          111090
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 111,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          175,
+          111090
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 1111,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          1,
+          1761,
+          110090
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 1111,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          1760,
+          110090
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 5559,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          8810,
+          105642
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 11119,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          1,
+          17623,
+          100082
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 100079,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          158621,
+          11122
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 105639,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          1,
+          167434,
+          5562
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 105639,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          167433,
+          5562
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 110087,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          174483,
+          1114
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 111087,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          -1,
+          176068,
+          114
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 55599,
+        "t": 111199,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          88122,
+          55601
+        ],
+        "single": [
+          1,
+          176246,
+          2
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          107616,
+          43302
+        ],
+        "single": [
+          1,
+          9093,
+          105464
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          5,
+          107616,
+          43302
+        ],
+        "single": [
+          -1,
+          9092,
+          105464
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          107615,
+          43302
+        ],
+        "single": [
+          1,
+          9093,
+          105464
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "pair": [
+          1,
+          107615,
+          43302
+        ],
+        "single": [
+          -1,
+          9092,
+          105464
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          107615,
+          43302
+        ],
+        "single": [
+          1,
+          9093,
+          105464
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 67898,
+        "t": 5737,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -5,
+          107615,
+          43302
+        ],
+        "single": [
+          -1,
+          9092,
+          105464
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 75857,
+        "t": 18607,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          120231,
+          35343
+        ],
+        "single": [
+          1,
+          29491,
+          92594
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 75857,
+        "t": 18607,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          120230,
+          35343
+        ],
+        "single": [
+          1,
+          29491,
+          92594
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 75857,
+        "t": 18607,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          120230,
+          35343
+        ],
+        "single": [
+          1,
+          29491,
+          92594
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 78593,
+        "t": 38039,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          124566,
+          32607
+        ],
+        "single": [
+          1,
+          60290,
+          73162
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 80656,
+        "t": 16964,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          127837,
+          30544
+        ],
+        "single": [
+          1,
+          26887,
+          94237
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 80656,
+        "t": 16964,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          127836,
+          30544
+        ],
+        "single": [
+          1,
+          26887,
+          94237
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 80656,
+        "t": 16964,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          127836,
+          30544
+        ],
+        "single": [
+          1,
+          26887,
+          94237
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 81082,
+        "t": 29279,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          128511,
+          30118
+        ],
+        "single": [
+          1,
+          46406,
+          81922
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 81357,
+        "t": 9990,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          5,
+          128948,
+          29843
+        ],
+        "single": [
+          -1,
+          15833,
+          101211
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 81357,
+        "t": 9990,
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "pair": [
+          1,
+          128947,
+          29843
+        ],
+        "single": [
+          -1,
+          15833,
+          101211
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 81357,
+        "t": 9990,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -5,
+          128947,
+          29843
+        ],
+        "single": [
+          -1,
+          15833,
+          101211
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 83399,
+        "t": 5559,
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "pair": [
+          7,
+          132184,
+          27801
+        ],
+        "single": [
+          -1,
+          8810,
+          105642
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 83399,
+        "t": 11119,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          132184,
+          27801
+        ],
+        "single": [
+          1,
+          17623,
+          100082
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 83399,
+        "t": 27799,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          132184,
+          27801
+        ],
+        "single": [
+          1,
+          44060,
+          83402
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 83630,
+        "t": 6577,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          132550,
+          27570
+        ],
+        "single": [
+          1,
+          10424,
+          104624
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 84675,
+        "t": 46403,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          134207,
+          26525
+        ],
+        "single": [
+          1,
+          73547,
+          64798
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 84675,
+        "t": 46403,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          134206,
+          26525
+        ],
+        "single": [
+          1,
+          73547,
+          64798
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 84675,
+        "t": 46403,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          134206,
+          26525
+        ],
+        "single": [
+          1,
+          73547,
+          64798
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 95317,
+        "t": 24300,
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "pair": [
+          -7,
+          151073,
+          15883
+        ],
+        "single": [
+          -1,
+          38514,
+          86901
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 27799,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          158622,
+          11121
+        ],
+        "single": [
+          1,
+          44060,
+          83402
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 27799,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          158621,
+          11121
+        ],
+        "single": [
+          1,
+          44060,
+          83402
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 27799,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          158621,
+          11121
+        ],
+        "single": [
+          1,
+          44060,
+          83402
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          158622,
+          11121
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 55599,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          158621,
+          11121
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 100079,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          158621,
+          11121
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 105639,
+        "t": 27799,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          167433,
+          5561
+        ],
+        "single": [
+          1,
+          44060,
+          83402
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 105639,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -7,
+          167433,
+          5561
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 110087,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          174484,
+          1113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 110087,
+        "t": 55599,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          174483,
+          1113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 110087,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          174483,
+          1113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 111087,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          5,
+          176069,
+          113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 111087,
+        "t": 55599,
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "pair": [
+          1,
+          176068,
+          113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 111087,
+        "t": 55599,
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "pair": [
+          -5,
+          176068,
+          113
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": false
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    },
+    {
+      "input": {
+        "r": 111199,
+        "t": 55599,
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "pair": [
+          7,
+          176246,
+          1
+        ],
+        "single": [
+          1,
+          88122,
+          55602
+        ],
+        "dominant": true
+      },
+      "closed_shift_minus2_plus2": false,
+      "first_certificates": []
+    }
+  ]
+}

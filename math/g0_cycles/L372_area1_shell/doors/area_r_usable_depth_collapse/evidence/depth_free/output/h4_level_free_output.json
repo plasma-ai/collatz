@@ -1,0 +1,222 @@
+{
+  "arithmetic_model": "Python unbounded integers; exact residues modulo 2^(2p_r+1)",
+  "direct_height_shape_rows": [
+    {
+      "first": [
+        [
+          358,
+          -1
+        ]
+      ],
+      "first_expected": [
+        [
+          358,
+          -1
+        ]
+      ],
+      "j": 8,
+      "r": 6,
+      "second": [
+        [
+          411,
+          -1
+        ]
+      ],
+      "second_expected": [
+        [
+          411,
+          -1
+        ]
+      ]
+    },
+    {
+      "first": [
+        [
+          16265,
+          -1
+        ]
+      ],
+      "first_expected": [
+        [
+          16265,
+          -1
+        ]
+      ],
+      "j": 10,
+      "r": 8,
+      "second": [
+        [
+          16930,
+          -1
+        ]
+      ],
+      "second_expected": [
+        [
+          16930,
+          -1
+        ]
+      ]
+    }
+  ],
+  "exact_actual_exception_certificate": {
+    "A": 190555,
+    "A_minimal_exact": true,
+    "G": true,
+    "H4_height_condition": false,
+    "N_r": 15879918,
+    "W2": true,
+    "W2_lhs_bits": 15880012,
+    "W2_rhs_bits": 198,
+    "a_j": 1,
+    "certified_selector_exception": true,
+    "exact_last_term_floor": -301994,
+    "expected_floor": -301994,
+    "j": 15,
+    "q_j_minus_2": 10781272,
+    "r": 13,
+    "tau": 10590736,
+    "three_A": 571665,
+    "tie_slice_active": true
+  },
+  "excluded_actual_pair": {
+    "N_r": 15879918,
+    "a_j": 1,
+    "detected": true,
+    "exact_last_term_floor": -301994,
+    "j": 15,
+    "r": 13,
+    "rigorous_lower_bound": -381075,
+    "two_p_r": 603988
+  },
+  "failures": [],
+  "last_floor_rows": [
+    {
+      "a_j": 2,
+      "j": 8,
+      "m": 2,
+      "r": 6,
+      "rigorous_lower_bound": 378,
+      "strict": true,
+      "two_p_r": 168
+    },
+    {
+      "a_j": 2,
+      "j": 11,
+      "m": 3,
+      "r": 8,
+      "rigorous_lower_bound": 99961,
+      "strict": true,
+      "two_p_r": 2108
+    },
+    {
+      "a_j": 1,
+      "j": 12,
+      "m": 4,
+      "r": 8,
+      "rigorous_lower_bound": 149139,
+      "strict": true,
+      "two_p_r": 2108
+    },
+    {
+      "a_j": 4,
+      "j": 16,
+      "m": 3,
+      "r": 13,
+      "rigorous_lower_bound": 68049665,
+      "strict": true,
+      "two_p_r": 603988
+    }
+  ],
+  "low_slice_parity_audit": {
+    "E_tau": 82,
+    "E_tau_lt_b": true,
+    "N_r": 38,
+    "all_valid_rows_have_unique_low_minimum": true,
+    "b": 89,
+    "digits": [
+      1,
+      1,
+      1,
+      2,
+      10,
+      1
+    ],
+    "equal_first_pair_letter_valid_rows": 0,
+    "equal_first_pair_rows": 40,
+    "j": 5,
+    "letter_valid_rows": 1713,
+    "r": 3,
+    "tau": 51,
+    "unique_minimum_violations": 0
+  },
+  "mutation": "none",
+  "python": "3.13.12",
+  "status": "pass",
+  "synthetic_exhaustive_audit": {
+    "cases_checked": 11661,
+    "domain": "r=5; a_2..a_5 in {1,2,3}; a_6 in {4,5}; a_7..a_9 in {1,2,3}; W1 and automatic-case filters; q_j <= 20000",
+    "expected_cases": 11661
+  },
+  "valuation_rows": [
+    {
+      "K_congruence": true,
+      "N_r": 212,
+      "Q1": 306,
+      "Q2": 253,
+      "expected": [
+        84,
+        168
+      ],
+      "j": 8,
+      "parity": "even",
+      "r": 6,
+      "v2_X": 84,
+      "v2_Y": 168
+    },
+    {
+      "K_congruence": true,
+      "N_r": 21544,
+      "Q1": 63069,
+      "Q2": 62404,
+      "expected": [
+        1054,
+        2108
+      ],
+      "j": 11,
+      "parity": "even",
+      "r": 8,
+      "v2_X": 1054,
+      "v2_Y": 2108
+    },
+    {
+      "K_congruence": true,
+      "N_r": 21544,
+      "Q1": 94936,
+      "Q2": 94271,
+      "expected": [
+        1054,
+        2108
+      ],
+      "j": 12,
+      "parity": "even",
+      "r": 8,
+      "v2_X": 1054,
+      "v2_Y": 2108
+    },
+    {
+      "K_congruence": true,
+      "N_r": 15879918,
+      "Q1": 42934559,
+      "Q2": 42744022,
+      "expected": [
+        301994,
+        603988
+      ],
+      "j": 16,
+      "parity": "odd",
+      "r": 13,
+      "v2_X": 301994,
+      "v2_Y": 603988
+    }
+  ]
+}
