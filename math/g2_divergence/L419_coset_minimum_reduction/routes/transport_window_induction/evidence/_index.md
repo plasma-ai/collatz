@@ -9,18 +9,31 @@ desc: |
   untested spine steps are covered by the sibling
   ladder_step_closure evidence leg. loss_law.py carries the
   loss-law reconciliation, guarded census, anti-telescope,
-  redundancy, rigidity, and exponent checks. Route evidence
-  only: no claim, tier, adoption, ranking, or missing minimum
-  bound.
+  redundancy, rigidity, and exponent checks.
+  drifted_transport.py carries the drifted-family identification,
+  sign-split floors, and the four workshop kills; three_twist.py
+  carries the conductor congruence and the 3-twist form. Route
+  evidence only: no claim, tier, adoption, ranking, or missing
+  minimum bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-30T02:42:46Z
+updated: 2026-07-30T13:27:09Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/drifted_transport.py|drifted_transport.py]]:
+is a self-contained stdlib exact-integer checker for the drifted-family
+identification and the workshop kills: the unimodular fan hypotheses, the
+range lemma at all 718 guarded cells, modes and drifts re-derived, the
+drifted carry equal to the predecessor hover element at offset t-Delta,
+the sign-split floors on all 704 nontrivial windows, the tight minus
+cycle-shadow cell, the erased-phase witness identities, and the K1-K4
+kills with their exact witnesses. 20 named checks; prints CHECKS/FAILURES
+and RESULT PASS, exit 0 = green.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/loss_law.py|loss_law.py]]:
 is a self-contained stdlib exact-integer check of the loss-law blocks on
@@ -39,6 +52,14 @@ verdict. It exits nonzero after collecting every failed predicate; in
 particular, check 8 runs even if an earlier predicate fails.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/sigma_itinerary.json|sigma_itinerary.json]]: ...
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/three_twist.py|three_twist.py]]:
+is a self-contained stdlib exact-integer checker for the 3-power twist:
+the conductor congruence at every rung, the 3-TWIST form reproducing
+every guarded carry with no period-deep offset (shifts 0/+5/+27/+46),
+ladder-exponent shift bounds, and the two presentations agreeing at the
+telescope cell (450 = 450). 4 named checks; prints CHECKS/FAILURES and
+RESULT PASS, exit 0 = green.
 
 ***
 
@@ -282,3 +303,21 @@ recorded deficit 0.763). Independently implemented from the stated
 rules rather than derived from any other driver, so agreement with the
 sibling ladder_step_closure leg and the rung_transfer_break legs is a
 cross-check, not a re-run.
+
+## The drifted-family and 3-twist legs
+
+`drifted_transport.py` (20 checks) and `three_twist.py` (4 checks) are
+independent implementations written from the displayed definitions —
+the ladder spine re-derived by an exact Stern–Brocot walk, fan modes
+tested directly on u − r and u + r rather than by determinant
+comparison, no code shared with `main.py`, `loss_law.py`, or any prior
+driver. Both run in seconds, stdlib only, no inputs read, no writes.
+The K1 census check states its convention: the retained sheet
+orientation is fitted to the recorded erased-phase witnesses, and the
+count is asserted only in the form ≥ 327 of 704 under those
+representatives (the un-phased τ = +1 convention gives 435/704 with a
+six-pair failing set of which five coincide; the witness cell reproduces
+field-for-field under both conventions). Scratch-copy mutation audits (planted
+drift-off-by-one and twist-erasure mutants, killed at their named
+checks) ran at the staging pass; the committed checkers are never
+modified by any audit.

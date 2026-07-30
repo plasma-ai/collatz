@@ -1,0 +1,14 @@
+{
+  "all_mutants_killed": true,
+  "mutants": {
+    "periodic_conductor": {
+      "failed": [
+        "FAIL N1(i) purely periodic: nu(w) = -C_p/D exactly, D = 3^k - 2^p :: (11, 2040, 22, 2836472, 3852280)"
+      ],
+      "killed": true,
+      "module": "periodic_tif.py",
+      "mutant_sha256": "d7ba42f1c8637d7549bd85aca92e073b23362b44d39c4274f9c96e338ebfb2b4",
+      "returncode": 1
+    }
+  }
+}

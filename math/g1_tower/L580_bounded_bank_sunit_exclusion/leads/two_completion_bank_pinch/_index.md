@@ -32,8 +32,14 @@ successor.
 
 ***
 
-**Status: open (probed).** Everything here is Tier 0 and the central
-statement is a **candidate proof awaiting adversarial audit**.
+**Status: open; tier 0. Candidate proof refutation-failed in the
+commissioned fresh-context docket, conditional on L580's stated anchor
+coordinates and THEOREM U.** The verifier independently supplied the
+implicit `q = d − k ≥ 1` seam, audited the Bugeaud–Laurent
+specialization and propagated cutoff, reproduced the six-hop census by a
+disjoint reverse enumeration, and checked that all six sources reach 1.
+This is a candidate verdict, not a tier move; L580 remains the named
+tier-0 condition.
 
 **What it is.** L580(a)'s bounded-endpoint hop exclusion is ineffective by
 construction — the claim's own scope clause says so loud: *"Ineffective

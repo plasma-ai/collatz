@@ -1,0 +1,11 @@
+FAIL (d) seed-1 prefix: Xhat = D, gcd = D > 1, at all eight rungs :: (8,5): bits(D)=4 < A=8 and Xhat=D:True; (19,12): bits(D)=13 < A=19 and Xhat=D:True; (65,41): bits(D)=59 < A=65 and Xhat=D:True; (84,53): bits(D)=76 < A=84 and Xhat=D:True; (485,306): bits(D)=476 < A=485 and Xhat=D:True; (1054,665): bits(D)=1040 < A=1054 and Xhat=D:True; (24727,15601): bits(D)=24712 < A=24727 and Xhat=D:True; (50508,31867): bits(D)=50491 < A=50508 and Xhat=D:True
+PASS (a)+(b) a UNIT lift into a prescribed class exists even when Xhat = D, with an identical A-bit tape prefix :: (8,5): lift%D=3 gcd=1:True prefix-equal:True; (19,12): lift%D=3 gcd=1:True prefix-equal:True; (65,41): lift%D=3 gcd=1:True prefix-equal:True; (84,53): lift%D=3 gcd=1:True prefix-equal:True
+PASS (c) rung (19,12): ord_D(2) = 1705, phi(D) = 6820, index of <2> = 4 :: |<2>-coset| = 1705, |F| = |+-coset| = 3410
+PASS (c) the two sheets are disjoint at this rung (-1 not in <2>) :: |F| = 3410 of 7153 residues = 0.4767 of all classes, 0.5000 of the units
+PASS (c) exact prefix count landing in L568's family at rung (19,12) :: 249944 of 2^19 = 524288 prefixes (0.476730), vs the uniform prediction 0.476723
+PASS (c) EXHAUSTIVE at rung j=3: brute-force family count == uniform count :: 236 of 256 prefixes land in F (|F| = 12 of 13); uniform count = 236
+PASS (g) illustration: P_N(1+S_N) still grows after a finite-prefix change :: all-ones checkpoints ['1.313e+03', '5.753e+05', '2.519e+08', '7.354e+10']; seed-1-prefix+ones ['1.000e+00', '3.882e+02', '1.704e+05', '4.976e+07']
+PASS (g) Xhat depends only on the A-prefix, so the class word inherits the seed-1 prefix's nonunit numerator :: Xhat(mixed) = Xhat(seed-1) = 7153 = D
+
+CHECKS=8 FAILURES=1
+FAILED: (d) seed-1 prefix: Xhat = D, gcd = D > 1, at all eight rungs

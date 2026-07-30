@@ -1,0 +1,32 @@
+{
+  "all_mutants_killed": true,
+  "mutants": {
+    "band_run_zmax": {
+      "failed": [
+        "FAIL N3(i) the principal coset's full-period run bound EXCEEDS every ladder band length :: band [8,19) len=11: z_max(principal)=-27; band [19,65) len=46: z_max(principal)=19; band [65,84) len=19: z_max(principal)=36; band [84,485) len=401: z_max(principal)=436; band [485,1054) len=569: z_max(principal)=1000; band [1054,24727) len=23673: z_max(principal)=24672; band [24727,50508) len=25781: z_max(principal)=50451"
+      ],
+      "killed": true,
+      "module": "band_run_route.py",
+      "mutant_sha256": "ccafce28b6f144f22dcc2cf3dc8dd9d0d29d747c687e12e4185a78987996eccc",
+      "returncode": 1
+    },
+    "coherence_sign": {
+      "failed": [
+        "FAIL N4(ii) coherence: X_j === -3^{K_j-K_{j+1}} X_{j+1} (mod 2^{A_j}) :: ('fs', 7, (8, 5), (19, 12), 171, 85)"
+      ],
+      "killed": true,
+      "module": "lane_closure.py",
+      "mutant_sha256": "d92d4c3d235706f64c58a617b85c48c524b23578fe266c97f27a5b6aad6e4748",
+      "returncode": 1
+    },
+    "seed1_unit": {
+      "failed": [
+        "FAIL (d) seed-1 prefix: Xhat = D, gcd = D > 1, at all eight rungs :: (8,5): bits(D)=4 < A=8 and Xhat=D:True; (19,12): bits(D)=13 < A=19 and Xhat=D:True; (65,41): bits(D)=59 < A=65 and Xhat=D:True; (84,53): bits(D)=76 < A=84 and Xhat=D:True; (485,306): bits(D)=476 < A=485 and Xhat=D:True; (1054,665): bits(D)=1040 < A=1054 and Xhat=D:True; (24727,15601): bits(D)=24712 < A=24727 and Xhat=D:True; (50508,31867): bits(D)=50491 < A=50508 and Xhat=D:True"
+      ],
+      "killed": true,
+      "module": "weld_dichotomy.py",
+      "mutant_sha256": "b04574fceffb8c0cddbb3ba5e9c7bf8fdd4af80d2b0e0fdfbf3c7fb4ce06b58e",
+      "returncode": 1
+    }
+  }
+}

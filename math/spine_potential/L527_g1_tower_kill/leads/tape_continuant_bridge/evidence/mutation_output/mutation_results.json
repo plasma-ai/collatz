@@ -1,0 +1,30 @@
+{
+  "all_mutants_killed": true,
+  "mutants": {
+    "bridge_sign": {
+      "failed": [
+        "FAIL (TB) bridge congruence, my own family, rungs j=3..6 :: ('fs', 1, 8, 5, {'A': 8, 'K': 5, 'D': 13, 'eps': 1, 'O': 1, 'C': 1, 'Xhat': 175, 'q': 171, 'R': 85})",
+        "FAIL (TB) bridge congruence at the four deep rungs :: ('fs', 1, 485, 306)",
+        "FAIL (BAND) prefix compatibility and band-event equivalence :: ('fs', 37, 19, 'prefix incompatible')",
+        "FAIL canonical-weld witness re-derived: period-11 mask 12 at (19,12) :: O_A=4 C_A=41140 D=7153 Xhat=435508 gcd=1",
+        "FAIL the witness's gcd is exactly 23 (D = 23 * 311) :: 88780 = 23*3860; 88780 mod 311 = 145",
+        "FAIL (c0) UNIVERSAL KILL: the seed-1 word gives Xhat = D at every rung :: ((8, 5), 13, 243)",
+        "FAIL (c) every rung with D>1 has a POSITIVE nonunit prefix count :: 2 rungs with an exact nonunit count; all 1 rungs killed by (c0) unconditionally"
+      ],
+      "killed": true,
+      "module": "independent_bridge.py",
+      "mutant_sha256": "2ce8f79710158b42c4a0c8c60cf24d5422c905f7dab05c37028c9ff5166657a6",
+      "returncode": 1
+    },
+    "zero_run_carry": {
+      "failed": [
+        "FAIL (ZR) recursion, tape bits and zero-runs, rungs j=3,4 :: ('fs', 1, 8, 5, 'recursion state mismatch at t=1')",
+        "FAIL (ZR) recursion at rungs j=5,6 :: ('fs', 97, 65, 41, 'recursion state mismatch at t=1')"
+      ],
+      "killed": true,
+      "module": "independent_bridge.py",
+      "mutant_sha256": "855abe29e1e2f9933310ad4c762c8df1b8e7b4ebdf5a9ba3e55289bec1311845",
+      "returncode": 1
+    }
+  }
+}

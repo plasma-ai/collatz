@@ -13,17 +13,33 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:52:24Z
-updated: 2026-07-30T04:52:24Z
+updated: 2026-07-30T13:27:09Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|..]]
 
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count/evidence/_index|evidence/]]: The preserved fresh-context reproduction leg for the ESSCOUNT
+docket: 5,000 real parity-run chains for each W = 1..4 (20,000
+total), bridge/nondegeneracy/recovery checks, the exponent
+lattice compiled independently with symbolic ranks 3,5,7,9,
+constant-offset and bridge-sign mutations rejected, and the
+exact sentinel — under an exit-determining wrapper with a
+two-mutation scratch-copy audit.
+
 ***
 
-**Status: open (probed).** Tier 0; **candidate proof awaiting adversarial
-audit**.
+**Status: open; tier 0. Candidate proof refutation-failed in the
+commissioned fresh-context docket, conditional on L580(b)'s
+endpoint-only bridge identity, nondegeneracy, and recovery.** A disjoint
+checker generated real parity-run chains, checked
+bridge/nondegeneracy/recovery, compiled the exponent lattice
+independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. This is
+a candidate verdict, not a tier move; L580 remains the named tier-0
+condition. The reproduction leg is preserved byte-exact at
+`evidence/` (the wrapper adds fixed bounds, output read-back, and
+exit-determining aggregate checks).
 
 **The statement.** With `B_W = exp((6(2W+1))^(3(2W+1))·(2W+2))`, for all
 integers `M, K >= 1` every divergent positive `T`-orbit carries at most

@@ -836,3 +836,92 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.10 — 2026-07-30T13:22:50Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 =
+`5.10`; `tmp/converge/CONVERGENCE.md` line 1 = `5.10`, model stamp
+claude-opus-5 matching the deployed `steps/04-CONVERGE.md` pin;
+`tmp/resolve/RESOLUTION.md` line 1 = `5.10`, model stamp claude-fable-5
+matching the `steps/05-RESOLVE.md` pin. All three are audit subjects;
+both promote/ trees in scope.
+
+**Central claim audited:** the WELD DICHOTOMY package (CONVERGE Claim 8,
+with Claim 9 as second blade and Claims 11/12 as completion) and the
+(TB)/(ZR)/(BAND) bridge it stands on — the iteration's lead finding: (i)
+the canonical bridge numerator X̂ is a bijective, equidistributed function
+of the parity prefix (Lemma 0/1 + (c)), so membership of X̂ mod D in ANY
+coset family is a coin flip carrying no word information; (ii) every
+prefix-determined lift rule is vacuous-or-false ((a)/(b) freeness and
+prefix-invisibility; (d) the seed-1 word gives X̂ = D, gcd = D > 1, at
+every rung); (iii) TIF* holds outright on eventually-periodic words, so
+L568's exact-rational vocabulary is empty on the L527 counterexample
+class; (iv) the drift is a 3-power twist on the same low window — the
+factoring-wall conclusion withdrawn, the package's gap identified with
+L568's (MISSING) windowed coset minimum, with the two-consumers caveat.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) One computation re-run fresh with
+my own implementation written from raw L600/L601 definitions
+(`tmp/review/rerun_5_10/review_audit.py` — a FIFTH implementation,
+importing nothing from attack/converge/resolve code), judged on printed
+output: 16/16 checks pass — Lemma 0 bijection WITH realization
+(exhaustive A=8, every R_A's actual T-orbit parities match its word),
+Lemma 1 bijection, (c) exhaustive count 236 = 236 at rung (8,5), (d)
+seed-1 X̂ = D at three rungs including deep (65,41), (a)/(b) free lift +
+prefix invisibility at (19,12), (TB) on 500 random words, the gcd-23
+witness re-derived (O=4, C=41140, X̂=88780, gcd 23), (ZR) recursion.
+Sentinel `REVIEW_5_10_AUDIT_ALL_CHECKS_PASS`, exit 0. (2) A hand-witness
+the chain never used, constructed at this seat: the all-ones period-5
+word is the parity word of the orbit of −1 (T(−1) = −1), and my recursion
+gives C_5 = 211 = 3^5 − 2^5 = D exactly, so ν = −C_p/D = −1 with
+truncations 2^N − 1 (all 1-bits) — Claim 9's negative-fixed-point sign
+argument confirmed on an independent witness. (3) Hand-walks of the
+load-bearing steps: (TB)'s two-line unit computation (D ≡ −ε3^K, D^{−1} ≡
+−ε3^{−K}, X·D^{−1} ≡ −C_A 3^{−O_A} ≡ R_A — L601's own definition times a
+unit); (a) 2^A a unit mod odd D; (b) v_2(m2^A/D) ≥ A; (d) 0 < D < 2^A at
+the checked rungs; Claim 10's conductor congruence 2^{A_p} ≡ 3^{K_p}
+(mod D_p) (definitional) and both fan-mode substitutions. (4)
+Statement-strength spot-check of the staged filing surfaces: all three
+new lead pages carry tier 0 throughout, (g) explicitly conditional on
+L601's positionality inventory, the band-run all-j extension explicitly
+conditional on the classical convergent estimate, the classical-contact
+embargo verbatim, no walling language, no roadmap pointer, mint block
+untouched. (5) The K1 census representative-dependence (RESOLVE's
+four-convention re-count: 327/435/388/334, failing-pair sets differing)
+verified as RECORDED on the staged route page — the census is quoted only
+as "≥ 327/704 under the recorded phase representatives"; the kill witness
+is convention-stable.
+
+Chain provenance: ATTACK (serving model NOT VERIFIED from the step row —
+field absent, not contradicted; operator note, fourth consecutive
+iteration), CONVERGE (opus-5, matches pin), RESOLVE (fable-5, matches
+pin); all three records stamped 5.10. The 66-check CONVERGE evidence leg
+re-ran byte-verified at RESOLVE with 8/8 mutants killed; my fresh
+implementation makes the fifth seat on the core arithmetic.
+
+**Known limits carried honestly (not defects):** everything files tier 0
+— the mathematical inputs of Lemma 0/1 and Claim 9(1)–(3) are classical
+prior art (Terras/Everett/Lagarias/Bernstein), stated on the pages with
+the embargo; (g) is conditional on L601 (tier 0); the band-run all-j
+extension is conditional on the classical convergent estimate; the
+drifted floors are conditional on the actual drifted minimum μ, which
+nothing controls; the NOT-VERIFIED artifacts read-back leg of
+`adversarial_audit.py` stays not verified (repair named, not applied);
+K3 kills only its stated normalization (transcription caveat kept);
+nothing here proves L527, closes L568, or moves a tier.
+
+**Audited-state fingerprint (addendum, computed after all writes —
+filings, L586 row edit, memory fold, calibration, plan post-mortem):**
+`d61d981fb489ba92565982248e980dac67741916`, from the worktree root,
+exact command as run (NODE_DIR exported inline per the 5.1 precedent so
+the re-run is environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
