@@ -16,6 +16,33 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.1 — SURVEY fan-out ORPHANED at turn end (1st occurrence; mechanism now understood and protocolized)
+
+The 19.1 fan-out (run wf_3f5ab1d6-fd1, 5 agents, pins correct, launched
+21:44:51Z) was launched from the SYNC step's session, and that session's
+assistant turn was ended with a Monitor tool armed as the seat-holder.
+On this surface the step runs as a CLI process that exits when the
+assistant turn ends — the exit killed the workflow mid-flight exactly as
+the workflow skill's holding-the-seat law warns ("end-turn-and-wait on a
+completion notification is a killed fan-out"). Evidence: run journal = 5
+`started` rows, zero completions/cost/served-model rows; zero reports;
+burn ≈ $1 inside SYNC's recorded $13.58. Two gaps to carry: (1) the
+skill's law is LITERAL — the seat is held only by staying inside the
+assistant turn; Monitor events and task notifications arrive after turn
+end and are not seat-holders; (2) the working wait mechanism, tested: a
+self-terminating foreground until-loop (`end=$((SECONDS+540)); until
+<cond> || [ $SECONDS -ge $end ]; do sleep 20; done`) blocks up to the
+Bash timeout and is repeated call-by-call until delivery (at timeout
+without its own deadline the call converts to a background task — give
+every loop a deadline under the timeout). Secondary lesson: running
+ahead of the step prompts (SYNC's turn doing PLAN+SURVEY work) put the
+launch in a turn that had to end for the loop to advance — steps' work
+stays in the steps' own turns. Salvage: agent 01's fetched
+evertse1984_numdam.pdf + .txt survived in tmp/survey/19_1/ and are
+plan-named keeps. Disposition: failure-law fresh relaunch of all five
+angles in the SURVEY step (resume banned); handled in the 19.1 plan's
+adopted-interrupted-work section.
+
 ## 11.3 — SYNC read-flag miss (minor): read-but-important inbox rows skipped
 
 The 11.3 PREPARE brief directed SYNC to read the P7 ruling thread for

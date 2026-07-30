@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-07-30T00:03:34Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -75,6 +75,15 @@ max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
 of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
 no gap hypothesis). Mint gated on the import row plus an independent
 re-derivation.
+
+[[g1_tower/L428_shared_break_ledger/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
+stretch composes through the bounded-bank bridge identity into a
+fixed-place relation with all interior carries 1 — the exit hop is
+the block's unique arithmetic-injection site, forcing any exit
+price into the injection currencies. First exact quanta: the
+ord-divisibility persistence law and the 3-adic write/erase
+dictionary at exit gaps. Posed: the block-level census pricing
+the record-increment law's currencies before imports.
 
 ***
 
