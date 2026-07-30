@@ -257,3 +257,20 @@ updated: 2026-07-29T13:41:03Z
   arithmetic (needs 2 − α ≈ 0.415). Lesson: "standard convergent
   error" citations should display their bracket — one line prevents a
   seat-hour of re-derivation.
+
+## Iteration 9 (2.9) recorded rows (COMMIT addendum)
+
+- PREPARE $4.67 · SYNC $0.77 · PLAN $7.34 · ATTACK $28.40 (110 min) ·
+  CONVERGE $14.45 (60 min — UNDER its $25–50 band despite the biggest
+  new-work surplus yet; the opus seat is cheap when the attack product
+  is clean and its own drivers are small exact programs) · RESOLVE
+  $18.81 (30 min, under band, including its own (S2) leg) · REVIEW
+  $58.20 (32 min — at the $40–65 band's top: the audit + the heaviest
+  manifest execution yet + subagent-assisted assembly; the subagent
+  route held fidelity under digest/read verification and is the shape
+  to keep for 6+-file filing waves) · MANAGE $26.05 (top of its $8–15
+  band, overrun priced as depth: a full steward commissioning with
+  seed surgery + three censuses + two steers — price MANAGE $15–30 on
+  commissioning iterations) · own-thread total ≈ $158.68 vs the
+  planned $125–219. Divergences: CONVERGE under band (clean-product
+  compression), MANAGE over (commissioning); both recorded above.

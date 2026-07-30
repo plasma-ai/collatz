@@ -102,25 +102,65 @@ L620–L642 free + L589/L590 (MANAGE confirms the block with the root —
 one stale note says the adjacent-cluster lemma "needs a root id").
 Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
 
-## Children (state at 2.9)
+## Children (state at 2.9 MANAGE census)
 
-- **scout ACTIVE**: last full-width fan-out APPROVED (75% line
-  $562.50 crosses mid-fan-out; ~$241.86 remaining) with re-aim:
-  (1) gcd(2^d−1, 3^d−1) published state (Ailon–Rudnick and kin) for
-  DE(c), (2) published CF digit-statistics / S-unit 3-monomial bounds
-  for the 1-heavy-run residue and non-adjacent stratum, (3) its P2
-  backlog rank 1. Reorganization judgment at my 2.10 census. P3
-  bridge spawn DEFERRED to 2.10 (named, integration reserve).
-- **structural_omission AT SEA**: radioed a CONVERGE-unaudited
-  candidate obstruction (2^28-word depth-20 family passing the
-  certified word predicates; integer realizability NOT claimed) —
-  its own chain grades it; nothing filed here from the radio. Steer
-  note sent (order_carrier_omission context; pose unchanged). Marks
-  $150/$225.
+- **verify_de_pool5 (pool #5) AT SEA** — commissioned this MANAGE:
+  freeze 89b835b86671272d3df6294079cd1d5f69274f8f (the 2.9 filing
+  commit), cap $250, 90m step-timeout, explicit 0/0/0 shape flags,
+  local/no-sync, six lots (s1_size_lemma; selector_theorem
+  post-surgery + selector_reduction; frame-rule pair; the DE
+  dossier's five pages + certificates with the single-mind
+  NEW-1/3/4 fence in the seed; adjacent_cluster_transport; L618
+  size_law_addendum). Seed checks ALL GREEN: steps byte-identical to
+  pool #4's fence-verified set except the fills (diff read), EXECUTE
+  pins codex/gpt-5.6-sol, seed block byte-equal, codex math_prompt
+  byte-identical, config read back (local true, cap, timeout, 0/0/0),
+  battery populated BEFORE start (the package STUB was caught at
+  seeding — the 2.6 lesson fired again; pool #4's proven battery
+  copied in), subscription table EMPTIED post-start (two auto-wired
+  rows removed via --path unsub). Judgment marks $125/$187.50.
+  Commissioning arithmetic: cap $250 vs ~$130 attributable 2.9-wave
+  authoring + the wms chain — well above the 25%/$50 floor; six lots
+  at pool-observed ~$21–29/row ≈ $130–175 + wrap projected.
+- **structural_omission COMPLETED + RETIRED (not yet merged)** — one
+  iteration, $70.85/$300, honest finish (done-condition met on the
+  obstruction branch, commit fad665d7, own-chain audit SURVIVED).
+  THE FINDING (radio 49EE2993, p7): the posed structural-omission
+  lemma is closed in BOTH frames — word frame REFUTED (an explicit
+  2^28-word family passes EVERY certified word predicate and
+  surjects onto Z/p; 16 words attain the demanded residue), point
+  frame PROVEN equivalent to the m92 corner kill itself (defect
+  congruence + L240(3); no shortcut). g1's residue half is NOT a
+  separable sub-problem; surviving shapes = one more prime of Delta
+  (threshold 3.33e8; sieve clean to 1e11) and mod-Delta integrality
+  (my altitude). By-products staged for my channel: the p'+0
+  sharpening of L240's corner near-return threshold (MINT CANDIDATE
+  from my block), the C1+N1 exactness package, the witness family.
+  MERGE DEFERRED to 2.10 PREPARE (reason: completed mid-my-REVIEW
+  after the pool-5 freeze was cut; PREPARE's deterministic
+  choreography merges it; the finding is already in this record and
+  the 2.10 PLAN intake). 2.10 PLAN owes: the map's g1 gap text
+  update (structural-omission shape dead as posed) at next
+  reconciliation or event-driven.
+- **verify_corner_pool4 AT SEA, healthy** — $133.02/$230 (58%) at
+  this census, past the $115 50% mark: judgment = EXTENSION, no
+  reorganization (iteration 6 in flight, ~$21/iteration, commits
+  landing every lap, on-docket; remaining ~$97 covers lot 6 + wrap
+  at observed burn). No steer sent (isolation seal).
+- **scout ACTIVE, 26.8 (probe-shaped) in flight** — $579.53/$750
+  (77.3%), past the 75% line: steering note SENT (MANAGE 2.9): 26.8
+  completes; 26.9 approved as the run's LAST survey at $110 ceiling,
+  width 5–6, re-aimed (gcd(2^d−1,3^d−1) published state; CF
+  run-length/digit-statistics + S-unit bounds for the 1-heavy-run
+  residue and non-adjacent stratum; P2 backlog rank 1), landing with
+  ≥$35 tranche for wind-down grading; retire-vs-re-arm at my 2.10
+  census. Tranche-history question ANSWERED in the same note
+  (chained prior runs; per-run budgets; no breach). P3 bridge spawn
+  deferred to 2.10, named.
 - **verify_corner_pool3 RETIRED, wms_depth_collapse RETIRED,
-  corner_statement_repairs / verify_area2_shell / uck_one_defect_probe
-  COMPLETED** (uck door decision now executed at 2.9).
-
+  corner_statement_repairs / verify_area2_shell /
+  uck_one_defect_probe COMPLETED** (uck door decision executed at
+  2.9).
 ## Standing rules (folded)
 
 - Gate battery + `git status --ignored` over evidence/ trees before
