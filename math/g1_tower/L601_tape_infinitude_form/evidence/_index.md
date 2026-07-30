@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/evidence
+name: g1_tower/L601_tape_infinitude_form/evidence
 desc: |
   Exact checks for the tape-infinitude form: the affine cylinder
   lifts realize their words under T with residue bit-tallies as
@@ -9,18 +9,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:40:00Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T05:50:00Z
 ---
 
-# spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/evidence
+# g1_tower/L601_tape_infinitude_form/evidence
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|..]]
+[[g1_tower/L601_tape_infinitude_form/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/evidence/divergence_is_positional.py|divergence_is_positional.py]]: ...
+[[g1_tower/L601_tape_infinitude_form/evidence/divergence_is_positional.py|divergence_is_positional.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/evidence/main.py|main.py]]: ...
+[[g1_tower/L601_tape_infinitude_form/evidence/main.py|main.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/evidence/tape_infinitude.py|tape_infinitude.py]]: ...
+[[g1_tower/L601_tape_infinitude_form/evidence/tape_infinitude.py|tape_infinitude.py]]: ...
 
 ***
 

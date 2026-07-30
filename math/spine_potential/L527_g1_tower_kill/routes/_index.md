@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T20:30:49Z
+updated: 2026-07-30T06:28:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -49,6 +49,16 @@ nearest-neighbor demand on consecutive pd anchors, split into a
 lower law (forced payment) and an upper law (the kill), with two
 machine-derived constraints any upper law must clear. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
+the tape-infinitude equivalence (L601), the finite-window
+obstruction theorem (L600), the tape-bit dictionary, and the SUST
+instrument as held links; proving (S) — any sustainable-horizon
+bound F(B) — and the finitisation step as the ordered gap docket.
+The second map of the kill's portfolio, genuinely distinct from
+the clearance path: it removes the block/window/ledger machinery
+and fights on integrality of the 2-adic seed. Lead language
+throughout.
 
 ***
 

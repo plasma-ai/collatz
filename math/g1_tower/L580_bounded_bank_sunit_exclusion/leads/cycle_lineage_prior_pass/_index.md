@@ -8,8 +8,10 @@ desc: |
   anticipation of the two-run collapse, no anchor-block/stretch-exit
   vocabulary. The lineage's reduction technology (champion tables,
   inhomogeneous lattice reduction) is the transportable half; the
-  divergent-side sweep of the Evertse/ESS citation graph remains a
-  separately owed pass.
+  divergent-side sweep of the Evertse/ESS citation graph is
+  DELIVERED (scout 19.3 verdict of record; contacts:
+  Rozier–Terracol conditional, Krasikov–Matthews measure-side);
+  its report page merges at 3.7.
 tags: []
 sources: []
 status: open
@@ -68,14 +70,17 @@ This pass covers the CYCLE lineage only. The divergent-side sweep —
 the reverse citation graph of Evertse 1984 and
 Evertse–Schlickewei–Schmidt 2002 into the 3x+1 literature, and any
 published divergent-side S-unit/Baker exclusion on a conjugate map —
-is a separately owed pass and is NOT covered here; until it lands,
-this claim's novelty flag rests on the lineage half plus the
+is DELIVERED (`scout 19.3 verdict of record`; contacts: Rozier–Terracol
+conditional, Krasikov–Matthews measure-side); its report page merges at
+3.7. The claim's novelty flag rests on the lineage half, the
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|Evertse
-fidelity pass]], and S-unit-scope novelty language keeps its embargo.
+fidelity pass]], and that verdict, with the contact-naming discipline
+carried in the card's novelty block.
 
 ## What would sharpen this
 
-The owed divergent-side sweep (above); line-by-line cycle-freeness
+Converting the delivered divergent-side verdict's inline citation to a
+link row once its report page merges at 3.7; line-by-line cycle-freeness
 verification of Hercher's averaged reciprocal-sum lemmas before any
 transport of his growth control to consecutive-anchor stretches; and
 the instrument-constants comparison (the lineage's printed two/three-log

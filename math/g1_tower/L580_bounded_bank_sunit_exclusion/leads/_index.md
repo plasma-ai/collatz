@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T01:20:48Z
+updated: 2026-07-30T06:28:00Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -21,8 +21,10 @@ no per-hop or open-window statement, no digit/run-structure
 anticipation of the two-run collapse, no anchor-block/stretch-exit
 vocabulary. The lineage's reduction technology (champion tables,
 inhomogeneous lattice reduction) is the transportable half; the
-divergent-side sweep of the Evertse/ESS citation graph remains a
-separately owed pass.
+divergent-side sweep of the Evertse/ESS citation graph is
+DELIVERED (scout 19.3 verdict of record; contacts:
+Rozier–Terracol conditional, Krasikov–Matthews measure-side);
+its report page merges at 3.7.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,
