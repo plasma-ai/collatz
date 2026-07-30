@@ -136,3 +136,24 @@ Previous picture (through iteration 2's REVIEW):
   dependency-ordered (L571 → L302 chain inside it).
 - **Time**: no step timed out; ATTACK 76 min, RESOLVE ~80 min; detached
   records complete on first collection both iterations.
+
+## 4.9
+
+- **ATTACK served by the claude agent at ~$10.12** (the plan's codex
+  band $13–20 + overshoot priced $40/$47 — the node config pins
+  `agent = "claude"`, `model = null`, so the codex-band assumption in
+  pricing was wrong-agent; the observed claude-agent attack burn is
+  ~$10 for a heavy multi-driver pose). Next PLAN prices ATTACK ≤ $15
+  unless the codex pin is actually deployed.
+- **Detached window (ATTACK+CONVERGE+RESOLVE) burned ≈ $237 total**
+  against the $150+$120+$47 = $317 envelope — inside the lines; the
+  divergence is an OVERESTIMATE ~1.3x, not depth this time. CONVERGE
+  ran heavy (own new work N1–N4 + a post-close addendum) and stayed
+  inside $150.
+- **REVIEW at ~$42 vs $70 planned** with the heaviest filing docket
+  yet (L393 repair + five draft filings + door birth + two row
+  repairs + grading). The $70 line was right-sized; the saving came
+  from the drafts being filing-ready (CONVERGE/RESOLVE staging
+  quality pays at REVIEW — keep commissioning staged drafts).
+- **Verify steward pricing**: docket #4 armed at $275 for 5 lots
+  (~$55/lot, consistent with the $150–200/4-claim band).

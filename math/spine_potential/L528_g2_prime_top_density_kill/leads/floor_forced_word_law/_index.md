@@ -20,7 +20,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T07:00:00Z
-updated: 2026-07-30T13:21:05Z
+updated: 2026-07-30T11:00:43Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
@@ -592,3 +592,16 @@ has no direct purchase on this moved corner. The mantissa-layer section above
 is the residue-local version of the first content priced to its fence: the
 periodic sub-case is closed, the seed floor is effective, and the surviving
 obligation is exactly the integrality of one 2-adic point per aperiodic word.
+
+The corner's coordinate freedom is now settled on
+[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|the
+dual-completion demand-law lead]] (tier 0): the conductor-completion demand
+(C-Delta) is proved exactly equivalent to non-realization of the witness word
+(conditional only on this page's growth band), the endpoint-coset and
+conductor routes collapse to the single sequence of least seed
+representatives, and height/p-adic-Liouville pinches are fenced with zero
+margin. Consequence for this page's obligation: no further coordinate change
+on the corner is progress; the exact target is that the normalized seed
+residues are unbounded, and the named missing object is a band-to-digit
+transfer — an instrument may be built at either completion, the two being
+theorem-equal.

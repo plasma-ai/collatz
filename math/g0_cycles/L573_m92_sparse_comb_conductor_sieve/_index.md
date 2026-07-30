@@ -195,7 +195,14 @@ the open act; no independent tier is asserted.
   progressions (r >= 154), candidate relevance consumes L575's
   repaired fence, the predecessor witness is an executed regression,
   and the generated class-table digest is exit-determining.
-- [ ] Independent adversarial audit of the restated whole.
+- [x] Pool #3 independent verification: refuted-as-stated on the
+  proof-method sentence (_proof.md:65, "exhaustive log table" vs the
+  actual prime-cofactor exponent certificate); repaired in place. The
+  conductor sieve's mathematics survived all attacks; part (e)'s batch
+  reading clears with L575's repair in the same wave. Keeper harness:
+  evidence/verify/ (pool #3 steward, frozen-pin instrument).
+- [ ] Pool #4 re-verification of the repaired surface (verify debt,
+  priced with the pool).
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
   clears the repaired fence first.

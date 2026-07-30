@@ -1,0 +1,21 @@
+PASS  S1_run_law
+PASS  S2_zero_depth_on_gaps
+PASS  S3_anchor_depths_tend_to_infinity
+PASS  H_tail_cannot_raise_clearance
+PASS  O1_clearance_vanishes_on_every_late_block
+PASS  O2_depth0_pd_times_exist
+PASS  O3_depth0_pd_recurs_in_every_late_block
+PASS  control_weaker_gap_law_behaves_differently
+PASS  F1_forward_structural_laws
+PASS  F2_forward_clearance_exact
+PASS  F3_forward_pd_pattern
+PASS  F4_forward_H1_holds_min_depth_grows
+PASS  F5_forward_depth1_anchors_recur
+PASS  FH_forward_tail_sound
+PASS  control_F2_detects_mutation
+PASS  control_F4_detects_mutation
+PASS  control_all_deep_not_a_witness
+schedule: times=240600 zero_clearance_blocks=298 depth0_pd_times=22350
+control (g_i = i): nonzero_clearance_blocks=298
+forward schedule: depth1_anchors=150 (H1 holds there; all-deep control has 0)
+both separations stand: anchor-depth divergence neither implies nor is implied by H1 over the structural laws

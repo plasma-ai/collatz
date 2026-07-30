@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-07-30T13:12:38Z
 ---
 
 # g0_cycles
@@ -458,9 +458,10 @@ T.
 [[g0_cycles/L618_depth_m_collapse_identity/_index|L618_depth_m_collapse_identity/]]: L618 (depth-m collapse identity package): the exact transfer
 determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
 K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
-with initial data (0,1) on L337(N1)'s shared recurrence — the
-depth-m generalization of L337(N2)'s adjacent Wronskian, with W2S
-the m = 2 instance; the matching-sum S-unit form of K; the gcd law
+with initial data (0,1) on the shared recurrence proved in the
+dossier — the depth-m generalization of the adjacent Wronskian
+proved there (prior occurrences: L337(N1)/(N2)), with W2S the
+m = 2 instance; the matching-sum S-unit form of K; the gcd law
 gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
 EXACTLY cross-conductor coprimality, never new information); the
 depth-3 closed form, odd and prime to 3. No Archimedean bound on

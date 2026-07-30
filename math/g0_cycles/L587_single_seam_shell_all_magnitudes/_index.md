@@ -201,11 +201,13 @@ j = 5, s = 1, delta = -4, where V = -2), the proof's wrap `nu = 0` sentence
 exact integer comparison) — while the exclusion conclusion itself survived
 the verifier's independent counterexample search (466,572 configurations at
 j = 5, 7, 8; exact agreement at the mandatory j = 3, 4, 6 mu = 2 counts;
-all 922 wrap rows). All three surfaces are repaired in place. **Open proof
-obligation (not discharged by the repairs): the wrap `nu = -1` branch's
-size estimate is absent from the analytic proof** — until it is written and
-verified, the claim's warrant at wrap seams is the verifier's exhaustive
-finite scan, not the section-5 estimate. Proof: `_proof.md`. Exact
+all 922 wrap rows). All three surfaces are repaired in place. The wrap `nu = -1` branch's
+size estimate — the one proof obligation those repairs left open — is
+now written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
+both wrap terms below `B_0/9` under the stated `mu_max(j)` budget, W2
+parity witness, no new hypothesis); the verifier's 922-row exact scan
+is corroboration for it, pending the next pooled verification.
+Proof: `_proof.md`. Exact
 evidence: `evidence/main.py` (aggregator over two probes:
 `evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8 —
 and `evidence/mag2_census/` — the exhaustive magnitude-2 census at
@@ -224,12 +226,15 @@ the twin/loophole fixtures).
   survived counterexample search. Keeper harness:
   `evidence/verify/` (the steward's three-leg harness with flipping
   controls).
-- [ ] The wrap `nu = -1` branch's size estimate — the one repair that is a
-  proof task, not a transcription: the section-5 accounting needs the
-  wrap-case terms `3·2^{p+p'-2-V}` and `(2^mu - 1)|D'|` bounded below
-  `B_0/9`. Until then the wrap warrant is the verifier's 922-row exact scan.
-- [ ] Pool #4 re-verification of the repaired statement (verify debt,
-  priced with the pool).
+- [x] The wrap `nu = -1` branch's size estimate — discharged at candidate
+  by the section-5 wrap block ((W0)/(W1)/(WM): both wrap terms below
+  `B_0/9` under the stated `mu_max(j)` budget, W2 parity witness, no new
+  hypothesis); the verifier's 922-row exact scan is now corroboration,
+  not the warrant. Enters the next pooled verification with the
+  dossier.
+- [ ] Re-verification of the repaired statement and the wrap block in
+  the next pooled verification cycle (verify debt, priced with the
+  pool).
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

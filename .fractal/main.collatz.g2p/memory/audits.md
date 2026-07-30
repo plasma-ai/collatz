@@ -556,3 +556,120 @@ claim-bearing write (the L343:45 display fix, a root-directed repair).
 The token therefore certifies the state COMMIT 4.8 commits; late writes
 between REVIEW's verdict and this addendum are enumerated above and in
 the two post-mortems.
+
+## 4.9
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-30T15:10:05Z
+
+Central claim audited: **the out-(ii) narrowing composite at candidate
+proof — (RESOLVE §5, the lead) the explicit infinite equality-corner word
+c = PQQQPQPPPPPP · P³QP⁴QP⁵Q… is an infinite branch of the early-square
+survivor tree (T-A: no square of period L > 25 at t ≤ L, machine-exhausted
+to 302,400 letters) whose ENTIRE repetition inventory is law-affordable
+(T-B: every maximal periodic stretch satisfies L(j−1) ≤ 906 + log2 A(t),
+exact-integer certificates on all 33 near-binding stretches, deficits
+turning at t ≈ 60.5k and flipping sign at t ≈ 265k) — so the
+repetition-length rigidity law, the strongest filed word-arithmetic
+instrument, rejects NO seed with log2 x₀ ≥ 906 as a realizer of an
+NT∧H2-corner word, the pinch conjecture's kill-consequence reading is
+FALSE while its literal statement stays TRUE-but-toothless, and the
+recorded survivor tree mixes law-dead branches (all P-padded tails, both
+horns certified) with law-affordable ones — TOGETHER WITH the chain's
+companion narrowings: (V6, CONVERGE's lead) the signed depth-1 mantissa
+cocycle 2^{g+s}m' = 3^s m + 3^{s-1}(2^g−1) with twin sign reversed, whose
+accumulated correction product is exactly pinned to {m₀, m_q, P_{0,q}}
+and floored by 1/(2P_∞) on the PF-H2⁻ hypothesis set (L683 + L325(c)) —
+removing a listed-surviving instrument from the counting fence's board;
+and (N1) the mantissa-clock collapse 2^{−(V+1)}A ≤ m_{k₁}/m_{k₀} ≤
+2^{V+1}PA — bounded-depth mantissa control and absolute-value control
+are the clock in disguise, so out (ii)'s datum space collapses to the
+single survivor (a), Archimedean stabilization of the least cylinder
+representatives.**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I rebuilt c from the DRAFT's stated rule alone
+(my own code, `tmp/review_scratch_4_9/review_audit.py`): d-word over
+{1,2} with g ≡ 1 and runs ≤ 2 (pd at every anchor follows: t=0 equality,
+t=1 depth 0, t ≥ 2 gives 3d−2t ≤ 2 < 3), 1-density exactly 2/9; my own
+naive slice-equality scan (no bit tricks) found no early square in the
+3,000-letter junction region; all ten of the census's binding stretches
+are REAL squares in my independent build; the exact certificate
+2^{demand+t} ≤ 2^{906}·3^{O_t} holds at all ten AND FAILS at S0 = 904 —
+the census's binding deficit 904.99 is real, not slack. (ii) I walked the
+law-affordability logic myself: the law's necessary condition is
+L(j−1) ≤ log2 max(x_t, x_{t+L}), and the L325 ledger gives log2 x_t =
+log2 x₀ + log2 A(t) + log2 P̃ with P̃ ≥ 1, so demand ≤ S0 + log2 A(t)
+plus log2 x₀ ≥ S0 makes every demand affordable — the law derives no
+contradiction; scope correctly stated (c NOT claimed realizable; the
+orbit-level density pinch still excludes every fence word; twin
+sign-blind). (iii) Fresh N1 sample, my own ledger code: 108,015
+bounded-depth pairs (V=2, seeds 3..3001, horizon 80), 0 violations,
+tightest slacks 2.0000/4.0000 — exactly the (x+1)/x factors, confirming
+the bound is tight-shaped. (iv) Fresh full re-run of
+`resolve_survivor_word.py` from my seat: exit 0, all 12 PASS lines
+reprinted including T-A at 100,275 letters and the 33-stretch S0 = 906
+certificate — the artifact says what the record says. (v) V6's identity
+(6) was already triple-verified upstream (ATTACK driver, CONVERGE's
+independent Fraction implementation on 560 pairs, RESOLVE's byte-verified
+re-run + walk); I re-read the walked derivation in CONVERGENCE.md §V6 and
+found no gap; its scoping (kills the multiplicative accumulation of THIS
+currency, not the whole sign-sensitive family) is the form to file.
+
+Chain integrity: all three records carry the current `4.9` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (the standing harness gap); the iter-9 rows carry empty
+metadata — no agent-error/retry markers (contrast 4.6/4.7) — and the
+node config pins agent "claude", model null; CONVERGE's attribution
+booking is adopted. ONE RECORD DEFECT, CONVERGE's, adjudicated by RESOLVE
+with evidence and confirmed by my own check: CONVERGENCE.md §V12 defect 2
+asserts `.fractal/main.collatz.verify_l393a/REPORT.md` "does not exist —
+not in this worktree and not in the main repo"; the file EXISTS in this
+worktree, is TRACKED, and was committed by the steward (a6e54796) — the
+first half of the defect is false. The defect's convention half stands
+(tracked math/ pages cite durable authorities, not `.fractal/` paths).
+Bounded: no mathematical verdict rested on the existence claim. Recorded
+as a record failure (CONVERGE's) on this iteration's ledger.
+
+Scope notes: the pose's done-condition (b) is met and HELD (the
+residue-aware fence exists, reproduces, and names the missing datum);
+done-condition (c) DOWNGRADED at CONVERGE (no out re-ranking was produced
+by ATTACK — CONVERGE and RESOLVE produced it instead, concurring: out
+(iii) above out (ii), with RESOLVE discharging CONVERGE's rigidity-pose
+caveat via c). The attack's billed "strongest finding" (depth ↔ word ↔
+residue) is L265 Lemma RL1 (tier 0) + the definition of v₂ — standing
+corrected at CONVERGE, adjudicated by RESOLVE, adopted here: it files as
+corroboration on L265's ladder-neighborhood, never as a 4.9 finding, and
+kills the plan's Q2 "genuine opening" as mis-scoped (the pinned residue
+was word data; the plan's ranking of Q2 rested on it — a plan defect this
+audit books against the pose, not the attack). The Q3 family is a
+sub-family of the recorded aggregate_clearance family (N2, containment
+re-derived twice); its filing is a scope-extension + restriction on the
+EXISTING fence page, never a new page or mint. (F) is now closed on the
+sub-family (occupancy at CONVERGE §10b; γ/ρ at RESOLVE T-D,
+member-independent certificate). No breakthrough flag claimed by any
+seat and none warranted; the honest headline is instrument-space
+narrowing: out (ii)'s surviving instruments must consume the Archimedean
+stabilization datum through an orbit-level law. All product is tier 0;
+no mint proposed by any seat; L583 and the L647–L667 block stay unspent
+pending this REVIEW's filings.
+
+**Fingerprint addendum.** Audited-state token:
+`da0cd353efb5d9d3583780760d05292857f2a9ee`, computed after all REVIEW
+writes (the L393 repair with its evidence leg and adopted harness, the
+three lead-section filings with their three evidence legs, the
+stabilization_bridge door birth, the harmonic_mass grading, the map
+entry-4 reconciliation, the L563/L564 row repairs with roadmap
+records, the L611 restore, the generated-view regenerations, the
+memory fold, and both post-mortems) with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -13,7 +13,9 @@ desc: |
   rule at j = 10..13, and bar item 4's conditional uniform selector
   with its proved size package; the exact base tables close
   j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
-  named rung (two explicit one-parameter families); the magnitude-3
+  named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
+  adjacent carries coalesce to one binomial defect before the Wronskian;
+  bar 7's audit outstanding); the magnitude-3
   partition is cycle-vacuous. Promoted from
   L576's area_r_staircase_cover lead; its research record is kept
   whole below.
@@ -35,7 +37,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-07-30T13:12:38Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
@@ -78,6 +80,19 @@ magnitudes below |D_8|/4, C' nonzero by explicit valuation witnesses,
 inverse-free unit chain. Discharges bar item 3's j = 8 leg. Checker:
 evidence/depth_free/rule_certify_j8.py.
 
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/_index|leads/]]: Leads attached to the area_r_usable_depth_collapse door — one
+directory per idea, filed at the rung its artifacts support.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]: Candidate Theorem M21-X: at every level j >= 3, every rotation of the
+standard word, and every letter-valid mixed magnitude-2 + magnitude-1
+configuration on its cyclic necklace, D_j does not divide rho(w') --
+uniform over every letter-valid site for j >= 7 (the adjacent carries
+coalesce to one binomial defect before the Wronskian is applied;
+frames T/H close it), definition-first exact finite checks at
+j = 3,4,5,6 in both census conventions. Discharges bar item 6 at
+candidate; bar 7's non-author audit outstanding. Checkers:
+evidence/mixed_rung/.
+
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/s1_size_lemma|s1_size_lemma]]: Candidate Lemmas S1/S2 and Corollary D: the explicit two-sided
 Archimedean window for L618's depth continuant K_{r,j} (all constants
 explicit, two-line induction on the recurrence), the classical
@@ -104,8 +119,12 @@ not claimed. Checker: evidence/depth_free/selector_certify.py.
 ***
 
 **Status: open — bar fixed below BEFORE any cell pricing (the door
-law's order). Program priced: one close-or-kill probe cell
-(`wms_depth_collapse`) on bar item 3.**
+law's order). Bar item 3's close-or-kill probe cell
+(`wms_depth_collapse`) has returned: the frame rule is proved at the
+whole horizon (j8_frame_rule, horizon_frame_rule — candidate, tier 0).
+Bar item 6 is met at candidate (mixed_rung). The open acts are bar 7's
+non-author audits and the depth-existence residue (bar 4's selector is
+conditional).**
 
 **Frontier (kept current per the door law).** Ground held: the exact
 depth-m determinant identity and its gcd law
@@ -141,8 +160,17 @@ quotients a_i <= 2, not one giant quotient (a giant quotient is
 self-repairing for existence). Where the next push enters: the
 all-levels depth-existence theorem at the displayed window — a
 digit-run bound on the CF of log_2 3 (the framed-mu convention, or
-per-level hypotheses as filed) — and the separate mixed 2+1 rung
-(bar item 6).
+per-level hypotheses as filed). The separate mixed 2+1 rung (bar
+item 6) is met at candidate
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]:
+Theorem M21-X — the adjacent carries coalesce to one binomial defect
+before the Wronskian is applied, then a two-frame T/H normalization
+closes every letter-valid site uniformly at j >= 7, exact tables at
+j = 3..6, per-site certificate at all 146,008 letter-valid sites
+through j = 13; bar 7's non-author audit outstanding), and its
+coalescence mechanism generalizes to any CONSECUTIVE-support defect
+cluster (the adjacent_cluster_transport lead) — the three-unit
+component's genuinely open part is now its NON-adjacent support.
 
 ## Program
 
@@ -173,8 +201,12 @@ exactly the two families
     D_j !| rho_j + 13 * 2^{E_s} 3^{q_j-s-2}     (M+)
     D_j !| rho_j - 2^{E_s-1} 3^{q_j-s}          (M-)
 
-at cyclic 22 sites (Lemma M21's exact classification: only two
-cyclically adjacent seams, only these two sign patterns), and the
+at the cyclic (2,2)-letter sites — each family is letter-valid exactly
+where an adjacent letter pair of s_j is (2,2); formally two families at
+each of the q_j cyclic seam pairs (Lemma M21's exact classification:
+only two cyclically adjacent seams, only these two sign patterns; the
+letter-valid subset is counted per level under bar item 2's convention
+law), and the
 single-seam magnitude-3 component is letter-invalid whole, hence
 cycle-vacuous (the letters of s_j are 1 and 2).
 
@@ -256,7 +288,13 @@ mechanically.
    branches shift the seam exponents); its normalization lemma and
    valuation witnesses tolerate the odd coefficient 13. Zero hits
    through j = 13 (146,008 letter-valid configurations, exhaustive)
-   are evidence, not the proof.
+   are evidence, not the proof. (Met at candidate:
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
+   — proof uniform at j >= 7 from the binomial coalescence, exact
+   tables at j = 3..6, per-site size/witness certificate at all
+   146,008 sites, all five kill tests run; kept in the bar so any
+   re-derivation is held to it. Bar 7's non-author audit is the open
+   act before tier motion.)
 7. **Audit and fences.** The five kill tests (twin; m = 2
    predicate-vs-predicate; c-scaling covariance; L5/L118/L167 fences
    in the statement; census conventions declared) are RUN from
@@ -332,8 +370,11 @@ mechanically.
    through j = 20; the lemma should be cheap and general (adaptive
    depth: every Cond_r-failing level admits a bounded nearby depth
    with conductor gcd 1).
-3. **Mixed 13-coefficient rung.** Derive a uniform normalization for
-   the two explicit adjacent-22 families, or exhibit a hit.
+3. **Mixed 13-coefficient rung.** ANSWERED at candidate by
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
+   (uniform normalization for both families; no hit). Remaining on
+   this item: bar 7's audit, and the coefficient-budget
+   generalization recorded as the adjacent_cluster_transport lead.
 4. **General r.** Only after the r = 3 bar passes: the
    matching-continuant coefficient and the corresponding UC_mS
    selector for arbitrary r — under the unpinned twin-area convention
@@ -462,6 +503,12 @@ split at p'-1 is exhaustive. The conversion of a fired frame into
 (W3 for the three noninitial shifts, W2/W4 for T_3) — tier 0,
 unverified, in the verify pool's dependency chain — so U_3 under
 Cond_3 is a candidate, and the whole area-3 remaining list is exactly
-two items: UC_mS(j,3) at the Cond_3-failing levels above the base,
-and the mixed rung (bar item 6). There is no third item: the
+two items: UC_mS(j,3) at the Cond_3-failing levels above the base
+(the depth-existence residue — the selector is conditional), and the
+mixed rung (bar item 6), the latter met at candidate by
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
+with bar 7's audit outstanding. Within the three-unit item the
+adjacent-support part additionally falls to the coalescence mechanism
+(the adjacent_cluster_transport lead, candidate), so the genuinely
+open shape there is non-adjacent support. There is no third item: the
 magnitude-3 partition is cycle-vacuous.

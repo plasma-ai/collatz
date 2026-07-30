@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-07-30T13:12:38Z
 ---
 
 # g0_cycles/L575_corner_deviation_gap_fence/evidence
@@ -32,6 +32,14 @@ the filed 114-at-26 and superseded 190-at-74 rows).
 [[g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py|main.py]]:
 entry point; exit 0 = green. Runtime ~5 s; runs util/gap_bound.py
 then util/independent_caps.py.
+
+[[g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/_index|verify/]]: Pool #3 steward's independent verification instruments for L575:
+main.py (the adversarial harness; frozen-pin author re-run + planted
+controls; run from the repo root with --repo-root .) and statement_strength_attack.py (the statement-strength leg). report.md is the pooled four-claim report of
+record (pre-adjudication verdicts; adjudicated by the owning front,
+repairs recorded on the Roadmap). The pin grades the pool #3 freeze,
+not the working tree -- post-repair verification is pool #4's fresh
+instrument.
 
 ***
 

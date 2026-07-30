@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T09:36:38Z
+updated: 2026-07-30T13:27:35Z
 ---
 
 # g1_tower
@@ -308,6 +308,14 @@ hops, with no divergence hypothesis at all — which upgrades to an
 explicit square-root bank-record law uniform in window position, and
 which is SHARP: no multiplicity bound can force a faster rate. Prices
 the census currency for the rank-1 door's supply lane. Map: T.
+
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): an explicit anchor word with
+DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, so no
+instrument reading only positional data plus DIV*, H1 and the displayed
+L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
+landing. Closes route (i) of L600's trichotomy for bank-level
+conclusions, leaving the seed-bitlength route as the only survivor.
+A no-go; bounds nothing, kills a proof class. Map: T.
 
 ***
 

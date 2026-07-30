@@ -1,0 +1,378 @@
+{
+  "algebraic_hops": {
+    "candidates": 131072,
+    "failures": [],
+    "frozen_hops": 3,
+    "gap_one_hops": 1019,
+    "method": "exponent/mantissa-box solution of THEOREM U",
+    "mutations": {
+      "cofactor_divides_2g_plus_1": {
+        "failing_input": {
+          "d": 3,
+          "g": 4,
+          "m": 3,
+          "next_d": 1,
+          "next_m": 3
+        },
+        "gcd": 3,
+        "mutated_carry": 17,
+        "true_carry": 15
+      },
+      "gap_one_coprime_extended_to_gap_at_most_two": {
+        "failing_input": {
+          "d": 1,
+          "g": 2,
+          "m": 15,
+          "next_d": 2,
+          "next_m": 3
+        },
+        "gcd": 3
+      },
+      "positive_carry_to_negative": {
+        "failing_input": {
+          "d": 1,
+          "g": 1,
+          "m": 1,
+          "next_d": 1,
+          "next_m": 1
+        },
+        "mutated_rhs": 2,
+        "true_lhs": 4,
+        "true_rhs": 4
+      }
+    },
+    "named_witnesses": {
+      "frozen_23_to_5": {
+        "d": 3,
+        "g": 4,
+        "m": 3,
+        "next_d": 1,
+        "next_m": 3
+      },
+      "gap_two_shared_cofactor": {
+        "d": 1,
+        "g": 2,
+        "m": 15,
+        "next_d": 2,
+        "next_m": 3
+      },
+      "trivial_cycle": {
+        "d": 1,
+        "g": 1,
+        "m": 1,
+        "next_d": 1,
+        "next_m": 1
+      }
+    },
+    "retained_hops": 2033
+  },
+  "arithmetic": "exact Python integers only",
+  "backward_schedule": {
+    "blocks_checked": 499,
+    "failures": [],
+    "infinite_tail_certificate": "F(i,j+1)-F(i,j)=3-6j<0",
+    "method": "closed anchor-time polynomial and exact first differences",
+    "mutations": {
+      "gap_2i_to_2i_minus_1": {
+        "failing_input": {
+          "block": 3
+        },
+        "false_claimed_clearance": 0,
+        "true_clearance_under_mutation": 2
+      }
+    },
+    "rows": [
+      {
+        "clearance": 2,
+        "i": 1,
+        "next_relative_score": 2,
+        "r_i": 0,
+        "score_difference": -3
+      },
+      {
+        "clearance": 1,
+        "i": 2,
+        "next_relative_score": 1,
+        "r_i": 3,
+        "score_difference": -9
+      },
+      {
+        "clearance": 0,
+        "i": 3,
+        "next_relative_score": 0,
+        "r_i": 9,
+        "score_difference": -15
+      },
+      {
+        "clearance": 0,
+        "i": 4,
+        "next_relative_score": -1,
+        "r_i": 18,
+        "score_difference": -21
+      },
+      {
+        "clearance": 0,
+        "i": 5,
+        "next_relative_score": -2,
+        "r_i": 30,
+        "score_difference": -27
+      },
+      {
+        "clearance": 0,
+        "i": 6,
+        "next_relative_score": -3,
+        "r_i": 45,
+        "score_difference": -33
+      },
+      {
+        "clearance": 0,
+        "i": 499,
+        "next_relative_score": -496,
+        "r_i": 372753,
+        "score_difference": -2991
+      }
+    ]
+  },
+  "bounds": {
+    "blocks": 500,
+    "d_max": 8,
+    "g_max": 8,
+    "m_max": 511,
+    "next_d_max": 8,
+    "saturation_hops": 8
+  },
+  "disjointness": {
+    "author": "time-expanded schedules plus reverse suffix maxima",
+    "delivered_keeper": "block triples plus direct all-later-anchor scans",
+    "this_leg": "closed symbolic anchor formulas/first differences plus bounded exponent-mantissa algebraic hop generation"
+  },
+  "failures": [],
+  "forward_schedule": {
+    "blocks_checked": 498,
+    "failures": [],
+    "infinite_tail_certificate": "S_(i+2)-S_i=-2i<0 on odd i",
+    "method": "closed parity formulas and exact deep-score first differences",
+    "mutations": {
+      "pd_anchors_to_all_anchors": {
+        "clearance": 7,
+        "depth": 1,
+        "failing_input": {
+          "block": 2
+        },
+        "is_pd": false
+      },
+      "threshold_5a_to_4a": {
+        "clearance": 9,
+        "failing_input": {
+          "block": 3,
+          "depth_in_run": 2
+        },
+        "mutated_test": false,
+        "true_test": true
+      }
+    },
+    "rows": [
+      {
+        "clearance": 3,
+        "depth": 1,
+        "i": 1,
+        "minimum_pd_depth_in_deep_block": 1,
+        "pd_anchor": true,
+        "r_i": 0
+      },
+      {
+        "clearance": 7,
+        "depth": 1,
+        "i": 2,
+        "minimum_pd_depth_in_deep_block": 0,
+        "pd_anchor": false,
+        "r_i": 2
+      },
+      {
+        "clearance": 9,
+        "depth": 3,
+        "i": 3,
+        "minimum_pd_depth_in_deep_block": 2,
+        "pd_anchor": true,
+        "r_i": 4
+      },
+      {
+        "clearance": 13,
+        "depth": 1,
+        "i": 4,
+        "minimum_pd_depth_in_deep_block": 0,
+        "pd_anchor": false,
+        "r_i": 8
+      },
+      {
+        "clearance": 15,
+        "depth": 5,
+        "i": 5,
+        "minimum_pd_depth_in_deep_block": 3,
+        "pd_anchor": true,
+        "r_i": 10
+      },
+      {
+        "clearance": 19,
+        "depth": 1,
+        "i": 6,
+        "minimum_pd_depth_in_deep_block": 0,
+        "pd_anchor": false,
+        "r_i": 16
+      },
+      {
+        "clearance": 21,
+        "depth": 7,
+        "i": 7,
+        "minimum_pd_depth_in_deep_block": 5,
+        "pd_anchor": true,
+        "r_i": 18
+      },
+      {
+        "clearance": 25,
+        "depth": 1,
+        "i": 8,
+        "minimum_pd_depth_in_deep_block": 0,
+        "pd_anchor": false,
+        "r_i": 26
+      },
+      {
+        "clearance": 1495,
+        "depth": 1,
+        "i": 498,
+        "minimum_pd_depth_in_deep_block": 0,
+        "pd_anchor": false,
+        "r_i": 62746
+      }
+    ]
+  },
+  "passes": true,
+  "saturation_skeletons": {
+    "failures": [],
+    "mutations": {
+      "v2_x_plus_1_to_v2_x_minus_1": {
+        "failing_input": {
+          "seed": 4294967295
+        },
+        "mutated_depth": 1,
+        "true_depth": 32
+      }
+    },
+    "rows": [
+      {
+        "N": 32,
+        "delta": 1,
+        "first_depth": 32,
+        "hops_checked": 8,
+        "seed": 4294967295
+      },
+      {
+        "N": 32,
+        "delta": 3,
+        "first_depth": 1,
+        "hops_checked": 8,
+        "seed": 4294967293
+      },
+      {
+        "N": 32,
+        "delta": 5,
+        "first_depth": 2,
+        "hops_checked": 8,
+        "seed": 4294967291
+      },
+      {
+        "N": 64,
+        "delta": 1,
+        "first_depth": 64,
+        "hops_checked": 8,
+        "seed": 18446744073709551615
+      },
+      {
+        "N": 64,
+        "delta": 3,
+        "first_depth": 1,
+        "hops_checked": 8,
+        "seed": 18446744073709551613
+      },
+      {
+        "N": 64,
+        "delta": 5,
+        "first_depth": 2,
+        "hops_checked": 8,
+        "seed": 18446744073709551611
+      },
+      {
+        "N": 128,
+        "delta": 1,
+        "first_depth": 128,
+        "hops_checked": 8,
+        "seed": 340282366920938463463374607431768211455
+      },
+      {
+        "N": 128,
+        "delta": 3,
+        "first_depth": 1,
+        "hops_checked": 8,
+        "seed": 340282366920938463463374607431768211453
+      },
+      {
+        "N": 128,
+        "delta": 5,
+        "first_depth": 2,
+        "hops_checked": 8,
+        "seed": 340282366920938463463374607431768211451
+      },
+      {
+        "N": 256,
+        "delta": 1,
+        "first_depth": 256,
+        "hops_checked": 8,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+      },
+      {
+        "N": 256,
+        "delta": 3,
+        "first_depth": 1,
+        "hops_checked": 8,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639933
+      },
+      {
+        "N": 256,
+        "delta": 5,
+        "first_depth": 2,
+        "hops_checked": 8,
+        "seed": 115792089237316195423570985008687907853269984665640564039457584007913129639931
+      }
+    ]
+  },
+  "scope": {
+    "conclusion": "structural-law non-entailment only",
+    "mutation": {
+      "declare_schedule_an_actual_positive_T_orbit": {
+        "failing_input": {
+          "block_index": 1,
+          "depth": 1,
+          "gap": 2
+        },
+        "missing_fields": [
+          "anchor_value",
+          "mantissa",
+          "seed"
+        ]
+      }
+    },
+    "passes": true,
+    "positive_T_orbit_fields_missing": [
+      "anchor_value",
+      "mantissa",
+      "seed"
+    ],
+    "schedule_class": "abstract run/gap schedule",
+    "schedule_fields": [
+      "anchor_time",
+      "block_index",
+      "depth",
+      "gap"
+    ]
+  }
+}

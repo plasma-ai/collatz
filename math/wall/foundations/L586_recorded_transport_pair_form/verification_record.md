@@ -1,8 +1,10 @@
 ---
 name: wall/foundations/L586_recorded_transport_pair_form/verification_record
 desc: |
-  Adopted candidate verification record for the five component lemmas and the
-  explicit boundary between those verdicts and the repaired assembly.
+  Adopted candidate verification record for the five component lemmas, the
+  explicit boundary between those verdicts and the repaired assembly, the
+  charged full-statement pass, and the root's non-author countersign that
+  warrants the tier-1 assertion.
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
@@ -45,9 +47,10 @@ claim-local driver at `evidence/verify/main.py`.
 The five surviving component verdicts cover the cyclic component claims
 only.  They do **not** verify the pair-form assembly, and they do not touch
 the full-interface clauses (sign purity, itinerary injectivity, tail-class
-completeness) at all.  L586 remains tier 0 until the whole full-line
-statement, including sharpness and scope, survives its own charged pass and
-the commissioning parent countersigns.
+completeness) at all.  On their own they warrant no tier: the whole
+full-line statement, including sharpness and scope, required its own
+charged pass and the commissioning parent's countersign, both recorded
+below.
 
 ## Full-statement steward-2 disposition
 
@@ -89,6 +92,28 @@ forced to interpolate the original endpoint.  Both normal and optimized
 drivers pass from the staged bytes.
 
 The walling-hold gate “steward-2 survived on the full L586 statement” is
-satisfied by this candidate disposition.  This record makes no tier move:
-root countersign and the booked g0 sharpness call remain outstanding, and
-L586 stays tier 0 until the authorized chain acts.
+satisfied by this candidate disposition.  The booked g0 sharpness call
+remains outstanding on the D1–D3 walling-hold side; it is not a tier input.
+
+## Root countersign and the row edit
+
+The commissioning root countersigned the full-statement disposition from
+its own seat, each leg fresh there: the steward harness re-run whole with
+the report's pinned arguments (every leg sentinel printed); independence
+re-checked from the committed isolation record (sealed inbox, empty
+subscriptions, invariant merge-base, frozen `git archive` reads, resolving
+pins); the owner's grading act read against the report (verdict table
+matches; the two evidence-contract defects carry filing-time repairs); the
+repaired primary `evidence/main.py` run fresh to its all-legs sentinel; and
+a fidelity spot-check of clause (ii) against the audited surface.  The
+countersign cures the author-equals-commissioning-manager defect, so the
+tree warrants tier 1 on the whole five-clause statement as stated, subject
+to the owner's full-card fidelity walk at the row edit — executed at that
+edit: the card's clauses (i)–(v) each agree with the report's audited
+restatements (tail classes labelling components with numerical
+reconstruction; sign purity, zero, cyclic mark formula, and the
+information-theoretic aperiodic mark; interface-factoring invariants as
+functions of the pair; negation identifying the unmarked twins while the
+recorded orientation stays sharp and global; fixed-sign constancy), with
+clause (iv) walked in full against the report's N T_c N = T_{−c}
+reconstruction argument.

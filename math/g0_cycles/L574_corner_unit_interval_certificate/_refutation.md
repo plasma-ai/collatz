@@ -41,7 +41,8 @@ x - F < 2^74 (q^28 + 2 q^400) + 1/2 < 2^58 ,
 exactly checkable: 3^28 = 22876792454961 > 2^44 (since
 3^7 = 2187 > 2^11), so 2^74 q^28 = 2^74 * 2^28 / 3^28 < 2^{102-44}
 / 2^{14} < 2^58, with the q^400 term and the 1/2 negligible beside
-the margin (the exact rational value is below 2^30). But the corner
+the margin (the exact floor of the displayed rational is
+221648310657874607, between 2^57 and 2^58). But the corner
 window's live population sits strictly above F + 2^58: the bottom
 2^58 slice is cleared (L369). So (28, 400) cannot be live, while the
 census calls it live. With the sharp certified bound

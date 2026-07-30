@@ -188,3 +188,39 @@ updated: 2026-07-29T13:41:03Z
   Design poses that transport an existing mechanism price like repair
   poses — the pre-derivation mechanism-name pass should gate the
   pricing band choice at PLAN, not just the novelty test at CONVERGE.
+
+## Iteration 8 (2.8) observed
+
+- ATTACK **$16.32** (codex, 54.9 min) — above the sub-$15 alarm; the
+  rename test RUN and decisive in the right direction this time: the
+  coalescence-before-collapse step is genuinely new to the door (not
+  L576 renamed), and the price matched a real design pose. The
+  $18–40 design band held at its floor.
+- CONVERGE heavy with its biggest single new-work surplus to date:
+  the per-site certificate (IND-5, the strongest check in the whole
+  chain — 146,008 exact per-site certificates) AND the
+  adjacent-cluster transport lemma (a reusable generalization filed
+  as a lead). Fifth-plus confirmation: new-work headroom is the norm
+  on instrument poses.
+- RESOLVE manifest-heavy as priced ($20–35 band): five-file staging
+  wave, a mock filing test, two evidence repairs of its own
+  (kill_tests relocatability; the (W2)->(WM) rename catch).
+- REVIEW ~$30–40 at the fold (vs the $40–65 double-landing band —
+  under, because the manifests were execution-ready: the
+  exact-hunk manifest form is CONFIRMED as the efficient shape; keep
+  demanding it).
+- Pricing lesson: when RESOLVE stages exact hunks with pre-verified
+  cruxes, REVIEW's adjudication compresses to re-verification +
+  mechanical execution — price REVIEW $30–45 on manifest-driven
+  waves, reserving $40–65 for waves where REVIEW must author.
+
+## Seeding lesson (2.8 COMMIT, captain 51A2BE86)
+
+- Pool #4's init dropped explicit `--max-depth=0 --max-children=0`
+  (only `--max-descendants=0` was set — functionally locked, but the
+  fleet invariant wants explicit 0/0/0 for uniform greps).
+  Operator-fixed live, no restart, gate clean. BINDING for every
+  future lockdown-leaf commission: pass all three flags explicitly at
+  init — `--max-depth=0 --max-children=0 --max-descendants=0` — and
+  read all three back from config.json in the same read-back that
+  checks `local: true` and the cap.

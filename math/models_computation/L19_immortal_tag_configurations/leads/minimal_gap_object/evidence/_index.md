@@ -19,12 +19,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T00:00:00Z
+updated: 2026-07-30T10:39:23Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|..]]
+
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/checks/_index|checks/]]: ...
+
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/data/_index|data/]]: ...
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/main.py|main.py]]:
 entry point; exit 0 = green. Runtime a few minutes (`--quick`: a few seconds,
