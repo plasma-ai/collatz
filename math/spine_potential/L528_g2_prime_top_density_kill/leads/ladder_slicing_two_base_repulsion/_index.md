@@ -1,24 +1,34 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion
 desc: |
-  Sketch-map: the coset-minimum reduction already casts the
-  bounded-depth residual as simultaneous base-2/base-3 digit
-  structure of one rational family at S-unit conductors — verbatim
-  the object grammar of the Shmerkin–Wu–Yu slicing theorems, the one
-  two-base repulsion engine escaping the linear-forms immunity,
-  whose affine (u,v)-uniformity absorbs the +1's descendants on the
-  theorem side. Six links: two held, one held-as-source, three gaps
-  with owners; the first gap is a pure in-tree computation.
+  Sketch-map: the coset-minimum reduction casts the bounded-depth
+  residual as two-base digit structure of one rational family at
+  S-unit conductors — the object grammar of Shmerkin–Wu–Yu slicing,
+  the two-base repulsion engine free of linear-forms input. Six
+  links: two held, one held-as-source, three gaps with owners. The
+  link-4 opening instantiation is executed and refuted (no
+  three-rung pump; a rung-8/9 residue survives, evidence inlined);
+  link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
+  the profiles' dimension sum as the effectivity regime gate.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T03:28:07Z
-updated: 2026-07-30T03:28:07Z
+updated: 2026-07-30T06:04:30Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/evidence/_index|evidence/]]: Machine evidence for the link-4 opening instantiation: exact
+cardinalities and 12-level two-prime covering profiles for all
+sixteen nontrivial signed rows at window width 2*10^5, with the
+Yu-band and aligned-intersection tests and the affine-exponent
+scramble control. Outcome: no three consecutive rungs in the
+Yu-compatible band; rungs 8-9 pass both tests both signs; the
+scramble degenerates every aligned intersection. Exact integer
+arithmetic, stdlib only.
 
 ***
 
@@ -95,11 +105,29 @@ The path, one link per entry:
    windowed minima = persistent long zero-runs = the smallness that must
    saturate the slicing bound. Single rationals have dimension zero, so the
    aggregation across the family and the ladder must carry the dimension, or
-   the finite-scale counting form (link 6) must be used instead. First
-   construction step, pure in-tree computation: at the nine certified rungs
-   of L568's evidence, build the discretized offset-window digit sets and
-   compute two-prime covering profiles along the ladder; dimension-degenerate
-   profiles kill the pump, and that failure is itself decisive.
+   the finite-scale counting form (link 6) must be used instead. The numeric
+   regime gate: the covering profiles' dimension sum s decides what link 6
+   delivers — s < 1/27 buys the gauge-measure kill, s < 1/2 the effective
+   N^{27s} band-count, and s ≥ 1/2 only the ineffective compactness currency
+   link 5 already prices. One concrete instantiation is executed and refuted
+   (`evidence/`): with digit sets read as chain-head values among the first
+   2·10^5 powers of 2 (resp. 3-coprime multiples among powers of 3) of the
+   b = 0 anchor and 12-level two-prime covering profiles at all sixteen
+   nontrivial signed rows, no three consecutive rungs lie in the
+   Yu-compatible band — rungs 6–7 exceed the upper dimension test on both
+   signs — while rungs 8 and 9 pass both the band and the
+   aligned-intersection tests on both signs (aligned intersections
+   (288, 249) and (133, 152)), and the affine-exponent scramble control
+   degenerates every aligned intersection. What that refutes is exactly this
+   digit-set definition as a three-rung pump; the rung-8/9 residue is a
+   located positive signal, and alternative aggregations, scale
+   normalizations, and digit-set definitions remain the open construction.
+   A position aid for any such construction: at conductors with
+   gcd(K, φ(D)) = 1, 3 lies in ⟨2⟩ mod D with dlog₂3 ≡ A·K^{−1} (mod ord) —
+   the two digit ledgers are two readings of ONE cyclic position stream, so
+   the discretization's ×3-covariance can be made concrete (the unpremised
+   converse is false: at (A,K,D) = (1,2,7), gcd(K, ord) = 1 yet
+   3 ∉ ⟨2⟩ = {1,2,4} — the existence premise is load-bearing).
 
 5. **Gap — quantifier matching** (owner:
    [[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|the
@@ -115,17 +143,29 @@ The path, one link per entry:
    what the gate must certify it accepts.
 
 6. **Gap — the finite-scale import mint** (owner: whoever prosecutes; a new
-   claim). What must exist: the slicing/counting inequality imported as a
-   corpus row in the discretized finite-scale form Yu's proof natively
-   provides (covering numbers at scale 2^-m against 3-adic grids), with
-   constants explicit enough to state the rung-density conclusion at m ~ 140
-   (D ~ 6.7e42 at the deepest certified rung). If the constants are vacuous
-   at that scale, the route is compactness-only and the conclusion weakens to
-   the ineffective family kill — still the currency link 5 names.
+   claim). The import is now specified: Yu's Theorem 1.5 (arXiv:1811.11073,
+   Trans. AMS 2021) in its windowed band-count form — for closed
+   ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic
+   scales W of the intersection's distance set satisfy
+   #(W ∩ [k+1, k+N]) = O(N^{27s}) UNIFORMLY in the window position k — the
+   one published statement that is simultaneously windowed, quantitative,
+   and repulsion-directional (few occupied scales), so it survives the
+   direction fence that kills equidistribution imports at this gate. Named
+   obligations: invariance-to-covariance (exactly the link-4 pump);
+   distance-set fit (favorable — the digit ledger is natively a
+   distance-to-0 set); constants (traceable to the discrepancy of the
+   log₂3 rotation at finite depth — computable through the continued
+   fraction of log₂3 at m ~ 140, no linear-forms input, so the wall's
+   immunity is not re-bought). Below s = 1/27 the paper's gauge-measure
+   kill applies; on 1/2 ≤ s < 1 only an ineffective o(N) (weak-*
+   compactness) survives, and the conclusion weakens to the ineffective
+   family kill — still the currency link 5 names.
 
-What would sharpen this map: the link-4 computation (in-tree data, decisive
-either way); the link-6 constants extraction; the link-5 fence transcription
-(a bounded audit, not research). The published record contains no application
+What would sharpen this map: an alternative link-4 aggregation whose
+covering profiles land below s = 1/2 (the executed instantiation and its
+located rung-8/9 residue are in `evidence/`; the failure is of that
+digit-set definition, not of the pump); the link-6 constants extraction at
+m ~ 140; the link-5 fence transcription (a bounded audit, not research). The published record contains no application
 of any slicing statement to any object of this problem family, and the
 completion-pair reading is exact: the archimedean smallness of the enemy's
 windows against the wild-place depth of its digit ledgers is priced by a

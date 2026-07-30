@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T03:32:21Z
+updated: 2026-07-30T06:04:30Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -25,6 +25,27 @@ equality grammar family, its rational c=1 lift and its honest
 finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
+published per-class Diophantine cap self-excludes on escaping germs
+(Lagarias's Theorem E excepts exactly the class minimum, and a fixed
+germ is eventually the minimum of its own prefix classes), so a
+proof must read H2 depth certificates against the Ostrowski clock
+of tame returns. One stall operationalization is probed: the
+integer-side association is word-determined; the missing piece is
+a realizer bridge.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
+word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
+exact and constant-free. Recovers the 1.7095 slope L544(c) records
+from its source registry as the single weakest case (maximal growth
+rate), proves it in-tree free of L544(e)'s rider, and grades the
+floor by the orbit's own growth rate, so that a depth ceiling A
+multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
+form rides below: the even-step correction obeys
+1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
+word statistic to within sqrt(2j+1) and every floor statement has
+an explicit machine-checkable criterion with no asymptotics.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
 (Evertse-Schlickewei-Schmidt) closes the recursive family
@@ -73,14 +94,15 @@ j = 16; the duplicate-values control breaks the cap. KILL-W itself
 (the summable shave under Div + CT + H2) remains untested: finite
 convergent realizers cannot satisfy its antecedent.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction already casts the
-bounded-depth residual as simultaneous base-2/base-3 digit
-structure of one rational family at S-unit conductors — verbatim
-the object grammar of the Shmerkin–Wu–Yu slicing theorems, the one
-two-base repulsion engine escaping the linear-forms immunity,
-whose affine (u,v)-uniformity absorbs the +1's descendants on the
-theorem side. Six links: two held, one held-as-source, three gaps
-with owners; the first gap is a pure in-tree computation.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction casts the bounded-depth
+residual as two-base digit structure of one rational family at
+S-unit conductors — the object grammar of Shmerkin–Wu–Yu slicing,
+the two-base repulsion engine free of linear-forms input. Six
+links: two held, one held-as-source, three gaps with owners. The
+link-4 opening instantiation is executed and refuted (no
+three-rung pump; a rung-8/9 residue survives, evidence inlined);
+link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
+the profiles' dimension sum as the effectivity regime gate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
 orbits have irrational generating functions) beside published
@@ -98,6 +120,14 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
+x' = Ax + B with B > 0 the +1 carry, so the critical
+random-difference-equation dichotomy imports as a light-payment
+forced profile. The band-narrow stratum is decided: a complete
+finite certificate gives six exact carries, uniformly bounded with
+positive per-return dispersion for every phase — the comparator
+must be band-adaptive; the CLT-scale instantiation is dead there.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a

@@ -181,6 +181,53 @@ carries no model field — 6.3 precedent, disclosed each time.
   executed before the next SURVEY reset or re-scoped to ledger-inlined
   content (this one is re-scoped; the ledger row carries the content).
 
+## 24.3 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, on price**: wf_6e41d297-2a3, launched
+  04:44Z, complete 05:06Z (21.7 min), 5/5 agents, 0 errors, 0 retries,
+  778K subagent tokens, 187 tool uses. Billed to the SURVEY session:
+  ~$47 launch→completion (~$2.2/min at width 5 — hotter per-minute than
+  24.2's ~$1.7 but shorter; web-fetch-heavy angles bill hotter), step
+  total ~$54 including verification reads + weave. The $55 nominal /
+  $65 worst-case pricing from operations §24.2 held.
+- **Pin pattern held again**: request meta.json `fable` ×5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts (ruling 6AEE2E31).
+- **Agent-side scratch leak**: agent 04 wrote its probe to `/tmp/qprobe.py`
+  (outside the node tmp) — harmless (additional working dir), but future
+  briefs should name a scratch directory under the node tmp explicitly if
+  probe artifacts are expected; noted on the weave entry so EXPERIMENT
+  re-runs in-tree.
+- **24.2 survey scratch archived** to `tmp/archive/survey_24_2/` before
+  this launch (graded whole at 24.2 REVIEW; nothing ungraded moved).
+
+## 24.3 operational findings (REVIEW)
+
+- **Window-regime trap, now a standing probe-brief rule**: two independent
+  24.3 probes died on the SAME regime error baked into their source
+  material — the lot-5 windowed table's W = 200000 vastly exceeds
+  log2 D (≤ 143 bits) at every nontrivial rung, so any statement of the
+  form "min over v ≤ 2^W" or "2^W < D" is vacuous or false there. RULE:
+  every future windowed-table probe pre-registers the regime check
+  W < log2 D as its first assertion, and any Euclid/lattice floor keeps
+  the SPARSE fiber (powers of 2 in window), never the all-multiplier
+  relaxation (v = D lands in range and zeros the floor).
+- **EXPERIMENT's sharpen-before-probe discipline paid again**: the
+  FORMULATION_AUDIT on the phase-residual lead (six missing conventions
+  named) let the crude kill land without touching the mechanism sketch —
+  and the AP probe separated the exact step-basis AP (survived) from the
+  advertised table-level inference (died). Keep the pattern.
+- **Corpus-overlap dedupe inside the probe prevented a duplicate mint
+  a second time** (collapse half already verbatim in L568
+  leads/ladder_step_closure) — the 24.2 pattern confirmed as standing.
+- **REVIEW budget shape**: seat opened at ~$42 after a ~$69 upstream
+  iteration spend; grading + 1 in-place map sharpening + digest + gates
+  fit in ~$15. The protected-$15 line remains calibrated.
+- **Ledger convention note**: iteration sections in leads.md are
+  chronological (PREPARE before grading notes per iteration); a grading
+  section appended mid-file was moved to the tail with a python block —
+  cheap and safe; keep appends at EOF.
+
 ## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
 
 - **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`
