@@ -141,3 +141,23 @@ pricing at $100–150 is calibrated; keep it).
 Spawn ledger: none fired (as planned). complexity_equivalents closed at
 $55.68/$250 (4.5x under cap — leaf pricing at $250 remains comfortable);
 mc_universality_gap at $87.38/$250 mid-flight.
+
+## 5.8 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | $2.63 | on target |
+| SYNC | $0.7 | $0.68 | on target |
+| PLAN | ~$7 | $4.43 | fine |
+| ATTACK | $20 ± 8 | $8.97 (step row) | codex cheap-and-complete again, fourth time; consider re-centering the band $12 ± 6 |
+| CONVERGE + RESOLVE | $55 ± 20 | $38.55 ($14.40 + $24.15) | UNDER the band despite both seats producing new mathematics (direction law/reach + §4.9 ray at CONVERGE; the BX rescope at RESOLVE) — row-walking verification is cheap even when the continuation attacks; keep $45 ± 20 for composition poses |
+| REVIEW | $25 ± 10 | ~$16 (in flight) | filing was byte-ready from RESOLVE (copy + one lint rewrap); the staging division keeps paying |
+| MANAGE | $14 ± 5 | pending | steward spawn + census + waiver routing (new item from child) |
+| COMMIT | $2.5 | pending | outbox + radios |
+| **Envelope** | **~$127 (95–170)** | **~$90–95 projected** | under the band bottom — the composition pose's verification legs never went hot; planning number for composition-on-standing-rows poses: ~$95 (75–125) |
+
+Spawn ledger: verify_pinch_ess $150 cap priced at PLAN §5, spawn executes
+at MANAGE this iteration. NOTE for MANAGE/COMMIT: the node cap was re-armed
+$2500 → $3800 mid-iteration (config.json modified; REVIEW-start context
+reads $2624.45 remaining of $3800) — the armed ledger entry is the root's;
+verify the radio/ledger trail at MANAGE and record it in the census.
