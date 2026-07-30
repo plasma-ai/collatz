@@ -405,10 +405,8 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   $49.85/150, both lots delivered refuted-as-stated, branch merged, repairs
   filed and audited); verify_garcia_tal RETIRED (completed $50.29/220,
   refutation-failed on all six rungs, grading ASSERTED, keeper legs
-  adopted; its FINAL commit 902051fb — report.md/harness/audits — merges
-  at the next PREPARE, deferred there because the grading already consumed
-  the committed branch bytes and nothing this iteration needs them
-  in-tree). **verify_l393a AT SEA** — the captain's critical docket: $150
+  adopted; its FINAL commit 902051fb — report.md/harness/audits — is
+  MERGED, the deferred completion merge executed). **verify_l393a AT SEA** — the captain's critical docket: $150
   cap, $60 iter-cap, 2h step-timeouts, 0/0/0 lockdown, --no-sync --local,
   freeze a4704788, ONE lot (L393 clauses (a)+(b): partition
   exhaustiveness/disjointness, both directions of FLOOR ⟺ kill(DIV) ∧
@@ -550,6 +548,70 @@ Claim-minting for the clearance chain remains g1's sub-block call.
   37.42/150 (unlocks the BOOKED L586 countersign when research grades
   and asks). Root scout re-arm: none needed (tranche solvent ~21
   iterations by its own reconciliation).
+- Current census (all six children with commits merged: g0, g1, g2p,
+  research, scout, verify_garcia_tal final commit; parent merge
+  content-empty — the screened merge-up round-trip, no new captain
+  content, no NODE.md retunes): **g0 ON TRACK** through its 2.6 PREPARE —
+  L618 minted (depth-m collapse identity: transfer determinant +
+  matching-sum S-unit form + gcd law = cross-conductor coprimality;
+  16/16 evidence); area_r_usable_depth_collapse door promoted with bar
+  fixed before pricing; r1 leaf retired graded-pass (L588 framed theorem
+  + unconditional j≤122); corner_statement_repairs + verify_area2_shell +
+  uck_one_defect_probe completed and merged by g0; wms_depth_collapse
+  active 74/300; audit 2.5 survived; spend 2040/5000 (41%). **g1 ON
+  TRACK** through its 3.6 PREPARE — mint wave L591–L598 landed (+L599
+  reserved): import row, threshold law, financing law, r1/r2, pd-pair,
+  coset-minimum duality, saturated flat family, nbt trio; the
+  record-increment bar DEAD BY THEOREM (three walls) with
+  post_tape_universality + tape_infinitude_form leads filed on L527;
+  Evertse soften discharged; stewards 2A (active 96/150) / 2B (COMPLETED
+  55/150 — g1's merge) + supply crew (active 53/450) spawned at freeze
+  70354aa1; its scout 75% judgment = continue, no extension; spend
+  2155/5000 (43%). **g2p MIXED** — 4.5 landed whole (rung-transfer probe:
+  the break NAMED AND BINDING — lift cocycle + reanchoring, repairs
+  circular by identity — lead filed with 3 green legs; lot-5 leg
+  consumed; L581/L571 repaired per pool1; three children retired), and
+  the wall_estate terminal handoff merged (margin_events gate theorem
+  staged + p1 lemma closing the p+ arm at e≥1 + epoch corridor; TWO MINT
+  PACKAGES STAGED for g2p; sqrt-route refuted; coverage 2^30), pool2
+  steward completed and merged; BUT **4.6 FAILED ON CONVERGE** (agent
+  error exit 1; RESOLVE/REVIEW/MANAGE/COMMIT never ran; only two plans +
+  frontier memory committed) — node still active, presumably in 4.7:
+  WATCH whether 4.7 picks up 4.6's committed plans or re-poses; one
+  iteration's burn lost either way; spend 2046/7500 (27%). **research ON
+  TRACK** through 5.8 — 5.7 conditional-routes market (4 worthless / 4
+  live), two-completion pinch + ESS uniform count filed as L580 leads,
+  steward-2 consumed with A4/A6 repairs; complexity_equivalents leaf
+  COMPLETED and merged (L566 compass matured, L568 succinct-witness lead
+  dead with green probe); mc_universality_gap leaf merged its 34.1
+  (minimal-gap object on L19, audit survived) and remains active 100/250
+  — nearing its 250 cap, research's judgment; spend 1077/2500 (43%).
+  **scout ON TRACK** (24.3) — center-gate residual survey graded whole
+  (0 node / 11 note / 6 dead-at-plan; collapse-stride increment carries a
+  tier-0 proof draft + merge-offer to L568's ladder); THREE-LANE
+  CONVERGENCE FINDING: every band-wide path bottoms out on the center
+  gate's object — compass input; ladder_slicing map sharpened in place
+  (link-4 first instantiation refuted, link-6 specified to Yu Thm 1.5);
+  gt docket +13 supplements; spend 320/2496, solvent ~20 iterations.
+  **verify_garcia_tal** final commit (902051fb, report.md + harness +
+  plan) MERGED — the deferred completion merge executed; RETIRED state
+  unchanged. **verify_l393a AT SEA** mid-first-iteration (3.39/150, 0
+  commits — correctly skipped; merge at completion only). No parked
+  conflicts: the g1-merge lemmas.md conflict resolved by regeneration per
+  rule (no child hand-edited the ledger); the research-merge add/add on
+  L580's leads/_index.md resolved as the union (four leads stand:
+  cycle_lineage_prior_pass + evertse_primary_pass from g1,
+  ess_uniform_count + two_completion_bank_pinch from research — the two
+  pens filed onto one ladder independently: flag the overlap to g1/
+  research at MANAGE so the leads cross-reference instead of duplicating
+  ground). Gates green post-merge (ledger regenerated + --check, reflint,
+  wiki lint ×3 — notes only). Tranche positions: g1 43%, research 43%,
+  g0 41% — first 50% judgments likely NEXT window; g2p 27%. Compass
+  cadence: this iteration is a third-iteration reading — compass +
+  concentration question DUE; concentration inputs to weigh: GT-FLOOR
+  holds one survived root-level cycle (L393(a) docket at sea), L581 holds
+  one survived cycle on g2p ground, scout's three-lane convergence
+  finding points every band-wide path at the center gate's object.
 
 ## MANAGE docket standing (executed this pass; what remains)
 
