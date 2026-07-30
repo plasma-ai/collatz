@@ -1,0 +1,111 @@
+---
+name: calibration
+desc: |
+  Observed burn per seat and pricing divergences -- the rows PLAN
+  prices the next iteration's line items from.
+tags: []
+sources: []
+created: 2026-07-29T13:41:03Z
+updated: 2026-07-29T13:41:03Z
+---
+
+# calibration
+
+## Observed step costs (one full loop of the nine-step profile)
+
+- PREPARE ~$2; SYNC ~$1; PLAN ~$5.
+- ATTACK (codex gpt-5.6-sol, max, ~52 min): **$16.59** — under the
+  $25–60 planned band; the seat is efficient on statement-design
+  poses.
+- CONVERGE (opus-5, max): ran long and productively — its own new
+  work (Theorem G, the fence, the pricing addenda) roughly doubled
+  the verification line; per the attack charge this is depth, not
+  padding, but price the CONVERGE line at $25–45 when the pose is
+  design-shaped (new-work headroom).
+- RESOLVE (fable-5, max): ~$17+ — above the $8–20 band's midpoint;
+  the restaging of corpus-shaped drafts (four directories) is the
+  bulk. When ATTACK/CONVERGE stage drafts, price RESOLVE at $15–30.
+- REVIEW: audit + filing + gates lands around $10–15 on a heavy
+  filing iteration.
+- Whole-loop own-thread total: ~$60–90 observed against $75–165
+  planned — the plan's structure held; tighten the ATTACK ceiling
+  and raise the CONVERGE/RESOLVE floors next pricing.
+
+## Iteration 2 observed (recorded rows)
+
+- PREPARE $2.43 · SYNC $0.58 · PLAN $6.19 · ATTACK $14.29 (codex,
+  ~45 min — again under the planned $25–55 band) · CONVERGE $11.71
+  (under its $25–45 band DESPITE building the iteration's lead
+  instrument — the opus seat is efficient when the attack product is
+  clean) · RESOLVE $27.81 (top of its band; the finishing attack —
+  Theorem A2 — is why; per the attack charge this is depth, not
+  padding) · REVIEW ~$25–30 (heavy filing: a mint with evidence
+  port, a door rewrite, four prose repairs, a new route page).
+- Pattern now twice-observed: the detached chain OVERDELIVERS — the
+  verification seats do new mathematics on top of verifying. Price
+  CONVERGE/RESOLVE with new-work headroom ($25–45 each) whenever the
+  pose is design- or instrument-shaped, and price REVIEW at $20–35
+  on any iteration expected to mint.
+
+## Iteration 3 observed (recorded rows)
+
+- PREPARE $3.85 · SYNC $0.58 · PLAN $3.98 (+$5.20 for an
+  interrupted-and-resumed PLAN sub-step recorded separately) ·
+  ATTACK $9.52 (codex, ~36 min — HALF the prior two swings; the
+  transported-mechanism pose was cheap because the mechanism already
+  existed, which is itself the novelty-miss signal in cost form) ·
+  CONVERGE $20.06 (in band; the lead finding — the L372 transport,
+  the dependency cut, the all-magnitudes generalisation, the
+  straddle census — is the iteration's real product) · RESOLVE
+  $25.39 (top of band; the L587 filing form + three textual repairs
+  + map reconciliation draft) · REVIEW heavy (~$40+): the four-row
+  refutation wave landed mid-iteration and REVIEW carried witness
+  re-verification, four label corrections, the mint, two leads, the
+  door/map folds, and the hygiene steer — price REVIEW at $30–50
+  whenever a verify docket's verdicts land in-iteration.
+- **New rule: an ATTACK that comes in far UNDER band is a novelty
+  alarm, not a saving** — twice now the cheap swing meant the ground
+  was already held (2.1 statement-design; 2.3 the L372 transport).
+  The pre-derivation sweep's mechanism-name pass (now a door
+  protocol ruling) is the structural fix; PLAN should also treat a
+  sub-$15 projection on a "new instrument" pose as a red flag.
+- Verify steward docket #1: **$75.82 of $150 cap** (read from the
+  MANAGE census row; 4 rows, refutations on all 4, preserved harness
+  with planted controls; sign-off 803617A2). The floor-times-3
+  pricing rule held with ~2x headroom — price the next 4-row pooled
+  docket at $100–150 and expect ~$75–90.
+- Scout at the 50% mark: $341.04/$750 across 3 iterations ≈
+  $114/iter — matches its own repriced $115; the width-5/$110–115
+  rule is calibrated. Judgment: extension.
+
+## Iteration 4 observed (recorded rows)
+
+- PREPARE ~$3.9 · SYNC ~$0.6 · PLAN ~$5.3 · ATTACK **$10.28** (codex,
+  31.6 min — under the $25–55 band AGAIN, and this time the novelty
+  alarm fired per the plan's own tripwire and was DISCHARGED by the
+  run rename test: repaired-vs-original differences = 0 (same chain,
+  derived constants — said so) while the L372 one-shift transport
+  fails on all 7357 residual rows, so the swing was cheap because
+  the derivation reuses the incumbent case tree, not because the
+  ground was conquered. Rule refinement: a sub-band ATTACK on a
+  REPAIR pose is expected, not alarming — the alarm's real referent
+  is "new instrument" poses) · CONVERGE ~$15.6 (under its $25–45
+  band; the verification compressed because the product reproduced
+  cleanly, and the surplus went into NEW coverage — the a_j = 1
+  symbolic closure and the area-r lead finding, the iteration's
+  biggest object) · RESOLVE ~$16.5 (in band; splice-heavy, not
+  attack-heavy) · REVIEW ~$25–30 (audit + heavy filing: dossier
+  replacement, door, two maps, two leads, five estate repairs,
+  gates).
+- Pattern (third observation): the detached chain overdelivers when
+  the pose is sharp — price CONVERGE's new-work headroom as the
+  norm, not the exception.
+
+## Pricing rules confirmed
+
+- The venv at `tmp/venv-m92` (Python 3.13.12, stdlib only) is reused
+  across seats — environment reuse, not evidence reuse; evidence
+  re-runs stay byte-identical across three independent reproductions.
+- Detached seats honor the scratch-only fence; REVIEW's filing pen +
+  RESOLVE's exact-edit manifest is an efficient handoff shape — keep
+  it.

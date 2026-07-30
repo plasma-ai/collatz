@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-28T12:58:23Z
+updated: 2026-07-29T22:57:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -89,6 +89,14 @@ cell merges two. Three partial translations and two impossibility checkpoints
 price the gap; "one Banach-Tarski invariant" becomes four typed constructions
 plus three bridge theorems.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/purchase_band_ladder/_index|purchase_band_ladder/]]: Open lead: the purchase economics of the corner ground as measured law
+-- the three purchase artifacts (class census, window sweep, floor
+raise) nest strictly in strength in the reverse order of price, the
+band ladder above the corner is a measured sequence of single purchases
+that never terminates, and the engine rather than any artifact is the
+tower's real currency. Consumable by the purchase docket of the maps of
+record. Lead language throughout.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/schreier_spectral_measure/_index|schreier_spectral_measure/]]:
 Open lead: Kohl's generators are involutions, so M = a + b + c is bounded
 self-adjoint on l^2(Z), reduced by every G_T-orbit, and its asymptotic spectral
@@ -105,6 +113,14 @@ T-components. That exactness is also the obstruction: the orbit partition IS
 the component partition, and descent statistics project to undirected T-paths,
 so neither supplies an invariant the dynamics does not already carry.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
+opposite sides of the T/H window, where no single unit shift
+serves both defect monomials. The one-shift cover closes 96.1% of
+the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
+is closed per-configuration by the repaired L576 bridge's mixed
+X2 shift, audit pending. The shell's difficulty index is the seam
+count r (r + 1 collapse monomials), not the metric area.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/tight_groupoid_localization/_index|tight_groupoid_localization/]]:
 Open literature lead: the GGT grave's Ore leg (d) states its reopening
 condition -- a non-Ore localization retaining the domain calculus and the +1
@@ -113,6 +129,15 @@ generate an inverse monoid of partial injections, and the Paterson universal /
 Exel tight groupoid localizes it keeping the domains as idempotents. CGH's
 pseudogroup Folner/Tarski theory makes the amenability fence well-posed; the
 tight C*-algebra houses Mori's isometries.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
+window-restricted minimum sweep -- the 2999134612042387894158
+live odd corner minima at a measured mean 3.4956 odd steps to
+death, ~2^73.2 odd steps total, ~2.5x under the full floor raise
+to X*, though the raise buys a strictly stronger artifact. Rides
+s_1 = v_2(n+1) (L575), which shows the floor-adic decoder IS the
+census (rename self-kill). Carries the corner_window door's
+numeric pre-pricing bar. Tier 0; computational evidence.
 
 ***
 

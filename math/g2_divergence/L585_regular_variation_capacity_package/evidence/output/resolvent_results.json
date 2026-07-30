@@ -1,0 +1,25 @@
+{
+  "lambda": [
+    3,
+    2
+  ],
+  "terms": 40,
+  "seed_mass": [
+    4095,
+    4096
+  ],
+  "partial_norm": [
+    16595212351057126537205,
+    5533088635588575596544
+  ],
+  "infinite_norm": [
+    12285,
+    4096
+  ],
+  "exact_check_count": 48,
+  "mutations_rejected": [
+    "lambda/(lambda+1)",
+    "duplicate image of source 1"
+  ],
+  "verdict": "passed"
+}

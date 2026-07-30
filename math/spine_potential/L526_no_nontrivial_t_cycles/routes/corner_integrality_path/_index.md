@@ -81,10 +81,31 @@ navigation, never standing.
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
    corner_window door]]).** The posed sub-problem of record, with two
    priced purchases: the named one-bit-slack integrality residue M92+
-   at the corner cell (arithmetic, in-tree -- the first construction
-   step is posing the residue statement as a claim), or the floor buy
-   to X* = 17233559145553948757361 (a computation owned by the
-   operator, not this tree; L230 certifies the price both ways).
+   at the corner cell (arithmetic, in-tree -- the statement of record
+   was [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]]
+   with [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
+   the prime-free generalisation and
+   [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
+   design fence; all three are REFUTED AS STATED by the commissioned
+   verify docket, each on a consequence or quantifier clause, with
+   the core exclusions surviving as fragments -- the sparse-comb
+   nonintegrality theorem whole, Theorem G at depth 1, the orbit
+   laws and corner caps under v_2(n+1) < A -- and each row's repair
+   spec on its card; the in-tree purchase re-poses from the repaired
+   statements, and until they re-enter the verify channel the
+   residue purchase prices from fragments only. The rows' honesty
+   clauses were never the exposure: every filed exclusion subtracts
+   zero of the 2999134612042387894158 live odd minima either way.
+   The second purchase is the floor buy to
+   X* = 17233559145553948757361 (a computation owned by the
+   operator, not this tree; L230 certifies the price both ways). A
+   third purchase is priced by measurement: the window-restricted
+   minimum sweep
+   ([[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the
+   window_minimum_sweep lead]]) -- the live population at a measured
+   mean 3.4956 odd steps each, ~2^73.2 odd steps total, ~2.5x under
+   the floor raise, same hypotheses, though the raise buys a
+   strictly stronger artifact.
    Either purchase closes m = 92 outright; the residue is the in-tree
    swing.
 6. **Gap g2 -- the program-reliance leg at full strength (owner:
@@ -102,9 +123,36 @@ navigation, never standing.
    new_arithmetic door]]).** The band-scale checks above m = 92
    extend the ladder per-m and never terminate on their own; the kill
    needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
-   m, and the named next stratum is the two-defect corner/straddle
-   four-term S-unit word family. This is the map's widest gap: the
-   area's barrier rows
+   m. The named next stratum -- the two-defect corner/straddle word
+   family past L372's shell -- now holds candidate uniform proofs on
+   BOTH halves:
+   [[g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s dossier
+   is candidate-repaired, audit pending (Lemma SZ re-derived at
+   exact integer predicates after its commissioned audit's exact
+   refutation; status on the
+   [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier
+   door]]), and the single-seam ray is closed at EVERY magnitude by
+   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+   (candidate proof, tier-1 inputs only) and shown cycle-vacuous
+   above magnitude 1. The straddle residual this gap priced is
+   closed per-configuration by the repaired bridge (7357/7357 at
+   j = 7, all 2514 resisting straddles included; the instrument is
+   the mixed X2 shift already in the cover), pending the same audit.
+   The instrument note gains the Cond_r pointer: the staircase cover
+   is r-free (the
+   [[g0_cycles/L576_uniform_area2_exclusion/leads/area_r_staircase_cover/_index|area_r_staircase_cover
+   lead]]) -- one linear level condition Cond_r plus the depth-m
+   collapse W_mS is the entire cost of raising the seam count, so
+   the r >= 3 door question is where this gap's "every m > 92 at
+   once" pressure goes next. The surviving frontier re-aims at the
+   area-3 mixed strata and the
+   bounded-area-to-global bridge -- charted with owners on
+   [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
+   s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is
+   the Delta-consuming shape this gap names. Theorem M's m-band fence
+   binds: bounded-area shells never reach the low-m corner
+   accounting, so g3's instrument matures on that map, never through
+   g1. This remains the map's widest gap: the area's barrier rows
    ([[g0_cycles/L5_real_relaxation_barrier/_index|L5]],
    [[g0_cycles/L118_joint_local_blindness/_index|L118]],
    [[g0_cycles/L167_marf_no_decrease_certificate/_index|L167]]) prove

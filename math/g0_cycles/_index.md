@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-29T04:39:40Z
+updated: 2026-07-29T22:57:21Z
 ---
 
 # g0_cycles
@@ -383,6 +383,70 @@ ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13, and
 the corner prime 17218217.
 Proved; map: Syr.
 
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573_m92_sparse_comb_conductor_sieve/]]: L573 -- REFUTED AS STATED: the statement's all-member consequence
+"every member's x lies in one of 25 unit intervals" is false —
+member (h, t, r) = (2, 2, 16) has rear tail
+> 2 floor(T) (2/3)^16 > 3.4e19, so its x exceeds every listed
+endpoint. The primary nonintegrality theorem survives: all
+69431718702602833040578557 sparse-comb words at the m = 92 corner
+cell have nonintegral fixed point (conductor prime 17218217 kills
+the nonexceptional classes; exceptional progressions have
+r >= 154 and die by certified fractional separation). Repair =
+scope the interval sentence to the exceptional progressions.
+Map: shortcut T.
+
+[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574_corner_unit_interval_certificate/]]: L574 -- REFUTED AS STATED: Corollary G2's census clause "exactly
+10395 pairs (t, t') are live" (with its complete/10395-interval
+consequences) is false — the inventory t <= 28, t' <= 400 is a
+necessary outer box whose liveness was never tested; (28, 400) is
+provably non-live (its x sits below F + 2^58, the L369-cleared
+slice), and exact reverse enumeration rules out 741 of the 10395
+pairs. Theorem G (depth 1), its staircase, and its ~10^1691-word
+coverage count survive. Repair = restate the depth-2 clause as
+the outer box with a real liveness test. Map: shortcut T.
+
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575_corner_deviation_gap_fence/]]: L575 -- REFUTED AS STATED: the statement's unconditional cell
+identity "v_2(n Delta - 3^K) = v_2(n+1) for every odd n at any
+cell" is false (counterexample (K, A, n) = (1, 3, 7):
+v_2(32) = 5 != 3 = v_2(8)); it needs the omitted hypothesis
+v_2(n+1) < A. The orbit laws and the corner caps survive as a
+strictly narrower fragment (at the corner cell n + 1 < 2^74 << 2^A,
+so every corner application satisfies the missing hypothesis):
+s_1 = v_2(n+1), gap law, element bound; s_1 <= 74; s_2 <= 114 when
+s_1 <= 26; s_2 <= 190. Repair = restate under v_2(n+1) < A.
+Map: shortcut T.
+
+[[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
+candidate proof awaiting adversarial audit): for every convergent
+level j >= 4, no word obtained from a rotation of the standard
+necklace by two distinct signed unit height defects has
+D_j | rho — letter-valid or not; letter-valid at j = 3. The
+predecessor dossier was refuted as stated by its commissioned
+audit (Lemma SZ underived; 3.47/2.47 margins short by an exact
+0.003433); the repaired dossier derives the bridge from the same
+declared imports with exact integer predicates 49 q_{j+1} and
+16 q_{j+1} (the deficit was decimal rounding, not missing
+arithmetic). Independent audit of the repaired whole is the open
+act. Map: exact (3x+c)/2^e steps.
+
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
+convergent level j of log_2 3 satisfying L372's master condition Cond+(j), no
+formal word obtained from any rotation of the standard necklace s_j by a
+SINGLE signed height defect of ANY magnitude mu below an explicit linear
+bound has D_j dividing rho. The magnitude-1 case is L372's area-1 shell
+theorem, reproved here without its Regime W; magnitude 2 is the metric
+area-2 shell's single-seam component. Every word with mu >= 2 is
+letter-invalid, so the statement is formal-shell content with no
+cycle-exclusion consequence.
+
+[[g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof awaiting adversarial audit): below the
+convergent horizon 137528045312, word descent and integer descent agree at
+every index of every Syracuse orbit prefix that stays above 8.32e21; word
+ascent is faithful unconditionally from the positive +1 carry. A certified
+upper one-sided continued-fraction envelope keeps every proper-prefix descent
+threshold below that floor, which lies strictly below the explicit odd corner
+window.
+
 [[g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]:
 L59 (unipotent transfer-matrix identity): the nested slot sums of the
 cycle-equation congruence frame are the corner entry of a product of unipotent
@@ -753,9 +817,10 @@ chapter asserts none beyond that.
 **What remains.** The question itself: no proof excludes a
 nontrivial cycle, and the area's own barrier theorems (L5, L118,
 L167, the obstruction map) prove that whole families of known
-methods never will. Concretely open: the named residue M92+ — the
-one-bit-slack integrality statement at the corner cell — and any
-genuinely new arithmetic consuming Delta > 0; the priced floor
+methods never will. Concretely open: the named residue M92+ — whose statement of record
+is now L573 (the sparse-comb family excluded whole, tier 0, zero
+integer measure), fenced by L575 and priced against the measured
+sweep bar — and any genuinely new arithmetic consuming Delta > 0; the priced floor
 raise to X*, a computation owned by the operator, not this tree;
 the band-scale verification gaps above m = 92 (odd-index champion
 checks and witness floor-provenance), checkable computations rather

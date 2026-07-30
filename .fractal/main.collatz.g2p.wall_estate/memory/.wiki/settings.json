@@ -1,0 +1,13 @@
+{
+  "naming": {
+    "validate": [
+      "ascii",
+      "identifier"
+    ]
+  },
+  "exclude": {
+    "patterns": [
+      "mint_stage/*.py"
+    ]
+  }
+}

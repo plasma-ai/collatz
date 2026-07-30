@@ -8,18 +8,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-28T07:50:14Z
+updated: 2026-07-29T23:46:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]:
-Open door (rank 1): the shared break ledger prices every re-anchoring; what is
-missing is the divergent-side rate law -- the demand statement forcing a tower
-realization to pay breaks faster than the ledger allows. The g1 area's named
-missing object.
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]: Open door (rank 1): the divergent-side demand rate law, with its
+fixed bar on the clearance currency. Clause 1 REPAIRED: the stated
+cost vocabulary is provably empty — candidates must inject
+arithmetic content. The exit question is measured (the census);
+its first candidate class is dead by theorem (the saturated flat
+family); the height column carries the threshold law's
+spacing-not-payment verdict. A fragment ledger, price displays,
+and obstruction records carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

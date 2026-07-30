@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T04:20:21Z
+updated: 2026-07-30T01:54:47Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -35,6 +35,18 @@ FORCES dlog_2(-3) to the box antipode E(n+1)/2 mod n, landing decided by order
 arithmetic alone. Exactly the genre of the dlog-avoidance lead's missing
 pointwise clause and L561's asked-for positional statement. Tier-0 lead
 material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Dead lead (dead at creation, obstruction on its face): reading the
+g0 staircase/W2S collapse at the coset object, the bounded-defect
+word supply was to be the "supply classification predicting the
+unplanted minima" the planted grave's reopening condition asks
+for. It is not: the coverage predicate is vacuous — the pooled
+depth-<=3 formal supply is <2>-surjective at all 27 witness
+conductors of the A,K <= 12 grid (null control: 1097/1097
+non-targets covered identically) and, certified by discrete logs,
+at every rung of L568's own nine-rung ladder (depth <= 2,
+I <= 1920). Filed so the next reader of the reopening clause does
+not rebuild it.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]:
 Open lead: the borrow machine B_D -- odd b emits 1 and
@@ -64,6 +76,15 @@ subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
 fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
+2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
+class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
+mantissa is exactly the least representative of 3^(−d) mod 2^g —
+deep tame gaps ARE small-representative events at 2-power
+conductors. Fence: the fitted polylog zero-run coefficient 2 is
+FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
+without a theorem-level p-adic source.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
 Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'
 explains the ladder's observed recurrences as step data and gives family
@@ -78,6 +99,14 @@ shallow 3-adic neighborhoods of small integers -- framed 3-adically like the
 coset families, where the Stewart entry is framed by digit sums. No shelf card,
 absent from the lead sheet; L9's Erdos-ternary lead records a different
 connection. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
+windowed_minimum_bound door's clause (iii) is wall-visible --
+thin funding forces the mechanical band (L320(c) rigidity), which
+is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+theorem (exact side condition; four exact data points), the slow
+padded witness is dead at every base value, and the thin-funding
+dichotomy's surviving enemy space is the band-wide half alone.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]:
 Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms --
@@ -96,14 +125,18 @@ substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]:
-Open lead: the claim's ladder, reconstructed from the ladder_step_closure
-e'-sequence and its evidence's D_prev data, shares with L337's convergent
-ladder the rungs (3,2), (8,5), (19,12), (65,41), (84,53); there N5 makes the
-hover coset the <2>-coset of the rung word's cycle numerator rho, whose
-rotation orbit is a <2,3>-orbit -- a windowed floor at a shared rung also
-floors cycle-equation residues, paying G2' and G0 at once. Tier-0 lead
-material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
+ladder_step_closure e'-sequence and its evidence's D_prev data,
+shares with L337's convergent ladder the rungs (3,2), (8,5),
+(19,12), (65,41), (84,53); there N5 makes the hover coset the
+<2>-coset of the rung word's cycle numerator rho, whose rotation
+orbit is a <2,3>-orbit -- a windowed floor at a shared rung also
+floors cycle-equation residues, paying G2' and G0 at once. The
+named Upgrade is DELIVERED on this entry: (UW)/(UT), proved
+(tier 0) -- the adjacent Wronskian of every unimodular
+mechanical-word pair is +2^x 3^b exactly, and rho at every mediant
+lies in the parent hover coset with the sign resolved by parent
+side; runnable evidence attached. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum
@@ -140,6 +173,14 @@ read; windowed minima and L561's kernel leg the g2 read. L85's ray primes are
 the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
 itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
 both. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
+fixed-window divergence of the minima, a two-line mint whose
+compatible-lift monotonicity is exact at small conductors with
+the stem degenerate family pinned; (b) an effective off-stem
+floor via the p-adic two-log (Bugeaud-Laurent shape), analytic
+constant untested. Pays the kernel program, never the S-unit
+gate -- the conductor fence is L557(c).
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/tower_pruning_transfer/_index|tower_pruning_transfer/]]:
 Open lead: L564's completeness mechanism -- least representatives monotone down

@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T12:22:14Z
+updated: 2026-07-29T18:00:07Z
 ---
 
 # spine_potential/L527_g1_tower_kill
@@ -32,6 +32,21 @@ updated: 2026-07-24T12:22:14Z
 ranked ways in: the break-ledger rate law (the area's named missing object --
 the divergent-side demand a cascade cannot pay) and the recycling funnel (the
 composed no-bounded-recycling law with its fiber-threading residual).
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|leads/]]: The kill shell's lead folder: durable graded observations on the
+tower horn — the cut-criterion wall (type-(19) two-completion cut
+criteria are unsatisfiable on positive orbits; their reach is the
+density-deficient regime the corpus already excludes). Tier-0 by
+construction; one directory per idea.
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|routes/]]: Routes of L527: the anchor-clearance reduction -- H1 restated
+exactly on the anchor stream L379's THEOREM U governs, with the
+pd predicate positional and the clearance carrying a one-block
+recursion, so the rank-1 rate law and the hop identity share one
+coordinate system -- and the record-financing map, the numbered
+path from held rows to the kill with its gap narrowed to one
+induced hop (the first-attainer financing law, split into lower
+and upper laws).
 
 ***
 
@@ -94,20 +109,50 @@ mathematics lives in the tower-descent corpus it names]].
   do-not-weaken warning is load-bearing.
 - [x] Walled:
   [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy]].
+- [x] The reduction realized as a claim of record: the
+  [[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]]
+  route's content is minted as
+  [[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier read live) —
+  H1 iff the clearance tends to infinity along pd anchors; the rank-1 door's
+  demand law is stated on the clearance, never the depths.
+- [x] The financing price board and the first demand fragment are claims:
+  [[g1_tower/L578_clearance_financing_cap/_index|L578]] (the even-step budget
+  `E < (3/5)(log2 x_e + 1)` is the door bar's currency) and
+  [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (the
+  bounded-recycling exclusion, fence-free; the rank-1 door's fragment F-1).
+- [ ] Map of record:
+  [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]]
+  — held through the reduction, the price board, and the demand fragments;
+  ordered gaps g1 (the demand rate law) and g2 (the recycling composition);
+  adopts the G1 leg of L529's cross-horn live board.
 - [ ]
   [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
-  (rank 1): the divergent-side rate law, the g1 area's named missing object.
+  (rank 1): the divergent-side rate law, the g1 area's named missing object —
+  bar FIXED in the door's prose (clearance currency along canonical next-pd
+  witness windows, denominated in even steps and bank churn, never window
+  length; mechanical H2-overlap check; three-schedule sanity harness).
 - [ ]
   [[spine_potential/L527_g1_tower_kill/doors/recycling_funnel/_index|recycling_funnel]]
   (rank 2): the composed no-bounded-recycling law, open at the composition with
-  the fiber-threading residual primary.
+  the fiber-threading residual primary; L579 closes its consecutive-stretch
+  corner fence-free.
+- [x] Walled lane recorded:
+  [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall]]
+  — type-(19) two-completion cut criteria are unsatisfiable on positive orbits
+  (the vanishing quantity is the archimedean deficit times the funding mass,
+  and the `+1` forbids it); the criterion's reach is the density-deficient
+  regime L63(iii) already excludes.
 - [ ] Dormant backlog:
   [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower]].
 
 **Next:**
 
-1. State and prove the break-ledger rate law: pd depths tending to
-   infinity force re-anchorings at a rate the shared ledger cannot
-   finance.
-2. Close the recycling funnel's composition, starting at its
-   fiber-threading residual.
+1. Prosecute the map's gap g1 — the demand rate law against the door's fixed
+   bar: the sparse-recurrence extension of L579 (its named growth-control
+   obstruction), or the adaptive-coset anti-correlation posed on the
+   `g ≡ 1` face (coprime consecutive mantissas, depths growing).
+2. The pooled verify pass on the held prefix (L577, L578, L579, the
+   repaired L428 — staged at the commission's trigger).
+3. Close the recycling funnel's composition, starting at its
+   fiber-threading residual; L579's sparse-recurrence complement is the
+   shared frontier with gap g1.

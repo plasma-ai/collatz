@@ -1,0 +1,111 @@
+=== repetition_law.py ===
+REPETITION-LENGTH LAW — law on real orbits, with a sharpness control
+  repetitions tested: 97337; law violations: 0 unless FAIL above
+  sharpness control: 2^(L*j) fails to divide in 97337/97337 cases
+  longest consecutive run seen, by block length: {1: 11, 2: 6, 3: 5, 4: 3, 5: 3, 6: 2}
+OVERALL PASS
+=== enemy_refutation.py ===
+THE ENEMY GRAMMAR HAS NO INFINITE REALIZATION
+leg 1: finite enemy prefixes obey the law (no clash with Lemma 6)
+  n_blocks | word len | seed bits | longest '110' run j | law demands | v2(x_{k+3}-x_k)
+         8 |       21 |        19 |                   3 |           6 |      6
+        16 |       44 |        42 |                   7 |          18 |     18
+        32 |       91 |        90 |                  15 |          42 |     42
+        64 |      186 |       186 |                  31 |          90 |     93
+       128 |      377 |       375 |                  63 |         186 |    187
+       256 |      760 |       759 |                 127 |         378 |    380
+  -> the law holds on every finite enemy prefix: NO contradiction with
+     Lemma 6.  Finite prefixes escape because the cylinder pays ~3 bits
+     of seed per block, and the longest run inside n blocks is only ~n/2.
+leg 2: the exact height supply
+  per-block (x+1)-clock recursions, exact:
+    d=2 block ('110'): x+1 = 4m -> 9m -> (9m+1)/2, i.e. y -> (9y+4)/8
+    d=1 block ('10') : x+1 = 2m -> 3m -> (3m+1)/2, i.e. y -> (3y+2)/4
+    verified on 7 mantissas of each shape: exact, no inequality used
+    certificate: 9^100 < 8^100 * 2^17  =>  log2(9/8) < 17/100
+    so y_n <= (9/8)^n (y_0 + 4)  =>  log2 y_n < log2(y_0+4) + 0.17 n
+    n= 16: log2 y_n =   185 <= bound   187 (= log2((y0+4)(9/8)^n))
+    n= 32: log2 y_n =   187 <= bound   190 (= log2((y0+4)(9/8)^n))
+    n= 64: log2 y_n =   192 <= bound   195 (= log2((y0+4)(9/8)^n))
+leg 3: the refutation
+  DEMAND vs SUPPLY at the run between block 2^k and 2^{k+1}:
+    demand (law):   3(2^k - 2) bits of height at block 2^k
+    supply (clock): log2(x_0+5) + 0.17*2^k bits
+  k | j=2^k-1 | demand | supply for a 1000-bit seed | verdict
+   2 |       3 |      6 |                       1001 | realizable
+   3 |       7 |     18 |                       1002 | realizable
+   4 |      15 |     42 |                       1003 | realizable
+   5 |      31 |     90 |                       1006 | realizable
+   6 |      63 |    186 |                       1011 | realizable
+   7 |     127 |    378 |                       1022 | realizable
+   8 |     255 |    762 |                       1044 | realizable
+   9 |     511 |   1530 |                       1088 | REFUTED
+  10 |    1023 |   3066 |                       1175 | REFUTED
+  11 |    2047 |   6138 |                       1349 | REFUTED
+  12 |    4095 |  12282 |                       1697 | REFUTED
+  13 |    8191 |  24570 |                       2393 | REFUTED
+
+  crossover: the least block index 2^k at which a seed of S bits must
+  abandon the enemy grammar (exact integer search):
+    seed of                   64 bits: dead by block index 2^5 = 32   (ratio n/S = 0.500)
+    seed of                  256 bits: dead by block index 2^7 = 128   (ratio n/S = 0.500)
+    seed of                 1024 bits: dead by block index 2^9 = 512   (ratio n/S = 0.500)
+    seed of              1000000 bits: dead by block index 2^19 = 524288   (ratio n/S = 0.524)
+    seed of           1000000000 bits: dead by block index 2^29 = 536870912   (ratio n/S = 0.537)
+    seed of  1000000000000000000 bits: dead by block index 2^59 = 576460752303423488   (ratio n/S = 0.576)
+
+  CONCLUSION: 3 bits demanded per block beats 0.17 bits supplied per
+  block, so for EVERY fixed positive integer seed the enemy grammar
+  fails at a finite, explicitly computable block index.  The dossier's
+  aperiodic enemy has NO infinite honest realization -- proved by an
+  elementary law, with no cofactor/gcd input (injection 3) and no
+  S-unit finiteness (injection 4).
+  Ratio n/S -> 1/2.83 = 0.353: the realizable prefix is LINEAR in the
+  seed's bit-length, which is exactly why Lemma 6's ~3-bits-per-block
+  cylinder seeds fund every finite prefix and no infinite one.
+leg 4: reach beyond this enemy
+  the law bites on ANY H2 enemy whose word has a positive density of
+  its timeline inside one repeated block.  Exact threshold:
+  a run of j copies of a length-L block starting at time t needs
+  L(j-1) <= log2 x_t; on a bounded-depth divergent orbit
+  log2 x_t <= log2(x_0+4) + (L3-1)*O_t <= log2(x_0+4) + 0.585*t.
+    certificate: 3^1000 < 2^1585 => L3 < 1.585 => L3-1 < 0.585
+  so a repeated segment may occupy at most a 0.585-fraction of the
+  elapsed time (plus the seed's bit-length).  The dossier's enemy asks
+  for ~1.0 (its runs are as long as the elapsed block count), which is
+  why it dies; an enemy asking for <= 0.585 survives THIS law.
+  => the surviving H2 design space is word-complexity-bounded, not
+     clearance-bounded: the live currency on this face is word
+     complexity (cf. L544(c)'s quarantined 1.7095 = 1/(L3-1) floor),
+     enterable elementarily via L11(3) rather than through injections
+     3 or 4.
+OVERALL PASS
+=== sharpened.py ===
+SHARPENED ENEMY REFUTATION
+leg 1: the exact multipliers (both enemy blocks), on real integers
+  block '110': (O,L,c) = (2,3,5); fixed point x* = -c/(3^O-2^L) = -5/1
+  block '10' : (O,L,c) = (1,2,1); fixed point x* = c/(2^L-3^O) = 1/1
+  x+5 -> (9/8)(x+5) exactly on '110'; x-1 -> (3/4)(x-1) exactly on '10';
+  and x+7 -> <= (9/8)(x+7) on BOTH: verified on 6 mantissas of each shape
+leg 2: the demand 8^j | x_t + 5 on real enemy prefixes
+  n_blocks | run j | 3j demanded | v2(x_t+5) | x_t bits | supply bound bits
+         8 |     3 |           9 |         9 |       18 |                20
+        16 |     7 |          21 |        21 |       42 |                44
+        32 |    15 |          45 |        45 |       90 |                93
+        64 |    31 |          93 |        96 |      188 |               191
+       128 |    63 |         189 |       190 |      382 |               386
+       256 |   127 |         381 |       383 |      776 |               781
+       512 |   255 |         765 |       768 |     1562 |              1568
+  v2(x_t+5) matches 3j on the nose: the rigidity is SATURATED, not slack —
+  the enemy's cylinder spends essentially its whole 2-adic budget on this
+  one repetition, which is why no infinite realization can exist.
+leg 3: the contradiction, exact integers
+  certificate 9^100 < 8^100*2^17  =>  log2(9/8) < 17/100
+  demand at block 2^k: 3(2^k - 1) bits.  Supply: log2(x_0+7) + 0.17*2^k.
+  seed of       64 bits: enemy dead at block 2^5 = 32  (decimal-constant and pure-integer crossovers agree: k=5=5)
+  seed of     1024 bits: enemy dead at block 2^9 = 512  (decimal-constant and pure-integer crossovers agree: k=9=9)
+  seed of  1000000 bits: enemy dead at block 2^19 = 524288  (decimal-constant and pure-integer crossovers agree: k=19=19)
+  => for EVERY positive integer seed the enemy grammar terminates at a
+     finite, computable block index.  No infinite honest realization.
+OVERALL PASS
+EVIDENCE PASS: all three legs green

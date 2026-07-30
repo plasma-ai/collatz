@@ -1,0 +1,377 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form
+desc: |
+  Open reformulation route, equivalent direction: the H2 face freeze
+  on the anchor stream. Global cofinal tameness localizes losslessly
+  (same W) to anchor boundaries, where it is a slope condition in
+  THEOREM U's coordinates, and H2 forces cofinally many clearance
+  resets -- both face conjuncts live on one stream; no threading
+  theorem needed. Two fences: neither the depth/gap ledger nor
+  finite-depth mantissa residues close the frozen CARRY face. Bounds
+  nothing; lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T12:20:00Z
+updated: 2026-07-29T12:53:44Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/evidence/_index|evidence/]]: Machine evidence for the anchor-form route: exact-integer checks of
+the (x+1)-clock transfer identity, tameness as a value bound against
+the even-step bank, the anchor-coordinate slope form with its
+lossless boundary restriction, an independent re-implementation of
+the clearance recursion, the H2 hop inequality with antecedent-true
+witness counts, the joint NT/H2 witness stream, and the anchor-layer
+lift realizing its finite prefixes by honest orbit segments -- each
+with a mutation control.
+
+***
+
+**Status: open.**
+
+**Implication direction: equivalent.** Every statement below is an exact
+restatement of the frozen face predicates on
+[[spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s own H2, in the
+coordinates of
+[[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|L527's
+anchor-clearance route]]. **Bridge obligation: none outstanding for the
+reformulation** — the equivalences are proved in place. **Contingency, which is
+not a bridge but must be read as one by any consumer:** clauses (A)–(E) of the
+anchor-clearance route are author-recorded and have had no independent pass, and
+everything here that mentions the clearance rides them. This entry bounds
+nothing, kills nothing, and leaves L528 exactly as open as it found it. Tier 0
+by construction; lead language throughout.
+
+## Mechanism — why the reformulation could matter
+
+The G2' working decomposition splits a hypothetical H2 realization by whether
+its bounded-depth anchor times are cofinally tame. Freezing that split faces an
+apparent dilemma over which stream the tameness is read on. Read it **at** the
+bounded-depth checkpoints and the complement does not imply the
+never-cofinally-tame hypothesis that
+[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] and
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] carry — tame times may
+recur cofinally away from every checkpoint, so a threading theorem would be owed,
+and no row supplies one. Read it **globally** and the carriers reach the faces
+unchanged, but then the freeze has said nothing about *where* in the stream the
+H2 hypothesis lives, and the two conjuncts sit on what look like two unrelated
+clocks: a pd/depth clock and a multiplicative schedule clock. The seam appears to
+owe either a new theorem or a third face.
+
+The dilemma is an artifact of counting two clocks. The anchor-clearance route
+proves that no non-anchor time carries any information about `D3`, `pd`, `H1` or
+`H2`. This entry shows tameness is likewise a functional of the anchor stream
+alone. Both face conjuncts then live on one autonomous hop sequence, the global
+reading keeps the carriers, no threading theorem is needed, and the H2
+hypothesis becomes a readable inequality on the same data — which is what makes
+the second posed sub-problem below statable at all.
+
+## The reformulation
+
+Fix a positive shortcut-`T` orbit `x_k = T^k(n)`, `n ≥ 1`, `a_k = v2(x_k + 1)`,
+`O(k) = #{i < k : x_i odd}`. Anchors, block depths `d_i`, even gaps `g_i` and
+the clearance `Q_r = D3(x_{e(r)})` are the anchor-clearance route's.
+
+**(1) The `(x+1)`-clock transfer identity.** With the even-step bank
+`Q_k = prod_{i<k, x_i even} (1 + 1/(x_i + 1))`,
+
+```
+x_k + 1  =  (n + 1) * 3^{O(k)} / 2^k * Q_k        (exact)
+```
+
+*Argument.* Two exact per-step factors on the `(x+1)` clock: for odd `x`,
+`T(x) + 1 = 3(x+1)/2`, factor exactly `3/2` (the run law — the sign-site); for
+even `x`, `T(x) + 1 = (x+2)/2`, factor exactly `(1/2)(1 + 1/(x+1))`. Multiply
+over `k` steps. This is the exact **dual** of
+[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]'s odd-point
+identity `2^{e_p} x_p = 3^p x_0 P_p`: in the `x`-clock the `+1` banks on the odd
+steps and even steps halve exactly; in the `(x+1)`-clock the `+1` banks on the
+even steps and odd steps multiply by `3/2` exactly. Erase the `+1` and `Q ≡ 1`.
+
+**(2) Tameness is an Archimedean value bound.** Dividing (1),
+
+```
+Tame_W(k)  <=>  3^{O(k)} <= 2^{k+W}  <=>  x_k + 1 <= 2^W (n+1) Q_k ,
+```
+
+hence `CT(n) <=> liminf_k (x_k + 1)/Q_k < infinity`, the dual of the odd-point
+form `CT <=> liminf_p x_p/P_p < infinity` (which is L393's `liminf R_p <
+infinity`, since `x_p = R_p x_0 P_p`). Consequence, in two lines: on a divergent
+orbit a fixed `W` met cofinally forces `Q_k -> infinity`, hence
+`sum_{i even} 1/(x_i+1) = infinity`; the even values in the block after odd point
+`x_j` are `2x_{j+1}, ..., 2^{v_j-1}x_{j+1}`, whose reciprocals sum below
+`1/x_{j+1}`, so `sum_j 1/x_j = infinity`. That is **L393(b)**, re-derived; its
+contrapositive is the recorded "FLOOR implies kill(DIV)". No tier is claimed and
+none is earned — this corroborates a tier-0 clause by an independent route.
+
+**(3) Tameness in the anchor stream's coordinates.** From the first anchor, after
+`i` blocks the odd count is `sum_{j<i} d_j` and the elapsed time is
+`sum_{j<i}(d_j + g_j)`, so at a block boundary
+
+```
+Tame_W  <=>  3^{sum d}  <=  2^{sum d + sum g + W}
+        <=>  sum_{j<i} d_j  <=  (1/(log2 3 - 1)) * ( sum_{j<i} g_j + W ) ,
+```
+
+with `1.7095 < 1/(log2 3 - 1) < 1.7096` the constant certified at
+[[g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]].
+
+**The boundary restriction is lossless (same `W`, no shift).** The display
+holds at block boundaries; that it captures the global predicate is its own
+small lemma: (i) a `W`-tame time inside a run pulls back to the run's anchor —
+all times in `[r, k)` are odd, so `3^{O(r)}/2^r = (3^{O(k)}/2^k)(2/3)^{k-r}`,
+which only shrinks the ratio; (ii) a `W`-tame even time advances to the next
+anchor — the intervening steps are even, the odd count is fixed and the
+denominator grows (this also covers an even seed's initial segment). Anchors
+are `T`-times and every block is finite, so cofinality transfers both ways:
+`CT` holds iff some `W` has cofinally many `W`-tame **anchors**, and `NT` iff
+every `W` eventually has none. Neither direction shifts `W`. The two
+propagation directions genuinely differ — forward propagation through a run
+and retreat through a gap both fail on real orbits (the evidence convicts
+both as mutations). Hence:
+
+**Cofinal tameness is a slope condition: the depth-sum dips back below
+`1.7095` times the gap-sum, cofinally.** Tameness never needed a clock of its
+own.
+
+**(4) H2 in THEOREM U's coordinates.** The anchor-clearance route's (E) gives
+`H1 <=> Q_r -> infinity along pd anchors` with minimum pd depth `ceil(Q_r/5)`,
+so `H2 <=> exists V : cofinally many pd anchors have Q_r <= 5V`. Its (C) gives
+`Q_r = max(0, 3d' - 2g, Q_{r'} - 2(d'+g))`, and `Q_r` dominates each argument,
+so
+
+> **H2 forces cofinally many blocks with `3 d_{i+1} <= 2 g_i + 5V`.**
+
+Slope `2/3` at those blocks, against the `1.7095` tameness threshold of (3): H2
+forces cofinally many blocks individually far tamer than cofinal tameness needs.
+
+**(5) The frozen faces, restated.** With
+`FaceDIV = H2-realization AND CT`, `FaceCARRY = H2-realization AND NT` (the
+global reading, so L393/L396/L566 reach them unchanged), the two conjuncts of
+each face are (3)'s slope inequality and (4)'s clearance condition on the same
+stream. `NT <=> not CT` is exact, so the faces cover and are disjoint, and
+`L528 <=> kill(FaceDIV) AND kill(FaceCARRY)` is quantifier logic.
+
+## The fence this route carries
+
+**No depth/gap-ledger argument closes the frozen `FaceCARRY`.** The evidence
+exhibits an explicit stream — `g_j = 1` throughout, `d_j = 2` except `d_j = 1`
+at `j = 2^t` — on which NT holds for every tested `W` with definite
+stabilisation indices and H2 holds with `V = 1` at every tested block. So (3)'s
+slope runaway and (4)'s cofinal cheap blocks are **jointly satisfiable in the
+`(d, g)` coordinates alone**. The stream is a grammar object: it carries no
+mantissa and satisfies no THEOREM U hop constraint, so it fences a route and
+says nothing about orbits. This sharpens rather than extends L566's recorded
+no-go ("no ledger-only, mean-drift, count-level, pd-anchored, or window
+instrument closes the branch") by giving the explicit witness in the hop
+coordinates.
+
+**Nor does any finite-depth mantissa-residue argument (anchor-layer lifting).**
+Adding the mantissa at finite 2-adic precision does not rescue the ledger:
+for every prescription `(delta_0; gamma_i, delta_{i+1})_{i<B}` with all
+`gamma_i, delta_i >= 1`, the set of odd `m_0` whose hop stream realizes it is
+**exactly one residue class mod `2^{1 + sum_{i<B}(gamma_i + delta_{i+1})}`** —
+never empty. The two block conditions combine into the single congruence
+`3^{delta_i} m_i == 1 + 2^{gamma_i}(2^{delta_{i+1}} - 1)
+(mod 2^{gamma_i + delta_{i+1} + 1})`, and `m_0 -> m_i` is affine with odd
+multiplier and exact 2-power division, so each block cuts exactly one nested
+refinement class; the realizing seed is `x_0 = 2^{delta_0} m_0 - 1`. This is
+the anchor-coordinate form of the parity-prefix realization the corpus already
+holds at tier 1 ([[g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′);
+the local Terras bijection of
+[[models_computation/L115_bounded_excess_fragments/_index|L115]](i)) — the
+`(d,g)` prefix is the run-form parity word `1^{delta_0}0^{gamma_0}...`, and
+the moduli agree — transported to THEOREM U's coordinates; no novelty is
+claimed for the mechanism. Its consequence here is the fence: **every finite
+prefix of the joint NT/H2 witness stream is realized by honest positive orbit
+segments** (the evidence lifts 48 blocks and exhibits the 139-bit witness
+mantissa, orbit-verified), so any instrument reading only finitely many
+mantissa bits — any 2-adically-stable argument in
+[[g2_divergence/L393_exact_factorization/_index|L393]](c)'s sense — has a
+consistent model at every finite depth and cannot close the face. This is the
+exact CARRY-side twin of L393(c)'s fence on the DIV converse, which names
+Archimedean input as the one escape from the same trap.
+
+**Design law, sharper than the recorded one.** L566 records "a SAT-side kill
+must consume the `v_2(x+1)` toll distributionally". This route locates the H2
+hypothesis specifically: the H2 conjunct must be spent at the **mantissa** layer,
+inside the hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, and not at the depth/gap
+ledger layer, where it is provably inert — and it must be spent there at
+**unbounded precision** (value growth, mass, size: Archimedean content), never
+residue-locally, by the lifting fence above.
+
+**Fence 3 (the reset-toll ceiling).** The one-hop toll `3d' ≤ 2g + Q_r` and
+every rearrangement of it are closed to this sub-problem. Its Archimedean
+form `A^3 < 2^{5g+q_r}(m')^3` (with `A = x_e+1`, `q_r = max(0, 3d'−2g)`) is
+the honest hop cubed — `2^{3(d'+g)}(m')^3 = (A + 2^g − 1)^3` exactly, and
+`5g + q_r = 3(d'+g)` precisely when `3d' ≥ 2g` — so it is an *identity* on
+the local-demand branch and carries nothing beyond the hop there. Extending
+to arbitrary later times through the `(x+1)`-clock transfer of (1) and the
+clearance cone `3v_2(x_k+1) ≤ 2(k−e) + Q_r` yields
+`A^3 3^{3O} < 2^{5τ+Q_r}M^3`, whose window form re-derives to
+`Σ_j Q_{r_j} ≥ 3Σ_{j≥2}d_j − 2Σ_j g_j` — the anchor-clearance route's
+one-block recursion summed, up to the `0 < log_2 P` bank slack. Telescoping
+is vacuous: a kill through the telescoped form needs average sampled depth
+above `5V/(5 − 2log_2 3)`, and the depth toll summed plus the slope runaway
+of (3) cap the average depth at that same constant; at `V = 0` the
+hypothesis `3d' ≤ 2g` contradicts slope runaway directly. Any attempt on
+this sub-problem must therefore inject a **non-pointwise** clearance budget
+(prosecuted — the aggregate is ledger-visible; reopens only through the other
+lanes: see `aggregate_clearance_is_ledger_visible`),
+~~a **lower** bound on the even-step bank beyond `P > 1`~~ (CLOSED — the
+docket movement below), a mantissa
+constraint from the cofactor lane, a Diophantine finiteness on the
+unrolled hop equation (the g1 front's live S-unit candidate), or
+**word-arithmetic rigidity** (`repetition_length_rigidity` — the only lane
+that is currently elementary, effective, and unquarantined). This fence is
+machine-checked on the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]
+lead's evidence.
+
+**Fence 3 docket movement — injection 2 (the even-bank floor): CLOSED, in
+both directions at the ledger level.** The floor law is true and its lower
+comparison is L379's f-bracket, already filed (tier 1, L379's own row;
+L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
+ledger-capped, `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}`, converging
+geometrically whenever the slope excess is linear — **on this route's own
+fence-witness stream** (`g_j = 1`; `d_j = 2` except `d_j = 1` at `j = 2^t`)
+the whole series is certified below 31, so any orbit realising that word has
+a bounded bank; and the bank's divergence is EQUIVALENT to the word
+criterion `Σ_j 2^{−R_j} = ∞` (mechanism kin at tier 1: L325(c)), so the bank
+carries no non-ledger content in either direction. The fence therefore
+*absorbs* injection 2 rather than being escaped by it. Filed at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]],
+tier 0, exact-integer evidence green.
+
+**What remains, with the obligation sharpened.** Injection 1 (the
+non-pointwise clearance budget) was prosecuted: the exact aggregate on
+positive-clearance consecutive-pd chains is the filed depth/position
+telescope with the Archimedean and `+1` terms an exact coboundary
+(`aggregate_clearance_is_ledger_visible` on the leads ladder), so that lane
+reopens only through the others. Live lanes: injection 3 (mantissa/cofactor —
+L428's lane), injection 4 (S-unit finiteness), and **word-arithmetic
+rigidity** (`repetition_length_rigidity`) — the last elementary, effective
+and unquarantined; it already kills the low-complexity/high-repetition
+enemies (including the equality grammar this route's fence witness names)
+and its measured density wall empirically pinches the whole `g ≡ 1,
+d ∈ {1,2}` equality corner against the NT horn (conjecture posed, not
+proved; its constant `1/(L3−1)` is the reciprocal lane of L544(c)'s floor —
+per L544's own row, `1.7095` is that constant's four-decimal floor — reached
+without spending L544's rider-(e)-quarantined margins). Injections 3 and 4
+each keep their **named restrictive-sign consumer**: `reset_toll_ceiling`
+clause (f) with the bank retained,
+`A^3·3^{3O}·P^3 ≤ 2^{5τ+Q_r}·M^3`. The bar is unchanged — an injection must
+produce *growth* against that display, not merely a bound, because a bounded
+contribution is `O(1)` against companions linear in `τ`.
+
+**The residual corner is a chartered cell of the DIV-face program.**
+Injection 2's entire residue is the corner `Σ_j 1/x_{r_j} = ∞` under NT —
+necessary form: for every `ε > 0`, `R_j < (1+ε)log_2 j` infinitely often
+(sub-logarithmic runaway) — and via this route's own §(2)
+(`CT ⟺ liminf R_p < ∞`) plus the anchor/odd-point run comparison
+(`Σ_odd 1/x ≤ 3Σ_anchors 1/x_r`), that corner is **verbatim the `kill(FD)`
+cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)** — the
+second factor of FLOOR, with a filed reduction (L393(d)) to the two-band
+residual at the `2^j/j^{2+ε}` count shape (cone L330 + L343 + L341 + L535).
+The corner is **`(d,g)`-ledger-satisfiable jointly with NT and H2 at
+`V = 1`**: two explicit words over *this fence's own two block types* land
+inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and an
+adaptive-greedy word, exponent `1/2` — both machine-checked), the
+anchor-coordinate, H2-joint twins of L393(c)'s Terras-lifting fence. So the
+fence this route already carries against ledger-only arguments covers
+injection 2's residue too; **not claimed empty**, and **not a Diophantine
+region** (a vanishing-per-block-`Δ` construction would force the convergents
+of `log_2 3`, but the witnesses need none). Consequence for aiming: the
+corner belongs to the DIV-face program's two-band residual, which consumes
+Archimedean content exactly as this route's design law requires — it is not
+fresh territory for a CARRY-face pose, and if `kill(FD)` lands, the bank is
+bounded on the whole CARRY face and injection 2 is dead permanently.
+
+## The posed sub-problem
+
+**On the autonomous hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, show that the NT slope
+runaway of (3) cannot coexist with cofinally many clearance resets
+`3 d' <= 2 g + 5V` of (4).** The fences above say the `(d, g)` projection of
+this demand is satisfiable and that no finite-depth mantissa-residue reading
+refutes it either, so any attempt must consume unbounded-precision mantissa
+content. The named handles the corpus owns and this entry does not consume:
+the hop's autonomy and `d' >= 1` (the anchor-clearance route's (D)), the
+freshness cluster ([[g1_tower/L381_u2_collar/_index|L381]]'s LEMMA LOCK, with
+the [[g1_tower/L376_no_u1_return_pw/_index|L376]]/
+[[g1_tower/L426_sqrt_recycling_cost/_index|L426]]–
+[[g1_tower/L427_recycling_funnel/_index|L427]] pricing — cited as a
+cluster, not as a zero law:
+[[g1_tower/L378_consecutive_germ_empty/_index|L378]] excludes equal mantissas
+only at consecutive deep points and does not freshen the anchor stream, with
+exact anchor-hop counterexamples `3 -> 1` and `23 -> 5` where `m' = m`), and
+the CARRY-side reductions
+([[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]).
+
+## A second posed sub-problem: the unspent H2 conjunct on the DIV face
+
+The two lanes do not stand in the same relation to their faces.
+[[g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] and
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] define the CARRY face
+as the never-cofinally-tame branch of the working decomposition **of an H2
+realization**, so their target is exactly `FaceCARRY` — scope matches obligation.
+[[g2_divergence/L393_exact_factorization/_index|L393]](a), by contrast,
+classifies *divergent orbits* and sets `kill(DIV)` to the emptiness of the
+(cofinally tame, divergent reciprocal sum) cell, and
+[[g2_divergence/L565_ks_mass_closing_composite/_index|L565]] closes "the DIV face
+on distinct-values (= all divergent) orbits". Neither mentions H2, so their target
+is `{divergent and cofinally tame}` — **strictly larger than `FaceDIV`**.
+
+The DIV half is therefore bought via FLOOR, at a strictly higher price than L528
+needs, and **the H2 conjunct is entirely unspent there**. So:
+
+**Show `{divergent and cofinally tame and H2} = empty` directly, spending the H2
+conjunct, without proving FLOOR.** A killer working this target may assume
+cofinally many bounded-depth pd anchors — that is, may consume the clearance
+bound `Q_r <= 5V` of (4) alongside (3)'s cofinal slope dips — and is attacking a
+smaller cell with one more hypothesis in hand. No such argument is posed anywhere
+in this corpus. The contrast in prices is what makes this worth posing: FLOOR's
+converse is fenced by L393(c), and L565 carries four open debts, while an
+H2-restricted DIV argument is subject to neither.
+
+A corollary for the owning front's ranking, not for this entry's: if FLOOR does
+land, then `{divergent and cofinally tame}` is empty by (2), `kill(FaceDIV)` comes
+free, and the whole of L528 rests on the CARRY face. The two frozen faces are not
+two comparable halves.
+
+## First cheap probe
+
+`evidence/main.py`, exact `int`/`Fraction` arithmetic, stdlib only: the identity
+of (1) at every time of every tested orbit prefix; the equivalence of (2); the
+anchor-coordinate equivalence of (3) against the raw form, with the two
+bookkeeping identities asserted inside it; an independent re-implementation of
+the clearance recursion this entry rides; the hop inequality of (4) with a count
+of antecedent-true witnesses, so a vacuous pass is impossible; and the joint
+NT/H2 witness stream of the fence. **Every check is paired with a mutation
+control that must fail** — bank moved to the odd steps, bank dropped, `d`/`g`
+swapped, wrong recursion shift, reversed implication, and two stream mutations.
+
+What the probe cannot do is seek the falsifier that matters, a divergent orbit.
+It exists to stop a wrong identity or a wrong recursion from being built on.
+
+## Literature flag for the front's survey
+
+`v2(T(x)+1) = v2(x+1) - 1` and the `x+1` coordinates are elementary and already
+recorded as such in this corpus; the bank identity of (1) is an immediate
+consequence, and **no novelty is claimed for it** against the classical
+parity-vector, `2`-adic conjugacy and stopping-time literature. A survey is owed
+before any statement here is fixed for filing as a claim of record. Flag, not a
+survey.
+
+## What this entry deliberately does not do
+
+It files no claim and mints no id. It does not rank — the owning front's roadmap
+owns ranking. It grants L393(b) no tier and does not touch L393's own doors. It
+does not repair the area chapter's working-decomposition wording, though it
+supplies what a repair needs: the recorded phrase splits on "bounded-depth
+anchor times cofinally tame", and (3) is the statement that makes the anchor
+reading and the carriers' global reading the same object.

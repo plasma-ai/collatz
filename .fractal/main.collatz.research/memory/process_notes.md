@@ -1,0 +1,374 @@
+---
+name: process_notes
+desc: |
+  Standing process rules this node has adopted from its own
+  verdicts, the mint map, and the open threads and intake items the
+  next PLAN consumes.
+tags: []
+sources: []
+created: 2026-07-29T13:25:28Z
+updated: 2026-07-29T21:04:55Z
+---
+
+# process_notes
+
+## Standing rules (adopted from 5.1's verdicts)
+
+- **Ledger-grep-first.** Before ANY derivation, grep `math/lemmas.md` for
+  the OBJECT being derived (e.g. `window multiplier`, `packing cap`,
+  `ratio set`), not just the rows the plan cites. Iteration 1 recorded
+  four novelty misses against the tree — one ATTACK's, three CONVERGE's
+  own, including a verbatim reproduction of L189's `p^{5/6}` corridor —
+  every one findable by that single grep. Root adopted the rule
+  fleet-wide (radioed to g1/g2p; staged for `wiki/canon_friction.md`).
+  This node's PLANs write the grep into every pose; its ATTACK contracts
+  carry it as a first step.
+- **Seed fidelity: the Mission opens with the sponsor's go.** Every seed
+  this node authors opens its Mission section with the sponsor's go message,
+  verbatim, copied byte-for-byte from THIS node's own NODE.md (never
+  re-typed) — captain F4 directive (radio 1FC01032, acked 5.2 SYNC; the
+  bt_d1_d3_cell repair executes at 5.2 MANAGE). Verify by
+  `grep -F '(1) You have my go'` in the child's NODE.md before start.
+- **The maturation measure counts kills.** A docket item brought home
+  dead-with-obstruction (subsumption proved, probe closed) counts toward
+  the maturation measure — root's ack, 5.1. Do not force "matured to
+  sail" language onto items whose honest outcome is a wall.
+
+## Standing rules (adopted from 5.3's verdicts)
+
+- **Sweep by object synonyms, not technique terms.** 5.3's mandated
+  ladder sweep (Fredholm/index/pairing/masa/...) missed the
+  `odometer_full_group_boundary` lead, which holds the SAME dynamical
+  object (the +1 odometer on Z_2 x Z_3) under amenability vocabulary;
+  CONVERGE's independent object-level sweep caught it. Every future
+  pre-derivation sweep adds the object's dynamical names alongside the
+  technique terms. Radioed to root as friction-register material
+  (BB870C71).
+- **Served-model attribution language (root directive 9FC86043):**
+  record ATTACK attribution as `pin + rollout-confirmed` or
+  `pin + NOT VERIFIED`; the sanctioned fallback is the agent session
+  rollout files; a named NOT VERIFIED item is a correct filing. 5.3's
+  ATTACK: pin + NOT VERIFIED (no rollout in the step window under
+  ~/.codex/sessions or worktree .codex).
+- **Fleet norm (same directive): no multi-MB evidence outputs in
+  commits** — regenerate-on-demand or summarize.
+- **Steward-spawn checklist additions (captain F4, C680E393, after two
+  operator repairs on verify_d1d3_thmr pre-EXECUTE):** (1) populate the
+  child's `scripts/test.sh` at seeding — the 245-byte package stub is a
+  gate that gates nothing; verifiers get the SCOPED read-only verify
+  battery (the g0 steward's design: gate the report/harness surface,
+  never regenerate math/). (2) Carry the pre-adjudication term in every
+  steward NODE.md (the root's standing mitigation: moved base from the
+  parent's outward self-merge + green blinds = record and proceed). Both
+  bind every future steward seed this node authors.
+
+## Standing rules (adopted from 5.4's verdicts)
+
+- **Coverage claims ship occupancy + a null control in the same table.**
+  5.4's ATTACK headline ("pooled defect supply covers all 317 unplanted
+  minima") was arithmetic-true and information-VACUOUS: the supply was
+  ⟨2⟩-surjective at all 27 witness conductors, so the predicate held of
+  every unit residue; the non-target control covered 1097/1097 at the
+  identical rate. Any future "supply covers the small elements" claim
+  must print classes-hit/classes-available and a non-target control
+  beside the coverage histogram — the two numbers were IN the attack's
+  own JSON and no attack leg compared them. CONVERGE's catch.
+- **The scope a number comes from goes in the claim sentence.** The 5.4
+  coverage existed only in the `formal` word scope (negative letters);
+  the dynamically legal `positive` scope covered 2/317. A scope
+  substitution presented as a closed bridge (the Laurent-clearing
+  "B-VALID closed") renames the gap, never closes it.
+- **Degenerate instances are marked, never counted.** A witness list
+  carries the index `I` beside each entry; `I = 1` rows (⟨2⟩ = all
+  units) are vacuous membership, and the tree had already flagged the
+  (5,3) pair — re-presenting it as a witness was a dead-stays-dead miss.
+
+## Standing rules (adopted from 5.5's verdicts)
+
+- **A staged procedure is tested against the post-edit state it
+  mandates.** 5.5's ATTACK shipped a docket extractor whose own gate
+  ordered MANAGE to re-run it after REVIEW's page patch — and the
+  extractor's start marker was the exact heading the patch renames, so
+  the mandated re-run dies. CONVERGE caught it only by simulating the
+  patched page. Any artifact that imposes a later-state obligation gets
+  executed against a simulation of that state before it ships.
+- **Spawn gate (root directive 7E83C0DD, prio 6):**
+  `bash $NODE_DIR/scripts/spawn_check.sh <child-branch> <profile>` runs
+  before EVERY node start; exit 0 = start, nonzero = repair first. The
+  script is root-installed at `scripts/spawn_check.sh` (untracked
+  arrival verified by CONVERGE against attack-window forensics).
+- **Captain's minting rule (inbox F4F9D149): every prose fence appears
+  in the minted statement.** Downstream scope notes (what the claim
+  does not imply) belong in the body; conditions on the claim's truth
+  belong in the statement. Applied to both 5.5 mints.
+
+## Mint map
+
+L585–L586: **both SPENT at 5.5** (block exhausted; fresh block requested
+from root in the countersign radio, sent at 5.5 COMMIT).
+
+- **L585 `g2_divergence/L585_regular_variation_capacity_package`**
+  (tier 0, status proved): the Theorem R block — 2a RV floor / 2b fenced
+  boundary sign / 2c resolvent corollary / 2d clause-(6) ⟺ antichain
+  packing — quoted verbatim from the steward-verified statements
+  (quotation confirmed mechanically); N9 print-block repair inside;
+  steward keeper leg + grading record adopted under `evidence/verify/`.
+  Tier-1 assertion awaits ROOT countersign (author==commissioner).
+- **L586 `wall/foundations/L586_recorded_transport_pair_form`**
+  (tier 0, status proved): the FULL-INTERFACE pair-form theorem (upgraded
+  from the cyclic form at 5.5 CONVERGE/RESOLVE: sign purity,
+  forward-merge components, itinerary injectivity on Z, tail classes as
+  complete invariants; Corollaries A/A′/B) — the repaired 1f, the walling
+  brick, the aadic condition, steward #2's lot B. Steward keeper leg +
+  grading record adopted under `evidence/verify/`.
+- Still on the board: the (UW)/(UT) unimodular Wronskian transport
+  theorem (5.4's delivered Upgrade on L568's `rho_coset_identification`
+  lead) — mint HELD pending g2p's answer; the front may claim it from
+  its own block on adoption.
+
+## Open threads and intake items
+
+- **External-index column: CLOSED at 5.3 on every reachable reading,
+  conditional on Theorem O′ (filed).** All four instantiations (ASS pair /
+  Breuer–Fredholm / Dixmier / KOQ reception) killed; the capacity package
+  (Theorem G interface-centrality, Theorem H one-integer capacity of
+  C*(diag,u), Theorem M one-functional/net-flux universality, Observation
+  J, Proposition O bare-adjacency non-Fredholm, Corollary N conditional
+  closure) filed tier-0 on `aadic_duality_orbit_transport`; door Frontier
+  updated (open, no walling). Audit 5.3 SURVIVED. **Critical path for the
+  whole column = the steward's verdict on Theorem O′** (Corollary N's
+  condition). K_1(B) open, demoted from critical path. The capacity
+  package itself is a promotion candidate needing non-author verification
+  (see plan 5.3 post-mortem).
+- **NEW CHARGE (root 9FC86043): CLOSED at 5.4 — the charge came home
+  both ways.** (1) The defect-word supply classification is DEAD, filed
+  with its obstruction on L568's ladder
+  (`leads/defect_word_supply_classification`, dead at creation, evidence
+  attached): the coverage predicate is vacuous — ⟨2⟩-surjectivity at all
+  27 witness conductors AND certified at every rung of L568's nine-rung
+  ladder (depth ≤ 2; I = 1,1,4,4,48,112,32,1920; (149,94) factored in
+  full, 7^3·30809·1765553·1009273943·353617911534038093791); the grave's
+  reopening condition stays unmet. (2) The transport leg DELIVERED
+  beyond the ask: (UW)/(UT) proved (tier 0), filed as the
+  `rho_coset_identification` lead's delivered Upgrade with evidence —
+  hover coset identified and signed at every unimodular step, S_a
+  boundary closing multi-step transport permanently. Audit 5.4
+  SURVIVED. Radio drafts to g2p + root ride
+  `tmp/resolve/RESOLUTION.md` § Radio drafts — COMMIT sends. Assessed
+  below the prio-≥8 breakthrough bar by RESOLVE, REVIEW concurring
+  (a real transport theorem; opens no door, bounds no minimum).
+
+- **Steward verdicts CONSUMED at 5.5 (graded, filed, audit SURVIVED).**
+  Report-contract grade: pass, all ten claims (two independent checkers
+  + hand-read of load-bearing sections); grading records adopted under
+  both claims' `evidence/verify/`. The 1f repair landed as L586 in
+  FULL-INTERFACE form (see mint map); both promotion-blocking evidence
+  findings repaired IN the filings (N9 assertion leg; committed L586
+  evidence). **The walling stays HELD** per the 5.3 steer — condition
+  (walling_hold_record, 5.5 resolve promote): steward-2 SURVIVED on the
+  full L586 statement + root countersign + g0's DEAD-clause sharpness
+  call. P2(a) finding: the stronger walling sentence is
+  obstruction-shaped, not closure-shaped — the classification bounds
+  what an invariant may READ, not how it is DEFINED; the
+  admissibility-theorem hunt is DEAD as posed (clause-(iii) lead on the
+  door's shelf: extensional/intensional mismatch, two amendments priced,
+  the call is g0's). Two walling shortcuts dead on the door's route
+  shelf (finite-resolution blindness, killed by L290(4c)'s own
+  quantifier; "classify harder", exhausted by maximality). External-index
+  column: the aadic conditional closure now NAMES L586 as its condition
+  with the locality quantifier explicit (the old page consequent was
+  overstated; the patch repairs it). **Pending: root countersign radio
+  (5.5 COMMIT, prio 6) for L585 tier-1 + fresh id block; g0 radio
+  (clause-(iii) amendment call + eventual sharpness call); g2p radio
+  (L585 adoption offer). Steward #2 spawns at 5.5 MANAGE** ($150 cap,
+  90m step-timeout, lots A = capacity package at the patched aadic page
+  + B = L586 full statement, pin = 5.5 REVIEW commit; use the REPAIRED
+  extractor at `tmp/resolve/rerun/drivers/` with explicit --aadic/--l586
+  per the handoff at `tmp/resolve/promote/steward2_manage_handoff.md`;
+  spawn_check.sh gate first).
+
+- **D4 kill-first note: CLOSED at 5.2 (filed).** The RV no-go proved and
+  filed at every index (trichotomy, tier-0 candidate proof); the note's
+  UNIVERSAL second-order claim was refuted by ATTACK (oscillatory
+  normalized delta crosses both sides of 2) and repaired into the fenced
+  local-ratio-regularity lemma — the (log x)^{-a} instances hold as the
+  note said, the universality did not. Filed on the one-object card's D4
+  paragraph + `ks_mass_duplication_tail` (L416 ladder) with the full
+  capacity-pinch record and the clause-(6) feasibility theorem
+  (instrument exists iff antichain packing, lambda-irrelevant).
+- **Mint candidate (next PLAN's call):** the A1 + resolvent-corollary +
+  Theorem R block (RV no-go / irregularity of all bare-sub-duplication
+  witnesses / clause-(6) ⟺ antichain packing). Next PLAN prices either
+  the L585 mint with a verify child, or holds — do not rush (5.1
+  precedent). Theorem R is RESOLVE-authored, audited only by this node's
+  REVIEW (proof walked + certificates re-run fresh); independent
+  fresh-context verification is what a tier-1 rung would need.
+- **theta convention hazard, settled on the card:** Theta_eps(j) ~ 0.6637 j
+  is the WINDOW THRESHOLD; the counting exponents the corpus carries are
+  theta in {0.9502, 24/25, 1}. Pinned in the tail card's text and the
+  evidence docstring after CONVERGE's self-caught confusion. The frozen
+  scratch log `d4_sharpness.log` predates the correction; the filed
+  evidence carries the corrected framing.
+- **The residual price on the dead L529 lead's card** (front-altitude,
+  not ours to prosecute): whether every divergent 3n+1 orbit has
+  `n_k e^{-D_k} -> infinity`; sufficient (not equivalent):
+  `log n_k − (1/6) log k -> infinity`. A question about L63's objects.
+- **Aaronson/Atkinson sources:** ATTACK obtained and digest-pinned
+  source-grade texts in scratch (`tmp/attack/sources/`); the library
+  (`math/library/`) has no infinite-ergodic-theory shelf. If a steward
+  library pass ever runs, these two belong in it.
+- **Served-model attribution gap:** `fractal node activity` step rows
+  carry no served-model metadata; attribution required a provider
+  session artifact. Root has the finding queued for canon-friction
+  staging (no action owed from this node).
+
+## Child lanes
+
+- `verify_capacity_l586` (verify steward #2, pooled two-lot docket):
+  **commissioning record (5.5).** Vehicle = verify-profile steward; seed =
+  steward #1's battery-green deployed fences (byte-identical except the
+  EXECUTE_CHARGE lot-name fill — verified by whole-file diff), NODE.md
+  authored fresh from steward #1's as byte base with the new docket
+  spliced mechanically from the repaired extractor's output (lot B = the
+  L586 `statement:` literal, full-interface form verified — "realized
+  shift-tail classes", "on all of Z"; lot A = six verbatim slices of the
+  patched aadic page, A5 = the renamed interface-condition paragraph).
+  Batch order lot B before lot A; author==commissioner on BOTH lots, so
+  the seed routes verdicts to this node AND the root (countersigning
+  grader) and states that any tier assertion is the root's act. Pricing
+  arithmetic (charter formula): lot A author spend ~$80 (own 5.3) → 25% =
+  $20; lot B author spend ~$58 (child) + ~$46 (5.5 repair chain) → 25% ≈
+  $26; sum $46 < floor $50 → floor binds; cap set **$150** (≈2 leaf
+  iterations of own burn + wind-down + reserve; steward #1 actual $39.98
+  of $250 calibrates the headroom). Flags armed and read back from
+  config.json: local=true, blind=true, sync=false, max_cost=150,
+  max_iter_cost=90, step_timeout=90m, lockdown 0/0/0. Codex wiring
+  verified (math_prompt.md byte-identical; config key above first
+  section). Seed battery: seed block byte-equal, sponsor's-go grep = 1,
+  commit-auth sentence at both homes, fleet terms present, pins
+  codex/gpt-5.6-sol/max on EXECUTE and claude/claude-fable-5/xhigh
+  elsewhere, scoped read-only test.sh populated (steward #1's, 912B).
+  **STARTED at 5.5 COMMIT** (MANAGE's session died waiting on the gate
+  battery; the spawn debt was paid at COMMIT rather than deferred an
+  iteration). Actuals: pin = `a5b4ddfd` (the 5.5 filing commit; NODE.md
+  pin substituted, 2 sites); final docket extraction at the pin
+  byte-identical to the verified preview except the pin line;
+  spawn_check.sh gate GREEN (`SEED CLEAN ... (steward)`); seed commit
+  `0aef139e` on the child branch (child branch bases at `c1bb0c22` —
+  the pin is reachable via the shared object store for `git archive`,
+  and the merge-base stays stable, so the isolation contract holds);
+  started, census row active at $0/$150; post-start subscription table
+  read `[]` (the `--blind` init held; nothing to unsubscribe). Verdicts
+  expected by radio at prio 6 to this node AND the root. 5.6 owes: the
+  50%/75% cap judgments as they come due, and the retire sign-off at
+  delivery. **5.6 PREPARE observation:** active at $2.36/$150, seed
+  commit `0aef139e` alone on its branch (scaffolding only — not merged;
+  mid-iteration, nothing to judge yet), pin holds; on track.
+- `bt_d1_d3_cell` and `verify_d1d3_thmr`: completed, fully merged, no
+  new commits at 5.6 PREPARE — steady state, no action owed.
+
+## Session-death ledger (5.5, two events — operator-visible)
+
+- The 5.5 REVIEW and MANAGE sessions each died at their step boundary
+  while the full gate battery ran in background (the battery is ~40+ min:
+  it re-runs every evidence leg touched vs the main merge-base, which
+  after five iterations is most of the corpus's new legs). Consequences
+  handled: REVIEW's verdict landed before the death (audits.md 5.5,
+  SURVIVED); the fingerprint addendum and mid-iteration commit moved to
+  COMMIT; the steward-2 start moved to COMMIT. Battery evidence at the
+  third (COMMIT-time) read: gates all green (ledger, wiki×3, reflint,
+  display-gate with one warn-only ROUND-DOWN note on L585
+  sharpness_check.py:155), legs green through L528-mantissa where the
+  orphaned run was killed; L585 suite green in-battery; L586's leg (never
+  reached — sorts last) green 3× this iteration under CONVERGE/RESOLVE/
+  REVIEW seats from staged and filed locations. Judged commit-safe; the
+  full uninterrupted sweep is 5.6's battery. **Process note for 5.6
+  PLAN: size the battery's runtime into the step that runs it, or run it
+  foreground early in the step — a background battery at a step boundary
+  dies with the session.**
+
+- `verify_d1d3_thmr` (verify steward): **COMPLETED at its own finish
+  (retire-on-delivery honored), 5.4 MANAGE census.** Full loop ran
+  clean (PREPARE 112s / PLAN 490s / EXECUTE 3252s $16.68 / AUDIT 765s
+  $10.73 / COMMIT 200s $7.75; every exit 0), final spend $39.98 of
+  $250. Work products REAL on its branch (commit aae89cec): 1156-line
+  two-lot report, runnable disjoint harness (lot2_independent.py +
+  main.py), isolation_checks.md, populated scoped test.sh (the
+  operator's pre-EXECUTE repair held). Verdicts as radioed
+  (AA608F92/ABD2D2C1): lot 1 1a–1e refutation-failed, 1f
+  refuted-as-stated with sharp repair; lot 2 2a–2d refutation-failed;
+  two promotion-blocking evidence findings. **Model spot-check of
+  recorded step rows (the 5.3 debt): PAID at 5.4 MANAGE** — all rows
+  carry empty metadata (the known served-model gap); bounded search of
+  the sanctioned rollout fallback (~/.codex/sessions — one rollout
+  today at 01:48 local, hours off the 18:20–19:15Z EXECUTE window —
+  and the child worktree's .codex, empty) found nothing: **EXECUTE =
+  pin gpt-5.6-sol + NOT VERIFIED; claude-pinned steps = pin +
+  NOT VERIFIED** (pins themselves were byte-verified green at the 5.3
+  spawn battery). **Merge LANDED at 5.5 PREPARE as planned: merge
+  commit c1bb0c22 (`--no-ff`, child commit aae89cec, 15 files, +2711),
+  all bytes inside the child's `.fractal/` node dir — no math/, wiki/,
+  or ledger paths touched, no conflicts. Report on mainline confirms
+  the radioed verdicts verbatim (1a–1e + 2a–2d refutation-failed; 1f
+  refuted-as-stated on the sign-bit counterexample I = sgn(c); two
+  promotion-blocking evidence findings: lot-1 scope note's checks live
+  at author scratch paths with zero committed files, 2c's N9 evidence
+  paragraph is an unasserted print block). LANE CLOSED.** Grading, the
+  1f repair call, and the walling decision are 5.5 PLAN's (see Open
+  threads).
+- (5.4 MANAGE census, other decisions:) no spawns were priced this
+  iteration and none fired; the capacity-steward pricing debt rides
+  5.5 PLAN with its trigger fired. **Scout: deliberately unarmed
+  again** — docket oversupply (steward grading + 1f repair + two
+  promotion candidates + g2p's answer to the delivery radio); re-arm
+  revisited when that clears. Both children completed; subtree spend
+  $97.80 total against $500 of caps, zero unpriced rows.
+- `verify_d1d3_thmr` **commissioning record (spawn-time; kept for the
+  adoption filing — lands under the claims' `evidence/verify/` at
+  adoption):** vehicle =
+  verify-profile steward, seed from `wiki/nodes/steward/` fences with
+  verify fills, EXECUTE_CHARGE authored per contract; seed commit
+  3b5c2fc6 on the child branch. Frozen artifact pin:
+  `000f274e3b86af8167b2a0700c6a80094d9da96b`. Docket: lot 1 = the D1–D3
+  obstruction package (claims 1a–1f incl. the interface theorem —
+  Corollary N's condition, CRITICAL PATH), lot 2 = the Theorem R block
+  (claims 2a–2d). Pricing arithmetic: cap $250 vs author spend — lot 1
+  ~$57.82 (bt_d1_d3_cell) → 25% = $14.46; lot 2 ~$120 (own 5.2) → 25% =
+  $30; floor $50; binding minimum $50, cap set at $250 (≈2 leaf
+  iterations of own observed burn + wind-down + reserve; iter cap $90,
+  step timeout 90m, lockdown 0/0/0, no-sync, local — read back from
+  config.json). Spawn battery: ALL GREEN (5 steward fences byte-fidelity
+  with only slot fills differing; pins codex/gpt-5.6-sol/max on EXECUTE,
+  claude/claude-fable-5/xhigh elsewhere; brace grep clean; seed block
+  byte-equal; sponsor's-go grep = 1; commit-auth sentence present;
+  math_prompt.md byte-equal to canon fence, config key above first
+  section; door d1_d3 open with bar at the pin). Subscription backstop:
+  two auto-wired rows (parent outbox+public) REMOVED post-start, table
+  verified EMPTY; the seed carries the first-PLAN self-check. Inbox
+  sealed by seed — steer only by KILL/STOP; verdicts arrive at prio 6.
+  Model spot-check of recorded step rows: PAID at 5.4 MANAGE (see the
+  census entry above — pin + NOT VERIFIED on every row, the known
+  served-model gap).
+  **REVIEW's item 3 (capacity package G/H/M/J/O/N):** deferred at 5.3
+  (no freezable hash at spawn time), priced-and-held at 5.4 PLAN §5;
+  the trigger (the O′-lot verdict) FIRED at 5.4 RESOLVE — 5.5 PLAN
+  prices the second steward with the verdict in hand.
+- `bt_d1_d3_cell` (leaf, $250 cap, D1–D3 cell of the one-object
+  reduction): COMPLETED, merged at 5.3 PREPARE (merge commit on mainline,
+  $57.82 of $250 spent). Trajectory verdict from the committed diff:
+  on-track and cleanly closed — one full working iteration, candidate
+  stack ALL KILLED with exact witnesses, kill generalized to the whole
+  recorded transport interface, wind-down orderly, seed-fidelity repair
+  (captain F4) landed on its branch before finish. Its product is the
+  staged walling prose in
+  `.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`
+  (D1–D3 cell entry prose + commissioning-door prose + scope note, with
+  the REVIEW primitive-word correction applied; chain product reproduced
+  4x + independently re-derived; all passes same-node — rung is
+  candidate-proof-awaiting-adversarial-audit). Grade call made at 5.3:
+  HELD pending independent verification (steward commissioned, plan 5.3
+  §6) — the door's Frontier updated honestly (open, no walling, node-dir
+  mention stripped per corpus-prose ban); the walling files only on a
+  SURVIVED verdict. The child-assigned external-index shape was 5.3's
+  attack: column closed conditional on O′ (see open threads).
+  No further child obligations; lane closed.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-24T12:16:04Z
+updated: 2026-07-29T20:42:31Z
 ---
 
 # g1_tower
@@ -128,14 +128,15 @@ often (K5 off the exceptional set, resonance contradiction on it), germ returns
 are empty (consecutive) or priced (long-range). G1's return side reduces to
 fiber-threading + (t1). Open composition claim. Map: T.
 
-[[g1_tower/L428_shared_break_ledger/_index|L428_shared_break_ledger/]]: L428
-(depth production is 2-adic self-tuning — the shared G0/G1 break ledger): via
-THEOREM U (L379), H1 is equivalent to the anchor stream (m_k, d_k) of a positive
-T-orbit self-tuning into ever-deeper 2-adic cosets, coset depths tending to
-infinity; the stream is forced perpetually fresh (L378 no frozen mantissa, L381
-LOCK zero carry freedom). Closed on cycles by the ledger identity, open on
-divergent orbits — the missing object is the rate law. Open composition claim.
-Map: T.
+[[g1_tower/L428_shared_break_ledger/_index|L428_shared_break_ledger/]]: L428 (depth production is 2-adic self-tuning — the shared G0/G1
+break ledger): via THEOREM U (L379) and the reduction (L577), H1
+is equivalent to the CLEARANCE tending to infinity along PD
+ANCHORS — never the depths (the record-margin separation
+witnesses both non-entailments over the structural laws;
+actual-orbit realizability open). Freshness is priced by the cofactor
+law. Closed on cycles by the ledger identity, open on divergent
+orbits; the first demand fragment is L579. Open composition
+claim. Map: T.
 
 [[g1_tower/L521_lock_pinch_package/_index|L521_lock_pinch_package/]]: L521 (the
 lock pinch): window pricing from two exact primitives -- the germ(-1)
@@ -144,6 +145,35 @@ B^O 2^N <= x_s (3B+1)^O; dip finiteness on divergent orbits (with the
 convergent-orbit necessity witness); the funded-window value floor (39-pinch)
 with the [d2] moving-window price; depth-rate ceiling L3 - 1 < 2/3. Deep-top not
 killed; moving windows fenced, not killed. Proved arithmetic, verified in vivo.
+
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577_anchor_clearance_reduction/]]: L577 (the anchor-clearance reduction): H1 restated exactly on the
+anchor stream THEOREM U governs — pd is an anchor-only positional
+record, the clearance Q_r = D3 at the block's even exit has a
+closed anchor form and an exact one-block carry/reset recursion,
+and H1 holds iff Q_r tends to infinity along pd anchors. An exact
+reformulation, equivalent direction; bounds nothing. Map: T.
+
+[[g1_tower/L578_clearance_financing_cap/_index|L578_clearance_financing_cap/]]: L578 (the clearance financing cap): at pd anchors Q <= 5d; on every
+positive-clearance witness window the exact (E, O)-form cap charges
+every even step 5 and every odd step only c = 5 − 3·log2(3); on a
+divergent tail the even-step budget E < (3/5)(log2 x_e + 1) with
+integer certificate 32^E < 8·x_e^3; under H1 the demand side reads
+on the canonical next-pd witness. A price board, not a kill. Map: T.
+
+[[g1_tower/L579_bounded_recycling_exclusion/_index|L579_bounded_recycling_exclusion/]]: L579 (the bounded-recycling exclusion): no divergent positive
+T-orbit has an infinite anchor tail with gaps <= G and mantissas
+<= M, for any G, M — fence-free and elementary (THEOREM U +
+lifting-the-exponent at 3 + pigeonhole on hop types), with a
+hypothesis-free windowed form at an explicit depth d*(G, M). The
+first unconditional fragment of L428's named missing object. Map: T.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580_bounded_bank_sunit_exclusion/]]: L580 (the bounded-bank S-unit exclusions): on a divergent positive
+T-orbit, for fixed M only finitely many consecutive-anchor hops have
+both endpoint mantissas <= M (no gap hypothesis), and for fixed
+(M, K) only finitely many anchor pairs with both mantissas <= M lie
+within K hops — bounded-bank returns have hop distance tending to
+infinity. Conditional on the cited Evertse theorem (ineffective); the
+door's F-ledger complement narrows to the unbounded bank. Map: T.
 
 ***
 

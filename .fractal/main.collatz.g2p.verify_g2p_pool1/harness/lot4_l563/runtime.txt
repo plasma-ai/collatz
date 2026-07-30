@@ -1,0 +1,17 @@
+Executed runtime: CPython 3.13.12
+Third-party packages: none (stdlib only; pip freeze printed no rows)
+Arithmetic: int and fractions.Fraction only in verdict-bearing assertions
+
+Bounded executed runs:
+- transfer_attack.py --binary-depth 14 --wide-depth 7 --max-letter 6 --large-cases 256
+  approximately 6 seconds; 19,589,385 exact assertions
+- tail_attack.py --binary-depth 20 --wide-depth 7 --max-letter 6
+  approximately 23 seconds; 32,152,781 exact assertions
+- departure_attack.py --bits 26 --max-run 7 --measure-cutoff 64
+  approximately 0.01 seconds; 205 exact cylinder assertions
+- gibbs_attack.py
+  approximately 24 seconds; 33 exact giant-integer/rational assertions
+- scope_attack.py with the frozen paths and filing-time ledger in README.md
+  approximately 0.02 seconds; 46 exact/string assertions
+- frozen evidence/main.py, full mode
+  approximately 25 seconds; 1,443,765 author-reported exact assertions

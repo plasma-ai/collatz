@@ -1,0 +1,324 @@
+---
+name: audits
+desc: |
+  The REVIEW seat's adversarial audit ledger: one entry per iteration
+  -- model stamp, timestamp, iteration ref, central claim, verdict
+  (REFUTED / SURVIVED / UNRESOLVED / NO-OP) with concrete reason, and
+  the audited-state fingerprint addendum.
+tags: []
+sources: []
+created: 2026-07-29T13:41:03Z
+updated: 2026-07-29T13:41:03Z
+---
+
+# audits
+
+## 2.1
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Wed Jul 29 13:32:55 UTC 2026
+
+**Central claim:** L573 (M92+-SC, the sparse-comb conductor sieve) — at
+the m = 92 corner cell, every one of the 69431718702602833040578557
+sparse-comb words has nonintegral rational fixed point in
+(F + 2^58, 3T/2), hence none is a cycle word — together with the L575
+deviation-gap fence its candidate-relevance scope clause leans on
+(s_1 = v_2(n+1); s_2 <= 114 for s_1 <= 26; the prime carries 100% of
+the candidate-relevant content on <= 328389 words).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh re-run this step of the staged whole-claim
+certificate (`tmp/review_rerun/l573_main.py`, byte-identical by sha256
+`f0229a5c…` to both the staged `evidence/main.py` and the attack
+probe): printed output read — all 30 checks PASS, including primality
+and primitivity certificates, all 337650 exception-class substitution
+certificates, the 25 base floors reproducing floor(T) =
+11235001691093021257301 (matches L370's printed corner floor), the
+r >= 145 tail guard, the saturation fixture at (5,8), the twin controls
+((3,3), (2,3), the 17-cycle's seven rotations), and the docket-measure
+reconciliation against L370's printed count. (b) The fence's laws and
+caps re-derived by hand this step from L45(i)'s drop identity (read
+live, tier 1): the run law by v_2(3x+1) induction; v_2(nΔ − 3^K) =
+v_2(n+1) via nΔ − 3^K = n·2^A − (n+1)3^K; the element bound
+x_{s+1} < 3^s(n + 2^m)/2^{s+m} from rho <= 2^d(3^s − 2^s), d >= m; the
+t = 26 cap landing at s_2 <= 114 and the h <= 138 gap cap at r = 114 —
+all sound. (c) Statement fidelity: L229's hypotheses ride verbatim on
+every conditional clause; honesty clauses (zero integer measure, the
+h-cutoff as proof-method frontier) present and correct.
+
+**One defect found, prose not mathematics, corrected at filing:** the
+restaged L574/L575 desc-and-significance prose broadens CONVERGE's
+depth-1 vacuity finding ("Theorem G needs s_2 >= 150 > 114") to all of
+L574. Corollary G2 (depth 2) covers patterns with s_2 = t' <= 114 and
+s_3 in [163, 252], which the fence allows (gap cap at s_2 = 114 is
+138, so s_3 <= 252 >= P_3 = 163): G2's candidate-vacuity is via its
+own conclusion (tautological, like any valid exclusion), not
+fence-proved. The blanket phrase overstates the fence's verdict; the
+filed cards qualify it to depth 1 explicitly. Zero-integer-measure
+clauses are unaffected (airtight at both depths: every covered x lies
+strictly inside a certified unit interval).
+
+**Record integrity:** all three records current (`2.1` first lines);
+CONVERGENCE.md model stamp matches the deployed 04-CONVERGE pin
+(claude-opus-5); RESOLUTION.md matches 05-RESOLVE (claude-fable-5);
+ATTACK served by codex under its pinned seat per CONVERGENCE.md's
+corroboration (activity table carries no model field — recorded
+operator fact). No record failures; no stale scratch adopted.
+
+**Fingerprint addendum (computed after all writes):**
+`0093a0e34b8de6de0cc39cc7248df474a3b53dcc`, from the worktree root via
+exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 2.2
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Wed Jul 29 16:40:03 UTC 2026
+
+**Central claim:** Theorem A2 / the L576 mint candidate — the uniform
+two-defect exclusion: for every convergent level j >= 4, no word
+obtained from a rotation of the standard necklace s_j by two distinct
+signed unit height defects (any seams, any signs, letter-valid or not)
+has D_j | rho(w'); at j = 3 the same for every letter-valid word
+(RESOLVE's finishing attack, standing on ATTACK's verified C1 collapse
+and CONVERGE's Lemma N / staircase instrument).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+One real defect found in the proof dossier's level-closure leg,
+repaired at filing with verified arithmetic (below).
+
+**Reason.** (a) Record integrity: all three records current (`2.2`
+first lines); CONVERGENCE.md stamp claude-opus-5 matches the deployed
+04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE;
+ATTACK's codex rollout carries gpt-5.6-sol per CONVERGENCE.md's
+corroboration (activity rows carry no model field — recorded tooling
+gap, not a finding). (b) Fresh re-runs this step from a copied driver
+(sha256 `325827da…` equal both sides): `uniform_check.py --conds`
+reproduces the Cond table (True at j = 6..13, False at 4, 5);
+`--sample 1 5 6` closes 3280/3280 and 5512/5512 (100%) with
+per-configuration soundness (direct rho nonzero, D|C <-> D|rho,
+0 < |C'| < |D|), zero failures, j = 6 through the D''-collapse;
+`7 8` closes 186660/186660 and 883120/883120 with the analytic cover
+tree at uncovered=0, predicted-case-not-fired=0, witness failures 0.
+(c) Independent re-derivations by this seat: Lemma W2S hand-walked
+whole (concatenation identity, geometric unroll of rho(u^a),
+difference-of-powers factorization, reindex Shat_a = S_a, level-(j−1)
+Wronskian substitution, gcd corollary) and machine-verified at
+j = 3..10 by `tmp/review_rerun/review_w2s_check.py` — own CF by exact
+power comparison, own words, own rho, zero failures; witness lemma W4
+hand-checked including the sgn(D') = −1 case (±2|U|3^{f_2} ≡ 2 mod 4
+both ways); Lemma CV's interlock arithmetic hand-verified on both
+branches (a_j >= 2: q−2q' >= 3Q+11 covers both H2 fallbacks; a_j = 1:
+q'−q'' >= 3Q+12 covers the T2''/X2'' interlocks).
+
+**The defect (named precisely, with the repair executed at filing):**
+`uniform_area2.md` §5's EIM tail applies L328 "three times ... to
+reach q_{j−3}" — three applications reach q_{j−2}, not q_{j−3}; the
+constant for q_{j−3} is 13.3^4 = 31,290.07 (not 2,352.64), the
+additive term 13,660.35 (not 1,026.74), and the corrected closure
+threshold is q_{j−3} >= ~1.43e6 — which q_12 = 111,202 fails, so
+"Cond2/Cond2'' hold for all j >= 15" is unsupported as displayed.
+Repair (this seat's, verified): exact CF extension gives a_13 = 1,
+a_14 = 55, q_13 = 190,537, q_14 = 10,590,737 (two independent
+implementations agree); j = 14: LHS >= 10,209,663 >= 3·201.19+11;
+j = 15: LHS >= q_13 = 190,537 >= 3·2,681.2+12 = 8,056 (both a_15
+branches); j = 16: LHS >= q_13 >= 3·35,665.3+12 = 107,008 (both
+branches); j >= 17: q_{j−3} >= q_14 = 10,590,737 >= 93,870.2·14.724 +
+40,993 = 1,423,104, monotone above 85,444. The theorem's statement
+survives with the corrected §5; the filed claim carries the repaired
+arithmetic and the roadmap names the independent audit as the open
+act.
+
+**Also confirmed en route:** C2/C5's live corrections to tracked prose
+(the "4-term" count and the unsupported 92.8/76.0 pair) verified by
+CONVERGE and spot-checked by RESOLVE — both repairs are executed in
+this filing pass. C3's rename kill (L372 regime W on a new input;
+coverage law = (1 − q_{j−1}/q_j)^2) stands. No claim in the product
+leans on L568 (fence held).
+
+**Record integrity addendum:** no stale scratch adopted (both detached
+seats archived the 2.1 records before writing); no compute left
+running (checked at RESOLVE, re-checked here: no venv python
+processes).
+
+**Filing note:** the evidence port surfaced one further arithmetic
+nit in this seat's own repair — the coarse ln-3 lower bound (1.0986)
+is too loose to certify the monotonicity threshold for the constant
+93871 — resolved by replacing the calculus step with a discrete
+staircase closure (x = q_14 3^t s gives log3 x <= 15.724 + t against
+x >= q_14 (1 + 2t); base and step are two integer comparisons), which
+is what the filed proof and evidence carry. The REVIEW filing commit
+is `92e35f0` (made before this token, so the token certifies the
+post-filing surface COMMIT re-verifies).
+
+**Fingerprint addendum (computed after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 92e35f0, leaving no
+uncommitted claim-bearing diff), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 2.3
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Wed Jul 29 19:34:36 UTC 2026
+
+**Central claim:** L587 (the staged mint of record,
+`tmp/resolve/promote/staged_single_seam_all_magnitudes/`) — the
+single-seam shell exclusion at every magnitude: at every convergent
+level j with L372's Cond+(j) (j = 5 and every j >= 7), every rotation
+of s_j, every absolute seam (wrap included), both signs, and every
+magnitude mu <= mu_max(j) = (q_j − q_{j-1} − 2Q_j − 7)/(2 log_3 2),
+D_j does not divide rho of the moved formal word; j in {3, 4, 6}
+scoped to mu = 2 by exhaustive scan, with the j = 3 formal statement
+FALSE (one canonical letter-invalid hit) and only the letter-valid
+clause holding there, vacuously — on tier-1 inputs [L328, L372] only.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Record integrity: all three records current (`2.3`
+first lines); CONVERGENCE.md stamp claude-opus-5 matches the deployed
+04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE;
+ATTACK's codex seat attribution recorded in CONVERGENCE.md from the
+activity table (no model column — recorded tooling fact). (b) Fresh
+re-run this step of the staged claim's full evidence tree from a copy
+in `tmp/review_rerun_23/l587_ev/` (aggregator + cover + mag2_census):
+80 PASS, `FAILS: none`, both probes `ALL_CLOSED=True`,
+`ALL PROBES GREEN`, exit 0 — printed rows read: 612/612 at j = 7,
+1330/1330 at j = 8, zero valid hits everywhere, the single j = 3
+canonical formal hit letter-invalid, raw rotation-cut controls
+mismatch-free at j = 3..6, twin-17-cycle and loophole fixtures not
+excluded (the mechanism correctly does not reach them). (c) This
+seat's own re-derivations: the perturbation law (only E_s moves at an
+interior seam, so exactly one summand of rho moves by
+3^{q−1−s}2^{E_s}(2^delta − 1)); the (C1) collapse via the D' unit
+multiplication and L372 (4); and the dependency cut's crux — the
+two-step identity rho_j D'' − rho'' D_j = 3^{q''}(rho' D'' − rho'' D')
+= (−1)^{j−1}3^{q''}2^{p'+p''−2} from the concatenation split at
+a_j = 1, with gcd(D_j, D_{j−2}) = 1 through 3 ∤ D_j — all sound, so
+the claim's `depends_on: [L328, L372]` (no L576 input) is warranted.
+(d) Statement fidelity: scope honesty is in the claim text (the j = 3
+falsity, the mu >= 2 letter-invalidity and cycle-vacuity, the
+not-claimed sharp constant, the j in {3,4,6} mu = 2 scan scope).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's
+novelty downgrade (the mechanism is L372's H/T/W transported by
+D' -> (2^mu − 1)D'; the attack's kill test (vi) never ran its L372
+leg — the exact failure mode 2.2's lesson warned against) and
+RESOLVE's three textual repairs (the wrap-seam Lemma-1 clause, the
+mu-dependent T-case/H-low display bounds, the degenerate-witness
+clause) are consistent with everything this pass re-ran; RESOLVE's
+scoped correction of CONVERGE's blanket letter-validity sentence
+(mixed-magnitude witness at j = 4: (2,1,2,3,1,1,1,2,1,2,2,1),
+letter-valid, area 3) stands.
+
+**Separate verified findings of this pass (movement-two license for
+the four-row label corrections):** the verify steward's docket #1
+verdicts — L575, L573, L574 refuted-as-stated and L576's dossier
+refuted-as-stated (report at steward commit `39ca84d5`) — were
+re-verified in THIS seat's hands before any label moved:
+(i) my own arithmetic: v_2(7·5 − 3) = v_2(32) = 5 ≠ 3 = v_2(8) kills
+L575's unconditional cell identity at (K, A, n) = (1, 3, 7); exact
+integer comparison 40^300·2^55 > 3^1041 with 300·3.47 = 1041 confirms
+L576's Lemma-SZ margin deficit (c must exceed 3.4734 > 3.47); exact
+rationals give 2^74(3^{−28} + 2·3^{−400}) + 1/2 < 2^58, killing
+L574's (28, 400) liveness against the L369-cleared slice; (ii) the
+steward's preserved harness re-run whole in my scratch
+(`tmp/review_rerun_23/steward_harness/`): all legs PASS including the
+L573 member (2, 2, 16) escaping all 25 unit intervals (tail lower
+bound 1472594141654944482236956672/43046721 > 1) and the planted
+negative controls that flip each leg's verdict (non-decorative
+harness). The refutations file as this seat's verified findings; the
+steward report's formal grading and the root countersign remain
+pending and no tier is asserted anywhere.
+
+**Fingerprint addendum (computed after all writes):**
+`ed1b43f594b635da6ed6a275e9802bd31a737066`, from the worktree root
+via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 2.4 — the SZ bridge repair (pose 1 of two_defect_frontier)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's identity. **Timestamp:** 2026-07-29T22:23:16Z (`date -u`).
+**Iteration:** 2.4.
+
+**Central claim audited:** the repaired Lemma SZ — L576's uniform
+bridge re-derived at the exact integer predicates 3^x >= 49·q_{j+1}
+and 3^x >= 16·q_{j+1} — closes the whole two-distinct-unit-defect
+family at every level (Cond2/Cond2'' cover for 6 <= j <= 13, L328
+tail for j >= 14, finite scans at j = 3, 4, 5), restoring the L576
+dossier to candidate proof awaiting adversarial audit (tier 0).
+
+**Verdict: SURVIVED** — not refuted by this pass; not "verified", no
+tier asserted. The hunt, in this seat's own hands (all fresh, logs in
+`tmp/review/`): (i) `audit_constants.py` — 12/12 exact-integer checks
+of the load-bearing constants from witnesses I derived myself,
+including the killing-witness pair (3.47 fails by 40^300·2^55 >
+3^1041; 3.474 clears by 40^1500·2^275 < 3^5211), the binding two-θ
+line (K1) 40^15·2^4 < 49^15 with margin < 26/1500 in log3, the alpha
+soundness flip (15^500 < 3^1237 < 16^500 — the old machine predicate
+was genuinely unsound, so the repair is a real mathematical change),
+the three interlocks, and both EIM ceilings as exact rationals;
+(ii) the staged evidence (tracked evidence + RESOLVE's three edits,
+diff-confirmed to be exactly three) re-run whole in my scratch
+(`evidence_check_run.log`): census closed 186660/186660 and
+883120/883120 by predicate, zero witness failures, cover tree
+uncovered=0 at j = 6, 7, 8, cond table matches the expected pattern,
+tail 7/7, finite scans 4/0/0 hits none letter-valid, ALL GREEN, exit
+0 — judged on printed output; (iii) the binding derivation step
+walked fresh from the stated rule: |θ| <= 1/12 twice + 0.1 = 4/15
+exactly, closed by (K1); (iv) the captain's minting-rule lens
+(F0A5A162 part 4): every proof-prose fence appears in the statement
+(convergent levels j >= 4; j = 3 scoped letter-valid with the four
+formal hits named; magnitude-2 component excluded by name; imports
+declared) — statement block byte-identical to the tracked page, id
+and status unmoved. Chain concurrence: CONVERGE (Opus 5) re-derived
+all ten monomial rows + both λ-tie exception tables from Lemma N and
+exhausted the theorem definition-first to j = 8; RESOLVE (Fable 5)
+25/25 constants + spliced-page fidelity (R3). Three independent
+hands, zero discrepancies.
+
+**Also of record:** the lead finding (CONVERGE §6.2, the r-free
+staircase cover; r = 3 closed at Cond3 levels, candidate; W_mS the
+named gap) is NOT the audited central claim — it files as a tier-0
+lead on its own evidence (re-run green by RESOLVE; 37.5M-config
+direct exhaustion at j = 7 recorded in its logs). The `cond_check`
+decoration leg the commissioned audit flagged is closed by the staged
+evidence edits (verified in my re-run: leg 2's verdict now threads
+into the driver verdict).
+
+**Fingerprint addendum (computed after all writes):**
+`1f230961a6cede6848e44242a4bf5e7359581215`, from the worktree root
+via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

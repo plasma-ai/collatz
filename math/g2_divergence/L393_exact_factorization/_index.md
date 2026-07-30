@@ -31,9 +31,10 @@ statement: |
   R_p -> infinity with divergent reciprocal sum, a disjoint-scope
   second factor. (b) THE FAKE-DIV CELL IS EMPTY: no divergent orbit
   is cofinally tame with CONVERGENT reciprocal sum -- tame
-  cofinality forces the divergent-sum side; so on divergent orbits
-  cofinal tameness and divergent reciprocal sum are equivalent,
-  and the factorization is exact, not just sufficient. Quantified
+  cofinality forces the divergent-sum side (one direction only: the
+  converse, divergent sum forcing cofinal tameness, is not claimed);
+  the cell's emptiness is what makes the factorization exact, not
+  just sufficient. Quantified
   dip cost: a W-tame time p with x_p >= 2^d has banked reciprocal
   mass sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0). (c) V1 IS A
   PROVABILITY GAP and +1-EXCLUSIVE: any counterexample to the
@@ -74,7 +75,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-24T11:55:08Z
+updated: 2026-07-29T17:32:48Z
 ---
 
 # g2_divergence/L393_exact_factorization
@@ -98,6 +99,11 @@ emptiness (exact, on reference orbits), the dip-cost chain P_p >= 2^{d-W}/x_0 at
 every scanned tame index, and the Terras-lifting realizability fence -- the
 all-odd never-tame word realized by genuine integer orbits through nested
 residue classes to 2-adic depth 200. Exit 0 = green.
+
+[[g2_divergence/L393_exact_factorization/leads/_index|leads/]]: The factorization claim's lead folder: durable graded observations
+on its ladder — the short (b) derivation (clause (b) in two lines
+from L325's transfer identity plus L325(c), with the dual
+(x+1)-clock form). Tier-0 by construction; one directory per idea.
 
 ***
 

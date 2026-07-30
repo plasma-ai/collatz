@@ -1,0 +1,117 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
+desc: |
+  Open route: the area-3 stratum's partition dossier plan -- the
+  magnitude-3-times-unit partition closes by the area-1 argument with
+  constants bumped by log3 7, the unit-plus-magnitude-2 partition carries
+  the letter-valid content with two new one-line branches, and the
+  three-units partition's residual is an explicit three-scale straddle
+  box; with the staircase-span law and the semiconvergent extension as
+  the stratum's sharpenings. Lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T21:11:00Z
+updated: 2026-07-29T21:11:00Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+***
+
+**Status: open.**
+
+The area-3 dossier plan on the two-defect ground -- scoped to exactly what
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
+s-unit ascent map]]'s area-3 link and
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|the
+straddle-class frontier]] do not already carry: the partition-level proof
+plans and the residuals with owners. Tier-0 throughout; tiers read live
+from `math/lemmas.md`.
+
+## Partition dossier plans
+
+Area 3 splits into three partitions by defect composition; each has a
+measured tractability shape:
+
+- **Magnitude-3-times-unit (the fastest publishable rung).** The collapse
+  is the area-1 two-monomial object of
+  [[g0_cycles/L372_area1_shell/_index|L372]] (tier 1) times the unit 7:
+  the H/T/W regimes, rotation/wrap closure, and the
+  [[g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) tail
+  port verbatim with every constant bumped by at most `log3 7 = 1.78`;
+  the cover-failing small levels are already scanned (`j = 3..7`
+  exhaustive, zero valid hits). No new witness family, no new cover case.
+  The one arithmetic change to carry: the magnitude-3 defect coefficient
+  `7 = 2^3 - 1` is NOT a 3-power -- the first magnitude where the defect
+  coefficient stops absorbing into the 3-ladder -- so the leg's mod-3
+  witness reads `7 == 1` (harmless) but its 3-adic pin arithmetic
+  changes.
+- **Unit-plus-magnitude-2 (two new one-line branches).** The two-defect
+  certificate system carries with 3-exponents shifted by one and the
+  V-window widened by one; measured union coverage is 100% at EVERY
+  computed level including the cover-failing `j = 5` -- friendlier than
+  area 2 itself. The two new branches: an exact-annihilation family
+  (falls to base coprimality) and a mod-8 tie family. The underlying
+  reason it is cheap is a general law worth carrying: even-magnitude
+  defects contribute pure monomials (a magnitude-2 defect sits at 3-depth
+  `b + 1`), so `g = 2` defects never leave the 2-3-monomial world. The
+  open item here is the regime-W 3-adic pin on the measured residual
+  boxes at `j = 5, 6` (2,560 and 2,490 configurations respectively).
+- **Three-units (the honest residual).** The four-shift staircase closes
+  everything at levels with partial quotient `a_j >= 3` (100% in a
+  374,553-configuration sample at `j = 7`); the extended certificate
+  system closes most of the rest; the exact residual obstruction is a
+  three-scale straddle box of `~(log q)^3` configurations per
+  small-partial-quotient level. The witness tree deepens by exactly one
+  LTE-graded valuation lemma, arguably sufficient for all chained ties at
+  `j >= 5`. This residual is the `r = 3` face of the seam-count frontier
+  the straddle-class lead names.
+
+## The staircase-span law
+
+Area `n` costs `n` rungs of partial-quotient room (partial quotients
+`a_j > n`, or ladder depth in their place) -- so bounded-area ascent gets
+combinatorially harder along exactly the dimension Theorem M (inside
+[[g0_cycles/L372_area1_shell/_index|L372]], tier 1) already fences. This
+quantifies WHY bounded-area shells never reach arbitrary words: the
+staircase instrument's room is a CF-local resource, spent linearly in
+area. Any plan that budgets staircase rungs against area should carry
+this law as its feasibility check.
+
+## The semiconvergent extension (the stratum's sharpening)
+
+The staircase program extends verbatim to semiconvergent standard cells
+(`w = s_{j-1}^b s_{j-2}`, `1 <= b < a_j`): the mediant Wronskian is again
+`+-2^{P-2}` (verified at `(7,11)`), size analogues exist at mediant cells,
+and the collapse/normalization/witness mechanics never used convergency.
+The natural theorem shape: no integer `3x+-1` cycle of either sign has a
+word in the metric area `<= 3` shell of ANY corridor standard necklace --
+convergent or semiconvergent -- above an explicit finite floor, with the
+inhabited exceptions EXACTLY the `|D| = 1` loopholes and the `(7,11)`
+twin. That is an exception-classification form in the style of L371(iii)
+(read live: [[g0_cycles/L371_t_equals_f/_index|L371]], tier 1) instead of
+a sign hypothesis -- it would convert the shell theorem's sign wall from a
+fence into a classified exception row, the strongest honest form a sign
+statement takes on this ground.
+
+## Posed sub-problem
+
+(1) The regime-W 3-adic pin on the `j = 5, 6` residual boxes
+(2,560 + 2,490 configurations); (2) the magnitude-3-times-unit dossier --
+the area-1 case tree with bumped constants, written against the existing
+scans. First cheap probe: the pin on the `j = 6` box (2,490
+configurations, exact arithmetic) -- it is the smaller box and its
+failure would re-shape the partition plan before the dossier is priced.
+
+## Lens
+
+Sign-site: structural -- the twin's 17-cycle is a three-units
+configuration of the `(7, 11)` semiconvergent necklace with its collapse
+constant exhibited (`C = -3200 D`), so the twin locates exactly where
+sign first enters the stratum; the plus-side program quantifies over
+`Delta > 0` cells the twin never inhabits. The exception-classification
+shape above is the route's answer to ghost admission: exceptions are
+named and finite, never hypothesized away.

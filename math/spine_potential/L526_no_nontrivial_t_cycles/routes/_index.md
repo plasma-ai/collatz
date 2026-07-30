@@ -10,12 +10,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T05:39:39Z
+updated: 2026-07-29T22:57:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
 
 [[spine_potential/L526_no_nontrivial_t_cycles/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/area2_shell_battery/_index|area2_shell_battery/]]: Open route: the five-step exclusion battery as the g3 uniformity
+template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
+measured hit-free on the two-defect stratum, with the posed lift onto
+the straddle residual the two-defect frontier names. The area-2
+closure itself is owned elsewhere and open-in-repair; this route
+carries the architecture, never the closure. Lead language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/_index|area3_staircase_package/]]: Open route: the area-3 stratum's partition dossier plan -- the
+magnitude-3-times-unit partition closes by the area-1 argument with
+constants bumped by log3 7, the unit-plus-magnitude-2 partition carries
+the letter-valid content with two new one-line branches, and the
+three-units partition's residual is an explicit three-scale straddle
+box; with the staircase-span law and the semiconvergent extension as
+the stratum's sharpenings. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/_index|corner_integrality_path/]]:
 Open end-to-end map: the corner-window path to the G0 kill --
@@ -26,14 +41,68 @@ remaining distance is the program-reliance leg plus a
 uniform-in-m instrument consuming Delta > 0. Lead language
 throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/loop_charge_duality/_index|loop_charge_duality/]]: Open reformulation route: no T-cycle above a threshold is equivalent
+to the existence of a value function non-increasing along T-edges and
+strictly decreasing at odd points -- no well-foundedness, no uniform
+margin -- re-opening the certificate search in the one quantifier shape
+the impossibility stratum did not close, with the truncated-Bellman
+defect census as the posed experiment. Lead language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
+perturbation of a periodic comb collapses against its circuit conductor
+to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
+the posed theorem (no such configuration is integral at any Delta > 0
+cell) would be the first uniform-in-m exclusion on a primitive word
+family, the bottom-band rung of the g3 instrument. Lead language
+throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quadratic_genus_sign_ledger/_index|quadratic_genus_sign_ledger/]]: Open route: at corner parity (K even, A odd) the conductor is
+represented as Delta = 2x^2 - y^2 with an explicit smooth square root
+of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
+congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
+odd-multiplicity sign-split prime -- the one surveyed corner instrument
+that breaks on the twin at its first line. Consumption inequality
+open. Lead language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline/]]: Open route: control the moving-target gcd quotient by forcing the
+collapsed representative to quotient zero at staircase-covered levels,
+kill the bounded exceptional t-slices by witness ladders, and close the
+finite Cond3-failing level set by exact scans -- the measured refinement
+of the s-unit ascent map's remainder legs. Lead language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|return_time_census_path/]]: Open end-to-end map: the return-time census path to the G0 kill --
+cycles are the descent-threshold equality points of the corner
+window, the window census equals the word census once descent
+word-faithfulness is proved, and the whole-window kill runs as a
+certified class-level descent/budget computation priced orders of
+magnitude under the whole-window sweep and the floor buy. Lead
+language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
+exact cycle equation through the Christoffel kernel and the
+closed defect shells (area 1 held; area 2 landed at tier 0
+pending audit) to a global moving-target gcd upper bound
+composed with a certified finite remainder. Genuinely distinct
+from corner_integrality_path: no m = 92 pinning, no corner
+window, no per-m ladder. Lead language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
+cell-emptiness at every live cell above the corner denominator, is
+equivalent to the claim above the corner frontier given held legs, with
+the bridge obligation two elementary mints (the width bound and the
+live-cell reduction); m vanishes from the quantifier and one-sided
+small-margin literature opens on the quantifier set. Lead language
+throughout.
+
 ***
 
-One map stands on this kill, open: the corner-window path, the
-formalization of the front's ranked door order as a single chain to
-the fall. The kill expects a long campaign, so the portfolio duty
-holds: genuinely distinct maps are welcome beside it -- a map through
-the new-arithmetic door directly, or through a reformulation -- and
-the gap docket of the map of record is the front's posed sub-problem
-set until a rival shortens the path. A one-map shelf is a young
-portfolio owing growth, per the map form's own law -- an invitation
-to author rivals, never a convention to imitate.
+Three end-to-end maps stand on this kill, open: the corner-window
+path (the map of record, the formalization of the front's ranked
+door order as a single chain to the fall), the S-unit ascent, and
+the return-time census. The kill expects a long campaign, so the
+portfolio duty holds: genuinely distinct maps and route studies are
+welcome beside them -- a map through the new-arithmetic door
+directly, or through a reformulation -- and the gap docket of the
+map of record is the front's posed sub-problem set until a rival
+shortens the path. The shelf grows by authored rivals, never by
+imitation of the incumbent's shape.

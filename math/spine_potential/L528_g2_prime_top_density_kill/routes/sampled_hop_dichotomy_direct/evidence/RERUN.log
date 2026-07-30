@@ -1,0 +1,26 @@
+PASS check hop_identity
+PASS check clearance_charge
+PASS check strict_plus_carry
+PASS check display_5_over_3
+PASS check dichotomy_kappa_1_over_3
+PASS check dichotomy_kappa_2_over_5
+PASS check dichotomy_kappa_1_over_2
+PASS check domain_nonempty
+PASS mutation coefficient_5_over_3_to_4_over_3_fails
+PASS mutation drop_positive_carry_fails
+COUNTS {"Q_zero": 21663, "V_0": 21663, "V_1": 28172, "V_2": 8114, "V_3": 357, "sampled_hops": 58306, "seeds": 5003}
+CHANNEL_HISTOGRAM {"bits_000_007": {"both": 3164, "gap_only": 4872, "mantissa_only": 15083, "neither": 0}, "bits_008_015": {"both": 442, "gap_only": 240, "mantissa_only": 33882, "neither": 0}, "bits_016_023": {"both": 0, "gap_only": 0, "mantissa_only": 583, "neither": 0}, "bits_024_031": {"both": 0, "gap_only": 0, "mantissa_only": 24, "neither": 0}, "bits_032_039": {"both": 0, "gap_only": 0, "mantissa_only": 16, "neither": 0}}
+MUTATION_WITNESSES [{"A": 21, "Q": 0, "V": 0, "d": 1, "d_prime": 1, "g": 2, "kind": "4/3", "m_prime": 3, "r": 4, "seed": 7}, {"A": 21, "Q": 0, "V": 0, "d": 1, "d_prime": 1, "g": 2, "kind": "4/3", "m_prime": 3, "r": 6, "seed": 9}, {"A": 21, "Q": 0, "V": 0, "d": 1, "d_prime": 1, "g": 2, "kind": "4/3", "m_prime": 3, "r": 3, "seed": 11}, {"A": 21, "Q": 0, "V": 0, "d": 1, "d_prime": 1, "g": 2, "kind": "4/3", "m_prime": 3, "r": 0, "seed": 13}, {"A": 21, "Q": 0, "V": 0, "d": 1, "d_prime": 1, "g": 2, "kind": "4/3", "m_prime": 3, "r": 5, "seed": 14}]
+PASS
+PASS check adaptive_partition
+PASS check adaptive_charge
+PASS check adaptive_mantissa
+PASS check adaptive_next_scale
+PASS check adaptive_cofactor
+PASS check local_family_hop
+PASS check local_family_kappa_half_mantissa
+PASS check local_family_depth_not_shallow
+PASS check domains_nonempty
+COUNTS {"adaptive_both_impossible_by_definition": 0, "adaptive_gap": 13919, "adaptive_mantissa": 44387, "local_models": 99, "sampled_hops": 58306}
+LOCAL_EXAMPLES [{"A_bits": 25, "d": 1, "d_prime": 8, "g": 12, "m_prime": 21, "n": 4}, {"A_bits": 37, "d": 1, "d_prime": 12, "g": 18, "m_prime": 69, "n": 6}, {"A_bits": 49, "d": 2, "d_prime": 16, "g": 24, "m_prime": 261, "n": 8}, {"A_bits": 61, "d": 1, "d_prime": 20, "g": 30, "m_prime": 1029, "n": 10}, {"A_bits": 73, "d": 1, "d_prime": 24, "g": 36, "m_prime": 4101, "n": 12}]
+PASS

@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L529.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-26T23:57:44Z
+updated: 2026-07-29T14:58:36Z
 ---
 
 # spine_potential/L529_no_divergent_orbit
@@ -34,6 +34,15 @@ and type III_1 flavored once the archimedean place is adjoined, and divergence
 is a marked null-lattice orbit escaping against the a.e. drift of an exactly
 invariant measure, with the Aaronson/Atkinson fences and the L30-grade
 quarantine carried on its face.
+
+[[spine_potential/L529_no_divergent_orbit/routes/_index|routes/]]: Routes of L529: the open cross-horn end-to-end map -- the kernel
+two-horn assembly exposes the G1 and G2' obligations, the map
+prosecutes the pd ledger on the tower horn and the DIV KS-mass
+and CARRY coset boards on the bounded-depth horn, and the same
+assembly recombines them; five held links, five gaps, and the
+DIV/CARRY-to-H2 interface named rather than assumed. Beside it,
+the three-cell partition reformulation removes the tameness
+vocabulary from the target's statement.
 
 ***
 
@@ -79,6 +88,11 @@ two-horn form]].
   [[spine_potential/L529_no_divergent_orbit/doors/two_horn_factoring/_index|two_horn_factoring]]
   -- the only known route: kill both horns and assemble this claim from the
   partition.
+- [ ]
+  [[spine_potential/L529_no_divergent_orbit/routes/cross_horn_live_board/_index|cross_horn_live_board]]
+  -- the draft cross-horn end-to-end map through the kernel-held partition:
+  five held links, five gaps, the G1 rate law its first gap; maintained on the
+  root deck until the owning fronts adopt its horn legs.
 - [ ] Dormant:
   [[spine_potential/L529_no_divergent_orbit/doors/derandomization_transfer/_index|derandomization_transfer]]
   -- the never-built a.e.-to-everywhere compiler, both kill tests unrun, build

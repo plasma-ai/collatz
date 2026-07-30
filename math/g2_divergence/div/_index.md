@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-26T12:35:40Z
+updated: 2026-07-29T21:24:28Z
 ---
 
 # g2_divergence/div
@@ -196,6 +196,23 @@ L547 (the logarithmic corset): the mid-dwell band survives a cutoff as low as c
 log2 j for every c > 2/3, so the reciprocal-sum floor needs only LOG-weighted
 entry counts -- a factor j/log2 j sharper than the linear-weighted criterion.
 Map: T / Syracuse odd points.
+
+[[g2_divergence/div/L581_supercritical_count_escape/_index|L581_supercritical_count_escape/]]: L581 (supercritical count escape): on every divergent positive
+T-orbit whose tail is cofinally W-tame, the supercritical count
+nu -- and with it the strict supercritical mass S -- escapes to
+infinity along the (W+1)-tame times. Clause (ii) of the
+windowed_minimum_bound door bar, carried by proof; divergence
+consumed exactly once, through L326(iii). The DIV-face kill
+reduces to the H2 cap (clause iii) alone. Map: T, tail-window
+coordinates.
+
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582_finite_word_convergent_completion/]]: L582 (finite-word convergent completion): every finite nonzero
+parity word has an honest positive-integer completion to a power
+of two -- the realizer is exact, (2^E - c_u)/3^O with E solving a
+primitive-root congruence -- so every finite pd/reset/tame
+transcript occurs on convergent orbits. Upgrades the door's
+19/19 realizability probe to an all-words theorem; the brick
+under the transport-depletion verdict. Map: T, shortcut clock.
 
 ***
 

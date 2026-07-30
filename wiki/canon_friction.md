@@ -91,3 +91,72 @@ iterating.** The force-commit backstop can land over a child's wind-down
 sequence so its finish never books, and a node whose docket is met burns further
 iterations as an active node. Resolution: the backstop preserves a pending
 finish, or the finish ceremony is idempotent across a swallowed commit.
+
+## Derivation without a mandated corpus sweep
+
+**Nothing in the canon requires a pre-derivation sweep for the object about to
+be derived, and the fleet keeps paying for it.** Seven recorded novelty misses —
+four caught at one node's CONVERGE in a single iteration, one at the root's own
+attack seat, one self-reported by a front's convergence pass, and the seventh
+caught inside the same iteration that produced it — each one re-derived content
+the corpus already carried, and each was findable before the spend. The cases
+fix the rule's needed scope, clause by clause:
+
+1. **Whole-ladder scope.** The re-derived object can live not in the ledger but
+   in a route's `evidence/_index.md` — the sweep covers the target claim's whole
+   ladder (routes, leads, doors, evidence indexes), never the ledger alone.
+2. **Object, not claim id.** A sweep keyed to the claim ids the pose already
+   knows misses the object filed under another id — grep for the OBJECT (the
+   quantity, its standing symbols, its standard names), not for the rows the
+   plan cites.
+3. **Formula shape, not only symbol name.** Name-level object grep cannot see a
+   coordinate change: an inequality searched as `2^g/A` was filed as
+   `1 + 1/(2x'+1) ≤ f < 1 + 1/x'`. For any inequality or identity, enumerate the
+   variable substitutions the corpus is known to use on that object and grep
+   each (on the anchor stream the standing ones: `A = 3^d m ↔ x_e+1`;
+   `B = A + 2^g − 1 ↔ 2^{d'+g}m' ↔ 2^g(x_{r'}+1)`; mantissa `m` ↔ value
+   `x_r + 1 = 2^d m`). A sweep that has not tried the value-coordinate form of
+   its object has not swept.
+4. **Both clocks.** The same mechanism can be filed on the other clock: a
+   dichotomy swept only in anchor/`(x+1)`-clock vocabulary was carried at tier 1
+   on the odd-point/Syracuse clock. Sweep the object's other-clock presentations
+   — the corpus's standing clock pairs — before claiming corpus novelty.
+5. **Object synonyms, not technique terms.** The same dynamical object wears
+   different vocabularies in different areas, and a sweep phrased in the pose's
+   own technique terms misses the other dialect entirely: a technique-term
+   ladder sweep (Fredholm/index/pairing) missed a lead holding the same object
+   under amenability vocabulary, and an attack-chain sweep for "repetition of a
+   ledger block" missed the corpus's tier-1 carrier filed as "eventually
+   periodic parity word" (the mechanism sat one area over, found only by the
+   next seat's own walk). Sweep duties phrase in object synonyms — what the
+   thing IS under each area's naming habits — never in the technique names the
+   pose happens to use.
+
+The control also exists: the same sweep, run BEFORE deriving at a finishing
+seat, found the tier-1 carrier of a bare-divergence density fact and turned a
+would-be derivation into a citation; and the in-iteration catches show the audit
+chain working where the rule failed. Resolution: the attack canon absorbs a
+pre-derivation sweep duty with the four clauses above, and cite instead of
+derive on a hit.
+
+## Canon cadence overtaken by a sponsor ruling
+
+**The scout canon still paces scouts the ruling has unpaced.** The scout pages
+under `nodes/` carry a ~30-minute sleep cadence and hour-scale step sizing,
+while the ruling in force runs every scout unpaced — no sleep, step-timeouts at
+the ~2h manager-rank ceiling — with the terms carried by seed text and live
+config edits instead of canon. Two costs: every future scout seed must override
+its own canon by copied clause, and scout tranche economics read differently per
+page and per ruling (an unpaced scout burns wall-clock faster, so per-iteration
+pricing understates per-day burn). Resolution: the scout canon absorbs the
+unpaced terms; staged for the between-campaigns pass.
+
+## Attribution the harness cannot attest
+
+**Step rows carry no served-model column, so seat-pin audits ride session
+rollout files.** The audit law requires record model stamps to match deployed
+step pins, but `fractal node activity` records no served model per step; two
+seats independently fell back to reading codex session rollouts to attribute an
+attack's served model, and a model-drop event is visible only when the harness
+happens to emit one. Resolution: the harness stamps the served model into each
+step row's metadata at step end, making pin audits mechanical.

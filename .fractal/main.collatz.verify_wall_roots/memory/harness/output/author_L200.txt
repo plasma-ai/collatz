@@ -1,0 +1,8 @@
+  [ok] word pinning at B = 8, exhaustive: class mod 2^B pins exactly the first B letters; the two lifts mod 2^(B+1) diverge at position B
+  [ok] bijection instance (k, d) = (8, 5): all 2^13 classes yield distinct (word, endpoint mod 2^5) pairs
+  [ok] c = 2 schedule: k0 = floor(2 log2 x) = 2n - 2 > n - 1 at the scale-n block base, n = 8..64 — the window is longer than the start's entire bit budget
+  [ok] exhibit: members r + i*2^30 (i in {1, 3, 5}, r = 2^30 + 12345) have windows k0 in [62, 65] > 30 and agree on the 30 pinned letters
+  [ok] exhibit: the words agree at positions 0..30 (30 pinned plus one coincidental step) and first diverge at position 31 exactly (>= 30 is all the theory needs)
+  [ok] random-class probe mod 2^40 (seeded): 5 classes x 4 random lifts, all 40 pinned letters agree
+ALL CHECKS PASS (6 checks)
+EXIT_CODE=0

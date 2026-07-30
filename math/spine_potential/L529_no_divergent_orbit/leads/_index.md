@@ -11,21 +11,79 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:12:28Z
+updated: 2026-07-29T20:30:01Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
 
-[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]:
-Open lead: the forward-dynamics frame for divergence -- on Z_2 both twins are
-measure-preserving exact endomorphisms, type II_1 (the 3 is 2-adically
-invisible); adjoining the archimedean place makes it type III_1 flavored; the
-exact skew product over the shortcut map preserves Haar x e^{-t}dt because E[a]
-= 1 (Kesten kappa = 1). Divergence is a marked-lattice orbit escaping against
-the a.e. drift; the frame carries the Aaronson/Atkinson fences and the
-L30-grade quarantine.
+[[spine_potential/L529_no_divergent_orbit/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel/]]: Dead lead: the Tarski-alternative bridge from paradoxical
+decompositions to no-divergence is severed unconditionally --
+T-invariant finitely-additive probability means on the positive
+integers vanishing on finite sets exist in every world
+(Markov-Kakutani, with a constructive backward lift along
+stopping levels), so the forbidden object is always present and
+the channel carries no divergence information; the only mean-form
+equivalent is basin-anchored and oracle-circular.
+
+[[spine_potential/L529_no_divergent_orbit/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q
+preserves denominators, and the denominator-q fiber is exactly the
+3n+q family — the covariance family is one map's fibration. L529-Q
+(no rational divergence) is the covariance-saturated target; the
+bounded-storage coasting creature is realized as a genuine cycle in
+fiber q = 5077565, forcing cell-(a) legs to consume the
+conductor/height datum. Carries an open cross-front consult.
+
+[[spine_potential/L529_no_divergent_orbit/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Dead lead: the measure frame for divergence. The skew product
+over the shortcut map preserves Haar x e^{-t}dt exactly
+(kappa = 1) and is totally dissipative, but it is a
+re-coordinatization of the drift identity: everything its
+marked-lattice bridge can say is carried by L31/L44/L63/L189 in
+sharper form, its type-III_1 reading belongs to the separate
+inverse-branch relation, and its rate probe is closed blind.
+Reopens only for an instrument that does not factor through the
+measure algebra.
+
+[[spine_potential/L529_no_divergent_orbit/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
+L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
+decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
+L529 yields a provably-total excursion bound. Axiom-level proofs of
+any L529-eff(f) are impossible by the ghost family; any bound's
+proof must consume carry data. The converse bridge is
+conjecture-shaped; a shelf lead, never a funding target.
+
+[[spine_potential/L529_no_divergent_orbit/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
+iff V = max(id, V o T) has a pointwise-finite solution (minimal
+solution = orbit sup); bridge = the divergence dichotomy plus a
+short lemma. Successor of the max-plus Martin organizer material,
+with the circularity obstruction stated: the stop kernel's Green
+entry is the orbit supremum itself, so Martin leverage needs a
+depth-weighted kernel and a non-circular comparison, both open.
+
+[[spine_potential/L529_no_divergent_orbit/leads/mersenne_shadow_d2/_index|mersenne_shadow_d2/]]: Open lead on the bounded-depth cell at its first open depth: a
+depth-2 divergent orbit exactly shadows the negative
+Catalan-degenerate cycle -5 at climbing density >= 0.7095 forever
+-- exact dictionary (r climbing blocks iff x = -5 mod 2^(3r+1)),
+self-liquidating exit law, top-boundary cap. Open question: the
+shadow-scale bridge; a periodic enemy shows density alone does
+not force growing shadow scales.
+
+[[spine_potential/L529_no_divergent_orbit/leads/one_gate_three_cell/_index|one_gate_three_cell/]]: Open lead: a candidate second end-to-end chain -- one
+divergence-conditioned windowed coset floor at power-of-three
+conductors paying the tower cell via the financing leg and the
+deep cell via the index-3 weld, the bounded-depth cell bare, with
+FLOOR and the analytic tail off the path. Held below the map bar:
+the gate is not yet a proposition, and the arithmetic opening is
+an indexing identity of held rows.
+
+[[spine_potential/L529_no_divergent_orbit/leads/record_jump_termination/_index|record_jump_termination/]]: Open reformulation lead, equivalent direction: no divergent orbit
+iff the record-jump map terminates from every start (cycles
+invisible) iff finitely many well-founded relations cover all
+composed record pairs -- the disjunctive transition-invariant
+form, one piece held free (depth descent), plus the tag-system
+sharpening: the divergence fragment is space-boundedness where
+the full conjecture is termination.
 
 ***
 

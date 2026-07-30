@@ -1,0 +1,85 @@
+---
+name: g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape
+desc: |
+  Open route (lead): the band form of the count escape — on every
+  divergent tail with T_W infinite, the increment set T_{W+1}\T_W is
+  infinite and along it, in FULL LIMIT, nu(N) >= |J ∩ [0,N)| → ∞ and
+  S(N) > nu(N)/3, at the same single value consumption (L326(iii)
+  once). One case, no case analysis; the width increment's role is
+  the unjumpable one-halving landing band. Posed sub-problem: one
+  independent fresh-context refutation pass, then the mint.
+tags: []
+sources: []
+status: open
+created: 2026-07-29T20:12:00Z
+updated: 2026-07-29T20:30:01Z
+---
+
+# g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape
+
+[[g2_divergence/div/L581_supercritical_count_escape/routes/_index|..]]
+
+[[g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape/evidence/_index|evidence/]]: Exhaustive exact-word harness for the band form (probe.py over all
+length-14 parity words; both load-bearing mutation controls fire),
+the four-step derivation (proof_audit.md), and the adversarial
+re-derivation (adversarial_audit.md); runner RERUN.sh, RERUN.log
+ends PASS.
+
+***
+
+**Status: open (lead; tier-0 — a candidate strengthening, not a result of
+record; needs an independent fresh-context whole-statement pass before any
+consumer treats it above tier 0).**
+
+**Statement (candidate).** With the tail-window frame of
+[[g2_divergence/div/L581_supercritical_count_escape/_index|L581]] (A(N), T_W, nu, S; tier read live): on every positive shortcut-T
+orbit tail that is not eventually periodic and has T_W infinite, the
+increment set `T_{W+1} \ T_W` is infinite, and along it — in full limit,
+not limsup —
+
+```
+nu(N) >= |J ∩ [0, N)| → ∞ ,     S(N) > nu(N)/3 ,
+J = { odd j : A(j) <= 2^W } (infinite by the word-only counting lemma).
+```
+
+**Mechanism.** L326(iii) (tier read live) forces `limsup A = ∞` through the
+L325(c) bridge already inside L581's proof; cofinal W-tameness supplies
+returns below `2^W`; every downward high-to-low passage lands in the band
+`(2^W, 2^{W+1}]` because an even step moves `log2 A` by exactly −1 — a
+factor-two band cannot be jumped; and at a band time every J-point in the
+past is strictly supercritical with term > 1/3. No convergence-case
+analysis of the tame multipliers is needed — the case split of L581's
+proof collapses to one case at the same value consumption.
+
+**What its landing buys.** (i) The sharper escape row: full-limit on the
+increment band with the multiplier pinned two-sidedly — the degenerate
+corner `A(N) → 0` cannot occur there, so cap obligations may be read on
+the band alone. (ii) The honest re-price it forces: with the band form
+held, the H2-side cap obligation (the SC_HIRC shape) is equivalent to the
+DIV-face kill itself — S escapes on every qualifying germ with the H2
+input idle, so no true cap statement about face inhabitants exists short
+of emptiness; consumers should price clause-(iii) attacks as the face,
+never as a partial step. (iii) The residual in these coordinates: no
+divergent orbit carries both the forced band renewal (values, depths, and
+mantissas poly/log-capped at band times) and the bounded-clearance pd cone
+— an incompatibility to be found at integer realizability.
+
+**Posed sub-problem.** Independent fresh-context refutation pass on the
+four-step derivation (`evidence/proof_audit.md`, re-derived adversarially
+in `evidence/adversarial_audit.md` — no gap found by either pass; both are
+author-side), then mint as a claim beside L581 with the two probe legs as
+evidence.
+
+**Evidence (exact integers; runner `evidence/RERUN.sh`).** Exhaustive over
+all length-14 parity words: zero failures of the subset, nu-bound,
+strict-S, and factor-two-crossing checks. Both load-bearing controls fire:
+a half-bit band is jumpable (witness `A: 3/2 ↦ 3/4`); the periodic word
+`(10)^∞` has T_0 cofinite but only two band times — the
+divergent/distinct-value input cannot be dropped.
+
+**Lens.** Completion pair at the band (R-growth meets 2-adic shallowness
+where the multiplier is pinned); transfer frame: A(N), T_W per L581; the
++1 enters through S as the strict sub-sum of the carry channel (L146 P3 in
+tail coordinates). Ghost: consumes L326(iii)'s integer factorization — A,
+nu, S are undefined on the ghost ray. Twin: the CT cell empties (funding
+product below 1); out of scope by construction, as on L581's card.

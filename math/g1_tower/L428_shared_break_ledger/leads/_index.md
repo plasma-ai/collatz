@@ -12,12 +12,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-28T11:05:05Z
+updated: 2026-07-30T00:33:35Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
 
 [[g1_tower/L428_shared_break_ledger/_index|..]]
+
+[[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|cofactor_divides_carry/]]: The cofactor divides the carry: gcd(m, m') | 2^g − 1 at every
+anchor hop — one substitution from THEOREM U, with the general
+window form gcd | c' inside L381's proof (cite, never re-mint).
+Freezing a mantissa m costs gap g >= log2(m+1); gap-1 hops have
+coprime mantissas; a constant mantissa at gap 1 is the trivial
+cycle. The priced replacement for the false anchor-stream reading
+of L378's zero law.
 
 [[g1_tower/L428_shared_break_ledger/leads/cross_break_rate_mint/_index|cross_break_rate_mint/]]:
 Open lead: L527's two needs — the break-ledger rate law pricing
@@ -29,6 +37,23 @@ mu-recursion and master identity, a defect flow with no break
 condition, supplying the transport L379 records the tight-hop
 recursion lacks).
 
+[[g1_tower/L428_shared_break_ledger/leads/least_representative_floors/_index|least_representative_floors/]]: Finite-window freeness and the least-residue floors: no
+finite-modulus k-hop anchor window is obstructed at any k (the
+complete obstruction list is three k = 1 laws), so any demand-rate
+instrument must consume magnitude (integrality) or the pd future;
+per hop the mantissas are bounded below by least coset
+representatives (R2/R3), with m' = R3 whenever m' < 3^d. The
+demand rate law is a growth law for least representatives — the
+windowed coset-minimum bound L568 names as missing. Serves g1.
+
+[[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|one_injection_two_dresses/]]: Two exact window-bank identities, verified on 3,004,416 windows
+each: odd bank P = (x_k/x_e)·2^(k−e)/3^O, even bank
+Q = ((x_k+1)/(x_e+1))·2^(k−e)/3^O, and W-tameness holds iff the
+even bank clears Q_k ≥ (x_k+1)/(2^W (x_0+1)) — tameness IS a bank
+floor. The claimed common injection behind the H1 upper law and H2
+excursion law remains an unstated proof obligation; this entry
+holds the two verified dresses and names the missing theorem.
+
 [[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns/]]:
 Open lead: the chain — five links make one windowed repulsion
 increment at power-of-three conductors pay both horns of L529 plus
@@ -38,6 +63,14 @@ by 3^{n-1}; stride-3 AP = the index-3 descent L567 names missing);
 L564's census generates certified windowed floors; the sibling
 leads convert them and mint the rate law; L351's twin-flow
 recursion welds the ledger across breaks.
+
+[[g1_tower/L428_shared_break_ledger/leads/prepaid_agreement_ledger/_index|prepaid_agreement_ledger/]]: Hop-window center law, exact through eight-hop windows: a word acts
+as m ↦ (3^D m + C)/2^A with center m* = C/(2^A − 3^D); every
+supercritical window has C > 0, hence m* < 0; contraction
+v2(f(m) − m*) = v2(m − m*) − A. The (2,1) flagship is an exact
+sign-mortality exhibit (center −1 uninhabitable; twin center +1
+inhabited). No word-uniform O(1) prepayment: the constant grows
+40 → 58 from four- to eight-hop windows.
 
 [[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
 Open lead: the named missing object — the divergent-side
@@ -50,6 +83,24 @@ rate law, minted here from L521's [d2] price and L380's ND
 rate/atlas, discharges all four and pays L527's break_ledger_rate
 door.
 
+[[g1_tower/L428_shared_break_ledger/leads/record_margin_separation/_index|record_margin_separation/]]: The record margin is not free: a schedule obeying every structural
+law of a shortcut-T depth sequence has anchor depths tending to
+infinity yet fails H1, so this claim's headline equivalence cannot
+be read off THEOREM U plus the pd-record pullback -- and a twin
+schedule fails the FORWARD direction under the all-anchors
+reading. The exact repair: the anchor-stream condition equivalent
+to H1 is the clearance tending to infinity along pd anchors, not
+the depths.
+
+[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-bought: the demand rate law
+is unreachable from schedule-level data. A witness schedule
+satisfies every schedule-expressible constraint of the held price
+rows while realizing the tower horn; financing words are dense;
+every finite growing-spike staircase is genuinely realized and
+completes to a CONVERGENT orbit. The remaining content is the
+(d, m) coupling, input site isolated; carries the executable kill
+test.
+
 [[g1_tower/L428_shared_break_ledger/leads/two_completion_pin/_index|two_completion_pin/]]:
 Open lead: the two-completion pin L428's prose promises exists
 unnamed — L561's clause (e) identity 2^e M_n(k) = 1 + 3^n t,
@@ -59,6 +110,14 @@ minima at power-of-three conductors (L548 F1, L557 (b)) and
 demanded target. One proper-segment floor mod 3^n transports into
 a self-tuning rate constraint, paying the demand_rate_law door and
 the kernel-pointwise program at once.
+
+[[g1_tower/L428_shared_break_ledger/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Dead lead, killed constructively: no uniform bound on consecutive
+flat record decrements holds -- an exact seed realizes three zero
+decrements at its first pd anchors, and a schedule construction
+completed by a power-of-two tail realizes arbitrarily long flat
+anchor runs on convergent orbits. The surviving quarry is a
+state-dependent decrement law reading (d, m), never the schedule
+alone.
 
 ***
 
