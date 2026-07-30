@@ -99,6 +99,34 @@ front/PLAN ~$10) now FITS under the fan-out ceiling with ~$5 headroom —
 the next PLAN may price a fan-out again; keep the REVIEW floor reserved
 first and EXPERIMENT stood down on fan-out iterations.
 
+## The loop-cap ruling (binding on every fan-out PLAN)
+
+Measured on a width-5 fan-out iteration: the LOOP's $110/iter config
+cap is the binding ceiling for seat allowances — the parent's radioed
+~$130 fan-out ceiling (8EDCA34E) never reached the loop config, so
+after front (~$11.5) + SURVEY (~$92.6 on-seat, agent burn bills to the
+SURVEY seat) + EXPERIMENT stand-down (~$0.6), REVIEW's seat was granted
+$1.69 and could not grade; grading fell to COMMIT (whose seat draws on
+the remaining tranche, not the iteration ceiling — a fail-safe, never a
+plan line). Rules derived: (1) a fan-out iteration is affordable under
+the CURRENT config only by planning REVIEW's grading INTO the COMMIT
+seat explicitly (the discharged precedent, now twice) — fragile, or
+(2) the parent/operator raises max-cost-per-iteration to match the
+approved ~$130 (radioed as a MANAGE ask with this evidence), or (3)
+SURVEY lands <= $85 all-in — not achievable at width 5 with deep
+agents (~$13.6/agent stable) plus seat-holding polls. Until the config
+moves, default the next iterations to the probe shape and fan out only
+with the grading-at-COMMIT plan written down at PLAN time.
+
+## Fan-out brief fence (added after the 03 stub)
+
+A survey agent that parks its computation in background monitors and
+returns "waiting" leaves a stub report — monitors die with the agent
+(report 03's §5 <<NUMERIC>>). Every future brief carries: "complete
+every computation and write every numeric section BEFORE returning;
+never arm background monitors or defer sections to a notification —
+anything not in the report file at return time does not exist."
+
 ## Probe-pass operational lessons
 
 - The detached pass RESETS tmp/experiment/: prior probe dirs are

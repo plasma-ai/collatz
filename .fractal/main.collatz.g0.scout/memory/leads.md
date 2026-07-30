@@ -73,7 +73,14 @@ licenses re-entry when only a version died. consumed = parent action seen.
   proof + green evidence, merged to the mainline) — the r1 plank of the
   full_window program bar is discharged corpus-side; the front's next
   plank is r2 (validated port on a 2^30 sub-band), named live hunting
-  ground by directive D580DD75 item 4.
+  ground by directive D580DD75 item 4. MARK (merged state): L588 gained
+  clause (iv) — on j <= 122 the frame is deleted outright for every
+  corner-window x, method ceiling exactly at (j,c) = (123,195) (past it
+  needs residue-class information); the route's gap-r1 prose is restated
+  in framed-theorem form and the r1 leaf is retired completed. The
+  repaired L573/L574/L575 are now PROVED rows (statement repairs landed)
+  — citation caution on this row is discharged: cite the repaired rows
+  directly.
 - **quadratic_genus_sign_ledger** (02 §6, §3a-b). Idea: at corner parity
   (K even, A odd) Delta = 2x^2 - y^2 with explicit smooth sqrt(2) mod
   Delta; Z[sqrt2]/(beta) makes Delta | rho one ideal congruence; Delta == 7
@@ -318,6 +325,11 @@ Worth a node:
   display (exact on 8010 configs), never the archived garbled one;
   block_identity_mint folded in as the foundation section with the
   Steiner false-mint guard; probe = K<=60 scan with per-step kill table.
+  MARK (consumed): the parent FUNDED the route — a `one_defect_uck_rung`
+  probe cell is at sea as the Delta-consumption side's first uniform-in-m
+  probe (named in corner_integrality_path beside the door's
+  wms_depth_collapse cell). Cell-occupied ground: the scout surveys
+  around the battery, never duplicates the cell's in-cell work.
 - **uck_interface** (02 §5+§6; CONV-1 with 01 §3.3 — independent convergence).
   Reformulation, direction EQUIVALENT: UCK(43) ⟺ L526-above-corner given held
   legs (L1/L2 t2; realization in L372 t1; Hercher prefix t1 conditional).
@@ -453,6 +465,9 @@ Worth a note:
   (wall plank + anticorrelation ancestor + corridor substrate); L201 =
   W-hunt design law (margins O(1/x)); L202 kill-map template; L246/L301
   REFUTED AS STATED — cite L559/L558 only. Consumer: parent door decision.
+  MARK (merged state): L195 and L200 statements are REPAIRED on the
+  mainline (L200 now vacuous-for-guaranteed-population-class-verification;
+  sporadic families explicitly unexcluded) — cite the repaired forms.
 - **residue_design_flip** (03 N1 + 04 §2.7(5), CONV-2): any (M92) object
   reads above bit 73 / consumes non-residue input. Door-owner material —
   radioed, never scout-filed.
@@ -621,7 +636,16 @@ Worth a node:
   units) per the probe repair, and three-units ground is covered at
   Cond_3 levels with W_mS the open identity where Cond_r fails —
   reconcile the entry's residual-box framing against the cover before
-  any new depth.
+  any new depth. MARK (merged state): the parent rewrote the route
+  whole — the magnitude-3 partition is RETIRED as a cycle obligation
+  (L587's row, letter-invalid, cycle-vacuous; its dossier buys formal
+  ground only), the mixed 2+1 partition's exact obligation is the
+  door's bar item 6 (Lemma M21: two families (M+)/(M-) at 22 cyclic
+  sites; L576's size table does NOT cover the coefficient 13), and the
+  three-units partition reduces exactly on the door
+  (U_3 <== Cond_3 OR UC_mS OR B_3). This row's remaining scout value is
+  the mixed-rung normalization question (bar item 6) — the P3 dossier
+  plan is moot as a cycle obligation.
 - **quotient_t_slice_pipeline** (03 — map links 7-8). Agent-measured: the
   staircase forces the collapsed representative quotient t' = 0 on 100%
   of area-2 configs (j=5..8) and area-3 j=7; exceptional slices
@@ -766,6 +790,16 @@ above; PSE/f2t are HELD by the same directive.
   crew). The verify_corner_rows steward is DISCHARGED ($75.82; its
   four-row report delivered the refutations above) — tier motion on
   those rows now comes through repairs and the audit pool; re-read live.
+  MARK (merged state): the L573/L574/L575 repairs are LANDED — all three
+  rows read PROVED (tier 0) with the repaired statements (L574: outer
+  box + exact liveness predicate 9654/741, exact necessity s_2 >= 139;
+  L575: valuation translation under v_2(n+1) < A, caps s_1 <= 74 /
+  s_2 <= 114 when s_1 <= 26 / s_2 <= 190 / h <= 138). Newly parent-filed
+  oriented state on the same ground: the area_r_usable_depth_collapse
+  door (two probe cells + pooled verify steward at sea), L618 (audit
+  open), L586 + the d1_d3 door's new lead/route pair, L588 clause (iv),
+  and the approach_vetting minting ruling (iii) (statement-strength
+  audit) that binds every "requires"-shaped sentence this scout files.
 - Shelf defect flagged (parent's pen, radio note): the L526 routes
   shelf's trailing prose still reads "One map stands on this kill" while
   three reconciled maps stand on it. MARK (consumed): FIXED by the
@@ -952,7 +986,14 @@ Worth a node:
   clause confirmed everywhere reachable — the pose died on size, not
   gcd; L618 carries the identity package (parent-side, not yet merged
   here). The adaptive-depth ground continues in the adaptive-depth
-  probe batch rows below.
+  probe batch rows below. MARK (merged state): L618 is now MERGED
+  (g0_cycles, tier 0, audit open — the identity package, gcd law =
+  cross-conductor coprimality, no Archimedean bound claimed) and the
+  `area_r_usable_depth_collapse` door is committed with this row's
+  87-pair chart cited at bar item 5 and the adaptive-depth selector
+  lemma as pose docket item 2; the door declares the whole open content
+  ARCHIMEDEAN and its cell A charge is the j = 8 frame rule (rule-first,
+  amended prior). Consumption of this row is COMPLETE.
 - **x2_endpoint_dpp_extension** (P2; deepens the standing
   x2_endpoint_uniformity row — additive, that row stands; audit-adjacent
   ground = directive item 2; offer on the parent's pen, radio
@@ -1091,7 +1132,12 @@ wms/x2 precedent):
   positivity + Delta > 0 cell selection); the falsifier consumes
   divisibility structure jointly with the ladder — L5/L118-compliant,
   and as a negative result on selector design it walls nothing.
-  Consumption: radio this iteration (COMMIT).
+  Consumption: radio this iteration (COMMIT). MARK (merged state): the
+  radio was posted AFTER the parent's last scout merge (its PREPARE took
+  the prior commit), so the offer is by-radio only — UNCONSUMED at this
+  merge; the door's pose docket item 2 still carries the pre-falsifier
+  "cheap and general" language. Watch the parent's next close; re-radio
+  only if its REVIEW visibly prices cell A work on the stale pose.
 - **simultaneous_selector_pinch** (probe of record on the wms row's
   size legs; independent convergence with the parent's own "the pose
   died on size, not gcd" — 8EDCA34E). SURVIVED-PROBE. Decisive rows
@@ -1114,7 +1160,9 @@ wms/x2 precedent):
   gcd-and-normalizer-size, with m = 8 at j = 11 as its first falsifier
   fixture. Lens: as the plan's statement; the selector consumes closure
   divisibility jointly with the size window (L118-compliant by
-  construction). Consumption: radio this iteration (COMMIT).
+  construction). Consumption: radio this iteration (COMMIT). MARK
+  (merged state): same timing as the falsifier row — by-radio only,
+  UNCONSUMED at this merge; watch the parent's next close.
 - **x2_endpoint_margin_correction** (deepens AND CORRECTS the standing
   x2_endpoint_uniformity / x2_endpoint_dpp_extension rows — additive,
   those rows stand; the offer is BOOKED parent-side for 2.6+ per
@@ -1139,7 +1187,10 @@ wms/x2 precedent):
   factor 14. Lens: unchanged from the standing rows. Consumption: radio
   this iteration at raised priority (COMMIT) — the booked offer's
   support language needs this correction before the verify pool prices
-  it.
+  it. MARK (merged state): same timing as the falsifier row — by-radio
+  only, UNCONSUMED at this merge; the x2 offer remains BOOKED
+  parent-side with no verify-pool pricing visible yet. Watch the
+  parent's next close.
 
 Route-strengthening verdicts (rows cite the standing worth-a-node rows;
 routes stay worth-a-node):
@@ -1216,3 +1267,474 @@ in-batch (per-row FILED marks). Radio 8EDCA34E consumed at this seat:
 wms offer CONSUMED (door bar item 5 + docket item 2, L618 parent-side),
 x2 offer BOOKED for 2.6+, fan-out ceiling raised to ~$130 — MARK
 addenda on the standing rows.
+
+## Rows — Archimedean collapse fan-out batch (provenance: tmp/survey/
+## 0[1-5]_*.md + LEADS.md weave, run wf_2bf45af6-8a7, 5/5 agents, 0
+## errors, ~48 min; reports live until the next launch reset with
+## decisive numbers restated whole below; graded at COMMIT under
+## REVIEW's rules after the REVIEW seat was starved at $1.69 by the
+## loop's $110/iter cap — see operations page and post-mortem; every
+## number below was read from the report files on disk at this seat;
+## agents' in-flight scripts lived in session /tmp and are NOT durable
+## provenance. Pin record: 5/5 meta rows requested opus/max; served
+## rows uniformly claude-fable-5 — the standing verified
+## requested-vs-served harness behavior (upgrade, not the guarded
+## downgrade), graded on that recorded basis as in prior batches.
+## EXPERIMENT stood down per the priced plan (no probe line; nothing
+## in tmp/experiment/ was touched). Lens statements per the plan
+## (plans/2026-07-30T04:21:15.574Z-26.3-archimedean_collapse_fanout.md).
+
+THE BATCH HEADLINE (reconciliation run at this seat, the weave's posed
+first order): FOUR independent agents (01 §1.3, 02 §1.3, 03 §1, 04 §1)
+derived mutually consistent exact size laws for the normalized depth-m
+cofactor K_{r,j} — the area_r door's first obituary names exactly this
+("any proved Archimedean bound on the normalized cofactor") as its
+reopen condition. Cross-checks agree where they overlap: 02's
+log-form alpha(q_j − q_{r+1}) + log2 N equals 03's
+(p_j − p_{r+1}) + log2(q_j/q_{r+1}) to O(1); 01/03 both reproduce the
+door's (14,11) instance exactly (excess 125,771 bits; bits(K_{11,14}) =
+16,609,676 = the L618 card figure); 02 and 04 derived the SAME
+valuation law v_3(K_{r,j}) = q_r·[m even], v_2 = 0 by two different
+arguments (ultrametric induction / matchings minimum), 04 verifying
+91/91 pairs r < j <= 13; 02 and 03 independently found the SAME
+soundness/completeness split (gcd is never needed for soundness of a
+certificate — only for frame completeness). ONE material divergence,
+decision-grade, named on the size-law row: the normalization
+convention (whether the unit prefactor 2^{b_r} may be stripped mod D_j,
+or only lattice trades are admitted) decides which depth-anchoring law
+governs — the offers below carry both forms with the question posed.
+
+Worth a node (offers on the parent's pen — door-resident or
+verify-pool ground; radio consumption per the wms/x2 precedent; the
+one scout-filable row is marked FILING DEBT):
+
+- **wms_size_law_lemma** (01 §1.3 + 02 §1.2-1.3 Lemma A + 03 §1 LAW /
+  Lead B + 04 §1-2 — four-way independent convergence; the door
+  obituary's stated reopen condition, met at candidate level). The
+  laws, restated whole: (a) two-sided growth — 3^(q_j−q_{r+1})·2^(−c)
+  <= K_{r,j} <= N_{r,j}·2^c·3^(q_j−q_{r+1}) with N_{r,j} the classical
+  continuant of (a_{r+2}..a_j), N_{r,j} <= q_j/q_{r+1}, c <= 4 pinned
+  by an absolutely summable series (02's form; 02 reports the c = 4
+  sandwich exact at every computed pair, j in {6,8,10,11,12,13,15});
+  equivalently log2 K_{r,j} = (p_j − p_{r+1}) + log2(q_j/q_{r+1}) ±
+  (1 + 7/(q_{r+1} ln 2)) (03's rescaled form, kappa = K·2^(p_{r+1}−p_j)
+  obeying the CLASSICAL continuant recurrence with perturbed digits
+  a*_n, perturbation multiplicatively 2^(±sigma), sigma <= 7/q_{r+1};
+  03 reports worst deviation 0.999 bits over all 135 pairs j <= 16 —
+  CAVEAT: 03's numeric section is a <<NUMERIC>> stub, its check is
+  derivation-reported only). (b) valuation law — v_2(K_{r,j}) = 0,
+  v_3(K_{r,j}) = q_r·[m even] (02 §1.2 ultrametric + 04 §2 matchings,
+  04 verified 91/91; L618(iv) is the odd-m instance). (c) excess
+  ledger — bits(2^{b_r}K_{r,j}) − bits|D_j| ≈ p_r + log2 q_j −
+  log2 q_{r+1} + log2 q_{j+1} + O(3) (03's M-formula; 01/04 tables
+  agree; (14,11) = 125,771 exact both). (d) the m = 8 at j = 11
+  falsifier and the (14,11) wall are fixtures of the law, not
+  anomalies. THE DIVERGENCE (posed to the parent): 02's T-form strips
+  2^{b_r} as a unit mod D_j, making the size-passing depth set an
+  UPPER interval in r (anchor selectors at shallow m — the falsified
+  fixed-window family aimed at the wrong end); 03's frame admits only
+  per-term lattice trades and proves the F-cap (trades can never
+  extract more than F <= b_r = p_{r+1}+p_r−2), under which the optimum
+  is 01's two-column ledger (excess and trade room BOTH grow with r).
+  Which law governs is exactly the door's normalization convention —
+  a one-line ruling the door owner must make before consuming either
+  anchoring. Posed sub-problem (the offer): file the LAW as an L618
+  addendum lemma (one-page derivation, Dirichlet-side only — needs no
+  EIM), with the independent numeric re-derivation as its evidence leg
+  (03's stub makes this the first probe). Buys: UC_mS clause 2
+  ("every coefficient under a proved bound") converts from open to
+  mechanical; clause 3 exposed as the only genuine content. Lens: the
+  Archimedean leg of the plan's completion pair — a size statement
+  about a held identity's cofactor; consumes finite places only via
+  the strippable unit and the exact 3-valuation. Twin: excludes
+  nothing alone (sign-blind by design); acquires force only inside the
+  frame where rho positivity + Delta > 0 selection enter; twin's
+  (7,11) is off-ladder. Fences: L5/L118 answered at assembly (jointly
+  with closure); the obituary is REOPENED at its stated condition, not
+  violated. refine: independent exact re-derivation of the 135-pair
+  table (03's absent numerics) before any consumption.
+- **pincer_selector_theorem_c** (02 §1.5-1.6 + Lead 2; independent
+  convergence with 03 §2's soundness/completeness split). The pivot,
+  restated whole: exclusion needs only the implication direction
+  D_j | rho(w') ==> D_j | C_r (unconditional, every r) — gcd enters
+  only for completeness. At a resonant depth (g_r = gcd(D_r, D_j) >
+  1), undecided configurations satisfy (D_j/g_r) | rho and die at
+  depth r+1 inside a g_r-shrunk window; both-certificates-zero means
+  D_j | rho literally (a detected hit, not a miss), via
+  gcd(g_r, g_{r+1}) | gcd(D_r, D_{r+1}) = 1 (consecutive conductors
+  coprime, L337(N6)). The g_r-margin (g_r < 3^{q_r}) is paid by ladder
+  superadditivity q_{r+2} >= q_{r+1} + q_r — ONE threshold, not two.
+  Theorem C posed at statement strength on a frame interface
+  F(j, s, Lambda) (|C'| <= Lambda·K_{s,j} — WEAKER than UC_mS's
+  every-coefficient clause; exact-threshold check run by the agent):
+  selector window nonempty uniformly for all j >= 12 by consuming
+  L328 twice (verified as 10th-power integer comparisons at j =
+  12..17, headroom log2 Lambda ~ 10^4), exactly at j in {8, 10, 11}
+  (the (11, r=4, g=23) pincer fixture passes 4·23·K_{5,11} < |D_11|
+  exact), honestly EMPTY at the j = 4, 5 base. Closes the door's pose
+  docket item 2 with no covering bound. Proof obligations owned:
+  Lemma A constants (door/probe), F(j,s,Lambda) quantified (probe
+  cell A's j = 8 rule first), N6 citation at warranted tier, L328 at
+  stated strength. Lens: the completion pair verbatim — Archimedean
+  window consumed jointly with the exact divisibility and the g_r
+  arithmetic. Twin: the pincer DETECTS a hit rather than excluding
+  it, and every load-bearing object (ladder, N6, L328, s_j) is
+  undefined at the twin's non-convergent (7,11) — a variant claimed
+  at arbitrary cells would be false exactly there and is not posed.
+  Fences: L5/L118/L167 answered in-row; moving-quotient obituary
+  respected (trichotomy replaces the bound); universal-gcd obituary
+  respected (no gcd claim — (11,7) is a worked example). Consumption:
+  radio this iteration (COMMIT).
+- **red_reduction_corridor_covering** (03 §0-4 + Lead A RED; report
+  completed-PARTIAL — §5 numerics a stub, all laws
+  derivation-reported; refine field below). Restated whole: (a) the
+  F-cap — the depth-free frame's trades extract exactly the common
+  mass F = m2 + alpha·m3, and F <= b_r for every configuration (the
+  base term's own exponent mass is the ceiling of the door's whole
+  current frame). (b) The certificate identity — certify iff
+  Deficit(config, r) < BUDGET(r,j), with BUDGET = p_{r+1} −
+  log2(q_j/q_{r+1}) − deficit_j − O(1) pure convergent data, and
+  Deficit an explicit piecewise-linear function of seam Ostrowski
+  coordinates (E_S, S) — a two-branch HIGH/UP depth tiling that
+  reproduces the door's recorded phenomenology (797/797 and 120/120
+  horizons generously covered; residuals exactly at base levels
+  j = 4,5,6 where BUDGET is single-digit or negative). (c) The EIM
+  questions answered: deficit_j = p_j − bits|D_j| = log2 q_{j+1} +
+  O(1) is the ONE place an EIM enters (as deficit_j < 13.3·log2 q_j +
+  10.1, L328 consumed once); exponent 14.3 wildly suffices (r_min
+  moves only 4 -> 6-7 under the worst EIM-allowed q_{j+1}); ANY
+  effective exponent works; no published improvement helps — the
+  dominant margin term p_r + log2 q_j − log2 q_{r+1} is EIM-INERT.
+  Decision line for the door, verbatim: the open content is NOT
+  Diophantine strength but the finite corridor covering lemma — "the
+  door should stop shopping for measures." (d) Base dominance: in the
+  base-dominant frame |C'| = 2^(s_0−F)(1+eps), |eps| <= 4n/q_j — the
+  nonzero clause is AUTOMATIC there; valuation witnesses are genuinely
+  needed only in comparable-term frames (consistent with where the
+  door's W2/W3/W4 actually live). Posed sub-problem (the offer): prove
+  the single-low-seam HIGH/UP tiling inequality at one Cond_3-failing
+  level outside cell A's ground (j = 10 named), then the
+  clustered-seam finite casework under the big-a shadows; plus
+  instrument the door's own combined_frame.py to log (F, b_r, s_0,
+  bits(C')) — the prediction bits(C') = s_0 − F ± 2 and F <= b_r on
+  every accepted row is the frame-reading's falsifier. Lens: Lead A's
+  in-row statement (the reduction keeps gcd + valuation legs visible;
+  size never consumed alone). Twin: three refusals verified in-report
+  (scope — (7,11) non-convergent; mechanism — at a true hit C ≡ 0 and
+  no normalization lands in (0,|D_j|), checked exactly on the twin
+  word rho = 2363 = 17·139, D = −139; sides — Delta < 0 consumes the
+  other side of two-sided L328). Fences: answered in-row, incl. the
+  note that the UP-branch per-term shift achieves the cut/wrap
+  obituary's reopen shape by a lattice move, not a cut move. refine:
+  the whole §5 numeric ground must be recomputed exactly (the agent's
+  background computation outlived its run — see post-mortem; the
+  <<NUMERIC>> stub is why this row is not yet consumable as measured
+  fact). Consumption: radio this iteration (COMMIT), caveat stated.
+- **excess_ledger_unit_depth** (01 §1.3 + C5 + §3; deepens the batch
+  headline at the gcd-clean end). Restated whole: unit conductors
+  D_0 = −1, D_1 = 1, D_2 = −1 make depth r = 2 UNIVERSALLY gcd-clean
+  (gcd(K_{2,j}, D_j) = gcd(D_2, D_j) = 1 for every j — L618(iii) with
+  |D_2| = 1), with exact reconstructions rho_j = 2K_{0,j} − D_j =
+  D_j + 8K_{1,j} = 2^9·K_{2,j} − 7·D_j (verified j <= 14) and the
+  two-term expansion D_j = K_{r,j}D_{r+1} + B_{r+2}K_{r+1,j}D_r (all
+  pairs r < j <= 13); at j = 14 the (14,11) wall of 125,771 excess
+  bits collapses to 46 bits at r = 2, and by L328 the unit-depth
+  excess is <= 14.3·log2 q_j + O(1) bits at EVERY level — the open
+  Archimedean clause is a LOG-scale cancellation problem at the right
+  depth. The catch, measured: the unit-depth form is trade-inert
+  (0 of 113 monomials of 2^9·K_{2,8} admit the one-step trade in
+  either direction; 113 = the classical continuant, verified), and
+  trade room grows with |D_r| exactly as excess does — the frame rule
+  is the optimum of a two-column ledger (consistent with 03's F-cap:
+  at r = 2, F <= b_2 = 9 bits, so ~38 of the 46 bits need
+  CANCELLATION — which 03's Lead D prices as a three-distance
+  quantized supply, the two reports agreeing independently). The peel
+  identity rho_j = 32·D_j + 39·2^16·K_{3,j} + 5·K_{2,j} (verified
+  j = 8, 13) is the prototype exact trade quantum; iterated, it is a
+  deformed Euclidean/Ostrowski digit extraction. Posed sub-problem
+  (the offer): the deformed-Ostrowski carry lemma — classical
+  Ostrowski numeration (Rockett-Szusz; Berthe) proves exactly the
+  needed digit-bound shape by positivity induction from three-term
+  recurrence + positivity + Wronskian, ALL of which have exact
+  deformed counterparts in-corpus (L337(N1), A_n/B_n positivity,
+  L618(i)); the carries are 2-3-monomial-weighted where classical
+  carries are ±1, and bounding them needs the corpus theta/gap
+  apparatus — no published theorem does this step. Also carried: the
+  toric reformulation (below, worth-a-note) as this row's canonical
+  grammar. Lens: C5's in-row statement (the completion-pair statement
+  itself — window at the finite places' chosen representative). Twin:
+  expansion machinery sign-covariant; exclusion only at the window
+  clause (Delta > 0 + rho positivity jointly with closure); (7,11)
+  off-ladder. Fences: answered in-row; the cut/wrap obituary's reopen
+  clause is TARGETED (H_n-geometric subsums align 3-exponents at
+  every scale, cut-free) rather than dodged — first mechanism on
+  record to do so. Consumption: radio this iteration (COMMIT).
+- **x0_pin_sieve** (04 T2 + T3 + map-lead; the batch's one
+  SCOUT-GROUND row — new instrument class on L526's realized-cycle
+  statement, owned by no door). Restated whole: (a) quotient-class
+  law (exact identity, gcd(D_r,D_j) = 1): D_j | rho(w') forces
+  C = (x_0·D_r − rho_r)·D_j exactly — the moving quotient lies in the
+  SINGLE class −rho_r (mod D_r); pinning is not bounding (obituary
+  honored), but the deep Archimedean obligation becomes a
+  shallow-conductor single-class avoidance problem. (b) The sieve:
+  fix D_r with q_r >~ log_3(q_j q_{j+1}) — then |D_r| exceeds the
+  T = F / Theorem S window (L371/L372, tier 1, read live), so the pin
+  class rho(w')·D_j^(−1) mod D_r either MISSES the window
+  (realized-cycle exclusion at that word) or forces a single exact candidate
+  testable by one comparison. Computed demos read from the report:
+  j = 5 through D_4 = −7153 yields an EMPTY candidate set (window
+  (0, 2173], one modular inversion at a 4-digit modulus replaces work
+  at the 59-bit D_5); twin-consistent (pin transports to the 17-cycle
+  verbatim — classes 4 mod 13 and 17 mod 7153 both consistent — and
+  excludes nothing there; the realized x_0 = 17 inhabits its window).
+  (c) All-j uniformity at fixed D_r reduces to a finite-orbit
+  computation (continuant recursion mod D_r). Honest scope: strata
+  only, never a full cell fiber (pigeonhole); realized-cycle
+  statement, weaker than formal divisibility — stated plainly. Posed
+  sub-problem: (i) the finite-orbit all-j lemma (one page, elementary
+  — state space bounded by the subgroup lattice of (Z/D_r)^*); (ii)
+  the avoidance census at D_4/D_5 across the area-3 stratum at
+  j in {8, 10} reading survivor structure (the map's link-5 first
+  step; j = 10 keeps out of cell A's j = 8 in-cell ground for the
+  frame rule — the sieve is a different instrument class, no
+  trespass). Map-lead in-report (5 links: L2 t2; L371/L372 t1;
+  L337-N5/L618 t0; two gaps owned). Buys: a realized-cycle exclusion
+  instrument for Cond_r-failing levels at doubly-logarithmically
+  small moduli, where the campaign's missing repulsion becomes finite
+  per conductor — relocated, not evaded (stated in-row). Lens: joint
+  — window (Archimedean, tier-1 carriers) x pin congruence (finite);
+  sign-site = rho positivity + Delta > 0 makes the window two-sided.
+  Twin: verified not argued (above). Fences: L5/L118/L167 answered
+  in-row; moving-quotient honored; saturation pricing does NOT apply
+  verbatim (pin conductor coprime to D_j, not a divisor — named).
+  FILING DEBT: routes/x0_pin_sieve on L526's ladder (map grammar,
+  evidence = the report's exact demos restated + re-run) — deferred
+  whole with this batch's corpus filing (reserve-mode COMMIT; see
+  post-mortem); discharge at the next iteration's REVIEW.
+- **theorem_xe_endpoint_pose** (05 (b) + Lead 1; sharpens the BOOKED
+  x2 offer — additive on the standing x2_endpoint_* rows, which
+  stand). Restated whole: Theorem XE posed at statement strength
+  (four clauses: corner-map/inner-edge localization with necessity;
+  fixed-coefficient closure on FIVE fixed integer comparisons; a_j=1
+  switch handling; terminals). The audit spine: binding order
+  (K1) < (K3) < (K2) with (K1)'s exact margin ratio
+  1.3119622768538688... = 49^15/(40^15·2^4) the decision number — NOT
+  the named 197/60 row, whose integer form 4^60·2^197 < 205^60
+  carries per-step factor 5.2639 slack and even PASSES the two-theta
+  corruption 202/60 (verified — soft catch-power documented); (R)'s
+  only level hypothesis is q_{j−1} >= 41 <=> j >= 6, calibrated tight
+  to the first in-scope level. L328 enters XE exactly TWICE ((S)'s
+  tail and Cond2/Cond2''-s tail) and the fixed-coefficient route
+  removes margin-growth (falsified at j = 15) but NOT L328. The a_j=1
+  switch adds exactly one fixed row (K3); terminal Xtop is a display
+  artifact of the Lemma-N minimizer (no algebra branch); the top-pair
+  family is parity-split with the 32|D''|-cap branch (e_2 = 3) FIRST
+  ATTAINED AT ODD a_j = 1 LEVELS — never exercised by the L576
+  dossier's own exhaustive machine layer (j = 6, even), verified to
+  hold at j = 13 by the agent's fresh implementation (0 fails, 252
+  predicate rows exhaustive at j = 6; end-to-end 412 terminal rows at
+  j = 6, 0 mismatches 0 hits). Obligations OB0-OB5 owned (parent's
+  pen / verify-pool steward) and priced ~3 sessions. Lens: completion
+  pair at m = 2 (W2S instance of L618(i)); witnesses = the
+  finite-place ladder. Twin: scope refusal at (7,11) (semiconvergent, real
+  hit rho = 2363 = 17·139); sign-covariance on Delta < 0 convergent
+  cells is CORRECT behavior (excludes 3x−1-positive parity words in
+  shells) and must not be "fixed"; any sign-uniform push past area 3
+  must materialize the twin (Theorem S wall). Fences: answered
+  in-row; statement-strength check run (weakest Y = five comparisons
+  + (S)/(V)/theta + Cond coverage; margin growth NOT required).
+  Consumption: radio this iteration (COMMIT) — the booked offer's
+  verify-pool pricing should read THIS pose.
+- **audit_harness_designs_h1_h2** (05 (a) + Leads 2, 3, 5; directive
+  item 2 deliverable — design only, execution owned by the pool's
+  stewards). Restated whole: H1 (L328 tail import) six layers
+  T0-T6 with a ten-row mutation matrix; the decisive datum — the
+  TAMENESS FACT: q_{j+1} < 360·q_j at every known CF level through
+  j = 19 (max instance exponent 0.846 at j = 13), so instance
+  sampling has ZERO catch power against a wrong tail exponent (a
+  13.3 -> 1.0 mutation passes every checkable instance); only
+  symbolic re-derivation (layer T2: the Dirichlet-bracket derivation
+  of 133/10 in the 10th-power convention) audits the exponent — any
+  sampling-shaped audit plan for the pool's shared tail should be
+  rejected on this datum alone. Constant window one-comparison check:
+  3^535 < 360^100 < 3^536 (catches the plausible 5.35 rounding;
+  5.36/5.37 pass); T4 catches the historically realized 3-vs-4
+  application-count bug; T5 the truncated exact-check set. H2
+  (terminal algebra) predicates P1-P7 with the parity-gap finding
+  above as its calibration fixture and the predicate-scoping
+  demonstration (144/408 unscoped false-fails at j = 6, 0 scoped) as
+  its discrimination evidence; decision-grade range {6, 12, 13}
+  exhaustive (both parities + the consecutive-1 context a_12 = a_13
+  = 1) plus j = 15 extremal-window sampling. Plus Lead 5: the
+  (S)-import is an UNNAMED third audit surface in the pool (every
+  fixed-coefficient row consumes (S) both halves; same
+  symbolic-vs-sampling split applies) — the pool should name it or
+  fold it into the tail steward's charge. Lens: audit-design on the
+  Archimedean uniformity leg; excludes nothing itself (L5-compliant).
+  Twin: map-blind tail, over-exclusion impossible (feeds coverage
+  only). Consumption: radio this iteration (COMMIT).
+
+Worth a note:
+
+- **upward_transport_no_gos** (04 N1 + N2 + D; the chartroom steer's
+  direct answer — decision-grade negative). Upward residue/coset
+  transport is DEAD: cross-level congruence sharing is capped at
+  gcd(D_r, D_j) (L618(iii) at face value), trivial at 90/91 pairs
+  through j = 16 (Theorem CG, tier 1), and at the unique resonance
+  (4, 11, 23) the transfer determinant DEGENERATES to 0 ≡ 0 mod 23
+  (verified exactly — even the one shared prime carries no
+  transported content); the L568∘L618 composition closes with L618
+  itself as the closed form (no new square, no descent). Size-margin
+  transport along L618(i) is DEAD quantified: a level-r window pushed
+  up arrives short by exactly ~(q_{r+1} − q_r)·log2 3 bits (exact
+  deficit rows at j = 13: 23,660 / 25,771 / 75,228 / 50,503 bits).
+  The sign coordinate is trivial (sign(D_j) = (−1)^(j+1), period-2,
+  transported free and useless — the twin tower occupies the
+  Delta < 0 levels of the SAME ladder). What lives: valuations (the
+  V-dial: (v_2, v_3)(2^{b_r}K_{r,j}) = (b_r, q_r·[m even]) —
+  proved-small, 91/91 verified, a UC_mS clause-3 instrument meeting the
+  cut/wrap reopen SHAPE on the witness coordinate only, never size)
+  and the DOWNWARD direction (the x0_pin_sieve row). Upgrade: none
+  needed — the no-gos are consumable as-is by the chartroom; the
+  V-dial's bridge is a finite selector-combinatorics check over the
+  menu {(b_r, q_r·[m even])} (04's TEST 4 names it on the base-level
+  residuals). Consumer: parent -> chartroom (radio).
+- **covering_bound_unprovability** (02 §1.4 + Lead 3; obstruction on
+  the docket-item-2 pose, NOT a dead lane — the pincer row is the
+  re-pose). The CG prime budget can never bound resonance-run length:
+  a length-L run needs <= 1.585·L bits of prime supply (as few as ~2
+  primes in the alternating-reuse regime) against a budget
+  8·sqrt(alpha·q_j) + j that is exponential in j — runs of every
+  length <= j−1 are sustainable at every level. Any bound must come
+  from non-divisibility of CF-tail continuants of log2 3 — out of
+  reach for any current tool. Salvage worth filing: the generalized
+  reuse law (any common divisor of G_u, G_v divides the intervening
+  continuant K(a_{u+2}..a_v); adjacent d's coprime) as a small lemma
+  beside L618(iii). Consequence: docket item 2 must not be priced as
+  a covering problem. Consumer: parent (radio, with the pincer).
+- **q_deformation_falsified** (01 §1.2 + C1/C2; negative-space
+  fixture). NO monomial substitution carries the q-deformed-rationals
+  program (MGO and successors) onto K_{r,j}: the diagonal
+  specialization K(q,q) has sparse {0,1} non-AP support (e.g. (2,5):
+  7 monomials, gaps {3,4}; (3,7): 23 monomials, degree 169) while
+  every digit-level q-continuant is dense with multiplicities — the
+  q-program is the rank-1 shadow and forgets exactly the resonance
+  direction defining |D_j|. Standing fixture: any future
+  two-variable-deformation proposal must reproduce sparse {0,1}
+  non-AP support (a one-afternoon support test per published
+  definition — C2's named close-out: Bapat-Becker-Licata left/right
+  q-rationals + the arXiv:2607.22308 two-parameter family at windows
+  (2,5), (3,7)). Upgrade: run the C2 close-out; until then
+  ledger-only.
+- **toric_frame_grammar** (01 §3 reformulation; direction EQUIVALENT
+  per shell component, bridge price ZERO by construction). The trade
+  calculus IS reduction modulo the binomial lattice ideal
+  (x^{p_j} − y^{q_j}) in Z[x,y]; one-step trades are the binomial
+  reduction moves. Opens the Eisenbud-Sturmfels / Graver-basis
+  literature on the frame rule — canonical normal forms, finite move
+  bases, termination/confluence on bounded windows: the missing
+  formal grammar of door bar item 3. Imports NO size bound (makes
+  the size clause well-posed, never proves it — stated plainly).
+  Consumer: door owner (radio note with the excess-ledger offer).
+- **flat_form_reformulation** (03 Lead D + §7 quarry; speculative
+  swing, untested beyond exact identities). At unit depths the whole
+  R-defect collapse is a coefficient-±1 flat S-unit sum
+  (rho_j = 8K_{1,j} + D_j = 512K_{2,j} − 7D_j, verified j <= 10);
+  "flat-form non-divisibility" is EQUIVALENT per level to the
+  R-defect exclusion (bridge = the identities + L618(i), t0, audit
+  open); the cancellation NEED is ~(log2 q_j + log2 q_{j+1} − b_2)
+  bits and its SUPPLY is quantized in <= deficit_j-bit units by
+  three-distance — the one place the EIM prices BOTH sides of a
+  mechanism. Opens the flat-S-unit/three-distance literature with the
+  Bajpai-Bennett obituary honestly bypassed (the object now genuinely
+  has unit coefficients — which is what that obituary said was
+  missing). Statement-strength honest: claims the need/supply
+  arithmetic, NOT that the cancellation exists. Upgrade: the
+  three-distance c-spectrum feasibility computation (03's TEST names
+  it). Ledger-only until probed.
+- **x0_tower_reformulation** (04 quarry note; rides the x0_pin_sieve
+  row). Per-cell realized-cycle form of L526 as windowed class
+  avoidance at fixed shallow conductors (direction: equivalent per
+  cell given L2 t2 + window rows t1; outward bridge = the
+  finite-orbit lemma). Records the mirror duality: G0's UC_mS wants a
+  small representative to EXIST, L568's center gate wants small
+  representatives NOT to exist — one family, two windows, opposite
+  quantifiers; repulsion increments bought for either side price the
+  other. Consumer: parent/chartroom (radio line).
+- **bounded_depth_endpoint_hint** (05 Lead 4; design constraint for
+  door bar items 3-4). The endpoint organization transfers to UC_mS
+  as: hunt the fixed-coefficient bound at BOUNDED depth only — at
+  m = 3 L618(iv)'s closed form is a TWO-monomial object whose
+  normalized rows could admit an (R)-style fixed comparison; pricing
+  must survive large-a levels (the (14,11) near-miss is a depth-3
+  site with a_14 = 55). Consistent with the recorded depth-3
+  both-legs data. Ledger-only hint; consumer door owner.
+- **depth_anchoring_tension** (03 Lead C vs 02's upper-interval;
+  resolved into the size-law row's posed normalization question —
+  recorded separately so the tension is never silently lost). 03's
+  M-minimization favors SMALL r subject to budget; 02's T-form slack
+  favors LARGE r; the resolution is the prefactor-strippability
+  ruling plus 01's two-column ledger. Any consumer reading only one
+  report would inherit a wrong anchoring — this row is the guard.
+
+Dead (obstruction + opt-in):
+
+- **q_deformed_rationals_as_door_mechanism** (01 C1). Dead at
+  implementation AND idea level for the door: exact-match falsified
+  (support obstruction, above), and even granted transport the
+  program's size-flavored results (radius of convergence, total
+  positivity) live on the q-disc / at the classical point — the
+  (2,3) evaluation is the resonance point, invisible at rank 1;
+  inequality against |D_j| it would prove: none. Opt-in: a published
+  two-variable deformation passing the sparse-support test AND
+  carrying a conductor-size theorem (both named; neither exists on
+  current evidence).
+- **transfer_matrix_import** (01 C4). Dead as an import — superseded
+  by corpus algebra: the matrix-product entry equals
+  |D_r rho_j − rho_r D_j|·2^(−b_r) EXACTLY, so Birkhoff/Hilbert
+  contraction would re-derive the excess ledger with loss; Pincherle
+  holds with the D-ladder as minimal solution, again exact in-corpus.
+  Residual use only: uniform shape-constant asymptotics if a claim
+  ever needs them proved rather than computed. Opt-in: that named
+  residual need arising.
+- **CUT-AT-PLAN G1 mixed rung (M+)/(M−) normalization** —
+  plan-recorded: probe-shaped, not survey-shaped; any size-leg mechanism
+  from angles 01/03 covers the coefficient-13 shift as a
+  perturbation. Held for the probe backlog.
+- **CUT-AT-PLAN G2 census r2 odd-even-even port** — plan-recorded:
+  mechanical next port on the funded program; probe backlog.
+- **CUT-AT-PLAN G3 j = 8 frame-rule / one-defect battery work** —
+  plan-recorded: CELL-OCCUPIED (cells A and B at sea).
+- **CUT-AT-PLAN G4 straddle-instrument angles** — plan-recorded: DEAD
+  ground per D580DD75; opt-in only via parent re-open.
+- **CUT-AT-PLAN G5 standalone broad reformulation-quarry sweep** —
+  plan-recorded: carried as sub-charges of angles 01 and 04 (both
+  delivered reformulation entries — the sub-charge design worked).
+
+Batch bookkeeping: manifest 5/5 completed (03 completed-PARTIAL — the
+<<NUMERIC>> stub; its recomputation is the batch's first probe-backlog
+item), 5 CUT-AT-PLAN rows entered above; nothing ungraded; no
+fan-out-launched-but-ungraded debt. CORPUS FILING DEBT (deferred whole
+at this reserve-mode COMMIT, per the recorded starved-REVIEW
+precedent): routes/x0_pin_sieve on L526's ladder (the one
+scout-filable row); everything else is radio-offer (parent-pen ground) or
+ledger-only by the placeholder rule. Probe backlog for the next
+iteration (with the standing items): recompute 03's numeric ground
+(margins-table re-derivation); the size-law 135-pair independent
+re-derivation; the pincer trichotomy audit at the (11, r=4, g=23)
+fixture; 04's finite-orbit lemma probe + j = 10 avoidance census;
+G1/G2 carried; j = 8 exceptional-subtorus classification (quotient
+route, carried).
+
+## REVIEW-seat starvation record (this batch; DISCHARGED at COMMIT)
+
+The loop capped REVIEW at $1.69 — the iteration's $110 LOOP CONFIG
+ceiling is the binding one; the parent's radioed ~$130 fan-out ceiling
+(8EDCA34E) is NOT honored by the loop config, and SURVEY's agent burn
+(~$92.6 on-seat) consumed the headroom. REVIEW recorded the deferral;
+grading was DISCHARGED WHOLE at this iteration's COMMIT seat per the
+COMMIT-canon precedent already on this ledger — the graded batch is
+the "Rows — Archimedean collapse fan-out batch" section above, and the
+corpus-filing debt it names is the only debt carried. The pricing rule
+this event forces lives on the operations page (the loop-cap ruling);
+the next PLAN prices from there.
