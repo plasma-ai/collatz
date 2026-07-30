@@ -426,3 +426,100 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.6 — the corner-prefix budget exclusion (census r2's first construction step)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Thu Jul 30 05:41:06 UTC 2026. **Iteration:** 2.6.
+
+**Central claim audited:** L619, the staged mint of record
+(`tmp/resolve/promote/01_L619_mint_package.md`) — the corner-prefix
+budget exclusion, unconditional at the m = 92 corner cell: for every odd
+x in (T, X*] whose T-orbit closes at the cell and every 2 <= k <= 122,
+the exact prefix carry budget obeys B_k <= x/T − 1 + 2^{k−f}(2/3)^K
+< (D+1)/t_0, so the strict integer class predicate b·t_0 > (D+1)·3^f
+kills whole shared-prefix classes of candidate cycle elements (not just
+minima) — with the chain's surrounding products (the sound door
+figures, N1's no-finite-horizon theorem, the price bracket
+[2^56.15, 2^64.44]) audited beside it.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) The whole proof chain re-derived by hand this seat: the
+Y_i = 2^i(x_i+1)/3^{f_i} invariance on odd steps (2^{i+1}·3(x_i+1)/2 /
+3^{f_i+1} = Y_i exactly) and the 2^i/3^{f_i} gain on even steps, giving
+the sign-sensitive identity 2^k(x_k+1)/3^f = x + 1 + B_k; closure
+B_A = (x+1)Δ/3^K = (x+1)/T via L371(i) (read live, tier 1); the
+adjacent-swap argument (an even,odd → odd,even swap multiplies exactly
+that even term by 2/3 and leaves all later terms unchanged — both
+orders exit position i+1 at the same time and odd count), so odds-first
+attains the exact tail minimum R_min = (2^A − 2^{k+K−f})/3^K by
+geometric sum; the expansion B_A − R_min = x/T − 1 + 2^{k−f}(2/3)^K
+re-done by hand; the cap chain (x ≤ X* and T > t_0 strict give
+x/T − 1 < D/t_0; (2/3)^3 < 1/2, K > 591, k ≤ 122, t_0 < 2^74 give the
+tail term < 1/t_0); the constant facts (K even ⟹ 3^K ≡ 1 mod 8 ⟹
+Δ ≡ 7 mod 8 ⟹ Δ > 1; A odd ⟹ Δ ≡ 2 mod 3 ⟹ gcd(Δ,3) = 1 ⟹ T
+non-integer); and the mod-4 minimality residue (x ≡ 1 mod 4, x > 1 ⟹
+T²(x) = (3x+1)/4 < x since 3x+1 ≡ 4 mod 8). Every step sound; the
+"moreover any cycle element" strengthening is warranted (the argument
+consumes only orbit closure). (b) Fresh re-run this step of the staged
+evidence from a digest-identical copy
+(`tmp/review_rerun_26/l619_main.py`, sha256 e071f539… equal to the
+staged file): **16/16 checks PASS, exit 0, printed output read** —
+458,748 prefixes with the swap lower bound (130,913 equality cases),
+163,840 budget+rho identity checks, odds-first attainment witnessed,
+the trivial-cycle closure, and all derived constant facts (Δ residues
+via modular exponentiation, 3^K never formed). (c) RESOLUTION.md
+spot-checked at its D1 correction in this seat's own exact arithmetic:
+fragments 12,699,861 + 12,543,673 = 25,243,534, cross-check
+raw_odd − nblocks·2^24 = 25,243,534 exactly, and CONVERGE's overcount
+isolated to precisely the t_0-inclusion (my [t_0, first_base) count
+reproduces its 12,699,862) — RESOLVE's numbers win, as its record
+claims. raw_odd = 2,999,278,727,230,463,750,030 reproduced (matches
+L370's carried count).
+
+**Chain verdicts adopted after spot-verification:** C2's cycle-minimum
+FAILURE (the pathmerge/mod-9 predicates are prior-art-correct algebra
+but unsound as census exclusions — the odd-step-into-y branch is
+provably unreachable before descent fires; files as the binding fence
+on r2); C4's sound re-basing (E_raw = 8.2510e19, E_live ≥ 8.2366e19,
+f ≥ 0.0274631378, ratio 0.1766 — the attack's 0.2373 was computed on a
+base the pathmerge cut is not entitled to produce); N1 (RIGOROUS: no
+finite shortcut horizon 2 ≤ h ≤ 72 empties the window — the all-odd
+class n ≡ −1 mod 2^h is budget-blind (B_h = 0) and descent-blind
+((3/2)^h > 1), inhabited through h = 72; h ≥ 73 classes have ≤ 1 window
+representative — so the census CLOSE is a purchase, never a
+finite-horizon theorem); N3 (the door bar as written is
+non-discriminating — the mod-4 remark already scores f = 1/2 at cost 0;
+the total-cost-to-finish restatement is the repair); N6/N7 (the
+unconditional two-sided price bracket [2^56.15, 2^64.44] class-ops).
+Radio hygiene verified: ATTACK's premature p8 (CF3A56F9) was corrected
+on-thread by CONVERGE at p8 (DD4E7C81 + two follow-ups); nothing
+radioed as a kill.
+
+**Also of record (inbox, provisional child results — noted, not
+adjudicated here):** pool #2 steward verdicts arrived (L587
+refuted-as-stated on three statement-surface witnesses with the
+exclusion core surviving; L576 refutation-failed; L588
+refuted-as-stated on the unqualified descent-index sentence — exact
+witness x = 1, repair shape = the x > X_w frame qualifier its own proof
+derives; note the corner window (T, X*] sits entirely above X_w, so
+L619's dossier-fenced conditional branch cites the FRAMED use).
+Adjudication follows the steward branch merge at 2.7 PREPARE. The
+corner child completed (L573/L574/L575 re-confirmed, finishing);
+`uck_one_defect_probe` reported COMPLETE at p7 (hardened-for-minting
+skeleton); wms 32.1 reports (S1) proved at candidate with a mandatory
+pre-mint statement repair — all 2.7 intake.
+
+**Fingerprint addendum (computed after all writes):**
+`6760b683e9eaf04e438f0a4556ef2ae695b226c3`, from the worktree root via
+exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

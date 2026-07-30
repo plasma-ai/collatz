@@ -16,7 +16,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:08:55Z
-updated: 2026-07-29T21:13:52Z
+updated: 2026-07-30T08:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap
@@ -209,6 +209,60 @@ ledger statement about `Σ2^{−R_j}` — and the corner word below shows the
 ledger cannot decide the remaining question either.
 
 ## The surviving corner — and its name in the corpus
+
+### FLOOR status: the old corner is orbit-dead and the corner moves
+
+The imported reciprocal-sum theorem on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
+injects exactly the non-ledger content this page's fences leave open.  On
+every divergent positive shortcut orbit it gives a convergent all-odd
+reciprocal sum, hence a convergent anchor subseries.  The upper half of
+L379's factor bracket then makes `sum u_j` finite, so `P_inf < infinity`;
+the exact factorisation in (a) gives
+`sum_j 2^{-R_j} < infinity`; and
+`u_j <= 2^{g_j}/A_j <= 2u_j` gives convergent per-block carry mass.  The
+odd-clock transports are L325(c)'s filed five-way equivalence, cited rather
+than re-derived.  This composition is author-recorded and carries no tier of
+its own; its full proof and runnable exact checks are on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+
+This is the unconditional form of the first consequence bullet below: the
+corner section already records that if `kill(FD)` lands, injection 2 dies
+permanently — on every divergent orbit NT would force `Σ1/x_j < ∞`, hence a
+bounded bank on the whole CARRY face. FLOOR supplies `Σ1/x_j < ∞` with no NT
+hypothesis and no `kill(FD)` dependency, so that consequence holds
+unconditionally. Nothing else in the section below changes.
+
+Consequently the former corner
+`NT AND H2 AND sum_j 2^{-R_j} = infinity` is orbit-unrealizable by a
+divergent positive orbit.  The ledger-level obstruction remains valid: it
+proved that the word data alone cannot exclude that grammar, not that an
+orbit realizes it.  The live FLOOR-compatible corner is instead
+`NT AND H2 AND sum_j 2^{-R_j} < infinity`.  Its ledger-satisfiability is not
+new — the constant word `d_j ≡ 2, g_j ≡ 1` (series `sum_{j≥1}(8/9)^j = 8`
+exactly) and this page's own clause (c) fence-witness stream already witness
+the conjunction on this alphabet.  What is new is a **near-critical** member:
+the greedy word on the same alphabet `{(2,1),(1,1)}` — this page's
+adaptive-band technique with the target changed — tracking `2 log_2(j+2)`
+within one has NT, a series bounded by a constant multiple of
+`sum_j (j+2)^{-2}`, every anchor pd with `Q_j in {1,4}`, and polynomially
+growing anchors adjacent to the FLOOR boundary; it is one member of a
+`c > 1` family whose threshold sits at exactly `c = 1`, filed with its band
+lemma on `floor_forced_word_law`.  It assigns no
+mantissas and constructs no orbit.
+
+One terminology fence is load-bearing.  FLOOR makes the **even-factor
+bank** `P_inf` finite.  L579(iv)–(v) makes the **mantissa bank** unbounded
+on any divergent gap-one tail.  These are compatible: at `g_j = 1`,
+`u_j = 1/(3^{d_j}m_j)`, so summable factor mass does not bound `m_j`.
+Thus FLOOR does not exclude naked gap-one separator structure; it forces any
+such divergent realization to pay with unbounded mantissas while retaining a
+finite even-factor bank.
+
+The pre-injection characterization below is preserved verbatim because it is
+the exact ledger-level fence and the filed identification with L393's cell.
+Its words “surviving” and “open” now mean “not excluded by the ledger
+alone”; the FLOOR paragraph above records its orbit-level disposition.
 
 By (e), the bank is unbounded iff `Σ_j 2^{−R_j} = ∞` iff `Σ_j 1/x_{r_j} = ∞`.
 Necessary form under NT (`R_j → ∞`): for every `ε > 0`, `R_j < (1+ε)log_2 j`

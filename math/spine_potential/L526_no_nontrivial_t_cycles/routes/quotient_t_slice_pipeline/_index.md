@@ -111,9 +111,19 @@ quotients. The `j = 6` candidate branch is now CLOSED
 (quotient-band histogram 169/20/15 at `|t| = 1, 2, 3`), zero
 divisibility hits, and every candidate dies at the smallest rungs of
 the 2/3-residue witness ladder -- 68 by mod 3, 20 by mod 2, 116 by
-mod 4, ZERO survivors, no factoring of `D_6` consumed. First cheap
-probe now: the same witness ladder on the `j = 5` candidate slices
-(3,534 configurations, `|t'| <= 17`), then the `j = 8` area-3 scan.
+mod 4, ZERO survivors, no factoring of `D_6` consumed. The `j = 5`
+candidate branch is now CLOSED the same way
+(`evidence/j5_witness_kill/`): a route-faithful exact re-enumeration
+(D1 collapse only -- the D2 system applies only at `a_j = 1` levels and
+`a_5 = 3`) reproduces all 85,280 signed three-seam configurations and
+exactly the 3,534 candidate rows, zero divisibility hits, and every
+candidate dies inside the bounded ladder `{2^e, 3^e}`, `e <= 4` --
+1,067 by mod 2, 142 by mod 4, 118 by mod 8, 1,471 by mod 3, 410 by
+mod 9, 290 by mod 27, 36 by mod 81, ZERO survivors, no factoring of
+`D_5` consumed. Both bounded exceptional t-slices of the trichotomy
+are therefore closed; first cheap probe now: the `j = 8` area-3 branch
+by exceptional-subtorus classification first, with the raw 3.9e8-test
+scan only on whatever residue the classification leaves.
 
 ## Lens
 

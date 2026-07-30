@@ -8,8 +8,14 @@ desc: |
   confirmed as the least semantic period; mutation falsifiability;
   the sign-site counts plus the machine that produces a +1
   intercept; the purely multiplicative compiler with all intercepts
-  zero; the single-completion fence on 1458 prime-power tuples; and
-  the modulus-axis facts.
+  zero; the single-completion fence on 1458 prime-power tuples; the
+  modulus-axis facts; the completed state-sharing fence's exact
+  six-phase slope table, 22400-row DEC-target grid, bisimilar
+  division-cascade control, solved re-derivation with nothing
+  hard-coded, and 75005-compiler non-vacuous sweep; the least
+  modulus attained at exactly 6 b(P); and the grade boundary --
+  the certified orbit-only witness at m = 6 against 6 b(P) = 12,
+  the 27000-case profile grid, and the 3897-witness census.
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
@@ -21,17 +27,22 @@ updated: 2026-07-30T00:00:00Z
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|..]]
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/main.py|main.py]]:
-entry point; exit 0 = green. Runtime ~2.4 s.
+entry point; exit 0 = green. Runtime a few minutes (`--quick`: a few seconds,
+minute-scale sweeps skipped).
 
 ***
 
-Run `python3 main.py`; exit 0 = green. Standard library only, exact integers and
-`Fraction` throughout, no input files, no floating point, deterministic (two runs
-produce identical output).
+Run `python3 main.py`; exit 0 = green. The full run is the check; `--quick` is
+a smoke test that skips the two minute-scale sweeps (sections 11 and 13's
+profile grid and census) and section 12's three-state half. Standard library
+only, exact integers and `Fraction` throughout, no input files, no floating
+point, deterministic (two runs produce identical output). Helper legs live in
+`util/` and are driven by `main.py`, which writes their JSON reports to
+`output/`.
 
 The branch tables are **built from the displayed branch formulas**, not read from
 any stored artifact, so the run re-derives the compiler rather than replaying it.
-Twenty-seven checks print their own claim and the numbers read:
+The checks print their own claim and the numbers read:
 
 - the decoder \((1+2^x3^y)\bmod6\) separates the four counter statuses and never
   hits 0;
@@ -65,8 +76,57 @@ Twenty-seven checks print their own claim and the numbers read:
 - the exact map is a modulus-2 GCF in both presentations; the modulus-1
   coefficient pairs surviving positivity are exactly those the decidability case
   split assumes; and integers congruent mod 3 of opposite parity witness
-  \(\mathrm{GCF}(2)\not\subseteq\mathrm{GCF}(3)\).
+  \(\mathrm{GCF}(2)\not\subseteq\mathrm{GCF}(3)\);
+- the four rich \(2^x3^y\bmod6\) buckets reconstruct the exact six-phase
+  forced-slope table for labels congruent modulo \(Q\), and every compatible
+  pair has the same instruction type;
+- all 22,400 alleged DEC-target escapes on \(Q=1,\ldots,32\),
+  \(|k|\le12\), both counters, and all 25 ordered instruction-type pairs have
+  zero type-mismatch survivors;
+- the precise mutation left open by the former fence is live under the old
+  same-status equations (source-label gap 18, target gap 9) but is rejected by
+  the phase-3 cross-status comparison when its target types are changed to
+  `HALT`/`INC(0)`;
+- a non-vacuity cascade with six states, \(Q=3\), and modulus 18 realizes
+  source-label gaps \(m,m/2,m/6\): one integral positive affine rule per residue
+  fits the complete representative set, and the resulting table is step-exact
+  on all 486 configurations in \([0,8]^2\); each paired state is bisimilar, as
+  the symbolic theorem predicts;
+- the sharing fence is re-derived independently (`util/relations.py`): with the
+  GCF coefficients and target labels as unknowns, exact Gaussian elimination on
+  the full \([0,5]^2\) grid *solves* for the slope table (deriving \(p=1\) as
+  the unique unforced bucket), the six-phase compatibility table, and the
+  forced target relations \(\ell_{t.\mathrm{inc}}-\ell_{s.\mathrm{inc}}=P_iQh\),
+  \(\ell_{t.\mathrm{nz}}-\ell_{s.\mathrm{nz}}=Qh/P_i\),
+  \(\ell_{t.0}-\ell_{s.0}=Qh\) — nothing hard-coded, every verdict invariant
+  in \(Q\) and \(C\);
+- the non-vacuous whole-compiler sweep (`util/compiler_sweep.py`): five
+  declared cells (\(q\in\{2,3\}\), \(Q\) up to 3, labels over \([-6Q,6Q]\),
+  12,419,692 raw candidates with the forced counts pinned) yield **75,005**
+  genuinely table-compatible compilers; none contains a congruent
+  non-bisimilar pair; at \(Q=1\) every compatible machine has exactly one
+  bisimulation class; the nine-representative filter agrees with the full
+  \([0,6]^2\) grid on every instance; and four detection-power controls fire
+  (including all six single-label off-by-one perturbations of the cascade
+  breaking its fit);
+- the bound is attained: all 169 two-state and all 15,625 three-state programs
+  compile at \(Q=b(P)\) with labels equal to the bisimulation class —
+  step-exact on \([0,6]^2\), integral and positive on whole classes — so
+  inside the discipline the least modulus is exactly \(6\,b(P)\);
+- the grade boundary: with both states unrestricted all 360 cross-type joint
+  systems are inconsistent, while reachability profiles open **6,126** of the
+  27,000 (profile, profile, phase, type, type) cases to genuine cross-type
+  sharing (`util/profile_escapes.py`); a certified witness (`DECJZ(0)`/`HALT`,
+  \(b(P)=2\), six reachable configurations, modulus-6 table integral and
+  positive on whole classes) beats \(6b(P)=12\) at the orbit-only grade and
+  breaks off the reachable set exactly as the fence requires; the exhaustive
+  census (`util/grade_census.py`, `util/grade_quality.py`) counts **3,897**
+  such witnesses with truncated orbits and unreachable states excluded, 3,889
+  needing no constant rule.
 
 The symbolic arguments on the lead are the proofs. This run certifies that the
 tables, the collisions, and the slope contradiction are real at every sampled
-parameter, and that the compiler survives machines it was not built against.
+parameter, that the compiler survives machines it was not built against, that
+the finite phase table closing the DEC-edge gap is exactly as stated — solved
+independently as well as reconstructed — that the modulus floor it proves is
+attained, and that the closure's grade boundary is real in both directions.

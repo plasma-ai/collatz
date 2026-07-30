@@ -89,11 +89,43 @@ A five-probe detached codex pass (strict priority, per-probe caps,
 briefs pre-written at SURVEY as a pure handoff) landed ~$13.5 against
 its $40 cap including its own semantic-rerun audit; the whole no-launch
 iteration tracks toward ~$45-55 all-in — comfortably half the fan-out
-shape. Standing pricing conclusion: with SURVEY at $95 all-in, the
-width-5 fan-out prices ~$121 against the $110 ceiling with REVIEW's
-floor reserved — STRUCTURALLY over until the parent's MANAGE decision
-(ceiling raise / cadence ratification / seat-economics retune); the
-probe shape is the funded default meanwhile.
+shape. THE MANAGE DECISION LANDED (parent radio 8EDCA34E): the
+fan-out-iteration ceiling is raised to ~$130 (the $110-115 rule
+predates branch-age growth); the probe shape stays the DEFAULT between
+fan-outs; tranche arithmetic otherwise unchanged, next judgment at
+$562.50 spent. Pricing consequence: a width-5 fan-out iteration at the
+recorded ~$124.5 all-in (SURVEY $95 + REVIEW floor $12 + COMMIT $7.5 +
+front/PLAN ~$10) now FITS under the fan-out ceiling with ~$5 headroom —
+the next PLAN may price a fan-out again; keep the REVIEW floor reserved
+first and EXPERIMENT stood down on fan-out iterations.
+
+## The loop-cap ruling (binding on every fan-out PLAN)
+
+Measured on a width-5 fan-out iteration: the LOOP's $110/iter config
+cap is the binding ceiling for seat allowances — the parent's radioed
+~$130 fan-out ceiling (8EDCA34E) never reached the loop config, so
+after front (~$11.5) + SURVEY (~$92.6 on-seat, agent burn bills to the
+SURVEY seat) + EXPERIMENT stand-down (~$0.6), REVIEW's seat was granted
+$1.69 and could not grade; grading fell to COMMIT (whose seat draws on
+the remaining tranche, not the iteration ceiling — a fail-safe, never a
+plan line). Rules derived: (1) a fan-out iteration is affordable under
+the CURRENT config only by planning REVIEW's grading INTO the COMMIT
+seat explicitly (the discharged precedent, now twice) — fragile, or
+(2) the parent/operator raises max-cost-per-iteration to match the
+approved ~$130 (radioed as a MANAGE ask with this evidence), or (3)
+SURVEY lands <= $85 all-in — not achievable at width 5 with deep
+agents (~$13.6/agent stable) plus seat-holding polls. Until the config
+moves, default the next iterations to the probe shape and fan out only
+with the grading-at-COMMIT plan written down at PLAN time.
+
+## Fan-out brief fence (added after the 03 stub)
+
+A survey agent that parks its computation in background monitors and
+returns "waiting" leaves a stub report — monitors die with the agent
+(report 03's §5 <<NUMERIC>>). Every future brief carries: "complete
+every computation and write every numeric section BEFORE returning;
+never arm background monitors or defer sections to a notification —
+anything not in the report file at return time does not exist."
 
 ## Probe-pass operational lessons
 
@@ -106,4 +138,7 @@ probe shape is the funded default meanwhile.
 - Brief-contract deviation observed: probe REPORTs may omit the literal
   closing VERDICT:/STRONGEST: lines, carrying outcomes in SUMMARY.md
   instead — content unaffected when the audit reruns semantically;
-  keep reading SUMMARY.md as the master record.
+  keep reading SUMMARY.md as the master record. UPDATE: with the
+  requirement repeated verbatim in the briefs (COMMON_FENCES.md item 7,
+  naming SUMMARY.md itself as the carrier), all five probes complied —
+  keep the repeated-requirement form.

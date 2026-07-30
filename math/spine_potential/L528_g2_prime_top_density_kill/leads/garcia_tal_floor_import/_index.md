@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T05:41:20Z
-updated: 2026-07-30T05:49:23Z
+updated: 2026-07-30T08:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import
@@ -106,15 +106,37 @@ nothing beyond it.
 ## Scope, stated loud
 
 Conditional sparsity: nothing here proves divergent orbits exist or decides
-L527/L528/L529 or Collatz. The import kills only the divergent-sum cells —
-conditional on L393(a) — and leaves the convergent-sum cells (kill(FD)'s
-complement structure, the CARRY face, H2's inventory) untouched. The `3n−1`
-twin control (verify leg R5) shows the arithmetic sparsity theorem itself is
-sign-twin safe: the sign is spent downstream, in what the cells mean, not in
-GT(6).
+L527/L528/L529 or Collatz. At the four-cell ledger level, the import kills
+the divergent-sum cells directly, and — through L325(e), whose hypothesis it
+discharges — the cofinally-tame cells as well; the shell-level composition
+stated in L393(a)'s cell names remains conditional on that row. It leaves the
+single surviving cell (`NT` with convergent reciprocal sum), H2's inventory,
+and the CARRY realization problem untouched. It does **not** leave every
+CARRY coordinate unconstrained: through
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]
+it forces a finite even bank, a convergent anchor-ledger series and
+convergent carry mass on every divergent realization. Those are necessary
+laws, not a face kill; an explicit `NT AND H2` grammar with convergent ledger
+series shows the corner moves rather than disappears. The `3n−1` twin control
+(verify leg R5) shows the arithmetic sparsity theorem itself is sign-twin
+safe: the sign is spent downstream, in what the cells and bank transports
+mean, not in GT(6).
 
 ## Consumers and next questions
 
+- **L325(e) discharges immediately, and it costs no L393 clause.** That
+  clause is filed as a conditional whose hypothesis is this import's boxed
+  statement verbatim; discharging it gives, at this import's standing, that
+  **no divergent positive orbit is cofinally tame** — for every fixed `W`
+  only finitely many `W`-tame times, equivalently `R_p -> infinity` on every
+  divergent positive orbit. In the two-by-two classification this empties the
+  cofinally-tame **row** (both cells), where the import alone empties the
+  divergent-sum **column**; the single surviving cell is `NT` with convergent
+  reciprocal sum. The composition and its exact evidence are on
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+  Because no clause of L393 is consumed, this consequence is independent of
+  that row's repair state — unlike the dependency-held `kill(DIV)`/`kill(FD)`
+  sentence above, which is stated in L393(a)'s own cell vocabulary.
 - The [[spine_potential/L529_no_divergent_orbit/_index|L529]] assembly:
   under the pending reading, the divergence horns reduce to kill(CARRY-side)
   content plus this import — the assembly-level accounting belongs to the
@@ -122,6 +144,19 @@ GT(6).
 - The seam docket on this ladder (the
   [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll]]
   / [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even-bank]]
-  instruments and the two fence leads) is unaffected: those fence ledger-level
-  arguments; this import consumes global arithmetic (the paper's census), which
-  is exactly the escape class the fences name.
+  instruments and the two fence leads) is crossed, not contradicted: those
+  fence ledger-level exclusions, while this import consumes global arithmetic
+  (the paper's census), exactly the escape class the fences name.  The forced
+  package and the moved convergent-ledger corner are filed at
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+- **Open, and cheap to settle: is the bound uniform in the orbit?** Step 1
+  records GT(6)'s constants as map-level, "independent of `a`, `k`, `P`, the
+  orbit, and its height"; step 2 transports them to a single orbit unchanged;
+  step 3 sums dyadically. Every term of that summation is then orbit-free, so
+  the composition appears to give one absolute constant bounding
+  `sum_p 1/x_p` on **every** divergent positive orbit, not merely finiteness
+  per orbit. The boxed statement is the per-orbit form and nothing here
+  asserts the uniform one. Settling it is a re-read of the dyadic-summation
+  verify leg — whether its majorant is orbit-free — and the payoff is real: a
+  uniform bank bound and a uniform two-sided pin of the anchor mantissa by
+  the depth/gap word.

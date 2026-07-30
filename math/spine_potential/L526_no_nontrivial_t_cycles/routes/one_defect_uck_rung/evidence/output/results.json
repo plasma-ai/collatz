@@ -1,0 +1,43 @@
+{
+  "all_pass": true,
+  "battery_residuals": 0,
+  "block_identity": true,
+  "bounds": {
+    "cell_sign": "Delta = 2^A - 3^K > 0",
+    "cyclic_and_primitivity_K_max": 12,
+    "excess_cap": "1 <= h,h' <= floor(log2 3^K) (tail lemma complement)",
+    "exhaustive_scan_K_max": 14,
+    "outside_box_count": 300,
+    "outside_box_seed": 5268010,
+    "random_word_count": 2000,
+    "random_word_seed": 5261001,
+    "tail_samples": 1500,
+    "tail_seed": 5260060
+  },
+  "configurations": 277628,
+  "cyclic_invariance": true,
+  "cyclic_tuples": 31705,
+  "divisibility_hits": 0,
+  "exact_v_certified": 61661,
+  "exact_v_unsound": 0,
+  "exhaustive_exclusion": true,
+  "infinite_tail_lemma": true,
+  "infinite_tail_samples": 1500,
+  "m_free_certified": 57503,
+  "m_free_unsound": 0,
+  "primitivity": true,
+  "sign_fence_twin": true,
+  "six_monomial_configurations": 8310,
+  "six_monomial_display": true,
+  "size_step_exact_condition_sound": true,
+  "size_step_m_free_condition_sound": true,
+  "twin_orbit": [
+    17,
+    25,
+    37,
+    55,
+    41,
+    61,
+    91
+  ]
+}

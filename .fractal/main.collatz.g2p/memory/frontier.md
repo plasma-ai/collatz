@@ -106,7 +106,16 @@ passes + this seat's own re-runs):
   F-D-pricing / entropy-rate / contiguity; seed/gap-only charges;
   fast witness; nu-for-S switch; MIN-GAP over-growth; affine family.)
 
-## Subtree (state after PREPARE 4.6)
+## Subtree (state after PREPARE 4.7)
+
+**Iteration 4.6 DIED AT CONVERGE** (agent error exit 1, twice, empty
+stderr — infrastructure, not a work verdict; err files in tmp/err/).
+RESOLVE/REVIEW/MANAGE/COMMIT never ran: the complete ATTACK 4.6 dossier
+sits unconverged in tmp/attack/ (stamped 4.6, sha256-manifested) and
+EVERY MANAGE 4.6 debt carries to 4.7 verbatim. PREPARE 4.7 found parent
+and all six children fully integrated (empty ahead-logs, all tips
+ancestors) — no merges, no conflicts; deltas brief at
+tmp/prepare_deltas.md (stamp 4.7).
 
 PREPARE 4.6 executed the 4.5-deferred merge queue: **pool2 (52d30f4e),
 wall_estate (2d32f16b), scout 23.3 (881385ac) all merged --no-ff**,
@@ -114,7 +123,8 @@ plus the parent wave (00a6fdcd; brings the root's
 escape_time_complexity_floor lead onto L528's shelf). Zero conflicts;
 ledger --check, reflint, all three wiki lints green (one link-row
 reconciliation committed, a3bc7ba). **Retire pool2 and wall_estate at
-MANAGE 4.6** (both complete; retirement was 4.5's stated plan).
+MANAGE 4.7** (both complete; retirement was 4.5's stated plan, deferred
+through 4.6's failed iteration).
 l566_rung, ra_rung_cell, verify_g2p_pool1 remain RETIRED (4.5).
 Scout steered (A78A1367: captain's program relayed on its ask +
 first-probe outcome + P-descent stays top + route grading at 4.6);
