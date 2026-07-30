@@ -4,10 +4,10 @@ desc: |
   Open lead: the L326-compatible countermodel family for the
   windowed_minimum_bound door's clause (iii) is wall-visible --
   thin funding forces the mechanical band (L320(c) rigidity), which
-  is L261 Theorem-Z terrain: exact extended ceilings kill the slow
-  padded witness below base 2^24699, the per-rung ceiling law
-  quantifies exactly what (R-a) buys, and the thin-funding
-  dichotomy splits the surviving enemy space in two priced halves.
+  is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+  theorem (exact side condition; four exact data points), the slow
+  padded witness is dead at every base value, and the thin-funding
+  dichotomy's surviving enemy space is the band-wide half alone.
 tags: []
 sources: []
 status: open
@@ -69,10 +69,12 @@ below altitude theta (the door's F-D graded form).
 **The thin-funding dichotomy** (prose judgment on cited rows — the
 specification for the next countermodel AND the next Psi candidate:
 read the band width first): band-narrow (<= L3) stretches are
-mechanical (L320(c)) and sit in Theorem-Z terrain — dead below base
-2^24699 at the certified rungs (below); band-wide stretches hold
-entropy but pay the graded altitude budget. Neither half is the
-seed/gap excursion charge killed by
+mechanical (L320(c)) and sit in Theorem-Z terrain — dead at EVERY
+base value, every intercept, every rung in the values form
+([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+superseding the earlier 2^24699 certified-rung frontier); band-wide
+stretches hold entropy but pay the graded altitude budget. Neither
+half is the seed/gap excursion charge killed by
 [[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]'s
 brick.
 
@@ -104,27 +106,42 @@ profile's periodic extension at a phase, cell fire test
    value <= 2^24739. This is a NEW Theorem-A instance (not a committed
    Z-cell); it dodges the plateau's position-0 defect and nearly
    doubles the prefix ceiling.
-4. **The per-rung ceiling law** — two exact data points; the general
-   formula is a *conjecture* backed by the CF agreement structure:
-   prefix ceiling b0_max(k) = floor((L* − 1)/2 − log2 D_k) with
-   L* = p_k + p_{k+1} − 1 — exact at rung (84,53) (plateau end
-   568 = 84 + 485 − 1, ceiling 208) and at rung (1054,665) (11849);
-   shifted-window form floor(L*' − log2 D_k), L*' = p_k + p_{k+1} − 2 —
-   exact (24739). **This is the exact quantification of (R-a)**: each
-   next certified rung buys a bounded b0 band and no more; beyond it,
-   rung availability beyond the certified ladder is genuinely required.
-   Recorded, unexplained: the best phases (569 = 84 + 485; 19) carry
-   the CF structure — Ostrowski-flavoured, not load-bearing.
-5. **Consequence for the slow fence family**: the slow padded witness is
-   excluded as a divergent-germ tail for every base value
-   **x_r < 2^24699** (shifted-window certificate through the corrected
-   value conversion; prefix cells alone give 2^11809; the certified-cell
-   baseline alone gives the safe figure 2^960, exact threshold
-   floor(2^1005/3^28) − 32). The family's remaining life starts at
-   x_r >= 2^24699 and rides entirely on **(R-a) — the recorded hard
-   half of G2′-Z, not a weaker version**. (R-b) (uniform-intercept
-   timing) is NOT consumed by this family: its pads sit at intercept 0,
-   and the phase quantifier absorbs the rest.
+4. **The per-rung ceiling law — now a THEOREM with an exact side
+   condition** (superseding this item's earlier two-data-point
+   conjecture; the plateau datum L* = p_k + p_{k+1} − 1 is proved at
+   every supercritical rung by
+   [[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+   Lemma P, tier 0, candidate proof). The advertised closed form
+   floor(L*′ − log2 D_k) is **not an identity**: it fails exactly at
+   the two D = 1 rungs (1,1) and (3,2) (exact ceiling 8 vs formula 9
+   at (3,2); 3^q − 2^h = 1 has only those solutions — Levi ben Gerson
+   1343). The exact shifted form is
+   floor(log2 floor((2^N − c − 1)/D)) with c = c_max, and the
+   advertised value is correct iff
+   floor(2^N/D) − 2^{floor(log2 floor(2^N/D))} > c_max — an exact
+   per-rung integer test. Exact points: prefix/shifted
+   208/491 at (84,53), 11849/24739 at (1054,665), **37633/125758 at
+   (50508,31867)** (the ra_rung_cell's third point, independently
+   reproduced), **62888/302010 at (176251,111202)**. The prefix
+   anchors are stated with the kernel-licensed c_max (at the toy rung
+   (3,2) the phase-sharp c_mid = 5 gives 4 where c_max gives 3;
+   identical at every rung that matters). With L584 Theorem C the law
+   fires at EVERY rung with h' ≥ 8 (B_safe ≥ h'−2), so (R-a) is
+   dissolved — no certified-ladder extension is required. Recorded,
+   unexplained: the best phases (569 = 84 + 485; 19) carry the CF
+   structure — Ostrowski-flavoured, not load-bearing.
+5. **Consequence for the slow fence family — excluded at EVERY base
+   value** (L584 Theorem C + the order-of-quantifiers argument: rung
+   first, then the least pad stage with L_m ≥ N+1; the pad envelope's
+   binary logarithm is O(log N) + log2 x_r against a safe scale
+   > N/2 − 2). The earlier per-certificate frontiers stand as exact
+   intermediate data: x_r < 2^24699 from the (1054,665) shifted
+   certificate alone (prefix cells alone 2^11809; certified-cell
+   baseline 2^960, exact threshold floor(2^1005/3^28) − 32), and
+   x_r ≤ 2^125717 from rung (50508,31867) alone (exact boundary,
+   both sides). The family has NO remaining life at any base; (R-b)
+   is not needed at all in the values form (L584 Theorem U absorbs
+   the intercept via the occurrence input at a one-bit price).
 
 **Consequence for ranking** (prose judgment): the chart's F3 all-scale
 CF lock is not a parallel route to the DIV-face kill — it is UPSTREAM
@@ -133,14 +150,19 @@ of clause (iii)'s countermodel space; the two share their hard boundary
 route records the same corner from the word side). Closing G2′-Z
 deletes the band-narrow half entirely.
 
-**Next increments.** (a) (R-a) at the next supercritical rung beyond
-(1054,665): its D has thousands of bits and the same machinery applies —
-a bounded, real compute item, spawn-sized. (b) The band-wide half:
-turning the graded altitude budget into a contradiction — the open half
-of clause (iii)'s enemy space, and the route frontier's missing
-implication (from H2 + CT on ONE fixed escaping integer, force cofinal
-subunit-carry depletion or a quantitative lower bound sending the least
-positive representatives of the nested parity cylinders to infinity).
+**Next increments.** (a) CONSUMED: the next-rung compute landed (the
+ra_rung_cell's third exact point, reproduced independently) and the
+all-rung law is L584's — this increment is closed. (b) The band-wide
+half: turning the graded altitude budget into a contradiction — the
+open half of clause (iii)'s enemy space, and the route frontier's
+missing implication (from H2 + CT on ONE fixed escaping integer, force
+cofinal subunit-carry depletion or a quantitative lower bound sending
+the least positive representatives of the nested parity cylinders to
+infinity). The exact surviving obligation (RES) and the
+saturating-schedule verdict — the U′ deviation-rate fence is the
+word-combinatorial lane's exit product, and no window-combinatorial
+refinement closes the face — are recorded on
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
 tier-2 rows; none of it touches (R-a) itself. The exclusion binds the

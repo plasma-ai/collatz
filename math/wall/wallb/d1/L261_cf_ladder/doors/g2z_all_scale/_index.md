@@ -1,17 +1,19 @@
 ---
 name: wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale
 desc: |
-  G2'-Z, the all-scale statement: no integral orbit tail realizes
-  any slope-1/L3 mechanical word. Theorem Z certifies kills
-  per-scale and per-computed-rung only; closing all scales
-  decomposes into (R-a) rung availability beyond the certified
-  ladder (b0 > 23683) and (R-b) a uniform-intercept timing lemma
-  (three-distance). Irrationality-measure bounds are not a route.
+  G2'-Z, re-scoped to the values form: the tail-level SENTENCE (no
+  integral orbit tail realizes any slope-1/L3 mechanical word) is
+  proved at tier 1 by L362; the door's live content was the
+  finite-window values form with effective per-rung ceilings, and
+  L584 now carries it at every scale and every intercept -- (R-a)
+  and (R-b) both dissolved, not proved. What remains open here is
+  refinement only; the enemy-space frontier moved to the band-wide
+  half (h2_cap_div) and the entropic bulk.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-29T21:32:00Z
+updated: 2026-07-30T01:30:00Z
 ---
 
 # wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale
@@ -20,45 +22,75 @@ updated: 2026-07-29T21:32:00Z
 
 ***
 
-Theorem Z of [[wall/wallb/d1/L261_cf_ladder/_index|L261]] kills the
-canonical slope-1/L3 mechanical word at explicit (rung, L, b0)
-cells: certificates at value scales b0 in {60, 180, 1000} through
-rung (1054,665) and window length 26000. The ALL-SCALE statement —
-no integral T-orbit tail realizes any slope-1/L3 mechanical word,
-at any value scale — is the named open leg G2'-Z.
+**Scope repair (this door's headline was stale at the sentence
+level).** The ALL-SCALE tail-level sentence — no integral T-orbit tail
+realizes any slope-1/L3 mechanical word — is proved at tier 1 by
+[[g2_divergence/z/L362_zk_fence_sentence/_index|L362]] (CLAIM ZK+−, for
+every intercept, sign-blind); it was never this door's live content.
+The live content is the **values form**: finite windows, effective
+per-rung ceilings, value-scale quantifiers — exactly what L362's scope
+note disclaims ("no per-scale values-form kills, no finite windows, no
+effective floors"). The same stale sentence-level fence sits verbatim
+in L261's own Theorem Z fence text and in L441's (R-b) gloss ("all
+intercepts, hence all orbit tails"); both rows are tier-protected
+(L261 tier 2, L441 tier 1), so the repair is recorded HERE and the
+rows' fence texts carry it by this cross-reference until their next
+re-verification cycle can absorb the edit.
 
-What closing needs, decomposed exactly (the refined form is the
-citable one): (R-a) RUNG AVAILABILITY — for every value scale b0 a
-certified supercritical rung near enough to critical to make the
-Theorem-A demand bite, i.e. the CF ladder extended beyond its
-certified ten terms once b0 > 23683; and (R-b) the
-UNIFORM-INTERCEPT TIMING LEMMA — a three-distance bound making the
-defect-supply estimate O(L^2/(p_k p_{k+1})) uniform over the
-intercept (phase) quantifier, so the supply-vs-demand gap closes for
-every window position rather than the computed ones.
+**The values form is now carried by
+[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+(tier 0, candidate proof, this front)**: at every supercritical
+convergent rung (h,q) with successor numerator h' ≥ 8, L261 Theorem A's
+cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)⌋
+≥ h'−2, with the intercept quantifier absorbed at a one-bit price
+(Theorem U) and defect tolerance d at window length (d+1)Λ
+(Corollary U′). Consequences for this door's recorded decomposition:
 
-(R-a) now carries an exact per-rung refinement (author-recorded; the
-[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
-lead, with a runnable exact-ceiling battery): at each certified
-straddling rung the b0 column extends by computation up to a
-STRUCTURAL ceiling set by the CF agreement length
-L* = p_k + p_{k+1} − 1 — prefix windows fire up to exactly
-b0 = floor((L* − 1)/2 − log2 D_k) (208 at rung (84,53), 11849 at rung
-(1054,665), both exact), and the shifted window (dodging the plateau's
-single position-0 defect, a new Theorem-A instance) up to exactly
-b0 = floor(L* − 1 − log2 D_k) = 24739 at (1054,665) — consistent with
-this door's recorded 23683 boundary for the intercept-0 family. The
-general formula is a conjecture with two exact data points; the
-per-rung ceilings are proved statements. Each next certified rung buys
-a bounded b0 band and no more; the defect-supply estimate is loose on
-the plateau by an unbounded factor (min defects = 1 for all
-L in [2400, 25780] at (1054,665)). Do NOT cite
-the aside that a finite irrationality measure for log2 3 would
-suffice: a measure bound upper-bounds partial-quotient growth and so
-serves availability, but the closing conditions need recurring LOWER
-bounds on rung gaps — the aside is conjecture-grade context, not a
-route. Slope-exactness is load-bearing: intercept variation is
-absorbed by the phase quantifier inside Theorem Z, while words at
-slope != 1/L3 with zero-entropy structure sit a positive density gap
-from every near-critical rung and fall to the (easier) density-gap
-case.
+- **(R-a) RUNG AVAILABILITY — DISSOLVED, not proved.** Its recorded
+  sufficient form h' ≥ max(h + b0 + 6 − ⌊log2 q'⌋, 2h − q + 6) is an
+  artefact of the shorter window h'−2; at L584's window h+h'−2 the
+  requirement collapses to h' ≥ max(B+2, 8), which the ladder serves
+  unconditionally (successor numerators are unbounded). No CF-growth
+  hypothesis and no certified-ladder extension is needed.
+- **(R-b) UNIFORM-INTERCEPT TIMING — DISSOLVED, not proved.** A bounded
+  defect count against W_γ at the window's own start is not needed: by
+  factor-set invariance plus linear recurrence (the occurrence input
+  already imported in-corpus at L346's lemma package) a defect-FREE
+  sub-window is available a bounded distance in, and Theorem A applies
+  there. The three-distance route to (R-b) as recorded is burn for the
+  values-form purpose (it may still serve a sharper single-window
+  statement — fund only with that distinct goal named).
+- **The per-rung ceiling law is a theorem with an exact side
+  condition**, not a conjecture (L584 Lemma P + Theorem C; the lead
+  [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
+  carries the corrected exact form and the (3,2) brick: the advertised
+  closed form ⌊L*′ − log2 D⌋ fails exactly at the two D = 1 rungs).
+
+**Prose correction (recorded, replaces the old aside).** "Intercept
+variation is absorbed by the phase quantifier inside Theorem Z" was
+imprecise: the phase quantifier runs over profile rotations, and
+intercepts outside {sβ mod 1} give words that are not translates of the
+canonical word. What absorbs the intercept is factor-set invariance
+plus linear recurrence, and it is not free — measured price one bit of
+ceiling and a window longer by Λ/N ≈ 3.8–4.9 at the checked rungs.
+
+**The irrationality-measure fence, re-scoped.** The old ban ("a measure
+bound serves availability, not the closing conditions") was scoped to
+(R-a)'s need for recurring LOWER bounds on rung gaps. Availability is
+dissolved, so that need is gone; a published effective measure for
+log2 3 now serves only upper bounds on partial-quotient growth
+(a_{k+2} ≲ h'^{μ−1}-type), which sharpens Λ(k)'s growth in the
+deviation-rate fence but decides nothing alone. Cite a measure only in
+that role.
+
+**Where the frontier moved.** With the band-narrow half dead in the
+values form at every scale and intercept, the surviving enemy space on
+clause (iii) is the band-wide half — recorded on
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]
+(the (RES) residual and the saturating-schedule verdict: the U′ fence
+is saturable, so no window-combinatorial refinement closes the face) —
+and the entropy-purchase-rate input hands the entropic-bulk face its
+first profile-free word statistic. Slope-exactness remains load-bearing
+exactly as before: words at slope ≠ 1/L3 with zero-entropy structure
+sit a positive density gap from every near-critical rung and fall to
+the (easier) density-gap case.

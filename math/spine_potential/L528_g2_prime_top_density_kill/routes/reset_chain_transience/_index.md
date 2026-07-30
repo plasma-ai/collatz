@@ -217,7 +217,15 @@ pigeonhole class? Pre-registered battery: must fail on the creature's
 rational realizer, fail on the mechanical word's per-prefix tower
 (consuming the fixed integer realizer at unbounded precision), name its
 +1 site at the negative supercritical integer centers {−1, −5, −7, −10},
-and be liminf-form per the infinite-excursion brick. The named wall it
+and be liminf-form per the infinite-excursion brick. Binding clause
+(adjudicated against obstruction (iv)): the L582 witness realizes
+cofinal same-type recurrence (depth 0, seed 0) as a word, so no SP2
+candidate reading only the pigeonhole class's transcript can force
+seed growth — SP2's candidate space is confined to (iv)'s reopening
+condition (funding-stream-at-base-value charges, liminf-form)
+restricted to one class; the class restriction buys the constancy
+razor (where V's constancy is consumed), never an escape from the
+brick. The named wall it
 attacks: no recorded instrument converts "pd and shallow" into value
 data — the shallow-anchor blindness this route's coupling must break.
 
