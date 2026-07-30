@@ -17,19 +17,30 @@ updated: 2026-07-30T19:40:00Z
 
 # verify_docket_7
 
-**Status: STAGED at MANAGE 3.10.** PLAN 3.11 prices ($150 floor,
-docket-#5/#6 template). Spawn gate: after docket #6 RETURNS — its rows
-(L600/L601/L599/L428 + spares L578/L579/L580) and this docket's rows
-share carriers (L580, L611 edges), and two live stewards adjudicating
-overlapping dependency edges against moving cards would cross-pin.
+**Status: SPAWN + START at COMMIT 3.11 (the MANAGE 3.11 order).** The
+gate is MET: docket #6 returned, graded, and retired at MANAGE 3.11;
+the L591 row-1 prerequisite discharged by finding at REVIEW 3.11 (card
+already in repaired state); no live steward shares carriers. Priced
+$150 per PLAN 3.11. COMMIT executes the spawn with the fresh freeze
+pin = the 3.11 iteration commit (the docket-#5 pin-slot lesson binds),
+runs the full battery + spawn_check (steward profile), and starts the
+node. Grading context the steward's seed must carry: L578/L579/L580
+now hold proved|1 (docket-#6 bookings) — the (e)-standing landscape
+its rows verify against has moved since the docket-#5 reports.
 
 ## Docket rows (dependency order)
 
-1. **L591 — linear_forms_import_row**: the docket-#5 pass (via L610's
-   (e) audit) found a live tier-0 (e) defect on L591's own surface;
-   the L610 repair conditions on repaired L591(A.4)/(C.2)/(C.3) — so
-   L591 verifies FIRST (its repair, if any, is the owner's before the
-   docket fires; check its card state at pricing).
+1. **L591 — linear_forms_import_row**: L591 verifies FIRST. Pricing
+   check executed (REVIEW 3.11, primary source = the 48.4 report): the
+   live L591 card is byte-identical to its repaired state — (A.4)
+   integer A_j + first-power log(eB) + corrected b/a sign, (C.2) the
+   multiplicatively-independent v_2(3^d m − 1) face, (C.3) the exact
+   power-of-three LTE face — so NO owner statement repair is owed. The
+   docket-#5 "(e) defect" is L610's report-contract part (e) failing
+   on dependency STANDING (L610 consumes tier-0 L591 as a premise);
+   the cure is exactly this row's verify pass, not a card edit. The
+   earlier phrasing of this row ("live tier-0 (e) defect on L591's own
+   surface") was a paraphrase error — corrected here.
 2. **L610 as repaired** (fixpoint-note narrowing + explicit L591
    conditionals).
 3. **L611 as repaired** (the {1..r}-vs-{1..n} carrier-seam disclosure).
@@ -41,7 +52,18 @@ overlapping dependency edges against moving cards would cross-pin.
    promotion candidates — post_tape_entry_theorem (Lemma S + THEOREM W
    + Corollary C instance; the strongest new object, one non-author
    audit pass already), clearance_conditioned_wall,
-   whole_history_weld_escape's Proposition Δ.
+   whole_history_weld_escape's Proposition Δ — and, added at 3.11:
+   **collision_firing_boundary** (THEOREM M(b)'s uniform complexity
+   bound, THEOREM M⁺/R1 position bound, THEOREM N/T1–T2; exclusions
+   conditional on height_complexity_collision, whose audit is the
+   ROOT's docket — verify the word-side statements (P)/(H)/(a)–(c)/
+   T1/T2 unconditionally, the exclusion clauses at their conditional
+   rung; the >260-bit LIN@K=400 realizer certificate is the
+   sponsor-flagged kernel-lane candidate once cycle-verified). Tschakaloff
+   ramp spare DROPPED (mint HELD at 3.11; see the lead page).
+   INHERITED from docket #6 (unreached there, handed up by name at its
+   62.1 sign-off): the undercut_clearance_dictionary transcription lot
+   (δ_13/window conventions vs L332/L334/L336) and L614's card.
 
 ## Profile
 
