@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T00:33:35Z
+updated: 2026-07-30T01:54:47Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -103,10 +103,10 @@ connection. Tier-0 lead material.
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
 windowed_minimum_bound door's clause (iii) is wall-visible --
 thin funding forces the mechanical band (L320(c) rigidity), which
-is L261 Theorem-Z terrain: exact extended ceilings kill the slow
-padded witness below base 2^24699, the per-rung ceiling law
-quantifies exactly what (R-a) buys, and the thin-funding
-dichotomy splits the surviving enemy space in two priced halves.
+is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+theorem (exact side condition; four exact data points), the slow
+padded witness is dead at every base value, and the thin-funding
+dichotomy's surviving enemy space is the band-wide half alone.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]:
 Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms --

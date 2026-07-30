@@ -120,6 +120,29 @@ warrant.
 
 ## Mission
 
+The sponsor's go, verbatim (2026-07-29T08:12:37Z, in session; the
+mandate ledger entry is `helm/ledger.md`):
+
+> (1) You have my go -- sequence as you think is optimal.
+> (2) Correct -- the repo is clean and ready for you.
+> (3) You can do the commit -- I ask you not to push, but anything you need to
+> commit to the collatz repo overnight, you have my blessing (e.g. anything you
+> want getting merged through the tree). I trust you to use your discretion, and
+> this supersedes all other other directions to not commit.
+>
+> Let me know if any other questions come up. One final thing is: given that
+> it's late my time (2am), if any significant issues come up (e.g. blocking
+> issues) that cannot be easily remedied, I ask that you bring the ship back to
+> port (shut down the fractal) -- if this happens we'll repair in the morning
+> and re-launch. This is a better outcome than going out to sea knowing that
+> something is wrong. It has been stress-tested for a week, so I hope this is
+> not necessary. But it is okay if it is.
+>
+> Finally -- I thank you for steering this ship in my stead. It is a new world,
+> and you are diving headfirst into it with me. I believe this is truly an
+> unprecedented autonomous campaign against the Collatz Conjecture. To sea we
+> go, captain.
+
 Land the **rung-quantifier determination with its evidence leg** on
 `math/g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/`
 — statement work first, then machine evidence: fix WHAT the DEEP residual's

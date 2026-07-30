@@ -12,7 +12,29 @@ updated: 2026-07-29T17:35:00Z
 
 # calibration
 
-Current picture (through iteration 3's REVIEW):
+Current picture (through iteration 4's REVIEW):
+
+- **Iteration 4 planned vs recorded**: planned ceiling ≈ $330
+  (ATTACK ≤ 30, CONVERGE ≤ 120, RESOLVE ≤ 100, REVIEW ≤ 45, attached
+  ≈ 35). Recorded: ATTACK $15.44 (49 min, codex). Whole-iteration
+  burn by budget delta (PLAN-start $6,573.65 → REVIEW-mid $6,069.22)
+  ≈ $504 including ~$31 of REVIEW so far — CONVERGE + RESOLVE
+  together ≈ $430 vs the $220 planned. The overrun is DEPTH a third
+  time and the largest yet, and it carried the problem further both
+  times (CONVERGE: Theorem U + U′ + three self-bricked successor
+  poses + 92-check independent verifier; RESOLVE: 172 checks, three
+  statement repairs, the saturating-schedule witness settling the
+  contiguity dichotomy). Next PLAN prices max-effort verification
+  seats on a heavy product at CONVERGE ≤ $250, RESOLVE ≤ $180 —
+  the observed band, not a hope — and light product at ≤ $40 each.
+  REVIEW on a mint + full adoption docket: ≈ $35–50. Heavy-chain
+  iteration ceiling ≈ $550–600; light ≈ $150.
+- **Leaf/steward floors updated**: own heavy-iteration burn ≈ $500 →
+  crew-leaf two-iteration solve floor ≈ $600–800 for chain-running
+  leaves; verify stewards unchanged (single-mission; $250 for a
+  5–6 claim docket stands).
+
+Previous picture (through iteration 3's REVIEW):
 
 - **Iteration 3 planned vs recorded**: planned ceiling ≈ $160
   (ATTACK ≤ 30, CONVERGE ≤ 35, RESOLVE ≤ 30, REVIEW ≤ 30, attached rest

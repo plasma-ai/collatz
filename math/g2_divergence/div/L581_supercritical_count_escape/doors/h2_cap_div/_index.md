@@ -5,9 +5,10 @@ desc: |
   SC_HIRC(V, W+1), the H2 depth cap on supercritical mass along the
   (W+1)-tame times of an escaping germ; with L581 it empties the
   DIV face {Div and CT and H2} without FLOOR. Count-level discharge
-  suffices (nu <= B eventually contradicts L581). The enemy space
-  is priced into two halves; the frontier implication is stated
-  exactly. Sole ownership; bar fixed before pricing.
+  suffices (nu <= B eventually contradicts L581). The enemy space's
+  band-narrow half is DEAD in the values form (L584, all scales, all
+  intercepts); the surviving obligation is (RES) on the band-wide
+  half. Sole ownership; bar fixed before pricing.
 tags: []
 sources: []
 status: open
@@ -72,11 +73,29 @@ Seed/gap-only excursion charges are dead as a family (the
 route]]'s obstruction (iv), brick L582 + L260(T1)). The surviving
 countermodel space splits by the thin-funding dichotomy
 ([[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]):
-band-narrow (<= L3) schedules are mechanical (L320(c)) and dead below
-base 2^24699 at L261's certified rungs — their remaining life rides
-(R-a) of [[wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale/_index|g2z_all_scale]];
+**band-narrow (<= L3) schedules are DEAD in the values form at every
+scale, every intercept, every rung**
+([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+tier 0 candidate proof: any band-narrow stretch of length >= Lambda(k)
+at values <= 2^{B_safe(k)} is impossible; (R-a) and (R-b) both
+dissolved on
+[[wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale/_index|g2z_all_scale]]);
 band-wide schedules pay the F-D graded altitude budget
-(#{odd j < N : A(j) <= theta} <= 5 theta x_r p^{1/9}).
+(#{odd j < N : A(j) <= theta} <= 5 theta x_r p^{1/9}). The surviving
+obligation, exactly (the 4.4 chain's STRETCH product): **(RES)** — for
+an escaping, cofinally W-tame, funding-capped germ the recorded
+budgets pin the enemy to (i) the F-D graded count above, (ii) tame
+values x = O(p^{1/9}) along W-tame times, (iii) every maximal
+near-Sturmian stretch at value scale 2^b shorter than Lambda(k(b)),
+k(b) the least rung with B_safe >= b — derive a contradiction from
+(RES) alone, or exhibit the exact additional ledger row that, joined
+to (RES), contradicts. The counts alone do NOT self-contradict: a
+saturating sawtooth schedule (one Sturmian-language violation per 35
+letters, exactly-tame troughs, depth-feasible climbs) satisfies every
+word-level ledger with orders-of-magnitude room — the missing
+contradiction is in the VALUES (one fixed integer realizing every
+prefix at unbounded precision), which is the clause's own standing
+fence restated at a sharper boundary.
 
 **The frontier implication (the missing lemma, stated exactly).** From
 H2 plus CT on one fixed escaping positive integer, force either
@@ -84,20 +103,28 @@ cofinal subunit-carry depletion (A(q_i) -> 0 with Gamma(q_i) <= 1 -
 epsilon at scheduled odd stage starts), or a quantitative lower bound
 sending the least positive representatives of the nested parity
 cylinders 3^{O_m} n + c_m == 0 (mod 2^{N_m}) to infinity. Either arm
-meets the bar through L581.
+meets the bar through L581. The band-narrow instance of the second
+arm is now carried by L584 (dead at every scale and intercept); what
+the implication still owes is exactly its band-wide case — the (RES)
+obligation above.
 
 **Ways in (recorded standing).** (a) The all-scale representative
 estimate for stage-end cylinders — the direct swing at the frontier
-implication. (b) The band-wide contradiction — turn the graded
+implication, now scoped to the band-wide arm (the band-narrow arm is
+L584's, closed). (b) The band-wide contradiction — turn the graded
 altitude budget into a count cap on the thin tame skeleton (F-C: S and
-nu read only O(p^{1/9}) points). (c) (R-a) extension at the next
-supercritical rung — bounded exact compute; kills the band-narrow half
-above the current 2^24699 frontier or hardens the per-rung ceiling law
-to a third exact data point (funded as a probe cell; either verdict
-prices this door's enemy map). (d) Anchor-ladder / least-realizer
-decompositions — inbound route material posing the same object in
-Denjoy-Koksma/Ostrowski and S-unit-conductor normal forms; graded on
-the shelf at adoption before any cell is cut from them.
+nu read only O(p^{1/9}) points); the (RES) statement above is its
+exact target. (c) CONSUMED: the next-rung compute landed (third exact
+point 37633/125758 at (50508,31867), the ra_rung_cell + independent
+reproduction) and the all-rung law is L584's — this way-in is closed.
+(d) Anchor-ladder / least-realizer decompositions — inbound route
+material posing the same object in Denjoy-Koksma/Ostrowski and
+S-unit-conductor normal forms; graded on the shelf at adoption before
+any cell is cut from them. (e) The center gate (sponsor steer):
+windowed <2>-coset minima at S-unit conductors with the L568
+rung-transfer induction — value-side repulsion in exactly the
+fixed-realizer-at-unbounded-precision shape (RES) demands; the door
+program orients here by the next MANAGE.
 
 **Dead at this door** (bricks cited on the carrying pages, never
 re-walked): every finite/local reset-transcript bound (L582 +
@@ -108,4 +135,21 @@ mechanisms asserting growth faster than the value (the MIN-GAP
 ceiling); the nu-for-S switch as a WEAKENING device on the
 countermodel side (S bounded forces nu bounded but not conversely —
 gaining nothing there without a 1/A_min bound; as the TARGET it is the
-bar's own clause 1).
+bar's own clause 1). Added by the 4.4 chain (bricks on the chain's
+record, each with a computed witness): **the excursion-count
+composition** (leaving the width-L3 band is free — log2 A moves by
+0.585/−1 per step, measured maximal band-narrow intervals median 5 on
+random orbits, so boundary count is Theta(p) and no per-boundary cost
+survives); **the F-D-pricing composition** (deviations force nothing
+about depth — the corridor bounds depth from above and the
+clause-(iii) enemy is bounded-depth by hypothesis); **the
+entropy-rate composition as a standalone closer** (the forced rate
+degrades exactly where the enemy lives: the enemy spends all but
+O(p^{2/9}) of its clock high, where Lambda ~ log2 x is weak); **the
+contiguous-dwell dichotomy as posed** (the U' fence is saturable: a
+schedule with one language violation per 35 letters admits no clean
+rung window at any rung, scale, or intercept, and satisfies every
+word-level ledger — the word-free reading is trivially true and feeds
+nothing). Reopening for the last: verify L581's S-escape along the
+saturating schedule (the one unverified leg, bounded, named on the
+chain's record).

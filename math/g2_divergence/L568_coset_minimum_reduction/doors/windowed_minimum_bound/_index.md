@@ -109,9 +109,14 @@ the clause is not word-vacuous. The surviving enemy space splits by the
 thin-funding dichotomy recorded on the
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
 lead: band-narrow (width <= L3) countermodels are mechanical by L320(c)
-and sit in L261 Theorem-Z terrain (dead below base 2^24699 at the
-certified rungs); band-wide countermodels buy entropy but pay the F-D
-graded altitude budget.
+and are DEAD in the values form at every scale, intercept, and rung
+([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+superseding the earlier 2^24699 certified-rung frontier); band-wide
+countermodels buy entropy but pay the F-D graded altitude budget. The
+exact surviving obligation — the (RES) statement, with the
+saturating-schedule verdict that word-level ledgers alone do not
+self-contradict — is recorded on
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Design fences on future candidates (test before pricing; each one line
 on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
