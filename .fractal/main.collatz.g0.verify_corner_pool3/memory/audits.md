@@ -4,7 +4,7 @@ desc: Attached-audit verdict ledger for the verifier's report and harness.
 tags: []
 sources: []
 created: 2026-07-30T06:50:24Z
-updated: 2026-07-30T07:44:45Z
+updated: 2026-07-30T08:40:39Z
 ---
 
 # audits
@@ -156,3 +156,95 @@ updated: 2026-07-30T07:44:45Z
   (so the hashed surface is the tracked project diff — the report's L573
   extension — plus the untracked `harness/` files, memory and the node
   tree, including the gitignored `harness/L573/__pycache__/`, excluded).
+
+- **EXECUTE candidate presented for attached AUDIT — L574:**
+  `refuted-as-stated`. The repaired Theorem G, the exact (G2) threshold
+  139, the infinite-tail expm1 enclosure, and the complete depth-2
+  9654/741/0 census all survived; the row fell on the frozen
+  `_refutation.md` counterexample passage's parenthetical "the exact
+  rational value is below 2^30" attached to the displayed q-power bound
+  2^74(q^28 + 2q^400) + 1/2, whose exact floor is 221648310657874607
+  (between 2^57 and 2^58); the frozen `_proof.md` "both signs" description
+  of the 2,014,585-word control is also false (the program skips the 953
+  nonpositive-Delta words of the 2,015,538-word cube). Part (e) fails
+  under both the current-ledger and strict batch readings (L575 tier 0
+  live; batch-internal L575 filed refuted-as-stated in row 1). Central
+  rerun: `python3 harness/L574/statement_surface_attack.py --repo-root .`.
+  This is the product under audit, not the attached AUDIT verdict.
+
+- **Claude Fable 5 (claude-fable-5), attached AUDIT.** 2026-07-30T08:40:39Z.
+  Label `40.3`. Central product: the L574 section of `report/report.md`
+  (opening verdict paragraph + parts (a)–(e), pre-adjudication verdict
+  `refuted-as-stated`) with `harness/L574/` and the report header's L574
+  path/isolation extensions. Verdict: **SURVIVED** — not refuted by this
+  pass, never "verified". Reasons, each from output produced fresh in this
+  seat under `tmp/audit/40_3/`:
+  (1) Contract clause-by-clause against `wiki/nodes/verify.md`: the
+  L574 (a)–(e) headings all present (grep count 5); exactly 16 checklist
+  bullets matching the 8 canonical modes + 8 named patterns enumerated
+  from the wiki page; verdict words spelled in full; the (e) dual reading
+  filed with the live-parent read re-run by this seat
+  (`git show main.collatz.g0:math/lemmas.md` — commit `60088d04…`, SHA-256
+  `54497dcb…`, L2 tier 2, L119/L183/L229/L369/L370 tier 1, L575 tier 0,
+  zero `standing: stale` — every cell of the report's table matches); the
+  40.3 independence subsection carries the isolation facts as command
+  output with per-file extraction digests; rows 1–2 untouched (the diff's
+  single deleted line is the header's preserved-code list rewritten to
+  append the L574 files).
+  (2) The verdict-bearing attack re-ran fresh: REFUTATION EXHIBITED with
+  floor 221648310657874607 and the 2^57..2^58 bracket; the one-token
+  2^30→2^58 control prints CONTROL FLIPPED. This seat re-verified the
+  byte-fact independently of the harness (`git show` of the pinned
+  `_refutation.md`) and recomputed every candidate antecedent with its own
+  Fraction arithmetic: the displayed quantity (2^57.6), the margin
+  (2^55.9), the first term (2^57.6), and x−F at the witness are all NOT
+  below 2^30; the only truth-making reading (the neglected q^400 term plus
+  1/2, ≈ 0.5) is implausible as intent because the docket's misrendered
+  3^{-28} expression evaluates to 825704301 — just under 2^30 — the
+  forensic source of the false figure, which the report itself exhibits.
+  Corroboration found by this audit and not needed by the report: the same
+  passage's chain link "2^74 q^28 < 2^{102−44} / 2^{14}" (= 2^44) is also
+  false by ~2^13.6 — the "exactly checkable" chain fails on its own bytes.
+  (3) The independent harness re-ran fresh from this seat: the real run
+  exits 0 with ALL CHECKS PASS (floor(T), 25 base floors with the 0.0195
+  tightest margin at t=20, threshold 139 binding at 138/139, staircases
+  150/302 and 163/313, census 9654/741/0 with worst pair (5,119) and
+  witness (28,400), row-for-row match against the regenerated author table
+  `3af2b455…`, expm1 shortfall bracketed strictly inside (2^522, 2^523),
+  small-cell 2015538/2014585/953 with 1003 fires and 0 false kills,
+  saturation, twins); the controls run prints exactly ten CONTROL FLIPPED
+  rows and ALL PLANTED CONTROLS FLIPPED — no decorative leg (the attack
+  script itself fails loudly if the needle sentence is absent and its
+  control must remove the attack). The E-105 vs E-155 width discrepancy
+  this audit chased resolves cleanly: E-105 is the 170-digit outer
+  bracket printed by the real run, E-155 the 220-digit crosscheck
+  interval in `author_own_interval_crosscheck.txt`; identical mantissae
+  are structural (same directed-ulp budget at shifted precision).
+  (4) Classification is canon-consistent: `verify.md`'s demotion-on-sight
+  rule reads "wherever found", covering the claim package's refutation
+  page, and rows 1–2 set the precedent (artifact sentences refutable as
+  claims; both audits SURVIVED). The report states the exact scope in its
+  opening paragraph (mathematics survived; the needed < 2^58 bound
+  survived; the false sentences are the refuting surfaces) and asserts no
+  tier motion. The author-subcheck vacuity finding (zero
+  certificate-eligible integral inputs in the small-cell control) is filed
+  as a finding under the decoration mode, exactly where the contract puts
+  it. No tracked-file label correction was needed (verdict not REFUTED;
+  the only tracked change is the report itself plus node memory).
+
+- **Fingerprint for the 40.3 entry (audited-state token), recorded after
+  all its writes:** `e3bd35ab45db57f94216a3369dcb26db6747b646`, produced
+  by exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool3/.fractal/main.collatz.g0.verify_corner_pool3`
+  (so the hashed surface is the tracked project diff — the report's L574
+  extension — plus the untracked `harness/` files and the 40.3 plan's
+  absence from the hash via the node-tree exclusion; memory and the node
+  tree excluded).
