@@ -7,12 +7,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T00:02:25Z
+updated: 2026-07-30T01:20:48Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|..]]
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/cycle_lineage_prior_pass/_index|cycle_lineage_prior_pass/]]: Report of facts from the Steiner/Simons–de Weger/Hercher cycle
+lineage, primaries fetched: the founding and current Baker-method
+applications to 3x+1 are cycle-closed at every load-bearing step;
+no per-hop or open-window statement, no digit/run-structure
+anticipation of the two-run collapse, no anchor-block/stretch-exit
+vocabulary. The lineage's reduction technology (champion tables,
+inhomogeneous lattice reduction) is the transportable half; the
+divergent-side sweep of the Evertse/ESS citation graph remains a
+separately owed pass.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,
