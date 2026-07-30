@@ -12,6 +12,49 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- FOURTH recording, three-item mint-hardening + dock-re-pose queue (a
+  guard-boundary descent leg, an exhaustive twelve-rung floor scan
+  through a 1040-bit conductor, and a three-candidate sign-sensitive
+  dock probe with a pre-committed refutation-first null battery at two
+  full odd-seed domains plus a per-seam fibre census): EXPERIMENT line
+  ≈ $6.7 — far under the $20 line; the seat spent its slack on the
+  precommitted Q3 adversarial deepening instead of the below-line
+  exploratory item (correct per the plan's value order). All probe
+  scripts CLI-parameterized and fast at their registered domains
+  (0.1–7.6 s each) — filing them as evidence legs driven at FULL
+  registered domains cost nothing this time (driver total ~25 s).
+- SEAT BEHAVIOR (hardened lesson): the codex seat PURGES tmp/experiment/
+  WHOLE at step start — not just the dispatch copy: the PRIOR pass's
+  probe scratch (probes_cg, its MANIFEST, verification.log, SUMMARY)
+  was destroyed before the new queue ran. Nothing durable was lost
+  because the prior decisive artifacts were already FILED in-repo at
+  REVIEW the same iteration they were produced. LAW: never leave a
+  decisive artifact only in tmp/experiment/ across an iteration
+  boundary; quote wider-run numbers into route-page prose at the same
+  REVIEW that grades them. A falsified-as-probed probe script exits 1
+  by design — evidence drivers must accept the expected exit and
+  assert the JSON verdict fields.
+
+- THIRD recording, three-probe center-gate queue (a breadth+repair
+  descent-law probe, a floor probe plus a full 2^22-seed C++ dock scan
+  with an independent Python audit, an exhaustive S-unit enumeration
+  with an analytic deepening + refutation-first self-audit + two
+  extended exact scans): EXPERIMENT line $17.42 / 64 min wall. Front
+  line items: PREPARE 2.77 + SYNC 0.55 + PLAN 3.40 + SURVEY (no launch:
+  verify + manifest addendum) 3.43 = $10.15 through SURVEY. The plan's
+  $13-25 EXPERIMENT band held; whole-shape projection ~$55 with a heavy
+  REVIEW (three re-grades + a 6-file evidence dir + route-page folds +
+  gates + digest).
+- Seat behavior worth knowing (this recording): the seat writes
+  per-item PRECOMMIT.md files BEFORE examining output, HARD-GUARDS its
+  probe scripts against non-registered domains (a re-run with different
+  flags refuses — copy evidence legs at the registered domain), ships a
+  MANIFEST.sha256 + verify_run.py cross-check, and can produce
+  proof-grade analytic deepenings with self-run adversarial audits —
+  grade those as candidate proofs (audit owed), never as verified.
+  Registered-domain legs re-run FAST (all four this queue in ~3 s
+  total), so evidence drivers can carry the full registered domains.
+
 - SECOND recording, five-item queue (comparator probe with deepening
   census, escape-profile search, packing steps with word controls,
   conditioned-ratio statistic, hardening tail): EXPERIMENT line
