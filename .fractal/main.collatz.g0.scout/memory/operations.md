@@ -62,6 +62,16 @@ iteration to a no-launch grade/file pass instead; (3) a filing-debt
 iteration (the current state) is exactly that no-launch pass: fund
 filing FIRST, fan out only if the ceiling still carries it whole.
 
+## PREPARE-brief miss record (spot-check rule)
+
+One recorded miss: a merge delta on the scout's own filing ground (L526's
+`one_object_reduction` lead, 63-line sharpening — D4 regularly-varying
+floor; open escape re-posed as tube-form level-uniformity contents) rode
+only PREPARE's outbox message, not `tmp/prepare_deltas.md`. PLAN read the
+diff itself; parent-pen context, no scout obligation, surfaced to the
+parent on the radio. Single occurrence — recurring misses are canon-revision
+evidence for the operator, never a license to re-pin mid-run.
+
 ## Step-budget doctrine applied
 
 When the fan-out overruns its line, the protected tail is REVIEW + COMMIT

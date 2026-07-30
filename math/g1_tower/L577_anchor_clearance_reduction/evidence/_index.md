@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-07-29T23:41:42Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction/evidence
@@ -22,6 +22,13 @@ The weakest-joint probe: six exact-integer checks of the reduction's own
 statements plus six mutation controls (fourteen recorded booleans -- the tail
 truncation and the domain-size guard emit their own) -- exit 0 = every check
 passes and every control fails as designed; writes `output/results.json`.
+
+[[g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+adversarial pass adjudicated the pre-repair statement
+refuted-as-stated -- seed 27 gives a hop satisfying reset and carry
+simultaneously -- while the anchor formulas, hop identity, and
+tending equivalence survived; the repaired statement on the card
+consumed those findings. Anchor-jump route, mutation-controlled.
 
 ***
 

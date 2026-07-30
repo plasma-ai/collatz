@@ -86,3 +86,21 @@ and HELD — its trigger (the O′-lot verdict) FIRED at RESOLVE, so 5.5
 prices it with the verdict in hand. Child `verify_d1d3_thmr` delivered
 both lots and signed off at $36.70 of $250 (7x under cap — steward
 pricing can come down: next verify steward priced at ~$100–150).
+
+## 5.5 (recorded at REVIEW, 2026-07-29)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | ~$2.4 | on target |
+| SYNC | $0.6 | ~$0.5 | on target |
+| PLAN | ~$8 | ~$6.6 | heavy report/canon reads; fine |
+| ATTACK | $15 ± 7 | $18.26 | just over midpoint; two mint trees + probes + extractor staged whole |
+| CONVERGE + RESOLVE | $30 ± 12 | ~$46 by budget delta | over the band CARRYING the problem: CONVERGE upgraded L586 to the full-interface form (N1), killed two walling shortcuts (N2), produced the clause-(iii) lead (N3), and caught the extractor blocker (C7); RESOLVE settled option-1, re-homed the door-ladder filings, and repaired the grading-record path hazard. Attack-grade spend per the charge; price $35 ± 15 when the pose hands CONVERGE a two-mint dossier |
+| REVIEW | $24 ± 8 | ~$18 (in flight) | filings were byte-ready from RESOLVE (copy + 3 patches + descs); the staging division worked — keep it |
+| MANAGE | $10 ± 4 | pending | steward-2 spawn + battery + spawn_check gate |
+| COMMIT | $2.5 | pending | three radios (third = g0, justified addition) |
+| **Envelope** | **~$95 (75–120)** | **~$95–100 projected** | inside range; the RESOLVE-stages/REVIEW-copies division halved the REVIEW line — adopt as the standard shape for filing-heavy iterations |
+
+Spawn ledger: steward #2 priced $150 cap at PLAN §3, spawn executes at
+MANAGE this iteration (pin = the 5.5 REVIEW commit). Both 5.5 mints ran
+green from their filed corpus locations under this seat.

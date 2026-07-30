@@ -254,3 +254,87 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.4
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-30T01:19:24Z
+
+Central claim audited: **the corrected all-rung theorem chain at candidate
+proof — (Lemma P) at every supercritical convergent rung (h,q) of log2 3
+with successor (h',q'), the canonical word W agrees with the aligned
+mid-cell profile on [1, h+h'−2] with W(0)=0 ≠ C(0)=1 and first break at
+h+h'−1, both endpoints exact under minimisation over all h phases;
+(Lemma D+) (ln2/2)·2^h/q' < D < 2^h/q' at every rung, no Baker input;
+(Theorem C) for h' ≥ 8, with M = q'(2^{h'−2} − 2q) and
+B_safe = ⌊log2(M−1)⌋ ≥ h'−2, every B ≤ B_safe has D·2^B + c_max < 2^N, so
+by L261 Theorem A (tier 2) no positive integral T-orbit window with
+entering value ≤ 2^B realises W(1..N) — every fixed scale served, (R-a)
+dissolved; (Theorem U/Corollary U′) the intercept quantifier is absorbed
+by the in-corpus occurrence input (L346's package) at a measured one-bit
+price, dissolving (R-b) in the values form — the band-narrow half of
+clause (iii)'s enemy space dies at every scale and every intercept —
+PLUS the brick that the plan's advertised simple ceiling
+⌊N − log2 D⌋ is not an identity (exact integer counterexample at (3,2):
+true ceiling 8, formula 9; only failures D = 1, i.e. (1,1) and (3,2)).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I walked Lemma P's genuinely new step myself —
+the r=1 residue case (mq ≡ 1 mod h ⟺ m ≡ h_− mod h; the largest such
+m ≤ h+h'−1 is exactly h'; h'ε < 1 from the determinant h'q − hq' = 1),
+and the exactness of the break at m = h+h' via h'ε + hε' = 1 with strict
+error decrease. Sound. (ii) I walked Theorem C's inequality chain
+independently (2^B ≤ M−1 ⟹ D·2^B + c_max < 2^h(2^B/q' + 2q) ≤ 2^{h+h'−2};
+B_safe ≥ h'−2 via 2q < 2h' < 2^{h'−3} at h' ≥ 8, q' ≥ 2) and re-derived
+the (3,2) rotation constants {5,7,10} by hand from map composition.
+(iii) Fresh computation, this session, my own implementation written
+from the draft's statement alone (`tmp/review_scratch/
+l584_review_check.py`, exact integers, no code shared with any upstream
+driver): 39/39 PASS, exit 0, judged from my own printed output — the
+plateau and first break at all four rungs through (1054,665), the
+exhaustive 84-phase minimum at (84,53) giving (1,2,0,1) at the four
+endpoints, the (3,2) brick (fires at B=8, fails at B=9, advertised 9,
+corrected formula 8), Theorem C's exact fire at B_safe = 491 with the
+true all-rotation c_max, the conductor sandwich both sides, and the
+prefix d=1 kernel-safe anchor 208.
+
+Chain integrity: all three records carry the current `4.4` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (harness attribution gap, recorded by CONVERGE) but the
+staged `.codex/` session rollout matches the codex pin — recorded as a
+gap, not a drop. No record failures this iteration.
+
+Scope notes: RESOLVE's three adjudications (entering-value clause
+overstated — exact per-rung side condition staged; U′'s pigeonhole bound
+repaired by integrality; the deviation-rate gloss replaced by the exact
+Λ = (2+a_{k+2})h' + 2h − 3) all narrow rather than overturn and their
+repairs are applied at filing. The contiguity dichotomy is settled
+DO-NOT-FUND by RESOLVE's saturating-schedule witness (its one unverified
+leg — L581's S-escape along the schedule — is named, bounded, filed as
+the reopening check). The tail-level sentence is L362's (tier 1), never
+claimed here; novelty is confined to the composition (values form, all
+scales, all intercepts, no CF-growth hypothesis). Everything files at
+tier 0 / candidate proof; the L584 mint is this REVIEW's decision; new
+id block L643–L667 granted (D37EFF2F), L581–L584 stand. Garcia-Tal
+custody fence (2172DD6A) honored: nothing filed cites or scaffolds on
+that candidate.
+
+**Fingerprint addendum.** Audited-state token:
+`a5a88d7374f54a0458a486ef135c63533261530a`, computed after all REVIEW
+writes (the L584 mint with evidence, the g2z_all_scale re-scope, the
+mechanical_pad_z_exposure supersessions, the h2_cap_div enemy-map/(RES)/
+dead-list update, the windowed_minimum_bound clause-(iii) update, the
+map-of-record entry 3 update, the SP2 clause, the L393(b) repair, both
+adoptions, the generated-view regenerations, memory fold, and both
+post-mortems) with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

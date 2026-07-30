@@ -38,7 +38,11 @@ accumulation — the accumulation reading is the merely-unbounded overlap
 io/accumulation statement for the full orbit; vocabulary only).
 Monotonicity makes the escape-witnessing V an up-set, so ONE absolute
 `V_0` suffices for the whole kill (the uniform-V0 gift; larger V_0 is
-strictly weaker). Face-free packaging (one line from THEOREM U,
+strictly weaker). Quantifier honesty: the kill itself is per-orbit
+(∀orbit ∃V); the uniform form (∃V_0 ∀orbit) is STRICTLY STRONGER — the
+gift is a license to AIM at the uniform form, whose proof would close
+the kill; its failure would not refute the kill, and the converse
+direction is not claimed. Face-free packaging (one line from THEOREM U,
 [[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1):
 `odd(3^d·m − 1) = x'` — next-depth `> V` iff the odd part lies in the one
 class, uniformly in the gap; on the `g ≡ 1` face the target is the class
@@ -47,7 +51,10 @@ of `−1 = −3^0` in the `{±1}×⟨3⟩` address, and the demand pins
 modulus, with the exact self-referential step law
 `s' = −[dlog_3(odd(t)) + dlog_3(λ(t)/4)]`, `t = d − s`,
 `λ(t) = (3^t − 1)/t` — the next target is the dlog of the current
-tracking error.
+tracking error. (Display convention: `λ(t)` is NOT an integer in
+general — `t` can carry odd factors; the display is 2-adic. For even
+`t`, LTE gives `v_2(3^t − 1) = 2 + v_2(t)`, so `λ(t)` has `v_2 = 2` and
+`λ(t)/4` is a 2-adic unit whose `dlog_3` is defined.)
 
 ## The factorization along the docket
 
@@ -120,3 +127,30 @@ counting slack consumed anywhere (escape needs a theorem-shaped
 exception per suffix, never density). The whole frame transports to
 `3n + c` with pole `−c`; as a divergence-only statement it declares its
 integrality consumption rather than claiming sign magic.
+
+## Grade (the owning front)
+
+**ADOPTED onto L527's ladder**, after a challenge pass of record: the
+cylinder identity, the up-set step, Fork B's zero-bridge sufficiency,
+and `λ(t)`'s 2-adic coherence were each walked and hold; the two page
+repairs above (quantifier honesty; the `λ(t)/4` display convention)
+landed at adoption. The falsification honesty on this page (the `V = 3`
+pinned self-loop; the survivor's non-realizability with coefficient
+`−49`) is load-bearing — preserve it verbatim in any revision.
+
+**Portfolio flag: this route is the seed of the second end-to-end map**
+on L527's ladder — a genuinely distinct frame from
+[[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]]
+(fixed-target 2-adic escape vs. financing rate); its factorization
+section above is already map-shaped (Fork B = g1's fixed-target face,
+Fork C priced at g2). Promotion to the map form rides the next
+reconciliation pass.
+
+**Cross-pointer (the frozen stratum).** The one place per-hop L328 acts
+(the frozen-hop crash on
+[[g1_tower/L579_bounded_recycling_exclusion/leads/nonincreasing_bank_tail_exclusion/_index|the
+non-increasing-bank lead]]) bounds frozen landings at
+`d' < log2(1080) + 13.3·log2(d)`: frozen hops cannot supply the deep pd
+returns Fork B hunts, so the survivor census may exclude `m' = m`
+transitions a priori (three solution types on
+`m <= 2000, g <= 64, d <= 400`).

@@ -16,26 +16,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-29T18:45:47Z
+updated: 2026-07-29T22:05:55Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma
 
 [[g2_divergence/L566_carry_four_gap_reduction/routes/_index|..]]
 
-[[g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence/_index|evidence/]]: Machine evidence for the rung-quantifier determination: the
-pointwise deficit comparison, the telescoping supply bound
-against divergent dyadic demand, the Q3 margin ratio and its
-exact witness depths, finite exceptional-set accounting, and
-all-exponent certificates for the two RIDER fence facts --
-3^{2k_1} is never |2^A - 3^K| (sharp: 3 = |2^2 - 3^0| is), and
-<8> has index 3 in <2>. The depth-to-rung interface extension
-computes typed transported-class specimens, sample orbit depth
-events, L543(e)'s exact supply ceiling, the rung/sign dependence
-of the computed classes under L568 (BOTH SIGNS)'s split
-condition, and the reduced-conductor separation of the
-exchange-weld family. Exact integers and Fractions only; nine
-mutation controls; exit 0 = green.
+[[g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma/evidence/_index|evidence/]]: Machine evidence for the rung-quantifier determination: exact
+arithmetic pricing the three quantifier readings, all-exponent
+certificates for the two RIDER fence facts, typed weld-interface
+specimens, a complete finite pivot-word census probing
+conductor-reduction stability (label lifts, ladder-gcd overlap,
+sign splitting, the Euler obstruction), and repetition invariance
+of the reduced exchange datum. Exact integers and Fractions;
+fourteen mutation controls; exit 0 = green.
 
 ***
 
@@ -277,6 +272,222 @@ must meet all five obligations below.
   `#starts <= max(1,2^{j-E-l})`. This is a ceiling only. L545(d)
   and L548 FENCES supply no pointwise/windowed-minimum floor, so no
   nonemptiness or multiplicity floor is part of the schema.
+
+### Reduction-stability determination for the two transport arms (lead, finite)
+
+The proposed “no unreduced avatar” reason for choosing the widening arm is
+false; the corrected obstruction is **noncanonical lift plus missing recursive
+compatibility**, not nonexistence.  Use the notation recorded by the
+[[g2_divergence/L567_deep_funnel_identification/routes/exchange_weld/_index|exchange-weld
+route]]: \(D_P=2^{A_P}-3^{|P|}\),
+\(h_P=\gcd(c_P,D_P)\), \(d_P=|D_P|/h_P\),
+\(c'_P=c_P/h_P\), and reduced label
+\[
+  \ell_{P,m}=-c'_P2^{-A_Pm}\pmod {d_P}.
+\]
+Normalization does make \(\ell_{P,m}\) a unit modulo \(d_P\).  But for every
+odd divisor \(d\ge3\) of \(D\), reduction
+\((\mathbb Z/D\mathbb Z)^\times\to(\mathbb Z/d\mathbb Z)^\times\) is
+surjective: prime-power by prime-power, lift the prescribed unit on primes
+dividing \(d\), choose \(1\) on the other prime powers of \(D\), and apply
+CRT.  Since the image of \(\langle2\rangle_D\) is
+\(\langle2\rangle_d\), every reduced unit coset has at least one unreduced
+unit-coset avatar.
+
+The failure is already visible without that general observation.  For
+\(P=(1,5)\),
+\[
+ (c_P,|D_P|,h_P,d_P,c'_P)=(5,55,5,11,1),
+ \qquad
+ \ell_{P,1}=6\pmod {11},
+\]
+and the same formula gives the unit \(6\bmod 55\).  At the recorded pivot
+\(P=(2,2,1,2,1,2,2,1,2)\), the recomputed data are
+\[
+ (c_P,|D_P|,h_P,d_P,c'_P)=(81725,13085,5,2617,16345).
+\]
+Its \(m=1\) label \(2016\bmod2617\) has the four unit lifts
+\[
+ 2016,\ 4633,\ 9867,\ 12484\pmod {13085};
+\]
+they lie in four distinct \(\langle2\rangle\)-cosets, with respective coset
+minima \(7,11,31,73\).  Those minima only distinguish the four lift cosets;
+they are calibration, not a pooled consumer statistic or a bound.  Thus
+existence of a lift does not select the raw coset, much less identify it with
+L568 (RECURSIVE DOMAIN)'s predecessor-bearing class.
+
+**The widening arm's corrected price.**  A widened (W-DOM) must state an
+admissibility predicate for reduced-pivot data, not merely replace \(D_k\) by
+an arbitrary odd modulus.  At minimum it must carry: a positive-letter pivot
+\(P\) with \(d_P\ge3\); the run index \(m\); the single label
+\(\ell_{P,m}\langle2\rangle\); the sign separately under
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]] (BOTH SIGNS);
+an actual exchange-affine orbit certificate on the admissible side; and the
+offset, chain-deduplication, prime-family, and index data required by L568
+(SHAPE UNIQUENESS).  If recursion is to survive, it additionally owes its own
+predecessor rule: L568 (RECURSIVE DOMAIN)'s \(D_{k-1}^{-1}\) law is stated
+only on the unreduced ladder and supplies none for these data.
+
+**The reduction-step arm's corrected price.**  It must relate a reduced
+pivot datum to an admissible L568 rung and select a raw coset lift compatible
+with \(C_{k,s}\), its predecessor, and its sign.  Surjectivity supplies only
+existence of some raw avatar; the four pivot avatars show that it supplies no
+selection.  The exchange-weld route's recorded convergent-word/L337-N5
+restriction remains a candidate word-level selector at that page's recorded
+standing; it is not consumed here.
+
+**Conductor-overlap census.**  The default exact leg exhausts every positive
+word with \(|P|\le9\) and \(A_P\le24\): 2,579,129 words, of which 2,579,096
+have \(d_P\ge3\).  For each nondegenerate word it computes
+\(\gcd(d_P,L)\) against the four ladder specimens \(L\).  The complete
+nonzero histogram is:
+
+| ladder \(L\) | \(\gcd(d_P,L):\) number of words |
+| --- | --- |
+| \(5\) | \(1:1915833,\ 5:663263\) |
+| \(13\) | \(1:2004628,\ 13:574468\) |
+| \(7153\) | \(1:2340397,\ 23:138130,\ 311:100569\) |
+| \(5077565\) | \(1:1747730,\ 5:663206,\ 71:168103,\ 355:57\) |
+
+So the pivot's coprimality with \(7153\) is not systematic.  Exact equality
+already occurs at \(d_{(3)}=5\) and \(d_{(4)}=13\); \(P=(8)\) gives
+\(d_P=253\) and overlap \(23\) with \(7153\).  The reduction-step arm is
+therefore **stratified**: equality/divisibility/CRT candidates exist on
+overlap strata, while the coprime residual (including the recorded pivot
+against all four ladder specimens) still needs a word/label selector or
+widening.  The finite census constructs neither bridge and makes no
+all-exponent claim;
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](d)'s
+Baker/EIM fence remains untouched.
+
+**Repetition invariance, and what it does to the overlap strata.** The census
+strata are not an unstructured pile: they are generated by repetition. Write
+\(Q\) for a word of length \(q\) and budget \(A_Q\), and \(P=Q^{r}\). The
+carry convention gives a concatenation law
+\(c_{wQ}=3^{q}c_w+2^{A_w}c_Q\) — split the defining sum at the join, where the
+left block contributes \(3^{q}c_w\) and the right block contributes
+\(2^{A_w}c_Q\). Iterating it, and using
+\(x^{r}-y^{r}=(x-y)\sum_{j}x^{j}y^{r-1-j}\) at \(x=2^{A_Q}\), \(y=3^{q}\),
+\[
+  c_{Q^{r}}=c_Q M_r,\qquad D_{Q^{r}}=D_Q M_r,\qquad
+  M_r=\sum_{j=0}^{r-1}2^{jA_Q}3^{q(r-1-j)}>0 .
+\]
+Since \(\gcd(aM,bM)=M\gcd(a,b)\) for \(M>0\), the reduction divisor scales,
+\(h_{Q^{r}}=M_r h_Q\), and therefore
+\[
+  d_{Q^{r}}=d_Q,\qquad c'_{Q^{r}}=c'_Q,\qquad
+  \ell_{Q^{r},m}=\ell_{Q,\,rm}.
+\]
+The reduced conductor, the reduced numerator, and the label orbit are
+invariants of the word's primitive root; repetition only rescales the run
+index. This is elementary algebra over the
+[[g2_divergence/L567_deep_funnel_identification/routes/exchange_weld/_index|exchange-weld
+route]]'s own identity display and consumes no Diophantine input, so
+[[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](d)'s
+Baker/EIM fence is untouched. The same phenomenon is recorded, in its own
+coordinates and at its own standing, by
+[[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], whose
+one-period data \(V_k,U_k\) likewise do not depend on the pivot-run
+multiplicity; the statement here is its exchange-side counterpart and is
+cited, not derived, from that row.
+
+Three consequences price the arms more sharply than the raw census does.
+
+*The exchange datum is well defined on words.* The identity is indexed by a
+pair (period, multiplicity), so applying it to a given word requires choosing
+that factorization. The invariance says the choice does not matter. A widened
+(W-DOM) may therefore carry the primitive root and the run index separately
+without ambiguity — but it gains nothing by admitting repetitions, since they
+carry no new reduced datum.
+
+*The grid's exact-equality witnesses are repetition orbits.* On the declared
+grid, every genuinely reduced word (\(h_P>1\)) whose reduced conductor equals
+one of the four ladder specimens is a proper repetition: nineteen words with
+\(d_P=5\) (the powers \((3)^{r}\) and the repetitions of the length-3
+budget-5 words) and five with \(d_P=13\) (the powers \((4)^{r}\)); no
+primitive word on the grid does it. The strongest-looking bridge candidates
+are thus the repetition orbit of data already present at their roots, and by
+the invariance they transport nothing new. The two witnesses worth citing are
+the shortest of them, \(P=(3,3)\) with
+\((c_P,\lvert D_P\rvert,h_P,d_P,c'_P)=(11,55,11,5,1)\) and \(P=(4,4)\) with
+\((19,247,19,13,1)\) — genuinely reduced, unlike the single-letter words
+\((3)\) and \((4)\), whose equality is the trivial \(h_P=1\) coincidence
+\(d_P=\lvert D_P\rvert\).
+
+*The census's coprimality at the deeper specimens is a grid artifact.* Any
+positive word of budget 19 and length 12 — for instance
+\((2,2,2,2,2,2,2,1,1,1,1,1)\) — has \(\lvert D_Q\rvert=7153\) with
+\(h_Q=1\); its square has budget 38, length 24, \(h_P=1055729\) and
+\(d_P=7153\) exactly. A genuinely reduced exact-equality witness at the
+(19,12) specimen therefore exists and sits just outside the declared grid, so
+the zero count at 7153 records the grid's size and not a structural
+separation. The reduction-step arm's price is unchanged by this: existence of
+a conductor match still selects no coset, and the finite census constructs no
+bridge.
+
+*Sign consequence.* Along a repetition orbit the L568 (BOTH SIGNS) flag read
+at \(d_P\) is constant, while the raw conductor
+\(\lvert D_{Q^{r}}\rvert=\lvert D_Q\rvert M_r\) grows without bound: at
+\(P=(1,5)\) the reduced conductor stays 11 while the raw conductor runs
+\(55,\ 4015,\ 261415,\ 16770655\), each with
+\(-1\notin\langle2\rangle\), so the merge repeats up the whole tower.
+Sixteen of the twenty-four exact-equality witnesses merge the two signs. The
+sign obligation is therefore not a corner case; it bites on exactly the
+stratum that supplies the candidates, and one coset per rung and sign is kept
+throughout — no pooled-over-cosets statistic is a consumer feed here.
+
+**Sign-site.** The \(+1\) enters through the periodic carry \(c_Q\): the
+invariance holds because \(c_{Q^{r}}\) and \(D_{Q^{r}}\) acquire the *same*
+factor \(M_r\), so the \(+1\)-carry's contribution to
+\(h_P=\gcd(c_P,D_P)\) is what makes the reduced datum a root invariant, and
+L568 (BOTH SIGNS) then reads that root's conductor. Nothing here constructs
+\({\cal R}\), bounds a windowed minimum, or spends the L544/L401/L548 margin.
+
+**Sign-split stability.**  It fails in one direction.  If
+\(-1\in\langle2\rangle\pmod {|D_P|}\), reduction proves
+\(-1\in\langle2\rangle\pmod {d_P}\); hence reduction cannot create a
+split.  It can merge one: for \(P=(1,5)\),
+\[
+ \operatorname{ord}_{55}(2)=20,\quad
+ 2^{10}\equiv34\not\equiv-1\pmod {55},
+ \qquad
+ \operatorname{ord}_{11}(2)=10,\quad2^5\equiv-1\pmod {11}.
+\]
+Thus the signs split at raw conductor \(55\) and coincide at reduced
+conductor \(11\).  On the full grid, 28,258 of the 296,173
+nondegenerate genuine reductions \(h_P>1\) have this raw-to-reduced merge.
+The exact specimen table is:
+
+| modulus | \(\operatorname{ord}(2)\) | \(-1\in\langle2\rangle\) | signs split |
+| --- | ---: | --- | --- |
+| pivot raw \(13085\) | \(1308\) | yes | no |
+| pivot reduced \(2617\) | \(1308\) | yes | no |
+| pivot cofactor / ladder \(5\) | \(4\) | yes | no |
+| ladder \(13\) | \(12\) | yes | no |
+| ladder \(7153\) | \(1705\) | no | yes |
+| ladder \(5077565\) | \(1001140\) | no | yes |
+
+Consequently neither arm may inherit the rung's sign flag: the widened
+admissibility predicate recomputes it at \(d_P\), and a reduction step proves
+sign compatibility for the selected pair.  This keeps one coset per rung and
+sign; no pooled-over-cosets statistic is a consumer feed.
+
+**Recorded family-membership obstruction, recomputed.**  At modulus \(2617\)
+the Euler exponent is \(1308\), and
+\[
+ (-1)^{1308}\equiv2^{1308}\equiv3^{1308}\equiv1,\qquad
+ 2109^{1308}\equiv2616\equiv-1\pmod {2617}.
+\]
+Thus the exchange-weld page's normalized target remains outside
+\(\langle-1,2,3\rangle\) at that pivot.  This is a recomputation of that
+page's recorded finite certificate, not a new label-closure theorem.
+
+**Sign-site and fence.**  The \(+1\) enters through the periodic carry \(c_P\)
+inside \(h_P=\gcd(c_P,D_P)\), so it controls the reduction and the label whose
+lift must be selected; L568 (BOTH SIGNS) then reads the resulting conductor
+through its \(-1\)-membership test.  Nothing here constructs \({\cal R}\),
+proves a windowed minimum, spends the L544/L401/L548 margin, or weakens the
+single transported-coset quantifier.
 
 With that interface named, the two surcharge bridges are now
 well-formed **conditionals**:
