@@ -1,22 +1,31 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor
 desc: |
-  Open route (lead): SC_HIRC in least-realizer normal form — the cap is
-  equivalent to divergence (any rate) of the least integer realizing an
-  enemy prefix with given supercritical count — attacked through a
-  Q-twisted Stewart floor whose first missing lemma is a fixed-arity
-  anchor-pair elimination at tame-constrained S-unit conductors.
-  Pre-registered word-surrogate falsification probe; not yet probed.
+  Open route (lead): SC_HIRC in least-realizer normal form — the cap
+  is equivalent to divergence (any rate) of the least integer
+  realizing an enemy prefix with given supercritical count. The
+  displayed anchor-pair elimination form is FALSIFIED as probed: it
+  collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
+  tautology, and the normalized floor is empirically false; the
+  normal form stands, and the open content is a re-posed
+  value-bearing dock.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:55:00Z
-updated: 2026-07-29T19:55:00Z
+updated: 2026-07-29T22:06:35Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/evidence/_index|evidence/]]: Machine evidence for the route's probed obstruction: the displayed
+anchor-pair elimination form is degenerate — E = (3^o − 2^ℓ)x_s +
+2^ℓΓ collapses identically to 2^ℓ(x_{s'} − x_s), so the raw
+valuation floor is a word-level length tautology, and the normalized
+floor v2(x_{s'} − x_s) ≥ bank is false on integer and word data
+alike. Exact tabulation with identity and mutation controls.
 
 ***
 
@@ -50,13 +59,38 @@ skeleton, where the transport between consecutive anchors is the exact
 3-term form (3^o − 2^ℓ)·x_s + 2^ℓ·Γ (o odd-steps, ℓ total halvings, Γ
 the accumulated +1 carry — the transport form carried by
 [[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]'s closed
-form). FIRST MISSING LEMMA (the posed sub-problem): a fixed-arity
-anchor-pair elimination coupling the supercritical increment Δν banked
-between consecutive H2 anchors to v2((3^o − 2^ℓ)·x_s + 2^ℓ·Γ) at
-tame-constrained S-unit conductors |2^A − 3^K| — the door's conductor
-family entered from the H2 side. Divergence is consumed only through
+form). Divergence is consumed only through
 L581/[[g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]](iii);
 no new consumption.
+
+**The displayed elimination form is dead — the interval-length
+degeneracy** (machine evidence under this route's `evidence/`, exit 0 =
+green). The 3-term form collapses identically: with Γ = x_{s'} −
+(3^o/2^ℓ)x_s, E = (3^o − 2^ℓ)·x_s + 2^ℓ·Γ = 2^ℓ(x_{s'} − x_s), so v2(E)
+= ℓ + v2(x_{s'} − x_s) ≥ ℓ ≥ o ≥ b for every bank b of supercritical
+indices in the interval. The raw floor v2(E) ≥ b is therefore a length
+tautology holding on EVERY word realizer — it fires the realizer fence
+by construction and prices nothing about a fixed integer. Subtracting
+the tautological ℓ leaves v2(x_{s'} − x_s) ≥ b, which is FALSE on
+integer and word data alike: exact conditional tables over 13,513 anchor
+pairs (integer banks reaching 19) show minimum excess 0 at every bank
+threshold, with the first integer and first capped-word counterexamples
+both at bank 1, excess 0. Scope, exactly: what died is the displayed
+fixed-arity elimination instantiation at consecutive anchors — not the
+least-realizer normal form (untested), not comparisons across
+nonconsecutive anchors, and not a differently normalized value-bearing
+invariant not algebraically equal to interval length plus endpoint
+congruence.
+
+**RE-POSED MISSING LEMMA (the open sub-problem).** A value-bearing
+anchor invariant that (a) subtracts ALL interval-length valuation by
+construction, (b) exhibits an integer-side floor coupled to the banked
+supercritical increment, and (c) is absent on the word surrogates — with
+nonconsecutive anchor pairs and the conductor family |2^A − 3^K| entered
+from the H2 side both in scope. The elimination form must not be
+algebraically reducible to interval data plus the endpoint congruence
+x_{s'} ≡ x_s (mod 2^b) — that reducibility is exactly how the displayed
+form died.
 
 **Would-deliver.** The lemma chain (fixed-arity elimination → liminf
 accumulation respecting the infinite-excursion brick → f → ∞ → SC_HIRC)
@@ -74,18 +108,22 @@ route]]). Sign-site: the +1 carry Γ in the transport form's affine term —
 on the twin Γ changes sign and the elimination form does not transport;
 the CT cell is empty at c = −1 and the pose fails vacuously there.
 
-**Kill battery (pre-registered; the route is unprobed until it runs).**
-One exact script, falsification first: tabulate (Δν, v2 of the
+**Kill battery (pre-registered; run — the fence fired on the raw
+form).** One exact script, falsification first: tabulate (Δν, v2 of the
 elimination form, conductor tame-defect) per consecutive-anchor-pair on
 long-pd-record integer orbits AND on both word-level surrogates (the
 door's critical mechanical word and the capped (100)^∞ stream, L581's
 exhibits). PASS = the coupling is present on integer orbits and ABSENT
 word-level — a coupling visible at word level is dead by the door's
-realizer fence, by construction, and kills the route immediately.
-Creature: the elimination form consumes integer values (a rational
-periodic point never enters the conductor family); twin: vacuous
-(above); ghost: A, S, ν are undefined off T-orbits.
+realizer fence, by construction. The run's outcome is the degeneracy
+recorded above: the raw coupling is present on the word surrogates
+(forced algebraically), so the fence killed the displayed instantiation;
+the same battery re-arms against any re-posed dock. Creature: the
+elimination form consumes integer values (a rational periodic point
+never enters the conductor family); twin: vacuous (above); ghost: A, S,
+ν are undefined off T-orbits.
 
 **First increment.** Write the normal-form equivalence page (both
-directions, one page), then run the tabulation probe; both file under
-this route's `evidence/` when run.
+directions, one page) — untouched by the falsification — and pose the
+re-docked elimination invariant against the battery above; new legs file
+under this route's `evidence/` when run.
