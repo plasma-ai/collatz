@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T03:47:46Z
+updated: 2026-07-30T06:04:51Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -38,13 +38,13 @@ form. g1 is the posed sub-problem of record. Lead language
 throughout.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer/]]: Open route (tier-0 lead material): the center gate reduced to
-per-rung arc repulsion by an exact zero-loss descent equivalence —
-rung-k anchored windowed coset minima equal rung-(k-1) minima of the
-semiconvergent-error coset on an explicit arc, no discrete log — with
-three per-rung mechanism candidates (monomial-window floor, ESS
-rung-finiteness, two-log anchored base floor) feeding the
-rung-transfer induction toward (RES) on h2_cap_div. Probes
-pre-registered, not yet run.
+per-rung arc repulsion by an exact zero-loss descent equivalence (no
+discrete log), with three mechanism candidates feeding the
+rung-transfer induction toward (RES) on h2_cap_div. All three probes
+run: the descent law survives on its admissible domain, the floor
+survives with its D2 dock dead as posed, and rung-finiteness survives
+with a rank-8 candidate criterion awaiting independent audit; the
+open joints are the forcing side.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock, the DIV face killed directly as

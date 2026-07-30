@@ -1210,3 +1210,153 @@ the recorded deviation rule; surfaced to the parent in the digest.
   ⟹ divergent sum). Check CLOSED; the row's standing FLAG on L393(b)-(c)
   tier-0 load-bearing status is otherwise unchanged (tier 0 per
   math/lemmas.md).
+
+### Center-gate probe-queue execution pass (E1/E2/E3 run whole on the
+### detached exact-arithmetic seat; marks additive to the center-gate
+### survey rows above — no fan-out launched)
+
+Provenance: per-item PRECOMMIT.md written before output was examined;
+verdicts + scripts + tables under tmp/experiment/probes_cg/ while scratch
+survives (MANIFEST.sha256 + verification.log record a clean cross-artifact
+check). Decisive artifacts FILED in-repo at
+routes/center_gate_descent_transfer/evidence/ (main.py bare run exit 0;
+all four legs at their REGISTERED domains — the seat hard-guarded the
+scripts against non-registered domains). Parent relay A78A1367 (captain's
+rung-transfer program statement + the parent's rung_transfer_break
+outcome) engaged at grading below; the rung_transfer_break lead page
+itself merges at next PREPARE.
+
+- **center_gate_descent_equivalence** [mark, additive — PROBED: the
+  registered P2/M5 instantiation FALSIFIED-AS-PROBED; the pre-committed
+  guarded repair SURVIVED whole; grade stays WORTH A NODE with refine
+  consumed]. WHAT DIED: the P2 grid as registered — it omitted the AV
+  statement's own admissibility guard 2^T < D_{k-1}; at 16 large-T
+  nonsaturated cells the tolerance 2^T/(D_k D_{k-1}) was vacuous and all
+  eight random arcs "agreed" (results.json: p2.repaired_M5_failures) — a
+  grid defect (this node's own PLAN registration), never a law failure.
+  WHAT SURVIVED, on the repair pre-committed BEFORE its run
+  (REPAIR_PRECOMMIT.md: T in {4,8,16,32,64}, exact guard enforced, 32
+  fixed-seed arcs): 46 admissible cells, ZERO law failures (D1/D2/D2f/D4
+  passed 100% on the original grid too), ZERO mutation failures, ZERO
+  position-empty cells — M5 teeth restored: some arc escapes the
+  position-only tolerance in EVERY admissible cell, so the descent law is
+  position-AWARE on its admissible domain; M1/M2 bit everywhere; the
+  depth-budget law held exactly (registered first double-step survivor at
+  T = 2^16; M6 loss-teeth convicted); the independently implemented
+  old-route convention reproduced the recorded windowed table 18/18
+  including the tight 549 row (the windowed_table_pass read: agreement —
+  no flag); Poisson read no enemy-direction signal (7/18 original, 10/23
+  repaired cells below independent-uniform scale, two-sided; fair-sign
+  upper tail 57741/65536). refine: the admissibility guard 2^T < D_{k-1}
+  is PART OF THE STATEMENT — the mint spec proceeds on the guarded form
+  only. GRADED AGAINST THE RELAY (A78A1367): consonant — the descent
+  equivalence takes no integer lift of the transported carry and never
+  touches the dead previous-pinned-window MEMBERSHIP interface
+  (0/200000 at (46,29)->(65,41) and (65,41)->(84,53) per the relay); it
+  is exactly the re-anchoring shape the parent's named break leaves
+  alive; full census reconciliation (exact shifts 1686 / 1001113 /
+  1146192361748037144726; delta -27/-84 at the anchor-perfect pairs)
+  owed at next PREPARE when rung_transfer_break merges. Evidence FILED
+  (e1_admissible_repair leg + e1_descent_probe source). Not-probed mark
+  CLEARED.
+- **lemma_f_monomial_window_floor** [mark, additive — BOTH legs probed;
+  split verdict: the floor SURVIVED, the D2 dock is DEAD AS POSED — the
+  pre-registered death rule fired]. Leg 1: all 12 rung/label/sign cells
+  pass the sharpened exact form z|u| >= D_k - 3^b 2^i (stronger per-cell
+  than the coarse D_k/(2 D_{k-1})); the u = 1 smooth-label mutation
+  exhibits m = 0 exactly; all 11 rotations of the twin shortcut cycle
+  return with c_w = 139m; the load-bearing (19,12) cell: windowed min
+  361, exact stronger floor 3697/139, coarse floor 26, full-orbit min 1
+  at exponent 231. Scope honesty carried: the survey's "accumulated
+  non-unit e' products" never named a finite label set — only
+  {D_{k-1}, |e'_k|} was probed. Leg 2 (the D2 dock death test): DEAD
+  decisively on its registered finite shadow — ALL 2,097,152 odd seeds
+  scanned; docked events fill ALL 7,153 carry classes (2,799,430
+  per-time-deduped events; 1,675,895 reduced configurations vs the
+  declared polylog census 169); the same-(N,O) shuffled control also
+  fills all classes and MATCHES (exact sample TV 85450/1000000 <= the
+  pre-committed 1/5); the twin control is IDENTICALLY saturated (all
+  7,153; 1,955,724 events); the harsher global one-shot state dedup
+  still saturates both maps; the independently written Python audit
+  (direct big-int tame tests, direct per-N state sets, carry ledger
+  verified at 2,325,069 prefixes with zero failures, pd checked two
+  ways) reproduces the death at 6,637 classes > the pre-committed
+  0.9*7153 threshold on seeds < 2^16 alone. WHAT DIED: the dock as
+  posed — carry-class/folded-monomial-address compression at
+  (W, bounded-depth-horizon) granularity carries no information
+  (word-statistics-saturated AND twin-blind). WHAT LIVES: Lemma F's
+  floor (mint-ready — the first in-corpus lower bound for L568's
+  (MISSING) slot) and the EMPTY-II open remainder. refine: any
+  replacement dock must condition on data strictly stronger than
+  (W, depth horizon, folded monomial address) AND price the identical
+  twin saturation — a sign-sensitive state, per the route's sign-site.
+  Evidence FILED (e2_floor_probe leg + e2_dock_audit leg, the
+  independent-audit domain). Not-probed mark CLEARED.
+- **rung_finiteness_ess** [mark, additive — PROBED + DEEPENED:
+  SURVIVED-PROBE, and the seat produced a CANDIDATE PROOF (lead
+  language — independent audit owed) of a GENERALIZED consumption
+  criterion; grade strengthens as WORTH A NODE with the verification
+  docket now the posed sub-problem]. Finite sanity at (C,w) = (10^3,10),
+  nine rungs, exhaustive: 34,183 events — 23,200 at (5,3), 10,934 at
+  (8,5), 49 at (19,12), ZERO at EVERY rung (27,17) through (149,94);
+  34,018 nondegenerate / 165 degenerate; all step/gcd/sign controls
+  pass; the named kill condition did NOT fire (673 early-rung recurring
+  tuples, none across all eight nontrivial rungs); registered P2 branch
+  confirmed — the (19,12) principal small element's thirteen y = 1 hits
+  ALL fail the w = 10 window clause (the window/degeneracy machinery
+  excludes the known counterexample, as required). Deepening
+  (analytic_audit.md + the refutation-first ADVERSARIAL_AUDIT.md + the
+  primary ESS 2002 paper read from the held library PDF): (a) REPAIR —
+  the survey's rank-2 ambient claim is FALSE; the safe ambient group is
+  <2,3>^4 of rank 8, ESS Thm 1.1 still applies (bound exp(24^12*9));
+  finiteness unchanged; (b) the vague degeneracy step is REPLACED by an
+  exhaustive ten-pair table (any vanishing proper subsum of five
+  nonzero terms has a vanishing two-term subsum — complement argument);
+  (c) t = 0 forces D_{k-1} = 1 (finite initial exception; exactly the
+  40 observed); (d) conductor asymptotics from the Farey-interval bound
+  + the held L328 effective irrationality measure ONLY — the survey's
+  unverified Wu sharpening is NOT used; exponential gap growth beats
+  the L328-permitted polynomial partial quotients, giving
+  D_{k-1}/D_k -> 0; (e) one solution encodes at most one rung (2-/3-adic
+  valuations on the fourth coordinate). The ineffectivity caveat from
+  the survey is RESOLVED by the audit's quantifier analysis: only
+  finiteness is consumed, no cutoff extracted — the in-reductio
+  soundness worry localizes to nothing. CANDIDATE CRITERION (general):
+  any integer-pair ladder with divergent exponents and exponent gaps,
+  D_k -> infinity, and D_{k-1}/D_k = O(1) admits anchored (C,w) events
+  at only finitely many rungs. IF it survives independent audit, joint
+  (gamma) is conditionally discharged and any cofinal anchored family
+  is automatically cofinally nondegenerate. NAMED DEPENDENCY (earliest
+  unresolved formal joint): the route text never defines its infinite
+  spine — the criterion is proved for every cofinal increasing
+  subsequence of expanded principal/intermediate convergents; the
+  intended recursive domain must be pinned there or the three growth
+  hypotheses reproved. OPEN AND UNTOUCHED: forcing joints (alpha)
+  (fixed escaping realizer forces cofinally many bounded anchored
+  events — where the sign-site lives, per the audit's wall section) and
+  (beta) (window budget); the candidate proves NO center-gate or
+  Collatz conclusion. Wall audit on the record: equation level
+  sign-symmetric (no sign kill claimed); pointwise not almost-all; the
+  ghost has no conductor/coset event stream (its exclusion must live in
+  the forcing bridge); qualitative finiteness only, no rate.
+  Corroboration: extended exact scan +6 rungs through (1054,665) (zero
+  new events; all 125 non-t=0 degeneracies of the four predicted
+  cancelling-pair types; zero table failures) and the exact spine check
+  through (176251,111202) (44 expanded rungs, positive gaps, largest
+  ratio the initial 5/13). Posed sub-problem: the independent proof
+  audit of the candidate criterion + the infinite-spine pin (both
+  named, verify-pool-shaped); then the route re-poses around
+  (alpha)/(beta). Evidence FILED (e3_rung_events leg, full registered
+  domain). Not-probed mark CLEARED.
+
+Carried queue after this pass, in value order: (1) the descent
+equivalence MINT SPEC on the guarded form (posed on the route page; P2
+evidence leg filed); (2) the Lemma F floor mint (Leg 1 evidence filed;
+EMPTY-II and the two-clock dock remain the open remainder, dock re-posed
+per the refine above); (3) the E3 verification docket (independent proof
+audit + infinite-spine pin) — verify-pool-shaped, rides the digest for
+the parent's MANAGE. Below-line queue unchanged (stewart re-pose consumes
+stage_end Q2 first; spray-dock blocked on class-map spec; phi_aff P2/P3
+deprioritized word-side). Ledger state: TERMINAL-CLEAN AND PROBE-CURRENT
+— every queue item this pass produced is graded above; no ungraded
+remainder.

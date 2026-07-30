@@ -12,6 +12,26 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- THIRD recording, three-probe center-gate queue (a breadth+repair
+  descent-law probe, a floor probe plus a full 2^22-seed C++ dock scan
+  with an independent Python audit, an exhaustive S-unit enumeration
+  with an analytic deepening + refutation-first self-audit + two
+  extended exact scans): EXPERIMENT line $17.42 / 64 min wall. Front
+  line items: PREPARE 2.77 + SYNC 0.55 + PLAN 3.40 + SURVEY (no launch:
+  verify + manifest addendum) 3.43 = $10.15 through SURVEY. The plan's
+  $13-25 EXPERIMENT band held; whole-shape projection ~$55 with a heavy
+  REVIEW (three re-grades + a 6-file evidence dir + route-page folds +
+  gates + digest).
+- Seat behavior worth knowing (this recording): the seat writes
+  per-item PRECOMMIT.md files BEFORE examining output, HARD-GUARDS its
+  probe scripts against non-registered domains (a re-run with different
+  flags refuses — copy evidence legs at the registered domain), ships a
+  MANIFEST.sha256 + verify_run.py cross-check, and can produce
+  proof-grade analytic deepenings with self-run adversarial audits —
+  grade those as candidate proofs (audit owed), never as verified.
+  Registered-domain legs re-run FAST (all four this queue in ~3 s
+  total), so evidence drivers can carry the full registered domains.
+
 - SECOND recording, five-item queue (comparator probe with deepening
   census, escape-profile search, packing steps with word controls,
   conditioned-ratio statistic, hardening tail): EXPERIMENT line
