@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T00:05:42Z
+updated: 2026-07-30T00:13:35Z
 ---
 
 # g0_cycles
@@ -416,18 +416,18 @@ s_1 = v_2(n+1), gap law, element bound; s_1 <= 74; s_2 <= 114 when
 s_1 <= 26; s_2 <= 190. Repair = restate under v_2(n+1) < A.
 Map: shortcut T.
 
-[[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; dossier REFUTED AS
-STATED by its commissioned audit): for every convergent level
-j >= 4, no word obtained from a rotation of the standard necklace
-by two distinct signed unit height defects has D_j | rho --
-letter-valid or not; letter-valid at j = 3. The candidate-proof
-dossier does not prove the uniform statement: Lemma SZ carries no
-derivation and its 3.47/2.47 margins do not follow from the
-declared imports (exact deficit: the dominant monomial needs
-c >= 3.473433..., witnessed by 40^300 * 2^55 > 3^1041). The
-underlying proposition remains open — independent exhaustive
-enumeration through j = 6 found no letter-valid hit. Repair spec
-on the owning door. Map: exact (3x+c)/2^e steps.
+[[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
+candidate proof awaiting adversarial audit): for every convergent
+level j >= 4, no word obtained from a rotation of the standard
+necklace by two distinct signed unit height defects has
+D_j | rho — letter-valid or not; letter-valid at j = 3. The
+predecessor dossier was refuted as stated by its commissioned
+audit (Lemma SZ underived; 3.47/2.47 margins short by an exact
+0.003433); the repaired dossier derives the bridge from the same
+declared imports with exact integer predicates 49 q_{j+1} and
+16 q_{j+1} (the deficit was decimal rounding, not missing
+arithmetic). Independent audit of the repaired whole is the open
+act. Map: exact (3x+c)/2^e steps.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
 convergent level j of log_2 3 satisfying L372's master condition Cond+(j), no
