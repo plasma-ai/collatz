@@ -16,6 +16,40 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.2 — SURVEY fan-out killed by EXTERNAL process exit while the seat was correctly held (2nd orphan occurrence, NEW mechanism)
+
+The 20.2 width-5 fan-out (run wf_04a70c7e-923, launched 08:51:36Z, pins
+correct per the workflow skill) was killed when the SURVEY step's CLI
+process exited externally around 09:20Z: the seat WAS held per the 19.1
+protocol (active foreground until-loop polling in-turn — three completed
+poll rounds, ~28 min), so this is a different mechanism from 19.1's
+end-turn orphan. Evidence: journal = 8 started rows (5 original + 3
+harness retries with duplicate keys), zero completion/cost/served-model
+rows; zero reports; ≈ $48 burned inside the SURVEY session before exit;
+the step relaunched fresh with a task-notification naming no completion
+record. Handling per the recover-loud law (resume banned; cache empty
+anyway): fresh relaunch inside the re-invoked SURVEY step at REDUCED
+width 3 (01_aggregation_repair, 03_realizer_integrality + the parent's
+9E45018F germ-menu literature flag folded in as a marked addendum,
+05_residue_tree_census) — the re-run pre-flight priced width 5 at $135
+and width 4 at $119 against $107 remaining; width 3 ≈ $104 with
+EXPERIMENT trimmed to ~$8; 02/04 go NOT-EXECUTED on the manifest as
+20.3 width candidates. Kill threshold armed: stragglers die if the
+session remainder hits $55 (protects weave + REVIEW + COMMIT ≈ $43).
+Gap to carry (canon-revision evidence for the operator): in-turn
+seat-holding does not survive an external process exit, and the
+workflow's own retry rows re-bill without delivering — a fan-out
+surviving process restarts needs harness support, not protocol.
+Relaunch outcome (same step, for the record): wf_afdaa959-f33 delivered
+01 (~38 min, full) and 03 (~43 min, full, incl. the 9E45018F docket
+addendum); 05 killed as a straggler at ~49 min after a 5-min
+no-progress window (partial report: definitions + outer-surrogate
+candidate proof; tables truncated; /tmp/census artifacts exist —
+census completion is the 20.2 EXPERIMENT's priority 1). Weave landed
+in tmp/survey/LEADS.md with the full manifest; served model
+claude-fable-5 on all three (opus/max pinned per call; standing
+ACCEPT 2013429A).
+
 ## 20.1 — PREPARE/parent-commit timing race; parent merge performed at PLAN (disclosed)
 
 PREPARE (harness 19.5, step 901, exit 0) truthfully recorded a no-op
