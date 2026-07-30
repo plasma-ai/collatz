@@ -16,6 +16,23 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 20.4 — the per-run session arm is the binding fan-out constraint (budget-surface observation; clean iteration otherwise)
+
+The 20.4 seats observed the harness session pool armed at ~$161.60 at
+iteration start — almost exactly the 20.3 recorded iteration total
+($159.64) plus ~$2 — while the registry read $714.60 remaining of the
+$1,750 arm. Reading: the runner arms per-iteration pools near the last
+iteration's recorded total, so the SESSION arm, not the registry
+remainder, is what a fan-out launched in-session must fit inside
+(a fan-out dies with its session). Pricing rule adopted at 20.4 PLAN and
+carried forward: price the whole iteration against min(session arm,
+registry remainder); width 3 fit with ~$10-45 headroom worst-case and
+the $45 kill threshold never fired. The iteration itself ran clean end
+to end: fan-out from the SURVEY seat per canon (no seat overrun), 3/3
+delivered in 43.3 min, EXPERIMENT full contract, zero relaunches. The
+3/3 pin deviation (opus pinned, fable-5 served) recurred as always —
+standing ACCEPT 2013429A.
+
 ## 20.3 — node CONTINUED (process restart) mid-iteration; zero loss; loop resumed at 01-SYNC
 
 The node process was restarted between the mid-iteration state commit

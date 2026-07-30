@@ -9,12 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T13:40:30Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/anchor_chain_drop_forcing/_index|anchor_chain_drop_forcing/]]: The anchor-chain non-dropping run bound (candidate proof): DL-6's
+mechanism run on the Φ-anchor chain through the dictionary's empty
+EARLY branch and FLOOR-refined wash — (3/2)((5/3)^m − 1)(h_a − 1) ≤
+24H_a + 30m + C_FLOOR — so depth-DROPPING undercuts are forced.
+Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
+deeper, seed 308443 audited). N5's drop demand self-audited down
+to an accounting display; two dead routes
+certified; the pose re-aimed at the J > 0 coset event.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -25,7 +34,10 @@ two-clause compactified sag conjecture on θ_r = Q_r/(3·log2(x_e+1)+3),
 the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
-statements are un-upgradeable by theorem.
+statements are un-upgradeable by theorem. The least-odd gap-1
+candidate family is excluded exhaustively through depth 512: any
+theta-to-1 family must be a correlated post-tape or reset-cycle
+construction.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -44,6 +56,14 @@ effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
 
+[[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
+binary block matches: nu is a series of Mersenne deposits (2^g-1)
+at strictly increasing odd scales (F2); termination demands every
+deposit land on a pending 1-bit and zero its window forever (F3);
+equivalently each post-tape hop satisfies an exact congruence of
+length g+d' with defect exactly the next pending one (F4), and H1
+drives demanded match lengths to infinity.
+
 [[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
 suffices for this shell even where effective rate-law programs
@@ -51,6 +71,35 @@ rightly price such statements dead; the height-darkness opt-in
 (alpha) is the single gate now guarding the Baker, subspace, and
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
+
+[[spine_potential/L527_g1_tower_kill/leads/integrality_sole_address/_index|integrality_sole_address/]]: The integrality ceiling is the sole surviving supply-side address:
+L614's saturation word closes the infinite-tail branch of L600's
+trichotomy for bank-level conclusions, and the finite-window exchange
+rate (every raw-length-L depth word is realized below 2^L) proves the
+mandatory integrality currency is uncashable at any finite window — so
+the surviving supply-side instrument must be a genuinely infinitary,
+tail-coherent integrality theorem. Explains the forest pincer's
+recorded stall; re-points it at the weighted transfer-operator form.
+
+[[spine_potential/L527_g1_tower_kill/leads/j_coset_clock_wall/_index|j_coset_clock_wall/]]: The J>0 coset event's 2-adic price is exactly the clock: the exact
+coset dictionary for over-depth (FORM 1/FORM 2/window form), the
+clock duality (forced-digit count / coset thinness / pinned-prefix
+length is a closed cost column — the 2-adic dual of the J
+auto-funding wall), the injection walls on the even-bank lower side
+and the clearance budget, the conductor-room display exhausting the
+L596-to-L568 transport on the near-critical face, and the missing
+resource named once. Negative knowledge on gap g1; door-docket
+candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
+recursion is exactly Mahler's decoupled Z-number integer-part map
+F_{3/2}, so carry-decoupling seed counting is the published
+instrument class with ghost-killing capacity; the transplant
+obligation is a sparse-confinement decoupling (H1 confines only pd
+times, published decoupling needs every step), whose yield would be
+an explicit O(x^gamma) count of H1-prefix realizers — finitisation
+currency, an instrument ceiling, never the kill. Reformulation entry
+with the bridge priced.
 
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
@@ -104,7 +153,9 @@ escape eliminates the two-sided face of the rank-1 door's injection (b)
 from divergence alone (bounded-bank pairs stop, after an explicit count),
 and the surviving channel — a low landing from a high source — is priced
 by the kappa = 1 share-of-bit-length floor. Not a density law; the
-frequency question is the named open object.
+frequency question is the named open object — answered negatively for
+the display currency by L614, whose surviving address is the
+integrality lead.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
@@ -142,6 +193,33 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
+w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
+and a self-contained candidate proof (specialized 2-adic Tschakaloff
+lemma, certificate 3^89 < 2^144) gives irrationality for the whole
+even-AP family plus eventual-tail shifts -- the first explicit
+DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+posed sub-problem is the non-author audit; novelty unresolved.
+
+[[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
+point, depth, and repay are exact clearance arithmetic (p = e_s − h,
+h = ⌈Q_s/5⌉, k* = r_t, EARLY branch empty); exact pre/post-repay
+hop ledgers; the FLOOR-refined global wash — one finite L683 total
+replacing the per-event allowance; the internal δ_13 toll and
+its exact zero (saturated) branch; and the pd-block chain dictionary
+S(r) − S(r') = 5J + s with exact bank identity and telescope, fenced
+to positive-demand terrain.
+
+[[spine_potential/L527_g1_tower_kill/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling/]]: The abc ceiling of the valuation axis: the full abc conjecture
+applied to THEOREM U's triple yields only a per-hop source-bank-level
+floor at constant one — the conjectural endpoint of the whole
+Baker/Yu/linear-forms/S-unit/subspace/gcd axis, landing in the rank-1
+door's one open column where level floors are H1-compatible. Import
+policy: the axis lawfully yields fragments and calibrations, never
+the kill; the missing foreign object is a single-orbit recurrence
+statement, which no published field prices. Carries the graded
+foreign-sweep record and the designed import targets.
 
 ***
 

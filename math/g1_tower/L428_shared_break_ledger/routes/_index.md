@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T13:40:08Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -99,6 +99,16 @@ price into the injection currencies. First exact quanta: the
 ord-divisibility persistence law and the 3-adic write/erase
 dictionary at exit gaps. Posed: the block-level census pricing
 the record-increment law's currencies before imports.
+
+[[g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas from
+the coefficient/enumeration role into the S-unit variable role
+extends the bounded-bank exclusions to mantissas of any size in any
+fixed finitely generated multiplicative lattice — Evertse 1984
+qualitatively, the ESS 2002 uniform count explicitly when 3 is
+outside S — forcing recurrent prime injection into the anchor bank
+stream on every divergent orbit. An arithmetic-injection-form
+fragment; posed sub-problem: the mantissa-extraction lemma and the
+enlarged-group re-run. Lead language throughout.
 
 ***
 

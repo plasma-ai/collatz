@@ -1,0 +1,223 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
+desc: |
+  The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
+  pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
+  exact drift identity gives certified per-word seed floors on the
+  gap-1 face; telescoped, the floor is par minus the deficit, and the
+  deficit dictionary (mantissa-side deficit = seed-side coset-minimum
+  deficit to O(1)) compresses the horn's gap-1 face to one scalar
+  sequence's growth. Two posed sub-problems: deficit rigidity under the
+  lift cocycle, and the sqrt(log2 3)-shell occupation law. Lead
+  language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T15:35:00Z
+updated: 2026-07-30T15:48:08Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence/_index|evidence/]]: The exact-arithmetic pack behind the route: the independent
+cone-certificate dynamic program (52,407 transitions, uniform floors
+14 to 300 bits, 30 par-deflation checks in [-8,0], both mutations
+firing), the two bounded adaptive deficit hunts (901,632 transitions,
+max deficit 19 bits, no 32-bit event) with their JSON records, and
+the exact cocycle form of the open obstruction.
+
+***
+
+**Status: open. Tier 0, author-recorded throughout; nothing here bounds a
+divergent orbit. This is a route in the sense of `wiki/anatomy.md` — a
+posed attack on gap g1 of the map of record
+([[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path]],
+link 5), constructive counterpart of the demand law's named missing
+resource. H2-OVERLAP FLAG, loud: the pin ledger reads any word — it
+consumes neither the TENDING quantifier nor pd structure; as a bare
+instrument it registers on the shared-ledger side
+([[g1_tower/L428_shared_break_ledger/_index|L428]]), and any
+L527-specific consumer must compose it with the terrain fence and check
+the weakened-hypothesis break.**
+
+Vocabulary: the pd-block chain dictionary
+([[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]],
+tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
+`ν(w) = lim R_N`), THEOREM U and the run law on
+[[g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1).
+
+## The chain
+
+1. **HELD —
+   [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, read
+   live).** THEOREM U's per-hop identity and the run law: the hop
+   arithmetic behind the pin and the drift; the parity word is a complete
+   coordinate on Z₂ (L30(ii), tier 1), so a schedule of block depths and
+   gaps IS a word and every word is realized by a unique 2-adic seed.
+
+2. **HELD — L601's cylinder identity and the tape-infinitude form
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]],
+   tier 0, read live).** The horn is equivalent to TIF*: every DIV*∧H1
+   word has non-terminating 2-adic seed — the seed is the one
+   non-positional input, so a construction against the horn lives at
+   word level first and pays in seed.
+
+3. **CANDIDATE LEMMA (this route's first new link; machine face green,
+   owes a one-page adversarial walk).** **The 3-adic mantissa pin.** At
+   any run anchor N = r_u of any positive orbit, with
+   `x_N + 1 = 2^{d_u} m_u`: from the cylinder identity,
+
+   ```
+   2^{N + d_u}·m_u = 3^{O_N}·n + C_N + 2^N
+   ⟹  m_u ≡ (C_N + 2^N)·2^{−(N + d_u)}   (mod 3^{O_N}),
+   ```
+
+   seed-free: the mantissa's residue at the full odd-mass modulus is a
+   word functional. Per-hop specialization (THEOREM U mod 3^d):
+   `m_{u+1} ≡ (2^g − 1)·2^{−(g + d_{u+1})} (mod 3^{d_u})`. An integer
+   rider's mantissa is a positive member of its pin class, so
+   `m_u ≥ minrep(class)`; composing with the exact drift identity
+   `log2 m_u = H_0 + Σ_{i<u}(L3·d_i − d_{i+1} − g_i) + Σκ` gives
+   certified per-schedule seed floors, one modular inverse per hop.
+   Verified exactly at every anchor of realized orbits 27, 703, 26623
+   (60+ anchors) and on realized scheduled lifts; the carry-sign and
+   dropped-`2^N` mutation controls fire everywhere. The `+1` site is
+   explicit: the accumulated positive carry `C_N` (per-hop `2^g − 1`)
+   sits in the pin's numerator — erase it and the pin degenerates to the
+   bare 2-power class, losing the word-adaptivity that makes each hop's
+   class fresh. Sign posture, recorded loud: the pin transports verbatim
+   to 3x−1 — it is carry-MAGNITUDE-consuming, not sign-consuming; lawful
+   for divergence-side certificates (judged on the ghost, which lacks
+   the class entirely), never alone a sign-consuming mechanism.
+
+4. **CANDIDATE (the deficit dictionary; the route's center).** The
+   telescoped pin floor collapses by exact identity to
+
+   ```
+   H_0 floor(u) = (letters consumed) − d_0 − δ_u − O(1),
+   δ_3(u) := L3·O_N − log2(pin_u),   δ_2(ℓ) := ℓ − bitlen(R_ℓ),
+   δ_3 = δ_2 + O(1) along every word,
+   ```
+
+   i.e. the telescoped certificate IS the 2-adic coset-minimum floor
+   (L596 vocabulary; the exact residual named on
+   [[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]])
+   reached independently through the mantissa's 3-adic coordinate — an
+   honest deflation, stated first. What survives as new: the deficit is
+   ONE scalar sequence carrying the whole integer-vs-designed
+   distinction. Designed gap-1 schedule words run `δ ≈ 0–4` bits
+   indefinitely (measured to `3^2364` moduli across four families,
+   including schedules no filed wall touches); genuine integers run
+   full-par deficits `δ ≈ ℓ − log2 n`. **The horn in deficit form
+   (restatement of TIF* on this class, never a new reduction): a gap-1
+   DIV*∧H1 word admits an integer seed iff its own pin deficit grows at
+   full par along its entire tail.** Adaptive falsification hunts
+   (evidence: two bounded beam searches, 901,632 exact transitions
+   through 12–14 levels, thresholds pre-registered at 32 bits over 8
+   consecutive anchors with odd-mass ≥ 500) found no enemy — maximum
+   isolated deficit 19 bits — so the 0–4-bit reading is NOT uniform over
+   designed schedules, and no eight-hit run was found; a beam survival
+   is computational evidence only, never a tail bound.
+
+5. **GAP (the posed sub-problem; owner: this front). The deficit
+   rigidity theorem.** The exact open form (the cocycle display, full
+   derivation at
+   [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence/output/obstruction_form.md|obstruction_form.md]]):
+   at a fixed prefix with `M = 3^O` and `q = (C_N + 2^N)·2^{−N} mod M`,
+   the next-block pins are `p_d = q·2^{−d} mod M` as the depth varies —
+   a short orbit segment of multiplication by `2^{−1}` mod `3^O` — and a
+   large deficit at threshold `k` is exactly this segment hitting the
+   low interval `{1, …, 2^{bitlen(M)−k} − 1}` during the admissible H1
+   window `d ∈ [d_prev + 1, ⌊(5d_prev + 2)/3⌋]`; after the block both
+   modulus and target lift by the exact non-stationary cocycle
+   `O⁺ = O + d`, `C⁺ = 3^d C + 2^N(3^d − 2^d)`. Repeated large deficits
+   are therefore a shrinking-target problem for this exact cocycle — not
+   independent samples, not fixed-modulus equidistribution. **Posed:
+   control the short admissible `2^{−1}`-orbit segment uniformly under
+   the lift recurrence (deficit rigidity — bound `|δ_{u+1} − δ_u|` below
+   par-rate on H1-forced hop shapes), or exhibit a lift invariant that
+   makes repeated low visits possible (the enemy family, which would
+   file as the new witness).** Blind search past the executed 901,632
+   transitions has low value (the target's random-model frequency is
+   ~`2^{−32}` per transition); the increment law of the lifted target
+   address is the first object to derive.
+
+6. **GAP COMPANION (sub-target b; same owner). The √(log2 3) shell.**
+   The pin's local germ — the single-hop floor
+   `m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)`, reading only
+   `(d, g, d')`, irreducible to `R_ℓ` — is a bank-LEVEL floor in the
+   rank-1 door's one open cost column. Exact jurisdiction: it binds
+   while `H ≲ L3·d`; for geometric schedules the boundary is
+   `ρ = √(log2 3) ≈ 1.2589` (from `(L3 − ρ)ρ/(ρ − 1) = L3 ⟺ ρ² = L3`),
+   and inside jurisdiction the J-rate floor rises from `c/5 ≈ 0.049` to
+   `(5 − 3√L3)/5 ≈ 0.2444` per unit depth — a factor-5 raise, as a shape
+   constraint (the J-account stays auto-funded; the closed column is
+   respected). Independent exhaustive certificate (evidence:
+   `probe_cone.py`, a from-scratch dynamic program): every path of the
+   near-critical cone from `d_0 = 10`, width `d/6`, ten levels — 52,407
+   transitions — carries a uniform seed floor growing 14 → 300 bits,
+   strictly increasing and geometrically shaped, with all thirty
+   par-deflation spot checks in `[−8, 0]` and both pin mutations firing.
+   **Posed: an unconditional single-hop minrep lower bound on any
+   positive-density subset of the near-critical cone** — it would
+   convert the cone certificates into a theorem-grade stretch law
+   (stretch ≤ `log_ρ(H_0)`, double-exponentially below the
+   bounded-recycling allowance), and it is the missing
+   positive-density occupation input any consumer of the cone
+   certificates owes.
+
+7. **HELD — the terrain the route poses against (the gap-1 phase
+   diagram; exact certificates in the evidence pack).** One parameter,
+   the growth ratio `ρ ~ D_{u+1}/D_u`, with the per-hop drift identity
+   `ΔH = L3·D − D' − 1 + κ` at `g = 1`: `ρ > 5/3` — pd terrain does not
+   exist over Z₂ (anchor scores strictly increase; for integers,
+   positivity alone forces attained records: the pd record structure is
+   archimedean data, purchasable by no word); `ρ ∈ [L3, 5/3]` — killed
+   by the telescope + `m ≥ 1` +
+   [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1): the
+   bank falls, so each rigid word carries a per-word non-integrality
+   certificate chain (the saturated word at 14 hops forces
+   `m_0 ≥ 2^864`); `ρ < L3` — the corridor: banks rise above every
+   floor, `g ≡ 1` makes consecutive banks coprime, every filed wall is
+   dodged by construction, and only the pin certificates of link 3 touch
+   it (the corridor word through 13 hops forces `m_0 ≥ 2^3438`). Every
+   kill in the diagram is positivity/integrality-side, never
+   congruential — consistent with the closure recorded on
+   [[g1_tower/L428_shared_break_ledger/leads/finite_modulus_closure_wall/_index|finite_modulus_closure_wall]]
+   (the pin consumes exactly its opt-ins (β) integrality of the
+   accumulated carry and (γ) archimedean magnitude, with moduli growing
+   along the orbit — not a finite-modulus argument).
+
+## What landing would buy
+
+A deficit-rigidity statement on any positive-density hop class is an
+arithmetic-injection-form fragment for gap g1 in the demand law's own
+missing-resource address (the pd-history-conditional repulsion object
+named on the rank-1 door and on
+[[spine_potential/L527_g1_tower_kill/leads/j_coset_clock_wall/_index|j_coset_clock_wall]]
+— the same object in the coset vocabulary); refuted instead, the enemy
+family is the sharpest witness the door's obstruction record would
+gain. The √L3-shell sub-target alone converts existing finite
+certificates into a stretch law strictly stronger than the
+bounded-recycling allowance on its cone.
+
+## Fences and posture
+
+Tier honesty (lead language; tiers read live from `math/lemmas.md` at
+every use). The J-currency and its 2-adic dual are CLOSED cost columns —
+this route never prices J or forced-digit count; it prices the seed. The
+three-walls theorem is respected: the telescoped law reads the entire
+prefix and concludes a per-orbit seed floor (the admitted ineffective
+shape); the single-hop law is a bank-level floor pricing demanded hop
+types, tautologically true on realized hops — its composition is only
+through the drift identity. Prior art: the t = 1 mechanism is Rozier's
+inverse-powers-of-2 seed floor; the fixed-t generalization (with its
+exponential degeneration) is
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]'s;
+this route re-aggregates the same mechanism against the late window's
+drift instead of the prefix's sizes, which is what turns a provably
+vacuous floor into par-sized certificates on the H1-cheap class; whether
+the printed literature contains the late-window aggregation is not yet
+checked and rides any mint pass as an obligation.
