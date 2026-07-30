@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:10:00Z
-updated: 2026-07-30T05:11:15Z
+updated: 2026-07-30T08:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/near_critical_sparse_selection_fence
@@ -255,6 +255,26 @@ the two halves of the fence meet here and not elsewhere. The transplant is what
 the construction is for: the sparse macro-structure comes from the CARRY-face
 families, the band comes from the near-critical word, and the deep anchor is the
 one letter that carries both at once.
+
+## FLOOR status: the grammar survives as a fence, not as an orbit candidate
+
+The band lemma above proves `sum_i 2^{-R_i} = infinity` for every `n` on the
+sub-family `G_n ≡ 0`, `Δ_0 ≥ 7`. The imported reciprocal-sum theorem, composed
+with the exact anchor factorisation and L379's factor bracket on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]],
+forces `sum_i 2^{-R_i} < infinity` on every divergent positive orbit.
+Therefore, conditional on that sub-family's tier-0 candidate proof, no
+divergent positive orbit realizes an infinite word of that sub-family. The
+two-letter family carries no all-`n` series statement, so it is not excluded
+here.
+
+This does not weaken the result above. Family N was constructed as a max-plus
+countermodel to **ledger-only derivations**, and the new exclusion uses the
+Garcia–Tal global census, exactly the non-ledger escape class this page leaves
+open. The fence has done its job: it identifies what the external injection
+must spend. The live FLOOR-compatible ledger corner is the `NT AND H2` word
+with convergent ledger series constructed on `floor_forced_word_law`; it again
+assigns no mantissa and asserts no orbit.
 
 ## Realization is priced, and the price names the escape lane
 
