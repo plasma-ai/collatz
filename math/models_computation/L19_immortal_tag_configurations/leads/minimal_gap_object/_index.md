@@ -8,10 +8,12 @@ desc: |
   hardness transfer would need. Three fences: no prime-power branch
   modulus admits a step-exact separable two-counter simulation
   (single-completion fence, with its exact arithmetic criterion);
-  the modulus axis has no decidable floor above m = 1, so the band
-  from the instance to Kascak's 396 is open on both sides; and
+  modulus 1 is decidable and every even-modulus decider would decide
+  exact-map reachability, while Kascak's partial-OLOA modulus 396 is
+  only a qualified benchmark until a totalization bridge is proved; and
   state sharing is exactly bisimulation reduction -- the DEC case
-  closed, the least modulus exactly 6 b(P), and the closure
+  closed, the least modulus within the coupled m = 6Q discipline
+  exactly 6 b(P), and the closure
   grade-sharp (false at orbit-only correctness). The explicit published route is decided: Ivanov's U_2 quotients to
   270 classes, so the route prices at 1620 > 396, dead by exact
   computation; the below-side floor is b(P) >= 6 (no five-class
@@ -23,7 +25,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T06:50:56Z
+updated: 2026-07-30T21:18:38Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object
@@ -42,7 +44,8 @@ modulus-axis facts; the completed state-sharing fence's exact
 six-phase slope table, 22400-row DEC-target grid, bisimilar
 division-cascade control, solved re-derivation with nothing
 hard-coded, and 75005-compiler non-vacuous sweep; the least
-modulus attained at exactly 6 b(P); and the grade boundary --
+modulus attained at exactly 6 b(P) within the coupled m=6Q
+discipline; and the grade boundary --
 the certified orbit-only witness at m = 6 against 6 b(P) = 12,
 the 27000-case profile grid, and the 3897-witness census.
 
@@ -54,6 +57,27 @@ Everything below is tier 0, author-recorded: the compiler theorem and the fence 
 candidate arguments awaiting adversarial audit, the sign-site counts are
 computations, and the published-boundary statements are cited literature, not
 results of this tree. Nothing here beats Kaščák's modulus-396 record.
+
+## Independent grading fold
+
+This repair folds the independent verifier ruling at frozen pin
+`89da162e0e860cd1f33198fa0d9eb0bb927b322a`
+(`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`,
+report commit `1703e424`). The verifier independently reconstructed the
+arithmetic criterion, six-phase elimination, DEC invariant, five-class floor,
+and \(U_2\) quotient; its subscription table was empty, its inbox remained
+sealed at 0/0, and it read committed-byte archives. Fences 1 and 1′ survived; Fence 3 survived only under
+its displayed all-configuration, coupled-\(m=6Q\) discipline; both grade
+witnesses, \(b(P)\ge6\), \(b(U_2)=270\), and the qualified comparison
+\(1620>396\) survived. Fence 2's displayed modulus-1 identity was false by
+one omitted nonnegative term, and its total-positive `GCF(396)` endpoint was
+not entailed by the cited partial-OLOA construction. The corrected identity
+and the missing model-preserving totalization obligation are stated below.
+The lot is therefore refuted as originally stated; this page is a candidate
+repair, not a tier promotion. Lot C has no load-bearing dependency on Lots A
+or B. L19 supplies the setting and L315 context only; the proofs here are
+self-contained apart from the published literature imports named at their
+use sites.
 
 ## The object
 
@@ -154,25 +178,52 @@ the four the discipline already admits: nonseparable encodings, encodings whose
 zero/nonzero configurations stay distinguishable by low digits, microcoded or
 multi-step simulation, and encodings that change between phases.
 
-**Fence 2 (no decidable floor above \(m=1\)).** Reachability for modulus-1 GCFs is
-decidable: positivity forces \(a\ge0\) and \(a+b\ge1\) over \(\mathbb Z\), and each
-of \(a=0\) (constant), \(a=1\) (arithmetic progression), \(a\ge2\)
-(\(g(n)-n=(a-1)(n-1)\ge0\), strictly increasing past the fixed point) is settled
-by bounded search. But the exact map is a modulus-2 GCF in both its standard
-presentations, and \(\mathrm{GCF}(2)\subseteq\mathrm{GCF}(m)\) whenever
-\(2\mid m\). So for **every even** \(m\) up to and including Kaščák's 396, a
-decidability proof for that class would decide Collatz reachability uniformly.
+**Fence 2 (repaired modulus-axis facts and open endpoint).** Reachability for
+modulus-1 GCFs is decidable. Positivity forces \(a\ge0\) and \(a+b\ge1\)
+over \(\mathbb Z\); integrality forces \(a\in\mathbb Z\) from
+\(g(n+1)-g(n)=a\), and then \(b\in\mathbb Z\). The cases \(a=0\)
+(constant) and \(a=1\) (arithmetic
+progression) are immediate; for \(a\ge2\), the correct identity is
+\[
+g(n)-n=(a-1)(n-1)+(a+b-1).
+\]
+Both terms are nonnegative, and the first is positive for \(n>1\), so bounded
+search settles reachability. The former formula omitted the second term; for
+\(g(n)=2n\), \(n=2\), its two sides were \(2\) and \(1\).
 
-Consequence: the boundary along the modulus axis is not a threshold between a
-known-decidable and a known-undecidable regime. It is an **open band** —
-\(m=1\) decidable, \(m=396\) undecidable, everything between open — whose lower
-endpoint is pinned by the instance itself. The two ways to narrow it are
-asymmetric: from above by a construction at modulus \(<396\); from below by a
-decidability result, which is blocked at every even \(m\). The least modulus in
-the band whose class avoids the instance is \(m=3\), which makes
-\(\mathrm{GCF}(3)\) reachability the only small-modulus decidability question that
-does not have to settle a Collatz-type problem first. Stated as a target, not a
-claim about its difficulty.
+The exact map is a modulus-2 GCF in both standard presentations, and
+\(\mathrm{GCF}(2)\subseteq\mathrm{GCF}(m)\) whenever \(2\mid m\). Thus a
+decider for the total-positive GCF class at any even \(m\) would decide exact
+Collatz-map reachability uniformly. This is an obstruction to a lower-side
+decidability proof, not an undecidability theorem.
+
+Kaščák's modulus-396 object remains a useful **qualified cross-format
+benchmark**, but the cited accessible descriptions give a partial one-state
+linear operator algorithm: branches may halt and values may be undefined
+when not nonnegative integers. The GCF class defined on this page is instead
+a total map \(\mathbb Z_{>0}\to\mathbb Z_{>0}\), integral and positive on
+every member of every residue class. No construction here totalizes the
+partial object at modulus 396 while preserving reachability. Consequently
+“total-positive `GCF(396)` reachability is undecidable” and the former
+open-band/no-floor theorem are **unproved**. Their precise missing bridge is:
+
+> construct, at the same branch modulus 396, a total-positive GCF and a
+> computable encoding that preserves and reflects the partial OLOA's halting
+> reachability.
+
+Until that bridge is proved, the established axis inventory is only:
+\(m=1\) is decidable; every even-\(m\) decider would settle exact-map
+reachability; \(m=3\) is the smallest modulus **greater than 1** not
+containing the modulus-2 class; and 396 is a qualified partial-OLOA
+comparison currency. Statements
+about what is “open between” these values are literature-status statements,
+not consequences of the displayed mathematics.
+
+For the noncontainment at \(m=3\), the exact map itself is a witness:
+\(4,7,10\equiv1\pmod3\). Its values at the two even inputs are \(2,5\),
+forcing the unique class-affine slope \(1/2\), whereas its value at the
+odd input is \(22\), not the interpolated \(7/2\). Thus no single affine
+rule on that residue class represents the exact map.
 
 **Fence 3 (state sharing cannot cut the modulus; the DEC case is
 closed).** Work at the probe's fixed parameters
@@ -251,7 +302,8 @@ rule), against none at all when both states are unrestricted.
 
 **The closure is exactly as wide as its grade.** With step-exactness demanded
 on every configuration the sharing axis is shut, and with the compiler probe
-the least modulus is exactly \(6b(P)\). One grade down — correctness only on
+the least modulus among the coupled presentations \(m=6Q\) is exactly
+\(6b(P)\). One grade down — correctness only on
 the reachable set, the grade most published universality constructions
 actually use — the bound is **false**. Take state 0 = `DECJZ(0)` with
 nonzero target 0 and zero target 1, state 1 = `HALT`, so \(b(P)=2\); run it
@@ -272,6 +324,132 @@ selection that reads a single prime, and one residue per behaviourally distinct
 state.** The instance reads one prime and has one state; the family's known
 universality mechanisms need at least two primes and, exactly in this discipline,
 one modulo-\(Q\) label per behavioral bisimulation class.
+
+## Bounded-microcode masking: the repaired extension of Fence 1
+
+Everything in this section is a tier-0 candidate proof. It is
+**hardness cartography, not a Collatz-transfer instrument**: every additive
+offset cancels, the marked \(+1\) has no sign-site, and the result gives the
+same answer on the \(-1\) twin.
+
+Let a modulus-\(m\) GCF have rational affine rule \(a_rn+b_r\) on each
+residue class \(r\pmod m\), integral throughout that class. If a separable
+encoding \(E(s,x,y)=Q(C+A^xB^y)+\ell_s\) is simulated with bounded
+microcode \(L\), the number of GCF iterations per machine step may vary by
+configuration but is at most \(L\).
+
+**Denominator and masking lemmas.** Every branch slope has denominator
+dividing \(m\), because
+\[
+am=g(n+m)-g(n)\in\mathbb Z.
+\]
+Consequently a \(j\)-branch composition has denominator dividing \(m^j\).
+If \(m^L\mid n_2-n_1\), then before dispatch \(i\le L\) their difference
+has the form \((n_2-n_1)z/m^{i-1}\), hence remains divisible by \(m\).
+Induction therefore forces the same branch itinerary for the first \(L\)
+steps and a common affine composition at every earlier time.
+
+**Theorem T (bounded microcode at prime powers).** For \(m=p^e\), no such
+GCF simulates with any fixed bound \(L\) a two-counter machine that
+zero-tests both counters, if the encoding is injective and correctness is
+required on every configuration.
+
+*Proof.* At a state decrementing the \(B\)-exponent, choose infinitely many
+exponents \(x\) whose source encodings with \(y=1\) agree modulo
+\(p^{eL}\): take all large \(x\) when \(p\mid A\), and multiples of
+\(\operatorname{ord}_{p^{eL}}(A)\) otherwise. Pigeonhole their microcode
+length. Two exponents with the same length share a composed affine map;
+subtracting their source/target identities forces its slope to be \(1/B\).
+The denominator lemma makes \(B\) a power of \(p\). Mirroring at the other
+zero test makes \(A\) a power of \(p\), but then
+\(A^jB^0=A^0B^i\) for suitable positive \(i,j\), contradicting
+injectivity. \(\square\)
+
+**Theorem T′ (general modulus, repaired).** For arbitrary \(m\ge2\), the
+same hypotheses imply
+\[
+\operatorname{rad}(AB)\mid\operatorname{rad}(m).
+\]
+Factor \(m^L=uv\), where \(u\) contains precisely the prime-power factors
+whose primes divide \(A\), so \((v,A)=1\). The originally drafted proof
+incorrectly inferred \(u\mid A^x\) from the size inequality
+\(x\ge\log_Au\). The correct threshold is
+\[
+h_A(u)=\max_{q\mid u}
+\left\lceil\frac{v_q(u)}{v_q(A)}\right\rceil ,
+\]
+with the empty-maximum convention \(h_A(1)=0\) (the case
+\(\gcd(A,m)=1\), where \(u=1\)) and \(\operatorname{ord}_1(A)=1\).
+Every prime of \(u\) divides \(A\) by construction, so \(h_A(u)\) is
+exactly the least \(x\) with \(u\mid A^x\). For infinitely many
+\(x\ge h_A(u)\) divisible by
+\(\operatorname{ord}_v(A)\), both \(u\) and \(v\) divide every pairwise
+difference \(A^{x_2}-A^{x_1}\). Masking and subtraction force slope
+\(1/B\); hence \(B\mid m^L\). Mirror for \(A\). This repairs the proof
+without changing T′'s conclusion. For example, the discarded threshold
+fails at \(A=6,u=2^{100}\): its size threshold is \(39\), but
+\(v_2(6^{39})=39<100\).
+
+**Orbit corollary.** For \(A=2,B=3,m=2^k\), the three-state fixture
+`S: DECJZ(y; T,Z)`, `Z: INC(y)->S`, `T: INC(x)->S` cannot be simulated
+with any fixed \(L\), even only on its orbit from `(S,0,0)`. That orbit
+contains `(S,x,1)` for every \(x\ge0\), so the same subtraction forces
+the impossible power-of-two-denominator slope \(1/3\). Finite designated
+orbits are not excluded: the infinitude used by pigeonhole is
+load-bearing.
+
+**Unbounded lengths: only a sublevel bound.** If \(\lambda(x)\) is the
+microcode length at `(S,x,1)`, the same argument gives
+\[
+\#\{x:\lambda(x)\le\Lambda\}
+\le e\Lambda(\Lambda+1)/2+\Lambda .
+\]
+Indeed, for each fixed \(\lambda\), at most one \(x\) above the masking
+threshold can have that length, while at most \(e\lambda\) lie below it
+(here \(e=k\), the exponent of the orbit corollary's modulus
+\(m=2^k\), in the role Theorem T's prime-power exponent plays).
+The former draft incorrectly inverted this into the pointwise claim
+\(\lambda(x)=\Omega(\sqrt x)\). The count gives only finite sublevels and
+an \(\Omega(\sqrt N)\) bound on the \(N\)-th *order statistic* of the
+overhead multiset. It permits sparse low-overhead exponents: the abstract
+assignment \(\lambda(4^k)=k\), \(\lambda(x)=x+1\) otherwise obeys the count
+but has \(\lambda(4^k)/\sqrt{4^k}=k/2^k\to0\). No pointwise rate is
+claimed.
+
+**Duplicate and scope disposition.** At \(L=1\), T implies Fence 1, while
+Fence 1 does not imply T for larger \(L\). Fence 1′ exactly characterizes
+its four-point collision and supplies valuation/disjoint-support data,
+whereas T′ supplies full radical inclusion from composed-slope
+denominators; neither necessary condition subsumes the other even at
+\(L=1\): with \(Q=1,m=6\), \((A,B)=(2,15)\) passes the two
+Fence-1′ prime witnesses but fails T′ because \(5\nmid m\), while
+\((A,B)=(6,12)\) passes T′ but has no prime of \(B\) absent from \(A\).
+Both encodings are multiplicatively injective. T′ also ranges over every
+fixed \(L\). Repaired Fence 2 is incomparable: its
+decidability/model-totalization questions neither imply nor follow from a
+branch-denominator condition. Fence 3 is likewise incomparable in full:
+it concerns state sharing inside coupled composite moduli, whose probe
+compiler satisfies T′'s necessary radical condition. This is therefore a
+genuine strengthening on the existing page, not a new ladder entry.
+
+The evidence runs exact prime-power and composite-modulus probes, their
+failing fault twins, 783 exact cells for T′'s repaired threshold, and the
+sparse countermodel to the discarded pointwise conclusion.
+
+**Two-adic island intake — CLOSED as answered-and-fenced.** At \(L=1\),
+the orbit corollary is exactly the one-step island obstruction: for each
+\(k,Q\), four reachable sources at exponents \(x,x+1\) and heights
+\(y=0,1\), with \(x\ge k-v_2(Q)\), share one class modulo \(2^k\);
+their required outputs force slopes \(1\) and \(1/3\). The evidence checks
+1,024 exact choices of \(k,Q,C\), and labels, with a decrement-erasure
+fault twin. V15 in both directions: against Fence 1 alone the orbit result
+has a different hypothesis and neither full statement implies the other;
+after the bounded-microcode result is filed, its Corollary O at \(L=1\)
+implies the island statement, while the one-step statement does not imply
+arbitrary bounded \(L\). A separate ladder entry would duplicate the
+stronger result. The modulus-3 finite-orbit witness below survives because
+it supplies no infinite exponent family. The mechanism is informative but
+sign-blind, so no Collatz route issues from it.
 
 ## The orbit-grade witness: a single completion is enterable at orbit grade
 
@@ -323,7 +501,7 @@ class that placement opens, and the price.
 
 | Axis | Anchor | Where the \(+1\) sits | Tool class | Price / finding |
 |---|---|---|---|---|
-| **M — branch modulus and completion** | Conway 1972 (rational-game denominators fix the period); Kaščák 1992 (modulus-396 universal one-state benchmark); the [[g2_divergence/L417_carry_four_gap_reduction/leads/complexity_transfer_ledger/_index\|L417/L566 complexity_transfer_ledger]] for placement discipline. Sub-axis **M2**: prime-power moduli = single-completion branch selection. | At the exact point, the odd-residue affine term. Conway's multiplicative compiler has no \(+1\) at all. In the offset compiler it dissolves into a table of target-label corrections plus baselines \((1-p)Q\) — an incidental coefficient \(+1\) there is not a distinguished Collatz carry. | Mixed-modulus residue arithmetic, CRT, rational games; on M2, \(p\)-adic dynamics and automata. | The toys compile at \(m=24,36\); at power-of-two state stride, \(m=24=3\cdot8\) and \(48=3\cdot16\), isolating 3 as the sole odd factor — spent exactly on the second counter's zero test. Fence 1′ prices the axis exactly inside the discipline: the modulus must carry one prime from each base beyond its valuation in \(Q\), so no prime-power modulus works and \(m\ge6\) with \(6\) forcing bases split across \(\{2,3\}\). Fence 2 shows the whole band \(2\le m<396\) is open, with the even part blocked from below by the instance. |
+| **M — branch modulus and completion** | Conway 1972 (rational-game denominators fix the period); Kaščák 1992 (modulus-396 universal one-state benchmark); the [[g2_divergence/L417_carry_four_gap_reduction/leads/complexity_transfer_ledger/_index\|L417/L566 complexity_transfer_ledger]] for placement discipline. Sub-axis **M2**: prime-power moduli = single-completion branch selection. | At the exact point, the odd-residue affine term. Conway's multiplicative compiler has no \(+1\) at all. In the offset compiler it dissolves into a table of target-label corrections plus baselines \((1-p)Q\) — an incidental coefficient \(+1\) there is not a distinguished Collatz carry. | Mixed-modulus residue arithmetic, CRT, rational games; on M2, \(p\)-adic dynamics and automata. | The toys compile at \(m=24,36\); at power-of-two state stride, \(m=24=3\cdot8\) and \(48=3\cdot16\), isolating 3 as the sole odd factor — spent exactly on the second counter's zero test. Fence 1′ prices the axis exactly inside the discipline: the modulus must carry one prime from each base beyond its valuation in \(Q\), so no prime-power modulus works and \(m\ge6\) with \(6\) forcing bases split across \(\{2,3\}\). Fence 2 proves modulus 1 decidable and the even-modulus exact-map obstruction; 396 is only a qualified partial-OLOA benchmark until the stated totalization bridge is supplied. |
 | **B — additive constants** | Conway 1972 obtains unpredictability with every \(b_r=0\); the exact map has one \(b_{\rm odd}=+1\); the L417 costume table requires the defect's placement to stay visible. | Conway: nowhere — sign-site idle, and this is structural (every \(b_r=0\) by construction). Offset compiler: arbitrary signed label and baseline corrections on many branches. Exact map: one fixed \(+1\), consumed on every odd step. | Affine conjugacies, Diophantine congruences, finite-control compression. | On the four-state toy the multiplicative compiler costs modulus 770 where arbitrary offsets cost 24 — a toy axis price, not a universal-modulus comparison. Restricting the whole correction table to the exact singleton \(+1\) destroys the state-update invariant; no repair is known. **The offset tables' zero count of intercept-exactly-\(+1\) branches is a labelling artifact, not evidence of \(+1\)-idleness**: a machine whose `DECJZ` zero target is its source label plus one produces such branches immediately (checked). The structural \(+1\)-idleness claim rests on the multiplicative compiler alone. |
 | **S — state and register coupling** | Conway encodes control as an exponent coordinate; Kaščák shows one state already suffices at the benchmark. | An external finite state merely relocates the \(+1\) to a selected transition; the offset compiler folds the state into \(n\bmod Q\), but its corrections still carry control. | Minsky machines, FRACTRAN, finite-control transducers. | Extra named states are not where the power lives — they arithmetize. The price is paid instead in residue labels, state primes, or additive corrections, so a multi-state simulation alone supplies no family-to-instance bridge. Inside the offset discipline the labels must be distinct, so \(Q\ge q\) and \(m=6Q\ge6q\). Allowing labels outside \([0,Q)\) does not lower the behavioral price: cross-status residue overlap makes congruence modulo \(Q\) itself a bisimulation. Hence \(Q\) is at least the number of behavioral bisimulation classes and \(m=6Q\) is at least six times that number, with no DEC-edge exception. The six-state division-cascade control shows that literal residue sharing can occur, but only between bisimilar copies. |
 | **D — branching geometry** | GCFs branch on congruences; Koiran--Cosnard--Garzon 1994 make 2-D piecewise-affine reachability undecidable while the general 1-D interval problem stays open; De Mol 2008/2009 locate tag simulation and the small-system frontier; [[models_computation/L17_tag_system_equivalence/_index\|L17]]--[[models_computation/L19_immortal_tag_configurations/_index\|L19]] carry the in-tree tag costume; Stérin--Woods give string presentations of the instance. | Congruence costume: an affine branch constant. Interval costume: an interval-selected translation. Word costume: the carry, output, or extra production symbols. A construction that forgets the marked translation is sign-blind. | CRT and rational games; polyhedral reachability; rewriting, automata, transducers. | Changing geometry is not a reduction. It earns ground only with an effective simulation back to the exact parity branches where the marked \(+1\) is actually read. |
@@ -399,7 +577,8 @@ compile richer instructions without expanding them into elementary states. That
 is a sharp obligation inside this compiler, not a lower bound for all GCF
 constructions.
 
-**The bound is attained: the least modulus is exactly \(6b(P)\).** Fence 3
+**The coupled-\(6Q\) bound is attained: its least modulus is exactly
+\(6b(P)\).** Fence 3
 gives \(Q\ge b(P)\) for every step-exact separable offset compiler of \(P\),
 where \(b(P)\) counts the classes of \(P\)'s coarsest bisimulation. The probe
 above supplies the other direction. Apply it to \(P\)'s bisimulation quotient
@@ -423,8 +602,8 @@ is \(6\min\{b(P):P\text{ universal}\}\), and the 65-state threshold above
 sharpens to a 65-**class** threshold — this route beats 396 exactly when a
 compatible universal two-counter machine with at most 65 bisimulation
 classes exists (66 ties). No value for that minimum is claimed here, and no
-comparison to Kaščák's 396 follows — that record is for an unrestricted GCF
-construction and this discipline's floor is not known to be comparable to
+comparison to Kaščák's 396 follows — that record is for a partial OLOA
+construction and this total-positive discipline's floor is not known to be comparable to
 it. The exhaustive check (all 169 two-state and all 15,625 three-state
 programs compile at \(Q=b(P)\), labels equal to the bisimulation class) is
 computational evidence for \(q\le3\); the argument above is the general
@@ -569,9 +748,8 @@ universal machine exists in the window. Nothing filed here beats 396.
   costume table, and the [[models_computation/_index|area index]]'s ISLAND-23
   record.
 
-"396 is still the smallest published universal modulus" rests on the commissioned
-survey plus a secondary benchmark page, not on an exhaustive bibliographic
-proof, and must not be upgraded to a novelty theorem without that audit. The
-state count of the published two-register machine used to price the naive
-instantiation is a cited external number whose primary source has not been read
-in this tree.
+"396 is still the smallest published partial-OLOA universal branch modulus"
+rests on the commissioned survey plus accessible secondary descriptions, not
+on an exhaustive bibliographic proof, and must not be upgraded to a theorem
+about the total-positive GCF class. Ivanov's primary thesis was read and its
+\(U_2\) instruction inventory checked; the comparison remains cross-format.

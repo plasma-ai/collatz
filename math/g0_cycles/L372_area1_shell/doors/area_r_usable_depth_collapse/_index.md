@@ -14,7 +14,10 @@ desc: |
   (hypotheses (W)/(G)/coprimality; H4 deleted) with its proved size
   package, the finite range decided to j = 117, the fixed-horizon and
   low-run renewal theorems, and the L328-route wall isolating the
-  1-heavy-run residue; the exact base tables close
+  residue -- restated 2.10 as the exact demand set HR ∧ WR ∧ CP
+  (demand_set.md) with HR a ladder-growth/geometric-gap demand
+  (hr_geometric_gap.md; the average form refuted by exact witness);
+  the exact base tables close
   j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
   named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
   adjacent carries coalesce to one binomial defect before the Wronskian;
@@ -40,7 +43,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-07-30T21:15:53Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
@@ -61,6 +64,21 @@ bracket), so the window conditions only on (S1) + L328 + the
 displayed (S2) proof. Archimedean size leg only, sign-blind by
 itself. Checkers: evidence/depth_free/delta_bound_check.py,
 evidence/depth_free/s2_exact_check.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set|demand_set]]: Candidate proof awaiting adversarial audit (tier 0). The full
+selector-availability question has an exact three-clause demand set:
+HR (a dyadically normalized continuant condition -- NOT an
+arithmetic-average condition: the exact periodic word (2,2,1,2,1,2,1)
+averages 11/7 > 3/2 and still fails (G)), WR (active depths renew
+before their exact (W) windows expire), and CP (a surviving depth is
+cross-conductor coprime, decidable from the small determinant
+d = |p_r q_j - p_j q_r| via H_d = gcd(2^d-1, 3^d-1) without ever
+constructing a conductor). Together: DE_sel(J) iff the conjunction at
+every Cond_3-failing level (an iff with no O(1)); the finite engine
+certifies all three clauses at every 8 <= j <= 117 (110 levels, max
+chosen determinant 667). The reconciliation with the 2-bar wall is
+exact: an all-2 tail self-repairs (G) forever and dies through (W)
+expiration. Checker: evidence/depth_free/demand_set_check.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]: Candidate claims R1–R5: the selector window's first leg collapses to
 the level-free invariant N_r = p_{r+1} - 3p_r - 21; admissibility
@@ -117,6 +135,26 @@ letter-valid interior three-unit configuration at j = 10, 11, 12, 13
 comparison), Lemma V (valuation witness). Discharges bar item 3's
 four remaining horizon levels. Checker:
 evidence/depth_free/horizon_rule_prove.py.
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/hr_geometric_gap|hr_geometric_gap]]: Bar item 4's heavy-run clause, reduced twice. Depth-free: (G) is monotone in
+the depth, so q_j > 2^(j-2) alone gives HR(j) for ANY position of the large
+digits, and the exact form is the deficit inequality r_j > j + 1 - log_2 q_j
+-- so the residue is a ladder-GROWTH demand (above one bit per index; the
+all-1 floor is 0.6942, the measured value 1.60-1.68, Levy's a.e. value
+1.7118), not a run-length demand, and the corpus's run-length sentence states
+one horn of a disjunction. Ladder-free: because q_j >= F_(j+1) for every continued
+fraction, HR(j) holds whenever F_(j+1) > 2^(t+2), so HR can fail only if the
+continued fraction of log_2 3 has no digit >= 3 in the window
+(j/c_phi + 2.694, j-1] -- equivalently only if the positions n_k of the
+digits >= 3 violate n_(k+1) < c_phi*n_k - c_phi(2+log2 phi) (the constant
+= 8.8117, certified bracket (8.8116, 8.8119)), with the exact constant
+c_phi = 1/log_2(2/phi) = 3.27055945... The constant is SHARP: the completion
+1^(h-1) 3 1^inf kills HR at j/h -> c_phi. The companion facts: the exact
+dyadic threshold for {1,2}-runs is strictly above average digit 3/2 (at
+average exactly 3/2 no arrangement survives), and the (W) allowance at a
+depth is EXPONENTIAL in the index while the (G) allowance is LINEAR -- which
+is why the 2-bar wall family dies through (W) and never through (G).
+Checker: evidence/depth_free/hr_geometric_gap.py.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/j8_frame_rule|j8_frame_rule]]: Candidate theorem R_8: at level j = 8 (depth 6, m = 2), the four-case
 frame rule F_0/F_3/F_2/F_1 with thresholds (64, 229, 293) certifies
@@ -254,18 +292,27 @@ horizon
 J_m <= 7m+15) and, along {1,2}-runs, to m ≈ 3.27·log_2 q_{r+1} — the
 (G) ceiling, which is intrinsic to the gap argument
 ([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]);
-the enemy is exactly the 1-heavy runs (a run whose digits average
-below 3/2 falls behind (G); runs of 2s are self-repairing — rate
-1+√2 > 2), and the L328-plus-any-finite-prefix avenue is proved
+the enemy is exactly the 1-heavy runs (a run whose digits average AT
+MOST 3/2 falls behind (G) — now a theorem, the norm bound
+λ(M(w)) <= (1+√2)^a φ^(t−a) with φ(1+√2) < 4, every word length; the
+average CHARACTERIZATION is refuted — the exact periodic word
+(2,2,1,2,1,2,1) averages 11/7 > 3/2 and still fails (G) — and the
+true crossover 2-density lies in (σ*, 7/13], σ* = 0.5296…; runs of 2s
+are self-repairing on (G) — rate 1+√2 > 2 — but expire every (W)
+window), and the L328-plus-any-finite-prefix avenue is proved
 insufficient in principle
 ([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_l328_obstruction|selector_l328_obstruction]]).
-Where the next push enters: a run-length theorem for the actual
-continued fraction of log_2 3 — no 1-heavy run after the last
-admissible depth may outlive the explicit (G) ceiling — an input
-strictly beyond effective-measure-plus-finite-prefix, with the
-tail-continuant gcd condition (bar 5's honesty fences) as the second
-leg; the measured margin on 120 certified digits is a factor ≈ 4 and
-growing. The separate mixed 2+1 rung (bar
+Where the next push enters: the residue is a ladder-GROWTH demand —
+HR(j) ⟺ q_j·2^(r_j−1) > 2^j, so run position is one horn of a
+disjunction and the target object is liminf_j (log_2 q_j − j),
+Lévy-type denominator growth for log_2 3
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/hr_geometric_gap|hr_geometric_gap]]),
+with the exact three-clause demand set HR ∧ WR ∧ CP
+([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set|demand_set]])
+replacing the run-length statement; CP's asymptotic form collides
+with the effective gcd(2^d−1,3^d−1) frontier (BCZ-class bounds are
+ineffective) — an input strictly beyond
+effective-measure-plus-finite-prefix either way. The separate mixed 2+1 rung (bar
 item 6) is met at candidate
 ([[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]:
 Theorem M21-X — the adjacent carries coalesce to one binomial defect
