@@ -95,5 +95,5 @@ The score-drop ledger and its telescope are checked exactly inside
 [the clearance_rate_path map's evidence](../../routes/clearance_rate_path/evidence/main.py)
 (the suffix-score drop ledger checks) and the drop law's strict form on
 multi-pd windows inside
-[the pd_pair_three_log_exclusion route's evidence](../../../../g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+[the pd_pair_three_log_exclusion route's evidence](../../../../g1_tower/L595_pd_pair_three_log_exclusion/evidence/main.py)
 (the budget-chain checks it composes with).

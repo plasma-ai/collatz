@@ -11,18 +11,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T19:00:00Z
-updated: 2026-07-29T20:17:48Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
 
-[[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/evidence/_index|evidence/]]: Runnable exact-arithmetic checks for the id-free linear-forms
-import draft: source digests, specialization constants, certified
-near-convergent brackets, degeneracies, and planted false bounds.
-
 ***
+
+Minted as L591 — see math/g1_tower/L591_linear_forms_import_row/.
 
 **Standing: card-ready tier-0 draft; no claim id has been minted.**  The
 three imported theorems below are consumed as published.  The
@@ -337,10 +335,11 @@ off-fiber selection and no per-hop error accounting is used.
 ## Source pins and provenance
 
 The three source files are frozen with these exact pins (the manifest is
-committed at `evidence/assets/SHA256SUMS`; the frozen PDFs themselves ride
-the mint packet until the parent places them on the library shelf).
-`python3 evidence/main.py` always checks the committed manifest against
-the pins and runs every display/degeneracy/bracket check;
+committed at L591's `evidence/assets/SHA256SUMS` — see
+math/g1_tower/L591_linear_forms_import_row/evidence/; the frozen PDFs
+themselves ride the mint packet until the parent places them on the library
+shelf). `python3 main.py` from that directory always checks the committed
+manifest against the pins and runs every display/degeneracy/bracket check;
 `--frozen <dir>` additionally verifies the source bytes:
 
 ```

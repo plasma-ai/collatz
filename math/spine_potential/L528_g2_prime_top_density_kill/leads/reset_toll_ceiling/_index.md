@@ -153,6 +153,30 @@ ceiling:
 1. **A clearance-budget law** — any non-pointwise bound on `Σ_{j≤n} Q_{r_j}`,
    e.g. `o(n)`. Pointwise `Q_{r_j} ≤ 5V` is precisely what absorbs the
    telescope, so a pointwise strengthening cannot help however small `V` is.
+   **Prosecuted and recorded.** The non-pointwise budget was posed and run at
+   full strength. Result: on a positive-clearance chain of consecutive pd
+   anchors the exact aggregate is the filed depth/position telescope —
+   L527's `record_financing_map` row
+   `Σ Q = 5Σ d_pd − 3d_first − 2d_last − 2Δclock` — with the Archimedean and
+   `+1` terms an exact coboundary; see
+   `aggregate_clearance_is_ledger_visible` on this ladder. A budget therefore
+   cannot be derived from the depth/position ledger alone (the joint NT∧H2
+   equality models saturate the toll — and they are a FAMILY: any `{1,2}`
+   d-word with `g ≡ 1` and 1-density below `2 − 1/(L3−1)` is one), from
+   ordered-field reasoning on the exact transfer identities alone (the
+   positive divergent rational `c=1` lift satisfies them all with
+   `ΣQ/Σ(d+g) → 4/3`), or from finite-cylinder/height-free reasoning (every
+   finite member prefix has honest completions at arbitrarily high
+   representatives). This item reopens only on an argument consuming global
+   arithmetic, and the inputs on the board are now three, not two: the
+   cofactor lane (item 3), Diophantine finiteness (item 4), and
+   **word-arithmetic rigidity** (`repetition_length_rigidity` on this ladder
+   — elementary, effective, mechanism filed at L11(3)/L35), which already
+   excludes the exhibited enemy grammar and every family member whose parity
+   word has unbounded early squares, and whose measured density wall
+   (bounded-repetition-demand members found only at 1-density ≥ ~1/3, against
+   NT's < 0.29047) empirically pinches the whole equality corner — the pinch
+   conjecture is posed, not proved, on that lead.
 2. **~~A lower bound on the even-bank product `P`~~ — CLOSED: the bank is
    ledger-decided.** The lower side is now claimed (the reset-toll floor term
    `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 1, carried in

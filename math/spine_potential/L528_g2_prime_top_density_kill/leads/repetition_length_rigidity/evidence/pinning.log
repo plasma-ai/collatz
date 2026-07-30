@@ -1,0 +1,7 @@
+pinning the density wall (NT threshold = 2 - 1/(L3-1) = 0.29047):
+  window [0.240, 0.270]: WALL (N_d=1200, P0=12, dead-cap 60000)
+  window [0.270, 0.285]: WALL (N_d=1200, P0=12, dead-cap 60000)
+  window [0.286, 0.294]: WALL (N_d=1200, P0=12, dead-cap 60000)
+  window [0.295, 0.310]: WALL (N_d=1200, P0=12, dead-cap 60000)
+  window [0.310, 0.340]: FOUND 1200 blocks, actual 1-density 398/1200 = 0.3317, parity len 3202, exact-scanner max N1 demand = 22 bits
+done

@@ -88,7 +88,12 @@ specified by conditions a divergent orbit's prefix words satisfy must, if
 those conditions are finitary (bounded windows of the word), also contain
 initial segments of convergent orbits, which realize small representatives
 and falsify any repulsion bound. (Certificate:
-`evidence/util/probe_reanchor.py`.)
+`evidence/util/probe_reanchor.py`.) The probed general mechanism is now a
+theorem for every finite word:
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]
+(every finite nonzero parity word has a convergent positive-integer
+completion) carries the realizability obstruction exhaustively, not
+sample-wise.
 
 **The design rule (survives as an instrument).** Any forced-window
 construction must place the orbit's residue strictly inside the window, never

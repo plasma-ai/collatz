@@ -161,7 +161,7 @@ because there it is combined with eventual positive clearance; H1 buys
 their own hypotheses hold, price the consecutive-pd window per-anchor.
 Machine-checked (with the "next anchor instead of next pd anchor" mutation
 control firing) in the
-[pd_pair_three_log_exclusion route's evidence](../L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+[pd_pair_three_log_exclusion route's evidence](../L595_pd_pair_three_log_exclusion/evidence/main.py)
 and on the map's evidence (the canonical-witness check). Negative knowledge recorded beside the caps: the
 record-drop currency is the clock (the score identity S_n − S_{n+1} =
 2(delta_n + tau_n) + 3(delta_n − delta_{n+1}) makes descent 2 per elapsed

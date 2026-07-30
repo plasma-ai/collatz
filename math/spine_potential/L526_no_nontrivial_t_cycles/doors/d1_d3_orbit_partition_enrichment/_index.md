@@ -13,12 +13,22 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-07-29T17:55:00Z
+updated: 2026-07-29T23:28:42Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/leads/_index|leads/]]: Leads of the D1-D3 door: durable observations about the door's own
+bar and its adjudicability. One entry: the bar's clause (1)(iii)
+is not adjudicable as an extensional condition, with two priced
+amendments for the owning front.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/routes/_index|routes/]]: Routes of the D1-D3 door: approach-specific derivations of the
+cell's close or kill. One entry, dead: walling the cell from the
+corpus's recorded finite-resolution blindness results, killed by
+L290(4c)'s own quantifier.
 
 ***
 
@@ -67,23 +77,38 @@ exactly recorded at the transport-interface level, sharp enough that
 the dead cell stays dead. Anything the push produces of independent
 value graduates to its own claim and is linked.
 
-**Frontier.** The funded interface push is complete. An obstruction
-candidate — that every enrichment factoring through the recorded transport
-interface is component-partition-determined, the interface carrying only
-realized words and the single global bit sign(c) — is recorded off-corpus
-pending independent fresh-context verification; the door remains open and no
-walling grade is asserted. The one shape that candidate leaves unclosed is
-an invariant computed outside the transported interface and merely received
-by it. For the index-theoretic reading of that shape the ground is recorded
-on the
+**Frontier.** Fresh-context adjudication separated the interface package
+cleanly. The germ coboundary, end-bit formula, primitive word/component
+bijection, disjoint-union factorization, and untransported-order-generator
+clauses each received candidate `refutation-failed` verdicts. The
+deletion-form assembly did not: it deleted the separately admitted global
+bit \(c\), and received `refuted-as-stated`. The pair-form classification
+is [[wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
+(tier 0): on all of \(\mathbb Z\) the marked recorded interface is
+classified by the pair (realized tail-class partition, \(c\)); the bit is
+sharp across twins and constant across components at fixed sign; the
+acyclic escape hatch is thereby closed *inside* the interface, since
+acyclic components supply no coordinate the itinerary data does not.
+
+What this establishes is exact: the interface has no component-separating
+coordinate beyond the itinerary data and no sign-consuming coordinate
+beyond one global bit; the negative calibration words and positive target
+words also lie on opposite sides of \(2^E=3^k\). What it does not
+establish is that every function of that pair fails clause (iii): the
+classification bounds what an invariant may read, not how it may be
+defined, and the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable/_index|clause-(iii)
+lead]] on this door's own shelf records that clause (1)(iii) is not
+adjudicable as an extensional condition at all. Two shortcut derivations
+of the walling are dead on the record (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/routes/finite_resolution_blindness_walling/_index|finite-resolution
+blindness route]] on this door's route shelf; and "classify harder,"
+exhausted because the interface's reading at fixed sign is already
+maximal — isomorphic to the problem's own coordinates). The door
+therefore remains open, its bar
+unchanged, pending an independent pass on L586 and the owning front's
+decision on the clause-(iii) finding; the index-theoretic reading remains
+conditional on L586 and is recorded on the
 [[wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index|a-adic
-duality lead]]: the four standard instantiations fail their kill battery;
-the positivity projection is central on the interface algebra, so the
-P_+-defect there is zero (candidate proof); over any ambient
-compact-commutator algebra the P_+-pairing is a single Z-valued homomorphism
-— net flux across the positivity cut — so the pairing cannot be the
-sign-consuming step and every involution pairs to zero; and pairing bare
-order adjacency against a component projection is not Fredholm. Conditional
-on the obstruction candidate above, the index-theoretic reading closes into
-the recorded obstruction; the five-clause wake condition and the capacity
-fence live on that lead.
+duality lead]]; genuinely external non-factoring constructions remain the
+live wake shape.

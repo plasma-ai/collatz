@@ -21,6 +21,9 @@ updated: 2026-07-29T20:35:00Z
 
 ***
 
+The duality lemma is minted as L596 — see
+math/g1_tower/L596_coset_minimum_duality_lemma/.
+
 **Status: open route (tier-0 throughout; a reformulation entry per the
 contract — every implication direction below is stated with its bridge
 priced, and an unproved bridge is a standing obligation, never an

@@ -311,3 +311,108 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.5 — 2026-07-29T23:24:45Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.5`;
+`tmp/converge/CONVERGENCE.md` first line carries 5.5 with model stamp
+claude-opus-5 matching the deployed `steps/04-CONVERGE.md` pin;
+`tmp/resolve/RESOLUTION.md` line 1 = `5.5` with model stamp claude-fable-5
+matching the `steps/05-RESOLVE.md` pin. All three records are audit subjects.
+
+**Central claim audited:** the L586 full-interface pair-form theorem as
+finalized for filing (`tmp/resolve/promote/L586_final/`) — for c in {+1,-1},
+the marked recorded D1–D3 transport interface of T_c on ALL of Z is
+determined by the pair (realized shift-tail itinerary classes I_c, the
+global bit c): realized tail classes biject with components and reconstruct
+them numerically; every component is sign-pure (contained in Z_{>0}, in
+Z_{<0}, or equal to {0}) so the mark is one class-determined bit, equal to
+c·sgn(2^E−3^k) on eventually periodic classes; every interface-factoring
+invariant is a function of the pair; the bit is sharp (negation identifies
+the twins' unmarked structures while I = c splits the marked pair) and
+component-constant at interpreted sign. This is the claim the walling
+condition, the a-adic conditional closure, and steward #2's lot B all lean
+on — the iteration's load-bearing result.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) every load-bearing step re-derived by
+my own algebra — Lemma 1's boundary arithmetic (3n+c ≥ 2 for odd n ≥ 1 needs
+exactly c ≥ −1, tight at (n,c) = (1,−1); partition + forward-invariance ⇒
+backward-invariance); Lemma 2's transitivity (both meeting points lie on the
+middle orbit, offsets compose) and its one-cycle-per-component consequence
+with NO eventual-periodicity appeal — the exact repair of CONVERGE's C1
+downgrade, confirmed sound; Lemma 3's self-contained nu_2 descent
+(2^j(T_c^j u − T_c^j v) = 3^{k_j}(u−v) under equal itineraries forces
+opposite parities at j = nu_2(u−v); merge forces d = 0) plus the lawfulness
+of the L30(ii) citation as a set-theoretic restriction; Lemma 4 both
+directions; the zero-component closure (3n+c = 0 has no integer root); the
+germ telescoping g = t_m∘mu_q∘t_n^{−1} and the (k,E)-from-holonomy
+uniqueness; clause (iv)'s conjugacy N T_c N = T_{−c} verified on both
+branches; Corollary A's two equivalences including the
+bounded-positive-orbit-repeats argument. My strongest attacks — a zigzag
+path joining two cycles, eventual-periodicity smuggling, shift-to-integer
+transport, phase-dependence of the mark, the deleted-bit defect — all fail
+against the written argument; the steward's 1f counterexample is correctly
+carried as sharpness clause (iv), not patched around. (2) One computation
+re-run fresh by me with my own output path, judged on printed output: the
+final two-leg evidence driver (`L586_final/evidence/main.py`, full mode) →
+`cyclic_pair_form: PASS` (twin inventories agree as rotation classes at
+|n| ≤ 100000, I = sign(c) splits the marked pair, every found cycle mark
+obeys c·sign(D), all 131070 words through E=16 decoded from (E,k,rho),
+germ mutation rejected) and `full_interface: PASS` (sign purity, injectivity
+through k=14, components ⟺ orbit-merge ⟺ shift-tail equivalence, mark law,
+five planted mutations rejected; 870286 checks), `L586 ALL EVIDENCE LEGS
+PASSED` — matching CONVERGE's and RESOLVE's recorded runs (rows 08/02–03).
+(3) The chain's honesty spot-checked at its sharpest points: P2(a)'s
+WITHHELD walling sentence (the classification bounds what an invariant may
+read, not how it is defined — the refusal is correct and N3 explains it
+structurally); C3's two qualifiers (closure conditional on tier-0 L586;
+the aadic patch REPAIRS the page's overstated "any interface-fed
+construction" consequent by adding the locality quantifier — checked against
+the live page text read this step); the statement's scope fences (aperiodic
+mark information-theoretic, no formula; no claim about which classes are
+realized; external non-factoring data outside the quantifier).
+
+Secondary claims spot-checked, none refuted: the L585 mint draft's N9
+repair arithmetic re-derived by hand at RESOLVE and confirmed as recorded
+(‖mu‖₁·lambda/(lambda−1) = 12285/4096 at lambda = 3/2); the ten-claim
+report-contract grade (pass ×10) independently reproduced by two checkers
+upstream, verdict tables read; the clause-(iii) unadjudicability
+proposition's two legs (pointwise equality under K; vacuity under not-K)
+walked and found exhaustive; the dead-route separation exhibit ([(100)^∞]
+realized in X′ by the integer 1, outside X's window class for factors of
+length ≥ 340) re-derived arithmetically. Chain provenance: ATTACK (pin
+gpt-5.6-sol; codex.err activity inside the ATTACK window per CONVERGE —
+pin + rollout-adjacent evidence, no served-model field), CONVERGE
+(claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches pin); all
+three records stamped 5.5. The eleven documented attack commands re-ran
+under CONVERGE; ten fresh re-runs under RESOLVE; this pass's fresh full-mode
+driver run makes the third seat on the final L586 evidence.
+
+**Verdict scope note:** SURVIVED covers the staged tier-0 filings and their
+labels (both mints tier 0, no walling, no tier above 0 anywhere, quotation
+law confirmed mechanically upstream). The theorem remains a tier-0 candidate
+proof pending steward #2's charged pass — nothing in this audit moves a
+tier.
+
+**Fingerprint addendum (computed 2026-07-29T23:51:11Z, at the 5.5 COMMIT
+seat — the REVIEW and MANAGE sessions each died at their step boundary
+while the gate battery ran in background; the claim-bearing surface was
+verified unchanged since REVIEW's writes before computing: the only
+between-step disk activity was the battery's bare evidence-leg re-runs,
+which reproduced their committed output snapshots byte-identically, plus
+node-tree/memory writes the command excludes; the mid-iteration filing
+commit lands immediately AFTER this token, so a later re-run of the
+command hashes an emptied surface by design — the filing commit hash is
+recorded in the outbox line and the iteration commit itself):**
+token `135ccdb718cce7020597c07476ef3e555ec65d9a`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
