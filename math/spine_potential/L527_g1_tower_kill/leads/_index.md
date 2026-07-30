@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-07-30T13:53:07Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -44,6 +44,12 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
+parity-word class, with no H1 hypothesis -- the divergent regime
+forces the 2-adic seed to be a NEGATIVE rational, which never
+terminates. Hence every TIF* counterexample word is aperiodic, and
+L568's exact-rational currency is empty on the class.
 
 [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
 clearance face Q = 5d) pays from the mantissa bank — per hop
@@ -168,6 +174,16 @@ posed. Carries the exact G/DIV decomposition, the schedule
 ones-density record, and the coupling refutation. No novelty
 claim: (D) is the classical parity-vector solution in substance.
 
+[[spine_potential/L527_g1_tower_kill/leads/tape_continuant_bridge/_index|tape_continuant_bridge/]]: Tier-0 lead: the inverse-cylinder tape has an exact continuant-rung
+presentation — a re-encoding by a unit of L601's own seed residue —
+and its disjoint rung bands are exactly divisibility/odd-state
+events for a generic odd-denominator rational recurrence.
+Equivalent dictionary, unconditional, proved; no reduction in
+difficulty, no infinitude or minimum bound. The structured-numerator
+weld it once owed is CLOSED in the negative by the
+tape_weld_dichotomy lead: no prefix-determined lift rule can be
+informative.
+
 [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: Door-facing lead for the tape-infinitude form, minted as L601
 (L527 ⟺ TIF*: every parity word with DIV* and H1 has a 2-adic seed
 with infinitely many nonzero binary digits; the single
@@ -176,6 +192,16 @@ formulation, never a reduction). Statement, proof and evidence
 live on the row; this lead keeps the lens consequence for the
 rank-1 door — the bank is not archimedean data, the genuine R side
 is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy/]]: Tier-0 obstruction record: the TAPE bridge's canonical numerator is
+an equidistributed bijective image of the parity prefix, so its
+residue modulo the S-unit conductor carries no word structure. Any
+weld of the tape into L568's coset family is vacuous (free lift) or
+false (canonical lift) unless its lift rule reads the tape TAIL; the
+family-uniform band-forcing route from L568's missing bound is dead
+the same way; and the bridge's rung-numerator family is a bijective
+re-encoding of nu(w), so no bridge-internal coordinate can help.
+Closes the structured-numerator obligation as posed.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
