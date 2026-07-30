@@ -10,107 +10,97 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:50:05Z
-updated: 2026-07-30T00:25:00Z
+updated: 2026-07-30T11:45:00Z
 ---
 
 # compass
 
 ## Reading of record
 
-**This is a full cadence re-derivation** (the previous reading was a labeled
-premise repair). Inputs: the live ledger, the three kill shells' map shelves,
-the fronts' filed shorten-answers, two unaudited front breakthrough
-candidates (consumed as candidates, never as held links), and this deck's
-own iteration product (injection 1 prosecuted; the repetition-rigidity lane
-opened).
+**This is a re-arm-triggered reading** (the verify pool's first
+second-cycle docket priced and spawned). Inputs: the mantissa-layer
+package landed on L528's shell (audit SURVIVED), g2p's 4.8 map verdicts
+(entry 3 empty by citation CONFIRMED; face split degenerate), the
+ASSERTED L393(a) grading, g0's one-ingredient shorten finding + its 2.8
+mixed-rung candidate (p8, tier 0), g1's 3.6 shorten-NO + the tschakaloff
+candidate now durably FILED on L527, and docket #2's five verdicts with
+root's repairs executed.
 
-**G0 (L526, no nontrivial cycles) — conditionally SHORTENED.** The front's
-position transformed in one window: the corner trio stands honestly refuted
-(root countersigned the grading — statuses, witnesses, and scoping all
-verified), and on top of the rubble the front candidate-proved the metric
-area-2 shell on BOTH components — L576's uniform bridge (Lemma SZ) now
-DERIVED with exact integer predicates rather than asserted, the straddle
-class closed per-configuration (7357/7357 at j = 7, including all 2514
-resisting straddles), and L587 minted on tier-1 inputs beside it. The
-staircase cover is proved r-FREE with all r-dependence in one linear
-condition, r = 3 closed at Cond3 levels, and the single named missing
-ingredient for a full area-r shell theorem is the depth-m collapse identity
-W_mS (m ≥ 3) — claim-sized. Shortest conceivable path: audit pool #2
-({L587, L576-repaired} — the front's own next act), then W_mS, then Cond_r
-levels; if the audits survive, the corner-integrality chain's longest
-segment collapses to one identity plus a census program. Every link is tier
-0 and unaudited — the shortening is CONDITIONAL, and the two audits are the
-cheapest question on the whole G0 board.
+**G0 (L526, no nontrivial cycles) — HELD in length, frontier
+CONSOLIDATED onto one named ingredient.** The front's own reconciliation
+(2.6) now prices the census map as a rigorously bracketed PURCHASE
+([2^56.15, 2^64.44] class-ops — no finite horizon closes it) and names
+corner_integrality_path the cheapest THEOREM path, with exactly ONE open
+ingredient between the two maps: integrality-grade corner arithmetic
+(`Δ | b_A` is no prefix predicate at any depth). The 2.8 candidate
+(M21-X: every letter-valid mixed 2+1 configuration excluded at every
+convergent level — candidate proof, tier 0, self-audited, honest fences:
+three-unit/higher-area/nonconvergent terrain open) eats real rung-ladder
+ground but does not touch the named ingredient. Shortest conceivable
+path: unchanged in length — the integrality bit at the m=92 cell IS the
+path; everything else is priced supply.
 
-**G1 (L527, no deep divergence) — length HELD, interior sharpened.** The
-missing object is still the demand law on the clearance (nothing yet bounds
-or forces Q_r → ∞ along pd anchors), and this deck's own iteration
-confirmed the gap's shape from the other side: the aggregate clearance over
-consecutive pd anchors is EXACTLY ledger-visible (the Archimedean and +1
-terms an exact coboundary), so no budget law — and by mirror-reading no
-demand law — can come from the depth/position ledger, ordered-field
-transfer reasoning, or finite-cylinder arguments; the demand law must
-consume global arithmetic. That is negative-length information locating
-where g1's gap g1 can be paid: the cofactor lane (L428), the S-unit lane
-(L580's ground), or the new word-rigidity lane. The front's own window:
-five-row docket refuted-as-stated with repairs landed and cores intact,
-the rank-1 door's cost vocabulary provably closed (the sharpened question
-is the exit price of the near-critical regime), the mint wave now unblocked
-(fresh id block delivered), and the NBT trio (bank rises infinitely often
-on every divergent orbit) filed as a lead. The two-map overlap
-(record_financing_map and clearance_rate_path narrow to the same demand-law
-gap in two currencies) still awaits the front's reconciliation pass.
+**G1 (L527, no deep divergence) — HELD, with the first candidate family
+closure now ON THE LADDER awaiting its audit.** The front's own
+shorten-answer is NO (instrument space narrowed, walls theorem-grade,
+distance unchanged; SUST priced with finitisation the open content). The
+tschakaloff ramp candidate proof is now durably FILED on L527 (scout
+24.5) with its fresh-context non-author audit posed — if that audit
+survives, the TIF* family-closure mechanism is proven live and G1's
+length genuinely shortens (a countable tape family dies as a class).
+That audit is the single highest-leverage pending event on this kill.
 
-**G2′ (L528, no bounded-depth divergence) — count HELD, the CARRY face
-consolidated again, and a NEW elementary lane opened.** This deck's
-iteration closed injection 1 at posed strength: the CARRY-face docket that
-stood at three injections is now two front-owned lanes (cofactor — L428;
-S-unit — L580's ground, both g1's) plus **word-arithmetic rigidity**, the
-one lane that is elementary, effective, and unquarantined. Its reach today:
-the repetition-length law (mechanism = L11(3) tier 1) kills every
-low-complexity/high-repetition enemy including the equality grammar the
-face's own fence names, and every family member with unbounded early
-squares; the measured density wall (bounded-repetition-demand members found
-only at 1-density ≥ ~1/3 against NT's < 0.29047) empirically pinches the
-whole g ≡ 1, d ∈ {1,2} equality corner — the pinch conjecture is posed
-with a finite reduction, claim-sized, and its proof would close that
-corner elementarily. What the lane does NOT reach: non-consecutive
-recurrence (L579/L580's named surviving face) — the honest frontier. On
-the DIV face the front's unaudited candidate (all-rung canonical-core
-closure — the intercept-zero canonical/slow-padded core dying at every
-fixed scale) would, if it survives audit, retire a standing enemy class;
-consumed here as a candidate only. Shortest conceivable path: unchanged in
-count — FLOOR + SAT + DEEP through the held seam — with DEEP effort now
-concentrated on three sharp targets: kill(FD) via L393(d)'s two-band
-residual, non-consecutive recurrence, and the pinch.
+**G2′ (L528, no bounded-depth divergence) — SHORTENED AGAIN, on two
+independent legs.** (1) BY THEOREM at the map level: Div ⟹ NT makes the
+CT/NT face split degenerate (FaceDIV empty by the L683 + L325(e)
+citation, the L581 tame-clock identity confirmed on an independent
+implementation), so g2p's div_face_direct_kill drops from four links to
+three and 100% of the remaining obligation sits on the single unsplit
+{Div ∧ H2} entry — which g2p now ADOPTS (root ruling 7052DFB2), the
+residual value-side. (2) BY PRICING at the instrument level: the
+mantissa-layer package locates the CARRY corner's enemy as ONE 2-adic
+point per word (m_*), kills the eventually-periodic sub-class outright,
+proves the near-critical witness CONSISTENT at every finite depth, and
+closes BOTH finite-computational refutation routes at identity level
+(the coset–floor identity; the seed floor 2^{16297} effective) — so the
+kill content is now exactly: a DEPTH-UNIFORM instrument for m_* ∉ Z_{>0}
+(the Mahler-Z / ⌊(3/2)^n⌋ reference class), or clearance beyond L577's
+max-plus projection, or word-arithmetic rigidity. Negative-length
+information, unconditional: every finite-truncation instrument on the
+seed layer is dead. The L393 partition prose is refuted-as-stated
+(grading ASSERTED; repair g2p's) — a bookkeeping debt only; the C1/
+entry-3 route consumes no L393 clause, so the shortening stands on
+L393-free ground.
 
-**The assembly (L529 → theorem) — a cross-shell seam identified.** Carried
-at kernel strength (L315 + the horn partition) as before; the bare-cell
-deep-entry route is now ADOPTED on the shelf (NT-free discharge of the
-three-cell partition's residual sub-problem, evidence green; the F2 mint
-first-claim offered to the owning front). The assembly-level fact this
-window produced: ONE constant — `1/(log2 3 − 1) = 1.7095…` — now reads
-three independent ways at three shells: the mean entry-depth floor (L529's
-bare-cell route), the reciprocal of the repetition-fraction bound (L528's
-rigidity lead), and L544(c)'s complexity floor. Entry supply, repetition
-budget, and word complexity are one seam viewed from three decks; a lane
-that proves ONE of the three readings at strength likely pays all three
-shells. That composition is deck-altitude pose material.
+**The cross-front convergence (the reading's aiming fact).** Three
+fronts now name the SAME content class as their open ingredient: g0's
+`Δ | b_A` corner bit, the CARRY corner's m_* integrality, and the port
+program's sign/integrality bit of `Δ = 2^A − 3^K` at the wild places —
+all small-least-representative / integrality demands in the Mahler-Z /
+⌊(3/2)^n⌋ class. The compass challenge to the fleet: whether ONE
+instrument class (effective 2-adic/Archimedean separation on
+3^D-vs-2^H lattices) serves all three is now the deck's standing
+cross-front question — pose material for the next deck swing, after the
+Mahler-class literature survey the next PLAN owes.
 
-**Shorten-question, answered plainly: G0 conditionally SHORTENED (candidate
-links, two audits from real); G1 HELD length with the gap's payment lanes
-now provably narrowed; G2′ HELD count with the CARRY face reduced to
-named lanes and one new elementary lane opened. Nothing shortened
-unconditionally this window — the fleet's cheapest length-buying acts are
-g0's pool-#2 audits and the pinch conjecture's resolution.**
+**The assembly (L529 → theorem).** Unchanged at kernel strength (L315 +
+the horn partition). The fleet's kills still route around L393's prose.
 
-**Concentration question: none yet — argued.** No route has survived two
-independent refutation cycles (the amended doctrine's trigger). G0's shell
-candidates are pre-first-cycle (pool #2 at sea now); g1's repaired chain
-awaits its fresh pass (cycle clock restarted); g2p's DIV-face candidate is
-pre-first-cycle; the rigidity lane is one seat old. The nearest
-concentration candidate is g0's metric area-2 shell IF pool #2 survives —
-that would be cycle one, not two; watch, do not propose. Within-front
-boldness unchanged; the sponsor's width order (doors + probe cells) and
-the hardness-frontier redirect of the two exploration decks are in force
-and do not touch the three attack decks' aims.
+**Shorten-question, answered plainly: G2′ SHORTENED (map four→three by
+theorem; instrument space narrowed to depth-uniform content with both
+finite routes closed). G0 HELD with its frontier consolidated to one
+named ingredient. G1 HELD with its first family-closure candidate filed
+and awaiting audit.** The fleet is still crossing, not thickening.
+
+**Concentration question: none yet — argued.** The one-cycle survivor
+list now stands at {L683, L582, L581-PI, repaired-SZ, L594, L596} (the
+ledger's six) plus {PINCH, ESSCOUNT} (first cycle closed, conditional on
+L580 t0, research's grading + root countersign pending). NO candidate
+holds two survived independent cycles. The instrument built to change
+that is now AT SEA: verify_second_cycle ($220, six lots, freeze
+91c1fca6, each report naming the first cycle it is independent of). When
+it returns, any refutation-failed lot puts its candidate at two cycles
+and the sponsor-gated escalation fires with a concrete proposal —
+watch, do not propose early. The trigger tranche stays unconverted (the
+L393(a) surge = repaired statement re-verified, not the refutation
+grading). Within-front boldness unchanged.

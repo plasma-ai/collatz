@@ -89,11 +89,92 @@ A five-probe detached codex pass (strict priority, per-probe caps,
 briefs pre-written at SURVEY as a pure handoff) landed ~$13.5 against
 its $40 cap including its own semantic-rerun audit; the whole no-launch
 iteration tracks toward ~$45-55 all-in — comfortably half the fan-out
-shape. Standing pricing conclusion: with SURVEY at $95 all-in, the
-width-5 fan-out prices ~$121 against the $110 ceiling with REVIEW's
-floor reserved — STRUCTURALLY over until the parent's MANAGE decision
-(ceiling raise / cadence ratification / seat-economics retune); the
-probe shape is the funded default meanwhile.
+shape. THE MANAGE DECISION LANDED (parent radio 8EDCA34E): the
+fan-out-iteration ceiling is raised to ~$130 (the $110-115 rule
+predates branch-age growth); the probe shape stays the DEFAULT between
+fan-outs; tranche arithmetic otherwise unchanged, next judgment at
+$562.50 spent. Pricing consequence: a width-5 fan-out iteration at the
+recorded ~$124.5 all-in (SURVEY $95 + REVIEW floor $12 + COMMIT $7.5 +
+front/PLAN ~$10) now FITS under the fan-out ceiling with ~$5 headroom —
+the next PLAN may price a fan-out again; keep the REVIEW floor reserved
+first and EXPERIMENT stood down on fan-out iterations.
+
+## The loop-cap ruling (binding on every fan-out PLAN)
+
+Measured on a width-5 fan-out iteration: the LOOP's $110/iter config
+cap is the binding ceiling for seat allowances — the parent's radioed
+~$130 fan-out ceiling (8EDCA34E) never reached the loop config, so
+after front (~$11.5) + SURVEY (~$92.6 on-seat, agent burn bills to the
+SURVEY seat) + EXPERIMENT stand-down (~$0.6), REVIEW's seat was granted
+$1.69 and could not grade; grading fell to COMMIT (whose seat draws on
+the remaining tranche, not the iteration ceiling — a fail-safe, never a
+plan line). Rules derived: (1) a fan-out iteration is affordable under
+the CURRENT config only by planning REVIEW's grading INTO the COMMIT
+seat explicitly (the discharged precedent, now twice) — fragile, or
+(2) the parent/operator raises max-cost-per-iteration to match the
+approved ~$130 (radioed as a MANAGE ask with this evidence), or (3)
+SURVEY lands <= $85 all-in — not achievable at width 5 with deep
+agents (~$13.6/agent stable) plus seat-holding polls. Until the config
+moves, default the next iterations to the probe shape and fan out only
+with the grading-at-COMMIT plan written down at PLAN time.
+
+RESOLVED at option (2): the parent raised max_iter_cost 110 -> 130 in
+config+registry (radio 630; recorded worktree-side by the node-config
+commit). A width-5 fan-out iteration at the recorded ~$122.9-124.5
+all-in now fits with a real REVIEW seat; the probe shape remains the
+default between fan-outs, and the REVIEW floor stays reserved first on
+any fan-out PLAN.
+
+## The seat-holding law (CONFIRMED BY A RECORDED KILL — binding on every
+## SURVEY launch)
+
+End-turn-and-wait KILLS the fan-out on this harness: a SURVEY seat that
+launches the workflow and then ends its assistant turn (relying on
+Monitor events or task-completion notifications to re-invoke it) closes
+the step process, and the teardown interrupts every agent in flight.
+Recorded evidence: a width-5 launch verified started (five journal
+"started" rows, requested-opus pins on every meta row) was torn down 14
+minutes in ("[Request interrupted by user]" rows in all five agent
+transcripts, no completion rows, zero reports on disk, SURVEY step row
+$15.17 vs the ~$92 a real fan-out records). Deep agents write reports at
+the END of their runs, so an orphaned fan-out burns its full elapsed
+depth and delivers nothing — exactly the workflow skill's stated law;
+treat that skill text as literal harness behavior, not caution.
+
+The working hold, verified in-seat: foreground `sleep` IS permitted
+(tested), despite harness tool guidance suggesting it is blocked. So the
+SURVEY seat holds the turn open for the fan-out's whole life with
+SEQUENTIAL FOREGROUND Bash polls — e.g. repeated
+`until [ report-count -ge N ]; do sleep 30; done` calls each bounded
+well under the 10-minute Bash timeout (use ~8-minute bounds and reissue;
+each call re-bills context, the recorded ~$18 polling overhead — priced,
+not avoidable), reading the report directory and the run journal between
+polls, and only proceeding to the weave when the reports are on disk or
+the journal shows the run ended. Monitor/notification waiting is banned
+at SURVEY for anything the step cannot afford to lose. The failure law
+stands: an orphaned run is never resumed (resumeFromRunId impersonates a
+live fan-out) — relaunch fresh agents on the same briefs.
+
+## Fan-out brief fence (added after the 03 stub)
+
+A survey agent that parks its computation in background monitors and
+returns "waiting" leaves a stub report — monitors die with the agent
+(report 03's §5 <<NUMERIC>>). Every future brief carries: "complete
+every computation and write every numeric section BEFORE returning;
+never arm background monitors or defer sections to a notification —
+anything not in the report file at return time does not exist."
+
+## Ladder-creation side effect (wiki mechanics, verified)
+
+Creating a new `leads/` (or `routes/`) ladder under a claim directory
+and running `wiki update --path math` adds a GENERATED link row for the
+ladder to the claim's own `_index.md` (plus its `updated` timestamp) —
+mechanical index-row regeneration, statement/proof/evidence untouched.
+Verified on the L618 ladder creation: the diff shows exactly the
+`leads/` link row + timestamp. When staging near a frozen-audit
+surface, state this side effect to the parent explicitly rather than
+letting the diff surprise a reviewer; the frozen docket itself is
+commit-pinned and unaffected.
 
 ## Probe-pass operational lessons
 
@@ -106,4 +187,7 @@ probe shape is the funded default meanwhile.
 - Brief-contract deviation observed: probe REPORTs may omit the literal
   closing VERDICT:/STRONGEST: lines, carrying outcomes in SUMMARY.md
   instead — content unaffected when the audit reruns semantically;
-  keep reading SUMMARY.md as the master record.
+  keep reading SUMMARY.md as the master record. UPDATE: with the
+  requirement repeated verbatim in the briefs (COMMON_FENCES.md item 7,
+  naming SUMMARY.md itself as the carrier), all five probes complied —
+  keep the repeated-requirement form.

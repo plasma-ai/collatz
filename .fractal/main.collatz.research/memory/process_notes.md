@@ -122,13 +122,43 @@ updated: 2026-07-29T21:04:55Z
   never silently dropped (this iteration: family-(1) barrier unification,
   whole docket intact in plan 5.6 §3).
 
+## Standing rules (adopted from 5.8's verdicts)
+
+- **A staged mint draft is checked fence-by-fence against the captain's
+  minting rule before the mint XOR resolves.** 5.8's ATTACK staged an L668
+  draft whose item 3 lost L62's L31-conditional density prong — after its
+  own audit named exactly that hazard (remaining risk 3). CONVERGE caught
+  it by grepping the draft for every conditionality the instantiation
+  table carries. The grep-the-draft-for-each-fence check is now part of
+  any future mint staging.
+- **Self-audit/rerun drivers must take the bundle path as an argument.**
+  `self_audit.py` derived its bundle root from `__file__`, so the
+  digest-verified-copy rerun protocol produced 68 spurious failures and
+  the documented command would have overwritten an artifact. Named repair
+  (a `--bundle` flag defaulting to `Path(__file__).parent`) binds any
+  future self-audit artifact this node's chains ship.
+- **The object-term grep rule (5.3) fired and paid at 5.8:** RESOLVE's
+  sweep by object names (`backward-tree`, `ancestor-counting`, `doubling
+  chain`) found the t1 BX cluster (L96–L101) that ATTACK's and CONVERGE's
+  technique-term greps (`barrier`, `no-go`, `schema`, `countermodel`)
+  missed — preventing a re-derivation of L98(i) and a roadmap that
+  re-opened a settled axis. Keep both vocabularies in every sweep.
+
 ## Mint map
 
 L585–L586: **both SPENT at 5.5**. Live grant: **L668–L682** (root grant
-0D4B3088), zero minted through 5.6 — 5.6 settled NO MINT (route-local
-sharpen-in-place filings); first intended use of L668 remains the
-displaced barrier-unification pose (or the fan-closure criterion if g2p
-asks for a claim of record at adoption).
+0D4B3088), zero minted through 5.8. 5.6 and 5.7 settled NO MINT
+(route-local sharpen-in-place filings). **5.8 settled NO MINT on the
+barrier-unification pose by RULING** (RESOLVE §2.5, REVIEW-confirmed):
+plan deliverable (e)'s "(b) closes whole" condition unmet at theorem grade
+(the exemption boundary closed as a classification, not a theorem); the
+staged L668 draft additionally violated the captain's minting rule (L62's
+L31-conditionality lost in item 3 — repair named) and booked L146/L328
+decoratively in depends_on. Re-mint conditions on the record: a Type-C
+bridge discharged or a new Type-M barrier built, with the named repairs
+applied. Next intended use of L668: whatever the fronts ask for at
+adoption (the fan-closure criterion if g2p asks; a barrier claim if the
+BX open cells close).
 
 - **L585 is TIER 1 as of 5.6 REVIEW** — root countersign ASSERTED (radio
   D603BD9C) cured the author==commissioner defect; the four-clause
@@ -177,15 +207,32 @@ asks for a claim of record at adoption).
   anchor bit (L568 BOTH SIGNS)** — items 2/3 dissolved/discharged. NO
   MINT (route-local sharpening; L668 held). g2p adoption radio + root
   radio drafted (`tmp/resolve/promote/RADIO_DRAFTS.md`) — COMMIT sends.
-- **Family (1) barrier unification: NOT EXECUTED, open intake** —
-  displaced by the captain's steer before ATTACK; the whole docket
-  (instantiation table, schema theorem, chart-consistency audit, Π⁰₂
-  preamble, L668 mint call) rides plan 5.6 §3 intact. Next in queue
-  behind any standing steer.
-- **Family (2) conditional routes: trigger stands** — 5.7 PLAN poses it
-  in-thread (adelic immunity head start; live carriers per the
-  distillate). If displaced again, record the displacement against the
-  trigger.
+- **Family (1) barrier unification: EXECUTED and FILED at 5.8 (audit
+  SURVIVED).** The whole 5.6 §3 docket came home: the typed
+  transported-refuter portfolio (nine rows factored at live scopes), the
+  direction law + M/R/C reach theorem (the iteration's lead finding —
+  exactly two of the nine rows bar proofs of the conjecture; the
+  common-target bridge has empty codomain for seven, so bridge-building
+  for Type-C rows is CLOSED), the Type-M ceiling (§2b, walling-brick
+  candidates L33 + L35(ii)-(iii) + balanced branching), the §2c surviving
+  ray (no finite-modulus exactness kills the ghost; collapse discontinuous
+  at 2^k ≈ C1), the exemption boundary at classification rung, the chart
+  text-fidelity probe, and the Π⁰₂ preamble. Filed at
+  `spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/` (4
+  files, evidence green ×3 seats + fresh from tracked home). NO MINT
+  (see mint map). Open cells the lead's roadmap names: BX-grade divergence
+  target (L98(iii) forces polynomial thickness), the new joint cell
+  BX(ε,2) × Ax5_k, the band's two remaining forward axes, L101(b)'s R(K).
+- **Family (2) conditional routes: home since 5.7** (market filed; the
+  pinch and ESS count staged for the verify steward priced at 5.8 PLAN §5).
+- **NEW intake (5.8 radio, consumed by RESOLVE's record §0, owed
+  onward):** (i) root 6B080F3C routes `two_adic_island_probe` to this
+  node's queue for a FUTURE plan (priority behind the family-1 wave and
+  the L568 flag — root's own ruling); (ii) child `mc_universality_gap`
+  5B814B8D requests routing-or-waiver on the L588:194 display-gate
+  baseline (g0-owned card) blocking its finish gate before its 34.3 —
+  MANAGE/SYNC action, not a REVIEW write; (iii) child 34.2 completion
+  note 647E4B6C awaits parent-side consumption at MANAGE.
 - **Captain's TIF fold-in (6B1D4C5F, second half):** fold g1's
   tape-infinitude coordinate into the one-bit program statement WHEN
   g1's staged drafts land — posing-coherence intake for the next pose
@@ -204,7 +251,15 @@ asks for a claim of record at adoption).
   natural gate is g2p adoption + a verify child (L668 ready if the
   front asks). (ii) (PRUNE) + census — same bundle, same gate. (iii)
   The strengthened transport lemma — rides (i)'s gate via the shared
-  evidence leg.
+  evidence leg. (iv) NEW at 5.8: the barrier_unification bundle — the
+  typed portfolio + direction law/reach (candidate proof, walked by
+  CONVERGE author + RESOLVE full-depth + REVIEW's own derivations) and
+  the §2b/§2c Type-M closure (balanced-branching lemma and the
+  surviving-ray construction, both walked ×3 seats, evidence green ×4
+  runs); natural gate: a verify steward pooled with whatever the L315
+  front asks at adoption — the pinch/ESS steward spawning at 5.8 MANAGE
+  is already priced, so this bundle waits for the NEXT verify wave
+  (do not overload the in-flight docket).
 
 - **External-index column: CLOSED at 5.3 on every reachable reading,
   conditional on Theorem O′ (filed).** All four instantiations (ASS pair /
@@ -238,7 +293,7 @@ asks for a claim of record at adoption).
 
 - **Steward verdicts CONSUMED at 5.5 (graded, filed, audit SURVIVED).**
   Report-contract grade: pass, all ten claims (two independent checkers
-  + hand-read of load-bearing sections); grading records adopted under
+  plus hand-read of load-bearing sections); grading records adopted under
   both claims' `evidence/verify/`. The 1f repair landed as L586 in
   FULL-INTERFACE form (see mint map); both promotion-blocking evidence
   findings repaired IN the filings (N9 assertion leg; committed L586
@@ -260,7 +315,7 @@ asks for a claim of record at adoption).
   (clause-(iii) amendment call + eventual sharpness call); g2p radio
   (L585 adoption offer). Steward #2 spawns at 5.5 MANAGE** ($150 cap,
   90m step-timeout, lots A = capacity package at the patched aadic page
-  + B = L586 full statement, pin = 5.5 REVIEW commit; use the REPAIRED
+  plus B = L586 full statement, pin = 5.5 REVIEW commit; use the REPAIRED
   extractor at `tmp/resolve/rerun/drivers/` with explicit --aadic/--l586
   per the handoff at `tmp/resolve/promote/steward2_manage_handoff.md`;
   spawn_check.sh gate first).
@@ -335,6 +390,77 @@ asks for a claim of record at adoption).
   spawn_check SEED CLEAN (crew). Started at 5.6 MANAGE; active. 50%/75%
   marks: $125/$187.50.
 
+- **5.8 PREPARE child-lane observations (for MANAGE):**
+  `complexity_equivalents` COMPLETED at $55.68/$250 — both bars closed in
+  one iteration (35.1), merged at 5.8 PREPARE (`f45838b1`): L566 compass
+  matured (costume table + certificate_class_strictness + shape_barrier,
+  52-check evidence green), L568 succinct_witness_form dead-by-shape
+  (84-check probe green). Judged from committed diff: on-commission,
+  dead-honest, nothing to reconcile; lane closes, fold tranche remainder.
+  `mc_universality_gap` ACTIVE at $89.36/$250 — 34.1 committed work
+  merged at 5.8 PREPARE (`d8c5ea28`): L19 minimal_programmable_extension
+  door + minimal_gap_object lead (mechanism, six-axis card, priced
+  bridge, three fences; 27-check evidence green; REVIEW audit SURVIVED
+  via independent 13,104-tuple re-implementation). On-commission,
+  mid-flight on its self-ranked next target (DEC-edge sharing case, the
+  one open sub-396 route); leave running, 50% mark $125 approaching.
+  Known chain defect (child-recorded): ATTACK record lacks model column —
+  canon_friction already carries the ask; no action owed here. Post-merge
+  index repair committed (`08f15565`); math lint + ledger + reflint all
+  green.
+
+- **5.8 MANAGE census and decisions.**
+  - `complexity_equivalents`: COMPLETED at $55.68/$250, merged at 5.8
+    PREPARE — lane CLOSED, remainder folds (never left this budget).
+  - `mc_universality_gap`: ACTIVE at $163.69/$250 (65%), on-charge and
+    healthy — 34.2 COMMITTED on its branch (14bc4e2a: Fence 3 DEC case
+    closed by the mod-Q invariant, exact floor 6b(P), orbit-grade boundary
+    witness, 45-check evidence green, audit SURVIVED), now mid-34.3
+    (close-out; CONVERGE in flight inside its step timeout at census).
+    **50%-cap judgment (plan 5.8 §5 criteria applied): EXTENSION
+    WARRANTED** — filings committed, no scope drift (its 34.3 first move
+    is the min{b(P)} survey the charge's bar (b) names, not a
+    state-minimisation prosecution). 75% mark $187.50: next MANAGE's read;
+    its own F1 correction (target (2) split: sharing half settled
+    negatively, single-completion half open) consumed from 647E4B6C.
+    **Waiver ruling issued (radio 5DC3ABFA, answering 5B814B8D):** the
+    L588:194 truncation marker is ALREADY on the card at the child's own
+    HEAD (arrived with its 34.3 PREPARE merge; on the card since g0's mint
+    78663683) and the parent battery is green there — child re-runs
+    post-merge first; waiver granted scoped to that single offender if
+    still red; no g0 card edit by anyone; checker-dialect question
+    (does its gate accept `\ldots`?) rides its handoff if it fires.
+    Its 34.2/34.3 work merges at 5.9 PREPARE (standard choreography).
+  - `verify_pinch_ess` (pooled verify steward, plan 5.8 §5): **SPAWNED,
+    VERIFIED, STARTED.** Cap $150 / iter $90 / step-timeout 90m /
+    lockdown 0/0/0 / local+blind+no-sync — all read back from
+    config.json. Pin `08f15565` (both lead pages committed at 5.7).
+    Docket: lot A = two_completion_bank_pinch, lot B = ess_uniform_count
+    (both conditional on L580 t0, the named condition — dual reading
+    ordered; L328/L29 tier-1 premises named). Seed = steward-2's deployed
+    fences; battery ALL GREEN: step diffs exactly the lawful fills
+    (00-PREPARE pin ×2 — substituted at BOTH sites this time, repairing
+    steward-2's recorded near-miss of a stale PREPARE pin; 02-EXECUTE
+    charge), 01/03/04 byte-identical, brace grep clean, 5 files/1 title
+    each, pins codex/gpt-5.6-sol/max on EXECUTE (detached only there) +
+    claude/claude-fable-5/xhigh elsewhere, requires_approval false ×5,
+    seed block byte-equal (4,362B), sponsor's-go grep 1, commit-auth ×2,
+    both fleet terms, pre-adjudication term, zero stale-lot residue,
+    math_prompt.md byte-identical to the canon fence (26,742B), config
+    key above first [section], scoped read-only test.sh (912B) populated,
+    spawn_check SEED CLEAN (steward), subscription table EMPTY
+    post-start. Verdicts expected at prio 6 to this node AND the root.
+    50%/75% marks: $75/$112.50.
+  - **Scout: hold stands a third time (recorded reason, the 5.8 revisit
+    target answered):** docket oversupplied — family-1 wave filed this
+    iteration with its own BX open cells, steward in flight, universality
+    close-out inbound, root's two_adic_island_probe queued. Revisit at
+    5.9 MANAGE after the universality merge + steward verdicts land.
+  - **Adoption radio: deferral stands** (plan §5 reason unchanged; the
+    universality thread is mid-close-out — charter radios when it lands).
+  - **Cap re-arm escalated (radio C85A1868):** config.json max_cost 3800
+    vs helm/ledger.md 2500 — root asked to confirm + update the armed
+    row; pricing discipline held against 2500 meanwhile.
 - **Mid-iteration door commit + fingerprint reconciliation (5.6 MANAGE):**
   the two door filings (+ their two regenerated doors/_index link rows)
   were committed mid-iteration (door-before-pricing's same-motion
@@ -554,3 +680,152 @@ asks for a claim of record at adoption).
   child pins its base at init, so a post-init door commit is invisible
   to the child's first iterations (the 5.6 race above). Order: door
   commit -> init -> seed -> verify -> start.
+
+## 5.9 PREPARE — child trajectories (for MANAGE)
+
+- **`mc_universality_gap` (leaf, family 3): ACTIVE, on-charge, healthy at
+  $170.25/$250 = 68%** — judged from committed diff `14bc4e2a` (5,133
+  insertions): fence-3 DEC case closed by a mod-q invariant (candidate
+  proof + exact floor 6b(p) + orbit-grade boundary witness) filed on the
+  L19 minimal_gap_object lead, evidence extended to 45 checks green,
+  audit survived, upstream L588 display-baseline radio posted. The diff
+  matches the feed claims. **75% cap judgment ($187.50) lands this
+  MANAGE or next** — reorganization-before-extension read due: is the
+  remaining L19 program worth the last ~$80, or is the lead
+  filing-complete and the leaf due a wind-down order?
+- **`verify_pinch_ess` (steward): ACTIVE, just under way** ($1.78/$150,
+  no commits yet — mid first iteration; normal, nothing to judge).
+- Four completed children (`bt_d1_d3_cell`, `complexity_equivalents`,
+  `verify_capacity_l586`, `verify_d1d3_thmr`): fully merged in prior
+  iterations, branches quiet, nothing new this lap.
+
+## 5.9 fold (REVIEW, 2026-07-30)
+
+- **The 5.9 pose came home whole (audit SURVIVED, audits.md 5.9).** All
+  four done-conditions met and filed: (a)(ii) executed — the route page
+  `transport_window_induction` fully replaced (telescope implication
+  deleted with N-A in its place; M' defined exactly; reconciliation
+  dictionary s_t = r_t + λ_t·D_p with witness classification; guard fence
+  sufficient-not-necessary; minimal-hypothesis floor + N-B redundancy;
+  denominator rigidity + exponent-deficit census; five-clause consumer
+  price replacing the withdrawn one-theorem weld collapse), new evidence
+  leg `evidence/loss_law.py` (14 checks, green from tracked home ×4
+  seats). (b) SEPARATION: dominance / DL-ANCHOR / side bit are separate
+  obligations, no recorded implication either way — the route's residual
+  price is LARGER than previously recorded; adoption condition correctly
+  did NOT fire; informational g2p radio staged
+  (`tmp/resolve/promote/radio_draft_g2p.md`, COMMIT's discretion).
+  (c) riders: gap_cost_dlog_law and succinct_witness_form both
+  no-interaction, no page edits (dead stays dead honored).
+- **The iteration's lead finding for the front:** the transport route's
+  provable floor is exponent 1 − log D_p/log D (≈ 0.2–0.5) against true
+  guarded minima at 0.93–0.95 — deficit ≈ half the exponent and WIDENING
+  along the spine (max 0.763). Any "the transport route is close" pose is
+  off by D^{0.5}+. N-A (anti-telescope): index-preserving iteration dies
+  at step two universally — 2^{T_k} > D_k/2 ≥ D_{k−1}; anchor bound
+  T ≤ 2. Both are walling-brick candidates of theorem grade on our page.
+- **Captain's workshop intake (E5477BA0, priority 7, read at RESOLVE) —
+  5.10 PLAN's first-order input:** the keyhole workshop kills the naive
+  anchored transfer (exact witnesses, captain's record) and reports the
+  surviving "drifted transport package" (carry at DRIFTED offset
+  u(t) = t − Δ_k) — exactly the seam N-A's index-preservation scope
+  leaves open; mutually confirming with our filing, zero conflicts.
+  Owed at 5.10: pose the drifted package + TAPE BRIDGE, request the
+  captain's synthesis transcription, file the four workshop kills as
+  walling bricks with their exact witnesses.
+- **NOT VERIFIED riders (must not ride unchecked):** ATTACK's serving
+  model unverifiable from the step row (operator note, recorded in
+  CONVERGENCE.md §0); N-C rigidity search-box bounded (i ≤ 40,
+  j ≤ 4000); dominance census = 14 cells of evidence, never a theorem;
+  true-minimum exponents are finite data at seven pairs.
+- **Promotion candidates staged (flag, never fire — next PLAN prices):**
+  (i) the loss-law reconciliation lemma + N-A anti-telescope + N-B
+  redundancy (candidate proofs, walked ×3 seats + this audit's own hand
+  derivation and fresh independent driver; evidence green ×4 runs) —
+  mint candidates for L585/L586 or successors, mint map ready per
+  FILING_NOTES.md; natural gate the 5.10 pooled verify steward. (ii) The
+  5.8 barrier_unification + ladder_step_closure bundles (already staged,
+  unchanged). (iii) The child's mod-Q invariant / exact floor / orbit
+  witness / Fence 1-1′ (after its close-out merge). Pool all three into
+  ONE verify steward at 5.10 ($100–150 pre-priced).
+- **Child state at REVIEW close:** verify_pinch_ess DELIVERED (PINCH +
+  ESSCOUNT both refutation-failed, 9BD251D1; sign-off 27A8E166) —
+  MANAGE consumes + retires; the L580 two-completion-pinch and
+  ess_uniform_count leads' tier language may now cite the steward's
+  independent pass ONLY after MANAGE consumes and the ledger row moves —
+  not this seat's pen. mc_universality_gap: 34.3 CONVERGE reports all
+  inherited claims HELD, outcome (ii) 1620>396, new floor b(P) ≥ 5/6
+  (22393A01); NEW finish-gate blocker 5025F1B2 (3 upstream-owned L527
+  break_ledger_rate display offenders — waiver or repair) — MANAGE rules
+  this iteration, same species as the 5.8 waiver (5DC3ABFA precedent:
+  re-run post-merge first, scoped waiver if still red, no foreign-page
+  edit).
+- **Standing rule confirmed again:** byte-ready staging from RESOLVE
+  (stage_page.py, exact-match asserts, diffs beside) made REVIEW's filing
+  3 × cp + gates; keep demanding it. New rule from this audit: when
+  comparing staged diffs to live diffs, compare BYTES of the filed pages
+  (diff -q staged tracked), never diff-of-diffs — hunk headers drift with
+  frontmatter timestamps and context labels.
+
+## 5.9 MANAGE census (2026-07-30)
+
+- **Subtree:** 6 children. Four (bt_d1_d3_cell $57.82/$250,
+  complexity_equivalents $55.68/$250, verify_capacity_l586 $37.42/$150,
+  verify_d1d3_thmr $39.98/$250) completed and previously merged —
+  branches quiet, nothing owed. No stalls, no OR-routes, no unpriced
+  rows. No spawns fired this iteration (plan §3, as planned).
+- **verify_pinch_ess: DELIVERED, verified real, consumed.** Completed at
+  $24.29/$150 (6x under cap). Product verified on disk this step: the
+  446-line report exists at its pinned commit
+  (`git show 598bfad7:.../memory/report.md` — header block, disjoint
+  harness legs, extraction hashes). Verdicts consumed: PINCH
+  refutation-failed AND ESSCOUNT refutation-failed, both conditional on
+  L580 (tier 0) as the commissioned named condition; direct premises
+  L328/L29 read tier 1 live, no stale mark. Candidate verdicts only, no
+  tier asserted — the gate evidence for next PLAN's promotion decision on
+  the two L580 leads (never this seat's pen). **Artifact debt (OURS,
+  5.10):** the lot-B evidence home
+  `math/g1_tower/L580_.../leads/ess_uniform_count/evidence/` is ABSENT at
+  the pin (only `_index.md`) — reproducibility surface finding from the
+  steward; the evidence leg or corrected index prose is owed by us as
+  the lead's author. **Merge deferred to 5.10 PREPARE** (standard
+  choreography; completed mid-iteration 59m before this census — PREPARE
+  owns the merge motion).
+- **mc_universality_gap: 75%-cap judgment executed at 81.8%
+  ($204.47/$250).** Ruling: close-out at 34.4 is the right scope — NO
+  extension granted or needed; finish within cap. Trajectory healthy:
+  34.4 in flight (PREPARE/SYNC/PLAN/ATTACK done at ~$12.2, CONVERGE
+  active 11m ago); its ATTACK ran short+cheap correctly (adopting the
+  complete 34.3 record — 34.3's RESOLVE died twice on infra, nothing
+  filed there; 34.4 drives filing + close-out + node finish). **Waiver
+  ruling F04D28D3 sent (answers blocker 5025F1B2, priority 7):** waiver
+  GRANTED scoped to exactly the 3 display-gate offenders at
+  `math/spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index.md`
+  lines 328-330 (0.767646 / 0.272774 / 0.149906, unmarked; g1-owned via
+  its 3.5 freeze 70354aa1; verified present in OUR tree at the same
+  page) — no one in this subtree edits the g1 page (precedent 5B814B8D
+  answered by 5DC3ABFA); child names the lines + ruling UUID in its
+  close-out.
+  Old L588:194 offender CLEARED at the child (marker on card; 5DC3ABFA
+  moot). Merges at 5.10 PREPARE after its finish.
+
+- **Escalation 24FAC7F7 to root (priority 5):** the L527 lines 328-330
+  repair routed toward g1 (parser-verified fix: truncation markers), with
+  the gate-version skew flagged — the same 3 lines sit in our tree yet
+  OUR test.sh exits 0 while the child's tools display-gate exits 1; if
+  the gate hardened upstream, every descendant finish gate trips on
+  these lines until the card is repaired.
+- **Scout: deliberately unarmed again (recorded reason, revisit 5.10
+  MANAGE):** docket oversupply persists — 5.10 already owes the captain's
+  workshop intake (E5477BA0: drifted transport package + TAPE BRIDGE +
+  four workshop kills), the pooled verify steward ($100-150 pre-priced,
+  three candidate bundles), and the root-routed two_adic_island_probe.
+  The crow's nest adds width the queue cannot consume; not a budget
+  reflex.
+- **Adoption/verify-wave deferral stands** (plan §3): the pooled verify
+  steward spawns at 5.10 after the child's close-out merge stabilizes its
+  candidates; deferral is a recorded debt, not a cancellation.
+- **Cap re-arm ledger item:** escalated at 5.8 (C85A1868), root confirmed
+  via the armed ledger — config max_cost 3800 governs (this census read
+  $2439 remaining at step start); pricing discipline continues against
+  the plan's line items regardless.

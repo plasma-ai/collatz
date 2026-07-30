@@ -6,12 +6,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-07-30T00:27:01Z
+updated: 2026-07-30T03:12:41Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j5_witness_kill/_index|j5_witness_kill/]]: Exhaustive witness-kill of the j=5 area-3 candidate slices: all
+85,280 signed three-seam configurations re-enumerated route-faithfully
+(D1 collapse only -- the D2 system applies only at a_j = 1 levels and
+a_5 = 3), exactly 3,534 candidate rows reproduced, zero divisibility
+hits, every candidate killed by residues mod 2^e or 3^e with e <= 4
+-- zero survivors, no factoring of D_5 consumed.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j6_witness_kill/_index|j6_witness_kill/]]: Exhaustive witness-kill of the j=6 area-3 candidate slices: all
 187,408 signed three-unit configurations re-enumerated, exactly 204

@@ -9,15 +9,20 @@ desc: |
   shapes are the per-orbit ineffective quantifier or an instrument
   consuming the infinite tail; the pinch re-aims at integrality
   itself (the tape_infinitude_form lead). The exit question is
-  measured (two census blocks); the saturated flat family walls the
-  CGN class; the height column carries the threshold law's
-  spacing-not-payment verdict. A fragment ledger, price displays,
-  and obstruction records carry the rest.
+  measured (two census blocks); the saturated flat family walls
+  exit bars that must price the saturated coset (the universal CGN
+  prohibition is withdrawn — disjoint-coset counting can force
+  novelty, per L597's repaired card); the height column carries the
+  threshold law's
+  spacing-not-payment verdict; the menu-resolution law walls the
+  rational-shift menu class and classifies every fixed polynomial
+  2-adic observable as mu*depth + O(1). A fragment ledger, price
+  displays, and obstruction records carry the rest.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T02:57:36Z
+updated: 2026-07-30T09:04:59Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
@@ -28,8 +33,9 @@ updated: 2026-07-30T02:57:36Z
 census driver with its independent re-implementation, the
 saturated flat family driver with its orbit-replaying control,
 the block-level census (generator of record, four independent
-checks, the dip analysis), and the cheap-window run-cap disproof
-witnesses — exact integers, mutation-controlled.
+checks, the dip analysis), the cheap-window run-cap disproof
+witnesses, and the menu-resolution and polynomial-classification
+machine faces — exact integers, mutation-controlled.
 
 ***
 
@@ -325,9 +331,9 @@ the presumption of informativeness rather than proving its absence.)
 - **Pilot correction.** On the strict regime (`g = 1`, `m' ≤ m`,
   `d' ∈ {⌊d log_2 3⌋, ⌈d log_2 3⌉}`), odd seeds `3 ≤ n < 100000`, ≤ 400
   anchor hops, among type-A exits: length-2 `g = 3` share
-  `24785/32287 = 0.767646`; length-1 `g = 3` share
-  `14804/54272 = 0.272774`; length-2 `g = 2` share
-  `4840/32287 = 0.149906`. The quoted pilot pair "0.768 at length 2
+  `24785/32287 = 0.767646...`; length-1 `g = 3` share
+  `14804/54272 = 0.272774...`; length-2 `g = 2` share
+  `4840/32287 = 0.149905...`. The quoted pilot pair "0.768 at length 2
   versus 0.150 at length 1" conflates two different gap statistics: both
   quoted decimals are length-2 figures, at `g = 3` and `g = 2`. The
   stated comparison's actual second member is 0.272774.
@@ -400,13 +406,22 @@ then exactly `g` halvings, landing on `2^{d'} m' - 1`), and:
 Consequently both factors of any cofactor-novelty-shaped payment are
 exactly one: `(2^g - 1)/gcd(m,m') = 1` and `max(1, m'/m) = 1`.
 
-**What it walls.** No bar on exit payments can be extracted from clearance
-size alone, and no counting or equidistribution argument over finitely many
-adaptive cosets can force the novelty factor above 1: for every `d` there
-is a hop whose novelty is identically 1 at local reset entry `5d`. The dead
-class is *any exit-price bar derived from the joint satisfaction of
-finitely many adaptive congruences* — the "multiply conditional coset
-costs" class. This wall is theorem-backed, not prose judgment.
+**What it walls (scope repaired to what the construction proves —
+the universal argument-class prohibition once displayed here was
+refuted by an exact counterfamily and is WITHDRAWN).** No bar on exit
+payments can be extracted from clearance size alone, and no bar whose
+quantified class covers the saturated coset `m ≡ 0 (mod 2^g − 1)` can
+force the novelty factor above 1 there: for every `d` there is a hop in
+that coset whose novelty is identically 1 at local reset entry `5d` —
+theorem-backed. What the family does NOT wall: a counting argument
+restricted to DISJOINT cosets can force novelty above 1 (the exact
+counterfamily, recorded on L597's card: `d = 1`, `g = 2`,
+`m ≡ 7 (mod 24)` with one adaptive landing-depth coset per `D` forces
+novelty exactly 3 at unbounded reset `3D − 4`; tuple `(3, 79, 15)` at
+`D = 2`). So the dead class is exactly *exit-price bars that must price
+the saturated coset*; a GLOBAL exit bar needs an additional
+global/transport premise routing around that coset, and no such premise
+is on this door.
 
 **Scope, loud.** This is a LOCAL anchor-hop family. It asserts neither
 global pd nor divergence, and naive chaining is impossible: `m' < m`
@@ -684,7 +699,12 @@ of a special case of F-2's tail consequence), frozen hops land
 logarithmically shallow (per-hop, elementary + L328), and deep
 non-increasing runs are bank-length-priced (`N <= 2·m_0 + 1` at depths
 `>= 99` below the physical ceiling) — supply-side LENGTH pricing; the
-FREQUENCY (density) law is still the named missing object.
+FREQUENCY (density) law is still the named missing object. The injection's
+two-sided face is closed outright — bounded-bank pairs stop, after an
+explicit count (L610's bank escape) — so the surviving supply channel is
+single-sided, priced by the `kappa = 1` share-of-bit-length floor
+([[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|the
+single-sided supply-channel lead]]).
 
 ## The price displays (tier 0, author-recorded; the exact account the
 rate law must beat)
@@ -844,3 +864,310 @@ row or lead)
 **Discipline.** The shell's do-not-weaken warning is load-bearing: a rate
 law quantified against merely-unbounded depths would overlap H2 and register
 false progress — bar clause 2 makes the check mechanical.
+
+## The tail-consuming instrument verdict, the L331 routing, and the named targets
+
+**(a) Instrument verdict (tier 0).** The pose — consume the tail through
+the tape, or consume the seed's bitlength — produced the exact tape-bit
+dictionary
+([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+on the shell's ladder) — and the PROOF that the dictionary cannot serve
+branch (i): for an integer seed of bitlength `B`, `η_N = 0` for `N ≥ B`
+and the dictionary degenerates to the tautology `ω_N = parity(x_N)` — the
+tape is content-free exactly where the tail lives. **Branch (i)-via-the-tape
+is WALLED** (walling brick: the tape-exhaustion statement on the dictionary
+lead, composed with post-tape universality's THEOREM 2). Branch (ii) yields
+the SUST instrument
+([[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]):
+SUFFICIENT, NOT equivalent — the strength sandwich prices it strictly
+between L529 and L527, and the finitisation step is its entire open
+content. The named missing object therefore stands unchanged: a
+sign-bearing global anti-saturation/prepayment theorem, not finite seed
+cardinality.
+
+**(b) The routing fact: the named missing object has an open corpus row.**
+The door's named missing object — an explicit monotone prepayment quantity
+with strict consumption at each sustainable pd-anchor event — has an OPEN
+corpus row, [[wall/wallb/connector/L331_prepayment_ledger/_index|L331]],
+previously unconsumed and uncited on this front (this block is the first
+reference to it under L527's shell or the g1 chapter). Three of its parts
+bear directly on this door:
+
+- **LEMMA CP2 (the value ceiling).** For every positive integer `x` and
+  every shift `s ≥ 1`: `D3_s(x) ≤ 3·log2(x + s)`, exact integer form
+  `2^{D3_s(x)} ≤ (x + s)^3`, with equality at the class floors. At `s = 1`
+  this is a global cap on the door's own currency:
+  `Q_r = D3(x_{e(r)}) ≤ 3·log2(x_{e(r)} + 1)`. (Independently re-derived
+  and machine-confirmed on this front before the row was found — recorded
+  as a duplicate; cite the row, never re-prove.)
+- **THEOREM FS (fixed-shift constancy).** At the (19,30) residency ladder,
+  for *every* fixed integer shift `s ≥ 1`,
+  `v_2(core_m + s) = v_2(4sb − a) − 2`, an `m`-independent constant: the
+  residency index `m` is INVISIBLE to every fixed-integer-shift germ. This
+  is a blindness theorem aimed at the instrument class this door keeps
+  proposing — SUST's currency is fixed-shift (`Q` is the `s = 1` germ
+  `D3`, `Δ` the positional gauge) — and it converts the abstract worry
+  "deterministic dynamics can generate an arbitrarily long low-complexity
+  word" into a named, machine-witnessed family: a residency ladder whose
+  value floor grows by more than `2^N` per rung, on which the entire class
+  reads a constant.
+- **COROLLARY TG (the third germ).** The named escape: rational-shift
+  germs `v_2(4bx + a)` read *remaining residency* as a countdown; L331's
+  own consequence — what closes the corridor lane must read the
+  realized-core rational-shift menu `{a_cell/(4·b_cell)}`, and that menu
+  is minus-side (sign-consuming) at the rational level.
+
+Fences, carried verbatim: L331 is **open** and carries **no tier** —
+nothing in it may be cited as established, and consuming it prices its own
+verification; it sits in the wall chapter under a **`q = 3` committed
+domain** fence and an **`N ≤ 45` census** fence; FS and TG are proved and
+machine-run **at the (19,30) ladder only** (the row itself says other
+cells carry the same congruence argument via their own `(a, b)` but only
+(19,30) is machine-run); the ladder is a **corridor/cycle-core** object,
+so transfer to divergent orbits is not given and needs its own argument.
+L331's own honesty remark rides wherever CP2 is used: "from below the
+funnel adds nothing beyond raw growth … so the funnel's content is
+instrument-side, not an orbit wall." This is a **routing finding** — it
+advances the proof of L527 by nothing; it says the front has been hunting
+an object that has an open row with substantial machinery, and that the
+row contains a blindness theorem aimed at the instrument class this front
+keeps generating.
+
+**(c) The prepaid-agreement fence and the one-injection outcome.** The
+one-injection obligation (named on
+[[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|L428's
+one_injection_two_dresses lead]], which now carries the full statement) is
+DISCHARGED as a normal form and REFUTED as a supplier:
+`INJ(W, Ψ, C) := min(log2 P_I, log2 Q_I) ≥ Ψ(I) − C` is the common
+statement; both dresses are literal projections; either dress at constant
+`C` implies INJ at `C + 1`, because `|log2 P_I − log2 Q_I| < 1` exactly
+(verified on 59,624 exact windows; the endpoint-swap mutation control
+fires on all 59,624); H2 `W`-tameness IS the even dress verbatim
+(`Ψ_H2(I) = log2((x_k+1)/(x_0+1)) − W`); and **H1 supplies no bank floor**
+— the hoped-for common supplier is an unstated assumption, now exhibited
+as such. The prepaid fence rides: no word-uniform `O(1)` prepayment exists
+(the measured constant grows 40 → 58 between four- and eight-hop windows,
+and the supercritical window centers are all negative), so a lawful H1
+candidate must put that growth into `Ψ`/`C`, charge paid digits, or
+consume the infinite tail.
+
+**(d) Two named composition targets (door-resident; the survey verdict
+of record is filed on
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor]]).**
+
+1. **The sqrt-occupancy law.** H1-TENDING must force `N(X) ≫ √X` late
+   depth-occupancy — the burst gap's one named cumulative object.
+2. **The reload law in η coordinates.** DIV\* + H1 ⟹ `η_M = 1` infinitely
+   often. Note, binding: in the tape vocabulary of the
+   [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]
+   lead, the reload law IS TIF\* verbatim — the `η_N` are the binary
+   digits of `ν(w)` — so this "target" is the war statement itself
+   translated to the tape. It is recorded here as the door's TARGET-FORM
+   of TIF\*, never as an independent lemma to chase.
+
+## Obstruction record — the tail-consuming pose's dead list (anti-re-buy)
+
+- **Finite bit-counting ("there are only B input bits") is not a
+  decreasing budget — dead.** Once the tape ends, the integer map
+  continues to generate arbitrarily many state bits by multiplication,
+  addition, and division; determinism bounds description length, not the
+  number of future low-bit agreements, and no injection from sustainable
+  pd anchors to distinct initial bit positions was found. Walling brick:
+  the post-tape tautology (`η_N = 0` for `N ≥ B`, whereafter the
+  dictionary reads `ω_N = parity(x_N)`) plus post-tape universality's
+  THEOREM 2. Reopening condition: exhibit an explicit monotone prepayment
+  quantity and prove strict consumption at each sustainable pd-anchor
+  event, with the saturated-flat and post-tape families checked.
+- **`G > 0` cannot replace DIV\* — dead.** Walling brick: the exact
+  decomposition (G1) on the
+  [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+  lead — `G = 0` contains the subexponential and possible linear-growth
+  corner, and a limsup supplies no eventually-always floor. Every
+  composition retains the exact gauge `P_N(1 + S_N)`.
+- **The common-bank algebra is not a common supplier — dead.** Walling
+  brick: the identity (CI) on L428's one_injection_two_dresses lead — the
+  odd and even log banks differ by less than one bit, so every
+  quantitative inequality transfers; but H2 tameness is already an
+  even-bank floor while H1 TENDING is only a clearance statement, and
+  asserting INJ on H1 windows would be circular. The missing map from
+  clearance to either bank IS the demand-rate law, not a corollary of the
+  algebra.
+- **(S) priced as a reduction — dead unless the finitisation is
+  supplied.** Walling brick: the strength sandwich
+  `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527` plus the dual H2-overlap witness (an
+  abstract sequence; its realizability as an orbit is a prose judgment and
+  is marked so on the sustainability lead). Any filing that prices (S) as
+  a reduction over-credits it. Reopening condition: prove the explicit
+  C-SUST bound by a genuinely new global invariant, or weaken SUST to an
+  equivalent tail property while retaining a non-tautological finite
+  handle.
+
+## Obstruction record — the rational-shift menu class (the FS-escape re-denomination; the menu-resolution law)
+
+**Tier 0, author-recorded; the lemmas are elementary valuation algebra
+with machine faces, rung `Proved` on the math-layer ladder; proofs and
+faces re-verified by two non-author fresh-context passes within this
+front's chain (independent implementations, disjoint parameter bands) —
+not tier 1, the passes are same-chain. The outward literature pass on
+these lemmas is NOT discharged; no novelty is claimed for any component.
+The door-relevant conclusion is a wall on an instrument class, not a step
+toward L527.**
+
+A rational germ `G_{a,b}(x) = 4bx + a` (`b` odd, `v2(a) ≥ 2`) has
+**centre** `ξ = −a/(4b) ∈ Z₂` and **resolution**
+`ρ = v2(ξ + 1) = v2(a − 4b) − 2`. Since the checkpoint depth `v2(x+1)` is
+2-adic distance to `−1`, the resolution is how deeply the centre agrees
+with `−1`. From the recorded distance identity
+`v2(4bx + a) = 2 + v2(x − ξ)`
+([[wall/wallb/connector/L331_prepayment_ledger/_index|L331]]'s mechanism
+behind COROLLARY TG) and the valuation-of-a-difference law:
+
+- **TRICHOTOMY.** For an integer `x` of checkpoint depth `d`:
+  `v2(G(x)) = 2 + d` if `d < ρ`; `= 2 + ρ` if `d > ρ`; `≥ 3 + ρ` and
+  otherwise unconstrained if `d = ρ`. So a germ read is the checkpoint
+  depth **truncated at the centre's resolution**, except on the knife
+  edge `d = ρ`.
+- **SINGLE-GERM BLINDNESS ON THE PD STREAM.** Under H1, instantiating the
+  depth bound at `V = ρ` gives an index past which every pd time has
+  depth `> ρ`; hence `v2(G(x_k)) = v2(a − 4b)`, a CONSTANT, at every
+  sufficiently late pd time.
+- **FINITE-MENU BLINDNESS.** For a finite menu `{(a_j, b_j)}` with all
+  `a_j ≠ 4b_j`, the max read is eventually the constant
+  `max_j v2(a_j − 4b_j)` along any H1 pd stream. No fixed finite
+  rational-germ menu supplies a quantity tending to infinity there.
+- **CAPPED OR TRIVIAL.** `a = 4b` (i.e. `ξ = −1`) gives
+  `v2(G(x)) = 2 + v2(x+1)` identically — the germ IS the ordinary
+  checkpoint depth plus 2. Every other fixed germ is capped at `2 + ρ`
+  past depth `ρ`. At a depth-`d` anchor the best read available from any
+  centre of resolution `≠ d` is `2 + d`, the ordinary depth itself — so
+  an infinite fixed menu gains nothing off the knife edge `d = ρ`; ON the
+  knife edge a centre agreeing with the anchor beyond its own resolution
+  reads strictly deeper than `2 + d` (constructed witnesses ride the
+  evidence battery on the
+  [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability
+  lead]]), which is exactly the adaptive escape priced below and nowhere
+  else.
+
+**What it walls.** The realized-core rational-shift menu
+`{a_cell/(4·b_cell)}` — the object
+[[wall/wallb/connector/L331_prepayment_ledger/_index|L331]]'s THEOREM CC
+names as what must read the residency ledger — is FINITE inside the
+corpus's `N ≤ 45` realized-cell fence. So it cannot carry an unbounded
+demand along an H1 pd-anchor stream: **the rational re-denomination of
+the clearance currency is dead as a global sign-bearing prepayment
+instrument, for a reason independent of any cell's constants.** CC is
+untouched: it is a corridor-residency statement, and the corridor is
+exactly where the knife edge `d = ρ` lives. (L331's fences ride
+verbatim: the row is open and untiered, in the wall chapter under a
+`q = 3` committed-domain fence and the `N ≤ 45` census fence; FS and TG
+are machine-run at the (19,30) ladder only; the ladder is a
+corridor/cycle-core object.)
+
+**Do not retry (recorded; each walling brick named).**
+
+- The fixed `(19,30)` germ as a global instrument — dead. Brick, theorem:
+  the exact identity `G(x) = 2^{d+2}·b·m + q` at `x = 2^d·m − 1` with
+  `q = a − 4b`, `v2(q) = 3`, composed with H1 at depth bound `V = 1` —
+  every sufficiently late pd anchor reads exactly 3 and every even exit
+  reads exactly 2 (the collapse laws on the sustainability lead's
+  instrument record).
+- Any fixed finite rational-germ menu, the realized-core cell menu
+  included — dead. Brick, theorem: FINITE-MENU BLINDNESS above.
+- `μ = 0` polynomial observables — dead on arrival. Brick, theorem: the
+  classification in the addendum below (the read is bounded on the pd
+  stream).
+- Any "phase-matched countdown transferred verbatim from the corridor to
+  the pd-anchor stream" — dead. Brick, theorem: the phase-transport law
+  (the one-hop carry vanishes only under transport of the centre), so the
+  countdown is a full-period matched-phase law, not a same-fixed-germ law
+  at intermediate anchors.
+
+**Scope, loud.** This walls FIXED menus. It does not exclude an
+orbit-adaptive centre rule, and it prices that route exactly: the centre
+must sit on the moving knife edge `v2(ξ_k + 1) = d_k`, so the read
+becomes `2 + v2(x_k − ξ_k)` — a 2-adic Diophantine-approximation demand
+on the actual orbit, not a germ menu. The shape is
+[[spine_potential/L62_t_gauge_capstone/doors/adaptive_unbounded_families/_index|L62's
+adaptive_unbounded_families]] dichotomy (finite family killed, unbounded
+adaptive family outside the kill) — a structural reading, prose judgment
+— and a transfer read of that door is the concrete next step. The
+re-denomination also moves no value: the corrected value ceiling
+`2^{D₃^{(a,b)}(x)} ≤ (4bx + a)³` (valid exactly under `a ≥ 4b > 0`)
+leaves the archimedean side of the pinch where it was.
+
+**Consequence for this door's bar.** A candidate instrument built on
+rational shifts can be scrapped on **resolution** grounds before the
+affine-covariance battery is run — a cheaper first filter, and the
+binding one.
+
+**Reopening condition.** A theorem selecting centres along the actual
+positive pd-anchor stream with the centre held on the moving knife edge
+— the exact price is `v2(ξ_k + 1) = d_k` at each anchor, whereafter the
+read is the Diophantine demand `2 + v2(x_k − ξ_k)`. Breaking odd-affine
+covariance is NOT the binding constraint — resolution is.
+
+**ADDENDUM to the same obstruction record — the full classification
+(tier 0).** Let `f ∈ Z₂[x]` be nonzero, `μ = ord_{x=−1} f`, and let
+`ρ_i = v2(ξ_i + 1)` run over `f`'s 2-adic roots other than `−1`. At every
+anchor of checkpoint depth `d > max ρ_i`,
+
+    v2(f(x)) = μ·d + Σ e_i·ρ_i + v2(u(x)),   0 ≤ v2(u(x)) ≤ M < ∞,
+
+where `u` is `f`'s rootless factor. So along any H1 pd stream every
+polynomial 2-adic observable is `μ·d_k + O(1)`: **the observable space is
+one-dimensional, and the multiplier is the order of vanishing at `−1`.**
+
+**Admission filter for this door's bar (mechanical, one line).** For a
+candidate whose quantity is `v2(f(·))` on orbit points, compute
+`ord_{x=−1} f`: `μ = 0` ⇒ the quantity is bounded on the pd stream, dead
+on arrival; `μ ≥ 1` ⇒ it is L577's clearance currency rescaled by `μ` up
+to a bounded additive error, so it is not new. This filter is strictly
+cheaper than, and prior to, the affine-covariance battery.
+
+**Scope, loud.** Fixed polynomial observables over `Z₂` only. Not
+covered: orbit-adaptive centres, observables reading several orbit points
+jointly (the clearance is one — the classification constrains its
+summands), non-polynomial 2-adic functions (the finiteness of `M` needs
+finitely many roots), and anything archimedean. Nothing here bears on
+L527's truth.
+
+**SECOND ADDENDUM — the potential family is the whole space (tier 0; the
+classification plus two cited rows).**
+[[wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]]'s
+UC-1(b) records that deep arrivals are the ONLY funding channel of the pd
+potential `Φ_y(x) = (x+1)^24 2^{15 v(x)}`, and
+[[wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]]'s
+DL-2 supplies the `y`-step ledger. With the classification above, every
+potential
+
+    Φ(x) = (value)^α · 2^{β · v2(f(x))},   f ∈ Z₂[x] fixed,
+
+equals `(value)^α · 2^{βμ·depth + O(1)}` with `μ = ord_{x=−1} f` — a
+member of the same two-parameter family, coordinates `(α, βμ)`. **The
+corpus's `(24, 15)` and `(24, 5)` choices exhaust this class up to the
+two exponents and a bounded factor.** A candidate needing a second
+funding channel must leave the class in one of exactly three named ways:
+an orbit-adaptive centre (the knife edge above); a non-polynomial 2-adic
+read (the classification's compactness step needs finitely many roots);
+or a sequence-level functional of the depth stream rather than a point
+observable.
+
+**Scope caution for the filer.** The readings of UC-1(b) and DL-2 are
+citations of rows outside this front's area, at the tiers the live
+ledger carries — L336 at tier 0, L334 at tier 1 — so the UC-1(b) reading
+is a tier-0 row read; if either row's scope narrows, this addendum's
+scope narrows with it.
+
+Runnable checks: `evidence/menu_resolution_check.py` (the trichotomy,
+the constant read, the finite-menu kill, the trivial case; three
+registered mutations). Run: `python3 menu_resolution_check.py`; expect
+`VERDICT: PASS menu_resolution_check`. And
+`evidence/polynomial_classification_check.py` (the classification and
+the `μ = 0` boundedness). Run:
+`python3 polynomial_classification_check.py`; expect
+`VERDICT: PASS polynomial_classification_check`. The independent
+verification battery — the trichotomy re-derived, the qualified
+capped-or-trivial bound, and the constructed knife-edge witnesses, all
+on its own bands — rides the sustainability lead's evidence
+(`resolve_independent_verification.py`, run by that lead's
+`evidence/main.py`).

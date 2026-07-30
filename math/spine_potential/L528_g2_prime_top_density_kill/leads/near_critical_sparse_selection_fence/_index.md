@@ -136,8 +136,12 @@ still. ∎
 So the pd set is exactly the deep anchors — one per block — and for **every**
 `V` the H2-selected set `{i : i pd and Q_i ≤ 5V}` is contained in it. Block
 `n` holds `1 + G_n + L_n` anchors, so the selected density vanishes exactly
-when `G_n + L_n → ∞` — which the band construction's growth invariant below
-forces (`Δ_n ≥ n + 7`, and cone-tightness returns `4L_n ≥ 3Δ_{n+1} − 7` at
+when the Cesàro mean `(1/N) Σ_{n≤N} (G_n + L_n) → ∞` (pointwise
+`G_n + L_n → ∞` suffices but is not necessary: blocks with
+`L_{2k+1} = 2k + 2` against `G_n = 0, L_{2k} = 1` drive the density to zero
+while `G_n + L_n = 1` on a subsequence — the docket countermodel) — and the
+band construction's growth invariant below forces the pointwise form
+(`Δ_n ≥ n + 7`, and cone-tightness returns `4L_n ≥ 3Δ_{n+1} − 7` at
 `G_n = 0`); a member with bounded `G_n, L_n` keeps positive selected density
 instead. H2 itself holds at `V = 1`: the deep anchors are cofinal, pd, and
 carry `Q ≤ 5`. The skipped clearances are

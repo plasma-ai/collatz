@@ -210,6 +210,19 @@ literature check alongside the standing flags on
   read live; ineffective) gives return-hop distance → ∞ per fixed
   (M, K); the open extension is the effective moving-threshold version.
 - [ ] Pillai-literature novelty check (scout docket).
+- [ ] GATED repair to (vi)'s NOT-claimed paragraph: under the fleet's
+  Garcia–Tal FLOOR import (`Σ 1/x_{r_n} < ∞` on divergent orbits) the
+  telescope error is an orbit CONSTANT (`Σ ε_n ≤ (Σ u_n)/ln 2 < ∞` via
+  `ε_n = log2(1+u_n) ≤ u_n/ln 2` and `u_n < 1/x_{r_{n+1}}`, both legs
+  re-verified on this front, the bracket tight at ratio 0.99997), so
+  the "dwarfed at an enormous index" caveat is void on divergent
+  orbits and deficit certificates become N-free. The repair FILES ONLY
+  when FLOOR's own ledger row lands ON THIS LEDGER (an unminted or
+  unmerged import must not sit under a filed claim, and a citation to a
+  row not yet in `math/lemmas.md` dangles); the row is minted at the
+  fleet level (L683, proved, tier 1 there) and arrives with the next
+  upstream merge — the repair executes at the first intake that finds
+  the L683 row live here.
 
 **Next:**
 

@@ -9,12 +9,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T11:28:16Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
+exclusion in print (the dimension-one singularity exclusion): its
+mechanism decomposes into record duality (held in-corpus by the R-A
+record ledger), bounded deferral (held by the carry-chain bound), and
+a COMPACT gauge ceiling — missing, and provably not free. Carries the
+two-clause compactified sag conjecture on θ_r = Q_r/(3·log2(x_e+1)+3),
+the probe-design correction of record (the realized eight-level
+staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
+shelf verdict: no per-orbit variant exists in print, and the a.e.
+statements are un-upgradeable by theorem.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -33,6 +44,14 @@ effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
 
+[[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
+binary block matches: nu is a series of Mersenne deposits (2^g-1)
+at strictly increasing odd scales (F2); termination demands every
+deposit land on a pending 1-bit and zero its window forever (F3);
+equivalently each post-tape hop satisfies an exact congruence of
+length g+d' with defect exactly the next pending one (F4), and H1
+drives demanded match lengths to infinity.
+
 [[spine_potential/L527_g1_tower_kill/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
 suffices for this shell even where effective rate-law programs
@@ -41,14 +60,20 @@ rightly price such statements dead; the height-darkness opt-in
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Post-tape universality, extended to the bank-conditioned window:
-every finite word of positional anchor-stream data — parities,
-depths, gaps, bank comparisons, regime/exit types, stretch
-lengths, 3-adic writes, pd flags, clearance thresholds — is
-realized on a positive integer orbit strictly after tape
-exhaustion, with access payment exactly 0. An obstruction theorem:
-no finite-window positional conditioning forces a new
-inverse-cylinder bit. Tier 0; candidate proof + proved lemmas.
+[[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
+shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
+form in published coordinates is a slice of the open half of the
+Periodicity Conjecture, and no published statement reads the binary
+digits of the conjugacy against word structure. Frontier map with
+hashed primaries, the exact dictionary, and the nearest-miss record.
+
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
+finite word of positional anchor-stream data is realized on a
+positive integer orbit strictly after tape exhaustion with access
+payment exactly 0 — no finite-window positional conditioning
+forces a new inverse-cylinder bit. Statement, proofs and evidence
+live on the row; the obstruction class stays here as the door
+consumes it.
 
 [[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
@@ -59,6 +84,16 @@ optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
 ladder-exactness and the absent +1 site; the AMV primary remains
 an unretired debt.
 
+[[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The finitisation step of the SUST instrument named exactly and its
+positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and
+word-level RDX is FALSE by the burst–cooldown witness w* — an explicit
+parity word with DIV*, every anchor pd, dips Q ≤ 2 infinitely often,
+unbounded high-clearance episodes, and every positional corpus law
+satisfied, its finite prefixes realized by genuine integer orbits.
+Consequence: a finitisation proof must consume ν(w)-integrality on the
+DIV* ∧ ¬H1(episode-unbounded) word class; RDX-TIF is a second
+Bernstein–Lagarias slice, disjoint from TIF*'s.
+
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
 linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
@@ -67,13 +102,59 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: The tape-infinitude form: L527 with the block machinery removed.
-Divergence is exactly positional (x_N = P_N(n + S_N) exactly, so
-x_N tending to infinity is the word condition DIV*), H1 is
-positional, and L527 is equivalent to TIF*: every parity word with
-DIV* and H1 has a 2-adic seed with infinitely many nonzero binary
-digits. The single non-positional input is integrality of nu(w).
-An equivalent formulation, never a reduction.
+[[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
+escape eliminates the two-sided face of the rank-1 door's injection (b)
+from divergence alone (bounded-bank pairs stop, after an explicit count),
+and the surviving channel — a low landing from a high source — is priced
+by the kappa = 1 share-of-bit-length floor. Not a density law; the
+frequency question is the named open object.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
+definitions, the conditional (S) ⟹ L527 at candidate proof, the
+zero-threshold obstruction SUST(B,0) = ∞, and the strength
+sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
+beyond L527 is the finitisation step, exhibited non-free by a
+dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
+with its computational record and calibration, the R-A
+pd-sparsity law, and the FS-escape steer with its negative
+answer.
+
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
+realizing a V-sustainable pd-interval of clock length L bounded below
+by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
+fixed-t rung is candidate-proved: a prefix with exactly t zero letters
+forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
+j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
+6.1 is the solved supercritical base case; the two named obstructions
+(t growing linearly on sustainable intervals; the factor-vs-prefix
+bridge) are the lead's open content.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
+written exactly when the demanded parity disagrees with the read
+prefix's own orbit parity — η_N = ω_N ⊕ (y_N mod 2) — with the
+orbit decomposition T^N(n) = y_N + 3^{O_N}(n − R_N)/2^N and the
+closed anchor-block form of the written word. Tape exhaustion
+(η_N = 0 past the bitlength) kills branch (i)-via-the-tape as
+posed. Carries the exact G/DIV decomposition, the schedule
+ones-density record, and the coupling refutation. No novelty
+claim: (D) is the classical parity-vector solution in substance.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: Door-facing lead for the tape-infinitude form, minted as L601
+(L527 ⟺ TIF*: every parity word with DIV* and H1 has a 2-adic seed
+with infinitely many nonzero binary digits; the single
+non-positional input is integrality of ν(w); an equivalent
+formulation, never a reduction). Statement, proof and evidence
+live on the row; this lead keeps the lens consequence for the
+rank-1 door — the bank is not archimedean data, the genuine R side
+is integrality itself.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
+w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
+and a self-contained candidate proof (specialized 2-adic Tschakaloff
+lemma, certificate 3^89 < 2^144) gives irrationality for the whole
+even-AP family plus eventual-tail shifts -- the first explicit
+DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+posed sub-problem is the non-author audit; novelty unresolved.
 
 ***
 

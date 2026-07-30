@@ -5,23 +5,26 @@ desc: |
   cycles are the descent-threshold equality points of the corner
   window, the window census equals the word census once descent
   word-faithfulness is proved, and the whole-window kill runs as a
-  certified class-level descent/budget computation priced orders of
-  magnitude under the whole-window sweep and the floor buy. Lead
-  language throughout.
+  certified class-level descent/budget computation -- a PURCHASE
+  rigorously priced in [2^56.15, 2^64.44] class operations, never a
+  finite-horizon theorem (the all-odd class walls every horizon
+  h <= 72). Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-07-30T02:58:34Z
+updated: 2026-07-30T06:06:10Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the validated toy
-transcription of the shared-prefix class recursion (the r2 plank's
-design datum).
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the classwise-exact
+battery and block-uniform tiling of the r2 instrument
+(corner_block_tiling), the two-sided rigorous price bracket
+(census_price_bracket), and the validated toy transcription of the
+shared-prefix class recursion (the r2 plank's design datum).
 
 ***
 
@@ -85,37 +88,146 @@ stack is the pinning stack — and diverge at every gap.
    and reserve), 2h step timeout, leaf envelope, repository-standard
    spawn terms; the claim id precondition is met from the front's block,
    and the spawn is the front's MANAGE call.
+   Delivered at candidate: L588 (open row, candidate dossier) is the
+   frame, graded PASS against the repaired bar; its independent
+   verification (pool #2's row 3) returned a statement-surface
+   refutation — the unqualified descent-index sentence, exact witness
+   x = 1, outside the window — now REPAIRED in place with the
+   explicit x > X_w frame the proof itself derives, satisfied by
+   every corner-window element (the window sits entirely above
+   1.35 X_w). The keeper harness rides the row's `evidence/verify/`.
+   Remaining before this gap closes: pool #4 re-verification of the
+   repaired statement (the named verify debt on the L588 roadmap).
 7. **GAP r2 — the certified class-level computation (owner: the front
-   that prices g1's purchases).** Run the descent/budget certificates at
-   parity-class level over the whole habitable window. Measured and
-   cross-validated pricing from the route's source surveys: ~2^66.7
-   class-operations by one accounting and 2^62.3 T-steps by another, with
-   exact soundness data (maximum descent threshold 2419.68; budget
-   ceiling bracketed in [0.533916916, 0.533916917]) — one to three orders
-   of magnitude under the whole-window sweep and the operator floor buy.
-   The published shared-prefix recursion of V. Angeltveit
-   (arXiv:2602.10466, 2026) is the same dynamic program run at scale and
-   independently reprices both recorded g1 purchases; a first validation
-   step is an interval-restricted port on a 2^30 sub-band of the window.
-   A toy descent-only transcription of that recursion
-   (`evidence/shared_prefix_miniport/`) validates exactly against direct
-   T-iteration on all 5,505,024 inputs `n == 3 (mod 4)` below
-   `2^20/2^22/2^24` with a falling DP-state rate (0.2421 -> 0.1753
-   states per input) and linear-depth memory -- a design datum for the
-   port, which still owes the production path-merging, odd-even-even,
-   mod-9, and corner-budget sieves.
-8. **CLOSE.** With r1 and r2 landed, the corner cell dies by census and
-   the band frontier of link 3 leaves no cell standing below it: the G0
-   kill follows through links 1–2. What remains above this map is exactly
-   what remains above its sibling — the conditional legs of links 3–4
-   (the program-reliance ground) — so the two maps rise or fall on the
-   same held prefix while their kills are independent.
+   that prices g1's purchases).** The class-level instrument now exists
+   at candidate: the corner-prefix budget exclusion
+   ([[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]],
+   proved|0) kills a shared-prefix class outright when its exact integer
+   budget numerator satisfies b t_0 > (D+1) 3^f — unconditional at the
+   cell, consuming only L371(i) and the L370(3)/L230 constants.
+   Integrated with the exact descent cut it visits 284,795 class nodes
+   per 2^25-aligned block and leaves 111,623 surviving classes
+   (validated classwise-exact against direct T-iteration on 22,282,240
+   inputs across five bands, zero mismatches; the corner band's
+   exhaustive prefix audit — 209,715,200 points — found zero
+   word/integer discrepancies, zero return equalities, zero safe-budget
+   boundary equalities, envelope maximum 3256367903/2428309, about 2^72
+   below the window floor, so every descent decision is constant across
+   the window). Block-uniform tiling over the 178,770,943,118,956
+   complete blocks then certifies the corner window's live odd
+   cycle-minimum candidate set down from 2,999,134,612,042,387,894,158
+   to 19,954,948,983,792,469,122 — a factor 150.295 — at one-time cost
+   ~2.85e5 class operations (candidate computer-assisted standing for
+   the uniformity; the per-block counts transfer exactly, so the
+   recursion is run once, never per block). Machine evidence:
+   `evidence/corner_block_tiling/` and `evidence/census_price_bracket/`.
+   A toy descent-only transcription
+   (`evidence/shared_prefix_miniport/`) remains the port's design datum,
+   and the path-merging prune is ported and validated the same way
+   (`evidence/pathmerge_miniport/`): classwise-exact affine propagation
+   by the identity T^k(n_0 + 2^k a) = m + 3^f a with 2*3^{f-1} <= 2^k,
+   zero survivor-bitvector mismatches on the same 5,505,024 inputs,
+   visited nodes down 16.8-18.8% and the N = 24 state rate down to
+   0.1439 states per input — validated port engineering for
+   convergence-census contexts under the fence below, never a sieve
+   owed to this map's kill.
+
+   FENCE (binding on every filing from this map): the path-merging and
+   mod-9 smaller-predecessor cuts are UNSOUND in this census. Their
+   licence is strong induction on the starting integer — a CONVERGENCE
+   census's licence. Here nothing below the window is cleared as
+   convergent, only as a cycle minimum; and the one branch on which the
+   predecessor cut would be valid (odd step into the merge target) is
+   provably never reached, because it IS descent at the previous index
+   and descent fires first (measured exhaustively: 0 odd-step
+   first-fires against 1,311,292 even-step ones on the corner block).
+   Deleting both cuts costs zero — the budget cut subsumes them at
+   every measured horizon (identical nodes and survivors,
+   25 <= h <= 34). They may be cited only in convergence-census
+   contexts, where they are prior art (Angeltveit, arXiv:2602.10466).
+
+   The price, bracketed rigorously from both sides (both ends exact
+   word-DP computations, no growth fit): 2^56.15 <= census price <=
+   2^64.44 in the bar's 3.5-per-exclusion currency (2^56.93 / 2^65.14
+   at the measured 6-odd-steps-per-deep-survivor rate); the
+   previously projected interior 2^59.7–2^62.6 is INVALIDATED by the
+   adverse-selection correction (the census remainder is the
+   low-budget ascending integers, whose amortized marginal sweep cost
+   is 17.20 ± 0.05 odd steps at h = 70 — 4.92x the flat mean, at 250M
+   production samples with two calibration anchors reproducing filed
+   values), so the realistic finishing price sits near the rigorous
+   ceiling — the endpoints stand, the interior does not; optimum
+   horizon ~ h = 70, set by the window width 2^72.345 independently of
+   the growth rate. Every remainder price on this ground is stated
+   conditionally on survival, never as flat-mean-times-count (the
+   corner_window door's second amendment carries the rule). The route's previously recorded 2^62.3 T-steps sits
+   inside the bracket. Attribution: the rigorous ceiling uses prefix
+   amortization of the plain descent census alone (the published
+   recursion of V. Angeltveit, arXiv:2602.10466); the budget cut buys
+   ~1.9–4.7 bits beyond it. Against the measured whole-window sweep
+   2^73.15 the census saves at least 2^8.7 and at most 2^17.0.
+8. **CLOSE.** With r1 landed and r2's instrument verified, the corner
+   cell dies by census — AS A PURCHASE, NEVER AS A FINITE-HORIZON
+   THEOREM. Walling brick (exact): the all-odd class n == -1 (mod 2^h)
+   has B_h = 0 and 3^h > 2^h, so neither the budget branch nor descent
+   can fire at any horizon h <= 72; it is inhabited in the window at
+   every 2 <= h <= 72 (witnesses 11805916207174113034239 = 5·2^71 − 1
+   at h = 70, 71 and 14167099448608935641087 = 3·2^72 − 1 at h = 72),
+   and at h >= 73 no residue class mod 2^h holds more than one window
+   representative (2^73 exceeds the width 5998557454460927500058 =
+   2^72.345), so the class recursion degenerates to the individual
+   sweep — and that sweep is cheap exactly where the class is small:
+   the all-odd branch is CLOSED at every depth h >= 44 (every one of
+   the 340,978,513 window integers with v_2(n+1) >= 44 descends below
+   itself; two independent exhaustive implementations, zero
+   survivors — `evidence/allodd_deep_sweep/`, computational evidence,
+   the reduction a candidate proof), so no census run carries the
+   all-odd class in its live remainder above depth 43, and the wall
+   is a SHALLOW-depth wall whose cost doubles per level down
+   (~6e21/2^h members at depth h). The brick's conclusion is
+   untouched: the finite-horizon cost is dominated by the other
+   surviving classes, every finite-horizon run still ends with a live
+   remainder, the census's kill is the priced purchase
+   above (rigorously between 2^56.15 and 2^64.44), and the operator
+   decision it feeds is purchase-vs-integrality-route, not
+   theorem-vs-theorem. Priced against the door's bar, the deep sweep
+   itself is a structural kill of the named wall and a price
+   NEGATIVE (~2^36 odd steps buying 2^30.15) — the wall is made of
+   the window's most expensive integers, and sweeping it is never a
+   purchase. What remains above this map is exactly what
+   remains above its sibling — the conditional legs of links 3–4 — so
+   the two maps rise or fall on the same held prefix while their kills
+   are independent.
 
 ## What would sharpen this map
 
-The complete-inventory observation from the route's source surveys — that
-at the corner window the class-level descent/budget tree plus the mod-3
-image bit exhausts the residue-decidable inventory below integrality-grade
-currency — would, if it survives adversarial verification, make this map
-the unique non-purchase route to g1 and is therefore the first thing to
-verify after r1.
+The complete-inventory observation from the route's source surveys —
+that at the corner window the class-level descent/budget tree plus the
+mod-3 image bit exhausts the residue-decidable inventory below
+integrality-grade currency — now has its mechanism on record: in the
+schedule-deviation coordinates d_j = i_j − c(j−1), c = log_{3/2} 3, the
+budget functional is B_k = sum (2/3)^{d_j}, the no-descent condition is
+the ballot floor d_j > c − 1, and (3/2)^{c−1} = 2 EXACTLY, so the window
+pinch cannot bound a terminal even-step run — the budget/window pair
+sits exactly on the boundary of deductive power (the
+[[g0_cycles/L371_t_equals_f/leads/schedule_deviation_form/_index|L371
+schedule-deviation lead]] carries the statement). The census tree is
+therefore critical, and the next ingredient must be integrality-grade:
+the divisibility Delta | b_A is not a prefix predicate at any depth
+(mod 3 it is fixed by the TRAILING even-step pattern), which is the
+sibling corner_integrality_path's g1, not this map's. Integrality-grade
+update: the fixed-conductor residue demand at the corner is x-free
+(b_A − S = Delta identically), so its whole power is counting —
+p ≈ 2^24.04 against an exhibited L575-admissible completion family of
+2^28 surjecting onto Z/p — and every enumerative fixed-conductor
+certificate is dominated at every depth (reach bound
+|R_k| ≤ 2^{72.345−k}, crossover k ≈ 48.3). The surviving shape on g1's
+residue half is a structural omission proof: a proof, not an
+enumeration, that the candidate-realizable reach misses the demanded
+residue
+([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+fixed_conductor_class_demands lead]]). Sharpening left
+on this map: (a) verify the uniformity certificate at deeper horizons
+(the h <= 34 endpoint sign-uniformity is the driver's own check, not an
+independent certificate); (b) the primary-source literature check on
+the budget cut at a named exponent pair.

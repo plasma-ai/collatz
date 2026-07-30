@@ -93,17 +93,19 @@ their cited rows' tiers, and every unproved entry is a gap.
    L428's demand-rate ground; the outstanding work is statement work plus
    one adversarial pass on the four-line forced-payment argument.
 
-6. **GAP (bookkeeping, cheap) — the record-skeleton package.** File as
-   recorded statements the exact bookkeeping the map's currency uses:
-   the mandatory decrement rate `5 − 3L3`, the financing horizon, the
-   clearance caps, the carry tax, last-argmax-is-pd, pd-reset propagation,
-   and the terminal-reset deferral-inflation identity — elementary
-   three-line proofs each, all probe-green, all twin-symmetric (bookkeeping,
-   never a discriminator). OWNER: the adopting front's first construction;
-   the probes port into this entry's evidence shape with mutation controls.
-   Claim id L599 is RESERVED for this card (nothing else may mint it);
-   until minted, compositions cite this entry or the flat-face lead's (★)
-   section — never "L599".
+6. **HELD — [[g1_tower/L599_record_skeleton_package/_index|L599]], the
+   record-skeleton package (tier 0, read live).** Minted: the exact
+   bookkeeping the map's currency uses — the mandatory decrement rate
+   `5 − 3L3`, the financing horizon (first attainer = first pd anchor,
+   with the exact identity and disjoint witness windows), the clearance
+   caps, the carry tax, last-argmax-is-pd, pd-reset propagation
+   (positive face, tie-safe), and the terminal-reset deferral-inflation
+   identity — all elementary, evidence-green from the card's own
+   harness (including every `Q = 0` anchor in the first-attainer scan),
+   all twin-symmetric (bookkeeping, never a discriminator; the card's
+   own fence). The (★) score/bank identity rides by citation to the
+   flat-face lead. Consumers cite L599 from here on; interim citations
+   ("entry 6", the (★) section) flip at each consumer's next touch.
 
 7. **GAP (the war) — the upper law.** Cap the gate-admissible record-depth
    mass below entry 5's forced-payment rate per induced hop. Two
@@ -132,7 +134,19 @@ their cited rows' tiers, and every unproved entry is a gap.
    where it is owned
    ([[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns]]
    — cited, not re-proposed). OWNERS: L428's demand-rate ground and L527's
-   break-ledger-rate ground.
+   break-ledger-rate ground. Fence additions (the same gap read from the
+   financing side; the reconciliation of record): the SUST instrument is
+   sufficient-not-equivalent (the sandwich on
+   [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]);
+   the tape lane is walled past bitlength
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
+   + [[g1_tower/L600_post_tape_universality/_index|L600]]); every
+   fixed-integer-shift germ — this map's currency included — is
+   residency-blind per L331's THEOREM FS (fences on the rank-1 door's
+   routing block; the row is open/untiered); and any candidate law in
+   either bank currency transfers to the other at cost one bit with NO
+   H1-side bank floor
+   ([[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|one_injection_two_dresses]]).
 
 **Assembly.** An upper law of entry-7 strength contradicts entry 2's
 `Q → ∞` by entry-6 flow accounting; with entry 2 that closes H1; entry 1

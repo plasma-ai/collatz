@@ -169,20 +169,36 @@ Proved, tier 0 — one card, three parts at their stated rungs. NBT has one
 same-chain fresh-context pass plus an independent re-derivation of steps
 (2)–(4); NBT-Q has one non-author same-chain pass (the audit of record:
 full re-derivation plus a fresh digest-verified control run,
-byte-identical results) — its rung stays candidate-proof pending the
-standing verify docket. All passes are same-chain; tier stays 0
-throughout; nothing here promotes.
+byte-identical results). An outside fresh-context adversarial pass,
+charged to refute and reading only bytes at pin
+`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived all three rungs on
+structurally disjoint routes (landing-depth-first frozen enumeration;
+exact 133rd-root Newton descent for `E`; abstract strict/frozen ledgers
+for the run combinatorics) and refuted none of them — including the
+strict `E⁴(99)` ceiling boundary and the N1/N2 fence ruling; its two
+findings were evidence-coverage defects, repaired here: the census stream
+walk now fails loudly when the step cap truncates any anchor stream
+(previously a truncated census was silently certified), and the exact
+iterate clause `E⁴(99) = 6,627,434,399` is now gated, not just printed
+(previously a wrong iterate left the control green). NBT-Q's rung stays
+candidate-proof as the statement labels it. Tier stays 0 throughout: the
+row consumes L577 at tier 0 (the pooled dependency-ordered verify pass is
+staged); nothing here promotes.
 
 ## Roadmap
 
 - [x] Statement, proof, and runnable evidence filed; the source lead on
   L579's ladder points here; a fragment-candidate pointer rides the
   door's height column.
-- [ ] NBT-Q's adversarial audit (the standing verify docket; the rung is
-  part of the statement until it lands).
-- [ ] Independent fresh-context verification of the card (commissioned).
+- [x] Outside fresh-context adversarial pass (run at the pin above; NBT,
+  NBT-F, and NBT-Q's block argument survived on disjoint routes; both
+  evidence-coverage defects repaired — fail-loud step cap, gated exact
+  iterates).
+- [ ] NBT-Q's rung lift (the candidate-proof label is part of the
+  statement; lifting it is a statement change riding the pooled
+  dependency-ordered verify pass with the consumed spine rows).
 
 **Next:**
 
-1. NBT-Q's adversarial audit.
-2. The commissioned outside verification pass.
+1. The pooled dependency-ordered verify pass over the consumed spine rows.
+2. NBT-Q's rung lift on the statement, once that pass lands.

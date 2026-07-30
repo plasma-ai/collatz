@@ -3,9 +3,16 @@ name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
 desc: |
   Open door (rank 1, purchase-shaped): the corner cell's
   remaining objects are priced -- the named one-bit-slack
-  integrality residue, the floor raise (operator-owned), and the
-  band-scale verification gaps above m = 92; the certified duty
-  atlas makes post-buy live sets mechanical.
+  integrality residue (the G0 coordinate of the fleet's shared
+  one-bit port), the class-level budget exclusion (L619, the
+  first integer-biting instrument), the floor raise
+  (operator-owned), and the band-scale verification gaps above
+  m = 92; the bar block carries the historical bar, the
+  total-cost-to-finish restatement, and the second amendment --
+  the shallow-depth bar form, conditional remainder pricing
+  (the flat mean is 3.6-4.9x optimistic on remainders), and the
+  fixed-conductor route priced out (x-free demand, counting the
+  only lever, structural omission the surviving shape).
 tags: []
 sources: []
 status: open
@@ -22,16 +29,25 @@ updated: 2026-07-24T12:10:00Z
 **Status: open.**
 
 **The way in.** The corner window is where the cycle front's
-next exclusions are already priced rather than conjectural. The
-live items, per the g0 chapter's own frontier: the named residue
--- whose statement of record,
+next exclusions are already priced rather than conjectural. This
+door is the G0 coordinate of the fleet's shared one-bit port: the
+sign/integrality bit of Delta = 2^A - 3^K at the band frontier's
+one-bit slack, entering the instruments as v_2(n+1) vs A via
+n Delta - 3^K = n 2^A - (n+1) 3^K and as L371's strip width
+T - F = 2^K/Delta > 0. The live items, per the g0 chapter's own
+frontier: the named residue -- whose statements of record,
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]],
-is refuted as stated on its interval-consequence clause (the
-sparse-comb nonintegrality core survives as a fragment; the
-repair spec is on the row, and the residue line re-poses from the
-repaired statements of L573/L574/L575) -- the priced
-floor raise (a computation owned by the operator, not this
-tree), and the window-restricted minimum sweep
+[[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]],
+and
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]], stand
+repaired in place (proved|0, statement-strength hardened; their
+pooled independent verification is at sea with
+[[g0_cycles/L618_depth_m_collapse_identity/_index|L618]]) -- the
+class-level budget exclusion
+([[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]],
+proved|0, the first filed instrument that excludes actual window
+integers), the priced floor raise (a computation owned by the
+operator, not this tree), and the window-restricted minimum sweep
 ([[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the
 window_minimum_sweep lead]], measured, ~2.5x under the raise);
 behind them, the band-scale verification gaps above m = 92
@@ -51,6 +67,107 @@ score zero on it: their value is structural. Any candidate
 family is checked against
 [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]'s
 design fence before a single certificate is computed.
+
+AMENDMENT (recorded with its reason; the original bar above stays
+visible). Two facts about the bar as written. (1) It does not
+discriminate: any predicate depending only on n mod 2^h, once
+certified constant-decision across the window, costs O(2^h) once
+while its exclusion count scales with the window -- and that
+certification is free at every h <= 72, because the exhaustive
+descent envelope's maximum threshold 3256367903/2428309 (~1341)
+sits about 2^72 below the window floor. Such a sieve passes the
+bar by construction (margin ~ window/2^h ~ 2^47 at h = 25).
+(2) It was already passed before any filing: odd x == 1 (mod 4),
+x > 1 has T^2(x) = (3x+1)/4 < x, excluding HALF the live odd
+minima at zero cost. So "every filed exclusion to date scores
+zero" is true of L573/L574 (they exclude zero integers) but the
+bar itself was never unpassed, and no instrument should claim a
+first score against it. The discriminating restatement, which
+this door now ALSO carries (both are checked; the original stays
+the historical bar of record): an instrument earns its keep iff
+it lowers the total price of finishing g1 --
+cost(instrument) + 3.5 x (live minima remaining after it)
+< 3.5 x (live minima before it), in odd steps. Scores under the
+restatement, verified: the mod-4 remark scores 2^72.15 against
+the sweep's 2^73.15 (a 1.0-bit improvement -- the honest verdict
+on it); the census route's sound class instrument
+([[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]] +
+exact descent) scores 2^65.92 at horizon 25 (run-once cost +
+3.5 x 19,954,948,983,792,469,122 remaining), and at its optimum
+horizon ~70 its finishing price is rigorously inside
+[2^56.15, 2^64.44] (projected interior 2^59.7-2^62.6) -- an
+improvement of at least 2^8.7 and at most 2^17.0 over the sweep;
+L573/L574 still score zero (zero integers excluded at nonzero
+cost). The restatement changes no filed claim and re-founds no
+door: it prices the same objects in the same currency, closing
+the loophole by which a cheap translation-invariant sieve could
+claim the bar without lowering the finish price.
+
+SECOND AMENDMENT (three corrections, each with its warrant; the
+blocks above stay the record).
+
+(1) THE BAR MUST NAME A SHALLOW DEPTH. The all-odd walling class
+n == -1 (mod 2^h) intersected with the window is the explicit
+finite set of size floor((X*+1)/2^h) - floor((t_0+1)/2^h) --
+approx 6e21/2^h, so 0 at h = 73, 1 at h = 72, 3.4e8 at h = 44 --
+and its deep end is DEAD: every window integer with
+v_2(n+1) >= 44 descends below itself (two independent exhaustive
+implementations, 340,978,513 integers, zero survivors;
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/allodd_deep_sweep/_index|allodd_deep_sweep]],
+computational evidence -- the reduction is a candidate proof).
+A bar clause satisfiable at a depth whose class is individually
+enumerable scores nothing: the discriminating form is -- an
+instrument clears the all-odd clause only if it kills the class
+at some depth h <= 20, where the class holds more than 5e15
+window integers and no individual sweep is affordable. The
+population, not the depth, is the bar's quantity.
+
+(2) REMAINDER PRICES MUST BE CONDITIONAL ON SURVIVAL. The flat
+3.4956 odd-steps-per-minimum mean is correct window-wide and
+optimistic for every remainder: a sound class instrument kills
+descending classes first, and low budget forces ascent
+(B_k = sum (2/3)^{d_j} on the schedule-deviation lead of L371),
+so the survivors are the expensive integers. Measured at
+production scale (250M exact-uniform samples, two calibration
+anchors reproducing filed values at 0.4%/1.1%): the amortized
+marginal cost of the census remainder is 12.63 odd steps at
+h = 25 (3.61x the flat mean), 14.84 at h = 40 (4.24x), and
+17.20 +/- 0.05 at h = 70 (4.92x). Consequences, exact: the mod-4
+remark's restatement score is 2^72.93, not 2^72.15 (the excluded
+half are the cheapest integers -- 5.987 odd steps per survivor;
+the improvement is 0.21 bits, not 1.0); the census's h = 25
+score moves to ~2^67.74; the census's projected interior
+2^59.7-2^62.6 is INVALIDATED while its rigorous endpoints
+[2^56.15, 2^64.44] stand -- the realistic finishing price sits
+near the ceiling, an improvement of ~9.6-9.8 bits over the
+whole-window sweep. Numbers are computational evidence
+(sampling, sample counts stated); the ascent mechanism is a
+candidate proof. And the corollary priced against this door's
+own currency: sweeping the all-odd wall is price-NEGATIVE
+(~2^36 odd steps to buy 2^30.15) -- the deep sweep of (1) is a
+structural kill of a named wall, never a price win.
+
+(3) THE FIXED-CONDUCTOR RESIDUE PURCHASE IS PRICED OUT. The
+class-level demand any prime p | Delta forces is x-free
+(b_A - S = Delta identically, so closure gives S == b_A == 0
+mod d for every divisor d | Delta, x cancelling exactly), so its
+whole power is counting against the admissible completion set --
+and the counting fails at every depth: p = 17218217 ~ 2^24.04 is
+the ONLY prime factor of Delta below 2e8 with v_p(Delta) = 1
+(exhaustive modular-exponentiation sieve), one exhibited
+L575-admissible completion family of size 2^28 surjects onto
+Z/p, and the reach bound |R_k| <= (X* - t_0)/2^k = 2^{72.345-k}
+puts the counting/sweep crossover at k ~ 48.3: below it no
+counting margin exists, above it the class's whole window
+population (< 2^23.35 integers) is individually sweepable for
+less than any completion enumeration. Every ENUMERATIVE
+fixed-conductor certificate is therefore dominated at every
+depth; the one surviving shape on g1's residue half is a
+STRUCTURAL OMISSION PROOF -- a proof, not an enumeration, that
+the candidate-realizable reach misses the demanded residue.
+The full argument with labels per part:
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+fixed_conductor_class_demands lead]].
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])

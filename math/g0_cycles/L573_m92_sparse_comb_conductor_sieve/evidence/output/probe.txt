@@ -87,5 +87,6 @@ PASS  twin 17-cycle control (7,11): exactly its seven rotations survive
 PASS  L371(iv) controls j=1..8: p divides every spine Delta and all three strip residues are nonzero
 PASS  docket measure: exact original/excluded/remaining odd counts
 PASS  L370 W92* count reconciles: (X*-floor(T))/2 minus 2^57
+PASS  generated classes.tsv has the pinned SHA-256, row count, and header
 
 ALL CHECKS PASS

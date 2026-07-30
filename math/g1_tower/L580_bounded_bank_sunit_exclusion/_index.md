@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page arrives with the next scout merge); the NOVELTY half of the docket item remains open)"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page arrives with the next scout merge); the NOVELTY half of the docket item is delivered (the scout's divergent-side sweep of record: all three objects not found in print; contacts named below))"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-07-30T06:13:04Z
+updated: 2026-07-30T06:38:15Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion
@@ -160,17 +160,25 @@ L29(i) step) and its checkable legs re-run from digest-verified copies
 with byte-identical outputs; no independent fresh-context pass yet (staged
 for the pooled verify docket as its fifth row).
 
-**Novelty flag (LIVE — the fidelity half of the scout's pass landed:
-licensed as printed on all five seams; the novelty half — the Steiner /
-Simons–de Weger reverse-citation sweep on the divergent side — is still
-owed and BLOCKS any novelty language).** S-unit and Baker-type finiteness applied to 3x+1
-structures is classical on the cycle side (Steiner; Simons–de Weger — the
-corpus cites Simons–de Weger on L328's page); the divergent-side
-application to anchor hops and endpoint-only bridge sums is unchecked
-against the literature. The scout's docket carries the check; until it
-lands, this card claims corpus-internal novelty only: no standing row
-states either leg (grep run against L376/L381/L379/L328 — the marginal
-content over the tier-1 rows is stated in leg (c)).
+**Novelty flag (DISCHARGED — both halves of the scout's pass of record
+landed: fidelity licensed as printed on all five seams; the
+divergent-side sweep found none of the three objects in print).** S-unit
+and Baker-type finiteness applied to 3x+1 structures is classical on the
+cycle side (Steiner; Simons–de Weger — cited on L328's page; Hercher's
+current champion tables per the cycle-lineage lead). On the divergent
+side the sweep of record found no printed statement of (i) the
+anchor-hop four-term S-unit application, (ii) the endpoint-only bridge
+sums, or (iii) the bounded-endpoint exclusion — with three NAMED
+CONTACTS any novelty language must carry: the **Rozier–Terracol
+conditional** (Discrete Mathematics 349 (2026) 115167 — divergent-side
+consequences CONDITIONAL on their Conjecture 6.2, not unconditional
+results in our currency), **Kontorovich–Miller 2005** (Acta Arith. 120
+— Baker certifies the irrationality type of the fixed base constant
+`log_B 2` for a measure-side Benford limit; no orbit quantity priced),
+and **Simons 2022** (arXiv 2205.10582, preprint — Baker applied to
+cycles only). This card claims corpus-internal novelty of the ASSEMBLY
+only, stated against those contacts; the sweep's report of record is
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/cycle_lineage_prior_pass/_index|cycle_lineage_prior_pass]].
 
 ## Roadmap
 
@@ -186,8 +194,9 @@ content over the tier-1 rows is stated in leg (c)).
   fiber-condition lead), so the effective route runs through arithmetic
   lower bounds on it (the linear-forms import row), never through
   off-fiber selection.
-- [ ] Steiner / Simons–de Weger / "S-unit equations applied to 3x+1"
-  primary-source novelty pass (scout docket).
+- [x] Steiner / Simons–de Weger / "S-unit equations applied to 3x+1"
+  primary-source novelty pass (scout docket) (delivered: the 19.3
+  divergent-side verdict; contacts named in the novelty block).
 
 **Next:**
 

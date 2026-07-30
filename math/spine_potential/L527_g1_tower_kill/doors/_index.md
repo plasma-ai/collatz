@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T09:18:05Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -23,10 +23,15 @@ cheap-window disproof, extended post-tape universality): surviving
 shapes are the per-orbit ineffective quantifier or an instrument
 consuming the infinite tail; the pinch re-aims at integrality
 itself (the tape_infinitude_form lead). The exit question is
-measured (two census blocks); the saturated flat family walls the
-CGN class; the height column carries the threshold law's
-spacing-not-payment verdict. A fragment ledger, price displays,
-and obstruction records carry the rest.
+measured (two census blocks); the saturated flat family walls
+exit bars that must price the saturated coset (the universal CGN
+prohibition is withdrawn — disjoint-coset counting can force
+novelty, per L597's repaired card); the height column carries the
+threshold law's
+spacing-not-payment verdict; the menu-resolution law walls the
+rational-shift menu class and classifies every fixed polynomial
+2-adic observable as mu*depth + O(1). A fragment ledger, price
+displays, and obstruction records carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

@@ -10,7 +10,12 @@ desc: |
   family with threshold at exactly c = 1 shows the surviving
   convergent-ledger corner abuts the sieve with no margin, its
   near-critical member witnessed at c = 2. The finite bank makes
-  L579(vi)'s telescope error an orbit constant. Tier 0.
+  L579(vi)'s telescope error an orbit constant. At the mantissa
+  layer the witness word's forced growth is exactly quadratic and
+  consistent, its computable seed floor puts any realization above
+  2^16297, the endpoint-coset route closes at every finite index by
+  an exact identity, and no eventually periodic word survives.
+  Tier 0.
 tags: []
 sources: []
 status: open
@@ -383,6 +388,171 @@ two displays are one identity in two coordinates.
 This is a statement about L579's row and belongs to the front that owns it;
 it is recorded here as a consequence of the forced package, not filed there.
 
+## The witness word at the mantissa layer
+
+The words above are depth/gap grammar objects and this page says so: they
+assign no mantissa. Assigning one is exact, and on the near-critical witness
+it produces a growth law rather than an obstruction. Nothing below constructs
+a divergent orbit; every mantissa statement quantifies over a hypothetical
+positive realization of the word.
+
+**The exact layer is cited, not new.** The mantissa hop law
+`2^{g_j+d_{j+1}} m_{j+1} = 3^{d_j} m_j + (2^{g_j} - 1)`, its exact matching
+condition `v_2(3^{d_j} m_j + 2^{g_j} - 1) = g_j + d_{j+1}`, and the
+finite-prefix cylinder — the odd `m_0` realizing an `N`-hop word form exactly
+one residue class modulo `2^{1 + H_N}`, `H_N = sum_{j<N}(g_j + d_{j+1})` — are
+[[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]'s
+anchor-layer lifting fence, whose mechanism that page credits to
+[[g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′) and
+[[models_computation/L115_bounded_excess_fragments/_index|L115]](i) at their
+live tiers. The infinite-word limit — nested cylinders with `H_N >= 2N`,
+hence one odd point `m_* in Z_2` per infinite word, realization equivalent to
+`m_* in Z_{>0}` — is the classical parity-vector conjugacy the corpus holds
+through the same rows. This section consumes those statements and adds
+nothing at that layer. With `D_j` as above, `C_0 = 0`, and
+`C_{j+1} = 3^{d_j} C_j + 2^{H_j}(2^{g_j} - 1)`, the unrolled form is
+
+```
+2^{H_N} m_N = 3^{D_N} m_0 + C_N.
+```
+
+**The growth law: exactly quadratic, and consistent.** At gap one the carry
+telescopes into a rational series: with `S_N = sum_{k<N} 2^{H_k}/3^{D_{k+1}}`
+one has `C_N/3^{D_N} = S_N`, hence the exact identities
+
+```
+m_N = (3^{D_N}/2^{H_N})(m_0 + S_N),      3^{D_N}/2^{H_N} = 2^{rho_N + d_0 - d_N}.
+```
+
+For the greedy witness (`d_0 = 2`, `g == 1`, `d_j in {1, 2}`) the band
+`|rho_j - tau_j| < 1` proved above gives, for `N >= 74`,
+
+```
+(N+2)^2/2 < 3^{D_N}/2^{H_N} < 4(N+2)^2,
+0 < 2^{H_k}/3^{D_{k+1}} < 1/[3(k+2)^2]      (k >= 74; the constant is exact:
+                                             2^{-log_2 3} = 1/3),
+0 < S_inf - S_N < 1/[3(N+1)],
+```
+
+so any positive realization satisfies, for `N >= 74`,
+
+```
+(m_0/2)(N+2)^2 < m_N < 4(m_0 + S_inf)(N+2)^2,
+```
+
+with `m_N/(3^{D_N}/2^{H_N}) -> m_0 + S_inf` at error below `1/[3(N+1)]`. The
+forced growth is exactly quadratic — no contradiction at this layer. It is
+consistent with the bank distinction above: `m_N -> infinity`, as
+L579(iv)–(v) conditionally requires on a divergent gap-one tail, while
+`u_N = 1/(3^{d_N} m_N) = O(N^{-2})` keeps the even-factor bank finite. And it
+is orbit-honest: `x_{r_N} = 2^{d_N} m_N - 1 = Theta(N^2)` with block-interior
+values a bounded fraction of their anchors, so a realization would be a
+genuinely divergent positive orbit. The Archimedean read prices the word; it
+does not exclude it.
+
+**Sign site.** The `+1` enters twice: the completion
+`x_{r_j} + 1 = 2^{d_j} m_j` (anchor depth is a commitment at the `-1`
+center), and the positive Mersenne carry `2^{g_j} - 1` (at gap one the
+constant `+1`, making the recursion `2^{1+d_{j+1}} m_{j+1} = 3^{d_j} m_j + 1`
+itself Collatz-shaped). On the `3x - 1` twin the completion is `(x - 1)` and
+the carry is `-(2^g - 1)`: the cylinder modulus is unchanged (the carry stays
+odd), but the residue and the positivity law flip. The constant word
+`d == 2, g == 1` exhibits the difference exactly: on the plus lane
+`8m' = 9m + 1` has 2-adic seed `-1` and no positive realization; on the twin
+`8m' = 9m - 1` has seed `+1`, realized by the `5 -> 7 -> 10 -> 5` cycle. No
+law in this section is sign-blind.
+
+**Two closures of the word class, both by filed mechanisms.** First, no
+eventually periodic word survives at the mantissa layer: for a period block
+with depth sum `D`, gap sum `G`, hop sum `H = G + D` and carry `C` (odd), the
+period map `m -> (3^D m + C)/2^H` has the unique fixed point
+`m† = C/(2^H - 3^D)`, a 2-adic integer (odd denominator), and
+`v_2(m_{q+kp} - m†) = v_2(m_q - m†) - kH` forces any integer realization onto
+`m_q = m†` exactly. The sign of `2^H - 3^D` decides: every period with
+positive `rho`-drift — `(log_2 3 - 1)D > G` over the block, the constant word
+among them — has `m† < 0` and is unrealizable outright, and every period
+below that drift closes into a cycle: bounded, hence no divergent realization
+either way. This is
+[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
+criterion (`d(W) = 2^E - 3^r` at `r = D`, `E = H`) in anchor coordinates;
+[[g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c) is the
+same forcing in parity-word coordinates. Within the corner grammar an
+eventually periodic word is expanding (NT forces `rho_j -> infinity`), so
+**the corner's live enemy set is aperiodic words only**. Second, the seed
+layer carries margin the ledger layer does not: for the gap-one
+depth-`{1, 2}` class (both witnesses above), the cylinder masses sum as
+
+```
+sum_w 2^{-H_N}         = 2 (3/8)^N,
+sum_w 2^{-(d_0 + H_N)} = (3/4)(3/8)^N,
+```
+
+exactly, so against `2^{N+1}` words the per-hop margin is
+`log_2(4/3) ~= 0.415` bits, and at most `2 M^{0.41407}` odd seeds below `M`
+keep the grammar for `~ log_2(M)/2.41504` hops (classical Terras counting;
+instrument class
+[[wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]). The ledger
+threshold for the same corner sits at exactly `c = 1` with zero margin. A
+measure-zero word class can still hold one realizing seed; these constants
+exclude nothing alone — they locate the slack at the seed layer.
+
+**The exact remaining obligation, and its computable floor.** In `Q_2` the
+witness word's unique point is
+`m_* = -S_inf = -sum_{k>=0} 2^{H_k}/3^{D_{k+1}}`, and realization is
+precisely the statement that this point is a positive rational integer. Real
+convergence of the same positive partial sums to `S_inf > 0` does not
+identify the two completions' limits; the quadratic factor `3^{D_N}/2^{H_N}`
+is exactly what balances them. Two instruments price the obligation:
+
+- *Seed floor.* A positive realization lies in every cylinder, so
+  `m_0 >= r_N` for every `N`, where `r_N` is the least positive
+  representative of the length-`N` cylinder — computable and nondecreasing —
+  and realization is **equivalent** to boundedness of `(r_N)`. Executed to
+  `N = 6000` (`r_N` at full modulus length at every checkpoint): any
+  positive-integer realization of the witness word has `m_0 >= r_6000`, a
+  16,298-bit integer, so `m_0 >= 2^16297` and
+  `x_{r_0} = 4 m_0 - 1 > 2^16298`. On genuine orbits the floor never exceeds
+  the true mantissa and stabilises at it once the modulus passes it (the
+  lemma's sharpness control). Each further prefix raises the floor at rate
+  `2^{H_N}`; nothing here proves `(r_N)` unbounded, and nothing is claimed.
+
+- *Endpoint coset, closed at finite depth by an identity.* With
+  `b_N == C_N 2^{-H_N} (mod 3^{D_N})`, `0 <= b_N < 3^{D_N}`, every
+  realization has `m_N == b_N (mod 3^{D_N})`, and once `m_N < 3^{D_N}` (true
+  eventually, the growth being quadratic) `m_N = b_N` exactly — so
+  `limsup_N b_N/N^2 = infinity` would exclude the word. That route is sound
+  but quantifies over infinitely many indices, and **no finite truncation of
+  it can fire**, by the **coset-floor identity**: every cylinder seed's
+  endpoint `m_N(m_0) = (3^{D_N} m_0 + C_N)/2^{H_N}` is
+  `== b_N (mod 3^{D_N})`, and successive cylinder seeds differ in endpoint by
+  exactly `2 * 3^{D_N}`, so at most one seed — the least representative
+  `r_N`, exactly when its endpoint is below `3^{D_N}` — is in the regime
+  where the coset conclusion binds, and in that regime its endpoint IS
+  `b_N`. The comparison is an identity on the one admissible candidate, for
+  any word at any depth, with no observational hypothesis: the coset route's
+  entire refutable content is the boundedness of `(r_N)` — the seed floor
+  again. (Measured, the first index at which the coset condition can bite
+  for a depth-`N_0` floor lands on `N_0` itself to within one index, at
+  every checkpoint.) The demand the obligation reduces to — a
+  multiplicatively defined least representative staying `O(N^2)` — has the
+  small-least-representative shape of Mahler's Z-number and `floor((3/2)^n)`
+  problems, where the individual direction is open and the direction a kill
+  needs is the hard one. That reference-class reading is prose judgment, not
+  a theorem; it prices the word-arithmetic escape rather than closing it.
+
+**Design-law confirmation.** All of this is what
+[[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]'s
+design law predicts: the H2 conjunct must be spent at the mantissa layer at
+unbounded precision, never residue-locally. A full residue-local injection
+priced in this route's own coordinates reproduces the lifting fence exactly
+and stalls at the fence's named obligation. The corner's content demand is
+unchanged: Archimedean/global integrality at unbounded precision, clearance
+beyond L577's max-plus projection, or word-arithmetic rigidity.
+
+**Scope.** No L393 clause is consumed. Nothing here empties the moved corner,
+proves L528, or proves Collatz. The words remain grammar objects; every
+mantissa statement is conditional on a hypothetical positive realization.
+
 ## Sign site and twin answer
 
 The `+1` enters through the positive factors
@@ -415,4 +585,7 @@ the sieve buys no ledger-level margin for a successor to spend. Any further
 kill must consume unbounded-precision mantissa/global-integrality content,
 clearance structure beyond the L577 max-plus projection, or word-arithmetic
 rigidity. L393(d)'s two-band residual targets the divergent-series cell and
-has no direct purchase on this moved corner.
+has no direct purchase on this moved corner. The mantissa-layer section above
+is the residue-local version of the first content priced to its fence: the
+periodic sub-case is closed, the seed floor is effective, and the surviving
+obligation is exactly the integrality of one 2-adic point per aperiodic word.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T02:58:34Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles
@@ -403,8 +403,8 @@ are certified off the integers. Map: shortcut T.
 are unconditional. At a cell (K,A), the valuation translation
 v_2(n Delta - 3^K) = v_2(n+1) is asserted only when
 v_2(n+1) < A; the corner window satisfies the stronger size fence
-n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 74,
-s_2 <= 114 when s_1 <= 26, s_2 <= 190 in general, and h <= 138
+n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 72,
+s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
 [[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
@@ -465,6 +465,17 @@ gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
 EXACTLY cross-conductor coprimality, never new information); the
 depth-3 closed form, odd and prime to 3. No Archimedean bound on
 K is claimed. Proved; map: exact (3x+1)/2^e steps.
+
+[[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619_corner_prefix_budget_exclusion/]]: L619 (corner-prefix budget exclusion): at the m = 92 corner cell, the
+exact prefix carry budget B_k = b/3^f of any orbit that closes at the
+cell from the window (T, X*] is capped by (D+1)/t_0, so the strict
+integer class predicate b t_0 > (D+1) 3^f kills a whole shared-prefix
+class of candidate cycle minima at once -- the census route's
+class-level death certificate, unconditional at the cell, consuming
+only L371(i), the L370(3)/L230 constants, and integer arithmetic.
+The load-bearing step is the adjacent-swap exact tail minimum
+R_min = (2^A - 2^{k+K-f})/3^K, which converts the archimedean corner
+threshold into a per-parity-word predicate. Proved; map: shortcut T.
 
 [[g0_cycles/L6_cycle_algebra_package/_index|L6_cycle_algebra_package/]]: L6
 (cycle algebra package): the parity-vector algebra of the generalized-sign

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T09:36:38Z
 ---
 
 # g1_tower
@@ -150,7 +150,8 @@ killed; moving windows fenced, not killed. Proved arithmetic, verified in vivo.
 anchor stream THEOREM U governs — pd is an anchor-only positional
 record, the clearance Q_r = D3 at the block's even exit has a
 closed anchor form and an exact one-block carry/reset recursion,
-and H1 holds iff Q_r tends to infinity along pd anchors. An exact
+H1 holds iff Q_r tends to infinity along pd anchors, and pd anchors
+recur beyond every index (positivity alone). An exact
 reformulation, equivalent direction; bounds nothing. Map: T.
 
 [[g1_tower/L578_clearance_financing_cap/_index|L578_clearance_financing_cap/]]: L578 (the clearance financing cap): at pd anchors Q <= 5d; on every
@@ -218,9 +219,10 @@ it infinitely often. Exit density is not claimed. Map: T.
 [[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595_pd_pair_three_log_exclusion/]]: L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
 route; conditional on the L591 archimedean import for the u ≠ 1
 face): past an explicit depth δ*(M) no positive-clearance pd anchor
-of a divergent orbit has both pair mantissas ≤ M, and under H1 the
-pair-max bank law max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd
-anchors. Pair-max at density 1/2; levels, never increments. Map: T.
+of a divergent orbit has both pair mantissas ≤ M, and under H1,
+qualitatively, max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors —
+no explicit rate stated. Pair-max at density 1/2; levels, never
+increments. Map: T.
 
 [[g1_tower/L596_coset_minimum_duality_lemma/_index|L596_coset_minimum_duality_lemma/]]: L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
 same integer identity under the slot renaming (e, n, M, t) ↔
@@ -234,9 +236,10 @@ Map: T.
 anchor hop of the shortcut map with gap g in {2,3,4}, cofactor law
 saturated (gcd(m, m') = 2^g - 1), score preserved (flat), local
 reset entry 5d unbounded, and m' < m — both factors of any
-cofactor-novelty-shaped payment exactly one. The wall against
-clearance-priced exit bars; a LOCAL family, chaining impossible.
-Map: T.
+cofactor-novelty-shaped payment exactly one. On the saturated coset
+no exit bar reads clearance size alone; the class-wide wall is
+refuted (the fixed-coset counterfamily forcing novelty 3 is
+recorded). A LOCAL family, chaining impossible. Map: T.
 
 [[g1_tower/L598_nonincreasing_bank_trio/_index|L598_nonincreasing_bank_trio/]]: L598 (the non-increasing-bank trio, three objects at three rungs):
 NBT — no divergent orbit's bank can stop rising (proved, effective,
@@ -245,6 +248,66 @@ shallow, 2^(10 d') < 1080^10 * d^133 per hop (proved); NBT-Q — deep
 non-increasing runs are bank-length-priced, N <= 2*m_0 + 1 at
 depths >= 99 below the physical ceiling (candidate proof awaiting
 adversarial audit — the rung is part of the statement). Map: T.
+
+[[g1_tower/L599_record_skeleton_package/_index|L599_record_skeleton_package/]]: L599 (the record-skeleton package): the exact bookkeeping the
+record-financing currency uses, on one row — mandatory decrement
+rate, financing horizon, clearance caps, carry tax,
+last-argmax-is-pd, tie-safe pd-reset propagation, terminal-reset
+deferral inflation, and the (★) score/bank identity by citation.
+Bookkeeping consolidation; bounds nothing; not a discriminator;
+twin-symmetric throughout. Map: T.
+
+[[g1_tower/L600_post_tape_universality/_index|L600_post_tape_universality/]]: L600 (post-tape universality, the finite-window obstruction
+theorem): every finite word of positional anchor-stream data —
+parities, depths, gaps, bank comparisons, regime/exit types,
+stretch lengths, 3-adic writes, pd flags, clearance thresholds —
+is realized on a positive integer orbit strictly after tape
+exhaustion, with access payment exactly 0. No finite-window
+positional conditioning forces a new inverse-cylinder bit; deletes
+a class of proofs, kills nothing. Map: T.
+
+[[g1_tower/L601_tape_infinitude_form/_index|L601_tape_infinitude_form/]]: L601 (the tape-infinitude form): L527 with the block machinery
+removed — divergence and H1 are exactly positional
+(x_N = P_N(n + S_N) exactly, so divergence is the word condition
+DIV*), and L527 is equivalent to TIF*: every parity word with DIV*
+and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
+digits. The single non-positional input is integrality of ν(w) =
+Bernstein's Φ(w); TIF* slices the open half of the
+Bernstein–Lagarias Periodicity Conjecture. A card note collapses
+the hypothesis pair on the integer slice: H1 alone forces
+x_N -> infinity, so L527 is exactly "no positive integer T-orbit
+satisfies H1". An equivalent formulation, never a reduction.
+Map: T.
+
+[[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
+hop with both endpoint mantissas <= M has bank length
+d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
+range restriction — a displayed effective form of L580(a)'s
+bounded-endpoint face, gap hypothesis deleted; plus the single-sided
+low-landing source-bank floor at kappa = 1 and the C→T value-transfer
+lemma behind T-side uses of L29(i). Map: T.
+
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611_ess_uniform_count_import_row/]]: L611 (the ESS/Evertse-Győry uniform-count import row): the
+coefficient-uniform bound for nondegenerate solutions of a linear
+equation in a finite-rank multiplicative group, with the exact
+exp((6n)^(3n)(r+1)) constant, source pins, a primary-source
+transcription, and the bridge-count specialization constants.
+Imported as published; no height or location bound. Map: none.
+
+[[g1_tower/L612_low_low_hop_census/_index|L612_low_low_hop_census/]]: L612 (the low-low hop census): ESS coefficient-uniform counts applied
+to L580's endpoint-only bridge identity give an explicit whole-orbit
+bound on every fixed-span low-bank pair, a prefix-free close-pair
+budget, uniform upper-Banach-density zero for every fixed bank, and
+an explicit return-gap exception distribution. Counts but does not
+locate; no effective last exception or pd transfer. Map: T.
+
+[[g1_tower/L613_pair_uniform_census_rate/_index|L613_pair_uniform_census_rate/]]: L613 (the pair-uniform census and its rate ceiling): ESS
+coefficient-uniformity makes the L612 count orbit-free and bank-free —
+for every ordered mantissa pair, at most B_W depths land on it after W
+hops, with no divergence hypothesis at all — which upgrades to an
+explicit square-root bank-record law uniform in window position, and
+which is SHARP: no multiplicity bound can force a faster rate. Prices
+the census currency for the rank-1 door's supply lane. Map: T.
 
 ***
 

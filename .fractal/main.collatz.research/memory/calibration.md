@@ -141,3 +141,44 @@ pricing at $100–150 is calibrated; keep it).
 Spawn ledger: none fired (as planned). complexity_equivalents closed at
 $55.68/$250 (4.5x under cap — leaf pricing at $250 remains comfortable);
 mc_universality_gap at $87.38/$250 mid-flight.
+
+## 5.8 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.4 | $2.63 | on target |
+| SYNC | $0.7 | $0.68 | on target |
+| PLAN | ~$7 | $4.43 | fine |
+| ATTACK | $20 ± 8 | $8.97 (step row) | codex cheap-and-complete again, fourth time; consider re-centering the band $12 ± 6 |
+| CONVERGE + RESOLVE | $55 ± 20 | $38.55 ($14.40 + $24.15) | UNDER the band despite both seats producing new mathematics (direction law/reach + §4.9 ray at CONVERGE; the BX rescope at RESOLVE) — row-walking verification is cheap even when the continuation attacks; keep $45 ± 20 for composition poses |
+| REVIEW | $25 ± 10 | ~$16 (in flight) | filing was byte-ready from RESOLVE (copy + one lint rewrap); the staging division keeps paying |
+| MANAGE | $14 ± 5 | pending | steward spawn + census + waiver routing (new item from child) |
+| COMMIT | $2.5 | pending | outbox + radios |
+| **Envelope** | **~$127 (95–170)** | **~$90–95 projected** | under the band bottom — the composition pose's verification legs never went hot; planning number for composition-on-standing-rows poses: ~$95 (75–125) |
+
+Spawn ledger: verify_pinch_ess $150 cap priced at PLAN §5, spawn executes
+at MANAGE this iteration. NOTE for MANAGE/COMMIT: the node cap was re-armed
+$2500 → $3800 mid-iteration (config.json modified; REVIEW-start context
+reads $2624.45 remaining of $3800) — the armed ledger entry is the root's;
+verify the radio/ledger trail at MANAGE and record it in the census.
+
+## 5.9 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $2.63 | $2.63 | on target |
+| SYNC | ~$0.7 | ~$1.35 | over — waiver-trail verification rode SYNC; price $1 when a child blocker is pending |
+| PLAN | ~$8 | $5.28 | heavy recon (door + dossier + route), still under |
+| ATTACK | $14 ± 6 | $4.88 (step row) | codex cheap-and-complete, FIFTH time — re-center the band $8 ± 4; the $14 center is calibrated fear, not data |
+| CONVERGE + RESOLVE | $45 ± 20 | $25.26 ($12.68 + $12.58) | UNDER band bottom again despite CONVERGE authoring N-A–N-D and an independent re-derivation, and RESOLVE walking claim 1 full-depth + staging the full page: $30 ± 12 for composition/reconciliation poses |
+| REVIEW | $22 ± 8 | ~$13 (in flight) | byte-ready staging keeps paying — filing was 3 × cp + gates |
+| MANAGE | $12 ± 5 | pending | child close-out steer + new blocker 5025F1B2 ruling + records |
+| COMMIT | $2.5 | pending | outbox + informational g2p radio (discretion) |
+| **Envelope** | **~$107 (80–145)** | **~$60–70 projected** | HALF the band bottom: every line ran cheap simultaneously. Planning number for reconciliation-on-own-pages poses: ~$65 (50–90) |
+
+Spawn ledger: none fired (as planned). verify_pinch_ess delivered at
+~$2–5 of $150 (radio 9BD251D1/27A8E166: PINCH + ESSCOUNT both
+refutation-failed; sign-off sent) — 30×+ under cap; the $100–150
+verify-steward price is genuinely conservative for two-object dockets.
+mc_universality_gap in 34.3 close-out; new finish-gate blocker 5025F1B2
+(3 upstream L527 display offenders) is MANAGE's ruling this iteration.

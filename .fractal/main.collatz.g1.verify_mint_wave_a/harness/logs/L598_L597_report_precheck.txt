@@ -1,0 +1,26 @@
+heading_count=33 expected=33
+heading_order=PASS
+L591_checklist=PASS items=16
+L591_weakest_steps=3 PASS
+L591_verdict=['refuted-as-stated'] PASS
+L592_checklist=PASS items=16
+L592_weakest_steps=3 PASS
+L592_verdict=['refuted-as-stated'] PASS
+L593_checklist=PASS items=16
+L593_weakest_steps=3 PASS
+L593_verdict=['refuted-as-stated'] PASS
+L598_checklist=PASS items=16
+L598_weakest_steps=3 PASS
+L598_verdict=['refuted-as-stated'] PASS
+L597_checklist=PASS items=16
+L597_weakest_steps=3 PASS
+L597_verdict=['refuted-as-stated'] PASS
+pending=PASS
+tier_mentions=0
+verdict_abbrev=PASS
+path_l591_source_constants.py=PASS
+path_l592_bridge_height.py=PASS
+path_l593_financing.py=PASS
+path_l598_bank_trio.py=PASS
+path_l597_flat_family.py=PASS
+REPORT_PRECHECK=GREEN

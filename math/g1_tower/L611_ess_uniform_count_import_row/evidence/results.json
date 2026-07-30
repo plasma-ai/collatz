@@ -1,0 +1,58 @@
+{
+  "all_pass": true,
+  "arithmetic": "integers and fractions.Fraction only",
+  "checks": {
+    "B1_instantiation": true,
+    "BW_rank_substitution": true,
+    "all_frozen_source_sha256": true,
+    "negative_control_twin_carry_fires": true,
+    "negative_control_wrong_rank_fires": true,
+    "real_hop_ess_nondegeneracy": true,
+    "real_hop_normalized_equation": true,
+    "real_hop_word_recovery": true,
+    "source_manifest_matches_pins": true,
+    "tracked_ess_sha256": true
+  },
+  "details": {
+    "constant_instantiations": {
+      "1": {
+        "log_B_W": 793437161472,
+        "n": 3,
+        "rank": 3
+      },
+      "2": {
+        "log_B_W": 86093442000000000000000,
+        "n": 5,
+        "rank": 5
+      },
+      "3": {
+        "log_B_W": 98022344406257600133435742733991936,
+        "n": 7,
+        "rank": 7
+      },
+      "4": {
+        "log_B_W": 595156957869992413006407429985415319034622115840,
+        "n": 9,
+        "rank": 9
+      }
+    },
+    "frozen_hashes": {
+      "evertse_2004_arxiv_math_0312235v1.pdf": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
+      "evertse_gyory_1988_weighted_unit_equations.pdf": "2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0",
+      "evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf": "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308"
+    },
+    "real_hop_battery": {
+      "hops": 3106,
+      "identity_failures": 0,
+      "nondegeneracy_failures": 0,
+      "recovery_failures": 0,
+      "seeds": "odd 1 <= seed < 401",
+      "twin_mutation_misses": 0
+    },
+    "tracked_ess": {
+      "path": "math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf",
+      "sha256": "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308"
+    }
+  },
+  "scope": "finite checks certify source identity and specialization seams, not the imported theorems"
+}

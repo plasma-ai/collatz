@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T03:20:00Z
-updated: 2026-07-30T04:45:00Z
+updated: 2026-07-30T06:50:00Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension
@@ -58,13 +58,21 @@ first probe, and three fences. What it does not do is settle the boundary --
 Kaščák's modulus-396 universal one-state linear operator algorithm (1992) is
 still the standing published record, and nothing filed here beats it. The door
 stays open until either a construction lands strictly inside the open band or a
-decidability fence closes part of it. Where the next push enters, in the lead's
-own terms: whether a simulation required to be correct only on reachable
-configurations can enter a single completion (the fence's named gap); the
-decrement-routed state-sharing case (the one sub-396 route left inside the
-probe's discipline, live exactly when a compatible universal two-counter machine
-with at most 65 states exists); and \(\mathrm{GCF}(3)\) reachability, the least
-small-modulus decidability target that avoids the instance.
+decidability fence closes part of it. Inside the lead's fixed step-exact offset discipline the below-side
+obstruction is now exact at tier 0: one branch prime is impossible,
+modulo-\(Q\) state-label compression is precisely bisimulation reduction
+with the former DEC exception closed, and the least modulus is exactly
+\(6\,b(P)\), six times the simulated machine's bisimulation class count.
+The door remains open outside that discipline, and the closure is exactly
+as wide as its grade: at orbit-only correctness the modulus bound is false
+outright (a six-configuration witness at modulus 6 against \(6b(P)=12\)),
+so an exact below-side one grade down must be re-derived from scratch —
+while whether an orbit-only simulation can enter a single completion,
+Fence 1's named gap, remains open. Its other next pushes: nonseparable,
+phase-varying, or microcoded encodings; \(\mathrm{GCF}(3)\) reachability;
+and an actual universal construction below modulus 396 — which, by the
+exact floor, this route reaches exactly when a compatible universal
+two-counter machine with at most 65 bisimulation classes exists.
 
 **Why this door hangs on L19.** L19 fixes the instance fence on the tag side:
 the immortal configurations, and the corollary that a global termination

@@ -128,3 +128,63 @@ updated: 2026-07-29T13:41:03Z
   (RESOLVE's 06_filing_manifest.md) is the efficient shape — keep it.
 - Steward docket #1 calibration point stands ($75.82/$150, 4 rows);
   pool #2's 3-row docket priced $150.
+
+## Iteration 6 (2.6) observed
+
+- RESOLVE recorded its own seat spend ≈ $17 (inside the $15–30 line).
+- The node-ledger drop across the detached chain window (PLAN end
+  $3,440 → REVIEW start $3,021 ≈ $419) is DOMINATED by concurrent
+  child burn (five children active: the steward finished its $90
+  docket, corner + uck ran to completion, wms ran a full iteration,
+  scout ran 26.2–26.3) — own-chain seat costs are not separable from
+  this ledger; treat the plan's $58–105 detached-chain band as
+  unfalsified and keep reading child spend out of the node ledger
+  before grading own-thread lines.
+- REVIEW 2.6 ≈ $31 at the fold (top of the $20–35 band): a mint +
+  two new evidence homes (re-run fresh, ~6 min compute) + three-map
+  reconciliation + door amendments — the heaviest filing pass yet;
+  the band held.
+- Pattern (third occurrence): the detached chain OVERDELIVERS on
+  design-shaped poses — CONVERGE produced N1–N7 (two rigorous price
+  DPs, a no-finite-horizon theorem, a bar-repair finding) beyond the
+  posed verification, and RESOLVE added the mint package + two exact
+  corrections (D1/D2). Keep pricing CONVERGE/RESOLVE with new-work
+  headroom on instrument poses; the overrun is depth, not padding.
+
+## Seeding lesson (2.6 MANAGE, captain 4ECB5AA3)
+
+- Pool #3's spawn missed ONE seeding-tail surface: `scripts/test.sh`
+  was left as the package stub (steps/NODE.md/codex wiring all
+  verified clean). Operator-repaired 47s into the run (pool #2's
+  proven battery copied in; nothing voided — no product predated it).
+  BINDING for every future commission: populate scripts/ (the gate
+  battery) BEFORE `node start`, and add scripts/ to the spawn-check
+  list alongside steps, NODE.md, and .codex — the check list that
+  caught everything else must include the battery.
+
+## Iteration 7 (2.7) observed
+
+- ATTACK **$10.23** (codex, 46 min) — under the plan's $15 novelty
+  alarm; the alarm FIRED correctly and the mandatory rename test was
+  decisive: the mechanism IS L573's conductor test re-coordinatized
+  (the attack said so itself). Rule confirmed a third time: sub-band
+  ATTACK on a "new instrument" pose = transported mechanism.
+- CONVERGE ran VERY heavy and overdelivered its biggest surplus yet
+  (six staged drafts incl. the corrected obstruction, the s_1 cap,
+  the 340M-integer sweep, the adverse-selection repricing, plus an
+  in-pass self-correction withdrawing its own lens over-claim);
+  RESOLVE heavy (independent C re-implementation of the whole sweep,
+  250M-sample resample, docket staging). Fourth-plus confirmation:
+  price the detached chain's new-work headroom as the NORM on
+  design/obstruction poses.
+- REVIEW ~$55–65 (vs the $30–50 band): the heaviest filing pass yet —
+  pool #2 adjudication + 2-claim statement repairs + report/harness
+  relocation with 11 harness re-runs + a 10-item manifest + 2 new
+  evidence homes + door/census/map edits. Per the attack charge the
+  overrun is depth (verify verdicts + a six-draft wave landing in one
+  lap); price REVIEW at $40–65 whenever BOTH a verify docket's
+  verdicts and a multi-draft CONVERGE wave land together.
+- Divergence to carry: the plan priced "ATTACK $25–45"; actual $10.23.
+  Design poses that transport an existing mechanism price like repair
+  poses — the pre-derivation mechanism-name pass should gate the
+  pricing band choice at PLAN, not just the novelty test at CONVERGE.

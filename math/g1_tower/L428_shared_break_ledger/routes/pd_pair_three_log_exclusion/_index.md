@@ -72,12 +72,14 @@ the crossing past δ ≈ C_M where the slope has fallen under
 positive-clearance pd anchor past the value-floor index with
 δ_n ≥ δ*(M) has both m_n ≤ M and m_{n+1} ≤ M. (For u_n = 1 the import is
 not consumed: L328's measure gives ε_n > 1/(360·(O^w_n)^{13.3}) — tier
-read live.) (5) THE H1 COROLLARY (TENDING consumed at L577(E) exactly):
-under H1, eventually always along pd anchors,
-max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ with explicit
-φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — equivalently, for every M the low-bank
-pd anchors eventually have no two consecutive members; the sub-stream
-{n : m_n > M} has gaps ≤ 2. (6) SCOPE, LOUD: pair-max at density 1/2,
+read live.) (5) THE H1 COROLLARY (TENDING consumed at L577(E) exactly; QUALITATIVE
+form only — the explicit-rate display once shown here carried an
+undefined constant and an unproved inversion of δ*(M) and is WITHDRAWN;
+deriving an explicit rate by inverting δ*(M) is owed work on L595's
+roadmap): under H1, eventually always along pd anchors,
+max(log2 m_n, log2 m_{n+1}) → ∞ — equivalently, for every M the
+low-bank pd anchors eventually have no two consecutive members; the
+sub-stream {n : m_n > M} has gaps ≤ 2. (6) SCOPE, LOUD: pair-max at density 1/2,
 never per-anchor; bank LEVEL, never increments; no bar clause of
 break_ledger_rate cleared; the pairwise engine survives deleting H1
 (shared/L528-side credit, like every fragment); the corollary breaks at

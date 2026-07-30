@@ -13,7 +13,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T04:35:41Z
+updated: 2026-07-30T06:50:56Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads
@@ -38,8 +38,9 @@ modulus admits a step-exact separable two-counter simulation
 (single-completion fence, with its exact arithmetic criterion);
 the modulus axis has no decidable floor above m = 1, so the band
 from the instance to Kascak's 396 is open on both sides; and
-state sharing never beats bisimulation reduction, decrement-routed
-chains excepted. Tier 0.
+state sharing is exactly bisimulation reduction -- the DEC case
+closed, the least modulus exactly 6 b(P), and the closure
+grade-sharp (false at orbit-only correctness). Tier 0.
 
 ***
 

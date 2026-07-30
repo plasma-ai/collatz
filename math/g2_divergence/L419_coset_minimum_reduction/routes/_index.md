@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T02:42:46Z
+updated: 2026-07-30T10:01:27Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes
@@ -27,13 +27,16 @@ coset minimum. The A,K <= 8 survival is small-sample (few minima
 clear D/(8I) there at all). Brick: the probe's exact witnesses.
 Reopening condition on the card.
 
-[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|transport_window_induction/]]: Open route: the transport-recursion induction in its
-general form -- the strengthened (beta-general, canonical-range)
-descent lemma moves offset-windowed coset minima between
-consecutive rungs with exact drift and asymmetric loss; the
-scalar (beta-erased) forms are dead by exact bricks; sign, beta,
-and phase transport in closed form; the residual price maps onto
-DL-POSITION + DL-ANCHOR plus one anchor-side bit.
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|transport_window_induction/]]: Open route: the strengthened (beta-general, canonical-range)
+transport lemma moves offset-windowed coset data between
+consecutive rungs with exact drift and asymmetric loss -- a
+strictly one-step mechanism (anti-telescope: the guarded
+same-offset recursion has depth one) whose floor has ceiling
+D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
+forms are dead by exact bricks; sign, beta, and phase transport
+in closed form; the consumer attachment owes five separate
+clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
+POSITION/COHERENCE).
 Tier-0 lead material; nothing here is a claim of record.
 
 ***
