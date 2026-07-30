@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-29T22:23:12Z
+updated: 2026-07-30T00:33:35Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -36,6 +36,15 @@ discharging L242/L304) with the break-crossing engine (L351's
 mu-recursion and master identity, a defect flow with no break
 condition, supplying the transport L379 records the tight-hop
 recursion lacks).
+
+[[g1_tower/L428_shared_break_ledger/leads/least_representative_floors/_index|least_representative_floors/]]: Finite-window freeness and the least-residue floors: no
+finite-modulus k-hop anchor window is obstructed at any k (the
+complete obstruction list is three k = 1 laws), so any demand-rate
+instrument must consume magnitude (integrality) or the pd future;
+per hop the mantissas are bounded below by least coset
+representatives (R2/R3), with m' = R3 whenever m' < 3^d. The
+demand rate law is a growth law for least representatives — the
+windowed coset-minimum bound L568 names as missing. Serves g1.
 
 [[g1_tower/L428_shared_break_ledger/leads/one_injection_two_dresses/_index|one_injection_two_dresses/]]: Two exact window-bank identities, verified on 3,004,416 windows
 each: odd bank P = (x_k/x_e)·2^(k−e)/3^O, even bank
