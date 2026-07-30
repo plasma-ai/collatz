@@ -1,0 +1,70 @@
+COMMAND: git branch --show-current
+main.collatz.g1.verify_mint_wave_a
+COMMAND: git status --short
+ M .fractal/main.collatz.g1.verify_mint_wave_a/harness/README.md
+ M .fractal/main.collatz.g1.verify_mint_wave_a/memory/report.md
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/l597_flat_family.py
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/l598_author_cap_probe.py
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/l598_author_coverage_probe.py
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/l598_bank_trio.py
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_green.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_red_cofactor_plus_two.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_red_deny_coset_force.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_red_drop_carry.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_red_skip_parity.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_disjoint_red_wrong_residue.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_evidence_rerun_aggregate.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_evidence_rerun_independent.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L597_evidence_rerun_saturated.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_L597_independence_filing.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_L597_live_ledger_filing.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_L597_live_ledger_filing_summary.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_L597_pin_extraction.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_author_cap_probe_default_green.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_author_cap_probe_red.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_author_cap_probe_step100.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_author_coverage_probe_red.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_disjoint_green.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_disjoint_red_drop_carry.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_disjoint_red_drop_frozen_constant.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_disjoint_red_weaken_ceiling.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_disjoint_red_wrong_e4.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_evidence_rerun_aggregate.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_evidence_rerun_exclusion.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_evidence_rerun_nbtq.txt
+?? .fractal/main.collatz.g1.verify_mint_wave_a/plans/2026-07-30T05:13:51.827Z-36.3-l598_l597_adjudication_and_docket_close.md
+COMMAND: test -e .git/MERGE_HEAD (resolved through git rev-parse --git-path)
+MERGE_HEAD_ABSENT /Users/aturner/plasma/collatz/.git/worktrees/main.collatz.g1.verify_mint_wave_a/MERGE_HEAD
+COMMAND: git log --oneline --merges main.collatz.g1..HEAD
+COMMAND: git rev-parse HEAD
+78a2b8a124a19f2c156932f7b89771905723da6d
+COMMAND: git rev-parse main.collatz.g1
+50899090312dc8f9b7c58a5a8370ece59bca76c8
+COMMAND: git merge-base HEAD main.collatz.g1
+70354aa19b6aa4987e52373e1a79f5f6dce4df49
+COMMAND: git cat-file -t 70354aa19b6aa4987e52373e1a79f5f6dce4df49
+commit
+COMMAND: fractal radio subs --json
+[]
+COMMAND: fractal radio messages --json (metadata list only; no body opened)
+[
+  {
+    "message_id": 496,
+    "node": "main.collatz.g1.verify_mint_wave_a",
+    "message_uuid": "89CBF5E6",
+    "parent_message_id": null,
+    "parent_message_uuid": null,
+    "channel": "inbox",
+    "sender": "main.collatz.g1",
+    "session": "be0639ce-b437-44ce-a707-6f2d12f35d1e",
+    "priority": 6,
+    "subject": "Commissioning: docket #2A (L591,L592,L593,L598,L597) @ pin 70354aa1",
+    "metadata": "",
+    "created_at": "2026-07-30T03:19:09.052Z",
+    "replies": 0,
+    "pos_reacts": 0,
+    "neg_reacts": 0
+  }
+]
+COMMAND: sha256sum harness/logs/L598_L597_pin_extraction.txt
+4c569d3a2584e87020036cfae3c6b71944edfab955e8a39f49642d078180904b  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/harness/logs/L598_L597_pin_extraction.txt

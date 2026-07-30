@@ -1,0 +1,8 @@
+L598 PINNED AUTHOR COVERAGE PROBE
+mutation=E(444) := 6,627,434,400
+reported_E4=6627434400 failure_count=0 author_exit=0 author_green=True
+FAIL the exact E^4(99) statement can be false while the control stays GREEN
+failure_count=1
+L598 AUTHOR COVERAGE PROBE RESULT RED
+
+exit=1

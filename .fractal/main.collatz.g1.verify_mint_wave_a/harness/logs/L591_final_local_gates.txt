@@ -1,0 +1,151 @@
+=== source manifest recheck ===
+arxiv_1707.07229v1.pdf: OK
+bugeaud_laurent_1996_padic_distance_powers.pdf: OK
+de_weger_1989_cwi_tract_65.pdf: OK
+source_manifest_exit: 0
+=== author evidence from frozen archive ===
+PASS  BL_dependent_face_LTE
+PASS  BL_p2_rational_coefficient_48
+PASS  C1_constant_absorbs_literal_integer_parameters
+PASS  C1_degenerate_parity_exclusion
+PASS  C_A_equals_24_K3
+PASS  fixed_type_interface_algebra
+PASS  ln2_gt_2_over_3
+PASS  ln3_gt_1
+PASS  ln3_lt_11_over_10
+PASS  matveev_D0_to_ln_eB_factor_21_over_10
+PASS  matveev_K2_exact_square
+PASS  matveev_K3_exact_square
+PASS  near_convergents_three_log_u3_bound
+PASS  near_convergents_two_log_bound
+PASS  negative_control_fake_arch_floor_fires
+PASS  negative_control_fake_v2_cap_fires
+PASS  source_manifest_matches
+PASS  source_sha256_pins
+PASS  two_log_UFD_exclusion
+PASS  yu_constant_C1_2_2
+PASS  yu_constant_C1_2_3
+PASS  yu_full_table_shape
+PASS  yu_p2_specialization_factor_n2
+PASS  yu_p2_specialization_factor_n3
+near-convergents: 12/19, 53/84
+v2 maximum on battery: 12 at (b,m)=(18,249)
+wrote /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/L591_author_frozen_results.final.json
+author_evidence_exit: 0
+=== Python syntax ===
+py_compile_exit: 0
+=== independent legs ===
+PASS  margin_positive
+PASS  margin_about_0.0014
+PASS  ln2_between_2_over_3_and_1
+PASS  ln3_between_1_and_11_over_10
+PASS  D0_B1_endpoint
+PASS  D0_B2_endpoint
+PASS  K2_source_recomposition
+PASS  K3_source_recomposition
+PASS  CA_absorption
+PASS  B3_is_only_the_n_le_7_branch
+PASS  BL_p2_coefficient
+PASS  boundary_height_N50_k1
+PASS  boundary_height_N50_k3
+PASS  boundary_height_N50_k5
+PASS  boundary_height_N100_k1
+PASS  boundary_height_N100_k3
+PASS  boundary_height_N100_k5
+PASS  boundary_height_N500_k1
+PASS  boundary_height_N500_k3
+PASS  boundary_height_N500_k5
+ln2_interval=6864597183463434168892683891/9903520314283042199192993792/27458388733853736675570735565/39614081257132168796771975168
+ln3_interval=21760258236691219941916304213/19807040628566084398385987584/43520516473382439883832608427/39614081257132168796771975168
+margin_decimal_interval=[0.001387711331890,0.001387711331890]
+all_pass=True
+source_constants_green_exit: 0
+PASS  margin_positive
+PASS  margin_about_0.0014
+PASS  ln2_between_2_over_3_and_1
+PASS  ln3_between_1_and_11_over_10
+PASS  D0_B1_endpoint
+PASS  D0_B2_endpoint
+PASS  K2_source_recomposition
+PASS  K3_source_recomposition
+PASS  CA_absorption
+PASS  B3_is_only_the_n_le_7_branch
+PASS  BL_p2_coefficient
+FAIL  boundary_height_N50_k1
+FAIL  boundary_height_N50_k3
+FAIL  boundary_height_N50_k5
+FAIL  boundary_height_N100_k1
+FAIL  boundary_height_N100_k3
+FAIL  boundary_height_N100_k5
+FAIL  boundary_height_N500_k1
+FAIL  boundary_height_N500_k3
+FAIL  boundary_height_N500_k5
+ln2_interval=6864597183463434168892683891/9903520314283042199192993792/27458388733853736675570735565/39614081257132168796771975168
+ln3_interval=21760258236691219941916304213/19807040628566084398385987584/43520516473382439883832608427/39614081257132168796771975168
+margin_decimal_interval=[0.001387711331890,0.001387711331890]
+first_failing_boundary=N=50, k=1, m=1125899906842623
+all_pass=False
+source_constants_red_height_exit: 1
+PASS  margin_positive
+PASS  margin_about_0.0014
+PASS  ln2_between_2_over_3_and_1
+PASS  ln3_between_1_and_11_over_10
+PASS  D0_B1_endpoint
+PASS  D0_B2_endpoint
+PASS  K2_source_recomposition
+PASS  K3_source_recomposition
+PASS  CA_absorption
+FAIL  B3_is_only_the_n_le_7_branch
+PASS  BL_p2_coefficient
+PASS  boundary_height_N50_k1
+PASS  boundary_height_N50_k3
+PASS  boundary_height_N50_k5
+PASS  boundary_height_N100_k1
+PASS  boundary_height_N100_k3
+PASS  boundary_height_N100_k5
+PASS  boundary_height_N500_k1
+PASS  boundary_height_N500_k3
+PASS  boundary_height_N500_k5
+ln2_interval=6864597183463434168892683891/9903520314283042199192993792/27458388733853736675570735565/39614081257132168796771975168
+ln3_interval=21760258236691219941916304213/19807040628566084398385987584/43520516473382439883832608427/39614081257132168796771975168
+margin_decimal_interval=[0.001387711331890,0.001387711331890]
+all_pass=False
+source_constants_red_yu_exit: 1
+PASS  N=50 k=1 O=1 v2=2 rhs_floor=3200
+PASS  N=50 k=3 O=2 v2=2 rhs_floor=3200
+PASS  N=50 k=5 O=3654389 v2=27 rhs_floor=3200
+PASS  N=100 k=1 O=1 v2=2 rhs_floor=3200
+PASS  N=100 k=3 O=2 v2=2 rhs_floor=3200
+PASS  N=100 k=5 O=3654389 v2=27 rhs_floor=3200
+PASS  N=500 k=1 O=1 v2=2 rhs_floor=3200
+PASS  N=500 k=3 O=2 v2=2 rhs_floor=3200
+PASS  N=500 k=5 O=3654389 v2=27 rhs_floor=3200
+all_pass=True
+interface_stress_green_exit: 0
+PASS  N=50 k=1 O=1 v2=2 rhs_floor=10
+PASS  N=50 k=3 O=2 v2=2 rhs_floor=10
+FAIL  N=50 k=5 O=3654389 v2=27 rhs_floor=10
+PASS  N=100 k=1 O=1 v2=2 rhs_floor=10
+PASS  N=100 k=3 O=2 v2=2 rhs_floor=10
+FAIL  N=100 k=5 O=3654389 v2=27 rhs_floor=10
+PASS  N=500 k=1 O=1 v2=2 rhs_floor=10
+PASS  N=500 k=3 O=2 v2=2 rhs_floor=10
+FAIL  N=500 k=5 O=3654389 v2=27 rhs_floor=10
+first_failing_input=N=50, k=5, m=1125899906842619, O=3654389, v2=27
+all_pass=False
+interface_stress_red_exit: 1
+=== report contract precheck ===
+report headings: PASS
+canonical checklist labels: 16/16 PASS
+verdict spelling and no-tier rule: PASS
+pending headings: PASS
+durable artifacts: PASS
+report_precheck_exit: 0
+=== memory wiki ===
+Nothing to update.
+memory_wiki_update_check_exit: 0
+_index.md: Needs desc
+_index.md: Empty content
+No issues found (2 notes).
+memory_wiki_lint_exit: 0
+LOCAL GATES: PASS
