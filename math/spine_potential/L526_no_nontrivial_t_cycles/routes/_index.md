@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T22:57:21Z
+updated: 2026-07-30T02:24:28Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -25,12 +25,15 @@ closure itself is owned elsewhere and open-in-repair; this route
 carries the architecture, never the closure. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/_index|area3_staircase_package/]]: Open route: the area-3 stratum's partition dossier plan -- the
-magnitude-3-times-unit partition closes by the area-1 argument with
-constants bumped by log3 7, the unit-plus-magnitude-2 partition carries
-the letter-valid content with two new one-line branches, and the
-three-units partition's residual is an explicit three-scale straddle
-box; with the staircase-span law and the semiconvergent extension as
-the stratum's sharpenings. Lead language throughout.
+single-seam magnitude-3 partition is RETIRED as a cycle obligation
+(letter-invalid whole, L587's row; its formal-shell dossier stays
+available but buys no cycle ground), the unit-plus-magnitude-2
+partition carries the letter-valid content (exact two-family
+classification now on the area_r_usable_depth_collapse door), and
+the three-units partition reduces exactly on that door
+(U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
+the semiconvergent extension as the stratum's sharpenings. Lead
+language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/_index|corner_integrality_path/]]:
 Open end-to-end map: the corner-window path to the G0 kill --

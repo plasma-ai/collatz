@@ -111,7 +111,18 @@ toward a global moving-target gcd bound.
    silently extending a sign-uniform shell claim through area 4, and
    the twin-area convention (fixed 4 vs minimized 3) must be pinned
    first. Closing it tests whether the normalization instrument
-   scales beyond one stratum.
+   scales beyond one stratum. The exact three-component statement
+   now exists, with the r = 3 reduction
+   U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j) and the mixed
+   stratum's exact obligation (the two (M+)/(M-) families of Lemma
+   M21), all on the
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+   door — the r = 3 executor; this gap's owner is unchanged. The
+   magnitude-3 partition being cycle-vacuous (L587's row) narrows
+   this gap's "what must exist" to the two live strata: the
+   three-unit component (the door's UC_mS obligation at
+   Cond_3-failing levels) and the mixed component (the door's bar
+   item 6).
 7. **Gap — convert bounded-defect ascent into a global word
    decomposition (owner:
    [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|the

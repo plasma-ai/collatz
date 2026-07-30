@@ -1,0 +1,125 @@
+---
+name: g1_tower/L594_exit_regime_r1_r2
+desc: |
+  L594 (R-1/R-2, the near-critical exit regime — one card, two
+  parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
+  across a gap-1 hop are coprime, so every cofactor-conditioned local
+  law is satisfied vacuously on the near-critical regime and repairs
+  nothing there; R-2, divergent-side self-termination — the
+  near-critical gap-1 non-increasing-bank regime cannot persist as a
+  tail on a divergent orbit (L579(iv)), so a divergent orbit leaves
+  it infinitely often. Exit density is not claimed. Map: T.
+tags: []
+sources: []
+id: L594
+statement: |
+  R-1/R-2 — THE NEAR-CRITICAL EXIT REGIME (one card, two parts). Setting:
+  L577's anchor vocabulary; THEOREM U (L379, tier 1, fenced):
+  m′·2^{d′+g} = 3^d·m + (2^g − 1), g = v₂(3^d·m − 1) ≥ 1. The
+  near-critical regime of the rank-1 door: g = 1 ∧ m′ ≤ m.
+  (R-1) COFACTOR VACUITY AT g = 1 (proved statement). At every anchor hop
+  with g = 1 the Mersenne carry is 2^1 − 1 = 1, so the cofactor law
+  gcd(m, m′) | 2^g − 1 forces gcd(m, m′) = 1: CONSECUTIVE MANTISSAS ACROSS
+  A GAP-1 HOP ARE COPRIME. Consequently every consequence of the cofactor
+  law is satisfied VACUOUSLY on gap-1 hops, and no cofactor-conditioned
+  local law can price the near-critical regime: adjoining
+  gcd(m, m′) | 2^g − 1 as a per-window or per-stretch hypothesis repairs
+  nothing there (the door's refuting witness families have g = 1 on every
+  window and satisfy it verbatim). Census fact beside the statement
+  (computational evidence, exact integers): the cofactor identity holds
+  with zero violations on 1,888,645 anchor hops; 16,632 hops of the
+  152,980-hop wild sub-corpus have gcd(m, m′) > 1 and EVERY one has
+  g ≥ 2; mutation control gcd | 2^g + 1 fires 16,632 times.
+  (R-2) DIVERGENT-SIDE SELF-TERMINATION (proved statement; composition of
+  surviving fragments). Along the door's refuting witness families (the
+  per-window family and the iterated near-critical staircase) the bank
+  strictly decreases (m_{i+1} < m_i, exact bracket m_1 < m_0 < 4·m_1 per
+  hop), so an infinite tail of such hops on any orbit would have g_n ≤ 1
+  and m_n ≤ m_N — a bounded-(g, m) anchor tail, which L579(iv) excludes
+  on every divergent orbit. THE CONFIGURATION THAT KILLS EVERY
+  UNCONDITIONAL COST LAW CANNOT PERSIST ON THE DIVERGENT SIDE: A
+  DIVERGENT ORBIT LEAVES THE NEAR-CRITICAL GAP-1 NON-INCREASING-BANK
+  REGIME INFINITELY OFTEN. (Exit DENSITY is not claimed: L579(iv) yields
+  exits infinitely often; arbitrarily long finite near-critical stretches
+  remain possible on divergent orbits.) [map: T]
+status: proved
+tier: 0
+depends_on: [L379, L577, L579, L428]
+created: 2026-07-30T02:55:00Z
+updated: 2026-07-30T02:55:00Z
+---
+
+# g1_tower/L594_exit_regime_r1_r2
+
+[[g1_tower/_index|..]]
+
+[[g1_tower/L594_exit_regime_r1_r2/_proof|_proof]]: Proof of L594: R-1 by one substitution (g = 1 into the carry) on
+the cofactor law's one-line derivation from THEOREM U; R-2 by the
+witness bracket m′ < m from the near-critical landing
+2^{d′−1} < 3^d ≤ 2^{d′}, the eventual constancy of a non-increasing
+positive-integer tail, and L579(iv).
+
+[[g1_tower/L594_exit_regime_r1_r2/evidence/_index|evidence/]]: The witness family and the exit census, carried from the rank-1
+door: bar_currency_witness.py (the near-critical family's exact
+bracket and pd flags) and exit_price_probe.py (THEOREM U and the
+cofactor identity on every census anchor hop, the regime/exit
+classification, schedules, mutations), with the entry point pinning
+R-1's full-corpus census counts.
+
+***
+
+**Area frame.** [[g1_tower/_index|The g1_tower chapter frames the exit-price
+program whose near-critical regime this claim closes as a tail]].
+
+## Significance
+
+The two structural facts of the rank-1 door's near-critical regime
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]],
+whose repaired clause 1 and refuting-mechanism blocks this card records as
+claims): R-1 says the regime is invisible to the cofactor lane — the
+cofactor law ([[g1_tower/L428_shared_break_ledger/_index|L428]]'s
+`cofactor_divides_carry` lead, cited as machinery) is satisfied vacuously
+at `g = 1`, so no cofactor-conditioned LOCAL law can price the regime, and
+the cofactor lane's live use is cross-hop arithmetic only; R-2 says the
+regime self-terminates on the divergent side — the configuration that
+kills every unconditional cost law cannot persist as a tail
+([[g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv)), so the
+door's sharpened question is the EXIT price, not the regime's interior.
+Exit density is not claimed and remains the open supply side.
+
+## How to verify
+
+[_proof.md](_proof.md) is short: R-1 is one substitution plus the cofactor
+law's one-line derivation from THEOREM U
+([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced);
+R-2 is the witness bracket, a non-increasing positive-integer tail, and
+L579(iv). `evidence/main.py` runs the two probes carried from the door —
+`bar_currency_witness.py` (the witness family's exact bracket and pd
+flags, exact-integer certificates printed per row) and
+`exit_price_probe.py` at its default census bounds — and requires R-1's
+full-corpus census counts to reproduce exactly (1,888,645 anchor hops,
+zero violations, the exit classification, a firing wrong-divisor
+mutation). The 152,980-hop wild sub-corpus stratification is a recorded
+census fact of the 3.4 exit census; its corpus generation is not part of
+the committed probes.
+
+## Current standing
+
+Proved, tier 0 — author-recorded; authored on this front's 3.3 chain and
+verified same-chain (non-author within the front), so the tier stays 0;
+steward B's outside pass is the commissioned audit. Row citations read
+live tiers: L379 tier 1 (fenced to hop identities), L577 and L579 tier 0,
+L428 open (machinery citation).
+
+## Roadmap
+
+- [x] Statement (both parts, with the census fact's rung named inside),
+  proof, and runnable evidence with pinned census counts filed; the
+  rank-1 door's clause-1 repair and refuting-mechanism blocks point here.
+- [ ] Steward B's outside verification pass (commissioned on this mint).
+
+**Next:**
+
+1. Steward B's outside pass.
+2. Consumers: the door's exit-price pose (what does the exit hop pay, in
+   which currency) composes against this card's regime facts.

@@ -1,0 +1,396 @@
+---
+name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
+desc: |
+  Open door (bar fixed before pricing): extend the convergent-cell
+  shell mechanism to r distinct signed unit seams through the r-free
+  staircase cover (Cond_r) plus, at Cond_r-failing levels, a usable
+  depth collapse UC_mS -- the depth-m determinant identity is exact
+  and its gcd clause is EXACTLY cross-conductor coprimality (no new
+  information), so the whole open content is Archimedean: a proved
+  size bound on the normalized collapse. First rung r = 3. The
+  depth-free frame (m >= 2, one-step lattice trades) certifies every
+  configuration sampled at the whole close-or-kill horizon
+  j in {8,10,11,12,13}; the exact base tables close j = 3,4,5,6 in
+  both census conventions. The mixed 2+1 partition is a separate
+  named rung (two explicit one-parameter families); the magnitude-3
+  partition is cycle-vacuous. Promoted from
+  L576's area_r_staircase_cover lead; its research record is kept
+  whole below.
+tags: []
+sources: []
+statement: |
+  Extend the area-1 shell theorem to the three-distinct-unit-seam
+  component of the metric area-3 shell at convergent levels, by the
+  reduction U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j): the r-free
+  staircase cover at Cond_3 levels, the usable depth collapse at
+  Cond_3-failing levels above the exact base, the definition-first
+  base tables at j = 3,4,5,6. UC_mS(j,R) demands, per configuration
+  not otherwise closed: a depth m >= 2 with r = j - m,
+  gcd(D_r, D_j) = 1, every coefficient of the inverse-free collapsed
+  integer (the continuant K_{r,j} included) under a proved
+  Archimedean bound after normalization, and 0 < |C'| < |D_j| with
+  nonzero certified by an explicit valuation witness. Identity plus
+  coprimality is NOT a substitute: gcd(K_{r,j}, D_j) = gcd(D_r, D_j)
+  exactly, and no current result bounds the normalized collapse.
+status: open
+created: 2026-07-29T21:45:00Z
+updated: 2026-07-30T02:24:28Z
+---
+
+# g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse
+
+[[g0_cycles/L372_area1_shell/doors/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/_index|evidence/]]: Exact-integer checks for the area-r usable-depth-collapse door.
+main.py runs the balanced-word fact, Cond_r at r = 2..5, the
+exhaustive r = 3 cover at j = 7, the r = 3
+certificate/witness/collapse/unit-chain checks at j = 7 and 9, and
+the exhaustive r = 3 hit search at j = 4,5,6. r3_direct_j7.py is
+the definition-first exhaustive rho-divisibility scan of all
+37,458,880 three-defect configurations at j = 7 (no cover, no
+certificate). r4_wall_test.py is the falsification attempt at
+r = 4,5. depth_free/ is the depth-free frame's certificate search:
+the exact base table at j <= 6 and the deterministic horizon
+samples at j = 8 and j = 10..13.
+
+***
+
+**Status: open — bar fixed below BEFORE any cell pricing (the door
+law's order). Program priced: one close-or-kill probe cell
+(`wms_depth_collapse`) on bar item 3.**
+
+**Frontier (kept current per the door law).** Ground held: the exact
+depth-m determinant identity and its gcd law
+([[g0_cycles/L618_depth_m_collapse_identity/_index|L618]], candidate
+proof, tier 0, audit open — verified by three independent
+implementations plus a rational-elimination check), the
+definition-first base tables at j = 3,4,5,6 (zero letter-valid hits
+in BOTH census conventions), the r = 3 staircase cover at Cond_3
+levels (candidate), and the depth-free frame's sampled-clean horizon
+(below). Standing obstruction: NO proved Archimedean bound on the
+normalized collapse — UC_mS clauses 2–3 are open at every
+Cond_3-failing level above the base; the door passes or dies there.
+Where the next push enters: the exact finite frame rule at j = 8
+(bar item 3, amended prior — hunt the rule, not the falsifier).
+
+## Program
+
+Extend the convergent-cell shell mechanism from the two-distinct-unit
+case to r distinct signed unit seams. At a level satisfying
+
+    Cond_r(j):  3^{q_j - r q_{j-1}} >= 49^{r+1} q_{j+1}^{r+1}
+
+the T_r/X_{r,k}/H_{r,a}/H_{r,b} staircase frames fire (branch
+completeness at r = 3 is an exact-integer proof, below). At a failing
+level, replace the base contribution by the deeper exact determinant
+
+    rho_j D_{j-m} - rho_{j-m} D_j
+      = (-1)^{j-m+1} 2^{p_{j-m+1}+p_{j-m}-2} K_{j-m,j},
+
+K the (2,3)-deformed continuant on L337(N1)'s shared recurrence
+(K_{r,r} = 0, K_{r,r+1} = 1, K_{r,n} = A_n K_{r,n-1} + B_n K_{r,n-2});
+the identity package is
+[[g0_cycles/L618_depth_m_collapse_identity/_index|L618]].
+The determinant alone is not the program: the depth is usable only
+when the cofactor K_{j-m,j} and every defect term remain under a
+proved Archimedean bound and a valuation witness after normalization
+— the package UC_mS(j,r) in the door statement. The first rung is
+r = 3. The metric area-3 shell's other two partitions are named
+separately and never silently absorbed: the mixed 2+1 component is
+exactly the two families
+
+    D_j !| rho_j + 13 * 2^{E_s} 3^{q_j-s-2}     (M+)
+    D_j !| rho_j - 2^{E_s-1} 3^{q_j-s}          (M-)
+
+at cyclic 22 sites (Lemma M21's exact classification: only two
+cyclically adjacent seams, only these two sign patterns), and the
+single-seam magnitude-3 component is letter-invalid whole, hence
+cycle-vacuous (the letters of s_j are 1 and 2).
+
+## The bar (fixed; stated before any pricing)
+
+The first rung passes only when all of the following hold
+mechanically.
+
+1. **Exact statement and anchor.** The depth-m determinant is derived
+   from the shared recurrence with all quantifiers and signs explicit.
+   At m = 2 its predicate matches W2S exactly (K_{j-2,j} = A_j), not
+   merely after renaming. At m = 3,
+   K_{j-3,j} = 3^{q_{j-2}+q_{j-3}} H_j H_{j-1} + 2^{a_j p_{j-1}},
+   odd and prime to 3. (Met at candidate: the L618 dossier; kept in
+   the bar so any re-derivation is held to it.)
+2. **Definition-first base, both census conventions stated.** The
+   cycle-relevant statement is letter-valid. Exact direct tables close
+   j = 3,4,5,6: cyclic censuses 80 / 1,760 / 85,280 / 187,408
+   configurations, ZERO letter-valid hits at every level (the
+   interior-only censuses 32 / 1,320 / 79,040 / 176,800 agree). The
+   j = 3 formal-defect hits must remain visible under BOTH
+   conventions: interior-seam count 2 (quotients 23, 53), all-cyclic
+   count 7 (quotients 23, 20, 53, 65, 85, 16, 61); the two interior
+   hits are two of L576's four recorded j = 3 hits, relabeled across
+   the wrap cut (a wrap-seam move shifts the whole interior height
+   vector, so stratum labels are cut-dependent at the boundary). A
+   bar demanding formal exclusion at j = 3 is false; a census count
+   stated without its convention is a bar defect (this clause was
+   repaired from exactly that defect before filing).
+3. **Close-or-kill horizon j <= 13, depth-free, rule first.** For
+   every remaining Cond_3-failing convergent level
+   j in {8, 10, 11, 12, 13}, either:
+   - an exact, finite frame rule — depth free over m >= 2 with
+     gcd(D_{j-m}, D_j) = 1, base term kept whole as K_{j-m,j},
+     one-step lattice trades 2^{p_j} <-> 3^{q_j} admitted per term —
+     produces a normalization satisfying UC_mS(j,3), with
+     0 < |C'| < |D_j| checked by exact arithmetic and every endpoint
+     inequality proved; or
+   - one exact configuration at one of those levels is filed for
+     which every depth and normalization allowed by the stated rule
+     fails, identifying whether the first failure is gcd, coefficient
+     size, or valuation.
+   Prior, from the recorded evidence (never a substitute for the
+   rule): the depth-free frame certifies 797/797 sampled letter-valid
+   configurations at j = 8 (full rebuild self-check) and 120/120 at
+   each of j = 10,11,12,13 (cross-depth self-check) — the horizon
+   looks closable by rule; the only known residuals live at the BASE
+   levels j = 4,5,6 (249 / 4,686 / 324 of them at the k <= 1 trade
+   radius), where |D_j| is small and the exact tables already close
+   the cycle statement. A fixed-depth (m = 3 only) or trade-free
+   (k = 0) search inherits a pessimistic table and is not this bar:
+   at j = 4 the m = 3 slice certifies 0/283 while depth-free reaches
+   34/283, and at j = 8 switching trades off manufactures 70
+   pseudo-residuals in 600 that the trades close.
+4. **Uniform theorem skeleton.** A horizon pass is not promoted as a
+   uniform result. Hardening for a claim additionally requires a
+   symbolic selector whose hypotheses imply the same three UC_mS
+   clauses for every Cond_3-failing convergent level above the exact
+   base. A selector that assumes the desired coefficient bound is a
+   failed bar.
+5. **Cross-conductor honesty.** Gcd is tested only after a depth
+   survives the size rule, using gcd(K_{j-m,j}, D_j) = gcd(D_{j-m},
+   D_j) — the clause is conductor coprimality and carries no other
+   information. Universal gcd claims are forbidden: (j, m) = (11, 7)
+   has gcd 23, and L372(iii) Theorem CG (tier 1) already states it is
+   the unique nontrivial cross-level gcd through j = 16; the divisor
+   law is L337(N6): gcd(D_i, D_j) | gcd(2^d - 1, 3^d - 1) at
+   d = |p_i q_j - p_j q_i|. The independently computed coprimality
+   chart (87 pairs, j <= 20, m = 3..8: (11,7) the only resonance;
+   at j = 11 depths 3,4,5,6,8 all coprime) is recorded scout evidence
+   (tier 0) for the depth selector's feasibility. For honesty
+   everywhere: the level-restricted depth-3 clause of the ORIGINAL
+   W_mS pose was never falsified — gcd(K_{j-3,j}, D_j) = 1 at every
+   3 <= j <= 14 — the pose died on the missing size leg, not on gcd.
+6. **Separate mixed rung.** The coefficient-13 and negative shifted
+   families (M+)/(M-) receive their own exact size/valuation proof or
+   exact counterexample. L576's proved size table does NOT cover
+   them (the positive branch carries an extra log_3 13 and both
+   branches shift the seam exponents); its normalization lemma and
+   valuation witnesses tolerate the odd coefficient 13. Zero hits
+   through j = 13 (146,008 letter-valid configurations, exhaustive)
+   are evidence, not the proof.
+7. **Audit and fences.** The five kill tests (twin; m = 2
+   predicate-vs-predicate; c-scaling covariance; L5/L118/L167 fences
+   in the statement; census conventions declared) are RUN from
+   scratch on any pass claim; the twin remains admitted outside the
+   convergent scope; a non-author audit is required before any tier
+   motion.
+
+## Obituaries and fences
+
+- **Identity plus gcd(K, D_j) = 1 supplies no Archimedean bound on
+  K** — walling brick: prose judgment on the size ledger. Coprimality
+  licenses inversion mod D_j, which destroys coefficient height; the
+  inverse-free form keeps K inside the very inequality Lemma N must
+  prove. At j = 14, r = 11 the base term 2^{p_12+p_11-2} K_{11,14}
+  has ~16.91 M bits against |D_14|'s 16,785,897. Reopen condition:
+  any proved Archimedean bound on the normalized cofactor.
+- **The universal all-depth gcd clause is dead** — walling brick: a
+  theorem (L372(iii) Theorem CG, tier 1; exact instance
+  gcd(K_{4,11}, D_11) = 23 at m = 7). Any depth selector must dodge
+  cross-conductor common factors explicitly.
+- **Cut selection / wrap transport is dead as a source of size
+  margin** — walling brick: prose judgment on the exact transport
+  identity 2^{E_t} rho(sigma_t w) ≡ 3^t rho_j (mod D_j): clearing
+  2^{E_t} credits every defect monomial but charges 3^t on the base,
+  and E_t ~ t log_2 3, so the trade is size-neutral; where the
+  3-minimum switches sides the charge lands exactly where it hurts.
+  Finite confirmation: all 12 cuts x all depths at j = 4 certify the
+  same 160 configurations as the standard cut alone; no wrap-seam
+  configuration was certified at any cut. Reopen condition: a
+  normalization in which the base and defect 3-exponents can be
+  aligned independently of t.
+- The moving-quotient form C = tD_j supplies no bound on t.
+- The literal 2-adic mirror and the joint-3-adic one-frame shortcut
+  remain dead for the reasons filed on
+  [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier]].
+- Bajpai–Bennett cannot be invoked merely from an S-unit term count;
+  the moving quotient and coefficient height remain (the repaired
+  reason of record).
+- L5 is answered only when integrality and seam position are used
+  jointly; L118 only when closure is coupled to the conductor-size
+  window; L167 forbids presenting a size/valuation exclusion as a
+  descent certificate.
+- Scope is standard convergent cells. No semiconvergent claim, no
+  area-4 claim (L372's Theorem S sign wall), and the twin-area
+  convention (fixed-representative 4 vs rotation-minimized 3 for the
+  3n-1 twin at (7,11)) remains unpinned — pinning it is this door's
+  recorded open question, prerequisite to any r >= 4 formulation.
+- No r >= 4 theorem is asserted by the first rung. Cond_4 holds at
+  j = 7, 9, 14 and the cover formally applies there, but the fence
+  sits at exactly that radius until the convention is pinned.
+
+## Pose docket
+
+1. **The frame rule at j = 8 (cell A's charge).** Derive the exact
+   finite frame rule behind the depth-free certificates — depth
+   selection m >= 2, base-term normalization governed by
+   min(b_r, E_{S_1} - 1) (b_r = p_{r+1}+p_r-2), gap frames
+   implemented by the one-step trades — prove its endpoint
+   inequalities at j = 8, then extend across {10,11,12,13}. The
+   E_{S_1} count separates certified from residual at j = 4 and
+   fails at j = 5, 6 — it is the right coordinate for the base term
+   only, NOT a characterization (retraction of record); certification
+   at the horizon is governed by seam spread through the gap frames.
+   Start from the rule, not the falsifier: the recorded j = 4
+   bounded-box falsifier (|C'| >= 76,369 > 7,153 = |D_4| through
+   [-8,8]^4, always at shift (0,-1,0,0,0)) lives at a base level the
+   exact tables close, and characterizes the m = 3 slice, not the
+   method.
+2. **Cross-conductor depth selector.** Given a size-surviving set of
+   depths, select one avoiding gcd(D_{j-m}, D_j) > 1, or file the
+   first level where every survivor has a common factor. The scout's
+   coprimality chart (bar item 5) says the selection problem is easy
+   through j = 20; the lemma should be cheap and general (adaptive
+   depth: every Cond_r-failing level admits a bounded nearby depth
+   with conductor gcd 1).
+3. **Mixed 13-coefficient rung.** Derive a uniform normalization for
+   the two explicit adjacent-22 families, or exhibit a hit.
+4. **General r.** Only after the r = 3 bar passes: the
+   matching-continuant coefficient and the corresponding UC_mS
+   selector for arbitrary r — under the unpinned twin-area convention
+   this stays a formulation task, not a theorem task.
+
+## Research record (the promoted lead, kept whole)
+
+**Standing: candidate derivation awaiting adversarial audit;
+author-recorded, tier 0.** Imports: L372 (tier 1) for (S), (V), θ and
+the rotation transport; L337(N2) (tier 0; the closed form also appears
+as identity (4) inside L372's tier-1 proof dossier) for the adjacent
+Wronskian; L375(i) (tier 2) for gcd(rho, D) = 1; L576's Lemmas C1/N/AC
+for the collapse and normalization; nothing else. Not a proof of any
+shell theorem, of L526, or of the conjecture.
+
+### The three structural facts
+
+1. **The size side does not see r.** With r defects at seams s_1 < … < s_r the
+   collapsed integer has r+1 monomials — the Wronskian monomial plus one per
+   seam, forming a staircase (2-exponents V_m non-decreasing, 3-exponents
+   q−s_m strictly decreasing). Under Lemma N's shift u^{(k)} = (0, 1^k, 0^{r−k})
+   each frame's worst excess over its common base is one of
+   `1 + (4/15)ℓ`, `1 + (11/60)ℓ`, `1`, and every remaining excess is dominated
+   by the same (R) as at r = 2, because each bound consumes only
+   `V_m − V_{k+1} ≤ (s_m − s_{k+1})α + 3.2` and one θ — never the seam count.
+   So the binding requirement is still (K1) `40^15 · 2^4 < 49^15`: **raising r
+   needs no new Diophantine input.**
+
+2. **The witness side does not see r either.** Frames k ≥ 1 have exactly one
+   f-zero, so W3 fires unconditionally. Frame k = 0 uses W2 when the V-tie count
+   is odd and W4 when it is 2 — and V-ties are **at most 2-fold at every r**
+   (a 3-fold tie would need d₂ = +1 and d₂ = −1). The generalized W4 needs
+   `#{m ≥ 3 : V_m = V₁+1}` even, and that count is **always 0**: it would force
+   two consecutive letters equal to 1, which a balanced necklace cannot have
+   (the 1s have frequency (2q_j − p_j)/q_j → 2 − α = 0.4150 < 1/2).
+
+3. **All the r-dependence is one linear level condition.**
+
+       Cond_r(j)  [a_j >= 2] :  q_j - r q_{j-1} >= (r+1) log3 q_{j+1} + (r+1) log3 49
+
+   exact integer form `3^{q_j - r q_{j-1}} >= 49^{r+1} q_{j+1}^{r+1}`. Every
+   configuration fires a frame under Cond_r: if all inner gaps
+   g_k = s_{k+1} − s_k are below q′ + Q + C then the spread s_r − s_1 is below
+   (r−1)(q′+Q+C) ≤ q − q′ − Q − C, so the k = r frame fires; the V₁ ≥ p′−1
+   branch and the large-gap branches close the rest.
+
+### The r = 2 consistency check that makes this credible
+
+At r = 2, Cond_r reads `q − 2q′ ≥ 3Q + 3log₃49 = 3Q + 10.63`, which is exactly
+what L576's own `Cond2 = 3Q + 11` delivers, and the four frames are exactly
+T2 / X2 / H2a / H2b. The generalization reproduces the incumbent machinery at
+every point rather than replacing it.
+
+### Verified surface (exact integers, re-runnable)
+
+| check | result |
+|---|---|
+| no doubled 1 in any standard word, j = 2..13 (cyclically either) | holds; frequency 0.4150 |
+| Cond_r exactly, r = 2..5, j ≤ 14 | r=2: {7,8,9,10,11,14}; r=3: {7,9,14}; r=4: {7,9,14}; r=5: {9,14} |
+| r = 3 cover, exhaustive over interior seam triples at j = 7, both d₁ branches | 4,682,360 triples, **0 uncovered** |
+| r = 3 certificate + witness + collapse identity + unit chain, j = 7 and j = 9 | 208 configs each, all legs pass; witnesses W3 183/184, W2 21/20, W4 4 |
+| r = 3 direct exhaustive ρ-divisibility scan at j = 7 | 37,458,880 configurations, **0 hits** |
+| r = 3 exhaustive hit search at j = 4,5,6 (Cond₃ false) | 1,760 / 85,280 / 187,408 configs, 0 hits, 0 letter-valid hits |
+| falsification attempt at r = 4, 5 (j = 7, 9), sampled + structured | 1,763,888 configs, 0 hits |
+| depth-free frame, exact base table, j = 3,4,5,6 (interior, letter-valid) | certified 0/8, 34/283, 10,738/15,424, 35,820/36,144; zero self-check failures |
+| depth-free frame, horizon samples with one-step trades | j = 8: 797/797 certified (full rebuild self-check); j = 10,11,12,13: 120/120 each (cross-depth self-check) |
+
+### Candidate consequence at r = 3
+
+**Candidate (awaiting adversarial audit):** at every convergent level j
+satisfying Cond₃(j), no word obtained from a rotation of s_j by three signed
+unit height defects at three distinct cyclic seams has D_j | ρ(w′). This is the
+three-distinct-unit-seam component of metric area 3 only — the mixed
+(magnitude 2 + unit) and single-seam magnitude-3 components are separate legs,
+the latter being L587's ground.
+
+### Barrier fences, answered
+
+- **Theorem S (L372 clause (iii)) — the area-4 sign wall.** The fence says the
+  3n−1 twin is realized at area 4 (area 3 minimized over rotations), so a
+  sign-uniform push past area 4 is false as stated. The predicate here IS
+  sign-uniform, so the fence is answered **by cell**: the twin's realization
+  sits at (q,p) = (7,11), which is not a convergent cell — verified directly
+  (D = 2¹¹ − 3⁷ = −139, ρ = 2363 = 17·139, so the twin hit is real and the
+  statement above cannot reach it). The statement is fenced to convergent cells.
+  **No area-4 claim is made**: Cond₄ holds at j = 7,9,14 and this derivation
+  formally applies there, but the door's fence sits at exactly that radius with
+  an unpinned area convention, so r ≥ 4 is a question for the door (pose
+  docket item 4).
+- **Bajpai–Bennett obituary.** Untouched: the moving quotient C = tD is never
+  bounded or factored: the argument constructs a congruent nonzero
+  representative in (−|D|, |D|). This is why r ≥ 3 is not a four-term S-unit
+  problem.
+- **L5 / L118 / L167 / Theorem M.** As at r = 2: integrality and positional seam
+  data are consumed jointly, every exclusion couples the closure congruence to
+  the global conductor window, no decrease certificate occurs, and the statement
+  stays inside the top m-band shell.
+
+### Corrected the straddle lead
+
+`spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier`
+already records the two facts that r moved seams give r+1 collapse monomials and
+that r is the difficulty ladder. But it classified r ≥ 3 as "the four-term
+S-unit frontier". That classification is wrong: the staircase cover reaches it
+with unchanged constants — the r ≥ 3 family is priced against Cond_r and the
+usable depth collapse, never against S-unit theory. The amendment the lead
+demanded was executed; this door is the re-priced program.
+
+## The reduction of record (replaces the lead's "one named obligation")
+
+The area-3 three-unit component reduces exactly, at every convergent
+level:
+
+    U_3(j)  <==  Cond_3(j)  OR  UC_mS(j,3)  OR  B_3(j)
+
+with Cond_3's truth set {7, 9, 14} through level 14 (exact integer
+comparisons), B_3 the definition-first base j in {3,4,5,6}, and
+UC_mS the door statement's obligation. The frame-firing branch
+completeness at r = 3 is an exact-integer proof: with all of
+T_3/X_{3,1}/X_{3,2} failing, the high-V_1 branch multiplies the three
+failures to 3^{s_3 - 3q'} < R^3 and divides Cond_3 to fire H_{3,b};
+the low-V_1 branch multiplies the two gap failures to
+3^{s_3-s_1-2q'} < R^2 and divides Cond_3 to fire H_{3,a}; the V_1
+split at p'-1 is exhaustive. The conversion of a fired frame into
+0 < |C'| < |D_j| rests on the generalized L576 size/witness lemma
+(W3 for the three noninitial shifts, W2/W4 for T_3) — tier 0,
+unverified, in the verify pool's dependency chain — so U_3 under
+Cond_3 is a candidate, and the whole area-3 remaining list is exactly
+two items: UC_mS(j,3) at the Cond_3-failing levels above the base,
+and the mixed rung (bar item 6). There is no third item: the
+magnitude-3 partition is cycle-vacuous.

@@ -8,21 +8,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-07-30T00:03:07Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes
 
 [[g1_tower/L427_recycling_funnel/_index|..]]
 
-[[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling/]]: The bounded-type hop ceiling: Baker-era Pillai bounds bound single
-solutions, not solution pairs, so a per-hop effective depth
-ceiling d <= B*(G,M) holds for every bounded-data hop — with
-L29(i), a divergent orbit performs only finitely many bounded-type
-hops EVER, in any pattern however sparse. Closes L427(b)'s
-bounded-data face fence-free; the elementary co-mint is the
-type-ladder law. Posed sub-problem: referee the one-line
-application, mint the import row, file the ceiling.
+[[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling/]]: The bounded-type hop ceiling: effective depth ceilings for
+bounded-data hops — finitely many EVER on a divergent orbit, in any
+pattern. Sharpened by the two-run collapse: THEOREM U makes every
+bounded-landing-bank source a two-long-run binary number, the
+delivered import row prices both runs, and the gap hypothesis
+deletes — d <= D*(M) explicit for ALL bounded-bank hops, plus a
+single-sided source-bank floor at every low landing. Posed:
+referee the assembly, falsifier sweep, novelty grep, mint.
 
 [[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height/]]: Open route, partial law: a W-uniform effective endpoint
 bridge-height law (the three-log import applied once, after all

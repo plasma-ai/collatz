@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -41,6 +41,15 @@ rightly price such statements dead; the height-darkness opt-in
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
 
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Post-tape universality, extended to the bank-conditioned window:
+every finite word of positional anchor-stream data — parities,
+depths, gaps, bank comparisons, regime/exit types, stretch
+lengths, 3-adic writes, pd flags, clearance thresholds — is
+realized on a positive integer orbit strictly after tape
+exhaustion, with access payment exactly 0. An obstruction theorem:
+no finite-window positional conditioning forces a new
+inverse-cylinder bit. Tier 0; candidate proof + proved lemmas.
+
 [[spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
 1915) slice of Zudilin math/0506086 — the construction's own
@@ -57,6 +66,14 @@ Archimedean growth cap and the LOCK alone, no H1 input. DROP is
 universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
+
+[[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: The tape-infinitude form: L527 with the block machinery removed.
+Divergence is exactly positional (x_N = P_N(n + S_N) exactly, so
+x_N tending to infinity is the word condition DIV*), H1 is
+positional, and L527 is equivalent to TIF*: every parity word with
+DIV* and H1 has a 2-adic seed with infinitely many nonzero binary
+digits. The single non-positional input is integrality of nu(w).
+An equivalent formulation, never a reduction.
 
 ***
 

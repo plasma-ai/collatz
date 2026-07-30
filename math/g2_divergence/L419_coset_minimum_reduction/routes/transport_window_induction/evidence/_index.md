@@ -3,17 +3,16 @@ name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_inducti
 desc: |
   Bounded route evidence for transport_window_induction: exact
   conductor-step, descent-carry, Bezout-walk, anchored-floor,
-  anchor-zone, collapse-rung, 18-row prediction, and finite
-  telescoped-loss checks on the prescribed ladder through
-  (149,94), on both signs. Discrepancy of record: the ladder
-  omits spine rung (5,3) (steps (3,2)-(5,3), (5,3)-(8,5)
-  untested); canonical list unadjudicated (g2p front, at
-  adoption). Route evidence only: no claim, tier, adoption,
-  ranking, or missing minimum bound.
+  anchor-zone, collapse-rung, prediction, and telescoped-loss
+  checks through (149,94), both signs; sigma_itinerary.json
+  carries the per-pair orientation crossings. The formerly
+  untested spine steps are covered by the sibling
+  ladder_step_closure evidence leg. Route evidence only: no
+  claim, tier, adoption, ranking, or missing minimum bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-27T14:02:26Z
+updated: 2026-07-30T02:42:46Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
@@ -26,6 +25,8 @@ executed run prints all ten check families, a ten-rung table with both index
 conventions, the 18-row prediction artifact, and one terminal `tools.Checker`
 verdict. It exits nonzero after collecting every failed predicate; in
 particular, check 8 runs even if an earlier predicate fails.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/sigma_itinerary.json|sigma_itinerary.json]]: ...
 
 ***
 
@@ -59,11 +60,21 @@ route page, whose Rung-convention spine differs from this reconstruction and
 fixes no rung index; whether the two untested spine steps are a coverage gap
 turns on which list is canonical (see Discrepancy of record below).
 
-**Discrepancy of record.** The route's own Rung-convention section defines a
-transport spine that includes \((5,3)\); the reconstructed ladder above omits
-\((5,3)\) and adds \((1,1),(2,1)\), so spine steps \((3,2)\)–\((5,3)\) and
-\((5,3)\)–\((8,5)\) are untested here. Which list is canonical is
-unadjudicated — the g2p front rules it at adoption.
+**Discrepancy of record (coverage half closed).** The route's own
+Rung-convention section defines a transport spine that includes \((5,3)\);
+the reconstructed ladder above omits \((5,3)\) and adds \((1,1),(2,1)\), so
+spine steps \((3,2)\)–\((5,3)\) and \((5,3)\)–\((8,5)\) are untested by THIS
+probe. Both steps are now covered by the sibling evidence leg
+`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/main.py`
+(its 228 + 228 spine cell census runs the strengthened transport lemma on
+every consecutive spine pair, those two included). Which list is canonical
+remains unadjudicated — the g2p front rules it at adoption.
+
+**Orientation data.** `sigma_itinerary.json` records, per consecutive spine
+pair, whether \(\sigma=+1\) transports to \(\sigma'=+1\) under the
+closed-form shift: 3 of 7 nonseed pairs are coherent, 4 cross to the twin's
+side — the datum behind the route page's one-anchor-bit orientation
+paragraph.
 
 **S2 — the carry sign-site.** For sign \(\sigma\), direct offset \(u\), and
 one consecutive pair, the program generates

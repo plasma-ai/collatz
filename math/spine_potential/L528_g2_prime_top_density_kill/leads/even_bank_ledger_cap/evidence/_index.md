@@ -5,11 +5,12 @@ desc: |
   the exact anchor factorisation, the cap in its exact rational
   form, the fence-witness stream's whole-series bound below 31,
   L379's filed two-sided f-bracket against the reset-toll floor
-  term, clause (f)'s cone with the bank retained, both corner words
-  (stage-doubled and adaptive-greedy), the word-decided dichotomy's
-  finite skeleton with the anchor/odd-point run comparison, and the
-  constant-1 tightness family. Exact int/Fraction; 8 legs, 8 firing
-  mutations, exit 0 = green.
+  term, clause (f)'s cone with the bank retained, the exact
+  stage-doubled convergence refutation, the adaptive-greedy all-step
+  band certificate, the word-decided dichotomy's finite skeleton
+  with the anchor/odd-point run comparison, and the constant-1
+  tightness family. Exact int/Fraction; 8 legs, 8 firing mutations,
+  exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-29T21:08:55Z
@@ -61,22 +62,30 @@ for the stage-doubled word), all asserted at run time.
 - **(E) clause (f) with the bank retained.** The exact `(x+1)` transfer, the cone
   `3a ≤ 2τ + Q_r`, and `A^3·3^{3O}·P^3 ≤ 2^{5τ+Q_r}·M^3` on (exit, later-time)
   pairs.
-- **(F) the residual corner is ledger-satisfiable (stage-doubled word).** NT,
-  H2 at `V = 1` at every hop, and `Σ_j 2^{−R_j} = ∞` via `R_j = Θ(log_2 j)`
-  with the exponent `c ≤ 0.5098 < 1` printed. The stage table prints `A_n`,
-  `B_n` and the block count so the density is auditable.
+- **(F) the stage-doubled word is not a witness.** The repaired endpoint
+  enclosure pairs lower with lower and upper with upper. Exact power
+  comparisons reconstruct `A_n`, `B_n`, prove
+  `rα−β > 346109/186833174528`, and certify the whole ordered-word series
+  `<108`. Reinserting it as a divergent-series witness is the leg's required
+  red mutation. The leg's substance — stage surplus, corrected enclosure, the
+  `<108` bound — is checked unconditionally on every run; the mutation's
+  verdict is decided by the computed margin (`rα−β ≤ 0` is what a divergence
+  witness would need, and the exact margin is positive), not by a hard-coded
+  failure.
 - **(G) the word-decided dichotomy's finite skeleton.** Per block
   `1/(3(x'+1)) < u < 2/(x'+1)` (the bracket pushed through `2x+1 < 3(x+1)` and
   `x+1 ≤ 2x`); the `P`-sandwich `SC/P_N ≤ (x_{r_0}+1)·Σ1/(x_{r_j}+1) ≤ SC`;
   the product expansion `P_N ≥ 1 + Σu`; the anchor/odd-point run comparison
   `Σ_anc ≤ Σ_odd ≤ 3Σ_anc`; and the constant-1 tightness family — the ratio
   equals `1 − 2^{−(2k−1)}` exactly on `(4^k−1)/3`, `k = 7..12`.
-- **(H) the adaptive-greedy corner word.** `d_j = 2` iff
-  `3^{2D} < 2^{2(D+E)}(j+2)` (i.e. `R_j < (1/2)log_2(j+2)`): the band
-  `|R_j − τ_j| ≤ 1` at every one of 20,000 blocks, hence NT, and
-  `2^{−R_j} ≥ (1/2)(j+2)^{−1/2}` at every j — divergence by the p-series at
-  exponent `1/2`; H2 at `V = 1` and true clearance `Q ≤ 4` at every hop over
-  this alphabet.
+- **(H) the adaptive-greedy corner word, all steps.** The exact certificates
+  `(5/4)^3<2`, `(9/8)^6>2`, and `16<18`, together with the first-two-step
+  base, discharge the two-case induction
+  `|R_j−(1/2)log_2(j+2)|<1` for every `j`; the 20,000-block loop is only a
+  replay, and it checks the strict band, matching the proved `< 1`. Hence NT and
+  `2^{−R_j}>(1/2)(j+2)^{−1/2}` hold for all `j`. The strict suffix-score drop
+  `5d_j+2−3d_{j+1}≥1` proves every anchor pd with `Q∈{1,4}`, so H2 holds at
+  `V=1`.
 
 ## Mutations that must fire
 
@@ -89,11 +98,10 @@ Each leg carries a mutation the driver requires to fail:
 - widening (D)'s filed lower half from `1/(2x'+1)` to `1/(2x'−1)` breaks it at
   `g = 1`, the equality case;
 - dropping the cone from (E) breaks the cubed inequality;
-- in (F), substituting the fence-witness density (`(1,1)` blocks only at
-  `j = 2^t`) for the tuned density makes the slope excess linear and the series
-  converge — the word leaves the corner, which is exactly (c)'s statement;
+- in (F), reinserting the stage-doubled word as a divergent-series witness
+  fails against its exact `<108` certificate;
 - tightening (G)'s upper comparison to `1/(x'+1)` breaks on the extremal
   `A = 9, g = 3` block of seed 3;
 - raising (H)'s greedy target to `θ = 3/2` (super-logarithmic) kills the
-  divergence minorant — the corner needs sub-logarithmic runaway, which is
-  exactly the page's necessary form.
+  divergence minorant — the repaired witness deliberately uses a
+  below-critical logarithmic target, within the page's necessary form.
