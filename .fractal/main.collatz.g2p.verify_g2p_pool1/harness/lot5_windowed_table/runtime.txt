@@ -1,0 +1,15 @@
+CPython 3.13.12
+pip 25.3
+Third-party requirements: none (empty pip freeze)
+
+Executed primary bound: 9 rungs x 2 signs x offsets [0,200000).
+Leg A forward doubling: real 0.38 s, user 0.36 s, sys 0.00 s.
+Leg B reverse halving: real 0.45 s, user 0.44 s, sys 0.00 s.
+Halving-oriented alternative: real 0.28 s, user 0.27 s, sys 0.00 s.
+b=1 indexed alternative: real 0.30 s, user 0.29 s, sys 0.00 s.
+Mutation controls: real 0.03 s, user 0.02 s, sys 0.00 s.
+Final aggregate rerun: real 1.33 s, user 1.28 s, sys 0.04 s.
+Consistency riders: real 0.10 s, user 0.09 s, sys 0.00 s.
+
+Times are one observed local run and are not mathematical evidence.
+All result-bearing arithmetic is exact Python integer arithmetic.

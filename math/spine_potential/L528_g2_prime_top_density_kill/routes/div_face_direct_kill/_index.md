@@ -106,13 +106,21 @@ that datum or it is wall-blind.
    route]]'s obstruction (iv)), and the countermodel space splits by the
    thin-funding dichotomy
    ([[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]):
-   band-narrow enemies are mechanical by L320(c) and dead below base
-   2^24699 at L261's certified rungs; band-wide enemies pay the F-D graded
-   altitude budget. The route frontier is the missing implication: from H2
-   plus CT on ONE fixed escaping integer, force cofinal subunit-carry
-   depletion or a quantitative lower bound sending the least positive
-   representatives of the nested parity cylinders to infinity. The gap
-   stays open; the face is not killed.
+   band-narrow enemies are mechanical by L320(c) and DEAD in the values
+   form at every scale, intercept, and rung
+   ([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+   tier 0 candidate proof — (R-a)/(R-b) dissolved, the deviation-rate
+   fence the lane's exit product); band-wide enemies pay the F-D graded
+   altitude budget. The route frontier is the missing implication, now
+   scoped to its band-wide case: from H2 plus CT on ONE fixed escaping
+   integer, force cofinal subunit-carry depletion or a quantitative lower
+   bound sending the least positive representatives of the nested parity
+   cylinders to infinity — the exact surviving obligation is (RES) on
+   [[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]],
+   and the saturating-schedule verdict there says word-level ledgers
+   alone cannot close it: the next input is value-side (the center gate's
+   coset minima or the entropic bulk's rate pricing). The gap stays open;
+   the face is not killed.
 
 4. GAP -- the CARRY face (owner: the root's design-law terrain on the freeze
    route, out of this front's DIV docket). What must exist: a kill of
