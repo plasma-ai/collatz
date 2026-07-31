@@ -160,11 +160,21 @@ navigation, never standing.
    walls on g1 take the proof-route form; the closed argument
    classes are Z-linear carry functionals (the collapse wall), all
    small-expression routes (the size wall -- everything below
-   (X*)^{4404315619654350922}), and per-word cylinder enumerations
-   (the n_0 = 46 pricing, the fixed-conductor fence's class), per
+   (X*)^{4404315619654350922}), per-word cylinder enumerations
+   (the n_0 = 46 pricing, the fixed-conductor fence's class), and --
+   the 2.15 landing -- every phase-blind summary at the full
+   modulus: CVP/covering-radius/transference certificates and the
+   absolute-value circle method (|S mod Delta| <= C(A,K) <
+   2^{A-74} < Delta, so a hit phase and an avoiding phase coexist
+   with all translation-invariant lattice/box/Fourier-magnitude
+   data held fixed; survives the all-profiles union and the
+   non-wrapping restriction), per
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|the
-   door's carry_collapse wall page]] and its one-sided kill test
-   (the pre-filter every future g1 pose runs first); the
+   door's carry_collapse wall page]] with its one-sided kill test
+   (the pre-filter every future g1 pose runs first) and
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|the
+   door's relative_phase_wall page]] with its
+   translation-invariance pre-filter; the
    S-degree-<=2 slice of that demand is DECIDED (the door's
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree-two
    decision page]]: no conditioning granularity yields a mechanism,
@@ -173,8 +183,43 @@ navigation, never standing.
    containment for the LINEAR closure form -- the
    linear_form_kernel lead's closest-vector object -- with
    S-degree->=3 forms formally open but already bound by the same
-   residue factorization. The door's ranked
-   purchase branches (floor buy / census bracket) move up
+   residue factorization; the 2.15 wall makes that containment
+   demand phase-sensitive by theorem -- any instrument deciding it
+   must read the literal carry values at the actual phase t = 0
+   (in the Fourier basis: arg f(xi), never |f(xi)|), and metric
+   summaries, however complete, cannot. Composed with the degree-two
+   decision this is a pincer: closure is consumable exactly once and
+   linearly (Theorem F), and any decider of that spend must read the
+   actual phase (the wall) -- so g1's instrument space is exactly the
+   phase-reading constructions on the pivot congruence's inhomogeneous
+   data. The 2.16 landing removes that space's most natural
+   inhabitants at the corner's own constants (the door's
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall
+   page]]): reading the pivot value mod 2^h IS the forward orbit (the
+   classical Terras-Everett parity-vector bijection in carry
+   coordinates -- exact support/multiplicity law at every depth), and
+   the one-block sieve is priced with a certified union-bound deficit
+   of at least 9.8155e19 bits at every depth h <= a, the family's
+   endpoints already on the chart (small h vacuous; h = A across all
+   blocks IS the floor raise); mod 3^m is the branching backward
+   orbit, saturated by theorem below depth A/6 (every coprime residue
+   reachable -- zero exclusion, including the pinning depth m = 47);
+   and every invertible modulus below the slack min(K, A-K)+1 ~
+   1.2e20 is fully covered by theorem (gcd(M,6) = 1 -- the
+   fixed-conductor fence's content proved in that regime). What
+   survives for g1 is a GLOBAL oriented comparison at the full
+   modulus between the pivot target's Fourier coefficient and the
+   91-block source push-forward, with no absolute values (the wall's
+   exact constant forbids estimates), no p-adic decode, and -- the
+   2.17 landing -- no normalized-kernel aggregate (the door's eighth
+   amendment: any kernel with K(0) = 1 prices the diagonal at exactly
+   1, so certifying its aggregate below 1 is never cheaper than the
+   emptiness itself; both Gaussian expansions degenerate inside the
+   valid parameter range, and the
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate
+   lead]] is the graded-out exemplar, its census-free emptiness proof
+   and dual-expansion squeeze recorded there). The door's
+   ranked purchase branches (floor buy / census bracket) move up
    accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies

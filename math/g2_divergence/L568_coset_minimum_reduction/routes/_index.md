@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T13:31:05Z
+updated: 2026-07-31T16:45:39Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -49,6 +49,17 @@ per-factor demand floor, and (FA-II) a certified finite-window
 decision for r < R(pi). Calibrated onsets; the sole open arithmetic
 content is the X_d cap. Lead language throughout.
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp/]]: Open route (lead): the k=2 digit-fibre upper bound as a repulsion
+statement for the u-twisted corner lattice, now probed. The naive-box
+short-vector ABSENCE instantiation is falsified with exact
+certificates on 13/14 decided rows; at the 46075 calibration row the
+certified near-period's whole translation family misses the
+zero-anchored fibre while |V_2| = 10 clears — the obstruction is
+location/anchoring, not absence-of-relations. Successors named:
+zero-anchor coupling or the frequency-side prefix condition; the l1
+fair-share reduction (measured, all fifteen rows) is the positive
+half, with a provable-now transfer-matrix half.
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/_index|full_class_inventory_no_go/]]: The full-class inventory question of L568's conditional clause is
 settled no-go at every certified design cell: four walls each break
 a named contract clause on a recorded member, and the one open cell
@@ -81,6 +92,17 @@ product.  The base-event catalog is corrected to five events by
 exact falsification of the three-event prefix.  Lead language
 throughout.
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/residual_constructibility_f4/_index|residual_constructibility_f4/]]: Open route (lead): the [PH]-residual's arithmetic half is
+constructible — covering-tradition CRT/lattice stacking manufactures
+h = 1 resonant members of the conductor family (measured witnesses
+at (Δ,S) = (279,440) and (2697,4070), both C_π-surviving), so
+resonance-scarcity is no safety and the re-pose's weight rests on
+order recovery. The F4 test: Pocklington-certified ord_{M_π}(2) on
+the smallest constructible stacked witnesses — recovery gives the
+first h = 1 adversarial datum, non-recovery a new falsification
+family; either outcome converts the blueprint from construction to
+calibration.
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure/]]: Open route purifying Zone II to its rough core: deep smallness
 events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
 to an exact dimension-2 product inequality whose proper subspaces
@@ -93,14 +115,15 @@ are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
 anchor-empty coset; the growth-law leg is deleted by a rung-local
 epsilon lemma at recorded strength.  Lead language throughout.
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
-onto SAT-searched exact-string rewriting termination certificates
-(Yolcu-Aaronson-Heule): encode the corner all-odd/low-lift quota
-system as nondeterministic exact rewriting, search matrix
-interpretations on the RESTRICTED systems. Stage (a) is
-machine-checked with an independent audit; the binary-only shortcut
-is impossible (bin(3^D) nonregular), so the next obligation is the
-mixed-base rule system plus a quota-counter interface.
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient
+form onto SAT-searched exact-string rewriting termination
+certificates (Yolcu-Aaronson-Heule). Stage (a) machine-checked
+and audited. Stage (b) drafted and deepened
+fence-legally to a 223-rule compact typed local system with an
+unbounded binary quota tape plus a conditional one-way bridge
+(quota gap certified by 3^3419 < 2^5419); the stage-(c) SAT
+gate stands pending a hostile audit of the encoding-lemma and
+bridge-scope notes.
 
 ***
 

@@ -1,0 +1,5 @@
+DRIFT-THRESHOLD LEMMA CHECK PASSED
+T1/T2 events of record (head, l, epoch, eta): [(137, 2, 6, '561/512'), (11072, 2, 10, '16689/16384'), (896807, 2, 14, '263105/262144')]
+T1-T3 asserted on 5459 unit heads through 13 bits, both bump levels, window 3*bitlen; events fired: 243
+T4 gap-0 words: zeta_j = 1-(2/3)^j < 1 for j = 1..40
+T4 crossing sups by gap: {0: '1', 1: '5/3', 2: '3', 3: '17/3'}

@@ -209,9 +209,16 @@ invariant — the normalized continuant is — and the threshold constant is
   word `2^a 1^b 2`, the minimiser the alternating word — display only; the
   band is decided by the Perron criterion;
 * with the norm bound below, the some-survive crossover density is
-  localized two-sided: it lies in **`(sigma*, 7/13]`** with
+  **exactly `sigma*`** with
   `sigma* = (1 - log_2 phi)/(log_2(1+sqrt2) - log_2 phi)` certified in
-  `(0.5296, 0.5297)`.
+  `(0.5296, 0.5297)`: densities below `sigma*` die by the norm bound,
+  and every fixed rational density above `sigma*` survives at a
+  sufficiently large scale (blocked products `M(2)^{na} M(1)^{nb}`
+  have exponential Perron rate `(a/(a+b)) log(1+sqrt2) +
+  (b/(a+b)) log phi`, the eigenvector overlap changing only a bounded
+  prefactor) — a finite blocked witness survives already at
+  `52/98 = 26/49 < 7/13` (pool7 lot-5 correction of the earlier
+  `(sigma*, 7/13]` interval sentence).
 
 ## The norm bound (2.10, RESOLVE seat): one direction IS a theorem
 
@@ -269,17 +276,21 @@ certified `0.5296 < sigma* < 0.5297` (integer-bracket powers at scale
 At `sigma = 0` the ceiling constant is `c_phi` — the bound is tight
 against the exact all-1 ceiling — and it diverges at `sigma*`.
 
-**Two-sided localization of the true crossover.** The norm bound proves
-every word with density `< sigma*` (in particular `<= 1/2`) dies; the
-exhaustive `t <= 18` sweep (exact Perron criterion) exhibits survivors at
-density `7/13` — exactly the 13 rotations of the blocked word `2^7 1^6`
-(trace 8358, `f(2^13) = -1359873 < 0`). So the crossover density lies in
-
-    (sigma*, 7/13]  =  (0.5296..., 0.53846...],
-
-sharper on both sides than the previous record (computational band
-`(1/2, 6/11]` from the `<= 12` box). In average-digit terms:
-`(1.5296..., 20/13 = 1.53846...]`.
+**The true crossover is exactly `sigma*`.** The norm bound proves
+every word with density `< sigma*` (in particular `<= 1/2`) dies; in the
+other direction the survival infimum is not interior to any interval:
+for every fixed rational density `a/(a+b) > sigma*` the blocked products
+`M(2)^{na} M(1)^{nb}` survive at all sufficiently large `n` (exponential
+Perron rate `(a/(a+b)) log(1+sqrt2) + (b/(a+b)) log phi` against the
+all-1 ceiling; the positive Perron-eigenvector overlap changes only the
+bounded prefactor), so the infimum of surviving densities equals
+`sigma*` exactly. Finite witnesses: the exhaustive `t <= 18` sweep
+(exact Perron criterion) exhibits survivors at density `7/13` — the 13
+rotations of the blocked word `2^7 1^6` (trace 8358,
+`f(2^13) = -1359873 < 0`) — and a blocked witness survives already at
+density `52/98 = 26/49 < 7/13`. (The page's earlier "crossover lies in
+`(sigma*, 7/13]`" sentence was refuted by the Perron-rate argument —
+pool7 lot-5 verdict; the norm bound's own direction stands.)
 
 ## Fences and scope
 
@@ -373,9 +384,14 @@ checked at every `j <= 119`):
 Every level `8 <= j <= 117` has *some* depth within `k <= 5` of `j` whose
 determinant is witness-free. That is a statement about determinants only:
 witness-freeness does not by itself supply a **usable** depth, because the
-depth must also pass (W) and (G) — and at 10 levels (13, 14, 24, 36, 45, 49,
-68, 72, 92, 101) every (W)/(G) survivor has `H_d != 1`, so the modular residue
-step of identity (9) is what decides CP there.
+depth must also pass (W) and (G). Whether the modular residue step of
+identity (9) is what decides CP varies by level and is not summarized
+here: the page's earlier ten-level census sentence ("at 10 levels every
+(W)/(G) survivor has `H_d != 1`") was refuted at the exact witness
+`(r, j) = (15, 24)` — active, (G), and (W) all hold, `d = 13263`, and
+`H_d = gcd(2^13263 - 1, 3^13263 - 1) = 1`, cross-conductor coprime
+outright — and the advertised engine printed, never computed, that
+inventory (pool7 lot-5 verdict).
 
 **Consequence for the demand set.** With (A')-(D) for HR and (F) for WR, all
 three clauses now read as explicit conditions on continued-fraction
@@ -394,10 +410,14 @@ theorem (`q_j < (a_j+1)q_{j-1}`); the converse is exact on
 of L328's interface (safe constants `log_2 3 > 158/100`,
 `log_2 49 < 6`; threshold `L0 = 17`, reached at `n = 13`). Rung:
 **candidate proof, conditional on L328 (ledger tier 1)** — the only
-inputs are L328 and the finite check. Consequence, with (C) and (D):
-the HR half of DE(b) is exactly "for every index `j` with `a_j <= 2`
-there is a digit `>= 3` in `(j/c_phi + 1.864, j-1]`" — a statement
-about the digit sequence alone. Checker:
+inputs are L328 and the finite check. Consequence, with (C) and (D)
+(both one-way, sufficient): the HR half of DE(b) *follows from* "for
+every index `j` with `a_j <= 2` there is a digit `>= 3` in
+`(j/c_phi + 1.864, j-1]`" — a sufficient digit-sequence condition, not
+an equivalence: (A'') is ladder-aware, no reverse implication is
+supplied, and an abstract CF with a huge digit at index 20 and all
+later digits 1 has HR at `j = 100` with no digit `>= 3` in the stated
+window (pool7 lot-5 correction of the earlier "is exactly"). Checker:
 `evidence/depth_free/cond3_scope.py` (control `assume_all_levels` must
 exit nonzero).
 

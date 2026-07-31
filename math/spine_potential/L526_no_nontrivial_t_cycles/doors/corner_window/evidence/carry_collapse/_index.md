@@ -8,7 +8,7 @@ desc: |
   and block-regrouped product identity as collapse consequences, the
   n0 = 46 window pricing with the r = 1/2/3 cylinder exhibit, the
   interior-factor price, and the kill-test regression over the door's
-  four recorded dead ends, with five controls (one verdict-flipping
+  four recorded dead ends, with four controls (one verdict-flipping
   re-run on a planted orbit); resolution_addendum.py — carry
   injectivity exhaustive to length 18 with the decoder round-trip,
   the exact coupling unit -3^{-K} S mod Delta at three cells with the

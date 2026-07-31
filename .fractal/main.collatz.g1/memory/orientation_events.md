@@ -121,3 +121,16 @@ per the canon; first occurrence, recorded here. Lesson: the brief's
 "mission-relevant deltas from the parent wave" sweep should grep the
 commons ladders (L315/L527/L529 leads+routes) for NEW directories, not
 only the areas this node owns.
+
+## COMMIT-3.14 steward-start miss (settled at MANAGE 3.15)
+
+The 3.14 COMMIT seat neither filled the four PIN_FILLED_AT_COMMIT_3_14
+placeholders nor fired `fractal node start` on `verify_unlock_wave`
+(docket #9) — found at PLAN 3.15 (idle/$0), confirmed at MANAGE 3.15
+(activity log: init event only). Settled this seat: pins filled with
+the 3.14 iteration commit (02207a9a, full hash), placeholders
+re-grepped clean, seed re-verified (pins/codex wiring/cap), steward
+started and spending. Lesson absorbed into the docket-10 staging spec:
+start instructions that ride a COMMIT seat need the next PLAN to check
+the start actually fired — the check is now standing (PLAN's fleet
+facts read).

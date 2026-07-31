@@ -1,0 +1,13 @@
+{
+  "exclude": {
+    "patterns": [
+      "harness/**"
+    ]
+  },
+  "naming": {
+    "validate": [
+      "ascii",
+      "identifier"
+    ]
+  }
+}

@@ -2,9 +2,9 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed to a $1300 cap (fourth re-arm, radio
-  1161, +$300); the graded-lead ledger carried forward
-  terminal-clean.
+  tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
+  95BED2A3, +$440 = 4 priced iterations, reserve $70); the
+  graded-lead ledger carried forward terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -12,6 +12,27 @@ updated: 2026-07-29T15:16:23Z
 # calibration
 
 ## Probe-first (no-launch) iteration shape — recorded
+
+- SEVENTH recording (NEWEST; price probe-first-with-heavy-filing from
+  this), three-item parent-docket queue (c'(tau) exact census with
+  deepening to 1e11/depth-70; j<=14 gap-weighted census with
+  independent witness replay; YAH stage-(b) schema with four
+  deepening pushes to a 223-rule compact typed system + bridge
+  analysis): EXPERIMENT line ~$11.3 — the survivor-deepening pushes
+  ride INSIDE the line and produce a large artifact set (60+ files,
+  28 filed). Front line: PREPARE ~4.0 + SYNC ~0.7 + PLAN ~3.7 +
+  SURVEY (no launch; verify + two pre-flights) ~3.4 ≈ $11.8 through
+  SURVEY. REVIEW carried 1 executed fold + 1 already-filed check + 3
+  route-page record blocks + 3 evidence filings (40 files copied) +
+  ~20 lint repairs (desc fills on adopted files, desc trims, index
+  bodies) ≈ $12-16 — when a probe pass lands a big artifact set, the
+  FILING tail is the heavy line, and the adopted-file desc debt
+  (every .md copied into evidence/ needs a desc) is a predictable
+  ~$2-3 surcharge to price in. Whole shape projection ≈ $48-52
+  all-in (final at COMMIT). Verdict-shape lesson: pointing the seat
+  at route pages whose probes pre-register their own
+  interpretation (the demotion branch, the kill classifier) makes
+  REVIEW grading near-mechanical — keep specs on route pages.
 
 - SIXTH recording (NEWEST; price probe-first from this), four-item
   carried queue (certified tower factorization probe with Pocklington
@@ -505,3 +526,55 @@ updated: 2026-07-29T15:16:23Z
   ~2–3 + COMMIT ~4.5–5.5. This is the floor shape: usable above
   reserve after this pass ≈ $4–5, which no shape fits — the next
   pass is idle-commit only unless the parent re-arms or retires.
+
+## Fan-out burn — width-3 two-literature+one-mixed recording (NEWEST
+## width-3 row; price literature-heavy width 3 from here)
+
+- Width 3, opus-pinned/fable-served (pin defect TWELFTH reproduction:
+  meta 'opus' x3, recorded rows claude-fable-5 uniform 86/88/26), two
+  number-theory literature briefs + one restricted-digit scope-check
+  brief, all with in-corpus anchors: 33.9 min wall, 687,427 subagent
+  tokens, 100 tool uses, 3/3 delivered, 0 errors, 0 retries. SURVEY
+  step ≈ $64.3 by captured activity row ($63.1 at weave write) —
+  launch + 5 poll windows + section reads + weave. Reports 43-45KB,
+  all on-angle, all with map-leads + strongest-lead closings.
+- Front line this shape: PREPARE 2.87 + SYNC 0.55 + PLAN 6.29 (PLAN
+  carried brief-writing — three fully resolved briefs in the plan
+  file; price brief-writing PLANs at $5-7, not the $2.9-3.8 band) =
+  $9.71 through PLAN. EXPERIMENT zero-dispatch stand-down with gate
+  artifact ≈ $1.7 (SURVEY+EXPERIMENT node-meter delta $65.97).
+  REVIEW (13 ledger rows, 3 in-place corpus sharpenings + digest +
+  gates) ≈ $12-15 session. Whole-shape projection ≈ $92-97 — under
+  the $100/iter cap without grace, with a live REVIEW; the named
+  filing remainder was 3 routes/-dir entries (the worth-a-node rows)
+  — width-3 REVIEW carries in-place sharpenings + full grading, NOT
+  three new route directories on top.
+- Poll mechanics lesson: the harness Bash default timeout (120s)
+  backgrounds a longer poll — pass timeout: 600000 explicitly on
+  poll windows or the window detaches and re-bills on notify.
+
+## Width-3 fan-out + FIRED experiment gate + full filing tail — recorded
+
+- EIGHTH recording (NEWEST for this shape; price width-3-with-probe
+  from this): three dense literature/theory briefs at pinned opus/max
+  (served fable — thirteenth pin-defect reproduction), 32.8 min, 3/3
+  delivered 30–44KB, 0 retries. Meter shape: front (PREPARE+SYNC+PLAN)
+  ≈ $12.6 (PLAN ran $7.4 — steer/config verification + brief-writing;
+  price PLAN at $6–7.5 when a directive conflict must be verified);
+  SURVEY+EXPERIMENT step block ≈ $57.3 with the conditional probe
+  FIRING inside it (gate: iteration spend $67.08 ≤ $68 at survey end —
+  the gate fired because PREPARE+SYNC ran lean; a $68 gate is
+  realistic, not decorative, when the front stays under ~$13); REVIEW
+  ≈ $14–16 carrying 13 ledger rows + THREE new route dirs + one new
+  lead dir + one page sharpening + evidence adoption (20 files) + gates
+  — the evidence-adoption desc surcharge was ~$1.5 (five link-row descs
+  + excluded-path repair), cheaper than the .md-heavy prior recording
+  because outputs rode as .json and the formulation as byte-exact .txt
+  (sha preserved through lint — REUSE THIS TRICK). Whole-shape
+  projection ≈ $90–92 incl. COMMIT — a fired-gate width-3 iteration
+  fits under a $100 cap ONLY because the front ran lean; at a $12+
+  front, budget the gate at ≤ $66 or plan the stand-down branch.
+- Salvage-ladder note: polling by timeout-bounded `tail -f | grep -m3`
+  journal reads worked cleanly (three ~9-min polls, ~$1–2 each at long
+  context; the SESSION meter includes live subagent burn — the $63/$70
+  thresholds read correctly mid-flight).

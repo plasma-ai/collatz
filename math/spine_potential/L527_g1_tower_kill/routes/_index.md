@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T15:43:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -25,10 +25,13 @@ every odd shortcut step appends the digit 1 — anchor runs write
 their depth blocks verbatim — and whose length IS the orbit height,
 so the height-arrival failure pattern is structurally void in this
 coordinate. The route's single gate is the divide-by-two tape lemma:
-suffix-local edits transport the H1 grammar into the printed
-rigidity world; edit-global is a filed wall with a crisp reopening.
-Carries the Z-number calibration and the state-conditioned push-out
-as the lawful residue of Mahler's mechanism. Lead language
+suffix-local edits are refuted as probed, but the wall branch's
+reopening condition is met at probe level by an explicit five-state
+rational halving relation — the gate's open form is the proof-grade
+lemma pair (all-of-L_{3/2} correctness; right-sequentiality), after
+which the kill re-poses as carry-sustainability on one finite
+machine. Carries the Z-number calibration and the state-conditioned
+push-out as the lawful residue of Mahler's mechanism. Lead language
 throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction/]]: Reformulation route, equivalent direction, realized as a claim of
@@ -37,6 +40,23 @@ governs, with the pd predicate positional and the clearance under
 an exact one-block carry/reset recursion — the full statement,
 proof, and evidence now live at L577. This entry keeps the route's
 posed sub-problem and its falsification condition.
+
+[[spine_potential/L527_g1_tower_kill/routes/atr_double_pin/_index|atr_double_pin/]]: Mint pose (candidate proofs, tier 0, audited on this ladder): the
+sharp carry sandwich (3^r-2^r) <= C_N <= 2^{N-r}(3^r-2^r) and the
+all-state 3-adic pin — past the optimal threshold H(j,r) every
+realized point is the least nonnegative residue of 2^{-N}C_N mod
+3^{O_N} and enemy tails are self-generated with zero free choices.
+Buys adversary removal and the Omega-closure bridge; the
+tail-exclusion stays outside; the sharp constant sits unnamed in
+L218's proof step (a).
+
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
+2-automatic word satisfying DIV* and H1 in the TENDING form — the
+first word class where the seed series' exponent staircase is
+k-regular, opening the printed Mahler-method/k-regular shelf on the
+exact object. Capped by the chart's design law (automatic sits
+inside polynomial complexity): the value is the foreign-method
+beachhead, never the kill alone. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
@@ -50,7 +70,16 @@ free-integer-multiplier import are the standing instruments.
 Candidate pending adversarial audit; audit surface named. Tier 0
 throughout.
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: The residual lane's first inhabitant record: the lane's kill is a
+[[spine_potential/L527_g1_tower_kill/routes/chain_discharge_theorem/_index|chain_discharge_theorem/]]: Candidate theorem with a complete repaired chain argument (tier 0,
+refutation-first audited): H_K and not-DIV* force the virtual LOCK
+to fire, hence nu(w) is not a nonnegative integer positionally —
+an elementary effective discharge of the not-DIV* cell with exact
+chain exponent (5 − 3 log2 3)/3. Four boundary repairs folded,
+constant doubled. Strategic scope: the discharged cell is already
+removable by finite-support localization; the DIV* cell is
+untouched.
+
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/_index|clearance_carry_perimeter_rail/]]: The residual lane's first inhabitant record: the lane's kill is a
 BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
 coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
 the L614 schedule's integer slice; with the exact-law kit (forced
@@ -75,6 +104,20 @@ widened-lemma fold, the AMV retrieval, the ratio-corridor lacunarity
 candidate); and the hard core stated loudly, the realization-side
 principle its terminal open pose. A map asserts navigation, never
 standing. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The 2-adic cyclotomic-Hankel window: the instrument is a LOCATED
+PRINT -- Rochev 2011 Theorem 1.1 (Izv. Math. 75:1, 177-221) is
+already p-adic and m-point, so nothing remains to transpose -- and
+the window is computed: the lower threshold tau > tau_0 ~ 0.5835
+sits below the corridor start 0.6309, so the window contains the
+whole corridor. Candidate rung, conditional on the Rochev import
+(statement primary-verified, proof unaudited) and the frozen R1(a)
+carrier. The closure in fact covers the whole positive quadrant --
+the corridor is DIV*, which the tape-form target does not consume.
+The wall is now the measured period perimeter (the perimeter
+lead). Measure honesty: Rochev's measure is weaker than every
+polynomial bound, so the extension over R1(b)'s half is
+qualitative only.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
@@ -126,6 +169,23 @@ analytic envelope/complexity bounds for the four named families.
 Exact finite classifier validated through 200,000-letter prefixes
 (three-versus-one split). Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|event_stream_cap/]]: The RC-cap face of the event-stream law: the exact event
+dictionary v2(x_N+1) >= Lambda iff k_N = -q_N 3^{-O_N} mod
+2^Lambda, with supply ledger 2^N k_N = n + h_N, makes H1's depth
+demands, the pin-deficit ledger, and the reload phases one event
+type; the cap face states H1's schedule cannot be financed by a
+finite-support seed's digit ledger (= TIF*_min). The crude
+window-disjointness reading is dead, so the cap must quotient run
+clusters or prove an inter-event charge law.
+
+[[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition/]]: Map: L527 in the (-1)-accumulation coordinate. Via L601 and the
+finite-support freeze, L527 follows from: no positive integer orbit
+has -1 as a 2-adic accumulation point on the H1/L577 clearance
+schedule. Five links; every link held, cheap, or fenced except one —
+convert the 4^{-D} two-completion price of a depth-D return from
+measure to pointwise, consuming the D-bit carry-seed alignment. The
+excess census (E <= 1 at 2^24) is the gap statement's finite shadow.
+
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
 escape from ONE fixed residue class per depth bound — factoring
@@ -133,6 +193,15 @@ along the map's own docket (Fork B, the pd-anchor fixed-target
 face, sufficient with zero bridge; Fork C, the sparse-excursion
 complement, gap g2's territory). Serves g1. Posed: the
 word-functional truncated system with integer realizability.
+
+[[spine_potential/L527_g1_tower_kill/routes/greedy_digit_matcher/_index|greedy_digit_matcher/]]: Composition of finite-flip fiber rigidity with the isometric
+choice-tree embedding: a greedy 2-adic digit matcher constructs,
+per free-filler family, THE unique choice vector whose seed can
+have finite binary support — the per-family integrality question
+collapses onto one computable branch. Exact 20,000-letter marches
+show the forced non-slot channel persistently active; the per-slot
+shortcut lemma is falsified: a block-level invariant is the
+remaining proof obligation.
 
 [[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
 upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
@@ -151,6 +220,17 @@ restriction to score-bounded words, where the pd machinery is
 total. Names the kernel-vs-prose H1 convention seam. Posed
 sub-problem: mint the corollary and trichotomy; add L601's
 vacuity-convention note. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
+stratum of the collapse complement: block schedules whose exponent
+streams ride orbits of a primitive integer matrix (Perron
+schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
+regular singular T-Mahler systems whose Adamczewski-Faverjon
+admissibility condition IS DIV*; the archimedean value theory is
+printed, and the single missing leg for TIF* on the stratum is a
+2-adic transposition of the analytic lemma chain. Carries the
+strata map of the collapse complement and the exact truncation
+boundary law. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
@@ -197,6 +277,15 @@ the finite-window and finite-V kills) versus separability (L527) —
 is machine-testable against a stated kill harness. Lead language
 throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity/]]: Mint pose (candidate proof, tier 0, audited on this ladder):
+finite-flip rigidity on the free-filler terrain — sibling seed
+differentials are signed 2-3 S-unit monomial sums with strictly
+increasing distinct 3-exponents, so every Hamming-finite fiber
+holds at most one 3-integral seed; integer branches are isolated.
+Scope fixed at fiber level; Bernstein 1994 monomial input; only
+the counting corollary corpus-new. B2 (infinite flip distance) is
+the whole remaining obstruction.
+
 [[spine_potential/L527_g1_tower_kill/routes/sparse_bank_stratification/_index|sparse_bank_stratification/]]: Digit-sparsity strata restore fixed term count to the hop equation:
 a deep hop onto a bank with at most k nonzero binary digits is a
 (k+2)-term two-power S-unit form whose 3-part is linearly above the
@@ -206,6 +295,14 @@ theorem-shaped motion of digit mass (the tape-infinitude currency)
 along the demand stream. A fragment route; its composition target is
 the reload law (digit-mass non-autarky), the door's frequency law in
 tape coordinates.
+
+[[spine_potential/L527_g1_tower_kill/routes/storage_immune_window/_index|storage_immune_window/]]: The storage-immune schedule window is exactly c in (1, log2 3],
+bracketed by two proved lines with exact boundary margins. On it,
+TIF*_min is equivalent to the lacunary two-prime series
+nu(w)+1 = -Sum 2^{r_i+d_i} 3^{-(d_0+...+d_i)} never landing in
+Z_{>=0}. Integer-ratio schedules are already storage-dead; the
+fixed-Q AP-Tschakaloff transposition is dead (telescope breaks at
+term 4), leaving variable-Q, multi-value, and Mahler methods open.
 
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: would deliver that every
 DIV*-and-H1 word with margin O(log N) and zero factor-complexity
@@ -232,6 +329,15 @@ The second map of the kill's portfolio, genuinely distinct from
 the clearance path: it removes the block/window/ledger machinery
 and fights on integrality of the 2-adic seed. Lead language
 throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census/]]: The tracking dictionary (candidate lemma, three lines from L601's
+carry recursion): bit_N(nu(w)) = b_N XOR omega_N, b_N the
+carry-forecast bit from the strict past; finite support iff the
+word eventually tracks its own forecast, and the tracked
+continuation IS the least representative's orbit word. Census:
+the pd-record excess E(M) has exhaustive maximum +1 over all odd
+M < 2^24 (witnesses 27, 31), zero rent violations — H1 demands
+E = +infinity.
 
 [[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
 only the qualitative corollary: instantiating Vaananen-Wallisser's

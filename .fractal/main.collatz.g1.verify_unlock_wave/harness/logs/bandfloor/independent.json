@@ -1,0 +1,26 @@
+{
+  "archive_diagnostics": {
+    "control": {
+      "detail": "members=29",
+      "returncode": 0
+    },
+    "missing": {
+      "detail": "fatal: pathspec 'math/spine_potential/L527_g1_tower_kill/leads/band_return_seed_floors' did not match any files",
+      "returncode": 128
+    }
+  },
+  "arithmetic": "not applicable; exact Git object names and tar members only",
+  "checks": {
+    "direct_object_lookup_reports_target_absent": true,
+    "independent_archive_pathspec_reports_target_absent": true,
+    "present_neighbor_archive_control": true,
+    "present_neighbor_object_control": true
+  },
+  "control_path": "math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality",
+  "missing_path": "math/spine_potential/L527_g1_tower_kill/leads/band_return_seed_floors",
+  "negative_control_input": "math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality",
+  "negative_control_meaning": "If either absence algorithm always returned absent, the pinned present control path would fail: math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality",
+  "orbit_boundary_family": "not consumed: the commissioned page and evidence tree are absent, so this is an artifact-existence leg, not an orbit-touching leg",
+  "structural_disjointness": "Git cat-file object lookup versus Git archive pathspec resolution and tar-member inspection",
+  "subject_pin": "02207a9aca110aeca5ac89d8998ac1cb7b52a886"
+}

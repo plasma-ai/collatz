@@ -65,15 +65,29 @@ checked and agree, which is what licenses stating the table on
 `D_{N+1} mod 2`.) Hence, exactly:
 
 - **(M1a)** the carrier's offspring counts are `(0,1,2)` with weights
-  `(8,16,8)/32`, so the **mean offspring is exactly 1** — the all-odd
-  continuation problem is *critical* at the carrier. This is why no
-  bounded-horizon forcing lemma can exist and equally why survival is
-  not sustainable; the 450-hop certificate and its extinction 15 hops
-  later are the same fact seen twice.
+  `(8,16,8)/32`, so the **mean offspring is exactly 1** under uniform
+  weighting of source cells — the all-odd continuation problem is
+  *critical* at the carrier.
 - **(M1b)** `d'=1` is admissible in exactly 16 cells and `d'=2` in
   exactly 16 — the parity constraint is **exactly unbiased in the depth
-  letter**, so it cannot supply the deep-letter bias the Archimedean
-  budget demands.
+  letter** across the carrier's cells.
+
+**Refuted dynamical readings (record; do not re-assert).** The census
+records one-hop admission sets only — no destination cells, hence no
+transition or occupation law. Three consequence sentences over it are
+refuted as stated: that criticality is why no bounded-horizon forcing
+lemma can exist; that it is why survival is not sustainable (with the
+450-hop certificate and its extinction read as the same fact seen
+twice); and that depth symmetry means the parity constraint cannot
+supply the deep-letter bias the Archimedean budget demands. Two
+transition completions respecting every admission set — hence with
+identical `[2,2,2,2]` blocks, `(8,16,8)` offspring histogram, mean
+exactly 1, and `16/16` letter counts — have opposite survival and
+letter-density behavior: one closes a two-cycle of "both" cells
+sustaining the infinite pure-depth-2 word, the other sends every
+admitted edge to a dead cell and admits no path of length two. Any
+dynamical conclusion from this census requires an additional exact
+transition or occupation theorem, which this page does not carry.
 
 ## (M2) Supercriticality forces depth-2 density above p*
 
@@ -166,8 +180,9 @@ inequality**:
 Strictly weaker, and better-conditioned in three ways: measured slack
 is ~0.18 (ceiling near 0.50 against a 0.7095 threshold), so a proof may
 be lossy by a wide margin and still close; (M1b) is an exact finite
-theorem pointing the right way (the parity carrier cannot *supply* the
-required bias); and no recurrence statement is needed.
+theorem in the relevant coordinates (exact depth symmetry at the
+carrier — per (M1)'s record it does not by itself decide whether the
+required bias can be supplied); and no recurrence statement is needed.
 
 **Conditional consequence.** (M2) + (H) ⟹ every all-odd, exactly
 supercritical, low-lift tail is finite ⟹ `b_N` even infinitely often on
