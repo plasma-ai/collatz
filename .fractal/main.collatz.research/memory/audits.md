@@ -1602,3 +1602,133 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.17 — 2026-07-31T08:29:42Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.17`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.17`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.17`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the receiver-dichotomy kill as staged for filing
+(`tmp/resolve/staging_final/`, the hecke group) — the recorded
+`hecke_diagonal_path_rigidity` receiver on L528's ladder is degenerate under
+ALL FOUR conventions its own face records: (B(i)/ATTACK) with 3 ∈ S the
+prefix matrix `g_k = [[3^{a_k}/2^k, ρ_k/2^k],[0,1]]` lies in `GL2(Z[1/6])`
+(det a unit, inverse S-integral), so the diagonal path `Γ Δ(g_k) = Γ` is
+CONSTANT and the moving lattice `g_k R² = R²` never moves — the lead's
+central sentence ("the unipotent coordinate b_k = ρ_k/3^{a_k} survives as an
+honest second coordinate") is false; (A) for EVERY S ⊇ {∞,2} the left coset
+equals `Γ_S Δ(diag(3^{a_k},1))` — a function of a_k alone — because
+`g_k = [[1, ρ_k/2^k],[0,1]]·diag(3^{a_k}/2^k,1)` and the unipotent factor
+lies in `GL2(Z[1/2])`; (B(ii)) at S = {∞,2} the left cusp function is
+exactly `3^{−a_k/2}`; (B(iii)/C) in the one reading with content (right
+lattice, 3 ∉ S) the retained datum is `x_k mod 3^{a_k}`, and the lead's own
+boarding pass `(x_k,1) = g_k(n,1)^T` is a lattice vector of height `x_k` in
+covolume `3^{a_k}` — integrality FORCES the cusp (`m^R ≤ x_k 3^{−a_k/2} =
+(n+s_k)2^{−k(1−(a_k/k)log₂3/2)} ≤ (n+s_k)2^{−0.2075k}`), inverting the face's
+"does NOT escape" paragraph; (D) with L683 (tier 1, read live) bounding the
+shadow via discrete Gronwall, the empirical measures escape totally — every
+weak-* Cesàro limit is ZERO (Mahler properness consumed as a cited
+interface, named on the face) — so no probability limit exists for any
+classification theorem to receive. Consequence: the lead files DEAD with a
+six-part reopening condition; the survivors are the Diophantine dictionary
+(cusp coordinate = the small-height quantity of `x_k mod 3^{a_k}`, exact),
+the O(log n) thick-phase bound, and the pre-killed escape-rate rename
+(affine identity ⇒ same information as L31's odd-density drift lane).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the load-bearing algebra re-derived
+by my own hand — the affine identity `2^k T^k(n) = 3^{a_k}n + ρ_k` with
+`ρ_{k+1} = 3ρ_k + 2^k` (the +1 IS the `+2^k` summand, the sign-site);
+`g_k ∈ GL2(Z[1/6])` via the `[[a,b],[0,1]]` inverse formula; the unipotent
+factorization behind Theorem A (multiplied out); the lattice identity
+`g_k R_{S₂}² = {(x,y): x ≡ x_k y mod 3^{a_k}}` both inclusions, with
+`ρ_k ≡ 2^k x_k (mod 3^{a_k})` from the affine identity; Theorem C's
+`g_k(n,1)^T = (x_k,1)` and the exponent identity
+`x_k 3^{−a_k/2} = (n+s_k)2^{−k(1−(a_k/k)log₂3/2)}`; the Gronwall step
+`s_{k+1} − s_k = (n+s_k)/(3x_k)` at odd steps; the §7b rename identity.
+(2) A concrete instance verified by hand independent of any driver: seed 27,
+k = 2 — ρ₁ = 1, ρ₂ = 5, a₂ = 2, `g₂ = [[9/4, 5/4],[0,1]]` in GL2(Z[1/6]),
+coset collapses; 2²·62 = 248 ≡ 5 = ρ₂ (mod 9) confirming the residue
+dictionary; (x₂,1) = g₂(27,1)ᵀ = (62,1). (3) R1's counterexample re-derived
+by hand: D_p = 5, D = 13, T = 3; baseline ⌈14/5⌉ = 3 at t = 0,1; multiplier
+3 gives z = 2, u = 3, bound ⌈16/2⌉ = 8 = y₀ (tight, 5·8 ≡ 1 mod 13), while
+y₁ = 3 (5·3 ≡ 2 mod 13) holds the aggregate at interior t = 1 — the live
+"always a window endpoint" sentence is false; the z ∤ u guard's
+load-bearing role (excluding (z,u) = (2,6) at t = 1) confirmed. (4) One
+computation re-run fresh by me with my own output path from the STAGED
+tree: `receiver_dichotomy_probe.py` → `CHECKS 21260 / FAILURES 0 /
+RESULT KILL_RECORDED_RECEIVER_ALL_FOUR_CONVENTIONS`, all four mutation
+controls CAUGHT (PLUS_ONE_TO_MINUS_ONE among them — the sign-site control),
+decay table printed and consistent with Theorem C's bound (m^R equals the
+bound from k = 60 on). (5) The staged surface spot-checked: lead face
+`status: dead`, tier-0/candidate language throughout, six-part reopening
+condition present, session/seat/path leakage grep CLEAN, no mint (L585–L586
+and L668–L682 untouched), the Mahler and L683 dependencies carried on every
+face that uses them.
+
+Secondary claims spot-checked, none refuted: CONVERGE's four HELD verdicts
+on ATTACK's claims (collapse proposition, four-leg probe, R1–R4 staging,
+G1-D/G1-A draft) each rest on re-runs and disjoint re-derivations recorded
+in CONVERGENCE.md §1–§5 and were re-confirmed here where load-bearing (R1
+by hand above; R2's five `check(...)` calls read from the script source by
+this seat too; R3's two independent runtime measurements both in minutes);
+RESOLVE's reopening-arity catch (CONVERGE's addendum dropped ATTACK's
+cofinal-to-positive-mass item — the staged face carries SIX parts) verified
+by grep on the staged face; RESOLVE's session-leakage catch and
+corpus-shaped rewrite verified by the clean leak scan. The probe's three
+PASS teeth stay honestly fenced as finite-proxy statistics implying no
+asymptotic hypothesis (the twelve 2^40-scale seeds contribute nothing to
+the entropy tooth — CONVERGE's scope note, carried on the staged page).
+Novelty facts recorded: the absorption engine is standard (the records say
+so); Theorems A/C/D and the dictionary not found in a bounded search;
+nothing re-derives EKP/Lindenstrauss (cited as interfaces only).
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row exit 0, $10.16, no
+model field — **pin + NOT VERIFIED** per the standing attribution rule),
+CONVERGE (claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches
+pin); all three records stamped 5.17. The dichotomy drivers ran under
+CONVERGE (author), RESOLVE (digest-verified, staged paths), and fresh
+under this seat — three seats on the central evidence; the collapse audit
+(172,415 checks) ran under all three detached seats.
+
+**Wrap-up record (movement two, same seat):** all 21 staging targets
+byte-copied per `STAGING_MANIFEST.txt` (live-side source digests verified
+unchanged BEFORE replacement, staged digests verified after — 0
+mismatches); indexes regenerated (`wiki update --path math`: 9 files, 9
+links — the required regeneration CONVERGE flagged); all eight filed legs
+green from tracked homes at this seat (four hecke drivers with their
+KILL/PASS sentinels + four verify-lot disjoint legs); full gate battery
+GREEN whole (`tmp/review/battery_5_17.log`, exit 0, `gate battery: all
+green` — ledger, wiki×3, ledger --check, reflint, display-gate, 20
+touched evidence legs incl. the filed hecke and tail_fed legs). **The
+display gate ran CLEAN: the 5.16 foreign ROUND-UP pair
+(moved_corner_residue_pincer :585/:54) now lists as ROUND-DOWN — the
+upstream repair landed with the 5.17 PREPARE merge; the 5.16 scoped
+waiver is RETIRED.** Deposits swept before the fingerprint (battery
+pycache ×4 trees; the hecke leg's default probe_output/ deposit inside
+the tracked evidence tree — regenerate-on-demand per fleet norm); L583's
+`results.json` timing-only battery drift restored to HEAD bytes (5.16
+precedent, via `git show HEAD:`). One lint repair of this seat's own
+entry (a bare matrix literal parsing as a wikilink — backticked). NO
+mint (L585–L586 and L668–L682 intact), no walling (the lead's dead
+status is a lead-ladder filing, not a door), no tier above 0 anywhere in
+the filed surface.
+
+**Fingerprint addendum (computed after all writes, 2026-07-31T09:04Z —
+the mid-iteration filing commit lands immediately AFTER this token, so a
+later re-run of the command hashes an emptied surface by design; the
+filing commit hash is recorded beside the outbox line and in the
+post-mortem):** token `d1f4ec35469aef0e341e765473ada77cccdb0076`, from
+the worktree root, exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

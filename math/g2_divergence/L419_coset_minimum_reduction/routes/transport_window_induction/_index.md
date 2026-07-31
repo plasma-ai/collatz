@@ -490,9 +490,16 @@ at every fixed (pair, sign, offset). Exhausting both multiplier
 signs and every admissible i, j >= 0 gives 1,580,062 candidate
 bounds; maximizing the legitimate bound at each offset and
 minimizing over the window produces zero aggregate improvements in
-all fourteen recorded (pair, sign) cells, with the binding offset
-always a window endpoint (t = 0 at sigma = +1, t = T at
-sigma = -1). At the three shallow pairs smaller representatives do
+all fourteen recorded (pair, sign) cells. No endpoint-only binder
+law follows: at (5,3)->(8,5) on the plus sheet, multiplier 3 is
+guard-admissible, gives z = [3*5]_13 = 2, raises the t = 0 bound
+from 3 to 8 (= y_0, tight), and leaves the aggregate at 3, attained
+only at the interior offset t = 1; across the three shallow pairs
+the optimized binder sits at the endpoint t = T uniquely on the
+minus sheet, while on the plus sheet the argmin is an interval —
+excluding t = 0 at (5,3)->(8,5), containing it non-uniquely at
+(8,5)->(19,12) (t in {0,...,3}) and (19,12)->(27,17)
+(t in {0,...,10}). At the three shallow pairs smaller representatives do
 exist — 2, 2, 283 at (5,3)->(8,5), (8,5)->(19,12),
 (19,12)->(27,17) — but they demand witnesses of bit length 5,
 1337, 649 against conductor bit lengths 4, 13, 23 and are
