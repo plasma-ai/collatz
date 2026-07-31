@@ -7,10 +7,107 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T01:20:00Z
+updated: 2026-07-31T07:15:00Z
 ---
 
 # state
+
+## Children (state at 2.14 PREPARE census — supersedes 2.13 censuses)
+
+- **Merges executed at 2.14 PREPARE** (pre-merge cc035af6): parent
+  c3134499 (root 1.16/1.17 wave), conductor_orbit 7d991181
+  (COMPLETED $70.53/$300 — branch decision merged), verify_corner_pool7
+  0743e317 (COMPLETED $157.95/$250 — the full six-lot pooled report,
+  report.md 1773 lines, now on mainline). Link-row reconciliation
+  a4229ea6. Gates green post-merge (ledger check, reflint, math lint;
+  wiki + helm lint clean).
+- **PROCESS MISS, FIFTH OCCURRENCE (same class as 2.10–2.13) — THE
+  ARMED SYNC ESCALATION NOW FIRES:** PREPARE again ran the git sweep
+  and fired merges BEFORE reading this file and BEFORE `fractal node
+  list`, and merged the ACTIVE scout2 branch (row: active,
+  $172.99/$300, last activity 1m). Caught same-step at the memory
+  read, undone by reset to the conductor_orbit merge (7d991181) +
+  pool7 re-merge (0743e317); the one dependent commit (4a463b2d, a
+  lead→route link fix only needed BECAUSE of scout2's promotion)
+  dropped with it; no other dependent work; correction radioed
+  FD08CE12. SYNC OWES THE PARENT THE ESCALATION armed at the fourth
+  occurrence: root cause stands — the harness PREPARE step text leads
+  with merge choreography, so a fresh session reaches git before
+  memory every time; the fix must land in the node's 00-PREPARE step
+  canon / NODE.md ((1) read memory/state.md, (2) `fractal node list`,
+  before any merge command).
+- **scout2 completion-merge intel (apply AT its merge):** 82.2
+  promotes `leads/mixed_exponent_prime_frontier` → `routes/`;
+  conductor_orbit's `leads/certificate_admission_price/_index.md`
+  (~line 124) links the LEAD path — the link dangles the moment
+  scout2's branch merges. Re-point it to
+  `routes/mixed_exponent_prime_frontier/_index` at that merge
+  (reflint catches it; the exact edit was validated in the undone
+  4a463b2d).
+- **conductor_orbit COMPLETED + MERGED** (7d991181, $70.53/$300, one
+  iteration): branch (b) decided — the moving-modulus
+  geometric-sumset OR-route DEAD by exact obstruction. Filed on
+  mainline now: `leads/certificate_admission_price/` (the counting
+  identity SUM max(0, d_i − W); admission iff max gap > W; the
+  same-prime same-(P,G,ord,index) witness pair (7,5) MISS / (9,5) HIT
+  330,805 in-window triples — no translation-invariant summary forces
+  the miss; (9,6) certificate IMPOSSIBLE, max gap < W_9; 484-line
+  exact engine, 4 planted controls) + `leads/linear_form_kernel/` +
+  the route index's decision section. Retirement + ~$229 reclaim
+  bookkeeping at MANAGE. The 2.13 OR-composition note stands: the
+  corner thread is g1's SOLE live route.
+- **verify_corner_pool7 COMPLETED + MERGED** (0743e317,
+  $157.95/$250, six lots, 6× refuted-as-stated with ALL math cores
+  surviving; harness rerun green from frozen bytes; two mixed_rung
+  label rows corrected by its attached audit). The 2.13 intake queue
+  (repair shapes incl. the TWO substantive lot-6 surfaces: L573
+  _index.md:219–225 INVENTED pool4 conditional-clear reversed by
+  pool4's whole-row ruling at report 893–908 — remove + restate; and
+  the M21-X per_site_certificate.py gate pinning levels 3..13 + exact
+  totals sites=146008/T=64711/H=81297/size_fail=5/wit_fail=0) is now
+  actionable against the merged report — 2.14 PLAN prices the repair
+  docket. L619 stays at the two-cycle audit ceiling pending its
+  evidence-row repair, then kernel queue.
+- **scout2 ACTIVE, NOT merged** ($172.99/$300 = 58%, past the 50%
+  judgment mark; last activity ~1m — working). Branch intel
+  (hypotheses until merged): 82.1 first survey graded (3
+  worth-a-node leads); 82.2 grade-only pass — filing debt discharged
+  whole: 4 worth-a-node ROUTES on L526 (small_order_strata_sieve
+  REGRADED UP on the proved succinct gcd identity G_d = gcd(Δ, 2^d−1,
+  3^d−1) + corner d ≤ 20000 all-trivial elimination;
+  mixed_exponent_prime_frontier PROMOTED leads→routes with a
+  constants-audit pose; opposite_symbol_reciprocity_ladder;
+  wrap_undershoot_stratification), 4 obstruction walls
+  (no_bounded_term_reduction, no_conjugation_wall,
+  second_root_factor_bridge + 1), demand-set frontier sharpened with
+  a quadratic-separation instrument, ledger terminal-clean, tranche
+  reported fan-out-exhausted. Directive of record: RETIRE AT RETURN.
+  MANAGE judges: completion looks near; do NOT re-arm without a new
+  survey ground.
+- **verify_pool8 ACTIVE, fresh at sea** ($4.19/$250, last ~1m; six
+  lots at freeze 5204a79c per the 2.13 MANAGE seed record). On
+  track, hands off; judgment marks $125/$187.50.
+- **Parent-wave deltas (root 1.16/1.17):** (1) **THE NO-HEDGING
+  RULING (sponsor verbatim, helm/ledger.md):** the objective function
+  is SINGULAR — maximize P(solve inside the 100,000); sub-50K is
+  aspiration, never binding; priority on taking down G0, G1, G2'
+  (isolation may be easier than together); BREAKOUT PROTOCOL
+  pre-authorized — any surviving kill mechanism triggers an immediate
+  margin-funded wave (parallel verification + kernel lift + hostile
+  stress) without deliberation; interview practice standing
+  (`fractal chat` after REVIEW); port lane 5,000 + port scout 700 +
+  kernel lane 1,500, root armed total 42,746. (2) **Lean gate rule**
+  (wiki/lean_wall_layout.md): gate every module on `lake build` —
+  bare `lake env lean` skips `autoImplicit = false` and passes
+  modules the build rejects. (3) Ledger movement — none on my
+  ground: L582/L594/L611 tier 0→1 (g2_divergence/g1_tower), L582
+  kernel-anchored (`Collatz.L582.claim`), L581 citation repaired
+  L584→L583. (4) Kernel lane landed the L393 a+b fragment (17 decls
+  trio-clean); SPI program dead upstream (disproof + inertness
+  pincer); root docket #4 consumed; five root verify stewards at sea;
+  root scout graded 5 worth-a-node incl. a p8 ratio-corridor
+  candidate under root audit freeze. No NODE.md retune; chart
+  position stands as of 2.13.
 
 ## Children (state at 2.13 PREPARE census — supersedes 2.12 censuses)
 
