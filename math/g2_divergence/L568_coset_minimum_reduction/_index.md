@@ -311,3 +311,29 @@ context, not consumption.
    zero-anchor coupling or the frequency-side h <= 2^{2S}/q). The
    E-4/imprimitive_telescope spawn ruling (the non-coprime compatibility
    fiber) rests at this front's pen, ranked into the next spawn wave.
+   SECOND CO-TENDING WAVE (port, adopted/ranked 135.1 into this same
+   obligation; same consumption fence):
+   [[g2_divergence/L568_coset_minimum_reduction/leads/import_triviality_frontier/_index|import_triviality_frontier]]
+   ADOPTED (the Burgess import bar strengthened -- the deepest published
+   selection-shaped control dies before the deep regime; generic-demand
+   refutation at 330 argmin exponents / 475 Zone-II heads;
+   decision-relevant to the G3/import frontier, ranked first of the
+   four),
+   [[g2_divergence/L568_coset_minimum_reduction/leads/r_shadow_law/_index|r_shadow_law]]
+   ADOPTED with grade (exact shadow-residue transport on
+   anchor_transport_inventory's three-field coordinate; the 61,380-cell
+   sweep is evidence-strength lead language, not a theorem),
+   [[g2_divergence/L568_coset_minimum_reduction/leads/selection_independent_floors/_index|selection_independent_floors]]
+   ADOPTED (per-slab supply cap + covering cardinality/height floors
+   close bounded and scale-matched selection; the surviving enemy shape
+   -- full-density described selection -- is the same enemy-space frame
+   as the census instrument's c = 2 flagship on the L528 board), and
+   [[g2_divergence/L568_coset_minimum_reduction/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover]]
+   RANKED behind the SVP refine on the hatch (its posed sub-problem, the
+   rung-uniform cover theorem, is spawn-material grade -- queued behind
+   E-4/imprimitive_telescope and the T8'(iv) quarter-cut in the next-wave
+   ranking). CONSUMPTION FENCE (restated 135.1): the pooled
+   verify-before-consume pass moved -- anchor_transport_inventory's lot
+   was displaced from pool8 by the (T6) swap and now rides pool9; both
+   waves' filings stay adoption-recorded, consumption-fenced behind that
+   lot.

@@ -1531,7 +1531,9 @@ quantifier, so this map warrants no claim about L528.
 Therefore this filing is ground gained and **not bar-passing**.  GAP A and
 L528 remain open.
 
-## Proposed door edits (parent's pen; proposal only)
+## Proposed door edits (ADJUDICATED ACCEPT and EXECUTED at the parent's
+## pen, 135.1 — the door page carries the condensed forms; this section
+## remains the full staged statements of record)
 
 Add to the banked-ground paragraph of the mod-2/parity-program door:
 

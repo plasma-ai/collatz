@@ -7,9 +7,14 @@ desc: |
   and audited. Stage (b) drafted and deepened
   fence-legally to a 223-rule compact typed local system with an
   unbounded binary quota tape plus a conditional one-way bridge
-  (quota gap certified by 3^3419 < 2^5419); the stage-(c) SAT
-  gate stands pending a hostile audit of the encoding-lemma and
-  bridge-scope notes.
+  (quota gap certified by 3^3419 < 2^5419). Stage-(b) verified at
+  lot grain by a blind steward (three lots): the quota-gap
+  certificate and the door bridge refutation-failed (bridge
+  one-way, conditional); the encoding-lemma lot refuted-as-stated
+  on ARTIFACT FIDELITY only (math core survived; the three
+  artifact defects repaired in place). The stage-(c) SAT gate
+  stands pending the quantified macro-step encoding lemma at
+  candidate-proof rung.
 tags: []
 sources: []
 status: open
@@ -174,12 +179,41 @@ before each computation (the FORMULATION files beside each leg).
   invariant and unique-carry lemma — unaudited — and isolates the
   remaining obligations).
 
+**Stage-(b) verification record (135.1, three lots adjudicated at the
+front's pen from a blind steward's independent cycle).** Lot 2 (the
+quota-gap certificate) and lot 3 (the door bridge): REFUTATION-FAILED —
+the exact inequality, both equivalences, and the conditional preload
+role survived independent exact recomputation and the consuming-site
+audit; the bridge is genuinely ONE-WAY and CONDITIONAL with its premise
+inventory disclosed (E′ not inverted) — survived-cycle marks, first
+independent cycle; neither verifies M2 nor strengthens the route beyond
+its tier-0 conditional wording. Lot 1 (the encoding lemma):
+REFUTED-AS-STATED on ARTIFACT FIDELITY ONLY — the 223-rule
+legal-boundary arithmetic and counter semantics SURVIVED the attacks;
+the three false evidence assertions at the audited pin were (i) the
+fresh wrapper's doubled producer path, (ii) a source digest pointing at
+an untracked prior-node scratch path, (iii) two cited rule JSONs never
+committed (regenerable by design). All three REPAIRED in place at this
+filing: `run_fresh_stage_a.py` repointed (runs whole: 2,360 rows
+regenerated and validated, mutation teeth rejected),
+`source_sha256.txt` converted to an annotated provenance record,
+`ENCODING_LEMMA_AUDIT.md`'s citations corrected to the committed
+compact family + regeneration commands. The repaired lot's fidelity
+re-verification is verify-pool material (named, not self-promoted).
+The steward's disjoint keeper harness is adopted at
+`evidence/stage_b/verify_lots/` and re-runs clean from the filed
+location (lots 2–3: zero false leaves; lot 1: the false leaves are
+exactly the pin-state artifact defects, preserved as the refutation
+record).
+
 What remains before stage (c): the quantified macro-step encoding
-lemma at candidate-proof rung; an independent hostile audit of
-`ENCODING_LEMMA_AUDIT.md` and `DOOR_BRIDGE_SCOPE.md` (the named
-next high-value action); then translation of the 223-rule system into
-the certificate-search format with the five mutation teeth retained.
-No SAT or interpretation search has run — the stage-(c) gate stands.
+lemma at candidate-proof rung (`ENCODING_LEMMA_AUDIT.md`'s candidate
+proof of the prefix invariant and unique-carry lemma is still
+author-recorded — the lot-1 cycle attacked the boundary arithmetic and
+artifacts, not that lemma); then translation of the 223-rule system
+into the certificate-search format with the five mutation teeth
+retained. No SAT or interpretation search has run — the stage-(c) gate
+stands.
 
 **Fence-legality.** The repunit brick is evaded by full-string state
 (no fixed-modulus closed dynamics); no equidistribution step

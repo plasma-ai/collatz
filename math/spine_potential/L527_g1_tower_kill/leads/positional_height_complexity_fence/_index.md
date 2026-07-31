@@ -483,8 +483,10 @@ do **no work** on this part of L527's supply class.
 > geometric growth); no claim is made for `DIV* ∧ H1` in general. (ii) The
 > plateau at `1.9141` is measured on `K ≤ 512` over 400,000-letter prefixes;
 > the next section states the floor as exactly `19/10` on the whole
-> single-zero eventually-strictly-increasing shape class (candidate proof),
-> with the finite-`K` ratios approaching it from below. (iii) **A lower-bound argument for the floor was conjectured and
+> single-zero eventually-strictly-increasing shape class (candidate proof);
+> the finite-`K` ratios along `K_i = d_i+2` sit strictly above `19/10` from
+> `i = 58` onward (the earlier from-below clause is refuted — see the
+> EXTREMAL block's repair). (iii) **A lower-bound argument for the floor was conjectured and
 > refuted by its own measurement**, and is recorded so nobody
 > retries it: the tempting claim is that every length-`K` window inside the
 > initial segment covering all blocks with `d_i ≤ K` is a distinct factor, giving
@@ -574,14 +576,24 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 `3/2` is the position floor, the `3/5` its inverse growth cap, and
 `9/10 = (3/2)·(3/5)`; the leading `1` is the single-zero boundary family.
 
-> **EXTREMAL (candidate proof + computational evidence).** `d_0 = 21`,
+> **EXTREMAL (candidate proof + computational evidence; approach clause
+> repaired at the regrade steward's exact finding).** `d_0 = 21`,
 > `d_{i+1} = ⌊(5d_i+2)/3⌋`: the word `W₅/₃ ∈ 𝒮` is `DIV* ∧ H1` (anchor drops
 > in `{0,1,2}`, all anchors pd, depths `d_i → ∞`; ones-density `→ 1`), its
 > factor count is **exactly** `1 + K + Σ_{i≥1, d_i≤K−2}(min(d_{i−1},
 > K−2−d_i)+1)`, and `liminf_K p(K)/K = 19/10` — the limit along
-> `K_i = d_i+2`, approached from below (finite-ladder deficit
-> `≈ (9/10)(3/5)^m`), with interior-phase maximum `1 + 15/16`. So `19/10` is
-> attained: the floor is exact on `𝒮`. The same phase analysis at general
+> `K_i = d_i+2`, with interior-phase maximum `1 + 15/16`. So `19/10` is
+> attained as that limit: the floor is exact on `𝒮`. The exact ratios at
+> `K_i = d_i+2` do **not** approach the limit from below: they are strictly
+> above `19/10` from `i = 58` onward — the independent repair-regrade
+> steward (`main.collatz.verify_fence_regrade`) exhibited the exact
+> counterexample at `i = 58`, refuting this page's earlier "approached
+> from below" clause and its `≈ (9/10)(3/5)^m` deficit gloss (the author
+> evidence leg had checked indices `i < 30` only, and the observed
+> below-and-ascending behavior does not persist; the limit value and the
+> floor are unaffected — the steward's keeper leg carrying the exact
+> computation is runnable under its node's `harness/`). The same phase
+> analysis at general
 > ratio `c < 5/3` gives `liminf p/K = 1 + min_φ[min(φ/c, 1−φ) + φ/(c(c−1))]`
 > — `2.222 (c=3/2)`, `2.026 (c=8/5)` — matching the measured sweep above and
 > explaining its plateau.

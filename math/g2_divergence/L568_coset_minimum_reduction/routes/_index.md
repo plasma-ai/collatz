@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T16:45:39Z
+updated: 2026-07-31T22:32:12Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -81,6 +81,15 @@ compatibility fiber on the doubled/multiples family, or the
 primitive-rung law with the witnesses as boundary stones.  Lead
 language throughout.
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover/]]: The non-lift selection hatch answered on its cover component: a
+congruence covering functional -- license anchors by the residue
+of their service exponent against a certified divisor of the
+period -- covers every offset with CRT-exact window counts, O(1)
+queries, sigma carried, sound at deep witnesses because it never
+reads lift.  Exact full-period record at two rungs; demand layer
+posed special-family-only.  Posed sub-problem: the rung-uniform
+cover theorem.  Lead language throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/omega_pair_lemma/_index|omega_pair_lemma/]]: Open route on the pair structure of the deep census: any two
 census members of one coset satisfy a four-monomial bounded-wrap
 S-unit pair equation over <2,3>, whose degenerate closure is
@@ -121,9 +130,14 @@ certificates (Yolcu-Aaronson-Heule). Stage (a) machine-checked
 and audited. Stage (b) drafted and deepened
 fence-legally to a 223-rule compact typed local system with an
 unbounded binary quota tape plus a conditional one-way bridge
-(quota gap certified by 3^3419 < 2^5419); the stage-(c) SAT
-gate stands pending a hostile audit of the encoding-lemma and
-bridge-scope notes.
+(quota gap certified by 3^3419 < 2^5419). Stage-(b) verified at
+lot grain by a blind steward (three lots): the quota-gap
+certificate and the door bridge refutation-failed (bridge
+one-way, conditional); the encoding-lemma lot refuted-as-stated
+on ARTIFACT FIDELITY only (math core survived; the three
+artifact defects repaired in place). The stage-(c) SAT gate
+stands pending the quantified macro-step encoding lemma at
+candidate-proof rung.
 
 ***
 
