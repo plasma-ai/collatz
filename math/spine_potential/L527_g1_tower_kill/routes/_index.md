@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T19:18:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -157,14 +157,16 @@ analytic envelope/complexity bounds for the four named families.
 Exact finite classifier validated through 200,000-letter prefixes
 (three-versus-one split). Tier 0.
 
-[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|event_stream_cap/]]: The RC-cap face of the event-stream law: the exact event
-dictionary v2(x_N+1) >= Lambda iff k_N = -q_N 3^{-O_N} mod
-2^Lambda, with supply ledger 2^N k_N = n + h_N, makes H1's depth
-demands, the pin-deficit ledger, and the reload phases one event
-type; the cap face states H1's schedule cannot be financed by a
-finite-support seed's digit ledger (= TIF*_min). The crude
-window-disjointness reading is dead, so the cap must quotient run
-clusters or prove an inter-event charge law.
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|event_stream_cap/]]: The event-stream RC-cap reading, closed after exact run-cluster
+maturation. The fatal obstruction is SUPPLY-ZERO: the supply
+coordinate k_N reaches the absorbing value zero by
+bit_length(n+1)+2 on every positive seed, so every supply-side
+cap is vacuous past that clock — for any quotient or transport
+law, not one. Both cluster quotients are kept as word-level
+records; h_N is identified with the tracking dictionary's
+representative stream by an exact criterion; the residue is the
+pin/address obligation in the 2-adic coordinate, with the
+archimedean size count proved unable to close it.
 
 [[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition/]]: Map: L527 in the (-1)-accumulation coordinate. Via L601 and the
 finite-support freeze, L527 follows from: no positive integer orbit
