@@ -10,7 +10,10 @@ desc: |
   convergent-denominator progression. Closes the burst gap's
   cumulative face onto one named object: the sqrt-occupancy law.
 tags: []
-sources: []
+sources:
+  - "C. Hercher, There are no Collatz m-cycles with m <= 91, J. Integer Seq. 26 (2023), Art. 23.3.5 = arXiv:2201.00406v3; Lemma 22 (held: math/library/collatz/cycles/hercher_2023_no_mcycles_91.pdf)"
+  - "J. Simons, B. de Weger, Theoretical and computational bounds for m-cycles of the 3n+1 problem, Acta Arith. 117 (2005) 51-70; elaborated v1.44 (2010) SS6.2 (held: math/library/diophantine/linear_forms/simons_de_weger_2010_mcycles_bounds.pdf) -- champion table reproduced at printed strength and retired as an import (even-index-only)"
+  - "D. H. Lehmer, Euclid's algorithm for large numbers, Amer. Math. Monthly 45 (1938) 227-233; R. P. Brent, Computation of the regular continued fraction for Euler's constant, Math. Comp. 31 (1977) 771-777 (the certified digits -> certified quotients template)"
 status: open
 created: 2026-07-30T04:30:00Z
 updated: 2026-07-30T04:30:00Z
@@ -62,16 +65,51 @@ Two lines follow (rearrangement: the k-th smallest of `‖nα‖` over
 `q_K ≤ X < q_{K+1}`, `a_max` the certified partial-quotient ceiling (the
 trichotomy route's certified-CF section; L328's harness, tier 1 behind
 the ladder; above the horizon the floor degrades polynomially through
-L328's measure, never vanishing). Certification state, honest: the
-raw-power harness certifies 14 terms today (`a_max = 23` through
-`q = 190537`, so `c = 2(a_max+2) = 50` there — 28× below Ellison's
-printed 1404), and the floor `F(D) ≥ ln2/(50·D)` is verified exactly,
-zero violations, on `13 ≤ D ≤ 3000` with the planted-quotient mutation
-firing (probe record); raw-power certification is infeasible past
-exponent ~10^7 (a `q > 10^100` certificate would need `10^100`-bit
-integers), so the deep horizon needs a certified-interval Lehmer-style
-CF route or a source-carried import of a published deep computation —
-an open route item, not a wall. QUADRATIC in N — on a full-density ramp
+L328's measure, never vanishing). Certification state: the raw-power
+harness certifies 14 terms (`a_max = 23` through `q = 190537`, so
+`c = 2(a_max+2) = 50` there — 28× below Ellison's printed 1404), and
+the floor `F(D) ≥ ln2/(50·D)` is verified exactly, zero violations, on
+`13 ≤ D ≤ 3000` with the planted-quotient mutation firing (probe
+record). **The deep horizon is closed in substance — the
+certified-interval Lehmer route, executed.** The mechanism is the
+corpus's own, already consumed at tier-1 rows twice (L376's evidence
+certifies the CF of L3 through index 530 by dual-bracket agreement on
+`tools.core.exactlog`'s exact enclosure; L372's necklace harness to
+depth 2997); its correctness rests on the cylinder form of a held
+published lemma (Hercher 2023, Lemma 22: an enclosure strictly inside
+a CF cylinder certifies the whole quotient prefix; lineage Lehmer 1938,
+Brent 1977). Executed at the full published-table horizon: 229,484
+certified partial quotients of L3 from a 786,432-bit enclosure computed
+by TWO independent certified sources (exact-rational atanh binary
+splitting with a three-line geometric tail lemma; MPFR directed
+rounding), lockstep-Euclid streams agreeing on their whole common
+prefix, verified in one shot by a division-free continuant cylinder
+straddle with a firing mutation battery (planted quotient errors
+shallow and deep all rejected). Cost law, measured: 3.427 bits/term,
+6.64 bits per decade of horizon, ~8 s total — the old raw-power wall
+(`10^100`-bit integers) was an artifact of materializing exponents; the
+interval route needs `~2·log₂q` bits. The certified all-parity champion
+ladder (n, a_n): (0,1), (3,2), (5,3), (7,5), (9,23), (14,55),
+(218,100), (230,964), (330,2436), (528,3308), (2764,4878), (4312,8228),
+(18287,24477), (21150,59599), (122416,104733), (169725,698813). The
+resulting **champion step law** — per window `F(D) ≥
+ln2/((a_{K+1}+2)·D)`, uniform headline forms `F(D) ≥ ln2/(114·D)` for
+ALL `D ≤ 1.31·10^106` (the entire q_217 consumption scale, 12× below
+Ellison) and `F(D) ≥ ln2/(1,397,630·D)` out to `5.30·10^118378` —
+versus the L328 fallback's 12.3 orders of floor lost per depth decade.
+The Legendre-rigidity rung family below deepens from 13 to 229,483
+certified rungs. Import disposition: the published champion table
+(Simons–de Weger 2005/2010 §6.2, held) is REPRODUCED exactly at printed
+strength (nine champion rows, three q-magnitudes — a fidelity
+certificate its printed-strength consumers inherit) and RETIRED as an
+import: the printed table is even-index-only by its authors' Lemma-9
+use, while the floor's window constant is parity-blind — the all-parity
+maximum over the same range is a_169725 = 698,813, 6.7× the printed
+104,733, so a trusting import would have been materially false for the
+floor. Champion honesty: no theorem bounds a_max(T) for L3; champions
+are empirical and Gauss–Kuzmin-typical on the certified range; the step
+law, not one uniform c, is the honest object, re-certified at every
+horizon extension. QUADRATIC in N — on a full-density ramp
 this is linear in X where the summed per-depth certified floor is only
 logarithmic: the count bound prices the k-th cheapest block at
 `k/(8q_{K+1})`, not at the worst case. Inhomogeneous variant at any fixed
@@ -181,14 +219,27 @@ never supplies the occupancy input.
 ## Posed sub-problem (mint-sized; no new imports)
 
 Mint the floor + stratification as one row with runnable evidence:
-(1) certify the ladder and `a_max` to the working horizon (the
-trichotomy route's certified-CF harness extension — shared cost);
+(1) the certified ladder to the working horizon — DE-RISKED, spec
+fixed: default evidence tier re-runs only in-corpus primitives
+(`log2_enclosure(3, 6700)` + the L376 dual-bracket pattern + the
+division-free continuant verifier) at horizon `10^1000` in under a
+minute; a `--deep` tier reproduces the full 229,484-term horizon
+(needs the three-line atanh tail lemma as a second in-corpus enclosure,
+or gmpy2 as substrate — both enclosures, prefix agreement demanded);
+acceptance battery, all demonstrated firing: raw-power anchor of the
+first 14 terms, filed `c = 50` reproduced below `q_13`, the SdW
+nine-row agreement, verifier rejecting planted single-term mutations
+shallow and deep, narrow-enclosure prefixes staying honest;
 (2) verify the floor and its sharpness enemy on exact integer brackets
 (`‖d·L3‖` via `3^d`-vs-`2^p` comparisons, no floats), including the
 rung-multiple stacking optimum; (3) the occupancy census above.
 Acceptance: zero floor violations on the battery; escape schedule
 charged linearly; record-margin schedules and staircase silent;
-mutation control (a planted wrong partial quotient) fires. Complementary
+mutation control (a planted wrong partial quotient) fires. The
+certified stream is simultaneously L618's index data at depth (every
+depth-continuant display poseable at certified indices `r < j ≤
+229,484` without materializing a 2-3 power) and the cross-level divisor
+law's enumeration input — one artifact, three consumers. Complementary
 fragment pairing: the trichotomy route's Fragment A (2-adic cap,
 polylog loss, g-bounded tails) and this floor (no gap hypothesis, dense
 ramps) have complementary failure modes — a consumer pigeonhole can run

@@ -44,7 +44,7 @@ statement: |
   an onset index, or the location of any exceptional solution.
   [map: none consumed -- pure Diophantine import row]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
 updated: 2026-07-30T07:37:07Z
@@ -216,9 +216,15 @@ count-only scope; those survived the stated attacks."  The pass's keeper
 harness is adopted under `evidence/verify/` (structurally disjoint:
 prime-factor synthesis and a balanced product tree, fraction-free rank
 elimination, closed-form anchor generation; three named failing inputs).
-The row stays proved, tier 0, as repaired; the pooled post-repair
-re-verification (docket #7: L610–L613 with L591's repaired clauses) is
-the named next gate.  Statement-fidelity pass run: every quantifier,
+The named gate is now PASSED: the pooled post-repair re-verification
+(the regrade-wave docket, isolated blind pass at its recorded pin)
+adjudicated this repaired row REFUTATION-FAILED whole — the carrier-seam
+disclosure matches the authenticated sources, the ESS and
+Evertse–Győry transcriptions and specialization survived, all
+reproducibility notes reran as stated, and no load-bearing dependency
+was found. The row is asserted tier 1 by the commissioning front —
+never by the author's seat — with the root countersign flagged on the
+radio.  Statement-fidelity pass run: every quantifier,
 hypothesis, and constant in the repaired statement traced to its
 source-transcription or evidence line; no orphan claims.
 
@@ -242,8 +248,5 @@ in this corpus.
 
 **Next:**
 
-1. The re-verification pass on the repaired row (pooled with the
-   docket's repaired rows: L610, L612, L613, and L591's repaired
-   clauses).
-2. Consume the interface only through a separately proved fixed-group,
+1. Consume the interface only through a separately proved fixed-group,
    nondegenerate, injective normalization.

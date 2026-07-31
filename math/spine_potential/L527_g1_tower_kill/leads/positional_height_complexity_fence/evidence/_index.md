@@ -1,7 +1,20 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence
 desc: |
-  Exact evidence for the positional height-complexity fence. main.py (no
+  Exact evidence for the positional height-complexity fence.
+  fhi_main.py (no arguments, exit 0 = green, CHECKS=9): LEMMA 2' against
+  every window of every length on seven structurally different words;
+  LEMMA 1' on the same; COROLLARY R' at t in {4,8,16,32,64}; the exact
+  suffix-multiplier identity at 18 sample N per word; the least-good-q
+  table rows (the no-argument gate covers 2 <= K <= 7; the K = 8 row
+  reproduces via fhi_main.py <out.json> 8, ~6 min, deliberately not the
+  gate). fhi_dictionary.py (no arguments, exit 0 = green, CHECKS=10):
+  THEOREM D' both bounds at every N over every factor on ten words, no
+  floating-point log2(3) -- every comparison an exact Fraction
+  comparison -- with four controls pinning the statement's shape (the
+  half-coefficient mutation, the (1+O_N) mutation, the per-time
+  all-window regression on 0^m 1 words, the H*-form control).
+  main.py (no
   arguments, exit 0 = green): three independent computations of the
   positional height H_w agree (cylinder carry, P(1+S), seed-1 trajectory);
   LEMMA 1's exact integer ceiling on five structured and pseudorandom
@@ -29,12 +42,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T20:28:07Z
-updated: 2026-07-30T21:30:09Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence
 
 [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/fhi_dictionary.py|fhi_dictionary.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/fhi_main.py|fhi_main.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/main.py|main.py]]: ...
 
@@ -52,7 +69,11 @@ Run from this directory:
 python3 main.py              # the fence, its two branches, and the L614 boundary
 python3 vacuity_probe.py     # the measured H1 slope plateau on the single-zero shape
 python3 slope_floor_probe.py # the proved 19/10 floor: extremal, closed form, DP, probes
+python3 fhi_main.py          # LEMMA 1'/2', COROLLARY R', the least-good-q rows (K <= 7)
+python3 fhi_dictionary.py    # THEOREM D' both bounds, four shape-pinning controls
 ```
+
+The `fhi_*` drivers print `CHECKS=9 FAILURES=0` and `CHECKS=10 FAILURES=0`.
 
 Expected tails:
 

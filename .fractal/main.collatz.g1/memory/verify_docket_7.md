@@ -17,7 +17,51 @@ updated: 2026-07-30T19:40:00Z
 
 # verify_docket_7
 
-**Status: SPAWNED + STARTED at COMMIT 3.11** (steward
+**Status: RETURNED + GRADED + RETIRED at MANAGE 3.12** (merged clean at
+this seat; report `.fractal/main.collatz.g1.verify_regrade_wave/REPORT.md`,
+1052 lines, both waves; $55.20/$150; zero unmerged commits; audit
+survived on the steward's own ledger). All five verdicts graded
+ACCEPTED from the report:
+
+- **L591 refuted-as-stated** — surface only: a direct dependency
+  contradiction (the card's depends_on vs its notes) + a generated
+  reproducibility note claiming source-byte certification on a run
+  that explicitly skipped it; the imported theorems, danger-site
+  specializations, consumer interfaces, and the repaired degenerate
+  item 5 ALL survived. Repair = 3.13 REVIEW, quoted shapes from the
+  report's (b)/(c)/(d).
+- **L610 refuted-as-stated on the batch rule ALONE** — the old
+  interval-direction defect does not reproduce, Leg A stands, the L591
+  conditionals are stated, the two-run ceiling survived; the only
+  failure is the batch-internal edge to L591's verdict. NO card edit
+  owed; the row clears through L591's repair + a re-verify row
+  (docket #9 pool).
+- **L611 REFUTATION-FAILED whole → BOOKED proved|1** (card + ledger
+  moved at this seat; root countersign flagged, rides the 3.12
+  outbox with L594's).
+- **L612 refuted-as-stated** — surface only: the twice-stated,
+  ledger-contradicted description of L580's standing (the card says
+  ledger column 0; L580 is tier 1); the repaired modulus, fixed-span
+  count, uniform window law, return-gap quantile, and conditional
+  edges survived. Repair = 3.13 REVIEW (fix the two live-standing
+  sentences).
+- **L613 refuted-as-stated** — one REAL mathematical defect in a side
+  sentence: the finite extremal word cannot have equal symbol
+  multiplicities for any D > 1 (excise/correct that sentence), plus
+  the false L580 live-standing description and the L612 batch edge;
+  the even-M threshold, finite/infinite scoping, conditional pair
+  count, diversity, record law, and Eulerian pair inventory survived.
+  Repair = 3.13 REVIEW per the report's quoted shape.
+
+Freeze on L610–L613 + L591 (e) + the three weld leads LIFTED by this
+grading (repairs may land at 3.13 REVIEW). Spares s1–s6 unreached,
+handed up by name — folded into docket #8's spec (its memory page).
+Repair queue = 3.13 REVIEW first items: L591, L612, L613 (L610 needs
+nothing).
+
+**Original commissioning record below, kept for the record.**
+
+**Status at spawn: SPAWNED + STARTED at COMMIT 3.11** (steward
 `verify_regrade_wave`; freeze pin 73184abac139bc17170eb233fae1fc499986b086
 = the 3.11 iteration commit, filled in 00-PREPARE and NODE.md; steps
 byte-identical to the battery-verified docket-#6 seed except the pin

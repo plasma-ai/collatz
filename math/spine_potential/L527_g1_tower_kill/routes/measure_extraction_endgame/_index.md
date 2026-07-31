@@ -79,3 +79,18 @@ the filed entry, no direct horn use of q-machinery. Standing kill test:
 if the base construction's non-author audit falls, the measure falls
 with it; if the two-form nonvanishing fails on the machine leg, the
 endgame needs the per-n alternative form before any pricing use.
+
+## Owner's grade (the owning front)
+
+**ADOPTED, GATED (owner's pass).** The gate is the page's own: the
+tschakaloff base construction's non-author audit — until it returns,
+this route informs and nothing prices on it. Owner's addition, binding
+at graduation: a finite 2-adic irrationality measure is (i)-shaped in
+the door's Ψ-form vocabulary
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]],
+the bar's ledger) — before any instrument use or spawn, its (ii) must be
+computed: whether sup of the supplied obstruction on the residual cell
+survives the height-arrival diagnosis (bind at scale K before the
+orbit's height reaches 2^K). A measure whose reach is capped by the
+realizer's own scale joins the ledger's failed suppliers, not the
+missing object.

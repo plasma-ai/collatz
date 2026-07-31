@@ -15,6 +15,68 @@ updated: 2026-07-30T20:59:42Z
 
 ***
 
+## 60.2
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own
+identity states.
+
+Timestamp: Fri Jul 31 00:11:51 UTC 2026
+
+**Central claim:** the lever-(c) wall's theorem legs — E3's height ceiling
+(`h_j = v_3(gamma_j - gamma*_{t_j}) <= D_j + O_alphabet(1)`, hence the
+Bugeaud-hugging stratum is EMPTY on every non-near-critical alphabet,
+including both route alphabets by exact integer comparison) — standing on
+claim 1 (the constructed infinite bounded-dodging corner enemy, `Q_0=CA`,
+`Q_1=CB`, `h_j <= 4`) and claim 3 (the middle-band witness): the basis on
+which lever (c) files as WALLED-AS-FRAMED this iteration.
+
+**Verdict: SURVIVED** (not refuted by this pass; hygiene, not a tier).
+
+Concrete reason: (a) independent recomputation — I wrote a fresh checker
+(`tmp/review/review_audit_60_2.py`, no constant or routine from any prior
+driver) whose printed output read this pass is `REVIEW AUDIT: ALL CHECKS
+PASS` (27 checks): E3 ceiling excess `<= 0` on five stress words including
+the middle band and the TM separator member; the proof's carry bound
+`Gamma_j <` pre-step ledger sum; the per-letter hugging exclusions
+`3^{2900d} > 2^{2900(d+g)+d}` for A/B/C with `(53,31)` supercritical and
+permitted (the criterion is non-vacuous); C4's constant attribution
+(letter C fails `>= 136/875`, the middle-band word attains it —
+`3^{6125} > 2^{9702}` exact); claim 1 exhaustive at my own scope (1,024
+length-10 codes, 20,480 letter prefixes, max `h = 4`) with the TM member's
+corner package; claim 2's carries `3500387/3092579` re-derived from the
+deposit recursion with `v_2(a_i-1) = 4` (zero margin) and
+`1594323^9 < 2^190` exact. (b) argument walk — E3's proof re-derived from
+the stated rule: `v_3(Q_t) = 0` (`2^{d+g} - 3^d != 0 mod 3`), nonvanishing
+of `Q_t c_j - P_t 2^{N_j}` from plus-lane sign separation
+(`gamma_j > 0 > gamma*_t`, supercritical), `c_j < L 3^{D_j}` from the
+convergent ledger, `2^{N_j} < 3^{D_j}` from `rho_j > 0`. Sound. One false
+alarm was mine: my checker's first ledger-bound run failed on 4/5 words
+because I summed post-step ledger terms where the proof's increments are
+scaled by the pre-step term (`rho_0 = 0` contributing 1); corrected to the
+proof's stated indexing, all pass — the proof was right, my check was
+stricter than the claim.
+
+Chain integrity this iteration: all three records stamped `60.2`;
+CONVERGENCE's model stamp (claude-opus-5) matches the deployed
+04-CONVERGE.md pin; RESOLUTION's (claude-fable-5) matches 05-RESOLVE.md;
+ATTACK's codex seat corroborated by CONVERGE from `codex.err` timestamps
+inside its window. No record failures. RESOLUTION spot-checked before
+filing on it (its 39/39-pass leg's key facts re-derived above by my own
+code: the macro carries, the zero-margin `v_2(a_i-1)=4` step it
+mutation-confirmed, and C4's exact constants).
+
+**Fingerprint (computed after all writes):** `775b7eb2eb39eee324757b3d88c137b486c002ff`
+
+Exact command run (from the worktree root):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## 60.1
 
 Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own

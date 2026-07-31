@@ -7,7 +7,8 @@ at the rung-transfer dossier's witnesses (raw carry = r + lambda D_p at each);
 the beta-general guarded census of the canonical-range and exact-drift clauses;
 the fixed-window vacuity; the anti-telescope guard monotonicity; the redundancy
 of gcd(e', D_p) = 1; the minimal-hypothesis floor for a general denominator;
-denominator rigidity against the whole coset-representing family; and the
+denominator rigidity within the scanned multiplier box (the exhaustive
+seven-pair census is evidence/denominator_census.py); and the
 exponent census of the floor against the exact guarded minima.
 """
 
@@ -188,9 +189,9 @@ for idx in range(2, len(SPINE)):
             improved += 1
         exponents.append((P, C, sg, old.bit_length() / d.bit_length(),
                           true_min.bit_length() / d.bit_length()))
-check("denominator rigidity: no coset-representing z beats z = D_p on any cell",
+check("denominator rigidity (scanned box i <= 30): no scanned z beats z = D_p on any cell",
       improved == 0, "0 of 14 (pair,sign) cells improve")
-check("the floor's exponent is 1 - log D_p / log D and stays below the true minimum",
+check("the floor's bit-length ratio stays below the true minimum's on every cell",
       all(fl <= tr for _, _, _, fl, tr in exponents),
       "; ".join(f"{P}->{C} s={sg:+d}: {fl:.3f} vs {tr:.3f}" for P, C, sg, fl, tr in exponents[:4])
       + " ...")

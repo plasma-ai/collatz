@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:56:00Z
-updated: 2026-07-30T01:32:13Z
+updated: 2026-07-31T02:44:26Z
 ---
 
 # wall/wallb/d1/L261_cf_ladder/doors
@@ -27,7 +27,7 @@ fixed profile — is untouched and joins F1's unbounded-discrepancy residue.
 integral orbit tail realizes any slope-1/L3 mechanical word) is
 proved at tier 1 by L362; the door's live content was the
 finite-window values form with effective per-rung ceilings, and
-L584 now carries it at every scale and every intercept -- (R-a)
+L583 now carries it at every scale and every intercept -- (R-a)
 and (R-b) both dissolved, not proved. What remains open here is
 refinement only; the enemy-space frontier moved to the band-wide
 half (h2_cap_div) and the entropic bulk.

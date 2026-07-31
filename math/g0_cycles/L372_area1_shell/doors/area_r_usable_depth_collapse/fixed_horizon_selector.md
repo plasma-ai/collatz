@@ -24,7 +24,12 @@ updated: 2026-07-30T17:33:52Z
 
 # The renewal selector at adjacent, two-step, and fixed horizon
 
-**Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
+**Standing: tier 0; one independent fresh-context adversarial verification
+cycle survived** — the pooled DE-docket verification returned
+**refutation-failed** for the page's three conditional selector
+implications (m = 2 and m = 3 closures and the fixed-m k_m/J_m bounds,
+confirmed by disjoint exact reproduction; the verdict report lives with
+the verifying steward's records). Candidate proof awaiting
 adversarial audit. Consumes L328 at its live tier and the (S1)/(S2)/L618/
 selector package at their tier-0 candidate standing. This page carries the
 adjacent, two-step, and fixed-horizon results as one dossier: they share

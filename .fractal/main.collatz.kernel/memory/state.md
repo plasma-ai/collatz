@@ -8,33 +8,43 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:06:47Z
-updated: 2026-07-31T00:06:47Z
+updated: 2026-07-31T04:43:21Z
 ---
 
 # state
 
-## Phase-1 target board (as of 70.1 REVIEW)
+## Phase-1 target board (as of 70.3 REVIEW)
 
 | target | status | detail |
 | --- | --- | --- |
-| L582 | **kernel content LANDED tracked; triple STAGED** | `Content.lean` (whole four-clause content, plain-namespace) + `D3Bridge.lean` filed at `lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/`, manifest regenerated (3297 constants / 99 modules / 25 claims, AUDIT PASS). Triple (Statement/Proof/Fidelity) in the node dir's `staged/l582/` (beside `memory/`, outside the wiki) with digests + landing procedure; blocked only on the cross-pen `lean:` pin (p6 asks in flight). Statement correspondence audited clause-by-clause by CONVERGE, spot-walked by RESOLVE, fresh-read by REVIEW: faithful, zero drift found. |
-| L683 | **leaf to spawn (MANAGE 70.1)** | Dossier-first lift-or-wall charter, $200 tranche, plan 70.1 §6. Seed must carry the dependency-fence line: L683's page declares NO `depends_on`, so its eventual claim surface must close over `Collatz/Core/` + Mathlib only — any `Collatz.L<m>.*` constant (definitions included) in the closure puts an undisclosed manifest row and fails reflint. |
-| L581-PI | untouched (by design) | Next PLAN prices it from 70.1 calibration. Live row tier 0; PI warrant = verify_second_cycle Lot 3, frozen `_index.md:24-32`. Its `depends_on` rows (L325, L326, L362, L584) have NO kernel surface — a conditional (hypothesis-form) fragment landing is forced, not preferred; kernel-scope disclosure required. |
-| L393(a)+(b) | untouched (by design) | Same forced-conditional situation: all six `depends_on` rows kernel-absent. Statement as repaired at pin `363fde28` (page byte-unchanged since). Re-check the live row before building — g2p grading may still be in flight. |
+| L582 | **KERNEL TRIPLE LANDED** (70.2) | `lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/` under root grant `51FAA0B7`, `lean: Collatz.L582.claim` pin applied. Remaining for tier 2: the root-commissioned non-author fidelity audit — auditor reads `staged/l582/`. Never say "tier 2" from this lane. |
+| L581-PI | **KERNEL CONTENT LANDED** (70.2, hypothesis-form fragment) | Three modules at `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/`; zero claim surface by design. Audit SURVIVED (audits.md 70.2). Correspondence at `staged/l581_pi/`. Remaining lift below it is L326 itself (separate pose, not Phase 1). |
+| L393(a)+(b) | **KERNEL CONTENT LANDED** (70.3, hypothesis-form fragment) | Three modules at `lean/Collatz/G2Divergence/L393_ExactFactorization/` (Definitions/Factorization/FakeDiv, 17 load-bearing decls, trio axioms, zero claim surface — clauses (c)+(d) permanently out of fragment scope, no `lean:` pin, no grant application consumed). Both (b) sentences exact (fake-DIV emptiness one-direction-only; dip cost `3 * Real.log 2 * (d − W − log₂ x₀)`); (a)'s factorization has NO fake-DIV premise in its type. Audit SURVIVED (audits.md 70.3: hand-transcription probe + three prior purged-clone reproductions). Correspondence at `staged/l393/`. g2p courtesy radio `E94A9BF8`. Remaining for the row: the root-commissioned fidelity audit; the row stays tier 0 (g2p's grading still in flight — live row showed one survived cycle at 70.3). |
+| L683 | **open — O3 construction leaf commissioning (70.3 MANAGE)** | 70.3 PLAN disposition: SPAWN `l683o3` ($260 tranche) rather than lane-level WALL. CONVERGE 70.3 §5 (RESOLVE-adjudicated ADOPT, staged at `tmp/resolve/promote/l683o3_seed_amendment/`) amended the charter: mission = discharge ANY of **`GT6Census` (recommended)** / `GT6DyadicEventual` / `GT6Dyadic` — all three reductions to `GarciaTalFloor` are machine-proved (`L683QualitativeTarget.lean`, sha `154a5c0e…68bb`, compiles in two independent clones, trio axioms). Pre-flight facts for the seed: staged l683 drafts have NO ROT vs current HEAD; the synchronized-pigeonhole checkpoint is the leaf's FIRST checkpoint (merge-free-only pigeonholes are an architectural dead end — the reduction needs synchronized collisions on the orbit range); `GT6Dyadic`'s explicit form is vacuous for `29 ≤ j ≤ 4032` (bite threshold j = 4033) — the qualitative `GT6Census` avoids ~4000 vacuous cases and all explicit-constant analysis. After the leaf: assembly + triple conversion under a grant application is this lane's REVIEW work, from staged bytes only. |
 
 ## Live blockers
 
-- **The `lean:` pin (Seam A):** no triple can COMMIT green until the
-  target page carries `lean: Collatz.L<id>.claim`. Repair rehearsed
-  green at tier 1 (one frontmatter line + `tools ledger`, one ledger
-  cell). Two p6 asks to `main.collatz` in flight (PLAN 70.1;
-  CONVERGE 70.1 id `C958F36D`). MANAGE relays any reply.
-- **The dependency fence (Seam B):** manifest `depends` records ANY
-  `Collatz.L<m>.*` constant in a claim's closure (definitions too);
-  reflint gates it against the page's `depends_on`. Per-target
-  consequences on the board above.
+- **display-gate RED on this branch** (upstream defect, radioed
+  `4245009B` p6): 2 ROUND-UP displays at
+  `math/spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/`
+  (`_index.md:359`, `evidence/main.py:54`) arrived with the 1.15/1.16
+  parent merge — not on this branch at 70.2 close. This lane's math/ is
+  read-only; the fix is g2p's/root's. Blocks the battery's exit 0 (all
+  gates before display-gate run green), hence blocks completion
+  requirement 2 until repaired upstream. Re-check each PREPARE.
+
+- **Root grant `51FAA0B7`:** applications remain; only TRIPLES consume
+  one (L683's future conversion will; L393 consumed none). Conditions
+  per application: tier cell untouched; courtesy radio to the owning
+  front same iteration; full battery green before COMMIT.
+
+- **The dependency fence (Seam B):** unchanged — plain decls only, no
+  `Collatz.L<m>.*` constants in any closure (L393 landed within it;
+  import allowlist machine-checked).
 
 ## Calibration headline
 
-An L582-class lift (mechanical, dependency-resident) costs ≈$55
-own-thread end-to-end, not the ≈$126 priced — see calibration.md.
+Forced kernel lifts keep running ~0.4× priced ATTACK (L393: $12.48 vs
+$30, after one unpriced exit-143 retry); verification legs ~0.7×;
+RESOLVE scales with filing decisions rebuilt, not attack size. See
+calibration.md.

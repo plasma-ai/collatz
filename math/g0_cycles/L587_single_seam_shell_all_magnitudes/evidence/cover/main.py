@@ -1,6 +1,10 @@
 """Exact evidence: the single-seam shell at every magnitude (L587).
 
-Self-contained, standard library only, exact integer arithmetic throughout.
+Self-contained, standard library only. Divisibility and certificate
+checks are exact integer arithmetic; the continued fraction, alpha, and
+log_3 seeds are derived from fixed-precision Decimal.ln() approximants
+(exact operations on uncertified approximants, not certified
+transcendental comparisons).
 Nothing is sampled: at each tested level every absolute cyclic seam (wrap
 included) and both signs are exhausted, and every certificate that fires is
 re-checked against the exact integer it claims to bound AND against direct
