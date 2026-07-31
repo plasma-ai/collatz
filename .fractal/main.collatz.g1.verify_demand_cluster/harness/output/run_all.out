@@ -1,0 +1,64 @@
+=== leg_c0chain.py ===
+PASS binary lifting gives every residue exactly once at N=1 -- {'words': 2}
+PASS binary lifting gives every residue exactly once at N=2 -- {'words': 4}
+PASS binary lifting gives every residue exactly once at N=3 -- {'words': 8}
+PASS binary lifting gives every residue exactly once at N=4 -- {'words': 16}
+PASS binary lifting gives every residue exactly once at N=5 -- {'words': 32}
+PASS binary lifting gives every residue exactly once at N=6 -- {'words': 64}
+PASS binary lifting gives every residue exactly once at N=7 -- {'words': 128}
+PASS binary lifting gives every residue exactly once at N=8 -- {'words': 256}
+PASS binary lifting gives every residue exactly once at N=9 -- {'words': 512}
+PASS binary lifting gives every residue exactly once at N=10 -- {'words': 1024}
+PASS R_N=M iff 2^N>M on seeds 0..256 (direct lifted residues) -- {'mismatches': []}
+PASS standing boundary family stabilizes at its exact bit threshold -- [{'seed': '2^12-1', 'R_before': 2047, 'R_at': 4095, 'R_after': 4095, 'threshold_ok': True}, {'seed': '2^12-3', 'R_before': 2045, 'R_at': 4093, 'R_after': 4093, 'threshold_ok': True}, {'seed': '2^12-5', 'R_before': 2043, 'R_at': 4091, 'R_after': 4091, 'threshold_ok': True}, {'seed': '2^16-1', 'R_before': 32767, 'R_at': 65535, 'R_after': 65535, 'threshold_ok': True}, {'seed': '2^16-3', 'R_before': 32765, 'R_at': 65533, 'R_after': 65533, 'threshold_ok': True}, {'seed': '2^16-5', 'R_before': 32763, 'R_at': 65531, 'R_after': 65531, 'threshold_ok': True}]
+PASS the explicit pair code round-trips on all cylinders N<=12 -- []
+PASS for N>=2 its exact length satisfies L<=log2(R+1)+8log2N -- []
+PASS FAILING INPUT detected for the filed all-N coding inequality -- {'input': 'N=1, R_1=0 (the all-zero word, realized by M=0)', 'filed_rhs_bits': 0, 'universal_prefix_free_K_lower_bound': 1, 'explicit_pair_code_bits': 2, 'repair': 'add O(1), use log2(N+1), or state N>=2'}
+PASS zero-carry mutation is rejected -- {'failing_input': 'word=(1), N=1', 'direct_residue': 1, 'C_N=0 mutation': 0}
+PASS non-strict stabilization-threshold mutation is rejected -- {'failing_input': 'M=8,N=3', 'wrong_mutation': '2^N>=M implies R_N=M', 'R_N': 0}
+CHECKS=17 FAILURES=0
+=== leg_propw.py ===
+PASS anchor scores strictly decrease by the filed exact formula -- {'first_delta': -7, 'last_delta': -603}
+PASS all anchors are pd and Q_i=3d_(i+1)-2 tends upward on the tested prefix -- {'first_Q': 13, 'last_Q': 907}
+PASS each d>=4 endpoint multiplier exceeds 1 and 2^(0.33d) exactly -- {'range': 'd=4..300'}
+PASS direct factor census stabilizes after the depth-K region is passed -- {'counts': {8: 12, 12: 33, 16: 63, 24: 147, 32: 263, 48: 591, 64: 1047, 80: 1631, 96: 2343, 112: 3183, 128: 4151}}
+PASS FAILING INPUT detects the uncorrected two-zero offset count -- {'failing_input': 'd=4,K=10,offset=0', 'second_zero_index': 10, 'last_included_index': 9, 'required_fence': 'K>=2d+3'}
+PASS corrected count plus the one-zero family proves p(K)>K^2/8 for K>=13 -- [{'K': 13, 'two_zero': 11, 'at_most_one_zero': 14, '8*lower-K^2': 31}, {'K': 14, 'two_zero': 11, 'at_most_one_zero': 15, '8*lower-K^2': 12}, {'K': 32, 'two_zero': 110, 'at_most_one_zero': 33, '8*lower-K^2': 120}, {'K': 64, 'two_zero': 486, 'at_most_one_zero': 65, '8*lower-K^2': 312}, {'K': 128, 'two_zero': 2006, 'at_most_one_zero': 129, '8*lower-K^2': 696}, {'K': 400, 'two_zero': 19890, 'at_most_one_zero': 401, '8*lower-K^2': 2328}]
+PASS all factors used in the repaired lower bound occur -- [{'K': 13, 'certified': 25, 'actual': 40}, {'K': 16, 'certified': 35, 'actual': 63}, {'K': 32, 'certified': 143, 'actual': 263}, {'K': 64, 'certified': 551, 'actual': 1047}, {'K': 96, 'certified': 1215, 'actual': 2343}, {'K': 128, 'certified': 2135, 'actual': 4151}]
+PASS exact powers verify log2 F(K)>K^2/26.7-K on the swept addresses -- [{'K': 32, 'p(K)': 263, 'exact_power_inequality': True}, {'K': 48, 'p(K)': 591, 'exact_power_inequality': True}, {'K': 64, 'p(K)': 1047, 'exact_power_inequality': True}, {'K': 80, 'p(K)': 1631, 'exact_power_inequality': True}, {'K': 96, 'p(K)': 2343, 'exact_power_inequality': True}]
+PASS computable generator agrees with closed endpoint formula at N=1 -- {'prefix_length': 1, 'failing_input': 'replace the block-ending zero at position 4 by one'}
+PASS computable generator agrees with closed endpoint formula at N=10 -- {'prefix_length': 10, 'failing_input': 'replace the block-ending zero at position 4 by one'}
+PASS computable generator agrees with closed endpoint formula at N=100 -- {'prefix_length': 100, 'failing_input': 'replace the block-ending zero at position 4 by one'}
+PASS computable generator agrees with closed endpoint formula at N=1000 -- {'prefix_length': 1000, 'failing_input': 'replace the block-ending zero at position 4 by one'}
+PASS computable generator agrees with closed endpoint formula at N=5000 -- {'prefix_length': 5000, 'failing_input': 'replace the block-ending zero at position 4 by one'}
+PASS standing boundary family supplies computable non-TENDING controls -- [{'seed': '2^12-1', 'reached_1': True, 'steps': 101}, {'seed': '2^12-3', 'reached_1': True, 'steps': 44}, {'seed': '2^12-5', 'reached_1': True, 'steps': 82}, {'seed': '2^16-1', 'reached_1': True, 'steps': 86}, {'seed': '2^16-3', 'reached_1': True, 'steps': 105}, {'seed': '2^16-5', 'reached_1': True, 'steps': 105}]
+PASS constant-depth generator mutation is rejected -- {'failing_input': 'replace d<-d+1 by d<-d', 'Q_tail': [10, 10, 10], 'scores_still_decrease_but_clearance_does_not_tend': True}
+CHECKS=15 FAILURES=0
+=== leg_psilock.py ===
+PASS anchor-jump reproduction sees exactly 28,133 pd anchors with Q>0 -- {'anchors': 28133, 'seeds': 4000}
+PASS Psi_lock holds exactly on every reproduced row -- {'violations': 0}
+PASS the 5d>=Q citation holds at each anchor's own run point -- {'violations': 0}
+PASS M+S<=M(1+S) and S>=0 hold exactly for M>=1 -- {'violations': 0}
+PASS Observation Z's exact cap and its M/m+1/(mH) expansion hold -- {'violations': 0}
+PASS exact maximum Psi_lock/M is 1/7 at seed 7 -- {'max_ratio': '1/7', 'seed': 7, 'r': 0}
+PASS small-mantissa calibration reproduces exactly -- {'n_m1': 557, 'max_m1': '1/7', 'n_m8plus': 10077, 'max_m8plus': '1/17'}
+PASS standing boundary family passes the same independently detected lock -- [{'seed': '2^12-1', 'tested_rows': 15, 'all_lock': True}, {'seed': '2^12-3', 'tested_rows': 4, 'all_lock': True}, {'seed': '2^12-5', 'tested_rows': 12, 'all_lock': True}, {'seed': '2^16-1', 'tested_rows': 10, 'all_lock': True}, {'seed': '2^16-3', 'tested_rows': 10, 'all_lock': True}, {'seed': '2^16-5', 'tested_rows': 16, 'all_lock': True}]
+PASS divisor-5 mutation is rejected on a named real anchor -- {'mutation': 'replace ceil(Q/5) by Q', 'failing_input': {'seed': 27, 'r': 14, 'd': 3, 'Q': 10, 'H': '76139/8192', 'mutated_psi': '8380416/76139'}}
+PASS Observation-Z scope inventory detects the extra L579 hypotheses -- {'cap_supplies': ['bounded_m_subsequence'], 'L579_tail_exclusion_requires': ['bounded_gap_tail', 'bounded_m_tail', 'consecutive_tail'], 'failing_reading': 'the cap alone says L579 excludes every bounded-bank recurrence'}
+CHECKS=10 FAILURES=0
+=== leg_thmq.py ===
+PASS Q1 recovery values and the two-arc cut agree by exact powers -- [{'j': 4, 'D_j': 7, 'values': [6, 7], 'arc_code_exact': True}, {'j': 20, 'D_j': 35, 'values': [34, 35], 'arc_code_exact': True}, {'j': 50, 'D_j': 86, 'values': [85, 86], 'arc_code_exact': True}, {'j': 80, 'D_j': 137, 'values': [136, 137], 'arc_code_exact': True}, {'j': 96, 'D_j': 165, 'values': [164, 165], 'arc_code_exact': True}]
+PASS Q2 direct coding-word counts obey the 2m bound -- {1: 2, 2: 3, 3: 4, 4: 5, 5: 6, 8: 9, 12: 13}
+PASS Q3's (8/3)j-1 cycle-length floor is exact -- [{'j': 4, 'D_j': 7, 'slack': 1}, {'j': 8, 'D_j': 14, 'slack': 2}, {'j': 64, 'D_j': 110, 'slack': 10}, {'j': 1000, 'D_j': 1710, 'slack': 130}, {'j': 10000, 'D_j': 17096, 'slack': 1288}]
+PASS Q3 height envelope follows from the exact geometric carry budget -- {'inequality': '3(1+j*2^(j+1)) <= j*2^(j+4)', 'j_range': '4..10000'}
+PASS actual stage starts satisfy the summed Q3 lower floor -- [{'j': 4, 'actual': 1, 'floor': '1', 'ok': True}, {'j': 20, 'actual': 6655, 'floor': '19099/3', 'ok': True}, {'j': 50, 'actual': 109495, 'floor': '319634/3', 'ok': True}, {'j': 80, 'actual': 453752, 'floor': '443423', 'ok': True}, {'j': 96, 'actual': 786588, 'floor': '2308789/3', 'ok': True}]
+PASS direct window census is stable from stage 80 to stage 96 -- {'stage80': {8: 23, 12: 67, 16: 134, 24: 349, 32: 670, 48: 1625, 64: 2988}, 'stage96': {8: 23, 12: 67, 16: 134, 24: 349, 32: 670, 48: 1625, 64: 2988}}
+PASS direct window census satisfies p_w(K)<=25K^2 on the sweep -- {'p': {8: 23, 12: 67, 16: 134, 24: 349, 32: 670, 48: 1625, 64: 2988}, 'ratios_num_over_K2': {8: (23, 64), 12: (67, 144), 16: (134, 256), 24: (349, 576), 32: (670, 1024), 48: (1625, 2304), 64: (2988, 4096)}}
+PASS the exact three-case numerical sum is below 25K^2 -- [{'K': 8, '7*bound': 5870, '7*(25K^2)': 11200}, {'K': 16, '7*bound': 30142, '7*(25K^2)': 44800}, {'K': 64, '7*bound': 525826, '7*(25K^2)': 716800}, {'K': 256, '7*bound': 8495030, '7*(25K^2)': 11468800}, {'K': 2000, '7*bound': 519163930, '7*(25K^2)': 700000000}]
+PASS the 25K^2 summation constant has a uniform exact certificate -- {'upper_bound': '(1096/49)K^2+13K+2', '49*gap_at_K8': 3062, 'first_forward_difference': 1556}
+PASS FAILING INPUT detects the false 1.04 coefficient in the filed proof -- {'failing_input': 'the exact decimal 1.04=26/25', 'fact': '(26/25)^3 < 9/8, hence 1.04 < (9/8)^(1/3)', 'repair': 'use the direct 3.05 comparison'}
+PASS the final 3.05 coefficient is independently safe after repair -- {'exact_comparison': '225*20^3 < 8*61^3', 'left': 1800000, 'right': 1815848}
+PASS wrong 0.7K^2 census bound is rejected -- {'failing_input': 'K=64, replace 25 by 0.7', 'p(64)': 2988, '0.7K^2_num_over_10': 28672}
+PASS standing boundary controls are rejected as substitutions for the witness -- {'rows': [{'seed': '2^12-1', 'differs_from_greedy': True}, {'seed': '2^12-3', 'differs_from_greedy': True}, {'seed': '2^12-5', 'differs_from_greedy': True}, {'seed': '2^16-1', 'differs_from_greedy': True}, {'seed': '2^16-3', 'differs_from_greedy': True}, {'seed': '2^16-5', 'differs_from_greedy': True}], 'failing_input': 'replace the greedy witness by the 2^16-3 orbit word'}
+CHECKS=13 FAILURES=0
+LEGS=4 FAILURES=0

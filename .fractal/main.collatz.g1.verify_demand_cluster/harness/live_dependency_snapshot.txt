@@ -1,0 +1,23 @@
+Verdict-filing source command:
+
+  git show "${CURRENT_BRANCH%.*}":math/lemmas.md
+
+Parsed from parent branch main.collatz.g1:
+
+L29   proved|1
+L260  proved|2
+L315  proved|2
+L328  proved|1
+L379  proved|1
+L577  proved|1
+L578  proved|1
+L579  proved|1
+L580  proved|1
+L594  proved|1
+L600  proved|0
+L601  proved|0
+L611  proved|1
+L614  proved|0
+
+This file records ledger bytes, not a promotion or independent mathematical
+judgment. The full command output was read during the execute pass.
