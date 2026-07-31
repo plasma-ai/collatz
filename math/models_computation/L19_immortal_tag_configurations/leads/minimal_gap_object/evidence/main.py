@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Machine evidence for the minimal-programmable-extension gap object.
 
-Self-contained: exact Python integers and ``Fraction`` only, no imports beyond
+Self-contained: every load-bearing predicate uses exact Python integers or
+``Fraction``; any float conversion is report formatting only. No imports beyond
 the standard library. Section 14 reads ``data/u2_machine.json``; other tables
 are derived. Every check prints its claim and the
 numbers it read. Exit 0 = green.

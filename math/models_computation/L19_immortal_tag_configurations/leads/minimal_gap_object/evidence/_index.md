@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T10:39:23Z
+updated: 2026-07-31T06:06:58Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence
@@ -35,13 +35,16 @@ updated: 2026-07-30T10:39:23Z
 entry point; exit 0 = green. Runtime a few minutes (`--quick`: a few seconds,
 minute-scale sweeps skipped).
 
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate refuted-as-stated record for MINGAP's frozen evidence surface.
+
 ***
 
 Run `python3 main.py`; exit 0 = green. The full run is the check; `--quick` is
 a smoke test that skips the two minute-scale sweeps (sections 11 and 13's
 profile grid and census) and section 12's three-state half. Standard library
-only, exact integers and `Fraction` throughout, deterministic (two runs produce
-identical output). Section 14 reads the committed input
+only. Every load-bearing predicate uses exact integers or `Fraction`;
+floating conversion, where present, is report formatting only and never feeds
+a check. Runs are deterministic (two runs produce identical output). Section 14 reads the committed input
 `data/u2_machine.json`; all other tables are derived. Helper legs live in
 `util/` and are driven by `main.py`, which writes their JSON reports to
 `output/`.
@@ -55,7 +58,8 @@ The checks print their own claim and the numbers read:
   mutations;
 - the bounded-microcode denominator/masking and radical probes run at
   prime-power and composite moduli; a fresh exact checker guards T′'s
-  valuation threshold and refutes the former pointwise reading of G; both
+  valuation threshold and refutes the former pointwise reading of G
+  with exact `Fraction` ratios; both
   original probes' planted-fault twins must exit nonzero;
 - the one-step two-adic-island obstruction is checked on 1,024 exact
   reachable four-point cells, and decrement erasure is a killing fault twin;

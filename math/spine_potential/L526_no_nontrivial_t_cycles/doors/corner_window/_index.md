@@ -25,7 +25,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-07-31T06:39:31Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -40,6 +40,22 @@ N_occ >= 2^70.02 proved via the IFS interval attractor, so
 >= 2^67.09 leaves against the door's 2^64.44 census ceiling. The
 parity-cylinder mode is priced at the census order. Tier 0, rungs
 per result.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]: One identity and the route wall it gives on the corner_window door's
+boundary/determinant mechanism: the carry of every contiguous cyclic
+factor of a closed word is its endpoint form S(V) = 2^A(V) z - 3^K(V) y,
+so every Z-linear functional of factor carries reduces to a Z-linear
+combination of {2^A z, 3^K y}. Subsumes the 2.13 boundary-determinant
+localization theorem (all factors, not only boundary; all bilinear
+pairings, not only complementary), and prices the terminal-cylinder
+mechanism as a per-word decision procedure in the fixed-conductor
+enumeration class. Carries a one-sided kill test for the door; the
+coupling-faithfulness lemma (the congruence residue is
+-3^{-K} S mod Delta and S is injective on the cell, so
+inseparability witnesses do not exist and the walling form is
+proof-route-shaped); and the size wall Delta > (X*)^{c*},
+c* = 4404315619654350922, closing every small-expression route,
+with the no-pigeonhole count margin. Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|evidence/]]: Machine evidence for the corner_window door's pages — one
 subdirectory per page, stdlib-only exact engines, each page names

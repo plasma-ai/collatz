@@ -77,7 +77,7 @@ predicate: pd depths tend to infinity. Constants: `λ = log₂(3/2)`,
 branches, so `x_k+1 ≤ (M+1)(3/2)^k`; with `2^{v_k} ≤ x_k+1`,
 
 ```
-A_k <= 3 log2(M+1) - (2 - 3 log2(3/2)) k = 3 log2(M+1) - 0.2450... k.
+A_k <= 3 log2(M+1) - (2 - 3 log2(3/2)) k = 3 log2(M+1) - 0.2451... k.
 ```
 
 Hence `A_k → −∞`, every suffix maximum is attained, and pd times recur beyond

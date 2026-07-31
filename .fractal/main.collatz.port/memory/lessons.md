@@ -66,3 +66,19 @@ updated: 2026-07-30T21:23:55Z
   carry `output/`/`mutation_results.json` beside the drivers; strip them
   at the filing pen (the hygiene state commits no outputs; in-place runs
   regenerate them untracked).
+
+## Merge intake can red gates PREPARE does not run
+
+The fleet display gate (`tools display-gate`, part of the standard
+battery) is not in PREPARE's named post-merge gate list, so a merge can
+land committed ROUND-UP displays that red the battery only when REVIEW
+runs `test.sh` (61.4: two rounded-up decimals on a g2p route). The
+offending class is exactly ROUND-UP (`=` is never permitted on a
+round-up; an ellipsis cannot repair it) — EXACT and ROUND-DOWN rows in
+the sweep listing are informational. Repair is mechanical (truncate the
+displayed digits; the exact fraction is the content and never moves) and
+REVIEW is the label-correction seat; radio the owning front after.
+Corollary: committed outputs under `evidence/out/` (not `output/`)
+escape the fleet gitignore fence and churn on every battery run —
+restore HEAD bytes (`git show HEAD:<file> >`) rather than committing
+timing noise, and route the fence gap to the root.

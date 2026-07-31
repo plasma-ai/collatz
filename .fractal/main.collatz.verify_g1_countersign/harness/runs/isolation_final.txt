@@ -1,0 +1,21 @@
+=== git status --porcelain=v1 ===
+?? .fractal/main.collatz.verify_g1_countersign/
+=== MERGE_HEAD ===
+absent
+=== git diff --check ===
+=== git log --merges main.collatz..HEAD ===
+=== merge-base ===
+e6870cdc2986eeecde8f1314de3e7c2674313b85
+=== HEAD ===
+e6870cdc2986eeecde8f1314de3e7c2674313b85
+=== docket pin resolves ===
+commit
+=== steward freeze resolves ===
+commit
+=== pin archive member ===
+math/
+math/lemmas.md
+=== subscriptions ===
+sub_id,node,target,channel,created_at
+=== inbox metadata ===
+[]
