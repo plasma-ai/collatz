@@ -2670,3 +2670,28 @@ BX open cells close).
 - **Budget:** child caps outstanding: $150 (verify_cycle2, $1.15 spent).
   Reserve discipline intact — integration iteration held ahead of the
   verdict landing.
+
+## 5.20 PREPARE census (2026-07-31)
+
+- **Merges:** parent 1.20 nine-child wave landed clean (merge `79d86a3e`,
+  535 files); child verify_cycle2 scaffolding merged (`5f2b16df`, no
+  product yet). No parked conflicts. Gates green post-merge (ledger,
+  reflint, wiki lint).
+- **verify_cycle2 trajectory: ON TRACK, early** — $3.75 spent of $150,
+  first working iteration; re-seeded two-lot docket (BARRIER/STEPCL)
+  confirmed on its branch; nothing to steer. 50% mark $75.
+- **Ledger movement:** L582 → TIER 2 (first tier-2 on divergence ground);
+  L683 kernel triple landed (tier 1; L393(a) fence stands — a
+  staging-digest defect was found by the root's fidelity steward, L393
+  remains not a license).
+- **QUEUE RECONCILIATION (binds 5.20 PLAN):** the scout's 24.15 filing
+  wave (commit `5a9038af`) already filed THREE of our FE80F4E8 intake
+  leads as L527 route entries — `storage_immune_window`,
+  `event_stream_cap`, `greedy_digit_matcher` — plus the L529
+  `residual_region_map` value-chart panel. Our maturation of these queue
+  items deepens the scout's filed pages in place (mechanism, bridge
+  price, first probe ON those faces); fresh parallel filings would be
+  duplicates. The L529 dissipative skew-product docket item must also
+  reconcile against residual_region_map before posing.
+- **Budget:** $933.12 remaining on our cap at census; child caps
+  outstanding: $150 (verify_cycle2, $3.75 spent).
