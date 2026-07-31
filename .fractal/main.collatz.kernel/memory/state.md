@@ -13,7 +13,7 @@ updated: 2026-07-31T09:21:11Z
 
 # state
 
-## Phase-1 target board (as of 70.8 REVIEW)
+## Phase-1 target board (as of 70.9 REVIEW)
 
 | target | status | detail |
 | --- | --- | --- |
@@ -39,17 +39,49 @@ updated: 2026-07-31T09:21:11Z
   Cross-linking `staged/odd_point_connector/` into `staged/l393/`
   still waits for that re-audit to close.
 
-- **Phase-2 priced plan radioed** (`1592A696`, p6, 70.7): scope options
-  (a) G2P-only / (b) G2P+G0 / (c) all-three-with-raise, own-thread-first
-  pricing off stage-1 actuals (~$70 vs the dossier's $290–450 leaf
-  band). No Phase-2 work starts before root's ruling; L619 stage 2
-  SHIPPED at 70.8 — the lane now HOLDS at (a)-ready. Scout arming rides
-  the ruling (standing exception `30254B70` holds meanwhile).
+- **Phase-2 RULED — option (b)** (`EB00ABFE`, p7, arrived mid-70.9,
+  read at RESOLVE): G2P spine FIRST (L325 lift, L683-downstream), G0
+  spine SECOND (L371/L369/L372/L328 with the corner-floor certificate
+  instrument); **G1 HELD** until `verify_l601_fidelity2` returns (pin
+  `7840f2ce`; its verdict triggers G1 sequencing's own ruling). Cap
+  RAISED 1,500 → 2,000 — read back from `config.json` at RESOLVE and
+  REVIEW (`reserve_budget` 150 unchanged). **Next PLAN owes the root a
+  priced Phase-2 plan by radio BEFORE any lift begins** (mission law:
+  "never by drift"); the 70.9 swing deliberately started nothing.
+  Rider (`236D3B62` ruled in): land the delta-unfolded statement
+  fingerprint (or per-part body digests) in `lean/Audit/` as
+  shared-machinery repair — a Phase-2 work item, no gate waits on it.
+  Scout arming was riding the ruling — now a next-PLAN decision
+  (standing exception `30254B70`).
 
-- **Root commissions queued post-merge** (`E53E3EA2` item 2): the L683
-  non-author fidelity audit and the L601 fresh re-audit both wait on
-  our `0c557eaa`+ commits reaching mainline at root's next PREPARE —
-  root-side, nothing owed from this lane.
+- **`verify_l683_fidelity` is AT SEA on the L683 triple** (pin
+  `7840f2ce`), reading `staged/l683_triple` read-only; root says
+  nothing owed from this lane. 70.9 repaired two of the bytes it reads
+  (D2: stale global-manifest checksum row removed; F4: ledger row
+  anchor) — steward heads-up radioed from RESOLVE (`461F558C`, p7) and
+  the full five-defect disclosure from REVIEW (`6CC9C690`, p6). The 8
+  module digests were and remain valid. L601 fresh re-audit also
+  commissioned (`verify_l601_fidelity2`); L581-PI and the L393
+  staging-README re-audit queued behind — all root-side.
+
+- **Completion-requirement-2 gate mode caveat (found 70.9,
+  both-artifact confirmed):** `scripts/test.sh` computes
+  `BASE_REF=$(git merge-base HEAD main || git rev-parse HEAD)`; in a
+  clean checkout with no local `main` the fallback silently vacuates
+  the two conditional legs (pytest on touched `tools/`, FULL-mode
+  touched `math/*/evidence/main.py` runs) while still printing
+  `gate battery: all green`. 57 evidence legs are in scope against the
+  node tree's merge-base (0 tools paths). Honest reporting: "battery
+  unconditional legs green at HEAD" for clean-checkout runs. Decide
+  the canonical gate mode at the Phase-2 PLAN.
+
+- **`tmp/` hygiene:** ~368 GB of accumulated seat scratch (attack 164G,
+  converge 124G, resolve 73G — mostly regenerable `.lake` trees in
+  per-seat clones; volume has 1.2 TiB free). Next PLAN prices a
+  deliberate sweep; failure mode otherwise: a full disk presents as a
+  red `lake exe cache get` leg with no code cause. CONVERGE's battery
+  clone (`tmp/converge/scratch/battery/head_repo`) is the cheap
+  battery-re-run vehicle (~3m vs ~10m with a fresh mathlib fetch).
 
 - **Root grant `51FAA0B7`:** THREE applications consumed (L582 at 70.2,
   L683 at 70.6, L619 at 70.8); L393 consumed none (fragment, no
@@ -64,6 +96,28 @@ updated: 2026-07-31T09:21:11Z
   import allowlist machine-checked).
 
 ## Standing notes
+
+- **Staged-surface custody repair (70.9):** the pre-audit sweep found
+  the staged fidelity-audit entry surface NOT audit-clean at HEAD
+  `72a4d537` — five temporal-custody defects (D1 stale evidence-driver
+  hash, D2 mutable-manifest checksum row, F3 stale negative assertion
+  on `Collatz.L619`, F4 wrong ledger line anchor L647-for-L683, F5
+  consumed landing preconditions), all found by the three-seat chain
+  (ATTACK 2, CONVERGE 3), RESOLVE-adopted, and applied at REVIEW's pen
+  to `staged/l619_dossier`, `staged/l683_triple`, `staged/l619_core`,
+  `staged/l581_pi`. Post-apply sweep: 46 occurrences / 44 distinct /
+  46 PASS, exit 0; `shasum -c` 8/8 OK in place; no checksum manifest
+  needed regeneration. Sub-class taxonomy + prevention conventions in
+  `conventions.md` (staged-surface temporal custody). Verdict SURVIVED
+  (audits.md 70.9). Disclosure `6CC9C690`; audits SURVIVED chain
+  unbroken.
+
+- **L581 live-row note (70.9 reconciliation):** the ledger row L581
+  reads tier 0 with no `lean:` pin and no separate L581-PI row; the
+  commission pointer's "(tier 1)" described the PI core's
+  two-survived-cycles standing at commissioning (the KERNEL-NEXT entry
+  criterion), not the row cell. Row neither refuted nor relocated — no
+  stale-pointer radio owed; lane's landed content asserts nothing.
 
 - **L601 disclosure repairs EXECUTED (70.6, root directive `93A2EED7`
   item 1):** `G1Tower/L601_TapeInfinitudeForm/Statement.lean` header

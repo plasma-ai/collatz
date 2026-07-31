@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-07-31T18:32:44Z
+updated: 2026-07-31T19:18:38Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence
