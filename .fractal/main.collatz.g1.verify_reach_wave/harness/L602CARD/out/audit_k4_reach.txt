@@ -1,0 +1,9 @@
+schedules=260 anchors_checked=145600
+LEMMA_A_mismatches=0
+LEMMA_B_mismatches=0 (condition_ii_binds_on=53)
+LEMMA_C_mismatches=0 SIGMA*_mismatches=0
+R2_mismatches=0
+R1_checked=20 R1_mismatches=0
+cancellation_vanishing_orbits=0 ell_histogram=[(3, 2), (4, 7), (5, 30), (6, 77), (7, 95), (8, 49)]
+mutation_controls_fired=[260, 208, 1]
+K4 AUDIT RESULT: GREEN
