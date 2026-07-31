@@ -308,3 +308,23 @@ bytes at commit c4b104a9); census+retire at this MANAGE. wave-3 steward
 $150 spawns at THIS MANAGE pinned to REVIEW's mid-iteration filing
 commit — docket A′/D′/E′ (today's repairs) + F (all_low_endpoint_transport,
 held since 5.14). Mints stay HELD until wave-3 re-verifies.
+
+## 5.16 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $3.5 | ~$3.5 | two-merge lap; on target |
+| SYNC | $0.9 | $0.90 | two reads + ack; on target |
+| PLAN | ~$6 | ~$6.4 | 872-line report read whole + staged-artifact recon; on target |
+| ATTACK | $14 ± 7 | ~$21 (by budget delta) | top of band+ on REAL work: the counterexample construction (the pose's own closure refuted honestly), (VII″) staging, two repair packages, 60-file canonical staging with rebuild proof — the "either exit" branch of the pose is the expensive branch; price $18 ± 8 when a pose's item is prove-or-refute on fresh construction space |
+| CONVERGE | $20 ± 8 | ~$26 | over midpoint CARRYING the problem: N0–N5 authored (the κ-law lead finding, carry price, compression lemma, all-ones bound, two-witness cross-check, Δ≤3 triangle kill) + full independent re-derivations; the recurring shape — when verification opens obstruction-theorem space the overrun IS the product |
+| RESOLVE | $25 ± 10 | ~$25 | in band: full-depth walks ×8, four precision fixes + the (IX)(d) vacuity catch, 63-file staging with manifest + diffs, all legs green from staged paths |
+| REVIEW | $18 ± 8 | ~$15–20 (in flight) | audit (own algebra + fresh re-run) + filing was byte-copy per manifest + battery |
+| MANAGE | $10 | pending | wave-3 census + scout ruling |
+| COMMIT | $6 | pending | outbox + 2 drafted radios |
+| **Envelope** | **~$103 (78–135)** | **~$105–115 projected** | inside band; the counterexample branch cost roughly what the theorem branch would have — the pose's two-exit design priced correctly |
+
+Spawn ledger: none fired (as planned). verify_wave3 active (~$3–4/$150 at
+PREPARE). Wave-5 verify steward held ~$150 for 5.17 (pin post-filing);
+docket grew: (VII‴)+(IX) package joins the weld/mingap repairs + PERTIF
+second cycle (root's routing call).

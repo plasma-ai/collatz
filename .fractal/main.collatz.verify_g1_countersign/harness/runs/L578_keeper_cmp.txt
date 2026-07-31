@@ -1,0 +1,5 @@
+=== byte comparison ===
+IDENTICAL fresh results.json == committed results.json
+=== sha256 ===
+e04c8e74741273dacd24dc4f3f04ad34edda95932146ba150f2167839a7b170c  committed results.json
+e04c8e74741273dacd24dc4f3f04ad34edda95932146ba150f2167839a7b170c  fresh results.json

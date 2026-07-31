@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evidence leg for the tail_fed_floor_instrument lead (tier 0).
 
-Runs the six checkers beside this driver and requires every one to
+Runs the nine checkers beside this driver and requires every one to
 exit 0 with zero FAIL lines, the recorded check-count floor, and every required
 named check present:
 
@@ -26,6 +26,17 @@ named check present:
   mutation_control.py    plants six content mutations on scratch copies of the
                          two structurally independent checkers and requires each
                          to exit nonzero at its named check
+  cross_place_identity.py
+                         exact Fraction/divisibility checks for (VII″) and the
+                         one-object identity
+  growing_run_periodization_counterexample.py
+                         exact recurrence and inequality audit for (VII‴)
+  compression_and_carry.py
+                         exact checks for (IX): the clause-(IV) bracket and
+                         carry price, compression ratios on both Liouville
+                         witnesses (no cancellation at either), the
+                         all-ones-period bound, and the Delta >= 3 triangle
+                         threshold
 
 Exit-determining: any missing required check, any FAIL line, any nonzero child
 exit, or a check count below the recorded floor makes this driver exit nonzero.
@@ -120,6 +131,29 @@ MODULES: dict[str, tuple[int, tuple[str, ...]]] = {
             "VERDICT ALL MUTATIONS CAUGHT",
         ),
     ),
+    "cross_place_identity.py": (
+        1,
+        (
+            "CROSS_PLACE_IDENTITY=PASS",
+        ),
+    ),
+    "growing_run_periodization_counterexample.py": (
+        1,
+        (
+            "GROWING_RUN_PERIODIZATION_COUNTEREXAMPLE=PASS",
+        ),
+    ),
+    "compression_and_carry.py": (
+        18,
+        (
+            "N1a page clause (IV)'s exact bracket",
+            "N1c carry lower bound grows linearly",
+            "N2a compression bound kappa(v) <= m+1",
+            "N2f NO cancellation",
+            "N3a on the page's critical word every anchor is pd",
+            "N5c the route only becomes arithmetically possible from Delta >= 3",
+        ),
+    ),
 }
 
 PASS_RE = re.compile(r"^PASS ", re.MULTILINE)
@@ -135,7 +169,17 @@ def main() -> int:
         # mutant scratch copies never land under the committable output tree
         dest = (Path(tempfile.mkdtemp(prefix="mutation_scratch_"))
                 if module == "mutation_control.py" else out / module[:-3])
-        cmd = [sys.executable, str(HERE / module), "--output-dir", str(dest)]
+        if module == "compression_and_carry.py":
+            cmd = [sys.executable, str(HERE / module), str(dest)]
+        elif module in {
+            "cross_place_identity.py",
+            "growing_run_periodization_counterexample.py",
+        }:
+            cmd = [sys.executable, str(HERE / module),
+                   str(dest / f"{module[:-3]}.json")]
+        else:
+            cmd = [sys.executable, str(HERE / module),
+                   "--output-dir", str(dest)]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         log = proc.stdout + proc.stderr
         (out / f"{module}.log").write_text(log)
@@ -162,7 +206,7 @@ def main() -> int:
             print(f"PROBLEM {p}")
         print("RESULT FAIL")
         return 1
-    print("RESULT PASS — six checkers green, all required checks present")
+    print("RESULT PASS — nine checkers green, all required checks present")
     return 0
 
 

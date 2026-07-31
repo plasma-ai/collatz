@@ -297,8 +297,9 @@ def main() -> int:
     payload = {
         "all_pass": all_pass,
         "arithmetic": "integers and fractions.Fraction only",
-        "scope": ("finite checks certify source bytes and displayed "
-                  "specializations, not the imported theorems"),
+        "scope": ("finite checks certify the committed manifest pins and "
+                  "displayed specializations, not the imported theorems; "
+                  "source bytes are verified only under --frozen"),
         "checks": checks,
         "details": details,
     }

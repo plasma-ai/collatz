@@ -1477,3 +1477,128 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.16 — 2026-07-31T05:59:53Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.16`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.16`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.16`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the (VII‴) growing-run compression counterexample
+with the (IX) compression-law package as staged
+(`tmp/resolve/promote/stage/`, tail_fed page) — the iteration's lead result,
+which REVERSES the plan's posed closure: the literal truncate-and-periodize
+closure (μ ≤ 0.369 for all growing-run words) is FALSE, witnessed by
+`w = A_2^{N_2}A_3^{N_3}…` with `A_j = 1^{2j}0^j`, `N_j = 12·H_j` — both run
+lengths tend to infinity, the word sits in the page's `DIV* ∧ H1 ∧ FLOOR`
+class, and its own truncate-and-periodize approximants `v_j` give
+`0 < r_j − B(w) < 4ρ_j^{N_j} < q_j^{−j}`, so B(w) is Liouville; the route
+then reorganizes to the compression coordinate κ(v) = (P+1)/H(v) — both
+known Liouville witnesses are unbounded-κ witnesses, the carry-bounding
+sub-route retires as a theorem ((IX)(e): −k_p = R_{p+1}T_p diverges on the
+critical band), the absolute-value sub-route retires as a theorem ((IX)(f):
+triangle route unsatisfiable iff Δ ≤ 2, where both witnesses sit), and the
+sole remaining obligation is the sign-structure tail bound named by (IX)(d)
+(conditional, mixed-plateau hypothesis per RESOLVE's non-vacuity re-scope).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the counterexample's load-bearing
+algebra re-derived by my own hand — the block map B(A_j z) = a_j + ρ_j B(z)
+with a_j = 1−(4/9)^j (geometric sum of A_j's own 2j ones) and ρ_j = (8/9)^j
+(the 2^{3j}/3^{2j} re-scale); the fixed points F_2 = 65/17,
+F_3 = 665/217 = 95/31, F_4 = 6305/2465 = 1261/493 (my unreduced forms match
+the driver's reduced ones); the denominator bound q_j | 3^{h_j}(3^{2j}−2^{3j})
+< 3^{H_j}; the display constant c = 3(8/9)^{12} = 2^36/3^23 ≈ 0.7300 < 3/4
+with 4c^8 < 1 at jH_j ≥ 8 (j = 2: H_2 = 4, jH = 8); the recurrence
+h_3 = 0 + 4·48 = 192, h_4 = 192 + 6·2376 = 14448; the defeating mechanism
+named exactly (the sketch's (P2) assumed a period cannot match beyond its
+own length — false when the word itself carries N_j complete copies of A_j,
+so κ_j ≈ 24j → ∞ at description cost H_j). (2) One computation re-run fresh
+by me with my own output path from a digest-verified staged copy (f03a7043…
+matching promote/MANIFEST.sha256; its only delta vs ATTACK's original
+4aad819a… is the one-line `PASS ` sentinel prefix the page's main.py
+convention requires — diffed byte-by-byte this seat): printed
+`PASS GROWING_RUN_PERIODIZATION_COUNTEREXAMPLE=PASS`, JSON read in full —
+universal constants (2^36/3^23, 65/17, 4·(3/4)^8 = 6561/16384), stage rows
+j = 2..7 (h/H/N/jH, period denominator factor 17 = 3^4−2^6 at j = 2,
+anchor-score deltas −6j in-stage and 6−6j at transitions, clearance 4j),
+Liouville inequality true at every stage with reduced denominators exploding
+(j = 3 already ~1.25e93), honest limitations recorded (finite checks do not
+prove the infinite construction; no positive-integer realization; no 2-adic
+integrality; strict individual-run growth not asserted). (3) The membership
+consumption checked at its live row: L577 reads `proved | 1` in
+`math/lemmas.md` this seat. (4) Staged labels honest: (VII‴) "candidate
+disproof; tier 0", (IX) "candidate; tier 0" with (a)/(c)/(e)/(f)
+unconditional at candidate rung and (d) conditional on the named
+mixed-plateau hypothesis, "(IX) … adds no sign force" and "Nothing in (IX)
+touches L527's truth" fences present, no mint, no walling, no tier above 0
+anywhere in the staged surface. (5) RESOLVE's spot-check of the inherited
+map reproduced here at second hand: its §2 (65,41) recomputation and §3
+full-depth walks read against the staged text; its four precision fixes
+(exactly-m in (IX)(a); g_i ≤ d_i qualifier in (IX)(c); |Δ| symmetry in
+(IX)(f); W′ lettering in Fill 1) are present in the staged page bytes.
+
+Secondary claims spot-checked, none refuted: the (VII″) identity walk
+(unit multiplication + lattice intersection 2^{e_{p+1}}Z_2 ∩ Z) is my own
+5.15-audit-adjacent algebra re-confirmed on the period-110 datum
+(k_p ∈ {−7,−5}, R_{p+1}T_p ∈ {5,7} — the staged JSON agrees); CONVERGE's
+C2(ii) DOWNGRADE (the one-object identity B = (1/3)Σ1/R_p is ALREADY on the
+tracked page — the plan's item 3 was a duplicate pose; do-NOT-file honored
+in the staging); RESOLVE's (IX)(d) vacuity catch and mixed-period re-scope
+(π = 1 under the naive hypothesis forces bounded runs — the corollary would
+have excluded exactly the growing-run quarry; the split is licensed by
+N2/N3). ATTACK's honest counterexample exit is exactly the plan's licensed
+"obstruction is the product" branch, delivered beyond the ask (the
+obstruction reorganized into (IX), not merely recorded).
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row exit 0, empty metadata —
+**pin + NOT VERIFIED** per the standing attribution rule), CONVERGE
+(claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches pin); all
+three records stamped 5.16. The three load-bearing drivers ran under ATTACK
+(author), CONVERGE (byte-verified copies), RESOLVE (byte-verified copies,
+own output paths), and this seat's fresh counterexample re-run makes the
+fourth seat on the lead evidence; the staged package legs ran green under
+RESOLVE from staged paths (nine-checker tail_fed driver, WELD, PERTIF,
+MINGAP full, 8/8 verification-record controls, CWD-fixed lot_c positive +
+two negative).
+
+**Wrap-up record (movement two, same seat):** filings executed whole from
+RESOLVE's byte-ready staging (63 files copied per STAGING_MANIFEST.txt,
+every filed byte digest-verified against promote/MANIFEST.sha256 — 63/63,
+0 mismatches): tail_fed page ((VII″) candidate, (VII‴) candidate disproof
+with both C1 fills, (IX)(a,c,e,f) candidate + (d) conditional, ninth
+checker wired), WELD page+evidence repairs + verification record, PERTIF
+verification record, MINGAP repairs + verification record, the two
+L580-reconciliation one-liners (L580 read `proved | 1` live at the edit).
+All four package legs + three verify harnesses re-run green from tracked
+homes this seat (tail nine checkers 218/285/38/11/12/6/1/1/18 PASS;
+MINGAP full GREEN; lot_a/b/c RESULT PASS). Three staged-surface lint
+defects repaired at this seat (extensionless `.py` wikilinks on the three
+new verify/_index.md pages — plus the `...` stub rows wiki update added
+beside them — merged into one proper link row each; staging-defect note
+in the post-mortem). Battery: ledger + wiki×3 + reflint + memory lint +
+lint.sh ALL GREEN; `tools display-gate` red on exactly 2 FOREIGN ROUND-UP
+rows (moved_corner_residue_pincer, L528, g2p bytes from this iteration's
+PREPARE merge) — no foreign-page edit, scoped waiver per the
+5DC3ABFA/5.9 precedent, root radioed (9519E785); the battery's
+evidence-leg segment run manually to completion, all 8 touched legs
+GREEN including the offender page's own leg. L583 results.json
+timing-only drift reverted to HEAD bytes; MINGAP five_class_floor.json
+refresh kept (the intended repair output). Deposits swept before the
+fingerprint (repair_output/ again, pycache). NO mint (L668–L682 intact),
+no walling, no tier above 0 anywhere in the filed surface.
+
+**Fingerprint addendum (computed after all writes, 2026-07-31T06:32Z):**
+token `5c380f7dd83324e20dd1797f1d214b4437a8c009`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

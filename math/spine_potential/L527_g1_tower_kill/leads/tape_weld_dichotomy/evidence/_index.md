@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T23:43:06Z
+updated: 2026-07-31T06:06:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence
@@ -22,8 +22,9 @@ updated: 2026-07-30T23:43:06Z
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/band_run_route.py|band_run_route.py]]: The band-run kill: the principal-orbit run bound (governing the
 minus-sheet words) exceeds every ladder band length (7 bands), the
 forcing thresholds, coset prefix counts at two rungs with the
-corrected sheet binding, and the two-sheet minima at (19,12) — 6
-exit-determining checks.
+corrected sheet binding, and the exact two-sheet minima `1/11` at
+`(19,12)` — 6 checks. The count, threshold, and minima predicates are
+exit-determining; report-only prose is not described as gated.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/lane_closure.py|lane_closure.py]]: Lane closure: convergent sign alternation, the coherence twist at
 4,980 consecutive-rung cells, twist unwinding equal to prefix
@@ -38,8 +39,10 @@ sign-split accounting at D=13 and D=7153, the exhaustive
 escaping-census classification at (19,12) (none of the 256
 all-zero-band prefixes has Xhat in <2>), the -1-in-<2> rung table
 by factorization, the pre-period margins, and the integer-slice
-vacuity censuses — 18 exit-determining checks, with a built-in
---inject-fault twin.
+vacuity censuses — 18 checks. The `0/182/74` split and exact
+positive rational densities are exit-determining; decimal densities are
+report strings only and may underflow. A built-in `--inject-fault` twin
+guards the live content.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/main.py|main.py]]: Exit-determining driver: runs the five checkers, requires RESULT
 PASS, zero failures, the 8/6/4/5/18 check floors, and every
@@ -56,10 +59,12 @@ the prescribed bit on every one of 256 words, the corrected
 finite-prefix identity holds on an exact-rational grid, and an
 explicit parity word refutes the discarded sequence dichotomy.
 
+[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate refuted-as-stated record for WELD's frozen package.
+
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/weld_dichotomy.py|weld_dichotomy.py]]: Clauses (a)-(d) and (g): the seed-1 universal kill at all eight
 rungs, unit lifts with identical prefixes, the coset index and
 sheet split at (19,12), the exact 249,944-of-524,288 prefix count
-against the uniform prediction, the exhaustive rung-3 count, and
+against an independently fixed expected constant, the exhaustive rung-3 count, and
 the finite-prefix-change illustration — 8 exit-determining checks.
 
 ***

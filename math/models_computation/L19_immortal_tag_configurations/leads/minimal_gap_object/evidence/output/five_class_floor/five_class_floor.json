@@ -1,6 +1,7 @@
 {
  "b_lower_bound": 5,
  "b_max_for_strict_beat": 65,
+ "current_endpoint_carrier": "five_class_decidable_check.py: b(P) >= 6",
  "five_class_shapes": 15625,
  "kascak": 396,
  "modulus_lower_bound": 30,
@@ -40,6 +41,7 @@
    "undecided": 0
   }
  },
+ "standing": "superseded_weaker_helper",
  "u2_observation_census": {
   "DECJZ 0": 80,
   "DECJZ 1": 32,

@@ -1,0 +1,22 @@
+generated_chain_counts: {"W1": 139, "W2": 187, "W3": 284}
+projective_tuples: 610
+saturation N=32 delta=1 first_depth=32 hops_checked=6
+saturation N=32 delta=3 first_depth=1 hops_checked=6
+saturation N=32 delta=5 first_depth=2 hops_checked=6
+saturation N=64 delta=1 first_depth=64 hops_checked=6
+saturation N=64 delta=3 first_depth=1 hops_checked=6
+saturation N=64 delta=5 first_depth=2 hops_checked=6
+saturation N=128 delta=1 first_depth=128 hops_checked=6
+saturation N=128 delta=3 first_depth=1 hops_checked=6
+saturation N=128 delta=5 first_depth=2 hops_checked=6
+saturation N=256 delta=1 first_depth=256 hops_checked=6
+saturation N=256 delta=3 first_depth=1 hops_checked=6
+saturation N=256 delta=5 first_depth=2 hops_checked=6
+mutation_failing_input drop_intermediate_depth_from_A: {'word': (1, 1, 1, 1, 1), 'true_A1': 2, 'mutated_A1': 1, 'preceding_even_valuation': 1}
+mutation_failing_input drop_positive_depth_hypotheses: {'terms': [1, 2, -2, -1], 'zero_subset': (1, 2), 'interpretation': "d=d'=0,m=m'=1,g=1"}
+mutation_failing_input omit_endpoint_primes_from_S: {'word': (1, 2, 1), 'endpoint_extra_primes': [7], 'offending_term': -21}
+mutation_failing_input reverse_mersenne_carry: {'word': (1, 1, 1), 'hop': 0, 'left': 4, 'mutated_right': 2}
+mutation_failing_input swap_projective_coordinates: {'word': (1, 1, 1, 1, 1), 'true_g0': 1, 'mutated_recovery': None}
+mutation_failing_input v2_x_plus_1_to_v2_x_minus_1: {'seed': 4294967295, 'true_depth': 32, 'mutated_depth': 1}
+citation_carriage: {"candidate_copy_sha256": {}, "hash_matched_frozen_copies": [], "likely_frozen_1984_copies": [], "missing_promised_carrier": true, "mutation_failing_input": {"mutation": "matching_copy_and_proof_sha256_are_present", "required_input": "a frozen Evertse-1984 file plus its actual 64-hex SHA-256 in _proof.md", "would_make_missing_carrier_check_fail": true}, "promised_on_card": true, "sha256_values_in_proof": []}
+PASS L580 reductions and primary-theorem hypothesis shape; FINDING promised frozen-source hash absent

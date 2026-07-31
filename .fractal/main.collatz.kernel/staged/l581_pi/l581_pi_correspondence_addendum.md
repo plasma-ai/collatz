@@ -151,7 +151,7 @@ power. Nothing else is dropped or altered; in particular the cap's
 ## Scope, unchanged from the original note
 
 - **Fragment only.** The PI core (CLAIM sentence) is in scope; the
-  mechanical-word COROLLARY and therefore its L584/L362 dependencies
+  mechanical-word COROLLARY and therefore its L583/L362 dependencies
   are out.
 - **Hypothesis-form, permanently.** Plain `namespace Collatz` decls,
   `l581_`/`L581` prefixes, no `Collatz.L<digits>` namespace, no claim
@@ -167,3 +167,39 @@ power. Nothing else is dropped or altered; in particular the cap's
   convergence trichotomy; the width increment `W → W+1` is spent in
   `l581_crossing` rather than in filed case 1b. Hypotheses and
   conclusions are unchanged; only the route differs.
+
+## Global-cap discharge (unconditional PI core)
+
+The exposed L326 input is now discharged in the kernel.
+`GlobalCapDischarge.lean` proves
+
+```lean
+theorem l581_globalCap_of_orbit {x : ℕ → ℤ}
+    (hpos : ∀ n, 1 ≤ x n)
+    (hT : ∀ n, x (n + 1) = TInt 3 1 (x n))
+    (r : ℕ) : L581GlobalCap x r
+```
+
+— no premise beyond positivity and the shortcut recurrence (odd-time
+infinitude is derived internally via `l581_tail_odd_times_infinite`; the
+pairwise-distinct guard stays inside `L581GlobalCap`, where the filed
+statement put it). Composed through the landed bridge,
+`l581_pi_supercritical_count_escape_of_orbit` states the PI core with
+exactly its four filed premises (`hpos`, `hT`, `haper`, `htame`) and no
+exposed mathematical hypothesis.
+
+Kernel scope of the discharge: L326's GLOBAL CAP sentence only — in its
+own certified-display rational form (`1552/1000`, ninth power cleared,
+the same two disclosed weakenings as the definition and no others). The
+window form (`≥ 41`) and corollaries (i), (ii), (iv), (v) remain
+unrendered; clause (iii) is consumed only through the landed
+`l581_clause326iii_of_globalCap` bridge. Plain-namespace kernel content;
+no claim surface; no tier movement.
+
+Beside it, `GlobalCapSharp.lean` proves the same guarded inequality at
+the strictly smaller constant `40/27` and recovers `L581GlobalCap` from
+it; `SharpHeadroom.lean` certifies `40/27 < (10/9)e^{1/3}` in the
+kernel, so the filed analytic constant is provably not sharp. These are
+supplementary kernel content on the same scope, not a rendering of any
+further filed sentence. The full statement walk for all nine new
+declarations is `l326_global_cap_correspondence.md`, beside this note.
