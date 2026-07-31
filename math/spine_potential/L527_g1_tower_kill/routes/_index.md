@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T15:57:10Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -315,6 +315,14 @@ continuation IS the least representative's orbit word. Census:
 the pd-record excess E(M) has exhaustive maximum +1 over all odd
 M < 2^24 (witnesses 27, 31), zero rent violations — H1 demands
 E = +infinity.
+
+[[spine_potential/L527_g1_tower_kill/routes/transparent_collaboration_lemma/_index|transparent_collaboration_lemma/]]: The multi-slot exit-law system scalarizes exactly: per cell, one
+fibered scalar Strassmann instance controls all collaborative
+zeroing, pivot forced into one class mod 2^{(L+D-a_1)-3}.
+Collaboration is provably transparent (relocates the root, never
+creates, destroys, splits, or amortizes capacity). Probed at scale,
+zero violations. Carries the typing-rule obstruction package (no
+resultant eliminant; no global 2-adic position-channel extension).
 
 [[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
 only the qualitative corollary: instantiating Vaananen-Wallisser's

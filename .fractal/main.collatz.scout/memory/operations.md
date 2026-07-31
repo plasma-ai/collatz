@@ -657,3 +657,31 @@ carries no model field — 6.3 precedent, disclosed each time.
   agents independently converged on the same end-to-end gap (Strassmann/
   hit-recurrence on the carry-seed alignment, census as finite shadow) —
   convergence recorded on the weave, signal not verdict.
+
+## 24.17 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries, billed HOT at the
+  top of the priced band**: wf_8330c483-7d8, launch 14:59:13Z, complete
+  15:41Z (40.3 min), 973,424 subagent tokens, 203 tool uses. Fan-out ≈ $72
+  launch→completion (~$1.8/min at width 5; all five angles carried mandatory
+  machine legs — the 24.16 hot rule held at its worst edge). SURVEY close
+  through the weave ≈ $82-84. FLEX LADDER TOP RUNG FIRED (> $80): EXPERIMENT
+  stood down WHOLE (docket P-A..P-G carried in the weave), REVIEW ordered
+  grade-first thin-seat with fd1-fd3 only, new filings deferred
+  ledger-inlined. Stand-down order written as tmp/survey/BRIEF.md with the
+  empty-allowlist purge rule in the opening lines (the 24.9 seam rule).
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts (78/58/91/60/97 rows). Seventh consecutive full-agreement
+  iteration.
+- **Skeleton-first forcing: 5/5 compliance** (skeletons on disk T+2 min,
+  incremental growth visible all run; reports complete T+27..T+42). Third
+  consecutive fully-clean run under the forcing.
+- **Pricing note for the next PLAN**: five machine-heavy angles at width 5
+  bill ≈ $72 fan-out + ≈ $10 weave/verification — when ALL angles carry
+  mandatory machine legs, price width-5 SURVEY at $80 nominal / $90 worst,
+  or drop one machine leg to hold the $65/$75 band. The flex ladder's $80
+  stand-down rung fired for the first time; the two-rung design (cut at $70
+  / stand down at $80) worked as intended — no mid-grade death risk.
+- **24.16 survey scratch archived** to tmp/archive/survey_24_16/ before
+  launch, copy diff-verified (COPY-VERIFIED) pre-delete.

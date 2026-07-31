@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T15:56:23Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -731,6 +731,14 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
+THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
+archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
+killing the reading that positive H1 structural laws composed
+against size-rent bookkeeping contradict. Rent constant exactly 8.
+Valuation-exact/bit-level compositions are explicitly NOT killed.
 
 [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
 weld demand (candidate proof), correcting the non-complete
