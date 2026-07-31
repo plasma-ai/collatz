@@ -189,8 +189,10 @@ leg nonzero at that check).
   identifies `nu = Phi` (the published shift-conjugacy) verbatim; in
   those coordinates the candidate theorem is an explicit-family
   irrationality statement inside the open half of the Periodicity
-  Conjecture, where no published partial result on any slice was
-  found.
+  Conjecture, where no published partial result at this lead's
+  corridor was found — the one printed slice located (Mahler–Yasumoto
+  lineage 2004, Thm 2.7(b), a low-density slice) is quarry-disjoint
+  from this family's corridor.
 - [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]
   carries the target statement TIF\* itself; this entry is its first
   explicit proved-candidate inhabitant family.
@@ -327,6 +329,8 @@ at page-image level (article pp. 200–201, primary scan digest
 from the page images, not the OCR); **no novelty, priority, or
 verification-tier claim attaches**: the transcendence input is published,
 and the family conclusion already existed on this page as the candidate.
+Companion contact: Väänänen–Wallisser 1991, J. Number Theory 39 (second
+measure-strength print, D-point p-adic, identical `Γ(2,0)`).
 
 Machine checks for this route — 288/288 independent `(d_0,c,g,N)` cases
 comparing the closed form against the direct cylinder series through
@@ -524,7 +528,12 @@ periodic gaps to all subladder regroupings, at every modulus.)
   [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]],
   which proves it CANNOT fire inside the cell. The constant-gap closure
   and the comb cover `h = 0` (or periodic gaps) only. **The corridor is
-  new ground.**
+  new ground as an application — the first APPLIED two-value 2-adic
+  Tschakaloff instance; the theorem-level `ℓ = 2` mechanism is located
+  in print (the VW SATZ, with a second measure-strength print at the
+  identical `Γ(2,0)` D-point — the 1991 contact beside the external
+  dependency above), so the novelty is the application, not the
+  theorem.**
 - **Super-linear gap or run growth** stays untouched (quadratic `g_j` or
   `d_j` breaks the theta shape — not a ladder at any fixed `q`). The
   `⌊c(3/2)^j⌋`-exponent barrier on the ceil-3d/2 ray

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T11:37:11Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -47,14 +47,15 @@ Subspace count caps the smooth stratum rung-uniformly with no
 order or factoring input.  Two named bridge obligations remain.
 Lead language throughout.
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
-onto SAT-searched exact-string rewriting termination certificates
-(Yolcu-Aaronson-Heule): encode the corner all-odd/low-lift quota
-system as nondeterministic exact rewriting, search matrix
-interpretations on the RESTRICTED systems. Stage (a) is
-machine-checked with an independent audit; the binary-only shortcut
-is impossible (bin(3^D) nonregular), so the next obligation is the
-mixed-base rule system plus a quota-counter interface.
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient
+form onto SAT-searched exact-string rewriting termination
+certificates (Yolcu-Aaronson-Heule). Stage (a) machine-checked
+and audited. Stage (b) drafted and deepened
+fence-legally to a 223-rule compact typed local system with an
+unbounded binary quota tape plus a conditional one-way bridge
+(quota gap certified by 3^3419 < 2^5419); the stage-(c) SAT
+gate stands pending a hostile audit of the encoding-lemma and
+bridge-scope notes.
 
 ***
 

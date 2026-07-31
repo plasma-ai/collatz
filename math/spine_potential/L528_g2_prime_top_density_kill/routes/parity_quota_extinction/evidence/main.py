@@ -15,8 +15,9 @@ Checks (all must pass; exit 0):
 
 The full quota-tilted extinction census (15,219 exact BFS censuses) and
 the abstraction-rail obstruction are carried under util/ (probe.py,
-results.json, abstraction_rail_*); this driver re-verifies the exact
-coordinate laws the page states.
+abstraction_rail_*); probe.py writes its census record to
+output/results.json (regenerate-on-demand, not committed); this driver
+re-verifies the exact coordinate laws the page states.
 """
 
 import random

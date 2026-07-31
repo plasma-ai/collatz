@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T05:19:38Z
+updated: 2026-07-31T07:55:46Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -41,6 +41,17 @@ effective S-unit counting remain live with named bridge
 obligations. The market is weaker-but-informative, never a
 Collatz reduction.
 
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics/]]: Tier-0 lead: what the tight keyhole coordinate is, intrinsically. The set of
+valid tight coordinate sequences is cut out of the raw product of residue
+rings by conditions each mentioning at most two rungs and each decidable in
+O(1) arithmetic, so a keyhole-side statement need not quantify over the
+image of the seed map. A single rung (A,0) already attains the ladder
+optimum, so the two-rung anchor construction is not minimal under the rung
+definition as filed. And the whole near-injectivity regime is exactly the
+regime Q = 1, where the window discards at most one bit -- the pinned
+transport spine has Q from 6 to 478, so no decoder of this kind exists
+there. Exhaustive stdlib certificates are executable beside the page.
+
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_information_ledger/_index|keyhole_information_ledger/]]: Tier-0 candidate correction of the keyhole ledger.  A positioned label
 determines only the numerator modulo D, so the all-threshold state
 stream can miss the tape window; the faithful hierarchy runs label,
@@ -57,22 +68,25 @@ explicitly computable interval of at most min_j ceil(2^{A_j}/D_j) values
 index at ONE rung restores exact faithfulness.  Exhaustive fiber tables
 and a deep-ladder probe are executable beside the page.
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/_index|keyhole_shell_rendering/]]: Open lead (rendering, direction EQUIVALENT): the first tape predicate with
-an exact keyhole-coordinate form. On a spread rung subsequence (lift
-counts growing, each new count below the previous modulus) -- such
-ladders exist unconditionally by density, and the pinned transport spine
-is one at every audited depth -- a 2-adic seed is a natural number
-exactly when its keyhole-visible residue family vanishes at all
-sufficiently deep rungs of that subsequence. Substituting this into the
-kernel-checked tape bridges renders each divergence-side shell's
-integrality content as a condition on what the keyhole reads:
-L529, L527, L528 and the charter conjecture each acquire a keyhole form.
-Only that one predicate is translated -- DIV*, H1 and word-periodicity stay
-word-side, and supplying them is where the difficulty lives. The coordinate
-is the residue family of the rigidity/information-ledger leads, NOT L568's
-windowed coset minimum; nothing here identifies the two. An equivalence,
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/_index|keyhole_shell_rendering/]]: Open lead (rendering, direction EQUIVALENT): the tape predicates in exact
+keyhole-coordinate form. On a spread rung subsequence a 2-adic seed is a
+natural number exactly when its keyhole-visible residue family vanishes at
+all sufficiently deep rungs; on a tight subsequence the anchor (4,3) plus
+any single high rung (A,1) determines the seed modulo 2^A up to the one
+universal pair {0,1}, so an unbounded tight tail decodes the parity word
+outright and DIV*, H1 and word-periodicity each acquire an exact
+coordinate form -- decode-then-apply, an exact re-encoding, never a
+simplification. No fixed finite family of keyhole readings can decide
+DIV* or H1, even on eventually periodic words: the unbounded tail is
+proved necessary, not convenient. Substituting the renderings into the
+kernel-checked tape bridges gives coordinate-only forms of every shell
+and of the charter conjecture, conditional jointly on the tier-0
+candidates involved. The coordinate is the residue family of the
+rigidity/information-ledger leads, NOT L568's windowed coset minimum;
+the naive identification of H1 depth with coset data is refuted by
+explicit witnesses (the coset forgets the integer lift). An equivalence,
 never a reduction: no sign information is spent and no shell is killed.
-Tier-0 lead material, author-recorded; a candidate proof awaiting
+Tier-0 lead material, author-recorded; candidate proofs awaiting
 adversarial audit.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/_index|tape_coordinate_spine/]]: Open lead (reformulation, direction EQUIVALENT): the charter conjecture with

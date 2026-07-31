@@ -27,7 +27,6 @@ desc: |
   at every probe), satisfiable class-locally at forced superpolynomial
   complexity (equal_composition_debruijn_class, candidate proof) -- the
   universal reopening condition is retired as unmeetable. Tier 0.
-```
 tags: []
 sources: []
 status: dead
@@ -78,8 +77,8 @@ For every `K ≥ 4`, put `L_K = K(K+4)2^K`. There is `w_K ∈ DIV* ∩ H1` with
 `p_{w_K}(K) = 2^K`, `B⁺_{w_K}(h_K) = 2`, and `H*_{w_K}(h_K) ≤ 2L_K^6`, forcing
 `2^K ≤ 76C·K^{A+1}` — impossible.
 
-**The mechanism is a presentation-delay plateau.** Take `q` with the length-`L_K`
-parity word `u` of `3^q+1` carrying the full `K`-language and height `≤ L_K^6`
+**The mechanism is a presentation-delay plateau.** Take `q` with the
+length-`L_K` parity word `u` of `3^q+1` carrying the full `K`-language and height `≤ L_K^6`
 (such `q` exists: more than `7/8` of length-`L_K` words are rich-and-low by a
 union bound plus a `√`-concavity moment bound, while `{3^q+1 mod 2^{L_K}}` is
 exactly a quarter of all residues because `3` has order `2^{L−2}` mod `2^L` and
@@ -247,6 +246,17 @@ polynomial height). This does not resurrect universal SPI (clauses 1–3
 remain dead); it localizes the height/storage instrument to explicit
 superpolynomial-complexity strata, and the **universal reopening condition
 is retired as unmeetable** in every reading that could have served SPI.
+
+**Successor state of the satisfiable sub-corridor.** The universal reopening
+remains dead by C3, but the class-local satisfiable stratum now reaches
+positive entropy: the balanced full-entropy corridor
+([[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/_index|full_entropy_corridor]],
+candidate proof) satisfies the arbitrary-polynomial cap with
+`p_w(K) ≥ 2^{⌊K/3⌋}` — and its companion word closes the coordinate at the
+full shift `p_w(K) = 2^K`. This strengthens the obstruction record: failure
+of a universal cap is not caused by an empty or entropy-thin target class;
+the cap can hold on a positionally fat class and still cannot read tape
+termination.
 
 ### What is NOT claimed
 
