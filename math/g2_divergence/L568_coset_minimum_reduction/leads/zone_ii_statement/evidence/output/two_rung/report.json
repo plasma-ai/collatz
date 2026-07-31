@@ -1,0 +1,1059 @@
+{
+  "artifact_census": {
+    "anchor_rows": 344,
+    "count_rows": 3984,
+    "excluded_anchor_rows": 34,
+    "low_value_rows": 62678
+  },
+  "checks": [
+    {
+      "detail": "both conductors, factorizations, phi values, and periods match pins",
+      "id": "CHK-RUNG-PINS",
+      "mutation": "change the second pinned period to 1,001,141",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "four indexed cosets exist at each rung and hover labels occupy only two",
+      "id": "CHK-FAMILY-COVERAGE",
+      "mutation": "demand five rather than four unit cosets",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "primitive dlog generators, exclusions, translates, and radii are exact",
+      "id": "CHK-ANCHOR-LATTICE",
+      "mutation": "change rho(7153) from 17 to 18",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "route offsets reproduced; 1@370 is the exact dlog2(13) pole",
+      "id": "CHK-LOW-LOCATIONS",
+      "mutation": "change the pole offset 370 to 371",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "25@261 is a Zone-II D/64 chain head; 35@963 is instead Zone I",
+      "id": "CHK-S1-KILL",
+      "mutation": "change the witness distance 22 to 21",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "all four second-rung cosets have a v=6 Zone-II gap 7 < 32",
+      "id": "CHK-S3-KILL",
+      "mutation": "change the pinned minimum gap 7 to 8",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "M_{k,j}(v,W) <= min(P,ceil(PW/2^v)) in all 3,984 cells",
+      "id": "CHK-S2-PASS",
+      "mutation": "replace the factor-two cap by zero in one cell",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "raw Poisson cap fails 136>123 (key 1) and 3>2 (key 7)",
+      "id": "CHK-POISSON1-FAIL",
+      "mutation": "change the pinned count 136 to 135",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "inverse-doubling zero runs and z_max formula hold on all 4,011,380 states",
+      "id": "CHK-ZERO-RUN",
+      "mutation": "add one to the predicted run at the first even state",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "b_s<D/2^v iff v2(b_{s-v})>=v at every tested state and threshold",
+      "id": "CHK-VALUATION-EXCHANGE",
+      "mutation": "flip the left side at (D,key,v,s)=(7153,1,1,0)",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "-1 is outside <2> at both rungs; all twin profiles/lattices pair exactly",
+      "id": "CHK-TWIN",
+      "mutation": "translate every twin profile by shift+1",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "33363*7153+2^4=47*5077565 and 47 occurs at offset 1690",
+      "id": "CHK-DESCENT",
+      "mutation": "replace the worked 2^4 term 16 by 17",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "the 27-cycle closes in key-1; its minimum residue 121789 is Zone I",
+      "id": "CHK-CREATURE",
+      "mutation": "stop the affine creature after 26 rather than 27 steps",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "c=-1 co-scales every profile and anchor lattice; unscaled mutation fails",
+      "id": "CHK-COVARIANCE",
+      "mutation": "negate profiles but leave the anchor lattice unnegated",
+      "mutation_fires": true,
+      "passed": true
+    },
+    {
+      "detail": "62,678 low rows, 3,984 count cells, and 344 unique anchors written",
+      "id": "CHK-ARTIFACT-CENSUS",
+      "mutation": "demand one extra D/64 low-value row",
+      "mutation_fires": true,
+      "passed": true
+    }
+  ],
+  "covariance": [
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 0,
+      "source_key": 1,
+      "spine_index": 3,
+      "target_key": 11,
+      "unscaled_lattice_mutation_pass": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 470,
+      "source_key": 5,
+      "spine_index": 3,
+      "target_key": 29,
+      "unscaled_lattice_mutation_pass": 0
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 0,
+      "source_key": 11,
+      "spine_index": 3,
+      "target_key": 1,
+      "unscaled_lattice_mutation_pass": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 1235,
+      "source_key": 29,
+      "spine_index": 3,
+      "target_key": 5,
+      "unscaled_lattice_mutation_pass": 0
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 805869,
+      "source_key": 1,
+      "spine_index": 4,
+      "target_key": 7,
+      "unscaled_lattice_mutation_pass": 0
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 195271,
+      "source_key": 7,
+      "spine_index": 4,
+      "target_key": 1,
+      "unscaled_lattice_mutation_pass": 0
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 0,
+      "source_key": 13,
+      "spine_index": 4,
+      "target_key": 73,
+      "unscaled_lattice_mutation_pass": 1
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "c": -1,
+      "co_scaled_lattice_pass": 1,
+      "profile_shift": 0,
+      "source_key": 73,
+      "spine_index": 4,
+      "target_key": 13,
+      "unscaled_lattice_mutation_pass": 1
+    }
+  ],
+  "creature": {
+    "all_coset_keys": [
+      1
+    ],
+    "closed_after_27": true,
+    "max_cyclic_same_parity_run": 2,
+    "minimum_residue": {
+      "coset_key": 1,
+      "distance": 15,
+      "family_index": 0,
+      "integer_value": 619584719,
+      "nearest_anchor": 471139,
+      "nearest_labels": "raw:eta=+1*pole*3^9",
+      "offset": 471154,
+      "parity": 1,
+      "residue": 121789,
+      "step": 13,
+      "zone": "I"
+    },
+    "odd_steps": 17,
+    "state_after_27": 2273747284
+  },
+  "failures": [],
+  "mutation_table": {
+    "CHK-ANCHOR-LATTICE": "change rho(7153) from 17 to 18",
+    "CHK-ARTIFACT-CENSUS": "demand one extra D/64 low-value row",
+    "CHK-COVARIANCE": "negate profiles but leave the anchor lattice unnegated",
+    "CHK-CREATURE": "stop the affine creature after 26 rather than 27 steps",
+    "CHK-DESCENT": "replace the worked 2^4 term 16 by 17",
+    "CHK-FAMILY-COVERAGE": "demand five rather than four unit cosets",
+    "CHK-LOW-LOCATIONS": "change the pole offset 370 to 371",
+    "CHK-POISSON1-FAIL": "change the pinned count 136 to 135",
+    "CHK-RUNG-PINS": "change the second pinned period to 1,001,141",
+    "CHK-S1-KILL": "change the witness distance 22 to 21",
+    "CHK-S2-PASS": "replace the factor-two cap by zero in one cell",
+    "CHK-S3-KILL": "change the pinned minimum gap 7 to 8",
+    "CHK-TWIN": "translate every twin profile by shift+1",
+    "CHK-VALUATION-EXCHANGE": "flip the left side at (D,key,v,s)=(7153,1,1,0)",
+    "CHK-ZERO-RUN": "add one to the predicted run at the first even state"
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12 (main, Jul 18 2026, 18:39:42) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "raw_poisson_failure_witnesses": [
+    {
+      "W": 1,
+      "all_chain_heads": 143,
+      "bad_zone_ii_windows": 136,
+      "factor_1_pass": 0,
+      "factor_2_pass": 1,
+      "poisson_window_factor_1_bound": 123,
+      "selected_window_factor_2_bound": 245,
+      "v": 12,
+      "zone_ii_window_starts": 998012
+    },
+    {
+      "W": 1,
+      "all_chain_heads": 3,
+      "bad_zone_ii_windows": 3,
+      "factor_1_pass": 0,
+      "factor_2_pass": 1,
+      "poisson_window_factor_1_bound": 2,
+      "selected_window_factor_2_bound": 4,
+      "v": 18,
+      "zone_ii_window_starts": 998012
+    }
+  ],
+  "result": "PASS",
+  "rungs": [
+    {
+      "D": 7153,
+      "D_prev": 13,
+      "coset_keys": [
+        1,
+        5,
+        11,
+        29
+      ],
+      "current_step": [
+        11,
+        7
+      ],
+      "excluded_anchor_q": [],
+      "factorization": {
+        "23": 1,
+        "311": 1
+      },
+      "hover_coset_keys": [
+        1,
+        11
+      ],
+      "mediant_translate_justified": false,
+      "minus_one_in_H": false,
+      "period": 1705,
+      "phi": 6820,
+      "previous": [
+        8,
+        5
+      ],
+      "primitive_constants": [
+        1,
+        5,
+        13,
+        139
+      ],
+      "radius": 17,
+      "radius_rule": "ceil(log2(D*D_prev))",
+      "rows": [
+        {
+          "anchor_count": 36,
+          "count_row_count": 204,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 0,
+          "key": 1,
+          "labels": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "low_count_below_D_over_64": 39,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 13,
+            "denominator": 1705,
+            "numerator": 832,
+            "v": 5
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 7,
+          "origin": 2201,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 194,
+          "v6_min_gap_end": 973,
+          "v6_min_gap_end_value": 75,
+          "v6_min_gap_start": 779,
+          "v6_min_gap_start_value": 73,
+          "v6_zone_ii_head_count": 4,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 957
+        },
+        {
+          "anchor_count": 12,
+          "count_row_count": 204,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 1,
+          "key": 5,
+          "labels": [],
+          "low_count_below_D_over_64": 28,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 166,
+            "denominator": 1705,
+            "numerator": 1328,
+            "v": 2
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 10,
+          "origin": 5,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 46,
+          "v6_min_gap_end": 509,
+          "v6_min_gap_end_value": 109,
+          "v6_min_gap_start": 463,
+          "v6_min_gap_start_value": 79,
+          "v6_zone_ii_head_count": 9,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 420
+        },
+        {
+          "anchor_count": 36,
+          "count_row_count": 204,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 2,
+          "key": 11,
+          "labels": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              -1,
+              5
+            ],
+            [
+              -1,
+              6
+            ],
+            [
+              -1,
+              7
+            ],
+            [
+              -1,
+              8
+            ],
+            [
+              -1,
+              9
+            ],
+            [
+              -1,
+              10
+            ],
+            [
+              -1,
+              11
+            ]
+          ],
+          "low_count_below_D_over_64": 24,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 4,
+            "denominator": 1705,
+            "numerator": 1024,
+            "v": 7
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 13,
+          "origin": 4952,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 140,
+          "v6_min_gap_end": 285,
+          "v6_min_gap_end_value": 61,
+          "v6_min_gap_start": 145,
+          "v6_min_gap_start_value": 51,
+          "v6_zone_ii_head_count": 6,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 957
+        },
+        {
+          "anchor_count": 12,
+          "count_row_count": 204,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 3,
+          "key": 29,
+          "labels": [],
+          "low_count_below_D_over_64": 16,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 22,
+            "denominator": 1705,
+            "numerator": 1408,
+            "v": 5
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 15,
+          "origin": 29,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 14,
+          "v6_min_gap_end": 437,
+          "v6_min_gap_end_value": 41,
+          "v6_min_gap_start": 423,
+          "v6_min_gap_start_value": 31,
+          "v6_zone_ii_head_count": 11,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 420
+        }
+      ],
+      "rung": [
+        19,
+        12
+      ],
+      "spine_index": 3,
+      "subgroup_index": 4
+    },
+    {
+      "D": 5077565,
+      "D_prev": 7153,
+      "coset_keys": [
+        1,
+        7,
+        13,
+        73
+      ],
+      "current_step": [
+        8,
+        5
+      ],
+      "excluded_anchor_q": [
+        5
+      ],
+      "factorization": {
+        "14303": 1,
+        "5": 1,
+        "71": 1
+      },
+      "hover_coset_keys": [
+        13,
+        73
+      ],
+      "mediant_translate_justified": true,
+      "minus_one_in_H": false,
+      "period": 1001140,
+      "phi": 4004560,
+      "previous": [
+        19,
+        12
+      ],
+      "primitive_constants": [
+        1,
+        5,
+        13,
+        139,
+        7153
+      ],
+      "radius": 36,
+      "radius_rule": "ceil(log2(D*D_prev))",
+      "rows": [
+        {
+          "anchor_count": 68,
+          "count_row_count": 792,
+          "factor_1_all": false,
+          "factor_2_all": true,
+          "family_index": 0,
+          "key": 1,
+          "labels": [],
+          "low_count_below_D_over_64": 15855,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 136,
+            "denominator": 1001140,
+            "numerator": 1114112,
+            "v": 12
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 15730,
+          "origin": 1,
+          "raw_factor_1_failure_count": 286,
+          "v6_min_gap": 7,
+          "v6_min_gap_end": 1309,
+          "v6_min_gap_end_value": 37187,
+          "v6_min_gap_start": 1302,
+          "v6_min_gap_start_value": 39959,
+          "v6_zone_ii_head_count": 7788,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 3128
+        },
+        {
+          "anchor_count": 68,
+          "count_row_count": 792,
+          "factor_1_all": false,
+          "factor_2_all": true,
+          "family_index": 1,
+          "key": 7,
+          "labels": [],
+          "low_count_below_D_over_64": 15731,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 3,
+            "denominator": 1001140,
+            "numerator": 1572864,
+            "v": 18
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 15661,
+          "origin": 7,
+          "raw_factor_1_failure_count": 308,
+          "v6_min_gap": 7,
+          "v6_min_gap_end": 5807,
+          "v6_min_gap_end_value": 70211,
+          "v6_min_gap_start": 5800,
+          "v6_min_gap_start_value": 40217,
+          "v6_zone_ii_head_count": 7791,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 3128
+        },
+        {
+          "anchor_count": 56,
+          "count_row_count": 792,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 2,
+          "key": 13,
+          "labels": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              1,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              1,
+              16
+            ]
+          ],
+          "low_count_below_D_over_64": 15556,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 31284,
+            "denominator": 1001140,
+            "numerator": 1001088,
+            "v": 4
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 15472,
+          "origin": 4758132,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 7,
+          "v6_min_gap_end": 4360,
+          "v6_min_gap_end_value": 61507,
+          "v6_min_gap_start": 4353,
+          "v6_min_gap_start_value": 40149,
+          "v6_zone_ii_head_count": 7806,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 1832
+        },
+        {
+          "anchor_count": 56,
+          "count_row_count": 792,
+          "factor_1_all": true,
+          "factor_2_all": true,
+          "family_index": 3,
+          "key": 73,
+          "labels": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              -1,
+              5
+            ],
+            [
+              -1,
+              6
+            ],
+            [
+              -1,
+              7
+            ],
+            [
+              -1,
+              8
+            ],
+            [
+              -1,
+              9
+            ],
+            [
+              -1,
+              10
+            ],
+            [
+              -1,
+              11
+            ],
+            [
+              -1,
+              12
+            ],
+            [
+              -1,
+              13
+            ],
+            [
+              -1,
+              14
+            ],
+            [
+              -1,
+              15
+            ],
+            [
+              -1,
+              16
+            ]
+          ],
+          "low_count_below_D_over_64": 15429,
+          "max_count_to_poisson_ratio": {
+            "W": 1,
+            "count": 62555,
+            "denominator": 1001140,
+            "numerator": 1000880,
+            "v": 3
+          },
+          "mutated_valuation_ok": false,
+          "mutated_zero_run_ok": false,
+          "off_lattice_low_count": 15405,
+          "origin": 319433,
+          "raw_factor_1_failure_count": 0,
+          "v6_min_gap": 7,
+          "v6_min_gap_end": 4632,
+          "v6_min_gap_end_value": 55363,
+          "v6_min_gap_start": 4625,
+          "v6_min_gap_start_value": 40101,
+          "v6_zone_ii_head_count": 7811,
+          "valuation_exchange_first_failure": null,
+          "valuation_exchange_ok": true,
+          "zero_run_ok": true,
+          "zone_i_offset_count": 1832
+        }
+      ],
+      "rung": [
+        27,
+        17
+      ],
+      "spine_index": 4,
+      "subgroup_index": 4
+    }
+  ],
+  "s1_witness": {
+    "D": 7153,
+    "chain_head": 1,
+    "distance": 22,
+    "key": 1,
+    "nearest_anchor": 239,
+    "nearest_labels": "raw:eta=+1*pole*3^7",
+    "offset": 261,
+    "parity": 1,
+    "value": 25,
+    "zone": "II"
+  },
+  "s3_gap_witnesses": [
+    {
+      "end": 1309,
+      "end_value": 37187,
+      "gap": 7,
+      "key": 1,
+      "start": 1302,
+      "start_value": 39959
+    },
+    {
+      "end": 5807,
+      "end_value": 70211,
+      "gap": 7,
+      "key": 7,
+      "start": 5800,
+      "start_value": 40217
+    },
+    {
+      "end": 4360,
+      "end_value": 61507,
+      "gap": 7,
+      "key": 13,
+      "start": 4353,
+      "start_value": 40149
+    },
+    {
+      "end": 4632,
+      "end_value": 55363,
+      "gap": 7,
+      "key": 73,
+      "start": 4625,
+      "start_value": 40101
+    }
+  ],
+  "scope": "exact integer enumeration of the full indexed unit-coset family at transport-spine indices 3 and 4",
+  "spine": [
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      27,
+      17
+    ],
+    [
+      46,
+      29
+    ],
+    [
+      65,
+      41
+    ],
+    [
+      84,
+      53
+    ],
+    [
+      149,
+      94
+    ]
+  ],
+  "tested_indices": [
+    3,
+    4
+  ],
+  "twin": [
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 0,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 1,
+      "spine_index": 3,
+      "target_key": 11
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 470,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 5,
+      "spine_index": 3,
+      "target_key": 29
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 0,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 11,
+      "spine_index": 3,
+      "target_key": 1
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 1235,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 29,
+      "spine_index": 3,
+      "target_key": 5
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 805869,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 1,
+      "spine_index": 4,
+      "target_key": 7
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 195271,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 7,
+      "spine_index": 4,
+      "target_key": 1
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 0,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 13,
+      "spine_index": 4,
+      "target_key": 73
+    },
+    {
+      "A": 27,
+      "D": 5077565,
+      "K": 17,
+      "anchor_negation_pass": 1,
+      "profile_negation_pass": 1,
+      "shift": 0,
+      "shift_plus_one_mutation_pass": 0,
+      "source_key": 73,
+      "spine_index": 4,
+      "target_key": 13
+    }
+  ]
+}

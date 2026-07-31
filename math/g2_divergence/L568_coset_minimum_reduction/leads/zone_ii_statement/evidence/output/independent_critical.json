@@ -1,0 +1,170 @@
+{
+  "checks": [
+    {
+      "detail": {
+        "keys": [
+          [
+            1,
+            5,
+            11,
+            29
+          ],
+          [
+            1,
+            7,
+            13,
+            73
+          ]
+        ],
+        "periods": [
+          1705,
+          1001140
+        ]
+      },
+      "name": "periods-and-quotients",
+      "passed": true
+    },
+    {
+      "detail": {
+        "anchor_counts": [
+          [
+            36,
+            12,
+            36,
+            12
+          ],
+          [
+            68,
+            68,
+            56,
+            56
+          ]
+        ],
+        "radii": [
+          17,
+          36
+        ]
+      },
+      "name": "anchor-pins",
+      "passed": true
+    },
+    {
+      "detail": {
+        "1": [
+          370,
+          0,
+          "I"
+        ],
+        "3": [
+          1082,
+          0,
+          "I"
+        ],
+        "9": [
+          89,
+          0,
+          "I"
+        ],
+        "13": [
+          740,
+          0,
+          "I"
+        ],
+        "25": [
+          261,
+          22,
+          "II"
+        ],
+        "27": [
+          801,
+          0,
+          "I"
+        ],
+        "35": [
+          963,
+          12,
+          "I"
+        ],
+        "47": [
+          1690,
+          27,
+          "II"
+        ]
+      },
+      "name": "route-and-S1",
+      "passed": true
+    },
+    {
+      "detail": {
+        "key1-v12": 136,
+        "key7-v18": 3
+      },
+      "name": "W1-factor-two-and-raw-failures",
+      "passed": true
+    },
+    {
+      "detail": {
+        "1": [
+          7,
+          1302,
+          1309,
+          39959,
+          37187
+        ],
+        "7": [
+          7,
+          5800,
+          5807,
+          40217,
+          70211
+        ],
+        "13": [
+          7,
+          4353,
+          4360,
+          40149,
+          61507
+        ],
+        "73": [
+          7,
+          4625,
+          4632,
+          40101,
+          55363
+        ]
+      },
+      "name": "S3-gap-pins",
+      "passed": true
+    },
+    {
+      "detail": {
+        "all_zone_I": true,
+        "minimum": [
+          13,
+          121789,
+          1,
+          471154,
+          15,
+          471139
+        ]
+      },
+      "name": "affine-creature",
+      "passed": true
+    },
+    {
+      "detail": {
+        "descent_lhs": 238645555,
+        "descent_rhs": 238645555,
+        "minus_one_in_H": [
+          false,
+          false
+        ]
+      },
+      "name": "twin-and-descent",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "method": "Euler-order reduction + baby-step/giant-step dlogs + independent W=1 orbit scan",
+  "result": "PASS"
+}

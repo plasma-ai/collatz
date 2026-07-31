@@ -1,0 +1,2 @@
+FAIL: 1024 exact witnesses; failures=1024; inject_fault=True
+first failure: {"C": 1, "Q": 1, "k": 1, "labels": [0, 1, 2], "nonzero_slope": "1", "obstructed": false, "residue": 1, "same_class": true, "x": 1, "zero_slope": "1"}

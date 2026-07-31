@@ -1,0 +1,5 @@
+[PASS] C1 repaired modulus-1 identity and monotonicity: 3360 exact integer cells; bad=[]
+[PASS] C2 the former printed identity has an explicit admissible counterexample: g(n)=2n, n=2: actual difference=2, former RHS=1
+[FAIL] C3 partial-OLOA universality alone does not entail the total-GCF endpoint: partial import=true, model-preserving totalization bridge=false
+[PASS] C4 unrestricted modulus 2 refutes only an unqualified 6b(P) minimum: 64 configurations/state exact; m=2<12, but m is not 6Q
+RESULT FAIL
