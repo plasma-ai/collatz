@@ -12,6 +12,75 @@ updated: 2026-07-31T09:50:00Z
 
 # state
 
+## Children (state at 2.17 PREPARE census — supersedes 2.16 censuses)
+
+- **Merges executed at 2.17 PREPARE** (pre-merge
+  `c05dfcf05b461baf6ff7215e20b130404cafc045`): parent b8cc031a ONLY (root 1.19/1.20
+  wave — the root's nine-child merge wave; clean, zero conflicts,
+  nothing parked). NO child merges due: every completed child
+  already merged; ACTIVE scout3 + verify_pool9 identified at act (2)
+  and left untouched. **THIRD consecutive clean PREPARE under the
+  spawner-amended order.** Gates green post-merge (ledger check,
+  reflint, wiki×3 update+lint — nothing to regenerate; the two
+  inherited NOTE-level desc warnings L247/margin_events + L302
+  stand, owner upstream). No reconciliation commit needed.
+  Integration radioed FFFDB1DF p3.
+- **Child trajectories (judged from committed diffs):** scout3
+  ACTIVE healthy ($140.02/$300 = 47%, last ~35m — mid-iteration-3
+  detached work; branch carries the 100.2 grading commit matching
+  the 2.16 intel record; 100.1 records a survey fan-out killed at a
+  seat boundary with debt booked + seat-holding rule folded — the
+  100.2 re-pose then delivered, consistent). verify_pool9 ACTIVE
+  fresh ($2.78/$250, last ~1m; seed + first-iteration isolation
+  record committed: merge-base 1e851280 recorded, pin fcd08fb4
+  resolves, subs empty, inbox sealed at zero — exactly the staged
+  start). Both on track, hands off; pool9 judgment marks
+  $125/$187.50; scout3 re-arm decision due this iteration (2.16
+  steer: against graded-and-consumed leads).
+- **Parent-wave deltas (root 1.19/1.20):** (1) **L582 tier 1 → 2**
+  (g2_divergence; kernel `Collatz.L582.claim` + fidelity-confirmed
+  non-author audit — the fleet's first tier-2 on divergence ground;
+  ledger row moved this wave). (2) **L683 Garcia–Tal FLOOR
+  kernel-anchored** (`Collatz.L683.claim`, spine_potential commons,
+  tier 1) — divergence-side; row states explicitly it decides
+  nothing on L526. (3) L580 row-text citation-policy edit (imported
+  theorem now "cited by locator only, no frozen copy"; g1_tower).
+  (4) **helm/ledger.md reconciled to the captain-side raises: g0
+  6,200 → 7,700** (the armed cap this node already runs under —
+  now in the ledger doc), g1 → 9,000, g2p → 13,500, root armed
+  total 50,246. (5) **Root ratio-corridor TIF kill candidate
+  SURVIVED independent refutation** (verify_ratio_corridor2,
+  refutation-failed; tier-0 candidate on L527/L601 g1_tower ground,
+  scout-authored, root-audited) — cycle-adjacent WATCH only, not
+  L526 intake; the R3 tape-form adjudication (L684 = re-encoding of
+  the cycle-equation stratum) still governs any G0-side read.
+  (6) NOTHING ELSE on my ground: chart G0 section unchanged
+  (helm/chart.md untouched), no helm/orders change, no NODE.md
+  retune, no canon/lens change (anatomy, approach_vetting,
+  wiki/nodes/ untouched), no new mints, no G0 ledger movement.
+- **Budget mark at this PREPARE:** spent $5,623.38 of $7,700 =
+  73.0%; the 75% line ($5,775) is ~$152 out — expect the crossing
+  DURING this iteration; the 2.16 wind-down arithmetic + the
+  75%-crossing map reconciliation (done at 2.16) stand; MANAGE
+  re-checks the arithmetic at census and COMMIT reports the
+  crossing honestly if it lands.
+- **Standing debts riding to 2.17 PLAN (consolidated from 2.16):**
+  R3 leaf-crew spawn charge (draft at
+  `tmp/resolve/R3_spawn_charge_draft.md` — the 2.16 REVIEW steer's
+  DEFAULT shape for the remaining budget); scout3 intake grading
+  (theta_quotient_phase_certificate vs the padic_depth_wall fences;
+  bilinear_gcd_strip needs gcd(A,K)=1 in the statement;
+  mann_cj_dz_trichotomy_transport) + scout3 re-arm decision; repair
+  remainder BY NAME (block_compression Lemma D restatement + engine
+  gating, signed_residual_carry inventories + bad_v2, ENGINE GATING
+  on demand_set_check.py/independent_audit.py + four HR-pair
+  engines, standing 2.12 items 2/3/4); pool10 promotion staging
+  (padic_depth_wall Theorems 1–7 as one lot) rides until pool9
+  completes — one-pool ceiling; mint from L620 (block L618–L642,
+  L618/L619 spent); NOVELTY LESSON binding on every pose (add the
+  "is the mechanism a NAMED published object?" pass to every anchor
+  test).
+
 ## Children (state at 2.16 PREPARE census — supersedes 2.15 censuses)
 
 - **Merges executed at 2.16 PREPARE** (pre-merge fcd08fb40b8834aa —
