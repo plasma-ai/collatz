@@ -617,6 +617,34 @@ classes. Any future density statement about how often the residual
 occurs has a principled sieve target; the residual is structurally
 expensive to feed. A fence-shaped fact beside the import, not a kill.
 
+**The fingerprint, qualified (tier 0; three survey-read
+corrections, each checkable).** (1) Two exemptions to "hence
+`p ≡ 1 (mod ℓ^e)`": a self-feeder prime with `ℓ² | q` supplies an
+`ℓ`-leg from its own square (LTE-heritable along the `r`-tower;
+witness: `3^7 + 2^11 = 4235 = 5·7·11²`, so `v_11 = 2`), and the
+tail atom `p = 3` of `q = M_π·3^r` feeds `ℓ = 2` legs at `r ≥ 1`.
+The fingerprint rides only the `ℓ ∤ Δ`, `p ∤ 3ℓ` legs; these two
+channels bypass it. (2) The thin-class pricing above inherits the
+conditioning correction recorded beside Lemma P1 on the L528 ladder
+(the criterion lead): among prime factors of the conductor the
+resonance rate is `~1/φ(ℓ^e)` per `ln ln`, one factor `ℓ^e` fatter
+than the class density suggests — the fence is real but the rarity
+it buys is linear, not quadratic, in the class thinning. (3) The
+enemy-family clause is not hypothetical: resonant `h = 1` members
+are constructible by stacking P1-class feeder primes with CRT along
+the residue lattice — least such conductors carrying feeders whose
+fed legs survive the reduced-order demand exist within the
+computable range (measured exemplars: `(Δ, S) = (279, 440)` with
+feeder 683; `(2697, 4070)` with feeders 683 and 491). Scarcity of
+resonance is therefore no safety for the import: on the resonant
+sub-family the whole demand rests on the global order recovering
+([T3]/[PC]), and the sharpest cheap probe is a certified
+`ord_{M_π}(2)` computation on the least constructed members. A
+two-sided companion fact, same shelf: a parity/quadratic-residue
+law depresses `v₂(ord_p(2))` on half the feeder cells while
+thinning the feeders themselves — it cuts both ways and prices
+neither door alone.
+
 **Two consequences for what to hunt.**
 
 - *A second, structurally different target.* Besides the size demand,

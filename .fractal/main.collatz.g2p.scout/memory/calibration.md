@@ -526,3 +526,29 @@ updated: 2026-07-29T15:16:23Z
   ~2–3 + COMMIT ~4.5–5.5. This is the floor shape: usable above
   reserve after this pass ≈ $4–5, which no shape fits — the next
   pass is idle-commit only unless the parent re-arms or retires.
+
+## Fan-out burn — width-3 two-literature+one-mixed recording (NEWEST
+## width-3 row; price literature-heavy width 3 from here)
+
+- Width 3, opus-pinned/fable-served (pin defect TWELFTH reproduction:
+  meta 'opus' x3, recorded rows claude-fable-5 uniform 86/88/26), two
+  number-theory literature briefs + one restricted-digit scope-check
+  brief, all with in-corpus anchors: 33.9 min wall, 687,427 subagent
+  tokens, 100 tool uses, 3/3 delivered, 0 errors, 0 retries. SURVEY
+  step ≈ $64.3 by captured activity row ($63.1 at weave write) —
+  launch + 5 poll windows + section reads + weave. Reports 43-45KB,
+  all on-angle, all with map-leads + strongest-lead closings.
+- Front line this shape: PREPARE 2.87 + SYNC 0.55 + PLAN 6.29 (PLAN
+  carried brief-writing — three fully resolved briefs in the plan
+  file; price brief-writing PLANs at $5-7, not the $2.9-3.8 band) =
+  $9.71 through PLAN. EXPERIMENT zero-dispatch stand-down with gate
+  artifact ≈ $1.7 (SURVEY+EXPERIMENT node-meter delta $65.97).
+  REVIEW (13 ledger rows, 3 in-place corpus sharpenings + digest +
+  gates) ≈ $12-15 session. Whole-shape projection ≈ $92-97 — under
+  the $100/iter cap without grace, with a live REVIEW; the named
+  filing remainder was 3 routes/-dir entries (the worth-a-node rows)
+  — width-3 REVIEW carries in-place sharpenings + full grading, NOT
+  three new route directories on top.
+- Poll mechanics lesson: the harness Bash default timeout (120s)
+  backgrounds a longer poll — pass timeout: 600000 explicitly on
+  poll windows or the window detaches and re-bills on notify.

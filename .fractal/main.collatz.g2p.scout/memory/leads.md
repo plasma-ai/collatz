@@ -4206,3 +4206,227 @@ three queued probes dispatched and graded — zero ungraded remainder;
 zero FAILED/NOT-EXECUTED; folds (a)/(b) CLEARED; probe queue now
 EMPTY (minima legs 2-3 and the YAH hostile audit are the named next
 probes, not yet queued).
+
+## Two-lane fan-out grades (width 3: a1 kummer_chebotarev, a2 sunit_prime_structure, b1 digit_sources_theorem_level; reports under tmp/survey/lanes/, weave tmp/survey/LEADS.md — this-iteration provenance only; durable evidence inlined below)
+
+Lens frame these grades read against (plan of record): completion pair =
+periodic/cycle face vs aperiodic bulk (wall L260/L261 tier 2, L321 tier 1
+price every import); transfer identity = the two-prime coset minimum +
+zero-run dictionary carried by L568; sign-site = the +1 enters at the
+conductor 3^Δ−2^S itself (lane a) and at the carry inside the digit fibre
+V_2(q), u = −q mod 2^{kS} (lane b).
+
+- **reprice_by_s** — grade: WORTH A NODE (correction-shaped +
+  experiment-shaped; not-probed). Idea (a1's center): Lemma P1 VERIFIES at
+  theorem level (proof complete, all ℓ incl. ℓ=2; degree ℓ^{e−1}(ℓ−1)·ℓ^e
+  exact for base 3 — the ℓ=2 entanglement caveat is real in general via
+  √2 ∈ Q(ζ_8) but vacuous for base 3; density 1/(S(S−1)) exactly
+  Chebotarev), BUT the corollary's re-pricing MIS-CONDITIONS by a factor
+  S: splitting is implied by p|F ∧ p≡1 (mod S) (P1's own content), not an
+  independent 1/S thinning — expected breaking primes ≈ ln ln F/(S−1) per
+  layer, not /(S(S−1)). Decisive evidence (read from report §0/§2–§3/§8):
+  re-derived 50-instance census under a pinned convention, zero P1
+  failures; strata test decides for the corrected rate (obs/E_page grows
+  like ℓ^e, up to 27.8× at ℓ^e=19; obs/E_corr flat 0.5–1.5); fresh sweep
+  of ALL 32 prime-S layers of periods 29–44 completely factored found
+  ZERO breaking primes (consistent with both pricings at this depth;
+  corrected expectation ≈0.8, P(0)≈0.45 — the sweep does not discriminate,
+  the strata test does). Consequence: T7-prime splitting door is
+  FINITE-RANGE (cumulative expectation diverges, ≈0.1/period past ~28;
+  first failure plausibly periods ~35–70) — the size/capacity door
+  ([T3]/[PC]) is structurally unavoidable, not a fallback for rare
+  accidents. Posed sub-problem (spawnable): extend complete prime-S
+  factorizations through periods ~45–75 (ECM/SNFS-grade or opportunistic
+  partial + cofactor primality); ONE found breaking prime settles the
+  pricing empirically AND hands the front its first live prime-S residual
+  layer (P1 then forces its complete splitting — free consistency check);
+  continued zero through ~75 (corrected expectation ≳3) is evidence
+  against the random-index model on this family. Landing buys: the
+  roadmap's door-weighting decided before the front leans on the
+  splitting door at scale. Fences: periodic-face only; no
+  unconditional-DIV language; correction folded on the L528 ladder page
+  (see filing note below). sign-site: lane coset-blind in the modulus;
+  sign-sensitivity confined to ℓ=2 legs exactly (flips under a plus-form
+  twin conductor reading; unchanged on odd-ℓ legs).
+- **p1_theorem_level_verification** — grade: WORTH A NOTE. The
+  verification read PASSED on P1 itself (statement, proof, degree,
+  density — report §1–§2 names the deciding published theorems;
+  Bach–Sorenson-type GRH least-member and Thorner–Zaman-type
+  unconditional bounds flagged UNVERIFIED-AT-SOURCE by the agent). Rests
+  on: the report's clause-by-clause read + 50-instance re-validation.
+  Upgrade: an independent fresh-context audit (tier-1 shape) — P1 stays a
+  tier-0 candidate proof on its page; no promotion here.
+- **ap_refined_scarcity_question** — grade: WORTH A NOTE (the lane's
+  crisp new open target). Prove #{p ≤ x : p ≡ 1 (mod ℓ^e), ∃ relation
+  3^x ≡ 2^y (mod p), |x|,|y| ≤ H} ≪ H³/ℓ^{e·c} + x^{o(1)} for any c>0 —
+  inject the Kummer thinning into the elementary H³ divisor-count bound
+  (the two-variable Romanoff analogue, held unconditionally, which
+  carries NO progression savings). GRH-plausible via Chebotarev for
+  Q(ζ_{ℓ^e}, 3^{1/ℓ^e}) along short-relation products; open
+  unconditionally. This is the missing DEFENDER-direction theorem (the
+  published shelf has none at any price for the structured family M_π).
+  Upgrade: a proof attempt or a source-level match. sign-site: inherits
+  the conductor fingerprint (+1 at 3^Δ−2^S); ℓ=2-leg sensitivity as
+  above.
+- **iterated_fingerprint_sieve** — grade: WORTH A NOTE (builder-only
+  curio/sieve). Deep-resonant primes (p ≡ 1 mod ℓ^{e+j} dividing F) run
+  P1 j levels deeper and are quadratically class-expensive to
+  manufacture; buys the defender nothing on average (enhancement and
+  thinning cancel under the corrected conditioning) but is the sieve if
+  a route ever needs "no deep-resonant prime through period X". Rests on:
+  report §7 link 6. Upgrade: only via a consumer route naming it.
+- **residual_constructibility** — grade: WORTH A NODE
+  (experiment-shaped; not-probed). Idea (a2's center): the
+  [PH]-residual's arithmetic half is CONSTRUCTIBLE — the covering-tradition mechanism transferred to the conductor family manufactures
+  h=1 resonant members by P1-filtered lattice/CRT stacking; measured
+  witnesses read from report §0/§3.2/§8: (Δ,S)=(279,440) with feeder
+  683, and (2697,4070) with feeders 683, 491, both C_π-surviving. So
+  resonance-SCARCITY is no safety for the re-pose, and its whole weight
+  rests on order recovery ([T3]/[PC]). Posed sub-problem (F4-test,
+  spawnable/probe-queue): Pocklington-certified ord_{M_π}(2) on the
+  smallest constructible stacked witnesses (relax g=S to g>L; candidates
+  at Δ ≤ 60 factor completely; the re-pose route's existing
+  verify_certificates.py harness fits); outcome (a) recovery = first h=1
+  adversarial datum for the two-clause re-pose's FA-I tail, (b)
+  non-recovery = a genuine NEW falsification family for the displayed
+  import at h=1, sharpening R(π) onset. Landing buys: converts the
+  blueprint from construction to calibration either way. Fences: enemy-blueprint material is builder-direction — consumed here only inverted;
+  no reopening of the dead stewart dock (lane held its fence). sign-site:
+  +1 at the conductor; the construction consumes P1's plus-form
+  congruence, twin-asymmetric on ℓ=2 legs per a1's confinement.
+- **sunit_shelf_direction_grades** — grade: WORTH A NOTE (durable
+  direction table). Every published REPULSION at the conductor family is
+  log-to-polylog against an exponential bar (Stewart–Yu rad(F) ⟹ P(F) ≫
+  log Δ; Győry–Yu effective height caps; Ellison/Tijdeman/Bennett size
+  floors neutral); NOTHING published constrains prime factors in residue
+  classes mod S in the needed direction; the only per-conductor
+  forbidding species in print is power-residue law — i.e. what the
+  corpus already holds as P1. Rests on: report §1/§5 (exact statements +
+  one-line-per-source table). Upgrade: none expected from this shelf —
+  the table's value is fencing future re-walks.
+- **two_param_primitive_divisor_negative** — grade: WORTH A NOTE
+  (negative finding, fence-grade). No published primitive-divisor
+  analogue exists for the two-parameter family {3^Δ − 2^S}; and the ray
+  decomposition shows Zsygmondy/BHV/Schinzel supply is ENEMY-DIRECTION
+  on h>1 rays (primitive p ≡ 1 (mod h) at every ray height h>2 supplies
+  the congruence half of resonance). Stewart 2013 Thm 2 + Yamada
+  valuation caps are the shelf's one REPULSION-direction anti-concentration (fences ℓ²-exemption depth). Rests on: report §2, §5.
+  Upgrade: a two-parameter primitive-divisor theorem would be new
+  mathematics (none found at source level).
+- **fingerprint_exemptions** — grade: WORTH A NOTE (audit flags on the
+  filed fingerprint; correction folded on the order-import page — see
+  filing note). TWO measured exemptions to the fingerprint's "hence
+  p ≡ 1 (mod ℓ^e)": (E1) self-feeder ℓ² | q, LTE-heritable — witness
+  v_11(3^7 + 2^11) = 2 (checkable by hand: 3^7+2^11 = 4235 = 5·7·11²);
+  (E2) the tail atom p=3 feeds ℓ=2 legs at r ≥ 1. The fingerprint is
+  weaker than filed until the correction lands. Rests on: report §4.3.
+  Upgrade: fold-in verified at the page (done this pass, tier-0 lead
+  language).
+- **parity_qr_mirror_law** — grade: WORTH A NOTE (calibration-grade,
+  author-run only). A universal parity-QR law + P1-mirror order-depression law (v₂(ord_p(2)) capped on (even,odd) cells), agent-verified 347/347 and 48/48 — two-sided: thins feeders (helps the
+  defender) AND depresses orders (hurts). Rests on: report §4.4. Not
+  probed independently — stays ledger-grade until an independent re-run;
+  refine: an EXPERIMENT leg re-verifying both laws from scratch at the
+  registered domains.
+- **four_source_scope_verdicts** — grade: WORTH A NOTE (the lane's core
+  deliverable; verdicts folded on the digit_fibre page — see filing
+  note). EMS 1998 INAPPLICABLE (modulus ⊥ base required; global alphabet
+  only; digits→∞ error; proves both halves in its own regime — noted and
+  passed per the direction fence). Walker–Walker 1809.02430 INAPPLICABLE
+  as counting instrument (extremal AP-run result, no count; germs
+  retained: digit-deletion descent, toy resonance wall). Saavedra-Araya
+  2411.07418 INAPPLICABLE for the count (gcd(g,a)=1 throughout;
+  k-regularity fails on the corner cover) but BY-STANDARD-TRANSFER for
+  two pieces: Thm 6.6 dimension dichotomy valid at base 2^j (converts
+  the page's degeneracy caveat into a theorem) and the residue ×
+  follower-set transfer-matrix construction in exact subshift
+  generality (price: running it at the Bohr coordinate is new
+  mathematics). Maynard 2016 BY-STANDARD-TRANSFER for the
+  ℓ¹/moment/level-set kit (Lemmas 10.2/10.3/10.4, position-dependent
+  matrices along the gap-2/3 pattern; two block-matrix spectral bounds
+  to re-prove, mechanical, absolute constants) — buys the full-modulus
+  moment sums, unit-invariant; INAPPLICABLE beyond (ℓ^∞ lemma silent at
+  base powers; frequency-box sections need many orbits). Recurring
+  failures: (modulus ⊥ base) and (unit-uniformity). Rests on: report
+  §2–§3.
+- **unit_falsity_witness** — grade: WORTH A NOTE (elementary theorem-level fence, self-contained). NO assembly of unit-invariant pieces can
+  reach C·q·2^{−2L}: at the same A_2, u=+1 admits 2^Δ−1 fibre members
+  against budget C·2^{Δ−L}, while u=−1 admits exactly 0 — any import
+  must consume the 3-power structure of u = −q mod 2^{kS}.
+  Unit-uniformity is a mathematical impossibility here, not a literature
+  gap. Rests on: report §4.2 (one-line checkable construction).
+  sign-site: this IS the sign-site datum for lane (b) — the carry
+  structure of u carries the +1.
+- **fibre_lattice_repulsion_svp** — grade: WORTH A NODE (reformulation-shaped + experiment-shaped; not-probed). Idea (b1's center): the k=2
+  fibre bound is exactly a REPULSION statement for the u-twisted corner
+  lattice (uG ≡ 3^r·2^S − 3^{Δ+r} mod 2^{2S}): after the transferable
+  Maynard kit, the SOLE remaining obstruction is bounded-height
+  relations 3^{Δ+r}·(corner-word difference) ≡ G·ν (mod 2^{2S−t}).
+  Implication direction: reformulates the upper-bound obligation's
+  obstruction; bridge obligation (priced, unproved): the Maynard-kit
+  transfer — two block-matrix spectral bounds re-proved for the {2,4}
+  kernels at gap-2/3 spacings (report prices this mechanical with
+  absolute constants; it remains an obligation, never an assumption) —
+  plus assembly via majorant + digit-tree (mechanical once the exclusion
+  exists at ANY constant). THE gap: the unit-sensitive resonance
+  exclusion — S-unit-adjacent, wall-priced, LFL short by a factor ≍ S;
+  two softenings named (depth-graded near-resonance count, geometric in
+  t; per-conductor-sequence quantifier matching the reachable
+  Corvaja–Zannier substatement already on the import lead). Posed
+  sub-problem (probe-queue, evidence-sized): build Λ_u at the fourteen
+  decided hard rows (exact data already on the import lead), weight by
+  (2^{d_i}; q), run exact SVP/LLL — branch (a) no short vectors at the
+  naive-density-compatible threshold: file certificates, the measured
+  43×–10^8× margins acquire structure, the general statement's height
+  threshold t(π,r) gets pinned; branch (b) a short vector: an exact
+  integer near-period against the 0.7%-matching naive density — a
+  falsified heuristic or a cancellation mechanism, either worth more
+  than the survey. Landing buys: the periodic core's count-versus-order
+  obligation on the decided hard classes ([T3]/[PC] disjunction), the
+  periodic-core boundary — scope fence kept (no aperiodic-bulk pricing,
+  no L528 progress claimed, nothing supplied to the out-of-scope
+  lower-bound half). Fences: direction fence held by the lane (upper-bound half only; both-halves sources noted and passed). sign-site: +1
+  enters at the carry inside the fibre (u = −q mod 2^{kS}, q riding
+  3^Δ−2^S) — the unit_falsity_witness row is its exhibit.
+- **transfer_matrix_kit_provable_now** — grade: WORTH A NOTE (evidence-sized provable step). The transfer-matrix kit for the corner grammar
+  (position-dependent matrices, absolute constants, uniform over π) is
+  provable now (report §6.1); it is step 1 of the assembly and
+  independent of the hard exclusion. Upgrade: prove and file it as an
+  evidence leg when the SVP probe runs (same visit).
+- **beatty_digit_dual (b2)** — DEFERRED-BY-PRICING at plan time (not a
+  lens cut, not dead): plan's recorded reason — width 3 is the no-grace
+  shape under the standing $100/iter cap with no parent answer landed;
+  b2 is the most exploratory of the four staged angles and lane (b)'s
+  core question rides b1. Slot: next-iteration fan-out (with any P1
+  follow-up), per the plan's 23.21 aim. The dual toolset
+  (three-distance/Ostrowski, Mauduit–Rivat) remains unsurveyed ground —
+  b1's §4.3/§5 touch it only at the edges.
+- **minima_growth_law leg 3** — not-probed (EXPERIMENT stand-down; the
+  plan's conjunctive gate failed on the spend condition: weave $63.1 >
+  $56, corroborated $64.27 by the captured activity row;
+  tmp/experiment/gate_verdict.json is the machine record this
+  iteration). Legs 2–3 remain the named next probes on
+  routes/minima_growth_law/ (L564); unchanged standing.
+
+Filing notes (durable material, this pass): the reprice_by_s
+correction folded into the L528 ladder page
+(leads/general_orbit_cardinality_criterion — corollary re-pricing
+block qualified in place); the fingerprint exemptions + constructibility
+qualification folded into L568
+leads/periodic_conductor_order_import (fingerprint block); the
+four-source verdicts + unit-falsity witness + lattice reformulation
+folded into L568 leads/digit_fibre_count_estimate (literature-home
+block). FILING REMAINDER (named, next REVIEW's first durable work):
+routes/-level entries for the three WORTH-A-NODE rows (reprice_by_s
+discriminator; residual_constructibility F4-test; fibre_lattice
+SVP probe) — ledger rows + folded page blocks carry the full content
+meanwhile; the REVIEW tail this pass could not price three new route
+directories (see plan post-mortem).
+
+Ledger sanity this pass: three lane reports graded whole (13 rows: 3
+worth-a-node, 10 worth-a-note/status), b2 deferred row carried, leg 3
+not-probed row recorded; zero FAILED/NOT-EXECUTED angles; zero
+ungraded remainder. Probe queue: EMPTY at dispatch level; named
+next probes now — SVP/LLL fourteen-row probe, F4 order-recovery
+probe, minima legs 2–3, the YAH hostile audit (spawnable), the
+prime-S discriminator sweep (spawnable, compute-heavy).

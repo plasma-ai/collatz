@@ -163,6 +163,59 @@ distortion of a digit set, the same core mechanism as Maynard's
 restricted-digit primes — not the Erdos–Mauduit–Sarkozy
 residue-class theorem.
 
+**The literature home, read at theorem level (tier 0; survey
+reading — statements checked at source, none consumed).** None of
+the four named sources states a theorem whose hypotheses contain the
+fibre count; two failures recur — modulus-coprime-to-base, and
+unit-uniformity. Per source: EMS 1998 requires `gcd(a, g(g−1)) = 1`
+(dead at base-power moduli), a global restricted alphabet (one
+symbol left in base 2), and a digits→∞ error term. The
+restricted-digit AP paper (arXiv:1809.02430) proves an extremal
+AP-run length, not a count; its digit-deletion descent and its
+`λΔ = μb^{k+1}` resonance wall are the toy forms of this lead's
+kernel self-similarity and resonance condition. The Markov-chain
+paper (arXiv:2411.07418) carries `gcd(g, a) = 1` in every
+distribution theorem and its regularity hypothesis fails on the
+corner cover (mixed out-degrees), but two pieces transfer: its
+dimension dichotomy holds at arbitrary base including `2^j` — making
+the degeneracy caveat above a theorem rather than an observation —
+and its residue-by-follower-set transfer-matrix construction is the
+same instrument as Maynard's Lemma 10.2 in exactly the subshift
+generality the corner grammar needs (running it at the Bohr
+coordinate instead of a coprime residue is new mathematics, not a
+citation). Maynard 2016's ℓ¹/moment/level-set kit (Lemmas
+10.2–10.4) transfers with position-dependent matrices along the
+gap-2/3 pattern at the price of re-proving two block-matrix spectral
+bounds (absolute constants); it buys the full-modulus moment sums,
+which are unit-invariant — and unit-invariant pieces provably cannot
+finish: at the same `A_2`, the unit `u = +1` admits `2^Δ − 1` fibre
+members against the budget `C·2^{Δ−L}`, while `u = −1` admits
+exactly `0`. Any proof of the displayed bound must consume the
+3-power structure of `u = −q mod 2^{kS}` — the carry is where the
+`+1` enters this estimate.
+
+**The repulsion form (tier 0; the sharpest known restatement).**
+After the transferable moment kit, the sole remaining obstruction to
+the `k = 2` bound is bounded-height relations
+`3^{Δ+r}·(a − a') ≡ G·ν (mod 2^{2S−t})` over corner-word pairs
+`a, a' ∈ A_2` and small `ν` — near-periods of the u-twisted corner
+lattice. Their existence or absence at each of the fourteen decided
+hard rows is decidable by exact SVP/LLL on an explicit
+`(2L+1)`-dimensional lattice (the rows' exact data already sit on
+the sibling order-import lead): absence at the threshold the naive
+density permits pins the height threshold `t(π, r)` the general
+statement needs and gives the measured 43×–10⁸× margins structure; a
+short vector is an exact integer near-period to reconcile against
+the 0.5–0.7% naive-density match — either outcome sharpens this
+lead. Two softenings of the full exclusion may suffice for the
+displayed constant: a depth-graded near-resonance count (few
+solutions per depth `t`, geometric in `t`), or a quantifier per
+conductor sequence of the same shape as the order-import lead's
+reachable Corvaja–Zannier substatement. The transfer-matrix kit
+itself (position-dependent matrices for the corner grammar, absolute
+constants, uniform over `π`) is provable now and is independent of
+the exclusion.
+
 **Counting convention (binds any evidence filed on this lead).**
 V-counts are unfiltered: the fibre interval is all of `(0, q)`, with
 no coprimality or reachability filter on the residue
