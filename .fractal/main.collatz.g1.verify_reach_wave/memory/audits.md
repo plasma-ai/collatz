@@ -96,3 +96,95 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 (run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
+
+***
+
+## Entry
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: Fri Jul 31 21:18:03 UTC 2026
+Label: 124.1
+Central product: `REPORT.md` L603CARD row (verdict refuted-as-stated on
+three surfaces: false Step-2 valuation identity, Step-2 evidence blindness,
+load-bearing L601 (e) failure) + preserved harness `harness/L603CARD/` —
+the detached EXECUTE seat's cold work.
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+from artifacts and fresh re-runs in `tmp/audit/`, printed output read:
+
+- Contract check clause-by-clause: all six `## L603CARD …` anchors present
+  in order between the L602CARD block and `## Batch ordering`; (b) carries
+  16 item-by-item verdicts plus the two pointed-elsewhere disciplines;
+  verdict word spelled in full; `## Batch ordering` updated with the
+  no-citation-cycle reconciliation (card declares no L602 edge; frontmatter
+  `depends_on: [L601]` only).
+- Hypothesis-fidelity hunt (the report-killer): the pinned card's Step 2
+  states VERBATIM that the coincident pair combines to `X_s(1 − 2^{e_s})`,
+  "nonzero because `e_s ≥ 1`", "so each level's partial sum is nonzero with
+  `v_3 = −max_{level} W_s`" — no hedge — and Step 3 substitutes that
+  identity to get `max_H W − max_L W = −B`. The counterexample
+  `(a,b,c,e)=(1,1,0,2)` (`d_n=n+1`, `g_n=2`) is in-class (runs ≥ 1,
+  gaps ≥ 1, `A=1>0`, period 1, empty prefix). Arithmetic re-derived by
+  hand at AUDIT: `q=3/2`, `W=1`, `v_3(X)=−1`, combined
+  `X(1−4)=−3X`, `v_3=0 ≠ −1`; the omitted term `v_3(1−2^e)=1` is nonzero
+  for every even `e`. The attack is faithful to the card as stated and
+  falsifies the filed proof identity (the bare aggregate `−2` stays
+  nonzero — the report correctly limits the kill to the proof/evidence
+  surfaces, not the bare conclusion).
+- Fresh re-runs, exit codes captured directly:
+  `step2_valuation_counterexample.py` → `REPRODUCED=True` exit 0; `--e 1`
+  control → `False` exit 1 (actual = claimed = −1; real failing input).
+  `author_step2_blindness.py` → frozen `analyse((1,),(1,),(0,),(2,))`
+  returns `(True, True, 0)` while the identity is false, exit 0; `--e 1`
+  → exit 1. Driver code read at AUDIT confirms the diagnosis: lines 61–72
+  check raw `−W_s` distinctness only and never evaluate
+  `v_3(X_s(1−2^{e_s}))`, while the printed line labels the flag "STEP 2
+  violations" and the card's evidence sentence says "the two structural
+  steps … swept exhaustively" — the content-scope finding is real.
+  `scope_audit.py` → `PRINTED_STEP2_SCOPE_IS_FALSE=True`,
+  `SCOPE_AUDIT_EXPECTATIONS_MET=True`; no float/`or True`/uncounted-gate
+  site. `disjoint_orbit_oracle.py` → 46,104 schedules, 0/0/0 violations,
+  3-adic witness `lhs=rhs=16`, zero-gap control caught (exit 1). Author
+  `evidence/main.py` full sweep fresh from frozen bytes → exit 0, exactly
+  2,958,876 schedules, three zero counts, green closing line. An
+  INDEPENDENT spot mutation authored at AUDIT (vanish counter +1 in a
+  scratch copy, small box) → `CHECKS=VIOLATIONS PRESENT`, exit 1 — the
+  evidence gates on computed results.
+- Mint fidelity of the defect: the source lead's `derivation.md:401-412`
+  carries the same combine-sentence and `v_3 = -max_{level} W_s` identity
+  — the card inherited the error faithfully; the report's
+  fidelity-survives finding matches. Copied driver byte-identical
+  (`cmp` exit 0; SHA-256 `f22aaa20…d338f` matches the report).
+- (e) re-read at AUDIT: parent tip `c2693449…` (same as the report's
+  final filing read); L601/L602/L603 all `proved|0`, zero
+  `standing: stale`. The card's `depends_on: [L601]` and its statement's
+  consumption of L601's seed series make L601 load-bearing; tier 0 fails
+  part (e) under the contract text — same ruling as row 1, consistent.
+- Radio trail verified from `fractal radio sent` metadata: 1CDCD68B (p10,
+  Step-2 valuation), 39B6F321 (p10, evidence blindness), F7A37B6D (p9,
+  L601 (e)), D829163B (p9, clause coverage), 4FB115E8 (p8, candidate
+  2-adic repair, explicitly not curing the pinned row) — all outbound;
+  inbox remains 0 total, subscriptions empty.
+- RECORD.md stamped `124.1`, preflight accepted, closed with
+  delivered-vs-open; remaining rows restated (FREEZONE, CARRYSTRIP,
+  WELDLOT; spares after). The candidate 2-adic repair is fenced as
+  bare-theorem-only in (c), (d), the verdict line, and the radio message
+  — no overstatement found in tracked text.
+
+No REFUTED-label correction needed: no tracked text overstates what the
+artifacts support. SURVIVED means "not refuted by this pass", never
+"verified" — grading is the commissioning parent's.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+hash — the corpus surface outside the node tree carries no diff and no
+untracked file, as required; the report/harness live under the node tree,
+outside this hash by design). Exact command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
