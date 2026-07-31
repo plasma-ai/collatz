@@ -1,0 +1,102 @@
+---
+name: spine_potential/L689_tape_form_conjecture
+desc: |
+  L689: the charter conjecture entirely in tape coordinates. It is equivalent
+  to L526TapeForm and DivStarTapeForm, and equivalently to the split conjunction
+  L526TapeForm, TIF*_min, and L528TapeForm. Equivalent, never a reduction;
+  tape coordinate, not keyhole coordinate. Map: C/T.
+tags: []
+sources: []
+id: L689
+statement: |
+  Map convention: `C(n)=3n+1` for odd `n` and `C(n)=n/2` for even `n`;
+  `T(x)=(3x+1)/2` for odd `x` and `T(x)=x/2` for even `x`, on
+  `Z_{>=1}`; a parity word records parity before each T-step. With
+  `L526TapeForm`, `DivStarTapeForm`, `TIF*_min`, and `L528TapeForm` the
+  tape predicates defined in L601, the charter statement
+  `CollatzConjectureC` that every positive C-orbit reaches 1 is equivalent to
+  `L526TapeForm AND DivStarTapeForm`. Equivalently, it is equivalent to
+  the split conjunction
+  `L526TapeForm AND TIF*_min AND L528TapeForm`. These are equivalences,
+  never reductions, and the coordinate is the tape coordinate.
+  [map: C/T]
+status: proved
+tier: 0
+lean: Collatz.L601.collatzConjectureC_iff_tape_forms
+depends_on: [L315, L526, L527, L528, L529, L601]
+created: 2026-07-31T03:30:00Z
+updated: 2026-07-31T03:56:13Z
+---
+
+# spine_potential/L689_tape_form_conjecture
+
+[[spine_potential/_index|..]]
+
+[[spine_potential/L689_tape_form_conjecture/evidence/_index|evidence/]]: Exhaustive exact Boolean composition check for L689's two-factor and split
+tape forms over all truth assignments to the three L315 shells.
+
+***
+
+## Significance
+
+This is the tape-coordinate statement of the full charter conjecture. It
+composes, without reshaping L315, the G0 tape bridge and the assembled
+divergence tape bridge. The same theorem split through L688 gives one word-side
+factor per L315 shell.
+
+## Proof
+
+The two-factor proof is the Lean declaration named in `lean:`. L315 gives
+
+\[
+ \mathrm{CollatzConjectureC}
+ \;\Longleftrightarrow\;
+ L526\wedge L527\wedge L528.
+\]
+
+Its kernel theorem `noDivergentOrbit_iff_kills` identifies
+\(L529\Longleftrightarrow L527\wedge L528\). Rewriting by L601's declarations
+`l526_iff_l526TapeForm` and `l529_iff_divStarTapeForm` gives the two-factor
+statement. Rewriting the three shell factors by
+`l526_iff_l526TapeForm`, `l527_iff_tifStarMinimal`, and
+`l528_iff_l528TapeForm` gives the split statement. The split declaration is
+`Collatz.L601.collatzConjectureC_iff_tape_forms_split`.
+
+## Scope and sign-site
+
+This is an equivalence, never a reduction, and proves no factor or charter
+conclusion. Its \(\nu\) is the L601 tape coordinate, not the windowed
+coset-minimum/keyhole coordinate; nothing here identifies the two. The \(+1\)
+enters through \(T\) in the cylinder carry and seed-tail recurrence. Logical
+composition does not itself spend that sign-site. A future proof of any tape
+factor must consume sign information there (or through another named carrier);
+the equivalence alone cannot kill a shell.
+
+## How to verify
+
+The universal proofs are
+`Collatz.L601.collatzConjectureC_iff_tape_forms` and
+`Collatz.L601.collatzConjectureC_iff_tape_forms_split`. The propositional
+composition check is:
+
+```sh
+python3 evidence/main.py
+```
+
+## Current standing
+
+Proved, tier 0 — author-recorded. Both displayed card statements await
+non-author whole-statement fidelity audit against their Lean declarations.
+
+## Roadmap
+
+- [x] Two-factor and split tape statements, named proof declarations, and
+  exhaustive propositional composition check.
+- [ ] Independent whole-statement fidelity audit of both forms.
+
+**Next:**
+
+1. Adversarially falsify both card-to-declaration renderings, including
+   conjunction association and the no-natural-quantifier scope.
+2. Prosecute the factors only with an instrument that spends the \(+1\) at a
+   named carrier; this equivalence itself licenses no Collatz conclusion.
