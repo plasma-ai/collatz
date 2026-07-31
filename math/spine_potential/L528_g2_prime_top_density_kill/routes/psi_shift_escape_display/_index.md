@@ -1,14 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display
 desc: |
-  Open route (lead): the Ψ-slot object in anchor-coordinate currency.
-  Exact display: at every H2_V index with nonzero DICT shift,
+  Open route (lead): the Ψ-slot object in anchor coordinates. Exact
+  display: at every H2_V index with nonzero DICT shift,
   log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
-  Ψ-shaped sufficient kill with an exact escape rate. The display is
-  machine-checked exactly (151,465 prefix checks, mutations
-  rejected); a beam adversary shows finite H2-intersection stats are
-  a bounded-alphabet artifact. The openness is one tail condition —
-  the unbounded-depth dodge budget.
+  Ψ-shaped sufficient kill with an exact escape rate, machine-checked
+  exactly. The openness is one tail condition — the dodge budget,
+  restructured into defect-granularity/inflation laws (theta_0 =
+  4.0644 per defect, non-realized dodger class) with one decisive
+  question: pd-time recurrence in [N, theta N] windows.
 tags: []
 sources: []
 status: open
@@ -138,3 +138,43 @@ front's already-named species, plus a rate certificate the slot never
 had: each digit hit is worth `2^{N_j/3 − O(V)}` of mantissa-face
 escape — the currency a rate lever or Borel–Cantelli-style pricing
 actually spends.
+
+**The repayment structure (the open leg, restructured).** The dodge
+budget's enemy class is scoped first: on the stabilized class (a fixed
+integer realizer with `2^{d_{j+1}} | x_j + 1` on the stabilized tail)
+the bill is identically VOID — the cap side already forces `t = 0`
+there, so the gap bill's enemy is the NON-REALIZED dodger only, and
+every mechanism below is read on that class. Defect-granularity laws
+(exact, elementary; finite-horizon machine checks support each):
+cylinder minima move only by modulus-scale jumps, so a bill at a
+Z-tame `t = 0` H2 site is pinned to the clock of the LAST defect
+before it — `d_{j+1} ≥ N_{i(j)} − log2 B` and
+`g_j ≥ (3/2)·N_{i(j)} − O(V + log B)` with `i(j)` the last defect
+index — and `t`-firings are maximal defects. Pinch financing (one
+named audit leg: the truncated-pd transport of L304(ii)'s exact
+display onto the minimum's own orbit, under a weighted-ledger
+hypothesis) bounds inter-site ρ-drops by a constant `C_V`, so each
+bill forces geometric clock inflation
+`ΔN ≥ θ_0·N_{i(j)} − O(1)`, with
+
+    θ_0 = 3·log2 3 / (2·(log2 3 − 1)) = 4.0644…
+
+per defect: the dodger is an `O(log N)`-defect tower. The bill's
+repayment is thereby re-coordinatized as a self-containment law of
+the enemy's own digit stream — each bill is paid in digits that
+reappear as factors of later minima ("repay with depth elsewhere"
+made literal). **The decisive question this isolates (either answer
+restructures the route):** does `Div + H2_V` force bounded-depth pd
+times to recur in every window `[N, θN]` for some fixed `θ < θ_0`,
+eventually? YES turns the inflation laws into a contradiction on the
+whole non-realized dodger class — bills arrive geometrically faster
+than the ladder can inflate; NO certifies the self-containment factor
+law as the entire tail-law residual and retires budget/scheduling
+mechanisms for this leg. First probes, both exact and cheap: measure
+pd-recurrence ratios on the e4 skeleton, the filed geometric-tower
+realizer, and designed divergent-grade schedules; stress the
+inflation constant by searching for any schedule sustaining the
+`H2/t = 0/Z ≤ B` triple at inflation ratio below `θ_0 − ε` — one
+sustained sub-threshold schedule kills the inflation composition
+before it is minted, while the DG4 audit leg (the truncated-pd
+transport) is the derivation debt either way.

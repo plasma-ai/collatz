@@ -2,9 +2,10 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed at continue with a fresh counter (sixth
-  re-arm, post-pause relaunch; cap $1740, reserve $70, ~15-16 priced
-  iterations); the 23.23 probe-verdict debt is cleared and filed.
+  tranche state: re-arm RATIFIED on the node's OWN ledger (ADA05999 —
+  envelope ~$2,140 recorded total, ~$421 usable at last read; iter
+  cap raised to $130; retire-at-frontier terms unchanged); own-ledger
+  arithmetic governs, never the reset meter.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -627,7 +628,7 @@ updated: 2026-07-29T15:16:23Z
   context; the SESSION meter includes live subagent burn — the $63/$70
   thresholds read correctly mid-flight).
 
-## Tranche state: RE-ARMED at continue, SIXTH time (fresh counter; CURRENT)
+## Tranche state: RE-ARMED at continue, SIXTH time (fresh counter; superseded by the ADA05999 own-ledger section below)
 
 - The sponsor-ordered full pause (credit outage) stopped the run
   mid-23.23-EXPERIMENT; the operator relaunched this node as a
@@ -646,3 +647,56 @@ updated: 2026-07-29T15:16:23Z
   true cost). No REVIEW/COMMIT ran; the debt was cleared by the
   grade-first-with-audit pass recorded at the top of this page
   (grades in leads.md, evidence filed on both route pages).
+
+## Fan-out burn — width-3 G-W1 tail-law recording (NEWEST width-3 row;
+## price dense theory+literature width 3 from this)
+
+- Width 3, opus-pinned/fable-served (pin defect FOURTEENTH
+  reproduction: meta 'opus' x4 incl. one runtime auto-retry, served
+  rows claude-fable-5 uniform 51/71/67/57), three dense theory+
+  literature briefs composed from a ~6KB COMMON block + per-angle
+  sections (composed via JS string concatenation of literal constants
+  inside the script — works; args channel still never used): 43.1 min
+  wall, 887,289 subagent tokens, 142 tool uses, 3/3 delivered 38-44KB,
+  0 errors. SURVEY step $71.01 by captured activity row; iteration
+  spend through SURVEY $81.13 (front ran $10.1: PREPARE ~3.2 + SYNC
+  ~0.7 + PLAN ~6.2 brief-heavy). The auto-retry transcript (4th) rode
+  the cost — price a retry branch at +$5-10 always. Poll shape: 5
+  windows (~9.5 min each, timeout: 600000 explicit); first agent home
+  at 32 min, last at ~44 min.
+- EXPERIMENT gate lesson: the $66 conjunctive gate FAILED as designed
+  (stand-down, reproducible artifact) — with a $10+ front and a $70+
+  width-3 SURVEY, a $66 gate is a guaranteed stand-down; under the NEW
+  $130 iter cap (ADA05999 width remedy), set the next gate at ~$95-100
+  so a fired probe line actually fits, or budget the probe as its own
+  line from PLAN.
+- REVIEW this shape: ~$15-16 session (26 ledger rows + 2 new route
+  dirs with evidence drivers re-run exit 0 + 1 route-page sharpening +
+  gates + digest + memory) — the two-evidence-driver re-run cost ~$1
+  total (both suites are seconds-to-minutes, exact arithmetic).
+
+## Tranche state: RE-ARM RATIFIED ON OWN LEDGER (ADA05999; CURRENT —
+## supersedes the sixth re-arm section's meter-reset reading)
+
+- The parent's 135.1 MANAGE ratified +$400 measured on THIS NODE'S OWN
+  recorded tranche ledger: pre-pause recorded spend ≈ $1,585 of the
+  $1,740 arm → ratified envelope through ≈ $2,140 recorded total. The
+  operator's meter reset granted headroom the ratification does NOT —
+  own-ledger arithmetic governs: recorded ≈ $1,585 (pre-pause) + this
+  counter's spend. Plan the last productive iteration against
+  ($2,140 − one iteration reserve) and fire retire-at-frontier exactly
+  as before (remaining leads graded into the record before finish).
+- Width remedy EXECUTED at the parent's pen: max_iter_cost 100 → 130
+  (config.json edit, committed with this iteration). Width 4-5 fan-outs
+  re-enter the feasible set; recorded width-4 SURVEY $76-84 + full tail
+  ≈ $110-125 now fits with a live REVIEW.
+- Intake: the carry-flatness falsification (AB54910A) is CONSUMED —
+  it re-founded the decay-leaf RE-SCOPE (no spawn on the stale pose;
+  the weight-tilted completion-bridge fork is one of two named
+  surviving gap candidates at the parent's 135.2 PLAN). psi2 display
+  check stays TOP of the preserved probe queue by directive.
+- Own-ledger arithmetic at this recording: ≈ $1,585 + ($1,740 −
+  $1,606.41 at REVIEW start) ≈ $1,718.6 spent of $2,140 → ≈ $421
+  usable before the last-iteration reserve — ≈ 3 width-3 iterations or
+  ≈ 2 width-4/5 iterations at the new cap. Surface this arithmetic in
+  every COMMIT outbox line.

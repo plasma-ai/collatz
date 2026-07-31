@@ -6,15 +6,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-31T21:34:35Z
+updated: 2026-07-31T23:52:13Z
 ---
 
 # memory
 
 [[calibration|calibration]]: Recorded burn calibration for pricing fan-outs, and the current
-tranche state: re-armed at continue with a fresh counter (sixth
-re-arm, post-pause relaunch; cap $1740, reserve $70, ~15-16 priced
-iterations); the 23.23 probe-verdict debt is cleared and filed.
+tranche state: re-arm RATIFIED on the node's OWN ledger (ADA05999 —
+envelope ~$2,140 recorded total, ~$421 usable at last read; iter
+cap raised to $130; retire-at-frontier terms unchanged); own-ledger
+arithmetic governs, never the reset meter.
 
 [[leads|leads]]: The scout's graded-lead ledger: every lead this scout has issued, one
 row per lead, with its grade, lens-tag, death/refine conditions, and
@@ -26,6 +27,10 @@ grade are additive, never rewrites.
 deltas the brief failed to name), kept as canon-revision evidence for
 the operator. Recurring misses are the signal; a single miss is noted
 and worked around at PLAN.
+
+[[state|state]]: The standing rules PREPARE's act (1) reads first — merge-order law
+and the three ledger rules — with pointers to the pages that carry
+the node's substance (leads, calibration, prepare_quality).
 
 ***
 

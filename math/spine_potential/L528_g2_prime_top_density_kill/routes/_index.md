@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T21:31:29Z
+updated: 2026-07-31T23:48:29Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -76,6 +76,15 @@ e3_band_ceiling), so the stated band-family kill is a complete
 candidate-proof chain (tier 0 throughout); via L647 the killed
 class converts to anchor-coordinate currency (Phi_j -> infinity,
 and Z_j -> infinity at globally bounded depth).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/corner_complexity_slope_kill/_index|corner_complexity_slope_kill/]]: Open route (lead): the corner complexity-slope kill. Candidate
+statement: every infinite corner word with liminf p_w(K)/K below
+3/log2(9/8) = 17.6548 has no divergent positive-integer realizer at
+any seed — the firing condition composed with Theorem H's R-side
+height law, with a fully effective exclusion index (seed budget
+2^64 gives K = 74, exact integer comparison). Kills every Sturmian
+and low-linear-complexity reset stream; the shared-risk link is the
+firing-condition card.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -223,14 +232,14 @@ width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
-Exact display: at every H2_V index with nonzero DICT shift,
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor coordinates. Exact
+display: at every H2_V index with nonzero DICT shift,
 log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
-Ψ-shaped sufficient kill with an exact escape rate. The display is
-machine-checked exactly (151,465 prefix checks, mutations
-rejected); a beam adversary shows finite H2-intersection stats are
-a bounded-alphabet artifact. The openness is one tail condition —
-the unbounded-depth dodge budget.
+Ψ-shaped sufficient kill with an exact escape rate, machine-checked
+exactly. The openness is one tail condition — the dodge budget,
+restructured into defect-granularity/inflation laws (theta_0 =
+4.0644 per defect, non-realized dodger class) with one decisive
+question: pd-time recurrence in [N, theta N] windows.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
 primes and its empirical discriminator. Lemma P1 verifies at theorem
@@ -276,6 +285,14 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead): the prefix-form transfer and the bulk reach
+fence. The residual transfer re-coordinatized to a first-collision
+index R_w(K) and a reach functional; the fence: almost every {P,Q}
+residual word has finite reach, so the transfer-only reading of the
+G-W1 firing demand is unsatisfiable on the residual bulk and the
+index supply re-scopes to the positional/digit disjunct. Measured
+profile: 291-bit reach ceiling near K = 320, negative by K = 500.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
