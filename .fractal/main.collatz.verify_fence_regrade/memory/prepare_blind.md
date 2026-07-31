@@ -1,6 +1,6 @@
 ---
 name: prepare_blind
-desc: PREPARE blind-check record — merge-base pin, isolation results, seed-defect log
+desc: PREPARE blind-check record — merge-base pin, isolation results, seed-defect log.
 tags: []
 sources: []
 created: 2026-07-31T18:12:41Z
