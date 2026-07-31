@@ -1,0 +1,15 @@
+PASS every recovery endpoint has 1 <= P < 3/2
+PASS every recovery depth is minimal
+PASS finite DIV* lower bound H >= (j-1)/9 at every zero exit -- {'rows': 660, 'last_stage': 36}
+PASS H at stage ends eventually exceeds the stage index -- [{'stage': 32, 'N': 30959, 'H_ge_j': True, 'H_bits_floor': 38}, {'stage': 33, 'N': 33910, 'H_ge_j': True, 'H_bits_floor': 39}, {'stage': 34, 'N': 37042, 'H_ge_j': True, 'H_bits_floor': 40}, {'stage': 35, 'N': 40361, 'H_ge_j': True, 'H_bits_floor': 41}, {'stage': 36, 'N': 43873, 'H_ge_j': True, 'H_bits_floor': 43}]
+PASS the route inference S_N <= N/3 fails on this word -- {'stage': 36, 'N': 43873, 'S_gt_N_over_3': True}
+PASS constructed anchor scores strictly decrease -- {'first': 8, 'last': -87436}
+PASS next-anchor clearances are positive -- {'first': (4, 13), 'last': (36, 114)}
+PASS stage-minimum clearance tends upward on the finite tail -- {32: 98, 33: 102, 34: 106, 35: 107, 36: 111}
+PASS factor count p(8) <= 12 K^3 -- 23
+PASS factor count p(12) <= 12 K^3 -- 67
+PASS factor count p(16) <= 12 K^3 -- 134
+PASS factor count p(20) <= 12 K^3 -- 229
+PASS factor count p(24) <= 12 K^3 -- 349
+WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/harness/author_reruns/generated/strip_gap_probe.json
+CHECKS=13 FAILURES=0

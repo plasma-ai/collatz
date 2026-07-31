@@ -14,6 +14,85 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.4
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T06:29:02Z
+
+- **Iteration:** 70.4
+
+- **Central claim:** the staged L326 GLOBAL CAP discharge package at
+  `tmp/resolve/promote/l326_cap/` (GlobalCapDischarge + GlobalCapSharp +
+  SharpHeadroom, nine load-bearing declarations) is a kernel-checked,
+  statement-faithful discharge of the filed `L581GlobalCap` hypothesis
+  from `hpos + hT` alone — no `hinf`, no premise beyond the plan §3
+  set — making the L581 PI core a kernel theorem under exactly its four
+  filed premises, with the sharp variant (40/27) and the certified
+  headroom (40/27 < (10/9)e^{1/3}) sound beside it, all sorry-free on
+  the standard trio with zero claim surface.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  driver run1; CONVERGE's fresh-clone re-gate + extremal/counter-probes
+  + non-vacuity control; RESOLVE's own re-gate in the exact landing
+  shape — all three modules installed, 115 modules / 3840 constants /
+  27 claims AUDIT PASS — plus hand pins and a line-by-line source
+  walk). This pass attacked the remaining failure mode — statement
+  drift — by hand-transcribing at this seat, from the live card prose
+  and resident vocabulary (never from the candidate theorem text), six
+  statements: the filed GLOBAL CAP display ninth-power-cleared on the
+  orbit product under the injectivity guard (proved by the discharge
+  theorem THROUGH the `L581GlobalCap` defeq unfold), the sharp 40/27
+  form, the via-sharp recovery of the same filed statement, the PI core
+  under exactly the four filed premises with the card's three escapes
+  as conclusion, the headroom inequality, and the strict constant
+  ordering (4/3)⁹ < (40/27)⁹ < (1552/1000)⁹ — all elaborate in
+  RESOLVE's verified clone (`tmp/review/ReviewProbe.lean`, output
+  `tmp/review/review_probe_output.log`, exit 0, this seat's own run),
+  and all nine new declarations print axiom closure exactly
+  `[propext, Classical.choice, Quot.sound]`. My own negative control
+  (linear term perturbed to `3k−1`, a design distinct from the
+  attack's and RESOLVE's controls) fails elaboration with the printed
+  mismatch showing the true `3k−2` — the probe discriminates
+  (`tmp/review/review_negative_output.log`, exit 1). Custody: the
+  probed clone's three new modules are `cmp`-identical to the staged
+  `promote/l326_cap/` bytes AND its three resident modules
+  `cmp`-identical to tracked HEAD; the package's own `SHA256SUMS`
+  checks clean. Definitional hunt at this seat found no break: the
+  polynomial identity is kernel-checked by `ring` (the coefficient
+  vector cannot be silently wrong); the telescoping step's arithmetic
+  ((3n−2)·M/(M−3) ≤ 3n+1 ⟺ M ≥ 3n+1) is exactly the resident counting
+  floor with no slack; the 3∣x₀ branch's (10/9)(4/3) = 40/27 is an
+  equality; the injectivity guard lives inside the filed definition
+  (fidelity, not a smuggled premise); the guard's emptiness on
+  convergent orbits matches L326's filed scope ("pairwise distinct
+  values (e.g. any divergent orbit)").
+
+- **Tier language:** kernel content verified in scratch, to be filed
+  this seat as plain declarations (zero claim surface — claims 27
+  unchanged, machine-confirmed on all three chains + my probe clone);
+  no tier asserted from this seat; the L326 and L581 rows' tier cells
+  untouched; never "kernel triple", never "tier 2". The sharp-constant
+  finding (40/27, true constant exactly 4/3 by bounded extremal
+  search) is Tier-0 author-recorded language for the owning front —
+  NOT a breakthrough (concurring with CONVERGE and RESOLVE: a constant
+  sharpened on a filed sub-lemma by a route in hand; no priority-≥8
+  radio owed).
+
+- **Fingerprint (addendum, computed after all writes):**
+  `71a073ce495dd0a249c72d98dce4f74adf019d97`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 70.3
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW

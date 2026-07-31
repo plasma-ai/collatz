@@ -21,7 +21,7 @@
   "interval": null,
   "sleep": null,
   "wait": null,
-  "max_cost": 6200,
+  "max_cost": 7700,
   "max_iter_cost": null,
   "max_step_cost": null,
   "reserve_budget": 500.0,

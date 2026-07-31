@@ -84,8 +84,12 @@ exit 1.
 - **Commissioning chain (this record):** `main.collatz.port` REVIEW —
   contract graded PASS, per-component verdicts consumed at filed standing,
   the C4/C5 repair applied and re-verified as above.
-- **Root countersign:** requested by radio at grade time (the commissioner
-  sits in the authoring subtree, so the root's independent seed-exclusion
-  re-check and report re-grade are required before any tier language
-  attaches); pending until the root's grade lands, and this record carries
-  no tier assertion in the meantime.
+- **Root countersign:** LANDED — grading upheld. The root's independent
+  pass re-checked seed exclusion (blind refutation charge, no leaked
+  verdicts; sealed inbox, merge-base unmoved at the pin), re-graded the
+  report against the contract from its bytes, and re-tested the C4/C5
+  exhibit on a scratch copy of the live tree (clean run exits 0; the
+  steward's exact `WITNESS[5]` mutation exits 1 with the certificate
+  failure surfaced — the repair holds as recorded above). Verdicts stand
+  as consumed at filed standing; the tier flow past one survived
+  independent cycle remains the fleet's.

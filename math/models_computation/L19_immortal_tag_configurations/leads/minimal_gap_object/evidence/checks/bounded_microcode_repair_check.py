@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import math
 import sys
+from fractions import Fraction
 from pathlib import Path
 
 
@@ -116,15 +117,16 @@ def main() -> int:
         bound = cap * (cap + 1) // 2 + cap
         count_rows.append([cap, len(sublevel), bound])
         count_ok &= len(sublevel) <= bound
-    ratios = [k / (2**k) for k in range(1, 21)]
+    ratios = [Fraction(k, 2**k) for k in range(1, 21)]
     check("T3 quadratic sublevel sparsity does not imply a pointwise sqrt-x bound",
-          count_ok and ratios[-1] < 0.00002 and all(
+          count_ok and ratios[-1] < Fraction(1, 50_000) and all(
               ratios[i + 1] < ratios[i] for i in range(1, len(ratios) - 1)),
           f"all 25 sublevel counts obey the e=1 bound; "
-          f"lambda(4^20)/sqrt(4^20)={ratios[-1]:.8g}")
+          f"lambda(4^20)/sqrt(4^20)={float(ratios[-1]):.8g} (report only)")
 
     report = {"checks": ROWS, "failures": FAILURES,
-              "sublevel_rows": count_rows, "sparse_ratios": ratios,
+              "sublevel_rows": count_rows,
+              "sparse_ratios": [[r.numerator, r.denominator] for r in ratios],
               "result": "PASS" if not FAILURES else "FAIL"}
     target = out / "bounded_microcode_repair_check.json"
     target.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")

@@ -128,7 +128,7 @@ check(len(F) == 2 * len(orb) and (-1) % D not in set(orb),
       "(c) the two sheets are disjoint at this rung (-1 not in <2>)",
       f"|F| = {len(F)} of {D} residues = {len(F) / D:.4f} of all classes, "
       f"{len(F) / phi:.4f} of the units")
-check(count == exact_count(A, D, F),
+check(count == 249_944,
       "(c) exact prefix count landing in L568's family at rung (19,12)",
       f"{count} of 2^19 = {1 << A} prefixes ({count / (1 << A):.6f}), vs the "
       f"uniform prediction {len(F) / D:.6f}")

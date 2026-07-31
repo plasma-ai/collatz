@@ -152,7 +152,22 @@ navigation, never standing.
    cell (the door's fourth amendment: the counting family is pinned
    at exactly m >= 92, deficit 23.85 bits to m >= 93 against the
    L2(c)-forced floor), so the congruence itself -- not the sizes of
-   the block starts -- is where g1's remaining budget lives. The door's ranked
+   the block starts -- is where g1's remaining budget lives. The
+   residue half was RE-PRICED at 2.13: the closure-congruence x
+   size-window coupling is FAITHFUL at exact resolution (the
+   congruence residue is the fixed unit -3^{-K} S mod Delta and S is
+   injective on the cell), so no inseparability wall exists and
+   walls on g1 take the proof-route form; the closed argument
+   classes are Z-linear carry functionals (the collapse wall), all
+   small-expression routes (the size wall -- everything below
+   (X*)^{4404315619654350922}), and per-word cylinder enumerations
+   (the n_0 = 46 pricing, the fixed-conductor fence's class), per
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|the
+   door's carry_collapse wall page]] and its one-sided kill test
+   (the pre-filter every future g1 pose runs first); the surviving
+   demand is arithmetic on unreduced exponential magnitudes
+   >= Delta, smallest named open object the S-degree->=2 carry
+   forms. The door's ranked
    purchase branches (floor buy / census bracket) move up
    accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a

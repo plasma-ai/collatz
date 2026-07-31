@@ -11,7 +11,7 @@ ONE = Z(1)
 def pow3(n): return Z(3) ** n
 
 DIGITS = [1,1,1,2,2,3,1,5,2,23,2,2,1,1,55,1,4,3]
-TARGET_JS = {6,8,10,11,12,13,15}
+TARGET_JS = set(range(2, 17))  # all pairs: sandwich coverage 135/135
 
 class TimedOut(Exception): pass
 
@@ -36,7 +36,7 @@ def v3_exact(n, expected):
     return rem==0 and q%3!=0
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--max-j',type=int,default=16); ap.add_argument('--certify-through',type=int,default=17); ap.add_argument('--sign-through',type=int,default=16); ap.add_argument('--timeout-seconds',type=int,default=600); ap.add_argument('--out',required=True)
+    ap=argparse.ArgumentParser(); ap.add_argument('--max-j',type=int,default=16); ap.add_argument('--certify-through',type=int,default=17); ap.add_argument('--sign-through',type=int,default=17); ap.add_argument('--timeout-seconds',type=int,default=600); ap.add_argument('--out',required=True)
     args=ap.parse_args(); out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
     signal.signal(signal.SIGALRM, alarm_handler); signal.alarm(args.timeout_seconds)
     t0=time.monotonic(); ps,qs=cf(DIGITS[:args.certify_through+1])
@@ -137,15 +137,18 @@ def main():
     with (out/'pairs.tsv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=rows[0].keys(),delimiter='\t'); w.writeheader(); w.writerows(rows)
     result={
-      'status':'complete','elapsed_seconds':time.monotonic()-t0,'digits':DIGITS[:args.certify_through+1],
+      'status':'complete','gmpy2_version':gmpy2.version(),'elapsed_seconds':time.monotonic()-t0,'digits':DIGITS[:args.certify_through+1],
       'p':ps,'q':qs,'unimodular_determinants':uni,'conductor_signs':[1 if x>0 else -1 for x in D],
       'pair_count':pair_count,'pair_count_reconciliation':degenerate,'split_exceptions':split_ex,
       'sandwich_exceptions':sandwich_ex,'valuation_exceptions':valuation_ex,
       'per_j_worst_display':worst,'global_worst_display':global_worst,'fixture':fixture,
       'exact_verdict_basis':'All 135 rescaled ratios satisfy 1/2 <= R <= 2 by integer cross multiplication; hence deviation <= 1 < stated bound. Sandwiches and valuations are exact integer checks.'
     }
+    exceptions_empty = not (split_ex or sandwich_ex or valuation_ex)
+    if not exceptions_empty: result['status']='exceptions'
     (out/'result.json').write_text(json.dumps(result,indent=2)+'\n')
-    print(json.dumps({'status':'complete','elapsed_seconds':result['elapsed_seconds'],'pair_count':pair_count,'exceptions':{'split':split_ex,'sandwich':sandwich_ex,'valuation':valuation_ex},'global_worst_display':global_worst,'fixture':fixture},indent=2))
+    print(json.dumps({'status':result['status'],'elapsed_seconds':result['elapsed_seconds'],'pair_count':pair_count,'exceptions':{'split':split_ex,'sandwich':sandwich_ex,'valuation':valuation_ex},'global_worst_display':global_worst,'fixture':fixture},indent=2))
+    if not exceptions_empty: raise SystemExit(1)
 
 if __name__=='__main__':
     try: main()

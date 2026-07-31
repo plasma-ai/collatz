@@ -134,7 +134,12 @@ scans all 8*C(665,3) = 390,339,040 signed configurations --
 coverage counters summing to the full census, and 2,003 word-rebuild
 comparisons mismatch-free. All three trichotomy branches are now
 closed in surveyed range; the route's remaining open leg is the
-four-rung Cond3/SZ3 cover lemma against the measured tables.
+four-rung Cond3/SZ3 cover lemma against the measured tables. The
+`j = 8` exceptional-subtorus classification is KILLED as a work
+item: the branch it would classify is closed by the exact census
+above (zero survivors in 390,339,040) and no charted map gap
+consumes the classification; it reopens only if a live pose names
+the `j = 8` exceptional subtori as consumed structure.
 
 ## Lens
 

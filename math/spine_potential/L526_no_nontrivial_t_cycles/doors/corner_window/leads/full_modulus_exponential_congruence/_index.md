@@ -185,3 +185,52 @@ python3 ../../evidence/full_modulus_m2/run_all.py /tmp/full_modulus_m2_check
 Expected terminal line: `AGGREGATE RESULT PASS` (3,025 identity rows, 8,281
 independent rows, 2,701 corner pairs, 46,539 schema words, 7 twin rotations,
 4 planted controls rejected).
+
+## The third dead end, and the corrected walling form — 2.13 verdicts
+
+**The boundary/determinant route is DEAD, by theorem.** The periodic-suffix
+concatenation identity \(dS(w)-s\Delta=3^{rK(P)}(dS(Q)-sD(Q))\) (for
+\(w=QP^r\)) appears to force \(\Delta\) to divide a window-bounded positive
+bracket; it does not consume \(\Delta\): the \(\Delta\)-cancelled quotient
+is exactly a local endpoint gap, and the surviving divisibility
+\(3^{rK(P)}\mid dx-s\) is the terminal 3-adic parity cylinder — a
+fixed-conductor enumeration (conductor \(3^{rK(P)}\)), the class the door's
+second amendment already prices out. Proof, generalization to every
+\(\mathbb Z\)-linear carry functional, the \(n_0=46\) pricing, and the
+\(r=1\) HIT exhibit: the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]
+wall page (2.11 terminal 3-adic, the 2.12 \(m=2\) complement, and this
+route are one object there — three re-encodings of the same collapse).
+
+**The exclusion clause was nonetheless met (witness note).** The route does
+exclude a named nonempty sub-family the counting instrument does not reach:
+corner words with terminal factor \(P^r\), \(D(P)>0\),
+\(D(P)X^*<3^{rK(P)}\) — nonempty at the counting/window level by two exact
+184-block, counting-admissible, least-rotation, window-live profiles ending
+in \((1^{48}0^{30})^2\) (witness data
+`../../evidence/carry_collapse/profile.json`, `profile_B.json`; minimum R1
+margin numerator 3444377820496411293106, minimum proper-prefix drift
+numerator 245875282659861121781 over \(q_{42}\), normalized sums in
+\((1,25322779/18743296]\subset(1,3/2)\); rung: candidate proof for the
+rational inequalities, computational evidence for the profiles). The
+exclusion is measure-zero (it fixes the last \(rK(P)\) odd letters exactly)
+and its mechanism is the enumeration above — a shape lesson, not a
+purchase. A standalone in-corpus checker for the profile invariants is an
+open evidence debt of this lead.
+
+**The walling bar for this lead is corrected (2.13).** A wall of the form
+"witness pairs the congruence-plus-window coupling cannot separate" is
+unprovable because false: the coupling residue is the fixed unit
+\(-3^{-K}S(w)\bmod\Delta\) and \(S\) is injective on the cell, so the
+coupling separates every pair (carry_collapse, coupling faithfulness).
+Walls on this lead take the proof-route form — name an argument class,
+prove it reduces. Closed so far: every \(\mathbb Z\)-linear carry
+functional (collapse wall); every small-expression route — any instrument
+whose mod-\(\Delta\) content routes through magnitudes \(<\Delta\), in
+particular any polynomial of degree \(<c^*=4404315619654350922\) in
+window-bounded quantities (size wall); per-word cylinder enumerations
+(\(n_0=46\) pricing). **Pre-filter for every future pose here: the
+carry_collapse kill test** (\(S\)-degree \(\le1\) ⟹ pre-killed; one-sided).
+The surviving demand is arithmetic on unreduced exponential magnitudes
+\(\ge\Delta\); smallest named open object: carry forms of \(S\)-degree
+\(\ge2\).
