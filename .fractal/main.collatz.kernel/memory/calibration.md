@@ -11,6 +11,36 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.7 (L619 stage-1 kernel core — first novel-certificate lift)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | — | $4.89 | detached; ten-branch parent wave (665 files) |
+| SYNC | $0.5 | $0.53 | |
+| PLAN | ~$5 | $3.82 | incl. dossier reads + evidence preflight re-run |
+| ATTACK | $25 (2h cap) | $22.70 (65.2m) | **0.91× — a lift carrying a NOVEL analytic-certificate module runs near PAR, not at the 0.4–0.55× forced-lift discount** — and the seat closed the optional stretch (C) inside the line. Third ATTACK class base: fresh-resident 0.4–0.55×; verify/assemble ~1×; novel-certificate ~0.9× |
+| CONVERGE | jointly $34 | $12.74 (40.2m) | held all 7 claims + authored 3 forward modules (clause (ii), non-integrality, row-verbatim wrappers) + own ten-module gate |
+| RESOLVE | (joint) | $16.41 (21.3m) | own digest-pinned landing gate + full ten-module walk + probe re-run + stage-2 design notes; joint $29.15 vs $34 — 0.86×, the joint law holds on a ~2,900-line product |
+| REVIEW | $15 | ≈$12 at write time | probe + landing (10 modules + manifest) + `staged/l619_core/` + l393 digest repair (root directive, unpriced arrival) + two radios + folds + battery |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected (no children) |
+
+**Base rates, updated:**
+
+- **ATTACK class table now three-point:** vocabulary-resident forced
+  lift 0.4–0.55×; verification/assembly ~1× (70.6); novel-certificate
+  lift ~0.9× (this row). Price by which class the pose is, not by a
+  single discount.
+- Joint CONVERGE+RESOLVE at 0.86× on a $34 line sized to ~2,900
+  landing lines — the size-by-expected-product rule holds for the
+  third consecutive iteration.
+- Stage-2 pre-price (~$45–60, RESOLVE's estimate from stage-1 actuals)
+  is an assembly-class iteration: ATTACK ~1× base applies.
+- Mid-iteration directive arrivals (the l393 digest repair) again
+  executed inside REVIEW's line when disclosure-scoped — second
+  confirmation of the 70.6 note.
+- Zero seat deaths, zero retries this iteration (contrast ~10% slack
+  budgeted): keep the slack — 70.3/70.6 both saw deaths.
+
 ## 70.6 (L683 triple promotion — first verification/assembly iteration)
 
 | line item | priced | actual | note |

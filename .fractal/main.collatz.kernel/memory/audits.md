@@ -14,6 +14,123 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.7
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T14:29:56Z
+
+- **Iteration:** 70.7
+
+- **Central claim:** the ten-module L619 stage-1 kernel core (ATTACK's
+  seven at `tmp/attack/candidate/…/L619_CornerPrefixBudgetExclusion/` —
+  Constants/CornerFloorCertificate/PrefixState/BudgetIdentity/TailSwap/
+  TailMinimum/Cap — plus CONVERGE's three at `tmp/converge/promote/` —
+  MinimalityResidue/ThresholdIrrational/RowStatement) is a
+  kernel-checked, statement-faithful rendering of the filed L619 row
+  (`math/lemmas.md` row 461, read live): the corner-floor certificate
+  (CERT-POS/HI/LO, the strict sandwich `t₀ < T < t₀+1`, the literal
+  `⌊T⌋ = t₀`, the mod-3/mod-8 residues), the state/sum binding, the
+  Y-telescope and closure identity, the tail swap/minimum, the k ≤ 122
+  cap with the strict class exclusion (element form, closure-only), and
+  clause (ii)'s mod-4 minimality residue — all sorry-free on the
+  standard trio, zero claim surface (28 claims unchanged), ready to
+  land as plain declarations.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  purged-clone gate `purged_gate_03.log`, 4456/135/28 AUDIT PASS;
+  CONVERGE's own-driver ten-module gate `cvg_gate_ten_final.log`,
+  4496/138/28 with a 122-declaration universal axiom sweep, plus seven
+  proved negative controls, an independent 200-digit `decimal` floor
+  decision, a nine-identity independent semantic model, and a live read
+  of the four consumed Mathlib lemmas confirming the remainder majorant
+  matches `atanhError` exactly; RESOLVE's independent landing-shape gate
+  `rsv_gate_ten.log` with digest-pinned sources reproducing 8793 jobs /
+  4496/138/28 / 122 swept, a full-depth ten-module source walk, and the
+  eleven-probe re-run in its own tree). This pass attacked the remaining
+  failure mode — statement drift — by hand-transcribing at this seat,
+  from row 461 (never from candidate module text), eight statements with
+  all vocabulary unfolded to primitives (`Collatz.collatzT`, iterate,
+  `%`, `Finset.range` sums, the row's literal constants with explicit
+  casts): the state/sum binding, the telescope `2^k(x_k+1)/3^f =
+  x+1+B_k`, the closure identity `B_A = (x+1)Δ/3^K`, the strict sandwich
+  both sides, the literal floor, the cap `B_k < (D+1)/t₀` under
+  closure + window ceiling + k ≤ 122, the shared-prefix class exclusion
+  with the row's own full hypothesis set, and clause (ii) — all eight
+  elaborate against the candidate declarations in RESOLVE's verified
+  gate clone (`tmp/review/ReviewProbe707.lean`, run at this seat, exit
+  0, output read: `tmp/review/review_probe_output.log`). The map
+  convention was checked by fresh `#eval` against the row's T (printed
+  `[7, 11, 17, 26, 13, 20, 10, 5, 8, 4]`, matching the values this seat
+  precomputed from the row). All probed closures print exactly
+  `[propext, Classical.choice, Quot.sound]`, with the clause-(ii) chain
+  on the smaller `[propext, Quot.sound]` (choice-free, reproducing
+  CONVERGE's datum). My own negative control at a site no prior seat
+  used — the telescope's `+1` dropped, the sign-site itself — fails
+  elaboration with the printed mismatch showing the true
+  `↑x + 1 + prefixBudget x k` (`tmp/review/review_negative_output.log`,
+  exit 1) — the probe discriminates and the +1 is load-bearing. Custody
+  at this seat: all ten gate-tree modules `cmp`-identical to their
+  staged sources (7 attack + 3 CONVERGE, 10/10 OK); the tracked tree
+  carries no L619 module and `git status` shows only the PREPARE-owned
+  plan file — all three detached write fences held. Definitional hunt
+  found no break: the ℚ-representation of Δ is bridged to the filed
+  natural by `cornerDelta_eq_natCast` (the twice-reproduced kernel
+  recursion obstruction makes it forced, not cosmetic); the three
+  recorded variances (tail-minimum proved by structural induction with
+  the row's swap mechanism rendered as standalone declarations; the
+  cap's minimal-hypothesis strengthening with row-verbatim wrappers
+  binding the unconsumed hypotheses; the demo's remainder tighter by
+  (2n+1) than Mathlib's so demo widths are not the kernel
+  certificate's) are variances honestly disclosed, not drift. One
+  defect this iteration, in a staged DOC only (CONVERGE's README quoting
+  superseded gate10 numbers 4495/121 against the gate10b citation);
+  RESOLVE's corrected copy (`ffce094d…`) is the filing input — no
+  `.lean` defect anywhere.
+
+- **Tier language:** kernel content verified in staged scratch, to be
+  filed this seat as plain declarations (zero claim surface — claims 28
+  unchanged, machine-confirmed on all three chains + my probe run); no
+  tier asserted from this seat; the L619 row's tier cell untouched;
+  never "kernel triple" (that is stage 2's rigid Statement/Proof/
+  Fidelity surface + pin under grant application #3), never "tier 2".
+  No breakthrough claim (concurring with CONVERGE §5 and RESOLVE §9:
+  nothing here bears on the conjecture — L619 excludes prefix classes
+  at one cell in one window). CONVERGE's lead finding — the corner-floor
+  certificate as a reusable, cell-agnostic kernel instrument
+  (linear-forms-in-logarithms → `norm_num`-checkable rational brackets,
+  never materializing `2^A`/`3^K`) — is endorsed at its recorded
+  strength: the instrument is candidate-proof-grade kernel content; its
+  reusability is a judgement about future work, routed to the Phase-2
+  pricing radio, not a proved claim.
+
+- **Fingerprint (addendum, computed after all writes):**
+  `751c2fe6d437837fcfc2d437e192811b431743cf`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Addendum note, honestly attributed: the REVIEW session was torn down
+  while the touched evidence legs ran detached in its background, and
+  the MANAGE session was torn down the same way inside its own fresh
+  re-run; the COMMIT seat (same model, `claude-fable-5`) verified the
+  claim surface unchanged since the audit (git status: exactly the
+  audited filing set, no partial writes from the killed legs), recorded
+  the battery remainder in the plan's MANAGE+COMMIT record (8/44 legs
+  re-verified PASS twice, zero failures observed; both runs died inside
+  the long L583 leg; display-gate red on the two upstream displays,
+  root repairing at its pen per `15D52BBA`), and computed this token
+  after those records settled. No claim-bearing text moved after the
+  audit.
+
 ## 70.6
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
