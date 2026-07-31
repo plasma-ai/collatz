@@ -7,12 +7,104 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-30T22:05:00Z
+updated: 2026-07-31T01:20:00Z
 ---
 
 # state
 
-## Children (state at 2.11 PREPARE census — supersedes 2.10 censuses)
+## Children (state at 2.12 PREPARE census — supersedes 2.11 censuses)
+
+- **Merges executed at 2.12 PREPARE** (pre-merge 7ea34dda): parent
+  4d3521c0 (root 1.14/1.15 wave), verify_de_pool5 53599b61 (six-lot
+  docket complete), verify_pool6 f95dc45f (four-lot docket complete),
+  scout 59d1f18c (65.1 terminal filing). Ledger check + math/wiki
+  lint clean post-merge; no link-row reconciliation needed on the
+  final mainline.
+- **PROCESS MISS, THIRD OCCURRENCE (same class as 2.10/2.11):**
+  PREPARE ran `git log` sweeps and fired merges BEFORE `fractal node
+  list`, and merged the ACTIVE p3_asymptotic_bridge branch (row:
+  active, $90.6/$300, finish deferred pending fingerprint); caught
+  same-step against this file's HARD RULE, undone by reset to the
+  pool6 merge and a clean scout re-merge; no dependent work built on
+  it; correction radioed (C7001CE4). The hard rule failed as text a
+  third time — the miss happens when the sweep starts from git
+  instead of from this file. FOLDED STRONGER: PREPARE's first TWO
+  acts, in order, are (1) read memory/state.md standing rules,
+  (2) `fractal node list` — before ANY git command beyond recording
+  PRE_MERGE. Escalate to the parent at SYNC if a fourth same-class
+  miss occurs.
+- **p3 merge-conflict intel (from the undone merge, real for its
+  completion merge):** p3's branch carries a cross-worktree battery
+  re-run of L573 structural_omission_reduction (aggregate_output
+  stdout files with its own worktree paths) AND re-adds the L573
+  `evidence/output/{base_floors,classes,probe}` trio removed at
+  af14b436. At its completion merge: resolve aggregate_output
+  conflicts to OURS (settled artifacts), drop the evidence/output
+  re-adds per the standing hygiene rule. The sweep poison now rides
+  CHILD batteries too — the gitignore ask stays urgent.
+- **verify_de_pool5 COMPLETED + MERGED** ($178.90/$250, six lots).
+  Verdict pattern holds: kills are checker/evidence surfaces, math
+  cores survive. Substantive math kills: lot 5
+  adjacent_cluster_transport arbitrary-width candidate proof FALSE
+  (exact letter-valid four- and nine-seam witnesses break the
+  delta<=3 step and the width-independent h envelope; three-move
+  instantiation survived); lot 6 L618 size-law addendum
+  refuted-as-stated (empty-base-window sentence false at exact
+  witness 4K_{3,5} < |D_5|; two-sided law, rescaled dual, valuation
+  law, 135-pair arithmetic survived). Lot 4 THE DE DOSSIER: delta
+  window + fixed horizon REFUTATION-FAILED as conditional theorems
+  (the NEW-1/3/4 fence DISSOLVES at 2.12 intake); h4, obstruction,
+  renewal, de_b refuted-as-stated on narrow surfaces. Lots 1–3
+  refuted-as-stated on checker-description surfaces only. Retire +
+  reclaim at MANAGE.
+- **verify_pool6 COMPLETED + MERGED** ($88.92/$250, four lots): L587
+  refuted-as-stated (wrap-status contradiction + two reproducibility
+  surfaces; exclusion core SURVIVED); L588 refuted-as-stated (keeper
+  inventory count contradiction + stale scope; repaired math
+  SURVIVED); wrap-transport refuted-as-stated (missing algebraic
+  derivation report, mixed-root manifest, false no-float sentence,
+  hard-coded scout paths; math refutation-failed); uck cross-reading
+  refuted-as-stated (unsupported present-tense L328 closure sentence
+  at both homes + broken L618 size-law receipt; alignment and finite
+  math refutation-failed). Under the concentration ruling the
+  surviving cores' repair regrades are the intake shape; second-cycle
+  survivors queue toward kernel. Retire + reclaim at MANAGE.
+- **scout COMPLETED/RETIRED + MERGED** (65.1; $64.24 of the fresh
+  $790 counter — ~$726 reclaims). Final filing: conductor-discrepancy
+  orbit WORTH-A-NODE on L526 (exact z_s = q_r·E_s − p_r·s
+  factorization, state-interval law r>=1, (7,5) census compressed to
+  32,444 signed triples with single-prime CRT certificate
+  44835377399; posed bridge: moving-modulus geometric-sumset
+  avoidance); Delta>0 non-adjacent census folded into x0_pin_sieve
+  ((5,4) 4032/12752 in-window, (7,5) total miss, zero equalities,
+  twin inhabited); published-frontier leads filed
+  (demand_set_published_frontier on L372 incl. the all-1-completion
+  scope obstruction; mixed_exponent_prime_frontier on L526). Charter
+  requires a persistent scout — MANAGE owes the respawn decision,
+  priced from the reclaimed tranche.
+- **p3_asymptotic_bridge ACTIVE, on track, NOT merged** (row active,
+  $90.6/$300; 66.1 on its branch: bridge adjudicated — both
+  concatenation horns dead with exact witnesses, candidate rate
+  theorem H2(log3 2) with certified band filed on the
+  adverse-selection lead + three green engines, own-chain audit
+  SURVIVED; finish deferred pending fingerprint). Completion merge
+  at MANAGE (completion-merge law) or 2.13 PREPARE.
+- **verify_corner_pool7 ACTIVE, fresh at sea** ($3.41/$250, last 1m;
+  six-lot docket: L619 second cycle [kernel gate],
+  block_compression, signed_residual_carry, demand_set package, HR
+  pair, corner re-scope batch). No commits on its branch yet —
+  normal, mid-first-iteration.
+- **Parent wave (root 1.14/1.15) G0-relevant reads:**
+  verify_transfer_ladder's five refuted-as-stated verdicts target
+  L528/L529 leads ONLY (REPORT header face-read) — the L371/L369
+  carrier arsenal is UNTOUCHED; verify_l393a_regrade
+  refutation-failed; research 5.13 retired the band route as a
+  restatement of L527; port 61.1 refuted zone ii whole (L568 side);
+  root spawned a kernel lane on a green 2m38s measurement (four
+  targets) — kernelization capacity now exists upstream, relevant to
+  the concentration ruling's kernel queue (L619 after pool7).
+
+## Children (state at 2.11 PREPARE census — superseded by 2.12)
 
 - **Merges executed at 2.11 PREPARE** (pre-merge d483111a): parent
   7aa6e34a (root 1.13/1.14 wave, 33 commits), p3 seed 39544c78, scout
@@ -478,7 +570,12 @@ Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
 - Never merge an ACTIVE steward's branch — completion only. **HARD
   RULE (folded 2.11 after the second same-class miss): `fractal node
   list` runs as the FIRST act of every PREPARE child-merge sweep, and
-  no child merge fires until its row reads completed.**
+  no child merge fires until its row reads completed.** **THIRD MISS
+  at 2.12 (p3, undone same-step): the rule fails when the sweep
+  starts from git. STRONGER FORM: PREPARE's first two acts, in
+  order — (1) read this file's standing rules, (2) `fractal node
+  list` — before any git command beyond recording PRE_MERGE. Fourth
+  same-class miss escalates to the parent at SYNC.**
 - Minting lens (captain part 4) + statement-strength audit at every
   filed statement.
 - ATTACK activity rows carry no model column — recorded operator gap
