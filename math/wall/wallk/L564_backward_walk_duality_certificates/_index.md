@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-28T11:04:15Z
+updated: 2026-07-31T08:33:57Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates
@@ -101,6 +101,12 @@ early positions of L561's coset walk; and the four-move supply
 weld — prior-art rider, L557 any-defect identification, census
 as floor generator, L543-to-L199 re-base, one line to the
 center gate.
+
+[[wall/wallk/L564_backward_walk_duality_certificates/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches on
+the backward-walk duality's ground — currently the minima growth
+law (the 3-adic Lower Bound Hypothesis with its one-defect
+proving ground and the Berg–Krüppel model check). Tier-0 by
+construction; one directory per idea.
 
 ***
 

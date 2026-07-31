@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-30T22:37:39Z
+updated: 2026-07-31T05:44:52Z
 ---
 
 # memory
 
 [[calibration|calibration]]: Recorded burn calibration for pricing fan-outs, and the current
-tranche state: re-armed mid-run to a $1000 cap (third re-arm,
-config edit, no radio); the graded-lead ledger carried forward
+tranche state: re-armed to a $1300 cap (fourth re-arm, radio
+1161, +$300); the graded-lead ledger carried forward
 terminal-clean.
 
 [[leads|leads]]: The scout's graded-lead ledger: every lead this scout has issued, one

@@ -1,0 +1,1419 @@
+{
+  "all_conductor_factors_certified_prime": true,
+  "all_local_orders_certified_exact": true,
+  "elapsed_seconds": 0.008866332995239645,
+  "imported_theorem": "Pocklington: full prime factorization of n-1 plus the recorded modular witnesses certifies n prime",
+  "prime_certificate_nodes": {
+    "101": {
+      "n": "101",
+      "n_minus_1_factors": {
+        "2": 2,
+        "5": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "5": 2
+      }
+    },
+    "103": {
+      "n": "103",
+      "n_minus_1_factors": {
+        "17": 1,
+        "2": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "17": 2,
+        "2": 3,
+        "3": 2
+      }
+    },
+    "1033489": {
+      "n": "1033489",
+      "n_minus_1_factors": {
+        "2": 4,
+        "3": 2,
+        "7177": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 11,
+        "3": 5,
+        "7177": 2
+      }
+    },
+    "1049": {
+      "n": "1049",
+      "n_minus_1_factors": {
+        "131": 1,
+        "2": 3
+      },
+      "witness_by_prime_factor": {
+        "131": 2,
+        "2": 3
+      }
+    },
+    "107": {
+      "n": "107",
+      "n_minus_1_factors": {
+        "2": 1,
+        "53": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "53": 2
+      }
+    },
+    "11": {
+      "n": "11",
+      "n_minus_1_factors": {
+        "2": 1,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "5": 2
+      }
+    },
+    "113": {
+      "n": "113",
+      "n_minus_1_factors": {
+        "2": 4,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "7": 2
+      }
+    },
+    "11447": {
+      "n": "11447",
+      "n_minus_1_factors": {
+        "2": 1,
+        "59": 1,
+        "97": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "59": 3,
+        "97": 2
+      }
+    },
+    "1157882030570766103883603": {
+      "n": "1157882030570766103883603",
+      "n_minus_1_factors": {
+        "1635509": 1,
+        "2": 1,
+        "568189669561643": 1,
+        "7": 1,
+        "89": 1
+      },
+      "witness_by_prime_factor": {
+        "1635509": 2,
+        "2": 2,
+        "568189669561643": 2,
+        "7": 2,
+        "89": 2
+      }
+    },
+    "13": {
+      "n": "13",
+      "n_minus_1_factors": {
+        "2": 2,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "131": {
+      "n": "131",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 1,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 2,
+        "5": 2
+      }
+    },
+    "137235313": {
+      "n": "137235313",
+      "n_minus_1_factors": {
+        "2": 4,
+        "3": 2,
+        "953023": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "3": 2,
+        "953023": 2
+      }
+    },
+    "14621": {
+      "n": "14621",
+      "n_minus_1_factors": {
+        "17": 1,
+        "2": 2,
+        "43": 1,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "17": 2,
+        "2": 2,
+        "43": 2,
+        "5": 2
+      }
+    },
+    "1476680066432805083703911": {
+      "n": "1476680066432805083703911",
+      "n_minus_1_factors": {
+        "2": 1,
+        "37060955677912057": 1,
+        "5": 1,
+        "569209": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 7,
+        "37060955677912057": 2,
+        "5": 2,
+        "569209": 2,
+        "7": 2
+      }
+    },
+    "15391": {
+      "n": "15391",
+      "n_minus_1_factors": {
+        "19": 1,
+        "2": 1,
+        "3": 4,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "19": 2,
+        "2": 3,
+        "3": 2,
+        "5": 2
+      }
+    },
+    "156007": {
+      "n": "156007",
+      "n_minus_1_factors": {
+        "107": 1,
+        "2": 1,
+        "3": 6
+      },
+      "witness_by_prime_factor": {
+        "107": 2,
+        "2": 3,
+        "3": 2
+      }
+    },
+    "1635509": {
+      "n": "1635509",
+      "n_minus_1_factors": {
+        "2": 2,
+        "58411": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "58411": 2,
+        "7": 2
+      }
+    },
+    "16661": {
+      "n": "16661",
+      "n_minus_1_factors": {
+        "17": 1,
+        "2": 2,
+        "5": 1,
+        "7": 2
+      },
+      "witness_by_prime_factor": {
+        "17": 2,
+        "2": 2,
+        "5": 5,
+        "7": 2
+      }
+    },
+    "167": {
+      "n": "167",
+      "n_minus_1_factors": {
+        "2": 1,
+        "83": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "83": 2
+      }
+    },
+    "17": {
+      "n": "17",
+      "n_minus_1_factors": {
+        "2": 4
+      },
+      "witness_by_prime_factor": {
+        "2": 3
+      }
+    },
+    "17321": {
+      "n": "17321",
+      "n_minus_1_factors": {
+        "2": 3,
+        "433": 1,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "433": 2,
+        "5": 2
+      }
+    },
+    "18097": {
+      "n": "18097",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 4,
+        "29": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 5,
+        "29": 2,
+        "3": 2
+      }
+    },
+    "19": {
+      "n": "19",
+      "n_minus_1_factors": {
+        "2": 1,
+        "3": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "19430602201": {
+      "n": "19430602201",
+      "n_minus_1_factors": {
+        "101": 1,
+        "17": 1,
+        "2": 3,
+        "3": 2,
+        "5": 2,
+        "6287": 1
+      },
+      "witness_by_prime_factor": {
+        "101": 2,
+        "17": 2,
+        "2": 7,
+        "3": 2,
+        "5": 2,
+        "6287": 2
+      }
+    },
+    "197": {
+      "n": "197",
+      "n_minus_1_factors": {
+        "2": 2,
+        "7": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "7": 2
+      }
+    },
+    "2": {
+      "base": true,
+      "n": "2"
+    },
+    "206413": {
+      "n": "206413",
+      "n_minus_1_factors": {
+        "103": 1,
+        "167": 1,
+        "2": 2,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "103": 2,
+        "167": 2,
+        "2": 2,
+        "3": 2
+      }
+    },
+    "2269": {
+      "n": "2269",
+      "n_minus_1_factors": {
+        "2": 2,
+        "3": 4,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "7": 2
+      }
+    },
+    "22691": {
+      "n": "22691",
+      "n_minus_1_factors": {
+        "2": 1,
+        "2269": 1,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "2269": 2,
+        "5": 2
+      }
+    },
+    "227": {
+      "n": "227",
+      "n_minus_1_factors": {
+        "113": 1,
+        "2": 1
+      },
+      "witness_by_prime_factor": {
+        "113": 2,
+        "2": 2
+      }
+    },
+    "23": {
+      "n": "23",
+      "n_minus_1_factors": {
+        "11": 1,
+        "2": 1
+      },
+      "witness_by_prime_factor": {
+        "11": 2,
+        "2": 5
+      }
+    },
+    "23089037": {
+      "n": "23089037",
+      "n_minus_1_factors": {
+        "156007": 1,
+        "2": 2,
+        "37": 1
+      },
+      "witness_by_prime_factor": {
+        "156007": 2,
+        "2": 2,
+        "37": 2
+      }
+    },
+    "26510824328041409969": {
+      "n": "26510824328041409969",
+      "n_minus_1_factors": {
+        "2": 4,
+        "283": 1,
+        "600314963": 1,
+        "9752987": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "283": 2,
+        "600314963": 2,
+        "9752987": 2
+      }
+    },
+    "269": {
+      "n": "269",
+      "n_minus_1_factors": {
+        "2": 2,
+        "67": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "67": 2
+      }
+    },
+    "283": {
+      "n": "283",
+      "n_minus_1_factors": {
+        "2": 1,
+        "3": 1,
+        "47": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "47": 2
+      }
+    },
+    "29": {
+      "n": "29",
+      "n_minus_1_factors": {
+        "2": 2,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "7": 2
+      }
+    },
+    "3": {
+      "n": "3",
+      "n_minus_1_factors": {
+        "2": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "3011": {
+      "n": "3011",
+      "n_minus_1_factors": {
+        "2": 1,
+        "43": 1,
+        "5": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "43": 2,
+        "5": 2,
+        "7": 2
+      }
+    },
+    "308219": {
+      "n": "308219",
+      "n_minus_1_factors": {
+        "19": 1,
+        "2": 1,
+        "8111": 1
+      },
+      "witness_by_prime_factor": {
+        "19": 2,
+        "2": 2,
+        "8111": 2
+      }
+    },
+    "336370849": {
+      "n": "336370849",
+      "n_minus_1_factors": {
+        "11": 1,
+        "2": 5,
+        "3": 1,
+        "37": 1,
+        "8609": 1
+      },
+      "witness_by_prime_factor": {
+        "11": 3,
+        "2": 7,
+        "3": 2,
+        "37": 2,
+        "8609": 2
+      }
+    },
+    "34678669": {
+      "n": "34678669",
+      "n_minus_1_factors": {
+        "2": 2,
+        "3": 1,
+        "47": 1,
+        "61487": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "47": 2,
+        "61487": 2
+      }
+    },
+    "3693881": {
+      "n": "3693881",
+      "n_minus_1_factors": {
+        "2": 3,
+        "5": 1,
+        "92347": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "5": 3,
+        "92347": 2
+      }
+    },
+    "37": {
+      "n": "37",
+      "n_minus_1_factors": {
+        "2": 2,
+        "3": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "37060955677912057": {
+      "n": "37060955677912057",
+      "n_minus_1_factors": {
+        "1049": 1,
+        "11": 1,
+        "17": 1,
+        "2": 3,
+        "227": 1,
+        "3": 1,
+        "34678669": 1
+      },
+      "witness_by_prime_factor": {
+        "1049": 2,
+        "11": 2,
+        "17": 2,
+        "2": 5,
+        "227": 2,
+        "3": 2,
+        "34678669": 2
+      }
+    },
+    "41": {
+      "n": "41",
+      "n_minus_1_factors": {
+        "2": 3,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "5": 2
+      }
+    },
+    "4243": {
+      "n": "4243",
+      "n_minus_1_factors": {
+        "101": 1,
+        "2": 1,
+        "3": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "101": 2,
+        "2": 2,
+        "3": 2,
+        "7": 2
+      }
+    },
+    "43": {
+      "n": "43",
+      "n_minus_1_factors": {
+        "2": 1,
+        "3": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "7": 2
+      }
+    },
+    "433": {
+      "n": "433",
+      "n_minus_1_factors": {
+        "2": 4,
+        "3": 3
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "3": 3
+      }
+    },
+    "449": {
+      "n": "449",
+      "n_minus_1_factors": {
+        "2": 6,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "7": 2
+      }
+    },
+    "47": {
+      "n": "47",
+      "n_minus_1_factors": {
+        "2": 1,
+        "23": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "23": 2
+      }
+    },
+    "491": {
+      "n": "491",
+      "n_minus_1_factors": {
+        "2": 1,
+        "5": 1,
+        "7": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "5": 2,
+        "7": 2
+      }
+    },
+    "5": {
+      "n": "5",
+      "n_minus_1_factors": {
+        "2": 2
+      },
+      "witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "521": {
+      "n": "521",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 3,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 3,
+        "5": 2
+      }
+    },
+    "53": {
+      "n": "53",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 2
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 2
+      }
+    },
+    "568189669561643": {
+      "n": "568189669561643",
+      "n_minus_1_factors": {
+        "14621": 1,
+        "19430602201": 1,
+        "2": 1
+      },
+      "witness_by_prime_factor": {
+        "14621": 2,
+        "19430602201": 2,
+        "2": 2
+      }
+    },
+    "569209": {
+      "n": "569209",
+      "n_minus_1_factors": {
+        "2": 3,
+        "3": 1,
+        "37": 1,
+        "641": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 23,
+        "3": 3,
+        "37": 2,
+        "641": 2
+      }
+    },
+    "58411": {
+      "n": "58411",
+      "n_minus_1_factors": {
+        "11": 1,
+        "2": 1,
+        "3": 2,
+        "5": 1,
+        "59": 1
+      },
+      "witness_by_prime_factor": {
+        "11": 2,
+        "2": 2,
+        "3": 2,
+        "5": 2,
+        "59": 2
+      }
+    },
+    "59": {
+      "n": "59",
+      "n_minus_1_factors": {
+        "2": 1,
+        "29": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "29": 2
+      }
+    },
+    "600314963": {
+      "n": "600314963",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 1,
+        "23089037": 1
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 2,
+        "23089037": 2
+      }
+    },
+    "61487": {
+      "n": "61487",
+      "n_minus_1_factors": {
+        "2": 1,
+        "433": 1,
+        "71": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "433": 2,
+        "71": 2
+      }
+    },
+    "6287": {
+      "n": "6287",
+      "n_minus_1_factors": {
+        "2": 1,
+        "449": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "449": 2,
+        "7": 2
+      }
+    },
+    "641": {
+      "n": "641",
+      "n_minus_1_factors": {
+        "2": 7,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "5": 3
+      }
+    },
+    "67": {
+      "n": "67",
+      "n_minus_1_factors": {
+        "11": 1,
+        "2": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "11": 2,
+        "2": 2,
+        "3": 2
+      }
+    },
+    "68683": {
+      "n": "68683",
+      "n_minus_1_factors": {
+        "11447": 1,
+        "2": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "11447": 2,
+        "2": 2,
+        "3": 2
+      }
+    },
+    "6971683244161": {
+      "n": "6971683244161",
+      "n_minus_1_factors": {
+        "2": 7,
+        "3": 1,
+        "3693881": 1,
+        "5": 1,
+        "983": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 7,
+        "3": 5,
+        "3693881": 2,
+        "5": 5,
+        "983": 2
+      }
+    },
+    "7": {
+      "n": "7",
+      "n_minus_1_factors": {
+        "2": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "3": 2
+      }
+    },
+    "71": {
+      "n": "71",
+      "n_minus_1_factors": {
+        "2": 1,
+        "5": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 7,
+        "5": 2,
+        "7": 2
+      }
+    },
+    "7177": {
+      "n": "7177",
+      "n_minus_1_factors": {
+        "13": 1,
+        "2": 3,
+        "23": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "13": 2,
+        "2": 5,
+        "23": 2,
+        "3": 2
+      }
+    },
+    "811": {
+      "n": "811",
+      "n_minus_1_factors": {
+        "2": 1,
+        "3": 4,
+        "5": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "5": 2
+      }
+    },
+    "8111": {
+      "n": "8111",
+      "n_minus_1_factors": {
+        "2": 1,
+        "5": 1,
+        "811": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 11,
+        "5": 2,
+        "811": 2
+      }
+    },
+    "83": {
+      "n": "83",
+      "n_minus_1_factors": {
+        "2": 1,
+        "41": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "41": 2
+      }
+    },
+    "8609": {
+      "n": "8609",
+      "n_minus_1_factors": {
+        "2": 5,
+        "269": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "269": 2
+      }
+    },
+    "89": {
+      "n": "89",
+      "n_minus_1_factors": {
+        "11": 1,
+        "2": 3
+      },
+      "witness_by_prime_factor": {
+        "11": 2,
+        "2": 3
+      }
+    },
+    "92347": {
+      "n": "92347",
+      "n_minus_1_factors": {
+        "15391": 1,
+        "2": 1,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "15391": 2,
+        "2": 2,
+        "3": 5
+      }
+    },
+    "953023": {
+      "n": "953023",
+      "n_minus_1_factors": {
+        "2": 1,
+        "22691": 1,
+        "3": 1,
+        "7": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 3,
+        "22691": 2,
+        "3": 2,
+        "7": 2
+      }
+    },
+    "97": {
+      "n": "97",
+      "n_minus_1_factors": {
+        "2": 5,
+        "3": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "3": 2
+      }
+    },
+    "9752987": {
+      "n": "9752987",
+      "n_minus_1_factors": {
+        "2": 1,
+        "68683": 1,
+        "71": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 2,
+        "68683": 2,
+        "71": 2
+      }
+    },
+    "983": {
+      "n": "983",
+      "n_minus_1_factors": {
+        "2": 1,
+        "491": 1
+      },
+      "witness_by_prime_factor": {
+        "2": 5,
+        "491": 2
+      }
+    }
+  },
+  "prime_nodes_verified_from_serialized_certificates": 78,
+  "probe": "Pocklington_and_local_order_certification_m7_m8",
+  "rows": [
+    {
+      "conductor": "29527355521650688724504939003401698550147450157348656139499535279118453225",
+      "conductor_factorization_reproduced": true,
+      "global_order_lcm": "2942679903266770729549679732134009702849717990964093327160",
+      "global_order_matches_probe": true,
+      "local_order_certificates": [
+        {
+          "a": 2,
+          "minimality_by_prime_divisor": {
+            "2": true,
+            "5": true
+          },
+          "modulus": "25",
+          "order": "10",
+          "order_factors": {
+            "2": 1,
+            "5": 1
+          },
+          "p": "5",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true
+          },
+          "modulus": "19",
+          "order": "9",
+          "order_factors": {
+            "3": 2
+          },
+          "p": "19",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "2": true
+          },
+          "modulus": "29",
+          "order": "2",
+          "order_factors": {
+            "2": 1
+          },
+          "p": "29",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "2": true,
+            "3": true
+          },
+          "modulus": "97",
+          "order": "24",
+          "order_factors": {
+            "2": 3,
+            "3": 1
+          },
+          "p": "97",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "2": true,
+            "7": true
+          },
+          "modulus": "197",
+          "order": "14",
+          "order_factors": {
+            "2": 1,
+            "7": 1
+          },
+          "p": "197",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "43": true,
+            "5": true
+          },
+          "modulus": "3011",
+          "order": "215",
+          "order_factors": {
+            "43": 1,
+            "5": 1
+          },
+          "p": "3011",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "101": true,
+            "3": true
+          },
+          "modulus": "4243",
+          "order": "303",
+          "order_factors": {
+            "101": 1,
+            "3": 1
+          },
+          "p": "4243",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "2": true,
+            "7": true
+          },
+          "modulus": "16661",
+          "order": "14",
+          "order_factors": {
+            "2": 1,
+            "7": 1
+          },
+          "p": "16661",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "19": true,
+            "8111": true
+          },
+          "modulus": "308219",
+          "order": "154109",
+          "order_factors": {
+            "19": 1,
+            "8111": 1
+          },
+          "p": "308219",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "1635509": true,
+            "568189669561643": true,
+            "89": true
+          },
+          "modulus": "1157882030570766103883603",
+          "order": "82705859326483293134543",
+          "order_factors": {
+            "1635509": 1,
+            "568189669561643": 1,
+            "89": 1
+          },
+          "p": "1157882030570766103883603",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "37060955677912057": true,
+            "5": true,
+            "569209": true
+          },
+          "modulus": "1476680066432805083703911",
+          "order": "105477147602343220264565",
+          "order_factors": {
+            "37060955677912057": 1,
+            "5": 1,
+            "569209": 1
+          },
+          "p": "1476680066432805083703911",
+          "power_equals_one": true
+        }
+      ],
+      "m": 7,
+      "registered_failure_set": [],
+      "registered_persistence": false,
+      "source": ".fractal/main.collatz.g2p.scout/tmp/experiment/p_a_even_11_17_tower/m7.json"
+    },
+    {
+      "conductor": "932872536625748089511655762057526947177407127944152539550684993514668977272127500225",
+      "conductor_factorization_reproduced": true,
+      "global_order_lcm": "1020995616051518222749947095788429234829721513343816910119740",
+      "global_order_matches_probe": true,
+      "local_order_certificates": [
+        {
+          "a": 2,
+          "minimality_by_prime_divisor": {
+            "5": true
+          },
+          "modulus": "25",
+          "order": "5",
+          "order_factors": {
+            "5": 1
+          },
+          "p": "5",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true
+          },
+          "modulus": "13",
+          "order": "3",
+          "order_factors": {
+            "3": 1
+          },
+          "p": "13",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {},
+          "modulus": "17",
+          "order": "1",
+          "order_factors": {},
+          "p": "17",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true
+          },
+          "modulus": "19",
+          "order": "9",
+          "order_factors": {
+            "3": 2
+          },
+          "p": "19",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true
+          },
+          "modulus": "97",
+          "order": "3",
+          "order_factors": {
+            "3": 1
+          },
+          "p": "97",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "13": true,
+            "5": true
+          },
+          "modulus": "521",
+          "order": "65",
+          "order_factors": {
+            "13": 1,
+            "5": 1
+          },
+          "p": "521",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "433": true,
+            "5": true
+          },
+          "modulus": "17321",
+          "order": "2165",
+          "order_factors": {
+            "433": 1,
+            "5": 1
+          },
+          "p": "17321",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "13": true,
+            "29": true,
+            "3": true
+          },
+          "modulus": "18097",
+          "order": "1131",
+          "order_factors": {
+            "13": 1,
+            "29": 1,
+            "3": 1
+          },
+          "p": "18097",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "103": true,
+            "167": true,
+            "3": true
+          },
+          "modulus": "206413",
+          "order": "51603",
+          "order_factors": {
+            "103": 1,
+            "167": 1,
+            "3": 1
+          },
+          "p": "206413",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "19": true,
+            "8111": true
+          },
+          "modulus": "308219",
+          "order": "154109",
+          "order_factors": {
+            "19": 1,
+            "8111": 1
+          },
+          "p": "308219",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true,
+            "7177": true
+          },
+          "modulus": "1033489",
+          "order": "21531",
+          "order_factors": {
+            "3": 1,
+            "7177": 1
+          },
+          "p": "1033489",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true,
+            "953023": true
+          },
+          "modulus": "137235313",
+          "order": "8577207",
+          "order_factors": {
+            "3": 2,
+            "953023": 1
+          },
+          "p": "137235313",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "3": true,
+            "37": true,
+            "8609": true
+          },
+          "modulus": "336370849",
+          "order": "955599",
+          "order_factors": {
+            "3": 1,
+            "37": 1,
+            "8609": 1
+          },
+          "p": "336370849",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "2": true,
+            "3693881": true,
+            "983": true
+          },
+          "modulus": "6971683244161",
+          "order": "14524340092",
+          "order_factors": {
+            "2": 2,
+            "3693881": 1,
+            "983": 1
+          },
+          "p": "6971683244161",
+          "power_equals_one": true
+        },
+        {
+          "a": 1,
+          "minimality_by_prime_divisor": {
+            "283": true,
+            "600314963": true,
+            "9752987": true
+          },
+          "modulus": "26510824328041409969",
+          "order": "1656926520502588123",
+          "order_factors": {
+            "283": 1,
+            "600314963": 1,
+            "9752987": 1
+          },
+          "p": "26510824328041409969",
+          "power_equals_one": true
+        }
+      ],
+      "m": 8,
+      "registered_failure_set": [],
+      "registered_persistence": false,
+      "source": ".fractal/main.collatz.g2p.scout/tmp/experiment/p_a_even_11_17_tower/m8.json"
+    }
+  ]
+}
