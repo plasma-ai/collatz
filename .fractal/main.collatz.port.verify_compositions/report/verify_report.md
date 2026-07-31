@@ -40,7 +40,7 @@ C5--C7 survived the attacks below.
   `git show main.collatz.port:math/lemmas.md`; the filing copy used by the
   audit is `.fractal/main.collatz.port.verify_compositions/tmp/ledger_live.md`
   (SHA-256
-  `7edcc05ee975f1289db3836f8c0220820d327f09e6b876e618a325fc30c2f780`).
+  `717e1120743fbad990b87c6a2f34840c352610188b0e4035e9c5f7426b0cab73`).
 - **Author rerun substitution:** each L315 command was verbatim except that
   `--root` was set to the frozen archive root above, rather than to a working
   tree.  This is required by the sealed-artifact rule and changes no argument
@@ -54,37 +54,54 @@ C5--C7 survived the attacks below.
 
 ## Independence
 
-The first PREPARE printed and recorded the following four facts.
+The initial isolated PREPARE printed and recorded the following four facts.
 
 1. The branch was committed-clean after its own seed commit `604faf75`, with
    no `MERGE_HEAD`, no conflict markers, and no merge commit in
    `main.collatz.port..HEAD`.
-2. `git merge-base HEAD main.collatz.port` printed
-   `30cb19ae82bde6635850e2bb28df26d5979295f3`, the initial and frozen
-   merge-base.
+2. `git merge-base HEAD main.collatz.port` initially printed
+   `30cb19ae82bde6635850e2bb28df26d5979295f3`, exactly the frozen artifact
+   pin.
 3. `git cat-file -e 30cb19ae82bde6635850e2bb28df26d5979295f3`
    resolved the pin.
 4. The two card/evidence trees were extracted by scoped `git archive` from
-   that pin into the archive root above, never read from a working-tree
-   `math/` path.  The eight named cross-link pages were later extracted by the
-   same mechanism.
+   those committed bytes, never from a working-tree `math/` path.  The eight
+   named cross-link pages were later extracted by the same mechanism.
 
-The first subscription check found two auto-wired parent rows (outbox 395,
-public 396); both were removed **before any feed read**.  PLAN rechecked an
-empty table.  No subscription was added.  The sealed inbox metadata listing at
-EXECUTE start printed `0 unread (0 total)` and `[]`; inbox-arrival UUIDs:
-**none**.  No inbox body or feed was opened.
+The first subscription check found only two auto-wired parent rows (outbox 395
+and public 396).  Both were removed before any feed read, and the resulting
+subscription table was empty.
 
-The filing recheck's `git status --short` printed only paths under this node's
-own seed (the report/harness, record, memory isolation note, and stamped plan)
-pending the authorized COMMIT step, and no foreign path.  It printed `no
-MERGE_HEAD`, no merge commit in `main.collatz.port..HEAD`, the unchanged
-merge-base `30cb19ae82bde6635850e2bb28df26d5979295f3`, and
-`PIN_RESOLVES` at that hash.  A fresh scoped `git archive` extraction of both
-audit-subject trees printed 17 files on each side, equal path sets, and
-`byte_mismatches []`.  The same command block printed an empty subscription
-table and sealed-inbox metadata `0 unread (0 total)` / `[]`; the filing
-inbox-arrival UUID census is therefore **none**.
+The merge base subsequently moved from that baseline to
+`5133e766932454059e913dd76004bdd92559e595`.  Own probes establish the cause:
+`5133e766` is this node's own commit, is an ancestor of both `HEAD` and
+`main.collatz.port`, and is therefore outward integration of this node's work
+by the parent.  No upstream history entered this branch: there is no merge
+commit in `main.collatz.port..HEAD`, there is no `MERGE_HEAD`, and the complete
+`30cb19ae..HEAD` list consists of this node's seed, PREPARE, and two docket
+commits (`604faf75`, `e363ac43`, `5133e766`, `e3a2dd73`) plus the operator's
+pause-window seed deployment `f8f4777f`.  The standing pre-adjudication term
+therefore applies: the cause was recorded, the current base was re-recorded as
+`5133e766932454059e913dd76004bdd92559e595`, and the blind audit proceeded
+without a hold.  The frozen artifact remains the immutable earlier commit
+`30cb19ae82bde6635850e2bb28df26d5979295f3`.
+
+At the filing recheck, `git status --porcelain` printed only this node's own
+report, memory note, and stamped plan pending the authorized COMMIT step; it
+printed no foreign path.  The same recheck printed `no MERGE_HEAD`, no merge
+commit in `main.collatz.port..HEAD`, current merge base `5133e766...`, and
+`PIN_RESOLVES` at the frozen hash.  A fresh scoped `git archive` extraction of
+both audit-subject trees contained 17 files (11 in the L315 lead and 6 in the
+L568 lead), had the same relative-path set as the audit copy, and printed
+`byte_mismatches []`.
+
+The filing subscription table was header-only and hence empty; no subscription
+was added.  Sealed-inbox metadata printed `0 unread (0 total)` and `[]` both at
+EXECUTE start and at the filing recheck.  The inbox-arrival UUID census is
+therefore **none**, and no inbox body or feed was opened.  Finally, the live
+ledger was reread at filing time: L337, L601, L684--L689, L690, and L691 remain
+`proved | 0`, so every component's part (e) standing is unchanged.  The fresh
+ledger copy has the SHA-256 recorded in the Header block.
 
 Verification order is C1, C2, C3, C4, then C5, C6, C7, C8.  Batch-internal
 dependencies are assessed in that order; there is no citation cycle.

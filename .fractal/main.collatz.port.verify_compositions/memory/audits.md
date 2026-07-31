@@ -160,3 +160,70 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions`.
+
+## Claude (Fable 5) — 2026-07-31T20:48:01Z — 128.1
+
+**Central product:** the filing-time reconciliation of the verify report at
+`.fractal/main.collatz.port.verify_compositions/report/verify_report.md`
+(Header-block ledger SHA + Independence section rewritten to the
+pre-adjudicated merge-base dual record and fresh filing facts) plus the
+terminal memory reconciliation. No verdict word changed; the C1–C8 verdicts
+audited SURVIVED at the prior entry stand as committed.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+**What was re-run fresh (judged from printed output produced this pass, in
+`tmp/audit/`):**
+
+1. **Contract checker:** `check_report.py` printed
+   `REPORT AND HARNESS CONTRACT: PASS` against the edited report.
+2. **Independent filing-time ledger read:** `git show
+   main.collatz.port:math/lemmas.md` into `tmp/audit/ledger_live_audit.md`;
+   SHA-256 `717e1120743fbad990b87c6a2f34840c352610188b0e4035e9c5f7426b0cab73`
+   — byte-identical to the value the edited Header block records. Own
+   right-edge field extraction (not EXECUTE's parser) on rows L337, L601,
+   L684–L689, L690, L691: every row prints `proved | 0` — the report's
+   "standings unchanged" sentence confirmed; the leg has a failing input (a
+   moved row would print a different status/tier pair).
+3. **Bounded harness leg:** `verify_l315.py --max-k 1000 --output
+   tmp/audit/l315_quick_audit.json` printed `L315 INDEPENDENT HARNESS:
+   PASS` (524288 residues / 108157 fibers, Theorem 6 sizes 3–6) including
+   the C4 `REFUTATION` line naming the concrete witness — the exhibit the
+   C4 verdict rides is exhibitable fresh, not asserted.
+4. **Incident restoration check:** EXECUTE's record discloses its first
+   quick run overwrote tracked `report/harness/l315_result.json` and
+   restored it byte-for-byte from HEAD — `git diff HEAD -- report/` shows
+   the report file ONLY; no harness path diffs. Restoration held.
+5. **Diff review:** report diff touches Header ledger SHA + Independence
+   only; the dual merge-base record (baseline `30cb19ae...` = pin, current
+   `5133e766...`, own-commit outward-integration cause, pre-adjudication
+   term applied) matches the PREPARE probes and `memory/isolation.md`; the
+   Independence git-status sentence was checked against EXECUTE's capture
+   `tmp/execute/isolation_filing_final.out` and is faithful to what the
+   command printed (the later `memory/_index.md` terminal edit postdates
+   that capture; no foreign path either way). Memory pages are terminal —
+   the scoped scan for forward-looking lines printed nothing.
+
+**Report-killer hunt:** no new attack is claimed this pass (reconciliation
+only), and the one evidentiary sentence added (standings unchanged) was
+re-derived by an independent extraction route with a real failing input.
+Nothing refutes the product.
+
+**Open to COMMIT:** stage/commit the four node-local surfaces, findings
+radio + outbox line, saved-queue drain, gates, `fractal node finish` same
+iteration.
+
+**Audited-state fingerprint (run after all writes):** token
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash: the
+whole product lives under the node tree (excluded by design), and the
+corpus surface carries no tracked diff and no untracked file. Exact command
+run, from the worktree root:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions`.
