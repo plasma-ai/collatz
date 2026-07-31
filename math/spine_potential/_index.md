@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-31T05:19:38Z
+updated: 2026-07-31T16:59:34Z
 ---
 
 # spine_potential
@@ -163,6 +163,29 @@ not keyhole coordinate. Map: T.
 to L526TapeForm and DivStarTapeForm, and equivalently to the split conjunction
 L526TapeForm, TIF*_min, and L528TapeForm. Equivalent, never a reduction;
 tape coordinate, not keyhole coordinate. Map: C/T.
+
+[[spine_potential/L690_keyhole_ladder_rigidity/_index|L690_keyhole_ladder_rigidity/]]: L690: keyhole ladder rigidity. At a single admissible rung the seeds
+sharing the keyhole residue with a given seed form exactly a run of
+consecutive integer translates, and under the ladder condition (LC) the
+whole residue family determines the 2-adic seed up to a translation
+ranging over an explicit interval of at most min_j ceil(2^{A_j}/D_j)
+values. Coordinate mathematics on the keyhole surface; no kill, no sign
+spend.
+
+[[spine_potential/L691_keyhole_ladder_optimum/_index|L691_keyhole_ladder_optimum/]]: L691: the exact optimum of the keyhole translation group. The seeds 0 and
+1 share the zero residue family at every admissible rung (the universal
+adjacent collision, kernel-backed), so no ladder makes the reading
+injective on Z_2; the floor is attained — on the explicit tight ladder L*
+the residue family has exactly one non-singleton fiber, the unavoidable
+pair {0,1}, hence is faithful on Z_2 minus {0} and on the whole Collatz
+domain. No kill, no sign spend.
+
+[[spine_potential/L692_two_rung_decoder/_index|L692_two_rung_decoder/]]: L692: the sharp two-rung decoder. For every height A >= 5 the joint
+keyhole reading (r_{4,3}, r_{A,1}) partitions Z/2^A into singletons plus
+the single unavoidable pair {0,1} — heightwise-finite faithfulness: one
+fixed anchor rung plus a single tight rung per height already decodes,
+so any cofinal set of tight heights carries the full parity word of
+every seed outside {0,1}. No kill, no sign spend.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

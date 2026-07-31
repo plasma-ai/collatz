@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T16:45:39Z
+updated: 2026-07-31T20:01:40Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -126,15 +126,28 @@ deterministic tail in the u-coordinate, its eventually periodic
 subclass is excluded at every period by an odd-denominator affine
 return argument, and in value coordinates the corner obeys exact
 2/3-adic valuation laws that kill the even-valuation subclass with
-an exact exit time.  The adaptive aperiodic exact bulk remains the
-gap.
+an exact exit time.  The depth-2 return system closes the corner
+into one exact recurrence whose mod-8 face is the door's own
+congruence (one admitting class of four per return) and whose
+divergence price pins the reset mean at (1-p*)/p*; the corner
+obligation is welded to the anchor-rate Phi/Z law.  The convergent
+ledger and the 2-adic realizer are the two completions of one
+rational seed series (W'/H), the coercive height-inequality shape is
+walled at theorem grade (every single-horizon size-versus-valuation
+coupling reduces to u_K >= 1 plus the two-sided height comparison),
+and a nonzero DICT shift buys mantissa escape at the corner-sharp
+rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
+the gap, now posed as (1'): a word-uniform lower bound on the
+augmented cylinder minimum.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
-exposes. The exact fuel ledger separates strict depth-2 rides from
-nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
-the two-rail capital coordinate then decides every hop of the all-odd
-game except one cell -- the depth-2 continuation at capital 2 -- and
-GAP B is exactly that cell. The banked pure-2 cylinders live in it.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
+seed-window transfer. The exact fuel ledger welds M2 to a reload-work
+demand; the two-rail capital coordinate decides every all-odd hop
+except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
+reads that cell off the fixed 2-adic seed (b_N even iff the next
+gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
+window disjuncts), (T9) measures the seed cost of all-odd survival.
+GAP B stays open: bar clause 1 is unmet by everything here.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
@@ -262,6 +275,16 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
+contains a strictly stronger per-window theorem — WINDOW-FLOOR:
+N_J <= 8(J+1)*2^{J*199/200} orbit points per dyadic block, constants
+map-level and orbit-uniform, J >= 29, zero new mathematics. Composed
+with the corner's height law (L146 P3 deposit positivity) it empties
+every growth exponent in (1, 200/199) and all regularly-varying
+index-1 profiles from the post-FLOOR corner, reversing the "sieve
+buys no margin" verdict. Source fidelity re-read confirmed exactly;
+the mint of WINDOW-FLOOR as its own row is the root's decision.
 
 ***
 

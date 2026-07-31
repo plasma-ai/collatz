@@ -13,6 +13,92 @@ updated: 2026-07-30T21:16:45Z
 
 # audits
 
+## 61.8
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T16:45:39Z (`date -u`).
+- **Iteration:** 61.8.
+- **Central claim:** the endpoint-height estate (staged
+  `tmp/resolve/promote/endpoint_height_reach/`, the composite the chain's
+  weight sits on): reading a v-zero-run closer at inverse endpoint h forces
+  tape bit h (endpoint forcing), so a height-ℓ word's readable catalog is one
+  one-sided interval anchored at its own phase (the height collar, |Λ|=1);
+  the readable catalog equals the v-bad states among B_v..B_ℓ of the word's
+  own base's completion (catalog ⟺ state routes, with the h ≥ v clip), with
+  nonemptiness decided by the ODD-restricted window minimum < D/2^v (the
+  unrestricted minimum necessary only — even-dip and head-clip
+  counterexamples pinned); window continuity of T (T(n) ≤ 2n, equality only
+  n=1; even steps exact halvings) makes dyadic-scale visits MANDATORY for
+  every divergent orbit at every rung at or above its minimum height; and at
+  a height-A point the entire rung-(A,K) read set is determined by the rung
+  residue alone (clean-window read ⟺ completion-dip; exhaustive census at
+  (19,12): splits 124962/124982/249936/24408, reading points 7955 plus +
+  6636 twin, multiplicity {1:14588, 2:3}) — closing hatch 4 at rung scale
+  with zero selection freedom. Beside it the attack's six claims (local
+  completion-reading relation; the four (19,12) Zone-II witnesses at score 0
+  on seed N = 32984 + 2^732 + 2^926 + 2^1444; N terminating in 6646 T-steps
+  — the honest boundary; the (8,5) collision decision; merge-13/split-7153
+  sign-site; F7 integer-comparison control), all verified twice upstream.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: own-code
+  refutation attempt at this seat (`tmp/review61.8/audit_refute.py` +
+  `audit_refute2.py`, written from the staged drafts' statements alone, bare
+  python3, exact integers, printed output read this session — part 2
+  `REVIEW AUDIT2 PASS (0 failures)` after part 1's six flags were
+  adjudicated): (1) the catalog ⟺ state identity checked EXHAUSTIVELY over
+  every coset at the fresh rungs (13,8) (D=1631) and (12,7) (D=1909) no
+  prior seat used — 0 bad cells; (2) the clean-window read ⟺ dip law checked
+  exhaustively over all residues at both fresh rungs — 0 mismatches (6991 and
+  3870 unit residues); (3) window continuity verified on five full
+  trajectories including edge equality {1} on [1, 2·10⁵]; (4) the whole
+  (19,12) witness row re-derived through my own reader: base/carry
+  (2201, 1), read endpoints exactly {15,732,926,1444} with states
+  {47,75,73,25}, 6646 T-steps at peak 1445 bits, ALL 1444 dyadic windows
+  visited, the unique scale-19 visit at residue 164066 on the TWIN sheet
+  reading the forced closer h=15, nine scale-27 visits with the first
+  non-keyhole and exactly one keyhole visit reading, reach rows 1/3/13/14 at
+  ℓ = 19/100/1444/1616, the forced closer read by all 73 carry classes;
+  (5) my own EXHAUSTIVE census at (19,12) over all 2^19 residues reproduces
+  every headline number exactly (splits, per-sheet reading counts,
+  multiplicity). Adjudication of part 1's six flags: three were my
+  harness's defects (realizability-vs-catalog quantification ×3; missing
+  coset gate on the scale-27 row — coset-gated it reproduces RESOLVE's W5
+  exactly). Three exposed REAL prose defects in the staged draft, zero
+  mathematical impact: (a) the measured pair "(94, 2201) at l = 14" is
+  wrong — the odd-restricted-over-[v,l] value is 2605 (2201 is the [0,l]
+  value, inconsistent with the draft's own stated restriction; same wrong
+  number in RESOLUTION.md's D-a sentence — record defect noted, record not
+  edited); (b) clause 7's "{closers a height-l word can read}" and "the
+  read set is nonempty exactly when" are quantification-ambiguous: under
+  the hostile (realizability-per-base) reading the sentence is FALSE at
+  rung scale — my exhaustive census finds 89/1392 gap bases at (13,8) and
+  112/1804 at (12,7) where a v-bad catalog state is realized by NO residue
+  of the base — while the battery pins the true catalog semantics; both
+  repaired at this pen before filing (see wrap-up). Chain records
+  consistent: ATTACK's six claims verified by CONVERGE (one DOWNGRADE of
+  claim 2's collar argument to the disjointness form, correct) and
+  re-verified by RESOLVE (which found and repaired the even-dip/head-clip
+  boundary defects CONVERGE's un-firing mut3 had smoked); RESOLVE's D-a/D-b
+  counterexamples confirmed by my own states. SURVIVED is hygiene, not a
+  tier: everything files tier-0 author-recorded (candidate proofs + exact
+  computation), conditionality and non-claims carried in-statement.
+- **Fingerprint (computed after all writes):** `a7b774ae44f59a8b7c316cca58af92ca18f4f79b`
+  — recomputed at MANAGE after operator-ordered post-REVIEW writes (fleet
+  order F8F8FE96's fidelity gate forced four timelessness scrubs + one
+  component-citation precision fix on L691/L692; operator order FC7BE808
+  forced the renderings report/keeper-leg adoption into
+  `keyhole_shell_rendering/evidence/verify/`, keeper legs re-run green in
+  place); the REVIEW-close token was
+  `ce2e452b18d8fc665669328397fa3dcfc3603ea9`, superseded by these forced
+  writes — exact command as run, from the worktree root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 61.7
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity

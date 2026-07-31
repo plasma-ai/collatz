@@ -4,11 +4,13 @@ desc: |
   Lead (Tier 0, author-recorded): the orbit-cardinality counting
   mechanism replacing the -1 involution; a THEOREM lands: no
   canonical all-odd tail is eventually periodic with any
-  supercritical depth pattern of period <= 32 (periods 2-14: 2508
-  patterns, 2163 by criterion, 345 by exact decision; periods
-  15-32: three branches -- (T7) phase cover, criterion, exact
-  coset-transversal walk; zero survivors, zero unresolved). The
-  r-tail is finite since theta = Delta/S lies in
+  supercritical depth pattern of the exact period-15 boundary on
+  the committed evidence surface, with bounded lower-period
+  overlap legs; author-recorded extension totals through 32
+  (periods 2-14: 2508 patterns, 2163 by criterion, 345 by exact
+  decision; periods 15-32: three branches -- (T7) phase cover,
+  criterion, exact coset-transversal walk; zero survivors, zero
+  unresolved). The r-tail is finite since theta = Delta/S lies in
   [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
   multiplicative-order lower bound at the reduced conductors M_pi
   (operative dominant case ord_{M_pi}(2^S) > 2^Delta *
@@ -50,7 +52,7 @@ the sibling's §5 periodic-pattern bridge (the first-pattern result
 files below as a corollary), and its residual is stated on L568's
 ladder as the
 [[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
-lead. The exhaustive decision sweeps behind the boundary
+lead. The author-recorded decision sweeps behind the boundary
 accounting exceed this directory's bounded gates: the filed legs
 re-run the closed forms, the criterion with its integer tail, the
 residual identification, bounded exact decisions, the (T7) census
@@ -58,6 +60,14 @@ at periods 15–16 and the full period-15 row; the
 full-decision reproduction is specified exactly by the per-(π, r)
 decision procedure below, which any auditor can re-implement and run
 to the stated totals.
+
+POOL-7 ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated on the
+dependency clause, not on the conditional cancellation/coset algebra. The
+verifier independently cancelled denominators and rebuilt bridge blocks, and
+found no conditional-algebra counterexample; nevertheless the actual bridge
+rides the out-of-batch tier-0 parity-transfer/shift-coordinate chain, so no
+survival filing or stronger rung follows. The corrected dependency inventory
+above executes that ruling and keeps the algebra explicitly conditional.
 
 Standing hypotheses: the filed gap-one depth-{1,2} corner grammar and
 the sibling lead's conventions. For a depth period
@@ -79,17 +89,25 @@ all-odd tail exactly when every base-`B` digit of the stream rational
 `x = (u - C_π/(F·3^M))/2` lies in `Q_π`; **PP-COS-ESC** for `π` is the
 statement that no reachable state does.
 
-## 1. THEOREM: no all-odd tail is eventually periodic with period ≤ 32 (candidate proof awaiting adversarial audit)
+## 1. THEOREM ON THE COMMITTED SURFACE: the supercritical least-period-15 boundary (candidate proof awaiting adversarial audit)
 
 **Statement.** On the gap-one depth-{1,2} corner grammar, no canonical
-all-odd tail is eventually periodic with any **supercritical depth
-pattern of period ≤ 32**.
+all-odd tail is eventually periodic with a supercritical depth pattern
+of least period exactly 15. The complete period-15 row is reproduced by
+evidence/t7_main.py through the T7, criterion, and exact-transversal
+branches. The other committed gates establish only their explicitly
+bounded lower-period overlap rows; no universal period-1--14 theorem is
+inferred from computations absent from those gates. This theorem consumes
+the corrected tier-0 periodic bridge named in Dependencies and therefore
+remains at the candidate rung.
 
 The kill has three branches: the (T7) phase cover (§9b — sign-blind,
 consuming no coset input), the counting criterion with its integer
 tail (§6 + §7), and the exact decision (§8) run on a coset
 transversal. Periods ≤ 14 are accounted pattern-by-pattern first;
-periods 15–32 follow by the uniform per-class procedure after them.
+periods 15–32 follow by the uniform per-class procedure after them
+(the period-15 row on the committed gate; 16–32 as author-recorded
+computation).
 
 Accounting for periods ≤ 14 (period = length for primitive patterns:
 a tail periodic with a non-primitive pattern is periodic with its
@@ -187,8 +205,18 @@ Equivalently: the Hermite normal form of
 `Λ = ⟨(A, 0), (0, E), (Δ, S)⟩ ⊂ Z²` has pivots `(g, d)`; in
 particular `g·d = A·E/ord_q(B)` is a corollary, not an assumption.
 
-Accounting for periods 15–32 (exhaustive, exact; zero survivors and
-zero unresolved):
+AUTHOR-RECORDED EXTENSION, NOT PART OF THE THEOREM. The following
+period-16--32 totals are frozen computation reports. Pool 7 reproduced the
+procedure and full period-15 row but refuted the period-32 theorem as an
+evidentiary product: no committed driver, certificate, or transcript covers
+the load-bearing period-16--32 decisions. A fresh pricing probe independently
+reproduced the workload totals at periods 16, 24 and 30, but did not decide
+survivors; period 30 alone contains 233,539,848 candidate orbits. None of
+these rows may be cited as a theorem until a committed full-range evidence
+leg survives verification.
+
+Accounting for periods 15–32 (author-recorded computation, exact;
+zero survivors and zero unresolved):
 
 | L | patterns | cyclic classes | (T7) classes | finite-`r` pairs | criterion pairs | exact pairs | candidate orbits |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -220,8 +248,9 @@ enumerated word is checked to have least period `L`, so each class
 has exactly `L` rotations, and `#classes · L = #patterns` holds in
 every row above).
 
-Periods 27, 28, 29 and 31 need **no** exact decision at all: (T7)
-plus the criterion close them outright; period 32 needs 1,341 pairs.
+In the author-recorded extension reports, periods 27, 28, 29 and 31
+need **no** exact decision at all: (T7) plus the criterion close them
+outright; period 32 needs 1,341 pairs.
 Period 30 is the expensive one — 975,915 exact pairs and
 **233,539,848** candidate orbits, about 29x the whole 15–26 range,
 every one walked and every one re-walked from a second anchor. The
@@ -229,8 +258,9 @@ cost is not monotone in `L`: it is governed by whether `S = 2L + K`
 has a divisor `> L` dividing `ord_q(2)`, which is why the odd periods
 are nearly free.
 
-**Lane symmetry: the twin's coset dies too.** The gate depends on the
-lane only through the coset constant `c = C_π/(2G)`. Re-running it
+**Lane symmetry: the twin's coset dies too (author-recorded
+computation).** The gate depends on the lane only through the coset
+constant `c = C_π/(2G)`. Re-running it
 with `c → -c (mod M_π)` — the twin's constant if the twin deposit is
 the bare sign flip, under which `C^- = -C_π` exactly (settled algebra
 conditional on the sibling lead's definitional read of the twin
@@ -334,6 +364,16 @@ clause is orbit-invariant, so it restricts which orbits are
 *reachable* without changing any orbit's size. It is not consumed by
 the criterion below; it is recorded as available sharpening, priced in
 §12.
+
+THE REDUCTION IS ESSENTIAL. For
+pi=(1,1,2,2,2,2,2,2), exact arithmetic gives
+  C_pi=49350364, F=588665, G=gcd(C_pi,F)=7, M_pi=F/G=84095.
+Thus C_pi/2 is not a unit modulo the full conductor F, while
+C_pi/(2G)=3525026 is a unit modulo M_pi. The reachable numerator therefore
+lies in the reduced-conductor coset
+  (C_pi/(2G))<3> subset (Z/M_pi Z)^*,
+not in a full-conductor unit coset. This witness makes the dependency repair
+mathematical rather than presentational.
 
 ## 5. (T2) The k-look-ahead counting lemma (candidate proof)
 
@@ -587,6 +627,15 @@ Since `ℓ^e | S` and `ℓ^e | p-1`, reduction mod `ℓ^e` gives
 `bΔ ≡ 0 (mod ℓ^e)`, and `ℓ ∤ Δ` makes `Δ` invertible mod `ℓ^e`, so
 `ℓ^e | b`. ∎
 
+INDEPENDENT SURVIVED CYCLE. Pool 7, frozen at pin 9b36b5b9, charged a
+fresh-context refutation of T7, its stabilized-r reduction and structural
+ceiling, T7-prime, Lemma P1, the T7 columns through period 32, and the four
+zero-exact rows. Verdict: refutation-failed. The verifier independently
+rederived the phase-cover and Kummer arguments and exact tables. This is a
+survived-cycle record on these clauses at their existing candidate rung; it
+does not promote this ladder entry into a claim and does not revive the
+refuted period-32 boundary product or its failed bridge.
+
 Equivalently: every prime divisor of `3^Δ - 2^S` in the progression
 `1 mod ℓ^e` splits completely in the Kummer extension
 `Q(ζ_{ℓ^e}, 3^{1/ℓ^e})`, of degree `ℓ^{e-1}(ℓ-1)·ℓ^e`; the generic
@@ -784,11 +833,20 @@ the same place the band/entropy instrument bottoms out at `c = c_*`.
 
 ## Dependencies
 
-The theorem consumes the sibling lead's §1–§2 (the shift coordinate
-and the reverse construction) and its §5 corrected periodic bridge,
-both tier-0 candidate rungs on a tracked page — the theorem's rung is
-capped by that ground, whatever its reach. The classical input
-`ord_{3^v}(2) = 2·3^{v-1}` is cited as classical.
+The reduced-denominator/coset clause and the mixed-radix sustaining bridge
+consume `shift_coordinate_constant2_kill` §§1--2 and §5: the shift coordinate
+(U1)--(U3), reverse construction (C1), and corrected reduced-conductor
+periodic-pattern bridge. That carrier is an author-recorded tier-0 ladder
+entry. It in turn consumes the author-recorded tier-0 `parity_transfer_law`
+lead for the canonical representative's parity bit. Thus every theorem on
+this page that needs integer reachability or the allowed-digit bridge remains
+explicitly capped by those tier-0 premises. The local cancellation,
+single-<3>-coset algebra, T7, HNF, and order calculations may stand at their
+own candidate/survived rungs, but they do not promote the bridge.
+
+The classical input `ord_{3^v}(2)=2*3^{v-1}` is cited as classical.
+`periodic_conductor_order_import` is a successor/residual arithmetic program,
+not the carrier of the reachability bridge and not a substitute dependency.
 
 ## Evidence
 
@@ -833,10 +891,19 @@ prime-`S` layer `K = 11` of period 15 (`S = 41`, 91 classes);
 three-branch procedure — every count asserted
 (1935/129/116/756/506/250/4176), the HNF index identity
 `g·d = A·E/ord_q(B)` asserted at every exact pair, every orbit walked
-to escape and re-walked from a second anchor, zero survivors. The
-heavy periods' full sweeps (16–32 and the twin-coset re-runs) exceed
-any bounded gate and are recorded as heavy-compute verification
-chains awaiting the independent verify cycle.
+to escape and re-walked from a second anchor, zero survivors.
+The committed theorem boundary is the exact period-15 row, together with
+only the lower-period overlap clauses each bounded gate actually executes.
+Heavy unexecuted lower-period totals and the 16--32 runs are author-recorded
+extension reports carrying zero theorem warrant until committed legs
+reproduce them.
+
+POOL-7 ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated as a
+period-32 evidentiary theorem. The combinatorial procedure, HNF transversal,
+and period-15 row survived; the missing heavy evidence did not. Lot 3's
+independent refutation-failed verdict preserves T7/P1 at their existing
+candidate rung and expressly does not revive this stronger boundary.
+Custody freeze 508A54BD is lifted by this filing.
 
 ## Verification debt
 
@@ -848,6 +915,16 @@ MITM completeness argument (each allowed word pins one residue mod
 supercriticality filters; the §9 leans exactly as listed in §1; the
 split-run bookkeeping of the sweeps; §9b's covering argument, `g_r`
 stabilisation, structural ceiling and 2-run facts, the T7-prime
-corollary and Lemma P1; and §1's transversal lemma and its 15–32
-accounting's heavy sweeps (three implementations at 15–26, two at
-27–29, one at 30–32, as recorded there).
+corollary and Lemma P1; and §1's transversal lemma and the
+author-recorded 15–32 extension reports' heavy sweeps (three
+implementations at 15–26, two at 27–29, one at 30–32, as recorded
+there).
+
+## Roadmap
+
+- [x] The complete least-period-15 row filed on a committed reproducible
+  evidence surface; bounded lower-period overlaps fenced to their gates.
+- [ ] Reproduce periods 16--32 with an arbitrary-precision full-range
+  engine, per-period certificates/digests, second-anchor rewalks, and a
+  failing mutation; only a fresh verification may restore the stronger
+  theorem.

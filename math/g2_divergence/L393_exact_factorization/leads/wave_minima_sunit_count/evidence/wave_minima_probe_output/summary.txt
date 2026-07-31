@@ -1,0 +1,17 @@
+Exact bounded-depth pd-checkpoint probe
+record search: seeds <= 10000; 25 successive records
+real seeds: [27, 703, 2223, 2463, 2919, 3711, 6171, 77031]
+synthetic all-odd Terras prefixes: 24,32,40,48,64
+symbolic/L582 carry family checked for r=1..10
+intervals analyzed: 5188
+consecutive maximal-odd-run anchor hops checked: 258 (all four-term identities and nondegeneracy subsums)
+anchor windows of widths 1..4 checked after expansion: 984 (all proper subsums)
+positive-run grouped intervals checked: 3737; all proper subsums exhausted on 3661
+largest carry: 35 monomials (E=52, seed=3711, V=0)
+identity: 2^52*4616 - 3^35*388 = 1376376381530323220
+largest odd-run count: 13; standard run compression uses 22 signed monomials (raw=35, seed=6171, V=0)
+carry-family endpoint: r=10 gives 10 monomials between consecutive depth-0 pd checkpoints
+twin controls: exact 3n-1 cycles from seeds 5 and 17
+ghost control: not interpretable (no arithmetic values)
+full JSON: results.json
+RESULT PASS
