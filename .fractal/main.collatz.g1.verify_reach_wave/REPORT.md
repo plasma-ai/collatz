@@ -20,6 +20,11 @@
 - **Third frozen subject:**
   `math/spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/` whole,
   namely `_index.md`, `evidence/_index.md`, and `evidence/main.py`.
+- **Fourth frozen subject:**
+  `math/spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/`
+  whole, namely `_index.md`, `evidence/_index.md`,
+  `evidence/compatibility_transport_check.py`,
+  `evidence/independent_transport_audit.py`, and `evidence/main.py`.
 - **Frozen mint-fidelity baseline:**
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index.md`,
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation.md`,
@@ -35,6 +40,12 @@
   `math/g1_tower/L578_clearance_financing_cap/_index.md`,
   `math/g1_tower/L328_rhin87_effective_measure/_index.md`, and
   `math/g1_tower/L600_post_tape_universality/_index.md`.
+- **Additional frozen and verdict-time citation cards read for CARRYSTRIP:**
+  `math/g1_tower/L379_break_rewrite_dissolved/_index.md` and
+  `math/g1_tower/L601_tape_infinitude_form/_index.md`; the L308, L328, L521,
+  L577, L578, and L600 statement pages listed above were re-read for this row.
+  The batch-internal `anchor_free_zone/_index.md` was read separately at the
+  pin.
 - **Frozen ledger context:** `math/lemmas.md` at the pin.
 - **Governing audit pages read:** `wiki/nodes/verify.md` (report contract and
   canonical checklist), `wiki/approach_vetting.md` (dedupe-before-testing),
@@ -55,6 +66,12 @@
   the exact cap counterexample, per-family mutation gates, a downward-search
   reproduction, the independent census, the saturation family, scope audit,
   boundary control, exact rerun commands, and captured outputs.
+- **Fourth independent harness:**
+  `.fractal/main.collatz.g1.verify_reach_wave/harness/CARRYSTRIP/`, containing
+  the maximal-run block-jump reproduction, exact proof-surface audit, full
+  checker/aggregator mutation battery, static arithmetic/scope inventory,
+  saturation family, exact rerun commands, named failing inputs, and captured
+  outputs.
 
 ## Independence
 
@@ -77,6 +94,10 @@ The four isolation facts were read from command output, not inferred.
    For FREEZONE a further fresh path-scoped `git archive` extracted exactly its
    three committed files into `tmp/execute/pin_freezone_124_2`; the citation
    cards were read only with path-specific `git show` at the pin and parent tip.
+   For CARRYSTRIP another fresh path-scoped archive extracted exactly five files
+   into `tmp/execute/pin_carrystrip_124_3`: its 227-line page, 40-line evidence
+   index, and the 417-, 244-, and 64-line Python files. Citation pages were read
+   only by path-specific `git show` at the pin and parent tip.
 4. **Radio isolation.** Before any feed read, auto-wired subscription rows 365
    and 366 were removed. At first PLAN and again at EXECUTE,
    `fractal radio subs --json` printed `[]`. The inbox metadata printed
@@ -100,6 +121,12 @@ counterexample), `727936C6` (ungated computed results), `86B52039` (missing
 census coverage), `5E3DFFFA` (the zero odd-clock consequence boundary), and
 `62607109` (the advertised anchor-count scope error).
 The driver-local usage-path finding was sent as `16736927`.
+The CARRYSTRIP findings were sent outbound as `145CE2D9` (undefined scalar in
+the universal proof), `720CA380` (absent proof artifact named by the checker),
+`500F259A` (the survivor-face wording and exact seed-49 witness), `F2DF44CD`
+(ungated computed results), `71E65A37` (nested-PASS aggregator bypass),
+`2F875496` (failed batch-internal edge), and `344B7AFE` (L600 dependency dual
+reading). The unwatched L328 lower-bracket clause was sent as `45D217EC`.
 The inbox remained `0 unread (0 total)` with no arrival UUIDs, and the
 subscription table remained `[]` throughout the row.
 
@@ -1078,11 +1105,388 @@ inequalities, table values, rational certificates, clearance cap, and finite
 census facts survived independent exact reproduction, but they do not repair
 the whole pinned lead.
 
+## CARRYSTRIP (a) Restatement
+
+The subject is the whole `clearance_carry_transport_obstruction` lead and its
+two-checker evidence package.  For the shortcut map (T), let a parity prefix
+of length (N) have letters (omega_k), odd count (O_N), conductor
+(G_N=3^{O_N}), inverse-cylinder carry
+
+\[
+C_0=0,\qquad C_{N+1}=3^{\omega_N}C_N+\omega_N2^N,
+\]
+
+canonical residue (R_N\in[0,2^N)), and endpoint
+(z_N=[C_N2^{-N}]_{G_N}).  For a local word (u) of length (h), with
+(o) ones and local carry (B_u), put
+(q=(R_{N+h}-R_N)/2^N\in[0,2^h)).  The first claimed exact transport is
+
+\[
+\tag{T}2^h z_{N+h}=3^o z_N+B_u+3^oG_Nq.
+\]
+
+At consecutive anchors, write (x_r+1=2^dm) and
+(x_{r'}+1=2^{d'}m'), with intervening even gap (g\ge1).  The first
+(d) demanded lift bits force (q=2^d\ell), (0\le\ell<2^g), and (T)
+is claimed to become
+
+\[
+\tag{A}2^{d'+g}m'=3^dm+(2^g-1)+3^dG_r\ell.
+\]
+
+Once the seed's finite inverse-cylinder tape is exhausted, (R_N) is the
+seed itself, hence (q=\ell=0).  The page identifies the resulting (A) with
+THEOREM U and expressly says that re-substitution is circular, not a new
+exclusion.
+
+For successive post-tape anchors define
+(K_i=3^{O_i}/(2^{d_i}m_i)).  The one-hop headroom law and its (p)-hop,
+elapsed-time-(h) consequence are
+
+\[
+\tag{H}
+\frac{K_{i+1}}{K_i}=
+\frac{2^{d_i+g_i}}
+ {1+(2^{g_i}-1)/(3^{d_i}m_i)},
+\qquad
+\tag{H*}2^{h-p}<K_j/K_i<2^h.
+\]
+
+The universal strip claim is: after tape exhaustion at most one anchor obeys
+
+\[
+3^{41O_i}<2^{55d_i}.
+\]
+
+Consequently, on every terminating-tape H1 word all but at most one late pd
+anchor obey the reverse weak inequality.  The page then says “On that
+survivor”
+
+\[
+\log_2 3-d_i/O_i\ge(14/55)\log_2 3
+>553/1375>1/360,
+\]
+
+and concludes that L328's (1/(360O_i^{143/10})) measure adds no
+constraint.  Its circularity paragraph locates the hidden lift in
+(3^dG_r\ell) and the (+1) sign-site in the (2^g-1) correction.
+
+The written four-step proof derives the carry recursion and composition,
+establishes the endpoint representative by induction, obtains (T), specializes
+to (A), obtains (H)/(H*), and then purports to close the strip theorem from
+(3^{41}<2^{65}) and
+
+\[
+41(h-p)<14d_j,
+\qquad
+14d_j<(1680/41)S\le41(h-p),
+\]
+
+with coefficient gap (41/14-120/41=1/574).  The scalar (S) in this
+closing chain is not defined on the page; the only earlier standalone (S)
+names the unrelated odd-step series occurring as (S_N).
+
+The Standing section additionally consumes the batch's free-zone lead to say
+that every strip anchor lies in
+(O_r<1.6763\log_2(M+1)), without an exception clause.  Its composed-frontier
+section names L601's TIF* target, invokes L600 for finite-window freedom before
+the seed-bit crossover, invokes the free zone afterward, records
+(P_N^{\mathrm{even}}-S_N=2^N3^{-O_N}-1), and concludes that a successful
+instrument must consume non-positional integrality of the 2-adic seed.  The
+Tschakaloff/theta page is named only as the candidate instrument family.
+
+The four fences are part of the subject: no stratum-killed headline; no novelty
+claim on (T), (A), (U), (H), or (H*); H1 only in L577(E)'s eventually-always
+TENDING form; and the strip proof explicitly recorded as a candidate proof,
+not a non-author-audited result.
+
+The evidence contract says the primary checker covers (T), (A), (H), (H*),
+the exact constants, and three named mutation controls; the independent
+checker uses direct (T)-iteration and a closed-sum carry with two controls.
+Every decision is represented as exact integer/Fraction arithmetic.  The
+aggregator is said to preserve both stdout logs and exit 0 only when both legs
+exit 0 and print top-level `status: PASS`.  The primary checker's printed scope
+separately says the universal theorem is carried by
+`COMPATIBILITY_TRANSPORT.md`.
+
+## CARRYSTRIP (b) Checklist
+
+Each checklist label below is quoted from the canonical checklist.
+
+1. **“almost all” quietly upgraded to “all” — no such upgrade found.** The
+   pairwise theorem says “at most one,” while the separate free-zone citation
+   supplies the later no-exception statement.  The formal batch edge fails,
+   but the exact free-zone fragment itself has the required all-anchor scope.
+2. **induction that presupposes termination — not applicable.** Endpoint
+   induction is over a fixed finite prefix and has base (N=0); tape
+   termination is used only later to set a known finite-seed lift to zero.
+3. **probabilistic or averaging heuristics presented as proofs — not
+   applicable.** Every mathematical comparison is exact; finite censuses are
+   labelled finite.
+4. **circular use of a statement equivalent to Collatz — the named circularity
+   is correctly fenced.** Setting (ell=0) reproduces THEOREM U but is never
+   sold as an exclusion.  The strip argument can be re-derived from elementary
+   orbit inequalities without assuming L527.
+5. **exceptional sets dropped from density arguments — not applicable.** No
+   measure/density exceptional set carries the strip proof.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers
+   — no instance found in the transport theorem.** (T) is proved for canonical
+   integer residues, and the zero-tape specialization explicitly requires a
+   finite positive seed.  The word/integer boundary is named rather than
+   crossed silently.
+7. **finite verification (~2^71) cited as more than base-case coverage —
+   finding on the filed universal-proof surface.** Both checkers correctly
+   disclaim that their finite sweeps prove the universal strip theorem, but the
+   primary output points to an absent `COMPATIBILITY_TRANSPORT.md`, and the only
+   in-page closing uses an undefined scalar.  The theorem is repairable by an
+   exact derivation; the filed evidence nevertheless does not carry it as
+   claimed.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit — not applicable.** Neither checker nor proof substitutes relaxed
+   dynamics.
+9. **Model-class transport instead of entailment — not applicable.** No
+   axiom-system extension is classified.  The page's circularity split checks
+   literal entailment back to THEOREM U.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — no independent finite-to-uniform leap after reconstruction.** The finite
+    sweeps alone are insufficient, but the exact (K)-ratio argument proves
+    the uniform strip statement once the missing definition and inequalities
+    are supplied.  Constants do not depend on the seed.
+11. **Consequence sentences are claim surfaces — findings.** The phrase “On
+    that survivor” immediately follows the singular exceptional-anchor clause,
+    but its display is equivalent to the *nonexceptional* reverse inequality.
+    The realized anchor ((n,r,O,d)=(49,6,2,3)) has
+    (3^{82}<2^{165}), so the display's equivalent
+    (3^{82}\ge2^{165}) fails on the exceptional face; the intended
+    nonexceptional reading is correct but must be said.  The broader composed
+    consequence also consumes L600 below the dependency threshold.  Finally,
+    the claimed top-level-status gate accepts a nested PASS decoy.
+12. **Sequence quantifiers carry inventory bounds in the claim text — no
+    inventory drift found in the mathematical theorem.** “After tape
+    exhaustion,” anchors, hop count (p), elapsed clock (h), and the
+    fixed-seed opening window are all named.  The proof's undefined (S) is a
+    notation/proof gap, not a silent change of inventory.
+13. **Reproducibility notes are claims — findings.** The unmodified command
+    exited 0 and reproduced every printed count.  However the scope-named
+    `COMPATIBILITY_TRANSPORT.md` is absent; four false computed results remain
+    green; and `main.py` accepts top-level FAIL when a nested object prints
+    `status: PASS` because it searches stdout text instead of parsing JSON.
+    Neither checker certifies the needed lower bracket
+    (2^{79}<3^{50}): the primary prints the logarithmic conclusion as a
+    string, while the independent checker simply substitutes (79/50).
+14. **Verdict words spelled in full — not applicable to the frozen lead.** It
+    contains no verifier verdict; this report uses the mandated full word.
+15. **Certified-bracket functions fail loudly — not applicable.** The exact
+    power comparisons have no iteration cap, and the bit-length fast path is
+    followed by exact powering in its boundary case.
+16. **A harness leg with no failing input is decoration — finding on aggregate
+    author results; passes on the independent harness.** The author's internal
+    dropped-term controls are real and go red when silenced, but its returned
+    counts/certificate/control result are not tied to status.  The independent
+    block oracle rejects a dropped (2^g-1) on 555,988 hops; its
+    `--accept-dropped-term` control exits 1.  The proof/scope and advertised-gate
+    controls also exit 1 on precisely their false requirements.
+
+Pointed-elsewhere checks (not substituted for checklist items): the
+dedupe-before-testing rule is not triggered because no significance claim is
+made from the deterministic orbit counts.  The evidence-tests-its-own-clauses
+rule fails: the universal proof artifact named by the checker does not exist,
+computed output clauses do not turn the run red, and the aggregator does not
+test the top-level status it advertises; the L328 lower bracket is also an
+unwatched clause.  Generalizing the output-gating catch
+across both checkers found the same hardcoded PASS/return-0 design in each;
+generalizing the status attack found the shared substring bypass.  The numeric
+scope sentence itself survives: AST inspection found no float literal/call,
+and every numeric true division is a Fraction ratio (the other `/` sites are
+Path joins).
+
+## CARRYSTRIP (c) Weakest steps
+
+1. **Transport and lift divisibility (survive re-derivation).** Carry
+   composition gives
+   (C_{N+h}=3^oC_N+2^NB_u).  Since
+   (G_NR_N+C_N=2^Nz_N), substituting
+   (R_{N+h}=R_N+2^Nq) gives (T).  At (N=0), (R=C=z=0).
+   In the induction step the even representative remains below (G_N), and
+   the odd representative is at most (3G_N-1<G_{N+1}), so the displayed
+   quotient is indeed the least residue.  At an anchor,
+   (z_r\equiv-1\pmod{2^d}).  Iterating the lifted residue to time (r)
+   gives (z_r+G_rq\equiv-1\pmod{2^d}); as (G_r) is odd,
+   (2^d\mid q).  Writing (q=2^d\ell), substituting
+   (B_{1^d0^g}=3^d-2^d), and dividing the exact equality by (2^d)
+   yields (A).  Post-tape (R_{r'}=R_r=n), so (q=\ell=0), exactly as
+   claimed.
+2. **Headroom and the strip theorem (mathematics survives; filed proof does
+   not).** From (A) at (ell=0), direct division gives (H).  Because
+   (g\ge1) and (2^g\mid3^dm-1),
+   (0<(2^g-1)/(3^dm)<1); multiplication over (p) hops gives (H*).
+   For two hypothetical strip anchors (i<j), define—this definition is
+   missing from the page—
+   (S:=O_j-O_i).  Post-tape (x_i+1<G_i), hence (K_i>1).
+   Combining (H*) with the strip inequality at (j) yields
+   (41(h-p)<14d_j).  On the other hand every step obeys
+   (T(x)+1\le3^{\omega}(x+1)), so
+   (x_j+1\le3^S(x_i+1)).  The strip inequality at (i),
+   (3^{41}<2^{65}), and (d_i\le S) give
+   (d_j<120S/41).  Since each of the (p) gaps is at least one,
+   (S\le h-p), whence
+   (14d_j<(1680/41)S<41(h-p)), contradiction.  This repairs the
+   theorem but not the pinned proof text or its absent referenced artifact.
+3. **Face comparison and composed claims.** On a *nonexceptional* anchor,
+   (3^{41O}\ge2^{55d}) is exactly equivalent to
+   (log_2 3-d/O\ge(14/55)log_2 3).  The exact bracket
+   (2^{79}<3^{50}) supplies the recorded (553/1375) lower bound, and
+   (553/1375>1/360\ge1/(360O^{143/10})) for (O\ge1), so the intended
+   L328 sentence is sound.  It reverses on the exceptional face.  Separately,
+   the free-zone coefficient and no-exception fragment reproduce exactly, but
+   the batch claim that carries them did not pass, and the page's stronger
+   composed-frontier conclusion depends on L600.
+
+## CARRYSTRIP (d) Strongest attack
+
+The decisive executable attack mutates complete frozen-source copies.  It
+changes, separately, the primary transport count, the independent prefix count,
+the printed value of (3^{41}), and the returned omit-(q) mutation count.
+All four false outputs make `main.py` exit 0 and print `RESULT PASS`: both
+checkers assign `status: PASS` literally and return 0 after their internal
+assertions.  The mutation mechanism is discriminating.  Breaking an actual
+transport equality or silencing the internal omit-(q) control makes the run
+red; top-level FAIL alone is red; and nonzero exit with PASS is red.
+
+The aggregator has a second independent defect.  It checks whether the literal
+substring `"status": "PASS"` occurs anywhere in stdout.  A checker mutated to
+emit top-level `status: FAIL` and a nested object with `status: PASS` is accepted,
+and the whole aggregate exits 0.  It therefore does not enforce the top-level
+status condition stated by both evidence pages.
+
+The written universal-proof surface also fails independently.  The strip
+closing uses a scalar (S) without definition or derivation; the earlier
+standalone (S) is an odd-step series, not (O_j-O_i).  The primary checker
+then prints that the universal result is carried by
+`COMPATIBILITY_TRANSPORT.md`, but no file of that name exists anywhere in the
+five-file frozen row.  Its finite scope line and the independent checker's
+“not a substitute” line leave no other filed proof artifact.  The reconstruction
+in part (c) shows this is a repairable proof gap, not evidence that the bare
+at-most-one theorem is false.
+
+The advertised exact L328 certificate is incomplete as code.  The primary
+checker asserts only (553/1375>1/360) and returns the stronger logarithmic
+comparison as a string.  The independent checker forms
+((14/55)(79/50)=553/1375) but never proves
+(79/50<\log_2 3).  The missing exact decision is
+(2^{79}<3^{50}), which the verifier's block oracle checks directly.  Thus the
+numeric statement is true, but neither author leg tests the clause that makes
+it true.
+
+The consequence-face attack fixes the direction error exactly.  The block-jump
+oracle finds the actual post-tape anchor
+((n,r,O,d)=(49,6,2,3)).  It is on the exceptional face because
+(3^{82}<2^{165}); the displayed lower bound on the phrase's natural singular
+referent is equivalent to the false reverse.  This witness diagnoses the
+anaphor/direction defect.  It is not claimed as a counterexample to the later
+H1-conditional sentence (the orbit of 49 is not an H1 counterexample); the
+intended statement on every nonexceptional anchor is correct.
+
+The attacks that did not land delimit the verdict.  The fresh author replay
+exited 0.  The primary output reported 283,200 transports, 70,441 anchor-demand
+pairs (135 positive wraps), 561,988 post-tape anchors, 555,988 consecutive
+hops, 4,279,904 composed headroom pairs, 73 strip anchors, and 9,018 synthetic
+hops, with every internal control firing.  The independent output reported
+266,240 prefix transports, 1,325,462 post-tape anchors, 1,315,462 hop/headroom
+checks, 113 strip anchors, and every control firing.
+
+The structurally disjoint reproduction does not import either checker, build
+inverse-cylinder/carry arrays, or iterate the one-step (T) primitive.  It
+jumps from maximal odd-run start to maximal odd-run start using exact integer
+block evaluation.  On seeds 1 through 6000 through clock 220 it reproduces the
+primary counts exactly: 561,988 post-tape anchors, 73 strip anchors, 555,988
+(H) checks, and 4,279,904 (H*) checks.  It also checks
+(2^N-1,2^N-3,2^N-5) for (N=96,128) through 512 clocks and finds no finite
+two-strip witness.  Exact certificates (3^{41}<2^{65}),
+(2^{79}<3^{50}), (41/14-120/41=1/574), and
+(553/1375>1/360) all pass.
+
+The preserved harness is
+`.fractal/main.collatz.g1.verify_reach_wave/harness/CARRYSTRIP/`.  Its README
+states the integer/Fraction discipline and disjointness, freshly extracts the
+pin, gives exact author and independent rerun commands, and names every failing
+input.  Captures are under `harness/CARRYSTRIP/out/`.  In particular:
+
+- `nice -n 15 "$PY" "$H/disjoint_block_oracle.py"` exits 0, while
+  `--accept-dropped-term` exits 1;
+- `"$PY" "$H/proof_surface_audit.py" "$S"` exits 0, while
+  `--require-complete-proof-surface` exits 1;
+- the full `mutation_gate_test.py` battery exits 0 with
+  `BANNED_MOVE_REPRODUCED=true`, while `--require-advertised-gating` exits 1;
+- `scope_audit.py` exits 0, while `--require-json-status-gate` exits 1.
+  Its separate `--require-l328-lower-bracket` control also exits 1.
+
+## CARRYSTRIP (e) Dependencies
+
+The verdict-time command was `git show main.collatz.g1:math/lemmas.md`; the
+filing parent tip was `c2693449b58b9efa2416ae4c698240e7d786e93f`.
+The final rows read L308/L328/L379/L521/L577/L578 as `proved|1` and
+L600/L601 as `proved|0`.
+The pin and live statement pages for L308, L328, L379, L521, L577, L578, L600,
+and L601 are byte-identical, and no named statement page carries stale text.
+
+- **L379 and L577(D) support the THEOREM U identification; L577(E) supports
+  the H1 wording.** Their live rows read `proved|1`, and their anchor/hop
+  conventions, positive (2^g-1) term, and eventually-always TENDING form
+  match the lead.  The cylinder transport itself was re-derived, as the page
+  says.
+- **L308(TL3)(a), L521's LOCK, and L578(a) are load-bearing for the
+  free-zone/clearance consequences.** Their live rows read `proved|1`; the
+  cited integer ceiling, (2^d\mid x+1), and (Q_r\le5d_r) have the stated
+  scopes.
+- **L328 supports the nonexceptional-face consequence.** Its live row reads
+  `proved|1` and gives the strict two-sided bound for every (q\ge1), so the
+  comparison at (q=O_i\ge1) is legitimate once the face is named correctly.
+- **The batch-internal `anchor_free_zone` edge fails formally.** CARRYSTRIP's
+  Standing paragraph explicitly consumes its (1.6763\log_2(M+1)) window
+  and no-exception conclusion, but FREEZONE was adjudicated
+  refuted-as-stated earlier in this report.  Under the batch rule a cited row
+  must itself pass.  The exact closed-form strip coefficient and brackets did
+  survive row 3's independent reproduction, so the subsumption sentence is a
+  mathematically surviving fragment; fragment survival does not turn the
+  failed same-batch edge into a passing one.
+- **L600 requires a dual reading.** Its live row reads `proved|0`.  On a
+  core-strip-only reading it is contextual taxonomy.  On the mandated
+  whole-page reading, the composed-frontier paragraph consumes THEOREM 1 and
+  its corollary to assert pre-crossover finite-window freedom and then infer
+  that every local positional currency misses TIF*.  Because consequence
+  sentences are claim surfaces, that is load-bearing and fails part (e).
+- **L601 is the identification target, not a premise.** Its live row reads
+  `proved|0`, but the page uses it only to name the residual TIF* object; no
+  transport or strip inference assumes the equivalence.  The Tschakaloff lead
+  is likewise a scoped candidate pointer, not an imported proof.
+
+Part (e) therefore fails on both the same-batch FREEZONE edge and the
+whole-page reading of L600.  The core transport/strip theorem alone has no
+below-threshold external premise.
+
+## CARRYSTRIP Verdict
+
+**refuted-as-stated.** False computed counts, certificate values, and a named
+control result can all remain green; the aggregator accepts top-level FAIL via
+a nested PASS substring; the checker names a nonexistent universal-proof
+artifact; the in-page universal closing has an undefined scalar; the survivor
+sentence points at the wrong inequality face as written; neither author leg
+checks the lower logarithm bracket it reports; and part (e) fails on
+the batch FREEZONE edge and the whole-page L600 consequence.  The exact
+transport (T), anchor form (A), zero-tape/THEOREM-U split, headroom laws, bare
+at-most-one strip theorem after the explicit (S=O_j-O_i) repair, free-zone
+coefficient fragment, and intended nonexceptional L328 comparison survived
+independent exact re-derivation.  Those surviving fragments do not repair the
+whole pinned page and evidence package.
+
 ## Batch ordering
 
 Binding order is L602CARD, L603CARD, FREEZONE, CARRYSTRIP, WELDLOT. L602CARD was
-adjudicated first, L603CARD second, and FREEZONE third; all three are
-refuted-as-stated. L603 treats L602 only as contextual identification, while
-any broader load-bearing reading would fail on the earlier verdict; FREEZONE
-has no batch-internal premise, so there is no citation cycle. CARRYSTRIP and
-WELDLOT remain deliberately untouched in this pass.
+adjudicated first, L603CARD second, FREEZONE third, and CARRYSTRIP fourth; all
+four are refuted-as-stated. L603 treats L602 only as contextual identification,
+while any broader load-bearing reading would fail on the earlier verdict.
+FREEZONE has no batch-internal premise. CARRYSTRIP explicitly consumes
+FREEZONE's strip-window/no-exception fragment; that fragment independently
+survived, but the cited row did not pass, so the batch edge fails and no cycle
+is created. WELDLOT remains deliberately untouched in this pass.

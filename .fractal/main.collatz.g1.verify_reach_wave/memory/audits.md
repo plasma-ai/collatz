@@ -295,3 +295,108 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 (run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
+
+***
+
+## Entry
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: Fri Jul 31 23:10:34 UTC 2026
+Label: 124.3
+Central product: `REPORT.md` CARRYSTRIP row (verdict refuted-as-stated on
+seven surfaces: ungated computed results, nested-PASS aggregator bypass,
+absent named proof artifact, undefined scalar in the universal closing,
+survivor-sentence face direction, unchecked L328 lower bracket, (e) failure
+on the batch FREEZONE edge and whole-page L600) + preserved harness
+`harness/CARRYSTRIP/` — the detached EXECUTE seat's cold work.
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+from artifacts and fresh re-runs in `tmp/audit/carrystrip_124_3/`, printed
+output read:
+
+- Contract check clause-by-clause: all six `## CARRYSTRIP …` anchors present
+  exactly once, in order, between the FREEZONE block and `## Batch ordering`;
+  (b) carries the 16 canonical/named items with labels matching
+  `wiki/nodes/verify.md` (HEAD bytes) one-for-one plus both pointed-elsewhere
+  disciplines; verdict word spelled in full; Header/Independence updated with
+  the fourth subject, fourth harness, the fresh path-scoped archive fact, and
+  all eight CARRYSTRIP UUIDs; `## Batch ordering` records the failed FREEZONE
+  edge and the no-cycle reading.
+- Source-level confirmation of every code fact the verdict rides, read at
+  AUDIT from a fresh `git archive` of the pin (primary SHA-256
+  `8400561f…bd370`): `main.py:54` gates on the substring
+  `'"status": "PASS"' not in proc.stdout` while its docstring promises a
+  top-level status; primary checker line 401 hardcodes `"status": "PASS"`,
+  line 404 names `COMPATIBILITY_TRANSPORT.md` (absent from the five-file
+  frozen row — extraction listing read), lines 362–366 assert only
+  `3^41<2^65`, `1680<1681`, `553/1375>1/360` with the logarithmic L328
+  comparison returned as a string (line 375); independent checker line 200
+  substitutes `Fraction(79,50)` with no `2^79<3^50` decision, line 230
+  hardcodes PASS.
+- Independent AUDIT-authored derivations (my own pen, not the harness's
+  code): the seed-49 trajectory recomputed from the shortcut map — at t=6,
+  x=7, O=2, v2(x+1)=3, and `3^82 < 2^165` (exceptional face), so the
+  survivor display's equivalent `3^{41O} ≥ 2^{55d}` is FALSE there; the
+  equivalence (log2 3 − d/O ≥ (14/55)log2 3 ⟺ 3^{41O} ≥ 2^{55d}) re-derived
+  algebraically; exact certificates `2^79<3^50`, `3^41<2^65`,
+  `41/14−120/41=1/574`, `553/1375>1/360` verified by integer/Fraction
+  arithmetic; and the report's (c) strip repair re-derived by hand
+  (K_i>1 + strip-at-i ⟹ m_i<2^{14d_i/41}; d_j<120S/41 via log2 3<65/41 and
+  d_i≤S=O_j−O_i; S≤h−p; 1680<1681 closes) — sound, and correctly framed as
+  repairing the theorem, not the pinned proof text.
+- Fresh re-runs, exit codes captured directly: author `evidence/main.py`
+  fresh from frozen bytes → exit 0, `RESULT PASS`, and every count in both
+  JSONs matches the report exactly (283200/70441/135/561988/555988/4279904/
+  73/9018 primary; 266240/1325462/1315462/113 independent).
+  `mutation_gate_test.py` → exit 0, `BANNED_MOVE_REPRODUCED=true`: four
+  false computed outputs GREEN (transport count, prefix count, certificate
+  value, control result), nested-PASS decoy GREEN; plain top-level FAIL,
+  nonzero-with-PASS, broken transport, silenced omit-q control all RED;
+  `--require-advertised-gating` exit 1. `proof_surface_audit.py` → exit 0
+  (`S_definitions: 0`, absent artifact true, seed-49 exceptional true);
+  `--require-complete-proof-surface` exit 1. `scope_audit.py` → exit 0 (no
+  float sites; hardcoded PASS ×4; substring gate); `--require-json-status-gate`
+  and `--require-l328-lower-bracket` both exit 1. `disjoint_block_oracle.py`
+  → exit 0 with 561988/73/555988/4279904 reproduced and `2^79<3^50` true;
+  `--accept-dropped-term` exit 1 rejecting on 555,988 hops. No leg is
+  decoration; every failing input named and exercised.
+- (e) re-read at AUDIT: parent tip `c2693449…` (same as the report's filing
+  read); L308/L328/L379/L521/L577/L578 `proved|1`, L600/L601 `proved|0`; all
+  EIGHT statement pages verified byte-identical pin-vs-live by blob hash
+  (including `L379_break_rewrite_dissolved` after resolving its slug). The
+  batch-FREEZONE-edge and whole-page-L600 adjudications match the contract
+  text and the rows-1-2 precedent; the fragment-survival note is correctly
+  fenced as not repairing the edge.
+- Radio trail verified from `fractal radio sent` metadata: 145CE2D9,
+  720CA380, 500F259A (p10 per RECORD), F2DF44CD, 71E65A37, 2F875496,
+  344B7AFE, 45D217EC — each present exactly once, all outbound; inbox
+  remains 0 total, subscriptions empty.
+- RECORD.md stamped `124.3`, preflight accepted, closed with
+  delivered-vs-open; remaining rows restated (WELDLOT; spares after, named
+  in order).
+- Nit observed, no correction required (not a label): the CARRYSTRIP
+  README hardcodes `PY=$NODE_DIR/tmp/venv/bin/python` without FREEZONE's
+  self-healing `python3 -m venv` fallback line; all harness scripts are
+  stdlib-only and every leg re-ran green under plain `python3` at AUDIT, so
+  the harness is runnable as preserved. Parity with the sibling README is
+  the steward's call, not this seat's pen.
+
+No REFUTED-label correction needed: no tracked text overstates what the
+artifacts support (the byte-identity sentence is correctly limited to
+statement pages this row — the 124.2 lesson holds). SURVIVED means "not
+refuted by this pass", never "verified" — grading is the commissioning
+parent's.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+hash — the corpus surface outside the node tree carries no diff and no
+untracked file, as required; the report/harness live under the node tree,
+outside this hash by design). Exact command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
