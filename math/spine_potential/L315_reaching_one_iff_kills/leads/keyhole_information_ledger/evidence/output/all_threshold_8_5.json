@@ -1,0 +1,242 @@
+{
+  "rows": [
+    {
+      "lift_count": 20,
+      "residue_mod_D": 0,
+      "states": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tape_windows": {
+        "00000": 8,
+        "01000": 4,
+        "10000": 8
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 1,
+      "states": [
+        8,
+        4,
+        2,
+        1,
+        7
+      ],
+      "tape_windows": {
+        "00011": 3,
+        "01011": 8,
+        "10011": 8,
+        "11011": 1
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 2,
+      "states": [
+        3,
+        8,
+        4,
+        2,
+        1
+      ],
+      "tape_windows": {
+        "01001": 8,
+        "10001": 6,
+        "11001": 6
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 3,
+      "states": [
+        11,
+        12,
+        6,
+        3,
+        8
+      ],
+      "tape_windows": {
+        "00110": 3,
+        "01010": 8,
+        "10010": 1,
+        "11010": 8
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 4,
+      "states": [
+        6,
+        3,
+        8,
+        4,
+        2
+      ],
+      "tape_windows": {
+        "00100": 8,
+        "01000": 4,
+        "11000": 8
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 5,
+      "states": [
+        1,
+        7,
+        10,
+        5,
+        9
+      ],
+      "tape_windows": {
+        "00111": 8,
+        "10111": 5,
+        "11011": 7
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 6,
+      "states": [
+        9,
+        11,
+        12,
+        6,
+        3
+      ],
+      "tape_windows": {
+        "00101": 8,
+        "01101": 2,
+        "10101": 8,
+        "11001": 2
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 7,
+      "states": [
+        4,
+        2,
+        1,
+        7,
+        10
+      ],
+      "tape_windows": {
+        "00110": 5,
+        "01110": 7,
+        "10110": 8
+      }
+    },
+    {
+      "lift_count": 20,
+      "residue_mod_D": 8,
+      "states": [
+        12,
+        6,
+        3,
+        8,
+        4
+      ],
+      "tape_windows": {
+        "01100": 8,
+        "10100": 8,
+        "11100": 4
+      }
+    },
+    {
+      "lift_count": 19,
+      "residue_mod_D": 9,
+      "states": [
+        7,
+        10,
+        5,
+        9,
+        11
+      ],
+      "tape_windows": {
+        "01111": 8,
+        "10111": 3,
+        "11111": 8
+      }
+    },
+    {
+      "lift_count": 19,
+      "residue_mod_D": 10,
+      "states": [
+        2,
+        1,
+        7,
+        10,
+        5
+      ],
+      "tape_windows": {
+        "00011": 5,
+        "01101": 6,
+        "11101": 8
+      }
+    },
+    {
+      "lift_count": 19,
+      "residue_mod_D": 11,
+      "states": [
+        10,
+        5,
+        9,
+        11,
+        12
+      ],
+      "tape_windows": {
+        "00001": 8,
+        "01110": 1,
+        "10001": 2,
+        "11110": 8
+      }
+    },
+    {
+      "lift_count": 19,
+      "residue_mod_D": 12,
+      "states": [
+        5,
+        9,
+        11,
+        12,
+        6
+      ],
+      "tape_windows": {
+        "00010": 8,
+        "10010": 7,
+        "11100": 4
+      }
+    }
+  ],
+  "summary": {
+    "A": 8,
+    "D": 13,
+    "K": 5,
+    "ambiguous_state_fibers": 13,
+    "first_collision": {
+      "X0": 0,
+      "X1": 104,
+      "residue_mod_D": 0,
+      "states": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tape0": "00000",
+      "tape1": "10000"
+    },
+    "max_tape_windows_in_one_state_fiber": 4,
+    "state_fibers": 13,
+    "window": [
+      3,
+      8
+    ]
+  }
+}

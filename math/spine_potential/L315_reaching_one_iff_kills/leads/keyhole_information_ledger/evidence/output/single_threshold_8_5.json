@@ -1,0 +1,44 @@
+{
+  "A": 8,
+  "D": 13,
+  "K": 5,
+  "class_count": 2,
+  "maximum_prefix_fiber": 236,
+  "minimum_prefix_fiber": 20,
+  "rows": [
+    {
+      "prefix_count": 236,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "signature": "00000"
+    },
+    {
+      "prefix_count": 20,
+      "residues": [
+        0
+      ],
+      "signature": "11111"
+    }
+  ],
+  "threshold": {
+    "denominator": 64,
+    "meaning": "denominator*y < numerator*D",
+    "numerator": 1
+  },
+  "window": [
+    3,
+    8
+  ]
+}
