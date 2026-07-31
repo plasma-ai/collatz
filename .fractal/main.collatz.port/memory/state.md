@@ -356,6 +356,18 @@ requirement on g2p)
   index; all gates green after (ledger --check, reflint, wiki
   update+lint on math/wiki/helm; tree clean).
 
+- **61.9 PREPARE brief miss (recorded at PLAN, first occurrence):** the
+  deltas brief did not mention the parent wave's L601 lean edits
+  (`G1Tower/L601_TapeInfinitudeForm/Statement.lean` +14,
+  `Fidelity.lean` +9) — a statement-fidelity clarification making the
+  `WordH1` pd-free VACUITY BOUNDARY explicit in-kernel (vacuous reading
+  deliberate on every Boolean stream; cannot change TIFStar's truth —
+  violations recover L527 via the realized-word transfer pins; a
+  continuum-sized pd-free stratum inside DIV*–H1 named). Read at PLAN
+  61.9; bears directly on the two L601 dual-reading (e)-classifications
+  REVIEW owes the operator. Single miss — watch; recurring misses go to
+  the parent radio as canon-revision evidence.
+
 ## Open duties
 
 - **61.9 REVIEW queue:** grade the scout's four 64.9 filings
