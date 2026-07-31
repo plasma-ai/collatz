@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T16:45:39Z
+updated: 2026-07-31T18:32:39Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -80,6 +80,15 @@ identity itself; the posed sub-problem is uniform control of its
 compatibility fiber on the doubled/multiples family, or the
 primitive-rung law with the witnesses as boundary stones.  Lead
 language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover/]]: The non-lift selection hatch answered on its cover component: a
+congruence covering functional -- license anchors by the residue
+of their service exponent against a certified divisor of the
+period -- covers every offset with CRT-exact window counts, O(1)
+queries, sigma carried, sound at deep witnesses because it never
+reads lift.  Exact full-period record at two rungs; demand layer
+posed special-family-only.  Posed sub-problem: the rung-uniform
+cover theorem.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/omega_pair_lemma/_index|omega_pair_lemma/]]: Open route on the pair structure of the deep census: any two
 census members of one coset satisfy a four-monomial bounded-wrap
