@@ -26,7 +26,7 @@ PARTS = (
     "verdict",
 )
 VERDICTS = ("refutation-failed", "refuted-as-stated")
-FILED_LOTS = 4
+FILED_LOTS = 6
 
 
 def main() -> None:
@@ -89,8 +89,8 @@ def main() -> None:
     assert actual <= indexed, ("unindexed harness files", sorted(actual - indexed))
 
     print("PASS report skeleton: 38 exact H2 headings")
-    print("PASS filed verdict tokens: lots 1-4 exactly one; lots 5-6 zero")
-    print("PASS checklist numbering: 1..16 for lots 1-4")
+    print("PASS filed verdict tokens: lots 1-6 exactly one")
+    print("PASS checklist numbering: 1..16 for lots 1-6")
     print("PASS every harness file is indexed and every indexed path exists")
 
 

@@ -190,3 +190,93 @@ updated: 2026-07-31T13:53:04Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 105.3 — report.md lots 5–6 (filed verdicts, docket complete) — SURVIVED
+
+- Model stamp: Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- Timestamp: 2026-07-31T15:52:08Z
+- Iteration label: 105.3
+- Central product: the verdict-bearing report at
+  `.fractal/main.collatz.g2p.verify_g2p_pool7/report.md` — lot 5
+  (`L582_record`) and lot 6 (`L643_L646`) filed `refuted-as-stated`,
+  completing all six docket lots — plus the new harness trees
+  `harness/lot5/` and `harness/lot6/`, the six-lot contract checker, the
+  completed Independence and Harness-index sections, and the parent
+  summary draft `tmp/verdict_summary_105.3.txt`.
+- Verdict: **SURVIVED** — not refuted by this pass, never "verified".
+- Reason, from fresh artifacts and re-runs (all printed output produced
+  this AUDIT, under `tmp/audit/`):
+  1. Contract check: the checker re-run fresh printed all four PASS
+     lines (38 exact H2 headings; exactly one full-spelled verdict token
+     per lot 1–6; checklists 1–16 per lot; every harness path indexed
+     and existing). The report diff touches only the header's
+     frozen-reads list, the lots 5–6 PENDING bodies, one
+     Independence sentence, and the Harness-index additions — lots 1–4
+     verdict bodies untouched. The 16 checklist items map onto
+     `wiki/nodes/verify.md`'s 8 canonical modes + 8 named patterns with
+     n/a filed as verdicts; the summary draft has six lines, lots 1–2
+     first, tokens matching the filed verdicts exactly.
+  2. Lot 6's decisive attack INDEPENDENTLY RE-DERIVED by this seat: a
+     fresh script written from the frozen L645 statement text alone
+     (`tmp/audit/audit_head137_t1.py`, no shared code with the harness)
+     reproduces the full head-137 l=2 trace — T1 HOLDS on all six
+     pre-event transitions, the first margin event fires at epoch 6 with
+     m = −1 and eta_6 = 561/512 (matching the author's own event of
+     record), and T1 FAILS on the 6→7 transition: formula 6535/6144 vs
+     actual eta_7 = −30655/2048 (companion's legal gap is 1, forced by
+     24625 ≡ 1 mod 9; the recurrence needs 2). The frozen statement
+     carries NO pre-event fence on T1 and its "head does not appear"
+     clause falls with it. The frozen gate's `walk()` (read from pinned
+     bytes) breaks at the first event — and the pinned gate re-run fresh
+     by this seat still exits 0, confirming the coverage-gap diagnosis:
+     the gate passes while T1 is false in the region it never visits.
+  3. Lot 5's record finding verified from pinned bytes directly: the
+     frozen `evidence/verify/` tree contains exactly four files (no
+     verdict-bearing report, no grading record), and the frozen card's
+     tier paragraph itself admits "The grading record is incomplete:
+     ... the second grader is unnamed, and no durable pass/void grading
+     record accompanies the move". The verdict honestly separates the
+     surviving theorem: this seat re-ran fresh the pinned author gate
+     (502/502 + primitive-root certificate at O = 3039, exit 0), the
+     keeper gate against the reconstructed `dc7eab8c` pin (9/9 over
+     2,036 words; regenerated table SHA-256 `aa36d1fd…` byte-identical
+     to the recorded hash), and both record pins resolve.
+  4. Load-bearing independent legs re-run fresh, exit 0 with the exact
+     claimed summaries: lot 6 `independent_wall_chain.py --t-max 14
+     --family-t-max 48` (finding line verbatim; 69,904 recurrence words,
+     501 forward prefixes with 55 genuine events, 12 family members);
+     lot 5 `independent_l582_record.py --max-length 9 --sample-length 12`
+     from a fresh pin extraction (1,013 exhaustive words, 34 length-12
+     samples, max E = 177,159). Both mutation teeth re-run fresh exit 1
+     at their named failure points (event epoch 6 ≠ 7; carry-mutation
+     parity mismatch at N = 1) — the legs are exit-determining. Pinned
+     L646 gate also re-run fresh: all legs passed (the surviving-fragment
+     fences are real).
+  5. (e) legs verified fresh: `git rev-parse main.collatz.g2p` still
+     `612956f914b9df5efccc34c33508f15a4df57634` — audit-time and
+     filing-time reads coincide; L260 proved tier 2, L582 tier 1, L247
+     and L643–L646 tier 0, exactly as filed; no row moved, dual readings
+     correctly confined to the strict-vs-charitable L247 readings, and
+     the lot-6 verdict does not depend on the contestable strict-L247
+     point (the batch fails through the exhibited T1 refutation under
+     both readings). Fence check: tracked diff and untracked additions
+     all under the node tree; no `math/`, `wiki/`, `helm/` writes;
+     subscriptions empty; inbox 0 total, seal intact; summary radio
+     correctly deferred to COMMIT (not yet sent — `fractal radio sent`
+     shows no 105.3 send).
+- Note for COMMIT: the send precondition is met — this verdict is
+  SURVIVED, so the six-line summary at `tmp/verdict_summary_105.3.txt`
+  goes to `--parent` at priority 6 this iteration, per the plan.
+- Fingerprint (audited-state token, recorded after all writes):
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-stream hash,
+  correct here: every product of this iteration lives under the node
+  tree, which the token excludes by design, so the corpus claim-bearing
+  surface is certified untouched. Exact command run from the worktree
+  root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

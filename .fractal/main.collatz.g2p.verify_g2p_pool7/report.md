@@ -14,6 +14,13 @@ Frozen bytes read by `git archive`:
 - `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md`
 - `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_proof.md`
 - `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/` (`_index.md`, `main.py`)
+- `math/g2_divergence/div/L582_finite_word_convergent_completion/`
+  (`_index.md`, `_proof.md`, and the complete `evidence/` tree, including
+  `evidence/verify/`)
+- `math/wall/wallb/d2_d3/L645_drift_threshold/`,
+  `L646_spine_window_family/`, `L644_drift_carry_identity_and_p1/`, and
+  `L643_margin_gate_theorem/` (each claim page, proof page, and complete
+  evidence tree; L644's `scan_ext_c.md` was also read)
 
 The plan named the last page as lot 1's sibling "section 5" bridge, but that
 page has no such numbered section. The frozen criterion's own Dependencies
@@ -638,55 +645,318 @@ five-leg gate, and every load-bearing dependency survived the attacks.
 
 ## Lot 5 (L582_record) — restatement
 
-PENDING — attacked in a later iteration.
+The mathematical row says that every finite shortcut-(T) parity word (u)
+having at least one (1) has carry (c_u) prime to (3), that (2) is a
+primitive root modulo (3^O), and that every sufficiently large solution of
+(2^E\equiv c_u\pmod {3^O}) produces the positive integer
+
+\[
+n_E=(2^E-c_u)/3^O.
+\]
+
+Its true orbit follows (u), lands at (2^{E-N}), reaches (1), and its
+eventually periodic tail cannot alter a (D3)/pd certificate displayed in the
+finite prefix.
+
+This lot does **not** regrade that theorem or move its tier.  It audits the
+record supporting the frozen card's tier-1 marking: the cited pool-2 report at
+pin `dc7eab8c759a9aad567565a1301e03056373abae`, the adopted
+`evidence/verify/` keeper and witness table, the in-repo rerun recipes, and the
+4.11 record audit.  The card itself says that the grading record is incomplete:
+the second grader is unnamed and no durable pass/void grading record
+accompanies the adoption.  The frozen adoption directory contains the index,
+two programs, and the witness table, but no verdict-bearing report or
+commissioning/grading record.
 
 ## Lot 5 (L582_record) — checklist
 
-PENDING — attacked in a later iteration.
+1. **Almost all upgraded to all:** the underlying proof is pointwise in an
+   arbitrary finite nonzero word; no density statement is upgraded.  The
+   record defect is documentary, not a hidden exceptional word.
+2. **Induction presupposes termination:** the only induction proves the exact
+   order of (2\bmod 3^O).  Convergence is witnessed by a power-of-two
+   endpoint, not assumed.
+3. **Probabilistic/averaging heuristic as proof:** not applicable; all
+   mathematical and record-replay decisions are exact.
+4. **Circular Collatz-equivalent input:** not found.  L260(T1) is only the
+   finite parity-cylinder bijection.
+5. **Exceptional sets dropped:** the all-zero word is expressly excluded by
+   (O\ge1); there is no density exception.
+6. **2-adic conjugacy misuse:** not found.  The chosen ordinary integer is
+   separately proved positive and its true (T)-orbit is replayed.
+7. **Finite verification overreach:** the 502- and 2,036-word gates are
+   correctly fenced; universality comes from the symbolic argument.  Their
+   finite scope is not the record failure.
+8. **Relaxed/averaged convergence substituted:** absent.  Every replay uses
+   the actual shortcut map and the exact terminal cycle.
+9. **Model-class transport instead of entailment:** not applicable.
+10. **Infinite-family uniformity from finite instances:** the order and carry
+    arguments are uniform in (N,O,u); the evidence pages do not promote
+    their caps into a proof.
+11. **Consequence sentences:** the realization, endpoint, convergence, and
+    tail-preservation consequences survived separate attacks.  The record
+    consequences did not: a checked verification roadmap and tier paragraph
+    coexist with an expressly incomplete grading trace and no named second
+    grader.
+12. **Sequence inventory bounds:** the mathematical inventory is every finite
+    (N)-letter word with (O\ge1), stated on the card.  The verifier tables
+    state their finite length caps.
+13. **Reproducibility notes:** the author gate printed 502/502; the adopted
+    keeper printed 9/9 over 2,036 words; regeneration was byte-identical at
+    SHA-256 `aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`;
+    and the old-pin record audit printed its three advertised findings.  The
+    current recipe repair works, but a runnable keeper is not a substitute for
+    the absent grading/commissioning record.
+14. **Verdict-word discipline:** conforming; the sole lot disposition is in
+    its verdict section.
+15. **Certified-bracket functions:** not applicable; no capped enclosure is
+    returned.
+16. **Decoration/no failing input:** the keeper's carry mutation and this
+    verifier's independently composed-carry mutation both exit 1.  The current
+    record leg also has a concrete failing surface: deleting the explicit
+    incompleteness fence, or supplying a purported grader without a durable
+    record, makes its checks fail.
+
+The ensemble-deduplication discipline is inapplicable.  Under the
+evidence-tests-its-own-clauses discipline, the author gate omits clause (iv),
+but the adopted keeper and this verifier's direct-cycle leg exercise it.  That
+repairs mathematical coverage, not the grading trace.
 
 ## Lot 5 (L582_record) — weakest steps
 
-PENDING — attacked in a later iteration.
+1. **Congruence class versus actual branch word.**  The congruence
+   (3^O n+c_u\equiv0\pmod {2^N}) is one residue class because (3^O)
+   is odd.  L260(T1) gives one residue class for the realizers of (u), and
+   every realizer satisfies the congruence; the two classes therefore agree.
+   The independent leg reconstructed the logarithm by ternary digit lifting
+   and then ran the true orbit for every word through length 9.
+2. **Infinite-tail preservation.**  At each prefix position the score at the
+   current position is nonnegative.  The independent leg iterated the
+   power-of-two tail until the state (2) repeated with period (2).  Every
+   later occurrence has the same valuation term and loses four more score
+   units per lap, so the observed negative tail maximum is a rigorous
+   truncation bound, not a numerical guess.
+3. **Record trace.**  The original pool-2 report at the cited pin contains a
+   full L582 restatement, all 16 checklist items, three re-derivations, a real
+   attack, dependency check, verdict, independence block, and harness index.
+   But adoption requires a named commissioner/second grader and durable
+   grading record beside the claim.  Neither appears in the current frozen
+   bundle; the card explicitly admits the same gap.  Mathematical survival
+   does not fill this missing record edge.
 
 ## Lot 5 (L582_record) — strongest attack
 
-PENDING — attacked in a later iteration.
+I first tried to falsify the theorem behind the record by a third algorithmic
+route.  `harness/lot5/independent_l582_record.py` enumerates words by
+ones-count compositions, solves the power-of-two congruence one ternary digit
+at a time, and directly follows the terminal orbit until cycle repetition.
+It checked 1,013 words exhaustively through length 9 and 34 length-12 samples;
+the largest exponent was 177,159 and the longest certified tail simulation
+177,148 steps.  No mathematical mismatch occurred.
+
+The record attack succeeded.  At the frozen pin, `evidence/verify/` contains
+only `_index.md`, `verify_l582.py`, `audit_record.py`, and
+`completion_table.jsonl`.  No adopted verdict-bearing report and no
+commissioning/grading record is present, and the card names no second grader;
+indeed it says the grading record is incomplete.  The 4.11 program is
+deliberately pinned to the earlier pre-repair record and correctly reproduces
+its historical three-finding set, so its green exit cannot certify the current
+record complete.  This is a present, load-bearing record omission, not a
+complaint about the row's mathematics or tier decision.
 
 ## Lot 5 (L582_record) — dependency check
 
-PENDING — attacked in a later iteration.
+At filing, `git show main.collatz.g2p:math/lemmas.md` at parent commit
+`612956f914b9df5efccc34c33508f15a4df57634` records L260 `proved`, tier
+2, with no stale mark.  L260(T1) is the only theorem premise of clauses
+(i)--(iv), and it passes (e).  The pool-2 and pool-4 labels are verification
+vehicles/artifacts, not mathematical claim dependencies.  Thus the theorem's
+dependency leg passes under both the frozen and live readings; the lot fails
+on the adoption record itself.
 
 ## Lot 5 (L582_record) — verdict
 
-PENDING — attacked in a later iteration.
+**refuted-as-stated** — the underlying all-word completion theorem survived,
+and its committed gates reproduce, but the subject of this lot is the record.
+That record still lacks both a named second grader and a durable
+verdict-bearing grading/commissioning record, exactly as the card admits.
 
 ## Lot 6 (L643_L646) — restatement
 
-PENDING — attacked in a later iteration.
+This is one candidate-rung chain, read in dependency order, under the plus-sign
+shortcut map (T) with (q=3).
+
+- **L645:** for a head and its (4^l)-bumped companion, the normalized drift
+  is asserted to obey T1's head-free recurrence at every epoch; T2 identifies
+  the companion margin, T3 gives the exact event intervals, T4 requires
+  \(|\eta|>1\), T5 bounds drift by a gap-word envelope, and T6 excludes
+  gap-zero words.  A sign corollary is explicitly conditional on all
+  (e_i\ge1).
+- **L646:** an event state (3\cdot2^t+m) forces a forward Syracuse spine;
+  reverse steering characterizes legal heads and even variants.  For
+  (m=-1), S1--S4 describe the zero-gap segment and gate, W gives the exact
+  compared-window inequality, F1 excludes level-1 in-window events, and F2
+  classifies the level-2 family
+  ((3^{t+3}+5)/16), (t\equiv0\pmod4).
+- **L644:** along an agreed itinerary, I expresses drift as the base carry
+  minus the scaled companion carry.  P1/C1 say a positive-margin event must
+  spend the companion's (2l)-bit lead.  K is honestly conditional on the
+  separately unproved H2 inequality.  L is an attributed division of the
+  door identity; V and B are valuation-run and pigeonhole identities.  The
+  rejected square-root composition is expressly fenced as dead.
+- **L643:** G1 is the event-side deviation identity; G2 identifies the
+  pre-gate word with the signed Syracuse orbit of the margin; G3 puts every
+  negative-margin event strictly after that orbit's 2-adic gate; G4 confines
+  it to a boundary layer, giving the advertised at-most-three-step
+  consequence for an in-window level-1 event.
 
 ## Lot 6 (L643_L646) — checklist
 
-PENDING — attacked in a later iteration.
+1. **Almost all upgraded to all:** no density-to-universal move occurs.  The
+   machine caps are labelled finite.  The failure instead concerns an
+   unrestricted epoch quantifier.
+2. **Induction presupposes termination:** no Collatz termination is assumed;
+   all inductions are finite carry, spine, or valuation inductions.
+3. **Probabilistic/averaging heuristic as proof:** absent.  L644's corridor
+   hunt is explicitly report-only and claims no floor.
+4. **Circular Collatz-equivalent input:** not found; these are local exact
+   itinerary statements inside L247's open fence.
+5. **Exceptional sets dropped:** no density exception is used.  Odd/even-head
+   variants and both margin signs are separately identified where needed.
+6. **2-adic conjugacy misuse:** absent; all exhibited states are ordinary
+   integers and are replayed under the actual steered map.
+7. **Finite verification overreach:** the pages properly fence their sweeps,
+   but L645's author leg does not test the universal T1 surface it advertises:
+   `walk` breaks at the first margin event.  This is missing coverage, not
+   merely a small cap.
+8. **Relaxed/averaged convergence substituted:** not applicable; no orbit
+   convergence conclusion is claimed.
+9. **Model-class transport instead of entailment:** not applicable.
+10. **Infinite-family uniformity from finite instances:** L646's family has a
+    symbolic residue/contraction argument, not just 100 samples.  L645 T1,
+    however, is asserted uniformly beyond the range in which its proof's
+    equal-drop hypothesis holds.
+11. **Consequence sentences:** the head-independence consequence of L645 T1
+    falls with the recurrence after an event.  T4's strict negative-drift
+    consequence also has a proof gap: T3 states (0<m\le-\eta), not a strict
+    inequality.  L644's H2-dependent consequences remain honestly fenced.
+12. **Sequence inventory bounds:** fails for L645.  The statement does not
+    restrict T1/T5 to the agreed prefix ending at the first event, while the
+    derivation and gate stop there.  L644, by contrast, expressly says
+    “along an agreed itinerary.”
+13. **Reproducibility notes:** all four pinned main gates reran and every
+    regenerated JSON matched the committed bytes.  Nevertheless L645's claim
+    that T1--T3 were asserted “at every epoch of every trace” is false as a
+    coverage description: the loop exits at the first mismatch and never
+    checks the transition out of that row.
+14. **Verdict-word discipline:** conforming; the sole lot disposition is in
+    its verdict section.
+15. **Certified-bracket functions:** not applicable; all decision arithmetic
+    is integer or `Fraction` arithmetic.
+16. **Decoration/no failing input:** the author assertions are red-capable on
+    their visited rows but have no visited post-event T1 row.  The independent
+    event-epoch mutation exits 1, and the exact head-137 post-event transition
+    is a genuine failing input to the printed T1 formula.
+
+The ensemble-deduplication discipline is inapplicable.  Under the
+evidence-tests-its-own-clauses discipline, L645 fails because the post-event
+part of T1 has no author evidence leg and is false.  The other author gates do
+exercise their advertised finite surfaces.
 
 ## Lot 6 (L643_L646) — weakest steps
 
-PENDING — attacked in a later iteration.
+1. **L645's recurrence and threshold.**  Writing
+   (y_i=2^{e_i}x_i+\delta_i), subtraction of the two backsteps yields the
+   printed recurrence only after replacing
+   (e_{i+1}) by (e_i+b_i-a_i).  That replacement is valid while the two
+   bit-length drops agree.  At the first margin event they do not agree, and
+   the proof gives no recurrence for the next row.  Separately, T3's
+   negative-drift interval gives only \(|m|\le|\eta|\); the proof of T4
+   silently changes this to a strict inequality.  The abstract data
+   (a_0=0,e_1=-2) give (eta_1=-1,m=1), showing that T1+T3 alone cannot
+   supply strictness (this is a proof-gap witness, not claimed as a realized
+   head).
+2. **L646's spine/window/family.**  Forward division of
+   (3\cdot2^t-1) gives
+   (z_k=3^{k+1}2^{t-k}-1) before the gate.  Direct valuations give
+   (V=v_2(3^{t+1}-1)=1) for even (t) and
+   (g_t=v_2(t+2)); cancellation of the deficit and bit-length ledgers gives
+   (j+S_j\le\beta_j+2l-2).  The forward-first harness reconstructed 12
+   family members through (t=48), including their even-head variants, and
+   confirmed level 2 is in-window and level 1 is not.  These local clauses
+   survived, but S3 cites the failed L645 row.
+3. **L644 and L643.**  Unrolling the two positive carries gives
+   (eta_j=\zeta_j-\zeta'_j2^{-e_j}) on an agreed prefix, and positive
+   term weights give P1/C1.  Event-side induction gives
+   (3^kx_j=2^{Q_k}x_{j-k}-C_k); before the first valuation gate the small
+   deviation determines the valuation, and after the gate
+   (Q_{k_*+1}\ge t), so (j-k_*-1\le d).  The independent forward-state
+   box checked these identities on 55 genuine first events.  Their local
+   algebra survived, but the cards consume failed batch rows and tier-0 L247.
 
 ## Lot 6 (L643_L646) — strongest attack
 
-PENDING — attacked in a later iteration.
+The decisive attack evaluates L645(T1) exactly one transition beyond an event,
+the region its proof and gate omit.  For head (h=137), level (l=2), the
+first event is epoch (6):
+
+\[
+(x_6,y_6)=(47,24625),\quad e_6=9,\quad
+\eta_6=561/512,\quad a_6=0.
+\]
+
+The next defined row is ((x_7,y_7)=(31,32833)), so (e_7=11) and direct
+normalization gives
+
+\[
+\eta_7=32833/2^{11}-31=-30655/2048.
+\]
+
+The T1 formula instead gives
+
+\[
+\frac{2\eta_6+1-2^{-11}}3=6535/6144,
+\]
+
+which is unequal even in sign.  Thus the printed all-epoch recurrence is
+false.  The exact cause is the unequal deep/shallow drop at epoch 6.
+
+`harness/lot6/independent_wall_chain.py` found this without porting an author
+search: it generated legal heads forward from event states.  In addition to
+the counterexample it checked 69,904 abstract exact recurrence words, 501
+legal forward prefixes containing 55 genuine first events, and 12 direct
+family members.  All four pinned main gates still printed their advertised
+finite summaries and regenerated byte-identical JSON; that agreement sharpens
+the diagnosis to a coverage/quantifier defect in L645 rather than random gate
+failure.
 
 ## Lot 6 (L643_L646) — dependency check
 
-PENDING — attacked in a later iteration.
+At filing, the live parent ledger at commit
+`612956f914b9df5efccc34c33508f15a4df57634` records L247 and
+L643--L646 all `proved`, tier 0, with no stale marks.  The intended batch order
+is L645, then L646, then L644, then L643; there is no citation cycle.
+
+Under the strict `depends_on` reading, every card consumes L247, so the
+external tier-0 row already fails (e).  Under the more charitable reading that
+L247 supplies only fully restated definitions, the batch still fails: L645
+does not pass this report; L646 cites L645, L644 cites L645/L646, and L643
+cites all three.  Batch-internal citations satisfy (e) only when the cited row
+itself passes.  The surviving agreed-prefix fragments cannot promote or revive
+their failed containing row inside this audit.  L644(K)'s H2 is honestly an
+explicit hypothesis rather than a secretly consumed theorem, but that
+conditional fence does not cure either dependency failure.
 
 ## Lot 6 (L643_L646) — verdict
 
-PENDING — attacked in a later iteration.
+**refuted-as-stated** — L645(T1) has an exact integer counterexample on the
+first post-event transition, its author gate omits precisely that region, and
+the downstream batch rows consequently fail the batch-internal dependency
+rule (with an independent external tier-0 L247 failure on the strict reading).
 
 ## Independence
 
-- **Seed integrity at PREPARE 105.2:** the placeholder grep over this node's
+- **Seed integrity at PREPARE 105.3:** the placeholder grep over this node's
   step files printed no matches; the commissioned seed has no unfilled slot.
 - **Committed-clean/no-merge at PREPARE:** `git status` printed a clean tree;
   there was no `MERGE_HEAD`; `git log --merges main.collatz.g2p..HEAD` printed
@@ -704,7 +974,8 @@ PENDING — attacked in a later iteration.
   message consumption and removed at PREPARE; `fractal radio subs --json` then
   printed `[]` and remained empty.
 - **Inbox UUID log:** PREPARE and EXECUTE metadata listings showed zero total
-  messages, so there are no UUIDs to record. No inbox body was opened.
+  messages; the verdict-filing listing again printed `[]`, so there are no
+  UUIDs to record. No inbox body was opened.
 
 ## Harness index
 
@@ -825,3 +1096,58 @@ All decision arithmetic is exact. The Python legs use stdlib integers and
   ```sh
   /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/rerun_pinned_author_gates.py
   ```
+
+- Lot 5's disjoint record/math audit is documented by
+  `harness/lot5/README.md`; source and printed output are
+  `harness/lot5/independent_l582_record.py` and
+  `harness/lot5/independent_run.log`:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool7
+  mkdir -p "$NODE/tmp/lot5_pin"
+  git archive 9b36b5b9bea603d9a4b19902368e6f029dd66905 | tar -xf - -C "$NODE/tmp/lot5_pin"
+  /usr/bin/python3 "$NODE/harness/lot5/independent_l582_record.py" --root "$NODE/tmp/lot5_pin" --max-length 9 --sample-length 12 > "$NODE/harness/lot5/independent_run.log" && cat "$NODE/harness/lot5/independent_run.log"
+  ```
+
+- Lot 5's expected-failure output is
+  `harness/lot5/mutation_carry.log`:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool7
+  /bin/sh -c '/usr/bin/python3 "$0/harness/lot5/independent_l582_record.py" --root "$0/tmp/lot5_pin" --max-length 2 --sample-length 3 --mutate-carry > "$0/harness/lot5/mutation_carry.log" 2>&1; test "$?" -eq 1' "$NODE"
+  ```
+
+- The frozen lot-5 target records are
+  `harness/lot5/author_gate.log`, `harness/lot5/keeper_gate.log`,
+  `harness/lot5/record_audit.log`, `harness/lot5/table_compare.log`, and
+  `harness/lot5/keeper_negative.log`.  Their fresh committed-byte extraction
+  and exact rerun commands are in `harness/lot5/README.md`; the keeper command
+  uses `--max-length 10`, and the record command pins
+  `97dee8c3ceefca73a2079e4a4250a6d240d02449`.
+
+- Lot 6's forward-first source and printed output are
+  `harness/lot6/independent_wall_chain.py` and
+  `harness/lot6/independent_run.log`, documented by
+  `harness/lot6/README.md`:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool7
+  /usr/bin/python3 "$NODE/harness/lot6/independent_wall_chain.py" --t-max 14 --family-t-max 48 > "$NODE/harness/lot6/independent_run.log" && cat "$NODE/harness/lot6/independent_run.log"
+  ```
+
+- Lot 6's expected-failure output is
+  `harness/lot6/mutation_event_epoch.log`:
+
+  ```sh
+  NODE=.fractal/main.collatz.g2p.verify_g2p_pool7
+  /bin/sh -c '/usr/bin/python3 "$0/harness/lot6/independent_wall_chain.py" --t-max 4 --family-t-max 4 --mutate-event-epoch > "$0/harness/lot6/mutation_event_epoch.log" 2>&1; test "$?" -eq 1' "$NODE"
+  ```
+
+- The pinned lot-6 target outputs are
+  `harness/lot6/author_L643_main.log`,
+  `harness/lot6/author_L644_main.log`,
+  `harness/lot6/author_L645_main.log`, and
+  `harness/lot6/author_L646_main.log`; all regenerated committed JSON
+  comparisons are recorded in `harness/lot6/json_regeneration_compare.log`.
+  `harness/lot6/README.md` gives the exact `git archive` extraction and four
+  bounded `evidence/main.py` reruns.

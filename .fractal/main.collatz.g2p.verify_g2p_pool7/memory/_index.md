@@ -16,7 +16,7 @@ fingerprint.
 
 [[isolation_log|isolation_log]]: ...
 
-[[state|state]]: Current verification state for the six-lot frozen G2P docket: filed
-verdicts, exact findings, and the next unopened lot.
+[[state|state]]: Current verification state for the completed six-lot frozen G2P docket:
+filed verdicts, exact findings, and preserved independent harnesses.
 
 ***

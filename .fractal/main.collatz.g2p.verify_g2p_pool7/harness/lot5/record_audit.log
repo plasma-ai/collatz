@@ -1,0 +1,13 @@
+[PASS] 14 card/evidence/report references resolve as committed objects at 97dee8c3ceefca73a2079e4a4250a6d240d02449
+[PASS] tier-1 frontmatter, standing paragraph, and roadmap agree
+[FINDING] missing_corpus_local_adoption_bundle: no committed evidence/verify tree, hence no adopted keeper leg, graded report, or commissioning record beside the claim
+[FINDING] unnamed_second_grader: the verifier label is named, but the card identifies the adopter only as “the commissioning node's review seat”
+[FINDING] unreproducible_literal_recipe: README's literal command requires uncommitted tmp paths and gives no extraction/venv bootstrap (.fractal/main.collatz.g2p.verify_g2p_pool2/tmp/frozen, .fractal/main.collatz.g2p.verify_g2p_pool2/tmp/venv/bin/python)
+[PASS] claimed structural disjointness matches source: author word-first/brute-dlog/descent versus pooled residue-first/BSGS/closed-tail
+[PASS] completion-table SHA-256 aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77
+[PASS] 2036/2036 certificates: statement carry, congruence, reverse branch inversion, direct T replay, endpoint, D3/pd, and table fields
+[PASS] expected record finding present: missing_corpus_local_adoption_bundle
+[PASS] expected record finding present: unnamed_second_grader
+[PASS] expected record finding present: unreproducible_literal_recipe
+EXPECTED_FINDINGS=3
+L582_RECORD_AUDIT_PASS
