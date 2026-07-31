@@ -5,6 +5,15 @@ The charge names a scout "fusion finding": a descent tail 0^L with
 monotone potential Gamma = 3 log2(x+1) - 2k.  The charge also says: challenge
 this reduction before leaning on it.  This script does the arithmetic.
 
+CHALLENGED FALSE PREMISE (kept as the subject, not endorsed): the
+five-per-letter tail rate behind 5L > 3 X_0 - 7D - 1 is FALSE -- refuted at
+x_e = 2, L = 1 (an even step sends x+1 to (x+2)/2, not (x+1)/2); the corrected
+exact law is LEMMA B-tail on rooted_growth_certificate,
+H <= max(0, 3 log2(x_e + 2^L) - 5L).  The address-cost obstruction computed
+below only LOWER-bounds the ceiling contribution, so it survives the
+correction and remains usable against this carrier; it never validates the
+premise.
+
 Setting (all objects read live from the tracked leads, not from memory):
 
 * rooted_growth_certificate: an anchor of depth delta with clearance Q has
@@ -15,7 +24,7 @@ Setting (all objects read live from the tracked leads, not from memory):
   and therefore absent from the pd list entirely.
 * post_tape_entry_theorem: W1's elementary financing geometry gives the
   unconditional ceiling  D3(x) <= 3 log2(x+1)  (Gamma decreasing: an odd step
-  moves Gamma by 3 log2 3 - 5 < 0, an even step by 1 - 3 log2 3 < 0).  This is
+  moves Gamma by 3 log2 3 - 5 < 0, an even step by 3 log2((x+2)/(2x+2)) - 2 < 0).  This is
   the only unconditional device available past the seed horizon.
 * THEOREM W's family: n = 2^{2q} - 1, bitlength 2q, y = x_{2q+3} = (9^q-1)/8,
   with v2(q - u*) = D forcing depth exactly D at relative clock 3 (Lemma S).

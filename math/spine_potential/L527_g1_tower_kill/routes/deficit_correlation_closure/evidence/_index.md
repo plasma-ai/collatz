@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-31T10:51:37Z
+updated: 2026-07-31T17:23:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence
@@ -34,6 +34,8 @@ updated: 2026-07-31T10:51:37Z
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/probe.cpp|probe.cpp]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/staircase_law.py|staircase_law.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/terminal_chain_scan.py|terminal_chain_scan.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/thmA_exact.py|thmA_exact.py]]: ...
 

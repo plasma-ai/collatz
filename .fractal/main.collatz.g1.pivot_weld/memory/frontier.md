@@ -12,6 +12,44 @@ updated: 2026-07-31T15:25:00Z
 
 # frontier
 
+## State of the charge (as filed through 72.7)
+
+- **THEOREM H filed (72.7, tier 0, candidate proof)** on
+  `leads/rooted_growth_certificate` ("The forced-tail certificate"
+  section): LEMMA Γ + LEMMA B-tail (BT) H ≤ max(0, 3log2(x_e+2^L)−5L)
+  (exact identity H = max(0, D3(x_e/2^L)−2L) + LEMMA B) + the
+  two-anchor certificate (HC2) (x_e+2^L)^3 ≤ 2^{R2+2+5L},
+  R2 = 5D+(m−2)(2D+2) ⇒ first two designed anchors pd, Q ≥ 3D−2,
+  compliant at V ≤ 3D−3; all-anchor exponent 7D+4+5L; start-clock form
+  HC2-h; L ≥ 0 lawful. Verified by FOUR independent implementations
+  (ATTACK, CONVERGE, RESOLVE, REVIEW). Evidence
+  `evidence/util/descent_tail.py`, green from home, 0.3 s.
+- **The plan's LEMMA B′ (naive x_e+1 form, "tail buys 5/letter") is
+  REFUTED** — theorem-grade, x_e=2, L=1 (D3(2)=1 vs predicted 0); the
+  route page's Reduction item 2 corrected in place; against the odd
+  part the tail buys exactly 2 bits/letter.
+- **THEOREM H's honest standing: no orbit is known on which it fires.**
+  Hypothesis set empty below 4×10^6 (exhaustive); of 9,462 post-tape
+  designed chains under 1.2×10^6, (HC2) fires on 14, guard holds on
+  20, never jointly; filed witnesses n24–n27 miss (HC2) by
+  164/176/169/280 bits ((HC2) wants the exit value spent; post-tape
+  placement + depth push it large). PROPOSITION C-tail: per-block
+  marginal (2D+2)−3log2 A_D ≈ 0.245D+5 > 0 — chain-lengthening WORKS
+  against (BT) (PROP C's 2.377 shortfall was vs LEMMA B only; do not
+  over-apply that dead-device fence). (FEAS) exact; min word
+  W = m(D+1)+L = V+6 at every D ≤ 10 — meets FC's necessary floor
+  exactly (an IDENTITY: D(V)=D at V=3D−3, both count three depth-D
+  anchors; no hidden law); slope 1.076 past D=10.
+- **Named next instance (fenced this cycle by C56ADA98): exhibit ONE
+  orbit on which THEOREM H fires** (all hypotheses jointly, h ≥ β).
+  This decides whether the certificate is an instrument or a vacuous
+  implication. A post-tape instance with H > 0 is also unexhibited.
+- **Parent directive C56ADA98 (p6, in force): wind-down** — no
+  extension priced this cycle, no new V push; 72.7 ran theorem-only
+  in-fence; the beam leg (D=12 push) was lawfully NOT run; DC-3
+  superseded. V27 chain already filed (72.6) satisfies the WELDLOT
+  before-the-pin ask.
+
 ## State of the charge (as filed through 72.6)
 
 - **Settled: V ≤ 27**, by ONE seed: n27 = 14083839511624275732040723641
