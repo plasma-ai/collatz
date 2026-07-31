@@ -1,0 +1,24 @@
+DISJOINT THEOREM1 h=1: 1 words
+DISJOINT THEOREM1 h=2: 2 words
+DISJOINT THEOREM1 h=3: 4 words
+DISJOINT THEOREM1 h=4: 8 words
+DISJOINT THEOREM1 h=5: 16 words
+DISJOINT THEOREM1 h=6: 32 words
+DISJOINT THEOREM1 h=7: 64 words
+DISJOINT THEOREM1 h=8: 128 words
+NEGATIVE CONTROL: q+1 rejected for word 10
+BOUNDARY N=32 seed=2^N-1: C0/base, 40 direct carries, residues, eta bits
+BOUNDARY N=32 seed=2^N-3: C0/base, 40 direct carries, residues, eta bits
+BOUNDARY N=32 seed=2^N-5: C0/base, 40 direct carries, residues, eta bits
+BOUNDARY N=64 seed=2^N-1: C0/base, 72 direct carries, residues, eta bits
+BOUNDARY N=64 seed=2^N-3: C0/base, 72 direct carries, residues, eta bits
+BOUNDARY N=64 seed=2^N-5: C0/base, 72 direct carries, residues, eta bits
+NEGATIVE CONTROL: dropping omega_N*2^N rejected at the endpoint base lift
+CLEARANCE depth=4 K=8: q=141 mod 2^K, q+s*2^K arbitrarily late, Q0>=8
+CLEARANCE depth=8 K=12: q=2061 mod 2^K, q+s*2^K arbitrarily late, Q0>=20
+CLEARANCE depth=16 K=20: q=1044493 mod 2^K, q+s*2^K arbitrarily late, Q0>=44
+CLEARANCE depth=24 K=28: q=113766413 mod 2^K, q+s*2^K arbitrarily late, Q0>=68
+NEGATIVE CONTROL: flipped top q bit rejected for every clearance prefix
+MUTATION CERTIFICATE: 36 class mismatches and 1,781,129/1,781,129 wrong bank predictions still return 0 and print ALL CHECKS PASS
+NEGATIVE CONTROL: an exit-determining gate rejects the same mutation
+L600 ATTACK COMPLETE: theorem_words=255, boundary_seeds=6, largest_clearance_bound=68, evidence_defect=reproduced

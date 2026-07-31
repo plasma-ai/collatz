@@ -130,3 +130,43 @@ Model stamp (this session's own identity): Claude Fable 5
   row — attribution unavailable, recorded by CONVERGE). Three prior
   independent implementations (attack staged checker, CONVERGE
   a1_independent, RESOLVE rs_verify streaming) agree with mine.
+
+## 72.6
+
+Model stamp (this session's own identity): Claude Fable 5
+(`claude-fable-5`), Claude Code, REVIEW seat.
+
+- Timestamp: 2026-07-31T14:59:44Z (`date -u`)
+- Iteration: 72.6
+- Central claim: the V ≤ 27 frontier — n27 = 14083839511624275732040723641
+  (94 bits, convergence clock 742) has ≥ 2 post-tape compliant pd anchors
+  at V = 27 (post-tape pair (94,10,28), (105,10,28); prefix
+  [(54,39,28),(94,10,28),(105,10,28)]; terminator (116,10,4)); this seed
+  ALONE settles every V ≤ 27 (k(V) = 4 for V ≤ 3, 2 for 4 ≤ V ≤ 27);
+  V = 28 first unsettled, blocked on this seed by the strict-equality
+  clearance Q = 28 at its first pd anchor (54,39,28) — no refutation.
+  Beside it: the D4 repaired beam statistic + exact V=28 boundary (A2),
+  the coded brick + shortest-return-to-h_d kill (A3), the mod-27
+  transport lemma (A4), COMPOSE C1 (conditional, hypothesis unmet), and
+  CONVERGE's new work (THEOREM A attenuation law, LEMMA B, PROP C,
+  LEMMA S1 shielding + exact supply counts + the 2^(V+6) search price).
+- Verdict: **SURVIVED** — not refuted by this pass. Fresh refutation
+  attempt `tmp/review/rv72_6_frontier.py`, my own SIXTH implementation
+  from the tracked lead's Setting only (direct windowed attained-max D3,
+  no backward recursion, no code shared with attack/converge/resolve),
+  judged on printed output produced now: V=27 prefix exactly
+  [(54,39,28),(94,10,28),(105,10,28)] with post-tape pair and terminator
+  (116,10,4); V=28 prefix empty with blocker (54,39,28); tape-95 mutation
+  leaves k=1; sweep k ≥ 2 exactly for V ≤ 27 within 1..30; T^94(n) and
+  the design word (1^10 0)^3 re-derived. RV-FRONTIER-72.6: PASS, exit 0,
+  0.02 s. Stamps: all three records carry 72.6; CONVERGE claude-opus-5
+  and RESOLVE claude-fable-5 match the deployed pins; ATTACK activity
+  row completed exit 0 ($14.87, 2933 s; no model column exists on the
+  row — attribution unestablished, recorded by CONVERGE). Five prior
+  independent implementations (beam recheck, direct, streaming, CONVERGE
+  fresh, RESOLVE fifth) agree with mine. THEOREM A's proof unrolled by
+  RESOLVE and machine-checked (0 mismatches over 12 fresh instances);
+  LEMMA S1's DP validated against 128 exact orbits 128/128. Two
+  mandatory wording fixes (WORDING_FIXES items 1–2) applied at filing
+  per the RESOLVE audit; both verified real against the counterexamples
+  given in the staged texts.

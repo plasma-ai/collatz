@@ -1,0 +1,19 @@
+THEOREM1 h=1: 1 odd-start words checked
+THEOREM1 h=2: 2 odd-start words checked
+THEOREM1 h=3: 4 odd-start words checked
+THEOREM1 h=4: 8 odd-start words checked
+THEOREM1 h=5: 16 odd-start words checked
+THEOREM1 h=6: 32 odd-start words checked
+THEOREM1 h=7: 64 odd-start words checked
+THEOREM1 h=8: 128 odd-start words checked
+BOUNDARY N=16 seed=2^N-1: 24 cylinder prefixes and eta bits checked
+BOUNDARY N=16 seed=2^N-3: 24 cylinder prefixes and eta bits checked
+BOUNDARY N=16 seed=2^N-5: 24 cylinder prefixes and eta bits checked
+BOUNDARY N=32 seed=2^N-1: 40 cylinder prefixes and eta bits checked
+BOUNDARY N=32 seed=2^N-3: 40 cylinder prefixes and eta bits checked
+BOUNDARY N=32 seed=2^N-5: 40 cylinder prefixes and eta bits checked
+BOUNDARY N=64 seed=2^N-1: 72 cylinder prefixes and eta bits checked
+BOUNDARY N=64 seed=2^N-3: 72 cylinder prefixes and eta bits checked
+BOUNDARY N=64 seed=2^N-5: 72 cylinder prefixes and eta bits checked
+NEGATIVE CONTROL: flipped first parity letter rejected
+L600 INDEPENDENT REPRODUCTION PASS: theorem1_words=255, boundary_seeds=9
