@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T10:45:06Z
-updated: 2026-07-31T10:51:37Z
+updated: 2026-07-31T15:10:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence
@@ -21,9 +21,17 @@ updated: 2026-07-31T10:51:37Z
 
 [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/guarded_three_lift.py|guarded_three_lift.py]]: ...
 
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/independent_source_audit.py|independent_source_audit.py]]: ...
+
 [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/independent_three_lift_audit.py|independent_three_lift_audit.py]]: ...
 
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/independent_transport_audit.py|independent_transport_audit.py]]: ...
+
 [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/residue_transport.py|residue_transport.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/evidence/saturated_mass_source.py|saturated_mass_source.py]]: ...
 
 ***
 

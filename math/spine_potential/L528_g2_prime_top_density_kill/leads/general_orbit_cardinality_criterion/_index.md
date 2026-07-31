@@ -612,6 +612,35 @@ luck: the first failure of the prime-`S` hypothesis is heuristically
 far beyond any computationally reachable period. (Heuristic, priced
 by the lemma; no claim that failures never occur.)
 
+**Re-pricing corrected (tier 0; conditioning).** The rate above
+mis-conditions by a factor `S`: P1 makes complete splitting a
+CONSEQUENCE of `p | 3^Δ − 2^S ∧ p ≡ 1 (mod S)`, so the splitting
+condition is not an independent `1/S` thinning of the breaking
+class — among the prime factors of `F` the expected number of
+breaking primes is `≈ ln ln F/(S−1)` per layer, not
+`/(S(S−1))`. The correction is decided empirically by
+stratifying the validation census: observed resonance counts track
+`ln ln F/φ(ℓ^e)` uniformly across `ℓ^e` strata, while the
+`1/(ℓ^e·φ(ℓ^e))` rate falls short by a factor growing like `ℓ^e`
+(up to ≈28× at `ℓ^e = 19`); a complete factorization sweep of all
+32 prime-`S` layers of periods 29–44 found zero breaking primes,
+consistent with BOTH rates at that depth (corrected expectation
+≈ 0.8), so the strata test, not the sweep, is the discriminator.
+Consequence, corrected: the cumulative expected number of
+prime-`S` breaking layers diverges (≈ 0.1 per period past ~28) and the first
+failure of the prime-`S` hypothesis is plausibly within periods
+~35–70 — the splitting door is a finite-range door, and the size
+door (T3, §5's count) is structurally unavoidable rather than a
+fallback for rare accidents. Further discrimination is a matter of
+compute: extending complete prime-`S` factorizations through periods
+~45–75 either exhibits the first breaking prime (which P1 then
+forces to split completely in `Q(ζ_S, 3^{1/S})` — a free
+consistency check, and the first live prime-`S` residual layer to
+route through the size door) or, at zero through ~75 (corrected
+expectation ≳ 3), evidences a non-random index model on this
+family. (Tier 0 throughout; the correction re-prices the heuristic
+only — Lemma P1 itself and the census stand as recorded.)
+
 ## 10. Census facts worth the page (tier 0)
 
 1. **The criterion's residual is always a near-critical layer, but not

@@ -163,6 +163,59 @@ distortion of a digit set, the same core mechanism as Maynard's
 restricted-digit primes — not the Erdos–Mauduit–Sarkozy
 residue-class theorem.
 
+**The literature home, read at theorem level (tier 0; survey
+reading — statements checked at source, none consumed).** None of
+the four named sources states a theorem whose hypotheses contain the
+fibre count; two failures recur — modulus-coprime-to-base, and
+unit-uniformity. Per source: EMS 1998 requires `gcd(a, g(g−1)) = 1`
+(dead at base-power moduli), a global restricted alphabet (one
+symbol left in base 2), and a digits→∞ error term. The
+restricted-digit AP paper (arXiv:1809.02430) proves an extremal
+AP-run length, not a count; its digit-deletion descent and its
+`λΔ = μb^{k+1}` resonance wall are the toy forms of this lead's
+kernel self-similarity and resonance condition. The Markov-chain
+paper (arXiv:2411.07418) carries `gcd(g, a) = 1` in every
+distribution theorem and its regularity hypothesis fails on the
+corner cover (mixed out-degrees), but two pieces transfer: its
+dimension dichotomy holds at arbitrary base including `2^j` — making
+the degeneracy caveat above a theorem rather than an observation —
+and its residue-by-follower-set transfer-matrix construction is the
+same instrument as Maynard's Lemma 10.2 in exactly the subshift
+generality the corner grammar needs (running it at the Bohr
+coordinate instead of a coprime residue is new mathematics, not a
+citation). Maynard 2016's ℓ¹/moment/level-set kit (Lemmas
+10.2–10.4) transfers with position-dependent matrices along the
+gap-2/3 pattern at the price of re-proving two block-matrix spectral
+bounds (absolute constants); it buys the full-modulus moment sums,
+which are unit-invariant — and unit-invariant pieces provably cannot
+finish: at the same `A_2`, the unit `u = +1` admits `2^Δ − 1` fibre
+members against the budget `C·2^{Δ−L}`, while `u = −1` admits
+exactly `0`. Any proof of the displayed bound must consume the
+3-power structure of `u = −q mod 2^{kS}` — the carry is where the
+`+1` enters this estimate.
+
+**The repulsion form (tier 0; the sharpest known restatement).**
+After the transferable moment kit, the sole remaining obstruction to
+the `k = 2` bound is bounded-height relations
+`3^{Δ+r}·(a − a') ≡ G·ν (mod 2^{2S−t})` over corner-word pairs
+`a, a' ∈ A_2` and small `ν` — near-periods of the u-twisted corner
+lattice. Their existence or absence at each of the fourteen decided
+hard rows is decidable by exact SVP/LLL on an explicit
+`(2L+1)`-dimensional lattice (the rows' exact data already sit on
+the sibling order-import lead): absence at the threshold the naive
+density permits pins the height threshold `t(π, r)` the general
+statement needs and gives the measured 43×–10⁸× margins structure; a
+short vector is an exact integer near-period to reconcile against
+the 0.5–0.7% naive-density match — either outcome sharpens this
+lead. Two softenings of the full exclusion may suffice for the
+displayed constant: a depth-graded near-resonance count (few
+solutions per depth `t`, geometric in `t`), or a quantifier per
+conductor sequence of the same shape as the order-import lead's
+reachable Corvaja–Zannier substatement. The transfer-matrix kit
+itself (position-dependent matrices for the corner grammar, absolute
+constants, uniform over `π`) is provable now and is independent of
+the exclusion.
+
 **Counting convention (binds any evidence filed on this lead).**
 V-counts are unfiltered: the fibre interval is all of `(0, q)`, with
 no coprimality or reachability filter on the residue
@@ -201,3 +254,57 @@ spacings (gaps 2 and 3), or work the Ostrowski/three-distance
 structure of `α = 2^S/q` against the forced positions — and
 calibrate against the decided hard classes, whose exact `|V_1|`,
 `|V_2|`, and orders are exact data.
+
+**The elementary dual bound (measured; the k = 1 half settled at
+constant factor).** In the m-dual, `A_k` is a disjoint union of
+`2^{kΔ−d_0}` integer intervals of length `2^{d_0}` (rotation-pinned;
+the count's rotation-dependence is O(1) and any evidence must keep the
+rotation pinned), and the dual Beatty points form an AP of spacing
+`2^{kS}/q > 1`, so
+
+    |V_k(q)| ≤ 2^{kΔ−d_0}·(⌊2^{d_0}·q/2^{kS}⌋ + 1) ≤ q·2^{−kL} + 2^{kΔ−d_0}
+
+— one line, unconditional, uniform over π, sign-blind (both twins).
+Loss factor against the naive density: exactly `1 + 2^{kS−d_0}/q`. At
+k = 1 this is CONSTANT-FACTOR whenever `q ≳ 2^{S−d_0}` (measured 1.42×
+at the tightest decided row); at k = 2 it is structurally dead — the
+loss is ≈ 2^{2S−d_0}/q ≈ 2^S (measured 15087× on a fully-enumerable
+toy row): almost no component interval is hit and the truth is carried
+by cancellation across mostly-empty intervals. The k = 2 ask is
+genuinely not a rounding problem.
+
+**The fair-share reduction and the probed obstruction (the k = 2
+state of the art on this lead).** The full-modulus ℓ1 mass is
+unit-free (`Σ_h |Â_k(uh)| = N·λ_π^k` identically, with `λ_π` the
+per-block transfer-matrix pressure); after the transferable
+moment/kernel kit, the open content of the displayed bound is exactly
+the factor-q fair share of the unit-orbit prefix
+`Σ_{0<|h|≤N/q} |Â_2(uh)|` — measured clearing all fifteen calibration
+rows (exact at the tightest: 13.6 against the criterion budget 64.01;
+model `2λ_π²4^L/q` within 7%; the two period-8 rows tight at 489/538
+and 70/77 are the sharpness calibrators). The unit-falsity witness
+above is its failure at extreme units. The repulsion form's naive-box
+short-vector ABSENCE instantiation is falsified with exact
+certificates, and the surviving obstruction is location/anchoring —
+the executed probe, its certificates, and the location-aware successor
+statement live on
+[[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|routes/fibre_lattice_repulsion_svp]],
+which now carries this lead's upper-bound campaign.
+
+**The Ostrowski mis-aim datum (fences the dual's literature home).**
+At every measured row the continued-fraction-convergent frequencies
+carry ≤ 1.6% of the honest Fourier error: the three-distance/Ostrowski
+shelf prices the Archimedean axis while the mass here is 2-adic — the
+joint object is the repulsion lattice already displayed above, not a
+new one. Beatty-dual literature rows, graded: Bourgain
+prescribed-binary-digits (per-position restrictions at small density;
+statement via Maynard's survey arXiv:1910.13402 Thm 2.2;
+primary UNVERIFIED-AT-SOURCE); Swaenepoel PLMS 2020 (explicit
+all-bases per-position; UNVERIFIED-AT-SOURCE); Chow–Varjú–Yu
+arXiv:2402.18395 (missing-digit Fourier ℓ1 dimension,
+averaged-over-conductor — not per-row); the Spiegelhofer and
+Drmota–Müllner–Spiegelhofer Beatty-digit line (single-functional
+equidistribution direction — no constant-factor uppers; CF-hypothesis
+uniformity failure at this family). Source-visible degeneracy note:
+Maynard's Lemma 10.1 hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
+at base-power moduli. The four graded verdicts above stand untouched.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T13:57:18Z
+updated: 2026-07-31T16:59:34Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -58,9 +58,11 @@ Collatz reduction.
 valid tight coordinate sequences is cut out of the raw product of residue
 rings by conditions each mentioning at most two rungs and each decidable in
 O(1) arithmetic, so a keyhole-side statement need not quantify over the
-image of the seed map. A single rung (A,0) already attains the ladder
-optimum, so the two-rung anchor construction is not minimal under the rung
-definition as filed. And the whole near-injectivity regime is exactly the
+image of the seed map. A single rung (A,0) attains the ladder optimum
+among raw-window rungs, but the rung definition of record carries K >= 1
+and excludes it -- the (A,0) family is the bookkeeping exhibit behind
+that ruling, never an admissible ladder. And the whole near-injectivity
+regime is exactly the
 regime Q = 1, where the window discards at most one bit -- the pinned
 transport spine has Q from 6 to 478, so no decoder of this kind exists
 there. Exhaustive stdlib certificates are executable beside the page.

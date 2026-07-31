@@ -120,11 +120,81 @@ def main() -> None:
         args.output_dir / "exact_dominance.log",
     )
 
+    source_report = args.output_dir / "saturated_mass_source.json"
+    run(
+        [
+            sys.executable,
+            str(HERE / "saturated_mass_source.py"),
+            "--V",
+            "5",
+            "--min-d",
+            "4",
+            "--max-d",
+            "20",
+            "--cumulative-extra",
+            "25",
+            "--output",
+            str(source_report),
+        ],
+        args.output_dir / "saturated_mass_source.log",
+    )
+
+    source_audit_report = args.output_dir / "independent_source_audit.json"
+    run(
+        [
+            sys.executable,
+            str(HERE / "independent_source_audit.py"),
+            "--source-report",
+            str(source_report),
+            "--output",
+            str(source_audit_report),
+        ],
+        args.output_dir / "independent_source_audit.log",
+    )
+
+    transport_report = args.output_dir / "residue_transport.json"
+    run(
+        [
+            sys.executable,
+            str(HERE / "residue_transport.py"),
+            "--c",
+            "3",
+            "--d",
+            "6",
+            "--D",
+            "4",
+            "--output",
+            str(transport_report),
+        ],
+        args.output_dir / "residue_transport.log",
+    )
+
+    transport_audit_report = (
+        args.output_dir / "independent_transport_audit.json"
+    )
+    run(
+        [
+            sys.executable,
+            str(HERE / "independent_transport_audit.py"),
+            "--transport-report",
+            str(transport_report),
+            "--output",
+            str(transport_audit_report),
+        ],
+        args.output_dir / "independent_transport_audit.log",
+    )
+
     operator = json.loads(operator_report.read_text())
     cap_sweep = json.loads(cap_report.read_text())
     lifts = json.loads(lift_report.read_text())
     dominance = json.loads(dominance_report.read_text())
+    source = json.loads(source_report.read_text())
+    source_audit = json.loads(source_audit_report.read_text())
+    transport = json.loads(transport_report.read_text())
+    transport_audit = json.loads(transport_audit_report.read_text())
     assert operator["status"] == lifts["status"] == dominance["status"] == "PASS"
+    assert source["status"] == source_audit["status"] == "PASS"
+    assert transport["status"] == transport_audit["status"] == "PASS"
     assert {row["parameters"]["V"] for row in operator["instances"]} == {
         5,
         8,
@@ -158,6 +228,36 @@ def main() -> None:
         < Fraction(cap_rows[index + 1]["pass_component_upper"])
         for index in range(len(cap_rows) - 1)
     )
+
+    rejected = [
+        row for row in source["strict_guard_scan"] if not row["strict_guard"]
+    ]
+    constructed = [
+        row for row in source["strict_guard_scan"] if row["strict_guard"]
+    ]
+    assert [row["d"] for row in rejected] == [4, 5]
+    assert [row["d"] for row in constructed] == list(range(6, 21))
+    assert all(
+        row["exact_max_row_sum"] == f"4/{3 ** (row['d'] - 2)}"
+        for row in source["shortest_return_matrix_bounds"]
+    )
+    assert all(
+        row["spectral_radius_upper_lt_one"]
+        for row in source["shortest_return_matrix_bounds"]
+    )
+    assert {row["d"] for row in source_audit["audited"]} == {6, 10, 15, 20}
+
+    assert transport["fixed_mersenne_exit_residue"] == 10
+    assert transport["theorem_W_depth"] == 4
+    assert transport["theorem_W_steering_word"] == "11110"
+    assert transport["shortest_post_steering_continuation"] == [0, 0, 1, 0]
+    assert transport["transport_residue_trace"] == [
+        10, 2, 17, 26, 26, 13, 20, 10, 2, 1
+    ]
+    assert transport["entry_residue"] == transport["terminal_entry_parity"] == 1
+    assert transport["mersenne_q_residue_mod_2H"] == 131602343
+    assert transport["verified_v2_q_minus_u_star"] == 4
+    assert transport_audit["direct_continuation_trace"] == [13, 20, 10, 2, 1]
 
     enclosure_rows = []
     for report in operator["instances"]:
@@ -202,6 +302,31 @@ def main() -> None:
         "V5_k3_cap_sweep": cap_rows,
         "independent_lift_audits": len(lifts["audits"]),
         "pathwise_exact_dominance_cases": len(dominance["cases"]),
+        "coded_source": {
+            "constructed_caps": [row["R"] for row in constructed],
+            "independent_audit_depths": sorted(
+                row["d"] for row in source_audit["audited"]
+            ),
+            "shortest_return_all_subcritical": True,
+            "scope": source["claim_scope"],
+        },
+        "compose_transport": {
+            "modulus": transport["modulus"],
+            "fixed_exit_residue": transport[
+                "fixed_mersenne_exit_residue"
+            ],
+            "theorem_W_depth": transport["theorem_W_depth"],
+            "steering_word": transport["theorem_W_steering_word"],
+            "shortest_post_steering_continuation": transport[
+                "shortest_post_steering_continuation"
+            ],
+            "entry_residue": transport["entry_residue"],
+            "entry_parity": transport["terminal_entry_parity"],
+            "q_residue_mod_2H": transport[
+                "mersenne_q_residue_mod_2H"
+            ],
+            "scope": transport["scope"],
+        },
         "status": "PASS",
     }
     summary_path = args.output_dir / "summary.json"

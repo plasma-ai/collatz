@@ -1,0 +1,11 @@
+command: /Library/Developer/CommandLineTools/usr/bin/python3 -u .fractal/main.collatz.g2p.verify_g2p_pool7/tmp/artifact/math/g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/evidence/main.py
+sha256: 07774e796007cc5e22547bc3a404221cd67f01c92d7ad0fbb1225e6c3ee81eeb
+python: Python 3.9.6
+started_utc: 2026-07-31T13:51:01Z
+PASS leg 1 (display repair): 2^(Delta*S) > M_pi^L at all 689 primitive supercritical patterns of periods 2..12 with M_pi > 1 -- the power-form right side exceeds M_pi > phi(M_pi) >= ord everywhere
+PASS leg 2 (calibration table): 14 rows -- factorizations (multiply-back + Miller-Rabin), orders (power check + prime-divisor minimality), indices, coarse minima + flags, all-r phase flags all certified
+PASS leg 3 (closed form): min_k 2^(k*Delta)*ceil(M/2^(k*S)) = 2^Delta*ceil(M/2^S) on every row
+PASS leg 4 (46075 datum): coarse 2048 > ord 720 > |V_1| = 719, |V_2| = 10; direct enumeration == m-dual at k = 1 and k = 2
+periodic-conductor order import evidence: ALL LEGS GREEN
+runtime_seconds: 0
+exit_code: 0

@@ -15,12 +15,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-07-31T06:10:00Z
+updated: 2026-07-31T15:26:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/separator_program
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/separator_program/evidence/_index|evidence/]]: Exact-integer probe of the window-local normal form: NF1/NF2 and
+the L577(E) consistency checks over certified shortcut orbits
+(disjoint seed ranges), zero exceptions; stdlib only, exit 0 = green.
 
 ***
 
@@ -93,14 +97,15 @@ exit event has the one-counter irrational-slope predicate
   class — the comparisons in ω-Parikh territory, the acceptance in
   WMSO+U/max-automata, the ONE acceptance family that natively speaks
   the TENDING quantifier (the liminf acceptance IS the tending form) —
-  while their free combination is undecidable-classed (MSO+U). The
-  crisp spawn-sized foreign question: does WMSO+U decidability
-  survive adding the single Presburger comparison
-  `3ℓ_{k+j} ≤ 3ℓ_k + 2j`? Test: write the pd predicate as a
-  max-automaton condition on the anchor stream (L577's coordinates);
-  if it lands, `W_{H1}` is WMSO+U-definable over the run-length
-  stream with decidable emptiness-type questions; a proof that it
-  cannot land is the sharpest wall statement this lemma can hold.
+  while their free combination is undecidable-classed (MSO+U).
+  Naming, corrected against print: the family that natively speaks
+  TENDING is the ωS/S-formulas class (Bojańczyk–Colcombet — the
+  S-condition demands counter values before resets tend to infinity,
+  with BS-satisfiability over (ω,<) decidable); WMSO+U =
+  deterministic max-automata sits inside BC(Σ⁰₂) and cannot express
+  TENDING at all (Bojańczyk's Lemma 5.3 with the Π⁰₃ address below).
+  The spawn-sized foreign question, in its repaired form, is the
+  join-decidability question of the normal-form section below.
   The one structural positive stands: covering monotonicity (a
   Q-witness for an anchor witnesses every intermediate anchor, so
   witness obligations are interval-structured).
@@ -154,6 +159,70 @@ the ambient ω-Parikh theory is printed (FSTTCS 2022; its
 blind-counter variant is the class-(α) vocabulary above); and the
 WSTS corollary — if the two sides land in one WSTS class,
 separability comes free of disjointness — names the placement grail.
+
+## The window-local normal form and the acceptance stratum
+
+Sharpenings of Lemma B — candidate proofs on their own chain, tier 0;
+probe record under
+[[spine_potential/L527_g1_tower_kill/routes/separator_program/evidence/_index|evidence/]].
+
+- **Window-local normal form (NF1/NF2).** An infinite anchor set P is
+  exactly the pd set iff per consecutive window `(p_k, p_{k+1})`: the
+  score is weakly decreasing along P, and every interior anchor's
+  score lies strictly below the RIGHT endpoint's — the non-pd witness
+  can always be taken to be the next pd anchor. The clearance at pd
+  anchors collapses to the consecutive-pair functional
+  `u_k = 3d_{p_{k+1}} − 2(ρ_{p_{k+1}} − e(p_k))`, and H1 ⟺ u_k → ∞
+  (L577(E) with the canonical witness). All comparisons live in
+  disjoint consecutive windows: the pd layer is ONE Z-counter,
+  window-reset, sign-tested, nesting depth 1. Exact-integer record:
+  zero exceptions over 2,958,170 + 1,449,720 windows on disjoint seed
+  ranges (evidence/window_normal_form_probe.py).
+- **`W_{H1}` is Π⁰₃-complete (candidate).** Hardness via a
+  ±1-depth-walk gadget through the normal form (all 9,330 bounded
+  gadget tuples machine-verified); consequence: no logic compiling to
+  BC(Σ⁰₂) — WMSO+U included, however atom-extended within the
+  deterministic compilation — defines `W_{H1}`; the acceptance stratum
+  is FORCED to the nondeterministic ωS level, and ωS reaches Π⁰₃
+  exactly: the sandwich is topologically tight at the acceptance half.
+- **The S/B dictionary.** H1-tending = the printed S-condition; the H2
+  shape = nondeterministic B-selection (Bojańczyk's own separating
+  language verbatim); the complement of ωS is ωB exactly as the horns
+  are negation-dual in the shell.
+- **The join-decidability question (spawn-sized, the repaired pose).**
+  Is emptiness decidable for nondeterministic ω-automata with (a) a
+  Büchi layer (pd-anchor recurrence, L577(F) — unconditional, no
+  H1/H2 discrimination), (b) one window-reset sign-tested Z-counter,
+  and (c) an S (tending) acceptance on the window functional `u_k`?
+  Unclaimed between four decidable printed neighbors (ω-pushdown
+  emptiness; ωBS emptiness; Büchi-plus-stack-unboundedness pushdown
+  games, EXPTIME-complete; reset-Parikh-Büchi emptiness, coNP) and
+  reached by no printed wall: the Bès dichotomy kills only free
+  SET-variable cardinality atoms (the anchored positional comparison
+  threads it), Klaedtke–Rueß needs quantified-set cardinalities,
+  MSO+U's undecidability spends infinite-set quantification, and
+  ω-Parikh safety/co-Büchi constraints are global, not windowed.
+  Either outcome files: decidable makes the inclusion `W_{H1} ⊆ S`
+  mechanical for every ω-regular/reset-PBA candidate separator;
+  undecidable is the sharpest wall this lemma can hold. First
+  increment: pin the window language's one-counter class; ω-iterate
+  with Büchi only; then the u_k-as-opening-counter-value reduction
+  against the pushdown-game unboundedness analysis (the liminf
+  variant on excursion runs).
+- **Usable-now envelope.** `W⁺ := [pd-certified ∧ next-pd-depth → ∞]
+  ⊇ W_{H1}` has a bare printed S-condition acceptance (the Z-form u_k
+  relaxed to its ℕ-majorant `3d_{p_{k+1}}`) — (S1)-necessity tests run
+  against W⁺ once the pd layer is handled; the Z-form-vs-ℕ-counter
+  gap is the one named obligation between the compilation and print.
+- **Posing fence.** Any variant freeing the anchored comparison onto
+  set variables (`|X|` vs `|Y|` style) is print-dead (the Bès
+  dichotomy: every cardinality relation not definable in (N,<) makes
+  WMSO(N,<,R) undecidable); poses stay anchored, one base at a time.
+
+Everything in this section is capped (the chart's design law): the
+counter/automatic stratum never carries the kill alone; the
+composition partner is the ν(w)-integrality layer at (S2), where the
++1 enters as the Mersenne carry of the hop identity.
 
 ## Fences
 

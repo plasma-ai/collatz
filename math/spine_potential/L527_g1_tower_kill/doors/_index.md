@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T09:12:03Z
+updated: 2026-07-31T17:21:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -42,6 +42,32 @@ as the one irreducible target (laws of record on the
 lift_bit_law_of_record lead), and lane pricing against spawning
 one-family linear-forms kills. A fragment ledger, price displays, and obstruction records
 carry the rest.
+
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index|digit_forcing/]]: Open door (sponsor-armed program): the 2-adic digit-forcing branch —
+the ledger-level successor the reanchor pinch isolates. Fixed bar,
+stated before pricing: prove that H1's cofinal alignment windows force
+unbounded nu(w) digit support on a stated sub-class, or establish the
+exact obstruction. Full-strength reading pinned: the stated sub-class
+must meet the SUB-critical region (limsup -delta < infinity), because
+the super-critical sub-class is banked ground — the bridge lead's
+THEOREM R2 already forces linear-rate digit support there, and its
+partition ruling proves every archimedean instrument is empty on the
+sub-critical rest. Ground held (the bridge lead, candidate rungs, own
+chain): the two-coordinate dictionary with alignment index exactly 2^D;
+the amortization obstruction (insufficient input, not a wall — the
+amortizing witness provably cannot be H1); the archimedean lane closed
+whole (N1'), four instrument names one deficit functional; the run
+coordinate's explicit toll congruence with no residual seed supply
+(N2). Standing obstruction: nested-cylinder amortization — packet
+nonvanishing does not follow from alignment recurrence, and the third
+input must be non-archimedean. The two live shapes: a 2-adic
+finiteness principle (Strassmann/Mahler) on the explicit lacunary
+series for nu(w*), and toll-arithmetic nonvanishing (forced-class
+recurrence against the affine toll recursion). The concentrated first
+instance: beta(N) -> infinity on THEOREM T's tower word w* —
+sub-critical with slope 1/4 against critical 0.585, measured
+beta(N)/N -> 1 cofinally, deficit margin +(4/3)L_i, so nothing
+archimedean reaches it.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

@@ -119,7 +119,13 @@ smooth side.  The transfer stays priced: a budget of this size costs
 log2 B = t - rho_k bits in the consumer's union bound, polylog(D_k) at
 every certified rung, while 2^{eps A} budgets void the transfer.
 Either prove the subclass inventory, or kill it and shrink the spec's
-domain honestly.
+domain honestly.  Read beside
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
+item 5, the lift-side no-go on this ladder (unbudgeted false, budgeted
+collar-confined — the budget-reach pincer): complementary shapes, never
+duplicates, and
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/_index|endpoint_height_reach]]
+prices the remaining non-lift hatch in the height coordinate.
 
 **Standing obligation (cover-pricing).**  Any certificate built from
 the rescue spec is a cover-and-exclude instrument: before construction,

@@ -13,12 +13,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:39:47Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-07-31T15:26:17Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence
 
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/h1_derivation|h1_derivation]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/strip_complexity_quadratic.py|strip_complexity_quadratic.py]]: THEOREM Q's finite shadow on an independent third build of the
 witness (cross-validated against strip_gap_probe.py at stage 36 and
@@ -39,6 +41,8 @@ route inference S_N <= N/3 — 13 checks, 0 failures.
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/strip_gap_results.json|strip_gap_results.json]]: strip_gap_probe.py's stored results JSON, regenerated
 byte-identically by `python3 strip_gap_probe.py strip_gap_results.json`;
 a committed output, carrying zero evidentiary weight.
+
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/wf_skeleton_probe.py|wf_skeleton_probe.py]]: ...
 
 ***
 
