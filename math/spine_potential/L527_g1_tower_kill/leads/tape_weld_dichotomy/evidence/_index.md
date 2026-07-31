@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-31T06:06:58Z
+updated: 2026-07-31T15:08:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence
@@ -59,7 +59,9 @@ the prescribed bit on every one of 256 words, the corrected
 finite-prefix identity holds on an exact-rational grid, and an
 explicit parity word refutes the discarded sequence dichotomy.
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate refuted-as-stated record for WELD's frozen package.
+[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/verify/_index|verify/]]: Preserved disjoint verifier legs and candidate records for two pinned
+surfaces: refuted-as-stated on the original frozen package, and
+refutation-failed on the repaired package at pin 078a0492 (Wave 5).
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/weld_dichotomy.py|weld_dichotomy.py]]: Clauses (a)-(d) and (g): the seed-1 universal kill at all eight
 rungs, unit lifts with identical prefixes, the coset index and

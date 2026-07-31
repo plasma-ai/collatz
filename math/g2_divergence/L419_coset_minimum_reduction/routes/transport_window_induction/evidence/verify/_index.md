@@ -19,6 +19,8 @@ mutation inputs for the preserved disjoint verification legs.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/verify/lot_b_disjoint.py|lot_b_disjoint.py]]: Preserved DRIFT2 denominator-clearing verifier.
 
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/verify/wave5_lot_c_disjoint.py|wave5_lot_c_disjoint.py]]: Preserved Wave 5 FIFTH verifier at frozen pin `078a0492`; candidate verdict **refutation-failed**.
+
 ***
 
 This is a preserved candidate verifier record.  The verdict text and scopes
