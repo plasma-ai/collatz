@@ -1233,3 +1233,134 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.14 (REVIEW audit, 2026-07-30)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+Timestamp: 2026-07-30T23:39:20Z. Iteration label: 5.14.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.14`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.14`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.14`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects; no record failures.
+
+**Central claim audited:** the pass's lead finding as staged for filing
+(`tmp/resolve/staged/.../all_low_endpoint_transport/`) — the chain Theorem 1
+(all-low endpoint: `0 ≤ a_N < A_N` at every prefix, so the cylinder endpoint
+is always the conductor-canonical low representative) → Lemma 2 (the exact
+anchor↔tape dictionary: `2^{d_0}r̄_N − 1 = R_{n_N+d_N}` and
+`x_{n_N+d_N} + 1 = 3^{d_N}a^a_N`) → Theorem 3 (`a^a_N ≤ P^a_N`: the
+transfer's high-lift branch confined to the single boundary value) →
+Theorem 4 (the boundary law: `a^a_N = P^a_N` forces
+`2·3^{d_{N−1}−1} | g_{N−1}`, hence `g_{N−1}` EVEN, via L582(ii)) →
+Corollary 5 (on every word inside `band_to_digit_transfer`'s own `g`-odd
+scope fence, the high-lift branch of its dichotomy (C) is EMPTY), plus
+Theorem D (`bit_N(ν(w)) = (a_N + ω_N) mod 2`, the moving-modulus extension
+of that page's fixed-modulus long division). Chosen because it is what the
+prio-7 radios already told g2p and the root, and what downstream re-scoping
+of the transfer lead would lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the whole chain re-derived by my own
+algebra — Theorem 1's induction in both branches (`e_N ∈ {a_N, a_N+A_N}`,
+parity selection by odd `A_N`, `(3(2A_N−1)+1)/2 = 3A_N−1 < A_{N+1}`); the
+deficit dynamics (high lift `δ ↦ (3δ−1)/2`, low lift
+`δ ↦ (3A+3δ−1)/2 ≥ 3`, so `δ = 1` propagates backwards through a one-run);
+the one-run cylinder law `C_{s+d} = 3^dC_s + 2^s(3^d−2^d)` re-summed and
+`2^{−d}(3^d−2^d) ≡ −1 (mod 3^d)` checked; Theorem 3's integrality pinch
+(`a^a_N < P^a_N + 3^{−d_N}` ⟹ `≤ P^a_N`); Theorem 4's backward zero-run
+transport (`a ↦ a·2^{−1} (mod A)`, `A` fixed) and the L582(ii) order
+argument; Theorem D's parity selection; the moduli match
+`H_N + d_0 = n_N + d_N` re-derived from the recursion. No gap found. (2) One
+computation re-run fresh with my own output path, judged on printed output:
+the staged `evidence/main.py` → `checks=17 failures=0 words=8190
+stage_cases=54486 boundary=4974`, all four mutation classes firing — matching
+MAP.md's recorded close. (3) An independent checker written at this seat from
+the stated rules alone (`tmp/review/audit_5_14/review_audit.py` — brute-force
+realization by exhaustive seed search, endpoints by honest T-orbits, anchor
+recursion rebuilt from the transfer page's displayed recurrences, nothing
+imported from any seat's code): 8/8 PASS — T1 exhaustive on all words of
+length ≤ 10; the dictionary, T3, and T4's divisibility on an independent
+census (111 boundary cases, 0 violations, 0 odd-`g` boundary cases); both
+named witnesses reproduced (`d=(1,1), g=(2)`: `a=P=3` with `3|C`, outside
+scope exactly as T4 predicts; `d=(1,1,1), g=(1,2)` stage 2: divisibility
+without boundary — the converse-false witness); Theorem D on 200 random
+64-letter words with the grown residue cross-checked against brute force.
+(4) Fence greps on the staged surface: zero held-mint ids (L668–L682), tier
+language only on cited rows at their live tiers (L582/L260 tier 1 read live
+by RESOLVE and re-checked), own claims `candidate proof`/tier 0 throughout,
+`status: open`, no walling, no roadmap pointer; the staged demand-law edit is
+ONE pure-insertion paragraph anchored after the Aiming section's final
+sentence — exactly the plan §4 licensed edit. (5) The route disposition
+checked against the live pages: the pose's `carry_corridor_split` is
+correctly NOT filed — `tail_fed_floor_instrument` §2(IV) carries the exact
+critical pair (both carry halves inhabited inside `DIV* ∧ H1`), §1(III)
+carries Lemma 3 verbatim from L683 (tier 1), §4(VI) prices the bounded half;
+CONVERGE's rename-of-live-lane verdict and RESOLVE's dead-route record are
+the corpus-law disposition (sharpen/cross-reference, never duplicate).
+
+Secondary claims spot-checked, none refuted: Theorem A's
+statement-minimality rider (H1 never used, DIV* only against `r = 0`) —
+confirmed by my own read of the proof; the H1-blindness finding (§5.1) and
+its consequence (the lane is an L529-lane fact; an instrument aspiring to
+L527 must consume H1) — walked and adopted; the L63 index transport
+(`p_N = N + O_N`) novelty miss against `dissipative_skew_product_frame`'s
+filed dictionary — verified on the live page, recorded as ATTACK's sweep
+miss (the object-term rule fired one seat late again); the T4-converse-false
+census (RESOLVE's own new result, smallest witness re-verified by my own
+arithmetic above); the stale L585–L586 mint-block correction (both ids
+consumed on the live ledger by other areas' filings — matches this node's
+own mint map, which has carried them SPENT since 5.5).
+
+Chain provenance: ATTACK (step row 1677 exit 0, $9.36, duration 2190s; the
+activity schema carries no model column — pin gpt-5.6-sol, **pin + NOT
+VERIFIED**, eighth consecutive, per the standing attribution rule), CONVERGE
+(claude-opus-5, matches pin; byte-exact driver re-runs + independent
+harness + the T2/T3/T4/D results themselves), RESOLVE (claude-fable-5,
+matches pin; full-depth walk + wider census 54,486 stage-cases + the
+converse-false witness + byte-ready staging). My fresh re-run and
+independent checker make the third and fourth seat-independent passes on the
+staged evidence.
+
+**Verdict scope note:** SURVIVED covers the staged tier-0 filings and their
+labels. The iteration's posed route (`carry_corridor_split`) died honestly as
+a duplicate — that death is part of what survived: the record correctly
+files the increments and the cross-reference, not the duplicate lead.
+
+**Wrap-up record (movement two, same seat):** filed from RESOLVE's staging —
+the `all_low_endpoint_transport` lead (page + evidence, 4 files; evidence
+re-run green from the tracked home, results.json byte-equal to the staging
+run) and the demand-law Aiming cross-reference (one pure-insertion paragraph
+via `git apply`, filed bytes byte-equal to the audited staging); leads-index
+link row regenerated (`wiki update`, row matches RESOLVE's generated
+reference). The posed `carry_corridor_split` lead NOT filed (duplicate;
+CONVERGE §4 mandate — the modified-form execution). REVIEW's own repairs:
+the weld `evidence/output/` snapshot refreshed whole from one coherent green
+run (was stale pre-5.13-correction + missing two logs; 41/41, five logs +
+results.json — the weld steward pins on these bytes at MANAGE); the
+`repair_output/` runtime deposit pruned TWICE (once from my run, once from
+the battery's — structural fix named in the fold). Full gate battery ALL
+GREEN exit 0 (first since 5.11 — the foreign L371:108 offense repaired
+upstream); eight corpus-wide stale snapshots refreshed green by the
+battery's leg re-runs, kept after per-file green verification; battery
+runtime deposits swept. `tools ledger --check` current, `tools reflint`
+clean, math lint clean (268 notes, pre-existing), memory lint clean (1
+pre-existing note), lint.sh exit 0. NO mint (L668–L682 intact; L585–L586
+confirmed consumed/stale per RESOLVE §3.1). No door walled, no roadmap
+pointer, no tier above 0 in the filed surface. Calibration row +
+process_notes fold + plan post-mortem on disk.
+
+**Audited-state fingerprint (addendum, computed after ALL writes — filings,
+weld snapshot refresh, battery refreshes + sweep, memory fold, calibration,
+post-mortem, this wrap-up record):** token
+`4fa2a366fe958e9112eff63f9ed2eeac351c884f`, from the worktree root, exact
+command as run (NODE_DIR exported inline so the re-run is
+environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
