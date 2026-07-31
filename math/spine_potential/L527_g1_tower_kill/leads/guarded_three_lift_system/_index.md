@@ -611,6 +611,18 @@ be circular.  This is exactly where L600's CLEARANCE FENCE is
 load-bearing: finite positional data cannot certify the future-reading
 pd/clearance predicates.
 
+One instrument narrows C1-c without closing it: THEOREM H on
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
+(the forced-tail certificate) discharges check 1 and the clearance floor
+of check 2 for the two designed anchors by ONE exact integer comparison,
+(HC2), read at the chain's start clock — when it fires.  It supplies
+neither a \(V\)-uniform source (C1-a), nor a representative on which
+(HC2) holds (none is yet exhibited post-tape: the hypothesis set is
+empty below \(4\times10^6\) and the filed frontier witnesses miss it by
+164–280 bits), nor the earlier-history check 3.  C1-c therefore remains
+open; any composition consuming THEOREM H lists representative
+non-emptiness and prior harmlessness as distinct hypotheses.
+
 ### Exact conditional statement
 
 **C1 (conditional result).**  Assume, for every \(V\geq1\):
