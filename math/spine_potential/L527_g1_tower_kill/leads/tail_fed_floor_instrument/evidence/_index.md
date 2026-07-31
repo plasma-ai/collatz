@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T06:06:58Z
+updated: 2026-07-31T08:31:05Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
@@ -91,5 +91,7 @@ denominator 9^(M_j+1) and 0 < B - r_j < q_j^(-j), both bounds checked
 by integer cross-multiplication — 12 exit-determining checks. Not
 asserted to satisfy H1; refutes only the partial-sum-to-limit
 inference.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate package verdict for FLOOR2.
 
 ***

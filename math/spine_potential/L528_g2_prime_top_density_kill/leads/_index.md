@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T03:25:41Z
+updated: 2026-07-31T08:31:05Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -163,14 +163,13 @@ survivors). The r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
 multiplicative-order lower bound at the reduced conductors M_pi.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
-enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
-space PGL2(Z[1/6])\PGL2(R x Q2 x Q3); the unipotent coordinate
-b_k = rho_k/3^{a_k} survives as the +1's own coordinate, and
-integrality is finite-place smallness. The face's three defining
-properties transport to the hypotheses of positive-entropy measure
-classification; the priced bridge is two gap theorems (G1 entropy
-transport; G2 classification). Tier 0.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Dead reformulation lead as recorded, under every convention its text
+offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
+the path is constant; any S containing 2 erases the unipotent (+1)
+coordinate from the left quotient; in the one reading with content
+the orbit's own integrality vector certifies exponential escape —
+total escape of mass, nothing to classify. Reopen only on the
+six-part asymmetric-receiver condition. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
 target.
