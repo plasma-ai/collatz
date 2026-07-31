@@ -320,3 +320,108 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T05:33:05Z — 77.5
+
+**Central product:** the lot 5 (hr_geometric_gap, HR pair) verdict-bearing
+section of `report/report.md` (§Lot 5, lines 1134–1436, verdict
+**refuted-as-stated**) plus the preserved harness (`harness/lot5_hr_pair/`,
+6 independent legs, 13 planted verifier controls, 13-case engine screen)
+and the memory state advance to the five-lot standing.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+**Load-bearing witnesses reproduced by my own independent means (own code
+under `tmp/audit/lot5/`, own CF digits from a two-precision Decimal
+interval route, not the harness's or the author's):**
+
+- Witness 2 (the G2 ten-level census): from my own convergents, at
+  `(r,j) = (15,24)`: r admissible, `N_15 = 33873815 >= 0` (active),
+  `G(15,24)` true, `W(15,24)` true, `d = |p_15 q_24 − p_24 q_15| = 13263`,
+  and `gcd(2^13263 − 1, 3^13263 − 1) = 1` — a W/G survivor with `H_d = 1`
+  at a listed level, killing the frozen page's lines 373–378 sentence
+  ("every (W)/(G) survivor has H_d != 1" at the ten levels incl. 24).
+- Witness 1 (the density consequence): my own matrix product for
+  `w = 222222121212121111` gives trace 257579, det 1,
+  `f(2^18) = 1196687361 > 0` with the vertex condition `2^18 > trace/2`
+  satisfied — Perron root below `2^18`, so the periodic tail loses (G)
+  though density `10/18 = 5/9 > 7/13`, killing line 330's "Above it, HR
+  never fails" under either crossover reading.
+- The blocked witness at density `52/98 = 26/49 < 7/13` survives
+  (`f(2^98) < 0`, own computation) — supporting the crossover-endpoint
+  finding (natural infimum = sigma*, not strictly above it).
+- Censuses, own sweeps: (13,7) survivors = exactly the 13 rotations of
+  `2^7 1^6`; (18,10) split 33,201 survive / 10,557 fail (sum 43,758 =
+  C(18,10)); (18,11) zero failures among 31,824. All match the report.
+- The sigma* bracket both directions by my own exact integer arithmetic
+  (Pell + Fibonacci/Lucas pairs with directed integer-sqrt brackets at
+  scale 10^60): `(1+sqrt2)^5296 phi^4704 < 2^10000 < (1+sqrt2)^5297
+  phi^4703`.
+- Engine acceptance class reproduced by my OWN sed mutation (not the
+  harness's code): `cp_witness_periods.py` with `range(8, 118)` →
+  `range(8, 117)` still exits 0 and prints the terminal `[N4] PASS
+  (0 failures)`.
+
+**Witness fidelity at the frozen bytes (my own reads):** page lines
+327–336 carry the "Above it, HR never fails" reconciliation; 373–378 the
+ten-level H_d sentence; 396–402 the pure-position "exactly" sentence with
+window constant 1.864; `cp_witness_periods.py:155–158` is a bare print of
+the ten-level sentence with no inventory computation; my own grep confirms
+canonical `depth_free/main.py` references none of the four engines and no
+frozen `.py` outside the engines themselves names their four payloads.
+
+**What I re-ran fresh from the preserved harness at its stated commands
+(own scratch, judged from printed output):** the adjudicating driver —
+exit 0, `AUDIT PASS legs=6 findings=10 engine_false_content_acceptances=13
+controls_required=13`, `VERDICT refuted-as-stated`, all ten FINDING rows
+and all quoted counts identical to the report (160 common CF digits,
+110 A/A'' rows, first active depth 6 — hand-checked N_3, N_4, N_5 < 0 <=
+N_6 from my own convergents — 45/44 gap data, worst ratio 14/9, sharpness
+last levels 60/158/322/649/1303, T_1(8) = 37 with next numerator
+1012694259971, beta_10 949-alive/950-dead with G alive at 950 and 1100,
+88/110 adjacent, 89/200 H-free, exceptional digit list, Cond_3 68/110 with
+L0 = 17 at n = 13); `controls.sh` — 13/13 CONTROL FIRED with
+`legs_covered=6` (summary counts cross-match the driver's
+`controls_required=13`; the lot-1 overcount catch applied and clean);
+`rerun.sh` — 4 pristine engines exit 0, 4 byte-identical payloads,
+7/7 advertised author controls fired.
+
+**Contract checks (frozen verify.md, clause by clause):** (a) restatement
+in the verifier's own words, faithful including the standing/sign-scope
+labels and the explicit decision to treat the three consequence sentences
+and the ten-level census as claim surfaces; (b) canonical + named mode
+tables itemized with per-row grades; (c) weakest steps re-derived (HR
+algebra and closed form; the norm chain with the a = 0 endpoint repair
+honestly labeled prose-repair-not-refutation; sigma directions; the
+sharpness-family activation question answered with exact last levels and
+the symbolic limit); (d) strongest attack exhibited with witnesses at real
+line spans, all verified against frozen bytes by my own reads; (e) at the
+live tip `1a6475f4f402b8044b5a38bc4a40260f64daa56f` — I re-executed
+`git show main.collatz.g0:math/lemmas.md` myself: L328 proved/standing
+1/no stale token, carrying exactly the CF-denominator consumption
+interface `q_(k+1) < 360 * q_k^(133/10)`; L372 proved/standing 1,
+identification/sign-site role — matching the report's (e). Verdict word
+spelled in full; repair shapes named, never executed; no tier asserted.
+
+**Report-killer hunt:** no claimed-but-unexhibitable attack — both
+mathematical counterexamples, the blocked-density witness, the censuses,
+the bracket, and one engine acceptance were reproduced by my own
+independent means above; no leg that passes regardless — all 13 verifier
+controls fire with concrete assertions and the screen inventory is itself
+guarded by a control (`engine_screen_inventory`). The 77.5 stamps are
+present on the record and all execute artifacts; the record's
+`RECORD.md:61` correction note (the provisional G2 wording superseded by
+the counterexample) is honest bookkeeping, consistent with the filed
+report.
+
+**Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash — the corpus surface outside the node tree is
+untouched, as the verify fence requires). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

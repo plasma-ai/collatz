@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T01:34:35Z
-updated: 2026-07-31T04:40:00Z
+updated: 2026-07-31T05:15:50Z
 ---
 
 # state
@@ -18,7 +18,7 @@ The verifier is blind and unsubscribed. Its immutable merge-base against
 the node-local `git archive` extraction. The sole live read is the parent
 branch's committed `math/lemmas.md` for dependency standing.
 
-Four lots are filed, all refuted-as-stated, all with survivors named.
+Five lots are filed, all refuted-as-stated, all with survivors named.
 Lot 1 (L619): mathematical budget and mod-4 clauses survive the independent
 exact attacks; the refutation is the narrow vacuous landing-time evidence row
 (`last_odd` defined as the maximum, then searched after — no input can fail
@@ -50,9 +50,17 @@ six payload). Reports and harnesses live under this node's `report/` and
 (14 controls), `harness/lot4_demand_set/` (12 verifier controls, 7 author
 controls, 16-case engine screen).
 
-The next unopened docket item is lot 5, the HR pair
-(`hr_geometric_gap.md`: the ladder-growth reframing with sharp c_φ, the
-geometric-gap closed form, §(E)'s norm-bound theorem, and the crossover
-localization; evidence `hr_geometric_gap.py` and `norm_bound_check.py`).
-Lot 6 (the corner re-scope batch) follows; the pool-4 report remains unread
-until then.
+Lot 5 (the HR pair): the ladder-growth reframing, sharp c_φ,
+geometric-gap sufficient condition, norm theorem, sigma* bracket, finite
+Perron rows, WR boundary, base witness-period facts, Cond_3 scope, and sign
+fence survive. The refutation is exact: a density-5/9 word above 7/13 still
+loses HR; at (r,j)=(15,24) a W/G survivor has d=13263 and H_d=1 against the
+ten-level prose census; the natural infimum crossover equals sigma*, not a
+point strictly above it; and the pure-position “exactly” sentence lacks a
+reverse implication. Thirteen false-content engine mutations retain exit 0,
+cap exhaustion is silently reported as exact, and canonical main.py invokes
+none of the four engines. Its harness has 6 legs, 10 findings, 13 verifier
+controls, and 7 author controls.
+
+The next unopened docket item is lot 6, the narrow corner re-scope batch. The
+pool-4 report remains unread until that pass.

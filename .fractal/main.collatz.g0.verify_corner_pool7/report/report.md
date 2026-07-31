@@ -60,6 +60,20 @@
   The committed JSON was used only as a reproducibility comparator and
   verifier input; fresh execution supplied the evidence. No
   `hr_geometric_gap` page or engine and no pool-4 report page was opened.
+- Frozen page/code paths read for lot 5:
+
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/hr_geometric_gap.md`
+  - the same door's `selector_theorem.md`, `demand_set.md`, and `_index.md`,
+    solely for definitions and cross-reading;
+  - the complete frozen `evidence/` subtree, with the four advertised
+    engines `depth_free/hr_geometric_gap.py`, `norm_bound_check.py`,
+    `cp_witness_periods.py`, and `cond3_scope.py`, their committed JSON/log
+    payloads, and canonical `depth_free/main.py`.
+
+  The four JSON files were reproducibility comparators only. Fresh execution,
+  independent exact implementations, and disposable mutations supplied the
+  evidence. The pool-4 report and every lot-6 re-scope surface remained
+  unopened.
 - Frozen governing pages read for method only:
   `wiki/anatomy.md`, `helm/orders.md`, `wiki/nodes/verify.md`,
   `wiki/nodes/node_types.md`, `wiki/nodes/node_authoring.md`,
@@ -118,6 +132,27 @@
    result, or classification was copied. The frozen tree was re-extracted,
    the harness was recreated from blank paths, and every mathematical,
    mutation, author-control, and dependency result was rerun before use.
+10. **Lot-5 isolation continuation.** The opening passive inbox/feed listings
+    again printed no arrivals, and `fractal radio subs --json` again printed
+    `[]`. The merge-base remained
+    `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`; no merge commit or
+    `MERGE_HEAD` appeared. The prior `77.4` execute surface was archived
+    intact under `tmp/execute/prev/77.4_before_77.5/`, then every lot-5 result
+    was recreated. A 17-input archive comparison printed byte matches, and a
+    later full-evidence extraction matched `depth_free/main.py` against its
+    direct frozen-object hash. No subscription was added and no message was
+    opened.
+11. **Lot-5 final sweep and corpus fingerprint.** The closing passive
+    inbox/feed listings again printed zero arrivals and the subscription table
+    again printed `[]`. Parent tip remained
+    `1a6475f4f402b8044b5a38bc4a40260f64daa56f`, the merge-base remained
+    `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`, `MERGE_HEAD` was absent, and
+    the branch interval contained zero merge commits. Direct frozen-object
+    comparisons matched all 17 scoped page/engine/payload/log files after the
+    last run. Hashing every tracked diff and untracked byte outside
+    `.fractal/**` produced the empty-input hash
+    `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`; the corpus surface is
+    untouched.
 
 ## Lot 1 — L619 corner-prefix budget exclusion (second cycle)
 
@@ -1100,35 +1135,304 @@ change to the surviving mathematical formulas is indicated by this audit.
 
 ### (a) Claim restated
 
-PENDING — not read in this pass.
+Let \(p_i/q_i\) be the convergents of \(\alpha=\log_2 3\), let
+\[
+N_r=p_{r+1}-3p_r-21,
+\qquad
+G(r,j):q_j>2^{j-r+1},
+\]
+and let \(r_j\) be the greatest active depth \(r\le j-2\), where
+\(N_r\ge0\). With \(h=r_j+1\) and \(t=j-h\), the first named result is the
+exact ladder reformulation
+\[
+HR(j)\iff q_j>2^{t+2}
+\iff q_j2^{r_j-1}>2^j .
+\]
+It supplies the sufficient Fibonacci condition
+\(F_{j+1}>2^{t+2}\), and, if \(n_k\) are successive positions of digits at
+least \(3\), the sufficient geometric-gap condition
+\[
+F_{n_{k+1}+1}>2^{n_{k+1}-n_k+2}.
+\]
+Its closed form has sharp asymptotic ratio
+\[
+c_\varphi=\frac1{1-\log_2\varphi}=3.2705594539\ldots,
+\qquad
+n_{k+1}<c_\varphi n_k-c_\varphi(2+\log_2\varphi).
+\]
+The page reports the exact subtractive constant in
+\((8.8116,8.8119)\), 45 large-digit positions and 44 passing adjacent
+pairs on \(8\le j\le117\), and a single-\(3\) completion whose last HR
+levels approach \(j/h=c_\varphi\).
+
+The second named result is the transfer-matrix bound. For a word
+\(w\in\{1,2\}^t\) containing \(a\) twos, with
+\(M(d)=\left(\begin{smallmatrix}d&1\\1&0\end{smallmatrix}\right)\),
+\[
+\lambda(M(w))\le(1+\sqrt2)^a\varphi^{t-a}. \tag{N}
+\]
+Consequently every periodic word of two-density at most \(1/2\) eventually
+loses HR. The critical rate
+\[
+\sigma_*=
+\frac{1-\log_2\varphi}
+{\log_2(1+\sqrt2)-\log_2\varphi}
+\]
+is certified in \((0.5296,0.5297)\). The page further gives finite Perron
+censuses, WR-expiration comparisons, witness-period facts for CP, and the
+Cond\(_3\) small-digit characterization. It labels the main results
+author-recorded/candidate, says the actual infinite demand remains open, and
+says the whole page is a sign-neutral hypothesis feeder rather than a cycle
+exclusion.
+
+Three stronger consequence sentences are also part of the frozen statement:
+the “some-survive crossover” lies in \((\sigma_*,7/13]\); above it HR never
+fails; and HR is *exactly* a recent-large-digit position condition at
+Cond\(_3\)-failing levels. The audit treats those consequence sentences, and
+the stated ten-level \(H_d\) census, as claim surfaces.
 
 ### (b) Item-by-item audit verdict
 
-PENDING.
+| Canonical mode | Verdict |
+| --- | --- |
+| “Almost all” upgraded to “all” | **Not used in (N).** The norm argument is word-uniform. The false density-only consequence is a different overgeneralization: a scalar density is made to decide an order-dependent matrix product. |
+| Induction presupposing termination | **Not applicable.** Only continuant recurrences and finite/infinite matrix products occur. |
+| Probabilistic or averaging heuristic as proof | **Refuted in a consequence sentence.** The page correctly says normalized continuants, not averages, are invariant, but later says density alone decides which clause binds. Exact words of one density have both outcomes. |
+| Circular use of a Collatz-equivalent statement | **Not present.** HR is a selector hypothesis and the cycle consequence is fenced off. |
+| Exceptional sets dropped from density arguments | **Present as order information.** At \((t,a)=(18,10)\), 33,201 words survive and 10,557 fail; the page records this, then contradicts it with “Above it, HR never fails.” |
+| 2-adic conjugacy misuse | **Not applicable.** |
+| Finite verification used beyond base coverage | **Refuted for the ten-level CP sentence and weakened for the engines.** The CP engine prints but does not compute that inventory. Four engines also accept scope-shortening mutations. |
+| Relaxed/averaged convergence substituted for the object | **Refuted in the reconciliation only.** The exact norm theorem survives; its density upper bound is one-directional and cannot classify every order. |
+
+| Named pattern | Verdict |
+| --- | --- |
+| Model-class transport instead of entailment | **Found in the position-only “exactly” sentence.** The ladder-aware identity is exact; the recent-large-digit conditions are only sufficient, and no reverse implication is supplied. |
+| Infinite-family uniformity from finitely many instances | **Avoided by (N), but the crossover noun is undefined.** Under its natural infimum meaning its lower endpoint is \(\sigma_*\), not strictly above it. |
+| Consequence sentences are claim surfaces | **Refuted.** Both the above-crossover HR sentence and the ten-level \(H_d\) census have exact counterexamples. |
+| Sequence quantifiers carry inventory bounds | **Mostly present.** The certified prefix and finite word boxes are explicit; thirteen source mutations demonstrate that the engines do not enforce several printed bounds. |
+| Reproducibility notes are claims | **Refuted.** Canonical `depth_free/main.py` invokes none of the four advertised engines, and their generated payloads have no author-side Python consumer. |
+| Verdict words spelled in full | **Observed here.** |
+| Certified-bracket functions fail loudly | **Refuted.** `exact_reach_all_twos` returns its live cap as an exact answer instead of rejecting cap exhaustion. |
+| Harness leg with no failing input is decoration | **Found repeatedly.** Thirteen content-changing engine mutations retain exit 0; the hard-coded ten-level prose row is especially direct. |
+
+The page's standing and sign-scope labels are honest. The exact mathematical
+core \((A)\)–\((D)\), the norm theorem, the finite Perron rows, the WR
+constants checked here, the base witness-period facts, and Cond\(_3\) scope
+survived. The as-stated consequence and evidence claims did not.
 
 ### (c) Weakest steps re-derived
 
-PENDING.
+1. **HR algebra, monotonicity, closed form, and sharpness.** At the greatest
+   active depth, \(r_j=h-1\), so the exponent in \(G\) is
+   \(j-r_j+1=t+2\), proving \((A)\); multiplication by \(2^{r_j-1}\)
+   proves \((A'')\). Since the right side of \(G(r,j)\) decreases with \(r\),
+   the smallest admissible depth is hardest. The recurrence
+   \(q_n=a_nq_{n-1}+q_{n-2}\) gives \(q_n\ge F_{n+1}\), hence (B).
+   Exact independent CF intervals, using Mercator \(\ln2\) and alternating
+   \(\ln(3/2)\) series rather than the author's positive-atanh route,
+   certified 160 common digits. They reproduced all 110 \((A)/(A'')\)
+   rows, first active depth \(6\), all 44 gap pairs, and worst ratio \(14/9\).
+   Exact Fibonacci comparisons give
+   \(8.8116<c_\varphi(2+\log_2\varphi)<8.8119\).
+
+   On \(1^{h-1}3\,1^\infty\), the depth \(h-1\) is active for every supplied
+   \(h\), including \(h=20\); its last levels are exactly
+   \(60,158,322,649,1303\). Since
+   \(\log_2 q_{h+t}=(h+t)\log_2\varphi+O(1)\), equality with the HR threshold
+   gives
+   \(t/h\to\log_2\varphi/(1-\log_2\varphi)\), hence
+   \(j/h\to c_\varphi\). Thus the advertised sharp constant is the correct
+   limit.
+
+2. **Norm theorem and strict endpoint handling.** Each factor is symmetric,
+   with norms \(\varphi\) and \(1+\sqrt2\); the product need not be symmetric.
+   Spectral-radius domination plus norm submultiplicativity gives (N).
+   For \(0<a\le t/2\),
+   \[
+   \left(\frac{1+\sqrt2}{2}\right)^a
+   <\left(\frac2\varphi\right)^a
+   \le\left(\frac2\varphi\right)^{t-a},
+   \]
+   because \(\varphi(1+\sqrt2)<4\). The \(a=0\) endpoint is separate:
+   \(1<(2/\varphi)^t\) for \(t>0\). This repairs the proof prose's false
+   phrase that both sides exceed one when \(a=0\), without changing the
+   theorem. Integer square-root upper brackets give
+   \(\sqrt2+\sqrt5+\sqrt{10}<6.812560<7\). Fixed within-period norm growth
+   then turns the strict per-period contraction into eventual failure of
+   \(q_j/2^{j-h}>4\) for every incoming ladder.
+
+3. **Critical-rate directions and the finite Perron criterion.** Rational
+   algebraic brackets independently prove
+   \[
+   (1+\sqrt2)^{5296}\varphi^{4704}<2^{10000}
+   <(1+\sqrt2)^{5297}\varphi^{4703},
+   \]
+   with the directions required for
+   \(0.5296<\sigma_*<0.5297\). For a positive \(2\times2\) word matrix,
+   after checking \(2^t>\operatorname{tr}(M)/2\), the sign of
+   \(f(2^t)=2^{2t}-\operatorname{tr}(M)2^t+\det M\) decides on which side
+   of \(2^t\) the Perron root lies. Independent sweeps recover the period
+   trace \(127\), the 13 rotations at \((13,7)\), zero failures among all
+   31,824 \((18,11)\) words, and the mixed \((18,10)\) census.
+
+4. **Secondary facts.** Exact recurrence checks give
+   \(T_1(8)=37\), with the next numerator
+   \(1012694259971\le2^{40}\), and reproduce the all-2 \(\beta_{10}\)
+   expiration at 949/950 while \(G\) persists at 950 and 1100. The
+   witness-period equivalence follows prime by prime from
+   \(\ell\mid H_d\) iff both orders divide \(d\); the first 19 periods,
+   determinant identities, 88/110 adjacent count, and all \(d\le120\)
+   coverage were independently recovered. The Cond\(_3\) inventory is
+   exactly 68/110 and matches \(a_j\le2\). The safe L328 constants and
+   threshold \(L_0=17\) were rechecked rather than imported from lot 4.
 
 ### (d) Strongest attack and outcome
 
-PENDING.
+The principal exact counterexample is
+\[
+w=222222121212121111.
+\]
+It has length \(18\), ten twos, density \(5/9>7/13\), word-matrix trace
+\(257579\), determinant \(1\), and
+\[
+f(2^{18})=1196687361>0,\qquad 2^{18}>\frac{257579}{2}.
+\]
+Therefore \(\lambda(M(w))<2^{18}\): its periodic tail loses HR. This
+directly contradicts `hr_geometric_gap.md:327-331`, even if “crossover” is
+read as the page's finite upper witness. It also exposes the internal
+conflict with `:289-292`, which correctly says order decides at
+\((18,10)\).
+
+There are three further as-stated failures.
+
+- `hr_geometric_gap.md:211-214,272-282` never defines the crossover. If it
+  means the infimum of densities admitting a surviving finite word, the norm
+  bound excludes densities below \(\sigma_*\), while blocked products
+  \(M(2)^{na}M(1)^{nb}\) have exponential Perron rate
+  \[
+  \frac{a}{a+b}\log(1+\sqrt2)
+  +\frac{b}{a+b}\log\varphi
+  \]
+  (the positive Perron-eigenvector overlap changes only the bounded
+  prefactor). Thus every fixed rational density above \(\sigma_*\) survives
+  at a sufficiently large scale and the infimum is exactly \(\sigma_*\), not
+  in the open interval claimed. A finite blocked witness already survives at
+  \(52/98=26/49<7/13\).
+- `hr_geometric_gap.md:373-378` says that at ten listed levels every
+  \(W/G\) survivor has \(H_d\ne1\). At \((r,j)=(15,24)\), the raw exact
+  predicates say active, \(G\), and \(W\); yet
+  \(d=|p_{15}q_{24}-p_{24}q_{15}|=13263\) and
+  \(\gcd(2^{13263}-1,3^{13263}-1)=1\). The advertised engine merely prints
+  the sentence at `cp_witness_periods.py:153-158`; it never computes the
+  ten-level inventory.
+- `hr_geometric_gap.md:398-400` calls HR exactly a recent-large-digit
+  condition, although \((A'')\) is ladder-aware and (C)/(D) are only
+  sufficient. An abstract CF with a huge old digit at index 20 and all later
+  digits one has HR at \(j=100\) but no digit at least three in indices
+  33–99. This does not alter the actual digits of \(\log_2 3\); it proves
+  that the displayed one-way lemmas cannot entail the asserted pure-position
+  equivalence. No reverse proof or exact checker row is supplied.
+
+The evidence attack found thirteen exit-0 false-content mutations:
+`hr_geometric_gap.py:129-153,232-238,250,466-506` accepts a shortened range,
+a false closed-form constant, deletion of \(h=20\), and cap 100;
+`norm_bound_check.py:55,93,110` accepts a shorter theorem sweep, a wrong
+sigma exponent, and removal of the half-density boundary;
+`cp_witness_periods.py:125,130-156` accepts a shortened range, a wrong
+89/200 census range, and “11 levels”; and
+`cond3_scope.py:87-122` accepts a shortened range and two false proof
+constants. In particular the capped HR mutation prints
+`(13,100,114)` as exact and exits 0 while the predicate is still live at the
+cap. Canonical `depth_free/main.py:1-108` invokes none of these engines, and
+no other frozen Python file reads any of their four JSON payloads.
 
 ### (e) Dependency check
 
-PENDING.
+The sole sanctioned live read was
+`git show main.collatz.g0:math/lemmas.md` at parent tip
+`1a6475f4f402b8044b5a38bc4a40260f64daa56f`.
+
+- L328 is proved, not marked stale, and has the required recorded standing.
+  Its carried statement is exactly
+  \(q_{k+1}<360q_k^{133/10}\) for all \(k\ge0\), the interface used only in
+  §(S).
+- L372 is proved and not marked stale; it is the identification target and
+  sign-site owner, not a proof premise for the HR or norm results.
+
+The HR and norm theorems consume no batch-internal premise. The WR constants
+and determinant identity quoted from the adjacent demand-set page were
+independently re-derived here; lot 4 is not credited as support.
 
 ### Audit checklist
 
-PENDING.
+All canonical and named modes are itemized in (b). The exact norm chain,
+endpoint cases, sigma directions, sharpness activation, raw CF predicates,
+finite Perron censuses, WR boundary, witness-period base facts, Cond\(_3\)
+scope, standing label, and sign fence were checked. Every advertised author
+control fired. Every planned mutation family was run; no staged check was
+silently dropped. The density consequence, G2 prose census, crossover
+endpoint, position-equivalence derivation, cap behavior, content sensitivity,
+aggregation, and payload readback are reported rather than hidden beneath the
+surviving core.
 
 ### Harness and legs
 
-PENDING.
+Preserved under
+`.fractal/main.collatz.g0.verify_corner_pool7/harness/lot5_hr_pair/`:
+
+- `exact_common.py`, `restatement_fidelity.py`, `reframing.py`,
+  `norm_crossover.py`, `secondary.py`, `engine_screening.py`, and
+  `dependency_inventory.py`;
+- `dependency_snapshot.tsv`, `audit.py`, `controls.py`, `controls.sh`,
+  `rerun.sh`, `requirements.lock`, and `README.md`.
+
+Re-run from the repository root:
+
+```sh
+NODE=.fractal/main.collatz.g0.verify_corner_pool7
+PY="$NODE/tmp/venv_77_5/bin/python"
+timeout 1800 env PYTHONPATH="$NODE/harness/lot5_hr_pair" \
+  "$PY" "$NODE/harness/lot5_hr_pair/audit.py" \
+  --root "$NODE/tmp/frozen" --scratch /tmp/lot5_audit
+timeout 1800 env PYTHON="$PY" bash "$NODE/harness/lot5_hr_pair/controls.sh" \
+  "$NODE/tmp/frozen" /tmp/lot5_controls
+timeout 1800 env PYTHON="$PY" bash "$NODE/harness/lot5_hr_pair/rerun.sh" \
+  /tmp/lot5_author
+```
+
+The adjudicating driver printed six legs, ten findings, thirteen accepted
+false-content mutations, and the verdict below. All thirteen planted verifier
+controls fired, covering every leg. The author rerun printed four clean
+engines, four byte-identical regenerated JSON payloads, and all seven
+advertised controls firing. The independent CF route uses different series
+identities and tail bounds from the author, while all matrix, gcd, and
+Perron decisions use exact integers or rational brackets.
 
 ### Verdict
 
-PENDING.
+**refuted-as-stated.**
+
+The ladder-growth reframing, sharp \(c_\varphi\), geometric-gap sufficient
+criterion, norm theorem, strict half-density corollary, certified
+\(\sigma_*\) bracket, finite Perron rows, WR boundary, base witness-period
+facts, Cond\(_3\) scope, and restrained sign-site statement survived. The
+exact refutations are the density counterexample at
+`hr_geometric_gap.md:327-331`, the \(H_{13263}=1\) W/G survivor against
+`:373-378`, and the undefined/false crossover endpoint at `:211-214,272-282`.
+The exact-position statement at `:398-400` is not entailed by its one-way
+lemmas. The evidence witnesses occur at the frozen engine lines named in (d).
+
+**Repair shape.** Replace the density-only reconciliation with three honest
+regimes: the norm-certified death band, an order-dependent intermediate band,
+and any separately proved all-survive band. Define the crossover explicitly;
+for the natural infimum definition, use lower endpoint \(\sigma_*\). Delete
+or recompute the false ten-level \(H_d\) sentence, and weaken the pure-position
+“exactly” claim to a sufficient condition unless a reverse implication is
+proved. Make cap exhaustion raise while the predicate is live. Make all
+printed ranges, constants, census rows, and theorem boundaries
+exit-determining, and either aggregate the four engines into the canonical
+wrapper with payload readback or narrow the reproducibility claim to what the
+wrapper actually runs.
 
 ## Lot 6 — corner re-scope batch vs pool4 license
 
@@ -1166,18 +1470,19 @@ PENDING.
 
 ## Verification ordering and batch-internal citations
 
-The binding order is lots 1 through 6. Lots 1, 2, 3, and 4 were audited in that
+The binding order is lots 1 through 6. Lots 1 through 5 were audited in that
 order and none uses a later lot as support. Lot 2 does not credit lot 1 as a
 passing premise: its narrow reading re-derives the needed block-boundary
 inequality from Lemma A, while its literal-dependency reading records lot 1's
 failed batch standing. Lot 3 consumes no batch-internal premise. Lot 4
-consumes only external L328 and does not credit an earlier docket lot.
-Lots 5–6 remain unread and unadjudicated. No batch-internal citation has been
-credited at candidate standing.
+consumes only external L328 and does not credit an earlier docket lot. Lot 5
+re-derives the WR constants and determinant facts it cross-reads from lot 4;
+lot 4 is not credited as support. Lot 6 remains unread and unadjudicated. No
+batch-internal citation has been credited at candidate standing.
 
 ## Debts (staged-but-unrun checks, named exactly)
 
-No lot-1, lot-2, lot-3, or lot-4 check was staged and silently dropped. The
+No lot-1, lot-2, lot-3, lot-4, or lot-5 check was staged and silently dropped. The
 repaired lot-1 audit and all eight controls were run and their printed outputs
 read. For lot 2, all nine frozen-engine invocations (eight engines), the
 extraction carrier, all six independent adjudication legs, and all eight
@@ -1187,5 +1492,8 @@ legs, all four accepted author-coverage mutations, and all fourteen verifier
 controls were run and their printed outputs read. For lot 4, all four scoped
 frozen engines, seven author controls, eight adjudicating legs, sixteen
 source/payload mutations, and twelve verifier controls were run and their
-printed outputs read. Lots 5–6 are the remaining mission docket, expressly
-outside this one-lot EXECUTE pass, not hidden check debt.
+printed outputs read. For lot 5, all four frozen engines, seven advertised
+author controls, six adjudicating legs, thirteen source mutations, and
+thirteen verifier controls were run and their printed outputs read. Lot 6 is
+the remaining mission docket, expressly outside this one-lot EXECUTE pass,
+not hidden check debt.
