@@ -360,6 +360,18 @@ equal-composition schemes' per-letter entropy floor; it is not contradicted
 by `w_FS`, and it no longer bounds the class's single-word entropy, which is
 `1`, attained.
 
+**Elementary witness for the finite-level consequence.** The corollary this
+ceiling feeds — no nonempty event decided at any finite 2-adic level
+satisfies "hits `E` infinitely often ⟹ ¬H1" — is also reached by the guarded
+corridor `w*` on
+[[spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/_index|rj_affine_rigidity_program]],
+a word carrying exactly the two properties that corollary consumes
+(positional H1 in the tending form; every finite word occurring infinitely
+often) with a self-contained four-inequality proof — no dependence on this
+lead's construction. `w_FS` remains the stronger object (`DIV* ∩ H1`,
+polynomial height, controlled appearance, entropy `1`); `w*` prices the
+finite-level wall at elementary cost. Neither supersedes the other.
+
 ## Measured
 
 Stdlib-only exact-arithmetic drivers; no float decides a verdict. Each driver

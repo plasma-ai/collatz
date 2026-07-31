@@ -80,8 +80,13 @@ count `a_k` alone*: `ρ_k` — the coordinate the recorded design named as the
 `+1`'s own surviving channel — is erased for **every** admissible place set,
 not only for `S = {∞,2,3}`. And `2 ∈ S` is forced by the receiver's own
 design (the shortcut's halving and the design's finite-place integrality
-claim both live at `2`). Two times `k, j` give the same left coset iff
-`a_k = a_j`.
+claim both live at `2`). Thus `a_k=a_j` is sufficient for equality of the
+left cosets. It is necessary only when `3∉S`: if `3∈S`, Theorem B(i) below
+shows that every left coset is the identity. For the exact seed `n=3`, the
+times `k=0,1` already witness the failure of the unrestricted converse:
+`a_0=0`, `a_1=1`, while `g_0=I` and
+`g_1=[[3/2,1/2],[0,1]]` both lie in `GL_2(Z[1/6])` and hence determine the
+same left coset.
 
 ## Theorem B (the four conventions)
 
@@ -177,23 +182,23 @@ theorem, in either `3 ∉ S` reading. Combined with Theorem B(i), **the recorded
 receiver family fails G1's conclusion under all four conventions**, for two
 different reasons: collapse when `3 ∈ S`, total escape of mass when `3 ∉ S`.
 
-## The thick phase is O(log n)
+## Pointwise finite thick phase; no uniform `O(log n)` theorem
 
 From Theorem C's bound, `m_{S_2}^R(g_k) ≥ 1/2` forces
-`(n+s_k)·2^{-k(1 - log₂3/2)} ≥ 1/2`, i.e.
+`(n+s_k)·2^{-k(1 - log₂3/2)} ≥ 1/2`.  For a fixed divergent orbit put
+`A(n)=Σ_{x_k odd}1/x_k`, finite by L683.  The discrete Gronwall estimate
+above gives `s_k ≤ (n/3)A(n)e^{A(n)/3}`, hence
 
-    k ≤ (log₂(n + s_k) + 1) / (1 − log₂3/2) = (log₂(n + s_k) + 1) / 0.20752…
+    k ≤ [log₂ n + log₂(1+(A(n)/3)e^{A(n)/3}) + 1]
+        / (1 − log₂3/2).
 
-The recorded receiver holds the path in the thick part `{m^R ≥ 1/2}` for at
-most `O(log n)` steps and afterwards sits in the cusp: there is no transient
-long enough for an empirical-measure argument to use. Measured exactly
-against the exact sup-norm `λ_1` on seven seeds spanning three decades of
-`n` (`evidence/thick_phase_length.py`, sentinel `THICK_PHASE_IS_O_LOG_N`):
-the last thick time runs from `13` at `n = 27` (`log₂n = 4.75`) to `83` at
-`n = 2110408307415` (`log₂n = 40.94`), each within the strict bound, and
-within 7% of the sharper per-odd-density refinement
-`k ≲ log₂n / (1 − (a_k/k)·log₂3/2)`. Rung for the table:
-computational evidence (finite orbits reaching `1`, not divergent orbits).
+This proves finiteness for each fixed divergent orbit, but L683 supplies no
+uniform bound on `A(n)`. Therefore it does **not** imply a uniform `O(log n)`
+thick-phase estimate as `n` varies. The exact driver
+`evidence/thick_phase_length.py` merely demonstrates the last thick time on
+seven finite orbits reaching `1`; it is neither evidence about divergent
+orbits nor a test of a uniform asymptotic bound. Its sentinel is
+`THICK_PHASE_DEMONSTRATION_ONLY`.
 
 ## What this does to the reopening condition
 
@@ -263,4 +268,6 @@ door:
   `s_final ≤ (n·A/3)e^{A/3}` holds on all five (e.g. seed 27:
   `5.369 ≤ 5.968`; seed 837799: `162717 ≤ 180519`).
 * `evidence/thick_phase_length.py` — `CHECKS 7 / FAILURES 0`,
-  `RESULT THICK_PHASE_IS_O_LOG_N`; the seven-seed table above.
+  `RESULT THICK_PHASE_DEMONSTRATION_ONLY`; seven terminating-orbit examples.
+  This is explicitly non-evidentiary for divergence and for any uniform
+  `O(log n)` assertion.
