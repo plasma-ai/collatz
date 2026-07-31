@@ -206,3 +206,25 @@ Previous picture (through iteration 2's REVIEW):
   transcripts.
 - **Steward pricing**: docket #5 armed at $300/6 lots (~$50/lot,
   the confirmed band).
+
+## 4.12
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $22.30 + ? + ~$30
+  vs the $35 + $150 + $120 = $305 envelope** — ATTACK $22.30 under its
+  codex-band line; RESOLVE self-reported ~$30 of $120 (compute-heavy,
+  token-light: the C-engine sweeps walked 327B states for cents of
+  tokens). Both verification seats again produced major own work
+  (CONVERGE: T1–T6 + the 171-pattern census; RESOLVE: an independent
+  C decision engine + periods 11–14 closed + the period-15
+  landscape) — depth per the attack charge, not padding. Lesson
+  repeated from 4.10/4.11: the detached trio runs UNDER envelope while
+  overdelivering; keep the envelope, expect the surplus.
+- **Compiled-engine pattern booked**: RESOLVE's `cc -O2` decision
+  engine decided 3,084 (pattern, r) pairs (~25 min single-thread
+  equivalent) where pure Python fused — for exhaustive integer sweeps,
+  a small C kernel with JSONL output beats any Python vectorization
+  and keeps the artifact re-runnable. Reuse the shape.
+- **REVIEW at heavy filing width**: three parallel filing packages +
+  own judgment work (grading, door bar, map reconciliation) — the
+  4.11 pattern held; the filing pen stays attached, agents execute
+  specs verbatim with conventions read from neighbors.

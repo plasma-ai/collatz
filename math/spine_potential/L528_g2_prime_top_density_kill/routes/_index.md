@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T22:56:12Z
+updated: 2026-07-31T03:25:41Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -88,7 +88,9 @@ bounded-coefficient 5-monomial S-unit equation, and the ESS
 uniform-count import (L611) bounds all small-representative events
 over the entire ladder at once — minima forced to infinity in
 full-conductor form. A 43-rung exact leg reproduces the tracking.
-Decisive open audit: full-conductor vs per-prime consumption.
+The statement-shape audit is ruled at the door (full-conductor
+consumption fires; reach capped at the guarded fragment); the
+open docket is audit items 1-3 and 5.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -147,8 +149,11 @@ making the corner kill EQUIVALENT to a computable word law. The
 anchored T=0 repulsion form collapses to the face statement by an
 exact storage identity; the windowed forms carry no residue
 information beyond the endpoint (dead by sigma-algebra equality);
-the surviving levers are the mantissa rate statement and the
-many-log pose on the deposit recursion.
+the deposit-flow stratum frame is walled as framed (the deviation
+is prefix-local and its hugging stratum is empty off the
+near-critical face); the surviving levers are the mantissa RATE
+statement -- with explicit unrealized members by macro-series
+transcendence -- and the adelic sign-rigidity target.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
@@ -164,6 +169,8 @@ is STRONGER than L528 with a compactness-cheap forward bridge;
 the converse leak is confined by a pd agreement-cap inequality to
 logarithmic-rate accumulation, isolating the aperiodic pointwise
 kernel as the single residual. Lead language throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact per-state extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its conductor-side EXACT-channel closure, the fuel-stratified spectral pose dead as posed by a non-saturated negative-rail cycle exhibit, and reload-frequency pricing as the single named open gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary/]]: Open route: the two-line seam dictionary — checkpoint depth is the
 parity word's remaining-run-length functional — makes L527/L528's
@@ -205,6 +212,8 @@ semantics: literal periodization returns only at matching terminal
 depth d_N = d_0 (witness (1,2,1)). Transport vocabulary, not an
 instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
 
 ***
 

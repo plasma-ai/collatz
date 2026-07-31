@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T21:19:31Z
+updated: 2026-07-31T02:44:26Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -106,7 +106,7 @@ connection. Tier-0 lead material.
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
 windowed_minimum_bound door's clause (iii) is wall-visible --
 thin funding forces the mechanical band (L320(c) rigidity), which
-is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+is L261 Theorem-Z terrain: the per-rung ceiling law is now L583's
 theorem (exact side condition; four exact data points), the slow
 padded witness is dead at every base value, and the thin-funding
 dichotomy's surviving enemy space is the band-wide half alone.
@@ -127,6 +127,15 @@ substitution rule; the transfer is a certificate FORMAT, hunting a
 substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import/]]: Open lead: the mod-2 parity program's periodic-core kill reaches
+this claim's ground as ONE importable arithmetic statement --
+all-pattern PP-COS-ESC follows from a multiplicative-order lower
+bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
+|3^Delta-2^S|); dominant case ord_{M_pi}(2^S) > 2^Delta *
+M_pi^{Delta/S}, Delta/S <= 2/3. The import is an OPEN obligation;
+the gcd(Delta,S) > 1 algebraic-factor sub-family defeats it as
+stated and needs a factor-aware pose.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: no Shparlinski 2014 prime-power paper exists; the
