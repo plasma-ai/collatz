@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-31T11:50:30Z
-updated: 2026-07-31T15:25:27Z
+updated: 2026-07-31T18:57:31Z
 ---
 
 # memory
@@ -14,6 +14,6 @@ model stamp, timestamp, iteration label, central product, verdict
 (REFUTED / SURVIVED / UNRESOLVED / NO-OP), reason, and the
 audited-state fingerprint token.
 
-[[state|state]]: ...
+[[state|state]]: Frozen five-lot verification filing and isolation record.
 
 ***

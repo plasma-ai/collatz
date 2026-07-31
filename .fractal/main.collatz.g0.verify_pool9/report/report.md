@@ -1,4 +1,9 @@
-# Pooled fresh-context verification report
+# Pooled fresh-context verification report — five-lot filing
+
+All five commissioned lots have been audited in dependency order. This report
+records four `refuted-as-stated` verdicts and one `refutation-failed` verdict.
+It moves no tier; grading and any adoption belong to the commissioner and
+countersigner.
 
 ## Header — vehicle, freeze, and rooted paths
 
@@ -47,6 +52,18 @@
   `evidence/succinct_identity/succinct_gcd_identity_output_20000.json`).
 - Lot-4 consumer-direction check read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md`.
+- Lot-5 claim page and complete commissioned evidence tree read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/`
+  (`_index.md`, `evidence/_index.md`,
+  `evidence/m3_corner_pin/_index.md`,
+  `evidence/m3_corner_pin/check_m3_corner_rung.py`, and
+  `evidence/m3_corner_pin/walk_record_witness_test.py`).
+- Lot-5 statement-fidelity and corrected-fence inputs read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/_index.md`,
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`,
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse.md`,
+  the carry-collapse evidence index, and its `profile.json` and
+  `profile_B.json` witness data.
 - Frozen claim ledger read: `math/lemmas.md`.
 
 Every listed artifact was extracted from the pin with `git archive`; no lot
@@ -157,6 +174,43 @@ arrival existed, the subscription table remained empty, and no message body
 was opened. The path-limited Lot-4 extraction printed the exact pin and eight
 files; the durable harness independently re-extracted the full commissioned
 route tree before every author and verifier leg.
+
+Lot 5 repeated the four checks before judgment. PREPARE printed a
+committed-clean state, `NO_MERGE_HEAD`, and no hash in
+`git log --merges main.collatz.g0..HEAD`; the merge-base was again exactly
+`1e851280c914a128a068a7a82fccfd129f5d9e4b`. The pin resolved, and
+`git archive <pin> | tar -t` printed a successful whole-archive extraction.
+The subscription command again printed only
+
+```text
+sub_id,node,target,channel,created_at
+```
+
+EXECUTE's sealed-inbox listing printed `0 unread (0 total; --all shows
+everything)` and `[]`, so there was no KILL/STOP directive or other arrival
+and no body was opened. The first path-limited extraction printed the exact pin
+and seven files; five corrected-fence/profile inputs and the parent route index
+were then extracted from that same pin. Finally, the durable harness performed
+a fresh cold extraction and printed `status=archive-extracted` before either
+author or verifier code ran. No Lot-5 byte was read from a working tree.
+
+The post-filing isolation recheck read the complete command output once more.
+Its status listed only the report, record, memory, plan, extractor, and Lot-5
+harness under this node's authorized surface; `MERGE_HEAD` was absent and the
+merge-log interval remained empty. It printed
+
+```text
+merge_base=1e851280c914a128a068a7a82fccfd129f5d9e4b
+pin_resolved=fcd08fb40b8834aa267eda51b37269f495dc6fba
+archive_entry_count=13273
+sub_id,node,target,channel,created_at
+0 unread (0 total; --all shows everything)
+[]
+```
+
+An explicit jurisdiction scan reported ten changed paths and an empty
+`outside_write_surface` list. Thus the final uncommitted state is exactly the
+delivered node-local filing awaiting COMMIT, not an isolation breach.
 
 ## Lot 1 — (a) Claim restated in the verifier's own words
 
@@ -1441,20 +1495,353 @@ This verdict moves no tier and does not refute the surviving mathematical
 fragments. The commissioner decides whether repairing the one-line exit gate
 is sufficient for a regrade.
 
-## Lot 5 — m=3 corner pin
+## Lot 5 — (a) Claim restated in the verifier's own words
 
-Pending. Docket order forbids beginning this lot before lot 4 is filed.
+At a positive cell, write a shortcut-parity profile as positive odd and even
+runs
+
+\[
+ (k_1,e_1),\ldots,(k_M,e_M),\qquad
+ \sum k_i=K,\quad \sum(k_i+e_i)=A,
+\]
+
+and put \(\Delta=2^A-3^K\). Rotating to block \(p\), the page groups the
+positive closure lift into \(\Sigma_p\). If
+\(0<\Sigma_p<\Delta\) at any rotation, divisibility by \(\Delta\) is
+impossible. The commissioned Lot-5 claims are:
+
+1. `check_m3_corner_rung.py` gives an elementary complete case split for the
+   “\(m=3\) corner rung”: all three rotations of a survivor satisfy one of
+   three eased deficit inequalities, all \(3^3=27\) systems are infeasible at
+   the exact corner cell, and therefore every claimed \(m=3\) corner word
+   undershoots somewhere. It also records four exact toy censuses and an
+   honest negative-cell twin.
+2. `walk_record_witness_test.py` classifies two preserved profiles through the
+   cyclic deficit walk. The route says all 368 rotations of the two
+   184-profile-block inputs survive undershoot, with 4 through 180 terms above
+   the conservative threshold in each rotation.
+3. The route's corrected fence says **universal corner undershoot is false at
+   \(m=92\)**: one positive 92-block profile survives every one of its 92
+   rotations. The page further says that 92 rational certificates and all
+   8,464 term exponents were checked by two independent exact verifiers.
+
+The authoritative rung convention is L370's. Its odd-map word-rung counts
+cyclic maximal blocks of exponent letters at least 2 whose start is preceded
+by a letter 1; an all-\(\ge2\) word has rung 0. This is not the same statistic
+as the number \(M\) of positive shortcut-parity profiles. Statement fidelity
+to that convention is part of the commissioned claim, not an optional change
+of notation.
+
+## Lot 5 — (b) Audit checklist verdicts
+
+### Canonical and named failure modes
+
+| checklist mode | verdict |
+|---|---|
+| “almost all” upgraded to “all” | **Refuted at the rung quantifier.** The checker proves an all-statement only over exactly three positive shortcut-profile blocks. L370 word-rung 3 also contains profiles with more than three such blocks. |
+| induction presupposing termination | **Not applicable.** No trajectory induction is used. |
+| probabilistic/averaging heuristic as proof | **Not found.** The checker, verifier, and profile classifications are deterministic. |
+| circular use of a Collatz-equivalent statement | **Not found.** The corner calculation is conditional on a profile and the fixed cell; L526 is not assumed. |
+| exceptional sets dropped from density | **No density occurs, but a domain stratum is dropped.** Adjacent odd-map letters \(\ge2\) merge under L370 while remaining separate shortcut-profile blocks. Those words are absent from the 27-case inventory. |
+| 2-adic conjugacy misuse | **Not applicable.** The word conversion is a direct parity-gap calculation, not a shift conjugacy. |
+| finite verification presented as universal proof | **The actual three-profile-block corner result survives.** Its 27 cases are the complete finite disjunction after the stated relaxation. The separate “two independent exact verifiers” claim for the 92-rotation witness is not reproducible from the commissioned tree. |
+| relaxed/averaged system substituted for an orbit | **Not found.** The eased inequalities are used in the sound direction: infeasibility of a survival-favouring relaxation excludes the narrower three-profile-block system. |
+| model-class transport instead of entailment | **Not applicable.** No axiom extension is classified. |
+| finite instances promoted to an infinite-family uniform bound | **Not found in the surviving fragment.** The page keeps toy censuses, the exact corner cell, and the posed \(m\ge92\) bulk instrument separate. |
+| consequence sentences as independent claim surfaces | **Two consequences fail independently.** “Every \(m=3\) corner word” does not follow under L370's rung definition, and the stated from-directory/exact witness rerun is false. The narrow \(m=92\) fence itself is scoped honestly. |
+| sequence quantifier missing an inventory bound | **Refuted.** “\(m=3\)” lacks the required inventory translation from L370 blocks to the checker's positive shortcut-profile blocks. The exact four-block corner profile in part (d) witnesses the omitted inventory. |
+| reproducibility note | **Refuted.** The evidence index says to run both scripts with `python3` from the directory, but the witness script reads a hard-coded external scout worktree. A cold frozen-only run exits 1. Its “Exact arithmetic” statement is also contradicted by `math.log2(...float...)`. |
+| verdict words abbreviated ambiguously | **Satisfied here.** The verdict is written `refuted-as-stated` in full. |
+| capped bracket routine fails silently | **Not found in the main checker.** Its exact series has a proved tail and all normal-command failures raise. The witness script has no cap failure, but its floating-point enclosure is not a certificate as advertised. |
+| harness leg has no failing input | **Author corner gate survived; verifier controls all bite.** Making all 27 corner cases feasible triggers the existing assertion and exit 1. Each of the verifier's six controls fails exactly one named leg. |
+
+No orbit-ensemble statistic occurs. Clause-to-evidence coverage was checked at
+the L370 conversion, corner disjunction, exit gate, cold witness rerun,
+184-profile classification, and 92-fence scope. The first, fourth, and sixth
+surfaces expose statement/evidence defects rather than being hidden by the
+surviving numerical outputs.
+
+### Commissioned high-risk surfaces
+
+| surface | verdict |
+|---|---|
+| fidelity to L370 | **Refuted.** A positive profile converts to the odd-map exponent word \([1]^{k_1-1}(e_1+1)\cdots[1]^{k_M-1}(e_M+1)\). Hence its L370 rung is the number of \(k_i>1\), except the all-\(k_i=1\) case has rung 0. The checker instead fixes \(M=3\). |
+| materiality of the count mismatch | **Refuted by an exact finite witness.** At \((K,A)=(13,21)\), the six-profile-block input in part (d) has L370 rung 3 and no undershooting rotation, although the author correctly prints 1,386/1,386 undershot among its different, exactly-three-profile-block class. |
+| author's actual three-profile-block corner claim | **Survived independently.** With the coarser certified bounds \(\log_2 3<317/200\) and \(W<74\), exact vertex enumeration found no feasible vertex in any of the 27 relaxed systems. |
+| checker exit gating | **Survived for the stated command.** The central `n_feas == 0` assertion is reached from `main`; a planted all-feasible result exits 1. The gate is assertion-based and therefore disappears under `python -O`, which the stated command does not request. |
+| witness test independence from the checker | **Code-independent but not a second m=3 verification.** It neither imports nor calls the checker and recomputes deficits separately. The scripts share the `atanh_brackets` primitive, and the witness script addresses two \(M=184\) profiles, not the m=3 case. |
+| walk-record figures | **Survived a stricter rerun.** An alternative \(\ln3=\ln2+2\operatorname{atanh}(1/5)\) rational enclosure, with no float, reproduced 184/184 survivors on each profile, zero undershoots or ambiguities, and the 4..180 exceedance range. Both profiles have L370 word-rung 184. |
+| witness rerun interface | **Refuted.** Frozen lines 27--28 hard-code another worktree. A frozen-only open guard reaches that path and raises `PermissionError`; the script has no relative fallback. A relocation-only diagnostic reproduces the intended 368/368 output but does not repair the pinned command. |
+| \(m=92\) falsification scope | **Scoped honestly, evidence receipt missing.** The exact corrected sentence is on `wrap_undershoot_stratification/_index.md` and mirrored in `routes/_index.md`: universal **undershoot** is false for the 92-block class. It does not assert a closing profile or a Collatz counterexample. The commissioned evidence directory contains only its index and the two m3-corner scripts; neither a 92-block profile nor either claimed verifier is preserved there. |
+| toy and twin outputs | **Reproduced.** The author command printed the four exact censuses, zero closures, the two 17-cycle rotations at the negative twin, grouped sums 139 and 695, and no false kill. These do not repair the rung mismatch. |
+| sign and barrier fences | **Survived.** The positive-cell size argument is not transported to the negative twin, the route concedes its mod-\(\Delta\) face, and the unhandled \(m\ge92\) enemy stratum remains a posed gap. No L5/L118/L167 crossing occurs. |
+
+### Whole-page section inventory
+
+| pinned section | whole-section verdict |
+|---|---|
+| mechanism | The positive grouped-form undershoot implication is sound as conditional size arithmetic. The grouped-form identity remains a GAP in the page's own end-to-end map, so no minted carrier is silently claimed. |
+| exhaustive censuses and universal-corner sentence | The four exactly-three-profile toy censuses reproduce. The corrected \(m=92\) sentence is narrow, but its advertised 92 certificates/two verifiers are absent from the evidence tree. |
+| stratifier and posed bulk problem | Scope is honest: the no-undershoot enemy stratum is nonempty in the preserved \(M=184\) data and the bulk instrument remains a gap. |
+| end-to-end map | L1/L2/L371/L119 stand at the cited tiers. The grouped identity and bulk instrument stay explicitly unproved; no gap is consumed as support. |
+| lens, twin, and fences | The sign restriction and barrier fences survive. |
+| m=3 corner rung | **Refuted as an L370-rung statement; survived only after weakening “m=3” to “exactly three positive shortcut-profile blocks.”** |
+| carry-collapse kill-test answer | Properly concedes the mod-\(\Delta\) instrument and retains only integer size arithmetic. |
+| walk-record stratifier | The 368/368 mathematical classification survives exact independent recomputation. Its from-directory and exact-arithmetic reproduction claims fail. |
+| evidence indices | **Refuted.** The first script reruns, but “run both from this directory” is false and the tree does not carry the page's claimed 92-rotation certification. |
+
+## Lot 5 — (c) Weakest steps re-derived
+
+### 1. L370 rung versus positive shortcut-profile count
+
+For one shortcut block \(1^{k_i}0^{e_i}\), the corresponding odd-map
+exponent letters are
+
+\[
+ \underbrace{1,\ldots,1}_{k_i-1},\ e_i+1.
+\]
+
+There is exactly one letter \(e_i+1\ge2\) per positive shortcut-profile
+block. It begins a new cyclic maximal \(\ge2\) block precisely when
+\(k_i>1\); if \(k_i=1\), it is adjacent to the previous \(\ge2\) letter.
+Therefore
+
+\[
+ m_{\mathrm{L370}}(w)=\#\{i:k_i>1\},
+\]
+
+unless every \(k_i=1\), in which case the no-ones exponent word has the
+stipulated rung 0. The checker fixes the *number of pairs* to three in both its
+toy enumeration and its six-variable corner system. It never performs this
+conversion.
+
+The omission already occurs at the exact corner. Put
+
+\[
+\begin{aligned}
+(k_1,k_2,k_3,k_4)&=(2,2,205632218873398596251,1),\\
+(e_1,e_2,e_3,e_4)&=(1,1,1,120287136981023372106).
+\end{aligned}
+\]
+
+The sums are exactly \(K\) and \(A-K\); three and only three \(k_i\) exceed
+1, so this is an L370-word-rung-3 corner profile with four positive shortcut
+blocks. It is outside every one of the checker's 27 systems.
+
+### 2. The actual three-profile-block corner result by a disjoint method
+
+Let \(\delta=\log_2 3\), \(g_i=e_i-(\delta-1)k_i\), and
+\(\eta=\sum g_i=A-\delta K\). For a pivot \(p\), the three grouped terms
+have deficits
+
+\[
+ k_p+g_{p+1}+g_{p+2},\qquad k_p+g_{p+2},\qquad k_p.
+\]
+
+If \(\Sigma_p\ge\Delta\), one of three positive terms is at least
+\(\Delta/3\); using \(\Delta=2^{A-W}\), that term's deficit is at most
+\(c=W+\log_2 3\). This gives exactly the page's `a`, `b`, or `c` disjunct at
+each pivot.
+
+The verifier enclosed \(\ln2\) by \(2\operatorname{atanh}(1/3)\) and
+\(\ln3\) by \(\ln2+2\operatorname{atanh}(1/5)\), rather than the author's
+direct \(2\operatorname{atanh}(1/2)\) route. Exact tails certify
+\(73<W<74\); the integer comparison \(3^{200}<2^{317}\) certifies
+\(\delta<317/200\). Thus replacing \(c\) by
+\(74+317/200\) and every \(\delta\) by its upper bound only enlarges the
+survival systems.
+
+After substituting \(k_3=K-k_1-k_2\) and
+\(e_3=A-K-e_1-e_2\), each case is a compact rational polytope in four
+variables. A nonempty compact polytope has a vertex. The harness enumerated
+every four-active-constraint choice, solved each \(4\times4\) system by exact
+Gaussian elimination, and found no feasible vertex in all 27 cases. This
+does not share the author's Fourier--Motzkin elimination bug class. It proves
+the author's actual \(M=3\) corner fragment while leaving the L370 scope
+failure untouched.
+
+### 3. The walk record and the corrected \(m=92\) fence
+
+For \(M\) positive shortcut blocks, the deficit of term \(j\) in rotation
+\(p\) is
+
+\[
+ d_j(p)=k_p+\sum_{i\text{ strictly after }j} g_i.
+\]
+
+A conservative single-term certificate is
+\(d_j(p)<W-1\), while
+\(\min_jd_j(p)>W+\log_2 M\) certifies total undershoot. Applying exact
+rational \(\delta,W\) intervals directly to the two pinned JSON profiles
+gave, on each, 184 surviving rotations, none undershooting or ambiguous, and
+16,497 total certified exceeding-term incidences with per-rotation range
+4..180. This independently validates the numbers the relocation-only author
+run prints.
+
+Those are \(M=184\), L370-rung-184 profiles. They are not the page's separate
+92-block counterexample. The latter sentence only refutes the universal
+undershoot classifier at rung 92; it does not establish closure. The page
+carries that corrected fence in the right scope, but the commissioned tree
+does not carry the claimed 92 profile or either advertised verifier, so the
+certification sentence cannot be rerun from the frozen artifact.
+
+## Lot 5 — (d) Strongest refutation attempted
+
+The strongest statement-fidelity attack succeeded, with an exact material
+witness. At the toy cell \((K,A)=(13,21)\), take
+
+\[
+ k=(1,1,1,3,3,4),\qquad e=(1,1,1,2,1,2).
+\]
+
+Directly scanning the 21 shortcut letters—not using the author's grouped
+formula—gives an odd-map exponent word of L370 rung 3 and six positive
+shortcut-profile blocks. Here
+
+\[
+ \Delta=2^{21}-3^{13}=502829,
+\]
+
+and the six exact rotated grouped sums are
+
+\[
+ 5314413, 4111517, 3209345, 633179, 581385, 506257.
+\]
+
+Every one is strictly larger than \(\Delta\). Thus no rotation undershoots.
+This does not contradict the author's printed 1,386/1,386 census: that census
+is correct for the different inventory \(M=3\). It proves that replacing
+L370's word-rung by \(M\) changes the tested statement and can change the
+verdict. Together with the exact four-block corner input in part (c), it makes
+the statement-fidelity gap load-bearing rather than terminological.
+
+Two evidence attacks also succeeded:
+
+- `walk_record_witness_test.py:27-28` names a machine-specific scout worktree.
+  In a frozen-only run, the first profile open raises `PermissionError` and
+  exits 1. The evidence index's from-directory instruction is therefore false.
+  Lines 71--78 also use binary floats despite the script's “Exact arithmetic”
+  claim. An exact verifier reproduces the intended figures, so these are
+  interface/certification refutations rather than refutations of 368/368.
+- `wrap_undershoot_stratification/_index.md:53-58` claims 92 rational
+  certificates checked by two independent exact verifiers. The complete
+  commissioned evidence tree has only four files: its index plus the two
+  m3-corner scripts and their sub-index. The witness script reads the two
+  184-block JSON files; it contains no 92-certificate leg. The corrected
+  universal-undershoot fence is precise, but the claimed frozen certification
+  is absent.
+
+The strongest attack on the actual \(M=3\) corner inequality failed: the
+independent, coarser vertex computation still empties all 27 cases. The
+strongest exit-gate attack also failed under ordinary Python: forcing all cases
+feasible reaches the central assertion and exits nonzero.
+
+## Lot 5 — (e) Dependency check
+
+The sanctioned live-parent ledger read at verdict filing reports:
+
+- **Load-bearing route rows:** L1 and L2 are `proved`, tier 2; L371 and L119
+  are `proved`, tier 1. None has `standing: stale`. They supply the cycle-word
+  object, closure/cell threshold, and already-held low-rung exclusion cited by
+  the route map.
+- **Statement-fidelity authority:** L370 is `proved`, tier 1, with no stale
+  mark. Its ledger text is the controlling word-rung definition. The report
+  cites it rather than attempting to redefine the rung.
+- **Fences:** L5, L118, and L167 are `proved`, tier 1, with no stale mark. The
+  surviving size arithmetic crosses none of them.
+- **Target and later context:** L526 remains open. L573, L618, and L619 are
+  tier 0 and are not used. The raw `profile.json` inputs are independently
+  checked for cell totals and walk classification; no unverified theorem from
+  `carry_collapse.md` is consumed to obtain the 368/368 result.
+
+The route's tier-0 `unconditional_corner_m_floor` lead is navigation/context,
+not a premise of the elementary three-profile calculation; L119 itself already
+subsumes the low rung at tier 1. Part (e) therefore passes for every surviving
+fragment. Lot 5 falls on its own domain identification and evidence contracts,
+not on an external tier-0 dependency and not on an earlier claim in this batch.
+
+## Lot 5 — harness, route disjointness, and rerun
+
+The preserved harness is
+`harness/lot5_m3_corner_pin/`. Run from the repository root:
+
+```text
+PYTHON=python3 bash .fractal/main.collatz.g0.verify_pool9/harness/lot5_m3_corner_pin/rerun.sh
+```
+
+Author corner route: direct log enclosure plus Fourier--Motzkin elimination of
+27 six-variable cases. Verifier corner route: a different log identity,
+survival-favouring coarse rational constants, two sum substitutions, and exact
+four-dimensional vertex enumeration. Author toy route: grouped-profile carry
+form. Verifier fidelity route: build the shortcut word, scan its carry
+letter-by-letter, convert cyclic odd-position gaps to L370 letters, and rotate
+the word itself. These routes do not share the respective elimination or
+block-identification bug classes.
+
+The cold run printed the decisive receipts:
+
+```text
+author_checker_exit=0
+RESULT PASS: m=3 corner undershoot kill reconstructed and verified (...)
+author_checker_control_exit=1
+author_walk_cold_exit=1
+RESULT: walk-record classification complete; 368/368 rotations survive, 0 undershoot, 0 ambiguous
+checks=6 failures=0
+word_rung_scope_refuted=true
+walk_cold_rerun_refuted=true
+m92_certificate_preserved=false
+page_verdict=refuted-as-stated
+status=pass
+verifier_controls=6 detected=6
+frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+lot5_verdict=refuted-as-stated
+status=pass
+```
+
+Named verifier failing inputs:
+
+1. `fidelity_wrong_witness`: decrement the final odd-run in the exact toy
+   witness; only the word-rung fidelity leg fails its cell/sigma receipt.
+2. `corner_analogue`: replace the corner by the feasible analogue
+   \((13,21)\); only the all-27-infeasible corner leg fails.
+3. `checker_gate_suppressed`: replace the observed planted-failure exit by
+   zero; only the author exit-gate leg fails.
+4. `walk_path_rebased`: remove the hard-coded-worktree defect; only the cold
+   reproducibility-refutation leg fails.
+5. `profile_total_shift`: add one to the first \(k\) in one JSON profile; only
+   the exact walk-classification/cell-total leg fails.
+6. `scope_broadened`: broaden the corrected 92 fence beyond universal
+   undershoot; only the falsification-scope leg fails.
+
+Every control printed its unique expected failed leg, all other legs
+`pass=true`, and `status=control-detected`.
+
+## Lot 5 — verdict
+
+**Verdict: refuted-as-stated.** The page's elementary computation survives for
+exactly three positive shortcut-profile blocks, its ordinary-Python exit gate
+flips, and the 368/368 walk figures survive a float-free exact rerun. But that
+profile count is not L370's word-rung; exact corner and toy witnesses expose a
+material omitted domain. Independently, the pinned witness script cannot be
+run from a cold extraction as instructed, and the page's advertised
+92-rotation certificate/two-verifier record is not preserved in its evidence
+tree.
+
+This verdict does not refute the three-profile-block inequality, the narrow
+statement that universal undershoot at \(m=92\) is false, or the two
+184-profile walk classifications. It moves no tier. The commissioner decides
+which repaired fragments merit a new pass.
 
 ## Verification ordering and batch-internal citations
 
-The binding order is lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
+The binding order was lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
 claim. Lot 2 was verified after Lot 1 and re-derived the only lot-1 fragment it
 names, so it does not depend on Lot 1's refuted conjunction. Lot 3 consumes no
 earlier lot: it re-derives its state law and census data from the frozen
 definitions. Lot 4 consumes no earlier lot; the relative-phase wall's use of
-the sieve is the reverse dependency direction. Lot 5 will treat earlier
-results only at the standing earned in this same report; no citation cycle is
-permitted.
+the sieve is the reverse dependency direction. Lot 5 consumes no earlier batch
+claim: it uses the tier-1 L370 definition and independently reconstructs the
+profile arithmetic. There is no citation cycle.
 
 ## Pooled verdict summary
 
@@ -1464,11 +1851,11 @@ permitted.
 | 2 | relative_phase_wall | **refutation-failed** |
 | 3 | conductor_orbit admission price and state-interval law | **refuted-as-stated** |
 | 4 | small-order strata sieve | **refuted-as-stated** |
-| 5 | m=3 corner pin | pending |
+| 5 | m=3 corner pin | **refuted-as-stated** |
 
-## Debts
+## Completion state
 
-Lot 5 remains to be verified in the next EXECUTE pass. The final
-filing must repeat the live parent-ledger dependency read, run the steward gate
-battery, post the whole-docket verdict/spend table, and finish the node in that
-same final iteration.
+All five commissioned lots are filed, every lot has a cold disjoint harness
+leg with demonstrated negative controls, and no verification lot remains open.
+The report asserts no promotion. The commissioning parent grades the filings
+and the root countersigns any tier action.

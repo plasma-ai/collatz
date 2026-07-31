@@ -303,3 +303,105 @@ updated: 2026-07-31T15:25:27Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Fable 5 (claude-fable-5) — 2026-07-31T19:17 UTC — 108.5
+
+- **Central product:** the lot-5 verdict filing — `report/report.md` Lot 5
+  parts (a)–(e) + harness section + verdict **refuted-as-stated** for the
+  m=3 corner pin (the checker's "m = 3" fixes exactly three positive
+  shortcut-profile blocks, which is not L370's word-rung; the surviving
+  fragments — the M=3 27-case corner infeasibility, the ordinary-Python
+  exit gate, the 368/368 walk classification, the narrow m=92 fence — are
+  preserved as survived); the whole-docket reconciliation (report header,
+  pooled verdict table, batch-citation section, completion state), updated
+  `RECORD.md` with lot 5 Filed and no Pending, terminal `memory/state.md`,
+  the disjoint harness `harness/lot5_m3_corner_pin/`, and `extract.sh`
+  extended with the frozen route tree and corrected-fence/profile inputs.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** every load-bearing surface reproduced fresh. (1) The stated
+  rerun command (`PYTHON=python3 bash
+  .../harness/lot5_m3_corner_pin/rerun.sh`) exited 0 from my own
+  invocation: pin echoed, `status=archive-extracted` before any code ran,
+  author checker `RESULT PASS` with censuses 0/6, 117/126, 1386/1386,
+  197340/197340, gate control exit 1, cold walk exit 1, relocation
+  diagnostic 368/368, verifier `checks=6 failures=0` with
+  `word_rung_scope_refuted=true`, `walk_cold_rerun_refuted=true`,
+  `m92_certificate_preserved=false`, `page_verdict=refuted-as-stated`;
+  `verifier_controls=6 detected=6`, each control failing EXACTLY its named
+  leg (fidelity_wrong_witness → word_rung_fidelity with genuinely
+  undershooting perturbed sigmas 275401 < Δ; corner_analogue →
+  three_profile_corner; checker_gate_suppressed → author_exit_gate with
+  effective exit 0; walk_path_rebased → walk_reproducibility;
+  profile_total_shift → walk_classification; scope_broadened →
+  falsification_scope). (2) The decisive fidelity witness verified MY OWN
+  WAY, bypassing the harness: my own parity-word construction, my own
+  cyclic odd-gap letter conversion, my own rung count applied to L370's raw
+  definition (not the k_i>1 formula) gave word `2221131121113`, rung 3,
+  M=6 at (13,21); my own raw rotated carry sums, shifted by the page's own
+  Σ convention read from frozen checker bytes (`Sigma = (S_rot+Δ) >>
+  k_pivot`, lines 220–224), equal the report's six figures exactly
+  (5314413, 4111517, 3209345, 633179, 581385, 506257), all > Δ = 502829 —
+  no rotation undershoots, so the M-vs-rung inventory change is material,
+  not terminological; the corner 4-block witness's cell sums (Σk = K exact,
+  Σe = A−K exact) and rung 3 confirmed by my own arithmetic. (3) My own
+  derivation confirms the conversion lemma m_L370 = #{i: k_i > 1} (block
+  (k_i,e_i) → letters [1]^{k_i−1}, e_i+1; the ≥2 letter starts a maximal
+  cyclic block iff preceded by a 1 iff k_i > 1), with the no-ones
+  degenerate case honestly handled. (4) Statement fidelity from my own
+  frozen extraction: the route page's "m = 3 corner rung" section trades in
+  L119/L370 rung currency ("L119 carries m <= 91 there"); the checker fixes
+  M=3 (six variables k1..e3, compositions into exactly 3 parts); the
+  evidence index literally says "Run both with python3 from this directory"
+  while frozen `walk_record_witness_test.py:27-28` hard-codes
+  `/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.scout2` with no
+  fallback; the script's "Exact arithmetic" docstring sits over
+  `math.log2(float)` W-bands at lines ~71–78; the m=92 fence sentence with
+  "92 rational deficit certificates checked by two independent exact
+  verifiers" is on the route page and mirrored in `routes/_index.md`, and
+  my own pin-wide `git grep` + `tar -t` listings confirm no 92-certificate
+  artifact exists in the route's evidence tree (exactly 4 files) or the
+  carry_collapse door tree (index, main.py, two 184-block profiles,
+  resolution_addendum.py); the only other textual hits are scout2's node
+  memory and unrelated pages. (5) The checker's exit gate read from frozen
+  bytes: `assert n_feas == 0` at line 424 reached from leg D,
+  `sys.exit(main())`; the report's python -O caveat is honest, and the
+  harness demonstrates the gate flips (planted all-feasible → exit 1).
+  (6) (e) re-checked against the LIVE parent ledger
+  (`git show main.collatz.g0:math/lemmas.md`): L1 proved tier 2, L2 tier 2,
+  L119 tier 1, L370 tier 1 (the controlling word-rung definition, quoted
+  faithfully in (a)), L371 tier 1, L5/L118/L167 tier 1 fences, L526 open,
+  L573/L618/L619 tier 0 uncited as support, zero `standing: stale` marks —
+  agrees with the filing. (7) Contract sweep against the frozen
+  `wiki/nodes/verify.md` (my own extraction): (a)–(e) complete, the (b)
+  table's 16 rows map one-to-one onto the 8 canonical modes + 8 named
+  patterns, three weakest steps re-derived (the conversion lemma, the
+  disjoint vertex-enumeration corner proof, the walk/fence scope), the
+  strongest attack exhibited with exact witnesses (and it succeeded —
+  stated plainly), verdict word in full, no tier move, batch-internal
+  citation ordering filed, independence section extended with lot 5's four
+  PREPARE checks and the post-filing recheck (merge-base
+  `1e851280c914a128a068a7a82fccfd129f5d9e4b` invariant — matches my own
+  PREPARE read this iteration), RECORD.md lot 5 Filed with the pooled
+  five-lot filing paragraph, report header and completion state reconciled
+  to whole-docket DELIVERED content, `memory/state.md` terminal with no
+  forward-looking lines. (8) Fence check: `git status --porcelain` shows
+  only node-tree paths (report/, harness/, RECORD.md, memory/, plans/) —
+  no corpus surface touched. Quality notes, not defects: the report's
+  "grouped sums" figures are in the page's Σ = (S_rot+Δ)>>k_p convention
+  (my raw-ρ recomputation initially differed until I read the convention
+  from the frozen checker — the report's figures are exact in the page's
+  own currency); the walk-record legs share the `atanh_brackets` primitive
+  between the two author scripts, which the report itself discloses in its
+  (b) independence row.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+  empty-stream hash — the whole product lives under the node tree, which
+  the token excludes by design; no corpus surface changed; same token as
+  the lot-1/2/3/4 passes for the same reason). Exact command run, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

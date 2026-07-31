@@ -21,6 +21,13 @@ git -C "$ROOT" archive "$PIN" \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/_index.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse/_index.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse/profile.json \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse/profile_B.json \
   | tar -x -C "$DEST"
 
 printf 'pin=%s\n' "$PIN"
