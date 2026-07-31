@@ -5,7 +5,7 @@ desc: |
   FIRST act every iteration is to read this file's standing rules,
   BEFORE any git command beyond recording the PRE_MERGE hash.
 created: 2026-07-31T11:54:24Z
-updated: 2026-07-31T17:39:32Z
+updated: 2026-07-31T19:35:00Z
 ---
 
 # state
@@ -69,11 +69,22 @@ updated: 2026-07-31T17:39:32Z
   retire at return; this tranche is final absent NEW survey ground
   exposed by this node's own graded rows; ledger terminal-clean at
   return exactly as now held; the SURVEY seat-holding rule stays
-  binding on the fan-out. Context to read at the next PREPARE
-  merge: theta genre closed at the parent (eighth amendment, the
-  Q(t) >= N(t) walling brick); the R3 crew is at sea
-  (branch `main.collatz.g0.r3_pushforward`, pin 205a1e80) with this
-  node's falsifier sharpening in its seed intel.
+  binding on the fan-out. Standing context: theta genre closed at
+  the parent (eighth amendment, the Q(t) >= N(t) walling brick); the
+  R3 crew is at sea (branch `main.collatz.g0.r3_pushforward`, pin
+  205a1e80) with this node's falsifier sharpening in its seed intel.
+  **TERMS EXECUTED — the node stands retired**: both licensed legs
+  ran whole — the scoped fan-out (graded into `leads.md`, 16 rows,
+  universal_ladder_lemma the headline) and the grade/filing pass
+  (the full docket executed; every FILING DEBT row carries its
+  CLEARED/PRESERVED mark inline; gates green). Ledger
+  terminal-clean; nothing surveyed is ungraded, nothing graded is
+  unfiled from its target's ladder (door-adjacent
+  spacing_shelf_exhaustion deliberately left to the parent's pen,
+  named in the handoff). The retirement handoff with whole-tranche
+  arithmetic and the one open question for the parent (whether the
+  universal-ladder re-scope — displacement as the route's whole live
+  surface — is NEW survey ground) is the outbox's closing record.
 - Commission: G0 scout (third commission), parent/consumer
   `main.collatz.g0`. Target front: L526 (no nontrivial T-cycles,
   tier 2), the corner_window door's residue half.
@@ -156,7 +167,15 @@ updated: 2026-07-31T17:39:32Z
   full wind-down/handoff — then the parent RE-ARMED at return
   (+$200, cap 500; see the RE-ARMED bullet at the top of Position
   for the scoped license and terms). The licensed fan-out is live
-  again, re-aimed by the directive.
+  again, re-aimed by the directive. MARK: the fan-out leg is now
+  CONSUMED — the scoped re-survey ran full-width (wf_efb7f134-dd4,
+  5/5 verified, seat held; iteration recorded whole at $94.84, no
+  NULL rows) and graded into `leads.md` (the oriented-object scoped
+  re-survey section, 16 rows, universal_ladder_lemma the headline);
+  the grade/filing pass (measured shape $43.27–44.05) executed the
+  named FILING DEBT docket whole, and RETIREMENT per the terms is
+  the node's standing state. No further fan-out: license consumed
+  and terms final absent a parent re-arm against new survey ground.
 - Parent adjudications CONSUMED (msg FF0C5A25) — binding filing
   facts: THETA GENRE CLOSED at the parent's deck (the overlap lemma
   proved census-free at (7,5); F_s(0)=1 gives Q(t) >= N(t)
@@ -237,6 +256,19 @@ updated: 2026-07-31T17:39:32Z
   falsified-as-stated (power-of-two nonclosure minimizers; quantifier
   defect recorded in the ledger, ledger-resident).
   global_relation_transfer dead (folds into the sieve trichotomy).
+- Re-survey harvest FILED (the licensed grade/filing pass; marks
+  inline in `leads.md`): universal_ladder candidate proof +
+  adversarial notes + audit at
+  `routes/carry_spectrum_order_gaps/evidence/` (re-run exit 0 from
+  the filed location); the route entry carries the MIXED risk answer
+  and the displacement re-scope; new leads entries
+  `deviation_depth_decomposition/` (with breadth_results.json as
+  recorded artifact), `ostrowski_interleaving_law/`,
+  `merge_renorm_gap_functional/`, `gap_quantum_cgvz_transport/`,
+  `shmerkin_flattening_ceiling/` (the last three = not-probed specs
+  preserved at retirement with pre-registered kills). Five sketch
+  maps adjudicated NOT rival maps (all decompose g1's residue half
+  through the carry_spectrum route); no fifth map filed.
 
 ## Infrastructure facts
 

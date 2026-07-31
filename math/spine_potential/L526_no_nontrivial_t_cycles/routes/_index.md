@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T17:24:06Z
+updated: 2026-07-31T19:46:03Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -41,8 +41,12 @@ the p-adic depth wall leaves as sole survivor. Kill condition
 answered negatively at toys: near-target windows are nowhere
 A-independent, x-blind, or rank-determined — an (A, |Delta|)-
 addressed anchor-free shape plus the target's displacement in its
-rank gap. Posed: a one-sided near-target gap bound that never
-evaluates membership.
+rank gap. A candidate universal-prefix lemma (author-recorded,
+audit pending) resolves the shape layer at the demand: below cap
+pressure the normalized ladder is universal, so the route's live
+content is the displacement layer against a universal ruler.
+Posed: a one-sided near-target gap bound that never evaluates
+membership.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
 z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the

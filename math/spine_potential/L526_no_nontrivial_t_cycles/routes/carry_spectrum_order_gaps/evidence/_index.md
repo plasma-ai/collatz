@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-07-31T16:58:43Z
+updated: 2026-07-31T19:47:01Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence
@@ -47,6 +47,24 @@ target scans at upper-convergent cells.
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/probe.py|probe.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/run.log|run.log]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_adversarial|universal_ladder_adversarial]]: Same-author refutation-first notes on the universal-prefix
+candidate proof: the dependency chain, the attacks attempted, and
+the surviving scope caveats. Not the independent fresh-context
+audit a tier change requires.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_audit.py|universal_ladder_audit.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_audit_results.json|universal_ladder_audit_results.json]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_audit_run.log|universal_ladder_audit_run.log]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma|universal_ladder_lemma]]: Author-produced candidate elementary proof (tier 0, audit pending)
+that the normalized carry spectrum below the first cap
+B = min(B_H, B_L) is the universal ladder U ∩ [0, B) independent
+of (A, K), with the corner corollary: eight explicit universal
+rungs sit between every live corner target and the cap, so the
+one-sided window shape at every live target is completion-blind.
 
 ***
 

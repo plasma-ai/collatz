@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T17:00:37Z
+updated: 2026-07-31T19:46:03Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -97,6 +97,15 @@ per stratum). Bounds the opposite-symbol route. Reopen for a
 reduction making the target class two-term-reducible, or an
 additive-multiplicative bridge with a named sign-site.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/deviation_depth_decomposition/_index|deviation_depth_decomposition/]]: Open lead: the exact deviation-depth decomposition of the one-sided
+near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
+the decoder tautology quarantined in the single FA term and the
+deviation obligations D_p living at explicit orbit functionals OFF
+the multiple lattice. Verified 608/608 on the exhaustive A <= 11
+battery including all 23 twin hits. A crude depth-2 closure
+forecast is falsified; the refined pose is a barrier argument on
+the bounded-depth obligation family that needs no closure.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/franklin_involution_closure_fibers/_index|franklin_involution_closure_fibers/]]: Open lead (wild-card lane): a Franklin-style sign-reversing
 involution on enriched closure fibers targeting N_0 = 0 by the
 pentagonal mechanism. The necklace-local instantiation is exactly
@@ -117,6 +126,14 @@ dividing the admissible hit count. Exact lemma survived toy
 exhaustion; the dihedral (reversal) upgrade is killed by an exact
 twin witness. Upgrade path: a phase-specific upper bound beating the
 quantum.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/gap_quantum_cgvz_transport/_index|gap_quantum_cgvz_transport/]]: Open lead, not yet probed: test whether consecutive carry-spectrum
+gaps admit a bounded-quantum law — every gap a signed sum of at
+most r terms 3^a·2^b — transporting the Cobeli–Groza–Vâjâitu–
+Zaharescu difference-set structure to the bespoke spectrum. Either
+outcome files: a bounded law is a structural handle; an unbounded r
+is a clean wall killing all fixed-template gap-arithmetic
+proposals. Cheap exhaustive probe at A <= 13, both completions.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]:
 Open lead: L153(d), kernel-held, proves a non-root closed +1 backward-chain
@@ -154,6 +171,16 @@ and all 505 census collisions are minimal-length kernel vectors
 realising the conductor identities.  Reformulation, equivalent; the
 forcing instrument it opens is geometry of numbers, not exponential
 sums.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/merge_renorm_gap_functional/_index|merge_renorm_gap_functional/]]: Open lead, not yet probed: a Slater-form structure theorem for the
+carry spectrum — prove small doubling |C+C| <= cA|C| from the exact
+two-branch recursion, then replace the published additive-structure
+engine by the bespoke merge analysis to get an O_K(A) gap alphabet
+and a recursive gap-table generator: gap-at-window =
+F_spectrum(shape address; displacement), shape computed by
+renormalization, displacement left oriented. Three pre-registered
+kills; the shape layer is honestly +1-free by license of the
+anchor decomposition.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mod_delta_relation_lattice/_index|mod_delta_relation_lattice/]]: Open lead (reformulation, weaker-but-informative): the relation
 lattice {(a,b): 2^a 3^b == 1 mod Delta} meets the exact size box
@@ -208,6 +235,16 @@ cell merges two. Three partial translations and two impossibility checkpoints
 price the gap; "one Banach-Tarski invariant" becomes four typed constructions
 plus three bridge theorems.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/ostrowski_interleaving_law/_index|ostrowski_interleaving_law/]]: Open lead: the carry spectrum as a two-scale twisted numeration
+system — C(A,K) = 2C(A−1,K) ⊎ (3^(K−1) + 2C(A−1,K−1)) — with the
+merge signature (stratum/level addresses of a near-target window)
+as the candidate address coordinate. The signature reproduces the
+committed two-layer aggregates (identical within cell at same rank,
+distinct across A, twin closure ranks as exact rung-boundary hits).
+The continued-fraction addressing hypothesis is unprobed and
+ill-posed as stated: the needed CF-convergent-to-merge-comparison
+map is the refinement obligation.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/polynomial_value_divisibility_at_two/_index|polynomial_value_divisibility_at_two/]]: Open lead (reformulation, equivalent, zero-cost bridge): with
 f(x) = x^A - (x+1)^K and F_w(x) = sum_j (x+1)^(K-j) x^(q_j), the
 corner closure demand is exactly "f(2) | F_w(2) for some admissible
@@ -242,6 +279,15 @@ root-splitting lemma. The whole burden is the unpriced bridge:
 produce an inequivalent root FROM a closure stratum without
 factor-equivalent information; no positive toy closure exists to
 calibrate such a map.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling/]]: Open lead, not yet probed: the ×2×3 field's one borrowable
+finitary engine — Shmerkin/Hochman inverse-theorem flattening —
+typed via the spectrum's top-peel recursion as the phase-blind
+CEILING HALF only: an explicit-constant one-scale L^q
+window-multiplicity ceiling, with the published theorems'
+ineffective exact-dimension input replaced by the spectrum's
+perfect integer separation and exact binomial census. Three
+pre-registered kills; the phase half stays the route's surface.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry/]]:
 Open lead: Kohl's three-involution Collatz group turns reaching one into

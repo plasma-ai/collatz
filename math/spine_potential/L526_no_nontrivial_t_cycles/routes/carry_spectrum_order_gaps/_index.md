@@ -7,13 +7,17 @@ desc: |
   answered negatively at toys: near-target windows are nowhere
   A-independent, x-blind, or rank-determined — an (A, |Delta|)-
   addressed anchor-free shape plus the target's displacement in its
-  rank gap. Posed: a one-sided near-target gap bound that never
-  evaluates membership.
+  rank gap. A candidate universal-prefix lemma (author-recorded,
+  audit pending) resolves the shape layer at the demand: below cap
+  pressure the normalized ladder is universal, so the route's live
+  content is the displacement layer against a universal ruler.
+  Posed: a one-sided near-target gap bound that never evaluates
+  membership.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:20:00Z
-updated: 2026-07-31T16:59:54Z
+updated: 2026-07-31T19:46:03Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps
@@ -125,6 +129,44 @@ bounded forward scans through x <= 64, 256, 2048 at cells (5,8),
 failure depth varying in x (maxima 5, 19, 36 terms), so the target
 interface does not collapse to a bottom-ladder formula.
 
+## The named risk, answered at depth (MIXED), and the candidate re-scope
+
+Measured, tier-0, both halves inline. On the corner-faithful diagonal
+(cells at convergent ratio), the anchor-free near-target shape layer
+measured UNIVERSAL to depths R* = 13, 51, 2411, 172312, with the
+cap-pressure law exact at every finite boundary tested:
+R* = rank(B_H) − 7 verified as 13 = 20−7, 51 = 58−7, 2411 = 2418−7,
+172312 = 172319−7, the cap fraction H*/2^A increasing monotonically
+toward 1, and the universal bands sitting inside with nondecreasing
+margins (A <= 18 triangle: 120 cells, 3,426 targets, 523,112 words,
+probe and audit both green; positive controls 19/19). The fixed-K
+freeze criterion FAILED: only 4 of 29 fixed-K rows froze by A = 30 —
+so no corner extrapolation is claimed from measurement alone; the
+corner sits ~1e19 octaves past the last measured rung.
+
+What converts the measurement into a decision is the candidate
+universal-prefix lemma (`evidence/universal_ladder_lemma.md`, with
+`evidence/universal_ladder_adversarial.md` and the exhaustive bounded
+check `evidence/universal_ladder_audit.py`): an author-produced
+elementary proof — tier 0, awaiting the independent fresh-context
+audit that is the owning front's call — that as ordered sets the
+normalized spectrum below the first cap B = min(B_H, B_L) is the
+universal ladder U ∩ [0, B), U = {4·Σ (3/2)^j (2^{e_j}−1)},
+independent of (A, K); that at the corner B_H < B_L; and that eight
+explicit universal rungs lie between every live target and the cap,
+so every live target's one-sided window below cap pressure reads the
+universal ladder. If the chain survives audit, the shape-layer half
+of the named risk is DEAD AT THE DEMAND by candidate theorem — not
+unfavorable, but decision-empty: the shape layer carries no
+cell-address or completion content at the corner targets, and ALL
+the decision content of the containment demand migrates to the
+DISPLACEMENT layer — the target's literal position against a
+universal ruler. The displacement-tautology fence above then reads
+as the route's whole surface rather than its empty part: a deciding
+bound must produce the displacement non-tautologically, and the
+shape layer can no longer be the mechanism's source of cell
+information.
+
 ## Posed sub-problem (the route's standing obligation)
 
 Prove a one-sided lower bound on the upper-gap order statistic of the
@@ -141,6 +183,16 @@ statistic does carry cell-address information, in the two-layer form
 the anchor decomposition names — a mechanism answering the checkpoint
 must produce the (A, |Delta|)-addressed shape layer, not merely the
 displacement layer.
+
+Under the candidate universal-prefix lemma (section above; tier 0,
+audit pending), the checkpoint's shape half is resolved structurally
+below cap pressure: the shape layer there IS reproducible
+non-enumeratively because it is universal. The surviving demand
+re-scopes to displacement-vs-ladder avoidance — prove the admissible
+targets' displacements avoid the universal ladder's rungs by a
+mechanism that never evaluates per-candidate membership — with the
+displacement-tautology fence binding in full: a bound that merely
+re-reads the displacement from the target is empty.
 
 ## Adjacent in-tree strata, distinguished
 
