@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T16:54:29Z
+updated: 2026-07-31T19:21:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -242,7 +242,11 @@ new mechanism; the marginal content is the complexity exponent
 sqrt(K) -> K, the closed-form pd delta-identity, and the 288 K 4^K
 stabilization bound. Novelty owed, not asserted. Positional only: no
 integral realizer is asserted and nothing here closes L527, L529,
-TIF*, or Collatz.
+TIF*, or Collatz. A conditional candidate corollary (final section):
+neither named witness lies in the nonnegative-integer slice --
+nu(w_FE), nu(w_FS) are not nonnegative integers, conditional on this
+page's own construction assertions -- a consistency record for the
+closed-program verdict, never an enemy-class reduction.
 
 [[spine_potential/L527_g1_tower_kill/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
 below the kappa complexity slope -- unbounded zero-gaps beside H1's
@@ -294,6 +298,23 @@ accepting-split telescope [in] = 2[out]; the restricted function is
 a total 9-state sequential transduction with no final-output
 function and optimal delay 2. Canonical-language restrictions
 remain external; five and nine states are realization counts.
+
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window
+(candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
+s <= 2, so two Tschakaloff points are maximal (P1); a period-p
+quasi-affine schedule needs exactly 2p points at one modulus (P2);
+the covered sub-corridor is log_2(3)/T(2p) - 1 < H/C < log_2(3) - 1,
+so period 1 alone is whole-corridor and the reach shrinks
+monotonically (P3); the perimeter is encoding-robust -- Rochev's own
+degree trick (d = p, s = 2) improves the threshold at every p >= 2
+and still fails (P4); against the DIV*-free tape-form target the
+instrument covers the whole positive quadrant and the uncovered set
+is a low band that swallows the corridor as p grows (P5); the R1
+family's H1 boundary is exactly 3c > 2h, unconditional (P6); and
+TIF*_min holds restricted to the whole R1 family, conditional on
+the Rochev import and frozen R1(a) (P7). The successor demand is
+priced: period 2 costs a factor 2.2239 in the cyclotomic-dividend
+exponent at m = 4.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
@@ -455,6 +476,48 @@ digit per cycle inside the class: explicit enemy words with
 non-integer, even 2-adically irrational, realizers at candidate level,
 and the S3 decision-robustness bar — any RDX proof must consume the
 rigid stretches uniformly.
+
+[[spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch/]]: The quantitative re-anchor/realizer pinch: what H1 costs on the integer
+slice, and why its two constants are already optimal. THEOREM P (Candidate
+proof, own chain): for a positive-integer shortcut orbit satisfying strong
+H1 with threshold K(V), after every zero n >= K(V) the tail-maximum pd
+re-anchor t > n satisfies L = d_t > V and 3L > 2s (s = t - n); the height
+floor x_n+1 >= 2^L(2/3)^q > mu^L with mu = sqrt(32/27); the clock bound
+s < log2(x_n+1)/(2/3 - log2(3/2)); the L-bit carry alignment 3^{O_t}m +
+C_t + 2^t = 0 mod 2^{t+L}; the uniform floor x_j+1 > 2^{V/15} at every
+j >= K; the localized virtual-lock demand m >= (2^L-1)/xhat_t; and the
+realizer-dependent linear speed limit on K(V). Composition-essential:
+both named mutation controls (drop H1 on the integral 1<->2 orbit, drop
+integrality on the formal desert word) fail the named predicate.
+LEMMA L1, LEMMA L2 (Candidate proof, elementary): t is necessarily a run
+start, and every run start in [n,t) has depth <= (3L-2)/5. THEOREM L3
+(Candidate proof): mu is SHARP -- an explicit run cascade attains
+q/L -> 3/2 with 3L - 2q = 2 + 2r + sigma, r = O(log L), so no argument
+using only 3L > 2s and the window's run structure beats mu. LEMMA L4
+(Candidate proof): c_* = (log3 2)(log2 mu) is exactly the max-min balance
+point of the odd-state passage, so (5)'s constant is likewise not
+improvable by rebalancing. THEOREM T (Candidate proof): the cascade
+tower -- an explicit single infinite word w* gluing kappa-slackened
+extremal windows -- satisfies strong H1 with explicit thresholds and
+DIV*, THEOREM P's selection returns exactly its anchors with q/L -> 3/2
+(the height floor asymptotically sharp on one word, cofinally), and the
+localized lock is vacuous on it (the margin log2 xhat_t - L strictly
+increases to infinity); a kappa-deleted mutant fails the named
+depth-floor predicate. LEMMA R (Candidate proof, three lines): on any
+realized word xhat_N >= (2^{d_N}-1)/m, so a uniform xhat upper estimate
+at re-anchors over a class IS the exclusion for that class -- and by
+THEOREM T it is FALSE class-wide on H1 AND DIV*: lock-based exclusion is
+intrinsically family-bound, and the successor demand collapses to the
+2-adic digit-forcing branch (or a genuinely third input).
+Computational evidence: on the extremal
+cascade the least integer realizer sits at nearly the full cylinder scale
+2^{N-1}, N ~ 2.5L, against the ~0.123L bits the height floor extracts --
+integrality charges ~20x more in the exponent, locating the one remaining
+gap; on the tower the same full-scale phenomenon recurs at every block
+end of a single word (beta(N)/N essentially 1 through N = 40,302).
+Statements are about words, realizers, and explicitly computed
+integers only; L601's equivalence is not consumed; nothing here closes
+L527 or yields a dimension saving.
 
 [[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
@@ -645,6 +708,23 @@ word at ANY K (complexity x height for K >= 193, the exact cylinder
 R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/_index|transducer_carry_sustainability/]]: Candidate exact carry-sustainability restatement of L527 on the
+base-3/2 halving machine: tape length equals initial length plus
+printed odd writes minus terminal-carry offsets, and explicit scale
+bounds identify divergence with that deficit tending to infinity.
+The offset law has an exact length-class form (threshold test on the
+ceil(3x/2) recursion), making an exact height-indexed window relation
+computable; a sound freed-carry top-window NFA gives unconditional
+necessary structure on realized offset tails at height (11 forbidden
+from k=4 once outputs reach length four; the consecutive-halving
+exception set over all orbits is exactly {4}). The divergent-orbit
+mean offset is pinned to log_(3/2)(2), which kills mean-band poses at
+every window scale; the offset word is identified as the Sturmian coding of
+the rotation by 2 - log_(3/2)(2), with the window hierarchy computed
+to converge to that coding's factor structure through length 12 by
+scale k=13. The abstractions are ghost-admitting and leave the
+coherent-bottom/integrality (intercept/theta-jitter) channel open.
+
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
 (shell / strip / deep) crossed with increment periodicity and
 factor entropy covers every DIV*-and-H1 word except two inhabited
@@ -713,6 +793,22 @@ PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
 w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
 correlation stays open; the claim-sized repair target is named
 spawn material.
+
+[[spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot that
+does not exist. The survey claimed geometric block schedules 1^{d_i}0^{g_i}
+with d_{i+1}/d_i -> R in (5/3, ~1.767) and g_i/d_i -> beta dodge every
+recorded instrument. DEAD (Candidate disproof, two independent derivations
+agreeing): with the carrying card's PRIOR depth sum A_i = sum_{h<i} d_h,
+Stolz-Cesaro gives d_i/A_i -> R-1, not (R-1)/R -- the survey conflated the
+two normalizations. Hence log2(Phi_i)/A_i -> R + beta - log2 3, positive
+throughout the advertised region R > 5/3, beta >= 0 because 3^3 < 2^5, so the
+block-height instrument FIRES; and xhat_{r_i} <= 2 P_i H_i makes the virtual
+LOCK quotient at least Phi_i/2, so LOCK fires too and no fixed m realizes one
+of these words. The family is genuinely DIV* and H1 -- the correction does not
+dispose of it by denying a premise -- so what dies is the claimed silence, not
+the class. Obstruction structural and sign-distinguished: four corridor points
+rise while a (3/2,0) control falls. Does NOT exclude irregular nongeometric
+schedules for which d_i/A_i has no positive lower limit.
 
 ***
 
