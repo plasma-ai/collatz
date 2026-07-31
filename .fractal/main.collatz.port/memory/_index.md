@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T10:51:28Z
+updated: 2026-07-31T14:07:15Z
 ---
 
 # memory
@@ -20,12 +20,12 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Current position of the keyhole mission: the bare-spine composition
-filed (reading-only exact fibers on (LC) spines, empty census, the
-north-star statement shape on lossy spines with the L(6)
-realizability discharge), the verify_rigidity verdicts graded and
-the rigidity repair pass executed (C4 replaced, C7 coverage
-repaired, N1 ruled K>=1, Phi_H1 vacuity disclosed), and the open
-duties for 61.6 MANAGE/COMMIT and 61.7.
+[[state|state]]: Current position of the keyhole mission: the anchor-carriage layer
+settled (three-field bijection iff-component, decided collision
+census, reading dichotomy, budget-reach pincer -- open hatch = a
+non-lift selection functional), S-dominance refuted cofinally on
+greedy L(6) (R1's keeper irreducibly conditional), the bare-spine
+and rigidity estate beneath, the scout 64.5 grading record, the
+L647 relate-back, and the 61.8 duties.
 
 ***

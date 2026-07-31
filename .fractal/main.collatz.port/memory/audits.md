@@ -13,6 +13,72 @@ updated: 2026-07-30T21:16:45Z
 
 # audits
 
+## 61.7
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T13:52:59Z (`date -u`).
+- **Iteration:** 61.7.
+- **Central claim:** the anchor-carriage settlement (staged
+  `anchor_transport_inventory` card, the root the other products stand on):
+  the posed four-field record (y, t, λ, σ) is NOT a well-defined transport —
+  at the (8,5)→(19,12) transition the labels (q,β)=(1,0)/(1,3) collapse at
+  the source (3³≡1 mod 13) to one record per sign, (8,0,0,+1)/(5,0,0,−1),
+  all lifts 0 (surviving every budget B≥0), yet continue to distinct
+  targets (2201,2203)/(4952,4950) at relative offsets 0 and 431 — while the
+  three-field coordinate (y, r, λ) is an exact bijection
+  {u : gcd(u,D)=1} ↔ (Z/D)^* × [0,D_p) × Z with t=v₂(u), σ=sign(u)
+  recovered, making the carriage layer iff-shaped; collisions are decidable
+  (2^t ≤ D_k·D_{k−1}/|w₁−w₂|) and the recorded ladder is decided (2
+  obstructions at (8,5), zero at (19,12)…(84,53), where no two distinct
+  licensed anchors are even congruent mod D_k); and beside it the
+  S-dominance refutation (ADDENDUM): S_{i+1} ≥ 2^{A_i} fails on greedy
+  L(6) at the consecutive pair (450229,284063)→(450248,284075), cofinally
+  (window (H), Dirichlet only, CV1-clean), first four violations exactly
+  {284075, 474612, 665149, 855686} for K ≤ 3·10⁶.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: own-code
+  refutation attempt at this seat (`tmp/review61.7/audit_refute.py`, written
+  from the staged cards' statements alone, bare python3, exact integers,
+  printed output read this session — `AUDIT PASS (0 failures)`, 34 checks):
+  (1) the collision witness recomputed from scratch (source fields
+  (y,s,r,λ) for all four anchors, target sections via 13⁻¹ mod 7153, 2⁴³¹≡27
+  with dlog uniqueness walked over the full 1705-orbit, sign-site both ways:
+  2⁶≡−1 mod 13, 7152 ∉ ⟨2⟩ mod 7153); (2) the three-field bijection at the
+  FRESH pair (27,17)→(46,29) no prior seat used for this test — 120,000
+  exact round-trip cells + 192 anchor cells with t/σ recovery, zero
+  mismatches; (3) the census re-derived from zone_ii_statement's own Q_k
+  definition (my Q-sets match: {1,5}, {1,5,13,139}, minus-q=5 at (27,17)):
+  label counts 10/48/68/174 reproduced, 4 congruent w-pairs and EXACTLY 2
+  genuine obstructions at (8,5) exhaustive in t, all-distinct residues mod
+  D_k at (19,12)/(27,17)/(46,29); (4) both first S-dominance violation
+  pairs verified whole (band sandwich, 11 empty interiors each, divmod Q=6
+  with S the remainder, S bits 450227/752222 below A_prev), the
+  banded⇒K+1-not-banded lemma spot-confirmed, and the two adversarial
+  probes — the AP's fifth member K=1046223 and screen-rejected K=1046211 —
+  both FAIL window (H) exactly as the "first four, none other ≤ 3·10⁶"
+  sentence requires (the fifth member misses by one bit: S bits 1658206 vs
+  A−19 = 1658205); (5) both staged batteries re-run in place at this seat
+  (ALL CHECKS PASS / DONE deep_violations / DONE s_dominance_screen_3e6,
+  exit 0 each). Records consistent: ATTACK refuted both posed statements
+  (each a licensed done-condition branch of the plan), CONVERGE held both
+  and added N1–N5 with its own independent code paths, RESOLVE re-verified
+  everything (six attack legs re-run, ten planted faults killed on the
+  staged batteries, six wording/gating defects D1–D6 found and repaired in
+  overlay — no mathematical claim fell), and RESOLVE's independent
+  firstness screen matches CONVERGE's. SURVIVED is hygiene, not a tier:
+  everything files tier-0 author-recorded (candidate proofs + exact
+  computation), refutations carried as the products they are, and the
+  cards' "what is not claimed" blocks say so verbatim.
+- **Fingerprint (computed after all writes):** `7181b0c6e9a51e06cb26207ed7bed36a1dad246d`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 61.5
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
