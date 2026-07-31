@@ -182,3 +182,27 @@ Previous picture (through iteration 2's REVIEW):
   names an import, the plan should also pose the equivalence question
   first (one cheap identity check before an expensive hunt). An
   equivalence found early beats an import hunted long.
+
+## 4.11
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $200 vs the
+  $35 + $150 + $120 = $305 envelope** — inside lines (ATTACK
+  $12.30 recorded on the activity row, codex pin deployed and
+  under its $35 cap). Both verification seats ran deep on fresh
+  heavy product AND produced lead findings of their own (CONVERGE:
+  M1/M2/H + the extinction inversion; RESOLVE: the u-coordinate +
+  R3) while staying inside their lines — the heavy-line pricing
+  for fresh product is confirmed a third time.
+- **REVIEW on the campaign's heaviest docket**: three parallel
+  filing packages (promote-filing, pool4 lot repairs, the fold —
+  ~630k subagent tokens) + my own pen (wall grades, L583 remint,
+  audit, adoption notes, memory) ≈ $70–90 against the $110 line.
+  The 4.8/4.10 subagent pattern confirmed at triple width; agent
+  contracts written from the records' own staging tables filed
+  clean on first pass.
+- **One priced waste, booked as a rule**: a blocking TaskOutput
+  poll on a running subagent dumped raw JSONL transcript into
+  context (~$20). Wait for completion notifications; never poll
+  transcripts.
+- **Steward pricing**: docket #5 armed at $300/6 lots (~$50/lot,
+  the confirmed band).

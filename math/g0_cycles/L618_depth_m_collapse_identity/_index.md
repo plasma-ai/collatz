@@ -102,9 +102,18 @@ cross-conductor divisor law are now proved inside the dossier (proof
 sections 1 and 4; N1 was already local), depends_on = [L372, L375],
 L337 demoted to prior-occurrence lineage throughout. Keeper harness:
 evidence/verify/ (pool #3 steward, frozen-pin instrument — it grades
-the frozen pin and correctly keeps firing there). Open acts: pool #4
-re-verification of the repaired dossier (verify debt, priced with the
-pool); the size-law addendum is FILED against the repaired statement
+the frozen pin and correctly keeps firing there). Pool #4 re-verification returned: REFUTED-AS-STATED (lot 4,
+`.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+"The self-containment repair is exact ... All four mathematical
+clauses and both advertised bit counts survived a fifth exact
+route"; the sole verdict-bearing finding was the proof dossier's
+"three independent implementations" sentence where the tree
+preserves two programs auditing all four clauses (the third is the
+unrelated size-law lead). RE-SCOPED at 2.11 REVIEW (071D1582): the
+sentence now names exactly the two preserved implementations plus
+the distinct cross-check — a successor tier-0 statement, not an
+upgrade; the fifth-route survival is pool4's finding, citable as the
+report's, never a tier. Open acts: the size-law addendum is FILED against the repaired statement
 (size_law_addendum.md beside the proof, candidate tier 0, its own
 non-author audit pending on the pooled channel — evidence at
 evidence/size_law_135/). Consumers: the

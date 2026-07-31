@@ -5,7 +5,10 @@ desc: |
   (1,1)+m*(2,1) schedule) with the m = 2 negative control: tame-ratio
   growth per period, shallow-pd density > 0.3, per-width tame-set
   closure strictly inside the largest horizon (widths 0-8), and the
-  flat dyadic-visit maximum across a quadrupling horizon; plus the
+  flat dyadic-visit maximum across a quadrupling horizon (the
+  driver's countermodel_exists Boolean is hard-coded to a visit-max
+  <= 4 threshold the m = 3 witness rows never meet, and main.py does
+  not read it — see the lead's verification record); plus the
   cocycle-collapse leg (the depth-1 mantissa cocycle, its twin sign
   reversal on genuine twin orbits, the exact telescoping identity,
   the 1/(2P) floor, two negative controls). Exact integers

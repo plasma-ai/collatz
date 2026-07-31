@@ -1,0 +1,61 @@
+========================================================================
+F  LIFT-RULE FREEDOM: prefix-determined lift rules realize every
+   function prefixes -> Z/D (so residue-detection is vacuous)
+========================================================================
+PASS F1 (A,K)=(8,5) D=13: 'constant 0' realized by a prefix-determined lift rule :: lift congruence on all 256 prefixes=True, residue==target=True
+PASS F1 (A,K)=(8,5) D=13: 'the bit w_0' realized by a prefix-determined lift rule :: lift congruence on all 256 prefixes=True, residue==target=True
+PASS F1 (A,K)=(8,5) D=13: 'prefix parity' realized by a prefix-determined lift rule :: lift congruence on all 256 prefixes=True, residue==target=True
+PASS F1 (A,K)=(8,5) D=13: 'seed-1 indicator' realized by a prefix-determined lift rule :: lift congruence on all 256 prefixes=True, residue==target=True
+PASS F1 (A,K)=(8,5) D=13: 'adversarial hash' realized by a prefix-determined lift rule :: lift congruence on all 256 prefixes=True, residue==target=True
+PASS F2 for every prefix set S and nonempty proper F, some rule detects exactly S :: trials=6, failures=0
+PASS F3 (A,K)=(8,5) D=13: a height-H rule reaches exactly min(H,D) residues per prefix :: H=1->1; H=2->2; H=3->3; H=4->4; H=8->8; H=12->12; H=13->13; H=18->13
+PASS F3 (A,K)=(19,12) D=7153: a height-H rule reaches exactly min(H,D) residues per prefix :: H=1->1; H=2->2; H=3->3; H=4->4; H=8->8; H=7152->7152; H=7153->7153; H=7158->7153
+
+========================================================================
+S  BAND-RUN SIGN: the zero-run law for +b/D is governed by the
+   <2>-orbit of -b, not of b
+========================================================================
+  rung (19,12)  D=7153  ord_D(2)=1705 (odd)  -1 in <2>: False
+  min(<2>)=1  min(-<2>)=11  band=11
+  b       m(orb b)  m(orb -b)  floor(log2 D/m_b)  floor(log2 D/m_-b)  measured
+       1         1         11                12                  9         9
+       5         5         29                10                  7         7
+      11        11          1                 9                 12        12
+      13         1         11                12                  9         9
+      23        23        253                 8                  4         4
+      29        29          5                 7                 10        10
+     253       253         23                 4                  8         8
+     311       311       1555                 4                  2         2
+    1555      1555        311                 2                  4         4
+    3577         1         11                12                  9         9
+    7152        11          1                 9                 12        12
+PASS S1 z_max(+b/D) = floor(log2(D/m(orbit(-b)))) on every tested residue, and the orbit(b) reading fails on all of them :: mismatches vs orbit(-b): 0; vs orbit(b): 11
+  prefixes with Xhat in <2>: 124982;  in -<2>: 124962
+  prefixes whose nu has an ALL-ZERO band [8,19): 256 (= 2^8 = 256)
+     Xhat in <2>: 0;  Xhat in -<2>: 182;  neither: 74
+     witnesses with Xhat in -<2> (code, nu, Xhat mod D): [(34573, 217, 2915), (38473, 205, 2915), (38476, 204, 2915)]
+PASS S2 exactly 2^{A_prev} prefixes have an all-zero band (Lemma 1: nu is a bijection onto [0,2^A)) :: observed 256, expected 256
+PASS S3 NO prefix with Xhat in the principal coset <2> has an all-zero band -- so <2> is the FORCED sheet, not the escaping one :: all-zero-band prefixes with Xhat in <2>: 0
+PASS S4 the escaping prefixes sit in -<2> and the non-unit classes -- the sheets split and the minus sheet is the escaping one :: all-zero-band prefixes with Xhat in -<2>: 182, in non-unit classes: 74
+PASS S5 the -1-in-<2> rung table: true at (8,5) (no band there), FALSE at (19,12),(65,41),(84,53) -- the sheets split at every computable band-carrying rung :: (8,5) ord=12 -1in<2>=True; (19,12) ord=1705 -1in<2>=False; (65,41) ord=3433941554912820 -1in<2>=False; (84,53) ord=1146192361748037144810 -1in<2>=False
+PASS S6 pre-period margins: from the second band on the sampled pre-period ends before the band start (the cycle law reads those bands); at the first band [8,19) it can cross the start, which is why rung (19,12) is settled by the exhaustive census S2-S4 :: [8,19): worst pre=10; [19,65): worst pre=10; [65,84): worst pre=12; [84,485): worst pre=14; [485,1054): worst pre=22
+
+========================================================================
+V  BAND-ROUTE VACUITY ON THE INTEGER SLICE
+========================================================================
+PASS V1 the all-zero-band prefixes are exactly the words with nu < 2^{A_prev} -- i.e. the nonnegative integer seeds below that bound :: |{nu < 2^8}| = 256, expected 256, complete range: True
+PASS V2 for every integer seed n < 2^{A_prev} the governing orbit minimum satisfies m <= D*2^-band, so the band-forcing criterion is UNSATISFIED :: seeds tested=256, threshold=3.492676, violations=[]
+PASS V3 and directly: the band of every integer seed below 2^{A_prev} is all-zero in its own expansion :: seeds tested=255, violations=[]
+  rung-by-rung density of the all-zero-band (escaping) set, 2^-band:
+    rung (19,12) band [8,19) len 11: density 2^-11 = 0.000488281;  bits(D_j)-1 = 12
+    rung (65,41) band [19,65) len 46: density 2^-46 = 1.42109e-14;  bits(D_j)-1 = 58
+    rung (84,53) band [65,84) len 19: density 2^-19 = 1.90735e-06;  bits(D_j)-1 = 75
+    rung (485,306) band [84,485) len 401: density 2^-401 = 1.9363e-121;  bits(D_j)-1 = 475
+    rung (1054,665) band [485,1054) len 569: density 2^-569 = 5.17526e-172;  bits(D_j)-1 = 1039
+    rung (24727,15601) band [1054,24727) len 23673: density 2^-23673 = 0;  bits(D_j)-1 = 24711
+    rung (50508,31867) band [24727,50508) len 25781: density 2^-25781 = 0;  bits(D_j)-1 = 50490
+    rung (125743,79335) band [50508,125743) len 75235: density 2^-75235 = 0;  bits(D_j)-1 = 125724
+PASS V4 the escaping density is exactly 2^{-band} at every rung and is never zero, so no single rung's band forcing can be family-uniform :: bands=[11, 46, 19, 401, 569, 23673, 25781, 75235]
+
+CHECKS=18 FAILURES=0
+RESULT PASS

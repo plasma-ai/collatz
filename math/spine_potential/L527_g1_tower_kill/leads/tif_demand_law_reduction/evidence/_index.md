@@ -9,7 +9,9 @@ desc: |
   seven firing mutation classes); a direct 2-adic series audit with
   raw T replay and no lift/carry code; and a third implementation
   from the corpus pages' own word rules, finding every representative
-  by running T and reading parities. Exit 0 = green.
+  by running T and reading parities. Exit 0 = green. Beside them, the
+  standalone c4_cutoff.py certifies the sharpened K >= 193
+  complexity-x-height line in exact integers.
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
@@ -19,6 +21,8 @@ updated: 2026-07-30T18:45:00Z
 # spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/c4_cutoff.py|c4_cutoff.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/main.py|main.py]]: ...
 
@@ -58,3 +62,13 @@ lead states is printed or written to `output/` by these drivers; nothing is
 carried from a committed output. (Legs 1–2 are filed byte-identical to the
 audited originals up to a scrubbed docstring line; leg 3's only content
 change is taking its cross-read report path as an argument.)
+
+Beside the three legs, `c4_cutoff.py` is a standalone stdlib certificate
+for the sharpened complexity-x-height cutoff (run: `python c4_cutoff.py`;
+prints `CHECKS=10 FAILURES=0`, exit 0 = green): the `K = 193` two-zero
+rectangle count (2,576, pair-unique, every pattern a factor of the word),
+the analytic cutoff pair (`K²/144 − K/3 > K` fails at 192, holds at 193),
+`R_512` recomputed from the carry series `C_{k+1} = 3^{ω_k}C_k + ω_k2^k`
+with a raw-`T` replay of all 512 letters and the affine iterate identity,
+and `2^{192} + 1 < R_512`. It shares no code with the legs and writes no
+output.

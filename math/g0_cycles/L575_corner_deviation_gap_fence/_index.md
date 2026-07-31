@@ -105,7 +105,7 @@ tail threshold verified against its exact guard inequality rather
 than asserted as a literal comparison; 15 checks), and a
 no-shared-code re-derivation of every cap in pure integer
 arithmetic including the witness that the superseded iterated
-bound is not an element upper bound (12 checks).
+bound is not an element upper bound (13 checks).
 
 ***
 
@@ -132,8 +132,13 @@ candidate-relevant content is carried 100% by the conductor prime
 (the tail argument needs r >= 145 > 114), on at most 328389 words of
 its family.
 
-**Twin duty.** The laws (i) are sign-blind and hold verbatim on the
-3x-1 twin -- the fence constrains POSITIONS, excludes nothing by
+**Twin duty.** The laws (i) transport to the 3x-1 twin in the
+mirrored coordinate, NOT verbatim: on the twin, a_i = 1 iff
+x_i == 1 (mod 4), and the run law reads v_2(x-1) in place of
+v_2(x+1) (witness that the verbatim transport is false: the twin
+cycle 5 ->(a=1) 7 ->(a=2) 5 has a = 1 at 5 == 1 (mod 4), and its
+first deviation is 2 while v_2(5+1) = 1). The fence constrains
+POSITIONS, excludes nothing by
 itself, and correctly leaves the twin's inhabited cells untouched;
 sign enters only through which families a downstream instrument can
 afford to kill. It is a design tool, not a closing argument, and
@@ -187,8 +192,24 @@ restated whole is the open act; no independent tier is asserted.
   green at 28 PASS rows with the planted 4c regression. The
   mathematical core survived all attacks. Keeper harness:
   evidence/verify/ (pool #3 steward, frozen-pin instrument).
-- [ ] Pool #4 re-verification of the repaired surfaces and the cap
-  edit (verify debt, priced with the pool).
+- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 1,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  "The repaired canonical frontmatter proposition survived every
+  independent attack in this pass" but the page falsely said the
+  plus-map orbit laws "hold verbatim" on the 3x-1 twin (witness: the
+  twin cycle 5 -> 7 -> 5 refutes both the stated residue and
+  v_2(x+1) laws; correct transport uses v_2(x-1) and residue
+  1 mod 4), and the documentation advertised 15+12 checks where a
+  fresh run prints 15+13 = 28. RE-SCOPED at 2.11 REVIEW per the
+  captain's licensed shapes (071D1582): twin-duty sentence corrected
+  to the mirrored transport with the report's witness, check counts
+  corrected — a successor tier-0 statement, not an upgrade; the
+  frontmatter proposition itself was NOT refuted and is unchanged.
+- [ ] Evidence debt (pool4 lot 1, non-verdict): the top-level
+  `evidence/main.py` does not aggregate
+  `evidence/first_deviation_cap/`, the subleg checking the repaired
+  72/186 clauses — wire the subleg into the aggregate or record the
+  two-command run in How-to-verify.
 - [ ] The sweep-backed cap beyond size: the deep all-odd sweep
   (return_time_census_path `evidence/allodd_deep_sweep/`, two
   independent implementations, 340,978,513 integers, zero survivors)

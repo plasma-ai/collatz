@@ -16,14 +16,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-07-30T19:05:28Z
+updated: 2026-07-30T22:37:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/evidence/_index|evidence/]]: Two argument-free stdlib legs, every verdict exact integers: main.py,
+the independent end-to-end reconstruction of the wall construction
+(two parameter sets, all CG clauses, suffix invariance, tape-zero bit
+by bit, the prelude census, mutation controls that must fire); and
+bank_clause.py, the BANK-clause sample -- one exact terminating
+completion of 1^4 0 1^5 0 with plus-lane replay, pd/clearance/bank
+checks and a minus-carry mutation (13 checks, 0 failures). Exit 0 =
+green.
 
 ***
 
@@ -249,3 +256,32 @@ computation.
   steps away — sketch only, no witness executed; partially superseded by
   the zero-anchor Mersenne prelude of
   [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]].
+
+## Note — the BANK clause, and the cheap completion device with its limitation
+
+The wall's currency table extends by an explicit BANK clause. On the
+`g = 1` scheduled words with `d_{i+1} = d_i + 1`, THEOREM U reads
+`m_{i+1}·2^{d_i+2} = 3^{d_i}·m_i + 1`, and `3^d > 2^{d+2}` for `d ≥ 4`
+(certificate `3^4 = 81 > 64 = 2^6`), so the bank strictly rises along the
+schedule — `m_{i+1} > m_i` at every hop, and `m_{i+1} > m_i > B` is
+achievable for any bound `B` (take the completion large enough). A bank
+floor added to the finite conditioning is therefore satisfiable by
+terminating witnesses too: the bank column buys the demand no new
+leverage.
+
+And a cheaper completion device exists: `2` is primitive mod `3^O`
+(`v_3(2^{2·3^k} − 1) = 1 + k`), so arbitrarily large `E` solve
+`2^{N+E} ≡ C_w (mod 3^O)`, giving a terminating integer
+`n_E = (2^{N+E} − C_w)/3^O` with `T^N(n_E) = 2^E`. **Limitation, stated
+in the same breath:** `bitlength(n_E) ≈ N + E ≫ N`, so the whole
+prescribed window sits INSIDE the seed's tape — pre-tape. The device
+does not touch post-tape or late demands and supports nothing beyond the
+wall this page already states; Lemma 2's transplantation remains the
+post-tape instrument here.
+
+[evidence/bank_clause.py](evidence/bank_clause.py) runs one exact
+terminating completion of `1^4 0 1^5 0` end to end (baby-step/giant-step
+discrete log in `(Z/3^O Z)^*`, plus-lane replay, pd/clearance/bank
+checks, a minus-carry sign mutation): 13 checks, 0 failures, with
+`E = 8828` and the bank rise `m0_bits = 8821 < m1_bits = 8822` printed.
+Argument-free, stdlib only, a few seconds.

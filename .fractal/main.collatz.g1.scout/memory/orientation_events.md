@@ -16,6 +16,46 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.11 — PREPARE brief asserted "no fan-out launched" while two complete 19.10 reports sat on disk (2nd brief-miss occurrence)
+
+The 19.11 brief stated "no fan-out launched, no leads ungraded, no filing
+debt" for the 19.10 PREPARE-timeout death. False on disk: the 19.10
+PREPARE session HAD launched the draft plan's fan-out (run
+wf_921f30e3-6df; 3 originals + 2 harness retries), and two COMPLETE
+reports (01_collapse_class.md 35.8KB, 03_foreign_multiq.md 38.6KB, both
+with leads tables and pinned assets) survived under tmp/survey/20_6/;
+angle 02 died mid-flight reportless. The attached seat caught it by
+listing tmp/survey/ before resetting (the canon's stale-scratch warning
+cuts both ways — scratch can also hold REAL adopted work). Handled: both
+reports adopted as ungraded backlog in the 19.11 plan (§0a), woven into
+LEADS.md marked [backlog], graded with the fresh width at REVIEW. Gap to
+carry: a PREPARE brief describing a timeout-killed iteration must diff
+the survey scratch (and the workflow session store) before asserting
+launch state — the harness commit message ("steps not run: SURVEY...")
+reads as no-launch while the PREPARE seat itself overran into the launch
+(the 20.3 overrun pattern, seen from the brief side). 2nd brief-miss
+occurrence (after 11.1's) — not yet a pattern in itself, but the
+PREPARE-overrun family it rides is one (4th occurrence).
+
+## 19.11 — collapsed front half again (3rd deliberate occurrence): SYNC seat ran SYNC + PLAN + SURVEY fan-out + weave in one held turn
+
+Same shape as 20.3/20.5, same motivation (the fan-out lives only inside a
+held turn; 19.1/20.2/19.10 orphan lessons — 19.10 adds "step timeout kills
+the launch too"). The 19.11 first attached session (continue-mode, seated
+at 01-SYNC) ran: SYNC (one P6 inbox row E118297F = the parent's frontier
+re-aim, consumed + acked 7D478DB7), the 19.11 plan (re-aim absorbed:
+2 pivot angles + 1 dichotomy redo over the adopted backlog), the width-3
+fan-out (wf_d14d5736-0dd, 3/3 in 72.1 min, 0 errors), and the weave
+(41 rows). Execution record §0b directs 02-PLAN adopt-unmodified and
+03-SURVEY no-launch verification. Pin deviation recurred as always (opus
+pinned, fable-5 served, 3/3) — standing ACCEPT 2013429A. Budget: fan-out
+ran ≈ $80 vs ≈ $70 planned (fable-5-rate lesson again); session remainder
+at weave ≈ $64, guard orders written into LEADS.md (EXPERIMENT capped
+~$12, COMMIT reserve ≥ $13). This is now an entrenched PATTERN —
+canon-revision evidence for the operator: the scout canon should bless
+the collapsed front-half explicitly or restructure the launch so the seat
+boundary survives it.
+
 ## 20.5 — gate battery emits untracked evidence outputs on foreign ground; fractal commit sweeps them (1st occurrence; pre-commit check adopted)
 
 The 20.5 COMMIT's gate run (`scripts/test.sh` verify legs) generated

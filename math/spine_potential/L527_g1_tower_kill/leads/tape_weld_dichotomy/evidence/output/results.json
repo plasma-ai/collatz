@@ -6,7 +6,7 @@
       "missing_required": [],
       "ok": true,
       "returncode": 0,
-      "sha256": "4d13825c14c5117959bbedeecdafce302d67a269365d61085b99c0d33370e7f4"
+      "sha256": "341d2bd6f1d27350bf106bc0ccc099e7ab797fd5226a916d3dbcf0b515a223d7"
     },
     "lane_closure.py": {
       "checks": 4,
@@ -15,6 +15,22 @@
       "ok": true,
       "returncode": 0,
       "sha256": "101a000dc724473fe8deb4f3d38ae1ed5736b8e82fff10a6c681a6dd384ef1f6"
+    },
+    "lift_freedom_and_band_sign.py": {
+      "checks": 18,
+      "failures": 0,
+      "missing_required": [],
+      "ok": true,
+      "returncode": 0,
+      "sha256": "012423b5370de14adbbc5d2f751cdd9e80ec305a607f722b634516b6bb65ec4c"
+    },
+    "repair_checks.py": {
+      "checks": 5,
+      "failures": 0,
+      "missing_required": [],
+      "ok": true,
+      "returncode": 0,
+      "sha256": "05c09b4580286c01e5c74427f2ab8e4a21562c7108ec53b2091f93c1a20b31a1"
     },
     "weld_dichotomy.py": {
       "checks": 8,
