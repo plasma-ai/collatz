@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:33:25Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -379,8 +379,10 @@ not transport, and the standing empties -- the Erdos-ternary
 difficulty bar, the conjugacy inventory pinned to primaries, the
 Furstenberg times-2-times-3 category void on Z_2 with its exact
 reopening condition (confirmed unfilled), the wrong-completion
-genres, and the re-confirmed absence of any foreign clause-(ii)
-supplier.
+genres, the tape-form voids (Cobham type mismatch, spacetime CA
+rigidity, two-valuation logic, zero-set rigidity), the Siegel
+F_{2,3} frame dictionary with its refuted import direction, and the
+re-confirmed absence of any foreign clause-(ii) supplier.
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
 exact witnesses settle every threshold through 25; K-path turns a
