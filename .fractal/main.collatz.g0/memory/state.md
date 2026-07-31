@@ -12,6 +12,140 @@ updated: 2026-07-31T01:20:00Z
 
 # state
 
+## Iteration 12 (2.12) — filed this REVIEW (audit SURVIVED; my 23-check independent engine)
+
+- **The pose's done-condition MET on branch (a), with the mechanism
+  honestly re-read.** The m = 2 kill landed at candidate (filed as a
+  section on the full_modulus_exponential_congruence lead with the
+  oddpart re-reading: the mechanism is the +1 run law re-encoded, not
+  a second full-modulus lift; a ≤ 72 amendment; one-instance coverage
+  honesty; conclusion already in-tree at L119 tier 1 — zero purchase,
+  said plainly on the page). The D-identity family and the m-term
+  integer lift (NEW-D) filed beside it as working forms.
+- **THE LEAD FINDING (CONVERGE's, verified by two independent minds +
+  my audit): the unconditional corner m-floor.** New lead
+  `L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/` —
+  m ≥ 92 at the corner cell from L2 + the run law + Θ ALONE (no
+  verification floor, no Thm 21/21′, no SdW 3(d), no X* — the X*
+  circularity fence is now on the page), PLUS saturation: the
+  counting family provably cannot output m ≥ 93 (threshold 49.4044
+  bits vs the L2(c)-forced floor 73.2504 — deficit 23.85 bits; my
+  engine reproduced every number; survivors at m = 92 are ν ∈ {1,2}).
+  Conclusion published (Hercher) — the value is the hypothesis list
+  at the one cell the corner map needs. Candidate, tier 0.
+- **Door FOURTH AMENDMENT filed**: the counting route measured out at
+  the corner — the size window is exhausted; g1's whole remaining
+  budget is on the closure congruence at full modulus. Map updates:
+  link 3 gains the hypothesis-reduction sentence; g1 gains the
+  measured-out sentence; g3 gains the P2 obstruction + the
+  adjacent-cluster re-scope.
+- **The verdict-intake wave executed (a)–(d):** (a) pool5
+  survived-cycle recorded on delta_adjacent_window +
+  fixed_horizon_selector (NEW-1/3/4 fence DISSOLVED — they compose at
+  recorded conditional strength); (b) adjacent_cluster_transport
+  RE-SCOPED to width three (witnesses on the page; exit gate added to
+  new_cluster_envelope.py, verified both directions; docstring fixed),
+  L618 size_law_addendum repaired (matching sentence, base-honesty
+  sentence with the (3,5)/(2,4) witnesses, standing records the
+  cycle); (c) L587 three surfaces repaired (keeper index brought
+  current, mag2 rerun made index-preserving — verified green with
+  index intact, cover docstring honest) + roadmap regrade row; L588
+  two surfaces repaired (control count 3→4, frame_scope prose) +
+  roadmap regrade row; (d) the uck pair's present-tense L328 closure
+  sentence made prospective at BOTH homes.
+- **NAMED REPAIR DOCKET (2.13 intake, not silently dropped):**
+  (1) uck evidence manifest (3 of 6 files absent, unpinned gmpy2,
+  defaults mismatch — pool6 lot 4); (2) wrap-transport batch surfaces
+  (missing algebraic derivation report, mixed-root manifest, false
+  no-float sentence, hard-coded scout paths — pool6 lot 3); (3) the
+  four narrow DE checker surfaces (h4_level_free checker attribution,
+  selector_l328_obstruction finite-prefix quantifier, renewal_reach
+  certified-cap witnesses, de_b_certificate ungated central
+  certificates — pool5 lot 4); (4) pool5 lots 1–3 checker surfaces
+  (s1_size exactness sentence, selector pair ungated zero-hit clause
+  + 65/91 coverage + stale +2, frame-rule pair unwatched j8 threshold
+  + log labels); (5) L618 addendum checker (75/135 sandwich coverage,
+  exception lists never gate exit, 3 absent manifest files).
+- **Pool8 staging (the wake fires when priced):** (1) the
+  unconditional_corner_m_floor lead — THE natural lot (candidate,
+  un-audited, clean refutation pose); (2) L587 repaired dossier
+  regrade; (3) L588 repaired dossier regrade; (4) the m = 2 kill
+  section + adjacent_cluster re-scope (one lot); (5) the repaired
+  size_law_addendum. Five lots ≥ the 4–6 trigger — 2.13 PLAN prices
+  it (pool7 still at sea: two pools is the ceiling; commission when
+  pool7 returns or the docket is judged urgent).
+- **Dead-route facts (theorem-bricked):** counting/climb to m ≥ 93 at
+  the corner DEAD (Θ < x forced by L2(c); cap(92)/K = 1.49997);
+  X*-consuming m ≥ 92 derivations CIRCULAR (L240 definition);
+  complement-cofactor route past m = 2 DOMINATED (the climb count
+  kills every m ≤ 91 with less). D(Q) omission-theorem successor
+  charge WITHDRAWN (wrong diagnosis — Claim B's scaling verdict
+  downgraded by two seats).
+- **Breakthrough flag: NONE** (all four seats concur, plainly).
+- **p3 COMPLETED mid-iteration** (32B0120C p7: bridge dead both
+  directions with exact witnesses, rate band certified, battery
+  green, node finished). MANAGE owns the completion merge +
+  retirement + reclaim; merge intel in the 2.12 PREPARE section
+  stands (aggregate_output deletions now land as already-deleted:
+  our 019f0313 removed the tree).
+
+## MANAGE record (2.12) — census, spawns, F4 verdict
+
+- **Census:** pool7 ACTIVE healthy ($72.01/$250, 29%, below both
+  judgment marks; last activity seconds — working). p3 COMPLETED
+  ($145/$300). scout/pool5/pool6 completed rows are terminal
+  bookkeeping (caps' residue reclaims implicitly).
+- **p3 completion merge DEFERRED to 2.13 PREPARE, reason recorded:**
+  zero path overlap with the uncommitted audited surface, but the
+  completion-merge choreography (link-row reconciliation + gates)
+  would touch tracked index files and STALE the 2.12 REVIEW
+  fingerprint before COMMIT re-verifies it; the 2.11 precedent
+  (completions left for PREPARE's deterministic choreography) applies.
+- **Spawn 1 EXECUTED: scout2** (branch main.collatz.g0.scout2,
+  ACTIVE). Seed: 7 step fences extracted fresh from wiki/nodes/scout/
+  canon, byte-identical to the retired scout's fence-verified set;
+  workflow skill copied in pre-start; battery = the retired scout's
+  profile battery; math_prompt byte-identical to the canonical fence
+  (extraction + cmp), config key above first TOML section; NODE.md
+  fresh, seed block byte-copied, BOTH fleet terms; spawn_check exit 0
+  SEED CLEAN; config read-back: local True, $200 cap, $100 iter cap,
+  60m timeout, no-sync, 0/0/0. First charges: (1) published frontier
+  on vanishing exponential congruences to moduli of unknown
+  factorization (feeds the m >= 3 pose), (2)
+  mixed_exponent_prime_frontier grading, (3)
+  demand_set_published_frontier follow-through.
+- **Spawn 2 EXECUTED: conductor_orbit** (branch
+  main.collatz.g0.conductor_orbit, ACTIVE). Lockdown leaf via
+  --inherit=all, 07-MANAGE.md dropped pre-start; attack-chain pins
+  verified exact (codex/gpt-5.6-sol, claude/claude-opus-5,
+  claude/claude-fable-5); math_prompt byte-identical; spawn_check
+  exit 0 SEED CLEAN; config read-back: local True, $300 cap, $150
+  iter cap, 90m timeout, no-sync, 0/0/0. Charge = the
+  conductor_discrepancy_orbit route's posed sub-problem verbatim
+  (fixed prime P = 44,835,377,399, three-term signed sumset
+  avoidance), route page read whole pre-seed; commissioning reading:
+  no door dir — the structural_omission/p3 precedent (bounded pose
+  off an OPEN route page naming the bridge obligation and fences).
+  OR-route beside the corner thread; first landing wins.
+- **F4 j = 8 exceptional-subtorus classification: KILLED** (the
+  scout's escalated fund-or-kill, verdict pending on my docket).
+  Reason: the branch it would classify (quotient pipeline j = 8
+  area-3) is CLOSED by exact census (zero survivors in 390,339,040);
+  no charted map gap consumes the classification; the FOURTH
+  AMENDMENT confines g1's residue budget to the closure congruence.
+  Reopening condition: a live pose names the j = 8 exceptional
+  subtori as consumed structure. DEBT for 2.13 REVIEW's pen: one
+  sentence on the quotient_t_slice_pipeline route recording this
+  verdict + reopening condition (deferred: a tracked-page edit after
+  REVIEW would stale the 2.12 fingerprint).
+- **Kernel-queue radio sent to root** (3D9AE0A8, p5): the
+  unconditional_corner_m_floor lead flagged as kernel-shaped
+  (L2-only ingredients), proposed for the kernel queue after pool8
+  verification; spawns + p3 completion reported in the same note.
+- **Charter check:** persistent-scout charge satisfied (scout2 at
+  sea); pool7 covers the verify wake; two-pools ceiling respected
+  (pool8 staged, unpriced).
+
 ## Children (state at 2.12 PREPARE census — supersedes 2.11 censuses)
 
 - **Merges executed at 2.12 PREPARE** (pre-merge 7ea34dda): parent
@@ -580,19 +714,21 @@ Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
   filed statement.
 - ATTACK activity rows carry no model column — recorded operator gap
   (CONVERGE 2.9 flag); pin receipts ride CONVERGENCE.md corroboration.
-- **Next PLAN owes (post-2.11)**: (1) THE POSE CANDIDATE OF RECORD:
-  the full-modulus exponential-congruence lead's m >= 2 extension
-  (the door's leads/full_modulus_exponential_congruence; m=1 killed;
-  twin-spend obligation inherited and recorded on the lead); (2) the
-  g3 ladder-growth pose ripens when the scout's survey returns
-  (P1 gcd/CP, P2 Lévy-growth, P3 x0-pin census — retire at return);
-  (3) pool #7 docket (staged at 2.11 REVIEW; MANAGE commissioned or
-  2.12 does): L619 second cycle first, demand_set package,
-  hr_geometric_gap, norm-bound theorem, the re-scoped corner
-  successors, M21-X repaired surface, + 2.11's survivors
-  (signed_residual_carry, block_compression) — spawn_check.sh exit 0
-  MANDATORY pre-start (captain 0E8A77F0); (4) NEW-1/3/4 fence holds
-  until pool5 lot 4 intake; (5) merge-up hold: reply to 071D1582
-  with the regrade commit rides COMMIT.
+- **Next PLAN owes (post-2.12)**: (1) THE POSE FRONTIER: the
+  successor instrument must consume Δ's arithmetic at the full
+  modulus — the closure congruence together with the size window
+  (L118(C)'s shape); the size/geometry levers are measured out at
+  the cell (FOURTH AMENDMENT); the full_modulus lead's m ≥ 3 general
+  case is the standing thread, and the D(Q) omission route is
+  withdrawn (dominated). (2) Pool8 pricing (five lots staged, see
+  the 2.12 section; the unconditional_corner_m_floor lead is lot 1).
+  (3) The named repair docket (five items, 2.12 section). (4) The
+  conductor_orbit + scout2 spawns fire at 2.12 MANAGE per the plan —
+  verify their health at 2.13. (5) p3 completion merge at 2.13
+  PREPARE if MANAGE did not execute it. (6) The g3 ladder-growth pose
+  (scout P2 frontier in hand; the P2 obstruction is now on the map's
+  g3 text). NEW-1/3/4 fence RETIRED at 2.12 intake (pool5 lot 4:
+  refutation-failed as conditional theorems).
   Claim-id note: block L618–L642 is OURS confirmed (L620+
-  free; root radio 2AE4BAF7).
+  free; root radio 2AE4BAF7). Merge-up hold reply to 071D1582:
+  verify sent at 2.12 COMMIT (2.11's COMMIT owed it).

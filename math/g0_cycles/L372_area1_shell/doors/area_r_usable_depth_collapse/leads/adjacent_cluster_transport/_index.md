@@ -26,9 +26,25 @@ updated: 2026-07-30T13:12:38Z
 
 ***
 
-**Standing: candidate proof, author-recorded (tier 0); needs a claim id
-before any shell promotion, and the non-author audit before any tier
-motion.**
+**Standing: RE-SCOPED after pooled adversarial verification (tier 0).**
+The pooled DE-docket verification returned **refuted-as-stated** on the
+arbitrary-width candidate proof: it silently retains the three-move
+identities q − B = r + 3 and V ≤ E_r + 2, and exact wider letter-valid
+clusters satisfying every stated hypothesis violate both — at j = 8,
+r = 315, a four-seam cluster with A − V = 484 and Cond+ lands in case
+(10) with 3^{q−B} = 3^{56} > 3^{55} = 3^{r+3}, breaking the delta ≤ 3
+step; at j = 8, r = 317, a nine-seam cluster with budget 401 < 5·665/4
+and Cond+ has first H term 3^{326} > 3^{q'+Q+10} (3^{10} = 59049 >
+15601 = q^+), breaking the width-independent H envelope. The exhibited
+wider clusters are not divisibility hits — the general conclusion is
+unproved, not refuted. The **three-consecutive-unit instantiation
+survived independent reconstruction whole** (all 32 coefficient cells,
+all 1,960 fixed-cut interior coalescence identities, both j = 7, 8
+certificate populations, all seven finite envelopes). The statement
+below is re-scoped to that surviving width; a width-dependent
+hypothesis controlling k from c' is the named missing lemma for any
+wider claim. Needs a claim id before any shell promotion, and the
+non-author audit before any tier motion.
 
 ## The observation
 
@@ -46,10 +62,13 @@ is used in exactly two places — the budget c|D_{j-1}| < 3^{q_{j-1}} and the tw
 nonvanishing witnesses (c odd, 3 nmid c, both automatic after stripping 2s and
 3s from c).
 
-## Statement (candidate)
+## Statement (candidate, re-scoped to width three: k = 2)
 
 Let w' be a letter-valid perturbation of a rotation of s_j whose height defect is
-supported on consecutive positions r..r+k, with coalesced coefficient c != 0
+supported on consecutive positions r..r+k with **k = 2** (three consecutive
+unit seams — the width whose constants the proof actually carries; wider k
+is open, walled by the exact witnesses in the Standing block), with
+coalesced coefficient c != 0
 stripped to c' odd and prime to 3, and let V, B be as above. If
 
     |c'| * |D_{j-1}| < 3^{q_{j-1}}     and     A - V >= 1,
@@ -79,8 +98,10 @@ component (the reduction of record's "exactly two items").
 - The coalescence identity holds **literally** at all 1,960 letter-valid interior
   adjacent unit triples over j = 3..8, checked against direct perturbed-word rho:
   zero mismatches.
-- The exact per-site T/H certificate closes **every** site at j = 7 (558 sites)
-  and j = 8 (1,224 sites): zero failures. All failures sit at j in {3,4,6} — the
+- The exact per-site T/H certificate closes every **fixed-cut interior** site
+  at j = 7 (558 sites) and j = 8 (1,224 sites): zero failures. (The natural
+  cyclic inventories are 566 and 1,230 — the fixed-cut counts are what the
+  program enumerates.) All failures sit at j in {3,4,6} — the
   same finite base the mixed rung leaves to exact tables; j = 5 also closes by
   frame.
 - Envelope closure verified exactly at **j = 7..13** with the widened constants
