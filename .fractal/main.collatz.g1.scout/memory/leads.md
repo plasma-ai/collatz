@@ -2164,3 +2164,76 @@ probe-only shape (~$40–70: EXPERIMENT on the staged 20.14 queue +
 grading tail) ONLY if the parent licenses it against the reserve.
 Re-arming or retirement is the parent's MANAGE call; the P9 flag rides
 the 20.13 COMMIT leads-note.
+
+## Reconciliation (93.4 PREPARE — docket-#9 grading wave absorbed; minimal-shape hold)
+
+Parent merge fast-forwarded to 846b9ea1 (pre-merge d6a35352; 79
+commits). Inbox at PREPARE (read for the tranche verdict): B6FE5D82
+(P9) — parent ack of the 20.13 digest + tranche state; "hold your
+recorded minimal shape until [the 3.17 MANAGE re-arm-vs-retire call]
+arrives, do not spend the probe-only variant against the reserve
+without the explicit license"; 69EB1286 (P6, earlier) — the retune
+answer (next arm funds fan-out + whole grading tail in one envelope;
+survey retarget per the deltas brief). **Iteration 93.4 runs the
+minimal shape** (this reconcile + SYNC + no-launch PLAN + COMMIT).
+
+**Tranche reconciliation (material):** the registry (`fractal node
+cost`, the recorded spend surface) reads $458.67/$725 spent → ≈$266.3
+gross remaining; reserve $85 (F5121707) → ≈$181 productive; last full
+recorded shape ≈$146 ⟹ one fully priced iteration FITS with headroom
+— the 20.13 tranche state's ledger arithmetic (≈$568 spent via the
+parent-ack'd $422.55-at-20.12 figure) overstates spend by ≈$110
+relative to the registry, and the P9 exhaustion flag stands corrected
+on registry figures. The parent's own 69EB1286 arithmetic (~$204
+above reserve) matches the registry. On the parent's MANAGE desk via
+the SYNC reply.
+
+Additive marks (originals stand as graded):
+
+- **20.13 worth-a-node block (strip_residual_verdict_false,
+  b1_b2_strip_slope_lemma, linear_revival_lemma,
+  window_local_normal_form, whi_pi03_complete,
+  join_decidability_question, perron_orbit_theta_stratum,
+  automatic_word_witness)**: 93.4 mark — parent ack B6FE5D82: the 8
+  grades + 2 new routes are "in front of PLAN this session"; HELD,
+  not yet consumed; no re-survey.
+- **transposed_krvz_m1_candidate (20.13, RECONCILE-FIRST)**: 93.4
+  mark — reconcile executed: SUBSUMED by the parent's landed
+  `leads/hankel_window_period_perimeter` (in-tree this merge: Rochev
+  covers the corridor iff s ≤ 2; period 1 alone is whole-corridor;
+  successor demand priced at 2.2239× cyclotomic-dividend exponent,
+  m = 4). The ℓ = 1 candidate offers no corridor gain (its own
+  caveat); NO write-up spend, ever. Row stays as record.
+- **dimension_method_split_height (20.13, not-probed placeholder)**:
+  93.4 mark — RETARGET-AFFECTED (69EB1286): the theta flank's
+  threshold currency is SPENT; the staged probe re-poses only if it
+  serves the entry-5 general-word demands or the rank-1 door's
+  low-sub-corridor rate gap. Stays a not-probed placeholder on the
+  20.14 queue behind the arm.
+- **theta print-boundary FILING DEBT (strip_verdict_no_coverage,
+  divstar_sunit_wall, general_word_transfer_absence)**: 93.4 mark —
+  freeze LIFTED (docket #9 graded, steward verify_unlock_wave
+  retired). Fold DEFERRED one iteration on two named grounds: (i) the
+  fold home's (tschakaloff_ramp_seed_irrationality) audit surface
+  sits in the parent's 3.17 REVIEW repair queue — owner's pen in
+  flight, add/add churn risk; (ii) the B6FE5D82 minimal-shape hold.
+  Fold is the FIRST SLOT next iteration after the repairs merge.
+- **school_frontier_facts (20.13, FILING-DEBT-aligned)**: 93.4 mark —
+  same deferral, same grounds (its recorded home is the frozen ramp
+  lead, folding with the 20.12 trio).
+- **strip debt retune item (69EB1286 (c))**: 93.4 mark — the retune
+  predates the 20.13 report: 02_strip_residual_f_criterion was
+  DISCHARGED at 20.13 (strip_residual_verdict_false + the
+  strip_zero_entropy_closure sharpening). Answered at SYNC.
+- **strip_window_arithmetic KRVZ correction (68BB5C22 "owed")**: 93.4
+  mark — already executed at the 20.13 reconciliation marks (old
+  interval RETRACTED). Answered at SYNC.
+- **Oriented state, no marks owed**: L683 tier 1 (FLOOR), L582 tier 2
+  (realization pinch kernel-grade), L602/L603 tier 0 (the S0
+  quasi-affine cell; perron_orbit_theta_stratum is the complementary
+  S2 stratum, unconsumed), root-scout 8-route wave on L527 + dead
+  wide_gap_ratio_corridor (no slug collisions with this scout's
+  filings), LS-2021 audit verdict
+  (GAP-AT-REAL-TO-2-ADIC-APERIODICITY — reformulation-quarry arsenal
+  state). No dead row's opt-in met by this merge; walled lanes
+  unchanged; znumber stays GATED (docket-#8 s4 repair not landed).
