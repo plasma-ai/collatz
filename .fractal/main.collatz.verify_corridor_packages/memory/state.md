@@ -4,35 +4,40 @@ desc: Current verification state for the frozen corridor-package docket.
 tags: [verification, corridor]
 sources: []
 created: 2026-07-31T14:58:11Z
-updated: 2026-07-31T14:58:11Z
+updated: 2026-07-31T15:52:11Z
 ---
 
 # state
 
-Lots 1 and 2 of the frozen `full_entropy_corridor` page have complete
-contract sections in `REPORT.md`; both verdicts are `refuted-as-stated` on
-artifact/claim surfaces.  Their mathematical construction, pd/H1, DIV*,
-factor, height, cap, and conditional integer-exclusion fragments survived.
+The docket is CLOSED: all five lots plus the cross-lot check are filed in
+`REPORT.md`, every verdict `refuted-as-stated` on artifact/claim surfaces,
+with the mathematical packages surviving in every lot.  The recurring
+refuting defect is one genre: false executable-documentation and
+proof-location pointers on the frozen drivers (`construction_check.py`,
+`NAMED_EXCLUSIONS.md`, `resolve_r2_full_shift.py` in lots 1–2;
+`family_dimension.py`, `RESOLUTION.md` + "staged draft" +
+`resolve_r1_density_dim.py`, `resolve_r3_desert.py` in lots 3–5).  Reported
+non-refuting findings: L601 equivalence-consumption wording in COROLLARY C,
+THEOREM D's desc "exactly when" vs body "provided", the desert word's dead
+`{1,2}` generality and `d_0`/`d_1` indexing split with the pinch page, and
+stage vocabulary in driver headers.
 
-The decisive Lot-1 defects are false executable-documentation and proof-file
-pointers.  Lot 2 additionally has a float-decided and under-toothed density
-gate plus an overbroad factor-statistics consequence.  Independent exact
-harnesses live under `harness/lot1/` and `harness/lot2/`.
+Independent harnesses live under `harness/lot1/` .. `harness/lot5/`, each
+with a documented rerun and a named firing input; all rerun commands use
+plain `python3` (the venv-path polish landed).
 
-Wind-down polish item: the harness READMEs and REPORT.md rerun commands
-invoke `tmp/venv/bin/python`, which is git-excluded scratch; the scripts are
-stdlib-only, so switch the documented commands to plain `python3` before the
-report closes (keeps the legs runnable after merge-up).
+A custody incident (three unscoped file-name-listing greps, two sibling
+FILE NAMES printed, no content) is disclosed in the report's Independence
+addendum, `memory/isolation.md`, and a priority-8 radio to the parent.
 
 Corpus-gate red pre-existing on the pinned freeze (parked, outside this
 node's pen): `wiki update --path=math --check` reports 2 pending files and
 `wiki lint --path=math` 3 issues (L528 `hecke_diagonal_path_rigidity`
 `probe_output/` missing index); `tools reflint` reports one dangling
 wikilink (L528 `escape_time_complexity_floor` `evidence/main.out`).
-`git status` shows `math/` byte-identical to HEAD, so none of it is ours.
+`math/` is byte-identical to HEAD, so none of it is ours.
 
-The open docket is Lots 3–5 in dependency order, followed by the two-page
-cross-lot citation/strata check and the Lot-5 fidelity seam.  The frozen pin and
-merge-base invariant remain
+The frozen pin and merge-base invariant remain
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313`; the inbox and subscription table
-remain sealed.
+remain sealed.  Nothing is pending; the node finishes on this iteration's
+commit.

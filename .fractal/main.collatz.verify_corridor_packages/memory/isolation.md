@@ -49,3 +49,25 @@ The merge-base equals the pinned freeze commit itself.
 - Inbox: 0 unread, 0 total — no KILL/STOP, no arrivals to log.
 - Budget read back from `config.json`: `max_cost: 150.0`,
   `max_iter_cost: 60.0`, `step_timeout: 90m` — matches the seed.
+
+## 106.2 recheck and custody incident
+
+All four checks re-passed at PREPARE (committed-clean, base unmoved at
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313`, pin resolves, subscriptions
+empty; inbox 0 unread, 0 total).
+
+Custody incident (EXECUTE, disclosed): three archive queries ran over the
+pin's full file-name listing (`git archive <pin> | tar -tf - | grep ...`)
+instead of being path-scoped — one hunting the pinch lead's path (printed
+nothing), one counting `family_dimension.py` (printed `0`), one hunting
+`RESOLUTION.md`/`resolve_r*` existence, which printed three path strings,
+two under other nodes' `.fractal` trees:
+`.fractal/main.collatz.g1.verify_supply_package/harness/logs/author_resolve_recheck.txt`
+and
+`.fractal/main.collatz.g2p/plans/2026-07-30T09:11:58.615Z-4.8-post_floor_dock_resolution.md`
+(third: `math/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py`).
+No file content was read; no finding, verdict, or claim text of any other
+node entered context.  Assessed as a scoping wobble, not a fired harm
+trigger; quoted verbatim in the report's Independence addendum and radioed
+to the commissioning parent at priority 8 in the same iteration.  Every
+other search was path-scoped.

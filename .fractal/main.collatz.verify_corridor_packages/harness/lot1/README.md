@@ -10,13 +10,13 @@ classes.
 Baseline rerun from the repository root:
 
 ```sh
-.fractal/main.collatz.verify_corridor_packages/tmp/venv/bin/python .fractal/main.collatz.verify_corridor_packages/harness/lot1/verify_lot1.py
+python3 .fractal/main.collatz.verify_corridor_packages/harness/lot1/verify_lot1.py
 ```
 
 Would-fail input (deliberately take one cell beyond the greedy maximum):
 
 ```sh
-.fractal/main.collatz.verify_corridor_packages/tmp/venv/bin/python .fractal/main.collatz.verify_corridor_packages/harness/lot1/verify_lot1.py --m-shift=1
+python3 .fractal/main.collatz.verify_corridor_packages/harness/lot1/verify_lot1.py --m-shift=1
 ```
 
 The second command must exit nonzero at `boundary-band`; if it exits zero, this

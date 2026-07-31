@@ -79,3 +79,66 @@ cd "$(git rev-parse --show-toplevel)" &&
 Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
 claim-bearing corpus surface is untouched; the product lives entirely under
 the node tree, outside the hash by design).
+
+## claude-fable-5 — 2026-07-31T15:52:11Z — 106.2
+
+Central product: `REPORT.md` Lot-3, Lot-4, and Lot-5 contract sections plus
+the Cross-lot consistency section and the Independence addendum (the
+verdict-bearing report for the `corridor_family_dimension` page's three
+packages, all filed `refuted-as-stated` on artifact/claim surfaces with
+surviving fragments itemized), plus `RECORD.md` and the harness legs
+`harness/lot3/verify_lot3.py`, `harness/lot4/verify_lot4.py`,
+`harness/lot5/verify_lot5.py`.
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, from fresh re-runs in `tmp/audit/` (own extraction of the pin
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313`, printed output read now):
+
+- Contract complete clause by clause: all five lots carry (a)–(e) +
+  Independence + Verdict (section scan at lines 580/803/1031 onward), 17
+  checklist items each with not-applicable filed as verdicts, weakest steps
+  matching the docket's named steps (THEOREM B both directions for lot 3;
+  R1 sharpness and the exact B–E conditional for lot 4; both optimality
+  constants against the desert word for lot 5), verdict words spelled in
+  full (`refuted-as-stated`), cross-lot and fidelity-seam items filed as
+  reports.
+- All three disjoint legs re-ran green from the repository root at their
+  documented commands (`CHECKS=6/5/5 FAILURES=0`, exits 0), and every named
+  failing input fired fresh: `--phi1=110` →
+  `('cell-zone-run', 'rng0', 34, 2)`; `--criterion-shift=1` →
+  `('criterion-mismatch', 5, 2, True, False)`; `--gap-plus=7` →
+  `('pd-set', [0, 1, 2, 3, 17, 18], [0, 17, 133, 9861])` — no leg passes
+  regardless of the claim.
+- All four frozen drivers re-ran green from a fresh audit-scratch pin
+  extraction (`CHECKS=10/7/23 FAILURES=0`, `h1_density` exit 0), matching
+  the report's quoted outputs; the refuting attack is exhibited, not
+  asserted (the three documented-but-absent filenames exit 2, shown in the
+  report with their `sed -n` sources).
+- Dependency reading re-confirmed live at audit time:
+  `git show main.collatz:math/lemmas.md` rows L527/L601/L260/L261/L66
+  byte-identical to pinned (diff empty), matching every (e).
+- The custody incident is disclosed verbatim in the Independence addendum,
+  `memory/isolation.md`, and the priority-8 radio; the printed strings are
+  file names only, unrelated to these lots — the verdicts rest on pinned
+  bytes and this node's own harnesses.
+
+Notes (no correction required): the five-lot outcome banner now reads "All
+five pinned lots", scoped as before to artifact/claim surfaces; the tracked
+corpus surface was untouched (all products live under the node tree).
+
+Fingerprint (audited-state token, corpus surface; run from the worktree
+root):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+MEMORY_DIR=".fractal/main.collatz.verify_corridor_packages/memory" &&
+NODE_DIR=".fractal/main.collatz.verify_corridor_packages" &&
+{ git diff HEAD -- ":(exclude)$MEMORY_DIR" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)$MEMORY_DIR" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-surface hash —
+every product of this iteration lives under the node tree; the corpus
+surface is untouched, exactly as in 106.1).
