@@ -18,6 +18,14 @@
   `math/` at the pin: the L576 and L587 verifier reports, L619's card and
   proof, the generated area index and ledger, and the return-time-census route
   card and engine.
+- **Frozen lot-3 surfaces read:** every committed byte beneath
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/`
+  `split_support_three_frame_rung/`: the lead card, evidence card, all seven
+  Python engines, all 53 output/manifest artifacts, and the complete
+  per-level JSON/TSV record. The extraction also included the frozen verify
+  charter. In total the lot plus charter comprised 63 files and 324,838 bytes;
+  all 24 JSON documents and the corridor TSV parsed, and every other file was
+  decoded and read.
 - **Frozen dependency and contract surfaces read:**
   `math/g0_cycles/L372_area1_shell/_index.md`,
   `math/g0_cycles/L372_area1_shell/_proof.md`,
@@ -770,7 +778,384 @@ leg.
 
 ## Lot 3 — wrap-transport batch
 
-Pending. No lot-3 artifact was read or verdict filed in this pass.
+### (a) Claim restated
+
+Fix a convergent cell \(D_j=2^{p_j}-3^{q_j}\) and its balanced ladder word;
+the divisibility certificate is sign-agnostic, while plus-cycle consumption
+selects \(D_j>0\). On the area-3 **split-support** stratum, the perturbation
+support is one adjacent pair and one separated singleton. After the adjacent
+pair is coalesced and powers of 2 and 3 are stripped, its defect is asserted
+to have two ordered carry monomials with coefficients in
+\(\{1,5,7\}\). Multiplying a putative divisibility hit by
+\(U=D_{j-1}\) and using the L372 Wronskian produces three nonzero
+completion frames \(N,H,X\).
+
+The frozen author-candidate has three substantive obligations:
+
+1. For the fixed-cut interior convention, the four sufficient regions
+
+   \[
+   (N,H_1,H_2,X)=(116,148,596,412)
+   \]
+
+   cover whenever
+
+   \[
+   q_j-2q_{j-1}\ge 3\log_3 q_{j+1}+15.
+   \]
+
+2. For every split \(uv\), with \(u\) having \(i\) letters and height \(h\),
+
+   \[
+   2^h\rho(vu)\equiv3^i\rho(uv)\pmod {D_j}.
+   \]
+
+   Rotation invariance and the four seam-zero positions—absent, singleton
+   at 0, pair \((0,1)\), and pair \((q-1,0)\)—are asserted to yield a
+   uniform two-monomial normal form. Its cyclic region constants are
+
+   \[
+   (N,H_1,H_2,X)=(228,596,8568,1412),
+   \]
+
+   and its sufficient corridor has constant 20.
+
+3. On the exact \(j=7,\ldots,20\) corridor table, the failures are precisely
+
+   \[
+   \{12,13,15,18,19\}
+   =\{j:a_j=1\}
+   =\{j:q_j-2q_{j-1}<0\}.
+   \]
+
+At the two finite bases \(j=7,8\), the cyclic inventory is claimed to contain
+\(986{,}166\) valid rows, of which \(5{,}026\) use seam zero; the
+\(979{,}308\) fixed-cut rows are literal subsets, and there are no
+divisibility hits. The three-singleton stratum and the negative-margin levels
+remain outside the claim.
+
+### (b) Audit-checklist verdicts
+
+#### Canonical modes
+
+1. **“Almost all” upgraded to “all”: not found.** The candidate states a
+   deterministic corridor implication and separately fences the
+   three-singleton and negative-margin strata.
+2. **Induction presupposing termination: not applicable.** No orbit induction
+   is used.
+3. **Probabilistic or averaging heuristic as proof: not found in the stated
+   candidate.** The horizon samples are expressly described as boundary
+   probes, not as the uniform discharge.
+4. **Circular use of a Collatz-equivalent statement: not found.** The only
+   clear mathematical premise is the L372 Wronskian; the target is a proper
+   split-support subproblem.
+5. **Exceptional sets dropped: survived.** The five table failures,
+   three-singleton residue, semiconvergent mirror hit, and conductor-sign
+   selection are all named.
+6. **2-adic conjugacy misuse: not found.** The transport takes place modulo
+   the odd integer \(D_j\), and both powers multiplying \(\rho\) are units.
+7. **Finite verification presented as a uniform proof:
+   refuted-as-stated.** The finite base census and corridor table rerun, but
+   the claimed uniform region implications do not have their advertised
+   algebraic derivation in the frozen tree. `envelope_hardening.py:4` says an
+   accompanying `REPORT.md` gives it; no such file is committed. The engine
+   merely installs the factors and multipliers at lines 327–346. Therefore
+   the overlap argument is conditional on an unproved load-bearing assertion,
+   despite `_index.md:118-120,192-196` saying the algebraic-level hardening
+   carries a candidate discharge.
+8. **Relaxed or averaged dynamics substituted for the orbit: not
+   applicable.** Every finite row uses the literal word \(\rho\) identity and
+   exact conductor.
+
+#### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system or certificate-class extension is classified.
+2. **Uniformity inferred from finitely many instances:
+   refuted-as-stated on the missing derivation.** The constants are uniform
+   in \(j\), but the frozen code checks them at \(j=7,8\) and hard-codes their
+   arithmetic; it does not derive the balanced-word inequalities that would
+   make each region sufficient for arbitrary corridor levels.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** Three
+   exact claims fall independently: (i) the card says all three obligations
+   carry candidate discharges although the regional proof file is absent;
+   (ii) `evidence/_index.md:35-36` says no float decides anything although
+   `horizon_sample.py:12` uses eleven floating-point quantiles to select the
+   sampled inventory; and (iii) the advertised “source manifest” neither
+   validates the committed tree nor includes the three new load-bearing
+   engines.
+4. **Sequence quantifiers carry inventory bounds: survived.** The table is
+   explicitly \(j=7,\ldots,20\); the corridor theorem is conditional; its
+   complement and the three-singleton family remain outside.
+5. **Reproducibility notes are claims: refuted-as-stated.** From
+   `evidence/`, `shasum -a 256 -c output/SHA256SUMS` found only 4 of 50
+   paths; from `evidence/output/`, 35 rows printed `OK` and 15 could not be
+   read. The manifest mixes roots, names absent `ANALYSIS.md` and
+   `REPORT.md`, includes interpreter cache files, and omits
+   `envelope_hardening.py`, `cyclic_wrap_census.py`, and
+   `cyclic_wrap_frames.py`. In addition, `kill_tests.py:18` and
+   `j12_extended_shifts.py:5-6` hard-code a scout scratch path, so both
+   archive-root runs end in `FileNotFoundError`. There is no aggregate
+   `main.py`.
+6. **Verdict words spelled in full: satisfied here.** This report uses
+   `refuted-as-stated` and `refutation-failed` without abbreviation.
+7. **Certified-bracket functions fail loudly: survived.** The continued-
+   fraction certificate uses exact `Fraction` atanh bounds and assertions;
+   the horizon float finding is inventory selection, not a falsely certified
+   bracket. Exact rational reconstruction showed that the eleven floats happen
+   to choose the same grid points at \(j=9,\ldots,13\), so no stronger
+   numerical claim is made.
+8. **Harness leg with no failing input: survived for this verification
+   vehicle.** Each of the four preserved legs has a planted mathematical or
+   artifact input that turns exactly that leg red. The frozen candidate has no
+   aggregate planted-control suite, but it makes no contrary control-count
+   assertion.
+
+The ensemble-deduplication discipline is not applicable: no significance
+claim over merged orbits occurs. The evidence-tests-its-own-clauses discipline
+does bite. No frozen leg can fail when the missing regional derivation is
+wrong; no leg checks the “no float” sentence; and the source manifest excludes
+the very engines carrying the new candidate obligations.
+
+### (c) Weakest steps re-derived
+
+#### 1. Rotation transport
+
+For words \(u,v\), let \(i=|u|\), \(q-i=|v|\), \(h=\sum u\), and
+\(p-h=\sum v\). Direct concatenation gives
+
+\[
+\rho(uv)=3^{q-i}\rho(u)+2^h\rho(v),\qquad
+\rho(vu)=3^i\rho(v)+2^{p-h}\rho(u).
+\]
+
+Multiplying the second identity by \(2^h\) and reducing
+\(2^p\equiv3^q\pmod D\) yields
+
+\[
+2^h\rho(vu)
+\equiv 3^i2^h\rho(v)+3^q\rho(u)
+=3^i\rho(uv)\pmod D.
+\]
+
+No balanced-word property enters this identity. The disjoint harness checked
+it for every cut of every positive word over \(\{1,2,3,4\}\) of lengths
+2 through 7: 123,792 cut checks and zero failures.
+
+#### 2. The four seam-zero cases
+
+Let \(d_s\) denote the transfer across seam \(s\), and let \(E_i\) be the
+unperturbed prefix height. After rotating a chosen cut to zero,
+
+\[
+E'_i-E_i=-d_0+d_i.
+\]
+
+Put \(s=2^{-d_0}\) and choose the least positive power \(L\) clearing the
+denominators of \(s\) and \(1-s\). Away from the changed sites,
+\(\rho(w')\) is \(s\rho(w)\); the \(i=0\) term contributes the boundary
+correction \(L(1-s)3^{q-1}\). This leaves exactly four possibilities:
+
+- if seam zero is absent, there is no boundary correction;
+- if it is the singleton, the boundary term is the singleton carry;
+- if it is the first seam of the adjacent pair \((0,1)\), that boundary term
+  coalesces with the seam-1 term;
+- if the pair is \((q-1,0)\), multiplication by 3 changes the boundary term
+  to \(L(1-s)3^q\), and \(3^q\equiv2^p\pmod D\) coalesces it with the
+  terminal seam term.
+
+Thus only an adjacent-pair carry and a separated singleton remain, up to a
+2–3 unit. A generic sparse-monomial reconstruction—not the candidate
+normalizer—recovered exactly these four cases on all 5,026 seam-zero rows.
+It directly recomputed the integer \(\rho(w')\) for every one and reported
+zero congruence, taxonomy, region, or selected-frame failures. The observed
+unit multipliers were a subset of the claimed set, and the claimed head,
+coefficient, and offset bounds all held.
+
+#### 3. Corridor pinch and exact table
+
+Assume, for this paragraph only, that each displayed regional inequality
+really is sufficient for its named frame. In the fixed-cut \(H_1\) branch,
+simultaneous failure of \(H_1\) and \(X\) gives
+
+\[
+3^{q-2q'}\le148\cdot412\,(q_+)^2.
+\]
+
+Failure of \(N,H_2,X\) gives
+
+\[
+3^{q-2q'+1}\le596\cdot116\cdot412\,(q_+)^3.
+\]
+
+The corridor \(q-2q'\ge3\log_3q_++15\), together with
+
+\[
+3^{15}=14{,}348{,}907>60{,}976,\qquad
+3^{16}=43{,}046{,}721>28{,}484{,}032,
+\]
+
+contradicts the respective simultaneous failures. The same multiplication
+with cyclic constants gives the advertised pinch; in particular
+
+\[
+3^{13}=1{,}594{,}323>596\cdot1412=841{,}552,
+\]
+\[
+3^{20}=3{,}486{,}784{,}401
+>8568\cdot228\cdot1412=2{,}758{,}347{,}648.
+\]
+
+Fresh exact `Fraction` reconstruction recovered the continued-fraction
+prefix, and pure integer-power comparisons at every \(j=7,\ldots,20\)
+gave the fixed and cyclic failure set
+\(\{12,13,15,18,19\}\), exactly equal to the \(a_j=1\) and negative-margin
+sets. This proves the overlap *conditional on regional sufficiency*; it does
+not fill the missing balanced-word derivation of those region implications.
+
+### (d) Strongest attack and why it failed
+
+The strongest attack on the finite wrap mathematics failed. Three frozen
+load-bearing engines reran under explicit alarms and printed the claimed
+counts and inequalities. Their four generated outputs—the cyclic census,
+cyclic frames, envelope result, and corridor TSV—were byte-for-byte equal to
+the committed artifacts. The independent route then regenerated all
+\(986{,}166\) cyclic rows, found all \(5{,}026\) seam-zero rows, proved the
+\(979{,}308\) fixed-cut keys a literal subset, and found zero divisibility
+hits. It reconstructed all seam-zero \(\rho\) values instead of trusting
+constant-time updates. Two initially over-strong development assertions—one
+equating every nonwrap row with the fixed-cut subset, and one assuming a zero
+counter key must exist—were rejected, replaced by the literal fixed-cut
+predicate and an explicit zero assertion, and independently rerun.
+
+The horizon outputs also reproduced: \(3{,}031/3{,}031\) rows closed at
+\(j=9,10,11\); the corrected \(j=12\) run printed 406 valid, 326 closed,
+and 80 failures; the \(j=13\) run printed 216 valid, 179 closed, and 37
+failures. The latter two JSON files are byte-identical to the committed
+versions. Recreating the hard-coded scout-relative directory in node-local
+scratch allowed the remaining scripts to reproduce their committed bytes:
+the semiconvergent witness is
+
+\[
+(p,q,\Delta,\rho)=(11,7,-139,2363),
+\]
+
+and the wider \(j=12\) shift scan tested 80 failures and newly closed zero.
+That emulation validates the integer work but does not cure the nonportable
+paths.
+
+The attack **did not fail on the pinned dossier**. It found three independent
+exact witnesses:
+
+1. The claimed algebraic regional derivation is absent. The engine explicitly
+   delegates it to a nonexistent `REPORT.md`; the finite row checks cannot
+   supply the missing all-corridor implication.
+2. The 50-row `SHA256SUMS` file fails from both plausible roots and omits all
+   three new load-bearing engines.
+3. “No float decides anything” is literally false for the deterministic
+   sample inventory, and two advertised engines cannot run from the archive
+   without synthesising another node's scratch layout.
+
+`output/coalescence_control.stdout` records 1,960 zero mismatches, but the
+source that produced that standalone output is not committed; therefore that
+particular control cannot be independently rerun from the lot. Current
+`probe.py` does carry a coalescence check during its enumerations, so this is
+an evidence-provenance defect rather than a demonstrated false identity.
+
+**Named repair shapes (not applied here):**
+
+- Commit the promised algebraic report—or put the complete balanced-word
+  derivation in the claim proof—and add a clause-sensitive leg that fails when
+  any regional implication is weakened.
+- Replace all scout scratch literals by input/output arguments or paths
+  relative to the extracted evidence root; provide one aggregate runner.
+- Replace the float quantile grid by exact rationals and regenerate the sample
+  artifacts.
+- Regenerate a single-root manifest from committed source and outputs,
+  excluding caches and including the three load-bearing engines; gate it with
+  a planted stale-manifest control.
+- Commit the coalescence-control source and clarify whether the adjacent-
+  cluster sibling is merely context or a consumed premise.
+
+### (e) Dependency check
+
+The live-parent ledger was read only through
+
+```sh
+git show main.collatz.g0:math/lemmas.md
+```
+
+at parent commit `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`.
+The L372 Wronskian is the sole clear load-bearing imported claim; its live row
+is proved, meets contract part (e)'s recorded-standing threshold, and has no
+stale marker. L5, L118, and L167 are contextual fences; L575 is explicitly
+marked not applicable here; L526 is the target/container.
+
+The adjacent-cluster sibling has no minted claim id and remains at
+author-candidate standing. Contract part (e) therefore has two readings:
+
+- **Contextual reading:** the sentence “which coalesces per the sibling lead”
+  identifies the stratum only, while the local two-monomial formula and fresh
+  direct checks re-establish every coalescence fact used. On this reading,
+  L372 is the only premise and part (e) passes.
+- **Premise reading:** the phrases “per the sibling lead” and “the sibling
+  lead's coalescence identity” consume that sibling's unverified assertion.
+  On this reading, part (e) fails outright. The missing standalone control
+  source makes this reading materially possible rather than cosmetic.
+
+The commissioner must classify the citation when grading. Under either
+reading, the dossier is already refuted on the independent surfaces above.
+
+### Verdict
+
+**refuted-as-stated.**
+
+The transport identity, four-case seam-zero normal form at both finite bases,
+full cyclic census, exact corridor table, and displayed numerical witnesses
+are **refutation-failed**. No counterexample to those finite statements was
+found. The all-corridor candidate discharge is not verified because its
+load-bearing regional derivation is absent, and the explicit manifest,
+exact-arithmetic, and archive-runnability statements have the witnesses
+listed above. This verdict moves no standing.
+
+### Harness
+
+Preserved at
+`.fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/`.
+It uses only the Python standard library, extracts the frozen commit itself,
+and neither imports nor executes candidate code.
+
+Normal rerun from the repository root:
+
+```sh
+ulimit -t 300
+PYTHONDONTWRITEBYTECODE=1 python3 \
+  .fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/exact_audit.py \
+  --root .
+```
+
+The fresh normal run printed four `PASS LEG` rows,
+`AUDIT_OUTCOME=REFUTED_AS_STATED`, and `VERDICT=PASS`. Its author/verifier
+routes are disjoint: the author enumerates two ladder words and uses
+constant-time cyclic updates plus a hand-coded normalizer; this harness starts
+from all small positive words for transport, uses generic prefix-height
+changes, reconstructs the integer \(\rho\) of every seam-zero row, and groups
+sparse monomials without calling the candidate normalizer.
+
+The four controls each printed exactly one named `FAIL LEG`, ended
+`VERDICT=FAIL`, and exited 1:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/controls/swap_transport.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/controls/drop_pair_last_case.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/controls/corrupt_region.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot3_wrap/controls/repair_manifest.py --root .
+```
+
+They respectively swap the transport multipliers, delete the
+\((q-1,0)\) case, change the fixed \(H_2\) multiplier \(596\) to \(595\),
+and replace the stale mixed-root manifest by a committed-engine manifest.
+Each mutation flips only its intended leg.
 
 ## Lot 4 — uck cross-reading pair
 
@@ -779,7 +1164,7 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
 ## Independence
 
 1. **Subscription self-check:** at the first PLAN the subscription table was
-   empty. The lot-2 EXECUTE initial and verdict-filing checks of
+   empty. The lot-2 and lot-3 EXECUTE initial and verdict-filing checks of
    `fractal radio subs --json` each printed `[]`. Nothing was auto-wired or
    unsubscribed, and no subscription was created.
 2. **Inbox seal:** the initial and verdict-filing passive listings each printed
@@ -795,9 +1180,11 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
    named in part (e), but no parent byte entered this worktree.
 5. **Pin resolves:** `git cat-file -t
    f5846e4a723a0204af3de740b1ea7deb75f726ec` printed `commit`.
-6. **Archive, not worktree:** the complete 13-file L588 tree was extracted
-   from that pin beneath node scratch and hashed before reruns. The preserved
-   harness also extracts the pin directly.
+6. **Archive, not worktree:** the complete 13-file L588 tree and the complete
+   62-file lot-3 tree were separately extracted from that pin beneath node
+   scratch and hashed before reruns. With the frozen verify charter, the
+   lot-3 read inventory was 63 files. Each preserved harness also extracts the
+   pin directly.
 7. **No-merge attestation:** no merge, fetch, pull, or upstream working-tree
    read occurred. The only live parent content read was the contract-authorized
    `git show main.collatz.g0:math/lemmas.md` for part (e). No radio send occurred
@@ -805,11 +1192,19 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
 
 ## Debts
 
-No staged-but-unrun lot-2 check remains. The author default driver was run from
-both advertised working directories; all four adopted ordinary legs, all four
-adopted controls, the aggregate runner, the fresh disjoint harness, all three
-fresh controls, the full frozen consumer/dependency sweep, and the sanctioned
-live-ledger check were run and their printed outputs read.
+No staged-but-unrun lot-2 or lot-3 check remains. For lot 3, every load-bearing
+new engine was rerun, the base probes and \(j=9,\ldots,13\) horizon samples
+were rerun, the two hard-path scripts were both attacked from an ordinary
+archive context and reproduced in an isolated compatibility layout, all four
+new harness legs and all four controls were run, and every printed result was
+read. The first malformed zsh loop for \(j=12,13\) exited at argument parsing
+and is preserved as a failed invocation; both jobs were then rerun separately
+with correct bounded arguments and byte-comparison.
+
+One exact lot-3 reproduction is impossible from committed source:
+`output/coalescence_control.stdout` has no committed generating script.
+Likewise, the absent algebraic `REPORT.md` cannot be rerun or audited. These
+are verdict-bearing frozen-artifact defects, not silently dropped checks.
 
 The optional corroborative deep anchors
 `evidence/main.py --deep-anchor 6586818670` and
@@ -817,5 +1212,5 @@ The optional corroborative deep anchors
 frozen proof advertises costs of about ten core-minutes and a few core-hours,
 respectively, and expressly makes the proved lattice lemma—not either
 optional scan—the load-bearing uniform argument. They are unrun optional
-corroboration, not a staged or required check. Lots 3 and 4 remain pending
-docket rows and are outside this pass.
+corroboration, not a staged or required check. Lot 4 remains the only pending
+docket row and is outside this pass.

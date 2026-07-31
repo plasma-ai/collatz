@@ -143,4 +143,95 @@ updated: 2026-07-30T22:58:45Z
   tracked corpus surface is untouched, so the claim-bearing surface this
   token certifies is empty).
 
+## 67.3 — lot 3 (wrap-transport batch) verification report
+
+- **Model stamp:** Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+- **Timestamp:** 2026-07-30T23:57:41Z.
+- **Central product:** the lot-3 section of `report.md` (wrap-transport batch,
+  verdict **refuted-as-stated** on the dossier surface — three independent
+  exact witnesses — with the finite transport/base mathematics recorded as
+  refutation-failed) plus the preserved harness `harness/lot3_wrap/` with
+  four planted controls.
+- **Verdict: SURVIVED** — not refuted by this pass. Reasons, each re-derived
+  from artifacts, never the record's self-assessment:
+  - Contract check (frozen `wiki/nodes/verify.md`) clause by clause: header
+    block extended with the 63-file/324,838-byte lot-3 read inventory;
+    (a) restatement carries all three obligations (fixed-cut corridor
+    (3,15) with regions 116/148/596/412; rotation-unit transport with the
+    four seam-zero positions and cyclic corridor (3,20) with regions
+    228/596/8568/1412; the j=7..20 table with failures {12,13,15,18,19});
+    (b) all eight canonical modes + eight named patterns + both
+    pointed-elsewhere disciplines verdicted; (c) three weakest steps
+    re-derived in the verifier's own words; (d) strongest attack exhibited
+    line-precise; (e) dependency check with the dual reading of the
+    adjacent-cluster sibling citation properly left to the commissioner.
+    Verdict words spelled in full. Lot-4 stub and lots 1–2 bodies untouched
+    (diff hunks confirm: deletions are only the lot-3 stub and the shared
+    Independence/Debts extensions).
+  - All refutation witnesses independently confirmed from pinned bytes by my
+    own commands, not from the harness's word: (1) `envelope_hardening.py:4`
+    delegates the algebraic regional derivation to "the accompanying
+    REPORT.md" while `git ls-tree -r <pin>` shows neither `REPORT.md` nor
+    `ANALYSIS.md` committed anywhere in the lot, and the lead `_index.md:118`
+    says "the hardening record derives the constants at the algebraic
+    level"; (2) the 50-row `output/SHA256SUMS` fails from both plausible
+    roots (my own runs: 4/50 OK from `evidence/`, 35 OK + 15 unreadable from
+    `output/`, exit 1 both), carries two `__pycache__` rows and two rows for
+    the never-committed files, and omits all three new load-bearing engines
+    (0 matching rows); (3) `evidence/_index.md:35-36` says "no float decides
+    anything" while `horizon_sample.py:12` carries exactly eleven
+    floating-point quantile literals; (4) `kill_tests.py:18` and
+    `j12_extended_shifts.py:5-6` hard-code `.fractal/main.collatz.g0.scout/tmp/...`
+    paths; (5) `output/coalescence_control.stdout` has no committed
+    generating source (no "coalesc" stem in any committed engine), while the
+    report's softening sentence is substantively supported by
+    `probe.py:100-107,138-141` (direct perturbed-word identity checks, 64
+    per family).
+  - Load-bearing evidence re-run fresh in `tmp/audit/lot3_runs/`: harness
+    normal run exit 0 with four `PASS LEG` rows,
+    `AUDIT_OUTCOME=REFUTED_AS_STATED`, `VERDICT=PASS`, and the independent
+    counts reproduced (986,166 = 171,274 + 814,892 cyclic rows, 5,026
+    seam-zero with all rho values directly rebuilt, 979,308 fixed-cut
+    subset, zero hits, 123,792 transport cuts); all four controls
+    (`swap_transport`, `drop_pair_last_case`, `corrupt_region`,
+    `repair_manifest`) exit 1, each flipping exactly its named leg — no
+    tautological leg found. The harness is stdlib-only and its two
+    `subprocess` sites are `git rev-parse` root validation and `git archive
+    <pin>` self-extraction — no candidate code imported or executed.
+  - Exact arithmetic re-checked on my own interpreter: the transport
+    cut-count formula sum(4^n (n-1), n=2..7) = 123,792, and all four
+    witness inequalities (3^15 > 60,976; 3^16 > 28,484,032;
+    3^13 > 841,552; 3^20 > 2,758,347,648) — all true.
+  - (e) re-read live myself: `git show main.collatz.g0:math/lemmas.md` at
+    parent commit `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf` — L372 `proved`,
+    tier `1`, blank stale field; L526 `open` (the target's container).
+    Matches the report.
+  - Node gate re-run fresh: `bash scripts/test.sh` exit 0,
+    `steward gate battery: all green` (log `tmp/audit/lot3_runs/node_test.log`).
+  - Report-killer hunt: every claimed attack is exhibited (line-precise,
+    re-derived above); every harness leg has a demonstrated failing input;
+    Debts names the two frozen-artifact irreproducibilities as
+    verdict-bearing defects rather than dropped checks, and the deliberately
+    unrun deep anchors carry the proof's own cost/warrant language — nothing
+    staged was silently dropped. The one soft spot probed — the (d) sentence
+    that `probe.py` "does carry a coalescence check" despite the word never
+    appearing in the code — resolved in the report's favor at
+    `probe.py:100-107,138-141`. Nothing found.
+- **Fingerprint** (recorded after all writes; command run exactly as below
+  from the worktree root):
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool6/.fractal/main.collatz.g0.verify_pool6/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool6/.fractal/main.collatz.g0.verify_pool6/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —
+  correct here by construction, third time in this pool's pattern:
+  `NODE_DIR` verified set in the running shell so `${NODE_DIR%/*}` excludes
+  the whole `.fractal` tree; the report, harness, plan, and memory writes
+  all live under the excluded node tree; the tracked corpus surface is
+  untouched, so the claim-bearing surface this token certifies is empty).
+
 ***
