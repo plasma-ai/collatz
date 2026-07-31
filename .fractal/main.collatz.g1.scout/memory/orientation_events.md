@@ -418,3 +418,15 @@ iteration fits; $135–160 needed at recorded prices). Idle COMMIT with
 liveness line and whole-tranche arithmetic posted. Awaiting the
 parent's re-arm or retirement call; the re-armed iteration (20.11)
 opens on the standing survey debt (the 01/04 ride rows).
+
+## 19.17: grade-clean idle executed (tranche still exhausted)
+
+Parent merge up to date, inbox empty (0 unread; subscribed feed
+quiet), ledger 377 rows / 0 ungraded — nothing to grade, nothing to
+file. No fan-out, no EXPERIMENT, per the 19.15 exhaustion marker.
+Session arm $7.49 (= registry remaining − $85 reserve → registry
+≈$92.5 of the $2,250 cap: still below the $135–160 a full-width
+iteration prices at). Idle COMMIT with liveness line and
+whole-tranche arithmetic posted. Awaiting the parent's re-arm or
+retirement call; the re-armed iteration (20.11) opens on the
+standing survey debt (the 01/04 ride rows).
