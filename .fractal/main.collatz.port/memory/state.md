@@ -6,12 +6,13 @@ desc: |
   remainder = the mandatory-visit census question), L690-L692 minted
   with the kernel core landed, the carriage and rigidity estate
   beneath, the D1-D9 grades consumed, the scout grading records, the
-  61.9 PREPARE census (parent 1.20 wave + scout 64.9; cap read-back
-  5,000), and the 61.9 REVIEW/MANAGE queues.
+  61.15 PREPARE census (61.9 salvage pointer: CONVERGENCE.md finished,
+  three HELD verdicts unfiled in tmp), and the still-open 61.9
+  REVIEW/MANAGE queues.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T18:37:34Z
+updated: 2026-07-31T20:07:00Z
 ---
 
 # state
@@ -302,6 +303,91 @@ requirement on g2p)
   ledgers of ONE rational) — the corner-word kill would become a
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
+
+## 61.15 PREPARE census (integration + trajectories)
+
+- **Iterations 61.10–61.14 left NOTHING** — no commits, no plans, no
+  tmp artifacts (the node tip stayed the 61.9 failure commit; all
+  five died before or at PREPARE). The live position is still 61.9's.
+- **61.9 SALVAGE (the load-bearing observation):** 61.9 failed on
+  CONVERGE with exit 1, but the CONVERGE re-run had already WRITTEN
+  its full product before dying: `tmp/converge/CONVERGENCE.md`
+  (stamped 61.9; first CONVERGE attempt died SIGTERM 143, partial
+  archived under `tmp/converge/prev/61.9-dead-partial/`, every verdict
+  re-derived fresh). Verdicts: THREE HELD at the attacker's rung —
+  mandatory-visit census products (lead findings) + the finite-local
+  supply-law OBSTRUCTION (O1 refutation / O2 wall-on-this-approach /
+  O3 unresolved-obligation, per `tmp/attack/OBSTRUCTION_LOG.md`): any
+  finite parity-word class contains a convergent, read-free witness
+  (L582 clause (iv), read live at `proved | 2`), so a positive supply
+  theorem needs a genuinely NONLOCAL admissibility condition with
+  independently-proved nonvacuity; degenerate power-of-two case
+  excluded by keyhole-admissibility (unit-base witnesses `3*2^19`,
+  `1090048`). `tmp/attack/FILING_NOTES.md` prescribes the filing:
+  LEAD level only — extend `endpoint_height_reach`'s "what would
+  sharpen it" or mint sibling lead `mandatory_visit_supply_obstruction`
+  under L568; artifacts: THEOREM.md, mandatory_visit_census.py,
+  independent_verify.py, mutation_controls.py, main.py, joint table
+  CSV. RESOLVE/REVIEW never ran — the natural 61.15 path is salvage
+  (RESOLVE from the finished CONVERGENCE.md, file at REVIEW), not
+  re-pose. All of it sits in git-excluded `tmp/` — filing is the only
+  durability.
+- **Parent 1.21 wave merged (b30b0d2b; pre-merge 7d1f5bbb):** clean,
+  no conflicts, nothing parked. Contents at this altitude: (1) L527
+  ladder wave — new leads `rj_affine_rigidity_program` (matured
+  DEAD-AS-POSED with w* witness at elementary cost, research 5.19)
+  and `w_r_rent_witness`; five new routes from root-scout 24.17/24.18
+  (`unified_pin_lemma`, `m_transport_lemma`, `sunit_alignment_bridge`,
+  `transparent_collaboration_lemma`, `complexity_amplification_floor`);
+  wave5 disjoint verify lots a/b (tail_fed_floor_instrument,
+  tape_weld_dichotomy). (2) L528 — new route `window_floor_strip_kill`
+  (rochev thm covers the transposed strip), hecke_diagonal_path_rigidity
+  updates incl `g1_statement_draft.md` + `receiver_dichotomy.md` edits
+  (tape-bridge-adjacent — Phase-2 relevant), wave5 lot d. (3) L419 —
+  `transport_window_induction` got wave5 lot c disjoint driver.
+  (4) Root steward closures: verify_second_cycles both lots
+  refuted-as-stated (PERTIF semantic contradiction, ALET exact
+  anchor-mantissa counterexample); verify_corridor_packages all five
+  lots refuted-as-stated on artifact surfaces, math cores surviving.
+  (5) **`math/lemmas.md`, `helm/*`, `lean/*` UNCHANGED this wave** —
+  L619 kernel triple + manifest 142/29/4527 were already aboard from
+  the 1.20 wave; L601/L619 carry kernel names at tier 0; L690–L692
+  live at proved | 0. Cap of record stays 5,000.
+- **Scout 64.10 merged (de0a337f):** iteration failed on REVIEW;
+  committed the 64.10 plan (P-2×P-5 synthesis fan-out: composed
+  deep-regime N^II bound via extreme_deep_finite_alphabet ×
+  structured_strata_closure, GO at width 4) + operations pricing law
+  (width-4 SURVEY ~$73±4; Workflow tool now auto-backgrounds —
+  run_in_background arg REJECTED). Registry: **STOPPED**, cap 1045,
+  spent 867.03 (~$178 of tranche left; its plan's own figure was
+  $265.79 pre-64.10). Its SURVEY products, if any, are uncommitted on
+  its branch — the failed REVIEW means nothing filed. Trajectory: was
+  ON TRACK; now a MANAGE decision — restart to let it finish/file
+  64.10 within tranche, or retire on the record with leads graded
+  (finish-gate requirement). Four 64.9 filings STILL ungraded.
+- **upstream_hunter 119.1 merged (f1dc938b):** scaffolding only
+  (steps/skills/scripts seed), zero corpus work; iteration failed on
+  RESOLVE. Registry: active but detail `stopping`, cap 500, spent
+  34.24. Too early to judge output; watch for its first RESOLVE
+  product. Trajectory: SLOW START, not off-task.
+- **verify_compositions 118.1 merged (18d30dba):** REAL partial
+  audit committed: `report/verify_report.md` (700 lines) + harness.
+  Headline: docket REFUTED IN PART — C4's tight-ladder certificate
+  claim refuted (a tight cofinal ladder gives a non-singleton finite
+  stopping certificate, contradicting the singleton-exact-boundary
+  assertion; labels corrected), C1/C3/C8 fail the report contract's
+  live-dependency test at filing state, C2/C5–C7 survived the
+  attacks. VERDICT WITHHELD pending re-pose — mid-docket, no grading
+  yet (bears on promotion candidate #1 and NatKR watch item).
+  Registry: active but detail `stopping`, cap 150, spent 56.35.
+  Trajectory: ON TRACK, high-quality audit work.
+- **Post-merge reconciliation (ff491ac2):** wiki update added 2 link
+  rows on L527 leads index; gates green after (ledger --check clean,
+  reflint clean, wiki update+lint clean on math/wiki/helm; tree
+  clean). No NODE.md retune.
+- **Budget line:** session read-back $2,731 remaining of the 5,000
+  cap → ~45.4% spent. The 50% decomposition judgment (on the record)
+  is ~$230 out — due this iteration or next.
 
 ## 61.9 PREPARE census (integration + trajectories)
 

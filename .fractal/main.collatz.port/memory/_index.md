@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T18:38:08Z
+updated: 2026-07-31T20:10:04Z
 ---
 
 # memory
@@ -25,7 +25,8 @@ local gate conventions that bit once.
 remainder = the mandatory-visit census question), L690-L692 minted
 with the kernel core landed, the carriage and rigidity estate
 beneath, the D1-D9 grades consumed, the scout grading records, the
-61.9 PREPARE census (parent 1.20 wave + scout 64.9; cap read-back
-5,000), and the 61.9 REVIEW/MANAGE queues.
+61.15 PREPARE census (61.9 salvage pointer: CONVERGENCE.md finished,
+three HELD verdicts unfiled in tmp), and the still-open 61.9
+REVIEW/MANAGE queues.
 
 ***
