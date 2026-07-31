@@ -441,3 +441,21 @@ content correct, consumed as the window's liveness — duplicate line
 noted, 6A5C42CF + 05C905F1). Adopt-and-close executed again (tail
 plan on file, verify-only orders, no third liveness post). Standing
 canon-revision evidence for the operator.
+
+## Reserve-mode wind-down at the SYNC seat (window after the 19.16 tail)
+
+The loop deployed this seat with Reserve Mode active: session arm
+$84.96 = registry remaining, at the $85 reserve line → productive
+$0 (registry ≈$2,165 spent of the $2,250 cap). Wind-down executed
+per the reserve orders: nothing in progress (tree clean, parent
+merge up-to-date at ee4070fb), inbox 0 unread, subscribed feed
+quiet, ledger terminal-clean 377 rows / 0 ungraded (the 01/04
+not-surveyed debt rows remain survey material for the re-armed
+20.11, not grading debt). No fan-out, no EXPERIMENT, no children to
+settle. Parent report radioed from this seat per the reserve orders
+(Reserve Mode overrides the seat boundary that reserves the
+one-liner for COMMIT). What remains: nothing ungraded, nothing
+uncommitted; re-arm or retirement is the parent's MANAGE call, and
+the re-armed iteration opens on the standing 01/04 ride survey
+debt. No self-finish: the charter has no solve-condition of its own
+— retirement stays the parent's call.
