@@ -165,3 +165,67 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`.
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T03:35:48Z — 77.3
+
+**Central product:** the lot 3 (signed_residual_carry) verdict-bearing section
+of `report/report.md` (§Lot 3, lines 591–817) plus the preserved harness
+(`harness/lot3_signed_residual_carry/`, 14 planted controls, six independent
+mathematical/scope legs, three fence groups).
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+**What I re-ran fresh (all under `tmp/audit/lot3/`, judged from printed
+output):**
+
+- Pristine frozen engine from my own copy: exit 0, 21 PASS rows + terminal
+  `INDEPENDENT RECHECK PASS: 0 failures`, quoted carriers reproduced
+  (51,870 prefix states, 47 closed orbits, 15 representatives).
+- Three of the four refutation witnesses reproduced by my own sed mutations
+  on copies: `range(1, 400)` → `range(1, 1)` gives exit 0 + terminal PASS
+  with `0 prefix states, bad=0`; dropping `34` from the line-266 tuple gives
+  exit 0 with `14 representatives`; `prefix_states += 2` gives exit 0 with
+  the false `103740 prefix states`. The fourth (zeroed closure domain,
+  rc=0) exhibited by the preserved harness's `author_gate_mutations.py`
+  in my fresh driver run.
+- The adjudicating driver at its stated command, my own scratch dir: exit 0,
+  6/6 independent legs + 3/3 fence groups, summary counts matching the six
+  leg files and three fence files exactly (no overcount — the lot-1 catch
+  applied and clean); the coverage-gate row honestly labeled FINDING, not
+  PASS.
+- `controls.sh` fresh: 14/14 controls fired, each with a discriminating
+  assertion message; all six plan-mandated mutation families present.
+
+**Contract checks (verify.md, clause by clause):** (a) restatement checked
+against the frozen page clause by clause — faithful, including the sign-site
+fence sentence and the tier-0/rung label; (b) canonical + named mode tables
+present and consistent with my reruns; (c) weakest-step re-derivations'
+claimed numbers (25,600 backwards-lift states; 32,767 words / 32,752
+first-even valuations through length 14; Decimal 800/1000) all printed by the
+fresh driver run; (d) strongest attack exhibited, witnesses at real line
+numbers verified against frozen bytes (line 81 range, line 102 increment,
+141–148 denominator-parity-only `bad_v2` vs the 139–140 comment, line 266
+tuple containing 34, terminal gate 390–392 keyed only on FAILURES); (e)
+dependency check re-evaluated against the LIVE parent bytes at tip
+`019f03137a4d3ed1b31b8a8a7550edd2dd9689b9` (identical to the tip the report
+recorded): L119/L183/L229/L230/L370/L371 proved, standing 1, no stale mark;
+L118 not consumed (the page's sub-proof explicitly replaces the L118 route);
+L526 open target. Verdict word spelled in full (`refuted-as-stated`); repair
+shape named, not executed; no tier asserted.
+
+**Report-killer hunt:** no claimed-but-unexhibitable attack found (every
+quoted attack constant reproduced in my fresh runs); no leg that passes
+regardless (all 14 controls fire; the engine-screening row itself names the
+decorative author rows as the finding rather than blessing them).
+
+**Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash — the corpus surface outside the node tree is
+untouched). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

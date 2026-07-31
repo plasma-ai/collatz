@@ -32,7 +32,16 @@
   - `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index.md`
     (context for the in-scope congruence engine only)
 
-  No signed-residual, demand-set, HR, or pool-4 report page was opened.
+  No demand-set, HR, or pool-4 report page was opened.
+- Frozen page/code paths read for lot 3:
+
+  - `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry.md`
+  - `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/signed_residual_carry/_index.md`
+  - `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/signed_residual_carry/independent_recheck.py`
+  - `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
+    (the signed-residual summary and consequence sentence only)
+
+  No demand-set, HR, or pool-4 report page was opened.
 - Frozen governing pages read for method only:
   `wiki/anatomy.md`, `helm/orders.md`, `wiki/nodes/verify.md`,
   `wiki/nodes/node_types.md`, `wiki/nodes/node_authoring.md`,
@@ -48,11 +57,13 @@
    untracked surface was this node's own seed. There was no `MERGE_HEAD`, and
    `git log --merges main.collatz.g0..HEAD` printed no branch merge commit.
    The next PREPARE, before lot 2, again printed a committed-clean tree, no
-   `MERGE_HEAD`, and no branch merge commit.
+   `MERGE_HEAD`, and no branch merge commit. Lot 3's PREPARE repeated all
+   three checks with the same result.
 2. **Merge-base.** The first-iteration baseline and the re-read merge-base were
    both `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`. Lot 2's PREPARE re-read the
    same hash after this node's own lot-1 commit; the cause was outward work
-   only and the base remained unmoved.
+   only and the base remained unmoved. Lot 3's PREPARE again read the same
+   hash.
 3. **Pin resolution.** The mission pin
    `95fc8d11302a29f2171f09b9a0c0d9e8fedb5c4d` resolved as a commit whose sole
    parent is the merge-base above. The older profile pin
@@ -65,11 +76,12 @@
    PLAN recorded the mandatory state as empty, and EXECUTE re-ran
    `fractal radio subs --json`, which printed `[]`. Nothing was unsubscribed
    because no row existed. Lot 2's PREPARE and EXECUTE again printed an empty
-   table. No subscription was added.
+   table. Lot 3's PREPARE and EXECUTE again printed `[]`. No subscription was
+   added.
 6. **Inbox.** PREPARE and PLAN recorded zero arrivals. EXECUTE's passive
    `fractal radio messages --json` listing printed `[]` and
-   `0 unread (0 total)`. Lot 2 repeated the same passive result. Arrival UUID
-   log: none. No inbox message was opened, replied to, or acted on.
+   `0 unread (0 total)`. Lots 2 and 3 repeated the same passive result. Arrival
+   UUID log: none. No inbox message was opened, replied to, or acted on.
 7. **No integration.** No merge, pull, fetch, push, or checkout of another
    branch occurred. Parent movement was observed only through the sanctioned
    read-only ledger query.
@@ -580,35 +592,229 @@ present report.
 
 ### (a) Claim restated
 
-PENDING — not read in this pass.
+For either shortcut sign \(c\in\{-1,+1\}\), the page attaches to a length-\(A\)
+parity word with \(K\) odd symbols the residual
+
+\[
+H_i=\frac{3^{f_i}}{2^i}\left(c\delta(x+c)-B_i\right),\qquad
+\delta=\frac{2^A-3^K}{3^K}.
+\]
+
+It asserts five linked facts.
+
+1. The exact lift is
+   \[
+   H_i=c\left(\frac{2^{A-i}(x+c)}{3^{K-f_i}}-(x_i+c)\right),
+   \qquad H_A=c(x-x_A).
+   \]
+2. One odd symbol sends \(H\) to \(3H/2\), while one even symbol sends it
+   to \((H-1)/2\).
+3. On a closed word, \(H_i\) is the remaining word's carry budget in
+   \(\mathcal R_{K-f_i,A-i-(K-f_i)}\). The first-symbol recursion
+   \[
+   \mathcal R_{o,e}=\tfrac23\mathcal R_{o-1,e}
+     \mathbin{\dot\cup}(1+2\mathcal R_{o,e-1})
+   \]
+   is disjoint, the word-to-budget map is injective, and the cell has
+   \(\binom{o+e}{o}\) elements. Thus closed residuals are nonnegative and are
+   at least one just before an even symbol.
+4. Grouping an odd symbol with its following \(a-1\) evens gives
+   \(h'=(3h+2-2^a)/2^a\), the displayed inverse and unit-run aggregation,
+   with \(3h+2=2^a\) on the terminal letter.
+5. At the named positive corner cell, \(H_0=(x+1)/T\) lies strictly between
+   one and two throughout the window.
+
+The two supplied consequences are that
+\(\min\mathcal R_{K,A-K}=(2^A-2^K)/3^K>1\) exactly when
+\(\Delta>2^K\), and that replacing \(x>T\) by the integral bound
+\(x\ge t_0\) adds only \(x=t_0\), which is \(1\bmod4\) and cannot be a
+nontrivial cycle minimum. The sign-site says only that the demand is inhabited
+on the \(3n-1\) twin: the anchor and language are not themselves a
+sign-consuming spend certificate.
 
 ### (b) Item-by-item audit verdict
 
-PENDING.
+| Canonical mode | Verdict |
+| --- | --- |
+| “Almost all” upgraded to “all” | **Not present.** The universal algebra is proved symbolically; bounded executions are separately described. |
+| Induction presupposes termination | **Not present.** The grammar induction descends in the finite integer \(o+e\); no orbit-termination premise enters. |
+| Probabilistic/averaging heuristic presented as proof | **Not present.** All deciding arithmetic is exact; the high-precision corner recomputation is only a cross-check of a ledger constant. |
+| Circular use of a Collatz-equivalent statement | **Not present.** Closure is a hypothesis to the residual identity, not a conclusion that cycles do or do not exist. L526 is the target. |
+| Exceptional sets dropped from density arguments | **Not applicable.** There is no density statement. Boundary cells \(e=0\), \(o=0\), and the trivial cycle are explicitly separated in the verifier. |
+| 2-adic conjugacy misuse | **Not present in the proof.** The argument uses the ordinary 2-adic valuation of rational numerators with odd denominator, not a shift-to-integer transport. |
+| Finite verification cited beyond base coverage | **The mathematics avoids it; the evidence contract does not.** The universal injectivity proof is an induction. However the engine's advertised finite inventories are not exit-determining: three inventories can be made empty or incomplete while the terminal PASS remains. |
+| Relaxed/averaged system substituted for the actual object | **Not present.** The residual is evaluated on the actual signed shortcut recurrence and exact parity words. |
+
+| Named pattern | Verdict |
+| --- | --- |
+| Model-class transport instead of entailment | **Not applicable.** |
+| Infinite-family uniformity from finitely many instances | **Avoided in the proof.** The first-even valuation plus induction proves all cells. The author run through length 12 is corroboration only. |
+| Consequence sentences are claim surfaces | **Survived.** The internal floor, the unique dropped integer, the mod-4 exclusion, the terminal power equation, and the demand-only twin sentence were attacked separately. |
+| Sequence quantifiers carry inventory bounds | **Present.** The word cell fixes \(K,A\), tail cells fix \(o,e\), and machine domains state length/range bounds. |
+| Reproducibility notes are claims | **Refuted.** The pristine engine reproduces all quoted counts, but concrete source-copy mutations zero the prefix and closure domains or drop a twin representative and still exit zero with `INDEPENDENT RECHECK PASS`. |
+| Verdict words spelled in full | **Observed here.** |
+| Certified-bracket functions fail loudly | **Not applicable as a proof dependency.** No capped bracket routine is used. Decimal 300/500/800/1000 all give the same floor with fractional part in \((0.43,0.45)\), while the exact theorem consumes the certified ledger floor. |
+| Harness leg with no failing input is decoration | **Found on the frozen evidence surface.** Rows 1–3 pass on an empty prefix inventory, row 10 passes on an empty closure inventory, and the twin rows pass after reducing 15 representatives to 14. The `bad_v2` row checks only odd denominator; a separate set-intersection row checks disjointness, but the source comment's first-even valuation equality is not itself an executable predicate. |
+
+The neighbouring dedupe-before-testing discipline is not applicable. The
+evidence-tests-its-own-clauses discipline fails at the exact inventory
+mutations below. The page's rung label, “candidate proof awaiting adversarial
+audit,” is conservative and honest; it neither calls the proof independently
+passed nor converts the twin demand into a spend certificate.
 
 ### (c) Weakest steps re-derived
 
-PENDING.
+1. **Lift and branches by a third route.** Put
+   \(Y_i=2^i(x_i+c)/3^{f_i}\). It is unchanged at an odd step and gains
+   \(c2^i/3^{f_i}\) at an even step, so
+   \(Y_i=x+c+cB_i\). Substitution and
+   \(1+\delta=2^A/3^K\) give the displayed lift. Independently, start at
+   \(H_A=c(x-x_A)\) and run backwards:
+   \[
+   H_i=\tfrac23H_{i+1}\quad(\epsilon_i=1),\qquad
+   H_i=1+2H_{i+1}\quad(\epsilon_i=0).
+   \]
+   This backwards construction agreed with both forward formulas on 25,600
+   states from 1,024 fresh 220–256-bit signed-orbit words. The dynamics leg
+   also checked every word through length 12 and 256 depth-128 words directly
+   from the residual definition.
+2. **Disjointness and injectivity.** Give every word in a fixed
+   \((o,e)\)-cell the common denominator \(3^o\). Its numerator is
+   \[
+   N(w)=\sum_{\substack{j<o+e\\w_j=0}}
+       2^j3^{o-f_j}.
+   \]
+   If \(j_0\) is the first even position, its term has valuation \(j_0\)
+   and every later term has larger valuation, hence \(v_2(N)=j_0\).
+   The even-first branch has valuation zero and the odd-first branch has
+   positive valuation; they are disjoint. Scaling by \(3/2\) or applying
+   \((u-1)/2\) recovers the suffix, so induction gives injectivity and the
+   binomial count. A disjoint implementation enumerated fixed-count
+   combinations and common-denominator integers—not the author's binary
+   products/Fractions—and found no collision in 32,767 words through length
+   14, checking 32,752 first-even valuations.
+3. **Floor, anchor, and lattice.** Moving an odd symbol left across an even
+   symbol multiplies that even contribution by \(2/3\); therefore the unique
+   minimum is the odds-first word:
+   \[
+   \min\mathcal R_{o,e}
+     =\frac{2^o(2^e-1)}{3^o}.
+   \]
+   Its specialization is \(>1\) iff \(\Delta>2^K\). From the certified
+   \(t_0=\lfloor T\rfloor\), \(T+1<t_0+2<2^{74}\) and
+   \(A-74>K\), so
+   \(\Delta=2^A/(T+1)>2^K\) exactly. Also
+   \(X^*+1<2t_0\le2T\). Finally an even candidate minimum descends in one
+   step, and an odd \(x\equiv1\bmod4,\ x>1\), descends in two; hence a
+   nontrivial minimum is \(3\bmod4\), while \(t_0\equiv1\bmod4\).
 
 ### (d) Strongest attack and outcome
 
-PENDING.
+The strongest *mathematical* attack failed. It searched common-denominator
+numerator collisions rather than replaying the author's recursion, used a
+backwards endpoint construction for the lift, raised the corner precision to
+800/1000, enumerated both boundary grammar cells, reconstructed all three
+\(3n-1\) cycles from integers, and treated the eleven named fixtures
+separately from all fifteen cycle states. No formula, quantifier, boundary, or
+sign-scope counterexample was found.
+
+The strongest evidence attack succeeded. On copies of frozen
+`independent_recheck.py`, each of the following still exits zero and prints
+`INDEPENDENT RECHECK PASS: 0 failures`:
+
+- line 81's `range(1, 400)` changed to `range(1, 1)`: rows 1–3 report
+  `0 prefix states, bad=0`;
+- lines 177–205's closure domain changed to empty: the closure row reports
+  `0 closed orbits, bad=0`;
+- line 266's representative list with `34` removed: the twin rows report
+  `14 representatives` and `14/14`;
+- line 102's `prefix_states += 1` changed to `+= 2`: the engine reports
+  103,740 states while retaining the terminal PASS.
+
+In addition, the comment at lines 139–140 attributes branch separation to the
+first-even \(v_2\)-identity and says to check that directly. Lines 141–167
+instead check denominator parity and branch-set intersection; they do verify
+disjointness on the bounded table, but there is no executable first-even
+valuation calculation. The four inventory findings are preserved, runnable
+witnesses, not hypothetical objections.
 
 ### (e) Dependency check
 
-PENDING.
+The sole live read was `git show main.collatz.g0:math/lemmas.md` at parent tip
+`019f03137a4d3ed1b31b8a8a7550edd2dd9689b9`.
+
+- L119, L183, L229, L230, L370, and L371 were `proved`, recorded standing 1,
+  with no stale mark. They supply the corner pair/window provenance, \(X^*\),
+  the certified \(t_0\), and \(T=3^K/\Delta\).
+- L118 was `proved`, recorded standing 1, with no stale mark, but the page
+  mentions it only as a discarded historical proof route. It is not consumed.
+- L526 was open and is the identification target, not a premise.
+
+There is no batch-internal premise. Lot 2 is cited nowhere in the proof; the
+door index's later cover-pricing consequence is context and was not credited
+to this lot.
 
 ### Audit checklist
 
-PENDING.
+All canonical and named modes are itemized in (b). The exact adverse finding is
+the reproducibility/evidence-clause failure, not a refutation of the five
+mathematical clauses. No staged search, higher-precision comparison, twin
+fixture, or dependency row was dropped.
 
 ### Harness and legs
 
-PENDING.
+Preserved under
+`.fractal/main.collatz.g0.verify_corner_pool7/harness/lot3_signed_residual_carry/`:
+
+- six independent mathematical/scope legs:
+  `exact_lift.py`, `two_branch_dynamics.py`,
+  `grammar_injectivity.py`, `block_event_corner_anchor.py`,
+  `supplied_facts.py`, and `twin_scope.py`;
+- `restatement_fidelity.py`, `engine_screening.py`,
+  `author_gate_mutations.py`, and `dependency_inventory.py`;
+- `rerun.sh`, `audit.py`, `controls.py`, `controls.sh`,
+  `dependency_snapshot.tsv`, and `requirements.lock`.
+
+Re-run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_corner_pool7/harness/lot3_signed_residual_carry/rerun.sh
+.fractal/main.collatz.g0.verify_corner_pool7/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_corner_pool7/harness/lot3_signed_residual_carry/audit.py \
+  --root .fractal/main.collatz.g0.verify_corner_pool7/tmp/frozen \
+  --scratch .fractal/main.collatz.g0.verify_corner_pool7/tmp/lot3_audit
+bash .fractal/main.collatz.g0.verify_corner_pool7/harness/lot3_signed_residual_carry/controls.sh
+```
+
+The adjudicating run printed six of six independent mathematical/scope legs
+and three of three fence legs. All fourteen verifier controls fired, including
+the six mandated mutation families. The exact-lift route is disjoint because
+it transports backwards from \(H_A\), whereas the author compares two forward
+forms. The grammar route is disjoint because it enumerates fixed-count
+combinations as common-denominator integer numerators, whereas the author
+enumerates binary products into `Fraction` budgets.
 
 ### Verdict
 
-PENDING.
+**refuted-as-stated.**
+
+The mathematical exact lift, branch dynamics, grammar/injectivity, block map,
+corner anchor, two supplied facts, and demand-only sign scope survived every
+attack. The exact refutation witnesses are frozen
+`independent_recheck.py:81-109,390-392` (zero prefix inventory accepted),
+`:177-205,390-392` (zero closure inventory accepted),
+`:264-292,390-392` (14/15 twin inventory accepted), and
+`:102,390-392` (false printed prefix count accepted), instantiated by
+`author_gate_mutations.py`. The secondary proof-comment coverage limitation is
+at `independent_recheck.py:139-167`.
+
+**Repair shape.** Make the advertised inventory sizes exit-determining:
+assert exactly 51,870 prefix states, 47 closures, and 15 distinct listed twin
+states before reporting success, and either derive or independently pin every
+printed coverage count. Replace the odd-denominator row by an executable check
+that computes \(v_2\) of each common-denominator numerator and compares it with
+the first even position (with the \(e=0\) boundary explicit). The mathematical
+page and its demand-only sign fence need no change on the evidence here.
 
 ## Lot 4 — demand_set (DE(b) = HR ∧ WR ∧ CP)
 
@@ -714,18 +920,22 @@ PENDING.
 
 ## Verification ordering and batch-internal citations
 
-The binding order is lots 1 through 6. Lots 1 and 2 were audited in that order
-and neither uses a later lot as support. Lot 2 does not credit lot 1 as a
+The binding order is lots 1 through 6. Lots 1, 2, and 3 were audited in that
+order and none uses a later lot as support. Lot 2 does not credit lot 1 as a
 passing premise: its narrow reading re-derives the needed block-boundary
 inequality from Lemma A, while its literal-dependency reading records lot 1's
-failed batch standing. Lots 3–6 remain unread and unadjudicated. No
+failed batch standing. Lot 3 consumes no batch-internal premise. Lots 4–6
+remain unread and unadjudicated. No
 batch-internal citation has been credited at candidate standing.
 
 ## Debts (staged-but-unrun checks, named exactly)
 
-No lot-1 or lot-2 check was staged and silently dropped. The repaired lot-1
+No lot-1, lot-2, or lot-3 check was staged and silently dropped. The repaired lot-1
 audit and all eight controls were run and their printed outputs read. For lot
 2, all nine frozen-engine invocations (eight engines), the extraction carrier,
 all six independent adjudication legs, and all eight verifier controls were
-run and their printed outputs read. Lots 3–6 are the remaining mission docket,
+run and their printed outputs read. For lot 3, the frozen engine, all six
+independent mathematical/scope legs, all three fence legs, all four accepted
+author-coverage mutations, and all fourteen verifier controls were run and
+their printed outputs read. Lots 4–6 are the remaining mission docket,
 expressly outside this one-lot EXECUTE pass, not hidden check debt.
