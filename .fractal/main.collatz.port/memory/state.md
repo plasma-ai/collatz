@@ -184,56 +184,58 @@ requirement on g2p)
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
 
-## 61.7 PREPARE census (integration + trajectories)
+## 61.8 PREPARE census (integration + trajectories)
 
-- **Parent 1.18/1.19 wave merged (565d7fca):** (1) L647 minted
-  (g2_divergence/div, proved | 0) — anchor-coordinate boundedness
-  EQUIVALENCE (kill {Div ∧ NT ∧ H2_V ∧ convergent ledger} = ∅ ⟺ no
-  corner word keeps Φ_j bounded along a subsequence) — iff-shaped
-  material in an anchor coordinate; REVIEW should read it for
-  Phase-2 relate-back (post-hoc analysis, never a filing requirement
-  on g2p). (2) TWO NEW COMMONS KILL TESTS in `wiki/approach_vetting.md`:
-  cover-pricing (occupancy floor vs census ceiling, prices
-  cover-and-exclude instruments before construction) + carry-collapse
-  (one-sided cycle-side instruments with S-degree ≤ 1 in carries are
-  PRE-KILLED) — both join this lane's standing falsifier vocabulary;
-  Phase-1 poses must price against them. (3) Chart G1 terminal form:
-  fatness program closed; "only the realization layer (L601's
-  integrality of ν(w)) distinguishes the enemy class from the free
-  shift" — the tape bridge's (Phase-2 first kernel target) weight
-  went UP. (4) L582 fidelity-confirmed tier-2-eligible at the root.
-  (5) g2p landed heavily on L568's ladder (order-import periodic
-  boundary to 32, new leads digit_fibre_count_estimate +
-  relation_desert_reformulation, new routes
-  factor_aware_two_clause_repose + yah_termination_certificates) —
-  L568 is co-tended; check overlap before this lane's scout files
-  more there. (6) Merge conflict: tschakaloff evidence output JSONs,
-  elapsed_seconds drift only — took parent side (generated outputs,
-  zero evidentiary weight); NOT substantive, nothing parked.
-- **Scout 64.5 merged (82e8d410):** filing debt 1–6 cleared; p-2/p-5
-  routes sharpened in place; NEW routes `imprimitive_telescope` +
-  `omega_pair_lemma`, NEW lead `anchor_lift_budget` on L568's ladder
-  with green re-derived evidence; q-2 probed both ways under the hard
-  cap (q2_probes engines committed). Scout at 64.6 PREPARE (merged
-  this lane's 61.5 wave; 61.6 not yet in its tree — mid-iteration).
-  Trajectory: ON TRACK. L568 index link rows reconciled (edc04844).
-- **verify_renderings:** init-only commit (docket D1–D9, pin
-  fefd0171) — mid-iteration, skipped per law. Trajectory: nominal,
-  too early to judge.
-- **verify_rigidity / verify_zone_ii:** both retired — roster read at
-  61.7 PLAN confirms the 61.6 retirement executed (only scout +
-  verify_renderings remain).
+- **Parent 1.19 wave merged (095a9292; pre-merge 71d057c5):**
+  (1) L582 REGRADED TIER 2 (proved | 2) — first tier-2 on divergence
+  ground; the live promotion precedent for this lane's g2_divergence
+  estate (kernel triple + fidelity-confirmed non-author audit is the
+  demonstrated path). (2) Realization-composition pinch filed on
+  L527's `corridor_family_dimension` (THEOREM P + sharp constants
+  L1–L4 + cascade tower T + LEMMA R): the class-wide xhat branch is
+  CLOSED, successor = 2-adic digit-forcing; wide-gap corridor filed
+  DEAD (both derivations mutually confirming); integer-slice
+  exclusion corollary on `full_entropy_corridor` — G1-side motion
+  that bears on the tape bridge's ground (Phase 2). (3) Repair-regrade
+  seven lots graded ASSERTED at root, lots 1–6 repaired in place,
+  lot 7 routed to g2p. (4) Merge conflict: ONE line in
+  `corridor_family_dimension` — both sides had repaired the same
+  display-gate offender (`1/35`), ours `0.02857...` vs parent's
+  `0.0285...`, both lawful truncations-with-ellipsis; took ours per
+  the work-in-progress rule. NOT substantive, nothing parked.
+- **Scout 64.7 merged (970eaa7d):** filing debt f1–f4 cleared on
+  L568's ladder — `routes/full_class_inventory_no_go` (R-7 no-go +
+  four-wall kill map + rescue clause), `routes/deep_stratum_self_lift`,
+  `leads/order_coupling_law` (mint candidate, 22/22 + 8/8 + p=37);
+  `anchor_lift_budget` sharpened to exact floor/ceil pair form. All
+  three new evidence mains RE-RUN GREEN at this seat (exit 0). No
+  fan-out (filing-first); queued poses stand for its next PLAN.
+  Trajectory: ON TRACK.
+- **verify_renderings 99.1 merged (1993a5a3): RETURNED.** D1–D9
+  verdicts at pin fefd0171: D1–D5, D8, D9 refutation-failed; D6
+  refuted-as-stated (load-bearing L684–L689 rows tier 0 under both
+  current and post-L601-repair readings); D7 refuted-as-stated
+  ((A,0) asserted admissible while the same component's ruling
+  requires K≥1 — internal contradiction). Independence record clean
+  (subscriptions stripped before any read, author tree extracted from
+  `git archive` at the pin, no author narrative read); all eight
+  author commands re-run green from archived bytes. Report +
+  attack_notes + independent harness on its seed pages; verdicts
+  read from the committed report at this seat, matching its commit
+  claim. Trajectory: COMPLETE — grade at REVIEW, retirement decision
+  at MANAGE.
+- **verify_rigidity / verify_zone_ii:** already retired (61.6);
+  branch tips are ancestors, no new commits, nothing to do.
+- **Post-merge reconciliation (committed this seat):** the 1.19 wave
+  carried four mechanical index defects on L528's ladder (missing
+  `probe_output` index, stale `main.out` link row, two link-desc
+  drifts) — repaired by regeneration + one pruned dangling row; all
+  gates green after (ledger --check, reflint, wiki lint on math/
+  wiki/helm).
 - No NODE.md retune in the wave; no parked conflicts.
 
 ## Open duties
 
-- **61.8 PREPARE:** merges due — verify_renderings RETURNED (radio
-  B4C06714, p8, at 61.7 CONVERGE: D1–D9 verdicts, 7× refutation-failed,
-  D6 + D7 refuted-as-stated, pin fefd0171) and scout 64.7 COMMITTED
-  (b8b97163: three worth-a-node rows corpus-real on L568 —
-  `routes/full_class_inventory_no_go`, `routes/deep_stratum_self_lift`,
-  `leads/order_coupling_law` — plus anchor_lift_budget sharpened to
-  exact pair form).
 - **61.8 REVIEW queue (first order of business):** (1) GRADE the
   verify_renderings D1–D9 verdicts from the merged report (the
   never-same-session fence has run out; D6/D7 refuted-as-stated need
