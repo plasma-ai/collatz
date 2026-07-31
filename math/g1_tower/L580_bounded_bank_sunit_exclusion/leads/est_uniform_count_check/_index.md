@@ -100,3 +100,12 @@ the re-fetched byte-identical Evertse constellation; the four-term
 exponential-Diophantine census named on the hop-ceiling route's referee
 list now has a concrete starting corpus (the 2026 four-term
 purely-exponential papers, arXiv:2503.00843 and 2508.17601).
+
+## Owner's grade (G1 front)
+
+**ADOPTED, instrument-shelf (facts-only lead).** The EST/EGST
+non-contact verdict clears L611's import as used (fixed dimension,
+rank, group — the blocked class-uniformity statement is one the corpus
+never makes), and the nine-row Evertse comparison leaves the card
+under-claiming — the safe direction. The version-drift correction is
+owed upstream (root's estate), not here.

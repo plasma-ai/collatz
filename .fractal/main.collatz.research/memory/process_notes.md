@@ -2002,3 +2002,207 @@ BX open cells close).
   are COMMIT's sends per the plan. No escalation due upward.
 - **Budget:** $1,289 session-remaining at this census; child caps
   outstanding: $150 (verify_wave3). Reserve discipline intact.
+
+## 5.16 PREPARE (2026-07-31)
+
+- **Merges (pre-merge hash `506bba09`):** parent `main.collatz` merged
+  clean at `9d5f9dd0` (real merge, no conflicts, ledger regenerated
+  upstream — `tools ledger --check` green post-merge);
+  `verify_weld_wave_2` merged `--no-ff` at `275279c8` per the 5.15
+  census plan. No other child had new commits (verify_wave3
+  mid-first-iteration, correctly skipped).
+- **verify_weld_wave_2 committed-diff check:** all 29 files under its
+  own node dir (report, lot_a/b/c disjoint harnesses, isolation
+  baseline; 4,237 insertions, zero math/ writes) — clean containment
+  confirmed from the diff, matching sign-off A2ECD671. Report bytes now
+  on our branch at
+  `.fractal/main.collatz.research.verify_weld_wave_2/memory/report/_index.md` —
+  grading is 5.16 PLAN's first order.
+- **verify_wave3 trajectory: ACTIVE, healthy, early** ($3.29/$150, last
+  activity ~1m at census; no commits yet — nothing to judge beyond
+  spawn state). 50%/75% marks $75/$112.50 stand.
+- **Upstream deltas that touch our docket** (detail in
+  `tmp/prepare_deltas.md`): L526 ladder grew a `corner_window` door
+  (signed_residual_carry + block_compression, Lemmas A/C/D) plus
+  routes `conductor_discrepancy_orbit`/`corner_integrality_path`/
+  `x0_pin_sieve` and lead `mixed_exponent_prime_frontier` — g0's
+  mod-Delta collider work, adjacent to our BT program's L526 rung;
+  L315 gained lead `tape_coordinate_spine` (port's L601 tape-bridge
+  kernelization, kernel triple staged, lean pin `Collatz.L601.claim`);
+  L529's `dual_completion_demand_law` lead re-scoped upstream (g2p
+  4.11 fold: three refuting witnesses narrowed to one self-contained +
+  two conditional fence reports; CARRY lane conditionalized to the
+  explicit `(N+2)^2/2 < P_N/Q_N < 4(N+2)^2, N>=74` fragment). New
+  ledger rows/moves: L583 minted (tier 0), L573/L574 re-scoped tier 0,
+  L578/L579/L580 repaired-at-surviving-strength tier 1, L582 tier 1
+  with kernel content staged, L601 tier 0 with lean pin. helm/ and
+  wiki/ unchanged — chart and docket stand.
+
+## 5.16 fold (REVIEW, 2026-07-31)
+
+- **The 5.16 pose came home through its licensed second exit (audit
+  SURVIVED, audits.md 5.16).** The posed truncate-and-periodize closure
+  theorem is FALSE — ATTACK's own construction refuted it: the plateau
+  word `w = A_2^{N_2}A_3^{N_3}…` (`A_j = 1^{2j}0^j`, `N_j = 12H_j`) has
+  both run-length sequences → ∞, sits in `DIV* ∧ H1 ∧ FLOOR`, and its own
+  periodized approximants make `B_R(w)` Liouville
+  (`0 < r_j − B < 4ρ_j^{N_j} < q_j^{−j}`, constant `c = 2^36/3^23 < 3/4`).
+  The plan's "obstruction is the product" branch fired and delivered
+  beyond the ask: the obstruction was REORGANIZED, not just recorded.
+- **The iteration's lead finding (CONVERGE N0, verified ×2 seats + this
+  audit):** the compression ratio `κ(v) = (P+1)/H(v)` is the governing
+  quantity of the approximation-quality route; BOTH known Liouville
+  witnesses (sparse 110/101, the new plateau word) are unbounded-κ
+  (description-cost) witnesses, NEITHER a cancellation witness. The route
+  now reduces to ONE isolated obligation — the sign-structure tail bound
+  `|B_R(w) − B_R(v)| ≥ c·2^{e_{P+1}}/3^{P+2}` — with two sub-routes
+  retired as theorems: (IX)(e) "bound the 2-adic carry" is FALSE on the
+  critical band (|k_p| grows linearly in block index even at B = n);
+  (IX)(f) no triangle estimate reaches the bound at Δ ∈ {1,2}, exactly
+  where both witnesses sit (ρ(1) = 2, ρ(2) = 10/9, ρ(3) = 6/7).
+- **Filed (all tier 0, byte-copied from RESOLVE's 63-file staging, every
+  file digest-verified, 0 mismatches):** tail_fed page — (VII″) cross-place
+  identity (candidate), (VII‴) compression counterexample (candidate
+  disproof) with both C1 proof fills, (IX)(a,c,e,f) candidate + (d)
+  conditional on the mixed-plateau hypothesis (RESOLVE's non-vacuity
+  re-scope of CONVERGE's draft: "any π with a one" would force bounded
+  runs — the split via N2/N3 preserves content), ninth checker
+  `compression_and_carry.py` (18 checks) wired into main.py; WELD repairs
+  (forcing sentence deleted, (65,41) counterexample recorded, five
+  decorative gates strengthened + evidence-prose honesty) + verification
+  record; PERTIF verification record (refutation-failed whole, ONE-CYCLE
+  SURVIVOR — kernel-next routing is root's call, flagged in outbox);
+  MINGAP repairs (Fraction fix at the T3 ratios, b(P)≥5 helper marked
+  superseded) + verification record; two L580-reconciliation one-liners
+  (L580 read `proved | 1` live at the edit). All four package legs +
+  three verify harnesses re-run green from tracked homes this seat
+  (tail nine checkers 218/285/38/11/12/6/1/1/18; MINGAP full GREEN).
+- **CONVERGE C2(ii) DOWNGRADE consumed:** the plan's item 3 (one-object
+  identity B = (1/3)Σ1/R_p) was a DUPLICATE — already on the tracked page
+  (lines 78/80 + clause (IV)). Not filed; the staging reverted ATTACK's
+  Setting addition. Plan-authoring note: the 5.15 sketch's "worth
+  recording on its own" line was itself the duplicate's source — a
+  pose item lifted from scratch prose needs the same ladder-grep as a
+  derivation (the grep-first rule applies to POSE ITEMS too).
+- **Dead-route facts on the record (walling bricks, not prose):** the
+  literal `d_i → ∞` closure (counterexample); the bound-the-carry
+  obligation as stated (the (IX)(e) inequality); all-ones-period
+  compression inside the class (κ < 2.06 via L577(A)/(B) + FLOOR).
+  Novelty: C1 is NOT the classical super-exponential-gap mechanism
+  (linear exponent growth, cancelling affine block — different animal);
+  N1/N2/N3 bespoke to corpus objects; only classical input is the
+  integral test.
+- **Chain shape:** ATTACK honest-refuted its own target and staged 60
+  files canonical; CONVERGE authored N0–N5 beyond the audit (the lead
+  finding); RESOLVE full-depth walked ×8 with four precision fixes + the
+  (d) vacuity catch and built the final staging; this audit re-derived
+  the counterexample algebra by hand and re-ran the driver fresh
+  (digest-matched, `PASS`, values matching own derivations). Fourth seat
+  on the lead evidence.
+- **Radio intake carried to 5.17 (nothing silently dropped):** queue
+  unchanged — hecke maturation (e* rider), rj_affine (0A754373),
+  Verger-Gaugry, beatty_hecke_mahler, expanding-word routing,
+  two_adic_island_probe. Wave-3 verdicts inbound (grading 5.17 PLAN from
+  report bytes after the merge). The tail_fed page MOVED this iteration —
+  wave-3's FLOOR2 lot grades the PINNED bytes at db7d3fb5 (flag for the
+  5.17 grader, already in the root radio draft).
+- **Promotion candidates staged (flag, never fire — 5.17 PLAN prices):**
+  (xi) NEW: the (VII″)+(VII‴)+(IX) compression-law package at the 5.16
+  pin — candidate proofs/disproof walked ×3 seats + this audit's own
+  algebra + fresh driver run; natural gate the wave-5 verify steward
+  (~$150 held, pin post-filing), docket shared with the weld/mingap
+  repairs and (if root routes it here) PERTIF's second cycle. Items
+  (i)–(x) unchanged.
+- **Process notes:** (1) The byte-ready staging discipline held again —
+  filing was `cp` per manifest + digest verify (63/63, 0 mismatches);
+  keep demanding stage scripts with exact-match asserts. (2) The
+  repair_output/ runtime deposit re-created itself AGAIN at this seat's
+  tracked-home leg runs and was swept pre-wiki-gate (the 5.14 structural
+  note stands; the named fix — output-path argument honored by main.py —
+  remains owed a hygiene pass). (3) ATTACK attribution: pin gpt-5.6-sol
+  + NOT VERIFIED (empty step-row metadata, the standing gap).
+
+- **5.16 battery outcome (recorded after the fold above):** run 1 FAILED
+  at `wiki lint --path math` — three staged `verify/_index.md` pages
+  carried extensionless wikilinks to `.py` files (broken-link class;
+  `wiki update` had also added `...` stub rows beside them); repaired at
+  REVIEW (one proper `[[…/x.py|x.py]]` row each — the staging-defect
+  note is in the 5.16 post-mortem). Run 2: ledger, wiki update/lint
+  (math + wiki + helm), `ledger --check`, reflint ALL GREEN; then
+  `tools display-gate` FAILED on exactly 2 foreign ROUND-UP rows —
+  `moved_corner_residue_pincer` (L528, g2p 4.12 bytes grafted at root
+  1.16, arrived in our 5.16 PREPARE merge) `_index.md:359` +
+  `evidence/main.py:54`, both `1594208/1594323 = 0.9999279` (round-up;
+  display law wants round-down). Foreign pen — NOT edited; scoped
+  waiver per the 5DC3ABFA/5.9 precedent; root radioed (9519E785). The
+  battery's remaining segment (touched evidence legs) run manually to
+  completion: all 8 touched legs GREEN (tail_fed nine checkers, minimal
+  gap full, L583, four L528 legs incl. the offender page's own leg,
+  ess_sunit_window_kill). L583's `results.json` timing-only drift
+  reverted to HEAD bytes (foreign snapshot, semantic no-op); MINGAP's
+  `five_class_floor.json` refresh KEPT (the intended repair output:
+  `superseded_weaker_helper` standing + current-endpoint-carrier line).
+  Deposits swept before fingerprint (repair_output/ AGAIN, pycache).
+  Net: every gate this node can green is green; the sole red is the
+  named foreign display pair, upstream's to repair.
+
+## 5.16 MANAGE census (2026-07-31)
+
+- **Subtree: 11 children, ALL TERMINAL** (ten completed + mc_universality_gap
+  exited-at-reserve, settled 5.10). No active or paused child, no stalls, no
+  OR-routes, no unpriced rows, no over-spend calls due. Inbox quiet at census.
+- **verify_wave3: DELIVERED, verified real, retire-on-delivery honored,
+  census CLOSED** ($33.90/$150, 4.4x under cap, single-iteration delivery
+  78.1, own-loop audit SURVIVED). Verified from branch artifacts this step,
+  never the radio: commit 0721bf45 (30 files, +3,883, containment EXACT —
+  0 files outside its node dir, checked by name-only grep); the 702-line
+  contract-complete report real at
+  `.fractal/main.collatz.research.verify_wave3/memory/verify_wave3_report.md`;
+  runnable harness at `memory/harness/` (run_all.sh). Verdicts as radioed
+  (1DDF3828, sign-off 035F546A): **TRANSPORT2 / DRIFT2 / FLOOR2
+  refuted-as-stated — all three NARROW, all mathematics surviving as
+  fragments (refutation-failed)**: lot A one consequence sentence (route
+  page ~line 493, "binding offset always a window endpoint" — false at
+  (5,3)->(8,5), interior t=1 attains the optimum); lot B one
+  reproducibility note (evidence/_index.md "4 named checks" vs 5 executed —
+  the 5.15 N2(i-b) add never repaired the count); lot C two stale timing
+  notes (page ~line 419 "under ten seconds" / driver line 36 "well under a
+  minute" vs fresh 171.56s/161.89s, RESULT PASS both). **ALET
+  refutation-failed WHOLE on first verification** (theorem 1, dictionary,
+  L582(ii) boundary law, corollary 5, theorem D, digit formula) — joins
+  PERTIF + 5.15's B/C as a ONE-CYCLE SURVIVOR (kernel-next routing is the
+  root's call; root already copied for countersign by the steward).
+  **Grading from report bytes is 5.17 PLAN's first order** (census law);
+  expect a FIFTH repair wave, TINY (one sentence + one count + two timing
+  notes). **Merge deferred to 5.17 PREPARE** (PREPARE owns the merge
+  choreography; REVIEW 5.16's fingerprint is already computed on this
+  iteration's claim-bearing surface — reason recorded per the census law).
+  Keeper-harness adoption to evidence/verify/ rides the grading (the
+  steward's own handoff names it).
+- **IMPORTANT for 5.17 grading:** wave3 graded the PINNED bytes (db7d3fb5).
+  The tail_fed page has since MOVED (5.16 filed (VII″)/(VII‴)/(IX) + three
+  checkers) — lot C's two timing sentences must be repaired against the
+  LIVE page/driver (line numbers will have shifted; the six-checker
+  "under ten seconds" note is now a nine-checker driver where the fresh
+  full run costs minutes — reword to what is true now, not to the pin).
+- **Scout ruling: HOLD, eleventh consecutive (decided on the record, this
+  seat):** the 5.17 queue is oversupplied without new width — wave3 grading
+  + the tiny fifth repair wave, the wave-5 verify steward spawn (docket:
+  the (VII″)/(VII‴)/(IX) package + weld/mingap repairs + one-cycle
+  survivors as the root routes), hecke maturation, rj_affine,
+  Verger-Gaugry, beatty_hecke_mahler, expanding-word routing. Width the
+  queue cannot consume; not a budget reflex (~$1,143 session-remaining at
+  this census). Revisit at 5.17 MANAGE.
+- **Spawns: none — per plan §5, executed as planned.** The wave-5 verify
+  steward stays PRICED-AND-HELD (~$150) for 5.17 MANAGE, pin = a commit
+  containing the 5.16 filings (spawning before COMMIT would race the
+  filings it must pin). Its docket note grows: fold the fifth-wave
+  repairs' re-verification only if 5.17 PLAN sequences the repairs first.
+- **Steering radios: none owed** — the steward retired on its own contract
+  (sealed inbox by design); no child re-aimed, re-priced, or wound down;
+  no escalation due upward (the root already holds the countersign copy;
+  the foreign display-gate blocker was radioed at REVIEW, 9519E785).
+- **Budget:** ~$1,143 session-remaining at this census; child caps
+  outstanding: NONE (first all-terminal census of the campaign). Reserve
+  discipline intact — integration iteration held before the next spawn
+  wave.

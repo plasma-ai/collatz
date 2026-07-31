@@ -18,6 +18,16 @@ Runs the four probe legs under util/ and fails if any fails:
   literature_window.py  -- the AMV Theorem 5.1 delta=1/2 window instance
                            check cited by literature.md.
 
+It then runs the growing-gap two-value extension's battery beside this
+file:
+
+  growing_gap_theta_check.py -- the R1 identity/certificate/membership/
+                                boundary/silence checks (exact integer
+                                and rational arithmetic, stdlib only);
+                                all-green is its printed FAILURES=0
+                                line, preserved with its JSON under
+                                output/.
+
 Each leg writes its JSON to output/ and exits nonzero on any failed
 integrity assertion; this entry point propagates the first failure.
 Expected runtime: under a minute (exact integer/fraction arithmetic).
@@ -55,6 +65,21 @@ def main() -> int:
             print(f"FAIL: {leg} exited {rc}", file=sys.stderr)
             return 1
         print(f"ok: {leg} -> {result_path.name}")
+    leg = "growing_gap_theta_check.py"
+    result_path = out / "growing_gap_theta_results.json"
+    print(f"== {leg}", flush=True)
+    proc = subprocess.run(
+        [sys.executable, leg, str(Path("output") / result_path.name)],
+        cwd=HERE,
+        stdout=subprocess.PIPE,
+        text=True,
+    )
+    (out / "growing_gap_theta_run.log").write_text(proc.stdout)
+    if proc.returncode != 0 or "FAILURES=0" not in proc.stdout:
+        print(f"FAIL: {leg} exited {proc.returncode} or is not all-green",
+              file=sys.stderr)
+        return 1
+    print(f"ok: {leg} -> {result_path.name}")
     print("all legs green")
     return 0
 

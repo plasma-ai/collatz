@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-31T05:03:20Z
+updated: 2026-07-31T05:06:27Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer

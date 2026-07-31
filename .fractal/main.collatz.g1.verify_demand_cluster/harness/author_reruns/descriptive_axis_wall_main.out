@@ -1,0 +1,37 @@
+PASS A: brute-force residue map is a bijection at N=1 -- {'distinct_words': 2}
+PASS A: closed formula matches brute force at N=1
+PASS A: brute-force residue map is a bijection at N=2 -- {'distinct_words': 4}
+PASS A: closed formula matches brute force at N=2
+PASS A: brute-force residue map is a bijection at N=3 -- {'distinct_words': 8}
+PASS A: closed formula matches brute force at N=3
+PASS A: brute-force residue map is a bijection at N=4 -- {'distinct_words': 16}
+PASS A: closed formula matches brute force at N=4
+PASS A: brute-force residue map is a bijection at N=5 -- {'distinct_words': 32}
+PASS A: closed formula matches brute force at N=5
+PASS A: brute-force residue map is a bijection at N=6 -- {'distinct_words': 64}
+PASS A: closed formula matches brute force at N=6
+PASS A: brute-force residue map is a bijection at N=7 -- {'distinct_words': 128}
+PASS A: closed formula matches brute force at N=7
+PASS A: brute-force residue map is a bijection at N=8 -- {'distinct_words': 256}
+PASS A: closed formula matches brute force at N=8
+PASS A: brute-force residue map is a bijection at N=9 -- {'distinct_words': 512}
+PASS A: closed formula matches brute force at N=9
+PASS A: brute-force residue map is a bijection at N=10 -- {'distinct_words': 1024}
+PASS A: closed formula matches brute force at N=10
+PASS A: brute-force residue map is a bijection at N=11 -- {'distinct_words': 2048}
+PASS A: closed formula matches brute force at N=11
+PASS A: brute-force residue map is a bijection at N=12 -- {'distinct_words': 4096}
+PASS A: closed formula matches brute force at N=12
+PASS B: R_N = M for every integer seed 1..256 once 2^N > M -- {'seeds': 256, 'mismatches': 0}
+PASS B: SD_c fails at c=1/100 for every integer-realised word tested -- [{'M': 1, 'N': 200, 'R_N': 1, 'demand_2^(N/100)': 4, 'demand_met': False}, {'M': 7, 'N': 400, 'R_N': 7, 'demand_2^(N/100)': 16, 'demand_met': False}, {'M': 27, 'N': 600, 'R_N': 27, 'demand_2^(N/100)': 64, 'demand_met': False}, {'M': 55, 'N': 700, 'R_N': 55, 'demand_2^(N/100)': 128, 'demand_met': False}, {'M': 175, 'N': 900, 'R_N': 175, 'demand_2^(N/100)': 512, 'demand_met': False}, {'M': 27649, 'N': 1600, 'R_N': 27649, 'demand_2^(N/100)': 65536, 'demand_met': False}]
+PASS C: L614 anchor scores strictly decrease (every anchor is pd) -- {'anchors': 342, 'first': 12, 'last': -118315}
+PASS C: L614 clearances Q_i = 3 d_{i+1} - 2 grow without bound -- {'first': 13, 'last': 1033}
+PASS C: L614 endpoint P exceeds 1 and grows (exact integer certificates) -- [{'block': 0, 'log2_P_endpoint': 1.34}, {'block': 9, 'log2_P_endpoint': 39.722}, {'block': 19, 'log2_P_endpoint': 137.94}, {'block': 39, 'log2_P_endpoint': 509.865}]
+  [L614 saturation word] [{"K": 20, "p(K)": 101, "log2_H*(p(K))": 44.408, "log2_F(K)": 24.408, "p(K)/K^2": 0.2525}, {"K": 24, "p(K)": 147, "log2_H*(p(K))": 66.561, "log2_F(K)": 42.561, "p(K)/K^2": 0.2552}, {"K": 28, "p(K)": 201, "log2_H*(p(K))": 93.809, "log2_F(K)": 65.809, "p(K)/K^2": 0.2564}, {"K": 32, "p(K)": 263, "log2_H*(p(K))": 126.492, "log2_F(K)": 94.492, "p(K)/K^2": 0.2568}, {"K": 40, "p(K)": 411, "log2_H*(p(K))": 203.557, "log2_F(K)": 163.557, "p(K)/K^2": 0.2569}, {"K": 48, "p(K)": 591, "log2_H*(p(K))": 299.34, "log2_F(K)": 251.34, "p(K)/K^2": 0.2565}]
+PASS C: L614 log2 F(K) rises without bound (word lies in the residual C_res) -- {'log2_F': [-2.634, 2.14, 10.934, 24.408, 42.561, 65.809, 94.492, 163.557, 251.34]}
+PASS C: L614 factor complexity is quadratic in K (p(K)/K^2 bounded) -- {'p_over_K2': [0.1875, 0.2292, 0.2461, 0.2525, 0.2552, 0.2564, 0.2568, 0.2569, 0.2565]}
+  [STRATA-2 greedy strip witness] [{"K": 20, "p(K)": 229, "log2_H*(p(K))": 9.447, "log2_F(K)": -10.553, "p(K)/K^2": 0.5725}, {"K": 24, "p(K)": 349, "log2_H*(p(K))": 10.604, "log2_F(K)": -13.396, "p(K)/K^2": 0.6059}, {"K": 28, "p(K)": 495, "log2_H*(p(K))": 11.876, "log2_F(K)": -16.124, "p(K)/K^2": 0.6314}, {"K": 32, "p(K)": 670, "log2_H*(p(K))": 12.926, "log2_F(K)": -19.074, "p(K)/K^2": 0.6543}, {"K": 40, "p(K)": 1095, "log2_H*(p(K))": 14.588, "log2_F(K)": -25.412, "p(K)/K^2": 0.6844}, {"K": 48, "p(K)": 1625, "log2_H*(p(K))": 16.315, "log2_F(K)": -31.685, "p(K)/K^2": 0.7053}]
+PASS D: greedy strip witness has log2 F(K) falling (word lies in C_fire) -- {'log2_F': [-3.157, -5.724, -7.776, -10.553, -13.396, -16.124, -19.074, -25.412, -31.685], 'N': 102989}
+PASS D: greedy witness complexity exponent is strictly below 3 -- {'local_exponents': [2.637, 2.409, 2.402, 2.311, 2.267, 2.267, 2.201, 2.165]}
+WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/harness/author_reruns/generated/descriptive_axis_wall_results.json
+CHECKS=33 FAILURES=0

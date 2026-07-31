@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import math
 import sys
+from fractions import Fraction
 
 FAULT = "--inject-fault" in sys.argv
 ROWS: list[tuple[str, bool, str]] = []
@@ -249,7 +250,8 @@ check("S3 NO prefix with Xhat in the principal coset <2> has an all-zero band "
       "-- so <2> is the FORCED sheet, not the escaping one", zb_plus == 0,
       f"all-zero-band prefixes with Xhat in <2>: {zb_plus}")
 check("S4 the escaping prefixes sit in -<2> and the non-unit classes -- the "
-      "sheets split and the minus sheet is the escaping one", zb_minus > 0,
+      "sheets split and the minus sheet is the escaping one",
+      zb_minus == 182 and zb_other == 74 and zb_plus == 0,
       f"all-zero-band prefixes with Xhat in -<2>: {zb_minus}, "
       f"in non-unit classes: {zb_other}")
 
@@ -404,18 +406,24 @@ check("V3 and directly: the band of every integer seed below 2^{A_prev} is "
       "all-zero in its own expansion", not viol2,
       f"seeds tested={(1 << A_PREV) - 1}, violations={viol2[:3]}")
 # the density statement across every computable rung
-print("  rung-by-rung density of the all-zero-band (escaping) set, 2^-band:")
+print("  rung-by-rung exact density of the all-zero-band set:")
+densities = []
 for i in range(1, len(RUNGS)):
     Ap = RUNGS[i - 1][0]
     Aj, Kj = RUNGS[i]
     band = Aj - Ap
-    print(f"    rung ({Aj},{Kj}) band [{Ap},{Aj}) len {band}: density 2^-{band}"
-          f" = {2.0**-band:.6g};  bits(D_j)-1 = "
+    density = Fraction(1, 1 << band)
+    densities.append((band, density))
+    print(f"    rung ({Aj},{Kj}) band [{Ap},{Aj}) len {band}: "
+          f"exact density 1/2^{band}; "
+          f"decimal report {float(density):.6g}; bits(D_j)-1 = "
           f"{abs(2**Aj - 3**Kj).bit_length() - 1}")
-check("V4 the escaping density is exactly 2^{-band} at every rung and is "
-      "never zero, so no single rung's band forcing can be family-uniform",
-      all((RUNGS[i][0] - RUNGS[i - 1][0]) > 0 for i in range(1, len(RUNGS))),
-      f"bands={[RUNGS[i][0]-RUNGS[i-1][0] for i in range(1,len(RUNGS))]}")
+check("V4 the escaping density is the positive exact rational 1/2^band "
+      "at every rung (a decimal report may underflow at large bands)",
+      all(band > 0 and density == Fraction(1, 1 << band)
+          and density.numerator == 1 and density.denominator == (1 << band)
+          for band, density in densities),
+      f"bands={[band for band, _ in densities]}")
 
 print()
 n_fail = sum(1 for r in ROWS if not r[1])

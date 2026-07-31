@@ -291,6 +291,10 @@ construction is published in substance).
   reads this row.
 - The tail-consuming instrument record — its kill test reads the
   COROLLARY.
+- [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]
+  — the surplus demand law's constant `c = log₂(3(M+1)H_∞)` is a
+  seed-bitlength-dependent route-(ii) object in this card's trichotomy
+  (tier 0, candidate).
 
 ## Roadmap
 

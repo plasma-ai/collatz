@@ -1,14 +1,17 @@
 ---
 name: verify_docket_8
 desc: |
-  The staged commissioning spec for this front's eighth pooled verify
-  steward: the demand-law cluster (C0 coding chain, PROPOSITION W,
-  Ψ_lock, THEOREM Q) + the carrier-weld/strata fidelity lot + the
-  inherited spares — the root's verify-priority re-aim names this
-  cluster's first independent cycle the fleet's highest-value verify
-  spend. Status: STAGED at REVIEW 3.12; spawn gate = first MANAGE
-  after docket #7 returns and is graded. Deferral never becomes
-  cancellation.
+  The commissioning spec for this front's eighth pooled verify steward
+  (verify_demand_cluster): the demand-law cluster (C0 coding chain,
+  PROPOSITION W, Ψ_lock, THEOREM Q) + the carrier-weld/strata fidelity
+  lot + the inherited spares. Status: RETURNED + GRADED ACCEPTED ×11 +
+  steward RETIRED at MANAGE 3.13 ($66.46/$150; merged at 3b23dfc2;
+  harness re-run LEGS=11 FAILURES=0 at the grading seat). Verdicts:
+  FIDELITY + S1-UNDERCUT refutation-failed; the other nine
+  refuted-as-stated — wave 1 on named defects, spares S2–S5 on the
+  proved|0 L600/L601 (e) legs with the mathematics surviving. FREEZE
+  LIFTED at this grading; repair queue = 3.14 REVIEW; L600 unlock row
+  = docket #9 row 1.
 tags: []
 sources: []
 created: 2026-07-31T02:50:00Z
@@ -17,8 +20,66 @@ updated: 2026-07-31T02:50:00Z
 
 # verify_docket_8
 
-**Status: COMMISSIONED at MANAGE 3.12 (gate CLEARED — docket #7
-returned, graded, retired this seat).** Steward `verify_demand_cluster`,
+**Status: RETURNED + GRADED + RETIRED at MANAGE 3.13** (merged
+`3b23dfc2`; report `.fractal/main.collatz.g1.verify_demand_cluster/report/report.md`,
+1688 lines, full (a)–(e) skeletons; $66.46/$150; zero unmerged
+commits; the steward's own 81.2 audit corrected one count label in
+THMACD (c)4, no verdict affected; harness re-run at this seat from the
+worktree root printed `LEGS=11 FAILURES=0` — note run_all.py passes
+`--root $CWD`, run it from the worktree root or the root-needing legs
+fail on paths). **All eleven verdicts graded ACCEPTED:**
+
+- **C0CHAIN refuted-as-stated** — exact `(N,R_N) = (1,0)` counterexample
+  to the frozen coding-inequality display + a load-bearing proved|0
+  dependency; the asymptotic zero-dimension conclusion locally
+  repairable, not disproved. Repair = 3.14 REVIEW (descriptive_axis_wall
+  W2 + the door's Ψ-ledger row 2 — un-frozen at this grading).
+- **PROPW refuted-as-stated** — concrete off-by-one in the counted
+  family + a false decimal equality; W3's local repair recorded in the
+  report. Repair = 3.14 REVIEW; the ROOT'S BOARD WAITS on this repair
+  before consuming W(3) (root's 1560D580).
+- **PSILOCK refuted-as-stated** — the lock inequality itself survived
+  independent reproduction; defects are a proved|0 dependency in the
+  filed proof + an overstated L579-inventory consequence. Repair on the
+  door's bar section (now un-frozen).
+- **THMQ refuted-as-stated** — false numerical upper bound in the
+  corollary proof + omitted exact certificate; the report's independent
+  derivations repair both and support THEOREM Q and the C_fire
+  conclusion. Repair = adopt the repaired derivations, owner's pen.
+- **FIDELITY refutation-failed** (carrier-weld/strata lot faithful).
+- **THMACD refuted-as-stated** — empty-event ANY-quantifier
+  counterexample + false ≤5% atom summary + live L600 dependency;
+  surviving repaired statements named (positive-probability conditional
+  law, b ≤ N rigidity, D ≥ 2 staircase) — the mint that waited on
+  THMACD reads those alongside the refutation.
+- **S1-UNDERCUT refutation-failed** (window directions, δ₁₃ toll,
+  fences, evidence all reproduced).
+- **S2-L614 refuted-as-stated** — COROLLARY 1's finite/global splice;
+  the missing ∃n∀W bridge IS the open integrality question.
+  INDEPENDENTLY CORROBORATED by the 3.13 REVIEW wave
+  (surplus_demand_law's §4 reaches the same verdict by a stronger
+  route) — free corroboration, recorded.
+- **S3-POSTTAPE / S4-CLEARWALL / S5-WELDESCAPE refuted-as-stated** on
+  the proved|0 L600/L601 (e) legs ALONE; Lemma S/W1–W6/the q=1183
+  witness, the restricted wall theorem, and PROPOSITION Δ all survived
+  fresh disjoint attacks.
+
+**Systemic finding (the docket's highest-leverage row):** five packages
+fail (e) solely on the proved|0 L600 dictionary — one independent L600
+verification pass unlocks S2–S5 and THMACD's dependency leg. Staged as
+docket #9 row 1 (memory/verify_docket_9.md).
+
+**Freeze consequence:** the five frozen homes (descriptive_axis_wall,
+break_ledger_rate bar section, strip_zero_entropy_closure,
+collision_firing_boundary carrier+strata, deficit_correlation_closure)
+UN-FREEZE at this grading. Queue for 3.14 REVIEW: the five repairs
+above + the scout's 4th-Ψ-row transcription (door owner's pen, scout
+20.10) + the door pointer to lift_bit_law_of_record deferred at 3.13.
+
+**Original commissioning record below, kept for the record.**
+
+**Status at commissioning: COMMISSIONED at MANAGE 3.12 (gate CLEARED —
+docket #7 returned, graded, retired this seat).** Steward `verify_demand_cluster`,
 $150 cap / $75 iter / 2h step timeout / shape 0/0/0 / --no-sync --local,
 seed cloned from the battery-verified docket-#7 lineage with exactly the
 fills rewritten. **START DEFERRED TO COMMIT 3.12**: the freeze pin is

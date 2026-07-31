@@ -40,7 +40,8 @@ and return-gap displays included), on the import row
 Tier 0; **candidate proof refutation-failed in the commissioned
 fresh-context docket, conditional on L580(b)'s endpoint-only bridge
 identity, nondegeneracy, and recovery** — a candidate verdict, not a
-tier move; L580 remains the named tier-0 condition. A disjoint checker
+tier move; L580 remains the named condition, consumed at the tier
+the live ledger row carries. A disjoint checker
 generated real parity-run chains, checked
 bridge/nondegeneracy/recovery, compiled the exponent lattice
 independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. The

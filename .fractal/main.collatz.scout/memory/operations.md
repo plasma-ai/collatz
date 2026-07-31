@@ -548,3 +548,35 @@ carries no model field — 6.3 precedent, disclosed each time.
 - Pricing: fable-5 readers likely explain fan-out burn running ~$10-15
   above the width-5 prior; recalibrate PLAN's SURVEY line from 24.10's
   recorded step row.
+
+## 24.13 SURVEY operational findings
+
+- **Width-5 fable fan-out with ONE runtime auto-retry**: wf_673c1ab3-2b8,
+  launched 05:47:36Z, complete 06:30Z (39.0 min), 5/5 results, 0 errors,
+  809,983 subagent tokens, 154 tool uses. Angle 03's original agent died
+  in flight ~T+13 (platform-side interruption, 24.1 precedent); the
+  workflow runtime auto-retried COLD (fresh agent id) and the retry
+  delivered the complete report ~T+43 — no manual redo needed, no orphan.
+  The retry double-bills the angle: step billed ≈ $58 launch→completion
+  + ≈ $5 verification/weave ≈ $63 total — inside the plan's $62 worst
+  fan-out line + weave, flex law NOT triggered ($65 threshold).
+- **Pin record (ruling 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×6 (5 + retry); served claude-fable-5 on every
+  assistant row, all six transcripts. Fourth consecutive full-agreement
+  iteration. Note: meta.json carries no label field on this surface —
+  label-to-angle mapping reads the journal's started/result keys instead.
+- **Skeleton-first forcing: 5/5 compliance, zero output-cap deaths** —
+  first fully clean width-5 run since 24.9. Statement-design and
+  wild-card derivation angles (03, 04) both complied; the 24.11/24.12
+  failure mode did not recur with no pure-LP/variational angle posed
+  (angle01 retired per 250A6118).
+- **Two-signal poll pattern held**: journal result-count + report byte
+  growth; the retry was diagnosed mid-flight from a second "started" row
+  on the same key in journal.jsonl (new signal worth knowing: retries
+  appear as duplicate started keys, and idle_s on a COMPLETED agent's
+  transcript is not a hang).
+- **Brief-error caught by an agent reading the card live**: the 24.12
+  ruelle_df_equivalence row's phrase "b(mu)=0 enemies are exactly
+  integer-realized words" inverts pin_deficit_ledger (full-par tails are
+  the integer-realized ones). Agent 03 flagged it and let the card
+  govern. REVIEW marks the ruelle row at grading.

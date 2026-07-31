@@ -8,7 +8,7 @@ This module formalizes only the **CLAIM** sentence on
 `math/g2_divergence/div/L581_supercritical_count_escape/_index.md:24-32`.
 It is a permanent hypothesis-form fragment in plain `namespace Collatz`;
 it is not a `Collatz.L581` claim surface.  The critical-mechanical-word
-corollary at lines 33-50, and therefore its L584/L362 dependencies, are
+corollary at lines 33-50, and therefore its L583/L362 dependencies, are
 outside scope.  The single absent mathematical input is the filed
 L326(iii) unbounded-ratio result, exposed as `L581RatioEscape`.
 
