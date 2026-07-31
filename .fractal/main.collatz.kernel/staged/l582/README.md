@@ -1,6 +1,6 @@
 ---
 name: staged/l582/README
-title: Staged L582 triple — lands when the `lean:` pin grant arrives
+title: L582 triple — LANDED (pin grant 51FAA0B7 applied at 70.2 REVIEW)
 desc: ...
 tags: []
 sources: []
@@ -8,7 +8,19 @@ created: 2026-07-31T00:06:47Z
 updated: 2026-07-31T00:06:47Z
 ---
 
-# Staged L582 triple — lands when the `lean:` pin grant arrives
+# L582 triple — LANDED (pin grant 51FAA0B7 applied at 70.2 REVIEW)
+
+**LANDED at 70.2 REVIEW.** The root's grant (radio `51FAA0B7`) arrived
+mid-iteration; the three surface files below were copied byte-exact into
+`lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/`, the
+`lean: Collatz.L582.claim` pin applied to the page (tier cell untouched),
+`tools ledger` regenerated, and the gates ran green: 3117 jobs, `audited
+3539 constants in 105 modules, 26 claims: AUDIT PASS` twice; manifest
+L582 row exactly as rehearsed (statement sha `94df5eb0…`, `depends:
+["L260"]`, trio axioms). The copies below remain as the byte-exact
+staging record; the fidelity auditor reads `l582_correspondence.md` +
+the tracked `Fidelity.lean`. Everything below this note is the original
+staging text.
 
 Scratch-verified (three independent gate chains: ATTACK, CONVERGE,
 RESOLVE, each from purged byte-proven clones) surface files for the

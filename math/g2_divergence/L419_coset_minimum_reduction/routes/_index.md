@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-31T02:24:18Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes
@@ -31,8 +31,9 @@ Reopening condition on the card.
 transport lemma moves offset-windowed coset data between
 consecutive rungs with exact drift and asymmetric loss -- a
 strictly one-step mechanism (anti-telescope: the guarded
-same-offset recursion has depth one) whose floor has ceiling
-D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
+same-offset recursion has depth one) whose floor's ceiling
+D_k/D_{k-1} is census-exact at the seven recorded pairs
+(denominator rigidity, scoped); the scalar (beta-erased)
 forms are dead by exact bricks; sign, beta, and phase transport
 in closed form; the consumer attachment owes five separate
 clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,

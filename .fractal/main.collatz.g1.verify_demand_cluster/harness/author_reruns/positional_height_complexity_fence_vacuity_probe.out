@@ -1,0 +1,49 @@
+== V1: the H1 ceiling c < 5/3 is exact on this shape ==
+PASS V1 c=3/2 (below 5/3): anchor scores decrease on the tail iff c < 5/3 -- decreasing=True, expected=True, tail diffs head=[-119, -175, -263, -388]
+PASS V1 c=8/5 (below 5/3): anchor scores decrease on the tail iff c < 5/3 -- decreasing=True, expected=True, tail diffs head=[-90, -144, -229, -361]
+PASS V1 c=33/20=1.65 (just below 5/3): anchor scores decrease on the tail iff c < 5/3 -- decreasing=True, expected=True, tail diffs head=[-31, -50, -83, -140]
+PASS V1 c=2 (ABOVE 5/3 -- control, must fail H1): anchor scores decrease on the tail iff c < 5/3 -- decreasing=False, expected=False, tail diffs head=[4094, 8190, 16382, 32766]
+PASS MUTATION FIRED V1 mutant rate c=2 makes anchor scores RISE (pd ill-defined, H1 fails) -- B_i head from i=10: [4084, 8178, 16368, 32750]
+
+== V2: H1 holds exactly (clearance Q_i = 3 d_{i+1} - 2 -> infinity) ==
+PASS V2 c=3/2 (below 5/3): H1 holds -- least pd depth ceil(Q_i/5) strictly rises -- ceil(Q/5) at i=10..14: [208, 311, 467, 701, 1051]
+PASS V2 c=8/5 (below 5/3): H1 holds -- least pd depth ceil(Q_i/5) strictly rises -- ceil(Q/5) at i=10..14: [422, 676, 1081, 1729, 2767]
+PASS V2 c=33/20=1.65 (just below 5/3): H1 holds -- least pd depth ceil(Q_i/5) strictly rises -- ceil(Q/5) at i=10..14: [592, 977, 1613, 2660, 4390]
+
+== V3: DIV* holds (positional height grows) ==
+PASS V3 c=3/2 (below 5/3): DIV* holds -- log2 sup H rises -- log2 sup H = [568, 1150, 2317, 3485]
+PASS V3 c=3/2 (below 5/3): height is exponential, so the sub-kappa branch is the live one -- log2 H(N)/N ~ 0.5808
+PASS V3 c=8/5 (below 5/3): DIV* holds -- log2 sup H rises -- log2 sup H = [570, 1152, 2320, 3488]
+PASS V3 c=8/5 (below 5/3): height is exponential, so the sub-kappa branch is the live one -- log2 H(N)/N ~ 0.5813
+PASS V3 c=33/20=1.65 (just below 5/3): DIV* holds -- log2 sup H rises -- log2 sup H = [570, 1153, 2321, 3490]
+PASS V3 c=33/20=1.65 (just below 5/3): height is exponential, so the sub-kappa branch is the live one -- log2 H(N)/N ~ 0.5817
+
+== V4: THE ANSWER -- H1 does NOT force superlinear complexity ==
+PASS V4 c=3/2 (below 5/3): p(K)/K stays bounded -- LINEAR complexity -- p(K)/K at K=32,64,128,256,512 = [2.094, 2.188, 2.258, 2.293, 2.23]
+PASS V4 c=8/5 (below 5/3): p(K)/K stays bounded -- LINEAR complexity -- p(K)/K at K=32,64,128,256,512 = [1.906, 1.969, 2.023, 2.023, 2.037]
+PASS V4 c=33/20=1.65 (just below 5/3): p(K)/K stays bounded -- LINEAR complexity -- p(K)/K at K=32,64,128,256,512 = [1.844, 1.922, 1.953, 1.949, 1.957]
+PASS V4 FINDING: the section-8 conjecture 'H1 forces p(K)/K -> infinity' is REFUTED on this shape -- these are DIV* + H1 words of linear subword complexity
+
+== V5: but every measured slope sits ABOVE kappa = 1.7095 ==
+PASS V5 c=3/2 (below 5/3): every measured p(K)/K exceeds kappa -- min p(K)/K = 2.0938 > 1.7095
+PASS V5 c=8/5 (below 5/3): every measured p(K)/K exceeds kappa -- min p(K)/K = 1.9062 > 1.7095
+PASS V5 c=33/20=1.65 (just below 5/3): every measured p(K)/K exceeds kappa -- min p(K)/K = 1.8438 > 1.7095
+
+== V6: A LOWER BOUND I CONJECTURED AND MY OWN MEASUREMENT REFUTED ==
+PASS V6 the arithmetic of the conjectured collision is sound in itself: kappa/(kappa-1) > 5/3 -- kappa/(kappa-1) = 2.40944 > 5/3 = 1.66667
+PASS V6 THE PREMISE IS REFUTED: p(K) < L(K) at several (c, K) -- the initial-segment windows are NOT pairwise distinct, so the conjectured lower bound p(K) >= L(K) is FALSE and the collision argument does not run -- counterexamples (c, K, L(K), p(K)) = [('c=3/2 (below 5/3)', 128, 309, 289), ('c=3/2 (below 5/3)', 256, 696, 587), ('c=8/5 (below 5/3)', 128, 286, 259), ('c=8/5 (below 5/3)', 512, 1176, 1043)]
+
+== V7: what actually remains -- does the slope cross kappa as c -> 5/3? ==
+     c=3/2 (1.5): H1=True, min p(K)/K over K=128,256,512 = 2.2305
+     c=8/5 (1.6): H1=True, min p(K)/K over K=128,256,512 = 2.0234
+     c=33/20 (1.65): H1=True, min p(K)/K over K=128,256,512 = 1.9492
+     c=166/100 (1.66): H1=True, min p(K)/K over K=128,256,512 = 1.9219
+     c=1666/1000 (1.666): H1=True, min p(K)/K over K=128,256,512 = 1.9141
+     c=16666/10000 (1.6666): H1=True, min p(K)/K over K=128,256,512 = 1.9141
+PASS V7 every swept rate below 5/3 still satisfies H1 exactly -- rates swept: [1.5, 1.6, 1.65, 1.66, 1.666, 1.6666]
+PASS V7 no swept rate drops the measured slope below kappa = 1.7095 -- slopes = [2.2305, 2.0234, 1.9492, 1.9219, 1.9141, 1.9141]; closest approach = 1.9141
+PASS V7 the slope DOES decrease monotonically toward the H1 ceiling -- the question is quantitative, not settled -- 2.2305 at c=1.5 down to 1.9141 at c=1.6666
+PASS MUTATION FIRED V6/V7 mutant: pushing c ABOVE the H1 ceiling does lower the slope further, and simultaneously destroys H1 -- the two really do pull against each other -- c=5/2: slope 1.3359, H1 holds = False
+
+checks=25 mutations=2 failures=0
+ALL LEGS GREEN

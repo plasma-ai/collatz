@@ -13,15 +13,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T22:36:52Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/_index|evidence/]]: Three independent exact-integer legs for the identification and the
-L614 obstruction: the primary cylinder driver (unique lift at every
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/_index|evidence/]]: Three independent legs for the identification and the L614
+obstruction, every verdict-determining comparison exact integer
+(cross-multiplied counts, no float verdicts): the primary cylinder driver (unique lift at every
 hop of three word families to 4,096 hops, closed cylinder formula,
 affine iterate identity, both signs of the affine-square bridge,
 two-zero factor families at K = 261/300/512, the R_512 witness,

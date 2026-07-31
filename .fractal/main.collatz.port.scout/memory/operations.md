@@ -14,15 +14,36 @@ updated: 2026-07-30T22:28:53Z
 
 # operations
 
-## Fan-out pricing (measured; replaces the $9.2/agent PRIOR)
+## Fan-out pricing (measured; two calibration points)
 
-Width 6, opus-pinned (served fable-5, see below), effort max, ultracode
-briefs, ~30 min wall: fan-out + weave consumed ~$74 of iteration pool
-(~$11–12 per agent plus orchestrator polling overhead) against the PRIOR's
-$55.20 + $8. A width-6 iteration fully loaded lands ~$105–110 — at the
-iteration cap. PLAN guidance: width 5 at ~$12/agent (fan-out ~$60, whole
-iteration ~$95) or trim per-agent scope. The step-seat polling loop itself
-is cheap; the burn is the agents.
+Point 1 — width 6, literature-heavy briefs, ~30 min wall: fan-out + weave
+~$74 (~$11–12/agent + polling overhead); iteration fully loaded ~$105–110.
+Point 2 — width 5, COMPUTE-HEAVY briefs (exact-arithmetic batteries
+demanded in the brief), effort max, ~55–60 min wall: SURVEY step $97.31
+(~$17–18/agent + weave); agents run hour-long python batteries and write
+reports only at the very end. Iteration fully loaded ~$134 — OVER the $110
+iteration cap; REVIEW then runs under reserve. PLAN guidance: under a $110
+cap, width 4 at current brief depth (~$72–78 SURVEY, ~$105 iteration) or
+width 5 with per-agent compute explicitly bounded in the brief. Brief
+compute-intensity is the dominant per-agent cost lever, not width alone.
+
+## SURVEY salvage-floor mechanic (worked; reuse)
+
+When the step budget drains mid-fan-out: reserve a floor (~$5) for the
+weave; reports land only at agent end, so killing early loses everything —
+hold to the floor, then build LEADS.md from report head/tail section
+extracts (BREAKTHROUGH CANDIDATES + STRONGEST LEAD) with full reports as
+the product of record. An undelivered agent books as a not-surveyed debt
+row (never a grade); its angle re-poses next PLAN. The straggler workflow
+dies at the step boundary on its own; TaskStop spend is unnecessary.
+
+## EXPERIMENT dispatch failure mode (observed once)
+
+First detached dispatch died unpriced at ~14 min on a shell-quoting
+rejection (exit 143, zsh -lc CreateProcess reject in the dispatch
+command); the loop's retry ran clean ($13.08 recorded, $6-cap brief +
+overshoot + dispatch overhead). Nothing to fix node-side; expect the
+retry to carry the step.
 
 ## Workflow model-pin resolution (standing record)
 
@@ -45,19 +66,24 @@ requested), transcript assistant rows (model served), then read reports.
 Reports land only at agent end — file silence mid-run is normal; transcript
 byte-growth is the health signal.
 
-## EXPERIMENT budget guidance (current iteration constraint)
+## CLI quirk
 
-Weave-time headroom left ~$20 for EXPERIMENT + REVIEW + COMMIT: EXPERIMENT
-capped ~$5 (probes P-1/P-2 of tmp/survey/LEADS.md preferred), REVIEW ~$8,
-COMMIT ~$4. The plan's $12+pad EXPERIMENT line superseded by the LEADS.md
-budget note.
+`fractal plan list` prints an empty table on this surface even when plan
+files exist in `plans/` — reconcile PLAN pricing from `fractal node
+activity` rows plus this page's measured figures, and read plans directly
+from the `plans/` directory.
 
-## Standing state (wind-down record)
+## Standing state
 
-Graded ledger current in memory/leads.md (survey wf_e0ffe4ce-88b + probe
-record tmp/experiment/SUMMARY.md). FILING DEBT open: no corpus filings yet
-— worth-a-node P-2/P-5 and durable notes await filing into L568's ladder;
-grade-only-plus-filing is the next iteration's first order unless the
-parent redirects. tmp/survey/ and tmp/experiment/ hold this sweep's
-artifacts — the next SURVEY launch resets tmp/survey/, so filing must
-precede any new fan-out. EXPERIMENT needs a hard cost cap in its own brief.
+Graded ledger current in memory/leads.md; both sweeps' provenance and the
+open FILING DEBT (P-2 sharpening, P-5 sharpening, E-4 route filing) live
+in its provenance blocks — the ledger is the source of truth for what is
+filed vs owed. P-2/P-5 stand as routes on L568's ladder (evidence green)
+with fresh consequential marks (law refuted at imprimitive cells;
+growth-law obligation deletable). The first sweep's artifacts are
+archived at tmp/archive_deep_regime_sweep/ (byte-verified); tmp/survey/
+and tmp/experiment/ hold the synthesis sweep's reports and probe record
+until the next launch resets them — the ledger inlines or cites
+everything decisive, so a reset loses nothing durable beyond
+this-iteration provenance. EXPERIMENT needs a hard cost cap in its own
+brief (calibrated: ~+17% overshoot on the codex line).

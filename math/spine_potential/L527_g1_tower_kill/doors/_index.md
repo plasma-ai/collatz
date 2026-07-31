@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T12:56:02Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -31,8 +31,16 @@ threshold law's
 spacing-not-payment verdict; the menu-resolution law walls the
 rational-shift menu class and classifies every fixed polynomial
 2-adic observable as mu*depth + O(1); the J/over-depth column is
-closed by the auto-funding wall extension. A fragment ledger, price
-displays, and obstruction records carry the rest.
+closed by the auto-funding wall extension. The operative bar is the
+Psi-form missing object — a functional Psi(w, K) with (i) an
+arithmetic obstruction at finite scale (every realizer
+M >= Psi(w, K)) and (ii) sup_K Psi = infinity on the residual cell —
+with its three-supplier ledger (collision, description, LOCK) all
+failing (ii), the height-arrival diagnosis (bind at scale K before
+the height reaches 2^K), the lift-bit tail as the one irreducible
+target, and lane pricing against spawning one-family linear-forms
+kills. A fragment ledger, price displays, and obstruction records
+carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

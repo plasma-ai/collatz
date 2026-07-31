@@ -24,18 +24,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T21:30:09Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/_index|evidence/]]: Two independent exact-integer drivers for the pd ladder and the
-W-star package: the ladder's two inequalities as integer comparisons
-at every consecutive pd pair on four words to 30,000 letters, W-star
-built from its greedy rule (boundary band, P_k >= 1, peak envelope,
-DIV* certified lower bound, exact per-block pd criterion, cylinder
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/_index|evidence/]]: Two independent drivers for the pd ladder and the W-star package,
+every verdict-determining comparison exact integer (float values
+appear only in reading-only notes): the ladder's two inequalities as
+integer comparisons at every consecutive pd pair on four words to
+30,000 letters, W-star built from its greedy rule (boundary band,
+P_k >= 1, peak envelope, S_N computed exactly at four marks by the
+carry recursion — finite scope, unboundedness is the analytic B3
+statement — exact per-block pd criterion, cylinder
 representatives by running T); and an independent implementation
 with exact q_d power tests, the peak envelope at every peak, the
 in-stretch cylinder bound, factor counts to K = 512 on a
@@ -74,7 +77,7 @@ predicate: pd depths tend to infinity. Constants: `λ = log₂(3/2)`,
 branches, so `x_k+1 ≤ (M+1)(3/2)^k`; with `2^{v_k} ≤ x_k+1`,
 
 ```
-A_k <= 3 log2(M+1) - (2 - 3 log2(3/2)) k = 3 log2(M+1) - 0.2450... k.
+A_k <= 3 log2(M+1) - (2 - 3 log2(3/2)) k = 3 log2(M+1) - 0.2451... k.
 ```
 
 Hence `A_k → −∞`, every suffix maximum is attained, and pd times recur beyond
@@ -216,10 +219,13 @@ among the `2ℓ` points `R_d^{−j}(0), R_d^{−j}(ξ_d)`: at most `2ℓ` cells.
 
 > **LEMMA C (trichotomy).** View W★ as alternating segments `1^{D_i}` and
 > `0(100)^{m_i}`. A window of length `K` meeting ≥ 3 segments contains a full
-> segment, and then its starting block's stretch has `d ≤ K + 5` (`D` is
-> nondecreasing; a full run gives `d ≤ D_j ≤ K`, a full gap gives
-> `q_{D_j} ≤ m_j ≤ K/3` hence `D_j < 0.81K + 5`). For `K ≤ 22` every window
-> meets ≤ 2 segments.
+> segment, and the stretch containing that full segment has `d ≤ K + 5` (a
+> full run gives `d = D_j ≤ K`; a full gap gives `q_{D_j} ≤ m_j ≤ K/3` hence
+> `D_j < 0.81K + 5`). The multi-segment count then sums per-stretch starts
+> over the fenced range `d ≤ K + 5`; the window's STARTING block's stretch is
+> not bounded (a window can start one symbol before a transition, inside a
+> stretch of arbitrarily large `d`) and no such bound is used. For `K ≤ 22`
+> every window meets ≤ 2 segments.
 
 > **LEMMA D (local windows).** Windows meeting ≤ 2 segments contribute at most
 > `2K + 3` factors over the whole word: `1^K`; ≤ 4 gap-interior patterns (the
@@ -255,7 +261,9 @@ among the `2ℓ` points `R_d^{−j}(0), R_d^{−j}(ξ_d)`: at most `2ℓ` cells.
 > W★ under `T`. Equivalently (the cylinder equivalence on the demand-law
 > page): W★'s least cylinder representatives are unbounded, and `ν(W★)` has
 > infinitely many nonzero binary digits. Since `DIV*(W★) ∧ H1(W★)`, **W★ is a
-> proved instance of TIF\*'s demand on L527's supply class**.
+> candidate-proof instance of TIF\*'s demand on L527's supply class** (the
+> rung is this theorem's own: candidate proof, tier 0, own chain — "proved
+> instance" is not claimed until the chain's verification cycles warrant it).
 
 *Proof.* `M = 0` realizes only the all-even word. For `M ≥ 1`:
 `x_n = P_n(M+S_n) ≥ P_n(1+S_n) → ∞` by `DIV*`, so the orbit's values are
@@ -419,9 +427,13 @@ locations.
 It does **not** cover all quadratic-complexity words or all of `DIV* ∧ H1`. At
 `a = 0` run depths are bounded and `H1` fails. L614's saturation word has
 linearly growing depths (violating clause 3), single-zero gaps (so it is not of
-the greedy form at all), and exponential height; it remains reverse-firing at
-every `K`, and this theorem does not touch it. Positive-entropy /
-exponential-height words remain outside by the CAP LAW. **No L527 map-gap
+the greedy form at all), and exponential height; this theorem does not touch
+it, and its reverse-firing behavior at every `K`, if retained, needs its own
+direct proof — the corrected cap law does not supply it. Genuine memberwise
+exponential lower bounds (height and complexity) localize possible firing to
+finitely many `K` (`K < K_0`, the corrected cap law's eventual finite
+localization); they do not place positive-entropy / exponential-height words
+outside at every `K`. **No L527 map-gap
 closure, no class-density statement, and no "reduction" label is claimed** — the
 fourth-lane identification stays an equivalent formulation.
 

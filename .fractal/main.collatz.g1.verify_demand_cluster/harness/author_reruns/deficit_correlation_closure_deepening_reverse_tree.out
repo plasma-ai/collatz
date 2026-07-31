@@ -1,0 +1,48 @@
+L=0: least residue u0=3577; ceiling endpoints=[]
+L=1: least residue u0=11630; ceiling endpoints=[]
+L=2: least residue u0=5815; ceiling endpoints=[]
+L=3: least residue u0=12749; ceiling endpoints=[]
+L=4: least residue u0=16216; ceiling endpoints=[]
+L=5: least residue u0=8108; ceiling endpoints=[]
+L=6: least residue u0=4054; ceiling endpoints=[]
+L=7: least residue u0=2027; ceiling endpoints=[(2027, 259456, 53991)]
+L=8: least residue u0=10855; ceiling endpoints=[]
+L=9: least residue u0=15269; ceiling endpoints=[]
+L=10: least residue u0=17476; ceiling endpoints=[]
+L=11: least residue u0=8738; ceiling endpoints=[(8738, 17895424, 3724007)]
+L=12: least residue u0=4369; ceiling endpoints=[(4369, 17895424, 3724007), (24052, 98516992, 20501223)]
+L=13: least residue u0=12026; ceiling endpoints=[(12026, 98516992, 20501223), (31709, 259760128, 54055655), (51392, 421003264, 87610087)]
+SCREEN L=7 u=2027 y=53991 start=107982 mod3=0: dead: no odd ancestor (only doubling, mod 3 stays 0)
+SCREEN L=11 u=8738 y=3724007 start=7448014 mod3=1: dead for V=5 compliance: immediate predecessor forced even, so last pre-design exit <=N-1 and Q<=3*3-2*2=5
+SCREEN L=12 u=4369 y=3724007 start=7448014 mod3=1: dead for V=5 compliance: immediate predecessor forced even, so last pre-design exit <=N-1 and Q<=3*3-2*2=5
+SCREEN L=12 u=24052 y=20501223 start=41002446 mod3=0: dead: no odd ancestor (only doubling, mod 3 stays 0)
+SCREEN L=13 u=12026 y=20501223 start=41002446 mod3=0: dead: no odd ancestor (only doubling, mod 3 stays 0)
+SCREEN L=13 u=31709 y=54055655 start=108111310 mod3=1: dead for V=5 compliance: immediate predecessor forced even, so last pre-design exit <=N-1 and Q<=3*3-2*2=5
+SCREEN L=13 u=51392 y=87610087 start=175220174 mod3=2: passes necessary screen: odd immediate predecessor exists
+FIRST potentially compliant endpoint: L=13, u=51392, z=421003264, post-delimiter y=87610087, continuation-start target=175220174
+N=27: reverse_states=4999 candidates=0 max_compliant_prefix=-1 best=[]
+N=28: reverse_states=6674 candidates=0 max_compliant_prefix=-1 best=[]
+N=29: reverse_states=8898 candidates=0 max_compliant_prefix=-1 best=[]
+N=30: reverse_states=11866 candidates=0 max_compliant_prefix=-1 best=[]
+N=31: reverse_states=15822 candidates=0 max_compliant_prefix=-1 best=[]
+N=32: reverse_states=21095 candidates=0 max_compliant_prefix=-1 best=[]
+N=33: reverse_states=28152 candidates=3 max_compliant_prefix=0 best=[(3885003147, 0), (3885003169, 0), (3885003177, 0)]
+N=34: reverse_states=37519 candidates=8 max_compliant_prefix=0 best=[(7770006281, 0), (7770006283, 0), (7770006295, 0), (7770006297, 0), (7770006305, 0)]
+N=35: reverse_states=50007 candidates=20 max_compliant_prefix=1 best=[(5180004187, 0)]
+N=36: reverse_states=66687 candidates=43 max_compliant_prefix=1 best=[(10360008411, 0), (31080025143, 0)]
+N=37: reverse_states=88951 candidates=84 max_compliant_prefix=1 best=[(62160050313, 0), (62160050587, 0)]
+N=38: reverse_states=118662 candidates=159 max_compliant_prefix=2 best=[(124320101259, 0)]
+N=39: reverse_states=158206 candidates=304 max_compliant_prefix=2 best=[(248640202519, 0)]
+N=40: reverse_states=210834 candidates=554 max_compliant_prefix=2 best=[(165760135259, 0), (165760135735, 0), (497280403867, 0), (497280406255, 0)]
+N=41: reverse_states=281056 candidates=969 max_compliant_prefix=2 best=[(110506756187, 0), (110506756839, 0), (331520270025, 0), (331520270695, 0), (331520271451, 0)]
+N=42: reverse_states=374723 candidates=1700 max_compliant_prefix=2 best=[(73671170791, 0), (221013514313, 0), (663040541391, 0), (663040541673, 0), (663040542811, 0)]
+N=43: reverse_states=499668 candidates=2935 max_compliant_prefix=3 best=[(147342342875, 0)]
+N=44: reverse_states=666216 candidates=4979 max_compliant_prefix=3 best=[(98228228583, 0)]
+N=45: reverse_states=888403 candidates=8284 max_compliant_prefix=3 best=[(65485485147, 0)]
+N=46: reverse_states=1184560 candidates=13653 max_compliant_prefix=2 best=[(130970970523, 0), (392912912359, 0), (3536216227815, 0), (3536216228583, 0), (3536216232423, 0)]
+N=47: reverse_states=1579446 candidates=22279 max_compliant_prefix=2 best=[(87313980375, 0), (785825824707, 0), (785825828699, 0), (2357477468891, 0), (2357477470043, 0)]
+N=48: reverse_states=2105771 candidates=35752 max_compliant_prefix=2 best=[(523883883145, 0), (523883883499, 0), (523883885799, 0), (1571651645927, 0), (1571651646695, 0)]
+N=49: reverse_states=2807761 candidates=56889 max_compliant_prefix=3 best=[(84869189024747, 0), (254607567074243, 0)]
+N=50: reverse_states=3743532 candidates=89459 max_compliant_prefix=3 best=[(56579459349831, 0), (56579459506267, 0), (169738378049495, 0)]
+NO full V=5 witness through N=50; 238074 odd size-qualified reverse candidates tested.
+PASS bounded modular/reverse-tree probe

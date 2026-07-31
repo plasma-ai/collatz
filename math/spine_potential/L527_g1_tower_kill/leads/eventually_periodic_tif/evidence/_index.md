@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-31T06:06:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence
@@ -33,6 +33,8 @@ exit nonzero at the named check.
 identity, the DIV* dichotomy, negativity with high-band ones, the
 prefixed formula in 24 cases, and the out-of-class witness — 5
 exit-determining checks.
+
+[[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate refutation-failed record for the whole PERTIF package.
 
 ***
 

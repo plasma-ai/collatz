@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T23:09:05Z
+updated: 2026-07-31T07:05:17Z
 ---
 
 # memory
@@ -82,6 +82,27 @@ defect and the 3.10 weld leads as promotion candidates
 PLAN 3.11 prices it; spawn at the first MANAGE after docket #6
 returns (two stewards in flight on overlapping ground is a
 cross-contamination risk). Deferral never becomes cancellation.
+
+[[verify_docket_8|verify_docket_8]]: The commissioning spec for this front's eighth pooled verify steward
+(verify_demand_cluster): the demand-law cluster (C0 coding chain,
+PROPOSITION W, Ψ_lock, THEOREM Q) + the carrier-weld/strata fidelity
+lot + the inherited spares. Status: RETURNED + GRADED ACCEPTED ×11 +
+steward RETIRED at MANAGE 3.13 ($66.46/$150; merged at 3b23dfc2;
+harness re-run LEGS=11 FAILURES=0 at the grading seat). Verdicts:
+FIDELITY + S1-UNDERCUT refutation-failed; the other nine
+refuted-as-stated — wave 1 on named defects, spares S2–S5 on the
+proved|0 L600/L601 (e) legs with the mathematics surviving. FREEZE
+LIFTED at this grading; repair queue = 3.14 REVIEW; L600 unlock row
+= docket #9 row 1.
+
+[[verify_docket_9|verify_docket_9]]: The staging spec for this front's ninth pooled verify steward: the
+L600 unlock row first, then the 3.13 lift-bit/theta wave (lift-bit
+law of record; surplus demand law; growing-gap theta kill R1/R2 +
+ramp Part A), the rows carried from dockets #7/#8, and
+band_return_seed_floors. Status: STAGING — prices at the PLAN after
+docket #8's grading; the root's pre-authorized independent cycle
+for R1 may pull the theta rows into the root's own wave. Deferral
+never becomes cancellation.
 
 ***
 

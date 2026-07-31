@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The below-side floor b(P) >= 5, hence m >= 30 (N1).
+"""Superseded helper: the observation-only floor b(P) >= 5.
 
 Machine-checkable support for the argument in NEW_RESULT.md:
 
@@ -10,8 +10,10 @@ Machine-checkable support for the argument in NEW_RESULT.md:
  (ii) the pumping certificate behind "a machine missing an observation has
       decidable halting": every run of every small missing-observation program
       is certified either "halts" or "provably never halts";
-(iii) the band arithmetic that turns (i)+(ii) into m >= 30 against the exact
-      floor 6b(P) and Kascak's 396.
+(iii) the historical band arithmetic from this weaker helper.
+
+This script is not the current endpoint carrier.  The package's
+`five_class_decidable_check.py` supplies the stronger b(P) >= 6 theorem.
 
 Usage:  python3 five_class_floor_check.py <u2_machine.json> <out_dir>
 
@@ -188,7 +190,8 @@ print(f"all five observations present: {len(census) == 5}")
 assert len(u2) == 278 and len(census) == 5
 
 # --- (iii) the band the residual now lives in ------------------------------
-print("\n--- (iii) the band the residual now lives in ---")
+print("\n--- (iii) superseded observation-only helper ---")
+print("CURRENT ENDPOINT: b(P) >= 6 is carried by five_class_decidable_check.py")
 B_MIN, KASCAK = 5, 396
 b_max_strict = (KASCAK - 1) // 6
 print(f"floor:  b(P) >= {B_MIN}  =>  m = 6*b(P) >= {6 * B_MIN}")
@@ -206,6 +209,8 @@ json.dump(
     {
         "part_i": report_i,
         "part_ii": report_ii,
+        "standing": "superseded_weaker_helper",
+        "current_endpoint_carrier": "five_class_decidable_check.py: b(P) >= 6",
         "b_lower_bound": B_MIN,
         "modulus_lower_bound": 6 * B_MIN,
         "kascak": KASCAK,

@@ -35,6 +35,11 @@ v_2 = 0, v_3 = q_r [m even] with zero exceptions; the (14,11) wall
 figures (excess 125,771 bits; unit-depth excess 46; gcd(K_{2,14},
 D_14) = 1); and the T-form j = 11 slack ladder. The CF ladder is
 certified in-run through index 17 (unimodularity and conductor sign
-alternation, exact). Receipts: `pairs.tsv` (one row per pair),
-`result.json`, hashes in `SHA256SUMS.txt`. Deterministic; floats never
-decide a verdict.
+alternation, exact); the default `--sign-through 17` reproduces the
+committed 18 conductor signs. The backend version is recorded in
+`result.json` (committed receipts: gmpy2 2.3.1), and split/sandwich/
+valuation exceptions gate the exit code (`status: exceptions`,
+exit 1). The c = 4 sandwich is checked on all 135/135 pairs.
+Receipts: `pairs.tsv` (one row per pair), `result.json`, hashes in
+`SHA256SUMS.txt` (exactly the committed files). Deterministic; floats
+never decide a verdict.

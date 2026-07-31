@@ -1,0 +1,37 @@
+route: anchor-batch generation; formula-reconstructed odd windows; direct all-later-score maxima
+bounds: seed_limit=3000 hop_cap=20000
+work: seeds=3013 anchors=49898 positive-Q windows=34004 O=0 windows=31360
+saturation skeletons:
+  seed=4294967295 anchors=63 windows=44 O0=35
+  seed=4294967293 anchors=64 windows=46 O0=37
+  seed=4294967291 anchors=68 windows=54 O0=49
+  seed=18446744073709551615 anchors=133 windows=97 O0=83
+  seed=18446744073709551613 anchors=134 windows=95 O0=83
+  seed=18446744073709551611 anchors=102 windows=74 O0=74
+  seed=340282366920938463463374607431768211455 anchors=229 windows=158 O0=128
+  seed=340282366920938463463374607431768211453 anchors=233 windows=163 O0=133
+  seed=340282366920938463463374607431768211451 anchors=263 windows=210 O0=187
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639935 anchors=411 windows=282 O0=244
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639933 anchors=420 windows=294 O0=253
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639931 anchors=375 windows=277 O0=244
+exact constant certificates:
+  c6_positive_19cubed_lt_32_times_6cubed: True
+  c_positive_3cubed_lt_2pow5: True
+  charge_ratio_gt_20: True
+  even_improvement_gt_409: True
+  kappa_gt_1_over_30_3pow5_lt_2pow8: True
+  log_bound_bases_N_1_to_4: True
+  log_bound_induction_step_at_4: True
+  log_induction_base_5cubed_lt_2_times_4cubed: True
+mutation/boundary failing inputs:
+  a_seed_9_necessity: {"Q": 7, "d": 1, "pd": false, "r": 0, "seed": 9}
+  boundary_d_O_zero_log_undefined: {"E": 1, "O": 0, "Q": 1, "exit_e": 1, "seed": 1, "source_i": 0, "source_r": 0, "tau": 1, "witness_i": 1, "witness_r": 2}
+  mutation_a_coefficient_5_to_4: {"d": 1, "i": 6, "q": 5, "seed": 27}
+  mutation_b_exponent_5tau_to_6tau: {"Q": 1, "i": 0, "left_mutated": 128, "right": 64, "seed": 1, "tau": 1}
+  mutation_b_rhs_8_to_4: {"i": 0, "left": 64, "right_mutated": 32, "seed": 1}
+  mutation_b_swap_O_E: {"E": 4, "O": 5, "i": 0, "left": 9759362080153725404735429688707691665086694015411231627120555851776000000000, "right_mutated": 2887429072269690728122067640697768919163116249990367025652538802176000000000, "seed": 1915}
+  mutation_c_even_base_32_to_64: {"E": 1, "i": 0, "seed": 1, "x_e": 2}
+  mutation_d_funding_cap_to_one: {"O": 2, "funding": "2552/2547", "i": 7, "seed": 27}
+  mutation_e_next_anchor_instead_of_next_pd: {"i": 7, "next_anchor": 8, "next_pd": 9, "seed": 27}
+rejected control: 5*tau -> 4*tau is monotone weaker; no failing input exists
+PASS all L578 finite identity, cap, canonical-witness, and telescope checks

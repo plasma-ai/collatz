@@ -57,6 +57,15 @@ countermodel to the old converse, and consistently records five Type-C entries,
 with L5/L118 retyped as inhabited Type-R domains. This is author repair and
 asserts no verification tier.
 
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refutation-failed** for the whole filed package: the typed portfolio and
+universal direction law; five Type-C rows and the L5/L118 Type-R correction;
+the balanced-branching Type-M ceiling, (Nd)-drop control, finite-modulus
+surviving ray, fixed-`C_1` discontinuous collapse; and the read-exemption
+boundary at its stated classification grade. This records one independent
+adversarial cycle. The lead remains tier 0; no promotion is asserted here.
+
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
 not consume L580. Any reading that makes L580's boundary instrument

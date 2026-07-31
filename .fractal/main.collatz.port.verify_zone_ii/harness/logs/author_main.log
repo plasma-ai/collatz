@@ -1,0 +1,376 @@
+== probe: two_rung_block
+[PASS] CHK-RUNG-PINS: both conductors, factorizations, phi values, and periods match pins; mutation=FIRES
+[PASS] CHK-FAMILY-COVERAGE: four indexed cosets exist at each rung and hover labels occupy only two; mutation=FIRES
+[PASS] CHK-ANCHOR-LATTICE: primitive dlog generators, exclusions, translates, and radii are exact; mutation=FIRES
+[PASS] CHK-LOW-LOCATIONS: route offsets reproduced; 1@370 is the exact dlog2(13) pole; mutation=FIRES
+[PASS] CHK-S1-KILL: 25@261 is a Zone-II D/64 chain head; 35@963 is instead Zone I; mutation=FIRES
+[PASS] CHK-S3-KILL: all four second-rung cosets have a v=6 Zone-II gap 7 < 32; mutation=FIRES
+[PASS] CHK-S2-PASS: M_{k,j}(v,W) <= min(P,ceil(PW/2^v)) in all 3,984 cells; mutation=FIRES
+[PASS] CHK-POISSON1-FAIL: raw Poisson cap fails 136>123 (key 1) and 3>2 (key 7); mutation=FIRES
+[PASS] CHK-ZERO-RUN: inverse-doubling zero runs and z_max formula hold on all 4,011,380 states; mutation=FIRES
+[PASS] CHK-VALUATION-EXCHANGE: b_s<D/2^v iff v2(b_{s-v})>=v at every tested state and threshold; mutation=FIRES
+[PASS] CHK-TWIN: -1 is outside <2> at both rungs; all twin profiles/lattices pair exactly; mutation=FIRES
+[PASS] CHK-DESCENT: 33363*7153+2^4=47*5077565 and 47 occurs at offset 1690; mutation=FIRES
+[PASS] CHK-CREATURE: the 27-cycle closes in key-1; its minimum residue 121789 is Zone I; mutation=FIRES
+[PASS] CHK-COVARIANCE: c=-1 co-scales every profile and anchor lattice; unscaled mutation fails; mutation=FIRES
+[PASS] CHK-ARTIFACT-CENSUS: 62,678 low rows, 3,984 count cells, and 344 unique anchors written; mutation=FIRES
+PASS: all 15 check families and their content mutations are exit-determining; artifacts written to /Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_zone_ii/.fractal/main.collatz.port.verify_zone_ii/tmp/execute/frozen/math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/output/two_rung
+== probe two_rung_block: PASS
+== probe: independent_critical
+[PASS] periods-and-quotients: {'periods': [1705, 1001140], 'keys': [[1, 5, 11, 29], [1, 7, 13, 73]]}
+[PASS] anchor-pins: {'radii': [17, 36], 'anchor_counts': [[36, 12, 36, 12], [68, 68, 56, 56]]}
+[PASS] route-and-S1: {1: (370, 0, 'I'), 3: (1082, 0, 'I'), 9: (89, 0, 'I'), 13: (740, 0, 'I'), 25: (261, 22, 'II'), 27: (801, 0, 'I'), 35: (963, 12, 'I'), 47: (1690, 27, 'II')}
+[PASS] W1-factor-two-and-raw-failures: {'key1-v12': 136, 'key7-v18': 3}
+[PASS] S3-gap-pins: {1: (7, 1302, 1309, 39959, 37187), 7: (7, 5800, 5807, 40217, 70211), 13: (7, 4353, 4360, 40149, 61507), 73: (7, 4625, 4632, 40101, 55363)}
+[PASS] affine-creature: {'minimum': (13, 121789, 1, 471154, 15, 471139), 'all_zone_I': True}
+[PASS] twin-and-descent: {'minus_one_in_H': [False, False], 'descent_lhs': 238645555, 'descent_rhs': 238645555}
+PASS: wrote /Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_zone_ii/.fractal/main.collatz.port.verify_zone_ii/tmp/execute/frozen/math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/output/independent_critical.json
+== probe independent_critical: PASS
+== probe: s2_refutation
+Refutation certificate for S2 (the zone_ii_statement lead), stdlib only
+S2 domain: 3 <= k <= 8, j in J_k, 1 <= v <= floor(log2 D_k), 1 <= W <= rho_k
+
+==========================================================================
+RUNG k=5:  (A,K) = (46,29)
+  D_k = |2^46 - 3^29| = 1738366812781   (41 bits)
+  claimed factorization {39409: 1, 44110909: 1}
+    product equals D_k: True
+    every claimed factor is prime (Miller-Rabin): True
+  phi(D_k) = 1738322662464
+  P_k = ord_{D_k}(2) = 36215055468
+    2^P_k = 1 mod D_k: True
+    minimal (2^(P/p) != 1 for every prime p | P_k): True
+    unit-quotient index [phi : P] = 48
+  rho_k = ceil(log2(D_k D_(k-1))) = 63   [2^62 < D_k D_(k-1) <= 2^63: True]
+  Q_k = [1, 5, 13, 139, 7153, 5077565];  units [1, 5, 13, 139, 7153, 5077565];  nonunit exclusions []
+  step vector (19, 12) is an earlier spine rung: True  -> mediant translate INCLUDED
+  anchor residues: 662
+  Zone-I residues (anchor * 2^delta, |delta| <= rho_k): 46034
+  WITNESS x = 7
+    x is odd: True;  gcd(x, D_k) = 1
+    deepest threshold with 2^v x < D_k:  v = 37   [2^37*7 = 962072674304 < D_k = 1738366812781: True; 2^38*7 >= D_k: True]
+    v is inside the stated range 1 <= v <= floor(log2 D_k) = 40: True
+    x * 2^-1  = 869183406394   in Zone-I cover: False
+    x         = 7   in Zone-I cover: False
+    x * 2     = 14   in Zone-I cover: False
+    => offsets  l(x)-1, l(x), l(x)+1  are all Zone II: True
+  CELL (k=5, v=37, W=2):   W is inside 1 <= W <= rho_k = 63: True
+    the two length-2 windows containing l(x) are [l(x)-1, l(x)] and [l(x), l(x)+1];
+    both lie wholly in Zone II, and both contain the 37-bad chain head x, so
+      M_{5,j}(37,2)  >=  2
+    S2's bound  min(P_k, ceil(P_k*2/2^37)) = min(36215055468, ceil(72430110936/137438953472)) = 1
+    ==> S2 REFUTED at this cell: 2 > 1 is True
+  CERTIFICATE VALID: True
+==========================================================================
+RUNG k=6:  (A,K) = (65,41)
+  D_k = |2^65 - 3^41| = 420491770248316829   (59 bits)
+  claimed factorization {19: 1, 29: 1, 17021: 1, 44835377399: 1}
+    product equals D_k: True
+    every claimed factor is prime (Miller-Rabin): True
+  phi(D_k) = 384601454150235840
+  P_k = ord_{D_k}(2) = 3433941554912820
+    2^P_k = 1 mod D_k: True
+    minimal (2^(P/p) != 1 for every prime p | P_k): True
+    unit-quotient index [phi : P] = 112
+  rho_k = ceil(log2(D_k D_(k-1))) = 100   [2^99 < D_k D_(k-1) <= 2^100: True]
+  Q_k = [1, 5, 13, 139, 7153, 5077565, 1738366812781];  units [1, 5, 13, 139, 7153, 5077565, 1738366812781];  nonunit exclusions []
+  step vector (19, 12) is an earlier spine rung: True  -> mediant translate INCLUDED
+  anchor residues: 1090
+  Zone-I residues (anchor * 2^delta, |delta| <= rho_k): 124648
+  WITNESS x = 7
+    x is odd: True;  gcd(x, D_k) = 1
+    deepest threshold with 2^v x < D_k:  v = 55   [2^55*7 = 252201579132747776 < D_k = 420491770248316829: True; 2^56*7 >= D_k: True]
+    v is inside the stated range 1 <= v <= floor(log2 D_k) = 58: True
+    x * 2^-1  = 210245885124158418   in Zone-I cover: False
+    x         = 7   in Zone-I cover: False
+    x * 2     = 14   in Zone-I cover: False
+    => offsets  l(x)-1, l(x), l(x)+1  are all Zone II: True
+  CELL (k=6, v=55, W=2):   W is inside 1 <= W <= rho_k = 100: True
+    the two length-2 windows containing l(x) are [l(x)-1, l(x)] and [l(x), l(x)+1];
+    both lie wholly in Zone II, and both contain the 55-bad chain head x, so
+      M_{6,j}(55,2)  >=  2
+    S2's bound  min(P_k, ceil(P_k*2/2^55)) = min(3433941554912820, ceil(6867883109825640/36028797018963968)) = 1
+    ==> S2 REFUTED at this cell: 2 > 1 is True
+  CERTIFICATE VALID: True
+==========================================================================
+RUNG k=7:  (A,K) = (84,53)
+  D_k = |2^84 - 3^53| = 40432553845953101497907   (76 bits)
+  claimed factorization {11: 1, 467: 1, 11979433: 1, 657030219467: 1}
+    product equals D_k: True
+    every claimed factor is prime (Miller-Rabin): True
+  phi(D_k) = 36678155575937188633920
+  P_k = ord_{D_k}(2) = 1146192361748037144810
+    2^P_k = 1 mod D_k: True
+    minimal (2^(P/p) != 1 for every prime p | P_k): True
+    unit-quotient index [phi : P] = 32
+  rho_k = ceil(log2(D_k D_(k-1))) = 134   [2^133 < D_k D_(k-1) <= 2^134: True]
+  Q_k = [1, 5, 13, 139, 7153, 5077565, 1738366812781, 420491770248316829];  units [1, 5, 13, 139, 7153, 5077565, 1738366812781, 420491770248316829];  nonunit exclusions []
+  step vector (19, 12) is an earlier spine rung: True  -> mediant translate INCLUDED
+  anchor residues: 1614
+  Zone-I residues (anchor * 2^delta, |delta| <= rho_k): 253614
+  WITNESS x = 7
+    x is odd: True;  gcd(x, D_k) = 1
+    deepest threshold with 2^v x < D_k:  v = 72   [2^72*7 = 33056565380087516495872 < D_k = 40432553845953101497907: True; 2^73*7 >= D_k: True]
+    v is inside the stated range 1 <= v <= floor(log2 D_k) = 75: True
+    x * 2^-1  = 20216276922976550748957   in Zone-I cover: False
+    x         = 7   in Zone-I cover: False
+    x * 2     = 14   in Zone-I cover: False
+    => offsets  l(x)-1, l(x), l(x)+1  are all Zone II: True
+  CELL (k=7, v=72, W=2):   W is inside 1 <= W <= rho_k = 134: True
+    the two length-2 windows containing l(x) are [l(x)-1, l(x)] and [l(x), l(x)+1];
+    both lie wholly in Zone II, and both contain the 72-bad chain head x, so
+      M_{7,j}(72,2)  >=  2
+    S2's bound  min(P_k, ceil(P_k*2/2^72)) = min(1146192361748037144810, ceil(2292384723496074289620/4722366482869645213696)) = 1
+    ==> S2 REFUTED at this cell: 2 > 1 is True
+  CERTIFICATE VALID: True
+==========================================================================
+RUNG k=8:  (A,K) = (149,94)
+  D_k = |2^149 - 3^94| = 6658797337875234031939788887132653648015943   (143 bits)
+  claimed factorization {7: 3, 30809: 1, 1765553: 1, 1009273943: 1, 353617911534038093791: 1}
+    product equals D_k: True
+    every claimed factor is prime (Miller-Rabin): True
+  phi(D_k) = 5707352081424667840533330547660526898846720
+  P_k = ord_{D_k}(2) = 2972579209075347833611109660239857759816
+    2^P_k = 1 mod D_k: True
+    minimal (2^(P/p) != 1 for every prime p | P_k): True
+    unit-quotient index [phi : P] = 1920
+  rho_k = ceil(log2(D_k D_(k-1))) = 218   [2^217 < D_k D_(k-1) <= 2^218: True]
+  Q_k = [1, 5, 13, 139, 7153, 5077565, 1738366812781, 420491770248316829, 40432553845953101497907];  units [1, 5, 13, 139, 7153, 5077565, 1738366812781, 420491770248316829, 40432553845953101497907];  nonunit exclusions []
+  step vector (65, 41) is an earlier spine rung: True  -> mediant translate INCLUDED
+  anchor residues: 3278
+  Zone-I residues (anchor * 2^delta, |delta| <= rho_k): 797818
+  WITNESS x = 11
+    x is odd: True;  gcd(x, D_k) = 1
+    deepest threshold with 2^v x < D_k:  v = 138   [2^138*11 = 3832940580997450852451451578111437133840384 < D_k = 6658797337875234031939788887132653648015943: True; 2^139*11 >= D_k: True]
+    v is inside the stated range 1 <= v <= floor(log2 D_k) = 142: True
+    x * 2^-1  = 3329398668937617015969894443566326824007977   in Zone-I cover: False
+    x         = 11   in Zone-I cover: False
+    x * 2     = 22   in Zone-I cover: False
+    => offsets  l(x)-1, l(x), l(x)+1  are all Zone II: True
+  CELL (k=8, v=138, W=2):   W is inside 1 <= W <= rho_k = 218: True
+    the two length-2 windows containing l(x) are [l(x)-1, l(x)] and [l(x), l(x)+1];
+    both lie wholly in Zone II, and both contain the 138-bad chain head x, so
+      M_{8,j}(138,2)  >=  2
+    S2's bound  min(P_k, ceil(P_k*2/2^138)) = min(2972579209075347833611109660239857759816, ceil(5945158418150695667222219320479715519632/348449143727040986586495598010130648530944)) = 1
+    ==> S2 REFUTED at this cell: 2 > 1 is True
+  CERTIFICATE VALID: True
+==========================================================================
+SUMMARY
+  rung k=5: certificate valid = True
+  rung k=6: certificate valid = True
+  rung k=7: certificate valid = True
+  rung k=8: certificate valid = True
+
+S2 IS FALSE AS POSED.  It fails at every spine rung it quantifies
+over beyond the two that were enumerated (k = 5, 6, 7, 8).
+== probe s2_refutation: PASS
+== probe: rung5_exact_deep
+rung 5:  D = 1738366812781   P = 36215055468   rho = 63
+  2^P mod D = 1 (must be 1)
+  anchors 662, Zone-I cover 46034 residues
+  BSGS built: step size 190303, table 190303 entries
+
+v=40: 1 heads [1]
+       partitioned into 1 coset classes: [[1]]
+       class [1]: 0 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+
+v=39: 2 heads [1, 3]
+       partitioned into 1 coset classes: [[1, 3]]
+       class [1, 3]: 0 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+
+v=38: 3 heads [1, 3, 5]
+       partitioned into 2 coset classes: [[1, 3], [5]]
+       class [1, 3]: 0 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [5]: 0 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+
+v=37: 6 heads [1, 3, 5, 7, 9, 11]
+       partitioned into 4 coset classes: [[1, 3, 9], [5], [7], [11]]
+       class [1, 3, 9]: 0 of 3 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [5]: 0 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [7]: 1 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=63 M=63 > bound 17   (margin 46)
+          S2' holds on every W = 1..rho
+       class [11]: 1 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=63 M=63 > bound 17   (margin 46)
+          S2' holds on every W = 1..rho
+
+v=36: 13 heads [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+       partitioned into 7 coset classes: [[1, 3, 9], [5, 15], [7, 21], [11, 19], [13, 23], [17], [25]]
+       class [1, 3, 9]: 0 of 3 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [5, 15]: 0 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [7, 21]: 2 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=63 M=126 > bound 34   (margin 92)
+          S2' VIOLATED: W=63 M=126 > bound 63   (margin 63)
+       class [11, 19]: 2 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=63 M=126 > bound 34   (margin 92)
+          S2' VIOLATED: W=63 M=126 > bound 63   (margin 63)
+       class [13, 23]: 1 of 2 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=62 M=62 > bound 33   (margin 29)
+          S2' holds on every W = 1..rho
+       class [17]: 1 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=62 M=62 > bound 33   (margin 29)
+          S2' holds on every W = 1..rho
+       class [25]: 1 of 1 heads in Zone II; ceil(P/2^v) = 1
+          S2  VIOLATED: W=62 M=62 > bound 33   (margin 29)
+          S2' holds on every W = 1..rho
+
+v=35: 25 heads [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49]
+       partitioned into 14 coset classes: [[1, 3, 9, 27], [5, 15, 45], [7, 21], [11, 19, 33], [13, 23, 39], [17], [25, 41], [29], [31], [35], [37], [43], [47], [49]]
+       class [1, 3, 9, 27]: 0 of 4 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [5, 15, 45]: 0 of 3 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [7, 21]: 2 of 2 heads in Zone II; ceil(P/2^v) = 2
+          S2  VIOLATED: W=63 M=126 > bound 67   (margin 59)
+          S2' holds on every W = 1..rho
+       class [11, 19, 33]: 3 of 3 heads in Zone II; ceil(P/2^v) = 2
+          S2  VIOLATED: W=63 M=189 > bound 67   (margin 122)
+          S2' VIOLATED: W=63 M=189 > bound 126   (margin 63)
+       class [13, 23, 39]: 1 of 3 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [17]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [25, 41]: 2 of 2 heads in Zone II; ceil(P/2^v) = 2
+          S2  VIOLATED: W=63 M=126 > bound 67   (margin 59)
+          S2' holds on every W = 1..rho
+       class [29]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [31]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [35]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [37]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [43]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [47]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [49]: 1 of 1 heads in Zone II; ceil(P/2^v) = 2
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+
+v=34: 51 heads [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77, 79, 81, 83, 85, 87, 89, 91, 93, 95, 97, 99, 101]
+       partitioned into 21 coset classes: [[1, 3, 9, 27, 81], [5, 15, 45, 79], [7, 21, 63], [11, 19, 33, 57, 99], [13, 23, 39, 69], [17, 51, 65], [25, 41, 75, 101], [29, 87], [31, 93], [35, 59, 83], [37], [43], [47], [49], [53], [55, 95], [61, 77], [67], [71], [73, 85], [89, 91, 97]]
+       class [1, 3, 9, 27, 81]: 0 of 5 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [5, 15, 45, 79]: 1 of 4 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [7, 21, 63]: 3 of 3 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=189 > bound 133   (margin 56)
+          S2' holds on every W = 1..rho
+       class [11, 19, 33, 57, 99]: 5 of 5 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=315 > bound 133   (margin 182)
+          S2' VIOLATED: W=63 M=315 > bound 189   (margin 126)
+       class [13, 23, 39, 69]: 2 of 4 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [17, 51, 65]: 3 of 3 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=189 > bound 133   (margin 56)
+          S2' holds on every W = 1..rho
+       class [25, 41, 75, 101]: 4 of 4 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=252 > bound 133   (margin 119)
+          S2' VIOLATED: W=63 M=252 > bound 189   (margin 63)
+       class [29, 87]: 2 of 2 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [31, 93]: 2 of 2 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [35, 59, 83]: 3 of 3 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=189 > bound 133   (margin 56)
+          S2' holds on every W = 1..rho
+       class [37]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [43]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [47]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [49]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [53]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [55, 95]: 2 of 2 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [61, 77]: 2 of 2 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [67]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [71]: 1 of 1 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [73, 85]: 2 of 2 heads in Zone II; ceil(P/2^v) = 3
+          S2  holds on every W = 1..rho
+          S2' holds on every W = 1..rho
+       class [89, 91, 97]: 3 of 3 heads in Zone II; ceil(P/2^v) = 3
+          S2  VIOLATED: W=63 M=189 > bound 133   (margin 56)
+          S2' holds on every W = 1..rho
+
+== probe rung5_exact_deep: PASS
+== probe: rung5_bsgs_crosscheck
+  [PASS] anchor value census is 662 (matches both inherited passes)
+  [PASS] BSGS step m=190303 covers [0,P): m*m >= P
+  [PASS] v=36 candidate heads are the 13 odd values 1..25
+class of 7 at v=36:
+  [PASS]   class [7, 21] (21 = 7*3 with 3 in <2>; the other 11 candidates rigorously not in this coset)
+  [PASS]   both heads Zone II
+  [PASS]   M(63) = 126 exactly (= W * N^II with N^II = 2)
+  [PASS]   S2 dead: 126 > min(P, ceil(63P/2^36)) = 34
+  [PASS]   S2' (repair) dead: 126 > 63*ceil(P/2^36) = 63
+  [PASS]   identity M(W) = W * N^II for every W = 1..63
+class of 13 at v=36 (mixed):
+  [PASS]   class [13, 23]
+  [PASS]   exactly 1 of 2 heads Zone II
+  [PASS]   M(62) = 62 exactly; S2 dead: 62 > bound 33
+  [PASS]   S2' attained, not violated, at every W (Zone-I head contributes 0)
+  [PASS]   identity M(W) = W * N^II for every W = 1..63
+  [PASS] v=34 candidate heads are the 51 odd values 1..101
+class of 11 at v=34:
+  [PASS]   class [11, 19, 33, 57, 99]
+  [PASS]   all 5 heads Zone II
+  [PASS]   M(63) = 315 exactly (= 63 * 5)
+  [PASS]   S2 dead: 315 > min(P, ceil(63P/2^34)) = 133
+  [PASS]   S2' (repair) dead: 315 > 63*ceil(P/2^34) = 189
+  [PASS]   identity M(W) = W * N^II for every W = 1..63
+class of 7 at v=37 (the certificate's cell):
+  [PASS]   class [7] alone among v=37 candidates
+  [PASS]   M(2) = 2 exactly, matching the certificate's M >= 2 at bound 1
+
+RUNG5 BSGS CROSSCHECK: ALL CHECKS PASS
+== probe rung5_bsgs_crosscheck: PASS
+zone_ii_statement evidence: ALL PROBES PASS

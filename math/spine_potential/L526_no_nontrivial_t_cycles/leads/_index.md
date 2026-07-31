@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T23:11:21Z
+updated: 2026-07-31T07:04:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -33,11 +33,14 @@ mechanism -- survivors of the exact descent+budget cuts are
 Cramer-tilted meanders at the corner's own density 1/log2(3), their
 kill price obeys an exact Wald first-passage identity, and five
 recorded production numbers reproduce from the two-parameter
-fluctuation model with zero fitted constants. An instrument offer to
-the return-time census route's owner: the posed one-page
-optional-stopping note plus the monotone (v,B)-grid sandwich would
-upgrade the census price curve -- the corner's purchase bar of record
--- from sampled to theorem-grade. Lead language throughout.
+fluctuation model with zero fitted constants. The (v,B)-grid half of
+the instrument offer is adjudicated: no multiplicative bridge of
+either sign exists (exact integer witnesses), and the census growth
+exponent has a candidate exact determination H_2(log_3 2) with
+certified band 1.9318130 < mu < 1.9318132 (evidence landed under
+evidence/). The one-page optional-stopping note remains the missing
+half for a theorem-grade census price curve. Lead language
+throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in
@@ -65,6 +68,18 @@ by x2, x3) is exactly the two finite-place directions, and the archimedean line
 integer coefficients absorb expansion. The reopening condition is priced as
 impossibility inside the valuation framework. Tier-0 context.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/_index|certificate_admission_price/]]: The one-prime certificate that closes the (7, 5) census is
+cell-specific, and its availability has an exact price: a prime
+ell | D_r admits a certifying phase iff the largest cyclic gap of
+the pin support mod ell exceeds the realized window W, so
+ell > |S|*W suffices and ell <= W forbids. Measured witnesses:
+the Delta > 0 cells (7, 5) and (9, 5) share the conductor D_5 and
+so share P, G, ord_P(G) and the index exactly, yet at their own
+realized windows (7, 5) misses and (9, 5) hits with 330,805
+in-window triples; at the Delta > 0 cell (9, 6) NO phase certifies
+at all. Fixed-divisor orbit/order data therefore cannot force the
+miss.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]:
 Open lead: L153(d), kernel-held, proves a non-root closed +1 backward-chain
 relation EQUIVALENT to a nontrivial 3n+1 cycle, stated in the domain-retaining
@@ -90,6 +105,17 @@ exactly that. Piecewise translations of a Cantor set are the habitat of
 Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index|linear_form_kernel/]]: Expanded over the state interval instead of the sites, the whole
+fixed-defect census is one integer vector plus a bounded
+perturbation pushed through a single Z-linear form
+Phi(n) = beta * SUM_z n_z G^z (mod D_r).  Its kernel is a lattice of
+determinant ell in dimension |I|; at (7, 5) that is determinant
+44,835,377,399 in dimension 46, Gaussian shortest length about 1.70,
+and all 505 census collisions are minimal-length kernel vectors
+realising the conductor identities.  Reformulation, equivalent; the
+forcing instrument it opens is geometry of numbers, not exponential
+sums.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: No published effective theorem forces a large prime factor of
 2^A - 3^K uniformly at mixed near-critical exponents: fixed-form

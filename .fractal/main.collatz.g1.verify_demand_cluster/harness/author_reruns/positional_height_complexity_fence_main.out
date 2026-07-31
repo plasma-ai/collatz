@@ -1,0 +1,109 @@
+== L1: H_w computed three independent ways ==
+PASS L1 family a=1,b=20 (= W-star): three routes to H_w agree -- 401 values
+PASS L1 family a=3/2,b=20: three routes to H_w agree -- 401 values
+PASS L1 fibonacci: three routes to H_w agree -- 401 values
+PASS L1 L614 d0=4: three routes to H_w agree -- 401 values
+PASS L1 pseudorandom s=7: three routes to H_w agree -- 401 values
+PASS MUTATION FIRED L1 mutant carry recursion (3C -> C) disagrees
+
+== L2: LEMMA 1 exact ceiling  3^{O_N} + C_N + 2^N <= 2*3^N ==
+PASS L2 family a=1,b=20 (= W-star): ceiling holds at every N <= 600 -- no violation
+PASS L2 family a=3/2,b=20: ceiling holds at every N <= 600 -- no violation
+PASS L2 fibonacci: ceiling holds at every N <= 600 -- no violation
+PASS L2 L614 d0=4: ceiling holds at every N <= 600 -- no violation
+PASS L2 pseudorandom s=7: ceiling holds at every N <= 600 -- no violation
+PASS L2 all-ones word attains the ceiling exactly -- max ratio = 1
+PASS MUTATION FIRED L2 mutant ceiling constant 2 -> 1 is violated
+
+== L3: inequality (2.1)  x_N <= M * H_w(N)  on real integer T-orbits ==
+PASS L3 seed 1: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 1
+PASS L3 seed 1: H_w IS the orbit (M=1 case of (0.1))
+PASS L3 seed 3: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 3
+PASS L3 seed 7: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 7
+PASS L3 seed 27: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 27
+PASS L3 seed 703: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 703
+PASS L3 seed 1000001: x_N <= M*H_w(N) at every N <= 220 -- max ratio = 1000001
+PASS MUTATION FIRED L3 mutant envelope M -> M-1 is violated on seed 27
+
+== L4: COROLLARY 3 fires on the family, exact least K ==
+PASS L4 a=1/2,b=20: exact surrogates for (A*lambda, C_B) -- d=1 >= a*lambda, 2^14 >= C_B
+PASS L4 a=1/2,b=20,M~2^0: positional fence fires -- least K = 52
+PASS L4 a=1/2,b=20,M~2^0: K-1 does NOT fire -- least K exact at 52
+PASS L4 a=1/2,b=20,M~2^20: positional fence fires -- least K = 74
+PASS L4 a=1/2,b=20,M~2^20: K-1 does NOT fire -- least K exact at 74
+PASS L4 a=1/2,b=20,M~2^100: positional fence fires -- least K = 158
+PASS L4 a=1/2,b=20,M~2^100: K-1 does NOT fire -- least K exact at 158
+PASS L4 a=1/2,b=20: positional cost <= log2(M) as stated -- (bits(M), K_mine, K_theirs) = [(1, 52, 52), (21, 74, 54), (101, 158, 137)]
+PASS L4 a=1/1,b=20: exact surrogates for (A*lambda, C_B) -- d=1 >= a*lambda, 2^14 >= C_B
+PASS L4 a=1/1,b=20,M~2^0: positional fence fires -- least K = 52
+PASS L4 a=1/1,b=20,M~2^0: K-1 does NOT fire -- least K exact at 52
+PASS L4 a=1/1,b=20,M~2^20: positional fence fires -- least K = 74
+PASS L4 a=1/1,b=20,M~2^20: K-1 does NOT fire -- least K exact at 74
+PASS L4 a=1/1,b=20,M~2^100: positional fence fires -- least K = 158
+PASS L4 a=1/1,b=20,M~2^100: K-1 does NOT fire -- least K exact at 158
+PASS L4 a=1/1,b=20: positional cost <= log2(M) as stated -- (bits(M), K_mine, K_theirs) = [(1, 52, 52), (21, 74, 54), (101, 158, 137)]
+PASS L4 a=3/2,b=20: exact surrogates for (A*lambda, C_B) -- d=1 >= a*lambda, 2^14 >= C_B
+PASS L4 a=3/2,b=20,M~2^0: positional fence fires -- least K = 52
+PASS L4 a=3/2,b=20,M~2^0: K-1 does NOT fire -- least K exact at 52
+PASS L4 a=3/2,b=20,M~2^20: positional fence fires -- least K = 74
+PASS L4 a=3/2,b=20,M~2^20: K-1 does NOT fire -- least K exact at 74
+PASS L4 a=3/2,b=20,M~2^100: positional fence fires -- least K = 158
+PASS L4 a=3/2,b=20,M~2^100: K-1 does NOT fire -- least K exact at 158
+PASS L4 a=3/2,b=20: positional cost <= log2(M) as stated -- (bits(M), K_mine, K_theirs) = [(1, 52, 52), (21, 74, 54), (101, 158, 137)]
+PASS L4 a=7/3,b=25: exact surrogates for (A*lambda, C_B) -- d=2 >= a*lambda, 2^17 >= C_B
+PASS L4 a=7/3,b=25,M~2^0: positional fence fires -- least K = 78
+PASS L4 a=7/3,b=25,M~2^0: K-1 does NOT fire -- least K exact at 78
+PASS L4 a=7/3,b=25,M~2^20: positional fence fires -- least K = 100
+PASS L4 a=7/3,b=25,M~2^20: K-1 does NOT fire -- least K exact at 100
+PASS L4 a=7/3,b=25,M~2^100: positional fence fires -- least K = 185
+PASS L4 a=7/3,b=25,M~2^100: K-1 does NOT fire -- least K exact at 185
+PASS L4 a=7/3,b=25: positional cost <= log2(M) as stated -- (bits(M), K_mine, K_theirs) = [(1, 78, 78), (21, 100, 79), (101, 185, 163)]
+PASS L4 a=3/1,b=20: exact surrogates for (A*lambda, C_B) -- d=2 >= a*lambda, 2^14 >= C_B
+PASS L4 a=3/1,b=20,M~2^0: positional fence fires -- least K = 74
+PASS L4 a=3/1,b=20,M~2^0: K-1 does NOT fire -- least K exact at 74
+PASS L4 a=3/1,b=20,M~2^20: positional fence fires -- least K = 97
+PASS L4 a=3/1,b=20,M~2^20: K-1 does NOT fire -- least K exact at 97
+PASS L4 a=3/1,b=20,M~2^100: positional fence fires -- least K = 182
+PASS L4 a=3/1,b=20,M~2^100: K-1 does NOT fire -- least K exact at 182
+PASS L4 a=3/1,b=20: positional cost <= log2(M) as stated -- (bits(M), K_mine, K_theirs) = [(1, 74, 74), (21, 97, 76), (101, 182, 160)]
+PASS L4 measured prefix complexity sits under 256(K+1)^2 -- {8: 17, 16: 33, 32: 119, 64: 564, 128: 1445}
+PASS MUTATION FIRED L4 mutant complexity bound 256(K+1)^2 -> (K+1) is violated
+
+== L5: COROLLARY 4 fires on a Sturmian word, exact least K ==
+PASS L5 Fibonacci (slope 1/phi = 0.618): prefix complexity is exactly K+1 for K < 60 -- consistent with the classical Sturmian value p(K)=K+1 (cited, not proved here)
+PASS L5 slope 1/sqrt(2) = 0.7071: prefix complexity is exactly K+1 for K < 60 -- consistent with the classical Sturmian value p(K)=K+1 (cited, not proved here)
+PASS L5 M~2^0: universal-ceiling fence fires -- least K = 4
+PASS L5 M~2^0: K-1 does NOT fire -- least K exact at 4
+PASS L5 M~2^20: universal-ceiling fence fires -- least K = 53
+PASS L5 M~2^20: K-1 does NOT fire -- least K exact at 53
+PASS L5 M~2^100: universal-ceiling fence fires -- least K = 245
+PASS L5 M~2^100: K-1 does NOT fire -- least K exact at 245
+PASS L5 hand-checkable instance: 3^5 = 243 < 256 = 4^4 gives K=4 at M=1 -- 3^5=243 < 4^4=256
+PASS MUTATION FIRED L5 mutant slope 2 > kappa=1.7095 never fires (hypothesis is load-bearing)
+
+== L6: L614's saturation word does NOT satisfy (F) -- the fence must not claim it ==
+PASS L6 L614 word: log2(H*(p(K))/2^K) rises without bound -- (F) FAILS -- (K, p(K), log2 ratio) = [(8, 12, -3), (12, 33, 2), (16, 63, 10), (20, 101, 24), (24, 147, 42), (28, 201, 65)]
+PASS L6 L614 word: at M = 2^64 the firing inequality HOLDS at every tested K (no exclusion) -- consistent with L614's filed all-K obstruction
+PASS L6 L614 word has exponential positional height (Cor. 3 hypothesis fails) -- log2 H(N)/N ~ [0.5, 0.522, 0.5395, 0.5515, 0.5573]
+PASS MUTATION FIRED L6 mutant: the family word FAILS the exponential-height signature that L614 passes -- log2 H(N)/N ~ [0.008, 0.0022, 0.003]
+
+== L7: DIV* status measured, never assumed ==
+     family a=1,b=20 (= W-star): sup H at N=1000..6000 grows = True, log2 sup H = [19, 21, 22, 23]
+     family a=3/2,b=20: sup H at N=1000..6000 grows = True, log2 sup H = [20, 22, 24, 25]
+     Fibonacci (slope 0.618 < 0.6309): sup H at N=1000..6000 grows = True, log2 sup H = [4, 4, 4, 4]
+     Sturmian (slope 0.7071 > 0.6309): sup H at N=1000..6000 grows = True, log2 sup H = [123, 243, 485, 726]
+     L614 d0=4: sup H at N=1000..6000 grows = True, log2 sup H = [522, 1079, 2206, 3344]
+     pseudorandom s=7: sup H at N=1000..6000 grows = False, log2 sup H = [8, 8, 9, 9]
+PASS L7 FINDING A: the Fibonacci word's positional height stays BOUNDED, so it is NOT a DIV* word -- Cor. 4 does not apply to it -- sup H over 6000 letters = 31.6104
+PASS L7 FINDING B: the slope-1/sqrt(2) Sturmian word IS DIV* (positional height grows exponentially) and has p(K) = K+1 < kappa*K -- so Cor. 4's sub-kappa stratum is INHABITED by a continuum of Sturmian slopes above 1/log2(3) -- log2 sup H = [123, 243, 485, 726]
+
+== L8: does H1 force superlinear complexity?  (the vacuity question) ==
+PASS L8 the tested Sturmian words have BOUNDED maximal runs, so they fail H1 -- max run = [('Sturmian 1/sqrt(2)', 3), ('Fibonacci', 2)]
+PASS L8 the family word's p(K)/K is strictly increasing for K <= 128 on a 30,000-letter prefix -- superlinear complexity -- p(K)/K = {16: 2.062, 32: 3.719, 64: 8.812, 128: 11.289, 256: 11.164}
+PASS L8 the K=256 dip above is PREFIX TRUNCATION, not a complexity plateau: a 4x longer prefix strictly increases p(256) -- p(256) = 2858 on 30k letters, 3783 on 120k letters (p(256)/256 rises 11.164 -> 14.777)
+     OPEN QUESTION recorded (not claimed here): if H1 forces p(K)/K -> infinity,
+     then Cor. 4's sub-kappa branch -- and the published kappa floor -- are
+     VACUOUS on L527's supply class, and only Cor. 3 does work there.
+
+checks=76 mutations=6 failures=0
+ALL LEGS GREEN

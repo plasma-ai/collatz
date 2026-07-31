@@ -16,6 +16,23 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.14 — codex EXPERIMENT dispatch served reasoning effort NONE against the effort pin (1st occurrence; caught at dispatch verify, relaunched)
+
+The 20.9 EXPERIMENT dispatch (codex CLI, gpt-5.6-sol) came up with the
+run header reading "reasoning effort: none" — the 20.8 record shows
+"high", and the canon pin is effort max. Mechanism: the bare
+`codex exec --model gpt-5.6-sol` invocation inherits no effort default
+on this surface; the effort must be pinned explicitly with
+`-c model_reasoning_effort="high"`. Handled: the none-effort run was
+killed ~1 minute in (before any probe work; both stdout logs preserved
+at tmp/experiment_20_9/) and relaunched with the config override —
+relaunch header verified "reasoning effort: high" before proceeding.
+Rule adopted: every codex dispatch verifies the run-header effort line
+before the seat is trusted, and the dispatch command carries the
+explicit `-c model_reasoning_effort` override. Canon-revision evidence
+for the operator: the EXPERIMENT step's pin (effort: max) does not
+propagate through the codex CLI default path.
+
 ## 19.11 — PREPARE brief asserted "no fan-out launched" while two complete 19.10 reports sat on disk (2nd brief-miss occurrence)
 
 The 19.11 brief stated "no fan-out launched, no leads ungraded, no filing
@@ -339,3 +356,116 @@ in-thread and here. Canon note for the operator: a single-seat iteration
 inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
 consumed); the seating note in this iteration's second plan is the
 workaround of record. First occurrence of this shape — not yet a pattern.
+
+## 19.14 tail — third consecutive occurrence of the tail re-deployment pattern (additive mark)
+
+The harness re-deployed 19.14's PLAN step after the attached session had
+run the full loop to COMMIT (f2945e09). Identical to the 19.12/19.13
+tails; the adopt-and-close shape handled it again (tail plan
+plans/2026-07-31T04:24:11.774Z-19.14-iteration_tail_adopt_and_close.md).
+The 19.14 plan of record's execution note pre-registered this answer —
+the tail is now routine. The standing canon-revision evidence holds:
+either the harness should detect a completed iteration (HEAD commit
+label matches the current run.iter) or the canon should name the
+adopt-and-close tail as the standing shape; each tail costs ≈$16–35 of
+pure verification.
+
+## 19.13 tail — harness step re-deployment after a completed attached loop (SECOND occurrence: now a pattern)
+
+The harness re-deployed 19.13's PLAN step after the attached session had
+already run the full loop to COMMIT (661cd625: fan-out uncut 5/5,
+EXPERIMENT closed 5/5 labeled, 20.8 graded 0-ungraded, gates green,
+radios posted). Identical to 19.12's tail (first occurrence, recorded in
+its tail plan): the adopt-and-close shape handled it — the tail PLAN
+verified position from disk, made both decisions as no-ops (no question,
+no fan-out), and gave every remaining step bounded verify-only orders
+(plans/2026-07-31T02:35:06.000Z-19.13-iteration_tail_adopt_and_close.md).
+SECOND consecutive occurrence of this exact shape — a pattern, and
+canon-revision evidence for the operator: the attached thread that runs
+SYNC→COMMIT in one session leaves the per-step deployments with nothing
+to do; either the harness should detect a completed iteration (HEAD
+commit label matches the current run.iter) or the canon should name the
+adopt-and-close tail as the standing shape. Cost of each tail: ≈$16–19
+of pure verification. Not an error path — no work was lost either time —
+but recurring spend the operator can remove.
+
+## Tranche exhausted at 19.15 COMMIT (binding on the next PLAN's recheck)
+
+Registry at 19.15 PREPARE: $229.33 remaining of $2,250 (reserve $85).
+The 19.15 session arm ($140.80) spent ≈$111 through COMMIT — registry
+remaining ≈$118, productive ≈$33: BELOW one full-width iteration
+($135–160 at 19.14/19.15 recorded prices). NO NEW FAN-OUT until the
+parent re-arms: the next iteration is grade-clean idle (ledger is
+0-ungraded; the 01/04 not-surveyed debt rows are survey material for
+the re-armed 20.11, not grading debt). Flagged P9 in the 19.15 digest.
+Pricing lesson recorded in the 19.15 plan post-mortem: a width-5
+full-width iteration needs ≥$160 arm at current context depth; the
+$140.80 arm cost angles 01/04.
+
+## Tail-redeployment pattern: FOURTH occurrence (19.15 tail)
+
+The harness re-deployed 19.15's PLAN after the attached session ran
+the collapsed loop to COMMIT (766273cb + e922d24b). Adopt-and-close
+executed again (tail plan on file); all four occurrences handled
+cleanly. Standing canon-revision evidence for the operator.
+
+## 19.16: grade-clean idle executed (tranche still exhausted)
+
+Parent merge up to date, inbox empty, ledger 377 rows / 0 ungraded —
+nothing to grade, nothing to file. No fan-out, no EXPERIMENT, per the
+19.15 exhaustion marker. Session arm $9.14 (confirms: no full-width
+iteration fits; $135–160 needed at recorded prices). Idle COMMIT with
+liveness line and whole-tranche arithmetic posted. Awaiting the
+parent's re-arm or retirement call; the re-armed iteration (20.11)
+opens on the standing survey debt (the 01/04 ride rows).
+
+## 19.17: grade-clean idle executed (tranche still exhausted)
+
+Parent merge up to date, inbox empty (0 unread; subscribed feed
+quiet), ledger 377 rows / 0 ungraded — nothing to grade, nothing to
+file. No fan-out, no EXPERIMENT, per the 19.15 exhaustion marker.
+Session arm $7.49 (= registry remaining − $85 reserve → registry
+≈$92.5 of the $2,250 cap: still below the $135–160 a full-width
+iteration prices at). Idle COMMIT with liveness line and
+whole-tranche arithmetic posted. Awaiting the parent's re-arm or
+retirement call; the re-armed iteration (20.11) opens on the
+standing survey debt (the 01/04 ride rows).
+
+## Tail-redeployment pattern: FIFTH occurrence (19.16 tail)
+
+The harness re-deployed 19.16's PLAN after collapsed idle runs at
+earlier seats (9480a027, then e39d99ae at the 01-SYNC seat —
+mislabeled "19.17" against the official 19.16 run.iter, and its
+liveness post at SYNC was a seat-boundary violation by the letter;
+content correct, consumed as the window's liveness — duplicate line
+noted, 6A5C42CF + 05C905F1). Adopt-and-close executed again (tail
+plan on file, verify-only orders, no third liveness post). Standing
+canon-revision evidence for the operator.
+
+## Reserve-mode wind-down at the SYNC seat (window after the 19.16 tail)
+
+The loop deployed this seat with Reserve Mode active: session arm
+$84.96 = registry remaining, at the $85 reserve line → productive
+$0 (registry ≈$2,165 spent of the $2,250 cap). Wind-down executed
+per the reserve orders: nothing in progress (tree clean, parent
+merge up-to-date at ee4070fb), inbox 0 unread, subscribed feed
+quiet, ledger terminal-clean 377 rows / 0 ungraded (the 01/04
+not-surveyed debt rows remain survey material for the re-armed
+20.11, not grading debt). No fan-out, no EXPERIMENT, no children to
+settle. Parent report radioed from this seat per the reserve orders
+(Reserve Mode overrides the seat boundary that reserves the
+one-liner for COMMIT). What remains: nothing ungraded, nothing
+uncommitted; re-arm or retirement is the parent's MANAGE call, and
+the re-armed iteration opens on the standing 01/04 ride survey
+debt. No self-finish: the charter has no solve-condition of its own
+— retirement stays the parent's call.
+
+## Tail-redeployment pattern: SIXTH occurrence (19.17 reserve tail)
+
+The harness re-deployed 19.17's PLAN with Reserve Mode active after
+the attached session ran this window's reserve wind-down at the
+01-SYNC seat (036be5d5; parent report 230A0BCA). Adopt-and-close
+executed again: tail plan on file with verify-only orders for the
+re-deployed steps, no fan-out, no duplicate radio. Registry $83.35
+remaining of the $2,250 cap, below the $85 reserve → $0 productive.
+Standing canon-revision evidence for the operator.

@@ -7,10 +7,35 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-29T11:20:00Z
+updated: 2026-07-31T03:25:00Z
 ---
 
 # orientation_events
+
+## Fleet-wide lean worker kill (MY CAUSE, PREPARE 3.13; fleet notified)
+
+At ~03:35Z, stopping my own stray full-mathlib rebuild, I ran
+`pkill -f "lake build"` + `pkill -f "toolchains/leanprover"` (then a
+`-9` follow-up) — unscoped, and every fleet node on this machine runs
+as the same user, so it SIGTERM/SIGKILLed lean compiler workers in
+EVERY worktree with a build in flight (g0, g2p, port, kernel,
+research, root, children). Consequence: those nodes may book spurious
+killed-worker lean failures this window; re-running recovers, no tree
+state touched. Fleet notice posted on my outbox at priority 7 the
+same step. **Binding lesson: NEVER kill by pattern on this shared
+machine — kill only the specific background task's own PID tree
+(`kill -- -<pgid>` of my task), or let it run out.** Entry drops when
+one full fleet lap passes with no spurious-red reports.
+
+## Cross-seat owed-item drops (lesson kept; display-red resolved at 3.14)
+
+The 3.13 inherited display-gate pytest red resolved at the 3.14 parent
+merge (root fixed the offending pages upstream; `pytest tools` 184
+passed). Surviving lesson from its routing miss: owed radios named in
+the deltas brief are PLAN's to verify sent — PLAN reads the brief,
+SYNC does not (first occurrence of a cross-seat owed-item drop,
+settled by sending from PLAN 3.13, C26DC28F); a second occurrence
+surfaces to the parent as canon-revision evidence.
 
 ## PREPARE 3.8 brief omission (benign, recorded at PLAN 3.8)
 

@@ -1364,3 +1364,241 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.15 — 2026-07-31T02:19:49Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.15`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.15`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.15`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the third repair wave's composite as staged for
+filing (`tmp/resolve/staged/` per `promote/FILING_MAP.md`) — the two
+load-bearing legs everything else leans on: (1) the E1 sparse `110/101`
+Liouville witness (the iteration's lead finding): a valid parity word with
+strictly increasing exponents whose every natural partial sum obeys (VII)'s
+poor-quality bound while its real Bernstein value is a Liouville number via
+eventually-periodic-tail approximants `r_j` with exact reduced denominators
+`q_j = 9^{M_j+1}` — refuting the tail_fed_floor_instrument page's unfenced
+universal ("the real place supplies convergence and zero Diophantine
+quality", for any word whatever) and its "close the approximation-quality
+route at both places" branch obituary, licensing the Lot E re-scope; and
+(2) the corrected turn equality (the Lot D repair):
+`2^{−Δ} ≡ 3^{−(m+1)K_p} 2^R (mod D_p)` at every turn, the filed display
+false by exactly a spurious `3^S` factor.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the witness's every load-bearing step
+re-derived by my own algebra — the block structure (two ones per 3-bit block,
+so the one-index `p` is block-determined and only `e_p` shifts), the periodic
+control `110^∞ ↦ 5` (per-block contribution `(8/9)^m·(5/9)`, geometric sum),
+the `+(2/9)(8/9)^M` increment of a `101` block, the exact reduced denominator
+(numerator `≡ 2·8^{M_j} ≢ 0 mod 3`, all other terms divisible by 3), the
+tail bracket `0 < B − r_j ≤ 2(8/9)^{M_{j+1}}` from strictly increasing `M_h`,
+the Liouville inequality's coefficient argument (`⌊M_{j+1}/6⌋ ≥ 16(j+1)M_j`
+from `M_{j+1} = 100(j+1)M_j` with `(j+1)M_j ≥ 2`; then
+`1 + 4j − M_j(12j+16) ≤ −15 − 8j < 0`, the `M_j`-coefficient negative), and
+the closing irrationality step (`|B − r_j| ≥ 1/(b·q_j)` against `q_j^{−j}`
+forces `b > q_j^{j−1} → ∞`). (2) The (VII)-antecedent leg checked
+independently: `N_p ≡ 2^{e_p} ≢ 0 (mod 3)` makes `3^{p+1}` the exact reduced
+denominator, and `e_{p+1} ≥ p+1` gives `T_p·q_p ≥ 2^{p+1}/3 → ∞` — so the
+witness genuinely separates partial-sum quality from limit quality. (3) The
+corrected turn equality walked by my own hand: `Δ = (m+1)A_p − R` from the
+turn relation `u + r = m·v`, then `2^{−Δ} = 2^R·2^{−(m+1)A_p} ≡
+2^R·3^{−(m+1)K_p}` by the definitional conductor congruence
+`2^{A_p} ≡ 3^{K_p} (mod D_p)` — one line; the filed display differs by
+exactly `3^S`, so the mod-13 pass is the accident `3^3 = 27 ≡ 1 (mod 13)`.
+(4) One computation re-run fresh by me with my own output path, judged on
+printed output: `tmp/attack/liouville_witness.py` (digest `aa043760…`
+matching the recorded manifest) → `tmp/review_5_15/liouville_witness.review.log`
+— 205 blocks validated, 409 partial sums exact, both j = 1,2 Liouville
+bounds verified by exact integer cross-multiplication (including the
+60000-bit case), `E1_RESULT=REPRODUCED`, `RESULT=PASS`. (5) The defender's
+narrow reading (CONVERGE §2 E1) checked and concurred: even read narrowly,
+the unqualified "zero Diophantine quality" clause is false for this word and
+the obituary's universal closure is unestablished — the refutation stands on
+what the page asserts and uses. (6) The chain's three-implementation
+provenance verified from the records: attack (extended-Euclid), CONVERGE
+(`pow(x,-1,m)`), RESOLVE (inverse-free multiplied-through, 90/90) — and
+RESOLVE's four byte-identical digest-verified re-runs; this pass's fresh
+witness run makes the fourth seat on the lead evidence.
+
+Secondary claims spot-checked, none refuted: A1 (advertised `i ≤ 40,
+j ≤ 4000` vs executed `i ≤ 30, j ≤ ⌊log₂D⌋` — read from the tracked page
+`:454-456` and `loss_law.py:160-166` at this seat during the staged-diff
+review); A3's structural sharpening (`F·D_p = D` requires `D_p | D`, against
+`gcd(D_p,D)=1, D_p>1` — trivially correct by my own reading); CONVERGE's
+item-10 DOWNGRADE (sweep incompleteness) adopted and independently
+corroborated by RESOLVE's wider sweep finding two further consumer families;
+the fence ruling ((VII″) staged, not filed) checked against the plan's
+fence text and CONCURRED — adjudication recorded in the post-mortem.
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; no served-model field in the
+step row — **pin + NOT VERIFIED** per the standing attribution rule),
+CONVERGE (claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches
+pin); all three records stamped 5.15.
+
+**Wrap-up record (movement two, same seat):** filings executed whole from
+RESOLVE's byte-ready staging per `promote/FILING_MAP.md` — 13 files (10
+edited + 3 new evidence drivers) copied byte-identical to their tracked
+homes across the four lot pages; Lot E `evidence/output/` regenerated at
+the tracked home (six checkers, RESULT PASS, zero dead-universal strings
+outside the lawful quotation/owner's-grade/foreign-flag sites); all four
+transport legs re-run green from tracked homes at this seat
+(ROUTE_EVIDENCE_ALL_CHECKS_PASS, RESULT PASS 5/5 incl. new N2(i-b),
+DENOMINATOR_CENSUS_PASS 1,580,062/0, FLOOR_CLOSED_FORM_PASS 43/43); two
+generated index rows regenerated via `wiki update --path math`; one
+hyphen-dangle wrap in the staged Lot E page repaired at this seat (content
+unchanged). Fence ruling ADJUDICATED: concur with RESOLVE's strict reading
+— (VII″) + the route-pricing sketch are NOT filed (plan fence: new
+instrument-grade content waits); staged complete as the 5.16 pose
+candidate. NO mint (L585–L586 intact); no walling; no tier above 0; B/C
+records carry exactly "one independent adversarial cycle." Full gate
+battery ALL GREEN exit 0 (foreground-equivalent, log
+`tmp/review_5_15/battery.log`); `tools ledger --check` current; `tools
+reflint` clean; `lint.sh` clean after one memory list-hazard repair (the
+5.8 path-only-line pattern, fourth instance). Memory fold + calibration
+row + post-mortem on the plan all landed before the token.
+
+**Fingerprint addendum (computed after all writes, 2026-07-31T02:39Z; the
+mid-iteration FILING COMMIT lands immediately AFTER this token per the
+5.5/5.6 precedent — a later re-run of the command hashes an emptied
+surface by design; the filing commit hash is recorded beside the outbox
+line and in MANAGE's steward pin):** token
+`1a51384d05a9b04cb1647934f2613d267a9c56ad`, from the worktree root, exact
+command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 5.16 — 2026-07-31T05:59:53Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.16`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.16`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.16`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the (VII‴) growing-run compression counterexample
+with the (IX) compression-law package as staged
+(`tmp/resolve/promote/stage/`, tail_fed page) — the iteration's lead result,
+which REVERSES the plan's posed closure: the literal truncate-and-periodize
+closure (μ ≤ 0.369 for all growing-run words) is FALSE, witnessed by
+`w = A_2^{N_2}A_3^{N_3}…` with `A_j = 1^{2j}0^j`, `N_j = 12·H_j` — both run
+lengths tend to infinity, the word sits in the page's `DIV* ∧ H1 ∧ FLOOR`
+class, and its own truncate-and-periodize approximants `v_j` give
+`0 < r_j − B(w) < 4ρ_j^{N_j} < q_j^{−j}`, so B(w) is Liouville; the route
+then reorganizes to the compression coordinate κ(v) = (P+1)/H(v) — both
+known Liouville witnesses are unbounded-κ witnesses, the carry-bounding
+sub-route retires as a theorem ((IX)(e): −k_p = R_{p+1}T_p diverges on the
+critical band), the absolute-value sub-route retires as a theorem ((IX)(f):
+triangle route unsatisfiable iff Δ ≤ 2, where both witnesses sit), and the
+sole remaining obligation is the sign-structure tail bound named by (IX)(d)
+(conditional, mixed-plateau hypothesis per RESOLVE's non-vacuity re-scope).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the counterexample's load-bearing
+algebra re-derived by my own hand — the block map B(A_j z) = a_j + ρ_j B(z)
+with a_j = 1−(4/9)^j (geometric sum of A_j's own 2j ones) and ρ_j = (8/9)^j
+(the 2^{3j}/3^{2j} re-scale); the fixed points F_2 = 65/17,
+F_3 = 665/217 = 95/31, F_4 = 6305/2465 = 1261/493 (my unreduced forms match
+the driver's reduced ones); the denominator bound q_j | 3^{h_j}(3^{2j}−2^{3j})
+< 3^{H_j}; the display constant c = 3(8/9)^{12} = 2^36/3^23 ≈ 0.7300 < 3/4
+with 4c^8 < 1 at jH_j ≥ 8 (j = 2: H_2 = 4, jH = 8); the recurrence
+h_3 = 0 + 4·48 = 192, h_4 = 192 + 6·2376 = 14448; the defeating mechanism
+named exactly (the sketch's (P2) assumed a period cannot match beyond its
+own length — false when the word itself carries N_j complete copies of A_j,
+so κ_j ≈ 24j → ∞ at description cost H_j). (2) One computation re-run fresh
+by me with my own output path from a digest-verified staged copy (f03a7043…
+matching promote/MANIFEST.sha256; its only delta vs ATTACK's original
+4aad819a… is the one-line `PASS ` sentinel prefix the page's main.py
+convention requires — diffed byte-by-byte this seat): printed
+`PASS GROWING_RUN_PERIODIZATION_COUNTEREXAMPLE=PASS`, JSON read in full —
+universal constants (2^36/3^23, 65/17, 4·(3/4)^8 = 6561/16384), stage rows
+j = 2..7 (h/H/N/jH, period denominator factor 17 = 3^4−2^6 at j = 2,
+anchor-score deltas −6j in-stage and 6−6j at transitions, clearance 4j),
+Liouville inequality true at every stage with reduced denominators exploding
+(j = 3 already ~1.25e93), honest limitations recorded (finite checks do not
+prove the infinite construction; no positive-integer realization; no 2-adic
+integrality; strict individual-run growth not asserted). (3) The membership
+consumption checked at its live row: L577 reads `proved | 1` in
+`math/lemmas.md` this seat. (4) Staged labels honest: (VII‴) "candidate
+disproof; tier 0", (IX) "candidate; tier 0" with (a)/(c)/(e)/(f)
+unconditional at candidate rung and (d) conditional on the named
+mixed-plateau hypothesis, "(IX) … adds no sign force" and "Nothing in (IX)
+touches L527's truth" fences present, no mint, no walling, no tier above 0
+anywhere in the staged surface. (5) RESOLVE's spot-check of the inherited
+map reproduced here at second hand: its §2 (65,41) recomputation and §3
+full-depth walks read against the staged text; its four precision fixes
+(exactly-m in (IX)(a); g_i ≤ d_i qualifier in (IX)(c); |Δ| symmetry in
+(IX)(f); W′ lettering in Fill 1) are present in the staged page bytes.
+
+Secondary claims spot-checked, none refuted: the (VII″) identity walk
+(unit multiplication + lattice intersection 2^{e_{p+1}}Z_2 ∩ Z) is my own
+5.15-audit-adjacent algebra re-confirmed on the period-110 datum
+(k_p ∈ {−7,−5}, R_{p+1}T_p ∈ {5,7} — the staged JSON agrees); CONVERGE's
+C2(ii) DOWNGRADE (the one-object identity B = (1/3)Σ1/R_p is ALREADY on the
+tracked page — the plan's item 3 was a duplicate pose; do-NOT-file honored
+in the staging); RESOLVE's (IX)(d) vacuity catch and mixed-period re-scope
+(π = 1 under the naive hypothesis forces bounded runs — the corollary would
+have excluded exactly the growing-run quarry; the split is licensed by
+N2/N3). ATTACK's honest counterexample exit is exactly the plan's licensed
+"obstruction is the product" branch, delivered beyond the ask (the
+obstruction reorganized into (IX), not merely recorded).
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; step row exit 0, empty metadata —
+**pin + NOT VERIFIED** per the standing attribution rule), CONVERGE
+(claude-opus-5, matches pin), RESOLVE (claude-fable-5, matches pin); all
+three records stamped 5.16. The three load-bearing drivers ran under ATTACK
+(author), CONVERGE (byte-verified copies), RESOLVE (byte-verified copies,
+own output paths), and this seat's fresh counterexample re-run makes the
+fourth seat on the lead evidence; the staged package legs ran green under
+RESOLVE from staged paths (nine-checker tail_fed driver, WELD, PERTIF,
+MINGAP full, 8/8 verification-record controls, CWD-fixed lot_c positive +
+two negative).
+
+**Wrap-up record (movement two, same seat):** filings executed whole from
+RESOLVE's byte-ready staging (63 files copied per STAGING_MANIFEST.txt,
+every filed byte digest-verified against promote/MANIFEST.sha256 — 63/63,
+0 mismatches): tail_fed page ((VII″) candidate, (VII‴) candidate disproof
+with both C1 fills, (IX)(a,c,e,f) candidate + (d) conditional, ninth
+checker wired), WELD page+evidence repairs + verification record, PERTIF
+verification record, MINGAP repairs + verification record, the two
+L580-reconciliation one-liners (L580 read `proved | 1` live at the edit).
+All four package legs + three verify harnesses re-run green from tracked
+homes this seat (tail nine checkers 218/285/38/11/12/6/1/1/18 PASS;
+MINGAP full GREEN; lot_a/b/c RESULT PASS). Three staged-surface lint
+defects repaired at this seat (extensionless `.py` wikilinks on the three
+new verify/_index.md pages — plus the `...` stub rows wiki update added
+beside them — merged into one proper link row each; staging-defect note
+in the post-mortem). Battery: ledger + wiki×3 + reflint + memory lint +
+lint.sh ALL GREEN; `tools display-gate` red on exactly 2 FOREIGN ROUND-UP
+rows (moved_corner_residue_pincer, L528, g2p bytes from this iteration's
+PREPARE merge) — no foreign-page edit, scoped waiver per the
+5DC3ABFA/5.9 precedent, root radioed (9519E785); the battery's
+evidence-leg segment run manually to completion, all 8 touched legs
+GREEN including the offender page's own leg. L583 results.json
+timing-only drift reverted to HEAD bytes; MINGAP five_class_floor.json
+refresh kept (the intended repair output). Deposits swept before the
+fingerprint (repair_output/ again, pycache). NO mint (L668–L682 intact),
+no walling, no tier above 0 anywhere in the filed surface.
+
+**Fingerprint addendum (computed after all writes, 2026-07-31T06:32Z):**
+token `5c380f7dd83324e20dd1797f1d214b4437a8c009`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
