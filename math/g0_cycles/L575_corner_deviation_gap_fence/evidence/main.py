@@ -15,7 +15,7 @@ Runs the two independently written legs and exits 0 iff both do:
                               no float), the same caps re-derived from the
                               exact first-carry identity, plus the witness
                               that the superseded iterated formula is NOT an
-                              element upper bound (12 checks).
+                              element upper bound (13 checks).
 
 Standard library only.
 """

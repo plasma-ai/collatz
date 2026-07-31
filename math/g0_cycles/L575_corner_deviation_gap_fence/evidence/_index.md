@@ -11,7 +11,7 @@ desc: |
   than asserted as a literal comparison; 15 checks), and a
   no-shared-code re-derivation of every cap in pure integer
   arithmetic including the witness that the superseded iterated
-  bound is not an element upper bound (12 checks).
+  bound is not an element upper bound (13 checks).
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z

@@ -21,11 +21,11 @@ divisor law (section 4). L337(N1)/(N2)/(N6) record those results' prior
 corpus occurrences and are cited as lineage only, never as warrant (the
 N2 closed form is also identity (4) inside L372's tier-1 proof dossier,
 checked exactly at \(j=2..13\) by its evidence). No novelty is claimed
-for those inputs. Clauses verified by three independent implementations
-(different continued-fraction derivations, different \(\rho\) evaluations,
-same integers); a fourth, methodologically distinct check (exact rational
-elimination of the continuant from the \((\rho,D)\) pairs) rides the
-evidence.
+for those inputs. Clauses verified by the two preserved independent
+implementations — the author evidence (`evidence/main.py`) and the
+pool-3 verifier (`evidence/verify/`) — with a methodologically
+distinct cross-check (exact rational elimination of the continuant
+from the \((\rho,D)\) pairs) riding the evidence.
 
 **Sign-site.** The affine \(+1\) enters this transfer through \(\rho\), the
 Böhm--Sontacchi numerator that accumulates the branch carries;
