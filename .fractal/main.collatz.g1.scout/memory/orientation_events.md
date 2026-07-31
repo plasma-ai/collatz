@@ -430,3 +430,14 @@ iteration prices at). Idle COMMIT with liveness line and
 whole-tranche arithmetic posted. Awaiting the parent's re-arm or
 retirement call; the re-armed iteration (20.11) opens on the
 standing survey debt (the 01/04 ride rows).
+
+## Tail-redeployment pattern: FIFTH occurrence (19.16 tail)
+
+The harness re-deployed 19.16's PLAN after collapsed idle runs at
+earlier seats (9480a027, then e39d99ae at the 01-SYNC seat —
+mislabeled "19.17" against the official 19.16 run.iter, and its
+liveness post at SYNC was a seat-boundary violation by the letter;
+content correct, consumed as the window's liveness — duplicate line
+noted, 6A5C42CF + 05C905F1). Adopt-and-close executed again (tail
+plan on file, verify-only orders, no third liveness post). Standing
+canon-revision evidence for the operator.
