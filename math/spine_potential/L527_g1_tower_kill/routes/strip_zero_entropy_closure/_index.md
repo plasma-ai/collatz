@@ -323,3 +323,59 @@ Carrier note: this composition consumes the SAME filed exclusion law as
 the collision instruments (its carrier is height_complexity_collision);
 the band-to-digit exclusion is a different instrument and is not what
 fires here.
+
+## The (F) implication at the strip address: the class question answered, the residual priced
+
+The repair direction above poses (F) at the complexity address; the
+class question — does `p_w(K) = 2^{o(K)}` plus the one-sided margin
+force (F)? — is answered: **NO**, with the residual priced and the
+revival strata named. Candidate proofs on their own chain, tier 0;
+machine records under evidence/.
+
+- **The address is enemy-controlled.** Through the fence page's
+  THEOREM D′, (F) ⟺ `liminf_K [E_w(p_w(K)) − K] = −∞` up to o(K)
+  slack, and the evaluation address `p_w(K)` moves RIGHT under
+  complexity inflation that leaves the height skeleton pointwise
+  unchanged: equal-composition cells {100, 010} pump `p_w(K)` to
+  `2^{Θ(√K)}` at unchanged margin/height/DIV*/H1. The counterexample
+  class `W_F`: the greedy strip word above with density-1/3 spacered
+  cell corridors in its gaps, bits from a uniformly recurrent stream
+  of factor complexity `2^{Θ(√m)}` — zero entropy, c = 0, DIV*, H1
+  (tending), and `liminf H*_w(p_w(K))/2^K = +∞`. (F) fails at zero
+  entropy: the would-deliver cannot be bought at the (F) step for the
+  full zero-entropy class. Standing obligations for `W_F`: the
+  recurrent-stream citation or construction, the two-sided in-gap
+  factor supply, the infinite DIV* financing floor; the H1 and
+  stage-excess obligations carry a cell-control-independent candidate
+  derivation (evidence/h1_derivation.md), and the finite shadow is
+  exact at J = 20 / N = 10004 (evidence/wf_skeleton_probe.py — an
+  independent reconstruction matching stage excesses to four digits).
+- **Slow financed descent.** H1's re-anchor law forces the ladder
+  ARRANGEMENT in every slow descent but floors no descent rate — the
+  rungs may themselves carry the tending pd stream (the horn read in
+  the enemy's favor). On DIV*∧H1∧strip the ramp `E_w(N) ≥ N/ω(N)` is
+  achievable for every ω → ∞ (exchange law `E·h ≍ N` against the
+  word's own DIV* modulus), so the implication has counterexample
+  room at EVERY superlinear complexity — `2^{o(K)}` was never the
+  operative coordinate.
+- **The revival strata.** B1 (candidate, sharp on the bare strip):
+  strip ⟹ `E_w(N) ≤ N/(1+κ) + O(log N)`, κ = 1.70951 — excess is dug
+  at slope −1 before it is climbed at slope λ. B2 (candidate,
+  unconditional): strip + `liminf_K p_w(K)/K < 1 + κ = 2.70951` ⟹
+  (F), needing neither DIV* nor H1 — improving the fence page's
+  COROLLARY 4 threshold κ → 1 + κ on the strip class. Linear revival
+  (candidate, one named gap): strip + DIV* + `p_w(K) = O(K)` ⟹ (F)
+  at any slope — in-situ and banked financing both priced out; the
+  gap is the mixed-financing accounting (a banking potential pricing
+  DEPTH, not height), and it alone decides whether the revival stops
+  at 1 + κ or reaches all linear complexity. The boundary of the
+  implication is the linear/superlinear line.
+- **Design law.** (F)-shaped demand instruments are pump-degradable
+  and ramp-evadable; a strip kill lives below the linear boundary or
+  consumes ν(w)-integrality — the chart's terminal form re-derived
+  from inside the strip.
+
+Sign-site: the S-carry `1/(3P_k)` (L601) is the financing currency of
+both the counterexamples and the revivals; at carry 0, strip and DIV*
+are outright contradictory. Ghost: word-class statements throughout;
+no realizer asserted.

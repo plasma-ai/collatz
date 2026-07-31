@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T12:46:32Z
+updated: 2026-07-31T15:26:17Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -40,6 +40,14 @@ governs, with the pd predicate positional and the clearance under
 an exact one-block carry/reset recursion — the full statement,
 proof, and evidence now live at L577. This entry keeps the route's
 posed sub-problem and its falsification condition.
+
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
+2-automatic word satisfying DIV* and H1 in the TENDING form — the
+first word class where the seed series' exponent staircase is
+k-regular, opening the printed Mahler-method/k-regular shelf on the
+exact object. Capped by the chart's design law (automatic sits
+inside polynomial complexity): the value is the foreign-method
+beachhead, never the kill alone. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
@@ -164,6 +172,17 @@ restriction to score-bounded words, where the pd machinery is
 total. Names the kernel-vs-prose H1 convention seam. Posed
 sub-problem: mint the corollary and trichotomy; add L601's
 vacuity-convention note. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
+stratum of the collapse complement: block schedules whose exponent
+streams ride orbits of a primitive integer matrix (Perron
+schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
+regular singular T-Mahler systems whose Adamczewski-Faverjon
+admissibility condition IS DIV*; the archimedean value theory is
+printed, and the single missing leg for TIF* on the stratum is a
+2-adic transposition of the analytic lemma chain. Carries the
+strata map of the collapse complement and the exact truncation
+boundary law. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
