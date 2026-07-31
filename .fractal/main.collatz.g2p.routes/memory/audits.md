@@ -15,6 +15,83 @@ updated: 2026-07-30T20:59:42Z
 
 ***
 
+## 60.3
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own
+identity states.
+
+Timestamp: Fri Jul 31 03:20:49 UTC 2026
+
+**Central claim:** A0 — the cubic factor-complexity ceiling for the
+logarithmic greedy band (for every fixed `c > 0`, depth-word and
+parity-word factor complexity `O_c(N^3)`, via the exact ceiling normal
+form `s_{j+1} = ceil f(j)`, `f = (beta x + c log2(x+2))/lambda`), the
+claim that closes lane A's single named owed proof leg and with it the
+route's stated kill (mechanism item 5: no divergent positive T-orbit
+realizes any member of the greedy band family) at candidate-proof rung
+with green evidence — the docket-completing claim of the iteration.
+
+**Verdict: SURVIVED** (not refuted by this pass; hygiene, not a tier).
+
+Concrete reason: (a) argument walk — I walked the full proof
+(`tmp/attack/lane_a_band/band_complexity_proof.md`) independently of
+both detached walks: the greedy-to-ceiling normal form (base case
+`J-1 < f(J) <= J` and the induction covering the equality case), the
+`A_0 ≡ 0` device that folds integer-part changes into the `s = 0` case
+of `A_t - A_s ∈ Z`, the strict monotonicity of each pair difference
+(so each meets an integer at most once, `<= 1 + b·ln((C+t)/(C+s))`
+crossings), the integral `∫_0^n ln((C+n)/(C+x))dx = n - C·ln(1+n/C)`
+re-derived by hand giving `K_n = O_c(n^2)`, the cell/phase assembly
+`(2K_n+1)(n+1)`, and the parity transfer via block lengths 2–3. No gap
+found. The relaxation to all real starts and phases is a genuine upper
+bound; no equidistribution input is smuggled. (b) independent
+recomputation — I wrote a fresh generator + counter from rule (B) alone
+(`tmp/review/review_audit_60_3.py`, no constant or routine from any
+prior driver; exact integer brackets, no floats); printed output read
+this pass: first crossing `J = 74` with both page certificates exact;
+normal form `23926/23926` exact brackets; parity length `65078`;
+`p_w(8,16,24,32) = 9, 26, 56, 91` — the page's pinned values from my
+own code; `p_v/n^3` strictly decreasing at `n = 10..80`; the
+anti-greedy mutation breaks the normal form at `j = 1`. `REVIEW AUDIT
+60.3: ALL CHECKS PASS`. (c) the route's filed evidence leg run from my
+own scratch copy printed `GREEN: band p[(8, 9), (16, 26), (24, 56),
+(32, 91)] saturated at 65078 letters; rich p(36)=991; periodic p=11.`
+exit 0 — my fourth-party green, agreeing with my independent generator.
+(d) the composition read against the live page: the owed-leg paragraph
+names exactly the `O(N^3)` ceiling A0 delivers; the weakest sufficient
+hypothesis `p_w(N) 2^{-N/c} -> 0` holds with room; band words are
+`{1,2}`-depth so the bounded-depth escape branch applies; the twin
+breaks at the plus-lane value pin and the ghost is consumed via
+distinct values, both already filed in the page's battery. Imported
+legs (value pin, Theorem A on L260(T1)/L29(i), L577) keep their live
+standing — not re-verified by any 60.3 seat; the filed kill inherits
+exactly that standing (recorded in the open remainder).
+
+Chain integrity this iteration: all three records stamped `60.3`;
+CONVERGENCE's model stamp (claude-opus-5) matches the deployed
+04-CONVERGE.md pin; RESOLUTION's (claude-fable-5) matches 05-RESOLVE.md;
+ATTACK's codex seat corroborated by CONVERGE from the session rollout
+inside the step window (12× `gpt-5.6-sol`, no other slug). No record
+failures. RESOLUTION spot-checked before filing on it: its R1 finding
+(the e2_res_schedule leg reads an untracked sibling and exits 1 from a
+clean state after all mathematical checks pass) re-verified by my own
+runs during the filing pass below; its G1 hand-walk numbers `(q, M, c,
+R, n_min) = (9, 8, 5, 4, 3)` re-derived here — A1 `4·8 = 9·3 + 5`
+exact, boundary fails (`R = 4 ≠ 8`), bare wrap fires with unrelated
+`g = 1` (`|5/9 - 1| = 4/9 < 8/9`).
+
+**Fingerprint (computed after all writes):** `a7404a202263aa3cc88f04e3730f61f4c3a6aedb`
+
+Exact command run (from the worktree root):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.routes/.fractal/main.collatz.g2p.routes/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## 60.2
 
 Model stamp: Claude Fable 5 (`claude-fable-5`), as this session's own

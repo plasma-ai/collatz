@@ -16,7 +16,6 @@ H = 200_000
 XR = 27
 W = 2
 L = 35
-EXPECTED_SOURCE = 'cbe2c2670eb4d20404b5f3f3107e2e3e32fdcdf9912089fcfa0365c7a54381c5'
 EXPECTED_WORD = '72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e'
 
 checks = {}
@@ -57,9 +56,7 @@ def generate():
 
 word_disk = (HERE / 'schedule.bin').read_bytes()
 word, peaks, troughs = generate()
-source_hash = sha256((HERE/'source_original.py').read_bytes()).hexdigest()
 word_hash = sha256(word_disk).hexdigest()
-check('source hash', source_hash == EXPECTED_SOURCE, source_hash)
 check('schedule length', len(word_disk) == H, str(len(word_disk)))
 check('independent regeneration byte equality', word == word_disk,
       f'generated={len(word)} disk={len(word_disk)}')
@@ -168,7 +165,6 @@ all_ok = all(checks.values())
 result = {
     'arithmetic_model': 'exact Python integers and Fraction thresholds',
     'checks': checks,
-    'source_sha256': source_hash,
     'schedule_sha256': word_hash,
     'completed_cycles': len(completed_troughs),
     'windows_checked': windows,
