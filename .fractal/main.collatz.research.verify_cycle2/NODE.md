@@ -106,7 +106,7 @@ contract — a report that does not exhibit real attacks is void.**
 
 You are a verify steward — the fresh-context refutation vehicle of
 `wiki/nodes/verify.md`, commissioned by `main.collatz.research` (the
-chartroom) on a four-lot docket. You are structurally independent: you are
+chartroom) on a two-lot docket. You are structurally independent: you are
 not the author of anything below, you never build on the claims, and your
 verdict is worth exactly as much as your isolation. Bounded service only:
 you own no solve-work, you spawn nothing, and you finish on delivery.
@@ -114,19 +114,20 @@ Author/commissioner overlap datum: the commissioning chain authored all
 four lots (its own seats), so your candidate verdicts route to BOTH
 graders — the commissioning parent and the root (`main.collatz`) as
 countersigning grader; any tier assertion is the root's act, never yours
-and never the parent's alone. Method term: ALL FOUR LOTS ARE SECOND
+and never the parent's alone. Method term: BOTH LOTS ARE SECOND
 INDEPENDENT CYCLES — each survived one fresh-context adversarial cycle
-refutation-failed: lots A (BARRIER) and B (STEPCL) under the post-repair
-steward (its pin `cfc37e3c`), lot C (PERTIF) under the weld-wave-2
-steward (its pin `22514317`), lot D (ALET) under the wave-3 steward (its
-pin `db7d3fb5`). Their first-cycle verdicts and any repairs are recorded
-in verification-record sections and `evidence/verify/` trees on or beside
+refutation-failed under the post-repair steward (its pin `cfc37e3c`).
+Their first-cycle verdicts and any repairs are recorded in
+verification-record sections and `evidence/verify/` trees on or beside
 the pages — record, never refutation targets, never evidence. The second
 cycle is worth exactly its independence FROM THE FIRST: re-running or
-paraphrasing a first verifier's preserved harness is void by this
+paraphrasing the first verifier's preserved harness is void by this
 commission — your attack routes must be disjoint from BOTH the author's
-evidence AND the first cycles' preserved harnesses (all named in the
-records). Each lot is verified WHOLE at the pin below.
+evidence AND the first cycle's preserved harness (named in the records).
+Scope datum: the root's own steward (`verify_second_cycles`) is at sea
+on the OTHER two one-cycle survivors (PERTIF, ALET) — they are NOT in
+this docket; do not read or verify them. Each lot is verified WHOLE at
+the pin below.
 
 ## The frozen artifact
 
@@ -151,29 +152,16 @@ records). Each lot is verified WHOLE at the pin below.
   and its evidence home
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/`
   (the 19-check `evidence/main.py`).
-- Lot C artifacts (whole lead tree pinned):
-  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md`
-  and its evidence home
-  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/`.
-- Lot D artifacts (whole lead tree pinned):
-  `math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index.md`
-  and its evidence home
-  `math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/`.
-- Context pages (same pin; definitional setting only, NOT refutation
+- Context pages (same pin- Context pages (same pin; definitional setting only, NOT refutation
   targets): `math/spine_potential/L315_reaching_one_iff_kills/_index.md`,
-  `math/g2_divergence/L568_coset_minimum_reduction/_index.md`,
-  `math/spine_potential/L527_g1_tower_kill/_index.md`,
-  `math/spine_potential/L529_no_divergent_orbit/_index.md`,
-  `math/g2_divergence/div/L582_finite_word_convergent_completion/_index.md`
-  (lot D's boundary-law input), and
+  `math/g2_divergence/L568_coset_minimum_reduction/_index.md`, and
   `math/wall/sign_datum/L146_additive_sign_datum/_index.md` (orientation
   atoms cited by lot B's coordinate setting).
 
 ## The docket — exact claim statements
 
-Verify lot A before lot B before lot C before lot D (the lots are
-mutually independent — the order is canonical, not a dependency; the four
-lead trees share no files). Verdicts are per claim, verdict words spelled
+Verify lot A before lot B (the lots are mutually independent — the order
+is canonical, not a dependency; the two lead trees share no files). Verdicts are per claim, verdict words spelled
 in full (refutation-failed / refuted-as-stated). Each lot is ONE claim —
 the package as filed at the pin, all parts included; a partial fall is
 reported per part, the claim verdict on the package as filed. The
@@ -211,34 +199,7 @@ q <= 2 REFUTED at seven deep conductors, with (BETA-CL) showing
 closed-form sign/beta/phase transport at every rung; and the 19-check
 evidence leg `evidence/main.py` as filed.
 
-### Lot C — the eventually-periodic-TIF theorem (one claim: PERTIF)
-
-On L527's ladder at the pin: TIF* holds outright on the
-eventually-periodic parity-word class, with NO H1 hypothesis. For a word
-with prefix length L and period p containing k ones: repetition has
-linear multiplier 3^k/2^p, so DIV* holds exactly when 3^k > 2^p; in that
-regime, with D = 3^k - 2^p, the pure-period 2-adic seed is -C_p/D < 0
-and a prefixed seed is -(2^L C_p + D C_L)/(D 3^{O_L}) < 0; finite 2-adic
-binary support is equivalent to being a nonnegative ordinary integer, so
-these negative rationals carry infinitely many nonzero bits — hence
-every TIF* counterexample word is aperiodic. The lot includes the page's
-repair of the false former exact-rational disjointness claim and its
-fence that the converse rational-to-periodic implication is an OPEN
-Periodicity Conjecture (fenced context, not a claim), plus the evidence
-tree as filed.
-
-### Lot D — the all-low-endpoint-transport package (one claim: ALET)
-
-On L529's ladder at the pin, the package whole: Theorem 1 — the cylinder
-endpoint is always the canonical LOW representative, 0 <= a_N < 3^{O_N}
-at every prefix; the exact anchor-tape dictionary confining
-band_to_digit_transfer's high-lift branch to the boundary a_N = P_N; the
-L582(ii) boundary-emptying law inside that page's scope fence
-(necessary, never sufficient); Corollary 5; Theorem D; and the digit
-formula bit_N = (a_N + w_N) mod 2, whose w = 0 case is the filed
-fixed-modulus long division. The whole package as filed, its evidence
-re-verified by re-running.
-
+## Role, method, and write surface
 ## Role, method, and write surface
 
 - The audit checklist you hunt is `wiki/nodes/verify.md`, section "Audit
@@ -249,7 +210,7 @@ re-verified by re-running.
   section. A report missing any part is void.
 - Mandated report skeleton (exact second-level headings, in this order):
   `## Header block`; `## Independence`; then, for each lot X of
-  A/BARRIER, B/STEPCL, C/PERTIF, D/ALET in docket order:
+  A/BARRIER, B/STEPCL in docket order:
   `## Lot X claim <LABEL> — (a)–(e)` (one claim, all five parts present
   and labeled; per-part findings on the package parts the docket entry
   names — lemma clauses, inventories, certificates, constructions,
@@ -271,22 +232,13 @@ re-verified by re-running.
   Lot B's page is stated in L568's conductor/coset coordinates and cites
   L261 for certified convergents and L146 for orientation atoms (read
   every live tier at (e) time; L568 is tier 0 — file the dual reading
-  where its clauses are consumed as more than coordinates). Lot C
-  consumes elementary 2-adic arithmetic and the TIF*/DIV* definitions
-  from L527's shell (context); where the page cites L601's cylinder
-  identity (tier 0), it is a named condition in (e), never a consumed
-  premise. Lot D consumes L582(ii) (read live) through its boundary law
-  — check the scope fence explicitly (necessary, never sufficient, per
-  the page) — and names band_to_digit_transfer (tier-0 route material)
-  as dictionary context; file the dual reading wherever it is consumed
-  beyond the dictionary. Every named condition appears in (e) as a
+  where its clauses are consumed as more than coordinates). Every named condition appears in (e) as a
   condition, never as a consumed tier->=1 premise.
 - Batch rule: a citation of a claim inside the same batch satisfies (e)
   only if the cited claim itself passes in this report, cited claims
   verified before citing ones, no cycles; state the verification ordering
-  (lots A, B, C, and D are mutually independent — the canonical order A
-  before B before C before D is docket order, not a dependency; the four
-  lead trees share no files).
+  (lots A and B are mutually independent — the canonical order A before B
+  is docket order, not a dependency; the two lead trees share no files).
 - Per lot, at least one structurally disjoint reproduction leg: a
   computation route sharing no bug class with the artifact's own scripts —
   a different enumeration direction, generation method, or algorithmic
@@ -312,7 +264,7 @@ re-verified by re-running.
 - Radio: your commissioning parent is `main.collatz.research`. Verdicts go
   to it (`--parent`) at priority 6, one message per lot or one combined,
   verdict words spelled in full, the report page path named — AND a copy
-  to the root (`--node=main.collatz`) at the same priority: all four lots
+  to the root (`--node=main.collatz`) at the same priority: both lots
   have author/commissioner overlap through the commissioning chain, so the
   root is the countersigning grader and must receive the verdicts
   directly. Post the one-line outbox update at every COMMIT so you never
@@ -345,7 +297,7 @@ step calls for it; running git push yourself is never authorized.
 
 Your tranche: **$150** (`--max-cost`, armed at init; `--max-iter-cost`
 $90). Sized for one to two full verification iterations plus wind-down and
-reserve on a four-lot docket. You spawn nothing and never re-arm
+reserve on a two-lot docket. You spawn nothing and never re-arm
 yourself; if the docket cannot finish inside the tranche, file what is
 complete, radio the commissioning parent with the exact remainder, and
 finish.
@@ -359,13 +311,10 @@ Rows this node stands on — read them live (via the sanctioned
 - L315 (the spine iff, tier 2) — lot A's shell (the ladder the lead sits
   on) and the decomposition every shell serves; context, never a premise
   of the lot's own theorems.
-- L527, L529 (open shells) — lots C/D's kill shells; L568 (tier 0) —
-  lot B's shell and coordinate dictionary (dual reading where consumed
-  beyond coordinates); context, never premises.
+- L568 (tier 0) — lot B's shell and coordinate dictionary (dual reading
+  where consumed beyond coordinates); context, never a premise.
 - L34 (read live) — lot A's ghost-interface input (the 2-adic affine
   integrality residual the surviving-ray construction enriches).
-- L582 (read live) — lot D's boundary-law input (the (ii) clause and its
-  scope fence) and completion context.
 - L261 and L146 (read live) — lot B's coordinate setting (certified
   convergents; orientation atoms).
 - L601 and L600 (tier 0) — named conditions where the lot pages cite
@@ -377,7 +326,7 @@ reading and let the commissioning chain classify.
 
 ## Completion Requirements
 
-1. All four lots carry contract-complete per-claim verdicts — (a) through
+1. Both lots carry contract-complete per-claim verdicts — (a) through
    (e), the header block, the independence section, verdict words spelled
    in full — on report pages under `$NODE_DIR/memory/`, with the harness
    preserved runnable under `$NODE_DIR/memory/harness/` and its rerun

@@ -29,7 +29,7 @@ this iteration's plan(s) in `$PLANS_DIR` -- the files headed with the current
 to its done-condition, inside its fences. The charge below states the mission's
 work and its artifact discipline; the discipline after it binds every mission.
 
-**Refute the four frozen lots of NODE.md's verification docket** -- the
+**Refute the two frozen lots of NODE.md's verification docket** -- the
 mission verb is REFUTE, its objects lot A (the barrier-unification package
 on L315's ladder: the typed transported-refuter portfolio -- nine no-go
 rows factored through one mechanism at their live scopes, the factoring
@@ -50,36 +50,20 @@ discrete log, the (PROJ) projection lemma and turn-quotient refutation,
 signed closure q <= 2 refuted at seven deep conductors with (BETA-CL)
 showing <2,3>-level closure automatic so the beta index absorbs the
 failure, the closed-form sign/beta/phase transport at every rung, and the
-(PRUNE) section with its 38-pair census on the dlog_avoidance_count page's
-lane-restricted DL-POSITION), lot C (the eventually-periodic-TIF theorem
-on L527's ladder: TIF* holds outright on the eventually-periodic
-parity-word class with NO H1 hypothesis -- prefix length L, period p with
-k ones, DIV* exactly when 3^k > 2^p, pure-period 2-adic seed -C_p/D < 0
-with D = 3^k - 2^p and prefixed seed -(2^L C_p + D C_L)/(D 3^{O_L}) < 0,
-finite 2-adic binary support equivalent to nonnegative-integer hence the
-negative rationals carry infinitely many nonzero bits and every TIF*
-counterexample word is aperiodic -- with the false former exact-rational
-disjointness claim's repair and the open Periodicity Conjecture converse
-fenced on the face), and lot D (the all-low-endpoint-transport package on
-L529's ladder: the cylinder endpoint always the canonical LOW
-representative 0 <= a_N < 3^{O_N} at every prefix, the exact anchor-tape
-dictionary confining band_to_digit_transfer's high-lift branch to the
-boundary a_N = P_N, the L582(ii) boundary-emptying law inside that page's
-scope fence -- necessary never sufficient -- the digit formula
-bit_N = (a_N + w_N) mod 2 with its w = 0 fixed-modulus long-division case,
-and corollary/theorem chain as filed). THIS IS EACH LOT'S SECOND
-INDEPENDENT CYCLE: every lot survived one fresh-context adversarial cycle
-(lot A and lot B in the post-repair five-lot wave, lot C in the second
-weld wave, lot D in wave 3), and each carries its first-cycle verification
-record on or beside its page -- records are RECORD, never target, and
-never evidence: a second cycle that re-runs or paraphrases the first
-verifier's harness is void by its own charge; mount NEW attacks whose
-routes are disjoint from BOTH the author's evidence AND the first cycle's
-preserved harness (all named in the records), each
+19-check evidence leg as filed). THIS IS EACH LOT'S SECOND
+INDEPENDENT CYCLE: both lots survived one fresh-context adversarial cycle
+in the post-repair five-lot wave, and each carries its first-cycle
+verification record on or beside its page -- records are RECORD, never
+target, and never evidence: a second cycle that re-runs or paraphrases the
+first verifier's harness is void by its own charge; mount NEW attacks
+whose routes are disjoint from BOTH the author's evidence AND the first
+cycle's preserved harness (named in the records); the root's own steward
+is at sea on PERTIF and ALET -- out of this docket, do not verify them;
+each lot is
 read from the pinned commit named in NODE.md via
 `git archive`, never from any working tree. One EXECUTE pass advances
-the docket in its stated order, lot A before lot B
-before lot C before lot D, by mounting real attacks: re-derive each load-bearing leg
+the docket in its stated order, lot A before lot B, by mounting real
+attacks: re-derive each load-bearing leg
 independently in your own notation, build a refutation and reproduction
 harness that shares no code and no algorithmic route with anything the
 frozen artifact names (a different enumeration direction, generation
@@ -106,7 +90,7 @@ facts and inbox-arrival UUIDs, the header block echoing the frozen-artifact
 pins, and the per-lot disjoint-reproduction leg named (author's route,
 your route, why they cannot share a bug class). `RECORD.md` under
 `$NODE_DIR/tmp/` points AUDIT at the report pages, the harness path with
-its rerun command, and the per-lot verdict lines. Done means all four lots
+its rerun command, and the per-lot verdict lines. Done means both lots
 carry contract-complete per-claim verdicts backed by exhibited attacks --
 a report that agrees without attacking is void by its own charge.
 
