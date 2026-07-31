@@ -1,0 +1,16 @@
+cwd=.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_coordinate_intrinsics
+command=python3 evidence/main.py
+--- stdout+stderr ---
+PASS N1_rung_A0_admissible_by_the_lead_s_own_definition 1 < 2^A-1 < 2^A and odd, for A = 2..39
+PASS N1_rung_A0_is_tight_Q_equals_1 2^{A-1} < 2^A-1 < 2^A, so Q = floor(2^A/D) = 1
+PASS N1_single_rung_A0_sole_fiber_is_0_1_and_closed_form A = 2..18 exhaustive; bad=[]
+PASS N3_adjacent_pair_count_equals_2powA_minus_D all admissible (A,K), A=3..14, K=0..11; bad=[]
+PASS N2_O1_fiber_formula_agrees_with_brute_force_and_is_empty_off_image A=5,6,7,8,9,12 exhaustive over all (rho4,rhoA); bad=[]
+PASS N2_soundness_every_real_seed_passes_the_two_rung_test seeds incl. 2^11+1 and 2^16+1 (the delta_A=0 / delta_A'=1 case); bad=[]
+PASS N2_completeness_every_passing_coordinate_is_realised heights 5,7,9: passing=511 realised=511 bad=[]
+PASS N2_test_is_not_vacuous (rho4,r5,r7) triples tested=3875 rejected=3748
+PASS N3_transport_spine_rungs_are_lossy_Q_ge_6 (A,K,D,Q)=[(5, 3, 6), (8, 5, 19), (19, 12, 73), (27, 17, 26), (46, 29, 40), (65, 41, 87), (84, 53, 478), (149, 94, 107)]
+PASS N3_tight_rungs_A1_have_Q_equals_1 floor(2^A/(2^A-3)) = 1 for A = 5..29
+PASS converge new results (10 rows)
+--- status ---
+exit_code=0
