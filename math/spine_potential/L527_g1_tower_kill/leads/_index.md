@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T21:13:52Z
+updated: 2026-07-31T23:12:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -517,9 +517,12 @@ recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
 1915) slice of Zudilin math/0506086 — the construction's own
 optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
 1974, re-proved by Zudilin), and its 2-adic transposition puts
-(3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
-ladder-exactness and the absent +1 site; the AMV primary remains
-an unretired debt.
+(3,2) INSIDE the window (L3 < 144/89 < φ). The AMV primary is now
+opened and retired NEGATIVE (window tops at 1.0725 < L3); the
+published p-adic windows covering L3 on the theta ladder are the
+Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+primary-read, measure strength) — the fence's force is now
+entirely off-ray.
 
 [[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The finitisation step of the SUST instrument named exactly and its
 positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and

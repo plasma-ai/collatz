@@ -2423,3 +2423,49 @@ Additive marks (grades untouched; grading stays REVIEW's):
   two kills (20.14 order $60–120 on run 93; 130.1 order $20–50 on run
   130). Session arm $170 (max_iter_cost) is the binding fan-out
   constraint per the 20.4 rule. GO verdict in `tmp/prepare_deltas.md`.
+
+## Ledger (130.2 — the 20.14 relaunch, THIRD LAUNCH: LANDED; harness run 130)
+
+The hold-the-turn fix worked: fresh Workflow call (run wf_105d518f-fc9)
+launched 22:19Z as the collapsed seat's action after PLAN, width 4,
+angles 1/2/5/8, opus pinned per call and verified from all four
+per-agent meta rows, effort max literal, briefs literal with the
+digit_forcing consumption thread + the two 130.2 PREPARE fences
+(corrected tail law; firing-witness), paths pre-registered. THE SEAT
+STAYED IN-TURN through ~42 min of sleep-and-check Bash poll batches
+(60–450 s each) against the pre-registered paths; all four reports
+landed on disk 22:51–23:01Z (40–56 KB each; journal 4 started + 4
+result rows; ~1.04M subagent tokens; zero errors). Mechanics verdict
+for the parent's retune ledger: the launching-turn boundary diagnosis
+was CORRECT — hold the turn and the shape completes; three-launch
+price of this lesson ~$100–170 unrecorded burn + ~$27 recorded.
+EXPERIMENT ran INLINE at the collapsed seat (disclosed step-pin
+deviation: the detached gpt-5.6-sol seat was not used; both probes are
+exact-integer arithmetic where the pin is immaterial): 2/2 probes PASS
+with FORMULATION.md pre-registration + MANIFEST.sha256
+(tmp/experiment/2014_probe{1,2}_*); items (a)/(c) void without
+prejudice (angle 6 queued, no feeder). Cross-angle reconciliation of
+record: angles 1 and 8 CONVERGED independently on VW 1991 (JNT 39)
+with identical window arithmetic (angle 1 primary-read all 12 pp.;
+angle 8 review-level, its bridge obligations b1–b3 discharged by angle
+1's transcription); angle 2's "no theta-ladder p-adic in-window print
+found" absence paragraph is SUPERSEDED by angles 1/8 (its sweep missed
+JNT 39; every other row of angle 2 stands); the corpus-side proof
+route on the ramp lead (VW 1989 import, page-image fidelity) already
+covered the per-value exclusion — so the sweep's headline is the
+MEASURE-strength second print + the D2 retirement + the precedent
+re-pricing, not a first kill. AMV D2 window verdict computed THREE
+times independently (angles 1, 2, 8; sup 1.0725 < L3): retired
+negative with unusual redundancy.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 20.14: tschakaloff_padic_print | VW 1991 (JNT 39, 225–236) Thm 1 PRIMARY-READ: p-adic theta measure whose window contains (2/3,2,D=1) with margin 0.0129 — nu ∉ Q ⊇ Z≥0 per depth for ALL depths, theta ≈ 48.93, quantitative clearance budget v2(1+2nu+Theta) ≤ (theta+eps)·log2(1+2nu)+O(1); +1 consumed in the H0 coordinate (n=0 rung); Stihl Hilfssatz-4 carrier cancellation; per-gamma1 constants (d0-uniformity = bookkeepable re-derivation); D=2 boundary Gamma(2) < gamma stands | WORTH A NODE — the measure-strength companion to the ramp lead's VW 1989 import; the door's clearance arithmetic gains a published non-pointwise budget on the ray | sign-site answered exactly (H0/i=0 rung); ladder-exactness met exactly; break_ledger_rate passed (product-formula cofactor law + clearance budget); ∀d0 = no H2 flag on the print; stratum-consumption carries the designed-ray flag | | window certificates in exact integers (probe 1 PASS: 3^89 < 2^144, 199² < 5·89²) | FILED: ramp lead §"The measure-strength companion print" + window_correction §"Debt and reopening-event status" + transposition lead re-pricing |
+| 20.14: qseries_measure_exponent | the measure sweep: D2 (AMV 2007) RETIRED NEGATIVE from the opened CC-BY primary (window sup 1.0725 < L3 at (m,s)=(1,1), monotone-shrinking in m); BV 1994 (Compositio 91) Thm 2 alpha=−1 = the first PUBLISHED in-window 2-adic exponent at exactly (3,2) (window 1.6630 > phi, exponent ≈21.31, q-product ladder, NO +1 site — pre-killed direct, decisive precedent; probe 2 PASS: 3^11 < 2^18 + pi > 3); R1-decisive unopened windows named with deciding quantities: SV 2007 (M=2 test), BV IJNT 2011 (dimension ≥ 2 test), Matala-aho 2002 (D3, low yield) | WORTH A NOTE (multiple durable rows; the absence paragraph superseded by angles 1/8 — VW 1991 exists) | per-print sign-site + ladder-exactness reported; H2 flag carried on stratum consumption | VW-1989-primary debt row (its α item) is ALREADY DISCHARGED corpus-side — ramp lead import, page-image digest | SV 2007 / BV IJNT 2011 pulls = the two cheapest R1-closures either direction (queue candidates for a future survey, ~1 retrieval each) | FILED: ramp lead deltas block + window_correction (D2 retirement + precedent) + transposition re-pricing |
+| 20.14: yu_padic_baker_citable | Yu citability LOCATED: Yu 2007 rational form via TWO agreeing published transcriptions (Palojärvi–Seppälä IJNT 19 (2023) Thm A.2 + Chim thesis Thm 1.15; joint prefactor 1.5315e11 at (2,1,2), no Kummer condition, p=2 admissible, kappa=1) + BL 1996 Cor 1/2 (207.95 at p=2, kappa=2) + LTE hatch for the dependent ray; Yu 1989 primary-opened as anchor; Yu 2013 witnesses are p ≥ 5 — not the p=2 instrument; AGAINST Theta: cap-side only — truncation pairing forces cofactor height ~0.405·D_N by positivity, every cap exceeds demand d0+N+1 uniformly in (d0,M); truncation cofactor law REFUTED (fence-grade negative) | WORTH A NODE — the dlog route/L591 lane gains direct-source witnesses + the standing negative that closes a whole false-lead class | sign-site located (group-form −1; the target's +1 lands in the HEIGHT slot — locating it is what proves the direct route dead); per-M finite-range residues carry the H2 flag explicitly | | the priced bridge stated exactly: an approximant family with sub-forced cofactor heights = a 2-adic integrality measure for the theta value (the q-difference lane's object, with Yu as effective finisher) | FILED: dlog_linear_forms_trichotomy §"Direct-source witnesses" (owner reconciles vs L591 carriers) |
+| 20.14: integer_exclusion_genre | genre map (4 mechanism families) + the cheapest-route verdict (= VW 1991 at D=1); independent VW 1991 convergence (review-level; window arithmetic identical to angle 1); Borel–Dwork family (Bézivin/André/AV) structurally two-place at (3,2) — target's ∞-component provably nonvanishing by positivity, cannot fire as printed; André Cor 4.4.4 case-(ii) contains q=2/3 verbatim for the SYMMETRIC pair-sum only (mirror-stratum bridge priced; D-A place-count reading debt flagged); Strassmann/SML = closing steps only (fixed-target shape captures no family; parametric-Skolem shape dead by tracking_dictionary fence); absences: no standalone weaker-than-irrationality print (mu_Z buys nothing at print level); sub-critical non-theta-laddered class has NO printed instrument | WORTH A NOTE (the genre map + absences are durable; the VW row merged into angle 1's node-grade row) | Strassmann standalone = pre-killed at the +1 site, clean as closing step (stated per-shape); finitely-many-exceptions shapes cover the TENDING horn cleanly | R1 candidate flagged for the wall's owner (adopts or declines — filed) | André D-A reading debt = one primary re-read (cheap; only matters if a mirror-stratum identity ever appears) | FILED: window_correction + ramp lead deltas block (absences + André near-miss) |
+| 130.2 experiment: probe1_vw1991_window | VW 1991 window at (2/3,2,1) certified in exact integers: 3^89 < 2^144 AND 199² < 5·89² (chain: 1−log2/log3 < (3−√5)/2 ⟺ L3 < phi) | PASS (exit 0; FORMULATION.md + MANIFEST.sha256) | window arithmetic only — verifies nothing about the print's proof | | | certificates quoted inline in the ramp-lead and window_correction filings |
+| 130.2 experiment: probe2_bv1994_window | BV 1994 alpha=−1 window at (3,2) certified: 3^11 < 2^18 (L3 < 18/11) + pi > 3 elementary ⟹ L3 < (1/2+pi⁻²)⁻¹ | PASS (exit 0; FORMULATION.md + MANIFEST.sha256) | same | | | precedent row in the filings |
+| 130.2 bookkeeping: 20.14 debt rows 1/2/5/8 | surveyed and graded this iteration | DEBT CLEARED (grades above; additive — the 20.14/130.1 rows stand as history) | | | | this section |
+| 130.2 bookkeeping: 20.14 debt rows 4/3/6/7 | queued behind width 4, never launched | NOT SURVEYED — debt carried (af_2adic_transposition first slot of the next relaunch, then kregular_mahler_automatic, naive_boundary_dimension_method, wf_recurrent_stream_citations); NEW queue candidates from this sweep's grades: SV 2007 pull, BV IJNT 2011 pull (cheap R1-closures) | n/a | | | next relaunch order |
+| 130.2 bookkeeping: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (opt-in conditions checked at 130.2 PREPARE, none met) | n/a | per stated conditions | | plan record |

@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-31T06:45:17Z
+updated: 2026-07-31T23:10:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality
@@ -609,3 +609,78 @@ Spawn material, named: the escape strip `1 ≤ h, h/c ≤ θ*` joins
 surplus_demand_law) as the two named sub-`Γ(2,0)`-threshold questions;
 they are the same Hermite–Padé shape (more approximants at fixed
 modulus) and should be priced as ONE lane, not two.
+
+## The measure-strength companion print, primary-read
+
+**Report of facts (tier 0; transcriptions from a fetched primary, never
+recall): the companion contact named in the proof-route section —
+Väänänen–Wallisser, *A linear independence measure for certain p-adic
+numbers*, J. Number Theory 39 (1991), 225–236, DOI
+10.1016/0022-314X(91)90045-D, Zbl 0747.11030 — is primary-read in full
+(twelve pages, Internet-Archive-preserved Elsevier open-archive PDF),
+and it is a measure-strength second print covering this lead's
+single-value exclusion.** Theorem 1 at `D = 1`, transcribed: for
+`q = s/r ∈ Q`, `(s,r) = 1`, `r > 0`, `|s| > 1`, `p | s`,
+`f(z) = Σ_{n≥0} q^{n(n−1)/2} z^n`, and any `γ₁ ∈ Q^×`, if
+`γ = 1 + log|s|_p/log max{|s|, r} < Γ(1) = (3−√5)/2`, then for every
+`(H₀, H₁) ∈ Z² \ {0}` and every `ε > 0`,
+`|H₀ + H₁ f(γ₁)|_p > C(q, p, γ₁, ε)·H^{−θ−ε}` with
+`θ = 1 + (1+√5)/(2 − γ(3+√5))`. At `(s, r, p) = (2, 3, 2)`:
+`γ = 1 − log2/log3 < (3−√5)/2` — certified without floating point by
+`3^89 < 2^144` (giving `log₂3 < 144/89`) and `199² = 39601 < 39605 =
+5·89²` (giving `144/89 < φ`) — and `θ ≈ 48.93`. The window condition
+depends on `q` only: one condition covers every evaluation point, so
+the exclusion holds per depth for ALL depths. Delta over the 1989
+route above: QUANTITATIVE — under `ν ∈ Z_{≥0}` the measure prices the
+clearance `v₂(1 + 2ν + Θ) ≤ (θ+ε)·log₂(1+2ν) + O_{q,γ₁,ε}(1)`, a
+non-pointwise budget uniform over the whole integer family (the 1989
+route excludes; this one also meters). Sign-site: the `+1` is consumed
+in the integer coordinate `H₀` (the `n = 0` ladder rung, the unique
+`v₂ = 0` term, sitting in the constant coefficient of the Padé linear
+form); the carriers `3^i − 2^i` enter only inside q-binomials
+homogenized to integers by `r`-powers (Stihl, Math. Ann. 268 (1984),
+Hilfssatz 4, used verbatim) and contribute no `v₂`. Constants are
+per-`γ₁` (no printed depth-uniformity; the proof is effective and the
+`γ₁`-dependence enters polynomially through the `Ω`-denominator
+`3^{d₀·((D+1)l+λ−1)}` — a bookkeepable re-derivation if a consumer ever
+needs one constant across depths). Same two-value boundary as the 1989
+print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
+
+Retrieval deltas on the surrounding shelf, same sweep, transcription
+level: (i) the Amou–Matala-aho–Väänänen primary (Acta Arith. 127
+(2007), 309–335, DOI 10.4064/aa127-4-2, CC-BY) is opened and its
+Theorem 5.1 window computed to top out at
+`sup_δ B(ρ₀)/A(ρ₀) = 1.0725 < log₂3` at the Tschakaloff parameters
+`(m, s) = (1, 1)` — negative coverage at this pair, settled twice
+independently; the general machine can never contain `(3,2)` at any
+`m`. (ii) Bundschuh–Väänänen, Compositio Math. 91 (1994), 175–199
+(Numdam), Theorem 2 special case `α = −1`, is a PUBLISHED in-window
+2-adic exponent at exactly `(3,2)`: window
+`λ < (1/2 + π⁻²)⁻¹ = 1.6630` (wider than `φ`; certified by
+`3^11 < 2^18` with `π > 3`), exponent `≈ 21.31` — but on the
+q-product/q-log ladder (`E_q(−1)`, `E_q′(−1)`; carriers `3^ν − 2^ν`
+with all 2-adic gain from `2^ν` denominators, no inhomogeneity
+anywhere): pre-killed for direct consumption against `ν`, decisive as
+the first published precedent that a two-form p-adic construction of
+this genre clears `log₂3` at `p = 2`. (iii) André, Ann. of Math. 151
+(2000), 741–756, Cor. 4.4.4 case (ii) contains `q = 2/3` verbatim but
+excludes only the symmetric pair-sum `Θ_q(qξ) + Θ_q(q/ξ) − 1` — a
+mirror-stratum identity on the realizer side would be a genuine new
+bridge (priced: new identity work, not citation), and the case-(ii)
+place-count reading (the printed "one place to consider" vs the
+proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
+carries a flagged reading debt. Unopened windows remaining on the
+shelf, named with their deciding quantities: Sankilampi–Väänänen,
+Results Math. 50 (2007), 141–153 (window `γ < M/(M−1)`; covers
+`log₂3` iff `M = 2` in the minimal case; `M` unpinned);
+Bundschuh–Väänänen, Int. J. Number Theory 7 (2011), 431–447 (p-adic
+Nesterenko dimension route at rational `q`, bound unread — dimension
+`≥ 2` at `(3,2)` would be a qualitative second citation);
+Matala-aho, Proc. Roy. Soc. Edinburgh A 132 (2002), 639–659 (window
+untranscribed; the AMV machinery cites its (3.22)–(3.28) as engine —
+expected same loss profile). No located print trades conclusion
+strength (integer-exclusion only) for a wider window; and beyond
+exact q-power-ladder rays this shelf has no instrument — the
+sub-critical, non-theta-laddered band has no printed tool in this
+genre, restating the digit-forcing door's standing obstruction with
+the literature's boundary drawn through it.
