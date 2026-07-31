@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-31T09:25:49Z
+updated: 2026-07-31T19:45:37Z
 ---
 
 # g2_divergence/div
@@ -223,8 +223,8 @@ to one positive realizer of the whole word, which NT drives
 divergent; conversely B1 pins Phi_j <= (n+1) P_inf on every
 realized divergent orbit. Free of the coherence lemma; Phi_j
 strictly increasing, so the criterion carries no i.o./all slack.
-Candidate proof, tier 0. Map: T, anchor-block coordinates; plus
-lane only.
+Independently survived; tier 1. Map: T, anchor-block coordinates;
+plus lane only.
 
 ***
 

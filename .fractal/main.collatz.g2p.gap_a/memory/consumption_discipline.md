@@ -31,9 +31,41 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
   > p* − (m₀+2)/((log₂3−1)n), p* = (2−log₂3)/(log₂3−1) ≈ 0.70951.
 - **R3 (shift_coordinate_constant2_kill §§1–3), lot 4: refuted-as-stated on
   the twin display ONLY** — plus-lane core (u-coordinate, renewal (U),
-  sustaining sets, no-eventually-constant-2) survived. The page's twin
-  display is FALSE; the correct twin coordinate is **u⁻ = −1 − u** (pool6's
-  harness, 8,188 states). Never cite the page's twin display.
+  sustaining sets, no-eventually-constant-2) survived. The correct twin
+  coordinate is **u⁻ = −1 − u** (from `A⁻ = P_{N+1} − A_N`; pool6's harness,
+  8,188 states), and the source page NOW carries it — the parent corrected
+  the display upstream. The OLD display `u⁻ ≡ −u − 2/P_{N+1}` remains
+  REFUTED (off by an odd unit, disagrees mod 2 at word (1,1)); never
+  resurrect it from stale copies. Route-page spot-check done: the filing
+  cites only the corrected relation.
+
+## Pool7 verdicts (merged on the parent's mainline; live ledger tiers govern)
+
+- **L647 (Φ-law): survived** its first independent verify cycle — still
+  tier 0 in the live ledger until the parent grades/promotes; cite at the
+  live tier only. Theorem E's weld consumes it; the weld's rung is
+  unchanged by the survival (tier 0 in-area composition).
+- **T7 (phase cover) + P1: survived**, with scout 23.20's caveat standing:
+  P1 verifies but its corollary re-pricing mis-conditions by a factor S
+  (T7's splitting door is finite-range; the size door unavoidable). Do not
+  consume the un-repriced corollary.
+- **L645 clause (T1): EXACT COUNTEREXAMPLE found (pool7 lot 6).** Parent
+  adjudication is its top intake; the ledger row still reads proved/0.
+  NEVER consume L645(T1) until the adjudication lands. (L645/L646 are
+  L247-lineage backward-search rows — not in this lane's chain anyway.)
+
+## Upstream scope repair on a banked carrier (band_to_digit_transfer)
+
+The θ-word extension section now carries a load-bearing **nonresonance
+hypothesis** for general real θ (exact resonant witness `x=100, a=88` with
+`100^θ = 188μ − 288`; the unrestricted never-integer sentence is
+refuted-as-stated). The `θ = 1/4` driver word and every retained
+certificate survive; rational θ nonresonance is a theorem. If this lane
+ever consumes the θ-extension, carry the hypothesis explicitly. **The
+clauses this lane actually consumes — the b_N dictionary, clause (E), the
+CV1 identity — are untouched by the repair.** Side effect: the L596
+dependency is now annotated tier 0 with the one used direction proved in
+place (division algorithm), so the carrier is self-contained there.
 
 ## Corrections of our own chain's scratch (RESOLVE, both proved)
 
@@ -48,14 +80,27 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
   box is on the filed route page; correction radioed as `A069B3DC` (p6).
   Never re-consume the scratch versions.
 
-## Stale seed pointer (flagged to parent, `45C6D798` + PLAN-seat flag)
+## Seed pointer RESOLVED (was flagged as stale, `45C6D798`)
 
-NODE.md's banked-ground item "moved_corner_residue_pincer item 5: DICT
-dictionary / seed-window digit reading / Theorem P periodic certificates"
-does not match the page. Item 5 actually holds: the storage identity (A1),
-the unified display, (RATE), the Bugeaud–Yao 2-adic transcendence catalogue
-(Thue–Morse + paperfolding), plus L647 minted from item 4. Consume what the
-page holds; only the spawner repairs NODE.md.
+The parent's anchor-rate filing landed the DICT dictionary, the seed-window
+dictionary (N1–N7), the open t_j-lead, and Theorem P on
+`routes/moved_corner_residue_pincer` item 5 — NODE.md's banked-ground
+pointer now matches the page. Consume at tier 0 (in-area parent-chain
+rows). Key rows for this lane: the DICT bounded-depth IFF applies to the
+corner with V = 2 (realizer ⟺ Φ_j bounded ⟺ Z_j bounded — the corner
+gap and L647's Φ-law are one lever); N5's obstruction (digit geometry
+alone cannot remove the bounded-depth hypothesis; a proof must consume
+NT); N7's dead lever (greedy max-odd-run = trivial cycle) — do not
+resurrect.
+
+## Evidence-hygiene ruling (upstream decommit precedent considered)
+
+Upstream decommitted a 167k-line results.json ("committed outputs carry
+zero evidentiary weight"). This route's `evidence/out/*.json` (24K total,
+four files) are KEPT: each is wiki-carded with its red-mutation reading,
+regeneration is byte-identical by the card's commands, and the census
+JSON is the cross-run identity check. The precedent targets bulk
+regenerable dumps, not small curated carded reports.
 
 ## Operator note (inherited from CONVERGE, standing)
 
