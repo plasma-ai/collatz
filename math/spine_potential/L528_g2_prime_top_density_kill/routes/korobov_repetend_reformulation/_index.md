@@ -138,6 +138,21 @@ vacuous through the empty CT cell on the Div side. Adaptivity
 over adaptive families is exactly as open as the door object itself
 — the reformulation moves the tool set, not the quantifier burden.
 
+## Compose-at-next-touch (the sampled-seed-digit coordinate)
+
+The sampled-seed-digit 1-bit coordinate — b_N EVEN ⟺ digit_{H_N}(m_*)
+= 1, low lift; this route's strictly cheaper 1-bit cousin of the
+first-occurrence statistic; sign-site: the +1 enters at
+num = 3^d b + 1 — is the SAME coordinate the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/_index|parity_transfer_law]]
+lead carries as an exact law (its A = 3^{d_N} b_N + 1 hop datum and the
+b_N-even-i.o. target), and the same coordinate the (U′) pose reads
+(filed at
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/_index|parity_quota_extinction/evidence/]],
+util/FORMULATION.md). Any future touch of the digit coordinate on this
+page composes across those pages — one coordinate, three readers —
+never duplicates a derivation.
+
 ## What would upgrade this route
 
 The alignment-bookkeeping lemma minted claim-grade (the h′-term
