@@ -157,28 +157,48 @@ and the order import's arithmetic (L568 machinery).
 
 ## Subtree
 
-- **scout: ACTIVE** (cap $1,300; filing lap in flight — 2 route
-  filings + 3 page corrections first, per its own plan and my ack).
-  Re-arm vs wind-down decision at MANAGE after the filing lap lands.
-  Steer carries: G-W1 adopted, the period-14 theorem + order import
-  as new hunt context, U'/theta-bracket held as spawn material
-  pending the door-program ranking.
-- **routes crew (leaf): ACTIVE** (cap $900, spend ~$69 at 60.1).
-  Reports arrived (RESOLVE intake, for MANAGE): lane-B resolution,
-  lever-(c) wall, hugging-stratum emptiness. NEW binding rider from
-  root triage (64CF7837): the f5 archimedean-dodging class is
-  EMPTY-AS-WORDED — the pincer card owes its metric BEFORE any Pade
-  spend; digit_prod_unification triage routed to my pen. Fold both
-  into the MANAGE steer.
-- **pool5 (verify, docket #5): SIGNED OFF** (per its radio) — report
-  merges at next PREPARE; lot-6 (L302 whole-row) verdict then gates
-  the stale-marker decision at my pen. Retire/close-out at MANAGE.
-- **MANAGE this iteration (staged by the 4.12 plan):** spawn
-  ess_window leaf crew ($800, audit-chain items 1–3 & 5, seed
-  carries A(4,6) correction + Bugeaud context + guarded-fragment
-  reach + fleet terms) and verify pool6 ($300, 4 lots: PT, M1, M2,
-  R3, pin 2d1cc5fb). The new lead's audit (docket #7) sequences
-  AFTER pool6's R3 lot — the theorem stands on R3 §1–§2.
+- **scout: 23.14 MERGED at 4.13 PREPARE — ON TRACK** (probe pass
+  p1–p5 from the committed diff: bulk-operator kill fired with cycle
+  exhibit on parity_quota_extinction, theta25 owed legs delivered
+  certified, f1 quantifier audit pass + f1 lead page filed, korobov
+  atlas landed with the Shparlinski rider RESOLVED at quantifier
+  level, ess_sunit rank-2→rank-≤6 display correction with deep-audit
+  evidence, band census deepened to N=60000 — exponent climbs to
+  ≈1.67, lower-envelope-only reading). Re-arm vs wind-down decision
+  at MANAGE. DEFECT to weigh: committed a 167k-line results.json
+  under parity_quota_extinction/evidence/util/ — candidate for the
+  regenerate-on-demand class per the b7e5352f/2f0184e1 precedents
+  (util/ inputs vs outputs unresolved; do not hand-clean, rule at
+  MANAGE).
+- **routes crew (leaf): 60.2+60.3 MERGED at 4.13 PREPARE — ON
+  TRACK** (committed diff: lane-B first probe resolved with the
+  constructive dodging enemy, strata non-exhaustive by middle-band
+  witness, hugging stratum emptied, lever (c) walled with brick +
+  reopening condition, rate landed on two explicit members, L596
+  fence repaired, evidence leg at nineteen mutation-audited checks;
+  disciplined residue cleanup at its own PREPARE). Standing riders
+  from 4.12 still bind: f5 EMPTY-AS-WORDED (pincer card owes its
+  metric before any Pade spend), digit_prod_unification triage at my
+  pen. Fold into MANAGE steer.
+- **pool5 (verify, docket #5): COMPLETE, REPORT MERGED at 4.13
+  PREPARE — retire at MANAGE.** Six lots, outcome line "Disproved":
+  bdt§A refutation-failed (one unused float calc on the evidence
+  page to repair), bdt§B refuted-as-stated (corner specialization
+  with all four fences SURVIVED; generic-section hypotheses admit
+  the s_i<P counterexample), bdt§D refuted-as-stated (best-exponent
+  repair proves the intended equivalent; frozen text never defines
+  the best exponent), bdt§E′ refutation-failed ("not necessary" →
+  "not claimed necessary" language fix), L571 grading record
+  refuted-as-stated (missing keeper adoption + overstated Leg-1
+  disjointness; NO tier move, row still 1 — record repair or
+  re-grade at my pen), L302 repoint refuted-as-stated (M3/M4 gaps;
+  M2/M5/partial-sum/multiplier-sign survive; stale marker STAYS).
+  Adjudication of all six is PLAN's first-order intake.
+- **ess_window (leaf crew): AT SEA, init-only** (2 config commits;
+  docket = ESS audit-chain items 1–3 & 5). Not merged — mid-flight.
+- **pool6 (verify, docket #6): AT SEA, init-only** (PT/M1/M2/R3, pin
+  2d1cc5fb). Not merged — mid-flight. Docket #7 sequences after its
+  R3 lot.
 - pool4, pool3, l566_rung, ra_rung_cell, pool1, pool2, wall_estate:
   retired.
 
