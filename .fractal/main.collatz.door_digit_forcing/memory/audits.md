@@ -67,8 +67,18 @@ protocol's fresh re-runs, per the plan.
 
 ### Fingerprint addendum (122.1, computed after all writes)
 
-Audited-state token (pre-commit, all filings + corrections + fold +
-post-mortem on disk): `786f92be50997d7e7e27549f97c819e82dc5037e`
+Audited-state token, computed LAST — after the filing commits `b173cffb`
+(the 117.1 package + frontier + triage fold + memory drain) and `29de9466`
+(the NT driver's default-destination repair, made after the node battery's
+argument-free invocation exposed a `sys.argv[1]` crash; both invocation
+modes re-verified 5/0): **`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`**.
+
+This is the hash of the EMPTY surface: the plan's REVIEW step 5 authorizes
+the mid-iteration commit, so every claim-bearing write is already
+committed and the tracked-diff-plus-untracked surface the command hashes
+is empty. COMMIT's byte-for-byte re-run must reproduce exactly this value;
+any other value means a claim-bearing edit landed after this review and
+blocks the finish.
 
 Exact command run, from the worktree root (`NODE_DIR` as exported by the
 loop, `${NODE_DIR%/*}` =
@@ -81,10 +91,13 @@ cd "$(git rev-parse --show-toplevel)" &&
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
 
-NOTE FOR COMMIT: the plan's REVIEW step 5 authorizes a mid-iteration
-commit of the filing, executed immediately after this token was computed —
-so the claim-bearing surface the token hashes is committed at REVIEW, and
-COMMIT's byte-for-byte re-run of the command above will hash the emptied
-surface. The post-commit re-run value is recorded below the commit; a
-re-run matching THAT value confirms no claim-bearing edit landed after the
-review. Any other value blocks the finish.
+Superseded intermediate token `786f92be50997d7e7e27549f97c819e82dc5037e`
+(computed pre-commit, before the battery exposed the driver repair) is
+recorded here only so no other record's mention of it dangles.
+
+FINISH-GATE NOTE FOR COMMIT: the node battery (`scripts/test.sh`) was
+relaunched in the background after the repair; its log lands at
+`tmp/review_122_1/battery_rerun.log` ending with its exit line. The
+battery's own final line must read `gate battery: all green` (and exit 0)
+before `fractal node finish` — requirement #2. Its first run failed ONLY
+on the now-repaired NT argv crash; every other leg printed green.
