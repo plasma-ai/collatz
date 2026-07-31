@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T20:04:43Z
+updated: 2026-07-31T21:00:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -340,6 +340,15 @@ the killing; THEOREM Q proves the witness's quadratic complexity
 p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
 candidate proof, not a measurement. Rides the exclusion law's own
 audit gate. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex/_index|sturmian_corridor_annex/]]: Open route: annex the slope-irrational (Sturmian) stratum of the
+collapse complement via Hecke-Mahler -- CF-driven functional systems
+with hyperbolic substitution matrices, inside published Mahler
+admissibility (p-adic variants). The stratum
+escapes every polynomial degree and is archimedean-immune (rent ->
+0). Obligations: B1 summed-Beatty functional system; B2 2-adic
+admissibility + P-5 check; B3 H1-cell nonemptiness via L577(E) --
+if empty, retarget to L529's critical stratum. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge/]]: The carry run-compresses into pure 2-3-S-units: the cofinal alignment
 family is a family of S-unit forms with one fixed integer coefficient

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T19:46:03Z
+updated: 2026-07-31T20:59:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -160,6 +160,15 @@ exactly that. Piecewise translations of a Cantor set are the habitat of
 Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/keyhole_deposit_dictionary/_index|keyhole_deposit_dictionary/]]: Instrument lead (cycle face): at a word's own rung the bridge
+numerator of the periodic seed IS the deposit mod 2^E, oriented by
+c*eps (L147(c) side selection); integral cycle iff D | rho, seed
+rho/D; residue = [-3^r k] mod D, overflow k < (3/2)^r -- a
+rung-uniform deficit of ~E - 0.585 r bits. Priced dead as a
+corner-cell exclusion; the value is the dictionary row plus two
+fences: the D = 1 stratum is keyhole-invisible, and per-height
+ladders are identically raw LOCK (no early pruning). Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index|linear_form_kernel/]]: Expanded over the state interval instead of the sites, the whole
 fixed-defect census is one integer vector plus a bounded

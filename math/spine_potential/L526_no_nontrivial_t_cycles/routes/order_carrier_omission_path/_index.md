@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-07-30T13:25:00Z
+updated: 2026-07-31T20:57:49Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path
@@ -307,3 +307,53 @@ annotated bibliography, algebraic number theory entries) rides the
 mint: each ingredient is elementary, but the organized carrier and its
 corner instantiation appear unpublished after the recorded library
 grep.
+
+## The exponential-sum instrument lane (small-subgroup energy)
+
+A second instrument shape for the omission demand, read at the cycle's
+own rung rather than the corner cell. Mod D = |2^E - 3^r| the keyhole
+congruence 2^E === 3^r collapses the two coefficient arms, and the
+integrality demand D | rho reads as the vanishing mod D of an r-term
++/-free sum of DISTINCT elements of the multiplicative set
+{3^i 2^e} inside <2,3> mod D, with monotone exponent structure
+(0 <= e(1) < ... < e(r) < E). The demanded missing mathematics: a
+NON-anchored upper bound N(E, r, D) on the number of monotone-exponent
+words with rho === 0 (mod D), asymptotically below the realized word
+count of the cell, through additive energy of <2> mod D --
+small-subgroup exponential-sum territory (Bourgain-Konyagin-Shparlinski
+2012; Kowalski 2024; library-held), replacing anchored Baker-genre
+counting entirely. The deposit-size window
+(3^r - 2^r)/x_min <= D <= 3^r 2^{E-r}/x_min (both edges elementary from
+the tier-1 identity pair, the floor from verification as context) pins
+the classical cycle regime deep-lossy down the CF fan of log2(3), which
+is exactly the small-subgroup arena; the window's lower edge is a
+conductor floor no anchored engine supplies.
+
+**Mandatory split form.** An all-r count claim is FALSE: the 11-step
+twin cycle is a genuine vanishing witness at (E,r) = (11,7)
+(rho = 2363 = 17*139 === 0 mod 139), and REPEATED cycle words give
+D | rho at every shape (11m, 7m) -- likewise the trivial cycle at
+(2m, m) -- so vanishing witnesses exist at arbitrarily large r.
+Any omission statement on this lane is scoped to PRIMITIVE
+(minimal-period) plus-oriented words in the asymptotic-r regime, with
+the small-r regime closed by witnesses; the twin-transportability
+pre-kill does not fire against the split form (the twin plausibly also
+has no large primitive cycles), and the sign is consumed at the side
+selection and the plus-side floor, where it must be.
+
+**Census state (exact, both directions of the pre-registration).** Over
+the deep-lossy fan cells (Q >= 6) with E <= 40 plus sampled cells to
+E = 60, exact residue counts of monotone-exponent words show NO excess
+vanishing -- the pre-registered killer of this energy lane did not fire
+-- and no deficit either: the plus-oriented cells carry ZERO vanishing
+words against a necklace-corrected expectation of about 1.04 (every hit
+in the box is a rotation of the twin cycle's word or its double), i.e.
+Poisson-clean null, consistent with the incumbent trillion-word census
+above at the necklace-corrected expectation ~0.89. Random-residue
+evidence cannot decide the omission; the lane's demand is an exact
+theorem on primitive plus-oriented hit necklaces. One identity fence
+rides with it: per-height congruence ladders on rho are identically raw
+LOCK at every height (low === -2^m high mod D is equivalent to D | rho
+whenever the high part is known, and unavailable otherwise) -- no
+per-height or transducer-synchrony pruning can substitute for the count
+bound.

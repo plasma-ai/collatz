@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T20:04:43Z
+updated: 2026-07-31T21:00:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -399,6 +399,15 @@ and the clearance budget, the conductor-room display exhausting the
 L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/keyhole_depth_gauge/_index|keyhole_depth_gauge/]]: Instrument lead: depth v2(x+1) >= Lambda reads at every admissible
+rung of height A <= Lambda as one forced residue S = 3^K mod D,
+fiber exactly the top-Q interval -- depth converts with no estimate
+loss into conductor-calibrated near-miss below 2-power multiples
+(blur exactly Q; tight rungs make the gauge exact; spine
+tolerances Q in [6,478]). Twin x-1 events land at residue 0, as
+smallness does -- the sign spend is which end. Consumption routed
+to the digit-forcing bar's owner. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
 lift-bit/endpoint/parity dictionary; the grammar windows pinning

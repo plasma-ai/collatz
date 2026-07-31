@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-31T01:41:15Z
+updated: 2026-07-31T21:00:14Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -108,6 +108,16 @@ deep cell via the index-3 weld, the bounded-depth cell bare, with
 FLOOR and the analytic tail off the path. Held below the map bar:
 the gate is not yet a proposition, and the arithmetic opening is
 an indexing identity of held rows.
+
+[[spine_potential/L529_no_divergent_orbit/leads/realized_score_dichotomy/_index|realized_score_dichotomy/]]: Lead: every positive integer's word is score-forced -- theta ->
+-infinity linearly (home; side by L147(c)) or theta -> +infinity
+with summable deficit (divergent; by L683 through the exact deposit
+product) -- the middle band is empty of realizers. The deposit
+half of DIV* is seedless; the enemy narrows to the
+summable-escape class E; L529 iff per-seed real divergence of the
+deposit series (2-adic sum -n). Core duplicates
+floor_forced_word_law; delta: tape form, E-narrowing, escape clock.
+Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/record_jump_termination/_index|record_jump_termination/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff the record-jump map terminates from every start (cycles
