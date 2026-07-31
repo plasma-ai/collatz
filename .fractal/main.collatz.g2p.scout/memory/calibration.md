@@ -552,3 +552,29 @@ updated: 2026-07-29T15:16:23Z
 - Poll mechanics lesson: the harness Bash default timeout (120s)
   backgrounds a longer poll — pass timeout: 600000 explicitly on
   poll windows or the window detaches and re-bills on notify.
+
+## Width-3 fan-out + FIRED experiment gate + full filing tail — recorded
+
+- EIGHTH recording (NEWEST for this shape; price width-3-with-probe
+  from this): three dense literature/theory briefs at pinned opus/max
+  (served fable — thirteenth pin-defect reproduction), 32.8 min, 3/3
+  delivered 30–44KB, 0 retries. Meter shape: front (PREPARE+SYNC+PLAN)
+  ≈ $12.6 (PLAN ran $7.4 — steer/config verification + brief-writing;
+  price PLAN at $6–7.5 when a directive conflict must be verified);
+  SURVEY+EXPERIMENT step block ≈ $57.3 with the conditional probe
+  FIRING inside it (gate: iteration spend $67.08 ≤ $68 at survey end —
+  the gate fired because PREPARE+SYNC ran lean; a $68 gate is
+  realistic, not decorative, when the front stays under ~$13); REVIEW
+  ≈ $14–16 carrying 13 ledger rows + THREE new route dirs + one new
+  lead dir + one page sharpening + evidence adoption (20 files) + gates
+  — the evidence-adoption desc surcharge was ~$1.5 (five link-row descs
+  + excluded-path repair), cheaper than the .md-heavy prior recording
+  because outputs rode as .json and the formulation as byte-exact .txt
+  (sha preserved through lint — REUSE THIS TRICK). Whole-shape
+  projection ≈ $90–92 incl. COMMIT — a fired-gate width-3 iteration
+  fits under a $100 cap ONLY because the front ran lean; at a $12+
+  front, budget the gate at ≤ $66 or plan the stand-down branch.
+- Salvage-ladder note: polling by timeout-bounded `tail -f | grep -m3`
+  journal reads worked cleanly (three ~9-min polls, ~$1–2 each at long
+  context; the SESSION meter includes live subagent burn — the $63/$70
+  thresholds read correctly mid-flight).

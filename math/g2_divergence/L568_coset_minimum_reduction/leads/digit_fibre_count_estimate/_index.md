@@ -254,3 +254,57 @@ spacings (gaps 2 and 3), or work the Ostrowski/three-distance
 structure of `α = 2^S/q` against the forced positions — and
 calibrate against the decided hard classes, whose exact `|V_1|`,
 `|V_2|`, and orders are exact data.
+
+**The elementary dual bound (measured; the k = 1 half settled at
+constant factor).** In the m-dual, `A_k` is a disjoint union of
+`2^{kΔ−d_0}` integer intervals of length `2^{d_0}` (rotation-pinned;
+the count's rotation-dependence is O(1) and any evidence must keep the
+rotation pinned), and the dual Beatty points form an AP of spacing
+`2^{kS}/q > 1`, so
+
+    |V_k(q)| ≤ 2^{kΔ−d_0}·(⌊2^{d_0}·q/2^{kS}⌋ + 1) ≤ q·2^{−kL} + 2^{kΔ−d_0}
+
+— one line, unconditional, uniform over π, sign-blind (both twins).
+Loss factor against the naive density: exactly `1 + 2^{kS−d_0}/q`. At
+k = 1 this is CONSTANT-FACTOR whenever `q ≳ 2^{S−d_0}` (measured 1.42×
+at the tightest decided row); at k = 2 it is structurally dead — the
+loss is ≈ 2^{2S−d_0}/q ≈ 2^S (measured 15087× on a fully-enumerable
+toy row): almost no component interval is hit and the truth is carried
+by cancellation across mostly-empty intervals. The k = 2 ask is
+genuinely not a rounding problem.
+
+**The fair-share reduction and the probed obstruction (the k = 2
+state of the art on this lead).** The full-modulus ℓ1 mass is
+unit-free (`Σ_h |Â_k(uh)| = N·λ_π^k` identically, with `λ_π` the
+per-block transfer-matrix pressure); after the transferable
+moment/kernel kit, the open content of the displayed bound is exactly
+the factor-q fair share of the unit-orbit prefix
+`Σ_{0<|h|≤N/q} |Â_2(uh)|` — measured clearing all fifteen calibration
+rows (exact at the tightest: 13.6 against the criterion budget 64.01;
+model `2λ_π²4^L/q` within 7%; the two period-8 rows tight at 489/538
+and 70/77 are the sharpness calibrators). The unit-falsity witness
+above is its failure at extreme units. The repulsion form's naive-box
+short-vector ABSENCE instantiation is falsified with exact
+certificates, and the surviving obstruction is location/anchoring —
+the executed probe, its certificates, and the location-aware successor
+statement live on
+[[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|routes/fibre_lattice_repulsion_svp]],
+which now carries this lead's upper-bound campaign.
+
+**The Ostrowski mis-aim datum (fences the dual's literature home).**
+At every measured row the continued-fraction-convergent frequencies
+carry ≤ 1.6% of the honest Fourier error: the three-distance/Ostrowski
+shelf prices the Archimedean axis while the mass here is 2-adic — the
+joint object is the repulsion lattice already displayed above, not a
+new one. Beatty-dual literature rows, graded: Bourgain
+prescribed-binary-digits (per-position restrictions at small density;
+statement via Maynard's survey arXiv:1910.13402 Thm 2.2;
+primary UNVERIFIED-AT-SOURCE); Swaenepoel PLMS 2020 (explicit
+all-bases per-position; UNVERIFIED-AT-SOURCE); Chow–Varjú–Yu
+arXiv:2402.18395 (missing-digit Fourier ℓ1 dimension,
+averaged-over-conductor — not per-row); the Spiegelhofer and
+Drmota–Müllner–Spiegelhofer Beatty-digit line (single-functional
+equidistribution direction — no constant-factor uppers; CF-hypothesis
+uniformity failure at this family). Source-visible degeneracy note:
+Maynard's Lemma 10.1 hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
+at base-power moduli. The four graded verdicts above stand untouched.

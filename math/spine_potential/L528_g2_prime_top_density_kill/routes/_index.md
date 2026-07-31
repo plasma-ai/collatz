@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T12:32:45Z
+updated: 2026-07-31T16:09:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -185,6 +185,23 @@ horns verbatim word classes; every discrepancy-strip word of every
 width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
+Exact display: at every H2_V index with nonzero DICT shift,
+log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
+"t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
+kill with an exact escape rate, equivalent to the face at bounded
+depth by the weld. The openness concentrates in one tail condition
+plus the unbounded-depth dodge profile, priced as a gap bill.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
+primes and its empirical discriminator. Lemma P1 verifies at theorem
+level, but the corollary re-pricing mis-conditions by a factor S —
+making the T7 splitting door finite-range and the size/capacity door
+structurally unavoidable. The discriminator: a complete prime-S
+factorization sweep through periods ~45–75, where one found breaking
+prime settles the pricing and hands the front its first live prime-S
+residual layer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
