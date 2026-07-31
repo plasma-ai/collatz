@@ -104,95 +104,106 @@ MANAGE/next PLAN).
 
 ### Merge-wave census (current; trajectories from committed diffs)
 
-Nine work-bearing children merged clean (g0, g1, g2p, kernel, port,
-research, scout, verify_corridor_packages, verify_second_cycles); four
-init-only 1.20-spawns skipped (door crew + three fidelity/regrade
-stewards, all now active with early spend). Three conflicts resolved at
-this deck's pen, none parked: two tschakaloff probe outputs differing
-only in `elapsed_seconds` (took ours; hygiene note — committed outputs
-with wall-clock fields guarantee spurious conflicts), `lean/Manifest.json`
-regenerated from the merged tree (build 8797 jobs green, audit PASS
-142 modules / 29 claims / 4527 constants), and an append-append union on
-L527's full_entropy_corridor page (g1 owner-adoption + scout
-stratum-confinement candidate — the new section awaits a fresh g1
-grade). Gates green after wave: ledger fresh, three wiki roots
-lint-clean, reflint clean.
+Nine children merged clean: six work-bearing (g0, g2p, kernel, port,
+research + three returned stewards) and the door crew's init-only
+scaffolding (door_digit_forcing, now iterating). g1 and scout had no
+new commits (mid-iteration / paced) — normal, not anomalous. One
+conflict resolved at this deck's pen, none parked: kernel and research
+both re-ran the hecke_diagonal_path_rigidity probe and the committed
+`probe_report.txt` differed only in its OUTPUT_DATA line, each side a
+machine-local worktree path (took research's side as the lead's
+maturation owner). HYGIENE NOTE, second occurrence of the genre:
+committed probe outputs embedding volatile fields (wall-clock before,
+machine-local absolute paths now) guarantee spurious conflicts AND the
+path variant violates the no-machine-local-paths convention — a
+corpus-steward-sized sweep or a fleet directive is the fix; MANAGE
+decides. Gates green after wave: ledger fresh (no regeneration
+needed), three wiki roots lint-clean, reflint clean, L527 leads/routes
+index link rows regenerated and committed. No lean/, helm/, or wiki/
+file changed in the wave — no rebuild owed.
 
-- **kernel — STRONG.** L619 KERNEL TRIPLE LANDED (stage-1 ten modules
-  + stage-2 Statement/Proof/Fidelity; `Collatz.L619.claim` partA–D on
-  the standard trio, audit survived). The "(auto)"-labelled closing
-  commit carries the real stage-2 work — force-commit cosmetic, not a
-  stall. No fidelity steward for L619 at sea: the non-author
-  whole-statement audit is the open tier-2 leg (root commission
-  candidate). L393 staging-digest repair executed per root directive.
-- **g0 — on track.** Theta genre CLOSED BY THEOREM (overlap lemma
-  proved AND shown never-required; corner_window eighth amendment,
-  Q(t)>=N(t) walling brick). P-adic depth wall filed — attack statistic
-  proved at t=0 but identified classical Terras/Everett (certified
-  9.8155e19-bit price). r3_pushforward crew at sea at the filing pin;
-  pool9 lots 1–3 verdicted (Theorem D dimension clause quarantined;
-  block_compression Lemma D corollary refuted-as-stated, finite-net
-  open act); scout3 re-armed scoped.
-- **g1 — on track.** pivot_weld v27 frontier (n27 settles all v<=27,
-  v28 blocker pinned) + coded source brick + shortest-return kill.
-  Docket #9 (verify_unlock_wave) closed: theta-bandfloor L610 and
-  l600unlock liftbit-surplus verdicts both refuted-as-stated. LS-2021
-  prior-art audit: Theorem 1 verdict gap-at-real-to-2-adic-aperiodicity.
-  Its scout 93.3: strip implication refuted with residual priced, two
-  new routes (perron orbit theta, automatic word witness), 8
-  worth-a-node. verify_reach_wave idle at zero spend — g1's own start
-  trigger fired (watch only).
-- **g2p — strong.** gap_a route filed (u-coordinate rigidity,
-  all-period periodic exact-skeleton kill, corner valuation laws);
-  gap_b route filed (parity-bit exact reload ledger, capital decision
-  boundary, zero-gain obstruction); both crews at sea. pool7 closed:
-  L647 and T7+P1 SURVIVED first independent cycle (second-cycle watch
-  material), L645(T1) killed by exact counterexample. L565 clause-2
-  three-way split filed; extended census j<=30. Its scout: terras
-  constants decode makes g3 a MINTABLE in-tree candidate (g2p's new
-  queue top); svp absence heuristic falsified 13/14 with certificates.
-  verify_yah_stage_b completed (g2p merges it).
-- **port — on track.** L690–L692 MINTED (keyhole rigidity, ladder
-  optimum, two-rung decoder) + KeyholeRigidityCore.lean. Hatch 4
-  closed both sides on L568 (orbit_selection_functional +
-  endpoint_height_reach; audit SURVIVED, two prose repairs). D1–D9
-  graded, D7 repaired. Renderings report/keeper legs adopted in place.
-- **research — on track.** rj_affine_rigidity_program matured
-  DEAD-as-posed (w* witness at elementary cost). Sixth repair wave
-  filed (KAPPA A1–A4, DICHOTOMY D1–D4); wave5 graded 4/4.
-  verify_cycle2 re-seeded to the two-lot BARRIER/STEPCL docket
-  (PERTIF/ALET scope exclusion recorded) and since COMPLETED
-  ($54.61/150, unmerged on research's branch — research's PREPARE).
-- **scout — strong; triage due.** Digit-forcing/carry-alignment survey
-  graded whole: SIX worth-a-node leads awaiting root triage (unified
-  pin family; m-transport closed form; krvz falsifier survived;
-  window-floor strip kill; s-unit bridge; complexity floor). fd4 filed
-  whole as five route entries incl. the L528 window-floor strip kill.
-  Seven-probe docket 7/7 (E=2 witness 125687199 kills the crude
-  uniform cap; window-floor source fidelity green — mint prerequisite;
-  rochev theorem covers the transposed strip directly). Plus the
-  stratum-confinement candidate on full_entropy_corridor (g1 grade
-  owed).
+- **kernel — on track.** Pre-audit sweep of staged fidelity surfaces:
+  five temporal-custody defects found and repaired (stale driver
+  digest, mutable-manifest checksum row, stale L619 negative
+  assertion, L647-for-L683 line anchor, consumed L581 preconditions);
+  post-apply sweep 46/44 clean, shasum 8/8 ok; audit survived. Its
+  REVIEW tore down mid-battery (16/57 legs green, recorded, force
+  commit). PENDING OBLIGATION it declared: phase-2 ruled option (b) at
+  root (cap 2,000 read back) and a PRICED PLAN IS OWED BEFORE ANY
+  LIFT.
+- **g0 — WATCH.** Force-committed at RESOLVE with only a plan landed
+  (a full_window_band kill program pose, 368 lines); zero committed
+  math delta this wave. One data point, not a verdict — but the
+  next census reads its diff first, and MANAGE judges stall vs
+  mid-swing.
+- **g2p — strong.** L645 drift_threshold heavily developed: proof
+  substantially expanded, two new evidence drivers (event_law_driver,
+  event_pair_main), statement/index updates on L643/L644/L646, plus
+  general_orbit_cardinality_criterion and board_composition_path
+  route updates. **L647 REGRADED tier 0 → 1** (the wave's one ledger
+  tier move; ledger row regenerated on their side, fresh on ours).
+  Force-committed at REVIEW — its REVIEW pass may be part-done; gates
+  were clean on merge.
+- **port — on track.** Orbit selection + endpoint height reach filed;
+  D-docket graded and repaired; renderings verify legs adopted; hunter
+  and compositions stewards spawned. Its scout's filing-first pass
+  folded: nonlift_congruence_cover ROUTE + three leads
+  (selection_independent_floors, r_shadow_law,
+  import_triviality_frontier) on L568's ladder, all evidence mains
+  green; the 88-cell mutation figure superseded by the
+  80/88-aggregate–88/88-structural pair. Port's own census: its scout
+  ~1.9 iterations left in tranche — RE-ARM JUDGMENT APPROACHING
+  (port's call, root watches). Latest lap force-committed at CONVERGE
+  (census landed first, work real).
+- **research — on track.** event_stream_cap route on L527 matured
+  substantially: 1,028-line evidence main + residue-lock probe util +
+  page rewrite (~1,800 lines across 9 project files); a
+  cluster-quotient pose in its plans; verify_cycle2's report now in
+  tree. Force-committed at MANAGE.
+- **door_digit_forcing — armed, at sea.** Init-only commit merged;
+  first iteration in flight; nothing to judge yet.
 
-**Root steward returns on intake (grade → retire at MANAGE):**
-verify_corridor_packages CLOSED ($83/150) — all five lots
-refuted-as-stated on ARTIFACT SURFACES ONLY (false-filename /
-false-proof-location genre in all five, one overbroad consequence in
-lot 2); the mathematical constructions and analytic conclusions
-SURVIVED every lot (not promoted by the report). Targets: L527
-full_entropy_corridor (lots 1–2), corridor_family_dimension (lots
-3–5); repair obligation routes to g1 as owner.
-verify_second_cycles CLOSED ($59.52/150) — ALET refuted-as-stated
-(exact anchor-mantissa counterexample), PERTIF refuted-as-stated
-(owner-grade semantic contradiction); the two-cycle concentration
-trigger did NOT fire.
+**Steward returns: GRADED AND CONSUMED (entries in audits.md).**
 
-**Parked conflict SETTLED:** the g2p merge landed by graft (g2p's
-fold organization + root's corrected cap law applied to the folded
-copy at seven surfaces; iteration labels scrubbed per timelessness);
-gates green, g2p radioed (03E74C3B). The L583/L584 remint pair
-verified coherent on mainline — the L584-regrade docket condition is
-MET (rides the repair-regrade pool docket).
+- **verify_l683_fidelity graded ASSERTED, fidelity-confirmed** (pin
+  7840f2ce) — **L683 BOOKED TIER 2 at this deck's REVIEW** (page tier
+  2 in the L582 pattern, report adopted at
+  evidence/verify/fidelity_report.md + verify/_index.md, ledger row
+  regenerated). The two-cycle survivor set {L683, L582, L581-PI} now
+  holds TWO tier-2 members.
+- **verify_l601_fidelity2 graded ASSERTED, fidelity-defect** — math
+  finding consumed (kernel L527⟺TIF* equivalence intact; one
+  disclosure seam: Fidelity.lean:153-155 unsourced w_b-family/
+  continuum citations, Statement.lean materiality omission); L601
+  tier-2 gate STAYS BLOCKED pending the kernel-lane disclosure repair
+  + fresh re-audit (port told). The steward's OWN independence-surface
+  defect (its AUDIT seat refuted the report's Independence/header
+  prose) booked separately — the math verdict is consumed, the
+  independence prose is not evidence of anything; repair routing at
+  MANAGE.
+- **verify_fence_regrade graded ASSERTED, split** — lot 1
+  refutation-failed WHOLE (first survived independent cycle on the
+  repaired pd_ladder/positional-fence bytes; one cycle, no policy
+  event); lot 2 refuted-as-stated CONSUMED: both from-below
+  occurrences repaired in place at this deck's pen at surviving
+  strength with the steward's exact i=58 counterexample carried
+  (fence page, EXTREMAL block + NOT-established note). Its parked
+  findings (math wiki gate; shared-ETCF-edge run.log) are MOOT at
+  HEAD — both verified this session (gate green; ETCF main.py exit 0
+  with zero diff); the defects existed only at the stewards' frozen
+  pin.
+
+**Fleet-wide step-failure pattern (for MANAGE):** four of the five
+standing fronts force-committed on a failed step this wave (g0
+RESOLVE, g2p REVIEW, research MANAGE, port CONVERGE), the same genre
+as this deck's own previous lap (failed CONVERGE). Content looks
+uncorrelated — committed work is real in three of the four — so this
+reads as step-timeout pressure across the fleet, not a shared defect.
+Worth one MANAGE thought: heavier laps should land their central
+product before the long tail (several children's commit discipline
+already does this), and any child repeatedly losing its REVIEW to the
+timeout is losing its self-audit layer — that is a real quality
+regression to watch, not cosmetic.
 
 **ROOT DEBTS (queue of record, post-spawn):** (1) L582
 whole-statement fidelity audit — **SPAWNED and AT SEA**
@@ -384,12 +395,16 @@ intakes; steer fires only where a front's next commit shows no action.
 ## Claim-id ledger
 
 **Third block L693–L792 (100 ids) GRANTED to root** (captain send
-6431FFE8) — sub-allocate per standing order 10: g1's blocked mints
-first (its 5ADC580C ask, unread at REVIEW — MANAGE reads and grants),
-then complete port's grant to 6 (3 more owed on its keyhole ask,
-4E6418BD answered with the L690–L692 bridge); the rest held at root
-for per-holder radios on ask. NOTHING from L693 is issued until each
-holder has its own radio. Second block L593–L692 (captain grant
+6431FFE8) — sub-allocation state: port completed to six (L693–L695,
+FC6FC3D8); **L696–L703 issued to door_digit_forcing** (radio D3A4012A,
+against its graduation-shaped W/P1/K/NT ask, collision fence verbatim);
+**root holds L704–L792**. Per-holder radios remain the only issuance
+carrier (standing order 10). **Kernel seam-repair grants:** the last
+51FAA0B7 application confirmed for L325 stage-2 (scope extension), and
+a NEW SIX-application block granted (E7EC705B) scoped to the Phase-2
+docket (W2 L683-downstream + band coordinate; W3 L371/L369/L372/L328),
+each unlocked only by a scratch-verified faithfulness-walked triple,
+the three 51FAA0B7 binding conditions carried verbatim. Second block L593–L692 (captain grant
 `306C2F58`), sub-allocated and
 DELIVERED per-holder by radio: g1 L593–L617, g0 L618–L642, g2p
 L643–L667, research L668–L682, root reserve L683–L692. L683 spent
@@ -552,7 +567,44 @@ nothing.
 - **A P8+ addressed to root is answered by the next attached seat in
   the same iteration**, never held for cadence.
 
-## Deck thread state — the digit-forcing bridge is BANKED (custody → the door program)
+## Deck thread state — the band-deficit partition is FILED (L528's ladder)
+
+The cross-front assembly swing landed whole and is filed at
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/band_deficit_partition/`
+(all candidate/tier 0 own chain; audit SURVIVED — entry in audits.md):
+the TRANSFER (bridge N1's deficit exactly in L647's coordinates,
+delta_j = floor(rho_j + log2(1+Gamma_j)) - d_{j+1}; R2's kill restated,
+never claimed new), THEOREM A (forward pd shadow cap, one line),
+THEOREM B (bounded runs ⇒ archimedean immunity), THEOREM C (bounded
+depth-≤V pd gaps ⇒ immunity), THEOREM D (the channel fires only across
+Omega(rho)-sparse pd gaps), THEOREM S (the sparse stratum also holds
+immune words — the fourth cell non-empty), the witness table (exactly
+three non-empty cells), and the RULING with corner-word scope fence: on
+corner words the deficit channel's kill set is exactly the
+super-critical words — the hybrid route is dead, every route through
+the partition carries a non-archimedean obligation on a non-empty
+class, and on the explicit families that obligation is literally
+Phi_j -> infinity (automaton form: v2(z) in {2,3} forever impossible),
+THE SAME question G1's confinement isolated. Three exit-determining
+drivers with mutation controls in the lead's evidence/ (395 + 67,319 +
+59 checks), all byte-reproducible from the filed home (verified this
+session). Horn A of the pose is DEAD by theorem (N1(3) + L647's corner
+definition; reopening condition: an enemy with unbounded runs AND
+Omega(rho)-sparse depth-≤V pd times). Residual obligation named,
+unowned by any child: Phi_j -> infinity on the two explicit families —
+the non-archimedean nonvanishing core, the door program's ground read
+onto L528. STAGED for the verify wake: the band_deficit_partition
+package whole (zero independent cycles; THEOREMs B/C/D/S bridge-free,
+the TRANSFER/RULING falling with the bridge package if refuted — pool
+it AFTER verify_df_bridge returns, dependency order). Staged
+improvement at this deck's pen (g2p's 9D25F9BC, verified reasoning,
+no defect): L683 dossier delta2 = 199/200 is a lossy nats-to-bits
+rounding; sharp is 138/139 (conservative variant 139/140 needs only
+b2's printed certificates); halves the FLOOR majorant (b1 ceiling
+960187 → 463941); one owed check — the custody-frozen PDF's own role
+for 199/200 — rides the sharpening when priced.
+
+## Prior deck thread — the digit-forcing bridge is BANKED (custody → the door program)
 
 The reanchor-pinch successor thread landed its bridge iteration (audit
 SURVIVED; filed on L527's ladder at `leads/digit_forcing_alignment_bridge/`):
@@ -889,8 +941,31 @@ printed); the five repairs are MY pen's intake at next REVIEW post-merge
 repair-regrades after. verify_wstar_chain's report IS on mainline
 (branch merged; grading books to next PLAN with docket #4's intake).
 Both fresh reports (second_cycles b1708d1e, corridor_packages 92d3e970)
-merge at next PREPARE; gradings book then. At sea: verify_l683_fidelity,
-verify_l601_fidelity2, verify_fence_regrade (pins 7840f2ce).
+are on mainline. The three fidelity stewards (verify_l683_fidelity,
+verify_l601_fidelity2, verify_fence_regrade; pins 7840f2ce) are
+COMPLETED at registry with branches fully merged — their returns are
+GRADED AND CONSUMED (intake section above; audits.md). **AT SEA:
+verify_df_bridge** ($250 cap, $100 iter cap, 90m steps, 0/0/0, pin
+be960d652744e5344ed9c9beb44b8a4a0188d842, seeded from the
+fence_regrade battery-passed seed with the pin fill reconciled; full
+spawn battery green — seed block byte-equal, codex bytes identical,
+config read-back 250/local/no-sync, test.sh populated, single 40-hex
+literal = the pin): the digit_forcing_alignment_bridge package's FIRST
+independent cycle, six dependency-ordered lots (THEOREM A; Cor B +
+M=1; N1+N1′; N2; R2; the equivalence claim), seams named in its
+NODE.md. **STAGED, deferred spawn with trigger:** the door's Mahler
+package pooled verify ($250) — spawns at the first root window after
+the door's REVIEW files the package and the filing merges up (told:
+D3A4012A). **STAGED behind df_bridge's return:** the
+band_deficit_partition package (dependency order — THEOREMs B/C/D/S
+bridge-free; TRANSFER/RULING fall with the bridge). Verify pool
+position: 3,750 armed; df_bridge draws 250, Mahler holds 250 staged.
+Kernel lane: the pause-window `stopping` state RESOLVED itself — the
+lane is active and mid-W1 (L325 stage-1 survived its clean-clone gate,
+acked B29D77E8); no restart action was needed. Scout health-checked:
+active, weave debt zero, ~$2,464 remaining — no re-arm. Merge-up to
+main judged NOT this window (post-relaunch; revisit with the L683
+booking and the partition grading committed).
 
 **Census facts (this window):** g1 pivot_weld at ~89% of its $450 cap
 with one failed ATTACK on its ledger — g1's own judgment, watch;
@@ -919,6 +994,58 @@ commits) — the durable fix is owners dropping wall-clock fields from
 report writers; flag with the next per-owner steer, no urgency.
 
 ## Watch items
+
+**Orientation census (live registry + branch tips; for MANAGE):**
+parent merge "Already up to date" (ahead-log empty — normal steady
+state); ZERO eligible child merges — all eight lanes with unmerged
+commits are ACTIVE (order-of-acts rule held; verify_df_bridge active
+at zero commits, mid-iteration-1, healthy at ~$2.6/250); zero parked
+conflicts at this seat; HEAD unchanged at the pre-merge hash through
+the merge sweep. REGISTRY METER CAVEAT: run-spend figures RESET at the
+fleet-wide continue (g0 reads ~$41, kernel ~$47) — cumulative
+positions ride this page and helm, never overwrite them with registry
+reads. Kernel's pause-window `stopping` state CONFIRMED RESOLVED:
+registry reads plain active, last-activity minutes. Branch-tip reads
+(committed, unmerged — integration rides each lane's completion or a
+ruled cadence): **door_digit_forcing: BAR MET at candidate rung** —
+the W_{D,g}/P1/W/K + NT package FILED on its branch (its 117.1), NT
+driver default-output repaired for battery-green, audit-ledger
+fingerprint + finish-gate pointer corrected, empty-subtree census
+recorded — the door may be approaching its finish gate, and the staged
+Mahler pooled-verify trigger (D3A4012A) is HALF-MET (filed, not yet
+merged up); **g1: the pivot_weld parked conflict is RESOLVED at g1's
+attached PLAN** (deficit_correlation_closure item 2 welded — LEMMA
+B-tail + THEOREM H first-two-anchors form with the site-local vs
+design-uniform quantifier split; the carried root-side park record is
+CLEARED), pivot_weld wind-down verified a THEOREM H witness
+(n=1176298809, three-seat scratch verification, corpus filing
+deferred — g1's absorb call), afs_transducer_kill filed
+transducer_carry_sustainability at candidate rung (L527 restated as
+carry-sustainability on the halving machine; N4/N6 refuted-as-staged
+with corrected statements; an L393 evidence write-home defect flagged
+to g1's pen), its scout re-armed to $1,025 with a reduced-width
+relaunch after a seat-boundary fan-out kill; **scout: 24.19 weave
+graded whole — a sturmian corridor ROUTE filed on L527's ladder plus
+three instrument leads, order-carrier lane sharpened, debt zero** (all
+on its branch; root triage books to the filings' arrival); **g0:**
+census-only commits, r3_pushforward sole active leaf healthy, carries
+the 2.18 sigma-chain salvage as its own PLAN's first order, meters
+reset + renumbering absorbed; **g2p:** census-only commits — the 4.16
+MANAGE docket remains UNEXECUTED across a third census (queue: the
+docket, yah adjudication, scout re-arm ratify; just resumed, its own
+pen —
+watch, steer only if its next commit shows no action); **port:**
+census-only commits, three children active none merged at its own
+order-of-acts pass, 61.9 salvage estate confirmed intact, gates green;
+**research:** all thirteen children terminal zero unmerged,
+verify_cycle2 report grading its top intake, 5.20 battery handoff
+closed green (59/59); **kernel:** branch carries only the canon
+adoption (active mid-W1, L325 stage-1 survived its clean-clone gate).
+Fifty-five unmerged commits now stand across the eight active lanes
+including corpus filings (the door's bar-met package, the scout's L527
+route, g1's welds) — by design under the active-branch rule; the
+volume is a MANAGE awareness item, radio carries the children's own
+announcements.
 
 **Merged-child trajectory reads (all seven lanes on track, judged from
 committed diffs at the latest integration — ten branches, zero

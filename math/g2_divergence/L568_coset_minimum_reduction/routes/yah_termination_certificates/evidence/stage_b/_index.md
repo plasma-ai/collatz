@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-07-31T11:36:46Z
+updated: 2026-07-31T22:32:12Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b
@@ -73,6 +73,10 @@ criteria.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/compact_typed_verdict.json|compact_typed_verdict.json]]: ...
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/fresh_stage_a_audit.json|fresh_stage_a_audit.json]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/fresh_stage_a_result.json|fresh_stage_a_result.json]]: ...
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/full_typed_srs_smoke.py|full_typed_srs_smoke.py]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/literal_srs_smoke.py|literal_srs_smoke.py]]: ...
@@ -92,6 +96,8 @@ criteria.
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/typed_verdict.json|typed_verdict.json]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verdict.json|verdict.json]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: ...
 
 ***
 

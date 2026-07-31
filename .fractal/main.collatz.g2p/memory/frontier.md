@@ -8,203 +8,200 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-07-31T20:08:45Z
+updated: 2026-07-31T22:40:00Z
 ---
 
 # frontier
 
-## The live target and its state (after iteration 16)
+## The live target and its state (after iteration 135.1)
 
-**Pool7's six-lot adjudication is EXECUTED on the record (audits.md
-4.16 SURVIVED — ninth consecutive clean chain), and the lot-6 repair
-produced the iteration's lead finding:**
+**The strip-kill adoption pose executed whole (audits.md 135.1
+SURVIVED — tenth consecutive clean chain), and the chain's lead
+finding retires a funded program's target:**
 
-- **L645 repaired whole, proved-with-repaired-statement (tier 0,
-  repair in place)**: the exact all-epoch transition law (GT) with
-  the drop-mismatch term explicit — old T1 is its equal-drop
-  specialization, refuted at every unequal-drop row (963 in corpus);
-  NO head-free all-epoch law exists in (a, e, e', eta, sigma, b)
-  (exact collision: heads 77/137 share the full tuple, drifts
-  differ by −48 = −Δx/3); honest two-arm T4 (strict positive arm
-  only; negative-arm strictness OPEN, swept min 485); T5 exact scope
-  (envelope holds strictly before the first σ=+1 row, REFUTED after
-  — witness head 911); repaired T6.
-- **The EVENT-PAIR LAW (T7–T9, CONVERGE's lead finding, verified at
-  full depth by RESOLVE and audited here)**: carrier pair
-  PSI = 2eta+x / CHI = eta−x (each mismatch row leaves head-free
-  exactly the functional the opposite-sign row consumes);
-  ALTERNATION IS A THEOREM (M1+P3, unconditional, both arms); the
-  exact persistence criterion (one inequality on the deep side's
-  margin vs 3/4 of its range, deciding all 963 mismatch rows); the
-  event cost eta_{J+2} = T1²(eta_J) − 2^(a'+1−e')/9; the corrected
-  head-free recurrence T9 (head enters for exactly one epoch per
-  mismatch row, annihilated by the next) — unconditional exactly
-  when mismatch runs have EVEN length. Evenness reduced to ONE
-  word-side inequality at run-opening rows: zeta_j < B_j/4 and
-  zeta'_j 2^{−e_j} < B_j/4 (T8'(iv); sharp at 0.9734; automatic in
-  Case A; the crude route through 2^{D_j−b} is a recorded failed
-  approach — needs an H2-family prefix bound no filed row supplies).
-  Three evidence legs green incl. mutation tooth
-  (main.py / event_law_driver.py / event_pair_main.py; the
-  caps/gate defect RESOLVE caught was repaired by the v2 gate).
-- **L643/L644/L646 re-fenced on the repaired row** (fragment
-  survivals recorded; depends_on L247 removed on all four cards —
-  definitional restatement, anatomy's substantive-consumption rule).
-- **L647 → TIER 1** (pool7 lot 4 refutation-failed, independent
-  fresh-context cycle; ledger row moves at this battery's tools
-  ledger run). T7+P1 survived-cycle marks filed (lot 3), fenced
-  from period 32.
-- **Lot 2 RE-SCOPED**: the period-boundary theorem is now the
-  complete least-period-15 row + bounded overlap clauses; 16–32
-  demoted to author-recorded extension reports (pricing ground
-  reproduced three times; the ~30-min bar not met; kernel spec =
-  optional evidence-extension docket in PERIOD_GATE_PRICING.md).
-  **Custody freeze 508A54BD LIFTED.** Lot 1's dependency repaired
-  (real bridge = shift_coordinate_constant2_kill §§1–2,5 +
-  parity_transfer_law; essentiality witness filed). Lot 5 reconciled
-  (mooted by the root's landed tier-2 record).
-- **Scope truth**: nothing here moves L528; the pair law is
-  wall-side d2_d3 material serving the margin_events obligation;
-  wall separators priced by citation; sign-consuming (twin constants
-  move; ghost has no eta).
+- **KS-LEDGER (NW-6, candidate proof, tier 0)**: on every divergent
+  positive T-orbit, Σ_j j·R_j·2^{-j} ≤ 3.43e8 ABSOLUTELY and
+  orbit-uniformly, all polynomial moments finite — exactly L565's
+  conclusion (the level-resolved KS ledger), proved with NO L565
+  hypothesis: runs inject into block values by L329 maximality
+  (R_j ≤ V_j free), values distinct (L325(a)), WINDOW-FLOOR caps N_j.
+  L565's five-clause financing schema is RETIRED as a route to its
+  own target; FLOOR re-derives as a corollary (L343(c)+L330(a));
+  any carry-flatness/(DECAY) pose must name a NON-ledger payoff.
+  Filed on the new lead
+  `spine_potential/L528.../leads/ledger_census_power_saving/` with
+  six evidence drivers re-run green from the filed location.
+- **LEDGER-CENSUS (NW-2)**: Σ_j 2^{-sρ_j} < ∞ for every s > δ2 on
+  every divergent orbit — the instrument's EXACT reach is
+  non-summability (witnessed both directions: excludes a no-envelope
+  word; a summable liminf-1 profile survives). Carrier repaired to
+  tier-1-only (MASTER via L10(a′)/L115(i) + FLOOR; the tier-0
+  FORCED-PACKAGE bank is NOT consumed — Gronwall replaces it).
+  Band form: no divergent orbit is band-locked at any c < 139/138,
+  ANY grammar — closes the c ∈ (1, 139/138) slice of
+  band_coordinate_end_to_end_map cells B ∪ D, audit-free.
+- **The sharp exponent (NW-1)**: the dossier's δ2 = 199/200 is a
+  nats-to-bits rounding; sharp in-tree value 138/139 (q = 139 holds,
+  138 fails, exact integers; conservative 139/140 needs only b2's
+  printed certificates). Radioed to the root (9D25F9BC — L683's
+  majorant halves). Hard ceiling 20/19 while δ1 = 1/20 stands;
+  threshold re-optimization needs the source's δ1(θ) — a priced
+  source-read task; window-splitting DEAD (α = 1 optimal).
+- **window_floor_strip_kill GRADED+ADOPTED** as a census instrument
+  (never a kill): route page repaired whole 135.1 — carrier fixed
+  (L146(P3) was wrong twice: wrong object, wrong direction), the
+  177-bit row demoted certificate→probe (orbit-uniformity fails on
+  the per-orbit (n+Γ_∞); the order-statistic byproduct IS uniform),
+  priority phrase cut (GT(6) per-window is SOURCE mathematics),
+  supersession rewritten narrow+NW-6 (S2), ranked below H2
+  pinch/board_composition_path/F3/DIV-CLOSE, above D2.
+  event_stream_reload_floor stays open UNADOPTED below it.
+- **Scope truth**: c = 2 flagship survives at every exponent; the
+  corner NT ∧ H2 ∧ convergent ledger, the CARRY face, and L528 are
+  untouched. Not breakthrough-grade (all four seats concur);
+  steering-grade. NW-5 priced the H2 channel: the census is H2-BLIND
+  structurally (H2_V cofinal, not tail-form); under tail-H2,
+  NT ∧ H2_V empty for V < 0.36601 and average depth ≤ 2.732V —
+  conditional price tags on the H2-to-all-indices question.
 
-## Doors and maps (state after 4.16)
+## Doors and maps (state after 135.1)
 
-- **mod2_parity_program door updated at this pen**: gap_a's
-  race-risk asymmetry beside the OR terms (GAP A = hard equivalent
-  of the corner kill — corrected A069B3DC form; GAP B =
-  sufficient-only); gap_b's capital decision boundary banked +
-  capital-blindness brick (zero-gain family witness). gap_b's NEW
-  (T8) retune proposal (seed-support disjunction — the two lanes as
-  halves of one criterion) DEFERRED behind (T6)'s verify cycle.
-- **lemma_st_scope door (G3) RE-PRICED import → MINT**: no reachable
-  ST statement exists anywhere (scout's lemma_st_import_verdict,
-  adopted); g*(j) definable in-tree as the census capacity crossing;
-  L538(ii) quantifiers non-importable (orthogonal basis).
-- **board_composition_path reconciled**: L683 supersession on
-  entries 4–6 (financing payoff = the level-resolved KS ledger,
-  never FLOOR); entry 9 import→mint; the two ungraded 23.22
-  candidates noted at the seam (within_budget_transfer,
-  carry_flatness_instrument — inform, never support).
-- **L568 roadmap**: port co-tending wave ranked (entry 3 of Next);
-  consumption fenced behind pool8 lot (e); E-4/imprimitive_telescope
-  at this pen, next spawn wave.
+- **mod2_parity_program door**: gap_a's 103.2/103.3 proposal
+  ADJUDICATED ACCEPT and EXECUTED — banked: the exact-subclass
+  periodic kill at ALL periods (eventually-exact class only), the
+  corner valuation laws (odd-invariant), the depth-2 return system
+  with mod-8 face + reset price ((1−p*)/p*); brick added: automaton
+  refinement in realized anchor x mod 2^k dead; bar-reading
+  clarification recorded (no adaptive adversary on the
+  eventually-exact branch). (T8) door retune stays sequenced behind
+  (T6)'s verify cycle = pool8 lot (e).
+- **board_composition_path**: entries 4–6 seam re-reconciled — the
+  re-priced financing payoff is now PAID (KS-LEDGER discharge);
+  surviving seam content = the clause apparatus's non-ledger uses,
+  the CARRY face, the H2 channel.
+- **yah_termination_certificates (L568)**: stage-(b) adjudication
+  EXECUTED — lots 2–3 refutation-failed (survived-cycle marks; lot
+  3's one-way-conditional scope carried verbatim); lot 1
+  refuted-as-stated ARTIFACT-FIDELITY only, all three defects
+  REPAIRED in place (wrapper path, source_sha256 provenance
+  annotation, rule-JSON citations) — wrapper re-runs whole (2,360
+  rows validated); steward keeper harness adopted at
+  evidence/stage_b/verify_lots/, re-runs clean. Repaired lot-1
+  fidelity re-verification = named pool candidate. Stage-(c) gate
+  stands pending the quantified macro-step encoding lemma.
+- **L568 roadmap**: port's SECOND co-tending wave adopted/ranked into
+  Next entry 3 (import_triviality_frontier first,
+  r_shadow_law evidence-grade, selection_independent_floors — its
+  surviving enemy = full-density described selection, same frame as
+  the c = 2 flagship; nonlift_congruence_cover ranked behind the SVP
+  refine, its rung-uniform cover theorem queued as spawn material
+  behind E-4 and T8'(iv)). CONSUMPTION FENCE restated: behind
+  pool9's anchor_transport_inventory lot (displaced from pool8 by
+  the (T6) swap).
 
-## Subtree (state at 4.24 PREPARE)
+## Subtree (state at 135.1 MANAGE close — docket EXECUTED)
 
-**SPONSOR-ORDERED FULL PAUSE in force (2026-07-31T20:03:55Z, operator
-stop cascaded root → this node → children; reason: credit outage
-repair). Iterations 4.17–4.23 all failed at zero cost during the
-outage (agent error, ~13 s each) — no work was lost and none was
-done; 4.16's MANAGE docket below remains UNEXECUTED. This node and
-all three active children park gracefully after their current steps.
-On resume: PLAN reads tmp/prepare_deltas.md (4.24), then the queue is
-the unexecuted MANAGE docket + the yah adjudication + the scout
-re-arm decision.**
-
-- **pool7**: COMPLETE ($85.48/$300), verdicts executed — RETIRE at
-  MANAGE.
-- **verify_yah_stage_b**: COMPLETE ($46.55/$200), merged at 4.24
-  PREPARE. Verdicts on L568's yah_termination_certificates stage-(b)
-  lots: lot 1 (encoding_lemma) refuted-as-stated — ARTIFACT-FIDELITY
-  only (223-rule boundary arithmetic + counter semantics SURVIVED;
-  two cited rule JSONs absent at the pin, one evidence assertion
-  false); lot 2 (quota_gap_certificate) refutation-failed; lot 3
-  (door_bridge) refutation-failed (one-way conditional, scope
-  disclosed). Adjudication = top intake; RETIRE at MANAGE.
-- **gap_a**: ON TRACK ($262.54/$1,500). 103.3 landed the depth-2
-  return-system theorem package on gap_a_mod8_branch_criterion:
-  reopening condition 1 WALLED at theorem grade (every
-  single-horizon size-vs-valuation coupling reduces to u_k >= 1 +
-  the two-sided comparison), condition 1' installed (word-uniform
-  cylinder-minimum bound), theorem D' summable correction
-  (L579(vi) via L683), theorem H (convergent ledger and 2-adic
-  realizer = two completions of one rational seed series), psi/v=2
-  composition exact, sixth evidence driver four teeth green. 103.4
-  "failed on PLAN" = outage artifact, not a work failure.
-- **gap_b**: ON TRACK ($207.79/$1,500). 104.2 landed the SEED-WINDOW
-  TRANSFER: b_n parity is a seed gap-window digit ((T6), six
-  agreeing code paths); door target REPRICED to the seed-support
-  disjunction ((T8): minimal sufficient target = supp(nu) infinite;
-  door proposal staged for this pen); exhaustive seed-cost census
-  (T9); r3-to-c-cage transport dead; zero-gain fixture out of the
-  seed coordinate's domain. Gap b open, bar clause 1 unmet. 104.3
-  "failed on CONVERGE" = outage artifact. Promotion queue unchanged:
-  (T6) + (T1)+(T3) package — verify-steward material (pool8 swap or
-  pool9); now also (T8)'s repricing needs door-page adjudication at
-  this pen.
-- **scout**: 23.22 merged (the two worth-a-node instrument routes now
-  IN TREE on L565: carry_flatness_instrument, within_budget_transfer;
-  leads memory folded). Spend $1,584.89/$1,740 — $155 left, BELOW one
-  width-3 iteration; stopped mid-23.23 (EXPERIMENT) by the pause.
-  Re-arm decision is NOW: +$400 + width remedy max_iter_cost 100→130,
-  or retire at the frontier; intake grading condition MET.
-- **MANAGE 4.16 docket (STILL unexecuted)**: retire pool7 (+ now
-  yah); spawn pool8 ($300, six lots — or swap (e)/(f) for gap_b's
-  (T6) and (T1)+(T3)); spawn decay_confinement leaf ($800, mint
-  L648–L650) — RETUNE the seed against scout 23.22 (carry-flatness
-  as primary target + fate-blindness fence) or hold one iteration;
-  scout re-arm; steering notes to both gap crews.
+- **pool7**: RETIRED at 135.1 MANAGE ($88.11/$300 final).
+- **verify_yah_stage_b**: RETIRED at 135.1 MANAGE ($46.55/$200 final;
+  verdicts executed at 135.1 REVIEW).
+- **pool8 (verify_g2p_pool8)**: AT SEA since 23:02Z — $300 cap,
+  $75 iter cap, 45m step timeout, 0/0/0 lockdown, pin a2bc488a. Six
+  lots: (a) L583 post-repair fidelity, (b) L565 split first cycle,
+  (c) graved legs, (d) extended census, (e) gap_b (T6) — GATES the
+  (T8) door adjudication, (f) gap_b (T1)+(T3). Seed gate exit 0
+  recorded in the MANAGE record (13 checks); byte-diffs vs canon
+  fences exactly the fills; codex fence byte-identical; custody
+  premises verified at the pin. Report expected ~2 iterations;
+  verdict summary names lot (e) FIRST.
+- **gap_a**: ACTIVE, ON TRACK. 103.3/125.1 landed condition-1 WALLED
+  at theorem grade + the (1′) replacement + theorem H two-completion
+  literal. Door proposal executed at my pen (above). Promotion pools
+  staged for pool9/pool10: C+C3, F+F1′/F4, D+G, E; W′+corollary, D′,
+  H+E′. New at 22:00Z (SYNC 135.2 reads): x+5 coordinate follow-up
+  (p6, CF6701E1).
+- **gap_b**: ACTIVE, ON TRACK. (T6)+(T1)+(T3) go to pool8 lots
+  (e)/(f) this MANAGE; mint request F2A354D7 answered at MANAGE from
+  L651+; 104.3's salvage docket theirs. New at 22:08Z (SYNC 135.2):
+  126.1 CONVERGE 9 claims HELD, BURST downgraded to corollary of
+  gap_a B2+D′ (p6, D15E914B) — cross-lane interaction to watch.
+- **scout**: RATIFIED at 135.1 MANAGE (directive ADA05999): +$400 on
+  its OWN ledger (through ≈$2,140 recorded), width remedy EXECUTED
+  (max_iter_cost 100→130, read back), retire-at-frontier unchanged,
+  meter headroom explicitly excluded. Mid-23.23 SURVEY at steer time,
+  healthy. Its AB54910A falsification was consumed by RESOLVE Ruling
+  2 (told so): repair fork = weight-tilted completion bridge, one of
+  the two named gap candidates for the re-scoped decay pose.
+- **Decay leaf: RE-SCOPE EXECUTED as no-spawn** (RULINGS Ruling 2):
+  the KS-ledger payoff is discharged by NW-6 AND the route-as-stated
+  input is scout-falsified; re-scoped pose = 135.2 PLAN intake
+  against the two named surviving gaps (CARRY-face interface via the
+  scout's weight-tilted completion bridge; the H2-to-all-indices
+  channel priced by NW-5) with payoff ≠ KS ledger; $800 stays
+  banked; L648–L650 stay earmarked-unspent.
+- **Steering sent 135.1 MANAGE**: gap_b 027A1380 (promotion executed
+  as pool8 lots (e)/(f); NO mint needed — F2A354D7 was a promotion
+  request, not an id request; (T8) fires on lot (e)'s verdict);
+  gap_a A36FAF6B (door edits executed; x+5 proposal → stage as
+  proposal section, adjudication next REVIEW after merge; pools
+  staged 135.2; Steiner lead relayed rootward at COMMIT; L683
+  tier-2 + KS-LEDGER context); parent BAA1B6D2 (three-item ack).
 
 ## Pending and gated
 
-- **Root E36E4811**: my three upward offerings
-  ACCEPTED-FOR-ADJUDICATION (hold staged-text custody; nothing files
-  until the root's pen rules); window_floor_strip_kill NOW IN TREE
-  (parent 1.21 wave landed the route on L528's ladder: WINDOW-FLOOR
-  N_J <= 8(J+1)*2^{J*199/200} per dyadic block, J >= 29, one step
-  before L683's dyadic summation; + L146 P3 empties growth exponents
-  (1, 200/199) and regularly-varying index-1 profiles from the
-  post-FLOOR corner; mint of the row stays the ROOT's pen — this
-  front consumes; TOP PLAN intake, adoption/ranking owed);
-  event_stream_reload_floor adoption/ranking owed; L568/L596 keyhole
-  custody: coordinate with port when the clause-(iii) re-route
-  consumes those coordinates.
-- **Parent 1.21 wave intake (merged 4.24 PREPARE)**: wave-5
-  corridor-packages verdicts in my custody — lot A TRANSPORT2
-  (L419's transport_window_induction route) refuted-as-stated
-  (endpoint-binder consequence refuted); lot D DICHOTOMY
-  (L528's hecke_diagonal_path_rigidity lead) refuted-as-stated (four
-  scope/fidelity defects: same-left-coset converse fails at 3 in S,
-  vacuous G1-D refutation, no uniform A(n) from L683, sentinel
-  survived absurd mutation) — both artifact-surface, math cores
-  survive, preserved disjoint harnesses target frozen bytes; repairs
-  need fresh audits. New commons rows: L690/L691/L692 (port's
-  keyhole ladder rigidity, exact optimum L*, two-rung decoder —
-  faithful parity-word coordinate on Z_2 minus one {0,1} defect;
-  tier 0, no orbit content). L619 kernel triple landed. Root leads
-  filed on MY L568: endpoint_height_reach + orbit_selection_functional
-  (hatch 4 closed both sides — tape-local no-go + rung-scale residue
-  law; mandatory dyadic visits; root-audited SURVIVED). My tranche
-  unchanged ($13,500, helm/ledger.md reconciled to 61,446 root).
-- **Verify pool (staged)**: pool8's six lots (L583 fidelity; L565
-  split first cycle; graved-leg findings; extended census; port's
-  anchor_transport_inventory; research's pd_predecessor_closure) +
-  the NEW candidates: the repaired L645 row + T7–T9 (verify debt on
-  the card), gap_b's (T6) and (T1)+(T3).
-- Root docket #1 (L195/L196/L200) still NOT landed — L571 → L302
-  chain stays gated.
-- Promotion candidates staged this REVIEW (next PLAN prices the
-  gate): the L645 repaired row + event-pair law (the chain's lead
-  candidate — one steward lot with the three legs);
-  T8'(iv)'s quarter-cut inequality as a claim-sized SPAWN pose
-  (word-side only; margin_events Case A/B terrain).
-- Entry-6 Lemma-ST source-scope debt: DISCHARGED for the ST class by
-  the import verdict (no source statement exists); the mint replaces
-  the import as G3's resolution.
-- PF-H2⁻ POSITIONS-audit contact: root holds grading until my
-  contact — unchanged.
+- **PARENT STEER FA55DD77 (arrived at 135.1 MANAGE, acked BAA1B6D2)**:
+  (i) ESTATE REPAIR, first-in-line at 135.2's filing pen —
+  L528's hecke_diagonal_path_rigidity `evidence/main.py` writes
+  `evidence/probe_output/`, an illegal home per anatomy's evidence
+  contract (queued post-fingerprint, never executed at 135.1 MANAGE);
+  (ii) band_deficit_partition (root's new L528 lead, tier 0,
+  consumption-fenced): deficit-shaped kills vacuous on the
+  bounded-gap substratum + a sparse sub-critical family (THEOREM S),
+  hybrid route dead, residual = L647's Phi_j → ∞ — read against
+  band_coordinate_end_to_end_map g1–g4 at the 135.2 map
+  reconciliation, beside KS-LEDGER's B∪D closure; (iii) **L683
+  BOOKED TIER 2 at root REVIEW** (ledger row moves on merge) — the
+  census chain stands on tier-2 FLOOR; the 138/139 sharpening is
+  verified-reasoning at the root's pen, staged as improvement.
+- **NW-6 mint question (135.2 PLAN)**: KS-LEDGER discharges a named
+  conditional target of live tier-0 L565 — own claim row? Mint from
+  L651+ if yes. Also 135.2: L565's row/roadmap needs the
+  discharge recorded at ITS page once the mint question settles
+  (deliberately not edited at 135.1 — one seam per iteration; the
+  board map + strip-kill page carry the record).
+- **Pool9 slate (staged, 135.2 spawn)**: L645+event-pair-law lot;
+  port anchor_transport_inventory + research pd_predecessor_closure
+  (displaced); repaired yah lot-1 fidelity cycle; gap_a return-system
+  tranche 1; the ledger_census_power_saving package (LEDGER-CENSUS +
+  KS-LEDGER + NW-1) — the chain's own promotion candidates.
+- **Source-read debts (named, owed)**: δ2's source-level role (gates
+  138/139, NOT the 139/140 variant); δ1(θ) dependence (gates only
+  NW-3's conjectured (1, 1.036)); the custody-frozen GT PDF is not
+  on this worktree's surface.
+- **Root docket #1 (L195/L196/L200)** still NOT landed — L571 → L302
+  stale chain stays gated.
+- **Root E36E4811**: three upward offerings still on the root's pen
+  (custody: tmp/attack staged texts, do not GC). WINDOW-FLOOR mint
+  stays the ROOT's pen; the exponent finding rides its decision
+  (radio 9D25F9BC).
+- L647's FORCED-PACKAGE tier grade improvable via the Gronwall
+  derivation — owning-front call, flagged for a later pass.
+- The window-to-value bridge: NO LONGER a gap for the ledger (NW-6
+  bypassed it); remains the missing piece only for L565's clause
+  (2)(i)/(ii) count shapes as written.
 - Twin-side walk gap: periods 30/32 (two-line diff, budget only).
 - BHZ Prop 3.3 novelty-check debt; stale-fence debts (L261 Theorem Z
-  text + L441 gloss; L302 desc length note — also scout-flagged)
+  text + L441 gloss; L302 desc note; margin_events/L645 desc notes)
   stand.
 - **Ids**: block L643–L667 mine; L643–L647 spent; L648–L650
-  sub-allocated to the decay leaf at spawn; **next front mint L651**.
+  earmarked-unspent (decay leaf NOT spawned); **next front mint
+  L651**. No sub-allocation moved at 135.1 (gap_b's F2A354D7 was a
+  promotion request, not an id request — executed as pool8 lots).
 
-## Standing rules (booked from operations; adds at 4.16)
+## Standing rules (booked from operations; adds at 135.1)
 
 - Steward deploys: byte-diff PREPARE fill hash lines vs NODE.md pin;
-  battery POPULATED + pre-start `grep -L "No-op by default"`.
+  battery POPULATED + pre-start `grep -L "No-op by default"`; seed
+  gate exit-0 in the MANAGE record BEFORE start (seeding law).
 - Decisive artifacts filed/copied out BEFORE any EXPERIMENT
   stand-down.
 - Pose the equivalence question before the import hunt; pose the
@@ -215,35 +212,38 @@ re-arm decision.**
   attack seat.
 - Never poll a subagent transcript; wait for completion.
 - No iteration labels, radio ids, or session artifacts in math/
-  prose; battery residue is gitignored.
+  prose; battery residue is gitignored (large regenerable outputs
+  deleted before commit — 135.1: the 1.5MB rows.jsonl).
 - Verify a routing instruction's target exists before executing it.
 - Composition-shaped detached windows price at ≈$150 total; heavy
-  lines only for prose-verification poses — **AMENDED 4.16: an
-  adjudication whose core is a claim REPAIR on live mathematics
-  invites lead-finding depth; price CONVERGE ≤ $200 / RESOLVE ≤ $100
-  for that shape** (calibration.md 4.16).
-- `fractal node start` normalizes the child's compact seed block and
-  injects the condensed mandate — author with the canonical 6-item
-  binding list; expect the benign post-start NODE.md diff.
-- **New (4.16): machine-caps sentences are checked against the
-  COMMITTED gate before filing** (pool7's defect class recurred in
-  staged text and was caught at RESOLVE — the v2-driver repair
-  pattern: make the caps true by extending the gate, never by
-  trimming the caps silently).
-- **New (4.16): RESOLVE writing an executable ruling sheet
-  (RULINGS.md with exact substitutions) is the cleanest
-  REVIEW-handoff shape** — keep commissioning it.
+  lines only for prose-verification poses — AMENDED 4.16 (CONVERGE ≤
+  $200 / RESOLVE ≤ $100 for claim-repair adjudications). **AMENDED
+  135.1: those are CEILINGS, not targets — the actual 135.1
+  grading chain ran ~$33 total across all three detached seats while
+  producing six new-work results; keep the ceilings, expect actuals
+  far under for grading/adoption shapes.**
+- Machine-caps sentences checked against the COMMITTED gate before
+  filing.
+- RESOLVE writing an executable RULINGS.md is the cleanest
+  REVIEW-handoff shape — keep commissioning it.
+- **New (135.1): a detached seat's draft wiki-links are path-VERIFIED
+  at the filing pen before writing** (CONVERGE's draft guessed
+  `L329_block_letter_dichotomy`; the real directory is
+  `div/L329_inblock_dwell_rigidity` — one wrong link would have
+  broken the lead page).
+- **New (135.1): read detached records WHOLE before adjudicating —
+  an incremental record's mid-file "End of record" can be superseded
+  by a corrected close** (CONVERGE's NW-6 landed after its own first
+  close and refuted half of its own Claim-7 verdict).
 
 ## Hygiene flags (COMMIT outbox carries)
 
-- Upward-offering custody: staged texts held under tmp/attack (4.15
-  adjudication evidence) — the root's pen rules; do not garbage-
-  collect that scratch until the root's adjudication lands.
+- Upward-offering custody: staged texts under tmp/attack — the
+  root's pen rules; do not garbage-collect.
 - gap_a evidence/out gitignore mismatch: ruled to gap_a's pen.
-- L645 evidence event_law_driver.py writes JSON to a caller-supplied
-  path (documented /tmp invocation); no in-tree residue.
 - Pyright nits on evidence scripts — runtime green, not chased.
 - L573 dangling SHA256SUMS (g0's pen), harmonic_mass link-1 (root
   scout's page), L346-consumption dual-reading flag stand.
 - Stale seed mint-block note (L581–L584 exhausted; live block
-  L643–L667) rides until the spawner repairs NODE.md.
+  L643–L667) and stale NODE.md tranche line ($7,500 vs live
+  $13,500) ride until the spawner repairs NODE.md.

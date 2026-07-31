@@ -1,0 +1,2138 @@
+{
+  "arithmetic": "Python exact int + fractions.Fraction",
+  "bounded_run_stratum": {
+    "bounded_depth_pd_times": 1201,
+    "family_blocks": 600,
+    "final_delta_hat_delta": [
+      275,
+      273
+    ],
+    "max_bounded_depth_pd_gap": 3,
+    "max_depth": 3,
+    "random_bounded_run_tails": [
+      {
+        "last": [
+          69,
+          65
+        ],
+        "max_run": 3
+      },
+      {
+        "last": [
+          59,
+          57
+        ],
+        "max_run": 3
+      },
+      {
+        "last": [
+          61,
+          55
+        ],
+        "max_run": 3
+      },
+      {
+        "last": [
+          66,
+          64
+        ],
+        "max_run": 3
+      },
+      {
+        "last": [
+          291,
+          290
+        ],
+        "max_run": 5
+      },
+      {
+        "last": [
+          295,
+          293
+        ],
+        "max_run": 5
+      },
+      {
+        "last": [
+          290,
+          289
+        ],
+        "max_run": 5
+      },
+      {
+        "last": [
+          271,
+          269
+        ],
+        "max_run": 5
+      },
+      {
+        "last": [
+          642,
+          641
+        ],
+        "max_run": 8
+      },
+      {
+        "last": [
+          642,
+          641
+        ],
+        "max_run": 8
+      },
+      {
+        "last": [
+          642,
+          641
+        ],
+        "max_run": 8
+      },
+      {
+        "last": [
+          642,
+          641
+        ],
+        "max_run": 8
+      }
+    ],
+    "realizer_prefix_blocks": 300,
+    "realizer_seed_bits": 1050
+  },
+  "checks": [
+    {
+      "detail": "blocks=13 len=84 pd=46",
+      "name": "A:word:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=30 len=250 pd=123",
+      "name": "A:word:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=3 len=18 pd=12",
+      "name": "A:word:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=16 len=122 pd=58",
+      "name": "A:word:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=3 len=16 pd=12",
+      "name": "A:word:4",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=14 len=115 pd=58",
+      "name": "A:word:5",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=19 len=131 pd=65",
+      "name": "A:word:6",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=24 len=193 pd=95",
+      "name": "A:word:7",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=7 len=45 pd=25",
+      "name": "A:word:8",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=10 len=70 pd=40",
+      "name": "A:word:9",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=5 len=31 pd=19",
+      "name": "A:word:10",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=8 len=50 pd=27",
+      "name": "A:word:11",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=25 len=174 pd=87",
+      "name": "A:word:12",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=10 len=88 pd=48",
+      "name": "A:word:13",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=25 len=218 pd=105",
+      "name": "A:word:14",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=12 len=90 pd=46",
+      "name": "A:word:15",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=5 len=40 pd=22",
+      "name": "A:word:16",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=24 len=187 pd=95",
+      "name": "A:word:17",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=23 len=141 pd=72",
+      "name": "A:word:18",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=18 len=174 pd=88",
+      "name": "A:word:19",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=5 len=31 pd=17",
+      "name": "A:word:20",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=4 len=28 pd=20",
+      "name": "A:word:21",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=19 len=124 pd=67",
+      "name": "A:word:22",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=10 len=97 pd=52",
+      "name": "A:word:23",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=27 len=160 pd=86",
+      "name": "A:word:24",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=30 len=303 pd=145",
+      "name": "A:word:25",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=19 len=141 pd=70",
+      "name": "A:word:26",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=6 len=51 pd=28",
+      "name": "A:word:27",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=29 len=192 pd=94",
+      "name": "A:word:28",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=14 len=107 pd=56",
+      "name": "A:word:29",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=1 len=10 pd=10",
+      "name": "A:word:30",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=14 len=107 pd=55",
+      "name": "A:word:31",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=13 len=96 pd=47",
+      "name": "A:word:32",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=2 len=23 pd=17",
+      "name": "A:word:33",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=27 len=190 pd=91",
+      "name": "A:word:34",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=4 len=32 pd=19",
+      "name": "A:word:35",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=17 len=128 pd=65",
+      "name": "A:word:36",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=28 len=229 pd=112",
+      "name": "A:word:37",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=1 len=9 pd=9",
+      "name": "A:word:38",
+      "status": "PASS"
+    },
+    {
+      "detail": "blocks=14 len=114 pd=58",
+      "name": "A:word:39",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:10",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:17",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:24",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:31",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:38",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:45",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:52",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:59",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:66",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:73",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:80",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:87",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:94",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:101",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:108",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:115",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:122",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:129",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:136",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:143",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:150",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:157",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:164",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:171",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:178",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:185",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:192",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:199",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:206",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:213",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:220",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:227",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:234",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:241",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:248",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:255",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:262",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:269",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:276",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:283",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:290",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:297",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:304",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:311",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:318",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:325",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:332",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:339",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:346",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:353",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:360",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:367",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:374",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:381",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:388",
+      "status": "PASS"
+    },
+    {
+      "detail": "cap over 120 steps",
+      "name": "A:orbit:395",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 58",
+      "name": "B:hat-escape:3:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:3:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:3:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 51",
+      "name": "B:hat-escape:3:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:3:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:3:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 46",
+      "name": "B:hat-escape:3:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:3:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:3:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 59",
+      "name": "B:hat-escape:3:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:3:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:3:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 265",
+      "name": "B:hat-escape:5:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:5:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:5:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 256",
+      "name": "B:hat-escape:5:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:5:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:5:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 261",
+      "name": "B:hat-escape:5:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:5:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:5:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 237",
+      "name": "B:hat-escape:5:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:5:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:5:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 582",
+      "name": "B:hat-escape:8:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:8:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:8:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 582",
+      "name": "B:hat-escape:8:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:8:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:8:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 582",
+      "name": "B:hat-escape:8:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:8:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:8:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "min hat_delta on tail = 582",
+      "name": "B:hat-escape:8:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "delta >= hat_delta (Gamma >= 0)",
+      "name": "B:full-ge-hat:8:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 on the tail",
+      "name": "B:n1-vacuous:8:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "max depth=3 <= V + (2/3)G with V=3 G=3",
+      "name": "C:gap-implies-depth-cap",
+      "status": "PASS"
+    },
+    {
+      "detail": "hat_delta >= 1 from block 30 on",
+      "name": "C:stratum-subcritical",
+      "status": "PASS"
+    },
+    {
+      "detail": "N1(1) bound < 1/2 from block 30 on",
+      "name": "C:stratum-n1-vacuous",
+      "status": "PASS"
+    },
+    {
+      "detail": "seed_bits=1050",
+      "name": "C:actual-realizer",
+      "status": "PASS"
+    },
+    {
+      "detail": "max pd depth on the orbit = 3",
+      "name": "C:orbit-pd-depth",
+      "status": "PASS"
+    },
+    {
+      "detail": "-delta at record windows = [5, 8, 9, 11, 14]",
+      "name": "D:records-supercritical",
+      "status": "PASS"
+    },
+    {
+      "detail": "THEOREM A on the witness",
+      "name": "D:shadow-cap-holds",
+      "status": "PASS"
+    },
+    {
+      "detail": "depth<=3 pd time per stage: [True, True, True, True, True] (last stage horizon-affected)",
+      "name": "D:bounded-depth-pd-per-stage",
+      "status": "PASS"
+    },
+    {
+      "detail": "gap=12 need=1.5",
+      "name": "D:gap-threshold:17",
+      "status": "PASS"
+    },
+    {
+      "detail": "gap=27 need=13.5",
+      "name": "D:gap-threshold:32",
+      "status": "PASS"
+    },
+    {
+      "detail": "gap=51 need=34.5",
+      "name": "D:gap-threshold:55",
+      "status": "PASS"
+    },
+    {
+      "detail": "gap=93 need=73.5",
+      "name": "D:gap-threshold:92",
+      "status": "PASS"
+    },
+    {
+      "detail": "gap=168 need=144.0",
+      "name": "D:gap-threshold:154",
+      "status": "PASS"
+    },
+    {
+      "detail": "rho trend 0 -> 48 -> 162",
+      "name": "D:witness-NT",
+      "status": "PASS"
+    },
+    {
+      "detail": "tail sum of 2^-rho = 2.931e-14",
+      "name": "D:witness-ledger",
+      "status": "PASS"
+    },
+    {
+      "detail": "H2_3 at 149/154 indices (fails only at record blocks)",
+      "name": "D:witness-h2-cofinal",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 9795536374304672421924058768997453371209866156643769171743633594622460633340900626408950571454966327282705201055994402961121119029313826510417656390286766116474861420664778995724915167776374234253045427787507394488468091780611059320214209781387719679564568803020923089436413199848272579619624475354640812892684319912",
+      "name": "E:z-recursion:0",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 16529967631639134711996849172683202563916649139336360477317381690925402318762769807065104089330255677289565026781990554996891888361967082236329795158608917821551328647371814555285794345622631520302014159391418728199289904879781162602861479006091776959265209855097807713423947274743959978108116302160956371756404789852",
+      "name": "E:z-recursion:1",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 18596213585594026550996455319268602884406230281753405536982054402291077608608116032948242100496537636950760655129739374371503374407212967515871019553435032549245244728293291374696518638825460460339765929315346069224201142989753807928219163881853249079173361086985033677601940684086954975371630839931075918225955388584",
+      "name": "E:z-recursion:2",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 31381110425689919804806518351265767367435513600458871843657216803866193464526195805600158544587907262354408605531435194251911944312171882683032345496421617426851350478994929194800375203017964526823355005719646491815839428795209550878869839050627357821105046834287244330953274904396736520939627042383690612006299718236",
+      "name": "E:z-recursion:3",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:4",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 35303749228901159780407333145173988288364952800516230824114368904349467647591970281300178362661395670148709681222864593533400937351193368018411388683474319605207769288869295344150422103395210092676274381434602303292819357394610744738728568931955777548743177688573149872322434267446328586057080422681651938507087183016",
+      "name": "E:z-recursion:4",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:5",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 59575076823770707129437374682481105236615857850871139515692997526089726655311449849694050986991105193375947587063584001587614081780138808531069218403362914333788110674966935893253837299479417031391213018670891386806632665603405631746604460072675374613504112349467190409544107826315679488971323213275287646230709621340",
+      "name": "E:z-recursion:5",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:6",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 67021961426742045520617046517791243391192840082230031955154622216850942487225381080905807360364993342547941035446532001786065842002656159597452870703783278625511624509337802879910566961914344160315114646004752810157461748803831335714930017581759796440192126393150589210737121304605139425092738614934698602009548324008",
+      "name": "E:z-recursion:6",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:7",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 113099559907627201816041265998772723222637917638763178924323424990935965447192830574028549920615926265549650497316022753013986108379482269320701719312634282680550866359507542359849081748230455770531755965133020367140716701106465379018944404669219656492824213288441619293118892201521172779843996412702303890891112796764",
+      "name": "E:z-recursion:7",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:8",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 127237004896080602043046424248619313625467657343608576289863853114802961128091934395782118660692917048743356809480525597140734371926917552985789434226713568015619724654445985154830216966759262741848225460774647913033306288744773551396312455252872113554427239949496821704758753726711319377324495964290091877252501896360",
+      "name": "E:z-recursion:8",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:9",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 214712445762136015947640840919545091742976671767339472489145252131229996903655139292882325239919297519754414615998386945174989252626673370663519670257579146026358285354377599948775991131406255876868880465057218353243704362256805367981277268239221691623095967414775886626780396913825351449235086939739530042863596950108",
+      "name": "E:z-recursion:9",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:10",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 241551501482403017941095946034488228210848755738256906550288408647633746516612031704492615894909209709723716442998185313321862909205007541996459629039776539279653071023674799942372990022832037861477490523189370647399167407538906038978936926769124403075982963341622872455127946528053520380389472807206971298221546568872",
+      "name": "E:z-recursion:10",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:11",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 407618158751555092775599408933198885105807275308308529803611689592881947246782803501331289322659291385158771497559437716230643659283450227119025624004622910034414557352451224902754420663529063891243265257882062967486095000221903940776956063922897430190721250638988597268028409766090315641907235362161764065748859834972",
+      "name": "E:z-recursion:11",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:12",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 458570428595499479372549335049848745744033184721847096029063150791992190652630653938997700487991702808303617934754367430759474116693881505508903827005200773788716377021507628015598723246470196877648673415117320838421856875249641933374075571913259608964561406968862171926531960986851605097145639782431984573967467314344",
+      "name": "E:z-recursion:12",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:13",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 773837598254905371441177002896619758443055999218116974549044066961486821726314228522058619573485998489012355264897995039406612571920925040546275208071276305768458886223794122276322845478418457231032136388010478914836883476983770762568752527603625590127697374259954915126022684165312083601433267132853973968570101092956",
+      "name": "E:z-recursion:13",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:14",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 870567298036768542871324128258697228248437999120381596367674575331672674442103507087315947020171748300138899673010244419332439143411040670614559609080185843989516247001768387560863201163220764384911153436511788779191493911606742107889846593554078788893659546042449279516775519685976094051612425524460720714641363729576",
+      "name": "E:z-recursion:14",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:15",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1469082315437046916095359466436551572669239123515643943870450845872197638121049668209845660596539825256484393198204787457623491054506131131662069340322813611732308666815484154008956651962935039899537571424113643564885645975836377307064116126622507956258050483946633159184558689470084658712095968072527466205957301293660",
+      "name": "E:z-recursion:15",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:16",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1652717604866677780607279399741120519252894013955099436854257201606222342886180876736076368171107303413544942347980385889826427436319397523119828007863165313198847250167419673260076233458301919886979767852127849010496351722815924470447130642450321450790306794439962304082628525653845241051107964081593399481701963955368",
+      "name": "E:z-recursion:16",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:17",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2788960958212518754774783987063140876239258648549230299691559027710500203620430229492128871288743574510357090212216901189082096298788983320264709763269091466023054734657520698626378643960884489809278358250465745205212593532251872543879532959134917448208642715617436388139435637040863844273744689387688861625372064174684",
+      "name": "E:z-recursion:17",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:18",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 3137581077989083599121631985446033485769165979617884087153003906174312729072984008178644980199836521324151726488744013837717358336137606235297798483677727899275936576489710785954675974455995051035438153031773963355864167723783356611864474579026782129234723055069615936656865091670971824807962775561149969328543572196520",
+      "name": "E:z-recursion:18",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:19",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 5294668069106578573517753975440181507235467590605179397070694091669152730310660513801463404087224129734506038449755523351148042192232210522065034941206165830028142972826386951298515706894491648622301883241118563163020783033884414282521300852107694843083595155429976893108459842194764954363437183759440573241917278081628",
+      "name": "E:z-recursion:19",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:20",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 5956501577744900895207473222370204195639901039430826821704530853127796821599493078026646329598127145951319293255974963770041547466261236837323164308856936558781660844429685320210830170256303104700089618646258383558398380913119966067836463458621156698469044549858724004747017322469110573658866831729370644897156937841832",
+      "name": "E:z-recursion:20",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:21",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 10051596412444520260662611062749719580142333004039520261626395814653157136449144569169965681196839558792851307369457751361945111349315837162982839771196080442944052674975093977855775912307511489181401231465561022254797267790889942739474032086423201928666512677886596758010591731666624093049337778543312963263952332608092",
+      "name": "E:z-recursion:21",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:22",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 11308045964000085293245437445593434527660124629544460294329695291484801778505287640316211391346444503641957720790639970282188250267980316808355694742595590498312059259346980725087747901345950425329076385398756150036646926264751185581908286097226102169749826762622421352761915698124952104680505000861227083671946374184104",
+      "name": "E:z-recursion:22",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:23",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 19082327564250143932351675689438920765426460312356276746681360804380603001227672893033606722897125099895803653834204949851192672327216784614100234878130058965901600000148029973585574583521291342742816400360401003186841688071767625669470232789069047411452832661925336032785732740585856676648352188953320703696409506435676",
+      "name": "E:z-recursion:23",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:24",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 21467618509781411923895635150618785861104767851400811340016530904928178376381132004662807563259265737382779110563480568582591756368118882690862764237896316336639300000166533720283771406461452760585668450405451128585196899080738578878154011887702678337884436744666003036883949333159088761229396212572485791658460694740136",
+      "name": "E:z-recursion:24",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:25",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 36226606235256132621573884316669201140614295749238869136277895902066301010143160257868487763000010931833439749075873459483123588871200614540830914651450033818078818750281025652978864248403701533488315510059198779487519767198746351856884895060498269695179987006623880124741664499705962284574606108716069773423652422373980",
+      "name": "E:z-recursion:25",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:26",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 40754932014663149199270619856252851283191082717893727778312632889824588636411055290102048733375012298312619717710357641918514037480100691358434778982881288045338671094066153859601222279454164225174354948816598626923459738098589645838995506943060553407077485382451865140334372562169207570146431872305578495101608975170728",
+      "name": "E:z-recursion:26",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:27",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 68773947774744064273769171007426686540384952086445665625902568001578993323943655802047207237570333253402545773636228520737492438247669916667358689533612173576509007471236634638077062596578902129981723976128010182933338308041370027353304917966414683874443256582887522424314253698660537774622103784515663710483965145600604",
+      "name": "E:z-recursion:27",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:28",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 77370691246587072307990317383355022357933071097251373829140389001776367489436612777303108142266624910077863995340757085829678993028628656250778525725313695273572633405141213967836695421151264896229439473144011455800005596546541280772468032712216519358748663655748462727353535410993104996449866757580121674294460788800680",
+      "name": "E:z-recursion:28",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:29",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 130563041478615684519733660584411600229012057476611693336674406440497620138424284061698994990074929535756395492137527582337583300735810857423188762161466860774153818871175798570724423523192759512387179110930519331662509444172288411303539805201865376417888369919075530852409091006050864681509150153416455325371902581101148",
+      "name": "E:z-recursion:29",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:30",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 146883421663442645084700368157463050257638564661188155003758707245559822655727319569411369363834295727725944928654718530129781213327787214601087357431650218370923046230072773392064976463591854451435576499796834248120323124693824462716482280852098548470124416158959972208960227381807222766697793922593512241043390403738792",
+      "name": "E:z-recursion:30",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:31",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 247865774057059463580431871265718897309765077865755011568842818476882200731539851773381685801470374040537532067104837519594005797490640924639334915665909743500932640513247805099109647782311254386797535343407157793703045272920828780834063848937916300543334952268244953102620383706799688418802527244376551906760721306309212",
+      "name": "E:z-recursion:31",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:32",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 278848995814191896527985855173933759473485712598974388014948170786492475822982333245054396526654170795604723575492942209543256522176971040219251780124148461438549220577403780736498353755100161185147227261333052517915925932035932378438321830055155838111251821301775572240447931670149649471152843149923620895105811469597864",
+      "name": "E:z-recursion:32",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:33",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 470557680436448825390976130606013219111507140010769279775225038202206052951282687351029294138728913217582971033644339978604245381173638630369987378959500528677551809724368879992840971961731521999935946003499526123983125010310635888614668088218075476812737448446746278155755884693377533482570422815496110260491056854946396",
+      "name": "E:z-recursion:33",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:34",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 529377390491004928564848146931764871500445532512115439747128167977481809570193023269907955906070027369780842412849882475929776053820343459166235801329438094762245785939914989991946093456947962249927939253936966889481015636599465374691501599245334911414329629502589562925225370280049725167891725667433124043052438961814696",
+      "name": "E:z-recursion:34",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:35",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 893324346453570816953181247947353220657001836114194804573278783462000553649700726767969675591493171186505171571684176678131497090821829587343022914743426784911289763773606545611409032708599686296753397491018631625999213886761597819791908948726502663011681249785619887436317812347583911220817287063793396822650990748062300",
+      "name": "E:z-recursion:35",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:36",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1004989889760267169072328903940772373239127065628469155144938631394750622855913317613965885040429817584818318018144698762897934227174558285760900779086355133025200984245307363812835161797174647083847572177395960579249115622606797547265897567317315495888141406008822373365857538891031900123419447946767571425482364591570088",
+      "name": "E:z-recursion:36",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:37",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1695920438970450847809555025400053379841026923248041699307083940478641676069353723473567431005725317174380911655619179162390264008357067107221520064708224286980026660913956176434159335532732216953992778049355683477482882613148970861011202144847969899311238622639887755054884596878616331458270318410170276780501490248274524",
+      "name": "E:z-recursion:37",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:38",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1907910493841757203785749403575060052321155288654046911720469433038471885578022938907763359881440981821178525612571576557689047009401700495624210072796752322852529993528200698488429252474323744073241875305525143912168242939792592218637602412953966136725143450469873724436745171488443372890554108211441561378064176529308840",
+      "name": "E:z-recursion:38",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:39",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 3219598958357965281388452118532913838291949549603704163528292168252421306912913709406850669799931656823238761971214535441100266828365369586365854497844519544813644364078838678699224363550421318123595664578073680351783909960899999368950954071859817855723679572667911909987007476886748191752810057606807634825483297893208668",
+      "name": "E:z-recursion:39",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:40",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 3622048828152710941562008633349528068078443243304167183969328689283973970277027923082707003524923113926143607217616352371237800181911040784661586310075084487915349909588693513536627408994223982889045122650332890395756898706012499290069823330842295087689139519251400898735383411497591715721911314807658589178668710129859752",
+      "name": "E:z-recursion:40",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:41",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 6112207397507699713885889568777328614882372973075782122948242163166706074842484620202068068448307754750367337179727594626463787806974881324116426898251705073357152972430920304093058752677752971125263644472436752542839766566396092551992826870796372960475422938736739016615959506902186020280725343737923869239003448344138332",
+      "name": "E:z-recursion:41",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:42",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 6876233322196162178121625764874494691742669594710254888316772433562544334197795197727326577004346224094163254327193543954771761282846741489630980260533168207526797093984785342104691096762472092515921600031491346610694737387195604120991930229645919580534850806078831393692954445264959272815816011705164352893878879387155624",
+      "name": "E:z-recursion:42",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:43",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 11603643731206023675580243478225709792315754941073555124034553481636793563958779396164863598694834253158900491677139105423677347164803876263752279189649721350201470096099325264801666225786671656120617700053141647405547369340892581954173882262527489292152560735258027976856860626384618772876689519752464845508420608965825116",
+      "name": "E:z-recursion:43",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:44",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 13054099197606776635027773913003923516355224308707749514538872666841392759453626820685471548531688534803763053136781493601637015560404360796721314088355936518976653858111740922901874504010005613135694912559784353331240790508504154698445617545343425453671630827165281473963968204682696119486275709721522951196973185086553256",
+      "name": "E:z-recursion:44",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:45",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 22028792395961435571609368478194120933849441020944327305784347625294850281577995259906733238147224402481350152168318770452762463758182358844467217524100642875773103385563562807396913225516884472166485164944636096246468833983100761053626979607767030453070877020841412487314196345402049701633090260155069980144892249833558620",
+      "name": "E:z-recursion:45",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:46",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 24782391445456615018060539537968386050580621148562368219007391078456706566775244667395074892915627452791518921189358616759357771727955153700025619714613223235244741308759008158321527378706495031187295810562715608277277438230988356185330352058737909259704736648446589048228470888577305914337226542674453727663003781062753448",
+      "name": "E:z-recursion:46",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:47",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 41820285564208037842977160470321651460354798188198996369574972444895692331433225376229188881795121326585688179507042665781416239790924321868793233268409814209475500958530826267167577451567210365128561680324582588967905677014792851062744969099120221875751743094253619018885544624474203730444069790763140665431318880543396444",
+      "name": "E:z-recursion:47",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:48",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 47047821259734042573349305529111857892899147961723870915771844000507653872862378548257837492019511492408899201945422999004093269764789862102392387426961040985659938578347179550563524633013111660769631890365155412588893886641641957445588090236510249610220710981035321396246237702533479196749578514608533248610233740611321000",
+      "name": "E:z-recursion:48",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:49",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 79393198375801196842526953080376260194267312185409032170364986750856665910455263800185100767782925643440017403282901310819407392728082892297787153782996756663301146350960865491575947818209625927548753814991199758743758433707770803189429902274111046217247449780497104856165526123025246144514913743401899857029769437281604188",
+      "name": "E:z-recursion:49",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:50",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 89317348172776346447842822215423292718550726208585161191660610094713749149262171775208238363755791348870019578693263974671833316819093253835010548005871351246213789644830973678022941295485829168492348041865099728586728237921242153588108640058374926994403381003059242963186216888403401912579277961327137339158490616941804712",
+      "name": "E:z-recursion:50",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:51",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 150723025041560084630734762488526806462554350476987459510927279534829451689379914870663902238837897901218158039044882957258718722132219865846580299759907905227985770025652268081663713436132336721830837320647355791990103901492096134179933330098507689303055705442662472500376740999180740727477531559739544259829952916089295452",
+      "name": "E:z-recursion:51",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:52",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 169563403171755095209576607799592657270373644286610891949793189476683133150552404229496890018692635138870427793925493326916058562398747349077402837229896393381483991278858801591871677615648878812059691985728275265988866889178608150952424996360821150465937668622995281562923833624078333318412223004706987292308697030600457384",
+      "name": "E:z-recursion:52",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:53",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 286138242852336723166160525661812609143755524733655880165276007241902787191557182137276001906543821796843846902249269989170848824047886151568117287825450163831254235283074227686283455976407482995350730225916464511356212875488901254732217181358885691411269815801304537637433969240632187474820626320443041055770926239138271836",
+      "name": "E:z-recursion:53",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:54",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 321905523208878813561930591369539185286724965325362865185935508147140635590501829904435502144861799521449327765030428737817204927053871920514131948803631434310161014693458506147068887973458418369769571504156022575275739484925013911573744329028746402837678542776467604842113215395711210909173204610498421187742292019030555816",
+      "name": "E:z-recursion:54",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:55",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 543215570414982997885757872936097375171348378986549835001266169998299822558971837963734909869454286692445740603488848495066533314403408865867597663606128045398396712295211229123178748455211080998986151913263288095777810380810960975780693555236009554788582540935289083171066050980262668409229782780216085754315117782114062940",
+      "name": "E:z-recursion:55",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:56",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 611117516716855872621477607053109547067766926359868564376424441248087300378843317709201773603136072529001458178924954556949849978703834974101047371556894051073196301332112632763576092012112466123859420902421199107750036678412331097753280249640510749137155358552200218567449307352795501960383505627743096473604507504878320808",
+      "name": "E:z-recursion:56",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:57",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1031260809459694285048743461902122360676856688232278202385216244606147319389298098634277992955292122392689960676935860814852871839062721518795517439502258711186018758497940067788534655270439786584012772772835773494328186894820808727458660421268361889168949667556837868832570706157842409558147165746816475299207606414482166364",
+      "name": "E:z-recursion:57",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:58",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1160168410642156070679836394639887655761463774261312977683368275181915734312960360963562742074703637691776205761552843416709480818945561708644957119440041050084271103310182576262101487179244759907014369369440245181119210256673409818390992973926907125315068376001442602436642044427572710752915561465168534711608557216292437160",
+      "name": "E:z-recursion:58",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:59",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1957784192958638369272223915954810419097470119065965649840683964369482801653120609126012127251062388604872347222620423265697248881970635383338365139055069272017207486835933097442296259614975532343086748310930413743138667308136379068534800643501655773969177884502434391611833449971528949395545009972471902325839440302493487708",
+      "name": "E:z-recursion:59",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:60",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2202507217078468165431251905449161721484653883949211356070769459915668151859760685266763643157445187180481390625447976173909404992216964806255660781436952931019358422690424734622583292066847473885972591849796715461031000721653426452101650723939362745715325120065238690563312631217970068069988136219030890116569370340305173672",
+      "name": "E:z-recursion:60",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:61",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 3716730928819915029165237590445460405005353429164294163369423463607690006263346156387663647828188753367062346680443459793472120924366128110556427568674858071095167338290091739675609305362805112182578748746531957340489813717790157137921535596647674633394611140110090290325590065180324489868104979869614627071710812449264980572",
+      "name": "E:z-recursion:61",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:62",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 4181322294922404407810892289251142955631022607809830933790601396558651257046264425936121603806712347537945140015498892267656136039911894124375981014759215329982063255576353207135060468533155751205401092339848452008051040432513926780161727546228633962568937532623851576616288823327865051101618102353316455455674664005423103144",
+      "name": "E:z-recursion:62",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:63",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 7055981372681557438180880738111303737627350650679089700771639856692723996265571218767205206423827086470282423776154380701669729567351321334884467962406175869344731743785096037040414540649700330159114343323494262763586130729867251441522915234260819811835082086302749535539987389365772273733980547721221518581450995509151486556",
+      "name": "E:z-recursion:63",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:64",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 7937979044266752117953490830375216704830769482013975913368094838779314495798767621113105857226805472279067726748173678289378445763270236501745026457706947853012823211758233041670466358230912871429003636238931045609034397071100657871713279638543422288314467347090593227482485813036493807950728116186374208404132369947795422376",
+      "name": "E:z-recursion:64",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:65",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 13395339637200144199046515776258178189401923500898584353808660040440093211660420360628366134070234234470926788887543082113326127225518524096694732147380474501959139169842018257818911979514665470536443636153196139465245545057482360158516159390042025111530663648215376071376694809499083300916853696064506476681973374286904775260",
+      "name": "E:z-recursion:65",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:66",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 15069757091850162223927330248290450463077163938510907398034742545495104863117972905706911900829013513779792637498485967377491893128708339608781573665803033814704031566072270540046275976953998654353499090672345656898401238189667655178330679313797278250471996604242298080298781660686468713531460408072569786267220046072767872168",
+      "name": "E:z-recursion:66",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:67",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 25430215092497148752877369793990135156442714146237156234183628045522989456511579278380413832648960304503400075778695069949517569654695323089818905561042619562313053267746956536328090711109872729221529715509583296016052089445064168113433021342032907047671494269658878010504194052408415954084339438622461514325933827747795784284",
+      "name": "E:z-recursion:67",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:68",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 28608991979059292346987041018238902050998053414516800763456581551213363138575526688177965561730080342566325085251031953693207265861532238476046268756172947007602184926215326103369102049998606820374220929948281208018058600625697189127612149009787020428630431053366237761817218308959467948344881868450269203616675556216270257320",
+      "name": "E:z-recursion:68",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:69",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 48277673964662555835540631718278147211059215136997101288332981367672550296346201286300316885419510578080673581361116421857287261141335652428328078526041848075328687062988362799435359709372649009381497819287724538530473888555864006652845501454015596973313852402555526223066555896369102162831988153009829281103140001114956059228",
+      "name": "E:z-recursion:69",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:70",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 54312383210245375314983210683062915612441617029121738949374604038631619083389476447087856496096949400340757779031255974589448168784002608981869088341797079084744772945861908149364779673044230135554185046698690105846783124625347007484451189135767546594978083952874967000949875383415239933185986672136057941241032501254325566632",
+      "name": "E:z-recursion:70",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:71",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 91652146667289070844034168027668670095995228736642934477069644315190857203219741504460757837163602113075028752115244457119693784823004402656904086576782570955506804346141970002053065698262138353747687266304039553616446522805273075130011381666607734879025516670476506814102914709513217387251352509229597775844242345866674393692",
+      "name": "E:z-recursion:71",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:72",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 103108665000700204699538439031127253857994632328723301286703349854589714353622209192518352566809052377209407346129650014259655507925879952989017097398880392324945154889409716252309698910544905647966148174592044497818502338155932209521262804374933701738903706254286070165865779048202369560657771572883297497824772639100008692904",
+      "name": "E:z-recursion:72",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:73",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 173995872188681595430471115865027240885365942054720570921311902879620142971737478012374719956490275886540874896593784399063168669624922420668966351860610662048344948875878896175772616911544528280942875044624075090068722695638135603567130982382700621684400004304107743404898502143841498633609989529240564527579303828481264669276",
+      "name": "E:z-recursion:73",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:74",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 195745356212266794859280005348155645996036684811560642286475890739572660843204662763921559951051560372358484258668007448946064753328037723252587145843186994804388067485363758197744194025487594316060734425202084476327313032592902554013022355180538199394950004842121211330510814911821685962811238220395635093526716807041422752936",
+      "name": "E:z-recursion:74",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:75",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 330320288608200216325035009025012652618311905619508583858428065623028865172907868414117632417399508128354942186502262570096484271241063657988740808610378053732404863881551341958693327418010315408352489342528517553802340742500523059896975224367158211478978133171079544120237000163699095062243964496917634220326334611882400895580",
+      "name": "E:z-recursion:75",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:76",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 371610324684225243365664385153139234195600893821947156840731573825907473319521351965882336469574446644399309959815045391358544805146196615237333409686675310448955471866745259703529993345261604834396550510344582248027633335313088442384097127413052987913850399817464487135266625184161481945024460059032338497867126438367701007528",
+      "name": "E:z-recursion:76",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:77",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 627092422904630098179558649945922457705076508324535827168734530831218861226692281442426442792406878712423835557187889097917544358684206788213000128846264586382612358775132625749706863770128958158044178986206482543546631253340836746523163902509526917104622549691971322040762429998272500782228776349617071215150775864745495450204",
+      "name": "E:z-recursion:77",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:78",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 705478975767708860452003481189162764918211071865102805564826347185121218880028816622729748141457738551476815001836375235157237403519732636739625144952047659680438903622024203968420221741395077927799701359482292861489960160008441339838559390323217781742700368403467737295857733748056563380007373393319205117044622847838682381480",
+      "name": "E:z-recursion:78",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:79",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1190495771608008702012755874506712165799481183772360984390644460874892056860048628050856449988709933805617125315598883209327838118439548824498117432106580425710740649862165844196709124188604194003161996044126369203764307770014244760977568971170430006690806871680851806686759925699845450703762442601226158635012801055727776518748",
+      "name": "E:z-recursion:79",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:80",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1339307743059009789764350358820051186524416331743906107439475018484253563967554706557213506237298675531319265980048743610493817883244492427560382111119902978924583231094936574721297764712179718253557245549642165354234846241266025356099765092566733757527157730640958282522604916412326132041732747926379428464389401187693748583592",
+      "name": "E:z-recursion:80",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:81",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2260081816412079020227341230508836377259952559817841556304114093692177889195248567315297791775441514959101261341332254842708317677975080971508144812514836276935234202472705469842189977951803274552877851865021154035271303032136417788418353593706363215827078670456617101756895796445800347820424012125765285533657114504233200734812",
+      "name": "E:z-recursion:81",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:82",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2542592043463588897755758884322440924417446629795071750842128355403700125344654638229710015747371704328988919008998786698046857387721966092946662914079190811552138477781793653572463725195778683871987583348148798289680215911153470011970647792919658617805463504263694239476507771001525391297977013641485946225364253817262350826664",
+      "name": "E:z-recursion:82",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:83",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 4290624073344806264962843117294119059954441187779183579546091599743743961519104702012635651573689751055168800827685452552954071841780817781847493667508634494494233681256776790403532536267876529033979046900001097113835364350071480645200468150551923917546719663444984029116606863565074097815336210520007534255302178316630217019996",
+      "name": "E:z-recursion:83",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:84",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 4826952082512907048083198506955883942448746336251581526989353049711711956708992789764215108020400969937064900931146134122073330822003420004578430375947213806306012891413873889203974103301361095163226427762501234253064784893830415725850526669370914407240059621375607032756182721510708360042253236835008476037214950606208994147496",
+      "name": "E:z-recursion:84",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:85",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 8145481639240530643640397480488054152882259442424543826794533271388513926946425332727112994784426636768797020321309101330998745762130771257726101259410923298141396754260912188031706299321046848087944596849220832802046824508338826537372763754563418062217600611071336867776058342549320357571302337159076803312800229147977677623900",
+      "name": "E:z-recursion:85",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:86",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 9163666844145596974095447165549060921992541872727611805143849930312078167814728499318002119132479966364896647861472738997373588982397117664941863916837288710409071348543526211535669586736177704098937671455373436902302677571881179854544359223883845319994800687455253976248065635367985402267715129303961403726900257791474887326888",
+      "name": "E:z-recursion:86",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:87",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 15463687799495694893786067091864040305862414410227844921180246757401631908187354342599128576036059943240763093266235247058067931407795136059589395359662924698815307900667200481966442427617299875666957320580942674772635768402549491004543606190303988977491226160080741084918610759683475366326769280700434868789144185023113872364124",
+      "name": "E:z-recursion:87",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:88",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 17396648774432656755509325478347045344095216211506325536327777602076835896710773635424019648040567436145858479924514652940326422833769528067038069779620790286167221388250600542212247731069462360125326985653560509119215239452868177380111556964091987599677629430090833720533437104643909787117615440787989227387787208151003106409640",
+      "name": "E:z-recursion:88",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:89",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 29356844806855108274921986744710639018160677356916924342553124703504660575699430509778033156068457548496136184872618476836800838531986078613126742753110083607907186092672888414983168046179717732711489288290383359138675716576715049328938252376905229074455999663278281903400175114086597765760976056329731821216890913754817742066268",
+      "name": "E:z-recursion:89",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:90",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 33026450407711996809287235087799468895430762026531539885372265291442743147661859323500287300577014742058153207981695786441400943348484338439767585597248844058895584354256999466856064051952182449300425449326681279031010181148804430495055533924018382708762999621188067141325197003347422486481098063370948298869002277974169959824552",
+      "name": "E:z-recursion:90",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:91",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 55732135063013994615672209210661603761039410919771973556565697679309629061679387608406734819723712377223133538469111639619864091900567321117107800695357424349386298597808686600319608087669307883194467945738774658364829680688607476460406213496781020821037561860754863300986269943148775445936852981938475254341441344081411807203932",
+      "name": "E:z-recursion:91",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:92",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 62698651945890743942631235361994304231169337284743470251136409889223332694389311059457576672189176424376025230777750594572347103388138236256746275782277102393059585922534772425359559098627971368593776438956121490660433390774683411017956990183878648423667257093349221213609553686042372376678959604680784661134121512091588283104424",
+      "name": "E:z-recursion:92",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:93",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 105803975158690630403190209673365388390098256668004606048792691688064373921781962412834660634319235216134542576937454128340835736967483273683259340382592610288288051244277428467794255978934701684501997740738455015489481346932278256092802420935295219214938496345026810797966121845196503385645744332898824115663830051654555227738716",
+      "name": "E:z-recursion:93",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:94",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 119029472053526959203588985882536061938860538751505181804891778149072420662004707714438993213609139618151360399054635894383440204088418682893666757930416686574324057649812107026268537976301539395064747458330761892425666515298813038104402723552207121616805808388155162147711887075846066308851462374511177130121808808111374631206056",
+      "name": "E:z-recursion:94",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:95",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 200862234090326743656056413676779604521827159143164994295754875626559709867132944268115801047965423105630420673404698071772055344399206527383062654007578158594171847284057930606828157835008847729171761335933160693468312244566747001801179595994349517728359801655011836124263809440490236896186842756987611407080552363687944690160220",
+      "name": "E:z-recursion:95",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:96",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 225970013351617586613063465386377055087055554036060618582724235079879673600524562301630276178961100993834223257580285330743562262449107343305945485758525428418443328194565171932681677564384953695318231502924805780151851275137590377026327045493643207444404776861888315639796785620551516508210198101611062832965621409148937776430248",
+      "name": "E:z-recursion:96",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:97",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 381324397530854677409544597839511280459406247435852293858347146697296949200885198884001091051996857927095251747166731495629761317882868641828783007217511660456123116328328727636400330889899609360849515661185609754006249026794683761231926889270522912562433060954436532642157075734680684107604709296468668530629486127938832497726044",
+      "name": "E:z-recursion:97",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:98",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 428989947222211512085737672569450190516832028365333830590640540034459067850995848744501227433496465167982158215562572932583481482618227222057380883119700618013138505869369818590950372251137060530955705118833810973257030155144019231385917750429338276632737193573741099222426710201515769621055297958527252096958171893931186559941800",
+      "name": "E:z-recursion:98",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:99",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 723920535937481926644682322460947196497154047866500839121705911308149676998555494756345821294025284970969891988761841823734625001918258437221830240264494792897171228654561568872228753173793789645987752388032056017371238386805532452963736203849508341817744014155688104937845073465057861235530815305014737913616915071008877319901788",
+      "name": "E:z-recursion:99",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:100",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 814410602929667167475267612768565596059298303849813444011919150221668386623374931600889048955778445592341128487357072051701453127158040741874559020297556642009317632236381764981257347320518013351736221436536063019542643185156224009584203229330696884544962015925149118055075707648190093889972167218141580152819029454884986984889512",
+      "name": "E:z-recursion:100",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:101",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1374317892443813345114514096546954443350065887746560186770113565999065402426945197076500270112876126937075654322415059087246202152079193751913318346752126833390723504398894228405871773603374147531054873674154606345478210374951128016173342949495550992669623401873689136717940256656320783439328032180613916507882112205118415537001052",
+      "name": "E:z-recursion:101",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:102",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 1546107628999290013253828358615323748768824123714880210116377761748948577730313346711062803876985642804210111112716941473151977421089092970902483140096142687564563942448756006956605745303795915972436732883423932138662986671820019018195010818182494866753326327107900278807682788738360881369244036203190656071367376230758217479126184",
+      "name": "E:z-recursion:102",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:103",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2609056623936301897365835355163358826047390708768860354571387472951350724919903772574918481542413272232104562502709838735943961898087844388397940298912240785265201652882275761739272195200155608203486986740777885483993790008696282093204080755682960087646238176994581720487964705995983987310599311092884232120432447389404491996025436",
+      "name": "E:z-recursion:103",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:104",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 2935188701928339634536564774558778679303314547364967898892810907070269565534891744146783291735214931261117632815548568577936957135348824936947682836276270883423351859492560231956681219600175059228922860083375121169493013759783317354854590850143330098602017949118904435548960294245481985724424224979494761135486503313080053495528616",
+      "name": "E:z-recursion:104",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:105",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 4953130934504073133280453057067939021324343298678383329381618405681079891840129818247696804803175196503136005376238209475268615165901142081099214786216207115776906262893695391426899558075295412448807326390695516973519460719634348036317122059616869541390905289138151234988870496539250850909965879652897409416133474340822590273704540",
+      "name": "E:z-recursion:105",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:106",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 5572272301317082274940509689201431398989886211013181245554320706391214878320146045528658905403572096066028006048267985659677192061638784841236616634493233005249019545755407315355262002834707339004908242189532456595209393309588641540856762317068978234064768450280420139362479308606657207273711614609509585593150158633425414057917608",
+      "name": "E:z-recursion:106",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:107",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 9403209508472576338962110100527415485795432981084743351872916192035175107165246451829611902868527912111422260206452225800705261604015449419586790570707330696357720483462249844662004629783568634570782658694836020504415851209930832600195786410053900769984296759848208985174183833273734037274388349653547425688440892693905386222735964",
+      "name": "E:z-recursion:107",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:108",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 10578610697031648381332373863093342421519862103720336270857030716039571995560902258308313390727093901125350042732258754025793419304517380597035139392045747033402435543895031075244755208506514713892130491031690523067467832611172186675220259711310638366232333854829235108320956812432950791933686893360240853899496004280643559500577960",
+      "name": "E:z-recursion:108",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:109",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 17851405551240906643498380893970015336314767300028067457071239333316777742509022560895278846851970958149028197110686647418526395076373079757496797724077198118866609980322864939475524414354743579692970203615977757676351967531353065014434188262836702243017063380024334245291614620980604461388096632545406440955399507223586006657225308",
+      "name": "E:z-recursion:109",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:110",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 20082831245146019973935678505716267253354113212531575889205144249981374960322650381007188702708467327917656721749522478345842194460919714727183897439586847883724936227863223056909964966149086527154591479067974977385895963472772198141238461795691290023394196302527376025953066448603180019061608711613582246074824445626534257489378472",
+      "name": "E:z-recursion:110",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:111",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 33889777726183908706016457478396200990035066046147034313033680921843570245544472517949630935820538615861045717952319182208608703152802018602122826929302805803785829884519188908535565880376583514573373120927207774338699438360303084363339904280229051914477706260514947043795799632017866282166464700847920040251266251994776559513326172",
+      "name": "E:z-recursion:111",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:112",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 38125999941956897294268514663195726113789449301915413602162891037074016526237531582693334802798105942843676432696359079984684791046902270927388180295465656529259058620084087522102511615423656453895044761043108746131036868155340969908757392315257683403787419543079315424270274586020099567437272788453910045282674533494123629452491944",
+      "name": "E:z-recursion:112",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:113",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 64337624902052264184078118494142787817019695696982260453649878625062402888025834545795002479721803778548703980175105947474155584891647582189967554248598295393124661421391897693547988351027420265947888034260246009096124715012137886721028099531997340743891270478946344778456088363908918020050397830515973201414513275271333624701080156",
+      "name": "E:z-recursion:113",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:114",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 72379828014808797207087883305910636294147157659105043010356113453195203249029063864019377789687029250867291977696994190908425033003103529963713498529673082317265244099065884905241486894905847799191374038542776760233140304388655122561156611973497008336877679288814637875763099409397532772556697559330469851591327434680250327788715176",
+      "name": "E:z-recursion:114",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:115",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 122140959774989845286960803078724198746373328549739760079975941452266905482736545270532700020096861860838555212363677697157967243192737206813766528768823326410385099417173680777595009135153618161135443690040935782893424263655855519321951782705276201568481083799874701415350230253358336553689427131370167874560365046022922428143456860",
+      "name": "E:z-recursion:115",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:116",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 137408579746863575947830903463564723589669994618457230089972934133800268668078613429349287522608969593443374613909137409302713148591829357665487344864926242211683236844320390874794385277047820431277374151296052755755102296612837459237195755543435726764541219274859039092269009035028128622900605522791438858880410676775787731661388968",
+      "name": "E:z-recursion:116",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:117",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 231876978322832284411964649594765471057568115918646575776829326350787953377382660162026922694402636188935694660971669378198328438248712041060509894459563033732215462174790659601215525155018196977780568880312089025336735125534163212462767837479547788915163307526324628468203952746609967051144771819710553074360693017059141797178593884",
+      "name": "E:z-recursion:117",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=2 d=2",
+      "name": "E:valuation:118",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 260861600613186319963460230794111154939764130408477397748932992144636447549555492682280288031202965712552656493593128050473119493029801046193073631267008412948742394946639492051367465799395471600003139990351100153503827016225933614020613817164491262529558720967115207026729446839936212932537868297174372208655779644191534521825918120",
+      "name": "E:z-recursion:118",
+      "status": "PASS"
+    },
+    {
+      "detail": "v2(z)=3 d=3",
+      "name": "E:valuation:119",
+      "status": "PASS"
+    },
+    {
+      "detail": "z_{j+1} not integral: 440203951034751914938339139465062573960851970064305608701324424244074005239874893901347986052655004639932607832938403585173389144487789265450811752763076696851002791472454142836682598536479858325005298733717481509037708089881262973659785816465079005518630341632006911857605941542392359323657652751481753102106628149573214505581236828",
+      "name": "E:z-recursion:119",
+      "status": "PASS"
+    },
+    {
+      "detail": "anchors compared=120",
+      "name": "E:z-matches-orbit",
+      "status": "PASS"
+    },
+    {
+      "detail": "deposit-free z recursion still matched the orbit",
+      "name": "M0:plus-deletion-rejected",
+      "status": "PASS"
+    },
+    {
+      "detail": "first violation at (k,m)=(34, 51)",
+      "name": "M1:slope-half-rejected",
+      "status": "PASS"
+    },
+    {
+      "detail": "first violation at (k,m)=(2, 3)",
+      "name": "M2:non-pd-start-rejected",
+      "status": "PASS"
+    },
+    {
+      "detail": "record windows with hat_delta >= 1: []",
+      "name": "M3:unbounded-run-rejected",
+      "status": "PASS"
+    },
+    {
+      "detail": "per-stage depth<=3 pd hits with filler_factor=1/2: [False, False, False, False, False]",
+      "name": "M4:short-filler-rejected",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "exit_determining_checks": 395,
+    "mutation_controls_rejected": 5
+  },
+  "mutations": {
+    "non_pd_start": "cap from non-pd start times violated",
+    "plus_deletion": "deposit-free z recursion leaves the orbit",
+    "short_filler": "a stage loses its depth<=V pd time",
+    "slope_half": "shadow cap with slope 1/2 violated",
+    "unbounded_runs": "hat_delta >= 1 fails at every record window"
+  },
+  "parameters": {
+    "V_cap": 3,
+    "random_trials": 40,
+    "sparse_stages": 5
+  },
+  "python": "3.13.12",
+  "scope": "finite identity, cap and stratum checks only; no L528 conclusion",
+  "sparse_stratum": {
+    "bounded_depth_pd_times": 87,
+    "gap_vs_threshold": [
+      [
+        12,
+        1.5
+      ],
+      [
+        27,
+        13.5
+      ],
+      [
+        51,
+        34.5
+      ],
+      [
+        93,
+        73.5
+      ],
+      [
+        168,
+        144.0
+      ]
+    ],
+    "max_depth": 113,
+    "record_windows": 5,
+    "rho_trend": [
+      0,
+      48,
+      162
+    ],
+    "supercritical_margins": [
+      5,
+      8,
+      9,
+      11,
+      14
+    ],
+    "witness_blocks": 155,
+    "word_length": 698
+  },
+  "status": "PASS"
+}

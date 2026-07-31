@@ -118,6 +118,17 @@ A candidate passes this door only if ALL of:
 5. **Runnable evidence**: exact-arithmetic machine legs with mutation
    teeth, exit 0, filed with the claim.
 
+**Bar-reading clarification (recorded 135.1, gap_a's adjudicated
+proposal).** On the eventually-exact branch of GAP A there is no
+adaptive adversary: by (FORCE) (value-coordinate form LET) the depth
+letters are determined by the onset state, so bar clause 1's
+quantifier is a quantifier over positive integers, and clause 2's
+pointwise steering-cost accounting is discharged by determinism
+rather than by accounting. GAP A's remaining obligation, stated
+exactly: no corner-confined divergent positive integer — any
+corner-confined x > 1 must sustain the all-odd valuation invariant
+(V₀ odd, v₂(3xₙ−1) even at every depth-2 anchor).
+
 **Partial credit is recorded, never bar-passing**: a kill of a named
 enemy subclass files on this door as ground gained — the
 eventually-periodic class through period 14 is already banked
@@ -140,6 +151,30 @@ continuation at capital exactly 2 (b ≡ 3, 5, 11, 13 mod 16), with
 exact successor capital, localizing GAP B to one cell of a finite
 exact table
 ([[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]).
+GAP-A additions (adjudicated ACCEPT and banked 135.1; full statements,
+proofs, and evidence on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]):
+the exact-subclass periodic kill at ALL periods (eventual branch
+exactness supplies a positive-integer tail realizer; a periodic return
+y → (3^Δy + c)/2^E with c > 0 from the +1 deposits forces
+y₀ = c/(2^E − 3^Δ), NT forces the pattern supercritical, and a
+supercritical fixed point is negative — superseding, for the
+eventually-exact class ONLY, the period-bounded enumeration banked at
+general_orbit_cardinality_criterion; GAP-A-only ground, no touch on
+the adaptive aperiodic bulk); the corner valuation laws (admission
+iff x ≡ 1 mod 8 or x ≡ 11 mod 16, letter a function of v₂(x−1)
+alone; even v₂(x−1) exits the corner in exactly (v₂−2)/2 steps, so
+confinement forces v₂(xₙ−1) odd at every n; necessary condition, not
+a kill — the twin's realized cycle 5→7→10→5 satisfies it); and the
+depth-2 return system with its mod-8 face and reset price (the exact
+return recurrence 1 + 3^{r_k+2}u_k = 2^{2r_{k+1}+3}u_{k+1}; the
+demand's ENTIRE fixed-modulus content is one admitting class of four,
+u ≡ −3^{−(r+2)} mod 8, with the residual odd-valuation face a
+congruence at NO fixed modulus; divergence prices the reset mean at
+(1−p*)/p* exactly, unconditionally ≤ 0.4975 with zero resets
+recurring; DICT welds the corner's GAP-A obligation to Φ_j → ∞ on
+every corner NT word — pricing and re-coordinating the adaptive bulk,
+not killing it).
 Bricks already on record (never re-walked): mod-2^k relaxed automata
 (bound exactly 1 at every k); consecutive-run caps (the repunit
 family); R4's capital ledger as stated (Δκ unbounded under depth-1);
@@ -149,5 +184,11 @@ forcing (no capital-conditioned forcing or dead-cylinder law closes
 GAP B — the zero-gain family, φ ≡ 1, j ≡ 2, X = n, W = 3n, pays the
 whole M2 demand by correction steering at zero fuel and sits INSIDE
 the undecided capital-2 cell; exact witness on
-gap_b_parity_bit_event). Candidate deaths and new bricks file HERE with their
+gap_b_parity_bit_event); automaton refinement in the realized anchor
+x mod 2^k (dead for the same reason as the b_N relaxation: on the
+corner every code prefix of length n is realized by exactly one
+residue class mod 2^{n+Δ_n+1}, the admissible code tree is complete,
+and the exact aggregate count 2^{K−1}(3/8)^n is AGGREGATE — fenced
+out of every kill step by bar clause 2; witness corner_law.py census
+on gap_a_mod8_branch_criterion). Candidate deaths and new bricks file HERE with their
 witnesses.

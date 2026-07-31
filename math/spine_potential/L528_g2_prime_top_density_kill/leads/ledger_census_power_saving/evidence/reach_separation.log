@@ -1,0 +1,89 @@
+{
+  "non_band_probe": [
+    {
+      "profile": "half_density_dips_no_envelope",
+      "s": "1391/1400",
+      "dyadic_block_sums_m=4,10,16,21": [
+        0.33826166109851186,
+        0.3629204999793361,
+        0.37301110207908855,
+        0.38141899906515914
+      ],
+      "block_sum_ratio_last_over_first": 1.127585662018252,
+      "block_sums_tend_to_zero": false,
+      "verdict": "diverges (EXCLUDED by LEDGER-CENSUS)"
+    },
+    {
+      "profile": "attack_witness_profile_5",
+      "s": "1391/1400",
+      "dyadic_block_sums_m=4,10,16,21": [
+        0.08180143356198175,
+        0.0015527841772555754,
+        2.521878259889832e-05,
+        8.122347491959575e-07
+      ],
+      "block_sum_ratio_last_over_first": 9.929346147467199e-06,
+      "block_sums_tend_to_zero": true,
+      "verdict": "converges (invisible to LEDGER-CENSUS)"
+    },
+    {
+      "profile": "control_rho_j_equals_j",
+      "s": "1391/1400",
+      "dyadic_block_sums_m=4,10,16,21": [
+        3.291924667820018e-05,
+        1.0712621175616452e-306,
+        0.0,
+        0.0
+      ],
+      "block_sum_ratio_last_over_first": 0.0,
+      "block_sums_tend_to_zero": true,
+      "verdict": "converges (invisible to LEDGER-CENSUS)"
+    }
+  ],
+  "band_analytic": [
+    {
+      "c": "1.004",
+      "1/c": 0.9960159362549801,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": true,
+      "old_strip_c_lt_200_over_199": true
+    },
+    {
+      "c": "1.007",
+      "1/c": 0.9930486593843099,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": true,
+      "old_strip_c_lt_200_over_199": false
+    },
+    {
+      "c": "1.0072",
+      "1/c": 0.9928514694201748,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": true,
+      "old_strip_c_lt_200_over_199": false
+    },
+    {
+      "c": "1.0073",
+      "1/c": 0.9927529038022436,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": false,
+      "old_strip_c_lt_200_over_199": false
+    },
+    {
+      "c": "1.009",
+      "1/c": 0.9910802775024777,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": false,
+      "old_strip_c_lt_200_over_199": false
+    },
+    {
+      "c": "2",
+      "1/c": 0.5,
+      "beta": "138/139",
+      "excluded_iff_c_lt_1_over_beta": false,
+      "old_strip_c_lt_200_over_199": false
+    }
+  ],
+  "new_critical_exponent": "139/138",
+  "old_critical_exponent": "200/199"
+}
