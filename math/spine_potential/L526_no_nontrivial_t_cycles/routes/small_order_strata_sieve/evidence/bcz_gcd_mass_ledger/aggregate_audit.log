@@ -1,0 +1,18 @@
+{
+  "D": 100000,
+  "M_H_tight_certified_interval": [
+    2084081,
+    2084082
+  ],
+  "all_G_d_equal_1_deduction": true,
+  "arithmetic": "exact Python integers",
+  "elapsed_seconds": 805.1830115839839,
+  "gcd_product_H_with_corner_Delta": "1",
+  "method": "One aggregate gcd after a balanced exact product; independent of the primary probe's 100000 per-d Delta gcd decisions.",
+  "nontrivial_H_count": 60645,
+  "planted_conductor_control_gcd_equals_product": true,
+  "product_H_bit_length": 2084082,
+  "product_H_sha256_big_endian": "03c9d32b672d9e72efccc6364a0149c7ba9f03461251f940358bba1476e5c565",
+  "wall_seconds_bound": 1200.0
+}
+AGGREGATE_AUDIT_OK

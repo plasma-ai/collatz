@@ -42,11 +42,14 @@ statement: |
   decided by m alone: steer(m_k mod 9) = v_{k-1} - 1.
   (G3, pre-gate emptiness, m < 0.) Negative orbits stay negative,
   so N_k < 0 while governed, i.e.
-  zeta_k = |m| - |m_k| 2^(Q_k)/3^k < |m|. An event at m < 0 needs
-  zeta_j > |m| (event condition eta_j > |m| by L645 T3, plus
-  eta_j < zeta_j by L644 (I)), i.e. N_j > 0. Hence k* < j: every
-  negative-margin event fires strictly after its margin's own
-  2-adic gate -- at every margin, in every window, at every scale.
+  zeta_k = |m| - |m_k| 2^(Q_k)/3^k < |m|. An event at m < 0 lies
+  on L645(T3)'s eta_j > 0 arm, on the agreed prefix ending at that
+  first event. There T3's event interval gives eta_j > |m| and
+  L644(I) (equivalently repaired L645(T5)'s agreed-prefix
+  envelope) gives eta_j < zeta_j. Hence zeta_j > |m|, i.e.
+  N_j > 0. Hence k* < j: every negative-margin event fires
+  strictly after its margin's own 2-adic gate -- at every margin,
+  in every window, at every scale.
   (G4, the boundary layer.) At the gate Q_{k*+1} >= t; each later
   step adds >= 1; and Q_j = t + d exactly. Hence for every m < 0
   event with odd head (an even head 2^(e0) h' adds e0):
@@ -76,7 +79,6 @@ depends_on:
   - L644
   - L645
   - L646
-  - L247
 created: 2026-07-30T11:30:29Z
 updated: 2026-07-31T02:20:00Z
 ---
@@ -111,6 +113,16 @@ the P- obligation on
 two-sided tension ("heavy word AND light window") becomes a
 statement about <= 3 steps and the margin classes whose orbits are
 spine-legal to their gate.
+
+POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7's forward-first leg
+independently checked G1-G4 on 55 genuine first events. G3
+consumes only L645's exact event interval and positive-arm
+agreed-prefix envelope at the first event; both survive the
+repair. No G-clause consumes the false transition from the event
+to its successor. The regenerated repair driver checks that
+successor against the state-dependent general law solely to fence
+the repaired L645 coverage. This is an author-recorded dependency
+repair, not a tier move; the fresh whole-row cycle remains owed.
 
 **Wall-custody pricing.**
 [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
