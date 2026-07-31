@@ -32,6 +32,9 @@
         },
         "raw_0p66j_violations": 40,
         "plus1_violations": 38,
+        "low_chain_count": 8,
+        "high_chain_count": 38,
+        "high_chain_weighted_sum": 578,
         "first_plus1_witness": {
           "exit": 1029,
           "return": 1079,
@@ -61,6 +64,9 @@
         },
         "raw_0p66j_violations": 40,
         "plus1_violations": 38,
+        "low_chain_count": 5,
+        "high_chain_count": 38,
+        "high_chain_weighted_sum": 578,
         "first_plus1_witness": {
           "exit": 1029,
           "return": 1079,
@@ -96,6 +102,9 @@
         },
         "raw_0p66j_violations": 1,
         "plus1_violations": 0,
+        "low_chain_count": 16,
+        "high_chain_count": 0,
+        "high_chain_weighted_sum": 0,
         "first_plus1_witness": null
       },
       "ceiling_B": {
@@ -117,6 +126,9 @@
         },
         "raw_0p66j_violations": 1,
         "plus1_violations": 0,
+        "low_chain_count": 10,
+        "high_chain_count": 0,
+        "high_chain_weighted_sum": 0,
         "first_plus1_witness": null
       }
     },
@@ -144,6 +156,9 @@
         },
         "raw_0p66j_violations": 24,
         "plus1_violations": 17,
+        "low_chain_count": 86,
+        "high_chain_count": 17,
+        "high_chain_weighted_sum": 217,
         "first_plus1_witness": {
           "exit": 16513,
           "return": 17891,
@@ -173,6 +188,9 @@
         },
         "raw_0p66j_violations": 24,
         "plus1_violations": 17,
+        "low_chain_count": 70,
+        "high_chain_count": 17,
+        "high_chain_weighted_sum": 217,
         "first_plus1_witness": {
           "exit": 16513,
           "return": 17891,

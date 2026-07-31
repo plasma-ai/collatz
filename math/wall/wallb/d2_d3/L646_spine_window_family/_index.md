@@ -35,10 +35,12 @@ statement: |
   (S1) z_k = 3^(k+1) 2^(t-k) - 1 == 8 (mod 9) with gap 0, legal,
   for k <= t-1; (S2) the gate z_t = (3^(t+1)-1)/2^V,
   V = v2(3^(t+1)-1), is legal iff V = 1 iff t is even;
-  (S3) zeta_j < 1 for j <= t+1 (L645's envelope; the segment
-  contributes no gap weight), so every m = -1 event has t even and
-  j >= t+2; (S4) g_t = v2(t+2) (LTE on (3^(t+2)-1)/2), so g_t = 1
-  iff t == 0 (mod 4).
+  (S3) For m = -1 the event is on L645's positive-drift arm. On
+  the agreed prefix ending at the first event, repaired L645(T5)
+  gives the necessary condition zeta_j > 1. The zero-gap segment
+  has zeta_j < 1 for j <= t+1, so every m = -1 event has t even
+  and j >= t+2. (S4) g_t = v2(t+2) (LTE on (3^(t+2)-1)/2), so
+  g_t = 1 iff t == 0 (mod 4).
   (W, window law.) An event at epoch j lies inside the level-l
   compared window iff j + S_j <= beta_j + 2l - 2. (The deficit burn
   j + #deep and the bit-length drift
@@ -72,12 +74,16 @@ statement: |
   in-window events at heads >= 2^60; the firing lemma asserted
   member by member for all 100 members t <= 400 (largest 635 bits);
   the twin (3n-1) spine differs in every compared row. All
-  arithmetic exact. [map: T; q = 3 committed domain]
+  arithmetic exact. The repaired S3 consumption is additionally
+  checked on the regenerated 501-prefix/55-event forward sweep and
+  on all 243 first events in L645's original corpus; every
+  event-successor row is checked only against the new
+  state-dependent general law, never against S3. [map: T; q = 3
+  committed domain]
 status: proved
 tier: 0
 depends_on:
   - L645
-  - L247
 created: 2026-07-30T11:30:29Z
 updated: 2026-07-30T11:48:33Z
 ---
@@ -112,6 +118,14 @@ objects and the envelope) inside
 class is killed on the l = 1 arm, floor-guarded avoidance is dead at
 every scale (the family), and the open l = 1 classes are m <= -5 and
 m > 0.
+
+POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7 refuted old L645's all-epoch
+recurrence, but independently reconstructed L646's spine, window
+and family clauses. S3 consumes only repaired L645's positive-drift
+agreed-prefix envelope, which remains valid through the first
+event. No post-event head-free recurrence is consumed anywhere in
+S1-F2. This author-recorded repair does not itself promote the row;
+a fresh whole-row cycle remains owed.
 
 **Wall-custody pricing.**
 [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /

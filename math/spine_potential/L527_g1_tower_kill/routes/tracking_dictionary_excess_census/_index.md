@@ -13,12 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-07-31T11:25:00Z
+updated: 2026-07-31T18:53:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/_index|evidence/]]: Exact-integer driver for the carry-seed alignment recurrence section:
+main.py runs carry_seed_recurrence_laws.py (LEMMA Z closed form +
+append recursion + carry identity + sign law exhaustively on all
+32,767 words of length <= 14; boundary and nested transfer laws,
+positive-term hit recurrence, and the valuation law on the full pd
+stream of seeds 1..4095 -- 54,423 boundary pairs, 42,682 nested
+pairs), then requires each of the three named mutation controls to
+exit nonzero. Stdlib only; exit 0 = green.
 
 ***
 
@@ -154,3 +163,93 @@ bits must freeze (tracking) against the least representative must grow
 `c = 0`). Ghost: the [[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]
 ghost has no forecast (no cylinder identity feeds it). Creature: outside
 the H1 antecedent. Twin: rides `x − 1`, divergence-side only.
+
+## The carry-seed alignment recurrence (exact and total; 3.17)
+
+**Tier 0 (author-recorded), composed at tier 0 on this front's own
+chain; every rung inline — no clause is promoted by its author.** This
+section makes sub-problem 2's "discrete hit recurrence" exact, and
+records the wall its counting reading dies on. Coordinates are cited
+from [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s ledger row
+(cylinder ledger `2^N x_N = 3^{O_N} n + C_N`, seed
+`ν(w) = lim(−C_N 3^{−O_N})`); [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
+(tier 1, read live) carries the H1 schedule in TENDING form; L379's
+THEOREM U (tier 1, fenced to the hop identity) is quoted from L601's
+card. For a finite word `u`: `o(u) = Σu_j`, odd carry
+`K(u) = Σ_{j<|u|} u_j 2^j 3^{o(u_{>j})}` (so
+`C_{t+h} = 3^{o(u)}C_t + 2^t K(u)`, `K(1^L) = 3^L − 2^L`).
+
+**LEMMA Z (Candidate proof).** With the **zero carry**
+`K₀(u) := Σ_{j<|u|} (1−u_j) 2^j 3^{o(u_{>j})}`:
+`3^{o(u)} = K(u) + 2^{|u|} − K₀(u)`; equivalently the segment defect
+`δ(u) := 3^{o(u)} − K(u) − 2^{|u|}` satisfies `δ(u) = −K₀(u)`, with
+append recursion `δ(u0) = δ(u) − 2^{|u|}`, `δ(u1) = 3δ(u)`, `δ(∅) = 0`.
+Hence `δ(u) ≤ 0` always, with equality **iff** `u = 1^q`. *Proof.* Put
+`f(u) = 3^{o(u)} − K(u)`; `K(ua) = 3^a K(u) + a2^{|u|}` gives
+`f(ua) = 3^a f(u) − a2^{|u|}`, so `δ(u0) = δ(u) − 2^{|u|}` and
+`δ(u1) = 3δ(u)`; unrolling deposits `−2^j` at each zero position,
+tripled once per subsequent one — exactly `−K₀(u)`. ∎
+
+**The window law (Candidate proof).** For a forced all-odd window
+`w_t…w_{t+L−1} = 1^L`, with target centre
+`A(t) = −(C_t + 2^t)3^{−O_t} ∈ Z₂`:
+`ρ_{t+L} = A(t) + 2^{t+L}3^{−O_{t+L}}`, hence
+`3^{O_t}ν(w) + C_t + 2^t ≡ 0 (mod 2^{t+L})`. The `+2^t` is
+load-bearing: it cancels the `−2^L` inside `K(1^L)` — the `+1`'s
+sign-site in this instrument. **Fence, load-bearing, do not delete:**
+`A(t) ≡ ρ_{t+L} (mod 2^{t+L})`, so the window's "forced class" IS the
+ordinary parity cylinder of the prefix through `t+L`; `ν ↔ w` is a
+bijection, so this congruence holds for every word and **excludes
+nothing** — any use of it as a cost must supply an independent
+restriction on the class.
+
+**The transfer law, total on the pd stream (Candidate proof).** For
+forced windows `(t,L)`, `(t',L')` of one word, `t < t'`:
+(i) *boundary* (`t' = t+L+h`, `h ≥ 1`, gap word `v`):
+`A(t') = A(t) − 2^{t+L}3^{−O_{t'}}K₀(v)`;
+(ii) *nested* (`t < t' ≤ t+L`): `A(t') = A(t)` exactly. *Proof.* For
+`u = w[t:t']`, `A(t') − A(t) = 2^t 3^{−O_{t'}} δ(u)`; in (i)
+`δ(1^L v) = 2^L δ(v) = −2^L K₀(v)`; in (ii) `δ(1^{t'−t}) = 0` by
+LEMMA Z's sign law. ∎ **Totalisation corollary:** `IsPd` (L527's
+statement module) is a predicate on every time and H1 quantifies over
+pd TIMES; along the full pd stream the centre is constant inside each
+odd run and moves only across run boundaries (on seeds 1..4095: 42,682
+nested against 54,423 boundary consecutive pairs — a law stated only on
+anchors does not visibly cover the horn's quantifier).
+
+**The hit recurrence, positive-term (Candidate proof).** With
+`H = (y_t+1)/2^L`, `H' = (y_{t'}+1)/2^{L'}`:
+(i) boundary: `2^{h+L'}H' = 3^{L+b}H + K₀(v)` — every term positive;
+(ii) nested: `H' = 3^{t'−t}H`. The one-hop case `v = 0^g` is L379's
+THEOREM U verbatim (`K₀(0^g) = 2^g − 1`) — an identification, not a new
+law. **Valuation form** (both windows at exact depth, so `H, H'` odd):
+`L' = v2(3^{L+b}H + K₀(v)) − h`; hence along the pd-anchor stream H1's
+TENDING horn is exactly `v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞` — the
+horn in a currency that does not freeze at tape exhaustion. This is an
+**equivalent formulation, not a reduction**.
+
+**Integer specialisation and the wall (Candidate proof).** For
+`ν(w) = m ≥ 1` and `N ≥ bit_length(m)` the least representative is `m`
+itself: every refinement lift is 0 and the forced classes are the
+nested cylinders of one integer (measured: 102,857 post-exhaustion
+pd-anchor windows over seeds 1..8,191, 94,666 zero-refinement
+transfers, no exceptions; the adaptive quotient keeps moving — seed
+6375 has consecutive pd anchors `(t,L,H) = (27,11,1)`, `(42,6,519)`
+with `(h,b,K,K₀) = (4,1,2,15)`, exact balance
+`2^{10}·519 = 3^{12} + 15`). **The recurrence is an identity system
+satisfied by every parity word; on an integer seed its class stream
+freezes; it therefore excludes nothing on its own.** The reading "one
+class of index `2^{L−O(1)}` per window, so cofinal hits are too costly"
+is DEAD — this walls the raw counting bridge, not a future theorem
+controlling the adaptive quotients. The sharpened demand and the
+family-level pre-kill live on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+bar block.
+
+**Evidence.** [evidence/main.py](evidence/main.py) — LEMMA Z
+exhaustively on all 32,767 words of length ≤ 14; boundary + nested
+transfer, positive-term hit, and valuation laws on the full pd stream
+of seeds 1..4095 (54,423 boundary + 42,682 nested pairs); three named
+mutation controls must fire. Verification state: attack chain 3.17
+(two detached fresh-context passes + attached audit, audits.md 3.17 in
+the owning front's memory — a rung confirmation, never a tier).

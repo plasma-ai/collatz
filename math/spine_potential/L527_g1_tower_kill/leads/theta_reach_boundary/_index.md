@@ -175,7 +175,18 @@ two surviving currencies plus one discharged one:
    known threshold-failure face; `ℓ ≤ 2K` with generic equality, so the
    reach shrinks as the word's minimal quasi-affine period grows. The
    only remaining lever on this currency is a strictly stronger
-   Hermite–Padé input than VW's printed `Γ(ℓ,0)`.
+   Hermite–Padé input than VW's printed `Γ(ℓ,0)`. **The Hermite–Padé
+   lane is RETIRED (3.17, owner's ruling on the record):** its
+   print-subsumption branch is dead (the LS-2021 audit located the
+   real→2-adic-aperiodicity gap; embargo permanent-form), and the strip
+   is covered at period 1 by the Rochev closure
+   ([[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
+   — period 1 is the reach in ANY encoding, with the measure-strength
+   regression named there). Revival condition, exact: a stated
+   period-≥2 aim paying the measured factor 2.2239 in the
+   cyclotomic-dividend exponent at `m = 4`, or a measure-strength
+   improvement past the named regression. No pose books this lane
+   meanwhile.
 3. **Membership currency (DISCHARGED on the collapsed class).** On the
    whole quasi-affine class both cell conditions are closed integer
    criteria in the slope data alone: `DIV* ⟺ 3^A > 2^{A+C}` and

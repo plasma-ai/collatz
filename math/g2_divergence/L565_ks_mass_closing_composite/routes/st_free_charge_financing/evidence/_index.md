@@ -3,14 +3,15 @@ name: g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financi
 desc: |
   First-probe evidence: the exhaustive j = 10/12/14 gap-weighted
   census (probe.py) with its pre-registered proxies and chained-run
-  convention (FORMULATION.md), the per-level tables and verdict
+  convention (FORMULATION.md), the per-level LOW/HIGH counts and
+  HIGH chain-weighted sums, tables and verdict
   (table.txt, verdict.json), and the independent value-by-value
   replay of the j = 10 display-failure witness
   (replay_witness.py, first_failure_replay.txt).
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-07-31T11:35:58Z
+updated: 2026-07-31T15:47:06Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence
@@ -20,6 +21,26 @@ updated: 2026-07-31T11:35:58Z
 [[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/FORMULATION|FORMULATION]]: P-2 pre-registered formulation — rounded Theta proxies, the eps-1
 non-dipping predicate, the exact post-exit chained-run convention,
 and the finite shape classifier, fixed before enumeration.
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon/_index|census_horizon/]]: Runnable evidence for the graved-leg section: main.py certifies
+the census-horizon findings (the financing horizon below the
+class threshold at seven levels for both count shapes, growth of
+the honest census bound above threshold, the exact (DECAY)
+tail margin at L341(v)'s exponent, and exit-cap saturation on
+the whole class) with 46 exact-integer checks, 0 failures, three
+red controls rejected, exit 0; exit_side_survival.py measures
+the confined-excursion survival rate (sampled, deterministic
+seeds, prints its own scope note).
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/extended_levels/_index|extended_levels/]]: Extended-level census package (j = 16-30, exhaustive, exact
+integers, two agreeing instruments): the registered non-dipping
+filter excludes nothing at any enumerated level (min interior =
+the peak-record floor, always above the dip floor), the 0.66j+1
+chained-run display fails at every level 16-30 (violation share
+25-40%, both proxies agreeing), and neither hypothesized count
+shape shows onset of decay through j = 30. Computational
+evidence at the enumerated levels; the crossover display
+(j ~ 44-46) is a display, not a theorem.
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/first_failure_replay.txt|first_failure_replay.txt]]: ...
 
@@ -35,5 +56,6 @@ and the finite shape classifier, fixed before enumeration.
 
 The first-probe record these files carry is summarized on the route
 page; FORMULATION fixes proxies and conventions before enumeration,
-probe.py sweeps exhaustively, and the replay leg rechecks the j = 10
-witness value-by-value.
+probe.py sweeps exhaustively and reports the census-forced LOW/HIGH split,
+and the replay leg rechecks the j = 10 witness value-by-value. The finite
+weighted sums establish no asymptotic bound.

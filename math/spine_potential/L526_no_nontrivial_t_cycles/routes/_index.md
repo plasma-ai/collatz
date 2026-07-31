@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T06:40:36Z
+updated: 2026-07-31T19:46:03Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -34,6 +34,19 @@ the three-units partition reduces exactly on that door
 (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
 the semiconvergent extension as the stratum's sharpenings. Lead
 language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps/]]: Open route: one-sided order-statistic gaps of the carry spectrum at
+the actual multiples x·Delta — the oriented full-modulus comparison
+the p-adic depth wall leaves as sole survivor. Kill condition
+answered negatively at toys: near-target windows are nowhere
+A-independent, x-blind, or rank-determined — an (A, |Delta|)-
+addressed anchor-free shape plus the target's displacement in its
+rank gap. A candidate universal-prefix lemma (author-recorded,
+audit pending) resolves the shape layer at the demand: below cap
+pressure the normalized ladder is universal, so the route's live
+content is the displacement layer against a universal ruler.
+Posed: a one-sided near-target gap bound that never evaluates
+membership.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
 z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the
@@ -143,11 +156,25 @@ window, no per-m ladder. Lead language throughout.
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/_index|small_order_strata_sieve/]]: Open route: factorization-free small-order elimination at the full
 modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
 gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
-for all d <= 20000, so every prime of the corner modulus has
-ord_p(g) > 20000. The two-branch transfer dichotomy is false: the
-third branch (Phi_d | R_d != 0) is inhabited, half-turn symmetric,
-routing to the two-term-reducible strata. Posed: repair the branch;
-extend the scan.
+for all d <= 100000, so every prime of the corner modulus has
+ord_p(g) > 100000; radical-mass ledger certified at
+2,084,081 <= sum log2 H_d < 2,084,082 bits, below 6.5e-15 of A-74.
+The two-branch transfer dichotomy is false: the third branch
+(Phi_d | R_d != 0) is inhabited, half-turn symmetric, routing to the
+two-term-reducible strata; the Mann/Conway-Jones/Dvornicich-Zannier
+vanishing-sums classification is the recorded published repair
+skeleton. Posed: rebuild the word-level R_d harness, repair the
+branch on the CJ/DZ skeleton; extend the scan.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
+Aharonov-Regev) evaluated AT the literal avoiding phase t = 0.
+Toy-scale rational Q < 1 certificate computed exactly at a 46-dim
+(7,5) exemplar with planted-hit and twin controls; the posed
+per-translate overlap lemma is proved census-free at (7,5). Killed
+by the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
+identically, so a Q < 1 certificate can never beat a direct
+emptiness proof -- the mechanism survives only as the census-free
+emptiness proof, never as an independent decider.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is

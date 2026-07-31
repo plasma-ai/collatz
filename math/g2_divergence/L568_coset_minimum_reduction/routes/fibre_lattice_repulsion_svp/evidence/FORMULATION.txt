@@ -1,0 +1,101 @@
+# Pre-registered formulation — fourteen-row weighted SVP probe
+
+## Lead as surveyed
+
+`[01] orbit_prefix_fair_share`, specifically its third proposed probe, which
+converges with the previously named `fibre_lattice_repulsion_svp` lead: build
+the `(2L+1)`-dimensional `u`-twisted corner lattice at the fourteen decided
+rows, weight it by `(2^{d_i};q)`, and test for the bounded near-periods that
+the survey called the enemy inventory.
+
+## Original formulation and sharpening
+
+The survey's exact enemy condition was a nonzero
+
+`(x,nu) in Lambda_u = {(x,nu): sum_i x_i v_i == nu (mod 2^(2S))}`
+
+with `|x_i| < 2^{d_i}` and `|nu| <= q/2`, where there are two copies of
+the `L` corner digits and `v_i = u*2^{s_i} (mod 2^(2S))`.  It proposed
+"absence at the naive-density-compatible threshold" versus a short-vector
+certificate, but did not specify a norm.  This probe makes that rectangle
+literal; it does **not** silently replace it by an arbitrary Euclidean
+threshold.
+
+For a row with pattern `pi=(d_0,...,d_(L-1))`, put
+
+* `Delta=sum d_i`, `S=L+Delta`, `N=2^(2S)`, `q=M_pi*3^r`, and
+  `u=-q (mod N)`;
+* `s_i=sum_{j<i}(1+d_j)`, and for `b in {0,1}` use exponent
+  `e_(bL+i)=bS+s_i`, digit width `D_(bL+i)=2^{d_i}`, and
+  `v_(bL+i)=u*2^{e_(bL+i)} (mod N)`;
+* `Lambda_u={(x,nu) in Z^(2L) x Z: sum x_i*v_i == nu (mod N)}`;
+* the **naive box** is the set of nonzero lattice vectors satisfying
+  `|x_i| <= D_i-1` for every `i` and `|nu| <= floor(q/2)`.
+
+The fourteen rows are the twelve rows in the order-import evidence table
+with `q=M_pi < 2^S`, together with the displayed period-20 row
+`pi=12122212222221222122`, `M_pi=100739194820401`, at `r=0,1`.
+The two evidence-table rows with `q>2^S` are excluded exactly as the fibre
+lead says.
+
+## Exact integral weighting and decision rule
+
+Map `(x,nu)` to the integral weighted coordinates
+
+`z_i=(4q/D_i)*x_i`, `z_nu=8*nu`.
+
+A row basis of the weighted lattice has, for each `i`, entries
+`4q/D_i` in coordinate `i` and `8v_i` in the last coordinate, plus the
+last basis row `(0,...,0,8N)`.  Every naive-box vector lies strictly inside
+the cube `|z_j|<R`, `R=4q`.
+
+The driver runs proved-mode LLL followed by proved-mode exact Euclidean SVP
+in `fpylll 0.6.4` (`cysignals 1.12.5`).  Every returned vector is checked
+with exact Python integers against divisibility, the defining congruence,
+and the original rectangular bounds.  Per row:
+
+* `short-vector-found` means the returned exact shortest vector itself is
+  a nonzero member of the naive box; its integer coordinates are the
+  certificate.
+* `no-short-vector-at-naive-density-threshold` is allowed only if the
+  proved shortest squared length is at least `(2L+1)R^2`; then every point
+  of the open cube, hence every naive-box vector, is excluded.
+* otherwise the row is `unresolvable-from-rows`; no absence claim is made.
+
+The global verdict is `short-vector-found` if any row has a certified hit;
+it is `no-short-vector-at-naive-density-threshold` only if all fourteen
+rows carry the stated absence certificate; all other complete or timed-out
+configurations are `unresolvable-from-rows`.
+
+This is a probe of the **absence-of-near-periods instantiation**, not of the
+full constant-factor fibre bound.  A hit falsifies that instantiation only:
+the survey itself requires reconciliation with the observed near-naive fibre
+counts, so cancellation or an over-wide enemy box remains possible.
+
+## Bounds and reproducibility
+
+The driver must be invoked with explicit `--per-row-timeout` and
+`--overall-timeout`; child searches are killed at those limits and recorded.
+No randomized reduction is used.  Arithmetic entering every certificate is
+exact; floating-point Gram--Schmidt internal to fplll is not trusted for the
+certificate checks.
+
+**API correction recorded before the second execution.** The first bounded
+driver execution reached no SVP search: all workers stopped immediately
+because fpylll rejects an explicit `pruning=False` keyword with
+`method="proved"`.  The corrected call omits the pruning keyword and uses
+`SVP.shortest_vector(basis, method="proved", preprocess=False)`; the method's
+documented proved guarantee is unchanged.  The failed execution is preserved
+in `svp_probe_first_api_failure.out` and
+`svp_verdict_first_api_failure.json`; it carries no mathematical verdict.
+
+**Wheel-data correction recorded before the third execution.** The corrected
+call then reached no enumeration because the macOS arm64 fpylll wheel embeds a
+CI-only path for `fplll/strategies/default.json`; all fourteen workers raised
+`FileNotFoundError` immediately.  Since preprocessing is disabled, the driver
+now generates a local unpruned `Strategy(i)` table for block sizes `0..81`,
+points `BKZ.DEFAULT_STRATEGY` at that file, and otherwise leaves the proved SVP
+call unchanged.  The second failed execution is preserved as
+`svp_probe_second_strategy_path_failure.out` and
+`svp_verdict_second_strategy_path_failure.json`; it too carries no
+mathematical verdict.

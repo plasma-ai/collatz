@@ -12,6 +12,20 @@ updated: 2026-07-30T21:23:55Z
 
 # lessons
 
+- **A set-identity sentence must name its quantification.** The 61.8
+  staged clause-7 sentence "{closers a height-l word can read} = {v-bad
+  states...}" was true under the battery's catalog semantics and FALSE
+  under the natural realizability reading (89/1392 and 112/1804 gap
+  bases at the audit rungs, exhaustive). A hostile reader will take the
+  strongest reading; the filing pen sharpens the quantifier ("readable
+  catalog — an upper bound on every individual word's read set, never a
+  per-word realization statement") before the sentence ships.
+- **A value quoted for a restricted window must be computed over that
+  window.** The 61.8 draft quoted odd-restricted-min "2201" for the
+  window [v,l] while 2201 is the [0,l] value (correct: 2605). The
+  conclusion survived (both ≥ threshold) but the number was wrong; when
+  a sentence states a restriction, recompute the quoted value under
+  exactly that restriction at the pen.
 - **Deep-regime pre-test before statement selection.** On the transport
   spine, the fragile regime of any windowed-minimum statement is
   2^v >~ P_k, and it is decidable at every rung through (149,94) by a
@@ -101,7 +115,12 @@ REVIEW is the label-correction seat; radio the owning front after.
 Corollary: committed outputs under `evidence/out/` (not `output/`)
 escape the fleet gitignore fence and churn on every battery run —
 restore HEAD bytes (`git show HEAD:<file> >`) rather than committing
-timing noise, and route the fence gap to the root.
+timing noise, and route the fence gap to the root. Second variant
+(61.8, fired twice in one seat): UNTRACKED outputs written BESIDE
+drivers (`mutation_results.json`, `main.out`) get link rows added by
+the battery's own `wiki update` sweep — after stripping the file, the
+evidence `_index.md` carries a dangling wikilink; strip the output AND
+restore the index's HEAD bytes, then re-lint.
 
 - **Run the page's How-to-verify VERBATIM, bare python3, at the filing
   pen.** The 61.6 staged mutation harnesses parsed `--python` with

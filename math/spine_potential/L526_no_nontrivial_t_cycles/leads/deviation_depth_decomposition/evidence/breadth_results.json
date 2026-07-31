@@ -1,0 +1,570 @@
+{
+  "bound": {
+    "min_K": 3,
+    "max_A": 11,
+    "all_in_range_targets": true
+  },
+  "counts": {
+    "targets": 608,
+    "hits": 23,
+    "nonhits": 585,
+    "matches": 608
+  },
+  "argmin_depth_histogram_nonhits": {
+    "0": 293,
+    "1": 147,
+    "2": 70,
+    "3": 25,
+    "4": 17,
+    "5": 7,
+    "6": 7,
+    "7": 6,
+    "8": 4,
+    "9": 4,
+    "10": 3,
+    "11": 2
+  },
+  "argmin_kind_histogram_nonhits": {
+    "deviation": 559,
+    "full_agreement": 26
+  },
+  "argmin_deviation_immediate_saturation": 77,
+  "twin_hit_x": [
+    17,
+    25,
+    34,
+    37,
+    41,
+    55,
+    61,
+    68,
+    82,
+    91,
+    136
+  ],
+  "sample_witnesses": [
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "x": 1,
+      "target": 11,
+      "want": 8,
+      "decomposition": {
+        "forced_path": "OOO",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              3,
+              3
+            ],
+            "child_target": 6,
+            "child_value": 19,
+            "gap_here": 27,
+            "root_gap": 27,
+            "immediate_saturation": true
+          },
+          {
+            "p": 1,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              2,
+              2
+            ],
+            "child_target": 1,
+            "child_value": 5,
+            "gap_here": 9,
+            "root_gap": 18,
+            "immediate_saturation": true
+          },
+          {
+            "p": 2,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              1,
+              1
+            ],
+            "child_target": 0,
+            "child_value": 1,
+            "gap_here": 3,
+            "root_gap": 12,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": {
+          "p": 3,
+          "residual": -1,
+          "root_gap": 8
+        },
+        "minimum": {
+          "gap": 8,
+          "kind": "full_agreement",
+          "p": 3
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "x": 2,
+      "target": 22,
+      "want": 1,
+      "decomposition": {
+        "forced_path": "EOOO",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              3,
+              2
+            ],
+            "child_target": 7,
+            "child_value": 7,
+            "gap_here": 1,
+            "root_gap": 1,
+            "immediate_saturation": false
+          }
+        ],
+        "full_agreement": {
+          "p": 4,
+          "residual": -1,
+          "root_gap": 16
+        },
+        "minimum": {
+          "gap": 1,
+          "kind": "deviation",
+          "p": 0
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "x": 3,
+      "target": 33,
+      "want": 5,
+      "decomposition": {
+        "forced_path": "OEE",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              3,
+              3
+            ],
+            "child_target": 17,
+            "child_value": 19,
+            "gap_here": 5,
+            "root_gap": 5,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": null,
+        "minimum": {
+          "gap": 5,
+          "kind": "deviation",
+          "p": 0
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "x": 1,
+      "target": 5,
+      "want": 14,
+      "decomposition": {
+        "forced_path": "OEOEO",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              4,
+              3
+            ],
+            "child_target": 3,
+            "child_value": 19,
+            "gap_here": 33,
+            "root_gap": 33,
+            "immediate_saturation": true
+          },
+          {
+            "p": 1,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              3,
+              1
+            ],
+            "child_target": -2,
+            "child_value": 1,
+            "gap_here": 7,
+            "root_gap": 14,
+            "immediate_saturation": true
+          },
+          {
+            "p": 2,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              2,
+              2
+            ],
+            "child_target": 0,
+            "child_value": 5,
+            "gap_here": 11,
+            "root_gap": 44,
+            "immediate_saturation": true
+          },
+          {
+            "p": 3,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              1,
+              0
+            ],
+            "child_target": -1,
+            "child_value": 0,
+            "gap_here": 3,
+            "root_gap": 24,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": {
+          "p": 5,
+          "residual": -1,
+          "root_gap": 32
+        },
+        "minimum": {
+          "gap": 14,
+          "kind": "deviation",
+          "p": 1
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "x": 2,
+      "target": 10,
+      "want": 9,
+      "decomposition": {
+        "forced_path": "EOEOE",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              4,
+              2
+            ],
+            "child_target": 1,
+            "child_value": 5,
+            "gap_here": 9,
+            "root_gap": 9,
+            "immediate_saturation": true
+          },
+          {
+            "p": 1,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              3,
+              3
+            ],
+            "child_target": 3,
+            "child_value": 19,
+            "gap_here": 33,
+            "root_gap": 66,
+            "immediate_saturation": true
+          },
+          {
+            "p": 2,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              2,
+              1
+            ],
+            "child_target": -2,
+            "child_value": 1,
+            "gap_here": 7,
+            "root_gap": 28,
+            "immediate_saturation": true
+          },
+          {
+            "p": 4,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              0,
+              0
+            ],
+            "child_target": -1,
+            "child_value": 0,
+            "gap_here": 3,
+            "root_gap": 48,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": null,
+        "minimum": {
+          "gap": 9,
+          "kind": "deviation",
+          "p": 0
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "x": 3,
+      "target": 15,
+      "want": 4,
+      "decomposition": {
+        "forced_path": "OOEEE",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              4,
+              3
+            ],
+            "child_target": 8,
+            "child_value": 19,
+            "gap_here": 23,
+            "root_gap": 23,
+            "immediate_saturation": true
+          },
+          {
+            "p": 1,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              3,
+              2
+            ],
+            "child_target": 2,
+            "child_value": 5,
+            "gap_here": 7,
+            "root_gap": 14,
+            "immediate_saturation": true
+          },
+          {
+            "p": 2,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              2,
+              0
+            ],
+            "child_target": 0,
+            "child_value": 0,
+            "gap_here": 1,
+            "root_gap": 4,
+            "immediate_saturation": true
+          },
+          {
+            "p": 3,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              1,
+              0
+            ],
+            "child_target": 0,
+            "child_value": 0,
+            "gap_here": 1,
+            "root_gap": 8,
+            "immediate_saturation": true
+          },
+          {
+            "p": 4,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              0,
+              0
+            ],
+            "child_target": 0,
+            "child_value": 0,
+            "gap_here": 1,
+            "root_gap": 16,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": null,
+        "minimum": {
+          "gap": 4,
+          "kind": "deviation",
+          "p": 2
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "x": 4,
+      "target": 20,
+      "want": 3,
+      "decomposition": {
+        "forced_path": "EEOE",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              4,
+              2
+            ],
+            "child_target": 6,
+            "child_value": 7,
+            "gap_here": 3,
+            "root_gap": 3,
+            "immediate_saturation": false
+          },
+          {
+            "p": 1,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              3,
+              2
+            ],
+            "child_target": 1,
+            "child_value": 5,
+            "gap_here": 9,
+            "root_gap": 18,
+            "immediate_saturation": true
+          },
+          {
+            "p": 3,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              1,
+              1
+            ],
+            "child_target": -2,
+            "child_value": 1,
+            "gap_here": 7,
+            "root_gap": 56,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": null,
+        "minimum": {
+          "gap": 3,
+          "kind": "deviation",
+          "p": 0
+        }
+      }
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "x": 5,
+      "target": 25,
+      "want": 4,
+      "decomposition": {
+        "forced_path": "OEEE",
+        "terms": [
+          {
+            "p": 0,
+            "forced": "odd",
+            "deviated": "even",
+            "child": [
+              4,
+              3
+            ],
+            "child_target": 13,
+            "child_value": 19,
+            "gap_here": 13,
+            "root_gap": 13,
+            "immediate_saturation": true
+          },
+          {
+            "p": 1,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              3,
+              1
+            ],
+            "child_target": 3,
+            "child_value": 4,
+            "gap_here": 3,
+            "root_gap": 6,
+            "immediate_saturation": false
+          },
+          {
+            "p": 2,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              2,
+              1
+            ],
+            "child_target": 1,
+            "child_value": 1,
+            "gap_here": 1,
+            "root_gap": 4,
+            "immediate_saturation": true
+          },
+          {
+            "p": 3,
+            "forced": "even",
+            "deviated": "odd",
+            "child": [
+              1,
+              1
+            ],
+            "child_target": 0,
+            "child_value": 1,
+            "gap_here": 3,
+            "root_gap": 24,
+            "immediate_saturation": true
+          }
+        ],
+        "full_agreement": null,
+        "minimum": {
+          "gap": 4,
+          "kind": "deviation",
+          "p": 2
+        }
+      }
+    }
+  ],
+  "decision": "decomposition [D] exactly reproduced on all bounded targets"
+}

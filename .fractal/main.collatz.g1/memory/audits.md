@@ -1447,3 +1447,115 @@ cd "$(git rev-parse --show-toplevel)" &&
   rides this REVIEW (owed by the 3.15 plan the iteration it lands).
 - Audit artifacts: `tmp/review_3_16/r1_word_h1_boundary.py` (digest
   match printed above) + its printed PASS line, read at this seat.
+
+## 3.17
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-31T18:33:40Z (`date -u`).
+- **Iteration:** 3.17.
+- **Record stamps:** all three records current (`3.17`); CONVERGENCE.md
+  stamp Claude Opus 5 and RESOLUTION.md stamp Claude Fable 5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's activity row
+  carries no model column (standing schema gap, carried as unknown in
+  both detached records). No record failures. (One operational note:
+  the first CONVERGE session died on an agent error, exit 143; its
+  partial was archived unadopted and the second session re-ran whole —
+  consistent with the step canon.)
+- **Central claim audited:** RESOLVE's own **pd decision horizon lemma
+  + corollaries (a)–(d)** — the iteration's least-passed load-bearing
+  object (RESOLVE-authored, zero non-author passes; three staged
+  filings lean on it: the deficit_correlation_closure obligation
+  discharge, the door-bar pre-kill amendment, and the repair of
+  CONVERGE §17's open question): for integer `y ≥ 1`, `y+1 = 2^L·H`
+  (`H` odd), a pd violation at offset `k ≥ 1` forces
+  `2·32^k ≤ 27^k·H³`, hence `k < 12.2394·log₂H`; corollaries: H = 1
+  sites pd unconditionally; the decision form at `K*(H)`; the
+  word-window surrogate `W* ≈ L + 20·log₂H`; the Z₂-falsity fence.
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a
+  tier. Reason: (1) I re-derived the full proof independently at this
+  seat — the violation as the integer inequality `3a ≥ 3L + 2k + 1`;
+  the kernel clock `2^k(T^k(y)+1) ≤ 3^k(y+1)` (read against
+  `two_pow_mul_iterate_add_one_le` in `Statement.lean` per RESOLVE's
+  §3.1, whose reading I spot-checked); cubing and cancelling `2^{3L}`
+  to `2^{5k+1} ≤ 27^k·H³ ⟺ 2·32^k ≤ 27^k·H³`; the H = 1 branch
+  unsatisfiable for every `k ≥ 1`; the decision form from monotonicity
+  of `(32/27)^k`; the window form's letter-budget argument (depth at
+  offset k reads as the 1-run length, terminating within
+  `k + a_max(k)` by the same clock); and the Z₂ fence (cylinder
+  refinement by `1^M` breaks any finite-window certificate — the
+  warrant is positivity + the Archimedean clock, not any cylinder
+  identity). Every step holds; the constant is the kernel's own
+  `3³ < 2⁵` localized, and `3/log₂(32/27) = 12.2394…` checks.
+  (2) Fresh re-run from a digest-verified copy (sha256 `49191955…ceea`
+  matching `tmp/resolve/SHA256SUMS`; my copy `tmp/review_3_17/`):
+  printed `PASS`, exit 0, every count identical to RESOLUTION §4.3 —
+  5,250,639 sites, 2,675,491 violations all satisfying the exact
+  certificate, 4,771,448 fitted `K*`-windows with decision agreement at
+  ALL (2,464,599 pd / 2,306,849 non-pd), 2,403,962 H = 1 sites all pd,
+  max K* 265, slack ratios 0.102936/0.106557 at seed 2553. All three
+  mutation controls fire in my scratch at their named laws (exit 1:
+  `A/certificate` seed 1 t=1 k=1 H=3; `B/decision-agreement`;
+  `a/H1-never-pd`). The `H²`-shrink non-firing mutation is honestly
+  recorded as a slack measurement, not gating.
+- **N1 hand-check (movement-two spot of RESOLUTION's §2 confirmation of
+  CONVERGE):** `δ(0100)`: recursion gives −1, −3, −7, −15; closed form
+  `K₀ = 2⁰·3¹ + 2²·3⁰ + 2³·3⁰ = 15` — matches `δ = −K₀` exactly, the
+  attack's 6375 witness tuple `(h,b,K,δ) = (4,1,2,−15)` consistent.
+- **Upstream chain state:** ATTACK delivered the pose honestly as
+  Partial result — leg 4 resolved as the wall 4(c) with the recurrence
+  exact (Claims 1–3), the no-go scoped (Claim 4), both plan sub-classes
+  refuted by the inhabited L614 linear ray (Claim 5), and the
+  partial-theta address as equivalent formulation (Claim 6). CONVERGE
+  (second session) HELD all six at Candidate proof, reproduced the
+  driver byte-identically from digest-verified bytes, ran the plan's §2
+  kill tests (carry-collapse fires ON the object — leg 4(c) is the
+  report of that firing; free-zone: integrality freezes the seed-class
+  currency; 3.12 distinction held for the product, dissolves one step
+  past it), and authored N1–N5 (zero-carry `δ = −K₀` with positive-term
+  recurrence; totalisation over the full pd stream incl. 42,682 nested
+  pairs; the valuation law `L' = v2(3^{L+b}H + K₀(v)) − h`; the
+  UNVERIFIED-IMPORT vacuity pricing; coordinate exhaustion — one degree
+  of freedom, with §17's bounded-look-ahead precision). RESOLVE
+  spot-checked CONVERGE (byte-equal digests, re-runs matching all
+  counts), walked N3 and N5 at full depth (no gaps; §17's subtlety
+  confirmed load-bearing), and authored the horizon lemma audited
+  above, repairing §17's "I do not know whether it exists" with a
+  tracked, exact inhabitant. No disagreement between any two seats
+  survives unresolved; both seats and this one concur: breakthrough
+  flag NONE, no mint this iteration.
+
+### Fingerprint addendum (3.17 — computed at COMMIT; honesty note)
+
+- **Operational record:** the REVIEW session ended with the gate
+  battery running in background and this addendum unwritten (the
+  3.6–3.16 precedent); MANAGE executed steering only (child seeds,
+  node memory, radios — no claim-bearing writes). The battery needed
+  three overlapping runs in the identical tree state plus a
+  remainder pass at COMMIT (each background run died with its parent
+  session): run 3 closed the global gate phases green (ledger; wiki
+  update+lint on math/wiki/helm; ledger --check; reflint; display
+  extinction passed) and evidence legs 1–53; the COMMIT seat re-ran
+  the cut leg (ess_sunit_window_kill, exit 0) and the eight
+  never-started legs (moved_corner, parity_quota, L684–L689 tape
+  shells — all exit 0): **all 62 touched evidence legs green.**
+  Foreign-estate byproducts of the battery's leg runs were removed
+  before this token (L393 wave_minima_probe_output run products +
+  index churn reverted; L528 hecke probe_output churn reverted and
+  escape_time main.out deleted — the illegal-output-home defect is
+  flagged to the owner, radio 27EA224B). The token below covers the
+  surface the 3.17 commit lands, including the battery-regenerated
+  theta output JSONs (elapsed-seconds churn only, verified by diff at
+  REVIEW). This iteration does not finish, so no finish gate reads
+  this entry; the full filed surface gets its fresh REVIEW at 3.18
+  per the stale-review rule.
+- **Audited-state token:** `156af147ad298f757a7499c7f55407efb9515057`
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

@@ -82,6 +82,9 @@ for c in complete:
                     'max_chain_witness':maxrow,
                     'raw_0p66j_violations':len(rawviol),
                     'plus1_violations':len(plusviol),
+                    'low_chain_count':len(qual)-len(plusviol),
+                    'high_chain_count':len(plusviol),
+                    'high_chain_weighted_sum':sum(r['chain_runs'] for r in plusviol),
                     'first_plus1_witness':plusviol[0] if plusviol else None}
     summary.append(item)
 
@@ -114,15 +117,17 @@ record={'status':status,'error':error,'levels_complete':[c['j'] for c in complet
         'summary':summary,'verdict':verdict,'first_failure':first_failure}
 a.output_json.write_text(json.dumps(record,indent=2)+'\n')
 with a.output_table.open('w') as f:
-    f.write('j proxy count S Q max_chain plus1_violations coeff1\n')
+    f.write('j proxy count S Q max_chain low_chain high_chain high_chain_weight coeff1\n')
     for item in summary:
         for name in ('slope_A','ceiling_B'):
             z=item[name]
             f.write(f"{item['j']} {name} {z['qualifying_count']} {z['gap_weighted_sum']} "
-                    f"{z['Q_num']}/{z['Q_den']} {z['max_chain_runs']} {z['plus1_violations']} "
+                    f"{z['Q_num']}/{z['Q_den']} {z['max_chain_runs']} "
+                    f"{z['low_chain_count']} {z['high_chain_count']} "
+                    f"{z['high_chain_weighted_sum']} "
                     f"{z['coefficient_one_bound']}\n")
     f.write(f"VERDICT {verdict} {json.dumps(first_failure,sort_keys=True)}\n")
 print(json.dumps({k:v for k,v in record.items() if k!='summary'},indent=2))
 for item in summary:
-    print(item['j'],{name:{k:item[name][k] for k in ('qualifying_count','gap_weighted_sum','Q_num','Q_den','max_chain_runs','plus1_violations')} for name in ('slope_A','ceiling_B')})
+    print(item['j'],{name:{k:item[name][k] for k in ('qualifying_count','gap_weighted_sum','Q_num','Q_den','max_chain_runs','low_chain_count','high_chain_count','high_chain_weighted_sum')} for name in ('slope_A','ceiling_B')})
 raise SystemExit(0 if status=='complete' else 2)

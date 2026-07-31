@@ -436,8 +436,11 @@ canonical residue `[−C_N 3^{−O_N}]_{2^N}` — with three mutation controls
     `γ < Γ(2,0) = (5−√17)/4 ⟺ h/c > θ*`. Exact per-instance
     certificates: `log2/log3 > 41/65` (from the integer fact
     `2^65 > 3^41`), then `(5 − 4γ̄)² > 17` in exact rational arithmetic
-    with `γ̄ = 1 − (1 + h/c)(41/65) ≥ γ` (checker leg B; ten corridor
-    pairs certified, including the flagship `(c,h) = (2,1)` with
+    with `γ̄ = 1 − (1 + h/c)(41/65) ≥ γ` (checker leg B; ten `(c,h)`
+    pairs certified — SEVEN corridor points plus three beyond-corridor
+    points `(2,2), (1,1), (3,2)` exercising the `γ = 0` branch
+    (docket-#9 repair: the earlier "ten corridor pairs" miscounted) —
+    including the flagship `(c,h) = (2,1)` with
     `γ̄ = 7/130`, `(5−4γ̄)² = 96721/4225 > 17` by a wide margin).
   - If `2^{c+h} > 3^c` (beyond the corridor; DIV\* fails there but the
     kill still holds): `h(q) = s`, so `γ = 1 − 1 = 0 < Γ(2,0)` (certified
@@ -527,13 +530,18 @@ periodic gaps to all subladder regroupings, at every modulus.)
   fires — consistent with the wall proposition on
   [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]],
   which proves it CANNOT fire inside the cell. The constant-gap closure
-  and the comb cover `h = 0` (or periodic gaps) only. **The corridor is
-  new ground as an application — the first APPLIED two-value 2-adic
-  Tschakaloff instance; the theorem-level `ℓ = 2` mechanism is located
-  in print (the VW SATZ, with a second measure-strength print at the
-  identical `Γ(2,0)` D-point — the 1991 contact beside the external
-  dependency above), so the novelty is the application, not the
-  theorem.**
+  and the comb cover `h = 0` (or periodic gaps) only. **Novelty state (docket-#9 repair; the earlier
+  "first APPLIED two-value 2-adic Tschakaloff instance" label was
+  unsupported by the pinned literature audit, which records novelty
+  UNRESOLVED — and it has since fallen corpus-side: the 3.16 retrieval
+  found Rochev 2011 Thm 1.1 already p-adic, m-point, cyclotomic-Hankel,
+  covering the whole positive quadrant at period 1, subsuming this
+  corridor's closure — see
+  [[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]].
+  The theorem-level `ℓ = 2` mechanism is located in print (the VW SATZ,
+  with a second measure-strength print at the identical `Γ(2,0)`
+  D-point — the 1991 contact beside the external dependency above); no
+  application-novelty claim survives.**
 - **Super-linear gap or run growth** stays untouched (quadratic `g_j` or
   `d_j` breaks the theta shape — not a ladder at any fixed `q`). The
   `⌊c(3/2)^j⌋`-exponent barrier on the ceil-3d/2 ray

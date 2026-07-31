@@ -157,6 +157,158 @@ as new mathematics. The tape is the whole orbit history, so this
 instrument consumes construction data (never a DIV*∩H1-only
 universal inequality).
 
+**The reopening condition now has a candidate lemma-level
+realization.** The lead
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness]]
+records at tier-0 candidate rung that the filed five-state rational
+relation, with both tapes externally restricted to canonical
+`L_{3/2}`, has graph `{(⟨2n⟩, ⟨n⟩) : n ≥ 0}`. The carrier is the exact
+invariant `N′_k = 2N_k + c_k`; its terminal telescope makes every
+accepting split satisfy `[input] = 2[output]`, and trimmedness makes
+the `L`-output split unique. (G2) is answered in its strong form: the
+restricted halving function is right-sequential in the strict sense — a
+total 9-state deterministic transduction with **no final-output
+function** — and its output delay is 2, which is optimal. The length
+offset equals `len ⟨c_m⟩ ∈ {1,2}` for `n > 0`, `c_m` the doubling
+run's terminal carry, and that exact form is what licenses the delay
+bound. Five and nine states are realization counts, not minimality
+claims, and the machine does not recognize the non-context-free
+canonical language. Independent exact evidence rebuilds the filed
+table, exhausts integers through 250000 (three independent
+implementations; per-driver exhaustive bounds 50000, 200000, 250000,
+with structured samples to 1024 bits), replays the filed band/orbit
+corpus, and carries fifteen named mutation controls. This promotes only the reopening
+witness from probe to candidate-lemma level; the suffix-local wall and
+all of its recorded fences remain unchanged.
+
+**(G3) frontier.** With (G1)–(G2) available at candidate rung, the wall
+branch re-poses as carry-sustainability on this one finite machine
+along H1's TENDING-only printed `1^d` schedule. The `+1` sign-site is
+that forced digit 1 written at the LSD end before the next halving
+run; the proposed instrument must consume carry/terminal state against
+realized-orbit integrality and must say explicitly what its
+ghost-opaque view sees. The composite is confirmed faithful on the tape
+alone: the odd step writes 1 at the LSD end (`[1·w] = 1/2 + r[w]`, the
+recorded EVG25 Cor. 3.2 convention), the even step is the sequential
+machine above, and with the schedule supplied the two generate the
+shortcut orbit with no integer arithmetic in the loop. This fixes the
+shape of the (G3) demand: the schedule must be **printed**, never read
+off the tape. Reading it off the tape would mean deciding evenness of
+`[w]` for `w ∈ L`, which is exactly an `L`-membership test on the
+halved word — the non-positional input the terminal-form law requires
+this instrument to declare, consumed at the accept/terminal condition
+and not available to the finite machine (`L_{3/2}` is not
+context-free). In H1's TENDING form the `1^d` schedule is printed, so
+the carry-sustainability question is well posed as a schedule-driven
+question; a pose that silently reads parity off the tape has smuggled
+in an integrality decision, and that failure mode is now named. No
+factor-language-only or H2-overlap conclusion is licensed by the
+present lemma.
+
+**(G3) sharpened: the carry-sustainability restatement is filed, and the
+mean-band half of the demand is closed.** The wall branch's reopening shape is
+now restated exactly on the one finite machine (the lead
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/_index|transducer_carry_sustainability]],
+tier-0 candidate rung throughout): along any positive shortcut
+orbit, `ell(x_t) = ell(x_0) + O_t - sum_i delta_i` with every even-pass offset
+`delta_i = len ⟨c_i⟩ in {1,2}` exactly, and the two-sided bound
+`log_r x - log_r 2 <= ell(x) <= log_r x + 1` makes kernel divergence *identical*
+to the terminal-carry deficit tending to infinity. L527 is therefore equivalent
+to: no positive integer orbit has both an H1-TENDING printed schedule (L577(E):
+`Q_r -> inf` along pd anchors) and deficit `O_t - sum delta_i -> inf`. An
+equivalence in the machine's own coordinate — it leaves L527 exactly as open as
+it found it, and reduces nothing.
+
+**The offset law has an exact length-class form.** The length function is the
+index of the recursion `n_1 = 1`, `n_{k+1} = ceil(3 n_k / 2)`
+(`1,2,3,5,8,12,18,27,41,...`): `ell(n) = k` iff `n_k <= n < n_{k+1}`. In that
+coordinate the offset is a threshold test — for even `x` with `k = ell(x)`,
+`delta = 1` iff `x >= 2 n_{k-1}`, else `delta = 2`. This makes the exact,
+height-indexed window relation computable with no freed carry and no sampling
+(interval preimages of `floor(2m/3)`, output windows enumerated by
+monotonicity). Against that exact object the filed freed-carry abstraction is
+confirmed sound with zero violations at every probed scale `k = 3..8`, and is
+confirmed strictly ghost-admitting (edge surplus `2,2,4,6,10,14`). The exact
+relation forbids strictly more — complete minimal forbidden factors through
+length 12: `{11}` at `k = 3,4,5`; `{11, 121, 22222}` at `k = 6`;
+`{11, 121, 22222, 222212222}` at `k = 7` (already the freed abstraction's full
+`k = 8` strength on this horizon); `{11, 121, 2222}` at `k = 8` — a bound of
+three consecutive offset-2 passes that the freed abstraction never sees. Stated
+for the computed height range `ell <= 300` only: whether the relation
+stabilizes for all heights is a statement about the `n_ell` mantissas, which is
+this route's recorded Z-number calibration wall in its own coordinate (the
+integer-part map of that problem is the same `ceil(3x/2)` recursion). Content
+flows inward only, as fenced.
+
+**The `11` ban, with its exact exception structure.** Two consecutive
+offset-1 halvings require `x >= 2 n_{k-1}` and `x >= 4 n_{k-2}` with
+`x < n_{k+1}`; from `n_{j+1} <= (3 n_j + 1)/2` one gets
+`n_{k+1} <= (27/8) n_{k-2} + 19/8 < 4 n_{k-2}` once `n_{k-2} >= 5`, i.e.
+`k >= 6`, and the finitely many smaller cases are checked directly. For
+**consecutive halvings** the complete exception, over all positive orbits and
+at every height, is the run `4 -> 2 -> 1`. Across intervening odd steps the
+ban holds once the second output has length at least four (the odd step
+prepends at the LSD end — `⟨(3x+1)/2⟩ = 1.⟨x⟩` — so it is a top-window no-op
+at that length), and the height fence is necessary: the terminal cycle
+realizes `2 -> 1`, odd, `2 -> 1` with offsets `1, 1` below length four. On a
+divergent tail the cross-odd ban binds from some point on.
+
+**Recorded dead: the mean-band line, at every window scale.** For every
+**divergent** orbit, the mean offset satisfies `A_N -> log_r 2 = 1.709511...`,
+from the exact growth identity, the two-sided length bound, and the `o(E)`
+smallness on divergent orbits of the odd-step `+1` drift
+`sum log_r(1 + 1/(3 x_j))` (per-run geometric decay; run starts tend to
+infinity). The divergence hypothesis is necessary — the terminal cycle's tail
+has `A_N -> 1` — and is all the wall needs, since the deficit demand concerns
+divergent orbits only. Since realized divergent orbits are paths of any sound
+over-approximation, every such abstraction's attainable mean-offset interval
+must contain `log_r 2`; refining the window scale can shrink the interval but
+never past that point. Hence **no mean-offset band can be driven to a
+contradiction with the H1 deficit demand, at any window scale** — the filed
+`[5/3, 7/4]` band at `k = 8` is consistent with this and strictly weaker than
+it. The walling brick is the two composed candidate results above, not prose
+judgment. Note also that this asymptotic content is the classical
+odd-density/stopping-time accounting (Terras 1976; Everett 1977) in tape
+coordinates, so nothing novel is claimed for it.
+
+**The offset word is the Sturmian coding of one explicit rotation, and the
+window hierarchy converges to it.** In the log coordinate the even pass is the
+rotation by `alpha = 2 - log_r 2 = 0.290488...` and the offset is its wrap
+indicator; odd steps fix the fractional part up to `O(1/x)`. The identification
+is exact at the ideal class boundaries `M (3/2)^k`; the realized deviation is
+the `ceil`-jitter `theta_k in [0,1)` of the same recursion — at most two even
+sources per length class, density decaying like `(2/3)^k` — i.e. the route's
+Z-number data in this coordinate. Every window-computed quantity (the forbidden
+factors, the `{122, 1222}` block form, the density `0.5575...`, the mean, the
+band endpoints `5/3, 7/4`) is the classical theory of that one rotation.
+Computed through factor length 12 (heights `<= 300`): the exact relation's
+minimal forbidden factors at scales `k = 13, 14` are **exactly the Sturmian
+set** `{11, 121, 2222, 2221222, 1221221221}` — every rotation ban on this
+horizon is window-forced, none needs integrality — and the realized census
+agrees (20,002 orbits: every Sturmian-forbidden factor occurrence sits below
+height 10). And since a Sturmian offset word has
+`|sum delta_i - N log_r 2| <= 1` (the mechanical counting identity), a
+factor-forcing programme whose limit is the rotation coding **cannot alone
+contradict the deficit demand**: if the computed convergence is the true limit
+(a Z-wall-capped conjecture, not claimed), the factor line has a proven
+ceiling, extending the mean-band brick from averages to all factor-level
+structure.
+
+**The live half, and the next frontier.** What survives is cross-time
+coherence, now in closed coordinates: which sequences of `theta`-exceptional
+sources — equivalently which arriving-carry/refill sequences at the window,
+equivalently which intercept trajectories of the perturbed rotation — one
+evolving canonical bottom can sustain under the forced writes `1^{h_j}`. The
+(G3) obligation is unchanged in kind but sharper in target: a tail-coherence
+theorem about the intercept/jitter channel, attacked against the **exact**
+height-indexed relation rather than the freed one, with the factor and mean
+layers now known to be kill-inert. The ghost declaration stands: the composite
+tape process on finite canonical words is the integral orbit process exactly,
+while any window-level relation is positional and cannot decide whether an
+allowed infinite offset path comes from a single integral orbit. No
+factor-language-only conclusion is promoted to a kill, and the suffix-local
+wall and all of its recorded fences remain unchanged.
+
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
 Mahler's Z-number problem is the bridge's difficulty gauge, via the

@@ -160,8 +160,12 @@ character.
 ## The interior is not a cheaper door — rung: candidate proof + computational evidence
 
 A cylinder of modulus \(M\) pins a quantity known a priori to lie in an
-interval of length \(R\) exactly when \(M>R\). Between the boundary and the
-interior only \(R\) changes; the arithmetic does not.
+interval of length \(R\) whenever \(M>R\) — a sufficient condition (any
+half-open interval of length \(\le M\) holds at most one representative
+of a residue class; as an iff the statement fails at endpoint
+conventions, e.g. \(M=R=2\) on \((0,2]\) pins both residues). \(M>R\)
+holds with astronomical room at every threshold used below. Between the
+boundary and the interior only \(R\) changes; the arithmetic does not.
 
 - Cycle minimum \(x\): \(R\) is the **window**,
   \(X^*-t_0=5998557454460927500060\;(\sim2^{72})\) — thresholds
@@ -262,13 +266,21 @@ corner:
   \Delta\;>\;(X^*)^{c^*},\qquad c^*=\Big\lfloor\frac{A-74}{74}\Big\rfloor
   =4\,404\,315\,619\,654\,350\,922\;\approx\;4.4\times10^{18},
   \]
-  and \(c^*+1\) fails this bound's shape (control-verified) — the
-  exponent is not slack.
+  and \(c^*+1\) fails the coarse template comparison \(74c\le A-74\)
+  (control-verified). \(c^*\) is the exponent this 74-bit template
+  delivers, not a certified maximum: the finer bracket
+  \(X^*<15\cdot2^{70}\) already gives \((X^*)^{c^*+1}<\Delta\), so the
+  true maximal exponent exceeds \(c^*\) — every use below needs only
+  "astronomically large", which \(c^*\) certifies.
 - Consequently every instrument whose mod-\(\Delta\) content routes
   through expressions of magnitude \(<\Delta\) — in particular **any
-  polynomial of degree \(<c^*\) in window-bounded quantities** (orbit
-  points, endpoint gaps, drifts, block counts) — is equivalent to a
-  \(\Delta\)-free statement. Its entire strength lives in the
+  polynomial in window-bounded quantities** (orbit points, endpoint
+  gaps, drifts, block counts) **satisfying the magnitude premise**: with
+  \(N\) monomials, coefficients of absolute value \(\le B\), and degree
+  \(d\), the instrument must certify \(N\,B\,(X^*)^{d}<\Delta\)
+  (guaranteed for \(d<c^*\) whenever \(N B\le(X^*)^{c^*-d}\); degree
+  alone does not bound magnitude — the constant polynomial \(E=\Delta\)
+  has degree \(0\)) — is equivalent to a \(\Delta\)-free statement. Its entire strength lives in the
   polynomial/combinatorial system over the block data and a window
   integer: the counting instrument's native class. **Genuine
   \(\Delta\)-consumption must manipulate unreduced magnitudes
@@ -315,7 +327,10 @@ from CONVERGE 2.13 open item 1: carry forms of \(S\)-degree \(\ge2\).
 Bounded probe (rung: computational evidence + conjecture): on a
 10-map \(q\)-shortcut test bed, 3,641 scale-matched degree-2 differences
 show no super-cancellation (min relative gap \(5.4\times10^{-3}\)); the
-2,309 exact equalities are all orbit-product coincidences. Conjecture
+probe also counts 2,309 exact equalities, whose classification is not
+claimed — no committed engine compares orbit products, and factor pairs
+with equal carry products but distinct start and end products exist
+already at \(q=5\). Conjecture
 (stated as such): window-forced smallness of a scale-matched quadratic
 carry form demands orbit-point product coincidences — orbit data, not
 \(\Delta\) arithmetic. On the congruence side that conjecture is now
@@ -332,18 +347,20 @@ exactly once, and linearly, at every \(S\)-degree.
 
 `evidence/carry_collapse/main.py` — 40 genuine closed words of the
 \(q\)-shortcut family, all contiguous cyclic factors, all ordered factor
-pairs, the two parity-cylinder decoders, rotation linearity, the terminal
-run law and the block-regrouped product identity; five controls, one of
-which re-runs the whole collapse leg on a planted orbit and flips the
-verdict; plus the kill-test regression over the door's four recorded dead
-ends. Expected terminal line: `status=pass`.
+pairs (5,980,768 within-cycle ordered pairs, uncapped), the two
+parity-cylinder decoders, rotation linearity, the terminal run law and
+the block-regrouped product identity; four controls
+(`shift-endpoint`, `swap-endpoints`, `twin-sign`, `alter-period`), the
+last of which re-runs the whole collapse leg on a planted orbit and
+flips the verdict; plus the kill-test regression over the door's four
+recorded dead ends. Expected terminal line: `status=pass`.
 
 `evidence/carry_collapse/resolution_addendum.py` — the addendum's engine:
 injectivity exhaustive to length 18 with the decoder round-trip, the exact
 coupling unit at cells (5,8)/(41,65)/(306,485) with the cell relation, the
-certified corner brackets (\(\Theta\), \(\Delta>2^{A-74}\), \(c^*\)
-maximality, the count margin), and the bounded degree-2 probe; five
-verdict-flipping controls. Expected terminal line: `status=pass`.
+certified corner brackets (\(\Theta\), \(\Delta>2^{A-74}\), the \(c^*\)
+template comparison, the count margin), and the bounded degree-2 probe;
+five verdict-flipping controls. Expected terminal line: `status=pass`.
 
 Witness data: `evidence/carry_collapse/profile.json` and `profile_B.json`
 — the two 184-block counting-admissible window-live corner profiles of the

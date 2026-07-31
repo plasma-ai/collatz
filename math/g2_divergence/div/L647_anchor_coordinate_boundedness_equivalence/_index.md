@@ -10,8 +10,8 @@ desc: |
   divergent; conversely B1 pins Phi_j <= (n+1) P_inf on every
   realized divergent orbit. Free of the coherence lemma; Phi_j
   strictly increasing, so the criterion carries no i.o./all slack.
-  Candidate proof, tier 0. Map: T, anchor-block coordinates; plus
-  lane only.
+  Independently survived; tier 1. Map: T, anchor-block coordinates;
+  plus lane only.
 tags: []
 sources: []
 id: L647
@@ -42,11 +42,11 @@ statement: |
   equivalently Phi_j = n_min(j) + Gamma_j with Gamma_j = c_j/3^{D_j}
   > 0, increments exactly 2^{-rho_j}(1 - (2/3)^{d_{j+1}}) > 0;
   (FORCED PACKAGE, tier-0 compositions riding L379's f-bracket and
-  L325, both tier 1 read live, and L577(C)(D), tier 0, over L683
-  FLOOR, tier 1) on every divergent positive T-orbit: finite bank
-  P_inf < infinity, NT, convergent ledger, and the exact anchor
-  factorisation x_{r_j} + 1 = (n+1) 2^{rho_j} P_j with P_j the
-  even-step bank product, prod over even steps of (1 + 1/(x_i+1)),
+  L325, both tier 1 read live, and L577(C)(D), tier 1 read live,
+  over L683 FLOOR, tier 1) on every divergent positive T-orbit:
+  finite bank P_inf < infinity, NT, convergent ledger, and the exact
+  anchor factorisation x_{r_j} + 1 = (n+1) 2^{rho_j} P_j with P_j
+  the even-step bank product, prod over even steps of (1 + 1/(x_i+1)),
   increasing to P_inf; (B1, pinch, tier-0 candidate, conditional on
   the finite bank) (n+1) P_j < 2^{N_j} with the anchor factorisation
   gives 0 < x_{r_j} < 3^{D_j}, so the residue is its own positive
@@ -68,7 +68,7 @@ statement: |
   diverges (the even-step bank P_j >= 1 turns NT into divergence);
   (b) conversely B1 keeps Phi_j <= (n+1) P_inf on every realized
   divergent orbit, whose word is a corner word a fortiori (L577(C)/
-  the freeze's transfer, tier 0). SCOPE: plus lane only (no twin
+  the freeze's transfer, tier 1 read live). SCOPE: plus lane only (no twin
   FLOOR) -- the deposit stream is strictly positive on the plus lane
   and FLOOR's calibration is plus-lane-only; on the twin the
   deposits alternate and the bank runs below one (the realized 3x-1
@@ -77,7 +77,7 @@ statement: |
   named with exhibits. [map: T, shortcut clock; anchor-block
   coordinates (L577); q = 3^{D_j} conductor face; plus lane only]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L10
   - L115
@@ -112,23 +112,21 @@ only; exit 0 = green.
 
 ***
 
-**Author-recorded (tier 0); the whole statement is a candidate proof
-awaiting adversarial audit.** The equivalence is extracted from the
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
-route page (item 4's consequence paragraph), where it was verdicted in
-the pooled identity audit of the routes crew (main.collatz.g2p.routes,
-merged at commit 1e7a8618) — an author-side pooled audit carried on
-that route page, not independent fresh-context verification, so the
-tier stays 0. Dependencies ride at their live tiers: (MASTER) and
-one-class-per-prefix through L10(a')/L115(i) (tier 1 read live); A1
-and B1 are tier-0 candidates audited at the route's pooled gate (A1's
-thin wrap margin and its excluded boundary branches are part of that
-record); the forced package is a tier-0 composition riding
-[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1),
-L379's f-bracket and
-[[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-(tier 1 read live), and L577(C)(D) (tier 0). The claim's standing is
-its weakest dependency's: tier 0 throughout.
+**Tier 1; independently survived a fresh-context adversarial cycle.** Pool 7
+at pin 9b36b5b9 attacked A1's wrap condition, the nested-cylinder
+stabilization limit, strict Phi monotonicity, both directions, the plus-lane
+scope, all five evidence legs, and every dependency. Its verdict was
+refutation-failed. MASTER and the prefix cylinders consume L10/L115; the
+finite-bank/anchor package consumes L325, L379, L577 and L683 at the tiers
+recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
+verifier rather than unverified external premises.
+
+Verification record: fresh-context steward
+`main.collatz.g2p.verify_g2p_pool7`, target pin 9b36b5b9, Lot 4. Exact ruling:
+“refutation-failed — A1's wrap condition,
+the nesting/stabilization limit, strict Phi monotonicity, both implications,
+the plus-lane scope, the five-leg gate, and every load-bearing dependency
+survived the attacks.”
 
 **Significance.** The corner kill becomes a computable word law with
 no orbit quantifier remaining: boundedness of one word-computable
@@ -165,8 +163,9 @@ exact plus integrality at every hop.
   globally bounded depth Phi_j -> infinity iff Z_j -> infinity — with
   the exact caution that the route's augmented minimum n_min^+(j)
   differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
-  The composition does not discharge the verify debt below, which
-  stands (docket lot staged).
-- [ ] VERIFY DEBT: independent fresh-context adversarial verification
-  owed — staged as an explicit debt line for the front's next pooled
-  verify docket; tier 0 until that pass lands.
+  The composition did not itself discharge the verify debt; that
+  debt was discharged separately by the pool-7 cycle recorded below.
+- [x] Independent fresh-context adversarial verification survived (pool 7,
+  pin 9b36b5b9, Lot 4); tier 1 warranted. The open mathematical gap remains
+  repulsion/unboundedness of Phi on every corner word, not verification of
+  this equivalence.

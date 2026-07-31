@@ -1982,3 +1982,129 @@ the rate demand around the theta flank entirely. **Fence:** this block
 bounds nothing and asserts no tier; it names a currency gap the closure
 created, so no future pose books the corridor closure as rate-side
 coverage.
+
+## Obstruction record — the carry-seed alignment recurrence, and the cylinder-coordinate pre-kill (3.17; tier 0, author-recorded)
+
+The recurrence itself, exact and total, lives on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]
+(with its evidence). This block records what it prices for THIS door:
+the anti-rebuy consequence, the horn in the surviving currency, why
+that restatement does not open the door's face, and a new mechanical
+pre-kill. Rungs inline; the door's bar is unchanged.
+
+**1. The zero-refinement anti-rebuy (Candidate proof).** The door's
+operative bar asks for an arithmetic functional that (i) lower-bounds
+every integer realizer at each finite scale and (ii) diverges on every
+residual `DIV* ∧ H1` word. The alignment recurrence supplies NEITHER,
+exactly: after an integer seed's bit length every forced least
+representative is that same integer `m` — the refinement lift is zero
+at every later window (measured: 102,857 post-exhaustion pd-anchor
+windows over seeds 1..8,191, 94,666 zero-refinement transfers, no
+exceptions) — while the adaptive hit quotient keeps moving (seed 6375:
+consecutive pd anchors `(t,L,H) = (27,11,1)`, `(42,6,519)`, gap data
+`(h,b,K,K₀) = (4,1,2,15)`, exact balance `2^{10}·519 = 3^{12} + 15`).
+The per-window "index" `2^L` is the size of a nested cylinder
+containing one object, not a consumed budget. This is the exact
+algebraic form of the door's standing anti-rebuy record ("finite input
+bits are not a decreasing future budget"). **Do not re-buy a per-window
+index count in any currency.**
+
+**2. The horn in the surviving currency (Candidate proof).** At
+consecutive pd times separated by a run boundary, at exact depths
+(`H, H'` odd): `L' = v2(3^{L+b}H + K₀(v)) − h`; along the pd-anchor
+stream H1's TENDING horn is exactly
+`v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞`. Top-of-range form:
+`K₀(v) ≤ 6^{|v|}`, so whenever `L' > 1.585h` the demand reads
+`H_i ≡ −3^{−(L_i+b_i)}K₀(v_i) (mod 2^{h_i+L_{i+1}})` — the hit quotient
+must land in a residue class described by `O(h_i)` bits, to precision
+`2^{h_i+L_{i+1}}` with `L_{i+1} → ∞` (census: the `O(h)`-bit target fits
+strictly below the modulus at 54,423 of 54,423 boundary pairs — the
+regime is the whole stream). This is the pointwise shape of the
+`4^{−D}` measure-level price recorded on
+[[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition]]
+link 5. It is an **equivalent formulation, not a reduction** — an
+identity, excluding nothing by itself.
+
+**3. Why the restatement does not open the door's face (prose
+judgment).** The demand is now "a 2-adic linear form is small"
+(`v2(3^aH + K₀) ≥ h + V`). The published genre is p-adic linear forms
+in logarithms (Yu Kunrui's p-adic Baker bounds) — **UNVERIFIED-IMPORT,
+shape only**: no theorem is quoted or consumed; the pricing rests only
+on the height dependence every bound in the genre carries. Such bounds
+are at best linear in the heights of `H` and `K₀`; but `log₂H_i` grows
+linearly in `t_i` along a divergent orbit, and the demand to be
+contradicted, `h_i + L_{i+1} ≤ log₂(y_{t_{i+1}}+1)`, is also linear in
+`t` — the bound sits at or above the demand at every scale: **vacuous**.
+This is the 3.12 pre-kill's structural miss ("seed-window smallness
+vacuous, late-window misses by `C·log d`") reappearing one step past
+the currency change. The clearance-currency restatement does not pay
+the linear-forms wall; it relocates the horn. Free-zone verdict: the
+route was licensed past the anchor free-zone pre-kill because it
+consumes `ν`-integrality; integrality then freezes the seed-class
+currency, and the hit-quotient currency exhibits no infinite free-zone
+window either — at every boundary pair the demanded class is already
+the one the orbit occupies.
+
+**4. The walling brick, sharpened (prose judgment, not a theorem).**
+The residue class in the top-of-range form is computed from
+`(L_i, b_i, h_i, v_i)` — data read off the SAME orbit segment whose hit
+quotient must lie in it. Every law derivable from the cylinder identity
+carries this self-reference, and self-referential membership is
+automatic. A successor must constrain `H_i` by data NOT determined by
+the segment that defines its class: an external currency — a
+height/rent inequality with a genuinely arithmetic input, an
+equidistribution statement about the middle binary digits of `3^am`, or
+a counting law over a family rather than along one orbit.
+
+**5. NEW PRE-KILL for this bar — the cylinder-coordinate test (parts
+1–4 Candidate proof with machine leg; the quantifier is prose
+judgment).** Determinism of the stream: the parity word and `ν(w)` are
+in bijection; the orbit and the hit/gap stream are in bijection
+(`y_{t_i} = 2^{L_i}H_i − 1`); and the gap word is NOT free — its
+leading-zero count is forced, `Z_i = v2(3^{L_i}H_i − 1) = v2(y_{t_i+L_i})`
+(verified at all 54,423 consecutive pd-anchor pairs over seeds 1..4095),
+and recursively every run length and zero block inside the gap is a
+`v2` of the current value (future-determined; NOT bounded-look-ahead
+computable in general — see the horizon clause below). Hence
+`(L_0, H_0)` determines the whole stream: after any change of
+coordinates there is exactly ONE degree of freedom, the seed. Every
+forced-window condition is a condition on that one parameter, and
+consecutive conditions are nested refinements, in all three coordinate
+systems (centres, least residues, hit quotients). Even the pd-gap free
+zone (the score telescope: every gap anchor `s` has
+`2(t_{i+1} − s) < 3(L_{i+1} − 1)`; verified, binding at 39,299 of
+54,423 pairs) excludes nothing — `Z_i` is itself forced, so the
+free-zone inequality is one more condition on the seed, never a
+resource bound.
+
+> **PRE-KILL (mechanical).** A pose is pre-killed if its deciding
+> quantity is a function of the cylinder coordinates alone (the word,
+> `C_N`, `ν`, `H_i`, `K`, `K₀`, `δ`, `Z_i`, the anchor scores, the
+> free-zone lengths). Such a quantity is an identity in the seed and
+> cannot exclude an orbit. Passing requires an input that is not a
+> function of those coordinates: (i) an Archimedean-vs-2-adic
+> inequality (the two-completion pinch — the rent floor
+> `y_{t_i} ≥ 2^{L_i} − 1` against the growth law), (ii) a Diophantine
+> input (an effective irrationality measure — L328's role in the depth
+> law), or (iii) a counting statement over a family rather than along
+> one orbit. Applied retrospectively, this test pre-kills the 3.17
+> leg-4 hope before construction. It stands beside the anchor
+> free-zone gate, not in place of it.
+
+> **The pre-kill's recorded exception (the horizon clause).** The test
+> bars deciding quantities that are functions of the cylinder
+> coordinates alone. One genuine escape of type (i) is already tracked
+> and now exact: on integer orbits, pd-ness itself is decided by an
+> `O(log₂H_i)` look-ahead (the pd decision horizon — kernel clock +
+> `3³ < 2⁵`; see
+> [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]'s
+> horizon section). What it buys: pd/depth events over any bounded seed
+> family become explicit cylinder events with uniform window length — a
+> counting instrument over families (escape (iii)) with Archimedean
+> warrant (escape (i)). What it does not buy: the census fence stands —
+> a count cannot exclude scheduled existence, so the horizon feeds
+> family-level poses, never a one-orbit exclusion by itself; and on
+> `Z₂` the surrogate is FALSE (cylinder refinement), so no cylinder-only
+> argument can reproduce it. A pose claiming this escape must consume
+> the horizon's Archimedean budget explicitly, or it is re-buying the
+> cylinder identity.

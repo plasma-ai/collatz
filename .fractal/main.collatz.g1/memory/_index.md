@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-31T12:39:37Z
+updated: 2026-07-31T19:07:00Z
 ---
 
 # memory
@@ -33,6 +33,16 @@ dichotomy + seed-cost law; K-path/K-count + freeze theorem), and
 the docket-#8 repaired surfaces unlocked by #9 row 1. Status:
 STAGED at MANAGE 3.15; spawn at the FIRST MANAGE after docket #9
 (verify_unlock_wave) RETURNS. Priced $150. Deferral never becomes
+cancellation.
+
+[[verify_docket_11|verify_docket_11]]: The staging spec for this front's eleventh pooled verify steward:
+the 3.17 recurrence package + pd decision horizon, the theta
+re-cycle rows (post-#9-repair; the sponsor earmark names cycle 2),
+the afs mint-gate row (halving_realizer_correctness + literature
+fidelity), and the pivot_weld THEOREM H lot. Status: STAGED at
+MANAGE 3.17. Priced $150. Spawn gate: first MANAGE after docket #10
+(verify_reach_wave) returns — two stewards on overlapping ground is
+the standing cross-contamination risk. Deferral never becomes
 cancellation.
 
 [[verify_docket_2|verify_docket_2]]: The staged commissioning spec for this front's second pooled verify

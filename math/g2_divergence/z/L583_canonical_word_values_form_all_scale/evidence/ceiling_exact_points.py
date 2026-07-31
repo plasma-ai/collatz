@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.4: cross-check of the ra_rung_cell child's third exact point
+"""Cross-check of the third exact point
 against the ATTACK's brick, and of the child's Lemma A gloss.
 
 Everything exact.  For the two big rungs the all-rotation constant c_max is
@@ -16,6 +16,11 @@ RUNGS = {           # (h, q, h', q')
     "(1054,665)": (1054, 665, 24727, 15601),
     "(50508,31867)": (50508, 31867, 125743, 79335),
     "(176251,111202)": (176251, 111202, 301994, 190537),
+}
+
+EXPECTED = {
+    "(50508,31867)": {"shifted": 125758, "prefix": 37633},
+    "(176251,111202)": {"shifted": 302010, "prefix": 62888},
 }
 
 
@@ -52,6 +57,13 @@ for name, (h, q, hp, qp) in RUNGS.items():
     c_ub = q * 3 ** q               # L363 / Lemma A' upper bound on c_max
     sh = largest_shifted(N, D, c_ub)
     pr = largest_prefix(N, D, c_ub)
+    assert D * (1 << sh) + c_ub < (1 << N)
+    assert D * (1 << (sh + 1)) + c_ub >= (1 << N)
+    assert (D * (1 << pr) + c_ub) ** 2 < (1 << N)
+    assert (D * (1 << (pr + 1)) + c_ub) ** 2 >= (1 << N)
+    if name in EXPECTED:
+        assert sh == EXPECTED[name]["shifted"], (name, "shifted", sh)
+        assert pr == EXPECTED[name]["prefix"], (name, "prefix", pr)
     a_s, a_n = advertised(N, D)
     pa_s = 0
     while (D * (1 << (pa_s + 1))) ** 2 <= (1 << N):
@@ -68,6 +80,8 @@ c_ub = q * 3 ** q
 sh, pr = largest_shifted(N, D, c_ub), largest_prefix(N, D, c_ub)
 print(f"  recomputed kernel-safe (c <= q*3^q): shifted {sh}, prefix {pr}")
 print(f"  match: shifted {sh == 125758}, prefix {pr == 37633}")
+assert sh == EXPECTED["(50508,31867)"]["shifted"]
+assert pr == EXPECTED["(50508,31867)"]["prefix"]
 
 print()
 print("(3,2) — the ATTACK brick vs the child's Lemma A gloss:")

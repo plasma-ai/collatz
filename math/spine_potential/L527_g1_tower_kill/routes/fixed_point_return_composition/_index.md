@@ -120,3 +120,45 @@ finding one kills any uniform-cap reading of the census before theory is
 spent on it); the dictionary mint with the identification note; the
 Strassmann companion's fresh-context walk; and any composition making the
 4^{-D} price fire pointwise along one realized schedule.
+
+## Owner's adoption and the link-5 instrument grade (3.17, the owning front's pen)
+
+**ADOPTED as this shell's fourth live map** (owner: the L527 front;
+tier 0 throughout, links read live at adoption). Link 1 held (L315,
+tier 2, read live); link 2 held at its stated rung (L601's card with
+its owed re-verification travelling); link 3's fallback structure
+confirmed (the map's spine survives on L601's PROPOSITION if the
+dictionary mint dies); link 4's collision coordinate re-derived at
+this front's 3.17 pass (the elementary chain holds; the
+formally-stronger-than-L527 honesty note is correct and stays).
+
+**Link 5 instrument grade.** Link 5 is NOT dead — it remains the map's
+one open leg with its `4^{−D}` measure-level price intact. **One
+proposed instrument for it is DEAD (3.17): the alignment recurrence
+read as an independent per-window cost.** The recurrence was derived
+exactly and totalised
+([[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]):
+the forced classes are nested parity cylinders of ONE object, and on an
+integer seed the class stream freezes (zero refinement lifts past the
+bit length — 94,666 consecutive transfers, no exceptions), so the
+per-window index is never a consumed budget. The pointwise instrument
+slot is now EMPTY — and the demand has an exact pointwise statement in
+hit-quotient coordinates
+(`v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞`, the horn's valuation form),
+with the linear-forms vacuity pricing and the sharpened walling brick
+on [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+3.17 obstruction record. The map's own spacing note ("every zero
+re-anchored within 3/2 of the next run's length") was re-derived and
+verified (binding at 39,299 of 54,423 pairs) — and excludes nothing by
+itself (the gap word is stream-determined; the cylinder-coordinate
+pre-kill on the door's bar block carries the mechanism).
+
+**What would sharpen link 5 after 3.17** (supplementing the page's
+standing list): an instrument whose deciding quantity consumes data NOT
+determined by the segment defining its class — the door bar's three
+escapes: the two-completion pinch (the pd decision horizon on
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+is the tracked type-(i) escape, making pd/depth events over bounded
+seed families explicit cylinder events with uniform windows), a
+Diophantine input (L328's role), or a family-level counting law that
+clears the census fence (a count cannot exclude scheduled existence).

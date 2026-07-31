@@ -36,8 +36,13 @@ tier; no tier-1 or tier-2 language attaches to any sentence below). Mint
 gated: any mint of these laws waits on the standing outward literature
 docket (the assembled clearance-conditioned digit-forcing law is fleet-new
 on this record only) — this entry is a lead and mints no id.** Runnable
-check: [evidence/main.py](evidence/main.py) — exact integer arithmetic,
-mutation controls firing, no third-party imports.
+check: [evidence/main.py](evidence/main.py) — integer arithmetic on every
+claim-bearing dictionary/grammar/coset leg; the C6 import-certificate leg
+decides its two sign-critical inequalities by exact integer certificates
+(`2^8 > 3^5`, `16·5 < 9^2`) and corroborates the remaining parameter
+comparisons in floating point at margins ≥ 10^-2 (docket-#9 scope
+repair: the earlier unqualified "exact integer arithmetic" was false on
+that leg); mutation controls firing, no third-party imports.
 
 ## Setting
 
@@ -131,10 +136,14 @@ the only import). The exact all-zero arithmetic condition is
 statement; it is exact bookkeeping plus one deterministic forcing
 fragment. (2) H1 enters ONLY in the TENDING form (L577 fence 2; the
 shell's do-not-weaken warning is load-bearing). (3) (E) is a DEMAND, not
-a kill: it is satisfiable —
+a kill, and no satisfiability warrant is asserted here:
 [[g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s linear
-ray meets it with quadratic-versus-linear slack (see
-[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]).
+ray (tier 0, read live — below dependency standing for a load-bearing
+premise) INFORMS the expectation that (E) is met with
+quadratic-versus-linear slack (see
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]);
+that witness supports nothing until L614 clears its verify cycle (a
+standing docket row).
 (4) The circularity trap: once the tape terminates at an integer `M`,
 `α_N = T^N(M)` and (C) is THEOREM U for that orbit; any argument that only
 re-substitutes into L577's recursion has restated the target.

@@ -1,0 +1,273 @@
+{
+  "arithmetic": "exact integers",
+  "maximum_overlap_at_one_signed_shift": 1,
+  "nonempty_signed_shifts": 12,
+  "rows": [
+    {
+      "realizing_configurations": [
+        [
+          [
+            -3,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 23524322248,
+      "target": 41369,
+      "z": -21
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -18,
+            1
+          ],
+          [
+            -6,
+            1
+          ],
+          [
+            13,
+            -1
+          ]
+        ]
+      ],
+      "sign": 1,
+      "source_residue": 23975156962,
+      "target": 173377,
+      "z": -14
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -14,
+            1
+          ],
+          [
+            7,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ]
+      ],
+      "sign": 1,
+      "source_residue": 2941631401,
+      "target": 167590,
+      "z": -13
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            20,
+            -1
+          ]
+        ]
+      ],
+      "sign": 1,
+      "source_residue": 30915843215,
+      "target": 134040,
+      "z": -12
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -21,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 16440696437,
+      "target": 41369,
+      "z": -3
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -3,
+            -1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            -1
+          ]
+        ]
+      ],
+      "sign": 1,
+      "source_residue": 3921997595,
+      "target": 45847,
+      "z": 4
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            8,
+            -1
+          ],
+          [
+            20,
+            -1
+          ],
+          [
+            22,
+            -1
+          ]
+        ]
+      ],
+      "sign": 1,
+      "source_residue": 26275964738,
+      "target": 144971,
+      "z": 5
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            17,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 19368117944,
+      "target": 169893,
+      "z": 8
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -19,
+            1
+          ],
+          [
+            -10,
+            1
+          ],
+          [
+            2,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 44714449321,
+      "target": 143625,
+      "z": 16
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 24661133880,
+      "target": 151278,
+      "z": 21
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -8,
+            1
+          ],
+          [
+            -7,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 9801053437,
+      "target": 102394,
+      "z": 22
+    },
+    {
+      "realizing_configurations": [
+        [
+          [
+            -21,
+            1
+          ],
+          [
+            -12,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ]
+      ],
+      "sign": -1,
+      "source_residue": 5468270162,
+      "target": 53653,
+      "z": 23
+    }
+  ],
+  "signed_shifts": 92,
+  "total_source_target_pairs": 12
+}
