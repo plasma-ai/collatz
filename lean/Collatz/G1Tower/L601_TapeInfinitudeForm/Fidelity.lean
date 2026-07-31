@@ -147,6 +147,15 @@ example : WordH1 (fun _ => true) := by
   classical
   simp [runDepth, bit]
 
+/-- The pd-free vacuity boundary: `WordH1` is the literal implication-form
+predicate, so it is vacuously true on any word whose pd positions are
+eventually absent — the deliberate reading on every Boolean stream, distinct
+from a recurrence-presupposing reading (the fidelity report's `w_b` family
+exhibits a continuum-sized pd-free stratum inside the DIV*–H1 hypothesis
+class). -/
+example (w : Word) (K₀ : ℕ) (h : ∀ k, K₀ ≤ k → ¬ WordIsPd w k) : WordH1 w :=
+  fun _ => ⟨K₀, fun k hk hpd => absurd hpd (h k hk)⟩
+
 /-- The same unrestricted witness has seed `-1`, hence genuinely infinite
 binary support; this exercises DIV*, H1, and the conclusion off the natural
 realizer class. -/
