@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T20:01:40Z
+updated: 2026-07-31T23:04:55Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -140,14 +140,13 @@ rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
 the gap, now posed as (1'): a word-uniform lower bound on the
 augmented cylinder minimum.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
-seed-window transfer. The exact fuel ledger welds M2 to a reload-work
-demand; the two-rail capital coordinate decides every all-odd hop
-except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
-reads that cell off the fixed 2-adic seed (b_N even iff the next
-gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
-window disjuncts), (T9) measures the seed cost of all-odd survival.
-GAP B stays open: bar clause 1 is unmet by everything here.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B: the fuel ledger and capital decision boundary, the seed-window
+transfer, and the corner reduction bank. (T6) reads the capital-2 cell
+off the 2-adic seed; (T8) prices the target; (T9) measures all-odd
+survival, the deficit lemma makes (1') combinatorial; (T10) prices
+repeated block factors; (T11) the integer branch, shift rate, and
+exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
+(T13) the two-lane record. GAP B stays open: bar clause 1 unmet.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning

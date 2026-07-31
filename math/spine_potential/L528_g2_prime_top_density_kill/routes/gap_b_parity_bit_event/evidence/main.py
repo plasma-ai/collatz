@@ -25,7 +25,11 @@ Usage:  python main.py
 from __future__ import annotations
 
 import random
+import subprocess
+import sys
+import tempfile
 from fractions import Fraction
+from pathlib import Path
 
 # log_2 3 strictly bracketed by rationals.
 LOG2_3_LO = Fraction(1584962500721156, 10**15)
@@ -417,6 +421,19 @@ def main() -> int:
     fires("charge_two_bits", lambda: check_t1(ride_drop=2))
     fires("rail_swap", lambda: check_t3_forcing(rows, swap_rails=True))
     fires("boundary_at_two", lambda: check_t3(boundary=2))
+
+    # (T10) the repetition-price driver, whole, as a subprocess leg; its
+    # output goes to scratch so a re-run never mutates the evidence tree.
+    with tempfile.TemporaryDirectory() as td:
+        proc = subprocess.run(
+            [sys.executable,
+             str(Path(__file__).resolve().parent / "util" / "repetition_price.py"),
+             "--output", str(Path(td) / "repetition_output.json")],
+            capture_output=True, text=True)
+        assert proc.returncode == 0, proc.stdout + proc.stderr
+        line = proc.stdout.strip().splitlines()[-1]
+        assert line.startswith("REPETITION PASS"), proc.stdout
+    print(f"(T10) {line}")
 
     print("GAP B PARITY BIT EVENT GATE PASS")
     return 0

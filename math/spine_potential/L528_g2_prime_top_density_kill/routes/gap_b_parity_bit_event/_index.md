@@ -1,26 +1,25 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 desc: |
-  GAP B reload-frequency pricing, the capital decision boundary, and the
-  seed-window transfer. The exact fuel ledger welds M2 to a reload-work
-  demand; the two-rail capital coordinate decides every all-odd hop
-  except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
-  reads that cell off the fixed 2-adic seed (b_N even iff the next
-  gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
-  window disjuncts), (T9) measures the seed cost of all-odd survival.
-  GAP B stays open: bar clause 1 is unmet by everything here.
+  GAP B: the fuel ledger and capital decision boundary, the seed-window
+  transfer, and the corner reduction bank. (T6) reads the capital-2 cell
+  off the 2-adic seed; (T8) prices the target; (T9) measures all-odd
+  survival, the deficit lemma makes (1') combinatorial; (T10) prices
+  repeated block factors; (T11) the integer branch, shift rate, and
+  exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
+  (T13) the two-lane record. GAP B stays open: bar clause 1 unmet.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-07-31T18:03:15Z
+updated: 2026-07-31T23:05:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate (stdlib exact integers, ~35 s): the reload ledger, the demand constant, the capital decision boundary with capital-2 witnesses, the zero-gain family, the twin-rail mirror, four in-process mutations; exit 0 = green. util/ carries the on-demand standalone probes: the (T3b) phase-compression checker, the (T6) transfer driver and its orbit-native auditor seed_window_audit (four mutations; also the (T9) census), the (T6b) red-fixture domain driver, the (T7) transport probe, extra_probes for the (T3)/(R2)/(C-cage) clauses and (T4) reachability, and the (T8) criticality-weld check.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate (stdlib exact, with a (T10) repetition-price leg); exit 0 = green. util/: the (T3b)/(T6)/(T6b)/(T7)/(T8) probes and the (T9) census, the corner-reduction bank (bank/increment/burst drivers, attack_core, the 14-tooth run_mutations battery) for (T11)-(T13), repetition_price for (T10), frontier_rate_probe and multi_onset_census for the (T9) appendices, and the cross-paths resolve_probe and pin_mac_probe. Every --output points at scratch, never into this tree.
 
 ***
 
@@ -658,6 +657,683 @@ the trivial word (`nu = 1`, gap digits all 0, `b_N` odd forever) and the
 constant-depth-2 word (`nu = -5`, gap digits all 1, `b_N = 3^{D_N} - 1` even at
 every `N >= 1` — R3 in one line of the seed coordinate).
 
+### The deficit lemma — the census's object made combinatorial
+
+**Ladder rung: candidate proof awaiting adversarial audit; Tier 0.** On an
+all-odd word every gap digit vanishes (`s_i = 0`), so N1 collapses to
+`n_{i+1} = n_i + 2^{N_i} t_i`, whence the closed form
+
+```text
+n_j = 1 + sum_{i<j} 2^{N_i} t_i,        0 <= t_i < 2^{d_i^+}.     (ALL-ODD-n)
+```
+
+> **Lemma (the deficit is the terminal zero-shift run).** Let `w` be an
+> all-odd gap-one word and `i*` the last index below `j` with `t_{i*} != 0`
+> (if none, `n_j = 1`). Then
+>
+> ```text
+> N_{i*} + 1  <=  bitlength(n_j)  <=  N_{i*} + d_{i*}^+  <  N_{i*+1},
+> ```
+>
+> so the deficit `N_j - bitlength(n_j)` is the tape length of the terminal
+> zero-shift run `t_{i*+1} = ... = t_{j-1} = 0`, up to the last hit's own
+> block length.
+>
+> *Proof.* By (ALL-ODD-n), `n_j = n_{i*+1}`. Lower bound: `t_{i*} >= 1` gives
+> `n_j > 2^{N_{i*}}`. Upper bound: the induction `n_i <= 2^{N_i}` (base
+> `n_0 = 1 = 2^{N_0}`; step
+> `n_{i+1} = n_i + 2^{N_i} t_i <= 2^{N_i}(1 + t_i) <= 2^{N_i + d_i^+} <=
+> 2^{N_{i+1}}`) gives
+> `n_{i*+1} <= 2^{N_{i*}}(1 + t_{i*}) <= 2^{N_{i*} + d_{i*}^+}`. ∎
+
+**What the lemma buys.** gap_a's Theorem W′ wall
+([[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]])
+lists reopening condition (1′): *a word-uniform pointwise lower bound on the
+cylinder minimum*. On all-odd words the lemma makes (1′) combinatorial: a
+bound `n_min(w|_j) >= 2^{N_j - c}` holds exactly when the word's zero-shift
+runs have tape length at most `c + O(1)`. So the analytic reopening target
+and this route's own `t_j != 0` infinitely-often lead — (T8)'s
+odd-run-window disjunct, already named above — are ONE statement, with the
+constant identified. The enemy sits at the extreme: by (T11)'s dichotomy a
+realized word has `t_j = 0` eventually — an infinite terminal zero-shift
+run, deficit unbounded — while (T11)'s shift rate is the converse arm
+(infinitely many DICT hits force `n_j -> infinity`).
+
+### The measured (1′) rate (computational evidence, fenced)
+
+Re-running the census with the least cylinder minimum recorded at every
+sampled horizon, against the cylinder modulus:
+
+| blocks | width | least `n_min` (bits), density >= 9/20 | tape `N` | deficit | terminal zero-run (blocks / tape) | survivors |
+|---:|---:|---:|---:|---:|---:|---:|
+| 50 | 55 | 120 | 123 | 3 | 1 / 2 | 1 |
+| 100 | 166 | 234 | 245 | 11 | 5 / 10 | 55 |
+| 150 | 294 | 360 | 372 | 12 | 5 / 11 | 50 |
+| 200 | 424 | 481 | 491 | 10 | 3 / 8 | 23 |
+| 250 | 533 | 601 | 613 | 12 | 5 / 11 | 62 |
+| 300 | 518 | 725 | 735 | 10 | 4 / 9 | 112 |
+| 350 | 744 | 840 | 859 | 19 | 7 / 18 | 343 |
+| 400 | 632 | 971 | 984 | 13 | 6 / 12 | 232 |
+
+The lemma's bracket and (ALL-ODD-n) are checked at every row. Two readings:
+
+1. The least high-density minimum grows by 114, 126, 121, 120, 124, 115, 131
+   bits per 50 blocks — about **2.43 bits per block** — while the least
+   minimum over *all* survivors is 1 bit at every horizon (the all-depth-one
+   word, realizer 1). The density floor is what creates the growth.
+2. The deficit stays in **3–19 bits** while `N` runs 123 -> 984, tracking the
+   terminal zero-shift run exactly as the lemma says: the cylinder minimum of
+   a high-density all-odd word is not merely large — it is **nearly maximal**
+   against its own modulus, uniformly in the horizon.
+
+Extending the same census to 600 blocks on an independent code path
+(2-adic lifting; the whole 50–400 table above is reproduced exactly by it,
+so the census construction is double-derived):
+
+| blocks | width | max twos | 9/20-band: surv / min-bits / tape / deficit |
+|---:|---:|---:|---|
+| 450 | 493 | 224 | 214 / 1096 / 1109 / 13 |
+| 500 | 530 | 251 | 256 / 1218 / 1227 / 9 |
+| 550 | 424 | 274 | 140 / 1337 / 1349 / 12 |
+| 600 | 634 | 300 | 203 / 1462 / 1475 / 13 |
+
+- The deficit does not grow: 13 at 600 against 13 at 400; measured maximum
+  24 across the bands {9/20, 12/25, 1/2} (at the 12/25 band, 550 blocks).
+- **Density-ceiling correction.** The maximum density is NOT capped at 1/2:
+  at 500 blocks it is 251/500 = 0.502, and the >= 1/2 band is intermittently
+  populated (1 word at 400, 2 at 500, 0 at 450/550, 2 at 600). "Exactly
+  200/400 = 1/2 at 400 blocks" stays true as stated above; the honest
+  asymptotic language is *fluctuates about 1/2 + o(1), far below
+  p* ~= 0.70951*.
+- Longest zero-shift run containing a depth-2 block: 9 (all survivors) / 8
+  (9/20 band) at 600, against 8 / 7 at 400 — crawling, as the
+  bounded-deficit picture predicts.
+
+> **Conjecture ((1′)-sharp) — computational evidence only, offered as a
+> target, never as a step.** There is an absolute `c` with
+> `n_min(w|_j) >= 2^{N_j - c}` for every all-odd gap-one corner word of
+> depth-two density at least 9/20 through `j` blocks; equivalently its
+> zero-shift runs have bounded tape length. Measured `c <= 24` through 600
+> blocks.
+
+**Fences.** One onset, one horizon family; enters no proof; the 450-hop
+sustain brick governs any temptation to read a bounded horizon as forcing.
+The 9/20 floor is 0.45, **below** `p* ~= 0.70951`: the enemy's own density
+band is unpopulated in this census, so this measures the highest band the
+tree reaches and is in no sense a near-miss on `p*`.
+
+### The multi-onset census (computational evidence, fenced)
+
+The fixed-origin fence above is real: the enemy's all-odd tail begins at an
+adaptive onset. Rooting the same all-odd corner tree at 120 random 24-bit
+parity onsets (last bit 0, so the tail starts at an anchor) and growing 200
+blocks, with the rooted deficit-lemma bracket and rooted (ALL-ODD-n)
+reconstruction checked at every sampled state (335,060 exact checks):
+
+- **113 of 120 onsets go EXTINCT** — every all-odd corner continuation dies
+  (91 within 10 blocks, median death at block 3, latest at 129). The all-odd
+  demand is a critical-branching bottleneck at generic onsets, not an origin
+  artifact.
+- The 7 surviving onsets reach max tail density 0.500–0.580 at 200 blocks.
+  An adversarial onset buys real density over the origin's ~0.50 —
+  consistent with the 450-hop sustain brick — but the best onset in the
+  sample sits at 0.58, far below `p*`, at this horizon.
+- **The bounded-deficit phenomenon is onset-uniform in the sample:** every
+  surviving onset's 9/20-band deficit lies in [4, 15] — the fixed origin's
+  own range. This upgrades the (1′)-sharp measurement from one onset to
+  origin + 7 independent onsets, while remaining computational evidence at
+  one horizon, sample-based (the adversary picks onsets adaptively), and no
+  proof input.
+
+**Evidence for the three subsections above.**
+`evidence/util/frontier_rate_probe.py` (the rate table; exact arithmetic),
+`evidence/util/resolve_probe.py` (the 600-block extension, the independent
+2-adic-lifting reproduction of the census, the deficit bracket on 5,435
+rows — printed `RESOLVE PROBE PASS: checks=2362092; teeth=4/4`), and
+`evidence/util/multi_onset_census.py` (printed `MULTI-ONSET PASS`). Run each
+with `--output` pointing OUTSIDE the evidence tree (scratch), so a re-run
+never mutates the committed artifacts.
+
+## (T10) The repetition price on the plus-lane block word
+
+**Ladder rung: candidate proof awaiting adversarial audit; Tier 0** — this
+route's own work; nothing here promotes itself. **Novelty scope, stated
+first because it governs the section:** the mechanism is BANKED on the
+sibling's page
+([[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]])
+— Theorem B(B1/B2)'s pattern-fixed affine return, odd-denominator rational
+fixed point and valuation drain, plus Theorem D′'s summable correction. What
+is new here is only (i) the statement at **every** pattern rather than a
+periodic tail, (ii) its transport to the **full plus lane** (arbitrary
+depths and gaps, not the depth-<=2 gap-one corner), (iii) a
+**pattern-independent** orbit constant, and (iv) the corner corollary. The
+MAC burst theorem of (T12) is the `P = (2,1)` case of (T10-PRICE), filed
+there as such, not as an independent theorem.
+
+### Coordinates
+
+Plus lane, shortcut `T(x) = (3x+1)/2` at odd `x`, `x/2` at even. Anchors
+`x_j` are maximal-odd-run starts, `d_j = v_2(x_j + 1) >= 1`,
+`m_j = (x_j+1)/2^{d_j}`, `g_j = v_2(3^{d_j} m_j - 1) >= 1`,
+`x_{j+1} = (3^{d_j} m_j - 1)/2^{g_j}` (L577(D)'s autonomous hop,
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] read live). Write
+`D_j = sum_{i<j} d_i`, `N_j = sum_{i<j}(d_i+g_i)`,
+`rho_j = lambda D_j - N_j` with `lambda = log2 3`. The coordinate this
+section runs in is
+
+```text
+U_j := 2 (x_j + 1),        v_2(U_j) = d_j + 1.
+```
+
+**(T10-AFF) The hop is affine in `U` with a positive `+1`-born constant.**
+
+```text
+U_{j+1} = L(d_j, g_j) U_j + b(g_j),
+L(d, g) = 3^d / 2^{d+g},   b(g) = 2 - 2^{1-g} in [1, 2).
+```
+
+*Proof.* `x_{j+1} = (3^{d_j}m_j - 1)/2^{g_j}` gives
+`U_{j+1} = (3^{d_j}m_j - 1)/2^{g_j-1} + 2 = 3^{d_j}U_j/2^{d_j+g_j} + 2 - 2^{1-g_j}`.
+At `g = 1` this is `U_{j+1} = L U_j + 1`. ∎
+
+`b(g) > 0` is the `+1` of the map: on the `3x-1` twin the same computation
+in `U^- := 2(x_j - 1)` returns `b^-(g) = -(2 - 2^{1-g})`. **The sign site of
+this section is `b`.**
+
+### (T10-PIN) The pattern pin
+
+Let `P = ((e_0,f_0), ..., (e_{p-1},f_{p-1}))` be a block pattern,
+`N_P = sum(e+f)`, `D_P = sum e`. Composing (T10-AFF) once around `P` gives
+`phi_P(U) = L_P U + c_P` with `L_P = 3^{D_P}/2^{N_P}` and `c_P > 0` (every
+summand carries a positive `b`). Its unique fixed point is
+
+```text
+U*_P = c_P/(1 - L_P) = M_P / Q_P,     Q_P = 2^{N_P} - 3^{D_P},   M_P in Z,
+```
+
+and **`Q_P` is odd**, so `U*_P` lies in `Z_2`.
+
+> **(T10-PIN) Candidate theorem, Tier 0.** Suppose the block word of a
+> positive odd anchor contains `P^h` starting at block `j` (`h >= 1`). Then
+> either `U_j = U*_P` — and then the orbit is a literal cycle of the
+> shortcut map, its word purely `P`-periodic from `j` on — or
+>
+> ```text
+> v_2(U_j Q_P - M_P) = v_2(U_j - U*_P) >= h N_P,   equivalently
+> U_j == M_P Q_P^{-1}  (mod 2^{h N_P}),            and
+> |U_j Q_P - M_P| >= 2^{h N_P}.
+> ```
+
+*Proof.* Put `W_i := U_{j+ip} - U*_P`. Then `W_{i+1} = L_P W_i`, so
+`W_h = L_P^h W_0` and `v_2(W_h) = v_2(W_0) - h N_P` (the 2-adic valuation of
+`L_P` is `-N_P`; `3^{D_P}` is a unit). Each `W_i = (U_{j+ip}Q_P - M_P)/Q_P`
+has odd denominator and integral numerator, so `v_2(W_i) >= 0` whenever
+`W_i != 0`. If `W_0 != 0` then `W_h != 0` and `v_2(W_0) >= h N_P`. If
+`W_0 = 0` then `U_j = U*_P` and `phi_P(U_j) = U_j`: an actual cycle. ∎
+
+No boundedness, distribution, or limiting interchange is used: this is
+gap_a's Theorem B(B2) valuation drain, read at finite `h` and in the `U`
+coordinate.
+
+**Sharpening (+2, exact).** For every pattern `P` with first block depth
+`e_0`: `v_2(M_P) = e_0 + 1 >= 2` (the deposit terms
+`b_i 2^{N_{<=i}} 3^{D_{>i}}` have strictly increasing 2-adic valuation
+starting at `e_0 + 1`), and every anchor has `U = 2(odd + 1) == 0 (mod 4)`,
+so on every non-cycle `P^h` occurrence in fact
+
+```text
+v_2(U_j Q_P - M_P)  >=  h N_P + 2,
+```
+
+tight at `+2` (witnesses at the sharp line on both constructed and literal
+occurrences; the minimum slack over 14,540 literal-orbit instances is
+exactly 2). The statement above keeps the simple `>= h N_P` form; any
+sharpness or tooth language must anchor at `h N_P + 2`. The size corollary
+gains a factor 4 — immaterial to the corner constants below.
+
+### (T10-PRICE) The Archimedean price, per index
+
+> **(T10-PRICE) Candidate theorem, Tier 0.** On a **divergent** positive
+> plus orbit (so no cycle branch survives), with
+> `Ehat := sum_i log2(U_{i+1}/(U_{i+1} - b_i)) < infinity` and
+> `C := log2 U_0 + Ehat`, every occurrence of `P^h` at block `j` satisfies
+>
+> ```text
+> (h - lambda) N_P  <=  rho_j + log2(4p) + C,      hence
+> (h - 2) N_P       <=  rho_j + log2(4p) + C.
+> ```
+
+*Proof.* Three ingredients.
+
+1. **Height ledger.** Telescoping (T10-AFF),
+   `log2 U_j = log2 U_0 + rho_j + sum_{i<=j} etahat_i` with
+   `etahat_i = log2(U_i/(U_i - b_{i-1})) > 0`, because
+   `sum_{i<j} log2 L(d_i,g_i) = lambda D_j - N_j = rho_j`. Since `b_i < 2`
+   and `U_{i+1} - 2 = 2x_{i+1}`,
+   `etahat_i <= log2(1 + 2/(U_{i+1}-2)) <= 1/(x_{i+1} ln 2)`, and
+   [[spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 1,
+   read live: every divergent positive T-orbit has
+   `sum_p 1/x_p < infinity`) makes `Ehat` finite. So
+   `log2 U_j <= log2 U_0 + rho_j + Ehat`.
+2. **Size from the pin.** By (T10-PIN),
+   `2^{h N_P} <= |U_j Q_P - M_P| <= U_j(|Q_P| + |M_P|)` (using `U_j >= 4`).
+3. **Pattern size.** `|Q_P| < 2^{N_P} + 3^{D_P} <= 2^{1 + N_P + (lambda-1)D_P}`,
+   and `c_P = sum_{i<p} b_i prod_{k>i} L_k < 2p (3/2)^{D_P}` gives
+   `|M_P| = c_P 2^{N_P} < 2p 2^{N_P + (lambda-1)D_P}`. Hence
+   `log2(|Q_P| + |M_P|) < N_P + (lambda-1)D_P + log2(4p)`.
+
+Combining, `h N_P <= log2 U_j + N_P + (lambda-1)D_P + log2(4p)`, and
+`D_P <= N_P` turns `(h-1)N_P - (lambda-1)D_P` into `(h - lambda)N_P`. ∎
+
+**(T10-CORNER) Corollary on the corner (gap-one, depths in {1,2}).** There
+`N_j = 2j + k_j` and `D_j = j + k_j` with `k_j <= j`, so `3D_j <= 2N_j` and
+therefore `rho_j <= (alpha/3) N_j` with `alpha = 2 lambda - 3 = log2(9/8)`
+(equality iff every depth is two). Hence for every cube-or-higher
+repetition (`h >= 3`, so `h - 2 >= h/3`) at block `j`,
+
+```text
+h N_P  <=  alpha N_j + 3 log2(4p) + 3C,     alpha = 0.169925...
+```
+
+*The tape length of any cube-or-higher repeated factor is at most ~17% of
+the tape already read, plus `O(log p)` and one orbit constant.* This is the
+quantitative form of the wall duty (bar clause 4): L260/L261's adaptive
+aperiodic bulk is priced pointwise, per index, with no aggregate or
+distributional step anywhere.
+
+**What (T10) recovers, and the exact accounting.** At `P = (2,1)`
+(consecutive depth-two blocks) `Q_P = 2^3 - 3^2 = -1`, `M_P = 8`,
+`U*_P = -8`, `N_P = 3`. A MAC run `a_j = ... = a_{j+h} = 2` (see (T12)) is
+`h+1` consecutive depth-two blocks, so (T10-PIN) gives
+`2^{3(h+1)} | U_j + 8` and the size clause gives
+`3(h+1) <= log2(2X_j + 10)`. That is (T12)'s MAC burst theorem up to an
+additive constant: at a run start `z_j + 1 = 3(U_j + 8)/32`, so the two
+congruences are the same statement shifted by five fixed bits, and the
+burst theorem's own size form is sharper by exactly `log2(4/3)` because it
+additionally spends the terminal anchor's admission residue. At
+`P = (1,1)` (T10) reads `2h <= rho_j + log2 4 + C`, the surplus form of the
+depth-one run law ((T13)/RUN). So both banked run laws are one statement
+here, and (T10) states it at every pattern and on the whole plus lane.
+
+### Sign, twin, ghost, creature, wall
+
+- **Sign site.** `b(g) > 0`. It is what makes `c_P > 0`, hence
+  `U*_P = c_P/(1 - L_P) < 0` for every **supercritical** pattern
+  (`3^{D_P} > 2^{N_P}`), which is why the escape branch `U_j = U*_P` is
+  vacuous there against `U_j > 0`. Delete the `+1` and `c_P = 0`,
+  `U*_P = 0`, and the pin degenerates to `v_2(U_j) >= h N_P` — false beyond
+  the first block (tooth `rep_drop_correction`).
+- **Twin, and it is exact.** In `U^- = 2(x-1)` the twin's constant is
+  `-b(g)`, so `M_P^- = -M_P` and `U*^-_{(2,1)} = +8`. The twin's realized
+  cycle `5 -> 7 -> 10 -> 5` has anchor 5, block word `(2,1)^infinity`, and
+  `U^- = 2(5-1) = 8 = U*^-`. **The twin's realized cycle IS this theorem's
+  escape branch, at the very pattern the plus lane uses.** A sign-neutral
+  reading would kill a realized object — pre-killed. Checked as a driver
+  leg, not asserted.
+- **Ghost.** L34 constant-stride has no `+1` return relation
+  (`2*6 != 3*4 + 1`), hence no `U` coordinate, no `b`, no fixed point:
+  (T10) does not apply to it and claims nothing about it.
+- **Creature.** The affine `3n + 5,077,565` creature carries a different
+  deposited constant, so its `b` and every `U*_P` differ; (T10) consumes
+  actual orbit values (`U_j`, and `Ehat` through the orbit's reciprocal
+  sum), never word statistics alone.
+- **Wall.** Not blocked by gap_a's Theorem W′ corollary: W′ walls the
+  single-horizon `A_K = 2^{N_{K+1}} u_K` pin, whose whole content is
+  `u_K >= 1` plus (V2). (T10)'s valuation object is the **fixed-point
+  distance** `U_j - U*_P`, not `A_K`, and it couples a future-run valuation
+  demand with a past-ledger size bound — two horizons, which W′'s stated
+  scope explicitly leaves outside its wall. It equally does **not** satisfy
+  W′'s reopening condition (1′): (1′) demands a word-uniform bound on the
+  WORD's cylinder minima, and (T10) bounds a **realized** orbit's value.
+  (T10) therefore does not reopen the bounded-reset class, and must not be
+  filed as if it did.
+
+### What it does NOT do, stated loud
+
+It does not close GAP B and is not bar-passing. A word whose repeated
+factors all have tape length `O(1)` — the balanced adaptive bulk — pays
+nothing here: the bound is vacuous as soon as `h N_P <= rho_j`, and
+`rho_j -> infinity` on every NT word. It gives no new density inequality,
+consumes no equidistribution, and adds nothing to M2. It is a **structure
+theorem on the enemy word** — ground for clause 4, partial credit under the
+door's bar.
+
+### Evidence
+
+`evidence/util/repetition_price.py` (stdlib only, exact integer/`Fraction`
+arithmetic, no float decides anything). Run with `--output` pointing to
+scratch, never into the evidence tree:
+
+```sh
+python3 evidence/util/repetition_price.py --output /tmp/repetition_output.json
+```
+
+Printed on a clean run: `REPETITION PASS: checks=58095; mutations=5`,
+exit 0 (one leg of this driver also runs inside `evidence/main.py`). Legs:
+(i) `Q_P` odd and the twin sign flip `M_P^- = -M_P` for all **153** patterns
+of tape length <= 9 over depths and gaps in {1,2,3}; (ii) (PIN), size, and
+the exact multiplicative height ledger on **8,778** literal repetition
+occurrences over six patterns; (iii) the corner reduction `3D_j <= 2N_j` on
+7,380 corner prefixes; (iv) the twin-cycle escape witness and the ghost's
+arithmetic exit. Five mutation teeth, each firing with an exact witness:
+`rep_pin_one_period_deeper` (the pin is at `h N_P`, not `(h+1) N_P` — fires
+at `x=123, P=(2,1), h=2, v_2 = 8 < 9`; note `8 = h N_P + 2` exactly — the
+witness sits at the sharp line of the +2 form), `rep_even_denominator`,
+`rep_twin_sign_kept`, `rep_drop_correction`, `rep_no_escape_branch` (the
+anchor-1 cycle). Independent paths: `evidence/util/resolve_probe.py` (299
+patterns, 58,203 per-block U-law rows, 177 constructed `P^h` occurrences
+with the exact transport identity, escape branch = actual cycles only) and
+`evidence/util/pin_mac_probe.py` (affine-composition path; 14,540
+literal-orbit pin instances, minimum slack exactly 2; printed
+`PIN MAC PROBE PASS: checks=4035154; pins=14540; min_pin_slack=2;
+mac_steps=459; max_a2_run_h=30`).
+
+## (T11) The corner reduction: the integer branch, the shift rate, and the exact wall
+
+**Ladder rung: candidate proof awaiting adversarial audit throughout;
+Tier 0.** Two classes, kept distinct everywhere below: a **binary-depth
+gap-one word** is a block sequence with depths `d_j in {1,2}` and one even
+step after every odd run (with `n_j` the least positive member of the
+prefix cylinder modulo `2^{N_j}`); an **L647 package** is the stronger
+object in
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
+statement (proved, tier 1, read live): NT, the convergent ledger
+`sum_j 2^{-rho_j} < infinity`, and `H2_V`. No assertion below imports
+ledger convergence for a bare binary-depth gap-one word — the all-depth-one
+fence at the end of this section is exactly why.
+
+**(D1) The strong integer-branch dichotomy.** For every infinite
+binary-depth gap-one word, the following are equivalent: (1) `(n_j)` is
+bounded; (2) `(n_j)` eventually stabilizes; (3) one positive integer
+belongs to every prefix cylinder; (4) the 2-adic seed `nu = lim_j n_j` has
+finite binary support. If these fail, `n_j -> infinity`. Moreover, at an
+individual extension,
+
+```text
+n_{j+1} = n_j   <=>   t_j = s_j = 0.                       (D1-cell)
+```
+
+*Proof.* Prefix cylinders nest; the least positive member of the refined
+class is `n_j + u_j 2^{N_j}` for one integer `0 <= u_j < 2^{d_j^+ + 1}`, so
+the minima form a nondecreasing integer ladder; N1 identifies
+`u_j = t_j + 2^{d_j^+} s_j`, proving (D1-cell). A bounded nondecreasing
+integer ladder stabilizes; a stabilized value is in every late cylinder
+and, by nesting, in every earlier one; conversely a positive integer `m` in
+every cylinder becomes the least positive representative once
+`2^{N_j} > m`. Finally `n_j` represents `nu mod 2^{N_j}`; the tape begins
+with an odd step, so `nu` is odd and finite support is exactly a positive
+ordinary integer. ∎
+
+*Honesty notes.* The load-bearing mechanism is L647's own ladder argument
+plus (T8)(b)/(T8c) above — the increment is the corner packaging in the
+`n_min` coordinate and (D1-cell), not new ground. The once-posed reverse
+arrow from "`b_N` odd eventually" stays retracted: (T6) gives only
+`s_j = 0`, one window digit, never both. Only on a tail that is both
+all-odd AND shift-silent do `s_j = t_j = 0`, and D1 then puts that tail on
+the integer branch.
+
+**(D2) The corner skeleton is automatic and the shift rate is exponential.**
+The [[g1_tower/L577_anchor_clearance_reduction/_index|L577]](B) positional
+criterion is automatic on a binary-depth gap-one word (consecutive anchors
+are >= 2 tape positions apart while `3(d_k - d_j) <= 3 < 4 <= 2(r_k - r_j)`
+for later anchors; clearance is automatic at `V = 2` since `g = 1`,
+`d^+ <= 2` give `3d^+ <= 2g + 5V`) — the `H2_2` skeleton holds at every
+index. At every DICT hit `t_j != 0`, positivity in the exact DICT display
+gives `log2 Z_j > N_j - d_j^+ >= N_j - 2`, and N1 independently gives the
+stronger integer-ladder statement
+
+```text
+n_{j+1} = n_j + 2^{N_j}(t_j + 2^{d_j^+} s_j) >= 2^{N_j}.        (D2-n)
+```
+
+The index `j+1` is essential — the same claim at the current prefix is
+false (tooth `current_prefix_rate`). Infinitely many DICT hits therefore
+force `n_j -> infinity`, pointwise, with no distribution step. The
+qualitative subclass kill ("`t_j != 0` i.o. implies no integer realizer")
+is already banked at (T8)(d)+(T8)(b) above; the exact exponential RATE is
+the increment. The complementary eventual-zero-shift class is not killed
+by D2.
+
+**(BUD) The zero-shift budget is information-free on the integer branch.**
+At `t_j = 0`, DICT gives the exact identity
+`Phi_j = 2^{d_j^+} Z_j - 2^{-rho_j}` — checked on every zero-shift row of
+the finite ensembles (the identity, not a budget bound against an
+independent cap; the once-stated "verified budget bound" phrasing
+overstated the machine leg, and this sentence replaces it). On an L647
+package the storage identity is
+
+```text
+Phi_j = n_j + Gamma_j,
+Gamma_{j+1} - Gamma_j = 2^{-rho_j} (1 - (2/3)^{d_j^+}) > 0,     (A1)
+```
+
+with coefficient <= 5/9 at depths one and two, so the convergent ledger
+already gives `Gamma_infinity < infinity`; if a fixed positive integer
+realizes the word, D1 gives `n_j = n` eventually and
+`Phi_j <= n + Gamma_infinity`. **Bounded `Phi` — and therefore BUD — is
+automatic on the integer branch: the budget instrument re-derives a
+consequence of the finite bank and cannot price that branch.** The
+convergence hypothesis is not decoration: on the all-depth-one
+binary-depth gap-one word (realizer 1, NT and the ledger both false)
+`Gamma_j = (4/3)^j - 1 -> infinity` exactly — the mandatory fence for any
+composition on the bare word class.
+
+**(D3v) DEAD — "divergence forces `Phi_j -> infinity`" as an insertable
+lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 1)
+states outright that, on its package, bounded `Phi` is equivalent to one
+positive divergent realizer — so the proposed monotonicity lemma IS the
+corner nonexistence target in disguise, and (per BUD above) the budget
+coordinate is information-free exactly there. Walling brick: L647's claim
+clause. Reopening: a value coordinate not automatically bounded by the
+finite bank, or a direct proof of L647's repulsion side.
+
+**Evidence.** `evidence/util/bank_driver.py` (with `attack_core.py`
+beside it; stdlib exact arithmetic; run with `--output` to scratch):
+printed `BANK PASS` with **496,422 exact checks** — D1/(D1-cell) on the
+full corner prefix tree, D2's rate at every DICT hit, the BUD identity on
+every zero-shift row, the all-depth-one Gamma fence, the trimmed value
+laws of (T13), and literal MAC instances. Mutation teeth via
+`evidence/util/run_mutations.py` (14/14 fire, five of them the recovered
+teeth: drop `+2^{-rho}`, halve the `2^d` scale, rate at the current
+prefix, flip the deposit sign, erase the `+1` in the shift).
+
+## (T12) MAC, the reduced return recurrence, the excess law, and the burst corollary
+
+**Ladder rung: candidate proof awaiting adversarial audit throughout
+(computational-evidence items fenced inline); Tier 0.**
+
+**The corner return exponent (forced, not filtered).**
+
+> **Lemma.** Let `X` be a corner-admitted anchor of depth two whose block
+> word continues in the corner (gap-one, depths in {1,2}) through `r`
+> depth-one anchors to the next depth-two anchor. Then
+> `v_2(3X - 1) = 2r + 4` exactly, so `z := (3X-1)/2^{2r+4}` is a positive
+> odd integer prime to 3.
+>
+> *Proof.* Work in `u = x - 1`. Corner admission is `x == 1 (mod 8)` at
+> depth one (`v_2(u) >= 3`) and `x == 11 (mod 16)` at depth two
+> (`v_2(u) = 1` with gap-one). A depth-one corner hop is `u -> 3u/4`
+> ((T13)/DROP), dropping `v_2(u)` by exactly two; a depth-two corner hop
+> has `v_2(u') = v_2(3X-1) - 3`. Writing `q = v_2(3X-1)`, the k-th
+> intervening depth-one anchor has `v_2(u) = q - 2k - 1 >= 3`, and the
+> terminal depth-two anchor requires `q - 2(r+1) - 1 = 1`, i.e.
+> `q = 2r + 4`. `z` is odd by exactness and prime to 3 because
+> `3X - 1 == -1 (mod 3)`. ∎
+>
+> Both exits are real: `v_2(u) = 2` (`x == 5 (mod 8)`) is depth one but not
+> admitted; odd `q` never lands on `v_2(u) = 1`. On all odd `X < 2^20`:
+> 10,923 genuine corner returns, zero with `q != 2r+4`, and 21,846
+> depth-two anchors with odd `q` that leave the class.
+
+**MAC and MAC-r.** At consecutive depth-two return anchors `X_i` (with
+`r_i >= 0` intervening depth-one anchors), the lemma gives unique positive
+odd 3-adic units `z_i` with `3X_i - 1 = 2^{2r_i+4} z_i` and
+`X_{i+1} = 1 + 2*3^{r_i+1} z_i`; substitution yields the exact macro
+recurrence and, with `a_i = r_i + 2`, its one-index form
+
+```text
+2^{2r_{i+1}+3} z_{i+1} = 3^{r_i+2} z_i + 1                        (MAC)
+2^{2a_{i+1}-1} z_{i+1} = 3^{a_i} z_i + 1,    a_i >= 2.            (MAC-r)
+```
+
+This is pointwise integer algebra on the value orbit; conversely the
+positive odd-unit and divisibility conditions reconstruct the admitted
+return chain. *Novelty honesty:* the coordinate is gap_a's — its (V3) is
+the normal form and MAC is (V3) + DROP + LET composed and solved; the
+increment is the closed recurrence and its sign site. With
+`lambda = log2 3`, `alpha = 2 lambda - 3`, `beta = 2 - lambda`, the
+critical mean is
+
+```text
+A* := 1/beta = 2.4094208396...,                                  (Astar)
+mean(a) < A*  <=>  depth-2 block density > p*                    (density)
+```
+
+(one MAC step spans `a_i - 1` blocks, so the density is `1/(abar - 1)`,
+and `1 + 1/p* = 1/(2 - lambda)` exactly — the mean-exponent threshold and
+M2's density floor are the same condition in two coordinates), and any
+finite prefix with `abar < A*` has `a_i = 2` at frequency
+`q > 3 - A* = 0.5905791603...` (integer symbols >= 2). For `h` consecutive
+`2 -> 2` edges MAC-r is `8z' = 9z + 1`, whence
+
+```text
+8^h (z_{j+h} + 1) = 9^h (z_j + 1),    8^h | z_j + 1.              (REP)
+```
+
+An infinite all-`a=2` string has 2-adic limit `z = -1`, anchor limit
+`X = -5`: the existing repunit/constant-depth brick made visible in MAC-r,
+not a new kill. The sign site is literal: the `3x-1` twin has `-1` on the
+right and `(a,z) = (2,1)` is its realized fixed point (`8 = 9 - 1`); the
+plus equation would require `8 = 10`. A sign-neutral reading is false.
+
+**The excess law.** With `k_j` the depth-two count, `D_j = j + k_j`,
+`N_j = 2j + k_j`, `E_j = k_j - p* j`:
+
+```text
+rho_j = lambda D_j - N_j = (lambda - 1) E_j,                      (EX)
+ell_j := 2^{-rho_j} < 1  <=>  2^{N_j} < 3^{D_j}  <=>  k_j/j > p*  (EX-one)
+sum_j ell_j < infinity   ==>   E_j -> +infinity.                  (EX-sum)
+```
+
+(EX) is a polynomial identity in `lambda`; (EX-sum): convergence gives
+`ell_j -> 0`, and `lambda - 1 > 0` gives `E_j -> infinity`. **This does not
+resurrect the banned M2-versus-N3 squeeze:** M2's `p*` inequality, NT on
+the corner, and N3's tape density are ONE inequality — (EX-one), which is
+the criticality weld of (T8) restated per index. The new input is the
+convergent LEDGER, which upgrades positive excess to unbounded excess. No
+second independent density inequality is claimed. *Machine honesty:* the
+driver's symbolic `(j,k)` sweep checks the (EX) bookkeeping identity (its
+once-stated "proof object" assertion was a tautology and is not cited);
+the content-bearing legs are the two teeth (`excess_reverse`,
+`excess_wrong_clock`) and the literal-word check (1,520 word-indices from
+real orbits, 197 supercritical, 0 failures).
+
+**The burst corollary — the named subclass kill.** Call a tail of the
+residual enemy (positive-integer, corner-confined, divergent, all-odd and
+shift-silent — D1's integer branch — satisfying MAC-r with
+`Delta_j := alpha j - beta sum_{i<j}(a_i - 2) -> infinity` and mean
+`<= A*`) **burst-over-surplus** if runs `a_j = ... = a_{j+h} = 2` exist
+with `3h - Delta_j` unbounded above.
+
+> **MAC burst theorem (candidate proof awaiting adversarial audit; the
+> `P = (2,1)` case of (T10-PRICE), filed at corollary grade).** No
+> positive-integer target enemy has a burst-over-surplus tail: on one fixed
+> orbit, every such run satisfies
+>
+> ```text
+> 3h - Delta_j <= log2 Y_0 + E* - 2,                              (BURST)
+> ```
+>
+> with `Y_i = (3X_i - 1)/2 = 2^{2a_i-1} z_i`, `E* = sum_i eta_i < infinity`
+> the summable correction of `Y_{i+1} = Lambda(a_i) Y_i + 1`
+> (`Lambda(a) = 3^a/2^{2a-1}`), finite by
+> [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1, read
+> live) since `eta_i <= C/X_i` on a divergent orbit.
+>
+> *Proof.* Telescoping gives
+> `log2 Y_j = log2 Y_0 + Delta_j + sum_{i<=j} eta_i` (Yprod). (REP) gives
+> `8^h | z_j + 1`, and `z_j > 0` gives `z_j + 1 >= 8^h`; at the run start
+> `a_j = 2`, so `Y_j + 8 = 8(z_j + 1) >= 8^{h+1}` while `Y_j >= 8` gives
+> `Y_j + 8 <= 2Y_j`. Taking `log2` and applying (Yprod) yields (BURST). ∎
+
+*Novelty, stated so the corpus stays honest:* the mechanism is BANKED on
+gap_a's page — (REP) is Theorem B(B2)'s valuation drain at the letter-2
+fixed point `z = -1` read at finite `h`, and (Yprod) with `E*` is Theorem
+D′'s (V2) verbatim; the page even carries the qualitative content as prose
+(the `-5` cylinders' "seed varies with K" stress witness). BURST turns
+that sentence into an inequality — a real increment at corollary grade,
+never a new mechanism. It does not collide with Theorem W′ (two horizons:
+a future run pins its start value, the past ledger bounds it; W′ walls the
+single-horizon `A_K` pin only), and it is not a consecutive-run cap (the
+allowance grows with `Delta_j`, so the repunit brick is untouched).
+
+*The killed class is genuinely aperiodic.* The power-of-two-spacer profile
+(`a_i = 3` at powers of two, `a_i = 2` elsewhere) is aperiodic with both
+symbols infinitely often, mean tending to 2, `Delta_j -> infinity`, and
+`3h - Delta_j -> infinity` (at `j = 2^m + 1`, `h = 2^m - 2` while
+`Delta_j < j/5` since `3^5 < 2^8`): it lies in the killed class and is
+neither eventually periodic nor eventually constant, and every finite
+prefix retains a positive cylinder representative — this is an infinite
+fixed-orbit coherence bound, not a fixed-onset or bounded-horizon
+surrogate. **What survives, named:** balanced adaptive `{2,3}` profiles
+with bounded 2-runs keep `3h - Delta_j` bounded — equivalently, in (T10)'s
+coordinate, tails all of whose repeated factors have tape length `O(1)`.
+That is the exact live frontier; the theorem is partial credit and does
+not close GAP B.
+
+*Sign/twin/ghost/creature/wall for this section.* The `+1` in MAC-r/Y
+creates both the positive correction `eta_i` and (REP)'s `z_j + 1`, whose
+positivity is the lower bound; the twin (`8z' = 9z - 1`) bases the
+congruence on `z - 1`, which vanishes at its realized fixed point
+`(2,1)` — the bound disappears exactly there (tooth
+`burst_twin_transport`). L34 has no integral `+1` return recurrence
+(`2*6 != 3*4 + 1`) — no `z_i`, `Y_i`, or reciprocal sum exists for it. The
+`3n + 5,077,565` creature has a different deposited constant and fails
+MAC-r. L260/L261: everything is pointwise on one arbitrary adaptive value
+tail — no periodic core, no profile count; the surviving balanced profiles
+are named above rather than averaged away.
+
+**Evidence.** `evidence/util/increment_driver.py` (printed
+`INCREMENT PASS`, **12,163 exact checks**: MAC/MAC-r from literal anchors,
+(Astar)/(density)/frequency, (EX)/(EX-one)/(EX-sum), (REP)) and
+`evidence/util/burst_driver.py` (printed `BURST PASS`, **2,998 exact
+checks**: (Y), the exact correction product, REP/BURST carriers, the twin
+fixed point, the spacer profile), both with `attack_core.py`, both run
+with `--output` to scratch; mutations via `evidence/util/run_mutations.py`
+(14/14). Independent paths: `evidence/util/resolve_probe.py` (the
+(C)-forcing lemma's exit arm on literals — 171 odd-`q` anchors, every one
+exits before completing a return; REP/BURST cores to `h = 24` on the
+`2^{3K+7} - 5` stress family) and `evidence/util/pin_mac_probe.py`
+(valuation-only MAC extraction, REP/BURST cores to `h = 30`).
+
+## (T13) The value-coordinate corroboration record (two lanes, one residue)
+
+**Ladder rung: candidate proof awaiting adversarial audit; integer value
+coordinate ONLY; Tier 0.** At a positive odd anchor `x`, checked directly:
+**ADM** (admission is `x == 1 (mod 8)` or `x == 11 (mod 16)`); **LET**
+(depth one is `v_2(x-1) >= 3`, depth two is `v_2(x-1) = 1`); **DROP**
+(depth one sends `x-1 -> 3(x-1)/4`; depth two obeys
+`v_2(x'-1) = v_2(3x-1) - 3`, `v_3(x'-1) = 1`); **ODD** (even
+`v_2(x-1) >= 4` exits after exactly `(v_2(x-1)-2)/2` steps); **RUN/V3**
+(an odd shift valuation gives the exact depth-one run length; after the
+initial anchor, the value mod 9 reads the letter). These are gap_a's filed
+value laws re-verified on an independent code path — corroboration, not
+new ground. **No `Z_2` transport was attempted, and none is claimed.**
+
+**The two-lane record, per the door program's terms.** GAP B's residual
+integer branch on the corner — the enemy left standing after (T11) and
+(T12) — is the SAME corner-confined divergent positive-integer object that
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]
+displays as its own remaining object, with the density refinement imposed
+by M2 (equivalently (EX-sum)'s unbounded excess). Two lanes, one residue:
+recorded here so the corroboration is on the page before either lane moves
+on.
+
+**Evidence.** The trimmed value-law legs run inside
+`evidence/util/bank_driver.py` (12,288 admitted anchors from 32,768 odd
+values; LET/DROP/ODD/RUN rows exact) and are cross-checked mod 9 (4,095
+V3 rows) in `evidence/util/resolve_probe.py`.
+
 ## Posed sub-problem
 
 Prove, pointwise on the adaptive aperiodic all-odd class, an infinite
@@ -684,6 +1360,21 @@ which GAP B is the gap-window disjunct and the pincer's `t_j != 0` i.o. lead
 the odd-run-window disjunct. N5's obstruction stands verbatim — digit
 geometry alone cannot exclude the self-aligned class; a proof must consume
 NT or the margin account.
+
+**The residual enemy after (T10)–(T13), stated exactly.** A
+positive-integer, corner-confined, divergent orbit whose tail is all-odd
+and shift-silent (D1's integer branch: the word IS the realizer's own orbit
+word), whose MAC profile has mean `<= A*` with excess `E_j -> infinity`
+((EX-sum)), bounded burst score ((BURST)), and bounded repetition tape
+((T10): every repeated factor has tape length `O(1)` once `h N_P <= rho_j`).
+The word-side pinch is now one statement in three coordinates: (T8)'s
+odd-run-window disjunct = gap_a's reopening condition (1′) = the bounded
+deficit (the deficit lemma), with the constant measured `<= 24` through 600
+blocks at the origin and in [4, 15] across the 7 surviving random onsets.
+What is missing is any pointwise mechanism forcing `t_j != 0` on
+high-density all-odd continuations — the `+1`'s pressure shows in the
+census (the extinctions, the bounded deficits) but no identity yet converts
+it into a quantifier over all onsets and horizons.
 
 ## Evidence stood on
 
@@ -763,14 +1454,20 @@ theorem.
 
 ## What would sharpen this
 
-1. A growth law for the minimal realizer `n_min(j)` on words holding
-   `k_j/j >= p*` — the odd-run-window disjunct of (T8), exactly the axis
-   where (T9) measures the class paying (`t_j != 0` at ~60% of blocks, seed
-   bit-length slope ~1, and no integer-realized stretch of 16+ blocks
-   carrying a single depth-2 letter). The sign site is the same
-   `x^min + 1`; the wall pricing is inherited from (T6)'s pointwise form.
-   (The R3-to-(C-cage) transport is dead as posed — (T7); reopening only
-   with a normalization that survives depth-1 hops.)
+1. A pointwise mechanism forcing `t_j != 0` infinitely often on
+   high-density all-odd continuations from EVERY onset — the (1′)-sharp /
+   bounded-deficit statement the deficit lemma makes combinatorial and the
+   censuses measure at bounded constant. (The growth-law axis this item
+   once named has landed as far as its instruments reach: (T11)'s shift
+   rate closes the `t_j != 0` i.o. branch at exponential rate, (T12)'s
+   burst corollary kills the burst-over-surplus profiles, and (T10) prices
+   every repeated factor — what survives is the balanced adaptive bulk
+   with bounded repetition tape, where all three bounds are vacuous. The
+   R3-to-(C-cage) transport stays dead as posed — (T7).) The sign site is
+   the same `x^min + 1`; wall pricing inherited from (T6)'s pointwise
+   form; N5 still bounds ambition — the mechanism must consume NT or the
+   margin account, and (BUD) shows the budget coordinate alone is
+   information-free exactly on the enemy branch.
 2. Otherwise prove `X_n = o(n)` on the residual class and then price literal
    positive fuel gain below `c*`.
 3. Re-run the exchange driver on any candidate inequality before theorem

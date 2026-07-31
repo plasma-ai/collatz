@@ -118,3 +118,83 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 126.1
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Fri Jul 31 22:50:14 UTC 2026
+- **Iteration label:** 126.1
+- **Central claim audited:** the (T10)/BURST composite the iteration's filings
+  and new frontier lean on — (T10)'s repetition price (plus lane in
+  `U = 2(x+1)`: per-block affine law `U' = 3^d U/2^{d+g} + (2 − 2^{1−g})`;
+  every block pattern P has odd-denominator fixed point `U*_P = M_P/Q_P`,
+  `Q_P = 2^{N_P} − 3^{D_P}`; h consecutive applications of P force either a
+  literal cycle or the pin `v₂(U_j Q_P − M_P) ≥ h·N_P`, hence
+  `|U_j Q_P − M_P| ≥ 2^{hN_P}`), the MAC-r chain feeding it
+  (`Y_i = (3X_i−1)/2 = 2^{2a_i−1}z_i`; `Y_{i+1} = 3^{a_i}z_i + 1`; REP's
+  `8^h(z_{j+h}+1) = 9^h(z_j+1)` with `8^h | z_j+1`), the BURST integer core
+  (`2^{3(h+1)} ≤ Y_j + 8 ≤ 2Y_j` at a=2 run starts), the twin escape branch
+  (twin `M_P^- = −M_P`; at P=(2,1) the twin fixed point `U*^- = 8` IS the
+  realized twin cycle's anchor `U^-(5) = 8`), and RESOLVE's +2 pin
+  sharpening (`v₂ ≥ hN_P + 2` always).
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: a fresh code
+  path written in this seat (`tmp/review/rv_audit.py`, mechanisms disjoint
+  from all three records: block decomposition by literal parity runs,
+  MAC-chain extraction by VALUATIONS alone with the r-count cross-checked
+  against observed depth-1 anchor counts, pattern maps by exact Fraction
+  affine composition, repeats found by scanning real orbit block words)
+  printed `REVIEW AUDIT PASS: checks=4035154; pins=14540; min_pin_slack=2;
+  mac_steps=459; max_a2_run_h=30`, exit 0. Every one of 14,540 literal-orbit
+  pin instances satisfies the +2-sharpened pin with minimum slack EXACTLY 2
+  (tightness now witnessed on literal orbits, not only RESOLVE's constructed
+  instances); 459 valuation-extracted MAC-r steps exact (`v₂(Y)` odd,
+  `v₃(Y_{i+1}−1) = a_i`, r-counts match); REP telescope/divisibility/size and
+  the BURST core exact on a=2 runs to h = 30 (deeper than any prior record's
+  stress: CONVERGE literal h=4, RESOLVE constructed h=24); the forcing
+  lemma's exit arm confirmed structurally (every odd-q depth-2 anchor is
+  terminal in its corner prefix — an assertion my first draft got wrong and
+  the repaired form verifies); twin escape branch and plus-lane negative
+  fixed point exact; my `drop_plus_one` mutation fires (v₂ = 2 ≪ 118 at
+  x=3). One calibration note: my first run's failure was MY bug (asserting
+  odd v₂ at exit anchors), not the chain's — the repair turned the exit arm
+  into an extra confirmed check. The hand re-derivation of the pin transport
+  (`U^{(k)}Q − M = 3^{kD}(U_jQ − M)/2^{kN}`, integrality at every realized
+  anchor forcing `2^{kN} | U_jQ − M`) reproduced from the stated rule alone.
+  Spot-check of RESOLUTION.md: `resolve_probe.py` re-run as recorded printed
+  `RESOLVE PROBE PASS: checks=2362092; teeth=4/4`, exit 0, matching the
+  record byte-for-byte on the final dict. All three records carry 126.1
+  stamps with pinned models (CONVERGE claude-opus-5, RESOLVE
+  claude-fable-5). The verdict chain — nine attack claims HELD (BURST's
+  novelty honestly downgraded to corollary of gap_a's banked B2+D′
+  mechanism), CONVERGE's three own products pressed by RESOLVE at their four
+  named press-points, all done-conditions called MET — is exactly what the
+  artifacts support; the bar verdict "GAP B open, clause 1 unmet, subclass
+  kill + ground gained" is honest.
+
+### Addendum (COMMIT seat, same run)
+
+The fingerprint token was never computed at REVIEW: the seat ran the full
+node battery to completion-or-bust before fingerprinting (per this ledger's
+standing addendum rule) and the step boundary killed both the battery and
+its watcher first — the same failure shape recorded once before on this
+ledger. Recorded at COMMIT: (a) the tracked surface at commit time is
+byte-identical to what REVIEW filed and audited — `git status` shows the
+identical seven modified files and eleven untracked paths, and nothing ran
+in between (the orphaned battery legs write only to scratch/temp; no
+tracked file moved); (b) the battery's partial run covered the cheap gates
+(tools ledger, three wiki roots' update+lint, ledger --check, reflint,
+display-gate) plus a long prefix of the touched evidence legs — 1,305 log
+lines, 163 leg/check pass markers, ZERO unexpected failures (every FAIL
+line sits inside an expected-fail mutation-control leg marked ok); REVIEW
+had separately run the route's own gate (`evidence/main.py` with the new
+(T10) leg, exit 0) and all sixteen util probes green from their filed
+homes; (c) the audited-state token computed at COMMIT over this unchanged
+surface, with the exact recorded command run from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+`e4e757be6fd8b8c3d35b0cddaf5c85f912575eaa`. No REVIEW-time token exists,
+so the finish gate reads this review as stale BY RULE — no effect this
+run: the completion requirements are unmet (GAP B open, not walled, no
+stop order) and the node does not finish. For the next REVIEW: size the
+battery-before-fingerprint sequence inside the step budget (start the
+battery EARLY in the seat, or fingerprint after the route-local gates and
+let COMMIT run the full battery), so the token lands in-session.
