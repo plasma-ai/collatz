@@ -1,0 +1,55 @@
+== A: counterfamily census, all m = 7 (mod 24), m < 10^6 ==
+checked 41667 values of m; all pass (gap 2, depth = v2(m+1)-2, gcd 1, novelty 3, m'<m, 3|m').
+landing-depth census (D : count): {1: 20834, 2: 10416, 3: 5209, 4: 2604, 5: 1302, 6: 651, 7: 326, 8: 162, 9: 82, 10: 40, 11: 21, 12: 10, 13: 5, 14: 2, 15: 2, 17: 1}
+
+== B: AP-exactness per landing depth D ==
+every depth class D equals the single predicted AP m = 24*t_D + 7 (mod 3*2^{D+3}); geometric counts as displayed.
+
+== C: deep instances (exact big integers) ==
+  D= 10: m has 15 bits, landing depth 10, novelty 3, reset entry 3D-4 = 26
+  D= 20: m has 25 bits, landing depth 20, novelty 3, reset entry 3D-4 = 56
+  D= 40: m has 45 bits, landing depth 40, novelty 3, reset entry 3D-4 = 116
+  D=100: m has 105 bits, landing depth 100, novelty 3, reset entry 3D-4 = 296
+  D=500: m has 505 bits, landing depth 500, novelty 3, reset entry 3D-4 = 1496
+
+== D: steward tuple at D = 2 ==
+  (t, m, m') = (3, 79, 15), gap 2, landing depth 2  [matches steward]
+
+== E: generalized forcing menu ==
+  (d=1, g=2, D=7, c=1 mod 3): AP mod 3072 inhabited, 3 members verified, novelty 3
+  (d=1, g=2, D=7, c=0 mod 3): AP mod 3072 inhabited, 3 members verified, novelty 1
+  (d=1, g=3, D=5, c=1 mod 7): AP mod 3584 inhabited, 3 members verified, novelty 7
+  (d=1, g=3, D=5, c=0 mod 7): AP mod 3584 inhabited, 3 members verified, novelty 1
+  (d=2, g=4, D=6, c=1 mod 15): AP mod 30720 inhabited, 3 members verified, novelty 15
+  (d=2, g=4, D=6, c=3 mod 15): AP mod 30720 inhabited, 3 members verified, novelty 5
+  (d=2, g=4, D=6, c=5 mod 15): AP mod 30720 inhabited, 3 members verified, novelty 3
+  (d=2, g=4, D=6, c=0 mod 15): AP mod 30720 inhabited, 3 members verified, novelty 1
+  (d=5, g=6, D=4, c=1 mod 63): AP mod 129024 inhabited, 3 members verified, novelty 63
+  (d=5, g=6, D=4, c=21 mod 63): AP mod 129024 inhabited, 3 members verified, novelty 3
+  (d=3, g=2, D=9, c=2 mod 3): AP mod 12288 inhabited, 3 members verified, novelty 3
+  note (d=1,2,3,5 arbitrary; no d+g=0 mod 3 constraint): the menu is
+  free of L597's flatness choice; every joint class is one inhabited AP.
+
+== F: mod-3 landing law, gcd identity, self-quenching, word functional ==
+  10000 seeds, 162980 hops: gcd identity, mod-3 landing law, interior determinism all exact; 36945 hops pay 3-part novelty; consecutive-pay violations: 0
+
+== G: transport-failure exhibits ==
+  (i) m = 7 (mod 8), m < 10^6: 83333 first-hop 3-payments, consecutive second-hop 3-payments: 0 (empty, as forced)
+  (ii) longest alternating-parity gap prefix among seeds < 2*10^5: seed 77679, length 14, gaps [1, 2, 1, 2, 3, 2, 1, 2, 1, 4, 1, 2, 1, 2]
+       interior 3-payments 7 == odd->even transitions 7
+
+== H: creature discipline (q = 2^27 - 3^17) ==
+  q = 5077565 = {5: 1, 71: 1, 14303: 1}   (q = 2 mod 3: True)
+  cycle closes: 27 shortcut steps from x* = 2^17*1023 - q = 129009091, 17 odd + 10 even — the word (1023, 17, 10)
+  q-THEOREM-U self-hop exact: 1023*2^27 = 3^17*1023 + q*(2^10 - 1)
+  q-covariant even-gap handoff holds: 3 | m' = 1023
+  gcd(m, m') = 1023 = 2^10 - 1: the creature's unique hop is EXACTLY
+  SATURATED — naive novelty (2^g - 1)/gcd = 1; the
+  saturated coset m = 0 (mod 2^g - 1) is inhabited by a genuine cycle
+  of 3x + q — no congruence display may force novelty > 1 across it.
+
+RESULT GREEN — all exact checks pass, zero failures
+supplementary: consecutive 7-part payments (p = 7, ord_7(2) = 3):
+  FOUND at seed 87, hops 0,1: (3, 11, 3, 1, 19) then (1, 19, 3, 3, 1)
+  => no self-quench at p = 7: consecutive p-payments are realized;
+     the p = 3 quench is special to the map's own multiplier.

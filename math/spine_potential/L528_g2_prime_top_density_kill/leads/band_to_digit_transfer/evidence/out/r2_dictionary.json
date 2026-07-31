@@ -1,0 +1,38 @@
+{
+  "A": {
+    "pairs": 15976,
+    "states": 559160,
+    "run_windows": 3450816
+  },
+  "B": {
+    "sign_fired": 15976,
+    "early_reduction_witnesses": 27659
+  },
+  "C": {
+    "member_c": {
+      "hops": 80,
+      "identity6": 80,
+      "lift_state": 80
+    },
+    "all_P": {
+      "hops": 80,
+      "identity6": 80,
+      "lift_state": 80
+    },
+    "PQ_alternating": {
+      "hops": 80,
+      "identity6": 80,
+      "lift_state": 80
+    },
+    "QP_alternating": {
+      "hops": 80,
+      "identity6": 80,
+      "lift_state": 80
+    }
+  },
+  "lift_census": {
+    "low": 320,
+    "high": 0
+  },
+  "fails": []
+}

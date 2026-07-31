@@ -58,9 +58,9 @@ statement: |
   reduction. [map: T]
 status: proved
 tier: 0
-depends_on: [L527, L577, L379, L600]
+depends_on: [L527, L577, L379]
 created: 2026-07-30T05:50:00Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-07-30T15:57:27Z
 ---
 
 # g1_tower/L601_tape_infinitude_form
@@ -137,16 +137,21 @@ many nonzero binary digits.
    positional. **Therefore H1 is positional.**
 2. **The bank direction.** THEOREM U
    ([[g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1,
-   fenced to the hop identity) gives exactly
-   `m' ≤ m ⟺ (2^{d'+g} − 3^d)m ≥ 2^g − 1`, so for `m ≥ 2^g − 1` the
-   direction is `sign(2^{d'+g} − 3^d)` (and the rising direction
-   `2^{d'+g} < 3^d ⟹ m' > m` is unconditional in `m`) — positional,
-   since `d`, `g`, `d'` are run lengths of the word. (Measured:
-   agreement at all 1,781,129 anchor hops over seeds `1 ≤ n < 100000`,
-   0 exceptions — [[g1_tower/L600_post_tape_universality/_index|L600]]'s
-   LEMMA A carries the lemma and its evidence.) **Therefore the door's
-   regime, the regime/exit classification, the exit type and the
-   stretch length are positional.**
+   fenced to the hop identity) rearranges exactly — inline, on this
+   card, from the hop identity alone:
+   `m' 2^{d'+g} = 3^d m + 2^g − 1 ≤ 2^{d'+g} m` is
+   `m' ≤ m ⟺ (2^{d'+g} − 3^d)m ≥ 2^g − 1`. So for `m ≥ 2^g − 1` the
+   direction is `sign(2^{d'+g} − 3^d)` (if `2^{d'+g} > 3^d` the
+   integer `2^{d'+g} − 3^d ≥ 1` makes the left side `≥ m`; if
+   `2^{d'+g} < 3^d` the left side is negative, so `m' > m`
+   unconditionally in `m`; equality of the powers is impossible for
+   `d ≥ 1`) — positional, since `d`, `g`, `d'` are run lengths of the
+   word. (L600's LEMMA A carries the same criterion with a measured
+   census — agreement at all 1,781,129 anchor hops over seeds
+   `1 ≤ n < 100000`, 0 exceptions; a bare-id corroborating read,
+   never consumed: the derivation above stands on THEOREM U alone.)
+   **Therefore the door's regime, the regime/exit classification, the
+   exit type and the stretch length are positional.**
 3. **Divergence.** `x_N = P_N(n + S_N)` exactly, and `P_N`, `S_N` are
    positional, so `x_N → ∞ ⟺ P_N(1+S_N) → ∞ =: DIV*(w)` — the two sides
    differ by the fixed factor `n`. **Therefore divergence is
@@ -237,23 +242,30 @@ to their cylinder residues `R_N` and reading the expansions:
 | record-margin forward (H1-holding) | 278 | 230 | +86 | 277 | 156 | 0.561 |
 | " | 1977 | 1785 | +852 | 1976 | 1011 | 0.511 |
 
-Both templates are DIV\* — the `3^{O_N}` over `2^N` margin already grows
-without bound, and the evidence's DIV\* computation itself diverges on
-both — and the cylinder residue's bitlength tracks `N` while its 1-bit
-count tracks `N/2`. So the hypothetical divergent-H1 orbit's 2-adic seed
-pays access at density ≈ 1/2, in full, forever; only integrality is
-missing. Each lift was verified to realize its word by iterating `T`
-from it.
+At every tabulated prefix the `3^{O_N}` over `2^N` margin grows, the
+evidence's DIV\* magnitudes rise throughout the table, and the cylinder
+residue's bitlength tracks `N` while its 1-bit count tracks `N/2` — the
+residue pays access at density ≈ 1/2 throughout the table. Scope, loud:
+the table is finite evidence — it exhibits the shape and proves nothing
+about the infinite expansion; that such a seed's expansion NEVER
+terminates on the DIV\* ∧ H1 class is exactly TIF\*, the open target,
+not a finding of this card. Each lift was verified to realize its word
+by iterating `T` from it.
 
 ## A remark on the naive form of the divergence condition
 
-The condition `3^{O_N}/2^N → ∞` alone is *sufficient* for divergence but
-not necessary: an orbit with `P_N` bounded has `S_N ≥ O_N/(3 sup P)`
-growing linearly, so `x_N = P_N(n+S_N)` can still tend to infinity (at
-most linearly, which forces `O_N/N → 1/log_2 3`). The exact positional
-condition is DIV\*, and using it is what removes any class restriction.
-Any instrument stated against the naive form silently excludes the
-linear-growth corner.
+The condition `3^{O_N}/2^N → ∞` alone is *sufficient* for divergence
+but not necessary as a word condition: an abstract word with `P_N`
+bounded has `S_N ≥ O_N/(3 sup P)` growing linearly, so `P_N(1+S_N)` can
+still tend to infinity (at most linearly, which forces
+`O_N/N → 1/log_2 3`). Exact witness: `O_N = min{o : 3^o ≥ 2^N}`,
+`ω_{N−1} = O_N − O_{N−1}` has `1 ≤ P_N < 3` while every odd
+contribution to `S_N` is `1/(2P_{k+1}) > 1/6` and `O_N ≥ N/2`, so
+`P_N(1+S_N) ≥ 1 + N/12 → ∞`. This is a word, not an exhibited integer
+orbit — no divergent positive integer orbit is asserted, here or
+anywhere on this card. The exact positional condition is DIV\*, and
+using it is what removes any class restriction. Any instrument stated
+against the naive form silently excludes the linear-growth corner.
 
 ## How to verify
 
@@ -269,7 +281,15 @@ DIV\* separating the divergent-shaped templates (log_2 magnitude
 (`h1_implies_div_check.py`: the depth-size bound
 `2^d | x+1 ⟹ x ≥ 2^d − 1`, pd recurrence exhibited on real orbits, and
 the contrapositive shape — bounded orbits' pd depths ending at the
-cycle's, never tending to infinity).
+cycle's, never tending to infinity). The template check's bit tallies
+are finite evidence and its output says so — no infinite behavior is
+claimed by any evidence run. `evidence/verify/` preserves the
+adversarial pass's two independent legs runnable, with exact bounded
+rerun commands on its README: a closed-formula cylinder/boundary
+reproduction whose linear-corner leg checks the naive-form witness
+exactly, and the H1-weakening fence witness (unbounded pd depths with
+recurrent depth 2: DIV\* holds, H1 fails — "unbounded" cannot replace
+H1 in the iff).
 
 ## Consumed rows
 
@@ -277,8 +297,10 @@ cycle's, never tending to infinity).
 the hop identity only) for the bank direction; L527's own `D3`/pd
 definitions ([[spine_potential/L527_g1_tower_kill/_index|L527]]);
 [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
-setting; [[g1_tower/L600_post_tape_universality/_index|L600]]'s LEMMA A
-(the bank direction's positional criterion and its measured evidence).
+setting. The bank-direction criterion is derived inline on this card
+from THEOREM U (the positionality inventory, item 2); L600's LEMMA A,
+which carries the same criterion with its measured census, is read as
+bare-id corroboration only — never consumed, and no edge is declared.
 The cylinder identity and the parity-vector bijection are classical
 (Terras/Everett; Lagarias's 2-adic conjugacy) and are cited at
 statement level, untranscribed. The 2-adic seed map is not merely
@@ -308,10 +330,27 @@ non-positional input.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; one non-author within-chain pass, not
-tier 1; the independent fresh-context adversarial pass is commissioned
-(the standing verify docket). Reported as a genuine iff, never as a
-reduction.
+Proved, tier 0 — author-recorded. An independent fresh-context
+adversarial pass adjudicated the pre-repair card refuted-as-stated on
+two defects, both repaired here: (1) the positionality inventory
+consumed L600's LEMMA A while L600's own pinned statement fell in the
+same batch — the bank criterion is now derived inline from THEOREM U
+(the steward's offered repair shape; inline chosen over repointing, so
+this row stands free of L600's standing) and the L600 census is read
+as bare-id corroboration only, the declared edge dropped; (2) the
+template note and `tape_infinitude.py` asserted infinite
+nontermination and one-bit density "in full, forever" from five
+tabulated prefixes — both are rescoped to the finite table, and the
+evidence's rational-to-float displays are replaced by exact integer
+displays and asserted checks. The pass independently re-derived and
+confirmed the core ν/DIV\*/H1 proposition, its converse, the
+no-class-restriction TIF\* formulation, the boundary cases, the exact
+sandwich, the naive-form fence (with the exact linear-corner witness
+now on the card), and the integer-slice H1 note — those stand at full
+strength, unweakened. The repaired card is author-recorded — not tier
+1; its re-verification is owed. The pass's harness legs are preserved
+runnable under `evidence/verify/`. Reported as a genuine iff, never as
+a reduction.
 
 ## Known consumers
 
@@ -331,12 +370,19 @@ reduction.
 
 - [x] Statement, proof on the card, and runnable evidence minted from
   the door-facing lead (which now points here).
-- [ ] Independent fresh-context adversarial verification
-  (commissioned).
+- [x] Independent fresh-context adversarial pass — pre-repair card
+  adjudicated refuted-as-stated (the L600 batch edge; the
+  finite-template overclaim); repaired by inlining the bank criterion
+  from THEOREM U and dropping the L600 edge, and by rescoping the
+  template note and the evidence scripts to the finite table (exact
+  displays, asserted checks); the pass's harness legs adopted under
+  `evidence/verify/`. The core proposition and the H1 note survived
+  at full strength.
+- [ ] Fresh-context re-verification of the repaired card.
 - [ ] Convert the Φ-dictionary inline-code citation to a labeled
   wikilink when the dictionary page lands in-tree.
 
 **Next:**
 
-1. The commissioned fresh-context verification pass.
+1. Re-verification of the repaired card (the next pooled docket).
 2. The dictionary-link conversion at its landing.

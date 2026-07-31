@@ -41,6 +41,19 @@ post-FLOOR hypothesis set by explicit witness).
 **computational evidence**; the lane disposition is a **failed approach and
 the obstruction it revealed**. No verification tier is asserted.
 
+**Verification record.** This fence survived an independent fresh-context
+refutation cycle run by the root's verify steward node
+`main.collatz.verify_carry_shelf` (root commit 026d9233): the refutation
+failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
+at `evidence/verify/` — it attacks the Families P/Z inventory statements with
+independent exact-integer constructions, enumerating every two-macro parameter
+pair in bounded boxes, ranking anchors globally by the positional score
+`S = 3d − 2p`, certifying terminal-anchor dominance before using any finite
+maximum, proving the sparse/run/mass mutations by parameterized witnesses, and
+choosing alternating slope witnesses by bounded linear minimization with exact
+power comparisons. That is an independent survival record and strengthens this
+page's standing; the page remains a lead and asserts no verification tier.
+
 ## Result
 
 H2 supplies, by [[g1_tower/L577_anchor_clearance_reduction/_index|L577]](E),

@@ -1,0 +1,426 @@
+{
+  "result": "PASS",
+  "arithmetic": "exact integers only",
+  "canonical_exhaustion": {
+    "unit_pairs": 13230,
+    "positions": 909774,
+    "right_maximal_zero_runs_checked": 454887,
+    "sign_mutation_fires": 909774
+  },
+  "lifted_recurrence": {
+    "lifted_numerators": 5550,
+    "discarded_lift_mutation_fires": 3700,
+    "witnesses": [
+      {
+        "P": 3,
+        "C": 4,
+        "true_first_digit": 0,
+        "reduced_first_digit": 1
+      },
+      {
+        "P": 3,
+        "C": 5,
+        "true_first_digit": 1,
+        "reduced_first_digit": 0
+      },
+      {
+        "P": 3,
+        "C": 10,
+        "true_first_digit": 0,
+        "reduced_first_digit": 1
+      },
+      {
+        "P": 3,
+        "C": 11,
+        "true_first_digit": 1,
+        "reduced_first_digit": 0
+      },
+      {
+        "P": 5,
+        "C": 6,
+        "true_first_digit": 0,
+        "reduced_first_digit": 1
+      }
+    ]
+  },
+  "named_corner_words": {
+    "greedy_band": [
+      {
+        "N": 1,
+        "H": 3,
+        "D": 2,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 4,
+        "P_bits": 4
+      },
+      {
+        "N": 2,
+        "H": 6,
+        "D": 4,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 7,
+        "P_bits": 7
+      },
+      {
+        "N": 3,
+        "H": 9,
+        "D": 6,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 10,
+        "P_bits": 10
+      },
+      {
+        "N": 4,
+        "H": 12,
+        "D": 8,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 13,
+        "P_bits": 13
+      },
+      {
+        "N": 10,
+        "H": 30,
+        "D": 20,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 32,
+        "P_bits": 32
+      },
+      {
+        "N": 25,
+        "H": 75,
+        "D": 50,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 80,
+        "P_bits": 80
+      },
+      {
+        "N": 50,
+        "H": 150,
+        "D": 100,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 159,
+        "P_bits": 159
+      },
+      {
+        "N": 75,
+        "H": 224,
+        "D": 149,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 236,
+        "P_bits": 237
+      },
+      {
+        "N": 120,
+        "H": 348,
+        "D": 229,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 362,
+        "P_bits": 363
+      },
+      {
+        "N": 180,
+        "H": 513,
+        "D": 333,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 525,
+        "P_bits": 528
+      },
+      {
+        "N": 220,
+        "H": 622,
+        "D": 403,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 639,
+        "P_bits": 639
+      }
+    ],
+    "member_c": [
+      {
+        "N": 1,
+        "H": 3,
+        "D": 1,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 2,
+        "P_bits": 2
+      },
+      {
+        "N": 2,
+        "H": 6,
+        "D": 3,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 5,
+        "P_bits": 5
+      },
+      {
+        "N": 3,
+        "H": 9,
+        "D": 5,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 8,
+        "P_bits": 8
+      },
+      {
+        "N": 4,
+        "H": 11,
+        "D": 7,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 12,
+        "P_bits": 12
+      },
+      {
+        "N": 10,
+        "H": 28,
+        "D": 17,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 27,
+        "P_bits": 27
+      },
+      {
+        "N": 25,
+        "H": 70,
+        "D": 44,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 69,
+        "P_bits": 70
+      },
+      {
+        "N": 50,
+        "H": 139,
+        "D": 89,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 141,
+        "P_bits": 142
+      },
+      {
+        "N": 75,
+        "H": 209,
+        "D": 133,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 210,
+        "P_bits": 211
+      },
+      {
+        "N": 120,
+        "H": 334,
+        "D": 213,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 338,
+        "P_bits": 338
+      },
+      {
+        "N": 180,
+        "H": 500,
+        "D": 320,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 506,
+        "P_bits": 508
+      },
+      {
+        "N": 220,
+        "H": 611,
+        "D": 391,
+        "C_over_P_gt_1": true,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 619,
+        "P_bits": 620
+      }
+    ],
+    "constant_plus_twin_control": [
+      {
+        "N": 1,
+        "H": 3,
+        "D": 2,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 4,
+        "P_bits": 4
+      },
+      {
+        "N": 2,
+        "H": 6,
+        "D": 4,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 7,
+        "P_bits": 7
+      },
+      {
+        "N": 3,
+        "H": 9,
+        "D": 6,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 10,
+        "P_bits": 10
+      },
+      {
+        "N": 4,
+        "H": 12,
+        "D": 8,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 13,
+        "P_bits": 13
+      },
+      {
+        "N": 10,
+        "H": 30,
+        "D": 20,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 32,
+        "P_bits": 32
+      },
+      {
+        "N": 25,
+        "H": 75,
+        "D": 50,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 80,
+        "P_bits": 80
+      },
+      {
+        "N": 50,
+        "H": 150,
+        "D": 100,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 159,
+        "P_bits": 159
+      },
+      {
+        "N": 75,
+        "H": 225,
+        "D": 150,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 238,
+        "P_bits": 238
+      },
+      {
+        "N": 120,
+        "H": 360,
+        "D": 240,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 381,
+        "P_bits": 381
+      },
+      {
+        "N": 180,
+        "H": 540,
+        "D": 360,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 571,
+        "P_bits": 571
+      },
+      {
+        "N": 220,
+        "H": 660,
+        "D": 440,
+        "C_over_P_gt_1": false,
+        "lift": 0,
+        "low_lift": true,
+        "endpoint_bits": 698,
+        "P_bits": 698
+      }
+    ]
+  },
+  "mutations": {
+    "M1_wrong_sign": {
+      "status": "FIRED",
+      "count": 909774
+    },
+    "M2_discard_integer_lift": {
+      "status": "FIRED",
+      "count": 3700,
+      "witnesses": [
+        {
+          "P": 3,
+          "C": 4,
+          "true_first_digit": 0,
+          "reduced_first_digit": 1
+        },
+        {
+          "P": 3,
+          "C": 5,
+          "true_first_digit": 1,
+          "reduced_first_digit": 0
+        },
+        {
+          "P": 3,
+          "C": 10,
+          "true_first_digit": 0,
+          "reduced_first_digit": 1
+        },
+        {
+          "P": 3,
+          "C": 11,
+          "true_first_digit": 1,
+          "reduced_first_digit": 0
+        },
+        {
+          "P": 5,
+          "C": 6,
+          "true_first_digit": 0,
+          "reduced_first_digit": 1
+        }
+      ]
+    }
+  }
+}

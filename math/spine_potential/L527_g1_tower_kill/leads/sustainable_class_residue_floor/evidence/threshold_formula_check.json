@@ -1,0 +1,19 @@
+{
+  "domain": {
+    "F": "all integers 0..N-1",
+    "N": [
+      2,
+      13
+    ],
+    "V": [
+      1,
+      64
+    ],
+    "residues": "all odd modulo 2^N"
+  },
+  "failures": [],
+  "n_failures": 0,
+  "parameter_pairs_checked": 768,
+  "predicate_evaluations": 6264870,
+  "status": "PASS"
+}

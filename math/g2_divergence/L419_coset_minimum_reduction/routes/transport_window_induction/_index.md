@@ -21,7 +21,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-30T13:27:09Z
+updated: 2026-07-30T18:04:45Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
@@ -39,7 +39,12 @@ loss-law reconciliation, guarded census, anti-telescope,
 redundancy, rigidity, and exponent checks.
 drifted_transport.py carries the drifted-family identification,
 sign-split floors, and the four workshop kills; three_twist.py
-carries the conductor congruence and the 3-twist form. Route
+carries the conductor congruence and the 3-twist form;
+beta_reentry.py defines and exhausts the one-sided predecessor
+inventory, quoted cap-relative (36 cells at the declared cap
+32, sweep 8..40 checked; only the beta=0 emptiness is
+cap-robust). Exact phase orders are certified in the
+sibling ladder_step_closure phase_orders.py leg. Route
 evidence only: no claim, tier, adoption, ranking, or missing
 minimum bound.
 
@@ -48,6 +53,22 @@ minimum bound.
 **Status: open.** The door's first opener (the
 transport-recursion induction, general form) made concrete, with two
 independent derivations converging on the same mechanism.
+
+**Verification status (candidate; frozen pin `d6730a83`, verifier report
+commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**.
+The four transport clauses; minimal floor; redundancy; dossier
+reconciliation; anti-telescope; scalar brick; and guarded 0/7 obstruction all
+survived attack. The undefined 36-cell consequence and the claimed-but-absent
+phase-order check fell. The present evidence tree defines and exhausts the
+one-sided beta-reentry inventory (quoted cap-relative; only the beta = 0
+emptiness is cap-robust), while the sibling phase-order leg supplies
+complete conductor, primality, order-minimality, and phase certificates. This
+is author repair and asserts no verification tier.
+
+**Dependency fence.** L419 is refuted context, not a premise. L337 and L568
+name the coordinate/settings rows; the displayed algebra is re-derived here.
+L580 is not consumed. Under a reading that treats L580 as a load-bearing
+premise, the dependency check remains unsatisfied at its live tier.
 
 **Mechanism.** Write rung k's conductor step exactly: with
 (a, c) = (A_k - A_{k-1}, K_k - K_{k-1}) and e' := 2^a - 3^c, the signed
@@ -186,9 +207,12 @@ ladder omitting spine rung (5,3) — is closed by that census, which covers
 the (3,2)-(5,3) and (5,3)-(8,5) steps. The reported beta = 0 phases
 (3, 11, 1686, 1001113, 9365962583, 1507584097278761,
 1146192361748037144726) are minimal because all seven periods are the
-exact multiplicative orders of 2 (established by the order-minimality
-check — prime-by-prime cofactor tests from the factored orders — not by
-the probe driver, which only verifies 2^period ≡ 1).
+exact multiplicative orders of 2. The runnable certificate is the sibling
+`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/phase_orders.py`:
+it factors each conductor, proves every factor prime by complete trial
+division, combines local orders prime-by-prime, runs nontrivial cofactor tests,
+and verifies each phase up to the recorded sign. This route's probe driver
+checks only `2^period ≡ 1` and is not represented as the minimality check.
 
 **Minimal hypotheses of the range and bound clauses (author-recorded,
 candidate proof).** Clauses 2 and 4 do not use the conductor step
@@ -299,12 +323,34 @@ band-run kill): the same bound, two consumers, opposite verdicts.
   M_k. Four same-sign and two twin-paired exact failures across the bed.
   The counterexample kills the scalar-substitution interface, not the
   lemma: the lemma's own bound with B = 47 holds on all 14 sign rows.
-- **An anchored beta = 0 Zone-I lemma cannot telescope.** 0/7 nonseed
-  pairs admit any one-sided predecessor representation, exhausting both
-  signs, every predecessor beta, and every phase with
-  3^{beta'} 2^{r+T} < D_p. Beta-indexed re-entry exists (36 cells at 2 of
-  7 pairs) but at none of the five middle pairs — so **beta is a state
-  variable**, neither a universal repair nor a universal obstruction.
+- **An anchored beta = 0 Zone-I lemma cannot telescope.** At a nonseed pair,
+  fix the cap-selected window
+  `T = min(32, bitlength(D)-1, bitlength(D_p)-1)`. A one-sided predecessor
+  representation is a tuple `(sigma,beta,sigma',beta',q)`, with
+  `sigma,sigma' in {+1,-1}` and `beta,beta',q` nonnegative integers, satisfying
+  `3^beta 2^T < D`, `3^beta' 2^(q+T) < D_p`, and
+  `-sigma eps 3^(beta-K_p) (e')^(-1) =
+  sigma' 3^beta' D_pp^(-1) 2^q (mod D_p)` — e' the signed step error
+  2^a - 3^c of the current step and D_pp the rung-two-back conductor
+  |e_{k-2}|, both from the Mechanism block's step identity. The exhaustive
+  `evidence/beta_reentry.py` inventory has no cell with current `beta=0` at
+  any of the seven pairs. Across every guard-admissible current beta at the
+  declared cap 32, its pair counts are `(2,0,0,0,0,0,34)`: 36 cells at the
+  first and last pairs, none at the five middle pairs. The count is quoted
+  cap-relative, never bare (the same discipline as the K1 census below):
+  sweeping the cap over 8..40 moves the total from 74 to 26, and at caps 8
+  and 12 the middle pair (27,17)->(46,29) carries 8 and 4 cells — the leg
+  checks the sweep. What is cap-robust — zero current-`beta=0` cells at
+  every cap tested — is exactly what the conclusion consumes. Both
+  inhabited pairs are structural degeneracies, not re-entry phenomena:
+  (5,3)->(8,5) sits on the degenerate seed conductor D_pp = 1 (e' = -1),
+  and at (84,53)->(149,94) the step (65,41) IS the rung two back, so
+  e' = +D_pp identically and (with eps = +1) every in-guard solution has
+  sigma' = -sigma, q = 0, beta' = beta - 53: the 34 cells are 17
+  guard-admissible betas times two signs of one beta-independent identity
+  (the leg checks these shapes). The inventory therefore exhibits zero
+  substantive beta-re-entry. Thus **beta is a state variable**, neither a
+  universal repair nor a universal obstruction.
 
 **Workshop kills — four more exact obstruction records
 (author-recorded; witnesses re-verified in

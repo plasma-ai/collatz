@@ -6,11 +6,12 @@ desc: |
   transported test is admitted that the class must pass and cannot. The
   factoring is TYPED: the nine rows have different targets and are not
   identified. The lead's own content is the DIRECTION LAW that measures each
-  row's reach -- a row bars proofs of the conjecture exactly when its barred
-  target is a CONSEQUENCE of the conjecture in the interface's language, which
-  holds for exactly two of the nine; for five the bridge a common-target
-  theorem would need has EMPTY CODOMAIN, so it is unachievable rather than
-  merely unproved. The route the direction law opens then CLOSES: enriching the
+  row's reach: consequencehood is equivalent to EVERY target-falsifying
+  companion falsifying the conjecture, but is only sufficient for any one
+  recorded companion. Exactly two rows get the free upgrade; exactly five
+  Type-C entries have unavailable method shapes, while the L5/L118 candidate
+  domains are inhabited and remain component-relative. The route the direction
+  law opens then CLOSES: enriching the
   ghost interface with the 2-adic affine integrality L34's own residual names
   yields a Collatz-species divergence problem, dropping the nondegeneracy clause
   leaves class A by an order-N Ax3 violation, and no FINITE-modulus approximation
@@ -23,18 +24,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:50:39Z
-updated: 2026-07-30T07:51:57Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/_index|..]]
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/_index|evidence/]]: Four exact-integer legs: live-row fidelity for every row the
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/_index|evidence/]]: Five exact-integer/Boolean legs: live-row fidelity for every row the
 lead cites (fifteen tier-pinned carrying rows, ten quoted
 rows); the two direction-law premises (the ghost ray's strict
 divergence from size 4, the three closed T_{-1} cycles with
 their exact tree census at the certified counting exponent);
+the corrected universal-companion truth table and concrete
+some-companion countermodel;
 the Type-M ceiling dichotomy over the enumerated offset range;
 and the surviving ray at each checked finite modulus.
 
@@ -43,6 +46,21 @@ and the surviving ray at each checked finite modulus.
 **Status: open.** Everything here is Tier 0. The typed portfolio is a
 **candidate proof awaiting adversarial audit**; the read-exemption boundary is
 a **classification against prose-stated fences**, not a theorem.
+
+**Verification status (candidate; frozen pin `d6730a83`, verifier report
+commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**:
+the typed nine-row factoring, the two free upgrades, the Type-M closure, and
+the finite-modulus survivor all survived attack; the old some-companion
+unqualified iff and the competing empty-codomain overcount fell. The
+present page uses the corrected universally quantified law, supplies a concrete
+countermodel to the old converse, and consistently records five Type-C entries,
+with L5/L118 retyped as inhabited Type-R domains. This is author repair and
+asserts no verification tier.
+
+**Dependency fence.** L568 and L580 are condition-setting rows only. The core
+direction-law correction, five-row classification, and Type-M derivation do
+not consume L580. Any reading that makes L580's boundary instrument
+load-bearing remains unwarranted at its live tier.
 
 **Implication direction: weaker-but-informative** relative to L315. This is a
 necessary-read statement about nine method interfaces. It is not a reduction of
@@ -105,12 +123,27 @@ were `M ⊨ COL`, the second hypothesis would give `M ⊨ Q`. ∎
 No bridge *map* between certificate classes is needed — only the semantic
 implication, which is free whenever `Q` is a weakening of `COL`.
 
-**Direction law.** A row upgrades from "the interface cannot prove its
-sub-target" to "the interface cannot prove the conjecture" **exactly when its
-barred target is a CONSEQUENCE of `COL` in the interface's own language**. When
-the barred target is instead a SUFFICIENT CONDITION for `COL` — "a certificate
-of shape X exists" — no upgrade exists: the unavailability of a sufficient
-condition constrains only proofs that use it.
+**Universal direction law (corrected; candidate proof).** Call every structure
+`M ⊨ A ∧ ¬Q` a semantic `Q`-falsifying companion. Then
+
+    A ∪ {COL} ⊨ Q
+
+if and only if **every** such companion satisfies `M ⊨ ¬COL`. Indeed, the two
+statements are respectively
+`∀M (M ⊨ A ∧ COL ⇒ M ⊨ Q)` and
+`∀M (M ⊨ A ∧ ¬Q ⇒ M ⊨ ¬COL)`, pointwise contrapositives. No completeness
+theorem is used.
+
+For one *recorded* companion, consequencehood is sufficient but not necessary
+for an upgrade. Concrete countermodel to the old necessity direction: in the
+two-atom propositional language `{COL,Q}`, take `A = ⊤`,
+`M(COL)=M(Q)=false`, and `N(COL)=true, N(Q)=false`. The companion `M` itself
+falsifies `COL`, hence upgrades, while `N` witnesses
+`A ∪ {COL} ⊭ Q`. The evidence leg enumerates this truth table exactly.
+
+When the barred target is instead a sufficient condition for `COL` — “a
+certificate of shape X exists” — its unavailability constrains only proofs
+that use that method shape.
 
 | Row | Barred target vs `COL` | Upgrades? | Reason |
 | --- | --- | --- | --- |
@@ -126,21 +159,24 @@ condition constrains only proofs that use it.
 
 ### 2a. The reach: what each row actually constrains
 
-A bridge map for a row would have to take a proof of the conjecture and produce
-a candidate in that row's killed class — whose killing then forces the proof out
-of the interface. **For seven of the nine rows that map has empty codomain**:
-L27(ii), L62, L167 and L175 each state outright that no object of the shape
-exists; L19's global termination is false on exhibited immortal words; L5's real
-fragment is satisfiable, so no derivation of a contradiction from it exists; and
-L118's barred profile bound is false. Each of these is the row's own live
-statement, inherited with the row's own scopes — L62's emptiness carries its
-L31-conditional density prong and L167's carries its cited
-general-`U` augmentation — never re-proved here. A map into an empty set
-does not exist, so for those rows the obligation is **unachievable, not
-merely unproved** — and it was never the right price, because those rows
-already deliver their constraint
-with no bridge: *a proof cannot proceed by exhibiting an object of a shape that
-does not exist.*
+A bridge map for a Type-C entry would have to take a proof of the conjecture
+and produce a candidate in that entry's killed method class. Exactly **five**
+table entries have unavailable or false method shapes: L26/L27, L38/L62,
+L167, L175, and L19. The first four rule out their stated certificate shapes;
+L19's global termination shape is false on exhibited immortal words. Each
+reading inherits the row's own scope — L62's L31-conditional density prong and
+L167's cited general-`U` augmentation included — and is never re-proved here.
+No output candidate exists in one of those killed shapes. Consequently, any
+bridge asserted to output such a candidate would owe an impossible codomain
+witness whenever its input domain is inhabited; no claim that the input domain
+itself is inhabited is made here.
+
+L5 and L118 are different. Their candidate domains are **inhabited**: L5
+supplies infinitely many equal-real solutions above every real floor, and L118
+realizes every parity cylinder at every scale by positive integers in an
+infinite arithmetic progression. Their barred conclusions fail, not their
+domains. They therefore remain Type-R component-relative fragment barriers;
+no emptiness argument closes a bridge for either one.
 
 What differs between rows is therefore not whether a bridge exists — none is
 needed for any of the nine — but **what the row quantifies over**.
@@ -168,6 +204,12 @@ component's argument, which is where the G0 front already takes it: the live
 exactly L5's stated exemption.
 
 **The two upgrades, stated.**
+
+Both operative rows use only the sufficient half of the corrected law:
+`COL_S` implies no divergence for L34, and full completeness implies the
+co-`x^δ` completeness form for L16. Their recorded companions falsify those
+consequences, hence falsify the corresponding `COL` statements. No necessity
+direction is used.
 
 - **`Ax1–Ax3 ⊬ COL`.** Render `COL_S :≡ ∀x ∈ X ∃k: s(T^k x) = 1` over class-A
   parity systems. `COL_S ⊨` no-divergence: applied to every point of an orbit,
@@ -335,8 +377,9 @@ here.
 6. A common-target theorem over all nine rows, in the sense of one untyped proof
    object instantiating every row: the nine targets differ, so that statement
    has no content. §2a settles the underlying question instead — the bridge is
-   free for two rows and unachievable for seven (empty codomain), so no bridge
-   work remains to be commissioned. What is *not* covered is any strengthening of
+   free for two rows, five Type-C method shapes are unavailable, and the
+   inhabited L5/L118 domains remain component-relative. What is *not* covered
+   is any strengthening of
    a Type-C row's reach beyond its own shape: that would require a different
    kind of theorem (a resource-fragment insufficiency), not a bridge.
 7. The `conditional_routes_market` row on published effective `×2, ×3`
