@@ -53,6 +53,15 @@ updated: 2026-07-31T17:40:00Z
   65.0%; 75% line ($6,900) ≈ $916 out — NOT this iteration.
   Committed-unspent child caps ≈ $806 (scout3 ~$222 + pool9 ~$161
   + R3 ~$420); armed reserve $500. No finish-gate pressure.
+- **Seat re-run (session boundary between the census commit and
+  step completion):** the PREPARE seat re-ran and re-verified the
+  entire census live from disk under the amended order — same
+  three actives (r3 $7.83, pool9 $88.95, scout3 $281.30),
+  parent log still empty, all non-active branches still at 0,
+  tree clean; findings identical, brief updated in place with the
+  re-run record. Different class from the 2.10/2.15
+  orphaned-battery handoffs (no work product at risk); no action
+  owed.
 
 ## Children (state at 2.17 PREPARE census — supersedes 2.16 censuses)
 
