@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T07:59:34Z
+updated: 2026-07-31T10:51:37Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -76,9 +76,12 @@ the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
 statements are un-upgradeable by theorem. The least-odd gap-1
-candidate family is excluded exhaustively through depth 512: any
-theta-to-1 family must be a correlated post-tape or reset-cycle
-construction.
+candidate family is excluded exhaustively through depth 512, and the
+theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
+address walk + level bijection + effective linear-forms cap: one
+seed-length doubling per depth bit, zone sag floor, finiteness law) —
+the missing compact ceiling is sharpened to a height-uniform
+anti-Liouville statement for the orbit's own rigid address walk.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -140,6 +143,17 @@ floor question resolves at floor 2, above the 19/10 single-zero
 floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz
+trees, rooted at a residue class mod 3^k: the three-lift device
+keeps the ternary digit the single-integer rooting loses, the
+saturated D3/exit registers undercount the exact guarded forest
+(candidate proof), and exact rational Collatz-Wielandt certificates
+enclose every finite truncation -- global rho = 1 carried only by
+pass-free doubling components, every pass-carrying component
+subcritical at every tested cap, with the caps rising in R.  The
+exact obstruction to a uniform theorem: an R-to-infinity source of
+high exit-clearance register mass.  Tier 0 throughout.
+
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
 at strictly increasing odd scales (F2); termination demands every
@@ -174,6 +188,15 @@ and the clearance budget, the conductor-room display exhausting the
 L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
+lift-bit/endpoint/parity dictionary; the grammar windows pinning
+every run, exit, gap and anchor-hop lift block to an explicit
+coset; the all-zero hop identified as THEOREM U; a deterministic
+H1-blind forcing fragment (conductor before depth); and the H1
+tail demand the eventually-zero tape must meet at late pd anchors.
+Bounds nothing, proves no divergence statement; the demand is
+satisfiable.
 
 [[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
 recursion is exactly Mahler's decoupled Z-number integer-part map
@@ -228,7 +251,13 @@ hashed primaries, the exact dictionary, and the nearest-miss record.
 reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
 the positional height H_w(N) = P_N(1+S_N) makes the firing class the
 purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
-is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
+factor-height inequality (every factor's supercritical excess is under
+log2(H*+1)) and the positional-height dictionary
+(1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
+maximal window excess up to the ones-count's log, so DIV* is a
+window-density condition up to log N, and any height envelope caps all
+runs -- hence all pd depths -- at O(log of the envelope). Two branches: any
 DIV* word of polynomial positional height and SUBEXPONENTIAL subword
 complexity has no nonnegative-integer realizer (the G = 0 branch the
 filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -291,7 +320,7 @@ record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
-exact witnesses settle every threshold through 25; K-path turns a
+exact witnesses settle every threshold through 26; K-path turns a
 safe rooted reverse path below 2^h into two post-tape compliant pd
 anchors; K-count gives the exact binomial count needed to force such
 a path.  The exit-register, ternary-digit-loss, and one-sided
@@ -299,6 +328,27 @@ saturation obstructions pin the missing guarded three-lift theorem,
 and the width identity with the freeze theorem re-poses it as a
 positive pass-density demand: the guarded rooted reverse tree
 provably freezes at the probed root.  Tier 0 throughout.
+
+[[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (charge factor complexity
+to K^A times log positional height at the appearance horizon times
+2^{plus-lift weight}). Dead on two grounds. (1) False as stated: for
+every K >= 4 a presentation-delay plateau word w_K in DIV* cap H1 --
+(10)^q hiding an arbitrarily long appearance horizon behind two
+plus-lift bits, then a rich low-height 3^q+1 block, then L614's tail --
+has p = 2^K against a poly(K) right side (candidate proof; exact
+drivers). (2) Inert for L527 even where true: on an enemy word SPI can
+contradict a positive-entropy bar only together with an independently
+proved ceiling on log2 H* at the appearance horizon, which DIV* cap H1
+does not supply; with only the universal ceiling, SPI's consequence is
+weaker than p <= R for every K >= K_0 (eventual form, corrected cap law
+honoured). The pincer closes the whole price shape f(H*), and the
+witness is efficiently presented at 2 <= K <= 8, defeating the
+efficient-presentation and log R repairs there ((Q), the initial-segment
+equidistribution obligation, recorded open). H1-blind, so unrepaired
+survivors belong to the L529/TIF* lane. Reopens on one condition: a
+theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
+DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
+under another name (prose judgment). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
@@ -317,6 +367,16 @@ obligation discharged on the sub-kappa stratum, H1 removed
 tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law/]]: The block-height criterion (candidate; tier 0) —
+sup_J 2^{e_J}/(3^{A_J}H_J) = infinity forces an irrational seed —
+kills every bounded-gap ratio ray above log2(3), the 8/5 DIV*-H1
+word, and the STRATA-2 strip word whole-tail; the height integer
+is the anchor mantissa, giving the surplus demand law
+Delta_J >= d_J - c (c seed-bitlength-dependent; L614's route-(ii)
+branch) with its binding LOCK self-audit; plus the ceil-3d/2
+barrier and the wall: a cell-word tool that cannot close L527 by
+itself.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
@@ -345,8 +405,10 @@ Archimedean convergence of the Bernstein series whose 2-adic limit
 IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
 critical pair), yet the narrowed class realizes every prefix --
 every finite-rung census stays uniform: washout, not vacuity. The
-residual target is equivalent to L527; the comparison is
-Diophantine-free at both places. Tier 0.
+residual target is equivalent to L527; the natural-partial-sum
+and levelwise-cylinder comparisons are sterile at their stated
+scopes, while the general approximation-quality route is open
+(sparse Liouville witness on the page). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
