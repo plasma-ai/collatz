@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T11:00:12Z
+updated: 2026-07-31T12:58:08Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -238,6 +238,26 @@ lifted one modulus further, with an exact 160-row finite carrier.
 Reduces the door's minimal-modulus target (b_N even i.o.) to a
 one-bit function of bounded state. Not a closed finite-state
 dynamics: iterating costs 2-adic precision.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/_index|pd_predecessor_closure/]]: Open lead: the pd-predecessor closure. Three elementary laws --
+consecutive pd times obey 2(t'-t) <= 3 d_{t'} + 2; pd propagates
+backward inside an odd run; hence d_t <= d_{t'} + 1 -- make the
+immediate pd predecessor of every depth-<=V pd time a depth-<=V+1
+pd time CONSECUTIVE to it inside that larger checkpoint set, at
+distance at most floor((3V+2)/2). The bounded-odd-step hypothesis
+is therefore free on the predecessor-closed set, with no recurrence
+assumption. Consequence (Theorem C0, self-contained): a divergent
+orbit with infinitely many depth-0 pd times has infinite prime
+support at its coasts together with the single step before each,
+via the two-variable S-unit equation 2X - 3Y = 1. In general the
+closure costs one attached point per checkpoint, not a depth level.
+Weaker-but-informative feed to the L528 horn: it constrains the
+hypothetical object, it does not kill it. Residual gap: exactly the
+bounded-run recurrence at the hypothesis level; odd-free returns to
+the checkpoint set are rigid halving hops of exactly determined
+length, and under the finite-support hypothesis the odd-carrying
+returns flee to unbounded pd-distance. Tier-0,
+author-recorded.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
 x' = Ax + B with B > 0 the +1 carry, so the critical

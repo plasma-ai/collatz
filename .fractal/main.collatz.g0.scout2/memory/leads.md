@@ -679,6 +679,10 @@ routes (carry_collapse kill test + size wall).
   Upgrade: formalize the principality lemma at (5,8)/(41,65) beds.
   If it survives, it sharpens the door's smallest open object by one
   cut — parent-relevant. filed: ledger-only until probed.
+  RECONCILED 2.15: subsumed by the degree-two decision's Theorem F
+  (the proved universal residue factorization); the residual class
+  (non-polynomial divisibility premises) sits outside both Theorem
+  F's premise set and the closed S-degree-<=2 class. Nothing moves.
 
 ### coppersmith_lattice_class
 - idea: the one published engine natively coupling the two completions —

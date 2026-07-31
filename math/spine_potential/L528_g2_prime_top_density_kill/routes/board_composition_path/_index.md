@@ -143,9 +143,24 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    `up_window_tail` door).** The only financing segment with no
    exact-integer certificate; any exponent c < 1 with polynomial headroom
    suffices. The sharpest single DIV purchase.
-9. **GAP g3 — Lemma ST's beyond-Theta scope (owner: L565's `lemma_st_scope`
-   door)**, with the ST-free fallback already financed — comfort margin,
-   not a single point of failure.
+9. **GAP g3 — the Lemma ST statement import (owner: L565's `lemma_st_scope`
+   door).** A missing-statement gap, not a scope read: ST has no statement
+   in-tree, so the leg needs the source statement filed (window-class
+   quantifier explicit) and the L358/L383 provenance fork settled — until
+   then the composite consumes ST as a named hypothesis on its pinned
+   priority class. The ST-free complement is now split exactly on the
+   registered chain count: LOW (`100c<=66j+100`) carries an O(j^2) charge
+   on a filed row (L343(a) plus the class definition), but its j^-4 count
+   and HIGH's weighted count `sum c=O(2^j/j^3)` are BOTH uncarried
+   hypotheses — the graved-leg section on that route proves the L341(iii)
+   census can supply neither count shape on this class. The exhaustive
+   census (j through 30) exposes HIGH at every level 16-30 and shows both
+   normalized count coefficients rising throughout the enumerable range
+   (no onset of the hypothesized decay), proving no asymptotic either
+   way; the live replacement object is (DECAY)/the exit-side confinement
+   estimate. The source-level ST scope check and exact
+   Theta convention remain open on L565's `st_free_charge_financing` route —
+   live dependencies, not comfort margins.
 10. **GAP g4 — the threshold/convention pin (owner: L565's
     `threshold_pinning` door).** Bookkeeping, closed with g1. After g1–g4:
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY

@@ -2363,3 +2363,161 @@ BX open cells close).
   expected prio 6. All 11 other children terminal, nothing owed.
 - **No NODE.md retune; helm/orders.md unchanged.** L529 ladder untouched
   by the merge — dissipative skew-product docket item stands as left.
+
+## 5.18 fold (REVIEW, 2026-07-31)
+
+- **The 5.18 pose came home WON — beyond the ask (audit SURVIVED,
+  audits.md 5.18).** The Verger-Gaugry intake (root D6DED64E item 1,
+  queue head since 5.15) is CONSUMED whole: (1) **venue check DONE and
+  the venue KILLED** — the claimed "UDT 21(1)" DOI resolves to a
+  clone/impersonation site (engineering-journals.org, "Erdos Publish
+  House"; the authentic Slovak Academy UDT is ISSN 1336-913X, DOI
+  prefix 10.2478/udt, tops out at vol 20 (2025)); double-sourced at
+  PLAN (this node, web) and RESOLVE (independent re-check). NEVER-CITE
+  rider on the clone venue binds every consumer; the filed page carries
+  the quarantine in de-identified form. (2) **Leg 1 closed in the
+  one-level-inflated B_V form**: Theorem C0 — a divergent orbit with
+  infinitely many depth-0 pd times has infinite prime support on B_0
+  (coasts + their immediate pd predecessors), via 2X − 3Y = 1 in ⟨S⟩²,
+  L611 t1 count + L29(i) t1 distinctness — UNCONDITIONAL on t1 rows;
+  Theorem C (general V, conditional on the fixed-k lemma). The literal
+  same-threshold statement stays open; its residue is EXACTLY the
+  bounded-run recurrence at level V. (3) **Leg 2 dead as posed** (two
+  named obstructions: L611 non-uniform in unbounded run count; no
+  per-block aggregation injection; sampled data AGAINST the
+  2^j/j^{2+eps} shape — largest sampled block exceeds 2^j/j^3
+  fourfold). Filed: `wave_minima_sunit_count` (L393(d) ladder — with
+  the L683-supersession note: the far-band FLOOR payoff is discharged,
+  live value is the L528 shape + count consumers) and
+  `pd_predecessor_closure` (L528 ladder). Both legs green from tracked
+  homes; wiki lint 0 issues; digests 0 mismatches.
+- **The iteration's lead finding (CONVERGE's, verified full-depth by
+  RESOLVE + this audit's own hand walk):** the **pd-predecessor
+  closure** — (BRR) was an artifact of insisting the checkpoint set be
+  exactly the depth-≤V pd times; closing under immediate-pd-predecessor
+  makes the bounded-odd-step hypothesis FREE. Three elementary sharp
+  laws carry it: Lemma S (2(t'−t) ≤ 3d_{t'}+2), Lemma R (backward pd
+  propagation in a run), Lemma P″ (d_t ≤ d_{t'}+1). Cost: one attached
+  point per checkpoint, not a depth level. RESOLVE added Lemma H
+  (odd-free returns are RIGID halving hops of exact length
+  max(1,⌈3d/2⌉)) + excursion flight (under finite support, odd-carrying
+  returns flee to unbounded pd-distance; bounded returns are homogeneous
+  — the +1 never enters, S-unit counting constitutionally blind there).
+  By-product recorded for the (G1) tower program: the pd-depth IVT
+  (checkpoint depth falls only one level per pd step).
+- **Audit trail:** RESOLVE found D1–D4 (statement-level: Lemma C's
+  quantifier — the orbit's FIRST pd time can be positive and in A_V,
+  witness seed 12; Corollary N's dangling label; IVT minimal-descent
+  qualification; wave frontmatter stamps) — repaired in staging,
+  verified on the filed bytes by this audit. This seat's fresh re-run
+  of the closure leg: RESULT GREEN, 8.9s, every cited number
+  reproduced. Honesty notes carried: evidence battery is
+  convergent-orbits-only (divergence-consuming steps are argument, not
+  evidence — the pages say so); independent_check.py exits 1 in a
+  superseded section (results cited from it print [OK] before the
+  crash; superseded by independent_check2.py exit 0); ATTACK
+  attribution pin gpt-5.6-sol + NOT VERIFIED (standing gap); no web
+  sweep of the S/P″/C/H lemma family (narrow, on the page's sharpen
+  list).
+- **Verdicts:** Verger-Gaugry maturation **WON** (mechanism named,
+  bridge priced at its exact residue, first probe run, venue killed,
+  obstructions recorded — the full chartroom contract; two ladders
+  fed). Leg 2 count-shape route **DEAD as posed** on the record.
+  The same-threshold statement: **open cell on the closure page**, not
+  a debt — prosecution belongs to the front (g2p owns L528's ladder;
+  adoption radio drafted, COMMIT sends with root copy).
+- **Promotion candidates staged (flag, never fire — next PLAN
+  prices):** (xiii) NEW: the pd_predecessor_closure package (S/R/P″/C +
+  C0 + H at the 5.18 filing commit; C0 is the strongest single item —
+  unconditional on t1 rows; the two named audit attack surfaces are
+  Lemma C's odd-step clause and B_V-consecutiveness). (xiv) NEW: the
+  wave_minima_sunit_count package (anchor theorem + fixed-k + fixed-run
+  lemmas, conditional web). Natural gate: the NEXT verify steward pool
+  — root routing 13F5D9E0 already orders a pooled second-cycle steward
+  for the four one-cycle survivors (5.15 B/C, PERTIF, ALET) priced from
+  this node's budget when ripe; (xiii)/(xiv) are candidates to pool
+  WITH it if the docket economics fit (4–6 claim rule). Items
+  (i)–(xii) unchanged.
+- **Radio intake carried to 5.19 (nothing silently dropped):**
+  13F5D9E0 (root, p5, read at RESOLVE): one-cycle-survivor routing —
+  second-cycle pool to this node's wake, pooled steward priced when
+  ripe; wave5's four verdicts grade at the landing PLAN (census law);
+  KERNEL-NEXT: any survivor reaching two cycles → radio root at that
+  event. Queue after this iteration: **rj_affine at head** (two-paper
+  acquisition rides its posing iteration), beatty_hecke_mahler (read
+  against the 5.11 deficit-coordinate steer first), expanding-word
+  routing (root's call), two_adic_island_probe (root-sequenced), G1-R
+  asymmetric-receiver posing task.
+- **Process notes:** (1) **Venue checks execute at attached seats** —
+  the detached chain has no web; PLAN ran it, RESOLVE double-sourced
+  it; the pattern binds any future intake carrying provenance caveats.
+  (2) ATTACK's first invocation died unpriced (agent error exit 143,
+  8 min); the retry completed clean at $18.30 — no artifact loss, the
+  ledger shows both rows. (3) The quick-mode evidence run deposits its
+  probe_output/ inside the tracked tree (same species as 5.17's hecke
+  deposit) — swept before the wiki gate this time; the
+  regenerate-on-demand fleet norm held. (4) The COUNT-THE-PARTS rule
+  (5.17) paid again: RESOLVE walked the plan's six-part done-condition
+  and the five-part instrument record explicitly, 6/6 and 5/5.
+
+## 5.18 MANAGE census (2026-07-31)
+
+- **Subtree at census: 12 children, ALL TERMINAL** (11 completed +
+  mc_universality_gap exited-at-reserve, settled 5.10). No active or
+  paused child, no stalls, no OR-routes, no unpriced rows, no
+  over-spend calls due.
+- **verify_wave5: DELIVERED, verified real from branch bytes, census
+  CLOSED** ($34.37/$150, 4.4x under cap, single-iteration delivery
+  96.1, own-loop audit SURVIVED, retire-on-delivery honored). Verified
+  this step from the branch, never the radio: commit `83c437cf` atop
+  the seed at pin `078a0492`; containment EXACT (all 35 changed files
+  under its node dir); the 524-line four-lot report real at
+  `.fractal/main.collatz.research.verify_wave5/memory/report_wave5.md`
+  (header block confirms git-archive artifact discipline at the pin,
+  blob hashes matched). Verdicts as radioed (4C994C2E, sign-off
+  F57F9CF0): **KAPPA refuted-as-stated, WELDMIN refutation-failed,
+  FIFTH refutation-failed, DICHOTOMY refuted-as-stated.** **Grading
+  from report bytes is 5.19 PLAN's first order** (census law); prior
+  waves' refuted-as-stated verdicts were narrow/frozen-surface with
+  the mathematics surviving — the 5.19 grader decides from bytes, and
+  a SIXTH repair wave is the likely product. **Merge deferred to 5.19
+  PREPARE** (PREPARE owns the merge choreography; reason recorded per
+  the census law).
+
+- **Root routing 13F5D9E0 consumed at this census (carried from
+  RESOLVE):** the pooled second-cycle steward (5.15 B/C + PERTIF +
+  ALET second cycles, priced from this node's budget at 4–6-claim
+  economics) is **NOT RIPE — pricing deferred to 5.19 MANAGE**, after
+  the wave5 verdicts are graded at 5.19 PLAN: the pool's composition
+  depends on those grades (DICHOTOMY refuted-as-stated may need a
+  repair before any re-verification; KAPPA likewise), and the
+  (xiii)/(xiv) promotion candidates staged at 5.18 REVIEW are
+  candidates to pool with it. KERNEL-NEXT standing noted: any survivor
+  reaching two cycles radios the root at that event.
+- **Scout ruling: HOLD, thirteenth consecutive (decided on the record,
+  this seat):** the 5.19 queue is oversupplied without new width —
+  wave5 grading + likely sixth repair wave, the second-cycle steward
+  pricing, rj_affine at queue head, beatty_hecke_mahler,
+  expanding-word routing, two_adic_island_probe, the G1-R posing task.
+  Width the queue cannot consume; not a budget reflex (~$893
+  session-remaining at this census). Revisit at 5.19 MANAGE.
+- **Spawns: none — per plan §5, executed as planned.** No steering
+  radios owed (the steward retired on its own sealed-inbox contract;
+  root already holds its verdict copies directly).
+- **REVIEW-boundary incident and recovery (operator-visible, the 5.5
+  species):** the 5.18 REVIEW session ended while its gate battery ran
+  in background — the battery died at 6/36 legs (all green to that
+  point) and the fingerprint addendum never landed at REVIEW. Recovery
+  at THIS MANAGE, before any census motion: battery re-launched and
+  held to completion IN-TURN (the turn does not end while it runs);
+  after it: deposit sweep (battery leg runs deposit
+  `wave_minima_probe_output/` 7.6MB into the tracked wave evidence
+  tree — the driver's default output path; fleet norm
+  regenerate-on-demand), evidence-index reconciliation, fingerprint
+  computed and recorded as the audit entry's one addendum (5.5
+  precedent: the addendum lands at the next warm seat when REVIEW dies
+  at the boundary; COMMIT verifies against the recorded token).
+  **Structural note for future REVIEWs: the battery is held IN-TURN at
+  the seat that starts it — begin it early in the step and keep the
+  turn alive until BATTERY EXIT is read; ending the turn ends the
+  step.**

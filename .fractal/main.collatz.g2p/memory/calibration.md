@@ -258,3 +258,59 @@ Previous picture (through iteration 2's REVIEW):
   BEFORE launching (period 33 ran 64 min of CPU and was killed;
   period 30 cost 29× the whole 15–26 range) — the g-value pricing
   probe is minutes and predicts the split.
+
+## 4.14
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $88 by budget delta
+  vs the $40 + $150 + $120 = $310 envelope — the largest underrun yet
+  (~3.5x), and NOT thin product**: ATTACK $7.04 recorded (codex, 24 min,
+  all four pose parts landed); CONVERGE and RESOLVE together ≈ $80 while
+  producing the campaign's deepest verification layer to date (CONVERGE:
+  five own scripts, N1–N9 including two proved lemmas and the N6 lead;
+  RESOLVE: a 2,372,088-check independent DICT implementation, Theorem P
+  + a 254,112-check periodic sweep, the A1 adjudication). The pattern
+  from 4.12 confirmed at scale: exact-arithmetic congruence work is
+  compute-heavy/token-light — the seats' cost concentrates in argument
+  text, not sweeps. NEXT composition-shaped pose: price the detached
+  window at ≈ $150 total (ATTACK $40 + $55 + $55), keep the $150/$120
+  ceilings only for poses that invite heavy prose verification
+  (multi-claim boards, literature-adjacent statements).
+- **REVIEW at triple-agent filing width** on the widest pen docket
+  (7 staged drafts + pool6 execution + scout-intake repairs + own-pen
+  ESS/L686/map judgments): the standing subagent pattern held; own-pen
+  audit (independent implementation, ~230 checks incl. the full
+  Theorem P (CA)^∞ certificate) cost ≈ $7 of compute-light script time.
+- **Spawn-wave iteration shape**: SYNC+PLAN ≈ $8 (plans written from
+  a fully-oriented PREPARE brief; no re-derivation) — the brief-quality
+  dividend is real and repeatable.
+
+## 4.15
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $58.3 recorded
+  ($16.81 + $14.24 + $27.29) vs the $220 + $80 + $80 = $380 envelope —
+  a ~6.5x underrun, the largest yet, and again NOT thin product**: the
+  seven-lot adjudication + L565 split is exactly the
+  verification-docket shape 4.14's rule flagged as
+  compute-heavy/token-light, and
+  BOTH verification seats overdelivered lead findings (CONVERGE:
+  findings A–F incl. the leg-(i) grave and the exit-side re-pose;
+  RESOLVE: the pen reconciliation + the extended census to j = 30
+  with 72.8M-window exhaustive walks for cents). NEXT
+  adjudication/verification-docket pose: price the whole detached
+  window at ≈ $80–100; keep heavy lines ONLY for literature-adjacent
+  prose poses. ATTACK's $220 line was a 13x overestimate — a
+  seven-lot breadth docket is still one codex window (~$17).
+- **REVIEW own-pen** (no filing subagents this iteration — the pen
+  docket was judgment-dense, not mechanical: pen-ruling execution,
+  four amendments, evidence-card rewrites, display-gate triage)
+  ≈ $25–37 at the fingerprint point vs the $110 line. When the
+  filing set is amendment-shaped (edits inside staged text), own-pen
+  beats subagent packages; keep subagents for 3+ mechanical package
+  backlogs.
+- **Mid-iteration pen reconciliation is a real planning line**: the
+  root's 5F5C39CC arrived AFTER PLAN and re-divided the docket; the
+  chain worked all seven lots and six of seven repairs were then
+  lawfully not executable. Cost of the un-executed work ≈ $0 extra
+  (the verification doubled as adjudication evidence + upward
+  offerings), but NEXT PLAN on a shared-docket intake checks the
+  radio for a root grading race BEFORE posing execution scope.

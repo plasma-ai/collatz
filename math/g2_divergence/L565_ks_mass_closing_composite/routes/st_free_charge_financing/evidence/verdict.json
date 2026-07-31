@@ -1,0 +1,221 @@
+{
+  "status": "complete",
+  "error": null,
+  "levels_complete": [
+    10,
+    12,
+    14
+  ],
+  "definition_note": "proxy thresholds and registered chained-run convention; exact Theta unpinned",
+  "summary": [
+    {
+      "j": 10,
+      "m": -4,
+      "dip_floor": null,
+      "windows": 103,
+      "slope_A": {
+        "qualifying_count": 46,
+        "gap_weighted_sum": 1035,
+        "Q_num": 129375,
+        "Q_den": 128,
+        "Q_decimal": 1010.7421875,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 20,
+        "max_chain_witness": {
+          "exit": 1217,
+          "return": 1079,
+          "gap": 32,
+          "E": 51,
+          "chain_runs": 20,
+          "nondipping": true,
+          "min_interior": 31
+        },
+        "raw_0p66j_violations": 40,
+        "plus1_violations": 38,
+        "low_chain_count": 8,
+        "high_chain_count": 38,
+        "high_chain_weighted_sum": 578,
+        "first_plus1_witness": {
+          "exit": 1029,
+          "return": 1079,
+          "gap": 29,
+          "E": 46,
+          "chain_runs": 18,
+          "nondipping": true,
+          "min_interior": 31
+        }
+      },
+      "ceiling_B": {
+        "qualifying_count": 43,
+        "gap_weighted_sum": 1014,
+        "Q_num": 63375,
+        "Q_den": 64,
+        "Q_decimal": 990.234375,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 20,
+        "max_chain_witness": {
+          "exit": 1217,
+          "return": 1079,
+          "gap": 32,
+          "E": 51,
+          "chain_runs": 20,
+          "nondipping": true,
+          "min_interior": 31
+        },
+        "raw_0p66j_violations": 40,
+        "plus1_violations": 38,
+        "low_chain_count": 5,
+        "high_chain_count": 38,
+        "high_chain_weighted_sum": 578,
+        "first_plus1_witness": {
+          "exit": 1029,
+          "return": 1079,
+          "gap": 29,
+          "E": 46,
+          "chain_runs": 18,
+          "nondipping": true,
+          "min_interior": 31
+        }
+      }
+    },
+    {
+      "j": 12,
+      "m": -3,
+      "dip_floor": null,
+      "windows": 251,
+      "slope_A": {
+        "qualifying_count": 16,
+        "gap_weighted_sum": 148,
+        "Q_num": 999,
+        "Q_den": 16,
+        "Q_decimal": 62.4375,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 8,
+        "max_chain_witness": {
+          "exit": 4837,
+          "return": 4373,
+          "gap": 10,
+          "E": 16,
+          "chain_runs": 8,
+          "nondipping": true,
+          "min_interior": 383
+        },
+        "raw_0p66j_violations": 1,
+        "plus1_violations": 0,
+        "low_chain_count": 16,
+        "high_chain_count": 0,
+        "high_chain_weighted_sum": 0,
+        "first_plus1_witness": null
+      },
+      "ceiling_B": {
+        "qualifying_count": 10,
+        "gap_weighted_sum": 100,
+        "Q_num": 675,
+        "Q_den": 16,
+        "Q_decimal": 42.1875,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 8,
+        "max_chain_witness": {
+          "exit": 4837,
+          "return": 4373,
+          "gap": 10,
+          "E": 16,
+          "chain_runs": 8,
+          "nondipping": true,
+          "min_interior": 383
+        },
+        "raw_0p66j_violations": 1,
+        "plus1_violations": 0,
+        "low_chain_count": 10,
+        "high_chain_count": 0,
+        "high_chain_weighted_sum": 0,
+        "first_plus1_witness": null
+      }
+    },
+    {
+      "j": 14,
+      "m": -2,
+      "dip_floor": null,
+      "windows": 1088,
+      "slope_A": {
+        "qualifying_count": 103,
+        "gap_weighted_sum": 1427,
+        "Q_num": 489461,
+        "Q_den": 2048,
+        "Q_decimal": 238.99462890625,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 16,
+        "max_chain_witness": {
+          "exit": 19393,
+          "return": 18953,
+          "gap": 29,
+          "E": 46,
+          "chain_runs": 16,
+          "nondipping": true,
+          "min_interior": 1639
+        },
+        "raw_0p66j_violations": 24,
+        "plus1_violations": 17,
+        "low_chain_count": 86,
+        "high_chain_count": 17,
+        "high_chain_weighted_sum": 217,
+        "first_plus1_witness": {
+          "exit": 16513,
+          "return": 17891,
+          "gap": 19,
+          "E": 30,
+          "chain_runs": 12,
+          "nondipping": true,
+          "min_interior": 2791
+        }
+      },
+      "ceiling_B": {
+        "qualifying_count": 87,
+        "gap_weighted_sum": 1267,
+        "Q_num": 434581,
+        "Q_den": 2048,
+        "Q_decimal": 212.19775390625,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 16,
+        "max_chain_witness": {
+          "exit": 19393,
+          "return": 18953,
+          "gap": 29,
+          "E": 46,
+          "chain_runs": 16,
+          "nondipping": true,
+          "min_interior": 1639
+        },
+        "raw_0p66j_violations": 24,
+        "plus1_violations": 17,
+        "low_chain_count": 70,
+        "high_chain_count": 17,
+        "high_chain_weighted_sum": 217,
+        "first_plus1_witness": {
+          "exit": 16513,
+          "return": 17891,
+          "gap": 19,
+          "E": 30,
+          "chain_runs": 12,
+          "nondipping": true,
+          "min_interior": 2791
+        }
+      }
+    }
+  ],
+  "verdict": "DISPLAY-FAILS-AT-j",
+  "first_failure": {
+    "j": 10,
+    "proxy": "slope_A",
+    "kind": "chain-runs",
+    "witness": {
+      "exit": 1029,
+      "return": 1079,
+      "gap": 29,
+      "E": 46,
+      "chain_runs": 18,
+      "nondipping": true,
+      "min_interior": 31
+    }
+  }
+}

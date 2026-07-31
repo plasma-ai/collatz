@@ -6,8 +6,9 @@ desc: |
   at all seven supercritical rungs, the exact ceiling points with
   the (3,2) brick and its scope condition, the intercept-uniform
   occurrence/value-bound checks at guarded precision, and Corollary
-  U's defect-tolerant pigeonhole by complete enumeration. Standard
-  library only; exit 0 = green.
+  U's defect-tolerant pigeonhole on twelve deterministic seeded
+  placement samples. Standard library only; any failed leg exits
+  the aggregate runner nonzero.
 tags: []
 sources: []
 created: 2026-07-30T01:25:00Z
@@ -59,10 +60,14 @@ root of a 478243-bit integer):
    intercepts × three rungs (β at guarded 140-digit precision, every
    floor comparison asserted > 1e−60 from an integer), the value
    bound x_t ≤ 3x_0 + t + 1 on 2-adically constructed realizers, and
-   the end-to-end entering-value points 67/490/24737.
-4. `defect_tolerant.py` — Corollary U′'s pigeonhole by complete
-   enumeration of defect placements plus constructed defect-injected
-   windows at rung (84,53).
+   the end-to-end entering-value points 67/490/24737. The leg searches
+   through `Lambda+N` letters and gates occurrence start `<=Lambda`; the
+   length-`Lambda` universal containment is imported from L346, not
+   machine-enumerated here.
+4. `defect_tolerant.py` — twelve deterministic seeded placement samples
+   for Corollary U′ plus constructed defect-injected windows at rung
+   (84,53). The universal pigeonhole inequality is proved on the claim page,
+   not by exhaustive enumeration in this driver.
 
 All arithmetic is exact integers except leg 3's guarded `decimal`
 bracket for β, which decides no letter within its guard margin.

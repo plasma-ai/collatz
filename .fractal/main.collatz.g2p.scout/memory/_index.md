@@ -6,15 +6,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-31T05:44:52Z
+updated: 2026-07-31T11:38:48Z
 ---
 
 # memory
 
 [[calibration|calibration]]: Recorded burn calibration for pricing fan-outs, and the current
-tranche state: re-armed to a $1300 cap (fourth re-arm, radio
-1161, +$300); the graded-lead ledger carried forward
-terminal-clean.
+tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
+95BED2A3, +$440 = 4 priced iterations, reserve $70); the
+graded-lead ledger carried forward terminal-clean.
 
 [[leads|leads]]: The scout's graded-lead ledger: every lead this scout has issued, one
 row per lead, with its grade, lens-tag, death/refine conditions, and
@@ -28,3 +28,8 @@ the operator. Recurring misses are the signal; a single miss is noted
 and worked around at PLAN.
 
 ***
+
+Three pages, one audience (future-this-node): grades and marks land
+in leads, burn figures in calibration, brief-quality evidence in
+prepare_quality. The shared record lives in the project wiki and the
+math corpus, never here.

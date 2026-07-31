@@ -68,7 +68,7 @@ def terras_class(word: list[int]) -> int:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--hops", type=int, default=10_000)
-    ap.add_argument("--schedule-seed", type=int, default=0x6C6F67676572)
+    ap.add_argument("--schedule-seed", type=int, default=119802315326834)
     ap.add_argument("--word-step-cap", type=int, default=100_000)
     args = ap.parse_args()
     if not (10 <= args.hops <= 20_000):

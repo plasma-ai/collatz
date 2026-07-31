@@ -159,15 +159,14 @@ route's `evidence/`). No known infinite falsification family exists:
 on every family computed so far the failure set is finite and
 windowed — exactly the shape the two-clause re-pose prices.
 
-**Audit flag for the carrying lead's twin paragraph.** The
+**Twin-paragraph audit, resolved.** The
 [[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
-lead's twin bullet states the twin's deposit "can change
-`gcd(C_π, F)`". The bare deposit flip does not realize this: it gives
-`C^− = −C_π` exactly, so `gcd(C_π, F)` is unchanged; any gcd change
-must come from re-anchoring the window, not from the flip. The twin
-paragraph makes no twin claim (nothing transports), so nothing
-downstream breaks — but that bullet needs its own audit before
-anything is built on it.
+lead's twin bullet once stated the twin's deposit "can change
+`gcd(C_π, F)`" — false for the bare flip, which gives `C^− = −C_π`
+exactly with `gcd(C_π, F)` unchanged. The carrying lead now states the
+corrected twin fence (same reduced conductor, coset constant flipped
+to `−c`, `−1 ∈ ⟨3⟩` failing at every tracked conductor); any gcd
+change must come from re-anchoring the window, not from the flip.
 
 **Why the reduced conductor.** The reduction to the *full* conductor
 `|3^Δ - 2^S|` is false — the primitive supercritical pattern
@@ -616,6 +615,34 @@ family for the order import must manufacture primes in these thin
 classes. Any future density statement about how often the residual
 occurs has a principled sieve target; the residual is structurally
 expensive to feed. A fence-shaped fact beside the import, not a kill.
+
+**The fingerprint, qualified (tier 0; three survey-read
+corrections, each checkable).** (1) Two exemptions to "hence
+`p ≡ 1 (mod ℓ^e)`": a self-feeder prime with `ℓ² | q` supplies an
+`ℓ`-leg from its own square (LTE-heritable along the `r`-tower;
+witness: `3^7 + 2^11 = 4235 = 5·7·11²`, so `v_11 = 2`), and the
+tail atom `p = 3` of `q = M_π·3^r` feeds `ℓ = 2` legs at `r ≥ 1`.
+The fingerprint rides only the `ℓ ∤ Δ`, `p ∤ 3ℓ` legs; these two
+channels bypass it. (2) The thin-class pricing above inherits the
+conditioning correction recorded beside Lemma P1 on the L528 ladder
+(the criterion lead): among prime factors of the conductor the
+resonance rate is `~1/φ(ℓ^e)` per `ln ln`, one factor `ℓ^e` fatter
+than the class density suggests — the fence is real but the rarity
+it buys is linear, not quadratic, in the class thinning. (3) The
+enemy-family clause is not hypothetical: resonant `h = 1` members
+are constructible by stacking P1-class feeder primes with CRT along
+the residue lattice — least such conductors carrying feeders whose
+fed legs survive the reduced-order demand exist within the
+computable range (measured exemplars: `(Δ, S) = (279, 440)` with
+feeder 683; `(2697, 4070)` with feeders 683 and 491). Scarcity of
+resonance is therefore no safety for the import: on the resonant
+sub-family the whole demand rests on the global order recovering
+([T3]/[PC]), and the sharpest cheap probe is a certified
+`ord_{M_π}(2)` computation on the least constructed members. A
+two-sided companion fact, same shelf: a parity/quadratic-residue
+law depresses `v₂(ord_p(2))` on half the feeder cells while
+thinning the feeders themselves — it cuts both ways and prices
+neither door alone.
 
 **Two consequences for what to hunt.**
 

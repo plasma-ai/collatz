@@ -1,0 +1,279 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary
+desc: |
+  The q-ladder reach boundary (candidate proof; kills nothing): the
+  named theta moves — block telescope, Mersenne split, residue
+  regrouping, q-difference merge — reach exactly the eventually
+  quasi-affine block schedules, at one modulus q = 3^A/2^(A+C); on
+  that class BOTH cell-membership conditions are closed integer
+  criteria in the slope data alone (DIV* iff 3^A > 2^(A+C); H1 iff
+  the clearance slope sigma*(s) > 0 at every eventually-pd residue),
+  and the VW hypothesis gamma < Gamma(ell,0) is exactly a
+  DIVERGENCE-RATE CEILING rate < Gamma/(1-Gamma), i.e. a 1-density
+  window log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width
+  O(1/ell) hugging the sharp DIV* density floor. Two new
+  seed-irrational families (ell=3 and ell=4, arbitrary positive
+  intercepts) inhabit the cell, conditional on Vaananen-Wallisser
+  1989. Records the exact currency of chain link 4.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T12:05:00Z
+updated: 2026-07-31T15:10:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation|derivation]]: The self-contained candidate proofs behind the reach boundary: the
+collapse classification (Theorem C) with the telescope from L601's
+series, the positivity repair of the common-quadratic-coefficient
+step, the monomial-decomposition scope note, the unsplit (Bang)
+track, and the three non-collapse witnesses; the reach cell (Lemmas
+A-C, Theorem R) with both R.1 directions and the R.2 proof; the
+divergence-rate-ceiling corollary with the exact rho-window table;
+and the no-cancellation theorem (three steps, with the recorded
+fact that the 3-adic half of the cancellation equation is
+satisfiable on its own). Author-recorded; candidate proofs
+throughout; irrationality only conditional on Vaananen-Wallisser
+1989.
+
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/evidence/_index|evidence/]]: Seven drivers, eight runs, four independent implementations: the
+collapse/family battery at 768- and 1024-bit 2-adic precision; the
+exact VW threshold chart; Lemmas A-C and Theorem R at every anchor
+of 407 schedules; R.1's negative direction via the exact carry
+recursion; the no-cancellation sweep (2,958,876 schedules); the
+independent census implementation producing (3246, 219, 3027, 1464)
+with the lex-tie closure and the doubling probe; and the
+fourth-seat K=4 brute-force audit. main.py aggregates and asserts
+each driver's all-green closing line (exit 0 = green).
+
+***
+
+**Status: open lead, tier 0 (author-recorded); candidate proof
+throughout, and every irrationality statement is conditional on the
+published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989)
+199-212). This page records the exact currency of chain link 4 — the
+transfer gap named on the
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]'s
+chain to the kill — and prices the integrality demand owned by the
+rank-1 door
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]].
+Inputs read live: [[g1_tower/L601_tape_infinitude_form/_index|L601]]
+(the 2-adic seed and TIF\*),
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (the
+anchor-only record criterion and the clearance), and
+[[g1_tower/L600_post_tape_universality/_index|L600]] (the wall this
+instrument is legal against).**
+
+## What this lead settles
+
+1. **Collapse classification (candidate proof).** Under the normalized
+   named-move grammar, a positive block schedule collapses onto a finite
+   rational combination of Tschakaloff values at one modulus **iff** it is
+   eventually affine on each residue class of some finite period. Modulus
+   `q = 3^A/2^{A+C}`; closed form
+   `nu(w) = -1 - sum_s X_s{2^{e_s} T_q(2^{c_s} z_s) - T_q(z_s)}`.
+   The negative face is SYNTACTIC — about the named moves — never a
+   transcendence claim.
+   - The "common quadratic coefficient across residues" step does not need the
+     common-modulus claim: **positivity of `d` and `g` forces it** (the
+     residue-cycle telescope of the quadratic coefficients sums to zero with
+     nonnegative terms).
+   - The grammar's two-way Mersenne split may be enlarged to **any** finite
+     termwise monomial decomposition without enlarging the class (the odd part
+     of `2^g-1` forces a zero exponent on one stream).
+   - `ell` must be taken over the **`ell`-minimal presentation** for any
+     threshold-FAIL verdict to be honest.
+2. **The reach cell, in closed form.** For period `K`,
+   `d_{Kn+s} = a_s n + b_s`, `g_{Kn+s} = c_s n + e_s`, `A = sum a_s > 0`,
+   `C = sum c_s`, `M = A + C`, `alpha_s = sum_{r<s}(a_r+c_r)`,
+   `psi_s = 3a_s - 2 alpha_s`, `p_s = alpha_s + a_s`,
+   `L_s = M + psi_s - 2(B+E)`, `kappa_s = 3b_s - 2 beta_s`:
+   - **score normal form** `B_{Kn+s} = -M n^2 + L_s n + kappa_s` (proved);
+   - **eventually-pd residues**: lexicographic conditions on `(L, kappa)`
+     (candidate proof);
+   - **clearance** `Q = sigma*(s) n + tau*(s)`
+     with `sigma*(s) = 2 p_s + max( max_{s'>s} psi_{s'}, max_{s'} psi_{s'} - 2M )`
+     (candidate proof);
+   - **DIV\*** iff `3^A > 2^{A+C}` (both directions; the negative direction via
+     the exact carry recursion `u <- 3^d 2^{-d-g} u + (1 - 2^{-g})`);
+   - **H1** iff `sigma*(s) > 0` at every eventually-pd residue — via
+     [[g1_tower/L577_anchor_clearance_reduction/_index|L577]](E)'s tending
+     iff, read live at tier 1.
+   Both membership conditions are decidable finite integer computations in the
+   **slopes alone**, never the intercepts.
+3. **The threshold is a divergence-rate ceiling.** With `rho = A/M` the
+   asymptotic 1-density and `rate = log_2(3) rho - 1`,
+   `gamma = rate/(1+rate)`, so `gamma < Gamma(ell,0)` is exactly
+   `rate < Gamma(ell,0)/(1-Gamma(ell,0))`, i.e.
+   `log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0)))`. The left endpoint is the
+   sharp DIV* density floor; the window's width is `O(1/ell)`.
+4. **Two new inhabitants (candidate proof, conditional on VW 1989).**
+   `d_{2n}=n+D_0, d_{2n+1}=3n+D_1` with `g_{2n}=n+G_0, g_{2n+1}=n+G_1`
+   (`ell=4`) and with `g_{2n}=G_0, g_{2n+1}=2n+G_1` (`ell=3`), for arbitrary
+   `D_i, G_i >= 1`: both in DIV* and tending-H1, both with irrational 2-adic
+   seed, hence no non-negative integer realizes any eventual tail.
+5. **The chart's denominator-dominant row is EMPTY** — `DIV*` provably fails
+   there.
+6. **H1 is a real constraint on the collapsed class.** Census over `K <= 3`,
+   slopes in `{0..4}`: 3246 DIV* classes, 219 fail H1; of the 3027 with both,
+   only 1464 clear the threshold. Artifact:
+   `evidence/resolve_reach_verify.py`; per-K DIV* split 8 / 152 / 3086;
+   presentation-doubling probe (68 tuples): DIV*/H1 invariant, `ell`
+   nondecreasing — consistent with R2 and the `ell`-minimality caveat.
+7. **No-cancellation theorem (candidate proof).** The aggregated coefficient of
+   every `q^Z` orbit of the collapse is nonzero, so `ell` IS the orbit count,
+   unconditionally. Three steps: an orbit spans at most two consecutive levels
+   (`B_s = B + sum_{r<=s} a_r` lies in an interval of length `A`); inside one
+   level the 3-adic valuations `-W_s` are pairwise distinct (`W_s` strictly
+   increasing because every `b_r >= 1`), with a `c_s = 0` pair combining to
+   `X_s (1 - 2^{e_s}) != 0` because `e_s >= 1`; and the two-level valuation
+   equation forces `max_H W - max_L W = -B`, impossible since `max_H W >= 1`
+   and `max_L W <= B`. Consequence: `ell` cannot be lowered from inside the
+   mechanism, and with R2 forbidding it from falling under refinement, both
+   directions of the point-count lever are shut. The obstruction is the
+   POSITIVITY OF THE DEPTH INTERCEPTS -- the Collatz side pinning the theta
+   side -- not a 3-adic coincidence: the 3-adic half of the cancellation
+   equation, `2A(W_s' - W_s) = D(B_s + B_s' - A)`, is satisfiable on its own.
+
+## Chain link 4, restated exactly: the residue after the reach boundary
+
+**Rung: partial result / candidate synthesis** (the constituent theorems
+carry their own rungs: Theorem C, Theorem R, the no-cancellation theorem,
+and the two families are candidate proofs — the last two conditional on
+VW 1989; the chart arithmetic is exact).
+
+L527 is untouched. This is a perimeter record for the one surviving instrument
+family, not a transfer theorem: no argument here reaches an arbitrary
+`DIV* AND H1` word, and the irrationality conclusions are conditional on the
+published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989) 199-212,
+article pp. 200-201), imported verbatim and never re-proved.
+
+The named theta mechanism — block telescope, Mersenne split, residue
+regrouping, q-difference merge, VW 1989 — has a MEASURED perimeter.
+The obstruction to a general `DIV* ∧ H1` transfer separates into exactly
+two surviving currencies plus one discharged one:
+
+1. **Collapse currency (survives, syntactic).** The moves reach exactly
+   the eventually quasi-affine schedules (Theorem C). Outside that class
+   the failure is syntactic — quadratic run growth, quadratic gap growth,
+   and the `⌊c(3/2)^i⌋` ray each fail the affine-residue test at every
+   period — never a transcendence claim: another mechanism may represent
+   those seeds; the named one cannot.
+2. **Threshold currency (survives, and is now quantitative).** Within the
+   collapsed class the mechanism concludes exactly on the 1-density
+   window `log_3 2 < ρ < 1/(log_2 3 · (1−Γ(ℓ,0)))`, width `O(1/ℓ)`,
+   hugging the sharp DIV* density floor — equivalently the
+   divergence-rate ceiling `rate < Γ/(1−Γ)`. Both point-count levers are
+   SHUT: regrouping only refines orbits and lowers `Γ` (R2), and
+   coefficient cancellation never occurs (the no-cancellation theorem —
+   `ℓ` IS the orbit count, forced by positivity of the depth
+   intercepts). The `ℓ`-minimality caveat binds every FAIL verdict; the
+   affine escape strip `1 ≤ h, h/c ≤ θ₂` sits inside this currency as a
+   known threshold-failure face; `ℓ ≤ 2K` with generic equality, so the
+   reach shrinks as the word's minimal quasi-affine period grows. The
+   only remaining lever on this currency is a strictly stronger
+   Hermite–Padé input than VW's printed `Γ(ℓ,0)`.
+3. **Membership currency (DISCHARGED on the collapsed class).** On the
+   whole quasi-affine class both cell conditions are closed integer
+   criteria in the slope data alone: `DIV* ⟺ 3^A > 2^{A+C}` and
+   `H1 ⟺ σ*(s) > 0` at every eventually-pd residue (Theorem R.1/R.2 via
+   [[g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 1,
+   read live). Consequently the denominator-dominant chart row is EMPTY
+   (DIV* provably fails there), and the membership obligation survives
+   only OUTSIDE the collapsed class — where it re-merges into currency 1.
+
+**What a general-word transfer must therefore consume.** (a) To cross
+currency 1: a variable-modulus / infinite-point theta theorem, a
+higher-dimensional Mahler system, or another identity whose term grammar
+carries non-quasi-affine second differences. (b) To cross currency 2 while
+keeping these values: a strictly stronger approximation theorem on the
+sub-threshold faces — more regrouping and coefficient bookkeeping are
+proven dead ends. (c) Off the collapsed class it must re-prove membership
+without closed criteria. (d) And in every case it must still consume
+integrality of `ν(w)` — no finite positional window substitutes (the
+[[g1_tower/L600_post_tape_universality/_index|L600]] wall: this mechanism
+is legal precisely because it reads the entire infinite tail).
+
+**The quantified obstruction (the sharpest current form).** The mechanism
+reaches a union over `(K, slopes)` of density slivers of width `O(1/ℓ)`
+above `log_3 2`, while the enemy class runs up to density 1. Even inside
+the quasi-affine `DIV* ∧ H1` corner the coverage is partial: of 3246 DIV*
+slope classes (K ≤ 3, slopes ≤ 4, unit intercepts), 219 fail H1, and only
+1464 of the 3027 survivors (48%) clear the VW threshold. H1 is a real
+constraint on the cell, with the clean signature `σ*(s) ≤ 0` at an
+eventually-pd residue. The remaining distance to the kill is: every
+`DIV* ∧ H1` word outside this measure-zero union — with the two exhibited
+families (`ℓ = 3` and `ℓ = 4`, arbitrary positive intercepts) proving the
+covered side is genuinely inhabited (TIF\*
+([[g1_tower/L601_tape_infinitude_form/_index|L601]]) holds there: those
+words are NOT counterexample words, conditional on VW).
+
+**Cross-checks, stated loud.**
+
+- *L600 wall:* legal — infinite-tail instrument, not a positional window.
+- *G1 design law:* respected — the construction data `(K, a_s, b_s, c_s,
+  e_s)` are explicit and priced; outside the class the method records
+  collapse failure rather than smuggling a universal inequality.
+- *Escape strip:* placed inside currency 2 as a threshold-failure face;
+  R2 + no-cancellation prove the named moves cannot move it.
+- *Sign-site:* the `+1` is spent three ways — the telescope constant
+  `−1`, the Mersenne weight `2^{g_i}−1` that creates the points, and
+  VW's own inhomogeneity `f(qx) = xf(x)+1`; the linear form the
+  irrationality contradiction kills contains those coefficients, so the
+  argument genuinely spends the site (verified against the printed
+  functional equation, VW p. 199).
+
+The threshold currency's sole-lever sentence is now measured further:
+the strongest located print — Rochev 2011 Theorem 1.1, already p-adic
+and m-point — buys exactly the period-1 (two-point) quasi-affine
+fibers, whole-corridor and indeed whole-quadrant, and the period-p
+demand is priced exactly (the `m = 2p` bridge, the `s ≤ 2` perimeter,
+and the dividend-exponent deficit per period) on
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|the perimeter lead]],
+serving
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic-Hankel route]].
+
+**Fences carried.** Every irrationality statement is conditional on VW
+1989 (imported, hypothesis-checked at page level; the proof pp. 201–212
+is NOT audited). The negative face of Theorem C is syntactic. The unsplit
+(Bang) paragraph remains the classification's highest-risk joint — the
+split-only theorem, which the three witnesses and this residue need, is
+safe regardless. No claim here moves L527: this is the exact price list
+of chain link 4, not a payment.
+
+## Fences
+
+- Every irrationality statement carries the VW conditionality.
+- The negative face is syntactic: outside the class the named moves fail; no
+  claim is made that no theta or Mahler representation exists.
+- The `ell`-minimality caveat binds every FAIL verdict.
+- Items 2, 3, 5, 6, 7 are CONVERGE-authored single-seat work and carry the
+  same candidate-proof rung; independent audit is owed.
+- Lemma B's lexicographic tie branch and Lemma C's exact value were
+  additionally exercised at RESOLVE by a second, independent implementation
+  on every lex-tie schedule of the census (380 schedules including non-unit
+  intercepts, 14,391 anchors, complete quadratic-envelope brute-force
+  horizons): 0 mismatches; Lemma B's condition (ii) binds on 181 of them.
+  L577(A) was re-verified against all-times records on a fourth independent
+  tape implementation.
+- A fourth-seat adversarial audit re-implemented Lemmas A-C, Theorem R, and
+  the no-cancellation aggregation independently on fresh K=4 ground (260
+  schedules, 145,600 anchors, complete brute-force pd/clearance with exact
+  quadratic-envelope horizons): 0 mismatches, 0 vanishing orbits with ell
+  running to 8; Lemma B's condition (ii) binds on 53 of them
+  (evidence/audit_k4_reach.py).
+- What survives of the presentation caveat: cancellation cannot lower `ell` for
+  a given presentation, so only the choice of a coarser (minimal-period)
+  presentation can -- a finite decidable question, flagged as spawn material.
+
+## Re-run
+
+```sh
+python3 evidence/main.py
+```
+
+Exits 0 only if all eight runs pass and every driver's output closes on
+its all-green status line.

@@ -1,0 +1,8 @@
+j proxy count S Q max_chain low_chain high_chain high_chain_weight coeff1
+10 slope_A 46 1035 129375/128 20 8 38 578 False
+10 ceiling_B 43 1014 63375/64 20 5 38 578 False
+12 slope_A 16 148 999/16 8 16 0 0 False
+12 ceiling_B 10 100 675/16 8 10 0 0 False
+14 slope_A 103 1427 489461/2048 16 86 17 217 False
+14 ceiling_B 87 1267 434581/2048 16 70 17 217 False
+VERDICT DISPLAY-FAILS-AT-j {"j": 10, "kind": "chain-runs", "proxy": "slope_A", "witness": {"E": 46, "chain_runs": 18, "exit": 1029, "gap": 29, "min_interior": 31, "nondipping": true, "return": 1079}}
