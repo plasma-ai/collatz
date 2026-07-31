@@ -112,3 +112,27 @@ The artifact blind is intact: all lot reads go through
   KILL/STOP, so it stays unread. No new arrivals this iteration.
 - **Seed integrity: PASS.** `grep -rn '{{' steps/` exit 1 (no output) — no
   unfilled slots.
+
+## Iteration 4 (2026-07-31T04:36Z)
+
+- **Committed-clean: PASS.** `git status --porcelain` printed nothing; no
+  `MERGE_HEAD` (`.git/MERGE_HEAD` absent); no conflict markers.
+- **No merge commits: PASS.** `git log --merges main.collatz.g2p..HEAD` printed
+  nothing.
+- **Merge-base: PASS (unmoved).** `git merge-base HEAD main.collatz.g2p` →
+  `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`, literal match with the recorded
+  reference value.
+- **Pin resolves: PASS.** `git cat-file -e 2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`
+  exit 0.
+- **Archive extraction: PASS.** `git archive 2d1cc5fb… math/spine_potential/
+  L528_g2_prime_top_density_kill/leads | tar -tf -` lists 275 entries cleanly;
+  the shift_coordinate_constant2_kill lead tree (lot 4) present with page and
+  evidence at the pin.
+- **Subscription table: PASS (EMPTY).** `fractal radio subs` prints the header
+  row only.
+- **Inbox: 1 total, sealed.** Sole message UUID `143BA9B4` (main.collatz.g2p,
+  priority 7, subject "Re: breach resolved - proceeding", 2026-07-31T03:32:58Z)
+  — already UUID-logged at 80.2; subject marks it not KILL/STOP, so it stays
+  unread. No new arrivals this iteration.
+- **Seed integrity: PASS.** `grep -rn '{{' steps/` exit 1 (no output) — no
+  unfilled slots.

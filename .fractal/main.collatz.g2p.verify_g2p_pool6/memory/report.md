@@ -23,6 +23,9 @@ updated: 2026-07-31T03:46:35Z
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index.md`
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/evidence/_index.md`
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/evidence/main.py`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/_index.md`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/evidence/_index.md`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/evidence/main.py`
 
 ## Independence
 
@@ -75,6 +78,17 @@ whose inventory is preserved at
 No working-tree `math/` byte was read. The subscription table printed `[]` at
 PLAN and EXECUTE entry. The only inbox row was still unopened UUID `143BA9B4`;
 there were no new arrivals.
+
+Before lot 4 was read, the fourth PREPARE again printed a committed-clean
+worktree, no `MERGE_HEAD`, conflict marker, or merge commit; the merge-base
+against `main.collatz.g2p` was still the unmoved pin; `git cat-file -e`
+resolved the pin; and `git archive` listed the frozen
+`shift_coordinate_constant2_kill/` tree. EXECUTE extracted only that tree into
+fresh node scratch; its three-file inventory is
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/frozen_inventory.txt`.
+The subscription table printed `[]`. The sole inbox row remained unopened UUID
+`143BA9B4`, with no new arrival. No working-tree `math/` byte or post-freeze
+successor lead was read.
 
 ## Harness index
 
@@ -174,6 +188,44 @@ segment at \((D,H,C,d,b)=(14,22,4483901,2,4691627)\); the
 `drop-endpoint-shift` mutation makes its true \(H\)-ledger fail. Both exit
 nonzero.
 
+Lot 4 additions:
+
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot4_r3_constant2_kill/README.md`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot4_r3_constant2_kill/verify.py`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot4_r3_constant2_kill/run_all.sh`
+
+Exact rerun:
+
+```sh
+python3 -m venv .fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv
+PYTHON=.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv/bin/python \
+  bash .fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot4_r3_constant2_kill/run_all.sh
+```
+
+The command-line bounds are depth-word length \(12\), forced depth-2 attack
+length \(64\), sustaining depth \(6\), \(0\le M\le8\), and
+\(1\le v\le9\). It uses arbitrary-precision integers and `Fraction` only.
+The final printed run is
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/lot4_harness.log`.
+
+The author uses one random 1536-bit truncated word, random constructed
+sustaining points and capital states, and three selected multipliers per
+denominator. The disjoint route enumerates every true depth prefix through
+length 12 using repeated modular halving, compares complete finite sustaining
+truth tables, and decomposes the complete rational-tail digit automaton for
+every \(3^v\) in the bound. It also forces the exact integer recurrence from
+all 4,062 enumerated odd sources, the opposite direction from the reverse
+construction.
+
+The pinned twin witness uses word `(1,1)`:
+\((P_N,b,b^-,P_{N+1})=(3,1,2,9)\), hence
+\((u,u^-) = (-4/9,-5/9)\), while the frozen page's right side is \(2/9\).
+The harness finds the same mismatch on all 8,188 tested states. Its three
+mutations are also discriminating: `renewal-plus` fails on `(word,d') =
+((1,1),1)`; `offset-m-plus-two` fails on
+\((M,s,u)=(0,2,8\bmod128)\); and `group-exponent-minus-one` fails at \(v=2\).
+The aggregate requires all three mutation processes to exit nonzero.
+
 ## Lot 1 (parity_transfer_law) — restatement
 
 The page works only on the filed gap-one depth alphabet
@@ -271,7 +323,7 @@ Named patterns:
   the gap-one and depth-\(\{1,2\}\) inventory. No conclusion is exported to
   unrestricted depth words.
 - **Reproducibility notes: pass.** From extracted committed bytes,
-  `/Users/aturner/.pyenv/versions/plasma/bin/python main.py` printed exactly:
+  `python3 main.py` printed exactly:
   `PARITY TRANSFER PASS: 5 words, 1610 exact law transitions`,
   the artifact line, the independent 1,610-transition line, and
   `EVIDENCE PASS`; exit 0. The regenerated JSON contains 1,610 twin checks,
@@ -805,3 +857,289 @@ contrapositive all survived symbolic re-derivation, a true all-odd mutation
 witness, and the bounded exact superset search. This establishes no density
 ceiling and no extinction theorem; clause (H) remains outside the lot. This
 verifier asserts no tier move.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — restatement
+
+On the filed gap-one depth alphabet, the page uses
+\[
+\begin{aligned}
+D_{N+1}&=D_N+d_N,&
+H_{N+1}&=H_N+1+d_{N+1},\\
+C_{N+1}&=3^{d_N}C_N+2^{H_N},&
+b_N&=[C_N2^{-H_N}]_{3^{D_N}},
+\end{aligned}
+\]
+with \(d_N,d_{N+1}\in\{1,2\}\), positive canonical \(b_N\), and
+\[
+A_N=3^{d_N}b_N+1,\quad P_{N+1}=3^{D_{N+1}},\quad
+e_N=1+d_{N+1}.
+\]
+
+Section 1 defines \(u_N=-A_N/P_{N+1}\in\mathbb Z_2\). It asserts:
+
+- \(v_2(u_N)=v_2(A_N)\), so \(u_N\) is even exactly when \(b_N\) is odd;
+- the least correction is \(j_N=u_N\bmod2^{e_N}\), and
+  \(b_{N+1}=-P_{N+1}(u_N\mathbin{\gg}e_N)\);
+- \(b_{N+1}\bmod2\) is bit \(e_N\) of \(u_N\), so prospective depth 1 and
+  depth 2 availability are bits 2 and 3; and
+- the exact renewal is
+  \[
+  u_{N+1}=u_N\mathbin{\gg}e_N-3^{-D_{N+2}}.
+  \]
+
+Section 2 fixes a state \((u_0,M)\), calls it \(s\)-sustaining when \(s\)
+successive depth-2 moves retain odd representatives, and asserts the exact
+reverse fiber
+\[
+u=8\bigl(u'+3^{-(M+2)}\bigr)+r,\qquad r\in\{0,2,4,6\}.
+\]
+Consequently,
+\[
+u_0\text{ is \(s\)-sustaining}
+\iff
+u_0\equiv8\,3^{-M}+2\sigma\pmod {2^{3s+1}},
+\]
+where the first \(s\) base-8 digits of \(\sigma\) lie in
+\(\{0,1,2,3\}\). The infinite sustaining set and traveling fixed point are
+\[
+C(M)=8\,3^{-M}+2K,\qquad
+K=\left\{\sum_{k\ge0}\sigma_k8^k:\sigma_k\in\{0,1,2,3\}\right\},
+\qquad u^*=8\,3^{-M}.
+\]
+The capital is the number, possibly infinite, of initial allowed base-8
+digits of \((u-8\,3^{-M})/2\). The page further says that arbitrary finite
+runs form residue classes and no fixed modulus decides infinite sustainment.
+
+Section 3's main theorem says that no all-odd word is eventually constant
+depth 2; equivalently every infinite all-odd word contains depth 1 infinitely
+often. Its proof intersects \(C(M)\) with the reachable rational state
+\[
+\frac{u-8\,3^{-M}}2=-\frac{c}{3^M},
+\]
+passes to a periodic base-8 tail, identifies the allowed digits with a
+multiplicative coset lying in the open lower half modulo \(3^v\), and uses
+\(-1\in\langle8\rangle\bmod3^v\) to contradict that containment.
+
+The audited section also contains explicit scope assertions. In particular,
+its “Twin” bullet defines
+\[
+b^-=3^{D_N}-b_N,\qquad
+A^-=3^{d_N}b^- -1
+\]
+and displays \(u^-\equiv-u-2/P_{N+1}\). That displayed identity is part of
+the frozen claim surface even though the bullet then disclaims a twin theorem.
+Sections 4–5, including the known §5 defect, are outside this lot.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — checklist
+
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: pass for U, C, and the main theorem.**
+  These are pointwise algebraic statements. The theorem treats every reduced
+  denominator exponent, including \(v=0\) and \(v=1\), rather than discarding
+  exceptional tails.
+- **Induction presupposing termination: not applicable.** The finite-\(s\)
+  reverse induction has a fixed length. The group induction is on \(v\), not
+  on an orbit's stopping time.
+- **Probabilistic or averaging heuristic as proof: pass.** Random author
+  checks are evidence only. The claimed core results have exact algebraic
+  proofs, and the verifier used no distributional assumption.
+- **Circular use of a Collatz-equivalent statement: pass.** The proof uses
+  the filed recurrence, finite residue arithmetic, rational periodicity, and
+  an elementary unit-group identity; it does not assume L528 or convergence.
+- **Exceptional sets dropped: pass for the main theorem.** Negative and
+  nonnegative integer tails are separated at \(v=0\); \(v=1\) is checked
+  directly; cancellation of powers of 3 is retained by reducing to \(3^v\).
+  The twin error below is an algebraic error, not an exceptional-set issue.
+- **2-adic conjugacy misuse: pass.** Section 2 explicitly admits
+  non-reachable infinite points in \(\mathbb Z_2\). Section 3 does not
+  transport their existence to integers: it intersects with the exact
+  reachable negative rationals and proves that intersection empty.
+- **Finite verification overreach: pass for the universal mathematics.**
+  The finite \(v=2,\ldots,9\) author checks are not used to infer the group
+  lemma; the displayed primitive-root argument is universal. The verifier
+  independently supplied an induction valid for all \(v\).
+- **Relaxed/averaged convergence standing for an orbit: not applicable.**
+  No convergence or density surrogate enters the proof.
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system extension or model classification occurs.
+- **Finite instances asserted uniform over an infinite family: pass for the
+  core claims.** The constants in U/C are symbolic in \(M,N\), and the
+  identity \(-1\in\langle8\rangle\bmod3^v\) is proved for every \(v\), not
+  extrapolated from the gate's eight instances.
+- **Consequence sentences: fail.** The availability-bit consequences, the
+  existence of non-reachable sustaining points, the finite-run residue
+  classes, the fixed-modulus obstruction, and the main theorem's equivalence
+  survived. The explicit twin-coordinate consequence does not: the page's
+  own definitions give \(u^-=-1-u\), and its displayed alternative already
+  disagrees modulo 2. “No twin claim is made” does not retract the formula
+  immediately preceding it.
+- **Sequence inventory bounds: pass.** The theorem is fenced to the
+  gap-one depth-\(\{1,2\}\) inventory. “Eventually all 2” is negated exactly
+  by “1 infinitely often” on that two-letter infinite inventory.
+- **Reproducibility notes: mixed, with one coverage failure.** A fresh
+  60-second-bounded run of the extracted author gate printed the committed
+  U/C/T lines exactly and exited 0. Its F/G lines concern §§4–5 and were given
+  no weight. The larger historical counts claimed in §§1–2
+  (1,985/1,990 checks, 1,000-hop fixed point, 20/20 elements, and
+  400+232 capital states) have no runnable artifact or rerun command in the
+  frozen tree, so they receive no evidentiary credit. More importantly, the
+  committed gate has no twin-coordinate leg and stays green on the false
+  displayed identity.
+- **Full verdict spelling: pass.** The final section carries the required
+  full token once.
+- **Certified-bracket functions fail loudly: not applicable.** Neither the
+  author nor verifier uses a capped numerical enclosure in §§1–3.
+- **Harness leg with no failing input: pass.** The exact twin input
+  `(1,1)` fails the page formula. The independent mutation inputs are
+  `((1,1),d'=1)` for U3, \((M,s,u)=(0,2,8\bmod128)\) for C, and \(v=2\)
+  for the group exponent; all three mutation processes exit nonzero.
+
+The neighboring ensemble-dedup discipline is inapplicable. The neighboring
+own-clause evidence discipline fails at the twin sentence: the author gate has
+no leg capable of turning red on it. The independent keeper leg supplies that
+missing test and exhibits the actual failure.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — weakest steps
+
+1. **Exact shift and renewal.** Put \(P=P_{N+1}\), \(e=e_N\), and
+   \(j=u_N\bmod2^e\). Since \(P\) is odd,
+   \(j=[-A_NP^{-1}]_{2^e}\), and with
+   \(s=(u_N-j)/2^e\),
+   \[
+   \frac{A_N+jP}{2^e}=-Ps.
+   \]
+   The left side is the canonical next representative: its numerator is
+   divisible by \(2^e\), and \(0<A_N+jP<2^eP\). Thus
+   \(b_{N+1}=-Ps\), and reducing modulo 2 reads bit \(e\) of \(u_N\).
+   Finally
+   \[
+   -\frac{3^{d_{N+1}}b_{N+1}+1}
+           {3^{d_{N+1}}P}
+   =s-3^{-D_{N+2}},
+   \]
+   which proves U3 as an exact rational equality embedded in
+   \(\mathbb Z_2\). The disjoint harness checked 16,376 such child hops on
+   every true depth prefix through length 12.
+2. **Reverse fiber and sustaining set.** If \(u'\) is even, then
+   \(u'+3^{-(M+2)}\) is odd. Hence
+   \(u=8(u'+3^{-(M+2)})+r\), \(r\in\{0,2,4,6\}\), is even, has bit 3
+   equal to 1, and shifts back to \(u'\). Conversely an even \(u\) with bit
+   3 equal to 1 has unique \(r=u\bmod8\) in that set and a unique even
+   child. Iterating gives digits \(r_k=2\sigma_k\), while
+   \[
+   \sum_{k\ge0}8^{k+1}3^{-(M+2k+2)}
+   =8\,3^{-M}.
+   \]
+   Terms beyond \(s-1\) vanish modulo \(2^{3s+1}\), proving both directions
+   of C1 and the C3 digit count. The finite truth-table reproduction compared
+   2,696,328 even residues for every \(0\le M\le8\), \(s\le6\), with
+   49,140 sustaining residues, and checked 2,359,296 capital values.
+3. **Rational-tail exclusion.** A reachable pure-2 state yields
+   \(z=(u-8\,3^{-M})/2=-c/3^M<0\). After reduction write
+   \(z=-c'/3^v\), \(0<c'<3^v\). Its base-8 digit recurrence sends
+   \[
+   c'\longmapsto\frac{c'+a3^v}{8},
+   \qquad
+   a\equiv-c'(3^v)^{-1}\pmod8,
+   \]
+   so the numerator states form the finite permutation
+   \(c'\langle8\rangle\); a periodic tail is therefore exact, not heuristic.
+   The digit block equals \(D=c'(8^p-1)/3^v\), and all digits at most 3
+   would put the whole coset in \(0<c<3^v/2\). For \(v=1\),
+   \(8\equiv-1\pmod3\). For \(v\ge2\),
+   \[
+   8^{3^{v-2}}\equiv-1\pmod {3^v};
+   \]
+   the base \(v=2\) is \(8\equiv-1\pmod9\), and cubing the congruence
+   lifts it from \(v\) to \(v+1\). Thus every coset contains both \(c\)
+   and \(3^v-c\), which cannot both lie in the open lower half. The complete
+   bounded digit-automaton attack checked all 19,682 unit numerator states
+   and all 25 cycles for \(v\le9\), not selected cosets.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — strongest attack
+
+The load-bearing failure is in the frozen §3 “Twin” consequence. Use exactly
+the quantities displayed there. Since \(P_{N+1}=3^{d_N}P_N\),
+\[
+\begin{aligned}
+A^-&=3^{d_N}(P_N-b_N)-1\\
+   &=P_{N+1}-(3^{d_N}b_N+1)
+     =P_{N+1}-A_N.
+\end{aligned}
+\]
+Therefore the natural twin coordinate is
+\[
+u^-=-\frac{A^-}{P_{N+1}}
+   =-1+\frac{A_N}{P_{N+1}}
+   =-1-u.
+\]
+The frozen page instead gives \(-u-2/P_{N+1}\). The difference between the
+correct value and the displayed one is
+\[
+\frac{2-P_{N+1}}{P_{N+1}},
+\]
+an odd 2-adic unit because \(P_{N+1}\) is odd. Thus the two expressions are
+not even congruent modulo 2, let alone equal in \(\mathbb Z_2\).
+
+The smallest harness witness is the state from depth word `(1,1)`:
+\[
+P_N=3,\quad b=1,\quad b^-=2,\quad P_{N+1}=9,\quad
+A=4,\quad A^-=5.
+\]
+It gives
+\[
+u=-\frac49,\qquad u^-=-\frac59,\qquad
+-u-\frac2{P_{N+1}}=\frac29.
+\]
+Modulo 2 the true \(u^-\) is odd and the displayed right side is even. The
+harness reproduced the mismatch on all 8,188 enumerated true states. This is
+not an attack on an unstated twin theorem: it directly falsifies an explicit
+identity on the audited page, and the consequence-sentence rule prevents the
+following disclaimer from erasing it.
+
+The strongest attacks on the plus-lane core did not break it. Exact forward
+integer forcing from 4,062 odd sources found maximum observed pure-2 run 12
+and no cap-64 survivor; this is counterexample search, not proof. The
+exhaustive finite C tables, exact rational identities, universal group
+induction, complete bounded digit automata, and three red mutations all
+agreed with U1–U3, C1–C3, and the main no-eventual-2 theorem.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — dependency check
+
+The filing-time read was only:
+
+```sh
+git show main.collatz.g2p:math/lemmas.md
+```
+
+The compact row audit is
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/dependency_check_lot4.log`.
+Every L-row cited in frozen §§1–3 is byte-identical at the pin and live
+parent: L34 proved/tier 1, L146 proved/tier 1, L147 proved/tier 1, L260
+proved/tier 2, L261 proved/tier 2, L528 open/no tier, and L545 proved/tier 0.
+L34 is a ghost identification target; L146/L147 are sign-site scope; L260/L261
+are wall-compatibility fences; L528 is the target; and L545(d) is explicitly
+the pointwise-method fence. None is consumed as a premise, so the tier-0 L545
+row does not fail (e).
+
+The sole premise-bearing cross-reference is the parity-transfer law, batch
+lot 1. Lot 1 was verified first and passed its docket statement; lot 4 then
+re-derived its needed one-hop identity directly, so the ordering is
+dependency-before-consumer and there is no citation cycle. The budget lead is
+only a consequence-label cross-reference. No cited ledger row moved, so no
+dual reading is needed. The post-freeze successor and replacement of §5 are
+outside this lot and were not read.
+
+## Lot 4 (shift_coordinate_constant2_kill §§1–3) — verdict
+
+**refuted-as-stated.** The plus-lane shift coordinate, renewal, exact
+sustaining set, capital formula, and theorem excluding eventually constant
+depth 2 all survived the refutation attempts. But frozen §3 explicitly states
+a twin-coordinate identity that its own definitions contradict, already
+modulo 2, and the author gate has no leg for that sentence. Therefore the
+candidate proof does not close at the whole frozen section's stated strength.
+Sections 4–5 play no role in this finding. This verifier asserts no tier move.
