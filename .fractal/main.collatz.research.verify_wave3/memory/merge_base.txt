@@ -1,0 +1,3 @@
+iteration 78.1 (first PREPARE)
+merge-base HEAD vs main.collatz.research: db7d3fb5d358295e5e49e1f8e8e678aa54331423
+recorded from: git merge-base HEAD main.collatz.research
