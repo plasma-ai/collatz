@@ -1,9 +1,9 @@
 ---
 name: frontier
 desc: >
-  The open theorem in its sharpest coordinate, the un-run probe, the
-  settled negatives never to re-walk, staged promotion candidates, and
-  pose material for the next plan.
+  The open theorem in its sharpest coordinate, the next pose material,
+  the settled negatives never to re-walk, and the staged promotion
+  candidates.
 tags: []
 sources: []
 created: 2026-07-31T15:24:42Z
@@ -12,72 +12,94 @@ updated: 2026-07-31T15:24:42Z
 
 # frontier
 
-## The open theorem (GAP B's density form, sharpest current coordinate)
+## The open theorem (GAP B, sharpest current coordinate: the seed window)
 
-Pointwise on the adaptive aperiodic all-odd class, either
+The (T6) identity (route page, candidate rung, six agreeing code paths)
+relocates GAP B's event onto a FIXED 2-adic object: `b_N` is even iff the
+seed ν's digit at the first gap position after block N is 1. So GAP B is
+now: *on every residual enemy word, ν has a 1-digit at infinitely many gap
+positions* — or the density form via the criticality weld (route page
+(T8)): no seed whose 1-digits eventually avoid its own gap windows
+sustains `k_j/j ≥ p*`, the avoidance set having tape density approaching
+`1 − 1/log₂3 ≈ 0.369` from below.
 
-    limsup_n (K_n + 3 X_n)/n < c* = 1.2570677481087286...
+The MINIMAL sufficient target is weaker than GAP B ((T8)): `supp(ν)`
+infinite kills (DICT's realizability IFF), GAP B is its gap-window
+disjunct, the pincer's open `t_j ≠ 0` i.o. lead its odd-run disjunct.
+Either disjunct closes the door; the disjunction is the cheapest true
+target. The class-reading fork ((T8c)) is in the parent's hands via the
+staged door proposal: read over words, GAP B is a priori strictly stronger
+than the kill; read over realizable words, GAP B's statement is false
+pointwise on its own class (supp finite ⟹ b_N odd eventually) and IS the
+kill in disguise.
 
-or X_n = o(n) plus an independent cap on K_n — equivalently a
-coherence/pricing theorem on the funded-rail bit stream (the beta bit,
-route page (T3b) R2) at capital-2 22 hops. The banked brick (mod-2^k
-relaxed automata bound exactly 1 at every k) excludes every finite-modulus
-route to it; PT's nonclosure prices each lookahead at e+4 bits. The
-strictness source must be infinite coherence loss in the correction/refill
-stream — positivity/Archimedean coupling remains the only named candidate.
+The prior capital-coordinate form stands unchanged on the route page
+(limsup (K+3X)/n < c*, or X = o(n) + a K cap); the capital obstruction
+(the undecided capital-2 cell, the zero-gain family) is untouched.
 
-## The un-run probe (next plan's first candidate)
+## Next pose material (first: the odd-run/realizer-growth axis)
 
-Whether R3's coset-symmetry mechanism transports to (C-cage). Orientation
-(from the convergence record, not a verdict): R3 kills the infinite pure-2
-tail because that tail has a single traveling point 8·3^{−M} and the state
-is a rational with 3-power denominator — eventually periodic base-8
-digits, then −1 ∈ ⟨8⟩ mod 3^v. A mixed word has no traveling point unless
-its depth pattern is eventually periodic (the L260/L261 aperiodic wall,
-where the filed successor PP-COS-ESC is posed only for periodic patterns).
-(C-cage) — every non-ride 22 hop sits at v2(b²−1) ∈ {3,4} — is a new hard
-constraint on the same game and may sharpen R3 itself; untested.
+1. **A growth law for the minimal realizer `n_min(j)` on words holding
+   `k_j/j ≥ p*`** — the odd-run disjunct, exactly where (T9)'s exhaustive
+   census measures the class paying: `t_j ≠ 0` at ~60% of blocks, seed
+   bit-length slope ~0.999, and NO integer-realized stretch of ≥ 16
+   blocks carries a single depth-2 letter (identical at eight 50-block
+   samples to 400 blocks). Sign site unchanged (`x^min + 1`); wall
+   pricing inherited from (T6)'s pointwise form. N5 bounds ambition:
+   digit geometry alone cannot finish; the growth law must consume NT or
+   the margin account.
+2. The beta-stream pricing thread stands (route (T3b) R2) — untouched
+   this swing, red fixtures now: trivial word (ν = 1) and
+   constant-depth-2 word (ν = −5), NOT the zero-gain family (domain
+   verdict, below).
+3. Deciding inhabitedness of the self-aligned non-integral class at
+   density ≥ p* — settles which door reading is live; infinite-horizon,
+   census-immune; poorer value per dollar than item 1.
 
-## Settled negatives (never re-walk; recorded on the route page)
+## Settled negatives (never re-walk; filed on the route page)
 
-- W = 3A − φ₀ + φₙ + L is an identity: bounding W is the adjacency bound
-  restated, not a reduction to a scarce resource.
-- The zero-gain family (φ≡1, j≡2, X=n, W=3n) meets the whole demand by
-  correction steering at zero literal fuel; it is the mandatory red
-  fixture for any candidate supply inequality.
-- Capital-blindness brick: no forcing/dead-cylinder law conditioned on
-  rail capital reaches (H) — the family sits in the one undecided
-  capital-2 cell (twin capital 2–3 throughout).
-- Twin mirror ledger cannot bite: N11/n ≤ 1−p, and N11 = 0 on the
-  zero-gain family. The two rails are never funded at the same index.
-- Also rejected: bounding K alone; charging X by its freed bits (no
-  conserved account); the cone cap (prices ride length, not reset
-  frequency); one-hop census transitions (fence-illegal; opposite
-  completions exist); bounded horizons and periodic cores (banked bricks);
-  finer-modulus decision tables at capital 2 and composed automata on the
-  beta stream (same mod-2^k brick).
+- (T7) R3's coset symmetry does NOT transport to (C-cage): exact breaking
+  hop 593→4615 after caged 41→593; depth-1 hops change radix 8→4 and
+  inject a prefix-dependent source term `−3^{−M}/2`; defect −4619/26244.
+  Universal form is prose judgment only; reopening = a normalization
+  surviving depth-1 hops.
+- The zero-gain family CANNOT red-test any fixed-origin/seed coordinate:
+  it specifies a local PT state with no fixed-origin ν ((T6b) domain
+  verdict), and it is exhaustively unreachable from the corner origin
+  across the tight half of its D-range (0 hits in 1,346,557 words over 29
+  (n,D) cells, n ≤ 12, congruence form, positive controls found).
+  Reopening = an origin-reachability certificate; counting stops
+  forbidding one only above D = 1.440·K0. It remains the mandatory red
+  fixture for LOCAL-CAPITAL mechanisms.
+- No pose may squeeze M2's p* floor against N3's tape-density bound: the
+  criticality weld shows they are ONE inequality in two coordinates
+  (exact, per-index); the squeeze is a tautology.
+- The (T6) identity supplies NO frequency theorem and no W bound: it
+  reconstructs every b_N and every (T1) counter, but the parity event's
+  quantifier is untouched. The self-aligned class (supp(ν) eventually
+  inside parity-1 positions) is excluded by NO banked theorem.
+- Prior negatives stand: W-bounding is an identity, not a reduction;
+  capital-conditioned laws never reach (H) (capital-blindness brick);
+  twin mirror ledger cannot bite; one-hop census transitions are
+  fence-illegal; bounded horizons, periodic cores, finite-modulus
+  surrogates of ν — all brick-excluded.
 
-## Staged promotion candidates (for the next PLAN to price; leaf mints nothing)
+## Staged promotion candidates (next PLAN prices; leaf mints nothing)
 
-- **Mature:** the (T1) ledger + (T3) decision boundary package (three
-  disjoint code paths agree — attack driver, convergence checker, resolve
-  checker — four gate mutations plus three checker mutations fire;
-  REVIEW's fourth path also reproduced it). If the parent wants a claim
-  row, the statement is (T3)'s theorem with (T1) as its ledger corollary;
-  radio the parent for a mint decision — never self-mint.
-- Held back: (T4)'s brick (prose judgment — the quantifier ranges over an
-  informal argument class; maturity blocker is stated on the page) and
-  (T3b)'s beta law (needs an independent adversarial pass before it is
-  promotion material).
-
-## Pose material for the next plan
-
-1. R3-transport-to-(C-cage) probe (above) — cheapest first swing.
-2. Beta-stream pricing attempts, with the zero-gain family as the first
-   red fixture and the exchange driver re-run before any theorem spend.
-3. If the capital coordinate is judged exhausted, the honest fork is a
-   new coordinate (what the correction stream j_i costs the adversary in
-   fixed-origin rational coherence — the attack's obstruction audit names
-   fixed-origin coherence as the missing input), not a wall filing: the
-   route's reopening condition is stated and nothing here meets the
-   walled-door standard.
+- **Mature — the (T6) window transfer identity:** six agreeing code paths
+  (attack driver with 3 witness mutations; converge's orbit-native
+  auditor with 4 firing mutations; resolve's brute-force-minima fifth
+  path with 2; review's integer-orbit sixth path with 2; plus two full
+  hand re-derivations), pencil fixture on record, prior-art honesty
+  stated (Theorem D specialization; increment = the DICT/GAP-B weld and
+  the window bookkeeping). Radio the parent for a verify-child/mint
+  decision — never self-mint.
+- **Mature — the (T1)+(T3) package** (unchanged staging: three disjoint
+  code paths, seven firing mutations, audit SURVIVED twice). Mint request
+  owed to the parent at COMMIT.
+- **(T8) target repricing:** proved at the rung of its weakest input;
+  promotion follows (T6)'s fate plus DICT's (parent's chain). The door
+  proposal is the actionable half — parent's pen.
+- Held back: (T9) census (computational evidence, one onset one horizon —
+  ground, never promotable); (T7)'s universal clause (prose judgment);
+  (T3b) beta law (still wants an independent adversarial pass).
