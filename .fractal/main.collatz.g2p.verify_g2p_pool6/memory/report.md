@@ -20,6 +20,9 @@ updated: 2026-07-31T03:46:35Z
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/evidence/util/parity_transfer.py`
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/evidence/util/independent_check.py`
   - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/evidence/output/parity_transfer.json`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index.md`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/evidence/_index.md`
+  - `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50:math/spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/evidence/main.py`
 
 ## Independence
 
@@ -60,6 +63,19 @@ showed one arrival: UUID `143BA9B4`, sender `main.collatz.g2p`, priority 7,
 subject `Re: breach resolved - proceeding`. It was not a KILL/STOP subject and
 was not opened, replied to, or acted on. Inbox UUID log: `143BA9B4` (unopened).
 
+Before lots 2–3 were read, the third PREPARE repeated all four isolation
+commands: `git status` was committed-clean with no `MERGE_HEAD`, conflict
+marker, or merge commit; `git merge-base HEAD main.collatz.g2p` again printed
+the unmoved pin `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`;
+`git cat-file -e` resolved that commit; and `git archive` listed the frozen
+lead tree. EXECUTE then made a fresh, narrower archive of only
+`all_odd_archimedean_budget/` and the notation-only `parity_transfer_law/`,
+whose inventory is preserved at
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/frozen_inventory.txt`.
+No working-tree `math/` byte was read. The subscription table printed `[]` at
+PLAN and EXECUTE entry. The only inbox row was still unopened UUID `143BA9B4`;
+there were no new arrivals.
+
 ## Harness index
 
 - `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot1_parity_transfer/README.md`
@@ -79,7 +95,7 @@ fixed-seed random representatives of at most 256 bits plus deterministic
 boundary families, and finite carrier/lift censuses. It uses Python
 arbitrary-precision integers only, with no floats. The printed run is preserved
 at
-`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/harness_run.log`.
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/prev/80_2_execute_complete/harness_run.log`.
 
 The author's route uses five `P/Q` macro words and modular inversion, followed
 by a second implementation that scans correction candidates. The verifier's
@@ -107,6 +123,56 @@ The legs and their concrete red inputs are:
 
 The aggregate script first requires the unmutated run to pass, then runs the
 two mutations as separate processes and requires both nonzero results.
+
+Lot 2 additions:
+
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot2_m1_carrier_census/README.md`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot2_m1_carrier_census/verify.py`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot2_m1_carrier_census/run_all.sh`
+
+Exact rerun:
+
+```sh
+python3 -m venv .fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv
+PYTHON=.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv/bin/python \
+  bash .fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot2_m1_carrier_census/run_all.sh
+```
+
+The command bounds the exhaustive word search at length 10 and uses integers
+only. Its final printed run is
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/lot2_harness.log`.
+The author's route evaluates 32 abstract residue cells with modular inverses;
+the disjoint route enumerates every true depth word, advances exact
+\((D,H,C)\), and computes canonical representatives by repeated modular
+halving. It realizes all 64 phase-resolved odd cells and checks 128 true
+transitions before projecting. The `flip-cell` mutation changes concrete cell
+\((1,0,1)\); `phase-dependent` changes only phase-resolved cell
+\((1,2,1,d'=2)\). Both exit nonzero.
+
+Lot 3 additions:
+
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot3_m2_margin_bound/README.md`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot3_m2_margin_bound/verify.py`
+- `.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot3_m2_margin_bound/run_all.sh`
+
+Exact rerun:
+
+```sh
+python3 -m venv .fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv
+PYTHON=.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/venv/bin/python \
+  bash .fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot3_m2_margin_bound/run_all.sh
+```
+
+The command explicitly bounds \(n\le14\), \(D_0\le24\), and
+\(0\le m_0\le8\); it uses integers and `Fraction` only in every logical
+comparison. Its final printed run is
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/lot3_harness.log`.
+The author follows one pinned onset; the disjoint route enumerates the full
+abstract word space on the stated finite grid and compares powers of 2 and 3.
+The `constant-minus-one` mutation fails on an actual all-odd supercritical
+segment at \((D,H,C,d,b)=(14,22,4483901,2,4691627)\); the
+`drop-endpoint-shift` mutation makes its true \(H\)-ledger fail. Both exit
+nonzero.
 
 ## Lot 1 (parity_transfer_law) — restatement
 
@@ -345,3 +411,397 @@ negative clause is warranted only in its stated carrier-specific sense; no
 general finite-automaton impossibility or downstream G2-prime kill is obtained.
 This verifier asserts no tier move: the frozen lead remains author-recorded
 until the commissioning chain grades and adopts the report and keeper leg.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — restatement
+
+The map convention is the same filed gap-one corner as lot 1:
+\(d_N,d_{N+1}\in\{1,2\}\),
+\[
+D_{N+1}=D_N+d_N,\qquad
+H_{N+1}=H_N+1+d_{N+1},\qquad
+C_{N+1}=3^{d_N}C_N+2^{H_N},
+\]
+with \(b_N=[C_N2^{-H_N}]_{3^{D_N}}\) the positive canonical
+representative. Restrict to odd \(b_N\). For each source cell
+\[
+(d_N,\ D_{N+1}\bmod2,\ b_N\bmod16)
+\]
+the clause classifies which of \(d_{N+1}=1,2\) makes \(b_{N+1}\) odd.
+It asserts the displayed both/only-1/only-2/dead table, a
+\([2,2,2,2]\) split in each of its four blocks, and the load-bearing
+projection assertion that the two mod-4 conductor phases over each parity
+always agree.
+
+The two labeled numerical results are:
+
+- (M1a) the 32 uniform carrier cells have offspring histogram
+  \(0^8,1^{16},2^8\), hence mean exactly \(1\), called “exactly critical”;
+- (M1b) each next-depth letter is admitted by exactly 16 cells, called
+  “exactly depth-symmetric.”
+
+The clause also makes explicit dynamical consequence claims: the mean-one
+census is said to be why no bounded-horizon forcing lemma can exist and why
+survival is not sustainable, while depth symmetry is said to prevent the
+parity constraint from supplying a deep-letter bias. Those sentences are part
+of the audited surface under the consequence-sentence rule. Clause (H), its
+measurements, extinction narrative, bricks, and the composite are outside this
+lot.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — checklist
+
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: pass for the finite census.** All 64
+  phase-resolved odd source cells, hence all 32 projected cells, were realized
+  by actual integer recurrence states and checked.
+- **Induction presupposing termination: not applicable.** No induction or
+  termination premise enters the one-hop table.
+- **Probabilistic or averaging heuristic as proof: fail on the consequence
+  sentences.** Mean offspring under uniform weighting of source cells is not a
+  branching-process law or an invariant state-occupation measure. It cannot
+  decide infinite survival or long-run letter density.
+- **Circular use of a Collatz-equivalent statement: pass.** The census uses
+  only finite recurrence and congruence calculations.
+- **Exceptional sets dropped from density arguments: pass for the census;
+  fail for its dynamical reading.** No residue cell is omitted, but no theorem
+  makes actual tail visits uniform over those cells.
+- **2-adic conjugacy misuse: pass for the one-hop table.** It is a finite
+  integer calculation. The dynamical consequence instead fails earlier
+  because the carrier omits destination residues.
+- **Finite verification overreach: fail only in the stated infinite
+  consequence.** Finite exhaustion legitimately proves a finite table; it
+  does not prove an assertion about every horizon of an unclosed carrier.
+- **Relaxed/averaged convergence standing for the actual orbit: fail on
+  “survival is not sustainable.”** The page itself imports lot 1's warning
+  that the fixed carrier is not a closed dynamics, yet reads the uniform
+  mean-one projection dynamically.
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not applicable.** There is no
+  axiom-extension classification.
+- **Finite instances asserted uniform over an infinite family: fail on the
+  consequence, not the table.** The 32-cell universal quantifier is finite and
+  exhausted; the inferred infinite-time uniformity has no transition theorem.
+- **Consequence sentences: fail.** Two transition completions preserving every
+  one-hop admission set give opposite survival and density behavior.
+- **Sequence inventory bounds: pass.** The depth alphabet and gap-one corner
+  are explicit. The defect is missing transition information, not a widened
+  inventory.
+- **Reproducibility notes: pass for M1.** A fresh, 60-second-bounded archive
+  rerun printed all four \([2,2,2,2]\) blocks, the \(8/16/8\) histogram,
+  mean 1, admissions \(16/16\), `ALL CHECKS PASS`, and exit 0. The illustrative
+  evidence block's rounding mismatch concerns clause (X), outside this lot.
+- **Full verdict spelling: pass.** The final section carries the required full
+  token once.
+- **Certified-bracket functions fail loudly: not applicable.** M1 uses no
+  certified numerical enclosure.
+- **Harness leg with no failing input: pass.** Cell \((1,0,1)\) and the
+  phase-sensitive input \((1,2,1,d'=2)\) make the two seeded mutations fail.
+
+The neighboring ensemble-dedup discipline is inapplicable because no ensemble
+significance test is made. The neighboring own-clause evidence discipline
+bites at the pin: the gate has red-capable legs for the census, but no leg or
+argument that can distinguish the dynamical consequence from its negation.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — weakest steps
+
+1. **Mod-4 to mod-2 collapse.** The verifier enumerated every true depth word
+   through length 10, advanced the exact \(D,H,C\) recurrence, and computed
+   \(b\) by repeated modular halving rather than inversion. This realized every
+   cell \((d,D_{next}\bmod4,b\bmod16)\) with odd \(b\). For each cell both
+   next depths were stepped by the true recurrence. The outputs at phases
+   \(r\) and \(r+2\) agreed for every \(r\in\{0,1\}\); projection is therefore
+   licensed.
+2. **Exact census arithmetic.** The projected blocks reproduced verbatim:
+   \[
+   \begin{array}{c|c|c|c|c|c}
+   d&D\bmod2&\mathrm{both}&\mathrm{only}\ 1&\mathrm{only}\ 2&\mathrm{dead}\\
+   \hline
+   1&0&1,11&3,9&7,13&5,15\\
+   1&1&7,9&1,15&11,13&3,5\\
+   2&0&9,11&1,3&13,15&5,7\\
+   2&1&3,13&5,11&9,15&1,7
+   \end{array}
+   \]
+   Thus \(8\) cells have 0 children, \(16\) have 1, and \(8\) have 2:
+   \((0\cdot8+1\cdot16+2\cdot8)/32=1\). Counting each admitted label gives
+   \(16\) and \(16\).
+3. **From one-hop counts to dynamics.** This is the first unsupported step.
+   The census contains allowed labels at a source but neither
+   \(b_{N+1}\bmod16\) nor its higher precision, hence no destination cell and
+   no occupation law. Mean under uniform source weighting is not preserved
+   along a tail. Nothing in M1a/M1b bridges that missing information.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — strongest attack
+
+The direct-integer reproduction did not break a single table cell. It found
+64/64 phase-resolved cells using actual recurrence witnesses, checked 128 true
+transitions, recovered the displayed table, and agreed with a second bounded
+correction scan. The strongest attack therefore targeted the consequence
+sentences rather than the verified census.
+
+Fix all 64 phase-resolved allowed-letter sets produced by the census. Complete
+the missing destination map in two ways while respecting the compulsory
+coordinate update
+\[
+d_{\mathrm{destination}}=d',\qquad
+D_{\mathrm{destination}}\equiv D_{\mathrm{source}}+d'\pmod4.
+\]
+
+- **Survival completion.** The cells \((2,0,9)\) and \((2,2,9)\) are both
+  “both.” Send their depth-2 edges to each other. Send all other admitted
+  edges to structurally compatible dead cells. This gives the infinite
+  depth word \(2,2,\ldots\), with depth-2 density exactly 1.
+- **Extinction completion.** Send every admitted edge to a dead cell having
+  the required destination depth and mod-4 phase. Then every path has at most
+  one edge.
+
+Both completions have exactly the same \([2,2,2,2]\) blocks, the same
+\(8/16/8\) offspring histogram, mean 1, and \(16/16\) letter counts. They
+differ only in the destination data M1 does not record. These are not offered
+as Collatz orbits; they are countermodels to the claimed **entailment** from
+the carrier statistics. They show that the exact census alone implies neither
+the absence of a bounded horizon, nor unsustainable survival, nor absence of a
+deep-letter bias. An additional exact transition/occupation theorem would be
+needed.
+
+This attack is executable in
+`.fractal/main.collatz.g2p.verify_g2p_pool6/harness/lot2_m1_carrier_census/verify.py`;
+the exact rerun is in the Harness index. It checks the survival completion for
+64 horizons and proves by inspection of every completed edge that the
+extinction completion has no path of length two.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — dependency check
+
+The filing-time command was:
+
+```sh
+git show main.collatz.g2p:math/lemmas.md
+```
+
+The compact row audit and pin/live hashes are preserved at
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/dependency_check_lots2_3.log`.
+Every relevant row is byte-identical at the pin and live parent; none is stale.
+The rows named on the frozen budget page are L34 proved/tier 1 (ghost context),
+L260 and L261 proved/tier 2 (periodic-core fences), L528 open (the target),
+L545 proved/tier 0 (an aggregate-method prohibition, context only), L582
+proved/tier 1 (finite-completion boundary context), and L683 proved/tier 1
+(twin context). None is a premise of the M1 table. On the conservative
+foundations reading, L325 is proved/tier 1 and L146/L147 are proved/tier 1.
+
+The only imported mathematical object is PT's notation and one-hop law. Lot 1
+was verified before this lot, with no citation cycle; moreover the disjoint M1
+leg recomputes every transition directly from \(D,H,C\), so the census does
+not ride on an unverified PT implementation. The tier-0 L545 row is not
+consumed. The in-flight correction to clause (H)'s measurements is outside
+this lot and changes no row above, so no dual reading is needed.
+
+## Lot 2 (all_odd_archimedean_budget (M1)) — verdict
+
+**refuted-as-stated.** The finite results themselves survived: the mod-4
+collapse, every table entry, mean offspring exactly 1 under uniform carrier
+weighting, and exact \(16/16\) depth symmetry are correct. The clause
+nevertheless asserts that these facts explain the impossibility of a bounded
+horizon, unsustainable survival, and inability to supply a deep-letter bias.
+The two opposite transition completions show those conclusions are not
+entailed, and the page supplies no missing transition or occupation theorem.
+This is a consequence-surface and averaging-overreach failure, not a
+counterexample to the finite census. No tier action is taken here.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — restatement
+
+At an anchor \(N_0\) in the same depth-\(\{1,2\}\) corner, write
+\(d_i=d_{N_0+i}\) for \(0\le i\le n\) and
+\[
+S=\sum_{i=0}^{n-1}d_i,\qquad
+p=\frac{\#\{0\le i<n:d_i=2\}}n=\frac Sn-1.
+\]
+Put
+\[
+m_0=\lfloor D_{N_0}\log_2 3\rfloor-H_{N_0}.
+\]
+After \(n\) hops the exact ledgers are asserted to be
+\[
+D_{\rm end}=D_{N_0}+S,\qquad
+H_{\rm end}=H_{N_0}+n+S-d_0+d_n.
+\]
+If the endpoint is Archimedean-supercritical,
+\(3^{D_{\rm end}}>2^{H_{\rm end}}\), then
+\[
+p>
+\frac{2-\log_2 3}{\log_2 3-1}
+-\frac{m_0+2}{(\log_2 3-1)n}.
+\]
+The constant is asserted as
+\[
+p^*=\frac{2-\log_2 3}{\log_2 3-1}
+=0.7095112913514\ldots.
+\]
+The working contrapositive says that if every realized prefix density stays
+at most \(p^*-\varepsilon\), the run cannot have more than
+\[
+\frac{m_0+2}{(\log_2 3-1)\varepsilon}
+\]
+hops. Clause (H), all empirical ceilings, and the composite are outside this
+lot.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — checklist
+
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: pass.** The derivation is symbolic for
+  every finite window in the stated alphabet.
+- **Induction presupposing termination: not applicable.** It is a one-window
+  endpoint inequality.
+- **Probabilistic or averaging heuristic as proof: pass.** No distributional
+  premise is used; the density is the exact count in one word.
+- **Circular use of a Collatz-equivalent statement: pass.** Only the displayed
+  ledgers and endpoint power inequality enter.
+- **Exceptional sets dropped from density arguments: pass.** The argument
+  handles both endpoint letters and uses the worst case
+  \(d_n-d_0\ge-1\).
+- **2-adic conjugacy misuse: not applicable.** No 2-adic transport occurs.
+- **Finite verification overreach: pass.** The finite search is adversarial
+  evidence only. Universality comes from the algebraic derivation.
+- **Relaxed/averaged convergence standing for the actual orbit: not
+  applicable.** M2 makes no convergence or extinction assertion.
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not applicable.**
+- **Finite instances asserted uniform over an infinite family: pass.** The
+  constant is independent of \(n,D_0,H_0\) because the proof retains all of
+  them symbolically.
+- **Consequence sentences: pass.** The displayed contrapositive is a weaker
+  consequence of the strict direct inequality; it does not consume clause
+  (H).
+- **Sequence inventory bounds: pass.** The imported corner convention has
+  every driving depth in \(\{1,2\}\), exactly what licenses
+  \(p=S/n-1\). No claim is made for depths \(3+\).
+- **Reproducibility notes: pass for M2.** The fresh author gate exited 0 and
+  printed its pinned \(m_0=51\) application. Its illustrative (X) block writes
+  `0.521551...` while the formatter prints the correctly rounded `0.521552`;
+  that display mismatch is outside M2 and is not consumed.
+- **Full verdict spelling: pass.** The final section carries the required full
+  token once.
+- **Certified-bracket functions fail loudly: pass in the independent leg.**
+  Rather than trust a capped approximation, it certifies both rational
+  endpoints by exact comparisons of \(3^q\) with \(2^p\); no cap artifact can
+  be returned.
+- **Harness leg with no failing input: pass.** The actual segment with
+  \(m_0=0,n=4,S=5\) rejects \(m_0+1\), and the same segment rejects omission
+  of the endpoint shift.
+
+The neighboring dedup discipline is inapplicable. The pin's author gate tests
+only one numerical application of M2, not the universal derivation; the
+independent keeper leg supplies red-capable coverage of the algebraic clauses.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — weakest steps
+
+1. **Shifted \(H\)-bookkeeping.** Summing
+   \(D_{k+1}-D_k=d_k\) for \(k=0,\ldots,n-1\) gives
+   \(D_{\rm end}=D_0+S\). Summing
+   \(H_{k+1}-H_k=1+d_{k+1}\) gives
+   \[
+   H_{\rm end}=H_0+n+\sum_{k=1}^n d_k
+   =H_0+n+S-d_0+d_n.
+   \]
+   Twenty-four exact all-odd recurrence segments were checked. Dropping the
+   endpoint shift fails on the concrete segment below.
+2. **Margin chain and strictness.** Let
+   \(a=\log_2 3\) and \(x_0=D_0a-H_0\). Since \(H_0\) is integral,
+   \(m_0=\lfloor x_0\rfloor\), hence \(x_0<m_0+1\). Endpoint
+   supercriticality is
+   \[
+   x_0+Sa>n+S-d_0+d_n,
+   \]
+   so
+   \[
+   S(a-1)>n-d_0+d_n-x_0
+   \ge n-1-x_0>n-m_0-2.
+   \]
+   This identifies both sources of the \(+2\): the possible endpoint drop by
+   one and the strict unit-width floor interval.
+3. **Constant and contrapositive.** Divide by \(n(a-1)>0\) and use
+   \(p=S/n-1\):
+   \[
+   p>\frac1{a-1}-1-\frac{m_0+2}{(a-1)n}
+   =\frac{2-a}{a-1}-\frac{m_0+2}{(a-1)n}.
+   \]
+   If \(p\le p^*-\varepsilon\), comparison with this strict inequality gives
+   \(n<(m_0+2)/((a-1)\varepsilon)\), which implies the page's weaker
+   non-strict upper bound. No equality case is lost.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — strongest attack
+
+The harness first certified, by exact integer powers,
+\[
+\frac{16785921}{10590737}<\log_2 3
+<\frac{17087915}{10781274}.
+\]
+Since \(x\mapsto(2-x)/(x-1)\) is decreasing on \(x>1\), these imply
+\[
+0.7095112913514500
+<p^*<
+0.7095112913514756,
+\]
+which certifies the displayed decimal prefix.
+
+For integer \(S,n,m_0\), the density conclusion is exactly equivalent to
+\[
+3^S>2^{\,S+n-m_0-2}.
+\]
+The disjoint search enumerated every one of the 65,532 words
+\(\{1,2\}^{n+1}\) for \(1\le n\le14\), for every exact anchor in
+\(1\le D_0\le24\), \(0\le m_0\le8\), and checked 10,252,938
+supercritical endpoint instances. This is a strict superset of the all-odd
+words. No violation occurred. The closest tested exact boundary ratio was
+\(3^7/2^{11}=2187/2048\).
+
+The sharpest mutation attack used an actual all-odd, supercritical segment.
+Its anchor and four destinations are:
+\[
+\begin{array}{c|r|r|r|r|r}
+i&D&H&C&d&b\\\hline
+0&14&22&4483901&2&4691627\\
+1&16&24&44549413&1&10556161\\
+2&17&26&150425455&1&7917121\\
+3&18&28&518385229&1&5937841\\
+4&19&30&1823591143&1&4453381
+\end{array}
+\]
+Every \(b\) is odd and every row is supercritical. Here \(m_0=0\),
+\(n=4\), \(S=5\), \(d_0=2\), \(d_4=1\). The true conclusion requires
+\(3^5>2^7\), which holds. Replacing \(m_0+2\) by \(m_0+1\) would require
+\(3^5>2^8\), false since \(243<256\). Omitting the endpoint shift predicts
+\(H_{\rm end}=22+4+5=31\), while the recurrence gives 30. Thus both
+load-bearing features are genuinely necessary, and the stated version
+survived.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — dependency check
+
+The filing-time ledger read and row hashes are the same as in lot 2 and are
+preserved at
+`.fractal/main.collatz.g2p.verify_g2p_pool6/tmp/execute/dependency_check_lots2_3.log`.
+All named rows are byte-identical pin-to-live and unstale. L34, L260, L261,
+L582, and L683 appear only in the page's fences or “not established” context;
+L528 is the open target; L545 is a tier-0 prohibition cited to explain why
+clause (H) needs another method, not a premise of M2. The in-flight correction
+withdraws a clause-(H) measurement only, so both frozen and live readings give
+the same M2.
+
+M2's proof is elementary from the displayed \(D,H\) ledgers, the
+depth-\(\{1,2\}\) inventory, and integer/logarithm order. On the conservative
+foundations reading, L325 is proved/tier 1; no assertion from it beyond the
+independently checked ledger convention is needed. There is no load-bearing
+tier-0 or stale dependency and no batch-internal citation cycle.
+
+## Lot 3 (all_odd_archimedean_budget (M2)) — verdict
+
+**refutation-failed.** The shifted ledger, margin-floor accounting, \(+2\)
+constant, formula and decimal for \(p^*\), strict inequality, and stated
+contrapositive all survived symbolic re-derivation, a true all-odd mutation
+witness, and the bounded exact superset search. This establishes no density
+ceiling and no extinction theorem; clause (H) remains outside the lot. This
+verifier asserts no tier move.

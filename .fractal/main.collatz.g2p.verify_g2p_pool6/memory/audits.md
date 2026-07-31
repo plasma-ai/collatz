@@ -122,3 +122,94 @@ updated: 2026-07-31T03:52:25Z
   `harness/lot1_parity_transfer/`, the plan) all live under `${NODE_DIR%/*}`,
   hence outside this hash by construction; their post-audit integrity is the
   commissioner's to grade, per the step charter.
+
+## 80.3
+
+- Model stamp: Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- Timestamp: `date -u` → 2026-07-31T04:31:46Z.
+- Label: 80.3.
+- Central product: the Lot 2 (`all_odd_archimedean_budget` (M1)) and Lot 3
+  (same page, (M2)) verdict-bearing report sections at `memory/report.md`
+  (six mandated H2 sections each; lot 2 verdict `refuted-as-stated`, lot 3
+  verdict `refutation-failed`) with the independent harnesses at
+  `harness/lot2_m1_carrier_census/` and `harness/lot3_m2_margin_bound/`.
+- Verdict: SURVIVED — not refuted by this pass. What this audit re-derived
+  fresh from disk, never from the record's self-assessment: (1) EXECUTE
+  record stamp `80.3` fresh; tracked state shows only node-scope paths —
+  fences held, no `math/`/`wiki/`/`helm/` writes. (2) Contract completeness
+  read clause-by-clause against `wiki/nodes/verify.md`: all six mandated H2
+  sections exist per lot; all 8 canonical modes and all 8 named patterns
+  carry per-item verdicts with not-applicable filed as verdicts; the two
+  pointed-elsewhere disciplines filed where they bite (the own-clause
+  discipline names the real M1 gap: no red-capable leg for the consequence
+  sentences at the pin); header block extended with the budget-lead paths;
+  Independence carries the iteration-3 isolation results and the sole inbox
+  UUID `143BA9B4` (unopened); Harness index names both new paths with exact
+  rerun commands. Verdict-token scan: exactly one full-word verdict per lot
+  (lines 407/602/802), none abbreviated. (3) Fresh re-runs at this seat from
+  the preserved harnesses via their stated commands, output judged live
+  (`tmp/audit/80_3/lot2_rerun.log`, `tmp/audit/80_3/lot3_rerun.log`): lot 2
+  exit 0 — 64 phase-resolved cells from true recurrence witnesses, 128 true
+  transitions, all four `[2,2,2,2]` blocks verbatim against the frozen table,
+  offspring `{0:8,1:16,2:8}` mean 1, admissions 16/16, and 2/2 seeded census
+  mutations red with named failing inputs (`(1,0,1)` flip; phase-resolved
+  `(1,2,1,d'=2)`); lot 3 exit 0 — certified rational brackets for `log2 3`
+  and `p*`, 24 true all-odd H-bookkeeping checks, 65,532 words × anchor grid
+  = 10,252,938 supercritical endpoint instances with no violation, and 2/2
+  mutations red (`(m0+2)→(m0+1)` fails on the actual all-odd segment at
+  `(D,H,C,d,b)=(14,22,4483901,2,4691627)`: `3^5 ≤ 2^8`; dropped endpoint
+  shift fails the true H-ledger `24 ≠ 25`). (4) Hand-derivations at this
+  seat: the M2 margin chain re-derived symbolically — both sources of the
+  `+2` confirmed (`d_n−d_0 ≥ −1` endpoint drop; strict unit floor interval
+  `x_0 < m_0+1`), and the integer equivalence `density bound ⇔
+  3^S > 2^{S+n−m0−2}` verified algebraically, so the harness's no-float
+  discipline is genuine (Decimal is render-only; all logical comparisons are
+  Fraction/int — read in `verify.py`); mutation-witness arithmetic checked by
+  hand (`3^5=243 > 2^7=128`; `243 < 2^8=256`). (5) Lot 2's decisive verdict
+  audited at its hinge: the checklist's consequence-sentence rule exists
+  verbatim in `wiki/nodes/verify.md` ("every 'hence X' / 'so no Y' … auditable
+  and refutable on its own") and "probabilistic or averaging heuristics
+  presented as proofs" is a canonical banned mode; the frozen (M1) clause's
+  sentences ("This is why no bounded-horizon forcing lemma can exist and
+  equally why survival is not sustainable"; "so it cannot supply the
+  deep-letter bias") are consequence sentences inside a candidate-proof
+  clause; the countermodel is executable code, not prose — the survival
+  two-cycle `(2,0,9)↔(2,2,9)` was hand-checked at this seat against the
+  frozen table ("both" cells, mod-4 phase updates `0+2≡2`, `2+2≡0`) and the
+  extinction completion's per-edge dead-cell routing is `require`d in
+  `verify.py` (dead cells exist for every required depth/parity — checked by
+  hand against the table). The verdict paragraph honestly scopes the split:
+  census, mean-one arithmetic, and 16/16 symmetry survived; the entailment
+  sentences fell. (6) (e): the dependency log
+  (`tmp/execute/dependency_check_lots2_3.log`) reads live via the sanctioned
+  `git show main.collatz.g2p:math/lemmas.md`, every named row pin-equal with
+  hashes; L34/L582/L683 independently re-read live at this seat (all
+  proved/tier 1), L260/L261 tier 2, L325 tier 1, L545 tier 0 not consumed,
+  L528 open target only; no stale rows, no load-bearing tier-0, no citation
+  cycle (lot 1 verified before lots 2–3); no dual reading needed — the
+  in-flight (H) correction is fenced context. (7) Report-killer hunt: every
+  harness leg names a red input and 4/4 mutations were demonstrated red in
+  THIS seat's reruns; the claimed lot-2 attack is exhibited executably, and
+  the lot-3 adversarial search is red-capable (the mutated constant fails
+  inside the same code path). (8) Independence/fences at this seat:
+  subscription table empty; inbox still the single unopened UUID `143BA9B4`;
+  memory lint `No issues found.`. SURVIVED means "not refuted by this pass",
+  never "verified"; the tier action on lot 2's finding belongs to the
+  commissioning chain.
+- Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+  empty-input blob hash, read from the command's printed output), produced by
+  the exact command:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool6/.fractal/main.collatz.g2p.verify_g2p_pool6/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool6/.fractal/main.collatz.g2p.verify_g2p_pool6/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool6/.fractal/main.collatz.g2p.verify_g2p_pool6`.
+  The token hashes empty input: the corpus surface carries no tracked diff and
+  no untracked files outside the excluded node tree — this iteration's
+  products (report sections, both harnesses, the plan) all live under
+  `${NODE_DIR%/*}`, hence outside this hash by construction; their post-audit
+  integrity is the commissioner's to grade, per the step charter.
